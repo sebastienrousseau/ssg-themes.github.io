@@ -39,7 +39,7 @@ THEMES = (
     "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
     "quill", "curio", "passmcp", "jspassgen", "signal", "stablo", "steward",
-    "velocity", "visage", "vista", "voxt", "sebastienrousseau",
+    "velocity", "visage", "vista", "voxt", "sebastienrousseau", "corrallib",
 )
 
 REQUIRED_FILES = (

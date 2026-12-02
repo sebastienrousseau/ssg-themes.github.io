@@ -9,13 +9,21 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ## [0.0.9] - Unreleased
 
+### Added
+
+- corrallib: a site-tier theme holding the corrallib.com layouts, the
+  first of the portfolio sites to build from a theme in this gallery
+  after sebastienrousseau. It carries the site's pages as English
+  samples with French translations, and passes the gallery contrast
+  gate with a new Display P3 block that the site adopts.
+
 ### Changed
 
-- CI builds the themes against ssg 0.0.76 (was 0.0.72), whose code
-  highlighting uses its own AAA token palette.
-- Dependencies: cargo-binstall 1.27.0 in the build workflow, and
-  @playwright/test 1.65.1 and axe-core 4.14.1 in `tests/responsive`
-  (Dependabot #60 and #61).
+- CI builds the themes against ssg 0.0.77 (was 0.0.72), the latest
+  release; 0.0.76's code highlighting uses its own AAA token palette.
+- Dependencies: cargo-binstall 1.28.0 in the build workflow, CodeQL
+  actions 4.39.4, and @playwright/test 1.65.1 and axe-core 4.14.1 in
+  `tests/responsive` (Dependabot #60, #61 and #62).
 
 ### Fixed
 

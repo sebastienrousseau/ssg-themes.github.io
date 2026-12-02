@@ -1,0 +1,17 @@
+{
+  "name": "corrallib",
+  "title": "Corrallib",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://corrallib.com",
+  "version": "1.0.0",
+  "description": "Site theme of corrallib.com: a product page for an open-source CLI and MCP server, with a sticky top bar, docs-style content pages and AAA-gated tokens, extracted from the live site byte for byte.",
+  "author": "Sebastien Rousseau",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/corrallib/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

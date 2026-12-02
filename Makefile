@@ -34,6 +34,7 @@ help:
 	@echo "  make build-visage     Build the Visage theme"
 	@echo "  make build-vista      Build the Vista theme"
 	@echo "  make build-sebastienrousseau  Build the sebastienrousseau site theme"
+	@echo "  make build-corrallib  Build the corrallib site theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
@@ -113,13 +114,16 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-sebastienrousseau
+.PHONY: build-vista build-sebastienrousseau build-corrallib
 
 build-vista:
 	@bash scripts/build.sh vista
 
 build-sebastienrousseau:
 	@bash scripts/build.sh sebastienrousseau
+
+build-corrallib:
+	@bash scripts/build.sh corrallib
 
 build-passmcp:
 	@bash scripts/build.sh passmcp
