@@ -4,5 +4,8 @@
 
 ### Added
 
-- The corrallib.com layouts as a site-tier theme, with the site's pages as English samples and a French home and 404.
-- A Display P3 block restating the accent and focus tokens with about a fifth more chroma at unchanged luminance, so the theme passes the gallery contrast gate. The site adopts it with the theme.
+- The corrallib.com layouts as a site-tier theme, with the site's twenty-one pages as English samples and their French translations.
+- A Display P3 block restating the accent and focus tokens with about a fifth more chroma at unchanged luminance, so the theme passes the gallery contrast gate.
+- The gallery's three-state mode control (a 44px round button), and masthead links at least 44px wide (WCAG 2.5.5).
+
+The site adopts all three with the theme.

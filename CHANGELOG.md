@@ -15,7 +15,9 @@ step by 0.0.1 per release. The full notes for each release live in
   first of the portfolio sites to build from a theme in this gallery
   after sebastienrousseau. It carries the site's pages as English
   samples with French translations, and passes the gallery contrast
-  gate with a new Display P3 block that the site adopts.
+  gate with a new Display P3 block that the site adopts. It carries the
+  gallery's 44px round mode control and 44px masthead links, which the
+  AAA gate requires of every theme.
 
 ### Changed
 

@@ -19,7 +19,7 @@ The production theme of <https://corrallib.com>: the product site for corralctl,
 | `_layouts/styles.css`, `skeletonic.min.css` | Tokens and components; Skeletonic CSS |
 | `_layouts/main.js`, `theme-init.js` | Runtime, copied verbatim |
 
-`content/` holds the site's pages as samples, with an English home and 404 translated into French because every gallery theme ships both locales.
+`content/` holds the site's twenty-one pages as English samples, each with a French translation, because every gallery theme ships both locales.
 
 ## Fidelity gate
 
