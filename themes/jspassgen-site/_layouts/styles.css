@@ -1679,6 +1679,13 @@
   background: none;
 }
 
+/* The generator's comment colour is tuned for its own grey grounds and
+   falls under 7:1 on this theme's soft surface in both schemes (6.9 and
+   6.5). --ink-muted is gated at 7:1 on that surface by contrast.py. */
+.prose pre.highlight .comment {
+  color: var(--ink-muted);
+}
+
 /* ---------------------------------------------------------------------
    Wide colour (Display P3).
 
