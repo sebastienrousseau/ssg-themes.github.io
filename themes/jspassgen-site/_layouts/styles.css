@@ -462,7 +462,7 @@
     margin-inline: auto;
   }
 
-  .section {
+  .section:where(:not(pre *)) {
     padding-block: var(--section-y);
   }
 

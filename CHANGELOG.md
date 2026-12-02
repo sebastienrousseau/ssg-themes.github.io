@@ -44,6 +44,13 @@ step by 0.0.1 per release. The full notes for each release live in
   returns 404. The papers page states the new file's size, 18.7 MB.
 - sebastienrousseau: two or more buttons in a feature card wrap as a row
   with a 12px gap; on a phone they stacked with no space between them.
+- Every theme with a `.section` rule (21 of them): the rule no longer
+  reaches inside code blocks. The highlighter names brackets
+  `punctuation section`, so each `(`, `)` and `{` took the section's
+  vertical padding and its box covered the tokens on nearby lines.
+  Nothing moved on screen, but axe could not measure the covered text
+  and pa11y failed the jspassgen-site documentation pages. The selector
+  is now `.section:where(:not(pre *))`, with the same specificity.
 
 ## [0.0.8] - Unreleased
 
