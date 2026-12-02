@@ -1,0 +1,18 @@
+{
+  "name": "jspassgen-site",
+  "title": "jspassgen.com",
+  "display_name": "jspassgen.com",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://jspassgen.com",
+  "version": "1.0.0",
+  "description": "Site theme of jspassgen.com: the product site of a Node.js password and passphrase generator, with a sticky top bar, docs-style content pages and AAA-gated tokens, extracted from the live site.",
+  "author": "Sebastien Rousseau",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/jspassgen-site/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

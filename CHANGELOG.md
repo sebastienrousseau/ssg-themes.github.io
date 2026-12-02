@@ -18,6 +18,9 @@ step by 0.0.1 per release. The full notes for each release live in
   gate with a new Display P3 block that the site adopts. It carries the
   gallery's 44px round mode control and 44px masthead links, which the
   AAA gate requires of every theme.
+- jspassgen-site: the jspassgen.com layouts as a site-tier theme, built
+  the same way. It is a separate design from the `jspassgen` gallery
+  theme.
 
 ### Changed
 

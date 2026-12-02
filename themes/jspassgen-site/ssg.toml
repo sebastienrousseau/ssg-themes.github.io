@@ -1,0 +1,26 @@
+# Site theme of jspassgen.com, extracted from the site's own _layouts/
+# and _posts/. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "jspassgen"
+site_title = "jspassgen: password and passphrase generator for Node.js"
+site_description = "jspassgen generates passwords and passphrases from the platform's cryptographic random source, as a command-line tool and a Node.js library, with eight generation types and an entropy estimate for each result."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/jspassgen-site/content"
+template_dir = "themes/jspassgen-site/_layouts"
+output_dir = "public/jspassgen-site"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

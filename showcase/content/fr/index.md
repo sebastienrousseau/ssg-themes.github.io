@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: vingt-sept thèmes contrôlés pour Static Site Generator"
-description: "Vingt-sept thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib"
+title: "SSG Themes: vingt-huit thèmes contrôlés pour Static Site Generator"
+description: "Vingt-huit thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Vingt-sept thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Vingt-sept thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Vingt-huit thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Vingt-huit thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -592,6 +592,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../corrallib/images/card.webp" srcset="../corrallib/images/card.webp 640w, ../corrallib/images/tn.webp 900w, ../corrallib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Corrallib." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="jspassgen-site">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>jspassgen.com</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de jspassgen.com pour un générateur de mots de passe et de phrases de passe pour Node.js, extraits du site et tenus identiques par un contrôle en CI.</p>
+          <p class="tile-callout">3 gabarits · Page produit, pages de documentation, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../jspassgen-site/fr/" aria-label="Voir la démo : jspassgen.com">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/jspassgen-site.zip" aria-label="Télécharger .zip : jspassgen.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/jspassgen-site.tar.gz" aria-label="Télécharger .tar.gz : jspassgen.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../jspassgen-site/images/card.webp" srcset="../jspassgen-site/images/card.webp 640w, ../jspassgen-site/images/tn.webp 900w, ../jspassgen-site/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème jspassgen.com." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

@@ -42,7 +42,7 @@
 
 ## Themes
 
-Twenty-seven themes ship in this repository. Every one is held to the same
+Twenty-eight themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -74,6 +74,7 @@ requests.
 | [Vista](themes/vista/) | Marketing | Spatial-computing product theme: full-bleed dark stage, snap-scrolling feature rail, immersive environment band and silicon spec panel, AAA-gated tokens. |
 | [Voxt](themes/voxt/) | Marketing | Developer tools and AI environment showcase theme: high-contrast terminal IDE dock preview, AAA colour tokens, zero third-party requests. |
 | [Corrallib](themes/corrallib/) | Developer Tools | Site theme of corrallib.com: a product page for an open-source CLI and MCP server, sticky top bar, docs-style content pages, extracted from the live site byte for byte. |
+| [jspassgen.com](themes/jspassgen-site/) | Developer Tools | Site theme of jspassgen.com: the product site of a Node.js password and passphrase generator, sticky top bar, docs-style content pages, extracted from the live site. Not the jspassgen gallery theme. |
 | [Sebastienrousseau](themes/sebastienrousseau/) | Publication | Site theme of sebastienrousseau.com: twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD, flattened back to the live site byte for byte. |
 
 Each links to its own README for installation and layout details.
@@ -103,7 +104,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 27 themes into public/
+# Build the gallery and all 28 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/
