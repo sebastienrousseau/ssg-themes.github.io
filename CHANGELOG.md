@@ -29,6 +29,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- jspassgen: without JavaScript the header links sat in one row beside
+  the brand and ran past a 320px screen (WCAG 1.4.10); below 62rem they
+  now take a row of their own and wrap.
 - sebastienrousseau: the home credentials line counts packages with a
   `packages_published` KPI span, filled at build time like the numbers
   rail; it said "179 open-source packages" as plain text while the rail

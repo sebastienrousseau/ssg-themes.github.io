@@ -582,6 +582,23 @@ body {
   position: static !important;
 }
 
+/* Without the script there is no disclosure, so below 62rem the links
+   take a row of their own under the brand and wrap (WCAG 1.4.10); in
+   one row beside the brand they ran past a 320px screen. */
+@media (max-width: 62rem) {
+  .no-js .header-inner {
+    flex-wrap: wrap;
+    height: auto;
+    min-height: 4.5rem;
+  }
+  .no-js .site-nav {
+    order: 3;
+    flex: 1 0 100%;
+    flex-wrap: wrap;
+    gap: 0 1rem;
+  }
+}
+
 @media print {
   .skip-link,
   .site-header,
