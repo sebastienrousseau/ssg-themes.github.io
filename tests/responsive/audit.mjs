@@ -201,9 +201,17 @@ function checkTargets() {
 
   const inlineInSentence = (el, cs) => {
     if (el.tagName !== 'A' || cs.display !== 'inline') return false;
-    const parent = el.parentElement;
-    if (!parent) return false;
     const own = (el.textContent || '').trim();
+    // Look past inline wrappers that hold only the link, such as
+    // <strong><a>...</a></strong> in a sentence: the sentence is the
+    // first ancestor with text of its own, or a block, whichever is first.
+    let parent = el.parentElement;
+    while (parent && parent.parentElement
+      && getComputedStyle(parent).display === 'inline'
+      && (parent.textContent || '').trim() === own) {
+      parent = parent.parentElement;
+    }
+    if (!parent) return false;
     const around = (parent.textContent || '').trim();
     return around.length > own.length + 1;
   };
