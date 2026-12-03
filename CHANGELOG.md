@@ -58,6 +58,8 @@ step by 0.0.1 per release. The full notes for each release live in
 - Responsive audit: a link wrapped in `<strong>` or `<em>` inside a
   sentence counts as inline for WCAG 2.5.8; only its direct parent was
   checked, so it was measured as a standalone target.
+- CI: the focus suite runs as three jobs (`AAA_PART`); with the two new
+  themes it ran past the 120-minute job limit as one.
 
 ## [0.0.8] - Unreleased
 
