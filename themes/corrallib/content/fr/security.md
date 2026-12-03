@@ -79,4 +79,4 @@ Ces résultats proviennent des services eux-mêmes, consultés le 25 octobre
 
 En privé, jamais dans un ticket public : suivez
 [SECURITY.md](https://github.com/sebastienrousseau/corralctl/security/policy)
-dans le dépôt. Pour ce site web, écrivez à sebastian.rousseau@gmail.com.
+dans le dépôt. Pour ce site web, utilisez [GitHub private reporting](https://github.com/sebastienrousseau/ssg-themes.github.io/security/advisories/new).
