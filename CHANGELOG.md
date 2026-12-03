@@ -51,6 +51,13 @@ step by 0.0.1 per release. The full notes for each release live in
   Nothing moved on screen, but axe could not measure the covered text
   and pa11y failed the jspassgen-site documentation pages. The selector
   is now `.section:where(:not(pre *))`, with the same specificity.
+- Deploy: every theme's `.well-known/` folder (mcp.json, ai-plugin.json,
+  security.txt) is published. The build artifact left hidden files out,
+  so these returned 404 on the live site while `llms.txt` was served.
+  The generator's working folders (.ssg, .ssg-cache, .meta) stay out.
+- Responsive audit: a link wrapped in `<strong>` or `<em>` inside a
+  sentence counts as inline for WCAG 2.5.8; only its direct parent was
+  checked, so it was measured as a standalone target.
 
 ## [0.0.8] - Unreleased
 
