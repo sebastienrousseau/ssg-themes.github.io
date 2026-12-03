@@ -109,11 +109,21 @@ jobs:
       # Uploaded straight after the build, before any npm-installed tool
       # runs, so a compromised test dependency cannot alter what deploys.
       # Deploy still waits for every gate below: it needs this whole job.
+      # Hidden files are left out of an artifact unless asked for, and
+      # every theme publishes a `.well-known/` folder (mcp.json,
+      # ai-plugin.json, security.txt). The generator's own working folders
+      # (.ssg, .ssg-cache, .meta) and its plugin cache stay out.
       - name: Upload build
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: public
-          path: public/
+          include-hidden-files: true
+          path: |
+            public/
+            !public/**/.ssg/**
+            !public/**/.ssg-cache/**
+            !public/**/.meta/**
+            !public/**/.ssg-plugin-cache.json
 
       - name: SRI gate (every integrity hash matches its file)
         run: make check-sri
