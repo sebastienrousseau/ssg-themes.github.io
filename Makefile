@@ -36,6 +36,7 @@ help:
 	@echo "  make build-sebastienrousseau  Build the sebastienrousseau site theme"
 	@echo "  make build-corrallib  Build the corrallib site theme"
 	@echo "  make build-jspassgen-site  Build the jspassgen.com site theme"
+	@echo "  make build-audioanalyser  Build the audioanalyser.pro site theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
@@ -115,7 +116,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site
+.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site build-audioanalyser
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -128,6 +129,9 @@ build-corrallib:
 
 build-jspassgen-site:
 	@bash scripts/build.sh jspassgen-site
+
+build-audioanalyser:
+	@bash scripts/build.sh audioanalyser
 
 build-passmcp:
 	@bash scripts/build.sh passmcp

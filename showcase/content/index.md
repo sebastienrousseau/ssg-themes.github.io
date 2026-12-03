@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: twenty-eight gated themes for Static Site Generator"
-description: "Twenty-eight distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site"
+title: "SSG Themes: twenty-nine gated themes for Static Site Generator"
+description: "Twenty-nine distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Twenty-eight themes. One architecture. Every claim gated."
-lead: "Twenty-eight themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Twenty-nine themes. One architecture. Every claim gated."
+lead: "Twenty-nine themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -612,6 +612,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="jspassgen-site/images/card.webp" srcset="jspassgen-site/images/card.webp 640w, jspassgen-site/images/tn.webp 900w, jspassgen-site/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the jspassgen.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="audioanalyser">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>audioanalyser.pro</h3>
+          <p class="tile-subhead">A live product site as a theme. The audioanalyser.pro layouts for a Python speech-to-text and text analysis tool, extracted from the site and kept in step with it by a CI check.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="audioanalyser/" aria-label="View demo: audioanalyser.pro">View demo</a>
+          <a class="button button-secondary" href="downloads/audioanalyser.zip" aria-label="Download .zip: audioanalyser.pro" download>.zip</a>
+          <a class="button button-secondary" href="downloads/audioanalyser.tar.gz" aria-label="Download .tar.gz: audioanalyser.pro" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="audioanalyser/images/card.webp" srcset="audioanalyser/images/card.webp 640w, audioanalyser/images/tn.webp 900w, audioanalyser/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the audioanalyser.pro theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

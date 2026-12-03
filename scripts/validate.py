@@ -40,6 +40,7 @@ THEMES = (
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
     "quill", "curio", "passmcp", "jspassgen", "signal", "stablo", "steward",
     "velocity", "visage", "vista", "voxt", "sebastienrousseau", "corrallib", "jspassgen-site",
+    "audioanalyser",
 )
 
 REQUIRED_FILES = (

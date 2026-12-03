@@ -21,6 +21,10 @@ step by 0.0.1 per release. The full notes for each release live in
 - jspassgen-site: the jspassgen.com layouts as a site-tier theme, built
   the same way. It is a separate design from the `jspassgen` gallery
   theme.
+- audioanalyser: the audioanalyser.pro layouts as a site-tier theme,
+  built the same way, with the site's sixteen pages in English and
+  French. Its dark-mode Display P3 tokens gain about a tenth more chroma
+  rather than a fifth, which would leave the P3 gamut.
 
 ### Changed
 
