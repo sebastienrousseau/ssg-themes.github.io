@@ -94,9 +94,20 @@ node tests/aaa/modes.mjs
 # roughly 22 pages per Chromium on GitHub's constrained hosted runners. Set
 # AAA_BATCHES=1 for a single pass on a machine with ample memory.
 BATCHES="${AAA_BATCHES:-12}"
+# AAA_PART=k/n runs only the batches whose index is k modulo n, so CI can
+# split one long suite across n jobs; every batch still runs in exactly
+# one of them. The default, 0/1, runs them all.
+PART="${AAA_PART:-0/1}"
+PART_K="${PART%/*}"
+PART_N="${PART#*/}"
+if [[ ! "${PART_K}" =~ ^[0-9]+$ || ! "${PART_N}" =~ ^[1-9][0-9]*$ ]] || (( PART_K >= PART_N )); then
+  echo "error: AAA_PART must be k/n with 0 <= k < n, not '${PART}'" >&2
+  exit 1
+fi
 run_batched() {
   local gate="$1" i attempt log
   for (( i = 0; i < BATCHES; i++ )); do
+    (( i % PART_N == PART_K )) || continue
     log="$(mktemp -t "aaa-${gate}-${i}.XXXXXX")"
     for attempt in 1 2; do
       echo "${gate}: batch $((i + 1))/${BATCHES} (attempt ${attempt}/2)"

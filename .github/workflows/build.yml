@@ -188,15 +188,25 @@ jobs:
   # ground it was never paired with. One suite per job; each keeps the
   # runner's bounded batches (a single Chromium over every page
   # accumulates enough renderer state to exit 1 late in the focus suite).
+  # focus hit-tests every focus stop at seven widths, and at ~510 pages it
+  # outran the 120-minute limit (94 minutes at ~440), so it runs as three
+  # jobs, each taking every third batch (AAA_PART in tests/aaa/run.sh).
   aaa:
-    name: AAA gate (${{ matrix.suite }})
+    name: AAA gate (${{ matrix.suite }} ${{ matrix.part }})
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        suite: [a11y, reflow, focus, gradient, composition]
+        include:
+          - { suite: a11y, part: "0/1" }
+          - { suite: reflow, part: "0/1" }
+          - { suite: focus, part: "0/3" }
+          - { suite: focus, part: "1/3" }
+          - { suite: focus, part: "2/3" }
+          - { suite: gradient, part: "0/1" }
+          - { suite: composition, part: "0/1" }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -221,6 +231,7 @@ jobs:
       - name: AAA suite
         env:
           AAA_SUITES: ${{ matrix.suite }}
+          AAA_PART: ${{ matrix.part }}
         run: bash tests/aaa/run.sh
 
   links:
