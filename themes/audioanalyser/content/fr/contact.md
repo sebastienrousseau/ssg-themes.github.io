@@ -17,7 +17,7 @@ headline: "Prendre contact"
 lead: "Pour les bogues et les demandes de fonctionnalités, un ticket GitHub parvient au mainteneur et aide la prochaine personne qui se pose la même question."
 ---
 - **Bogues et demandes de fonctionnalités :** [ouvrez un ticket](https://github.com/sebastienrousseau/audioanalyser.github.io/issues).
-- **Problèmes de sécurité :** écrivez à sebastian.rousseau@gmail.com, comme
+- **Problèmes de sécurité :** utilisez [GitHub private reporting](https://github.com/sebastienrousseau/audioanalyser.github.io/security/advisories/new), comme
   l'explique la [page sécurité](/security/). N'utilisez ni ce formulaire ni
   un ticket public.
 - **Tout le reste :** utilisez le formulaire ci-dessous.

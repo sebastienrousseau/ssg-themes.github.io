@@ -51,7 +51,7 @@ Actions, et CodeQL analyse le code.
 
 ## Comment signaler une vulnérabilité ?
 
-Écrivez à **sebastian.rousseau@gmail.com**, l'adresse indiquée dans la
+Utilisez [GitHub private vulnerability reporting](https://github.com/sebastienrousseau/audioanalyser.github.io/security/advisories/new), comme l'indique la
 [politique de sécurité](https://github.com/sebastienrousseau/audioanalyser.github.io/security/policy) du dépôt. N'ouvrez pas de ticket
 public. Les coordonnées lisibles par machine sont dans
 [security.txt](/.well-known/security.txt).
