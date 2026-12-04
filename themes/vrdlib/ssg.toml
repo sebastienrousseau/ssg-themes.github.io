@@ -1,0 +1,26 @@
+# Site theme of vrdlib.com, extracted from the site's own _layouts/ and
+# _posts/. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "vrd"
+site_title = "vrd: a small, no_std random number generator for Rust"
+site_description = "vrd is a random number generator library for Rust: Xoshiro256++ by default, with optional Mersenne Twister, PCG, ChaCha20 and quasi-random backends, for std, no_std and WebAssembly."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/vrdlib/content"
+template_dir = "themes/vrdlib/_layouts"
+output_dir = "public/vrdlib"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

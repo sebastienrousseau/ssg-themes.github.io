@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: trente et un thèmes contrôlés pour Static Site Generator"
-description: "Trente et un thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs"
+title: "SSG Themes: trente-deux thèmes contrôlés pour Static Site Generator"
+description: "Trente-deux thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Trente et un thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Trente et un thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Trente-deux thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Trente-deux thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -672,6 +672,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../rustlogs/images/card.webp" srcset="../rustlogs/images/card.webp 640w, ../rustlogs/images/tn.webp 900w, ../rustlogs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème rustlogs.com." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="vrdlib">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>vrdlib.com</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de vrdlib.com pour vrd, une bibliothèque de génération de nombres aléatoires pour Rust, extraits du site et tenus identiques par un contrôle en CI.</p>
+          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../vrdlib/fr/" aria-label="Voir la démo : vrdlib.com">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/vrdlib.zip" aria-label="Télécharger .zip : vrdlib.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/vrdlib.tar.gz" aria-label="Télécharger .tar.gz : vrdlib.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../vrdlib/images/card.webp" srcset="../vrdlib/images/card.webp 640w, ../vrdlib/images/tn.webp 900w, ../vrdlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème vrdlib.com." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

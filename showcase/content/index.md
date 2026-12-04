@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: thirty-one gated themes for Static Site Generator"
-description: "Thirty-one distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs"
+title: "SSG Themes: thirty-two gated themes for Static Site Generator"
+description: "Thirty-two distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Thirty-one themes. One architecture. Every claim gated."
-lead: "Thirty-one themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Thirty-two themes. One architecture. Every claim gated."
+lead: "Thirty-two themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -672,6 +672,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="rustlogs/images/card.webp" srcset="rustlogs/images/card.webp 640w, rustlogs/images/tn.webp 900w, rustlogs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the rustlogs.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="vrdlib">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>vrdlib.com</h3>
+          <p class="tile-subhead">A live product site as a theme. The vrdlib.com layouts for vrd, a random number generator library for Rust, extracted from the site and kept in step with it by a CI check.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="vrdlib/" aria-label="View demo: vrdlib.com">View demo</a>
+          <a class="button button-secondary" href="downloads/vrdlib.zip" aria-label="Download .zip: vrdlib.com" download>.zip</a>
+          <a class="button button-secondary" href="downloads/vrdlib.tar.gz" aria-label="Download .tar.gz: vrdlib.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="vrdlib/images/card.webp" srcset="vrdlib/images/card.webp 640w, vrdlib/images/tn.webp 900w, vrdlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the vrdlib.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

@@ -33,6 +33,10 @@ step by 0.0.1 per release. The full notes for each release live in
   same way, with the site's seventeen pages in English and French. Its
   P3 tokens gain about a fifth more chroma, a little less for the
   light accent and its hover, which would otherwise leave the gamut.
+- vrdlib: the vrdlib.com layouts as a site-tier theme, built the same
+  way, with the site's seventeen pages in English and French. Its P3
+  tokens gain a fifth more chroma in light mode and about a tenth in
+  dark mode, where a fifth would leave the gamut.
 
 ### Changed
 
