@@ -1,0 +1,26 @@
+# Site theme of rustlogs.com, extracted from the site's own _layouts/ and
+# _posts/. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "rlg"
+site_title = "rlg: near-lock-free structured logging for Rust"
+site_description = "rlg (RustLogs) is a structured logging library for Rust: records leave the calling thread through a ring buffer, and a background thread formats them in one of 14 formats and writes them to os_log on macOS, journald on Linux or standard output."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/rustlogs/content"
+template_dir = "themes/rustlogs/_layouts"
+output_dir = "public/rustlogs"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

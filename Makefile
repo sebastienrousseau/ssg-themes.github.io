@@ -38,6 +38,7 @@ help:
 	@echo "  make build-jspassgen-site  Build the jspassgen.com site theme"
 	@echo "  make build-audioanalyser  Build the audioanalyser.pro site theme"
 	@echo "  make build-kyberlib  Build the kyberlib.com site theme"
+	@echo "  make build-rustlogs  Build the rustlogs.com site theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
@@ -117,7 +118,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site build-audioanalyser build-kyberlib
+.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site build-audioanalyser build-kyberlib build-rustlogs
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -136,6 +137,9 @@ build-audioanalyser:
 
 build-kyberlib:
 	@bash scripts/build.sh kyberlib
+
+build-rustlogs:
+	@bash scripts/build.sh rustlogs
 
 build-passmcp:
 	@bash scripts/build.sh passmcp
