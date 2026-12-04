@@ -42,7 +42,7 @@
 
 ## Themes
 
-Twenty-nine themes ship in this repository. Every one is held to the same
+Thirty themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -76,6 +76,7 @@ requests.
 | [Corrallib](themes/corrallib/) | Developer Tools | Site theme of corrallib.com: a product page for an open-source CLI and MCP server, sticky top bar, docs-style content pages, extracted from the live site byte for byte. |
 | [jspassgen.com](themes/jspassgen-site/) | Developer Tools | Site theme of jspassgen.com: the product site of a Node.js password and passphrase generator, sticky top bar, docs-style content pages, extracted from the live site. Not the jspassgen gallery theme. |
 | [audioanalyser.pro](themes/audioanalyser/) | Developer Tools | Site theme of audioanalyser.pro: the product site of a Python command-line tool for speech-to-text and text analysis, sticky top bar, docs-style content pages and a contact form, extracted from the live site. |
+| [kyberlib.com](themes/kyberlib/) | Developer Tools | Site theme of kyberlib.com: the product site of a pure-Rust FIPS 203 ML-KEM library, sticky top bar, docs-style content pages and a contact form, extracted from the live site. |
 | [Sebastienrousseau](themes/sebastienrousseau/) | Publication | Site theme of sebastienrousseau.com: twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD, flattened back to the live site byte for byte. |
 
 Each links to its own README for installation and layout details.
@@ -105,7 +106,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 29 themes into public/
+# Build the gallery and all 30 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

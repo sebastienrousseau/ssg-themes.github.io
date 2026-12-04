@@ -25,6 +25,10 @@ step by 0.0.1 per release. The full notes for each release live in
   built the same way, with the site's sixteen pages in English and
   French. Its dark-mode Display P3 tokens gain about a tenth more chroma
   rather than a fifth, which would leave the P3 gamut.
+- kyberlib: the kyberlib.com layouts as a site-tier theme, built the
+  same way, with the site's seventeen pages in English and French. Its
+  P3 tokens follow the same rule: a fifth more chroma in light mode, a
+  tenth in dark mode.
 
 ### Changed
 
