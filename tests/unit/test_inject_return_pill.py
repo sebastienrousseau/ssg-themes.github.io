@@ -74,6 +74,18 @@ class PatchPage(unittest.TestCase):
         self.assertTrue(pill.is_content_page(PAGE))
 
 
+class PillPlacement(unittest.TestCase):
+    def test_pill_is_in_flow_so_it_never_covers_the_theme(self) -> None:
+        # Regression: the pill was fixed to the bottom-left corner, where it
+        # sat over a theme's own sticky or fixed content (pain001's section
+        # menu at 1024x768). In the document flow after the page, it can
+        # cover nothing.
+        css = pill.PILL_CSS.replace(" ", "")
+        self.assertNotIn("position:fixed", css)
+        self.assertNotIn("position:sticky", css)
+        self.assertNotIn("position:absolute", css)
+
+
 class WriteStylesheet(unittest.TestCase):
     def test_own_fingerprinted_file_and_generator_assets_untouched(self) -> None:
         # Regression: the pill used to be appended to the generator's

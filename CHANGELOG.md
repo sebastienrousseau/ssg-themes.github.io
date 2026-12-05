@@ -69,6 +69,10 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- The "All N themes" return pill sits in the page flow after each theme
+  demo instead of fixed to the bottom-left corner, where it covered a
+  theme's own sticky or fixed content (pain001's section menu at
+  1024x768). It is the last stop of the keyboard order.
 - Responsive audit: a control inside a closed `<details>` is not
   measured. Chrome keeps its layout boxes but never paints it, and they
   sat over the next summary, which read as an overlap.
