@@ -42,7 +42,7 @@
 
 ## Themes
 
-Thirty-three themes ship in this repository. Every one is held to the same
+Thirty-four themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -80,6 +80,7 @@ requests.
 | [rustlogs.com](themes/rustlogs/) | Developer Tools | Site theme of rustlogs.com: the product site of rlg, a structured logging library for Rust, sticky top bar, docs-style content pages and a contact form, extracted from the live site. |
 | [vrdlib.com](themes/vrdlib/) | Developer Tools | Site theme of vrdlib.com: the product site of vrd, a random number generator library for Rust, sticky top bar, docs-style content pages and a contact form, extracted from the live site. |
 | [crypto-service.co](themes/crypto-service/) | Developer Tools | Site theme of crypto-service.co: the product site of Crypto Service Suite, a self-hosted post-quantum cryptography toolkit, on the PRISM design with mega-menu navigation, white papers and comparison tables, extracted from the live site. English only, as the site is. |
+| [pain001.com](themes/pain001/) | Developer Tools | Site theme of pain001.com: the website of Pain001, an open-source ISO 20022 payment initiation suite, on the PRISM design, with mega-menu navigation, a browser demo layout, comparison and bank-evidence pages and a contact form, extracted from the live site. English samples; the site's other locales are generated. |
 | [Sebastienrousseau](themes/sebastienrousseau/) | Publication | Site theme of sebastienrousseau.com: twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD, flattened back to the live site byte for byte. |
 
 Each links to its own README for installation and layout details.
@@ -109,7 +110,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 33 themes into public/
+# Build the gallery and all 34 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

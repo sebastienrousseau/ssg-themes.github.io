@@ -42,6 +42,15 @@ step by 0.0.1 per release. The full notes for each release live in
   additions and its thirty pages, in English only because the site has
   no other locale. It takes the gallery's mode control, and its tables
   scroll inside their wrapper on a phone; the site carries both.
+- pain001: the pain001.com layouts as a site-tier theme: PRISM as the
+  site defines it, with its demo, comparison, bank-evidence and contact
+  layouts, its English pages, and a short page for each page the site
+  generates at build time (message specifications, the example corpus,
+  its other languages) that links to the live one. Its gallery run found
+  standalone links under 44px, code blocks wider than a phone and an
+  empty tab stop on the demo page, fixed in the layouts and so on the
+  site. It keeps the site's SVG mode control, which the modes suite
+  reports, because the site's own gate rejects emoji in CSS `content`.
 
 ### Changed
 
