@@ -49,11 +49,17 @@ step by 0.0.1 per release. The full notes for each release live in
   its other languages) that links to the live one. Its gallery run found
   standalone links under 44px, code blocks wider than a phone and an
   empty tab stop on the demo page, fixed in the layouts and so on the
-  site. It keeps the site's SVG mode control, which the modes suite
-  reports, because the site's own gate rejects emoji in CSS `content`.
+  site. It keeps the site's SVG mode control, because the site's own
+  gate rejects emoji in CSS `content`.
 
 ### Changed
 
+- The modes suite checks what the colour-mode control does, not how it
+  is drawn: three states in order, an accessible name that carries the
+  announced state, a 44px target, a choice that survives a reload, and
+  the canvas each mode gives. It no longer requires Voxt's emoji glyphs
+  and exact colours, which failed pain001's SVG control while it worked.
+  A self-test runs it on a fixture control broken six ways.
 - CI builds the themes against ssg 0.0.77 (was 0.0.72), the latest
   release; 0.0.76's code highlighting uses its own AAA token palette.
 - Dependencies: cargo-binstall 1.29.0 in the build workflow, CodeQL
