@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/sebastienrousseau/ssg-themes.github.io/actions"><img src="https://img.shields.io/github/actions/workflow/status/sebastienrousseau/ssg-themes.github.io/build.yml?branch=main&style=for-the-badge&logo=github" alt="Build" /></a>
   <a href="https://github.com/sebastienrousseau/ssg-themes.github.io/releases"><img src="https://img.shields.io/github/v/release/sebastienrousseau/ssg-themes.github.io?style=for-the-badge&color=fc8d62&logo=git" alt="Release" /></a>
-  <a href="https://static-site-generator.com/"><img src="https://img.shields.io/badge/SSG-0.0.72-66c2a5?style=for-the-badge&labelColor=555555&logo=rust" alt="Built with SSG" /></a>
+  <a href="https://static-site-generator.com/"><img src="https://img.shields.io/badge/SSG-0.0.77-66c2a5?style=for-the-badge&labelColor=555555&logo=rust" alt="Built with SSG" /></a>
   <a href="https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/ssg-themes.github.io"><img src="https://img.shields.io/ossf-scorecard/github.com/sebastienrousseau/ssg-themes.github.io?style=for-the-badge&label=OpenSSF%20Scorecard&logo=openssf" alt="OpenSSF Scorecard" /></a>
 </p>
 
@@ -42,7 +42,7 @@
 
 ## Themes
 
-Twenty-six themes ship in this repository. Every one is held to the same
+Thirty-three themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -73,6 +73,13 @@ requests.
 | [Visage](themes/visage/) | Marketing | Aesthetic-health theme: clinical whitespace, consent-led copy and a private consultation journey. |
 | [Vista](themes/vista/) | Marketing | Spatial-computing product theme: full-bleed dark stage, snap-scrolling feature rail, immersive environment band and silicon spec panel, AAA-gated tokens. |
 | [Voxt](themes/voxt/) | Marketing | Developer tools and AI environment showcase theme: high-contrast terminal IDE dock preview, AAA colour tokens, zero third-party requests. |
+| [Corrallib](themes/corrallib/) | Developer Tools | Site theme of corrallib.com: a product page for an open-source CLI and MCP server, sticky top bar, docs-style content pages, extracted from the live site byte for byte. |
+| [jspassgen.com](themes/jspassgen-site/) | Developer Tools | Site theme of jspassgen.com: the product site of a Node.js password and passphrase generator, sticky top bar, docs-style content pages, extracted from the live site. Not the jspassgen gallery theme. |
+| [audioanalyser.pro](themes/audioanalyser/) | Developer Tools | Site theme of audioanalyser.pro: the product site of a Python command-line tool for speech-to-text and text analysis, sticky top bar, docs-style content pages and a contact form, extracted from the live site. |
+| [kyberlib.com](themes/kyberlib/) | Developer Tools | Site theme of kyberlib.com: the product site of a pure-Rust FIPS 203 ML-KEM library, sticky top bar, docs-style content pages and a contact form, extracted from the live site. |
+| [rustlogs.com](themes/rustlogs/) | Developer Tools | Site theme of rustlogs.com: the product site of rlg, a structured logging library for Rust, sticky top bar, docs-style content pages and a contact form, extracted from the live site. |
+| [vrdlib.com](themes/vrdlib/) | Developer Tools | Site theme of vrdlib.com: the product site of vrd, a random number generator library for Rust, sticky top bar, docs-style content pages and a contact form, extracted from the live site. |
+| [crypto-service.co](themes/crypto-service/) | Developer Tools | Site theme of crypto-service.co: the product site of Crypto Service Suite, a self-hosted post-quantum cryptography toolkit, on the PRISM design with mega-menu navigation, white papers and comparison tables, extracted from the live site. English only, as the site is. |
 | [Sebastienrousseau](themes/sebastienrousseau/) | Publication | Site theme of sebastienrousseau.com: twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD, flattened back to the live site byte for byte. |
 
 Each links to its own README for installation and layout details.
@@ -102,7 +109,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 26 themes into public/
+# Build the gallery and all 33 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

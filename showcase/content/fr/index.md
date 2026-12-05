@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: vingt-six thèmes contrôlés pour Static Site Generator"
-description: "Vingt-six thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau"
+title: "SSG Themes: trente-trois thèmes contrôlés pour Static Site Generator"
+description: "Trente-trois thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Vingt-six thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Vingt-six thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Trente-trois thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Trente-trois thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -572,6 +572,146 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../sebastienrousseau/images/card.webp" srcset="../sebastienrousseau/images/card.webp 640w, ../sebastienrousseau/images/tn.webp 900w, ../sebastienrousseau/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Sebastienrousseau." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="corrallib">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>Corrallib</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de corrallib.com pour un outil libre en ligne de commande et un serveur MCP, extraits du site et tenus identiques octet pour octet.</p>
+          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../corrallib/fr/" aria-label="Voir la démo : Corrallib">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/corrallib.zip" aria-label="Télécharger .zip : Corrallib" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/corrallib.tar.gz" aria-label="Télécharger .tar.gz : Corrallib" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../corrallib/images/card.webp" srcset="../corrallib/images/card.webp 640w, ../corrallib/images/tn.webp 900w, ../corrallib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Corrallib." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="jspassgen-site">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>jspassgen.com</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de jspassgen.com pour un générateur de mots de passe et de phrases de passe pour Node.js, extraits du site et tenus identiques par un contrôle en CI.</p>
+          <p class="tile-callout">3 gabarits · Page produit, pages de documentation, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../jspassgen-site/fr/" aria-label="Voir la démo : jspassgen.com">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/jspassgen-site.zip" aria-label="Télécharger .zip : jspassgen.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/jspassgen-site.tar.gz" aria-label="Télécharger .tar.gz : jspassgen.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../jspassgen-site/images/card.webp" srcset="../jspassgen-site/images/card.webp 640w, ../jspassgen-site/images/tn.webp 900w, ../jspassgen-site/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème jspassgen.com." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="audioanalyser">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>audioanalyser.pro</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits d’audioanalyser.pro pour un outil Python de transcription et d’analyse de texte, extraits du site et tenus identiques par un contrôle en CI.</p>
+          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../audioanalyser/fr/" aria-label="Voir la démo : audioanalyser.pro">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/audioanalyser.zip" aria-label="Télécharger .zip : audioanalyser.pro" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/audioanalyser.tar.gz" aria-label="Télécharger .tar.gz : audioanalyser.pro" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../audioanalyser/images/card.webp" srcset="../audioanalyser/images/card.webp 640w, ../audioanalyser/images/tn.webp 900w, ../audioanalyser/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème audioanalyser.pro." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="kyberlib">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>kyberlib.com</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de kyberlib.com pour une bibliothèque Rust pur FIPS 203 ML-KEM, extraits du site et tenus identiques par un contrôle en CI.</p>
+          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../kyberlib/fr/" aria-label="Voir la démo : kyberlib.com">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/kyberlib.zip" aria-label="Télécharger .zip : kyberlib.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/kyberlib.tar.gz" aria-label="Télécharger .tar.gz : kyberlib.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../kyberlib/images/card.webp" srcset="../kyberlib/images/card.webp 640w, ../kyberlib/images/tn.webp 900w, ../kyberlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème kyberlib.com." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="rustlogs">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>rustlogs.com</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de rustlogs.com pour rlg, une bibliothèque de journalisation structurée pour Rust, extraits du site et tenus identiques par un contrôle en CI.</p>
+          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../rustlogs/fr/" aria-label="Voir la démo : rustlogs.com">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/rustlogs.zip" aria-label="Télécharger .zip : rustlogs.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/rustlogs.tar.gz" aria-label="Télécharger .tar.gz : rustlogs.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../rustlogs/images/card.webp" srcset="../rustlogs/images/card.webp 640w, ../rustlogs/images/tn.webp 900w, ../rustlogs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème rustlogs.com." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="vrdlib">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>vrdlib.com</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de vrdlib.com pour vrd, une bibliothèque de génération de nombres aléatoires pour Rust, extraits du site et tenus identiques par un contrôle en CI.</p>
+          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../vrdlib/fr/" aria-label="Voir la démo : vrdlib.com">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/vrdlib.zip" aria-label="Télécharger .zip : vrdlib.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/vrdlib.tar.gz" aria-label="Télécharger .tar.gz : vrdlib.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../vrdlib/images/card.webp" srcset="../vrdlib/images/card.webp 640w, ../vrdlib/images/tn.webp 900w, ../vrdlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème vrdlib.com." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="crypto-service">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>crypto-service.co</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de crypto-service.co pour Crypto Service Suite, une boîte à outils de cryptographie post-quantique auto-hébergée, sur le design PRISM, extraits du site et tenus identiques par un contrôle en CI. En anglais uniquement, comme le site.</p>
+          <p class="tile-callout">3 gabarits · Page produit, livres blancs et comparatifs, menu déroulant</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../crypto-service/" aria-label="Voir la démo (en anglais) : crypto-service.co" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/crypto-service.zip" aria-label="Télécharger .zip : crypto-service.co" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/crypto-service.tar.gz" aria-label="Télécharger .tar.gz : crypto-service.co" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../crypto-service/images/card.webp" srcset="../crypto-service/images/card.webp 640w, ../crypto-service/images/tn.webp 900w, ../crypto-service/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème crypto-service.co." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

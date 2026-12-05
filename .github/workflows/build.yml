@@ -48,7 +48,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
 
@@ -82,7 +82,7 @@ jobs:
           echo "building against ssg ${version}"
 
       - name: Install cargo-binstall
-        uses: cargo-bins/cargo-binstall@5885714d0a40a14b2535c6ffc051fd8e49aa9665 # v1.27.0
+        uses: cargo-bins/cargo-binstall@4d49f1d1ac88532b821c23d8f99c7ead3753d536 # v1.29.0
 
       - name: Install ssg
         env:
@@ -109,11 +109,21 @@ jobs:
       # Uploaded straight after the build, before any npm-installed tool
       # runs, so a compromised test dependency cannot alter what deploys.
       # Deploy still waits for every gate below: it needs this whole job.
+      # Hidden files are left out of an artifact unless asked for, and
+      # every theme publishes a `.well-known/` folder (mcp.json,
+      # ai-plugin.json, security.txt). The generator's own working folders
+      # (.ssg, .ssg-cache, .meta) and its plugin cache stay out.
       - name: Upload build
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: public
-          path: public/
+          include-hidden-files: true
+          path: |
+            public/
+            !public/**/.ssg/**
+            !public/**/.ssg-cache/**
+            !public/**/.meta/**
+            !public/**/.ssg-plugin-cache.json
 
       - name: SRI gate (every integrity hash matches its file)
         run: make check-sri
@@ -154,7 +164,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
       - name: Download the build
@@ -178,15 +188,25 @@ jobs:
   # ground it was never paired with. One suite per job; each keeps the
   # runner's bounded batches (a single Chromium over every page
   # accumulates enough renderer state to exit 1 late in the focus suite).
+  # focus hit-tests every focus stop at seven widths, and at ~510 pages it
+  # outran the 120-minute limit (94 minutes at ~440), so it runs as three
+  # jobs, each taking every third batch (AAA_PART in tests/aaa/run.sh).
   aaa:
-    name: AAA gate (${{ matrix.suite }})
+    name: AAA gate (${{ matrix.suite }} ${{ matrix.part }})
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        suite: [a11y, reflow, focus, gradient, composition]
+        include:
+          - { suite: a11y, part: "0/1" }
+          - { suite: reflow, part: "0/1" }
+          - { suite: focus, part: "0/3" }
+          - { suite: focus, part: "1/3" }
+          - { suite: focus, part: "2/3" }
+          - { suite: gradient, part: "0/1" }
+          - { suite: composition, part: "0/1" }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -194,7 +214,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
       - name: Download the build
@@ -211,6 +231,7 @@ jobs:
       - name: AAA suite
         env:
           AAA_SUITES: ${{ matrix.suite }}
+          AAA_PART: ${{ matrix.part }}
         run: bash tests/aaa/run.sh
 
   links:
@@ -225,7 +246,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
       - name: Download the build
@@ -258,7 +279,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
       - name: Download the build
@@ -283,7 +304,7 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: "22"
       - name: Download the build

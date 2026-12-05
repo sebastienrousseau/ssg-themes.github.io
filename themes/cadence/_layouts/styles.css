@@ -316,7 +316,7 @@ button { font: inherit; }
 
 @layer theme.layout {
 .container { width: min(100% - 2rem, 88rem); margin-inline: auto; padding-inline: 0; }
-.section { padding-block: var(--section); }
+.section:where(:not(pre *)) { padding-block: var(--section); }
 .section-head { display: grid; gap: 1rem; max-width: 52rem; margin-block-end: clamp(2.5rem, 5vw, 5rem); }
 .split-head { max-width: none; grid-template-columns: minmax(0, 1fr) minmax(17rem, 0.65fr); align-items: end; }
 .lead { color: var(--ink-soft); font-size: var(--step-1); line-height: 1.48; }
@@ -588,7 +588,7 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .page-grid header { position: static; }
 body { background: #ffffff; color: #000000; font-size: 11pt; }
 h1, h2, h3, p, a { color: #000000; }
-.section, .hero { padding-block: 1.5rem; }
+.section:where(:not(pre *)), .hero { padding-block: 1.5rem; }
 a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
 }
 

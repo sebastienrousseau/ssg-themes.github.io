@@ -9,16 +9,69 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ## [0.0.9] - Unreleased
 
+### Added
+
+- corrallib: a site-tier theme holding the corrallib.com layouts, the
+  first of the portfolio sites to build from a theme in this gallery
+  after sebastienrousseau. It carries the site's pages as English
+  samples with French translations, and passes the gallery contrast
+  gate with a new Display P3 block that the site adopts. It carries the
+  gallery's 44px round mode control and 44px masthead links, which the
+  AAA gate requires of every theme.
+- jspassgen-site: the jspassgen.com layouts as a site-tier theme, built
+  the same way. It is a separate design from the `jspassgen` gallery
+  theme.
+- audioanalyser: the audioanalyser.pro layouts as a site-tier theme,
+  built the same way, with the site's sixteen pages in English and
+  French. Its dark-mode Display P3 tokens gain about a tenth more chroma
+  rather than a fifth, which would leave the P3 gamut.
+- kyberlib: the kyberlib.com layouts as a site-tier theme, built the
+  same way, with the site's seventeen pages in English and French. Its
+  P3 tokens follow the same rule: a fifth more chroma in light mode, a
+  tenth in dark mode.
+- rustlogs: the rustlogs.com layouts as a site-tier theme, built the
+  same way, with the site's seventeen pages in English and French. Its
+  P3 tokens gain about a fifth more chroma, a little less for the
+  light accent and its hover, which would otherwise leave the gamut.
+- vrdlib: the vrdlib.com layouts as a site-tier theme, built the same
+  way, with the site's seventeen pages in English and French. Its P3
+  tokens gain a fifth more chroma in light mode and about a tenth in
+  dark mode, where a fifth would leave the gamut.
+- crypto-service: the crypto-service.co layouts as a site-tier theme.
+  It is the PRISM design as pain001.com uses it, with the site's own
+  additions and its thirty pages, in English only because the site has
+  no other locale. It takes the gallery's mode control, and its tables
+  scroll inside their wrapper on a phone; the site carries both.
+
 ### Changed
 
-- CI builds the themes against ssg 0.0.76 (was 0.0.72), whose code
-  highlighting uses its own AAA token palette.
-- Dependencies: cargo-binstall 1.27.0 in the build workflow, and
-  @playwright/test 1.65.1 and axe-core 4.14.1 in `tests/responsive`
-  (Dependabot #60 and #61).
+- CI builds the themes against ssg 0.0.77 (was 0.0.72), the latest
+  release; 0.0.76's code highlighting uses its own AAA token palette.
+- Dependencies: cargo-binstall 1.29.0 in the build workflow, CodeQL
+  actions 4.39.5, actions/setup-node 7.2.0, and @playwright/test 1.65.1,
+  axe-core 4.14.1 and @axe-core/playwright 4.14.1 in `tests/responsive`
+  (Dependabot #60, #61, #62, #65 and #67).
 
 ### Fixed
 
+- jspassgen: the header no longer shifts the page on load (CLS 0.028,
+  now 0). `theme-init.js` was the only theme script loaded with `defer`,
+  so the `no-js` header, with its navigation laid out as an open row,
+  painted first and collapsed behind the menu button once the script ran.
+  It now runs before first paint, as in every other theme, which also
+  stops a saved dark mode flashing light. Lighthouse CI began failing on
+  it with a newer Chrome; the shift was already there at `07dba63`.
+- Responsive audit: a control inside a closed `<details>` is not
+  measured. Chrome keeps its layout boxes but never paints it, and they
+  sat over the next summary, which read as an overlap.
+- validate.py no longer requires a site theme to ship
+  `_layouts/skeletonic.min.css`. The Skeletonic core is the gallery
+  archetypes' shared base and is only checked on them; a site theme
+  ships its own design system, so the rule asked for a file nothing
+  loads.
+- jspassgen: without JavaScript the header links sat in one row beside
+  the brand and ran past a 320px screen (WCAG 1.4.10); below 62rem they
+  now take a row of their own and wrap.
 - sebastienrousseau: the home credentials line counts packages with a
   `packages_published` KPI span, filled at build time like the numbers
   rail; it said "179 open-source packages" as plain text while the rail
@@ -28,6 +81,22 @@ step by 0.0.1 per release. The full notes for each release live in
   returns 404. The papers page states the new file's size, 18.7 MB.
 - sebastienrousseau: two or more buttons in a feature card wrap as a row
   with a 12px gap; on a phone they stacked with no space between them.
+- Every theme with a `.section` rule (21 of them): the rule no longer
+  reaches inside code blocks. The highlighter names brackets
+  `punctuation section`, so each `(`, `)` and `{` took the section's
+  vertical padding and its box covered the tokens on nearby lines.
+  Nothing moved on screen, but axe could not measure the covered text
+  and pa11y failed the jspassgen-site documentation pages. The selector
+  is now `.section:where(:not(pre *))`, with the same specificity.
+- Deploy: every theme's `.well-known/` folder (mcp.json, ai-plugin.json,
+  security.txt) is published. The build artifact left hidden files out,
+  so these returned 404 on the live site while `llms.txt` was served.
+  The generator's working folders (.ssg, .ssg-cache, .meta) stay out.
+- Responsive audit: a link wrapped in `<strong>` or `<em>` inside a
+  sentence counts as inline for WCAG 2.5.8; only its direct parent was
+  checked, so it was measured as a standalone target.
+- CI: the focus suite runs as three jobs (`AAA_PART`); with the two new
+  themes it ran past the 120-minute job limit as one.
 
 ## [0.0.8] - Unreleased
 

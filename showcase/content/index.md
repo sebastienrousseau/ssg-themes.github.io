@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: twenty-six gated themes for Static Site Generator"
-description: "Twenty-six distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau"
+title: "SSG Themes: thirty-three gated themes for Static Site Generator"
+description: "Thirty-three distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Twenty-six themes. One architecture. Every claim gated."
-lead: "Twenty-six themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Thirty-three themes. One architecture. Every claim gated."
+lead: "Thirty-three themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -572,6 +572,146 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="sebastienrousseau/images/card.webp" srcset="sebastienrousseau/images/card.webp 640w, sebastienrousseau/images/tn.webp 900w, sebastienrousseau/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Sebastienrousseau theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="corrallib">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Corrallib</h3>
+          <p class="tile-subhead">A live product site as a theme. The corrallib.com layouts for an open-source CLI and MCP server, extracted from the site and kept byte for byte in step with it.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="corrallib/" aria-label="View demo: Corrallib">View demo</a>
+          <a class="button button-secondary" href="downloads/corrallib.zip" aria-label="Download .zip: Corrallib" download>.zip</a>
+          <a class="button button-secondary" href="downloads/corrallib.tar.gz" aria-label="Download .tar.gz: Corrallib" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="corrallib/images/card.webp" srcset="corrallib/images/card.webp 640w, corrallib/images/tn.webp 900w, corrallib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Corrallib theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="jspassgen-site">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>jspassgen.com</h3>
+          <p class="tile-subhead">A live product site as a theme. The jspassgen.com layouts for a Node.js password and passphrase generator, extracted from the site and kept in step with it by a CI check.</p>
+          <p class="tile-callout">3 layouts · Product page, documentation pages, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="jspassgen-site/" aria-label="View demo: jspassgen.com">View demo</a>
+          <a class="button button-secondary" href="downloads/jspassgen-site.zip" aria-label="Download .zip: jspassgen.com" download>.zip</a>
+          <a class="button button-secondary" href="downloads/jspassgen-site.tar.gz" aria-label="Download .tar.gz: jspassgen.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="jspassgen-site/images/card.webp" srcset="jspassgen-site/images/card.webp 640w, jspassgen-site/images/tn.webp 900w, jspassgen-site/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the jspassgen.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="audioanalyser">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>audioanalyser.pro</h3>
+          <p class="tile-subhead">A live product site as a theme. The audioanalyser.pro layouts for a Python speech-to-text and text analysis tool, extracted from the site and kept in step with it by a CI check.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="audioanalyser/" aria-label="View demo: audioanalyser.pro">View demo</a>
+          <a class="button button-secondary" href="downloads/audioanalyser.zip" aria-label="Download .zip: audioanalyser.pro" download>.zip</a>
+          <a class="button button-secondary" href="downloads/audioanalyser.tar.gz" aria-label="Download .tar.gz: audioanalyser.pro" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="audioanalyser/images/card.webp" srcset="audioanalyser/images/card.webp 640w, audioanalyser/images/tn.webp 900w, audioanalyser/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the audioanalyser.pro theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="kyberlib">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>kyberlib.com</h3>
+          <p class="tile-subhead">A live product site as a theme. The kyberlib.com layouts for a pure-Rust FIPS 203 ML-KEM library, extracted from the site and kept in step with it by a CI check.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="kyberlib/" aria-label="View demo: kyberlib.com">View demo</a>
+          <a class="button button-secondary" href="downloads/kyberlib.zip" aria-label="Download .zip: kyberlib.com" download>.zip</a>
+          <a class="button button-secondary" href="downloads/kyberlib.tar.gz" aria-label="Download .tar.gz: kyberlib.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="kyberlib/images/card.webp" srcset="kyberlib/images/card.webp 640w, kyberlib/images/tn.webp 900w, kyberlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the kyberlib.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="rustlogs">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>rustlogs.com</h3>
+          <p class="tile-subhead">A live product site as a theme. The rustlogs.com layouts for rlg, a structured logging library for Rust, extracted from the site and kept in step with it by a CI check.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="rustlogs/" aria-label="View demo: rustlogs.com">View demo</a>
+          <a class="button button-secondary" href="downloads/rustlogs.zip" aria-label="Download .zip: rustlogs.com" download>.zip</a>
+          <a class="button button-secondary" href="downloads/rustlogs.tar.gz" aria-label="Download .tar.gz: rustlogs.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="rustlogs/images/card.webp" srcset="rustlogs/images/card.webp 640w, rustlogs/images/tn.webp 900w, rustlogs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the rustlogs.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="vrdlib">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>vrdlib.com</h3>
+          <p class="tile-subhead">A live product site as a theme. The vrdlib.com layouts for vrd, a random number generator library for Rust, extracted from the site and kept in step with it by a CI check.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="vrdlib/" aria-label="View demo: vrdlib.com">View demo</a>
+          <a class="button button-secondary" href="downloads/vrdlib.zip" aria-label="Download .zip: vrdlib.com" download>.zip</a>
+          <a class="button button-secondary" href="downloads/vrdlib.tar.gz" aria-label="Download .tar.gz: vrdlib.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="vrdlib/images/card.webp" srcset="vrdlib/images/card.webp 640w, vrdlib/images/tn.webp 900w, vrdlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the vrdlib.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="crypto-service">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>crypto-service.co</h3>
+          <p class="tile-subhead">A live product site as a theme. The crypto-service.co layouts for Crypto Service Suite, a self-hosted post-quantum cryptography toolkit, on the PRISM design, extracted from the site and kept in step with it by a CI check. English only, as the site is.</p>
+          <p class="tile-callout">3 layouts · Product page, white papers and comparisons, mega-menu navigation</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="crypto-service/" aria-label="View demo: crypto-service.co">View demo</a>
+          <a class="button button-secondary" href="downloads/crypto-service.zip" aria-label="Download .zip: crypto-service.co" download>.zip</a>
+          <a class="button button-secondary" href="downloads/crypto-service.tar.gz" aria-label="Download .tar.gz: crypto-service.co" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="crypto-service/images/card.webp" srcset="crypto-service/images/card.webp 640w, crypto-service/images/tn.webp 900w, crypto-service/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the crypto-service.co theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

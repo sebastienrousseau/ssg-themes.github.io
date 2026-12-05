@@ -85,6 +85,11 @@ function setup() {
     const s = getComputedStyle(el);
     if (s.display === 'none' || s.visibility === 'hidden' || s.opacity === '0')
       return false;
+    // The answer of a closed <details> keeps its layout boxes (Chrome lays
+    // the hidden slot out under content-visibility: hidden) but is never
+    // painted, so a link in it cannot be tapped. Its boxes sit over the
+    // next summary, which read as an overlap.
+    if (!el.checkVisibility()) return false;
     const r = el.getBoundingClientRect();
     return r.width > 0 && r.height > 0;
   };
@@ -201,9 +206,17 @@ function checkTargets() {
 
   const inlineInSentence = (el, cs) => {
     if (el.tagName !== 'A' || cs.display !== 'inline') return false;
-    const parent = el.parentElement;
-    if (!parent) return false;
     const own = (el.textContent || '').trim();
+    // Look past inline wrappers that hold only the link, such as
+    // <strong><a>...</a></strong> in a sentence: the sentence is the
+    // first ancestor with text of its own, or a block, whichever is first.
+    let parent = el.parentElement;
+    while (parent && parent.parentElement
+      && getComputedStyle(parent).display === 'inline'
+      && (parent.textContent || '').trim() === own) {
+      parent = parent.parentElement;
+    }
+    if (!parent) return false;
     const around = (parent.textContent || '').trim();
     return around.length > own.length + 1;
   };

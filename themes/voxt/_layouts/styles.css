@@ -760,7 +760,7 @@ body {
 }
 
 /* --- Section Structure --- */
-.section {
+.section:where(:not(pre *)) {
   padding: 4.5rem 0;
   border-top: 1px solid var(--border);
 }

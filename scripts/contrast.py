@@ -139,7 +139,8 @@ THEMES = (
     "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
     "quill", "curio", "passmcp", "jspassgen", "signal", "stablo", "steward",
-    "velocity", "visage", "vista",
+    "velocity", "visage", "vista", "corrallib", "jspassgen-site",
+    "audioanalyser", "kyberlib", "rustlogs", "vrdlib", "crypto-service",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the

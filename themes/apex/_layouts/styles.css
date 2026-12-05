@@ -346,7 +346,7 @@
     gap: var(--space-s);
   }
 
-  .section {
+  .section:where(:not(pre *)) {
     padding-block: var(--space-xl);
   }
 
