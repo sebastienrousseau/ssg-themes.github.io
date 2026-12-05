@@ -42,18 +42,47 @@ step by 0.0.1 per release. The full notes for each release live in
   additions and its thirty pages, in English only because the site has
   no other locale. It takes the gallery's mode control, and its tables
   scroll inside their wrapper on a phone; the site carries both.
+- pain001: the pain001.com layouts as a site-tier theme: PRISM as the
+  site defines it, with its demo, comparison, bank-evidence and contact
+  layouts, its English pages, and a short page for each page the site
+  generates at build time (message specifications, the example corpus,
+  its other languages) that links to the live one. Its gallery run found
+  standalone links under 44px, code blocks wider than a phone and an
+  empty tab stop on the demo page, fixed in the layouts and so on the
+  site. It keeps the site's SVG mode control, because the site's own
+  gate rejects emoji in CSS `content`. Its layouts build the Contents
+  rail the site adds after its build, and its tick marks, run-panel
+  glow, select chevrons and figure reveal changed on the site so that
+  axe can measure every text run: pa11y passes all 34 of its pages.
 
 ### Changed
 
+- The modes suite checks what the colour-mode control does, not how it
+  is drawn: three states in order, an accessible name that carries the
+  announced state, a 44px target, a choice that survives a reload, and
+  the canvas each mode gives. It no longer requires Voxt's emoji glyphs
+  and exact colours, which failed pain001's SVG control while it worked.
+  A self-test runs it on a fixture control broken six ways.
 - CI builds the themes against ssg 0.0.77 (was 0.0.72), the latest
   release; 0.0.76's code highlighting uses its own AAA token palette.
 - Dependencies: cargo-binstall 1.29.0 in the build workflow, CodeQL
   actions 4.39.5, actions/setup-node 7.2.0, and @playwright/test 1.65.1,
   axe-core 4.14.1 and @axe-core/playwright 4.14.1 in `tests/responsive`
   (Dependabot #60, #61, #62, #65 and #67).
+- kyberlib: the home page's "In numbers" block is recounted at
+  kyberlib 0.0.21, the latest release. The four figures are unchanged.
 
 ### Fixed
 
+- The "All N themes" return pill sits in the page flow after each theme
+  demo instead of fixed to the bottom-left corner, where it covered a
+  theme's own sticky or fixed content (pain001's section menu at
+  1024x768). It is the last stop of the keyboard order.
+- cipher: the home page sends 50885 bytes, 315 under the 50 KiB budget
+  it had come within 4 bytes of. `main.js` loses `dockSearchButton()`
+  and `styles.css` its `[data-ssg-search]` rule: ssg 0.0.77 puts its
+  search button in the header slot at build time, so no built page has
+  a slot left for either to act on.
 - jspassgen: the header no longer shifts the page on load (CLS 0.028,
   now 0). `theme-init.js` was the only theme script loaded with `defer`,
   so the `no-js` header, with its navigation laid out as an open row,

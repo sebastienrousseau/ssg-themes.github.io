@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: thirty-three gated themes for Static Site Generator"
-description: "Thirty-three distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service"
+title: "SSG Themes: thirty-four gated themes for Static Site Generator"
+description: "Thirty-four distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Thirty-three themes. One architecture. Every claim gated."
-lead: "Thirty-three themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Thirty-four themes. One architecture. Every claim gated."
+lead: "Thirty-four themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -81,7 +81,7 @@ stat_thirdparty: "third-party requests, on every page"
           <p class="eyebrow">Publication</p>
           <h3>Atlas</h3>
           <p class="tile-subhead">Editorial and knowledge hubs. A serif reading column at a 72-character measure, with a forest-green accent.</p>
-          <p class="tile-callout">8 layouts · Research, essays, reference</p>
+          <p class="tile-callout">7 layouts · Research, essays, reference</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="atlas/" aria-label="View demo: Atlas">View demo</a>
@@ -712,6 +712,25 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="crypto-service/images/card.webp" srcset="crypto-service/images/card.webp 640w, crypto-service/images/tn.webp 900w, crypto-service/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the crypto-service.co theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    <article class="tile-wrapper theme-dark" data-tile-id="pain001">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>pain001.com</h3>
+          <p class="tile-subhead">A live product site as a theme. The pain001.com layouts for Pain001, an open-source ISO 20022 payment initiation suite, on the PRISM design, extracted from the site and kept in step with it by a CI check. The demo carries its English pages.</p>
+          <p class="tile-callout">7 layouts · Product page, browser demo, comparison, bank evidence, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="pain001/" aria-label="View demo: pain001.com">View demo</a>
+          <a class="button button-secondary" href="downloads/pain001.zip" aria-label="Download .zip: pain001.com" download>.zip</a>
+          <a class="button button-secondary" href="downloads/pain001.tar.gz" aria-label="Download .tar.gz: pain001.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="pain001/images/card.webp" srcset="pain001/images/card.webp 640w, pain001/images/tn.webp 900w, pain001/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the pain001.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

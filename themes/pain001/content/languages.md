@@ -1,0 +1,126 @@
+---
+author: "contact@pain001.com (Sebastien Rousseau)"
+banner_alt: "An index of Pain001 overview pages in 34 languages, from French and Japanese to Arabic and Yoruba."
+banner_height: 500
+banner_width: 1200
+banner: "https://pain001.com/og/pain001-card.jpg"
+cdn: "https://pain001.com"
+changefreq: "monthly"
+charset: utf-8
+cname: pain001.com
+copyright: "© 2023 - 2026 Sebastien Rousseau. Dual Apache-2.0 / MIT."
+date: "2026-07-26T08:00:00+00:00"
+description: "The Pain001 overview (validation pipeline, structured-address requirement, quickstart) in 34 languages, from Deutsch and 日本語 to العربية, with hreflang and RTL."
+download: "https://pypi.org/project/pain001/"
+format-detection: telephone=no
+hreflang: en
+icon: "img/pain001.svg"
+id: "https://example.com/pain001/languages/"
+image_alt: "A question-and-answer session on ISO 20022 payment file generation, covering the questions treasury, operations, engineering, and audit teams actually ask."
+image_height: 120
+image_width: 120
+image: "https://pain001.com/img/pain001.svg"
+keywords: "pain001 languages, ISO 20022 deutsch, ISO 20022 français, ISO 20022 español, ISO 20022 日本語, ISO 20022 中文, pain.001 translation"
+language: en-GB
+layout: page
+locale: en_GB
+logo_alt: "Pain001 Logo"
+logo_height: 36
+logo_width: 36
+logo: "https://pain001.com/img/pain001.svg"
+menu: active
+name: Pain001
+permalink: "https://example.com/pain001/languages/"
+rating: general
+referrer: no-referrer
+revisit-after: "7 days"
+robots: "index, follow"
+short_name: pain001
+subtitle: "The overview in 34 languages. Full documentation remains in English, and translation corrections are welcome."
+theme_color: "#0b0e14"
+title: "Pain001 in 34 Languages"
+url: "https://example.com/pain001/languages/"
+viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
+atom_link: "https://pain001.com/languages/rss.xml"
+category: Technology
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG) (version 0.0.77)"
+item_description: "The Pain001 overview (validation pipeline, structured-address requirement, quickstart) in 34 languages, from Deutsch and 日本語 to العربية, with hreflang and RTL."
+item_guid: "https://pain001.com/languages/rss.xml"
+item_link: "https://pain001.com/languages/rss.xml"
+item_pub_date: "Sun, 26 Jul 2026 08:00:00 +0000"
+item_title: "Pain001 in 34 Languages"
+last_build_date: "Sun, 26 Jul 2026 08:00:00 +0000"
+managing_editor: "contact@pain001.com (Sebastien Rousseau)"
+pub_date: "Sun, 26 Jul 2026 08:00:00 +0000"
+ttl: 60
+type: website
+webmaster: contact@pain001.com
+apple_mobile_web_app_orientations: portrait
+apple_touch_icon_sizes: 192x192
+apple-mobile-web-app-capable: yes
+apple-mobile-web-app-status-bar-inset: black
+apple-mobile-web-app-status-bar-style: black-translucent
+apple-mobile-web-app-title: "Pain001 in 34 Languages"
+apple-touch-fullscreen: yes
+msapplication-navbutton-color: "rgb(2, 132, 199)"
+twitter_card: summary_large_image
+twitter_creator: "@wwdseb"
+twitter_description: "The Pain001 overview (validation pipeline, structured-address requirement, quickstart) in 34 languages, from Deutsch and 日本語 to العربية, with hreflang and RTL."
+twitter_image: "https://pain001.com/og/pain001-card.jpg"
+twitter_image_alt: "Pain001 Logo"
+twitter_site: "@wwdseb"
+twitter_title: "Pain001 in 34 Languages"
+twitter_url: "https://pain001.com/languages/"
+author_website: "https://sebastienrousseau.com"
+author_twitter: "@wwdseb"
+author_location: "London, UK"
+thanks: "Thank you for using Pain001 Suite!"
+site_last_updated: 2026-07-26
+site_standards: "ISO 20022, WCAG 2.2 AAA, SWIFT CBPR+, W3C HTML5, CSS3, RSS, Atom, JSON-LD"
+site_components: "Pain001 Core, pain001-mcp, pain001-lsp, loader-mt101, loader-xlsx"
+site_software: "Static Site Generator (SSG), Python 3.12, Rust, FastMCP, PyGLS"
+eyebrow: "Languages"
+excerpt: "An index of the 34 localized Pain001 overview pages, each covering the validation pipeline, the CBPR+ structured-address requirement, and the quickstart, with correct lang metadata, right-to-left rendering where required, and a complete reciprocal hreflang cluster."
+last_reviewed: "2026-07-26"
+
+---
+
+The Pain001 overview is available in **34 languages besides English**. It covers what the suite does, the three-layer validation pipeline, the structured-address requirement, and how to start. Full documentation remains in [English](/).
+
+- <a href="https://pain001.com/ar/" hreflang="ar" lang="ar">العربية</a>
+- <a href="https://pain001.com/bn/" hreflang="bn" lang="bn">বাংলা</a>
+- <a href="https://pain001.com/cs/" hreflang="cs" lang="cs">Čeština</a>
+- <a href="/de/" hreflang="de" lang="de">Deutsch</a>
+- <a href="https://pain001.com/el/" hreflang="el" lang="el">Ελληνικά</a>
+- <a href="/es/" hreflang="es" lang="es">Español</a>
+- <a href="https://pain001.com/fa/" hreflang="fa" lang="fa">فارسی</a>
+- <a href="https://pain001.com/fil/" hreflang="fil" lang="fil">Filipino</a>
+- <a href="/fr/" hreflang="fr" lang="fr">Français</a>
+- <a href="https://pain001.com/ha/" hreflang="ha" lang="ha">Hausa</a>
+- <a href="https://pain001.com/he/" hreflang="he" lang="he">עברית</a>
+- <a href="https://pain001.com/hi/" hreflang="hi" lang="hi">हिन्दी</a>
+- <a href="https://pain001.com/hu/" hreflang="hu" lang="hu">Magyar</a>
+- <a href="https://pain001.com/id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+- <a href="/it/" hreflang="it" lang="it">Italiano</a>
+- <a href="https://pain001.com/ja/" hreflang="ja" lang="ja">日本語</a>
+- <a href="https://pain001.com/ko/" hreflang="ko" lang="ko">한국어</a>
+- <a href="https://pain001.com/mr/" hreflang="mr" lang="mr">मराठी</a>
+- <a href="https://pain001.com/ms/" hreflang="ms" lang="ms">Bahasa Melayu</a>
+- <a href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+- <a href="https://pain001.com/pl/" hreflang="pl" lang="pl">Polski</a>
+- <a href="https://pain001.com/pt-br/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+- <a href="https://pain001.com/ro/" hreflang="ro" lang="ro">Română</a>
+- <a href="https://pain001.com/ru/" hreflang="ru" lang="ru">Русский</a>
+- <a href="https://pain001.com/sv/" hreflang="sv" lang="sv">Svenska</a>
+- <a href="https://pain001.com/ta/" hreflang="ta" lang="ta">தமிழ்</a>
+- <a href="https://pain001.com/te/" hreflang="te" lang="te">తెలుగు</a>
+- <a href="https://pain001.com/th/" hreflang="th" lang="th">ไทย</a>
+- <a href="https://pain001.com/tr/" hreflang="tr" lang="tr">Türkçe</a>
+- <a href="https://pain001.com/uk/" hreflang="uk" lang="uk">Українська</a>
+- <a href="https://pain001.com/vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+- <a href="https://pain001.com/yo/" hreflang="yo" lang="yo">Yorùbá</a>
+- <a href="https://pain001.com/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+- <a href="https://pain001.com/zh-hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+
+Each page carries correct `lang` metadata, right-to-left rendering where the language requires it, and a complete reciprocal hreflang cluster so search engines serve readers the right language. Spot a translation that reads wrongly? [Corrections are welcome](https://github.com/sebastienrousseau/pain001.github.io/issues), because payment terminology deserves native precision.

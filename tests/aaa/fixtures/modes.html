@@ -1,0 +1,52 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- Fixture for modes-selftest.mjs: a three-state colour-mode control in
+     the gallery's #mode-toggle / #mode-state contract. ?defect=<name>
+     breaks it in one way; the self-test expects the modes suite to report
+     every broken variant and nothing on the sound one. -->
+<html lang="en">
+<head><meta charset="utf-8"><title>Modes fixture</title>
+<script>
+  // theme-init: apply the stored choice before first paint.
+  var defect = new URLSearchParams(location.search).get('defect') || '';
+  var stored = localStorage.getItem('fixture-mode');
+  if (stored && stored !== 'system') document.documentElement.setAttribute('data-theme', stored);
+  if (defect) document.documentElement.classList.add('defect-' + defect);
+</script>
+<style>
+  :root { --bg: #ffffff; --ink: #111111; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg: #111111; --ink: #eeeeee; } }
+  :root[data-theme="dark"]:not(.defect-no-scheme) { --bg: #111111; --ink: #eeeeee; }
+  body { margin: 0; padding: 1rem; background: var(--bg); color: var(--ink); font: 16px/1.5 sans-serif; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .theme-toggle { min-width: 44px; min-height: 44px; border: 1px solid currentColor; background: none; color: inherit; }
+  .defect-small .theme-toggle { min-width: 24px; min-height: 24px; padding: 0; }
+  .theme-icon::before { content: "\25D0"; }
+</style>
+</head>
+<body><main><h1>Modes fixture</h1>
+<button class="theme-toggle" id="mode-toggle" type="button"><span class="visually-hidden" id="mode-label">Colour theme:</span> <span class="visually-hidden" id="mode-state">System</span><span class="theme-icon" aria-hidden="true"></span></button>
+</main>
+<script>
+  var button = document.getElementById('mode-toggle');
+  var state = document.getElementById('mode-state');
+  var label = document.getElementById('mode-label');
+  if (defect === 'no-name') {
+    // The words move out of the button: it is announced as "button".
+    label.remove();
+    document.querySelector('main').appendChild(state);
+  }
+  var order = defect === 'two-states' ? ['system', 'dark'] : ['system', 'light', 'dark'];
+  var names = { system: 'System', light: 'Light', dark: 'Dark' };
+  var current = localStorage.getItem('fixture-mode') || 'system';
+  var show = function (mode) { if (defect !== 'stale-state') state.textContent = names[mode]; };
+  show(current);
+  button.addEventListener('click', function () {
+    current = order[(order.indexOf(current) + 1) % order.length];
+    if (current === 'system') document.documentElement.removeAttribute('data-theme');
+    else document.documentElement.setAttribute('data-theme', current);
+    if (defect !== 'no-persist') localStorage.setItem('fixture-mode', current);
+    show(current);
+  });
+</script>
+</body></html>

@@ -17,6 +17,9 @@
  *   ink      the primary heading colour differs between light and dark
  *   honours  an explicit data-theme="light" on a dark-preferring OS wins,
  *            and vice versa, since that is the whole point of the attribute
+ *   control  the visible toggle steps through the three modes and delivers
+ *            each one; modes-control.mjs says what that means, and
+ *            modes-selftest.mjs proves it reports a broken control
  *
  * Deliberately not asserted: which colours. A dark-first theme is free to
  * be dark; it is not free to be identical in both modes.
@@ -24,6 +27,7 @@
 import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
 import { readdirSync, statSync } from 'node:fs';
+import { exerciseControl, readCanvases } from './modes-control.mjs';
 import { join } from 'node:path';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8732';
@@ -40,52 +44,6 @@ const read = async (page) =>
     return { canvas, ink: getComputedStyle(h).color };
   });
 
-const readControl = async (page) =>
-  page.evaluate(() => {
-    const button = document.getElementById('mode-toggle');
-    const icon = button?.querySelector('.theme-icon');
-    if (!button || !icon) return null;
-    const style = getComputedStyle(button);
-    const pseudo = getComputedStyle(icon, '::before').content.replace(/^['"]|['"]$/g, '');
-    return {
-      className: button.className,
-      width: style.width,
-      height: style.height,
-      minWidth: style.minWidth,
-      minHeight: style.minHeight,
-      borderRadius: style.borderRadius,
-      borderWidth: style.borderWidth,
-      borderColor: style.borderColor,
-      background: style.backgroundColor,
-      pseudo
-    };
-  });
-
-const assertVoxtControl = (site, mode, control, fails) => {
-  if (!control) {
-    fails.push(`${site}: ${mode} is missing Voxt's #mode-toggle.theme-toggle / .theme-icon contract`);
-    return;
-  }
-  const expected = mode === 'dark'
-    ? { borderColor: 'rgb(93, 99, 117)', background: 'rgb(21, 25, 40)', pseudo: '🌙' }
-    : { borderColor: 'rgb(135, 141, 155)', background: 'rgb(243, 244, 246)', pseudo: mode === 'light' ? '☀️' : '🖥️' };
-  const exact = {
-    className: 'theme-toggle',
-    width: '44px',
-    height: '44px',
-    minWidth: '44px',
-    minHeight: '44px',
-    borderRadius: '50%',
-    borderWidth: '1px',
-    ...expected
-  };
-  for (const [property, wanted] of Object.entries(exact)) {
-    if (control[property] !== wanted) {
-      fails.push(`${site}: ${mode} control ${property} expected ${wanted}, got ${control[property]}`);
-    }
-  }
-};
-
 const browser = await chromium.launch(HERMETIC);
 const fails = [];
 let checked = 0;
@@ -100,35 +58,14 @@ for (const site of SITES) {
 
     // Exercise the real control once per site. A previous showcase build had
     // perfectly valid dark tokens but an obsolete button id, so direct DOM
-    // forcing passed while the visible toggle did absolutely nothing.
+    // forcing passed while the visible toggle did absolutely nothing. What
+    // is checked is behaviour (modes-control.mjs): three states, a name that
+    // carries the state, a 44px target, a persisted choice and the canvas
+    // each mode gives. How a theme draws its glyphs is its own business.
     if (scheme === 'light') {
-      const mode = page.locator('#mode-toggle');
-      const state = page.locator('#mode-state');
-      if (await mode.count() !== 1 || await state.count() !== 1) {
-        fails.push(`${site.name}: missing the #mode-toggle / #mode-state control contract`);
-      } else {
-        assertVoxtControl(site.name, 'system', await readControl(page), fails);
-        const actual = [];
-        for (let click = 0; click < 3; click++) {
-          await mode.click();
-          const clicked = await page.evaluate(() => ({
-            attr: document.documentElement.getAttribute('data-theme') || 'system',
-            state: document.getElementById('mode-state')?.textContent.trim() || ''
-          }));
-          assertVoxtControl(site.name, clicked.attr, await readControl(page), fails);
-          await page.reload({ waitUntil: 'domcontentloaded' });
-          clicked.persisted = await page.evaluate(() =>
-            document.documentElement.getAttribute('data-theme') || 'system');
-          actual.push(clicked);
-        }
-        const expected = ['light', 'dark', 'system'];
-        for (let i = 0; i < expected.length; i++) {
-          if (actual[i].attr !== expected[i] || actual[i].persisted !== expected[i]) {
-            fails.push(`${site.name}: click ${i + 1} expected ${expected[i]}, got attribute=${actual[i].attr}, after reload=${actual[i].persisted}`);
-          }
-          if (!actual[i].state) fails.push(`${site.name}: click ${i + 1} leaves the accessible mode state empty`);
-        }
-      }
+      const canvas = await readCanvases(browser, `${BASE}${site.path}`);
+      fails.push(...await exerciseControl(page, site.name, canvas, 'light'));
+      await page.goto(`${BASE}${site.path}`, { waitUntil: 'domcontentloaded' });
     }
 
     // The attribute must beat the OS preference in both directions.

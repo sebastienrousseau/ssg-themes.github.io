@@ -1,0 +1,33 @@
+# Site theme of pain001.com, extracted from the site's own _layouts/ and
+# _posts/ (the English pages its header and footer link to, and stubs
+# for the pages the site generates at build time). base_url is
+# overridden by scripts/build.sh for the gallery.
+site_name = "pain001"
+site_title = "Pain001: ISO 20022 Payment Initiation Suite"
+site_description = "Open-source ISO 20022 pain.001 payment initiation suite: Python library, CLI, REST API, MCP server for AI agents, LSP server, and SWIFT MT101 / Excel loaders."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/pain001/content"
+template_dir = "themes/pain001/_layouts"
+output_dir = "public/pain001"
+
+# The gallery publishes the generator's agent files for every demo
+# (scripts/audit.sh asserts them). pain001.com publishes none of
+# agents.txt, ai-plugin.json and mcp.json (its agent entry points are
+# llms.txt and llms-full.txt), and this file does not replace its ssg.toml.
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+# The page bodies carry raw HTML, which the markdownlint gate reads as
+# Markdown and reports every absolute href as a bare URL (MD034). Links
+# are checked on the built HTML instead.
+[audit.disabled]
+gates = ["markdownlint"]
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: trente-trois thèmes contrôlés pour Static Site Generator"
-description: "Trente-trois thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service"
+title: "SSG Themes: trente-quatre thèmes contrôlés pour Static Site Generator"
+description: "Trente-quatre thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Trente-trois thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Trente-trois thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Trente-quatre thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Trente-quatre thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -81,7 +81,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
           <p class="eyebrow">Publication</p>
           <h3>Atlas</h3>
           <p class="tile-subhead">Pôles éditoriaux et de connaissance. Une colonne de lecture en serif sur une justification de 72 caractères, accent vert forêt.</p>
-          <p class="tile-callout">8 gabarits · Recherche, essais, référence</p>
+          <p class="tile-callout">7 gabarits · Recherche, essais, référence</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="../atlas/fr/" aria-label="Voir la démo : Atlas">Voir la démo</a>
@@ -712,6 +712,25 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../crypto-service/images/card.webp" srcset="../crypto-service/images/card.webp 640w, ../crypto-service/images/tn.webp 900w, ../crypto-service/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème crypto-service.co." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    <article class="tile-wrapper theme-dark" data-tile-id="pain001">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>pain001.com</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de pain001.com pour Pain001, une suite open source d’initiation de paiements ISO 20022, sur le design PRISM, extraits du site et tenus identiques par un contrôle en CI. La démo reprend ses pages en anglais.</p>
+          <p class="tile-callout">7 gabarits · Page produit, démo dans le navigateur, comparatif, dossier pour les banques, formulaire de contact</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../pain001/" aria-label="Voir la démo (en anglais) : pain001.com" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/pain001.zip" aria-label="Télécharger .zip : pain001.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/pain001.tar.gz" aria-label="Télécharger .tar.gz : pain001.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../pain001/images/card.webp" srcset="../pain001/images/card.webp 640w, ../pain001/images/tn.webp 900w, ../pain001/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème pain001.com." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
