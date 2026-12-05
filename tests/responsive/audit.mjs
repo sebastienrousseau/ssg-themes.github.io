@@ -85,6 +85,11 @@ function setup() {
     const s = getComputedStyle(el);
     if (s.display === 'none' || s.visibility === 'hidden' || s.opacity === '0')
       return false;
+    // The answer of a closed <details> keeps its layout boxes (Chrome lays
+    // the hidden slot out under content-visibility: hidden) but is never
+    // painted, so a link in it cannot be tapped. Its boxes sit over the
+    // next summary, which read as an overlap.
+    if (!el.checkVisibility()) return false;
     const r = el.getBoundingClientRect();
     return r.width > 0 && r.height > 0;
   };

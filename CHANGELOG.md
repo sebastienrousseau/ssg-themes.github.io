@@ -48,6 +48,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- Responsive audit: a control inside a closed `<details>` is not
+  measured. Chrome keeps its layout boxes but never paints it, and they
+  sat over the next summary, which read as an overlap.
 - validate.py no longer requires a site theme to ship
   `_layouts/skeletonic.min.css`. The Skeletonic core is the gallery
   archetypes' shared base and is only checked on them; a site theme
