@@ -50,7 +50,10 @@ step by 0.0.1 per release. The full notes for each release live in
   standalone links under 44px, code blocks wider than a phone and an
   empty tab stop on the demo page, fixed in the layouts and so on the
   site. It keeps the site's SVG mode control, because the site's own
-  gate rejects emoji in CSS `content`.
+  gate rejects emoji in CSS `content`. Its layouts build the Contents
+  rail the site adds after its build, and its tick marks, run-panel
+  glow, select chevrons and figure reveal changed on the site so that
+  axe can measure every text run: pa11y passes all 34 of its pages.
 
 ### Changed
 
