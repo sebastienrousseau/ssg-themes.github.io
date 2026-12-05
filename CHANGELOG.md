@@ -54,6 +54,13 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- jspassgen: the header no longer shifts the page on load (CLS 0.028,
+  now 0). `theme-init.js` was the only theme script loaded with `defer`,
+  so the `no-js` header, with its navigation laid out as an open row,
+  painted first and collapsed behind the menu button once the script ran.
+  It now runs before first paint, as in every other theme, which also
+  stops a saved dark mode flashing light. Lighthouse CI began failing on
+  it with a newer Chrome; the shift was already there at `07dba63`.
 - Responsive audit: a control inside a closed `<details>` is not
   measured. Chrome keeps its layout boxes but never paints it, and they
   sat over the next summary, which read as an overlap.
