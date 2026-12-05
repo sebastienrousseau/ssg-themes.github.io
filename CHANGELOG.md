@@ -69,6 +69,8 @@ step by 0.0.1 per release. The full notes for each release live in
   actions 4.39.5, actions/setup-node 7.2.0, and @playwright/test 1.65.1,
   axe-core 4.14.1 and @axe-core/playwright 4.14.1 in `tests/responsive`
   (Dependabot #60, #61, #62, #65 and #67).
+- kyberlib: the home page's "In numbers" block is recounted at
+  kyberlib 0.0.21, the latest release. The four figures are unchanged.
 
 ### Fixed
 
@@ -76,6 +78,13 @@ step by 0.0.1 per release. The full notes for each release live in
   demo instead of fixed to the bottom-left corner, where it covered a
   theme's own sticky or fixed content (pain001's section menu at
   1024x768). It is the last stop of the keyboard order.
+- jspassgen: the header no longer shifts the page on load (CLS 0.028,
+  now 0). `theme-init.js` was the only theme script loaded with `defer`,
+  so the `no-js` header, with its navigation laid out as an open row,
+  painted first and collapsed behind the menu button once the script ran.
+  It now runs before first paint, as in every other theme, which also
+  stops a saved dark mode flashing light. Lighthouse CI began failing on
+  it with a newer Chrome; the shift was already there at `07dba63`.
 - Responsive audit: a control inside a closed `<details>` is not
   measured. Chrome keeps its layout boxes but never paints it, and they
   sat over the next summary, which read as an overlap.
