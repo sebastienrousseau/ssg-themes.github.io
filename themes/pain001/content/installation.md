@@ -14,7 +14,7 @@ description: "Install the Pain001 suite on Python 3.11+ via pip or Docker, add E
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/installation/"
 image_alt: "A clean terminal session installing Pain001 from PyPI and generating a first validated pain.001 file: three commands from zero to bank-ready."
 image_height: 120

@@ -14,7 +14,7 @@ description: "Pain001 against Prowide, python-sepaxml, SWIFT Translator, XMLdati
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/competitors-comparison/"
 image_alt: "A comparison matrix of ISO 20022 payment tooling: open-source libraries and commercial translators measured against the Pain001 suite, sources dated."
 image_height: 120

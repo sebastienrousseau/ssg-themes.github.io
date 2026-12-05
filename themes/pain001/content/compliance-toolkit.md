@@ -14,7 +14,7 @@ description: "An ISO 20022 compliance hub: current pain.001 guidance, regional r
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/compliance-toolkit/"
 image_alt: "Pain001 ISO 20022 compliance toolkit, validation workflow, and implementation resources."
 image_height: 120

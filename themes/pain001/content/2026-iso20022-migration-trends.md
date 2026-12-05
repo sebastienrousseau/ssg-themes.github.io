@@ -14,7 +14,7 @@ description: "ISO 20022 in September 2026, with primary sources: Swift's structu
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/2026-iso20022-migration-trends/"
 image_alt: "A timeline of global ISO 20022 payment-system milestones, with the deferred Swift structured-address requirement and the 2027 to 2028 schedule."
 image_height: 120

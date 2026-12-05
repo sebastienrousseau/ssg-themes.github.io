@@ -14,7 +14,7 @@ description: "What a rejected payment file costs, why structured data still matt
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: "en"
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/why/"
 image_alt: "A question-and-answer session on ISO 20022 payment file generation, covering the questions treasury, operations, engineering, and audit teams actually ask."
 image_height: 120

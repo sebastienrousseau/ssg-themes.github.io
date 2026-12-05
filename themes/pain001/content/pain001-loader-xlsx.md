@@ -14,7 +14,7 @@ description: "Read payment batches straight from .xlsx and .xlsm, with an IBAN g
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/pain001-loader-xlsx/"
 image_alt: "A spreadsheet of payment instructions flowing into validated ISO 20022 XML, with the IBAN column protected from Excel's silent numeric conversion."
 image_height: 120

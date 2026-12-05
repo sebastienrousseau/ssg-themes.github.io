@@ -14,7 +14,7 @@ description: "Turn your bank's usage guideline into a validated pain001 profile 
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/docs/bank-profiles/"
 image_alt: "Turn your bank's usage guideline into a validated pain001 profile in-house, without it leaving your network. Free and step by step, with the library's tools."
 image_height: 120

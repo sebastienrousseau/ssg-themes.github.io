@@ -14,7 +14,7 @@ description: "Parse legacy SWIFT MT101 messages into records that pass pain.001.
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/pain001-loader-mt101/"
 image_alt: "A legacy SWIFT MT101 message beside its regenerated ISO 20022 pain.001 XML, showing the migration path for the Swift Standards Release 2026 interbank relay decommission."
 image_height: 120

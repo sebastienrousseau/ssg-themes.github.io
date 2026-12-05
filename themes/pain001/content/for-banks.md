@@ -14,7 +14,7 @@ description: "Free, open source and run entirely on your own infrastructure. The
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/for-banks/"
 image_alt: "Free, open source and run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one download."
 image_height: 120

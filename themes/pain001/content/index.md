@@ -14,7 +14,7 @@ description: "Generate and validate ISO 20022 pain.001 and pain.008 XML against 
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/"
 image_alt: "A terminal rendering a validated ISO 20022 pain.001 payment file, as the Pain001 suite turns everyday spreadsheets and exports into bank-ready XML."
 image_height: 120

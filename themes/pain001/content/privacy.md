@@ -14,7 +14,7 @@ description: "This site sets no cookies and identifies nobody. Page views and a 
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/privacy/"
 image_alt: "A privacy statement page for pain001.com, a static site that counts page views and a few anonymous events without identifying anyone, documenting software that processes everything locally."
 image_height: 120

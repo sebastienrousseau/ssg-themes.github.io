@@ -14,7 +14,7 @@ description: "pain.001 is the ISO 20022 XML message a company sends its bank to 
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: "en"
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/pain-001/"
 image_alt: "The pain.001 message explained: what it is, how it is structured and which version to use."
 image_height: 120

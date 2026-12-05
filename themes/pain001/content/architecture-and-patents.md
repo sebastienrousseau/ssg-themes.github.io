@@ -14,7 +14,7 @@ description: "Zero-trust XML parsing, decimal-exact arithmetic, validation as a 
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/architecture-and-patents/"
 image_alt: "An architecture diagram of the Pain001 validation pipeline, from loaders through JSON Schema, scheme rulebooks, and XSD validation to ISO 20022 XML."
 image_height: 120

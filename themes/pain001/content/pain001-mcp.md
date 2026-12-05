@@ -14,7 +14,7 @@ description: "Model Context Protocol tools for AI agents: validate IBANs, migrat
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/pain001-mcp/"
 image_alt: "An AI assistant conversation generating a validated ISO 20022 payment file through the pain001-mcp Model Context Protocol server, entirely on the user's own machine."
 image_height: 120

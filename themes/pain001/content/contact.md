@@ -14,7 +14,7 @@ description: "Where to report bugs, disclose security issues privately, and reac
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/contact/"
 image_alt: "The contact channels for the Pain001 open-source project: issue tracker, private security reporting, and direct email."
 image_height: 120

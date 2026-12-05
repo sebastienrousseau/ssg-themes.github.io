@@ -14,7 +14,7 @@ description: "Forty-two banking scenarios with their inputs and expected XML, ge
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/example-corpus/"
 image_alt: "Forty-two banking scenarios with their inputs and expected XML, generated from the pain001 library's own corpus at build time."
 image_height: 120

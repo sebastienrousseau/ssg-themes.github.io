@@ -14,7 +14,7 @@ description: "Language server for payment JSON: live schema validation, IBAN and
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/pain001-lsp/"
 image_alt: "A code editor showing red diagnostics under an invalid IBAN in a payment JSON file, with pain001-lsp validating ISO 20022 data as it is typed."
 image_height: 120

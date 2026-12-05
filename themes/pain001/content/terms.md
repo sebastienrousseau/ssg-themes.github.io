@@ -14,7 +14,7 @@ description: "Apache-2.0/MIT licensing for the suite, the as-is warranty disclai
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/terms/"
 image_alt: "The licensing and terms page for the Pain001 open-source suite, with the Apache-2.0 and MIT texts governing free commercial use."
 image_height: 120

@@ -14,7 +14,7 @@ description: "Reference for pain001 v0.0.93: CLI subcommands and flags, Python A
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/documentation/"
 image_alt: "Documentation pages for the Pain001 command-line interface and REST API, the working reference for teams generating ISO 20022 payment files."
 image_height: 120

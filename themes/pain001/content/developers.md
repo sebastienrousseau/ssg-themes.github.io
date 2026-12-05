@@ -14,7 +14,7 @@ description: "Everything a developer needs to run pain001: install from PyPI, us
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/developers/"
 image_alt: "Everything a developer needs to run pain001: install from PyPI, use it as a library, CLI, REST API, MCP or language server, and check payment files in CI."
 image_height: 120

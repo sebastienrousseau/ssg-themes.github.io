@@ -14,7 +14,7 @@ description: "Element paths, cardinality, data types and code lists for each pai
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/message-specs/"
 image_alt: "Element paths, cardinality, data types and code lists for each pain.001 and pain.008 version, generated from the library."
 image_height: 120

@@ -14,7 +14,7 @@ description: "The German edition of pain001.com, translated at build time from t
 download: "https://pypi.org/project/pain001/"
 format-detection: telephone=no
 hreflang: en
-icon: "https://pain001.com/img/pain001.svg"
+icon: "img/pain001.svg"
 id: "https://example.com/pain001/de/"
 image_alt: "The German edition of pain001.com, translated at build time from the site's tables; this theme demo ships English pages only."
 image_height: 120
