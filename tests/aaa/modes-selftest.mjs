@@ -9,10 +9,24 @@
 import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
 import { exerciseControl, readCanvases } from './modes-control.mjs';
-import { pathToFileURL } from 'node:url';
+import { createServer } from 'node:http';
+import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const URL = pathToFileURL(resolve('tests/aaa/fixtures/modes.html')).href;
+/* The fixture is served over loopback HTTP, as the suite serves the
+   themes, not opened as a file: URL. Headless Chrome on the Linux CI
+   runner did not keep a file: page's localStorage across a reload, so the
+   sound control read as forgetting its choice. */
+const FIXTURE = readFileSync(resolve('tests/aaa/fixtures/modes.html'));
+const server = createServer((req, res) => {
+  if (new URL(req.url, 'http://127.0.0.1').pathname !== '/modes.html') {
+    res.writeHead(404).end();
+    return;
+  }
+  res.writeHead(200, { 'content-type': 'text/html; charset=utf-8' }).end(FIXTURE);
+});
+await new Promise((ready) => server.listen(0, '127.0.0.1', ready));
+const FIXTURE_URL = `http://127.0.0.1:${server.address().port}/modes.html`;
 const CASES = [
   ['', 'pass'],
   ['two-states', 'fail'], // cycles system and dark only
@@ -26,7 +40,7 @@ const CASES = [
 const browser = await chromium.launch(HERMETIC);
 const wrong = [];
 for (const [defect, expect] of CASES) {
-  const url = defect ? `${URL}?defect=${defect}` : URL;
+  const url = defect ? `${FIXTURE_URL}?defect=${defect}` : FIXTURE_URL;
   const canvas = await readCanvases(browser, url);
   const ctx = await browser.newContext({ colorScheme: 'light' });
   const page = await ctx.newPage();
@@ -37,6 +51,7 @@ for (const [defect, expect] of CASES) {
   if (got !== expect) wrong.push(`${defect || 'sound'}: expected ${expect}, got ${got}${fails.length ? ` (${fails[0]})` : ''}`);
 }
 await browser.close();
+server.close();
 if (wrong.length) {
   console.error(`modes self-test: ${wrong.length} case(s) wrong\n  ${wrong.join('\n  ')}`);
   process.exit(1);
