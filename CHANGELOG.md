@@ -48,6 +48,11 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- validate.py no longer requires a site theme to ship
+  `_layouts/skeletonic.min.css`. The Skeletonic core is the gallery
+  archetypes' shared base and is only checked on them; a site theme
+  ships its own design system, so the rule asked for a file nothing
+  loads.
 - jspassgen: without JavaScript the header links sat in one row beside
   the brand and ran past a 320px screen (WCAG 1.4.10); below 62rem they
   now take a row of their own and wrap.

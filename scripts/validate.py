@@ -64,6 +64,18 @@ REQUIRED_FILES = (
     "_layouts/theme-init.js",
 )
 
+# The Skeletonic core is the gallery archetypes' shared base (checked
+# against SKELETONIC_CORE_SHA256 below). A site theme ships its own
+# design system, so it is not required to carry an unused copy.
+ARCHETYPE_ONLY_FILES = frozenset({"_layouts/skeletonic.min.css"})
+
+
+def required_files(site_theme: bool) -> tuple[str, ...]:
+    """The files a theme must ship; a site theme skips the archetype core."""
+    if site_theme:
+        return tuple(f for f in REQUIRED_FILES if f not in ARCHETYPE_ONLY_FILES)
+    return REQUIRED_FILES
+
 # Published @sebastienrousseau/skeletonic-stylus 3.0.0 core.  Keeping the
 # digest here makes the framework version measurable: a missing, stale or
 # locally edited copy fails all theme builds instead of relying on a comment
@@ -319,7 +331,7 @@ def check_theme(root: Path, name: str) -> list[str]:
     if not theme.is_dir():
         return [f"{name}: directory missing"]
 
-    for rel in REQUIRED_FILES:
+    for rel in required_files(bool(site_theme_manifest(theme))):
         if not (theme / rel).is_file():
             errors.append(f"{name}: missing {rel}")
 
