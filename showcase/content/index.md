@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: thirty-two gated themes for Static Site Generator"
-description: "Thirty-two distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib"
+title: "SSG Themes: thirty-three gated themes for Static Site Generator"
+description: "Thirty-three distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Thirty-two themes. One architecture. Every claim gated."
-lead: "Thirty-two themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Thirty-three themes. One architecture. Every claim gated."
+lead: "Thirty-three themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -692,6 +692,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="vrdlib/images/card.webp" srcset="vrdlib/images/card.webp 640w, vrdlib/images/tn.webp 900w, vrdlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the vrdlib.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="crypto-service">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>crypto-service.co</h3>
+          <p class="tile-subhead">A live product site as a theme. The crypto-service.co layouts for Crypto Service Suite, a self-hosted post-quantum cryptography toolkit, on the PRISM design, extracted from the site and kept in step with it by a CI check. English only, as the site is.</p>
+          <p class="tile-callout">3 layouts · Product page, white papers and comparisons, mega-menu navigation</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="crypto-service/" aria-label="View demo: crypto-service.co">View demo</a>
+          <a class="button button-secondary" href="downloads/crypto-service.zip" aria-label="Download .zip: crypto-service.co" download>.zip</a>
+          <a class="button button-secondary" href="downloads/crypto-service.tar.gz" aria-label="Download .tar.gz: crypto-service.co" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="crypto-service/images/card.webp" srcset="crypto-service/images/card.webp 640w, crypto-service/images/tn.webp 900w, crypto-service/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the crypto-service.co theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

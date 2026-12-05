@@ -37,6 +37,11 @@ step by 0.0.1 per release. The full notes for each release live in
   way, with the site's seventeen pages in English and French. Its P3
   tokens gain a fifth more chroma in light mode and about a tenth in
   dark mode, where a fifth would leave the gamut.
+- crypto-service: the crypto-service.co layouts as a site-tier theme.
+  It is the PRISM design as pain001.com uses it, with the site's own
+  additions and its thirty pages, in English only because the site has
+  no other locale. It takes the gallery's mode control, and its tables
+  scroll inside their wrapper on a phone; the site carries both.
 
 ### Changed
 
