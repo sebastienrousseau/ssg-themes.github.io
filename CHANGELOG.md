@@ -47,9 +47,10 @@ step by 0.0.1 per release. The full notes for each release live in
 
 - CI builds the themes against ssg 0.0.77 (was 0.0.72), the latest
   release; 0.0.76's code highlighting uses its own AAA token palette.
-- Dependencies: cargo-binstall 1.28.0 in the build workflow, CodeQL
-  actions 4.39.4, and @playwright/test 1.65.1 and axe-core 4.14.1 in
-  `tests/responsive` (Dependabot #60, #61 and #62).
+- Dependencies: cargo-binstall 1.29.0 in the build workflow, CodeQL
+  actions 4.39.5, actions/setup-node 7.2.0, and @playwright/test 1.65.1,
+  axe-core 4.14.1 and @axe-core/playwright 4.14.1 in `tests/responsive`
+  (Dependabot #60, #61, #62, #65 and #67).
 
 ### Fixed
 
