@@ -78,6 +78,11 @@ step by 0.0.1 per release. The full notes for each release live in
   demo instead of fixed to the bottom-left corner, where it covered a
   theme's own sticky or fixed content (pain001's section menu at
   1024x768). It is the last stop of the keyboard order.
+- cipher: the home page sends 50885 bytes, 315 under the 50 KiB budget
+  it had come within 4 bytes of. `main.js` loses `dockSearchButton()`
+  and `styles.css` its `[data-ssg-search]` rule: ssg 0.0.77 puts its
+  search button in the header slot at build time, so no built page has
+  a slot left for either to act on.
 - jspassgen: the header no longer shifts the page on load (CLS 0.028,
   now 0). `theme-init.js` was the only theme script loaded with `defer`,
   so the `no-js` header, with its navigation laid out as an open row,
