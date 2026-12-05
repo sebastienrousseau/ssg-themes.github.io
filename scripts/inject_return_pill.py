@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: Apache-2.0 OR MIT
-"""Inject the floating "back to the gallery" pill into a built theme demo.
+"""Inject the "back to the gallery" pill into a built theme demo.
 
 This runs on `public/<theme>` during `scripts/build.sh`, so every published
 demo page carries a one-click way back to the gallery (`/` or `/fr/`),
@@ -28,40 +28,30 @@ MARKER = "ssg-return-pill"
 REPO_ROOT = Path(__file__).resolve().parents[1]
 
 PILL_CSS = (
-    # The fixed box is the rectangular nav, not the rounded pill: hit
-    # testing follows border-radius, so a fixed pill's corners belonged to
-    # whatever lay underneath and the focus gate read it as covered.
-    "\n.ssg-return-nav{position:fixed;inset-block-end:0.875rem;"
-    "inset-inline-start:0.875rem;z-index:9999;}"
-    ".ssg-return-pill{display:inline-flex;"
-    "align-items:center;justify-content:center;gap:0.35rem;"
-    "min-height:2.75rem;min-width:2.75rem;padding:0.5rem 1rem;"
+    # The pill sits in the document flow after the theme's page, not fixed
+    # to a corner: a fixed pill covered a theme's own sticky and fixed
+    # content (pain001's section menu at 1024x768), and a theme cannot know
+    # where the gallery puts it. In flow it covers nothing and nothing
+    # covers it, and it is the last stop of the keyboard order. It needs
+    # no elevation shadow, and every byte counts on each archetype page's
+    # 50 KiB transfer budget, so the rules are kept short.
+    "\n.ssg-return-nav{text-align:center;padding:1.5rem}"
+    ".ssg-return-pill{display:inline-flex;align-items:center;"
+    "min-height:2.75rem;padding:.5rem 1rem;"
     # Fixed colours, not the theme's tokens: `--bg` and `--ink` mean
     # different things from theme to theme (voxt's dark scheme left the
-    # label at 1.05:1). Near-black with white text is 18:1, the white ring
+    # label at 1.05:1). Near-black with white text is 18:1, the white border
     # keeps it visible on a dark page, and the focus ring is two-tone so it
     # shows on any background.
-    "border-radius:980px;background-color:#111111;color:#ffffff;"
-    "border:2px solid #ffffff;"
-    "box-shadow:0 0 0 2px #111111,0 8px 24px rgb(0 0 0 / 28%);"
-    "font-family:system-ui,-apple-system,sans-serif;"
-    "font-size:0.875rem;font-weight:600;line-height:1.2;"
-    "letter-spacing:-0.01em;text-decoration:none;white-space:nowrap;"
-    "cursor:pointer;}"
-    ".ssg-return-pill:hover{background-color:#333333;color:#ffffff;"
-    "text-decoration:underline;}"
-    ".ssg-return-pill:focus,.ssg-return-pill:focus-visible{"
-    "outline:3px solid #ffffff;outline-offset:2px;"
-    "box-shadow:0 0 0 7px #111111;}"
-    # The pill is fixed to a corner, so it could sit over whatever the
-    # keyboard focuses next (WCAG 2.4.11, focus not obscured). It steps
-    # aside while keyboard focus is anywhere else. This is CSS, not script:
-    # appended JS would push the site theme's pages past their JS budget.
-    "body:has(:focus-visible:not(.ssg-return-pill)) .ssg-return-nav{"
-    "opacity:0!important;pointer-events:none!important;}"
+    "border-radius:980px;background:#111;color:#fff;"
+    "border:2px solid #fff;"
+    "font:600 .875rem/1.2 system-ui,sans-serif;text-decoration:none}"
+    ".ssg-return-pill:hover{background:#333;text-decoration:underline}"
+    ".ssg-return-pill:focus-visible{outline:3px solid #fff;"
+    "outline-offset:2px;box-shadow:0 0 0 7px #111}"
     "@media (forced-colors:active){.ssg-return-pill{"
-    "border:2px solid ButtonText;background:ButtonFace;color:ButtonText;}}"
-    "@media print{.ssg-return-nav,.ssg-return-pill{display:none!important;}}\n"
+    "border-color:ButtonText;background:ButtonFace;color:ButtonText}}"
+    "@media print{.ssg-return-nav{display:none}}\n"
 )
 
 

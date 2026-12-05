@@ -74,6 +74,26 @@ class PatchPage(unittest.TestCase):
         self.assertTrue(pill.is_content_page(PAGE))
 
 
+class PillPlacement(unittest.TestCase):
+    def test_pill_is_in_flow_so_it_never_covers_the_theme(self) -> None:
+        # Regression: the pill was fixed to the bottom-left corner, where it
+        # sat over a theme's own sticky or fixed content (pain001's section
+        # menu at 1024x768). In the document flow after the page, it can
+        # cover nothing.
+        css = pill.PILL_CSS.replace(" ", "")
+        self.assertNotIn("position:fixed", css)
+        self.assertNotIn("position:sticky", css)
+        self.assertNotIn("position:absolute", css)
+
+    def test_pill_stylesheet_fits_the_archetype_transfer_budget(self) -> None:
+        # Regression: the in-flow pill's stylesheet dropped under 1 KiB, the
+        # size below which Lighthouse CI's static server stops compressing,
+        # so it went out uncompressed (1284 bytes on the wire) and pushed
+        # cipher, jspassgen and passmcp past the 50 KiB budget. Every byte
+        # of it counts on each archetype page; it is held well under that.
+        self.assertLessEqual(len(pill.PILL_CSS.encode("utf-8")), 640)
+
+
 class WriteStylesheet(unittest.TestCase):
     def test_own_fingerprinted_file_and_generator_assets_untouched(self) -> None:
         # Regression: the pill used to be appended to the generator's

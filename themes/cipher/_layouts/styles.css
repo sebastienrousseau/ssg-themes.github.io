@@ -173,10 +173,6 @@
       position: static!important;
       z-index: auto!important;
     }
-    .topbar-actions>[data-ssg-search] {
-      block-size: var(--control-height, 2.75rem);
-      inline-size: var(--control-height, 2.75rem);
-    }
     .topbar-actions>#ssg-search-btn kbd,.topbar-actions>#ssg-search-btn span {
       display: none!important;
     }

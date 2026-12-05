@@ -66,25 +66,6 @@
     });
   }
 
-  /* Dock search button into header slot without inline style mutations */
-  function dockSearchButton() {
-    var searchSlot = document.querySelector('[data-ssg-search]');
-    var searchButton = document.getElementById('ssg-search-btn');
-    if (searchSlot && searchButton) {
-      searchSlot.replaceWith(searchButton);
-    } else if (searchSlot && typeof MutationObserver === 'function') {
-      var searchObserver = new MutationObserver(function () {
-        var btn = document.getElementById('ssg-search-btn');
-        if (btn) {
-          searchSlot.replaceWith(btn);
-          searchObserver.disconnect();
-        }
-      });
-      searchObserver.observe(document.body, { childList: true, subtree: true });
-    }
-  }
-  dockSearchButton();
-
   /* FAQ Accordion toggle */
   var faqQuestions = document.querySelectorAll('.faq-question');
   faqQuestions.forEach(function (btn) {
