@@ -51,6 +51,8 @@ step by 0.0.1 per release. The full notes for each release live in
   actions 4.39.5, actions/setup-node 7.2.0, and @playwright/test 1.65.1,
   axe-core 4.14.1 and @axe-core/playwright 4.14.1 in `tests/responsive`
   (Dependabot #60, #61, #62, #65 and #67).
+- kyberlib: the home page's "In numbers" block is recounted at
+  kyberlib 0.0.21, the latest release. The four figures are unchanged.
 
 ### Fixed
 
