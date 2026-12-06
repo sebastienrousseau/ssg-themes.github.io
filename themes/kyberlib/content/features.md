@@ -38,7 +38,7 @@ ciphertext does not produce an error, it produces a pseudorandom shared
 secret, so `decapsulate` returns no `Result` and never branches on whether
 the ciphertext was valid. The older free functions `keypair`, `encapsulate`
 and `decapsulate` still work and call the typed API; the
-[API guide](/documentation/#typed-api-and-legacy-functions) compares the two.
+[API guide](/guide/#typed-api-and-legacy-functions) compares the two.
 
 ## NIST ACVP conformance
 

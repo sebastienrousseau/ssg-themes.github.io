@@ -27,7 +27,7 @@ Pas octet pour octet. Jusqu'à la 0.0.6, kyberlib implémentait CRYSTALS-Kyber R
 
 ## Quel jeu de paramètres choisir ?
 
-ML-KEM-768, de catégorie de sécurité NIST 3, est le choix par défaut et celui qu'utilise l'hybride X25519MLKEM768. ML-KEM-512 a des clés plus petites en catégorie 1, et ML-KEM-1024 atteint la catégorie 5. Les trois partagent une même API ; leurs tailles figurent dans le [guide de l'API](/documentation/#parameter-sets).
+ML-KEM-768, de catégorie de sécurité NIST 3, est le choix par défaut et celui qu'utilise l'hybride X25519MLKEM768. ML-KEM-512 a des clés plus petites en catégorie 1, et ML-KEM-1024 atteint la catégorie 5. Les trois partagent une même API ; leurs tailles figurent dans le [guide de l'API](/guide/#parameter-sets).
 
 ## kyberlib est-il validé FIPS 140-3 ?
 

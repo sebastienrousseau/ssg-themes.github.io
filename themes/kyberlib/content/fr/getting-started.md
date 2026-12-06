@@ -86,7 +86,7 @@ let ek = MlKem768EncapKey::try_from_slice(&wire_bytes)?;
 
 Changez de type : `MlKem512`, `MlKem768` ou `MlKem1024`. Tous trois
 implémentent `KemCore`, donc les appels ci-dessus restent les mêmes. Le
-[guide de l'API](/documentation/#parameter-sets) donne leurs tailles et leurs
+[guide de l'API](/guide/#parameter-sets) donne leurs tailles et leurs
 catégories de sécurité.
 
 ## Comment compiler pour une cible embarquée ?
@@ -104,7 +104,7 @@ La crate se compile alors sans `std` mais a toujours besoin de `alloc`. Voir
 
 ## Et ensuite ?
 
-- Le [guide de l'API](/documentation/) pour les types, les fonctions
+- Le [guide de l'API](/guide/) pour les types, les fonctions
   historiques et les fonctionnalités Cargo.
 - Le [guide de migration](/migration/) si vous venez de kyberlib 0.0.6 ou
   d'une autre crate ML-KEM.

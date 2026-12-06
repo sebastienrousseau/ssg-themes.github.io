@@ -34,7 +34,7 @@ published on crates.io in February 2023.
 | **Licence** | Apache-2.0 or MIT, at your option |
 | **Latest release** | [0.0.23](https://crates.io/crates/rlg/0.0.23), 28 November 2026 |
 | **Source** | [github.com/sebastienrousseau/rlg](https://github.com/sebastienrousseau/rlg) |
-| **User manual** | [doc.rustlogs.com/manual](https://doc.rustlogs.com/manual/) |
+| **User manual** | [docs.rustlogs.com/manual](https://docs.rustlogs.com/manual/index.html) |
 | **API reference** | [docs.rs/rlg](https://docs.rs/rlg) |
 | **Security policy** | [SECURITY.md](https://github.com/sebastienrousseau/rlg/security/policy) |
 
