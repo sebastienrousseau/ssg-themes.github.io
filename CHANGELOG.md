@@ -74,6 +74,21 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- sebastienrousseau: the theme is the one sebastienrousseau.com runs
+  again. The site reverted design v3 (site v0.0.36) on 12 November,
+  after it rendered pages incorrectly in production, and has since
+  pinned theme commits on a `site-pin/` line that never reached this
+  branch: the gallery kept showing v3 and its demo pages for the v3
+  menus. The theme now equals the site's pin (`feec851`, with the live
+  clock and the Formspree newsletter form), plus the story hero image
+  sizes from `15dd583`, which the pin line lacked.
+  The hero's live clock is drawn by the site's Worker at
+  `/api/clock/`; the demo ships the profile's two plain clock panels
+  there (`assets/_root/api/clock/`), and both clock images carry
+  `aria-hidden="true"`, the decorative marker ssg's WCAG 1.1.1 check
+  reads, beside their empty `alt`. They load eagerly: on a phone the clock is
+  the hero's largest element, and lazy loading held Largest Contentful
+  Paint at 2.8 s on Lighthouse CI.
 - The "All N themes" return pill sits in the page flow after each theme
   demo instead of fixed to the bottom-left corner, where it covered a
   theme's own sticky or fixed content (pain001's section menu at
@@ -126,6 +141,27 @@ step by 0.0.1 per release. The full notes for each release live in
   checked, so it was measured as a standalone target.
 - CI: the focus suite runs as three jobs (`AAA_PART`); with the two new
   themes it ran past the 120-minute job limit as one.
+- pain001: without JavaScript, below 64rem, the brand sits on the first
+  row beside the search button and "Try it free". The open menu made the
+  header 294px tall and the brand was centred on all of it, 125px below
+  the two actions; the responsive audit reported the search trigger as
+  `control-misaligned` at 768 and 820px. The actions now share a
+  `.nav-actions` row, and the no-script header aligns to its first row.
+- pain001: on the comparison layout below 48rem, the matrix becomes one
+  card per question, each value under its column's name, and the
+  section menu wraps in the page flow instead of pinning. Both scrolled
+  sideways, and at 390px axe could not check the contrast of the two
+  matrix columns and two menu links left half off screen (42 partly
+  obscured items, now 0 from 320 to 1280px). The matrix no longer
+  scrolls at any width, so its region drops its tab stop.
+- AAA focus suite: every step of the walk (the Tab press, the frame
+  wait and the probe) has a 20 s limit (`tests/aaa/stall.mjs`). Playwright
+  gives `page.evaluate` and `keyboard.press` none, so a renderer that
+  stopped painting or answering left a gallery-wide run pending with
+  node and Chromium idle. A stalled step now fails with its page,
+  viewport and tab, and `run.sh` retries the batch once in a fresh
+  browser. The focus self-test plants both hangs and checks each fails
+  by name.
 
 ## [0.0.8] - Unreleased
 

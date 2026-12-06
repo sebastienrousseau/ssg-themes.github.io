@@ -14,6 +14,7 @@ import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
 import { BASE, PAGES } from './pages.mjs';
 import { probeFocus } from './focus-probe.mjs';
+import { within } from './stall.mjs';
 
 const VIEWPORTS = [
   { width: 1280, height: 800 }, { width: 1024, height: 800 }, { width: 900, height: 800 },
@@ -44,8 +45,9 @@ for (const vp of VIEWPORTS) {
     // stylesheet is not an option: these pages send style-src 'self'.
     const seen = new Set();
     for (let i = 0; i < 60; i++) {
-      await page.keyboard.press('Tab');
-      await page.evaluate(async () => {
+      const step = `${path} @${vp.width}x${vp.height} tab ${i + 1}`;
+      await within(page.keyboard.press('Tab'), step);
+      await within(page.evaluate(async () => {
         // Even with instant scrolling, the layout settles a frame later.
         await new Promise((resolve) => {
           let last = -1, still = 0, tries = 0;
@@ -57,8 +59,8 @@ for (const vp of VIEWPORTS) {
           };
           requestAnimationFrame(tick);
         });
-      });
-      const r = await page.evaluate(probeFocus);
+      }), step);
+      const r = await within(page.evaluate(probeFocus), step);
       if (!r) continue;
       if (seen.has(r.key)) break;
       seen.add(r.key);
