@@ -714,6 +714,7 @@ stat_thirdparty: "third-party requests, on every page"
           <img src="crypto-service/images/card.webp" srcset="crypto-service/images/card.webp 640w, crypto-service/images/tn.webp 900w, crypto-service/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the crypto-service.co theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
+    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="pain001">
       <div class="tile-content">
         <div class="tile-copy-wrapper">

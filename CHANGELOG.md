@@ -74,6 +74,8 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- The crypto-service gallery card, in English and French, closes its
+  `<article>`; the pain001 card had been nested inside it.
 - sebastienrousseau: the theme is the one sebastienrousseau.com runs
   again. The site reverted design v3 (site v0.0.36) on 12 November,
   after it rendered pages incorrectly in production, and has since
