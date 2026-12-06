@@ -132,6 +132,13 @@ step by 0.0.1 per release. The full notes for each release live in
   the two actions; the responsive audit reported the search trigger as
   `control-misaligned` at 768 and 820px. The actions now share a
   `.nav-actions` row, and the no-script header aligns to its first row.
+- pain001: on the comparison layout below 48rem, the matrix becomes one
+  card per question, each value under its column's name, and the
+  section menu wraps in the page flow instead of pinning. Both scrolled
+  sideways, and at 390px axe could not check the contrast of the two
+  matrix columns and two menu links left half off screen (42 partly
+  obscured items, now 0 from 320 to 1280px). The matrix no longer
+  scrolls at any width, so its region drops its tab stop.
 
 ## [0.0.8] - Unreleased
 
