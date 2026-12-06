@@ -74,6 +74,14 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- sebastienrousseau: the theme is the one sebastienrousseau.com runs
+  again. The site reverted design v3 (site v0.0.36) on 12 November,
+  after it rendered pages incorrectly in production, and has since
+  pinned theme commits on a `site-pin/` line that never reached this
+  branch: the gallery kept showing v3 and its demo pages for the v3
+  menus. The theme now equals the site's pin (`feec851`, with the live
+  clock and the Formspree newsletter form), plus the story hero image
+  sizes from `15dd583`, which the pin line lacked.
 - The "All N themes" return pill sits in the page flow after each theme
   demo instead of fixed to the bottom-left corner, where it covered a
   theme's own sticky or fixed content (pain001's section menu at
