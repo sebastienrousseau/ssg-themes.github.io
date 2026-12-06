@@ -86,9 +86,10 @@ step by 0.0.1 per release. The full notes for each release live in
   `/api/clock/`; the demo ships the profile's two plain clock panels
   there (`assets/_root/api/clock/`), and both clock images carry
   `aria-hidden="true"`, the decorative marker ssg's WCAG 1.1.1 check
-  reads, beside their empty `alt`. They load eagerly: on a phone the clock is
-  the hero's largest element, and lazy loading held Largest Contentful
-  Paint at 2.8 s on Lighthouse CI.
+  reads, beside their empty `alt`. Phones (under 48em) no longer show the
+  clock: there it was the hero's largest element and held Largest
+  Contentful Paint at 2.7 s on Lighthouse CI's mobile profile. Hidden,
+  its lazy images are never fetched.
 - The "All N themes" return pill sits in the page flow after each theme
   demo instead of fixed to the bottom-left corner, where it covered a
   theme's own sticky or fixed content (pain001's section menu at

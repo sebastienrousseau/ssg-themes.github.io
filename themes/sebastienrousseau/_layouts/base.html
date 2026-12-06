@@ -106,12 +106,11 @@
         <div class="feat-hero-stage" aria-hidden="true">
           <!-- The live clock of the GitHub profile (github.com/sebastienrousseau):
                the same art, holiday variations and London time, served by the
-               lang-router Worker from the profile's clock panels. Both load eagerly:
-               on a phone the clock is the hero's largest element, and a
-               lazy image starts only after layout, which held Largest
-               Contentful Paint at 2.8 s. The hidden one costs about 5.6 KB. -->
-          <img class="hero-lattice-clock hero-clock-dark" src="/api/clock/clock-dark.svg" width="640" height="600" alt="" aria-hidden="true" decoding="async"/>
-          <img class="hero-lattice-clock hero-clock-light" src="/api/clock/clock-light.svg" width="640" height="600" alt="" aria-hidden="true" decoding="async"/>
+               lang-router Worker from the profile's clock panels. Both images are
+               lazy, so only the one the theme shows is fetched, and none on
+               a phone, where the stage is hidden. -->
+          <img class="hero-lattice-clock hero-clock-dark" src="/api/clock/clock-dark.svg" width="640" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
+          <img class="hero-lattice-clock hero-clock-light" src="/api/clock/clock-light.svg" width="640" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
           <p class="hero-clock-caption">London · Live UTC/BST · NIST FIPS 203 (ML-KEM) lattice</p>
         </div>
       </div>
