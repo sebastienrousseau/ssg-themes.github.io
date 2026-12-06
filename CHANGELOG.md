@@ -82,6 +82,11 @@ step by 0.0.1 per release. The full notes for each release live in
   menus. The theme now equals the site's pin (`feec851`, with the live
   clock and the Formspree newsletter form), plus the story hero image
   sizes from `15dd583`, which the pin line lacked.
+  The hero's live clock is drawn by the site's Worker at
+  `/api/clock/`; the demo ships the profile's two plain clock panels
+  there (`assets/_root/api/clock/`), and both clock images carry
+  `aria-hidden="true"`, the decorative marker ssg's WCAG 1.1.1 check
+  reads, beside their empty `alt`.
 - The "All N themes" return pill sits in the page flow after each theme
   demo instead of fixed to the bottom-left corner, where it covered a
   theme's own sticky or fixed content (pain001's section menu at
