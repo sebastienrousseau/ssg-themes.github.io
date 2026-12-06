@@ -1,0 +1,641 @@
+/*!
+ * eaglerex.com: site stylesheet.
+ *
+ * The look of the Jekyll site this replaces (Skeletonic 1.0.6 on a system
+ * sans-serif): a full-height video hero with the white crest, centred
+ * cards on a soft grey gradient, uppercase primary buttons and a centred
+ * footer. Only the rules the pages use are kept, as design tokens, so
+ * light, dark and system modes are real modes and every token pair is
+ * gated at WCAG AAA by the gallery (scripts/contrast.py).
+ *
+ * Layers keep specificity flat so a later rule never needs !important.
+ */
+@layer reset, tokens, base, layout, components, utilities;
+
+@layer tokens {
+  /* Light: the default, and what an unstamped light-preferring viewer
+     sees. The accent is the old Skeletonic primary (#0047dd) darkened
+     just enough to clear 7:1 on the card grey. */
+  :root,
+  :root[data-theme="light"] {
+    --bg: #ffffff;
+    --surface: #fbfbfd;
+    --surface-soft: #f5f5f7;
+
+    --ink: #000000;
+    --ink-soft: #3a3a3c;
+    --ink-muted: #3a3a3c;
+
+    --accent: #0042cc;
+    --accent-hover: #003aa8;
+    --accent-ink: #ffffff;
+    --accent-soft: #e6edff;
+    --on-accent-soft: #003399;
+
+    --line: #77777a;
+    --focus: #c40000;
+    --shadow: rgb(0 0 0 / 0.12);
+
+    color-scheme: light;
+  }
+
+  /* Dark: redefine tokens only. Guarded so an explicit light choice
+     still wins on a dark OS. */
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #000000;
+      --surface: #1c1c1e;
+      --surface-soft: #161618;
+
+      --ink: #f5f5f7;
+      --ink-soft: #dcdce0;
+      --ink-muted: #c7c7cc;
+
+      --accent: #9cc2ff;
+      --accent-hover: #c2dbff;
+      --accent-ink: #000000;
+      --accent-soft: #1a2a4a;
+      --on-accent-soft: #c2dbff;
+
+      --line: #8e8e93;
+      --focus: #ff8a80;
+      --shadow: rgb(0 0 0 / 0.6);
+
+      color-scheme: dark;
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --bg: #000000;
+    --surface: #1c1c1e;
+    --surface-soft: #161618;
+
+    --ink: #f5f5f7;
+    --ink-soft: #dcdce0;
+    --ink-muted: #c7c7cc;
+
+    --accent: #9cc2ff;
+    --accent-hover: #c2dbff;
+    --accent-ink: #000000;
+    --accent-soft: #1a2a4a;
+    --on-accent-soft: #c2dbff;
+
+    --line: #8e8e93;
+    --focus: #ff8a80;
+    --shadow: rgb(0 0 0 / 0.6);
+
+    color-scheme: dark;
+  }
+}
+
+@layer reset {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  p,
+  figure,
+  ul {
+    margin: 0;
+  }
+
+  img,
+  video {
+    display: block;
+    max-width: 100%;
+  }
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+  }
+
+  body {
+    min-height: 100vh;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Open Sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-wrap: break-word;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-weight: 400;
+    line-height: 1.3;
+    letter-spacing: -0.01em;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  a:hover {
+    color: var(--accent-hover);
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+}
+
+@layer layout {
+  .container {
+    width: min(96%, 76rem);
+    margin-inline: auto;
+  }
+
+  /* Page masthead: the black crest (white in dark mode), the page title,
+     its italic subtitle and the club line, centred as on the old site. */
+  .masthead {
+    padding-block: 1.5rem 2rem;
+    text-align: center;
+  }
+
+  @media (max-width: 40em) {
+    .masthead {
+      padding-block-start: 4.25rem;
+    }
+  }
+
+  .masthead h1 {
+    font-size: 2.625rem;
+    margin-block: 1.5rem 1.25rem;
+  }
+
+  .subtitle {
+    font-size: 2rem;
+    font-style: italic;
+    line-height: 1.35;
+    margin-block-end: 1.25rem;
+  }
+
+  .lead {
+    font-size: 1.625rem;
+    line-height: 1.6;
+  }
+
+  .prose {
+    padding-block-end: 2.5rem;
+  }
+
+  .prose > :where(h2, h3, p, ul) {
+    max-width: 80ch;
+  }
+
+  .prose h2 {
+    font-size: 1.25rem;
+    margin-block: 2rem 0.75rem;
+  }
+
+  .prose h3 {
+    font-size: 1.0625rem;
+    font-weight: 600;
+    margin-block: 1.5rem 0.5rem;
+  }
+
+  /* WCAG 1.4.8: paragraph spacing at least 1.5 times the line height. */
+  .prose p,
+  .prose ul {
+    margin-block: 0 2.5rem;
+  }
+
+  .prose li + li {
+    margin-block-start: 0.5rem;
+  }
+
+  .banner {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 1;
+    object-fit: cover;
+    margin-block-end: 2rem;
+  }
+}
+
+@layer components {
+  .skip-link {
+    position: absolute;
+    inset-inline-start: 0.75rem;
+    top: -10rem;
+    z-index: 10;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0.5rem 1rem;
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .skip-link:focus {
+    top: 0.75rem;
+  }
+
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* Crest: one image per mode, so the black mark never sits on black. */
+  .brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .brand a {
+    display: block;
+    width: clamp(4rem, 16.18vw, 13rem);
+  }
+
+  .brand img {
+    width: 100%;
+    height: auto;
+  }
+
+  .brand figcaption {
+    font-size: 1rem;
+  }
+
+  .logo-on-dark {
+    display: none;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .logo-on-light {
+      display: none;
+    }
+
+    :root:not([data-theme="light"]) .logo-on-dark {
+      display: block;
+    }
+  }
+
+  :root[data-theme="dark"] .logo-on-light {
+    display: none;
+  }
+
+  :root[data-theme="dark"] .logo-on-dark {
+    display: block;
+  }
+
+  /* Corner controls: search and the mode switch on every page, and the
+     video pause button on the home page. */
+  .site-controls {
+    position: absolute;
+    top: 0.75rem;
+    inset-inline-end: 0.75rem;
+    z-index: 3;
+    display: flex;
+    gap: 0.5rem;
+  }
+
+  /* Home hero: the looping ride video behind white type. The video is
+     dimmed to 34 percent brightness, which caps its brightest pixel at
+     sRGB 87 (luminance 0.095): white text keeps 7:1 on every frame. */
+  .hero {
+    position: relative;
+    isolation: isolate;
+    min-height: 100vh;
+    min-height: 100svh;
+    padding: 1.5rem 1rem 2rem;
+    overflow: hidden;
+    background: #000000;
+    color: #ffffff;
+    text-align: center;
+  }
+
+  /* Below 40em the crest would sit under the corner controls. */
+  @media (max-width: 40em) {
+    .hero {
+      padding-block-start: 4.25rem;
+    }
+  }
+
+  .hero-video {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    filter: brightness(34%);
+  }
+
+  .hero h1 {
+    font-size: 2.625rem;
+    margin-block: 1.5rem 1.75rem;
+  }
+
+  .hero .subtitle {
+    margin-block-end: 1.5rem;
+  }
+
+  .hero a {
+    color: #ffffff;
+  }
+
+  .hero :focus-visible {
+    outline-color: #ffffff;
+  }
+
+  /* The chevron keeps its own 248:138 shape inside a 60px square
+     target, as the old 60px box drew it. */
+  .arrow-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    margin-block-start: 1.5rem;
+  }
+
+  .arrow-link img {
+    width: 60px;
+    height: auto;
+  }
+
+  .round-control {
+    appearance: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0;
+    border: 1px solid #5d6375;
+    border-radius: 50%;
+    background: #151928;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 1.2rem;
+    line-height: 1;
+  }
+
+  .round-control svg {
+    width: 18px;
+    height: 18px;
+    fill: currentcolor;
+  }
+
+  /* The generator's search button, drawn as a round icon control like
+     its neighbours. Its visible label and shortcut hint are hidden, so
+     the visible content matches its accessible name, "Search". The
+     !important overrides the widget's own fixed-position styles. */
+  .site-controls > #ssg-search-btn {
+    appearance: none;
+    position: static !important;
+    inset: auto !important;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 44px !important;
+    height: 44px !important;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 !important;
+    border: 1px solid #5d6375 !important;
+    border-radius: 50% !important;
+    background: #151928 !important;
+    color: #ffffff !important;
+    box-shadow: none !important;
+    cursor: pointer;
+  }
+
+  .site-controls > #ssg-search-btn svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: currentcolor;
+    stroke-width: 2;
+  }
+
+  .site-controls > #ssg-search-btn span,
+  .site-controls > #ssg-search-btn kbd {
+    display: none !important;
+  }
+
+  #video-toggle .icon-play,
+  #video-toggle[aria-pressed="true"] .icon-pause {
+    display: none;
+  }
+
+  #video-toggle[aria-pressed="true"] .icon-play {
+    display: block;
+  }
+
+  /* Cards: two columns from 48em, one below, on the old card gradient. */
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+    padding-block: 1.5rem;
+  }
+
+  @media (min-width: 48em) {
+    .cards {
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem 2rem;
+    }
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
+    padding: 3rem 1.5rem;
+    border-radius: 1.618rem;
+    /* A solid ground, not the old site's near-flat gradient, so every
+       contrast tool can measure the card text against it. */
+    background: var(--surface-soft);
+    box-shadow: 0 3px 9px 0 var(--shadow);
+    text-align: center;
+  }
+
+  .card h2 {
+    font-size: 1.625rem;
+  }
+
+  .button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: min(17rem, 100%);
+    min-height: 44px;
+    padding: 1rem 1.25rem;
+    background: var(--accent);
+    color: var(--accent-ink);
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .button:hover {
+    background: var(--accent-hover);
+    color: var(--accent-ink);
+  }
+
+  .site-footer {
+    padding-block: 2rem 2.5rem;
+    text-align: center;
+  }
+
+  .footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 1.5rem;
+    padding: 0;
+    margin-block-start: 0.75rem;
+    list-style: none;
+  }
+
+  .footer-links a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-inline: 0.25rem;
+  }
+
+  .footer-credit {
+    margin-block-start: 0.75rem;
+  }
+}
+
+/* The gallery's three-state mode control (system, light, dark). */
+#mode-toggle.theme-toggle {
+  appearance: none;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid #5d6375;
+  border-radius: 50%;
+  background: #151928;
+  color: #ffffff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+#mode-toggle .theme-icon { line-height: 1; }
+#mode-toggle .theme-icon::before { content: "🖥️"; font-size: 1.2rem; }
+:root[data-theme="light"] #mode-toggle.theme-toggle {
+  border-color: #878d9b;
+  background: #f3f4f6;
+  color: #090a0f;
+}
+:root[data-theme="light"] #mode-toggle .theme-icon::before { content: "☀️"; }
+:root[data-theme="dark"] #mode-toggle .theme-icon::before { content: "🌙"; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) #mode-toggle.theme-toggle {
+    border-color: #878d9b;
+    background: #f3f4f6;
+    color: #090a0f;
+  }
+}
+
+/* Display P3: the accent and focus restated with about a fifth more
+   chroma in light mode and a tenth in dark mode, at unchanged luminance,
+   for wide-gamut screens. scripts/contrast.py gates these too. */
+@media (color-gamut: p3) {
+  :root,
+  :root[data-theme="light"] {
+    --accent: color(display-p3 0.0000 0.2376 0.8206);
+    --accent-hover: color(display-p3 0.0000 0.2121 0.6766);
+    --focus: color(display-p3 0.7436 0.0000 0.0000);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: color(display-p3 0.6288 0.7567 0.9991);
+      --accent-hover: color(display-p3 0.7718 0.8563 0.9995);
+      --focus: color(display-p3 0.9609 0.5524 0.5002);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --accent: color(display-p3 0.6288 0.7567 0.9991);
+    --accent-hover: color(display-p3 0.7718 0.8563 0.9995);
+    --focus: color(display-p3 0.9609 0.5524 0.5002);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (forced-colors: active) {
+  .button,
+  .round-control,
+  .site-controls > #ssg-search-btn,
+  #mode-toggle.theme-toggle {
+    border: 1px solid ButtonText !important;
+  }
+
+  .card {
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
+}
+
+@media print {
+  .hero-video,
+  .site-controls,
+  .skip-link,
+  .arrow-link {
+    display: none;
+  }
+
+  .hero {
+    min-height: 0;
+    background: none;
+    color: #000000;
+  }
+
+  .card {
+    box-shadow: none;
+    border: 1px solid #000000;
+  }
+}

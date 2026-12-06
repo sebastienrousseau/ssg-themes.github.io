@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: thirty-four gated themes for Static Site Generator"
-description: "Thirty-four distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001"
+title: "SSG Themes: thirty-five gated themes for Static Site Generator"
+description: "Thirty-five distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001, eaglerex"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Thirty-four themes. One architecture. Every claim gated."
-lead: "Thirty-four themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Thirty-five themes. One architecture. Every claim gated."
+lead: "Thirty-five themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -732,6 +732,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="pain001/images/card.webp" srcset="pain001/images/card.webp 640w, pain001/images/tn.webp 900w, pain001/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the pain001.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="eaglerex">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>eaglerex.com</h3>
+          <p class="tile-subhead">A live club site as a theme. The eaglerex.com layouts for the Eagle Rex Cycling Club, ported from Jekyll: a full-height ride video behind the club crest, which loads after the page and stops for reduced motion, and card links to its plans and routines. English only, as the site is.</p>
+          <p class="tile-callout">3 layouts · Video home page, content page with banner, not-found page</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="eaglerex/" aria-label="View demo: eaglerex.com">View demo</a>
+          <a class="button button-secondary" href="downloads/eaglerex.zip" aria-label="Download .zip: eaglerex.com" download>.zip</a>
+          <a class="button button-secondary" href="downloads/eaglerex.tar.gz" aria-label="Download .tar.gz: eaglerex.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="eaglerex/images/card.webp" srcset="eaglerex/images/card.webp 640w, eaglerex/images/tn.webp 900w, eaglerex/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the eaglerex.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

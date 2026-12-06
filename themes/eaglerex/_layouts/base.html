@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<!-- `no-js` is removed by theme-init.js. Until then, and forever if
+     scripting is unavailable, the page is complete: the home video only
+     ever adds motion to a page that already shows its still frame. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <title>{{title}}</title>
+
+    <!-- Strict same-origin policy: every asset, including the home video,
+         is served from this host. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               base-uri 'none';
+               object-src 'none';
+               script-src 'self';
+               style-src 'self';
+               img-src 'self' data:;
+               media-src 'self';
+               font-src 'self';
+               connect-src 'self';
+               manifest-src 'self';
+               form-action 'self'"
+    />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <!-- Absolute URLs: Open Graph consumers do not resolve relative paths. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:url" content="{{permalink}}" />
+    <meta property="og:locale" content="en_GB" />
+    <meta property="og:site_name" content="Eagle Rex Cycling Club" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{title}}" />
+    <meta name="twitter:description" content="{{description}}" />
+    <meta property="og:image" content="{{site_url}}images/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="The Eagle Rex Cycling Club home page: the club crest over a cycling video" />
+    <meta name="twitter:image" content="{{site_url}}images/social.jpg" />
+    <meta name="twitter:image:alt" content="The Eagle Rex Cycling Club home page: the club crest over a cycling video" />
+
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="alternate" hreflang="en-GB" href="{{permalink}}" />
+    <link rel="alternate" hreflang="x-default" href="{{permalink}}" />
+
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    <link rel="icon" href="{{site_path}}favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="{{site_path}}assets/icons/icon-192x192.png" />
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- Authored structured data; dateModified is added at build time
+         from the last commit to the page source. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SportsOrganization",
+            "@id": "{{site_url}}#organization",
+            "name": "Eagle Rex Cycling Club",
+            "alternateName": "Eagle Rex",
+            "slogan": "Dare to Soar",
+            "sport": "Cycling",
+            "foundingDate": "2021",
+            "foundingLocation": { "@type": "Place", "name": "London, UK" },
+            "url": "{{site_url}}",
+            "logo": "{{site_url}}assets/icons/icon-512x512.png",
+            "sameAs": ["https://www.strava.com/clubs/eaglerex"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "Eagle Rex Cycling Club",
+            "inLanguage": "{{language}}",
+            "publisher": { "@id": "{{site_url}}#organization" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "publisher": { "@id": "{{site_url}}#organization" },
+            "datePublished": "{{date}}"
+          }{{#if article}},
+          {
+            "@type": "Article",
+            "@id": "{{permalink}}#article",
+            "headline": "{{headline}}",
+            "description": "{{description}}",
+            "url": "{{permalink}}",
+            "mainEntityOfPage": { "@id": "{{permalink}}#webpage" },
+            "image": "{{site_url}}assets/images/backgrounds/{{banner}}-1600.webp",
+            "inLanguage": "{{language}}",
+            "author": { "@id": "{{site_url}}#organization" },
+            "publisher": { "@id": "{{site_url}}#organization" },
+            "datePublished": "{{date}}"
+          }{{/if}}
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    {{> header}}
+
+    <main id="main">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+  </body>
+</html>

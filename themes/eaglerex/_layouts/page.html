@@ -1,0 +1,22 @@
+{{#extends "base"}}
+{{#block "main"}}
+<div class="container masthead">
+  <figure class="brand">
+    <a href="{{site_path}}" rel="home" aria-label="Eagle Rex Cycling Club home">
+      <img class="logo-on-light" src="{{site_path}}assets/images/logo-black.min.svg" alt="" aria-hidden="true" width="416" height="515" />
+      <img class="logo-on-dark" src="{{site_path}}assets/images/logo-white.min.svg" alt="" aria-hidden="true" width="416" height="515" />
+    </a>
+    <figcaption>Eagle Rex Cycling Club</figcaption>
+  </figure>
+  <h1>{{headline}}</h1>
+  <p class="subtitle"><em>{{subtitle}}</em></p>
+  <p class="lead">{{lead}}</p>
+</div>
+
+<article class="container prose">
+  {{#if banner}}
+  <img class="banner" src="{{site_path}}assets/images/backgrounds/{{banner}}-1600.webp" srcset="{{site_path}}assets/images/backgrounds/{{banner}}-800.webp 800w, {{site_path}}assets/images/backgrounds/{{banner}}-1600.webp 1600w" sizes="(min-width: 79.2rem) 76rem, 96vw" width="1600" height="533" alt="{{banner_alt}}" fetchpriority="high" decoding="async" />
+  {{/if}}
+  {{!content}}
+</article>
+{{/block}}

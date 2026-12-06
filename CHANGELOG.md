@@ -54,6 +54,13 @@ step by 0.0.1 per release. The full notes for each release live in
   rail the site adds after its build, and its tick marks, run-panel
   glow, select chevrons and figure reveal changed on the site so that
   axe can measure every text run: pa11y passes all 34 of its pages.
+- eaglerex: the eaglerex.com layouts as a site-tier theme, ported from
+  the site's Jekyll layouts with its seven pages and 404 in English. Its
+  ride video, 8.5 MB in three formats on the site, is one 604 KiB
+  960x540 file that starts after the page loads, never for reduced
+  motion or Save-Data, behind a 44px pause button; its 2.4 to 3.5 MB PNG
+  banners are 800 and 1600 pixel WebP. It adds the gallery's mode
+  control and dark tokens, which the site had not had.
 
 ### Changed
 

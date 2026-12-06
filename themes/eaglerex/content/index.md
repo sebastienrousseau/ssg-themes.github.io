@@ -1,0 +1,18 @@
+---
+name: "Eagle Rex Cycling Club"
+short_name: "Eagle Rex"
+title: "Eagle Rex Cycling Club: Dare to Soar"
+description: "The Eagle Rex Cycling Club provides effective fitness training methods and workout programs to cyclists of all skill and experience levels."
+keywords: "eagle rex, cycling club, cycling, training, workouts, zwift, london"
+author: "Sebastien Rousseau"
+date: "2021-06-15"
+news_publication_date: "2021-06-15"
+layout: "index"
+language: "en-GB"
+schema: "page"
+changefreq: "monthly"
+headline: "Eagle Rex Cycling Club"
+subtitle: "Dare to Soar"
+lead: "The Eagle Rex Cycling Club provides effective fitness training methods and workout programs to cyclists of all skill and experience levels."
+video: "true"
+---

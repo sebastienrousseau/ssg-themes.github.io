@@ -1,0 +1,21 @@
+# Site theme of eaglerex.com, ported from the site's Jekyll layouts and
+# pages. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Eagle Rex Cycling Club"
+site_title = "Eagle Rex Cycling Club: Dare to Soar"
+site_description = "The Eagle Rex Cycling Club provides effective fitness training methods and workout programs to cyclists of all skill and experience levels."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/eaglerex/content"
+template_dir = "themes/eaglerex/_layouts"
+output_dir = "public/eaglerex"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: trente-quatre thèmes contrôlés pour Static Site Generator"
-description: "Trente-quatre thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001"
+title: "SSG Themes: trente-cinq thèmes contrôlés pour Static Site Generator"
+description: "Trente-cinq thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001, eaglerex"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Trente-quatre thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Trente-quatre thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Trente-cinq thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Trente-cinq thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -732,6 +732,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../pain001/images/card.webp" srcset="../pain001/images/card.webp 640w, ../pain001/images/tn.webp 900w, ../pain001/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème pain001.com." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="eaglerex">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>eaglerex.com</h3>
+          <p class="tile-subhead">Un site de club en production, livré comme thème. Les gabarits de eaglerex.com pour l’Eagle Rex Cycling Club, portés depuis Jekyll : une vidéo de sortie à vélo en plein écran derrière l’écusson du club, chargée après la page et arrêtée si le mouvement réduit est demandé, et des cartes vers ses plans et ses séances. En anglais seulement, comme le site.</p>
+          <p class="tile-callout">3 gabarits · Accueil vidéo, page de contenu avec bandeau, page introuvable</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../eaglerex/" aria-label="Voir la démo (en anglais) : eaglerex.com" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/eaglerex.zip" aria-label="Télécharger .zip : eaglerex.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/eaglerex.tar.gz" aria-label="Télécharger .tar.gz : eaglerex.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../eaglerex/images/card.webp" srcset="../eaglerex/images/card.webp 640w, ../eaglerex/images/tn.webp 900w, ../eaglerex/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème eaglerex.com." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
