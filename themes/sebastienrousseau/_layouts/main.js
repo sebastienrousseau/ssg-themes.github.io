@@ -115,10 +115,10 @@ window.serviceWorkerSetup = new ServiceWorkerSetup();
 /**
  * Fetches the webfonts once a page has loaded, for the views after it.
  *
- * Inter is preloaded and on the first view (fonts.css). The serif and
- * mono faces are not: a first view paints them in metric-matched system
- * faces. After `load`, this asks the browser for those two families (the
- * latin files), and once both are in the HTTP cache it
+ * A first view paints in the metric-matched system faces, so no font
+ * download sits between the visitor and the first paint. After `load`,
+ * this asks the browser for the three families (the latin files, the
+ * ones every page uses), and once all three are in the HTTP cache it
  * records "wf"; theme-init.js then adds .wf to <html> before the next
  * page paints, and the stylesheet switches to the webfonts there. The
  * current page is never switched, so nothing reflows under the reader.
@@ -131,6 +131,7 @@ window.serviceWorkerSetup = new ServiceWorkerSetup();
     function warm() {
         Promise.all([
             document.fonts.load('400 1em "Newsreader"'),
+            document.fonts.load('400 1em "Inter"'),
             document.fonts.load('400 1em "JetBrains Mono"')
         ]).then(function (sets) {
             var all = sets.every(function (faces) { return faces.length > 0; });
@@ -652,30 +653,46 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Pre-select the contact form's subject from ?subject=… (the service
- * pages link to /contact/?subject=speaking and so on). Only the subject
- * is read: no e-mail address or message ever travels in a URL, where it
- * would land in browser history, logs and referrers. Acts only on a page
- * hosting the full ap-form contact form; silently no-ops elsewhere.
+ * Pre-fill the contact form from URL query parameters. The footer
+ * newsletter widget submits as GET to /contact/?email=…&subject=newsletter
+ * &message=…, so on arrival we pull those values into the matching
+ * form fields and focus the Name field (the only one not pre-filled).
+ * The contact form's own reCAPTCHA flow then takes over from there —
+ * no AJAX shenanigans, no formspree interstitial, no tracker-blocker
+ * conflicts. Acts only on the contact page (or any page hosting the
+ * full ap-form contact form); silently no-ops elsewhere.
  */
 (function contactPrefill() {
     "use strict";
     var form = document.querySelector("form.ap-form");
     if (!form) return;
-    var subject = new URLSearchParams(window.location.search).get("subject");
-    if (!subject) return;
-    var subjectEl = form.querySelector('select[name="subject"]');
-    if (subjectEl) {
-        var match = Array.prototype.find.call(
-            subjectEl.options,
-            function (opt) { return opt.value === subject; }
-        );
-        if (match) subjectEl.value = subject;
+    var params = new URLSearchParams(window.location.search);
+    var email = params.get("email");
+    var subject = params.get("subject");
+    var message = params.get("message");
+    if (!email && !subject && !message) return;
+    if (email) {
+        var emailEl = form.querySelector('input[name="email"]');
+        if (emailEl) emailEl.value = email;
+    }
+    if (subject) {
+        var subjectEl = form.querySelector('select[name="subject"]');
+        if (subjectEl) {
+            var match = Array.prototype.find.call(
+                subjectEl.options,
+                function (opt) { return opt.value === subject; }
+            );
+            if (match) subjectEl.value = subject;
+        }
+    }
+    if (message) {
+        var messageEl = form.querySelector('textarea[name="message"]');
+        if (messageEl && !messageEl.value) messageEl.value = message;
     }
     var nameEl = form.querySelector('input[name="name"]');
     if (nameEl) nameEl.focus();
-    // Strip the query string so a refresh doesn't re-prefill and the URL
-    // stays canonical.
+    // Strip the query string from the address bar so a refresh doesn't
+    // re-prefill and the URL stays canonical.
     if (history && typeof history.replaceState === "function") {
         history.replaceState({}, "", window.location.pathname + window.location.hash);
     }
@@ -1008,7 +1025,7 @@ window.__srEmitTrack = emitTrack;
             }
 
             var featCta = t.closest(
-                ".feat-hero\x20.feat-cta\x20a,\x20.feat-finale\x20.feat-cta\x20a,\x20.closing-v3\x20.feat-cta\x20a,\x20.ap-cta-mini"
+                ".feat-hero\x20.feat-cta\x20a,\x20.feat-finale\x20.feat-cta\x20a,\x20.ap-cta-mini"
             );
             if (featCta) {
                 var href = featCta.getAttribute("href") || "";
@@ -1353,173 +1370,6 @@ window.__srEmitTrack = emitTrack;
 })();
 
 // ---------------------------------------------------------------------------
-// Homepage hero lattice clock: the background dots and the odometer digits.
-// They are 197 elements of decoration, and shipped in the page they took the
-// homepage past the first TCP window (about 14.6 KB gzipped), which costs a
-// round trip before first paint on a slow connection. Generated here instead,
-// before the clock script below first sets the time: the dots from the same
-// values, and two labels per drum that the clock script writes.
-// ---------------------------------------------------------------------------
-(function () {
-    "use strict";
-    var SVG_NS = "http://www.w3.org/2000/svg";
-    // One dot per entry: cx,cy,opacity digits; a leading "b" marks r=2.6.
-    var DOTS = "576,596,b17 602,364,22 612,398,22 622,432,22 632,466,21 642,500,b21 652,534,2 662,568,19 672,602,18 618,98,2 628,132,21 638,166,23 648,200,25 658,234,b26 668,268,27 678,302,28 688,336,28 698,370,b29 708,404,29 718,438,29 728,472,28 738,506,b27 748,540,26 758,574,25 694,4,b2 704,38,22 714,72,25 724,106,27 734,140,b29 744,174,31 754,208,33 764,242,34 774,276,b35 784,310,36 794,344,36 804,378,36 814,412,b36 824,446,36 834,480,35 844,514,33 854,548,b32 864,582,3 800,12,27 810,46,3 820,80,32 830,114,b34 840,148,36 850,182,38 860,216,4 870,250,b42 880,284,43 890,318,44 900,352,44 910,386,b43 920,420,42 930,454,41 940,488,39 950,522,b37 960,556,35 970,590,33 906,20,b32 916,54,34 926,88,37 936,122,4 946,156,b42 956,190,45 966,224,47 976,258,49 986,292,b51 996,326,51 1006,360,5 1016,394,48 1026,428,b45 1036,462,43 1046,496,4 1056,530,38 1066,564,b35 1076,598,32 1002,-6,32 1012,28,35 1022,62,b37 1032,96,4 1042,130,42 1052,164,45 1062,198,b47 1072,232,49 1082,266,51 1092,300,51 1102,334,b5 1112,368,47 1122,402,45 1132,436,43 1142,470,b4 1152,504,38 1162,538,35 1172,572,32 1182,606,b3 1108,2,32 1118,36,34 1128,70,36 1138,104,b38 1148,138,4 1158,172,42 1168,206,43 1178,240,b44 1188,274,43 1198,308,43 1208,342,42 1218,376,b4 1228,410,39 1238,444,37 1248,478,35 1258,512,b32 1268,546,3 1278,580,28 1214,10,b29 1224,44,31 1234,78,33 1244,112,34 1254,146,b35 1264,180,36 1274,214,36 1284,248,36";
-
-    function add(parent, name, attrs) {
-        var el = document.createElementNS(SVG_NS, name);
-        for (var k in attrs) el.setAttribute(k, attrs[k]);
-        parent.appendChild(el);
-        return el;
-    }
-
-    function fillDots(group) {
-        var dots = DOTS.split(/\s+/);
-        for (var i = 0; i < dots.length; i++) {
-            var d = dots[i].split(",");
-            var big = d[2].charAt(0) === "b";
-            add(group, "circle", {
-                cx: d[0], cy: d[1], r: big ? "2.6" : "1.5",
-                opacity: "." + (big ? d[2].slice(1) : d[2])
-            });
-        }
-    }
-
-    // Two labels, 54 units apart: the value shown and the next one. The
-    // clock script below writes them and scrolls between the two. A column
-    // of every value is clipped from view but not from layout, so it gave
-    // the rotating hand a box far beyond its badge, over the headline.
-    function fillDigits(group, y0) {
-        add(group, "text", { x: "1038", y: String(y0) });
-        add(group, "text", { x: "1038", y: String(y0 + 54) });
-    }
-
-    var dots = document.getElementById("hero-lattice-dots");
-    var hhRoll = document.getElementById("hero-clock-hh-roll");
-    var mmRoll = document.getElementById("hero-clock-mm-roll");
-    if (!dots || !hhRoll || !mmRoll) return;
-    fillDots(dots);
-    fillDigits(hhRoll, 182);
-    fillDigits(mmRoll, 124);
-})();
-
-// ---------------------------------------------------------------------------
-// Homepage hero ML-KEM lattice clock — synchronise hands and odometer drums
-// to live Europe/London wall-clock time via SVG transform attributes (no
-// inline CSS styles so strict style-src 'self' CSP is preserved).
-// ---------------------------------------------------------------------------
-(function () {
-    "use strict";
-    var hh = document.getElementById("hero-clock-hh");
-    var hhUn = document.getElementById("hero-clock-hh-un");
-    var hhRoll = document.getElementById("hero-clock-hh-roll");
-    var mm = document.getElementById("hero-clock-mm");
-    var mmUn = document.getElementById("hero-clock-mm-un");
-    var mmRoll = document.getElementById("hero-clock-mm-roll");
-    var ss = document.getElementById("hero-clock-ss");
-    if (!hh || !hhUn || !hhRoll || !mm || !mmUn || !mmRoll || !ss) return;
-
-    var fmt = null;
-    try {
-        fmt = new Intl.DateTimeFormat("en-GB", {
-            timeZone: "Europe/London",
-            hourCycle: "h23",
-            hour: "2-digit",
-            minute: "2-digit",
-            second: "2-digit"
-        });
-    } catch (_) {
-        fmt = null;
-    }
-
-    var reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion:\x20reduce)").matches;
-
-    function easeInOut(t) {
-        return t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
-    }
-
-    function hourLabel(v) {
-        return String(v % 12 || 12);
-    }
-
-    function minuteLabel(v) {
-        return v % 60 < 10 ? "0" + (v % 60) : String(v % 60);
-    }
-
-    // Show the drum at r, which is fractional while it rolls: its two labels
-    // hold the whole part and the next value, and it scrolls by the rest.
-    function setRoll(group, r, label) {
-        var base = Math.floor(r);
-        if (group.getAttribute("data-base") !== String(base)) {
-            group.setAttribute("data-base", String(base));
-            group.childNodes[0].textContent = label(base);
-            group.childNodes[1].textContent = label(base + 1);
-        }
-        group.setAttribute("transform", "translate(0," + (-(r - base) * 54).toFixed(2) + ")");
-    }
-
-    function updateClock() {
-        var now = new Date();
-        var h = now.getUTCHours();
-        var m = now.getUTCMinutes();
-        var s = now.getUTCSeconds();
-        if (fmt && fmt.formatToParts) {
-            var parts = fmt.formatToParts(now);
-            for (var i = 0; i < parts.length; i++) {
-                if (parts[i].type === "hour") h = parseInt(parts[i].value, 10) || 0;
-                else if (parts[i].type === "minute") m = parseInt(parts[i].value, 10) || 0;
-                else if (parts[i].type === "second") s = parseInt(parts[i].value, 10) || 0;
-            }
-        }
-        var frac = reduced ? 0 : now.getMilliseconds() / 1000;
-        var h12 = h % 12;
-        var sub = m * 60 + s + frac;
-        var sec = h12 * 3600 + sub;
-        var hDeg = (sec / 43200) * 360;
-        var mDeg = (sub / 3600) * 360;
-        var sDeg = ((s + frac) / 60) * 360;
-
-        var mRoll = m;
-        if (!reduced && s === 59 && frac > 0.45) {
-            mRoll = m + easeInOut((frac - 0.45) / 0.55);
-        }
-        var hRoll = h12;
-        if (!reduced && m === 59 && s === 59 && frac > 0.45) {
-            hRoll = h12 + easeInOut((frac - 0.45) / 0.55);
-        }
-
-        hh.setAttribute("transform", "rotate(" + hDeg.toFixed(3) + ",1038,300)");
-        hhUn.setAttribute("transform", "rotate(" + (-hDeg).toFixed(3) + ",1038,174)");
-        setRoll(hhRoll, hRoll, hourLabel);
-        mm.setAttribute("transform", "rotate(" + mDeg.toFixed(3) + ",1038,300)");
-        mmUn.setAttribute("transform", "rotate(" + (-mDeg).toFixed(3) + ",1038,116)");
-        setRoll(mmRoll, mRoll, minuteLabel);
-        ss.setAttribute("transform", "rotate(" + sDeg.toFixed(2) + ",1038,300)");
-    }
-
-    updateClock();
-    if (reduced) return;
-
-    var inView = true;
-    var stage = hh.closest ? hh.closest(".feat-hero-stage") : null;
-    if (stage && "IntersectionObserver" in window) {
-        var io = new IntersectionObserver(function (entries) {
-            for (var i = 0; i < entries.length; i++) {
-                inView = entries[i].isIntersecting;
-            }
-        });
-        io.observe(stage);
-    }
-
-    var boot = window.requestIdleCallback || function (fn) { return setTimeout(fn, 200); };
-    boot(function () {
-        setInterval(function () {
-            if (!document.hidden && inView) updateClock();
-        }, 100);
-    });
-})();
-
-// ---------------------------------------------------------------------------
 // Progressive-enhancement WAI-ARIA tabs for .mcp-tabs (Fix 2.1).
 // Upgrades the CSS-only radio/label pattern into role=tablist / role=tab /
 // role=tabpanel with roving tabindex, ArrowLeft/Right/Home/End navigation,
@@ -1648,23 +1498,3 @@ document.addEventListener("click", function (event) {
   btn.replaceWith(frame);
   frame.focus();
 });
-
-/**
- * 404: pre-fill the search box with words from the missing path's last
- * segment ("/2026-05-12-pacs008-deadline/" -> "pacs008 deadline"), so one
- * press of Enter searches for what the reader was after.
- */
-(function notFoundSearch() {
-    "use strict";
-    var input = document.getElementById("q404");
-    if (!input || input.value) return;
-    var parts = window.location.pathname.split("/").filter(function (p) {
-        return p && p !== "index.html" && p !== "404.html";
-    });
-    var last = parts.length ? decodeURIComponent(parts[parts.length - 1]) : "";
-    input.value = last
-        .replace(/\.html?$/, "")
-        .replace(/^\d{4}-\d{2}-\d{2}-/, "")
-        .replace(/[-_]+/g, " ")
-        .trim();
-})();
