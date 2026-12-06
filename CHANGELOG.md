@@ -162,6 +162,10 @@ step by 0.0.1 per release. The full notes for each release live in
   viewport and tab, and `run.sh` retries the batch once in a fresh
   browser. The focus self-test plants both hangs and checks each fails
   by name.
+- pain001: on phones (up to 30rem) the home hero card overlaps the
+  photo by its own 1.5rem padding instead of 3rem. At 320px the
+  photo's lower edge ran through the wrapped eyebrow; the text sat on
+  the solid card, but axe reported it as partly obscured.
 
 ## [0.0.8] - Unreleased
 
