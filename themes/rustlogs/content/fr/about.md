@@ -34,7 +34,7 @@ Le projet est aussi connu sous le nom RustLogs, celui de ce site. La version
 | **Licence** | Apache-2.0 ou MIT, au choix |
 | **Dernière version** | [0.0.23](https://crates.io/crates/rlg/0.0.23), 28 novembre 2026 |
 | **Code source** | [github.com/sebastienrousseau/rlg](https://github.com/sebastienrousseau/rlg) |
-| **Manuel** | [docs.rustlogs.com/manual](https://docs.rustlogs.com/manual/) |
+| **Manuel** | [docs.rustlogs.com/manual](https://docs.rustlogs.com/manual/index.html) |
 | **Référence de l'API** | [docs.rs/rlg](https://docs.rs/rlg) |
 | **Politique de sécurité** | [SECURITY.md](https://github.com/sebastienrousseau/rlg/security/policy) |
 

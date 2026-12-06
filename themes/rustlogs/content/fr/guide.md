@@ -9,7 +9,7 @@ date: "2026-10-26"
 news_publication_date: "2026-10-26"
 layout: "page"
 language: "fr-FR"
-translation_key: "documentation"
+translation_key: "guide"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Guide de l'API"
@@ -139,5 +139,5 @@ Les onze sont sur crates.io et publiées ensemble, à la même version.
 ## Où est la référence complète ?
 
 La référence de l'API est sur [docs.rs/rlg](https://docs.rs/rlg), une page par
-crate. Le [manuel](https://docs.rustlogs.com/manual/) contient les tutoriels,
+crate. Le [manuel](https://docs.rustlogs.com/manual/index.html) contient les tutoriels,
 les guides pratiques, l'architecture et les décisions de conception.

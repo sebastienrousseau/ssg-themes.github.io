@@ -38,7 +38,7 @@ rlg = "0.0.23"
 ```
 
 One Cargo feature is on by default: `config`, which loads a `Config` from TOML
-files and the environment. The [API guide](/documentation/#cargo-features)
+files and the environment. The [API guide](/guide/#cargo-features)
 lists every feature of every crate.
 
 ## How do I write a record?
@@ -110,9 +110,9 @@ through rlg too.
 
 ## Where next?
 
-- The [API guide](/documentation/) for levels, formats, configuration and
+- The [API guide](/guide/) for levels, formats, configuration and
   Cargo features.
 - The [migration guide](/migration/) if you are coming from `log`, `slog` or
   `tracing`.
-- The [user manual](https://docs.rustlogs.com/manual/) and the API reference
+- The [user manual](https://docs.rustlogs.com/manual/index.html) and the API reference
   on [docs.rs](https://docs.rs/rlg).

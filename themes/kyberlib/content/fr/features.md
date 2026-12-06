@@ -39,7 +39,7 @@ chiffré altéré ne produit pas d'erreur, mais un secret partagé pseudo-aléat
 donc `decapsulate` ne renvoie pas de `Result` et ne se branche jamais selon la
 validité du chiffré. Les anciennes fonctions libres `keypair`, `encapsulate`
 et `decapsulate` fonctionnent toujours et appellent l'API typée ; le
-[guide de l'API](/documentation/#typed-api-and-legacy-functions) compare les
+[guide de l'API](/guide/#typed-api-and-legacy-functions) compare les
 deux.
 
 ## Conformité ACVP du NIST

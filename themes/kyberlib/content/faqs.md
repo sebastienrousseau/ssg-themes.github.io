@@ -27,7 +27,7 @@ Not byte for byte. Versions up to 0.0.6 implemented CRYSTALS-Kyber Round 3; sinc
 
 ## Which parameter set should I use?
 
-ML-KEM-768, NIST security category 3, is the default and the one the X25519MLKEM768 hybrid uses. ML-KEM-512 has smaller keys at category 1, and ML-KEM-1024 reaches category 5. All three share one API; their sizes are in the [API guide](/documentation/#parameter-sets).
+ML-KEM-768, NIST security category 3, is the default and the one the X25519MLKEM768 hybrid uses. ML-KEM-512 has smaller keys at category 1, and ML-KEM-1024 reaches category 5. All three share one API; their sizes are in the [API guide](/guide/#parameter-sets).
 
 ## Is kyberlib FIPS 140-3 validated?
 

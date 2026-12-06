@@ -75,9 +75,14 @@ step by 0.0.1 per release. The full notes for each release live in
 ### Fixed
 
 - rustlogs: the user manual links (footer, About, Getting started and
-  Documentation, English and French) point at docs.rustlogs.com/manual/,
-  where rlg's docs build now publishes it, instead of
-  doc.rustlogs.com, which redirects there.
+  the API guide, English and French) point at
+  docs.rustlogs.com/manual/index.html, where rlg's docs build now
+  publishes it; doc.rustlogs.com and the bare /manual/ both redirect.
+- kyberlib and rustlogs: the API guide moves from /documentation/ to
+  /guide/, with every link, the header panel, the footer and the French
+  page following it. kyberlib.com and rustlogs.com redirect
+  /documentation to their docs.* API reference, so a page there would
+  be unreachable and leave a redirect in the sitemap and navigation.
 - sebastienrousseau: the theme is the one sebastienrousseau.com runs
   again. The site reverted design v3 (site v0.0.36) on 12 November,
   after it rendered pages incorrectly in production, and has since

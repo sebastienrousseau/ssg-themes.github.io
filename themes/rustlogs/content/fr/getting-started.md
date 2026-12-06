@@ -39,7 +39,7 @@ rlg = "0.0.23"
 
 Une seule fonctionnalité Cargo est active par défaut : `config`, qui charge une
 `Config` depuis des fichiers TOML et l'environnement. Le
-[guide de l'API](/documentation/#cargo-features) liste chaque fonctionnalité
+[guide de l'API](/guide/#cargo-features) liste chaque fonctionnalité
 de chaque crate.
 
 ## Comment écrire un enregistrement ?
@@ -113,9 +113,9 @@ Oui. `rlg::init()` installe rlg derrière la façade `log` et comme abonné
 
 ## Et ensuite ?
 
-- Le [guide de l'API](/documentation/) pour les niveaux, les formats, la
+- Le [guide de l'API](/guide/) pour les niveaux, les formats, la
   configuration et les fonctionnalités Cargo.
 - Le [guide de migration](/migration/) si vous venez de `log`, `slog` ou
   `tracing`.
-- Le [manuel](https://docs.rustlogs.com/manual/) et la référence de l'API sur
+- Le [manuel](https://docs.rustlogs.com/manual/index.html) et la référence de l'API sur
   [docs.rs](https://docs.rs/rlg).
