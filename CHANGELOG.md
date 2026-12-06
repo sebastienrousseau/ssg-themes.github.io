@@ -152,6 +152,14 @@ step by 0.0.1 per release. The full notes for each release live in
   matrix columns and two menu links left half off screen (42 partly
   obscured items, now 0 from 320 to 1280px). The matrix no longer
   scrolls at any width, so its region drops its tab stop.
+- AAA focus suite: every step of the walk (the Tab press, the frame
+  wait and the probe) has a 20 s limit (`tests/aaa/stall.mjs`). Playwright
+  gives `page.evaluate` and `keyboard.press` none, so a renderer that
+  stopped painting or answering left a gallery-wide run pending with
+  node and Chromium idle. A stalled step now fails with its page,
+  viewport and tab, and `run.sh` retries the batch once in a fresh
+  browser. The focus self-test plants both hangs and checks each fails
+  by name.
 
 ## [0.0.8] - Unreleased
 
