@@ -117,5 +117,5 @@ Oui. `rlg::init()` installe rlg derrière la façade `log` et comme abonné
   configuration et les fonctionnalités Cargo.
 - Le [guide de migration](/migration/) si vous venez de `log`, `slog` ou
   `tracing`.
-- Le [manuel](https://doc.rustlogs.com/manual/) et la référence de l'API sur
+- Le [manuel](https://docs.rustlogs.com/manual/) et la référence de l'API sur
   [docs.rs](https://docs.rs/rlg).

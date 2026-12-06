@@ -74,6 +74,10 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- rustlogs: the user manual links (footer, About, Getting started and
+  Documentation, English and French) point at docs.rustlogs.com/manual/,
+  where rlg's docs build now publishes it, instead of
+  doc.rustlogs.com, which redirects there.
 - sebastienrousseau: the theme is the one sebastienrousseau.com runs
   again. The site reverted design v3 (site v0.0.36) on 12 November,
   after it rendered pages incorrectly in production, and has since

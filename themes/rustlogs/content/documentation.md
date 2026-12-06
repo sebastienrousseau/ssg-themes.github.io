@@ -135,5 +135,5 @@ All eleven are on crates.io and released together at the same version.
 ## Where is the full reference?
 
 The rendered API reference is on [docs.rs/rlg](https://docs.rs/rlg), one page
-per crate. The [user manual](https://doc.rustlogs.com/manual/) has the
+per crate. The [user manual](https://docs.rustlogs.com/manual/) has the
 tutorials, how-to guides, the architecture and the design decisions.

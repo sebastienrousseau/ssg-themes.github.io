@@ -114,5 +114,5 @@ through rlg too.
   Cargo features.
 - The [migration guide](/migration/) if you are coming from `log`, `slog` or
   `tracing`.
-- The [user manual](https://doc.rustlogs.com/manual/) and the API reference
+- The [user manual](https://docs.rustlogs.com/manual/) and the API reference
   on [docs.rs](https://docs.rs/rlg).
