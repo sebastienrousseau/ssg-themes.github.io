@@ -126,6 +126,12 @@ step by 0.0.1 per release. The full notes for each release live in
   checked, so it was measured as a standalone target.
 - CI: the focus suite runs as three jobs (`AAA_PART`); with the two new
   themes it ran past the 120-minute job limit as one.
+- pain001: without JavaScript, below 64rem, the brand sits on the first
+  row beside the search button and "Try it free". The open menu made the
+  header 294px tall and the brand was centred on all of it, 125px below
+  the two actions; the responsive audit reported the search trigger as
+  `control-misaligned` at 768 and 820px. The actions now share a
+  `.nav-actions` row, and the no-script header aligns to its first row.
 
 ## [0.0.8] - Unreleased
 
