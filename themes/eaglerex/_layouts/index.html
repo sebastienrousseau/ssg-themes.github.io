@@ -1,11 +1,13 @@
 {{#extends "base"}}
 {{#block "main"}}
 <section class="hero" aria-labelledby="hero-title">
-  <!-- Decorative: muted, no captions needed. preload="none" and no src:
-       main.js sets the source after the page has loaded, and not at all
-       when the visitor asks for reduced motion or reduced data, so the
-       still frame (the poster) is all a first view downloads. -->
-  <video class="hero-video" muted loop playsinline preload="none" width="960" height="540" poster="{{site_path}}assets/videos/background-poster.webp" data-src="{{site_path}}assets/videos/background-960.mp4" aria-hidden="true" tabindex="-1"></video>
+  <!-- Decorative: muted, no captions needed. preload="none" fetches
+       nothing until play(): main.js plays it after the page has loaded,
+       and not at all when the visitor asks for reduced motion or reduced
+       data, so the still frame (the poster) is all a first view
+       downloads. The source is markup, never copied from the DOM by
+       script. -->
+  <video class="hero-video" muted loop playsinline preload="none" width="960" height="540" poster="{{site_path}}assets/videos/background-poster.webp" aria-hidden="true" tabindex="-1"><source src="{{site_path}}assets/videos/background-960.mp4" type="video/mp4" /></video>
   <figure class="brand">
     <a href="{{site_path}}" rel="home" aria-label="Eagle Rex Cycling Club home">
       <img src="{{site_path}}assets/images/logo-white.min.svg" alt="" aria-hidden="true" width="416" height="515" />

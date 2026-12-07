@@ -54,9 +54,9 @@
   }
 
   /* ---------------- background video ---------------- */
-  /* The poster is the first view. The video source is set only after
-     the load event, and never for reduced motion or Save-Data, so it
-     cannot delay the page. Once it plays, the pause button appears:
+  /* The poster is the first view. With preload="none" the video is
+     fetched only when played: after the load event, and never for
+     reduced motion or Save-Data, so it cannot delay the page. Once it plays, the pause button appears:
      motion that lasts more than five seconds must be stoppable
      (WCAG 2.2.2). */
   function stillWanted() {
@@ -88,7 +88,6 @@
 
     function start() {
       video.muted = true;
-      video.src = video.getAttribute('data-src');
       video.play().then(function () { show(false); }, function () {});
     }
 
