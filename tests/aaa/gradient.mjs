@@ -37,6 +37,9 @@ const SEL = [
   '.feat-hero .feat-cta .pill.ghost', '.feat-hero .hero-creds',
   // The Contact note sits over the clock's glow.
   '.contact-aside-note', '.contact-aside-note a',
+  // eaglerex: the crest caption and the subtitle sit on the dimmed hero
+  // video (its poster when motion is reduced), which axe cannot rule on.
+  '.hero .brand figcaption', '.hero .subtitle em',
 ];
 // A colour transition on the text would fade it out over the second capture
 // and leave half a glyph in the "ground": a white link on black read 2.7:1.

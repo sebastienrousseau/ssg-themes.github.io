@@ -125,6 +125,10 @@ overlay_text = [
     # the clock's own SVG text only. The note above it sits over the glow
     # and is measured from pixels by tests/aaa/gradient.mjs.
     '.contact-clock',
+    # eaglerex: the crest caption and subtitle sit on the dimmed hero
+    # video, which axe cannot see through (CI reported both as failing
+    # contrast). tests/aaa/gradient.mjs measures them from pixels.
+    '.hero .brand figcaption', '.hero .subtitle em',
 ]
 cfg.setdefault('defaults', {})['hideElements'] = ', '.join([
     '.brand-mark', '.hero h1', '.hero .lead', *overlay_text,
