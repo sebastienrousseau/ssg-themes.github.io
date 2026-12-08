@@ -63,7 +63,7 @@
 }
 
 /* Dark-staged Apple promo tiles (e.g. Vista, Voxt, Cadence, Noir, Covenant,
-   Kairo, passmcp, jspassgen, Control Centre, Cipher, Sebastienrousseau,
+   Kairo, Relay, Passphrase, Control Centre, Cipher, Profile,
    Velocity) use a true-black stage with AAA-verified tokens (>= 7.5:1). */
 .tile-wrapper.theme-dark {
   --surface: #1d1d1f;

@@ -1,0 +1,26 @@
+# Site theme of kyberlib.com, extracted from the site's own _layouts/ and
+# _posts/. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "kyberlib"
+site_title = "kyberlib: FIPS 203 ML-KEM for Rust"
+site_description = "kyberlib is a pure-Rust implementation of FIPS 203 ML-KEM, the post-quantum key-encapsulation mechanism standardised from CRYSTALS-Kyber, for std and no_std targets."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/enclave/content"
+template_dir = "themes/enclave/_layouts"
+output_dir = "public/enclave"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

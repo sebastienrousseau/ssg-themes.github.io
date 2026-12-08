@@ -45,7 +45,7 @@ class RequiredFiles(unittest.TestCase):
         )
 
     def test_site_theme_without_core_passes(self) -> None:
-        self.assertEqual(missing_skeletonic_errors("vrdlib"), [])
+        self.assertEqual(missing_skeletonic_errors("entropy"), [])
 
 
 if __name__ == "__main__":

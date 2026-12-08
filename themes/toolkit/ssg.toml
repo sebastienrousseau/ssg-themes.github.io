@@ -1,0 +1,26 @@
+# Site theme of minifunctions.com, extracted from the site's own
+# _layouts/ and _posts/. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Mini Functions"
+site_title = "Mini Functions: Rust utility and wrapper functions"
+site_description = "Mini Functions is a Rust library of utility and wrapper functions. Version 0.0.13 is the final release; this site lists the crates to use instead."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/toolkit/content"
+template_dir = "themes/toolkit/_layouts"
+output_dir = "public/toolkit"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "de", "es", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

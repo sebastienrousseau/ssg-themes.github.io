@@ -138,11 +138,11 @@ PAIRS = [
 THEMES = (
     "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
-    "quill", "curio", "passmcp", "jspassgen", "signal", "stablo", "steward",
-    "velocity", "visage", "vista", "corrallib", "jspassgen-site",
-    "audioanalyser", "kyberlib", "rustlogs", "vrdlib", "crypto-service",
-    "pain001", "eaglerex", "camt053", "static-site-generator", "hshlib",
-    "password-generator", "minifunctions",
+    "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
+    "velocity", "visage", "vista", "fleet", "keystone",
+    "spectrum", "enclave", "journal", "entropy", "vault",
+    "remit", "ride", "statement", "launch", "digest",
+    "passkey", "toolkit",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
@@ -229,9 +229,9 @@ EXTRA_PAIRS = {
         ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
         ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
     ],
-    # jspassgen's and cipher's badges and segment readout put accent text
+    # passphrase's and cipher's badges and segment readout put accent text
     # on the accent tint, not the --on-accent-soft ink.
-    "jspassgen": [
+    "passphrase": [
         ("--accent", "--accent-soft", AAA_TEXT, "accent text on accent tint"),
     ],
     "cipher": [

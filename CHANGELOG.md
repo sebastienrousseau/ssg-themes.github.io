@@ -11,91 +11,58 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Added
 
-- corrallib: a site-tier theme holding the corrallib.com layouts, the
-  first of the portfolio sites to build from a theme in this gallery
-  after sebastienrousseau. It carries the site's pages as English
-  samples with French translations, and passes the gallery contrast
-  gate with a new Display P3 block that the site adopts. It carries the
-  gallery's 44px round mode control and 44px masthead links, which the
-  AAA gate requires of every theme.
-- jspassgen-site: the jspassgen.com layouts as a site-tier theme, built
-  the same way. It is a separate design from the `jspassgen` gallery
-  theme.
-- audioanalyser: the audioanalyser.pro layouts as a site-tier theme,
-  built the same way, with the site's sixteen pages in English and
-  French. Its dark-mode Display P3 tokens gain about a tenth more chroma
-  rather than a fifth, which would leave the P3 gamut.
-- kyberlib: the kyberlib.com layouts as a site-tier theme, built the
-  same way, with the site's seventeen pages in English and French. Its
-  P3 tokens follow the same rule: a fifth more chroma in light mode, a
-  tenth in dark mode.
-- rustlogs: the rustlogs.com layouts as a site-tier theme, built the
-  same way, with the site's seventeen pages in English and French. Its
-  P3 tokens gain about a fifth more chroma, a little less for the
-  light accent and its hover, which would otherwise leave the gamut.
-- vrdlib: the vrdlib.com layouts as a site-tier theme, built the same
-  way, with the site's seventeen pages in English and French. Its P3
-  tokens gain a fifth more chroma in light mode and about a tenth in
-  dark mode, where a fifth would leave the gamut.
-- crypto-service: the crypto-service.co layouts as a site-tier theme.
-  It is the PRISM design as pain001.com uses it, with the site's own
-  additions and its thirty pages, in English only because the site has
-  no other locale. It takes the gallery's mode control, and its tables
-  scroll inside their wrapper on a phone; the site carries both.
-- pain001: the pain001.com layouts as a site-tier theme: PRISM as the
-  site defines it, with its demo, comparison, bank-evidence and contact
-  layouts, its English pages, and a short page for each page the site
-  generates at build time (message specifications, the example corpus,
-  its other languages) that links to the live one. Its gallery run found
+- Fourteen site-tier themes, each the layouts of a live site, named for
+  what they are for rather than for the site: Fleet (a command-line tool
+  for many repositories), Keystone (a JavaScript library), Spectrum (an
+  audio and signal tool), Enclave (a cryptography library), Journal (a
+  logging library), Entropy (a random-number library), Vault (a security
+  service on the PRISM design), Remit (a payments and finance product on
+  PRISM, with demo, comparison, evidence and contact layouts), Ride (a
+  cycling and training club, with a full-height ride video), Statement
+  (a bank-statement parser on PRISM), Launch (a developer-tool launch
+  site on the Velocity layouts), Digest (a hashing library, derived from
+  Cipher, whose MIT licence travels with it in `LICENSES/`), Passkey (a
+  password app in English, German, Spanish and French) and Toolkit (a
+  utility library's documentation in the same four languages). Each
+  passes the gallery contrast gate, several with a Display P3 block
+  that restates the accent and focus tokens with more chroma at
+  unchanged luminance, and each carries the gallery's 44px round mode
+  control and 44px masthead links, which the AAA gate requires of
+  every theme. Every image loads from cloudcdn.pro.
+- Ride's ride video is one 604 KiB 960x540 file that starts after the
+  page loads, never for reduced motion or Save-Data, behind a 44px
+  pause button, and its banners are 800 and 1600 pixel WebP. It adds
+  the gallery's mode control and dark tokens.
+- Passkey and Toolkit add a 404 page in each of their three other
+  languages, which the translation gate requires; Toolkit's header
+  gains the generator's search slot.
+- Remit's layouts build their own Contents rail, and its tick marks,
+  run-panel glow, select chevrons and figure reveal let axe measure
+  every text run: pa11y passes all of its pages. Its gallery run found
   standalone links under 44px, code blocks wider than a phone and an
-  empty tab stop on the demo page, fixed in the layouts and so on the
-  site. It keeps the site's SVG mode control, because the site's own
-  gate rejects emoji in CSS `content`. Its layouts build the Contents
-  rail the site adds after its build, and its tick marks, run-panel
-  glow, select chevrons and figure reveal changed on the site so that
-  axe can measure every text run: pa11y passes all 34 of its pages.
-- eaglerex: the eaglerex.com layouts as a site-tier theme, ported from
-  the site's Jekyll layouts with its seven pages and 404 in English. Its
-  ride video, 8.5 MB in three formats on the site, is one 604 KiB
-  960x540 file that starts after the page loads, never for reduced
-  motion or Save-Data, behind a 44px pause button; its 2.4 to 3.5 MB PNG
-  banners are 800 and 1600 pixel WebP. It adds the gallery's mode
-  control and dark tokens, which the site had not had.
-- camt053: the camt053.com layouts as a site-tier theme, derived from
-  the pain001.com theme on the PRISM design without its demo,
-  comparison, bank-evidence and contact layouts, with the site's nine
-  pages and 404 in English only, as the site is. Every image loads from
-  cloudcdn.pro.
-- static-site-generator: the static-site-generator.com layouts as a
-  site-tier theme: Velocity with the terracotta accent of the ssg logo,
-  with the site's fourteen pages and 404 in English only, as the site
-  is. It ships no images of its own: every image loads from
-  cloudcdn.pro. It carries the site's security.txt, which its security
-  page links.
-- hshlib: the hshlib.com layouts as a site-tier theme, derived from
-  the cipher theme, with the site's sixteen pages and 404 in English
-  only, as the site is. cipher's MIT licence travels with it in
-  LICENSES/.
-- password-generator: the password-generator.pro layouts as a
-  site-tier theme, adapted from the jspassgen.com theme, with the site's
-  home and about pages in English, German, Spanish and French. The
-  gallery adds a 404 page in each of the three other languages, which
-  the translation gate requires; the site itself has only the English
-  one. Every image loads from cloudcdn.pro.
-- minifunctions: the minifunctions.com layouts as a site-tier theme,
-  adapted from the password-generator.pro theme in rust orange, with the
-  site's four pages in English, German, Spanish and French. As for
-  password-generator, the gallery adds a 404 page in each of the three
-  other languages and the header gains the generator's search slot.
-  Every image loads from cloudcdn.pro.
+  empty tab stop on the demo page, all fixed in the layouts. It keeps
+  an SVG mode control rather than emoji in CSS `content`.
 
 ### Changed
 
+- Every brand-named theme is renamed and made anonymous: its name says
+  what it is for, and its manifests, README, sample content in every
+  language, screenshots and layouts carry no site, product, person or
+  company name. A site keeps its own brand in its own config and front
+  matter. The renames are audioanalyser to spectrum, corrallib to fleet,
+  crypto-service to vault, eaglerex to ride, jspassgen to passphrase,
+  jspassgen-site to keystone, kyberlib to enclave, pain001 to remit,
+  rustlogs to journal, sebastienrousseau to profile, vrdlib to entropy,
+  passmcp to relay, camt053 to statement, static-site-generator to
+  launch, hshlib to digest, password-generator to passkey and
+  minifunctions to toolkit. The slugs already deployed keep a redirect
+  stub at their old path and their old download URLs, both gated by
+  `validate.py`.
 - The modes suite checks what the colour-mode control does, not how it
   is drawn: three states in order, an accessible name that carries the
   announced state, a 44px target, a choice that survives a reload, and
   the canvas each mode gives. It no longer requires Voxt's emoji glyphs
-  and exact colours, which failed pain001's SVG control while it worked.
+  and exact colours, which failed Remit's SVG control while it worked.
   A self-test runs it on a fixture control broken six ways.
 - CI builds the themes against ssg 0.0.77 (was 0.0.72), the latest
   release; 0.0.76's code highlighting uses its own AAA token palette.
@@ -103,48 +70,33 @@ step by 0.0.1 per release. The full notes for each release live in
   actions 4.39.5, actions/setup-node 7.2.0, and @playwright/test 1.65.1,
   axe-core 4.14.1 and @axe-core/playwright 4.14.1 in `tests/responsive`
   (Dependabot #60, #61, #62, #65 and #67).
-- kyberlib: the home page's "In numbers" block is recounted at
-  kyberlib 0.0.21, the latest release. The four figures are unchanged.
 
 ### Fixed
 
-- The crypto-service gallery card, in English and French, closes its
-  `<article>`; the pain001 card had been nested inside it.
-- rustlogs: the user manual links (footer, About, Getting started and
-  the API guide, English and French) point at
-  docs.rustlogs.com/manual/index.html, where rlg's docs build now
-  publishes it; doc.rustlogs.com and the bare /manual/ both redirect.
-- kyberlib and rustlogs: the API guide moves from /documentation/ to
+- The Vault gallery card, in English and French, closes its
+  `<article>`; the Remit card had been nested inside it.
+- Enclave and Journal: the API guide moves from /documentation/ to
   /guide/, with every link, the header panel, the footer and the French
-  page following it. kyberlib.com and rustlogs.com redirect
-  /documentation to their docs.* API reference, so a page there would
-  be unreachable and leave a redirect in the sitemap and navigation.
-- sebastienrousseau: the theme is the one sebastienrousseau.com runs
-  again. The site reverted design v3 (site v0.0.36) on 12 November,
-  after it rendered pages incorrectly in production, and has since
-  pinned theme commits on a `site-pin/` line that never reached this
-  branch: the gallery kept showing v3 and its demo pages for the v3
-  menus. The theme now equals the site's pin (`feec851`, with the live
-  clock and the Formspree newsletter form), plus the story hero image
-  sizes from `15dd583`, which the pin line lacked.
-  The hero's live clock is drawn by the site's Worker at
-  `/api/clock/`; the demo ships the profile's two plain clock panels
-  there (`assets/_root/api/clock/`), and both clock images carry
-  `aria-hidden="true"`, the decorative marker ssg's WCAG 1.1.1 check
-  reads, beside their empty `alt`. Phones (under 48em) no longer show the
-  clock: there it was the hero's largest element and held Largest
-  Contentful Paint at 2.7 s on Lighthouse CI's mobile profile. Hidden,
-  its lazy images are never fetched.
+  page following it; their sites redirect /documentation to an API
+  reference, so a page there would be unreachable.
+- Profile: the theme is the one its site runs again, after the site
+  reverted a design that rendered pages incorrectly in production; the
+  gallery had kept showing the reverted design. The hero's live clock
+  is drawn by the site's Worker at `/api/clock/`; the demo ships two
+  plain clock panels there (`assets/_root/api/clock/`), and both clock
+  images carry `aria-hidden="true"` beside their empty `alt`. Phones
+  (under 48em) no longer show the clock, which held Largest Contentful
+  Paint at 2.7 s on Lighthouse CI's mobile profile.
 - The "All N themes" return pill sits in the page flow after each theme
   demo instead of fixed to the bottom-left corner, where it covered a
-  theme's own sticky or fixed content (pain001's section menu at
+  theme's own sticky or fixed content (Remit's section menu at
   1024x768). It is the last stop of the keyboard order.
 - cipher: the home page sends 50885 bytes, 315 under the 50 KiB budget
   it had come within 4 bytes of. `main.js` loses `dockSearchButton()`
   and `styles.css` its `[data-ssg-search]` rule: ssg 0.0.77 puts its
   search button in the header slot at build time, so no built page has
   a slot left for either to act on.
-- jspassgen: the header no longer shifts the page on load (CLS 0.028,
+- Passphrase: the header no longer shifts the page on load (CLS 0.028,
   now 0). `theme-init.js` was the only theme script loaded with `defer`,
   so the `no-js` header, with its navigation laid out as an open row,
   painted first and collapsed behind the menu button once the script ran.
@@ -159,24 +111,17 @@ step by 0.0.1 per release. The full notes for each release live in
   archetypes' shared base and is only checked on them; a site theme
   ships its own design system, so the rule asked for a file nothing
   loads.
-- jspassgen: without JavaScript the header links sat in one row beside
+- Passphrase: without JavaScript the header links sat in one row beside
   the brand and ran past a 320px screen (WCAG 1.4.10); below 62rem they
   now take a row of their own and wrap.
-- sebastienrousseau: the home credentials line counts packages with a
-  `packages_published` KPI span, filled at build time like the numbers
-  rail; it said "179 open-source packages" as plain text while the rail
-  read 199.
-- sebastienrousseau: the EPAA white paper links (13 layouts and the demo
-  research pages) point at EPAA's new address; the old 2025/09 file
-  returns 404. The papers page states the new file's size, 18.7 MB.
-- sebastienrousseau: two or more buttons in a feature card wrap as a row
+- Profile: two or more buttons in a feature card wrap as a row
   with a 12px gap; on a phone they stacked with no space between them.
 - Every theme with a `.section` rule (21 of them): the rule no longer
   reaches inside code blocks. The highlighter names brackets
   `punctuation section`, so each `(`, `)` and `{` took the section's
   vertical padding and its box covered the tokens on nearby lines.
   Nothing moved on screen, but axe could not measure the covered text
-  and pa11y failed the jspassgen-site documentation pages. The selector
+  and pa11y failed the Keystone documentation pages. The selector
   is now `.section:where(:not(pre *))`, with the same specificity.
 - Deploy: every theme's `.well-known/` folder (mcp.json, ai-plugin.json,
   security.txt) is published. The build artifact left hidden files out,
@@ -187,13 +132,13 @@ step by 0.0.1 per release. The full notes for each release live in
   checked, so it was measured as a standalone target.
 - CI: the focus suite runs as three jobs (`AAA_PART`); with the two new
   themes it ran past the 120-minute job limit as one.
-- pain001: without JavaScript, below 64rem, the brand sits on the first
+- Remit: without JavaScript, below 64rem, the brand sits on the first
   row beside the search button and "Try it free". The open menu made the
   header 294px tall and the brand was centred on all of it, 125px below
   the two actions; the responsive audit reported the search trigger as
   `control-misaligned` at 768 and 820px. The actions now share a
   `.nav-actions` row, and the no-script header aligns to its first row.
-- pain001: on the comparison layout below 48rem, the matrix becomes one
+- Remit: on the comparison layout below 48rem, the matrix becomes one
   card per question, each value under its column's name, and the
   section menu wraps in the page flow instead of pinning. Both scrolled
   sideways, and at 390px axe could not check the contrast of the two
@@ -208,7 +153,7 @@ step by 0.0.1 per release. The full notes for each release live in
   viewport and tab, and `run.sh` retries the batch once in a fresh
   browser. The focus self-test plants both hangs and checks each fails
   by name.
-- pain001: on phones (up to 30rem) the home hero card overlaps the
+- Remit: on phones (up to 30rem) the home hero card overlaps the
   photo by its own 1.5rem padding instead of 3rem. At 320px the
   photo's lower edge ran through the wrapped eyebrow; the text sat on
   the solid card, but axe reported it as partly obscured.

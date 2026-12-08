@@ -1,0 +1,18 @@
+{
+  "name": "ride",
+  "title": "Ride",
+  "display_name": "Ride",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://eaglerex.com",
+  "version": "1.0.0",
+  "description": "Sports-club theme for cycling and training: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages.",
+  "author": "Sebastien Rousseau",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/ride/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

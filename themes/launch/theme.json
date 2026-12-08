@@ -1,0 +1,18 @@
+{
+  "name": "launch",
+  "title": "Launch",
+  "display_name": "Launch",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://static-site-generator.com",
+  "version": "1.0.0",
+  "description": "Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar.",
+  "author": "Sebastien Rousseau",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/launch/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

@@ -1,0 +1,18 @@
+{
+  "name": "statement",
+  "title": "Statement",
+  "display_name": "Statement",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://camt053.com",
+  "version": "1.0.0",
+  "description": "Bank-statement parser theme on the PRISM design: mega-menu navigation, a product home page and long-form content pages.",
+  "author": "Sebastien Rousseau",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/statement/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

@@ -1,0 +1,33 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Passkey"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Multilingual password app theme: a language menu, a logo hero home page and documentation-style content pages in English, German, Spanish and French."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/passkey/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A first-party site theme: the production layouts of one live site. Its
+# CI flattens this directory at a pinned commit and fails when its
+# _layouts/ differ (see README.md).
+tier = "site"
+origin = "https://password-generator.pro"
+budget_kb = 96
+transfer_budget_kb = 1024
+allowed_origins = [
+  "password-generator.pro", # canonical host in JSON-LD and samples
+  "cloudcdn.pro",           # every image: logo, favicon, Open Graph card
+  "sebastienrousseau.com",  # author and copyright link (AGENTS.md 7.1.2)
+]
+
+tags = ["product","desktop-app","security","passwords","i18n","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","four-locales"]
+
+[[authors]]
+name = "Sebastien Rousseau"
+homepage = "https://sebastienrousseau.com/"

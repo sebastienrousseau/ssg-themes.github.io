@@ -1,0 +1,26 @@
+# Site theme of audioanalyser.pro, extracted from the site's own _layouts/
+# and _posts/. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Audio Analyser"
+site_title = "Audio Analyser: speech-to-text and text analysis with Azure AI"
+site_description = "Audio Analyser is an open-source Python command-line tool that records audio, transcribes it with Azure AI Speech, analyses the text with Azure AI Language and writes recommendations with a choice of language model."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/spectrum/content"
+template_dir = "themes/spectrum/_layouts"
+output_dir = "public/spectrum"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

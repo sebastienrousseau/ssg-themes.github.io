@@ -38,11 +38,11 @@ CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfoli
 THEMES = (
     "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
-    "quill", "curio", "passmcp", "jspassgen", "signal", "stablo", "steward",
-    "velocity", "visage", "vista", "voxt", "sebastienrousseau", "corrallib", "jspassgen-site",
-    "audioanalyser", "kyberlib", "rustlogs", "vrdlib", "crypto-service",
-    "pain001", "eaglerex", "camt053", "static-site-generator", "hshlib",
-    "password-generator", "minifunctions",
+    "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
+    "velocity", "visage", "vista", "voxt", "profile", "fleet", "keystone",
+    "spectrum", "enclave", "journal", "entropy", "vault",
+    "remit", "ride", "statement", "launch", "digest",
+    "passkey", "toolkit",
 )
 
 REQUIRED_FILES = (
@@ -269,10 +269,21 @@ def tracked_junk(root: Path) -> list[str]:
 # resolving — silently turning a working URL into a 404 is the failure this
 # guards against, and it is invisible without a check because the build
 # succeeds either way.
-# `sebastienrousseau` left this map on 2026-10-06: the path is a real theme
-# again (the site's own), so the redirect to atlas would shadow it.
+# The brand-named themes were renamed on 2026-12-08; the slugs below had
+# been deployed from main. Keep in step with LEGACY_RENAMES in build.sh.
 LEGACY_PATHS = {
     "portfolio": "apex",
+    "audioanalyser": "spectrum",
+    "corrallib": "fleet",
+    "crypto-service": "vault",
+    "jspassgen-site": "keystone",
+    "jspassgen": "passphrase",
+    "kyberlib": "enclave",
+    "pain001": "remit",
+    "passmcp": "relay",
+    "rustlogs": "journal",
+    "sebastienrousseau": "profile",
+    "vrdlib": "entropy",
 }
 
 

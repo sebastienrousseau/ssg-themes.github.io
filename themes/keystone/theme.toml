@@ -1,0 +1,34 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Keystone"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "JavaScript library product theme: a product home page and documentation-style content pages behind a sticky top bar, English and French."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/keystone/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A first-party site theme: the production layouts of one live site. Its
+# CI flattens this directory at a pinned commit and fails when its
+# _layouts/ differ (see README.md). Distinct from the gallery's
+# `jspassgen` theme, which is a separate design.
+tier = "site"
+origin = "https://jspassgen.com"
+budget_kb = 96
+transfer_budget_kb = 1024
+allowed_origins = [
+  "jspassgen.com",          # canonical host in JSON-LD and samples
+  "cloudcdn.pro",           # logo and favicon the site serves (img-src)
+  "sebastienrousseau.com",  # author and copyright link (AGENTS.md 7.1.2)
+]
+
+tags = ["product","developer-tools","cli","security","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa"]
+
+[[authors]]
+name = "Sebastien Rousseau"
+homepage = "https://sebastienrousseau.com/"

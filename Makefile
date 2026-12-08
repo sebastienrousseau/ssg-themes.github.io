@@ -21,9 +21,9 @@ help:
 	@echo "  make build-kaishi     Build the Kaishi theme"
 	@echo "  make build-kinetic    Build the Kinetic theme"
 	@echo "  make build-lucid      Build the Lucid theme"
-	@echo "  make build-jspassgen  Build the jspassgen theme"
+	@echo "  make build-passphrase  Build the Passphrase theme"
 	@echo "  make build-noir       Build the Noir theme"
-	@echo "  make build-passmcp    Build the passmcp theme"
+	@echo "  make build-relay      Build the Relay theme"
 	@echo "  make build-prism      Build the Prism theme"
 	@echo "  make build-quill      Build the Quill theme"
 	@echo "  make build-curio      Build the Curio theme"
@@ -33,21 +33,21 @@ help:
 	@echo "  make build-velocity   Build the Velocity theme"
 	@echo "  make build-visage     Build the Visage theme"
 	@echo "  make build-vista      Build the Vista theme"
-	@echo "  make build-sebastienrousseau  Build the sebastienrousseau site theme"
-	@echo "  make build-corrallib  Build the corrallib site theme"
-	@echo "  make build-jspassgen-site  Build the jspassgen.com site theme"
-	@echo "  make build-audioanalyser  Build the audioanalyser.pro site theme"
-	@echo "  make build-kyberlib  Build the kyberlib.com site theme"
-	@echo "  make build-rustlogs  Build the rustlogs.com site theme"
-	@echo "  make build-vrdlib    Build the vrdlib.com site theme"
-	@echo "  make build-crypto-service  Build the crypto-service.co site theme"
-	@echo "  make build-pain001   Build the pain001.com site theme"
-	@echo "  make build-eaglerex  Build the eaglerex.com site theme"
-	@echo "  make build-camt053   Build the camt053.com site theme"
-	@echo "  make build-static-site-generator  Build the static-site-generator.com site theme"
-	@echo "  make build-hshlib    Build the hshlib.com site theme"
-	@echo "  make build-password-generator  Build the password-generator.pro site theme"
-	@echo "  make build-minifunctions  Build the minifunctions.com site theme"
+	@echo "  make build-profile    Build the Profile theme"
+	@echo "  make build-fleet      Build the Fleet theme"
+	@echo "  make build-keystone   Build the Keystone theme"
+	@echo "  make build-spectrum   Build the Spectrum theme"
+	@echo "  make build-enclave    Build the Enclave theme"
+	@echo "  make build-journal    Build the Journal theme"
+	@echo "  make build-entropy    Build the Entropy theme"
+	@echo "  make build-vault      Build the Vault theme"
+	@echo "  make build-remit      Build the Remit theme"
+	@echo "  make build-ride       Build the Ride theme"
+	@echo "  make build-statement  Build the Statement theme"
+	@echo "  make build-launch     Build the Launch theme"
+	@echo "  make build-digest     Build the Digest theme"
+	@echo "  make build-passkey    Build the Passkey theme"
+	@echo "  make build-toolkit    Build the Toolkit theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
@@ -71,7 +71,7 @@ build-atlas:
 
 .PHONY: build-kaishi build-prism
 
-.PHONY: build-cadence build-cipher build-control-centre build-covenant build-hearth build-intent build-kairo build-noir build-curio build-passmcp build-jspassgen build-signal build-steward build-visage
+.PHONY: build-cadence build-cipher build-control-centre build-covenant build-hearth build-intent build-kairo build-noir build-curio build-relay build-passphrase build-signal build-steward build-visage
 
 build-cadence:
 	@bash scripts/build.sh cadence
@@ -127,61 +127,61 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site build-audioanalyser build-kyberlib build-rustlogs build-vrdlib build-crypto-service build-pain001 build-eaglerex build-camt053 build-static-site-generator build-hshlib build-password-generator build-minifunctions
+.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit
 
 build-vista:
 	@bash scripts/build.sh vista
 
-build-sebastienrousseau:
-	@bash scripts/build.sh sebastienrousseau
+build-profile:
+	@bash scripts/build.sh profile
 
-build-corrallib:
-	@bash scripts/build.sh corrallib
+build-fleet:
+	@bash scripts/build.sh fleet
 
-build-jspassgen-site:
-	@bash scripts/build.sh jspassgen-site
+build-keystone:
+	@bash scripts/build.sh keystone
 
-build-audioanalyser:
-	@bash scripts/build.sh audioanalyser
+build-spectrum:
+	@bash scripts/build.sh spectrum
 
-build-kyberlib:
-	@bash scripts/build.sh kyberlib
+build-enclave:
+	@bash scripts/build.sh enclave
 
-build-rustlogs:
-	@bash scripts/build.sh rustlogs
+build-journal:
+	@bash scripts/build.sh journal
 
-build-vrdlib:
-	@bash scripts/build.sh vrdlib
+build-entropy:
+	@bash scripts/build.sh entropy
 
-build-crypto-service:
-	@bash scripts/build.sh crypto-service
+build-vault:
+	@bash scripts/build.sh vault
 
-build-pain001:
-	@bash scripts/build.sh pain001
+build-remit:
+	@bash scripts/build.sh remit
 
-build-eaglerex:
-	@bash scripts/build.sh eaglerex
+build-ride:
+	@bash scripts/build.sh ride
 
-build-camt053:
-	@bash scripts/build.sh camt053
+build-statement:
+	@bash scripts/build.sh statement
 
-build-static-site-generator:
-	@bash scripts/build.sh static-site-generator
+build-launch:
+	@bash scripts/build.sh launch
 
-build-hshlib:
-	@bash scripts/build.sh hshlib
+build-digest:
+	@bash scripts/build.sh digest
 
-build-password-generator:
-	@bash scripts/build.sh password-generator
+build-passkey:
+	@bash scripts/build.sh passkey
 
-build-minifunctions:
-	@bash scripts/build.sh minifunctions
+build-toolkit:
+	@bash scripts/build.sh toolkit
 
-build-passmcp:
-	@bash scripts/build.sh passmcp
+build-relay:
+	@bash scripts/build.sh relay
 
-build-jspassgen:
-	@bash scripts/build.sh jspassgen
+build-passphrase:
+	@bash scripts/build.sh passphrase
 
 # `check-weight` needs a build to inspect, so it depends on one. The other
 # two gates read source and run standalone.

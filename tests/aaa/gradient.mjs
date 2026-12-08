@@ -23,7 +23,7 @@ import { PNG } from 'pngjs';
 const BASE = process.env.BASE || 'http://127.0.0.1:8732';
 const SEL = [
   '.brand-mark', '.hero h1', '.hero .lead',
-  // sebastienrousseau: text on a photograph or a gradient, which axe
+  // profile: text on a photograph or a gradient, which axe
   // cannot rule on and scripts/pa11y.sh therefore leaves to this gate.
   '.feat-finale .feat-eyebrow', '.feat-finale .feat-headline', '.feat-finale .feat-sub',
   '.feat-finale .pill.ghost', '.pl-topper h1', '.pl-topper .sub',
@@ -37,7 +37,7 @@ const SEL = [
   '.feat-hero .feat-cta .pill.ghost', '.feat-hero .hero-creds',
   // The Contact note sits over the clock's glow.
   '.contact-aside-note', '.contact-aside-note a',
-  // eaglerex: the crest caption and the subtitle sit on the dimmed hero
+  // ride: the crest caption and the subtitle sit on the dimmed hero
   // video (its poster when motion is reduced), which axe cannot rule on.
   '.hero .brand figcaption', '.hero .subtitle em',
 ];

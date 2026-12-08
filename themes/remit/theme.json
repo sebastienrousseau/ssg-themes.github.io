@@ -1,0 +1,18 @@
+{
+  "name": "remit",
+  "title": "Remit",
+  "display_name": "Remit",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://pain001.com",
+  "version": "1.0.0",
+  "description": "Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form.",
+  "author": "Sebastien Rousseau",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/remit/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

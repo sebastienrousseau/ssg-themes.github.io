@@ -84,7 +84,7 @@ overlay_text = [
     # "↓" in an aria-hidden span, which axe cannot rule on because the element
     # "contains only non-text characters". It is white on #211728 at 17.24:1.
     '.privacy-panel a span',
-    # sebastienrousseau. Text on a photograph or gradient (axe: "background
+    # profile. Text on a photograph or gradient (axe: "background
     # gradient", "pseudo element" for the finale's darkening layer): each of
     # these selectors is in tests/aaa/gradient.mjs and measured from rendered
     # pixels at every animation-free frame; the tightest is the story-hero
@@ -125,7 +125,7 @@ overlay_text = [
     # the clock's own SVG text only. The note above it sits over the glow
     # and is measured from pixels by tests/aaa/gradient.mjs.
     '.contact-clock',
-    # eaglerex: the crest caption and subtitle sit on the dimmed hero
+    # ride: the crest caption and subtitle sit on the dimmed hero
     # video, which axe cannot see through (CI reported both as failing
     # contrast). tests/aaa/gradient.mjs measures them from pixels.
     '.hero .brand figcaption', '.hero .subtitle em',

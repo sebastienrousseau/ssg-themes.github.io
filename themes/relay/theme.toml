@@ -1,0 +1,13 @@
+name = "Relay"
+license = "MIT"
+licenselink = "https://opensource.org/license/mit"
+description = "MCP server and connector theme: a verdict-first readout, severity ledgers and request-level evidence for verification tools."
+homepage = "https://themes.static-site-generator.com/relay/"
+demosite = "https://themes.static-site-generator.com/relay/"
+tags = ["developer-tools", "security", "documentation", "accessible", "responsive"]
+features = ["dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "severity ledger", "evidence tables", "print stylesheet"]
+min_version = "0.0.56"
+
+[author]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"
