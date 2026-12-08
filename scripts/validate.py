@@ -407,6 +407,35 @@ def check_anonymous(theme: Path, name: str) -> list[str]:
     return errors
 
 
+HEAD_RE = re.compile(r"<head\b.*?</head>", re.S | re.I)
+COMMENT_RE = re.compile(r"<!--(.*?)-->", re.S)
+QUOTES = "'\"\u2018\u2019\u201c\u201d"
+
+
+def check_head_comments(theme: Path, name: str) -> list[str]:
+    """Fails on a quote or apostrophe inside a comment in a layout's <head>.
+
+    ssg 0.0.77's SRI pillar misreads a <head> holding a comment with an
+    unpaired apostrophe and reports "SRI mismatch" for a correct hash,
+    which fails a site's build. Any quote is refused, so a pair cannot
+    become unpaired in a later edit.
+    """
+    errors: list[str] = []
+    for path in sorted((theme / "_layouts").glob("*.html")):
+        text = path.read_text(encoding="utf-8")
+        head = HEAD_RE.search(text)
+        if not head:
+            continue
+        for comment in COMMENT_RE.finditer(head.group(0)):
+            if any(q in comment.group(1) for q in QUOTES):
+                line = text.count("\n", 0, head.start() + comment.start()) + 1
+                errors.append(
+                    f"{name}: _layouts/{path.name}:{line} has a quote in a <head> "
+                    "comment; ssg's SRI check misreads it, so reword it"
+                )
+    return errors
+
+
 def check_theme(root: Path, name: str) -> list[str]:
     errors: list[str] = []
     theme = root / "themes" / name
@@ -847,6 +876,7 @@ def main() -> int:
 
     for name in THEMES:
         all_errors.extend(check_theme(root, name))
+        all_errors.extend(check_head_comments(root / "themes" / name, name))
 
     all_errors.extend(check_registration(root))
     all_errors.extend(tracked_junk(root))

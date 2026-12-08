@@ -9,7 +9,7 @@
 
     <title>{{title}}</title>
 
-    <!-- Strict same-origin policy; see README "Security". `form_origin`
+    <!-- Strict same-origin policy; see the Security section of the README. `form_origin`
          must name your form endpoint or the browser blocks the POST. -->
     <meta
       http-equiv="Content-Security-Policy"
@@ -43,8 +43,8 @@
 
     <link rel="canonical" href="{{permalink}}" />
 
-    <!-- Alternate-language links are injected here by the generator's
-         i18n plugin, from the `translation_key` front-matter field —
+    <!-- Alternate-language links are injected here by the i18n
+         plugin of the generator, from the `translation_key` front-matter field —
          that is what pairs /atlas/about/ with /atlas/fr/a-propos/.
 
          Do not hand-write them. The injector is idempotent: it skips
@@ -57,7 +57,7 @@
          once per SITE, so they hang off `asset_path` (the site root)
          rather than `base_path` (the locale root). Under `base_path` a
          French page would ask for `/atlas/fr/styles.css`, which is
-         never written. The feeds cover every locale's content. -->
+         never written. The feeds cover the content of every locale. -->
     <link rel="alternate" type="application/rss+xml" title="{{name}} — RSS" href="{{site_path}}rss.xml" />
     <link rel="alternate" type="application/atom+xml" title="{{name}} — Atom" href="{{site_path}}atom.xml" />
     <link rel="alternate" type="application/feed+json" title="{{name}} — JSON Feed" href="{{site_path}}feed.json" />
@@ -72,7 +72,7 @@
          ignore the hint and perform an ordinary navigation. -->
     <meta name="view-transition" content="same-origin" />
 
-    <!-- Authored structured data; see README "Structured data". -->
+    <!-- Authored structured data; see the Structured data section of the README. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -99,8 +99,7 @@
       }
     </script>
 
-    <!-- Skeletonic Stylus core, loaded before the theme's own
-         stylesheet so its @layer skeletonic.* blocks are declared
+    <!-- Skeletonic Stylus core, loaded before the theme stylesheet so its @layer skeletonic.* blocks are declared
          first and the theme wins every overlap. -->
     <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
     <link rel="stylesheet" href="{{site_path}}styles.css" />

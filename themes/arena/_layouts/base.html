@@ -32,7 +32,7 @@
   {{#if banner}}<meta property="og:image" content="{{banner}}" />
   <meta name="twitter:image" content="{{banner}}" />{{/if}}
 
-  <!-- The page's address. The not-found page replaces this block with
+  <!-- The canonical address of the page. The not-found page replaces this block with
        nothing: it has no canonical address to declare. -->
   {{#block "address"}}<link rel="canonical" href="{{permalink}}" />
   <meta property="og:url" content="{{permalink}}" />

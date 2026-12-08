@@ -22,12 +22,12 @@
 
     <!-- Strict CSP. Inline JSON-LD script blocks
          are allowed *by hash only* — scripts/postbuild.py computes the SHA-256
-         of each block at build time and injects the 'sha256-<base64>' tokens
+         of each block at build time and injects the sha256-<base64> tokens
          into script-src below before the file is served. Browsers will then
          allow that exact byte-for-byte content and nothing else.
-         'inline-speculation-rules' (hyphens! W3C spec) permits the
+         inline-speculation-rules (hyphens! W3C spec) permits the
          Speculation Rules API hover prerender script. frame-ancestors
-         is set via Cloudflare Transform Rules — meta CSP doesn't honour
+         is set via Cloudflare Transform Rules — meta CSP does not honour
          it (see DEPLOY.md). -->
     <meta http-equiv="Content-Security-Policy"
       content="default-src 'self';
@@ -62,7 +62,7 @@
     <link rel="alternate" type="application/feed+json" href="/feed.json" title="JSON Feed" />
     <link rel="preconnect" href="https://cloudcdn.pro" crossorigin />
 {{#block "font_preload"}}{{/block}}    <link rel="stylesheet" href="/fonts/fonts.css" />
-    <!-- Preload the LCP hero portrait so it doesn't compete with the
+    <!-- Preload the LCP hero portrait so it does not compete with the
          render-blocking JS bundle on throttled mobile connections.
          Lighthouse-simulated Slow-4G has been pinning LCP at ~5.6s; the
          observed (real-network) LCP is 165 ms. This hint pulls the

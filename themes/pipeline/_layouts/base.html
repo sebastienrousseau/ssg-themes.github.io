@@ -8,8 +8,8 @@
   <meta name="author" content="{{author}}" />
   <meta name="description" content="{{description}}" />
   {{#block "meta_robots"}}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />{{/block}}
-  <!-- Same-origin policy. `img_origin` names the host the site's images
-       come from and `form_origin` the contact form's endpoint; both are
+  <!-- Same-origin policy. `img_origin` names the host that serves the
+       site images and `form_origin` the contact form endpoint; both are
        front matter, so the theme names no host of its own. -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: {{img_origin}}; font-src 'self'; connect-src 'self' {{form_origin}}; manifest-src 'self'; form-action 'self' {{form_origin}}" />
   <meta name="color-scheme" content="light dark" />
