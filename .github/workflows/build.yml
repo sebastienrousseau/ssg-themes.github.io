@@ -152,11 +152,18 @@ jobs:
   # runner's system Chrome through ChromeDriver, and the two drift: it
   # failed all 25 pages with "This version of ChromeDriver only supports
   # Chrome version 151".
+  # One job per gate: run in series over ~980 pages they outran the
+  # 120-minute limit (layout 24 min and interaction 61 min on 1d1ee16,
+  # with semantics still running at the cut-off).
   browser:
-    name: Browser gates (layout, interaction, semantics, axe)
+    name: Browser gates (${{ matrix.gate }})
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        gate: [audit, interaction, semantics, axe]
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -181,6 +188,7 @@ jobs:
       - name: Browser gates
         env:
           RESPONSIVE_BATCHES: "1"
+          RESPONSIVE_GATES: ${{ matrix.gate }}
         run: bash tests/responsive/run.sh
 
   # The AAA suites measure what the browser paints, which the stylesheet

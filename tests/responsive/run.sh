@@ -96,6 +96,16 @@ PY
 # leave the suite measuring a subset next time. RESPONSIVE_BATCHES=1 gives
 # the old single pass.
 BATCHES="${RESPONSIVE_BATCHES:-5}"
+# RESPONSIVE_GATES picks which gates run, all four by default. CI runs one
+# job per gate: together, at ~980 pages, they outran the 120-minute job
+# limit (layout 24 min, interaction 61 min, then semantics and axe).
+GATES="${RESPONSIVE_GATES:-audit interaction semantics axe}"
+for gate in ${GATES}; do
+  case "${gate}" in
+    audit | interaction | semantics | axe) ;;
+    *) echo "error: unknown gate '${gate}' in RESPONSIVE_GATES" >&2; exit 2 ;;
+  esac
+done
 ALL="$(mktemp)"
 cp tests/responsive/pages.txt "${ALL}"
 PAGES_BACKUP="${ALL}"
@@ -107,7 +117,7 @@ per=$(( (total + BATCHES - 1) / BATCHES ))
 # wrong reason.
 node tests/responsive/clip-selftest.mjs
 
-for gate in audit interaction semantics axe; do
+for gate in ${GATES}; do
   for (( i = 0; i < BATCHES; i++ )); do
     # The blocked-island check looks for a pricing page and falls back to
     # the first page in the list when it finds none, so every batch keeps
