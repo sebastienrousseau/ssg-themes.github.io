@@ -413,7 +413,28 @@ def check_anonymous(theme: Path, name: str) -> list[str]:
 
 HEAD_RE = re.compile(r"<head\b.*?</head>", re.DOTALL | re.IGNORECASE)
 COMMENT_RE = re.compile(r"<!--(.*?)-->", re.DOTALL)
+PARTIAL_RE = re.compile(r"\{\{>\s*([\w/.-]+)")
 QUOTES = "'\"\u2018\u2019\u201c\u201d"
+
+
+def head_regions(theme: Path) -> list[tuple[Path, str, int]]:
+    """Each layout's <head>, and every partial it includes, as (file, text, offset).
+
+    The offset is where the text starts in its file, for line numbers.
+    """
+    layouts = theme / "_layouts"
+    regions: list[tuple[Path, str, int]] = []
+    for path in sorted(layouts.glob("*.html")):
+        text = path.read_text(encoding="utf-8")
+        head = HEAD_RE.search(text)
+        if not head:
+            continue
+        regions.append((path, head.group(0), head.start()))
+        for include in PARTIAL_RE.findall(head.group(0)):
+            stem = include.rsplit("/", 1)[-1]
+            for partial in sorted(layouts.rglob(f"{stem}.html")):
+                regions.append((partial, partial.read_text(encoding="utf-8"), 0))
+    return regions
 
 
 def check_head_comments(theme: Path, name: str) -> list[str]:
@@ -422,21 +443,21 @@ def check_head_comments(theme: Path, name: str) -> list[str]:
     ssg 0.0.77's SRI pillar misreads a <head> holding a comment with an
     unpaired apostrophe and reports "SRI mismatch" for a correct hash,
     which fails a site's build. Any quote is refused, so a pair cannot
-    become unpaired in a later edit.
+    become unpaired in a later edit. Partials included in a <head> count.
     """
     errors: list[str] = []
-    for path in sorted((theme / "_layouts").glob("*.html")):
+    seen: set[tuple[Path, int]] = set()
+    for path, region, offset in head_regions(theme):
         text = path.read_text(encoding="utf-8")
-        head = HEAD_RE.search(text)
-        if not head:
-            continue
-        for comment in COMMENT_RE.finditer(head.group(0)):
-            if any(q in comment.group(1) for q in QUOTES):
-                line = text.count("\n", 0, head.start() + comment.start()) + 1
-                errors.append(
-                    f"{name}: _layouts/{path.name}:{line} has a quote in a <head> "
-                    "comment; ssg's SRI check misreads it, so reword it"
-                )
+        for comment in COMMENT_RE.finditer(region):
+            line = text.count("\n", 0, offset + comment.start()) + 1
+            if (path, line) in seen or not any(q in comment.group(1) for q in QUOTES):
+                continue
+            seen.add((path, line))
+            errors.append(
+                f"{name}: {path.relative_to(theme).as_posix()}:{line} has a quote "
+                "in a <head> comment; ssg's SRI check misreads it, so reword it"
+            )
     return errors
 
 

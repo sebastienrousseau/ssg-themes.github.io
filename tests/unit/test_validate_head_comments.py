@@ -20,12 +20,14 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import validate
 
 
-def head_comment_errors(layout: str) -> list[str]:
+def head_comment_errors(layout: str, partials: dict[str, str] | None = None) -> list[str]:
     """check_head_comments errors for a theme whose base layout is `layout`."""
     with tempfile.TemporaryDirectory() as tmp:
         theme = Path(tmp) / "statement"
-        (theme / "_layouts").mkdir(parents=True)
+        (theme / "_layouts" / "partials").mkdir(parents=True)
         (theme / "_layouts" / "base.html").write_text(layout, encoding="utf-8")
+        for name, text in (partials or {}).items():
+            (theme / "_layouts" / "partials" / f"{name}.html").write_text(text, encoding="utf-8")
         return validate.check_head_comments(theme, "statement")
 
 
@@ -53,6 +55,13 @@ class HeadComments(unittest.TestCase):
     def test_quotes_outside_head_comments_pass(self) -> None:
         # Attribute values and body comments are not what the SRI pillar trips on.
         self.assertEqual(head_comment_errors(page("plain", "the body's note")), [])
+
+    def test_quote_in_partial_included_in_head_fails(self) -> None:
+        layout = "<html><head>{{> csp}}</head><body>{{> footer}}</body></html>"
+        partials = {"csp": "<!-- the site's policy --><meta />", "footer": "<!-- it's fine -->"}
+        errors = head_comment_errors(layout, partials)
+        self.assertEqual(len(errors), 1)
+        self.assertIn("partials/csp.html", errors[0])
 
 
 if __name__ == "__main__":
