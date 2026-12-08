@@ -35,6 +35,7 @@ ssg passes page front matter, not config keys, to templates, so the site-wide va
 | `image_origin` | One extra host allowed in the CSP `img-src`; empty keeps images same-origin |
 | `org_description`, `repo_url` | JSON-LD Organization |
 | `repo_url`, `package_url`, `api_url`, `manual_url` | Footer project links; empty drops the link |
+| `foot_link_1_label` ... `foot_link_5_label`, `foot_link_N_url` | Up to five more footer project links, after Releases; a link appears only when its label is set |
 | `owner`, `owner_url`, `release`, `licence`, `legal_note`, `copyright_year` | The legal line |
 | `assurance_*_title`, `assurance_*` | The three footer statements (data, input, licence) |
 | `eyebrow`, `headline`, `lead` | Every page's masthead |

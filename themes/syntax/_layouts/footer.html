@@ -4,7 +4,9 @@
     <!-- Organised by what somebody is trying to do, not by what happens to
          have been built. This is where people land when the page above did
          not answer them. Project links come from front matter (repo_url,
-         package_url, api_url, manual_url); a key left empty drops its link. -->
+         package_url, api_url, manual_url, and up to five more as
+         foot_link_N_label with foot_link_N_url); a key left empty drops
+         its link. -->
     <div class="footer-cols">
       <div>
         <h2>Solutions</h2>
@@ -31,6 +33,11 @@
           <li><a href="{{locale_path}}faq/">Frequently asked questions</a></li>
           {{#if repo_url}}<li><a href="{{repo_url}}" rel="noopener noreferrer">Source code</a></li>
           <li><a href="{{repo_url}}/releases" rel="noopener noreferrer">Releases</a></li>{{/if}}
+          {{#if foot_link_1_label}}<li><a href="{{foot_link_1_url}}" rel="noopener noreferrer">{{foot_link_1_label}}</a></li>{{/if}}
+          {{#if foot_link_2_label}}<li><a href="{{foot_link_2_url}}" rel="noopener noreferrer">{{foot_link_2_label}}</a></li>{{/if}}
+          {{#if foot_link_3_label}}<li><a href="{{foot_link_3_url}}" rel="noopener noreferrer">{{foot_link_3_label}}</a></li>{{/if}}
+          {{#if foot_link_4_label}}<li><a href="{{foot_link_4_url}}" rel="noopener noreferrer">{{foot_link_4_label}}</a></li>{{/if}}
+          {{#if foot_link_5_label}}<li><a href="{{foot_link_5_url}}" rel="noopener noreferrer">{{foot_link_5_label}}</a></li>{{/if}}
         </ul>
       </div>
       <div>
