@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: trente-cinq thèmes contrôlés pour Static Site Generator"
-description: "Trente-cinq thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001, eaglerex"
+title: "SSG Themes: trente-six thèmes contrôlés pour Static Site Generator"
+description: "Trente-six thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001, eaglerex, camt053"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Trente-cinq thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Trente-cinq thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Trente-six thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Trente-six thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -752,6 +752,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../eaglerex/images/card.webp" srcset="../eaglerex/images/card.webp 640w, ../eaglerex/images/tn.webp 900w, ../eaglerex/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème eaglerex.com." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="camt053">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>camt053.com</h3>
+          <p class="tile-subhead">Un site produit en production, livré comme thème. Les gabarits de camt053.com pour camt053, une bibliothèque Python open source pour les relevés bancaires ISO 20022 camt.053, dérivés du thème pain001.com sur le design PRISM et tenus identiques au site par un contrôle en CI. La démo reprend ses pages en anglais.</p>
+          <p class="tile-callout">3 gabarits · Page produit, pages de contenu, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../camt053/" aria-label="Voir la démo (en anglais) : camt053.com" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/camt053.zip" aria-label="Télécharger .zip : camt053.com" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/camt053.tar.gz" aria-label="Télécharger .tar.gz : camt053.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../camt053/images/card.webp" srcset="../camt053/images/card.webp 640w, ../camt053/images/tn.webp 900w, ../camt053/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème camt053.com." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

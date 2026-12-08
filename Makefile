@@ -43,6 +43,7 @@ help:
 	@echo "  make build-crypto-service  Build the crypto-service.co site theme"
 	@echo "  make build-pain001   Build the pain001.com site theme"
 	@echo "  make build-eaglerex  Build the eaglerex.com site theme"
+	@echo "  make build-camt053   Build the camt053.com site theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
@@ -122,7 +123,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site build-audioanalyser build-kyberlib build-rustlogs build-vrdlib build-crypto-service build-pain001 build-eaglerex
+.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site build-audioanalyser build-kyberlib build-rustlogs build-vrdlib build-crypto-service build-pain001 build-eaglerex build-camt053
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -156,6 +157,9 @@ build-pain001:
 
 build-eaglerex:
 	@bash scripts/build.sh eaglerex
+
+build-camt053:
+	@bash scripts/build.sh camt053
 
 build-passmcp:
 	@bash scripts/build.sh passmcp

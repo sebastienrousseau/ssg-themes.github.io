@@ -1,0 +1,21 @@
+# Site theme of camt053.com, extracted from the site's own _layouts/ and
+# _posts/. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "camt053"
+site_title = "camt053: ISO 20022 camt.053 statements in Python"
+site_description = "Read ISO 20022 camt.053, camt.052 and camt.054 bank statements, find entries by return reason code, and generate validated reversing entries."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/camt053/content"
+template_dir = "themes/camt053/_layouts"
+output_dir = "public/camt053"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

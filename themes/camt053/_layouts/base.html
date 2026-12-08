@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau -->
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- The shared PRISM shell, as on pain001.com. `no-js` is removed before first paint. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta itemprop="datePublished" content="{{item_pub_date}}" id="date" />
+    <meta itemprop="dateModified" content="{{last_build_date}}" id="last-modified" />
+    <title>{{title}}</title>
+
+    <!-- Same-origin scripts, styles and fonts. Images come only from
+         cloudcdn.pro, the one host every image in the portfolio uses. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https://cloudcdn.pro; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self'"
+    />
+    <meta http-equiv="Permissions-Policy" content="accelerometer=(), autoplay=(self), camera=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), microphone=(), payment=(), usb=()" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <meta property="og:image" content="https://cloudcdn.pro/camt053/v1/logos/camt053.png" />
+    <meta property="og:image:alt" content="camt053 logo" />
+    <meta name="twitter:image" content="https://cloudcdn.pro/camt053/v1/logos/camt053.png" />
+    <meta name="accessibility" content="ARIA, fullKeyboardControl, noFlashingHazard" />
+
+    <link rel="alternate" href="{{url}}" hreflang="{{hreflang}}" />
+    <link rel="canonical" href="{{url}}" />
+    <link rel="alternate" type="application/rss+xml" title="camt053 RSS" href="/rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="camt053 Atom" href="/atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="camt053 JSON Feed" href="/feed.json" />
+    <link rel="manifest" href="/manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="https://cloudcdn.pro/camt053/v1/logos/camt053.svg" sizes="any" />
+    <link rel="apple-touch-icon" href="https://cloudcdn.pro/camt053/v1/logos/camt053.png" />
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)" />
+    <meta name="view-transition" content="same-origin" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://camt053.com/#website",
+            "url": "https://camt053.com/",
+            "name": "camt053",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "publisher": { "@id": "https://camt053.com/#author" }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://camt053.com/#author",
+            "name": "Sebastien Rousseau",
+            "url": "https://sebastienrousseau.com/"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://camt053.com/#camt053",
+            "name": "camt053",
+            "description": "Python library, CLI and REST API that read ISO 20022 camt.052, camt.053 and camt.054 bank statements, find entries by return reason code and generate reversing entries validated against the official ISO 20022 XSD.",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Linux, macOS, Windows",
+            "programmingLanguage": "Python",
+            "license": ["https://www.apache.org/licenses/LICENSE-2.0", "https://opensource.org/licenses/MIT"],
+            "codeRepository": "https://github.com/sebastienrousseau/camt053",
+            "downloadUrl": "https://pypi.org/project/camt053/",
+            "author": { "@id": "https://camt053.com/#author" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{url}}#webpage",
+            "url": "{{url}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "https://camt053.com/#website" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <!-- PRISM, followed only by the camt053 component extensions. Both
+         stylesheets and the PRISM scripts live in _layouts/, so ssg
+         fingerprints them and adds integrity hashes. The latin subset of
+         the interface face is preloaded; latin-ext is fetched on demand. -->
+    <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <link rel="stylesheet" href="{{site_path}}camt053-prism.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+    {{#block "head"}}{{/block}}
+  </head>
+
+  <body class="prism-theme">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    {{> header}}
+
+    <main id="main-content">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+    <script src="{{site_path}}camt053-prism.js" defer></script>
+    {{#block "scripts"}}{{/block}}
+  </body>
+</html>

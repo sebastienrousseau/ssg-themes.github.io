@@ -42,7 +42,7 @@
 
 ## Themes
 
-Thirty-five themes ship in this repository. Every one is held to the same
+Thirty-six themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -82,6 +82,7 @@ requests.
 | [crypto-service.co](themes/crypto-service/) | Developer Tools | Site theme of crypto-service.co: the product site of Crypto Service Suite, a self-hosted post-quantum cryptography toolkit, on the PRISM design with mega-menu navigation, white papers and comparison tables, extracted from the live site. English only, as the site is. |
 | [pain001.com](themes/pain001/) | Developer Tools | Site theme of pain001.com: the website of Pain001, an open-source ISO 20022 payment initiation suite, on the PRISM design, with mega-menu navigation, a browser demo layout, comparison and bank-evidence pages and a contact form, extracted from the live site. English samples; the site's other locales are generated. |
 | [eaglerex.com](themes/eaglerex/) | Marketing | Site theme of eaglerex.com: the website of the Eagle Rex Cycling Club, with a full-height ride video behind the club crest, card links to its training plans and workout routines, and plain policy pages, ported from the Jekyll site. English only, as the site is. |
+| [camt053.com](themes/camt053/) | Developer Tools | Site theme of camt053.com: the product site of camt053, an open-source Python library for ISO 20022 camt.053 bank statements, derived from the pain001.com theme on the PRISM design, with mega-menu navigation, a product home page and long-form content pages, kept identical to the live site. English only, as the site is. |
 | [Sebastienrousseau](themes/sebastienrousseau/) | Publication | Site theme of sebastienrousseau.com: twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD, flattened back to the live site byte for byte. |
 
 Each links to its own README for installation and layout details.
@@ -111,7 +112,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 35 themes into public/
+# Build the gallery and all 36 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

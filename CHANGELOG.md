@@ -61,6 +61,11 @@ step by 0.0.1 per release. The full notes for each release live in
   motion or Save-Data, behind a 44px pause button; its 2.4 to 3.5 MB PNG
   banners are 800 and 1600 pixel WebP. It adds the gallery's mode
   control and dark tokens, which the site had not had.
+- camt053: the camt053.com layouts as a site-tier theme, derived from
+  the pain001.com theme on the PRISM design without its demo,
+  comparison, bank-evidence and contact layouts, with the site's nine
+  pages and 404 in English only, as the site is. Every image loads from
+  cloudcdn.pro.
 
 ### Changed
 

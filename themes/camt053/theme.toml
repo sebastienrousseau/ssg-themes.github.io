@@ -1,0 +1,33 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "camt053.com"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Site theme of camt053.com: the product site of camt053, an open-source Python library for ISO 20022 camt.053 bank statements, derived from the pain001.com theme on the PRISM design, with a mega-menu top bar, a product home page, long-form content pages and a 404."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/camt053/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A first-party site theme: the production layouts of one live site. Its
+# CI flattens this directory at a pinned commit and fails when its
+# _layouts/ differ (see README.md).
+tier = "site"
+origin = "https://camt053.com"
+budget_kb = 160
+transfer_budget_kb = 1024
+allowed_origins = [
+  "camt053.com",              # canonical host in JSON-LD and samples
+  "cloudcdn.pro",             # every image (logo, favicon, social card)
+  "sebastienrousseau.com",    # author and copyright link (AGENTS.md 7.1.2)
+]
+
+tags = ["product","developer-tools","finance","payments","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","mega-menu"]
+
+[[authors]]
+name = "Sebastien Rousseau"
+homepage = "https://sebastienrousseau.com/"
