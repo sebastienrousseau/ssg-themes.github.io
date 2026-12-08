@@ -493,6 +493,13 @@ a:hover {
   border: 0;
 }
 
+/* The generator's search button keeps its visible "Search" word, which
+   is its accessible name; the shortcut hint is hidden so the visible text
+   stays part of that name (WCAG 2.5.3). */
+#ssg-search-btn kbd {
+  display: none;
+}
+
 /* The gallery's three-state mode control (system, light, dark). */
 #mode-toggle.theme-toggle {
   appearance: none;
