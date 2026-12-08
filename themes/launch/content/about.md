@@ -1,10 +1,10 @@
 ---
-name: "ssg"
-short_name: "ssg"
-title: "About Static Site Generator | Static Site Generator"
-description: "Who builds Static Site Generator (ssg), and the facts about it: crate, licence, minimum Rust version, latest release, source and security policy."
-keywords: "ssg author, sebastien rousseau, ssg licence"
-author: "Sebastien Rousseau"
+name: "Your tool"
+short_name: "Your tool"
+title: "About the project | Your tool"
+description: "Who builds Your tool, and the facts about it: licence, platforms, source and security policy."
+keywords: "your tool, about, licence"
+author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
 layout: "page"
@@ -13,39 +13,70 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
 headline: "About the project"
-lead: "Static Site Generator is an open-source project by Sebastien Rousseau."
+lead: "Your tool is an open-source project run by its maintainers."
+brand_mark: "yt"
+brand_name: "Your tool"
+nav_extra_label: "Changelog"
+nav_extra_url: "/changelog/"
+og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+form_origin: "https://example.com"
+app_id: "app"
+app_name: "Your tool"
+app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_os: "Linux, macOS, Windows"
+app_language: "Rust"
+repo_url: "https://example.com/your-tool/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-tool/download/"
+package_label: "Download your-tool"
+api_url: "https://example.com/your-tool/api/"
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+migration_label: "Migration guide"
+foot_feature_1_anchor: "fast-builds"
+foot_feature_1_label: "Fast builds"
+foot_feature_2_anchor: "checks-before-you-ship"
+foot_feature_2_label: "Checks"
+foot_feature_3_anchor: "plain-configuration"
+foot_feature_3_label: "Configuration"
+foot_feature_4_anchor: "signed-releases"
+foot_feature_4_label: "Signed releases"
+foot_feature_5_anchor: "plugins"
+foot_feature_5_label: "Plugins"
+foot_feature_6_anchor: "runs-anywhere"
+foot_feature_6_label: "Platforms"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your tool is free software under the MIT licence."
+app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Who builds it?
 
-Static Site Generator is written by
-[Sebastien Rousseau](https://sebastienrousseau.com/), who is on
-[GitHub](https://github.com/sebastienrousseau) as sebastienrousseau. The
-first commit was made on 14 March 2023. The project was called Shokunin
-until version 0.0.36, released in April 2026.
+Your tool is written and maintained by a small group of maintainers.
+Replace this paragraph with the people or the organisation behind your
+product, and how to reach them.
 
 ## Project facts
 
 | | |
 | :--- | :--- |
-| **Crate** | [`ssg`](https://crates.io/crates/ssg) on crates.io |
-| **Command** | `ssg` |
+| **Command** | `your-tool` |
 | **Language** | Rust |
-| **Minimum Rust version** | 1.89 |
-| **Licence** | MIT or Apache-2.0, at your option |
-| **Latest release** | [0.0.77](https://github.com/sebastienrousseau/static-site-generator/releases/tag/v0.0.77), published 26 November 2026 |
-| **Source** | [github.com/sebastienrousseau/static-site-generator](https://github.com/sebastienrousseau/static-site-generator) |
-| **API reference** | [docs.static-site-generator.com](https://docs.static-site-generator.com/) |
-| **Themes** | [themes.static-site-generator.com](https://themes.static-site-generator.com/) |
-| **Security policy** | [SECURITY.md](https://github.com/sebastienrousseau/static-site-generator/security/policy) |
+| **Licence** | MIT |
+| **Platforms** | Linux, macOS and Windows |
+| **Source** | [example.com/your-tool/source](https://example.com/your-tool/source/) |
+| **API reference** | [example.com/your-tool/api](https://example.com/your-tool/api/) |
+| **Security policy** | [Security](/security/) |
 
 ## How is it versioned?
 
-ssg is pre-1.0 and releases step by 0.0.1 at a time. Only the latest release
-receives security fixes. Read the [changelog](/changelog/) before upgrading.
+Your tool follows Semantic Versioning. Read the [changelog](/changelog/)
+before upgrading.
 
 ## What is this website?
 
-static-site-generator.com is the project's homepage. It is built with ssg
-itself, from the
-[static-site-generator.github.io](https://github.com/sebastienrousseau/static-site-generator.github.io)
-repository, called shokunin.github.io under the project's old name.
+This is the project's homepage, built with the Launch theme.

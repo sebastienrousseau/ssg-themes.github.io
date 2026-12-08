@@ -1,10 +1,10 @@
 ---
-name: "ssg"
-short_name: "ssg"
-title: "Command reference for ssg 0.0.77 | Static Site Generator"
-description: "Reference for the ssg 0.0.77 command line: the build, dev, check, plugins, audit and deploy subcommands, their options, the legacy flags and ssg.toml keys."
-keywords: "ssg command reference, ssg build options, ssg audit options, ssg.toml"
-author: "Sebastien Rousseau"
+name: "Your tool"
+short_name: "Your tool"
+title: "Command reference | Your tool"
+description: "Reference for the your-tool command line: its commands, their options and the configuration file."
+keywords: "command reference, options, configuration"
+author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
 layout: "page"
@@ -13,83 +13,73 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Reference"
 headline: "Command reference"
-lead: "The ssg 0.0.77 command line, as printed by ssg --help."
+lead: "The your-tool command line, as printed by your-tool --help."
 nav_reference: "true"
+brand_mark: "yt"
+brand_name: "Your tool"
+nav_extra_label: "Changelog"
+nav_extra_url: "/changelog/"
+og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+form_origin: "https://example.com"
+app_id: "app"
+app_name: "Your tool"
+app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_os: "Linux, macOS, Windows"
+app_language: "Rust"
+repo_url: "https://example.com/your-tool/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-tool/download/"
+package_label: "Download your-tool"
+api_url: "https://example.com/your-tool/api/"
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+migration_label: "Migration guide"
+foot_feature_1_anchor: "fast-builds"
+foot_feature_1_label: "Fast builds"
+foot_feature_2_anchor: "checks-before-you-ship"
+foot_feature_2_label: "Checks"
+foot_feature_3_anchor: "plain-configuration"
+foot_feature_3_label: "Configuration"
+foot_feature_4_anchor: "signed-releases"
+foot_feature_4_label: "Signed releases"
+foot_feature_5_anchor: "plugins"
+foot_feature_5_label: "Plugins"
+foot_feature_6_anchor: "runs-anywhere"
+foot_feature_6_label: "Platforms"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your tool is free software under the MIT licence."
+app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Subcommands
 
 | Command | What it does |
 | :--- | :--- |
-| `ssg build` | Build the site into the configured output directory |
-| `ssg dev` | Build, serve on `127.0.0.1:8000`, watch for changes and push them to the browser |
-| `ssg check` | Run the build-time validators without writing output |
-| `ssg plugins list` | List the build plugins in the order they run |
-| `ssg audit` | Run the fifteen audit gates against a built site |
-| `ssg deploy` | Build the site and ship it to a target |
+| `your-tool init` | Set up a new project in a directory |
+| `your-tool build` | Build the project into the output directory |
+| `your-tool check` | Run every check without writing output |
+| `your-tool release` | Build release packages with checksums and signatures |
 
-## Options for build, dev and check
+## Options
 
 | Option | Meaning |
 | :--- | :--- |
-| `-f, --config <FILE>` | Configuration file |
-| `-c, --content <DIR>` | Content directory |
+| `-c, --config <FILE>` | Configuration file |
 | `-o, --output <DIR>` | Output directory |
-| `-t, --template <DIR>` | Template directory |
-| `--theme <NAME>` | Theme name, which sets the template directory |
 | `-j, --jobs <N>` | Number of threads |
 | `-q, --quiet` / `--verbose` | Less or more output |
+| `--json` | Machine-readable output |
 
-`ssg build` also takes `--drafts` to include draft pages and
-`--incremental` to rebuild only the pages a change affects.
-
-## ssg audit
-
-| Option | Meaning |
-| :--- | :--- |
-| `-o, --output <DIR>` | The built site, `./public` by default |
-| `-f, --config <FILE>` | `ssg.toml`, for its `[audit]` section |
-| `--gate <NAME>` | Run one gate only |
-| `--fail-on <LEVEL>` | Severity that fails the run: `info`, `warn` or `error` (default) |
-| `--json`, `--junit`, `--sarif` | Machine-readable output |
-| `--no-skip-network` | Also check external links |
-| `--explain` | With `--gate`, print what the gate checks |
-
-## ssg deploy
-
-`--target` is one of `netlify`, `vercel`, `cloudflare-pages`,
-`github-pages`, `s3` or `none`. Tokens come from per-target environment
-variables, for example `SSG_NETLIFY_TOKEN`; `none` builds and skips the
-upload.
-
-## Legacy flags
-
-The bare-flag command line from the Shokunin days, such as
-`ssg -n mysite` or `ssg -c content -o public -t templates`, still runs in
-0.0.77 with a deprecation warning, and is due to be removed in 1.0. The
-[migration page](/migration/#how-do-the-old-flags-map-to-the-new-commands)
-maps it to the subcommands.
-
-## ssg.toml
-
-The keys this site's own `ssg.toml` uses:
+## Configuration file
 
 ```toml
-site_name = "Static Site Generator"
-site_title = "Static Site Generator (ssg): ..."
-site_description = "..."
-base_url = "https://static-site-generator.com"
-language = "en-GB"
+name = "my-project"
+output_dir = "dist"
 
-content_dir = "_posts"
-template_dir = "_layouts"
-output_dir = "public"
-
-[agents]
-agents_txt = true
-ai_plugin = false
-
-[edge_headers]
-targets = ["netlify", "cloudflare"]
+[check]
+fail_on = "error"
 ```
-
-The repository's `ssg.schema.json` describes every key.

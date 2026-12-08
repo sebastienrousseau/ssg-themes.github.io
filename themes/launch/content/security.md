@@ -1,10 +1,10 @@
 ---
-name: "ssg"
-short_name: "ssg"
-title: "Security and release verification | Static Site Generator"
-description: "How to check an ssg release before you run it (SHA-256, OpenPGP signature, build provenance), what ssg does for your site's security, and how to report a flaw."
-keywords: "ssg security, verify ssg release, ssg gpg signature, ssg slsa provenance, report vulnerability"
-author: "Sebastien Rousseau"
+name: "Your tool"
+short_name: "Your tool"
+title: "Security and release verification | Your tool"
+description: "How to check a release of Your tool before you run it, and how to report a vulnerability."
+keywords: "security, verify release, signature, report vulnerability"
+author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
 layout: "page"
@@ -12,48 +12,68 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Security"
-headline: "Check what you install, and what you publish"
-lead: "Every ssg release can be checked before it runs, and every site it builds can be checked before it ships."
+headline: "Check what you install"
+lead: "Every release can be checked before it runs."
 nav_security: "true"
+brand_mark: "yt"
+brand_name: "Your tool"
+nav_extra_label: "Changelog"
+nav_extra_url: "/changelog/"
+og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+form_origin: "https://example.com"
+app_id: "app"
+app_name: "Your tool"
+app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_os: "Linux, macOS, Windows"
+app_language: "Rust"
+repo_url: "https://example.com/your-tool/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-tool/download/"
+package_label: "Download your-tool"
+api_url: "https://example.com/your-tool/api/"
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+migration_label: "Migration guide"
+foot_feature_1_anchor: "fast-builds"
+foot_feature_1_label: "Fast builds"
+foot_feature_2_anchor: "checks-before-you-ship"
+foot_feature_2_label: "Checks"
+foot_feature_3_anchor: "plain-configuration"
+foot_feature_3_label: "Configuration"
+foot_feature_4_anchor: "signed-releases"
+foot_feature_4_label: "Signed releases"
+foot_feature_5_anchor: "plugins"
+foot_feature_5_label: "Plugins"
+foot_feature_6_anchor: "runs-anywhere"
+foot_feature_6_label: "Platforms"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your tool is free software under the MIT licence."
+app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## How do I check a download?
 
-Each package in a release has three companions: a `.sha256` file, an
-OpenPGP `.asc` signature, and a build provenance attestation recorded with
-GitHub. For the macOS arm64 archive of 0.0.77:
+Each package in a release has two companions: a `.sha256` file and an
+OpenPGP `.asc` signature.
 
 ```bash
-shasum -a 256 -c ssg-v0.0.77-aarch64-apple-darwin.tar.gz.sha256
+sha256sum -c your-tool-linux-x86_64.tar.gz.sha256
 
-curl -fsSLO https://raw.githubusercontent.com/sebastienrousseau/static-site-generator/main/KEYS.asc
 gpg --import KEYS.asc
-gpg --verify ssg-v0.0.77-aarch64-apple-darwin.tar.gz.asc \
-             ssg-v0.0.77-aarch64-apple-darwin.tar.gz
-
-gh attestation verify ssg-v0.0.77-aarch64-apple-darwin.tar.gz \
-  -R sebastienrousseau/static-site-generator
+gpg --verify your-tool-linux-x86_64.tar.gz.asc \
+             your-tool-linux-x86_64.tar.gz
 ```
-
-The signing key's fingerprint is
-`4B7F 16C9 09C7 A8EE 9BED 338A 4F04 7EDF 5F90 F638`.
-
-## What does ssg do for my site's security?
-
-It moves inline scripts and styles out of the page so a strict content
-security policy can be used, adds Subresource Integrity hashes to local
-stylesheets and scripts, and audits both. With `[edge_headers]` it writes a
-`_headers` file of security headers for hosts that read one. See the
-[features](/features/#csp-and-subresource-integrity).
 
 ## Which versions get security fixes?
 
-Only the latest release. ssg is pre-1.0, and its security policy names the
-current version as the one supported.
+The latest release. Say here which versions your project supports.
 
 ## How do I report a vulnerability?
 
-Use [GitHub private vulnerability reporting](https://github.com/sebastienrousseau/static-site-generator.github.io/security/advisories/new), as ssg's
-[security policy](https://github.com/sebastienrousseau/static-site-generator/security/policy), with a description, steps to
-reproduce and the version affected. Do not open a public issue. The policy
-promises an acknowledgement within 72 hours. Machine-readable contact
+Write to security@example.com with a description, steps to reproduce and
+the version affected. Do not open a public issue. Machine-readable contact
 details are in [/.well-known/security.txt](/.well-known/security.txt).

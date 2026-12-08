@@ -12,72 +12,64 @@
       </div>
     </div>
     <!--
-      The commands this site documents, each run with the ssg 0.0.77
-      release binary: install, scaffold, build, audit.
+      The commands the site documents: install, set up, build, check.
+      hero_code is printed as text, so markup in it is escaped.
     -->
     <figure class="card stack">
-      <figcaption class="eyebrow">From nothing to a built site</figcaption>
-      <pre><code>cargo install ssg
-
-# Scaffold a project (legacy form, still supported)
-ssg -n mysite
-cd mysite
-
-# Build into public/, then audit it
-ssg build -f config.toml
-ssg audit -o public -f config.toml</code></pre>
+      <figcaption class="eyebrow">{{hero_code_caption}}</figcaption>
+      <pre><code>{{hero_code}}</code></pre>
     </figure>
   </div>
 </section>
 
 <section class="section section-soft" aria-labelledby="numbers-heading">
   <div class="container stack">
-    <h2 id="numbers-heading" class="text-center">What ssg 0.0.77 ships</h2>
-    <p class="lead text-center mx-auto">Counted from the 0.0.77 binary and its GitHub release.</p>
+    <h2 id="numbers-heading" class="text-center">{{numbers_title}}</h2>
+    <p class="lead text-center mx-auto">{{numbers_lead}}</p>
     <div class="grid">
-      <div class="card metric"><div class="metric-value">10 / 10</div><div class="metric-title">Quality-gate pillars this site passes</div></div>
-      <div class="card metric"><div class="metric-value">15</div><div class="metric-title">Audit gates</div></div>
-      <div class="card metric"><div class="metric-value">6</div><div class="metric-title">Subcommands</div></div>
-      <div class="card metric"><div class="metric-value">1.89</div><div class="metric-title">Minimum Rust version</div></div>
+      <div class="card metric"><div class="metric-value">{{metric_1_value}}</div><div class="metric-title">{{metric_1_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{metric_2_value}}</div><div class="metric-title">{{metric_2_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{metric_3_value}}</div><div class="metric-title">{{metric_3_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{metric_4_value}}</div><div class="metric-title">{{metric_4_title}}</div></div>
     </div>
   </div>
 </section>
 
 <section class="section" id="features" aria-labelledby="features-heading">
   <div class="container stack">
-    <p class="eyebrow">What it does</p>
-    <h2 id="features-heading">A generator that checks the site it builds</h2>
-    <p class="lead">Each card opens its section on the features page.</p>
+    <p class="eyebrow">{{features_eyebrow}}</p>
+    <h2 id="features-heading">{{features_title}}</h2>
+    <p class="lead">{{features_lead}}</p>
     <div class="grid">
       <div class="card">
-        <h3>A quality gate on every build</h3>
-        <p>Every build scores the site on ten pillars and reports each issue it finds, page by page.</p>
-        <p><a href="{{site_path}}features/#a-quality-gate-on-every-build">What the gate checks</a></p>
+        <h3>{{feature_1_title}}</h3>
+        <p>{{feature_1_text}}</p>
+        <p><a href="{{site_path}}{{feature_1_href}}">{{feature_1_link}}</a></p>
       </div>
       <div class="card">
-        <h3>Fifteen audit gates</h3>
-        <p>ssg audit checks the built files: WCAG, structured data, CSP and SRI, links, metadata, feeds, images and more.</p>
-        <p><a href="{{site_path}}features/#fifteen-audit-gates">See the gates</a></p>
+        <h3>{{feature_2_title}}</h3>
+        <p>{{feature_2_text}}</p>
+        <p><a href="{{site_path}}{{feature_2_href}}">{{feature_2_link}}</a></p>
       </div>
       <div class="card">
-        <h3>CSP and Subresource Integrity</h3>
-        <p>Inline styles and scripts move to hashed files, and every local stylesheet and script carries an integrity hash.</p>
-        <p><a href="{{site_path}}features/#csp-and-subresource-integrity">How pages are hardened</a></p>
+        <h3>{{feature_3_title}}</h3>
+        <p>{{feature_3_text}}</p>
+        <p><a href="{{site_path}}{{feature_3_href}}">{{feature_3_link}}</a></p>
       </div>
       <div class="card">
-        <h3>Content schemas</h3>
-        <p>Declare the front matter each page must carry, and the build stops with a named error when a field is missing.</p>
-        <p><a href="{{site_path}}features/#content-schemas">How schemas work</a></p>
+        <h3>{{feature_4_title}}</h3>
+        <p>{{feature_4_text}}</p>
+        <p><a href="{{site_path}}{{feature_4_href}}">{{feature_4_link}}</a></p>
       </div>
       <div class="card">
-        <h3>Feeds, sitemaps and search</h3>
-        <p>RSS, Atom and JSON feeds, sitemaps, a search index and llms.txt come out of the same build.</p>
-        <p><a href="{{site_path}}features/#what-a-build-produces">What a build writes</a></p>
+        <h3>{{feature_5_title}}</h3>
+        <p>{{feature_5_text}}</p>
+        <p><a href="{{site_path}}{{feature_5_href}}">{{feature_5_link}}</a></p>
       </div>
       <div class="card">
-        <h3>One-command deploys</h3>
-        <p>ssg deploy builds and ships to Netlify, Vercel, Cloudflare Pages, GitHub Pages or S3.</p>
-        <p><a href="{{site_path}}features/#one-command-deploys">Deploy targets</a></p>
+        <h3>{{feature_6_title}}</h3>
+        <p>{{feature_6_text}}</p>
+        <p><a href="{{site_path}}{{feature_6_href}}">{{feature_6_link}}</a></p>
       </div>
     </div>
   </div>
@@ -85,27 +77,27 @@ ssg audit -o public -f config.toml</code></pre>
 
 <section class="section section-soft" id="commands" aria-labelledby="commands-heading">
   <div class="container stack">
-    <p class="eyebrow">Commands</p>
-    <h2 id="commands-heading">Build, check, audit</h2>
-    <p class="lead">Three of the six subcommands in ssg 0.0.77.</p>
+    <p class="eyebrow">{{commands_eyebrow}}</p>
+    <h2 id="commands-heading">{{commands_title}}</h2>
+    <p class="lead">{{commands_lead}}</p>
     <div class="grid">
       <div class="card">
-        <p><span class="badge">ssg build</span></p>
-        <h3>Build the site</h3>
-        <p>Compiles Markdown content with templates into the output directory and runs the quality gate.</p>
-        <p><a href="{{site_path}}documentation/#subcommands">All subcommands</a></p>
+        <p><span class="badge">{{command_1_badge}}</span></p>
+        <h3>{{command_1_title}}</h3>
+        <p>{{command_1_text}}</p>
+        <p><a href="{{site_path}}{{command_1_href}}">{{command_1_link}}</a></p>
       </div>
       <div class="card">
-        <p><span class="badge">ssg check</span></p>
-        <h3>Validate without writing</h3>
-        <p>Runs the content, accessibility, SEO, JSON-LD and CSP checks and writes no output.</p>
-        <p><a href="{{site_path}}documentation/#subcommands">All subcommands</a></p>
+        <p><span class="badge">{{command_2_badge}}</span></p>
+        <h3>{{command_2_title}}</h3>
+        <p>{{command_2_text}}</p>
+        <p><a href="{{site_path}}{{command_2_href}}">{{command_2_link}}</a></p>
       </div>
       <div class="card">
-        <p><span class="badge">ssg audit</span></p>
-        <h3>Audit the result</h3>
-        <p>Runs the fifteen gates against the built files and exits non-zero on an error.</p>
-        <p><a href="{{site_path}}features/#fifteen-audit-gates">The fifteen gates</a></p>
+        <p><span class="badge">{{command_3_badge}}</span></p>
+        <h3>{{command_3_title}}</h3>
+        <p>{{command_3_text}}</p>
+        <p><a href="{{site_path}}{{command_3_href}}">{{command_3_link}}</a></p>
       </div>
     </div>
   </div>
@@ -113,15 +105,15 @@ ssg audit -o public -f config.toml</code></pre>
 
 <section class="section" id="trust" aria-labelledby="trust-heading">
   <div class="container stack">
-    <p class="eyebrow">Security</p>
-    <h2 id="trust-heading">Releases you can verify</h2>
-    <p class="lead">Every release package comes with a SHA-256 sum, an OpenPGP signature and a build provenance attestation.</p>
-    <p>The signing key is in KEYS.asc in the repository. Release packages are built for Linux and macOS on x86_64 and arm64 and for Windows on x86_64: .tar.gz archives, a .zip and an .msi, .deb and .rpm packages and a macOS .pkg. The crate is on crates.io. The security page shows how to check an archive before you run it, and how to report a vulnerability.</p>
+    <p class="eyebrow">{{trust_eyebrow}}</p>
+    <h2 id="trust-heading">{{trust_title}}</h2>
+    <p class="lead">{{trust_lead}}</p>
+    <p>{{trust_text}}</p>
     <div class="grid">
-      <div class="card metric"><div class="metric-value">SHA-256</div><div class="metric-title">Checksums</div></div>
-      <div class="card metric"><div class="metric-value">OpenPGP</div><div class="metric-title">Signatures</div></div>
-      <div class="card metric"><div class="metric-value">SLSA</div><div class="metric-title">Build provenance</div></div>
-      <div class="card metric"><div class="metric-value">MIT or Apache-2.0</div><div class="metric-title">Licence</div></div>
+      <div class="card metric"><div class="metric-value">{{trust_1_value}}</div><div class="metric-title">{{trust_1_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{trust_2_value}}</div><div class="metric-title">{{trust_2_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{trust_3_value}}</div><div class="metric-title">{{trust_3_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{trust_4_value}}</div><div class="metric-title">{{trust_4_title}}</div></div>
     </div>
     <div class="cta-row">
       <a class="btn btn-primary" href="{{site_path}}security/">Read the security page</a>
@@ -134,7 +126,7 @@ ssg audit -o public -f config.toml</code></pre>
     {{!content}}
     <div class="cta-row">
       <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-      <a class="btn btn-secondary" href="https://github.com/sebastienrousseau/static-site-generator">Source on GitHub</a>
+      <a class="btn btn-secondary" href="{{repo_url}}">{{repo_label}}</a>
     </div>
   </div>
 </section>

@@ -1,53 +1,141 @@
 ---
-name: "ssg"
-short_name: "ssg"
-title: "Static Site Generator: a Rust SSG that checks its output"
-description: "Static Site Generator (ssg) is an open-source Rust static site generator. It builds a site from Markdown, scores it on a ten-pillar quality gate and audits it."
-keywords: "Static Site Generator, ssg, Rust static site generator, cargo install ssg, accessibility audit, CSP, Subresource Integrity"
-author: "Sebastien Rousseau"
+name: "Your tool"
+short_name: "Your tool"
+title: "Your tool: a developer tool that checks its work"
+description: "Your tool is a sample open-source command-line developer tool. It builds a project, checks the result and ships signed releases."
+keywords: "developer tool, command line, build, checks, signed releases"
+author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
 layout: "index"
 language: "en-GB"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Open-source, written in Rust"
-headline: "A static site generator that checks what it builds"
-lead: "ssg turns Markdown and templates into a site, scores every build on a ten-pillar quality gate, and audits the output on fifteen gates, from WCAG to CSP, SRI, links and feeds."
+eyebrow: "Open source, written in Rust"
+headline: "A developer tool that checks what it builds"
+lead: "your-tool builds your project, checks the result on every run and ships releases you can verify. Replace this copy with your own product's."
+hero_code_caption: "From nothing to a checked build"
+hero_code: "# Install your-tool with your package manager, then:\nyour-tool --version\n\n# Set up a project\nyour-tool init my-project\ncd my-project\n\n# Build it, then check the result\nyour-tool build\nyour-tool check"
+numbers_title: "What your-tool ships"
+numbers_lead: "Sample figures: replace them with numbers you can back up."
+metric_1_value: "4"
+metric_1_title: "Commands"
+metric_2_value: "1"
+metric_2_title: "Configuration file"
+metric_3_value: "3"
+metric_3_title: "Operating systems"
+metric_4_value: "0"
+metric_4_title: "Runtime services to run"
+features_eyebrow: "What it does"
+features_title: "A tool that checks the work it does"
+features_lead: "Each card opens its section on the features page."
+feature_1_title: "Fast builds"
+feature_1_text: "Only the files a change affects are rebuilt, so a small edit gives a quick result."
+feature_1_href: "features/#fast-builds"
+feature_1_link: "How builds work"
+feature_2_title: "Checks before you ship"
+feature_2_text: "your-tool check reports problems with a file and a line number, and exits non-zero on an error."
+feature_2_href: "features/#checks-before-you-ship"
+feature_2_link: "What it checks"
+feature_3_title: "Plain configuration"
+feature_3_text: "One TOML file holds every setting, with defaults that work for a new project."
+feature_3_href: "features/#plain-configuration"
+feature_3_link: "The configuration file"
+feature_4_title: "Signed releases"
+feature_4_text: "Every release package comes with a SHA-256 sum and an OpenPGP signature."
+feature_4_href: "features/#signed-releases"
+feature_4_link: "How to verify"
+feature_5_title: "Plugins"
+feature_5_text: "Add a step to the build with a plugin, and list the plugins in the order they run."
+feature_5_href: "features/#plugins"
+feature_5_link: "Writing a plugin"
+feature_6_title: "Runs anywhere"
+feature_6_text: "A single binary for Linux, macOS and Windows, with nothing else to install."
+feature_6_href: "features/#runs-anywhere"
+feature_6_link: "Supported platforms"
+commands_eyebrow: "Commands"
+commands_title: "Build, check, release"
+commands_lead: "Three of the commands in your-tool."
+command_1_badge: "your-tool build"
+command_1_title: "Build the project"
+command_1_text: "Builds the project into its output directory and prints a summary."
+command_1_href: "documentation/#subcommands"
+command_1_link: "All commands"
+command_2_badge: "your-tool check"
+command_2_title: "Check without writing"
+command_2_text: "Runs every check and writes no output, so it is safe in CI."
+command_2_href: "documentation/#subcommands"
+command_2_link: "All commands"
+command_3_badge: "your-tool release"
+command_3_title: "Package a release"
+command_3_text: "Builds release packages with their checksums and signatures."
+command_3_href: "security/#how-do-i-check-a-download"
+command_3_link: "Verifying a release"
+trust_eyebrow: "Security"
+trust_title: "Releases you can verify"
+trust_lead: "Every release package comes with a SHA-256 sum, an OpenPGP signature and a build provenance attestation."
+trust_text: "The signing key is published with the source. Release packages are built for Linux, macOS and Windows. The security page shows how to check a package before you run it, and how to report a vulnerability."
+trust_1_value: "SHA-256"
+trust_1_title: "Checksums"
+trust_2_value: "OpenPGP"
+trust_2_title: "Signatures"
+trust_3_value: "Provenance"
+trust_3_title: "Build attestations"
+trust_4_value: "MIT"
+trust_4_title: "Licence"
+brand_mark: "yt"
+brand_name: "Your tool"
+nav_extra_label: "Changelog"
+nav_extra_url: "/changelog/"
+og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+form_origin: "https://example.com"
+app_id: "app"
+app_name: "Your tool"
+app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_os: "Linux, macOS, Windows"
+app_language: "Rust"
+repo_url: "https://example.com/your-tool/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-tool/download/"
+package_label: "Download your-tool"
+api_url: "https://example.com/your-tool/api/"
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+migration_label: "Migration guide"
+foot_feature_1_anchor: "fast-builds"
+foot_feature_1_label: "Fast builds"
+foot_feature_2_anchor: "checks-before-you-ship"
+foot_feature_2_label: "Checks"
+foot_feature_3_anchor: "plain-configuration"
+foot_feature_3_label: "Configuration"
+foot_feature_4_anchor: "signed-releases"
+foot_feature_4_label: "Signed releases"
+foot_feature_5_anchor: "plugins"
+foot_feature_5_label: "Plugins"
+foot_feature_6_anchor: "runs-anywhere"
+foot_feature_6_label: "Platforms"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your tool is free software under the MIT licence."
+app_license: '"https://opensource.org/licenses/MIT"'
 ---
-## What is Static Site Generator?
+## What is Your tool?
 
-Static Site Generator, or ssg, is a free, open-source static site generator
-written in Rust by [Sebastien Rousseau](https://sebastienrousseau.com/). It
-compiles Markdown content with HTML templates into a site, and checks the
-result as it goes: a ten-pillar quality gate on every build, and fifteen
-audit gates you can run on the output, covering accessibility, structured
-data, the content security policy, Subresource Integrity, links, metadata
-and feeds. It is dual-licensed under MIT or Apache-2.0, and this site is
-built with it.
+Your tool, or `your-tool`, is the sample product of this theme: a free,
+open-source command-line tool for developers. Replace this section with a
+plain description of what your product does and who it is for.
 
 ## How do I install it?
 
-```bash
-cargo install ssg
-```
-
-or download a signed package from the
-[GitHub releases](https://github.com/sebastienrousseau/static-site-generator/releases). The
-[getting started guide](/getting-started/) goes from there to a built and
-audited site.
+Install `your-tool` with your package manager, or download a signed package
+from the [download page](https://example.com/your-tool/download/). The
+[getting started guide](/getting-started/) goes from there to a first build.
 
 ## Where is the reference?
 
-The API reference is at
-[docs.static-site-generator.com](https://docs.static-site-generator.com/),
-the themes at
-[themes.static-site-generator.com](https://themes.static-site-generator.com/),
-and the source, the issue tracker and every release at
-[GitHub](https://github.com/sebastienrousseau/static-site-generator).
-
-## Formerly Shokunin
-
-Until version 0.0.36 the project was called Shokunin. The crate and the
-command were always `ssg`; the [Formerly Shokunin](/migration/) page maps
-the old flags to the current subcommands.
+The [command reference](/documentation/) lists every command, and the API
+reference is at [example.com](https://example.com/your-tool/api/).

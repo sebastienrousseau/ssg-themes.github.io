@@ -1,10 +1,10 @@
 ---
-name: "ssg"
-short_name: "ssg"
-title: "Frequently asked questions about ssg | Static Site Generator"
-description: "Answers about Static Site Generator (ssg): the rename, installing, the minimum Rust version, the audit, themes, deploying, security and the licence."
-keywords: "ssg faq, shokunin, is shokunin ssg, ssg rust version"
-author: "Sebastien Rousseau"
+name: "Your tool"
+short_name: "Your tool"
+title: "Frequently asked questions | Your tool"
+description: "Answers about Your tool: installing, upgrading, checks, platforms, security and the licence."
+keywords: "faq, questions"
+author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
 layout: "page"
@@ -15,59 +15,69 @@ eyebrow: "FAQ"
 headline: "Frequently asked questions"
 lead: "Short answers first; each links to the page with the detail where there is one."
 nav_faqs: "true"
+brand_mark: "yt"
+brand_name: "Your tool"
+nav_extra_label: "Changelog"
+nav_extra_url: "/changelog/"
+og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+form_origin: "https://example.com"
+app_id: "app"
+app_name: "Your tool"
+app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_os: "Linux, macOS, Windows"
+app_language: "Rust"
+repo_url: "https://example.com/your-tool/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-tool/download/"
+package_label: "Download your-tool"
+api_url: "https://example.com/your-tool/api/"
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+migration_label: "Migration guide"
+foot_feature_1_anchor: "fast-builds"
+foot_feature_1_label: "Fast builds"
+foot_feature_2_anchor: "checks-before-you-ship"
+foot_feature_2_label: "Checks"
+foot_feature_3_anchor: "plain-configuration"
+foot_feature_3_label: "Configuration"
+foot_feature_4_anchor: "signed-releases"
+foot_feature_4_label: "Signed releases"
+foot_feature_5_anchor: "plugins"
+foot_feature_5_label: "Plugins"
+foot_feature_6_anchor: "runs-anywhere"
+foot_feature_6_label: "Platforms"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your tool is free software under the MIT licence."
+app_license: '"https://opensource.org/licenses/MIT"'
 ---
-## What is ssg?
+## What is your-tool?
 
-Static Site Generator: an open-source static site generator written in
-Rust that audits the site it builds. See the [features](/features/).
-
-## Is Shokunin the same project as ssg?
-
-Yes. Shokunin was renamed Static Site Generator in version 0.0.36. See
-[Formerly Shokunin](/migration/).
+A command-line developer tool that builds a project and checks the result.
+See the [features](/features/).
 
 ## How do I install it?
 
-`cargo install ssg`, or a prebuilt package from the GitHub releases. See
+With your package manager, or from a signed release package. See
 [getting started](/getting-started/).
-
-## Which Rust version do I need?
-
-Rust 1.89 or newer to build from source. The prebuilt packages need no Rust
-at all.
 
 ## Does the old command line still work?
 
-Yes, with a deprecation warning, until 1.0. See
-[the flag mapping](/migration/#how-do-the-old-flags-map-to-the-new-commands).
+Yes, with a warning. See [the migration guide](/migration/).
 
-## Where is the API reference?
+## Which platforms does it run on?
 
-At [docs.static-site-generator.com](https://docs.static-site-generator.com/).
-
-## What does the audit check?
-
-Fifteen gates, from WCAG and structured data to CSP, SRI, links and feeds.
-See [the audit gates](/features/#fifteen-audit-gates).
-
-## Where are the themes?
-
-ssg resolves a theme by name with `--theme` or `theme =` in `ssg.toml`. The
-published themes are on
-[themes.static-site-generator.com](https://themes.static-site-generator.com/);
-this site uses one of them, Velocity. See [themes](/features/#themes).
-
-## Can it deploy for me?
-
-Yes: `ssg deploy` targets Netlify, Vercel, Cloudflare Pages, GitHub Pages
-and S3. See [deploys](/features/#one-command-deploys).
+Linux, macOS and Windows. See [platforms](/features/#runs-anywhere).
 
 ## How do I know a release is genuine?
 
-Check its SHA-256 sum, its OpenPGP signature and its provenance
-attestation; the [security page](/security/#how-do-i-check-a-download)
-shows the commands.
+Check its SHA-256 sum and its OpenPGP signature; the
+[security page](/security/#how-do-i-check-a-download) shows the commands.
 
 ## What licence is it under?
 
-MIT or Apache-2.0, at your option. See the [terms](/terms/).
+MIT. See the [terms](/terms/).

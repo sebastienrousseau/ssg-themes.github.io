@@ -1,9 +1,8 @@
-# Site theme of static-site-generator.com, extracted from the site's own
-# _layouts/ and _posts/. base_url is overridden by scripts/build.sh for
-# the gallery.
-site_name = "Static Site Generator"
-site_title = "Static Site Generator: a Rust SSG that checks its output"
-site_description = "Static Site Generator (ssg) is an open-source Rust static site generator. It builds a site from Markdown, scores it on a ten-pillar quality gate and audits it."
+# Launch: a developer-tool launch site theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your tool"
+site_title = "Your tool: a developer tool that checks its work"
+site_description = "Your tool is a sample open-source command-line developer tool. It builds a project, checks the result and ships signed releases."
 base_url = "https://example.com"
 language = "en-GB"
 

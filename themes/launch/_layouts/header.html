@@ -1,8 +1,8 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="{{site_path}}" rel="home">
-      <span class="brand-mark" aria-hidden="true">ssg</span>
-      <span class="brand-text">Static Site Generator</span>
+      <span class="brand-mark" aria-hidden="true">{{brand_mark}}</span>
+      <span class="brand-text">{{brand_name}}</span>
     </a>
 
     <nav class="site-nav" aria-label="Primary">
@@ -37,7 +37,7 @@
           <a class="nav-link" href="{{site_path}}documentation/" {{#if nav_reference}}aria-current="page"{{/if}}>Reference</a>
         </li>
         <li>
-          <a class="nav-link" href="https://themes.static-site-generator.com/">Themes</a>
+          <a class="nav-link" href="{{nav_extra_url}}">{{nav_extra_label}}</a>
         </li>
         <li>
           <a class="nav-link" href="{{site_path}}security/" {{#if nav_security}}aria-current="page"{{/if}}>Security</a>

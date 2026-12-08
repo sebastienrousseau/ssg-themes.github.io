@@ -1,10 +1,10 @@
 ---
-name: "ssg"
-short_name: "ssg"
-title: "Getting started with ssg | Static Site Generator"
-description: "Install Static Site Generator (ssg) from crates.io or a release archive, scaffold a project, build it, serve it locally and audit the output."
-keywords: "ssg getting started, cargo install ssg, ssg build, ssg audit"
-author: "Sebastien Rousseau"
+name: "Your tool"
+short_name: "Your tool"
+title: "Getting started | Your tool"
+description: "Install Your tool, set up a project, build it and check the result."
+keywords: "getting started, install, first build"
+author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
 layout: "page"
@@ -12,71 +12,77 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Getting started"
-headline: "Your first site with ssg"
-lead: "From nothing installed to a built site and an audit report."
+headline: "Your first project with your-tool"
+lead: "From nothing installed to a built and checked project."
 nav_docs: "true"
+brand_mark: "yt"
+brand_name: "Your tool"
+nav_extra_label: "Changelog"
+nav_extra_url: "/changelog/"
+og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+form_origin: "https://example.com"
+app_id: "app"
+app_name: "Your tool"
+app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_os: "Linux, macOS, Windows"
+app_language: "Rust"
+repo_url: "https://example.com/your-tool/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-tool/download/"
+package_label: "Download your-tool"
+api_url: "https://example.com/your-tool/api/"
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+migration_label: "Migration guide"
+foot_feature_1_anchor: "fast-builds"
+foot_feature_1_label: "Fast builds"
+foot_feature_2_anchor: "checks-before-you-ship"
+foot_feature_2_label: "Checks"
+foot_feature_3_anchor: "plain-configuration"
+foot_feature_3_label: "Configuration"
+foot_feature_4_anchor: "signed-releases"
+foot_feature_4_label: "Signed releases"
+foot_feature_5_anchor: "plugins"
+foot_feature_5_label: "Plugins"
+foot_feature_6_anchor: "runs-anywhere"
+foot_feature_6_label: "Platforms"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your tool is free software under the MIT licence."
+app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## How do I install it?
 
-With Rust 1.89 or newer, from crates.io:
+Install `your-tool` with your package manager, or download a release
+package from the [download page](https://example.com/your-tool/download/),
+and check it as the [security page](/security/#how-do-i-check-a-download)
+shows.
 
 ```bash
-cargo install ssg
-ssg --version
+your-tool --version
 ```
-
-Or download a prebuilt package from the
-[0.0.77 release](https://github.com/sebastienrousseau/static-site-generator/releases/tag/v0.0.77): `.tar.gz` archives for Linux (glibc and musl) and
-macOS, a `.zip` and an `.msi` for Windows, and `.deb`, `.rpm` and `.pkg`
-packages. Each has a `.sha256` file and a `.asc` signature beside it; the
-[security page](/security/#how-do-i-check-a-download) shows how to check
-them.
 
 ## How do I start a project?
 
 ```bash
-ssg -n mysite
-cd mysite
+your-tool init my-project
+cd my-project
 ```
-
-This creates `config.toml`, `content/`, `data/`, `static/` and
-`templates/`. It uses the older command-line form, so ssg prints a
-deprecation warning; the form still works and is due to be removed in 1.0.
 
 ## How do I build it?
 
 ```bash
-ssg build -f config.toml
+your-tool build
 ```
-
-The site is written to the `output_dir` in `config.toml`, `public/` in a new
-project. The build prints the quality gate's score as it finishes.
-
-## How do I preview it?
-
-```bash
-ssg dev -f config.toml
-```
-
-Open `http://127.0.0.1:8000/`. Changes to content or templates rebuild the
-site and refresh the page.
 
 ## How do I check it?
 
 ```bash
-ssg check -f config.toml            # validators only, writes nothing
-ssg audit -o public -f config.toml  # the fifteen gates, on the built files
+your-tool check
 ```
 
-Run the audit before you deploy. On a freshly scaffolded project it reports
-findings to fix, such as the placeholder `base_url`; set `base_url` to your
-site's address and work through the rest.
-
-## How do I deploy it?
-
-```bash
-ssg deploy --target github-pages -f config.toml
-```
-
-The [command reference](/documentation/#ssg-deploy) lists the other
-targets.
+Run the check before you ship, and fix each finding it reports.

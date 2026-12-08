@@ -265,7 +265,7 @@
     font-size: 0.9em;
   }
 
-  /* Wrapped rather than scrolled, as kyberlib does: a code block that
+  /* Wrapped rather than scrolled: a code block that
      never overflows needs no scroll region, so there is nothing a keyboard
      user cannot reach and nothing to reflow (WCAG 1.4.10, 2.1.1). A
      scrolled block without tabindex failed axe's

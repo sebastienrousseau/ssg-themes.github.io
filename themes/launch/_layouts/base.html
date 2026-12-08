@@ -11,7 +11,7 @@
 
     <!-- Strict same-origin policy. img-src also allows cloudcdn.pro,
          which serves every image the site shows; form-action also
-         allows Formspree, where the contact form posts. -->
+         allows form_origin, where the contact form posts. -->
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'self';
@@ -23,7 +23,7 @@
                font-src 'self';
                connect-src 'self';
                manifest-src 'self';
-               form-action 'self' https://formspree.io"
+               form-action 'self' {{form_origin}}"
     />
 
     {{!primary}}
@@ -33,22 +33,22 @@
     {{!microsoft}}
 
     <!-- Absolute URLs: Open Graph consumers do not resolve relative paths.
-         The project card is the default; scripts/og_images.py replaces it
-         with a card rendered for each page. -->
-    <meta property="og:image" content="https://cloudcdn.pro/static-site-generator/v1/github/github-static-site-generator.png" />
-    <meta property="og:image:width" content="2880" />
-    <meta property="og:image:height" content="1600" />
+         og_image is the default card; a site may replace it with a card
+         rendered for each page. -->
+    <meta property="og:image" content="{{og_image}}" />
+    <meta property="og:image:width" content="{{og_image_width}}" />
+    <meta property="og:image:height" content="{{og_image_height}}" />
     <meta property="og:image:alt" content="{{title}}" />
-    <meta name="twitter:image" content="https://cloudcdn.pro/static-site-generator/v1/github/github-static-site-generator.png" />
+    <meta name="twitter:image" content="{{og_image}}" />
 
     <link rel="canonical" href="{{permalink}}" />
 
-    <link rel="alternate" type="application/rss+xml" title="Static Site Generator - RSS" href="{{site_path}}rss.xml" />
-    <link rel="alternate" type="application/atom+xml" title="Static Site Generator - Atom" href="{{site_path}}atom.xml" />
-    <link rel="alternate" type="application/feed+json" title="Static Site Generator - JSON Feed" href="{{site_path}}feed.json" />
+    <link rel="alternate" type="application/rss+xml" title="{{brand_name}} - RSS" href="{{site_path}}rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{brand_name}} - Atom" href="{{site_path}}atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{brand_name}} - JSON Feed" href="{{site_path}}feed.json" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
-    <link rel="icon" href="https://cloudcdn.pro/static-site-generator/v1/logos/static-site-generator.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="https://cloudcdn.pro/static-site-generator/v1/icons/180x180.png" />
+    {{#if favicon_url}}<link rel="icon" href="{{favicon_url}}" type="image/svg+xml" />{{/if}}
+    {{#if touch_icon_url}}<link rel="apple-touch-icon" href="{{touch_icon_url}}" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
@@ -67,24 +67,24 @@
             "@type": "WebSite",
             "@id": "{{site_url}}#website",
             "url": "{{site_url}}",
-            "name": "Static Site Generator",
+            "name": "{{brand_name}}",
             "description": "{{description}}",
             "inLanguage": "{{language}}",
             "publisher": { "@id": "{{site_url}}#author" }
           },
           {
             "@type": "SoftwareApplication",
-            "@id": "{{site_url}}#ssg",
-            "name": "Static Site Generator (ssg)",
-            "alternateName": "Shokunin",
-            "description": "A static site generator written in Rust that builds a site and checks it: accessibility, structured data, content security policy and Subresource Integrity.",
+            "@id": "{{site_url}}#{{app_id}}",
+            "name": "{{app_name}}",
+            {{#if app_alternate_name}}"alternateName": "{{app_alternate_name}}",{{/if}}
+            "description": "{{app_description}}",
             "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "Linux, macOS, Windows",
-            "programmingLanguage": "Rust",
-            "license": ["https://www.apache.org/licenses/LICENSE-2.0", "https://opensource.org/licenses/MIT"],
-            "codeRepository": "https://github.com/sebastienrousseau/static-site-generator",
-            "downloadUrl": "https://crates.io/crates/ssg",
-            "softwareHelp": "https://docs.static-site-generator.com/",
+            "operatingSystem": "{{app_os}}",
+            "programmingLanguage": "{{app_language}}",
+            "license": {{!app_license}},
+            "codeRepository": "{{repo_url}}",
+            "downloadUrl": "{{package_url}}",
+            "softwareHelp": "{{api_url}}",
             "isAccessibleForFree": true,
             "author": { "@id": "{{site_url}}#author" },
             "url": "{{site_url}}"
@@ -92,9 +92,9 @@
           {
             "@type": "Person",
             "@id": "{{site_url}}#author",
-            "name": "Sebastien Rousseau",
-            "url": "https://sebastienrousseau.com/",
-            "sameAs": ["https://github.com/sebastienrousseau"]
+            "name": "{{author_name}}",
+            "url": "{{author_url}}",
+            "sameAs": ["{{author_same_as}}"]
           },
           {
             "@type": "WebPage",
@@ -104,7 +104,7 @@
             "description": "{{description}}",
             "inLanguage": "{{language}}",
             "isPartOf": { "@id": "{{site_url}}#website" },
-            "about": { "@id": "{{site_url}}#ssg" },
+            "about": { "@id": "{{site_url}}#{{app_id}}" },
             "author": { "@id": "{{site_url}}#author" },
             "datePublished": "{{date}}"
           }

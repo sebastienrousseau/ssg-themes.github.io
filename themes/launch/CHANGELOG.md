@@ -4,6 +4,6 @@
 
 ### Added
 
-- The static-site-generator.com layouts as a site-tier theme, with the site's sixteen pages and its 404 as English samples.
-- The favicon, a touch icon and the default social card served from cloudcdn.pro, with `img-src` allowing that host in the page CSP.
-- The home page's commands and numbers describe ssg 0.0.77, the latest release.
+- A developer-tool launch theme on the Velocity layouts with a terracotta accent, and sixteen English sample pages and a 404 for a neutral command-line tool.
+- Every brand value (name, mark, social card, icons, links, JSON-LD facts, form endpoint, copyright line) is read from front matter, so a site brands it without changing a layout.
+- The default social card is a stock image served from cloudcdn.pro, with `img-src` allowing that host in the page CSP.
