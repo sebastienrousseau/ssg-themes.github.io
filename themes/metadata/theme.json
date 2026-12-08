@@ -1,0 +1,18 @@
+{
+  "name": "metadata",
+  "title": "Metadata",
+  "display_name": "Metadata",
+  "category": "Documentation",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "Documentation site for a developer library: a sticky top bar, a hero home page with a code terminal, docs-style guide and reference pages, a filterable FAQ, a contact form, an offline page and a 404, on AAA-gated light and dark tokens. Every brand string comes from front matter.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/metadata/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

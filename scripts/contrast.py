@@ -142,7 +142,7 @@ THEMES = (
     "velocity", "visage", "vista", "fleet", "keystone",
     "spectrum", "enclave", "journal", "entropy", "vault",
     "remit", "ride", "statement", "launch", "digest",
-    "passkey", "toolkit",
+    "passkey", "toolkit", "metadata",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the

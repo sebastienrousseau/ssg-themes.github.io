@@ -42,6 +42,13 @@ step by 0.0.1 per release. The full notes for each release live in
   standalone links under 44px, code blocks wider than a phone and an
   empty tab stop on the demo page, all fixed in the layouts. It keeps
   an SVG mode control rather than emoji in CSS `content`.
+- Metadata: documentation site for a developer library, with a hero
+  home page and code terminal, guide and reference pages, a filterable
+  FAQ, a contact form, an offline page and a 404. The layouts are
+  anonymous: the site name, logo, icons, navigation, footer links,
+  copyright holder and software facts are front matter, so a site keeps
+  its brand in its own content. The sample is a generic library at
+  example.com.
 
 ### Changed
 

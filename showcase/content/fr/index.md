@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante thèmes contrôlés pour Static Site Generator"
-description: "Quarante thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit"
+title: "SSG Themes: quarante et un thèmes contrôlés pour Static Site Generator"
+description: "Quarante et un thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Quarante et un thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Quarante et un thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -852,6 +852,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../toolkit/images/card.webp" srcset="../toolkit/images/card.webp 640w, ../toolkit/images/tn.webp 900w, ../toolkit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Toolkit." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="metadata">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Metadata</h3>
+          <p class="tile-subhead">Un site de documentation pour une bibliothèque de développement : un en-tête avec terminal de code, des pages de guide et de référence, une FAQ filtrable et un formulaire de contact. Chaque élément de marque vient du front matter : les gabarits ne portent aucun site.</p>
+          <p class="tile-callout">6 gabarits · Accueil, documentation, FAQ, contact, hors ligne et 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../metadata/" aria-label="Voir la démo : Metadata">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/metadata.zip" aria-label="Télécharger .zip : Metadata" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/metadata.tar.gz" aria-label="Télécharger .tar.gz : Metadata" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../metadata/images/card.webp" srcset="../metadata/images/card.webp 640w, ../metadata/images/tn.webp 900w, ../metadata/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Metadata." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

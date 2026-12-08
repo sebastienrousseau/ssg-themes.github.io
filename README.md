@@ -42,7 +42,7 @@
 
 ## Themes
 
-Forty themes ship in this repository. Every one is held to the same
+Forty-one themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -87,6 +87,7 @@ requests.
 | [Digest](themes/digest/) | Developer Tools | Hashing library theme derived from Cipher: a product home page, documentation-style content pages and a contact form behind a sticky top bar. |
 | [Passkey](themes/passkey/) | Marketing | Multilingual password app theme: a language menu, a logo hero home page and documentation-style content pages in English, German, Spanish and French. |
 | [Toolkit](themes/toolkit/) | Documentation | Utility library documentation theme in rust orange: a language menu, a hero home page and documentation-style content pages in English, German, Spanish and French. |
+| [Metadata](themes/metadata/) | Documentation | Documentation site for a developer library: a sticky top bar, a hero home page with a code terminal, docs-style guide and reference pages, a filterable FAQ, a contact form, an offline page and a 404. Anonymous: every brand string, link and icon comes from front matter. English. |
 | [Profile](themes/profile/) | Publication | Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD. |
 
 Each links to its own README for installation and layout details.
@@ -116,7 +117,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 40 themes into public/
+# Build the gallery and all 41 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

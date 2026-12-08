@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: forty gated themes for Static Site Generator"
-description: "Forty distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit"
+title: "SSG Themes: forty-one gated themes for Static Site Generator"
+description: "Forty-one distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Forty themes. One architecture. Every claim gated."
-lead: "Forty themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Forty-one themes. One architecture. Every claim gated."
+lead: "Forty-one themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -852,6 +852,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="toolkit/images/card.webp" srcset="toolkit/images/card.webp 640w, toolkit/images/tn.webp 900w, toolkit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Toolkit theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="metadata">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Metadata</h3>
+          <p class="tile-subhead">A documentation site for a developer library: a hero with a code terminal, guide and reference pages, a filterable FAQ and a contact form. Every brand string comes from front matter, so the layouts carry no site of their own.</p>
+          <p class="tile-callout">6 layouts · Home, docs pages, FAQ, contact, offline and 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="metadata/" aria-label="View demo: Metadata">View demo</a>
+          <a class="button button-secondary" href="downloads/metadata.zip" aria-label="Download .zip: Metadata" download>.zip</a>
+          <a class="button button-secondary" href="downloads/metadata.tar.gz" aria-label="Download .tar.gz: Metadata" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="metadata/images/card.webp" srcset="metadata/images/card.webp 640w, metadata/images/tn.webp 900w, metadata/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Metadata theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

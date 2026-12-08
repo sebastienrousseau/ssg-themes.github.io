@@ -1,0 +1,32 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Metadata"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Documentation site for a developer library: a sticky top bar, a hero home page with a code terminal, docs-style guide and reference pages, a filterable FAQ, a contact form, an offline page and a 404, on AAA-gated light and dark tokens. Every brand string comes from front matter."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/metadata/"
+
+# The layouts need nothing newer than the gallery's floor; sites using
+# them build with the latest ssg.
+min_version = "0.0.50"
+
+# The production layouts of a live site, kept byte-identical to it by that
+# site's CI (see README.md). They are anonymous: the site's name, logo,
+# icons, links, copyright holder and software facts are front matter.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 32
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",    # canonical host and contact-form action in the samples
+  "cloudcdn.pro",   # sample page photographs
+]
+
+tags = ["documentation","library","developer-tools","dark-mode","json-ld","faq"]
+features = ["dark-mode","json-ld","wcag-aaa","contact-form","faq-filter","offline-page"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

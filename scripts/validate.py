@@ -43,7 +43,7 @@ THEMES = (
     "velocity", "visage", "vista", "voxt", "profile", "fleet", "keystone",
     "spectrum", "enclave", "journal", "entropy", "vault",
     "remit", "ride", "statement", "launch", "digest",
-    "passkey", "toolkit",
+    "passkey", "toolkit", "metadata",
 )
 
 REQUIRED_FILES = (
@@ -124,14 +124,15 @@ FORBIDDEN = (
 
 # Themes are anonymous: named for what they are for, never for a site,
 # product or person, and so are their manifests, samples and layouts. The
-# themes below were renamed from brand names on 2026-12-08, and these are
-# the names they shed, matched case-insensitively anywhere in the theme.
+# themes below were renamed from brand names on 2026-12-08 or arrived
+# anonymous from a live site after that, and these are the names they
+# shed, matched case-insensitively anywhere in the theme.
 # A site keeps its brand in its own config and front matter. The gallery's
 # own repository and the generator credit are the only owner URLs allowed.
 ANONYMOUS_THEMES = (
     "spectrum", "fleet", "vault", "ride", "passphrase", "keystone",
     "enclave", "remit", "journal", "profile", "entropy", "relay",
-    "statement", "launch", "digest", "passkey", "toolkit",
+    "statement", "launch", "digest", "passkey", "toolkit", "metadata",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -139,6 +140,7 @@ BRAND_NAMES = (
     "jspassgen", "kyberlib", "pain001", "rustlogs", "vrdlib", "passmcp",
     "camt053", "hshlib", "password-generator.pro", "password generator pro",
     "minifunctions", "mini functions", "mini-functions", "formspree",
+    "frontmatter-gen", "frontmatter gen",
 )
 OWNER_URLS_ALLOWED = (
     "github.com/sebastienrousseau/ssg-themes.github.io",
