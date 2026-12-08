@@ -149,14 +149,14 @@ Example Toolkit est un ensemble fictif d'outils en ligne de commande. Cette page
 
 <h2 id="catalog">Les outils</h2>
 
-### [Documentation](/fr/boite-a-outils-docs/index.html)
+### Documentation
 
-Installer la boîte à outils et lancer une première commande.
+Installer la boîte à outils et lancer une première commande ([documentation](/fr/boite-a-outils-docs/index.html)).
 
-### [Référence de l'API](/fr/boite-a-outils-reference/index.html)
+### Référence de l'API
 
-Chaque commande et chaque option.
+Chaque commande et chaque option ([référence de l'API](/fr/boite-a-outils-reference/index.html)).
 
-### [Recettes](/fr/boite-a-outils-recettes/index.html)
+### Recettes
 
-De courts exemples à copier pour les tâches courantes.
+De courts exemples à copier pour les tâches courantes ([recettes](/fr/boite-a-outils-recettes/index.html)).

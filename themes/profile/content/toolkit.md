@@ -149,14 +149,14 @@ Example Toolkit is a fictional set of command-line tools. This page shows how a 
 
 <h2 id="catalog">The tools</h2>
 
-### [Documentation](/toolkit-docs/index.html)
+### Documentation
 
-Install the toolkit and run a first command.
+Install the toolkit and run a first command ([documentation](/toolkit-docs/index.html)).
 
-### [API reference](/toolkit-reference/index.html)
+### API reference
 
-Every command and option.
+Every command and option ([API reference](/toolkit-reference/index.html)).
 
-### [Recipes](/toolkit-recipes/index.html)
+### Recipes
 
-Short, copyable examples for common tasks.
+Short, copyable examples for common tasks ([recipes](/toolkit-recipes/index.html)).

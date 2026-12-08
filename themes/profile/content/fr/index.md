@@ -215,7 +215,7 @@ site_software: "Static Site Generator, Rust"
 </div>
 <div class="feat-card-body">
 <p class="feat-eyebrow">À la une</p>
-<h3 id="featured">Notes sur l'écriture en public.</h3>
+<h3 id="featured">Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure.</h3>
 <p>Pourquoi une note courte, datée et sourcée apporte souvent plus qu'un long essai. L'article d'exemple qui illustre la mise en page report.</p>
 <p><a class="pill" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Lire l'article</a></p>
 </div>
@@ -228,12 +228,12 @@ site_software: "Static Site Generator, Rust"
 <h2 id="latest" class="feat-headline center">Depuis le bureau.</h2>
 <div class="newsroom-grid feat-latest-grid">
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public" aria-label="Notes sur l'écriture en public">
+<a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure" aria-label="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure">
 <img alt="Des crêtes montagneuses qui s'estompent dans la brume." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-640.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Récents</span>
-<h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l'écriture en public</a></h3>
+<h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
 <p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Une note courte, datée et sourcée vaut mieux qu'un long essai que personne ne termine.</p>
 </div>

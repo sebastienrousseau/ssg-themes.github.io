@@ -3,7 +3,7 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Notes sur l'écriture en public"
+title: "Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure"
 name: "Alex Morgan"
 subtitle: "Pourquoi une note courte, datée et sourcée apporte souvent plus qu'un long essai."
 description: "Un article d'exemple pour la mise en page report : intertitres, liste, citation, encart auteur et lectures associées."
@@ -36,13 +36,13 @@ banner_url: "https://example.com/"
 atom_link: "https://example.com/fr/2026-05-11-notes-sur-l-ecriture-en-public/rss.xml"
 item_guid: "https://example.com/fr/2026-05-11-notes-sur-l-ecriture-en-public/rss.xml"
 item_link: "https://example.com/fr/2026-05-11-notes-sur-l-ecriture-en-public/rss.xml"
-item_title: "Notes sur l'écriture en public"
+item_title: "Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure"
 item_description: "Un article d'exemple pour la mise en page report : intertitres, liste, citation, encart auteur et lectures associées."
 item_pub_date: "Mon, 11 May 2026 08:00:00 +0000"
 last_build_date: "Mon, 11 May 2026 08:00:00 +0000"
 pub_date: "Mon, 11 May 2026 08:00:00 +0000"
-apple-mobile-web-app-title: "Notes sur l'écriture en public"
-twitter_title: "Notes sur l'écriture en public"
+apple-mobile-web-app-title: "Notes sur l'écriture"
+twitter_title: "Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure"
 twitter_description: "Un article d'exemple pour la mise en page report : intertitres, liste, citation, encart auteur et lectures associées."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
@@ -156,12 +156,12 @@ Une note qui répond à une seule question, porte une date et cite ses sources e
 
 Publier par petits morceaux construit un fonds au fil du temps. Les archives deviennent le long essai, écrit une note à la fois.
 
-<aside class="author-card" aria-label="À propos de l'autrice"><img alt="Portrait d'exemple" src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/fr/a-propos/index.html">Alex Morgan</a></strong><span class="author-card-bio">Une chercheuse et autrice indépendante fictive, autrice d'exemple de ce thème.</span><span class="author-credentials"><a href="/fr/a-propos/index.html">Profil complet</a> &middot; <a href="/fr/contact/index.html">Contact</a></span></span></aside>
+<aside class="author-card" aria-label="À propos de l'autrice"><img alt="Portrait d'exemple" src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/fr/a-propos/index.html">Alex Morgan</a></strong><span class="author-card-bio">Une chercheuse et autrice indépendante fictive, autrice d'exemple de ce thème.</span><span class="author-credentials">Vingt ans de recherche, d’écriture et de prise de parole en public. <a href="/fr/a-propos/index.html">Profil complet</a> &middot; <a href="/fr/contact/index.html">Contact</a></span></span></aside>
 <p class="post-reviewed">Dernière relecture le <time datetime="2026-05-11">2026-05-11</time>.</p>
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">À lire aussi</h2>
 <div class="related-grid">
-<article class="related-card"><a href="/fr/recherche/index.html" class="related-media" aria-label="Recherche" tabindex="-1"><img alt="Une façade de fenêtres en verre bleu." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/fr/recherche/index.html">Recherche</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
-<article class="related-card"><a href="/fr/speaking/index.html" class="related-media" aria-label="Conférences" tabindex="-1"><img alt="Une ville vue d'en haut, de nuit." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/fr/speaking/index.html">Conférences</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
+<article class="related-card"><a href="/fr/recherche/index.html" class="related-media" aria-label="Recherche : articles, prépublications et notes de travail en cours" tabindex="-1"><img alt="Une façade de fenêtres en verre bleu." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/fr/recherche/index.html">Recherche : articles, prépublications et notes de travail en cours</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
+<article class="related-card"><a href="/fr/speaking/index.html" class="related-media" aria-label="Conférences : interventions, tables rondes et ateliers de l’année écoulée" tabindex="-1"><img alt="Une ville vue d'en haut, de nuit." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/fr/speaking/index.html">Conférences : interventions, tables rondes et ateliers de l’année écoulée</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
 </div>
 </aside>

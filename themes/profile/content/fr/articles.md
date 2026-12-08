@@ -143,15 +143,15 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">À LA UNE</p><h2>Dernier article</h2></header>
 
 <article class="newsroom-featured">
-<a class="newsroom-featured-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public" aria-label="Notes sur l'écriture en public">
+<a class="newsroom-featured-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure" aria-label="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure">
 <img alt="Des crêtes montagneuses qui s'estompent dans la brume." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
 </a>
 <div class="newsroom-featured-body">
 <span class="newsroom-eyebrow">Writing · Practice</span>
-<h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public">Notes sur l'écriture en public</a></h3>
+<h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure">Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Alex Morgan</p>
 <p>Pourquoi une note courte, datée et sourcée apporte souvent plus qu'un long essai.</p>
-<p><a class="pill ghost" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public">Lire l'article</a></p>
+<p><a class="pill ghost" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure">Lire l'article</a></p>
 </div>
 </article>
 

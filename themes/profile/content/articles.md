@@ -143,15 +143,15 @@ site_software: "Static Site Generator, Rust"
 <header class="newsroom-section-head"><p class="newsroom-kicker">FEATURED</p><h2>Latest story</h2></header>
 
 <article class="newsroom-featured">
-<a class="newsroom-featured-media" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public" aria-label="Notes on writing in public">
+<a class="newsroom-featured-media" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public: a year of open drafts, early readers and slower, better research" aria-label="Notes on writing in public: a year of open drafts, early readers and slower, better research">
 <img alt="Layered mountain ridges fading into haze." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
 </a>
 <div class="newsroom-featured-body">
 <span class="newsroom-eyebrow">Writing · Practice</span>
-<h3><a href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public">Notes on writing in public</a></h3>
+<h3><a href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public: a year of open drafts, early readers and slower, better research">Notes on writing in public: a year of open drafts, early readers and slower, better research</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time> · Alex Morgan</p>
 <p>Why a short, dated note with its sources often does more than a long essay.</p>
-<p><a class="pill ghost" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public">Read the full story</a></p>
+<p><a class="pill ghost" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public: a year of open drafts, early readers and slower, better research">Read the full story</a></p>
 </div>
 </article>
 

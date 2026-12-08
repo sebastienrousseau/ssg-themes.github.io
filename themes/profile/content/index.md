@@ -215,7 +215,7 @@ site_software: "Static Site Generator, Rust"
 </div>
 <div class="feat-card-body">
 <p class="feat-eyebrow">Featured</p>
-<h3 id="featured">Notes on writing in public.</h3>
+<h3 id="featured">Notes on writing in public: a year of open drafts, early readers and slower, better research.</h3>
 <p>Why a short, dated note with its sources often does more than a long essay. The sample article that exercises the report layout.</p>
 <p><a class="pill" href="/2026-05-11-notes-on-writing-in-public/index.html">Read the article</a></p>
 </div>
@@ -228,12 +228,12 @@ site_software: "Static Site Generator, Rust"
 <h2 id="latest" class="feat-headline center">From the desk.</h2>
 <div class="newsroom-grid feat-latest-grid">
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public" aria-label="Notes on writing in public">
+<a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public: a year of open drafts, early readers and slower, better research" aria-label="Notes on writing in public: a year of open drafts, early readers and slower, better research">
 <img alt="Layered mountain ridges fading into haze." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-640.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Latest</span>
-<h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public</a></h3>
+<h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public: a year of open drafts, early readers and slower, better research</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time></p>
 <p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> A short note, dated and sourced, beats a long essay nobody finishes.</p>
 </div>

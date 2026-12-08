@@ -3,7 +3,7 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Notes on writing in public"
+title: "Notes on writing in public: a year of open drafts, early readers and slower, better research"
 name: "Alex Morgan"
 subtitle: "Why a short, dated note with its sources often does more than a long essay."
 description: "A sample article for the report layout: headings, a list, a quote, an author card and related reading."
@@ -36,13 +36,13 @@ banner_url: "https://example.com/"
 atom_link: "https://example.com/2026-05-11-notes-on-writing-in-public/rss.xml"
 item_guid: "https://example.com/2026-05-11-notes-on-writing-in-public/rss.xml"
 item_link: "https://example.com/2026-05-11-notes-on-writing-in-public/rss.xml"
-item_title: "Notes on writing in public"
+item_title: "Notes on writing in public: a year of open drafts, early readers and slower, better research"
 item_description: "A sample article for the report layout: headings, a list, a quote, an author card and related reading."
 item_pub_date: "Mon, 11 May 2026 08:00:00 +0000"
 last_build_date: "Mon, 11 May 2026 08:00:00 +0000"
 pub_date: "Mon, 11 May 2026 08:00:00 +0000"
-apple-mobile-web-app-title: "Notes on writing in public"
-twitter_title: "Notes on writing in public"
+apple-mobile-web-app-title: "Notes on writing"
+twitter_title: "Notes on writing in public: a year of open drafts, early readers and slower, better research"
 twitter_description: "A sample article for the report layout: headings, a list, a quote, an author card and related reading."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
@@ -156,12 +156,12 @@ A note that answers one question, carries a date and lists its sources is easier
 
 Publishing in small pieces builds a record over time. The archive becomes the long essay, written one note at a time.
 
-<aside class="author-card" aria-label="About the author"><img alt="Sample portrait" src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Alex Morgan</a></strong><span class="author-card-bio">A fictional independent researcher and writer, used as the sample author of this theme.</span><span class="author-credentials"><a href="/about/index.html">Full profile</a> &middot; <a href="/contact/index.html">Contact</a></span></span></aside>
+<aside class="author-card" aria-label="About the author"><img alt="Sample portrait" src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Alex Morgan</a></strong><span class="author-card-bio">A fictional independent researcher and writer, used as the sample author of this theme.</span><span class="author-credentials">Twenty years of research, writing and public speaking. <a href="/about/index.html">Full profile</a> &middot; <a href="/contact/index.html">Contact</a></span></span></aside>
 <p class="post-reviewed">Last reviewed <time datetime="2026-05-11">2026-05-11</time>.</p>
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">Related reading</h2>
 <div class="related-grid">
-<article class="related-card"><a href="/research/index.html" class="related-media" aria-label="Research" tabindex="-1"><img alt="A building facade of blue glass windows." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/research/index.html">Research</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
-<article class="related-card"><a href="/speaking/index.html" class="related-media" aria-label="Speaking" tabindex="-1"><img alt="A city grid seen from above at night." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/speaking/index.html">Speaking</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
+<article class="related-card"><a href="/research/index.html" class="related-media" aria-label="Research: papers, preprints and working notes in progress" tabindex="-1"><img alt="A building facade of blue glass windows." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/research/index.html">Research: papers, preprints and working notes in progress</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
+<article class="related-card"><a href="/speaking/index.html" class="related-media" aria-label="Speaking: talks, panels and workshops from the past year" tabindex="-1"><img alt="A city grid seen from above at night." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/speaking/index.html">Speaking: talks, panels and workshops from the past year</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
 </div>
 </aside>
