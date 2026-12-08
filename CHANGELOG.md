@@ -55,6 +55,14 @@ step by 0.0.1 per release. The full notes for each release live in
   from front matter, and the sample content is generic and MIT. One
   shell, one header and one footer serve both the company chrome and a
   product's chrome. English only.
+- Specimen: a typeface specimen site, with a navy hero, one row per
+  weight and style of the family, a right-to-left page for a second
+  script, a prose page and a 404. The layouts are anonymous: the site
+  name, logo, links, typeface facts, font stylesheets and copyright
+  holder are front matter, and the family on show is one custom
+  property. The sample is a generic typeface at example.com and ships
+  no font files, so the gallery shows it in the system sans-serif.
+
 
 ### Changed
 

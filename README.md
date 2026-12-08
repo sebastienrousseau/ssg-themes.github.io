@@ -42,7 +42,7 @@
 
 ## Themes
 
-Forty-two themes ship in this repository. Every one is held to the same
+Forty-three themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -89,6 +89,7 @@ requests.
 | [Toolkit](themes/toolkit/) | Documentation | Utility library documentation theme in rust orange: a language menu, a hero home page and documentation-style content pages in English, German, Spanish and French. |
 | [Metadata](themes/metadata/) | Documentation | Documentation site for a developer library: a sticky top bar, a hero home page with a code terminal, docs-style guide and reference pages, a filterable FAQ, a contact form, an offline page and a 404. Anonymous: every brand string, link and icon comes from front matter. English. |
 | [Orbit](themes/orbit/) | Developer Tools | A company home with a family of products: a hero with the company mark, product cards and a family table, a long product page with a scored readout, comparison and FAQ, and documentation pages, on one strict Content-Security-Policy. Anonymous: every name, logo and link comes from front matter. English only. |
+| [Specimen](themes/specimen/) | Marketing | Typeface specimen theme: a navy hero, one row per weight and style of the family, a right-to-left page for a second script, a prose page and a 404, on AAA-gated blue light and dark tokens. Every name, link and font stylesheet comes from front matter, and the sample ships no font files. |
 | [Profile](themes/profile/) | Publication | Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD. |
 
 Each links to its own README for installation and layout details.
@@ -118,7 +119,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 42 themes into public/
+# Build the gallery and all 43 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

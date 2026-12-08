@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante-deux thèmes contrôlés pour Static Site Generator"
-description: "Quarante-deux thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit"
+title: "SSG Themes: quarante-trois thèmes contrôlés pour Static Site Generator"
+description: "Quarante-trois thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante-deux thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante-deux thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Quarante-trois thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Quarante-trois thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -892,6 +892,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../orbit/images/card.webp" srcset="../orbit/images/card.webp 640w, ../orbit/images/tn.webp 900w, ../orbit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Orbit." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="specimen">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Specimen</h3>
+          <p class="tile-subhead">Un spécimen de caractère : un bandeau bleu marine, une ligne par graisse et par style de la famille, et une page de droite à gauche pour une seconde écriture. Chaque nom, lien et feuille de style de police vient du front matter, si bien que les gabarits ne portent aucun caractère qui leur soit propre.</p>
+          <p class="tile-callout">3 gabarits · Spécimen, page de texte et 404, de gauche à droite et de droite à gauche</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../specimen/" aria-label="Voir la démo : Specimen">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/specimen.zip" aria-label="Télécharger .zip : Specimen" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/specimen.tar.gz" aria-label="Télécharger .tar.gz : Specimen" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../specimen/images/card.webp" srcset="../specimen/images/card.webp 640w, ../specimen/images/tn.webp 900w, ../specimen/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Specimen." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

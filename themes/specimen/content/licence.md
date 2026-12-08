@@ -1,0 +1,93 @@
+---
+name: "Your Typeface"
+short_name: "Your Typeface"
+author: "Your Foundry"
+brand_lead: "Your"
+brand_tail: "Typeface"
+logo: ""
+logo_type: ""
+img_origin: ""
+banner: ""
+banner_local: "images/screenshot.png"
+org_type: "Organization"
+org_name: "Your Foundry"
+org_url: "https://example.com/"
+org_same_as: ""
+copyright_years: "2026"
+typeface_name: "Your Typeface"
+typeface_description: "A humanist sans-serif typeface with upright and italic styles in five weights, and a Hebrew extension."
+typeface_designer: "Type Designer"
+typeface_designer_2: ""
+nav_1_label: "Latin"
+nav_1_url: "/"
+nav_1_lang: "en"
+nav_1_dir: "ltr"
+nav_2_label: "עברית"
+nav_2_url: "/hebrew/"
+nav_2_lang: "he"
+nav_2_dir: "rtl"
+nav_3_label: "Licence"
+nav_3_url: "/licence/"
+nav_4_label: ""
+foot_a_1_label: "Your Typeface"
+foot_a_1_url: "/"
+foot_a_1_lang: "en"
+foot_a_1_dir: "ltr"
+foot_a_2_label: "Your Typeface עברית"
+foot_a_2_url: "/hebrew/"
+foot_a_2_lang: "he"
+foot_a_2_dir: "rtl"
+foot_a_3_url: "https://example.com/download.zip"
+foot_b_1_url: "/licence/"
+foot_b_2_url: "https://example.com/changelog/"
+foot_b_3_url: "https://example.com/source/"
+foot_c_1_label: "llms.txt"
+foot_c_1_url: "/llms.txt"
+foot_c_2_url: "/sitemap.xml"
+date: "2026-12-08"
+layout: "page"
+language: "en-GB"
+dir: "ltr"
+schema: "page"
+changefreq: "yearly"
+title: "Licence | Your Typeface"
+description: "How the font files, stylesheets and site code of Your Typeface are licensed, and what to keep when you redistribute them."
+keywords: "font licence, typeface licence, web fonts"
+nav_3_current: "true"
+eyebrow: "Licence"
+headline: "Using the fonts"
+lead: "The fonts, the stylesheets and the site code each carry their own licence. Here is what to keep when you use or share them."
+label_skip: "Skip to main content"
+label_home: "Your Typeface home"
+label_menu: "Menu"
+label_nav: "Primary"
+label_theme: "Colour theme"
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+label_theme_system: "System"
+foot_a_title: "Typeface"
+foot_a_3_label: "Download"
+foot_b_title: "Project"
+foot_b_1_label: "Licence"
+foot_b_2_label: "Changelog"
+foot_b_3_label: "Source files"
+foot_c_title: "This site"
+foot_c_2_label: "Sitemap"
+foot_licence: "The fonts keep the licence notices embedded in them; this sample text is under the MIT licence."
+foot_built: "Built with"
+---
+## The font files
+
+Each font file keeps the copyright and licence notice embedded in it.
+Ship the files as they are, with the notices intact, and include the
+licence text that came with them.
+
+## The stylesheets and site code
+
+The stylesheets that declare the faces, and the code of this site, are
+available under the MIT licence.
+
+## Trademarks
+
+A typeface name can be a trademark of its owner. Using the fonts does
+not grant any right to the name.

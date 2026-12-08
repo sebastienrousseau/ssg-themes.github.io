@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: forty-two gated themes for Static Site Generator"
-description: "Forty-two distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit"
+title: "SSG Themes: forty-three gated themes for Static Site Generator"
+description: "Forty-three distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Forty-two themes. One architecture. Every claim gated."
-lead: "Forty-two themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Forty-three themes. One architecture. Every claim gated."
+lead: "Forty-three themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -892,6 +892,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="orbit/images/card.webp" srcset="orbit/images/card.webp 640w, orbit/images/tn.webp 900w, orbit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Orbit theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="specimen">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Specimen</h3>
+          <p class="tile-subhead">A typeface specimen: a navy hero, one row per weight and style of the family, and a right-to-left page for a second script. Every name, link and font stylesheet comes from front matter, so the layouts carry no typeface of their own.</p>
+          <p class="tile-callout">3 layouts · Specimen, prose page and 404, left to right and right to left</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="specimen/" aria-label="View demo: Specimen">View demo</a>
+          <a class="button button-secondary" href="downloads/specimen.zip" aria-label="Download .zip: Specimen" download>.zip</a>
+          <a class="button button-secondary" href="downloads/specimen.tar.gz" aria-label="Download .tar.gz: Specimen" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="specimen/images/card.webp" srcset="specimen/images/card.webp 640w, specimen/images/tn.webp 900w, specimen/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Specimen theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

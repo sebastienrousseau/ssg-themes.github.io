@@ -1,0 +1,18 @@
+{
+  "name": "specimen",
+  "title": "Specimen",
+  "display_name": "Specimen",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "A typeface specimen: a sticky top bar, a navy hero, one row per weight and style of the family, a right-to-left page for a second script, a prose page and a 404, on AAA-gated blue light and dark tokens. Every name, link and font stylesheet comes from front matter, and the sample ships no font files.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/specimen/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

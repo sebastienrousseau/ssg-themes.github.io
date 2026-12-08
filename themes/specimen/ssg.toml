@@ -1,0 +1,21 @@
+# Specimen: a typeface specimen site. The sample is anonymous; base_url is
+# overridden by scripts/build.sh for the gallery.
+site_name = "Your Typeface"
+site_title = "Your Typeface: a humanist sans-serif typeface specimen"
+site_description = "Your Typeface is a humanist sans-serif with upright and italic styles in five weights. See every weight and style, then download the web fonts."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/specimen/content"
+template_dir = "themes/specimen/_layouts"
+output_dir = "public/specimen"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

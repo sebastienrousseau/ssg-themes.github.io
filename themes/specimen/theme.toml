@@ -1,0 +1,32 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Specimen"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "A typeface specimen: a sticky top bar, a navy hero, one row per weight and style of the family, a right-to-left page for a second script, a prose page and a 404, on AAA-gated blue light and dark tokens. Every name, link and font stylesheet comes from front matter, and the sample ships no font files."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/specimen/"
+
+# The layouts need nothing newer than the gallery's floor; sites using
+# them build with the latest ssg.
+min_version = "0.0.50"
+
+# The production layouts of a live site, kept byte-identical to it by that
+# site's CI (see README.md). They are anonymous: the site's name, logo,
+# links, typeface facts, font stylesheets and copyright holder are front
+# matter.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 96
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",    # canonical host and sample links
+]
+
+tags = ["typography","font","specimen","rtl","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","rtl"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"
