@@ -37,9 +37,10 @@ const SEL = [
   '.feat-hero .feat-cta .pill.ghost', '.feat-hero .hero-creds',
   // The Contact note sits over the clock's glow.
   '.contact-aside-note', '.contact-aside-note a',
-  // ride: the crest caption and the subtitle sit on the dimmed hero
+  // ride: the crest caption, the text wordmark that stands in for a crest
+  // image, and the subtitle sit on the dimmed hero
   // video (its poster when motion is reduced), which axe cannot rule on.
-  '.hero .brand figcaption', '.hero .subtitle em',
+  '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
   // syntax: the masthead copy sits on a dark gradient and the use-case
   // captions on photographs, which axe cannot rule on.
   '.style-syntax .page-banner .eyebrow', '.style-syntax .page-banner h1', '.style-syntax .page-banner .lead', '.style-syntax .page-banner .btn',
