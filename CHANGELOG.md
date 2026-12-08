@@ -49,6 +49,12 @@ step by 0.0.1 per release. The full notes for each release live in
   copyright holder and software facts are front matter, so a site keeps
   its brand in its own content. The sample is a generic library at
   example.com.
+- Orbit: a company home with a family of products, a long product page
+  and documentation pages, from the production layouts of a live site.
+  The theme is anonymous: every name, logo, card image and link comes
+  from front matter, and the sample content is generic and MIT. One
+  shell, one header and one footer serve both the company chrome and a
+  product's chrome. English only.
 
 ### Changed
 

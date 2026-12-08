@@ -1,0 +1,26 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Orbit"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "A company home with a family of products: a hero with the company mark, product cards and a family table, a long product page with a scored readout, comparison and FAQ, and documentation pages, on one strict Content-Security-Policy. Every name, logo and link comes from front matter."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/orbit/"
+
+min_version = "0.0.50"
+
+# The production layouts of a live site, kept byte-identical to it: its CI
+# flattens this directory at a pinned commit and fails when its _layouts/
+# differ (see README.md). It carries no name, logo or host of that site.
+tier = "site"
+budget_kb = 48
+transfer_budget_kb = 1024
+allowed_origins = []
+
+tags = ["company","product","developer-tools","documentation","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","strict-csp","product-family","faq"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: forty-one gated themes for Static Site Generator"
-description: "Forty-one distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata"
+title: "SSG Themes: forty-two gated themes for Static Site Generator"
+description: "Forty-two distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Forty-one themes. One architecture. Every claim gated."
-lead: "Forty-one themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Forty-two themes. One architecture. Every claim gated."
+lead: "Forty-two themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -872,6 +872,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="metadata/images/card.webp" srcset="metadata/images/card.webp 640w, metadata/images/tn.webp 900w, metadata/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Metadata theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="orbit">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Orbit</h3>
+          <p class="tile-subhead">A company and its family of products. A home page with the company mark, product cards and a family table, a long product page with a scored readout, comparison and FAQ, and documentation pages, with every name, logo and link taken from front matter.</p>
+          <p class="tile-callout">4 layouts · Company home, product page, documentation pages, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="orbit/" aria-label="View demo: Orbit">View demo</a>
+          <a class="button button-secondary" href="downloads/orbit.zip" aria-label="Download .zip: Orbit" download>.zip</a>
+          <a class="button button-secondary" href="downloads/orbit.tar.gz" aria-label="Download .tar.gz: Orbit" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="orbit/images/card.webp" srcset="orbit/images/card.webp 640w, orbit/images/tn.webp 900w, orbit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Orbit theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

@@ -1,0 +1,1013 @@
+@charset "UTF-8";
+:root {
+  --cl-primary: light-dark(oklch(0.4 0.2 250), oklch(0.7 0.16 250));
+  --cl-secondary: light-dark(oklch(0.38 0.15 200), oklch(0.65 0.12 200));
+  --cl-success: light-dark(oklch(0.7 0.2 140), oklch(0.75 0.15 140));
+  --cl-info: light-dark(oklch(0.85 0.15 100), oklch(0.88 0.12 100));
+  --cl-warning: light-dark(oklch(0.8 0.15 80), oklch(0.82 0.12 80));
+  --cl-danger: light-dark(oklch(0.55 0.25 20), oklch(0.65 0.2 20));
+/* Background tints. Concrete light-dark() pairs (no relative-color
+     syntax) so older Chromium / pa11y / WAVE can resolve them — the
+     fallback to `transparent` was making `.alert-warning` and
+     `.alert-danger` register 1.21:1 contrast in WCAG audits.
+     Each tint pairs a near-white tint of the brand hue with a near-
+     black tint at the same hue + chroma for dark mode. */
+  --bg-primary: light-dark(oklch(0.96 0.03 250), oklch(0.18 0.04 250));
+  --bg-secondary: light-dark(oklch(0.96 0.03 200), oklch(0.18 0.04 200));
+  --bg-success: light-dark(oklch(0.96 0.03 140), oklch(0.18 0.04 140));
+  --bg-info: light-dark(oklch(0.96 0.04 100), oklch(0.18 0.04 100));
+  --bg-warning: light-dark(oklch(0.96 0.04 80), oklch(0.18 0.04 80));
+  --bg-danger: light-dark(oklch(0.96 0.03 20), oklch(0.18 0.04 20));
+  --cl-grey-100: light-dark(oklch(0.98 0.01 250), oklch(0.15 0.01 250));
+  --cl-grey-200: light-dark(oklch(0.9 0.01 250), oklch(0.25 0.01 250));
+}
+/* AAA correction for the generator-owned search label on light surfaces. */
+:root[data-theme="light"] #ssg-search-btn { color: #505057 !important; }
+@media (prefers-color-scheme: light) {
+:root:not([data-theme="dark"]) #ssg-search-btn { color: #505057 !important; }
+}
+:root {
+  color-scheme: light dark;
+  --gr: 1.62;
+  --gr-fsb: clamp(1.0625rem, 1.4vw, 1.25rem);
+  --gr-fsl: clamp(1.25rem, 2vw, 1.5rem);
+  --gr-fss: clamp(0.75rem, 1vw, 0.875rem);
+  --gr-h1: clamp(2.5rem, 8vw, 4.5rem);
+  --gr-h2: clamp(2rem, 5vw, 3rem);
+  --gr-h3: clamp(1.5rem, 3vw, 1.875rem);
+  --gr-h4: clamp(1.25rem, 2vw, 1.5rem);
+  --gr-h5: clamp(1.125rem, 1vw, 1.25rem);
+  --gr-h6: clamp(1rem, 1.4vw, 1.125rem);
+  --gr-lh-h1: 1.1;
+  --gr-lh-h2: 1.1;
+  --gr-lh-h3: 1.2;
+  --gr-lh-h4: 1.3;
+  --gr-lh-h5: 1.4;
+  --gr-lh-h6: 1.5;
+  --cl-white: oklch(1 0 0);
+  --cl-black: oklch(0 0 0);
+  --background-color: light-dark(oklch(1 0 0), oklch(0.05 0.01 250));
+  --foreground-color: light-dark(oklch(0.11 0.01 250), oklch(0.95 0.01 250));
+  --cl-surface: light-dark(oklch(0.98 0.01 250), oklch(0.12 0.02 250));
+  --link-color: light-dark(#0056b3, #66b2ff);
+  --link-color-visited: light-dark(#5a3a8c, #b89bf0);
+  --link-color-hover: light-dark(#003d7a, #9cf);
+  --link-color-focus: light-dark(#003d7a, #9cf);
+  --link-color-active: light-dark(#003d7a, #9cf);
+  --focus-ring-color: var(--link-color);
+  --bp-sm: 30em;
+  --bp-md: 48em;
+  --bp-lg: 64em;
+  --bp-xl: 80em;
+  --bp-xxl: 96em;
+}
+@layer theme.tokens, theme.base, theme.layout, theme.components, theme.variants;
+@layer theme.tokens {
+:root,
+:root[data-theme="light"] {
+  --bg: #faf7f3;
+  --bg-soft: #f2ebe3;
+  --surface: #ffffff;
+  --surface-soft: #f8f3ed;
+  --ink: #1c1d2c;
+  --ink-soft: #33344a;
+  --ink-muted: #594d51;
+  --accent: #7b3d22;
+  --accent-hover: #5e2e1a;
+  --accent-ink: #ffffff;
+  --accent-soft: #fdeeda;
+  --on-accent-soft: #7b3d22;
+  --focus: #db3922;
+  --line: #9b8c84;
+  --line-soft: #e3dad1;
+  --scene: #1c1d2c;
+  --scene-ink: #ffffff;
+  --scene-muted: #cfc6c0;
+  --scene-accent: #f9a12c;
+  --glow: #f9d9a8;
+  --shadow: 0 1.5rem 4rem rgb(28 29 44 / 14%);
+  --background-color: var(--bg);
+  --foreground-color: var(--ink);
+  --focus-ring-color: var(--focus);
+  color-scheme: light;
+}
+:root[data-theme="dark"] {
+--bg: #14151f;
+  --bg-soft: #1c1d2c;
+  --surface: #1f2130;
+  --surface-soft: #252737;
+  --ink: #f6f2ed;
+  --ink-soft: #ded5cd;
+  --ink-muted: #c2b7b1;
+  --accent: #f9a12c;
+  --accent-hover: #fdb757;
+  --accent-ink: #1c1d2c;
+  --accent-soft: #3a2a17;
+  --on-accent-soft: #f9d9a8;
+  --focus: #f9a12c;
+  --line: #7d7069;
+  --line-soft: #34313f;
+  --scene: #0f1018;
+  --scene-ink: #ffffff;
+  --scene-muted: #cfc6c0;
+  --scene-accent: #f9a12c;
+  --glow: #3a2a17;
+  --shadow: 0 1.5rem 4rem rgb(0 0 0 / 50%);
+  --background-color: var(--bg);
+  --foreground-color: var(--ink);
+  --focus-ring-color: var(--focus);
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) {
+    --bg: #14151f;
+    --bg-soft: #1c1d2c;
+    --surface: #1f2130;
+    --surface-soft: #252737;
+    --ink: #f6f2ed;
+    --ink-soft: #ded5cd;
+    --ink-muted: #c2b7b1;
+    --accent: #f9a12c;
+    --accent-hover: #fdb757;
+    --accent-ink: #1c1d2c;
+    --accent-soft: #3a2a17;
+    --on-accent-soft: #f9d9a8;
+    --focus: #f9a12c;
+    --line: #7d7069;
+    --line-soft: #34313f;
+    --scene: #0f1018;
+    --scene-ink: #ffffff;
+    --scene-muted: #cfc6c0;
+    --scene-accent: #f9a12c;
+    --glow: #3a2a17;
+    --shadow: 0 1.5rem 4rem rgb(0 0 0 / 50%);
+    --background-color: var(--bg);
+    --foreground-color: var(--ink);
+    --focus-ring-color: var(--focus);
+    color-scheme: dark;
+  }
+}
+:root {
+  --step--1: clamp(0.82rem, 0.79rem + 0.15vw, 0.92rem);
+  --step-0: clamp(1rem, 0.96rem + 0.22vw, 1.14rem);
+  --step-1: clamp(1.24rem, 1.12rem + 0.58vw, 1.62rem);
+  --step-2: clamp(1.62rem, 1.35rem + 1.3vw, 2.5rem);
+  --step-3: clamp(2.15rem, 1.65rem + 2.5vw, 3.85rem);
+  --step-4: clamp(2.8rem, 1.85rem + 4.8vw, 6rem);
+  --space: clamp(1rem, 0.72rem + 1.4vw, 2rem);
+  --section: clamp(4rem, 2.7rem + 6vw, 8rem);
+  --radius: 1rem;
+  --radius-lg: 1.8rem;
+  --measure: 67ch;
+  --font-sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: Iowan Old Style, Baskerville, "Times New Roman", serif;
+}
+}
+@layer theme.rebuild {
+html { overflow-x:clip; }
+.style-product { --purple:var(--accent); --black:var(--scene); --paper:var(--bg); background:var(--bg); color:var(--ink); }
+.style-product h1,.style-product h2,.style-product h3 { color:inherit; font-family:Arial,Helvetica,sans-serif; }
+.style-product .site-header { background:color-mix(in srgb,var(--bg) 96%,transparent); }
+.style-product .brand-mark{border-radius:.2rem;background:var(--scene)}
+.style-product .site-nav .nav-cta{background:var(--purple);color:var(--accent-ink)}
+.style-product .site-header .brand,.style-product .site-header .site-nav a,.style-product .site-header .mode-toggle{color:var(--ink)}
+.style-product .site-header .site-nav .nav-cta{color:var(--accent-ink)}
+.style-product .skip-link{background:#000;color:#fff}
+.style-product .site-footer{background:#0b0b0b;color:#fff}
+.style-product .site-footer a,.style-product .site-footer p,.style-product .site-footer h2,.style-product .site-footer .footer-brand{color:#fff}
+.style-product .site-header{background:var(--bg)}
+}
+@layer theme.base {
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { margin: 0; overflow-x: clip; background: var(--bg); color: var(--ink); font-family: var(--font-sans); font-size: var(--step-0); line-height: 1.62; }
+h1, h2, h3, p, ul, dl, dd, figure, blockquote { margin: 0; }
+h1, h2, h3 { color: var(--ink); font-weight: 760; line-height: 1.02; letter-spacing: -0.045em; text-wrap: balance; word-break: normal; overflow-wrap: normal; hyphens: none; }
+h1 { font-size: var(--step-4); max-width: 12ch; }
+h2 { font-size: var(--step-3); max-width: 17ch; }
+h3 { font-size: var(--step-1); letter-spacing: -0.025em; }
+p { max-width: var(--measure); text-wrap: pretty; }
+a { color: var(--accent); text-decoration-thickness: 0.09em; text-underline-offset: 0.2em; }
+a:hover { color: var(--accent-hover); }
+img, svg { display: block; max-width: 100%; }
+button { font: inherit; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 0.25rem; }
+::selection { background: var(--accent); color: var(--accent-ink); }
+}
+@layer theme.layout {
+.container { width: min(100% - 2rem, 88rem); margin-inline: auto; padding-inline: 0; }
+.section { padding-block: var(--section); }
+.lead { color: var(--ink-soft); font-size: var(--step-1); line-height: 1.48; }
+.eyebrow { color: var(--accent); font-size: var(--step--1); font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; }
+.hero-copy { position: relative; z-index: 2; display: grid; gap: 1.35rem; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; padding-block-start: 0.55rem; }
+.proof-note { align-self: center; color: var(--ink-soft); font-size: var(--step--1); }
+blockquote p { max-width: 31ch; font: 600 var(--step-2)/1.25 var(--font-serif); }
+figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
+.page-grid { display: grid; grid-template-columns: minmax(16rem, 0.65fr) minmax(0, 1fr); gap: clamp(3rem, 8vw, 9rem); align-items: start; }
+.page-grid > * { min-width: 0; }
+.page-grid header { position: sticky; top: 7rem; display: grid; gap: 1rem; }
+.prose { max-width: 68ch; }
+.prose > * + * { margin-block-start: 1.6lh; }
+.prose h2 { margin-block-start: 1.8em; }
+.prose ul, .prose ol { padding-inline-start: 1.35rem; }
+.error-page { min-height: 70svh; display: grid; align-items: center; }
+.error-page .container { display: grid; gap: 1.5rem; }
+}
+@layer theme.components {
+.visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.skip-link { position: fixed; inset: 0 auto auto 1rem; z-index: 100; translate: 0 -150%; padding: 0.75rem 1rem; background: var(--surface); color: var(--ink); border: 3px solid var(--focus); }
+.skip-link:focus { translate: 0 1rem; }
+.site-header { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 94%, transparent); border-block-end: 1px solid var(--line-soft); backdrop-filter: blur(18px); }
+.header-inner { display: flex; align-items: center; min-height: 5rem; gap: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: 0.65rem; min-height: 2.75rem; color: var(--ink); font-size: 1.12rem; font-weight: 850; letter-spacing: -0.025em; text-decoration: none; }
+.brand:hover { color: var(--ink); }
+.brand-mark { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 0.85rem; }
+/* The product mark beside the name. It carries its own colours, so it
+ * sits on either theme without a plate behind it. */
+.brand-logo { display: block; width: auto; height: 1.65rem; flex: none; }
+.brand-logo path { transition: none; }
+.site-nav { display: flex; align-items: center; gap: 0.2rem; margin-inline-start: auto; }
+.site-nav a, .mode-toggle, .nav-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding-inline: 0.75rem; border: 0; background: transparent; color: var(--ink-soft); font-size: var(--step--1); font-weight: 740; text-decoration: none; cursor: pointer; }
+.site-nav a:hover, .mode-toggle:hover, .nav-toggle:hover { color: var(--ink); background: var(--surface-soft); }
+.site-nav .nav-cta { margin-inline-start: 0.5rem; border-radius: 999px; background: var(--accent); color: var(--accent-ink); padding-inline: 1.15rem; }
+.site-nav .nav-cta:hover { background: var(--accent-hover); color: var(--accent-ink); }
+.mode-toggle { gap: 0.4rem; border: 1px solid var(--line); border-radius: 999px; }
+.mode-toggle svg, .nav-toggle svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.nav-toggle { display: none; gap: 0.5rem; border: 1px solid var(--line); border-radius: 999px; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.9rem; min-width: 2.9rem; padding: 0.7rem 1.2rem; border: 2px solid var(--accent); border-radius: 999px; font-weight: 800; text-decoration: none; }
+.button-primary { background: var(--accent); color: var(--accent-ink); }
+.button-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--accent-ink); }
+.button-secondary { background: var(--surface); color: var(--accent); }
+.button-secondary:hover { color: var(--accent-hover); border-color: var(--accent-hover); }
+.site-footer { padding-block: clamp(3rem, 6vw, 5rem); background: var(--bg-soft); border-block-start: 1px solid var(--line-soft); }
+#ssg-search-btn { --ssg-search-top: 18px; }
+#ssg-search-btn kbd { margin-block: 0; }
+.site-nav > #ssg-search-btn { position: static; inset: auto; flex: 0 0 auto; width: 2.75rem; padding: 0; box-shadow: none; }
+.site-nav > #ssg-search-btn span, .site-nav > #ssg-search-btn kbd { display: none; }
+.site-nav:not(:has(> #ssg-search-btn))::after { content: ""; flex: 0 0 2.75rem; width: 2.75rem; min-height: 2.75rem; }
+.footer-grid { display: grid; grid-template-columns: 1.2fr 0.7fr 1fr; gap: 3rem; }
+.footer-grid > div { display: grid; align-content: start; gap: 1rem; }
+.footer-grid h2 { font: 800 var(--step--1)/1.2 var(--font-sans); letter-spacing: 0.05em; text-transform: uppercase; }
+.footer-grid ul { display: grid; gap: 0.45rem; padding: 0; list-style: none; }
+.footer-grid a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.footer-grid p { color: var(--ink-soft); }
+.footer-action { font-size: var(--step-1); font-weight: 800; overflow-wrap: anywhere; }
+.fine-print { font-size: var(--step--1); }
+}
+@layer theme.variants {
+/* Product pages: the headline measure is the live rule, and it lives in
+ * this layer. theme.variants sits after theme.components in the layer
+ * order, so a measure set beside the hero layout further down the file
+ * never applies. At 13ch a 57-character headline broke onto six lines and
+ * left the picture floating in the middle of a column twice its height. */
+.style-product h1 { max-width: 19ch; font-size: clamp(2.2rem, 4.6vw, 4.1rem); }
+}
+@media (max-width: 64rem) {
+.page-grid { grid-template-columns: 1fr; }
+.page-grid header { position: static; }
+.proof-note { grid-column: 1 / -1; border-block-start: 1px solid var(--line-soft); }
+.site-nav > #ssg-search-btn { width: 2.75rem; padding: 0; }
+.site-nav > #ssg-search-btn span, .site-nav > #ssg-search-btn kbd { display: none; }
+}
+@media (max-width: 64rem) {
+.header-inner { flex-wrap: wrap; padding-block: 0.6rem; }
+.brand { margin-inline-end: auto; }
+.nav-toggle { display: inline-flex; }
+.site-nav { order: 4; display: none; width: 100%; flex-direction: column; align-items: stretch; padding-block: 0.5rem; }
+.site-nav[data-open="true"] { display: flex; }
+.site-nav a { justify-content: flex-start; }
+.site-nav .nav-cta { margin-inline-start: 0; justify-content: center; }
+.no-js .nav-toggle { display: none; }
+.no-js .site-nav { display: flex; }
+.mode-toggle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.footer-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 28rem) {
+.container { width: min(100% - 1.25rem, 88rem); }
+.page-grid h1 { font-size: clamp(2.25rem, 10vw, 2.75rem); }
+.actions { align-items: stretch; flex-direction: column; }
+.button { width: 100%; }
+}
+/* Side by side, the hero buttons were only ever equal by accident of their
+ * labels: "Install" takes a third the width of "See a real report". The
+ * stack rule above only came in below 28rem, and most phones are wider
+ * than that, so the common case was two mismatched buttons. An equal
+ * track from 48rem down makes them consistent, and auto-fit drops them to
+ * one column when two no longer fit rather than needing its own
+ * breakpoint. */
+@media (max-width: 48rem) {
+.actions { display: grid; grid-template-columns: repeat(auto-fit, minmax(11.5rem, 1fr)); align-items: stretch; }
+.actions .button { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+*, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+@media (forced-colors: active) {
+.brand-mark, .button { border: 2px solid CanvasText; }
+}
+@media print {
+.skip-link, .site-header, .site-footer, #ssg-search-widget, .actions { display: none !important; }
+.page-grid header { position: static; }
+body { background: #ffffff; color: #000000; font-size: 11pt; }
+h1, h2, h3, p, a { color: #000000; }
+.section { padding-block: 1.5rem; }
+a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
+}
+/* Four tokens the vendor reset also defines, and defines unlayered — so
+ * its values beat every theme layer however those layers read.
+ *
+ * Three are latent. --background-color, --foreground-color and
+ * --focus-ring-color are read only by rules in skeletonic.base that
+ * theme.base overrides, so nothing renders from them today; a rule added
+ * later that did read one would quietly get an oklch value from the donor
+ * theme instead of the brand.
+ *
+ * color-scheme is not latent. The reset says "light dark", which tells the
+ * browser to choose form controls, scrollbars and the canvas from the OS
+ * preference rather than from the theme — so a reader whose system is dark,
+ * looking at the light theme, gets dark scrollbars on a cream page. It has
+ * to follow the theme.
+ *
+ * Redeclared unlayered because that is the only place that wins. */
+:root,
+:root[data-theme="light"] {
+  --background-color: var(--bg);
+  --foreground-color: var(--ink);
+  --focus-ring-color: var(--focus);
+  color-scheme: light;
+}
+:root[data-theme="dark"] { color-scheme: dark; }
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) { color-scheme: dark; }
+}
+/* Wide gamut. These must track the sRGB accents above: a display-p3 value
+ * left behind from an older palette silently wins on every P3 screen, which
+ * is most of them, and the site ships a colour nobody chose. */
+@media (color-gamut: p3) {
+:root,
+:root[data-theme="light"] {
+  --accent: color(display-p3 0.463 0.247 0.145);
+}
+:root[data-theme="dark"] {
+  --accent: color(display-p3 0.956 0.639 0.212);
+}
+}
+/* The page headline is sized from its own column, not the viewport.
+ *
+ * `.page-grid` gives the header a 0.65fr track — about 409px at 1440 — while
+ * the headline was `clamp(2.25rem, 10vw, 2.75rem)` off the viewport. A single
+ * long word ("Recommendation") then rendered 698px wide and ran straight
+ * through the prose column beside it: text printed over text, which no
+ * contrast or reflow gate can see because nothing overflowed the page. */
+.page-grid header { container-type: inline-size; }
+.page-grid header h1 {
+  font-size: min(var(--step-4), 13cqi);
+  overflow-wrap: break-word;
+}
+@layer theme.tokens {
+/* Severity is its own scale, deliberately outside the accent. A reader must
+ * never have to ask whether a colour means "brand" or "broken".
+ *
+ * The brand palette took orange, so warn moved toward yellow to keep that
+ * true: on the dark theme the accent is #f9a12c, and the previous warn of
+ * #e5ae5c sat within a few degrees of it. Two colours a reader has to
+ * compare side by side to tell apart are one colour. */
+:root, :root[data-theme="light"] { --st-pass: #1a5f3c; --st-warn: #6f5300; --st-fail: #8f1a2e; }
+:root[data-theme="dark"] { --st-pass: #62d396; --st-warn: #ecd46b; --st-fail: #ff98a6; }
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) { --st-pass: #62d396; --st-warn: #ecd46b; --st-fail: #ff98a6; }
+}
+}
+@layer theme.components {
+/* ── Product page: the instrument ──────────────────────────────────────────
+ * A diagnostic page has one job before every other: say what the verdict
+ * is. The readout carries it. Severity is encoded in shape as well as
+ * colour — a border and an uppercase label — so it survives forced-colours,
+ * monochrome print and anyone who does not separate the hues. The accent is
+ * spent on the instrument only, never on a severity.
+ */
+.style-product .container { width: min(calc(100% - 3rem), 76rem); margin-inline: auto; }
+.style-product .eyebrow { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); font-weight: 700; }
+.style-product .lead { max-width: 60ch; color: var(--ink-soft); font-size: 1.05rem; }
+/* Hero */
+.product-hero { padding-block: clamp(2.5rem, 6vw, 5rem) clamp(2rem, 4vw, 3.5rem); }
+/* The measure here is doing more work than the font size. At 16ch the
+ * headline broke onto six lines, which made the text column twice the
+ * height of the photograph beside it — and with align-items: center the
+ * photograph then floated in the middle of that column with space above
+ * and below it. A wider measure lands the same sentence on three lines,
+ * and start-alignment puts the two columns on the same top edge. */
+.product-hero-grid { display: grid; grid-template-columns: 1.08fr 0.92fr; gap: clamp(2rem, 4vw, 3.5rem); align-items: start; }
+.product-copy { display: flex; flex-direction: column; gap: 1.1rem; }
+/* Measure and size are set in theme.variants, which wins the layer order. */
+.product-copy h1 { line-height: 1.06; letter-spacing: -0.03em; }
+.product-copy .lead { max-width: 46ch; }
+/* The photograph sits with the headline rather than under the eyebrow. */
+.product-photo { margin-block-start: clamp(0.5rem, 3vw, 2.6rem); }
+/* The hero photograph takes the page's own palette. Rather than ship an
+ * image that argues with every other colour on the page, its luminance is
+ * kept and its hue replaced: mix-blend-mode: color takes hue and saturation
+ * from the overlay and lightness from what is underneath, which is a
+ * duotone rather than a tint. Wrapped in @supports so a browser without
+ * blend modes shows the photograph rather than a flat orange rectangle. */
+.product-photo { margin: 0; position: relative; isolation: isolate; }
+.product-photo img { width: 100%; height: auto; aspect-ratio: 1200 / 774; object-fit: cover; border-radius: 0.9rem; border: 1px solid var(--line-soft); }
+@supports (mix-blend-mode: color) {
+.product-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 0.9rem;
+    background: linear-gradient(145deg, #db3922 0%, #984e2d 45%, #f9a12c 100%);
+    mix-blend-mode: color;
+    pointer-events: none;
+  }
+}
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 0.4rem; }
+.button { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; padding: 0.6rem 1.15rem; border-radius: 0.45rem; font-weight: 700; text-decoration: none; }
+.button.primary { background: var(--accent); color: var(--accent-ink); border: 2px solid var(--accent); }
+.button.primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--accent-ink); }
+.button.secondary { background: transparent; color: var(--ink); border: 2px solid var(--line); }
+.button.secondary:hover { border-color: var(--accent); color: var(--ink); }
+/* Readout: what an operator sees the moment a run ends. */
+.readout-section { padding-block: clamp(2rem, 4vw, 3rem); border-block: 1px solid var(--line-soft); background: var(--bg-soft); }
+/* The score sat at the far right of a 1200px container with the verdict
+ * marooned on the left. The cap goes on the first column, not on the
+ * element: .readout-grid is also the .container, which centres itself, so
+ * a max-width there centred the whole block and broke its alignment with
+ * the metrics underneath. Bounding the text column pulls the score in and
+ * leaves the block on the container's left edge. */
+.readout-grid { display: grid; grid-template-columns: minmax(0, 34rem) auto; justify-content: start; gap: 1.5rem 2.5rem; align-items: start; }
+.instrument { display: flex; flex-direction: column; gap: 0.45rem; }
+.instrument .target { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.86rem; overflow-wrap: anywhere; }
+.instrument h2 { margin: 0.2rem 0 0; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -0.025em; }
+.instrument p:last-child { margin: 0; color: var(--ink-muted); font-size: 0.86rem; }
+.score { display: flex; align-items: baseline; gap: 0.4rem; padding: 0.9rem 1.2rem; border: 1px solid var(--line-soft); border-radius: 0.7rem; background: var(--surface); font-variant-numeric: tabular-nums; }
+.score strong { font-size: 2.6rem; line-height: 1; letter-spacing: -0.04em; }
+.score span { color: var(--ink-muted); font-size: 0.82rem; }
+.score b { margin-inline-start: 0.5rem; padding: 0.2rem 0.5rem; border-radius: 0.25rem; background: var(--accent-soft); color: var(--on-accent-soft); font-size: 0.72rem; letter-spacing: 0.06em; text-transform: uppercase; }
+/* Three figures across a 1200px container left them marooned. Capping the
+ * track width keeps them reading as one group. */
+.metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1.5rem 2.5rem; margin: 1.8rem 0 0.7rem; max-width: 52rem; }
+.metrics dt { color: var(--ink-muted); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; }
+.metrics dd { margin: 0.3rem 0 0; font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; }
+.proof-note { margin: 0; color: var(--ink-muted); font-size: 0.82rem; }
+/* Sections */
+.section { padding-block: clamp(2.5rem, 5vw, 4rem); }
+.section-soft { background: var(--bg-soft); border-block: 1px solid var(--line-soft); }
+.section-dark { background: var(--scene); color: var(--scene-ink); }
+.section-dark .eyebrow, .section-dark .lead { color: var(--scene-muted); }
+.section-dark h2 { color: var(--scene-ink); }
+.split-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.2rem clamp(2rem, 4vw, 3.5rem); align-items: start; margin-block-end: 2.2rem; }
+.split-heading h2 { margin: 0.4rem 0 0; max-width: 20ch; font-size: clamp(1.7rem, 3.4vw, 2.6rem); letter-spacing: -0.025em; }
+/* The cards are numbered because the content is a sequence of reasons, not
+ * a set: each one narrows the previous. */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1.25rem; }
+.cards article { padding: 1.2rem; border: 1px solid var(--line-soft); border-radius: 0.7rem; background: var(--surface); }
+.cards article > span { display: block; font-variant-numeric: tabular-nums; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; color: var(--accent); }
+.cards h3 { margin: 0.4rem 0 0.4rem; font-size: 1.05rem; }
+.cards p { margin: 0; color: var(--ink-soft); font-size: 0.94rem; }
+/* Ledger */
+/* ── Comparison, FAQ and footnotes ───────────────────────────────────────
+ * A comparison table is a claim about other people's products, so it reads
+ * as a table rather than as marketing: a row label, one column each, and a
+ * verdict word in every cell. The colour is the severity scale, not the
+ * accent — "we win here" is not a brand statement. */
+.compare-table { min-width: 46rem; }
+.compare-table th[scope="row"] { font-weight: 500; color: var(--ink-soft); width: 34%; min-width: 12rem; }
+.compare-table td { font-variant-numeric: tabular-nums; }
+.compare-table td.yes { color: var(--st-pass); font-weight: 600; }
+.compare-table td.no { color: var(--st-fail); }
+.compare-table tbody tr:hover { background: var(--surface-soft); }
+.footnote { font-size: 0.82rem; color: var(--ink-muted); max-width: 60ch; margin-block-start: 1rem; }
+/* Answers collapsed by default: six open answers is a wall, and the
+ * questions are the part a reader scans. */
+.faq { display: grid; gap: 0.6rem; max-width: 70ch; }
+.faq details { border: 1px solid var(--line-soft); border-radius: 0.6rem; background: var(--surface); }
+.faq summary { cursor: pointer; padding: 0.95rem 1.1rem; font-weight: 600; list-style: none; display: flex; justify-content: space-between; gap: 1rem; align-items: center; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; font-weight: 400; font-size: 1.3rem; line-height: 1; color: var(--accent); flex: none; }
+.faq details[open] summary::after { content: "\2212"; }
+.faq summary:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 0.6rem; }
+.faq details p { margin: 0; padding: 0 1.1rem 1.1rem; color: var(--ink-soft); }
+.table-scroll { overflow-x: auto; border: 1px solid var(--line-soft); border-radius: 0.6rem; background: var(--surface); }
+/* The scroll container had nothing to scroll. width: 100% with no floor
+ * lets the table shrink to whatever space it is given, so on a phone the
+ * columns crushed instead of overflowing: "WEIGHT" broke to "WEIGH / T",
+ * "DEDUCTION" to "DEDUCTIO / N", and the REVIEW pills to "REVIE / W". A
+ * min-width makes the overflow real, which is what the scroll region and
+ * its aria-label already promised. */
+.table-scroll table { width: 100%; min-width: 34rem; border-collapse: collapse; font-size: 0.93rem; }
+/* Column headers are labels, not prose; they do not break. Row headers
+ * are content and still wrap. */
+.table-scroll thead th { white-space: nowrap; }
+/* The skeletonic reset puts word-break: break-word on nearly every
+ * element, table cells included. In a column narrower than its content
+ * that shreds words rather than widening the table — "Your machine"
+ * became "Your machin / e", "Reachable" became "Reacha / ble". Cells wrap
+ * between words like anything else; when that is not enough the region
+ * scrolls, which is what it is for. */
+.table-scroll th, .table-scroll td { word-break: normal; overflow-wrap: normal; }
+.table-scroll th, .table-scroll td { padding: 0.7rem 0.9rem; text-align: left; border-block-end: 1px solid var(--line-soft); }
+.table-scroll thead th { font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-muted); background: var(--surface-soft); }
+.table-scroll tbody tr:last-child td, .table-scroll tbody tr:last-child th { border-block-end: 0; }
+.table-scroll td { font-variant-numeric: tabular-nums; }
+/* A status badge that wraps is unreadable — the word is the whole point. */
+.status { display: inline-block; white-space: nowrap; padding: 0.15rem 0.45rem; border-radius: 0.2rem; border: 1px solid currentColor; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.status.pass { color: var(--st-pass); }
+.status.warn { color: var(--st-warn); }
+.status.fail { color: var(--st-fail); }
+/* Evidence: a finding is worth what the exchange behind it is worth. */
+.evidence { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; }
+.evidence article { padding: 1.1rem; border: 1px solid var(--line-soft); border-inline-start: 4px solid var(--accent); border-radius: 0 0.6rem 0.6rem 0; background: var(--surface); }
+.evidence article > p:first-child { margin: 0; color: var(--ink-muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
+.evidence h3 { margin: 0.35rem 0 0.7rem; font-size: 1.02rem; }
+.evidence pre { margin: 0; padding: 0.8rem 0.9rem; border-radius: 0.4rem; background: var(--surface-soft); overflow-x: auto; }
+.evidence code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 0.82rem; line-height: 1.6; color: var(--ink); white-space: pre; }
+/* Phases: numbered because the order is the method — a catalogue check
+ * means nothing if the handshake never completed. */
+.phases ol { counter-reset: phase; margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 0.8rem; }
+.phases li { counter-increment: phase; position: relative; padding: 0.8rem 0.9rem 0.8rem 3rem; border: 1px solid color-mix(in srgb, var(--scene-ink) 22%, transparent); border-radius: 0.5rem; font-size: 0.95rem; }
+.phases li::before { content: counter(phase, decimal-leading-zero); position: absolute; left: 0.9rem; font-variant-numeric: tabular-nums; font-size: 0.8rem; font-weight: 800; color: var(--scene-accent); }
+/* The install prose is a section of its own rather than a sidebar, so it
+ * gets a reading measure instead of whatever was left beside a heading.
+ * Code blocks do not reflow, so this stays one column. */
+/* Centred, not left-aligned. A 74ch column pinned to the left edge of a
+ * 1200px container orphans the right half of the section; centring reads
+ * as a document block, which is what this is. */
+#install .prose { max-width: 74ch; margin-inline: auto; color: var(--ink-soft); }
+#install .prose pre { overflow-x: auto; }
+#install .prose h2 { margin-block-start: 2.2em; font-size: clamp(1.25rem, 2vw, 1.55rem); letter-spacing: -0.015em; }
+#install .prose h2:first-child { margin-block-start: 0; }
+@media (max-width: 64rem) {
+.product-hero-grid, .readout-grid, .split-heading { grid-template-columns: 1fr; }
+.score { justify-self: start; }
+}
+}
+@media print {
+.site-header, .site-footer, .actions, .skip-link, .product-photo { display: none !important; }
+.section-dark { background: #fff; color: #000; }
+.section-dark h2, .section-dark .eyebrow, .section-dark .lead { color: #000; }
+.phases li { border-color: #999; }
+.evidence article, .cards article, .score, .table-scroll { break-inside: avoid; border-color: #999; box-shadow: none; }
+.product-hero-grid, .readout-grid, .split-heading { grid-template-columns: 1fr; }
+}
+@media (forced-colors: active) {
+.status, .cards article, .evidence article, .score, .phases li, .table-scroll { border-color: CanvasText; }
+.button.primary { border-color: ButtonText; }
+}
+/* Diagnostic labels are content, not ornamental microtype. */
+.style-product .eyebrow,
+.style-product .metrics dt,
+.style-product .table-scroll thead th,
+.style-product .status,
+.style-product .score b,
+.style-product .cards article > span {
+  font-size: 0.8125rem;
+}
+/* Bilingual safety net.
+   A heading that cannot break pushes its grid past the viewport as soon as
+   the translation is longer than the English — which is how Kairo and
+   Steward failed 1.4.4 and 1.4.10 once French pages existed. `break-word`
+   only acts when a word genuinely does not fit, so it changes nothing for
+   copy that already fits. */
+h1, h2, h3, h4, p, li, dd, dt, figcaption { overflow-wrap: break-word; }
+/* The masthead is sticky, so anything scrolled to by keyboard can land
+   underneath it — WCAG 2.4.11 and 2.4.12. Reserving the header's height as
+   scroll padding means a focused element always comes to rest below it. */
+html { scroll-padding-block-start: 5.5rem; }
+@media (max-width: 48rem) {
+html { scroll-padding-block-start: 4.5rem; }
+}
+/* A consistent proportional rhythm below every heading level. */
+:where(h1, h2, h3, h4, h5, h6) { padding-block-end: 0.35em; }
+.site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; padding: 0; margin: 0; white-space: nowrap; }
+/* Voxt is the canonical three-state mode control for every theme. */
+#mode-toggle.theme-toggle {
+  appearance: none;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid #5d6375;
+  border-radius: 50%;
+  background: #151928;
+  color: #ffffff;
+  box-shadow: none;
+  cursor: pointer;
+  display: flex;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+#mode-toggle .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+#mode-toggle .theme-icon { line-height: 1; }
+#mode-toggle .theme-icon::before { content: "🖥️"; font-size: 1.2rem; }
+:root[data-theme="light"] #mode-toggle.theme-toggle {
+  border-color: #878d9b;
+  background: #f3f4f6;
+  color: #090a0f;
+}
+:root[data-theme="light"] #mode-toggle .theme-icon::before { content: "☀️"; }
+:root[data-theme="dark"] #mode-toggle .theme-icon::before { content: "🌙"; }
+@media (prefers-color-scheme: light) {
+:root:not([data-theme="dark"]) #mode-toggle.theme-toggle {
+    border-color: #878d9b;
+    background: #f3f4f6;
+    color: #090a0f;
+  }
+}
+/* Company pages (body.style-company): navy #214186, teal #0CA191 and
+   lime #C0D83E; product pages (body.style-product) keep the warm palette
+   of the :root tokens. */
+@layer theme.tokens {
+body.style-company {
+    --bg: #f5f7fb;
+    --bg-soft: #eaeff8;
+    --surface: #ffffff;
+    --surface-soft: #f2f5fb;
+    --ink: #111a33;
+    --ink-soft: #27335a;
+    --ink-muted: #404a69;
+    --accent: #214186;
+    --accent-hover: #182f63;
+    --accent-ink: #ffffff;
+    --accent-soft: #e3eaf8;
+    --on-accent-soft: #214186;
+    --focus: #0a8a7c;
+    --line: #8792b0;
+    --line-soft: #d9dfec;
+    --scene: #0f1d40;
+    --scene-ink: #ffffff;
+    --scene-muted: #c8d0e4;
+    --scene-accent: #c0d83e;
+    --glow: #dbeec8;
+  }
+:root[data-theme="dark"] body.style-company {
+    --bg: #0b1226;
+    --bg-soft: #111a33;
+    --surface: #131d3a;
+    --surface-soft: #1a2647;
+    --ink: #eef2fa;
+    --ink-soft: #d3dbee;
+    --ink-muted: #aeb8d3;
+    --accent: #c0d83e;
+    --accent-hover: #d2e46b;
+    --accent-ink: #0b1226;
+    --accent-soft: #22305a;
+    --on-accent-soft: #dbeec8;
+    --focus: #1fc0ad;
+    --line: #5d6a8f;
+    --line-soft: #26345d;
+    --scene: #070d1d;
+    --scene-ink: #ffffff;
+    --scene-muted: #c8d0e4;
+    --scene-accent: #1fc0ad;
+    --glow: #22305a;
+  }
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) body.style-company {
+      --bg: #0b1226;
+      --bg-soft: #111a33;
+      --surface: #131d3a;
+      --surface-soft: #1a2647;
+      --ink: #eef2fa;
+      --ink-soft: #d3dbee;
+      --ink-muted: #aeb8d3;
+      --accent: #c0d83e;
+      --accent-hover: #d2e46b;
+      --accent-ink: #0b1226;
+      --accent-soft: #22305a;
+      --on-accent-soft: #dbeec8;
+      --focus: #1fc0ad;
+      --line: #5d6a8f;
+      --line-soft: #26345d;
+      --scene: #070d1d;
+      --scene-ink: #ffffff;
+      --scene-muted: #c8d0e4;
+      --scene-accent: #1fc0ad;
+      --glow: #22305a;
+    }
+}
+}
+.brand-wordmark .wordmark-logo { display: block; height: 2.6rem; width: auto; }
+.footer-brand .wordmark-logo { height: 2rem; width: auto; }
+.company-hero { padding-block: clamp(2.5rem, 6vw, 5rem); }
+.company-hero-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
+.company-hero h1 { font-size: clamp(2rem, 4.6vw, 3.4rem); letter-spacing: -0.03em; line-height: 1.05; max-width: 18ch; text-wrap: balance; }
+.company-products article, .company-trust article { display: flex; flex-direction: column; gap: 0.4rem; }
+.company-products article > a, .company-trust article > a { display: inline-flex; align-items: center; width: fit-content; min-height: 2.75rem; margin-top: auto; font-weight: 700; }
+.table-scroll td a, .table-scroll th a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+@media (max-width: 760px) {
+.company-hero-grid { grid-template-columns: minmax(0, 1fr); }
+.company-mark { max-width: 9rem; }
+}
+/* A logo drawn for a light ground can disappear on a dark one: each logo
+   slot takes a light and a dark file from the front matter, switched by
+   the same three-state toggle as the palette. */
+.logo-for-dark { display: none !important; }
+:root[data-theme="dark"] .logo-for-light { display: none !important; }
+:root[data-theme="dark"] .logo-for-dark { display: block !important; }
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) .logo-for-light { display: none !important; }
+:root:not([data-theme="light"]) .logo-for-dark { display: block !important; }
+}
+.brand-wordmark .wordmark-logo { height: 3.2rem; }
+/* Cards on the dark trust band take the band's own ink. */
+.section-dark .cards article { background: rgb(255 255 255 / 4%); border-color: rgb(255 255 255 / 18%); color: var(--scene-ink); }
+.section-dark .cards article p { color: var(--scene-muted); }
+.section-dark .cards article a { color: var(--scene-accent); }
+/* ── Bento grid and restrained glass ────────────────────────────────────
+ * Two rules decide every surface below.
+ *
+ * Content sits in bento cells: opaque rectangles with a solid background,
+ * a faint edge and a soft shadow, laid out on CSS Grid so the page reflows
+ * from a wide mosaic to one column without a breakpoint per section.
+ * Cells never blur and never let the page show through, so body copy is
+ * only ever measured against one known colour.
+ *
+ * Glass is spent once, on the sticky header (and the menu it discloses),
+ * which floats over a static mesh behind <main>. One blurred layer is what
+ * a low-end device can afford. The glass turns opaque when the reader asks
+ * for less transparency or more contrast, and when backdrop-filter is not
+ * supported at all.
+ */
+@layer theme.tokens {
+:root, :root[data-theme="light"] {
+    --mesh-a: rgb(134 102 214 / 16%); --mesh-b: rgb(80 132 226 / 13%); --mesh-c: rgb(46 184 204 / 13%);
+    --card: #ffffff; --card-head: #f6f0e9; --card-edge: rgb(28 29 44 / 10%);
+    --card-shadow: 0 1px 2px rgb(28 29 44 / 6%), 0 6px 24px rgb(28 29 44 / 7%);
+    --divider: rgb(28 29 44 / 10%);
+    --feature: #1c1d2c; --feature-ink: #ffffff; --feature-soft: #d9d1cb; --feature-link: #f9a12c;
+    --scene-card: #2a2c40; --glass: #faf7f3;
+    --btn-a: #7b3d22; --btn-b: #9a3412; --btn-ink: #ffffff; --btn-edge: rgb(255 255 255 / 45%);
+  }
+:root[data-theme="dark"] {
+    --mesh-a: rgb(112 64 206 / 26%); --mesh-b: rgb(44 92 214 / 22%); --mesh-c: rgb(22 170 200 / 16%);
+    --card: #1f2130; --card-head: #292b3d; --card-edge: rgb(255 255 255 / 10%);
+    --card-shadow: 0 4px 30px rgb(0 0 0 / 50%);
+    --divider: rgb(255 255 255 / 10%);
+    --feature: #f6f2ed; --feature-ink: #1c1d2c; --feature-soft: #33344a; --feature-link: #7b3d22;
+    --scene-card: #1a1b28; --glass: #14151f;
+    --btn-a: #fdb757; --btn-b: #fa9238; --btn-ink: #1c1d2c; --btn-edge: rgb(255 255 255 / 60%);
+  }
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) {
+      --mesh-a: rgb(112 64 206 / 26%); --mesh-b: rgb(44 92 214 / 22%); --mesh-c: rgb(22 170 200 / 16%);
+      --card: #1f2130; --card-head: #292b3d; --card-edge: rgb(255 255 255 / 10%);
+      --card-shadow: 0 4px 30px rgb(0 0 0 / 50%);
+      --divider: rgb(255 255 255 / 10%);
+      --feature: #f6f2ed; --feature-ink: #1c1d2c; --feature-soft: #33344a; --feature-link: #7b3d22;
+      --scene-card: #1a1b28; --glass: #14151f;
+      --btn-a: #fdb757; --btn-b: #fa9238; --btn-ink: #1c1d2c; --btn-edge: rgb(255 255 255 / 60%);
+    }
+}
+body.style-company {
+    --mesh-a: rgb(110 88 214 / 10%); --mesh-b: rgb(33 65 134 / 10%); --mesh-c: rgb(12 161 145 / 9%);
+    --card: #ffffff; --card-head: #eef2fa; --card-edge: rgb(17 26 51 / 10%);
+    --card-shadow: 0 1px 2px rgb(17 26 51 / 6%), 0 6px 24px rgb(17 26 51 / 7%);
+    --divider: rgb(17 26 51 / 10%);
+    --feature: #214186; --feature-ink: #ffffff; --feature-soft: #d7def0; --feature-link: #d6e97a;
+    --scene-card: #1a2a57; --glass: #f5f7fb;
+    --btn-a: #214186; --btn-b: #0b5f67; --btn-ink: #ffffff; --btn-edge: rgb(255 255 255 / 45%);
+  }
+:root[data-theme="dark"] body.style-company {
+    --mesh-a: rgb(104 72 210 / 24%); --mesh-b: rgb(46 92 196 / 24%); --mesh-c: rgb(31 192 173 / 14%);
+    --card: #131d3a; --card-head: #1c2849; --card-edge: rgb(255 255 255 / 10%);
+    --card-shadow: 0 4px 30px rgb(0 0 0 / 50%);
+    --divider: rgb(255 255 255 / 10%);
+    --feature: #c0d83e; --feature-ink: #0b1226; --feature-soft: #1a2647; --feature-link: #0b1226;
+    --scene-card: #101a36; --glass: #0b1226;
+    --btn-a: #c0d83e; --btn-b: #1fc0ad; --btn-ink: #0b1226; --btn-edge: rgb(255 255 255 / 60%);
+  }
+@media (prefers-color-scheme: dark) {
+:root:not([data-theme="light"]) body.style-company {
+      --mesh-a: rgb(104 72 210 / 24%); --mesh-b: rgb(46 92 196 / 24%); --mesh-c: rgb(31 192 173 / 14%);
+      --card: #131d3a; --card-head: #1c2849; --card-edge: rgb(255 255 255 / 10%);
+      --card-shadow: 0 4px 30px rgb(0 0 0 / 50%);
+      --divider: rgb(255 255 255 / 10%);
+      --feature: #c0d83e; --feature-ink: #0b1226; --feature-soft: #1a2647; --feature-link: #0b1226;
+      --scene-card: #101a36; --glass: #0b1226;
+      --btn-a: #c0d83e; --btn-b: #1fc0ad; --btn-ink: #0b1226; --btn-edge: rgb(255 255 255 / 60%);
+    }
+}
+}
+/* The mesh: three static radial glows on the page colour, fixed behind
+ * everything. Nothing animates it, so it costs one paint. */
+body { background: var(--bg); }
+body::before {
+  content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none;
+  background:
+    radial-gradient(42rem 34rem at 8% 4%, var(--mesh-a), transparent 70%),
+    radial-gradient(38rem 30rem at 92% 22%, var(--mesh-b), transparent 70%),
+    radial-gradient(46rem 32rem at 55% 96%, var(--mesh-c), transparent 70%),
+    var(--bg);
+}
+.section-soft, .readout-section, .style-product .site-header { background: transparent; border-block: 0; }
+/* The one glass layer. */
+.site-header, .style-product .site-header {
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  backdrop-filter: blur(16px) saturate(150%);
+  border-block-end: 1px solid var(--card-edge);
+}
+/* The disclosed menu is read, not glanced at: nearly opaque. */
+.site-header:has(.site-nav[data-open="true"]) { background: color-mix(in srgb, var(--bg) 94%, transparent); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+.site-header, .style-product .site-header { background: var(--bg); }
+}
+/* Nav labels are words: they never break inside one. The header collapses
+ * to the menu before the row would wrap (breakpoints further down). */
+.site-nav a { white-space: nowrap; }
+/* Cells. */
+.bento-cell, .cards article, .evidence article, .table-scroll, .faq details, .metrics > div, .page-shell .prose, #install .prose {
+  background: var(--card);
+  border: 1px solid var(--card-edge);
+  border-radius: 1rem;
+  box-shadow: var(--card-shadow);
+}
+.cards article, .evidence article, .bento-cell, .metrics > div { padding: 1.5rem; }
+.page-shell .prose, #install .prose { padding: clamp(1.25rem, 3vw, 2.25rem); border-radius: 1.5rem; }
+.cards h3, .evidence h3 { color: var(--ink); }
+.evidence article { border-inline-start: 4px solid var(--accent); }
+/* Bento layouts: a mosaic on wide screens, two tracks on tablets, one
+ * column on phones. Spans are by position, so the copy decides nothing. */
+.cards { grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.cards.bento > * { display: flex; flex-direction: column; gap: 0.5rem; }
+.cards.bento > * > a { margin-block-start: auto; font-weight: 700; }
+.bento > :first-child { background: var(--feature); color: var(--feature-ink); border-color: transparent; border-radius: 1.5rem; }
+.bento > :first-child :is(h3, span) { color: var(--feature-ink); }
+.bento > :first-child p { color: var(--feature-soft); }
+.bento > :first-child a { color: var(--feature-link); }
+@media (min-width: 40rem) {
+.cards.bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.bento-3 > :first-child, .bento-6 > :first-child { grid-column: 1 / -1; }
+}
+@media (min-width: 64rem) {
+.cards.bento-4 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.bento-4 > :first-child { grid-column: span 2; }
+.bento-4 > :last-child { grid-column: span 2; }
+.cards.bento-3 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.bento-3 > :first-child { grid-column: span 2; }
+.cards.bento-6 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.bento-6 > :first-child { grid-column: span 2; }
+.bento-6 > :last-child { grid-column: span 2; }
+.bento > :first-child h3 { font-size: clamp(1.3rem, 2vw, 1.6rem); }
+}
+/* The readout: verdict, score and the three figures as one mosaic. */
+.readout-grid {
+  display: grid; gap: 1rem; justify-content: stretch; align-items: stretch;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-areas: "verdict" "score" "metrics" "note";
+}
+.readout-grid .instrument { grid-area: verdict; }
+.readout-grid .score { grid-area: score; justify-self: stretch; align-self: stretch; align-items: baseline; align-content: center; justify-content: center; flex-wrap: wrap; border-radius: 1.5rem; background: var(--feature); color: var(--feature-ink); border-color: transparent; }
+.readout-grid .score span { color: var(--feature-soft); }
+.readout-grid .score strong { font-size: clamp(3rem, 7vw, 4.5rem); }
+.readout-grid .metrics { grid-area: metrics; max-width: none; margin: 0; gap: 1rem; grid-template-columns: minmax(0, 1fr); }
+.metrics > div { border-radius: 0.75rem; }
+.readout-grid .proof-note { grid-area: note; }
+@media (min-width: 36rem) {
+.readout-grid .metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media (min-width: 64rem) {
+.readout-grid { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); grid-template-areas: "verdict score" "metrics metrics" "note note"; }
+}
+/* Heroes: copy on its own solid cell beside the picture, never over it. */
+.company-hero-grid, .product-hero-grid { gap: 1rem; align-items: stretch; }
+.hero-copy, .product-copy.bento-cell { padding: clamp(1.5rem, 4vw, 3rem); border-radius: 1.5rem; }
+.hero-mark { display: grid; place-items: center; padding: clamp(1.5rem, 4vw, 3rem); border-radius: 1.5rem; }
+.product-photo { margin-block-start: 0; align-self: center; }
+.product-photo img, .product-photo::after { border-radius: 1.5rem; }
+.product-photo img { box-shadow: 0 2rem 5rem -1.5rem rgb(219 57 34 / 45%), 0 0.5rem 2rem rgb(46 184 204 / 18%); }
+/* The dark band becomes one large cell, cells inside it stay solid. */
+.section-dark { width: min(100% - 1.5rem, 92rem); margin-inline: auto; border-radius: 1.5rem; border: 1px solid var(--card-edge); }
+.section-dark .cards article, .section-dark .phases li { background: var(--scene-card); border-color: rgb(255 255 255 / 12%); box-shadow: none; }
+.section-dark .cards article h3 { color: var(--scene-ink); }
+.section-dark .cards.bento > :first-child { background: var(--scene-accent); border-color: transparent; }
+.section-dark .cards.bento > :first-child :is(h3, p, a) { color: #0b1226; }
+.phases li { border-radius: 0.75rem; }
+/* Tables: a real table inside an opaque card, faint dividers, a header
+ * row one step lighter than the body. */
+.table-scroll { overflow-x: auto; }
+.table-scroll th, .table-scroll td { border-block-end: 1px solid var(--divider); }
+.table-scroll thead th { background: var(--card-head); }
+.faq details { border-radius: 0.75rem; box-shadow: none; }
+/* Buttons: an opaque fill, a crisp light edge, and the second brand
+ * colour on hover. A gradient fill read well, but a contrast checker cannot
+ * measure text on one (axe reports it as needing review, which the gallery
+ * gate counts as a failure), so the fill is flat. Both colours hold the
+ * label at 7:1 or more; the lowest is the product page's light hover,
+ * #9a3412 under white, at 7.31:1. */
+.button.primary, .site-nav .nav-cta, .style-product .site-nav .nav-cta {
+  background: var(--btn-a);
+  color: var(--btn-ink);
+  border: 1px solid var(--btn-edge);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 22%), 0 0.5rem 1.5rem -0.75rem var(--btn-b);
+}
+.button.primary:hover, .site-nav .nav-cta:hover, .style-product .site-nav .nav-cta:hover {
+  background: var(--btn-b);
+  color: var(--btn-ink);
+  border-color: var(--btn-ink);
+  box-shadow: inset 0 1px 0 rgb(255 255 255 / 30%), 0 0 0 3px color-mix(in srgb, var(--btn-b) 40%, transparent), 0 0.75rem 1.75rem -0.75rem var(--btn-b);
+}
+.button.secondary { background: var(--card); border: 1px solid var(--line); color: var(--ink); }
+.button.secondary:hover { border-color: var(--ink); color: var(--ink); }
+.button { border-radius: 0.75rem; }
+.button:focus-visible, .site-nav a:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+@media (prefers-reduced-motion: no-preference) {
+.button, .site-nav .nav-cta { transition: box-shadow 0.15s ease, border-color 0.15s ease; }
+}
+/* Asked for: the glass and the mesh go opaque and flat, edges harden. */
+@media (prefers-reduced-transparency: reduce), (prefers-contrast: more) {
+body::before { background: var(--bg); }
+.site-header, .style-product .site-header, .site-header:has(.site-nav[data-open="true"]) {
+    background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none;
+  }
+}
+@media (prefers-contrast: more) {
+:root, body.style-company { --card-edge: var(--line); --divider: var(--line); --ink-muted: var(--ink-soft); }
+.site-header { border-block-end: 2px solid var(--ink); }
+.button.primary, .site-nav .nav-cta { border: 2px solid var(--ink); }
+}
+@media (forced-colors: active) {
+body::before { display: none; }
+.site-header { background: Canvas; backdrop-filter: none; }
+.bento-cell, .cards article, .metrics > div, .table-scroll { border-color: CanvasText; }
+}
+@media print {
+body::before { display: none; }
+.section-dark { width: auto; border-radius: 0; }
+}
+/* The company mark in the hero and beside the name in the footer: an
+ * <img> pair from the front matter (hero_mark, footer_logo), one per
+ * colour scheme, with empty alt text because the name sits beside it. */
+.company-mark { display: block; width: 100%; max-width: 22rem; height: auto; aspect-ratio: 1; }
+.footer-mark { display: block; width: 2rem; height: 2rem; flex: none; }
+/* Nine phases read as three rows of three, never a row of one. */
+@media (min-width: 48rem) {
+.phases ol { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+.compare-table td:nth-of-type(1) { min-width: 9.5rem; }
+/* The product navigation carries eleven controls, so its row runs out of
+ * room well above the shared 64rem collapse: at 75rem the labels broke
+ * mid-word. The vendor grid caps .container
+ * at 60rem up to an 80rem viewport, narrower than the row, so the product
+ * header collapses to the menu up to 80rem, and tightens its items to
+ * 96rem, where the cap is 72rem. */
+@media (min-width: 80.001rem) and (max-width: 96rem) {
+.style-product .site-nav a { padding-inline: 0.55rem; }
+.style-product .site-nav .nav-cta { margin-inline-start: 0.25rem; padding-inline: 0.9rem; }
+}
+@media (max-width: 80rem) {
+.style-product .header-inner { flex-wrap: wrap; padding-block: 0.6rem; }
+.style-product .brand { margin-inline-end: auto; }
+.style-product .nav-toggle { display: inline-flex; }
+.style-product .site-nav { order: 4; display: none; width: 100%; flex-direction: column; align-items: stretch; padding-block: 0.5rem; }
+.style-product .site-nav[data-open="true"] { display: flex; }
+.style-product .site-nav a { justify-content: flex-start; padding-inline: 0.75rem; }
+.style-product .site-nav .nav-cta { margin-inline-start: 0; justify-content: center; }
+.no-js .style-product .nav-toggle { display: none; }
+.no-js .style-product .site-nav { display: flex; }
+}
+/* Phones: a 16px gutter (the rule for 28rem and under left 10px),
+ * the hero mark as an accent rather than a second screen, and the three
+ * figures as compact rows instead of three tall tiles. */
+@media (max-width: 47.99rem) {
+.container { width: calc(100% - 2rem); }
+.company-mark { max-width: 7rem; }
+.hero-mark { padding: 1rem; }
+}
+@media (max-width: 35.99rem) {
+.metrics > div { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; padding: 1rem 1.25rem; }
+.metrics dd { margin: 0; font-size: 1.5rem; }
+}
+/* Commands in prose wrap rather than scroll: a scrolling <pre> is a region
+ * a keyboard cannot reach, and a wrapped command still copies whole. */
+.prose pre, .prose pre code { white-space: pre-wrap; overflow-wrap: anywhere; }
+/* The dashboard still: the picture is the link to the live
+ * demo, framed like the hero photograph, with its caption in the scene's
+ * muted ink. */
+.graph-demo { display: grid; gap: 1.25rem; }
+.graph-shot { margin: 0; }
+.graph-shot a { display: block; border-radius: 0.9rem; }
+.graph-shot a:focus-visible { outline: 3px solid var(--scene-ink); outline-offset: 4px; }
+.graph-shot img { display: block; width: 100%; height: auto; aspect-ratio: 1200 / 750; border-radius: 0.9rem; border: 1px solid rgb(255 255 255 / 18%); }
+.section-dark .graph-shot figcaption { margin-block-start: 0.9rem; color: var(--scene-muted); }
+@media print {
+.graph-shot { display: none !important; }
+}

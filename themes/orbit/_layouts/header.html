@@ -1,0 +1,24 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <!-- The brand: a light and a dark logo, and an optional name beside
+         them, all from the front matter (brand_*). -->
+    <a class="brand {{brand_class}}" href="{{brand_href}}" rel="home" aria-label="{{brand_label}}">
+      <img class="brand-logo {{brand_logo_class}} logo-for-light" src="{{brand_logo}}" alt="" role="presentation" width="{{brand_logo_width}}" height="{{brand_logo_height}}" /><img class="brand-logo {{brand_logo_class}} logo-for-dark" src="{{brand_logo_dark}}" alt="" role="presentation" width="{{brand_logo_width}}" height="{{brand_logo_height}}" />
+      {{#if brand_text}}<span>{{brand_text}}</span>{{/if}}
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+      <span>Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <!-- The links, from the front matter (nav_links): a page that is part
+         of a product carries that product's menu. -->
+    <nav class="site-nav" id="navMenu" aria-label="Primary">
+      {{!nav_links}}
+    </nav>
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+      <span class="visually-hidden">Change colour theme</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>

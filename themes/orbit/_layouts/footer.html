@@ -1,0 +1,24 @@
+<footer class="site-footer" id="contact">
+  <div class="container footer-grid">
+    <div>
+      <span class="brand footer-brand"><img class="{{footer_logo_class}} logo-for-light" src="{{footer_logo}}" alt="" role="presentation" width="{{footer_logo_width}}" height="{{footer_logo_height}}" /><img class="{{footer_logo_class}} logo-for-dark" src="{{footer_logo_dark}}" alt="" role="presentation" width="{{footer_logo_width}}" height="{{footer_logo_height}}" /><span>{{footer_brand}}</span></span>
+      <p>{{footer_note}}</p>
+    </div>
+    <div>
+      <h2>{{footer_links_title}}</h2>
+      <ul>
+        {{!footer_links}}
+      </ul>
+    </div>
+    <div>
+      <h2>{{footer_project_title}}</h2>
+      <ul>
+        <!-- The project the page is about: its source, issues and security
+             policy, from the front matter (footer_project_links). -->
+        {{!footer_project_links}}
+      </ul>
+      <p class="fine-print">© {{copyright_year}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>. {{footer_license}}{{!footer_after_license}}</p>
+      <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+    </div>
+  </div>
+</footer>
