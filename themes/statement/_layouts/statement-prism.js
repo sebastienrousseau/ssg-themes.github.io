@@ -1,8 +1,7 @@
 /*
- * SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau
  * SPDX-License-Identifier: Apache-2.0 OR MIT
  */
-/* camt053.com behaviour (inherited from the pain001.com theme) layered on the unmodified PRISM interaction script. */
+/* Product-site behaviour layered on the unmodified PRISM interaction script. */
 (function () {
   "use strict";
 
@@ -157,7 +156,7 @@
     var bookmark = document.getElementById("bookmark-page");
     if (!bookmark) return;
 
-    var key = "camt053:bookmarks";
+    var key = bookmark.getAttribute("data-bookmark-key") || "bookmarks";
     var saved = [];
     try { saved = JSON.parse(localStorage.getItem(key) || "[]"); } catch { /* Storage unavailable: nothing is saved. */ }
 

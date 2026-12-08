@@ -1,4 +1,3 @@
-<!-- SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau -->
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 <footer class="site-footer">
   <div class="container">
@@ -15,9 +14,9 @@
       <div>
         <h2>Suite</h2>
         <ul>
-          <li><a href="/ecosystem/">The camt053 suite</a></li>
-          <li><a href="https://pypi.org/project/camt053/" rel="noopener noreferrer">PyPI</a></li>
-          <li><a href="https://github.com/sebastienrousseau/camt053" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="/ecosystem/">The {{brand_name}} suite</a></li>
+          <li><a href="{{package_url}}" rel="noopener noreferrer">{{package_label}}</a></li>
+          <li><a href="{{repo_url}}" rel="noopener noreferrer">{{repo_label}}</a></li>
         </ul>
       </div>
       <div>
@@ -32,8 +31,8 @@
     </div>
 
     <div class="footer-bottom">
-      <p class="footer-status"><span class="status-dot" aria-hidden="true"></span>Open source · Apache-2.0 or MIT</p>
-      <p class="footer-note">© 2026 <a href="https://sebastienrousseau.com/" rel="external author">Sebastien Rousseau</a>. Dual-licensed Apache-2.0 / MIT.</p>
+      <p class="footer-status"><span class="status-dot" aria-hidden="true"></span>{{footer_status}}</p>
+      <p class="footer-note">© {{copyright_year}} <a href="{{copyright_url}}" rel="external author">{{copyright_holder}}</a>. {{licence_note}}</p>
       <p class="footer-credit">Built with the <a class="made-with-ssg" href="https://docs.static-site-generator.com/ssg/">Static Site Generator (ssg)</a>.</p>
       <div class="footer-utilities">
         <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">

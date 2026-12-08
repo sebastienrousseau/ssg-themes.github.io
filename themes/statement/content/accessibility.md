@@ -1,17 +1,17 @@
 ---
-title: "Accessibility statement | camt053"
-description: "How camt053.com is built to be accessible: semantic markup, keyboard navigation, light and dark modes, and an automated audit on every build."
-keywords: "camt053 accessibility, WCAG, keyboard navigation, dark mode"
-author: "Sebastien Rousseau"
+title: "Accessibility statement | Your library"
+description: "How this site is built to be accessible: semantic markup, keyboard navigation, light and dark modes, and an automated audit on every build."
+keywords: "accessibility, WCAG, keyboard navigation, dark mode"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 hreflang: "en"
 locale: "en_GB"
-url: "https://example.com/camt053/accessibility/"
-permalink: "https://example.com/camt053/accessibility/"
-name: "camt053"
-short_name: "camt053"
+url: "https://example.com/accessibility/"
+permalink: "https://example.com/accessibility/"
+name: "Your library"
+short_name: "Your library"
 schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
@@ -19,16 +19,37 @@ eyebrow: "Accessibility"
 headline: "Accessibility statement"
 subtitle: "What the site does for accessibility, and how to report a problem."
 last_reviewed: "2026-12-08"
-banner_alt: "camt053 logo"
+banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
+brand_name: "Your library"
+site_origin: "https://example.com"
+social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
+social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
+publisher_type: "Organization"
+publisher_name: "Example Co"
+publisher_url: "https://example.com/"
+app_id: "app"
+app_description: "A sample library, CLI and REST API that read ISO 20022 camt.052, camt.053 and camt.054 bank statements, find entries by return reason code and generate reversing entries validated against the ISO 20022 XSD."
+app_language: "Python"
+app_license: '["https://opensource.org/licenses/MIT"]'
+repo_url: "https://example.com/source"
+repo_label: "Source"
+package_url: "https://example.com/packages/yourlib/"
+package_label: "Package index"
+footer_status: "Open source · MIT"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "Example Co"
+licence_note: "Sample content under the MIT licence."
+bookmark_key: "statement:bookmarks"
 ---
 ## What the site does
 
-camt053.com uses semantic HTML with one heading per page and landmarks
-for the header, navigation, main content and footer. A skip link leads to
-the main content, the menu works from the keyboard, and the colour theme
+This site uses semantic HTML with one heading per page and landmarks for
+the header, navigation, main content and footer. A skip link leads to the
+main content, the menu works from the keyboard, and the colour theme
 follows the system setting, with a control to choose light or dark and
 another to reduce motion.
 
@@ -39,6 +60,6 @@ checks, and the build fails on a finding.
 
 ## Reporting a problem
 
-If something on the site does not work for you, open an
-[issue](https://github.com/sebastienrousseau/camt053.github.io/issues) and
-say which page and what happened.
+If something on the site does not work for you, write to
+[hello@example.com](mailto:hello@example.com) and say which page and what
+happened.

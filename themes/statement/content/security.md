@@ -1,17 +1,17 @@
 ---
-title: "Security: untrusted XML and signed releases | camt053"
-description: "How camt053 handles untrusted bank XML, how its releases are signed and attested, how it is fuzzed, and how to report a vulnerability in it."
-keywords: "camt053 security, defusedxml, XXE, signed releases, SLSA provenance, SBOM, vulnerability report"
-author: "Sebastien Rousseau"
+title: "Security: untrusted XML and signed releases | Your library"
+description: "How Your library handles untrusted bank XML, how its releases are built, and how to report a vulnerability in it."
+keywords: "security, untrusted XML, XXE, signed releases, SBOM, vulnerability report"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 hreflang: "en"
 locale: "en_GB"
-url: "https://example.com/camt053/security/"
-permalink: "https://example.com/camt053/security/"
-name: "camt053"
-short_name: "camt053"
+url: "https://example.com/security/"
+permalink: "https://example.com/security/"
+name: "Your library"
+short_name: "Your library"
 schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
@@ -19,37 +19,52 @@ eyebrow: "Security"
 headline: "Security: untrusted XML and signed releases"
 subtitle: "Untrusted XML in, signed and attested releases out."
 last_reviewed: "2026-12-08"
-banner_alt: "camt053 logo"
+banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
+brand_name: "Your library"
+site_origin: "https://example.com"
+social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
+social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
+publisher_type: "Organization"
+publisher_name: "Example Co"
+publisher_url: "https://example.com/"
+app_id: "app"
+app_description: "A sample library, CLI and REST API that read ISO 20022 camt.052, camt.053 and camt.054 bank statements, find entries by return reason code and generate reversing entries validated against the ISO 20022 XSD."
+app_language: "Python"
+app_license: '["https://opensource.org/licenses/MIT"]'
+repo_url: "https://example.com/source"
+repo_label: "Source"
+package_url: "https://example.com/packages/yourlib/"
+package_label: "Package index"
+footer_status: "Open source · MIT"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "Example Co"
+licence_note: "Sample content under the MIT licence."
+bookmark_key: "statement:bookmarks"
 ---
 ## Untrusted input
 
-camt053 is the entry point for untrusted XML from banks for every member
-of the suite. Parsing uses `defusedxml`, which neutralises XXE and
-billion-laughs attacks. A pre-flight guard enforces a byte cap and refuses
-inline DOCTYPE and ENTITY declarations, the REST API caps request bodies,
-and output paths are traversal-checked. The optional `lxml` fast path uses
-a hardened parser: no entity expansion, no DTD loading, no network.
+Your library is the entry point for untrusted XML from banks. Parsing
+neutralises XXE and billion-laughs attacks. A pre-flight guard enforces a
+byte cap and refuses inline DOCTYPE and ENTITY declarations, the REST API
+caps request bodies, and output paths are traversal-checked.
 
 ## Releases
 
-Releases are published to PyPI by Trusted Publishing from a signed tag,
-with SLSA build provenance, PEP 740 attestations, sigstore signatures, and
-CycloneDX and SPDX SBOMs.
+Describe here how releases are built and signed: for example, from a
+signed tag in CI, with build provenance and a software bill of materials
+(SBOM) published next to each release.
 
 ## Testing
 
-The parser is fuzzed by ClusterFuzzLite on every code change. The test
-suite holds 100% line and branch coverage, and the code is type-checked
-with mypy in strict mode. The project holds the
-[OpenSSF Best Practices](https://www.bestpractices.dev/projects/13373)
-passing badge.
+Describe here how the parser is tested: unit tests, fuzzing of the XML
+entry points, and type checking.
 
 ## Reporting a vulnerability
 
-Report a vulnerability privately through
-[GitHub security advisories](https://github.com/sebastienrousseau/camt053/security/advisories/new),
-as described in the project's
-[security policy](https://github.com/sebastienrousseau/camt053/security/policy).
+Report a vulnerability privately to
+[security@example.com](mailto:security@example.com). The
+[security.txt](/.well-known/security.txt) file carries the same contact.

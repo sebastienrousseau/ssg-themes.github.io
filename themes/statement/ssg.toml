@@ -1,8 +1,8 @@
-# Site theme of camt053.com, extracted from the site's own _layouts/ and
-# _posts/. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "camt053"
-site_title = "camt053: ISO 20022 camt.053 statements in Python"
-site_description = "Read ISO 20022 camt.053, camt.052 and camt.054 bank statements, find entries by return reason code, and generate validated reversing entries."
+# Statement: a site-tier theme for a bank-statement parser library.
+# base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: ISO 20022 bank statements in Python"
+site_description = "A sample bank-statement parser library: read ISO 20022 camt.053, camt.052 and camt.054 statements and generate validated reversing entries."
 base_url = "https://example.com"
 language = "en-GB"
 

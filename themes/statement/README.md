@@ -1,34 +1,69 @@
-# camt053.com
+# Statement
 
-The production theme of <https://camt053.com>: the product site of camt053, an open-source Python library, CLI and REST API that read ISO 20022 camt.053, camt.052 and camt.054 bank statements and generate validated reversing entries. It is derived from the pain001.com theme (`themes/pain001`), on the PRISM design, with a mega-menu top bar, a product home page, long-form content pages and a 404, on light and dark tokens gated at WCAG AAA.
+A product-site theme for a bank-statement parser library, on the PRISM
+design: a mega-menu top bar with a Developers panel, a product home page
+(hero with an install command, a terminal window of CLI commands,
+capability tiles, the package suite and an about briefing), long-form
+content pages and a 404, on light and dark tokens gated at WCAG AAA.
 
 - **Demo:** <https://themes.static-site-generator.com/statement/>
-- **Licence:** MIT
-- **Requires:** ssg 0.0.50+ (the site builds with the latest release)
-- **Tier:** site theme. This is the theme of one live site, carrying its chrome, origins and page budget.
+- **Licence:** MIT, sample content included
+- **Requires:** ssg 0.0.50+
+- **Tier:** site theme. A live site builds from these layouts and keeps
+  its own brand in its own front matter and content, never in the theme.
 
-## Where it comes from
-
-`_layouts/` is the site's own layout set, kept identical to `camt053.github.io`:
+## Layouts
 
 | File | Role |
 | --- | --- |
-| `_layouts/base.html` | The shell: head, CSP, JSON-LD, `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Top bar with the Developers panel; footer with the mode and motion controls and the author credit |
-| `_layouts/index.html`, `page.html`, `404.html` | The home page, the content page and the not-found page |
-| `_layouts/styles.css`, `main.js`, `theme-init.js` | PRISM's stylesheet and scripts, as the pain001.com theme carries them; the `@font-face` URLs are relative to the stylesheet |
-| `_layouts/camt053-prism.css`, `camt053-prism.js` | The pain001.com theme's additions on top of PRISM, unchanged but for the bookmark storage key |
+| `_layouts/base.html` | The shell: head, CSP, JSON-LD (`WebSite`, publisher, `SoftwareApplication`, `WebPage`), `{{> header}}`, main region, `{{> footer}}`, scripts |
+| `_layouts/header.html`, `footer.html` | Top bar with the Developers panel; footer with link columns, the mode and motion controls and the copyright line |
+| `_layouts/index.html` | The product home page |
+| `_layouts/page.html` | A content page with a review date and a "Save page" bookmark button |
+| `_layouts/404.html` | The not-found page |
+| `_layouts/styles.css`, `main.js`, `theme-init.js` | PRISM's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
+| `_layouts/statement-prism.css`, `statement-prism.js` | The product-site components layered on PRISM (copy buttons, tables, bookmarks) |
 
-Compared with `themes/pain001`, it drops the browser demo, comparison, bank-evidence and contact layouts (camt053.com has none of those pages), the analytics and event scripts, and the reCAPTCHA and Formspree origins from the CSP. Every image (logo, favicon, social card) loads from cloudcdn.pro, which the CSP allows for `img-src`.
+`content/` holds English sample pages for a fictional library ("Your
+library", CLI `yourlib`). `assets/_root/` holds the files the layouts load
+from the site root: the Inter and JetBrains Mono subsets (SIL Open Font
+License 1.1) and a sample `security.txt`. The only image, the social card,
+loads from cloudcdn.pro, which the CSP allows for `img-src`.
 
-`content/` holds the site's English pages, copied from its `_posts/`. `assets/_root/` holds the files the layouts load from the site root: the Inter and JetBrains Mono subsets (SIL Open Font License 1.1) and `security.txt`.
+## Branding a site
 
-## Fidelity gate
+The layouts carry no names, domains or links of their own. The template
+engine only sees a page's own front matter, so a site sets these keys on
+every page:
 
-The site's CI checks out this repository at a pinned commit and fails when its `_layouts/` differ from `themes/statement/_layouts/`. A layout change is made here first, then the site bumps its pin in the same pull request that copies the change.
+| Key | Used for |
+| --- | --- |
+| `brand_name` | Header wordmark, feed titles, JSON-LD names, suite labels |
+| `site_origin` | JSON-LD `@id` and `url` prefix, without a trailing slash |
+| `social_image`, `social_image_alt` | `og:image`, `twitter:image` and their alt text |
+| `icon_url`, `touch_icon_url` | Optional SVG favicon and Apple touch icon; omitted when unset |
+| `publisher_type`, `publisher_name`, `publisher_url` | The JSON-LD publisher (`Person` or `Organization`) |
+| `app_id`, `app_description`, `app_language`, `app_license` | The `SoftwareApplication` node; `app_license` is raw JSON (a URL string or an array) |
+| `repo_url`, `repo_label`, `package_url`, `package_label` | Source and package links in the footer, JSON-LD and home page |
+| `footer_status`, `copyright_year`, `copyright_url`, `copyright_holder`, `licence_note` | The footer status and copyright lines |
+| `bookmark_key` | The `localStorage` key of the "Save page" button (pages using `page`) |
+
+The home page (`layout: index`) also sets its copy: `hero_eyebrow`,
+`hero_title`, `hero_title_muted`, `hero_lead`, `install_command`,
+`spec_line`; `dev_eyebrow`, `dev_title`, `dev_title_muted`, `dev_lead`;
+`cmd1_name`, `cmd1_label`, `cmd1` (and `cmd2_*`, `cmd3_*`); `cap_eyebrow`,
+`cap_title`, `cap1_eyebrow`, `cap1_title`, `cap1_body` (to `cap6_*`);
+`suite_title`, `suite_title_muted`, `suite_lead`, `suite1_eyebrow`,
+`suite1_name`, `suite1_body`, `suite1_url`, `suite1_link` (to `suite3_*`)
+and `suite_cta`. Keys rendered raw (`hero_lead`, `dev_lead`, `cmd1` to
+`cmd3`, `cap1_body` to `cap6_body`, `suite_lead`) may hold inline HTML.
+`content/index.md` sets every key and is the reference.
 
 ## Known limits
 
-- **Root-only.** Links and assets are root-absolute, as on the live site. The gallery build re-bases them onto `/camt053/` (`scripts/rebase_links.py`).
+- **Root-only.** Links and assets are root-absolute. The gallery build
+  re-bases them onto the theme's sub-path (`scripts/rebase_links.py`).
 - **English only.**
-- **Links to docs.camt053.com.** The Documentation page links the library's Sphinx manual, which the theme does not carry.
+- **Fixed navigation.** The header and footer link to `/features/`,
+  `/getting-started/`, `/camt-053/`, `/documentation/`, `/ecosystem/`,
+  `/security/`, `/accessibility/` and `/privacy/`; a site keeps those pages.

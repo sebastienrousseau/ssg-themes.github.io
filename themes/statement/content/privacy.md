@@ -1,17 +1,17 @@
 ---
-title: "Privacy | camt053"
-description: "camt053.com sets no cookies, runs no analytics and has no forms. What is processed when you visit the site, and what the library does with your data."
-keywords: "camt053 privacy, no cookies, no analytics"
-author: "Sebastien Rousseau"
+title: "Privacy | Your library"
+description: "This site sets no cookies, runs no analytics and has no forms. What is processed when you visit the site, and what the library does with your data."
+keywords: "privacy, no cookies, no analytics"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 hreflang: "en"
 locale: "en_GB"
-url: "https://example.com/camt053/privacy/"
-permalink: "https://example.com/camt053/privacy/"
-name: "camt053"
-short_name: "camt053"
+url: "https://example.com/privacy/"
+permalink: "https://example.com/privacy/"
+name: "Your library"
+short_name: "Your library"
 schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
@@ -19,22 +19,44 @@ eyebrow: "Privacy"
 headline: "Privacy"
 subtitle: "No cookies, no analytics, no forms."
 last_reviewed: "2026-12-08"
-banner_alt: "camt053 logo"
+banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
+brand_name: "Your library"
+site_origin: "https://example.com"
+social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
+social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
+publisher_type: "Organization"
+publisher_name: "Example Co"
+publisher_url: "https://example.com/"
+app_id: "app"
+app_description: "A sample library, CLI and REST API that read ISO 20022 camt.052, camt.053 and camt.054 bank statements, find entries by return reason code and generate reversing entries validated against the ISO 20022 XSD."
+app_language: "Python"
+app_license: '["https://opensource.org/licenses/MIT"]'
+repo_url: "https://example.com/source"
+repo_label: "Source"
+package_url: "https://example.com/packages/yourlib/"
+package_label: "Package index"
+footer_status: "Open source · MIT"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "Example Co"
+licence_note: "Sample content under the MIT licence."
+bookmark_key: "statement:bookmarks"
 ---
 ## The website
 
-camt053.com is a static site. It sets no cookies, runs no analytics or
-tracking scripts and has no forms. It is served by Cloudflare, which
-processes the request your browser makes, including its IP address, to
-deliver the page. Images load from cloudcdn.pro.
+This is a static site. It sets no cookies, runs no analytics or tracking
+scripts and has no forms. Your hosting provider processes the request your
+browser makes, including its IP address, to deliver the page. Images load
+from an image CDN.
 
 ## The library
 
-camt053 runs where you install it. Parsing, filtering, validation and
+Your library runs where you install it. Parsing, filtering, validation and
 reversal happen in your process, against schemas bundled with the
-package; the library sends your statements nowhere. Telemetry is off by
-default and emits spans and metrics only when the
-OpenTelemetry API is installed.
+package; the library sends your statements nowhere.
+
+Questions about privacy go to
+[hello@example.com](mailto:hello@example.com).
