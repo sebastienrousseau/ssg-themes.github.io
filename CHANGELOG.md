@@ -66,6 +66,12 @@ step by 0.0.1 per release. The full notes for each release live in
   comparison, bank-evidence and contact layouts, with the site's nine
   pages and 404 in English only, as the site is. Every image loads from
   cloudcdn.pro.
+- static-site-generator: the static-site-generator.com layouts as a
+  site-tier theme: Velocity with the terracotta accent of the ssg logo,
+  with the site's fourteen pages and 404 in English only, as the site
+  is. It ships no images of its own: every image loads from
+  cloudcdn.pro. It carries the site's security.txt, which its security
+  page links.
 
 ### Changed
 

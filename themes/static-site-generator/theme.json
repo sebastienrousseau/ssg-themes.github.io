@@ -1,0 +1,18 @@
+{
+  "name": "static-site-generator",
+  "title": "static-site-generator.com",
+  "display_name": "static-site-generator.com",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://static-site-generator.com",
+  "version": "1.0.0",
+  "description": "Site theme of static-site-generator.com: the product site of Static Site Generator (ssg), the Velocity layout set with the ssg logo's terracotta accent, docs-style content pages, a contact form and AAA-gated tokens, extracted from the live site.",
+  "author": "Sebastien Rousseau",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/static-site-generator/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}
