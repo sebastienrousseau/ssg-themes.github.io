@@ -64,7 +64,7 @@ class AnonymousThemeTest(unittest.TestCase):
         self.assertEqual(errors, [])
 
     def test_every_anonymous_theme_is_registered(self) -> None:
-        self.assertTrue(set(validate.ANONYMOUS_THEMES) <= set(validate.THEMES))
+        self.assertLessEqual(set(validate.ANONYMOUS_THEMES), set(validate.THEMES))
 
 
 if __name__ == "__main__":
