@@ -370,7 +370,7 @@
   var SEGMENT_BITS = [35, 65, 90, 120, 140];
   /* {s} is the search-space size, {g} the Grover exponent. */
   var EXPLAINERS = [
-    [0, "modern GPU cracking rigs (e.g. RTX 4090 clusters) can exhaust the {s} search space in seconds to minutes."],
+    [0, "modern GPU cracking rigs can exhaust the {s} search space in seconds to minutes."],
     [50, "exhausting the {s} combinations requires centuries of compute time at 100 billion guesses per second."],
     [75, "the search space reaches {s}. Cracking requires millions of years, far outlasting recorded human civilization."],
     [105, "the search space expands to {s} combinations. Cracking energy exceeds the thermal output of planet Earth."],
@@ -607,7 +607,8 @@
     on("btnRefresh", "click", refreshPassword);
     on("btnCopy", "click", copyToClipboard);
     on("btnCopyCli", "click", function () {
-      copyWithFeedback(document.getElementById("btnCopyCli"), "npx jspassgen --length 32 --symbols", 13, ["Terminal command copied to clipboard.", "Unable to copy CLI command."]);
+      var cli = document.getElementById("btnCopyCli");
+      copyWithFeedback(cli, cli.getAttribute("data-copy") || "", 13, ["Terminal command copied to clipboard.", "Unable to copy CLI command."]);
     });
     window.addEventListener("hashchange", selectTabByHash);
     refreshPassword();

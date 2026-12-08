@@ -1,27 +1,27 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "jspassgen - thème de générateur de mots de passe cryptographiques pour SSG"
+name: "Passphrase"
+short_name: "Passphrase"
+title: "Passphrase : thème de générateur de mots de passe pour SSG"
 description: "Un thème de générateur de mots de passe et phrases de passe cryptographiques : estimateurs d'entropie quantique, tables Diceware hors ligne et consoles interactives."
 keywords: "thème mot de passe, cryptographie, sécurité, diceware, SSG"
 author: "SSG Theme Suite"
 date: "2026-10-10"
 layout: "index"
 language: "fr-FR"
-preview_alt: "Interface de générateur de mots de passe cryptographiques jspassgen"
+preview_alt: "Interface de générateur de mots de passe et de phrases de passe"
 lang_code: "FR"
 lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
 form_origin: "https://example.com"
-theme_style: "style-jspassgen"
+theme_style: "style-passphrase"
 theme_colour: "#055e43"
-brand_mark: "J"
-footer_note: "Entropie cryptographique générée entièrement sur votre machine."
+brand_mark: "P"
+footer_note: "Contenu d'exemple sous licence MIT. L'entropie est générée entièrement sur votre machine."
 eyebrow: "Sécurité cryptographique · zéro dépendance externe"
 headline: "Générez des mots de passe résistants aux ordinateurs quantiques. 100% hors ligne."
-lead: "Un thème pour les outils de sécurité et utilitaires de mots de passe : CSP stricte, estimateurs d'entropie de Shannon, modèles Diceware EFF et zéro télémétrie tierce."
+lead: "Un thème pour les outils de sécurité et utilitaires de mots de passe : CSP stricte, estimateurs d'entropie de Shannon, modèles Diceware et aucune télémétrie tierce."
 cta_primary: "Explorer le générateur"
 cta_secondary: "Modèle d'entropie"
 readout_kicker: "Modèle d'entropie"
@@ -29,7 +29,7 @@ readout_target: "CSPRNG (WebCrypto / crypto Node.js)"
 readout_verdict: "Seuil de sécurité quantique de 128 bits"
 readout_score: "128"
 readout_grade: "Max"
-readout_note: "Diceware EFF 24 mots ou clés mixtes 32 caractères · zéro biais"
+readout_note: "Diceware 24 mots ou clés mixtes 32 caractères · zéro biais"
 metric_one_label: "Bits de Shannon min"
 metric_one_value: "128.0"
 metric_two_label: "Entrées du dictionnaire"
@@ -39,24 +39,24 @@ metric_three_value: "0"
 proof_note: "Calculé par échantillonnage par rejet sur window.crypto.getRandomValues(). Aucune entropie n'est transmise."
 features_eyebrow: "Architecture"
 features_title: "Sécurité fondée sur des principes fondamentaux."
-features_lead: "Les générateurs en ligne traditionnels envoient des graines sur le réseau ou injectent des traceurs. jspassgen s'exécute strictement au sein de votre périmètre de confiance."
+features_lead: "Beaucoup de générateurs en ligne envoient des graines sur le réseau ou injectent des traceurs. Celui-ci s'exécute strictement au sein de votre périmètre de confiance."
 feature_one_title: "CSP stricte de même origine"
 feature_one_text: "Applique default-src 'self' et base-uri 'none'. Aucun style en ligne, aucun eval et aucun script ou police distant n'est autorisé."
-feature_two_title: "Diceware EFF de 7 776 mots"
+feature_two_title: "Diceware, 7 776 mots"
 feature_two_text: "Correspondances standardisées à 5 dés sans biais, offrant 12,92 bits d'entropie par mot pour des phrases mémorables."
 feature_three_title: "Vérification déterministe"
-feature_three_text: "Conforme aux recommandations NIST SP 800-63B et OWASP avec calcul d'entropie de Shannon intégré."
+feature_three_text: "Suit les recommandations NIST SP 800-63B sur la longueur et la composition, avec calcul d'entropie de Shannon intégré."
 specs_eyebrow: "Pipeline"
 specs_title: "Séquence de génération en neuf étapes sans biais."
 specs_lead: "De la récolte d'entropie à l'effacement sécurisé en mémoire, chaque étape respecte des garanties cryptographiques rigoureuses."
 report_eyebrow: "Rapport de sécurité"
-report_title: "Garanties cryptographiques et preuves d'audit."
-report_lead: "Architecture sans dépendance, intégration CSPRNG WebCrypto et piste d'audit complète pour la conformité."
-locale_path: "/jspassgen/fr/"
-base_path: "/jspassgen/"
+report_title: "Garanties cryptographiques et preuves."
+report_lead: "Architecture sans dépendance et intégration CSPRNG WebCrypto, documentées pour que vous puissiez les vérifier."
+locale_path: "/passphrase/fr/"
+base_path: "/passphrase/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil jspassgen"
+label_home: "Accueil Passphrase"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"
@@ -76,18 +76,27 @@ nav_about: "À propos"
 nav_contact: "Contact"
 slug_about: "a-propos"
 slug_contact: "contact"
+brand_name: "Passphrase"
+brand_badge: "Démo"
+repo_label: "Source"
+repo_url: "https://example.com/source"
+package_url: "https://example.com/package"
+releases_url: "https://example.com/releases"
+docs_url: "https://example.com/docs"
+security_url: "https://example.com/security"
+license_url: "https://example.com/licence"
+cli_command: "passphrase"
+footer_tagline: "Générateur de mots de passe et de phrases de passe Diceware sans dépendance, pour les développeurs, les ingénieurs sécurité et les personnes soucieuses de leur vie privée."
 translation_key: "home"
 ---
 
-jspassgen est un thème open source de générateur de mots de passe et de phrases de passe
-cryptographiques conçu pour les flux de travail sécurisés sans confiance préalable (zero-trust).
-Il apporte une estimation d'entropie rigoureuse, des listes Diceware EFF et une politique
-de sécurité de contenu stricte à Static Site Generator.
+Passphrase est un site d'exemple pour un générateur de mots de passe et de phrases de passe.
+Chaque secret est généré dans le navigateur avec l'API Web Cryptography, et la liste Diceware
+complète est incluse dans le script de la page : une phrase de passe ne demande aucune requête réseau.
 
-Les générateurs de mots de passe web traditionnels intègrent fréquemment des analyses tierces,
-des traceurs publicitaires et des réseaux CDN distants qui violent la posture de sécurité
-requise pour la gestion des identifiants. jspassgen élimine chaque dépendance distante.
+La page applique une politique de sécurité de contenu stricte de même origine, sans analyse
+d'audience ni police ou script distant. Remplacez ce texte, les clés de marque du front matter
+et les liens par les informations de votre propre projet.
 
-Le thème applique les normes de contraste de couleur WCAG 2.2 AAA pour les modes sombre et
-clair, prend en charge l'internationalisation complète et expose des schémas structurés
-optimisés pour les experts en sécurité comme pour les agents d'évaluation automatisés.
+Le thème suit les objectifs de contraste WCAG 2.2 AAA en modes sombre et clair, prend en charge
+l'anglais et le français, et publie des données structurées pour les personnes comme pour les agents automatisés.

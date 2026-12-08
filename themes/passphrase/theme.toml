@@ -8,6 +8,12 @@ tags = ["developer-tools", "security", "cryptography", "passwords", "accessible"
 features = ["dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "entropy calculator", "interactive generator", "print stylesheet"]
 min_version = "0.0.56"
 
-[author]
+# Sample host only: the sample pages link to example.com placeholders.
+origin = "https://example.com"
+allowed_origins = [
+  "example.com",  # sample links, contact form and addresses
+]
+
+[[authors]]
 name = "SSG Theme Suite"
-homepage = "https://themes.static-site-generator.com/"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

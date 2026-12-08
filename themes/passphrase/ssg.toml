@@ -1,6 +1,6 @@
-site_name = "jspassgen"
-site_title = "jspassgen - cryptographic password generator theme for SSG"
-site_description = "A cryptographic password and passphrase generator theme with zero-trust local entropy generation, Diceware phrase models, and audit controls."
+site_name = "Passphrase"
+site_title = "Passphrase: password generator theme for SSG"
+site_description = "A password and passphrase generator theme with local entropy generation, Diceware phrase models and entropy estimators."
 base_url = "https://example.com"
 language = "en-GB"
 

@@ -94,7 +94,7 @@
           </div>
         </div>
         <div class="search-space-explainer" id="searchSpaceExplainer">
-          At 24 characters, the search space reaches 10<sup>47</sup> permutations. An array of 1,000,000 RTX 4090 GPUs attempting 10<sup>15</sup> keys/sec would require more time than the remaining life of the sun to exhaust 50% of the key space.
+          At 24 characters, the search space reaches 10<sup>47</sup> permutations. An array of 1,000,000 high-end GPUs attempting 10<sup>15</sup> keys/sec would require more time than the remaining life of the sun to exhaust 50% of the key space.
         </div>
       </div>
       
@@ -108,7 +108,7 @@
           <dd id="valPool">94 chars</dd>
         </div>
         <div class="metric-card">
-          <dt>RTX 4090 Crack Time</dt>
+          <dt>GPU Crack Time</dt>
           <dd id="valCrackTime">Centuries</dd>
         </div>
         <div class="metric-card">
@@ -157,7 +157,7 @@
       <div class="honeywords-preview is-hidden" id="honeywordsBox">
         <div class="honeywords-header">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-          <h3 class="honeywords-title">Active Honeywords Decoy Set (<a href="https://doi.org/10.1145/2508859.2516671" target="_blank" rel="external noopener noreferrer">Juels-Rivest Scheme, CCS '13</a>)</h3>
+          <h3 class="honeywords-title">Active Honeywords Decoy Set (<a href="https://doi.org/10.1145/2508859.2516671" target="_blank" rel="external noopener noreferrer">Honeywords scheme, CCS 2013</a>)</h3>
         </div>
         <p class="honeywords-intro">
           Store all decoy credentials in your authentication database. If an adversary attempts to authenticate with any canary decoy, an immediate intrusion alarm triggers before the genuine master key is exposed.
@@ -181,7 +181,7 @@
         For three decades, software forced users into artificial composition rules: one uppercase letter, one digit, one symbol. Modern cryptanalysis and GPU clusters crack these predictable patterns in seconds.
       </p>
       <p>
-        jspassgen eliminates superstitious rules in favour of Claude Shannon's information theory, post-quantum KDF primitives (RFC 9106 Argon2id and RFC 5869 HKDF), and client-side memory safety. Every secret is mathematically verified before it touches your clipboard.
+        {{brand_name}} replaces superstitious rules with information theory (Shannon entropy), post-quantum KDF primitives (RFC 9106 Argon2id and RFC 5869 HKDF), and client-side memory safety. Every secret is mathematically verified before it touches your clipboard.
       </p>
     </div>
   </div>
@@ -265,11 +265,11 @@
 
       <!-- Paired Bento Row: Features 02 & 03 -->
       <div class="bento-pair">
-        <!-- Feature 02: EFF Diceware -->
+        <!-- Feature 02: Diceware -->
         <article class="bento-card bento-sub">
           <div class="bento-sub-visual">
             <div class="lexicon-display" role="group" aria-label="Sample 5-word Diceware passphrase">
-              <span class="lex-tag">EFF 7,776 LEXICON</span>
+              <span class="lex-tag">7,776-WORD LEXICON</span>
               <div class="lex-words">
                 <span class="lex-w">correct</span>
                 <span class="lex-sep">·</span>
@@ -291,7 +291,7 @@
             <span class="chapter-num">02 / HUMAN RECALL</span>
             <h3 class="bento-sub-title">Memorable without being predictable.</h3>
             <p class="bento-sub-text">
-              Natural words drawn uniformly from the Electronic Frontier Foundation curated 7,776-word dictionary. Effortless for humans to memorize and type, mathematically impossible for GPU clusters to brute-force.
+              Natural words drawn uniformly from a curated 7,776-word Diceware list. Effortless for humans to memorize and type, mathematically impossible for GPU clusters to brute-force.
             </p>
             <ul class="chapter-specs compact">
               <li>12.92 bits of verifiable entropy per word</li>
@@ -300,11 +300,11 @@
           </div>
         </article>
 
-        <!-- Feature 03: Juels-Rivest Honeywords -->
+        <!-- Feature 03: Honeywords -->
         <article class="bento-card bento-sub">
           <div class="bento-sub-visual">
             <div class="canary-display" role="group" aria-label="Honeywords canary decoy architecture">
-              <span class="canary-tag">JUELS-RIVEST DEFENSE</span>
+              <span class="canary-tag">HONEYWORDS DEFENSE</span>
               <div class="canary-list">
                 <div class="canary-row decoy">
                   <span class="canary-dot"></span>
@@ -363,7 +363,7 @@
           Absolute cryptographic silence.
         </h2>
         <p class="cinematic-lead">
-          jspassgen runs with zero runtime dependencies. No remote telemetry, no external script injections, and no tracking cookies. Execute locally in terminal workflows or CI/CD pipelines.
+          {{brand_name}} runs with zero runtime dependencies. No remote telemetry, no external script injections, and no tracking cookies. Execute locally in terminal workflows or CI/CD pipelines.
         </p>
 
         <div class="cinematic-terminal">
@@ -371,36 +371,40 @@
             <div class="terminal-dots">
               <span></span><span></span><span></span>
             </div>
-            <div class="terminal-label">npx jspassgen · local execution</div>
-            <button type="button" class="btn-terminal-copy" id="btnCopyCli">
+            <div class="terminal-label">{{cli_command}} · local execution</div>
+            <button type="button" class="btn-terminal-copy" id="btnCopyCli" data-copy="{{cli_command}} --length 32 --symbols">
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
               <span>Copy Command</span>
             </button>
           </div>
           <div class="terminal-screen">
             <pre><code><span class="t-comment"># Instant generation with zero dependencies</span>
-<span class="t-prompt">$</span> npx jspassgen --length 32 --symbols
+<span class="t-prompt">$</span> {{cli_command}} --length 32 --symbols
 
 <span class="t-success">✓ Cryptographic random credential generated:</span>
 <span class="t-highlight">k9#vM8$wP2!zQ5@xR7^yN1*tL4&amp;jF6%h</span>
 
 <span class="t-meta">Entropy: 190.4 bits · Search space: 94 chars · Memory scrub: 45s</span>
 
-<span class="t-comment"># Curated EFF Diceware passphrase</span>
-<span class="t-prompt">$</span> npx jspassgen --diceware --words 5 --separator "-"
-<span class="t-success">✓ EFF Diceware passphrase generated:</span>
+<span class="t-comment"># Curated Diceware passphrase</span>
+<span class="t-prompt">$</span> {{cli_command}} --diceware --words 5 --separator "-"
+<span class="t-success">✓ Diceware passphrase generated:</span>
 <span class="t-highlight">correct-horse-battery-staple-quantum42</span></code></pre>
           </div>
         </div>
 
         <div class="cinematic-actions">
-          <a href="https://www.npmjs.com/package/jspassgen" class="btn-cinematic-primary" target="_blank" rel="noopener noreferrer">
-            <span>npm Package (0.0.19)</span>
+          {{#if package_url}}
+          <a href="{{package_url}}" class="btn-cinematic-primary" target="_blank" rel="noopener noreferrer">
+            <span>Get the package</span>
             <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
           </a>
-          <a href="https://github.com/sebastienrousseau/jspassgen" class="btn-cinematic-secondary" target="_blank" rel="noopener noreferrer">
-            <span>GitHub Documentation</span>
+          {{/if}}
+          {{#if docs_url}}
+          <a href="{{docs_url}}" class="btn-cinematic-secondary" target="_blank" rel="noopener noreferrer">
+            <span>Documentation</span>
           </a>
+          {{/if}}
         </div>
       </div>
     </div>
@@ -419,48 +423,48 @@
     <div class="faq-accordion">
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false">
-          <span>How does jspassgen differ from a password vault like 1Password or Bitwarden?</span>
+          <span>How does {{brand_name}} differ from a password vault?</span>
           <span class="faq-indicator" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer">
           <p>
-            jspassgen is an isolated cryptographic generation tool, not a remote storage vault. Cloud vaults store, synchronize, and auto-fill your credentials across devices, requiring ongoing trust in third-party servers. jspassgen focuses exclusively on generating mathematically uncompromised passwords, Diceware passphrases, and decoy honeywords locally in volatile memory with zero network activity and zero disk persistence.
+            {{brand_name}} is an isolated cryptographic generation tool, not a remote storage vault. Cloud vaults store, synchronize, and auto-fill your credentials across devices, requiring ongoing trust in third-party servers. {{brand_name}} focuses exclusively on generating mathematically uncompromised passwords, Diceware passphrases, and decoy honeywords locally in volatile memory with zero network activity and zero disk persistence.
           </p>
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false">
-          <span>How does jspassgen adhere to NIST SP 800-63B guidelines?</span>
+          <span>How does {{brand_name}} follow NIST SP 800-63B guidelines?</span>
           <span class="faq-indicator" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer">
           <p>
-            <a href="https://csrc.nist.gov/pubs/sp/800/63/b/upd1/final" target="_blank" rel="external noopener noreferrer">NIST SP 800-63B</a> (Digital Identity Guidelines) advises minimum length floors of 8 characters (recommending up to 64 or more for automated systems), support for ASCII printable characters, and explicitly rejects superstitious composition mandates (like forcing one symbol or one number) that reduce overall entropy by inducing predictable user habits. jspassgen adheres strictly to these principles by measuring true informational entropy and utilizing hardware-bound CSPRNG.
+            <a href="https://csrc.nist.gov/pubs/sp/800/63/b/upd1/final" target="_blank" rel="external noopener noreferrer">NIST SP 800-63B</a> (Digital Identity Guidelines) advises minimum length floors of 8 characters (recommending up to 64 or more for automated systems), support for ASCII printable characters, and explicitly rejects superstitious composition mandates (like forcing one symbol or one number) that reduce overall entropy by inducing predictable user habits. {{brand_name}} follows these principles by measuring true informational entropy and utilizing hardware-bound CSPRNG.
           </p>
         </div>
       </div>
 
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false">
-          <span>Are passwords generated by jspassgen ever transmitted over a network?</span>
+          <span>Are passwords generated by {{brand_name}} ever transmitted over a network?</span>
           <span class="faq-indicator" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer">
           <p>
-            No. Absolutely nothing leaves your machine. jspassgen executes 100% locally inside your browser using the W3C Web Cryptography API (<code>window.crypto.getRandomValues</code>) or Node.js native <code>crypto</code> module. There are no analytics trackers, no telemetry pings, and no database logs.
+            No. Absolutely nothing leaves your machine. {{brand_name}} executes 100% locally inside your browser using the W3C Web Cryptography API (<code>window.crypto.getRandomValues</code>) or Node.js native <code>crypto</code> module. There are no analytics trackers, no telemetry pings, and no database logs.
           </p>
         </div>
       </div>
       
       <div class="faq-item">
         <button class="faq-question" type="button" aria-expanded="false">
-          <span>What makes EFF Diceware superior to simple character strings?</span>
+          <span>What makes Diceware superior to simple character strings?</span>
           <span class="faq-indicator" aria-hidden="true">+</span>
         </button>
         <div class="faq-answer">
           <p>
-            Standard random passwords draw uniformly from character alphabets (uppercase, lowercase, numbers, symbols) to maximize entropy density per character. <a href="https://www.eff.org/dice" target="_blank" rel="external noopener noreferrer">EFF Diceware passphrases</a> draw random words from the curated 7,776-word dictionary compiled by the Electronic Frontier Foundation. A 5-word Diceware passphrase provides approximately 65 bits of entropy and is exceptionally easy for humans to type and remember, while remaining immune to brute-force dictionary attacks.
+            Standard random passwords draw uniformly from character alphabets (uppercase, lowercase, numbers, symbols) to maximize entropy density per character. Diceware passphrases draw random words from a curated 7,776-word list. A 5-word Diceware passphrase provides approximately 65 bits of entropy and is exceptionally easy for humans to type and remember, while remaining immune to brute-force dictionary attacks.
           </p>
         </div>
       </div>
@@ -472,7 +476,7 @@
         </button>
         <div class="faq-answer">
           <p>
-            Invented by cryptographic researchers Ari Juels and Ronald L. Rivest (<a href="https://doi.org/10.1145/2508859.2516671" target="_blank" rel="external noopener noreferrer">ACM CCS 2013</a>), the Honeywords defense stores <code>k - 1</code> decoy passwords alongside the genuine password in a hashed credential store. To an external attacker who dumps the database and cracks the hashes, all <code>k</code> passwords appear equally valid. When the attacker attempts to authenticate with any decoy password, a canary trap immediately alerts security operations and freezes the compromised account before the attacker can test the real password.
+            Published at <a href="https://doi.org/10.1145/2508859.2516671" target="_blank" rel="external noopener noreferrer">ACM CCS 2013</a>, the Honeywords defense stores <code>k - 1</code> decoy passwords alongside the genuine password in a hashed credential store. To an external attacker who dumps the database and cracks the hashes, all <code>k</code> passwords appear equally valid. When the attacker attempts to authenticate with any decoy password, a canary trap immediately alerts security operations and freezes the compromised account before the attacker can test the real password.
           </p>
         </div>
       </div>
@@ -484,7 +488,7 @@
         </button>
         <div class="faq-answer">
           <p>
-            Naive password meters simply count length or reward predictable patterns like adding an exclamation mark at the end. <a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x" target="_blank" rel="external noopener noreferrer">Claude Shannon's information entropy formula</a> <code class="math-expr">H(X) = -∑ p(x) log₂(p(x))</code> measures the exact uncertainty and unpredictability of the symbol probability distribution. This reveals whether a password has true cryptographic variance or repetitive bias.
+            Naive password meters simply count length or reward predictable patterns like adding an exclamation mark at the end. The <a href="https://doi.org/10.1002/j.1538-7305.1948.tb01338.x" target="_blank" rel="external noopener noreferrer">Shannon entropy formula</a> <code class="math-expr">H(X) = -∑ p(x) log₂(p(x))</code> measures the exact uncertainty and unpredictability of the symbol probability distribution. This reveals whether a password has true cryptographic variance or repetitive bias.
           </p>
         </div>
       </div>
@@ -501,13 +505,15 @@
       Verify every line of source code.
     </h2>
     <p class="closing-lead">
-      jspassgen is dual-licensed under Apache-2.0 and MIT. Designed and maintained for security professionals who demand verifiable, mathematically proven software.
+      {{brand_name}} is open source. Designed for security professionals who want verifiable, mathematically grounded software.
     </p>
     <div class="closing-actions">
-      <a href="https://github.com/sebastienrousseau/jspassgen" class="btn-primary" target="_blank" rel="noopener noreferrer">
-        <span>Inspect Source on GitHub</span>
+      {{#if repo_url}}
+      <a href="{{repo_url}}" class="btn-primary" target="_blank" rel="noopener noreferrer">
+        <span>Inspect the source</span>
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
       </a>
+      {{/if}}
       <a href="#hero" class="btn-secondary">
         <span>Back to Top ↑</span>
       </a>

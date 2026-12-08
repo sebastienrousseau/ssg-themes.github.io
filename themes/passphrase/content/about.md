@@ -1,7 +1,7 @@
 ---
-name: "jspassgen"
-title: "About jspassgen - cryptographic password generator theme for SSG"
-description: "How jspassgen delivers zero-trust cryptographic password generation with verifiable client-side entropy."
+name: "Passphrase"
+title: "About Passphrase: password generator theme for SSG"
+description: "How the Passphrase theme presents local password generation with verifiable client-side entropy."
 author: "SSG Theme Suite"
 date: "2026-10-10"
 layout: "page"
@@ -11,19 +11,19 @@ lang_change: "Change language"
 schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
-theme_style: "style-jspassgen"
+theme_style: "style-passphrase"
 theme_colour: "#055e43"
-brand_mark: "J"
-footer_note: "Cryptographic entropy generated entirely on your machine."
+brand_mark: "P"
+footer_note: "Sample content, MIT licensed. Entropy is generated entirely on your machine."
 cta_primary: "Explore generator"
 eyebrow: "About the theme"
 headline: "Cryptographic integrity by default."
-lead: "jspassgen provides security teams and developers with an auditable, zero-dependency password generation platform."
-locale_path: "/jspassgen/"
-base_path: "/jspassgen/"
+lead: "A sample page for a zero-dependency password generator that security teams and developers can inspect."
+locale_path: "/passphrase/"
+base_path: "/passphrase/"
 en_current: ' aria-current="true"'
 fr_current: ""
-label_home: "jspassgen home"
+label_home: "Passphrase home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -43,19 +43,29 @@ nav_about: "About"
 nav_contact: "Contact"
 slug_about: "about"
 slug_contact: "contact"
+brand_name: "Passphrase"
+brand_badge: "Demo"
+repo_label: "Source"
+repo_url: "https://example.com/source"
+package_url: "https://example.com/package"
+releases_url: "https://example.com/releases"
+docs_url: "https://example.com/docs"
+security_url: "https://example.com/security"
+license_url: "https://example.com/licence"
+cli_command: "passphrase"
+footer_tagline: "Zero-dependency password and Diceware passphrase generator for developers, security engineers and privacy-conscious users."
 translation_key: "about"
 ---
 
-The jspassgen theme is architected for organizations that demand complete transparency
-over their cryptographic key generation and password hygiene tooling.
+This sample page describes a password generator built for teams that want full
+transparency over how their keys and passwords are generated.
 
-Unlike monolithic password generators that operate as closed SaaS applications, jspassgen
-runs entirely client-side using native browser primitives (`window.crypto.getRandomValues`)
-and audited mathematical algorithms.
+The generator runs entirely client-side using native browser primitives
+(`window.crypto.getRandomValues`) and well-documented algorithms.
 
 ## Key Pillars
 
-1. **True Client-Side Isolation**: The Content Security Policy explicitly forbids outbound network connections, third-party analytics, and dynamic code execution.
-2. **Standardized Diceware Tables**: Uses the Electronic Frontier Foundation (EFF) long wordlist of 7,776 unique, phonetically distinct English words.
-3. **Information-Theoretic Security**: Shannon entropy calculations guarantee reproducible, scientifically validated strength metrics without subjective scoring.
-4. **Universal Accessibility**: Compliant with WCAG 2.2 AAA colour contrast requirements across all interactive UI controls.
+1. **Client-side isolation**: the Content Security Policy forbids outbound network connections, third-party analytics and dynamic code execution.
+2. **Standard Diceware tables**: a list of 7,776 distinct English words, one per five dice rolls.
+3. **Information-theoretic strength**: Shannon entropy gives reproducible strength figures without subjective scoring.
+4. **Accessibility**: WCAG 2.2 AAA colour contrast targets across interactive controls.
