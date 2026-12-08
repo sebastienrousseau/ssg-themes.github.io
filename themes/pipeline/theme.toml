@@ -1,0 +1,18 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Pipeline"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Documentation theme for a content pipeline or developer library: a sticky glass top bar with search and a three-way colour mode, a hero home page with a terminal panel, docs pages with breadcrumbs, an FAQ filter, a contact form, an offline page and a 404, on AAA-gated lilac tokens."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/pipeline/"
+
+min_version = "0.0.50"
+
+tags = ["documentation", "developer-tools", "library", "dark-mode", "json-ld", "search"]
+features = ["dark-mode", "json-ld", "wcag-aaa", "search", "faq-filter", "contact-form", "offline-page"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

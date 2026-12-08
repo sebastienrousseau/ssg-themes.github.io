@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante-cinq thèmes contrôlés pour Static Site Generator"
-description: "Quarante-cinq thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax"
+title: "SSG Themes: quarante-six thèmes contrôlés pour Static Site Generator"
+description: "Quarante-six thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante-cinq thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante-cinq thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Quarante-six thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Quarante-six thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -952,6 +952,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../syntax/images/card.webp" srcset="../syntax/images/card.webp 640w, ../syntax/images/tn.webp 900w, ../syntax/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Syntax." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="pipeline">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Pipeline</h3>
+          <p class="tile-subhead">La documentation d’un pipeline de contenu ou d’une bibliothèque pour développeurs. Une barre supérieure translucide avec recherche et mode de couleur à trois états, une page d’accueil avec un terminal, des pages de documentation avec fil d’Ariane, une FAQ filtrable, un formulaire de contact et une page hors ligne, sur des jetons lilas contrôlés au niveau AAA.</p>
+          <p class="tile-callout">7 gabarits · Accueil, documentation, FAQ, contact, page hors ligne, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../pipeline/" aria-label="Voir la démo : Pipeline">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/pipeline.zip" aria-label="Télécharger .zip : Pipeline" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/pipeline.tar.gz" aria-label="Télécharger .tar.gz : Pipeline" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../pipeline/images/card.webp" srcset="../pipeline/images/card.webp 640w, ../pipeline/images/tn.webp 900w, ../pipeline/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Pipeline." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

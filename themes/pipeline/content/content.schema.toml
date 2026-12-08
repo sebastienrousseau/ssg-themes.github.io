@@ -1,0 +1,68 @@
+# Typed front-matter contract for the Pipeline theme.
+#
+# ssg validates every page carrying `schema = "page"` against this at
+# compile time, so a page missing a field its layouts print fails the
+# build with a named error instead of rendering a blank.
+
+[[schemas]]
+name = "page"
+
+[[schemas.fields]]
+name = "title"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "description"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "layout"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "author"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "author_url"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "logo"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "banner"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "tagline"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "licence_note"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "copyright_year"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "permalink"
+type = "string"
+required = true

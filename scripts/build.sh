@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio relay passphrase signal stablo steward velocity visage vista voxt profile fleet keystone spectrum enclave journal entropy vault remit ride statement launch digest passkey toolkit metadata orbit specimen studio syntax)
+THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio relay passphrase signal stablo steward velocity visage vista voxt profile fleet keystone spectrum enclave journal entropy vault remit ride statement launch digest passkey toolkit metadata orbit specimen studio syntax pipeline)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:

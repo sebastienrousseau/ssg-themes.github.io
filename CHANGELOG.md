@@ -77,6 +77,15 @@ step by 0.0.1 per release. The full notes for each release live in
   colour in light and dark (the tokens are the colours the page
   renders), a Display P3 accent, the three-state mode control, and
   44px targets throughout.
+- Pipeline: an anonymous documentation theme for a content pipeline or
+  developer library, on the archetype tier (no site allowances). A glass
+  top bar with the search slot and the three-way mode control, a hero
+  home page with a terminal panel, docs pages with breadcrumbs, an FAQ
+  filter, a contact form, an offline page and a 404. The site name, logo,
+  author, licence line and the image and form origins in the CSP all
+  come from front matter, so a site keeps its brand in its own content
+  and its `_layouts/` stay identical to the theme. MIT, sample content
+  included.
 
 ### Changed
 
