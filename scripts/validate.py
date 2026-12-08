@@ -410,8 +410,8 @@ def check_anonymous(theme: Path, name: str) -> list[str]:
     return errors
 
 
-HEAD_RE = re.compile(r"<head\b.*?</head>", re.S | re.I)
-COMMENT_RE = re.compile(r"<!--(.*?)-->", re.S)
+HEAD_RE = re.compile(r"<head\b.*?</head>", re.DOTALL | re.IGNORECASE)
+COMMENT_RE = re.compile(r"<!--(.*?)-->", re.DOTALL)
 QUOTES = "'\"\u2018\u2019\u201c\u201d"
 
 
