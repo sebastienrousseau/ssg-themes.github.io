@@ -300,11 +300,19 @@ jobs:
           npm install -g pa11y-ci
           bash scripts/pa11y.sh
 
+  # One job per profile: mobile and desktop together, over the archetype
+  # pages and every site-tier theme, outgrew the 60-minute job limit.
   lighthouse:
-    name: Lighthouse CI
+    name: Lighthouse CI (${{ matrix.preset }})
     needs: build
     runs-on: ubuntu-latest
     timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        preset: [mobile, desktop]
+    env:
+      LIGHTHOUSE_PRESET: ${{ matrix.preset }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -325,7 +333,7 @@ jobs:
           npm install --no-save @lhci/cli
           # The thresholds live in .lighthouserc.json so a local
           # `make check-lighthouse` and CI assert exactly the same thing:
-          # both mobile and desktop run three times and hard-gate all four
+          # each profile (one job each) runs three times and hard-gates all four
           # categories at 1.0, with the transfer and raw-metric budgets too.
           bash scripts/lighthouse.sh
       # A failed assertion names the metric but not the element or the
@@ -335,7 +343,7 @@ jobs:
         if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: lighthouse-reports
+          name: lighthouse-reports-${{ matrix.preset }}
           path: .lighthouse/
           include-hidden-files: true
           if-no-files-found: ignore
