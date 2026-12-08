@@ -68,5 +68,28 @@ class RebaseMarkup(unittest.TestCase):
         self.assertNotIn("cloudcdn.pro", out)
 
 
+class DeferThemeInit(unittest.TestCase):
+    INIT = '<script src="/t/theme-init.abc.js" integrity="sha384-X"></script>'
+
+    def page(self, html_attrs: str) -> str:
+        return (
+            f"<!DOCTYPE html><html{html_attrs}><head><title>t</title>{self.INIT}"
+            '<link rel="stylesheet" href="/t/s.css"></head><body></body></html>'
+        )
+
+    def test_theme_init_is_deferred_to_the_end_of_head(self) -> None:
+        out = rebase_links._defer_theme_init(self.page(' lang="en"'))
+        self.assertIn(
+            '<script defer src="/t/theme-init.abc.js" integrity="sha384-X"></script></head>', out
+        )
+
+    def test_no_js_page_keeps_theme_init_blocking(self) -> None:
+        # A layout that styles `html.no-js` needs the class gone before the
+        # first paint; deferred, its no-script layout paints first and then
+        # shifts (Lighthouse CLS 0.40 on spectrum's home page).
+        page = self.page(' lang="en" class="no-js"')
+        self.assertEqual(rebase_links._defer_theme_init(page), page)
+
+
 if __name__ == "__main__":
     unittest.main()
