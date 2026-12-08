@@ -1,87 +1,116 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Getting started: install corralctl and organise your repositories | Corral"
-description: "Install corralctl with mise, Homebrew, the AUR, Nix or go install, sign in to GitHub, and clone and organise every repository you own with one command."
-keywords: "install corralctl, corralctl homebrew, corralctl quick start, clone all repositories github"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Getting started | Fleet"
+description: "Install the sample tool, give it a token and clone your first account."
+keywords: "install, first clone, getting started"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "getting-started"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Getting started"
-headline: "Install corralctl and organise your repositories"
-lead: "You need git 2.30 or newer. Installing takes one command, and so does your first organised workspace."
+headline: "From install to an organised workspace"
+lead: "Three steps: install, authenticate, clone."
 nav_docs: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "A command-line tool and MCP server that clones repositories from many Git hosts into one organised local layout and keeps them in sync."
+repo_label: "Source code"
+docs_label: "User manual"
+nav_feature_1_title: "Organised layout"
+nav_feature_1_desc: "Every clone at a predictable path."
+nav_feature_2_title: "Smart syncing"
+nav_feature_2_desc: "Skips the pull when nothing changed."
+nav_feature_3_title: "Mirroring"
+nav_feature_3_desc: "Push the tree to other Git hosts."
+nav_feature_4_title: "MCP server"
+nav_feature_4_desc: "Your local clones, read-only, for agents."
+nav_use_case_1_title: "Hundreds of repositories"
+nav_use_case_1_desc: "One command for every clone you own."
+nav_use_case_2_title: "Coding agents"
+nav_use_case_2_desc: "Search code across every repository."
+nav_use_case_3_title: "Moving between hosts"
+nav_use_case_3_desc: "Keep a mirror wherever you need one."
+nav_use_case_4_title: "Unattended syncs"
+nav_use_case_4_desc: "Scheduled runs that never hang."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install, then clone and organise."
+nav_doc_2_title: "Command reference"
+nav_doc_2_desc: "Every subcommand and its flags."
+nav_doc_3_title: "Examples"
+nav_doc_3_desc: "Commands you can copy."
+nav_doc_4_title: "How it works"
+nav_doc_4_desc: "One run, step by step."
+footer_feature_1_label: "Organised layout"
+footer_feature_2_label: "Smart syncing"
+footer_feature_3_label: "Exec mode"
+footer_feature_4_label: "Mirroring"
+footer_feature_5_label: "MCP server"
+footer_feature_6_label: "Symbol lookup"
+footer_doc_1_label: "Command reference"
+footer_doc_2_label: "Examples"
+footer_doc_3_label: "How it works"
+footer_doc_4_label: "Performance"
+footer_tagline: "Sample content for the Fleet theme."
 ---
-## Install
-
-Pick the method that matches how you manage tools.
-
-**mise (macOS and Linux)**
+## 1. Install
 
 ```bash
-mise use -g github:sebastienrousseau/corralctl
+curl -fsSL https://example.com/install.sh | sh
 ```
 
-**Homebrew (macOS)**
+## 2. Authenticate
 
 ```bash
-brew install sebastienrousseau/tap/corralctl
+export FLEET_TOKEN=your-token
 ```
 
-**Arch Linux (AUR)**
+## 3. Clone
 
 ```bash
-yay -S corralctl-bin
+fleet plan your-account
+fleet clone your-account
 ```
 
-**Nix (any platform)**
-
-```bash
-nix profile install github:sebastienrousseau/corralctl
-```
-
-**Go toolchain**
-
-```bash
-go install github.com/sebastienrousseau/corralctl/cmd/corralctl@latest
-```
-
-A binary built with `go install` reports its version as `dev`; use a release
-build if you need `--version`. On Linux you can also install the `.deb` or
-`.rpm` packages attached to each
-[release](https://github.com/sebastienrousseau/corralctl/releases/latest).
-
-## Quick start
-
-```bash
-# Sign in to the GitHub CLI once (or set GITHUB_TOKEN)
-gh auth login
-
-# Clone and organise every repository you own
-corralctl clone my-username
-```
-
-Clones land under `~/Code` by default, in `Public/`, `Private/` and `Forks/`,
-then by language. Run the same command again later and it only clones what is
-new and pulls what changed.
-
-## What to run next
-
-| Command | Does |
-| :--- | :--- |
-| `corralctl plan <owner>` | Preview a run without touching disk |
-| `corralctl status` | Inventory the clones and their state |
-| `corralctl exec "<cmd>"` | Run a command in every clone |
-| `corralctl sync --to <forge>` | Mirror the tree to another forge |
-| `corralctl prune <owner>` | Remove clones gone upstream, refusing unpublished work |
-| `corralctl mcp` | Serve the workspace to AI agents |
-
-Other forges take `--forge`, for example
-`corralctl my-group --forge gitlab`. The full list of commands and flags is in
-the [command reference](/documentation/), and `man corralctl` works offline
-once it is installed.
+`plan` shows what would happen without touching the disk. The
+[examples](/examples/) cover more.

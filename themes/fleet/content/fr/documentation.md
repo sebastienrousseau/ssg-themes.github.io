@@ -1,78 +1,110 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Référence des commandes : commandes et options de corralctl | Corral"
-description: "Chaque sous-commande de corralctl, les options qui modifient une exécution, les options de synchronisation, les profils multi-propriétaires, et où trouver le manuel complet et la référence de l'API Go."
-keywords: "commandes corralctl, options corralctl, options de synchronisation corralctl, profils corralctl, manuel corralctl"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Référence des commandes | Fleet"
+description: "Chaque sous-commande de l'outil d'exemple et les options utiles."
+keywords: "référence des commandes, sous-commandes, options"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "documentation"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Référence des commandes"
-headline: "Commandes et options de corralctl"
-lead: "Les commandes que vous utiliserez, les options qui modifient leur comportement, et où trouver le reste."
+eyebrow: "Référence"
+headline: "Référence des commandes"
+lead: "Chaque sous-commande, avec les options les plus utiles."
 nav_docs: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Commandes
-
-| Commande | Effet |
+| Commande | Rôle |
 | :--- | :--- |
-| `corralctl clone <owner>` | Clone ce qui manque et met à jour ce qui est périmé, dans l'arborescence ordonnée |
-| `corralctl plan <owner>` | Prévisualise cette réconciliation sans toucher au disque |
-| `corralctl status` | Dresse l'inventaire des clones locaux et de leur état |
-| `corralctl doctor <dir>` | Audite l'hygiène de l'espace de travail, les worktrees, le budget disque et les tags Finder |
-| `corralctl prune <owner>` | Supprime les clones qui n'existent plus en amont, en refusant ceux qui contiennent du travail non publié |
-| `corralctl adopt <dir>` | Trouve les dépôts locaux non suivis et les rattache à une forge |
-| `corralctl exec "<cmd>"` | Exécute une commande dans chaque clone |
-| `corralctl sync --to <forge>` | Réplique l'arborescence ordonnée vers d'autres forges |
-| `corralctl profile <name>` | Lance un profil multi-propriétaires enregistré |
-| `corralctl mcp` | Sert l'espace de travail aux agents IA |
+| `clone <account>` | Clone tous les dépôts d'un compte |
+| `sync` | Clone ce qui manque et met à jour ce qui est en retard |
+| `plan <account>` | Montre la prochaine exécution sans rien changer |
+| `exec -- <cmd>` | Lance une commande dans chaque clone |
+| `mirror <host>` | Pousse l'arborescence vers un autre hébergeur Git |
+| `find <symbol>` | Cherche dans l'index des déclarations |
+| `prune` | Retire les clones orphelins sans travail non publié |
+| `mcp` | Démarre le serveur MCP |
 
-`corralctl <owner>` seul équivaut à `corralctl clone <owner>`.
+## Options courantes
 
-## Options qui modifient une exécution
-
-| Option | Défaut | Effet |
-| :--- | :--- | :--- |
-| `--base-dir` | `$HOME/Code` | Répertoire racine des clones |
-| `--concurrency`, `-c` | `1` | Nombre de workers |
-| `--dry-run`, `-n` | désactivé | Montre ce qui se passerait, sans rien modifier |
-| `--protocol`, `-p` | `https` | Clone via `https` ou `ssh` |
-| `--forge` | `github` | `gitlab`, `gitea`, `forgejo`, `codeberg` ou `bitbucket` |
-| `--visibility` | `all` | `public` ou `private` uniquement |
-| `--languages` | | Langages à inclure, séparés par des virgules |
-| `--include-forks` | activé | Inclut les forks, sous `Forks/` |
-| `--include-archived` | activé | Inclut les dépôts archivés |
-| `--no-sync` / `--force-sync` | désactivé | Ne jamais faire de pull, ou toujours en faire |
-| `--interactive`, `-i` | désactivé | Choisir les dépôts dans le tableau de bord du terminal |
-| `--output` | `text` | `text`, `json` ou `ndjson` |
-| `--log-level` | `info` | Diagnostics sur stderr : `error`, `warn`, `info`, `debug` |
-
-Les résultats vont sur stdout et les diagnostics sur stderr, si bien que
-`--output json` reste exploitable dans un pipe, aussi bavarde que soit
-l'exécution.
-
-## Identifiants
-
-GitHub utilise un jeton explicite, puis `GITHUB_TOKEN`, puis la CLI `gh`. Les
-autres forges lisent `GITLAB_TOKEN`, `GITEA_TOKEN`, `FORGEJO_TOKEN`,
-`CODEBERG_TOKEN` ou `BITBUCKET_TOKEN`, chacun étant aussi accepté avec un
-préfixe `CORRAL_`.
-
-## Profils multi-propriétaires
-
-Les profils se trouvent dans `~/.config/corral/config.json` et se lancent avec
-`corralctl profile <name>`. Un profil définit ses propriétaires, son
-répertoire de base, sa concurrence et, si besoin, sa propre forge, de sorte
-qu'une seule configuration couvre des propriétaires sur plusieurs hôtes.
-
-## Documentation complète
-
-- **Manuel utilisateur :** [doc.corrallib.com](https://doc.corrallib.com/)
-- **Pages de manuel :** `man corralctl`, et une par sous-commande, par exemple `man corralctl-mcp`
-- **Référence des paquets Go :** [pkg.go.dev](https://pkg.go.dev/github.com/sebastienrousseau/corralctl)
-- **Code source et README :** [GitHub](https://github.com/sebastienrousseau/corralctl)
+`--lang`, `--visibility`, `--dry-run`, `--jobs` et `--log-level` marchent
+avec toute commande qui touche aux clones.

@@ -1,58 +1,104 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Fonctionnement de corralctl : de l'API de la forge au pool de workers | Corral"
-description: "Ce qui se passe lors d'une exécution de corralctl : la vérification préalable de git, l'authentification, le listage paginé concurrent, le rendu de l'arborescence, le pool de workers, les décisions de synchronisation intelligente et le fichier d'état annexe."
-keywords: "architecture corralctl, fonctionnement de corralctl, pool de workers git clone, synchronisation intelligente pushed_at"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Fonctionnement | Fleet"
+description: "Ce qui se passe lors d'une exécution de l'outil d'exemple, étape par étape."
+keywords: "architecture, fonctionnement, pool de travailleurs"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "architecture"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Fonctionnement"
-headline: "Ce qui se passe lors d'une exécution de corralctl"
-lead: "Une exécution suit une séquence d'étapes fixe, et chacune peut être observée avec --dry-run ou --log-level debug."
+headline: "Ce qui se passe lors d'une exécution"
+lead: "Une exécution suit une suite fixe d'étapes, chacune visible avec --dry-run."
 nav_docs: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Les étapes d'une exécution
-
-1. **Vérification préalable.** corralctl vérifie que `git` est dans le
-   `PATH` et s'arrête avec une erreur claire si ce n'est pas le cas.
-2. **Authentification.** Il résout les identifiants : un jeton explicite,
-   l'environnement, ou la CLI `gh`.
-3. **Listage des dépôts.** Il récupère la première page depuis l'API de la
-   forge et, s'il y en a d'autres, récupère le reste en parallèle, jusqu'à
-   cinq pages à la fois.
-4. **Filtrage et sélection.** Les filtres de visibilité, de langage, de fork
-   et d'archivage s'appliquent ; avec `-i`, vous faites votre choix dans le
-   tableau de bord du terminal.
-5. **Rendu des chemins.** Le modèle d'arborescence transforme chaque dépôt en
-   son chemin `Collection/Bucket/Name`.
-6. **Répartition entre les workers.** Un pool de `--concurrency` workers prend
-   chaque dépôt et décide : le cloner, l'ignorer ou le synchroniser.
-7. **Synchronisation intelligente.** Pour un clone existant, le worker compare
-   le `pushed_at` de la forge à la valeur enregistrée dans
-   `.corral-state.json`, et ne lance `git pull --rebase --autostash` que si
-   elle a avancé.
-8. **Enregistrement et nettoyage.** Chaque worker horodate le fichier annexe ;
-   à la fin, les dossiers vides laissés par une ancienne arborescence plate
-   sont supprimés et, avec `--orphans`, les clones qui n'existent plus en
-   amont sont signalés.
-
-## Pourquoi un seul binaire statique
-
-corralctl est écrit en Go sans dépendance C (`CGO_ENABLED=0`), si bien qu'un
-binaire de version n'est lié à aucune libc et s'exécute comme un seul
-fichier. Le même binaire fait office de CLI, de tableau de bord en terminal
-et de serveur MCP.
-
-## Pour aller plus loin
-
-Les choix de conception sont consignés sous forme d'ADR (architecture
-decision records) dans le
-[dépôt](https://github.com/sebastienrousseau/corralctl/tree/main/docs/adr),
-et [docs/ARCHITECTURE.md](https://github.com/sebastienrousseau/corralctl/blob/main/docs/ARCHITECTURE.md)
-décrit les paquets.
+1. **Lister.** Demander à l'API de chaque hébergeur les dépôts du compte.
+2. **Planifier.** Comparer chacun au clone local et à son dernier push
+   connu.
+3. **Travailler.** Un pool de travailleurs clone ou met à jour seulement ce
+   qui a changé.
+4. **Indexer.** Mettre à jour l'index des déclarations utilisé par `find`
+   et le serveur MCP.
+5. **Rendre compte.** Afficher un résumé et sortir avec un code non nul en
+   cas d'échec.

@@ -1,8 +1,8 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="topbar-brand" href="{{site_path}}" rel="home">
-      <img class="brand-logo" src="{{site_path}}logo.svg" alt="Corral home" width="32" height="32" />
-      <span class="brand-word" aria-hidden="true">Corral<span class="brand-dot">.</span></span>
+      <img class="brand-logo" src="{{site_path}}logo.svg" alt="{{brand_name}} home" width="32" height="32" />
+      <span class="brand-word" aria-hidden="true">{{brand_word}}<span class="brand-dot">.</span></span>
     </a>
 
     <!-- Always present; skeletonic hides it from 64em up. -->
@@ -34,27 +34,27 @@
             <div class="nav-panel" id="panel-features" hidden>
               <ul class="panel-grid">
                 <li>
-                  <a class="panel-item" href="{{site_path}}features/#organised-layout">
+                  <a class="panel-item" href="{{site_path}}{{nav_feature_1_path}}">
                     <span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Organised layout</span><span class="panel-desc">Public, Private and Forks, sorted by language.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_feature_1_title}}</span><span class="panel-desc">{{nav_feature_1_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}features/#smart-syncing">
+                  <a class="panel-item" href="{{site_path}}{{nav_feature_2_path}}">
                     <span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10" /><polyline points="1 20 1 14 7 14" /><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Smart syncing</span><span class="panel-desc">Skips the pull when nothing was pushed.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_feature_2_title}}</span><span class="panel-desc">{{nav_feature_2_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}features/#mirror-to-other-forges">
+                  <a class="panel-item" href="{{site_path}}{{nav_feature_3_path}}">
                     <span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><line x1="8.59" y1="13.51" x2="15.42" y2="17.49" /><line x1="15.41" y1="6.51" x2="8.59" y2="10.49" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Mirror to other forges</span><span class="panel-desc">Push the organised tree to GitLab, Gitea and more.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_feature_3_title}}</span><span class="panel-desc">{{nav_feature_3_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}mcp-server/">
+                  <a class="panel-item" href="{{site_path}}{{nav_feature_4_path}}">
                     <span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /><line x1="9" y1="1" x2="9" y2="4" /><line x1="15" y1="1" x2="15" y2="4" /><line x1="9" y1="20" x2="9" y2="23" /><line x1="15" y1="20" x2="15" y2="23" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Your local clones, read-only, for AI agents.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_feature_4_title}}</span><span class="panel-desc">{{nav_feature_4_desc}}</span></span>
                   </a>
                 </li>
               </ul>
@@ -69,27 +69,27 @@
             <div class="nav-panel" id="panel-use-cases" hidden>
               <ul class="panel-grid">
                 <li>
-                  <a class="panel-item" href="{{site_path}}use-cases/#many-repositories">
+                  <a class="panel-item" href="{{site_path}}{{nav_use_case_1_path}}">
                     <span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Hundreds of repositories</span><span class="panel-desc">One command for every clone you own.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_use_case_1_title}}</span><span class="panel-desc">{{nav_use_case_1_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}use-cases/#ai-coding-agents">
+                  <a class="panel-item" href="{{site_path}}{{nav_use_case_2_path}}">
                     <span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">AI coding agents</span><span class="panel-desc">Cross-repository symbol and code search.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_use_case_2_title}}</span><span class="panel-desc">{{nav_use_case_2_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}use-cases/#moving-between-forges">
+                  <a class="panel-item" href="{{site_path}}{{nav_use_case_3_path}}">
                     <span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9" /><path d="M3 11V9a4 4 0 0 1 4-4h14" /><polyline points="7 23 3 19 7 15" /><path d="M21 13v2a4 4 0 0 1-4 4H3" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Moving between forges</span><span class="panel-desc">Keep a mirror on every host you use.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_use_case_3_title}}</span><span class="panel-desc">{{nav_use_case_3_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}use-cases/#unattended-syncs">
+                  <a class="panel-item" href="{{site_path}}{{nav_use_case_4_path}}">
                     <span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Unattended syncs</span><span class="panel-desc">cron and systemd runs that never hang.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_use_case_4_title}}</span><span class="panel-desc">{{nav_use_case_4_desc}}</span></span>
                   </a>
                 </li>
               </ul>
@@ -104,27 +104,27 @@
             <div class="nav-panel" id="panel-docs" hidden>
               <ul class="panel-grid">
                 <li>
-                  <a class="panel-item" href="{{site_path}}getting-started/">
+                  <a class="panel-item" href="{{site_path}}{{nav_doc_1_path}}">
                     <span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Getting started</span><span class="panel-desc">Install, then clone and organise.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_doc_1_title}}</span><span class="panel-desc">{{nav_doc_1_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}documentation/">
+                  <a class="panel-item" href="{{site_path}}{{nav_doc_2_path}}">
                     <span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Command reference</span><span class="panel-desc">Every subcommand and the flags that matter.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_doc_2_title}}</span><span class="panel-desc">{{nav_doc_2_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}examples/">
+                  <a class="panel-item" href="{{site_path}}{{nav_doc_3_path}}">
                     <span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">Examples</span><span class="panel-desc">Forges, profiles, exec and mirroring.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_doc_3_title}}</span><span class="panel-desc">{{nav_doc_3_desc}}</span></span>
                   </a>
                 </li>
                 <li>
-                  <a class="panel-item" href="{{site_path}}architecture/">
+                  <a class="panel-item" href="{{site_path}}{{nav_doc_4_path}}">
                     <span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2" /><polyline points="2 17 12 22 22 17" /><polyline points="2 12 12 17 22 12" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">How it works</span><span class="panel-desc">One run, from forge API to worker pool.</span></span>
+                    <span class="panel-text"><span class="panel-title">{{nav_doc_4_title}}</span><span class="panel-desc">{{nav_doc_4_desc}}</span></span>
                   </a>
                 </li>
               </ul>

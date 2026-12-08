@@ -4,23 +4,23 @@
       <div>
         <h2>Features</h2>
         <ul>
-          <li><a href="{{site_path}}features/#organised-layout">Organised layout</a></li>
-          <li><a href="{{site_path}}features/#smart-syncing">Smart syncing</a></li>
-          <li><a href="{{site_path}}features/#exec-mode">Exec mode</a></li>
-          <li><a href="{{site_path}}features/#mirror-to-other-forges">Mirror to other forges</a></li>
-          <li><a href="{{site_path}}mcp-server/">MCP server</a></li>
-          <li><a href="{{site_path}}features/#cross-repository-symbol-lookup">Symbol lookup</a></li>
+          <li><a href="{{site_path}}{{footer_feature_1_path}}">{{footer_feature_1_label}}</a></li>
+          <li><a href="{{site_path}}{{footer_feature_2_path}}">{{footer_feature_2_label}}</a></li>
+          <li><a href="{{site_path}}{{footer_feature_3_path}}">{{footer_feature_3_label}}</a></li>
+          <li><a href="{{site_path}}{{footer_feature_4_path}}">{{footer_feature_4_label}}</a></li>
+          <li><a href="{{site_path}}{{footer_feature_5_path}}">{{footer_feature_5_label}}</a></li>
+          <li><a href="{{site_path}}{{footer_feature_6_path}}">{{footer_feature_6_label}}</a></li>
         </ul>
       </div>
       <div>
         <h2>Docs</h2>
         <ul>
           <li><a href="{{site_path}}getting-started/">Getting started</a></li>
-          <li><a href="{{site_path}}documentation/">Command reference</a></li>
-          <li><a href="{{site_path}}examples/">Examples</a></li>
-          <li><a href="{{site_path}}architecture/">How it works</a></li>
-          <li><a href="{{site_path}}benchmarks/">Performance</a></li>
-          <li><a href="https://doc.corrallib.com/">User manual</a></li>
+          <li><a href="{{site_path}}{{footer_doc_1_path}}">{{footer_doc_1_label}}</a></li>
+          <li><a href="{{site_path}}{{footer_doc_2_path}}">{{footer_doc_2_label}}</a></li>
+          <li><a href="{{site_path}}{{footer_doc_3_path}}">{{footer_doc_3_label}}</a></li>
+          <li><a href="{{site_path}}{{footer_doc_4_path}}">{{footer_doc_4_label}}</a></li>
+          <li><a href="{{docs_url}}">{{docs_label}}</a></li>
         </ul>
       </div>
       <div>
@@ -32,7 +32,7 @@
           <li><a href="{{site_path}}contributing/">Contributing</a></li>
           <li><a href="{{site_path}}compare/">Compare</a></li>
           <li><a href="{{site_path}}faqs/">FAQ</a></li>
-          <li><a href="https://github.com/sebastienrousseau/corralctl">Source on GitHub</a></li>
+          <li><a href="{{repo_url}}">{{repo_label}}</a></li>
         </ul>
       </div>
       <div>
@@ -50,11 +50,13 @@
     </div>
 
     <div class="footer-bottom">
+      {{#if copyright_holder}}
       <p class="footer-note">
-        © 2026 <a href="https://sebastienrousseau.com/" rel="author">Sebastien Rousseau</a>.
-        corralctl is free software under the GNU General Public License v3.0.
+        © {{copyright_year}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>.
+        {{licence_note}}
       </p>
-      <p class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+      {{/if}}
+      <p class="footer-credit">{{footer_tagline}} Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
     </div>
   </div>
 </footer>

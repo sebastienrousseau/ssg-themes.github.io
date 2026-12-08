@@ -1,12 +1,12 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Questions fréquentes sur corralctl | Corral"
-description: "Réponses sur corralctl : ce que c'est, les forges prises en charge, s'il supprime quoi que ce soit, l'exécution sans surveillance, Windows, les sauvegardes, le serveur MCP et la licence."
-keywords: "faq corralctl, questions corralctl, corralctl supprime-t-il des dépôts, corralctl windows"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Questions fréquentes | Fleet"
+description: "Des réponses courtes sur l'outil d'exemple : hébergeurs pris en charge, suppression, planification."
+keywords: "faq, hébergeurs git, synchronisation planifiée"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "faqs"
@@ -14,44 +14,100 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
 headline: "Questions fréquentes"
-lead: "Des réponses courtes d'abord ; chacune renvoie à la page détaillée lorsqu'elle existe."
+lead: "Les réponses courtes d'abord ; chacune renvoie à la page détaillée quand elle existe."
 nav_faqs: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Qu'est-ce que corralctl ?
+## Qu'est-ce que cet outil ?
 
-corralctl est un outil en ligne de commande et un serveur MCP libres et gratuits, écrits en Go sous licence GPL-3.0, qui clonent vos dépôts depuis six forges dans une arborescence locale ordonnée et les tiennent synchronisés.
+Un outil d'exemple en ligne de commande et un serveur MCP qui clonent vos dépôts depuis plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour.
 
-## Avec quelles forges fonctionne-t-il ?
+## Avec quels hébergeurs Git fonctionne-t-il ?
 
-GitHub, GitLab, Gitea, Forgejo, Codeberg et Bitbucket. Les dépôts clonés à la main depuis n'importe quel autre hôte fonctionnent quand même avec l'index, le serveur MCP et la recherche de symboles.
+Tout hébergeur qui expose une API pour lister les dépôts, plus les dépôts distants SSH et HTTPS. Les dépôts clonés à la main fonctionnent aussi avec l'index et le serveur MCP.
 
-## Supprime-t-il les dépôts supprimés sur la forge ?
+## Supprime-t-il des dépôts ?
 
-Pas lors d'une exécution normale. --orphans les signale, et la commande explicite prune ne supprime que ceux qui passent les contrôles de travail non publié, après votre confirmation avec --yes.
+Pas lors d'une exécution normale. La commande explicite de nettoyage ne retire que les clones sans travail non publié, après confirmation.
 
-## Puis-je le lancer depuis cron ou un timer systemd ?
+## Puis-je le lancer depuis un planificateur ?
 
-Oui. Il s'exécute par défaut de manière non interactive et toutes les demandes d'identifiants de git sont désactivées, si bien qu'une exécution planifiée ne reste jamais bloquée en attente d'une saisie.
-
-## Où vont les dépôts sans langage principal ?
-
-Dans le dossier d'écosystème Other, par exemple Public/Other/my-repo.
-
-## Fonctionne-t-il sous Windows ?
-
-Des binaires sont publiés pour Windows, mais les tags Finder de macOS n'y ont aucun effet et il y est moins testé que sous macOS et Linux ; WSL est la voie la mieux testée.
-
-## Est-ce un outil de sauvegarde ?
-
-Non. Il clone des copies de travail, pour les lire et les modifier. Pour des copies d'archive qui conservent toutes les références, utilisez git clone --mirror ou un outil de sauvegarde dédié.
-
-## Le serveur MCP envoie-t-il mon code quelque part ?
-
-Pas dans son mode par défaut en lecture seule : il n'effectue aucun appel réseau et ne contacte jamais l'API GitHub. Seuls les outils optionnels de clonage et de synchronisation accèdent au réseau, via git.
-
-## Combien coûte-t-il ?
-
-Rien. corralctl est un logiciel libre sous licence GNU General Public License v3.0.
+Oui. Il tourne sans invite : une exécution planifiée ne bloque jamais en attendant une saisie.
 
 <script type="application/ld+json">
 {
@@ -60,74 +116,34 @@ Rien. corralctl est un logiciel libre sous licence GNU General Public License v3
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que corralctl ?",
+      "name": "Qu'est-ce que cet outil ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "corralctl est un outil en ligne de commande et un serveur MCP libres et gratuits, écrits en Go sous licence GPL-3.0, qui clonent vos dépôts depuis six forges dans une arborescence locale ordonnée et les tiennent synchronisés."
+        "text": "Un outil d'exemple en ligne de commande et un serveur MCP qui clonent vos dépôts depuis plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
       }
     },
     {
       "@type": "Question",
-      "name": "Avec quelles forges fonctionne-t-il ?",
+      "name": "Avec quels hébergeurs Git fonctionne-t-il ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "GitHub, GitLab, Gitea, Forgejo, Codeberg et Bitbucket. Les dépôts clonés à la main depuis n'importe quel autre hôte fonctionnent quand même avec l'index, le serveur MCP et la recherche de symboles."
+        "text": "Tout hébergeur qui expose une API pour lister les dépôts, plus les dépôts distants SSH et HTTPS. Les dépôts clonés à la main fonctionnent aussi avec l'index et le serveur MCP."
       }
     },
     {
       "@type": "Question",
-      "name": "Supprime-t-il les dépôts supprimés sur la forge ?",
+      "name": "Supprime-t-il des dépôts ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pas lors d'une exécution normale. --orphans les signale, et la commande explicite prune ne supprime que ceux qui passent les contrôles de travail non publié, après votre confirmation avec --yes."
+        "text": "Pas lors d'une exécution normale. La commande explicite de nettoyage ne retire que les clones sans travail non publié, après confirmation."
       }
     },
     {
       "@type": "Question",
-      "name": "Puis-je le lancer depuis cron ou un timer systemd ?",
+      "name": "Puis-je le lancer depuis un planificateur ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Il s'exécute par défaut de manière non interactive et toutes les demandes d'identifiants de git sont désactivées, si bien qu'une exécution planifiée ne reste jamais bloquée en attente d'une saisie."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Où vont les dépôts sans langage principal ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Dans le dossier d'écosystème Other, par exemple Public/Other/my-repo."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Fonctionne-t-il sous Windows ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Des binaires sont publiés pour Windows, mais les tags Finder de macOS n'y ont aucun effet et il y est moins testé que sous macOS et Linux ; WSL est la voie la mieux testée."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Est-ce un outil de sauvegarde ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Non. Il clone des copies de travail, pour les lire et les modifier. Pour des copies d'archive qui conservent toutes les références, utilisez git clone --mirror ou un outil de sauvegarde dédié."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Le serveur MCP envoie-t-il mon code quelque part ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pas dans son mode par défaut en lecture seule : il n'effectue aucun appel réseau et ne contacte jamais l'API GitHub. Seuls les outils optionnels de clonage et de synchronisation accèdent au réseau, via git."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Combien coûte-t-il ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Rien. corralctl est un logiciel libre sous licence GNU General Public License v3.0."
+        "text": "Oui. Il tourne sans invite : une exécution planifiée ne bloque jamais en attendant une saisie."
       }
     }
   ]

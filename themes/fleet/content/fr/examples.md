@@ -1,71 +1,112 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Exemples : forges, profils, exec, réplication et sortie JSON | Corral"
-description: "Des commandes corralctl à copier-coller pour GitLab, Codeberg et Gitea auto-hébergé, les profils multi-propriétaires, l'exécution d'une commande dans chaque clone, la réplication avec simulation préalable, et une sortie exploitable par machine."
-keywords: "exemples corralctl, cloner un groupe gitlab, cloner des dépôts codeberg, git exec sur tous les dépôts, répliquer github vers gitlab"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Exemples | Fleet"
+description: "Des commandes à copier pour l'outil d'exemple."
+keywords: "exemples, commandes"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "examples"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Exemples"
-headline: "Des commandes corralctl à copier"
-lead: "Chaque exemple est une vraie commande tirée de la documentation de corralctl. Remplacez les noms de propriétaires par les vôtres."
+headline: "Des commandes à copier"
+lead: "Remplacez les noms de compte par les vôtres."
 nav_docs: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Cloner depuis d'autres forges que GitHub
+## Ne cloner qu'un langage
 
 ```bash
-corralctl my-group --forge gitlab
-corralctl my-user --forge codeberg
-corralctl my-org --forge gitea --forge-url https://git.example.com
-corralctl my-workspace --forge bitbucket
+fleet clone your-account --lang go
 ```
 
-## Choisir les dépôts avant de cloner
+## Chercher du travail non validé dans chaque clone
 
 ```bash
-corralctl -i my-username
+fleet exec -- git status --short
 ```
 
-## Exécuter une commande dans chaque clone
+## Répliquer vers un second hébergeur, à blanc
 
 ```bash
-corralctl exec "git status -s" --languages go,rust --visibility private
-```
-
-## Répliquer vers deux autres forges, en prévisualisant d'abord
-
-```bash
-export GITLAB_TOKEN=...
-export GITEA_TOKEN=...
-corralctl sync --to gitlab --to gitea@https://git.example.com --dry-run
-corralctl sync --to gitlab --to gitea@https://git.example.com
-```
-
-## Conserver votre structure de dossiers existante
-
-```bash
-corralctl my-org --layout "OWNER/NAME"
-```
-
-`OWNER` et `NAME` désignent les variables de modèle `.Owner` et `.Name` ; la
-[page des fonctionnalités](/features/#organised-layout) les liste toutes.
-
-## Résultats exploitables par machine
-
-```bash
-corralctl my-username --output json --log-level error > repos.json
-```
-
-## Entretien
-
-```bash
-corralctl status --base-dir ~/Code
-corralctl doctor ~/Code --prune-worktrees
-corralctl prune my-username --dry-run
+fleet mirror backup-host --dry-run
 ```

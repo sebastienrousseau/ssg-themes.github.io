@@ -1,45 +1,108 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Contribuer à corralctl | Corral"
-description: "Comment contribuer à corralctl : la chaîne d'outils nécessaire, les règles de branches et de pull requests, les commits signés avec sign-off, et les contrôles qu'une modification doit passer."
-keywords: "contribuer à corralctl, développement corralctl, pull request corralctl"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Contribuer | Fleet"
+description: "Comment contribuer au projet d'exemple."
+keywords: "contribuer, pull request, environnement de développement"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "contributing"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer à corralctl"
-lead: "Les contributions sont les bienvenues par pull request sur GitHub. Le guide complet est le fichier CONTRIBUTING.md du dépôt ; voici la version courte."
+headline: "Aidez à améliorer le projet"
+lead: "Les changements courts et ciblés sont les plus faciles à relire."
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## De quoi ai-je besoin ?
+## Préparer l'environnement
 
-Go 1.26 ou plus récent, Make et Git. `nix develop` fournit un shell avec tous
-les outils qu'utilisent les contrôles de CI, figés par le `flake.lock` du
-dépôt.
+Clonez le dépôt, installez la chaîne d'outils et lancez les tests avant de
+modifier quoi que ce soit.
 
-## Comment proposer une modification ?
+## Proposer un changement
 
-1. Forkez et clonez le dépôt.
-2. Créez une branche à partir de `main` et ouvrez la pull request vers `main`.
-   Chaque workflow filtre sur les pull requests vers `main`, donc une pull
-   request visant une autre branche ne déclenche aucune CI.
-3. Effectuez votre modification, puis lancez `make format`, `make test` et
-   `make build`.
-4. Committez, poussez et ouvrez la pull request.
+Limitez chaque changement à un seul objectif, ajoutez un test quand le
+comportement change, et décrivez le quoi et le pourquoi dans la demande de
+fusion.
 
-## De quoi une pull request a-t-elle besoin ?
+## Signaler un problème de sécurité
 
-- `make test` passe et `make build` réussit.
-- Le README est mis à jour si le comportement a changé.
-- Chaque commit est signé cryptographiquement.
-- Chaque commit porte un sign-off Developer Certificate of Origin
-  (`git commit -s`).
-
-Lisez le [CONTRIBUTING.md](https://github.com/sebastienrousseau/corralctl/blob/main/CONTRIBUTING.md)
-complet avant d'ouvrir une modification importante, et signalez les problèmes
-de sécurité en privé comme décrit sur la [page sécurité](/security/).
+Pas en public : voir la [page sécurité](/security/).

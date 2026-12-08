@@ -1,77 +1,110 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Command reference: corralctl commands and flags | Corral"
-description: "Every corralctl subcommand, the flags that change what a run does, sync options, multi-owner profiles, and where the full manual and Go API reference live."
-keywords: "corralctl commands, corralctl flags, corralctl sync options, corralctl profiles, corralctl manual"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Command reference | Fleet"
+description: "Every subcommand of the sample tool and the flags that matter."
+keywords: "command reference, subcommands, flags"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "documentation"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Command reference"
-headline: "corralctl commands and flags"
-lead: "The commands you will use, the flags that change what they do, and where to find the rest."
+eyebrow: "Reference"
+headline: "Command reference"
+lead: "Every subcommand, with the flags you will use most."
 nav_docs: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "A command-line tool and MCP server that clones repositories from many Git hosts into one organised local layout and keeps them in sync."
+repo_label: "Source code"
+docs_label: "User manual"
+nav_feature_1_title: "Organised layout"
+nav_feature_1_desc: "Every clone at a predictable path."
+nav_feature_2_title: "Smart syncing"
+nav_feature_2_desc: "Skips the pull when nothing changed."
+nav_feature_3_title: "Mirroring"
+nav_feature_3_desc: "Push the tree to other Git hosts."
+nav_feature_4_title: "MCP server"
+nav_feature_4_desc: "Your local clones, read-only, for agents."
+nav_use_case_1_title: "Hundreds of repositories"
+nav_use_case_1_desc: "One command for every clone you own."
+nav_use_case_2_title: "Coding agents"
+nav_use_case_2_desc: "Search code across every repository."
+nav_use_case_3_title: "Moving between hosts"
+nav_use_case_3_desc: "Keep a mirror wherever you need one."
+nav_use_case_4_title: "Unattended syncs"
+nav_use_case_4_desc: "Scheduled runs that never hang."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install, then clone and organise."
+nav_doc_2_title: "Command reference"
+nav_doc_2_desc: "Every subcommand and its flags."
+nav_doc_3_title: "Examples"
+nav_doc_3_desc: "Commands you can copy."
+nav_doc_4_title: "How it works"
+nav_doc_4_desc: "One run, step by step."
+footer_feature_1_label: "Organised layout"
+footer_feature_2_label: "Smart syncing"
+footer_feature_3_label: "Exec mode"
+footer_feature_4_label: "Mirroring"
+footer_feature_5_label: "MCP server"
+footer_feature_6_label: "Symbol lookup"
+footer_doc_1_label: "Command reference"
+footer_doc_2_label: "Examples"
+footer_doc_3_label: "How it works"
+footer_doc_4_label: "Performance"
+footer_tagline: "Sample content for the Fleet theme."
 ---
-## Commands
-
-| Command | Does |
+| Command | What it does |
 | :--- | :--- |
-| `corralctl clone <owner>` | Clone what is missing and pull what is stale, into the organised layout |
-| `corralctl plan <owner>` | Preview that reconciliation without touching disk |
-| `corralctl status` | Inventory local clones and their state |
-| `corralctl doctor <dir>` | Audit workspace hygiene, worktrees, disk budget and Finder tags |
-| `corralctl prune <owner>` | Remove clones no longer upstream, refusing any with unpublished work |
-| `corralctl adopt <dir>` | Find untracked local repositories and link them to a forge |
-| `corralctl exec "<cmd>"` | Run a command across every clone |
-| `corralctl sync --to <forge>` | Mirror the organised tree to other forges |
-| `corralctl profile <name>` | Run a saved multi-owner profile |
-| `corralctl mcp` | Serve the workspace to AI agents |
+| `clone <account>` | Clones every repository of an account |
+| `sync` | Clones what is missing and pulls what is stale |
+| `plan <account>` | Shows the next run without changing anything |
+| `exec -- <cmd>` | Runs a command in every clone |
+| `mirror <host>` | Pushes the tree to another Git host |
+| `find <symbol>` | Searches the declaration index |
+| `prune` | Removes orphaned clones with no unpublished work |
+| `mcp` | Starts the MCP server |
 
-`corralctl <owner>` on its own is the same as `corralctl clone <owner>`.
+## Common flags
 
-## Flags that change a run
-
-| Flag | Default | Effect |
-| :--- | :--- | :--- |
-| `--base-dir` | `$HOME/Code` | Root directory for clones |
-| `--concurrency`, `-c` | `1` | Number of workers |
-| `--dry-run`, `-n` | off | Show what would happen, change nothing |
-| `--protocol`, `-p` | `https` | Clone over `https` or `ssh` |
-| `--forge` | `github` | `gitlab`, `gitea`, `forgejo`, `codeberg` or `bitbucket` |
-| `--visibility` | `all` | `public` or `private` only |
-| `--languages` | | Comma-separated languages to include |
-| `--include-forks` | on | Include forks, under `Forks/` |
-| `--include-archived` | on | Include archived repositories |
-| `--no-sync` / `--force-sync` | off | Never pull, or always pull |
-| `--interactive`, `-i` | off | Pick repositories in the terminal dashboard |
-| `--output` | `text` | `text`, `json` or `ndjson` |
-| `--log-level` | `info` | Diagnostics on stderr: `error`, `warn`, `info`, `debug` |
-
-Results go to stdout and diagnostics to stderr, so `--output json` stays
-pipeable however noisy the run.
-
-## Credentials
-
-GitHub uses an explicit token, then `GITHUB_TOKEN`, then the `gh` CLI. Other
-forges read `GITLAB_TOKEN`, `GITEA_TOKEN`, `FORGEJO_TOKEN`,
-`CODEBERG_TOKEN` or `BITBUCKET_TOKEN`, each also accepted with a `CORRAL_`
-prefix.
-
-## Multi-owner profiles
-
-Profiles live in `~/.config/corral/config.json` and run with
-`corralctl profile <name>`. A profile sets its owners, base directory,
-concurrency and, if needed, its own forge, so one config covers owners on
-several hosts.
-
-## Full documentation
-
-- **User manual:** [doc.corrallib.com](https://doc.corrallib.com/)
-- **Man pages:** `man corralctl`, and one per subcommand such as `man corralctl-mcp`
-- **Go package reference:** [pkg.go.dev](https://pkg.go.dev/github.com/sebastienrousseau/corralctl)
-- **Source and README:** [GitHub](https://github.com/sebastienrousseau/corralctl)
+`--lang`, `--visibility`, `--dry-run`, `--jobs` and `--log-level` work with
+every command that touches clones.

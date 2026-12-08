@@ -1,88 +1,118 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Serveur MCP pour les agents de code IA | Corral"
-description: "corralctl mcp sert vos clones locaux à Claude Code, Cursor, Cline et aux autres clients MCP : en lecture seule par défaut, confiné à une seule racine, avec une recherche de symboles et de code inter-dépôts."
-keywords: "corralctl mcp, serveur MCP pour dépôts git, espace de travail model context protocol, dépôts mcp claude code, recherche de code inter-dépôts"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Serveur MCP | Fleet"
+description: "Le serveur MCP de l'outil d'exemple : vos clones locaux, servis en lecture seule aux agents de code."
+keywords: "serveur mcp, agent de code, dépôts locaux, lecture seule"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "mcp-server"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Serveur MCP"
-headline: "Votre espace de travail local, servi aux agents de code IA"
-lead: "corralctl mcp donne à un agent accès à chaque clone de la machine pour y chercher et lire, sans contacter l'API GitHub et sans rien écrire, sauf si vous l'autorisez."
+headline: "Votre espace de travail local, servi aux agents de code"
+lead: "fleet mcp donne à un agent tous les clones de la machine à chercher et lire, sans rien écrire sauf si vous l'autorisez."
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Que fait le serveur MCP ?
-
-`corralctl mcp` est un serveur Model Context Protocol qui porte sur les
-dépôts que corralctl a clonés. Là où le serveur MCP d'une forge couvre l'API
-distante (tickets, pull requests, recherche), corralctl couvre les copies
-locales, rangées par visibilité et par langage. **Dans son mode par défaut en
-lecture seule, il n'effectue aucun appel réseau.**
-
-## Quels outils propose-t-il ?
-
-Neuf outils en lecture seule :
-
-| Outil | Répond à |
-| :--- | :--- |
-| `corral_list_repos` | Les clones locaux filtrés par visibilité, langage, nom ou état de synchronisation |
-| `corral_find_repo` | Un clone à partir d'un nom approximatif, ou les candidats |
-| `corral_get_repo_metadata` | Les métadonnées complètes d'un clone, y compris sa branche |
-| `corral_status_summary` | Les décomptes par visibilité et par langage |
-| `corral_workspace_index` | L'espace de travail entier en un seul appel structuré |
-| `corral_find_symbol` | Où un symbole est déclaré, parmi tous les clones |
-| `corral_search_code` | Où un texte apparaît, parmi tous les clones |
-| `corral_repo_overview` | La structure d'un dépôt en un seul appel |
-| `corral_discover_repos` | Les dépôts sur le disque que corralctl ne gère pas encore |
-
-Avec `--enable-mutations`, quatre de plus : `corral_sync_repo`,
-`corral_clone_repo`, `corral_adopt_repo` et, uniquement si
-`--enable-destructive-mutations` est aussi passé, `corral_delete_repo`.
-
-## Comment l'ajouter à Claude Code ou à Cursor ?
-
-Claude Code :
+## Le démarrer
 
 ```bash
-claude mcp add corral -- corralctl mcp
+fleet mcp
 ```
 
-Cursor ou Cline, dans `mcp.json` :
+Indiquez cette commande à votre client MCP. Il parle MCP sur l'entrée et
+la sortie standard.
 
-```json
-{
-  "mcpServers": {
-    "corral": { "command": "corralctl", "args": ["mcp"] }
-  }
-}
-```
+## Ce qu'il sait faire
 
-Une image de conteneur, `ghcr.io/sebastienrousseau/corralctl`, exécute le
-même serveur sur un montage en lecture seule de votre espace de travail ; le
-[README](https://github.com/sebastienrousseau/corralctl#install) en donne la
-configuration.
+| Outil | Accès |
+| :--- | :--- |
+| `list_repositories` | lecture |
+| `find_symbol` | lecture |
+| `search_text` | lecture |
+| `read_file` | lecture |
+| `sync_repository` | écriture, sur option |
 
-## Qu'est-ce qui empêche un agent de faire des dégâts ?
+## Ce qu'il ne fera pas
 
-- **Lecture seule par défaut.** Les écritures exigent `--enable-mutations` ;
-  la suppression exige une seconde option.
-- **La suppression échoue en mode fermé.** Un clone contenant du travail non
-  validé, non poussé, remisé, dans un sous-module ou ignoré par git est
-  refusé, et le motif est consigné dans le journal d'audit.
-- **Une personne approuve chaque suppression** via l'élicitation MCP, sauf si
-  vous passez `--no-confirm-deletes` pour un espace de travail que vous
-  acceptez de perdre.
-- **Chemins confinés.** Les accès aux fichiers résolvent les liens
-  symboliques et bloquent `..`, si bien qu'un agent ne peut pas lire en
-  dehors de la racine.
-- **Audité.** Chaque mutation écrit un enregistrement d'intention avant de
-  s'exécuter et un enregistrement d'achèvement après, dans
-  `~/.local/state/corral/mutations.log`.
-- **Local par défaut.** Le transport standard est stdio. Les transports HTTP
-  n'écoutent que sur l'interface de bouclage et refusent `0.0.0.0`, sauf si
-  vous passez `--allow-remote`.
+Il ne fait aucun appel réseau dans son mode par défaut en lecture seule,
+et son outil de suppression refuse tout clone contenant du travail non
+publié.

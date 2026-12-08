@@ -1,137 +1,107 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Corral comparé à ghorg, ghq, mani, gita, git-xargs et multi-gitter | Corral"
-description: "Comment corralctl se compare à ghorg, ghq, mani, gita, git-xargs et multi-gitter : ce que fait chaque outil, sa licence et sa dernière version, et quand chacun est le meilleur choix."
-keywords: "corralctl vs ghorg, alternative à ghorg, alternative à ghq, mani vs gita, outils pour cloner tous les dépôts, comparatif d'outils multi-dépôts"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Comparer | Fleet"
+description: "Comment l'outil d'exemple se compare à d'autres types d'outils multi-dépôts."
+keywords: "comparer les outils multi-dépôts"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "compare"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Comparatif"
-headline: "Corral comparé à d'autres outils multi-dépôts"
-lead: "Six outils libres travaillent sur de nombreux dépôts. Ils ne font pas le même travail, et pour certaines tâches un autre outil est le meilleur choix. Les faits ci-dessous proviennent du README et de la page GitHub de chaque projet, consultés le 25 octobre 2026."
+eyebrow: "Comparer"
+headline: "Comparé à d'autres types d'outils"
+lead: "Des outils différents font des tâches différentes. Ce tableau compare des catégories, pas des produits."
 nav_compare: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Les faits essentiels sur corralctl
+| | Cet outil | Option A : un lanceur sur liste de dépôts | Option B : un outil de build de monodépôt |
+| :--- | :--- | :--- | :--- |
+| Découvre les dépôts d'un hébergeur | Oui | Non, vous les listez | Non |
+| Arborescence locale ordonnée | Oui | Non | Un seul dépôt |
+| Lance une commande dans chaque clone | Oui | Oui | Par projet |
+| Sert les clones aux agents de code | Oui | Non | Non |
+| Changement atomique entre dépôts | Non | Non | Oui |
 
-| Champ | Valeur |
-| :--- | :--- |
-| Dépôt | [sebastienrousseau/corralctl](https://github.com/sebastienrousseau/corralctl) |
-| Langage | Go, sans dépendance C |
-| Licence | GPL-3.0 |
-| Dernière version | 0.0.52, 13 octobre 2026 |
-| Forges listées | GitHub, GitLab, Gitea, Forgejo, Codeberg, Bitbucket |
-| Plateformes | macOS, Linux ; binaires Windows, moins testés |
-| Installation | mise, Homebrew, AUR, Nix, `go install`, `.deb`/`.rpm` |
-| Serveur MCP | Oui, en lecture seule par défaut |
-| Étoiles GitHub | 1 (un projet jeune ; les autres ci-dessous sont bien plus établis) |
+## Lequel choisir ?
 
-## Les outils côte à côte
-
-| Outil | Ce qu'il fait |
-| :--- | :--- |
-| [corralctl](https://github.com/sebastienrousseau/corralctl) | Clone tous les dépôts d'un propriétaire dans une arborescence ordonnée, la tient synchronisée, la réplique vers d'autres forges et la sert via MCP |
-| [ghorg](https://github.com/gabrie30/ghorg) | Clone ou sauvegarde tous les dépôts d'une organisation ou d'un utilisateur dans un seul répertoire |
-| [ghq](https://github.com/x-motemen/ghq) | Clone des dépôts un par un dans une arborescence `host/user/project` |
-| [mani](https://github.com/alajmo/mani) | Exécute des tâches sur les dépôts listés dans un fichier `mani.yaml` |
-| [gita](https://github.com/nosarthur/gita) | Affiche côte à côte l'état de nombreux dépôts et y exécute des commandes git |
-| [git-xargs](https://github.com/gruntwork-io/git-xargs) | Applique la même modification à de nombreux dépôts GitHub et ouvre des pull requests |
-| [multi-gitter](https://github.com/lindell/multi-gitter) | Exécute un script dans de nombreux dépôts et ouvre des pull requests avec le résultat |
-
-| Outil | Langage | Licence | Dernière version | Étoiles |
-| :--- | :--- | :--- | :--- | ---: |
-| corralctl | Go | GPL-3.0 | 0.0.52, 2026-10-13 | 1 |
-| ghorg | Go | Apache-2.0 | 1.11.16, 2026-10-03 | 2 161 |
-| ghq | Go | MIT | 1.11.2, 2026-09-29 | 3 798 |
-| mani | Go | MIT | 0.32.1, 2026-05-15 | 783 |
-| gita | Python | MIT | aucune sur GitHub | 1 956 |
-| git-xargs | Go | Apache-2.0 | 0.1.16, 2025-03-13 | 1 135 |
-| multi-gitter | Go | Apache-2.0 | 0.64.0, 2026-10-22 | 1 247 |
-
-Les étoiles sont le décompte de GitHub au 25 octobre 2026.
-
-## corralctl ou ghorg ?
-
-Tous deux listent les dépôts d'un propriétaire sur une forge et les clonent
-tous, et tous deux sont écrits en Go. Ils diffèrent par ce qu'ils protègent
-et par ce qu'ils ajoutent :
-
-- **Travail local.** Relancer un clonage ghorg exécute `git pull` et
-  `git clean` sur les dépôts déjà présents, de sorte que les modifications
-  locales dans son répertoire sont écrasées, sauf si vous passez
-  `--no-clean` ; sa commande distincte `ghorg pull` ignore tout dépôt
-  comportant des modifications locales. L'exécution normale de corralctl
-  fait un pull avec `--rebase --autostash`, uniquement lorsque la forge
-  signale un nouveau push, et son prune refuse tout clone contenant du
-  travail non publié.
-- **Sauvegardes.** L'option `--backup` de ghorg produit des copies
-  `git clone --mirror` et peut inclure les wikis. corralctl clone des copies
-  de travail et n'est pas un outil de sauvegarde : **pour les sauvegardes,
-  choisissez ghorg.**
-- **Forges.** ghorg couvre toutes les forges que couvre corralctl (GitHub,
-  GitLab, Bitbucket, Gitea, ainsi que Codeberg et Forgejo auto-hébergé via
-  son backend Gitea) et aussi Sourcehut, ce que corralctl ne fait pas.
-- **Arborescence.** ghorg place les dépôts d'une organisation dans un seul
-  répertoire. corralctl les répartit entre Public, Private et Forks, puis par
-  langage, et ajoute des tags Finder sur macOS.
-- **Au-delà du clonage.** corralctl réplique l'arborescence vers d'autres
-  forges et la sert aux agents IA via MCP. ghorg peut être déclenché par cron
-  ou par son propre serveur HTTP et suit des métriques de clonage dans le
-  temps.
-
-## corralctl ou ghq ?
-
-ghq clone un dépôt à la fois, par URL, dans une arborescence nommée d'après
-l'hôte, l'utilisateur et le projet, et prend en charge Mercurial et
-Subversion en plus de git. Son README ne décrit aucune commande qui liste les
-dépôts d'un propriétaire sur une forge. **Choisissez ghq** pour cloner des
-dépôts un par un dans une arborescence calquée sur les URL, ou si vous
-utilisez d'autres systèmes de gestion de versions que git ; choisissez
-corralctl pour récupérer tout ce que possède un propriétaire en une seule
-exécution.
-
-## corralctl ou mani et gita ?
-
-mani et gita gèrent des dépôts que vous avez déjà : mani exécute des tâches
-définies dans un `mani.yaml`, et son `mani sync` clone les dépôts que ce
-fichier liste ; gita affiche côte à côte la branche et l'état de nombreux
-dépôts et y exécute des commandes git. La commande `exec` de corralctl
-exécute une commande dans chaque clone et `status` en dresse l'inventaire,
-mais il n'a pas de fichier de tâches comme celui de mani. **Choisissez mani
-ou gita** pour le travail quotidien sur un ensemble fixe de dépôts, et
-corralctl pour constituer et entretenir cet ensemble à partir d'une forge.
-Ils peuvent être utilisés ensemble.
-
-## corralctl ou git-xargs et multi-gitter ?
-
-Ces deux outils apportent des modifications : ils exécutent un script dans
-de nombreux dépôts et ouvrent une pull request avec le résultat (git-xargs
-sur GitHub ; multi-gitter sur GitHub, GitLab, Gitea et Bitbucket). corralctl
-n'ouvre pas de pull requests. **Choisissez-les** pour déployer la même
-modification sur de nombreux dépôts.
-
-## Que fait corralctl seul ?
-
-Parmi les sept README consultés pour cette page, seul celui de corralctl
-décrit :
-
-- un **serveur MCP** qui donne aux agents de code IA accès à chaque clone
-  local, avec une recherche de symboles et de code inter-dépôts ;
-- la **réplication** de l'arborescence ordonnée vers d'autres forges, avec
-  création des dépôts de destination à la visibilité correspondante.
-  (L'option `--backup` de ghorg produit des copies locales
-  `git clone --mirror` ; elle ne pousse pas vers une autre forge.)
-
-## Comment ce comparatif a été établi
-
-La description, la licence, la dernière version et le nombre d'étoiles de
-chaque outil proviennent de son dépôt GitHub ; ses capacités proviennent de
-son README. Lorsqu'un README ne mentionne pas une capacité, cette page
-indique que le README ne la cite pas, plutôt que d'affirmer que l'outil en
-est dépourvu. Vous avez repéré une erreur ou une information dépassée ?
-[Dites-le-nous](/contact/).
+Si votre code vit dans un seul dépôt, prenez l'option B. Si vous avez une
+courte liste fixe de dépôts, l'option A est plus simple.

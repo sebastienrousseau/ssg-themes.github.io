@@ -1,111 +1,120 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Fonctionnalités : arborescence, synchronisation intelligente, exec, réplication et recherche de symboles | Corral"
-description: "Ce que fait corralctl : une arborescence ordonnée Public/Private/Forks avec tags Finder, une synchronisation intelligente qui ignore les clones inchangés, un exec parallèle, la réplication vers d'autres forges, et la recherche de symboles inter-dépôts."
-keywords: "fonctionnalités corralctl, synchronisation git intelligente, git exec sur tous les dépôts, réplication entre forges git, recherche de symboles inter-dépôts"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Fonctionnalités | Fleet"
+description: "Ce que fait l'outil d'exemple : une arborescence ordonnée, une synchronisation intelligente, le mode exec, la réplication et la recherche de symboles inter-dépôts."
+keywords: "arborescence git ordonnée, synchronisation intelligente, git exec sur tous les dépôts, réplication, recherche de symboles"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "features"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Fonctionnalités"
-headline: "Six choses que corralctl fait pour vos dépôts"
-lead: "Chaque section explique ce que fait la fonctionnalité, la commande qui la lance et ses limites. Le serveur MCP a sa propre page."
+headline: "Cinq choses que l'outil fait pour vos dépôts"
+lead: "Chaque section explique la fonctionnalité, la commande qui la lance et ses limites. Le serveur MCP a sa propre page."
 nav_features: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-
 <h2 id="organised-layout">Arborescence ordonnée</h2>
 
-**corralctl place chaque clone à un chemin prévisible :**
-`Collection/Bucket/Name`. La collection est `Public`, `Private` ou `Forks` ; le
-bucket est un nom d'écosystème lisible dans le Finder, comme `Go`, `Rust`,
-`Python` ou `Web`. Les dépôts sans langage principal vont dans `Other`, et les
-dépôts `.github.io` vont toujours dans `Web`.
-
-```text
-~/Code/
-├── Public/
-│   ├── Go/corral/
-│   └── Web/project.github.io/
-├── Private/Python/internal-tool/
-└── Forks/Rust/upstream-project/
-```
-
-Les arborescences plates existantes sont migrées vers cette structure et les
-dossiers vides laissés derrière sont supprimés. Si un chemin fixe compte pour
-vous, `--layout` accepte un modèle construit à partir des variables `.Owner`,
-`.Name`, `.Collection`, `.Bucket`, `.Language` et `.Visibility`.
-
-Sur macOS, corralctl écrit aussi des tags Finder natifs (couleurs de cycle de
-vie, plus des métadonnées de visibilité, d'écosystème, de propriétaire, de
-fork, d'archivage, de modèle et de miroir) sans remplacer les tags que vous
-avez ajoutés vous-même. Désactivez-les avec `--finder-tags=false`.
+`fleet clone` place chaque dépôt sous `Public/`, `Private/` ou `Forks/`,
+puis sous son langage principal : un dépôt est toujours au même chemin.
 
 <h2 id="smart-syncing">Synchronisation intelligente</h2>
 
-**corralctl évite `git pull` quand rien de nouveau n'a été poussé.** À côté
-du dossier `.git/` de chaque clone, il conserve un fichier annexe
-`.corral-state.json` qui enregistre l'horodatage `pushed_at` de la forge.
-Lorsque la forge renvoie la même valeur à l'exécution suivante, le pull est
-entièrement évité. Le README du projet chiffre le gain à un facteur de 10 à
-50 sur les synchronisations.
-
-- `--force-sync` fait un pull sur chaque clone quoi qu'il arrive.
-- `--no-sync` clone ce qui manque et ne met rien à jour.
+Un petit fichier dans chaque clone garde le dernier push signalé par
+l'hébergeur. Quand rien de nouveau n'a été poussé, `fleet sync` évite le
+pull.
 
 <h2 id="exec-mode">Mode exec</h2>
 
-**`corralctl exec` exécute une commande shell dans chaque clone en
-parallèle.** Restreignez-la avec les mêmes filtres que pour le clonage :
+`fleet exec -- git status` lance une commande dans chaque clone, en
+parallèle, filtrés avec `--lang` ou `--visibility`.
 
-```bash
-corralctl exec "git status -s" --languages go,rust --visibility private
-```
+<h2 id="mirroring">Réplication</h2>
 
-<h2 id="mirror-to-other-forges">Réplication vers d'autres forges</h2>
+`fleet mirror` pousse l'arborescence vers un autre hébergeur Git, en
+gardant la visibilité de chaque dépôt. Il ne force jamais une branche.
 
-**`corralctl sync` pousse l'arborescence ordonnée vers d'autres forges.** Pour
-chaque dépôt et chaque destination, il crée le dépôt distant si nécessaire,
-avec la visibilité qu'indique son dossier (`Public/` ou `Private/`), puis
-pousse toutes les branches et tous les tags en un seul aller-retour.
+<h2 id="symbol-lookup">Recherche de symboles inter-dépôts</h2>
 
-```bash
-corralctl sync --to gitlab --to gitea@https://git.example.com --dry-run
-```
-
-Les branches ne sont jamais poussées en force : une destination qui a divergé
-est refusée et signalée. Deux dépôts locaux portant le même nom, un push vers
-l'origine même d'un dépôt, et une destination de visibilité opposée sont tous
-refusés plutôt que devinés. Les résultats sont fournis en texte, JSON ou
-NDJSON, et le code de sortie est non nul si un dépôt a échoué.
-
-## Sélection interactive
-
-**`corralctl -i <owner>` ouvre un tableau de bord dans le terminal** pour
-rechercher, trier et choisir les dépôts à cloner avant toute exécution.
-Espace sélectionne ou désélectionne un dépôt, `/` passe en mode commande
-(`/sort language`, `/all`, `/none`), et Entrée lance l'exécution.
-
-<h2 id="cross-repository-symbol-lookup">Recherche de symboles inter-dépôts</h2>
-
-**corralctl indique où un élément est déclaré parmi tous les clones de la
-machine,** et pas seulement dans le dépôt ouvert dans un éditeur. Via le
-[serveur MCP](/mcp-server/), `corral_find_symbol` renvoie le dépôt, le
-fichier, la ligne et la nature d'une déclaration ; `corral_search_code`
-trouve où un texte est écrit ; `corral_repo_overview` résume un dépôt en un
-seul appel.
-
-- **Langages indexés :** Go, Python, TypeScript, JavaScript et Rust. Le Go
-  est analysé avec le propre parseur du compilateur Go ; les autres avec un
-  analyseur ligne par ligne qui ignore les commentaires et le contenu des
-  chaînes.
-- **Mesuré :** sur un espace de travail réel de 187 dépôts, une recherche
-  inter-dépôts est passée de 6,9 s à 1,3 s, principalement grâce à la
-  recherche en parallèle dans les dépôts et, pour le reste, grâce à un cache
-  de symboles.
-- **Limites :** il ne résout pas les types, ne trouve pas les références et
-  ne renomme pas. Un serveur de langage le fait, un projet à la fois.
+`fleet find` cherche dans un index local des déclarations de tous les
+clones, et le même index sert le [serveur MCP](/mcp-server/).

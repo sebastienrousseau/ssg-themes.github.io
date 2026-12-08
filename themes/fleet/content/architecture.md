@@ -1,52 +1,101 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "How corralctl works: from forge API to worker pool | Corral"
-description: "What happens in one corralctl run: the git pre-flight, authentication, concurrent paginated listing, layout rendering, the worker pool, smart-sync decisions and the state sidecar."
-keywords: "corralctl architecture, how corralctl works, git clone worker pool, smart sync pushed_at"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "How it works | Fleet"
+description: "What happens in one run of the sample tool, step by step."
+keywords: "architecture, how it works, worker pool"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "architecture"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "How it works"
-headline: "What happens in one corralctl run"
-lead: "A run is a fixed sequence of steps, and each one can be seen with --dry-run or --log-level debug."
+headline: "What happens in one run"
+lead: "A run is a fixed sequence of steps, and each one can be seen with --dry-run."
 nav_docs: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "A command-line tool and MCP server that clones repositories from many Git hosts into one organised local layout and keeps them in sync."
+repo_label: "Source code"
+docs_label: "User manual"
+nav_feature_1_title: "Organised layout"
+nav_feature_1_desc: "Every clone at a predictable path."
+nav_feature_2_title: "Smart syncing"
+nav_feature_2_desc: "Skips the pull when nothing changed."
+nav_feature_3_title: "Mirroring"
+nav_feature_3_desc: "Push the tree to other Git hosts."
+nav_feature_4_title: "MCP server"
+nav_feature_4_desc: "Your local clones, read-only, for agents."
+nav_use_case_1_title: "Hundreds of repositories"
+nav_use_case_1_desc: "One command for every clone you own."
+nav_use_case_2_title: "Coding agents"
+nav_use_case_2_desc: "Search code across every repository."
+nav_use_case_3_title: "Moving between hosts"
+nav_use_case_3_desc: "Keep a mirror wherever you need one."
+nav_use_case_4_title: "Unattended syncs"
+nav_use_case_4_desc: "Scheduled runs that never hang."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install, then clone and organise."
+nav_doc_2_title: "Command reference"
+nav_doc_2_desc: "Every subcommand and its flags."
+nav_doc_3_title: "Examples"
+nav_doc_3_desc: "Commands you can copy."
+nav_doc_4_title: "How it works"
+nav_doc_4_desc: "One run, step by step."
+footer_feature_1_label: "Organised layout"
+footer_feature_2_label: "Smart syncing"
+footer_feature_3_label: "Exec mode"
+footer_feature_4_label: "Mirroring"
+footer_feature_5_label: "MCP server"
+footer_feature_6_label: "Symbol lookup"
+footer_doc_1_label: "Command reference"
+footer_doc_2_label: "Examples"
+footer_doc_3_label: "How it works"
+footer_doc_4_label: "Performance"
+footer_tagline: "Sample content for the Fleet theme."
 ---
-## The steps of a run
-
-1. **Pre-flight.** corralctl checks that `git` is on `PATH` and stops with a
-   clear error if not.
-2. **Authenticate.** It resolves credentials: an explicit token, the
-   environment, or the `gh` CLI.
-3. **List repositories.** It fetches the first page from the forge API, and
-   if there are more, fetches the rest concurrently, up to five pages at once.
-4. **Filter and select.** Visibility, language, fork and archive filters
-   apply; with `-i`, you pick in the terminal dashboard.
-5. **Render paths.** The layout template turns each repository into its
-   `Collection/Bucket/Name` path.
-6. **Dispatch to workers.** A pool of `--concurrency` workers takes each
-   repository and decides: clone it, skip it, or sync it.
-7. **Smart sync.** For an existing clone, the worker compares the forge's
-   `pushed_at` with the value stored in `.corral-state.json`, and runs
-   `git pull --rebase --autostash` only if it advanced.
-8. **Record and clean up.** Each worker stamps the sidecar file; at the end,
-   empty folders left from an older flat layout are removed, and with
-   `--orphans`, clones that no longer exist upstream are reported.
-
-## Why it is a single static binary
-
-corralctl is written in Go with no C dependencies (`CGO_ENABLED=0`), so a
-release binary carries no libc coupling and runs as one file. The same
-binary is the CLI, the terminal dashboard and the MCP server.
-
-## Where to read more
-
-The design decisions are recorded as architecture decision records in the
-[repository](https://github.com/sebastienrousseau/corralctl/tree/main/docs/adr),
-and [docs/ARCHITECTURE.md](https://github.com/sebastienrousseau/corralctl/blob/main/docs/ARCHITECTURE.md)
-covers the packages.
+1. **List.** Ask each Git host's API for the account's repositories.
+2. **Plan.** Compare each one with the local clone and its last known push.
+3. **Work.** A pool of workers clones or pulls only what changed.
+4. **Index.** Update the declaration index used by `find` and the MCP
+   server.
+5. **Report.** Print a summary and exit non-zero if anything failed.

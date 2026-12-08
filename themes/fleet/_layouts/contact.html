@@ -14,10 +14,10 @@
     <div class="prose">{{!content}}</div>
 
     <!--
-      Posts to corrallib.com's Formspree endpoint; base.html allows that
-      origin in the form-action policy.
+      Posts to the endpoint in front matter (form_action); base.html
+      allows its origin (form_origin) in the form-action policy.
     -->
-    <form class="stack" action="https://formspree.io/f/mqazkbye" method="post">
+    <form class="stack" action="{{form_action}}" method="post">
       <div class="field">
         <label for="cf-name">Your name</label>
         <input id="cf-name" name="name" type="text" autocomplete="name" required />

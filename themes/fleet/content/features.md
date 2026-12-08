@@ -1,106 +1,119 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Features: layout, smart syncing, exec, mirroring and symbol lookup | Corral"
-description: "What corralctl does: an organised Public/Private/Forks layout with Finder tags, smart syncing that skips unchanged clones, concurrent exec, mirroring to other forges, and cross-repository symbol lookup."
-keywords: "corralctl features, smart sync git, git exec all repositories, mirror git forges, cross-repository symbol search"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Features | Fleet"
+description: "What the sample tool does: an organised layout, smart syncing, exec mode, mirroring and cross-repository symbol lookup."
+keywords: "organised git layout, smart sync, git exec across repositories, mirroring, symbol lookup"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "features"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Features"
-headline: "Six things corralctl does for your repositories"
-lead: "Each section answers what the feature does, the command that runs it and where it stops. The MCP server has a page of its own."
+headline: "Five things the tool does for your repositories"
+lead: "Each section says what the feature does, the command that runs it and its limits. The MCP server has its own page."
 nav_features: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "A command-line tool and MCP server that clones repositories from many Git hosts into one organised local layout and keeps them in sync."
+repo_label: "Source code"
+docs_label: "User manual"
+nav_feature_1_title: "Organised layout"
+nav_feature_1_desc: "Every clone at a predictable path."
+nav_feature_2_title: "Smart syncing"
+nav_feature_2_desc: "Skips the pull when nothing changed."
+nav_feature_3_title: "Mirroring"
+nav_feature_3_desc: "Push the tree to other Git hosts."
+nav_feature_4_title: "MCP server"
+nav_feature_4_desc: "Your local clones, read-only, for agents."
+nav_use_case_1_title: "Hundreds of repositories"
+nav_use_case_1_desc: "One command for every clone you own."
+nav_use_case_2_title: "Coding agents"
+nav_use_case_2_desc: "Search code across every repository."
+nav_use_case_3_title: "Moving between hosts"
+nav_use_case_3_desc: "Keep a mirror wherever you need one."
+nav_use_case_4_title: "Unattended syncs"
+nav_use_case_4_desc: "Scheduled runs that never hang."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install, then clone and organise."
+nav_doc_2_title: "Command reference"
+nav_doc_2_desc: "Every subcommand and its flags."
+nav_doc_3_title: "Examples"
+nav_doc_3_desc: "Commands you can copy."
+nav_doc_4_title: "How it works"
+nav_doc_4_desc: "One run, step by step."
+footer_feature_1_label: "Organised layout"
+footer_feature_2_label: "Smart syncing"
+footer_feature_3_label: "Exec mode"
+footer_feature_4_label: "Mirroring"
+footer_feature_5_label: "MCP server"
+footer_feature_6_label: "Symbol lookup"
+footer_doc_1_label: "Command reference"
+footer_doc_2_label: "Examples"
+footer_doc_3_label: "How it works"
+footer_doc_4_label: "Performance"
+footer_tagline: "Sample content for the Fleet theme."
 ---
-## Organised layout
+<h2 id="organised-layout">Organised layout</h2>
 
-**corralctl puts every clone at a predictable path:**
-`Collection/Bucket/Name`. The collection is `Public`, `Private` or `Forks`; the
-bucket is a Finder-friendly ecosystem name such as `Go`, `Rust`, `Python` or
-`Web`. Repositories with no primary language go to `Other`, and
-`.github.io` repositories always go to `Web`.
+`fleet clone` puts each repository under `Public/`, `Private/` or `Forks/`,
+then under its main language, so a repository is always at the same path.
 
-```text
-~/Code/
-├── Public/
-│   ├── Go/corral/
-│   └── Web/project.github.io/
-├── Private/Python/internal-tool/
-└── Forks/Rust/upstream-project/
-```
+<h2 id="smart-syncing">Smart syncing</h2>
 
-Existing flat layouts are migrated into this structure and the empty folders
-left behind are removed. If a fixed path matters to you, `--layout` takes a
-template built from the placeholders `.Owner`, `.Name`, `.Collection`,
-`.Bucket`, `.Language` and `.Visibility`.
+A small file in each clone records the last push the host reported. When
+nothing new was pushed, `fleet sync` skips the pull.
 
-On macOS, corralctl also writes native Finder tags (lifecycle colours plus
-visibility, ecosystem, owner, fork, archive, template and mirror metadata)
-without replacing tags you added yourself. Turn it off with
-`--finder-tags=false`.
+<h2 id="exec-mode">Exec mode</h2>
 
-## Smart syncing
+`fleet exec -- git status` runs one command in every clone, in parallel,
+filtered with `--lang` or `--visibility`.
 
-**corralctl skips `git pull` when nothing new was pushed.** Next to each
-clone's `.git/` folder it keeps a `.corral-state.json` sidecar recording the
-forge's `pushed_at` time. When the forge reports the same value on the next
-run, the pull is skipped entirely. The project's README puts the saving at
-10 to 50 times on syncs.
+<h2 id="mirroring">Mirroring</h2>
 
-- `--force-sync` pulls every clone regardless.
-- `--no-sync` clones what is missing and updates nothing.
+`fleet mirror` pushes the organised tree to another Git host, keeping each
+repository's visibility. It never force-pushes a branch.
 
-## Exec mode
+<h2 id="symbol-lookup">Cross-repository symbol lookup</h2>
 
-**`corralctl exec` runs one shell command across every clone concurrently.**
-Narrow it with the same filters as cloning:
-
-```bash
-corralctl exec "git status -s" --languages go,rust --visibility private
-```
-
-## Mirror to other forges
-
-**`corralctl sync` pushes the organised tree out to other forges.** For each
-repository and destination it creates the remote repository if needed, with
-the visibility its folder says (`Public/` or `Private/`), then pushes every
-branch and tag in one round trip.
-
-```bash
-corralctl sync --to gitlab --to gitea@https://git.example.com --dry-run
-```
-
-Branches are never force-pushed: a destination that has moved on is refused
-and reported. Two local repositories with the same name, a push back to a
-repository's own origin, and a destination with the other visibility are all
-refused rather than guessed at. Results come as text, JSON or NDJSON, and the
-exit code is non-zero if any repository failed.
-
-## Interactive selection
-
-**`corralctl -i <owner>` opens a terminal dashboard** to search, sort and pick
-the repositories to clone before anything runs. Space toggles a repository,
-`/` enters command mode (`/sort language`, `/all`, `/none`), and Enter starts
-the run.
-
-## Cross-repository symbol lookup
-
-**corralctl answers where something is declared across every clone on the
-machine,** not only in the repository an editor has open. Through the
-[MCP server](/mcp-server/), `corral_find_symbol` returns the repository, file,
-line and kind of a declaration; `corral_search_code` finds where text is
-written; `corral_repo_overview` summarises one repository in a single call.
-
-- **Indexed languages:** Go, Python, TypeScript, JavaScript and Rust. Go is
-  parsed with the Go compiler's own parser; the others with a line scanner
-  that ignores comments and string contents.
-- **Measured:** on a real 187-repository workspace, a cross-repository
-  lookup went from 6.9 s to 1.3 s, mostly from searching repositories
-  concurrently and the rest from a symbol cache.
-- **Limits:** it does not resolve types, find references or rename. A
-  language server does that, one project at a time.
+`fleet find` searches a local index of declarations across every clone,
+and the same index backs the [MCP server](/mcp-server/).

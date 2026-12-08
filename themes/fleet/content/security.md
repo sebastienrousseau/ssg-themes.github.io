@@ -1,74 +1,108 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Security: how corralctl protects your workspace and credentials | Corral"
-description: "corralctl's security model: credentials kept out of argv and .git/config, non-interactive git, deletions that refuse unpublished work, a sandboxed MCP server, and signed, reproducible releases."
-keywords: "corralctl security, git credentials safety, MCP server sandbox, cosign signed releases, SLSA provenance"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Security | Fleet"
+description: "The sample tool's security model: no deletion of unpublished work, tokens kept out of command lines, and how to report a vulnerability."
+keywords: "security model, tokens, report a vulnerability"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Security"
-headline: "Built to limit the damage a mistake can do"
-lead: "corralctl runs with your own credentials on your own machine, so its job is to keep a mistake small: in its commands, in its MCP server and in its releases."
+headline: "Built to refuse before it deletes"
+lead: "What the tool protects, and how to report a problem."
 nav_security: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "A command-line tool and MCP server that clones repositories from many Git hosts into one organised local layout and keeps them in sync."
+repo_label: "Source code"
+docs_label: "User manual"
+nav_feature_1_title: "Organised layout"
+nav_feature_1_desc: "Every clone at a predictable path."
+nav_feature_2_title: "Smart syncing"
+nav_feature_2_desc: "Skips the pull when nothing changed."
+nav_feature_3_title: "Mirroring"
+nav_feature_3_desc: "Push the tree to other Git hosts."
+nav_feature_4_title: "MCP server"
+nav_feature_4_desc: "Your local clones, read-only, for agents."
+nav_use_case_1_title: "Hundreds of repositories"
+nav_use_case_1_desc: "One command for every clone you own."
+nav_use_case_2_title: "Coding agents"
+nav_use_case_2_desc: "Search code across every repository."
+nav_use_case_3_title: "Moving between hosts"
+nav_use_case_3_desc: "Keep a mirror wherever you need one."
+nav_use_case_4_title: "Unattended syncs"
+nav_use_case_4_desc: "Scheduled runs that never hang."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install, then clone and organise."
+nav_doc_2_title: "Command reference"
+nav_doc_2_desc: "Every subcommand and its flags."
+nav_doc_3_title: "Examples"
+nav_doc_3_desc: "Commands you can copy."
+nav_doc_4_title: "How it works"
+nav_doc_4_desc: "One run, step by step."
+footer_feature_1_label: "Organised layout"
+footer_feature_2_label: "Smart syncing"
+footer_feature_3_label: "Exec mode"
+footer_feature_4_label: "Mirroring"
+footer_feature_5_label: "MCP server"
+footer_feature_6_label: "Symbol lookup"
+footer_doc_1_label: "Command reference"
+footer_doc_2_label: "Examples"
+footer_doc_3_label: "How it works"
+footer_doc_4_label: "Performance"
+footer_tagline: "Sample content for the Fleet theme."
 ---
-## How are my credentials handled?
+## Unpublished work is never deleted
 
-- **Never in `argv` or `.git/config`.** The GitHub token is passed to git as
-  an `http.extraheader` scoped to `https://github.com/`, so a submodule on
-  another host cannot see it.
-- **Never in logs.** Clone errors leave out their arguments, so a token
-  embedded in a URL cannot reach a log.
-- **Never prompted for.** Git always runs non-interactively, so an
-  unattended run fails instead of hanging on a password prompt.
+`prune` and the MCP delete tool refuse any clone with uncommitted,
+unpushed or stashed work.
 
-## Can corralctl delete my work?
+## Tokens stay out of sight
 
-Only clones that pass every check. `prune` and the MCP delete tool refuse any
-clone with working-tree changes, commits on a branch no remote has, stashes,
-local-only tags, gitignored files such as `.env` or local databases, or
-submodules with unpublished commits, and they name the reason for each
-refusal.
-
-## How is the MCP server contained?
-
-It is read-only by default, writes need `--enable-mutations`, deletion needs a
-second flag and a person's approval for each clone, and every path is checked
-against one sandbox root. The [MCP server page](/mcp-server/) has the detail.
-
-## How do I know a release is genuine?
-
-- Releases are signed with **keyless cosign**.
-- Each carries **SLSA build provenance** and a **CycloneDX SBOM**.
-- Builds use `-trimpath` and a commit-pinned timestamp, so two builds of the
-  same commit are byte-identical.
-- Every GitHub Action is pinned by commit SHA, and `govulncheck` runs on
-  every push.
-
-## Is it fuzz-tested?
-
-Yes, at the boundaries that parse input or resolve paths: layout evaluation,
-language normalisation, remote-URL parsing and the sandbox check. The fuzz
-targets run on every push. corralctl is not enrolled in OSS-Fuzz.
-
-## Who else has checked it?
-
-These results come from the services themselves, read on 25 October 2026:
-
-| Check | Result |
-| :--- | :--- |
-| [OpenSSF Best Practices](https://www.bestpractices.dev/projects/13455) | Passing badge |
-| [OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/corralctl) | 8.3 out of 10 |
-| [Official MCP Registry](https://registry.modelcontextprotocol.io/) | Listed as `io.github.sebastienrousseau/corral` |
-| [Glama MCP directory](https://glama.ai/mcp/servers/sebastienrousseau/corralctl) | Listed |
+Tokens are read from the environment and passed to Git through a
+credential helper, never on a command line or in a Git config file.
 
 ## How do I report a vulnerability?
 
-Privately, never in a public issue: follow
-[SECURITY.md](https://github.com/sebastienrousseau/corralctl/security/policy)
-in the repository. For this website, use [GitHub private reporting](https://github.com/sebastienrousseau/ssg-themes.github.io/security/advisories/new).
+Email security@example.com. Please do not open a public issue.

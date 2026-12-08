@@ -12,9 +12,9 @@
       </div>
     </div>
     <!--
-      Three cards, each a real behaviour of corralctl described in its README.
-      Decorative, so hidden from assistive technology: the same facts are in
-      the page text below.
+      Three decorative cards filled from front matter (mock_*).
+      Hidden from assistive technology: the page text below
+      carries the same facts.
     -->
     <div class="hero-stage" aria-hidden="true">
       <div class="hero-glow"></div>
@@ -22,16 +22,16 @@
         <div class="mock-row">
           <svg class="mock-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
         </div>
-        <p class="mock-label">Symbol lookup across 187 clones</p>
-        <strong class="mock-amount">1.3 s</strong>
+        <p class="mock-label">{{mock_1_label}}</p>
+        <strong class="mock-amount">{{mock_1_value}}</strong>
         <div class="mock-row">
-          <span class="mock-mono">corral_find_symbol</span>
-          <span class="mock-pill">was 6.9 s</span>
+          <span class="mock-mono">{{mock_1_code}}</span>
+          <span class="mock-pill">{{mock_1_tag}}</span>
         </div>
       </div>
       <div class="mock mock-growth">
-        <p class="mock-label mock-label-clay">Smart sync</p>
-        <strong class="mock-amount">Pull skipped <span class="mock-pill">pushed_at unchanged</span></strong>
+        <p class="mock-label mock-label-clay">{{mock_2_label}}</p>
+        <strong class="mock-amount">{{mock_2_value}} <span class="mock-pill">{{mock_2_value_tag}}</span></strong>
         <svg class="mock-chart" viewBox="0 0 300 95" preserveAspectRatio="none">
           <path d="M0 70 L 60 70 L 60 40 L 140 40 L 140 70 L 220 70 L 220 25 L 300 25" fill="none" stroke="#fb7185" stroke-width="3" stroke-linecap="round" />
         </svg>
@@ -39,9 +39,9 @@
       <div class="mock mock-phone">
         <span class="mock-notch"></span>
         <div class="mock-notice">
-          <p class="mock-notice-title">Prune refused</p>
-          <strong class="mock-notice-amount">Unpushed commits</strong>
-          <p class="mock-notice-meta">Public/Go/corral kept on disk</p>
+          <p class="mock-notice-title">{{mock_3_label}}</p>
+          <strong class="mock-notice-amount">{{mock_3_value}}</strong>
+          <p class="mock-notice-meta">{{mock_3_meta}}</p>
         </div>
       </div>
     </div>
@@ -51,14 +51,14 @@
 
 <section class="section section-partners" aria-labelledby="forges-heading">
   <div class="container">
-    <h2 class="section-label" id="forges-heading">Clones from six forges</h2>
+    <h2 class="section-label" id="forges-heading">{{partners_heading}}</h2>
     <ul class="partners">
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 3v18" /></svg><span>GitHub</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2" /><polyline points="2 17 12 22 22 17" /></svg><span>GitLab</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><line x1="3" y1="9" x2="21" y2="9" /></svg><span>Gitea</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></svg><span>Forgejo</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg><span>Codeberg</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" /></svg><span>Bitbucket</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M12 3v18" /></svg><span>{{partner_1}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2" /><polyline points="2 17 12 22 22 17" /></svg><span>{{partner_2}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" /><line x1="3" y1="9" x2="21" y2="9" /></svg><span>{{partner_3}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z" /></svg><span>{{partner_4}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg><span>{{partner_5}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" /></svg><span>{{partner_6}}</span></li>
     </ul>
   </div>
 </section>
@@ -67,45 +67,45 @@
   <div class="container stack">
     <div class="section-head">
       <p class="eyebrow">What it does</p>
-      <h2 id="features-heading">One binary for every repository on your machine</h2>
+      <h2 id="features-heading">{{feature_heading}}</h2>
       <p class="lead">Each card opens its section on the features page.</p>
     </div>
     <div class="grid grid-3">
       <article class="card">
         <span class="icon-badge badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z" /></svg></span>
-        <h3>Organised layout</h3>
-        <p>Clones land in Public/, Private/ and Forks/, then by language, so the same repository is always at the same path. On macOS each folder also gets Finder tags.</p>
-        <a class="card-link" href="{{site_path}}features/#organised-layout">How the layout works</a>
+        <h3>{{feature_1_title}}</h3>
+        <p>{{feature_1_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_1_path}}">{{feature_1_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="23 4 23 10 17 10" /><polyline points="1 20 1 14 7 14" /><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" /></svg></span>
-        <h3>Smart syncing</h3>
-        <p>A sidecar file records each clone's last known push. When the forge reports nothing new, corralctl skips the git pull entirely.</p>
-        <a class="card-link" href="{{site_path}}features/#smart-syncing">How smart syncing works</a>
+        <h3>{{feature_2_title}}</h3>
+        <p>{{feature_2_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_2_path}}">{{feature_2_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span>
-        <h3>Exec mode</h3>
-        <p>Run one shell command across every clone at once, narrowed by language or visibility: git status, a test run, an audit.</p>
-        <a class="card-link" href="{{site_path}}features/#exec-mode">How exec works</a>
+        <h3>{{feature_3_title}}</h3>
+        <p>{{feature_3_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_3_path}}">{{feature_3_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><line x1="8.59" y1="13.51" x2="15.42" y2="17.49" /><line x1="15.41" y1="6.51" x2="8.59" y2="10.49" /></svg></span>
-        <h3>Mirror to other forges</h3>
-        <p>corralctl sync pushes the organised tree out to GitLab, Gitea, Forgejo, Codeberg, Bitbucket or GitHub, and never force-pushes a branch.</p>
-        <a class="card-link" href="{{site_path}}features/#mirror-to-other-forges">How mirroring works</a>
+        <h3>{{feature_4_title}}</h3>
+        <p>{{feature_4_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_4_path}}">{{feature_4_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /><line x1="9" y1="1" x2="9" y2="4" /><line x1="15" y1="1" x2="15" y2="4" /><line x1="9" y1="20" x2="9" y2="23" /><line x1="15" y1="20" x2="15" y2="23" /></svg></span>
-        <h3>MCP server</h3>
-        <p>Serves your local clones to AI coding agents. Read-only by default: no network calls, and the GitHub API is never contacted.</p>
-        <a class="card-link" href="{{site_path}}mcp-server/">How the MCP server works</a>
+        <h3>{{feature_5_title}}</h3>
+        <p>{{feature_5_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_5_path}}">{{feature_5_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-navy" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg></span>
-        <h3>Cross-repository symbol lookup</h3>
-        <p>Find where a function or type is declared, and where text is written, across every clone on the machine rather than the one an editor has open.</p>
-        <a class="card-link" href="{{site_path}}features/#cross-repository-symbol-lookup">How symbol lookup works</a>
+        <h3>{{feature_6_title}}</h3>
+        <p>{{feature_6_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_6_path}}">{{feature_6_link}}</a>
       </article>
     </div>
   </div>
@@ -114,34 +114,34 @@
 <section class="section section-soft" id="use-cases" aria-labelledby="use-cases-heading">
   <div class="container stack">
     <div class="section-head">
-      <p class="eyebrow">Who it is for</p>
-      <h2 id="use-cases-heading">Four ways people use corralctl</h2>
-      <p class="lead">The same commands, for four different jobs.</p>
+      <p class="eyebrow">{{showcase_eyebrow}}</p>
+      <h2 id="use-cases-heading">{{showcase_heading}}</h2>
+      <p class="lead">{{showcase_lead}}</p>
     </div>
     <div class="grid grid-2">
       <article class="card">
-        <p class="tag tag-blue">Developers</p>
-        <h3>You own hundreds of repositories</h3>
-        <p>One command clones what is missing, pulls what is stale and leaves the rest alone, then puts every clone where you would look for it.</p>
-        <a class="card-link" href="{{site_path}}use-cases/#many-repositories">Read the use case</a>
+        <p class="tag tag-blue">{{showcase_1_tag}}</p>
+        <h3>{{showcase_1_title}}</h3>
+        <p>{{showcase_1_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_1_path}}">{{showcase_1_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-burgundy">AI agents</p>
-        <h3>Your coding agent needs the whole workspace</h3>
-        <p>The MCP server tells an agent which repository holds a symbol before it opens a file, and refuses to delete anything holding unpublished work.</p>
-        <a class="card-link" href="{{site_path}}use-cases/#ai-coding-agents">Read the use case</a>
+        <p class="tag tag-burgundy">{{showcase_2_tag}}</p>
+        <h3>{{showcase_2_title}}</h3>
+        <p>{{showcase_2_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_2_path}}">{{showcase_2_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-clay">Forges</p>
-        <h3>You are moving between forges</h3>
-        <p>Clone from one host and mirror to the others, keeping each repository's visibility, with a dry run before anything is pushed.</p>
-        <a class="card-link" href="{{site_path}}use-cases/#moving-between-forges">Read the use case</a>
+        <p class="tag tag-clay">{{showcase_3_tag}}</p>
+        <h3>{{showcase_3_title}}</h3>
+        <p>{{showcase_3_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_3_path}}">{{showcase_3_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-green">Automation</p>
-        <h3>Your sync runs while you sleep</h3>
-        <p>Every git call runs without prompts, so a cron job or systemd timer fails cleanly instead of hanging, and a non-zero exit tells you why.</p>
-        <a class="card-link" href="{{site_path}}use-cases/#unattended-syncs">Read the use case</a>
+        <p class="tag tag-green">{{showcase_4_tag}}</p>
+        <h3>{{showcase_4_title}}</h3>
+        <p>{{showcase_4_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_4_path}}">{{showcase_4_link}}</a>
       </article>
     </div>
   </div>
@@ -151,14 +151,14 @@
   <div class="container dev-grid">
     <div class="dev-copy stack">
       <p class="eyebrow eyebrow-clay">Install</p>
-      <h2 id="dev-heading">From install to an organised workspace in two commands</h2>
-      <p class="lead dev-lead">corralctl is a single static Go binary. Install it with mise, Homebrew, the AUR, Nix or the Go toolchain, sign in to GitHub, and point it at an owner.</p>
-      <ul class="pills" aria-label="Ways to install">
-        <li class="pill">mise</li>
-        <li class="pill">Homebrew</li>
-        <li class="pill">AUR</li>
-        <li class="pill">Nix</li>
-        <li class="pill">go install</li>
+      <h2 id="dev-heading">{{dev_heading}}</h2>
+      <p class="lead dev-lead">{{dev_lead}}</p>
+      <ul class="pills" aria-label="{{dev_pills_label}}">
+        <li class="pill">{{dev_pill_1}}</li>
+        <li class="pill">{{dev_pill_2}}</li>
+        <li class="pill">{{dev_pill_3}}</li>
+        <li class="pill">{{dev_pill_4}}</li>
+        <li class="pill">{{dev_pill_5}}</li>
       </ul>
       <div class="cta-row">
         <a class="btn btn-hero-primary" href="{{site_path}}getting-started/">Read the getting started guide</a>
@@ -168,19 +168,9 @@
     <figure class="code-window">
       <figcaption class="code-titlebar">
         <span class="traffic" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span class="code-filename">Terminal</span>
+        <span class="code-filename">{{code_filename}}</span>
       </figcaption>
-      <pre class="code-body"><code><span class="syn-comment"># Install (macOS or Linux)</span>
-<span class="syn-function">mise</span> use -g github:sebastienrousseau/corralctl
-
-<span class="syn-comment"># Sign in once, or set GITHUB_TOKEN</span>
-<span class="syn-function">gh</span> auth login
-
-<span class="syn-comment"># Clone and organise every repository you own</span>
-<span class="syn-function">corralctl</span> clone <span class="syn-string">my-username</span>
-
-<span class="syn-comment"># Preview the next run without touching disk</span>
-<span class="syn-function">corralctl</span> plan <span class="syn-string">my-username</span></code></pre>
+      <pre class="code-body"><code>{{!code_html}}</code></pre>
     </figure>
   </div>
 </section>
@@ -190,29 +180,29 @@
     <div class="card governance-card">
       <div class="stack">
         <div class="eyebrow eyebrow-green">Security</div>
-        <h2 id="trust-heading">Built to refuse before it deletes</h2>
-        <p class="lead">corralctl runs with your own credentials on your own machine, so its security model is about limiting the blast radius of a mistake.</p>
-        <p>Prune and the MCP delete tool decline any clone holding uncommitted, unpushed, stashed, submodule or gitignored work. Tokens never reach a command line or .git/config, and every release is signed and reproducible.</p>
+        <h2 id="trust-heading">{{trust_heading}}</h2>
+        <p class="lead">{{trust_lead}}</p>
+        <p>{{trust_text}}</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="{{site_path}}security/">Read the security model</a>
+          <a class="btn btn-primary" href="{{site_path}}security/">{{trust_cta}}</a>
         </div>
       </div>
       <dl class="metrics">
         <div class="metric">
-          <dt>Release signing</dt>
-          <dd>Keyless cosign</dd>
+          <dt>{{metric_1_label}}</dt>
+          <dd>{{metric_1_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Build provenance</dt>
-          <dd>SLSA</dd>
+          <dt>{{metric_2_label}}</dt>
+          <dd>{{metric_2_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Software bill of materials</dt>
-          <dd>CycloneDX</dd>
+          <dt>{{metric_3_label}}</dt>
+          <dd>{{metric_3_value}}</dd>
         </div>
         <div class="metric">
-          <dt>MCP server default</dt>
-          <dd>Read-only</dd>
+          <dt>{{metric_4_label}}</dt>
+          <dd>{{metric_4_value}}</dd>
         </div>
       </dl>
     </div>
@@ -223,34 +213,34 @@
   <div class="container stack">
     <div class="section-head section-head-centred">
       <p class="eyebrow">In numbers</p>
-      <h2 id="scale-heading">What one binary covers</h2>
-      <p class="lead mx-auto">Counted from the corralctl README; the timing is its measured cross-repository lookup on a real 187-repository workspace.</p>
+      <h2 id="scale-heading">{{stats_heading}}</h2>
+      <p class="lead mx-auto">{{stats_lead}}</p>
     </div>
     <dl class="grid grid-4 stats">
       <div class="stat">
-        <dt>Forges it clones from</dt>
-        <dd>6</dd>
+        <dt>{{stat_1_label}}</dt>
+        <dd>{{stat_1_value}}</dd>
       </div>
       <div class="stat">
-        <dt>MCP tools, 9 read-only</dt>
-        <dd>13</dd>
+        <dt>{{stat_2_label}}</dt>
+        <dd>{{stat_2_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Languages in the symbol index</dt>
-        <dd>5</dd>
+        <dt>{{stat_3_label}}</dt>
+        <dd>{{stat_3_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Symbol lookup, 187 clones</dt>
-        <dd>1.3 s</dd>
+        <dt>{{stat_4_label}}</dt>
+        <dd>{{stat_4_value}}</dd>
       </div>
     </dl>
-    <ul class="stream" aria-label="MCP clients named in the README">
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>Claude Code</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>Cursor</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>Cline</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>Codex CLI</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>Aider</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>Any MCP client</li>
+    <ul class="stream" aria-label="{{stream_label}}">
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_1}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_2}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_3}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_4}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_5}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_6}}</li>
     </ul>
   </div>
 </section>
@@ -260,7 +250,7 @@
     <div class="prose">{{!content}}</div>
     <div class="cta-row">
       <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-      <a class="btn btn-secondary" href="https://github.com/sebastienrousseau/corralctl">Source on GitHub</a>
+      <a class="btn btn-secondary" href="{{repo_url}}">{{repo_label}}</a>
     </div>
   </div>
 </section>

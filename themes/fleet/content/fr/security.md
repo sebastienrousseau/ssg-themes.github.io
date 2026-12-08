@@ -1,82 +1,109 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Sécurité : comment corralctl protège votre espace de travail et vos identifiants | Corral"
-description: "Le modèle de sécurité de corralctl : des identifiants tenus hors d'argv et de .git/config, un git non interactif, des suppressions qui refusent le travail non publié, un serveur MCP confiné, et des versions signées et reproductibles."
-keywords: "sécurité corralctl, sécurité des identifiants git, confinement du serveur MCP, versions signées cosign, provenance SLSA"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Sécurité | Fleet"
+description: "Le modèle de sécurité de l'outil d'exemple : aucune suppression de travail non publié, des jetons hors des lignes de commande, et comment signaler une vulnérabilité."
+keywords: "modèle de sécurité, jetons, signaler une vulnérabilité"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Conçu pour limiter les dégâts d'une erreur"
-lead: "corralctl s'exécute avec vos propres identifiants sur votre propre machine, son rôle est donc de limiter la portée d'une erreur : dans ses commandes, dans son serveur MCP et dans ses versions."
+headline: "Conçu pour refuser avant de supprimer"
+lead: "Ce que l'outil protège, et comment signaler un problème."
 nav_security: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "Un outil en ligne de commande et un serveur MCP qui clonent les dépôts de plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour."
+repo_label: "Code source"
+docs_label: "Manuel"
+nav_feature_1_title: "Arborescence ordonnée"
+nav_feature_1_desc: "Chaque clone à un chemin prévisible."
+nav_feature_2_title: "Synchronisation intelligente"
+nav_feature_2_desc: "Saute le pull quand rien n'a changé."
+nav_feature_3_title: "Réplication"
+nav_feature_3_desc: "Poussez l'arborescence vers d'autres hébergeurs."
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Vos clones locaux, en lecture seule, pour les agents."
+nav_use_case_1_title: "Des centaines de dépôts"
+nav_use_case_1_desc: "Une commande pour tous vos clones."
+nav_use_case_2_title: "Agents de code"
+nav_use_case_2_desc: "Cherchez dans le code de tous les dépôts."
+nav_use_case_3_title: "Changer d'hébergeur"
+nav_use_case_3_desc: "Gardez un miroir où il le faut."
+nav_use_case_4_title: "Synchronisations sans surveillance"
+nav_use_case_4_desc: "Des tâches planifiées qui ne bloquent jamais."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer, puis cloner et ranger."
+nav_doc_2_title: "Référence des commandes"
+nav_doc_2_desc: "Chaque sous-commande et ses options."
+nav_doc_3_title: "Exemples"
+nav_doc_3_desc: "Des commandes à copier."
+nav_doc_4_title: "Fonctionnement"
+nav_doc_4_desc: "Une exécution, étape par étape."
+footer_feature_1_label: "Arborescence ordonnée"
+footer_feature_2_label: "Synchronisation intelligente"
+footer_feature_3_label: "Mode exec"
+footer_feature_4_label: "Réplication"
+footer_feature_5_label: "Serveur MCP"
+footer_feature_6_label: "Recherche de symboles"
+footer_doc_1_label: "Référence des commandes"
+footer_doc_2_label: "Exemples"
+footer_doc_3_label: "Fonctionnement"
+footer_doc_4_label: "Performances"
+footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Comment mes identifiants sont-ils gérés ?
+## Le travail non publié n'est jamais supprimé
 
-- **Jamais dans `argv` ni dans `.git/config`.** Le jeton GitHub est transmis
-  à git sous forme d'un `http.extraheader` limité à `https://github.com/`,
-  si bien qu'un sous-module hébergé ailleurs ne peut pas le voir.
-- **Jamais dans les journaux.** Les erreurs de clonage omettent leurs
-  arguments, pour qu'un jeton inclus dans une URL ne puisse pas atteindre un
-  journal.
-- **Jamais demandés.** Git s'exécute toujours de manière non interactive,
-  donc une exécution sans surveillance échoue au lieu de rester bloquée sur
-  une demande de mot de passe.
+`prune` et l'outil de suppression MCP refusent tout clone contenant du
+travail non validé, non poussé ou mis de côté.
 
-## corralctl peut-il supprimer mon travail ?
+## Les jetons restent cachés
 
-Uniquement les clones qui passent tous les contrôles. `prune` et l'outil de
-suppression MCP refusent tout clone comportant des modifications dans
-l'arbre de travail, des commits sur une branche qu'aucun dépôt distant ne
-possède, des remises (stashes), des tags uniquement locaux, des fichiers
-ignorés par git comme `.env` ou des bases de données locales, ou des
-sous-modules avec des commits non publiés, et ils indiquent le motif de
-chaque refus.
-
-## Comment le serveur MCP est-il confiné ?
-
-Il est en lecture seule par défaut, les écritures exigent
-`--enable-mutations`, la suppression exige une seconde option et
-l'approbation d'une personne pour chaque clone, et chaque chemin est vérifié
-par rapport à une racine de confinement unique. La
-[page du serveur MCP](/mcp-server/) donne le détail.
-
-## Comment savoir qu'une version est authentique ?
-
-- Les versions sont signées avec **cosign en mode keyless**.
-- Chacune porte une **provenance de build SLSA** et un **SBOM CycloneDX**.
-- Les builds utilisent `-trimpath` et un horodatage fixé par le commit, si
-  bien que deux builds du même commit sont identiques à l'octet près.
-- Chaque GitHub Action est figée par son SHA de commit, et `govulncheck`
-  s'exécute à chaque push.
-
-## Est-il testé par fuzzing ?
-
-Oui, aux frontières qui analysent des entrées ou résolvent des chemins :
-l'évaluation de l'arborescence, la normalisation des langages, l'analyse des
-URL distantes et le contrôle de confinement. Les cibles de fuzzing
-s'exécutent à chaque push. corralctl n'est pas inscrit à OSS-Fuzz.
-
-<h2 id="who-else-has-checked-it">Qui d'autre l'a vérifié ?</h2>
-
-Ces résultats proviennent des services eux-mêmes, consultés le 25 octobre
-2026 :
-
-| Contrôle | Résultat |
-| :--- | :--- |
-| [OpenSSF Best Practices](https://www.bestpractices.dev/projects/13455) | Badge « passing » |
-| [OpenSSF Scorecard](https://scorecard.dev/viewer/?uri=github.com/sebastienrousseau/corralctl) | 8.3 sur 10 |
-| [Official MCP Registry](https://registry.modelcontextprotocol.io/) | Référencé sous `io.github.sebastienrousseau/corral` |
-| [Glama MCP directory](https://glama.ai/mcp/servers/sebastienrousseau/corralctl) | Référencé |
+Les jetons sont lus dans l'environnement et passés à Git par un assistant
+d'identification, jamais sur une ligne de commande ni dans un fichier de
+configuration Git.
 
 ## Comment signaler une vulnérabilité ?
 
-En privé, jamais dans un ticket public : suivez
-[SECURITY.md](https://github.com/sebastienrousseau/corralctl/security/policy)
-dans le dépôt. Pour ce site web, utilisez [GitHub private reporting](https://github.com/sebastienrousseau/ssg-themes.github.io/security/advisories/new).
+Écrivez à security@example.com. N'ouvrez pas de ticket public.

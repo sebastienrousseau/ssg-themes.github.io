@@ -1,63 +1,119 @@
 ---
-name: "Corral"
-short_name: "Corral"
-title: "Use cases: many repositories, AI agents, forge migration and unattended syncs | Corral"
-description: "Four jobs corralctl does: keeping hundreds of repositories cloned and current, giving AI coding agents the whole workspace, mirroring between forges, and running syncs from cron or systemd."
-keywords: "clone all github repositories, manage many git repositories, MCP for coding agents, migrate github to gitlab, git sync cron"
-author: "Sebastien Rousseau"
-date: "2026-10-25"
-news_publication_date: "2026-10-25"
+name: "Fleet"
+short_name: "Fleet"
+title: "Use cases | Fleet"
+description: "Four jobs the sample tool does well, and the jobs it is the wrong tool for."
+keywords: "manage many repositories, coding agent workspace, git host migration, scheduled git sync"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "use-cases"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Use cases"
-headline: "Four jobs corralctl does well"
+headline: "Four jobs the tool does well"
 lead: "And, at the end, the jobs it is the wrong tool for."
 nav_use_cases: "true"
+brand_name: "Fleet"
+brand_word: "Fleet"
+app_id: "app"
+app_name: "fleet"
+app_alternate_name: "Fleet"
+app_os: "macOS, Linux, Windows"
+app_language: "Go"
+app_license_url: "https://opensource.org/licenses/MIT"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+docs_url: "https://example.com/docs/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#organised-layout"
+nav_feature_2_path: "features/#smart-syncing"
+nav_feature_3_path: "features/#mirroring"
+nav_feature_4_path: "mcp-server/"
+nav_use_case_1_path: "use-cases/#many-repositories"
+nav_use_case_2_path: "use-cases/#coding-agents"
+nav_use_case_3_path: "use-cases/#moving-hosts"
+nav_use_case_4_path: "use-cases/#unattended-syncs"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "examples/"
+nav_doc_4_path: "architecture/"
+footer_feature_1_path: "features/#organised-layout"
+footer_feature_2_path: "features/#smart-syncing"
+footer_feature_3_path: "features/#exec-mode"
+footer_feature_4_path: "features/#mirroring"
+footer_feature_5_path: "mcp-server/"
+footer_feature_6_path: "features/#symbol-lookup"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "examples/"
+footer_doc_3_path: "architecture/"
+footer_doc_4_path: "benchmarks/"
+app_description: "A command-line tool and MCP server that clones repositories from many Git hosts into one organised local layout and keeps them in sync."
+repo_label: "Source code"
+docs_label: "User manual"
+nav_feature_1_title: "Organised layout"
+nav_feature_1_desc: "Every clone at a predictable path."
+nav_feature_2_title: "Smart syncing"
+nav_feature_2_desc: "Skips the pull when nothing changed."
+nav_feature_3_title: "Mirroring"
+nav_feature_3_desc: "Push the tree to other Git hosts."
+nav_feature_4_title: "MCP server"
+nav_feature_4_desc: "Your local clones, read-only, for agents."
+nav_use_case_1_title: "Hundreds of repositories"
+nav_use_case_1_desc: "One command for every clone you own."
+nav_use_case_2_title: "Coding agents"
+nav_use_case_2_desc: "Search code across every repository."
+nav_use_case_3_title: "Moving between hosts"
+nav_use_case_3_desc: "Keep a mirror wherever you need one."
+nav_use_case_4_title: "Unattended syncs"
+nav_use_case_4_desc: "Scheduled runs that never hang."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install, then clone and organise."
+nav_doc_2_title: "Command reference"
+nav_doc_2_desc: "Every subcommand and its flags."
+nav_doc_3_title: "Examples"
+nav_doc_3_desc: "Commands you can copy."
+nav_doc_4_title: "How it works"
+nav_doc_4_desc: "One run, step by step."
+footer_feature_1_label: "Organised layout"
+footer_feature_2_label: "Smart syncing"
+footer_feature_3_label: "Exec mode"
+footer_feature_4_label: "Mirroring"
+footer_feature_5_label: "MCP server"
+footer_feature_6_label: "Symbol lookup"
+footer_doc_1_label: "Command reference"
+footer_doc_2_label: "Examples"
+footer_doc_3_label: "How it works"
+footer_doc_4_label: "Performance"
+footer_tagline: "Sample content for the Fleet theme."
 ---
-<h2 id="many-repositories">Keeping hundreds of repositories cloned and current</h2>
+<h2 id="many-repositories">You own hundreds of repositories</h2>
 
-If you own or work across hundreds of repositories, the hard part is not
-cloning them once but keeping the copies right. `corralctl clone <owner>`
-clones what is missing, pulls what changed and skips the rest, so a daily run
-is cheap. `--concurrency` raises the number of workers, and `--languages`,
-`--visibility` and `--include-forks` narrow what is fetched.
+One `fleet sync` clones what is missing, pulls what is stale and leaves
+the rest alone.
 
-<h2 id="ai-coding-agents">Giving an AI coding agent the whole workspace</h2>
+<h2 id="coding-agents">Your coding agent needs the whole workspace</h2>
 
-A coding agent usually sees the one repository it was opened in.
-`corralctl mcp` exposes every clone on the machine over the Model Context
-Protocol, so the agent can ask which repository declares a symbol, search
-code across all of them, and read a repository's shape before opening files.
-It is read-only unless you opt in, and deletion asks a person to approve each
-clone. See the [MCP server page](/mcp-server/).
+The [MCP server](/mcp-server/) lets an agent search every clone before it
+opens a file.
 
-<h2 id="moving-between-forges">Moving or mirroring between forges</h2>
+<h2 id="moving-hosts">You are moving between Git hosts</h2>
 
-Clone from GitHub, GitLab, Gitea, Forgejo, Codeberg or Bitbucket, then run
-`corralctl sync --to <forge>` to mirror the organised tree onto any of the
-others, with each repository's visibility preserved. Start with `--dry-run`
-to see every repository that would be created or pushed.
+Clone from one host and [mirror](/features/#mirroring) to another, with a
+dry run first.
 
-<h2 id="unattended-syncs">Running syncs from cron or systemd</h2>
+<h2 id="unattended-syncs">Your sync runs while you sleep</h2>
 
-corralctl runs every git call without prompts, so an unattended run that hits
-a credential problem fails instead of hanging. Results go to stdout as text,
-JSON or NDJSON, diagnostics go to stderr, and the exit code is non-zero when
-any repository failed, which is what a scheduler needs to alert on.
+Every Git call runs without prompts, so a scheduled job fails cleanly and
+its exit code says why.
 
-## When not to use corralctl
+## When is it the wrong tool?
 
-- **For a full backup.** It clones working copies; use `git clone --mirror`
-  or a purpose-built tool for archival copies.
-- **For a forge it does not list from.** Clones from any host work with the
-  index and the MCP server, but listing an owner works only on the six forges.
-- **If your repositories must stay where they are.** Its value is a
-  consistent layout; `--layout` can match your tree, or another tool may suit.
-- **For code intelligence.** It finds declarations, not references or types.
-- **On Windows without WSL.** Binaries are published, but Finder tags do
-  nothing there and it is less tested than on macOS and Linux.
-
-The [comparison page](/compare/) shows which tool fits each of these jobs.
+For a monorepo, or for changing code across repositories in one commit,
+use a tool built for that job.
