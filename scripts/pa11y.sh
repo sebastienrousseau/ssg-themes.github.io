@@ -90,8 +90,10 @@ overlay_text = [
     # pixels at every animation-free frame; the tightest is the story-hero
     # subtitle at 8.20:1. Text with its own opaque ground that axe reports as
     # "overlapped" (the menu links beside their sub-menu toggles, and the
-    # rotating title's stacked words, of which one shows at a time) is
-    # measured by the AAA contrast audit like every other text run, as are
+    # rotating title's stacked words, of which one shows at a time, and the
+    # projects page's "Catalogue" kicker, whose box the hidden words' column
+    # reaches below the hero) is measured by the AAA contrast audit like
+    # every other text run, as are
     # the finale's solid pill (own accent ground), the playlists jump pill
     # (near-black on its own white), the hero subtitle and title lead (on
     # the hero's opaque card) and the playlist cards' descriptions (#3a3a3c
@@ -101,7 +103,7 @@ overlay_text = [
     '.pl-hero-kicker', '.pl-hero-title', '.pl-hero-desc', '.pl-hero-meta',
     '.story-hero-inner h1', '.story-hero-sub',
     '.ap-menu .has-sub > a', '.rotating-title-words > span', '.rotating-title-lead',
-    '.ap-hero .sub', '.pl-topper .pl-jump', '.pl-card .pl-desc',
+    '.ap-hero .sub', '.pl-topper .pl-jump', '.pl-card .pl-desc', '.cat-kicker',
     # The home page's offer section and the finale's AI links sit on a
     # gradient or the finale's pseudo-element; tests/aaa/gradient.mjs
     # measures them from pixels. The "Learn more" links count as a gradient
