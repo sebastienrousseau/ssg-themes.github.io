@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: cinquante-quatre thèmes contrôlés pour Static Site Generator"
-description: "Cinquante-quatre thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace"
+title: "SSG Themes: cinquante-cinq thèmes contrôlés pour Static Site Generator"
+description: "Cinquante-cinq thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Cinquante-quatre thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Cinquante-quatre thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Cinquante-cinq thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Cinquante-cinq thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -1132,6 +1132,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../workspace/images/card.webp" srcset="../workspace/images/card.webp 640w, ../workspace/images/tn.webp 900w, ../workspace/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Workspace." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="waveform">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Waveform</h3>
+          <p class="tile-subhead">Un site produit pour une bibliothèque d’animation. Des démos sur canvas à côté de textes courts, une galerie d’exemples dont chaque canvas animé a son propre bouton pause, et des pages de guide et d’API avec des exemples de code, chaque nom, lien, script et hôte d’images venant de l’en-tête des pages.</p>
+          <p class="tile-callout">4 gabarits · Accueil, page large, page de guide, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../waveform/" aria-label="Voir la démo : Waveform">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/waveform.zip" aria-label="Télécharger .zip : Waveform" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/waveform.tar.gz" aria-label="Télécharger .tar.gz : Waveform" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../waveform/images/card.webp" srcset="../waveform/images/card.webp 640w, ../waveform/images/tn.webp 900w, ../waveform/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Waveform." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

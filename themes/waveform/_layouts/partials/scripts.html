@@ -1,0 +1,9 @@
+<!-- Up to four page scripts from front matter, in order and deferred:
+     an animation library, a page add-on, the demos that use them, then
+     a helper that runs after the demos. Same-origin paths only (the CSP
+     allows no other). -->
+{{#if script_1}}<script src="{{script_1}}" defer></script>{{/if}}
+{{#if script_2}}<script src="{{script_2}}" defer></script>{{/if}}
+{{#if script_3}}<script src="{{script_3}}" defer></script>{{/if}}
+{{#if script_4}}<script src="{{script_4}}" defer></script>{{/if}}
+{{#if wave_regions}}<script src="{{site_path}}waves.js" defer></script>{{/if}}

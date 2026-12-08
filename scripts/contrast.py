@@ -145,7 +145,7 @@ THEMES = (
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
-    "settlement", "workspace",
+    "settlement", "workspace", "waveform",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
@@ -270,6 +270,27 @@ EXTRA_PAIRS = {
         ("--ink", "--surface-soft", AAA_TEXT, "body text on soft surface"),
         ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
         ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
+    ],
+    # Waveform's code samples sit on a navy ground in both schemes, its
+    # canvases on a stage colour with three wave inks (non-text, 3:1), and
+    # a demo's error pill has its own ink and tint.
+    "waveform": [
+        ("--code-ink", "--code-bg", AAA_TEXT, "code text"),
+        ("--code-comment", "--code-bg", AAA_TEXT, "code comment"),
+        ("--code-keyword", "--code-bg", AAA_TEXT, "code keyword"),
+        ("--code-function", "--code-bg", AAA_TEXT, "code function"),
+        ("--code-string", "--code-bg", AAA_TEXT, "code string"),
+        ("--code-number", "--code-bg", AAA_TEXT, "code number"),
+        ("--wave-1", "--stage", UI_NONTEXT, "first wave against its stage"),
+        ("--wave-2", "--stage", UI_NONTEXT, "second wave against its stage"),
+        ("--wave-3", "--stage", UI_NONTEXT, "third wave against its stage"),
+        ("--line", "--stage", UI_NONTEXT, "stage border against the stage"),
+        ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
+        ("--ink", "--surface-soft", AAA_TEXT, "body text on soft surface"),
+        ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
+        ("--on-accent-soft", "--accent-soft", AAA_TEXT, "quiet button label"),
+        ("--error-ink", "--error-soft", AAA_TEXT, "demo error text on its tint"),
+        ("--accent-ink", "--accent-hover", AAA_TEXT, "button label on hovered accent"),
     ],
     "prism": [
         ("--hero-ink", "--hero-bg", AAA_TEXT, "masthead text on navy"),

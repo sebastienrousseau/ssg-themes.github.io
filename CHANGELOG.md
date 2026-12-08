@@ -158,6 +158,15 @@ step by 0.0.1 per release. The full notes for each release live in
   anonymous: the brand, navigation panel, footer columns, form host and
   the app's own scripts are front matter, and the sample ships a small
   MIT demo app. AAA colour in light and dark and 44px targets.
+- Waveform: a product site for an animation library with live
+  demos, from the production layouts of a live site. One shell with
+  header and footer partials, the gallery's three-state colour mode
+  control and token vocabulary, and light, dark and Display P3 tokens
+  gated at AAA. Every canvas is an animation region on its own opaque
+  stage, with its caption and a pause button below it; motion stops
+  for reduced motion and off screen. The theme is anonymous: every
+  name, icon, link, script and image host comes from front matter,
+  and the five sample pages are generic and MIT. English only.
 
 ### Changed
 

@@ -1,0 +1,18 @@
+{
+  "name": "waveform",
+  "title": "Waveform",
+  "display_name": "Waveform",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "A product-site theme for an animation library with live demos: canvas demos beside short copy, an examples gallery whose every live canvas has its own pause button, guide and API pages with code samples and option tables, and a 404. Canvases sit on opaque stages, motion stops for reduced motion, and light, dark and Display P3 tokens are gated at AAA.",
+  "author": "SSG Themes",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/waveform/",
+  "min_ssg_version": "0.0.77",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

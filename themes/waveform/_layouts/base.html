@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- no-js is removed by theme-init.js. Until then, and for good if
+     scripting is unavailable, the navigation stays open and every page
+     reads complete: only the demos, the menu and the mode control need
+     script. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {{> partials/csp}}
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="alternate" href="{{permalink}}" hreflang="{{language}}" />
+    <meta property="og:type" content="{{og_type}}" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:url" content="{{permalink}}" />
+    {{#if social_image}}<meta property="og:image" content="{{social_image}}" />
+    <meta property="og:image:alt" content="{{social_image_alt}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="{{social_image}}" />{{/if}}
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="{{theme_color_light}}" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="{{theme_color_dark}}" media="(prefers-color-scheme: dark)" />
+    {{#if icon_ico}}<link rel="icon" href="{{icon_ico}}" sizes="256x256" />{{/if}}
+    {{#if icon_svg}}<link rel="icon" type="image/svg+xml" href="{{icon_svg}}" sizes="any" />{{/if}}
+    {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" />{{/if}}
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    {{> partials/jsonld}}
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    {{> header}}
+
+    <main id="main" class="page">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+    {{> partials/scripts}}
+  </body>
+</html>

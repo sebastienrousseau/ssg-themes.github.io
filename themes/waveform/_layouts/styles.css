@@ -1,0 +1,1229 @@
+/*!
+ * Waveform: site stylesheet. SPDX-License-Identifier: MIT
+ *
+ * A product site for an animation library with live demos: a quiet
+ * documentation tone, cards that hold canvases, code samples on a
+ * navy ground, and controls sized for a finger. One stylesheet, no
+ * framework.
+ *
+ * Colours are the gallery's design tokens, declared for light, for a
+ * dark operating system (unless the visitor chose light) and for an
+ * explicit dark choice, then restated in Display P3 for wide-gamut
+ * screens. scripts/contrast.py holds every pair to WCAG AAA (text 7:1,
+ * non-text 3:1).
+ *
+ * Every colour is flat. Canvases are animation regions: each sits on
+ * its own opaque stage, and no text is ever laid over one.
+ */
+
+/* Light: the default, and what an unstamped light-preferring viewer
+   sees. */
+:root,
+:root[data-theme="light"] {
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-soft: #f6f9fc;
+
+  --ink: #0f172a;
+  --ink-soft: #334155;
+  --ink-muted: #334155;
+
+  --accent: #075985;
+  --accent-hover: #0c4a6e;
+  --accent-ink: #ffffff;
+  --accent-soft: #e0f2fe;
+  --on-accent-soft: #082f49;
+
+  --line: #64748b;
+  --focus: #075985;
+
+  --stage: #f1f5f9;
+  --wave-1: #0369a1;
+  --wave-2: #7e22ce;
+  --wave-3: #047857;
+
+  --code-bg: #0b1220;
+  --code-ink: #e2e8f0;
+  --code-comment: #94a3b8;
+  --code-keyword: #d8b4fe;
+  --code-function: #67e8f9;
+  --code-string: #86efac;
+  --code-number: #fcd34d;
+
+  --error-ink: #7f1d1d;
+  --error-soft: #fee2e2;
+
+  color-scheme: light;
+
+  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+  --measure: 46rem;
+  --pad: clamp(1rem, 5vw, 4rem);
+  --radius: 14px;
+}
+
+/* Dark: redefine colour tokens only. Guarded so an explicit light
+   choice still wins on a dark operating system. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #020617;
+    --surface: #0f172a;
+    --surface-soft: #1e293b;
+
+    --ink: #f1f5f9;
+    --ink-soft: #cbd5e1;
+    --ink-muted: #cbd5e1;
+
+    --accent: #7dd3fc;
+    --accent-hover: #bae6fd;
+    --accent-ink: #020617;
+    --accent-soft: #0c4a6e;
+    --on-accent-soft: #e0f2fe;
+
+    --line: #94a3b8;
+    --focus: #7dd3fc;
+
+    --stage: #0b1220;
+    --wave-1: #7dd3fc;
+    --wave-2: #d8b4fe;
+    --wave-3: #6ee7b7;
+
+    --code-bg: #0b1220;
+    --code-ink: #e2e8f0;
+    --code-comment: #94a3b8;
+    --code-keyword: #d8b4fe;
+    --code-function: #67e8f9;
+    --code-string: #86efac;
+    --code-number: #fcd34d;
+
+    --error-ink: #fecaca;
+    --error-soft: #450a0a;
+
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #020617;
+  --surface: #0f172a;
+  --surface-soft: #1e293b;
+
+  --ink: #f1f5f9;
+  --ink-soft: #cbd5e1;
+  --ink-muted: #cbd5e1;
+
+  --accent: #7dd3fc;
+  --accent-hover: #bae6fd;
+  --accent-ink: #020617;
+  --accent-soft: #0c4a6e;
+  --on-accent-soft: #e0f2fe;
+
+  --line: #94a3b8;
+  --focus: #7dd3fc;
+
+  --stage: #0b1220;
+  --wave-1: #7dd3fc;
+  --wave-2: #d8b4fe;
+  --wave-3: #6ee7b7;
+
+  --code-bg: #0b1220;
+  --code-ink: #e2e8f0;
+  --code-comment: #94a3b8;
+  --code-keyword: #d8b4fe;
+  --code-function: #67e8f9;
+  --code-string: #86efac;
+  --code-number: #fcd34d;
+
+  --error-ink: #fecaca;
+  --error-soft: #450a0a;
+
+  color-scheme: dark;
+}
+
+/* Base -------------------------------------------------------------------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+h1,
+h2,
+h3 {
+  margin: 0 0 0.75rem;
+  padding-block-end: 0.35em;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.25rem); }
+h2 { font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2rem); }
+h3 { font-size: 1.15rem; }
+
+p {
+  margin: 0 0 1rem;
+}
+
+/* WCAG 1.4.8 (AAA): a paragraph after running text sits at least 1.5x
+   the line spacing below it (line-height 1.6 x 1.5 = 2.4em). */
+main :is(p, ul, ol, pre, table, blockquote) + p:not([class]) {
+  margin-top: 2.4em;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 20;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  color: var(--accent);
+  border: 2px solid var(--focus);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Header ------------------------------------------------------------------ */
+
+.site-header {
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 0.75rem var(--pad);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: 1.1rem;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.brand-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+}
+
+.menu-toggle {
+  display: none;
+  min-width: 44px;
+  min-height: 44px;
+  margin-left: auto;
+  padding: 0 1rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Two rows: the brand and the actions, then the navigation under them,
+   so up to eight links never push the actions onto a line of their own. */
+.header-actions {
+  order: 1;
+  margin-left: auto;
+}
+
+.site-nav {
+  order: 2;
+  flex: 1 1 100%;
+}
+
+.nav-menu {
+  margin-inline: -0.6rem;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 0.6rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.nav-link[aria-current="page"] {
+  font-weight: 650;
+}
+
+.header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.search-slot:empty {
+  display: none;
+}
+
+.repo-link {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.repo-link:hover {
+  color: var(--accent-hover);
+  border-color: var(--accent);
+}
+
+/* Below the wide breakpoint the navigation folds behind the menu
+   button. Closed, it is display:none, so nothing in it can take focus;
+   without script (.no-js) it stays open. */
+@media (max-width: 74.99rem) {
+  .menu-toggle {
+    display: inline-flex;
+    align-items: center;
+    order: 1;
+  }
+
+  .header-actions {
+    order: 2;
+    flex-basis: 100%;
+    margin-left: 0;
+  }
+
+  .site-nav {
+    order: 3;
+  }
+
+  :root:not(.no-js) .site-header:not(.menu-open) .site-nav {
+    display: none;
+  }
+
+  .nav-menu {
+    flex-direction: column;
+    padding-block: 0.25rem 0.5rem;
+  }
+
+  .nav-link {
+    display: flex;
+  }
+}
+
+/* The generator's search trigger, placed in the slot above. Its own
+   stylesheet is linked after this one and styles the dark scheme under
+   `:root:not([data-theme="light"])`, so these rules are prefixed with
+   `:root:root` to outrank it without !important. */
+:root:root .header-actions #ssg-search-btn {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  box-shadow: none;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 0.9rem;
+}
+
+:root:root .header-actions #ssg-search-btn:hover {
+  border-color: var(--accent);
+}
+
+:root:root .header-actions #ssg-search-btn svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+:root:root .header-actions #ssg-search-btn kbd {
+  /* The shortcut hint stays out of view: shown, it joins the button's
+     visible text ("Search K") and no longer matches its accessible
+     name, "Search" (WCAG 2.5.3 Label in Name). */
+  display: none;
+}
+
+:root:root body #ssg-search-overlay {
+  background: var(--bg);
+}
+
+:root:root body #ssg-search-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: none;
+  font-family: inherit;
+}
+
+:root:root body #ssg-search-input {
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+:root:root body #ssg-search-input::placeholder {
+  color: var(--ink-soft);
+}
+
+:root:root body #ssg-search-header svg {
+  stroke: var(--ink-soft);
+  fill: none;
+}
+
+:root:root body .ssg-search-footer,
+:root:root body .ssg-search-footer kbd {
+  color: var(--ink-soft);
+  background: none;
+  font-family: inherit;
+  font-size: 0.875rem;
+}
+
+/* The gallery's three-state mode control (system, light, dark). */
+#mode-toggle.theme-toggle {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1;
+  cursor: pointer;
+}
+#mode-toggle.theme-toggle:hover {
+  border-color: var(--accent);
+}
+#mode-toggle .theme-icon { line-height: 1; }
+#mode-toggle .theme-icon::before { content: "🖥️"; font-size: 1.125rem; }
+:root[data-theme="light"] #mode-toggle .theme-icon::before { content: "☀️"; }
+:root[data-theme="dark"] #mode-toggle .theme-icon::before { content: "🌙"; }
+
+/* Main -------------------------------------------------------------------- */
+
+main {
+  flex: 1 0 auto;
+}
+
+.page {
+  width: 100%;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: clamp(1.5rem, 4vw, 3rem) var(--pad) clamp(3rem, 8vw, 6rem);
+}
+
+.prose {
+  max-width: var(--measure);
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.25rem;
+}
+
+.prose li + li {
+  margin-top: 0.5rem;
+}
+
+.section {
+  margin-bottom: clamp(2.5rem, 6vw, 4rem);
+}
+
+/* A full-width band in the soft surface colour, flat and opaque. */
+.alt-section {
+  margin-inline: calc(-1 * var(--pad));
+  padding: clamp(2rem, 5vw, 3rem) var(--pad);
+  background: var(--surface-soft);
+  border-block: 1px solid var(--line);
+}
+
+.section-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.section-header h1,
+.section-header h2 {
+  margin: 0;
+}
+
+.section-header p {
+  max-width: 40rem;
+  margin: 0;
+  color: var(--ink-soft);
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.lead {
+  max-width: 44rem;
+  color: var(--ink-soft);
+  font-size: 1.15rem;
+}
+
+/* Buttons ----------------------------------------------------------------- */
+
+.button,
+.cta,
+.btn,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 1.15rem;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font: inherit;
+  font-weight: 600;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button,
+.cta {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.button:hover,
+.cta:hover {
+  background: var(--accent-hover);
+  border-color: var(--accent-hover);
+  color: var(--accent-ink);
+}
+
+.btn,
+.button-quiet {
+  background: var(--accent-soft);
+  border-color: var(--accent-soft);
+  color: var(--on-accent-soft);
+}
+
+.btn:hover,
+.button-quiet:hover {
+  border-color: var(--line);
+  color: var(--on-accent-soft);
+}
+
+.btn-secondary {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+}
+
+.btn-secondary:hover {
+  border-color: var(--accent);
+  color: var(--accent-hover);
+}
+
+.btn-secondary.is-active,
+.btn-secondary[aria-pressed="true"] {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.cta-row,
+.editorial-actions,
+.controls,
+.gallery-actions,
+.playground-actions,
+.quality-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.header-cta {
+  white-space: nowrap;
+}
+
+/* Cards ------------------------------------------------------------------- */
+
+.card,
+.callout-card,
+.guide-demo,
+.showcase-card,
+.feature-panel {
+  min-width: 0;
+  padding: clamp(1rem, 3vw, 1.5rem);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.card > :last-child,
+.callout-card > :last-child {
+  margin-bottom: 0;
+}
+
+.card p,
+.callout-card p,
+.showcase-card p {
+  color: var(--ink-soft);
+}
+
+/* Stacked cards in running content; cards inside a grid are spaced by
+   the grid's gap instead. */
+.card + .card:not(:is(.card-grid, .showcase-grid, .dual-callouts, .feature-panels) > *),
+.card + h2,
+.card + h3 {
+  margin-top: 1.5rem;
+}
+
+.card-grid,
+.showcase-grid,
+.dual-callouts,
+.feature-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+}
+
+.card-grid .card {
+  /* Gallery pages render dozens of cards; skip layout and paint for
+     those off-screen. The size is a rough average card height. */
+  content-visibility: auto;
+  contain-intrinsic-size: auto 22rem;
+}
+
+.guide-layout {
+  display: grid;
+  gap: 1.75rem;
+}
+
+.guide-demo,
+.showcase-card,
+.callout-card {
+  display: grid;
+  gap: 0.75rem;
+}
+
+/* Animation regions ------------------------------------------------------- */
+
+/* A canvas is an animation region: an opaque stage of its own, with any
+   caption and its pause control below it, never on it. */
+.demo-canvas,
+.wave-stage canvas {
+  display: block;
+  width: 100%;
+  height: 220px;
+  background: var(--stage);
+  border: 1px solid var(--line);
+  border-radius: calc(var(--radius) - 4px);
+}
+
+.wave-stage {
+  margin: 0;
+}
+
+.wave-stage figcaption {
+  margin-top: 0.75rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.wave-stage .wave-toggle,
+.motion-toggle {
+  margin-top: 0.75rem;
+}
+
+.card .demo-canvas,
+.gallery-card .demo-canvas,
+.showcase-card .demo-canvas {
+  height: 180px;
+}
+
+.showcase-card h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.playground-canvas,
+.card .playground-canvas {
+  height: 300px;
+}
+
+.editorial-media {
+  min-width: 0;
+  padding: 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.editorial-media .demo-canvas {
+  height: 220px;
+}
+
+.motion-note,
+.demo-note,
+.quality-status,
+.meta-line {
+  margin: 0.75rem 0 0;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.meta-line span {
+  margin-right: 0.4rem;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.demo-error {
+  display: inline-flex;
+  margin-top: 0.75rem;
+  padding: 0.25rem 0.75rem;
+  border: 1px solid var(--error-ink);
+  border-radius: 999px;
+  background: var(--error-soft);
+  color: var(--error-ink);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.status {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.7rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Controls ---------------------------------------------------------------- */
+
+.control-stack {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 0.75rem 1.25rem;
+}
+
+.control-group {
+  display: grid;
+  gap: 0.25rem;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.control-row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.control-row input[type="range"] {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  margin: 0;
+  accent-color: var(--accent);
+}
+
+.control-row span {
+  min-width: 3ch;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+select,
+.playground-select,
+.search-input,
+input[type="text"],
+input[type="search"],
+input[type="number"] {
+  min-height: 44px;
+  padding: 0.5rem 0.9rem;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+
+.playground-select {
+  flex: 1;
+  min-width: 0;
+}
+
+input[type="color"],
+.playground-color {
+  width: 44px;
+  height: 44px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  cursor: pointer;
+}
+
+.search-bar {
+  max-width: 24rem;
+  margin-top: 1.25rem;
+}
+
+.search-input {
+  width: 100%;
+  border-radius: 999px;
+}
+
+.playground-card.is-fullscreen {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  overflow-y: auto;
+  border-radius: 0;
+}
+
+.playground-card.is-fullscreen .playground-canvas {
+  height: 60vh;
+}
+
+/* Code -------------------------------------------------------------------- */
+
+code {
+  padding: 0.1em 0.35em;
+  border-radius: 5px;
+  background: var(--accent-soft);
+  color: var(--on-accent-soft);
+  font-family: var(--mono);
+  font-size: 0.9em;
+}
+
+pre,
+.code-block {
+  position: relative;
+  max-width: 100%;
+  margin: 1rem 0;
+  padding: 1rem 1.15rem;
+  overflow-x: auto;
+  border-radius: calc(var(--radius) - 4px);
+  background: var(--code-bg);
+  color: var(--code-ink);
+  font-family: var(--mono);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  /* Long lines wrap rather than push the page sideways at 320px. */
+  white-space: break-spaces;
+  overflow-wrap: anywhere;
+}
+
+/* Inside a block the inline-code chip resets: no padding, no tint. */
+pre code,
+.code-block code {
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  color: inherit;
+  font-size: inherit;
+  white-space: break-spaces;
+}
+
+.code-block .kw { color: var(--code-keyword); }
+.code-block .fn { color: var(--code-function); }
+.code-block .str { color: var(--code-string); }
+.code-block .num { color: var(--code-number); }
+.code-block .cmt { color: var(--code-comment); font-style: italic; }
+
+/* The copy button a page script adds to a code block: a full-size
+   target in the block's top padding, above the first line. */
+.code-block:has(.copy-btn) {
+  padding-top: 3.5rem;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 0.4rem;
+  right: 0.4rem;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.9rem;
+  border: 1px solid var(--code-comment);
+  border-radius: 999px;
+  background: var(--code-bg);
+  color: var(--code-ink);
+  font: inherit;
+  font-family: var(--sans);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.copy-btn:hover {
+  border-color: var(--code-ink);
+}
+
+.view-code-toggle {
+  margin-top: 0.75rem;
+}
+
+.code-reveal {
+  display: none;
+  margin-top: 0.75rem;
+}
+
+.code-reveal.is-visible {
+  display: block;
+}
+
+/* Tables ------------------------------------------------------------------ */
+
+table,
+.cheat-table {
+  width: 100%;
+  margin: 1rem 0;
+  border-collapse: collapse;
+  background: var(--surface);
+  font-size: 0.95rem;
+}
+
+th,
+td {
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+
+th {
+  background: var(--surface-soft);
+  font-weight: 650;
+}
+
+/* FAQ disclosures ---------------------------------------------------------- */
+
+.faq-item summary {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 44px;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::before {
+  content: "+";
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 50%;
+  background: var(--accent-soft);
+  color: var(--on-accent-soft);
+}
+
+.faq-item[open] summary::before {
+  content: "\2212";
+}
+
+.faq-item p {
+  margin-top: 0.75rem;
+  padding-left: 2.5rem;
+}
+
+/* Home page ---------------------------------------------------------------- */
+
+.editorial-hero {
+  display: grid;
+  gap: 0.75rem;
+  padding: clamp(1.5rem, 5vw, 3.5rem) 0 clamp(1rem, 3vw, 2rem);
+}
+
+.editorial-hero h1 {
+  margin: 0;
+}
+
+.editorial-hero p {
+  max-width: 44rem;
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 1.15rem;
+}
+
+.editorial-section {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem) 0;
+}
+
+.editorial-section.alt {
+  padding: clamp(1.25rem, 4vw, 2rem);
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.editorial-grid > * {
+  min-width: 0;
+}
+
+.link-list {
+  display: grid;
+  margin: 0.5rem 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+.link-list a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  font-weight: 600;
+}
+
+/* Footer ------------------------------------------------------------------ */
+
+.site-footer {
+  background: var(--bg);
+  border-top: 1px solid var(--line);
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+}
+
+.footer-inner {
+  display: grid;
+  gap: 0.5rem;
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 1.5rem var(--pad) 2rem;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links a {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 0.4rem;
+}
+
+/* Small utilities a page may use instead of style attributes, which
+   the CSP does not allow. */
+.space-top { margin-top: 1.25rem; }
+.space-top-lg { margin-top: 3rem; }
+.grid-one { grid-template-columns: 1fr; }
+.playback { display: block; width: 100%; margin-top: 0.75rem; }
+
+.not-found {
+  max-width: var(--measure);
+  padding-block: clamp(2rem, 8vw, 5rem);
+}
+
+/* Display P3: the accent, its hover and the focus ring restated with a
+   little more chroma at unchanged luminance, for wide-gamut screens.
+   scripts/contrast.py gates these too. */
+@media (color-gamut: p3) {
+  :root,
+  :root[data-theme="light"] {
+    --accent: color(display-p3 0.1100 0.3420 0.5400);
+    --accent-hover: color(display-p3 0.0950 0.2850 0.4400);
+    --focus: color(display-p3 0.1100 0.3420 0.5400);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: color(display-p3 0.5000 0.8150 0.9900);
+      --accent-hover: color(display-p3 0.7300 0.8950 0.9950);
+      --focus: color(display-p3 0.5000 0.8150 0.9900);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --accent: color(display-p3 0.5000 0.8150 0.9900);
+    --accent-hover: color(display-p3 0.7300 0.8950 0.9950);
+    --focus: color(display-p3 0.5000 0.8150 0.9900);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  #mode-toggle.theme-toggle,
+  .menu-toggle,
+  .repo-link,
+  .button,
+  .cta,
+  .btn,
+  .btn-secondary,
+  :root:root .header-actions #ssg-search-btn {
+    border: 1px solid ButtonText;
+  }
+
+  .demo-canvas,
+  .wave-stage canvas {
+    border: 1px solid CanvasText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .wave-toggle,
+  .copy-btn {
+    display: none;
+  }
+}

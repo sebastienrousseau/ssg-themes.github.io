@@ -1,0 +1,29 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Waveform"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "A product-site theme for an animation library with live demos: a home page with canvas demos beside short copy, an examples gallery of cards that each hold a live canvas with its own pause button, guide and API pages with code samples and option tables, and a 404. Canvases sit on opaque stages, motion stops for reduced motion, and light, dark and Display P3 tokens are gated at AAA."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/waveform/"
+
+min_version = "0.0.77"
+
+# A site-tier theme: the production layouts of a live site, kept
+# byte-identical to it by that site's CI. Every brand string is front
+# matter, so the layouts name no product.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 24
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",            # sample links and canonical host
+]
+
+tags = ["product","developer-tools","library","animation","canvas","live-demos","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","display-p3","live-demos","reduced-motion"]
+
+[[authors]]
+name = "SSG Themes"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

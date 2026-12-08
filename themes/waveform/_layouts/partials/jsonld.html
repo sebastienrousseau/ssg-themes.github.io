@@ -1,0 +1,41 @@
+<!-- Authored structured data: the site, the library it presents (when
+     front matter names one) and this page. -->
+<script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "{{site_url}}#website",
+        "url": "{{site_url}}",
+        "name": "{{brand_name}}",
+        "inLanguage": "{{language}}"
+      },{{#if app_name}}
+      {
+        "@type": "SoftwareApplication",
+        "@id": "{{site_url}}#software",
+        "name": "{{app_name}}",
+        "description": "{{app_description}}",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Any (runs in any evergreen web browser)",
+        "programmingLanguage": "JavaScript",
+        "softwareVersion": "{{app_version}}",
+        "downloadUrl": "{{app_download_url}}",
+        "codeRepository": "{{repo_url}}",
+        "license": "{{app_license_url}}",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },{{/if}}
+      {
+        "@type": "WebPage",
+        "@id": "{{permalink}}#webpage",
+        "url": "{{permalink}}",
+        "name": "{{title}}",
+        "description": "{{description}}",
+        "inLanguage": "{{language}}",
+        "isPartOf": { "@id": "{{site_url}}#website" },
+        "datePublished": "{{date}}"{{#if social_image}},
+        "image": "{{social_image}}"{{/if}}
+      }
+    ]
+  }
+</script>

@@ -1,0 +1,21 @@
+# Sample configuration for the Waveform theme. base_url is overridden by
+# the gallery build. Paths are relative to the directory ssg runs from.
+site_name = "Your library"
+site_title = "Your library: smooth canvas waves for the web"
+site_description = "A small JavaScript library for layered, animated sine waves on a canvas, with live demos, a guide and an API reference."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/waveform/content"
+template_dir = "themes/waveform/_layouts"
+output_dir = "public/waveform"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]
