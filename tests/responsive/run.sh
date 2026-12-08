@@ -72,9 +72,21 @@ for _ in $(seq 1 40); do
 done
 
 # Only audit pages that render; redirect stubs navigate off-origin.
-find public -name '*.html' ! -path '*_islands*' -print0 \
-  | xargs -0 grep -L 'http-equiv="refresh"' \
-  | sed 's|^public||' | sort > tests/responsive/pages.txt
+# Not `xargs grep -L`: GNU grep 3.5+ exits 1 from -L when no file in a
+# batch holds the pattern, so a build without a redirect stub aborted the
+# suite here under pipefail. Python's exit status means only "it failed".
+python3 - <<'PY' | sort > tests/responsive/pages.txt
+import os
+for d, _, files in os.walk('public'):
+    for name in files:
+        path = os.path.join(d, name)
+        if not name.endswith('.html') or '_islands' in path:
+            continue
+        with open(path, encoding='utf-8', errors='replace') as fh:
+            if 'http-equiv="refresh"' in fh.read():
+                continue
+        print(path[len('public'):])
+PY
 
 # Each gate runs over RESPONSIVE_BATCHES groups of pages, restarting its
 # browser between them. A single Chromium held open across every page grows
