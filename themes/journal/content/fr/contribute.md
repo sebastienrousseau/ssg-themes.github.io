@@ -1,73 +1,86 @@
 ---
-name: "rlg"
-short_name: "rlg"
-title: "Contribuer à rlg : installation, contrôles, commits | rlg"
-description: "Comment contribuer à rlg : l'environnement de développement, les contrôles de chaque pull request, les commits signés et la licence des contributions."
-keywords: "contribuer à rlg, pull request rlg, guide de contribution rlg"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Contribuer à Your library | Your library"
+description: "Comment proposer une modification à Your library : les contrôles de chaque pull request, les conventions de commit et la licence des contributions."
+keywords: "contribuer, pull request, logiciel libre"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer à rlg"
-lead: "Un résumé du guide de contribution du projet ; le guide du dépôt fait référence."
+headline: "Contribuer"
+lead: "Les tickets, les corrections de documentation et le code sont tous les bienvenus."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+manual_url: "https://example.com/your-library/manual/"
+manual_label: "Manuel"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "logging-off-the-calling-thread"
+nav_feature_1_title: "Journalisation hors du fil"
+nav_feature_1_desc: "Un tampon circulaire côté appelant, le formatage en arrière-plan."
+nav_feature_2_anchor: "structured-output-formats"
+nav_feature_2_title: "Formats de sortie"
+nav_feature_2_desc: "JSON, logfmt, OTLP et d'autres, par enregistrement."
+nav_feature_3_anchor: "redaction"
+nav_feature_3_title: "Masquage"
+nav_feature_3_desc: "Jetons et e-mails masqués avant l'écriture."
+nav_feature_4_anchor: "logs-for-ai-agents-over-mcp"
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Les fichiers journaux comme outils pour les agents IA."
+nav_start_desc: "Ajoutez la bibliothèque et écrivez un premier enregistrement."
+nav_guide_desc: "Enregistrements, niveaux, formats et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de journalisation."
+nav_performance_desc: "Ce que coûte un appel de journalisation à l'appelant."
+footer_feature_1_anchor: "logging-off-the-calling-thread"
+footer_feature_1_label: "Journalisation hors du fil"
+footer_feature_2_anchor: "structured-output-formats"
+footer_feature_2_label: "Formats de sortie"
+footer_feature_3_anchor: "native-system-sinks"
+footer_feature_3_label: "Journaux du système"
+footer_feature_4_anchor: "redaction"
+footer_feature_4_label: "Masquage"
+footer_feature_5_anchor: "opentelemetry-export"
+footer_feature_5_label: "Export OpenTelemetry"
+footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
+footer_feature_6_label: "Serveur MCP"
 ---
-## Installation
+## Avant de commencer
 
-```bash
-git clone https://github.com/sebastienrousseau/rlg.git
-cd rlg
-cargo check --all-features
-```
+Ouvrez un ticket pour toute modification plus importante qu'une petite
+correction, afin d'en discuter avant d'y consacrer du temps.
 
-rlg cible Rust 1.89.0 et l'édition 2024. Sous macOS, lancez les tests
-d'intégration avec `RLG_FALLBACK_STDOUT=1` pour éviter l'appel à `os_log`.
+## Ce que chaque pull request doit passer
 
-## Ce que passe chaque pull request
+1. Le code est formaté et le linter ne signale rien.
+2. Tous les tests passent, y compris les exemples de la documentation.
+3. Un nouveau comportement s'accompagne d'un test qui échoue sans lui.
+4. Les éléments publics sont documentés.
 
-```bash
-cargo fmt --check
-cargo clippy --all-features --tests --benches -- -D warnings
-cargo test --all-features
-```
+## Conventions de commit
 
-`make verify` exécute tout ce que la CI exécute sur une pull request.
-
-- Un changement de comportement arrive avec ses tests dans la même pull
-  request, et une correction de bogue avec un test qui échoue sans elle. La
-  couverture de lignes reste à 95 % ou plus.
-- Les modifications du moteur passent aussi sous Miri et Loom ; les
-  analyseurs d'entrées non fiables ont des cibles de fuzzing ; une nouvelle
-  dépendance doit passer `cargo vet`.
-- Les fonctions de production restent sous les plafonds de complexité :
-  cyclomatique 10, cognitive 15, difficulté de Halstead 30, 60 lignes, et
-  500 lignes par fichier.
-
-## Commits signés et conventions
-
-Chaque commit d'une pull request doit être signé cryptographiquement ; les
-commits non signés sont refusés. Les messages de commit suivent
-[Conventional Commits](https://www.conventionalcommits.org/), avec des types
-comme `feat`, `fix`, `perf`, `docs`, `test` et `ci`. Créez une branche depuis
-`main`, par exemple `feat/nom-court`, gardez un seul sujet par commit, et
-expliquez pourquoi dans la pull request.
-
-Les problèmes de sécurité passent par le canal privé décrit sur la
-[page sécurité](/security/), jamais par un ticket public. Le guide complet,
-avec les commandes Miri, Loom, Kani et de fuzzing, est
-[CONTRIBUTING.md](https://github.com/sebastienrousseau/rlg/blob/main/CONTRIBUTING.md).
+Les commits suivent les Conventional Commits (`feat:`, `fix:`, `docs:`,
+etc.), avec un sujet à l'impératif de 50 caractères au plus.
 
 ## Licence des contributions
 
-En contribuant, vous acceptez que votre travail soit sous double licence
-Apache-2.0 ou MIT, comme le projet.
-
-## Améliorer ce site
-
-Le code source de rustlogs.com se trouve dans le
-[dépôt rustlogs.github.io](https://github.com/sebastienrousseau/rustlogs.github.io).
-Signalez-y une erreur du site, ou via la [page de contact](/contact/).
+Your library est publiée sous licence MIT, comme chaque contribution qui
+lui est faite.

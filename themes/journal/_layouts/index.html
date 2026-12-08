@@ -12,12 +12,10 @@
       </div>
     </div>
     <!--
-      Three cards, each a fact from the rlg repository: the ring buffer
-      capacity (RING_BUFFER_CAPACITY in crates/rlg/src/engine.rs), the
-      rlg CLI converting errors to Elastic Common Schema (the command in
-      .github/demo.tape), and rlg-redact scrubbing a card number (the
-      example in crates/rlg-redact/README.md). Decorative, so hidden
-      from assistive technology: the same facts are in the page text.
+      Three cards, each a fact about the library, set in the home page
+      front matter (stage_1_*, stage_2_*, stage_3_*). Decorative, so
+      hidden from assistive technology: the same facts belong in the
+      page text below.
     -->
     <div class="hero-stage" aria-hidden="true">
       <div class="hero-glow"></div>
@@ -25,26 +23,27 @@
         <div class="mock-row">
           <svg class="mock-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg>
         </div>
-        <p class="mock-label">Ring buffer slots</p>
-        <strong class="mock-amount">65,536</strong>
+        <p class="mock-label">{{stage_1_label}}</p>
+        <strong class="mock-amount">{{stage_1_value}}</strong>
         <div class="mock-row">
-          <span class="mock-mono">Log::info(..).fire()</span>
-          <span class="mock-pill">no lock</span>
+          <span class="mock-mono">{{stage_1_code}}</span>
+          <span class="mock-pill">{{stage_1_pill}}</span>
         </div>
       </div>
       <div class="mock mock-growth">
-        <p class="mock-label mock-label-clay">Errors, as ECS</p>
-        <strong class="mock-amount">14 formats <span class="mock-pill">rlg CLI</span></strong>
+        <p class="mock-label mock-label-clay">{{stage_2_label}}</p>
+        <strong class="mock-amount">{{stage_2_value}} <span class="mock-pill">{{stage_2_pill}}</span></strong>
         <div class="mock-row">
-          <span class="mock-mono">rlg --min-level error --format ecs</span>
+          <span class="mock-mono">{{stage_2_code}}</span>
+          {{#if stage_2_note}}<span class="mock-pill">{{stage_2_note}}</span>{{/if}}
         </div>
       </div>
       <div class="mock mock-phone">
         <span class="mock-notch"></span>
         <div class="mock-notice">
-          <p class="mock-notice-title">redactor.scrub(log)</p>
-          <strong class="mock-notice-amount">card [REDACTED] declined</strong>
-          <p class="mock-notice-meta">email and client_ip redacted too</p>
+          <p class="mock-notice-title">{{stage_3_title}}</p>
+          <strong class="mock-notice-amount">{{stage_3_value}}</strong>
+          <p class="mock-notice-meta">{{stage_3_meta}}</p>
         </div>
       </div>
     </div>
@@ -56,11 +55,11 @@
   <div class="container">
     <h2 class="section-label" id="targets-heading">Platforms and targets</h2>
     <ul class="partners">
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg><span>macOS: os_log</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg><span>Linux: journald</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg><span>Windows: stdout</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg><span>WebAssembly</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /></svg><span>OpenTelemetry Collector</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg><span>{{platform_1}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg><span>{{platform_2}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg><span>{{platform_3}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg><span>{{platform_4}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /></svg><span>{{platform_5}}</span></li>
     </ul>
   </div>
 </section>
@@ -69,75 +68,75 @@
   <div class="container stack">
     <div class="section-head">
       <p class="eyebrow">What it does</p>
-      <h2 id="features-heading">Structured logging that stays off your hot path</h2>
+      <h2 id="features-heading">{{features_heading}}</h2>
       <p class="lead">Each card opens its section on the features page.</p>
     </div>
     <div class="grid grid-3">
       <article class="card">
         <span class="icon-badge badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" /></svg></span>
-        <h3>Off the calling thread</h3>
-        <p>fire() checks the level and pushes the record into a 65,536-slot ring buffer. A background thread formats it and does the I/O.</p>
-        <a class="card-link" href="{{site_path}}features/#logging-off-the-calling-thread">How the engine works</a>
+        <h3>{{feature_1_title}}</h3>
+        <p>{{feature_1_text}}</p>
+        <a class="card-link" href="{{site_path}}features/#{{feature_1_anchor}}">{{feature_1_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg></span>
-        <h3>14 output formats</h3>
-        <p>JSON, NDJSON, ECS, GELF, Logstash, OTLP, MCP, logfmt, CLF, CEF, ELF, W3C, Apache and Log4j XML, chosen per record.</p>
-        <a class="card-link" href="{{site_path}}features/#fourteen-output-formats">See every format</a>
+        <h3>{{feature_2_title}}</h3>
+        <p>{{feature_2_text}}</p>
+        <a class="card-link" href="{{site_path}}features/#{{feature_2_anchor}}">{{feature_2_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2" /><line x1="8" y1="21" x2="16" y2="21" /><line x1="12" y1="17" x2="12" y2="21" /></svg></span>
-        <h3>Native sinks</h3>
-        <p>Records go to os_log on macOS and journald on Linux, and to standard output everywhere else.</p>
-        <a class="card-link" href="{{site_path}}features/#native-sinks">Where records go</a>
+        <h3>{{feature_3_title}}</h3>
+        <p>{{feature_3_text}}</p>
+        <a class="card-link" href="{{site_path}}features/#{{feature_3_anchor}}">{{feature_3_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg></span>
-        <h3>Redaction</h3>
-        <p>rlg-redact scrubs card numbers, JWTs, bearer tokens, email and IPv4 addresses and AWS keys before a record is written.</p>
-        <a class="card-link" href="{{site_path}}features/#redacting-secrets-and-personal-data">What gets scrubbed</a>
+        <h3>{{feature_4_title}}</h3>
+        <p>{{feature_4_text}}</p>
+        <a class="card-link" href="{{site_path}}features/#{{feature_4_anchor}}">{{feature_4_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg></span>
-        <h3>OpenTelemetry export</h3>
-        <p>rlg-otlp ships records over OTLP/HTTP to a local OpenTelemetry Collector, which forwards them to your backend.</p>
-        <a class="card-link" href="{{site_path}}features/#export-to-opentelemetry">How export works</a>
+        <h3>{{feature_5_title}}</h3>
+        <p>{{feature_5_text}}</p>
+        <a class="card-link" href="{{site_path}}features/#{{feature_5_anchor}}">{{feature_5_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-navy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span>
-        <h3>Logs for AI agents</h3>
-        <p>rlg-mcp serves log files to MCP clients as four tools, with a triage prompt, over stdio or HTTP.</p>
-        <a class="card-link" href="{{site_path}}features/#logs-for-ai-agents-over-mcp">What agents can ask</a>
+        <h3>{{feature_6_title}}</h3>
+        <p>{{feature_6_text}}</p>
+        <a class="card-link" href="{{site_path}}features/#{{feature_6_anchor}}">{{feature_6_link}}</a>
       </article>
     </div>
   </div>
 </section>
 
-<section class="section section-soft" id="tools" aria-labelledby="tools-heading">
+<section class="section section-soft" id="{{highlights_id}}" aria-labelledby="{{highlights_id}}-heading">
   <div class="container stack">
     <div class="section-head">
-      <p class="eyebrow">Command-line tools</p>
-      <h2 id="tools-heading">Three binaries for the logs you already have</h2>
-      <p class="lead">Each installs with cargo install, or comes prebuilt in every GitHub release for macOS, Linux and Windows.</p>
+      <p class="eyebrow">{{highlights_eyebrow}}</p>
+      <h2 id="{{highlights_id}}-heading">{{highlights_heading}}</h2>
+      <p class="lead">{{highlights_lead}}</p>
     </div>
     <div class="grid grid-3">
       <article class="card">
-        <p class="tag tag-green">rlg-cli</p>
-        <h3>rlg</h3>
-        <p>Filters records by level, component or attribute and converts them into any of the 14 formats.</p>
-        <a class="card-link" href="{{site_path}}features/#command-line-tools">Filter and convert</a>
+        <p class="tag tag-green">{{highlight_1_tag}}</p>
+        <h3>{{highlight_1_title}}</h3>
+        <p>{{highlight_1_text}}</p>
+        <a class="card-link" href="{{site_path}}{{highlight_1_href}}">{{highlight_1_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-blue">rlg-report</p>
-        <h3>rlg-report</h3>
-        <p>Summarises a log by level and component, ranks the most frequent messages and computes latency percentiles.</p>
-        <a class="card-link" href="{{site_path}}features/#command-line-tools">Summarise a log</a>
+        <p class="tag tag-blue">{{highlight_2_tag}}</p>
+        <h3>{{highlight_2_title}}</h3>
+        <p>{{highlight_2_text}}</p>
+        <a class="card-link" href="{{site_path}}{{highlight_2_href}}">{{highlight_2_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-clay">rlg-mcp</p>
-        <h3>rlg-mcp</h3>
-        <p>An MCP server that lets an AI agent tail, filter and summarise log files. Also published as a container image.</p>
-        <a class="card-link" href="{{site_path}}features/#logs-for-ai-agents-over-mcp">Connect an agent</a>
+        <p class="tag tag-clay">{{highlight_3_tag}}</p>
+        <h3>{{highlight_3_title}}</h3>
+        <p>{{highlight_3_text}}</p>
+        <a class="card-link" href="{{site_path}}{{highlight_3_href}}">{{highlight_3_link}}</a>
       </article>
     </div>
   </div>
@@ -147,35 +146,24 @@
   <div class="container dev-grid">
     <div class="dev-copy stack">
       <p class="eyebrow eyebrow-clay">Install</p>
-      <h2 id="dev-heading">A structured record in a few lines of Rust</h2>
-      <p class="lead dev-lead">Initialise once, keep the guard, and fire records from anywhere. rlg needs Rust 1.89 or newer.</p>
-      <ul class="pills" aria-label="Ways to install rlg">
-        <li class="pill">cargo add rlg</li>
-        <li class="pill">cargo install rlg-cli</li>
+      <h2 id="dev-heading">{{install_heading}}</h2>
+      <p class="lead dev-lead">{{install_lead}}</p>
+      <ul class="pills" aria-label="{{install_label}}">
+        <li class="pill">{{install_1}}</li>
+        <li class="pill">{{install_2}}</li>
       </ul>
       <div class="cta-row">
         <a class="btn btn-hero-primary" href="{{site_path}}getting-started/">Read the getting started guide</a>
       </div>
     </div>
 
+    <!-- code_html is pre-highlighted HTML (syn-* spans), printed as is. -->
     <figure class="code-window">
       <figcaption class="code-titlebar">
         <span class="traffic" aria-hidden="true"><span></span><span></span><span></span></span>
         <span class="code-filename">src/main.rs</span>
       </figcaption>
-      <pre class="code-body"><code><span class="syn-keyword">use</span> rlg::log::Log;
-<span class="syn-keyword">use</span> rlg::log_format::LogFormat;
-
-<span class="syn-keyword">fn</span> <span class="syn-function">main</span>() {
-    <span class="syn-comment">// Dropping the guard flushes pending records.</span>
-    <span class="syn-keyword">let</span> _guard = rlg::<span class="syn-function">init</span>().<span class="syn-function">unwrap</span>();
-
-    Log::<span class="syn-function">info</span>(<span class="syn-string">"User authenticated"</span>)
-        .<span class="syn-function">component</span>(<span class="syn-string">"auth-service"</span>)
-        .<span class="syn-function">with</span>(<span class="syn-string">"user_id"</span>, <span class="syn-number">42</span>)
-        .<span class="syn-function">format</span>(LogFormat::JSON)
-        .<span class="syn-function">fire</span>();
-}</code></pre>
+      <pre class="code-body"><code>{{!code_html}}</code></pre>
     </figure>
   </div>
 </section>
@@ -185,29 +173,29 @@
     <div class="card governance-card">
       <div class="stack">
         <div class="eyebrow eyebrow-green">Security</div>
-        <h2 id="trust-heading">Checked by more than its own tests</h2>
-        <p class="lead">rlg runs its engine under Miri and Loom, fuzzes the inputs it parses, and signs what it releases.</p>
-        <p>rlg is at 0.0.x and has one maintainer: any release may break your build, and the security page lists what has and has not been checked.</p>
+        <h2 id="trust-heading">{{trust_heading}}</h2>
+        <p class="lead">{{trust_lead}}</p>
+        <p>{{trust_text}}</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="{{site_path}}security/">Read the security page</a>
+          <a class="btn btn-primary" href="{{site_path}}security/">{{trust_cta}}</a>
         </div>
       </div>
       <dl class="metrics">
         <div class="metric">
-          <dt>Unsafe code</dt>
-          <dd>Denied</dd>
+          <dt>{{metric_1_label}}</dt>
+          <dd>{{metric_1_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Fuzz targets</dt>
-          <dd>5</dd>
+          <dt>{{metric_2_label}}</dt>
+          <dd>{{metric_2_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Release SBOMs</dt>
-          <dd>SPDX, CycloneDX</dd>
+          <dt>{{metric_3_label}}</dt>
+          <dd>{{metric_3_value}}</dd>
         </div>
         <div class="metric">
-          <dt>SBOM signing</dt>
-          <dd>Sigstore</dd>
+          <dt>{{metric_4_label}}</dt>
+          <dd>{{metric_4_value}}</dd>
         </div>
       </dl>
     </div>
@@ -218,40 +206,41 @@
   <div class="container stack">
     <div class="section-head section-head-centred">
       <p class="eyebrow">In numbers</p>
-      <h2 id="scale-heading">What the workspace ships</h2>
-      <p class="lead mx-auto">Counted from the rlg repository at version 0.0.23.</p>
+      <h2 id="scale-heading">{{scale_heading}}</h2>
+      <p class="lead mx-auto">{{scale_lead}}</p>
     </div>
     <dl class="grid grid-4 stats">
       <div class="stat">
-        <dt>Output formats</dt>
-        <dd>14</dd>
+        <dt>{{stat_1_label}}</dt>
+        <dd>{{stat_1_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Ring buffer slots</dt>
-        <dd>65,536</dd>
+        <dt>{{stat_2_label}}</dt>
+        <dd>{{stat_2_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Minimum Rust version</dt>
-        <dd>1.89</dd>
+        <dt>{{stat_3_label}}</dt>
+        <dd>{{stat_3_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Crates on crates.io</dt>
-        <dd>11</dd>
+        <dt>{{stat_4_label}}</dt>
+        <dd>{{stat_4_value}}</dd>
       </div>
     </dl>
-    <ul class="stream" aria-label="Crates in the rlg workspace">
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg: the engine</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-core: no_std levels and formats</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-cli: the rlg binary</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-report: log summaries</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-mcp: MCP server</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-otlp: OTLP/HTTP export</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-redact: redaction</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-tower: tower access logs</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-test: test capture</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-wasm: WebAssembly</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rlg-ebpf: process enrichment</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>rustlogs.com: this site, released with them</li>
+    <!-- Up to twelve pills, stream_1 to stream_12; unset ones are skipped. -->
+    <ul class="stream" aria-label="{{stream_label}}">
+      {{#if stream_1}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_1}}</li>{{/if}}
+      {{#if stream_2}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_2}}</li>{{/if}}
+      {{#if stream_3}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_3}}</li>{{/if}}
+      {{#if stream_4}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_4}}</li>{{/if}}
+      {{#if stream_5}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_5}}</li>{{/if}}
+      {{#if stream_6}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_6}}</li>{{/if}}
+      {{#if stream_7}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_7}}</li>{{/if}}
+      {{#if stream_8}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_8}}</li>{{/if}}
+      {{#if stream_9}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_9}}</li>{{/if}}
+      {{#if stream_10}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_10}}</li>{{/if}}
+      {{#if stream_11}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_11}}</li>{{/if}}
+      {{#if stream_12}}<li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_12}}</li>{{/if}}
     </ul>
   </div>
 </section>
@@ -261,7 +250,7 @@
     <div class="prose">{{!content}}</div>
     <div class="cta-row">
       <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-      <a class="btn btn-secondary" href="https://github.com/sebastienrousseau/rlg">Source on GitHub</a>
+      {{#if repo_url}}<a class="btn btn-secondary" href="{{repo_url}}">{{repo_label}}</a>{{/if}}
     </div>
   </div>
 </section>

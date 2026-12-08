@@ -1,4 +1,4 @@
-# Typed front-matter contract for rustlogs.com.
+# Typed front-matter contract for the Journal theme.
 #
 # ssg validates every page carrying `schema = "page"` against this at
 # compile time, so a page missing one of the fields its layout prints fails
@@ -49,5 +49,48 @@ required = true
 
 [[schemas.fields]]
 name = "lead"
+type = "string"
+required = true
+
+# Brand keys the shared chrome (base, header, footer) prints on every
+# page; see README.md for the full list.
+
+[[schemas.fields]]
+name = "brand_name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "brand_id"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "product_description"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "product_license"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "author_type"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "author_name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "author_url"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "licence_note"
 type = "string"
 required = true

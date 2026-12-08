@@ -1,8 +1,8 @@
-# Site theme of rustlogs.com, extracted from the site's own _layouts/ and
-# _posts/. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "rlg"
-site_title = "rlg: near-lock-free structured logging for Rust"
-site_description = "rlg (RustLogs) is a structured logging library for Rust: records leave the calling thread through a ring buffer, and a background thread formats them in one of 14 formats and writes them to os_log on macOS, journald on Linux or standard output."
+# Sample site for the Journal theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: structured logging"
+site_description = "Sample site for an open-source logging library, built with the Journal theme."
 base_url = "https://example.com"
 language = "en-GB"
 

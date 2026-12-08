@@ -1,12 +1,12 @@
 ---
-name: "rlg"
-short_name: "rlg"
-title: "Terms of use for rustlogs.com and rlg | rlg"
-description: "The terms for using rustlogs.com, and the licences that apply to rlg and to the source of this website, Apache-2.0 or MIT."
-keywords: "rlg terms, rlg licence"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Terms of use | Your library"
+description: "The licence that applies to Your library and to the content of this site."
+keywords: "terms, licence, mit"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "terms"
@@ -14,26 +14,65 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
 headline: "Terms of use"
-lead: "Short and plain: the software and this site are offered as they are."
+lead: "Plain terms: an open licence for the code, and for this site."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+manual_url: "https://example.com/your-library/manual/"
+manual_label: "User manual"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "logging-off-the-calling-thread"
+nav_feature_1_title: "Off-thread logging"
+nav_feature_1_desc: "A ring buffer on the caller, formatting in the background."
+nav_feature_2_anchor: "structured-output-formats"
+nav_feature_2_title: "Output formats"
+nav_feature_2_desc: "JSON, logfmt, OTLP and more, per record."
+nav_feature_3_anchor: "redaction"
+nav_feature_3_title: "Redaction"
+nav_feature_3_desc: "Tokens and emails scrubbed before they are written."
+nav_feature_4_anchor: "logs-for-ai-agents-over-mcp"
+nav_feature_4_title: "MCP server"
+nav_feature_4_desc: "Log files as tools for AI agents."
+nav_start_desc: "Add the library and write a first record."
+nav_guide_desc: "Records, levels, formats and build features."
+nav_migration_desc: "Move over from another logging library."
+nav_performance_desc: "What a log call costs on the calling thread."
+footer_feature_1_anchor: "logging-off-the-calling-thread"
+footer_feature_1_label: "Off-thread logging"
+footer_feature_2_anchor: "structured-output-formats"
+footer_feature_2_label: "Output formats"
+footer_feature_3_anchor: "native-system-sinks"
+footer_feature_3_label: "System sinks"
+footer_feature_4_anchor: "redaction"
+footer_feature_4_label: "Redaction"
+footer_feature_5_anchor: "opentelemetry-export"
+footer_feature_5_label: "OpenTelemetry export"
+footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
+footer_feature_6_label: "MCP server"
 ---
-## Which licence applies to rlg?
+## Which licence applies to Your library?
 
-rlg is free software under the
-[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) or the
-[MIT licence](https://opensource.org/licenses/MIT), at your option. You may
-use, study, share and change it on the terms of either licence, which come
-with no warranty.
+Your library is free software under the MIT licence. It is provided as is,
+without warranty of any kind.
 
 ## Which licence applies to this website?
 
-The source of rustlogs.com is available under Apache-2.0 or MIT, at your
-option, in the
-[rustlogs.github.io repository](https://github.com/sebastienrousseau/rustlogs.github.io).
-Its theme is built on Prism, which is MIT-licensed.
+The text and code samples on this site are under the MIT licence too, so you
+can copy them into your own project.
 
 ## Anything else?
 
-The information on this site is provided in good faith and may lag behind the
-latest release; the README, the API reference on docs.rs and the security
-policy in the rlg repository are the reference. Report a mistake through
-the [contact page](/contact/).
+Questions about these terms go to hello@example.com.

@@ -1,134 +1,88 @@
 ---
-name: "rlg"
-short_name: "rlg"
-title: "Sécurité de rlg : signalement, contrôles, vérification | rlg"
-description: "Comment signaler une vulnérabilité de rlg, où le code unsafe est permis, les contrôles du moteur, la chaîne d'approvisionnement et la vérification."
-keywords: "sécurité rlg, signaler une vulnérabilité rlg, unsafe journalisation Rust, sbom rlg, cosign verify rlg"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Sécurité | Your library"
+description: "Comment signaler une vulnérabilité dans Your library, ce qui est vérifié et comment vérifier une version."
+keywords: "sécurité, signalement de vulnérabilité, fuzzing, versions signées"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Le modèle de sécurité et comment le vérifier"
-lead: "Ce que rlg garantit, ce qu'il vous laisse, et la preuve de chaque affirmation."
+headline: "Sécurité"
+lead: "Ce qui est vérifié, ce qui ne l'est pas, et comment signaler un problème."
 nav_security: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+manual_url: "https://example.com/your-library/manual/"
+manual_label: "Manuel"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "logging-off-the-calling-thread"
+nav_feature_1_title: "Journalisation hors du fil"
+nav_feature_1_desc: "Un tampon circulaire côté appelant, le formatage en arrière-plan."
+nav_feature_2_anchor: "structured-output-formats"
+nav_feature_2_title: "Formats de sortie"
+nav_feature_2_desc: "JSON, logfmt, OTLP et d'autres, par enregistrement."
+nav_feature_3_anchor: "redaction"
+nav_feature_3_title: "Masquage"
+nav_feature_3_desc: "Jetons et e-mails masqués avant l'écriture."
+nav_feature_4_anchor: "logs-for-ai-agents-over-mcp"
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Les fichiers journaux comme outils pour les agents IA."
+nav_start_desc: "Ajoutez la bibliothèque et écrivez un premier enregistrement."
+nav_guide_desc: "Enregistrements, niveaux, formats et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de journalisation."
+nav_performance_desc: "Ce que coûte un appel de journalisation à l'appelant."
+footer_feature_1_anchor: "logging-off-the-calling-thread"
+footer_feature_1_label: "Journalisation hors du fil"
+footer_feature_2_anchor: "structured-output-formats"
+footer_feature_2_label: "Formats de sortie"
+footer_feature_3_anchor: "native-system-sinks"
+footer_feature_3_label: "Journaux du système"
+footer_feature_4_anchor: "redaction"
+footer_feature_4_label: "Masquage"
+footer_feature_5_anchor: "opentelemetry-export"
+footer_feature_5_label: "Export OpenTelemetry"
+footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
+footer_feature_6_label: "Serveur MCP"
 ---
 ## Comment signaler une vulnérabilité ?
 
-En privé, via le
-[formulaire de signalement de GitHub](https://github.com/sebastienrousseau/rlg/security/advisories/new) ;
-la [politique de sécurité](https://github.com/sebastienrousseau/rlg/security/policy)
-de rlg explique la suite. N'ouvrez pas de ticket public. Joignez un exemple
-minimal qui reproduit le problème, la version concernée et votre évaluation
-de l'impact. La politique vise un accusé de réception sous 5 jours ouvrés.
-Seule la dernière version 0.0.x publiée reçoit des correctifs de sécurité.
+Écrivez à security@example.com. N'ouvrez pas de ticket public. Vous recevrez
+un accusé de réception, et un correctif est publié avant que le problème ne
+soit rendu public.
 
-## Où le code unsafe est-il permis ?
+## Qu'est-ce qui est vérifié ?
 
-`unsafe_code` est interdit dans chaque crate de l'espace de travail. Les
-exceptions sont les appels à travers une frontière C, chacun dans un module
-signalé avec un commentaire de sûreté : `syslog(3)` pour la sortie macOS dans
-`rlg`, et les appels d'identifiant de thread et d'utilisateur dans
-`rlg-ebpf`.
+- Le moteur passe un vérificateur de modèles de concurrence.
+- Chaque entrée analysée par la bibliothèque est soumise au fuzzing.
+- Le code unsafe est refusé dans tout l'espace de travail.
 
-## Quelles limites impose-t-il aux ressources ?
+## À quoi faire attention ?
 
-- Le tampon circulaire est borné à 65 536 enregistrements ; quand il est
-  plein, les plus anciens sont abandonnés et comptés, si bien qu'une rafale
-  ne peut pas faire croître la mémoire sans limite.
-- `rlg-otlp` plafonne les en-têtes de réponse d'un collecteur à 16 Kio, met
-  chaque requête sous délai et refuse les points de terminaison `https://`,
-  faute de pile TLS propre.
-- `rlg-mcp` ne lit que des fichiers ordinaires sous sa racine de journaux
-  (`--root`, sinon `RLG_MCP_ROOT`, sinon le répertoire courant avec un
-  avertissement) ; un chemin hors de cette racine, par `..`, un chemin absolu
-  ou un lien symbolique, reçoit un unique message de refus. Les lectures sont
-  bornées à 64 Mio par fichier, 1 Mio par ligne (les lignes plus longues sont
-  ignorées), 10 000 enregistrements par réponse et 1 000 correspondances de
-  motif. Ses transports HTTP plafonnent un message à 1 Mio et les sessions
-  ouvertes à 64 par défaut. `--root` devient obligatoire à partir de la
-  première version publiée le 2027-02-26 ou après.
-- Aucun champ ne peut forger un enregistrement : depuis la 0.0.21, chaque
-  format texte échappe les caractères de contrôle et ses propres délimiteurs,
-  et les valeurs journald contenant des sauts de ligne utilisent la forme de
-  champ binaire.
-- `rlg-otlp` refuse une URL de point de terminaison contenant des caractères
-  de contrôle, des espaces ou des caractères non ASCII, et résout le DNS dans
-  le délai de la requête.
-- Sous Unix, les fichiers de journaux sont créés en `0640` et les répertoires
-  en `0750`, et la rotation n'écrase jamais une archive.
-- La sortie `Debug` de `Config` et `Config::diff` masquent les valeurs de
-  `env_vars`, et `rlg-tower` ne journalise un en-tête de trace que s'il s'agit
-  d'un `traceparent` ou d'un identifiant court et simple.
-- Les enregistrements encore dans le tampon quand le processus est tué, avant
-  que le `FlushGuard` soit libéré, sont perdus.
+Les journaux contiennent souvent des données personnelles. Activez le
+masquage, et protégez les fichiers journaux comme les données qu'ils
+décrivent.
 
-Le [modèle de menaces](https://github.com/sebastienrousseau/rlg/blob/main/docs/THREAT-MODEL.md)
-nomme chaque frontière de confiance, ce qui la protège et ce qui reste ouvert.
+## Comment vérifier une version ?
 
-## Qu'est-ce qui est vérifié, et à quelle fréquence ?
-
-| Contrôle | Ce qu'il couvre | Quand |
-| :--- | :--- | :--- |
-| Miri | Le comportement indéfini dans le moteur et l'appel `syslog` | Chaque push sur `main`, et les pull requests qui touchent le moteur |
-| Loom | La poignée de main d'arrêt et le compteur de sessions, sous chaque entrelacement de threads | Les pull requests qui touchent le moteur |
-| Kani | La conversion des niveaux et le compteur de sessions, vérifiés par modèle | Les fusions sur `main` et chaque semaine |
-| cargo-fuzz | Cinq cibles : l'analyse d'un enregistrement, les noms de formats, le chargement de la configuration, le masquage, le rendu d'une ligne (`render_one_line`) | 30 secondes chacune quand le workflow Fuzz Smoke est lancé à la main |
-| proptest | La sortie des formats, la règle NDJSON d'une ligne par enregistrement, les filtres | Chaque exécution des tests |
-| cargo-semver-checks | Les changements incompatibles non annoncés | Les pull requests qui touchent les crates |
-
-La suite de tests maintient la couverture de lignes à 95 % ou plus.
-
-## Comment la chaîne d'approvisionnement est-elle contrôlée ?
-
-- `cargo deny` vérifie les licences, les avis de sécurité et les sources, sur
-  toutes les fonctionnalités.
-- `cargo vet` exige que chaque dépendance soit auditée, importée d'un
-  ensemble d'audits de confiance, ou exemptée avec une raison.
-- Les crates sont publiées depuis la CI par le Trusted Publishing de
-  crates.io.
-- Chaque version porte des nomenclatures logicielles SPDX et CycloneDX,
-  signées sans clé avec Sigstore.
-
-## Vérifier une version
-
-Depuis la version 0.0.15, chaque nomenclature est accompagnée d'un bundle
-Sigstore. Avec cosign 3 ou plus récent :
-
-```bash
-TAG=v0.0.23
-BASE="https://github.com/sebastienrousseau/rlg/releases/download/${TAG}"
-for f in sbom.spdx.json sbom.cyclonedx.json; do
-  curl -sLO "${BASE}/${f}"
-  curl -sLO "${BASE}/${f}.sigstore.json"
-  cosign verify-blob \
-    --bundle "${f}.sigstore.json" \
-    --certificate-identity-regexp \
-      'https://github.com/sebastienrousseau/rlg/.github/workflows/release.yml@refs/tags/v[0-9]+.*' \
-    --certificate-oidc-issuer https://token.actions.githubusercontent.com \
-    "$f"
-done
-```
-
-Chaque fichier doit afficher `Verified OK`. Les versions jusqu'à la 0.0.14
-portent à la place un `.sig` et un `.crt` par fichier ; la
-[procédure de vérification](https://github.com/sebastienrousseau/rlg/blob/main/pkg/VERIFY.md)
-couvre les deux, ainsi que la vérification de la signature SSH d'un tag de
-version avec les clés de `KEYS.asc`. Les binaires précompilés sont listés
-avec leur SHA-256 dans le fichier `SHA256SUMS` de chaque version.
-
-### L'image de conteneur rlg-mcp
-
-Depuis la 0.0.21, l'image `ghcr.io/sebastienrousseau/rlg-mcp` est construite
-avec sa provenance et une nomenclature, et signée sans clé avec cosign.
-Vérifiez-la avant de l'exécuter :
-
-```bash
-cosign verify ghcr.io/sebastienrousseau/rlg-mcp:0.0.23 \
-  --certificate-identity-regexp '^https://github.com/sebastienrousseau/rlg/' \
-  --certificate-oidc-issuer https://token.actions.githubusercontent.com
-```
+Chaque version est signée et accompagnée d'une nomenclature logicielle.
+Vérifiez la signature avant de la déployer.

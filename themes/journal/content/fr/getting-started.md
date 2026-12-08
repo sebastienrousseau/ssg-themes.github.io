@@ -1,121 +1,102 @@
 ---
-name: "rlg"
-short_name: "rlg"
-title: "Bien démarrer avec rlg : un premier enregistrement | rlg"
-description: "Ajoutez rlg à un projet Rust, émettez un enregistrement structuré, choisissez un format et un niveau, et voyez où il est écrit."
-keywords: "démarrer avec rlg, cargo add rlg, exemple de journalisation structurée Rust, rlg init"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Démarrage | Your library"
+description: "Ajoutez Your library à un projet Rust et écrivez un premier enregistrement structuré."
+keywords: "démarrage, journalisation structurée, rust"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "getting-started"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Bien démarrer"
+eyebrow: "Démarrage"
 headline: "Votre premier enregistrement structuré"
-lead: "D'un projet Rust vide à un enregistrement JSON dans le journal du système, en un seul fichier."
+lead: "D'un projet vide à une ligne de journal structurée en quelques minutes."
 nav_docs: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+manual_url: "https://example.com/your-library/manual/"
+manual_label: "Manuel"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "logging-off-the-calling-thread"
+nav_feature_1_title: "Journalisation hors du fil"
+nav_feature_1_desc: "Un tampon circulaire côté appelant, le formatage en arrière-plan."
+nav_feature_2_anchor: "structured-output-formats"
+nav_feature_2_title: "Formats de sortie"
+nav_feature_2_desc: "JSON, logfmt, OTLP et d'autres, par enregistrement."
+nav_feature_3_anchor: "redaction"
+nav_feature_3_title: "Masquage"
+nav_feature_3_desc: "Jetons et e-mails masqués avant l'écriture."
+nav_feature_4_anchor: "logs-for-ai-agents-over-mcp"
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Les fichiers journaux comme outils pour les agents IA."
+nav_start_desc: "Ajoutez la bibliothèque et écrivez un premier enregistrement."
+nav_guide_desc: "Enregistrements, niveaux, formats et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de journalisation."
+nav_performance_desc: "Ce que coûte un appel de journalisation à l'appelant."
+footer_feature_1_anchor: "logging-off-the-calling-thread"
+footer_feature_1_label: "Journalisation hors du fil"
+footer_feature_2_anchor: "structured-output-formats"
+footer_feature_2_label: "Formats de sortie"
+footer_feature_3_anchor: "native-system-sinks"
+footer_feature_3_label: "Journaux du système"
+footer_feature_4_anchor: "redaction"
+footer_feature_4_label: "Masquage"
+footer_feature_5_anchor: "opentelemetry-export"
+footer_feature_5_label: "Export OpenTelemetry"
+footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
+footer_feature_6_label: "Serveur MCP"
 ---
 ## De quoi ai-je besoin ?
 
-Rust 1.89.0 ou plus récent : la version minimale de Rust déclarée par rlg, sur
-laquelle la CI construit chaque bibliothèque et chaque binaire. rlg utilise
-l'édition 2024. Les sorties natives demandent macOS ou Linux ; ailleurs, y
-compris sous Windows, rlg écrit sur la sortie standard.
+Une chaîne d'outils Rust stable récente et Cargo.
 
 ## Comment l'ajouter ?
 
-```bash
-cargo add rlg
+```sh
+cargo add your-library
 ```
-
-ou dans `Cargo.toml` :
-
-```toml
-[dependencies]
-rlg = "0.0.23"
-```
-
-Une seule fonctionnalité Cargo est active par défaut : `config`, qui charge une
-`Config` depuis des fichiers TOML et l'environnement. Le
-[guide de l'API](/guide/#cargo-features) liste chaque fonctionnalité
-de chaque crate.
 
 ## Comment écrire un enregistrement ?
 
 ```rust
-use rlg::log::Log;
-use rlg::log_format::LogFormat;
+use your_library::Log;
 
 fn main() {
-    // Keep the guard for the life of the program: dropping it flushes
-    // pending records and stops the background thread.
-    let _guard = rlg::init().unwrap();
-
-    Log::info("User authenticated")
-        .component("auth-service")
+    let _guard = your_library::init();
+    Log::info("User signed in")
+        .component("auth")
         .with("user_id", 42)
-        .format(LogFormat::JSON)
         .fire();
 }
 ```
 
-`Log::info` commence un enregistrement ; `Log::trace`, `debug`, `verbose`,
-`warn`, `error`, `fatal` et `critical` en commencent un à un autre niveau.
-`.with` ajoute un attribut de n'importe quel type sérialisable en JSON, et
-`.fire()` remet l'enregistrement au thread d'arrière-plan.
+Gardez le garde en vie pendant toute l'exécution : sa libération vide les
+enregistrements encore dans le tampon.
 
 ## Où va l'enregistrement ?
 
-Dans le journal de la plateforme. Sous macOS, lisez-le avec
-`log show --last 1m` ; sous Linux, avec `journalctl -t <votre-binaire>` : rlg
-envoie le nom du programme comme `SYSLOG_IDENTIFIER`. Pour voir les
-enregistrements sur la sortie standard pendant le développement, définissez
-`RLG_FALLBACK_STDOUT=1` :
-
-```bash
-RLG_FALLBACK_STDOUT=1 cargo run
-```
-
-```json
-{"Attributes":{"caller":"src/main.rs:13","user_id":42},"Component":"auth-service","Description":"User authenticated","Format":"JSON","Level":"INFO","SessionID":1,"Timestamp":"2026-10-26T14:48:05.812932000Z"}
-```
-
-L'attribut `caller` enregistre le fichier et la ligne qui ont appelé `fire()`.
-
-## Comment régler le niveau et le format par défaut ?
-
-Utilisez le constructeur au lieu de `rlg::init()` :
-
-```rust
-use rlg::log_format::LogFormat;
-use rlg::log_level::LogLevel;
-
-let _guard = rlg::builder()
-    .level(LogLevel::WARN)
-    .format(LogFormat::Logfmt)
-    .init()
-    .expect("rlg is already initialised");
-```
-
-Le format du constructeur s'applique aux enregistrements venus de la façade
-`log` ; sans lui, ils sont en logfmt dans un terminal et en JSON dans un tube
-ou un fichier. Un enregistrement que vous construisez vous-même garde le
-format que vous lui donnez, et il est écrit en `MCP` si vous n'en donnez
-aucun. `RUST_LOG=debug` règle le niveau sans modifier le code.
-
-## Mes appels log et tracing fonctionnent-ils encore ?
-
-Oui. `rlg::init()` installe rlg derrière la façade `log` et comme abonné
-`tracing`, de sorte que les appels existants `log::warn!` et
-`tracing::info!` sont eux aussi écrits par rlg.
+Au journal du système par défaut. Définissez `LOG_FORMAT=json` pour écrire
+du JSON sur la sortie standard à la place.
 
 ## Et ensuite ?
 
-- Le [guide de l'API](/guide/) pour les niveaux, les formats, la
-  configuration et les fonctionnalités Cargo.
-- Le [guide de migration](/migration/) si vous venez de `log`, `slog` ou
-  `tracing`.
-- Le [manuel](https://docs.rustlogs.com/manual/index.html) et la référence de l'API sur
-  [docs.rs](https://docs.rs/rlg).
+Le [guide de l'API](/fr/guide/) présente les niveaux, les formats et les
+options de compilation.

@@ -1,82 +1,83 @@
 ---
-name: "rlg"
-short_name: "rlg"
-title: "Performances : le coût de fire() pour l'appelant | rlg"
-description: "Le coût mesuré de fire() de rlg face à tracing et log sur un runner GitHub, les chiffres de contention, et comment les reproduire."
-keywords: "benchmark rlg, performances de journalisation Rust, rlg contre tracing, latence de fire()"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Performances | Your library"
+description: "Comment mesurer ce que coûte un appel de journalisation à l'appelant, sur votre matériel."
+keywords: "mesures de performance, performances, latence de journalisation"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performances"
-headline: "Ce qu'un enregistrement coûte à votre thread"
-lead: "Des mesures publiées dans le dépôt rlg, avec la machine dont elles viennent et ce qu'elles ne montrent pas."
+headline: "Mesurer les performances"
+lead: "Ce qui compte, c'est le temps passé par l'appelant : c'est ce que mesurent les tests."
 nav_docs: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+manual_url: "https://example.com/your-library/manual/"
+manual_label: "Manuel"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "logging-off-the-calling-thread"
+nav_feature_1_title: "Journalisation hors du fil"
+nav_feature_1_desc: "Un tampon circulaire côté appelant, le formatage en arrière-plan."
+nav_feature_2_anchor: "structured-output-formats"
+nav_feature_2_title: "Formats de sortie"
+nav_feature_2_desc: "JSON, logfmt, OTLP et d'autres, par enregistrement."
+nav_feature_3_anchor: "redaction"
+nav_feature_3_title: "Masquage"
+nav_feature_3_desc: "Jetons et e-mails masqués avant l'écriture."
+nav_feature_4_anchor: "logs-for-ai-agents-over-mcp"
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Les fichiers journaux comme outils pour les agents IA."
+nav_start_desc: "Ajoutez la bibliothèque et écrivez un premier enregistrement."
+nav_guide_desc: "Enregistrements, niveaux, formats et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de journalisation."
+nav_performance_desc: "Ce que coûte un appel de journalisation à l'appelant."
+footer_feature_1_anchor: "logging-off-the-calling-thread"
+footer_feature_1_label: "Journalisation hors du fil"
+footer_feature_2_anchor: "structured-output-formats"
+footer_feature_2_label: "Formats de sortie"
+footer_feature_3_anchor: "native-system-sinks"
+footer_feature_3_label: "Journaux du système"
+footer_feature_4_anchor: "redaction"
+footer_feature_4_label: "Masquage"
+footer_feature_5_anchor: "opentelemetry-export"
+footer_feature_5_label: "Export OpenTelemetry"
+footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
+footer_feature_6_label: "Serveur MCP"
 ---
-## Qu'est-ce qui est mesuré ?
+## Que mesure-t-on ?
 
-La suite `competitive_bench` mesure le coût, pour le **thread appelant**,
-de l'émission d'un enregistrement. Les trois concurrents ne font pas le même
-travail :
+Le temps entre l'appel et son retour sur le fil appelant, pour un
+enregistrement qui passe le filtre de niveau et pour un qui ne le passe pas.
 
-- **`fire()` de rlg** vérifie le niveau et pousse l'enregistrement dans le
-  tampon circulaire. Le formatage et les entrées-sorties ont lieu plus tard,
-  sur le thread d'arrière-plan, et ne sont pas dans la partie chronométrée.
-- **`tracing::info!`** passe par un abonné `tracing_subscriber::fmt` qui
-  formate l'événement sur le thread appelant et l'écrit dans un writer qui le
-  jette.
-- **`log::info!`** va vers un logger qui ne fait rien : le coût de la façade
-  seule.
+## Comment lancer les mesures ?
 
-## Les chiffres
-
-D'après le fichier
-[docs/BENCHMARKS.md](https://github.com/sebastienrousseau/rlg/blob/main/docs/BENCHMARKS.md)
-du dépôt : une exécution sur un runner GitHub `ubuntu-latest`, Rust stable,
-profil release, sur la branche de version 0.0.13
-([exécution 36802323103](https://github.com/sebastienrousseau/rlg/actions/runs/36802323103)),
-publiée le 1er octobre 2026. Ces chiffres précèdent le travail sur la
-contention de la 0.0.14 décrit plus bas et n'ont pas été republiés depuis :
-ils décrivent donc la 0.0.13, pas la 0.0.23. Temps typique par itération,
-avec l'intervalle de confiance à 95 % de Criterion.
-
-| Scénario | `fire()` de rlg | `tracing::info!` | `log::info!` (sans effet) |
-| :--- | ---: | ---: | ---: |
-| Un enregistrement | 598 ns (582 à 615) | 591 ns (589 à 593) | 2,7 ns |
-| Un enregistrement, 3 attributs | 947 ns (923 à 969) | 1 117 ns (1 115 à 1 120) | 3,0 ns |
-| Rafale de 10 000 enregistrements | 6,86 ms (6,57 à 7,20) | 6,97 ms (6,95 à 7,00) | 0,03 ms |
-| Distribution des latences | 649 ns (639 à 659) | 587 ns (585 à 590) | 2,7 ns |
-
-## Comment les lire ?
-
-Sur le thread appelant, rlg coûte à peu près ce que coûte `tracing`, et moins
-avec des attributs, alors que `tracing` a déjà formaté l'événement et rlg pas
-encore. Ce que rlg apporte, c'est que l'appelant n'attend jamais les
-entrées-sorties de la sortie, ce que le writer de cette suite, qui jette tout,
-ne met pas à l'épreuve. La vitesse des runners varie d'une exécution à
-l'autre : comparez à l'intérieur d'une même exécution, pas entre exécutions.
-
-## Et avec plusieurs threads ?
-
-La version 0.0.14 a réduit la contention entre producteurs. Sur la machine de
-développement du mainteneur, avec huit threads qui journalisent en même
-temps, `fire()` est passé de 3,9 à 1,8 µs par appel, et de 3,0 à 0,95 µs avec
-la fonctionnalité `fast-queue`. Ces chiffres viennent du
-[CHANGELOG](https://github.com/sebastienrousseau/rlg/blob/main/CHANGELOG.md),
-pas d'une exécution publiée.
-
-## Comment les reproduire ?
-
-Depuis un clone du dépôt :
-
-```bash
-cargo bench -p rlg --bench competitive_bench
+```sh
+cargo bench
 ```
 
-Chaque tag de version exécute aussi tous les benchmarks de l'espace de
-travail sur un runner GitHub et conserve le rapport Criterion comme artefact
-de workflow pendant 90 jours.
+Lancez-les sur une machine au repos pour des chiffres stables.
+
+## Et avec plusieurs fils ?
+
+Un second test émet des enregistrements depuis plusieurs fils à la fois, et
+indique combien de fois le tampon était plein.

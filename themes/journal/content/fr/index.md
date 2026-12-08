@@ -1,57 +1,183 @@
 ---
-name: "rlg"
-short_name: "rlg"
-title: "rlg : journalisation structurée pour Rust"
-description: "rlg (RustLogs) est une journalisation structurée pour Rust : fire() pousse un enregistrement dans un tampon, un thread le formate et l'écrit."
-keywords: "rlg, RustLogs, journalisation Rust, journalisation structurée, tampon circulaire, journald, os_log, OTLP, MCP, masquage des journaux"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Your library : une journalisation structurée hors du chemin critique"
+description: "Your library est un exemple de bibliothèque de journalisation structurée : un tampon circulaire côté appelant, le formatage en arrière-plan, de nombreux formats de sortie et les journaux natifs du système."
+keywords: "bibliothèque de journalisation, journalisation structurée, journaux json, opentelemetry, rust"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "index"
 language: "fr-FR"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Bibliothèque Rust libre"
-headline: "La journalisation structurée pour Rust, sans formatage sur votre thread"
-lead: "rlg pousse chaque enregistrement dans un tampon circulaire et rend la main. Un thread d'arrière-plan le formate dans l'un de 14 formats et l'écrit dans os_log sous macOS, journald sous Linux ou sur la sortie standard."
+eyebrow: "Bibliothèque de journalisation libre"
+headline: "Une journalisation structurée hors de votre chemin critique"
+lead: "Your library confie chaque enregistrement à un fil d'arrière-plan par un tampon circulaire : un appel de journalisation ne coûte presque rien à l'appelant."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+manual_url: "https://example.com/your-library/manual/"
+manual_label: "Manuel"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "logging-off-the-calling-thread"
+nav_feature_1_title: "Journalisation hors du fil"
+nav_feature_1_desc: "Un tampon circulaire côté appelant, le formatage en arrière-plan."
+nav_feature_2_anchor: "structured-output-formats"
+nav_feature_2_title: "Formats de sortie"
+nav_feature_2_desc: "JSON, logfmt, OTLP et d'autres, par enregistrement."
+nav_feature_3_anchor: "redaction"
+nav_feature_3_title: "Masquage"
+nav_feature_3_desc: "Jetons et e-mails masqués avant l'écriture."
+nav_feature_4_anchor: "logs-for-ai-agents-over-mcp"
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Les fichiers journaux comme outils pour les agents IA."
+nav_start_desc: "Ajoutez la bibliothèque et écrivez un premier enregistrement."
+nav_guide_desc: "Enregistrements, niveaux, formats et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de journalisation."
+nav_performance_desc: "Ce que coûte un appel de journalisation à l'appelant."
+footer_feature_1_anchor: "logging-off-the-calling-thread"
+footer_feature_1_label: "Journalisation hors du fil"
+footer_feature_2_anchor: "structured-output-formats"
+footer_feature_2_label: "Formats de sortie"
+footer_feature_3_anchor: "native-system-sinks"
+footer_feature_3_label: "Journaux du système"
+footer_feature_4_anchor: "redaction"
+footer_feature_4_label: "Masquage"
+footer_feature_5_anchor: "opentelemetry-export"
+footer_feature_5_label: "Export OpenTelemetry"
+footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
+footer_feature_6_label: "Serveur MCP"
+stage_1_label: "Emplacements du tampon"
+stage_1_value: "65 536"
+stage_1_code: "Log::info(..).fire()"
+stage_1_pill: "sans verrou"
+stage_2_label: "Erreurs, en JSON"
+stage_2_value: "Tout format"
+stage_2_pill: "CLI"
+stage_2_code: "your-library --min-level error --format json"
+stage_3_title: "redactor.scrub(record)"
+stage_3_value: "token [REDACTED] rejected"
+stage_3_meta: "e-mail et client_ip masqués aussi"
+platform_1: "macOS : journal unifié"
+platform_2: "Linux : journald"
+platform_3: "Windows : stdout"
+platform_4: "WebAssembly"
+platform_5: "Collecteur OpenTelemetry"
+features_heading: "Une journalisation structurée hors de votre chemin critique"
+feature_1_title: "Hors du fil appelant"
+feature_1_anchor: "logging-off-the-calling-thread"
+feature_1_link: "Le fonctionnement du moteur"
+feature_1_text: "Un appel vérifie le niveau et dépose l'enregistrement dans un tampon circulaire. Un fil d'arrière-plan le formate et fait les entrées-sorties."
+feature_2_title: "Formats de sortie structurés"
+feature_2_anchor: "structured-output-formats"
+feature_2_link: "Voir tous les formats"
+feature_2_text: "JSON, NDJSON, logfmt, OTLP, le Common Log Format et d'autres, choisis par enregistrement."
+feature_3_title: "Journaux natifs du système"
+feature_3_anchor: "native-system-sinks"
+feature_3_link: "Où vont les enregistrements"
+feature_3_text: "Les enregistrements vont au journal unifié sur macOS, à journald sur Linux et sur la sortie standard ailleurs."
+feature_4_title: "Masquage"
+feature_4_anchor: "redaction"
+feature_4_link: "Ce qui est masqué"
+feature_4_text: "Numéros de carte, jetons, adresses e-mail et IP sont masqués avant l'écriture d'un enregistrement."
+feature_5_title: "Export OpenTelemetry"
+feature_5_anchor: "opentelemetry-export"
+feature_5_link: "Le fonctionnement de l'export"
+feature_5_text: "Un exportateur envoie les enregistrements en OTLP/HTTP à un collecteur OpenTelemetry local, qui les transmet à votre service."
+feature_6_title: "Des journaux pour les agents IA"
+feature_6_anchor: "logs-for-ai-agents-over-mcp"
+feature_6_link: "Ce que les agents peuvent demander"
+feature_6_text: "Un serveur MCP permet aux agents IA de suivre, filtrer et résumer les fichiers journaux, sur stdio ou HTTP."
+highlights_id: "tools"
+highlights_eyebrow: "Outils en ligne de commande"
+highlights_heading: "Trois exécutables pour vos journaux existants"
+highlights_lead: "Chacun s'installe avec cargo install, ou est fourni précompilé avec chaque version."
+highlight_1_tag: "cli"
+highlight_1_title: "your-library"
+highlight_1_href: "features/#command-line-tools"
+highlight_1_link: "Filtrer et convertir"
+highlight_1_text: "Filtre les enregistrements par niveau, composant ou attribut, et les convertit dans tout format pris en charge."
+highlight_2_tag: "report"
+highlight_2_title: "your-library-report"
+highlight_2_href: "features/#command-line-tools"
+highlight_2_link: "Résumer un journal"
+highlight_2_text: "Résume un journal par niveau et par composant, et classe les messages les plus fréquents."
+highlight_3_tag: "mcp"
+highlight_3_title: "your-library-mcp"
+highlight_3_href: "features/#logs-for-ai-agents-over-mcp"
+highlight_3_link: "Connecter un agent"
+highlight_3_text: "Un serveur MCP qui permet à un agent IA de suivre, filtrer et résumer des fichiers journaux."
+install_heading: "Un enregistrement structuré en quelques lignes de Rust"
+install_lead: "Initialisez une fois, gardez le garde, et émettez des enregistrements de partout."
+install_label: "Installer Your library"
+install_1: "cargo add your-library"
+install_2: "cargo install your-library-cli"
+code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::Log;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() \u007b\n    <span class\u003d\"syn-comment\">// Dropping the guard flushes pending records.</span>\n    <span class\u003d\"syn-keyword\">let</span> _guard \u003d your_library::<span class\u003d\"syn-function\">init</span>();\n\n    Log::<span class\u003d\"syn-function\">info</span>(<span class\u003d\"syn-string\">\"User signed in\"</span>)\n        .<span class\u003d\"syn-function\">component</span>(<span class\u003d\"syn-string\">\"auth\"</span>)\n        .<span class\u003d\"syn-function\">with</span>(<span class\u003d\"syn-string\">\"user_id\"</span>, <span class\u003d\"syn-number\">42</span>)\n        .<span class\u003d\"syn-function\">fire</span>();\n\u007d"
+trust_heading: "Vérifiée au-delà de ses propres tests"
+trust_lead: "Your library teste son moteur avec un vérificateur de concurrence, soumet ses entrées au fuzzing et signe ce qu'elle publie."
+trust_text: "La page sécurité indique ce qui a été vérifié et ce qui ne l'a pas été."
+trust_cta: "Lire la page sécurité"
+metric_1_label: "Code unsafe"
+metric_1_value: "Refusé"
+metric_2_label: "Cibles de fuzzing"
+metric_2_value: "En CI"
+metric_3_label: "Nomenclature logicielle"
+metric_3_value: "Publiée"
+metric_4_label: "Artefacts publiés"
+metric_4_value: "Signés"
+scale_heading: "Ce que contient l'espace de travail"
+scale_lead: "Des chiffres d'exemple pour une bibliothèque de ce type."
+stat_1_label: "Formats de sortie"
+stat_1_value: "10+"
+stat_2_label: "Emplacements du tampon"
+stat_2_value: "65 536"
+stat_3_label: "Outils en ligne de commande"
+stat_3_value: "3"
+stat_4_label: "Crates"
+stat_4_value: "6"
+stream_label: "Crates de l'espace de travail"
+stream_1: "your-library : le moteur"
+stream_2: "your-library-core : niveaux et formats"
+stream_3: "your-library-cli : l'outil en ligne de commande"
+stream_4: "your-library-report : résumés de journaux"
+stream_5: "your-library-mcp : serveur MCP"
+stream_6: "your-library-otlp : export OTLP/HTTP"
 ---
-## Qu'est-ce que rlg ?
+## Qu'est-ce que Your library ?
 
-rlg, le projet RustLogs, est une bibliothèque de journalisation structurée
-pour Rust, libre et gratuite. Vous construisez un enregistrement avec un
-niveau, un message, un composant et des attributs typés, puis vous appelez
-`fire()`. `fire()` vérifie le niveau et pousse l'enregistrement dans un tampon
-circulaire de 65 536 emplacements ; un thread d'arrière-plan le formate et
-l'écrit dans le journal de la plateforme : `os_log` sous macOS, `journald`
-sous Linux, et la sortie standard ailleurs. Il est distribué sous double
-licence Apache-2.0 ou MIT.
+Your library est une bibliothèque libre de journalisation structurée pour
+Rust. Un appel vérifie le niveau, copie l'enregistrement dans un tampon
+circulaire et rend la main ; un fil d'arrière-plan le formate et l'écrit
+vers la destination choisie.
 
-## Qu'y a-t-il d'autre dans la boîte ?
+## Que contient-elle d'autre ?
 
-Dix crates compagnons, publiées à la même version que le moteur : un cœur
-`no_std` avec les niveaux et les 14 formats (depuis la 0.0.23), des outils en
-ligne de commande pour filtrer, convertir et résumer des journaux, un serveur
-MCP qui donne aux agents d'IA accès aux fichiers de journaux, un exportateur
-OpenTelemetry, un outil de masquage des secrets et des données personnelles,
-des journaux d'accès pour les services `tower`, des aides pour les tests et
-des liaisons WebAssembly. La [page des fonctionnalités](/features/) les
-présente une par une.
+Le masquage des secrets et des données personnelles, l'export vers un
+collecteur OpenTelemetry, un serveur MCP pour les agents IA et trois outils
+en ligne de commande. La [page fonctionnalités](/fr/features/) les présente.
 
-## Quand n'est-ce pas le bon choix ?
+## Quand n'est-elle pas le bon choix ?
 
-Quand vous journalisez quelques enregistrements par seconde, un thread
-d'arrière-plan et un grand tampon n'apportent rien qu'un logger synchrone ne
-donne déjà. Quand vous avez besoin de `#[instrument]`, de l'échantillonnage ou
-des processeurs de spans du SDK OpenTelemetry, gardez `tracing` et ajoutez-y
-rlg comme couche. Quand chaque enregistrement doit survivre à un plantage,
-rappelez-vous que les enregistrements attendent en mémoire que le thread
-d'arrière-plan les écrive. La [FAQ](/faqs/) liste les autres limites.
+Si chaque enregistrement doit être sur le disque avant que l'appel ne rende
+la main, écrivez de façon synchrone. La [FAQ](/fr/faqs/) détaille ce
+compromis.
 
-## Qui le fait ?
+## Qui la développe ?
 
-rlg est écrit par [Sebastien Rousseau](https://sebastienrousseau.com/). Le
-code source, le suivi des tickets et chaque version sont sur
-[GitHub](https://github.com/sebastienrousseau/rlg) ; les crates sont sur
-[crates.io](https://crates.io/crates/rlg). Pour en savoir plus, voir la
-[page À propos](/about/).
+Your library est écrite par les mainteneurs d'Example Co et ses
+contributeurs. Pour en savoir plus, consultez la [page à propos](/fr/about/).

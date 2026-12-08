@@ -1,12 +1,12 @@
 ---
-name: "rlg"
-short_name: "rlg"
-title: "Questions fréquentes sur rlg | rlg"
-description: "Réponses sur rlg : son coût face à tracing, les appels log et tracing, où vont les enregistrements, les spans, Windows, la stabilité et la licence."
-keywords: "faq rlg, rlg contre tracing, rlg windows, spans rlg, plantage rlg, licence rlg"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Questions fréquentes | Your library"
+description: "Réponses sur Your library : plantages, destinations, appels existants, agents IA et licence."
+keywords: "faq, journalisation structurée, mcp"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "faqs"
@@ -14,48 +14,79 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
 headline: "Questions fréquentes"
-lead: "Les réponses courtes d'abord ; chacune renvoie à la page qui donne le détail, quand il y en a une."
+lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+manual_url: "https://example.com/your-library/manual/"
+manual_label: "Manuel"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "logging-off-the-calling-thread"
+nav_feature_1_title: "Journalisation hors du fil"
+nav_feature_1_desc: "Un tampon circulaire côté appelant, le formatage en arrière-plan."
+nav_feature_2_anchor: "structured-output-formats"
+nav_feature_2_title: "Formats de sortie"
+nav_feature_2_desc: "JSON, logfmt, OTLP et d'autres, par enregistrement."
+nav_feature_3_anchor: "redaction"
+nav_feature_3_title: "Masquage"
+nav_feature_3_desc: "Jetons et e-mails masqués avant l'écriture."
+nav_feature_4_anchor: "logs-for-ai-agents-over-mcp"
+nav_feature_4_title: "Serveur MCP"
+nav_feature_4_desc: "Les fichiers journaux comme outils pour les agents IA."
+nav_start_desc: "Ajoutez la bibliothèque et écrivez un premier enregistrement."
+nav_guide_desc: "Enregistrements, niveaux, formats et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de journalisation."
+nav_performance_desc: "Ce que coûte un appel de journalisation à l'appelant."
+footer_feature_1_anchor: "logging-off-the-calling-thread"
+footer_feature_1_label: "Journalisation hors du fil"
+footer_feature_2_anchor: "structured-output-formats"
+footer_feature_2_label: "Formats de sortie"
+footer_feature_3_anchor: "native-system-sinks"
+footer_feature_3_label: "Journaux du système"
+footer_feature_4_anchor: "redaction"
+footer_feature_4_label: "Masquage"
+footer_feature_5_anchor: "opentelemetry-export"
+footer_feature_5_label: "Export OpenTelemetry"
+footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
+footer_feature_6_label: "Serveur MCP"
 ---
-## Qu'est-ce que rlg ?
+## Qu'est-ce que Your library ?
 
-rlg, le projet RustLogs, est une bibliothèque de journalisation structurée pour Rust, libre et gratuite. `fire()` pousse un enregistrement dans un tampon circulaire et rend la main ; un thread d'arrière-plan le formate dans l'un de 14 formats et l'écrit dans os_log sous macOS, journald sous Linux ou sur la sortie standard. Voir les [fonctionnalités](/features/).
+Une bibliothèque libre de journalisation structurée pour Rust, qui formate et écrit les enregistrements dans un fil d'arrière-plan.
 
-## Est-il plus rapide que tracing ?
+## Un plantage peut-il perdre des enregistrements ?
 
-Sur le thread appelant, il coûte à peu près autant : 598 ns contre 591 ns pour un enregistrement dans une exécution de CI publiée, et 947 ns contre 1 117 ns avec trois attributs. La différence est que rlg n'a pas encore formaté ni écrit l'enregistrement : votre thread n'attend donc jamais les entrées-sorties. La [page performances](/benchmarks/) donne le tableau complet.
-
-## Puis-je garder mes appels log et tracing ?
-
-Oui. `rlg::init()` installe rlg derrière la façade log et comme abonné tracing, de sorte que les appels existants `log::info!` et `tracing::info!` sont écrits par rlg. Voir le [guide de migration](/migration/).
+Les enregistrements encore dans le tampon lorsque le processus s'interrompt brutalement sont perdus. Libérer le garde renvoyé par init les vide lors d'une sortie normale.
 
 ## Où vont mes enregistrements ?
 
-Dans os_log sous macOS et journald sous Linux, et sur la sortie standard ailleurs, y compris sous Windows, ou sous Linux quand journald ne tourne pas. Définissez `RLG_FALLBACK_STDOUT=1` pour les envoyer sur la sortie standard. Voir [les sorties natives](/features/#native-sinks).
+Au journal unifié sur macOS, à journald sur Linux et sur la sortie standard ailleurs, sauf si vous choisissez une autre destination.
 
-## Un plantage peut-il faire perdre des enregistrements ?
+## Puis-je garder mes appels de journalisation existants ?
 
-Oui. Les enregistrements attendent en mémoire que le thread d'arrière-plan les écrive, si bien que ceux encore dans le tampon quand le processus est tué sont perdus. Libérer le `FlushGuard` renvoyé par `rlg::init()` les écrit.
+Oui. Des passerelles transmettent les appels faits avec les façades de journalisation courantes, si bien que le code existant continue de fonctionner.
 
-## Fonctionne-t-il sous Windows ?
+## Un agent IA peut-il lire mes journaux ?
 
-rlg se compile sous Windows, ce que la CI vérifie, et y écrit sur la sortie standard. Il n'y a pas de sortie native vers le journal d'événements de Windows. Des binaires précompilés de rlg, rlg-report et `rlg-mcp` sont publiés pour Windows.
+Oui, grâce au serveur MCP, qui expose les fichiers journaux comme outils sur stdio ou HTTP.
 
-## Prend-il en charge les spans ?
+## Combien coûte-t-elle, et sous quelle licence ?
 
-Oui, depuis la 0.0.19, par `tracing`. Avec la fonctionnalité `tracing-layer`, `RlgLayer` donne à chaque enregistrement les champs des spans actifs, le nom et le chemin du span, ainsi qu'un `trace_id` et un `span_id`. `RlgLayer::with_span_sink` reçoit chaque span fermé, et le `SpanExporter` de rlg-otlp les envoie au point `/v1/traces` d'un collecteur OpenTelemetry. Depuis la 0.0.20, un span racine doté d'un champ W3C `traceparent` rejoint cette trace. Vous créez toujours les spans avec `tracing`. Voir [le contexte de span](/features/#span-context-and-trace-export).
-
-## Un agent d'IA peut-il lire mes journaux ?
-
-Oui, par le serveur `rlg-mcp`, qui donne aux clients MCP des outils pour suivre, filtrer et résumer des fichiers de journaux, sur stdio ou HTTP. Voir [les journaux pour les agents d'IA](/features/#logs-for-ai-agents-over-mcp).
-
-## L'API est-elle stable ?
-
-Non. rlg en est à la 0.0.x : n'importe quelle version peut donc casser votre build, et il n'a qu'un mainteneur. Les changements incompatibles sont marqués dans le CHANGELOG, et cargo-semver-checks s'exécute sur les pull requests qui modifient les crates.
-
-## Combien coûte-t-il, et sous quelle licence ?
-
-Rien. rlg est un logiciel libre sous licence Apache 2.0 ou MIT, au choix.
+Rien. Your library est un logiciel libre sous licence MIT.
 
 <script type="application/ld+json">
 {
@@ -64,26 +95,18 @@ Rien. rlg est un logiciel libre sous licence Apache 2.0 ou MIT, au choix.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que rlg ?",
+      "name": "Qu'est-ce que Your library ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "rlg, le projet RustLogs, est une bibliothèque de journalisation structurée pour Rust, libre et gratuite. fire() pousse un enregistrement dans un tampon circulaire et rend la main ; un thread d'arrière-plan le formate dans l'un de 14 formats et l'écrit dans os_log sous macOS, journald sous Linux ou sur la sortie standard."
+        "text": "Une bibliothèque libre de journalisation structurée pour Rust, qui formate et écrit les enregistrements dans un fil d'arrière-plan."
       }
     },
     {
       "@type": "Question",
-      "name": "Est-il plus rapide que tracing ?",
+      "name": "Un plantage peut-il perdre des enregistrements ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sur le thread appelant, il coûte à peu près autant : 598 ns contre 591 ns pour un enregistrement dans une exécution de CI publiée, et 947 ns contre 1 117 ns avec trois attributs. La différence est que rlg n'a pas encore formaté ni écrit l'enregistrement : votre thread n'attend donc jamais les entrées-sorties."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Puis-je garder mes appels log et tracing ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. rlg::init() installe rlg derrière la façade log et comme abonné tracing, de sorte que les appels existants log::info! et tracing::info! sont écrits par rlg."
+        "text": "Les enregistrements encore dans le tampon lorsque le processus s'interrompt brutalement sont perdus. Libérer le garde renvoyé par init les vide lors d'une sortie normale."
       }
     },
     {
@@ -91,55 +114,31 @@ Rien. rlg est un logiciel libre sous licence Apache 2.0 ou MIT, au choix.
       "name": "Où vont mes enregistrements ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dans os_log sous macOS et journald sous Linux, et sur la sortie standard ailleurs, y compris sous Windows, ou sous Linux quand journald ne tourne pas. Définissez RLG_FALLBACK_STDOUT=1 pour les envoyer sur la sortie standard."
+        "text": "Au journal unifié sur macOS, à journald sur Linux et sur la sortie standard ailleurs, sauf si vous choisissez une autre destination."
       }
     },
     {
       "@type": "Question",
-      "name": "Un plantage peut-il faire perdre des enregistrements ?",
+      "name": "Puis-je garder mes appels de journalisation existants ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Les enregistrements attendent en mémoire que le thread d'arrière-plan les écrive, si bien que ceux encore dans le tampon quand le processus est tué sont perdus. Libérer le FlushGuard renvoyé par rlg::init() les écrit."
+        "text": "Oui. Des passerelles transmettent les appels faits avec les façades de journalisation courantes, si bien que le code existant continue de fonctionner."
       }
     },
     {
       "@type": "Question",
-      "name": "Fonctionne-t-il sous Windows ?",
+      "name": "Un agent IA peut-il lire mes journaux ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "rlg se compile sous Windows, ce que la CI vérifie, et y écrit sur la sortie standard. Il n'y a pas de sortie native vers le journal d'événements de Windows. Des binaires précompilés de rlg, rlg-report et rlg-mcp sont publiés pour Windows."
+        "text": "Oui, grâce au serveur MCP, qui expose les fichiers journaux comme outils sur stdio ou HTTP."
       }
     },
     {
       "@type": "Question",
-      "name": "Prend-il en charge les spans ?",
+      "name": "Combien coûte-t-elle, et sous quelle licence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui, depuis la 0.0.19, par tracing. Avec la fonctionnalité tracing-layer, RlgLayer donne à chaque enregistrement les champs des spans actifs, le nom et le chemin du span, ainsi qu'un trace_id et un span_id. RlgLayer::with_span_sink reçoit chaque span fermé, et le SpanExporter de rlg-otlp les envoie au point /v1/traces d'un collecteur OpenTelemetry. Depuis la 0.0.20, un span racine doté d'un champ W3C traceparent rejoint cette trace. Vous créez toujours les spans avec tracing."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Un agent d'IA peut-il lire mes journaux ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui, par le serveur rlg-mcp, qui donne aux clients MCP des outils pour suivre, filtrer et résumer des fichiers de journaux, sur stdio ou HTTP."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "L'API est-elle stable ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Non. rlg en est à la 0.0.x : n'importe quelle version peut donc casser votre build, et il n'a qu'un mainteneur. Les changements incompatibles sont marqués dans le CHANGELOG, et cargo-semver-checks s'exécute sur les pull requests qui modifient les crates."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Combien coûte-t-il, et sous quelle licence ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Rien. rlg est un logiciel libre sous licence Apache 2.0 ou MIT, au choix."
+        "text": "Rien. Your library est un logiciel libre sous licence MIT."
       }
     }
   ]
