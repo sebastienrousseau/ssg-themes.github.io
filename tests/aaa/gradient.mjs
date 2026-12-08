@@ -40,6 +40,10 @@ const SEL = [
   // ride: the crest caption and the subtitle sit on the dimmed hero
   // video (its poster when motion is reduced), which axe cannot rule on.
   '.hero .brand figcaption', '.hero .subtitle em',
+  // syntax: the masthead copy sits on a dark gradient and the use-case
+  // captions on photographs, which axe cannot rule on.
+  '.style-syntax .page-banner .eyebrow', '.style-syntax .page-banner h1', '.style-syntax .page-banner .lead', '.style-syntax .page-banner .btn',
+  '.style-syntax .hero-install code', '.style-syntax .hero-install .prompt', '.style-syntax .trust-strip li', '.style-syntax .usecase h3', '.style-syntax .usecase p',
 ];
 // A colour transition on the text would fade it out over the second capture
 // and leave half a glyph in the "ground": a white link on black read 2.7:1.

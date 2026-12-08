@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<!-- `no-js` is removed by theme-init.js. Until then, and forever if
+     scripting is unavailable, the stylesheet uses it to keep every
+     JavaScript-dependent affordance in a usable state. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <title>{{title}}</title>
+
+    <!-- Strict same-origin policy. 'wasm-unsafe-eval' is what lets
+         WebAssembly.instantiateStreaming run the playground bundle. It permits
+         WASM compilation only; it does not re-enable eval() for JavaScript,
+         which is why it exists as a separate keyword. Without it the engine
+         fails to load with a CompileError and the playground silently becomes
+         a static shell. There is no form endpoint: the site posts nothing.
+         Images may also come from the one host named by `image_origin`
+         in front matter; left empty, images are same-origin only. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               base-uri 'none';
+               object-src 'none';
+               script-src 'self' 'wasm-unsafe-eval';
+               style-src 'self';
+               img-src 'self' data: {{image_origin}};
+               font-src 'self';
+               connect-src 'self';
+               manifest-src 'self';
+               form-action 'none'"
+    />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <!-- Absolute URLs: Open Graph consumers do not resolve relative paths.
+         `social_image` is a 1200x630 card, as an absolute URL. -->
+    {{#if social_image}}
+    <meta property="og:image" content="{{social_image}}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{title}}" />
+    <meta name="twitter:image" content="{{social_image}}" />
+    {{/if}}
+
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="alternate" hreflang="{{language}}" href="{{permalink}}" />
+    <link rel="alternate" hreflang="x-default" href="{{permalink}}" />
+
+    <link rel="alternate" type="application/rss+xml" title="{{name}} — RSS" href="{{site_path}}rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{name}} — Atom" href="{{site_path}}atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{name}} — JSON Feed" href="{{site_path}}feed.json" />
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    {{#if favicon}}<link rel="icon" href="{{favicon}}" sizes="any" />{{/if}}
+    {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" />{{/if}}
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0a1014" media="(prefers-color-scheme: dark)" />
+
+    <!-- Native cross-document View Transitions. Browsers without support
+         ignore the hint and perform an ordinary navigation. -->
+    <meta name="view-transition" content="same-origin" />
+
+    <!-- Authored structured data; see README "Structured data". -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "{{name}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}"
+          },
+          {
+            "@type": "Organization",
+            "@id": "{{site_url}}#organization",
+            "name": "{{name}}",
+            "url": "{{site_url}}",
+            "logo": "{{social_image}}",
+            "description": "{{org_description}}",
+            "sameAs": ["{{repo_url}}"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "publisher": { "@id": "{{site_url}}#organization" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <!-- One stylesheet: the design tokens, the layout system and the
+         components, in that order. -->
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <!-- Fetched early so it is already in cache when the parser reaches its
+         tag at the end of the body. Without this the browser paints the plain
+         transcripts, waits a round trip for the script, and then replaces them
+         with taller terminals -- a layout shift that only appears over a real
+         network, which is why it did not show up locally. -->
+    <!-- The banner is the largest thing on the page and therefore what Largest
+         Contentful Paint measures. Left to be discovered when the parser reaches
+         the image element, it starts only after the stylesheets, and the whole
+         page waits on it. Preloading with the same srcset and sizes lets it begin with the
+         first bytes of the document and still pick the right candidate. -->
+    {{#if banner}}
+    <link rel="preload" as="image"
+          href="{{site_path}}images/banners/{{banner}}-1280.webp"
+          imagesrcset="{{site_path}}images/banners/{{banner}}-640.webp 640w,
+                       {{site_path}}images/banners/{{banner}}-1280.webp 1280w"
+          imagesizes="100vw"
+          fetchpriority="high" />
+    {{/if}}
+    <link rel="preload" href="{{site_path}}terminal.js" as="script" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+
+  <body class="style-syntax" data-terminal-title="{{short_name}}">
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    {{> header}}
+
+    <main id="main">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+    {{#if nav_playground}}<script src="{{site_path}}playground.js" defer></script>{{/if}}
+    <!-- Wraps shell blocks in terminal chrome and types them out. Purely
+         additive: the commands are in the HTML with or without it.
+
+         Not deferred, deliberately. It is the last element in the body, so
+         everything it transforms is already parsed, and running before the
+         first paint is what stops the page shifting under the reader when a
+         transcript becomes a terminal. -->
+    <script src="{{site_path}}terminal.js"></script>
+  </body>
+</html>

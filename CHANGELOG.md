@@ -70,6 +70,13 @@ step by 0.0.1 per release. The full notes for each release live in
   inks included. The theme is anonymous: every name, logo, link and
   the image and form hosts come from front matter, and the seven
   sample pages are generic and MIT. English only.
+- Syntax: a site-tier theme for a parser library with an in-browser
+  playground, from the layouts of a live library site. Every brand
+  string is front matter; the playground runs whichever engine module
+  front matter names, and the theme ships a small MIT demo engine. AAA
+  colour in light and dark (the tokens are the colours the page
+  renders), a Display P3 accent, the three-state mode control, and
+  44px targets throughout.
 
 ### Changed
 

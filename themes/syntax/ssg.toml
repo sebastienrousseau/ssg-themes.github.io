@@ -1,0 +1,21 @@
+# Sample configuration for the Syntax theme. base_url is overridden by the
+# gallery build. Paths are relative to the directory ssg runs from.
+site_name = "Your library"
+site_title = "Your library: a fast, strict parser for your format"
+site_description = "A parser library for your format, with a command line, editor support and an in-browser playground."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/syntax/content"
+template_dir = "themes/syntax/_layouts"
+output_dir = "public/syntax"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

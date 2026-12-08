@@ -1,0 +1,43 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- The masthead: the world this serves, behind the same scrim every other
+     page uses. The mark sits in the corner as a signature. Everything below
+     it is the page's own content: sections of raw HTML and Markdown that use
+     the classes documented in the theme README (pillars, lineup, chapters,
+     use cases, bento, cta-band). -->
+<section class="page-banner home-banner" aria-labelledby="hero-heading">
+  {{#if banner}}
+  <img class="page-banner-image"
+       src="{{site_path}}images/banners/{{banner}}-1280.webp"
+       srcset="{{site_path}}images/banners/{{banner}}-640.webp 640w,
+               {{site_path}}images/banners/{{banner}}-1280.webp 1280w"
+       sizes="100vw"
+       width="1440" height="830"
+       alt="{{banner_alt}}"
+       fetchpriority="high" decoding="async" />
+  {{/if}}
+  {{#if hero_art}}<div class="hero-art" aria-hidden="true"><img class="hero-mark-art" src="{{hero_art}}" alt="{{name}} mark" width="512" height="512" decoding="async" /></div>{{/if}}
+  <div class="page-banner-body">
+    <div class="container stack">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="{{locale_path}}docs/">Get started</a>
+        <a class="btn btn-secondary" href="{{locale_path}}playground/">Try it in the browser</a>
+      </div>
+      {{#if install}}<p class="hero-install"><span class="prompt" aria-hidden="true">$</span> <code>{{install}}</code></p>{{/if}}
+      {{#if trust_1}}
+      <ul class="trust-strip" aria-label="At a glance">
+        <li>{{!trust_1}}</li>
+        {{#if trust_2}}<li>{{!trust_2}}</li>{{/if}}
+        {{#if trust_3}}<li>{{!trust_3}}</li>{{/if}}
+        {{#if trust_4}}<li>{{!trust_4}}</li>{{/if}}
+      </ul>
+      {{/if}}
+    </div>
+  </div>
+</section>
+
+{{!content}}
+{{/block}}

@@ -1,0 +1,56 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="page-banner" aria-labelledby="page-heading">
+  <div class="page-banner-body">
+    <div class="container stack">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1 id="page-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+    </div>
+  </div>
+</section>
+
+<!-- The playground runs an engine in the visitor's tab: an ES module at
+     `playground_engine`, a path relative to the site root, whose default
+     export initialises it and which exports parseJson(text) and
+     stringify(value). It is fetched once, on first use.
+     `playground_examples`, also relative to the site root, names a JSON file
+     of {"simple": "...", "complex": "..."} sources for the two example
+     buttons; the first fills the editor on load. Everything on this page
+     works without scripting except the conversion itself: the editor and the
+     explanation are ordinary HTML, and the output panel says what it is
+     waiting for. -->
+<section class="section" aria-labelledby="playground-heading">
+  <div class="container stack" id="playground"
+       data-engine="{{site_path}}{{playground_engine}}"
+       data-examples="{{site_path}}{{playground_examples}}"
+       data-engine-name="{{playground_engine_name}}"
+       data-format="{{playground_format}}">
+    <h2 id="playground-heading" class="visually-hidden">Playground</h2>
+    <div class="play-toolbar" role="group" aria-label="Playground actions">
+      <button class="btn btn-primary" id="playRun" type="button">Convert to JSON</button>
+      <button class="btn btn-secondary" id="playBack" type="button">Back to {{playground_format}}</button>
+      <button class="btn btn-outline" id="playExample" type="button">Load the example</button>
+      <button class="btn btn-outline" id="playExampleComplex" type="button">Load the complex example</button>
+      <p class="play-status" id="playStatus" role="status" aria-live="polite">Engine loads on first use.</p>
+    </div>
+    <div class="play-grid">
+      <div class="play-pane">
+        <label class="play-label" for="playInput">{{playground_format}}</label>
+        <textarea class="play-input" id="playInput" spellcheck="false" autocapitalize="off" autocomplete="off" rows="22" placeholder="Paste a document here, or load the example."></textarea>
+      </div>
+      <div class="play-pane">
+        <p class="play-label" id="playOutputLabel">Result</p>
+        <pre class="play-output" id="playOutput" tabindex="0" role="region" aria-labelledby="playOutputLabel">Press "Convert to JSON" to run the parser in this tab.</pre>
+      </div>
+    </div>
+    <p class="play-note" id="playTiming"></p>
+  </div>
+</section>
+
+<article class="section">
+  <div class="container prose stack">
+    {{!content}}
+  </div>
+</article>
+{{/block}}

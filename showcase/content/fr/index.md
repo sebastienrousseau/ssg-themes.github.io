@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante-quatre thèmes contrôlés pour Static Site Generator"
-description: "Quarante-quatre thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio"
+title: "SSG Themes: quarante-cinq thèmes contrôlés pour Static Site Generator"
+description: "Quarante-cinq thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante-quatre thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante-quatre thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Quarante-cinq thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Quarante-cinq thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -932,6 +932,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../studio/images/card.webp" srcset="../studio/images/card.webp 640w, ../studio/images/tn.webp 900w, ../studio/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Studio." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="syntax">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Syntax</h3>
+          <p class="tile-subhead">Pour une bibliothèque d’analyse avec un bac à sable. Une page d’accueil à bannière avec sa ligne d’installation, des pages de documentation, des notes de version, des sessions de terminal qui se tapent d’elles-mêmes, et un bac à sable qui exécute votre build WebAssembly dans l’onglet du visiteur.</p>
+          <p class="tile-callout">4 gabarits · Page d’accueil, pages de contenu, bac à sable, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../syntax/" aria-label="Voir la démo : Syntax">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/syntax.zip" aria-label="Télécharger .zip : Syntax" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/syntax.tar.gz" aria-label="Télécharger .tar.gz : Syntax" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../syntax/images/card.webp" srcset="../syntax/images/card.webp 640w, ../syntax/images/tn.webp 900w, ../syntax/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Syntax." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

@@ -44,7 +44,7 @@ THEMES = (
     "spectrum", "enclave", "journal", "entropy", "vault",
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
-    "metadata", "orbit", "specimen", "studio",
+    "metadata", "orbit", "specimen", "studio", "syntax",
 )
 
 REQUIRED_FILES = (
@@ -134,7 +134,7 @@ ANONYMOUS_THEMES = (
     "spectrum", "fleet", "vault", "ride", "passphrase", "keystone",
     "enclave", "remit", "journal", "profile", "entropy", "relay",
     "statement", "launch", "digest", "passkey", "toolkit",
-    "metadata", "orbit", "specimen", "studio",
+    "metadata", "orbit", "specimen", "studio", "syntax",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -143,7 +143,7 @@ BRAND_NAMES = (
     "camt053", "hshlib", "password-generator.pro", "password generator pro",
     "minifunctions", "mini functions", "mini-functions", "formspree",
     "frontmatter-gen", "frontmatter gen", "satellion", "open-sans",
-    "l90s",
+    "l90s", "noyalib",
 )
 OWNER_URLS_ALLOWED = (
     "github.com/sebastienrousseau/ssg-themes.github.io",
