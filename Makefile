@@ -46,6 +46,7 @@ help:
 	@echo "  make build-camt053   Build the camt053.com site theme"
 	@echo "  make build-static-site-generator  Build the static-site-generator.com site theme"
 	@echo "  make build-hshlib    Build the hshlib.com site theme"
+	@echo "  make build-password-generator  Build the password-generator.pro site theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
@@ -125,7 +126,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site build-audioanalyser build-kyberlib build-rustlogs build-vrdlib build-crypto-service build-pain001 build-eaglerex build-camt053 build-static-site-generator build-hshlib
+.PHONY: build-vista build-sebastienrousseau build-corrallib build-jspassgen-site build-audioanalyser build-kyberlib build-rustlogs build-vrdlib build-crypto-service build-pain001 build-eaglerex build-camt053 build-static-site-generator build-hshlib build-password-generator
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -168,6 +169,9 @@ build-static-site-generator:
 
 build-hshlib:
 	@bash scripts/build.sh hshlib
+
+build-password-generator:
+	@bash scripts/build.sh password-generator
 
 build-passmcp:
 	@bash scripts/build.sh passmcp

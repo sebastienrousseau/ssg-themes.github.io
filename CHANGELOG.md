@@ -76,6 +76,12 @@ step by 0.0.1 per release. The full notes for each release live in
   the cipher theme, with the site's sixteen pages and 404 in English
   only, as the site is. cipher's MIT licence travels with it in
   LICENSES/.
+- password-generator: the password-generator.pro layouts as a
+  site-tier theme, adapted from the jspassgen.com theme, with the site's
+  home and about pages in English, German, Spanish and French. The
+  gallery adds a 404 page in each of the three other languages, which
+  the translation gate requires; the site itself has only the English
+  one. Every image loads from cloudcdn.pro.
 
 ### Changed
 

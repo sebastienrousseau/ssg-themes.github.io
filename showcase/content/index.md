@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: thirty-eight gated themes for Static Site Generator"
-description: "Thirty-eight distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001, eaglerex, camt053, static-site-generator, hshlib"
+title: "SSG Themes: thirty-nine gated themes for Static Site Generator"
+description: "Thirty-nine distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001, eaglerex, camt053, static-site-generator, hshlib, password-generator"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Thirty-eight themes. One architecture. Every claim gated."
-lead: "Thirty-eight themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Thirty-nine themes. One architecture. Every claim gated."
+lead: "Thirty-nine themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -812,6 +812,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="hshlib/images/card.webp" srcset="hshlib/images/card.webp 640w, hshlib/images/tn.webp 900w, hshlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the hshlib.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="password-generator">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>password-generator.pro</h3>
+          <p class="tile-subhead">A live product site as a theme. The password-generator.pro layouts for a free, open-source desktop password generator, adapted from the jspassgen.com theme, in four languages, and kept in step with the site by a CI check.</p>
+          <p class="tile-callout">3 layouts · Product page, content pages, 404 in four languages</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="password-generator/" aria-label="View demo: password-generator.pro">View demo</a>
+          <a class="button button-secondary" href="downloads/password-generator.zip" aria-label="Download .zip: password-generator.pro" download>.zip</a>
+          <a class="button button-secondary" href="downloads/password-generator.tar.gz" aria-label="Download .tar.gz: password-generator.pro" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="password-generator/images/card.webp" srcset="password-generator/images/card.webp 640w, password-generator/images/tn.webp 900w, password-generator/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the password-generator.pro theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
