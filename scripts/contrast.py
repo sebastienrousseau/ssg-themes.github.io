@@ -145,7 +145,7 @@ THEMES = (
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
-    "settlement", "workspace", "waveform",
+    "settlement", "workspace", "waveform", "handbook",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the

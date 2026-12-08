@@ -1,0 +1,17 @@
+<!-- SPDX-License-Identifier: MIT -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <!-- Up to three links: the sitemap, a machine-readable summary, the
+         source. Each is a 44px target. -->
+    {{#if foot_1_label}}<nav class="footer-nav" aria-label="{{label_footer_nav}}">
+      <ul>
+        <li><a href="{{foot_1_url}}"{{#if foot_1_rel}} rel="{{foot_1_rel}}"{{/if}}>{{foot_1_label}}</a></li>
+        {{#if foot_2_label}}<li><a href="{{foot_2_url}}"{{#if foot_2_rel}} rel="{{foot_2_rel}}"{{/if}}>{{foot_2_label}}</a></li>{{/if}}
+        {{#if foot_3_label}}<li><a href="{{foot_3_url}}"{{#if foot_3_rel}} rel="{{foot_3_rel}}"{{/if}}>{{foot_3_label}}</a></li>{{/if}}
+      </ul>
+    </nav>{{/if}}
+
+    <p class="footer-note">© {{copyright_years}} <a href="{{org_url}}" rel="external author">{{org_name}}</a>{{#if foot_contrib_label}} {{foot_contrib_join}} <a href="{{foot_contrib_url}}" rel="noopener noreferrer">{{foot_contrib_label}}</a>{{/if}}. {{foot_licence}}</p>
+    <p class="footer-credit">{{foot_built}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a>.</p>
+  </div>
+</footer>

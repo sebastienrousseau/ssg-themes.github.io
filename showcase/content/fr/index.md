@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: cinquante-cinq thèmes contrôlés pour Static Site Generator"
-description: "Cinquante-cinq thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform"
+title: "SSG Themes: cinquante-six thèmes contrôlés pour Static Site Generator"
+description: "Cinquante-six thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Cinquante-cinq thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Cinquante-cinq thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Cinquante-six thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Cinquante-six thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -1152,6 +1152,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../waveform/images/card.webp" srcset="../waveform/images/card.webp 640w, ../waveform/images/tn.webp 900w, ../waveform/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Waveform." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="handbook">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Handbook</h3>
+          <p class="tile-subhead">Un guide d’installation sur une seule page : un bandeau clair avec deux appels à l’action et une image, puis tout le guide sur une seule colonne de lecture, avec un sommaire et des blocs de commandes qui passent à la ligne sur un téléphone. Chaque nom, lien et image vient du front matter.</p>
+          <p class="tile-callout">3 gabarits · Guide, page d’annexe et 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../handbook/" aria-label="Voir la démo : Handbook">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/handbook.zip" aria-label="Télécharger .zip : Handbook" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/handbook.tar.gz" aria-label="Télécharger .tar.gz : Handbook" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../handbook/images/card.webp" srcset="../handbook/images/card.webp 640w, ../handbook/images/tn.webp 900w, ../handbook/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Handbook." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

@@ -46,7 +46,7 @@ THEMES = (
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
-    "settlement", "workspace", "waveform",
+    "settlement", "workspace", "waveform", "handbook",
 )
 
 REQUIRED_FILES = (
@@ -138,7 +138,7 @@ ANONYMOUS_THEMES = (
     "statement", "launch", "digest", "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
-    "settlement", "workspace", "waveform",
+    "settlement", "workspace", "waveform", "handbook",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -153,6 +153,7 @@ BRAND_NAMES = (
     "rousseau-agent",
     "pacs008", "askiso",
     "sine-wave-generator", "sine wave generator",
+    "maccfg",
 )
 # Brand names too short to match inside other text: these fail only as
 # whole words, so "uon" is caught in "uon.me" or "uon-exec" but not in

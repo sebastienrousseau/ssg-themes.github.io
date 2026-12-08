@@ -1,0 +1,20 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<section class="hero hero-plain">
+  <div class="container hero-copy">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+    {{#if cta_home}}<p class="hero-actions"><a class="btn btn-primary" href="{{site_path}}">{{cta_home}}</a></p>{{/if}}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      {{!content}}
+    </article>
+  </div>
+</section>
+{{/block}}

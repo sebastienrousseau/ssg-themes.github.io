@@ -168,6 +168,13 @@ step by 0.0.1 per release. The full notes for each release live in
   name, icon, link, script and image host comes from front matter,
   and the five sample pages are generic and MIT. English only.
 
+- Handbook: a single-page setup guide, with a soft hero, two calls
+  to action and an optional picture, the whole guide in one reading
+  column with wrapping command blocks, an appendix page and a 404. The
+  layouts are anonymous: the site name, links, images, software facts
+  and copyright holder are front matter. The sample is a generic
+  workstation setup guide at example.com.
+
 ### Changed
 
 - Every brand-named theme is renamed and made anonymous: its name says

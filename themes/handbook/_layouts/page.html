@@ -1,0 +1,21 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- A prose page (an appendix, a changelog, a licence) in the same
+     reading column as the guide. -->
+<section class="hero hero-plain">
+  <div class="container hero-copy">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      {{!content}}
+    </article>
+  </div>
+</section>
+{{/block}}
