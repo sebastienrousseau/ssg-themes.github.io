@@ -1,12 +1,12 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "Questions fréquentes sur jspassgen | jspassgen"
-description: "Réponses sur jspassgen : ce que c'est, le nom du paquet, les versions de Node.js, le caractère aléatoire des mots de passe, l'entropie, la résistance quantique, les honeywords, le navigateur et la licence."
-keywords: "faq jspassgen, jspassgen est-il sûr, version de node pour jspassgen, jspassgen résistant au quantique"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "Questions fréquentes | Keystone"
+description: "Des réponses courtes sur la bibliothèque d'exemple : environnements, types, taille et assistance."
+keywords: "faq, environnements, typescript, taille du paquet"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "faqs"
@@ -14,61 +14,83 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
 headline: "Questions fréquentes"
-lead: "Des réponses courtes d'abord ; chacune renvoie à la page détaillée lorsqu'elle existe."
+lead: "Les réponses courtes d'abord ; chacune renvoie à la page détaillée."
 nav_faqs: "true"
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "Une bibliothèque JavaScript d'exemple avec modules ES, types TypeScript et aucune dépendance d'exécution, pour Node.js et le navigateur."
+repo_label: "Code source"
+docs_label: "Documentation en ligne"
+package_label: "Registre de paquets"
+nav_feature_1_title: "Modules ES"
+nav_feature_1_desc: "N'importez que ce que vous utilisez."
+nav_feature_2_title: "Types TypeScript"
+nav_feature_2_desc: "Les déclarations sont livrées dans le paquet."
+nav_feature_3_title: "Aucune dépendance"
+nav_feature_3_desc: "Rien d'autre à installer ni à auditer."
+nav_feature_4_title: "Partout"
+nav_feature_4_desc: "Node.js, navigateurs et workers."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et faire un premier appel."
+nav_doc_2_title: "Référence de l'API"
+nav_doc_2_desc: "Chaque export et option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Passer depuis la version majeure précédente."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements des dernières versions."
+footer_feature_1_label: "Modules ES"
+footer_feature_2_label: "Types TypeScript"
+footer_feature_3_label: "Aucune dépendance"
+footer_feature_4_label: "Partout"
+footer_feature_5_label: "Paquet léger"
+footer_feature_6_label: "Testée"
+footer_doc_1_label: "Référence de l'API"
+footer_doc_2_label: "Migration"
+footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## Qu'est-ce que jspassgen ?
+## Fonctionne-t-elle dans le navigateur ?
 
-Un générateur de mots de passe et de phrases de passe libre et gratuit pour
-Node.js, utilisable en ligne de commande ou importé comme bibliothèque. Voir
-les [fonctionnalités](/features/).
+Oui. Voir [partout](/features/#runs-everywhere).
 
-## De quel paquet npm s'agit-il ?
+## Faut-il un paquet de types séparé ?
 
-`@sebastienrousseau/jspassgen`, depuis la version 0.0.20. Le paquet sans portée `jspassgen` est
-déprécié à la 0.0.19 ; voir le [guide de migration](/migration/).
+Non. Les déclarations sont livrées dans le paquet.
 
-## Quelles versions de Node.js prend-il en charge ?
+## Prend-elle en charge CommonJS ?
 
-Node.js 22 ou plus récent. La CI teste sur Node.js 22 et 24.
+Utilisez un `import()` dynamique depuis du code CommonJS.
 
-## Les mots de passe sont-ils vraiment aléatoires ?
+## Comment passer depuis la version précédente ?
 
-Chaque caractère et chaque mot proviennent de `crypto` de Node.js, avec un
-échantillonnage par rejet pour qu'aucun caractère ne soit favorisé. Voir la
-[page sécurité](/security/).
-
-## De combien d'entropie ai-je besoin ?
-
-Cela dépend de ce que protège le mot de passe et de la façon dont il est
-stocké. jspassgen affiche l'entropie de chaque résultat pour que vous
-puissiez comparer : quatre mots EFF font environ 52 bits, et le préréglage
-`quick`, quatre blocs de 14 caractères, fait 336 bits.
-
-## Le type résistant au quantique est-il un algorithme différent ?
-
-Non. Il utilise la même source d'aléa et le même alphabet que `strong`,
-dimensionnés pour porter au moins 256 bits ; le préréglage `quantum` donne
-258 bits. Voir les
-[types de mots de passe](/features/#eight-password-types).
-
-## Qu'est-ce qu'un honeyword ?
-
-Un mot de passe leurre stocké à côté du vrai, de sorte qu'une connexion avec
-le leurre révèle le vol d'une base de mots de passe. jspassgen génère
-l'ensemble ; voir les [honeywords](/features/#honeywords).
-
-## Puis-je l'utiliser dans un navigateur ?
-
-Oui. Une version web est publiée depuis le dépôt sur
-[docs.jspassgen.com](https://docs.jspassgen.com/),
-et le paquet core fonctionne avec l'adaptateur Web Crypto du dépôt.
-
-## jspassgen est-il un gestionnaire de mots de passe ?
-
-Non. Il ne stocke et ne synchronise rien. Utilisez-le pour créer des mots de
-passe, et un gestionnaire de mots de passe pour les conserver.
-
-## Sous quelle licence est-il distribué ?
-
-Apache-2.0 ou MIT, au choix. Voir les [conditions](/terms/).
+Suivez le [guide de migration](/migration/).

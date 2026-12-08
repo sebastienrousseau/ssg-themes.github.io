@@ -1,61 +1,96 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "Security: random source, scope and vulnerability reporting | jspassgen"
-description: "How jspassgen draws randomness, what it does and does not protect against, how to store what it generates, and how to report a vulnerability."
-keywords: "jspassgen security, csprng, crypto.randomBytes, rejection sampling, report vulnerability"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "Security | Keystone"
+description: "What the sample library does and does not protect against, and how to report a vulnerability."
+keywords: "security, supply chain, report a vulnerability"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Security"
-headline: "What jspassgen protects, and what it leaves to you"
-lead: "A password generator has one job: make secrets an attacker cannot guess. This page says how jspassgen does it and where its job ends."
+headline: "Small surface, clear limits"
+lead: "What the library does, what it does not, and how to report a problem."
 nav_security: "true"
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "A sample JavaScript library with ES modules, TypeScript types and no runtime dependencies, for Node.js and the browser."
+repo_label: "Source code"
+docs_label: "Online docs"
+package_label: "Package registry"
+nav_feature_1_title: "ES modules"
+nav_feature_1_desc: "Import only what you use."
+nav_feature_2_title: "TypeScript types"
+nav_feature_2_desc: "Declarations ship in the package."
+nav_feature_3_title: "Zero dependencies"
+nav_feature_3_desc: "Nothing else to install or audit."
+nav_feature_4_title: "Runs everywhere"
+nav_feature_4_desc: "Node.js, browsers and workers."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and make a first call."
+nav_doc_2_title: "API reference"
+nav_doc_2_desc: "Every export and option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Upgrade from the previous major version."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed in recent releases."
+footer_feature_1_label: "ES modules"
+footer_feature_2_label: "TypeScript types"
+footer_feature_3_label: "Zero dependencies"
+footer_feature_4_label: "Runs everywhere"
+footer_feature_5_label: "Small bundle"
+footer_feature_6_label: "Tested"
+footer_doc_1_label: "API reference"
+footer_doc_2_label: "Migration"
+footer_tagline: "Sample content for the Keystone theme."
 ---
-## Where does the randomness come from?
+## What it does
 
-From the operating system, through Node.js `crypto`: `crypto.randomBytes`
-and `crypto.randomInt` in the Node.js adapter, and `crypto.getRandomValues`
-from the Web Crypto API in the browser adapter. Characters are picked with
-rejection sampling, so each character in the alphabet is equally likely.
+It reads only the input you pass, keeps no state between calls and makes
+no network requests.
 
-## How strong is a generated password?
+## What it does not do
 
-As strong as its entropy, which jspassgen prints with every result: about
-6 bits per character from the 64-character alphabet and about 12.9 bits per
-word from the EFF list. The figure assumes the attacker knows how the
-password was generated; it does not depend on keeping the settings secret.
-The [features page](/features/#an-entropy-estimate-for-every-result) explains
-the calculation.
-
-## What does jspassgen not do?
-
-- **It does not store passwords.** Keep them in a password manager.
-- **It does not hash passwords.** A server that stores passwords should hash
-  them with a key-derivation function such as Argon2id, scrypt or bcrypt;
-  jspassgen does neither.
-- **It does not send anything over the network.** Generation is local.
-- **It does not detect breaches.** A honeyword set is only useful if the
-  system that stores it alerts on a decoy login.
-
-## What about the clipboard?
-
-`-c` writes the password to the system clipboard, where other programs on
-the machine can read it. Since 0.0.22, jspassgen clears it after 45 seconds
-if the clipboard still holds that password; versions up to 0.0.21 never
-cleared it
-([GHSA-w3f5-33xf-fq99](https://github.com/sebastienrousseau/jspassgen/security/advisories/GHSA-w3f5-33xf-fq99)). Paste the password before then, or clear
-the clipboard yourself sooner.
+It does not sanitise HTML or validate untrusted code; treat its output as
+data.
 
 ## How do I report a vulnerability?
 
-Email **hello@jspassgen.com**, the address in jspassgen's
-[security policy](https://github.com/sebastienrousseau/jspassgen/security/policy), with a description, steps to
-reproduce and the impact. Do not open a public issue for a vulnerability.
-Machine-readable contact details are in
-[/.well-known/security.txt](/.well-known/security.txt).
+Email security@example.com, as the
+[security.txt](/.well-known/security.txt) file says. Please do not open a
+public issue.

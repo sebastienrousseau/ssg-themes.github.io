@@ -1,12 +1,12 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "Frequently asked questions about jspassgen | jspassgen"
-description: "Answers about jspassgen: what it is, the package name, Node.js versions, how random the passwords are, entropy, quantum resistance, honeywords, the browser and the licence."
-keywords: "jspassgen faq, is jspassgen secure, jspassgen node version, jspassgen quantum resistant"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "Frequently asked questions | Keystone"
+description: "Short answers about the sample library: runtimes, types, bundle size and support."
+keywords: "faq, runtimes, typescript, bundle size"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "faqs"
@@ -14,58 +14,83 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
 headline: "Frequently asked questions"
-lead: "Short answers first; each links to the page with the detail where there is one."
+lead: "Short answers first; each links to the page with the detail."
 nav_faqs: "true"
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "A sample JavaScript library with ES modules, TypeScript types and no runtime dependencies, for Node.js and the browser."
+repo_label: "Source code"
+docs_label: "Online docs"
+package_label: "Package registry"
+nav_feature_1_title: "ES modules"
+nav_feature_1_desc: "Import only what you use."
+nav_feature_2_title: "TypeScript types"
+nav_feature_2_desc: "Declarations ship in the package."
+nav_feature_3_title: "Zero dependencies"
+nav_feature_3_desc: "Nothing else to install or audit."
+nav_feature_4_title: "Runs everywhere"
+nav_feature_4_desc: "Node.js, browsers and workers."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and make a first call."
+nav_doc_2_title: "API reference"
+nav_doc_2_desc: "Every export and option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Upgrade from the previous major version."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed in recent releases."
+footer_feature_1_label: "ES modules"
+footer_feature_2_label: "TypeScript types"
+footer_feature_3_label: "Zero dependencies"
+footer_feature_4_label: "Runs everywhere"
+footer_feature_5_label: "Small bundle"
+footer_feature_6_label: "Tested"
+footer_doc_1_label: "API reference"
+footer_doc_2_label: "Migration"
+footer_tagline: "Sample content for the Keystone theme."
 ---
-## What is jspassgen?
+## Does it work in the browser?
 
-A free, open-source password and passphrase generator for Node.js, used from
-the command line or imported as a library. See the [features](/features/).
+Yes. See [runs everywhere](/features/#runs-everywhere).
 
-## Which npm package is it?
+## Do I need a separate types package?
 
-`@sebastienrousseau/jspassgen`, since version 0.0.20. The unscoped `jspassgen` package is
-deprecated at 0.0.19; see the [migration guide](/migration/).
+No. The declarations ship in the package.
 
-## Which Node.js versions does it support?
+## Does it support CommonJS?
 
-Node.js 22 or newer. CI tests on Node.js 22 and 24.
+Use a dynamic `import()` from CommonJS code.
 
-## How random are the passwords?
+## How do I upgrade from the previous version?
 
-Every character and word comes from Node.js `crypto`, with rejection
-sampling so no character is favoured. See the [security page](/security/).
-
-## How much entropy do I need?
-
-That depends on what the password protects and how it is stored. jspassgen
-prints the entropy of each result, so you can compare: four EFF words are
-about 52 bits, and the `quick` preset, four chunks of 14 characters, is
-336 bits.
-
-## Is the quantum-resistant type a different algorithm?
-
-No. It uses the same random source and alphabet as `strong`, sized to carry
-at least 256 bits; the `quantum` preset gives 258 bits. See
-[password types](/features/#eight-password-types).
-
-## What is a honeyword?
-
-A decoy password stored next to the real one, so that a login with the
-decoy reveals a stolen password database. jspassgen generates the set; see
-[honeywords](/features/#honeywords).
-
-## Can I use it in a browser?
-
-Yes. A web version is published from the repository at
-[docs.jspassgen.com](https://docs.jspassgen.com/),
-and the core package runs with the repository's Web Crypto adapter.
-
-## Is jspassgen a password manager?
-
-No. It does not store or sync anything. Use it to create passwords, and a
-password manager to keep them.
-
-## What licence is it under?
-
-Apache-2.0 or MIT, at your option. See the [terms](/terms/).
+Follow the [migration guide](/migration/).

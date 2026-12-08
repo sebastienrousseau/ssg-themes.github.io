@@ -1,52 +1,93 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "Contributing to jspassgen | jspassgen"
-description: "How to report a bug, suggest a feature or send a change to jspassgen: setting up the repository, running the tests and linters, and opening a pull request."
-keywords: "contribute to jspassgen, jspassgen development, jspassgen tests"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "Contributing | Keystone"
+description: "How to contribute to the sample library."
+keywords: "contribute, pull request, development setup"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contributing to jspassgen"
-lead: "Bug reports, documentation fixes and code are all welcome."
+headline: "Help improve the library"
+lead: "Small, focused changes are the easiest to review."
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "A sample JavaScript library with ES modules, TypeScript types and no runtime dependencies, for Node.js and the browser."
+repo_label: "Source code"
+docs_label: "Online docs"
+package_label: "Package registry"
+nav_feature_1_title: "ES modules"
+nav_feature_1_desc: "Import only what you use."
+nav_feature_2_title: "TypeScript types"
+nav_feature_2_desc: "Declarations ship in the package."
+nav_feature_3_title: "Zero dependencies"
+nav_feature_3_desc: "Nothing else to install or audit."
+nav_feature_4_title: "Runs everywhere"
+nav_feature_4_desc: "Node.js, browsers and workers."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and make a first call."
+nav_doc_2_title: "API reference"
+nav_doc_2_desc: "Every export and option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Upgrade from the previous major version."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed in recent releases."
+footer_feature_1_label: "ES modules"
+footer_feature_2_label: "TypeScript types"
+footer_feature_3_label: "Zero dependencies"
+footer_feature_4_label: "Runs everywhere"
+footer_feature_5_label: "Small bundle"
+footer_feature_6_label: "Tested"
+footer_doc_1_label: "API reference"
+footer_doc_2_label: "Migration"
+footer_tagline: "Sample content for the Keystone theme."
 ---
-## How do I report a bug or ask for a feature?
+## Set up
 
-[Open an issue](https://github.com/sebastienrousseau/jspassgen/issues/new/choose) with the steps to reproduce, what
-you expected and what happened, and your Node.js version and operating
-system. Report security problems by email instead, as the
-[security page](/security/#how-do-i-report-a-vulnerability) explains.
+Clone the repository, run `npm ci` and `npm test` before you change
+anything.
 
-## How do I set up the repository?
+## Make a change
 
-```bash
-git clone https://github.com/sebastienrousseau/jspassgen.git
-cd jspassgen
-npm install
-```
+Keep each change to one purpose, add a test when behaviour changes, and
+describe what and why in the pull request.
 
-## How do I check a change?
+## Report a security problem
 
-```bash
-npm test             # tests with coverage
-npm run lint         # ESLint
-npm run verify:core  # the core package imports nothing from outside
-```
-
-## How do I send a change?
-
-Fork the repository, make your change on a branch, run the checks above and
-open a pull request against the `main` branch. Keep the core package free
-of dependencies: it must run anywhere the ports are provided.
-
-## What about this website?
-
-The site's source is in
-[jspassgen.github.io](https://github.com/sebastienrousseau/jspassgen.github.io).
-Corrections are welcome as issues or pull requests there.
+Not in public: see the [security page](/security/).

@@ -1,12 +1,12 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "Accessibility statement | jspassgen"
-description: "How jspassgen.com is built to be accessible, how it is checked on every build, and how to report a barrier."
-keywords: "jspassgen accessibility, accessibility statement"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "Accessibility | Keystone"
+description: "The accessibility target of this site and how to report a barrier."
+keywords: "accessibility statement, wcag"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "accessibility"
@@ -14,27 +14,81 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
 headline: "Accessibility statement"
-lead: "jspassgen.com aims to be usable by everyone, with any input device and any assistive technology."
+lead: "What this site aims for, and how to tell us when it falls short."
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "A sample JavaScript library with ES modules, TypeScript types and no runtime dependencies, for Node.js and the browser."
+repo_label: "Source code"
+docs_label: "Online docs"
+package_label: "Package registry"
+nav_feature_1_title: "ES modules"
+nav_feature_1_desc: "Import only what you use."
+nav_feature_2_title: "TypeScript types"
+nav_feature_2_desc: "Declarations ship in the package."
+nav_feature_3_title: "Zero dependencies"
+nav_feature_3_desc: "Nothing else to install or audit."
+nav_feature_4_title: "Runs everywhere"
+nav_feature_4_desc: "Node.js, browsers and workers."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and make a first call."
+nav_doc_2_title: "API reference"
+nav_doc_2_desc: "Every export and option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Upgrade from the previous major version."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed in recent releases."
+footer_feature_1_label: "ES modules"
+footer_feature_2_label: "TypeScript types"
+footer_feature_3_label: "Zero dependencies"
+footer_feature_4_label: "Runs everywhere"
+footer_feature_5_label: "Small bundle"
+footer_feature_6_label: "Tested"
+footer_doc_1_label: "API reference"
+footer_doc_2_label: "Migration"
+footer_tagline: "Sample content for the Keystone theme."
 ---
-## How is the site built for accessibility?
+## Target
 
-- The site uses the Prism theme with colours taken from the jspassgen logo.
-  Every text colour pair is checked at a contrast ratio of at least 7:1, and
-  borders and focus rings at 3:1, in light and dark mode; the build fails if
-  one falls short.
-- Navigation works without JavaScript; the menus are disclosure buttons with
-  their expanded state announced, and Escape closes them.
-- Every page has a skip link, one level-one heading and a language attribute.
-- Light, dark and system themes are available from the header.
+This site aims to meet WCAG 2.2 at level AA, with text contrast at level
+AAA, in light and dark modes.
 
-## How is it checked?
+## What we do
 
-Every build runs the contrast check and the site generator's audit, which
-includes its WCAG checks, and fails if the generator's quality gate reports
-an issue.
+The theme keeps a skip link, visible focus, 44px touch targets and a menu
+that works without JavaScript.
 
-## How do I report a barrier?
+## Report a barrier
 
-Email hello@jspassgen.com or
-[open an issue](https://github.com/sebastienrousseau/jspassgen.github.io/issues)
-describing the page and the problem, and it will be fixed.
+Use the [contact details](/about/#how-do-i-get-in-touch) and say which page and what got in the
+way.

@@ -12,11 +12,9 @@
       </div>
     </div>
     <!--
-      Three cards, each the output of the jspassgen 0.0.21 command line:
-      the memorable preset (four words from the 7,776-word EFF list), the
-      quantum preset (43 characters, 258 bits) and a honeyword set with
-      its real index revealed. Decorative, so hidden from assistive
-      technology: the same facts are in the page text below.
+      Three decorative cards filled from front matter (mock_*).
+      Hidden from assistive technology: the page text below
+      carries the same facts.
     -->
     <div class="hero-stage" aria-hidden="true">
       <div class="hero-glow"></div>
@@ -24,27 +22,27 @@
         <div class="mock-row">
           <svg class="mock-icon" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
         </div>
-        <p class="mock-label">Quantum preset</p>
-        <strong class="mock-amount">258 bits</strong>
+        <p class="mock-label">{{mock_1_label}}</p>
+        <strong class="mock-amount">{{mock_1_value}}</strong>
         <div class="mock-row">
-          <span class="mock-mono">jspassgen -p quantum</span>
-          <span class="mock-pill">43 characters</span>
+          <span class="mock-mono">{{mock_1_code}}</span>
+          <span class="mock-pill">{{mock_1_tag}}</span>
         </div>
       </div>
       <div class="mock mock-growth">
-        <p class="mock-label mock-label-clay">Memorable preset</p>
-        <strong class="mock-amount">Four EFF words <span class="mock-pill">52-bit</span></strong>
+        <p class="mock-label mock-label-clay">{{mock_2_label}}</p>
+        <strong class="mock-amount">{{mock_2_value}} <span class="mock-pill">{{mock_2_value_tag}}</span></strong>
         <div class="mock-row">
-          <span class="mock-mono">jspassgen -p memorable</span>
-          <span class="mock-pill">7,776 words</span>
+          <span class="mock-mono">{{mock_2_code}}</span>
+          <span class="mock-pill">{{mock_2_tag}}</span>
         </div>
       </div>
       <div class="mock mock-phone">
         <span class="mock-notch"></span>
         <div class="mock-notice">
-          <p class="mock-notice-title">Honeyword set</p>
-          <strong class="mock-notice-amount">1 real, 3 decoys</strong>
-          <p class="mock-notice-meta">2. aM8DZZT9An/j [REAL]</p>
+          <p class="mock-notice-title">{{mock_3_label}}</p>
+          <strong class="mock-notice-amount">{{mock_3_value}}</strong>
+          <p class="mock-notice-meta">{{mock_3_meta}}</p>
         </div>
       </div>
     </div>
@@ -54,13 +52,13 @@
 
 <section class="section section-partners" aria-labelledby="targets-heading">
   <div class="container">
-    <h2 class="section-label" id="targets-heading">Where it runs</h2>
+    <h2 class="section-label" id="targets-heading">{{partners_heading}}</h2>
     <ul class="partners">
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg><span>Command line</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg><span>Node.js 22</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg><span>Node.js 24</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /></svg><span>ES modules</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg><span>Web Crypto API</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg><span>{{partner_1}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg><span>{{partner_2}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg><span>{{partner_3}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /></svg><span>{{partner_4}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg><span>{{partner_5}}</span></li>
     </ul>
   </div>
 </section>
@@ -69,45 +67,45 @@
   <div class="container stack">
     <div class="section-head">
       <p class="eyebrow">What it does</p>
-      <h2 id="features-heading">Passwords from a cryptographic random source, with the maths shown</h2>
+      <h2 id="features-heading">{{feature_heading}}</h2>
       <p class="lead">Each card opens its section on the features page.</p>
     </div>
     <div class="grid grid-3">
       <article class="card">
         <span class="icon-badge badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg></span>
-        <h3>Eight password types</h3>
-        <p>Random strings, Base64, EFF word passphrases, Diceware, pronounceable syllables, custom character sets and honeyword decoy sets.</p>
-        <a class="card-link" href="{{site_path}}features/#eight-password-types">Compare the types</a>
+        <h3>{{feature_1_title}}</h3>
+        <p>{{feature_1_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_1_path}}">{{feature_1_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg></span>
-        <h3>Cryptographic random source</h3>
-        <p>Characters and words are drawn with Node.js crypto, and rejection sampling keeps every character of the set equally likely.</p>
-        <a class="card-link" href="{{site_path}}features/#cryptographic-random-source">How randomness is drawn</a>
+        <h3>{{feature_2_title}}</h3>
+        <p>{{feature_2_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_2_path}}">{{feature_2_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" /></svg></span>
-        <h3>An entropy estimate</h3>
-        <p>Every result comes with its entropy in bits, worked out from the size of the character set or word list and the length.</p>
-        <a class="card-link" href="{{site_path}}features/#an-entropy-estimate-for-every-result">How it is calculated</a>
+        <h3>{{feature_3_title}}</h3>
+        <p>{{feature_3_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_3_path}}">{{feature_3_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span>
-        <h3>Presets and bulk output</h3>
-        <p>Six presets cover common cases in one flag, and <code>-n</code> prints many passwords at once as text, JSON, CSV or YAML.</p>
-        <a class="card-link" href="{{site_path}}features/#presets">See the presets</a>
+        <h3>{{feature_4_title}}</h3>
+        <p>{{feature_4_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_4_path}}">{{feature_4_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><line x1="12" y1="8" x2="12" y2="12" /><line x1="12" y1="16" x2="12.01" y2="16" /></svg></span>
-        <h3>Honeywords</h3>
-        <p>A set of look-alike passwords with one real one among them. Stored as decoys, they help a server notice a stolen password database.</p>
-        <a class="card-link" href="{{site_path}}features/#honeywords">How honeyword sets work</a>
+        <h3>{{feature_5_title}}</h3>
+        <p>{{feature_5_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_5_path}}">{{feature_5_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-navy" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /></svg></span>
-        <h3>A dependency-free core</h3>
-        <p>The generators live in a core package with no dependencies, which takes its random source as a parameter so the same code runs in Node.js and the browser.</p>
-        <a class="card-link" href="{{site_path}}features/#a-dependency-free-core">How the code is laid out</a>
+        <h3>{{feature_6_title}}</h3>
+        <p>{{feature_6_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_6_path}}">{{feature_6_link}}</a>
       </article>
     </div>
   </div>
@@ -116,28 +114,28 @@
 <section class="section section-soft" id="presets" aria-labelledby="presets-heading">
   <div class="container stack">
     <div class="section-head">
-      <p class="eyebrow">Presets</p>
-      <h2 id="presets-heading">One flag for the common cases</h2>
-      <p class="lead">Three of the six presets. Entropy is the figure jspassgen prints for each.</p>
+      <p class="eyebrow">{{showcase_eyebrow}}</p>
+      <h2 id="presets-heading">{{showcase_heading}}</h2>
+      <p class="lead">{{showcase_lead}}</p>
     </div>
     <div class="grid grid-3">
       <article class="card">
-        <p class="tag tag-green">-p memorable</p>
-        <h3>Four words</h3>
-        <p>Four words from the EFF list of 7,776, joined by hyphens: about 52 bits, and easy to type or read aloud.</p>
-        <a class="card-link" href="{{site_path}}features/#presets">All six presets</a>
+        <p class="tag tag-green">{{showcase_1_tag}}</p>
+        <h3>{{showcase_1_title}}</h3>
+        <p>{{showcase_1_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_1_path}}">{{showcase_1_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-blue">-p quick</p>
-        <h3>Four random chunks</h3>
-        <p>Four chunks of 14 characters from a 64-character alphabet, joined by hyphens.</p>
-        <a class="card-link" href="{{site_path}}features/#presets">All six presets</a>
+        <p class="tag tag-blue">{{showcase_2_tag}}</p>
+        <h3>{{showcase_2_title}}</h3>
+        <p>{{showcase_2_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_2_path}}">{{showcase_2_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-clay">-p quantum</p>
-        <h3>256 bits and up</h3>
-        <p>43 characters from a 64-character alphabet: 258 bits, above the 256-bit target of the quantum-resistant type.</p>
-        <a class="card-link" href="{{site_path}}features/#eight-password-types">About the quantum-resistant type</a>
+        <p class="tag tag-clay">{{showcase_3_tag}}</p>
+        <h3>{{showcase_3_title}}</h3>
+        <p>{{showcase_3_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_3_path}}">{{showcase_3_link}}</a>
       </article>
     </div>
   </div>
@@ -147,11 +145,11 @@
   <div class="container dev-grid">
     <div class="dev-copy stack">
       <p class="eyebrow eyebrow-clay">Install</p>
-      <h2 id="dev-heading">From the terminal or from your code</h2>
-      <p class="lead dev-lead">Run it with npx, install the command globally, or import it as an ES module. jspassgen needs Node.js 22 or newer.</p>
-      <ul class="pills" aria-label="Ways to run jspassgen">
-        <li class="pill">npx @sebastienrousseau/jspassgen -p quick</li>
-        <li class="pill">npm install @sebastienrousseau/jspassgen</li>
+      <h2 id="dev-heading">{{dev_heading}}</h2>
+      <p class="lead dev-lead">{{dev_lead}}</p>
+      <ul class="pills" aria-label="{{dev_pills_label}}">
+        <li class="pill">{{dev_pill_1}}</li>
+        <li class="pill">{{dev_pill_2}}</li>
       </ul>
       <div class="cta-row">
         <a class="btn btn-hero-primary" href="{{site_path}}getting-started/">Read the getting started guide</a>
@@ -161,19 +159,9 @@
     <figure class="code-window">
       <figcaption class="code-titlebar">
         <span class="traffic" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span class="code-filename">generate.mjs</span>
+        <span class="code-filename">{{code_filename}}</span>
       </figcaption>
-      <pre class="code-body"><code><span class="syn-keyword">import</span> PasswordGenerator <span class="syn-keyword">from</span> <span class="syn-string">'@sebastienrousseau/jspassgen'</span>;
-
-<span class="syn-comment">// Two chunks of 20 characters, joined by a hyphen</span>
-<span class="syn-keyword">const</span> password = <span class="syn-keyword">await</span> <span class="syn-function">PasswordGenerator</span>({
-  type: <span class="syn-string">'strong'</span>,
-  length: <span class="syn-number">20</span>,
-  iteration: <span class="syn-number">2</span>,
-  separator: <span class="syn-string">'-'</span>,
-});
-
-console.<span class="syn-function">log</span>(password);</code></pre>
+      <pre class="code-body"><code>{{!code_html}}</code></pre>
     </figure>
   </div>
 </section>
@@ -183,29 +171,29 @@ console.<span class="syn-function">log</span>(password);</code></pre>
     <div class="card governance-card">
       <div class="stack">
         <div class="eyebrow eyebrow-green">Security</div>
-        <h2 id="trust-heading">A generator, not a vault</h2>
-        <p class="lead">jspassgen creates passwords. It does not store, hash, sync or send them anywhere.</p>
-        <p>Store what it generates in a password manager, and hash passwords on the server with a key-derivation function such as Argon2id, scrypt or bcrypt. The security page says what jspassgen does and does not protect against.</p>
+        <h2 id="trust-heading">{{trust_heading}}</h2>
+        <p class="lead">{{trust_lead}}</p>
+        <p>{{trust_text}}</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="{{site_path}}security/">Read the security page</a>
+          <a class="btn btn-primary" href="{{site_path}}security/">{{trust_cta}}</a>
         </div>
       </div>
       <dl class="metrics">
         <div class="metric">
-          <dt>Random source</dt>
-          <dd>Node.js crypto</dd>
+          <dt>{{metric_1_label}}</dt>
+          <dd>{{metric_1_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Word list</dt>
-          <dd>EFF, 7,776 words</dd>
+          <dt>{{metric_2_label}}</dt>
+          <dd>{{metric_2_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Core package dependencies</dt>
-          <dd>0</dd>
+          <dt>{{metric_3_label}}</dt>
+          <dd>{{metric_3_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Licence</dt>
-          <dd>Apache-2.0 or MIT</dd>
+          <dt>{{metric_4_label}}</dt>
+          <dd>{{metric_4_value}}</dd>
         </div>
       </dl>
     </div>
@@ -216,31 +204,31 @@ console.<span class="syn-function">log</span>(password);</code></pre>
   <div class="container stack">
     <div class="section-head section-head-centred">
       <p class="eyebrow">In numbers</p>
-      <h2 id="scale-heading">What the package ships</h2>
-      <p class="lead mx-auto">Counted from the jspassgen repository at version 0.0.21 and the npm registry.</p>
+      <h2 id="scale-heading">{{stats_heading}}</h2>
+      <p class="lead mx-auto">{{stats_lead}}</p>
     </div>
     <dl class="grid grid-4 stats">
       <div class="stat">
-        <dt>Password types</dt>
-        <dd>8</dd>
+        <dt>{{stat_1_label}}</dt>
+        <dd>{{stat_1_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Presets</dt>
-        <dd>6</dd>
+        <dt>{{stat_2_label}}</dt>
+        <dd>{{stat_2_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Output formats</dt>
-        <dd>4</dd>
+        <dt>{{stat_3_label}}</dt>
+        <dd>{{stat_3_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Minimum Node.js</dt>
-        <dd>22</dd>
+        <dt>{{stat_4_label}}</dt>
+        <dd>{{stat_4_value}}</dd>
       </div>
     </dl>
-    <ul class="stream" aria-label="jspassgen packages">
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>@sebastienrousseau/jspassgen: 0.0.24 on npm</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>jspassgen: deprecated at 0.0.19</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>packages/core: inside the package</li>
+    <ul class="stream" aria-label="{{stream_label}}">
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_1}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_2}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_3}}</li>
     </ul>
   </div>
 </section>
@@ -250,7 +238,7 @@ console.<span class="syn-function">log</span>(password);</code></pre>
     <div class="prose">{{!content}}</div>
     <div class="cta-row">
       <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-      <a class="btn btn-secondary" href="https://github.com/sebastienrousseau/jspassgen">Source on GitHub</a>
+      <a class="btn btn-secondary" href="{{repo_url}}">{{repo_label}}</a>
     </div>
   </div>
 </section>

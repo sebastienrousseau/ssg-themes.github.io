@@ -1,63 +1,95 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "Sécurité : source d'aléa, périmètre et signalement des vulnérabilités | jspassgen"
-description: "Comment jspassgen obtient son aléa, ce contre quoi il protège et ne protège pas, comment stocker ce qu'il génère, et comment signaler une vulnérabilité."
-keywords: "sécurité jspassgen, csprng, crypto.randomBytes, échantillonnage par rejet, signaler une vulnérabilité"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "Sécurité | Keystone"
+description: "Ce que la bibliothèque d'exemple protège ou non, et comment signaler une vulnérabilité."
+keywords: "sécurité, chaîne d'approvisionnement, signaler une vulnérabilité"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Ce que jspassgen protège, et ce qu'il vous laisse"
-lead: "Un générateur de mots de passe n'a qu'une tâche : créer des secrets qu'un attaquant ne peut pas deviner. Cette page explique comment jspassgen s'y prend et où sa tâche s'arrête."
+headline: "Une petite surface, des limites claires"
+lead: "Ce que fait la bibliothèque, ce qu'elle ne fait pas, et comment signaler un problème."
 nav_security: "true"
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "Une bibliothèque JavaScript d'exemple avec modules ES, types TypeScript et aucune dépendance d'exécution, pour Node.js et le navigateur."
+repo_label: "Code source"
+docs_label: "Documentation en ligne"
+package_label: "Registre de paquets"
+nav_feature_1_title: "Modules ES"
+nav_feature_1_desc: "N'importez que ce que vous utilisez."
+nav_feature_2_title: "Types TypeScript"
+nav_feature_2_desc: "Les déclarations sont livrées dans le paquet."
+nav_feature_3_title: "Aucune dépendance"
+nav_feature_3_desc: "Rien d'autre à installer ni à auditer."
+nav_feature_4_title: "Partout"
+nav_feature_4_desc: "Node.js, navigateurs et workers."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et faire un premier appel."
+nav_doc_2_title: "Référence de l'API"
+nav_doc_2_desc: "Chaque export et option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Passer depuis la version majeure précédente."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements des dernières versions."
+footer_feature_1_label: "Modules ES"
+footer_feature_2_label: "Types TypeScript"
+footer_feature_3_label: "Aucune dépendance"
+footer_feature_4_label: "Partout"
+footer_feature_5_label: "Paquet léger"
+footer_feature_6_label: "Testée"
+footer_doc_1_label: "Référence de l'API"
+footer_doc_2_label: "Migration"
+footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## D'où vient l'aléa ?
+## Ce qu'elle fait
 
-Du système d'exploitation, via `crypto` de Node.js : `crypto.randomBytes`
-et `crypto.randomInt` dans l'adaptateur Node.js, et `crypto.getRandomValues`
-de l'API Web Crypto dans l'adaptateur pour navigateur. Les caractères sont
-choisis par échantillonnage par rejet, de sorte que chaque caractère de
-l'alphabet est équiprobable.
+Elle ne lit que l'entrée que vous lui passez, ne garde aucun état entre
+les appels et ne fait aucune requête réseau.
 
-## Quelle est la robustesse d'un mot de passe généré ?
+## Ce qu'elle ne fait pas
 
-Celle de son entropie, que jspassgen affiche avec chaque résultat : environ
-6 bits par caractère avec l'alphabet de 64 caractères et environ 12,9 bits
-par mot avec la liste EFF. Ce chiffre suppose que l'attaquant sait comment
-le mot de passe a été généré ; il ne repose pas sur le secret des
-paramètres. La [page des fonctionnalités](/features/#an-entropy-estimate-for-every-result)
-explique le calcul.
-
-## Que ne fait pas jspassgen ?
-
-- **Il ne stocke pas les mots de passe.** Conservez-les dans un gestionnaire de mots de passe.
-- **Il ne hache pas les mots de passe.** Un serveur qui stocke des mots de
-  passe doit les hacher avec une fonction de dérivation de clé comme
-  Argon2id, scrypt ou bcrypt ; jspassgen ne fait ni l'un ni l'autre.
-- **Il n'envoie rien sur le réseau.** La génération est locale.
-- **Il ne détecte pas les fuites.** Un ensemble de honeywords n'est utile
-  que si le système qui le stocke émet une alerte lors d'une connexion avec
-  un leurre.
-
-## Et le presse-papiers ?
-
-`-c` écrit le mot de passe dans le presse-papiers du système, où les autres
-programmes de la machine peuvent le lire. Depuis la 0.0.22, jspassgen le
-vide au bout de 45 secondes si le presse-papiers contient encore ce mot de
-passe ; les versions jusqu'à la 0.0.21 ne le vidaient jamais
-([GHSA-w3f5-33xf-fq99](https://github.com/sebastienrousseau/jspassgen/security/advisories/GHSA-w3f5-33xf-fq99)). Collez le mot de passe avant ce délai, ou videz
-vous-même le presse-papiers plus tôt.
+Elle n'assainit pas le HTML et ne valide pas de code non fiable : traitez
+sa sortie comme des données.
 
 ## Comment signaler une vulnérabilité ?
 
-Écrivez à **hello@jspassgen.com**, l'adresse indiquée dans la
-[politique de sécurité](https://github.com/sebastienrousseau/jspassgen/security/policy) de jspassgen, avec une description, les étapes pour
-reproduire le problème et son impact. N'ouvrez pas de ticket public pour une
-vulnérabilité. Les coordonnées lisibles par machine se trouvent dans
-[/.well-known/security.txt](/.well-known/security.txt).
+Écrivez à security@example.com, comme l'indique le fichier
+[security.txt](/.well-known/security.txt). N'ouvrez pas de ticket public.

@@ -1,55 +1,94 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "Contribuer à jspassgen | jspassgen"
-description: "Comment signaler un bogue, proposer une fonctionnalité ou envoyer une modification à jspassgen : préparer le dépôt, lancer les tests et les linters, et ouvrir une pull request."
-keywords: "contribuer à jspassgen, développement de jspassgen, tests de jspassgen"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "Contribuer | Keystone"
+description: "Comment contribuer à la bibliothèque d'exemple."
+keywords: "contribuer, pull request, environnement de développement"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer à jspassgen"
-lead: "Les rapports de bogues, les corrections de documentation et le code sont tous les bienvenus."
+headline: "Aidez à améliorer la bibliothèque"
+lead: "Les changements courts et ciblés sont les plus faciles à relire."
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "Une bibliothèque JavaScript d'exemple avec modules ES, types TypeScript et aucune dépendance d'exécution, pour Node.js et le navigateur."
+repo_label: "Code source"
+docs_label: "Documentation en ligne"
+package_label: "Registre de paquets"
+nav_feature_1_title: "Modules ES"
+nav_feature_1_desc: "N'importez que ce que vous utilisez."
+nav_feature_2_title: "Types TypeScript"
+nav_feature_2_desc: "Les déclarations sont livrées dans le paquet."
+nav_feature_3_title: "Aucune dépendance"
+nav_feature_3_desc: "Rien d'autre à installer ni à auditer."
+nav_feature_4_title: "Partout"
+nav_feature_4_desc: "Node.js, navigateurs et workers."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et faire un premier appel."
+nav_doc_2_title: "Référence de l'API"
+nav_doc_2_desc: "Chaque export et option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Passer depuis la version majeure précédente."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements des dernières versions."
+footer_feature_1_label: "Modules ES"
+footer_feature_2_label: "Types TypeScript"
+footer_feature_3_label: "Aucune dépendance"
+footer_feature_4_label: "Partout"
+footer_feature_5_label: "Paquet léger"
+footer_feature_6_label: "Testée"
+footer_doc_1_label: "Référence de l'API"
+footer_doc_2_label: "Migration"
+footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## Comment signaler un bogue ou demander une fonctionnalité ?
+## Préparer l'environnement
 
-[Ouvrez un ticket](https://github.com/sebastienrousseau/jspassgen/issues/new/choose) avec les étapes pour reproduire le problème, ce que
-vous attendiez et ce qui s'est passé, ainsi que votre version de Node.js et
-votre système d'exploitation. Signalez plutôt les problèmes de sécurité par
-e-mail, comme l'explique la
-[page sécurité](/security/#how-do-i-report-a-vulnerability).
+Clonez le dépôt, lancez `npm ci` et `npm test` avant de modifier quoi que
+ce soit.
 
-## Comment préparer le dépôt ?
+## Proposer un changement
 
-```bash
-git clone https://github.com/sebastienrousseau/jspassgen.git
-cd jspassgen
-npm install
-```
+Limitez chaque changement à un seul objectif, ajoutez un test quand le
+comportement change, et décrivez le quoi et le pourquoi dans la demande de
+fusion.
 
-## Comment vérifier une modification ?
+## Signaler un problème de sécurité
 
-```bash
-npm test             # tests with coverage
-npm run lint         # ESLint
-npm run verify:core  # the core package imports nothing from outside
-```
-
-## Comment envoyer une modification ?
-
-Forkez le dépôt, faites votre modification sur une branche, lancez les
-vérifications ci-dessus et ouvrez une pull request vers la branche `main`.
-Gardez le paquet core sans dépendances : il doit fonctionner partout où les
-ports sont fournis.
-
-## Et ce site web ?
-
-Le code source du site se trouve dans
-[jspassgen.github.io](https://github.com/sebastienrousseau/jspassgen.github.io).
-Les corrections y sont les bienvenues, sous forme de tickets ou de pull
-requests.
+Pas en public : voir la [page sécurité](/security/).

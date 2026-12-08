@@ -12,23 +12,20 @@ demosite = "https://themes.static-site-generator.com/keystone/"
 # than the gallery's floor.
 min_version = "0.0.50"
 
-# A first-party site theme: the production layouts of one live site. Its
-# CI flattens this directory at a pinned commit and fails when its
-# _layouts/ differ (see README.md). Distinct from the gallery's
-# `jspassgen` theme, which is a separate design.
+# A site-tier theme: a live site can build from these layouts unchanged,
+# setting its own brand and links in front matter (see README.md).
 tier = "site"
-origin = "https://jspassgen.com"
+origin = "https://example.com"
 budget_kb = 96
 transfer_budget_kb = 1024
 allowed_origins = [
-  "jspassgen.com",          # canonical host in JSON-LD and samples
-  "cloudcdn.pro",           # logo and favicon the site serves (img-src)
-  "sebastienrousseau.com",  # author and copyright link (AGENTS.md 7.1.2)
+  "example.com",   # sample host for links and JSON-LD
+  "cloudcdn.pro",  # image host allowed by the CSP img-src
 ]
 
-tags = ["product","developer-tools","cli","security","dark-mode","json-ld"]
+tags = ["product","developer-tools","javascript","library","dark-mode","json-ld"]
 features = ["dark-mode","json-ld","wcag-aaa"]
 
 [[authors]]
-name = "Sebastien Rousseau"
-homepage = "https://sebastienrousseau.com/"
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

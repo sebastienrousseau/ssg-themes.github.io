@@ -1,56 +1,101 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "Migrer du paquet jspassgen vers @sebastienrousseau/jspassgen | jspassgen"
-description: "jspassgen est passé au nom npm avec portée @sebastienrousseau/jspassgen dans la version 0.0.20. Comment changer la commande, la dépendance et les imports."
-keywords: "migration jspassgen, @sebastienrousseau/jspassgen, jspassgen déprécié, renommage de paquet npm"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "Migration | Keystone"
+description: "Passer depuis la version majeure précédente de la bibliothèque d'exemple."
+keywords: "guide de migration, mise à jour, changements incompatibles"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Passer à @sebastienrousseau/jspassgen"
-lead: "La version 0.0.20 a changé le nom du paquet et ajouté une table exports. Les commandes n'ont pas changé."
+headline: "Passer depuis la version majeure précédente"
+lead: "Ce qui a changé, et la modification que chaque changement demande."
 nav_migration: "true"
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "Une bibliothèque JavaScript d'exemple avec modules ES, types TypeScript et aucune dépendance d'exécution, pour Node.js et le navigateur."
+repo_label: "Code source"
+docs_label: "Documentation en ligne"
+package_label: "Registre de paquets"
+nav_feature_1_title: "Modules ES"
+nav_feature_1_desc: "N'importez que ce que vous utilisez."
+nav_feature_2_title: "Types TypeScript"
+nav_feature_2_desc: "Les déclarations sont livrées dans le paquet."
+nav_feature_3_title: "Aucune dépendance"
+nav_feature_3_desc: "Rien d'autre à installer ni à auditer."
+nav_feature_4_title: "Partout"
+nav_feature_4_desc: "Node.js, navigateurs et workers."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et faire un premier appel."
+nav_doc_2_title: "Référence de l'API"
+nav_doc_2_desc: "Chaque export et option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Passer depuis la version majeure précédente."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements des dernières versions."
+footer_feature_1_label: "Modules ES"
+footer_feature_2_label: "Types TypeScript"
+footer_feature_3_label: "Aucune dépendance"
+footer_feature_4_label: "Partout"
+footer_feature_5_label: "Paquet léger"
+footer_feature_6_label: "Testée"
+footer_doc_1_label: "Référence de l'API"
+footer_doc_2_label: "Migration"
+footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## Qu'est-ce qui a changé ?
+## Export par défaut retiré
 
-Depuis la version 0.0.20, jspassgen est publié sur npm sous le nom `@sebastienrousseau/jspassgen`. Le paquet
-sans portée `jspassgen` s'arrête à la 0.0.19 et est marqué comme déprécié,
-avec le message « Moved to @sebastienrousseau/jspassgen. Install that instead. »
+```js
+// Avant
+import lib from 'your-library';
+lib.parse(input);
 
-## Comment mettre à jour la commande ?
-
-```bash
-npm uninstall -g jspassgen
-npm install -g @sebastienrousseau/jspassgen
+// Après
+import { parse } from 'your-library';
+parse(input);
 ```
 
-La commande `jspassgen` et ses options sont les mêmes. L'ancien alias
-`password-generator` de la même commande est toujours installé.
+## Les callbacks remplacés par des promesses
 
-## Comment mettre à jour un projet ?
+Chaque fonction asynchrone renvoie maintenant une promesse ; utilisez
+`await`.
 
-```bash
-npm uninstall jspassgen
-npm install @sebastienrousseau/jspassgen
-```
+## Node.js minimum relevé
 
-Modifiez ensuite les chemins d'import :
-
-| Avant | Après |
-| :--- | :--- |
-| `import PasswordGenerator from 'jspassgen'` | `import PasswordGenerator from '@sebastienrousseau/jspassgen'` |
-| `'jspassgen/core'` ou `'@jspassgen/core'` | `'@sebastienrousseau/jspassgen/core'` |
-
-## Qu'est-ce qui a changé d'autre dans la 0.0.20 ?
-
-Le paquet dispose désormais d'une table `exports`. Ses points d'entrée
-publics sont la racine, `core`, `adapters/node` et `workers` ; la
-[référence](/documentation/#package-entry-points) les liste. Les imports
-d'autres fichiers situés en profondeur dans le paquet ne se résolvent plus :
-déplacez donc tout import de ce type vers l'un de ces points d'entrée.
+La bibliothèque demande Node.js 22 ou plus récent.

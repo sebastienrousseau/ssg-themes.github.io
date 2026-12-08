@@ -1,100 +1,96 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "CLI and API reference | jspassgen"
-description: "Reference for jspassgen: every command-line option and preset, the default export, the core service, the package entry points and the Node.js and Web Crypto adapters."
-keywords: "jspassgen reference, jspassgen cli options, jspassgen api, createService, NodeCryptoRandom"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "API reference | Keystone"
+description: "Every export and option of the sample library."
+keywords: "api reference, exports, options"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "documentation"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Reference"
-headline: "Command-line options and library API"
-lead: "Everything the 0.0.24 package exposes, checked against its source."
+headline: "API reference"
+lead: "Every export, then the options they share."
 nav_docs: "true"
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "A sample JavaScript library with ES modules, TypeScript types and no runtime dependencies, for Node.js and the browser."
+repo_label: "Source code"
+docs_label: "Online docs"
+package_label: "Package registry"
+nav_feature_1_title: "ES modules"
+nav_feature_1_desc: "Import only what you use."
+nav_feature_2_title: "TypeScript types"
+nav_feature_2_desc: "Declarations ship in the package."
+nav_feature_3_title: "Zero dependencies"
+nav_feature_3_desc: "Nothing else to install or audit."
+nav_feature_4_title: "Runs everywhere"
+nav_feature_4_desc: "Node.js, browsers and workers."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and make a first call."
+nav_doc_2_title: "API reference"
+nav_doc_2_desc: "Every export and option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Upgrade from the previous major version."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed in recent releases."
+footer_feature_1_label: "ES modules"
+footer_feature_2_label: "TypeScript types"
+footer_feature_3_label: "Zero dependencies"
+footer_feature_4_label: "Runs everywhere"
+footer_feature_5_label: "Small bundle"
+footer_feature_6_label: "Tested"
+footer_doc_1_label: "API reference"
+footer_doc_2_label: "Migration"
+footer_tagline: "Sample content for the Keystone theme."
 ---
-## Command-line options
+## Exports
 
-```text
-jspassgen [options]
-```
-
-| Option | What it does |
+| Export | What it does |
 | :--- | :--- |
-| `-p, --preset <name>` | Use a preset: `quick`, `secure`, `memorable`, `quantum`, `diceware` or `pronounceable` |
-| `-t, --type <type>` | Password type: `strong`, `base64`, `memorable`, `quantum-resistant`, `diceware`, `honeyword`, `pronounceable` or `custom` |
-| `-l, --length <n>` | Length of each chunk |
-| `-i, --iteration <n>` | Number of chunks, words or syllables |
-| `-s, --separator <char>` | Separator between chunks |
-| `-c, --clipboard` | Copy the result to the clipboard |
-| `-a, --audit` | Print a security audit report with the result |
-| `--learn` | Print the explicit flags a preset stands for |
-| `-n, --count <n>` | Number of passwords to generate |
-| `-f, --format <format>` | Output format for bulk generation: `text`, `json`, `csv` or `yaml` |
-| `--allowed-chars <chars>` | Named sets or literal characters for `custom` |
-| `--forbidden-chars <chars>` | Characters to leave out of `custom` |
-| `--reveal` | Mark the real password in `honeyword` output |
-| `--interactive` | Start the guided setup |
-| `-h, --help` | Print the usage |
+| `parse(input, options?)` | Turns a string into a value; throws on invalid input |
+| `format(value, options?)` | Turns a value into a string |
+| `validate(input)` | Returns a list of problems instead of throwing |
 
-Without a preset, give `-t`, `-i` and `-s`; `-l` defaults to 16. The
-[features page](/features/#presets) lists what each preset sets.
+## Options
 
-## Library API
-
-The default export generates one password from a configuration object and
-returns it as a string:
-
-```javascript
-import PasswordGenerator from '@sebastienrousseau/jspassgen';
-
-const password = await PasswordGenerator({
-  type: 'strong',
-  length: 20,
-  iteration: 2,
-  separator: '-',
-});
-```
-
-## The core package
-
-`createService` builds a generator around a random source you supply.
-`generate` returns an object with the password and, when asked, its entropy
-and a security level:
-
-```javascript
-import { createService } from '@sebastienrousseau/jspassgen/core';
-import { NodeCryptoRandom } from '@sebastienrousseau/jspassgen/adapters/node';
-
-const service = createService({}, { randomGenerator: new NodeCryptoRandom() });
-
-const result = await service.generate({
-  type: 'quantum-resistant',
-  length: 43,
-  includeEntropy: true,
-});
-
-console.log(result.password);
-console.log(`Entropy: ${result.entropy} bits (${result.securityLevel})`);
-```
-
-This prints a 43-character password and `Entropy: 258 bits (EXCELLENT)`.
-
-## Package entry points
-
-The package's `exports` map makes these paths public; other files inside
-the package cannot be imported.
-
-| Import path | What it holds |
-| :--- | :--- |
-| `@sebastienrousseau/jspassgen` | The default export above, with TypeScript declarations |
-| `@sebastienrousseau/jspassgen/core` | The platform-independent core: `createService`, generators, ports |
-| `@sebastienrousseau/jspassgen/adapters/node` | Node.js adapters, including `NodeCryptoRandom` |
-| `@sebastienrousseau/jspassgen/workers` | A pool of Web Workers for generating in parallel |
-
-The browser adapter, which uses `crypto.getRandomValues`, is in the
-repository under `src/adapters/web/`.
+| Option | Default | Meaning |
+| :--- | :--- | :--- |
+| `strict` | `false` | Reject input that is only nearly valid |
+| `locale` | `'en'` | Language for `format` |
+| `retries` | `0` | Attempts before giving up |

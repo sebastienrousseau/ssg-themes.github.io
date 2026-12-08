@@ -1,8 +1,8 @@
-# Site theme of jspassgen.com, extracted from the site's own _layouts/
-# and _posts/. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "jspassgen"
-site_title = "jspassgen: password and passphrase generator for Node.js"
-site_description = "jspassgen generates passwords and passphrases from the platform's cryptographic random source, as a command-line tool and a Node.js library, with eight generation types and an entropy estimate for each result."
+# Keystone sample site. A real site sets its own name, title and
+# description here. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Keystone"
+site_title = "Keystone: a product site theme for a JavaScript library"
+site_description = "Sample product site for a JavaScript library with ES modules, TypeScript types and no runtime dependencies."
 base_url = "https://example.com"
 language = "en-GB"
 

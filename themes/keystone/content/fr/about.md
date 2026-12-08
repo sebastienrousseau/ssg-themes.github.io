@@ -1,52 +1,97 @@
 ---
-name: "jspassgen"
-short_name: "jspassgen"
-title: "À propos de jspassgen et de son auteur, Sebastien Rousseau | jspassgen"
-description: "Qui développe jspassgen, et les faits sur le projet : son paquet npm, sa licence, la version de Node.js requise, sa dernière version, son versionnage et l'emplacement de son code source et de sa politique de sécurité."
-keywords: "auteur de jspassgen, sebastien rousseau, licence jspassgen, versions de jspassgen"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Keystone"
+short_name: "Keystone"
+title: "À propos | Keystone"
+description: "À propos de la bibliothèque JavaScript d'exemple et du thème Keystone."
+keywords: "à propos, bibliothèque javascript, thème keystone"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de jspassgen"
-lead: "jspassgen est un projet libre de Sebastien Rousseau."
+headline: "À propos de ce projet"
+lead: "Qui la maintient, comment elle est versionnée et comment prendre contact."
+brand_name: "Keystone"
+brand_word: "keystone"
+app_id: "app"
+app_name: "Keystone"
+app_os: "Node.js 22 or newer, modern browsers"
+app_language: "JavaScript"
+app_version: "1.0.0"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/package/"
+docs_url: "https://example.com/docs/"
+package_url: "https://example.com/package/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+nav_feature_1_path: "features/#es-modules"
+nav_feature_2_path: "features/#typescript-types"
+nav_feature_3_path: "features/#zero-dependencies"
+nav_feature_4_path: "features/#runs-everywhere"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "migration/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#es-modules"
+footer_feature_2_path: "features/#typescript-types"
+footer_feature_3_path: "features/#zero-dependencies"
+footer_feature_4_path: "features/#runs-everywhere"
+footer_feature_5_path: "features/#small-bundle"
+footer_feature_6_path: "features/#tested"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "migration/"
+app_description: "Une bibliothèque JavaScript d'exemple avec modules ES, types TypeScript et aucune dépendance d'exécution, pour Node.js et le navigateur."
+repo_label: "Code source"
+docs_label: "Documentation en ligne"
+package_label: "Registre de paquets"
+nav_feature_1_title: "Modules ES"
+nav_feature_1_desc: "N'importez que ce que vous utilisez."
+nav_feature_2_title: "Types TypeScript"
+nav_feature_2_desc: "Les déclarations sont livrées dans le paquet."
+nav_feature_3_title: "Aucune dépendance"
+nav_feature_3_desc: "Rien d'autre à installer ni à auditer."
+nav_feature_4_title: "Partout"
+nav_feature_4_desc: "Node.js, navigateurs et workers."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et faire un premier appel."
+nav_doc_2_title: "Référence de l'API"
+nav_doc_2_desc: "Chaque export et option."
+nav_doc_3_title: "Migration"
+nav_doc_3_desc: "Passer depuis la version majeure précédente."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements des dernières versions."
+footer_feature_1_label: "Modules ES"
+footer_feature_2_label: "Types TypeScript"
+footer_feature_3_label: "Aucune dépendance"
+footer_feature_4_label: "Partout"
+footer_feature_5_label: "Paquet léger"
+footer_feature_6_label: "Testée"
+footer_doc_1_label: "Référence de l'API"
+footer_doc_2_label: "Migration"
+footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## Qui développe jspassgen ?
+## Qui la maintient ?
 
-jspassgen est écrit par [Sebastien Rousseau](https://sebastienrousseau.com/),
-présent sur [GitHub](https://github.com/sebastienrousseau) sous le nom
-sebastienrousseau. Le premier commit date d'avril 2022.
+Les mainteneurs d'Example Co. Ceci est un texte d'exemple : un vrai site
+nomme ici sa propre équipe.
 
-## Le projet en bref
+## Comment est-elle versionnée ?
 
-| | |
-| :--- | :--- |
-| **Paquet** | [`@sebastienrousseau/jspassgen`](https://www.npmjs.com/package/@sebastienrousseau/jspassgen) sur npm |
-| **Commande** | `jspassgen` (`password-generator` est un ancien alias de la même commande) |
-| **Langage** | JavaScript, modules ES, avec des déclarations TypeScript |
-| **Environnement d'exécution** | Node.js 22 ou plus récent |
-| **Licence** | Apache-2.0 ou MIT, au choix |
-| **Dernière version** | [0.0.24](https://github.com/sebastienrousseau/jspassgen/releases/tag/v0.0.24), 21 novembre 2026 |
-| **Code source** | [github.com/sebastienrousseau/jspassgen](https://github.com/sebastienrousseau/jspassgen) |
-| **Politique de sécurité** | [SECURITY.md](https://github.com/sebastienrousseau/jspassgen/security/policy) |
-| **Contact** | hello@jspassgen.com |
+Les versions suivent le versionnage sémantique. Lisez le
+[journal des modifications](/changelog/) avant de mettre à jour.
 
-## Comment est-il versionné ?
+<h2 id="how-do-i-get-in-touch">Comment prendre contact ?</h2>
 
-jspassgen est antérieur à la version 1.0 et ses versions avancent de 0.0.1 à
-la fois : toute version peut donc inclure des changements incompatibles.
-Lisez le [journal des modifications](/changelog/) avant de mettre à jour.
-
-## Comment prendre contact ?
-
-- **Bogues et demandes de fonctionnalités :** [ouvrez un ticket](https://github.com/sebastienrousseau/jspassgen/issues).
-- **Problèmes de sécurité :** écrivez à hello@jspassgen.com, comme
-  l'explique la [page sécurité](/security/). N'utilisez pas de ticket public.
-- **Erreurs sur ce site :** [ouvrez un ticket sur le dépôt du
-  site](https://github.com/sebastienrousseau/jspassgen.github.io/issues).
-- **Pour tout le reste :** écrivez à hello@jspassgen.com.
+- **Bogues et demandes de fonctionnalités :** utilisez le suivi des
+  tickets lié depuis le [code source](https://example.com/source/).
+- **Problèmes de sécurité :** écrivez à security@example.com, comme
+  l'explique la [page sécurité](/security/).
+- **Pour tout le reste :** écrivez à hello@example.com.
