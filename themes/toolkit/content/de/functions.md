@@ -1,23 +1,23 @@
 ---
-name: "Mini Functions"
-short_name: "Mini Functions"
-author: "Sebastien Rousseau"
+name: "Your Library"
+short_name: "Your Library"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "de-DE"
 translation_key: "functions"
 schema: "page"
 changefreq: "monthly"
-title: "Funktionen und ihr Ersatz | Mini Functions"
-description: "Die zehn Module von mini-functions 0.0.13, das Crate, das jedes davon re-exportiert, und das Crate, das Sie jetzt stattdessen einbinden."
-keywords: "mini-functions Module, Rust-Crates, cmn, dtt, hsh, qrc, rlg, vrd, jsonwebtoken, md-5, Migration"
+title: "Funktionen | Your Library"
+description: "Die sechs Module von Your Library, was jedes davon tut und mit welchem Typ Sie beginnen."
+keywords: "Your Library Module, Rust-Hilfsfunktionen, Datum, Hashing, Logging, QR-Codes, Zufallszahlen"
 eyebrow: "Funktionen"
-headline: "Zehn Module und ihr Ersatz"
-lead: "Jedes Modul von mini-functions re-exportiert ein anderes Crate. Binden Sie dieses direkt ein, und Ihr Code funktioniert weiter, mit Updates."
+headline: "Sechs Module, je eine Aufgabe"
+lead: "Jedes Modul von Your Library funktioniert für sich. Importieren Sie das benötigte und lassen Sie den Rest weg."
 lang_code: "DE"
 locale_path: "/de/"
 label_skip: "Zum Hauptinhalt springen"
-label_home: "Mini Functions Startseite"
+label_home: "Your Library Startseite"
 label_menu: "Menü"
 label_nav: "Hauptnavigation"
 label_langs: "Sprache"
@@ -38,11 +38,11 @@ foot_readme: "README"
 foot_site: "Diese Website"
 foot_site_source: "Quellcode der Website"
 foot_sitemap: "Sitemap"
-foot_licence: "Mini Functions ist freie Software unter der Apache License 2.0 oder der MIT-Lizenz, nach Ihrer Wahl."
+foot_licence: "Your Library ist freie Software unter der MIT-Lizenz."
 foot_built: "Erstellt mit"
-cta_primary: "Ersatz auswählen"
-cta_secondary: "API auf docs.rs"
-cta_source: "Quellcode auf GitHub"
+cta_primary: "Funktionen ansehen"
+cta_secondary: "API-Referenz"
+cta_source: "Quellcode ansehen"
 cta_home: "Zur Startseite"
 nav_functions: "true"
 alt_en: "/functions/"
@@ -53,47 +53,57 @@ alt_es: "/es/functions/"
 es_current: ""
 alt_fr: "/fr/functions/"
 fr_current: ""
+brand_name: "Your Library"
+brand_word: "Your"
+brand_word_accent: " Library"
+software_name: "your-library"
+software_language: "Rust"
+software_platform: "Rust stable"
+software_version: "1.0.0"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+releases_url: "https://example.com/your-library/releases/"
+readme_url: "https://example.com/your-library/readme/"
+docs_url: "https://example.com/your-library/docs/"
+package_url: "https://example.com/your-library/package/"
+site_repo_url: "https://example.com/your-library/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+software_description: "Eine Rust-Bibliothek mit kleinen Hilfsfunktionen für Datum und Uhrzeit, Hashing, Logging, QR-Codes und Zufallszahlen."
+package_label: "Paket"
 ---
-## Module in 0.0.13
+## Module
 
-| Modul | Aufgabe | Re-exportiert | Stattdessen |
-| --- | --- | --- | --- |
-| `claims` | Claims für JSON Web Tokens | `cclm` | [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) |
-| `common` | Mathematische und kryptografische Konstanten | `cmn` | [`cmn`](https://crates.io/crates/cmn) |
-| `date` | Datum und Uhrzeit parsen, prüfen und formatieren | `dtt` | [`dtt`](https://crates.io/crates/dtt) |
-| `errors` | Fehlertypen | `idk` | Kein benannter Ersatz |
-| `hash` | Passwort-Hashing und -Prüfung | `hsh` | [`hsh`](https://crates.io/crates/hsh) |
-| `jwt` | JSON Web Tokens | `cjwt` | [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) |
-| `logs` | Anwendungslogs in mehreren Formaten | `rlg` | [`rlg`](https://crates.io/crates/rlg) |
-| `md5` | MD5-Prüfsummen | `mdg` | [`md-5`](https://crates.io/crates/md-5) |
-| `qr` | QR-Codes als PNG oder SVG | `qrc` | [`qrc`](https://crates.io/crates/qrc) |
-| `random` | Zufallszahlen (Mersenne Twister) | `vrd` | [`vrd`](https://crates.io/crates/vrd) |
+| Modul | Was es tut | Beginnen mit |
+| --- | --- | --- |
+| `date` | Datum und Uhrzeit parsen, prüfen und formatieren | `DateTime` |
+| `hash` | Passwörter hashen und prüfen | `Hash` |
+| `qr` | QR-Codes als PNG oder SVG | `QrCode` |
+| `log` | Anwendungslogs in mehreren Formaten | `Logger` |
+| `random` | Schnelle Pseudozufallszahlen | `Random` |
+| `common` | Mathematische und andere gemeinsame Konstanten | `constants` |
 
-`cclm`, `cjwt`, `idk` und `mdg` liegen im Repository von mini-functions und
-enden mit ihm. Die anderen sechs sind eigene Crates mit eigenen Versionen.
+## Module auswählen
 
-## Ein Modul umstellen
+Jedes Modul ist ein Feature-Flag. Schalten Sie die Voreinstellungen ab
+und nennen Sie die Module, die Sie nutzen:
 
-Tauschen Sie die Abhängigkeit, dann den Importpfad. Für Datumswerte:
-
-```shell
-cargo remove mini-functions
-cargo add dtt
+```toml
+[dependencies]
+your-library = { version = "1", default-features = false, features = ["date", "qr"] }
 ```
-
-```rust
-// Vorher
-use mini_functions::date::DateTime;
-// Nachher
-use dtt::DateTime;
-```
-
-Es ist derselbe Typ, der übrige Code bleibt also unverändert.
 
 ## Zwei Hinweise
 
-- **Zufallszahlen.** `vrd` verwendet den Mersenne Twister, der kein
-  kryptografisch sicherer Generator ist. Nutzen Sie ihn nicht für
-  Schlüssel, Tokens oder Passwörter.
-- **MD5.** MD5 ist als Sicherheits-Hash gebrochen. Verwenden Sie es nur
-  für Prüfsummen und für die Kompatibilität mit älteren Systemen.
+- **Zufallszahlen.** Das Modul `random` ist schnell, aber nicht
+  kryptografisch sicher. Verwenden Sie es nicht für Schlüssel, Tokens oder
+  Passwörter.
+- **Hashing.** Speichern Sie Passwörter mit dem Passwort-Hashing des
+  Moduls `hash` (zum Beispiel Argon2), nie mit einem schnellen Digest wie
+  SHA-256 allein.

@@ -1,4 +1,4 @@
-# Typed front-matter contract for minifunctions.com.
+# Typed front-matter contract for the Toolkit theme.
 #
 # ssg validates every page carrying `schema = "page"` against this at
 # compile time, so a page missing one of the fields its layout prints fails

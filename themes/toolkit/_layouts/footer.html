@@ -6,22 +6,22 @@
         <ul>
           <li><a href="{{locale_path}}functions/">{{nav_functions_label}}</a></li>
           <li><a href="{{locale_path}}about/">{{nav_about_label}}</a></li>
-          <li><a href="https://docs.rs/mini-functions">{{foot_docs}}</a></li>
-          <li><a href="https://crates.io/crates/mini-functions">crates.io</a></li>
+          <li><a href="{{docs_url}}">{{foot_docs}}</a></li>
+          <li><a href="{{package_url}}">{{package_label}}</a></li>
         </ul>
       </div>
       <div>
         <h2>{{foot_project}}</h2>
         <ul>
-          <li><a href="https://github.com/sebastienrousseau/mini-functions">{{foot_source}}</a></li>
-          <li><a href="https://github.com/sebastienrousseau/mini-functions/releases">{{foot_releases}}</a></li>
-          <li><a href="https://github.com/sebastienrousseau/mini-functions/blob/main/README.md">{{foot_readme}}</a></li>
+          <li><a href="{{repo_url}}">{{foot_source}}</a></li>
+          <li><a href="{{releases_url}}">{{foot_releases}}</a></li>
+          <li><a href="{{readme_url}}">{{foot_readme}}</a></li>
         </ul>
       </div>
       <div>
         <h2>{{foot_site}}</h2>
         <ul>
-          <li><a href="https://github.com/sebastienrousseau/minifunctions.github.io">{{foot_site_source}}</a></li>
+          <li><a href="{{site_repo_url}}">{{foot_site_source}}</a></li>
           <li><a href="{{site_path}}llms.txt">llms.txt</a></li>
           <li><a href="{{site_path}}sitemap.xml">{{foot_sitemap}}</a></li>
         </ul>
@@ -30,7 +30,7 @@
 
     <div class="footer-bottom">
       <p class="footer-note">
-        © 2022-2026 <a href="https://sebastienrousseau.com/" rel="author">Sebastien Rousseau</a>.
+        © {{copyright_years}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>.
         {{foot_licence}}
       </p>
       <p class="footer-credit">{{foot_built}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> &amp; <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>

@@ -1,34 +1,44 @@
-# minifunctions.com
+# Toolkit
 
-The production theme of <https://minifunctions.com>: the site of Mini Functions, a Rust library of utility and wrapper functions whose final release is 0.0.13. One base layout with a sticky top bar, a language menu, a logo hero home page, documentation-style content pages and a 404, on rust-orange light and dark tokens gated at WCAG AAA, in four languages.
+A documentation theme for a utility library: one base layout with a sticky top bar, a language menu, a hero home page with a row of modules and a feature grid, documentation-style content pages and a 404, on rust-orange light and dark tokens gated at WCAG AAA, in English, German, Spanish and French. It is adapted from the [Passkey](../passkey/) theme and uses the same front-matter keys wherever the layouts match.
 
 - **Demo:** <https://themes.static-site-generator.com/toolkit/>
-- **Licence:** MIT
-- **Requires:** ssg 0.0.50+ with `[i18n]` (the site builds with the latest release, 0.0.77)
-- **Tier:** site theme. This is the theme of one live site, carrying its chrome, origins and page budget.
+- **Licence:** MIT (layouts, styles, scripts and sample content)
+- **Requires:** ssg 0.0.50+ with `[i18n]`
+- **Tier:** site theme. A live site builds from these layouts and keeps them byte-identical; its brand lives in its own `ssg.toml` and front matter, never in the theme.
 
-## Where it comes from
-
-`_layouts/` is the site's own layout set, copied from `minifunctions.github.io` and kept identical to it. It is adapted from [password-generator](../password-generator/), itself adapted from [jspassgen-site](../jspassgen-site/):
+## Layouts
 
 | File | Role |
 | --- | --- |
-| `_layouts/base.html` | The shell: head, CSP (images from cloudcdn.pro), JSON-LD (`WebSite`, `SoftwareSourceCode`, `Person`, `WebPage`), `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Top bar with the menu toggle (Home, Functions, QR codes, About), the language menu and the mode control; footer with library, project and site links |
-| `_layouts/index.html`, `page.html`, `404.html` | The three page layouts; the home page lists the six crates the library re-exports |
-| `_layouts/styles.css`, `skeletonic.min.css` | Tokens and components (password-generator's, with rust-orange accent tokens); Skeletonic CSS |
-| `_layouts/main.js`, `theme-init.js` | Runtime, copied verbatim from jspassgen-site |
+| `_layouts/base.html` | The shell: head, CSP (images from cloudcdn.pro only), JSON-LD (`WebSite`, `SoftwareSourceCode`, `Person`, `WebPage`), `{{> header}}`, main region, `{{> footer}}`, scripts |
+| `_layouts/header.html`, `footer.html` | Top bar with the wordmark, the menu toggle (Home, Functions, QR codes, About), the language menu and the mode control; footer with library, project and site links |
+| `_layouts/index.html` | Home: hero with an optional image, a row of six modules, a four-card feature grid and the page body with buttons |
+| `_layouts/page.html`, `404.html` | Content pages and the not-found page |
+| `_layouts/styles.css`, `skeletonic.min.css` | Tokens and components (Passkey's, with rust-orange accent tokens); Skeletonic CSS |
+| `_layouts/main.js`, `theme-init.js` | Menu, language menu and mode control; the pre-paint theme script |
 
-`content/` holds the site's pages: home, functions, QR codes and about in English, German (`de/`), Spanish (`es/`) and French (`fr/`), and the 404 page. Every label the layouts print (navigation, language menu, footer, buttons) is a front-matter field, so a page in a new language needs only its front matter; `alt_en`, `alt_de`, `alt_es` and `alt_fr` give the language menu the same page in each language, and `<locale>_current` marks the current one.
+`content/` holds a sample library ("Your Library"): home, functions, QR codes and about in English, German (`de/`), Spanish (`es/`) and French (`fr/`), and the 404 page. `assets/_root/` holds a sample `.well-known/security.txt` and a `service-worker.js` that retires a worker an earlier build of a site may have registered.
 
-`assets/_root/` holds the site's root files: `.well-known/security.txt`, and `service-worker.js`, which retires the service worker of the site's previous (VuePress) build.
+## Branding a site with front matter
 
-## Fidelity gate
+The layouts read only the page's own front matter, so a site sets these keys on every page (all of them render `base.html`, `header.html` and `footer.html`):
 
-The site's CI checks out this repository at a pinned commit and fails when its `_layouts/` differ from `themes/toolkit/_layouts/`. A layout change is made here first, then the site bumps its pin in the same pull request that copies the change.
+| Key | Used for |
+| --- | --- |
+| `brand_name` | `WebSite` name in JSON-LD and the RSS link title |
+| `brand_word`, `brand_word_accent` | The header wordmark; the accent part is printed in the accent colour |
+| `logo_url`, `logo_width`, `logo_height` | Optional header logo; without `logo_url` the link is named by a visually hidden `label_home` |
+| `favicon_url` | Optional SVG favicon |
+| `og_image_url`, `og_image_width`, `og_image_height` | Optional Open Graph and Twitter card image |
+| `software_name`, `software_description`, `software_language`, `software_platform`, `software_version`, `license_json` | The `SoftwareSourceCode` node; `license_json` is a raw JSON value, for example `["https://opensource.org/licenses/MIT"]` |
+| `author`, `author_url`, `author_same_as` | The `Person` node (`author` is also a schema field) |
+| `docs_url`, `package_url`, `package_label`, `repo_url`, `releases_url`, `readme_url`, `site_repo_url` | Home buttons and footer links |
+| `copyright_years`, `copyright_holder`, `copyright_url` | The footer copyright line |
+
+The home page also sets `crate_one` to `crate_six` (the six names in the module row, under `crates_label`) and, optionally, `hero_image_url`, `hero_image_alt`, `hero_image_width` and `hero_image_height` (the sample uses a stock photo, a live site its logo). Every visible label is a front-matter field too, so a page in a new language needs only its front matter; `alt_en`, `alt_de`, `alt_es` and `alt_fr` give the language menu the same page in each language, and `<locale>_current` marks the current one.
 
 ## Known limits
 
-- **Root-only.** Links and assets are root-absolute, as on the live site. The gallery build re-bases them onto `/minifunctions/` (`scripts/rebase_links.py`).
-- **Images off-site.** The logo and Open Graph card are cloudcdn.pro URLs. The card is `mini-functions/v1/github/github-mini-functions.png` (3021 by 1597); a 1200 by 630 card (`mini-functions/v1/og/home.png`) is not yet uploaded there.
-- **No screenshots yet.** `images/` (screenshot, thumbnail, card) is empty: headless Chrome would not run in the session that wrote the theme. Render them with the gallery's screenshot step.
+- **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/toolkit/` (`scripts/rebase_links.py`).
+- **Images off-site.** Every image is a cloudcdn.pro URL; the CSP allows `img-src 'self' data: https://cloudcdn.pro` and nothing else off-site.

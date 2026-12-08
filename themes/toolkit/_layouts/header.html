@@ -1,8 +1,8 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="topbar-brand" href="{{locale_path}}" rel="home">
-      <img class="brand-logo" src="https://cloudcdn.pro/mini-functions/v1/logos/mini-functions.svg" alt="{{label_home}}" width="32" height="32" />
-      <span class="brand-word" aria-hidden="true">Mini<span class="brand-dot"> Functions</span></span>
+      {{#if logo_url}}<img class="brand-logo" src="{{logo_url}}" alt="{{label_home}}" width="{{logo_width}}" height="{{logo_height}}" />{{else}}<span class="visually-hidden">{{label_home}}</span>{{/if}}
+      <span class="brand-word" aria-hidden="true">{{brand_word}}<span class="brand-dot">{{brand_word_accent}}</span></span>
     </a>
 
     <!-- Always present; skeletonic hides it from 64em up. -->

@@ -1,7 +1,7 @@
 /*!
- * Mini Functions site theme for Static Site Generator (SSG), adapted
- * from Prism (financial-infrastructure marketing theme) by way of jspassgen-site
- * and password-generator.
+ * Toolkit: a utility-library documentation theme for SSG, adapted from
+ * the Passkey theme, itself adapted from Prism (financial-infrastructure
+ * marketing theme).
  *
  * Token contract
  * --------------
@@ -2021,7 +2021,7 @@ html { scroll-padding-block-start: 5.5rem; }
   }
 }
 
-/* Mini Functions: the language menu beside the mode control.
+/* Toolkit: the language menu beside the mode control.
    A native <details> disclosure, so it opens without JavaScript; the
    summary takes the mode control's 44-pixel shape and colours. */
 .lang-menu { position: relative; }

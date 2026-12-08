@@ -12,22 +12,20 @@ demosite = "https://themes.static-site-generator.com/toolkit/"
 # than the gallery's floor.
 min_version = "0.0.50"
 
-# A first-party site theme: the production layouts of one live site. Its
-# CI flattens this directory at a pinned commit and fails when its
-# _layouts/ differ (see README.md).
+# A site-tier theme: a live site builds from these layouts and keeps its
+# own brand in its own front matter (see README.md).
 tier = "site"
-origin = "https://minifunctions.com"
+origin = "https://example.com"
 budget_kb = 96
 transfer_budget_kb = 1024
 allowed_origins = [
-  "minifunctions.com",      # canonical host in JSON-LD and samples
-  "cloudcdn.pro",           # every image: logo, favicon, Open Graph card
-  "sebastienrousseau.com",  # author and copyright link (AGENTS.md 7.1.2)
+  "example.com",   # sample host, links and contact address
+  "cloudcdn.pro",  # sample social card and hero image (img-src)
 ]
 
 tags = ["library","rust","documentation","i18n","dark-mode","json-ld"]
 features = ["dark-mode","json-ld","wcag-aaa","four-locales"]
 
 [[authors]]
-name = "Sebastien Rousseau"
-homepage = "https://sebastienrousseau.com/"
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

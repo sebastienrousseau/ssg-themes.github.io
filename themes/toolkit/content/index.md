@@ -1,35 +1,35 @@
 ---
-name: "Mini Functions"
-short_name: "Mini Functions"
-author: "Sebastien Rousseau"
+name: "Your Library"
+short_name: "Your Library"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "index"
 language: "en-GB"
 translation_key: "index"
 schema: "page"
 changefreq: "monthly"
-title: "Mini Functions: Rust utility and wrapper functions"
-description: "Mini Functions is a Rust library of utility and wrapper functions. Version 0.0.13 is the final release; this site lists the crates to use instead."
-keywords: "mini-functions, Rust, utility functions, wrapper functions, deprecated, cmn, dtt, hsh, qrc, rlg, vrd"
-eyebrow: "Rust library, final release 0.0.13"
-headline: "Utility and wrapper functions for Rust"
-lead: "Mini Functions gathered dates, hashing, logging, QR codes, random numbers and JSON Web Token claims behind one crate. It is now deprecated, and each part lives on in a crate you can use directly."
-crates_label: "Built on these crates"
+title: "Your Library: small utility functions for Rust"
+description: "Your Library is a Rust library of small, well-tested utility functions for dates, hashing, logging, QR codes and random numbers."
+keywords: "utility library, Rust, utility functions, dates, hashing, logging, QR codes, random numbers"
+eyebrow: "Rust utility library"
+headline: "Small utility functions for everyday tasks"
+lead: "Your Library gathers dates and times, hashing, logging, QR codes, random numbers and shared constants behind one dependency, each in a module of its own."
+crates_label: "Six modules, one dependency"
 features_eyebrow: "What to know"
-features_title: "One crate, now retired"
-features_lead: "Version 0.0.13 is the last release of mini-functions. Here is what that means for code that depends on it."
-feature_one_title: "Deprecated and unmaintained"
-feature_one_text: "0.0.13 is the final release. It will receive no further fixes, security fixes included."
-feature_two_title: "Move to the underlying crates"
-feature_two_text: "Most modules re-export a smaller crate: cmn, dtt, hsh, qrc, rlg and vrd. Depend on them directly."
-feature_three_title: "Documented on docs.rs"
-feature_three_text: "The API reference for every published version stays on docs.rs, generated from the source."
+features_title: "One dependency, six modules"
+features_lead: "Each module does one job and works on its own. Here is what that means for your code."
+feature_one_title: "Clear about its limits"
+feature_one_text: "Each module says what it is not for, such as using a fast random generator for keys or tokens."
+feature_two_title: "Use only what you need"
+feature_two_text: "Turn modules on and off with feature flags, so a build carries only the code it calls."
+feature_three_title: "Documented with examples"
+feature_three_text: "Every public function has an example in the API reference, generated from the source."
 feature_four_title: "Open source"
-feature_four_text: "The code stays on GitHub under the Apache License 2.0 or the MIT licence, at your option."
+feature_four_text: "The source is available under the MIT licence, and contributions are welcome."
 lang_code: "EN"
 locale_path: "/"
 label_skip: "Skip to main content"
-label_home: "Mini Functions home"
+label_home: "Your Library home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -50,11 +50,11 @@ foot_readme: "README"
 foot_site: "This site"
 foot_site_source: "Website source"
 foot_sitemap: "Sitemap"
-foot_licence: "Mini Functions is free software under the Apache License 2.0 or the MIT licence, at your option."
+foot_licence: "Your Library is free software under the MIT licence."
 foot_built: "Built with"
-cta_primary: "Choose a replacement"
-cta_secondary: "API on docs.rs"
-cta_source: "Source on GitHub"
+cta_primary: "Browse the functions"
+cta_secondary: "API reference"
+cta_source: "View the source"
 cta_home: "Go to the home page"
 nav_home: "true"
 alt_en: "/"
@@ -65,21 +65,58 @@ alt_es: "/es/"
 es_current: ""
 alt_fr: "/fr/"
 fr_current: ""
+brand_name: "Your Library"
+brand_word: "Your"
+brand_word_accent: " Library"
+software_name: "your-library"
+software_language: "Rust"
+software_platform: "Rust stable"
+software_version: "1.0.0"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+releases_url: "https://example.com/your-library/releases/"
+readme_url: "https://example.com/your-library/readme/"
+docs_url: "https://example.com/your-library/docs/"
+package_url: "https://example.com/your-library/package/"
+site_repo_url: "https://example.com/your-library/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+software_description: "A Rust library of small utility functions for dates, hashing, logging, QR codes and random numbers."
+package_label: "Package"
+hero_image_url: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-640.webp"
+hero_image_width: "640"
+hero_image_height: "396"
+crate_one: "date"
+crate_two: "hash"
+crate_three: "qr"
+crate_four: "log"
+crate_five: "random"
+crate_six: "common"
+hero_image_alt: "A computer chip on a circuit board, lit by warm points of light."
 ---
-## Should I still use Mini Functions?
+## Getting started
 
-Not for new code. Version 0.0.13, published on 7 November 2026, is the
-final release of `mini-functions`. It builds with Rust 1.89 or later and
-will not be updated again, not even for security fixes.
+Add the library, then import the module you need:
 
-Code that already depends on it keeps building. To keep receiving fixes,
-replace each module with the crate it wraps: the
-[functions page](/functions/) lists them side by side.
+```shell
+cargo add your-library
+```
 
-> **Do not use `cjwt::JWT::validate`**, which `mini-functions` re-exports. It never verified a token: a correctly signed token was always rejected, and a token with a single dot made it panic. In 0.0.13 it always returns an error. Use the [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) crate instead.
+```rust
+use your_library::date::DateTime;
+
+let now = DateTime::now();
+println!("{}", now.iso_8601());
+```
 
 ## Where is the documentation?
 
-The API reference is on [docs.rs](https://docs.rs/mini-functions), and
-the README and examples are in the
-[GitHub repository](https://github.com/sebastienrousseau/mini-functions).
+The [API reference](https://example.com/your-library/docs/) covers every
+public function, and the [functions page](/functions/) lists the modules
+side by side.

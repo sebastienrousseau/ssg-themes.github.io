@@ -1,23 +1,23 @@
 ---
-name: "Mini Functions"
-short_name: "Mini Functions"
-author: "Sebastien Rousseau"
+name: "Your Library"
+short_name: "Your Library"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "functions"
 schema: "page"
 changefreq: "monthly"
-title: "Functions and their replacements | Mini Functions"
-description: "The ten modules of mini-functions 0.0.13, the crate each one re-exports, and the crate to depend on now that the library is deprecated."
-keywords: "mini-functions modules, Rust crates, cmn, dtt, hsh, qrc, rlg, vrd, jsonwebtoken, md-5, migration"
+title: "Functions | Your Library"
+description: "The six modules of Your Library, what each one does and the type to start from."
+keywords: "Your Library modules, Rust utility functions, dates, hashing, logging, QR codes, random numbers"
 eyebrow: "Functions"
-headline: "Ten modules and what replaces them"
-lead: "Every module of mini-functions re-exports another crate. Depend on that crate directly and your code keeps working, with updates."
+headline: "Six modules, one job each"
+lead: "Every module of Your Library works on its own. Import the one you need and leave the rest out."
 lang_code: "EN"
 locale_path: "/"
 label_skip: "Skip to main content"
-label_home: "Mini Functions home"
+label_home: "Your Library home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -38,11 +38,11 @@ foot_readme: "README"
 foot_site: "This site"
 foot_site_source: "Website source"
 foot_sitemap: "Sitemap"
-foot_licence: "Mini Functions is free software under the Apache License 2.0 or the MIT licence, at your option."
+foot_licence: "Your Library is free software under the MIT licence."
 foot_built: "Built with"
-cta_primary: "Choose a replacement"
-cta_secondary: "API on docs.rs"
-cta_source: "Source on GitHub"
+cta_primary: "Browse the functions"
+cta_secondary: "API reference"
+cta_source: "View the source"
 cta_home: "Go to the home page"
 nav_functions: "true"
 alt_en: "/functions/"
@@ -53,47 +53,56 @@ alt_es: "/es/functions/"
 es_current: ""
 alt_fr: "/fr/functions/"
 fr_current: ""
+brand_name: "Your Library"
+brand_word: "Your"
+brand_word_accent: " Library"
+software_name: "your-library"
+software_language: "Rust"
+software_platform: "Rust stable"
+software_version: "1.0.0"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+releases_url: "https://example.com/your-library/releases/"
+readme_url: "https://example.com/your-library/readme/"
+docs_url: "https://example.com/your-library/docs/"
+package_url: "https://example.com/your-library/package/"
+site_repo_url: "https://example.com/your-library/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+software_description: "A Rust library of small utility functions for dates, hashing, logging, QR codes and random numbers."
+package_label: "Package"
 ---
-## Modules in 0.0.13
+## Modules
 
-| Module | What it does | Re-exports | Use instead |
-| --- | --- | --- | --- |
-| `claims` | JSON Web Token claims | `cclm` | [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) |
-| `common` | Mathematical and cryptographic constants | `cmn` | [`cmn`](https://crates.io/crates/cmn) |
-| `date` | Parse, check and format dates and times | `dtt` | [`dtt`](https://crates.io/crates/dtt) |
-| `errors` | Error types | `idk` | No named replacement |
-| `hash` | Password hashing and verification | `hsh` | [`hsh`](https://crates.io/crates/hsh) |
-| `jwt` | JSON Web Tokens | `cjwt` | [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) |
-| `logs` | Application logs in several formats | `rlg` | [`rlg`](https://crates.io/crates/rlg) |
-| `md5` | MD5 digests | `mdg` | [`md-5`](https://crates.io/crates/md-5) |
-| `qr` | QR codes as PNG or SVG | `qrc` | [`qrc`](https://crates.io/crates/qrc) |
-| `random` | Random numbers (Mersenne Twister) | `vrd` | [`vrd`](https://crates.io/crates/vrd) |
+| Module | What it does | Start with |
+| --- | --- | --- |
+| `date` | Parse, check and format dates and times | `DateTime` |
+| `hash` | Hash and verify passwords | `Hash` |
+| `qr` | QR codes as PNG or SVG | `QrCode` |
+| `log` | Application logs in several formats | `Logger` |
+| `random` | Fast pseudo-random numbers | `Random` |
+| `common` | Mathematical and other shared constants | `constants` |
 
-`cclm`, `cjwt`, `idk` and `mdg` live in the mini-functions repository and
-end with it. The other six are separate crates with their own releases.
+## Choosing modules
 
-## Moving a module
+Every module is a feature flag. Turn off the defaults and list the ones
+you use:
 
-Swap the dependency, then the import path. For dates:
-
-```shell
-cargo remove mini-functions
-cargo add dtt
+```toml
+[dependencies]
+your-library = { version = "1", default-features = false, features = ["date", "qr"] }
 ```
-
-```rust
-// Before
-use mini_functions::date::DateTime;
-// After
-use dtt::DateTime;
-```
-
-The type is the same one, so the rest of the code does not change.
 
 ## Two cautions
 
-- **Random numbers.** `vrd` uses the Mersenne Twister, which is not a
-  cryptographically secure generator. Do not use it for keys, tokens or
-  passwords.
-- **MD5.** MD5 is broken as a security hash. Keep it for checksums and
-  compatibility with older systems only.
+- **Random numbers.** The `random` module is fast but not
+  cryptographically secure. Do not use it for keys, tokens or passwords.
+- **Hashing.** Store passwords with the `hash` module's password hashing
+  (for example Argon2), never with a fast digest such as SHA-256 on its
+  own.

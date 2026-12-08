@@ -1,35 +1,35 @@
 ---
-name: "Mini Functions"
-short_name: "Mini Functions"
-author: "Sebastien Rousseau"
+name: "Your Library"
+short_name: "Your Library"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "index"
 language: "es-ES"
 translation_key: "index"
 schema: "page"
 changefreq: "monthly"
-title: "Mini Functions: funciones de utilidad para Rust"
-description: "Mini Functions es una biblioteca de Rust con funciones de utilidad y envoltorio. La 0.0.13 es la última versión; este sitio indica qué crates usar."
-keywords: "mini-functions, Rust, funciones de utilidad, funciones envoltorio, obsoleta, cmn, dtt, hsh, qrc, rlg, vrd"
-eyebrow: "Biblioteca de Rust, última versión 0.0.13"
-headline: "Funciones de utilidad y envoltorio para Rust"
-lead: "Mini Functions reunía fechas, hashing, registros, códigos QR, números aleatorios y claims de JSON Web Token en un solo crate. Ahora está obsoleta, y cada parte sigue viva en un crate que puede usar directamente."
-crates_label: "Construida sobre estos crates"
+title: "Your Library: pequeñas funciones de utilidad para Rust"
+description: "Your Library es una biblioteca de Rust con pequeñas funciones de utilidad bien probadas para fechas, hashing, registros, códigos QR y números aleatorios."
+keywords: "biblioteca de utilidades, Rust, funciones de utilidad, fechas, hashing, registros, códigos QR, números aleatorios"
+eyebrow: "Biblioteca de utilidades para Rust"
+headline: "Pequeñas funciones de utilidad para las tareas de cada día"
+lead: "Your Library reúne fechas y horas, hashing, registros, códigos QR, números aleatorios y constantes comunes en una sola dependencia, cada uno en su propio módulo."
+crates_label: "Seis módulos, una dependencia"
 features_eyebrow: "Lo esencial"
-features_title: "Un crate ya retirado"
-features_lead: "La versión 0.0.13 es la última de mini-functions. Esto es lo que significa para el código que depende de ella."
-feature_one_title: "Obsoleta y sin mantenimiento"
-feature_one_text: "La 0.0.13 es la última versión. No recibirá más correcciones, tampoco de seguridad."
-feature_two_title: "Pase a los crates de base"
-feature_two_text: "La mayoría de los módulos reexportan un crate más pequeño: cmn, dtt, hsh, qrc, rlg y vrd. Dependa de ellos directamente."
-feature_three_title: "Documentada en docs.rs"
-feature_three_text: "La referencia de la API de cada versión publicada sigue en docs.rs, generada a partir del código."
+features_title: "Una dependencia, seis módulos"
+features_lead: "Cada módulo hace una sola cosa y funciona por sí solo. Esto es lo que significa para su código."
+feature_one_title: "Clara sobre sus límites"
+feature_one_text: "Cada módulo indica para qué no sirve, como usar un generador aleatorio rápido para claves o tokens."
+feature_two_title: "Use solo lo que necesita"
+feature_two_text: "Active y desactive módulos con indicadores de características, para que una compilación solo lleve el código que usa."
+feature_three_title: "Documentada con ejemplos"
+feature_three_text: "Cada función pública tiene un ejemplo en la referencia de la API, generada a partir del código."
 feature_four_title: "Código abierto"
-feature_four_text: "El código sigue en GitHub bajo la Apache License 2.0 o la licencia MIT, a su elección."
+feature_four_text: "El código está disponible bajo la licencia MIT, y las contribuciones son bienvenidas."
 lang_code: "ES"
 locale_path: "/es/"
 label_skip: "Saltar al contenido principal"
-label_home: "Inicio de Mini Functions"
+label_home: "Inicio de Your Library"
 label_menu: "Menú"
 label_nav: "Principal"
 label_langs: "Idioma"
@@ -50,11 +50,11 @@ foot_readme: "README"
 foot_site: "Este sitio"
 foot_site_source: "Código del sitio"
 foot_sitemap: "Mapa del sitio"
-foot_licence: "Mini Functions es software libre bajo la Apache License 2.0 o la licencia MIT, a su elección."
+foot_licence: "Your Library es software libre bajo la licencia MIT."
 foot_built: "Hecho con"
-cta_primary: "Elegir un sustituto"
-cta_secondary: "API en docs.rs"
-cta_source: "Código en GitHub"
+cta_primary: "Ver las funciones"
+cta_secondary: "Referencia de la API"
+cta_source: "Ver el código fuente"
 cta_home: "Ir a la página de inicio"
 nav_home: "true"
 alt_en: "/"
@@ -65,21 +65,58 @@ alt_es: "/es/"
 es_current: " aria-current=\"true\""
 alt_fr: "/fr/"
 fr_current: ""
+brand_name: "Your Library"
+brand_word: "Your"
+brand_word_accent: " Library"
+software_name: "your-library"
+software_language: "Rust"
+software_platform: "Rust stable"
+software_version: "1.0.0"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+releases_url: "https://example.com/your-library/releases/"
+readme_url: "https://example.com/your-library/readme/"
+docs_url: "https://example.com/your-library/docs/"
+package_url: "https://example.com/your-library/package/"
+site_repo_url: "https://example.com/your-library/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+software_description: "Una biblioteca de Rust con pequeñas funciones de utilidad para fechas, hashing, registros, códigos QR y números aleatorios."
+package_label: "Paquete"
+hero_image_url: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-640.webp"
+hero_image_width: "640"
+hero_image_height: "396"
+crate_one: "date"
+crate_two: "hash"
+crate_three: "qr"
+crate_four: "log"
+crate_five: "random"
+crate_six: "common"
+hero_image_alt: "Un chip sobre una placa de circuito, iluminado por puntos de luz cálida."
 ---
-## ¿Debo seguir usando Mini Functions?
+## Primeros pasos
 
-No para código nuevo. La versión 0.0.13, publicada el 7 de noviembre de
-2026, es la última de `mini-functions`. Compila con Rust 1.89 o posterior
-y no se volverá a actualizar, ni siquiera con correcciones de seguridad.
+Añada la biblioteca e importe el módulo que necesite:
 
-El código que ya depende de ella sigue compilando. Para seguir recibiendo
-correcciones, sustituya cada módulo por el crate que envuelve: la
-[página de funciones](/es/functions/) los muestra uno junto a otro.
+```shell
+cargo add your-library
+```
 
-> **No use `cjwt::JWT::validate`**, que `mini-functions` reexporta. Nunca verificó un token: un token firmado correctamente se rechazaba siempre, y un token con un solo punto provocaba un pánico. En 0.0.13 devuelve siempre un error. Use en su lugar el crate [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken).
+```rust
+use your_library::date::DateTime;
+
+let now = DateTime::now();
+println!("{}", now.iso_8601());
+```
 
 ## ¿Dónde está la documentación?
 
-La referencia de la API está en [docs.rs](https://docs.rs/mini-functions),
-y el README y los ejemplos en el
-[repositorio de GitHub](https://github.com/sebastienrousseau/mini-functions).
+La [referencia de la API](https://example.com/your-library/docs/) cubre
+cada función pública, y la [página de funciones](/es/functions/) muestra
+los módulos uno al lado del otro.

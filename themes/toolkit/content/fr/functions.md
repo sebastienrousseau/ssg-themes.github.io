@@ -1,23 +1,23 @@
 ---
-name: "Mini Functions"
-short_name: "Mini Functions"
-author: "Sebastien Rousseau"
+name: "Your Library"
+short_name: "Your Library"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "functions"
 schema: "page"
 changefreq: "monthly"
-title: "Fonctions et leurs remplaçants | Mini Functions"
-description: "Les dix modules de mini-functions 0.0.13, le crate que chacun réexporte et le crate à utiliser maintenant que la bibliothèque est obsolète."
-keywords: "modules mini-functions, crates Rust, cmn, dtt, hsh, qrc, rlg, vrd, jsonwebtoken, md-5, migration"
+title: "Fonctions | Your Library"
+description: "Les six modules de Your Library, ce que fait chacun et le type par lequel commencer."
+keywords: "modules Your Library, fonctions utilitaires Rust, dates, hachage, journalisation, codes QR, nombres aléatoires"
 eyebrow: "Fonctions"
-headline: "Dix modules et leurs remplaçants"
-lead: "Chaque module de mini-functions réexporte un autre crate. Dépendez directement de ce crate et votre code continue de fonctionner, avec les mises à jour."
+headline: "Six modules, une tâche chacun"
+lead: "Chaque module de Your Library fonctionne seul. Importez celui dont vous avez besoin et laissez le reste de côté."
 lang_code: "FR"
 locale_path: "/fr/"
 label_skip: "Aller au contenu principal"
-label_home: "Accueil de Mini Functions"
+label_home: "Accueil Your Library"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"
@@ -38,11 +38,11 @@ foot_readme: "README"
 foot_site: "Ce site"
 foot_site_source: "Code du site"
 foot_sitemap: "Plan du site"
-foot_licence: "Mini Functions est un logiciel libre sous Apache License 2.0 ou licence MIT, au choix."
+foot_licence: "Your Library est un logiciel libre sous licence MIT."
 foot_built: "Réalisé avec"
-cta_primary: "Choisir un remplaçant"
-cta_secondary: "API sur docs.rs"
-cta_source: "Code sur GitHub"
+cta_primary: "Parcourir les fonctions"
+cta_secondary: "Référence de l’API"
+cta_source: "Voir le code source"
 cta_home: "Aller à l'accueil"
 nav_functions: "true"
 alt_en: "/functions/"
@@ -53,48 +53,57 @@ alt_es: "/es/functions/"
 es_current: ""
 alt_fr: "/fr/functions/"
 fr_current: " aria-current=\"true\""
+brand_name: "Your Library"
+brand_word: "Your"
+brand_word_accent: " Library"
+software_name: "your-library"
+software_language: "Rust"
+software_platform: "Rust stable"
+software_version: "1.0.0"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+releases_url: "https://example.com/your-library/releases/"
+readme_url: "https://example.com/your-library/readme/"
+docs_url: "https://example.com/your-library/docs/"
+package_url: "https://example.com/your-library/package/"
+site_repo_url: "https://example.com/your-library/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+software_description: "Une bibliothèque Rust de petites fonctions utilitaires pour les dates, le hachage, la journalisation, les codes QR et les nombres aléatoires."
+package_label: "Paquet"
 ---
-## Modules de la 0.0.13
+## Modules
 
-| Module | Rôle | Réexporte | À utiliser |
-| --- | --- | --- | --- |
-| `claims` | Claims JSON Web Token | `cclm` | [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) |
-| `common` | Constantes mathématiques et cryptographiques | `cmn` | [`cmn`](https://crates.io/crates/cmn) |
-| `date` | Analyser, valider et formater dates et heures | `dtt` | [`dtt`](https://crates.io/crates/dtt) |
-| `errors` | Types d'erreur | `idk` | Aucun remplaçant désigné |
-| `hash` | Hachage et vérification de mots de passe | `hsh` | [`hsh`](https://crates.io/crates/hsh) |
-| `jwt` | JSON Web Tokens | `cjwt` | [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) |
-| `logs` | Journaux d'application en plusieurs formats | `rlg` | [`rlg`](https://crates.io/crates/rlg) |
-| `md5` | Empreintes MD5 | `mdg` | [`md-5`](https://crates.io/crates/md-5) |
-| `qr` | Codes QR en PNG ou SVG | `qrc` | [`qrc`](https://crates.io/crates/qrc) |
-| `random` | Nombres aléatoires (Mersenne Twister) | `vrd` | [`vrd`](https://crates.io/crates/vrd) |
+| Module | Ce qu’il fait | Commencer par |
+| --- | --- | --- |
+| `date` | Analyser, vérifier et formater dates et heures | `DateTime` |
+| `hash` | Hacher et vérifier des mots de passe | `Hash` |
+| `qr` | Codes QR en PNG ou SVG | `QrCode` |
+| `log` | Journaux d’application dans plusieurs formats | `Logger` |
+| `random` | Nombres pseudo-aléatoires rapides | `Random` |
+| `common` | Constantes mathématiques et autres constantes communes | `constants` |
 
-`cclm`, `cjwt`, `idk` et `mdg` vivent dans le dépôt de mini-functions et
-s'arrêtent avec lui. Les six autres sont des crates indépendants, avec
-leurs propres versions.
+## Choisir les modules
 
-## Migrer un module
+Chaque module est une option de compilation. Désactivez les options par
+défaut et listez celles que vous utilisez :
 
-Changez la dépendance, puis le chemin d'import. Pour les dates :
-
-```shell
-cargo remove mini-functions
-cargo add dtt
+```toml
+[dependencies]
+your-library = { version = "1", default-features = false, features = ["date", "qr"] }
 ```
-
-```rust
-// Avant
-use mini_functions::date::DateTime;
-// Après
-use dtt::DateTime;
-```
-
-C'est le même type : le reste du code ne change pas.
 
 ## Deux mises en garde
 
-- **Nombres aléatoires.** `vrd` utilise le Mersenne Twister, qui n'est pas
-  un générateur cryptographiquement sûr. Ne l'utilisez pas pour des clés,
-  des jetons ou des mots de passe.
-- **MD5.** MD5 est cassé en tant que hachage de sécurité. Réservez-le aux
-  sommes de contrôle et à la compatibilité avec d'anciens systèmes.
+- **Nombres aléatoires.** Le module `random` est rapide mais pas sûr sur
+  le plan cryptographique. Ne l’utilisez pas pour des clés, des jetons ou
+  des mots de passe.
+- **Hachage.** Stockez les mots de passe avec le hachage de mots de passe
+  du module `hash` (par exemple Argon2), jamais avec un simple condensé
+  rapide comme SHA-256.

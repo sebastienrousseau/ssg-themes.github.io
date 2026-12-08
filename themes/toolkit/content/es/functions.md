@@ -1,23 +1,23 @@
 ---
-name: "Mini Functions"
-short_name: "Mini Functions"
-author: "Sebastien Rousseau"
+name: "Your Library"
+short_name: "Your Library"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "es-ES"
 translation_key: "functions"
 schema: "page"
 changefreq: "monthly"
-title: "Funciones y sus sustitutos | Mini Functions"
-description: "Los diez módulos de mini-functions 0.0.13, el crate que reexporta cada uno y el crate del que depender ahora que la biblioteca está obsoleta."
-keywords: "módulos de mini-functions, crates de Rust, cmn, dtt, hsh, qrc, rlg, vrd, jsonwebtoken, md-5, migración"
+title: "Funciones | Your Library"
+description: "Los seis módulos de Your Library, qué hace cada uno y el tipo por el que empezar."
+keywords: "módulos de Your Library, funciones de utilidad en Rust, fechas, hashing, registros, códigos QR, números aleatorios"
 eyebrow: "Funciones"
-headline: "Diez módulos y sus sustitutos"
-lead: "Cada módulo de mini-functions reexporta otro crate. Dependa de ese crate directamente y su código seguirá funcionando, con actualizaciones."
+headline: "Seis módulos, una tarea cada uno"
+lead: "Cada módulo de Your Library funciona por sí solo. Importe el que necesite y deje fuera el resto."
 lang_code: "ES"
 locale_path: "/es/"
 label_skip: "Saltar al contenido principal"
-label_home: "Inicio de Mini Functions"
+label_home: "Inicio de Your Library"
 label_menu: "Menú"
 label_nav: "Principal"
 label_langs: "Idioma"
@@ -38,11 +38,11 @@ foot_readme: "README"
 foot_site: "Este sitio"
 foot_site_source: "Código del sitio"
 foot_sitemap: "Mapa del sitio"
-foot_licence: "Mini Functions es software libre bajo la Apache License 2.0 o la licencia MIT, a su elección."
+foot_licence: "Your Library es software libre bajo la licencia MIT."
 foot_built: "Hecho con"
-cta_primary: "Elegir un sustituto"
-cta_secondary: "API en docs.rs"
-cta_source: "Código en GitHub"
+cta_primary: "Ver las funciones"
+cta_secondary: "Referencia de la API"
+cta_source: "Ver el código fuente"
 cta_home: "Ir a la página de inicio"
 nav_functions: "true"
 alt_en: "/functions/"
@@ -53,48 +53,56 @@ alt_es: "/es/functions/"
 es_current: " aria-current=\"true\""
 alt_fr: "/fr/functions/"
 fr_current: ""
+brand_name: "Your Library"
+brand_word: "Your"
+brand_word_accent: " Library"
+software_name: "your-library"
+software_language: "Rust"
+software_platform: "Rust stable"
+software_version: "1.0.0"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+releases_url: "https://example.com/your-library/releases/"
+readme_url: "https://example.com/your-library/readme/"
+docs_url: "https://example.com/your-library/docs/"
+package_url: "https://example.com/your-library/package/"
+site_repo_url: "https://example.com/your-library/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+software_description: "Una biblioteca de Rust con pequeñas funciones de utilidad para fechas, hashing, registros, códigos QR y números aleatorios."
+package_label: "Paquete"
 ---
-## Módulos de la 0.0.13
+## Módulos
 
-| Módulo | Qué hace | Reexporta | Use en su lugar |
-| --- | --- | --- | --- |
-| `claims` | Claims de JSON Web Token | `cclm` | [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) |
-| `common` | Constantes matemáticas y criptográficas | `cmn` | [`cmn`](https://crates.io/crates/cmn) |
-| `date` | Analizar, validar y formatear fechas y horas | `dtt` | [`dtt`](https://crates.io/crates/dtt) |
-| `errors` | Tipos de error | `idk` | Sin sustituto indicado |
-| `hash` | Hash y verificación de contraseñas | `hsh` | [`hsh`](https://crates.io/crates/hsh) |
-| `jwt` | JSON Web Tokens | `cjwt` | [`jsonwebtoken`](https://crates.io/crates/jsonwebtoken) |
-| `logs` | Registros de aplicación en varios formatos | `rlg` | [`rlg`](https://crates.io/crates/rlg) |
-| `md5` | Resúmenes MD5 | `mdg` | [`md-5`](https://crates.io/crates/md-5) |
-| `qr` | Códigos QR en PNG o SVG | `qrc` | [`qrc`](https://crates.io/crates/qrc) |
-| `random` | Números aleatorios (Mersenne Twister) | `vrd` | [`vrd`](https://crates.io/crates/vrd) |
+| Módulo | Qué hace | Empiece por |
+| --- | --- | --- |
+| `date` | Analizar, validar y formatear fechas y horas | `DateTime` |
+| `hash` | Calcular y verificar hashes de contraseñas | `Hash` |
+| `qr` | Códigos QR en PNG o SVG | `QrCode` |
+| `log` | Registros de la aplicación en varios formatos | `Logger` |
+| `random` | Números pseudoaleatorios rápidos | `Random` |
+| `common` | Constantes matemáticas y otras constantes comunes | `constants` |
 
-`cclm`, `cjwt`, `idk` y `mdg` viven en el repositorio de mini-functions y
-terminan con él. Los otros seis son crates independientes con sus propias
-versiones.
+## Elegir módulos
 
-## Cambiar un módulo
+Cada módulo es un indicador de característica. Desactive los valores por
+defecto y enumere los que use:
 
-Cambie la dependencia y después la ruta de importación. Para las fechas:
-
-```shell
-cargo remove mini-functions
-cargo add dtt
+```toml
+[dependencies]
+your-library = { version = "1", default-features = false, features = ["date", "qr"] }
 ```
-
-```rust
-// Antes
-use mini_functions::date::DateTime;
-// Después
-use dtt::DateTime;
-```
-
-Es el mismo tipo, así que el resto del código no cambia.
 
 ## Dos advertencias
 
-- **Números aleatorios.** `vrd` usa el Mersenne Twister, que no es un
-  generador criptográficamente seguro. No lo use para claves, tokens ni
-  contraseñas.
-- **MD5.** MD5 está roto como hash de seguridad. Úselo solo para sumas de
-  comprobación y compatibilidad con sistemas antiguos.
+- **Números aleatorios.** El módulo `random` es rápido, pero no es
+  criptográficamente seguro. No lo use para claves, tokens ni contraseñas.
+- **Hashing.** Guarde las contraseñas con el hashing de contraseñas del
+  módulo `hash` (por ejemplo Argon2), nunca solo con un resumen rápido
+  como SHA-256.
