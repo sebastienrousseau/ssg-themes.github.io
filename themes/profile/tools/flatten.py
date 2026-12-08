@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: MIT
-"""Flatten the sebastienrousseau theme into sebastienrousseau.com's layouts.
+"""Flatten the profile theme into a live site's flat layouts.
 
 The site compiles with the legacy ``ssg -c -t -o`` form against flat
 layouts and its postbuild reads those files directly (CSP meta, theme-init,

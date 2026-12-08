@@ -1,8 +1,8 @@
     <header class="ap-nav" itemscope itemtype="http://schema.org/SiteNavigationElement">
       <input class="ap-toggle" id="ap-menu-toggle" type="checkbox" aria-label="Toggle navigation" />
       <div class="wrap">
-        <a class="ap-brand" href="/index.html" aria-label="Sebastien Rousseau home">
-          <span class="ap-brand-name" itemprop="name">Sebastien Rousseau</span>
+        <a class="ap-brand" href="/index.html" aria-label="{{brand_name}} home">
+          <span class="ap-brand-name" itemprop="name">{{brand_name}}</span>
         </a>
         <nav aria-label="Primary navigation">
           <ul class="ap-menu">
@@ -18,10 +18,10 @@
             <li class="has-sub"><a href="/suite/index.html">Open source</a>
               <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Toggle Open source submenu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6"/></svg></button>
               <ul id="sub-open-source" class="ap-sub">
-                <li><a href="/iso20022-mcp/index.html">ISO 20022 MCP Suite</a></li>
-                <li><a href="/iso20022-mcp-docs/index.html">Documentation</a></li>
-                <li><a href="/iso20022-mcp-reference/index.html">API Reference</a></li>
-                <li><a href="/iso20022-mcp-recipes/index.html">Integration Recipes</a></li>
+                <li><a href="/{{product_slug}}/index.html">{{product_name}}</a></li>
+                <li><a href="/{{product_slug}}-docs/index.html">Documentation</a></li>
+                <li><a href="/{{product_slug}}-reference/index.html">API Reference</a></li>
+                <li><a href="/{{product_slug}}-recipes/index.html">Integration Recipes</a></li>
                 <li><a href="/projects/index.html">Open Source Projects</a></li>
               </ul>
             </li>

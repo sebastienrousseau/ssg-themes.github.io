@@ -1,7 +1,6 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: MIT
-"""Import sebastienrousseau.com's generated layouts as a StaticWeaver theme.
+"""Import a live site's generated flat layouts as this theme.
 
 The site keeps twelve flat layouts in ``_layouts/``, each 213 KB because
 the whole stylesheet is inlined in every one of them. They share one
@@ -232,7 +231,7 @@ def write_shell(layouts_dir: Path, base: str, shell: Shell, footer: str) -> None
     (layouts_dir / "header.html").write_text(shell.header, encoding="utf-8")
     (layouts_dir / "footer.html").write_text(footer, encoding="utf-8")
     # `styles.css` is the stylesheet's source of truth (the gallery contract
-    # wants that file). StaticWeaver resolves `{{> partials/styles}}` to
+    # wants that file). The generator resolves `{{> partials/styles}}` to
     # `partials/styles.html` only, so that path is a symlink to the same
     # bytes; it sits in a subdirectory so the gallery validator does not
     # take it for a layout.

@@ -1,37 +1,72 @@
-# Sebastienrousseau
+# Profile
 
-The production theme of <https://sebastienrousseau.com>: a research-publishing site on applied AI, ISO 20022 payments and post-quantum cryptography, published in 34 languages. Twelve editorial layouts share one shell with a hash-strict Content Security Policy, per-page JSON-LD graphs, a light and dark token system, a service worker and an on-site search runtime.
+A personal profile theme for one person's writing, research, talks and projects. Twelve editorial layouts share one shell with a hash-strict Content Security Policy, per-page JSON-LD graphs, a light and dark token system, a service worker, an on-site search runtime and a language menu for 34 locales.
 
 - **Demo:** <https://themes.static-site-generator.com/profile/>
-- **Licence:** MIT
+- **Licence:** MIT, sample content included
 - **Requires:** ssg 0.0.67+
-- **Tier:** site theme. This is the theme of one live site, carrying that site's chrome, origins and page budget. It is published here so the site builds from a theme instead of twelve hand-maintained 213 KB files, and so the gallery has a worked example of a real 34-locale publication.
+- **Tier:** site theme. Its layouts are the ones a live site builds from, so they carry no site's name, links or brand: every such value comes from page front matter (see [Branding a site](#branding-a-site)). A site that builds from this theme keeps its `_layouts/` byte-identical to the theme's.
 
-## Where it comes from
-
-The site generated its layouts from one `index.html` by slicing the shell and injecting a hero, a main region and a JSON-LD block per layout. This theme is that decomposition made explicit:
+## Layouts
 
 | File | Role |
 | --- | --- |
-| `_layouts/base.html` | The shell: head, CSP meta, font preload, `{{> header}}`, `{{#block "main"}}`, `{{> footer}}`, `{{#block "schema"}}`, `main.js` |
-| `_layouts/header.html` | Primary navigation with submenus, language switcher hook, theme toggle |
-| `_layouts/footer.html` | Four-column footer with social links and the newsletter form, in a `newsletter` block the home layout empties (it carries its own signup section, and a page has one form) |
-| `_layouts/styles.css` | The whole stylesheet (219 KB). `styles.html` is a symlink to it because `{{> styles}}` resolves `.html` names only |
-| `_layouts/<layout>.html` | One file per layout, each `{{#extends "base"}}` and fills `main`, optionally `styles`, `schema`, `head_extra` and `font_preload` |
-| `_layouts/main.js`, `theme-init.js`, `search.js`, `search.css`, `sw.js` | Runtime, copied verbatim |
+| `_layouts/base.html` | The shell: head, CSP meta, `{{> header}}`, `{{#block "main"}}`, `{{> footer}}`, `{{#block "schema"}}`, `main.js` |
+| `_layouts/header.html` | Primary navigation with submenus, language menu, colour-scheme control |
+| `_layouts/footer.html` | Four-column footer, social links and the newsletter form, in a `newsletter` block the home layout empties (it carries its own call to action, and a page has one form) |
+| `_layouts/styles.css` | The whole stylesheet. `partials/styles.html` links to it because `{{> styles}}` resolves `.html` names only |
+| `_layouts/design-system.css` | Column system and fluid type scale, appended unlayered after the stylesheet |
+| `_layouts/<layout>.html` | One file per layout, each `{{#extends "base"}}` and fills `main`, optionally `styles`, `schema` and `head_extra` |
+| `_layouts/main.js`, `theme-init.js`, `search.js`, `search.css`, `sw.js` | Runtime |
 
-Layouts: `index`, `about`, `articles`, `contact`, `link`, `page`, `papers`, `playlist`, `project`, `report` (dated articles), `story`, `thank-you`.
+| Layout | Used for | Sample page |
+| --- | --- | --- |
+| `index` | Home: hero with portrait, clock panel and credentials, body sections, closing call to action | `/` |
+| `about` | Profile page | `/about/` |
+| `articles` | Featured story and archive grid | `/articles/` |
+| `report` | A dated article | `/2026-05-11-notes-on-writing-in-public/` |
+| `papers` | Papers shelf and questions and answers | `/research/` |
+| `project` | Project catalogue or product hub, with a `#catalog` anchor | `/projects/`, `/toolkit/` |
+| `story` | Image-led page: docs, reference, recipes, case study | `/toolkit-docs/`, `/projects-featured/` |
+| `playlist` | Playlist board | `/playlists/` |
+| `contact` | Promise rail, form, other ways to reach the person | `/contact/` |
+| `thank-you` | After a form is sent | `/thanks/` |
+| `page`, `link` (and its `404` alias) | Prose pages and policies | `/editorial/`, `/privacy/`, `/404/` |
 
-## Fidelity gate
+The sample person, Alex Morgan, is fictional. English and French are complete and paired by `translation_key`; each of the other 32 languages in the menu has a short landing page with one translated sentence (right-to-left for Arabic, Hebrew and Persian).
 
-`tools/extract_from_site.py` imports the site's `_layouts/` into this shape, and `tools/flatten.py` produces flat layouts again:
+## Branding a site
 
-```bash
-python3 themes/profile/tools/flatten.py themes/profile/_layouts /tmp/flat
-diff -r /tmp/flat /path/to/sebastienrousseau.github.io/_layouts   # empty
-```
+The template engine sees only a page's own front matter (plus derived keys such as `url`), not `ssg.toml` or data files. So every site-wide value below is set in the front matter of every page that renders the layouts named. The engine does not HTML-escape `{{key}}`: write `&amp;` and `&lt;` yourself. Keys shown as `{{!key}}` in a layout are raw HTML.
 
-The diff is empty: the site's layouts use `{{!content}}`, the raw form this gallery mandates, and the site's CI flattens this theme at a pinned commit and fails when its `_layouts/` differ. `flatten.py` inlines the partials before it fills the blocks, so a block a partial declares (the footer's `newsletter`) is filled like one in `base.html`. Compiling the same content through the theme and through the flat layouts with `ssg --no-tag-pages -c -t -o` produces identical HTML (verified on 14 pages with ssg 0.0.66; only the news sitemap timestamp and the stylesheet file name differ), and a full build of the live site from the flattened layouts matched the baseline build page for page.
+Every page:
+
+| Key | What it sets | Sample |
+| --- | --- | --- |
+| `brand_name` | Header wordmark, footer title, social link labels, article blog name | `Alex Morgan` |
+| `brand_url` | `@id` base of the Person and WebSite nodes, breadcrumb home (with trailing slash) | `https://example.com/` |
+| `brand_domain` | The domain the footer's carbon check looks up | `example.com` |
+| `product_slug`, `product_name`, `product_short_name` | The product links in the header (`/<slug>/`, `/<slug>-docs/`, `/<slug>-reference/`, `/<slug>-recipes/`) and footer | `toolkit`, `Example Toolkit`, `Toolkit` |
+| `icon_base` | Favicon at `<icon_base>/favicon.ico`, touch icon at `<icon_base>/v1/icons/<apple_touch_icon_sizes>.png` | `https://cloudcdn.pro/static-site-generator` |
+| `portrait_url`, `portrait_url_large` | Hero portrait (192w and 288w candidates) and its preload | stock photo, 320 and 640 px |
+| `me_url_1` to `me_url_3` | `<link rel="me">` identities; empty skips | `https://example.com/alex` |
+| `sample_query_1` to `sample_query_4` | `asi:sampleQuery` hints for search; empty skips | two topics |
+| `print_footer` | Text in the bottom-left corner of printed pages; empty skips | `example.com` |
+| `form_origin`, `csp_script_src`, `csp_frame_src`, `csp_connect_src`, `csp_img_src`, `csp_style_src`, `csp_font_src`, `csp_media_src` | Extra hosts for each CSP directive, after `'self'` (and `https://cloudcdn.pro` in `img-src` and `connect-src`) | `https://example.com`, `https://cdn.jsdelivr.net`, rest empty |
+| `social_N_url`, `social_N_label`, `social_N_alt`, `social_N_icon` (N = 1 to 4) | Footer "Reach" links and the icon row; the icon is a file under `<cdn>/common/images/buttons/` | four example links |
+| `newsletter_action`, `newsletter_label`, `newsletter_placeholder` | Footer newsletter form | `https://example.com/newsletter` |
+| `footer_disclosure` | The disclosure sentence before the "Disclosure policy" link | `Personal site. Views are my own.` |
+| `signatures_url` | The footer's "Verify signatures" link | `/trust/index.html` |
+| `copyright` | Footer copyright line | `© 2026 Alex Morgan. Sample content under the MIT licence.` |
+| `schema_graph` | The site-wide JSON-LD graph (Person, WebSite, ...), raw. The generator's front-matter sniffer treats any literal `{` as non-YAML, so write it as a double-quoted YAML string with every `{` as `\u007b` and every `}` as `\u007d` | Person, WebSite, ProfilePage |
+
+Pages using the `index` layout: `hero_credentials` (raw HTML), `hero_headline`, `hero_sub`, `hero_clock_caption`, `promo_banner`, `promo_banner_alt`, `promo_banner_title`, `promo_banner_sub`, `promo_secondary_url`, `promo_secondary_label`, and `ai_summary_query` (URL-encoded prompt for the "ask an AI assistant" links; empty hides that block).
+
+Pages using `contact`: `form_action`, `contact_email`, `contact_message_placeholder`, `contact_kpi_N_value` and `contact_kpi_N_label` (N = 1 to 3), `contact_verified_url`, `contact_verified_label`, `contact_editorial_url`, `contact_editorial_label`, `brand_first_name`, `recaptcha` (a placeholder key skips the widget).
+
+Pages using `articles`, `papers`, `playlist` or `project`: `collection_about`, the JSON-LD `about` text. Pages using `papers` or `project`: `faq_entities`, the JSON array of the FAQPage's questions (escaped as for `schema_graph`; empty leaves the FAQPage out). Pages using `playlist`: `playlist_collection`, the raw HTML of the board under the intro.
+
+The required keys every page carries are declared in `content/content.schema.toml`: `title`, `description`, `layout`, `permalink`, `date`, `language`, `image`, `translation_key`.
 
 ## Build
 
@@ -39,26 +74,25 @@ The diff is empty: the site's layouts use `{{!content}}`, the raw form this gall
 ssg build -f themes/profile/ssg.toml
 ```
 
-The site itself does not consume the theme through `ssg build -f`. Its postbuild reads the flat layouts directly (CSP meta, `theme-init.js`, the design-token freeze test), so it runs `tools/flatten.py` and compiles the flattened `_layouts/` with the legacy `-c -t -o` form. Both routes render the same pages.
+A site can also flatten the theme into twelve standalone layouts and compile those with the legacy `ssg -c -t -o` form; both routes render the same pages:
 
-## Front matter
+```bash
+python3 themes/profile/tools/flatten.py themes/profile/_layouts /tmp/flat
+```
 
-Every layout placeholder is a flat front-matter key; the engine aborts on an unresolved one. The sample pages under `content/` carry the full set the live site uses. The keys the shell cannot do without are declared in `content/content.schema.toml`: `title`, `description`, `layout`, `permalink`, `date`, `language`, `image`, `translation_key`.
-
-Replace these before deploying: `cdn` (image CDN root), `form-id` and `recaptcha` on the contact page, `measurementID`, `permalink` and `id` on every page.
+`tools/extract_from_site.py` imports flat layouts back into this shape, so `extract` then `flatten` round-trips. `tools/limit_font_axes.py` trims the self-hosted variable fonts to the weights `fonts.css` declares.
 
 ## Known limits
 
-- **Root-only.** Links and asset paths are absolute (`/about/index.html`, `/main.js`) as on the live site, and the templates carry no `{{base_path}}` because they must stay byte-identical to the site's. The gallery build re-bases them onto `/sebastienrousseau/` after the fact (`scripts/rebase_links.py`, attribute values only, so inline-script hashes and `integrity` attributes stay valid), which is why the demo navigates under a sub-path. What that pass does not reach is the JavaScript: the search loader and the fingerprint loader still address `/search-ui.json` and `/main.<hash>.js` at the host root, so a copy of the theme belongs at the root of its own host. The service worker precaches host-root paths, so `main.js` registers it only when it is itself served from the host root; under a sub-path, such as this demo, the page runs without one.
-- **Demo content.** The sample pages are the live site's own. The pages its header and footer link to (speaking, trust, topics, case studies, the ISO 20022 MCP suite pages, the legal and accessibility pages) ship as samples in both locales; article cards for stories the demo does not carry link to the article on the live site; and the 33 locales the demo does not ship each get a landing page that says so and links to the live edition. The `#catalog` anchor the project layout targets is written into the suite's sample page by hand, where the live site generates it.
-- **Gallery gates.** With the site tier wired into the gates (`tier = "site"`, with `budget_kb`, `transfer_budget_kb` and `allowed_origins` in `theme.toml`, read by `validate.py`, `pageweight.py` and `lighthouse_tiers.py`), the theme passes every gate the gallery runs: `check-structure`, `check-weight`, `check-chrome`, `check-schema`, `check-audit` (every `ssg audit` gate on the full 23-theme build), the four Playwright responsive suites (layout across 13 viewports and 2 schemes, keyboard and zoom, semantics and print, axe WCAG 2.2 AA plus the AAA rules), the AAA suites (modes, rendered contrast and 44 px targets, reflow, composition, focus, gradient), the linkinator crawl, pa11y with axe and HTML_CodeSniffer at WCAG 2 AAA on all 388 pages, and Lighthouse at 1.0 in every category on the mobile and desktop profiles within the `transfer_budget_kb` it declares, verified on 2026-10-09 with ssg 0.0.67. Meeting them changed the design in ways the live site adopts through the theme: the colour-scheme control is the gallery's three-state `#mode-toggle` (system, light, dark, persisted; "system" is no `data-theme` attribute, so the stylesheet follows the OS); every navigation, footer, card, chip, breadcrumb and credential link is a 44 px target; prose links are inline-block so a link never wraps across two lines; card and featured media frames are 3:2; the story hero becomes a natural-aspect banner below 1024 px; titles and excerpts are no longer line-clamped; the rotating hero title fits 320 px; closed `details` content is hidden with `visibility`; decorative clipping uses `overflow: clip`; table headers are 12 px or larger; Spotify players load on request from a link that works without JavaScript; code blocks wrap instead of scrolling sideways; and dark mode gives the pills dark ink on the light-blue accent.
-- **Locales.** The live site publishes 34 locales from generated translations. The samples ship English and French; the other 32 locale roots are landing pages, not translations.
-- **Tag pages.** The theme ships no `tera/` templates; the site builds with `--no-tag-pages` and generates its own topic and tag landings, and `ssg.toml` sets `no_taxonomy_pages = true` so the demo does the same (the generator's own per-term listings are standalone pages outside the theme's shell).
+- **Root-only.** Links and asset paths are absolute (`/about/index.html`, `/main.js`) and the templates carry no `{{base_path}}`. The gallery build re-bases them onto `/profile/` after the fact (`scripts/rebase_links.py`, attribute values only, so inline-script hashes and `integrity` attributes stay valid). That pass does not reach the JavaScript: the search loader still addresses `/search-ui.json` at the host root, so a copy of the theme belongs at the root of its own host. The service worker precaches host-root paths, so `main.js` registers it only when it is itself served from the host root.
+- **Header chrome is English.** The navigation labels are fixed in `header.html`; the French sample pages share them.
+- **Tag pages.** The theme ships no `tera/` templates, and `ssg.toml` sets `no_taxonomy_pages = true` (the generator's per-term listings are standalone pages outside the shell); the sample ships its own tags landing.
+- **Manifest icon.** The sample's `icon` is a 192 px PNG; the generator declares the manifest icon as 512x512, so a site should point `icon` at a 512 px PNG.
 
 ## Security
 
-Inline scripts are allowed by SHA-256 hash only; the generator extracts inline styles and scripts into `/_csp/` with Subresource Integrity, and the edge header set (`_headers`) carries `frame-ancestors`. See the site's [security documentation](https://github.com/sebastienrousseau/sebastienrousseau.github.io/blob/main/project-docs/security.md).
+Inline scripts are allowed by SHA-256 hash only. The generator extracts inline styles and scripts into `/_csp/` with Subresource Integrity and writes per-page script hashes into the edge header set (`_headers`), which also carries `frame-ancestors`. The layouts hold no hashes of their own, so a change to an inline block needs no manual update.
 
 ## Licence
 
-MIT, as the rest of this repository. The sample content is the site's own copy and stays © Sebastien Rousseau.
+MIT, as the rest of this repository, sample content included. The bundled font files under `assets/_root/fonts/` (Inter, Newsreader, JetBrains Mono, Noto Sans Tamil, Noto Sans Telugu) are distributed under the SIL Open Font License 1.1; `fonts.css` itself is MIT.

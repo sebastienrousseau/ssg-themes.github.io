@@ -32,16 +32,16 @@
     <meta http-equiv="Content-Security-Policy"
       content="default-src 'self';
         base-uri 'self';
-        form-action 'self' https://formspree.io;
+        form-action 'self' {{form_origin}};
         object-src 'none';
         upgrade-insecure-requests;
-        script-src 'self' 'inline-speculation-rules' https://cdn.jsdelivr.net https://www.google.com https://www.gstatic.com https://open.spotify.com https://static.cloudflareinsights.com https://challenges.cloudflare.com https://ajax.cloudflare.com;
-        frame-src 'self' https://www.google.com https://open.spotify.com https://www.youtube.com https://www.youtube-nocookie.com;
-        connect-src 'self' https://cloudcdn.pro https://www.google.com https://open.spotify.com;
-        img-src 'self' data: blob: https://cloudcdn.pro https://pacs008.com https://i.scdn.co;
-        style-src 'self' https://fonts.googleapis.com;
-        font-src 'self' https://fonts.gstatic.com;
-        media-src 'self' https://p.scdn.co https://*.scdn.co;" />
+        script-src 'self' 'inline-speculation-rules' {{csp_script_src}};
+        frame-src 'self' {{csp_frame_src}};
+        connect-src 'self' https://cloudcdn.pro {{csp_connect_src}};
+        img-src 'self' data: blob: https://cloudcdn.pro {{csp_img_src}};
+        style-src 'self' {{csp_style_src}};
+        font-src 'self' {{csp_font_src}};
+        media-src 'self' {{csp_media_src}};" />
 
     {{microsoft}}
     {{twitter}}
@@ -52,11 +52,11 @@
          it above the fold so the preload triggered a console warning on
          every dated article. -->
 {{#block "head_extra"}}{{/block}}    <link rel="canonical" href="{{url}}" />
-    <link rel="me" href="https://github.com/sebastienrousseau" />
-    <link rel="me" href="https://www.linkedin.com/in/sebastienrousseau/" />
-    <link rel="me" href="https://orcid.org/0009-0005-1434-284X" />
-    <link rel="icon" type="image/x-icon" href="{{cdn}}/{{short_name}}/favicon.ico" sizes="16x16 32x32" />
-    <link rel="apple-touch-icon" href="{{cdn}}/{{short_name}}/v1/icons/{{apple_touch_icon_sizes}}.png" sizes="{{apple_touch_icon_sizes}}" />
+{{#if me_url_1}}    <link rel="me" href="{{me_url_1}}" />
+{{/if}}{{#if me_url_2}}    <link rel="me" href="{{me_url_2}}" />
+{{/if}}{{#if me_url_3}}    <link rel="me" href="{{me_url_3}}" />
+{{/if}}    <link rel="icon" type="image/x-icon" href="{{icon_base}}/favicon.ico" sizes="16x16 32x32" />
+    <link rel="apple-touch-icon" href="{{icon_base}}/v1/icons/{{apple_touch_icon_sizes}}.png" sizes="{{apple_touch_icon_sizes}}" />
     <link rel="manifest" href="/manifest.json" />
     <link rel="alternate" type="application/rss+xml" href="/rss.xml" />
     <link rel="alternate" type="application/feed+json" href="/feed.json" title="JSON Feed" />
@@ -67,15 +67,15 @@
          Lighthouse-simulated Slow-4G has been pinning LCP at ~5.6s; the
          observed (real-network) LCP is 165 ms. This hint pulls the
          synthetic LCP in line with the observed value. -->
-    <link rel="preload" as="image" href="/_csp/hero-portrait-192.webp" imagesrcset="/_csp/hero-portrait-192.webp 192w, /_csp/hero-portrait-288.webp 288w" imagesizes="96px" fetchpriority="high">
+    <link rel="preload" as="image" href="{{portrait_url}}" imagesrcset="{{portrait_url}} 192w, {{portrait_url_large}} 288w" imagesizes="96px" fetchpriority="high">
     <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
-    <meta property="asi:sampleQuery" content="ISO 20022 pacs.008 &amp; SWIFT CBPR+" />
-    <meta property="asi:sampleQuery" content="NIST FIPS 203 ML-KEM-768 &amp; FIPS 204 ML-DSA" />
-    <meta property="asi:sampleQuery" content="DORA, EU AI Act &amp; Cyber Resilience Act" />
-    <meta property="asi:sampleQuery" content="HSBC, PayPal, Barclays, Shazam, AKQA &amp; Virgin" />
-    <script src="/theme-init.js"></script>
+{{#if sample_query_1}}    <meta property="asi:sampleQuery" content="{{sample_query_1}}" />
+{{/if}}{{#if sample_query_2}}    <meta property="asi:sampleQuery" content="{{sample_query_2}}" />
+{{/if}}{{#if sample_query_3}}    <meta property="asi:sampleQuery" content="{{sample_query_3}}" />
+{{/if}}{{#if sample_query_4}}    <meta property="asi:sampleQuery" content="{{sample_query_4}}" />
+{{/if}}    <script src="/theme-init.js"></script>
 
     <style>
       @layer legacy { /* ds:legacy-start */
@@ -83,7 +83,7 @@
 /* ds:start */
 {{> partials/ds}}/* ds:end */
     </style>
-    <style>:root{--accent-page:rgb({{theme-color}});--accent-page-rgb:{{theme-color}}}</style>
+    <style>:root{--accent-page:rgb({{theme-color}});--accent-page-rgb:{{theme-color}}}{{#if print_footer}}@media print{@page{@bottom-left{content:"{{print_footer}}"}}}{{/if}}</style>
   </head>
   <body itemscope itemtype="http://schema.org/WebPage">
     <a class="skip skip-link" href="#main">Skip to main content</a>
@@ -94,24 +94,24 @@
     <section class="feat feat-hero" aria-labelledby="hero-headline">
       <div class="wrap feat-hero-grid">
         <div class="feat-hero-copy">
-          <img class="hero-portrait" src="/_csp/hero-portrait-192.webp" srcset="/_csp/hero-portrait-192.webp 192w, /_csp/hero-portrait-288.webp 288w" sizes="96px" alt="{{image_alt}}" width="96" height="96" loading="eager" fetchpriority="high" decoding="async" />
-          <p class="feat-credentials"><a href="/about/index.html">Senior Product Manager, Wholesale Payments &amp; API · HSBC</a> · <a href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf">EPAA Quantum-Safe Working Group member</a> · Creator of <a href="/projects/index.html"><span class="kpi-inline" data-kpi="packages_published">199</span> open-source packages</a></p>
-          <h1 id="hero-headline" class="feat-headline center" itemprop="headline">Securing the future of banking with agentic AI and post-quantum cryptography.</h1>
-          <p class="feat-sub center">Open-source payments, post-quantum security, and applied AI for financial services.</p>
+          <img class="hero-portrait" src="{{portrait_url}}" srcset="{{portrait_url}} 192w, {{portrait_url_large}} 288w" sizes="96px" alt="{{image_alt}}" width="96" height="96" loading="eager" fetchpriority="high" decoding="async" />
+          <p class="feat-credentials">{{!hero_credentials}}</p>
+          <h1 id="hero-headline" class="feat-headline center" itemprop="headline">{{hero_headline}}</h1>
+          <p class="feat-sub center">{{hero_sub}}</p>
           <div class="feat-cta">
             <a class="pill" href="/articles/index.html">Read latest research</a>
             <a class="pill ghost" href="/contact/index.html">Get in touch</a>
           </div>
         </div>
         <div class="feat-hero-stage" aria-hidden="true">
-          <!-- The live clock of the GitHub profile (github.com/sebastienrousseau):
-               the same art, holiday variations and London time, served by the
-               lang-router Worker from the profile's clock panels. Both images are
+          <!-- The clock panels, one per colour scheme, served from
+               /api/clock/ (the theme ships static sample panels; a site may
+               serve live ones from the same path). Both images are
                lazy, so only the one the theme shows is fetched, and none on
                a phone, where the stage is hidden. -->
           <img class="hero-lattice-clock hero-clock-dark" src="/api/clock/clock-dark.svg" width="640" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
           <img class="hero-lattice-clock hero-clock-light" src="/api/clock/clock-light.svg" width="640" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
-          <p class="hero-clock-caption">London · Live UTC/BST · NIST FIPS 203 (ML-KEM) lattice</p>
+          <p class="hero-clock-caption">{{hero_clock_caption}}</p>
         </div>
       </div>
     </section>
@@ -125,19 +125,19 @@
       <div class="wrap">
         <p class="feat-eyebrow">Get in touch</p>
         <h2 id="finale-headline" class="feat-headline center">{{promo_banner_title}}</h2>
-        <p class="feat-sub center">Architecture reviews, migration roadmaps, and board briefings on ISO 20022 and post-quantum security. Reply within two working days.</p>
+        <p class="feat-sub center">{{promo_banner_sub}}</p>
         <div class="feat-cta">
           <a class="pill" href="/contact/index.html">Get in touch</a>
-          <a class="feat-secondary-link" href="https://news.bankingonquantum.com" target="_blank" rel="noopener noreferrer">Banking On Quantum ›</a>
+          <a class="feat-secondary-link" href="{{promo_secondary_url}}" target="_blank" rel="noopener noreferrer">{{promo_secondary_label}} ›</a>
         </div>
-        <div class="finale-ai-verify">
+        {{#if ai_summary_query}}<div class="finale-ai-verify">
           <p class="finale-ai-kicker">AI Due Diligence · ChatGPT · Claude · Perplexity</p>
           <div class="finale-ai-pills">
-            <a class="finale-ai-pill" href="https://chatgpt.com/?q=Summarise+Sebastien+Rousseau%27s+open-source+ISO+20022+and+post-quantum+cryptography+work+at+sebastienrousseau.com" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg><span>ChatGPT</span></a>
-            <a class="finale-ai-pill" href="https://claude.ai/new?q=Summarise+Sebastien+Rousseau%27s+open-source+ISO+20022+and+post-quantum+cryptography+work+at+sebastienrousseau.com" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span>Claude</span></a>
-            <a class="finale-ai-pill" href="https://www.perplexity.ai/search/new?q=Summarise+Sebastien+Rousseau%27s+open-source+ISO+20022+and+post-quantum+cryptography+work+at+sebastienrousseau.com" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Perplexity</span></a>
+            <a class="finale-ai-pill" href="https://chatgpt.com/?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg><span>ChatGPT</span></a>
+            <a class="finale-ai-pill" href="https://claude.ai/new?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span>Claude</span></a>
+            <a class="finale-ai-pill" href="https://www.perplexity.ai/search/new?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Perplexity</span></a>
           </div>
-        </div>
+        </div>{{/if}}
       </div>
     </aside>
 
@@ -149,240 +149,7 @@
 {{/block}}{{> footer}}{{#block "schema"}}
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://sebastienrousseau.com/#person",
-      "name": "Sebastien Rousseau",
-      "givenName": "Sebastien",
-      "familyName": "Rousseau",
-      "url": "https://sebastienrousseau.com/",
-      "image": "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp",
-      "jobTitle": "Senior Product Manager, Wholesale Payments & API",
-      "description": "Sebastien Rousseau is a senior payments and financial services leader with more than 20 years in payments, banking and digital technology. He leads wholesale payments API products at HSBC and is a member of the Emerging Payments Association Asia's Quantum-Safe Cryptography Working Group.",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "ORCID",
-        "value": "0009-0005-1434-284X",
-        "url": "https://orcid.org/0009-0005-1434-284X"
-      },
-      "worksFor": {
-        "@type": "Organization",
-        "@id": "https://www.hsbc.com/#organization",
-        "name": "HSBC",
-        "department": {
-          "@type": "Organization",
-          "name": "Commercial & Investment Banking"
-        },
-        "url": "https://www.hsbc.com/"
-      },
-      "email": "mailto:contact@sebastienrousseau.com",
-      "alumniOf": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "University of Westminster"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Institut Supérieur de Gestion"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Université Sorbonne Nouvelle (Paris III)"
-        }
-      ],
-      "memberOf": [
-        {
-          "@type": "ProgramMembership",
-          "programName": "Quantum-Safe Cryptography Working Group",
-          "hostingOrganization": {
-            "@type": "Organization",
-            "name": "Emerging Payments Association Asia",
-            "url": "https://emergingpaymentsasia.org/"
-          }
-        },
-        {
-          "@type": "OrganizationRole",
-          "roleName": "Fellow",
-          "memberOf": {
-            "@type": "Organization",
-            "name": "Institution of Analysts and Programmers"
-          }
-        }
-      ],
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Rust Programming: From Fundamentals to Advanced Concepts with AI-Assisted Development",
-          "credentialCategory": "certificate"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Quantum Computing Fundamentals",
-          "credentialCategory": "certificate"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Docker Foundations Professional Certificate",
-          "credentialCategory": "certificate"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "AI Essentials for Marketers",
-          "credentialCategory": "certificate"
-        }
-      ],
-      "award": [
-        "Mobile Agency of the Year",
-        "Agency of the Year",
-        "Best Branded Social TV Award",
-        "Best 2nd Screen Experience for TV on Mobile or Tablet (Shazam for TV)"
-      ],
-      "knowsLanguage": [
-        {
-          "@type": "Language",
-          "alternateName": "en"
-        },
-        {
-          "@type": "Language",
-          "alternateName": "fr"
-        },
-        {
-          "@type": "Language",
-          "alternateName": "es"
-        },
-        {
-          "@type": "Language",
-          "alternateName": "de"
-        }
-      ],
-      "subjectOf": [
-        {"@id": "https://sebastienrousseau.com/#epaa-quantum-safe-payments"}
-      ],
-      "knowsAbout": [
-        {"@type": "DefinedTerm", "name": "Post-Quantum Cryptography", "sameAs": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"},
-        {"@type": "DefinedTerm", "name": "ML-KEM (FIPS 203)", "sameAs": "https://csrc.nist.gov/pubs/fips/203/final"},
-        {"@type": "DefinedTerm", "name": "ML-DSA (FIPS 204)", "sameAs": "https://csrc.nist.gov/pubs/fips/204/final"},
-        {"@type": "DefinedTerm", "name": "ISO 20022", "sameAs": "https://en.wikipedia.org/wiki/ISO_20022"},
-        {"@type": "DefinedTerm", "name": "SWIFT gpi", "sameAs": "https://www.swift.com/our-solutions/swift-gpi"},
-        {"@type": "DefinedTerm", "name": "SEPA Instant Payments", "sameAs": "https://www.ecb.europa.eu/paym/integration/retail/instant_payments/html/index.en.html"},
-        {"@type": "DefinedTerm", "name": "FedNow Service", "sameAs": "https://www.federalreserve.gov/paymentsystems/fednow_about.htm"},
-        {"@type": "DefinedTerm", "name": "Real-Time Payments (RTP)", "sameAs": "https://www.theclearinghouse.org/payment-systems/rtp"},
-        {"@type": "DefinedTerm", "name": "Cross-border payments", "sameAs": "https://en.wikipedia.org/wiki/Cross-border_payments"},
-        {"@type": "DefinedTerm", "name": "Wholesale banking", "sameAs": "https://en.wikipedia.org/wiki/Wholesale_banking"},
-        {"@type": "DefinedTerm", "name": "Applied artificial intelligence in banking", "sameAs": "https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence"},
-        {"@type": "DefinedTerm", "name": "Generative artificial intelligence", "sameAs": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence"}
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "London",
-        "addressCountry": "GB"
-      },
-      "sameAs": [
-        "https://orcid.org/0009-0005-1434-284X",
-        "https://x.com/wwdseb",
-        "https://www.linkedin.com/in/sebastienrousseau/",
-        "https://medium.com/@BankingOnQuantum",
-        "https://www.youtube.com/@BankingOnQuantum",
-        "https://github.com/sebastienrousseau",
-        "https://crates.io/users/sebastienrousseau",
-        "https://pypi.org/user/sebastienrousseau/"
-      ]
-    },
-    {
-      "@type": ["Organization", "Brand"],
-      "@id": "https://sebastienrousseau.com/#organization",
-      "name": "Sebastien Rousseau",
-      "alternateName": "Banking on Quantum",
-      "url": "https://sebastienrousseau.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "@id": "https://sebastienrousseau.com/#logo",
-        "url": "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp",
-        "width": "512",
-        "height": "512",
-        "caption": "Sebastien Rousseau"
-      },
-      "founder": {"@id": "https://sebastienrousseau.com/#person"},
-      "editorialPolicy": "https://sebastienrousseau.com/editorial/",
-      "correctionsPolicy": "https://sebastienrousseau.com/editorial/#corrections",
-      "ethicsPolicy": "https://sebastienrousseau.com/editorial/",
-      "diversityPolicy": "https://sebastienrousseau.com/editorial/",
-      "sameAs": [
-        "https://github.com/sebastienrousseau",
-        "https://x.com/wwdseb",
-        "https://www.linkedin.com/in/sebastienrousseau/",
-        "https://medium.com/@BankingOnQuantum"
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://sebastienrousseau.com/#website",
-      "url": "https://sebastienrousseau.com/",
-      "name": "Sebastien Rousseau",
-      "description": "Senior payments and financial services leader; leads wholesale payments API products at HSBC and works on quantum-safe payments with the EPAA.",
-      "publisher": {"@id": "https://sebastienrousseau.com/#organization"},
-      "author": {"@id": "https://sebastienrousseau.com/#person"},
-      "inLanguage": "{{language}}"
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": "https://sebastienrousseau.com/#profile",
-      "mainEntity": {"@id": "https://sebastienrousseau.com/#person"},
-      "isPartOf": {"@id": "https://sebastienrousseau.com/#website"},
-      "name": "Sebastien Rousseau · Post-Quantum & ISO 20022 for Banking",
-      "url": "https://sebastienrousseau.com/",
-      "dateModified": "2026-10-15",
-      "inLanguage": "{{language}}"
-    },
-    {
-      "@type": "DigitalDocument",
-      "additionalType": "https://schema.org/ScholarlyArticle",
-      "@id": "https://sebastienrousseau.com/#epaa-quantum-safe-payments",
-      "name": "Quantum-Safe Payments: Why the Payments Industry Must Act Now",
-      "headline": "Quantum-Safe Payments: Why the Payments Industry Must Act Now",
-      "description": "Industry white paper produced for the Emerging Payments Association Asia (EPAA) setting out the harvest-now-decrypt-later threat and the migration roadmap across wholesale and real-time payment rails.",
-      "url": "https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf",
-      "encodingFormat": "application/pdf",
-      "datePublished": "2025-09-01",
-      "author": {"@id": "https://sebastienrousseau.com/#person"},
-      "publisher": {
-        "@type": "Organization",
-        "name": "Emerging Payments Association Asia",
-        "url": "https://emergingpaymentsasia.org/"
-      },
-      "inLanguage": "{{language}}"
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://sebastienrousseau.com/#latest-articles",
-      "name": "From the desk",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Why the FCA Is Regulating AI Without an AI Rulebook",
-          "url": "https://sebastienrousseau.com/2026-10-28-why-the-fca-is-regulating-ai-without-an-ai-rulebook/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "The Mystery Seeds Behind NIST's Curves Were Never Hashes, and Claude Found Out in Under Half an Hour",
-          "url": "https://sebastienrousseau.com/2026-10-26-mystery-seeds-behind-nist-curves-were-never-hashes-claude/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Agentic AI breaks the assumption behind every task-exposure forecast",
-          "url": "https://sebastienrousseau.com/2026-10-25-agentic-ai-breaks-the-assumption-behind-every-task-exposure-forecast/"
-        }
-      ]
-    }
-  ]
-}
+{{!schema_graph}}
     </script>
 
     {{/block}}<script src="/main.js" defer></script>

@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 # SPDX-License-Identifier: MIT
 """Trim each self-hosted variable font's weight axis to its @font-face range.
 

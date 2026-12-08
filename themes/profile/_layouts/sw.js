@@ -1,10 +1,9 @@
-// SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 "use strict";
 
 /**
- * Service worker for sebastienrousseau.com
+ * Service worker for the profile theme
  *
  * Caching strategy:
  *   - HTML (navigation requests):  network-first, fall back to cache, then offline page.

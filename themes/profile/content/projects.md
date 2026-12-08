@@ -1,540 +1,186 @@
 ---
 
-# Front Matter (YAML)
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
 
-author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Turned off laptop computer on top of brown wooden table"
-banner_height: "100vh"
-banner_width: "100vw"
-banner: "https://cloudcdn.pro/stocks/images/declan-sun-pYLuh6fRdhw.webp"
-cdn: "https://cloudcdn.pro/clients"
-changefreq: "weekly"
-charset: "UTF-8"
-cname: "sebastienrousseau.com"
-copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
-date: "Apr 01, 2024"
-description: "Open-source Python and Rust libraries for ISO 20022 payments, post-quantum cryptography and financial data. Apache-2.0 / MIT, free to use."
-format-detection: "telephone=no"
-hreflang: "en"
-icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/icons/512x512.png"
-id: "https://example.com/sebastienrousseau/projects"
-image_alt: "Black and White Portrait of Sebastien Rousseau"
-image_height: "162"
-image_width: "162"
-image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-keywords: "AI voice assistant, Audio analysis, Quantum cryptography, Post-quantum cryptography, ISO 20022 payment, Bank statement parser, Static site generator, Password generator, Rust library, Rust logging library"
-last_reviewed: "2026-05-14"
-language: "en-GB"
+title: "Projects"
+name: "Projects"
+subtitle: "Small open-source tools, documented for the next person."
+description: "The project layout: a rotating hero, a catalogue and a question-and-answer section."
 layout: "project"
+permalink: "https://example.com/projects/"
+url: "https://example.com/projects/"
+id: "https://example.com/projects/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "en-GB"
 locale: "en_GB"
-logo_alt: "Logo for Sebastien Rousseau"
+hreflang: "en"
+translation_key: "projects"
+keywords: "projects, open source"
+tags: "projects, open source"
+category: "Writing"
+type: "website"
+menu: "active"
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Abstract photograph of a glass building against a blue sky."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/matheus-natan-3297593-1920.webp"
+banner_alt: "Abstract sample photograph."
+banner_width: "1920"
+banner_height: "1187"
+collection_about: "Open-source projects"
+faq_entities: "[\u007b\"@type\":\"Question\",\"name\":\"What licence do these projects use?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"The sample projects are described as MIT licensed. Check the licence file of any real project you publish.\"\u007d\u007d,\u007b\"@type\":\"Question\",\"name\":\"How can I contribute?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Open an issue or send a change with a short description. This sample page stands in for your own contribution guide.\"\u007d\u007d]"
+atom_link: "https://example.com/projects/rss.xml"
+item_guid: "https://example.com/projects/rss.xml"
+item_link: "https://example.com/projects/rss.xml"
+item_title: "Projects"
+item_description: "The project layout: a rotating hero, a catalogue and a question-and-answer section."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Projects"
+twitter_title: "Projects"
+twitter_description: "The project layout: a rotating hero, a catalogue and a question-and-answer section."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
+twitter_url: "https://example.com/projects/"
+author_website: "https://example.com/projects/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "button-browser.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "button-browser.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "button-browser.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "button-browser.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Occasional notes on writing, research and talks. No spam; unsubscribe at any time."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Personal site. Views are my own."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Alex Morgan is a fictional independent researcher and writer. This profile is sample content for the Profile theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Writing, research, talks and projects by Alex Morgan, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Sample content under the MIT licence."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
 logo_height: "44"
 logo_width: "44"
-logo: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-menu: ""
 measurementID: "G-XXXXXXXXXX"
-name: "Open source for the future of finance."
-permalink: "https://example.com/sebastienrousseau/projects"
 rating: "general"
 referrer: "no-referrer"
-revisit-after: "7 days"
+revisit-after: "30 days"
 robots: "index, follow"
-short_name: "sebastienrousseau"
-subtitle: "Payments, post-quantum security, and applied AI. Open source, audited, and built to run on your own infrastructure."
-tags: "Artificial Intelligence, Voice Assistant, Audio Analysis, Quantum Computing, Quantum Cryptography, CRYSTALS-Kyber, ISO 20022, Payment Automation, Bank Statement Parsing, Finance, Rust, Static Site Generator, Web Development, Password Generation, Cryptography, Rust Library, Logging, Serialization, YAML, Mersenne Twister"
+short_name: "Profile"
 theme-color: "0, 67, 165"
-title: "Innovative and Creative Solutions Built with Open Source"
-url: "https://example.com/sebastienrousseau/projects"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-
-# RSS - The RSS feed front matter (YAML).
-atom_link: "https://sebastienrousseau.com/projects/rss.xml"
-category: "Technology"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
-generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Open-source tools for payments, post-quantum security, and applied AI. Built for financial services and designed to run on your own infrastructure."
-item_guid: "https://sebastienrousseau.com/projects/rss.xml"
-item_link: "https://sebastienrousseau.com/projects/rss.xml"
-item_pub_date: "Mon, 01 Apr 2024 06:06:06 +0000"
-item_title: "Innovative and Creative Solutions Built with Open Source"
-last_build_date: "Mon, 01 Apr 2024 06:06:06 +0000"
-managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-pub_date: "Mon, 01 Apr 2024 06:06:06 +0000"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
 ttl: "60"
-type: "website"
-webmaster: "contact@sebastienrousseau.com"
-
-# Apple - The Apple front matter (YAML).
 apple_mobile_web_app_orientations: "portrait"
 apple_touch_icon_sizes: "192x192"
 apple-mobile-web-app-capable: "yes"
 apple-mobile-web-app-status-bar-inset: "black"
 apple-mobile-web-app-status-bar-style: "black-translucent"
-apple-mobile-web-app-title: "Sebastien Rousseau"
 apple-touch-fullscreen: "yes"
-
-# MS Application - The MS Application front matter (YAML).
-
 msapplication-navbutton-color: "0, 67, 165"
-
-# Twitter Card - The Twitter Card front matter (YAML).
-
 twitter_card: "summary_large_image"
-twitter_creator: "@wwdseb"
-twitter_description: "Open-source tools for payments, post-quantum security, and applied AI. Built for financial services and designed to run on your own infrastructure."
-twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-twitter_image_alt: "Logo of Sebastien Rousseau"
-twitter_site: "@wwdseb"
-twitter_title: "Innovative and Creative Solutions Built with Open Source"
-twitter_url: "https://sebastienrousseau.com"
-
-# Humans.txt - The Humans.txt front matter (YAML).
-author_website: "https://sebastienrousseau.com"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
 thanks: "Thanks for reading!"
-site_last_updated: "2024-04-01"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
-site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
+site_components: "Static Site Generator, Profile theme"
 site_software: "Static Site Generator, Rust"
-translation_key: "projects"
-
 ---
 
-<section class="proof-rail projects-proof" aria-label="Open source by the numbers">
-<div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="downloads_total">42.1M</span>
-  <span class="kpi-cell-label">Open-source downloads</span>
+<section class="newsroom" aria-labelledby="catalog">
+<header class="cat-section-head">
+<p class="cat-kicker">Catalogue</p>
+<h2 id="catalog" class="cat-headline">Every project, one page each.</h2>
+</header>
+<div class="newsroom-grid cat-grid">
+<article class="newsroom-card">
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Toolkit</span>
+<h3><a href="/toolkit/index.html">Example Toolkit</a></h3>
+<p class="newsroom-excerpt">A sample set of command-line tools with documentation, a reference and recipes.</p>
 </div>
-<div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="github_stars">672</span>
-  <span class="kpi-cell-label">GitHub stars</span>
+</article>
+<article class="newsroom-card">
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Case study</span>
+<h3><a href="/projects-featured/index.html">Featured project</a></h3>
+<p class="newsroom-excerpt">A longer write-up of one project in the story layout.</p>
 </div>
-<div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="articles_signed">96</span>
-  <span class="kpi-cell-label">Sigstore-signed articles</span>
+</article>
+<article class="newsroom-card">
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Hub</span>
+<h3><a href="/suite/index.html">Open source</a></h3>
+<p class="newsroom-excerpt">The hub that lists every project and its documentation.</p>
 </div>
-<div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="years_payments">19</span>
-  <span class="kpi-cell-label">Years shipping in production</span>
+</article>
 </div>
 </section>
 
-<section class="setup-three" aria-labelledby="setup-three-heading"><header class="setup-three-head"><p class="setup-three-kicker">BUILT FOR FINANCIAL SERVICES</p><h2 id="setup-three-heading" class="setup-three-headline">Three areas of work. <span class="setup-three-headline-soft">Payments, security, and tooling.</span></h2></header><div class="areas-grid"><article class="area-card">
-<figure class="area-card-media">
-<img alt="Aerial view of city interchanges at night, representing cross-border payment rails." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-1920.webp" loading="lazy" decoding="async" width="1600" height="1000" />
-</figure>
-<div class="area-card-body">
-<p class="area-card-kicker">PAYMENTS & ISO 20022</p>
-<h3 class="area-card-headline">Payments in the global <span class="ac">standard.</span></h3>
-<p class="area-card-text">ISO&nbsp;20022 covers the full message lifecycle. These libraries generate <strong>pain.001</strong> initiation files, build and validate <strong>pacs.008</strong> transfers, read <strong>camt.053</strong> statements, and handle <strong>acmt.001</strong> account management, with parsers for older formats. You can adopt one library at a time instead of replacing a core system.</p>
-<p class="area-card-cta"><a href="/projects-payments/index.html">Read the payments story <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-<article class="area-card">
-<figure class="area-card-media">
-<img alt="Abstract blue light field, representing post-quantum cryptography for financial systems." src="https://cloudcdn.pro/stocks/images/galina-nelyubova-V70-ng4FuiA-1920.webp" loading="lazy" decoding="async" width="1600" height="1000" />
-</figure>
-<div class="area-card-body">
-<p class="area-card-kicker">POST-QUANTUM SECURITY</p>
-<h3 class="area-card-headline">Security past the <span class="ac">RSA era.</span></h3>
-<p class="area-card-text">Some financial records stay sensitive for decades, long enough that data captured today could be read once quantum computers mature. These Rust libraries implement <strong>ML-KEM (CRYSTALS-Kyber, NIST&nbsp;FIPS&nbsp;203)</strong> along with hashing and related primitives, so a migration can begin before the deadlines force it.</p>
-<p class="area-card-cta"><a href="https://sebastienrousseau.com/projects-post-quantum/index.html">Read the security story <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-<article class="area-card">
-<figure class="area-card-media">
-<img alt="Clean architectural lines in soft light, representing dependable developer foundations." src="https://cloudcdn.pro/stocks/images/alex-shuper-YYZnrK8NrSw-unsplash-1920.webp" loading="lazy" decoding="async" width="1600" height="1000" />
-</figure>
-<div class="area-card-body">
-<p class="area-card-kicker">DEVELOPER PLATFORM</p>
-<h3 class="area-card-headline">Foundations for your <span class="ac">engineers.</span></h3>
-<p class="area-card-text">The same Rust libraries that build and secure this site. They include <strong>noyalib</strong> for YAML and the <strong>Static Site Generator</strong> itself, published with CycloneDX SBOMs and Sigstore signatures. Your engineers build on them instead of maintaining the equivalents in-house.</p>
-<p class="area-card-cta"><a href="https://sebastienrousseau.com/projects-developer-platform/index.html">Read the platform story <span aria-hidden="true">›</span></a></p>
-</div>
-</article></div></section>
-
-<section class="newsroom" id="catalog">
-
-<header class="cat-section-head" id="cat-payments"><p class="cat-kicker">AUTOMATED FINANCIAL INFRASTRUCTURE</p><h2 class="cat-headline">Financial data, untangled.</h2><p class="cat-lede">Payment files and bank statements, without the friction. These tools generate the full ISO 20022 message lifecycle and parse messy real-world statements with deterministic precision. Bring your CSVs, PDFs, or databases. The data just flows.</p></header>
-
-<div class="newsroom-grid cat-grid">
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://pain001.com" title="pain001" aria-label="pain001">
-<img alt="Banner for the pain001 open-source payments library" src="https://cloudcdn.pro/clients/pain001/v1/logos/pain001.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://pain001.com" title="pain001">pain001</a></h3>
-<p class="newsroom-excerpt">Generates ISO 20022 pain.001 files from CSV or SQLite. Banks and payment providers use it to produce structured credit-transfer messages without rebuilding existing systems.</p>
-<p class="newsroom-more"><a href="https://pain001.com" title="pain001">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://pacs008.com/" title="pacs008" aria-label="pacs008">
-<img alt="Banner for the pacs008 ISO 20022 toolkit" src="https://cloudcdn.pro/clients/pacs008/v1/logos/pacs008.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://pacs008.com/" title="pacs008">pacs008</a></h3>
-<p class="newsroom-excerpt">Generates, validates, and delivers ISO 20022 pacs.008 messages for bank-to-bank customer credit transfers. Includes JSON Schema and XSD validation, IBAN checks across 75 countries, and PII masking for GDPR and PCI-DSS.</p>
-<p class="newsroom-more"><a href="https://pacs008.com/" title="pacs008">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/camt053" title="camt053" aria-label="camt053">
-<img alt="Logo for the camt053 bank-statement suite" src="https://cloudcdn.pro/clients/camt053/v1/logos/camt053.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/camt053" title="camt053">camt053</a></h3>
-<p class="newsroom-excerpt">Reads ISO 20022 camt.053 bank-to-customer statements and extracts balances, entries, and transaction detail into structured data. Includes MT940 loading, XLSX export, and editor and AI-assistant integrations.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/camt053" title="camt053">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/acmt001" title="acmt001" aria-label="acmt001">
-<img alt="Logo for the acmt001 account-management suite" src="https://cloudcdn.pro/clients/acmt001/v1/logos/acmt001.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/acmt001" title="acmt001">acmt001</a></h3>
-<p class="newsroom-excerpt">ISO 20022 account-management messaging. Opens, maintains, closes, switches, and verifies bank accounts from plain data files, with editor and AI-assistant tooling.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/acmt001" title="acmt001">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://bankstatementparser.com/" title="Bank Statement Parser" aria-label="Bank Statement Parser">
-<img alt="Banner for Bank Statement Parser" src="https://cloudcdn.pro/clients/bankstatementparser/v1/logos/bankstatementparser.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://bankstatementparser.com/" title="Bank Statement Parser">Bank Statement Parser</a></h3>
-<p class="newsroom-excerpt">A Python toolkit that turns bank statements in several formats into structured data. Built for messy real-world files and for audit requirements.</p>
-<p class="newsroom-more"><a href="https://bankstatementparser.com/" title="Bank Statement Parser">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/nalufx" title="NaluFX" aria-label="NaluFX">
-<img alt="Logo for NaluFX, AI-driven cash allocation in Rust" src="https://cloudcdn.pro/clients/nalufx/v1/logos/nalufx.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/nalufx" title="NaluFX">NaluFX</a></h3>
-<p class="newsroom-excerpt">A Rust application for cash allocation across fund structures, using forecasting to inform the split. Aimed at treasury, fund accounting, and asset allocation.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/nalufx" title="NaluFX">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/qrc" title="QRC" aria-label="QRC">
-<img alt="Logo for QRC, a Rust QR-code library" src="https://cloudcdn.pro/clients/qrc/v1/logos/qrc.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/qrc" title="QRC">QRC</a></h3>
-<p class="newsroom-excerpt">A Rust library for generating and reading QR codes in several formats. Payment uses include EPC QR codes for SEPA credit transfers, payment links for merchant collection, and step-up authentication.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/qrc" title="QRC">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-</div>
-
-<header class="cat-section-head" id="cat-quantum"><p class="cat-kicker">POST-QUANTUM FINANCIAL SECURITY</p><h2 class="cat-headline">Quantum-safe. Enterprise ready.</h2><p class="cat-lede">Security built for the quantum era, applied today. These libraries track the NIST standards for key encapsulation and hashing, so you can future-proof financial infrastructure long before the threat lands.</p></header>
-
-<div class="newsroom-grid cat-grid">
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://kyberlib.com/" title="KyberLib" aria-label="KyberLib">
-<img alt="Banner for KyberLib" src="https://cloudcdn.pro/clients/kyberlib/v1/logos/kyberlib.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://kyberlib.com/" title="KyberLib">KyberLib</a></h3>
-<p class="newsroom-excerpt">A Rust implementation of CRYSTALS-Kyber, the NIST FIPS 203 standard for post-quantum key encapsulation.</p>
-<p class="newsroom-more"><a href="https://kyberlib.com/" title="KyberLib">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/hsh" title="Hash (HSH)" aria-label="Hash (HSH)">
-<img alt="Banner for the Hash (HSH) Rust library" src="https://cloudcdn.pro/clients/hsh/v1/logos/hsh.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/hsh" title="Hash (HSH)">Hash (HSH)</a></h3>
-<p class="newsroom-excerpt">Hash and digest algorithms for password storage and verification, written with a quantum-resistant posture in mind.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/hsh" title="Hash (HSH)">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://password-generator.pro" title="Password Generator Pro" aria-label="Password Generator Pro">
-<img alt="Banner for Password Generator Pro" src="https://cloudcdn.pro/clients/password-generator-pro/v1/logos/password-generator-pro.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://password-generator.pro" title="Password Generator Pro">Password Generator Pro</a></h3>
-<p class="newsroom-excerpt">A cross-platform command-line tool for generating random passwords, backed by audited cryptographic primitives.</p>
-<p class="newsroom-more"><a href="https://password-generator.pro" title="Password Generator Pro">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-</div>
-
-<header class="cat-section-head" id="cat-ai"><p class="cat-kicker">APPLIED AI & EXECUTIVE INTELLIGENCE</p><h2 class="cat-headline">Ask a question. Get the briefing.</h2><p class="cat-lede">AI put to work on everyday operations. Scan code for vulnerabilities, turn a question into a structured briefing, and work by voice. On your terms, without vendor lock-in.</p></header>
-
-<div class="newsroom-grid cat-grid">
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/euxis" title="Euxis" aria-label="Euxis">
-<img alt="Banner for Euxis, an open-source code security scanner" src="https://cloudcdn.pro/clients/euxis/v1/logos/euxis.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/euxis" title="Euxis">Euxis</a></h3>
-<p class="newsroom-excerpt">A code security scanner for eight languages that pairs static and taint analysis with LLM verification to cut false positives. Outputs Sigstore-signed SARIF, SBOM, and OpenVEX bundles for supply-chain review.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/euxis" title="Euxis">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://akande.co/" title="Àkàndé" aria-label="Àkàndé">
-<img alt="Banner for Àkàndé, an advanced AI voice assistant" src="https://cloudcdn.pro/clients/akande/v1/logos/akande.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://akande.co/" title="Àkàndé">Àkàndé</a></h3>
-<p class="newsroom-excerpt">A voice assistant built on OpenAI's GPT models, with PDF summaries and response caching. Suitable for personal and executive use.</p>
-<p class="newsroom-more"><a href="https://akande.co/" title="Àkàndé">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://audioanalyser.co/" title="Audio Analyser" aria-label="Audio Analyser">
-<img alt="Banner for Audio Analyser" src="https://cloudcdn.pro/clients/audioanalyser/v1/logos/audioanalyser.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://audioanalyser.co/" title="Audio Analyser">Audio Analyser</a></h3>
-<p class="newsroom-excerpt">Converts audio to text in real time using AI speech recognition. Aimed at analysing recorded conversations and meetings.</p>
-<p class="newsroom-more"><a href="https://audioanalyser.co/" title="Audio Analyser">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/crypto-service" title="Crypto Service Suite" aria-label="Crypto Service Suite">
-<img alt="Banner for the Crypto Service Suite" src="https://cloudcdn.pro/clients/crypto-service/v1/logos/crypto-service.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/crypto-service" title="Crypto Service Suite">Crypto Service Suite</a></h3>
-<p class="newsroom-excerpt">A cryptographic service for common application needs: encryption, tokenisation, transaction authorisation, code signing, and key lifecycle management.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/crypto-service" title="Crypto Service Suite">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-</div>
-
-<header class="cat-section-head" id="cat-rust"><p class="cat-kicker">SOVEREIGN ENTERPRISE TECH</p><h2 class="cat-headline">Your hardware. Your data.</h2><p class="cat-lede">Foundations you can own. Audited, memory-safe Rust libraries that run on your infrastructure and ship with a software bill of materials and a Sigstore signature. Read every line. Vendor it. Keep it in-house.</p></header>
-
-<div class="newsroom-grid cat-grid">
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/static-site-generator" title="Static Site Generator" aria-label="Static Site Generator">
-<img alt="Banner for the Static Site Generator" src="https://cloudcdn.pro/clients/static-site-generator/v1/logos/static-site-generator.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/static-site-generator" title="Static Site Generator">Static Site Generator</a></h3>
-<p class="newsroom-excerpt">A static site generator in Rust, secure by default. It includes WCAG AAA validation, CSP and SRI hardening, a local LLM content pipeline, a WebAssembly target, and 28-locale support.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/static-site-generator" title="Static Site Generator">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/noyalib" title="noyalib" aria-label="noyalib">
-<img alt="Banner for the noyalib Rust YAML 1.2 ecosystem" src="https://cloudcdn.pro/clients/noyalib/v1/logos/noyalib.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/noyalib" title="noyalib">noyalib</a></h3>
-<p class="newsroom-excerpt">A pure-Rust YAML 1.2 implementation. Zero unsafe code, full spec compliance, streaming serde, a lossless syntax tree, and JSON-Schema validation. Ships as a library, CLI, language server, MCP server, and WASM build.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/noyalib" title="noyalib">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://serdeyml.com/" title="Serde YML" aria-label="Serde YML">
-<img alt="Banner for Serde YML" src="https://cloudcdn.pro/clients/serde_yml/v1/logos/serde_yml.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://serdeyml.com/" title="Serde YML">Serde YML</a></h3>
-<p class="newsroom-excerpt">YAML serialisation and deserialisation for Rust data structures, built on the Serde framework.</p>
-<p class="newsroom-more"><a href="https://serdeyml.com/" title="Serde YML">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://rustlogs.com/" title="RustLogs (RLG)" aria-label="RustLogs (RLG)">
-<img alt="Banner for the RustLogs (RLG) library" src="https://cloudcdn.pro/clients/rlg/v1/logos/rlg.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://rustlogs.com/" title="RustLogs (RLG)">RustLogs (RLG)</a></h3>
-<p class="newsroom-excerpt">A logging library for Rust with structured formats, asynchronous logging, and configurable output.</p>
-<p class="newsroom-more"><a href="https://rustlogs.com/" title="RustLogs (RLG)">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/libmake" title="LibMake" aria-label="LibMake">
-<img alt="Banner for LibMake" src="https://cloudcdn.pro/clients/libmake/v1/logos/libmake.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/libmake" title="LibMake">LibMake</a></h3>
-<p class="newsroom-excerpt">A scaffold generator for Rust libraries. It emits pre-filled template files for tests, benchmarks, and CI.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/libmake" title="LibMake">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/dtt" title="DateTime (DTT)" aria-label="DateTime (DTT)">
-<img alt="Banner for the DateTime (DTT) Rust library" src="https://cloudcdn.pro/clients/dtt/v1/logos/dtt.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/dtt" title="DateTime (DTT)">DateTime (DTT)</a></h3>
-<p class="newsroom-excerpt">A date and time library for Rust: ISO 8601 formatting, time-zone handling, and access to individual date components.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/dtt" title="DateTime (DTT)">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://vrdlib.com/" title="Random (VRD)" aria-label="Random (VRD)">
-<img alt="Banner for the Random (VRD) Rust library" src="https://cloudcdn.pro/clients/vrd/v1/logos/vrd.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://vrdlib.com/" title="Random (VRD)">Random (VRD)</a></h3>
-<p class="newsroom-excerpt">Random number generation based on the Mersenne Twister algorithm, used in simulations and games.</p>
-<p class="newsroom-more"><a href="https://vrdlib.com/" title="Random (VRD)">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/cmn" title="Common (CMN)" aria-label="Common (CMN)">
-<img alt="Banner for the Common (CMN) Rust library" src="https://cloudcdn.pro/clients/cmn/v1/logos/cmn.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/cmn" title="Common (CMN)">Common (CMN)</a></h3>
-<p class="newsroom-excerpt">A Rust library for accessing mathematical and cryptographic constants.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/cmn" title="Common (CMN)">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="http://minifunctions.com/" title="Mini Functions" aria-label="Mini Functions">
-<img alt="Banner for the Mini Functions Rust library" src="https://cloudcdn.pro/clients/mini-functions/v1/logos/mini-functions.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="http://minifunctions.com/" title="Mini Functions">Mini Functions</a></h3>
-<p class="newsroom-excerpt">A utility and wrapper-function library for Rust.</p>
-<p class="newsroom-more"><a href="http://minifunctions.com/" title="Mini Functions">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-</div>
-
-<header class="cat-section-head" id="cat-web"><p class="cat-kicker">WEB, PUBLISHING & ENVIRONMENT</p><h2 class="cat-headline">Ship it your way.</h2><p class="cat-lede">Templates, a CSS framework, two industry publications, and the reproducible setup that ships them all. The stack this site runs on.</p></header>
-
-<div class="newsroom-grid cat-grid">
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/kaishi.github.io" title="Kaishi" aria-label="Kaishi">
-<img alt="Banner for Kaishi, a starter template" src="https://cloudcdn.pro/clients/kaishi/v1/logos/kaishi.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/kaishi.github.io" title="Kaishi">Kaishi</a></h3>
-<p class="newsroom-excerpt">A starter template for the Static Site Generator, set up for clean and accessible sites. The template I use when starting a new site.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/kaishi.github.io" title="Kaishi">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://github.com/sebastienrousseau/skeletonic-stylus" title="Skeletonic Stylus" aria-label="Skeletonic Stylus">
-<img alt="Banner for the Skeletonic Stylus Library" src="https://cloudcdn.pro/clients/skeletonic/v1/logos/skeletonic.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://github.com/sebastienrousseau/skeletonic-stylus" title="Skeletonic Stylus">Skeletonic Stylus</a></h3>
-<p class="newsroom-excerpt">A modular Stylus library with components and mixins for web and mobile layouts. This site is built on it.</p>
-<p class="newsroom-more"><a href="https://github.com/sebastienrousseau/skeletonic-stylus" title="Skeletonic Stylus">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://bankingonai.co/" title="Banking On AI" aria-label="Banking On AI">
-<img alt="Banner for the Banking On AI publication" src="https://cloudcdn.pro/clients/bankingonai/v1/logos/bankingonai.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://bankingonai.co/" title="Banking On AI">Banking On AI</a></h3>
-<p class="newsroom-excerpt">A publication on how banks are applying AI, covering customer service, fraud detection, and operations.</p>
-<p class="newsroom-more"><a href="https://bankingonai.co/" title="Banking On AI">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://bankingonquantum.com/" title="Banking On Quantum" aria-label="Banking On Quantum">
-<img alt="Banner for the Banking On Quantum publication" src="https://cloudcdn.pro/clients/bankingonquantum/v1/logos/bankingonquantum.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://bankingonquantum.com/" title="Banking On Quantum">Banking On Quantum</a></h3>
-<p class="newsroom-excerpt">A publication on quantum computing in banking and finance, from risk analysis to cryptography.</p>
-<p class="newsroom-more"><a href="https://bankingonquantum.com/" title="Banking On Quantum">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://l90s.com/" title="L90S" aria-label="L90S">
-<img alt="Banner for the L90S website" src="https://cloudcdn.pro/clients/l90s/v1/logos/l90s.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://l90s.com/" title="L90S">L90S</a></h3>
-<p class="newsroom-excerpt">Fractional CFO advisory from a finance leader with more than 20 years in technology, covering growth, funding, and financial operations.</p>
-<p class="newsroom-more"><a href="https://l90s.com/" title="L90S">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media logo" href="https://dotfiles.io/" title="Dotfiles" aria-label="Dotfiles">
-<img alt="Banner for the Dotfiles project" src="https://cloudcdn.pro/clients/dotfiles/v2/images/logos/dotfiles.svg" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<h3><a href="https://dotfiles.io/" title="Dotfiles">Dotfiles</a></h3>
-<p class="newsroom-excerpt">Configuration files for macOS, Linux, and Windows: scripts and settings for a development workflow.</p>
-<p class="newsroom-more"><a href="https://dotfiles.io/" title="Dotfiles">Learn more <span aria-hidden="true">›</span></a></p>
-</div>
-</article>
-
-</div>
-
+<section class="qa" aria-labelledby="qa-heading">
+<header class="qa-head">
+<h2 id="qa-heading" class="qa-headline">Questions? <span class="qa-headline-soft">Answers.</span></h2>
+</header>
+<section class="qa-list">
+<details class="qa-item">
+<summary class="qa-q">What licence do these projects use?</summary>
+<section class="qa-a"><p>The sample projects are described as MIT licensed. Check the licence file of any real project you publish.</p></section>
+</details>
+<details class="qa-item">
+<summary class="qa-q">How can I contribute?</summary>
+<section class="qa-a"><p>Open an issue or send a change with a short description. This sample page stands in for your own contribution guide.</p></section>
+</details>
 </section>
-
-<section class="qa" aria-labelledby="projects-qa-heading"><header class="qa-head"><h2 id="projects-qa-heading" class="qa-headline">Questions? <span class="qa-headline-soft">Answers.</span></h2></header><section class="qa-list"><details class="qa-item">
-<summary class="qa-q">What licence are these projects released under?</summary>
-<section class="qa-a"><p>Most projects are dual-licensed under MIT and Apache-2.0, the standard for the Rust ecosystem, which gives commercial users explicit patent rights as well as permissive redistribution. A small number of clients' tools are released under Apache-2.0 only. The licence file at the root of each repository is the authoritative source.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">Are these projects production-ready?</summary>
-<section class="qa-a"><p>Many are. <a href="https://pain001.com">pain001</a> is used by banks and payment-service providers to automate ISO&nbsp;20022 file creation. <a href="https://kyberlib.com">KyberLib</a> tracks the NIST FIPS&nbsp;203 specification and ships test vectors. Each repository's README and CI badges will tell you the current status; if you need a specific guarantee for production use, get in touch.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">How can I contribute or report an issue?</summary>
-<section class="qa-a"><p>Every project has a public GitHub repository under <a href="https://github.com/sebastienrousseau" rel="external noopener">github.com/sebastienrousseau</a>. Open an issue describing the problem (a minimal reproducer helps) or a pull request linked to an issue. Contributions are governed by the Developer Certificate of Origin and require signed commits.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">Can I use these libraries in a regulated banking environment?</summary>
-<section class="qa-a"><p>Yes, with the usual caveats. The libraries are independent open-source work, not a regulated product. Run your normal supply-chain, security, and dependency-review processes, such as vendoring through your internal mirror, scanning with SBOM tools, and pinning by Git SHA or cryptographic hash, before deploying to production payment infrastructure.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">Do you offer commercial support or consulting?</summary>
-<section class="qa-a"><p>Yes, on a selective basis. Engagements focus on ISO&nbsp;20022 migration, post-quantum cryptography migration roadmaps, and applied AI in financial services. <a href="/contact/index.html">Get in touch</a> with a short brief, your timeline and any constraints.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">How do I follow new releases?</summary>
-<section class="qa-a"><p>Every dated post on this site is announced through the <a href="/rss.xml">RSS feed</a> and the <a href="https://news.bankingonquantum.com" rel="external noopener">Banking On Quantum</a> newsletter. Individual repositories also publish releases on GitHub, which you can watch directly.</p></section>
-</details></section></section>
-
-<aside class="setup-finale" aria-labelledby="projects-finale-heading">
-<p class="setup-finale-eyebrow">CONTACT</p>
-<h2 id="projects-finale-heading" class="setup-finale-headline">Build on it. Or build it with me.</h2>
-<p class="setup-finale-lede">Planning an ISO 20022 migration, a post-quantum review, or applied AI in production? Tell me what you are building. I will show you where these tools fit.</p>
-<p class="setup-finale-cta"><a class="pill" href="/contact/index.html">Get in touch</a></p>
-</aside>
+</section>

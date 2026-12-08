@@ -484,7 +484,7 @@
       .read-as-btn:focus-visible{outline:2px solid var(--ink-deep);outline-offset:2px}
       .read-as-btn[aria-pressed="true"]{background:var(--ink-deep);color:var(--paper);border-color:var(--ink-deep)}
       .read-as-summary{font-family:var(--type-body);font-size:var(--fs-meta);line-height:1.45;color:var(--ink-soft);margin:0;max-width:none}
-      /* ---------- Case-study composition — AKQA-tier staged editorial.
+      /* ---------- Case-study composition — staged editorial.
          Used by /case-studies/ hub and /case-studies/<slug>/ per-study
          pages and every /<lang>/<localised>/ locale fork. Self-contained
          CSS — build_case_studies.py only emits semantic stage markup.
@@ -540,7 +540,7 @@
       main.content:has(.case-study-wrap){padding:0;margin:0;background:var(--cs-paper,#fff)}
       .case-study-wrap > section:first-child,.case-study-wrap .cs-hero{margin-block-start:0}
       /* STAGE — every section is one of these. FT pattern: generous
-         vertical rhythm, contained 1100px row, calmer padding than AKQA. */
+         vertical rhythm, contained 1100px row, calmer padding than the default. */
       .cs-stage{position:relative;padding:clamp(56px,7vw,88px) var(--gutter)}
       .cs-stage-row{max-width:var(--max-wide);margin:0 auto;width:100%}
       .cs-stage-row--narrow{max-width:var(--col-read)}
@@ -564,7 +564,7 @@
       .cs-stage .cs-stage-row--narrow p{max-width:none}
 
       /* === HERO — FT-style full-bleed image with overlay text + CTA.
-         HSBC-views aesthetic: the banner image is the dominant visual,
+         Banner-led aesthetic: the banner image is the dominant visual,
          the overlay is a soft bottom gradient (no top dimming) to keep
          text legible without flattening the photograph. === */
       .cs-hero{position:relative;color:#fff;background:#0a1a3a;padding:0;min-height:min(78svh,640px);display:grid;align-items:end;overflow:hidden;border:0;margin:0}
@@ -603,7 +603,7 @@
       /* LEFT rail */
       .cs-side{display:flex;flex-direction:column;gap:0}
       @media (min-width:920px){.cs-side{position:sticky;top:24px;align-self:start}}
-      /* Sidebar typography — HSBC-views quietness. Section labels are
+      /* Sidebar typography — Quiet. Section labels are
          small, muted, single-line; values sit close beneath them; the
          section spacing breathes a little more than before so the meta
          rail reads as a calm reference column, not a list of headlines. */
@@ -897,14 +897,14 @@
 
       h1,h2,h3,h4,h5,h6{font-family:var(--type-display);font-weight:600;letter-spacing:-.015em;margin:0;color:inherit;text-wrap:balance}
       p,li{text-wrap:pretty}
-      /* ---------- FT-tier print stylesheet. Removes interactive chrome,
+      /* ---------- Print stylesheet. Removes interactive chrome,
          forces serif body, surfaces footnote and source text inline,
          shows the URL after every external link, and adds a print
          masthead from .eyebrow + h1. @page sets the source URL in the
          running footer for citation-ready output. ---------- */
       @media print{
         .ap-totop{display:none!important}.contact-aside{position:static!important}
-        @page{size:A4;margin:18mm 16mm;@bottom-left{content:"sebastienrousseau.com";font-family:serif;font-size:9pt;color:#555}@bottom-right{content:counter(page) " / " counter(pages);font-family:serif;font-size:9pt;color:#555}}
+        @page{size:A4;margin:18mm 16mm;@bottom-left{content:"";font-family:serif;font-size:9pt;color:#555}@bottom-right{content:counter(page) " / " counter(pages);font-family:serif;font-size:9pt;color:#555}}
         nav,header.ap-nav,.ap-nav,footer,.ap-search,.ap-lang,.skip,.ap-progress,.reading-progress,.gh-stats-row,.setup-finale,.share-block,.share-rail,.share-rail--sticky,.share-rail--card,.action-rail,.action-rail--sticky,.related-section,.speculation-rules,.crumbs,.topic-breadcrumb,.glass-premium,.btn-sweep::after,.theme-toggle{display:none!important}
         html,body{background:#fff!important;color:#000!important;font-family:Georgia,"Times New Roman",Times,serif!important;font-size:11pt;line-height:1.45}
         main,main.content{max-width:none!important;padding:0!important;display:block!important}
@@ -1018,7 +1018,7 @@
       .skip,.skip-link{position:absolute;left:-9999px;top:-9999px;display:inline-flex;align-items:center;min-height:44px;min-width:44px}
       .skip:focus,.skip-link:focus{left:12px;top:12px;background:var(--ink);color:#fff;padding:10px 16px;z-index:300;border-radius:8px}
 
-      /* ---------- Nav (compact, sticky, frosted, Apple-style 3-column) ---------- */
+      /* ---------- Nav (compact, sticky, frosted, minimal 3-column) ---------- */
       /* color-mix() requires Chrome 111 / Safari 16.2 / Firefox 113. The
          RGBA values are pre-computed fallbacks for older engines. */
       /* Nav uses an OPAQUE background. Earlier iterations used a translucent
@@ -1161,7 +1161,7 @@
       }
 
       /* ---------- Hero ----------
-         Apple-HIG aligned: radical breathing room (120–160px vertical on
+         Generously spaced: radical breathing room (120–160px vertical on
          desktop, scales fluidly), tight optical centring, optional portrait
          + eyebrow + CTA row so non-home pages can match the home-hero
          density without forking the shell. ---------- */
@@ -1177,7 +1177,7 @@
       .ap-hero figure.hero-figure[data-empty=""]{display:none}
       /* Hero with optional portrait + eyebrow used by About, Contact,
          Playlists, Topics, Thanks etc. so each landing inherits the
-         centred Apple-style hero rhythm. */
+         centred minimal hero rhythm. */
       .ap-hero .ap-hero-portrait{display:block;width:96px;height:96px;margin:0 auto 28px;border-radius:50%;object-fit:cover;box-shadow:0 12px 32px -12px rgba(0,0,0,.25)}
       .ap-hero .ap-hero-eyebrow{display:inline-block;font-family:var(--type-body);font-size:var(--fs-micro);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--eyebrow,var(--accent));margin:0 0 18px}
       .ap-hero .ap-hero-deck{font-size:var(--fs-prose);line-height:1.5;color:var(--ink-mute);max-width:var(--col-read);margin:0 auto 36px}
@@ -1192,7 +1192,7 @@
       .proof-rail .kpi-cell-label{font-family:var(--type-body);font-size:var(--fs-micro);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-mute)}
 
       /* ---------- Narrative section ----------
-         Paired text + visual block. Apple-style "problem → solution"
+         Paired text + visual block. minimal "problem → solution"
          storytelling: full-width, alternating image side, generous
          padding, captions optional. ---------- */
       .narrative-section{padding:clamp(72px,10vw,128px) var(--pad-x);background:var(--bg)}
@@ -1210,7 +1210,7 @@
       /* ---------- Story CTA (onward journey) ----------
          3-card "where to next" rail used on Thanks, Link, Report,
          and the foot of utility pages. Selective choices > exhaustive
-         menu (Apple HIG principle #5). ---------- */
+         menu (progressive disclosure). ---------- */
       .story-cta{max-width:var(--frame-wide);margin:0 auto;padding:clamp(56px,8vw,96px) var(--pad-x)}
       .story-cta .story-head{text-align:center;margin:0 auto 48px;max-width:var(--col-read)}
       .story-cta .story-eyebrow{font-family:var(--type-body);font-size:var(--fs-micro);font-weight:600;letter-spacing:var(--track-micro);text-transform:uppercase;color:var(--eyebrow,var(--accent));margin:0 0 12px}
@@ -1248,7 +1248,7 @@
 
       /* ---------- About page extras ----------
          Brand rail label sits above the existing .brands flex row to give
-         it Apple-style context ("Trusted across") instead of a bare logo
+         it minimal context ("Trusted across") instead of a bare logo
          strip. The identifiers <details> is a low-noise disclosure for the
          dense credential block so the page stays scannable. ---------- */
       .about-brand-rail{max-width:var(--frame-wide);margin:0 auto;padding:48px var(--pad-x);border-block:1px solid var(--rule);text-align:center}
@@ -1375,10 +1375,10 @@
         .article-banner img{border-radius:0}
       }
 
-      /* ---------- Pill button (Apple-style) ---------- */
-      /* Pill button. Vertical padding bumped to clear the WCAG 2.5.5 / Apple
+      /* ---------- Pill button (minimal) ---------- */
+      /* Pill button. Vertical padding bumped to clear the WCAG 2.5.5 / platform
          44×44 px hit-area minimum for mobile touch (17px text + 14px×2 padding
-         + 1px×2 border = ~46px). Horizontal kept at 22px for Apple-typical
+         + 1px×2 border = ~46px). Horizontal kept at 22px for pill-typical
          proportions. */
       .pill,a.pill,button.pill{display:inline-flex;align-items:center;justify-content:center;min-height:44px;background:var(--accent);color:#fff !important;font-size:var(--fs-ui);font-weight:400;line-height:1;padding:14px 22px;border-radius:980px;border:1px solid transparent;text-decoration:none !important;cursor:pointer;transition:opacity .15s ease,background .15s ease,transform .15s ease;font-family:inherit;box-sizing:border-box}
       [data-theme="dark"] .pill:not(.ghost){color:var(--pill-ink) !important}
@@ -1545,11 +1545,11 @@
       @media (prefers-reduced-motion: reduce){.ap-totop{transition:none}}
 
       /* IntersectionObserver fade-up — main.js toggles .is-in on enter.
-         Upgraded to AKQA optical pull-focus (blur(5px) -> blur(0)) with
+         Upgraded to an optical pull-focus (blur(5px) -> blur(0)) with
          --ease-editorial (cubic-bezier(0.2, 0.65, 0.3, 1)). */
       .reveal{opacity:0;filter:blur(5px);transform:translateY(18px);transition:opacity .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),filter .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),transform .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1));will-change:opacity,filter,transform}
       .reveal.is-in{opacity:1;filter:none;transform:none;will-change:auto}
-      /* AKQA-style staggered child reveal: cards fade up in sequence once the section enters */
+      /* Staggered child reveal: cards fade up in sequence once the section enters */
       .reveal :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard){opacity:0;filter:blur(4px);transform:translateY(18px);transition:opacity .58s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),filter .58s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),transform .58s var(--ease-editorial,cubic-bezier(.2,.65,.3,1))}
       .reveal.is-in :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard){opacity:1;filter:none;transform:none}
       .reveal.is-in :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard):nth-child(2){transition-delay:.08s}
@@ -1560,10 +1560,10 @@
       @media (prefers-reduced-motion:reduce){.reveal :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard){opacity:1;filter:none;transform:none;transition:none}}
       @media (prefers-reduced-motion: reduce){.reveal{opacity:1;filter:none;transform:none;transition:none}}
 
-      /* ---------- AKQA 2026 Editorial Design System Primitives ----------
+      /* ---------- Editorial design system primitives ----------
          1. Dual-Voice Split TitleBlock (.title-block-primary + .title-block-secondary)
          2. Inline Sentence-Embedded CTA (.sentence-cta + .sentence-cta-link + .sentence-cta-arrow)
-         3. Asymmetric 12-Column Swiss Grid (.akqa-grid-12, .col-span-7, .col-span-5, .col-span-4, .col-span-8)
+         3. Asymmetric 12-Column Swiss Grid (.ed-grid-12, .col-span-7, .col-span-5, .col-span-4, .col-span-8)
          4. Chronological Era Milestone Rail (.era-rail, .era-card, .era-head, .era-year, .era-line)
          5. Compact HorizontalCard Rows (.hcard-grid, .hcard, .hcard-media, .hcard-body) */
       .title-block-primary{font-family:var(--type-display);color:var(--ink);font-weight:600;letter-spacing:-.024em;display:block}
@@ -1576,14 +1576,14 @@
       .sentence-cta-arrow{display:inline-block;margin-inline-start:3px;font-style:normal;transition:transform .28s var(--ease-editorial)}
       .sentence-cta-link:hover .sentence-cta-arrow,.sentence-cta-link:focus-visible .sentence-cta-arrow{transform:translate(2px,2px)}
       .sentence-cta-link[target="_blank"]:hover .sentence-cta-arrow,.sentence-cta-link[target="_blank"]:focus-visible .sentence-cta-arrow{transform:translate(2px,-2px)}
-      .akqa-grid-12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,2.2vw,32px);width:100%;max-width:var(--max-wide);margin-inline:auto;text-align:start}
-      .akqa-col-7{grid-column:span 7}
-      .akqa-col-5{grid-column:span 5}
-      .akqa-col-4{grid-column:span 4}
-      .akqa-col-8{grid-column:span 8}
-      .akqa-col-6{grid-column:span 6}
-      .akqa-col-12{grid-column:span 12}
-      @media (max-width:959px){.akqa-col-7,.akqa-col-5,.akqa-col-4,.akqa-col-8,.akqa-col-6{grid-column:1 / -1}}
+      .ed-grid-12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(20px,2.2vw,32px);width:100%;max-width:var(--max-wide);margin-inline:auto;text-align:start}
+      .ed-col-7{grid-column:span 7}
+      .ed-col-5{grid-column:span 5}
+      .ed-col-4{grid-column:span 4}
+      .ed-col-8{grid-column:span 8}
+      .ed-col-6{grid-column:span 6}
+      .ed-col-12{grid-column:span 12}
+      @media (max-width:959px){.ed-col-7,.ed-col-5,.ed-col-4,.ed-col-8,.ed-col-6{grid-column:1 / -1}}
       hr.editorial-rule{border:0;border-top:1px solid var(--border);margin:clamp(28px,3.5vw,44px) auto;width:100%;max-width:var(--max-wide)}
       .era-rail{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin:32px auto 20px;max-width:var(--max-wide);text-align:start}
       @media (max-width:1080px){.era-rail{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -1665,9 +1665,9 @@
       .newsroom-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:32px}
       @media (max-width:980px){.newsroom-grid{grid-template-columns:repeat(2,1fr)}}
       @media (max-width:600px){.newsroom-grid{grid-template-columns:1fr}}
-      /* Papers — Apple Books style. No card wrappers. Each book sits on the
+      /* Papers — bookshelf style. No card wrappers. Each book sits on the
          page background with a soft drop shadow; title, meta and actions flow
-         beneath in clean Apple typography. */
+         beneath in clean sans typography. */
       .books-shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px;margin:0 0 64px;padding:8px 0}
       @media (max-width:960px){.books-shelf{grid-template-columns:1fr;gap:48px}}
       /* Horizontal item: small book cover on the left, content on the right. */
@@ -1700,7 +1700,7 @@
       .book-actions .pill{font-size:var(--fs-ui);padding:9px 16px}
       /* Research-notes carousel — tighter than the default newsroom grid.
          16:9 image (vs. 1:1), smaller body padding, smaller typography. Used
-         on /papers/ so the research notes feel like an Apple-style strip
+         on /papers/ so the research notes feel like an minimal strip
          beneath the featured publications, not a heavyweight grid. */
       /* Personal-Setup-style hero + theme cards used on /projects/.
          Centred hero with primary + ghost CTAs, then a three-card "what is
@@ -1732,7 +1732,7 @@
       .setup-card-cta{margin:0}
       .setup-card-link{color:var(--accent);font-weight:500;font-size:var(--fs-small)}
       .setup-card-link:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
-      /* Catalogue section headers on /projects/ — centred Apple style.
+      /* Catalogue section headers on /projects/ — centred style.
          Larger headline, more breathing room, no left-aligned underline.
          Cards inside the grid are forced to a uniform 3-up minmax so single
          and double-item sections don't collapse into one wide card. */
@@ -1747,7 +1747,7 @@
       /* Catalogue cards: shorter media area than the homepage's 1:1 — keeps
          the page rhythm consistent with the three theme cards above.
          Logos are contained on a white background; stock photos use cover. */
-      /* projects: catalogue product cards — Apple One style: app icon top-left,
+      /* projects: catalogue product cards — app-catalogue style: app icon top-left,
          name, description, "Learn more" link. Borderless, on the page bg. */
       .cat-grid{gap:clamp(30px,3vw,46px) clamp(24px,2.4vw,34px)}
       .cat-grid .newsroom-card{display:flex;flex-direction:column;align-items:flex-start;background:none;border:none;box-shadow:none;border-radius:0;padding:0;overflow:visible}
@@ -1766,11 +1766,11 @@
       .cat-grid .newsroom-more{margin:0}
       .cat-grid .newsroom-more a{color:var(--accent);font-size:var(--fs-small);text-decoration:none}
       .cat-grid .newsroom-more a:hover{text-decoration:underline;text-underline-offset:3px}
-      /* Apple One look = name + description + "Learn more" only; hide the
+      /* Catalogue look = name + description + "Learn more" only; hide the
          postbuild-injected GitHub stat badges + commit line in the catalogue. */
       .cat-grid .newsroom-card .gh-stats-row,.cat-grid .newsroom-card .gh-commit,.cat-grid .newsroom-card .newsroom-eyebrow{display:none}
       .cat-grid .newsroom-more{order:99;margin-top:2px}
-      /* story subpages (/projects-*): apple.com/government-style image hero */
+      /* story subpages (/projects-*): banner-led image hero */
       .story-hero{position:relative;width:100%;min-height:calc(100vh - var(--nav-h));min-height:calc(100svh - var(--nav-h));display:flex;align-items:center;justify-content:center;overflow:hidden;isolation:isolate;margin-block:0 clamp(36px,5vw,64px);background-color:#14161c}
       .story-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;animation:story-zoom 1.5s cubic-bezier(.2,.6,.2,1) both}
       /* The scrim keeps white text at AAA over the brightest photograph: the
@@ -1819,7 +1819,7 @@
       .story-why-list{list-style:none;padding:0;margin:0;display:grid;gap:14px}
       .story-why-list li{max-width:none !important;width:100%;font-size:var(--fs-body);line-height:1.55;color:var(--ink-soft);padding-inline-start:18px;position:relative}
       .story-why-list li::before{content:"";position:absolute;inset-inline-start:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
-      /* smooth load-in for hero title, subtitle, and story banner (apple.com/government style) */
+      /* smooth load-in for hero title, subtitle, and story banner (banner-led) */
       @keyframes ap-fade-up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
       .ap-hero h1{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) both}
       .ap-hero .sub{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) .08s both}
@@ -1831,7 +1831,7 @@
       .rotating-title{container-type:inline-size}.rotating-title-mask{display:block;clip-path:inset(0);height:1.25em;line-height:1.25em;text-align:center;font-size:min(1em, 9.8cqi)}
       .rotating-title-words{display:flex;flex-direction:column;animation:rotwords 11s cubic-bezier(.76,0,.24,1) infinite}
       .rotating-title-words>span{display:flex;align-items:center;justify-content:center;gap:.22em;height:1.25em;line-height:1.25em;white-space:nowrap;color:var(--accent)}
-      /* Apple-style app-icon tiles: vibrant per-word gradient squircle, white
+      /* minimal app-icon tiles: vibrant per-word gradient squircle, white
          glyph, depth shadow + top highlight, gentle breathing animation. */
       .rt-icon{display:inline-flex;align-items:center;justify-content:center;flex:none;width:1.02em;height:1.02em;border-radius:24%;color:#fff;position:relative;top:-.06em;box-shadow:inset 0 .03em .04em rgba(255,255,255,.55),inset 0 -.04em .06em rgba(0,0,0,.16);animation:rt-float 3.2s ease-in-out infinite}
       .rt-icon svg{width:56%;height:56%;filter:drop-shadow(0 .01em .02em rgba(0,0,0,.25))}
@@ -1851,7 +1851,7 @@
          a 320px viewport at --fs-h1. Below 360px step down one token. */
       @media (max-width:359px){.ap-hero h1.rotating-title{font-size:var(--fs-h2)}}
       .ap-hero-cta{max-width:none !important;width:100%;display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px 0 0}
-      /* projects: three areas as Apple-style image-top cards in a 3-up grid */
+      /* projects: three areas as minimal image-top cards in a 3-up grid */
       .areas-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(18px,2.4vw,28px);align-items:stretch}
       @media (max-width:900px){.areas-grid{grid-template-columns:1fr}}
       .area-card{display:flex;flex-direction:column;background:var(--card);border-radius:22px;overflow:hidden;box-shadow:0 1px 0 rgba(0,0,0,.06);transition:transform .25s ease,box-shadow .25s ease}
@@ -1951,7 +1951,7 @@
       main.content :is(.proof-rail,.story-cta,.about-brand-rail,.narrative-section,.topic-breadcrumb,details.about-identifiers){padding-inline:0}
       main.content > .wrap > .newsroom:first-child{margin-top:-16px}
 
-      /* ---------- Apple-Card-style feature sections (home page) ---------- */
+      /* ---------- Card-style feature sections (home page) ---------- */
       .feat{padding:clamp(64px,7vw,96px) var(--pad-x);text-align:center;position:relative;overflow:hidden;isolation:isolate}
       .feat.offer{padding:clamp(68px,7vw,108px) var(--pad-x);background:linear-gradient(180deg,var(--bg-alt) 0%,var(--bg) 100%);border-radius:40px 40px 0 0;margin-top:-18px;box-shadow:0 -12px 36px -24px rgba(0,0,0,.08)}
       .feat-with-bg .feat-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.55}
@@ -2080,7 +2080,7 @@
       .feat-latest-grid{margin-top:36px}
       .feat-cta-row{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:center;text-align:center;margin-top:32px}
 
-      /* "What's new" — Apple-Newsroom-style latest-entries list. The strip is
+      /* "What's new" — Newsroom-style latest-entries list. The strip is
          injected by build_changelog.py; without these rules the <ul> falls back
          to browser default disc bullets. Left-aligned rows in a centred column,
          hairline dividers, muted date over a prominent linked headline. */
@@ -2096,7 +2096,7 @@
       .whats-new-item a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
       @media (prefers-reduced-motion:reduce){.whats-new-item a{transition:none}.whats-new-item a:hover{padding-inline-start:6px}}
 
-      /* Apple-Mac-lineup-style project cards (home page open-source showcase) */
+      /* Lineup-style project cards (home page open-source showcase) */
       .proj-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:48px;text-align:start}
       @media (max-width:980px){.proj-grid{grid-template-columns:repeat(2,1fr)}}
       @media (max-width:600px){.proj-grid{grid-template-columns:1fr}}
@@ -2158,7 +2158,7 @@
 
       /* Brand logos row (used on About + home) */
       /* About page: identifiers and "Featured in" blocks. These build the
-         author entity on the open web — ORCID, working-group memberships and
+         author entity on the open web — public identifiers, memberships and
          third-party citations that lift the chances of a Knowledge Panel. */
       .author-ids{display:grid;grid-template-columns:max-content 1fr;gap:6px 24px;margin:8px 0 24px;font-size:var(--fs-small)}
       .author-ids dt{color:var(--ink-mute);font-weight:500}
@@ -2199,7 +2199,7 @@
          tile's 18px block padding left the image no height to render in. */
       @media (max-width:600px){.brands{gap:12px}.brand-logo{height:56px;padding:12px 14px}}
 
-      /* Static Site Generator auto-injected search widget. Apple-clean override:
+      /* Static Site Generator auto-injected search widget. Clean override:
          keep just the magnifier glyph as a discreet circular icon top-right. */
       /* Hide the floating Static Site Generator search button. Our nav has its own .ap-search
          which forwards clicks to this button via main.js. */

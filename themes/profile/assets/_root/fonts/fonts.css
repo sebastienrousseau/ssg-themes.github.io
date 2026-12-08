@@ -1,4 +1,8 @@
-/* SPDX-License-Identifier: OFL-1.1 — Inter, Newsreader, JetBrains Mono.
+/* SPDX-License-Identifier: MIT
+ *
+ * This stylesheet is MIT. The font files it loads (Inter, Newsreader,
+ * JetBrains Mono, Noto Sans Tamil, Noto Sans Telugu) are not: they are
+ * distributed under the SIL Open Font License 1.1.
  *
  * Self-hosted variable WOFF2 (latin + latin-ext subsets only). CJK / RTL /
  * Indic / Thai / Devanagari locales fall through to their native system
@@ -139,7 +143,7 @@
 }
 
 /* ──────────────────── Noto Sans Tamil / Telugu ─────────────────────
- * Self-hosted script-block subsets (Google Fonts, OFL-1.1). Unlike the
+ * Self-hosted script-block subsets (Google Fonts, SIL Open Font License 1.1). Unlike the
  * Latin families above, Tamil (U+0B80–0BFF) and Telugu (U+0C00–0C7F)
  * have NO reliable system-font coverage on bare Linux / the CI runner
  * (DejaVu, Liberation and the Latin webfonts don't carry these blocks),

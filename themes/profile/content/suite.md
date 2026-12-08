@@ -1,168 +1,179 @@
 ---
 
-# Front Matter (YAML)
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
 
-author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Aerial view of illuminated financial district at night"
-banner_height: ""
-banner_width: ""
-banner: "https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-1920.webp"
-cdn: "https://cloudcdn.pro/clients"
-changefreq: "weekly"
-charset: "UTF-8"
-cname: "sebastienrousseau.com"
-copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
-date: "Jul 16, 2026"
-description: "The enterprise AI banking and payment software suite from Sebastien Rousseau. Explore the ISO 20022 MCP Suite: validated tools that let AI agents build, check and explain payment messages on your own infrastructure."
-format-detection: "telephone=no"
-hreflang: "en"
-icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/icons/512x512.png"
-id: "https://example.com/sebastienrousseau/suite/"
-image_alt: "Black and White Portrait of Sebastien Rousseau"
-image_height: "162"
-image_width: "162"
-image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-keywords: "enterprise AI banking software, payment software suite, ISO 20022 MCP, MCP server, AI banking tools, payment message validation, banking AI agents, financial software suite"
-last_reviewed: "2026-07-16"
-language: "en-GB"
+title: "Open source"
+name: "Open source"
+subtitle: "Projects and their documentation."
+description: "The open-source hub: every project and its documentation."
 layout: "page"
+permalink: "https://example.com/suite/"
+url: "https://example.com/suite/"
+id: "https://example.com/suite/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "en-GB"
 locale: "en_GB"
-logo_alt: "Logo for Sebastien Rousseau"
+hreflang: "en"
+translation_key: "suite"
+keywords: "open source, projects"
+tags: "open source, projects"
+category: "Writing"
+type: "website"
+menu: "active"
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Abstract photograph of a glass building against a blue sky."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/maxim-hopman-fiXLQXAhCfk-1920.webp"
+banner_alt: "Abstract sample photograph."
+banner_width: "1920"
+banner_height: "1187"
+atom_link: "https://example.com/suite/rss.xml"
+item_guid: "https://example.com/suite/rss.xml"
+item_link: "https://example.com/suite/rss.xml"
+item_title: "Open source"
+item_description: "The open-source hub: every project and its documentation."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Open source"
+twitter_title: "Open source"
+twitter_description: "The open-source hub: every project and its documentation."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
+twitter_url: "https://example.com/suite/"
+author_website: "https://example.com/suite/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "button-browser.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "button-browser.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "button-browser.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "button-browser.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Occasional notes on writing, research and talks. No spam; unsubscribe at any time."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Personal site. Views are my own."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Alex Morgan is a fictional independent researcher and writer. This profile is sample content for the Profile theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Writing, research, talks and projects by Alex Morgan, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Sample content under the MIT licence."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
 logo_height: "44"
 logo_width: "44"
-logo: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-menu: ""
 measurementID: "G-XXXXXXXXXX"
-name: "Enterprise AI Banking & Payment Software Suite"
-permalink: "https://example.com/sebastienrousseau/suite/"
 rating: "general"
 referrer: "no-referrer"
-revisit-after: "7 days"
+revisit-after: "30 days"
 robots: "index, follow"
-short_name: "sebastienrousseau"
-subtitle: "One suite. Every rail. AI-ready payment software that runs on your own infrastructure."
-tags: "Enterprise AI, Banking Software, Payment Software, ISO 20022, MCP, AI Agents, Financial Technology, Open Source"
+short_name: "Profile"
 theme-color: "0, 67, 165"
-title: "Enterprise AI Banking & Payment Software Suite"
-url: "https://example.com/sebastienrousseau/suite/"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-
-# RSS - The RSS feed front matter (YAML).
-atom_link: "https://example.com/rss.xml"
-category: "Technology"
-docs: https://validator.w3.org/feed/docs/rss2.html
-generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: RSS feed for the site
-item_guid: "https://example.com/rss.xml"
-item_link: "https://example.com/rss.xml"
-item_pub_date: "Thu, 16 Jul 2026 06:06:06 +0000"
-item_title: "Enterprise AI Banking & Payment Software Suite"
-last_build_date: "Thu, 16 Jul 2026 06:06:06 +0000"
-managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-pub_date: "Thu, 16 Jul 2026 06:06:06 +0000"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
 ttl: "60"
-type: "website"
-webmaster: "contact@sebastienrousseau.com"
-
-# Apple - The Apple front matter (YAML).
 apple_mobile_web_app_orientations: "portrait"
 apple_touch_icon_sizes: "192x192"
 apple-mobile-web-app-capable: "yes"
 apple-mobile-web-app-status-bar-inset: "black"
 apple-mobile-web-app-status-bar-style: "black-translucent"
-apple-mobile-web-app-title: "Enterprise AI Banking & Payment Software Suite"
 apple-touch-fullscreen: "yes"
-
-# MS Application - The MS Application front matter (YAML).
-
 msapplication-navbutton-color: "0, 67, 165"
-
-# Twitter Card - The Twitter Card front matter (YAML).
-
 twitter_card: "summary_large_image"
-twitter_creator: "@wwdseb"
-twitter_description: "Enterprise AI banking and payment software. Explore the ISO 20022 MCP Suite and the products built around it."
-twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-twitter_image_alt: "Logo of Sebastien Rousseau"
-twitter_site: "@wwdseb"
-twitter_title: "Enterprise AI Banking & Payment Software Suite"
-twitter_url: "https://example.com/suite"
-
-# Humans.txt - The Humans.txt front matter (YAML).
-author_website: "https://example.com/suite"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
 thanks: "Thanks for reading!"
-site_last_updated: "2024-03-08"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
-site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
+site_components: "Static Site Generator, Profile theme"
 site_software: "Static Site Generator, Rust"
-translation_key: "suite"
-
 ---
 
-
 <section class="newsroom suite-hub">
-
-<header class="newsroom-section-head"><p class="newsroom-kicker">THE SUITE</p><h2>Software for the future of finance.</h2></header>
-
-<div class="books-shelf">
-
-<article class="book book-no-cover">
-<div class="book-body">
-<p class="book-eyebrow">FLAGSHIP · MCP SERVERS</p>
-<h2 class="book-title"><a href="/iso20022-mcp/index.html" title="ISO 20022 MCP Suite">ISO 20022 MCP Suite</a></h2>
-<p class="book-meta">The open ISO 20022 layer for AI agents.</p>
-<p class="book-meta book-meta-faint">Apache-2.0 &middot; Runs locally &middot; No signup</p>
-<p class="book-excerpt">Ask for a payment message. Get one that validates. The ISO 20022 MCP Suite gives AI agents a catalogue of tested tools for building, validating and explaining ISO 20022 payment messages. Offline, on your own infrastructure, with nothing leaving your network.</p>
-<p class="book-actions"><a class="pill primary no-chev" href="/iso20022-mcp/index.html" title="Explore the ISO 20022 MCP Suite">Explore the suite</a> <a class="pill ghost no-chev" href="/iso20022-mcp-docs/index.html" title="ISO 20022 MCP Suite documentation">Documentation</a> <a class="pill ghost no-chev" href="/iso20022-mcp-reference/index.html" title="ISO 20022 MCP Suite tool reference">Reference</a> <a class="pill ghost no-chev" href="/iso20022-mcp-recipes/index.html" title="ISO 20022 MCP Suite recipes">Recipes</a></p>
-</div>
-</article>
-
-</div>
-
-<header class="newsroom-section-head"><p class="newsroom-kicker">WHY IT WORKS</p><h2>Built like infrastructure. Shipped like a product.</h2></header>
-
+<header class="newsroom-section-head"><p class="newsroom-kicker">HUB</p><h2>Open-source work</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">
-
 <article class="newsroom-card">
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">SOVEREIGN BY DESIGN</span>
-<h3>Your data never leaves.</h3>
-<p class="newsroom-excerpt">Every tool in the suite runs on your own hardware. No sandbox accounts, no API keys, no data residency questions. Install it, point your agent at it, and keep everything inside your network.</p>
+<span class="newsroom-eyebrow">Toolkit</span>
+<h3><a href="/toolkit/index.html">Example Toolkit</a></h3>
+<p class="newsroom-excerpt">The sample product and its pages.</p>
 </div>
 </article>
-
 <article class="newsroom-card">
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">STANDARDS FIRST</span>
-<h3>Validated against the schemas banks trust.</h3>
-<p class="newsroom-excerpt">Messages are checked against the official ISO 20022 XSD schemas, offline. What passes here is what passes on the rails.</p>
+<span class="newsroom-eyebrow">Docs</span>
+<h3><a href="/toolkit-docs/index.html">Documentation</a></h3>
+<p class="newsroom-excerpt">Getting started.</p>
 </div>
 </article>
-
 <article class="newsroom-card">
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">PROVEN IN PUBLIC</span>
-<h3>Open source, open evidence.</h3>
-<p class="newsroom-excerpt">Apache-2.0 licensed and documented in the open. See the <a href="/case-studies/index.html" title="AI banking and ISO 20022 case studies">case studies</a> for the evidence and the <a href="/research/index.html" title="ISO 20022 research and white papers">research</a> behind the design decisions.</p>
+<span class="newsroom-eyebrow">Reference</span>
+<h3><a href="/toolkit-reference/index.html">API reference</a></h3>
+<p class="newsroom-excerpt">Every command.</p>
 </div>
 </article>
-
-</div>
-
-<header class="newsroom-section-head"><p class="newsroom-kicker">WHAT IS NEXT</p><h2>Room for what comes next.</h2></header>
-
-<div class="newsroom-grid newsroom-grid-tight">
-
 <article class="newsroom-card">
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">IN THE LAB</span>
-<h3>More products are on the way.</h3>
-<p class="newsroom-excerpt">The suite is built to grow: post-quantum key tooling, treasury automation and statement intelligence are all under active development as open source today. Follow the <a href="/projects/index.html" title="Open source projects">projects catalogue</a> to watch them mature into products.</p>
+<span class="newsroom-eyebrow">Recipes</span>
+<h3><a href="/toolkit-recipes/index.html">Recipes</a></h3>
+<p class="newsroom-excerpt">Short examples.</p>
 </div>
 </article>
-
+<article class="newsroom-card">
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Catalogue</span>
+<h3><a href="/projects/index.html">All projects</a></h3>
+<p class="newsroom-excerpt">Every project in one place.</p>
 </div>
-
+</article>
+</div>
 </section>

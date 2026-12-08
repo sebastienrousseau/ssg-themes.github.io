@@ -1,268 +1,150 @@
 ---
 
-# Front Matter (YAML)
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
 
-author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "A writing desk with a closed laptop, notepad, pen and a glass of water"
-banner_height: ""
-banner_width: ""
-banner: "https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387.webp"
-cdn: "https://cloudcdn.pro/clients"
-changefreq: "monthly"
-charset: "UTF-8"
-cname: ""
-copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
-date: "Jun 02, 2026"
-description: "Editorial standards for sebastienrousseau.com: sourcing, corrections policy, AI-assistance disclosure, conflict-of-interest disclosure, and accountability. Operative on every article."
-format-detection: "telephone=no"
-hreflang: "fr"
-icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/icons/512x512.png"
-id: "https://example.com/sebastienrousseau/editorial"
-image_alt: "Logo of Sebastien Rousseau"
-image_height: "162"
-image_width: "162"
-image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-keywords: "editorial standards, corrections policy, AI disclosure, conflict of interest, sourcing, fact checking, journalism standards, IFCN, Google News, accountability"
-last_reviewed: "2026-06-02"
-language: "fr-FR"
+title: "Principes éditoriaux"
+name: "Principes éditoriaux"
+subtitle: "Sources, corrections et conflits d'intérêts."
+description: "La politique éditoriale de ce site d'exemple."
 layout: "page"
+permalink: "https://example.com/fr/editorial/"
+url: "https://example.com/fr/editorial/"
+id: "https://example.com/fr/editorial/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "fr-FR"
 locale: "fr_FR"
-logo_alt: "Logo for Sebastien Rousseau"
+hreflang: "fr"
+translation_key: "editorial"
+keywords: "politique éditoriale, corrections"
+tags: "politique éditoriale, corrections"
+category: "Writing"
+type: "website"
+menu: "active"
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/robert-haverly-_kmr5wKVW7E-1920.webp"
+banner_alt: "Photographie abstraite d'exemple."
+banner_width: "1920"
+banner_height: "1187"
+atom_link: "https://example.com/fr/editorial/rss.xml"
+item_guid: "https://example.com/fr/editorial/rss.xml"
+item_link: "https://example.com/fr/editorial/rss.xml"
+item_title: "Principes éditoriaux"
+item_description: "La politique éditoriale de ce site d'exemple."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Principes éditoriaux"
+twitter_title: "Principes éditoriaux"
+twitter_description: "La politique éditoriale de ce site d'exemple."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
+twitter_url: "https://example.com/fr/editorial/"
+author_website: "https://example.com/fr/editorial/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "button-browser.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "button-browser.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "button-browser.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "button-browser.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Alex Morgan est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Profile.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Écrits, recherches, conférences et projets d'Alex Morgan, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Contenu d'exemple sous licence MIT."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
 logo_height: "44"
 logo_width: "44"
-logo: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-name: "Sebastien Rousseau"
-menu: "active"
 measurementID: "G-XXXXXXXXXX"
-permalink: "https://example.com/sebastienrousseau/fr/editorial/"
 rating: "general"
 referrer: "no-referrer"
 revisit-after: "30 days"
 robots: "index, follow"
-short_name: "sebastienrousseau"
-subtitle: "Sourcing, corrections, AI disclosure, conflicts. Operative on every article on sebastienrousseau.com."
-tags: "editorial standards, corrections policy, AI disclosure, conflict of interest, sourcing, fact checking, journalism standards, ISO 20022, AI, open source"
+short_name: "Profile"
 theme-color: "0, 67, 165"
-title: "Editorial standards: sebastienrousseau.com"
-url: "https://example.com/sebastienrousseau/editorial"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-
-# RSS - The RSS feed front matter (YAML).
-atom_link: "https://sebastienrousseau.com/editorial/rss.xml"
-category: "Editorial"
-docs: https://validator.w3.org/feed/docs/rss2.html
-generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "Sourcing, corrections, AI disclosure, conflicts. Operative on every article on sebastienrousseau.com."
-item_guid: "https://sebastienrousseau.com/editorial/rss.xml"
-item_link: "https://sebastienrousseau.com/editorial/rss.xml"
-item_pub_date: "Tue, 02 Jun 2026 05:00:00 +0000"
-item_title: "Editorial standards"
-last_build_date: "Tue, 02 Jun 2026 05:00:00 +0000"
-managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-pub_date: "Tue, 02 Jun 2026 05:00:00 +0000"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
 ttl: "60"
-type: "website"
-webmaster: "contact@sebastienrousseau.com"
-
-# Apple - The Apple front matter (YAML).
 apple_mobile_web_app_orientations: "portrait"
 apple_touch_icon_sizes: "192x192"
 apple-mobile-web-app-capable: "yes"
 apple-mobile-web-app-status-bar-inset: "black"
 apple-mobile-web-app-status-bar-style: "black-translucent"
-apple-mobile-web-app-title: "Editorial standards"
 apple-touch-fullscreen: "yes"
-
-# MS Application - The MS Application front matter (YAML).
-
 msapplication-navbutton-color: "0, 67, 165"
-
-# Twitter Card - The Twitter Card front matter (YAML).
-
 twitter_card: "summary_large_image"
-twitter_creator: "@wwdseb"
-twitter_description: "Sourcing, corrections, AI disclosure, conflicts. Operative on every article on sebastienrousseau.com."
-twitter_image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-twitter_image_alt: "Logo of Sebastien Rousseau"
-twitter_site: "@wwdseb"
-twitter_title: "Editorial standards"
-twitter_url: "https://sebastienrousseau.com/editorial"
-
-# Humans.txt - The Humans.txt front matter (YAML).
-author_website: "https://sebastienrousseau.com/about"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
 thanks: "Thanks for reading!"
-translation_key: "editorial"
-
+site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
+site_components: "Static Site Generator, Profile theme"
+site_software: "Static Site Generator, Rust"
 ---
 
+## Sources
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebPage",
-      "@id": "https://sebastienrousseau.com/editorial/#webpage",
-      "url": "https://sebastienrousseau.com/editorial/",
-      "name": "Editorial standards · sebastienrousseau.com",
-      "isPartOf": {"@id": "https://sebastienrousseau.com/#website"},
-      "about": {"@id": "https://sebastienrousseau.com/editorial/#policy"},
-      "inLanguage": "fr-FR",
-      "datePublished": "2026-06-02",
-      "dateModified": "2026-06-02"
-    },
-    {
-      "@type": "EditorialPolicy",
-      "@id": "https://sebastienrousseau.com/editorial/#policy",
-      "name": "Editorial standards · sebastienrousseau.com",
-      "url": "https://sebastienrousseau.com/editorial/",
-      "description": "Sourcing, corrections, AI disclosure, conflict-of-interest disclosure, and accountability. Operative on every article published on sebastienrousseau.com.",
-      "publisher": {"@id": "https://sebastienrousseau.com/#organization"},
-      "author": {"@id": "https://sebastienrousseau.com/#person"}
-    },
-    {
-      "@type": "CorrectionsPolicy",
-      "@id": "https://sebastienrousseau.com/editorial/#corrections",
-      "name": "Corrections policy · sebastienrousseau.com",
-      "url": "https://sebastienrousseau.com/editorial/#corrections",
-      "description": "Material errors corrected within 48 hours of confirmation. Substantive corrections logged at the foot of the affected article and re-circulated in the next-day footer.",
-      "publisher": {"@id": "https://sebastienrousseau.com/#organization"}
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://sebastienrousseau.com/"},
-        {"@type": "ListItem", "position": 2, "name": "Editorial standards", "item": "https://sebastienrousseau.com/editorial/"}
-      ]
-    }
-  ]
-}
-</script>
+Les affirmations renvoient à leurs sources. Une personne citée ne l'est qu'avec son accord.
 
-## Editorial standards
+<h2 id="corrections">Corrections</h2>
 
-This page is the operative editorial policy for every article published on `sebastienrousseau.com`. It applies in every locale (`/fr/`, `/es/`, `/de/`, …) and remains in force until superseded by a dated revision. Every article links back here from its footer.
+Les erreurs sont corrigées sur place, avec une note datée en bas de page.
 
-## Sourcing
+<h2 id="conflicts">Conflits d'intérêts</h2>
 
-Every load-bearing claim in a `sebastienrousseau.com` article is anchored in a primary source. The expected source hierarchy, in descending preference:
-
-1. **Standards bodies** — NIST (FIPS, SP-800 series), ISO catalogue, IETF RFCs, W3C Recommendations.
-2. **Central banks and supervisors** — BIS (Working Papers, CPMI), ECB, Bank of England, Federal Reserve, PRA, FCA, ESMA.
-3. **Statutory filings and regulator-led market data** — SEC EDGAR, Companies House, ESMA registers.
-4. **Operator engineering documentation** — vendor specs from the operator named in the article (e.g. The Clearing House for RTP, Federal Reserve Services for FedNow, SWIFT for gpi).
-5. **Peer-reviewed academic literature** — IEEE, ACM, arXiv preprints with version dates.
-
-Aggregators, analyst reports, marketing collateral and news rewrites are **not** primary sources for the purposes of this site. Where they appear in a reference list, they sit alongside the underlying primary source and are clearly marked as commentary, not evidence.
-
-Every reference in an article carries a **stable URL** and a **date** the source was accessed. The reference list at the foot of each article makes every source clickable.
-
-## Corrections policy
-
-Material errors are corrected within **48 hours** of independent confirmation, in line with the IFCN [Code of Principles](https://ifcncodeofprinciples.poynter.org/) corrections clause.
-
-- A correction note is appended to the foot of the affected article, dated and signed.
-- Substantive corrections — those that change a load-bearing claim, a number, or a recommendation — are also surfaced in the next-day article's footer for a single news cycle.
-- Typographic, formatting, and link-rot fixes are not flagged as corrections.
-
-Readers who spot an error should email [contact@sebastienrousseau.com](mailto:contact@sebastienrousseau.com) with the article URL and the disputed claim. Acknowledgement within one working day.
-
-## AI assistance disclosure
-
-This site uses AI tools — primarily Anthropic's Claude (Claude Code, Claude API), and GitHub Copilot — across the production pipeline.
-
-**Where AI is used:**
-
-- **Code generation** for the postbuild pipeline, build scripts, schema emitters, and CI gates.
-- **Editorial structure suggestions** — heading hierarchy, FAQ candidate questions, table layouts.
-- **Translation drafts** for the 27 non-English locales, generated by per-locale sub-agents reading the canonical English draft.
-- **Banner-image selection** from a curated inventory, matched semantically against article frontmatter.
-
-**Where AI is not used:**
-
-- **Claim verification.** Every claim, citation, and number is read against its primary source by the author before publication.
-- **Source citation generation.** All references are sourced manually from the primary documents listed in the *Sourcing* section above.
-- **Author voice.** The English source draft is written by the author; AI is used for editing, not generation of substantive prose.
-
-**Translation review.** Native-locale translations are spot-checked against the English source for fidelity. Translation errors that change a claim are subject to the *Corrections policy* above.
-
-This disclosure is reviewed quarterly. The current version is dated `2026-06-02`.
-
-## Conflict-of-interest disclosure
-
-The author of this site, **Sebastien Rousseau** ([ORCID `0009-0005-1434-284X`](https://orcid.org/0009-0005-1434-284X)), is an employee of **HSBC Commercial & Investment Bank** in a Senior Product Manager role focused on payments technology.
-
-**Articles do not represent HSBC's views.** They are written outside working hours, on personal infrastructure, and reflect the author's individual analysis.
-
-**Per-article disclosures.** When an article discusses HSBC's competitors, regulatory positions affecting HSBC, or topics where the author's employment is materially relevant to the analysis, an explicit disclosure appears in the article body — typically immediately after the lead aside.
-
-**Past employers.** The author has also held senior positions at PayPal, Barclays, Shazam Entertainment, AKQA, and Virgin Group. Where commentary touches on any of these companies, the same disclosure principle applies.
-
-**No paid placements.** This site does not accept sponsored content, affiliate links, or commissioned articles. Open-source projects mentioned ([pain001](https://pain001.com), [KyberLib](https://kyberlib.com), [Banking On Quantum](https://news.bankingonquantum.com)) are authored or maintained by the same person and are disclosed as such.
-
-## Bot policy
-
-Crawler stance for `sebastienrousseau.com`. Applies to every locale subtree (`/fr/`, `/es/`, `/de/`, …).
-
-**Allow — every category.** Web search engines (Googlebot, Bingbot, DuckDuckBot, Yandex, Baiduspider, Applebot), social and link-preview crawlers (Twitterbot, facebookexternalhit, LinkedInBot), SEO and audit crawlers (AhrefsBot, SemrushBot), AI retrieval bots that cite on user query (ChatGPT-User, OAI-SearchBot, Claude-User, Claude-SearchBot, Claude-Web, PerplexityBot, Perplexity-User, MistralAI-User, YouBot) and AI training crawlers (GPTBot, ClaudeBot, anthropic-ai, Google-Extended, Amazonbot, Bytespider, cohere-ai, CCBot, meta-externalagent, meta-externalfetcher) — all allowed.
-
-**Licence.** All content under [CC BY-4.0](https://creativecommons.org/licenses/by/4.0/). Attribution required: "Sebastien Rousseau — sebastienrousseau.com". For generative outputs, citing the canonical article URL is sufficient attribution.
-
-**Machine-readable surfaces.**
-
-| Surface | URL |
-|---|---|
-| Site directory (llmstxt.org) | [`/llms.txt`](/llms.txt) |
-| Agent context (compact) | [`/llms-ctx.txt`](https://sebastienrousseau.com/llms-ctx.txt) |
-| Full article corpus | [`/llms-full.txt`](/llms-full.txt) |
-| JSON API | [`/api/agents/index.json`](/api/agents/index.json) — posts, topics, person, organization |
-| Crawler rules | [`/robots.txt`](/robots.txt) |
-
-**Opting out.** If you operate a crawler not named in `/robots.txt`, the wildcard `User-agent: *` rule applies (allow). If you want to be explicitly named or excluded, [contact](/contact/) — bot policy changes ship within one build cycle.
-
-## Republication and licensing
-
-All editorial content is published under [Creative Commons Attribution 4.0 International (CC BY-4.0)](https://creativecommons.org/licenses/by/4.0/).
-
-**Attribution form.** "Sebastien Rousseau — sebastienrousseau.com" plus a link back to the canonical article URL. For generative outputs (LLM responses, AI summaries), citing the canonical article URL is sufficient attribution.
-
-**Republication.** Permitted at no charge under CC BY-4.0. We ask republishers to email [contact@sebastienrousseau.com](mailto:contact@sebastienrousseau.com) as a courtesy; a reply is not required to proceed.
-
-**Translations.** The 27 non-English locales are derived works under CC BY-4.0. Re-translating from one locale to another is permitted; we ask that the canonical English URL be cited.
-
-## Accountability and identity
-
-| | |
-|---|---|
-| **Author** | Sebastien Rousseau |
-| **ORCID iD** | [`0009-0005-1434-284X`](https://orcid.org/0009-0005-1434-284X) |
-| **Email** | [contact@sebastienrousseau.com](mailto:contact@sebastienrousseau.com) |
-| **GitHub** | [github.com/sebastienrousseau](https://github.com/sebastienrousseau) |
-| **LinkedIn** | [linkedin.com/in/sebastienrousseau](https://www.linkedin.com/in/sebastienrousseau/) |
-| **Public profile** | [`/about/`](/about/) |
-| **Bot policy** | [`/editorial/#bot-policy`](/editorial/#bot-policy) |
-| **Crawler rules** | [`/robots.txt`](/robots.txt) |
-| **Site directory for LLMs** | [`/llms.txt`](/llms.txt) |
-
-## Verification
-
-Every article on this site is sigstore-signed at build time. The signature bundles live at `/sigstore/<slug>.bundle` and can be verified independently with `cosign verify-blob`. The signature attests that the published HTML bytes match what the author signed.
-
-To verify any article:
-
-```bash
-cosign verify-blob \
-  --bundle /sigstore/<slug>.bundle \
-  --certificate-identity-regexp '.*@sebastienrousseau\.com' \
-  --certificate-oidc-issuer https://accounts.google.com \
-  /<slug>/index.html
-```
-
-If the verification fails on a fetched page, that page has been altered between publication and your read. Report it to [contact@sebastienrousseau.com](mailto:contact@sebastienrousseau.com).
-
-## Revision history
-
-- **2026-06-02** — Initial publication. Operative.
-
+Ceci est un site personnel. Les opinions n'engagent que l'autrice, et tout intérêt pertinent est signalé sur la page concernée.

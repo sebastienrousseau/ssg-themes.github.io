@@ -1,134 +1,150 @@
 ---
 
-# Front Matter (YAML)
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
 
-author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Canary wharf passage"
-banner_height: "398"
-banner_width: "1440"
-banner: "https://cloudcdn.pro/stocks/images/jez-timms-4xLteCXh6X0.webp"
-cdn: "https://cloudcdn.pro/clients"
-changefreq: "weekly"
-charset: "UTF-8"
-cname: "sebastienrousseau.com"
-copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
-date: "Oct 01, 2023"
-description: "This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Website"
-format-detection: "telephone=no"
-form-id: "your-formspree-id"
-hreflang: "en"
-icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/icons/512x512.png"
-id: "https://example.com/sebastienrousseau/privacy/"
-image_alt: "Black and White Portrait of Sebastien Rousseau"
-image_height: "162"
-image_width: "162"
-image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-keywords: "Privacy Statement, personal data protection, no cookies policy, no personal information collection, use of Google Analytics, use of Microsoft Clarity, user behaviour analytics, website traffic monitoring, user data rights, privacy policy updates."
-last_reviewed: "2026-05-14"
-language: "en-GB"
+title: "Privacy"
+name: "Privacy"
+subtitle: "Your privacy matters."
+description: "The privacy notice of this sample site."
 layout: "link"
+permalink: "https://example.com/privacy/"
+url: "https://example.com/privacy/"
+id: "https://example.com/privacy/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "en-GB"
 locale: "en_GB"
-logo_alt: "Logo for Sebastien Rousseau"
-logo_height: "44"
-logo_width: "44"
-logo: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
+hreflang: "en"
+translation_key: "privacy"
+keywords: "privacy, cookies"
+tags: "privacy, cookies"
+category: "Writing"
+type: "website"
 menu: "active"
-measurementID: "G-XXXXXXXXXX"
-name: "Sebastien Rousseau"
-permalink: "https://example.com/sebastienrousseau/privacy/"
-rating: "general"
-referrer: "no-referrer"
-revisit-after: "7 days"
-robots: "index, follow"
-short_name: "sebastienrousseau"
-subtitle: "Your privacy is important to us."
-tags: "privacy, personal data, tracking tools, Google Analytics, Microsoft Clarity, user behaviour analytics, mouse movements, clicks, scrolls, rights, contact"
-theme-color: "0, 67, 165"
-title: "Privacy Statement, How Your Data Is Collected & Used"
-url: "https://example.com/sebastienrousseau/privacy/"
-viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-
-# RSS - The RSS feed front matter (YAML).
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Abstract photograph of a glass building against a blue sky."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q-1920.webp"
+banner_alt: "Abstract sample photograph."
+banner_width: "1920"
+banner_height: "1187"
 atom_link: "https://example.com/privacy/rss.xml"
-category: "Technology"
-docs: https://validator.w3.org/feed/docs/rss2.html
-generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: RSS feed for the site
 item_guid: "https://example.com/privacy/rss.xml"
 item_link: "https://example.com/privacy/rss.xml"
-item_pub_date: "Sun, 01 Oct 2023 06:06:06 +0000"
-item_title: "RSS"
-last_build_date: "Sun, 01 Oct 2023 06:06:06 +0000"
-managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-pub_date: "Sun, 01 Oct 2023 06:06:06 +0000"
+item_title: "Privacy"
+item_description: "The privacy notice of this sample site."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Privacy"
+twitter_title: "Privacy"
+twitter_description: "The privacy notice of this sample site."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
+twitter_url: "https://example.com/privacy/"
+author_website: "https://example.com/privacy/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "button-browser.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "button-browser.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "button-browser.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "button-browser.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Occasional notes on writing, research and talks. No spam; unsubscribe at any time."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Personal site. Views are my own."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Alex Morgan is a fictional independent researcher and writer. This profile is sample content for the Profile theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Writing, research, talks and projects by Alex Morgan, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Sample content under the MIT licence."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
+logo_height: "44"
+logo_width: "44"
+measurementID: "G-XXXXXXXXXX"
+rating: "general"
+referrer: "no-referrer"
+revisit-after: "30 days"
+robots: "index, follow"
+short_name: "Profile"
+theme-color: "0, 67, 165"
+viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
 ttl: "60"
-type: "website"
-webmaster: "contact@sebastienrousseau.com"
-
-# Apple - The Apple front matter (YAML).
 apple_mobile_web_app_orientations: "portrait"
 apple_touch_icon_sizes: "192x192"
 apple-mobile-web-app-capable: "yes"
 apple-mobile-web-app-status-bar-inset: "black"
 apple-mobile-web-app-status-bar-style: "black-translucent"
-apple-mobile-web-app-title: "Privacy Statement: How We Use Your Data"
 apple-touch-fullscreen: "yes"
-
-# MS Application - The MS Application front matter (YAML).
-
 msapplication-navbutton-color: "0, 67, 165"
-
-# Twitter Card - The Twitter Card front matter (YAML).
-
 twitter_card: "summary_large_image"
-twitter_creator: "@wwdseb"
-twitter_description: "This page informs you of our policies regarding the collection, use, and disclosure of personal data when you use our Website"
-twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-twitter_image_alt: "Logo of Sebastien Rousseau"
-twitter_site: "@wwdseb"
-twitter_title: "Privacy Statement: How We Use Your Data"
-twitter_url: "https://example.com/privacy"
-
-# Humans.txt - The Humans.txt front matter (YAML).
-author_website: "https://example.com/privacy"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
 thanks: "Thanks for reading!"
-site_last_updated: "2023-07-05"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
-site_components: "Sebastien Rousseau, Sebastien Rousseau Builder, Sebastien Rousseau CLI, Sebastien Rousseau Templates, Sebastien Rousseau Themes"
+site_components: "Static Site Generator, Profile theme"
 site_software: "Static Site Generator, Rust"
-translation_key: "privacy"
-
 ---
 
-## Information Collection and Use
+## What is collected
 
-We do not directly collect any personal data from you while you navigate our website. We do not use cookies for logic or save any personal information from a user.
+This sample site sets no cookies and loads no trackers. A message sent through the contact form is used only to answer it.
 
-## Use of Tracking Tools
+## Embedded players
 
-We use two third-party services to monitor and analyze web traffic: Google Analytics and Microsoft Clarity.
+The playlist layout can load a third-party player when you press play. Until then, nothing is requested from that service.
 
-### Google Analytics
+## Questions
 
-Google Analytics is a web analytics service offered by Google that tracks and Papers website traffic. Google uses the data collected to track and monitor the use of our Website. This data is shared with other Google services. For more information on the privacy practices of Google, please visit the Google Privacy & Terms web page: [Google Privacy & Terms ⧉](https://policies.google.com/privacy)
-
-### Microsoft Clarity
-
-Microsoft Clarity is a user behavior analytics tool that helps us understand how users interact with our website. The data collected includes information such as mouse movements, clicks, and scrolls. For more information on the privacy practices of Microsoft, please visit the Microsoft Privacy Statement web page: [Microsoft Privacy Statement ⧉](https://privacy.microsoft.com/en-us/privacystatement)
-
-## Your Rights
-
-Depending on where you reside, you may have certain rights with respect to your personal data, such as the right to request access, correction, or deletion of your data, or to object to our use of your data.
-
-## Changes to This Privacy Policy
-
-We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page.
-
-We advise you to review this Privacy Policy periodically for any changes. Changes to this Privacy Policy are effective when they are posted on this page.
-
-## Contact Us
-
-If you have any questions about this Privacy Policy, please
-[contact us](/contact/index.html).
+Write to hello@example.com.

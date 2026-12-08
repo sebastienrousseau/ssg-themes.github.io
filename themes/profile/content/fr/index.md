@@ -1,289 +1,268 @@
 ---
 
-# Front Matter (YAML)
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
 
-author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Turned off laptop computer on top of brown wooden table"
-banner_height: "571"
-banner_width: "1425"
-banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc.webp"
-changefreq: "weekly"
-charset: "UTF-8"
-cdn: "https://cloudcdn.pro/clients"
-cname: "sebastienrousseau.com"
-copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
-date: "Apr 01, 2024"
-description: "AI, banking and payments expert. Senior payments leader. Applied AI, ISO 20022 migration, wholesale payments and post-quantum cryptography."
-format-detection: "telephone=no"
-hreflang: "fr"
-icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/icons/512x512.png"
-id: "https://example.com/sebastienrousseau/"
-image_alt: "Black and White Portrait of Sebastien Rousseau"
-image_height: "162"
-image_width: "162"
-image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-keywords: "banking, financial services, artificial intelligence, post-quantum cryptography, blockchain technology, transformation, innovation, technology, future, Sebastien Rousseau"
-last_reviewed: "2026-05-14"
-language: "fr-FR"
+title: "Alex Morgan : écrits, recherches et conférences"
+name: "Alex Morgan"
+subtitle: "Chercheuse et autrice indépendante. Le logiciel, les normes et l'art de les expliquer."
+description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
 layout: "index"
+permalink: "https://example.com/fr/"
+url: "https://example.com/fr/"
+id: "https://example.com/fr/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "fr-FR"
 locale: "fr_FR"
-logo_alt: "Logo for Sebastien Rousseau"
+hreflang: "fr"
+translation_key: "index"
+keywords: "profil, écriture, recherche, conférences, projets"
+tags: "profil, écriture, recherche, conférences, projets"
+category: "Writing"
+type: "website"
+menu: "active"
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-1920.webp"
+banner_alt: "Photographie abstraite d'exemple."
+banner_width: "1920"
+banner_height: "1187"
+hero_credentials: "<a href=\"/fr/a-propos/index.html\">Chercheuse et autrice indépendante</a> · <a href=\"/fr/recherche/index.html\">Autrice de publications d'exemple</a> · Intervenante lors d'<a href=\"/fr/speaking/index.html\">événements communautaires</a>"
+hero_headline: "Des notes sur le logiciel, les normes et l'art de les mettre par écrit."
+hero_sub: "Écrits, recherches, conférences et projets d'une seule personne, au même endroit."
+hero_clock_caption: "Heure locale · Horloge d'exemple"
+promo_banner_title: "Une question sur une conférence, une publication ou un projet ?"
+promo_banner_sub: "Écrivez une courte note avec un peu de contexte. La réponse arrive en général sous quelques jours ouvrés."
+promo_secondary_label: "Lettre d'information"
+promo_banner_alt: "Un bureau moderne avec de grands écrans."
+promo_secondary_url: "https://example.com/newsletter"
+ai_summary_query: ""
+promo_banner: "https://cloudcdn.pro/stocks/images/modern-corporate-office-with-technological-displays-1920.webp"
+promo_banner_height: "1597"
+promo_banner_width: "2850"
+promo_banner_url: "https://example.com/"
+atom_link: "https://example.com/fr/rss.xml"
+item_guid: "https://example.com/fr/rss.xml"
+item_link: "https://example.com/fr/rss.xml"
+item_title: "Alex Morgan : écrits, recherches et conférences"
+item_description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Alex Morgan : écrits, recherches et conférences"
+twitter_title: "Alex Morgan : écrits, recherches et conférences"
+twitter_description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
+twitter_url: "https://example.com/fr/"
+author_website: "https://example.com/fr/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "button-browser.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "button-browser.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "button-browser.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "button-browser.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Alex Morgan est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Profile.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Écrits, recherches, conférences et projets d'Alex Morgan, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Contenu d'exemple sous licence MIT."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
 logo_height: "44"
 logo_width: "44"
-logo: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-menu: "active"
 measurementID: "G-XXXXXXXXXX"
-name: "Sebastien Rousseau"
-permalink: "https://example.com/sebastienrousseau/fr/"
-promo_banner_alt: "Turned off laptop computer on top of brown wooden table"
-promo_banner_height: "571"
-promo_banner_width: "1425"
-promo_banner: "https://cloudcdn.pro/stocks/images/modern-corporate-office-with-technological-displays.webp"
-promo_banner_title: "Open source for the future of banking and finance."
-promo_banner_url: "https://sebastienrousseau.com"
 rating: "general"
 referrer: "no-referrer"
-revisit-after: "7 days"
+revisit-after: "30 days"
 robots: "index, follow"
-short_name: "sebastienrousseau"
-subtitle: "AI, Banking & Financial Services Expert · Senior Product Manager – Wholesale Payments & API at HSBC Commercial & Investment Bank · Applied AI · ISO 20022 · Post-Quantum Cryptography"
-tags: "banking, financial services, artificial intelligence, post-quantum cryptography, blockchain technology, transformation, innovation, technology, future, Sebastien Rousseau"
+short_name: "Profile"
 theme-color: "0, 67, 165"
-title: "Sebastien Rousseau: AI, Payments & Quantum Cryptography"
-url: "https://example.com/sebastienrousseau/"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-
-# RSS - The RSS feed front matter (YAML).
-atom_link: "https://sebastienrousseau.com/rss.xml"
-category: "Technology"
-docs: https://validator.w3.org/feed/docs/rss2.html
-generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: "AI, banking and financial services expert. Senior payments leader with nearly two decades across Tier-1 banks. Applied AI, wholesale payments, ISO 20022 migration, and post-quantum cryptography for financial services."
-item_guid: "https://sebastienrousseau.com/rss.xml"
-item_link: "https://sebastienrousseau.com/rss.xml"
-item_pub_date: "Mon, 15 Apr 2024 06:06:06 +0000"
-item_title: "Sebastien Rousseau: AI, Banking &amp; Financial Services Expert"
-last_build_date: "Mon, 15 Apr 2024 06:06:06 +0000"
-managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-pub_date: "Mon, 15 Apr 2024 06:06:06 +0000"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
 ttl: "60"
-type: "website"
-webmaster: "contact@sebastienrousseau.com"
-
-# Apple - The Apple front matter (YAML).
 apple_mobile_web_app_orientations: "portrait"
 apple_touch_icon_sizes: "192x192"
 apple-mobile-web-app-capable: "yes"
 apple-mobile-web-app-status-bar-inset: "black"
 apple-mobile-web-app-status-bar-style: "black-translucent"
-apple-mobile-web-app-title: "Sebastien Rousseau: AI, Banking &amp; Financial Services Expert"
 apple-touch-fullscreen: "yes"
-
-# MS Application - The MS Application front matter (YAML).
-
 msapplication-navbutton-color: "0, 67, 165"
-
-# Twitter Card - The Twitter Card front matter (YAML).
-
 twitter_card: "summary_large_image"
-twitter_creator: "@wwdseb"
-twitter_description: "AI, banking and financial services expert. Senior payments leader with nearly two decades across Tier-1 banks. Applied AI, wholesale payments, ISO 20022 migration, and post-quantum cryptography for financial services."
-twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-twitter_image_alt: "Logo of Sebastien Rousseau"
-twitter_site: "@wwdseb"
-twitter_title: "Sebastien Rousseau: AI, Banking &amp; Financial Services Expert"
-twitter_url: "https://sebastienrousseau.com"
-
-# Humans.txt - The Humans.txt front matter (YAML).
-author_website: "https://sebastienrousseau.com"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
 thanks: "Thanks for reading!"
-site_last_updated: "2024-04-15"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
-site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
+site_components: "Static Site Generator, Profile theme"
 site_software: "Static Site Generator, Rust"
-translation_key: "index"
-
 ---
 
-
-<section class="read-as" data-announce="Now showing content for" aria-labelledby="read-as-label" hidden>
-<div class="read-as-inner">
-<span class="read-as-label" id="read-as-label">Read as…</span>
-<div class="read-as-group" role="group" aria-label="Choose your reading lens">
-<button type="button" class="read-as-btn" data-read="" aria-pressed="true">Everyone</button>
-<button type="button" class="read-as-btn" data-read="boards" aria-pressed="false">Boards</button>
-<button type="button" class="read-as-btn" data-read="engineers" aria-pressed="false">Engineers</button>
-<button type="button" class="read-as-btn" data-read="regulators" aria-pressed="false">Regulators</button>
-</div>
-</div>
-<p class="visually-hidden" data-read-status role="status" aria-live="polite"></p>
-</section>
-
-<section class="feat offer reveal" aria-labelledby="what-i-build" data-audience="engineers">
+<section class="feat offer reveal" aria-labelledby="what-i-do">
 <div class="offer-grid">
 <figure class="offer-media">
-<img alt="Soft natural light over a modern architectural space, representing dependable financial infrastructure." src="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1920.webp" srcset="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-640.webp 640w, https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1920.webp 1597w" sizes="(min-width: 64em) min(37vw, 547px), 94vw" loading="lazy" decoding="async" width="900" height="1100" />
+<img alt="Une lumière douce dans un espace architectural calme." src="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp" srcset="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-640.webp 640w, https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp 1200w" sizes="(min-width: 64em) min(37vw, 547px), 94vw" loading="lazy" decoding="async" width="1200" height="1942" />
 </figure>
 <div class="offer-panel">
-<p class="offer-eyebrow">What I build</p>
-<h2 id="what-i-build" class="offer-headline">Open source for the future of finance.</h2>
+<p class="offer-eyebrow">Mes sujets</p>
+<h2 id="what-i-do" class="offer-headline">Écrits, recherches et conférences, au même endroit.</h2>
 <div class="offer-cards">
 <article class="offer-card">
-<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h13l-3-3m3 3-3 3"/><path d="M20 17H7l3-3m-3 3 3 3"/></svg>
-<h3>Payments</h3>
-<p>ISO 20022, end to end: pain.001, pacs.008, camt.053, and acmt.001. Adopt one library at a time.</p>
-<a class="offer-link" href="/projects-payments/index.html">Learn more <span aria-hidden="true">&rsaquo;</span></a>
+<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<h3>Écriture</h3>
+<p>Essais et notes sur le logiciel, les normes et l'art de les expliquer.</p>
+<a class="offer-link" href="/fr/articles/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card">
-<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5c0 4 3 7 7 8 4-1 7-4 7-8V6l-7-3Z"/><path d="m9 12 2 2 4-4"/></svg>
-<h3>Security</h3>
-<p>Post-quantum primitives: ML-KEM (CRYSTALS-Kyber, NIST FIPS 203) and hashing, ready to pilot today.</p>
-<a class="offer-link" href="https://sebastienrousseau.com/projects-post-quantum/index.html">Learn more <span aria-hidden="true">&rsaquo;</span></a>
+<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<h3>Recherche</h3>
+<p>Articles et rapports, chacun avec ses sources et un résumé lisible en une minute.</p>
+<a class="offer-link" href="/fr/recherche/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card">
-<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-<h3>Tooling</h3>
-<p>Audited Rust libraries and a code security scanner, signed and shipped with a software bill of materials.</p>
-<a class="offer-link" href="https://sebastienrousseau.com/projects-developer-platform/index.html">Learn more <span aria-hidden="true">&rsaquo;</span></a>
+<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<h3>Projets</h3>
+<p>De petits outils libres, documentés pour que d'autres puissent les reprendre.</p>
+<a class="offer-link" href="/fr/projets/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 </div>
 </div>
 </div>
 </section>
 
-<section class="feat alt reveal" aria-labelledby="proof" data-audience="boards">
+<section class="feat alt reveal" aria-labelledby="proof">
 <div class="wrap">
-<p class="feat-eyebrow">Proof</p>
-<h2 id="proof" class="feat-headline center">By the numbers.</h2>
-<section class="proof-rail" aria-label="Open source by the numbers">
+<p class="feat-eyebrow">En bref</p>
+<h2 id="proof" class="feat-headline center">Un aperçu du parcours.</h2>
+<section class="proof-rail" aria-label="Chiffres d'exemple">
 <div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="downloads_total">42.1M</span>
-  <span class="kpi-cell-label">Open-source downloads</span>
+  <span class="kpi-cell-value">24</span>
+  <span class="kpi-cell-label">Articles</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="github_stars">672</span>
-  <span class="kpi-cell-label">GitHub stars</span>
+  <span class="kpi-cell-value">6</span>
+  <span class="kpi-cell-label">Publications</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="articles_signed">96</span>
-  <span class="kpi-cell-label">Sigstore-signed articles</span>
+  <span class="kpi-cell-value">12</span>
+  <span class="kpi-cell-label">Conférences</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value" data-kpi="years_payments">19</span>
-  <span class="kpi-cell-label">Years in payments and banking</span>
+  <span class="kpi-cell-value">5</span>
+  <span class="kpi-cell-label">Projets</span>
 </div>
 </section>
-<div class="brands">
-<img alt="HSBC logo" src="/_csp/logo-hsbc.webp" class="brand-logo" loading="lazy" decoding="async" width="120" height="32" />
-<img alt="PayPal logo" src="/_csp/logo-paypal.webp" class="brand-logo" loading="lazy" decoding="async" width="120" height="32" />
-<img alt="Barclays logo" src="/_csp/logo-barclays.webp" class="brand-logo" loading="lazy" decoding="async" width="120" height="32" />
-<img alt="Shazam logo" src="/_csp/logo-shazam.webp" class="brand-logo" loading="lazy" decoding="async" width="120" height="32" />
-<img alt="AKQA logo" src="/_csp/logo-akqa.webp" class="brand-logo" loading="lazy" decoding="async" width="120" height="32" />
-<img alt="Virgin logo" src="/_csp/logo-virgin.webp" class="brand-logo" loading="lazy" decoding="async" width="120" height="32" />
-</div>
 </div>
 </section>
 
-<section class="feat reveal" aria-labelledby="paper" data-audience="regulators">
+<section class="feat reveal" aria-labelledby="featured">
 <article class="feat-card">
 <div class="feat-card-media">
-<img alt="Isometric render of an illuminated processor, representing the cryptographic foundations of payments." src="https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash.webp" loading="lazy" decoding="async" width="800" height="800" />
+<img alt="Un ordinateur portable sur une table en bois." src="https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-640.webp" loading="lazy" decoding="async" width="800" height="800" />
 </div>
 <div class="feat-card-body">
-<p class="feat-eyebrow">EPAA · September 2025</p>
-<h3 id="paper">Why the payments industry must act now.</h3>
-<p>Regulators are treating harvest-now-decrypt-later as a credible present risk. This paper, produced for the Emerging Payments Association Asia, sets out the structural threat and the case for coordinated action across wholesale payment rails.</p>
-<p><a class="pill" href="https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf" title="EPAA Quantum-Safe Payments White Paper">Read the white paper</a></p>
+<p class="feat-eyebrow">À la une</p>
+<h3 id="featured">Notes sur l'écriture en public.</h3>
+<p>Pourquoi une note courte, datée et sourcée apporte souvent plus qu'un long essai. L'article d'exemple qui illustre la mise en page report.</p>
+<p><a class="pill" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Lire l'article</a></p>
 </div>
 </article>
 </section>
 
-<section class="feat reveal" aria-labelledby="latest" data-audience="boards engineers regulators">
+<section class="feat reveal" aria-labelledby="latest">
 <div class="wrap">
-<p class="feat-eyebrow">Latest</p>
-<h2 id="latest" class="feat-headline center">From the desk.</h2>
-
+<p class="feat-eyebrow">Récents</p>
+<h2 id="latest" class="feat-headline center">Depuis le bureau.</h2>
 <div class="newsroom-grid feat-latest-grid">
-
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026/index.html" title="DORA Spared You From NIS2. It Will Not Spare You From the CRA." aria-label="DORA Spared You From NIS2. It Will Not Spare You From the CRA.">
-<img alt="Layered mountain ridges receding into pale haze, each ridge fainter than the one before it, seen from above the cloud line." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public" aria-label="Notes sur l'écriture en public">
+<img alt="Des crêtes montagneuses qui s'estompent dans la brume." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-640.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Cyber Resilience Act · Article 14 · Incident Reporting</span>
-<h3><a href="https://sebastienrousseau.com/2026-08-03-cyber-resilience-act-article-14-reporting-banks-2026/index.html">DORA Spared You From NIS2. It Will Not Spare You From the CRA.</a></h3>
-<p class="newsroom-meta"><time datetime="2026-08-03">August 3, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> CRA Article 14 starts a 24-hour reporting clock on 11 September 2026. It attaches to products rather than entities, so the NIS2 deferral to DORA that spares banks has nothing to displace — and the trigger is exploitation, not severity.</p>
+<span class="newsroom-eyebrow">Récents</span>
+<h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l'écriture en public</a></h3>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Une note courte, datée et sourcée vaut mieux qu'un long essai que personne ne termine.</p>
 </div>
 </article>
-
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="https://sebastienrousseau.com/2026-08-02-ai-act-article-50-transparency-banks-omnibus-2026/index.html" title="Your High-Risk Deadline Moved to December 2027. Your Chatbot's Did Not." aria-label="Your High-Risk Deadline Moved to December 2027. Your Chatbot's Did Not.">
-<img alt="A white and blue building facade filled with rows of blue glass windows, seen straight on so the glazing reads as a continuous reflective surface." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/fr/recherche/index.html" title="Recherche" aria-label="Recherche">
+<img alt="Une façade de fenêtres en verre bleu." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">EU AI Act · Article 50 · AI Governance</span>
-<h3><a href="https://sebastienrousseau.com/2026-08-02-ai-act-article-50-transparency-banks-omnibus-2026/index.html">Your High-Risk Deadline Moved to December 2027. Your Chatbot's Did Not.</a></h3>
-<p class="newsroom-meta"><time datetime="2026-08-02">August 2, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> The AI Omnibus deferred Annex III high-risk to December 2027 but left Article 50 untouched, applicable today. The obligation that bites now sits in digital channels and marketing, not with the model-risk team holding the deferred file.</p>
+<span class="newsroom-eyebrow">Récents</span>
+<h3><a href="/fr/recherche/index.html">Recherche</a></h3>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Articles et rapports, avec un résumé en langage clair pour chacun.</p>
 </div>
 </article>
-
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="https://sebastienrousseau.com/2026-08-01-eudi-wallet-eidas-2-banks-relying-party-2026/index.html" title="The Wallet Ships in December. Banks Must Accept It a Year Later." aria-label="The Wallet Ships in December. Banks Must Accept It a Year Later.">
-<img alt="A covered pedestrian passage between office towers in a financial district, lit from the far end, with the walkway narrowing toward a single controlled opening." src="https://cloudcdn.pro/stocks/images/jez-timms-4xLteCXh6X0.webp" loading="lazy" decoding="async" width="600" height="600" />
+<a class="newsroom-card-media" href="/fr/speaking/index.html" title="Conférences" aria-label="Conférences">
+<img alt="Une ville vue d'en haut, de nuit." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Digital Identity · eIDAS 2 · Authentication</span>
-<h3><a href="https://sebastienrousseau.com/2026-08-01-eudi-wallet-eidas-2-banks-relying-party-2026/index.html">The Wallet Ships in December. Banks Must Accept It a Year Later.</a></h3>
-<p class="newsroom-meta"><time datetime="2026-08-01">August 1, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Member States must ship an EU Digital Identity Wallet by December 2026; banks must accept it by December 2027. The bank becomes a registered relying party, and the hardest part is binding a state identity to a customer record opened a decade ago.</p>
+<span class="newsroom-eyebrow">Récents</span>
+<h3><a href="/fr/speaking/index.html">Conférences</a></h3>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Sujets et formats de conférence, avec diapositives et notes après chaque événement.</p>
 </div>
 </article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="https://sebastienrousseau.com/2026-07-31-fida-open-finance-data-sharing-schemes-banks-2026/index.html" title="PSD2 Made Banks Build an API. FiDA Makes Them Join a Market." aria-label="PSD2 Made Banks Build an API. FiDA Makes Them Join a Market.">
-<img alt="A dense city grid photographed from directly above at night, thousands of lit buildings and intersecting streets extending to every edge of the frame." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Open Finance · FiDA · Data Strategy</span>
-<h3><a href="https://sebastienrousseau.com/2026-07-31-fida-open-finance-data-sharing-schemes-banks-2026/index.html">PSD2 Made Banks Build an API. FiDA Makes Them Join a Market.</a></h3>
-<p class="newsroom-meta"><time datetime="2026-07-31">July 31, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Compliance runs through a scheme you must join, not an interface you build alone. Access acquires a price, and the scope reaches the products banks actually earn on. The terms are being negotiated now.</p>
 </div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="https://sebastienrousseau.com/2026-07-30-model-risk-management-generative-ai-out-of-scope-2026/index.html" title="Out of Scope Is Not Out of Risk: The 2026 Model-Risk Rewrite Left Out the Models Banks Are Actually Deploying" aria-label="Out of Scope Is Not Out of Risk: The 2026 Model-Risk Rewrite Left Out the Models Banks Are Actually Deploying">
-<img alt="A long dark bench on a vast paved plaza seen from directly above, with a single seated figure at the far right edge and open ground stretching away from them." src="https://cloudcdn.pro/stocks/images/ryoji-iwata-a-qsFZimp1M.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Model Risk · Generative AI · Supervision</span>
-<h3><a href="https://sebastienrousseau.com/2026-07-30-model-risk-management-generative-ai-out-of-scope-2026/index.html">Out of Scope Is Not Out of Risk: The 2026 Model-Risk Rewrite Left Out the Models Banks Are Actually Deploying</a></h3>
-<p class="newsroom-meta"><time datetime="2026-07-30">July 30, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> The April 2026 rewrite superseded fifteen years of model-risk doctrine and expressly excluded generative and agentic AI. Out of scope is not out of risk — and the UK's technology-neutral statement pulls the same models back in.</p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026/index.html" title="The Red Team Became a Supervised Supply Chain: What DORA's TLPT Regime Actually Demands" aria-label="The Red Team Became a Supervised Supply Chain: What DORA's TLPT Regime Actually Demands">
-<img alt="The corner of a building clad in a finely perforated white screen, photographed from below against a bright sky." src="https://cloudcdn.pro/stocks/images/tarik-haiga-3637943.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">DORA · Red Teaming · Operational Resilience</span>
-<h3><a href="https://sebastienrousseau.com/2026-07-29-threat-led-penetration-testing-dora-tlpt-banks-2026/index.html">The Red Team Became a Supervised Supply Chain: What DORA's TLPT Regime Actually Demands</a></h3>
-<p class="newsroom-meta"><time datetime="2026-07-29">July 29, 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> DORA turned adversary simulation into a supervised obligation on a three-year cadence. The constraints that bind are the accredited tester market, threat intelligence that must come from outside every time, and third parties pulled into scope.</p>
-</div>
-</article>
-
-</div>
-
 <div class="feat-cta-row">
-<a class="pill ghost" href="/articles/index.html">See all articles</a>
+<a class="pill ghost" href="/fr/articles/index.html">Voir tous les articles</a>
 </div>
 </div>
 </section>
-

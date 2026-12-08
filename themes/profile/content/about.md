@@ -1,138 +1,161 @@
 ---
 
-# Front Matter (YAML)
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
 
-author: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-banner_alt: "Aerial drone view of London — the City skyline where Sebastien Rousseau is based"
-banner_height: ""
-banner_width: ""
-banner: "https://cloudcdn.pro/stocks/images/drone-view-of-london.webp"
-cdn: "https://cloudcdn.pro/clients"
-changefreq: "weekly"
-charset: "UTF-8"
-cname: ""
-copyright: "© Copyright 2007 - 2026 - Sebastien Rousseau. All rights reserved."
-date: "Oct 01, 2023"
-description: "Shaping the Future of Banking and Financial Services through Strategic Integration of Artificial Intelligence, Post-Quantum Cryptography & Blockchain Technology"
-format-detection: "telephone=no"
-hreflang: "en"
-icon: "https://cloudcdn.pro/clients/sebastienrousseau/v1/icons/512x512.png"
-id: "https://example.com/sebastienrousseau/about"
-image_alt: "Black and White Portrait of Sebastien Rousseau"
-image_height: "162"
-image_width: "162"
-image: "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp"
-keywords: "enterprise AI, financial technology leadership, AI banking, payments technology, digital finance, post-quantum cryptography, ISO 20022, strategic leadership, solution architecture, Sebastien Rousseau"
-last_reviewed: "2026-05-14"
-language: "en-GB"
+title: "About Alex Morgan"
+name: "Alex Morgan"
+subtitle: "Researcher, writer and occasional speaker."
+description: "About the sample person behind this profile: what they work on, how they write and where to find their work."
 layout: "about"
+permalink: "https://example.com/about/"
+url: "https://example.com/about/"
+id: "https://example.com/about/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "en-GB"
 locale: "en_GB"
-logo_alt: "Logo for Sebastien Rousseau"
+hreflang: "en"
+translation_key: "about"
+keywords: "about, biography, research, writing"
+tags: "about, biography, research, writing"
+category: "Writing"
+type: "website"
+menu: "active"
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Abstract photograph of a glass building against a blue sky."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/robert-haverly-_kmr5wKVW7E-1920.webp"
+banner_alt: "Abstract sample photograph."
+banner_width: "1920"
+banner_height: "1187"
+atom_link: "https://example.com/about/rss.xml"
+item_guid: "https://example.com/about/rss.xml"
+item_link: "https://example.com/about/rss.xml"
+item_title: "About Alex Morgan"
+item_description: "About the sample person behind this profile: what they work on, how they write and where to find their work."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "About Alex Morgan"
+twitter_title: "About Alex Morgan"
+twitter_description: "About the sample person behind this profile: what they work on, how they write and where to find their work."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
+twitter_url: "https://example.com/about/"
+author_website: "https://example.com/about/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "button-browser.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "button-browser.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "button-browser.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "button-browser.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Occasional notes on writing, research and talks. No spam; unsubscribe at any time."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Personal site. Views are my own."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Alex Morgan is a fictional independent researcher and writer. This profile is sample content for the Profile theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Writing, research, talks and projects by Alex Morgan, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Sample content under the MIT licence."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
 logo_height: "44"
 logo_width: "44"
-logo: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-name: "Sebastien Rousseau"
-menu: "active"
 measurementID: "G-XXXXXXXXXX"
-permalink: "https://example.com/sebastienrousseau/about"
 rating: "general"
 referrer: "no-referrer"
-revisit-after: "7 days"
+revisit-after: "30 days"
 robots: "index, follow"
-short_name: "sebastienrousseau"
-subtitle: "Shaping the Future of Banking and Financial Services through Strategic Integration of Artificial Intelligence, Post-Quantum Cryptography & Blockchain Technology"
-tags: "payments, digital finance, AI, post-quantum cryptography, blockchain, strategic leadership, operational leadership, cross-platform product design, engineering, solution architecture, ISO 20022, Rust, open source"
+short_name: "Profile"
 theme-color: "0, 67, 165"
-title: "About Sebastien Rousseau: AI, Payments & Post-Quantum Cryptography"
-url: "https://example.com/sebastienrousseau/about"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-
-# RSS - The RSS feed front matter (YAML).
-atom_link: "https://sebastienrousseau.com/about/rss.xml"
-category: "Technology"
-docs: https://validator.w3.org/feed/docs/rss2.html
-generator: "Static Site Generator (SSG) (version 0.0.26)"
-item_description: RSS feed for the site
-item_guid: "https://sebastienrousseau.com/about/rss.xml"
-item_link: "https://sebastienrousseau.com/about/rss.xml"
-item_pub_date: "Sun, 01 Oct 2023 06:06:06 +0000"
-item_title: "RSS"
-last_build_date: "Sun, 01 Oct 2023 06:06:06 +0000"
-managing_editor: "contact@sebastienrousseau.com (Sebastien Rousseau)"
-pub_date: "Sun, 01 Oct 2023 06:06:06 +0000"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
 ttl: "60"
-type: "website"
-webmaster: "contact@sebastienrousseau.com"
-
-# Apple - The Apple front matter (YAML).
 apple_mobile_web_app_orientations: "portrait"
 apple_touch_icon_sizes: "192x192"
 apple-mobile-web-app-capable: "yes"
 apple-mobile-web-app-status-bar-inset: "black"
 apple-mobile-web-app-status-bar-style: "black-translucent"
-apple-mobile-web-app-title: "About Sebastien Rousseau"
 apple-touch-fullscreen: "yes"
-
-# MS Application - The MS Application front matter (YAML).
-
 msapplication-navbutton-color: "0, 67, 165"
-
-# Twitter Card - The Twitter Card front matter (YAML).
-
 twitter_card: "summary_large_image"
-twitter_creator: "@wwdseb"
-twitter_description: "Shaping the Future of Banking and Financial Services through Strategic Integration of Artificial Intelligence, Post-Quantum Cryptography & Blockchain Technology"
-twitter_image: "https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/sebastienrousseau.svg"
-twitter_image_alt: "Logo of Sebastien Rousseau"
-twitter_site: "@wwdseb"
-twitter_title: "About Sebastien Rousseau: AI, Payments & Post-Quantum Cryptography"
-twitter_url: "https://sebastienrousseau.com/about"
-
-# Humans.txt - The Humans.txt front matter (YAML).
-author_website: "https://sebastienrousseau.com/about"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
 thanks: "Thanks for reading!"
-site_last_updated: "2023-07-05"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
-site_components: "Kaishi, Kaishi Builder, Kaishi CLI, Kaishi Templates, Kaishi Themes"
+site_components: "Static Site Generator, Profile theme"
 site_software: "Static Site Generator, Rust"
-translation_key: "about"
-
 ---
 
-<section class="proof-rail" aria-label="Track record at a glance" data-reveal>
-  <div class="kpi-cell">
-    <span class="kpi-cell-value" data-kpi="years_payments">19</span>
-    <span class="kpi-cell-label">Years in payments and banking tech</span>
-  </div>
-  <div class="kpi-cell">
-    <span class="kpi-cell-value" data-kpi="articles_signed">96</span>
-    <span class="kpi-cell-label">Sigstore-signed research articles</span>
-  </div>
-  <div class="kpi-cell">
-    <span class="kpi-cell-value" data-kpi="downloads_total">42.1M</span>
-    <span class="kpi-cell-label">Open-source downloads (PyPI · crates.io)</span>
-  </div>
-  <div class="kpi-cell">
-    <span class="kpi-cell-value">FIPS 203</span>
-    <span class="kpi-cell-label">NIST track · ML-KEM implementation</span>
-  </div>
+<section class="proof-rail" aria-label="At a glance" data-reveal>
+  <div class="kpi-cell"><span class="kpi-cell-value">10</span><span class="kpi-cell-label">Years writing</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">12</span><span class="kpi-cell-label">Talks given</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">6</span><span class="kpi-cell-label">Papers</span></div>
 </section>
 
 <section class="narrative-section" aria-labelledby="about-work" data-reveal>
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">The work</p>
-      <h2 id="about-work" class="narrative-head">Wholesale payments infrastructure that has to be correct.</h2>
+      <h2 id="about-work" class="narrative-head">Software that has to be correct, explained plainly.</h2>
       <div class="narrative-body">
-        <p>Senior payments leader at HSBC Commercial &amp; Investment Bank, working on Treasury APIs, Banking-as-a-Service, and the ISO 20022 wholesale rails that settle correspondent payments at scale.</p>
-        <p>Nearly two decades across Tier-1 banks (HSBC, PayPal, Barclays) and consumer technology (Shazam, AKQA, Virgin). The same product-engineering discipline now applies to retail, wholesale, and post-quantum work.</p>
+        <p>Alex Morgan is a fictional independent researcher. This page shows the about layout: a narrative section, a portrait, a second section and an onward grid.</p>
+        <p>Replace this copy with your own story: what you work on, for whom, and why it matters.</p>
       </div>
-      <a class="pill" href="/case-studies/index.html">See the case studies ›</a>
+      <a class="pill" href="/articles/index.html">Read the articles ›</a>
     </div>
     <figure class="narrative-visual">
-      <img src="https://cloudcdn.pro/stocks/images/sebastienrousseau.webp" alt="Portrait of Sebastien Rousseau" width="480" height="480" loading="eager" fetchpriority="high" decoding="async" />
+      <img src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp" alt="Portrait-format abstract photograph used as a sample portrait." width="480" height="480" loading="eager" fetchpriority="high" decoding="async" />
     </figure>
   </div>
 </section>
@@ -141,106 +164,26 @@ translation_key: "about"
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">The research</p>
-      <h2 id="about-research" class="narrative-head">Banking research, signed and dated. Every article verifiable.</h2>
+      <h2 id="about-research" class="narrative-head">Every article dated, sourced and reviewed.</h2>
       <div class="narrative-body">
-        <p>Applied AI, ISO 20022, post-quantum cryptography. Every piece written for senior architects and CTOs who need to make architectural calls, not read press releases.</p>
-        <p>Cited in the EPAA <em>Quantum-Safe Payments</em> white paper (Sept 2025). Editor of <em>Banking On Quantum</em> and <em>Banking On AI</em>. Member of the EPAA Quantum-Safe Cryptography Working Group.</p>
+        <p>Research notes carry their sources and a last-reviewed date, so a reader can tell how current each one is.</p>
       </div>
-      <a class="pill" href="/articles/index.html">Read the research ›</a>
+      <a class="pill" href="/research/index.html">Browse the research ›</a>
     </div>
     <figure class="narrative-visual">
-      <img src="https://cloudcdn.pro/stocks/images/quantum-computer-room.webp" alt="Quantum computer room with cryogenic dilution refrigerator, symbolising post-quantum cryptography research and banking infrastructure" width="640" height="480" loading="lazy" decoding="async" />
-    </figure>
-  </div>
-</section>
-
-<section class="narrative-section" aria-labelledby="about-output" data-reveal>
-  <div class="narrative-wrap">
-    <div>
-      <p class="narrative-eyebrow">The output</p>
-      <h2 id="about-output" class="narrative-head">Open source the standards bodies and lab evaluators can actually read.</h2>
-      <div class="narrative-body">
-        <p><strong>KyberLib</strong>: an ML-KEM implementation in Rust, evaluated by Qtonic Quantum Lab and adopted by QGram.</p>
-        <p><strong>pain001</strong>: ISO 20022 payment-file automation. <strong>BankStatementParser</strong>: turns multi-format statements into structured data. <strong>CloudCDN</strong>: an open-source edge CDN blueprint.</p>
-      </div>
-      <a class="pill ghost" href="/projects/index.html">See all open source ›</a>
-    </div>
-    <figure class="narrative-visual">
-      <img src="https://cloudcdn.pro/stocks/images/planet-volumes-C7HhKTLk8Fc-unsplash.webp" alt="Earth from space at night, city lights tracing global financial corridors, symbolising open-source infrastructure shipped across regulated markets" width="640" height="480" loading="lazy" decoding="async" />
-    </figure>
-  </div>
-</section>
-
-<section class="about-brand-rail" aria-label="Brands Sebastien has worked with" data-reveal>
-  <p class="about-brand-rail-label">Trusted across</p>
-  <div class="brands">
-    <img alt="HSBC logo" class="brand-logo" decoding="async" height="32" loading="lazy" src="/_csp/logo-hsbc.webp" width="120" />
-    <img alt="PayPal logo" class="brand-logo" decoding="async" height="32" loading="lazy" src="/_csp/logo-paypal.webp" width="120" />
-    <img alt="Barclays logo" class="brand-logo" decoding="async" height="32" loading="lazy" src="/_csp/logo-barclays.webp" width="120" />
-    <img alt="Shazam logo" class="brand-logo" decoding="async" height="32" loading="lazy" src="/_csp/logo-shazam.webp" width="120" />
-    <img alt="AKQA logo" class="brand-logo" decoding="async" height="32" loading="lazy" src="/_csp/logo-akqa.webp" width="120" />
-    <img alt="Virgin logo" class="brand-logo" decoding="async" height="32" loading="lazy" src="/_csp/logo-virgin.webp" width="120" />
-  </div>
-</section>
-
-<section class="narrative-section alt" aria-labelledby="about-speaking" data-reveal>
-  <div class="narrative-wrap">
-    <div>
-      <p class="narrative-eyebrow">Speaking and events</p>
-      <h2 id="about-speaking" class="narrative-head">Keynotes, panels and briefings for banking and payments leaders.</h2>
-      <div class="narrative-body">
-        <p>Talks on enterprise AI in banking, ISO 20022 migration, and quantum-safe payments. Written for boards, regulators, and the engineers who ship the rails.</p>
-        <p>Recent stage: The Economist Commercialising Quantum summit, London 2026.</p>
-      </div>
-      <a class="pill" href="/speaking/index.html">Explore speaking and events ›</a>
-    </div>
-    <figure class="narrative-visual">
-      <img src="https://cloudcdn.pro/stocks/images/sebastien-rousseau-20260617-5th-commercialising-quantum-2.webp" alt="Sebastien Rousseau speaking at the Commercialising Quantum summit in London" width="640" height="480" loading="lazy" decoding="async" />
+      <img src="https://cloudcdn.pro/stocks/images/maxim-hopman-fiXLQXAhCfk-640.webp" alt="Abstract light pattern." width="480" height="480" loading="lazy" decoding="async" />
     </figure>
   </div>
 </section>
 
 <section class="story-cta" aria-labelledby="about-onward" data-reveal>
   <header class="story-head">
-    <p class="story-eyebrow">Where to next</p>
-    <h2 id="about-onward" class="story-title">Pick the surface that fits your question.</h2>
+    <p class="story-eyebrow">Elsewhere</p>
+    <h2 id="about-onward" class="story-title">Three places to start.</h2>
   </header>
   <div class="story-grid">
-    <a class="story-card" href="/articles/index.html">
-      <span class="story-card-eyebrow">Research notes</span>
-      <h3 class="story-card-title">Read the articles</h3>
-      <p class="story-card-body"><span class="kpi-inline" data-kpi="articles_signed">105</span> signed, dated pieces on applied AI, ISO 20022, and post-quantum cryptography.</p>
-      <span class="story-card-link">Browse</span>
-    </a>
-    <a class="story-card" href="/case-studies/index.html">
-      <span class="story-card-eyebrow">Proof</span>
-      <h3 class="story-card-title">See the case studies</h3>
-      <p class="story-card-body">Five evidence-first builds, every metric verifiable without going through me.</p>
-      <span class="story-card-link">Explore</span>
-    </a>
-    <a class="story-card" href="/contact/index.html">
-      <span class="story-card-eyebrow">Conversation</span>
-      <h3 class="story-card-title">Get in touch</h3>
-      <p class="story-card-body">Consulting, speaking, advisory. Tier-1 banking technology engagements only.</p>
-      <span class="story-card-link">Start</span>
-    </a>
+    <a class="story-card" href="/articles/index.html"><span class="story-card-eyebrow">Writing</span><h3 class="story-card-title">Articles</h3><p class="story-card-body">Essays and notes, newest first.</p><span class="story-card-link">Open</span></a>
+    <a class="story-card" href="/speaking/index.html"><span class="story-card-eyebrow">Talks</span><h3 class="story-card-title">Speaking</h3><p class="story-card-body">Topics, formats and past events.</p><span class="story-card-link">Open</span></a>
+    <a class="story-card" href="/contact/index.html"><span class="story-card-eyebrow">Contact</span><h3 class="story-card-title">Get in touch</h3><p class="story-card-body">A short note with some context helps.</p><span class="story-card-link">Open</span></a>
   </div>
 </section>
-
-<details class="about-identifiers">
-<summary>Identifiers, credentials &amp; bot policy</summary>
-
-<dl class="author-ids">
-<dt>ORCID iD</dt>
-<dd><a href="https://orcid.org/0009-0005-1434-284X" rel="external me noopener">0009-0005-1434-284X</a></dd>
-<dt>GitHub</dt>
-<dd><a href="https://github.com/sebastienrousseau" rel="external me noopener">github.com/sebastienrousseau</a></dd>
-<dt>LinkedIn</dt>
-<dd><a href="https://www.linkedin.com/in/sebastienrousseau/" rel="external me noopener">linkedin.com/in/sebastienrousseau</a></dd>
-<dt>Working group</dt>
-<dd><a href="https://emergingpaymentsasia.org/" rel="external noopener">Emerging Payments Association Asia · Quantum-Safe Cryptography Working Group</a></dd>
-</dl>
-
-<p>All crawlers are welcome (search engines, social link-preview, SEO, AI retrieval, and AI training) under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY-4.0</a>. Operational detail (named crawler categories, machine-readable surfaces, opt-out path) lives at <a href="/editorial/#bot-policy"><code>/editorial/#bot-policy</code></a>; machine-actionable rules at <a href="/robots.txt"><code>/robots.txt</code></a> and <a href="/llms.txt"><code>/llms.txt</code></a>.</p>
-
-</details>

@@ -1,5 +1,5 @@
 /*
- * On-site search styles — sebastienrousseau.com (ADR-0010, DX plan Phase 2).
+ * On-site search styles for the profile theme.
  * Lazy-loaded external stylesheet (style-src 'self') — no inline styles.
  * Surfaces + ink use the site's existing AAA-contrast tokens so the overlay
  * inherits the theme (light/dark) and clears the pa11y WCAG-AAA gate.

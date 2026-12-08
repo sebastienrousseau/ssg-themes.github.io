@@ -1,35 +1,33 @@
-# Site-level configuration for the sebastienrousseau theme.
+# Site-level configuration for the Profile theme's sample site.
 #
 # Passed to the generator with `ssg build -f themes/profile/ssg.toml`
 # from the repository root. The path keys are relative to that directory.
 #
-# This theme is the production theme of https://sebastienrousseau.com. The
-# site itself does not consume it this way: it flattens the theme into
-# twelve standalone layouts with `tools/flatten.py` and compiles them with
-# the legacy `ssg -c -t -o` form, because its postbuild reads those flat
-# files directly. Both routes render the same HTML; `tools/README` in the
-# theme README explains the round trip.
+# Profile is a site-tier theme: a live site can build from these layouts
+# directly, or flatten them into standalone layouts with `tools/flatten.py`
+# and compile those with the legacy `ssg -c -t -o` form. Both routes render
+# the same HTML. The site's name, links and brand live in its own front
+# matter, never in the theme (see the README's front-matter section).
 
-site_name = "Sebastien Rousseau"
-site_title = "Sebastien Rousseau — Securing the future of banking"
-site_description = "Research on applied AI, ISO 20022 payments and post-quantum cryptography for financial services, published in 34 languages."
+site_name = "Alex Morgan"
+site_title = "Alex Morgan: writing, research and talks"
+site_description = "A sample personal profile site: writing, research, talks and projects by one person, in English and French with landing pages for 32 more languages."
 base_url = "https://example.com"
 language = "en-GB"
 
-# The live site builds with --no-tag-pages: it curates /tags/ itself (a
-# canonical vocabulary, hand-translated slugs) and ships that landing as a
-# page. The generator's per-term listings are standalone pages outside the
-# theme's shell, and the sample content carries the site's own tag landing,
-# so the demo opts out the same way.
+# The generator's per-term tag listings are standalone pages outside the
+# theme's shell, so the sample opts out of them and ships its own tags
+# landing page instead (a site curating its own vocabulary does the same,
+# or builds with --no-tag-pages).
 no_taxonomy_pages = true
 
 content_dir = "themes/profile/content"
 template_dir = "themes/profile/_layouts"
 output_dir = "public/profile"
 
-# The live site publishes 34 locales from generated translations. The
-# sample content ships English plus French so the pairing contract
-# (`translation_key`) is exercised without 33 further copies of every page.
+# The shell's language menu offers 34 locales. The sample content ships
+# English plus French in full, so the pairing contract (`translation_key`)
+# is exercised, and a short landing page for each of the other 32.
 [i18n]
 default_locale = "en"
 locales = ["en", "fr"]

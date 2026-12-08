@@ -162,133 +162,133 @@
       .speaking-page .spk-finalcta h2{margin-block-end:1rem}
       .speaking-page .spk-finalcta .spk-lede{margin:0 auto 1.7rem}
       .speaking-page .spk-finalcta .spk-cta-row{justify-content:center}
-      /* --- ISO 20022 MCP hub: Apple Partner Network styling ----------------
-         Scoped to .iso20022-mcp-page; accents use the site's own --spk-blue /
+      /* --- Product hub: partner-page styling ----------------
+         Scoped to .product-hub-page; accents use the site's own --spk-blue /
          --link-color so links + buttons stay on-brand. */
-      .iso20022-mcp-page section{margin-block:clamp(44px,7vw,96px)}
+      .product-hub-page section{margin-block:clamp(44px,7vw,96px)}
       /* Split hero: tightened block spacing so the terminal chrome bar and
          first command line land inside the initial viewport at 1440x900,
          and the terminal top edge is on-screen at 390x844. */
-      .iso20022-mcp-page .spk-hero{margin-block-start:clamp(8px,1.5vw,20px);padding-block:clamp(16px,2.5vw,32px) clamp(20px,3vw,40px)}
-      .iso20022-mcp-page .spk-hero-grid{grid-template-columns:1fr;gap:clamp(20px,3vw,40px)}
-      .iso20022-mcp-page .spk-hero h1{font-size:var(--fs-h1);line-height:1.08;letter-spacing:-.022em;font-weight:600;max-width:22ch;text-wrap:balance}
-      .iso20022-mcp-page .spk-hero .spk-lede{font-size:var(--fs-lead);line-height:var(--lh-lead);color:var(--ink-soft);max-width:46ch}
+      .product-hub-page .spk-hero{margin-block-start:clamp(8px,1.5vw,20px);padding-block:clamp(16px,2.5vw,32px) clamp(20px,3vw,40px)}
+      .product-hub-page .spk-hero-grid{grid-template-columns:1fr;gap:clamp(20px,3vw,40px)}
+      .product-hub-page .spk-hero h1{font-size:var(--fs-h1);line-height:1.08;letter-spacing:-.022em;font-weight:600;max-width:22ch;text-wrap:balance}
+      .product-hub-page .spk-hero .spk-lede{font-size:var(--fs-lead);line-height:var(--lh-lead);color:var(--ink-soft);max-width:46ch}
       /* Stacked (<1100px): the terminal sits directly under the CTA row;
          min-width:0 lets the figure shrink inside the grid track and keep
          its own inner overflow-x scroll for the long typed lines. */
-      .iso20022-mcp-page .mcp-hero-term{min-width:0}
-      .iso20022-mcp-page .spk-hero .spk-microproof{margin-block-start:clamp(1.6rem,2.5vw,2.2rem)}
+      .product-hub-page .mcp-hero-term{min-width:0}
+      .product-hub-page .spk-hero .spk-microproof{margin-block-start:clamp(1.6rem,2.5vw,2.2rem)}
       /* >=1100px: copy left, terminal right, vertically centered (the base
          .spk-hero-grid already carries align-items:center). The hero wrap
          widens to 1400px so the 83ch ask line fits the terminal column at
          the 12px code-font floor (column ~668px vs 83ch ~598px + padding);
          the microproof wrap widens with it so the left edges stay flush. */
-      @media (min-width:1100px){.iso20022-mcp-page .spk-hero-grid{max-width:var(--frame-wide);grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,4vw,56px)}.iso20022-mcp-page .spk-hero>.spk-wrap{max-width:var(--frame-wide)}}
-      .iso20022-mcp-page .mcp-hero-img{width:100%;border-radius:22px;aspect-ratio:16/8;object-fit:cover;display:block;background:var(--bg-alt)}
-      .iso20022-mcp-page .mcp-band-img{width:100%;border-radius:18px;aspect-ratio:16/6;object-fit:cover;display:block;background:var(--bg-alt)}
-      .iso20022-mcp-page .mcp-band-img-tall{width:100%;border-radius:18px;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--bg-alt)}
-      .iso20022-mcp-page .spk-head{max-width:42ch}
-      .iso20022-mcp-page .spk-head h2{font-size:var(--fs-h2);line-height:var(--lh-heading);letter-spacing:-.016em;font-weight:600;text-wrap:balance}
-      .iso20022-mcp-page .spk-paths{gap:clamp(16px,1.6vw,22px)}
-      .iso20022-mcp-page .spk-path{background:var(--bg-alt);border:0;border-radius:18px;padding:clamp(28px,3.2vw,44px)}
-      .iso20022-mcp-page .spk-path h3,.speaking-page .spk-path h3{font-size:var(--fs-h4);letter-spacing:-.01em;margin-block:.15rem .5rem}
-      .iso20022-mcp-page .mcp-icon{display:block;width:34px;height:34px;color:var(--ink);margin-block-end:1.15rem}
-      .iso20022-mcp-page .mcp-icon svg{width:100%;height:100%;stroke:currentColor;fill:none}
-      .iso20022-mcp-page .spk-band{background:transparent;color:inherit;border-radius:0;padding:0}
-      .iso20022-mcp-page .spk-band h2{color:var(--ink)}
-      .iso20022-mcp-page .spk-band p{color:var(--ink-soft)}
-      .iso20022-mcp-page .spk-band .spk-eyebrow{color:var(--spk-blue)}
-      .iso20022-mcp-page .mcp-start-cta{margin-block-start:1.8rem}
-      .iso20022-mcp-page .spk-path .spk-eyebrow{color:var(--ink-soft)}
-      @media (max-width:720px){.iso20022-mcp-page .spk-paths{grid-template-columns:1fr}}
-      /* --- MCP hub: trust flow (generate/validate local, human approval
+      @media (min-width:1100px){.product-hub-page .spk-hero-grid{max-width:var(--frame-wide);grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,4vw,56px)}.product-hub-page .spk-hero>.spk-wrap{max-width:var(--frame-wide)}}
+      .product-hub-page .mcp-hero-img{width:100%;border-radius:22px;aspect-ratio:16/8;object-fit:cover;display:block;background:var(--bg-alt)}
+      .product-hub-page .mcp-band-img{width:100%;border-radius:18px;aspect-ratio:16/6;object-fit:cover;display:block;background:var(--bg-alt)}
+      .product-hub-page .mcp-band-img-tall{width:100%;border-radius:18px;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--bg-alt)}
+      .product-hub-page .spk-head{max-width:42ch}
+      .product-hub-page .spk-head h2{font-size:var(--fs-h2);line-height:var(--lh-heading);letter-spacing:-.016em;font-weight:600;text-wrap:balance}
+      .product-hub-page .spk-paths{gap:clamp(16px,1.6vw,22px)}
+      .product-hub-page .spk-path{background:var(--bg-alt);border:0;border-radius:18px;padding:clamp(28px,3.2vw,44px)}
+      .product-hub-page .spk-path h3,.speaking-page .spk-path h3{font-size:var(--fs-h4);letter-spacing:-.01em;margin-block:.15rem .5rem}
+      .product-hub-page .mcp-icon{display:block;width:34px;height:34px;color:var(--ink);margin-block-end:1.15rem}
+      .product-hub-page .mcp-icon svg{width:100%;height:100%;stroke:currentColor;fill:none}
+      .product-hub-page .spk-band{background:transparent;color:inherit;border-radius:0;padding:0}
+      .product-hub-page .spk-band h2{color:var(--ink)}
+      .product-hub-page .spk-band p{color:var(--ink-soft)}
+      .product-hub-page .spk-band .spk-eyebrow{color:var(--spk-blue)}
+      .product-hub-page .mcp-start-cta{margin-block-start:1.8rem}
+      .product-hub-page .spk-path .spk-eyebrow{color:var(--ink-soft)}
+      @media (max-width:720px){.product-hub-page .spk-paths{grid-template-columns:1fr}}
+      /* --- Product hub: trust flow (generate/validate local, human approval
          wall before dispatch). All text pairs are AAA (>=7:1) in both
          themes: --ink 16.8/19.3, --ink-soft 11.4/14.2, --ink-soft on
          --bg-alt 10.1/11.4, --spk-blue on --bg 7.9/11.1, badge (--bg on
          --spk-blue) 7.9/11.1, --ink-faint 8.1/9.6, --ink on --card
          16.8/16.6, --spk-blue on --bg-alt 7.0/8.9. */
-      .iso20022-mcp-page .mcp-flow{list-style:none;margin:2.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.6vw,22px)}
-      .iso20022-mcp-page .mcp-step{min-width:0;position:relative;background:var(--bg-alt);border:2px solid transparent;border-radius:18px;padding:clamp(24px,2.6vw,36px)}
-      .iso20022-mcp-page .mcp-step-num{font-family:var(--spk-mono);font-size:var(--fs-micro);letter-spacing:var(--track-micro);color:var(--ink-soft);display:block;margin-block-end:.9rem;text-transform:uppercase;font-weight:600}
-      .iso20022-mcp-page .mcp-step h3{font-size:var(--fs-h4);margin-block-end:.55rem;line-height:var(--lh-card)}
-      .iso20022-mcp-page .mcp-step p{font-size:var(--fs-small);color:var(--ink-soft);margin:0}
-      .iso20022-mcp-page .mcp-step-gate{border-color:var(--spk-blue)}
-      .iso20022-mcp-page .mcp-gate-badge{position:absolute;inset-block-start:-.8em;inset-inline-start:clamp(24px,2.6vw,36px);background:var(--spk-blue);color:var(--bg);font-family:var(--spk-mono);font-size:var(--fs-micro);font-weight:600;text-transform:uppercase;letter-spacing:var(--track-micro);padding:.35em .9em;border-radius:20px}
-      @media (max-width:980px){.iso20022-mcp-page .mcp-flow{grid-template-columns:1fr 1fr}}
-      @media (max-width:560px){.iso20022-mcp-page .mcp-flow{grid-template-columns:1fr}}
-      /* --- MCP hub: security strip */
-      .iso20022-mcp-page .mcp-sec{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.4vw,32px);margin-block-start:2.4rem}
-      .iso20022-mcp-page .mcp-sec-cell .mcp-icon{width:28px;height:28px;margin-block-end:.9rem}
-      .iso20022-mcp-page .mcp-sec-cell .spk-eyebrow{margin-block-end:.5rem}
-      .iso20022-mcp-page .mcp-sec-cell h3{font-size:var(--fs-h4);margin-block-end:.5rem;line-height:var(--lh-card)}
-      .iso20022-mcp-page .mcp-sec-cell p{font-size:var(--fs-small);color:var(--ink-soft);margin:0}
-      @media (max-width:860px){.iso20022-mcp-page .mcp-sec{grid-template-columns:1fr 1fr}}
-      @media (max-width:520px){.iso20022-mcp-page .mcp-sec{grid-template-columns:1fr}}
-      /* --- MCP hub: code blocks + copy affordance */
-      .iso20022-mcp-page iso20022-simulator{display:block}
-      .iso20022-mcp-page iso20022-simulator:not(:defined){min-height:min(34rem,90vh)}
-      @media (scripting:none){.iso20022-mcp-page iso20022-simulator{min-height:0}}
-      .iso20022-mcp-page .mcp-code{background:var(--bg-alt);border:1px solid var(--spk-line);border-radius:12px;padding:14px 18px;margin:0;overflow-x:auto;scrollbar-width:none}
-      .iso20022-mcp-page .mcp-code code{font-family:var(--spk-mono);font-size:.8rem;line-height:1.6;color:var(--ink);background:transparent;white-space:pre}
-      .iso20022-mcp-page .mcp-client .mcp-code{overflow-x:visible;background:var(--card)}
-      .iso20022-mcp-page .mcp-client .mcp-code code{white-space:pre-wrap;overflow-wrap:anywhere}
-      @media (max-width:900px){.iso20022-mcp-page .mcp-code code{white-space:pre-wrap;overflow-wrap:anywhere}}
-      @media (pointer:coarse){.iso20022-mcp-page .mcp-copy,.article-tag{min-height:44px;display:inline-flex;align-items:center}}
+      .product-hub-page .mcp-flow{list-style:none;margin:2.6rem 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.6vw,22px)}
+      .product-hub-page .mcp-step{min-width:0;position:relative;background:var(--bg-alt);border:2px solid transparent;border-radius:18px;padding:clamp(24px,2.6vw,36px)}
+      .product-hub-page .mcp-step-num{font-family:var(--spk-mono);font-size:var(--fs-micro);letter-spacing:var(--track-micro);color:var(--ink-soft);display:block;margin-block-end:.9rem;text-transform:uppercase;font-weight:600}
+      .product-hub-page .mcp-step h3{font-size:var(--fs-h4);margin-block-end:.55rem;line-height:var(--lh-card)}
+      .product-hub-page .mcp-step p{font-size:var(--fs-small);color:var(--ink-soft);margin:0}
+      .product-hub-page .mcp-step-gate{border-color:var(--spk-blue)}
+      .product-hub-page .mcp-gate-badge{position:absolute;inset-block-start:-.8em;inset-inline-start:clamp(24px,2.6vw,36px);background:var(--spk-blue);color:var(--bg);font-family:var(--spk-mono);font-size:var(--fs-micro);font-weight:600;text-transform:uppercase;letter-spacing:var(--track-micro);padding:.35em .9em;border-radius:20px}
+      @media (max-width:980px){.product-hub-page .mcp-flow{grid-template-columns:1fr 1fr}}
+      @media (max-width:560px){.product-hub-page .mcp-flow{grid-template-columns:1fr}}
+      /* --- Product hub: security strip */
+      .product-hub-page .mcp-sec{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,2.4vw,32px);margin-block-start:2.4rem}
+      .product-hub-page .mcp-sec-cell .mcp-icon{width:28px;height:28px;margin-block-end:.9rem}
+      .product-hub-page .mcp-sec-cell .spk-eyebrow{margin-block-end:.5rem}
+      .product-hub-page .mcp-sec-cell h3{font-size:var(--fs-h4);margin-block-end:.5rem;line-height:var(--lh-card)}
+      .product-hub-page .mcp-sec-cell p{font-size:var(--fs-small);color:var(--ink-soft);margin:0}
+      @media (max-width:860px){.product-hub-page .mcp-sec{grid-template-columns:1fr 1fr}}
+      @media (max-width:520px){.product-hub-page .mcp-sec{grid-template-columns:1fr}}
+      /* --- Product hub: code blocks + copy affordance */
+      .product-hub-page iso20022-simulator{display:block}
+      .product-hub-page iso20022-simulator:not(:defined){min-height:min(34rem,90vh)}
+      @media (scripting:none){.product-hub-page iso20022-simulator{min-height:0}}
+      .product-hub-page .mcp-code{background:var(--bg-alt);border:1px solid var(--spk-line);border-radius:12px;padding:14px 18px;margin:0;overflow-x:auto;scrollbar-width:none}
+      .product-hub-page .mcp-code code{font-family:var(--spk-mono);font-size:.8rem;line-height:1.6;color:var(--ink);background:transparent;white-space:pre}
+      .product-hub-page .mcp-client .mcp-code{overflow-x:visible;background:var(--card)}
+      .product-hub-page .mcp-client .mcp-code code{white-space:pre-wrap;overflow-wrap:anywhere}
+      @media (max-width:900px){.product-hub-page .mcp-code code{white-space:pre-wrap;overflow-wrap:anywhere}}
+      @media (pointer:coarse){.product-hub-page .mcp-copy,.article-tag{min-height:44px;display:inline-flex;align-items:center}}
       /* Copy buttons ride the shared .ap-cta-mini pill recipe (the generator
          emits class="ap-cta-mini mcp-copy"); only the button-element reset
          and the copied checkmark are added here. */
-      .iso20022-mcp-page .mcp-copy{margin-block-start:.6rem;align-self:flex-start;border:0;cursor:pointer;font-family:var(--spk-sans)}
-      .iso20022-mcp-page .mcp-copy[data-copied="1"]::after{content:" \2713"}
-      /* --- MCP hub: multi-client grid */
-      .iso20022-mcp-page .mcp-clients{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,1.6vw,22px);margin-block-start:2.4rem}
-      @media (min-width:901px){.iso20022-mcp-page .mcp-clients:not(.mcp-clients-3) > .mcp-client:last-child:nth-child(odd){grid-column:1 / -1}}
-      .iso20022-mcp-page .mcp-clients-3{grid-template-columns:repeat(3,minmax(0,1fr));margin-block-start:1.2rem}
-      .iso20022-mcp-page .mcp-client{min-width:0;background:var(--bg-alt);border-radius:18px;padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:.6rem}
-      .iso20022-mcp-page .mcp-client h3{font-size:var(--fs-h4);margin:0;line-height:var(--lh-card)}
-      .iso20022-mcp-page .mcp-client-where{font-size:var(--fs-meta);color:var(--ink-soft);margin:0 0 .4rem}
-      .iso20022-mcp-page .mcp-client p{margin:0}
-      .iso20022-mcp-page .mcp-client-remote p{font-size:var(--fs-small);color:var(--ink-soft)}
-      .iso20022-mcp-page .mcp-clients-label{font-family:var(--spk-mono);font-size:var(--fs-micro);text-transform:uppercase;letter-spacing:var(--track-micro);color:var(--ink-faint);margin-block:2.2rem .2rem;font-weight:600}
-      .iso20022-mcp-page .mcp-clients-foot{margin-block-start:1.6rem;font-size:var(--fs-meta);color:var(--ink-faint)}
-      @media (max-width:900px){.iso20022-mcp-page .mcp-clients,.iso20022-mcp-page .mcp-clients-3{grid-template-columns:1fr}}
-      /* --- MCP hub: CSS-only install tabs (radio inputs; :checked drives
+      .product-hub-page .mcp-copy{margin-block-start:.6rem;align-self:flex-start;border:0;cursor:pointer;font-family:var(--spk-sans)}
+      .product-hub-page .mcp-copy[data-copied="1"]::after{content:" \2713"}
+      /* --- Product hub: multi-client grid */
+      .product-hub-page .mcp-clients{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,1.6vw,22px);margin-block-start:2.4rem}
+      @media (min-width:901px){.product-hub-page .mcp-clients:not(.mcp-clients-3) > .mcp-client:last-child:nth-child(odd){grid-column:1 / -1}}
+      .product-hub-page .mcp-clients-3{grid-template-columns:repeat(3,minmax(0,1fr));margin-block-start:1.2rem}
+      .product-hub-page .mcp-client{min-width:0;background:var(--bg-alt);border-radius:18px;padding:clamp(22px,2.6vw,32px);display:flex;flex-direction:column;gap:.6rem}
+      .product-hub-page .mcp-client h3{font-size:var(--fs-h4);margin:0;line-height:var(--lh-card)}
+      .product-hub-page .mcp-client-where{font-size:var(--fs-meta);color:var(--ink-soft);margin:0 0 .4rem}
+      .product-hub-page .mcp-client p{margin:0}
+      .product-hub-page .mcp-client-remote p{font-size:var(--fs-small);color:var(--ink-soft)}
+      .product-hub-page .mcp-clients-label{font-family:var(--spk-mono);font-size:var(--fs-micro);text-transform:uppercase;letter-spacing:var(--track-micro);color:var(--ink-faint);margin-block:2.2rem .2rem;font-weight:600}
+      .product-hub-page .mcp-clients-foot{margin-block-start:1.6rem;font-size:var(--fs-meta);color:var(--ink-faint)}
+      @media (max-width:900px){.product-hub-page .mcp-clients,.product-hub-page .mcp-clients-3{grid-template-columns:1fr}}
+      /* --- Product hub: CSS-only install tabs (radio inputs; :checked drives
          the visible panel; radios stay keyboard-focusable; progressively
          enhanced by main.js to WAI-ARIA role=tablist/tab/tabpanel). */
-      .iso20022-mcp-page .mcp-tabs{margin-block-start:2.2rem}
-      .iso20022-mcp-page .mcp-tab-in{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%)}
-      .iso20022-mcp-page .mcp-tab-labels{display:flex;flex-wrap:wrap;gap:.5rem;border-block-end:1px solid var(--spk-line);margin-block-end:1.2rem}
-      .iso20022-mcp-page .mcp-tab-labels label,.iso20022-mcp-page .mcp-tab-labels [role="tab"]{font-family:var(--spk-sans);font-size:var(--fs-ui);font-weight:500;color:var(--ink-soft);padding:.7em 1.1em;border-block-end:2px solid transparent;cursor:pointer;background:transparent;border-block-start:0;border-inline:0;min-height:44px;display:inline-flex;align-items:center}
-      .iso20022-mcp-page .mcp-tab-labels label:hover,.iso20022-mcp-page .mcp-tab-labels [role="tab"]:hover{color:var(--ink)}
-      .iso20022-mcp-page .mcp-tab-labels [role="tab"][aria-selected="true"],.iso20022-mcp-page #mcp-tab-uvx:checked~.mcp-tab-labels label[for="mcp-tab-uvx"],.iso20022-mcp-page #mcp-tab-pip:checked~.mcp-tab-labels label[for="mcp-tab-pip"],.iso20022-mcp-page #mcp-tab-json:checked~.mcp-tab-labels label[for="mcp-tab-json"],.iso20022-mcp-page #mcp-tab-claude-code:checked~.mcp-tab-labels label[for="mcp-tab-claude-code"],.iso20022-mcp-page #mcp-tab-claude-desktop:checked~.mcp-tab-labels label[for="mcp-tab-claude-desktop"],.iso20022-mcp-page #mcp-tab-cursor:checked~.mcp-tab-labels label[for="mcp-tab-cursor"],.iso20022-mcp-page #mcp-tab-windsurf:checked~.mcp-tab-labels label[for="mcp-tab-windsurf"],.iso20022-mcp-page #mcp-tab-vscode:checked~.mcp-tab-labels label[for="mcp-tab-vscode"],.iso20022-mcp-page #mcp-tab-gemini:checked~.mcp-tab-labels label[for="mcp-tab-gemini"],.iso20022-mcp-page #mcp-tab-codex:checked~.mcp-tab-labels label[for="mcp-tab-codex"],.iso20022-mcp-page #mcp-tab-agents:checked~.mcp-tab-labels label[for="mcp-tab-agents"]{color:var(--ink);border-block-end-color:var(--spk-blue)}
-      .iso20022-mcp-page .mcp-tab-labels [role="tab"]:focus-visible,.iso20022-mcp-page #mcp-tab-uvx:focus-visible~.mcp-tab-labels label[for="mcp-tab-uvx"],.iso20022-mcp-page #mcp-tab-pip:focus-visible~.mcp-tab-labels label[for="mcp-tab-pip"],.iso20022-mcp-page #mcp-tab-json:focus-visible~.mcp-tab-labels label[for="mcp-tab-json"],.iso20022-mcp-page #mcp-tab-claude-code:focus-visible~.mcp-tab-labels label[for="mcp-tab-claude-code"],.iso20022-mcp-page #mcp-tab-claude-desktop:focus-visible~.mcp-tab-labels label[for="mcp-tab-claude-desktop"],.iso20022-mcp-page #mcp-tab-cursor:focus-visible~.mcp-tab-labels label[for="mcp-tab-cursor"],.iso20022-mcp-page #mcp-tab-windsurf:focus-visible~.mcp-tab-labels label[for="mcp-tab-windsurf"],.iso20022-mcp-page #mcp-tab-vscode:focus-visible~.mcp-tab-labels label[for="mcp-tab-vscode"],.iso20022-mcp-page #mcp-tab-gemini:focus-visible~.mcp-tab-labels label[for="mcp-tab-gemini"],.iso20022-mcp-page #mcp-tab-codex:focus-visible~.mcp-tab-labels label[for="mcp-tab-codex"],.iso20022-mcp-page #mcp-tab-agents:focus-visible~.mcp-tab-labels label[for="mcp-tab-agents"]{outline:2px solid var(--focus-ring-color);outline-offset:2px}
-      .iso20022-mcp-page .mcp-tab-panel{display:none}
-      .iso20022-mcp-page .mcp-tab-panel[data-active="1"],.iso20022-mcp-page #mcp-tab-uvx:checked~#mcp-panel-uvx,.iso20022-mcp-page #mcp-tab-pip:checked~#mcp-panel-pip,.iso20022-mcp-page #mcp-tab-json:checked~#mcp-panel-json,.iso20022-mcp-page #mcp-tab-claude-code:checked~#mcp-panel-claude-code,.iso20022-mcp-page #mcp-tab-claude-desktop:checked~#mcp-panel-claude-desktop,.iso20022-mcp-page #mcp-tab-cursor:checked~#mcp-panel-cursor,.iso20022-mcp-page #mcp-tab-windsurf:checked~#mcp-panel-windsurf,.iso20022-mcp-page #mcp-tab-vscode:checked~#mcp-panel-vscode,.iso20022-mcp-page #mcp-tab-gemini:checked~#mcp-panel-gemini,.iso20022-mcp-page #mcp-tab-codex:checked~#mcp-panel-codex,.iso20022-mcp-page #mcp-tab-agents:checked~#mcp-panel-agents{display:block}
-      .iso20022-mcp-page .mcp-tab-note{margin-block-start:.9rem;font-size:var(--fs-meta);color:var(--ink-soft)}
-      .iso20022-mcp-page .mcp-advisory-card{margin-block-start:2.4rem;padding:clamp(24px,3vw,36px);border-radius:18px;background:var(--bg-alt);border:1px solid var(--spk-line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem}
-      .iso20022-mcp-page .mcp-advisory-copy{max-width:60ch}
-      .iso20022-mcp-page .mcp-advisory-copy h3{font-size:var(--fs-h4);margin:0 0 .4rem}
-      .iso20022-mcp-page .mcp-advisory-copy p{font-size:var(--fs-small);color:var(--ink-soft);margin:0}
-      .iso20022-mcp-page .mcp-advisory-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
-      .iso20022-mcp-page .mcp-method-details{margin-block-start:1.4rem;border-block-start:1px solid var(--spk-line);padding-block-start:1rem}
-      .iso20022-mcp-page .mcp-method-details > summary{cursor:pointer;font-family:var(--spk-mono);font-size:var(--fs-micro);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--spk-blue);min-height:44px;display:inline-flex;align-items:center}
-      .iso20022-mcp-page .mcp-lens-details > summary{cursor:pointer;font-family:var(--spk-mono);font-size:var(--fs-meta);font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--spk-blue);padding:.6rem 0;min-height:44px;display:inline-flex;align-items:center}
-      .iso20022-mcp-page:not([data-lens="boards"]):not([data-lens="regulators"]) .mcp-lens-details > summary{display:none}
-      /* --- MCP hub: captured tool-schema viewer. Canonical .qa accordion
+      .product-hub-page .mcp-tabs{margin-block-start:2.2rem}
+      .product-hub-page .mcp-tab-in{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%)}
+      .product-hub-page .mcp-tab-labels{display:flex;flex-wrap:wrap;gap:.5rem;border-block-end:1px solid var(--spk-line);margin-block-end:1.2rem}
+      .product-hub-page .mcp-tab-labels label,.product-hub-page .mcp-tab-labels [role="tab"]{font-family:var(--spk-sans);font-size:var(--fs-ui);font-weight:500;color:var(--ink-soft);padding:.7em 1.1em;border-block-end:2px solid transparent;cursor:pointer;background:transparent;border-block-start:0;border-inline:0;min-height:44px;display:inline-flex;align-items:center}
+      .product-hub-page .mcp-tab-labels label:hover,.product-hub-page .mcp-tab-labels [role="tab"]:hover{color:var(--ink)}
+      .product-hub-page .mcp-tab-labels [role="tab"][aria-selected="true"],.product-hub-page #mcp-tab-uvx:checked~.mcp-tab-labels label[for="mcp-tab-uvx"],.product-hub-page #mcp-tab-pip:checked~.mcp-tab-labels label[for="mcp-tab-pip"],.product-hub-page #mcp-tab-json:checked~.mcp-tab-labels label[for="mcp-tab-json"],.product-hub-page #mcp-tab-claude-code:checked~.mcp-tab-labels label[for="mcp-tab-claude-code"],.product-hub-page #mcp-tab-claude-desktop:checked~.mcp-tab-labels label[for="mcp-tab-claude-desktop"],.product-hub-page #mcp-tab-cursor:checked~.mcp-tab-labels label[for="mcp-tab-cursor"],.product-hub-page #mcp-tab-windsurf:checked~.mcp-tab-labels label[for="mcp-tab-windsurf"],.product-hub-page #mcp-tab-vscode:checked~.mcp-tab-labels label[for="mcp-tab-vscode"],.product-hub-page #mcp-tab-gemini:checked~.mcp-tab-labels label[for="mcp-tab-gemini"],.product-hub-page #mcp-tab-codex:checked~.mcp-tab-labels label[for="mcp-tab-codex"],.product-hub-page #mcp-tab-agents:checked~.mcp-tab-labels label[for="mcp-tab-agents"]{color:var(--ink);border-block-end-color:var(--spk-blue)}
+      .product-hub-page .mcp-tab-labels [role="tab"]:focus-visible,.product-hub-page #mcp-tab-uvx:focus-visible~.mcp-tab-labels label[for="mcp-tab-uvx"],.product-hub-page #mcp-tab-pip:focus-visible~.mcp-tab-labels label[for="mcp-tab-pip"],.product-hub-page #mcp-tab-json:focus-visible~.mcp-tab-labels label[for="mcp-tab-json"],.product-hub-page #mcp-tab-claude-code:focus-visible~.mcp-tab-labels label[for="mcp-tab-claude-code"],.product-hub-page #mcp-tab-claude-desktop:focus-visible~.mcp-tab-labels label[for="mcp-tab-claude-desktop"],.product-hub-page #mcp-tab-cursor:focus-visible~.mcp-tab-labels label[for="mcp-tab-cursor"],.product-hub-page #mcp-tab-windsurf:focus-visible~.mcp-tab-labels label[for="mcp-tab-windsurf"],.product-hub-page #mcp-tab-vscode:focus-visible~.mcp-tab-labels label[for="mcp-tab-vscode"],.product-hub-page #mcp-tab-gemini:focus-visible~.mcp-tab-labels label[for="mcp-tab-gemini"],.product-hub-page #mcp-tab-codex:focus-visible~.mcp-tab-labels label[for="mcp-tab-codex"],.product-hub-page #mcp-tab-agents:focus-visible~.mcp-tab-labels label[for="mcp-tab-agents"]{outline:2px solid var(--focus-ring-color);outline-offset:2px}
+      .product-hub-page .mcp-tab-panel{display:none}
+      .product-hub-page .mcp-tab-panel[data-active="1"],.product-hub-page #mcp-tab-uvx:checked~#mcp-panel-uvx,.product-hub-page #mcp-tab-pip:checked~#mcp-panel-pip,.product-hub-page #mcp-tab-json:checked~#mcp-panel-json,.product-hub-page #mcp-tab-claude-code:checked~#mcp-panel-claude-code,.product-hub-page #mcp-tab-claude-desktop:checked~#mcp-panel-claude-desktop,.product-hub-page #mcp-tab-cursor:checked~#mcp-panel-cursor,.product-hub-page #mcp-tab-windsurf:checked~#mcp-panel-windsurf,.product-hub-page #mcp-tab-vscode:checked~#mcp-panel-vscode,.product-hub-page #mcp-tab-gemini:checked~#mcp-panel-gemini,.product-hub-page #mcp-tab-codex:checked~#mcp-panel-codex,.product-hub-page #mcp-tab-agents:checked~#mcp-panel-agents{display:block}
+      .product-hub-page .mcp-tab-note{margin-block-start:.9rem;font-size:var(--fs-meta);color:var(--ink-soft)}
+      .product-hub-page .mcp-advisory-card{margin-block-start:2.4rem;padding:clamp(24px,3vw,36px);border-radius:18px;background:var(--bg-alt);border:1px solid var(--spk-line);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.2rem 2rem}
+      .product-hub-page .mcp-advisory-copy{max-width:60ch}
+      .product-hub-page .mcp-advisory-copy h3{font-size:var(--fs-h4);margin:0 0 .4rem}
+      .product-hub-page .mcp-advisory-copy p{font-size:var(--fs-small);color:var(--ink-soft);margin:0}
+      .product-hub-page .mcp-advisory-actions{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
+      .product-hub-page .mcp-method-details{margin-block-start:1.4rem;border-block-start:1px solid var(--spk-line);padding-block-start:1rem}
+      .product-hub-page .mcp-method-details > summary{cursor:pointer;font-family:var(--spk-mono);font-size:var(--fs-micro);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--spk-blue);min-height:44px;display:inline-flex;align-items:center}
+      .product-hub-page .mcp-lens-details > summary{cursor:pointer;font-family:var(--spk-mono);font-size:var(--fs-meta);font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--spk-blue);padding:.6rem 0;min-height:44px;display:inline-flex;align-items:center}
+      .product-hub-page:not([data-lens="boards"]):not([data-lens="regulators"]) .mcp-lens-details > summary{display:none}
+      /* --- Product hub: captured tool-schema viewer. Canonical .qa accordion
          (marker, hairline rows, width and typography come from the shared
          .qa-item rules); the hub only adds the three-part summary layout:
          tool name chip + one-line brief. */
-      .iso20022-mcp-page .mcp-schemas{margin-block-start:2.2rem}
-      .iso20022-mcp-page .mcp-schema > summary .spk-mono{font-size:var(--fs-meta);flex:none}
-      .iso20022-mcp-page .mcp-schema-sum{font-size:var(--fs-meta);font-weight:400;color:var(--ink-soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
-      .iso20022-mcp-page .mcp-schema-body p{font-size:var(--fs-small);color:var(--ink-soft);max-width:72ch;margin-block-end:.9rem}
-      .iso20022-mcp-page .mcp-props{list-style:none;margin:0;padding:0}
-      .iso20022-mcp-page .mcp-props li{display:grid;grid-template-columns:minmax(110px,max-content) max-content 1fr;gap:.4rem 1.2rem;font-size:var(--fs-meta);padding-block:.5em;border-block-start:1px solid var(--spk-line)}
-      .iso20022-mcp-page .mcp-prop-type{font-family:var(--spk-mono);font-size:var(--fs-meta);color:var(--ink-faint);text-transform:uppercase;letter-spacing:.06em}
-      .iso20022-mcp-page .mcp-prop-desc{color:var(--ink-soft)}
-      .iso20022-mcp-page .mcp-props-none{font-size:var(--fs-meta);color:var(--ink-faint)}
-      .iso20022-mcp-page .mcp-schema-note{margin-block-start:1.4rem;font-size:var(--fs-meta);color:var(--ink-faint)}
-      @media (max-width:640px){.iso20022-mcp-page .mcp-props li{grid-template-columns:1fr;gap:.15rem}.iso20022-mcp-page .mcp-schema-sum{display:none}}
-      /* --- MCP hub: hero terminal (corral-README-style animated session),
+      .product-hub-page .mcp-schemas{margin-block-start:2.2rem}
+      .product-hub-page .mcp-schema > summary .spk-mono{font-size:var(--fs-meta);flex:none}
+      .product-hub-page .mcp-schema-sum{font-size:var(--fs-meta);font-weight:400;color:var(--ink-soft);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:1}
+      .product-hub-page .mcp-schema-body p{font-size:var(--fs-small);color:var(--ink-soft);max-width:72ch;margin-block-end:.9rem}
+      .product-hub-page .mcp-props{list-style:none;margin:0;padding:0}
+      .product-hub-page .mcp-props li{display:grid;grid-template-columns:minmax(110px,max-content) max-content 1fr;gap:.4rem 1.2rem;font-size:var(--fs-meta);padding-block:.5em;border-block-start:1px solid var(--spk-line)}
+      .product-hub-page .mcp-prop-type{font-family:var(--spk-mono);font-size:var(--fs-meta);color:var(--ink-faint);text-transform:uppercase;letter-spacing:.06em}
+      .product-hub-page .mcp-prop-desc{color:var(--ink-soft)}
+      .product-hub-page .mcp-props-none{font-size:var(--fs-meta);color:var(--ink-faint)}
+      .product-hub-page .mcp-schema-note{margin-block-start:1.4rem;font-size:var(--fs-meta);color:var(--ink-faint)}
+      @media (max-width:640px){.product-hub-page .mcp-props li{grid-template-columns:1fr;gap:.15rem}.product-hub-page .mcp-schema-sum{display:none}}
+      /* --- Product hub: hero terminal (README-style animated session),
          embedded as the second .spk-hero-grid cell so it is above the fold
          on first load (right column at >=1100px, stacked under the CTA row
          below). CSS-only: typed lines clip their width with steps(); output
@@ -299,39 +299,39 @@
          #f0f6fc 17.39:1, #9ea7b3 7.78:1, #7ee787 12.32:1, #79c0ff 9.73:1;
          title bar #c9d1d9 on #161b22 11.21:1.
          Typed-line ch widths are len(text) incl. the prompt glyph and MUST
-         match _TERM_LINES in build_iso20022_mcp.py: 72ch / 17ch / 83ch. */
-      .iso20022-mcp-page .mcp-term{margin:0;background:#0d1117;border:1px solid #30363d;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px -32px rgba(13,27,42,.45)}
-      .iso20022-mcp-page .mcp-term-bar{display:flex;align-items:center;gap:8px;background:#161b22;border-block-end:1px solid #30363d;padding:12px 16px}
-      .iso20022-mcp-page .mcp-term-dot{width:12px;height:12px;border-radius:50%;background:#30363d;flex:none}
-      .iso20022-mcp-page .mcp-term-title{font-family:var(--spk-mono);font-size:.76rem;letter-spacing:.04em;color:#c9d1d9;margin-inline-start:8px}
-      .iso20022-mcp-page .mcp-term-body{margin:0;padding:clamp(18px,2.4vw,30px);overflow-x:auto;background:transparent;border:0}
-      .iso20022-mcp-page .mcp-term-body code{display:block;font-family:var(--spk-mono);font-size:clamp(.78rem,1.1vw,.92rem);line-height:1.9;color:#f0f6fc;background:transparent;padding:0;white-space:pre}
+         match the typed lines in the page body: 72ch / 17ch / 83ch. */
+      .product-hub-page .mcp-term{margin:0;background:#0d1117;border:1px solid #30363d;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px -32px rgba(13,27,42,.45)}
+      .product-hub-page .mcp-term-bar{display:flex;align-items:center;gap:8px;background:#161b22;border-block-end:1px solid #30363d;padding:12px 16px}
+      .product-hub-page .mcp-term-dot{width:12px;height:12px;border-radius:50%;background:#30363d;flex:none}
+      .product-hub-page .mcp-term-title{font-family:var(--spk-mono);font-size:.76rem;letter-spacing:.04em;color:#c9d1d9;margin-inline-start:8px}
+      .product-hub-page .mcp-term-body{margin:0;padding:clamp(18px,2.4vw,30px);overflow-x:auto;background:transparent;border:0}
+      .product-hub-page .mcp-term-body code{display:block;font-family:var(--spk-mono);font-size:clamp(.78rem,1.1vw,.92rem);line-height:1.9;color:#f0f6fc;background:transparent;padding:0;white-space:pre}
       /* In the split hero the terminal shares the row with the copy, so the
          code steps down to the 12px floor (0.75rem); at that size the 83ch
          ask line fits the ~668px right column without inner scroll. */
-      @media (min-width:1100px){.iso20022-mcp-page .mcp-term-body code{font-size:.75rem}}
-      .iso20022-mcp-page .mcp-tl{display:block;min-width:0}
-      .iso20022-mcp-page .mcp-tl-ps{color:#7ee787}
-      .iso20022-mcp-page .mcp-tl-ask .mcp-tl-ps{color:#79c0ff}
-      .iso20022-mcp-page .mcp-tl-out{color:#9ea7b3}
-      .iso20022-mcp-page .mcp-tl-ok{color:#7ee787}
-      .iso20022-mcp-page .mcp-tl-caret::after{content:"\258B";color:#79c0ff;animation:mcpblink 1.1s step-end infinite}
+      @media (min-width:1100px){.product-hub-page .mcp-term-body code{font-size:.75rem}}
+      .product-hub-page .mcp-tl{display:block;min-width:0}
+      .product-hub-page .mcp-tl-ps{color:#7ee787}
+      .product-hub-page .mcp-tl-ask .mcp-tl-ps{color:#79c0ff}
+      .product-hub-page .mcp-tl-out{color:#9ea7b3}
+      .product-hub-page .mcp-tl-ok{color:#7ee787}
+      .product-hub-page .mcp-tl-caret::after{content:"\258B";color:#79c0ff;animation:mcpblink 1.1s step-end infinite}
       @keyframes mcptype{from{width:0}to{width:var(--tw)}}
       @keyframes mcpfade{from{opacity:0}to{opacity:1}}
       @keyframes mcpblink{50%{opacity:0}}
-      .iso20022-mcp-page .mcp-tl-typed{overflow:hidden;white-space:nowrap;width:var(--tw);animation:mcptype var(--td) steps(var(--ts),end) both;animation-delay:var(--ta)}
-      .iso20022-mcp-page .mcp-tl-fade{animation:mcpfade .3s ease both;animation-delay:var(--ta)}
+      .product-hub-page .mcp-tl-typed{overflow:hidden;white-space:nowrap;width:var(--tw);animation:mcptype var(--td) steps(var(--ts),end) both;animation-delay:var(--ta)}
+      .product-hub-page .mcp-tl-fade{animation:mcpfade .3s ease both;animation-delay:var(--ta)}
       /* Now above the fold, so the session starts almost immediately
          (.2s initial delay; the whole schedule shifts up with it). */
-      .iso20022-mcp-page .mcp-tl-t1{--tw:72ch;--ts:72;--td:1.9s;--ta:.2s}
-      .iso20022-mcp-page .mcp-tl-t2{--tw:17ch;--ts:17;--td:.6s;--ta:2.5s}
-      .iso20022-mcp-page .mcp-tl-f3{--ta:3.3s}
-      .iso20022-mcp-page .mcp-tl-t3b{--tw:8ch;--ts:8;--td:.5s;--ta:4s}
-      .iso20022-mcp-page .mcp-tl-t4{--tw:83ch;--ts:83;--td:2.2s;--ta:4.9s}
-      .iso20022-mcp-page .mcp-tl-f5{--ta:7.4s}
-      .iso20022-mcp-page .mcp-tl-f6{--ta:8.1s}
-      @media (prefers-reduced-motion:reduce){.iso20022-mcp-page .mcp-tl-typed,.iso20022-mcp-page .mcp-tl-fade{animation:none;width:auto;opacity:1}.iso20022-mcp-page .mcp-tl-caret::after{animation:none}}
-      /* --- MCP hub: benchmark additions (board tiles / regulators cards
+      .product-hub-page .mcp-tl-t1{--tw:72ch;--ts:72;--td:1.9s;--ta:.2s}
+      .product-hub-page .mcp-tl-t2{--tw:17ch;--ts:17;--td:.6s;--ta:2.5s}
+      .product-hub-page .mcp-tl-f3{--ta:3.3s}
+      .product-hub-page .mcp-tl-t3b{--tw:8ch;--ts:8;--td:.5s;--ta:4s}
+      .product-hub-page .mcp-tl-t4{--tw:83ch;--ts:83;--td:2.2s;--ta:4.9s}
+      .product-hub-page .mcp-tl-f5{--ta:7.4s}
+      .product-hub-page .mcp-tl-f6{--ta:8.1s}
+      @media (prefers-reduced-motion:reduce){.product-hub-page .mcp-tl-typed,.product-hub-page .mcp-tl-fade{animation:none;width:auto;opacity:1}.product-hub-page .mcp-tl-caret::after{animation:none}}
+      /* --- Product hub: benchmark additions (board tiles / regulators cards
          reuse spk-paths; capability + proof + adoption reuse spk-stats).
          Text pairs, computed light/dark, all AAA (>= 7:1):
          --ink on --bg 16.83/19.29, --ink on --bg-alt 14.92/15.46,
@@ -343,33 +343,33 @@
          --ink-faint. The .read-as control is the homepage component
          (its own tokens, validated there); the hub only re-aligns its
          wrap to the spk grid. */
-      .iso20022-mcp-page .read-as{max-width:var(--frame-wide);margin-inline:auto;padding:28px var(--gutter) 0}
-      .iso20022-mcp-page .mcp-sec.mcp-3col{grid-template-columns:repeat(3,1fr)}
-      @media (max-width:860px){.iso20022-mcp-page .mcp-sec.mcp-3col{grid-template-columns:1fr 1fr}}
-      @media (max-width:520px){.iso20022-mcp-page .mcp-sec.mcp-3col{grid-template-columns:1fr}}
-      .iso20022-mcp-page .spk-stats.mcp-stats-3{grid-template-columns:repeat(3,1fr)}
-      @media (max-width:640px){.iso20022-mcp-page .spk-stats.mcp-stats-3{grid-template-columns:repeat(2,1fr)}}
-      .iso20022-mcp-page .mcp-note{margin-block-start:1.9rem;font-size:var(--fs-small);line-height:1.65;color:var(--ink-soft);max-width:76ch}
-      .iso20022-mcp-page .mcp-prompts{display:grid;gap:clamp(16px,1.6vw,22px);margin-block-start:2.4rem}
-      .iso20022-mcp-page .mcp-prompt{background:var(--bg-alt);border-radius:18px;padding:clamp(24px,3vw,40px)}
-      .iso20022-mcp-page .mcp-prompt h3{font-size:var(--fs-h4);margin-block:.15rem .4rem;line-height:var(--lh-card)}
-      .iso20022-mcp-page .mcp-prompt .spk-eyebrow{color:var(--ink-soft);margin-block-end:.8rem}
-      .iso20022-mcp-page .mcp-prompt-meta{font-family:var(--spk-mono);font-size:var(--fs-meta);letter-spacing:.02em;color:var(--ink-soft);margin:0 0 .4rem}
-      .iso20022-mcp-page .mcp-prompt-label{font-family:var(--spk-mono);font-size:var(--fs-micro);font-weight:600;text-transform:uppercase;letter-spacing:var(--track-micro);color:var(--ink-soft);margin-block:1.3rem .5rem}
-      .iso20022-mcp-page .mcp-prompt .mcp-code{background:var(--card)}
-      .iso20022-mcp-page .mcp-prompt .mcp-code code{white-space:pre-wrap;overflow-wrap:anywhere}
-      .iso20022-mcp-page .mcp-prompt-note{margin-block-start:1rem;font-size:var(--fs-small);color:var(--ink-soft)}
-      /* --- MCP hub: 9-server architecture & rail matrix + FAQ accordion -- */
-      .iso20022-mcp-page .mcp-table-wrap{margin-block-start:2.4rem;overflow-x:auto;scrollbar-width:none;border:1px solid var(--spk-line);border-radius:16px;background:var(--card)}
-      .iso20022-mcp-page .mcp-table{width:100%;border-collapse:collapse;font-size:var(--fs-meta);line-height:1.55;margin:0}
-      .iso20022-mcp-page .mcp-table th{text-align:start;vertical-align:top}
-      .iso20022-mcp-page .mcp-table thead th{font-family:var(--spk-mono);font-size:var(--fs-micro);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);padding:14px 10px;border-block-end:1px solid var(--spk-line);background:var(--bg-alt);white-space:nowrap}
-      .iso20022-mcp-page .mcp-table tbody th,.iso20022-mcp-page .mcp-table tbody td{padding:14px 10px;border-block-end:1px solid var(--spk-line);color:var(--ink-soft);vertical-align:top}
-      .iso20022-mcp-page .mcp-table tbody tr:last-child th,.iso20022-mcp-page .mcp-table tbody tr:last-child td{border-block-end:0}
-      .iso20022-mcp-page .mcp-table tbody th{font-weight:600;color:var(--ink);background:transparent;white-space:nowrap}
-      .iso20022-mcp-page .mcp-table code{font-family:var(--spk-mono);font-size:.78rem;color:var(--ink);background:transparent;padding:0;border:0}
-      .iso20022-mcp-page .mcp-faq-list{margin-block-start:2.2rem}
-      .iso20022-mcp-page .mcp-faq-body p{font-size:var(--fs-small);line-height:1.65;color:var(--ink-soft);max-width:74ch;margin:0}
+      .product-hub-page .read-as{max-width:var(--frame-wide);margin-inline:auto;padding:28px var(--gutter) 0}
+      .product-hub-page .mcp-sec.mcp-3col{grid-template-columns:repeat(3,1fr)}
+      @media (max-width:860px){.product-hub-page .mcp-sec.mcp-3col{grid-template-columns:1fr 1fr}}
+      @media (max-width:520px){.product-hub-page .mcp-sec.mcp-3col{grid-template-columns:1fr}}
+      .product-hub-page .spk-stats.mcp-stats-3{grid-template-columns:repeat(3,1fr)}
+      @media (max-width:640px){.product-hub-page .spk-stats.mcp-stats-3{grid-template-columns:repeat(2,1fr)}}
+      .product-hub-page .mcp-note{margin-block-start:1.9rem;font-size:var(--fs-small);line-height:1.65;color:var(--ink-soft);max-width:76ch}
+      .product-hub-page .mcp-prompts{display:grid;gap:clamp(16px,1.6vw,22px);margin-block-start:2.4rem}
+      .product-hub-page .mcp-prompt{background:var(--bg-alt);border-radius:18px;padding:clamp(24px,3vw,40px)}
+      .product-hub-page .mcp-prompt h3{font-size:var(--fs-h4);margin-block:.15rem .4rem;line-height:var(--lh-card)}
+      .product-hub-page .mcp-prompt .spk-eyebrow{color:var(--ink-soft);margin-block-end:.8rem}
+      .product-hub-page .mcp-prompt-meta{font-family:var(--spk-mono);font-size:var(--fs-meta);letter-spacing:.02em;color:var(--ink-soft);margin:0 0 .4rem}
+      .product-hub-page .mcp-prompt-label{font-family:var(--spk-mono);font-size:var(--fs-micro);font-weight:600;text-transform:uppercase;letter-spacing:var(--track-micro);color:var(--ink-soft);margin-block:1.3rem .5rem}
+      .product-hub-page .mcp-prompt .mcp-code{background:var(--card)}
+      .product-hub-page .mcp-prompt .mcp-code code{white-space:pre-wrap;overflow-wrap:anywhere}
+      .product-hub-page .mcp-prompt-note{margin-block-start:1rem;font-size:var(--fs-small);color:var(--ink-soft)}
+      /* --- Product hub: 9-server architecture & rail matrix + FAQ accordion -- */
+      .product-hub-page .mcp-table-wrap{margin-block-start:2.4rem;overflow-x:auto;scrollbar-width:none;border:1px solid var(--spk-line);border-radius:16px;background:var(--card)}
+      .product-hub-page .mcp-table{width:100%;border-collapse:collapse;font-size:var(--fs-meta);line-height:1.55;margin:0}
+      .product-hub-page .mcp-table th{text-align:start;vertical-align:top}
+      .product-hub-page .mcp-table thead th{font-family:var(--spk-mono);font-size:var(--fs-micro);font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);padding:14px 10px;border-block-end:1px solid var(--spk-line);background:var(--bg-alt);white-space:nowrap}
+      .product-hub-page .mcp-table tbody th,.product-hub-page .mcp-table tbody td{padding:14px 10px;border-block-end:1px solid var(--spk-line);color:var(--ink-soft);vertical-align:top}
+      .product-hub-page .mcp-table tbody tr:last-child th,.product-hub-page .mcp-table tbody tr:last-child td{border-block-end:0}
+      .product-hub-page .mcp-table tbody th{font-weight:600;color:var(--ink);background:transparent;white-space:nowrap}
+      .product-hub-page .mcp-table code{font-family:var(--spk-mono);font-size:.78rem;color:var(--ink);background:transparent;padding:0;border:0}
+      .product-hub-page .mcp-faq-list{margin-block-start:2.2rem}
+      .product-hub-page .mcp-faq-body p{font-size:var(--fs-small);line-height:1.65;color:var(--ink-soft);max-width:74ch;margin:0}
       /* ============================================================
          /trust/: enterprise governance & trust. Full-width band rhythm
          (tinted hero, white, tinted, ...), left-aligned, one measure.
@@ -468,243 +468,10 @@
 {{#block "schema"}}
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": "https://sebastienrousseau.com/#person",
-      "name": "Sebastien Rousseau",
-      "givenName": "Sebastien",
-      "familyName": "Rousseau",
-      "url": "https://sebastienrousseau.com/",
-      "image": "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp",
-      "jobTitle": "Senior Product Manager, Wholesale Payments & API",
-      "description": "Sebastien Rousseau is a senior payments and financial services leader with more than 20 years in payments, banking and digital technology. He leads wholesale payments API products at HSBC and is a member of the Emerging Payments Association Asia's Quantum-Safe Cryptography Working Group.",
-      "identifier": {
-        "@type": "PropertyValue",
-        "propertyID": "ORCID",
-        "value": "0009-0005-1434-284X",
-        "url": "https://orcid.org/0009-0005-1434-284X"
-      },
-      "worksFor": {
-        "@type": "Organization",
-        "@id": "https://www.hsbc.com/#organization",
-        "name": "HSBC",
-        "department": {
-          "@type": "Organization",
-          "name": "Commercial & Investment Banking"
-        },
-        "url": "https://www.hsbc.com/"
-      },
-      "email": "mailto:contact@sebastienrousseau.com",
-      "alumniOf": [
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "University of Westminster"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Institut Supérieur de Gestion"
-        },
-        {
-          "@type": "CollegeOrUniversity",
-          "name": "Université Sorbonne Nouvelle (Paris III)"
-        }
-      ],
-      "memberOf": [
-        {
-          "@type": "ProgramMembership",
-          "programName": "Quantum-Safe Cryptography Working Group",
-          "hostingOrganization": {
-            "@type": "Organization",
-            "name": "Emerging Payments Association Asia",
-            "url": "https://emergingpaymentsasia.org/"
-          }
-        },
-        {
-          "@type": "OrganizationRole",
-          "roleName": "Fellow",
-          "memberOf": {
-            "@type": "Organization",
-            "name": "Institution of Analysts and Programmers"
-          }
-        }
-      ],
-      "hasCredential": [
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Rust Programming: From Fundamentals to Advanced Concepts with AI-Assisted Development",
-          "credentialCategory": "certificate"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Quantum Computing Fundamentals",
-          "credentialCategory": "certificate"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "Docker Foundations Professional Certificate",
-          "credentialCategory": "certificate"
-        },
-        {
-          "@type": "EducationalOccupationalCredential",
-          "name": "AI Essentials for Marketers",
-          "credentialCategory": "certificate"
-        }
-      ],
-      "award": [
-        "Mobile Agency of the Year",
-        "Agency of the Year",
-        "Best Branded Social TV Award",
-        "Best 2nd Screen Experience for TV on Mobile or Tablet (Shazam for TV)"
-      ],
-      "knowsLanguage": [
-        {
-          "@type": "Language",
-          "alternateName": "en"
-        },
-        {
-          "@type": "Language",
-          "alternateName": "fr"
-        },
-        {
-          "@type": "Language",
-          "alternateName": "es"
-        },
-        {
-          "@type": "Language",
-          "alternateName": "de"
-        }
-      ],
-      "subjectOf": [
-        {"@id": "https://sebastienrousseau.com/#epaa-quantum-safe-payments"}
-      ],
-      "knowsAbout": [
-        {"@type": "DefinedTerm", "name": "Post-Quantum Cryptography", "sameAs": "https://en.wikipedia.org/wiki/Post-quantum_cryptography"},
-        {"@type": "DefinedTerm", "name": "ML-KEM (FIPS 203)", "sameAs": "https://csrc.nist.gov/pubs/fips/203/final"},
-        {"@type": "DefinedTerm", "name": "ML-DSA (FIPS 204)", "sameAs": "https://csrc.nist.gov/pubs/fips/204/final"},
-        {"@type": "DefinedTerm", "name": "ISO 20022", "sameAs": "https://en.wikipedia.org/wiki/ISO_20022"},
-        {"@type": "DefinedTerm", "name": "SWIFT gpi", "sameAs": "https://www.swift.com/our-solutions/swift-gpi"},
-        {"@type": "DefinedTerm", "name": "SEPA Instant Payments", "sameAs": "https://www.ecb.europa.eu/paym/integration/retail/instant_payments/html/index.en.html"},
-        {"@type": "DefinedTerm", "name": "FedNow Service", "sameAs": "https://www.federalreserve.gov/paymentsystems/fednow_about.htm"},
-        {"@type": "DefinedTerm", "name": "Real-Time Payments (RTP)", "sameAs": "https://www.theclearinghouse.org/payment-systems/rtp"},
-        {"@type": "DefinedTerm", "name": "Cross-border payments", "sameAs": "https://en.wikipedia.org/wiki/Cross-border_payments"},
-        {"@type": "DefinedTerm", "name": "Wholesale banking", "sameAs": "https://en.wikipedia.org/wiki/Wholesale_banking"},
-        {"@type": "DefinedTerm", "name": "Applied artificial intelligence in banking", "sameAs": "https://en.wikipedia.org/wiki/Applications_of_artificial_intelligence"},
-        {"@type": "DefinedTerm", "name": "Generative artificial intelligence", "sameAs": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence"}
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "London",
-        "addressCountry": "GB"
-      },
-      "sameAs": [
-        "https://orcid.org/0009-0005-1434-284X",
-        "https://x.com/wwdseb",
-        "https://www.linkedin.com/in/sebastienrousseau/",
-        "https://medium.com/@BankingOnQuantum",
-        "https://www.youtube.com/@BankingOnQuantum",
-        "https://github.com/sebastienrousseau",
-        "https://crates.io/users/sebastienrousseau",
-        "https://pypi.org/user/sebastienrousseau/"
-      ]
-    },
-    {
-      "@type": ["Organization", "Brand"],
-      "@id": "https://sebastienrousseau.com/#organization",
-      "name": "Sebastien Rousseau",
-      "alternateName": "Banking on Quantum",
-      "url": "https://sebastienrousseau.com/",
-      "logo": {
-        "@type": "ImageObject",
-        "@id": "https://sebastienrousseau.com/#logo",
-        "url": "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp",
-        "width": "512",
-        "height": "512",
-        "caption": "Sebastien Rousseau"
-      },
-      "founder": {"@id": "https://sebastienrousseau.com/#person"},
-      "editorialPolicy": "https://sebastienrousseau.com/editorial/",
-      "correctionsPolicy": "https://sebastienrousseau.com/editorial/#corrections",
-      "ethicsPolicy": "https://sebastienrousseau.com/editorial/",
-      "diversityPolicy": "https://sebastienrousseau.com/editorial/",
-      "sameAs": [
-        "https://github.com/sebastienrousseau",
-        "https://x.com/wwdseb",
-        "https://www.linkedin.com/in/sebastienrousseau/",
-        "https://medium.com/@BankingOnQuantum"
-      ]
-    },
-    {
-      "@type": "WebSite",
-      "@id": "https://sebastienrousseau.com/#website",
-      "url": "https://sebastienrousseau.com/",
-      "name": "Sebastien Rousseau",
-      "description": "Senior payments and financial services leader; leads wholesale payments API products at HSBC and works on quantum-safe payments with the EPAA.",
-      "publisher": {"@id": "https://sebastienrousseau.com/#organization"},
-      "author": {"@id": "https://sebastienrousseau.com/#person"},
-      "inLanguage": "{{language}}"
-    },
-    {
-      "@type": "ProfilePage",
-      "@id": "https://sebastienrousseau.com/#profile",
-      "mainEntity": {"@id": "https://sebastienrousseau.com/#person"},
-      "isPartOf": {"@id": "https://sebastienrousseau.com/#website"},
-      "name": "Sebastien Rousseau · Post-Quantum & ISO 20022 for Banking",
-      "url": "https://sebastienrousseau.com/",
-      "dateModified": "2026-10-15",
-      "inLanguage": "{{language}}"
-    },
-    {
-      "@type": "DigitalDocument",
-      "additionalType": "https://schema.org/ScholarlyArticle",
-      "@id": "https://sebastienrousseau.com/#epaa-quantum-safe-payments",
-      "name": "Quantum-Safe Payments: Why the Payments Industry Must Act Now",
-      "headline": "Quantum-Safe Payments: Why the Payments Industry Must Act Now",
-      "description": "Industry white paper produced for the Emerging Payments Association Asia (EPAA) setting out the harvest-now-decrypt-later threat and the migration roadmap across wholesale and real-time payment rails.",
-      "url": "https://emergingpaymentsasia.org/wp-content/uploads/2026/11/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now-updated.pdf",
-      "encodingFormat": "application/pdf",
-      "datePublished": "2025-09-01",
-      "author": {"@id": "https://sebastienrousseau.com/#person"},
-      "publisher": {
-        "@type": "Organization",
-        "name": "Emerging Payments Association Asia",
-        "url": "https://emergingpaymentsasia.org/"
-      },
-      "inLanguage": "{{language}}"
-    },
-    {
-      "@type": "ItemList",
-      "@id": "https://sebastienrousseau.com/#latest-articles",
-      "name": "From the desk",
-      "numberOfItems": 3,
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Why the FCA Is Regulating AI Without an AI Rulebook",
-          "url": "https://sebastienrousseau.com/2026-10-28-why-the-fca-is-regulating-ai-without-an-ai-rulebook/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "The Mystery Seeds Behind NIST's Curves Were Never Hashes, and Claude Found Out in Under Half an Hour",
-          "url": "https://sebastienrousseau.com/2026-10-26-mystery-seeds-behind-nist-curves-were-never-hashes-claude/"
-        },
-        {
-          "@type": "ListItem",
-          "position": 3,
-          "name": "Agentic AI breaks the assumption behind every task-exposure forecast",
-          "url": "https://sebastienrousseau.com/2026-10-25-agentic-ai-breaks-the-assumption-behind-every-task-exposure-forecast/"
-        }
-      ]
-    }
-  ]
-}
+{{!schema_graph}}
     </script>
 
         <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","about":"Banking, payments, AI and post-quantum cryptography","author":{"@id":"https://sebastienrousseau.com/#person"},"isPartOf":{"@id":"https://sebastienrousseau.com/#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://sebastienrousseau.com/"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","about":"{{collection_about}}","author":{"@id":"{{brand_url}}#person"},"isPartOf":{"@id":"{{brand_url}}#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}]}
     </script>
 {{/block}}

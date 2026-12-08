@@ -1,5 +1,4 @@
 // SPDX-FileCopyrightText: 2020-2026 Google LLC
-// SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 //
 // Vendored Core Web Vitals (v4.2.4 attribution-compatible build, MIT)

@@ -1,4 +1,3 @@
-// SPDX-FileCopyrightText: 2007-2026 Sebastien Rousseau
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 
 "use strict";
@@ -414,7 +413,7 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Scroll-reveal for [data-reveal] elements (Apple-HIG primitive).
+ * Scroll-reveal for [data-reveal] elements (motion primitive).
  * Fades + slides up on first intersection. Separate from .reveal so the
  * existing landing-page reveal-on-scroll behaviour stays untouched.
  */
@@ -658,7 +657,7 @@ function fallbackCopy(text, done) {
  * &message=…, so on arrival we pull those values into the matching
  * form fields and focus the Name field (the only one not pre-filled).
  * The contact form's own reCAPTCHA flow then takes over from there —
- * no AJAX shenanigans, no formspree interstitial, no tracker-blocker
+ * no AJAX shenanigans, no form-service interstitial, no tracker-blocker
  * conflicts. Acts only on the contact page (or any page hosting the
  * full ap-form contact form); silently no-ops elsewhere.
  */
@@ -1015,11 +1014,12 @@ window.__srEmitTrack = emitTrack;
                 return;
             }
 
-            var paperLink = t.closest('a[href*="Quantum-Safe-Payments"]');
+            var paperLink = t.closest("a[data-paper-id]");
             if (paperLink) {
+                var paperId = paperLink.getAttribute("data-paper-id") || "";
                 emitTrack("paper_download", {
-                    paper: "epaa-quantum-safe-payments-2025",
-                    k: "epaa-quantum-safe-payments-2025"
+                    paper: paperId,
+                    k: paperId
                 });
                 return;
             }
@@ -1066,7 +1066,7 @@ window.__srEmitTrack = emitTrack;
 
 /**
  * "Read as…" audience path selector (homepage, Phase 8; extended to the
- * /iso20022-mcp/ hub, whose generator tags every section the same way).
+ * product hub, whose generator tags every section the same way).
  *
  * Progressive enhancement: the control ships [hidden] in static HTML,
  * so a JS-off reader gets the full page in document order and no
@@ -1090,7 +1090,7 @@ window.__srEmitTrack = emitTrack;
     var homeContent = document.querySelector(".home-content");
     var home =
         homeContent ||
-        document.querySelector(".iso20022-mcp-page");
+        document.querySelector(".product-hub-page");
     if (!home) return;
 
     // Only these three lenses are honoured — everything else (including a
@@ -1116,10 +1116,14 @@ window.__srEmitTrack = emitTrack;
         engineers: "Zero-unsafe Rust crates, ISO 20022 message schemas, and NIST FIPS 203 ML-KEM primitives ready to ship.",
         regulators: "Supervisory evidence, DORA and Cyber Resilience Act alignment, and quantum-safe wholesale payment rails."
     };
+    // The lens titles lead with the site's name, read from the header's
+    // brand mark so the theme names no one.
+    var brandEl = document.querySelector(".ap-brand-name");
+    var brand = brandEl ? (brandEl.textContent || "").trim() : "";
     var TITLE_LENS = {
-        boards: "Sebastien Rousseau · For Boards: AI & Post-Quantum Banking Governance",
-        engineers: "Sebastien Rousseau · For Engineers: ISO 20022 & FIPS 203 Open Source",
-        regulators: "Sebastien Rousseau · For Regulators: Quantum-Safe Payments & DORA"
+        boards: brand + " · For Boards: AI & Post-Quantum Banking Governance",
+        engineers: brand + " · For Engineers: ISO 20022 & FIPS 203 Open Source",
+        regulators: brand + " · For Regulators: Quantum-Safe Payments & DORA"
     };
 
     // Snapshot the authored section order once so "Everyone" restores it.
