@@ -1,68 +1,84 @@
 ---
-name: "kyberlib"
-short_name: "kyberlib"
-title: "Contributing to kyberlib | kyberlib"
-description: "How to contribute to kyberlib: open an issue first, what a pull request needs, the rules for cryptographic code, and how contributions are licensed."
-keywords: "contribute to kyberlib, kyberlib pull request, kyberlib contributing guide"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Contributing to Your library | Your library"
+description: "How to propose a change to Your library: the checks every pull request passes, commit conventions and the licence of contributions."
+keywords: "contribute, pull request, open source"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contributing to kyberlib"
-lead: "A summary of the project's contributing guide; the guide in the repository is the reference."
+headline: "Contributing"
+lead: "Issues, documentation fixes and code are all welcome."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "ml-kem-key-encapsulation"
+nav_feature_1_title: "ML-KEM"
+nav_feature_1_desc: "Three parameter sets behind one trait."
+nav_feature_2_anchor: "known-answer-tests"
+nav_feature_2_title: "Known-answer tests"
+nav_feature_2_desc: "Checked against the published test vectors."
+nav_feature_3_anchor: "constant-time-arithmetic"
+nav_feature_3_title: "Timing side channels"
+nav_feature_3_desc: "No branches or division on secret values."
+nav_feature_4_anchor: "webassembly-and-no-std"
+nav_feature_4_title: "WebAssembly"
+nav_feature_4_desc: "Bindings for browsers and JavaScript runtimes."
+nav_start_desc: "Add the library and run a first key exchange."
+nav_guide_desc: "Types, parameter sets and build features."
+nav_migration_desc: "Upgrade between versions of the library."
+nav_performance_desc: "How to measure timings on your hardware."
+footer_feature_1_anchor: "ml-kem-key-encapsulation"
+footer_feature_1_label: "ML-KEM"
+footer_feature_2_anchor: "known-answer-tests"
+footer_feature_2_label: "Known-answer tests"
+footer_feature_3_anchor: "constant-time-arithmetic"
+footer_feature_3_label: "Timing side channels"
+footer_feature_4_anchor: "no-unsafe-code"
+footer_feature_4_label: "No unsafe code"
+footer_feature_5_anchor: "secrets-wiped-on-drop"
+footer_feature_5_label: "Secrets wiped on drop"
+footer_feature_6_anchor: "webassembly-and-no-std"
+footer_feature_6_label: "WebAssembly"
 ---
-## Before you write code
+## Before you start
 
-Open an [issue](https://github.com/sebastienrousseau/kyberlib/issues) first.
-kyberlib is a cryptographic library, so changes face a higher bar and a longer
-review than in most crates, and additions to the API are often declined.
-Security bugs go through GitHub's
-[private vulnerability reporting](https://github.com/sebastienrousseau/kyberlib/security/advisories/new), never
-to a public issue.
+Open an issue for anything larger than a small fix, so the change can be
+discussed before you spend time on it.
 
-## What every pull request needs
+## What every pull request passes
 
-- A branch named for its type, such as `feat/...`, `fix/...` or `docs/...`.
-- Conventional Commits: `<type>(<scope>): <subject>`, imperative, with the
-  body wrapped at 72 characters.
-- A test for every change in behaviour, in the same pull request.
-- A green build on Rust 1.89 as well as stable.
-- Clean `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo doc` and
-  `cargo deny check`.
-- For a breaking change, a CHANGELOG entry and an architecture decision
-  record under `docs/adr/`.
+1. The code is formatted and the linter reports nothing.
+2. Every test passes, including the documentation examples.
+3. New behaviour comes with a test that fails without it.
+4. Public items are documented.
 
-## Rules for cryptographic code
+## Commit conventions
 
-These override the general Rust style guide where the two disagree:
-
-1. No `/` or `%` on secret-derived integers; use Barrett or Montgomery
-   reduction.
-2. No branches that depend on secret data; use the constant-time `verify`
-   and `cmov` helpers.
-3. No allocation in the hot path: the crate must build as `no_std` with
-   `alloc`.
-4. Public types that hold secrets are not `Copy`, are `ZeroizeOnDrop`, and
-   redact their `Debug` output.
-5. No `unsafe`: the core crate is `#![forbid(unsafe_code)]` in every build,
-   and SIMD will come from the libcrux backend, not hand-written intrinsics.
-
-Changes to the cryptographic paths also need the NIST ACVP vectors, a Miri
-pass and a fuzzing run; the commands are in the
-[contributing guide](https://github.com/sebastienrousseau/kyberlib/blob/main/CONTRIBUTING.md).
+Commits follow Conventional Commits (`feat:`, `fix:`, `docs:` and so on),
+with a subject in the imperative of 50 characters or fewer.
 
 ## Licence of contributions
 
-By submitting a contribution you agree that it is licensed under both MIT
-and Apache-2.0, matching the project.
-
-## Improving this website
-
-The source of kyberlib.com is in the
-[kyberlib.github.io repository](https://github.com/sebastienrousseau/kyberlib.github.io).
-Report a mistake on the site there, or through the [contact page](/contact/).
+Your library is released under the MIT licence, and so is every
+contribution to it.

@@ -1,122 +1,79 @@
 ---
-name: "kyberlib"
-short_name: "kyberlib"
-title: "Migrer depuis la 0.0.6 ou une autre crate ML-KEM | kyberlib"
-description: "Comment passer de kyberlib 0.0.6 (CRYSTALS-Kyber Round 3) à FIPS 203 ML-KEM, et ce qui change quand vous passez à kyberlib depuis une autre crate ML-KEM."
-keywords: "migration kyberlib, CRYSTALS-Kyber vers ML-KEM, migration pqcrypto-kyber, alternative à la crate ml-kem"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Guide de migration | Your library"
+description: "Comment passer d'une version de Your library à une autre."
+keywords: "migration, mise à jour, changements incompatibles"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Passer à l'API FIPS 203 de kyberlib"
-lead: "Ce qui casse lors d'une mise à jour depuis kyberlib 0.0.6 ou 0.0.11, et ce qu'il faut vérifier en venant d'une autre crate."
+headline: "Mettre à jour Your library"
+lead: "Ce qui change d'une version à l'autre, et que faire."
 nav_migration: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "ml-kem-key-encapsulation"
+nav_feature_1_title: "ML-KEM"
+nav_feature_1_desc: "Trois jeux de paramètres derrière un seul trait."
+nav_feature_2_anchor: "known-answer-tests"
+nav_feature_2_title: "Tests à réponse connue"
+nav_feature_2_desc: "Vérifiée avec les vecteurs de test publiés."
+nav_feature_3_anchor: "constant-time-arithmetic"
+nav_feature_3_title: "Canaux auxiliaires temporels"
+nav_feature_3_desc: "Ni branchement ni division sur les valeurs secrètes."
+nav_feature_4_anchor: "webassembly-and-no-std"
+nav_feature_4_title: "WebAssembly"
+nav_feature_4_desc: "Des liaisons pour les navigateurs et JavaScript."
+nav_start_desc: "Ajoutez la bibliothèque et faites un premier échange de clés."
+nav_guide_desc: "Types, jeux de paramètres et options de compilation."
+nav_migration_desc: "Passer d'une version de la bibliothèque à une autre."
+nav_performance_desc: "Mesurer les temps sur votre matériel."
+footer_feature_1_anchor: "ml-kem-key-encapsulation"
+footer_feature_1_label: "ML-KEM"
+footer_feature_2_anchor: "known-answer-tests"
+footer_feature_2_label: "Tests à réponse connue"
+footer_feature_3_anchor: "constant-time-arithmetic"
+footer_feature_3_label: "Canaux auxiliaires temporels"
+footer_feature_4_anchor: "no-unsafe-code"
+footer_feature_4_label: "Aucun code unsafe"
+footer_feature_5_anchor: "secrets-wiped-on-drop"
+footer_feature_5_label: "Secrets effacés"
+footer_feature_6_anchor: "webassembly-and-no-std"
+footer_feature_6_label: "WebAssembly"
 ---
-## Depuis kyberlib 0.0.6 ou antérieure
+## De la 1.0 à la 1.1
 
-**Régénérez toutes les clés stockées.** La version 0.0.7 est passée de
-CRYSTALS-Kyber Round 3 à FIPS 203 ML-KEM, qui ajoute un séparateur de domaine
-à la génération de clés, supprime le hachage du message d'encapsulation et
-remplace l'étape finale de dérivation de clé et la valeur de rejet par celles
-de FIPS 203. Les clés secrètes, chiffrés et secrets partagés produits avec la
-0.0.6 ne fonctionnent pas avec la 0.0.7 ni les suivantes : les deux parties
-doivent donc migrer ensemble. Les changements au niveau des octets sont
-décrits dans
-l'[ADR 0001](https://github.com/sebastienrousseau/kyberlib/blob/main/docs/adr/0001-fips203-migration.md).
+Rien ne casse. ML-KEM-1024 est nouveau, et la sortie de débogage des clés
+secrètes affiche désormais `[REDACTED]`.
 
-```diff
- [dependencies]
--kyberlib = "0.0.6"
-+kyberlib = "0.0.18"
-```
+## Depuis une autre bibliothèque ML-KEM
 
-Les fonctions libres compilent toujours et appellent désormais l'API typée.
-Passer à l'API typée est facultatif mais recommandé :
+Les clés et les chiffrés suivent les encodages de FIPS 203 : ils sont
+interopérables avec toute implémentation conforme. Faites correspondre les
+appels de génération, d'encapsulation et de décapsulation de l'autre
+bibliothèque à `generate`, `encapsulate` et `decapsulate`.
 
-```diff
--let keys = kyberlib::keypair(&mut rng)?;
--let (ct, ss_a) = kyberlib::encapsulate(&keys.public, &mut rng)?;
--let ss_b = kyberlib::decapsulate(&ct, &keys.secret)?;
-+let (dk, ek) = kyberlib::MlKem768::generate(&mut rng)?;
-+let (ct, ss_a) = ek.encapsulate(&mut rng)?;
-+let ss_b = dk.decapsulate(&ct);
-```
+## Avant de mettre à jour
 
-Autres changements de la 0.0.7 qui peuvent casser un build :
-
-- `Keypair` n'est plus `Copy`, de sorte qu'une clé secrète ne peut pas être
-  dupliquée par accident ; clonez-la explicitement là où il vous en faut
-  vraiment deux.
-- `Keypair::import` remplit de zéros la tranche secrète que vous lui passez
-  une fois l'import réussi.
-- La crate ne se compile plus qu'en `rlib` ; les builds WebAssembly sont
-  passés dans la crate distincte `kyberlib-wasm`.
-- La version minimale de Rust était 1.74 en 0.0.7 et est 1.89 depuis la
-  0.0.11 ; la crate utilise l'édition 2021.
-
-## De kyberlib 0.0.7 à 0.0.11
-
-Les clés, chiffrés et secrets partagés ne changent pas, mais les versions
-0.0.12 à 0.0.17 ont modifié l'API. Vérifiez ces points en passant à la
-0.0.18 :
-
-- **Les fonctionnalités de jeu de paramètres ont disparu (0.0.17).** Retirez
-  `kyber512`, `kyber768` et `kyber1024` de `Cargo.toml` : un build qui en nomme
-  une échoue à la résolution. Les fonctions libres historiques sont
-  ML-KEM-768 ; utilisez l'API typée pour ML-KEM-512 et ML-KEM-1024.
-- **`Uake` et `Ake` sont passés dans `kyberlib::hazmat::kex` (0.0.15)**,
-  derrière la fonctionnalité `hazmat`, avec leurs constantes, leurs types de
-  message et leurs macros.
-- **Les types publics sont `#[non_exhaustive]` (0.0.15).** Les littéraux de
-  structure et les `match` exhaustifs sur ces types ne compilent plus hors de
-  la crate ; `Keypair` fait exception.
-- **Les fonctionnalités `avx2` et `nasm` et la crate `kyberlib-asm` ont
-  disparu (0.0.16).** Le backend AVX2 n'avait jamais compilé.
-- **L'encapsulation vérifie la clé (0.0.12).** Une clé d'encapsulation dont
-  les coefficients ne sont pas réduits modulo q est désormais rejetée avec
-  `KyberLibError::InvalidKey`, comme l'exige la section 7.2 de FIPS 203, et
-  `try_from_slice` sur une clé de décapsulation effectue le contrôle de
-  hachage de la section 7.3.
-
-La liste complète, version par version, se trouve dans le
-[CHANGELOG.md](https://github.com/sebastienrousseau/kyberlib/blob/main/CHANGELOG.md).
-
-## Depuis une autre crate ML-KEM en Rust
-
-Le guide de migration du dépôt donne des extraits côte à côte pour
-`RustCrypto/ml-kem`, `libcrux-ml-kem`, `pqcrypto-kyber` et `oqs`. Le côté
-kyberlib est le même dans tous les cas :
-
-```rust
-use kyberlib::{KemCore, MlKem768};
-
-let (dk, ek) = MlKem768::generate(&mut rng)?;
-let (ct, ss_a) = ek.encapsulate(&mut rng)?;
-let ss_b = dk.decapsulate(&ct);
-```
-
-Points à vérifier lors du changement :
-
-- **La décapsulation ne renvoie pas de `Result`.** kyberlib applique le rejet
-  implicite : un chiffré invalide donne un secret pseudo-aléatoire au lieu
-  d'une erreur. Supprimez la gestion d'erreur autour de `decapsulate` au lieu
-  de vous attendre à un échec.
-- **L'aléa est fourni par l'appelant.** `generate` et `encapsulate` prennent
-  un générateur qui implémente `rand_core::CryptoRng + RngCore` ; kyberlib
-  n'en choisit pas.
-- **Round 3 n'est pas FIPS 203.** Les clés et chiffrés d'une bibliothèque
-  Kyber Round 3, comme `pqcrypto-kyber`, ne sont pas compatibles octet pour
-  octet avec ML-KEM. Prévoyez de les régénérer.
-- **Les types de clé sont nommés par jeu de paramètres** : `MlKem768EncapKey`,
-  `MlKem768DecapKey` et `MlKem768Ciphertext`, de 1 184, 2 400 et 1 088
-  octets.
-
-Pour les lignes exactes à remplacer dans chaque bibliothèque, lisez
-[docs/MIGRATION.md](https://github.com/sebastienrousseau/kyberlib/blob/main/docs/MIGRATION.md)
-dans le dépôt, et consultez la documentation de l'autre crate pour son API
-actuelle.
+Lisez le [journal des modifications](/fr/changelog/) de la version visée.

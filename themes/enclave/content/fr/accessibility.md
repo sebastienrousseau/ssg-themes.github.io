@@ -1,12 +1,12 @@
 ---
-name: "kyberlib"
-short_name: "kyberlib"
-title: "Déclaration d'accessibilité | kyberlib"
-description: "Comment kyberlib.com est conçu pour être accessible, comment il est vérifié à chaque construction et comment signaler un obstacle."
-keywords: "accessibilité kyberlib, déclaration d'accessibilité"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Déclaration d'accessibilité | Your library"
+description: "Comment ce site est conçu et vérifié pour l'accessibilité, et comment signaler un obstacle."
+keywords: "accessibilité, wcag, déclaration d'accessibilité"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "accessibility"
@@ -14,29 +14,71 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
 headline: "Déclaration d'accessibilité"
-lead: "kyberlib.com vise à être utilisable par tous, avec n'importe quel périphérique de saisie et n'importe quelle technologie d'assistance."
+lead: "Ce site vise le niveau AA des WCAG 2.2, et le niveau AAA pour le contraste."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "ml-kem-key-encapsulation"
+nav_feature_1_title: "ML-KEM"
+nav_feature_1_desc: "Trois jeux de paramètres derrière un seul trait."
+nav_feature_2_anchor: "known-answer-tests"
+nav_feature_2_title: "Tests à réponse connue"
+nav_feature_2_desc: "Vérifiée avec les vecteurs de test publiés."
+nav_feature_3_anchor: "constant-time-arithmetic"
+nav_feature_3_title: "Canaux auxiliaires temporels"
+nav_feature_3_desc: "Ni branchement ni division sur les valeurs secrètes."
+nav_feature_4_anchor: "webassembly-and-no-std"
+nav_feature_4_title: "WebAssembly"
+nav_feature_4_desc: "Des liaisons pour les navigateurs et JavaScript."
+nav_start_desc: "Ajoutez la bibliothèque et faites un premier échange de clés."
+nav_guide_desc: "Types, jeux de paramètres et options de compilation."
+nav_migration_desc: "Passer d'une version de la bibliothèque à une autre."
+nav_performance_desc: "Mesurer les temps sur votre matériel."
+footer_feature_1_anchor: "ml-kem-key-encapsulation"
+footer_feature_1_label: "ML-KEM"
+footer_feature_2_anchor: "known-answer-tests"
+footer_feature_2_label: "Tests à réponse connue"
+footer_feature_3_anchor: "constant-time-arithmetic"
+footer_feature_3_label: "Canaux auxiliaires temporels"
+footer_feature_4_anchor: "no-unsafe-code"
+footer_feature_4_label: "Aucun code unsafe"
+footer_feature_5_anchor: "secrets-wiped-on-drop"
+footer_feature_5_label: "Secrets effacés"
+footer_feature_6_anchor: "webassembly-and-no-std"
+footer_feature_6_label: "WebAssembly"
 ---
 ## Comment le site est-il conçu pour l'accessibilité ?
 
-- Le site utilise son thème kyberlib, dérivé de Prism, avec des couleurs
-  reprises du logo de kyberlib. Chaque paire de couleurs de texte est
-  vérifiée à un rapport de contraste d'au moins 7:1, et les bordures et
-  anneaux de focus à 3:1, en mode clair comme en mode sombre ; la
-  construction échoue si l'une d'elles n'y parvient pas.
-- La navigation fonctionne sans JavaScript ; les menus sont des boutons de
-  divulgation dont l'état déplié est annoncé, et Échap les ferme.
-- Chaque page comporte un lien d'évitement, un seul titre de premier niveau
-  et un attribut de langue.
-- Les thèmes clair, sombre et système sont disponibles depuis l'en-tête.
+- Chaque page a un lien d'évitement, un seul repère principal et une
+  hiérarchie de titres logique.
+- Le menu et ses panneaux sont des boutons utilisables au clavier, et les
+  liens qu'ils contiennent fonctionnent sans JavaScript.
+- Les textes et les commandes respectent les rapports de contraste AAA en
+  mode clair comme en mode sombre.
+- Les cibles tactiles mesurent au moins 44 sur 44 pixels CSS.
+- La mise en page s'adapte jusqu'à 320 pixels CSS sans défilement
+  horizontal.
 
-## Comment est-il vérifié ?
+## Comment est-ce vérifié ?
 
-Chaque construction exécute le contrôle de contraste et l'audit du
-générateur de site, qui comprend ses contrôles WCAG, et échoue si le
-contrôle qualité du générateur signale un problème.
+Chaque génération lance des contrôles d'accessibilité automatiques sur
+toutes les pages, et l'audit du générateur signale tout problème trouvé.
 
 ## Comment signaler un obstacle ?
 
-Utilisez le [formulaire de contact](/contact/) ou
-[ouvrez un ticket](https://github.com/sebastienrousseau/kyberlib.github.io/issues)
-en décrivant la page et le problème, et il sera corrigé.
+Utilisez la [page contact](/fr/contact/) ou écrivez à hello@example.com.
+Indiquez la page et ce qui vous a gêné ; vous recevrez une réponse.

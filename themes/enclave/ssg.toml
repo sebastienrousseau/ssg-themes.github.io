@@ -1,8 +1,8 @@
-# Site theme of kyberlib.com, extracted from the site's own _layouts/ and
-# _posts/. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "kyberlib"
-site_title = "kyberlib: FIPS 203 ML-KEM for Rust"
-site_description = "kyberlib is a pure-Rust implementation of FIPS 203 ML-KEM, the post-quantum key-encapsulation mechanism standardised from CRYSTALS-Kyber, for std and no_std targets."
+# Sample site for the Enclave theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: post-quantum key exchange"
+site_description = "Sample site for an open-source cryptography library, built with the Enclave theme."
 base_url = "https://example.com"
 language = "en-GB"
 

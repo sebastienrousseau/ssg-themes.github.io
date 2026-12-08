@@ -4,12 +4,12 @@
       <div>
         <h2>Features</h2>
         <ul>
-          <li><a href="{{site_path}}features/#fips-203-ml-kem">FIPS 203 ML-KEM</a></li>
-          <li><a href="{{site_path}}features/#nist-acvp-conformance">ACVP conformance</a></li>
-          <li><a href="{{site_path}}features/#kyberslash-clean-arithmetic">Timing side channels</a></li>
-          <li><a href="{{site_path}}features/#no-std-and-embedded-targets">no_std targets</a></li>
-          <li><a href="{{site_path}}features/#webassembly">WebAssembly</a></li>
-          <li><a href="{{site_path}}features/#signed-releases">Signed releases</a></li>
+          <li><a href="{{site_path}}features/#{{footer_feature_1_anchor}}">{{footer_feature_1_label}}</a></li>
+          <li><a href="{{site_path}}features/#{{footer_feature_2_anchor}}">{{footer_feature_2_label}}</a></li>
+          <li><a href="{{site_path}}features/#{{footer_feature_3_anchor}}">{{footer_feature_3_label}}</a></li>
+          <li><a href="{{site_path}}features/#{{footer_feature_4_anchor}}">{{footer_feature_4_label}}</a></li>
+          <li><a href="{{site_path}}features/#{{footer_feature_5_anchor}}">{{footer_feature_5_label}}</a></li>
+          <li><a href="{{site_path}}features/#{{footer_feature_6_anchor}}">{{footer_feature_6_label}}</a></li>
         </ul>
       </div>
       <div>
@@ -19,7 +19,8 @@
           <li><a href="{{site_path}}guide/">API guide</a></li>
           <li><a href="{{site_path}}migration/">Migration</a></li>
           <li><a href="{{site_path}}benchmarks/">Performance</a></li>
-          <li><a href="https://docs.rs/kyberlib">API reference on docs.rs</a></li>
+          {{#if manual_url}}<li><a href="{{manual_url}}">{{manual_label}}</a></li>{{/if}}
+          {{#if api_docs_url}}<li><a href="{{api_docs_url}}">{{api_docs_label}}</a></li>{{/if}}
         </ul>
       </div>
       <div>
@@ -30,8 +31,8 @@
           <li><a href="{{site_path}}changelog/">Changelog</a></li>
           <li><a href="{{site_path}}contribute/">Contributing</a></li>
           <li><a href="{{site_path}}faqs/">FAQ</a></li>
-          <li><a href="https://crates.io/crates/kyberlib">kyberlib on crates.io</a></li>
-          <li><a href="https://github.com/sebastienrousseau/kyberlib">Source on GitHub</a></li>
+          {{#if package_url}}<li><a href="{{package_url}}">{{package_label}}</a></li>{{/if}}
+          {{#if repo_url}}<li><a href="{{repo_url}}">{{repo_label}}</a></li>{{/if}}
         </ul>
       </div>
       <div>
@@ -50,10 +51,10 @@
 
     <div class="footer-bottom">
       <p class="footer-note">
-        © 2026 <a href="https://sebastienrousseau.com/" rel="author">Sebastien Rousseau</a>.
-        kyberlib is free software under the Apache License 2.0 or the MIT licence, at your option.
+        {{#if copyright_holder}}© {{copyright_year}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>.{{/if}}
+        {{licence_note}}
       </p>
-      <p class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+      <p class="footer-credit">{{#if footer_tagline}}{{footer_tagline}} {{/if}}Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
     </div>
   </div>
 </footer>

@@ -1,50 +1,84 @@
 ---
-name: "kyberlib"
-short_name: "kyberlib"
-title: "À propos de kyberlib et de son auteur, Sebastien Rousseau | kyberlib"
-description: "Qui développe kyberlib, et les faits sur le projet : ses crates, sa licence, sa version minimale de Rust, sa dernière version et l'emplacement de son code."
-keywords: "auteur kyberlib, sebastien rousseau, licence kyberlib, versions kyberlib"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "À propos de Your library | Your library"
+description: "Qui maintient Your library, la bibliothèque de cryptographie, comment elle est versionnée et où se trouve son code source."
+keywords: "à propos, bibliothèque de cryptographie, mainteneurs"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de kyberlib"
-lead: "kyberlib est un projet libre de Sebastien Rousseau et de ses contributeurs."
+headline: "À propos de Your library"
+lead: "Une bibliothèque de cryptographie libre, écrite et maintenue au grand jour."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "ml-kem-key-encapsulation"
+nav_feature_1_title: "ML-KEM"
+nav_feature_1_desc: "Trois jeux de paramètres derrière un seul trait."
+nav_feature_2_anchor: "known-answer-tests"
+nav_feature_2_title: "Tests à réponse connue"
+nav_feature_2_desc: "Vérifiée avec les vecteurs de test publiés."
+nav_feature_3_anchor: "constant-time-arithmetic"
+nav_feature_3_title: "Canaux auxiliaires temporels"
+nav_feature_3_desc: "Ni branchement ni division sur les valeurs secrètes."
+nav_feature_4_anchor: "webassembly-and-no-std"
+nav_feature_4_title: "WebAssembly"
+nav_feature_4_desc: "Des liaisons pour les navigateurs et JavaScript."
+nav_start_desc: "Ajoutez la bibliothèque et faites un premier échange de clés."
+nav_guide_desc: "Types, jeux de paramètres et options de compilation."
+nav_migration_desc: "Passer d'une version de la bibliothèque à une autre."
+nav_performance_desc: "Mesurer les temps sur votre matériel."
+footer_feature_1_anchor: "ml-kem-key-encapsulation"
+footer_feature_1_label: "ML-KEM"
+footer_feature_2_anchor: "known-answer-tests"
+footer_feature_2_label: "Tests à réponse connue"
+footer_feature_3_anchor: "constant-time-arithmetic"
+footer_feature_3_label: "Canaux auxiliaires temporels"
+footer_feature_4_anchor: "no-unsafe-code"
+footer_feature_4_label: "Aucun code unsafe"
+footer_feature_5_anchor: "secrets-wiped-on-drop"
+footer_feature_5_label: "Secrets effacés"
+footer_feature_6_anchor: "webassembly-and-no-std"
+footer_feature_6_label: "WebAssembly"
 ---
-## Qui développe kyberlib ?
+## Qui développe Your library ?
 
-kyberlib est écrit par [Sebastien Rousseau](https://sebastienrousseau.com/)
-et ses contributeurs, crédités collectivement sous le nom « The kyberlib
-contributors ». Il est présent sur [GitHub](https://github.com/sebastienrousseau)
-sous le nom sebastienrousseau. Le premier commit date de novembre 2023, et la
-version 0.0.7, en mai 2026, a fait passer la bibliothèque de CRYSTALS-Kyber
-Round 3 à FIPS 203 ML-KEM.
+Your library est écrite par les mainteneurs d'Example Co et ses
+contributeurs. Toute personne ayant proposé une modification est créditée
+dans le dépôt.
 
 ## Le projet en bref
 
 | | |
 | :--- | :--- |
-| **Crates** | `kyberlib` et `kyberlib-wasm` sur crates.io |
-| **Langage** | Rust, édition 2021 |
-| **Version minimale de Rust** | 1.89 |
-| **Licence** | Apache-2.0 ou MIT, au choix |
-| **Norme** | FIPS 203 ML-KEM : ML-KEM-512, ML-KEM-768, ML-KEM-1024 |
-| **Dernière version** | [0.0.18](https://crates.io/crates/kyberlib/0.0.18), 27 novembre 2026 |
-| **Code source** | [github.com/sebastienrousseau/kyberlib](https://github.com/sebastienrousseau/kyberlib) |
-| **Référence de l'API** | [docs.rs/kyberlib](https://docs.rs/kyberlib) |
-| **Politique de sécurité** | [SECURITY.md](https://github.com/sebastienrousseau/kyberlib/security/policy) |
-| **Contact** | La [page contact](/contact/) ; les signalements de sécurité via [GitHub](https://github.com/sebastienrousseau/kyberlib/security/advisories/new) |
+| **Langage** | Rust |
+| **Licence** | MIT |
+| **Code source** | [Le dépôt du code source](https://example.com/your-library/source/) |
+| **Référence de l'API** | [La référence de l'API](https://example.com/your-library/api/) |
+| **Contact** | La [page contact](/fr/contact/) ; les signalements de sécurité comme l'explique la [page sécurité](/fr/security/) |
 
-## Comment est-il versionné ?
+## Comment est-elle versionnée ?
 
-kyberlib est en version antérieure à 1.0 et suit le versionnage sémantique,
-avec une nuance : tant que la version est en 0.0.x, c'est le numéro de
-correctif qui signale les changements incompatibles, donc passer de 0.0.x à
-0.0.(x+1) peut casser votre build. Seule la dernière version reçoit des
-correctifs de sécurité. La version 1.0 attend l'audit indépendant décrit sur
-la [page sécurité](/security/#has-it-been-audited).
+Your library suit le versionnage sémantique. Les changements incompatibles
+sont listés dans le [journal des modifications](/fr/changelog/) et expliqués
+dans le [guide de migration](/fr/migration/).

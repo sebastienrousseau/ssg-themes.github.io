@@ -1,12 +1,12 @@
 ---
-name: "kyberlib"
-short_name: "kyberlib"
-title: "Terms of use | kyberlib"
-description: "The terms for using kyberlib.com and the licences that apply to kyberlib and to this website's source."
-keywords: "kyberlib terms, kyberlib licence"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Terms of use | Your library"
+description: "The licence that applies to Your library and to the content of this site."
+keywords: "terms, licence, mit"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "terms"
@@ -14,26 +14,63 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
 headline: "Terms of use"
-lead: "Short and plain: the software and this site are offered as they are."
+lead: "Plain terms: an open licence for the code, and for this site."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "ml-kem-key-encapsulation"
+nav_feature_1_title: "ML-KEM"
+nav_feature_1_desc: "Three parameter sets behind one trait."
+nav_feature_2_anchor: "known-answer-tests"
+nav_feature_2_title: "Known-answer tests"
+nav_feature_2_desc: "Checked against the published test vectors."
+nav_feature_3_anchor: "constant-time-arithmetic"
+nav_feature_3_title: "Timing side channels"
+nav_feature_3_desc: "No branches or division on secret values."
+nav_feature_4_anchor: "webassembly-and-no-std"
+nav_feature_4_title: "WebAssembly"
+nav_feature_4_desc: "Bindings for browsers and JavaScript runtimes."
+nav_start_desc: "Add the library and run a first key exchange."
+nav_guide_desc: "Types, parameter sets and build features."
+nav_migration_desc: "Upgrade between versions of the library."
+nav_performance_desc: "How to measure timings on your hardware."
+footer_feature_1_anchor: "ml-kem-key-encapsulation"
+footer_feature_1_label: "ML-KEM"
+footer_feature_2_anchor: "known-answer-tests"
+footer_feature_2_label: "Known-answer tests"
+footer_feature_3_anchor: "constant-time-arithmetic"
+footer_feature_3_label: "Timing side channels"
+footer_feature_4_anchor: "no-unsafe-code"
+footer_feature_4_label: "No unsafe code"
+footer_feature_5_anchor: "secrets-wiped-on-drop"
+footer_feature_5_label: "Secrets wiped on drop"
+footer_feature_6_anchor: "webassembly-and-no-std"
+footer_feature_6_label: "WebAssembly"
 ---
-## Which licence applies to kyberlib?
+## Which licence applies to Your library?
 
-kyberlib is free software under the
-[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) or the
-[MIT licence](https://opensource.org/licenses/MIT), at your option. You may
-use, study, share and change it on the terms of either licence, which come
-with no warranty.
+Your library is free software under the MIT licence. It is provided as is,
+without warranty of any kind.
 
 ## Which licence applies to this website?
 
-The source of kyberlib.com is available under Apache-2.0 or MIT, at your
-option, in the
-[kyberlib.github.io repository](https://github.com/sebastienrousseau/kyberlib.github.io).
-Its theme, derived from Prism, is MIT-licensed.
+The text and code samples on this site are under the MIT licence too, so you
+can copy them into your own project.
 
 ## Anything else?
 
-The information on this site is provided in good faith and may lag behind the
-latest release; the README, the API reference on docs.rs and the security
-policy in the kyberlib repository are the reference. Report a mistake through
-the [contact page](/contact/).
+Questions about these terms go to hello@example.com.

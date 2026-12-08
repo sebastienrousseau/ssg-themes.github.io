@@ -1,72 +1,84 @@
 ---
-name: "kyberlib"
-short_name: "kyberlib"
-title: "Contribuer à kyberlib | kyberlib"
-description: "Comment contribuer à kyberlib : ouvrir d'abord un ticket, ce qu'exige une pull request, les règles du code cryptographique et la licence des contributions."
-keywords: "contribuer à kyberlib, pull request kyberlib, guide de contribution kyberlib"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Contribuer à Your library | Your library"
+description: "Comment proposer une modification à Your library : les contrôles de chaque pull request, les conventions de commit et la licence des contributions."
+keywords: "contribuer, pull request, logiciel libre"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer à kyberlib"
-lead: "Un résumé du guide de contribution du projet ; le guide du dépôt fait foi."
+headline: "Contribuer"
+lead: "Les tickets, les corrections de documentation et le code sont tous les bienvenus."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "ml-kem-key-encapsulation"
+nav_feature_1_title: "ML-KEM"
+nav_feature_1_desc: "Trois jeux de paramètres derrière un seul trait."
+nav_feature_2_anchor: "known-answer-tests"
+nav_feature_2_title: "Tests à réponse connue"
+nav_feature_2_desc: "Vérifiée avec les vecteurs de test publiés."
+nav_feature_3_anchor: "constant-time-arithmetic"
+nav_feature_3_title: "Canaux auxiliaires temporels"
+nav_feature_3_desc: "Ni branchement ni division sur les valeurs secrètes."
+nav_feature_4_anchor: "webassembly-and-no-std"
+nav_feature_4_title: "WebAssembly"
+nav_feature_4_desc: "Des liaisons pour les navigateurs et JavaScript."
+nav_start_desc: "Ajoutez la bibliothèque et faites un premier échange de clés."
+nav_guide_desc: "Types, jeux de paramètres et options de compilation."
+nav_migration_desc: "Passer d'une version de la bibliothèque à une autre."
+nav_performance_desc: "Mesurer les temps sur votre matériel."
+footer_feature_1_anchor: "ml-kem-key-encapsulation"
+footer_feature_1_label: "ML-KEM"
+footer_feature_2_anchor: "known-answer-tests"
+footer_feature_2_label: "Tests à réponse connue"
+footer_feature_3_anchor: "constant-time-arithmetic"
+footer_feature_3_label: "Canaux auxiliaires temporels"
+footer_feature_4_anchor: "no-unsafe-code"
+footer_feature_4_label: "Aucun code unsafe"
+footer_feature_5_anchor: "secrets-wiped-on-drop"
+footer_feature_5_label: "Secrets effacés"
+footer_feature_6_anchor: "webassembly-and-no-std"
+footer_feature_6_label: "WebAssembly"
 ---
-## Avant d'écrire du code
+## Avant de commencer
 
-Ouvrez d'abord un [ticket](https://github.com/sebastienrousseau/kyberlib/issues).
-kyberlib est une bibliothèque cryptographique : les modifications y sont
-soumises à une exigence plus élevée et à une relecture plus longue que dans la
-plupart des crates, et les ajouts à l'API sont souvent refusés. Les bogues de
-sécurité passent par le
-[signalement privé de vulnérabilités](https://github.com/sebastienrousseau/kyberlib/security/advisories/new)
-de GitHub, jamais par un ticket public.
+Ouvrez un ticket pour toute modification plus importante qu'une petite
+correction, afin d'en discuter avant d'y consacrer du temps.
 
-## Ce que chaque pull request doit contenir
+## Ce que chaque pull request doit passer
 
-- Une branche nommée selon son type, comme `feat/...`, `fix/...` ou
-  `docs/...`.
-- Des Conventional Commits : `<type>(<scope>): <subject>`, à l'impératif, avec
-  le corps limité à 72 caractères par ligne.
-- Un test pour chaque changement de comportement, dans la même pull request.
-- Un build vert sur Rust 1.89 comme sur la version stable.
-- `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo doc` et
-  `cargo deny check` sans erreur.
-- Pour un changement incompatible, une entrée dans le CHANGELOG et un
-  enregistrement de décision d'architecture sous `docs/adr/`.
+1. Le code est formaté et le linter ne signale rien.
+2. Tous les tests passent, y compris les exemples de la documentation.
+3. Un nouveau comportement s'accompagne d'un test qui échoue sans lui.
+4. Les éléments publics sont documentés.
 
-## Règles du code cryptographique
+## Conventions de commit
 
-Elles priment sur le guide de style Rust général en cas de désaccord :
-
-1. Aucun `/` ni `%` sur des entiers dérivés de secrets ; utilisez la réduction
-   de Barrett ou de Montgomery.
-2. Aucun branchement qui dépende de données secrètes ; utilisez les fonctions
-   en temps constant `verify` et `cmov`.
-3. Aucune allocation dans le chemin critique : la crate doit se compiler en
-   `no_std` avec `alloc`.
-4. Les types publics qui contiennent des secrets ne sont pas `Copy`, sont
-   `ZeroizeOnDrop` et masquent leur sortie `Debug`.
-5. Pas d'`unsafe` : la crate principale est `#![forbid(unsafe_code)]` dans
-   tous les builds, et le SIMD viendra du backend libcrux, pas d'intrinsèques
-   écrites à la main.
-
-Les modifications des chemins cryptographiques exigent aussi les vecteurs ACVP
-du NIST, une passe Miri et une session de fuzzing ; les commandes se trouvent
-dans le
-[guide de contribution](https://github.com/sebastienrousseau/kyberlib/blob/main/CONTRIBUTING.md).
+Les commits suivent les Conventional Commits (`feat:`, `fix:`, `docs:`,
+etc.), avec un sujet à l'impératif de 50 caractères au plus.
 
 ## Licence des contributions
 
-En soumettant une contribution, vous acceptez qu'elle soit distribuée sous MIT
-et Apache-2.0, comme le projet.
-
-## Améliorer ce site
-
-Le code source de kyberlib.com se trouve dans le
-[dépôt kyberlib.github.io](https://github.com/sebastienrousseau/kyberlib.github.io).
-Signalez-y une erreur du site, ou passez par la [page contact](/contact/).
+Your library est publiée sous licence MIT, comme chaque contribution qui
+lui est faite.

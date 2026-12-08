@@ -1,72 +1,81 @@
 ---
-name: "kyberlib"
-short_name: "kyberlib"
-title: "ML-KEM-768 timings and constant-time check | kyberlib"
-description: "Measured kyberlib ML-KEM-768 timings for key generation, encapsulation and decapsulation, the dudect constant-time results, and how to reproduce them."
-keywords: "kyberlib benchmark, ML-KEM-768 performance, Rust ML-KEM speed, dudect"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Performance | Your library"
+description: "How to measure Your library's timings on your own hardware, and how the constant-time property is checked."
+keywords: "benchmarks, performance, constant time"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performance"
-headline: "How long each operation takes"
-lead: "Published measurements from the kyberlib repository, with the machine and release they came from."
+headline: "Measuring performance"
+lead: "Timings depend on the machine, so measure them on yours."
 nav_docs: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "ml-kem-key-encapsulation"
+nav_feature_1_title: "ML-KEM"
+nav_feature_1_desc: "Three parameter sets behind one trait."
+nav_feature_2_anchor: "known-answer-tests"
+nav_feature_2_title: "Known-answer tests"
+nav_feature_2_desc: "Checked against the published test vectors."
+nav_feature_3_anchor: "constant-time-arithmetic"
+nav_feature_3_title: "Timing side channels"
+nav_feature_3_desc: "No branches or division on secret values."
+nav_feature_4_anchor: "webassembly-and-no-std"
+nav_feature_4_title: "WebAssembly"
+nav_feature_4_desc: "Bindings for browsers and JavaScript runtimes."
+nav_start_desc: "Add the library and run a first key exchange."
+nav_guide_desc: "Types, parameter sets and build features."
+nav_migration_desc: "Upgrade between versions of the library."
+nav_performance_desc: "How to measure timings on your hardware."
+footer_feature_1_anchor: "ml-kem-key-encapsulation"
+footer_feature_1_label: "ML-KEM"
+footer_feature_2_anchor: "known-answer-tests"
+footer_feature_2_label: "Known-answer tests"
+footer_feature_3_anchor: "constant-time-arithmetic"
+footer_feature_3_label: "Timing side channels"
+footer_feature_4_anchor: "no-unsafe-code"
+footer_feature_4_label: "No unsafe code"
+footer_feature_5_anchor: "secrets-wiped-on-drop"
+footer_feature_5_label: "Secrets wiped on drop"
+footer_feature_6_anchor: "webassembly-and-no-std"
+footer_feature_6_label: "WebAssembly"
 ---
-## How fast is ML-KEM-768?
+## What is measured?
 
-These are the figures published in the repository's
-[docs/BENCHMARKS.md](https://github.com/sebastienrousseau/kyberlib/blob/main/docs/BENCHMARKS.md),
-measured on kyberlib 0.0.7 with Criterion in quick mode (one sample window,
-no plots), and not re-measured since. They are the mean time per operation;
-lower is better.
+Key generation, encapsulation and decapsulation, for each parameter set.
 
-| Operation | Typed `KemCore` API | Legacy free functions |
-| :--- | ---: | ---: |
-| Key generation | 22.91 µs | 22.58 µs |
-| Encapsulation | 20.91 µs | 18.19 µs |
-| Decapsulation, valid ciphertext | 19.93 µs | 19.85 µs |
-| Decapsulation, tampered ciphertext | not measured | 19.61 µs |
+## How do I run the benchmarks?
 
-A full handshake (key generation, encapsulation and decapsulation through
-the typed API) took 66.99 µs, about 14,900 handshakes per second on one core.
-
-## What machine was that?
-
-| | |
-| :--- | :--- |
-| **CPU** | Apple M1 Pro (aarch64) |
-| **Memory** | 16 GiB |
-| **Operating system** | macOS 26.5 |
-| **Toolchain** | rustc 1.95.0 |
-| **Backend** | The pure-Rust implementation, the only one besides the optional `fips` backend |
-
-Numbers on another machine or another release will differ. kyberlib has no
-SIMD backend: the in-tree AVX2 code never compiled and was removed in 0.0.16,
-and SIMD is planned through the libcrux backend.
-
-## Is decapsulation constant time?
-
-The repository tests it with dudect, which runs Welch's t-test on two timing
-distributions; a statistic above 10 suggests a leak.
-
-| Test | Largest t | Result |
-| :--- | ---: | :--- |
-| Valid against invalid ciphertexts | about 1.4 | Pass |
-| Matching ciphertext against one from another key pair | about 1.8 | Pass |
-
-CI runners are too noisy for this test, so the release process calls for
-full runs on a quiet machine before each release.
-
-## How do I reproduce them?
-
-From a clone of the repository:
-
-```bash
-make bench                # Criterion benchmarks, with an HTML report
-cargo xtask dudect quick  # the constant-time check, 5,000 samples per class
+```sh
+cargo bench
 ```
+
+Results are written as a report you can open in a browser. Run them on an
+idle machine with frequency scaling turned off for stable numbers.
+
+## Is constant time measured too?
+
+Yes. A statistical timing test compares decapsulation of valid and tampered
+ciphertexts and fails if the two distributions differ.

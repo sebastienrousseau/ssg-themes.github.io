@@ -1,6 +1,6 @@
-# RFC 9116 Coordinated Vulnerability Disclosure Metadata
-Contact: https://github.com/sebastienrousseau/kyberlib/security/advisories/new
+# RFC 9116 Coordinated Vulnerability Disclosure Metadata (sample)
+Contact: mailto:security@example.com
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en, fr
-Canonical: https://kyberlib.com/.well-known/security.txt
-Policy: https://github.com/sebastienrousseau/kyberlib/security/policy
+Canonical: https://example.com/.well-known/security.txt
+Policy: https://example.com/security/

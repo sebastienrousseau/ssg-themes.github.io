@@ -1,53 +1,175 @@
 ---
-name: "kyberlib"
-short_name: "kyberlib"
-title: "kyberlib: FIPS 203 ML-KEM post-quantum key exchange for Rust"
-description: "kyberlib is a pure-Rust FIPS 203 ML-KEM (512, 768 and 1024), the post-quantum KEM standardised from CRYSTALS-Kyber, for std, no_std and WebAssembly."
-keywords: "kyberlib, ML-KEM, FIPS 203, CRYSTALS-Kyber, post-quantum cryptography, Rust, key encapsulation, no_std, WebAssembly"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Your library: post-quantum key exchange"
+description: "Your library is a sample cryptography library implementing ML-KEM (FIPS 203) key encapsulation, for std, no_std and WebAssembly."
+keywords: "cryptography library, ML-KEM, FIPS 203, post-quantum cryptography, key encapsulation"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "index"
 language: "en-GB"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Open-source Rust library"
-headline: "Post-quantum key exchange for Rust, built to FIPS 203"
-lead: "kyberlib implements ML-KEM, the key-encapsulation mechanism NIST standardised from CRYSTALS-Kyber, in pure Rust, and passes all 180 NIST ACVP test vectors."
+eyebrow: "Open-source cryptography library"
+headline: "Post-quantum key exchange, built to FIPS 203"
+lead: "Your library implements ML-KEM, the key-encapsulation mechanism standardised in FIPS 203, behind one small, typed API."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "ml-kem-key-encapsulation"
+nav_feature_1_title: "ML-KEM"
+nav_feature_1_desc: "Three parameter sets behind one trait."
+nav_feature_2_anchor: "known-answer-tests"
+nav_feature_2_title: "Known-answer tests"
+nav_feature_2_desc: "Checked against the published test vectors."
+nav_feature_3_anchor: "constant-time-arithmetic"
+nav_feature_3_title: "Timing side channels"
+nav_feature_3_desc: "No branches or division on secret values."
+nav_feature_4_anchor: "webassembly-and-no-std"
+nav_feature_4_title: "WebAssembly"
+nav_feature_4_desc: "Bindings for browsers and JavaScript runtimes."
+nav_start_desc: "Add the library and run a first key exchange."
+nav_guide_desc: "Types, parameter sets and build features."
+nav_migration_desc: "Upgrade between versions of the library."
+nav_performance_desc: "How to measure timings on your hardware."
+footer_feature_1_anchor: "ml-kem-key-encapsulation"
+footer_feature_1_label: "ML-KEM"
+footer_feature_2_anchor: "known-answer-tests"
+footer_feature_2_label: "Known-answer tests"
+footer_feature_3_anchor: "constant-time-arithmetic"
+footer_feature_3_label: "Timing side channels"
+footer_feature_4_anchor: "no-unsafe-code"
+footer_feature_4_label: "No unsafe code"
+footer_feature_5_anchor: "secrets-wiped-on-drop"
+footer_feature_5_label: "Secrets wiped on drop"
+footer_feature_6_anchor: "webassembly-and-no-std"
+footer_feature_6_label: "WebAssembly"
+stage_1_label: "Known-answer tests passing"
+stage_1_value: "All of them"
+stage_1_code: "make kat"
+stage_1_pill: "512 · 768 · 1024"
+stage_2_label: "Tampered ciphertext"
+stage_2_value: "Implicit rejection"
+stage_2_pill: "FIPS 203"
+stage_2_code: "dk.decapsulate(&amp;ct)"
+stage_2_note: "no Result"
+stage_3_title: "println!(\"\u007bdk:?\u007d\")"
+stage_3_value: "[REDACTED]"
+stage_3_meta: "Decapsulation key, wiped on drop"
+platform_1: "Linux"
+platform_2: "macOS"
+platform_3: "Windows"
+platform_4: "WebAssembly"
+platform_5: "no_std + alloc"
+features_heading: "A post-quantum key exchange you can audit"
+feature_1_title: "ML-KEM key encapsulation"
+feature_1_anchor: "ml-kem-key-encapsulation"
+feature_1_link: "How the API is shaped"
+feature_1_text: "ML-KEM-512, ML-KEM-768 and ML-KEM-1024, the key-encapsulation mechanism of FIPS 203, behind one KemCore trait."
+feature_2_title: "Known-answer tests"
+feature_2_anchor: "known-answer-tests"
+feature_2_link: "How conformance is tested"
+feature_2_text: "Key generation, encapsulation and decapsulation are checked byte for byte against published test vectors."
+feature_3_title: "Constant-time arithmetic"
+feature_3_anchor: "constant-time-arithmetic"
+feature_3_link: "How timing leaks are kept out"
+feature_3_text: "No branch, division or remainder depends on a secret value, and a check in CI fails the build if one appears."
+feature_4_title: "No unsafe code"
+feature_4_anchor: "no-unsafe-code"
+feature_4_link: "How unsafe is kept out"
+feature_4_text: "Every build compiles with unsafe code forbidden."
+feature_5_title: "Secrets wiped on drop"
+feature_5_anchor: "secrets-wiped-on-drop"
+feature_5_link: "How secrets are handled"
+feature_5_text: "Decapsulation keys cannot be copied, are wiped from memory when dropped, and print as [REDACTED]."
+feature_6_title: "WebAssembly and no_std"
+feature_6_anchor: "webassembly-and-no-std"
+feature_6_link: "Where it runs"
+feature_6_text: "The core builds without the standard library for embedded targets, and a bindings crate serves browsers and JavaScript runtimes."
+highlights_id: "parameter-sets"
+highlights_eyebrow: "Parameter sets"
+highlights_heading: "Three security levels, one trait"
+highlights_lead: "All three implement KemCore and can be used together in one build. Sizes are in bytes."
+highlight_1_tag: "Security category 1"
+highlight_1_title: "ML-KEM-512"
+highlight_1_href: "guide/#parameter-sets"
+highlight_1_link: "Compare the parameter sets"
+highlight_1_text: "Public key 800, secret key 1,632, ciphertext 768. The smallest keys and ciphertexts."
+highlight_2_tag: "Security category 3"
+highlight_2_title: "ML-KEM-768"
+highlight_2_href: "guide/#parameter-sets"
+highlight_2_link: "Compare the parameter sets"
+highlight_2_text: "Public key 1,184, secret key 2,400, ciphertext 1,088. The default parameter set."
+highlight_3_tag: "Security category 5"
+highlight_3_title: "ML-KEM-1024"
+highlight_3_href: "guide/#parameter-sets"
+highlight_3_link: "Compare the parameter sets"
+highlight_3_text: "Public key 1,568, secret key 3,168, ciphertext 1,568. The highest security level."
+install_heading: "A shared secret in ten lines of Rust"
+install_lead: "Add the library, generate a key pair, encapsulate against the public key and decapsulate with the secret key."
+install_label: "Ways to add Your library"
+install_1: "cargo add your-library"
+install_2: "cargo add your-library-wasm"
+code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::\u007bKemCore, MlKem768\u007d;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() -&gt; Result&lt;(), your_library::Error&gt; \u007b\n    <span class\u003d\"syn-keyword\">let mut</span> rng \u003d your_library::<span class\u003d\"syn-function\">os_rng</span>();\n    <span class\u003d\"syn-comment\">// Receiver: a key pair</span>\n    <span class\u003d\"syn-keyword\">let</span> (dk, ek) \u003d MlKem768::<span class\u003d\"syn-function\">generate</span>(&amp;<span class\u003d\"syn-keyword\">mut</span> rng)?;\n    <span class\u003d\"syn-comment\">// Sender: a ciphertext and its shared secret</span>\n    <span class\u003d\"syn-keyword\">let</span> (ct, ss_sender) \u003d ek.<span class\u003d\"syn-function\">encapsulate</span>(&amp;<span class\u003d\"syn-keyword\">mut</span> rng)?;\n    <span class\u003d\"syn-comment\">// Receiver: the same shared secret</span>\n    <span class\u003d\"syn-keyword\">let</span> ss_receiver \u003d dk.<span class\u003d\"syn-function\">decapsulate</span>(&amp;ct);\n    <span class\u003d\"syn-function\">assert_eq!</span>(ss_sender, ss_receiver);\n    Ok(())\n\u007d"
+trust_heading: "Built to be checked, not taken on trust"
+trust_lead: "Your library publishes its threat model, its constant-time claims function by function, and the checks behind them."
+trust_text: "Read the security page before you depend on it: it says what has been checked, and what has not."
+trust_cta: "Read the security model"
+metric_1_label: "Known-answer tests"
+metric_1_value: "In CI"
+metric_2_label: "Unsafe code"
+metric_2_value: "Forbidden"
+metric_3_label: "Release artefacts"
+metric_3_value: "Signed"
+metric_4_label: "Bill of materials"
+metric_4_value: "Published"
+scale_heading: "What the workspace ships"
+scale_lead: "Sample figures for a library of this kind."
+stat_1_label: "Parameter sets"
+stat_1_value: "3"
+stat_2_label: "Shared secret"
+stat_2_value: "32 B"
+stat_3_label: "Unsafe blocks"
+stat_3_value: "0"
+stat_4_label: "Crates"
+stat_4_value: "2"
+stream_label: "Crates in the workspace"
+stream_1: "your-library: the core"
+stream_2: "your-library-wasm: WebAssembly bindings"
+stream_3: "your-library-hybrid: hybrid key exchange"
+stream_4: "your-library-pkcs8: key files"
 ---
-## What is kyberlib?
+## What is Your library?
 
-kyberlib is a free, open-source Rust library that implements **FIPS 203
-ML-KEM**, the post-quantum key-encapsulation mechanism NIST published in
-August 2024 as the standardised form of CRYSTALS-Kyber. Two parties use it to
-agree on a 32-byte shared secret: the receiver generates a key pair, the sender
-encapsulates a secret against the public key, and the receiver decapsulates
-the ciphertext to recover the same secret. It supports ML-KEM-512,
-ML-KEM-768 and ML-KEM-1024, builds with or without the Rust standard library,
-and is dual-licensed under Apache-2.0 or MIT.
-
-## Is it CRYSTALS-Kyber or ML-KEM?
-
-Both names describe the same family, but the bytes differ. Up to version
-0.0.6, kyberlib implemented CRYSTALS-Kyber Round 3. Since 0.0.7 it implements
-FIPS 203 ML-KEM, which changes the key-generation domain separator, the
-encapsulation pre-hash and the rejection key derivation. Keys, ciphertexts and
-shared secrets from 0.0.6 do not work with 0.0.7 or later; the
-[migration guide](/migration/) covers the change.
+Your library is a free, open-source Rust library that implements **ML-KEM**,
+the post-quantum key-encapsulation mechanism standardised in FIPS 203. Two
+parties use it to agree on a 32-byte shared secret: the receiver generates a
+key pair, the sender encapsulates a secret against the public key, and the
+receiver decapsulates the ciphertext to recover the same secret.
 
 ## Can I use it in production?
 
-Read the [security page](/security/) first. kyberlib is pre-1.0 and has not
-yet had a third-party audit: version 1.0 will not be tagged until one is
-complete and its findings are fixed. It is not FIPS 140-3 validated, and as a
-pure-Rust crate it cannot be on its own. The [FAQ](/faqs/) lists the other
-cases where a different library fits better today.
+Read the [security page](/security/) first: it sets out what the library
+defends against, what is checked, and what is not. The [FAQ](/faqs/) lists
+the cases where a different library fits better.
 
 ## Who makes it?
 
-kyberlib is written by [Sebastien Rousseau](https://sebastienrousseau.com/)
-and its contributors. The source, the issue tracker and every release are on
-[GitHub](https://github.com/sebastienrousseau/kyberlib); the crates are on
-[crates.io](https://crates.io/crates/kyberlib). Read more on the
-[about page](/about/).
+Your library is written by the maintainers at Example Co and its
+contributors. Read more on the [about page](/about/).
