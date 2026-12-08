@@ -14,6 +14,7 @@ specific regressions that shipped in 1.0.0:
   * every theme uses Voxt's canonical system/light/dark mode control
   * no third-party host, tracker or CDN reference anywhere in the sources
   * no leftover personal identifiers from the 1.0.0 Atlas snapshot
+  * no site, product or person name in a theme renamed to be anonymous
   * every `translation_key` resolves in every locale a theme declares
 
 The last check exists because a missing translation does not break a
@@ -119,6 +120,29 @@ FORBIDDEN = (
     "bootstrap@",
     "sebastienrousseau.com",
     "orcid.org",
+)
+
+# Themes are anonymous: named for what they are for, never for a site,
+# product or person, and so are their manifests, samples and layouts. The
+# themes below were renamed from brand names on 2026-12-08, and these are
+# the names they shed, matched case-insensitively anywhere in the theme.
+# A site keeps its brand in its own config and front matter. The gallery's
+# own repository and the generator credit are the only owner URLs allowed.
+ANONYMOUS_THEMES = (
+    "spectrum", "fleet", "vault", "ride", "passphrase", "keystone",
+    "enclave", "remit", "journal", "profile", "entropy", "relay",
+    "statement", "launch", "digest", "passkey", "toolkit",
+)
+BRAND_NAMES = (
+    "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
+    "crypto-service", "crypto service suite", "eaglerex", "eagle rex",
+    "jspassgen", "kyberlib", "pain001", "rustlogs", "vrdlib", "passmcp",
+    "camt053", "hshlib", "password-generator.pro", "password generator pro",
+    "minifunctions", "mini functions", "mini-functions", "formspree",
+)
+OWNER_URLS_ALLOWED = (
+    "github.com/sebastienrousseau/ssg-themes.github.io",
+    "github.com/sebastienrousseau/static-site-generator",
 )
 
 # Screenshot sizes required by theme registries (Hugo's is the strictest).
@@ -337,6 +361,29 @@ def check_legacy_redirects(root: Path) -> list[str]:
     return errors
 
 
+def check_anonymous(theme: Path, name: str) -> list[str]:
+    """Fails when an anonymous theme names a site, product or person."""
+    errors: list[str] = []
+    for path in sorted(theme.rglob("*")):
+        # A licence text under LICENSES/ is a legal notice whose copyright
+        # line must be kept as written, not branding.
+        if not path.is_file() or "LICENSES" in path.relative_to(theme).parts:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8").lower()
+        except (OSError, UnicodeDecodeError):
+            continue
+        for url in OWNER_URLS_ALLOWED:
+            text = text.replace(url, "")
+        for brand in BRAND_NAMES:
+            if brand in text:
+                errors.append(
+                    f"{name}: {path.relative_to(theme)} names {brand!r}; "
+                    "an anonymous theme takes brands from site front matter"
+                )
+    return errors
+
+
 def check_theme(root: Path, name: str) -> list[str]:
     errors: list[str] = []
     theme = root / "themes" / name
@@ -525,6 +572,8 @@ def check_theme(root: Path, name: str) -> list[str]:
             )
 
     errors.extend(check_translations(theme, name))
+    if name in ANONYMOUS_THEMES:
+        errors.extend(check_anonymous(theme, name))
 
     # --- no third-party or personal references anywhere in the theme ---
     allowed = frozenset(str(h).lower() for h in site_manifest.get("allowed_origins", []))
