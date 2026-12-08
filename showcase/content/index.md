@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: forty-eight gated themes for Static Site Generator"
-description: "Forty-eight distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac"
+title: "SSG Themes: forty-nine gated themes for Static Site Generator"
+description: "Forty-nine distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Forty-eight themes. One architecture. Every claim gated."
-lead: "Forty-eight themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Forty-nine themes. One architecture. Every claim gated."
+lead: "Forty-nine themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -1012,6 +1012,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="almanac/images/card.webp" srcset="almanac/images/card.webp 640w, almanac/images/tn.webp 900w, almanac/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Almanac theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="document">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Document</h3>
+          <p class="tile-subhead">A documentation site for a document-format library: code tabs and a comparison table on the home page, docs pages with a sidebar and contents, and an in-browser playground. Every brand string comes from front matter, so the layouts carry no site of their own.</p>
+          <p class="tile-callout">5 layouts · Home, docs pages, playground, prose page and 404, in English and French</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="document/" aria-label="View demo: Document">View demo</a>
+          <a class="button button-secondary" href="downloads/document.zip" aria-label="Download .zip: Document" download>.zip</a>
+          <a class="button button-secondary" href="downloads/document.tar.gz" aria-label="Download .tar.gz: Document" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="document/images/card.webp" srcset="document/images/card.webp 640w, document/images/tn.webp 900w, document/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Document theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

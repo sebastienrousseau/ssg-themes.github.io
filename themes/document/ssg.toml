@@ -1,0 +1,27 @@
+# Document: documentation site for a document-format library, with a
+# playground. The sample is anonymous; base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your Library"
+site_title = "Your Library"
+site_description = "Your Library reads, edits and writes structured documents, with a query language, a command-line tool and a browser playground."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/document/content"
+template_dir = "themes/document/_layouts"
+output_dir = "public/document"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

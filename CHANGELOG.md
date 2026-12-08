@@ -103,6 +103,15 @@ step by 0.0.1 per release. The full notes for each release live in
   name, icon, link, photograph and image host comes from front
   matter, and the eleven sample pages are generic and MIT. English
   only.
+- Document: a documentation site for a document-format library with a
+  playground, with a language menu, a hero home page with code tabs and
+  a comparison table, docs pages with a sidebar, breadcrumbs, contents
+  and pager, an in-browser playground page and a 404. The layouts are
+  anonymous: the site name, links, labels, software facts, images and
+  copyright holder are front matter. The sample is a generic library at
+  example.com in English and French, and its playground checks a
+  document with the browser's own parser.
+
 
 ### Changed
 

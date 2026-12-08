@@ -1,0 +1,53 @@
+<header class="masthead">
+  <div class="lu-shell masthead-in">
+    <a class="brand" href="{{locale_path}}">
+      <svg class="brand-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="7" fill="currentColor" />
+        <path d="M10 11L5 16L10 21M22 11L27 16L22 21M19 9L13 23" stroke="var(--bg)" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" />
+      </svg>
+      <span class="brand-name">{{name}}</span>
+    </a>
+
+    <button
+      class="nav-btn"
+      type="button"
+      id="nav-toggle"
+      aria-expanded="false"
+      aria-controls="site-nav"
+    >{{label_menu}}</button>
+
+    <nav class="site-nav" id="site-nav" aria-label="{{label_nav}}">
+      <ul class="nav-list">
+        {{#if nav_1_label}}<li><a href="{{nav_1_url}}">{{nav_1_label}}</a></li>{{/if}}
+        {{#if nav_2_label}}<li><a href="{{nav_2_url}}">{{nav_2_label}}</a></li>{{/if}}
+        {{#if nav_3_label}}<li><a href="{{nav_3_url}}">{{nav_3_label}}</a></li>{{/if}}
+        {{#if nav_4_label}}<li><a href="{{nav_4_url}}">{{nav_4_label}}</a></li>{{/if}}
+      </ul>
+    </nav>
+
+    <div class="masthead-tools">
+      {{#if lang_2_label}}<details class="ap-lang">
+        <summary class="ap-lang-toggle" title="{{label_langs}}">
+          <span class="ap-lang-globe" aria-hidden="true">🌐</span>
+          <span class="ap-lang-current">{{lang_code}}</span>
+          <span class="visually-hidden">, {{lang_change}}</span>
+        </summary>
+        <div class="ap-lang-menu">
+          <div class="ap-lang-menu-grid">
+            <a class="ap-lang-item" href="{{lang_1_url}}" hreflang="{{lang_1_code}}" lang="{{lang_1_code}}"{{!lang_1_current}}>{{lang_1_label}}</a>
+            <a class="ap-lang-item" href="{{lang_2_url}}" hreflang="{{lang_2_code}}" lang="{{lang_2_code}}"{{!lang_2_current}}>{{lang_2_label}}</a>
+            {{#if lang_3_label}}<a class="ap-lang-item" href="{{lang_3_url}}" hreflang="{{lang_3_code}}" lang="{{lang_3_code}}"{{!lang_3_current}}>{{lang_3_label}}</a>{{/if}}
+          </div>
+        </div>
+      </details>{{/if}}
+      <span data-ssg-search></span>
+      <button class="theme-toggle" type="button" id="mode-toggle"
+        data-label-light="{{label_theme_light}}"
+        data-label-dark="{{label_theme_dark}}">
+        <span class="visually-hidden">{{label_theme}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>

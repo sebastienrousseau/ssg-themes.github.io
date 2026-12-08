@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante-huit thèmes contrôlés pour Static Site Generator"
-description: "Quarante-huit thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac"
+title: "SSG Themes: quarante-neuf thèmes contrôlés pour Static Site Generator"
+description: "Quarante-neuf thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante-huit thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante-huit thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Quarante-neuf thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Quarante-neuf thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -1012,6 +1012,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../almanac/images/card.webp" srcset="../almanac/images/card.webp 640w, ../almanac/images/tn.webp 900w, ../almanac/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Almanac." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="document">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Document</h3>
+          <p class="tile-subhead">Un site de documentation pour une bibliothèque de formats de document : onglets de code et tableau comparatif sur l’accueil, pages de documentation avec barre latérale et sommaire, et un bac à sable dans le navigateur. Chaque élément de marque vient du front matter : les gabarits ne portent aucun site.</p>
+          <p class="tile-callout">5 gabarits · Accueil, documentation, bac à sable, page de texte et 404, en anglais et en français</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../document/" aria-label="Voir la démo : Document">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/document.zip" aria-label="Télécharger .zip : Document" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/document.tar.gz" aria-label="Télécharger .tar.gz : Document" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../document/images/card.webp" srcset="../document/images/card.webp 640w, ../document/images/tn.webp 900w, ../document/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Document." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
