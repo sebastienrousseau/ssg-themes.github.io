@@ -1812,7 +1812,7 @@
       .offer-card .offer-link:hover,.offer-card .offer-link:focus-visible{background-size:100% 1.5px}
       .offer-card .offer-link span{display:inline-block;transition:transform .28s var(--ease-editorial)}
       .offer-card .offer-link:hover span,.offer-card .offer-link:focus-visible span{transform:translateX(4px)}
-      @media (max-width:960px){.offer-grid{grid-template-columns:1fr}.offer-media{min-height:0;order:-1}.offer-cards{grid-template-columns:1fr}}
+      @media (max-width:960px){.offer-grid{grid-template-columns:1fr}.offer-media{min-height:0;order:1}.offer-cards{grid-template-columns:1fr}}
       .story-intro{max-width:none !important;width:100%;font-size:var(--fs-prose);line-height:1.55;color:var(--ink);margin-block:0 clamp(30px,4vw,48px)}
       .story-why{margin-block:clamp(36px,5vw,64px)}
       .story-why h2{font-size:var(--fs-h2-prose);line-height:1.15;letter-spacing:-.015em;color:var(--ink);margin:0 0 18px}
