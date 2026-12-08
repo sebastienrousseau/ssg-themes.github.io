@@ -1,58 +1,85 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Passer à vrd depuis rand, fastrand ou un ancien vrd | vrd"
-description: "Comment passer de rand ou d'une ancienne version de vrd à vrd 0.0.15 : les appels équivalents, les traits rand de vrd et ce qui change pour une graine."
-keywords: "migration vrd, rand vers vrd, fastrand vers vrd, mise à jour vrd 0.0.6"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Guide de migration | Your library"
+description: "Comment passer à Your library depuis une autre bibliothèque de nombres aléatoires, et d'une version à l'autre."
+keywords: "migration, nombres aléatoires, mise à jour"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Passer à vrd, ou à un vrd plus récent"
-lead: "Les appels qui changent quand vous quittez rand, et ce qui a changé dans vrd depuis l'ancien site."
+headline: "Passer à Your library"
+lead: "La plupart des appels se transposent un pour un."
 nav_migration: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "Un défaut rapide"
+nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Plusieurs moteurs"
+nav_feature_2_desc: "Rapide, compact ou cryptographiquement sûr."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Suites reproductibles"
+nav_feature_3_desc: "Graines, instantanés et flux séparés."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std et WebAssembly"
+nav_feature_4_desc: "Compilations embarquées et wasm32 vérifiées en CI."
+nav_start_desc: "Ajoutez la bibliothèque et tirez un premier nombre."
+nav_guide_desc: "Méthodes, moteurs et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de nombres aléatoires."
+nav_performance_desc: "Chronométrer chaque moteur sur votre matériel."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Générateur par défaut"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Moteurs"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Lois de probabilité"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Suites reproductibles"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Suites quasi aléatoires"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Depuis rand 0.10
+## Depuis une autre bibliothèque de nombres aléatoires
 
-| rand 0.10 | vrd |
+| Ailleurs | Your library |
 | :--- | :--- |
-| `let mut rng = rand::rng();` | `let mut rng = Random::new();` |
-| `rng.random::<u32>()` | `rng.rand()` |
-| `rng.random_range(0..n)` | `rng.uint(0, n - 1)` |
-| `rng.fill_bytes(&mut buf)` | `rng.try_fill_bytes(&mut buf).unwrap()` |
-| `slice.choose(&mut rng)` | `rng.choose(slice)` |
-| `slice.shuffle(&mut rng)` | `rng.shuffle(slice)` |
-| `StdRng::seed_from_u64(s)` | `Random::from_u64_seed(s)` |
-| `ChaCha20Rng::from_seed(s)` | `Random::from_secure_seed(s)` (`crypto`) |
-| `ChaCha20Rng::from_os_rng()` | `Random::new_secure()` (`crypto`) |
+| Un générateur propre au fil | `Random::new()` |
+| Un générateur amorcé | `Random::from_u64_seed(seed)` |
+| Une valeur dans un intervalle | `rng.int(low, high)` |
+| Un flottant dans [0, 1) | `rng.double()` |
 
-Inutile de changer tous les appels d'un coup : `Random` implémente les traits
-`TryRng` et `SeedableRng` de rand, et peut donc être passé à du code qui
-attend ces traits. `try_fill_bytes` demande que le trait `TryRng` de rand
-soit importé. `uint` prend une borne supérieure incluse, d'où `n - 1`.
+Les suites de bibliothèques différentes diffèrent même avec la même graine :
+régénérez les valeurs attendues que vous avez enregistrées.
 
-## Depuis un ancien vrd
+## De la 1.0 à la 1.1
 
-Le site que vous avez peut-être lu décrivait vrd 0.0.6, construit autour du
-Mersenne Twister. Les versions 0.0.10 et 0.0.11 ont changé cela :
+Les entiers bornés sont désormais sans biais, ce qui change la suite
+obtenue pour une graine donnée. Régénérez les tests d'instantanés après la
+mise à jour.
 
-- `Random::new()` est Xoshiro256++, et non plus le Mersenne Twister.
-  Utilisez `Random::new_mersenne_twister()` pour garder MT19937.
-- `int`, `uint` et `random_range` sont sans biais, et renvoient donc
-  d'autres valeurs qu'avant 0.0.10 pour la même graine.
-- `normal()` utilise la méthode Ziggurat depuis 0.0.11, ce qui change aussi
-  sa sortie pour une graine.
-- La méthode générique `fill()` a disparu : utilisez `try_fill_bytes` du
-  trait `TryRng` de rand, ou construisez des valeurs à partir de `rand()` et
-  `u64()`.
-- La fonctionnalité `logging` et les fonctions serde_json, YAML et TOML ont
-  disparu ; utilisez `serde` directement avec la fonctionnalité `serde`.
-- `Random` ne dérive plus `Eq`, `Hash`, `Ord` ni `PartialOrd`.
+## Avant de mettre à jour
 
-Le [CHANGELOG](https://github.com/sebastienrousseau/vrd/blob/main/CHANGELOG.md)
-liste chaque changement, version par version.
+Lisez le [journal des modifications](/fr/changelog/) de la version visée.

@@ -1,12 +1,12 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Questions fréquentes sur vrd | vrd"
-description: "Réponses sur vrd : sécurité cryptographique, Mersenne Twister, version de Rust, exécutions reproductibles, threads, no_std, stabilité de la sortie et versions."
-keywords: "faq vrd, vrd est-il sûr, vrd mersenne twister, msrv vrd, vrd no_std"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Questions fréquentes | Your library"
+description: "Réponses sur Your library : sécurité, reproductibilité, no_std, moteurs et licence."
+keywords: "faq, nombres aléatoires, reproductible, no_std"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "faqs"
@@ -14,48 +14,77 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
 headline: "Questions fréquentes"
-lead: "Les réponses courtes d'abord ; chacune renvoie, s'il y en a une, à la page qui donne le détail."
+lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "Un défaut rapide"
+nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Plusieurs moteurs"
+nav_feature_2_desc: "Rapide, compact ou cryptographiquement sûr."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Suites reproductibles"
+nav_feature_3_desc: "Graines, instantanés et flux séparés."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std et WebAssembly"
+nav_feature_4_desc: "Compilations embarquées et wasm32 vérifiées en CI."
+nav_start_desc: "Ajoutez la bibliothèque et tirez un premier nombre."
+nav_guide_desc: "Méthodes, moteurs et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de nombres aléatoires."
+nav_performance_desc: "Chronométrer chaque moteur sur votre matériel."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Générateur par défaut"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Moteurs"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Lois de probabilité"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Suites reproductibles"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Suites quasi aléatoires"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Qu'est-ce que vrd ?
+## Qu'est-ce que Your library ?
 
-vrd est une bibliothèque libre de génération de nombres aléatoires pour Rust. Elle utilise Xoshiro256++ par défaut et ajoute Mersenne Twister, PCG, ChaCha20 et des suites quasi-aléatoires derrière des fonctionnalités Cargo. Voir les [fonctionnalités](/features/).
+Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires.
 
-## vrd est-il cryptographiquement sûr ?
+## Est-elle cryptographiquement sûre ?
 
-Seulement avec la fonctionnalité `crypto` et `Random::new_secure()`, qui utilise ChaCha20. Le générateur Xoshiro256++ par défaut, le Mersenne Twister et PCG sont prévisibles et ne doivent pas servir pour des secrets. Voir la [page sécurité](/security/).
-
-## vrd utilise-t-il encore le Mersenne Twister ?
-
-Pas par défaut. Depuis 0.0.10, `Random::new()` utilise Xoshiro256++. Le Mersenne Twister reste disponible via `Random::new_mersenne_twister()` pour le code qui a besoin de la sortie exacte de MT19937. Voir le [guide de migration](/migration/).
-
-## Quelle version de Rust me faut-il ?
-
-Rust 1.89 ou plus récent, le minimum que déclare le manifeste de vrd depuis 0.0.15.
+Le générateur par défaut ne l'est pas. Activez l'option crypto et utilisez Random::new_secure() pour les secrets.
 
 ## Puis-je obtenir les mêmes nombres à chaque exécution ?
 
-Oui. Initialisez le générateur avec `Random::from_u64_seed` ou `Random::from_seed` et il produit la même suite à chaque fois. Voir les [suites reproductibles](/features/#reproducible-sequences).
+Oui. Amorcez vous-même le générateur avec from_u64_seed : la suite est la même à chaque exécution et sur chaque plateforme.
 
-## Puis-je partager un générateur entre threads ?
+## Fonctionne-t-elle sans la bibliothèque standard ?
 
-Non. Un Random contient un état modifiable. Utilisez-en un par thread, chacun avec sa propre graine, ou dérivez des flux avec `split()` sur le backend par défaut.
+Oui. Sans les fonctionnalités par défaut, le cœur se compile pour les cibles embarquées et wasm32 sans allocateur.
 
-## Fonctionne-t-il sans la bibliothèque standard ?
+## Quel moteur choisir ?
 
-Oui. Sans les fonctionnalités par défaut, le cœur se construit sans std ni allocateur ; la CI le vérifie pour une cible Cortex-M et pour WebAssembly. Fournissez-y vous-même la graine.
+Le moteur par défaut pour les simulations, les jeux et les tests ; PCG quand la mémoire est comptée ; ChaCha20 pour tout ce qui est secret.
 
-## La sortie est-elle stable d'une version à l'autre ?
+## Combien coûte-t-elle, et sous quelle licence ?
 
-Le projet vise à garder la même sortie pour une graine entre deux versions correctives et liste tout changement, méthode par méthode, dans le CHANGELOG. Les versions 0.0.10 et 0.0.11 ont changé la sortie de int, uint, random_range et normal.
-
-## Pourquoi 0.0.13 et 0.0.14 ne sont-elles pas sur crates.io ?
-
-Elles ne faisaient que mettre à jour des dépendances et n'ont pas été publiées. 0.0.15, sur crates.io depuis le 1er décembre 2026, reprend ces mises à jour et a la même API que 0.0.12.
-
-## Combien coûte-t-il, et sous quelle licence ?
-
-Rien. vrd est un logiciel libre sous licence Apache 2.0 ou licence MIT, au choix.
+Rien. Your library est un logiciel libre sous licence MIT.
 
 <script type="application/ld+json">
 {
@@ -64,34 +93,18 @@ Rien. vrd est un logiciel libre sous licence Apache 2.0 ou licence MIT, au choix
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que vrd ?",
+      "name": "Qu'est-ce que Your library ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "vrd est une bibliothèque libre de génération de nombres aléatoires pour Rust. Elle utilise Xoshiro256++ par défaut et ajoute Mersenne Twister, PCG, ChaCha20 et des suites quasi-aléatoires derrière des fonctionnalités Cargo."
+        "text": "Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires."
       }
     },
     {
       "@type": "Question",
-      "name": "vrd est-il cryptographiquement sûr ?",
+      "name": "Est-elle cryptographiquement sûre ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seulement avec la fonctionnalité crypto et Random::new_secure(), qui utilise ChaCha20. Le générateur Xoshiro256++ par défaut, le Mersenne Twister et PCG sont prévisibles et ne doivent pas servir pour des secrets."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "vrd utilise-t-il encore le Mersenne Twister ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Pas par défaut. Depuis 0.0.10, Random::new() utilise Xoshiro256++. Le Mersenne Twister reste disponible via Random::new_mersenne_twister() pour le code qui a besoin de la sortie exacte de MT19937."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quelle version de Rust me faut-il ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Rust 1.89 ou plus récent, le minimum que déclare le manifeste de vrd depuis 0.0.15."
+        "text": "Le générateur par défaut ne l'est pas. Activez l'option crypto et utilisez Random::new_secure() pour les secrets."
       }
     },
     {
@@ -99,47 +112,31 @@ Rien. vrd est un logiciel libre sous licence Apache 2.0 ou licence MIT, au choix
       "name": "Puis-je obtenir les mêmes nombres à chaque exécution ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Initialisez le générateur avec Random::from_u64_seed ou Random::from_seed et il produit la même suite à chaque fois."
+        "text": "Oui. Amorcez vous-même le générateur avec from_u64_seed : la suite est la même à chaque exécution et sur chaque plateforme."
       }
     },
     {
       "@type": "Question",
-      "name": "Puis-je partager un générateur entre threads ?",
+      "name": "Fonctionne-t-elle sans la bibliothèque standard ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Non. Un Random contient un état modifiable. Utilisez-en un par thread, chacun avec sa propre graine, ou dérivez des flux avec split() sur le backend par défaut."
+        "text": "Oui. Sans les fonctionnalités par défaut, le cœur se compile pour les cibles embarquées et wasm32 sans allocateur."
       }
     },
     {
       "@type": "Question",
-      "name": "Fonctionne-t-il sans la bibliothèque standard ?",
+      "name": "Quel moteur choisir ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oui. Sans les fonctionnalités par défaut, le cœur se construit sans std ni allocateur ; la CI le vérifie pour une cible Cortex-M et pour WebAssembly. Fournissez-y vous-même la graine."
+        "text": "Le moteur par défaut pour les simulations, les jeux et les tests ; PCG quand la mémoire est comptée ; ChaCha20 pour tout ce qui est secret."
       }
     },
     {
       "@type": "Question",
-      "name": "La sortie est-elle stable d'une version à l'autre ?",
+      "name": "Combien coûte-t-elle, et sous quelle licence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Le projet vise à garder la même sortie pour une graine entre deux versions correctives et liste tout changement, méthode par méthode, dans le CHANGELOG. Les versions 0.0.10 et 0.0.11 ont changé la sortie de int, uint, random_range et normal."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Pourquoi 0.0.13 et 0.0.14 ne sont-elles pas sur crates.io ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Elles ne faisaient que mettre à jour des dépendances et n'ont pas été publiées. 0.0.15, sur crates.io depuis le 1er décembre 2026, reprend ces mises à jour et a la même API que 0.0.12."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Combien coûte-t-il, et sous quelle licence ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Rien. vrd est un logiciel libre sous licence Apache 2.0 ou licence MIT, au choix."
+        "text": "Rien. Your library est un logiciel libre sous licence MIT."
       }
     }
   ]

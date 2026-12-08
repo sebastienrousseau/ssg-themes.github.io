@@ -1,48 +1,83 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "About vrd and its author, Sebastien Rousseau | vrd"
-description: "Who builds vrd, and its facts: the crate, licence, Rust version, latest release, versioning policy, and where its source and security policy live."
-keywords: "vrd author, sebastien rousseau, vrd licence, vrd versions"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "About Your library | Your library"
+description: "Who maintains Your library, the random-number library, how it is versioned and where its source lives."
+keywords: "about, random-number library, maintainers"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About vrd"
-lead: "vrd is an open-source project by Sebastien Rousseau and its contributors."
+headline: "About Your library"
+lead: "An open-source random-number library, written and maintained in the open."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "A fast default"
+nav_feature_1_desc: "Small state, seeded from the operating system."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Several backends"
+nav_feature_2_desc: "Fast, small or cryptographically secure."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Reproducible sequences"
+nav_feature_3_desc: "Seeds, snapshots and split streams."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std and WebAssembly"
+nav_feature_4_desc: "Embedded and wasm32 builds checked in CI."
+nav_start_desc: "Add the library and draw a first number."
+nav_guide_desc: "Methods, backends and build features."
+nav_migration_desc: "Move over from another random-number library."
+nav_performance_desc: "How to time each backend on your hardware."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Default generator"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Backends"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Distributions"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Reproducible sequences"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Quasi-random sequences"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std and WebAssembly"
 ---
-## Who builds vrd?
+## Who builds Your library?
 
-vrd is written by [Sebastien Rousseau](https://sebastienrousseau.com/) and
-its contributors, credited as "The vrd Contributors". He is on
-[GitHub](https://github.com/sebastienrousseau) as sebastienrousseau. Version
-0.0.1 was published on crates.io in February 2023, and version 0.0.10 in
-April 2026 replaced the Mersenne Twister default with Xoshiro256++.
+Your library is written by the maintainers at Example Co and its
+contributors. Everyone who has sent a change is credited in the
+repository.
 
 ## Project facts
 
 | | |
 | :--- | :--- |
-| **Crate** | `vrd` on crates.io, with a small `vrd` command |
-| **Language** | Rust, 2021 edition |
-| **Rust version** | 1.89 or newer, declared in the manifest since 0.0.15 |
-| **Licence** | Apache-2.0 or MIT, at your option |
-| **Latest release on crates.io** | [0.0.15](https://crates.io/crates/vrd/0.0.15), 1 December 2026 |
-| **Latest tag** | [v0.0.15](https://github.com/sebastienrousseau/vrd/releases/tag/v0.0.15), 1 December 2026, signed |
-| **Source** | [github.com/sebastienrousseau/vrd](https://github.com/sebastienrousseau/vrd) |
-| **API reference** | [docs.rs/vrd](https://docs.rs/vrd) |
-| **Security policy** | [SECURITY.md](https://github.com/sebastienrousseau/vrd/security/policy) |
+| **Language** | Rust |
+| **Licence** | MIT |
+| **Source** | [The source repository](https://example.com/your-library/source/) |
+| **API reference** | [The API reference](https://example.com/your-library/api/) |
+| **Contact** | The [contact page](/contact/); security reports as the [security page](/security/) explains |
 
 ## How is it versioned?
 
-vrd is pre-1.0 and follows Semantic Versioning. Its
-[policies](https://github.com/sebastienrousseau/vrd/blob/main/doc/POLICIES.md)
-aim to keep the output for a given seed the same between patch releases and to
-name any method whose output changes in the CHANGELOG. While the version is
-0.0.x, read every release's notes before upgrading: 0.0.10 and 0.0.11 both
-changed outputs.
+Your library follows Semantic Versioning. Breaking changes are listed in the
+[changelog](/changelog/) and explained in the [migration guide](/migration/).

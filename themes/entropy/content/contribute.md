@@ -1,58 +1,84 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Contributing to vrd: checks and conventions | vrd"
-description: "How to contribute to vrd: the four checks every pull request passes, test coverage, signed commits, commit conventions and how contributions are licensed."
-keywords: "contribute to vrd, vrd pull request, vrd contributing guide"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Contributing to Your library | Your library"
+description: "How to propose a change to Your library: the checks every pull request passes, commit conventions and the licence of contributions."
+keywords: "contribute, pull request, open source"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contributing to vrd"
-lead: "A summary of the project's contributing guide; the guide in the repository is the reference."
+headline: "Contributing"
+lead: "Issues, documentation fixes and code are all welcome."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "A fast default"
+nav_feature_1_desc: "Small state, seeded from the operating system."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Several backends"
+nav_feature_2_desc: "Fast, small or cryptographically secure."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Reproducible sequences"
+nav_feature_3_desc: "Seeds, snapshots and split streams."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std and WebAssembly"
+nav_feature_4_desc: "Embedded and wasm32 builds checked in CI."
+nav_start_desc: "Add the library and draw a first number."
+nav_guide_desc: "Methods, backends and build features."
+nav_migration_desc: "Move over from another random-number library."
+nav_performance_desc: "How to time each backend on your hardware."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Default generator"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Backends"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Distributions"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Reproducible sequences"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Quasi-random sequences"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std and WebAssembly"
 ---
+## Before you start
+
+Open an issue for anything larger than a small fix, so the change can be
+discussed before you spend time on it.
+
 ## What every pull request passes
 
-```bash
-cargo fmt --check
-cargo clippy --all-targets --all-features -- -D warnings
-cargo test
-cargo build --no-default-features
-```
+1. The code is formatted and the linter reports nothing.
+2. Every test passes, including the documentation examples.
+3. New behaviour comes with a test that fails without it.
+4. Public items are documented.
 
-The contributing guide also recommends `cargo audit`,
-`cargo run --example all` to run every example, and the Cortex-M check
-`cargo check --target thumbv7em-none-eabihf --no-default-features`.
+## Commit conventions
 
-- New behaviour comes with new tests in the same pull request, and every
-  file stays at or above 98% region coverage (`cargo llvm-cov`).
-- A new dependency needs a reason in the pull request.
-- The pull request body has `## Summary` and `## Test Plan` sections, and the
-  title stays under 70 characters.
-
-## Signed commits and conventions
-
-Sign every commit (`git commit -S`). Commit messages follow
-[Conventional Commits](https://www.conventionalcommits.org/), with `!` for a
-breaking change, and each commit holds one logical change. Report a bug as an
-[issue](https://github.com/sebastienrousseau/vrd/issues) with a few lines
-that reproduce it, the expected and actual output, and your Rust version.
-Security problems go through the private channel on the
-[security page](/security/). The full guide is
-[CONTRIBUTING.md](https://github.com/sebastienrousseau/vrd/blob/main/CONTRIBUTING.md).
+Commits follow Conventional Commits (`feat:`, `fix:`, `docs:` and so on),
+with a subject in the imperative of 50 characters or fewer.
 
 ## Licence of contributions
 
-By contributing you agree that your work is dual-licensed under Apache-2.0 or
-MIT, matching the crate.
-
-## Improving this website
-
-The source of vrdlib.com is in the
-[vrdlib.github.io repository](https://github.com/sebastienrousseau/vrdlib.github.io).
-Report a mistake on the site there, or through the [contact page](/contact/).
+Your library is released under the MIT licence, and so is every
+contribution to it.

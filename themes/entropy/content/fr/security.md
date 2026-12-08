@@ -1,86 +1,85 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Sécurité : signalement, backends et garanties | vrd"
-description: "Comment signaler une vulnérabilité dans vrd, pourquoi le générateur par défaut n'est pas fait pour les secrets, quand utiliser ChaCha20 et où le code unsafe est permis."
-keywords: "sécurité vrd, aléatoire sûr Rust, ChaCha20 vrd, rng prévisible, signalement de vulnérabilité vrd"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Sécurité | Your library"
+description: "Comment signaler une vulnérabilité dans Your library, quel générateur utiliser pour les secrets et ce que la bibliothèque ne promet pas."
+keywords: "sécurité, aléatoire cryptographiquement sûr, signalement de vulnérabilité"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Quel générateur pour quel usage"
-lead: "vrd est rapide par défaut et sûr seulement quand vous le demandez. Cette page dit où passe la limite."
+headline: "Sécurité"
+lead: "Quel générateur utiliser pour les secrets, ce qui est promis et comment signaler un problème."
 nav_security: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "Un défaut rapide"
+nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Plusieurs moteurs"
+nav_feature_2_desc: "Rapide, compact ou cryptographiquement sûr."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Suites reproductibles"
+nav_feature_3_desc: "Graines, instantanés et flux séparés."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std et WebAssembly"
+nav_feature_4_desc: "Compilations embarquées et wasm32 vérifiées en CI."
+nav_start_desc: "Ajoutez la bibliothèque et tirez un premier nombre."
+nav_guide_desc: "Méthodes, moteurs et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de nombres aléatoires."
+nav_performance_desc: "Chronométrer chaque moteur sur votre matériel."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Générateur par défaut"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Moteurs"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Lois de probabilité"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Suites reproductibles"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Suites quasi aléatoires"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std et WebAssembly"
 ---
 ## Comment signaler une vulnérabilité ?
 
-En privé, par le
-[signalement privé de vulnérabilités de GitHub](https://github.com/sebastienrousseau/vrd/security/advisories/new),
-comme le demande la
-[politique de sécurité](https://github.com/sebastienrousseau/vrd/security/policy)
-de vrd. N'ouvrez pas de ticket public. La politique vise à accuser réception
-d'un signalement sous 72 heures et à donner un calendrier de correction sous
-une semaine. Si une version publiée est touchée, elle est retirée de
-crates.io et une version corrigée suit sous 7 jours.
+Écrivez à security@example.com. N'ouvrez pas de ticket public. Vous recevrez
+un accusé de réception, et un correctif est publié avant que le problème ne
+soit rendu public.
 
-## Quel générateur utiliser pour des secrets ?
+## Quel générateur utiliser pour les secrets ?
 
-Seulement ChaCha20, avec la fonctionnalité `crypto` :
+Uniquement `Random::new_secure()`, de l'option `crypto`. Les autres moteurs
+sont rapides et de bonne qualité statistique, mais prévisibles à partir de
+leurs sorties.
 
-```rust
-use vrd::Random;
+## Que ne promet-elle pas ?
 
-let mut rng = Random::new_secure();     // ChaCha20, seeded by the OS
-let token = rng.base64_token(32);       // 256 bits
-```
+Un fonctionnement en temps constant. N'utilisez pas la bibliothèque là où le
+temps d'exécution pourrait trahir un secret.
 
-Xoshiro256++, le Mersenne Twister, PCG32 et PCG64 sont des fonctions
-déterministes de leur graine : qui voit assez de leur sortie peut prédire la
-suite. Ne les utilisez pas pour des jetons de session, des clés d'API, des
-liens de réinitialisation de mot de passe, des jetons CSRF, des nonces ou des
-vecteurs d'initialisation. Le backend ChaCha20 de vrd enveloppe
-`rand_chacha` du projet rand au lieu d'implémenter lui-même le chiffrement.
+## Comment vérifier une version ?
 
-## Que ne garantit pas vrd ?
-
-- **Une exécution en temps constant.** Les backends ne sont pas conçus pour
-  résister aux canaux auxiliaires temporels, et le code de vrd n'a pas été
-  audité sur ce point.
-- **La sécurité cryptographique d'un autre backend que ChaCha20.**
-- **Un audit externe.** vrd n'en a pas eu.
-
-## Où le code unsafe est-il permis ?
-
-La crate interdit le code `unsafe`. Le seul module autorisé à en utiliser est
-`xoshiro_simd`, pour les intrinsèques NEON et AVX2 derrière la
-fonctionnalité `simd`, avec un commentaire `SAFETY:` sur chaque bloc.
-
-## Qu'est-ce qui est vérifié ?
-
-- Fuzzing : six cibles cargo-fuzz couvrent l'initialisation de chaque
-  backend, le remplissage de tableaux, les intervalles bornés et les suites
-  quasi-aléatoires. Elles s'exécutent en local (`make fuzz-quick`), pas en
-  CI.
-- La CI construit le cœur `no_std` pour Cortex-M et WebAssembly, teste les
-  fonctionnalités optionnelles sous Linux et le chemin SIMD sous Linux et
-  macOS, et exécute `cargo audit`.
-- `cargo deny` vérifie les licences et les avis de sécurité (`make deny`).
-
-## Comment vérifier ce que j'ai téléchargé ?
-
-Cargo enregistre dans `Cargo.lock` le SHA-256 de chaque crate qu'il
-télécharge et le compare au registre. Pour comparer à la main :
-
-```bash
-curl -s https://crates.io/api/v1/crates/vrd/0.0.15 | jq -r '.version.checksum'
-```
-
-L'étiquette v0.0.15 est signée ; la crate et les fichiers de version ne sont
-pas encore signés, et le fichier
-[pkg/VERIFY.md](https://github.com/sebastienrousseau/vrd/blob/main/pkg/VERIFY.md)
-du dépôt décrit la signature prévue.
+Chaque version est signée et accompagnée d'une nomenclature logicielle.
+Vérifiez la signature avant de la déployer.

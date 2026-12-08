@@ -1,21 +1,66 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "API guide: methods, backends and Cargo features | vrd"
-description: "A guide to vrd's API: constructors, the methods on Random grouped by job, the backends and their state sizes, every Cargo feature, and the full reference."
-keywords: "vrd api, vrd Random methods, vrd cargo features, vrd backends"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "API guide | Your library"
+description: "The constructors, methods, backends and build features of Your library."
+keywords: "API guide, random methods, build features, backends"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "documentation"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "API guide"
-headline: "How the vrd API fits together"
-lead: "The constructors, methods and features you choose between, with the full reference on docs.rs."
+headline: "How the API fits together"
+lead: "The constructors, methods and features you choose between, with the full reference linked at the end."
 nav_docs: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "A fast default"
+nav_feature_1_desc: "Small state, seeded from the operating system."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Several backends"
+nav_feature_2_desc: "Fast, small or cryptographically secure."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Reproducible sequences"
+nav_feature_3_desc: "Seeds, snapshots and split streams."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std and WebAssembly"
+nav_feature_4_desc: "Embedded and wasm32 builds checked in CI."
+nav_start_desc: "Add the library and draw a first number."
+nav_guide_desc: "Methods, backends and build features."
+nav_migration_desc: "Move over from another random-number library."
+nav_performance_desc: "How to time each backend on your hardware."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Default generator"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Backends"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Distributions"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Reproducible sequences"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Quasi-random sequences"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std and WebAssembly"
 ---
 ## Constructors
 
@@ -23,58 +68,24 @@ nav_docs: "true"
 | :--- | :--- | :--- |
 | `Random::new()` | Xoshiro256++ | The operating system |
 | `Random::from_u64_seed(u64)` | Xoshiro256++ | Yours |
-| `Random::from_seed([u8; 32])` | Xoshiro256++ | Yours |
-| `Random::new_mersenne_twister()` | MT19937 | The operating system |
-| `Random::new_mersenne_twister_with_seed(u32)` | MT19937 | Yours |
-| `Random::new_pcg32()`, `new_pcg64()` | PCG (`pcg` feature) | The operating system |
-| `Random::new_pcg32_with_seed(..)`, `new_pcg64_with_seed(..)` | PCG (`pcg` feature) | Yours |
-| `Random::new_secure()` | ChaCha20 (`crypto` feature) | The operating system |
-| `Random::from_secure_seed([u8; 32])` | ChaCha20 (`crypto` feature) | Yours |
+| `Random::new_secure()` | ChaCha20 | The operating system |
 
-## Methods by job
+## Methods
 
-| Job | Methods |
-| :--- | :--- |
-| Raw values | `rand` (`u32`), `u64`, `i64`, `bool(p)`, `char` |
-| Ranges, unbiased | `int(low, high)`, `uint(low, high)`, `random_range`, `bounded`, `range` |
-| Floats | `float` (`f32`, 24 bits), `double` and `f64` (`f64`, 53 bits), `uniform(low, high)` |
-| Distributions | `normal`, `exponential`, `poisson`, and the `Distribution<T>` trait |
-| Slices | `choose`, `shuffle`, `sample`, `sample_with_replacement`, `rand_slice` |
-| Bytes and text | `bytes`, `string`, `fill_array`, `iter_u32`, `iter_u64`, `iter_bytes` |
-| Identifiers | `uuid_v4_bytes`, `uuid_v4`, `hex_token`, `base64_token` |
-| Streams | `split` (Xoshiro256++ only), `backend` |
+- Numbers: `int`, `uint`, `double`, `float`, `bool`.
+- Collections: `choose`, `shuffle`, `sample`.
+- Bytes and text: `fill_bytes`, `base64_token`.
 
-Methods that return a `Vec` or a `String` need the `alloc` feature.
-
-## Cargo features
+## Build features
 
 | Feature | Default | What it adds |
-| :--- | :---: | :--- |
-| `std` | yes | Seeding from the operating system; `std::error::Error` for the error types |
-| `alloc` | through `std` | `bytes`, `string`, `sample`, `shuffle`, `uuid_v4`, the tokens and the Mersenne Twister |
-| `serde` | no | `Serialize` and `Deserialize` for the public types, including the generator state |
-| `simd` | no | Byte fills on AArch64 NEON and x86-64 AVX2, with a different byte stream from the scalar path |
-| `pcg` | no | The PCG32 and PCG64 backends |
-| `crypto` | no | The ChaCha20 backend: `new_secure` and `from_secure_seed` |
-| `quasirandom` | no | Halton, Sobol and Van der Corput sequences |
-| `crush` | no | An example that pipes output into the PractRand test suite |
-
-## Errors and panics
-
-Bounded sampling panics when `low >= high`, and the distributions panic on
-non-finite parameters, with messages that name the parameter; both are
-programming errors. `Random::new()` can panic if the operating system has no
-entropy to give. The other constructors do not fail.
-
-## Threads
-
-A `Random` holds mutable state: use one per thread, each with its own seed,
-or derive streams with `split()` on the default backend.
+| :--- | :--- | :--- |
+| `std` | Yes | Seeding from the operating system |
+| `serde` | No | Snapshots of generator state |
+| `pcg` | No | The PCG backends |
+| `crypto` | No | The ChaCha20 backend |
+| `quasirandom` | No | Halton, Sobol and Van der Corput sequences |
 
 ## Where is the full reference?
 
-Every public item is documented, which the crate enforces with
-`#![deny(missing_docs)]`. The rendered reference is on
-[docs.rs/vrd](https://docs.rs/vrd), and the repository's
-[doc/](https://github.com/sebastienrousseau/vrd/tree/main/doc) folder has the
-user guide, architecture and policies.
+In the [API reference](https://example.com/your-library/api/).

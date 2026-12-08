@@ -1,61 +1,84 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Contribuer à vrd : contrôles et conventions | vrd"
-description: "Comment contribuer à vrd : les quatre contrôles de chaque pull request, la couverture de tests, les commits signés, les conventions et la licence des contributions."
-keywords: "contribuer à vrd, pull request vrd, guide de contribution vrd"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Contribuer à Your library | Your library"
+description: "Comment proposer une modification à Your library : les contrôles de chaque pull request, les conventions de commit et la licence des contributions."
+keywords: "contribuer, pull request, logiciel libre"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer à vrd"
-lead: "Un résumé du guide de contribution du projet ; le guide du dépôt fait référence."
+headline: "Contribuer"
+lead: "Les tickets, les corrections de documentation et le code sont tous les bienvenus."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "Un défaut rapide"
+nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Plusieurs moteurs"
+nav_feature_2_desc: "Rapide, compact ou cryptographiquement sûr."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Suites reproductibles"
+nav_feature_3_desc: "Graines, instantanés et flux séparés."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std et WebAssembly"
+nav_feature_4_desc: "Compilations embarquées et wasm32 vérifiées en CI."
+nav_start_desc: "Ajoutez la bibliothèque et tirez un premier nombre."
+nav_guide_desc: "Méthodes, moteurs et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de nombres aléatoires."
+nav_performance_desc: "Chronométrer chaque moteur sur votre matériel."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Générateur par défaut"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Moteurs"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Lois de probabilité"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Suites reproductibles"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Suites quasi aléatoires"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Ce que passe chaque pull request
+## Avant de commencer
 
-```bash
-cargo fmt --check
-cargo clippy --all-targets --all-features -- -D warnings
-cargo test
-cargo build --no-default-features
-```
+Ouvrez un ticket pour toute modification plus importante qu'une petite
+correction, afin d'en discuter avant d'y consacrer du temps.
 
-Le guide de contribution recommande aussi `cargo audit`,
-`cargo run --example all` pour exécuter tous les exemples, et la
-vérification Cortex-M
-`cargo check --target thumbv7em-none-eabihf --no-default-features`.
+## Ce que chaque pull request doit passer
 
-- Un nouveau comportement arrive avec de nouveaux tests dans la même pull
-  request, et chaque fichier reste à 98 % de couverture des régions ou plus
-  (`cargo llvm-cov`).
-- Une nouvelle dépendance doit être justifiée dans la pull request.
-- Le corps de la pull request a des sections `## Summary` et `## Test Plan`,
-  et le titre reste sous 70 caractères.
+1. Le code est formaté et le linter ne signale rien.
+2. Tous les tests passent, y compris les exemples de la documentation.
+3. Un nouveau comportement s'accompagne d'un test qui échoue sans lui.
+4. Les éléments publics sont documentés.
 
-## Commits signés et conventions
+## Conventions de commit
 
-Signez chaque commit (`git commit -S`). Les messages de commit suivent les
-[Conventional Commits](https://www.conventionalcommits.org/), avec `!` pour un
-changement incompatible, et chaque commit contient un seul changement
-logique. Signalez un bogue par un
-[ticket](https://github.com/sebastienrousseau/vrd/issues) avec quelques
-lignes qui le reproduisent, la sortie attendue et obtenue, et votre version de
-Rust. Les problèmes de sécurité passent par le canal privé décrit sur la
-[page sécurité](/security/). Le guide complet est
-[CONTRIBUTING.md](https://github.com/sebastienrousseau/vrd/blob/main/CONTRIBUTING.md).
+Les commits suivent les Conventional Commits (`feat:`, `fix:`, `docs:`,
+etc.), avec un sujet à l'impératif de 50 caractères au plus.
 
 ## Licence des contributions
 
-En contribuant, vous acceptez que votre travail soit publié sous double
-licence Apache-2.0 ou MIT, comme la crate.
-
-## Améliorer ce site
-
-Le code source de vrdlib.com est dans le
-[dépôt vrdlib.github.io](https://github.com/sebastienrousseau/vrdlib.github.io).
-Signalez-y une erreur du site, ou passez par la [page de contact](/contact/).
+Your library est publiée sous licence MIT, comme chaque contribution qui
+lui est faite.

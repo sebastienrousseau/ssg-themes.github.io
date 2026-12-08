@@ -1,51 +1,181 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "vrd : un petit générateur aléatoire no_std pour Rust"
-description: "vrd est un générateur de nombres aléatoires pour Rust : Xoshiro256++ par défaut, Mersenne Twister, PCG, ChaCha20 et quasi-aléatoire en option."
-keywords: "vrd, générateur de nombres aléatoires Rust, Xoshiro256++, Mersenne Twister, PCG, ChaCha20, RNG no_std, quasi-aléatoire, Sobol, Halton"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Your library : des nombres aléatoires pour Rust"
+description: "Your library est un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+keywords: "générateur de nombres aléatoires, rng, rust, lois de probabilité, quasi aléatoire"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "index"
 language: "fr-FR"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Bibliothèque Rust libre"
-headline: "Des nombres aléatoires pour Rust, des microcontrôleurs au Monte-Carlo"
-lead: "vrd génère des nombres aléatoires avec Xoshiro256++ par défaut, et ajoute Mersenne Twister, PCG, ChaCha20 et des suites quasi-aléatoires quand vous en avez besoin."
+eyebrow: "Bibliothèque de nombres aléatoires libre"
+headline: "Les nombres aléatoires dont un programme a besoin, dans une seule bibliothèque"
+lead: "Your library offre un générateur par défaut rapide, des suites reproductibles quand il le faut, et un moteur sûr pour les secrets."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "Un défaut rapide"
+nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Plusieurs moteurs"
+nav_feature_2_desc: "Rapide, compact ou cryptographiquement sûr."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Suites reproductibles"
+nav_feature_3_desc: "Graines, instantanés et flux séparés."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std et WebAssembly"
+nav_feature_4_desc: "Compilations embarquées et wasm32 vérifiées en CI."
+nav_start_desc: "Ajoutez la bibliothèque et tirez un premier nombre."
+nav_guide_desc: "Méthodes, moteurs et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de nombres aléatoires."
+nav_performance_desc: "Chronométrer chaque moteur sur votre matériel."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Générateur par défaut"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Moteurs"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Lois de probabilité"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Suites reproductibles"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Suites quasi aléatoires"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std et WebAssembly"
+stage_1_label: "État du générateur par défaut"
+stage_1_value: "32 octets"
+stage_1_code: "Random::new()"
+stage_1_pill: "Xoshiro256++"
+stage_2_label: "Même graine, même suite"
+stage_2_value: "Reproductible"
+stage_2_pill: "u32"
+stage_2_code: "from_u64_seed(42)"
+stage_3_title: "Random::new_secure()"
+stage_3_value: "base64_token(32)"
+stage_3_meta: "ChaCha20, amorcé par le système"
+platform_1: "Linux"
+platform_2: "macOS"
+platform_3: "Embarqué (no_std)"
+platform_4: "WebAssembly"
+platform_5: "Remplissage SIMD"
+features_heading: "Une bibliothèque pour les nombres aléatoires dont un programme a besoin"
+feature_1_title: "Un générateur par défaut rapide"
+feature_1_anchor: "a-fast-default-generator"
+feature_1_link: "Le fonctionnement par défaut"
+feature_1_text: "Random::new() amorce un générateur petit et rapide à partir du système d'exploitation. Les entiers bornés sont sans biais et les flottants utilisent tous les bits de la mantisse."
+feature_2_title: "Plusieurs moteurs, une seule API"
+feature_2_anchor: "choosing-a-backend"
+feature_2_link: "Choisir un moteur"
+feature_2_text: "Des générateurs alternatifs et un générateur ChaCha20 pour les secrets partagent le même type Random."
+feature_3_title: "Suites reproductibles"
+feature_3_anchor: "reproducible-sequences"
+feature_3_link: "Reproduire une exécution"
+feature_3_text: "La même graine donne la même suite. Prenez un instantané d'un générateur, ou détachez-en un flux indépendant."
+feature_4_title: "Lois de probabilité"
+feature_4_anchor: "distributions"
+feature_4_link: "Voir les lois"
+feature_4_text: "Uniforme, normale, exponentielle et de Poisson incluses, et un trait pour les vôtres."
+feature_5_title: "Suites quasi aléatoires"
+feature_5_anchor: "quasi-random-sequences"
+feature_5_link: "Échantillonner uniformément"
+feature_5_text: "Les suites à faible discrépance de Halton, Sobol et Van der Corput pour l'intégration de Monte-Carlo."
+feature_6_title: "no_std et WebAssembly"
+feature_6_anchor: "no-std-and-webassembly"
+feature_6_link: "Où elle fonctionne"
+feature_6_text: "Sans les fonctionnalités par défaut, le cœur se compile pour les cibles embarquées et wasm32 sans allocateur."
+highlights_id: "backends"
+highlights_eyebrow: "Moteurs"
+highlights_heading: "Rapide par défaut, sûr sur demande"
+highlights_lead: "Le moteur par défaut et les autres partagent le même type Random. Seul ChaCha20 convient aux secrets."
+highlight_1_tag: "Par défaut"
+highlight_1_title: "Xoshiro256++"
+highlight_1_href: "features/#choosing-a-backend"
+highlight_1_link: "Comparer les moteurs"
+highlight_1_text: "32 octets d'état. Le choix par défaut pour les simulations, les jeux, l'échantillonnage et les tests. Pas pour les secrets."
+highlight_2_tag: "option pcg"
+highlight_2_title: "PCG32 et PCG64"
+highlight_2_href: "benchmarks/"
+highlight_2_link: "Chronométrer les moteurs"
+highlight_2_text: "16 et 32 octets d'état, quand la mémoire est comptée."
+highlight_3_tag: "option crypto"
+highlight_3_title: "ChaCha20"
+highlight_3_href: "security/"
+highlight_3_link: "Quand en avoir besoin"
+highlight_3_text: "Un générateur cryptographiquement sûr pour les jetons, les clés et tout ce qu'un attaquant voudrait prédire."
+install_heading: "Des nombres aléatoires en quelques lignes de Rust"
+install_lead: "Ajoutez la bibliothèque, créez un générateur et tirez."
+install_label: "Ajouter Your library"
+install_1: "cargo add your-library"
+install_2: "cargo install your-library"
+code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::Random;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() \u007b\n    <span class\u003d\"syn-comment\">// The default generator, seeded by the operating system</span>\n    <span class\u003d\"syn-keyword\">let mut</span> rng \u003d Random::<span class\u003d\"syn-function\">new</span>();\n\n    <span class\u003d\"syn-keyword\">let</span> roll \u003d rng.<span class\u003d\"syn-function\">int</span>(<span class\u003d\"syn-number\">1</span>, <span class\u003d\"syn-number\">6</span>);  <span class\u003d\"syn-comment\">// i32 in [1, 6]</span>\n    <span class\u003d\"syn-keyword\">let</span> x \u003d rng.<span class\u003d\"syn-function\">double</span>();      <span class\u003d\"syn-comment\">// f64 in [0, 1)</span>\n    <span class\u003d\"syn-keyword\">let</span> pick \u003d rng.<span class\u003d\"syn-function\">choose</span>(&amp;[<span class\u003d\"syn-string\">\"a\"</span>, <span class\u003d\"syn-string\">\"b\"</span>, <span class\u003d\"syn-string\">\"c\"</span>]);\n    <span class\u003d\"syn-function\">println!</span>(<span class\u003d\"syn-string\">\"\u007broll\u007d \u007bx\u007d \u007bpick:?\u007d\"</span>);\n\u007d"
+trust_heading: "Prévisible par conception, sauf demande contraire"
+trust_lead: "Le générateur par défaut est rapide et de bonne qualité statistique, et quiconque voit assez de ses sorties peut prédire la suite."
+trust_text: "Pour les jetons de session, les clés d'API, les liens de réinitialisation de mot de passe et les nonces, activez l'option crypto et utilisez Random::new_secure(). La page sécurité indique ce que la bibliothèque promet et ne promet pas."
+trust_cta: "Lire la page sécurité"
+metric_1_label: "Code unsafe"
+metric_1_value: "Module SIMD seulement"
+metric_2_label: "Cibles de fuzzing"
+metric_2_value: "En CI"
+metric_3_label: "Moteur sûr"
+metric_3_value: "ChaCha20"
+metric_4_label: "Temps constant"
+metric_4_value: "Non promis"
+scale_heading: "Ce que contient la bibliothèque"
+scale_lead: "Des chiffres d'exemple pour une bibliothèque de ce type."
+stat_1_label: "Moteurs de génération"
+stat_1_value: "4"
+stat_2_label: "Lois incluses"
+stat_2_value: "4"
+stat_3_label: "Suites quasi aléatoires"
+stat_3_value: "3"
+stat_4_label: "Options de compilation"
+stat_4_value: "7"
+stream_label: "Options de compilation de Your library"
+stream_1: "std (par défaut)"
+stream_2: "alloc"
+stream_3: "serde"
+stream_4: "simd"
+stream_5: "pcg"
+stream_6: "crypto"
+stream_7: "quasirandom"
 ---
-## Qu'est-ce que vrd ?
+## Qu'est-ce que Your library ?
 
-vrd est une bibliothèque libre de génération de nombres aléatoires pour Rust.
-Son type `Random` donne des entiers dans un intervalle, des flottants, des
-booléens, des choix dans une tranche, des mélanges, des jetons et des
-échantillons de quatre distributions. Le générateur par défaut est
-Xoshiro256++, initialisé par le système d'exploitation ; des fonctionnalités
-Cargo ajoutent un Mersenne Twister, PCG32 et PCG64, un générateur ChaCha20
-pour les secrets, des remplissages d'octets SIMD et des suites
-quasi-aléatoires. Il est publié sous double licence Apache-2.0 ou MIT.
+Your library est une bibliothèque libre de nombres aléatoires pour Rust. Un
+seul type `Random` couvre les besoins courants : entiers dans un intervalle,
+flottants, mélanges, choix et tirages selon les lois usuelles.
 
 ## Puis-je l'utiliser pour des mots de passe et des jetons ?
 
-Seulement avec la fonctionnalité `crypto` et `Random::new_secure()`. Le
-générateur par défaut, comme les backends Mersenne Twister et PCG, n'est pas
-cryptographiquement sûr : qui voit assez de sa sortie peut prédire la suite.
-La [page sécurité](/security/) explique où passe la limite.
+Uniquement avec le moteur sûr. Le générateur par défaut est rapide mais
+prévisible ; activez l'option `crypto` et appelez `Random::new_secure()`
+pour tout ce qu'un attaquant voudrait deviner. La
+[page sécurité](/fr/security/) explique pourquoi.
 
-## A-t-il besoin de la bibliothèque standard ?
+## A-t-elle besoin de la bibliothèque standard ?
 
-Non. Sans les fonctionnalités par défaut, le cœur se construit sans
-bibliothèque standard ni allocateur, et la CI le vérifie pour une cible
-Cortex-M et pour WebAssembly. La
-[page des fonctionnalités](/features/#no-std-embedded-and-webassembly)
-montre comment.
+Non. Sans les fonctionnalités par défaut, le cœur se compile pour les cibles
+embarquées et WebAssembly.
 
-## Qui le fait ?
+## Qui la développe ?
 
-vrd est écrit par [Sebastien Rousseau](https://sebastienrousseau.com/) et
-ses contributeurs. Le code source, le suivi des tickets et chaque version sont
-sur [GitHub](https://github.com/sebastienrousseau/vrd) ; la crate est sur
-[crates.io](https://crates.io/crates/vrd). Pour en savoir plus, lisez la
-[page à propos](/about/).
+Your library est écrite par les mainteneurs d'Example Co et ses
+contributeurs. Pour en savoir plus, consultez la [page à propos](/fr/about/).

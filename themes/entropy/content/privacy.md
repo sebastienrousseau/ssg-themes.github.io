@@ -1,12 +1,12 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Privacy: what vrdlib.com collects | vrd"
-description: "What happens to your data on vrdlib.com: hosting on GitHub Pages, the contact form, and the theme preference stored in your browser."
-keywords: "vrd privacy, vrdlib.com privacy policy"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Privacy | Your library"
+description: "What this site collects: the contact form, and the theme preference stored in your browser."
+keywords: "privacy, privacy policy"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "privacy"
@@ -15,6 +15,51 @@ changefreq: "monthly"
 eyebrow: "Privacy"
 headline: "What this site collects"
 lead: "Very little, and nothing that identifies you unless you send a message."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "A fast default"
+nav_feature_1_desc: "Small state, seeded from the operating system."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Several backends"
+nav_feature_2_desc: "Fast, small or cryptographically secure."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Reproducible sequences"
+nav_feature_3_desc: "Seeds, snapshots and split streams."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std and WebAssembly"
+nav_feature_4_desc: "Embedded and wasm32 builds checked in CI."
+nav_start_desc: "Add the library and draw a first number."
+nav_guide_desc: "Methods, backends and build features."
+nav_migration_desc: "Move over from another random-number library."
+nav_performance_desc: "How to time each backend on your hardware."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Default generator"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Backends"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Distributions"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Reproducible sequences"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Quasi-random sequences"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std and WebAssembly"
 ---
 ## What does the site itself store?
 
@@ -24,16 +69,14 @@ analytics.
 
 ## Who hosts it?
 
-The site is served by GitHub Pages, which processes the technical data any
-web request carries, such as your IP address, under GitHub's own privacy
-policy.
+The site is served as static files by a hosting provider, which processes
+the technical data any web request carries, such as your IP address.
 
 ## What happens to a message I send?
 
-The contact form posts to Formspree, which delivers it by email. Your name,
-email address and message are used only to reply to you.
+The contact form posts your name, email address and message to the form
+service set by the site. They are used only to reply to you.
 
-## Does vrd send data anywhere?
+## Does Your library send data anywhere?
 
-No. vrd is a library that runs inside your program and makes no network
-calls. To seed `Random::new()`, it asks the operating system for random bytes.
+No. Your library runs inside your program and makes no network requests of its own.

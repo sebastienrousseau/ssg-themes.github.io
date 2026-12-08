@@ -1,12 +1,12 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Conditions d'utilisation de vrdlib.com et vrd | vrd"
-description: "Les conditions d'utilisation de vrdlib.com et les licences qui s'appliquent à vrd et au code source de ce site."
-keywords: "conditions vrd, licence vrd"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Conditions d'utilisation | Your library"
+description: "La licence qui s'applique à Your library et au contenu de ce site."
+keywords: "conditions, licence, mit"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "terms"
@@ -14,26 +14,63 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
 headline: "Conditions d'utilisation"
-lead: "Courtes et simples : le logiciel et ce site sont proposés tels quels."
+lead: "Des conditions simples : une licence libre pour le code, et pour ce site."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "Un défaut rapide"
+nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Plusieurs moteurs"
+nav_feature_2_desc: "Rapide, compact ou cryptographiquement sûr."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Suites reproductibles"
+nav_feature_3_desc: "Graines, instantanés et flux séparés."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std et WebAssembly"
+nav_feature_4_desc: "Compilations embarquées et wasm32 vérifiées en CI."
+nav_start_desc: "Ajoutez la bibliothèque et tirez un premier nombre."
+nav_guide_desc: "Méthodes, moteurs et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de nombres aléatoires."
+nav_performance_desc: "Chronométrer chaque moteur sur votre matériel."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Générateur par défaut"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Moteurs"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Lois de probabilité"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Suites reproductibles"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Suites quasi aléatoires"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Quelle licence s'applique à vrd ?
+## Quelle licence s'applique à Your library ?
 
-vrd est un logiciel libre sous
-[licence Apache 2.0](https://www.apache.org/licenses/LICENSE-2.0) ou
-[licence MIT](https://opensource.org/licenses/MIT), au choix. Vous pouvez
-l'utiliser, l'étudier, le partager et le modifier selon les termes de l'une ou
-l'autre licence, qui ne comportent aucune garantie.
+Your library est un logiciel libre sous licence MIT. Elle est fournie en
+l'état, sans garantie d'aucune sorte.
 
 ## Quelle licence s'applique à ce site ?
 
-Le code source de vrdlib.com est disponible sous Apache-2.0 ou MIT, au
-choix, dans le
-[dépôt vrdlib.github.io](https://github.com/sebastienrousseau/vrdlib.github.io).
-Son thème est construit sur Prism, distribué sous licence MIT.
+Les textes et les exemples de code de ce site sont eux aussi sous licence
+MIT : vous pouvez les reprendre dans votre propre projet.
 
 ## Autre chose ?
 
-Les informations de ce site sont fournies de bonne foi et peuvent être en
-retard sur la dernière version ; le README, la référence de l'API sur docs.rs
-et la politique de sécurité du dépôt vrd font référence. Signalez une erreur
-via la [page de contact](/contact/).
+Les questions sur ces conditions sont à adresser à hello@example.com.

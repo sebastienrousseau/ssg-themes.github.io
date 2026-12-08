@@ -1,12 +1,12 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Frequently asked questions about vrd | vrd"
-description: "Answers about vrd: cryptographic security, the Mersenne Twister, the Rust version, reproducible runs, threads, no_std, output stability and versions."
-keywords: "vrd faq, is vrd secure, vrd mersenne twister, vrd msrv, vrd no_std"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Frequently asked questions | Your library"
+description: "Answers about Your library: security, reproducibility, no_std, backends and the licence."
+keywords: "faq, random numbers, reproducible, no_std"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "faqs"
@@ -14,48 +14,77 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
 headline: "Frequently asked questions"
-lead: "Short answers first; each links to the page with the detail where there is one."
+lead: "Short answers first; the other pages have the detail."
 nav_faqs: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "A fast default"
+nav_feature_1_desc: "Small state, seeded from the operating system."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Several backends"
+nav_feature_2_desc: "Fast, small or cryptographically secure."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Reproducible sequences"
+nav_feature_3_desc: "Seeds, snapshots and split streams."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std and WebAssembly"
+nav_feature_4_desc: "Embedded and wasm32 builds checked in CI."
+nav_start_desc: "Add the library and draw a first number."
+nav_guide_desc: "Methods, backends and build features."
+nav_migration_desc: "Move over from another random-number library."
+nav_performance_desc: "How to time each backend on your hardware."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Default generator"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Backends"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Distributions"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Reproducible sequences"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Quasi-random sequences"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std and WebAssembly"
 ---
-## What is vrd?
+## What is Your library?
 
-vrd is a free, open-source random number generator library for Rust. It uses Xoshiro256++ by default and adds Mersenne Twister, PCG, ChaCha20 and quasi-random sequences behind Cargo features. See the [features](/features/).
+A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences.
 
-## Is vrd cryptographically secure?
+## Is it cryptographically secure?
 
-Only with the `crypto` feature and `Random::new_secure()`, which uses ChaCha20. The default Xoshiro256++ generator, the Mersenne Twister and PCG are predictable and must not be used for secrets. See the [security page](/security/).
-
-## Does vrd still use the Mersenne Twister?
-
-Not by default. Since 0.0.10, `Random::new()` uses Xoshiro256++. The Mersenne Twister is still available through `Random::new_mersenne_twister()` for code that needs MT19937's exact output. See the [migration guide](/migration/).
-
-## Which Rust version do I need?
-
-Rust 1.89 or newer, the minimum vrd's manifest declares since 0.0.15.
+The default generator is not. Turn on the crypto feature and use Random::new_secure() for secrets.
 
 ## Can I get the same numbers on every run?
 
-Yes. Seed the generator with `Random::from_u64_seed` or `Random::from_seed` and it produces the same sequence every time. See [reproducible sequences](/features/#reproducible-sequences).
-
-## Can I share one generator between threads?
-
-No. A Random holds mutable state. Use one per thread, each with its own seed, or `split()` streams from the default backend.
+Yes. Seed the generator yourself with from_u64_seed and the sequence is the same on every run and platform.
 
 ## Does it work without the standard library?
 
-Yes. With default features off, the core builds without std or an allocator; CI checks it for a Cortex-M target and for WebAssembly. Seed it yourself there.
+Yes. With default features off, the core builds for embedded targets and wasm32 without an allocator.
 
-## Is the output stable between versions?
+## Which backend should I use?
 
-The project aims to keep the output for a seed the same between patch releases and lists any change by method in the CHANGELOG. Releases 0.0.10 and 0.0.11 changed the output of int, uint, random_range and normal.
-
-## Why are 0.0.13 and 0.0.14 not on crates.io?
-
-They updated dependencies only and were not published. 0.0.15, on crates.io since 1 December 2026, carries those updates and has the same API as 0.0.12.
+The default for simulations, games and tests; PCG when memory is tight; ChaCha20 for anything secret.
 
 ## What does it cost, and under which licence?
 
-Nothing. vrd is free software under the Apache License 2.0 or the MIT licence, at your option.
+Nothing. Your library is free software under the MIT licence.
 
 <script type="application/ld+json">
 {
@@ -64,34 +93,18 @@ Nothing. vrd is free software under the Apache License 2.0 or the MIT licence, a
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is vrd?",
+      "name": "What is Your library?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "vrd is a free, open-source random number generator library for Rust. It uses Xoshiro256++ by default and adds Mersenne Twister, PCG, ChaCha20 and quasi-random sequences behind Cargo features."
+        "text": "A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences."
       }
     },
     {
       "@type": "Question",
-      "name": "Is vrd cryptographically secure?",
+      "name": "Is it cryptographically secure?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Only with the crypto feature and Random::new_secure(), which uses ChaCha20. The default Xoshiro256++ generator, the Mersenne Twister and PCG are predictable and must not be used for secrets."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does vrd still use the Mersenne Twister?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Not by default. Since 0.0.10, Random::new() uses Xoshiro256++. The Mersenne Twister is still available through Random::new_mersenne_twister() for code that needs MT19937's exact output."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which Rust version do I need?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Rust 1.89 or newer, the minimum vrd's manifest declares since 0.0.15."
+        "text": "The default generator is not. Turn on the crypto feature and use Random::new_secure() for secrets."
       }
     },
     {
@@ -99,15 +112,7 @@ Nothing. vrd is free software under the Apache License 2.0 or the MIT licence, a
       "name": "Can I get the same numbers on every run?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Seed the generator with Random::from_u64_seed or Random::from_seed and it produces the same sequence every time."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I share one generator between threads?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "No. A Random holds mutable state. Use one per thread, each with its own seed, or split() streams from the default backend."
+        "text": "Yes. Seed the generator yourself with from_u64_seed and the sequence is the same on every run and platform."
       }
     },
     {
@@ -115,23 +120,15 @@ Nothing. vrd is free software under the Apache License 2.0 or the MIT licence, a
       "name": "Does it work without the standard library?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. With default features off, the core builds without std or an allocator; CI checks it for a Cortex-M target and for WebAssembly. Seed it yourself there."
+        "text": "Yes. With default features off, the core builds for embedded targets and wasm32 without an allocator."
       }
     },
     {
       "@type": "Question",
-      "name": "Is the output stable between versions?",
+      "name": "Which backend should I use?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The project aims to keep the output for a seed the same between patch releases and lists any change by method in the CHANGELOG. Releases 0.0.10 and 0.0.11 changed the output of int, uint, random_range and normal."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Why are 0.0.13 and 0.0.14 not on crates.io?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "They updated dependencies only and were not published. 0.0.15, on crates.io since 1 December 2026, carries those updates and has the same API as 0.0.12."
+        "text": "The default for simulations, games and tests; PCG when memory is tight; ChaCha20 for anything secret."
       }
     },
     {
@@ -139,7 +136,7 @@ Nothing. vrd is free software under the Apache License 2.0 or the MIT licence, a
       "name": "What does it cost, and under which licence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing. vrd is free software under the Apache License 2.0 or the MIT licence, at your option."
+        "text": "Nothing. Your library is free software under the MIT licence."
       }
     }
   ]

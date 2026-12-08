@@ -1,8 +1,8 @@
-# Site theme of vrdlib.com, extracted from the site's own _layouts/ and
-# _posts/. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "vrd"
-site_title = "vrd: a small, no_std random number generator for Rust"
-site_description = "vrd is a random number generator library for Rust: Xoshiro256++ by default, with optional Mersenne Twister, PCG, ChaCha20 and quasi-random backends, for std, no_std and WebAssembly."
+# Sample site for the Entropy theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: random numbers"
+site_description = "Sample site for an open-source random-number library, built with the Entropy theme."
 base_url = "https://example.com"
 language = "en-GB"
 

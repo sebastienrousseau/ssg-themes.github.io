@@ -1,48 +1,180 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "vrd: a small, no_std random number generator for Rust"
-description: "vrd is a random number generator for Rust: Xoshiro256++ by default, optional Mersenne Twister, PCG, ChaCha20 and quasi-random backends, std and no_std."
-keywords: "vrd, Rust random number generator, Xoshiro256++, Mersenne Twister, PCG, ChaCha20, no_std RNG, quasi-random, Sobol, Halton"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Your library: random numbers for Rust"
+description: "Your library is a sample random-number library: a fast default generator, optional backends including a cryptographically secure one, distributions and quasi-random sequences."
+keywords: "random number generator, rng, rust, distributions, quasi-random"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "index"
 language: "en-GB"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Open-source Rust library"
-headline: "Random numbers for Rust, from microcontrollers to Monte Carlo"
-lead: "vrd generates random numbers with Xoshiro256++ by default, and adds Mersenne Twister, PCG, ChaCha20 and quasi-random sequences when you need them."
+eyebrow: "Open-source random-number library"
+headline: "The random numbers a program needs, in one library"
+lead: "Your library gives you a fast default generator, reproducible sequences when you need them, and a secure backend for secrets."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+package_url: "https://example.com/your-library/download/"
+package_label: "Download"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "API reference"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library is free software under the MIT licence."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "A fast default"
+nav_feature_1_desc: "Small state, seeded from the operating system."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Several backends"
+nav_feature_2_desc: "Fast, small or cryptographically secure."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Reproducible sequences"
+nav_feature_3_desc: "Seeds, snapshots and split streams."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std and WebAssembly"
+nav_feature_4_desc: "Embedded and wasm32 builds checked in CI."
+nav_start_desc: "Add the library and draw a first number."
+nav_guide_desc: "Methods, backends and build features."
+nav_migration_desc: "Move over from another random-number library."
+nav_performance_desc: "How to time each backend on your hardware."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Default generator"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Backends"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Distributions"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Reproducible sequences"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Quasi-random sequences"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std and WebAssembly"
+stage_1_label: "Default generator state"
+stage_1_value: "32 bytes"
+stage_1_code: "Random::new()"
+stage_1_pill: "Xoshiro256++"
+stage_2_label: "Same seed, same sequence"
+stage_2_value: "Reproducible"
+stage_2_pill: "u32"
+stage_2_code: "from_u64_seed(42)"
+stage_3_title: "Random::new_secure()"
+stage_3_value: "base64_token(32)"
+stage_3_meta: "ChaCha20, seeded by the OS"
+platform_1: "Linux"
+platform_2: "macOS"
+platform_3: "Embedded (no_std)"
+platform_4: "WebAssembly"
+platform_5: "SIMD byte fills"
+features_heading: "One library for the random numbers a program needs"
+feature_1_title: "A fast default generator"
+feature_1_anchor: "a-fast-default-generator"
+feature_1_link: "How the default works"
+feature_1_text: "Random::new() seeds a small, fast generator from the operating system. Bounded integers are unbiased and floats use every mantissa bit."
+feature_2_title: "Several backends, one API"
+feature_2_anchor: "choosing-a-backend"
+feature_2_link: "Choose a backend"
+feature_2_text: "Alternative generators and a ChaCha20 generator for secrets sit behind the same Random type."
+feature_3_title: "Reproducible sequences"
+feature_3_anchor: "reproducible-sequences"
+feature_3_link: "Reproduce a run"
+feature_3_text: "The same seed gives the same sequence. Snapshot a generator, or split off an independent stream."
+feature_4_title: "Distributions"
+feature_4_anchor: "distributions"
+feature_4_link: "See the distributions"
+feature_4_text: "Uniform, normal, exponential and Poisson built in, and a trait for your own."
+feature_5_title: "Quasi-random sequences"
+feature_5_anchor: "quasi-random-sequences"
+feature_5_link: "Sample evenly"
+feature_5_text: "Halton, Sobol and Van der Corput low-discrepancy sequences for Monte Carlo integration."
+feature_6_title: "no_std and WebAssembly"
+feature_6_anchor: "no-std-and-webassembly"
+feature_6_link: "Where it runs"
+feature_6_text: "With default features off, the core builds for embedded targets and wasm32 without an allocator."
+highlights_id: "backends"
+highlights_eyebrow: "Backends"
+highlights_heading: "Fast by default, secure when you ask"
+highlights_lead: "The default and the alternatives are the same Random type. Only ChaCha20 is suitable for secrets."
+highlight_1_tag: "Default"
+highlight_1_title: "Xoshiro256++"
+highlight_1_href: "features/#choosing-a-backend"
+highlight_1_link: "Compare the backends"
+highlight_1_text: "32 bytes of state. The default for simulations, games, sampling and tests. Not for secrets."
+highlight_2_tag: "pcg feature"
+highlight_2_title: "PCG32 and PCG64"
+highlight_2_href: "benchmarks/"
+highlight_2_link: "Time the backends"
+highlight_2_text: "16 and 32 bytes of state, for when memory is tight."
+highlight_3_tag: "crypto feature"
+highlight_3_title: "ChaCha20"
+highlight_3_href: "security/"
+highlight_3_link: "When you need it"
+highlight_3_text: "A cryptographically secure generator for tokens, keys and anything an attacker would want to predict."
+install_heading: "Random numbers in a few lines of Rust"
+install_lead: "Add the library, create a generator and draw."
+install_label: "Ways to add Your library"
+install_1: "cargo add your-library"
+install_2: "cargo install your-library"
+code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::Random;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() \u007b\n    <span class\u003d\"syn-comment\">// The default generator, seeded by the operating system</span>\n    <span class\u003d\"syn-keyword\">let mut</span> rng \u003d Random::<span class\u003d\"syn-function\">new</span>();\n\n    <span class\u003d\"syn-keyword\">let</span> roll \u003d rng.<span class\u003d\"syn-function\">int</span>(<span class\u003d\"syn-number\">1</span>, <span class\u003d\"syn-number\">6</span>);  <span class\u003d\"syn-comment\">// i32 in [1, 6]</span>\n    <span class\u003d\"syn-keyword\">let</span> x \u003d rng.<span class\u003d\"syn-function\">double</span>();      <span class\u003d\"syn-comment\">// f64 in [0, 1)</span>\n    <span class\u003d\"syn-keyword\">let</span> pick \u003d rng.<span class\u003d\"syn-function\">choose</span>(&amp;[<span class\u003d\"syn-string\">\"a\"</span>, <span class\u003d\"syn-string\">\"b\"</span>, <span class\u003d\"syn-string\">\"c\"</span>]);\n    <span class\u003d\"syn-function\">println!</span>(<span class\u003d\"syn-string\">\"\u007broll\u007d \u007bx\u007d \u007bpick:?\u007d\"</span>);\n\u007d"
+trust_heading: "Predictable by design, unless you ask otherwise"
+trust_lead: "The default generator is fast and statistically good, and anyone who sees enough of its output can predict the rest."
+trust_text: "For session tokens, API keys, password-reset links and nonces, turn on the crypto feature and use Random::new_secure(). The security page sets out what the library does and does not promise."
+trust_cta: "Read the security page"
+metric_1_label: "Unsafe code"
+metric_1_value: "SIMD module only"
+metric_2_label: "Fuzz targets"
+metric_2_value: "In CI"
+metric_3_label: "Secure backend"
+metric_3_value: "ChaCha20"
+metric_4_label: "Constant time"
+metric_4_value: "Not promised"
+scale_heading: "What the library ships"
+scale_lead: "Sample figures for a library of this kind."
+stat_1_label: "Generator backends"
+stat_1_value: "4"
+stat_2_label: "Built-in distributions"
+stat_2_value: "4"
+stat_3_label: "Quasi-random sequences"
+stat_3_value: "3"
+stat_4_label: "Build features"
+stat_4_value: "7"
+stream_label: "Build features of Your library"
+stream_1: "std (default)"
+stream_2: "alloc"
+stream_3: "serde"
+stream_4: "simd"
+stream_5: "pcg"
+stream_6: "crypto"
+stream_7: "quasirandom"
 ---
-## What is vrd?
+## What is Your library?
 
-vrd is a free, open-source random number generator library for Rust. Its
-`Random` type gives you integers in a range, floats, booleans, choices from a
-slice, shuffles, tokens and samples from four distributions. The default
-generator is Xoshiro256++, seeded from the operating system; Cargo features
-add a Mersenne Twister, PCG32 and PCG64, a ChaCha20 generator for secrets,
-SIMD byte fills and quasi-random sequences. It is dual-licensed under
-Apache-2.0 or MIT.
+Your library is a free, open-source random-number library for Rust. One
+`Random` type covers everyday needs: integers in a range, floats, shuffles,
+choices and samples from common distributions.
 
 ## Can I use it for passwords and tokens?
 
-Only with the `crypto` feature and `Random::new_secure()`. The default
-generator, like the Mersenne Twister and PCG backends, is not
-cryptographically secure: anyone who sees enough of its output can predict
-the rest. The [security page](/security/) explains where the line is.
+Only with the secure backend. The default generator is fast but predictable;
+turn on the `crypto` feature and call `Random::new_secure()` for anything an
+attacker would want to guess. The [security page](/security/) explains why.
 
 ## Does it need the standard library?
 
-No. With default features off, the core builds without the standard library
-or an allocator, and CI checks it for a Cortex-M target and for WebAssembly.
-The [features page](/features/#no-std-embedded-and-webassembly) shows how.
+No. With default features turned off, the core builds for embedded targets
+and WebAssembly.
 
 ## Who makes it?
 
-vrd is written by [Sebastien Rousseau](https://sebastienrousseau.com/) and
-its contributors. The source, the issue tracker and every release are on
-[GitHub](https://github.com/sebastienrousseau/vrd); the crate is on
-[crates.io](https://crates.io/crates/vrd). Read more on the
-[about page](/about/).
+Your library is written by the maintainers at Example Co and its
+contributors. Read more on the [about page](/about/).

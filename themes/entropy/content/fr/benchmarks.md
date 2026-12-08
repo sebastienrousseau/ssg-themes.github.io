@@ -1,71 +1,81 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Performance : les mesures publiées par backend | vrd"
-description: "Les durées mesurées de vrd par backend pour les tirages u32 et u64, la loi normale Ziggurat, les remplissages SIMD, split et les points quasi-aléatoires."
-keywords: "benchmark vrd, performance rng Rust, vitesse Xoshiro256++, vitesse PCG, fill_bytes SIMD"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Performances | Your library"
+description: "Comment chronométrer chaque moteur de Your library sur votre matériel."
+keywords: "mesures de performance, performances, vitesse du générateur"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Performance"
-headline: "Combien de temps prend chaque opération"
-lead: "Les mesures publiées dans le dépôt vrd, avec la machine et la version dont elles proviennent."
+eyebrow: "Performances"
+headline: "Mesurer les performances"
+lead: "Les temps dépendent de la machine : mesurez-les sur la vôtre."
 nav_docs: "true"
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "Un défaut rapide"
+nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Plusieurs moteurs"
+nav_feature_2_desc: "Rapide, compact ou cryptographiquement sûr."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Suites reproductibles"
+nav_feature_3_desc: "Graines, instantanés et flux séparés."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std et WebAssembly"
+nav_feature_4_desc: "Compilations embarquées et wasm32 vérifiées en CI."
+nav_start_desc: "Ajoutez la bibliothèque et tirez un premier nombre."
+nav_guide_desc: "Méthodes, moteurs et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de nombres aléatoires."
+nav_performance_desc: "Chronométrer chaque moteur sur votre matériel."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Générateur par défaut"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Moteurs"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Lois de probabilité"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Suites reproductibles"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Suites quasi aléatoires"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Quelle est la vitesse de chaque backend ?
+## Que mesure-t-on ?
 
-Voici les chiffres du fichier
-[doc/BENCHMARKS.md](https://github.com/sebastienrousseau/vrd/blob/main/doc/BENCHMARKS.md)
-du dépôt, relevés le 28 mai 2026 pour vrd 0.0.12 avec
-`cargo bench --features simd,pcg,quasirandom --bench benchmark` : la médiane
-Criterion, via le type `Random` ; plus c'est bas, mieux c'est.
+Le tirage d'entiers, de flottants et d'octets avec chaque moteur.
 
-| Opération | Backend ou chemin | Durée |
-| :--- | :--- | ---: |
-| `rand()` (`u32`) | Xoshiro256++ | 3,09 ns |
-| | MT19937 | 3,12 ns |
-| | PCG32 | 2,72 ns |
-| | PCG64 | 4,26 ns |
-| `u64()` | Xoshiro256++ | 3,10 ns |
-| | MT19937 | 4,68 ns |
-| | PCG32 | 3,72 ns |
-| | PCG64 | 4,21 ns |
-| `normal(0, 1)` | Ziggurat | 3,71 ns |
-| `try_fill_bytes`, 1 Kio | scalaire | 138 ns |
-| | `simd` | 63,3 ns |
-| `try_fill_bytes`, 16 Kio | scalaire | 2 188 ns |
-| | `simd` | 736 ns |
-| `split()` | Xoshiro256++ | 326 ns |
-| Point de Halton, 2 dimensions | | 20,7 ns |
-| Point de Sobol, 2 dimensions | | 1,07 ns |
+## Comment lancer les mesures ?
 
-## Sur quelle machine ?
+```sh
+cargo bench --all-features
+```
 
-Le dépôt indique une machine Apple Silicon (série M) sous macOS 25.5 avec
-Rust stable, en profil release (`opt-level = 3`, `lto = true`,
-`codegen-units = 1`). Il ne précise pas la puce exacte. Les chiffres
-diffèrent sur une autre machine ; comparez des mesures faites sur la même.
+Lancez-les sur une machine au repos pour des chiffres stables.
 
 ## Et la qualité statistique ?
 
-Le dépôt contient un banc d'essai qui envoie la sortie de chaque backend dans
-la suite de tests PractRand
-(`cargo run --release --example crush --features crush`), mais aucun
-résultat n'est encore consigné, et la CI ne l'exécute pas. Xoshiro256++,
-MT19937, PCG et ChaCha20 sont des algorithmes publiés ; vrd n'a pas publié
-ses propres résultats de tests pour eux.
-
-## Comment les reproduire ?
-
-Depuis un clone du dépôt :
-
-```bash
-cargo bench --features simd,pcg,quasirandom --bench benchmark
-```
-
-La même suite mesure aussi `fastrand` et `rand::rng()` sur la même machine.
+La vitesse ne fait pas tout. La suite de tests soumet chaque moteur à des
+batteries statistiques standard, et un moteur qui en échoue une n'est pas
+publié.

@@ -1,76 +1,79 @@
 ---
-name: "vrd"
-short_name: "vrd"
-title: "Historique : les versions de vrd jusqu'à 0.0.15 | vrd"
-description: "Ce qui a changé dans les dernières versions de vrd, de la réécriture Xoshiro256++ en 0.0.10 jusqu'à 0.0.15, avec des liens vers l'historique complet."
-keywords: "historique vrd, versions vrd, vrd 0.0.15, vrd 0.0.12, vrd 0.0.11, vrd 0.0.10"
-author: "Sebastien Rousseau"
-date: "2026-12-04"
-news_publication_date: "2026-12-04"
+name: "Your library"
+short_name: "Your library"
+title: "Journal des modifications | Your library"
+description: "Ce qui a changé dans chaque version de Your library. Exemples d'entrées."
+keywords: "journal des modifications, notes de version"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "changelog"
 schema: "page"
-changefreq: "monthly"
-eyebrow: "Historique"
-headline: "Les versions de vrd jusqu'au 1er décembre 2026"
-lead: "Les dernières versions, résumées à partir du CHANGELOG.md du projet, datées d'après crates.io et GitHub."
+changefreq: "weekly"
+eyebrow: "Journal des modifications"
+headline: "Ce qui a changé"
+lead: "Les changements notables de chaque version, de la plus récente à la plus ancienne."
+brand_name: "Your library"
+brand_id: "your-library"
+product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_os: "Linux, macOS, Windows"
+product_language: "Rust"
+product_license: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Code source"
+package_url: "https://example.com/your-library/download/"
+package_label: "Télécharger"
+api_docs_url: "https://example.com/your-library/api/"
+api_docs_label: "Référence de l'API"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+licence_note: "Your library est un logiciel libre sous licence MIT."
+form_origin: "https://example.com"
+nav_feature_1_anchor: "a-fast-default-generator"
+nav_feature_1_title: "Un défaut rapide"
+nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
+nav_feature_2_anchor: "choosing-a-backend"
+nav_feature_2_title: "Plusieurs moteurs"
+nav_feature_2_desc: "Rapide, compact ou cryptographiquement sûr."
+nav_feature_3_anchor: "reproducible-sequences"
+nav_feature_3_title: "Suites reproductibles"
+nav_feature_3_desc: "Graines, instantanés et flux séparés."
+nav_feature_4_anchor: "no-std-and-webassembly"
+nav_feature_4_title: "no_std et WebAssembly"
+nav_feature_4_desc: "Compilations embarquées et wasm32 vérifiées en CI."
+nav_start_desc: "Ajoutez la bibliothèque et tirez un premier nombre."
+nav_guide_desc: "Méthodes, moteurs et options de compilation."
+nav_migration_desc: "Venir d'une autre bibliothèque de nombres aléatoires."
+nav_performance_desc: "Chronométrer chaque moteur sur votre matériel."
+footer_feature_1_anchor: "a-fast-default-generator"
+footer_feature_1_label: "Générateur par défaut"
+footer_feature_2_anchor: "choosing-a-backend"
+footer_feature_2_label: "Moteurs"
+footer_feature_3_anchor: "distributions"
+footer_feature_3_label: "Lois de probabilité"
+footer_feature_4_anchor: "reproducible-sequences"
+footer_feature_4_label: "Suites reproductibles"
+footer_feature_5_anchor: "quasi-random-sequences"
+footer_feature_5_label: "Suites quasi aléatoires"
+footer_feature_6_anchor: "no-std-and-webassembly"
+footer_feature_6_label: "no_std et WebAssembly"
 ---
-## 0.0.15, 1er décembre 2026
+Ces entrées sont des exemples qui montrent le format.
 
-- La version minimale de Rust est 1.89 (1.70 dans le manifeste auparavant ;
-  rand 0.10 exigeait déjà 1.85). Aucun changement d'API, et la sortie pour
-  une graine donnée est la même qu'en 0.0.12.
-- `chacha20` quitte la version 0.10.0 retirée pour 0.10.2, et `rand` passe
-  à 0.10.4.
-- Les signalements de sécurité passent d'abord par le signalement privé de
-  vulnérabilités de GitHub.
-- Première version sur crates.io depuis 0.0.12 : elle reprend aussi les mises
-  à jour de dépendances de 0.0.13 et 0.0.14.
+## Non publié
 
-## 0.0.14, 11 octobre 2026 (GitHub seulement)
+- Ajouté : les suites de Sobol derrière l'option `quasirandom`.
 
-- Mise à jour de dépendance : `rand` 0.10.3. Non publiée sur crates.io.
+## 1.1.0
 
-## 0.0.13 (non publiée)
+- Ajouté : un moteur ChaCha20 derrière l'option `crypto`.
+- Modifié : les entiers bornés utilisent l'échantillonnage par rejet, et sont
+  donc sans biais.
 
-- Mises à jour de sécurité des dépendances transitives `anyhow` et
-  `crossbeam-epoch`. Consignées dans le CHANGELOG ; il n'y a ni étiquette ni
-  version sur crates.io.
+## 1.0.0
 
-## 0.0.12, 28 mai 2026
-
-- Aucun changement d'API. Chaque élément public est documenté, ce
-  qu'impose `#![deny(missing_docs)]`, et les éléments privés ont aussi des
-  commentaires de documentation.
-- Six cibles de fuzzing, des modèles d'empaquetage et une documentation
-  détaillée dans `doc/` : architecture, tests, politiques, guide utilisateur
-  et guides de migration.
-
-## 0.0.11, 28 mai 2026
-
-- Nouveaux backends et fonctionnalités : PCG32 et PCG64 (`pcg`), ChaCha20
-  (`crypto`), suites de Halton, de Sobol et de Van der Corput
-  (`quasirandom`), remplissages d'octets SIMD (`simd`), le trait
-  `Distribution<T>`, `Random::split()` et `Random::fill_array`.
-- `normal()` utilise la méthode Ziggurat, environ quatre fois plus rapide,
-  et sa sortie change pour une graine donnée.
-- `Random` ne dérive plus `Eq`, `Hash`, `Ord` ni `PartialOrd`.
-
-## 0.0.10, 29 avril 2026
-
-- Xoshiro256++ devient le générateur par défaut.
-- `no_std` sans allocateur, vérifié en CI sur Cortex-M et WebAssembly.
-- Les traits de rand 0.10, des intervalles sans biais, des flottants sur 24
-  et 53 bits, des UUID, des jetons hexadécimaux et base64, et des
-  adaptateurs d'itérateurs.
-- La fonctionnalité `logging` et les fonctions de sérialisation sont
-  supprimées.
-
-## Où est l'historique complet ?
-
-Chaque changement figure dans
-[CHANGELOG.md](https://github.com/sebastienrousseau/vrd/blob/main/CHANGELOG.md),
-et les versions sont sur
-[GitHub](https://github.com/sebastienrousseau/vrd/releases) et
-[crates.io](https://crates.io/crates/vrd/versions).
+- Première version stable : le générateur par défaut, les lois uniforme et
+  normale, et les compilations `no_std`.
