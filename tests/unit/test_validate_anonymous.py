@@ -54,6 +54,15 @@ class AnonymousThemeTest(unittest.TestCase):
         errors = anonymous_errors({"LICENSES/UPSTREAM-MIT.txt": "Copyright (c) Sebastien Rousseau"})
         self.assertEqual(errors, [])
 
+    def test_short_brand_word_fails(self) -> None:
+        errors = anonymous_errors({"_layouts/footer.html": "<p>uon.me runs uon-exec</p>"})
+        self.assertEqual(len(errors), 1)
+        self.assertIn("'uon'", errors[0])
+
+    def test_short_brand_inside_other_text_passes(self) -> None:
+        errors = anonymous_errors({"assets/clock.svg": "data:image/png;base64,kDYHsUOnOj+2J"})
+        self.assertEqual(errors, [])
+
     def test_every_anonymous_theme_is_registered(self) -> None:
         self.assertTrue(set(validate.ANONYMOUS_THEMES) <= set(validate.THEMES))
 

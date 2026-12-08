@@ -57,6 +57,7 @@ help:
 	@echo "  make build-scaffold   Build the Scaffold theme"
 	@echo "  make build-almanac    Build the Almanac theme"
 	@echo "  make build-document   Build the Document theme"
+	@echo "  make build-keyless    Build the Keyless theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
@@ -136,7 +137,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document
+.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -212,6 +213,9 @@ build-almanac:
 
 build-document:
 	@bash scripts/build.sh document
+
+build-keyless:
+	@bash scripts/build.sh keyless
 
 build-relay:
 	@bash scripts/build.sh relay

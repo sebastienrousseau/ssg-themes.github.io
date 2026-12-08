@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante-neuf thèmes contrôlés pour Static Site Generator"
-description: "Quarante-neuf thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document"
+title: "SSG Themes: cinquante thèmes contrôlés pour Static Site Generator"
+description: "Cinquante thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante-neuf thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante-neuf thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Cinquante thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Cinquante thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -1032,6 +1032,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../document/images/card.webp" srcset="../document/images/card.webp 640w, ../document/images/tn.webp 900w, ../document/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Document." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="keyless">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Outils pour développeurs</p>
+          <h3>Keyless</h3>
+          <p class="tile-subhead">Un outil de sécurité sans mot de passe. Un bandeau avec le logo et le nom, des cartes de fonctionnalités, des articles de fond, une FAQ et un appel au téléchargement, chaque nom, logo et lien venant du front matter.</p>
+          <p class="tile-callout">3 gabarits · Accueil du produit, page de guide, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../keyless/" aria-label="Voir la démo : Keyless">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/keyless.zip" aria-label="Télécharger .zip : Keyless" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/keyless.tar.gz" aria-label="Télécharger .tar.gz : Keyless" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../keyless/images/card.webp" srcset="../keyless/images/card.webp 640w, ../keyless/images/tn.webp 900w, ../keyless/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Keyless." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

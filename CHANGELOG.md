@@ -112,6 +112,14 @@ step by 0.0.1 per release. The full notes for each release live in
   example.com in English and French, and its playground checks a
   document with the browser's own parser.
 
+- Keyless: a product site for a passwordless security tool, from the
+  production layouts of a live site. One shell with header and footer
+  partials, a hero with the mark and the brand word, bento feature
+  cards, linked deep-dive cards, an FAQ, a download call to action, a
+  guide page and a 404, on light, dark and Display P3 tokens gated at
+  AAA. The layouts are anonymous: the name, mark, links, product facts
+  and copyright holder are front matter, and the image host is one key.
+  The sample is a generic tool at example.com. English only.
 
 ### Changed
 

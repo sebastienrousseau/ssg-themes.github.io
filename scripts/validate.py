@@ -45,7 +45,7 @@ THEMES = (
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document",
+    "scaffold", "almanac", "document", "keyless",
 )
 
 REQUIRED_FILES = (
@@ -136,7 +136,7 @@ ANONYMOUS_THEMES = (
     "enclave", "remit", "journal", "profile", "entropy", "relay",
     "statement", "launch", "digest", "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document",
+    "scaffold", "almanac", "document", "keyless",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -148,6 +148,10 @@ BRAND_NAMES = (
     "l90s", "noyalib", "nucleusflow", "nucleus flow", "oxml",
     "wiserone", "wiser one",
 )
+# Brand names too short to match inside other text: these fail only as
+# whole words, so "uon" is caught in "uon.me" or "uon-exec" but not in
+# base64 image data or a longer word that happens to hold the letters.
+BRAND_WORDS = ("uon",)
 OWNER_URLS_ALLOWED = (
     "github.com/sebastienrousseau/ssg-themes.github.io",
     "github.com/sebastienrousseau/static-site-generator",
@@ -369,6 +373,16 @@ def check_legacy_redirects(root: Path) -> list[str]:
     return errors
 
 
+def brands_named(text: str) -> list[str]:
+    """The banned brands in lower-cased `text`, owner URLs already removed."""
+    found = [brand for brand in BRAND_NAMES if brand in text]
+    found += [
+        word for word in BRAND_WORDS
+        if re.search(rf"(?<![a-z0-9]){re.escape(word)}(?![a-z0-9])", text)
+    ]
+    return found
+
+
 def check_anonymous(theme: Path, name: str) -> list[str]:
     """Fails when an anonymous theme names a site, product or person."""
     errors: list[str] = []
@@ -383,12 +397,11 @@ def check_anonymous(theme: Path, name: str) -> list[str]:
             continue
         for url in OWNER_URLS_ALLOWED:
             text = text.replace(url, "")
-        for brand in BRAND_NAMES:
-            if brand in text:
-                errors.append(
-                    f"{name}: {path.relative_to(theme)} names {brand!r}; "
-                    "an anonymous theme takes brands from site front matter"
-                )
+        errors.extend(
+            f"{name}: {path.relative_to(theme)} names {brand!r}; "
+            "an anonymous theme takes brands from site front matter"
+            for brand in brands_named(text)
+        )
     return errors
 
 

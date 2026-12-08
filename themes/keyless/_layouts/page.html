@@ -1,0 +1,16 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- A content page: the hero type scale over a single prose column. -->
+<header class="container page-hero">
+  <p class="eyebrow">{{eyebrow}}</p>
+  <h1>{{headline}}</h1>
+  <p class="hero-lead">{{subtitle}}</p>
+</header>
+
+<section class="container prose-section">
+  <article class="card prose">
+    {{!content}}
+  </article>
+</section>
+{{/block}}
