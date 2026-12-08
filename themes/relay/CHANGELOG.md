@@ -1,7 +1,8 @@
 # Changelog
 
-## 1.0.0 — 2026-09-16
+## 1.0.0 - Unreleased
 
-- Added the diagnostic readout, severity ledger and request evidence views.
-- Added responsive CloudCDN imagery and distinct light and dark palettes.
-- Added print, reduced-motion, keyboard and forced-colour support.
+- A theme for MCP servers, connectors and verification tools: diagnostic readout, severity ledger and request evidence views.
+- Distinct light and dark palettes at WCAG AAA, in English and French.
+- Print, reduced-motion, keyboard and forced-colour support.
+- Anonymous sample content; the footer contact address comes from the `contact_email` front-matter key, and the style hooks are named `relay`.

@@ -1,10 +1,11 @@
 ---
-title: "Contact — passmcp"
-description: "Comment joindre l'équipe passmcp au sujet d'un parcours, d'un équipement ou de conditions de terrain, et les délais de réponse."
-keywords: "contact passmcp, demandes"
+title: "Contact : Relay"
+description: "Comment joindre l'équipe Relay au sujet d'un serveur ou d'un connecteur, ce qu'il faut joindre et les délais de réponse."
+keywords: "contact Relay, demandes"
 layout: "contact"
+contact_email: "hello@example.com"
 translation_key: "contact"
-name: "passmcp"
+name: "Relay"
 author: "SSG Theme Suite"
 date: "2026-09-16"
 language: "fr-FR"
@@ -13,16 +14,16 @@ lang_change: "Changer de langue"
 schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
-theme_style: "style-passmcp"
+theme_style: "style-relay"
 theme_colour: "#0a5f68"
-brand_mark: "P"
+brand_mark: "R"
 footer_note: "Un verdict ne vaut que ce que valent ses preuves."
 cta_primary: "Lire les constats"
-locale_path: "/passmcp/fr/"
-base_path: "/passmcp/"
+locale_path: "/relay/fr/"
+base_path: "/relay/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil passmcp"
+label_home: "Accueil Relay"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"
@@ -54,12 +55,12 @@ label_form_send: "Envoyer le message"
 
 ## Nous écrire
 
-Écrivez à [hello@example.com](mailto:hello@example.com) en indiquant le parcours
-ou la région concernée. Les réponses partent sous trois jours ouvrés.
+Écrivez à [hello@example.com](mailto:hello@example.com) en indiquant le serveur
+ou le connecteur concerné. Les réponses partent sous trois jours ouvrés.
 
 ## Ce qu'il faut joindre
 
-Une question de parcours demande la saison et votre niveau d'expérience. Une
-question d'équipement se traite mieux avec les conditions que vous attendez.
+Une question sur un constat se traite mieux avec le numéro de requête indiqué
+dans le rapport et le transport utilisé (stdio ou HTTP).
 
 Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de cette page. Remplacez-la par votre propre point de réception, et indiquez son origine dans `form_origin`, avant de publier.

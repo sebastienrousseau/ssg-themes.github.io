@@ -1,5 +1,5 @@
-site_name = "passmcp"
-site_title = "passmcp — diagnostic instrument theme for SSG"
+site_name = "Relay"
+site_title = "Relay: MCP server and connector theme for SSG"
 site_description = "A measured theme for verification tools: severity ledgers, evidence tables and a readout hero that puts the verdict first."
 base_url = "https://example.com"
 language = "en-GB"
@@ -8,8 +8,8 @@ content_dir = "themes/relay/content"
 template_dir = "themes/relay/_layouts"
 output_dir = "public/relay"
 
-# Slugs are translated, not prefixed: `/passmcp/about/` pairs with
-# `/passmcp/fr/a-propos/`. The pairing comes from `translation_key`,
+# Slugs are translated, not prefixed: `/relay/about/` pairs with
+# `/relay/fr/a-propos/`. The pairing comes from `translation_key`,
 # not from the path, and validate.py fails the build if a key does
 # not resolve in every locale listed here.
 [i18n]

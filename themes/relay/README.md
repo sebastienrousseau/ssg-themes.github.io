@@ -1,10 +1,34 @@
-# passmcp
+# Relay
 
-passmcp is a diagnostic-instrument theme for Static Site Generator. It presents
-technical verification as a readable verdict, severity ledger and inspectable
-evidence trail.
+A gallery theme for MCP servers, connectors and the verification tools around them. It presents a technical check as a readable verdict, a severity ledger and an inspectable evidence trail, in English and French.
 
-![passmcp screenshot](images/screenshot.png)
+![Relay screenshot](images/screenshot.png)
+
+## Layouts
+
+| File | Role |
+| --- | --- |
+| `_layouts/base.html` | Shell: head, CSP, social tags, JSON-LD, header, main, footer |
+| `_layouts/header.html` | Brand mark and name, navigation, language menu, mode control |
+| `_layouts/footer.html` | Brand, footer note, links, contact address, SSG and Skeletonic credit |
+| `_layouts/index.html` | Readout hero, metrics, reasons, severity ledger, request evidence, method phases, report |
+| `_layouts/page.html`, `contact.html`, `404.html` | Text page, contact form, not-found page |
+| `_layouts/styles.css`, `skeletonic.min.css` | Theme tokens and components over the Skeletonic core |
+
+## Branding a site with front matter
+
+The layouts read the page's own front matter only, so a site sets these keys on every page:
+
+| Key | Used for |
+| --- | --- |
+| `name`, `brand_mark` | Brand name and the one-letter mark in the header and footer |
+| `footer_note` | Footer tagline |
+| `contact_email` | Optional contact address in the footer |
+| `copyright_year`, `label_demo_content` | Footer fine print |
+| `theme_style`, `theme_colour` | Body class (`style-relay`) and the browser theme colour |
+| `form_action`, `form_origin` | Contact form endpoint and the origin the CSP allows for it |
+
+The home page copy (readout, metrics, reasons, ledger, evidence, phases, report) also comes from front matter keys; see `content/index.md`. Every figure in the sample is illustrative.
 
 ## Build
 
@@ -14,10 +38,6 @@ From the repository root:
 ssg build -f themes/relay/ssg.toml
 ```
 
-The theme uses the local Skeletonic Stylus foundation, same-origin assets and
-responsive CloudCDN photography. Replace the illustrative findings and contact
-details before deployment.
-
 ## Accessibility and resilience
 
 - WCAG 2.2 AAA colour-token targets in light and dark schemes
@@ -26,14 +46,11 @@ details before deployment.
 - reduced-motion, forced-colour, print, no-JavaScript and no-CSS fallbacks
 - same-origin content security policy and no third-party requests
 
-Automated checks are evidence for the tested pages and environments, not a
-permanent certification. Re-run the repository gates after changing content or
-colours.
+Automated checks are evidence for the tested pages and environments, not a permanent certification.
 
 ## Security
 
-Every page carries one Content Security Policy, declared in
-`_layouts/base.html` and identical across all themes in this suite:
+Every page carries one Content Security Policy, declared in `_layouts/base.html`:
 
 ```
 default-src 'self'; base-uri 'none'; object-src 'none';
@@ -42,17 +59,8 @@ font-src 'self'; connect-src 'self'; manifest-src 'self';
 form-action 'self' {form_origin}
 ```
 
-No inline script or inline style is permitted, so the generator extracts
-both to external files covered by Subresource Integrity. Nothing loads from
-a third-party origin.
-
-The contact page's form posts to `form_action`, and `form_origin` is the
-origin the policy allows it to post to. Both are set in the contact page's
-front matter and default to placeholders on `https://example.com`. Point
-`form_action` at your own form endpoint and `form_origin` at its origin
-before you deploy, or the browser blocks the POST. The other pages carry
-`form_origin` too; they have no form, so the directive is inert there.
+The contact page's form posts to `form_action`, and `form_origin` is the origin the policy allows it to post to. Both default to placeholders on `https://example.com`; point them at your own endpoint before you deploy.
 
 ## Licence
 
-MIT.
+MIT, sample content included.

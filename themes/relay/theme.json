@@ -5,6 +5,8 @@
   "license": "MIT",
   "category": "Developer Tools",
   "description": "MCP server and connector theme: a verdict-first readout, severity ledgers and request-level evidence for verification tools.",
+  "author": "SSG Theme Suite",
+  "origin": "https://example.com",
   "min_ssg_version": "0.0.56",
   "homepage": "https://themes.static-site-generator.com/relay/",
   "demosite": "https://themes.static-site-generator.com/relay/",
