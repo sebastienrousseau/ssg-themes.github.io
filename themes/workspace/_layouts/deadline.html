@@ -1,0 +1,39 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<section class="page-hero" aria-labelledby="deadline-heading">
+  <div class="container hero-copy">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="/">Home</a></li><li aria-current="page">{{headline}}</li></ol>
+    </nav>
+    <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+    <h1 id="deadline-heading">{{headline}}</h1>
+    <p class="lead hero-lead">{{lead}}</p>
+  </div>
+</section>
+
+<!-- The countdown, directly beneath the masthead rather than inside it. In the
+     banner it made this one page taller than every other, which is exactly the
+     inconsistency a set of mastheads exists to avoid. Out here it also gets to
+     be the first thing on the page rather than a card in a corner of a photo. -->
+<section class="section countdown-band" aria-label="Time remaining">
+  <div class="container">
+    <!-- Static, from front matter (`countdown_value`, `countdown_label`):
+         a date or a state such as "Deferred". Keep it short enough to set
+         on one line at 360px; a longer value collapses the block and drops
+         the page on a phone. -->
+    <div class="countdown" role="status">
+      <p class="countdown-value">{{countdown_value}}</p>
+      <p class="countdown-label">{{countdown_label}}</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="deadline-body">
+  <div class="container prose">
+    <h2 id="deadline-body" class="visually-hidden">{{body_heading}}</h2>
+    {{!content}}
+  </div>
+</section>
+
+{{/block}}

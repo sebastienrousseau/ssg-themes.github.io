@@ -1,0 +1,23 @@
+# Workspace: a site-tier theme for an in-browser app and validator.
+# base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Your app"
+site_title = "Your app: check structured records in your browser"
+site_description = "A sample in-browser validator: paste a record, see which rule failed, in which field, and what to change. Nothing is uploaded."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/workspace/content"
+template_dir = "themes/workspace/_layouts"
+output_dir = "public/workspace"
+
+# The gallery publishes the agent manifests for every theme. A site whose
+# app has no HTTP MCP or OpenAPI endpoint turns both off in its own config.
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

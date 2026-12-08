@@ -60,6 +60,7 @@ help:
 	@echo "  make build-keyless    Build the Keyless theme"
 	@echo "  make build-arena      Build the Arena theme"
 	@echo "  make build-assistant  Build the Assistant theme"
+	@echo "  make build-workspace  Build the Workspace theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make build-settlement Build the Settlement theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
@@ -140,7 +141,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-assistant build-settlement
+.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-assistant build-settlement build-workspace
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -225,6 +226,9 @@ build-arena:
 
 build-assistant:
 	@bash scripts/build.sh assistant
+
+build-workspace:
+	@bash scripts/build.sh workspace
 
 build-relay:
 	@bash scripts/build.sh relay

@@ -1,0 +1,18 @@
+{
+  "name": "workspace",
+  "title": "Workspace",
+  "display_name": "Workspace",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "In-browser app and validator theme on the PRISM design: a three-column workspace, a tabbed playground, a product home page, a notice page, a contact form and long-form content pages.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/workspace/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

@@ -150,6 +150,14 @@ step by 0.0.1 per release. The full notes for each release live in
   shared base with header and footer partials and AAA light, dark and
   Display P3 tokens. Every brand string, link and label is front matter,
   and the image host is one key. English and French samples.
+- Workspace: a site-tier theme for an in-browser app and validator, on
+  PRISM, from the layouts of a live site. A three-column workspace
+  (sources, one input dispatched by what it is, exports), a tabbed
+  playground, a product home page with a notice band, a notice page
+  with a countdown, a contact form and content pages. The layouts are
+  anonymous: the brand, navigation panel, footer columns, form host and
+  the app's own scripts are front matter, and the sample ships a small
+  MIT demo app. AAA colour in light and dark and 44px targets.
 
 ### Changed
 
