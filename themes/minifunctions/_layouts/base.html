@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<!-- `no-js` is removed by theme-init.js. Until then, and forever if
+     scripting is unavailable, the stylesheet uses it to keep every
+     JavaScript-dependent affordance in a usable state. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <title>{{title}}</title>
+
+    <!-- Same-origin policy. Images are the one exception: every image
+         the site shows is served from cloudcdn.pro. The site has no form. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               base-uri 'none';
+               object-src 'none';
+               script-src 'self';
+               style-src 'self';
+               img-src 'self' data: https://cloudcdn.pro;
+               font-src 'self';
+               connect-src 'self';
+               manifest-src 'self';
+               form-action 'self'"
+    />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <!-- Absolute URLs on cloudcdn.pro: Open Graph consumers do not
+         resolve relative paths, and no image is served from this origin. -->
+    <meta property="og:image" content="https://cloudcdn.pro/mini-functions/v1/github/github-mini-functions.png" />
+    <meta property="og:image:width" content="3021" />
+    <meta property="og:image:height" content="1597" />
+    <meta property="og:image:alt" content="{{title}}" />
+    <meta name="twitter:image" content="https://cloudcdn.pro/mini-functions/v1/github/github-mini-functions.png" />
+
+    <link rel="canonical" href="{{permalink}}" />
+
+    <link rel="alternate" type="application/rss+xml" title="Mini Functions - RSS" href="{{site_path}}rss.xml" />
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    <link rel="icon" href="https://cloudcdn.pro/mini-functions/v1/logos/mini-functions.svg" type="image/svg+xml" />
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0f172a" />
+
+    <!-- Native cross-document View Transitions. Browsers without support
+         ignore the hint and perform an ordinary navigation. -->
+    <meta name="view-transition" content="same-origin" />
+
+    <!-- Authored structured data; see README. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "Mini Functions",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "publisher": { "@id": "{{site_url}}#author" }
+          },
+          {
+            "@type": "SoftwareSourceCode",
+            "@id": "{{site_url}}#library",
+            "name": "mini-functions",
+            "description": "A Rust library of utility and wrapper functions. Version 0.0.13 is the final release; the crate is deprecated and no longer maintained.",
+            "programmingLanguage": "Rust",
+            "runtimePlatform": "Rust 1.89 or later",
+            "version": "0.0.13",
+            "license": ["https://www.apache.org/licenses/LICENSE-2.0", "https://opensource.org/licenses/MIT"],
+            "codeRepository": "https://github.com/sebastienrousseau/mini-functions",
+            "author": { "@id": "{{site_url}}#author" },
+            "url": "{{site_url}}"
+          },
+          {
+            "@type": "Person",
+            "@id": "{{site_url}}#author",
+            "name": "Sebastien Rousseau",
+            "url": "https://sebastienrousseau.com/",
+            "sameAs": ["https://github.com/sebastienrousseau"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "about": { "@id": "{{site_url}}#library" },
+            "author": { "@id": "{{site_url}}#author" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Skeletonic Stylus core, loaded before the theme stylesheet
+         so its @layer skeletonic.* blocks are declared first and the
+         theme wins every overlap. No apostrophes in head comments:
+         the ssg quality gate (0.0.69 to 0.0.77) reads one as an opening quote and
+         then pairs the wrong integrity value with theme-init.js. -->
+    <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">{{label_skip}}</a>
+
+    {{> header}}
+
+    <main id="main">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+  </body>
+</html>

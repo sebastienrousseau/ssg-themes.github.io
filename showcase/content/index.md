@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: thirty-nine gated themes for Static Site Generator"
-description: "Thirty-nine distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001, eaglerex, camt053, static-site-generator, hshlib, password-generator"
+title: "SSG Themes: forty gated themes for Static Site Generator"
+description: "Forty distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001, eaglerex, camt053, static-site-generator, hshlib, password-generator, minifunctions"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Thirty-nine themes. One architecture. Every claim gated."
-lead: "Thirty-nine themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Forty themes. One architecture. Every claim gated."
+lead: "Forty themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -832,6 +832,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="password-generator/images/card.webp" srcset="password-generator/images/card.webp 640w, password-generator/images/tn.webp 900w, password-generator/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the password-generator.pro theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="minifunctions">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>minifunctions.com</h3>
+          <p class="tile-subhead">A live library site as a theme. The minifunctions.com layouts for Mini Functions, a Rust library of utility functions, adapted from the password-generator.pro theme in rust orange, in four languages, and kept in step with the site by a CI check.</p>
+          <p class="tile-callout">3 layouts · Home page, documentation pages, 404 in four languages</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="minifunctions/" aria-label="View demo: minifunctions.com">View demo</a>
+          <a class="button button-secondary" href="downloads/minifunctions.zip" aria-label="Download .zip: minifunctions.com" download>.zip</a>
+          <a class="button button-secondary" href="downloads/minifunctions.tar.gz" aria-label="Download .tar.gz: minifunctions.com" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="minifunctions/images/card.webp" srcset="minifunctions/images/card.webp 640w, minifunctions/images/tn.webp 900w, minifunctions/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the minifunctions.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

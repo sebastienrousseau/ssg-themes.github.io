@@ -42,7 +42,7 @@
 
 ## Themes
 
-Thirty-nine themes ship in this repository. Every one is held to the same
+Forty themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -86,6 +86,7 @@ requests.
 | [static-site-generator.com](themes/static-site-generator/) | Developer Tools | Site theme of static-site-generator.com: the product site of Static Site Generator (ssg), the Velocity layout set with the terracotta accent of the ssg logo, sticky top bar, docs-style content pages and a contact form, extracted from the live site. English only, as the site is. |
 | [hshlib.com](themes/hshlib/) | Developer Tools | Site theme of hshlib.com: the product site of hsh, a password hashing library for Rust, derived from the cipher theme, with a sticky top bar, docs-style content pages and a contact form, extracted from the live site. English only, as the site is. |
 | [password-generator.pro](themes/password-generator/) | Marketing | Site theme of password-generator.pro: the product site of Password Generator Pro, a free open-source desktop password generator, adapted from the jspassgen.com theme, with a language menu, a logo hero home page and docs-style content pages in English, German, Spanish and French, extracted from the live site. |
+| [minifunctions.com](themes/minifunctions/) | Documentation | Site theme of minifunctions.com: the site of Mini Functions, a Rust library of utility functions, adapted from the password-generator.pro theme in rust orange, with a language menu, a logo hero home page and docs-style content pages in English, German, Spanish and French, extracted from the live site. |
 | [Sebastienrousseau](themes/sebastienrousseau/) | Publication | Site theme of sebastienrousseau.com: twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD, flattened back to the live site byte for byte. |
 
 Each links to its own README for installation and layout details.
@@ -115,7 +116,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 39 themes into public/
+# Build the gallery and all 40 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

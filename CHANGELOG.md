@@ -82,6 +82,12 @@ step by 0.0.1 per release. The full notes for each release live in
   gallery adds a 404 page in each of the three other languages, which
   the translation gate requires; the site itself has only the English
   one. Every image loads from cloudcdn.pro.
+- minifunctions: the minifunctions.com layouts as a site-tier theme,
+  adapted from the password-generator.pro theme in rust orange, with the
+  site's four pages in English, German, Spanish and French. As for
+  password-generator, the gallery adds a 404 page in each of the three
+  other languages and the header gains the generator's search slot.
+  Every image loads from cloudcdn.pro.
 
 ### Changed
 

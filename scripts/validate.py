@@ -42,7 +42,7 @@ THEMES = (
     "velocity", "visage", "vista", "voxt", "sebastienrousseau", "corrallib", "jspassgen-site",
     "audioanalyser", "kyberlib", "rustlogs", "vrdlib", "crypto-service",
     "pain001", "eaglerex", "camt053", "static-site-generator", "hshlib",
-    "password-generator",
+    "password-generator", "minifunctions",
 )
 
 REQUIRED_FILES = (
