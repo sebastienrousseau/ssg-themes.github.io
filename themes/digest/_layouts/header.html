@@ -1,9 +1,9 @@
 <header class="topbar">
   <div class="topbar-inner">
     <a class="topbar-brand" href="{{site_path}}" rel="home">
-      <img class="brand-logo" src="https://cloudcdn.pro/hsh/v1/logos/hsh.svg" alt="hsh home" width="30" height="30" />
-      <span class="brand-word" aria-hidden="true">hsh</span>
-      <span class="brand-badge" aria-hidden="true">0.0.14</span>
+      {{#if logo_url}}<img class="brand-logo" src="{{logo_url}}" alt="{{name}} home" width="30" height="30" />
+      <span class="brand-word" aria-hidden="true">{{name}}</span>{{else}}<span class="brand-word">{{name}}</span>{{/if}}
+      {{#if brand_badge}}<span class="brand-badge" aria-hidden="true">{{brand_badge}}</span>{{/if}}
     </a>
 
     <!-- Always present; skeletonic hides it from 64em up. -->
@@ -35,7 +35,7 @@
         </button>
 
         <a href="{{site_path}}getting-started/" class="topbar-cta">
-          <span>Get hsh</span>
+          <span>{{cta_label}}</span>
         </a>
       </div>
     </div>

@@ -1,81 +1,83 @@
 ---
-name: "hsh"
-short_name: "hsh"
-title: "API guide: policies, builder, features and crates | hsh"
-description: "A guide to hsh's API: the two calls, the policy presets and builder, the outcomes, errors, every Cargo feature and the crates in the workspace."
-keywords: "hsh api, hsh Policy, PolicyBuilder, verify_and_upgrade, hsh cargo features"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "API guide | Your library"
+description: "A guide to the API of Your library: the two calls, the policy presets and builder, the outcomes and errors."
+keywords: "API guide, policy builder, outcomes, errors"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "API guide"
-headline: "How the hsh API fits together"
-lead: "The calls, presets and features you choose between, with the full reference on docs.rs."
+headline: "How the API fits together"
+lead: "The calls, presets and options you choose between."
 nav_docs: "true"
+brand_badge: "1.0"
+cta_label: "Get the library"
+footer_note: "Password hashing that upgrades old hashes as users sign in."
+foot_feature_1_anchor: "hash-and-verify-with-one-policy"
+foot_feature_1_label: "One policy"
+foot_feature_2_anchor: "rehash-on-sign-in"
+foot_feature_2_label: "Rehash on sign-in"
+foot_feature_3_anchor: "several-algorithms"
+foot_feature_3_label: "Algorithms"
+foot_feature_4_anchor: "an-optional-pepper"
+foot_feature_4_label: "Pepper"
+foot_feature_5_anchor: "a-compliance-mode"
+foot_feature_5_label: "Compliance mode"
+foot_feature_6_anchor: "a-command-line-tool"
+foot_feature_6_label: "Command-line tool"
+api_docs_url: "https://example.com/docs/your-library/"
+api_docs_label: "API reference"
+registry_url: "https://example.com/packages/your-library/"
+registry_label: "Package registry"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your library is free software under the MIT licence."
+footer_made_in: "Sample content for the Digest theme."
+form_origin: "https://example.com"
+software_id: "library"
+software_description: "A password hashing library: several algorithms behind one policy, rehash on sign-in, an optional pepper and a compliance mode."
+software_os: "Linux, macOS, Windows"
+software_language: "Rust"
+software_license: "\"https://opensource.org/licenses/MIT\""
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
 ---
-## Two calls
+## The two calls
 
-| Call | What it does |
+| Call | Returns |
 | :--- | :--- |
-| `api::hash(&policy, password)` | Returns a new hash string under the policy |
-| `api::verify_and_upgrade(&policy, password, &stored)` | Returns `Outcome::Valid { rehashed }` or `Outcome::Invalid` |
+| `hash(&policy, password)` | A PHC string to store |
+| `verify_and_upgrade(&policy, password, &stored)` | An `Outcome` |
 
-`rehashed` is `Some(new_hash)` when the stored hash no longer meets the
-policy. `Outcome::is_valid()` gives a plain yes or no.
+## Policies
 
-## Presets
+`Policy::recommended()` is the default preset. `PolicyBuilder` starts from a
+preset and changes one setting at a time:
 
-| Preset | Primary algorithm |
-| :--- | :--- |
-| `Policy::owasp_minimum_2025()` | Argon2id at the OWASP 2025 minimums |
-| `Policy::rfc9106_first_recommended()` | Argon2id at RFC 9106's first recommended option |
-| `Policy::fips_140_pbkdf2()` | PBKDF2, FIPS mode |
+```rust
+use your_library::{Algorithm, Policy, PolicyBuilder};
 
-## The builder
+let policy = PolicyBuilder::from(Policy::recommended())
+    .algorithm(Algorithm::Bcrypt)
+    .build()?;
+```
 
-`PolicyBuilder::new()` or `PolicyBuilder::from_preset(&preset)`, then
-`.primary(..)`, `.backend(..)`, `.argon2(..)`, `.bcrypt(..)`, `.scrypt(..)`,
-`.pbkdf2(..)` and, with the `pepper` feature, `.pepper(..)`; finish with
-`.build()`. A built policy reports its settings through `primary()`,
-`backend()`, `argon2_params()`, `bcrypt_params()`, `scrypt_params()`,
-`pbkdf2_params()` and `has_pepper()`.
+## Outcomes
+
+- `Valid { rehashed: None }`: the password matches and the hash is current.
+- `Valid { rehashed: Some(new) }`: the password matches; save `new`.
+- `Invalid`: the password does not match.
 
 ## Errors
 
-`api::hash` returns an error rather than a weak hash: for a bcrypt password
-over 72 bytes, for a FIPS policy in a build without the `fips` feature, and
-for a FIPS policy whose primary algorithm is not PBKDF2. Each error message
-says what to change.
-
-## Cargo features
-
-| Feature | Crate | What it adds |
-| :--- | :--- | :--- |
-| `pepper` | `hsh` | `Policy::with_pepper`, through `hsh-kms` |
-| `fips` | `hsh` | PBKDF2 through the AWS-LC FIPS module, through `hsh-backend-awslc` |
-| `compat-v0_0_x` | `hsh` | The pre-0.0.9 API, deprecated, for migration only |
-| `aws-kms`, `gcp-kms`, `azure-key-vault`, `hashicorp-vault` | `hsh-kms` | Pepper providers; stubs that return an error in 0.0.14 |
-| `sha2`, `sha3`, `blake3` | `hsh-digest` | The digest families, on by default |
-| `k12`, `ascon` | `hsh-digest` | Reserved; not implemented |
-
-## Crates in the workspace
-
-| Crate | What it is | Latest on crates.io |
-| :--- | :--- | :--- |
-| [`hsh`](https://crates.io/crates/hsh) | The library | 0.0.14 |
-| [`hsh-cli`](https://crates.io/crates/hsh-cli) | The `hsh` command | 0.0.14 |
-| [`hsh-kms`](https://crates.io/crates/hsh-kms) | The `Pepper` trait and `LocalPepper` | 0.0.14 |
-| [`hsh-digest`](https://crates.io/crates/hsh-digest) | SHA-2, SHA-3 and BLAKE3, not for passwords | 0.0.14 |
-| [`hsh-backend-awslc`](https://crates.io/crates/hsh-backend-awslc) | PBKDF2 through `aws-lc-rs`, for the `fips` feature | 0.0.14 |
-
-Use the same version, 0.0.14, of every crate.
-
-## Where is the full reference?
-
-The rendered reference is on [docs.rs/hsh](https://docs.rs/hsh). The
-repository's [doc/](https://github.com/sebastienrousseau/hsh/tree/main/doc)
-folder has the FIPS and KMS guides, the operations runbook and the
-architecture decision records.
+Errors describe a problem with the input or the policy, never whether a
+password was right. A malformed stored hash is an error, not `Invalid`.

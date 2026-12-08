@@ -17,29 +17,24 @@
       </a>
     </div>
   </div>
-  <!--
-    Three facts checked against hsh 0.0.10: the OWASP 2025 preset
-    parameters (Policy::owasp_minimum_2025), a bcrypt hash rehashed to
-    Argon2id by api::verify_and_upgrade, and the hsh CLI rejecting a
-    wrong password with exit code 1.
-  -->
+  <!-- Four short facts from front matter: hero_fact_N_term and hero_fact_N_value. -->
   <div class="container">
     <dl class="crypto-metrics-grid">
       <div class="metric-card">
-        <dt>OWASP 2025 preset</dt>
-        <dd>Argon2id, m=19456,t=2,p=1</dd>
+        <dt>{{hero_fact_1_term}}</dt>
+        <dd>{{hero_fact_1_value}}</dd>
       </div>
       <div class="metric-card">
-        <dt>Old bcrypt hash, right password</dt>
-        <dd>Rehashed, $2b$ to $argon2id$</dd>
+        <dt>{{hero_fact_2_term}}</dt>
+        <dd>{{hero_fact_2_value}}</dd>
       </div>
       <div class="metric-card">
-        <dt>hsh verify, wrong password</dt>
-        <dd>invalid, exit code 1</dd>
+        <dt>{{hero_fact_3_term}}</dt>
+        <dd>{{hero_fact_3_value}}</dd>
       </div>
       <div class="metric-card">
-        <dt>Platforms</dt>
-        <dd>Linux, macOS, Windows</dd>
+        <dt>{{hero_fact_4_term}}</dt>
+        <dd>{{hero_fact_4_value}}</dd>
       </div>
     </dl>
   </div>
@@ -50,40 +45,40 @@
     <div class="chapters-header">
       <div class="chapters-header-left">
         <div class="section-label">What it does</div>
-        <h2 class="section-title text-left" id="features-heading">Password storage that keeps up with its own policy</h2>
+        <h2 class="section-title text-left" id="features-heading">{{features_title}}</h2>
       </div>
       <div class="chapters-header-right">
-        <p class="section-lead">Each card opens its section on the features page. hsh runs on Linux, macOS and Windows, from the command line, and with the AWS-LC FIPS module.</p>
+        <p class="section-lead">{{features_lead}}</p>
       </div>
     </div>
     <div class="bento-grid">
       <article class="bento-card bento-hero">
         <div class="bento-content">
           <span class="chapter-num">01</span>
-          <h3 class="bento-title">One policy, four algorithms</h3>
-          <p class="bento-text">Argon2id, bcrypt, scrypt and PBKDF2 behind one Policy. New hashes use its algorithm; any of the four verifies.</p>
+          <h3 class="bento-title">{{card_1_title}}</h3>
+          <p class="bento-text">{{card_1_text}}</p>
           <ul class="chapter-specs">
-            <li>Argon2id: 19,456 KiB of memory, 2 passes, 1 lane. Memory-hard, the recommended choice for new systems.</li>
-            <li>bcrypt at cost 10 with a 72-byte limit; scrypt at N = 2<sup>17</sup>, r = 8, p = 1.</li>
-            <li>PBKDF2: HMAC-SHA-256 with 600,000 iterations. The only one of the four with FIPS-validated implementations.</li>
+            <li>{{!card_1_spec_1}}</li>
+            <li>{{!card_1_spec_2}}</li>
+            <li>{{!card_1_spec_3}}</li>
           </ul>
-          <p><a href="{{site_path}}features/#hash-and-verify-with-one-policy">How a policy works</a> · <a href="{{site_path}}features/#four-algorithms">Compare the algorithms</a></p>
+          <p><a href="{{site_path}}features/#{{card_1_anchor}}">{{card_1_link}}</a> · <a href="{{site_path}}features/#{{card_1_anchor_2}}">{{card_1_link_2}}</a></p>
         </div>
       </article>
       <article class="bento-card bento-sub">
         <div class="bento-sub-content">
           <span class="chapter-num">02</span>
-          <h3 class="bento-sub-title">Rehash on login</h3>
-          <p class="bento-sub-text">When a stored hash is weaker than the policy, a successful verify returns a fresh hash to save in its place.</p>
-          <p><a href="{{site_path}}features/#rehash-on-login">How upgrades happen</a></p>
+          <h3 class="bento-sub-title">{{card_2_title}}</h3>
+          <p class="bento-sub-text">{{card_2_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_2_anchor}}">{{card_2_link}}</a></p>
         </div>
       </article>
       <article class="bento-card bento-sub">
         <div class="bento-sub-content">
           <span class="chapter-num">03</span>
-          <h3 class="bento-sub-title">A pepper with key rotation</h3>
-          <p class="bento-sub-text">An HMAC-SHA-256 pepper with numbered keys, so a stolen database alone cannot be cracked offline.</p>
-          <p><a href="{{site_path}}features/#a-pepper-with-key-rotation">How the pepper works</a></p>
+          <h3 class="bento-sub-title">{{card_3_title}}</h3>
+          <p class="bento-sub-text">{{card_3_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_3_anchor}}">{{card_3_link}}</a></p>
         </div>
       </article>
     </div>
@@ -91,25 +86,25 @@
       <article class="bento-card bento-hero">
         <div class="bento-content">
           <span class="chapter-num">04</span>
-          <h3 class="bento-title">FIPS 140-3 mode</h3>
-          <p class="bento-text">A FIPS policy hashes only with PBKDF2 through the AWS-LC FIPS module, and refuses to hash at all in a build that cannot.</p>
-          <p><a href="{{site_path}}features/#fips-140-3-mode">What the mode guarantees</a></p>
+          <h3 class="bento-title">{{card_4_title}}</h3>
+          <p class="bento-text">{{card_4_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_4_anchor}}">{{card_4_link}}</a></p>
         </div>
       </article>
       <article class="bento-card bento-sub">
         <div class="bento-sub-content">
           <span class="chapter-num">05</span>
-          <h3 class="bento-sub-title">Safety rails</h3>
-          <p class="bento-sub-text">bcrypt input over 72 bytes is rejected, not truncated; comparisons are constant time; secrets are wiped from memory.</p>
-          <p><a href="{{site_path}}features/#safety-rails">See the rails</a></p>
+          <h3 class="bento-sub-title">{{card_5_title}}</h3>
+          <p class="bento-sub-text">{{card_5_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_5_anchor}}">{{card_5_link}}</a></p>
         </div>
       </article>
       <article class="bento-card bento-sub">
         <div class="bento-sub-content">
           <span class="chapter-num">06</span>
-          <h3 class="bento-sub-title">A command-line tool</h3>
-          <p class="bento-sub-text">hsh hashes, verifies, rehashes and inspects from the shell, and calibrates the cost to your hardware.</p>
-          <p><a href="{{site_path}}features/#command-line-tool">Use it from the shell</a></p>
+          <h3 class="bento-sub-title">{{card_6_title}}</h3>
+          <p class="bento-sub-text">{{card_6_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_6_anchor}}">{{card_6_link}}</a></p>
         </div>
       </article>
     </div>
@@ -121,27 +116,15 @@
     <div class="cinematic-wrapper">
       <div class="cinematic-inner">
         <div class="cinematic-badge">Install</div>
-        <h2 class="cinematic-heading" id="dev-heading">Hash, verify and upgrade in one call</h2>
-        <p class="cinematic-lead">Hash with a policy, then verify with the same policy: a hash that has fallen behind comes back upgraded. The library needs Rust 1.89 or newer. Add it with <code>cargo add hsh</code>, or install the command with <code>cargo install hsh-cli</code>.</p>
+        <h2 class="cinematic-heading" id="dev-heading">{{install_title}}</h2>
+        <p class="cinematic-lead">{{!install_lead}}</p>
         <div class="cinematic-terminal">
           <div class="terminal-bar">
             <div class="terminal-dots"><span></span><span></span><span></span></div>
-            <div class="terminal-label">src/main.rs</div>
+            <div class="terminal-label">{{install_file}}</div>
           </div>
           <div class="terminal-screen">
-            <pre><code>use hsh::{api, Outcome, Policy};
-
-fn main() -&gt; Result&lt;(), hsh::Error&gt; {
-    let policy = Policy::owasp_minimum_2025();
-    let stored = api::hash(&amp;policy, "correct horse")?;
-
-    match api::verify_and_upgrade(&amp;policy, "correct horse", &amp;stored)? {
-        Outcome::Valid { rehashed: Some(new) } =&gt; { /* save new */ }
-        Outcome::Valid { rehashed: None } =&gt; { /* signed in */ }
-        Outcome::Invalid =&gt; { /* deny */ }
-    }
-    Ok(())
-}</code></pre>
+            <pre><code>{{!install_code}}</code></pre>
           </div>
         </div>
         <div class="cinematic-actions">
@@ -155,16 +138,16 @@ fn main() -&gt; Result&lt;(), hsh::Error&gt; {
 <section class="manifesto-section" id="trust" aria-labelledby="trust-heading">
   <div class="container narrow">
     <div class="section-label">Security</div>
-    <h2 class="manifesto-heading" id="trust-heading">Fails closed, and says so</h2>
+    <h2 class="manifesto-heading" id="trust-heading">{{trust_title}}</h2>
     <div class="manifesto-body">
-      <p class="manifesto-lead">hsh refuses rather than degrades: no silent truncation, no silent fallback from a FIPS policy, no peppered hash accepted without its key.</p>
-      <p>hsh is at 0.0.x and has not had a third-party audit. The security page lists what is checked, what is a stub, and what is not promised.</p>
+      <p class="manifesto-lead">{{trust_lead}}</p>
+      <p>{{trust_text}}</p>
     </div>
     <dl class="crypto-metrics-grid">
-      <div class="metric-card"><dt>Unsafe code</dt><dd>Forbidden</dd></div>
-      <div class="metric-card"><dt>Fuzz targets</dt><dd>5</dd></div>
-      <div class="metric-card"><dt>Release signing</dt><dd>Keyless cosign</dd></div>
-      <div class="metric-card"><dt>Build provenance</dt><dd>SLSA</dd></div>
+      <div class="metric-card"><dt>{{trust_fact_1_term}}</dt><dd>{{trust_fact_1_value}}</dd></div>
+      <div class="metric-card"><dt>{{trust_fact_2_term}}</dt><dd>{{trust_fact_2_value}}</dd></div>
+      <div class="metric-card"><dt>{{trust_fact_3_term}}</dt><dd>{{trust_fact_3_value}}</dd></div>
+      <div class="metric-card"><dt>{{trust_fact_4_term}}</dt><dd>{{trust_fact_4_value}}</dd></div>
     </dl>
     <div class="hero-actions">
       <a href="{{site_path}}security/" class="btn-primary"><span>Read the security page</span></a>
@@ -175,20 +158,20 @@ fn main() -&gt; Result&lt;(), hsh::Error&gt; {
 <section class="chapters-section" id="scale" aria-labelledby="scale-heading">
   <div class="container">
     <div class="section-label">In numbers</div>
-    <h2 class="section-title" id="scale-heading">What the workspace ships</h2>
-    <p class="section-subtitle">Counted from hsh 0.0.14, the latest release of the library on crates.io.</p>
+    <h2 class="section-title" id="scale-heading">{{scale_title}}</h2>
+    <p class="section-subtitle">{{scale_lead}}</p>
     <dl class="crypto-metrics-grid">
-      <div class="metric-card"><dt>Password algorithms</dt><dd>4</dd></div>
-      <div class="metric-card"><dt>Default Argon2id memory</dt><dd>19 MiB</dd></div>
-      <div class="metric-card"><dt>PBKDF2 iterations</dt><dd>600,000</dd></div>
-      <div class="metric-card"><dt>Crates on crates.io</dt><dd>5</dd></div>
+      <div class="metric-card"><dt>{{scale_fact_1_term}}</dt><dd>{{scale_fact_1_value}}</dd></div>
+      <div class="metric-card"><dt>{{scale_fact_2_term}}</dt><dd>{{scale_fact_2_value}}</dd></div>
+      <div class="metric-card"><dt>{{scale_fact_3_term}}</dt><dd>{{scale_fact_3_value}}</dd></div>
+      <div class="metric-card"><dt>{{scale_fact_4_term}}</dt><dd>{{scale_fact_4_value}}</dd></div>
     </dl>
-    <ul class="chapter-specs" aria-label="Crates in the hsh workspace">
-      <li>hsh: the library</li>
-      <li>hsh-cli: the hsh command</li>
-      <li>hsh-kms: the pepper</li>
-      <li>hsh-digest: SHA-2, SHA-3, BLAKE3</li>
-      <li>hsh-backend-awslc: the FIPS route</li>
+    <ul class="chapter-specs" aria-label="{{scale_list_label}}">
+      <li>{{scale_item_1}}</li>
+      <li>{{scale_item_2}}</li>
+      <li>{{scale_item_3}}</li>
+      <li>{{scale_item_4}}</li>
+      <li>{{scale_item_5}}</li>
     </ul>
   </div>
 </section>
@@ -198,7 +181,7 @@ fn main() -&gt; Result&lt;(), hsh::Error&gt; {
     <div class="prose">{{!content}}</div>
     <div class="closing-actions">
       <a href="{{site_path}}getting-started/" class="btn-primary"><span>Get started</span></a>
-      <a href="https://github.com/sebastienrousseau/hsh" class="btn-secondary"><span>Source on GitHub</span></a>
+      <a href="{{repo_url}}" class="btn-secondary"><span>{{repo_label}}</span></a>
     </div>
   </div>
 </section>

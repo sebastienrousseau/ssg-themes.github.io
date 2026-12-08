@@ -1,73 +1,80 @@
 ---
-name: "hsh"
-short_name: "hsh"
-title: "Changelog: hsh releases up to 0.0.14 | hsh"
-description: "What changed in hsh's recent releases, from the 0.0.9 rewrite and the FIPS backend in 0.0.10 to 0.0.14, the first full publish since."
-keywords: "hsh changelog, hsh releases, hsh 0.0.14, hsh 0.0.13, hsh 0.0.10, hsh 0.0.9"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Changelog | Your library"
+description: "What changed in each release of Your library: a sample changelog for the Digest theme."
+keywords: "changelog, release notes"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Changelog"
-headline: "hsh releases up to 26 November 2026"
-lead: "The recent releases, summarised from the project's CHANGELOG.md, dated by crates.io and GitHub."
+headline: "Release notes"
+lead: "A sample changelog. Each release lists what was added, changed and fixed."
+brand_badge: "1.0"
+cta_label: "Get the library"
+footer_note: "Password hashing that upgrades old hashes as users sign in."
+foot_feature_1_anchor: "hash-and-verify-with-one-policy"
+foot_feature_1_label: "One policy"
+foot_feature_2_anchor: "rehash-on-sign-in"
+foot_feature_2_label: "Rehash on sign-in"
+foot_feature_3_anchor: "several-algorithms"
+foot_feature_3_label: "Algorithms"
+foot_feature_4_anchor: "an-optional-pepper"
+foot_feature_4_label: "Pepper"
+foot_feature_5_anchor: "a-compliance-mode"
+foot_feature_5_label: "Compliance mode"
+foot_feature_6_anchor: "a-command-line-tool"
+foot_feature_6_label: "Command-line tool"
+api_docs_url: "https://example.com/docs/your-library/"
+api_docs_label: "API reference"
+registry_url: "https://example.com/packages/your-library/"
+registry_label: "Package registry"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your library is free software under the MIT licence."
+footer_made_in: "Sample content for the Digest theme."
+form_origin: "https://example.com"
+software_id: "library"
+software_description: "A password hashing library: several algorithms behind one policy, rehash on sign-in, an optional pepper and a compliance mode."
+software_os: "Linux, macOS, Windows"
+software_language: "Rust"
+software_license: "\"https://opensource.org/licenses/MIT\""
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
 ---
-## 0.0.14, 26 November 2026
+## 1.0.0
 
-- All five crates are on crates.io at 0.0.14 (`hsh`, `hsh-cli`, `hsh-kms`,
-  `hsh-digest`, `hsh-backend-awslc`): the first complete publish since
-  0.0.10. `hsh-backend-awslc` gained the crates.io trusted publisher it
-  lacked, where publishing had stopped since 0.0.12.
-- The release workflow's crates.io step can be re-run after a partial
-  publish, and the release binary's attestation artefact carries the
-  version in its name again.
-- The code is 0.0.13's apart from these release fixes.
+### Added
 
-## 0.0.13, 26 November 2026 (partly published)
+- A command-line tool to hash, verify, rehash and inspect hashes.
+- A compliance mode that refuses algorithms outside its approved list.
 
-- Every crate needs Rust 1.89 (the libraries declared 1.75 and `hsh-cli`
-  1.88).
-- The hash half of the RustCrypto update: `sha2` 0.11, `sha3` 0.12,
-  `digest` 0.11, `hmac` 0.13 and `pbkdf2` 0.13. Digest, PBKDF2 and pepper
-  outputs are unchanged, checked by known-answer tests on both stacks.
-- Only `hsh-kms` and `hsh-digest` reached crates.io at 0.0.13.
+### Changed
 
-## 0.0.12, 11 October 2026 (partly published)
+- The recommended policy now uses Argon2id for new hashes.
 
-- Dependency and CI updates.
-- The release workflow failed: `hsh-kms` and `hsh-digest` reached crates.io
-  at 0.0.12, while `hsh`, `hsh-cli` and `hsh-backend-awslc` stayed at 0.0.10,
-  and the GitHub release has no files attached.
+## 0.9.0
 
-## 0.0.11 (not released)
+### Added
 
-- Records a planned move to the next RustCrypto releases, deferred until
-  `argon2` 0.6 is stable. There is no 0.0.11 tag or crates.io release.
+- `verify_and_upgrade`, which returns a fresh hash when a stored one is weaker
+  than the policy.
+- An optional keyed pepper with numbered keys.
 
-## 0.0.10, 27 May 2026
+### Fixed
 
-- The `fips` feature now routes PBKDF2 through the AWS-LC FIPS module, by way
-  of the new `hsh-backend-awslc` crate, and `Policy::fips_140_pbkdf2()` can
-  hash in such a build. Without the feature, a FIPS policy still refuses.
-- A CI job builds and tests the `fips` feature.
-- CI and dependency updates, and workflow permission and pinning fixes from
-  OpenSSF Scorecard.
+- Over-long bcrypt input is now rejected instead of truncated.
 
-## 0.0.9, 24 May 2026
+## 0.8.0
 
-- The rewrite: `Policy`, `PolicyBuilder`, `api::hash` and
-  `api::verify_and_upgrade`, with rehash on login, PHC strings, the bcrypt
-  72-byte rail, the pepper in `hsh-kms`, the FIPS contract, `hsh-digest` and
-  the `hsh` command in `hsh-cli`.
-- The old API stays behind the deprecated `compat-v0_0_x` feature.
+### Added
 
-## Where is the full history?
-
-Every change is in
-[CHANGELOG.md](https://github.com/sebastienrousseau/hsh/blob/main/CHANGELOG.md),
-and the releases are on
-[GitHub](https://github.com/sebastienrousseau/hsh/releases) and
-[crates.io](https://crates.io/crates/hsh/versions).
+- One policy type for Argon2id, bcrypt, scrypt and PBKDF2.

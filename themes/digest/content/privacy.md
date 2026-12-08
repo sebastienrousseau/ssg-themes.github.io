@@ -1,12 +1,12 @@
 ---
-name: "hsh"
-short_name: "hsh"
-title: "Privacy: what hshlib.com collects | hsh"
-description: "What happens to your data on hshlib.com: hosting on GitHub Pages, the contact form, and the theme preference stored in your browser."
-keywords: "hsh privacy, hshlib.com privacy policy"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Privacy | Your library"
+description: "What happens to your data on this site: static hosting, the contact form and the theme preference stored in your browser."
+keywords: "privacy, data, contact form"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 schema: "page"
@@ -14,26 +14,57 @@ changefreq: "monthly"
 eyebrow: "Privacy"
 headline: "What this site collects"
 lead: "Very little, and nothing that identifies you unless you send a message."
+brand_badge: "1.0"
+cta_label: "Get the library"
+footer_note: "Password hashing that upgrades old hashes as users sign in."
+foot_feature_1_anchor: "hash-and-verify-with-one-policy"
+foot_feature_1_label: "One policy"
+foot_feature_2_anchor: "rehash-on-sign-in"
+foot_feature_2_label: "Rehash on sign-in"
+foot_feature_3_anchor: "several-algorithms"
+foot_feature_3_label: "Algorithms"
+foot_feature_4_anchor: "an-optional-pepper"
+foot_feature_4_label: "Pepper"
+foot_feature_5_anchor: "a-compliance-mode"
+foot_feature_5_label: "Compliance mode"
+foot_feature_6_anchor: "a-command-line-tool"
+foot_feature_6_label: "Command-line tool"
+api_docs_url: "https://example.com/docs/your-library/"
+api_docs_label: "API reference"
+registry_url: "https://example.com/packages/your-library/"
+registry_label: "Package registry"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your library is free software under the MIT licence."
+footer_made_in: "Sample content for the Digest theme."
+form_origin: "https://example.com"
+software_id: "library"
+software_description: "A password hashing library: several algorithms behind one policy, rehash on sign-in, an optional pepper and a compliance mode."
+software_os: "Linux, macOS, Windows"
+software_language: "Rust"
+software_license: "\"https://opensource.org/licenses/MIT\""
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
 ---
-## What does the site itself store?
+## Visiting the site
 
-Only your choice of light, dark or system theme, saved in your browser's
-local storage so the next page uses it. The site sets no cookies and runs no
-analytics.
+The site is static. It sets no cookies and loads no analytics or third-party
+scripts. The host may keep standard server logs.
 
-## Who hosts it?
+## The contact form
 
-The site is served by GitHub Pages, which processes the technical data any
-web request carries, such as your IP address, under GitHub's own privacy
-policy.
+If you send a message, your name, email address and message are delivered to
+the maintainers so they can reply, and are not used for anything else.
 
-## What happens to a message I send?
+## Your theme preference
 
-The contact form posts to Formspree, which delivers it by email. Your name,
-email address and message are used only to reply to you.
+The light or dark choice is stored in your browser's local storage and never
+leaves your device.
 
-## Does hsh send data anywhere?
+## Questions
 
-No. hsh is a library that runs inside your program and makes no network
-calls in 0.0.14: the cloud pepper providers are stubs, and the salts come
-from the operating system's random-number generator.
+Write to hello@example.com.

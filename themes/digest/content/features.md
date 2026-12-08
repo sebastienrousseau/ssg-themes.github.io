@@ -1,166 +1,106 @@
 ---
-name: "hsh"
-short_name: "hsh"
-title: "Features: one policy, rehash on login, FIPS 140-3 | hsh"
-description: "hsh hashes and verifies under one policy, rehashes on login, and offers Argon2id, bcrypt, scrypt, PBKDF2, a versioned pepper and a FIPS 140-3 mode."
-keywords: "hsh features, password policy Rust, rehash on login, password pepper Rust, FIPS PBKDF2 Rust, bcrypt 72 bytes"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Features | Your library"
+description: "Your library hashes and verifies under one policy, rehashes on sign-in, and offers several algorithms, an optional pepper and a compliance mode."
+keywords: "features, password policy, rehash on sign-in, pepper, compliance mode"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Features"
-headline: "What hsh does, and where it stops"
-lead: "Each section says what the feature is, how to turn it on and what is not finished yet."
+headline: "What the library does, and where it stops"
+lead: "Each section says what the feature is and how to turn it on."
 nav_features: "true"
+brand_badge: "1.0"
+cta_label: "Get the library"
+footer_note: "Password hashing that upgrades old hashes as users sign in."
+foot_feature_1_anchor: "hash-and-verify-with-one-policy"
+foot_feature_1_label: "One policy"
+foot_feature_2_anchor: "rehash-on-sign-in"
+foot_feature_2_label: "Rehash on sign-in"
+foot_feature_3_anchor: "several-algorithms"
+foot_feature_3_label: "Algorithms"
+foot_feature_4_anchor: "an-optional-pepper"
+foot_feature_4_label: "Pepper"
+foot_feature_5_anchor: "a-compliance-mode"
+foot_feature_5_label: "Compliance mode"
+foot_feature_6_anchor: "a-command-line-tool"
+foot_feature_6_label: "Command-line tool"
+api_docs_url: "https://example.com/docs/your-library/"
+api_docs_label: "API reference"
+registry_url: "https://example.com/packages/your-library/"
+registry_label: "Package registry"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your library is free software under the MIT licence."
+footer_made_in: "Sample content for the Digest theme."
+form_origin: "https://example.com"
+software_id: "library"
+software_description: "A password hashing library: several algorithms behind one policy, rehash on sign-in, an optional pepper and a compliance mode."
+software_os: "Linux, macOS, Windows"
+software_language: "Rust"
+software_license: "\"https://opensource.org/licenses/MIT\""
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
 ---
 ## Hash and verify with one policy
 
-**A `Policy` says which algorithm new hashes use and with which parameters.**
-`Policy::owasp_minimum_2025()` follows the OWASP Password Storage Cheat Sheet's
-2025 minimums; `PolicyBuilder` starts from a preset or from scratch.
+A policy says which algorithm new hashes use and with which parameters. Start
+from a preset, or build one:
 
 ```rust
-use hsh::{api, Policy, PrimaryAlgorithm};
-use hsh::policy::PolicyBuilder;
+use your_library::{hash, Policy};
 
-let policy = Policy::owasp_minimum_2025();
-let stored = api::hash(&policy, "correct horse battery staple")?;
-// $argon2id$v=19$m=19456,t=2,p=1$...
-
-let bcrypt_policy = PolicyBuilder::from_preset(&Policy::owasp_minimum_2025())
-    .primary(PrimaryAlgorithm::Bcrypt)
-    .build()?;
+let policy = Policy::recommended();
+let stored = hash(&policy, "correct horse battery staple")?;
+// $argon2id$v=19$...
 ```
 
-Hashes are stored as PHC strings (`$argon2id$...`, `$scrypt$...`,
-`$pbkdf2-sha256$...`), or in bcrypt's own `$2b$` format. Salts come from the
-operating system's random-number generator.
+Hashes are stored as PHC strings. Salts come from the operating system's
+random-number generator.
 
-## Rehash on login
+## Rehash on sign-in
 
-**`api::verify_and_upgrade` verifies against whatever algorithm made the
-stored hash, then compares it with the current policy.**
+`verify_and_upgrade` checks a password and, when the stored hash was made with
+weaker parameters or another algorithm, returns a new hash to save.
 
-```rust
-use hsh::{api, Outcome};
+## Several algorithms
 
-match api::verify_and_upgrade(&policy, password, &stored)? {
-    Outcome::Valid { rehashed: Some(new_hash) } => { /* sign in, save new_hash */ }
-    Outcome::Valid { rehashed: None } => { /* sign in */ }
-    Outcome::Invalid => { /* deny */ }
-}
-```
+| Algorithm | Use it for |
+| :--- | :--- |
+| Argon2id | New hashes |
+| bcrypt | Verifying existing hashes |
+| scrypt | Verifying existing hashes |
+| PBKDF2 | Standards that require it |
 
-A new hash comes back when the stored one used another algorithm, lower cost
-parameters, a different PBKDF2 hash function or an older pepper key. A bcrypt
-hash checked under the default policy, for example, comes back as Argon2id.
-Old hashes keep verifying at their original cost until then, so there is no
-batch migration and no forced password reset.
+## An optional pepper
 
-## Four algorithms
+Give the policy a pepper key and every hash is keyed with HMAC-SHA-256 before
+it is stored. Keys are numbered, so you can rotate them.
 
-| Algorithm | Default in the OWASP 2025 preset | Notes |
-| :--- | :--- | :--- |
-| Argon2id | 19,456 KiB, 2 passes, 1 lane | The default, and memory-hard |
-| bcrypt | cost 10 | Rejects input over 72 bytes unless pre-hashing is turned on |
-| scrypt | N = 2<sup>17</sup>, r = 8, p = 1 | |
-| PBKDF2 | HMAC-SHA-256, 600,000 iterations | HMAC-SHA-512 is also supported; the only option in FIPS mode |
+## A compliance mode
 
-`hsh calibrate` measures how long each setting takes on your hardware and
-suggests the parameters that meet a time budget.
-
-## A pepper with key rotation
-
-**With the `pepper` feature, a server-side secret is mixed into every
-password with HMAC-SHA-256 before hashing**, so a stolen database alone is
-not enough to crack passwords offline. Keys are numbered, and the number is
-stored with the hash:
-
-```rust
-use hsh::{api, Policy};
-use hsh_kms::{KeyVersion, LocalPepper};
-
-let pepper = LocalPepper::builder()
-    .add(KeyVersion::new(1), b"server-pepper-bytes-keep-secret!".to_vec())
-    .current(KeyVersion::new(1))
-    .build()
-    .unwrap();
-
-let policy = Policy::owasp_minimum_2025().with_pepper(pepper);
-let stored = api::hash(&policy, "user-password")?;
-// hsh-pepper:1:$argon2id$...
-```
-
-Add a second key and make it current, and each hash made under key 1 is
-rehashed under key 2 at its next successful verify. A peppered hash checked
-without the pepper is `Invalid`, never accepted.
-
-`LocalPepper` keeps the keys in your process. The AWS KMS, Google Cloud KMS,
-Azure Key Vault and HashiCorp Vault providers in `hsh-kms` are stubs in
-0.0.14: they return an error.
-
-## FIPS 140-3 mode
-
-**`Policy::fips_140_pbkdf2()` hashes with PBKDF2 only, and only when it can
-use a FIPS-validated implementation.** Build `hsh` with the `fips` feature
-and PBKDF2 runs inside the AWS-LC FIPS module through `aws-lc-rs`, by way of
-the `hsh-backend-awslc` crate. Without the feature, a FIPS policy refuses to
-hash and returns an error instead of falling back to the pure-Rust code; a
-FIPS policy asked to use Argon2id refuses too.
-
-The `fips` build needs Go, CMake and a recent clang to compile AWS-LC. hsh
-itself is not FIPS-validated: the validated part is the AWS-LC module, so
-check its version and certificate with your compliance team.
+A strict policy hashes only with approved algorithms, and refuses to hash at all
+when the build cannot provide one.
 
 ## Safety rails
 
-- **No silent truncation.** bcrypt only reads 72 bytes; hsh rejects a longer
-  password rather than hash part of it, unless you opt into pre-hashing.
-- **Constant-time comparisons** with `subtle` wherever a hash is compared.
-- **Secrets wiped from memory** with `zeroize` when their buffers are dropped.
-- **No unsafe code**: every crate in the workspace is `#![forbid(unsafe_code)]`.
-  The default build is pure Rust; the `fips` feature links the AWS-LC C
-  library through `aws-lc-rs`.
+- Over-long input is rejected, not truncated.
+- Comparisons run in constant time.
+- Secrets are wiped from memory when dropped.
 
-## Command-line tool
+## A command-line tool
 
-**`cargo install hsh-cli` installs the `hsh` command.** It reads passwords on
-standard input:
-
-```bash
-echo -n "correct horse battery staple" | hsh hash --algorithm argon2id
-echo -n "correct horse battery staple" | hsh verify -H '$argon2id$v=19$...'
-hsh inspect '$argon2id$v=19$m=19456,t=2,p=1$...'
-hsh calibrate --algorithm argon2id --target-ms 500
+```sh
+your-library hash
+your-library verify '$argon2id$v=19$...'
+your-library calibrate --target-ms 250
 ```
-
-`verify` prints `valid` and exits with 0, or prints `invalid` and exits with
-1. The other commands are `rehash`, `inspect-backend`, which shows the route a
-preset would take, and `completions` for shell completions. `--json` switches
-the output to JSON. Avoid passing passwords in arguments, where shell history
-and the process list can see them.
-
-## General-purpose digests
-
-**`hsh-digest` offers SHA-256, SHA-384, SHA-512, SHA3-256, SHA3-384, SHA3-512
-and BLAKE3** behind one interface, one-shot or streaming. It is for content
-addressing and checksums, not for passwords. KangarooTwelve and Ascon have
-feature names but no implementation yet.
-
-```rust
-use hsh_digest::{hash, Algorithm};
-
-let digest = hash(Algorithm::Sha256, b"hello, world").unwrap();
-assert_eq!(digest.len(), 32);
-```
-
-## Signed releases
-
-**The release workflow signs what it attaches to a GitHub release.** For
-0.0.14 that is a Linux x86-64 build of the `hsh` command and a `SHA256SUMS`
-file, each with a keyless cosign bundle, and the binary carries SLSA build
-provenance. The [security page](/security/#verifying-a-release) shows how to
-check them.

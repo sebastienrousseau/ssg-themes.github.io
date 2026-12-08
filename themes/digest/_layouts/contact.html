@@ -6,10 +6,11 @@
     <div class="contact-body">
       <div class="prose">{{!content}}</div>
       <!--
-        Posts to hshlib.com's Formspree endpoint, the same one the earlier
-        site used; base.html allows that origin in the form-action policy.
+        Posts to the URL in the page's `form_action` front-matter field,
+        whose origin must also be in `form_origin` for the form-action
+        policy in base.html to allow it.
       -->
-      <form class="contact-form" action="https://formspree.io/f/mpzgbnjk" method="post">
+      <form class="contact-form" action="{{form_action}}" method="post">
         <div class="field">
           <label for="cf-name">Your name</label>
           <input id="cf-name" name="name" type="text" autocomplete="name" required />

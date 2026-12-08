@@ -1,8 +1,8 @@
-# Site theme of hshlib.com, extracted from the site's own _layouts/ and
-# _posts/. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "hsh"
-site_title = "hsh: password hashing for Rust"
-site_description = "hsh is a password hashing library for Rust: Argon2id, bcrypt, scrypt and PBKDF2 behind one policy, PHC strings, rehash on login when the policy changes, a versioned pepper and a FIPS 140-3 mode."
+# Digest: a site-tier theme for a hashing library. base_url is overridden
+# by scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: password hashing with rehash on sign-in"
+site_description = "A sample password hashing library: several algorithms behind one policy, rehash on sign-in, an optional pepper and a compliance mode."
 base_url = "https://example.com"
 language = "en-GB"
 

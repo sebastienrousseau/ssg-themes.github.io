@@ -1,54 +1,68 @@
 ---
-name: "hsh"
-short_name: "hsh"
-title: "Contributing to hsh | hsh"
-description: "How to contribute to hsh: filing a useful issue, the checks a pull request passes, the commit style and the rules on unsafe code and random sources."
-keywords: "contribute to hsh, hsh pull request, hsh contributing guide"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Your library"
+short_name: "Your library"
+title: "Contributing to Your library | Your library"
+description: "How to contribute to Your library: filing a useful issue, the checks a pull request passes and the commit style."
+keywords: "contributing, pull request, code style"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contributing to hsh"
-lead: "A summary of the project's contributing guide; the guide in the repository is the reference."
+headline: "Contributing to Your library"
+lead: "A short guide to filing issues and proposing changes."
+brand_badge: "1.0"
+cta_label: "Get the library"
+footer_note: "Password hashing that upgrades old hashes as users sign in."
+foot_feature_1_anchor: "hash-and-verify-with-one-policy"
+foot_feature_1_label: "One policy"
+foot_feature_2_anchor: "rehash-on-sign-in"
+foot_feature_2_label: "Rehash on sign-in"
+foot_feature_3_anchor: "several-algorithms"
+foot_feature_3_label: "Algorithms"
+foot_feature_4_anchor: "an-optional-pepper"
+foot_feature_4_label: "Pepper"
+foot_feature_5_anchor: "a-compliance-mode"
+foot_feature_5_label: "Compliance mode"
+foot_feature_6_anchor: "a-command-line-tool"
+foot_feature_6_label: "Command-line tool"
+api_docs_url: "https://example.com/docs/your-library/"
+api_docs_label: "API reference"
+registry_url: "https://example.com/packages/your-library/"
+registry_label: "Package registry"
+repo_url: "https://example.com/your-library/source/"
+repo_label: "Source code"
+copyright_year: "2026"
+copyright_url: "https://example.com/"
+copyright_holder: "The maintainers"
+licence_note: "Your library is free software under the MIT licence."
+footer_made_in: "Sample content for the Digest theme."
+form_origin: "https://example.com"
+software_id: "library"
+software_description: "A password hashing library: several algorithms behind one policy, rehash on sign-in, an optional pepper and a compliance mode."
+software_os: "Linux, macOS, Windows"
+software_language: "Rust"
+software_license: "\"https://opensource.org/licenses/MIT\""
+author_name: "The maintainers"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
 ---
 ## Filing an issue
 
-Search the [issue tracker](https://github.com/sebastienrousseau/hsh/issues)
-first. A useful report says what you were doing, what you expected, what
-happened, the version (`hsh --version` or the one in your `Cargo.toml`) and
-the smallest input that reproduces it. Security reports go through the
-private channel on the [security page](/security/), never the public
-tracker.
+Say what you ran, what you expected and what happened, with the smallest
+example that shows it. Never paste a real password or hash.
 
-## Sending a pull request
+## Proposing a change
 
-```bash
-git clone https://github.com/sebastienrousseau/hsh.git
-cd hsh
-make ci   # fmt, clippy, tests and docs, as CI runs them
-```
+1. Open an issue first for anything larger than a fix.
+2. Keep each change focused, with tests that fail without it.
+3. Run the formatter, the linter and the test suite before you push.
 
-- Use Conventional Commits, such as `fix(api): ...` or `feat(cli): ...`, and
-  keep each pull request focused.
-- New behaviour comes with a regression test next to it, under
-  `crates/*/tests/`.
-- Read the repository's API stability document before changing a public
-  item.
-- `rustfmt` and `clippy -D warnings` must pass; an `#[allow(...)]` needs a
-  comment explaining it.
-- `#![forbid(unsafe_code)]` applies to every crate, and `clippy.toml` bans
-  random sources other than the operating system's.
-- Do not skip hooks or CI.
+## Rules for this codebase
 
-The full guide is
-[CONTRIBUTING.md](https://github.com/sebastienrousseau/hsh/blob/main/CONTRIBUTING.md).
-
-## Improving this website
-
-The source of hshlib.com is in the
-[hshlib.github.io repository](https://github.com/sebastienrousseau/hshlib.github.io).
-Report a mistake on the site there, or through the [contact page](/contact/).
+- No `unsafe` code.
+- Randomness comes only from the operating system's generator.
+- Secrets are wiped from memory when they are dropped.
