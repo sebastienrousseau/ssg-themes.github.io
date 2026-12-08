@@ -1,7 +1,7 @@
 ---
-name: "Password Generator Pro"
-short_name: "Password Generator"
-author: "Sebastien Rousseau"
+name: "Your App"
+short_name: "Your App"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
@@ -9,16 +9,16 @@ language: "de-DE"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-title: "Über Password Generator Pro: Funktionen und Lizenz"
-description: "Was Password Generator Pro kann: Bcrypt-Hashes, Kopieren in die Zwischenablage, 26 Sprachen, macOS, Linux und Windows auf drei Architekturen, offene Lizenz."
-keywords: "Password Generator Pro Funktionen, Bcrypt, Lizenz, Rust Desktop-App, Open Source"
+title: "Über Your App: Funktionen und Lizenz"
+description: "Was Your App kann, auf welchen Plattformen die App läuft, wie Sie mitwirken und unter welcher Open-Source-Lizenz sie steht."
+keywords: "Your App Funktionen, Passwort-Generator Lizenz, Passphrase, Desktop-App, Open Source"
 eyebrow: "Über"
-headline: "Über Password Generator Pro"
-lead: "Ein Desktop-Passwort-Generator in Rust, kostenlos und quelloffen, gepflegt von Sebastien Rousseau."
+headline: "Über Your App"
+lead: "Ein Passwort-Generator für den Desktop, kostenlos und quelloffen, entwickelt von seinen Mitwirkenden."
 lang_code: "DE"
 locale_path: "/de/"
 label_skip: "Zum Hauptinhalt springen"
-label_home: "Password Generator Pro Startseite"
+label_home: "Your App Startseite"
 label_menu: "Menü"
 label_nav: "Hauptnavigation"
 label_langs: "Sprache"
@@ -40,11 +40,11 @@ foot_security: "Sicherheitsrichtlinie"
 foot_site: "Diese Website"
 foot_site_source: "Quellcode der Website"
 foot_sitemap: "Sitemap"
-foot_licence: "Password Generator Pro ist freie Software unter der Apache License 2.0 oder der MIT-Lizenz, nach Ihrer Wahl."
+foot_licence: "Your App ist freie Software unter der MIT-Lizenz."
 foot_built: "Erstellt mit"
-cta_primary: "Von GitHub herunterladen"
+cta_primary: "Herunterladen"
 cta_secondary: "Über die App"
-cta_source: "Quellcode auf GitHub"
+cta_source: "Quellcode ansehen"
 cta_home: "Zur Startseite"
 platforms_label: "Läuft auf"
 nav_about: "true"
@@ -56,57 +56,67 @@ alt_es: "/es/about/"
 es_current: ""
 alt_fr: "/fr/about/"
 fr_current: ""
+brand_name: "Your App"
+brand_word: "Your"
+brand_word_accent: " App"
+software_name: "Your App"
+software_os: "macOS, Linux, Windows"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-app/source/"
+download_url: "https://example.com/your-app/download/"
+issues_url: "https://example.com/your-app/issues/"
+contributing_url: "https://example.com/your-app/contributing/"
+security_url: "https://example.com/your-app/security/"
+site_repo_url: "https://example.com/your-app/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+software_description: "Ein Passwort-Generator für macOS, Linux und Windows: starke, einzigartige Zufallspasswörter und Passphrasen, erzeugt auf Ihrem Gerät."
 ---
 ## Was macht die App?
 
-Password Generator Pro erzeugt für Sie ein starkes, einzigartiges und
-zufälliges Passwort. Sie legen Länge und Komplexität fest, etwa die
-Anzahl der Wörter und ein Trennzeichen, und die App erzeugt ein Passwort
-nach diesen Vorgaben. Sie kann außerdem einen Bcrypt-Hash des Passworts
-erzeugen.
+Your App erzeugt ein starkes, einzigartiges und zufälliges Passwort für
+Sie. Sie legen die Länge und die Zeichenarten fest oder lassen eine
+Passphrase aus mehreren Wörtern mit einem Trennzeichen erstellen, und die
+App erzeugt sie auf Ihrem Gerät.
 
 ## Welche Plattformen werden unterstützt?
 
-macOS, Linux und Windows, auf x86_64, arm64 und armv7. Die App ist
-außerdem als Docker-Image erhältlich.
+macOS, Linux und Windows.
 
 ## Was sind die wichtigsten Funktionen?
 
-- **In Rust geschrieben**, einer Sprache für leistungsfähige,
-  zuverlässige und sichere Systeme.
-- **Intelligente Passworterzeugung**: ein intelligenter Algorithmus
-  verbessert die Stärke Ihrer Passwörter.
-- **Eine einfache, intuitive Oberfläche** zum Erzeugen starker
-  Passwörter.
-- **Bcrypt-Hashes** Ihrer Passwörter.
-- **Kopieren in die Zwischenablage** für das Passwort und seinen
-  Bcrypt-Hash.
-- **26 Sprachen**, darunter Deutsch, Englisch, Französisch und Spanisch.
-- **Heller und dunkler Modus**, passend zum Erscheinungsbild Ihres
-  Systems.
-- **Eigene Passwörter**: Wählen Sie die Länge und die Zeichenarten.
+- **Zufallspasswörter** in der gewünschten Länge, mit Buchstaben, Ziffern
+  und Sonderzeichen nach Wahl.
+- **Passphrasen** aus einer Wortliste im Diceware-Stil, leichter zu
+  tippen und zu merken.
+- **Eine Stärkeschätzung** für jedes erzeugte Passwort.
+- **In die Zwischenablage kopieren** mit einem Klick.
+- **Vier Sprachen**: Deutsch, Englisch, Französisch und Spanisch.
+- **Heller und dunkler Modus**, passend zu Ihrem System.
 
 ## Wie wird versioniert?
 
-Password Generator Pro folgt der
-[semantischen Versionierung](https://semver.org/lang/de/). Die
-[Release-Seite](https://github.com/sebastienrousseau/password-generator-pro/releases) auf GitHub dient als Änderungsprotokoll.
+Your App folgt der semantischen Versionierung. Die
+[Download-Seite](https://example.com/your-app/download/) listet jede
+Version und ihre Änderungen.
 
 ## Wie kann ich mitwirken?
 
-[Melden Sie Fehler und wünschen Sie Funktionen](https://github.com/sebastienrousseau/password-generator-pro/issues) auf GitHub,
-und lesen Sie die [Richtlinien zum Mitwirken](https://github.com/sebastienrousseau/password-generator-pro/blob/main/.github/CONTRIBUTING.md), bevor Sie
-einen Pull Request öffnen. Das Projekt folgt einem
-[Verhaltenskodex](https://github.com/sebastienrousseau/password-generator-pro/blob/main/.github/CODE-OF-CONDUCT.md).
+[Melden Sie Fehler oder wünschen Sie Funktionen](https://example.com/your-app/issues/)
+und lesen Sie den [Leitfaden für Mitwirkende](https://example.com/your-app/contributing/),
+bevor Sie eine Änderung vorschlagen.
 
 ## Unter welcher Lizenz steht die App?
 
-Password Generator Pro steht unter der [MIT-Lizenz](https://github.com/sebastienrousseau/password-generator-pro/blob/main/LICENSE-MIT) und der
-[Apache License, Version 2.0](https://github.com/sebastienrousseau/password-generator-pro/blob/main/LICENSE-APACHE).
+Your App ist freie Software unter der MIT-Lizenz.
 
-## Wer entwickelt sie?
+## Wer entwickelt die App?
 
-Password Generator Pro wird von
-[Sebastien Rousseau](https://sebastienrousseau.com/) gepflegt. Die App
-begann als Fork von [Password Generator](https://github.com/a-poor/password-generator) von Austin Poor und
-wurde seitdem neu geschrieben.
+Your App wird von ihren Mitwirkenden entwickelt. Schreiben Sie an
+[hello@example.com](mailto:hello@example.com).

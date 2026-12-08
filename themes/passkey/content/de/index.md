@@ -1,7 +1,7 @@
 ---
-name: "Password Generator Pro"
-short_name: "Password Generator"
-author: "Sebastien Rousseau"
+name: "Your App"
+short_name: "Your App"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "index"
@@ -9,27 +9,27 @@ language: "de-DE"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-title: "Password Generator Pro: starke Passwörter am Desktop"
-description: "Password Generator Pro ist eine kostenlose Open-Source-Desktop-App für macOS, Linux und Windows, die starke, einzigartige Zufallspasswörter erzeugt."
-keywords: "Passwort-Generator, sicheres Passwort, Zufallspasswort, Desktop-App, macOS, Linux, Windows, Rust, Open Source"
+title: "Your App: starke Passwörter am Desktop"
+description: "Your App ist eine kostenlose Open-Source-Desktop-App für macOS, Linux und Windows, die starke, einzigartige Zufallspasswörter auf Ihrem Gerät erzeugt."
+keywords: "Passwort-Generator, sicheres Passwort, Zufallspasswort, Passphrase, Desktop-App, Open Source"
 eyebrow: "Kostenlose Open-Source-Desktop-App"
 headline: "Ein schneller, einfacher und sicherer Passwort-Generator"
-lead: "Password Generator Pro erzeugt starke, einzigartige und zufällige Passwörter auf Ihrem Computer. Kostenlos und quelloffen, ohne Werbung, ohne Tracking und ohne Datensammlung."
-features_eyebrow: "Warum Password Generator Pro"
+lead: "Your App erzeugt starke, einzigartige und zufällige Passwörter auf Ihrem Computer, ohne Werbung, ohne Tracking und ohne Datensammlung."
+features_eyebrow: "Warum Your App"
 features_title: "Starke Passwörter ohne Rätselraten"
-features_lead: "Ein starkes, einzigartiges Passwort selbst zu erfinden ist schwer. Password Generator Pro übernimmt das für Sie."
+features_lead: "Ein starkes, einzigartiges Passwort selbst zu erfinden ist schwer. Your App übernimmt das für Sie."
 feature_one_title: "Eine App, der Sie vertrauen können"
 feature_one_text: "Kostenlos und quelloffen. Läuft unter macOS, Windows und Linux, ohne Werbung, ohne Tracking und ohne Datensammlung."
 feature_two_title: "Sicher durch Design"
 feature_two_text: "Passwörter werden auf Ihrem Gerät erzeugt. Es werden niemals Daten in die Cloud gesendet."
 feature_three_title: "Intelligente Passworterzeugung"
-feature_three_text: "Ein intelligenter Algorithmus verbessert die Stärke und Zufälligkeit Ihrer Passwörter."
+feature_three_text: "Jedes Passwort stammt aus der sicheren Zufallsquelle Ihres Betriebssystems und ist daher für andere schwer zu erraten."
 feature_four_title: "Einfach anpassbar"
 feature_four_text: "Wählen Sie die Länge Ihrer Passwörter und die Zeichenarten, die sie enthalten."
 lang_code: "DE"
 locale_path: "/de/"
 label_skip: "Zum Hauptinhalt springen"
-label_home: "Password Generator Pro Startseite"
+label_home: "Your App Startseite"
 label_menu: "Menü"
 label_nav: "Hauptnavigation"
 label_langs: "Sprache"
@@ -51,11 +51,11 @@ foot_security: "Sicherheitsrichtlinie"
 foot_site: "Diese Website"
 foot_site_source: "Quellcode der Website"
 foot_sitemap: "Sitemap"
-foot_licence: "Password Generator Pro ist freie Software unter der Apache License 2.0 oder der MIT-Lizenz, nach Ihrer Wahl."
+foot_licence: "Your App ist freie Software unter der MIT-Lizenz."
 foot_built: "Erstellt mit"
-cta_primary: "Von GitHub herunterladen"
+cta_primary: "Herunterladen"
 cta_secondary: "Über die App"
-cta_source: "Quellcode auf GitHub"
+cta_source: "Quellcode ansehen"
 cta_home: "Zur Startseite"
 platforms_label: "Läuft auf"
 nav_home: "true"
@@ -67,19 +67,41 @@ alt_es: "/es/"
 es_current: ""
 alt_fr: "/fr/"
 fr_current: ""
+brand_name: "Your App"
+brand_word: "Your"
+brand_word_accent: " App"
+software_name: "Your App"
+software_os: "macOS, Linux, Windows"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-app/source/"
+download_url: "https://example.com/your-app/download/"
+issues_url: "https://example.com/your-app/issues/"
+contributing_url: "https://example.com/your-app/contributing/"
+security_url: "https://example.com/your-app/security/"
+site_repo_url: "https://example.com/your-app/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+software_description: "Ein Passwort-Generator für macOS, Linux und Windows: starke, einzigartige Zufallspasswörter und Passphrasen, erzeugt auf Ihrem Gerät."
+hero_image_url: "https://cloudcdn.pro/stocks/images/digital-nodes-640.webp"
+hero_image_width: "640"
+hero_image_height: "359"
+hero_image_alt: "Leuchtende Punkte, durch feine Linien verbunden, vor dunklem Hintergrund."
 ---
-## Was ist Password Generator Pro?
+## Was ist Your App?
 
-Password Generator Pro ist eine Desktop-Anwendung, die für Sie ein
-starkes, einzigartiges und zufälliges Passwort erzeugt. Selbst ein
-sicheres Passwort zu erfinden ist schwierig; die App sorgt dafür, dass
-jedes Passwort einzigartig und für andere schwer zu erraten ist. Sie
-wählen Länge und Komplexität, etwa die Anzahl der Wörter und ein
-Trennzeichen, und schützen mit dem Ergebnis Ihre Online-Konten.
+Your App ist eine Desktop-Anwendung, die ein starkes, einzigartiges und
+zufälliges Passwort für Sie erzeugt. Sie wählen die Länge und die
+Zeichenarten oder lassen eine Passphrase aus mehreren Wörtern mit einem
+Trennzeichen erstellen und schützen damit Ihre Online-Konten.
 
 ## Wo bekomme ich die App?
 
-Jede Version wird auf der
-[Release-Seite von Password Generator Pro](https://github.com/sebastienrousseau/password-generator-pro/releases) auf GitHub
-veröffentlicht. Der Quellcode liegt auf [GitHub](https://github.com/sebastienrousseau/password-generator-pro), unter der Apache
-License 2.0 oder der MIT-Lizenz, nach Ihrer Wahl.
+Jede Version steht auf der [Download-Seite](https://example.com/your-app/download/).
+Der [Quellcode](https://example.com/your-app/source/) ist unter der
+MIT-Lizenz verfügbar.

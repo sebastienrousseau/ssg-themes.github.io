@@ -1,4 +1,4 @@
-# Typed front-matter contract for password-generator.pro.
+# Typed front-matter contract for the Passkey theme.
 #
 # ssg validates every page carrying `schema = "page"` against this at
 # compile time, so a page missing one of the fields its layout prints fails

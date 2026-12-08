@@ -1,7 +1,7 @@
 ---
-name: "Password Generator Pro"
-short_name: "Password Generator"
-author: "Sebastien Rousseau"
+name: "Your App"
+short_name: "Your App"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "index"
@@ -9,27 +9,27 @@ language: "es-ES"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-title: "Password Generator Pro: contraseñas seguras en tu escritorio"
-description: "Password Generator Pro es una app de escritorio gratuita y de código abierto para macOS, Linux y Windows que crea contraseñas seguras, únicas y aleatorias."
-keywords: "generador de contraseñas, contraseña segura, contraseña aleatoria, app de escritorio, macOS, Linux, Windows, Rust, código abierto"
-eyebrow: "App de escritorio gratuita y de código abierto"
+title: "Your App: contraseñas seguras en tu escritorio"
+description: "Your App es una aplicación de escritorio gratuita y de código abierto para macOS, Linux y Windows que crea contraseñas fuertes, únicas y aleatorias en tu dispositivo."
+keywords: "generador de contraseñas, contraseña segura, contraseña aleatoria, frase de paso, aplicación de escritorio, código abierto"
+eyebrow: "Aplicación de escritorio gratuita y de código abierto"
 headline: "Un generador de contraseñas rápido, sencillo y seguro"
-lead: "Password Generator Pro crea contraseñas seguras, únicas y aleatorias en tu ordenador. Gratuita y de código abierto, sin anuncios, sin rastreo y sin recopilar datos."
-features_eyebrow: "Por qué Password Generator Pro"
+lead: "Your App crea contraseñas fuertes, únicas y aleatorias en tu ordenador, sin anuncios, sin rastreo y sin recopilar datos."
+features_eyebrow: "Por qué Your App"
 features_title: "Contraseñas seguras sin adivinanzas"
-features_lead: "Inventar una contraseña segura y única es difícil. Password Generator Pro lo hace por ti."
+features_lead: "Inventar tú mismo una contraseña fuerte y única es difícil. Your App lo hace por ti."
 feature_one_title: "Una app en la que puedes confiar"
 feature_one_text: "Gratuita y de código abierto. Funciona en macOS, Windows y Linux, sin anuncios, sin rastreo y sin recopilar datos."
 feature_two_title: "Segura desde el diseño"
 feature_two_text: "Las contraseñas se generan en tu dispositivo. Nunca se envía ningún dato a la nube."
 feature_three_title: "Generación inteligente de contraseñas"
-feature_three_text: "Un algoritmo inteligente mejora la solidez y la aleatoriedad de tus contraseñas."
+feature_three_text: "Cada contraseña sale de la fuente aleatoria segura de tu sistema operativo, por lo que es difícil de adivinar."
 feature_four_title: "Fácil de personalizar"
 feature_four_text: "Elige la longitud de tus contraseñas y los tipos de caracteres que incluyen."
 lang_code: "ES"
 locale_path: "/es/"
 label_skip: "Saltar al contenido principal"
-label_home: "Inicio de Password Generator Pro"
+label_home: "Inicio de Your App"
 label_menu: "Menú"
 label_nav: "Principal"
 label_langs: "Idioma"
@@ -51,11 +51,11 @@ foot_security: "Política de seguridad"
 foot_site: "Este sitio"
 foot_site_source: "Código del sitio"
 foot_sitemap: "Mapa del sitio"
-foot_licence: "Password Generator Pro es software libre bajo la Apache License 2.0 o la licencia MIT, a su elección."
+foot_licence: "Your App es software libre bajo la licencia MIT."
 foot_built: "Hecho con"
-cta_primary: "Descargar desde GitHub"
+cta_primary: "Descargar"
 cta_secondary: "Acerca de la app"
-cta_source: "Código en GitHub"
+cta_source: "Ver el código fuente"
 cta_home: "Ir a la página de inicio"
 platforms_label: "Funciona en"
 nav_home: "true"
@@ -67,19 +67,41 @@ alt_es: "/es/"
 es_current: " aria-current=\"true\""
 alt_fr: "/fr/"
 fr_current: ""
+brand_name: "Your App"
+brand_word: "Your"
+brand_word_accent: " App"
+software_name: "Your App"
+software_os: "macOS, Linux, Windows"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-app/source/"
+download_url: "https://example.com/your-app/download/"
+issues_url: "https://example.com/your-app/issues/"
+contributing_url: "https://example.com/your-app/contributing/"
+security_url: "https://example.com/your-app/security/"
+site_repo_url: "https://example.com/your-app/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+software_description: "Un generador de contraseñas de escritorio para macOS, Linux y Windows: contraseñas y frases de paso fuertes, únicas y aleatorias, creadas en tu dispositivo."
+hero_image_url: "https://cloudcdn.pro/stocks/images/digital-nodes-640.webp"
+hero_image_width: "640"
+hero_image_height: "359"
+hero_image_alt: "Puntos luminosos unidos por líneas finas sobre un fondo oscuro."
 ---
-## ¿Qué es Password Generator Pro?
+## ¿Qué es Your App?
 
-Password Generator Pro es una aplicación de escritorio que crea para ti
-una contraseña segura, única y aleatoria. Inventar una contraseña segura
-por tu cuenta es difícil; la app se asegura de que cada una sea única y
-difícil de adivinar. Tú eliges la longitud y la complejidad, como el
-número de palabras y un separador, y usas el resultado para proteger tus
-cuentas en línea.
+Your App es una aplicación de escritorio que crea por ti una
+contraseña fuerte, única y aleatoria. Tú eliges la longitud y los tipos
+de caracteres, o pides una frase de paso de varias palabras con un
+separador, y la usas para proteger tus cuentas en línea.
 
 ## ¿Dónde puedo conseguirla?
 
-Cada versión se publica en la
-[página de versiones de Password Generator Pro](https://github.com/sebastienrousseau/password-generator-pro/releases) en GitHub. El
-código fuente está en [GitHub](https://github.com/sebastienrousseau/password-generator-pro), bajo la Apache License 2.0 o la
-licencia MIT, a tu elección.
+Cada versión se publica en la [página de descargas](https://example.com/your-app/download/).
+El [código fuente](https://example.com/your-app/source/) está disponible
+bajo la licencia MIT.

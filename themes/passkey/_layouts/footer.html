@@ -6,22 +6,22 @@
         <ul>
           <li><a href="{{locale_path}}#features">{{nav_features_label}}</a></li>
           <li><a href="{{locale_path}}about/">{{nav_about_label}}</a></li>
-          <li><a href="https://github.com/sebastienrousseau/password-generator-pro/releases">{{foot_releases}}</a></li>
+          <li><a href="{{download_url}}">{{foot_releases}}</a></li>
         </ul>
       </div>
       <div>
         <h2>{{foot_project}}</h2>
         <ul>
-          <li><a href="https://github.com/sebastienrousseau/password-generator-pro">{{foot_source}}</a></li>
-          <li><a href="https://github.com/sebastienrousseau/password-generator-pro/issues">{{foot_issues}}</a></li>
-          <li><a href="https://github.com/sebastienrousseau/password-generator-pro/blob/main/.github/CONTRIBUTING.md">{{foot_contributing}}</a></li>
-          <li><a href="https://github.com/sebastienrousseau/password-generator-pro/blob/main/.github/SECURITY.md">{{foot_security}}</a></li>
+          <li><a href="{{repo_url}}">{{foot_source}}</a></li>
+          <li><a href="{{issues_url}}">{{foot_issues}}</a></li>
+          <li><a href="{{contributing_url}}">{{foot_contributing}}</a></li>
+          <li><a href="{{security_url}}">{{foot_security}}</a></li>
         </ul>
       </div>
       <div>
         <h2>{{foot_site}}</h2>
         <ul>
-          <li><a href="https://github.com/sebastienrousseau/password-generator.github.io">{{foot_site_source}}</a></li>
+          <li><a href="{{site_repo_url}}">{{foot_site_source}}</a></li>
           <li><a href="{{site_path}}llms.txt">llms.txt</a></li>
           <li><a href="{{site_path}}sitemap.xml">{{foot_sitemap}}</a></li>
         </ul>
@@ -30,7 +30,7 @@
 
     <div class="footer-bottom">
       <p class="footer-note">
-        © 2022-2026 <a href="https://sebastienrousseau.com/" rel="author">Sebastien Rousseau</a>.
+        © {{copyright_years}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>.
         {{foot_licence}}
       </p>
       <p class="footer-credit">{{foot_built}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> &amp; <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>

@@ -1,8 +1,8 @@
-# Site theme of password-generator.pro, extracted from the site's own
-# _layouts/ and _posts/. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "Password Generator Pro"
-site_title = "Password Generator Pro: strong passwords on your desktop"
-site_description = "Password Generator Pro is a free, open-source desktop app for macOS, Linux and Windows that creates strong, unique and random passwords on your device."
+# Sample configuration of the Passkey theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your App"
+site_title = "Your App: strong passwords on your desktop"
+site_description = "Your App is a free, open-source desktop app for macOS, Linux and Windows that creates strong, unique and random passwords on your device."
 base_url = "https://example.com"
 language = "en-GB"
 

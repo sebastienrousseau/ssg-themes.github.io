@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
-// Retires the service worker the previous (VuePress) site registered at
+// Retires a service worker that an earlier build of the site registered at
 // /service-worker.js. A returning visitor's browser fetches this file on
 // its next update check; it then deletes every cache the old worker
 // kept, unregisters itself and reloads open pages, so they show the

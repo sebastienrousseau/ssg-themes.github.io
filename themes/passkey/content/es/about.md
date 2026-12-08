@@ -1,7 +1,7 @@
 ---
-name: "Password Generator Pro"
-short_name: "Password Generator"
-author: "Sebastien Rousseau"
+name: "Your App"
+short_name: "Your App"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
@@ -9,16 +9,16 @@ language: "es-ES"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-title: "Acerca de Password Generator Pro: funciones y licencia"
-description: "Qué hace Password Generator Pro: hashes Bcrypt, copia al portapapeles, 26 idiomas, macOS, Linux y Windows en tres arquitecturas, y su licencia abierta."
-keywords: "funciones de Password Generator Pro, Bcrypt, licencia, app de escritorio en Rust, código abierto"
+title: "Acerca de Your App: funciones y licencia"
+description: "Qué hace Your App, en qué plataformas funciona, cómo contribuir y cuál es su licencia de código abierto."
+keywords: "funciones de Your App, licencia del generador de contraseñas, frase de paso, aplicación de escritorio, código abierto"
 eyebrow: "Acerca de"
-headline: "Acerca de Password Generator Pro"
-lead: "Un generador de contraseñas de escritorio hecho con Rust, gratuito y de código abierto, mantenido por Sebastien Rousseau."
+headline: "Acerca de Your App"
+lead: "Un generador de contraseñas de escritorio, gratuito y de código abierto, hecho por sus colaboradores."
 lang_code: "ES"
 locale_path: "/es/"
 label_skip: "Saltar al contenido principal"
-label_home: "Inicio de Password Generator Pro"
+label_home: "Inicio de Your App"
 label_menu: "Menú"
 label_nav: "Principal"
 label_langs: "Idioma"
@@ -40,11 +40,11 @@ foot_security: "Política de seguridad"
 foot_site: "Este sitio"
 foot_site_source: "Código del sitio"
 foot_sitemap: "Mapa del sitio"
-foot_licence: "Password Generator Pro es software libre bajo la Apache License 2.0 o la licencia MIT, a su elección."
+foot_licence: "Your App es software libre bajo la licencia MIT."
 foot_built: "Hecho con"
-cta_primary: "Descargar desde GitHub"
+cta_primary: "Descargar"
 cta_secondary: "Acerca de la app"
-cta_source: "Código en GitHub"
+cta_source: "Ver el código fuente"
 cta_home: "Ir a la página de inicio"
 platforms_label: "Funciona en"
 nav_about: "true"
@@ -56,54 +56,67 @@ alt_es: "/es/about/"
 es_current: " aria-current=\"true\""
 alt_fr: "/fr/about/"
 fr_current: ""
+brand_name: "Your App"
+brand_word: "Your"
+brand_word_accent: " App"
+software_name: "Your App"
+software_os: "macOS, Linux, Windows"
+license_json: "[\"https://opensource.org/licenses/MIT\"]"
+repo_url: "https://example.com/your-app/source/"
+download_url: "https://example.com/your-app/download/"
+issues_url: "https://example.com/your-app/issues/"
+contributing_url: "https://example.com/your-app/contributing/"
+security_url: "https://example.com/your-app/security/"
+site_repo_url: "https://example.com/your-app/website/"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/maintainers/"
+copyright_years: "2026"
+copyright_holder: "The maintainers"
+copyright_url: "https://example.com/"
+og_image_url: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
+og_image_width: "1200"
+og_image_height: "672"
+software_description: "Un generador de contraseñas de escritorio para macOS, Linux y Windows: contraseñas y frases de paso fuertes, únicas y aleatorias, creadas en tu dispositivo."
 ---
 ## ¿Qué hace?
 
-Password Generator Pro crea para ti una contraseña segura, única y
-aleatoria. Tú fijas la longitud y la complejidad, como el número de
-palabras y un separador, y la app genera una contraseña con esas
-especificaciones. También puede generar un hash Bcrypt de la contraseña.
+Your App crea por ti una contraseña fuerte, única y aleatoria. Tú
+fijas la longitud y los tipos de caracteres, o pides una frase de paso de
+varias palabras unidas por un separador, y la aplicación la genera en tu
+dispositivo.
 
 ## ¿Qué plataformas admite?
 
-macOS, Linux y Windows, en x86_64, arm64 y armv7. También está
-disponible como imagen de Docker.
+macOS, Linux y Windows.
 
 ## ¿Cuáles son sus funciones principales?
 
-- **Hecha con Rust**, un lenguaje adecuado para sistemas rápidos,
-  fiables y seguros.
-- **Generación inteligente**: un algoritmo inteligente mejora la
-  solidez de tus contraseñas.
-- **Una interfaz sencilla e intuitiva** para generar contraseñas
-  seguras.
-- **Hashes Bcrypt** de tus contraseñas.
-- **Copia al portapapeles** de la contraseña y de su hash Bcrypt.
-- **26 idiomas**, entre ellos español, inglés, francés y alemán.
+- **Contraseñas aleatorias** de la longitud que elijas, con letras,
+  cifras y símbolos a tu gusto.
+- **Frases de paso** a partir de una lista de palabras al estilo
+  Diceware, más fáciles de escribir y recordar.
+- **Una estimación de la fortaleza** de cada contraseña.
+- **Copiar al portapapeles** con un clic.
+- **Cuatro idiomas**: alemán, español, francés e inglés.
 - **Modo claro y oscuro**, según el aspecto de tu sistema.
-- **Contraseñas a medida**: elige la longitud y los tipos de
-  caracteres.
 
 ## ¿Cómo se numeran las versiones?
 
-Password Generator Pro sigue el
-[versionado semántico](https://semver.org/lang/es/). La
-[página de versiones](https://github.com/sebastienrousseau/password-generator-pro/releases) en GitHub es su registro de cambios.
+Your App sigue el versionado semántico. La
+[página de descargas](https://example.com/your-app/download/) lista cada
+versión y sus cambios.
 
 ## ¿Cómo puedo contribuir?
 
-[Informa de errores y pide funciones](https://github.com/sebastienrousseau/password-generator-pro/issues) en GitHub, y lee la
-[guía de contribución](https://github.com/sebastienrousseau/password-generator-pro/blob/main/.github/CONTRIBUTING.md) antes de abrir una pull request. El
-proyecto sigue un [código de conducta](https://github.com/sebastienrousseau/password-generator-pro/blob/main/.github/CODE-OF-CONDUCT.md).
+[Informa de errores o pide funciones](https://example.com/your-app/issues/)
+y lee la [guía para colaboradores](https://example.com/your-app/contributing/)
+antes de proponer un cambio.
 
 ## ¿Cuál es la licencia?
 
-Password Generator Pro se distribuye bajo la [licencia MIT](https://github.com/sebastienrousseau/password-generator-pro/blob/main/LICENSE-MIT) y la
-[Apache License, Version 2.0](https://github.com/sebastienrousseau/password-generator-pro/blob/main/LICENSE-APACHE).
+Your App es software libre bajo la licencia MIT.
 
 ## ¿Quién la hace?
 
-Password Generator Pro lo mantiene
-[Sebastien Rousseau](https://sebastienrousseau.com/). Empezó como un fork
-de [Password Generator](https://github.com/a-poor/password-generator), de Austin Poor, y desde entonces se
-ha reescrito.
+Your App la hacen sus colaboradores. Escríbeles a
+[hello@example.com](mailto:hello@example.com).
