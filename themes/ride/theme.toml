@@ -4,7 +4,7 @@
 name = "Ride"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Sports-club theme for cycling and training: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages."
+description = "Sports-club theme for cycling and training: a full-height ride video behind the club crest or wordmark that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/ride/"
 
@@ -12,21 +12,20 @@ demosite = "https://themes.static-site-generator.com/ride/"
 # than the gallery's floor.
 min_version = "0.0.50"
 
-# A first-party site theme: the production layouts of one live site. Its
-# CI flattens this directory at a pinned commit and fails when its
-# _layouts/ differ (see README.md).
+# A site-tier theme: a live site builds from these layouts and keeps its
+# own brand in its own config and front matter (see README.md).
 tier = "site"
-origin = "https://eaglerex.com"
+origin = "https://example.com"
 budget_kb = 20
 transfer_budget_kb = 1024
 allowed_origins = [
-  "eaglerex.com",           # canonical host in JSON-LD and samples
-  "sebastienrousseau.com",  # author and copyright link (AGENTS.md 7.1.2)
+  "example.com",   # sample host and contact address
+  "cloudcdn.pro",  # sample social card image
 ]
 
 tags = ["club","sport","cycling","video","dark-mode","json-ld"]
 features = ["dark-mode","json-ld","wcag-aaa","background-video"]
 
 [[authors]]
-name = "Sebastien Rousseau"
-homepage = "https://sebastienrousseau.com/"
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

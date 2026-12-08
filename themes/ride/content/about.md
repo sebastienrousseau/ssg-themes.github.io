@@ -1,34 +1,41 @@
 ---
-name: "Eagle Rex Cycling Club"
-short_name: "Eagle Rex"
-title: "About the Eagle Rex Cycling Club, London"
-description: "Eagle Rex is a friendly and diverse cycling club, founded in 2021 and based in London, UK, and open to everyone who wants to stay active and keep fit."
-keywords: "eagle rex, cycling club, bicycle clubs, bike club, cycling group, london, uk"
-author: "Sebastien Rousseau"
-date: "2021-06-15"
-news_publication_date: "2021-06-15"
+title: "About the Example Cycling Club"
+description: "A friendly cycling club, open to everyone who wants to stay active, keep fit and enjoy riding with others."
+keywords: "cycling club, bike club, cycling group, group rides"
 layout: "page"
-language: "en-GB"
-schema: "page"
 changefreq: "monthly"
 headline: "About Us"
 subtitle: "Our Story"
-lead: "The Eagle Rex Cycling Club provides effective fitness training methods and workout programs to cyclists of all skill and experience levels."
+lead: "Example Cycling Club offers structured training and friendly group rides for cyclists of every level."
 article: "true"
 banner: "bg-about"
-banner_alt: "A cycling team riding in the beautiful sunshine"
+banner_alt: "A group of cyclists riding into the evening sun"
+name: "Example Cycling Club"
+short_name: "Example CC"
+author: "SSG Theme Suite"
+date: "2026-01-05"
+news_publication_date: "2026-01-05"
+language: "en-GB"
+schema: "page"
+brand_name: "Example Cycling Club"
+brand_alt_name: "Example CC"
+brand_slogan: "Ride together"
+brand_mark: "ECC"
+social_image: "https://cloudcdn.pro/stocks/images/nature-1200.webp"
+social_image_width: "1200"
+social_image_height: "675"
+social_image_alt: "Yellow wildflowers in soft green light"
+footer_note: "Sample content for a fictional cycling club. MIT licensed."
 ---
 
-## Hello and welcome to the Eagle Rex Cycling Club
+## Hello and welcome to the club
 
-Eagle Rex is a friendly and diverse cycling club, founded in 2021 and based in London, UK.
+Example Cycling Club is a friendly and diverse club for riders of every age and ability.
 
-The club is open to everyone who wants to gradually return to regular exercise, stay active, keep fit, support their own health, well-being and remain in good shape.
+The club is open to everyone who wants to return to regular exercise, stay active, keep fit and look after their health and well-being.
 
-Whether it's road cycling, indoor cycling, mountain biking, BMX, cyclocross, tandem cycling, track there are endless options for fun-filled fitness adventures.
+Road cycling, indoor training, gravel, mountain biking or track: there are endless ways to enjoy riding.
 
-We offer a wide range of rides, including numerous weekly club rides, training rides, club open events, and cycling trips.
+We offer weekly club rides, training rides, open events and cycling trips.
 
-Our aim is to inspire you to help achieve your goals, whatever they might be.
-
-Please ensure to give a Ride On to our fellow Zwifters to cheer them on and use our tag [EAGLEREX] after your name.
+Our aim is to help you reach your goals, whatever they might be. Write to [hello@example.com](mailto:hello@example.com) to join a ride.

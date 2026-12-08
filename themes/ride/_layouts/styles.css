@@ -1,12 +1,12 @@
 /*!
- * eaglerex.com: site stylesheet.
+ * Ride: site stylesheet.
  *
- * The look of the Jekyll site this replaces (Skeletonic 1.0.6 on a system
- * sans-serif): a full-height video hero with the white crest, centred
- * cards on a soft grey gradient, uppercase primary buttons and a centred
- * footer. Only the rules the pages use are kept, as design tokens, so
- * light, dark and system modes are real modes and every token pair is
- * gated at WCAG AAA by the gallery (scripts/contrast.py).
+ * A cycling club look on a system sans-serif: a full-height video hero
+ * with the club crest or wordmark, centred cards on a soft grey
+ * gradient, uppercase primary buttons and a centred footer. Only the
+ * rules the pages use are kept, as design tokens, so light, dark and
+ * system modes are real modes and every token pair is gated at WCAG AAA
+ * by the gallery (scripts/contrast.py).
  *
  * Layers keep specificity flat so a later rule never needs !important.
  */
@@ -276,6 +276,19 @@
   .brand img {
     width: 100%;
     height: auto;
+  }
+
+  /* Text wordmark for a site without a crest image (front matter
+     `brand_mark`): a 44px-tall target that inherits the text colour. */
+  .brand .wordmark {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 2.75rem;
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.1;
   }
 
   .brand figcaption {

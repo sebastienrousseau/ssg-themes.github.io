@@ -7,12 +7,19 @@
        data, so the still frame (the poster) is all a first view
        downloads. The source is markup, never copied from the DOM by
        script. -->
-  <video class="hero-video" muted loop playsinline preload="none" width="960" height="540" poster="{{site_path}}assets/videos/background-poster.webp" aria-hidden="true" tabindex="-1"><source src="{{site_path}}assets/videos/background-960.mp4" type="video/mp4" /></video>
+  {{#if video_src}}
+  <video class="hero-video" muted loop playsinline preload="none" width="960" height="540" poster="{{site_path}}{{video_poster}}" aria-hidden="true" tabindex="-1"><source src="{{site_path}}{{video_src}}" type="video/mp4" /></video>
+  {{/if}}
   <figure class="brand">
-    <a href="{{site_path}}" rel="home" aria-label="Eagle Rex Cycling Club home">
-      <img src="{{site_path}}assets/images/logo-white.min.svg" alt="" aria-hidden="true" width="416" height="515" />
+    <a href="{{site_path}}" rel="home" aria-label="{{brand_name}} home">
+      {{#if logo_on_dark}}
+      <img src="{{site_path}}{{logo_on_dark}}" alt="" aria-hidden="true" width="{{logo_width}}" height="{{logo_height}}" />
+      {{/if}}
+      {{#if brand_mark}}
+      <span class="wordmark" aria-hidden="true">{{brand_mark}}</span>
+      {{/if}}
     </a>
-    <figcaption>Eagle Rex Cycling Club</figcaption>
+    <figcaption>{{brand_name}}</figcaption>
   </figure>
   <h1 id="hero-title">{{headline}}</h1>
   <p class="subtitle"><em>{{subtitle}}</em></p>
@@ -23,43 +30,6 @@
 </section>
 
 <div class="container">
-  <section id="section" class="cards" aria-label="The club">
-    <div class="card">
-      <h2>Training Plans</h2>
-      <p>Combine elements of CrossFit and Strength Training to build on your strengths, target weaknesses and achieve peak performance.</p>
-      <a class="button" href="{{site_path}}training-plans/">Access our training plans</a>
-    </div>
-
-    <div class="card">
-      <h2>Workout Routines</h2>
-      <p>Get access to all the Eagle Rex cycling workout routines.<br />Break through your current limits at your own pace with our proven method.</p>
-      <a class="button" href="{{site_path}}workout-routines/">Access our workout routines</a>
-    </div>
-
-    <div class="card">
-      <h2>Free Zwift Resources</h2>
-      <p>Reach Your Physique Goals and Achieve Peak Performance.</p>
-    </div>
-
-    <div class="card">
-      <h2>About Us</h2>
-      <p>A little bit about who we are, and what we try to be.</p>
-      <a class="button" href="{{site_path}}about/">More about the club</a>
-    </div>
-
-    <!-- The old site's button here linked to its own home page, not to
-         Facebook; the card keeps its text until the group address is
-         confirmed. -->
-    <div class="card">
-      <h2>Facebook</h2>
-      <p>Our main Facebook group for questions, support and just sharing Eagle Rex love</p>
-    </div>
-
-    <div class="card">
-      <h2>Strava</h2>
-      <p>This is the page where herdlings strut their stuff</p>
-      <a class="button" href="https://www.strava.com/clubs/eaglerex">Join us on Strava</a>
-    </div>
-  </section>
+  {{!content}}
 </div>
 {{/block}}

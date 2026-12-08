@@ -1,26 +1,39 @@
 ---
-name: "Eagle Rex Cycling Club"
-short_name: "Eagle Rex"
-title: "Cycling Training Plans | Eagle Rex Cycling Club"
-description: "Eagle Rex training plans combine cycling training sessions, strength and conditioning exercises and high-intensity CrossFit workouts to build endurance."
-keywords: "eagle rex, cycling club, cycling training sessions, strength and conditioning exercises, crossfit workouts, cardiorespiratory endurance"
-author: "Sebastien Rousseau"
-date: "2021-06-15"
-news_publication_date: "2021-06-15"
+title: "Cycling Training Plans | Example Cycling Club"
+description: "Training plans that combine cycling sessions, strength and conditioning exercises and interval workouts to build endurance."
+keywords: "cycling club, cycling training sessions, strength and conditioning, interval workouts, endurance"
 layout: "page"
-language: "en-GB"
-schema: "page"
 changefreq: "monthly"
 headline: "Training Plans"
-subtitle: "Structured Cycling Training Plans for various experience levels"
-lead: "The Eagle Rex Cycling Club provides effective fitness training methods and workout programs to cyclists of all skill and experience levels."
+subtitle: "Structured cycling training plans for every experience level"
+lead: "Example Cycling Club offers structured training and friendly group rides for cyclists of every level."
 article: "true"
 banner: "bg-training"
-banner_alt: "A male cyclist riding along a road in sunshine"
+banner_alt: "A cyclist riding along a road in the sunshine"
+name: "Example Cycling Club"
+short_name: "Example CC"
+author: "SSG Theme Suite"
+date: "2026-01-05"
+news_publication_date: "2026-01-05"
+language: "en-GB"
+schema: "page"
+brand_name: "Example Cycling Club"
+brand_alt_name: "Example CC"
+brand_slogan: "Ride together"
+brand_mark: "ECC"
+social_image: "https://cloudcdn.pro/stocks/images/nature-1200.webp"
+social_image_width: "1200"
+social_image_height: "675"
+social_image_alt: "Yellow wildflowers in soft green light"
+footer_note: "Sample content for a fictional cycling club. MIT licensed."
 ---
 
-## Eagle Rex Cycling Club Online Programs
+## Online Programs
 
-### Find a World-Class Program That Suits Your Needs
+### Find a program that suits your needs
 
-We have designed our program to enhance your fitness competency, strengthen your cardiorespiratory endurance using a combination of cycling training sessions, strength and conditioning exercises combined with high-intensity CrossFit workouts.
+Each plan builds fitness and cardiorespiratory endurance with a mix of cycling sessions, strength and conditioning exercises and short, high-intensity intervals.
+
+- **Foundation:** four weeks of steady endurance rides for new riders.
+- **Build:** eight weeks of tempo and threshold work.
+- **Peak:** short, sharp sessions before an event.

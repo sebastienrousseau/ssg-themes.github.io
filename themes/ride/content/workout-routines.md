@@ -1,24 +1,37 @@
 ---
-name: "Eagle Rex Cycling Club"
-short_name: "Eagle Rex"
-title: "Cycling Workout Routines | Eagle Rex Cycling Club"
-description: "Eagle Rex cycling workout routines, tailored for different fitness levels: workouts put together by our cyclist expert to use whenever you like."
-keywords: "eagle rex, cycling club, workout routines, zwift workouts"
-author: "Sebastien Rousseau"
-date: "2021-06-15"
-news_publication_date: "2021-06-15"
+title: "Cycling Workout Routines | Example Cycling Club"
+description: "Cycling workout routines for different fitness levels, ready to use indoors or outdoors whenever you like."
+keywords: "cycling club, workout routines, indoor cycling, interval training"
 layout: "page"
-language: "en-GB"
-schema: "page"
 changefreq: "monthly"
 headline: "Workout Routines"
-subtitle: "Tailored for Different Fitness Level"
-lead: "The Eagle Rex Cycling Club provides effective fitness training methods and workout programs to cyclists of all skill and experience levels."
+subtitle: "Cycling workouts for every fitness level"
+lead: "Example Cycling Club offers structured training and friendly group rides for cyclists of every level."
 article: "true"
 banner: "bg-workouts"
-banner_alt: "A male cyclist riding along a road in the countryside"
+banner_alt: "A cyclist riding along a road in the countryside"
+name: "Example Cycling Club"
+short_name: "Example CC"
+author: "SSG Theme Suite"
+date: "2026-01-05"
+news_publication_date: "2026-01-05"
+language: "en-GB"
+schema: "page"
+brand_name: "Example Cycling Club"
+brand_alt_name: "Example CC"
+brand_slogan: "Ride together"
+brand_mark: "ECC"
+social_image: "https://cloudcdn.pro/stocks/images/nature-1200.webp"
+social_image_width: "1200"
+social_image_height: "675"
+social_image_alt: "Yellow wildflowers in soft green light"
+footer_note: "Sample content for a fictional cycling club. MIT licensed."
 ---
 
-## Eagle Rex Cycling Workouts
+## Cycling Workouts
 
-Our cyclist expert has put together workouts that you can download and use whenever you like.
+Our coaches have put together workouts that you can use whenever you like.
+
+- **Recovery spin:** 30 minutes at an easy pace.
+- **Sweet spot:** three blocks of 10 minutes just below threshold.
+- **Sprints:** eight 20-second efforts with full recovery.

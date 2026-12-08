@@ -1,8 +1,8 @@
-# Site theme of eaglerex.com, ported from the site's Jekyll layouts and
+# Ride: a site-tier theme for a cycling and training club, with sample
 # pages. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "Eagle Rex Cycling Club"
-site_title = "Eagle Rex Cycling Club: Dare to Soar"
-site_description = "The Eagle Rex Cycling Club provides effective fitness training methods and workout programs to cyclists of all skill and experience levels."
+site_name = "Example Cycling Club"
+site_title = "Example Cycling Club: Ride together"
+site_description = "Example Cycling Club offers structured training and friendly group rides for cyclists of every level."
 base_url = "https://example.com"
 language = "en-GB"
 

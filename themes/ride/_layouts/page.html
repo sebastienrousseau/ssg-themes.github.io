@@ -2,11 +2,18 @@
 {{#block "main"}}
 <div class="container masthead">
   <figure class="brand">
-    <a href="{{site_path}}" rel="home" aria-label="Eagle Rex Cycling Club home">
-      <img class="logo-on-light" src="{{site_path}}assets/images/logo-black.min.svg" alt="" aria-hidden="true" width="416" height="515" />
-      <img class="logo-on-dark" src="{{site_path}}assets/images/logo-white.min.svg" alt="" aria-hidden="true" width="416" height="515" />
+    <a href="{{site_path}}" rel="home" aria-label="{{brand_name}} home">
+      {{#if logo_on_light}}
+      <img class="logo-on-light" src="{{site_path}}{{logo_on_light}}" alt="" aria-hidden="true" width="{{logo_width}}" height="{{logo_height}}" />
+      {{/if}}
+      {{#if logo_on_dark}}
+      <img class="logo-on-dark" src="{{site_path}}{{logo_on_dark}}" alt="" aria-hidden="true" width="{{logo_width}}" height="{{logo_height}}" />
+      {{/if}}
+      {{#if brand_mark}}
+      <span class="wordmark" aria-hidden="true">{{brand_mark}}</span>
+      {{/if}}
     </a>
-    <figcaption>Eagle Rex Cycling Club</figcaption>
+    <figcaption>{{brand_name}}</figcaption>
   </figure>
   <h1>{{headline}}</h1>
   <p class="subtitle"><em>{{subtitle}}</em></p>
