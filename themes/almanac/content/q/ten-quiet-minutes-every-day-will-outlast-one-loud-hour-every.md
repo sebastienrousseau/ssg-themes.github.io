@@ -30,7 +30,7 @@ foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-2"
 social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
+banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
 ---
 
 > # Ten quiet minutes every day will outlast one loud hour every month.

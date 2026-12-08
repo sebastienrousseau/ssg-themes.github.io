@@ -30,7 +30,7 @@ foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-0"
 social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
+banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
 ---
 
 > # Begin with the smallest useful task. Momentum is easier to keep than to find.

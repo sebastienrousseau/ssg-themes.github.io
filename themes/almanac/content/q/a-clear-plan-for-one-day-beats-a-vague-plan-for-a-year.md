@@ -30,7 +30,7 @@ foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-1"
 social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
+banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
 ---
 
 > # A clear plan for one day beats a vague plan for a year.
