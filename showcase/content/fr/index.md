@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante-six thèmes contrôlés pour Static Site Generator"
-description: "Quarante-six thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline"
+title: "SSG Themes: quarante-sept thèmes contrôlés pour Static Site Generator"
+description: "Quarante-sept thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante-six thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante-six thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Quarante-sept thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Quarante-sept thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -972,6 +972,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../pipeline/images/card.webp" srcset="../pipeline/images/card.webp 640w, ../pipeline/images/tn.webp 900w, ../pipeline/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Pipeline." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="scaffold">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Scaffold</h3>
+          <p class="tile-subhead">Un site de documentation pour un framework CSS en plusieurs langues : une barre supérieure translucide, des titres centrés sur une carte de contenu et un formulaire de contact. Chaque élément de marque et chaque libellé vient du front matter, pour toutes les langues, y compris de droite à gauche.</p>
+          <p class="tile-callout">7 gabarits · Accueil, pages, contact, remerciements, hors ligne et 404 en anglais et en français</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../scaffold/fr/" aria-label="Voir la démo : Scaffold">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/scaffold.zip" aria-label="Télécharger .zip : Scaffold" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/scaffold.tar.gz" aria-label="Télécharger .tar.gz : Scaffold" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../scaffold/images/card.webp" srcset="../scaffold/images/card.webp 640w, ../scaffold/images/tn.webp 900w, ../scaffold/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Scaffold." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

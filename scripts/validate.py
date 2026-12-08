@@ -45,6 +45,7 @@ THEMES = (
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
+    "scaffold",
 )
 
 REQUIRED_FILES = (
@@ -135,6 +136,7 @@ ANONYMOUS_THEMES = (
     "enclave", "remit", "journal", "profile", "entropy", "relay",
     "statement", "launch", "digest", "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
+    "scaffold",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",

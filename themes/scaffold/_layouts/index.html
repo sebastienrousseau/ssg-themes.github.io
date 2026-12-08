@@ -1,0 +1,12 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<article class="page page-home">
+  <header class="page-header">
+    {{#if eyebrow}}<p class="eyebrow">{{eyebrow}}</p>{{/if}}
+    <h1>{{#if headline}}{{headline}}{{else}}{{title}}{{/if}}</h1>
+    {{#if lead}}<p class="lead">{{lead}}</p>{{/if}}
+  </header>
+  <div class="card-surface prose">{{!content}}</div>
+</article>
+{{/block}}

@@ -144,6 +144,7 @@ THEMES = (
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
+    "scaffold",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the

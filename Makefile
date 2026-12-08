@@ -54,6 +54,7 @@ help:
 	@echo "  make build-studio     Build the Studio theme"
 	@echo "  make build-syntax     Build the Syntax theme"
 	@echo "  make build-pipeline   Build the Pipeline theme"
+	@echo "  make build-scaffold   Build the Scaffold theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
@@ -133,7 +134,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline
+.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -200,6 +201,9 @@ build-syntax:
 
 build-pipeline:
 	@bash scripts/build.sh pipeline
+
+build-scaffold:
+	@bash scripts/build.sh scaffold
 
 build-relay:
 	@bash scripts/build.sh relay

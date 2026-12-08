@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: forty-six gated themes for Static Site Generator"
-description: "Forty-six distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline"
+title: "SSG Themes: forty-seven gated themes for Static Site Generator"
+description: "Forty-seven distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Forty-six themes. One architecture. Every claim gated."
-lead: "Forty-six themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Forty-seven themes. One architecture. Every claim gated."
+lead: "Forty-seven themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -972,6 +972,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="pipeline/images/card.webp" srcset="pipeline/images/card.webp 640w, pipeline/images/tn.webp 900w, pipeline/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Pipeline theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="scaffold">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Scaffold</h3>
+          <p class="tile-subhead">A documentation site for a CSS framework in many languages: a glass top bar, centred headings over one raised content card, and a contact form. Every brand string and label comes from front matter, so any locale, right-to-left included, can use it.</p>
+          <p class="tile-callout">7 layouts · Home, pages, contact, thanks, offline and 404 in English and French</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="scaffold/" aria-label="View demo: Scaffold">View demo</a>
+          <a class="button button-secondary" href="downloads/scaffold.zip" aria-label="Download .zip: Scaffold" download>.zip</a>
+          <a class="button button-secondary" href="downloads/scaffold.tar.gz" aria-label="Download .tar.gz: Scaffold" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="scaffold/images/card.webp" srcset="scaffold/images/card.webp 640w, scaffold/images/tn.webp 900w, scaffold/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Scaffold theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

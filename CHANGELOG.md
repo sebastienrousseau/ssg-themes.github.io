@@ -86,6 +86,14 @@ step by 0.0.1 per release. The full notes for each release live in
   come from front matter, so a site keeps its brand in its own content
   and its `_layouts/` stay identical to the theme. MIT, sample content
   included.
+- Scaffold: documentation site for a CSS framework published in many
+  languages, with a glass top bar, centred page headings over one
+  raised content card, a contact form, a thank-you page, an offline
+  page and a 404. The layouts are anonymous: the site name, logo,
+  icons, navigation, footer links, interface labels, copyright holder
+  and software facts are front matter, and `text_dir` sets right-to-left
+  pages. The sample is a generic framework at example.com in English
+  and French.
 
 ### Changed
 

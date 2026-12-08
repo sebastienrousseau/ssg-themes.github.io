@@ -1,0 +1,25 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<article class="page page-contact">
+  <header class="page-header">
+    {{#if eyebrow}}<p class="eyebrow">{{eyebrow}}</p>{{/if}}
+    <h1>{{#if headline}}{{headline}}{{else}}{{title}}{{/if}}</h1>
+    {{#if lead}}<p class="lead">{{lead}}</p>{{/if}}
+  </header>
+  <div class="card-surface prose">{{!content}}</div>
+  {{#if form_action}}<section class="card-surface prose contact-form" aria-labelledby="contact-form-title">
+    <h2 id="contact-form-title">{{form_heading}}</h2>
+    {{#if form_intro}}<p>{{form_intro}}</p>{{/if}}
+    <form action="{{form_action}}" method="post">
+      <div class="field-grid">
+        <div class="field"><label for="contact-name">{{form_name_label}}</label><input id="contact-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="contact-email">{{form_email_label}}</label><input id="contact-email" name="email" type="email" autocomplete="email" required></div>
+      </div>
+      {{#if form_subject_label}}<div class="field"><label for="contact-subject">{{form_subject_label}}</label><input id="contact-subject" name="subject" type="text" required></div>{{/if}}
+      <div class="field"><label for="contact-message">{{form_message_label}}</label><textarea id="contact-message" name="message" rows="5" required></textarea></div>
+      <p class="form-submit"><button type="submit">{{form_submit_label}}</button></p>
+    </form>
+  </section>{{/if}}
+</article>
+{{/block}}

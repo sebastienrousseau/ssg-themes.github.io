@@ -42,7 +42,7 @@
 
 ## Themes
 
-Forty-six themes ship in this repository. Every one is held to the same
+Forty-seven themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -93,6 +93,7 @@ requests.
 | [Studio](themes/studio/) | Marketing | A small studio or agency: a white top bar with a three-state colour mode control, a deep navy hero band with two calls to action, warm paper prose pages, a contact form and a 404, on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, logo, link and host comes from front matter. English only. |
 | [Syntax](themes/syntax/) | Developer Tools | A product-site theme for a parser library with an in-browser WebAssembly playground: a banner-led home page, docs-style content pages, release notes, terminal-style shell sessions and a playground page that runs any engine module in the visitor's tab, at AAA colour with a Display P3 accent. |
 | [Pipeline](themes/pipeline/) | Documentation | Documentation theme for a content pipeline or developer library: a glass top bar with search and a three-way colour mode, a hero home page with a terminal panel, docs pages with breadcrumbs, an FAQ filter, a contact form and an offline page, on AAA-gated lilac tokens. Brand strings come from front matter. |
+| [Scaffold](themes/scaffold/) | Documentation | Documentation site for a CSS framework published in many languages: a glass top bar, centred page headings over one raised content card, a contact form, a thank-you page, an offline page and a 404. Anonymous: every brand string, link and label comes from front matter, so any locale and right-to-left script can use it. English and French. |
 | [Profile](themes/profile/) | Publication | Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD. |
 
 Each links to its own README for installation and layout details.
@@ -122,7 +123,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 46 themes into public/
+# Build the gallery and all 47 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/
