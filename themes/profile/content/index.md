@@ -9,7 +9,7 @@ subtitle: "Independent researcher and writer. Software, standards and the craft 
 description: "The sample home page of the Profile theme: a personal site for one person's writing, research, talks and projects."
 layout: "index"
 permalink: "https://example.com/"
-url: "https://example.com/"
+url: "https://example.com/profile/"
 id: "https://example.com/"
 date: "Jan 15, 2026"
 last_reviewed: "2026-05-11"

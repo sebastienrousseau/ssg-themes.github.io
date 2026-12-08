@@ -9,7 +9,7 @@ subtitle: "Chercheuse et autrice indépendante. Le logiciel, les normes et l'art
 description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
 layout: "index"
 permalink: "https://example.com/fr/"
-url: "https://example.com/fr/"
+url: "https://example.com/profile/fr/"
 id: "https://example.com/fr/"
 date: "Jan 15, 2026"
 last_reviewed: "2026-05-11"

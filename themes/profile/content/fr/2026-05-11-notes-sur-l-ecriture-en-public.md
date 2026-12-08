@@ -9,7 +9,7 @@ subtitle: "Pourquoi une note courte, datée et sourcée apporte souvent plus qu'
 description: "Un article d'exemple pour la mise en page report : intertitres, liste, citation, encart auteur et lectures associées."
 layout: "report"
 permalink: "https://example.com/fr/2026-05-11-notes-sur-l-ecriture-en-public/"
-url: "https://example.com/fr/2026-05-11-notes-sur-l-ecriture-en-public/"
+url: "https://example.com/profile/fr/2026-05-11-notes-sur-l-ecriture-en-public/"
 id: "https://example.com/fr/2026-05-11-notes-sur-l-ecriture-en-public/"
 date: "May 11, 2026"
 last_reviewed: "2026-05-11"

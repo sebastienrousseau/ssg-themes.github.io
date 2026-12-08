@@ -9,7 +9,7 @@ subtitle: "Why a short, dated note with its sources often does more than a long 
 description: "A sample article for the report layout: headings, a list, a quote, an author card and related reading."
 layout: "report"
 permalink: "https://example.com/2026-05-11-notes-on-writing-in-public/"
-url: "https://example.com/2026-05-11-notes-on-writing-in-public/"
+url: "https://example.com/profile/2026-05-11-notes-on-writing-in-public/"
 id: "https://example.com/2026-05-11-notes-on-writing-in-public/"
 date: "May 11, 2026"
 last_reviewed: "2026-05-11"
