@@ -33,12 +33,13 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <table class="comparison-table">
 <thead><tr><th>Language</th><th>Package manager</th></tr></thead>
 <tbody>
-<tr><td><a href="/sdks/java/">Java</a></td><td>Maven</td></tr>
-<tr><td><a href="/sdks/rust/">Rust</a></td><td>Cargo</td></tr>
-<tr><td><a href="/sdks/go/">Go</a></td><td>Go modules</td></tr>
-<tr><td><a href="/sdks/cpp/">C++</a></td><td>CMake</td></tr>
-<tr><td><a href="/sdks/dotnet/">.NET</a></td><td>NuGet</td></tr>
-<tr><td><a href="/sdks/python/">Python</a></td><td>pip</td></tr>
+<tr><td>Java</td><td>Maven</td></tr>
+<tr><td>Rust</td><td>Cargo</td></tr>
+<tr><td>Go</td><td>Go modules</td></tr>
+<tr><td>C++</td><td>CMake</td></tr>
+<tr><td>.NET</td><td>NuGet</td></tr>
+<tr><td>Python</td><td>pip</td></tr>
 </tbody>
 </table>
 </div>
+<p>Each SDK has a page of its own: <a href="/sdks/java/">Java</a>, <a href="/sdks/rust/">Rust</a>, <a href="/sdks/go/">Go</a>, <a href="/sdks/cpp/">C++</a>, <a href="/sdks/dotnet/">.NET</a> and <a href="/sdks/python/">Python</a>.</p>

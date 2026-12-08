@@ -30,6 +30,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 
 <div class="contact-grid">
 <div class="contact-info-col">
+<h2>Channels</h2>
 <p class="lead-text">Pick the channel that fits. Every message is read by a maintainer.</p>
 <div class="contact-card">
 <span class="solution-badge font-mono">IDEAS</span>

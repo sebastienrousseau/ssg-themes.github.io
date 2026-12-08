@@ -43,4 +43,4 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <h2>New white papers</h2>
 <p>Eight sample papers on threat models, key management and payments.</p>
 </article>
-<p><a href="/whitepapers/">All white papers</a></p>
+<p>Read <a href="/whitepapers/">all white papers</a> in the library.</p>

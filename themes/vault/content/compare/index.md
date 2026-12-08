@@ -36,10 +36,11 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <thead><tr><th>Alternative</th><th>Key custody</th><th>Cost model</th></tr></thead>
 <tbody>
 <tr><td class="col-highlight"><strong>Example Vault</strong></td><td class="col-highlight">Self-hosted</td><td class="col-highlight">Your own infrastructure</td></tr>
-<tr><td><a href="/compare/hosted-custody/">Hosted custody platform</a></td><td>Provider-held keys</td><td>Usage or asset-based fees</td></tr>
-<tr><td><a href="/compare/settlement-network/">Settlement network</a></td><td>Operator-held collateral</td><td>Volume-based fees</td></tr>
-<tr><td><a href="/compare/mpc-platform/">MPC wallet platform</a></td><td>Shares held by the platform and you</td><td>Subscription fees</td></tr>
-<tr><td><a href="/compare/public-ledger/">Public ledger</a></td><td>Self-held keys on a public network</td><td>Network fees</td></tr>
+<tr><td>Hosted custody platform</td><td>Provider-held keys</td><td>Usage or asset-based fees</td></tr>
+<tr><td>Settlement network</td><td>Operator-held collateral</td><td>Volume-based fees</td></tr>
+<tr><td>MPC wallet platform</td><td>Shares held by the platform and you</td><td>Subscription fees</td></tr>
+<tr><td>Public ledger</td><td>Self-held keys on a public network</td><td>Network fees</td></tr>
 </tbody>
 </table>
 </div>
+<p>Each alternative has a page of its own: a <a href="/compare/hosted-custody/">hosted custody platform</a>, a <a href="/compare/settlement-network/">settlement network</a>, an <a href="/compare/mpc-platform/">MPC wallet platform</a> and a <a href="/compare/public-ledger/">public ledger</a>.</p>

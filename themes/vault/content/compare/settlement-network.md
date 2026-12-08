@@ -47,4 +47,4 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <li><strong>Choose self-hosting</strong> when keys must stay in your network and you have the team to run it.</li>
 <li><strong>Choose a settlement network</strong> when an operated service matters more than holding the keys yourself.</li>
 </ul>
-<p><a href="/compare/">All comparisons</a></p>
+<p>Back to <a href="/compare/">all comparisons</a>.</p>

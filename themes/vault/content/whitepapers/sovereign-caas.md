@@ -67,4 +67,4 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Sovereign cryptography as a service&rdquo;, Example Vault white papers, 2026.</p>
-<p><a href="/whitepapers/">All white papers</a></p>
+<p>Back to <a href="/whitepapers/">all white papers</a>.</p>
