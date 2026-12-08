@@ -118,9 +118,12 @@ body {
 /* Full-screen photograph -------------------------------------------------
    A page whose front matter names a `banner` gets the class has-backdrop,
    and partials/backdrop.html sets the image on the stage that fills the
-   space between the top bar and the footer. It is decoration, painted by
-   CSS rather than an <img>: it carries no meaning, and no text is ever
-   laid on it. */
+   space between the top bar and the footer, from 48rem up. On a phone the
+   stage is a short band, and the photo (a cross-origin request) became
+   the page's largest paint, about a second after the quote; there the
+   stage keeps its soft surface and the photo is never fetched. It is
+   decoration, painted by CSS rather than an <img>: it carries no meaning,
+   and no text is ever laid on it. */
 .has-backdrop .stage {
   background-color: var(--surface-soft);
   background-size: cover;

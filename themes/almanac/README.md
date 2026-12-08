@@ -41,7 +41,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | --- | --- | --- |
 | `brand_name` | Wordmark in the top bar | yes |
 | `og_type` | Open Graph type (`website` or `article`) | yes |
-| `banner` | The page's full-screen photograph (absolute URL); without it the page sits on plain paper | no |
+| `banner` | The page's full-screen photograph (absolute URL), shown from 48rem wide; without it, and on narrower screens, the page sits on plain paper | no |
 | `social_image` | Open Graph, Twitter card and JSON-LD image (absolute URL) | no |
 | `img_origin` | The one extra origin the CSP allows for images | with `banner` or icons |
 | `icon_ico`, `touch_icon` | Favicon and apple-touch-icon (absolute URLs) | no |
