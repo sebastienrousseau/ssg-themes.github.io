@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: fifty-one gated themes for Static Site Generator"
-description: "Fifty-one distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena"
+title: "SSG Themes: fifty-two gated themes for Static Site Generator"
+description: "Fifty-two distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Fifty-one themes. One architecture. Every claim gated."
-lead: "Fifty-one themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Fifty-two themes. One architecture. Every claim gated."
+lead: "Fifty-two themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -1072,6 +1072,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="arena/images/card.webp" srcset="arena/images/card.webp 640w, arena/images/tn.webp 900w, arena/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Arena theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="assistant">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Assistant</h3>
+          <p class="tile-subhead">Documentation for an AI assistant product in many locales: search, version and language menus, a section sidebar, a table of contents, an interactive terminal demo and an offline search and ask dialog. Every brand string and label comes from front matter.</p>
+          <p class="tile-callout">3 layouts · Landing page, documentation pages and 404, in English and French</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="assistant/" aria-label="View demo: Assistant">View demo</a>
+          <a class="button button-secondary" href="downloads/assistant.zip" aria-label="Download .zip: Assistant" download>.zip</a>
+          <a class="button button-secondary" href="downloads/assistant.tar.gz" aria-label="Download .tar.gz: Assistant" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="assistant/images/card.webp" srcset="assistant/images/card.webp 640w, assistant/images/tn.webp 900w, assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Assistant theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

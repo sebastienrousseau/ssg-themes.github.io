@@ -1,0 +1,16 @@
+{{#extends "base"}}
+{{#block "title"}}{{title}}{{title_suffix}}{{/block}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<div class="docs-shell no-toc">
+  {{> partials/sidebar}}
+  <main id="main" class="docs-main">
+    <div class="page-header">
+      {{#if category}}<p class="page-eyebrow">{{category}}</p>{{/if}}
+      <h1 class="page-title">{{title}}</h1>
+      <p class="page-subtitle">{{description}}</p>
+    </div>
+    <div class="content">{{!content}}</div>
+  </main>
+</div>
+{{/block}}

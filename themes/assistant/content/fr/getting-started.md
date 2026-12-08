@@ -1,0 +1,115 @@
+---
+title: "Premiers pas"
+description: "Installez Your Assistant, choisissez un fournisseur de modèles, connectez une messagerie et tenez votre première conversation en cinq minutes environ."
+keywords: "installation, premiers pas, première conversation, messagerie, fournisseur"
+author: "Your Organisation"
+date: "2026-12-08"
+layout: "page"
+language: "fr"
+locale: "fr_FR"
+name: "Your Assistant"
+category: "premiers pas"
+translation_key: "getting-started"
+
+# Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
+brand_mark: "Y"
+brand_strong: "Your"
+brand_rest: " Assistant · docs"
+title_suffix: " · Your Assistant docs"
+theme_color: "#1a3a8a"
+fonts_css: ""
+img_origin: ""
+media_origin: ""
+favicon_ico: "/favicon.ico"
+favicon_svg: ""
+apple_touch_icon: ""
+og_image: ""
+org_name: "Your Organisation"
+org_url: "https://example.com/"
+search_index: "/search.json"
+qa_index: "/qa.json"
+sw_url: ""
+jsonld_kind: "howto"
+top_1_label: "Source"
+top_1_url: "https://example.com/source"
+ver_current: "1.0"
+copyright: "© 2026 Your Organisation. Released under the MIT licence."
+sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
+home_url: "/fr/"
+lang_code: "FR"
+lang_links: "<li><a href=\"/\" hreflang=\"en-GB\" lang=\"en-GB\">English (GB)</a></li><li><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\" aria-current=\"true\">Français</a></li>"
+top_2_label: "FAQ"
+top_2_url: "/faq/"
+ver_links: "<li><a href=\"/\" aria-current=\"true\">1.0 (latest)</a></li><li><a href=\"https://example.com/releases\">Toutes les versions</a></li>"
+foot_1_label: "Aide"
+foot_1_url: "/faq/"
+foot_2_label: "Interroger la documentation"
+foot_2_url: "/fr/?open=ask"
+footer_note: "Pages légères · polices d’une seule origine · aucune télémétrie · <a href=\"/configuration/\">empreinte carbone</a>"
+t_skip: "Aller au contenu"
+t_menu: "Sections"
+t_search: "Rechercher"
+t_links: "Liens du projet"
+t_version: "Version de la documentation"
+t_language: "Langue"
+t_mode: "Thème de couleur :"
+t_mode_system: "Système"
+t_mode_light: "Clair"
+t_mode_dark: "Sombre"
+t_sections: "Sections de la documentation"
+t_breadcrumb: "Fil d’Ariane"
+t_home: "Docs"
+t_toc: "Sur cette page"
+t_pagination: "Navigation entre les pages"
+t_prev: "Précédent"
+t_next: "Suivant"
+t_dialog: "Rechercher et demander"
+t_tab_search: "Rechercher"
+t_tab_ask: "Demander à l’IA"
+t_close: "Fermer"
+t_search_query: "Recherche"
+t_search_placeholder: "Rechercher dans toutes les pages…"
+t_search_hint: "Saisissez votre recherche. Les résultats sont classés hors ligne, dans votre navigateur."
+t_no_match: "Aucun résultat. Essayez une autre formulation."
+t_ask_label: "Posez une question sur la documentation"
+t_ask_placeholder: "Par exemple : comment connecter une application de messagerie ?"
+t_ask_button: "Demander"
+t_answer_direct: "Réponse directe"
+t_answer_sources: "Sources de réponse"
+t_answer_sources_lead: "Pas de réponse exacte. Ces pages devraient vous aider :"
+t_answer_none: "Aucune page pertinente"
+t_answer_none_lead: "Essayez de reformuler la question."
+t_source: "Source"
+t_match: "correspondance"
+t_copy: "Copier"
+t_copy_label: "Copier le code"
+t_copied: "Copié"
+t_copied_status: "Code copié dans le presse-papiers"
+t_install: "Installer l’application de documentation"
+t_built_with: "Construit avec"
+# End of theme chrome.
+---
+
+## Installer
+
+Téléchargez la version adaptée à votre plateforme et vérifiez qu’elle s’exécute.
+
+```sh
+curl -LO https://example.com/releases/assistant-1.0.0.tar.gz
+tar -xzf assistant-1.0.0.tar.gz
+./assistant --version
+```
+
+## Choisir un fournisseur
+
+Indiquez le fournisseur de modèles dans `config.yaml`. L’assistant le lit au démarrage.
+
+## Tenir une première conversation
+
+Lancez l’assistant dans le terminal et posez-lui une question.
+
+```sh
+./assistant chat
+```
+
+<div class="admonition" data-type="note"><span class="admonition-title">Remarque</span><p>Les outils qui modifient des fichiers attendent votre accord.</p></div>

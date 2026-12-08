@@ -129,6 +129,19 @@ step by 0.0.1 per release. The full notes for each release live in
   anonymous: every name, telephone line, coach, link and photograph
   comes from front matter, and the nine sample pages are generic and
   MIT. English only.
+- Assistant: documentation for an AI assistant product in many
+  locales, from the layouts of a live site: a top bar with search,
+  version and language menus and the three-state mode control, a
+  collapsible section sidebar that opens the current page's group,
+  docs pages with a table of contents, breadcrumbs and previous and
+  next links, a landing page with an interactive terminal demo whose
+  replies are page content, and an offline search and ask dialog over
+  same-origin indexes. One shell with header and footer partials
+  replaces per-locale copies of every layout: the brand, links, sidebar
+  and every interface label are front matter, written into each page
+  by the theme's `scripts/sync-chrome.py` from one `chrome/chrome.toml`.
+  The sample is a generic assistant at example.com in English and
+  French.
 
 ### Changed
 

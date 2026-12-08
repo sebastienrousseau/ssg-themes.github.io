@@ -1,0 +1,123 @@
+---
+title: "Configuration"
+description: "Every setting of Your Assistant in one file: the provider, the chat apps, approvals and storage, with defaults and examples."
+keywords: "configuration, settings, provider, approvals, storage"
+author: "Your Organisation"
+date: "2026-12-08"
+layout: "page"
+language: "en-GB"
+locale: "en_GB"
+name: "Your Assistant"
+category: "reference"
+translation_key: "configuration"
+
+# Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
+brand_mark: "Y"
+brand_strong: "Your"
+brand_rest: " Assistant · docs"
+title_suffix: " · Your Assistant docs"
+theme_color: "#1a3a8a"
+fonts_css: ""
+img_origin: ""
+media_origin: ""
+favicon_ico: "/favicon.ico"
+favicon_svg: ""
+apple_touch_icon: ""
+og_image: ""
+org_name: "Your Organisation"
+org_url: "https://example.com/"
+search_index: "/search.json"
+qa_index: "/qa.json"
+sw_url: ""
+jsonld_kind: ""
+top_1_label: "Source"
+top_1_url: "https://example.com/source"
+ver_current: "1.0"
+copyright: "© 2026 Your Organisation. Released under the MIT licence."
+sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
+home_url: "/"
+lang_code: "EN"
+lang_links: "<li><a href=\"/\" hreflang=\"en-GB\" lang=\"en-GB\" aria-current=\"true\">English (GB)</a></li><li><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\">Français</a></li>"
+top_2_label: "FAQ"
+top_2_url: "/faq/"
+ver_links: "<li><a href=\"/\" aria-current=\"true\">1.0 (latest)</a></li><li><a href=\"https://example.com/releases\">All releases</a></li>"
+foot_1_label: "Help"
+foot_1_url: "/faq/"
+foot_2_label: "Ask the docs"
+foot_2_url: "/?open=ask"
+footer_note: "Small pages · single-origin fonts · no telemetry · <a href=\"/configuration/\">carbon posture</a>"
+t_skip: "Skip to content"
+t_menu: "Sections"
+t_search: "Search docs"
+t_links: "Project links"
+t_version: "Docs version"
+t_language: "Language"
+t_mode: "Colour theme:"
+t_mode_system: "System"
+t_mode_light: "Light"
+t_mode_dark: "Dark"
+t_sections: "Documentation sections"
+t_breadcrumb: "Breadcrumb"
+t_home: "Docs"
+t_toc: "On this page"
+t_pagination: "Page navigation"
+t_prev: "Previous"
+t_next: "Next"
+t_dialog: "Search and ask"
+t_tab_search: "Search docs"
+t_tab_ask: "Ask AI"
+t_close: "Close"
+t_search_query: "Search query"
+t_search_placeholder: "Search every page…"
+t_search_hint: "Type to search every page. Results are ranked offline, in your browser."
+t_no_match: "No matches. Try a different phrase."
+t_ask_label: "Ask a question about the documentation"
+t_ask_placeholder: "For example: how do I connect a chat app?"
+t_ask_button: "Ask"
+t_answer_direct: "Direct answer"
+t_answer_sources: "Answer sources"
+t_answer_sources_lead: "No exact answer. These pages are most likely to help:"
+t_answer_none: "No relevant pages found"
+t_answer_none_lead: "Try rephrasing the question."
+t_source: "Source"
+t_match: "match"
+t_copy: "Copy"
+t_copy_label: "Copy code"
+t_copied: "Copied"
+t_copied_status: "Code copied to clipboard"
+t_install: "Install the docs app"
+t_built_with: "Built with"
+# End of theme chrome.
+---
+
+The assistant reads one file, `config.yaml`. A value set on the command line wins over the environment, which wins over the file.
+
+## Provider
+
+| Key | Default | Meaning |
+| --- | --- | --- |
+| `provider.name` | `local` | Which model provider answers |
+| `provider.model` | none | The model the provider runs |
+| `provider.timeout` | `60s` | How long one answer may take |
+
+## Approvals
+
+### Approval rules
+
+A rule names a tool and who may approve it. Without a rule, a tool that changes files is refused.
+
+```yaml
+approvals:
+  - tool: edit
+    approvers: [owner]
+```
+
+### Read-only mode
+
+Set `approvals.read_only: true` to refuse every tool that writes.
+
+<div class="admonition" data-type="warning"><span class="admonition-title">Warning</span><p>Read-only mode also refuses tools you approved earlier in a session.</p></div>
+
+## Storage
+
+Conversations are kept on your own disk, in one file. Delete the file to forget them.

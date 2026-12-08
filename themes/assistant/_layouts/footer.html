@@ -1,0 +1,14 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The footer: copyright, the help and project links, an optional note
+     and the generator credit, all from the page front matter. -->
+<footer class="site-footer footer">
+  {{#if foot_1_label}}<ul class="footer-links">
+    <li><a href="{{foot_1_url}}">{{foot_1_label}}</a></li>
+    {{#if foot_2_label}}<li><a href="{{foot_2_url}}">{{foot_2_label}}</a></li>{{/if}}
+    {{#if foot_3_label}}<li><a href="{{foot_3_url}}">{{foot_3_label}}</a></li>{{/if}}
+    {{#if foot_4_label}}<li><a href="{{foot_4_url}}">{{foot_4_label}}</a></li>{{/if}}
+  </ul>{{/if}}
+  <p class="footer-copy">{{copyright}}</p>
+  {{#if footer_note}}<p class="carbon-badge"><span class="carbon-dot" aria-hidden="true"></span> {{!footer_note}}</p>{{/if}}
+  <p class="footer-credit">{{t_built_with}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a>.</p>
+</footer>
