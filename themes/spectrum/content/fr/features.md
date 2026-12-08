@@ -1,87 +1,109 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Fonctionnalités : enregistrement, transcription, analyse et recommandations | Audio Analyser"
-description: "Ce que fait Audio Analyser : enregistrement au microphone, transcription avec Azure AI Speech, analyse de texte avec Azure AI Language, recommandations de six fournisseurs de modèles de langage, traduction, synthèse vocale et tableau de bord local."
-keywords: "fonctionnalités audio analyser, transcription azure speech, analyse de texte azure, analyse de sentiment, recommandations llm, synthèse vocale, traduction"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Fonctionnalités | Spectrum"
+description: "Ce que fait l'outil d'exemple : capture, transcription, analyse du signal, rapports, export et tableau de bord local."
+keywords: "capture audio, transcription, sonie, spectre, rapport audio, export"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "features"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Fonctionnalités"
-headline: "Ce que fait Audio Analyser, et où il s'arrête"
-lead: "Chaque section dit ce que fait la commande, quel service elle utilise et où elle écrit ses résultats."
+headline: "Ce que fait l'outil, et ses limites"
+lead: "Chaque section explique la fonctionnalité, la commande qui la lance et ses limites."
 nav_features: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
+repo_label: "Code source"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
+nav_feature_2_title: "Transcription"
+nav_feature_2_desc: "Des transcriptions horodatées."
+nav_feature_3_title: "Analyse du signal"
+nav_feature_3_desc: "Niveaux, sonie et spectre."
+nav_feature_4_title: "Tableau de bord"
+nav_feature_4_desc: "Une interface web locale et une API REST."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et analyser un premier fichier."
+nav_doc_2_title: "Référence"
+nav_doc_2_desc: "Commandes et configuration."
+nav_doc_3_title: "Moteurs"
+nav_doc_3_desc: "Moteurs de traitement locaux et distants."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements récents."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Transcription"
+footer_feature_3_label: "Analyse du signal"
+footer_feature_4_label: "Rapports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Tableau de bord"
+footer_doc_1_label: "Référence"
+footer_doc_2_label: "Moteurs"
+footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Enregistrement
+<h2 id="capture">Capture</h2>
 
-**`-rec` enregistre depuis le microphone par défaut** dans `INPUT_FOLDER`.
-Par défaut, il enregistre dix secondes d'audio mono 16 bits à 44,1 kHz.
-Passez un fichier JSON pour changer les canaux (un ou deux), la fréquence
-d'échantillonnage (de 8 000 à 48 000 Hz), le format d'échantillon et la
-durée :
+`spectrum record` enregistre depuis l'entrée par défaut, ou depuis le
+périphérique indiqué avec `--device`. La durée, la fréquence
+d'échantillonnage et le nombre de canaux sont des options ; un fichier de
+réglages peut garder vos valeurs par défaut.
 
-```bash
-python -m audioanalyser -rec settings.json
-```
+<h2 id="transcription">Transcription</h2>
 
-L'enregistrement utilise PyAudio, qui a besoin de la bibliothèque PortAudio
-sur la machine.
+`spectrum transcribe` transforme la parole en texte horodaté et écrit un
+fichier `.txt` et un fichier `.json` à côté de l'audio. Le
+[moteur](/providers/) choisi fait la reconnaissance.
 
-## Transcription
+<h2 id="signal-analysis">Analyse du signal</h2>
 
-**`-stt` transcrit un fichier audio avec Azure AI Speech.** Il gère les
-longs enregistrements par reconnaissance continue, et enregistre chaque
-transcription en texte et en JSON dans `TRANSCRIPTS_FOLDER`, avec une ligne
-dans une base SQLite.
+`spectrum analyse` mesure les niveaux de crête et moyens, la sonie dans le
+temps et un spectre de fréquences. Les mesures tournent toujours en local.
 
-```bash
-python -m audioanalyser -stt meeting.wav
-```
+<h2 id="reports">Rapports</h2>
 
-## Analyse de texte
+Chaque analyse peut produire un rapport HTML avec la transcription, les
+graphiques et un court résumé, dans un seul fichier à partager.
 
-**`-ta` analyse chaque transcription `.txt` de `TRANSCRIPTS_FOLDER`** avec
-Azure AI Language : sentiment, entités nommées, expressions clés et langue
-du texte. Les résultats vont dans `REPORTS_FOLDER` en texte et en JSON, avec
-un résumé dans SQLite.
+<h2 id="export">Export</h2>
 
-## Recommandations
+`--format` écrit les résultats en CSV, en JSON ou en sous-titres.
 
-**`-sum` envoie chaque transcription à un modèle de langage** et écrit un
-résumé avec des recommandations dans `RECOMMENDATIONS_FOLDER`. Le
-fournisseur se choisit avec `LLM_PROVIDER` : `openai` (par défaut),
-`anthropic`, `gemini`, `ollama`, `claude-cli` ou `agy-cli`. La
-[page des fournisseurs](/providers/) les présente un par un.
+<h2 id="dashboard">Tableau de bord</h2>
 
-## Traduction et synthèse vocale
-
-**`-t` traduit les transcriptions avec Azure AI Translator** dans les
-langues indiquées, par exemple `-t fr de`, et les écrit dans
-`TRANSLATIONS_FOLDER`. **`-tts` lit un texte à voix haute avec Azure AI
-Speech** et enregistre le fichier audio :
-
-```bash
-python -m audioanalyser -tts "hello" greeting
-```
-
-## Le tableau de bord
-
-**`-s` démarre un serveur web local sur le port 8080** avec un tableau de
-bord pour enregistrer, transcrire, analyser, produire des recommandations
-et lire les résultats, et les mêmes actions en points d'accès HTTP. Il
-sert le dossier `dashboard/` du dépôt : lancez-le donc depuis un clone.
-
-## Où il s'arrête
-
-- Il a besoin d'Azure : la transcription, l'analyse, la traduction et la
-  synthèse vocale n'ont pas d'alternative hors ligne dans le code.
-- La ligne de commande traite une tâche par exécution ; aucune commande
-  unique ne lance toute la chaîne.
-- Les dossiers et les clés viennent de variables d'environnement,
-  généralement un fichier `.env` ; il n'a pas de fichier de configuration
-  propre.
+`spectrum serve` démarre une interface web locale et une API REST pour
+enregistrer, analyser et parcourir les rapports. Il n'écoute que sur
+localhost.

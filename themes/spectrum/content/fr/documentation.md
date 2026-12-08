@@ -1,12 +1,12 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Référence des commandes et de la configuration | Audio Analyser"
-description: "Référence d'Audio Analyser : chaque option de ligne de commande, les variables d'environnement lues par chaque module et les dossiers dans lesquels il écrit."
-keywords: "commandes audioanalyser, cli audio analyser, variables d'environnement audioanalyser"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Référence | Spectrum"
+description: "Chaque commande et réglage de l'outil d'exemple."
+keywords: "commandes outil audio, configuration, référence"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "documentation"
@@ -14,64 +14,84 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Référence"
 headline: "Commandes et configuration"
-lead: "Vérifiée par rapport à audioanalyser/__main__.py et aux modules de la branche principale."
+lead: "Les commandes de l'outil d'exemple, puis les réglages qu'il lit."
 nav_docs: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
+repo_label: "Code source"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
+nav_feature_2_title: "Transcription"
+nav_feature_2_desc: "Des transcriptions horodatées."
+nav_feature_3_title: "Analyse du signal"
+nav_feature_3_desc: "Niveaux, sonie et spectre."
+nav_feature_4_title: "Tableau de bord"
+nav_feature_4_desc: "Une interface web locale et une API REST."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et analyser un premier fichier."
+nav_doc_2_title: "Référence"
+nav_doc_2_desc: "Commandes et configuration."
+nav_doc_3_title: "Moteurs"
+nav_doc_3_desc: "Moteurs de traitement locaux et distants."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements récents."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Transcription"
+footer_feature_3_label: "Analyse du signal"
+footer_feature_4_label: "Rapports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Tableau de bord"
+footer_doc_1_label: "Référence"
+footer_doc_2_label: "Moteurs"
+footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
 ## Commandes
 
-Lancez chacune avec `python -m audioanalyser <option>` ; une tâche par
-exécution.
-
-| Option | Ce qu'elle fait | Exemple |
-| :--- | :--- | :--- |
-| `-rec [settings.json]` | Enregistre depuis le microphone | `-rec` |
-| `-stt <fichier>` | Transcrit un fichier audio avec Azure AI Speech | `-stt meeting.wav` |
-| `-ta` | Analyse chaque transcription de `TRANSCRIPTS_FOLDER` | `-ta` |
-| `-sum` | Résume les transcriptions et rédige des recommandations | `-sum` |
-| `-t <codes...>` | Traduit les transcriptions dans ces langues | `-t fr de` |
-| `-tts <texte> <nom>` | Prononce le texte et l'enregistre sous `<nom>` | `-tts "hello" greeting` |
-| `-s` | Démarre le tableau de bord sur le port 8080 | `-s` |
-| `-h` | Affiche l'aide | `-h` |
+| Commande | Rôle |
+| :--- | :--- |
+| `record` | Enregistre depuis un périphérique d'entrée |
+| `transcribe` | Transforme la parole en texte |
+| `analyse` | Mesure niveaux, sonie et spectre |
+| `report` | Écrit un rapport HTML |
+| `export` | Écrit du CSV, du JSON ou des sous-titres |
+| `serve` | Démarre le tableau de bord local |
 
 ## Configuration
 
-Les réglages sont des variables d'environnement, lues depuis un fichier
-`.env` dans le répertoire de travail. `env.example` documente la plupart
-d'entre elles.
+Les réglages viennent d'un fichier `.env` dans le dossier de travail :
 
-### Dossiers
-
-| Variable | Utilisée par |
-| :--- | :--- |
-| `INPUT_FOLDER` | Enregistrement (sortie), transcription (entrée) |
-| `TRANSCRIPTS_FOLDER` | Transcription (sortie), analyse, recommandations, traduction (entrée) |
-| `REPORTS_FOLDER` | Analyse (sortie) |
-| `RECOMMENDATIONS_FOLDER` | Recommandations (sortie) |
-| `TRANSLATIONS_FOLDER` | Traduction (sortie) |
-| `RECORDS_FOLDER` | Synthèse vocale (sortie) |
-
-### Azure
-
-| Variable | Service |
-| :--- | :--- |
-| `AZURE_AUDIO_TEXT_KEY`, `REGION`, `AUDIO_EXTENSION` | Azure AI Speech |
-| `AZURE_LANGUAGE_ENDPOINT`, `AZURE_LANGUAGE_KEY` | Azure AI Language |
-| `AZURE_TRANSLATOR_KEY`, `AZURE_TRANSLATOR_ENDPOINT`, `TRANSLATIONS_LANGUAGES` | Azure AI Translator |
-| `TRANSCRIPTS_DB_TABLE_NAME`, `ANALYSIS_DB_TABLE_NAME` | Noms des tables SQLite |
-
-### Recommandations
-
-| Variable | Signification |
-| :--- | :--- |
-| `LLM_PROVIDER` | `openai` (par défaut), `anthropic`, `gemini`, `ollama`, `claude-cli`, `agy-cli` |
-| `LLM_MODEL` | Modèle du fournisseur choisi ; remplace son modèle par défaut |
-| `GPT3_API_KEY`, `OPENAI_MODEL` | Clé OpenAI, et l'ancien réglage de modèle |
-| `ANTHROPIC_API_KEY` | Clé Anthropic |
-| `GEMINI_API_KEY`, `GOOGLE_CLOUD_PROJECT`, `GOOGLE_CLOUD_LOCATION` | Gemini, par clé ou via Vertex AI |
-| `OLLAMA_HOST` | Serveur Ollama, `http://localhost:11434` par défaut |
-
-### Enregistrement
-
-`CHANNELS`, `CHUNK`, `FORMAT`, `RATE` et `RECORD_SECONDS` fixent les valeurs
-d'enregistrement par défaut ; un fichier de réglages passé à `-rec` les
-remplace.
+| Réglage | Défaut | Sens |
+| :--- | :--- | :--- |
+| `ENGINE` | `local` | Le [moteur](/providers/) qui transcrit |
+| `ENGINE_KEY` | aucune | Clé d'API d'un moteur distant |
+| `OUTPUT_DIR` | `reports` | Où les résultats sont écrits |

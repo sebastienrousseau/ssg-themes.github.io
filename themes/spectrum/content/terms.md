@@ -1,12 +1,12 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Terms of use | Audio Analyser"
-description: "The terms for using the Audio Analyser website and the licences that apply to Audio Analyser and to this website's source."
-keywords: "audio analyser terms, audioanalyser licence"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Terms | Spectrum"
+description: "Terms of use for this site and the sample content."
+keywords: "terms of use"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "terms"
@@ -14,29 +14,72 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
 headline: "Terms of use"
-lead: "Short and plain: the software and this site are offered as they are."
+lead: "Plain terms for a sample site."
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
 ---
-## Which licence applies to Audio Analyser?
+## This site
 
-The repository carries the
-[Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) and the
-[MIT licence](https://opensource.org/licenses/MIT), and its files are
-marked `Apache-2.0 OR MIT`: you may use it on the terms of either, which
-come with no warranty.
+The content is provided as is, for information. A real site replaces this
+page with its own terms.
 
-## Which licence applies to this website?
+## The sample content
 
-The website's source lives in the same
-[repository](https://github.com/sebastienrousseau/audioanalyser.github.io) under the same terms. Its theme, Prism, is
-MIT-licensed.
-
-## What about Azure and the language-model providers?
-
-Using Audio Analyser means using those services under their own terms and
-pricing, with your own accounts and keys.
-
-## Anything else?
-
-The information on this site is provided in good faith and may lag behind the
-main branch, which is the reference. Report a mistake through the
-[contact page](/contact/).
+The text and layouts of the Spectrum theme are available under the MIT
+licence.

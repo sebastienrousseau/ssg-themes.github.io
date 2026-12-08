@@ -1,49 +1,187 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Audio Analyser: speech-to-text and text analysis with Azure AI"
-description: "Audio Analyser is an open-source Python command-line tool that records audio, transcribes it with Azure AI Speech, analyses the text with Azure AI Language and writes recommendations with a choice of language model."
-keywords: "Audio Analyser, audioanalyser, speech to text, Azure AI Speech, text analytics, sentiment analysis, transcription, Python, Ollama, OpenAI, Anthropic"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Spectrum: an audio and signal tool theme"
+description: "Sample home page of the Spectrum theme: a product site for a command-line tool that records audio, transcribes speech and measures the signal."
+keywords: "audio tool, speech to text, signal analysis, spectrum, command-line tool"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "index"
 language: "en-GB"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Open-source Python tool"
-headline: "Turn recordings into transcripts, analysis and recommendations"
-lead: "Audio Analyser records or reads your audio, transcribes it with Azure AI Speech, analyses the text with Azure AI Language, and asks the language model of your choice for a summary and recommendations."
+eyebrow: "Audio and signal tool"
+headline: "Turn recordings into transcripts, measurements and reports"
+lead: "Spectrum is a sample product: a command-line tool that records or reads your audio, turns speech into text, measures the signal and writes a report you can share."
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
+mock_1_label: "Speech to text"
+mock_1_value: "Transcript"
+mock_1_code: "transcribe talk.wav"
+mock_1_tag: "local engine"
+mock_2_label: "Signal analysis"
+mock_2_value: "Loudness"
+mock_2_value_tag: "spectrum"
+mock_2_code: "analyse"
+mock_2_tag: "peaks"
+mock_3_label: "Report"
+mock_3_value: "Ready"
+mock_3_meta: "Saved to reports/talk.html"
+partners_heading: "Works with"
+partner_1: "WAV and FLAC"
+partner_2: "MP3 and Ogg"
+partner_3: "Any microphone"
+partner_4: "Remote engines"
+partner_5: "Local engines"
+feature_heading: "From a recording to a report"
+feature_1_title: "Capture"
+feature_1_text: "Record from the default input or any device you name, at the sample rate and length you choose."
+feature_1_link: "Capture settings"
+feature_1_path: "features/#capture"
+feature_2_title: "Speech to text"
+feature_2_text: "Turn speech into a transcript with timestamps, saved as text and JSON next to the audio."
+feature_2_link: "How transcription works"
+feature_2_path: "features/#transcription"
+feature_3_title: "Signal analysis"
+feature_3_text: "Peak and average levels, loudness over time and a frequency spectrum for every file."
+feature_3_link: "What is measured"
+feature_3_path: "features/#signal-analysis"
+feature_4_title: "Reports"
+feature_4_text: "One HTML report per recording, with the transcript, the charts and a short summary."
+feature_4_link: "Read a report"
+feature_4_path: "features/#reports"
+feature_5_title: "Export"
+feature_5_text: "Write results as CSV, JSON or subtitles, ready for a spreadsheet or a video editor."
+feature_5_link: "Export formats"
+feature_5_path: "features/#export"
+feature_6_title: "A local dashboard"
+feature_6_text: "A web UI and REST API on your own machine for recording, analysing and browsing reports."
+feature_6_link: "The dashboard"
+feature_6_path: "features/#dashboard"
+showcase_eyebrow: "Providers"
+showcase_heading: "Pick where the audio goes"
+showcase_lead: "Three ways to run the engine. One setting switches between them."
+showcase_1_tag: "local"
+showcase_1_title: "On your machine"
+showcase_1_text: "The default. Audio never leaves the computer, and no key is needed."
+showcase_1_link: "All providers"
+showcase_1_path: "providers/"
+showcase_2_tag: "remote"
+showcase_2_title: "A hosted service"
+showcase_2_text: "Send audio to a speech service of your choice with your own API key."
+showcase_2_link: "All providers"
+showcase_2_path: "providers/"
+showcase_3_tag: "hybrid"
+showcase_3_title: "Best of both"
+showcase_3_text: "Measure the signal locally and send only the speech you choose."
+showcase_3_link: "All providers"
+showcase_3_path: "providers/"
+dev_heading: "Run it from a clone"
+dev_lead: "Clone the repository, install the requirements and point the tool at an audio file. It needs Python 3.10 or newer."
+dev_pills_label: "Commands"
+dev_pill_1: "spectrum record"
+dev_pill_2: "spectrum analyse"
+code_filename: "terminal"
+code_html: "<span class=\"syn-function\">git</span> clone https://example.com/spectrum.git\n<span class=\"syn-keyword\">cd</span> spectrum\n<span class=\"syn-function\">pip</span> install -r requirements.txt\n\n<span class=\"syn-comment\"># Record ten seconds, then transcribe and analyse</span>\n<span class=\"syn-function\">spectrum</span> record --seconds 10 talk.wav\n<span class=\"syn-function\">spectrum</span> transcribe talk.wav\n<span class=\"syn-function\">spectrum</span> analyse talk.wav"
+trust_heading: "Your audio, your files"
+trust_lead: "The tool runs on your machine and sends audio only to the services you configure."
+trust_text: "Keys live in a local .env file. With the local engine nothing leaves the computer; with a remote engine only the audio you choose is sent. The security page lists every outbound call."
+trust_cta: "Read the security page"
+metric_1_label: "Default engine"
+metric_1_value: "Local"
+metric_2_label: "Keys stored"
+metric_2_value: "In a local .env file"
+metric_3_label: "Telemetry"
+metric_3_value: "None"
+metric_4_label: "Sample licence"
+metric_4_value: "MIT"
+stats_heading: "What the sample ships"
+stats_lead: "Example figures for a product page. Replace them with your own."
+stat_1_label: "Commands"
+stat_1_value: "6"
+stat_2_label: "Audio formats"
+stat_2_value: "4"
+stat_3_label: "Export formats"
+stat_3_value: "3"
+stat_4_label: "Minimum Python"
+stat_4_value: "3.10"
+stream_label: "Where to get it"
+stream_1: "Source: example.com/source"
+stream_2: "Package: your package index"
+stream_3: "Release notes: the changelog page"
 ---
-## What is Audio Analyser?
+## What is this site?
 
-Audio Analyser is a free, open-source Python application by
-[Sebastien Rousseau](https://sebastienrousseau.com/). From the command line
-or a local web dashboard it records audio, transcribes audio files with
-Azure AI Speech, runs sentiment analysis, entity recognition, key-phrase
-extraction and language detection with Azure AI Language, translates
-transcripts with Azure AI Translator, reads text aloud, and writes
-summaries and recommendations with OpenAI, Anthropic, Google Gemini, a
-local Ollama model, or a signed-in Claude Code or Agy CLI.
+This is the sample content of the Spectrum theme, a product site for an
+audio and signal tool. Every name, figure and link on it is an example: a
+real site sets its own in front matter.
 
 ## What do I need?
 
-Python 3.10 or newer, an Azure subscription with Speech and Language
-resources, and a key for the recommendation provider you choose (none for
-Ollama or the CLI providers). The [getting started guide](/getting-started/)
-walks through the setup.
+The sample tool needs Python 3.10 or newer and a microphone or an audio
+file. The [getting started guide](/getting-started/) walks through the
+setup.
 
 ## Where does my data go?
 
-Audio goes to Azure AI Speech to be transcribed, and transcripts go to
-Azure AI Language and to your recommendation provider. Results are written
-to local folders and a local SQLite database. The
-[security page](/security/) lists every outbound call.
-
-## Is it on PyPI?
-
-The `audioanalyser` package on PyPI is version 0.0.6, from February 2024. It
-predates the provider choice and the current dashboard, so install from a
-clone of the repository instead, as the [guide](/getting-started/)
-shows.
+With the default local engine, nowhere: audio, transcripts and reports
+stay in local folders. The [security page](/security/) lists every
+outbound call a remote engine makes.

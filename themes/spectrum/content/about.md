@@ -1,43 +1,89 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "About Audio Analyser and its author, Sebastien Rousseau | Audio Analyser"
-description: "Who builds Audio Analyser, and the facts about the project: its language, licence, Python requirement, releases and where its source and security policy live."
-keywords: "audio analyser author, sebastien rousseau, audioanalyser licence, audioanalyser versions"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "About | Spectrum"
+description: "About the sample audio tool and the Spectrum theme."
+keywords: "about, audio tool, spectrum theme"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Audio Analyser"
-lead: "Audio Analyser is an open-source project by Sebastien Rousseau."
+headline: "About this project"
+lead: "Who maintains it and how it is versioned."
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
 ---
-## Who builds Audio Analyser?
+## Who maintains it?
 
-Audio Analyser is written by
-[Sebastien Rousseau](https://sebastienrousseau.com/), who is on
-[GitHub](https://github.com/sebastienrousseau) as sebastienrousseau. The
-first commit was made in December 2023.
-
-## Project facts
-
-| | |
-| :--- | :--- |
-| **Package** | `audioanalyser` (Python) |
-| **Language** | Python |
-| **Runtime** | Python 3.10 or newer |
-| **Services** | Azure AI Speech, Language and Translator; a language-model provider |
-| **Licence files** | Apache-2.0 and MIT |
-| **Latest GitHub release** | [v0.0.7](https://github.com/sebastienrousseau/audioanalyser.github.io/releases/tag/v0.0.7), 10 October 2026 |
-| **On PyPI** | [0.0.6](https://pypi.org/project/audioanalyser/0.0.6/), February 2024 |
-| **Source** | [github.com/sebastienrousseau/audioanalyser.github.io](https://github.com/sebastienrousseau/audioanalyser.github.io) |
-| **Security policy** | [SECURITY.md](https://github.com/sebastienrousseau/audioanalyser.github.io/security/policy) |
+The maintainers at Example Co. This is sample copy: a real site names its
+own team here.
 
 ## How is it versioned?
 
-Releases are tagged `v0.0.x` and step by 0.0.1. The main branch is ahead of
-the PyPI package; read the [changelog](/changelog/) before upgrading.
+Each release is listed in the [changelog](/changelog/) with what changed
+and what to check before upgrading.
+
+## How do I get in touch?
+
+Use the [contact page](/contact/), or email hello@example.com.

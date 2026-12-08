@@ -1,8 +1,8 @@
-# Site theme of audioanalyser.pro, extracted from the site's own _layouts/
-# and _posts/. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "Audio Analyser"
-site_title = "Audio Analyser: speech-to-text and text analysis with Azure AI"
-site_description = "Audio Analyser is an open-source Python command-line tool that records audio, transcribes it with Azure AI Speech, analyses the text with Azure AI Language and writes recommendations with a choice of language model."
+# Spectrum sample site. A real site sets its own name, title and
+# description here. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Spectrum"
+site_title = "Spectrum: an audio and signal tool theme"
+site_description = "Sample product site for an audio and signal tool: a command-line tool that records audio, transcribes speech and measures the signal."
 base_url = "https://example.com"
 language = "en-GB"
 

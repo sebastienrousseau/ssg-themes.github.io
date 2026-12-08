@@ -1,82 +1,107 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Features: recording, transcription, analysis and recommendations | Audio Analyser"
-description: "What Audio Analyser does: microphone recording, Azure AI Speech transcription, Azure AI Language text analysis, recommendations from six language-model providers, translation, text to speech and a local dashboard."
-keywords: "audio analyser features, azure speech to text, azure text analytics, sentiment analysis, llm recommendations, text to speech, translation"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Features | Spectrum"
+description: "What the sample tool does: capture, speech to text, signal analysis, reports, export and a local dashboard."
+keywords: "audio capture, transcription, loudness, spectrum, audio report, export"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "features"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Features"
-headline: "What Audio Analyser does, and where it stops"
-lead: "Each section says what the command does, which service it uses and where it writes its results."
+headline: "What the tool does, and where it stops"
+lead: "Each section says what the feature is, the command that runs it and its limits."
 nav_features: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
 ---
-## Recording
+<h2 id="capture">Capture</h2>
 
-**`-rec` records from the default microphone** into `INPUT_FOLDER`. By
-default it records ten seconds of mono, 16-bit audio at 44.1 kHz. Pass a
-JSON file to change the channels (one or two), the sample rate (8,000 to
-48,000 Hz), the sample format and the duration:
+`spectrum record` records from the default input, or from the device you
+name with `--device`. The length, sample rate and channel count are
+options; a settings file can hold your defaults.
 
-```bash
-python -m audioanalyser -rec settings.json
-```
+<h2 id="transcription">Speech to text</h2>
 
-Recording uses PyAudio, which needs the PortAudio library on the machine.
+`spectrum transcribe` turns speech into text with timestamps and writes a
+`.txt` and a `.json` file next to the audio. The [provider](/providers/)
+you choose does the recognition.
 
-## Speech to text
+<h2 id="signal-analysis">Signal analysis</h2>
 
-**`-stt` transcribes an audio file with Azure AI Speech.** It handles long
-recordings through continuous recognition, and saves each transcript as
-text and JSON in `TRANSCRIPTS_FOLDER`, with a row in a SQLite database.
+`spectrum analyse` measures peak and average levels, loudness over time and
+a frequency spectrum. The measurements always run locally.
 
-```bash
-python -m audioanalyser -stt meeting.wav
-```
+<h2 id="reports">Reports</h2>
 
-## Text analysis
+Each analysis can produce one HTML report with the transcript, the charts
+and a short summary, in a single file you can share.
 
-**`-ta` analyses every `.txt` transcript in `TRANSCRIPTS_FOLDER`** with Azure
-AI Language: sentiment, named entities, key phrases and the language of the
-text. Results go to `REPORTS_FOLDER` as text and JSON, with a summary in
-SQLite.
+<h2 id="export">Export</h2>
 
-## Recommendations
+`--format` writes results as CSV, JSON or subtitle files.
 
-**`-sum` sends each transcript to a language model** and writes a summary
-with recommendations to `RECOMMENDATIONS_FOLDER`. The provider is chosen
-with `LLM_PROVIDER`: `openai` (the default), `anthropic`, `gemini`,
-`ollama`, `claude-cli` or `agy-cli`. The
-[providers page](/providers/) covers each one.
+<h2 id="dashboard">Dashboard</h2>
 
-## Translation and text to speech
-
-**`-t` translates transcripts with Azure AI Translator** into the languages
-you list, for example `-t fr de`, writing them to `TRANSLATIONS_FOLDER`.
-**`-tts` reads text aloud with Azure AI Speech** and saves the audio file:
-
-```bash
-python -m audioanalyser -tts "hello" greeting
-```
-
-## The dashboard
-
-**`-s` starts a local web server on port 8080** with a dashboard for
-recording, transcribing, analysing, generating recommendations and reading
-the results, and the same actions as HTTP endpoints. It serves the
-`dashboard/` folder of the repository, so run it from a clone.
-
-## Where it stops
-
-- It needs Azure: transcription, analysis, translation and text to speech
-  have no offline alternative in the code.
-- The command line handles one task per run; there is no single command
-  for the whole pipeline.
-- Folders and keys come from environment variables, usually a `.env` file;
-  there is no configuration file of its own.
+`spectrum serve` starts a local web UI and REST API for recording,
+analysing and browsing reports. It listens on localhost only.

@@ -1,48 +1,93 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Fournisseurs de recommandations : OpenAI, Anthropic, Gemini, Ollama et CLI | Audio Analyser"
-description: "Les six fournisseurs de modèles de langage qu'Audio Analyser peut utiliser pour les résumés et les recommandations, leurs modèles par défaut, leur mode d'authentification et la destination de vos transcriptions."
-keywords: "fournisseurs llm audio analyser, openai, anthropic claude, google gemini, llm local ollama, cli claude code"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Moteurs | Spectrum"
+description: "Les moteurs de traitement que l'outil d'exemple peut utiliser : local, distant et hybride."
+keywords: "moteur vocal, transcription locale, service vocal distant"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "providers"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Fournisseurs"
-headline: "Choisissez qui lit vos transcriptions"
-lead: "Réglez LLM_PROVIDER sur l'un des six moteurs. Le reste d'Audio Analyser fonctionne de la même façon quel que soit votre choix."
+eyebrow: "Moteurs"
+headline: "Choisissez le moteur qui écoute votre audio"
+lead: "Un seul réglage, ENGINE, choisit où tourne la reconnaissance vocale."
 nav_providers: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
+repo_label: "Code source"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
+nav_feature_2_title: "Transcription"
+nav_feature_2_desc: "Des transcriptions horodatées."
+nav_feature_3_title: "Analyse du signal"
+nav_feature_3_desc: "Niveaux, sonie et spectre."
+nav_feature_4_title: "Tableau de bord"
+nav_feature_4_desc: "Une interface web locale et une API REST."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et analyser un premier fichier."
+nav_doc_2_title: "Référence"
+nav_doc_2_desc: "Commandes et configuration."
+nav_doc_3_title: "Moteurs"
+nav_doc_3_desc: "Moteurs de traitement locaux et distants."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements récents."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Transcription"
+footer_feature_3_label: "Analyse du signal"
+footer_feature_4_label: "Rapports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Tableau de bord"
+footer_doc_1_label: "Référence"
+footer_doc_2_label: "Moteurs"
+footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Les six fournisseurs
+## Local
 
-| `LLM_PROVIDER` | Modèle par défaut | Authentification | Installation supplémentaire |
-| :--- | :--- | :--- | :--- |
-| `openai` (par défaut) | `gpt-4.1-mini` | `GPT3_API_KEY` | Aucune |
-| `anthropic` | `claude-opus-5` | `ANTHROPIC_API_KEY`, ou une session `ant auth login` enregistrée | `pip install anthropic` |
-| `gemini` | `gemini-2.5-flash` | `GEMINI_API_KEY`, ou Vertex AI avec `GOOGLE_CLOUD_PROJECT` | `pip install google-genai` |
-| `ollama` | `llama3.1` | Aucune | Un serveur Ollama actif avec le modèle téléchargé |
-| `claude-cli` | Celui de la CLI | Une CLI Claude Code connectée | La CLI |
-| `agy-cli` | Celui de la CLI | Une CLI Agy connectée | La CLI |
+Le choix par défaut. Un modèle sur votre machine transcrit l'audio ; rien
+n'est envoyé et aucune clé n'est nécessaire. C'est l'option la plus lente
+sur un matériel modeste.
 
-`LLM_MODEL` remplace le modèle par défaut de n'importe quel fournisseur.
-Pour `openai`, l'ancien réglage `OPENAI_MODEL` fonctionne encore lorsque
-`LLM_MODEL` n'est pas défini.
+## Distant
 
-## Lequel garde mes données en local ?
+Un service vocal hébergé de votre choix. Réglez `ENGINE=remote` et
+`ENGINE_KEY` avec votre clé. L'audio est envoyé à ce service, selon ses
+conditions.
 
-`ollama`. Il s'adresse au serveur indiqué par `OLLAMA_HOST`,
-`http://localhost:11434` par défaut : avec un serveur local, les
-transcriptions ne quittent jamais la machine. Tous les autres fournisseurs
-envoient les transcriptions à leur service.
+## Hybride
 
-## Et si le SDK manque ?
-
-Les SDK des fournisseurs ne sont importés qu'à l'usage : en installer un
-n'oblige jamais à installer les autres. Choisir un fournisseur dont le SDK
-n'est pas installé s'arrête sur une erreur qui nomme le paquet à
-installer, et une valeur inconnue de `LLM_PROVIDER` liste les noms
-valides.
+L'analyse du signal tourne en local et seuls les segments de parole
+choisis sont envoyés au moteur distant.

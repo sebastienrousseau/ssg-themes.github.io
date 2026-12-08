@@ -1,57 +1,91 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Sécurité : où va votre audio, et signaler une vulnérabilité | Audio Analyser"
-description: "Ce qu'Audio Analyser envoie à Azure et aux fournisseurs de modèles de langage, comment il gère les clés, ce que vérifie la CI et comment signaler une vulnérabilité."
-keywords: "sécurité audio analyser, confidentialité azure speech, signaler une vulnérabilité"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Sécurité | Spectrum"
+description: "Comment l'outil d'exemple traite les clés, l'audio et les appels réseau, et comment signaler une vulnérabilité."
+keywords: "sécurité outil audio, clés d'api, signaler une vulnérabilité"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Où va votre audio"
-lead: "Audio Analyser s'exécute sur votre machine. Voici les seuls endroits où il envoie des données."
+headline: "Vos clés, votre audio"
+lead: "Ce qui quitte votre machine, et comment signaler un problème."
 nav_security: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
+repo_label: "Code source"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
+nav_feature_2_title: "Transcription"
+nav_feature_2_desc: "Des transcriptions horodatées."
+nav_feature_3_title: "Analyse du signal"
+nav_feature_3_desc: "Niveaux, sonie et spectre."
+nav_feature_4_title: "Tableau de bord"
+nav_feature_4_desc: "Une interface web locale et une API REST."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et analyser un premier fichier."
+nav_doc_2_title: "Référence"
+nav_doc_2_desc: "Commandes et configuration."
+nav_doc_3_title: "Moteurs"
+nav_doc_3_desc: "Moteurs de traitement locaux et distants."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements récents."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Transcription"
+footer_feature_3_label: "Analyse du signal"
+footer_feature_4_label: "Rapports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Tableau de bord"
+footer_doc_1_label: "Référence"
+footer_doc_2_label: "Moteurs"
+footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
 ## Qu'est-ce qui quitte la machine ?
 
-| Commande | Envoie | Vers |
-| :--- | :--- | :--- |
-| `-stt` | L'audio | Azure AI Speech |
-| `-ta` | Les transcriptions | Azure AI Language |
-| `-t` | Les transcriptions | Azure AI Translator |
-| `-tts` | Le texte | Azure AI Speech |
-| `-sum` | Les transcriptions | Votre `LLM_PROVIDER` ; rien avec un serveur Ollama local |
-| `-rec`, `-s` | Rien | En local uniquement |
+Avec `ENGINE=local`, rien. Avec un moteur distant, l'audio que vous lui
+envoyez, en HTTPS. Le tableau de bord n'écoute que sur localhost.
 
-Les résultats restent dans des dossiers locaux et une base SQLite locale.
+## Où sont gardées les clés ?
 
-## Où sont les clés ?
-
-Dans des variables d'environnement, normalement un fichier `.env` dans le
-répertoire de travail. Gardez-le hors du contrôle de version ; le
-`.gitignore` du dépôt exclut `.env`.
-
-## Peut-on exposer le tableau de bord ?
-
-Non. `-s` démarre un serveur web de développement sans authentification,
-prévu pour être utilisé sur votre propre machine. N'exposez pas le port
-8080 à un réseau auquel vous ne faites pas confiance.
-
-## Que vérifie la CI ?
-
-Chaque push et chaque pull request vers `main` et les branches `feat/`
-lance la suite de tests avec un seuil de couverture de 95 %, flake8, pylint
-et bandit. Dependabot surveille les dépendances Python et les GitHub
-Actions, et CodeQL analyse le code.
+Dans un fichier `.env` local, que l'outil n'écrit jamais dans ses
+résultats ni ses journaux.
 
 ## Comment signaler une vulnérabilité ?
 
-Utilisez [GitHub private vulnerability reporting](https://github.com/sebastienrousseau/audioanalyser.github.io/security/advisories/new), comme l'indique la
-[politique de sécurité](https://github.com/sebastienrousseau/audioanalyser.github.io/security/policy) du dépôt. N'ouvrez pas de ticket
-public. Les coordonnées lisibles par machine sont dans
-[security.txt](/.well-known/security.txt).
+Écrivez à security@example.com, comme l'indique le fichier
+[security.txt](/.well-known/security.txt). N'ouvrez pas de ticket public.

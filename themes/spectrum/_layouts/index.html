@@ -12,11 +12,9 @@
       </div>
     </div>
     <!--
-      Three cards, each a fact from the audioanalyser package: the
-      speech-to-text and text-analysis commands (audioanalyser/__main__.py)
-      and the six recommendation providers (llm_providers.py, PROVIDERS).
-      Decorative, so hidden from assistive technology: the same facts are
-      in the page text below.
+      Three decorative cards filled from front matter (mock_*).
+      Hidden from assistive technology: the page text below
+      carries the same facts.
     -->
     <div class="hero-stage" aria-hidden="true">
       <div class="hero-glow"></div>
@@ -24,27 +22,27 @@
         <div class="mock-row">
           <svg class="mock-icon" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3" /><path d="M5 10v1a7 7 0 0 0 14 0v-1" /><line x1="12" y1="18" x2="12" y2="22" /></svg>
         </div>
-        <p class="mock-label">Speech to text</p>
-        <strong class="mock-amount">Transcript</strong>
+        <p class="mock-label">{{mock_1_label}}</p>
+        <strong class="mock-amount">{{mock_1_value}}</strong>
         <div class="mock-row">
-          <span class="mock-mono">-stt meeting.wav</span>
-          <span class="mock-pill">Azure AI Speech</span>
+          <span class="mock-mono">{{mock_1_code}}</span>
+          <span class="mock-pill">{{mock_1_tag}}</span>
         </div>
       </div>
       <div class="mock mock-growth">
-        <p class="mock-label mock-label-clay">Text analysis</p>
-        <strong class="mock-amount">Sentiment <span class="mock-pill">entities</span></strong>
+        <p class="mock-label mock-label-clay">{{mock_2_label}}</p>
+        <strong class="mock-amount">{{mock_2_value}} <span class="mock-pill">{{mock_2_value_tag}}</span></strong>
         <div class="mock-row">
-          <span class="mock-mono">-ta</span>
-          <span class="mock-pill">key phrases</span>
+          <span class="mock-mono">{{mock_2_code}}</span>
+          <span class="mock-pill">{{mock_2_tag}}</span>
         </div>
       </div>
       <div class="mock mock-phone">
         <span class="mock-notch"></span>
         <div class="mock-notice">
-          <p class="mock-notice-title">Recommendations</p>
-          <strong class="mock-notice-amount">6 providers</strong>
-          <p class="mock-notice-meta">LLM_PROVIDER=ollama keeps text local</p>
+          <p class="mock-notice-title">{{mock_3_label}}</p>
+          <strong class="mock-notice-amount">{{mock_3_value}}</strong>
+          <p class="mock-notice-meta">{{mock_3_meta}}</p>
         </div>
       </div>
     </div>
@@ -54,13 +52,13 @@
 
 <section class="section section-partners" aria-labelledby="targets-heading">
   <div class="container">
-    <h2 class="section-label" id="targets-heading">Works with</h2>
+    <h2 class="section-label" id="targets-heading">{{partners_heading}}</h2>
     <ul class="partners">
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" /></svg><span>Azure AI Speech</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" /></svg><span>Azure AI Language</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg><span>Azure AI Translator</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg><span>OpenAI, Anthropic, Gemini</span></li>
-      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /></svg><span>Ollama, locally</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" /></svg><span>{{partner_1}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z" /></svg><span>{{partner_2}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg><span>{{partner_3}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg><span>{{partner_4}}</span></li>
+      <li class="partner"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /></svg><span>{{partner_5}}</span></li>
     </ul>
   </div>
 </section>
@@ -69,45 +67,45 @@
   <div class="container stack">
     <div class="section-head">
       <p class="eyebrow">What it does</p>
-      <h2 id="features-heading">From a recording to a report</h2>
+      <h2 id="features-heading">{{feature_heading}}</h2>
       <p class="lead">Each card opens its section on the features page.</p>
     </div>
     <div class="grid grid-3">
       <article class="card">
         <span class="icon-badge badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="4" /></svg></span>
-        <h3>Recording</h3>
-        <p>Record from the microphone, ten seconds of mono 44.1 kHz audio by default, or with settings from a JSON file.</p>
-        <a class="card-link" href="{{site_path}}features/#recording">Recording settings</a>
+        <h3>{{feature_1_title}}</h3>
+        <p>{{feature_1_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_1_path}}">{{feature_1_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3" /><path d="M5 10v1a7 7 0 0 0 14 0v-1" /><line x1="12" y1="18" x2="12" y2="22" /></svg></span>
-        <h3>Speech to text</h3>
-        <p>Transcribe audio files with Azure AI Speech, saving text, JSON and a row in a SQLite database.</p>
-        <a class="card-link" href="{{site_path}}features/#speech-to-text">How transcription works</a>
+        <h3>{{feature_2_title}}</h3>
+        <p>{{feature_2_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_2_path}}">{{feature_2_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" /></svg></span>
-        <h3>Text analysis</h3>
-        <p>Sentiment, named entities, key phrases and language for each transcript, from Azure AI Language.</p>
-        <a class="card-link" href="{{site_path}}features/#text-analysis">What is analysed</a>
+        <h3>{{feature_3_title}}</h3>
+        <p>{{feature_3_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_3_path}}">{{feature_3_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg></span>
-        <h3>Recommendations</h3>
-        <p>Summaries and recommendations from OpenAI, Anthropic, Gemini, a local Ollama model or a signed-in CLI.</p>
-        <a class="card-link" href="{{site_path}}features/#recommendations">Choose a provider</a>
+        <h3>{{feature_4_title}}</h3>
+        <p>{{feature_4_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_4_path}}">{{feature_4_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><line x1="2" y1="12" x2="22" y2="12" /><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" /></svg></span>
-        <h3>Translation and speech</h3>
-        <p>Translate transcripts with Azure AI Translator, and turn text back into speech with Azure AI Speech.</p>
-        <a class="card-link" href="{{site_path}}features/#translation-and-text-to-speech">Translation and speech</a>
+        <h3>{{feature_5_title}}</h3>
+        <p>{{feature_5_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_5_path}}">{{feature_5_link}}</a>
       </article>
       <article class="card">
         <span class="icon-badge badge-navy" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg></span>
-        <h3>A local dashboard</h3>
-        <p>A web UI and REST API on port 8080 for recording, transcribing, analysing and reading reports.</p>
-        <a class="card-link" href="{{site_path}}features/#the-dashboard">The dashboard</a>
+        <h3>{{feature_6_title}}</h3>
+        <p>{{feature_6_text}}</p>
+        <a class="card-link" href="{{site_path}}{{feature_6_path}}">{{feature_6_link}}</a>
       </article>
     </div>
   </div>
@@ -116,28 +114,28 @@
 <section class="section section-soft" id="providers" aria-labelledby="providers-heading">
   <div class="container stack">
     <div class="section-head">
-      <p class="eyebrow">Providers</p>
-      <h2 id="providers-heading">Pick where the text goes</h2>
-      <p class="lead">Three of the six providers, with their default models. LLM_MODEL overrides any of them.</p>
+      <p class="eyebrow">{{showcase_eyebrow}}</p>
+      <h2 id="providers-heading">{{showcase_heading}}</h2>
+      <p class="lead">{{showcase_lead}}</p>
     </div>
     <div class="grid grid-3">
       <article class="card">
-        <p class="tag tag-blue">openai</p>
-        <h3>The default</h3>
-        <p>gpt-4.1-mini unless you set another model. Needs an OpenAI API key.</p>
-        <a class="card-link" href="{{site_path}}providers/">All six providers</a>
+        <p class="tag tag-blue">{{showcase_1_tag}}</p>
+        <h3>{{showcase_1_title}}</h3>
+        <p>{{showcase_1_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_1_path}}">{{showcase_1_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-clay">anthropic</p>
-        <h3>Claude</h3>
-        <p>claude-opus-5 by default, with the optional anthropic dependencies and an API key.</p>
-        <a class="card-link" href="{{site_path}}providers/">All six providers</a>
+        <p class="tag tag-clay">{{showcase_2_tag}}</p>
+        <h3>{{showcase_2_title}}</h3>
+        <p>{{showcase_2_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_2_path}}">{{showcase_2_link}}</a>
       </article>
       <article class="card">
-        <p class="tag tag-green">ollama</p>
-        <h3>On your machine</h3>
-        <p>llama3.1 by default, through a local Ollama server: no key, and transcripts stay on the machine.</p>
-        <a class="card-link" href="{{site_path}}providers/">All six providers</a>
+        <p class="tag tag-green">{{showcase_3_tag}}</p>
+        <h3>{{showcase_3_title}}</h3>
+        <p>{{showcase_3_text}}</p>
+        <a class="card-link" href="{{site_path}}{{showcase_3_path}}">{{showcase_3_link}}</a>
       </article>
     </div>
   </div>
@@ -147,11 +145,11 @@
   <div class="container dev-grid">
     <div class="dev-copy stack">
       <p class="eyebrow eyebrow-clay">Install</p>
-      <h2 id="dev-heading">Run it from a clone</h2>
-      <p class="lead dev-lead">Clone the repository, install the pinned requirements and put your Azure keys in a .env file. Audio Analyser needs Python 3.10 or newer, and PortAudio for recording.</p>
-      <ul class="pills" aria-label="Commands">
-        <li class="pill">python -m audioanalyser -s</li>
-        <li class="pill">python -m audioanalyser -sum</li>
+      <h2 id="dev-heading">{{dev_heading}}</h2>
+      <p class="lead dev-lead">{{dev_lead}}</p>
+      <ul class="pills" aria-label="{{dev_pills_label}}">
+        <li class="pill">{{dev_pill_1}}</li>
+        <li class="pill">{{dev_pill_2}}</li>
       </ul>
       <div class="cta-row">
         <a class="btn btn-hero-primary" href="{{site_path}}getting-started/">Read the getting started guide</a>
@@ -161,17 +159,9 @@
     <figure class="code-window">
       <figcaption class="code-titlebar">
         <span class="traffic" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span class="code-filename">terminal</span>
+        <span class="code-filename">{{code_filename}}</span>
       </figcaption>
-      <pre class="code-body"><code><span class="syn-function">git</span> clone https://github.com/sebastienrousseau/audioanalyser.github.io.git
-<span class="syn-keyword">cd</span> audioanalyser.github.io
-<span class="syn-function">pip</span> install -r requirements.txt
-<span class="syn-function">cp</span> env.example .env   <span class="syn-comment"># then fill in your keys</span>
-
-<span class="syn-comment"># Transcribe, analyse, then summarise</span>
-<span class="syn-function">python</span> -m audioanalyser -stt meeting.wav
-<span class="syn-function">python</span> -m audioanalyser -ta
-<span class="syn-function">python</span> -m audioanalyser -sum</code></pre>
+      <pre class="code-body"><code>{{!code_html}}</code></pre>
     </figure>
   </div>
 </section>
@@ -181,29 +171,29 @@
     <div class="card governance-card">
       <div class="stack">
         <div class="eyebrow eyebrow-green">Security</div>
-        <h2 id="trust-heading">Your keys, your files</h2>
-        <p class="lead">Audio Analyser runs on your machine and sends audio and text only to the services you configure.</p>
-        <p>Keys live in a local .env file. Audio goes to Azure for transcription; transcripts go to Azure for analysis and to the language-model provider you choose, or nowhere at all with Ollama. The security page lists every outbound call.</p>
+        <h2 id="trust-heading">{{trust_heading}}</h2>
+        <p class="lead">{{trust_lead}}</p>
+        <p>{{trust_text}}</p>
         <div class="cta-row">
-          <a class="btn btn-primary" href="{{site_path}}security/">Read the security page</a>
+          <a class="btn btn-primary" href="{{site_path}}security/">{{trust_cta}}</a>
         </div>
       </div>
       <dl class="metrics">
         <div class="metric">
-          <dt>Tests passing</dt>
-          <dd>306</dd>
+          <dt>{{metric_1_label}}</dt>
+          <dd>{{metric_1_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Coverage floor in CI</dt>
-          <dd>95%</dd>
+          <dt>{{metric_2_label}}</dt>
+          <dd>{{metric_2_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Static analysis</dt>
-          <dd>flake8, pylint, bandit</dd>
+          <dt>{{metric_3_label}}</dt>
+          <dd>{{metric_3_value}}</dd>
         </div>
         <div class="metric">
-          <dt>Licence</dt>
-          <dd>Apache-2.0 or MIT</dd>
+          <dt>{{metric_4_label}}</dt>
+          <dd>{{metric_4_value}}</dd>
         </div>
       </dl>
     </div>
@@ -214,31 +204,31 @@
   <div class="container stack">
     <div class="section-head section-head-centred">
       <p class="eyebrow">In numbers</p>
-      <h2 id="scale-heading">What the repository ships</h2>
-      <p class="lead mx-auto">Counted from the repository's main branch in October 2026.</p>
+      <h2 id="scale-heading">{{stats_heading}}</h2>
+      <p class="lead mx-auto">{{stats_lead}}</p>
     </div>
     <dl class="grid grid-4 stats">
       <div class="stat">
-        <dt>Commands</dt>
-        <dd>7</dd>
+        <dt>{{stat_1_label}}</dt>
+        <dd>{{stat_1_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Language-model providers</dt>
-        <dd>6</dd>
+        <dt>{{stat_2_label}}</dt>
+        <dd>{{stat_2_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Azure AI services</dt>
-        <dd>3</dd>
+        <dt>{{stat_3_label}}</dt>
+        <dd>{{stat_3_value}}</dd>
       </div>
       <div class="stat">
-        <dt>Minimum Python</dt>
-        <dd>3.10</dd>
+        <dt>{{stat_4_label}}</dt>
+        <dd>{{stat_4_value}}</dd>
       </div>
     </dl>
-    <ul class="stream" aria-label="Where Audio Analyser is published">
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>Source: main branch on GitHub</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>PyPI: 0.0.6, February 2024</li>
-      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>GitHub release: v0.0.7</li>
+    <ul class="stream" aria-label="{{stream_label}}">
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_1}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_2}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_3}}</li>
     </ul>
   </div>
 </section>
@@ -248,7 +238,7 @@
     <div class="prose">{{!content}}</div>
     <div class="cta-row">
       <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-      <a class="btn btn-secondary" href="https://github.com/sebastienrousseau/audioanalyser.github.io">Source on GitHub</a>
+      <a class="btn btn-secondary" href="{{repo_url}}">{{repo_label}}</a>
     </div>
   </div>
 </section>

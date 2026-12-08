@@ -1,83 +1,100 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Prise en main d'Audio Analyser : installer, configurer et lancer | Audio Analyser"
-description: "Clonez Audio Analyser, installez ses dépendances épinglées, configurez les clés Azure et les dossiers dans un fichier .env, puis transcrivez, analysez et résumez un premier enregistrement."
-keywords: "installer audio analyser, configuration audioanalyser, clé azure speech, configuration .env"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Premiers pas | Spectrum"
+description: "Installez l'outil d'exemple, enregistrez un premier extrait et lisez son rapport."
+keywords: "installer outil audio, première transcription, premiers pas"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "getting-started"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Prise en main"
-headline: "Votre première transcription avec Audio Analyser"
-lead: "D'un clone tout neuf à une transcription, une analyse et un ensemble de recommandations."
+eyebrow: "Premiers pas"
+headline: "De l'installation au premier rapport"
+lead: "Trois étapes : installer, enregistrer, analyser."
 nav_docs: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
+repo_label: "Code source"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
+nav_feature_2_title: "Transcription"
+nav_feature_2_desc: "Des transcriptions horodatées."
+nav_feature_3_title: "Analyse du signal"
+nav_feature_3_desc: "Niveaux, sonie et spectre."
+nav_feature_4_title: "Tableau de bord"
+nav_feature_4_desc: "Une interface web locale et une API REST."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et analyser un premier fichier."
+nav_doc_2_title: "Référence"
+nav_doc_2_desc: "Commandes et configuration."
+nav_doc_3_title: "Moteurs"
+nav_doc_3_desc: "Moteurs de traitement locaux et distants."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements récents."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Transcription"
+footer_feature_3_label: "Analyse du signal"
+footer_feature_4_label: "Rapports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Tableau de bord"
+footer_doc_1_label: "Référence"
+footer_doc_2_label: "Moteurs"
+footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## De quoi ai-je besoin ?
-
-- **Python 3.10 ou plus récent.** La CI teste sur Python 3.10.
-- **PortAudio**, pour PyAudio : `portaudio19-dev` sous Debian et Ubuntu,
-  comme l'installe la CI. PyAudio ne publie des wheels que pour Windows ;
-  ailleurs, pip le compile avec PortAudio.
-- **Des ressources Azure :** une ressource Speech pour la transcription et
-  la synthèse vocale, une ressource Language pour l'analyse, et une
-  ressource Translator si vous traduisez.
-- **Un fournisseur de recommandations :** une clé d'API OpenAI, Anthropic
-  ou Gemini, ou un serveur Ollama local.
-
-## Comment l'installer ?
+## 1. Installer
 
 ```bash
-git clone https://github.com/sebastienrousseau/audioanalyser.github.io.git
-cd audioanalyser.github.io
-python -m venv .venv && . .venv/bin/activate
+git clone https://example.com/spectrum.git
+cd spectrum
 pip install -r requirements.txt
 ```
 
-`requirements.txt` épingle chaque dépendance avec son empreinte. Pour les
-fournisseurs Anthropic ou Gemini, installez aussi leur SDK :
-`pip install anthropic` ou `pip install google-genai`.
-
-## Comment le configurer ?
-
-Copiez le fichier d'environnement d'exemple et remplissez-le :
+## 2. Enregistrer
 
 ```bash
-cp env.example .env
+spectrum record --seconds 10 talk.wav
 ```
 
-Les principaux réglages :
-
-| Variable | Ce que c'est |
-| :--- | :--- |
-| `INPUT_FOLDER` | Où les enregistrements sont écrits et l'audio est lu |
-| `TRANSCRIPTS_FOLDER` | Où les transcriptions sont écrites |
-| `REPORTS_FOLDER` | Où vont les résultats d'analyse de texte |
-| `RECOMMENDATIONS_FOLDER` | Où vont les résumés et les recommandations |
-| `AZURE_AUDIO_TEXT_KEY`, `REGION` | Clé et région Azure AI Speech |
-| `AZURE_LANGUAGE_ENDPOINT`, `AZURE_LANGUAGE_KEY` | Azure AI Language |
-| `LLM_PROVIDER`, `LLM_MODEL` | Fournisseur et modèle de recommandations |
-
-La [référence](/documentation/#configuration) liste les autres.
-
-## Comment lancer une première analyse ?
+## 3. Analyser
 
 ```bash
-python -m audioanalyser -rec            # enregistre dix secondes
-python -m audioanalyser -stt meeting.wav
-python -m audioanalyser -ta
-python -m audioanalyser -sum
+spectrum transcribe talk.wav
+spectrum analyse talk.wav --report
 ```
 
-Ou démarrez le tableau de bord et faites la même chose depuis le
-navigateur :
-
-```bash
-python -m audioanalyser -s
-```
-
-puis ouvrez `http://127.0.0.1:8080/`.
+Le rapport s'ouvre depuis `reports/talk.html`. La
+[référence](/documentation/) liste chaque commande et option.

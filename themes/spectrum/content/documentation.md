@@ -1,12 +1,12 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Command and configuration reference | Audio Analyser"
-description: "Reference for Audio Analyser: every command-line flag, the environment variables each module reads, and the folders it writes to."
-keywords: "audioanalyser commands, audio analyser cli, audioanalyser environment variables"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Reference | Spectrum"
+description: "Every command and configuration setting of the sample tool."
+keywords: "audio tool commands, configuration, reference"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "documentation"
@@ -14,61 +14,84 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Reference"
 headline: "Commands and configuration"
-lead: "Checked against audioanalyser/__main__.py and the modules on the main branch."
+lead: "The sample tool's commands, then the settings it reads."
 nav_docs: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
 ---
 ## Commands
 
-Run each as `python -m audioanalyser <flag>`; one task per run.
-
-| Flag | What it does | Example |
-| :--- | :--- | :--- |
-| `-rec [settings.json]` | Record from the microphone | `-rec` |
-| `-stt <file>` | Transcribe an audio file with Azure AI Speech | `-stt meeting.wav` |
-| `-ta` | Analyse every transcript in `TRANSCRIPTS_FOLDER` | `-ta` |
-| `-sum` | Summarise transcripts and write recommendations | `-sum` |
-| `-t <codes...>` | Translate transcripts into these languages | `-t fr de` |
-| `-tts <text> <name>` | Speak the text and save it as `<name>` | `-tts "hello" greeting` |
-| `-s` | Start the dashboard on port 8080 | `-s` |
-| `-h` | Print the usage | `-h` |
+| Command | What it does |
+| :--- | :--- |
+| `record` | Records from an input device |
+| `transcribe` | Turns speech into text |
+| `analyse` | Measures levels, loudness and spectrum |
+| `report` | Writes an HTML report |
+| `export` | Writes CSV, JSON or subtitles |
+| `serve` | Starts the local dashboard |
 
 ## Configuration
 
-Settings are environment variables, read from a `.env` file in the working
-directory. `env.example` documents most of them.
+Settings come from a `.env` file in the working directory:
 
-### Folders
-
-| Variable | Used by |
-| :--- | :--- |
-| `INPUT_FOLDER` | Recording (output), transcription (input) |
-| `TRANSCRIPTS_FOLDER` | Transcription (output), analysis, recommendations, translation (input) |
-| `REPORTS_FOLDER` | Analysis (output) |
-| `RECOMMENDATIONS_FOLDER` | Recommendations (output) |
-| `TRANSLATIONS_FOLDER` | Translation (output) |
-| `RECORDS_FOLDER` | Text to speech (output) |
-
-### Azure
-
-| Variable | Service |
-| :--- | :--- |
-| `AZURE_AUDIO_TEXT_KEY`, `REGION`, `AUDIO_EXTENSION` | Azure AI Speech |
-| `AZURE_LANGUAGE_ENDPOINT`, `AZURE_LANGUAGE_KEY` | Azure AI Language |
-| `AZURE_TRANSLATOR_KEY`, `AZURE_TRANSLATOR_ENDPOINT`, `TRANSLATIONS_LANGUAGES` | Azure AI Translator |
-| `TRANSCRIPTS_DB_TABLE_NAME`, `ANALYSIS_DB_TABLE_NAME` | SQLite table names |
-
-### Recommendations
-
-| Variable | Meaning |
-| :--- | :--- |
-| `LLM_PROVIDER` | `openai` (default), `anthropic`, `gemini`, `ollama`, `claude-cli`, `agy-cli` |
-| `LLM_MODEL` | Model for the chosen provider; overrides its default |
-| `GPT3_API_KEY`, `OPENAI_MODEL` | OpenAI key, and the older model setting |
-| `ANTHROPIC_API_KEY` | Anthropic key |
-| `GEMINI_API_KEY`, `GOOGLE_CLOUD_PROJECT`, `GOOGLE_CLOUD_LOCATION` | Gemini, by key or through Vertex AI |
-| `OLLAMA_HOST` | Ollama server, `http://localhost:11434` by default |
-
-### Recording
-
-`CHANNELS`, `CHUNK`, `FORMAT`, `RATE` and `RECORD_SECONDS` set the recording
-defaults; a settings file passed to `-rec` overrides them.
+| Setting | Default | Meaning |
+| :--- | :--- | :--- |
+| `ENGINE` | `local` | Which [provider](/providers/) transcribes |
+| `ENGINE_KEY` | none | API key for a remote engine |
+| `OUTPUT_DIR` | `reports` | Where results are written |

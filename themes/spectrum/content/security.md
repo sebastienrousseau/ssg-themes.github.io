@@ -1,56 +1,91 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Security: where your audio goes, and reporting vulnerabilities | Audio Analyser"
-description: "What Audio Analyser sends to Azure and to language-model providers, how it handles keys, what CI checks, and how to report a vulnerability."
-keywords: "audio analyser security, azure speech privacy, report vulnerability"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Security | Spectrum"
+description: "How the sample tool handles keys, audio and network calls, and how to report a vulnerability."
+keywords: "audio tool security, api keys, report a vulnerability"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Security"
-headline: "Where your audio goes"
-lead: "Audio Analyser runs on your machine. These are the only places it sends data."
+headline: "Your keys, your audio"
+lead: "What leaves your machine, and how to report a problem."
 nav_security: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
 ---
 ## What leaves the machine?
 
-| Command | Sends | To |
-| :--- | :--- | :--- |
-| `-stt` | Audio | Azure AI Speech |
-| `-ta` | Transcripts | Azure AI Language |
-| `-t` | Transcripts | Azure AI Translator |
-| `-tts` | Text | Azure AI Speech |
-| `-sum` | Transcripts | Your `LLM_PROVIDER`; nothing with a local Ollama server |
-| `-rec`, `-s` | Nothing | Local only |
+With `ENGINE=local`, nothing. With a remote engine, the audio you send to
+it, over HTTPS. The dashboard listens on localhost only.
 
-Results stay in local folders and a local SQLite database.
+## Where are keys kept?
 
-## Where are the keys?
-
-In environment variables, normally a `.env` file in the working directory.
-Keep it out of version control; the repository's `.gitignore` excludes
-`.env`.
-
-## Is the dashboard safe to expose?
-
-No. `-s` starts a development web server with no authentication, meant for
-use on your own machine. Do not expose port 8080 to a network you do not
-trust.
-
-## What does CI check?
-
-Every push and pull request to `main` and `feat/` branches runs the test
-suite with a 95% coverage floor, flake8, pylint and bandit. Dependabot watches the Python dependencies and
-the GitHub Actions, and CodeQL scans the code.
+In a local `.env` file that the tool never writes to its output or logs.
 
 ## How do I report a vulnerability?
 
-Use [GitHub private vulnerability reporting](https://github.com/sebastienrousseau/audioanalyser.github.io/security/advisories/new), as the repository's
-[security policy](https://github.com/sebastienrousseau/audioanalyser.github.io/security/policy). Do not open a public issue.
-Machine-readable contact details are in
-[security.txt](/.well-known/security.txt).
+Email security@example.com, as the
+[security.txt](/.well-known/security.txt) file says. Please do not open a
+public issue.

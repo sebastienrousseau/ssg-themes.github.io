@@ -1,12 +1,12 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Déclaration d'accessibilité | Audio Analyser"
-description: "Comment le site d'Audio Analyser est conçu pour être accessible, comment il est vérifié à chaque construction et comment signaler un obstacle."
-keywords: "accessibilité audio analyser, déclaration d'accessibilité"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Accessibilité | Spectrum"
+description: "L'objectif d'accessibilité de ce site et comment signaler un obstacle."
+keywords: "déclaration d'accessibilité, wcag"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "accessibility"
@@ -14,29 +14,77 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
 headline: "Déclaration d'accessibilité"
-lead: "Ce site vise à être utilisable par tout le monde, avec n'importe quel périphérique de saisie et n'importe quelle technologie d'assistance."
+lead: "Ce que vise ce site, et comment nous dire quand il n'y parvient pas."
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
+repo_label: "Code source"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
+nav_feature_2_title: "Transcription"
+nav_feature_2_desc: "Des transcriptions horodatées."
+nav_feature_3_title: "Analyse du signal"
+nav_feature_3_desc: "Niveaux, sonie et spectre."
+nav_feature_4_title: "Tableau de bord"
+nav_feature_4_desc: "Une interface web locale et une API REST."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et analyser un premier fichier."
+nav_doc_2_title: "Référence"
+nav_doc_2_desc: "Commandes et configuration."
+nav_doc_3_title: "Moteurs"
+nav_doc_3_desc: "Moteurs de traitement locaux et distants."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements récents."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Transcription"
+footer_feature_3_label: "Analyse du signal"
+footer_feature_4_label: "Rapports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Tableau de bord"
+footer_doc_1_label: "Référence"
+footer_doc_2_label: "Moteurs"
+footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Comment le site est-il conçu pour l'accessibilité ?
+## Objectif
 
-- Le site utilise le thème Prism, avec des couleurs tirées du logo d'Audio
-  Analyser. Chaque paire de couleurs de texte est vérifiée à un rapport de
-  contraste d'au moins 7:1, et les bordures et anneaux de focus à 3:1, en
-  mode clair comme en mode sombre ; la construction échoue si l'un d'eux
-  est insuffisant.
-- La navigation fonctionne sans JavaScript ; les menus sont des boutons de
-  divulgation dont l'état déplié est annoncé, et la touche Échap les ferme.
-- Chaque page a un lien d'évitement, un seul titre de niveau un et un
-  attribut de langue.
-- Les thèmes clair, sombre et système sont disponibles depuis l'en-tête.
+Ce site vise le niveau AA des WCAG 2.2, avec un contraste du texte de
+niveau AAA, en mode clair comme en mode sombre.
 
-## Comment est-il vérifié ?
+## Ce que nous faisons
 
-Chaque construction exécute la vérification des contrastes et l'audit du
-générateur de site, qui comprend ses vérifications WCAG, et échoue si la
-barrière de qualité du générateur signale un problème.
+Le thème garde un lien d'évitement, un focus visible, des cibles tactiles
+de 44 px et un menu qui fonctionne sans JavaScript.
 
-## Comment signaler un obstacle ?
+## Signaler un obstacle
 
-Utilisez le [formulaire de contact](/contact/) ou
-[ouvrez un ticket](https://github.com/sebastienrousseau/audioanalyser.github.io/issues) en décrivant la page et le problème, et il
-sera corrigé.
+Utilisez la [page contact](/contact/) en indiquant la page et ce qui vous
+a gêné.

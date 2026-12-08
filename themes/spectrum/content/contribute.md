@@ -1,55 +1,89 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Contributing to Audio Analyser | Audio Analyser"
-description: "How to report a bug, suggest a feature or send a change to Audio Analyser: setting up, running the tests and linters, and opening a pull request."
-keywords: "contribute to audio analyser, audioanalyser development, pytest"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Contributing | Spectrum"
+description: "How to contribute code, documentation or translations to the sample project."
+keywords: "contribute, pull request, development setup"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contributing to Audio Analyser"
-lead: "Bug reports, documentation fixes and code are all welcome."
+headline: "Help improve the project"
+lead: "Small, focused changes are the easiest to review."
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
 ---
-## How do I report a bug or ask for a feature?
+## Set up
 
-[Open an issue](https://github.com/sebastienrousseau/audioanalyser.github.io/issues) with the steps to reproduce, what you
-expected and what happened, and your Python version and operating system.
-Report security problems by email instead, as the
-[security page](/security/#how-do-i-report-a-vulnerability) explains.
+Clone the repository, install the development requirements and run the
+tests before you change anything.
 
-## How do I set up the repository?
+## Make a change
 
-```bash
-git clone https://github.com/sebastienrousseau/audioanalyser.github.io.git
-cd audioanalyser.github.io
-pip install -r requirements.txt pytest pytest-cov flake8 pylint bandit
-```
+Keep each change to one purpose, add a test when behaviour changes, and
+describe what and why in the pull request.
 
-## How do I check a change?
+## Report a security problem
 
-```bash
-pytest                                # tests, 95% coverage floor
-flake8
-pylint audioanalyser/
-bandit -c .bandit.yml -r audioanalyser/
-```
-
-The tests replace PyAudio with a stub when PortAudio is not installed, and
-deselect the integration tests that need a live Ollama server; run those
-with `pytest -m integration`.
-
-## How do I send a change?
-
-Create a branch, make the change with its tests, run the checks above and
-open a pull request against `main`.
-
-## What about this website?
-
-The site's source is in `_posts/` and `_layouts/` of the same repository;
-`make build` builds and checks it.
+Not in public: see the [security page](/security/#how-do-i-report-a-vulnerability).

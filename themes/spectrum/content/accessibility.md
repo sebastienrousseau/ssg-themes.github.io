@@ -1,12 +1,12 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Accessibility statement | Audio Analyser"
-description: "How the Audio Analyser website is built to be accessible, how it is checked on every build, and how to report a barrier."
-keywords: "audio analyser accessibility, accessibility statement"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Accessibility | Spectrum"
+description: "The accessibility target of this site and how to report a barrier."
+keywords: "accessibility statement, wcag"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 translation_key: "accessibility"
@@ -14,27 +14,77 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
 headline: "Accessibility statement"
-lead: "This site aims to be usable by everyone, with any input device and any assistive technology."
+lead: "What this site aims for, and how to tell us when it falls short."
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
 ---
-## How is the site built for accessibility?
+## Target
 
-- The site uses the Prism theme with colours taken from the Audio Analyser
-  logo. Every text colour pair is checked at a contrast ratio of at least
-  7:1, and borders and focus rings at 3:1, in light and dark mode; the build
-  fails if one falls short.
-- Navigation works without JavaScript; the menus are disclosure buttons with
-  their expanded state announced, and Escape closes them.
-- Every page has a skip link, one level-one heading and a language attribute.
-- Light, dark and system themes are available from the header.
+This site aims to meet WCAG 2.2 at level AA, with text contrast at level
+AAA, in light and dark modes.
 
-## How is it checked?
+## What we do
 
-Every build runs the contrast check and the site generator's audit, which
-includes its WCAG checks, and fails if the generator's quality gate reports
-an issue.
+The theme keeps a skip link, visible focus, 44px touch targets and a menu
+that works without JavaScript.
 
-## How do I report a barrier?
+## Report a barrier
 
-Use the [contact form](/contact/) or
-[open an issue](https://github.com/sebastienrousseau/audioanalyser.github.io/issues) describing the page and the problem, and it
-will be fixed.
+Use the [contact page](/contact/) and say which page and what got in the
+way.

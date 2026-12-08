@@ -1,42 +1,90 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Confidentialité : ce que ce site collecte | Audio Analyser"
-description: "Ce que deviennent vos données sur le site d'Audio Analyser : l'hébergement sur GitHub Pages, le formulaire de contact et la préférence de thème enregistrée dans votre navigateur."
-keywords: "confidentialité audio analyser, politique de confidentialité"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Confidentialité | Spectrum"
+description: "Ce que ce site collecte : aucun cookie, aucune mesure d'audience, et un message de contact seulement si vous en envoyez un."
+keywords: "politique de confidentialité, cookies, mesure d'audience"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Ce que ce site collecte"
-lead: "Très peu, et rien qui vous identifie, sauf si vous envoyez un message."
+headline: "Avis de confidentialité"
+lead: "Ce site ne dépose aucun cookie et ne mesure pas l'audience."
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
+repo_label: "Code source"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
+nav_feature_2_title: "Transcription"
+nav_feature_2_desc: "Des transcriptions horodatées."
+nav_feature_3_title: "Analyse du signal"
+nav_feature_3_desc: "Niveaux, sonie et spectre."
+nav_feature_4_title: "Tableau de bord"
+nav_feature_4_desc: "Une interface web locale et une API REST."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et analyser un premier fichier."
+nav_doc_2_title: "Référence"
+nav_doc_2_desc: "Commandes et configuration."
+nav_doc_3_title: "Moteurs"
+nav_doc_3_desc: "Moteurs de traitement locaux et distants."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements récents."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Transcription"
+footer_feature_3_label: "Analyse du signal"
+footer_feature_4_label: "Rapports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Tableau de bord"
+footer_doc_1_label: "Référence"
+footer_doc_2_label: "Moteurs"
+footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Que conserve le site lui-même ?
+## Ce que ce site collecte
 
-Uniquement votre choix de thème clair, sombre ou système, enregistré dans
-le stockage local de votre navigateur pour que la page suivante l'utilise.
-Le site ne dépose aucun cookie et n'utilise aucun outil de mesure
-d'audience.
+Rien de lui-même : aucun cookie, aucune mesure d'audience et aucune
+requête tierce.
 
-## Qui l'héberge ?
+## Le formulaire de contact
 
-Le site est servi par GitHub Pages, qui traite les données techniques que
-porte toute requête web, comme votre adresse IP, selon la politique de
-confidentialité de GitHub.
-
-## Que devient un message que j'envoie ?
-
-Le formulaire de contact envoie vers Formspree, qui le transmet par e-mail.
-Votre nom, votre adresse e-mail et votre message servent uniquement à vous
+Un message envoyé depuis la [page contact](/contact/) ne sert qu'à vous
 répondre.
 
-## Et l'application ?
+## L'outil
 
-Audio Analyser s'exécute sur votre machine et envoie l'audio et le texte
-aux services que vous configurez ; la
-[page sécurité](/security/#what-leaves-the-machine) les liste.
+L'outil d'exemple garde l'audio et les résultats sur votre machine, sauf
+si vous choisissez un moteur distant. Voir la [sécurité](/security/).

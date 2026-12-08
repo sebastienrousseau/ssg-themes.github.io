@@ -1,12 +1,12 @@
 ---
-name: "audioanalyser"
-short_name: "audioanalyser"
-title: "Questions fréquentes sur Audio Analyser | Audio Analyser"
-description: "Réponses sur Audio Analyser : ce qu'il fait, ce dont il a besoin, PyPI, l'usage en local, les fournisseurs, le tableau de bord, les versions de Python prises en charge et la licence."
-keywords: "faq audio analyser, audioanalyser pypi, audio analyser hors ligne, audio analyser ollama"
-author: "Sebastien Rousseau"
-date: "2026-10-26"
-news_publication_date: "2026-10-26"
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Questions fréquentes | Spectrum"
+description: "Des réponses courtes sur l'outil audio d'exemple : formats, moteurs, confidentialité et coût."
+keywords: "faq outil audio, formats pris en charge, transcription hors ligne"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
 translation_key: "faqs"
@@ -14,49 +14,81 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
 headline: "Questions fréquentes"
-lead: "La réponse courte d'abord ; chacune renvoie, quand elle existe, à la page qui donne le détail."
+lead: "Les réponses courtes d'abord ; chacune renvoie à la page détaillée."
 nav_faqs: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
+repo_label: "Code source"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
+nav_feature_2_title: "Transcription"
+nav_feature_2_desc: "Des transcriptions horodatées."
+nav_feature_3_title: "Analyse du signal"
+nav_feature_3_desc: "Niveaux, sonie et spectre."
+nav_feature_4_title: "Tableau de bord"
+nav_feature_4_desc: "Une interface web locale et une API REST."
+nav_doc_1_title: "Premiers pas"
+nav_doc_1_desc: "Installer et analyser un premier fichier."
+nav_doc_2_title: "Référence"
+nav_doc_2_desc: "Commandes et configuration."
+nav_doc_3_title: "Moteurs"
+nav_doc_3_desc: "Moteurs de traitement locaux et distants."
+nav_doc_4_title: "Journal des modifications"
+nav_doc_4_desc: "Les changements récents."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Transcription"
+footer_feature_3_label: "Analyse du signal"
+footer_feature_4_label: "Rapports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Tableau de bord"
+footer_doc_1_label: "Référence"
+footer_doc_2_label: "Moteurs"
+footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Qu'est-ce qu'Audio Analyser ?
+## Quels formats audio lit-il ?
 
-Une application Python qui enregistre, transcrit et analyse de l'audio avec
-Azure AI, et rédige des recommandations avec un modèle de langage. Voir les
-[fonctionnalités](/features/).
+WAV, FLAC, MP3 et Ogg. Voir les [fonctionnalités](/features/).
 
-## Ai-je besoin d'Azure ?
+## Fonctionne-t-il hors ligne ?
 
-Oui, pour la transcription, l'analyse, la traduction et la synthèse vocale.
-Seule l'étape des recommandations peut fonctionner sans service cloud, avec
-Ollama.
+Oui, avec le moteur local. Voir les [moteurs](/providers/).
 
-## Puis-je l'installer depuis PyPI ?
+## Puis-je l'utiliser depuis un script ?
 
-PyPI propose la version 0.0.6 de février 2024, sans le choix du
-fournisseur. Installez-le depuis un clone ; voir la
-[prise en main](/getting-started/).
+Oui : chaque commande tourne sans invite et sort avec un code non nul en
+cas d'échec.
 
-## Les transcriptions peuvent-elles rester sur ma machine ?
+## Combien coûte-t-il ?
 
-Les recommandations le peuvent, avec `LLM_PROVIDER=ollama`. La transcription
-elle-même passe toujours par Azure AI Speech. Voir la
-[page sécurité](/security/#what-leaves-the-machine).
-
-## Quel modèle de langage utilise-t-il ?
-
-`gpt-4.1-mini` d'OpenAI par défaut ; Anthropic, Gemini, Ollama et deux
-fournisseurs en ligne de commande sont aussi pris en charge. Voir les
-[fournisseurs](/providers/).
-
-## Y a-t-il une interface graphique ?
-
-Oui : `python -m audioanalyser -s` démarre un tableau de bord local sur le
-port 8080. Voir [le tableau de bord](/features/#the-dashboard).
-
-## Quelles versions de Python sont prises en charge ?
-
-Python 3.10 ou plus récent ; la CI tourne sur 3.10.
-
-## Sous quelle licence est-il publié ?
-
-Le dépôt porte la licence Apache 2.0 et la licence MIT. Voir les
-[conditions](/terms/).
+Ceci est un texte d'exemple ; un vrai site indique ici ses propres
+conditions.
