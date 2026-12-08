@@ -1,172 +1,70 @@
 ---
-version: "0.0.41"
-title: "Transparent Column-Level Database Encryption with Prisma & TypeORM"
-description: "Engineering white paper on transparent field-level authenticated encryption (XChaCha20-Poly1305) with the crypto-prisma and crypto-typeorm adapters: how they work today and what they do not yet do."
-eyebrow: "Database Security White Paper · ORM Field Encryption"
-headline: "Transparent Column-Level Database Encryption with Prisma & TypeORM"
-lead: "An architectural guide to authenticated field-level encryption in application code with the Prisma and TypeORM adapters, including their current limits."
-layout: page
-author: "Sebastien Rousseau"
-name: "Crypto Service"
-language: en-GB
-date: "2026-11-15"
-logo_alt: "Crypto Service Suite logo"
-light_trace_alt: "Pastel morphing gradient with organic glass droplets"
+layout: "page"
+title: "Field-level database encryption: Example Vault white paper"
+description: "Encrypting chosen columns before they are written, and what that costs in queries."
+eyebrow: "White papers · Engineering guide"
+headline: "Field-level database encryption"
+lead: "Encrypting chosen columns before they are written, and what that costs in queries."
+author: "SSG Theme Suite"
+language: "en-GB"
+date: "2026-01-15"
+version: "1.0.0"
+name: "Example Vault"
+brand_name: "Example Vault"
+docs_url: "https://example.com/docs/"
+repo_url: "https://example.com/source/"
+security_policy_url: "https://example.com/security/"
+form_origin: "https://example.com"
+org_id: "https://example.com/#organization"
+footer_packages_label: "The packages"
+footer_sdks_label: "The language SDKs"
+footer_docs_label: "API reference"
+footer_source_label: "Source code"
+licence_note: "Sample content under the MIT licence."
+footer_independence: "Example Vault is sample content for the Vault theme. It describes no real product, and nothing here is a validated cryptographic module."
+jsonld_site: "\u007B\"@type\": \"Organization\", \"@id\": \"https://example.com/#organization\", \"name\": \"Example Co\", \"url\": \"https://example.com/\"\u007D, \u007B\"@type\": \"SoftwareApplication\", \"@id\": \"https://example.com/#software\", \"name\": \"Example Vault\", \"applicationCategory\": \"DeveloperApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"offers\": \u007B\"@type\": \"Offer\", \"name\": \"Open source (MIT)\", \"price\": \"0\", \"priceCurrency\": \"USD\"\u007D, \"description\": \"Sample self-hosted cryptography service: post-quantum key encapsulation and signatures, a REST service, a key-management interface and field encryption.\", \"softwareVersion\": \"1.0.0\", \"license\": \"https://spdx.org/licenses/MIT.html\", \"publisher\": \u007B\"@id\": \"https://example.com/#organization\"\u007D\u007D"
+nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-grid"> <li><a class="panel-item" href="/ecosystem/#core-library"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></span><span class="panel-text"><span class="panel-title">Core library</span><span class="panel-desc">ML-KEM, ML-DSA, SLH-DSA, HPKE and classical primitives.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#service"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span><span class="panel-text"><span class="panel-title">Service</span><span class="panel-desc">Self-hosted REST service over the core library.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#cli"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span><span class="panel-text"><span class="panel-title">Command line</span><span class="panel-desc">Subcommands for scripts and CI, plus an interactive menu.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#mcp-server"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg></span><span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Model Context Protocol server over stdio for AI agents.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#language-server"><span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span><span class="panel-text"><span class="panel-title">Language server</span><span class="panel-desc">Flags weak and quantum-vulnerable cryptography in editors.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#typescript-client"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /></svg></span><span class="panel-text"><span class="panel-title">TypeScript client</span><span class="panel-desc">Zero-dependency fetch client for the service.</span></span></a></li> </ul> <p class="panel-heading">Language SDKs</p> <ul class="panel-grid panel-grid-compact"> <li><a class="panel-item" href="/sdks/"><span class="panel-text"><span class="panel-title">All language SDKs</span><span class="panel-desc">Thin async-first clients for the service.</span></span></a></li> <li><a class="panel-item" href="/sdks/java/"><span class="panel-text"><span class="panel-title">Java</span><span class="panel-desc">Maven package</span></span></a></li> <li><a class="panel-item" href="/sdks/rust/"><span class="panel-text"><span class="panel-title">Rust</span><span class="panel-desc">Rust crate</span></span></a></li> <li><a class="panel-item" href="/sdks/go/"><span class="panel-text"><span class="panel-title">Go</span><span class="panel-desc">Go module</span></span></a></li> <li><a class="panel-item" href="/sdks/cpp/"><span class="panel-text"><span class="panel-title">C++</span><span class="panel-desc">CMake package</span></span></a></li> <li><a class="panel-item" href="/sdks/dotnet/"><span class="panel-text"><span class="panel-title">.NET</span><span class="panel-desc">NuGet package</span></span></a></li> <li><a class="panel-item" href="/sdks/python/"><span class="panel-text"><span class="panel-title">Python</span><span class="panel-desc">Python package</span></span></a></li> </ul>'
 ---
 
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- SPDX-License-Identifier: MIT -->
 
 <div class="whitepaper-doc-header">
-<div class="book-meta">Sebastien Rousseau · Architecture Practice</div>
+<div class="book-meta">Published January 2026 · The maintainers</div>
 <div class="whitepaper-doc-meta font-mono">
-<span>Document ID: CSS-DATA-2026-007</span>
-<span>Classification: Technical Engineering White Paper</span>
-<span>Supported ORMs: Prisma Client (extensions and middleware) · TypeORM</span>
+<span>Document ID: SAMPLE-005</span>
+<span>Type: Engineering guide</span>
 </div>
 </div>
-
 <div class="whitepaper-doc-abstract">
-<h2>Executive Abstract</h2>
-<p>
-Transparent Data Encryption (TDE) at the storage layer protects against theft of disks and snapshots, but anyone who can query the database still reads plaintext. Application-level field encryption closes that gap by encrypting sensitive values before they leave application memory.
-</p>
-<p>
-<code>@sebastienrousseau/crypto-prisma</code> and <code>@sebastienrousseau/crypto-typeorm</code> provide this for Prisma and TypeORM. Both encrypt configured fields with XChaCha20-Poly1305 (crypto-lib's <code>secretbox</code>) under a single 256-bit key supplied by the application. An earlier version of this paper described AES-256-GCM envelope encryption with ML-KEM-768 key wrapping, KMS-backed key rotation, a <code>crypto-cli db rekey</code> command, Drizzle support and measured query overheads; none of that exists in the code, and those claims have been withdrawn.
-</p>
+<h2>Abstract</h2>
+<p>Encrypting chosen columns before they are written, and what that costs in queries. This is sample copy for the Vault theme; a real paper replaces it.</p>
 </div>
-
 <div class="research-toc-box">
-<h2>Table of Contents</h2>
+<h2>Contents</h2>
 <ol>
-<li><a href="#tde-limitations">1. Limits of Disk-Level TDE</a></li>
-<li><a href="#envelope-orm-architecture">2. How the Adapters Encrypt Fields</a></li>
-<li><a href="#prisma-extension">3. Prisma Client Extension</a></li>
-<li><a href="#typeorm-decorators">4. TypeORM Column Decorator</a></li>
-<li><a href="#kms-key-rotation">5. Key Management and Rotation</a></li>
-<li><a href="#performance-impact">6. Performance</a></li>
-<li><a href="#migration-guide">7. Migrating Existing Data</a></li>
+<li><a href="#context">1. Context</a></li>
+<li><a href="#approach">2. Approach</a></li>
+<li><a href="#takeaways">3. Takeaways</a></li>
 </ol>
 </div>
-
 <hr class="section-divider">
-
-<section id="tde-limitations" class="research-section">
-<h2>1. Limits of Disk-Level TDE</h2>
-<p class="lead-text">
-Storage-volume encryption and database TDE protect data on disk. They do not protect against:
-</p>
+<section id="context" class="research-section">
+<h2>1. Context</h2>
+<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+</section>
+<hr class="section-divider">
+<section id="approach" class="research-section">
+<h2>2. Approach</h2>
+<p>Describe the architecture or method, with its limits next to it.</p>
+</section>
+<hr class="section-divider">
+<section id="takeaways" class="research-section">
+<h2>3. Takeaways</h2>
 <ul>
-<li><strong>Over-privileged access:</strong> any account with <code>SELECT</code> permission reads sensitive columns in plaintext.</li>
-<li><strong>SQL injection:</strong> the engine decrypts blocks for every query, so an injection returns plaintext rows.</li>
-<li><strong>Replicas, logs and dumps:</strong> replication streams, query logs and exports may contain plaintext values.</li>
+<li>Inventory first: know where cryptography is used.</li>
+<li>Prioritise data with a long confidentiality lifetime.</li>
+<li>Adopt hybrid key establishment before retiring classical paths.</li>
 </ul>
-<p>
-Encrypting sensitive fields in the application means the database only stores ciphertext for those fields.
-</p>
 </section>
-
-<hr class="section-divider">
-
-<section id="envelope-orm-architecture" class="research-section">
-<h2>2. How the Adapters Encrypt Fields</h2>
-<ol>
-<li><strong>Key:</strong> the application supplies one 256-bit key as a 64-character hex string. The adapters do not fetch or wrap keys through a KMS.</li>
-<li><strong>Encryption:</strong> each configured value is serialised to UTF-8 and sealed with XChaCha20-Poly1305 using a random 24-byte nonce.</li>
-<li><strong>Encoding:</strong> the stored value is base64 of <code>nonce || ciphertext || tag</code>, so the column must be a text type large enough to hold it.</li>
-<li><strong>Searchable fields (Prisma only):</strong> fields listed as deterministic are stored as an HMAC-SHA256 of the value instead. They support equality lookups but cannot be decrypted.</li>
-</ol>
-</section>
-
-<hr class="section-divider">
-
-<section id="prisma-extension" class="research-section">
-<h2>3. Prisma Client Extension</h2>
-<p class="lead-text">
-<code>createFieldEncryptionExtension()</code> returns a Prisma Client extension (<code>$extends</code>); <code>createEncryptionMiddleware()</code> offers the older <code>$use</code> style.
-</p>
-<pre><code>import { PrismaClient } from "@prisma/client";
-import { createFieldEncryptionExtension } from "@sebastienrousseau/crypto-prisma";
-
-export const prisma = new PrismaClient().$extends(
-createFieldEncryptionExtension({
-key: process.env.FIELD_ENCRYPTION_KEY!, // 64 hex characters
-encryptedFields: [
-{ model: "AccountHolder", fields: ["nationalId", "bankAccountNumber"] },
-],
-deterministicFields: ["nationalId"], // HMAC, searchable, not decryptable
-}),
-);</code></pre>
-<p>
-The <code>algorithm</code> option is accepted but ignored: values are always sealed with XChaCha20-Poly1305.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="typeorm-decorators" class="research-section">
-<h2>4. TypeORM Column Decorator</h2>
-<p>
-<code>@sebastienrousseau/crypto-typeorm</code> provides an <code>@EncryptedColumn()</code> decorator backed by a column transformer, and an <code>EncryptionSubscriber</code>:
-</p>
-<pre><code>import { Entity, PrimaryGeneratedColumn, Column } from "typeorm";
-import { EncryptedColumn } from "@sebastienrousseau/crypto-typeorm";
-
-@Entity()
-export class CorporateTreasuryAccount {
-@PrimaryGeneratedColumn("uuid")
-id: string;
-
-@Column()
-legalEntityName: string;
-
-// Key from options.encrypt.key or the TYPEORM_ENCRYPTION_KEY env var
-@EncryptedColumn({ encrypt: { key: process.env.COLUMN_ENCRYPTION_KEY! } })
-beneficiaryRoutingNumber: string;
-}</code></pre>
-</section>
-
-<hr class="section-divider">
-
-<section id="kms-key-rotation" class="research-section">
-<h2>5. Key Management and Rotation</h2>
-<p class="lead-text">
-The adapters take a raw key from the application. They have no KMS integration, no key versioning in the stored value, and no rotation tooling.
-</p>
-<p>
-To rotate a key today, read each row with the old key and write it back with the new one in an application-level migration. If you need envelope encryption, generate and unwrap data keys with <code>@sebastienrousseau/crypto-kms</code> (AWS KMS, Google Cloud KMS and Vault Transit are implemented) and pass the unwrapped key to the adapter.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="performance-impact" class="research-section">
-<h2>6. Performance</h2>
-<p>
-No query-overhead measurements are published. The table in earlier versions of this paper did not come from committed benchmark code and has been withdrawn. Measure the overhead in your own environment before adopting the adapters on hot paths.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="migration-guide" class="research-section">
-<h2>7. Migrating Existing Data</h2>
-<p>
-When the Prisma adapter cannot decrypt a stored value (for example, a legacy plaintext row), it returns the stored value unchanged. That behaviour allows a gradual migration:
-</p>
-<ol>
-<li>Change the target column to a text type large enough for the base64 ciphertext.</li>
-<li>Deploy the adapter. New writes are encrypted; unencrypted legacy values are still returned as stored.</li>
-<li>Run a batch job that reads and rewrites legacy rows so they are encrypted.</li>
-<li>Verify that no plaintext rows remain. Note that a value that fails authentication is also returned unchanged rather than raising an error.</li>
-</ol>
-
-<div class="whitepaper-citation">
-<strong>Preferred Citation:</strong><br>
-Rousseau, S. (2026). <em>Transparent Column-Level Database Encryption with Prisma &amp; TypeORM</em>. Crypto Service Database Architecture Series. Reference: CSS-DATA-2026-007. Canonical URI: <a href="https://crypto-service.co/whitepapers/database-encryption/">https://crypto-service.co/whitepapers/database-encryption/</a>
-</div>
-
-<div class="book-actions">
-<a class="pill primary" href="/solutions/#field-encryption">Explore Database Field Encryption Solution</a>
-<a class="pill ghost" href="/whitepapers/">Back to Publications Shelf</a>
-</div>
-</section>
+<p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Field-level database encryption&rdquo;, Example Vault white papers, 2026.</p>
+<p><a href="/whitepapers/">All white papers</a></p>

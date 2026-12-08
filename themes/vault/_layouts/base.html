@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
-<!-- PRISM shell, as used by pain001.com. `no-js` is removed before first
-     paint by theme-init.js. -->
+<!-- PRISM shell. `no-js` is removed before first paint by theme-init.js.
+     Brand values (name, links, structured data) come from front matter. -->
 <html lang="{{language}}" class="no-js">
   <head>
     <meta charset="utf-8" />
@@ -22,7 +22,7 @@
                font-src 'self';
                connect-src 'self';
                manifest-src 'self';
-               form-action 'self' https://github.com"
+               form-action 'self' {{form_origin}}"
     />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
 
@@ -40,7 +40,7 @@
     <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
 
     <link rel="canonical" href="{{permalink}}" />
-    <link rel="alternate" type="application/rss+xml" title="Crypto Service RSS" href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title="{{brand_name}} RSS" href="/rss.xml" />
     <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
     <link rel="apple-touch-icon" href="/images/favicon.svg" />
@@ -53,83 +53,27 @@
     {
       "@context": "https://schema.org",
       "@graph": [
-        {
-          "@type": "Organization",
-          "@id": "https://crypto-service.co/#organization",
-          "name": "Crypto Service",
-          "url": "https://crypto-service.co/",
-          "logo": {
-            "@type": "ImageObject",
-            "url": "https://crypto-service.co/assets/logo.svg"
-          },
-          "sameAs": [
-            "https://github.com/sebastienrousseau/crypto-service"
-          ],
-          "founder": {
-            "@type": "Person",
-            "name": "Sebastien Rousseau",
-            "url": "https://sebastienrousseau.com/"
-          }
-        },
-        {
-          "@type": "SoftwareApplication",
-          "@id": "https://crypto-service.co/#software",
-          "name": "Crypto Service Suite",
-          "applicationCategory": "DeveloperApplication",
-          "operatingSystem": "Node.js 22 or later (Linux, macOS, Windows); edge runtimes and browsers through crypto-edge",
-          "offers": {
-            "@type": "Offer",
-            "name": "Open source (Apache-2.0 OR MIT)",
-            "price": "0",
-            "priceCurrency": "USD"
-          },
-          "description": "Open-source TypeScript cryptography toolkit in 18 npm packages that move in lockstep: FIPS 203 ML-KEM, FIPS 204 ML-DSA and FIPS 205 SLH-DSA algorithms (not a validated module), a self-hosted REST service, a KMS provider interface, database field encryption and CycloneDX CBOM generation, plus thin client SDKs for six other languages.",
-          "softwareVersion": "{{version}}",
-          "codeRepository": "https://github.com/sebastienrousseau/crypto-service",
-          "license": [
-            "https://spdx.org/licenses/Apache-2.0.html",
-            "https://spdx.org/licenses/MIT.html"
-          ],
-          "featureList": [
-            "FIPS 203 ML-KEM-512/768/1024 key encapsulation (not a validated module)",
-            "FIPS 204 ML-DSA-44/65/87 and FIPS 205 SLH-DSA signatures (not a validated module)",
-            "Hybrid X25519 + ML-KEM key encapsulation through one v2 combiner",
-            "Composite ML-DSA hybrid signatures (draft-ietf-lamps-pq-composite-sigs)",
-            "X-Wing as the post-quantum HPKE KEM",
-            "Field encryption for Prisma and TypeORM",
-            "KMS provider interface: AWS KMS (including ML-DSA signing keys), Google Cloud KMS, HashiCorp Vault Transit and local providers; Azure Key Vault is a stub and PKCS#11 a software simulation",
-            "CycloneDX 1.6 and SPDX 3.0 CBOM generation",
-            "100% statement, branch, function and line coverage enforced in all 18 packages"
-          ],
-          "author": {
-            "@type": "Person",
-            "name": "Sebastien Rousseau",
-            "url": "https://sebastienrousseau.com/"
-          },
-          "publisher": {
-            "@id": "https://crypto-service.co/#organization"
-          }
-        },
+        {{#if jsonld_site}}{{!jsonld_site}},{{/if}}
         {
           "@type": "WebPage",
           "@id": "{{permalink}}#webpage",
           "url": "{{permalink}}",
           "name": "{{title}}",
           "description": "{{description}}",
-          "inLanguage": "{{language}}",
-          "isPartOf": { "@id": "https://crypto-service.co/#organization" }
+          "inLanguage": "{{language}}"{{#if org_id}},
+          "isPartOf": { "@id": "{{org_id}}" }{{/if}}
         }
       ]
     }
     </script>
 
-    <!-- PRISM, followed only by Crypto Service extensions. Both
+    <!-- PRISM, followed only by the site extensions. Both
          stylesheets and every script live in _layouts/, so ssg fingerprints
          them and adds integrity hashes. The interface face is preloaded
          because it paints the first text. -->
     <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="{{site_path}}styles.css" />
-    <link rel="stylesheet" href="{{site_path}}crypto-service.css" />
+    <link rel="stylesheet" href="{{site_path}}extensions.css" />
     <script src="{{site_path}}theme-init.js"></script>
   </head>
 
@@ -145,6 +89,6 @@
     {{> footer}}
 
     <script src="{{site_path}}main.js" defer></script>
-    <script src="{{site_path}}crypto-service.js" defer></script>
+    <script src="{{site_path}}extensions.js" defer></script>
   </body>
 </html>

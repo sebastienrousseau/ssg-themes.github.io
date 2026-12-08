@@ -12,21 +12,19 @@ demosite = "https://themes.static-site-generator.com/vault/"
 # than the gallery's floor.
 min_version = "0.0.50"
 
-# A first-party site theme: the production layouts of one live site. Its
-# CI flattens this directory at a pinned commit and fails when its
-# _layouts/ differ (see README.md).
+# A site-tier theme: a live site builds from these layouts and keeps its
+# own brand in its own front matter (see README.md).
 tier = "site"
-origin = "https://crypto-service.co"
+origin = "https://example.com"
 budget_kb = 160
 transfer_budget_kb = 1024
 allowed_origins = [
-  "crypto-service.co",      # canonical host in JSON-LD and samples
-  "sebastienrousseau.com",  # author and copyright link (AGENTS.md 7.1.2)
+  "example.com",  # sample links and structured data in the demo content
 ]
 
 tags = ["product","developer-tools","security","cryptography","dark-mode","json-ld"]
 features = ["dark-mode","json-ld","wcag-aaa","mega-menu"]
 
 [[authors]]
-name = "Sebastien Rousseau"
-homepage = "https://sebastienrousseau.com/"
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

@@ -1,225 +1,53 @@
 ---
-version: "0.0.41"
-title: "2027 Post-Quantum Strategic Horizon & Cryptographic Audit"
-description: "Research white paper examining the 2027 post-quantum transition horizon, Harvest Now Decrypt Later (HNDL) threats, lattice-based cryptography benchmarks, and architectural defense."
-eyebrow: "White Paper // Academic & Strategic Research"
-headline: "The 2027 Post-Quantum Cryptographic Horizon for Modern Enterprise Stacks"
-lead: "A technical paper on quantum cryptanalysis timelines, lattice-based algorithms, DORA ICT risk requirements and post-quantum migration planning, with the limits of what Crypto Service implements."
-layout: page
-author: "Sebastien Rousseau"
-name: "Crypto Service"
-language: en-GB
-date: "2026-11-15"
-logo_alt: "Crypto Service Suite logo"
-light_trace_alt: "Pastel morphing gradient with organic glass droplets"
+layout: "page"
+title: "Research: Example Vault"
+description: "Threat models and migration planning notes behind Example Vault."
+eyebrow: "Research"
+headline: "Research notes"
+lead: "Short notes on the threats the service is designed against and how teams plan a migration."
+author: "SSG Theme Suite"
+language: "en-GB"
+date: "2026-01-15"
+version: "1.0.0"
+name: "Example Vault"
+brand_name: "Example Vault"
+docs_url: "https://example.com/docs/"
+repo_url: "https://example.com/source/"
+security_policy_url: "https://example.com/security/"
+form_origin: "https://example.com"
+org_id: "https://example.com/#organization"
+footer_packages_label: "The packages"
+footer_sdks_label: "The language SDKs"
+footer_docs_label: "API reference"
+footer_source_label: "Source code"
+licence_note: "Sample content under the MIT licence."
+footer_independence: "Example Vault is sample content for the Vault theme. It describes no real product, and nothing here is a validated cryptographic module."
+jsonld_site: "\u007B\"@type\": \"Organization\", \"@id\": \"https://example.com/#organization\", \"name\": \"Example Co\", \"url\": \"https://example.com/\"\u007D, \u007B\"@type\": \"SoftwareApplication\", \"@id\": \"https://example.com/#software\", \"name\": \"Example Vault\", \"applicationCategory\": \"DeveloperApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"offers\": \u007B\"@type\": \"Offer\", \"name\": \"Open source (MIT)\", \"price\": \"0\", \"priceCurrency\": \"USD\"\u007D, \"description\": \"Sample self-hosted cryptography service: post-quantum key encapsulation and signatures, a REST service, a key-management interface and field encryption.\", \"softwareVersion\": \"1.0.0\", \"license\": \"https://spdx.org/licenses/MIT.html\", \"publisher\": \u007B\"@id\": \"https://example.com/#organization\"\u007D\u007D"
+nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-grid"> <li><a class="panel-item" href="/ecosystem/#core-library"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></span><span class="panel-text"><span class="panel-title">Core library</span><span class="panel-desc">ML-KEM, ML-DSA, SLH-DSA, HPKE and classical primitives.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#service"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span><span class="panel-text"><span class="panel-title">Service</span><span class="panel-desc">Self-hosted REST service over the core library.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#cli"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span><span class="panel-text"><span class="panel-title">Command line</span><span class="panel-desc">Subcommands for scripts and CI, plus an interactive menu.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#mcp-server"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg></span><span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Model Context Protocol server over stdio for AI agents.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#language-server"><span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span><span class="panel-text"><span class="panel-title">Language server</span><span class="panel-desc">Flags weak and quantum-vulnerable cryptography in editors.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#typescript-client"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /></svg></span><span class="panel-text"><span class="panel-title">TypeScript client</span><span class="panel-desc">Zero-dependency fetch client for the service.</span></span></a></li> </ul> <p class="panel-heading">Language SDKs</p> <ul class="panel-grid panel-grid-compact"> <li><a class="panel-item" href="/sdks/"><span class="panel-text"><span class="panel-title">All language SDKs</span><span class="panel-desc">Thin async-first clients for the service.</span></span></a></li> <li><a class="panel-item" href="/sdks/java/"><span class="panel-text"><span class="panel-title">Java</span><span class="panel-desc">Maven package</span></span></a></li> <li><a class="panel-item" href="/sdks/rust/"><span class="panel-text"><span class="panel-title">Rust</span><span class="panel-desc">Rust crate</span></span></a></li> <li><a class="panel-item" href="/sdks/go/"><span class="panel-text"><span class="panel-title">Go</span><span class="panel-desc">Go module</span></span></a></li> <li><a class="panel-item" href="/sdks/cpp/"><span class="panel-text"><span class="panel-title">C++</span><span class="panel-desc">CMake package</span></span></a></li> <li><a class="panel-item" href="/sdks/dotnet/"><span class="panel-text"><span class="panel-title">.NET</span><span class="panel-desc">NuGet package</span></span></a></li> <li><a class="panel-item" href="/sdks/python/"><span class="panel-text"><span class="panel-title">Python</span><span class="panel-desc">Python package</span></span></a></li> </ul>'
 ---
 
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- SPDX-License-Identifier: MIT -->
 
 <div class="research-toc-box">
-<h2>Table of Contents</h2>
+<h2>Contents</h2>
 <ol>
-<li><a href="#executive-synthesis">1. Executive Synthesis &amp; The 2027 Threat Landscape</a></li>
-<li><a href="#threat-model">2. Threat Modeling: Harvest Now, Decrypt Later (HNDL)</a></li>
-<li><a href="#mathematical-foundations">3. Mathematical Foundations of Lattice Cryptography</a></li>
-<li><a href="#benchmarks">4. Empirical Micro-Benchmarks &amp; Throughput Analysis</a></li>
-<li><a href="#side-channel">5. Side-Channel &amp; Fault-Injection Countermeasures</a></li>
-<li><a href="#roadmap">6. Strategic 2025–2027 Institutional Transition Roadmap</a></li>
-<li><a href="#interbank">7. Post-Quantum Migration Architecture &amp; Interbank Rails</a></li>
+<li><a href="#threat-model">Harvest now, decrypt later</a></li>
+<li><a href="#inventory">Start with an inventory</a></li>
+<li><a href="#hybrid">Why hybrid key establishment</a></li>
 </ol>
 </div>
-
 <hr class="section-divider">
-
-<section id="executive-synthesis" class="research-section">
-<h2>1. Executive Synthesis &amp; The 2027 Threat Landscape</h2>
-<p class="lead-text">
-The move to post-quantum cryptography is the largest change to deployed public-key cryptography in decades. The mathematical assumptions underpinning modern security—namely, the intractability of integer factorization (RSA) and discrete logarithms over elliptic curves (ECDSA, Ed25519)—would be broken by a Cryptanalytically Relevant Quantum Computer (CRQC) running Shor's algorithm.
-</p>
-<p>
-While fault-tolerant quantum computers capable of breaking RSA-2048 in polynomial time remain a multi-year engineering challenge, the <em>security threshold for long-lived sensitive communications has already expired</em>. Financial contracts, corporate IP, sensitive customer records, and regulatory archives carry legal lifespans ranging from 10 to 30 years. Any encrypted message transmitted over public networks today is subject to exfiltration and archival.
-</p>
-</section>
-
-<hr class="section-divider">
-
 <section id="threat-model" class="research-section">
-<h2>2. Threat Modeling: Harvest Now, Decrypt Later (HNDL)</h2>
-<p>
-Under the <strong>Harvest Now, Decrypt Later (HNDL)</strong> attack paradigm, adversary intelligence agencies and sophisticated cyber syndicates intercept encrypted high-value enterprise traffic today, storing the raw ciphertext in petabyte-scale data repositories. Once a CRQC becomes operational, all historic key exchanges (such as Diffie-Hellman and ECDH) are trivially broken, exposing:
-</p>
-<ul>
-<li>Encrypted database backups, customer records, and long-term transaction ledgers.</li>
-<li>Sovereign credentials, API secrets, and cloud infrastructure keys.</li>
-<li>Institutional master key derivation material and long-term root secrets.</li>
-<li>Customer personally identifiable information (PII) subject to GDPR, HIPAA, and financial secrecy mandates.</li>
-</ul>
-<p>
-Consequently, US National Security Memorandum 10 (NSM-10) directs federal agencies to inventory and migrate quantum-vulnerable cryptography, and the ICT risk management requirements of the EU Digital Operational Resilience Act (DORA) lead many financial institutions to plan a transition to hybrid or post-quantum algorithms for long-lived data.
-</p>
+<h2>Harvest now, decrypt later</h2>
+<p class="lead-text">Traffic recorded today can be decrypted once a large quantum computer exists. Data that must stay confidential for years needs post-quantum key establishment now.</p>
 </section>
-
 <hr class="section-divider">
-
-<section id="mathematical-foundations" class="research-section">
-<h2>3. Mathematical Foundations of Lattice Cryptography</h2>
-<p>
-NIST's standardized post-quantum algorithms (FIPS 203, FIPS 204, and FIPS 205) are founded on the geometric hardness of high-dimensional lattices. Unlike RSA and ECC, lattice problems have no known sub-exponential quantum algorithms.
-</p>
-
-<div class="grid-2x2">
-<div class="card">
-<h3>Module Learning With Errors (M-LWE)</h3>
-<p>The core mathematical engine of <strong>ML-KEM</strong> (FIPS 203). Operates over polynomial rings $R_q = \mathbb{Z}_q[X]/(X^n + 1)$, where $n = 256$ and $q = 3329$. Provides worst-case to average-case hardness reductions to standard lattice problems such as SIVP (Shortest Independent Vectors Problem).</p>
-</div>
-<div class="card">
-<h3>Number Theoretic Transform (NTT)</h3>
-<p>Polynomial multiplications in $R_q$ are computed in $O(n \log n)$ time using negative wrapped convolution via NTT. Crypto Service does not implement this arithmetic itself: crypto-lib calls <code>@noble/post-quantum</code>, which is not independently audited and does not guarantee constant-time execution.</p>
-</div>
-<div class="card">
-<h3>Module Short Integer Solution (M-SIS)</h3>
-<p>The security foundation of <strong>ML-DSA</strong> (FIPS 204). Guarantees unforgeability against chosen-message attacks under the hardness of finding short vectors in a random module lattice, with rejection sampling ensuring signatures leak no secret state.</p>
-</div>
-<div class="card">
-<h3>Stateless Hash-Based Signatures (SLH-DSA)</h3>
-<p>Standardized in FIPS 205. Rely exclusively on the collision-resistance of cryptographic hash functions (SHAKE-256 and SHA-2). Acts as a conservative fallback if unexpected structural breakthroughs occur in lattice theory.</p>
-</div>
-</div>
+<section id="inventory" class="research-section">
+<h2>Start with an inventory</h2>
+<p>A migration starts by knowing where cryptography is used. A cryptographic bill of materials gives that list. See <a href="/standards/#cbom">CBOM</a>.</p>
 </section>
-
 <hr class="section-divider">
-
-<section id="benchmarks" class="research-section">
-<h2>4. Sizes and Benchmarks</h2>
-<p class="lead-text">
-The main cost of moving to lattice-based algorithms is size: ML-KEM ciphertexts and ML-DSA signatures are much larger than their elliptic-curve counterparts. The sizes below are fixed by the standards. Timing figures previously shown here did not come from committed benchmark code and have been withdrawn; run <code>node --require ts-node/register/transpile-only benchmarks/crypto-bench.ts</code> from the repository to measure on your own hardware.
-</p>
-
-<div class="table-responsive">
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Algorithm</th>
-<th>Type</th>
-<th>NIST Level</th>
-<th>Ciphertext / Sig Size</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>ML-KEM-768</strong></td>
-<td>PQ Lattice KEM</td>
-<td>Level 3 (AES-192)</td>
-<td>1,088 bytes</td>
-</tr>
-<tr>
-<td><strong>RSA-3072</strong></td>
-<td>Classical Factorization</td>
-<td>Level 3 Equivalent</td>
-<td>384 bytes</td>
-</tr>
-<tr>
-<td><strong>X25519</strong></td>
-<td>Classical Curve</td>
-<td>Level 1 Equivalent</td>
-<td>32 bytes</td>
-</tr>
-<tr>
-<td><strong>Hybrid KEM (X25519 + ML-KEM-768, library-specific combiner)</strong></td>
-<td>Dual-Key Hybrid</td>
-<td>Dual Classical + PQ</td>
-<td>1,120 bytes</td>
-</tr>
-<tr>
-<td><strong>ML-DSA-65</strong></td>
-<td>PQ Lattice Signature</td>
-<td>Level 3 (AES-192)</td>
-<td>3,309 bytes</td>
-</tr>
-<tr>
-<td><strong>Ed25519</strong></td>
-<td>Classical Curve Signature</td>
-<td>Level 1 Equivalent</td>
-<td>64 bytes</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p class="table-caption">
-<em>Sizes in bytes as specified by FIPS 203, FIPS 204, RFC 7748 and RFC 8032; the hybrid ciphertext is the X25519 public value plus the ML-KEM-768 ciphertext.</em>
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="side-channel" class="research-section">
-<h2>5. Side-Channel &amp; Fault-Injection Countermeasures</h2>
-<p>
-Software implementations of lattice cryptography are particularly susceptible to physical and microarchitectural side-channel attacks, notably cache-timing leaks during polynomial division and power analysis during rejection sampling.
-</p>
-<div class="callout-box">
-<h3>What Crypto Service Suite does and does not provide</h3>
-<ul>
-<li><strong>No constant-time guarantee:</strong> Lattice arithmetic comes from <code>@noble/post-quantum</code>, which does not guarantee constant-time execution. The suite has not been evaluated against timing, power or fault-injection attacks.</li>
-<li><strong>Secret comparisons:</strong> crypto-lib exports a constant-time <code>timingSafeEqual</code>, used by the PAKE (OPAQUE) MAC checks; not every internal comparison has been audited for constant-time behaviour.</li>
-<li><strong>Limited zeroization:</strong> <code>wipeMemory()</code> and <code>SecureBuffer</code> are available to callers, but crypto-lib's own APIs do not call them, and keys handled as hex strings cannot be wiped.</li>
-</ul>
-</div>
-</section>
-
-<hr class="section-divider">
-
-<section id="roadmap" class="research-section">
-<h2>6. Strategic 2025–2027 Institutional Transition Roadmap</h2>
-<p>
-Institutions must execute a structured, multi-phase migration to avoid operational disruption across critical infrastructure:
-</p>
-<div class="roadmap-timeline">
-<div class="timeline-item">
-<span class="timeline-badge font-mono">PHASE 1 // 2025</span>
-<h3>Cryptographic Discovery &amp; Automated CBOM</h3>
-<p>Audit and inventory every algorithmic dependency across your codebases and pipelines. Generate CycloneDX 1.6 CBOM artifacts using <code>@sebastienrousseau/crypto-cbom</code> as input to DORA ICT risk work.</p>
-</div>
-<div class="timeline-item">
-<span class="timeline-badge font-mono">PHASE 2 // 2026</span>
-<h3>Hybrid Key Establishment &amp; Gateway Upgrades</h3>
-<p>Enable hybrid X25519 + ML-KEM-768 key exchange in TLS 1.3 where your TLS stack supports it (the X25519MLKEM768 group in RFC 10024). crypto-lib does not implement those TLS groups: it exports their names and codepoints as reference constants only, and its own hybrid KEMs use a different combiner that does not interoperate with them. Manage key-encryption keys through a KMS; crypto-kms implements AWS KMS, Google Cloud KMS and HashiCorp Vault Transit providers.</p>
-</div>
-<div class="timeline-item">
-<span class="timeline-badge font-mono">PHASE 3 // 2027</span>
-<h3>Pure Post-Quantum Algorithms &amp; CNSA 2.0 Timelines</h3>
-<p>Transition high-value communication and data-at-rest stores to pure FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) primitives ahead of CNSA 2.0 enforcement deadlines.</p>
-</div>
-</div>
-
-<hr class="section-divider">
-
-<section id="interbank" class="research-section">
-<h2>7. Post-Quantum Migration Architecture &amp; Interbank Rails</h2>
-<p class="lead-text">
-Interbank settlement, payment messaging networks, and digital asset custody rails require deterministic, backwards-compatible upgrade paths to post-quantum algorithms without disrupting live transactional SLAs.
-</p>
-<div class="grid-2x2">
-<div class="card">
-<h3>Transport Layer Security (TLS 1.3)</h3>
-<p>Use hybrid key exchange (X25519 + ML-KEM-768) in interbank gateways through a TLS stack that implements it; crypto-lib is not a TLS library. A hybrid is designed so the session key stays secure while either component remains unbroken.</p>
-</div>
-<div class="card">
-<h3>Data-at-Rest &amp; Field Encryption</h3>
-<p>Transparent database envelope encryption via <code>@sebastienrousseau/crypto-prisma</code> and <code>crypto-typeorm</code> protects customer records and sensitive account numbers prior to persistence.</p>
-</div>
-<div class="card">
-<h3>Transaction Signing &amp; Non-Repudiation</h3>
-<p>Transaction payloads can be signed with ML-DSA-65 (FIPS 204), or with a Composite ML-DSA hybrid in which neither the ML-DSA nor the Ed25519 half verifies on its own.</p>
-</div>
-<div class="card">
-<h3>Key Management</h3>
-<p><code>@sebastienrousseau/crypto-kms</code> offers one interface for key management backends. AWS KMS (including ML-DSA signing keys), Google Cloud KMS, HashiCorp Vault Transit and a local provider are implemented; Azure Key Vault is a stub, and the PKCS#11 provider is a software simulation with no HSM.</p>
-</div>
-</div>
-
-<div class="hero-cta-group hero-cta-spaced">
-<a class="btn btn-swift-mint btn-lg" href="/contact/">Contact the project →</a>
-<a class="btn btn-secondary btn-lg" href="/solutions/">Explore Platform Solutions →</a>
-</div>
+<section id="hybrid" class="research-section">
+<h2>Why hybrid key establishment</h2>
+<p>Combining a classical and a post-quantum key exchange keeps today&rsquo;s security if either one fails. The <a href="/whitepapers/hndl-threat-model/">threat-model paper</a> goes further.</p>
 </section>

@@ -1,224 +1,70 @@
 ---
-version: "0.0.41"
-title: "Post-Quantum Migration Architecture & Interbank Settlement Rails"
-description: "Technical architecture white paper detailing the migration of wholesale banking settlement engines, ISO 20022 message payloads (pacs.008, pain.001), and high-throughput SWIFT/Fedwire rails to post-quantum cryptography."
-eyebrow: "Interbank Infrastructure Brief · ISO 20022 & SWIFT"
-headline: "Post-Quantum Migration Architecture & Interbank Settlement Rails"
-lead: "Transitioning wholesale banking settlement engines, ISO 20022 payment payloads, and high-throughput SWIFT/Fedwire rails to quantum-resistant signatures with zero downtime."
-layout: page
-author: "Sebastien Rousseau"
-name: "Crypto Service"
-language: en-GB
-date: "2026-11-15"
-logo_alt: "Crypto Service Suite logo"
-light_trace_alt: "Pastel morphing gradient with organic glass droplets"
+layout: "page"
+title: "Signatures on interbank messages: Example Vault white paper"
+description: "Where post-quantum signatures fit on ISO 20022 payment messages."
+eyebrow: "White papers · Architecture note"
+headline: "Signatures on interbank messages"
+lead: "Where post-quantum signatures fit on ISO 20022 payment messages."
+author: "SSG Theme Suite"
+language: "en-GB"
+date: "2026-01-15"
+version: "1.0.0"
+name: "Example Vault"
+brand_name: "Example Vault"
+docs_url: "https://example.com/docs/"
+repo_url: "https://example.com/source/"
+security_policy_url: "https://example.com/security/"
+form_origin: "https://example.com"
+org_id: "https://example.com/#organization"
+footer_packages_label: "The packages"
+footer_sdks_label: "The language SDKs"
+footer_docs_label: "API reference"
+footer_source_label: "Source code"
+licence_note: "Sample content under the MIT licence."
+footer_independence: "Example Vault is sample content for the Vault theme. It describes no real product, and nothing here is a validated cryptographic module."
+jsonld_site: "\u007B\"@type\": \"Organization\", \"@id\": \"https://example.com/#organization\", \"name\": \"Example Co\", \"url\": \"https://example.com/\"\u007D, \u007B\"@type\": \"SoftwareApplication\", \"@id\": \"https://example.com/#software\", \"name\": \"Example Vault\", \"applicationCategory\": \"DeveloperApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"offers\": \u007B\"@type\": \"Offer\", \"name\": \"Open source (MIT)\", \"price\": \"0\", \"priceCurrency\": \"USD\"\u007D, \"description\": \"Sample self-hosted cryptography service: post-quantum key encapsulation and signatures, a REST service, a key-management interface and field encryption.\", \"softwareVersion\": \"1.0.0\", \"license\": \"https://spdx.org/licenses/MIT.html\", \"publisher\": \u007B\"@id\": \"https://example.com/#organization\"\u007D\u007D"
+nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-grid"> <li><a class="panel-item" href="/ecosystem/#core-library"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></span><span class="panel-text"><span class="panel-title">Core library</span><span class="panel-desc">ML-KEM, ML-DSA, SLH-DSA, HPKE and classical primitives.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#service"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span><span class="panel-text"><span class="panel-title">Service</span><span class="panel-desc">Self-hosted REST service over the core library.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#cli"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span><span class="panel-text"><span class="panel-title">Command line</span><span class="panel-desc">Subcommands for scripts and CI, plus an interactive menu.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#mcp-server"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg></span><span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Model Context Protocol server over stdio for AI agents.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#language-server"><span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span><span class="panel-text"><span class="panel-title">Language server</span><span class="panel-desc">Flags weak and quantum-vulnerable cryptography in editors.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#typescript-client"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /></svg></span><span class="panel-text"><span class="panel-title">TypeScript client</span><span class="panel-desc">Zero-dependency fetch client for the service.</span></span></a></li> </ul> <p class="panel-heading">Language SDKs</p> <ul class="panel-grid panel-grid-compact"> <li><a class="panel-item" href="/sdks/"><span class="panel-text"><span class="panel-title">All language SDKs</span><span class="panel-desc">Thin async-first clients for the service.</span></span></a></li> <li><a class="panel-item" href="/sdks/java/"><span class="panel-text"><span class="panel-title">Java</span><span class="panel-desc">Maven package</span></span></a></li> <li><a class="panel-item" href="/sdks/rust/"><span class="panel-text"><span class="panel-title">Rust</span><span class="panel-desc">Rust crate</span></span></a></li> <li><a class="panel-item" href="/sdks/go/"><span class="panel-text"><span class="panel-title">Go</span><span class="panel-desc">Go module</span></span></a></li> <li><a class="panel-item" href="/sdks/cpp/"><span class="panel-text"><span class="panel-title">C++</span><span class="panel-desc">CMake package</span></span></a></li> <li><a class="panel-item" href="/sdks/dotnet/"><span class="panel-text"><span class="panel-title">.NET</span><span class="panel-desc">NuGet package</span></span></a></li> <li><a class="panel-item" href="/sdks/python/"><span class="panel-text"><span class="panel-title">Python</span><span class="panel-desc">Python package</span></span></a></li> </ul>'
 ---
 
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- SPDX-License-Identifier: MIT -->
 
 <div class="whitepaper-doc-header">
-<div class="book-meta">Published September 28, 2026 · Sebastien Rousseau · Wholesale Payments Practice</div>
+<div class="book-meta">Published January 2026 · The maintainers</div>
 <div class="whitepaper-doc-meta font-mono">
-<span>Document ID: CSS-RAILS-2026-003</span>
-<span>Classification: Interbank Architecture Specification</span>
-<span>Protocols: ISO 20022 (pacs.008 / pacs.009 / pain.001) · SWIFT FINplus · Fedwire · CHIPS</span>
-<span>Standards: NIST FIPS 203 / FIPS 204 · W3C XML Signature 2.0</span>
+<span>Document ID: SAMPLE-007</span>
+<span>Type: Architecture note</span>
 </div>
 </div>
-
 <div class="whitepaper-doc-abstract">
-<h2>Executive Abstract</h2>
-<p>
-The worldwide migration of wholesale payment rails to the <strong>ISO 20022 standard</strong> represents the largest structural transformation in financial messaging history. However, the cryptographic security of ISO 20022 payment payloads (`pacs.008.001.10`, `pacs.009.001.10`) currently relies on classical digital signatures (W3C XML Signature with RSA-2048 or ECDSA P-256) and classical transport layer encryption.
-</p>
-<p>
-Transitioning core settlement engines to post-quantum cryptography introduces unique engineering constraints: digital signature sizes increase by more than 50x (from 64 bytes in ECDSA to 3,309 bytes in NIST ML-DSA-65), while high-throughput clearing engines must verify tens of thousands of payment instructions per second under strict sub-second settlement Service Level Agreements (SLAs).
-</p>
-<p>
-This technical paper specifies an operational migration architecture for Tier-1 banks, payment system operators, and clearing houses. It formulates a backwards-compatible dual-signature envelope format, specifies batch verification mechanisms, and demonstrates how financial institutions can transition critical payment corridors with zero downtime.
-</p>
+<h2>Abstract</h2>
+<p>Where post-quantum signatures fit on ISO 20022 payment messages. This is sample copy for the Vault theme; a real paper replaces it.</p>
 </div>
-
 <div class="research-toc-box">
-<h2>Table of Contents</h2>
+<h2>Contents</h2>
 <ol>
-<li><a href="#interbank-architecture">1. The High-Throughput Interbank Settlement Landscape</a></li>
-<li><a href="#iso-cryptography">2. The Cryptographic Anatomy of ISO 20022 Payloads</a></li>
-<li><a href="#signature-bloat">3. The Signature Size Dilemma: Managing 3.3 KB ML-DSA Signatures</a></li>
-<li><a href="#dual-signature-envelope">4. The Backwards-Compatible Dual-Signature Envelope Format</a></li>
-<li><a href="#batch-verification">5. High-Throughput Batch Verification &amp; Latency SLAs</a></li>
-<li><a href="#rail-migration-plan">6. Rail-by-Rail Migration Strategy (SWIFT, Fedwire, RTGS)</a></li>
-<li><a href="#conclusions">7. Summary &amp; Implementation Roadmap for Bank Payments Architecture Teams</a></li>
+<li><a href="#context">1. Context</a></li>
+<li><a href="#approach">2. Approach</a></li>
+<li><a href="#takeaways">3. Takeaways</a></li>
 </ol>
 </div>
-
 <hr class="section-divider">
-
-<section id="interbank-architecture" class="research-section">
-<h2>1. The High-Throughput Interbank Settlement Landscape</h2>
-<p class="lead-text">
-Global interbank settlement systems operate under the most stringent availability requirements in software engineering: 99.999% uptime, zero message loss, deterministic ordering, and sub-second clearing.
-</p>
-<p>
-Every payment message traversing SWIFT, the Federal Reserve's Fedwire Funds Service, the Clearing House Interbank Payments System (CHIPS), or the Eurosystem's TARGET2 requires cryptographic non-repudiation:
-</p>
+<section id="context" class="research-section">
+<h2>1. Context</h2>
+<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+</section>
+<hr class="section-divider">
+<section id="approach" class="research-section">
+<h2>2. Approach</h2>
+<p>Describe the architecture or method, with its limits next to it.</p>
+</section>
+<hr class="section-divider">
+<section id="takeaways" class="research-section">
+<h2>3. Takeaways</h2>
 <ul>
-<li><strong>Origin Authentication:</strong> Verifying that the sending financial institution strictly authorized the debit instruction.</li>
-<li><strong>Payload Integrity:</strong> Ensuring that beneficiary account numbers, IBANs, amounts, and currency codes have not been altered in transit.</li>
-<li><strong>Non-Repudiation:</strong> Guaranteeing that neither counterparty can contest the legal validity of the settlement event before central bank clearing authorities.</li>
+<li>Inventory first: know where cryptography is used.</li>
+<li>Prioritise data with a long confidentiality lifetime.</li>
+<li>Adopt hybrid key establishment before retiring classical paths.</li>
 </ul>
 </section>
-
-<hr class="section-divider">
-
-<section id="iso-cryptography" class="research-section">
-<h2>2. The Cryptographic Anatomy of ISO 20022 Payloads</h2>
-<p>
-An ISO 20022 financial message comprises a Business Application Header (`head.001.001.03`) and a Document Body (such as `pacs.008.001.10` for customer credit transfers):
-</p>
-<pre><code>&lt;!-- Simplified ISO 20022 pacs.008 Payload with Cryptographic Envelope --&gt;
-&lt;BusinessMessageEnvelope xmlns="urn:iso:std:iso:20022:tech:xsd:head.001.001.03"&gt;
-  &lt;AppHdr&gt;
-    &lt;Fr&gt;&lt;FIId&gt;&lt;FinInstnId&gt;&lt;BICFI&gt;HSBCGB2LXXX&lt;/BICFI&gt;&lt;/FinInstnId&gt;&lt;/FIId&gt;&lt;/Fr&gt;
-    &lt;To&gt;&lt;FIId&gt;&lt;FinInstnId&gt;&lt;BICFI&gt;BARCGB22XXX&lt;/BICFI&gt;&lt;/FinInstnId&gt;&lt;/FIId&gt;&lt;/To&gt;
-    &lt;BizMsgIdr&gt;B20260928-98421092&lt;/BizMsgIdr&gt;
-    &lt;MsgDefIdr&gt;pacs.008.001.10&lt;/MsgDefIdr&gt;
-    &lt;CreDt&gt;2026-09-28T09:14:00Z&lt;/CreDt&gt;
-  &lt;/AppHdr&gt;
-  &lt;Document xmlns="urn:iso:std:iso:20022:tech:xsd:pacs.008.001.10"&gt;
-    &lt;FIToFICstmrCdtTrf&gt;
-      &lt;GrpHdr&gt;&lt;MsgId&gt;HSBC-20260928-001&lt;/MsgId&gt;&lt;/GrpHdr&gt;
-      &lt;CdtTrfTxInf&gt;
-        &lt;IntrBkSttlmAmt Ccy="EUR"&gt;15000000.00&lt;/IntrBkSttlmAmt&gt;
-      &lt;/CdtTrfTxInf&gt;
-    &lt;/FIToFICstmrCdtTrf&gt;
-  &lt;/Document&gt;
-  &lt;!-- Cryptographic Security Header --&gt;
-  &lt;Sgntr&gt;
-    &lt;!-- Classical ECDSA + Post-Quantum ML-DSA-65 Dual Signature --&gt;
-  &lt;/Sgntr&gt;
-&lt;/BusinessMessageEnvelope&gt;</code></pre>
-</section>
-
-<hr class="section-divider">
-
-<section id="signature-bloat" class="research-section">
-<h2>3. The Signature Size Dilemma: Managing 3.3 KB ML-DSA Signatures</h2>
-<p class="lead-text">
-In classical payment engineering, digital signatures represent a negligible fraction of the message footprint: an ECDSA P-256 signature occupies 64 bytes. In contrast, NIST FIPS 204 ML-DSA-65 signatures require 3,309 bytes.
-</p>
-<p>
-If attached directly to individual micro-messages, this creates severe network operational complications:
-</p>
-<ul>
-<li><strong>TCP Packet Fragmentation:</strong> Standard Ethernet maximum transmission units (MTU) are 1,500 bytes. A 3.3 KB signature forces a single ISO 20022 message across three IP packets, multiplying packet loss probabilities and triggering reassembly delays on high-speed gateway interfaces.</li>
-<li><strong>Database Bloat in Settlement Archives:</strong> Processing 50 million transactions daily increases annual storage requirements by over 60 terabytes purely for signature metadata.</li>
-<li><strong>Memory Allocation Overhead in Message Parsers:</strong> Ingestion pipelines parsing XML schemas in memory experience garbage collection pressure when decoding massive base64-encoded signature blocks.</li>
-</ul>
-</section>
-
-<hr class="section-divider">
-
-<section id="dual-signature-envelope" class="research-section">
-<h2>4. The Backwards-Compatible Dual-Signature Envelope Format</h2>
-<p>
-To allow gradual interbank adoption where some clearing member banks support PQC while legacy members have not yet updated their gateway nodes, Crypto Service specifies a <strong>Dual-Signature Envelope</strong>:
-</p>
-<pre><code>&lt;Sgntr xmlns="http://www.w3.org/2000/09/xmldsig#"&gt;
-  &lt;SignedInfo&gt;
-    &lt;CanonicalizationMethod Algorithm="http://www.w3.org/2001/10/xml-exc-c14n#"/&gt;
-    &lt;SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#ecdsa-sha256"/&gt;
-    &lt;Reference URI="#Document"&gt;
-      &lt;DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"/&gt;
-      &lt;DigestValue&gt;...classical digest...&lt;/DigestValue&gt;
-    &lt;/Reference&gt;
-  &lt;/SignedInfo&gt;
-  &lt;SignatureValue&gt;...classical 64-byte ECDSA signature...&lt;/SignatureValue&gt;
-
-&lt;!-- Post-Quantum Extension Object (FIPS 204) --&gt;
-&lt;Object Id="PQCExtension"&gt;
-&lt;PQCSignature Algorithm="urn:nist:fips:204:ml-dsa-65"&gt;
-&lt;KeyId&gt;HSBC-PQC-KEY-2026-V1&lt;/KeyId&gt;
-&lt;SignatureValue&gt;...3309-byte base64 encoded ML-DSA-65 signature...&lt;/SignatureValue&gt;
-&lt;/PQCSignature&gt;
-&lt;/Object&gt;
-&lt;/Sgntr&gt;</code></pre>
-<p>
-Legacy payment gateways verify the standard classical signature and safely ignore the unrecognized `Object` element. Modern quantum-safe gateways verify both signatures, achieving immediate non-repudiation against CRQC adversaries.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="batch-verification" class="research-section">
-<h2>5. Verification Throughput &amp; Latency SLAs</h2>
-<p>
-Settlement engines must verify many signatures per second within tight SLAs, so verification cost matters. <code>@sebastienrousseau/crypto-lib</code> verifies ML-DSA signatures one at a time, in JavaScript through <code>@noble/post-quantum</code> or through Node.js's native implementation on 24.7 and later. It has no batch verification, no WebAssembly or SIMD acceleration, and no published latency figures; earlier figures in this section (a 4.2x SIMD speedup, 68.4 µs per signature) did not come from committed code and have been withdrawn.
-</p>
-<p>
-Before committing to an SLA, benchmark verification on your target hardware (see <code>benchmarks/crypto-bench.ts</code> in the repository) and scale verification horizontally across processes or workers as needed.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="rail-migration-plan" class="research-section">
-<h2>6. Rail-by-Rail Migration Strategy</h2>
-<div class="table-responsive">
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Rail System</th>
-<th>Protocol Format</th>
-<th>Migration Phase</th>
-<th>Target Architecture</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>SWIFT FINplus</strong></td>
-<td>ISO 20022 XML</td>
-<td>Phase 2 (2026–2027)</td>
-<td>Dual-Signature XML-DSig with ML-DSA-65 extension</td>
-</tr>
-<tr>
-<td><strong>Fedwire Funds Service</strong></td>
-<td>ISO 20022 XML</td>
-<td>Phase 2 (2026–2027)</td>
-<td>Hybrid TLS 1.3 tunnels + PQC Business Application Header</td>
-</tr>
-<tr>
-<td><strong>CHIPS Settlement</strong></td>
-<td>Proprietary / ISO</td>
-<td>Phase 3 (2027–2028)</td>
-<td>Dedicated verification services scaled horizontally</td>
-</tr>
-<tr>
-<td><strong>Domestic Instant Payments</strong></td>
-<td>JSON REST / gRPC</td>
-<td>Phase 1 (2025–2026)</td>
-<td>mTLS with hybrid (X25519 + ML-KEM) key exchange</td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
-
-<hr class="section-divider">
-
-<section id="conclusions" class="research-section">
-<h2>7. Summary &amp; Implementation Roadmap</h2>
-<p class="lead-text">
-Core banking architects must begin integrating post-quantum signature verification modules into test harnesses today. Waiting for scheme operators to mandate hard deadlines will result in costly emergency refactoring under regulatory pressure.
-</p>
-
-<div class="whitepaper-citation">
-<strong>Preferred Citation:</strong><br>
-Rousseau, S. (2026). <em>Post-Quantum Migration Architecture &amp; Interbank Settlement Rails</em>. Crypto Service Interbank Infrastructure Series. Reference: CSS-RAILS-2026-003. Canonical URI: <a href="https://crypto-service.co/whitepapers/interbank-rails/">https://crypto-service.co/whitepapers/interbank-rails/</a>
-</div>
-
-<div class="book-actions">
-<a class="pill primary" href="/standards/">Explore Standards Directory</a>
-<a class="pill ghost" href="/whitepapers/">Back to Publications Shelf</a>
-</div>
-</section>
+<p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Signatures on interbank messages&rdquo;, Example Vault white papers, 2026.</p>
+<p><a href="/whitepapers/">All white papers</a></p>

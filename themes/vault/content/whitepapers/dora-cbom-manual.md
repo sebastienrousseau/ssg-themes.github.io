@@ -1,171 +1,70 @@
 ---
-version: "0.0.41"
-title: "CBOM Manual: Cryptographic Inventories for DORA Work"
-description: "Implementation guide for generating CycloneDX 1.6 Cryptographic Bills of Materials (CBOM) with crypto-cbom, auditing them for weak algorithms, and using them as inventory input for EU DORA ICT risk work."
-eyebrow: "Implementation Guide · DORA & CBOM"
-headline: "CBOM Manual: Cryptographic Inventories for DORA Work"
-lead: "How to generate CycloneDX 1.6 Cryptographic Bills of Materials with crypto-cbom and use them as inventory input for Digital Operational Resilience Act (DORA) work. A CBOM does not by itself establish compliance."
-layout: page
-author: "Sebastien Rousseau"
-name: "Crypto Service"
-language: en-GB
-date: "2026-11-15"
-logo_alt: "Crypto Service Suite logo"
-light_trace_alt: "Pastel morphing gradient with organic glass droplets"
+layout: "page"
+title: "Cryptographic inventories for operational resilience: Example Vault white paper"
+description: "Using a cryptographic bill of materials as the evidence an operational-resilience review asks for."
+eyebrow: "White papers · Operations manual"
+headline: "Cryptographic inventories for operational resilience"
+lead: "Using a cryptographic bill of materials as the evidence an operational-resilience review asks for."
+author: "SSG Theme Suite"
+language: "en-GB"
+date: "2026-01-15"
+version: "1.0.0"
+name: "Example Vault"
+brand_name: "Example Vault"
+docs_url: "https://example.com/docs/"
+repo_url: "https://example.com/source/"
+security_policy_url: "https://example.com/security/"
+form_origin: "https://example.com"
+org_id: "https://example.com/#organization"
+footer_packages_label: "The packages"
+footer_sdks_label: "The language SDKs"
+footer_docs_label: "API reference"
+footer_source_label: "Source code"
+licence_note: "Sample content under the MIT licence."
+footer_independence: "Example Vault is sample content for the Vault theme. It describes no real product, and nothing here is a validated cryptographic module."
+jsonld_site: "\u007B\"@type\": \"Organization\", \"@id\": \"https://example.com/#organization\", \"name\": \"Example Co\", \"url\": \"https://example.com/\"\u007D, \u007B\"@type\": \"SoftwareApplication\", \"@id\": \"https://example.com/#software\", \"name\": \"Example Vault\", \"applicationCategory\": \"DeveloperApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"offers\": \u007B\"@type\": \"Offer\", \"name\": \"Open source (MIT)\", \"price\": \"0\", \"priceCurrency\": \"USD\"\u007D, \"description\": \"Sample self-hosted cryptography service: post-quantum key encapsulation and signatures, a REST service, a key-management interface and field encryption.\", \"softwareVersion\": \"1.0.0\", \"license\": \"https://spdx.org/licenses/MIT.html\", \"publisher\": \u007B\"@id\": \"https://example.com/#organization\"\u007D\u007D"
+nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-grid"> <li><a class="panel-item" href="/ecosystem/#core-library"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></span><span class="panel-text"><span class="panel-title">Core library</span><span class="panel-desc">ML-KEM, ML-DSA, SLH-DSA, HPKE and classical primitives.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#service"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span><span class="panel-text"><span class="panel-title">Service</span><span class="panel-desc">Self-hosted REST service over the core library.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#cli"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span><span class="panel-text"><span class="panel-title">Command line</span><span class="panel-desc">Subcommands for scripts and CI, plus an interactive menu.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#mcp-server"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg></span><span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Model Context Protocol server over stdio for AI agents.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#language-server"><span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span><span class="panel-text"><span class="panel-title">Language server</span><span class="panel-desc">Flags weak and quantum-vulnerable cryptography in editors.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#typescript-client"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /></svg></span><span class="panel-text"><span class="panel-title">TypeScript client</span><span class="panel-desc">Zero-dependency fetch client for the service.</span></span></a></li> </ul> <p class="panel-heading">Language SDKs</p> <ul class="panel-grid panel-grid-compact"> <li><a class="panel-item" href="/sdks/"><span class="panel-text"><span class="panel-title">All language SDKs</span><span class="panel-desc">Thin async-first clients for the service.</span></span></a></li> <li><a class="panel-item" href="/sdks/java/"><span class="panel-text"><span class="panel-title">Java</span><span class="panel-desc">Maven package</span></span></a></li> <li><a class="panel-item" href="/sdks/rust/"><span class="panel-text"><span class="panel-title">Rust</span><span class="panel-desc">Rust crate</span></span></a></li> <li><a class="panel-item" href="/sdks/go/"><span class="panel-text"><span class="panel-title">Go</span><span class="panel-desc">Go module</span></span></a></li> <li><a class="panel-item" href="/sdks/cpp/"><span class="panel-text"><span class="panel-title">C++</span><span class="panel-desc">CMake package</span></span></a></li> <li><a class="panel-item" href="/sdks/dotnet/"><span class="panel-text"><span class="panel-title">.NET</span><span class="panel-desc">NuGet package</span></span></a></li> <li><a class="panel-item" href="/sdks/python/"><span class="panel-text"><span class="panel-title">Python</span><span class="panel-desc">Python package</span></span></a></li> </ul>'
 ---
 
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- SPDX-License-Identifier: MIT -->
 
 <div class="whitepaper-doc-header">
-<div class="book-meta">Sebastien Rousseau · Governance, Risk &amp; Compliance</div>
+<div class="book-meta">Published January 2026 · The maintainers</div>
 <div class="whitepaper-doc-meta font-mono">
-<span>Document ID: CSS-COMP-2026-005</span>
-<span>Classification: Implementation Guide</span>
-<span>Context: EU DORA (Regulation 2022/2554) ICT risk management</span>
-<span>Standard: CycloneDX v1.6 CBOM · SPDX 3.0</span>
+<span>Document ID: SAMPLE-006</span>
+<span>Type: Operations manual</span>
 </div>
 </div>
-
 <div class="whitepaper-doc-abstract">
-<h2>Executive Abstract</h2>
-<p>
-The EU <strong>Digital Operational Resilience Act (DORA)</strong> requires financial entities to maintain an ICT risk management framework, and its regulatory technical standards include requirements on encryption and cryptographic key management. Knowing which algorithms your systems use is a practical first step.
-</p>
-<p>
-This guide shows how to produce that inventory as a <strong>CycloneDX 1.6 Cryptographic Bill of Materials (CBOM)</strong> with <code>@sebastienrousseau/crypto-cbom</code>, and how to flag weak algorithms in CI. It is not legal advice. Generating a CBOM does not make a system DORA compliant, and the tool has not been assessed by any supervisor or auditor. An earlier version of this guide attributed specific obligations and penalties to DORA Articles 13 and 14 and described features (SARIF output, evidence bundles, key-rotation proofs) that do not exist; those statements have been withdrawn.
-</p>
+<h2>Abstract</h2>
+<p>Using a cryptographic bill of materials as the evidence an operational-resilience review asks for. This is sample copy for the Vault theme; a real paper replaces it.</p>
 </div>
-
 <div class="research-toc-box">
-<h2>Table of Contents</h2>
+<h2>Contents</h2>
 <ol>
-<li><a href="#dora-mandates">1. Where a Cryptographic Inventory Fits</a></li>
-<li><a href="#cbom-anatomy">2. What a CBOM Contains</a></li>
-<li><a href="#automated-pipeline">3. Generating and Auditing a CBOM in CI</a></li>
-<li><a href="#deprecation-rules">4. Algorithm Classification Used by the Audit</a></li>
-<li><a href="#third-party-risk">5. Third-Party Providers</a></li>
-<li><a href="#evidence-generation">6. What the Tool Produces</a></li>
-<li><a href="#checklist">7. A Practical Starting Checklist</a></li>
+<li><a href="#context">1. Context</a></li>
+<li><a href="#approach">2. Approach</a></li>
+<li><a href="#takeaways">3. Takeaways</a></li>
 </ol>
 </div>
-
 <hr class="section-divider">
-
-<section id="dora-mandates" class="research-section">
-<h2>1. Where a Cryptographic Inventory Fits</h2>
-<p class="lead-text">
-DORA's ICT risk management requirements, and the regulatory technical standards made under it, expect financial entities to manage encryption and cryptographic keys deliberately. Check the regulation and the standards themselves, or your legal and compliance teams, for the exact obligations that apply to you.
-</p>
-<p>
-Whatever the precise obligations, you cannot manage algorithms you have not inventoried. A CBOM gives a machine-readable list of the algorithms found in your code that you can review, track over time and feed into your own risk processes.
-</p>
+<section id="context" class="research-section">
+<h2>1. Context</h2>
+<p class="lead-text">State the problem, who it affects and why it matters now.</p>
 </section>
-
 <hr class="section-divider">
-
-<section id="cbom-anatomy" class="research-section">
-<h2>2. What a CBOM Contains</h2>
-<p>
-A CycloneDX 1.6 CBOM lists cryptographic assets as components with <code>crypto-properties</code>, such as the primitive, parameter set and the functions used. crypto-cbom builds these entries from the algorithm names it finds when scanning source files. The <code>/v2/compliance/cbom</code> endpoint of crypto-server returns a CBOM of the algorithms that service implements.
-</p>
+<section id="approach" class="research-section">
+<h2>2. Approach</h2>
+<p>Describe the architecture or method, with its limits next to it.</p>
 </section>
-
 <hr class="section-divider">
-
-<section id="automated-pipeline" class="research-section">
-<h2>3. Generating and Auditing a CBOM in CI</h2>
-<p class="lead-text">
-Install <code>@sebastienrousseau/crypto-cbom</code> from npm (0.0.41 or later). Its CLI has two commands: <code>scan</code> writes a CycloneDX (or, with <code>--format spdx</code>, SPDX) CBOM, and <code>audit</code> validates a CBOM and prints an audit.
-</p>
-<pre><code>crypto-cbom scan src/ --format cyclonedx --output cbom.cdx.json
-crypto-cbom audit cbom.cdx.json</code></pre>
-<p>
-Because <code>audit</code> exits with status 1 when the inventory fails its checks, you can run it as a CI step to stop a pull request that introduces broken algorithms. It prints JSON; it does not produce SARIF or line-level annotations.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="deprecation-rules" class="research-section">
-<h2>4. Algorithm Classification Used by the Audit</h2>
-<p>
-The audit classifies each asset by name. This is a heuristic based on the algorithm name, not a regulatory classification:
-</p>
-<div class="table-responsive">
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Algorithm names matched</th>
-<th>Audit classification</th>
-<th>Suggested replacement</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>MD5, SHA-1, DES/3DES, RC4, ECB</strong></td>
-<td>Broken or deprecated</td>
-<td>SHA-256/SHA-512; AES-256-GCM or ChaCha20-Poly1305</td>
-</tr>
-<tr>
-<td><strong>RSA, ECC, ECDSA, Ed25519</strong></td>
-<td>Vulnerable to a future quantum computer</td>
-<td>Hybrid or post-quantum KEMs (ML-KEM) and signatures (ML-DSA)</td>
-</tr>
-<tr>
-<td><strong>AES-128, CBC mode</strong></td>
-<td>Transitional</td>
-<td>AES-256-GCM or ChaCha20-Poly1305</td>
-</tr>
-<tr>
-<td><strong>Other names (for example ML-KEM, ML-DSA)</strong></td>
-<td>Not flagged</td>
-<td>None</td>
-</tr>
-</tbody>
-</table>
-</div>
-</section>
-
-<hr class="section-divider">
-
-<section id="third-party-risk" class="research-section">
-<h2>5. Third-Party Providers</h2>
-<p>
-DORA also covers the management of ICT third-party risk. When you depend on external software or service providers, consider asking them for a CBOM with each major release and for their post-quantum migration plans, so their cryptography can be included in your own inventory.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="evidence-generation" class="research-section">
-<h2>6. What the Tool Produces</h2>
+<section id="takeaways" class="research-section">
+<h2>3. Takeaways</h2>
 <ul>
-<li><code>crypto-cbom scan</code>: a CycloneDX 1.6 or SPDX 3.0 CBOM document.</li>
-<li><code>crypto-cbom audit</code>: a JSON audit result with findings per asset and a summary score.</li>
+<li>Inventory first: know where cryptography is used.</li>
+<li>Prioritise data with a long confidentiality lifetime.</li>
+<li>Adopt hybrid key establishment before retiring classical paths.</li>
 </ul>
-<p>
-There is no evidence bundle, key-rotation proof or auditor package. Treat the output as engineering input to be reviewed by people accountable for your compliance.
-</p>
 </section>
-
-<hr class="section-divider">
-
-<section id="checklist" class="research-section">
-<h2>7. A Practical Starting Checklist</h2>
-<ol>
-<li><strong>Discover:</strong> run <code>crypto-cbom scan</code> across your repositories and collect the CBOMs.</li>
-<li><strong>Review:</strong> check the findings by hand; name-based scanning misses indirect uses and can flag false positives.</li>
-<li><strong>Remediate:</strong> remove broken algorithms (DES/3DES, RC4, MD5, SHA-1) from active use.</li>
-<li><strong>Plan:</strong> record where quantum-vulnerable public-key algorithms are used and plan their migration with your risk and compliance teams.</li>
-</ol>
-
-<div class="whitepaper-citation">
-<strong>Preferred Citation:</strong><br>
-Rousseau, S. (2026). <em>CBOM Manual: Cryptographic Inventories for DORA Work</em>. Crypto Service Governance Series. Reference: CSS-COMP-2026-005. Canonical URI: <a href="https://crypto-service.co/whitepapers/dora-cbom-manual/">https://crypto-service.co/whitepapers/dora-cbom-manual/</a>
-</div>
-
-<div class="book-actions">
-<a class="pill primary" href="/standards/#cbom">Explore CycloneDX CBOM Tooling</a>
-<a class="pill ghost" href="/whitepapers/">Back to Publications Shelf</a>
-</div>
-</section>
+<p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Cryptographic inventories for operational resilience&rdquo;, Example Vault white papers, 2026.</p>
+<p><a href="/whitepapers/">All white papers</a></p>

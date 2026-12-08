@@ -1,97 +1,48 @@
 ---
-version: "0.0.41"
-title: "About Us & Institutional Governance — Crypto Service Suite"
-description: "Institutional governance, engineering philosophy, and architectural standards behind the 18 lockstep packages in Crypto Service Suite."
-eyebrow: "Governance & Engineering Philosophy"
-headline: "Sovereign Cryptographic Infrastructure for Modern Enterprise & Cloud Stacks"
-lead: "Crypto Service Suite is an open-source TypeScript monorepo with enforced test coverage gates, a small set of well-known runtime dependencies, and self-hostable deployment."
-layout: page
-author: "Sebastien Rousseau"
-name: "Crypto Service"
-language: en-GB
-date: "2026-11-15"
-logo_alt: "Crypto Service Suite logo"
-light_trace_alt: "Pastel morphing gradient with organic glass droplets"
+layout: "page"
+title: "About: Example Vault"
+description: "Who maintains Example Vault and how the project is run."
+eyebrow: "About"
+headline: "A small project with a narrow goal."
+lead: "Example Vault is sample copy: a self-hosted cryptography service maintained in the open by a small team."
+author: "SSG Theme Suite"
+language: "en-GB"
+date: "2026-01-15"
+version: "1.0.0"
+name: "Example Vault"
+brand_name: "Example Vault"
+docs_url: "https://example.com/docs/"
+repo_url: "https://example.com/source/"
+security_policy_url: "https://example.com/security/"
+form_origin: "https://example.com"
+org_id: "https://example.com/#organization"
+footer_packages_label: "The packages"
+footer_sdks_label: "The language SDKs"
+footer_docs_label: "API reference"
+footer_source_label: "Source code"
+licence_note: "Sample content under the MIT licence."
+footer_independence: "Example Vault is sample content for the Vault theme. It describes no real product, and nothing here is a validated cryptographic module."
+jsonld_site: "\u007B\"@type\": \"Organization\", \"@id\": \"https://example.com/#organization\", \"name\": \"Example Co\", \"url\": \"https://example.com/\"\u007D, \u007B\"@type\": \"SoftwareApplication\", \"@id\": \"https://example.com/#software\", \"name\": \"Example Vault\", \"applicationCategory\": \"DeveloperApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"offers\": \u007B\"@type\": \"Offer\", \"name\": \"Open source (MIT)\", \"price\": \"0\", \"priceCurrency\": \"USD\"\u007D, \"description\": \"Sample self-hosted cryptography service: post-quantum key encapsulation and signatures, a REST service, a key-management interface and field encryption.\", \"softwareVersion\": \"1.0.0\", \"license\": \"https://spdx.org/licenses/MIT.html\", \"publisher\": \u007B\"@id\": \"https://example.com/#organization\"\u007D\u007D"
+nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-grid"> <li><a class="panel-item" href="/ecosystem/#core-library"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></span><span class="panel-text"><span class="panel-title">Core library</span><span class="panel-desc">ML-KEM, ML-DSA, SLH-DSA, HPKE and classical primitives.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#service"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span><span class="panel-text"><span class="panel-title">Service</span><span class="panel-desc">Self-hosted REST service over the core library.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#cli"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span><span class="panel-text"><span class="panel-title">Command line</span><span class="panel-desc">Subcommands for scripts and CI, plus an interactive menu.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#mcp-server"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg></span><span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Model Context Protocol server over stdio for AI agents.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#language-server"><span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span><span class="panel-text"><span class="panel-title">Language server</span><span class="panel-desc">Flags weak and quantum-vulnerable cryptography in editors.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#typescript-client"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /></svg></span><span class="panel-text"><span class="panel-title">TypeScript client</span><span class="panel-desc">Zero-dependency fetch client for the service.</span></span></a></li> </ul> <p class="panel-heading">Language SDKs</p> <ul class="panel-grid panel-grid-compact"> <li><a class="panel-item" href="/sdks/"><span class="panel-text"><span class="panel-title">All language SDKs</span><span class="panel-desc">Thin async-first clients for the service.</span></span></a></li> <li><a class="panel-item" href="/sdks/java/"><span class="panel-text"><span class="panel-title">Java</span><span class="panel-desc">Maven package</span></span></a></li> <li><a class="panel-item" href="/sdks/rust/"><span class="panel-text"><span class="panel-title">Rust</span><span class="panel-desc">Rust crate</span></span></a></li> <li><a class="panel-item" href="/sdks/go/"><span class="panel-text"><span class="panel-title">Go</span><span class="panel-desc">Go module</span></span></a></li> <li><a class="panel-item" href="/sdks/cpp/"><span class="panel-text"><span class="panel-title">C++</span><span class="panel-desc">CMake package</span></span></a></li> <li><a class="panel-item" href="/sdks/dotnet/"><span class="panel-text"><span class="panel-title">.NET</span><span class="panel-desc">NuGet package</span></span></a></li> <li><a class="panel-item" href="/sdks/python/"><span class="panel-text"><span class="panel-title">Python</span><span class="panel-desc">Python package</span></span></a></li> </ul>'
 ---
 
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- SPDX-License-Identifier: MIT -->
 
-<section class="about-hero-section" id="mandate">
-<h2>The Sovereign Infrastructure Mandate</h2>
-<p class="lead-text">
-Modern enterprise architectures cannot outsource their foundational cryptographic trust to third-party hosted black-boxes or custodial intermediaries. Custodial dependency introduces counterparty solvency risk, regulatory exposure, and single points of operational failure.
-</p>
-<p>
-Crypto Service Suite is open-source software you can run on your own infrastructure, on-premises or in a private cloud. It does not integrate with hardware security modules (HSMs): the crypto-kms PKCS#11 provider is an in-memory software simulation for tests.
-</p>
+<section class="research-section">
+<h2 id="goal">The goal</h2>
+<p>Give engineering teams post-quantum cryptography they can run on their own infrastructure, with every limit stated plainly.</p>
 </section>
-
 <hr class="section-divider">
-
-<section class="about-architecture-section" id="zero-dependency">
-<h2>The Four-Layer Monorepo Architecture</h2>
-<p>
-The suite is 18 npm packages in one monorepo, all released at the same version (currently 0.0.41). The six language SDKs are separate repositories that follow the same version:
-</p>
-
-<div class="grid-2x2">
-<div class="card">
-<span class="solution-badge font-mono">LAYER 1 // FOUNDATION</span>
-<h3>Core Primitives</h3>
-<p>
-<code>@sebastienrousseau/crypto-lib</code> implements FIPS 203/204/205 algorithms (via <code>@noble/post-quantum</code>; not a validated cryptographic module) and classical ciphers built on the <code>@noble/*</code> libraries and OpenPGP.js. <code>@sebastienrousseau/crypto-wasm</code> is a placeholder and contains no WebAssembly code yet.
-</p>
-</div>
-<div class="card">
-<span class="solution-badge font-mono">LAYER 2 // INFRASTRUCTURE &amp; ORM</span>
-<h3>KMS, Edge &amp; Database Field Encryption</h3>
-<p>
-<code>@sebastienrousseau/crypto-kms</code>, <code>crypto-edge</code>, <code>crypto-prisma</code>, and <code>crypto-typeorm</code> provide a unified KMS interface (AWS KMS, Google Cloud KMS, HashiCorp Vault Transit and local providers implemented; Azure is a stub and PKCS#11 a software simulation), edge runtime support (Cloudflare Workers, Vercel Edge, Deno, Bun, browsers), and transparent database column encryption.
-</p>
-</div>
-<div class="card" id="versioning">
-<span class="solution-badge font-mono">LAYER 3 // PROTOCOLS &amp; CLIENTS</span>
-<h3>Servers, APIs, SDK &amp; UI Integrations</h3>
-<p>
-<code>@sebastienrousseau/crypto-server</code>, <code>crypto-api</code>, <code>crypto-cli</code>, <code>crypto-sdk</code>, <code>crypto-react</code>, and <code>crypto-vue</code> expose a Fastify REST service, a zero-dependency fetch-based TypeScript SDK, a CLI with scriptable subcommands and an interactive menu, Postman collection tooling, and reactive frontend hooks. Separately from these 18 npm packages, six thin <a href="/sdks/">language SDKs</a> call the same REST API from Java, Rust, Go, C++, .NET and Python.
-</p>
-</div>
-<div class="card">
-<span class="solution-badge font-mono">LAYER 4 // ASSURANCE &amp; AI</span>
-<h3>Regulatory Auditing, IDE Static Analysis &amp; AI Tooling</h3>
-<p>
-<code>@sebastienrousseau/crypto-cbom</code>, <code>crypto-lsp</code>, <code>crypto-mcp</code>, <code>crypto-benchmarks</code>, and <code>crypto-testing</code> deliver CycloneDX 1.6 and SPDX 3.0 cryptographic bills of materials, Language Server Protocol linting, Model Context Protocol server tools, benchmarking harnesses, and test fixtures.
-</p>
-</div>
-</div>
-</section>
-
-<hr class="section-divider">
-
-<section class="about-governance-section" id="coverage">
-<h2>Engineering Discipline &amp; Verification Gates</h2>
-
-<div class="callout-box">
-<h3>Quality Gates and Known Limits</h3>
+<section class="research-section">
+<h2 id="principles">Principles</h2>
 <ul>
-<li id="invariants"><strong>Coverage gates:</strong> CI enforces 100% statement, branch, function and line coverage in all 18 packages (mocha and c8). Coverage shows what the tests run, not that the code is correct.</li>
-<li id="verification"><strong>Memory zeroization is limited:</strong> crypto-lib exports <code>wipeMemory()</code> and <code>SecureBuffer</code>, but its own APIs do not call them, and keys passed as hex strings cannot be wiped.</li>
-<li id="disclosure"><strong>No constant-time guarantee:</strong> The implementations have not been formally verified against timing side channels. <code>@noble/post-quantum</code> does not guarantee constant-time execution.</li>
-<li id="licensing"><strong>Licensing and supply chain:</strong> Dual-licensed under Apache 2.0 and MIT. CI generates a software bill of materials (SBOM) and runs <code>pnpm audit</code> and CodeQL.</li>
-<li id="dora"><strong>Regulation:</strong> The suite provides building blocks, such as a CycloneDX CBOM generator, that can support DORA (EU 2022/2554) work. Using it does not make a system DORA compliant.</li>
+<li><strong>Self-hosted.</strong> No hosted service and no telemetry.</li>
+<li><strong>Stated limits.</strong> Each feature says what it does not do.</li>
+<li><strong>Open licence.</strong> The code and this sample content are MIT.</li>
 </ul>
-</div>
 </section>
-
 <hr class="section-divider">
-
-<section class="about-cta-section text-center">
-<h2>Engage with the Maintainers</h2>
-<p class="lead-text">
-Learn how fintechs, banks, and enterprise engineering teams leverage Crypto Service Suite for sovereign cryptographic operations.
-</p>
-<div class="hero-cta-group">
-<a class="btn btn-swift-mint btn-lg" href="/contact/">Contact the project →</a>
-<a class="btn btn-secondary btn-lg" href="https://github.com/sebastienrousseau/crypto-service" target="_blank" rel="noopener">GitHub Specifications →</a>
-</div>
+<section class="research-section">
+<h2 id="maintainers">The maintainers</h2>
+<p>The maintainers review every change and publish releases on a regular cadence. Reach them through the <a href="/contact/">contact page</a>.</p>
 </section>

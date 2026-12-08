@@ -1,243 +1,45 @@
 ---
-version: "0.0.41"
-title: "Institutional Comparisons & Competitive Moat — Crypto Service Suite"
-description: "In-depth architectural comparison between Crypto Service Suite and legacy custodial platforms: BitGo, Copper, Fireblocks, and Hedera."
-eyebrow: "Competitive Moat & Custody Analysis"
-headline: "Sovereign Non-Custodial Core vs. Third-Party Hosted Intermediaries"
-lead: "Compare our zero-trust, post-quantum cryptographic architecture with existing institutional solutions across custody models, post-quantum readiness, latency, and regulatory sovereignty."
-layout: page
-author: "Sebastien Rousseau"
-name: "Crypto Service"
-language: en-GB
-date: "2026-11-15"
-logo_alt: "Crypto Service Suite logo"
-light_trace_alt: "Pastel morphing gradient with organic glass droplets"
+layout: "page"
+title: "Compare options: Example Vault"
+description: "How a self-hosted cryptography service differs from hosted platforms, settlement networks and public ledgers."
+eyebrow: "Compare options"
+headline: "Self-hosted, or hosted?"
+lead: "Architectural differences between running the service yourself and the common alternatives."
+author: "SSG Theme Suite"
+language: "en-GB"
+date: "2026-01-15"
+version: "1.0.0"
+name: "Example Vault"
+brand_name: "Example Vault"
+docs_url: "https://example.com/docs/"
+repo_url: "https://example.com/source/"
+security_policy_url: "https://example.com/security/"
+form_origin: "https://example.com"
+org_id: "https://example.com/#organization"
+footer_packages_label: "The packages"
+footer_sdks_label: "The language SDKs"
+footer_docs_label: "API reference"
+footer_source_label: "Source code"
+licence_note: "Sample content under the MIT licence."
+footer_independence: "Example Vault is sample content for the Vault theme. It describes no real product, and nothing here is a validated cryptographic module."
+jsonld_site: "\u007B\"@type\": \"Organization\", \"@id\": \"https://example.com/#organization\", \"name\": \"Example Co\", \"url\": \"https://example.com/\"\u007D, \u007B\"@type\": \"SoftwareApplication\", \"@id\": \"https://example.com/#software\", \"name\": \"Example Vault\", \"applicationCategory\": \"DeveloperApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"offers\": \u007B\"@type\": \"Offer\", \"name\": \"Open source (MIT)\", \"price\": \"0\", \"priceCurrency\": \"USD\"\u007D, \"description\": \"Sample self-hosted cryptography service: post-quantum key encapsulation and signatures, a REST service, a key-management interface and field encryption.\", \"softwareVersion\": \"1.0.0\", \"license\": \"https://spdx.org/licenses/MIT.html\", \"publisher\": \u007B\"@id\": \"https://example.com/#organization\"\u007D\u007D"
+nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-grid"> <li><a class="panel-item" href="/ecosystem/#core-library"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></span><span class="panel-text"><span class="panel-title">Core library</span><span class="panel-desc">ML-KEM, ML-DSA, SLH-DSA, HPKE and classical primitives.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#service"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span><span class="panel-text"><span class="panel-title">Service</span><span class="panel-desc">Self-hosted REST service over the core library.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#cli"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span><span class="panel-text"><span class="panel-title">Command line</span><span class="panel-desc">Subcommands for scripts and CI, plus an interactive menu.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#mcp-server"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg></span><span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Model Context Protocol server over stdio for AI agents.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#language-server"><span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span><span class="panel-text"><span class="panel-title">Language server</span><span class="panel-desc">Flags weak and quantum-vulnerable cryptography in editors.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#typescript-client"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /></svg></span><span class="panel-text"><span class="panel-title">TypeScript client</span><span class="panel-desc">Zero-dependency fetch client for the service.</span></span></a></li> </ul> <p class="panel-heading">Language SDKs</p> <ul class="panel-grid panel-grid-compact"> <li><a class="panel-item" href="/sdks/"><span class="panel-text"><span class="panel-title">All language SDKs</span><span class="panel-desc">Thin async-first clients for the service.</span></span></a></li> <li><a class="panel-item" href="/sdks/java/"><span class="panel-text"><span class="panel-title">Java</span><span class="panel-desc">Maven package</span></span></a></li> <li><a class="panel-item" href="/sdks/rust/"><span class="panel-text"><span class="panel-title">Rust</span><span class="panel-desc">Rust crate</span></span></a></li> <li><a class="panel-item" href="/sdks/go/"><span class="panel-text"><span class="panel-title">Go</span><span class="panel-desc">Go module</span></span></a></li> <li><a class="panel-item" href="/sdks/cpp/"><span class="panel-text"><span class="panel-title">C++</span><span class="panel-desc">CMake package</span></span></a></li> <li><a class="panel-item" href="/sdks/dotnet/"><span class="panel-text"><span class="panel-title">.NET</span><span class="panel-desc">NuGet package</span></span></a></li> <li><a class="panel-item" href="/sdks/python/"><span class="panel-text"><span class="panel-title">Python</span><span class="panel-desc">Python package</span></span></a></li> </ul>'
 ---
 
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
-
-<section class="compare-hub-section">
-<h2>How does Crypto Service Suite compare to hosted custodial platforms?</h2>
+<!-- SPDX-License-Identifier: MIT -->
 
 <div class="card institutional-highlight-card">
-<p class="institutional-highlight-text">
-<strong>Institutional Definition:</strong> <strong>Crypto Service Suite</strong> is an open-source, sovereign cryptographic operating core that executes NIST-standardized post-quantum key encapsulation (FIPS 203 ML-KEM), digital signatures (FIPS 204 ML-DSA), and a KMS interface (AWS KMS, Google Cloud KMS and HashiCorp Vault Transit providers) within an institution's own infrastructure, which reduces reliance on a third-party custodian at the cost of running the software yourself.
-</p>
+<p class="institutional-highlight-text"><strong>In short:</strong> Example Vault runs post-quantum key establishment, signatures and key management inside your own infrastructure. The alternatives below trade that control for an operated service.</p>
 </div>
-
-<p class="lead-text">
-Unlike multi-tenant SaaS custodians that maintain operational control and charge basis-point asset under custody (AUC) fees, Crypto Service Suite provides mathematical zero-trust sovereignty. Tier-1 banks, custodians, and treasuries deploy Crypto Service either as a standalone sovereign custody stack or as an internal policy enforcement and quantum-hardening engine operating upstream of <strong>BitGo CaaS</strong>, <strong>Copper ClearLoop</strong>, <strong>Fireblocks Treasury</strong>, and <strong>Hedera DLT</strong>.
-</p>
-
 <div class="table-responsive">
 <table class="comparison-table">
-<thead>
-<tr>
-<th>Evaluation Dimension</th>
-<th class="col-highlight">Crypto Service Suite</th>
-<th>BitGo CaaS</th>
-<th>Copper ClearLoop</th>
-<th>Fireblocks Treasury</th>
-<th>Hedera DLT</th>
-</tr>
-</thead>
+<thead><tr><th>Alternative</th><th>Key custody</th><th>Cost model</th></tr></thead>
 <tbody>
-<tr>
-<td><strong>Core Operational Role</strong></td>
-<td class="col-highlight"><strong>Sovereign Cryptographic Core</strong></td>
-<td>Qualified Cold Custodian</td>
-<td>Off-Exchange Settlement Trust</td>
-<td>MPC-CMP SaaS Rail</td>
-<td>Enterprise Consensus Ledger</td>
-</tr>
-<tr>
-<td><strong>Key Custody Model</strong></td>
-<td class="col-highlight"><strong>Self-Hosted (your infrastructure; no HSM integration)</strong></td>
-<td>Third-Party Trust Company</td>
-<td>Collateral in Bilateral Trust</td>
-<td>Co-Signed MPC Network</td>
-<td>Public Decentralized Nodes</td>
-</tr>
-<tr>
-<td><strong>Post-Quantum (FIPS 203/204)</strong></td>
-<td class="col-highlight"><strong>Native ML-KEM &amp; ML-DSA</strong></td>
-<td>Classical RSA / ECDSA</td>
-<td>Classical Ed25519 MPC</td>
-<td>Classical GG20/CMP MPC</td>
-<td>Classical ECDSA</td>
-</tr>
-<tr>
-<td><strong>Fee Structure</strong></td>
-<td class="col-highlight"><strong>0 bps (Zero AUC Fee)</strong></td>
-<td>5–25 bps on AUM</td>
-<td>Bilateral Clearing Volume</td>
-<td>SaaS Subscription + Volume</td>
-<td>HBAR Network Gas</td>
-</tr>
-<tr>
-<td><strong>Database &amp; ORM Encryption</strong></td>
-<td class="col-highlight"><strong>Native Prisma &amp; TypeORM</strong></td>
-<td>None (Custody API Only)</td>
-<td>None (Settlement Only)</td>
-<td>None (Gateway Only)</td>
-<td>None (Ledger State Only)</td>
-</tr>
-<tr>
-<td><strong>Deployment Boundary</strong></td>
-<td class="col-highlight"><strong>Private Cloud / Air-Gap / Edge</strong></td>
-<td>Multi-Tenant Cloud API</td>
-<td>Hosted Optical HSM Enclaves</td>
-<td>Vendor Cloud SaaS</td>
-<td>Distributed Hashgraph Network</td>
-</tr>
-<tr>
-<td><strong>Verification &amp; Auditability</strong></td>
-<td class="col-highlight"><strong>Open Source with CI Coverage Gates</strong></td>
-<td>Proprietary Closed Source</td>
-<td>Proprietary Closed Source</td>
-<td>Proprietary Closed Source</td>
-<td>Open Consensus Hashgraph</td>
-</tr>
+<tr><td class="col-highlight"><strong>Example Vault</strong></td><td class="col-highlight">Self-hosted</td><td class="col-highlight">Your own infrastructure</td></tr>
+<tr><td><a href="/compare/hosted-custody/">Hosted custody platform</a></td><td>Provider-held keys</td><td>Usage or asset-based fees</td></tr>
+<tr><td><a href="/compare/settlement-network/">Settlement network</a></td><td>Operator-held collateral</td><td>Volume-based fees</td></tr>
+<tr><td><a href="/compare/mpc-platform/">MPC wallet platform</a></td><td>Shares held by the platform and you</td><td>Subscription fees</td></tr>
+<tr><td><a href="/compare/public-ledger/">Public ledger</a></td><td>Self-held keys on a public network</td><td>Network fees</td></tr>
 </tbody>
 </table>
 </div>
-</section>
-
-<hr class="section-divider">
-
-<section class="compare-matrix-section">
-<h2>Dual-Audience Evaluation: C-Suite vs. Systems Architects</h2>
-<div class="grid-2x2">
-<div class="card">
-<span class="solution-badge font-mono">FOR CFOs, TREASURERS &amp; CISOs</span>
-<h3>Balance-Sheet Risk &amp; Regulatory Sovereignty</h3>
-<ul class="comparison-detail-list">
-<li><strong>Counterparty Exposure:</strong> Keys stay on infrastructure the institution controls, so a third-party custodian's failure cannot freeze them. The institution carries the operational responsibility instead.</li>
-<li><strong>Cost Model:</strong> Open-source software has no assets-under-custody fee; the institution pays for its own infrastructure, operations and assurance work instead.</li>
-<li><strong>Cryptographic Inventory:</strong> CycloneDX 1.6 CBOM generation provides inventory input for EU DORA work. It does not by itself establish DORA or CNSA 2.0 compliance.</li>
-</ul>
-</div>
-
-<div class="card">
-<span class="solution-badge font-mono">FOR CHIEF ARCHITECTS &amp; LEAD ENGS</span>
-<h3>Small Dependency Tree &amp; Enforced Tests</h3>
-<ul class="comparison-detail-list">
-<li><strong>Small Dependency Tree:</strong> crypto-lib depends on the <code>@noble/*</code> libraries, OpenPGP.js and two helper packages (seven runtime dependencies).</li>
-<li><strong>Coverage Gates:</strong> CI enforces 100% statement, branch, function and line coverage in all 18 packages.</li>
-<li><strong>In-Process Execution:</strong> crypto-lib runs in your process with no network round trip. There is no WebAssembly acceleration and no published latency figures.</li>
-</ul>
-</div>
-</div>
-</section>
-
-<hr class="section-divider">
-
-<section class="compare-cards-section">
-<h2>Institutional Rail Deep Dives &amp; Synergy Maps</h2>
-<div class="grid-2x2">
-<div class="card">
-<span class="solution-badge font-mono">VS / WITH BITGO</span>
-<h3><a href="bitgo/">Crypto Service vs. BitGo CaaS</a></h3>
-<p>How self-hosted post-quantum cryptography differs from a qualified custodian, and how the two can sit side by side.</p>
-<p><a href="bitgo/" class="btn btn-outline btn-sm">Read BitGo Comparison →</a></p>
-</div>
-
-<div class="card">
-<span class="solution-badge font-mono">VS / WITH COPPER</span>
-<h3><a href="copper/">Crypto Service vs. Copper ClearLoop</a></h3>
-<p>Discover how Crypto Service functions as the sovereign on-premise signing core that authorizes and verifies off-exchange settlement allocations into Copper ClearLoop.</p>
-<p><a href="copper/" class="btn btn-outline btn-sm">Read Copper Comparison →</a></p>
-</div>
-
-<div class="card">
-<span class="solution-badge font-mono">VS / WITH FIREBLOCKS</span>
-<h3><a href="fireblocks/">Crypto Service vs. Fireblocks Treasury</a></h3>
-<p>Compare sovereign zero-trust key management with multi-party computation (MPC) co-signing dependencies, or run Crypto Service on premises upstream of Fireblocks for ML-DSA audit signatures.</p>
-<p><a href="fireblocks/" class="btn btn-outline btn-sm">Read Fireblocks Comparison →</a></p>
-</div>
-
-<div class="card">
-<span class="solution-badge font-mono">VS / WITH HEDERA</span>
-<h3><a href="hedera/">Crypto Service vs. Hedera DLT</a></h3>
-<p>Understand the synergy between Crypto Service's local L0 cryptographic execution and Hedera's high-throughput hashgraph consensus for immutable state-hash notarization.</p>
-<p><a href="hedera/" class="btn btn-outline btn-sm">Read Hedera Comparison →</a></p>
-</div>
-</div>
-</section>
-
-<hr class="section-divider">
-
-<section class="compare-faq-section">
-<h2>Frequently Asked Institutional Questions</h2>
-
-<div class="grid-2x2">
-<div class="card">
-<h3>What is the difference between Crypto Service and hosted custodians like BitGo or Fireblocks?</h3>
-<p>
-Crypto Service Suite is open-source cryptographic software that an institution runs on its own infrastructure, so no third party holds its keys and there is no assets-under-custody fee; in exchange, the institution operates and assures it. Hosted custodians provide a managed service. The two can be combined, with Crypto Service used internally upstream of a custodial account.
-</p>
-</div>
-
-<div class="card">
-<h3>How does Crypto Service support NIST post-quantum standards?</h3>
-<p>
-Crypto Service implements FIPS 203 (ML-KEM-512/768/1024) and FIPS 204 (ML-DSA-44/65/87) algorithms via @noble/post-quantum, which is not a validated cryptographic module, to help protect data against Harvest Now, Decrypt Later (HNDL) attacks.
-</p>
-</div>
-
-<div class="card">
-<h3>Can Crypto Service integrate with Copper ClearLoop for off-exchange settlement?</h3>
-<p>
-Yes. Crypto Service operates as the sovereign on-premise cryptographic signer that verifies and signs collateral allocation instructions channeled into the Copper ClearLoop trust network, ensuring zero exchange custody risk while preserving sovereign key control.
-</p>
-</div>
-
-<div class="card">
-<h3>How does Crypto Service integrate with Hedera Hashgraph?</h3>
-<p>
-Crypto Service executes local confidential transactions, encrypts sensitive application databases via Prisma/TypeORM, and notarizes deterministic post-quantum state hashes onto the Hedera Consensus Service (HCS) for globally verifiable, tamper-evident audit trails.
-</p>
-</div>
-</div>
-</section>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is the difference between Crypto Service Suite and hosted custodians like BitGo and Fireblocks?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Crypto Service Suite is open-source cryptographic software that an institution runs on its own infrastructure, so no third party holds its keys and there is no assets-under-custody fee; in exchange, the institution operates and assures it. Hosted custodians like BitGo and Fireblocks provide managed multi-tenant services. The two can be combined, with Crypto Service used internally upstream of a BitGo or Fireblocks account."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does Crypto Service support NIST post-quantum standards?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Crypto Service implements FIPS 203 (ML-KEM) and FIPS 204 (ML-DSA) algorithms via @noble/post-quantum, which is not a validated cryptographic module, to help protect data against Harvest Now, Decrypt Later (HNDL) attacks."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can Crypto Service integrate with Copper ClearLoop for off-exchange settlement?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. Crypto Service operates as the sovereign on-premise cryptographic signer that verifies and signs collateral allocation instructions channeled into the Copper ClearLoop trust network, ensuring zero exchange custody risk while preserving sovereign key control."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How does Crypto Service integrate with Hedera Hashgraph?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Crypto Service executes local confidential transactions, encrypts sensitive application databases via Prisma/TypeORM, and notarizes deterministic post-quantum state hashes onto the Hedera Consensus Service (HCS) for globally verifiable, tamper-evident audit trails."
-      }
-    }
-  ]
-}
-</script>

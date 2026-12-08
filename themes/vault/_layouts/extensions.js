@@ -1,8 +1,8 @@
 /*
  * SPDX-License-Identifier: Apache-2.0 OR MIT
  */
-/* Crypto Service behaviour layered on the unmodified PRISM interaction
-   script, adapted from pain001.com's site script: current-page marking,
+/* Site behaviour layered on the unmodified PRISM interaction
+   script, shared with the PRISM family's site scripts: current-page marking,
    the footer motion toggle, and keyboard-reachable wide tables. */
 (function () {
   "use strict";

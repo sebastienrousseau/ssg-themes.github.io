@@ -4,4 +4,5 @@
 
 ### Added
 
-- The crypto-service.co layouts as a site-tier theme: the PRISM design as pain001.com uses it, with the site's additions, and the site's thirty pages as English samples.
+- A site-tier PRISM theme for a self-hosted security service: home, content and 404 layouts, a mega-menu header, and thirty neutral English sample pages.
+- Brand values (name, links, structured data, footer lines and the Developers panel) come from front matter, so the layouts carry no brand.

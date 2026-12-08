@@ -1,205 +1,70 @@
 ---
-version: "0.0.41"
-title: "Quantum-Safe Payments: Why the Payments Industry Must Act Now"
-description: "Industry white paper produced for the Emerging Payments Association Asia (EPAA) by Sebastien Rousseau, analyzing the quantum threat to wholesale payment rails, SWIFT, RTGS, and instant payments."
-eyebrow: "Industry White Paper · EPAA"
-headline: "Quantum-Safe Payments: Why the Payments Industry Must Act Now"
-lead: "A structural analysis of the threat cryptographically-relevant quantum computers pose to payment infrastructure across SWIFT, real-time gross settlement (RTGS) rails, and instant payments schemes."
-layout: page
-author: "Sebastien Rousseau"
-name: "Crypto Service"
-language: en-GB
-date: "2025-09-01"
-logo_alt: "Crypto Service Suite logo"
-light_trace_alt: "Pastel morphing gradient with organic glass droplets"
+layout: "page"
+title: "Quantum-safe payments: Example Vault white paper"
+description: "Why payment systems that rely on long-lived keys should plan their post-quantum migration now."
+eyebrow: "White papers · Industry paper"
+headline: "Quantum-safe payments"
+lead: "Why payment systems that rely on long-lived keys should plan their post-quantum migration now."
+author: "SSG Theme Suite"
+language: "en-GB"
+date: "2026-01-15"
+version: "1.0.0"
+name: "Example Vault"
+brand_name: "Example Vault"
+docs_url: "https://example.com/docs/"
+repo_url: "https://example.com/source/"
+security_policy_url: "https://example.com/security/"
+form_origin: "https://example.com"
+org_id: "https://example.com/#organization"
+footer_packages_label: "The packages"
+footer_sdks_label: "The language SDKs"
+footer_docs_label: "API reference"
+footer_source_label: "Source code"
+licence_note: "Sample content under the MIT licence."
+footer_independence: "Example Vault is sample content for the Vault theme. It describes no real product, and nothing here is a validated cryptographic module."
+jsonld_site: "\u007B\"@type\": \"Organization\", \"@id\": \"https://example.com/#organization\", \"name\": \"Example Co\", \"url\": \"https://example.com/\"\u007D, \u007B\"@type\": \"SoftwareApplication\", \"@id\": \"https://example.com/#software\", \"name\": \"Example Vault\", \"applicationCategory\": \"DeveloperApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"offers\": \u007B\"@type\": \"Offer\", \"name\": \"Open source (MIT)\", \"price\": \"0\", \"priceCurrency\": \"USD\"\u007D, \"description\": \"Sample self-hosted cryptography service: post-quantum key encapsulation and signatures, a REST service, a key-management interface and field encryption.\", \"softwareVersion\": \"1.0.0\", \"license\": \"https://spdx.org/licenses/MIT.html\", \"publisher\": \u007B\"@id\": \"https://example.com/#organization\"\u007D\u007D"
+nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-grid"> <li><a class="panel-item" href="/ecosystem/#core-library"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></span><span class="panel-text"><span class="panel-title">Core library</span><span class="panel-desc">ML-KEM, ML-DSA, SLH-DSA, HPKE and classical primitives.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#service"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span><span class="panel-text"><span class="panel-title">Service</span><span class="panel-desc">Self-hosted REST service over the core library.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#cli"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span><span class="panel-text"><span class="panel-title">Command line</span><span class="panel-desc">Subcommands for scripts and CI, plus an interactive menu.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#mcp-server"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg></span><span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Model Context Protocol server over stdio for AI agents.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#language-server"><span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span><span class="panel-text"><span class="panel-title">Language server</span><span class="panel-desc">Flags weak and quantum-vulnerable cryptography in editors.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#typescript-client"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /></svg></span><span class="panel-text"><span class="panel-title">TypeScript client</span><span class="panel-desc">Zero-dependency fetch client for the service.</span></span></a></li> </ul> <p class="panel-heading">Language SDKs</p> <ul class="panel-grid panel-grid-compact"> <li><a class="panel-item" href="/sdks/"><span class="panel-text"><span class="panel-title">All language SDKs</span><span class="panel-desc">Thin async-first clients for the service.</span></span></a></li> <li><a class="panel-item" href="/sdks/java/"><span class="panel-text"><span class="panel-title">Java</span><span class="panel-desc">Maven package</span></span></a></li> <li><a class="panel-item" href="/sdks/rust/"><span class="panel-text"><span class="panel-title">Rust</span><span class="panel-desc">Rust crate</span></span></a></li> <li><a class="panel-item" href="/sdks/go/"><span class="panel-text"><span class="panel-title">Go</span><span class="panel-desc">Go module</span></span></a></li> <li><a class="panel-item" href="/sdks/cpp/"><span class="panel-text"><span class="panel-title">C++</span><span class="panel-desc">CMake package</span></span></a></li> <li><a class="panel-item" href="/sdks/dotnet/"><span class="panel-text"><span class="panel-title">.NET</span><span class="panel-desc">NuGet package</span></span></a></li> <li><a class="panel-item" href="/sdks/python/"><span class="panel-text"><span class="panel-title">Python</span><span class="panel-desc">Python package</span></span></a></li> </ul>'
 ---
 
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- SPDX-License-Identifier: MIT -->
 
 <div class="whitepaper-doc-header">
-<div class="book-meta">Published September 2025 · Sebastien Rousseau · Emerging Payments Association Asia (EPAA) Quantum-Safe Working Group</div>
+<div class="book-meta">Published January 2026 · The maintainers</div>
 <div class="whitepaper-doc-meta font-mono">
-<span>Document ID: EPAA-QSP-2025-01</span>
-<span>Classification: Public Industry Treatise</span>
-<span>Target Rails: SWIFT · RTGS · ISO 20022 · Instant Payments</span>
-<span>Status: Published</span>
+<span>Document ID: SAMPLE-001</span>
+<span>Type: Industry paper</span>
 </div>
 </div>
-
 <div class="whitepaper-doc-abstract">
-<h2>Executive Abstract</h2>
-<p>
-Quantum computing threatens the foundational cryptographic algorithms securing global financial services. From wholesale interbank settlement to domestic instant payments, the infrastructure of commerce relies on asymmetric mathematical primitives—predominantly RSA and elliptic curve cryptography (ECC)—that will be rendered completely obsolete once a Cryptanalytically Relevant Quantum Computer (CRQC) is realized. Because adversaries are actively executing <em>Harvest Now, Decrypt Later (HNDL)</em> attacks against enterprise communication channels, the window for strategic preparation is not ten years away: it is present today.
-</p>
-<p>
-This paper outlines the systemic exposure of payment rails across the Asia-Pacific region and global clearing houses, detailing the structural requirements for post-quantum cryptographic migration aligned with NIST FIPS 203 (ML-KEM), FIPS 204 (ML-DSA), and FIPS 205 (SLH-DSA). It argues for immediate industry coordination focused on cryptographic bill of materials (CBOM) inventories, dual-layer hybrid protocol encapsulation, and crypto-agility across core banking settlement engines.
-</p>
+<h2>Abstract</h2>
+<p>Why payment systems that rely on long-lived keys should plan their post-quantum migration now. This is sample copy for the Vault theme; a real paper replaces it.</p>
 </div>
-
 <div class="research-toc-box">
-<h2>Table of Contents</h2>
+<h2>Contents</h2>
 <ol>
-<li><a href="#threat-horizon">1. The Quantum Threat Horizon to Interbank Rails</a></li>
-<li><a href="#vulnerability-analysis">2. Vulnerability Assessment Across Payment Rails (SWIFT, RTGS, ACH)</a></li>
-<li><a href="#hndl-mechanics">3. The Harvest Now, Decrypt Later (HNDL) Threat to Settlement Logs</a></li>
-<li><a href="#nist-standards">4. NIST PQC Standards &amp; Algorithmic Transitions (FIPS 203/204/205)</a></li>
-<li><a href="#payload-constraints">5. Operational Payload Constraints &amp; ISO 20022 Message Engineering</a></li>
-<li><a href="#migration-blueprint">6. Actionable Five-Stage Institutional Migration Blueprint</a></li>
-<li><a href="#recommendations">7. Policy Recommendations for Central Banks &amp; Scheme Operators</a></li>
+<li><a href="#context">1. Context</a></li>
+<li><a href="#approach">2. Approach</a></li>
+<li><a href="#takeaways">3. Takeaways</a></li>
 </ol>
 </div>
-
 <hr class="section-divider">
-
-<section id="threat-horizon" class="research-section">
-<h2>1. The Quantum Threat Horizon to Interbank Rails</h2>
-<p class="lead-text">
-The global financial system transfers over $5 trillion daily across domestic Real-Time Gross Settlement (RTGS) schemes, interbank networks, and cross-border payment corridors. Every transaction, clearing message, and liquidity movement relies upon cryptographic integrity guarantees established in the late 20th century.
-</p>
-<p>
-The mathematical foundation of these guarantees rests upon the computational difficulty of two problems: integer factorisation (the basis of RSA) and the discrete logarithm problem over elliptic curve groups (ECDSA, Ed25519, ECDH). In 1994, Peter Shor formulated a quantum algorithm demonstrating that a quantum computer operating with sufficient coherent physical qubits can solve both problems in polynomial time ($\mathcal{O}((\log N)^3)$).
-</p>
-<p>
-Recent empirical advances in quantum error correction, neutral-atom qubit architectures, and topological qubit designs indicate that the threshold for cryptanalytically relevant quantum computation is compressing. Leading intelligence assessments (including the US NSA CNSA 2.0 timeline and the UK National Cyber Security Centre guidance) project that high-value symmetric and asymmetric infrastructure must transition to post-quantum algorithms between 2025 and 2030 to prevent systemic systemic failure.
-</p>
+<section id="context" class="research-section">
+<h2>1. Context</h2>
+<p class="lead-text">State the problem, who it affects and why it matters now.</p>
 </section>
-
 <hr class="section-divider">
-
-<section id="vulnerability-analysis" class="research-section">
-<h2>2. Vulnerability Assessment Across Payment Rails</h2>
-<p>
-To understand the blast radius of quantum cryptanalysis on payments, we must differentiate between data-in-transit, message-level non-repudiation, and long-term cryptographic archives:
-</p>
-
-<div class="table-responsive">
-<table class="comparison-table">
-<thead>
-<tr>
-<th>Rail / Protocol</th>
-<th>Classical Primitive</th>
-<th>Vulnerability Mode</th>
-<th>Quantum Blast Radius</th>
-<th>Remediation Standard</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td><strong>SWIFT FIN / InterACT</strong></td>
-<td>RSA-2048 / PKI Certificates</td>
-<td>Shor's Algorithm (Factorisation)</td>
-<td>Total key recovery; transaction spoofing</td>
-<td>FIPS 204 (ML-DSA-65) Dual-Signatures</td>
-</tr>
-<tr>
-<td><strong>ISO 20022 XML Payloads</strong></td>
-<td>XML-DSig (ECDSA P-256)</td>
-<td>Shor's Algorithm (Discrete Log)</td>
-<td>Retroactive signature forgery; payload alteration</td>
-<td>FIPS 204 ML-DSA or composite ML-DSA + classical signatures</td>
-</tr>
-<tr>
-<td><strong>Domestic RTGS Schemes</strong></td>
-<td>Hardware Security Modules (PKCS#11)</td>
-<td>Firmware classical lock-in</td>
-<td>HSM root-of-trust breach; clearing disruption</td>
-<td>FIPS 140-3 Level 4 HSM Firmware with PQC</td>
-</tr>
-<tr>
-<td><strong>Interbank TLS 1.3 Tunnels</strong></td>
-<td>ECDHE (X25519 / secp256r1)</td>
-<td>Passive harvest-now-decrypt-later</td>
-<td>Historical packet decryption; credential leak</td>
-<td>Hybrid TLS 1.3 key exchange (X25519MLKEM768, RFC 10024) in the TLS stack</td>
-</tr>
-</tbody>
-</table>
-</div>
+<section id="approach" class="research-section">
+<h2>2. Approach</h2>
+<p>Describe the architecture or method, with its limits next to it.</p>
 </section>
-
 <hr class="section-divider">
-
-<section id="hndl-mechanics" class="research-section">
-<h2>3. The Harvest Now, Decrypt Later (HNDL) Threat to Settlement Logs</h2>
-<p>
-The most urgent misconception in financial risk management is that quantum computers present zero immediate threat because hardware is still scaling. This fails to account for adversary operational doctrine:
-</p>
-<blockquote>
-<p><strong>Harvest Now, Decrypt Later (HNDL)</strong> represents a present-day intelligence operation whereby adversary state actors systematically record and archive encrypted wholesale payment communications crossing international fiber optics. When a CRQC becomes operational, all archived historical session keys will be derived, exposing sovereign debt positions, corporate trade secrets, foreign exchange interventions, and beneficial ownership structures.</p>
-</blockquote>
-<p>
-Under international financial regulations (including Basel III records retention rules and EU DORA Article 13), banks must maintain audit trails and non-repudiable settlement records for up to 30 years. Any payment transaction encrypted under classical RSA or ECC today could become readable within the legal lifespan of the contract if a cryptographically relevant quantum computer is built in that time.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="nist-standards" class="research-section">
-<h2>4. NIST PQC Standards &amp; Algorithmic Transitions</h2>
-<p>
-In August 2024, the US National Institute of Standards and Technology (NIST) finalized the primary post-quantum cryptographic standards, transitioning them from theoretical candidates into formal Federal Information Processing Standards (FIPS):
-</p>
+<section id="takeaways" class="research-section">
+<h2>3. Takeaways</h2>
 <ul>
-<li><strong>FIPS 203: Module-LWE Key Encapsulation Mechanism (ML-KEM)</strong> — Formerly CRYSTALS-Kyber. Standardized across three security parameters: ML-KEM-512, ML-KEM-768, and ML-KEM-1024. ML-KEM-768 provides NIST Security Level 3 (equivalent to AES-192) and serves as the global baseline for session key establishment.</li>
-<li><strong>FIPS 204: Module-LWE Digital Signature Algorithm (ML-DSA)</strong> — Formerly CRYSTALS-Dilithium. The primary standard for digital signatures and identity authentication, operating across ML-DSA-44, ML-DSA-65, and ML-DSA-87. ML-DSA-65 provides Level 3 security with deterministic rejection sampling.</li>
-<li><strong>FIPS 205: Stateless Hash-Based Digital Signature Algorithm (SLH-DSA)</strong> — Formerly SPHINCS+. Built entirely on cryptographic hash functions (SHAKE-256 / SHA-256), providing an unassailable mathematical alternative should future advances compromise structured lattice problems.</li>
+<li>Inventory first: know where cryptography is used.</li>
+<li>Prioritise data with a long confidentiality lifetime.</li>
+<li>Adopt hybrid key establishment before retiring classical paths.</li>
 </ul>
 </section>
-
-<hr class="section-divider">
-
-<section id="payload-constraints" class="research-section">
-<h2>5. Operational Payload Constraints &amp; ISO 20022 Message Engineering</h2>
-<p class="lead-text">
-While post-quantum lattice algorithms execute with remarkable computational speed, they trade computational cycles for increased key and ciphertext sizes:
-</p>
-<ul>
-<li><strong>Classical ECDSA Signature:</strong> ~64 bytes.</li>
-<li><strong>NIST ML-DSA-65 Signature:</strong> 3,309 bytes (a 51x increase in payload size).</li>
-<li><strong>Classical ECDH Public Key:</strong> 32 bytes.</li>
-<li><strong>NIST ML-KEM-768 Public Key:</strong> 1,184 bytes (a 37x increase).</li>
-</ul>
-<p>
-In high-throughput core banking rails where thousands of messages are processed per second, unconsidered signature concatenation will violate network packet MTU limits (1,500 bytes on standard Ethernet) and trigger IP fragmentation.
-</p>
-<p>
-One way to limit the overhead is to establish a session key with hybrid ML-KEM-768 key encapsulation and protect individual messages with a symmetric AEAD such as AES-256-GCM, reserving post-quantum signatures for where non-repudiation is required. Crypto Service does not ship this as a payment-rail product; crypto-lib provides the primitives, and its ISO 20022 module signs a message with both Ed25519 and ML-DSA.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="migration-blueprint" class="research-section">
-<h2>6. Actionable Five-Stage Institutional Migration Blueprint</h2>
-<ol>
-<li><strong>Phase 1: Cryptographic Asset Discovery (Q1–Q2 2025)</strong> — Generate continuous Cryptographic Bills of Materials (CBOM) across all payment microservices, API gateways, database schemas, and HSM partitions to catalog every classical curve and key length.</li>
-<li><strong>Phase 2: Hybrid Dual-Layer Encapsulation (Q3 2025–Q1 2026)</strong> — Deploy hybrid key establishment combining classical X25519 with FIPS 203 ML-KEM-768, for example the RFC 10024 X25519MLKEM768 group in TLS stacks that support it. A hybrid is designed to stay secure while either algorithm holds. (Crypto Service's crypto-lib does not implement the RFC 10024 TLS groups; it exports their names as reference constants only.)</li>
-<li><strong>Phase 3: Hardware Security Module (HSM) Firmware Upgrades (Q2–Q4 2026)</strong> — Transition core cryptographic root custody to FIPS 140-3 validated HSM hardware supporting native lattice key generation.</li>
-<li><strong>Phase 4: Message Format &amp; Scheme Standardization (Q1–Q4 2027)</strong> — Coordinate with SWIFT, RTGS operators, and central bank clearing authorities to validate post-quantum signature fields in ISO 20022 syntax.</li>
-<li><strong>Phase 5: Classical Cryptographic Deprecation (2028–2029)</strong> — Enforce zero-tolerance deprecation of standalone RSA-2048 and ECDSA signatures across all external banking counterparty interfaces.</li>
-</ol>
-</section>
-
-<hr class="section-divider">
-
-<section id="recommendations" class="research-section">
-<h2>7. Policy Recommendations for Central Banks &amp; Scheme Operators</h2>
-<p>
-Financial market authorities and scheme owners must establish mandatory transition milestones rather than discretionary advisories. We recommend the following actions:
-</p>
-<ul>
-<li>Mandate CBOM compliance reporting under operational resilience frameworks (such as DORA in the EU and CPS 230 in Australia).</li>
-<li>Establish sandboxes for testing high-throughput lattice signature verification over SWIFT messaging gateways.</li>
-<li>Incentivize early adoption of sovereign Cryptography-as-a-Service (CaaS) architectures to remove third-party custodial counterparty risks.</li>
-</ul>
-
-<div class="whitepaper-citation">
-<strong>Preferred Citation:</strong><br>
-Rousseau, S. (2025). <em>Quantum-Safe Payments: Why the Payments Industry Must Act Now</em>. Emerging Payments Association Asia (EPAA) Quantum-Safe Cryptography Working Group. Canonical Document URI: <a href="https://crypto-service.co/whitepapers/quantum-safe-payments/">https://crypto-service.co/whitepapers/quantum-safe-payments/</a>
-</div>
-
-<div class="book-actions">
-<a class="pill primary" href="https://emergingpaymentsasia.org/wp-content/uploads/2025/09/Quantum-Safe-Payments-Why-the-Payments-Industry-Must-Act-Now.pdf" rel="external noopener">Download Official EPAA PDF (18.9 MB)</a>
-<a class="pill ghost" href="/whitepapers/">Back to Publications Shelf</a>
-</div>
-</section>
+<p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Quantum-safe payments&rdquo;, Example Vault white papers, 2026.</p>
+<p><a href="/whitepapers/">All white papers</a></p>

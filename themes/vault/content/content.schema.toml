@@ -1,4 +1,4 @@
-# Typed front-matter contract for Voxt theme.
+# Typed front-matter contract for the Vault theme.
 [[schemas]]
 name = "page"
 

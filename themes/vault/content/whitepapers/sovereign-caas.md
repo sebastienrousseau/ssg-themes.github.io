@@ -1,175 +1,70 @@
 ---
-version: "0.0.41"
-title: "Sovereign CaaS: Reducing Custodial Counterparty Risk in Financial Institutions"
-description: "Architecture white paper on running a self-hosted Cryptography-as-a-Service (CaaS) tier with crypto-server inside a private VPC, what the suite provides today, and how it fits EU DORA ICT risk work."
-eyebrow: "Architecture Blueprint · Sovereign CaaS"
-headline: "Sovereign CaaS: Reducing Custodial Counterparty Risk in Financial Institutions"
-lead: "An architecture pattern for running a self-hosted cryptography service inside private VPCs, with an honest account of what Crypto Service Suite provides today."
-layout: page
-author: "Sebastien Rousseau"
-name: "Crypto Service"
-language: en-GB
-date: "2026-11-15"
-logo_alt: "Crypto Service Suite logo"
-light_trace_alt: "Pastel morphing gradient with organic glass droplets"
+layout: "page"
+title: "Sovereign cryptography as a service: Example Vault white paper"
+description: "Running the service inside a private network so key custody stays in-house."
+eyebrow: "White papers · Architecture blueprint"
+headline: "Sovereign cryptography as a service"
+lead: "Running the service inside a private network so key custody stays in-house."
+author: "SSG Theme Suite"
+language: "en-GB"
+date: "2026-01-15"
+version: "1.0.0"
+name: "Example Vault"
+brand_name: "Example Vault"
+docs_url: "https://example.com/docs/"
+repo_url: "https://example.com/source/"
+security_policy_url: "https://example.com/security/"
+form_origin: "https://example.com"
+org_id: "https://example.com/#organization"
+footer_packages_label: "The packages"
+footer_sdks_label: "The language SDKs"
+footer_docs_label: "API reference"
+footer_source_label: "Source code"
+licence_note: "Sample content under the MIT licence."
+footer_independence: "Example Vault is sample content for the Vault theme. It describes no real product, and nothing here is a validated cryptographic module."
+jsonld_site: "\u007B\"@type\": \"Organization\", \"@id\": \"https://example.com/#organization\", \"name\": \"Example Co\", \"url\": \"https://example.com/\"\u007D, \u007B\"@type\": \"SoftwareApplication\", \"@id\": \"https://example.com/#software\", \"name\": \"Example Vault\", \"applicationCategory\": \"DeveloperApplication\", \"operatingSystem\": \"Linux, macOS, Windows\", \"offers\": \u007B\"@type\": \"Offer\", \"name\": \"Open source (MIT)\", \"price\": \"0\", \"priceCurrency\": \"USD\"\u007D, \"description\": \"Sample self-hosted cryptography service: post-quantum key encapsulation and signatures, a REST service, a key-management interface and field encryption.\", \"softwareVersion\": \"1.0.0\", \"license\": \"https://spdx.org/licenses/MIT.html\", \"publisher\": \u007B\"@id\": \"https://example.com/#organization\"\u007D\u007D"
+nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-grid"> <li><a class="panel-item" href="/ecosystem/#core-library"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg></span><span class="panel-text"><span class="panel-title">Core library</span><span class="panel-desc">ML-KEM, ML-DSA, SLH-DSA, HPKE and classical primitives.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#service"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="7" rx="2" /><rect x="3" y="13" width="18" height="7" rx="2" /><path d="M7 7.5h.01M7 16.5h.01" /></svg></span><span class="panel-text"><span class="panel-title">Service</span><span class="panel-desc">Self-hosted REST service over the core library.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#cli"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span><span class="panel-text"><span class="panel-title">Command line</span><span class="panel-desc">Subcommands for scripts and CI, plus an interactive menu.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#mcp-server"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3" /><path d="M12 3v3M12 18v3M3 12h3M18 12h3" /></svg></span><span class="panel-text"><span class="panel-title">MCP server</span><span class="panel-desc">Model Context Protocol server over stdio for AI agents.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#language-server"><span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /></svg></span><span class="panel-text"><span class="panel-title">Language server</span><span class="panel-desc">Flags weak and quantum-vulnerable cryptography in editors.</span></span></a></li> <li><a class="panel-item" href="/ecosystem/#typescript-client"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /></svg></span><span class="panel-text"><span class="panel-title">TypeScript client</span><span class="panel-desc">Zero-dependency fetch client for the service.</span></span></a></li> </ul> <p class="panel-heading">Language SDKs</p> <ul class="panel-grid panel-grid-compact"> <li><a class="panel-item" href="/sdks/"><span class="panel-text"><span class="panel-title">All language SDKs</span><span class="panel-desc">Thin async-first clients for the service.</span></span></a></li> <li><a class="panel-item" href="/sdks/java/"><span class="panel-text"><span class="panel-title">Java</span><span class="panel-desc">Maven package</span></span></a></li> <li><a class="panel-item" href="/sdks/rust/"><span class="panel-text"><span class="panel-title">Rust</span><span class="panel-desc">Rust crate</span></span></a></li> <li><a class="panel-item" href="/sdks/go/"><span class="panel-text"><span class="panel-title">Go</span><span class="panel-desc">Go module</span></span></a></li> <li><a class="panel-item" href="/sdks/cpp/"><span class="panel-text"><span class="panel-title">C++</span><span class="panel-desc">CMake package</span></span></a></li> <li><a class="panel-item" href="/sdks/dotnet/"><span class="panel-text"><span class="panel-title">.NET</span><span class="panel-desc">NuGet package</span></span></a></li> <li><a class="panel-item" href="/sdks/python/"><span class="panel-text"><span class="panel-title">Python</span><span class="panel-desc">Python package</span></span></a></li> </ul>'
 ---
 
-<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- SPDX-License-Identifier: MIT -->
 
 <div class="whitepaper-doc-header">
-<div class="book-meta">Sebastien Rousseau · Crypto Service Core Architecture Group</div>
+<div class="book-meta">Published January 2026 · The maintainers</div>
 <div class="whitepaper-doc-meta font-mono">
-<span>Document ID: CSS-ARCH-2026-004</span>
-<span>Classification: Technical Architecture Blueprint</span>
-<span>Standards: NIST FIPS 203/204 algorithms (not a validated module)</span>
-<span>Reference Implementation: @sebastienrousseau/crypto-server v0.0.41</span>
+<span>Document ID: SAMPLE-002</span>
+<span>Type: Architecture blueprint</span>
 </div>
 </div>
-
 <div class="whitepaper-doc-abstract">
-<h2>Executive Abstract</h2>
-<p>
-Engineering teams that rely only on multi-tenant cloud Key Management Services accept a dependency on a third party for key custody and availability. Teams that build their own cryptographic services take on the burden of getting the primitives, interfaces and operations right.
-</p>
-<p>
-This paper describes a middle path: a <strong>self-hosted Cryptography-as-a-Service (CaaS) tier</strong> built on <code>@sebastienrousseau/crypto-server</code>, deployed inside an institution's own VPC or data centre. It states what the suite provides today and what it does not. An earlier version of this paper claimed more than 100,000 operations per second, sub-millisecond signatures over HTTP/2 and gRPC, a WebAssembly SIMD engine, HSM abstraction and DORA compliance; none of those claims was supported by the code, and they have been withdrawn.
-</p>
+<h2>Abstract</h2>
+<p>Running the service inside a private network so key custody stays in-house. This is sample copy for the Vault theme; a real paper replaces it.</p>
 </div>
-
 <div class="research-toc-box">
-<h2>Table of Contents</h2>
+<h2>Contents</h2>
 <ol>
-<li><a href="#custodial-risk">1. Why Self-Host Cryptographic Services</a></li>
-<li><a href="#caas-topology">2. Service Topology &amp; Isolation Boundaries</a></li>
-<li><a href="#performance-engine">3. Performance</a></li>
-<li><a href="#multi-cloud-kms">4. Key Management Backends</a></li>
-<li><a href="#envelope-architecture">5. Envelope Encryption (DEK/KEK)</a></li>
-<li><a href="#dora-compliance">6. Relationship to EU DORA</a></li>
-<li><a href="#production-rollout">7. Production Deployment</a></li>
+<li><a href="#context">1. Context</a></li>
+<li><a href="#approach">2. Approach</a></li>
+<li><a href="#takeaways">3. Takeaways</a></li>
 </ol>
 </div>
-
 <hr class="section-divider">
-
-<section id="custodial-risk" class="research-section">
-<h2>1. Why Self-Host Cryptographic Services</h2>
-<p class="lead-text">
-When applications delegate key storage and signing to a third-party cloud provider, they take on risks that some institutions prefer to control directly:
-</p>
+<section id="context" class="research-section">
+<h2>1. Context</h2>
+<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+</section>
+<hr class="section-divider">
+<section id="approach" class="research-section">
+<h2>2. Approach</h2>
+<p>Describe the architecture or method, with its limits next to it.</p>
+</section>
+<hr class="section-divider">
+<section id="takeaways" class="research-section">
+<h2>3. Takeaways</h2>
 <ul>
-<li><strong>Jurisdiction:</strong> providers subject to foreign law (such as the US CLOUD Act) may be compelled to provide access to customer data.</li>
-<li><strong>Vendor lock-in:</strong> each provider's KMS API differs, which complicates multi-cloud redundancy.</li>
-<li><strong>Quotas and latency:</strong> cloud KMS endpoints apply request quotas and add a network round trip to every operation.</li>
+<li>Inventory first: know where cryptography is used.</li>
+<li>Prioritise data with a long confidentiality lifetime.</li>
+<li>Adopt hybrid key establishment before retiring classical paths.</li>
 </ul>
-<p>
-A self-hosted service keeps key material on infrastructure the institution controls while exposing a standard interface to microservices.
-</p>
 </section>
-
-<hr class="section-divider">
-
-<section id="caas-topology" class="research-section">
-<h2>2. Service Topology &amp; Isolation Boundaries</h2>
-<p>
-<code>@sebastienrousseau/crypto-server</code> is a Fastify REST service that exposes crypto-lib operations. What it provides today:
-</p>
-
-<div class="grid-2x2">
-<div class="card">
-<h3>1. Ingress</h3>
-<p>REST endpoints with JSON schema validation, rate limiting, security headers, and API-key or HS256 JWT authentication. There is no gRPC, HTTP/2 or built-in mTLS; terminate TLS at a proxy or load balancer.</p>
-</div>
-<div class="card">
-<h3>2. Cryptographic Execution</h3>
-<p>crypto-lib in the same Node.js process: FIPS 203/204/205 algorithms via <code>@noble/post-quantum</code> or, on Node.js 24.7 and later, the runtime's native implementation (not a validated module, no constant-time guarantee) and AES-GCM or XChaCha20-Poly1305 via <code>@noble/ciphers</code>. There is no WebAssembly engine.</p>
-</div>
-<div class="card">
-<h3>3. Key Management</h3>
-<p>No HSM integration. crypto-kms implements AWS KMS (including ML-DSA signing keys), Google Cloud KMS, HashiCorp Vault Transit and local in-memory providers; its Azure provider is a stub and its PKCS#11 provider is a software simulation for tests.</p>
-</div>
-<div class="card">
-<h3>4. Telemetry &amp; Inventory</h3>
-<p>Optional OpenTelemetry export, a Prometheus-format <code>/metrics</code> endpoint, structured JSON logs, and a <code>/v2/compliance/cbom</code> endpoint returning a CycloneDX 1.6 CBOM of the algorithms the service implements.</p>
-</div>
-</div>
-</section>
-
-<hr class="section-divider">
-
-<section id="performance-engine" class="research-section">
-<h2>3. Performance</h2>
-<p class="lead-text">
-No throughput or latency figures are published for crypto-server yet. The table in earlier versions of this paper (104,200 ops/sec, 0.72 ms P99 signing, comparisons with cloud KMS and hardware HSMs) was not produced by committed benchmark code and has been withdrawn.
-</p>
-<p>
-To measure primitive latency on your own hardware, run <code>node --require ts-node/register/transpile-only benchmarks/crypto-bench.ts</code> from the repository after <code>pnpm -r run build</code>. Load-test the REST service in your target environment before sizing a deployment.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="multi-cloud-kms" class="research-section">
-<h2>4. Key Management Backends</h2>
-<p>
-<code>@sebastienrousseau/crypto-kms</code> defines one <code>KmsProvider</code> interface. There is no multi-cloud broker or automatic failover.
-</p>
-<pre><code>import { AwsKmsProvider } from "@sebastienrousseau/crypto-kms";
-
-const kms = new AwsKmsProvider({ region: "eu-west-1" });
-const key = await kms.createKey("aes-256-gcm", "encrypt");
-const { plaintext, ciphertext } = await kms.generateDataKey(key.keyId);</code></pre>
-<p>
-AWS KMS, Google Cloud KMS (REST API v1), HashiCorp Vault Transit and the local in-memory provider are implemented. The Azure Key Vault provider rejects every call with <code>NOT_IMPLEMENTED</code>, and the PKCS#11 provider is a software simulation that requires <code>simulate: true</code>.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="envelope-architecture" class="research-section">
-<h2>5. Envelope Encryption (DEK/KEK)</h2>
-<p>
-Envelope encryption avoids encrypting large volumes of data directly under a long-lived key:
-</p>
-<ol>
-<li><strong>Data key generation:</strong> <code>generateDataKey()</code> returns a fresh 256-bit data encryption key (DEK) in plaintext and wrapped under the provider's key encryption key (KEK).</li>
-<li><strong>Data encryption:</strong> the application encrypts the record locally, for example with AES-256-GCM (96-bit nonce, 128-bit tag).</li>
-<li><strong>Storage:</strong> the application stores the wrapped DEK next to the ciphertext and unwraps it through the KMS when needed.</li>
-<li><strong>Memory:</strong> JavaScript cannot guarantee that a plaintext DEK is wiped from memory; drop references promptly and keep process lifetimes and core-dump policies in mind.</li>
-</ol>
-</section>
-
-<hr class="section-divider">
-
-<section id="dora-compliance" class="research-section">
-<h2>6. Relationship to EU DORA</h2>
-<p>
-The EU Digital Operational Resilience Act (Regulation 2022/2554) requires financial entities to maintain an ICT risk management framework, and its regulatory technical standards include requirements on encryption and cryptographic key management.
-</p>
-<p>
-Crypto Service Suite can supply building blocks for that work, such as a cryptographic inventory (CBOM), algorithm choices and key management interfaces. Deploying it does not make an institution DORA compliant, and the suite has not been assessed by any regulator or auditor.
-</p>
-</section>
-
-<hr class="section-divider">
-
-<section id="production-rollout" class="research-section">
-<h2>7. Production Deployment</h2>
-<p>
-If you deploy crypto-server, we suggest:
-</p>
-<ul>
-<li>Run several instances across independent availability zones behind an internal load balancer.</li>
-<li>Use the <code>/live</code> and <code>/ready</code> probe endpoints for health checks.</li>
-<li>Terminate TLS in front of the service, enable authentication, and supply secrets through Kubernetes Secrets or an equivalent secret store.</li>
-</ul>
-
-<div class="whitepaper-citation">
-<strong>Preferred Citation:</strong><br>
-Rousseau, S. (2026). <em>Sovereign CaaS: Reducing Custodial Counterparty Risk in Financial Institutions</em>. Crypto Service Architecture Blueprints. Reference Code: CSS-ARCH-2026-004. Canonical URI: <a href="https://crypto-service.co/whitepapers/sovereign-caas/">https://crypto-service.co/whitepapers/sovereign-caas/</a>
-</div>
-
-<div class="book-actions">
-<a class="pill primary" href="/solutions/#caas-server">Explore the CaaS Service</a>
-<a class="pill ghost" href="/whitepapers/">Back to Publications Shelf</a>
-</div>
-</section>
+<p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Sovereign cryptography as a service&rdquo;, Example Vault white papers, 2026.</p>
+<p><a href="/whitepapers/">All white papers</a></p>
