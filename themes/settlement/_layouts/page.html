@@ -1,0 +1,30 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- A content page: breadcrumb, eyebrow, title, deck and review date over
+     a reading column. The title is not a heading: the page's Markdown supplies
+     the one level-one heading, so heading navigation has a single top level. -->
+<div class="page-header">
+  <div class="wrap">
+    <div class="page-header-inner">
+      <nav class="breadcrumb" aria-label="{{label_breadcrumb}}">
+        <ol>
+          <li><a href="{{home_path}}">{{label_home_crumb}}</a></li>
+          <li aria-current="page">{{title}}</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">{{eyebrow}}</p>
+      <p class="page-title">{{title}}</p>
+      <p class="deck">{{subtitle}}</p>
+      <div class="article-meta">
+        <span>{{label_reviewed}} <time datetime="{{reviewed_on}}">{{reviewed_on_label}}</time></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap content-shell">
+  <article class="content-body">
+    {{!content}}
+  </article>
+</div>
+{{/block}}

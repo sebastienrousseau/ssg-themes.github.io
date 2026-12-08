@@ -1,0 +1,39 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- The home page: a hero with two calls to action and a terminal sample,
+     four linked proof figures, then the page's Markdown. -->
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="wrap">
+    <p class="hero-eyebrow">{{hero_eyebrow}}</p>
+    <h1 class="hero-title" id="hero-heading">{{headline}}</h1>
+    <p class="hero-sub">{{lead}}</p>
+    <div class="hero-cta">
+      <a class="pill pill-primary" href="{{cta_primary_href}}">{{cta_primary}}</a>
+      <a class="pill pill-ghost" href="{{cta_secondary_href}}">{{cta_secondary}}</a>
+    </div>
+    <div class="terminal">
+      <div class="terminal-bar">
+        <div class="terminal-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+        <span>{{terminal_title}}</span>
+      </div>
+      <pre tabindex="0" role="region" aria-label="{{terminal_title}}"><code>{{terminal_code}}</code></pre>
+    </div>
+    <p class="terminal-caption">{{terminal_caption}}</p>
+  </div>
+</section>
+
+<section class="proof" aria-label="{{proof_label}}">
+  <div class="wrap proof-rail">
+    <a class="kpi" href="{{kpi1_href}}"><span class="kpi-value">{{kpi1_value}}</span><span class="kpi-label">{{kpi1_label}}</span></a>
+    <a class="kpi" href="{{kpi2_href}}"><span class="kpi-value">{{kpi2_value}}</span><span class="kpi-label">{{kpi2_label}}</span></a>
+    <a class="kpi" href="{{kpi3_href}}"><span class="kpi-value">{{kpi3_value}}</span><span class="kpi-label">{{kpi3_label}}</span></a>
+    <a class="kpi" href="{{kpi4_href}}"><span class="kpi-value">{{kpi4_value}}</span><span class="kpi-label">{{kpi4_label}}</span></a>
+  </div>
+</section>
+
+<div class="wrap content-shell">
+  <article class="content-body">
+    {{!content}}
+  </article>
+</div>
+{{/block}}

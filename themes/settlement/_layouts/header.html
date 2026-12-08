@@ -1,0 +1,50 @@
+<!-- Site header: brand, primary menu with disclosure submenus, mode
+     control, search slot, language menu and one call to action. Every
+     string, link and the menu itself come from front matter. -->
+<header class="site-header ap-nav">
+  <div class="wrap ap-nav-wrap">
+    <a class="ap-brand" href="{{home_path}}" aria-label="{{label_home}}">
+      <img src="{{logo_url}}" alt="{{logo_alt}}" width="32" height="32" />
+      <span>{{site_name}}</span>
+    </a>
+
+    <nav class="site-nav" id="navMenu" aria-label="{{label_nav}}">
+      <ul class="ap-menu">
+        {{!nav_items}}
+      </ul>
+    </nav>
+
+    <div class="ap-nav-right">
+      <button class="theme-toggle" type="button" id="mode-toggle" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+        <span class="visually-hidden">{{label_theme}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+
+      <!-- Search trigger slot: the generator replaces this element with its
+           search button, so the button sits in the header row. -->
+      <span data-ssg-search></span>
+
+      <details class="ap-lang">
+        <summary class="ap-lang-toggle" title="{{label_language}}">
+          <span class="ap-lang-globe" aria-hidden="true">🌐</span>
+          <span class="ap-lang-current">{{lang_code}}</span>
+          <span class="visually-hidden">, {{label_language}}</span>
+        </summary>
+        <div class="ap-lang-menu">
+          <div class="ap-lang-menu-grid">
+            {{!lang_items}}
+          </div>
+        </div>
+      </details>
+
+      <a class="ap-cta-mini" href="{{cta_href}}">{{!cta_label}}</a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span class="visually-hidden">{{label_menu}}</span>
+        <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="5" y1="5" x2="19" y2="19" /><line x1="19" y1="5" x2="5" y2="19" /></svg>
+      </button>
+    </div>
+  </div>
+</header>

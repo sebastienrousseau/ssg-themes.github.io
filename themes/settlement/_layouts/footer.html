@@ -1,0 +1,20 @@
+<!-- Site footer: brand and tagline, link columns, the copyright line and
+     legal links from front matter, and the gallery credit. -->
+<footer class="site-footer footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand">{{site_name}}</p>
+        <p class="footer-tagline">{{footer_tagline}}</p>
+      </div>
+      {{!footer_columns}}
+    </div>
+    <div class="footer-legal">
+      <p>{{!copyright}}</p>
+      <ul>
+        {{!legal_items}}
+      </ul>
+      <p class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+    </div>
+  </div>
+</footer>

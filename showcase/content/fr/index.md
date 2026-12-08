@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: cinquante-deux thèmes contrôlés pour Static Site Generator"
-description: "Cinquante-deux thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant"
+title: "SSG Themes: cinquante-trois thèmes contrôlés pour Static Site Generator"
+description: "Cinquante-trois thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Cinquante-deux thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Cinquante-deux thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Cinquante-trois thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Cinquante-trois thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -1092,6 +1092,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../assistant/images/card.webp" srcset="../assistant/images/card.webp 640w, ../assistant/images/tn.webp 900w, ../assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Assistant." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="settlement">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Settlement</h3>
+          <p class="tile-subhead">Un site produit pour les outils de paiement et de finance. Un méga-menu avec menu des langues, un bandeau terminal avec chiffres clés, des pages de référence longues et une mise en page d’application pour les outils qui tournent dans le navigateur.</p>
+          <p class="tile-callout">4 gabarits · Accueil produit, pages de référence, application, 404 en deux langues</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../settlement/fr/" aria-label="Voir la démo : Settlement">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/settlement.zip" aria-label="Télécharger .zip : Settlement" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/settlement.tar.gz" aria-label="Télécharger .tar.gz : Settlement" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../settlement/images/card.webp" srcset="../settlement/images/card.webp 640w, ../settlement/images/tn.webp 900w, ../settlement/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Settlement." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

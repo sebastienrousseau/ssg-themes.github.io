@@ -61,6 +61,7 @@ help:
 	@echo "  make build-arena      Build the Arena theme"
 	@echo "  make build-assistant  Build the Assistant theme"
 	@echo "  make build-voxt       Build the Voxt theme"
+	@echo "  make build-settlement Build the Settlement theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
 	@echo "  make clean            Remove build output"
@@ -139,7 +140,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-assistant
+.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-assistant build-settlement
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -230,6 +231,9 @@ build-relay:
 
 build-passphrase:
 	@bash scripts/build.sh passphrase
+
+build-settlement:
+	@bash scripts/build.sh settlement
 
 # `check-weight` needs a build to inspect, so it depends on one. The other
 # two gates read source and run standalone.

@@ -142,6 +142,14 @@ step by 0.0.1 per release. The full notes for each release live in
   by the theme's `scripts/sync-chrome.py` from one `chrome/chrome.toml`.
   The sample is a generic assistant at example.com in English and
   French.
+- Settlement: a multilingual product theme for payments and finance
+  tools, from the production layouts of a live site made anonymous. A
+  mega menu with a `<details>` language menu, a terminal hero with four
+  linked proof figures, long-form pages with on-page contents and code
+  copy, and an app layout for tools that run in the browser, on one
+  shared base with header and footer partials and AAA light, dark and
+  Display P3 tokens. Every brand string, link and label is front matter,
+  and the image host is one key. English and French samples.
 
 ### Changed
 

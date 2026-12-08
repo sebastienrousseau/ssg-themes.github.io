@@ -1,0 +1,16 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "settlement"
+license = "MIT"
+licenselink = "https://opensource.org/license/mit"
+description = "Multilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout."
+homepage = "https://themes.static-site-generator.com/settlement/"
+demosite = "https://themes.static-site-generator.com/settlement/"
+tags = ["product", "finance", "payments", "multilingual", "documentation", "accessible", "responsive"]
+features = ["dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "mega menu", "language menu", "app layout", "code copy", "on-page contents", "print stylesheet"]
+min_version = "0.0.77"
+
+[author]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"
