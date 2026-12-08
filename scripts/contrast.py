@@ -142,7 +142,8 @@ THEMES = (
     "velocity", "visage", "vista", "fleet", "keystone",
     "spectrum", "enclave", "journal", "entropy", "vault",
     "remit", "ride", "statement", "launch", "digest",
-    "passkey", "toolkit", "metadata", "orbit", "specimen",
+    "passkey", "toolkit",
+    "metadata", "orbit", "specimen", "studio",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
@@ -236,6 +237,19 @@ EXTRA_PAIRS = {
     ],
     "cipher": [
         ("--accent", "--accent-soft", AAA_TEXT, "accent text on accent tint"),
+    ],
+    # Studio's hero band is deep navy in both schemes and carries its own
+    # inks, eyebrow, outline-button border and a white primary button.
+    "studio": [
+        ("--hero-ink", "--hero-bg", AAA_TEXT, "hero heading on navy"),
+        ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "hero lead on navy"),
+        ("--hero-accent", "--hero-bg", AAA_TEXT, "hero eyebrow on navy"),
+        ("--hero-accent", "--hero-bg", UI_NONTEXT, "hero focus ring against navy"),
+        ("--hero-line", "--hero-bg", UI_NONTEXT, "outline button border on navy"),
+        ("--hero-button-ink", "--hero-button-bg", AAA_TEXT, "hero primary button label"),
+        ("--hero-button-bg", "--hero-bg", UI_NONTEXT, "hero primary button against navy"),
+        ("--accent-hover", "--bg", AAA_TEXT, "hovered link on ground"),
+        ("--accent-ink", "--accent-hover", AAA_TEXT, "button label on hovered accent"),
     ],
     "prism": [
         ("--hero-ink", "--hero-bg", AAA_TEXT, "masthead text on navy"),

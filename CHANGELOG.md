@@ -63,6 +63,13 @@ step by 0.0.1 per release. The full notes for each release live in
   property. The sample is a generic typeface at example.com and ships
   no font files, so the gallery shows it in the system sans-serif.
 
+- Studio: a small studio or agency site, from the production layouts
+  of a live site. One shell with header and footer partials, the
+  gallery's three-state colour mode control and token vocabulary, and
+  light, dark and Display P3 tokens gated at AAA, the navy hero's own
+  inks included. The theme is anonymous: every name, logo, link and
+  the image and form hosts come from front matter, and the seven
+  sample pages are generic and MIT. English only.
 
 ### Changed
 

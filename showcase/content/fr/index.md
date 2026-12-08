@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante-trois thèmes contrôlés pour Static Site Generator"
-description: "Quarante-trois thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen"
+title: "SSG Themes: quarante-quatre thèmes contrôlés pour Static Site Generator"
+description: "Quarante-quatre thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante-trois thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante-trois thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Quarante-quatre thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Quarante-quatre thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -912,6 +912,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../specimen/images/card.webp" srcset="../specimen/images/card.webp 640w, ../specimen/images/tn.webp 900w, ../specimen/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Specimen." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="studio">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Studio</h3>
+          <p class="tile-subhead">Un petit studio ou une agence. Une barre supérieure blanche avec un sélecteur de mode de couleur, un bandeau marine avec deux appels à l’action, des pages de texte sur fond papier et un formulaire de contact, chaque nom, logo et lien venant de l’en-tête des pages.</p>
+          <p class="tile-callout">5 gabarits · Accueil, page de contenu, page de contact, 404, ossature commune</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../studio/" aria-label="Voir la démo : Studio">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/studio.zip" aria-label="Télécharger .zip : Studio" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/studio.tar.gz" aria-label="Télécharger .tar.gz : Studio" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../studio/images/card.webp" srcset="../studio/images/card.webp 640w, ../studio/images/tn.webp 900w, ../studio/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Studio." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

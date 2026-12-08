@@ -1,0 +1,14 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="section">
+  <div class="container prose text-center">
+    <p class="eyebrow eyebrow-plain">{{eyebrow}}</p>
+    <h1>{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+    {{!content}}
+    <div class="cta-row cta-row-centred">
+      <a class="btn btn-primary" href="{{site_path}}">Go to the home page</a>
+    </div>
+  </div>
+</section>
+{{/block}}

@@ -1,0 +1,18 @@
+{
+  "name": "studio",
+  "title": "Studio",
+  "display_name": "Studio",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "Site for a small studio or agency: a white top bar with a three-state colour mode control, a deep navy hero band with an eyebrow and two calls to action, warm paper prose pages, a contact form and a 404, on AAA-gated light, dark and Display P3 tokens. Every brand string comes from front matter.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/studio/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}
