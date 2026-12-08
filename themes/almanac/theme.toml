@@ -1,0 +1,32 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Almanac"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Daily-content archive: one entry a day set large in a serif on an opaque paper card over a full-screen photograph, a dated page for every day, an archive grouped by theme and quiet prose pages, with the three-state colour mode control on AAA-gated light, dark and Display P3 tokens. Every brand string comes from front matter."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/almanac/"
+
+# The layouts need nothing newer than the gallery's floor; sites using
+# them build with the latest ssg.
+min_version = "0.0.50"
+
+# The production layouts of a live site, kept byte-identical to it by that
+# site's CI (see README.md). They are anonymous: the site's name, icons,
+# links, photograph, image host and copyright holder are front matter.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 24
+transfer_budget_kb = 512
+allowed_origins = [
+  "example.com",    # sample host
+  "cloudcdn.pro",   # sample photograph (img-src from front matter)
+]
+
+tags = ["publication","archive","daily","quotes","typography","photography","dark-mode"]
+features = ["dark-mode","wcag-aaa","display-p3","full-screen-photograph","search"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

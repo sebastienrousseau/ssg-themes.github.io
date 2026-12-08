@@ -45,7 +45,7 @@ THEMES = (
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold",
+    "scaffold", "almanac",
 )
 
 REQUIRED_FILES = (
@@ -136,7 +136,7 @@ ANONYMOUS_THEMES = (
     "enclave", "remit", "journal", "profile", "entropy", "relay",
     "statement", "launch", "digest", "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold",
+    "scaffold", "almanac",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -146,6 +146,7 @@ BRAND_NAMES = (
     "minifunctions", "mini functions", "mini-functions", "formspree",
     "frontmatter-gen", "frontmatter gen", "satellion", "open-sans",
     "l90s", "noyalib", "nucleusflow", "nucleus flow",
+    "wiserone", "wiser one",
 )
 OWNER_URLS_ALLOWED = (
     "github.com/sebastienrousseau/ssg-themes.github.io",

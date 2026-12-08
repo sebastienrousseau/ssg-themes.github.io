@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: quarante-sept thèmes contrôlés pour Static Site Generator"
-description: "Quarante-sept thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold"
+title: "SSG Themes: quarante-huit thèmes contrôlés pour Static Site Generator"
+description: "Quarante-huit thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Quarante-sept thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Quarante-sept thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Quarante-huit thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Quarante-huit thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -992,6 +992,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../scaffold/images/card.webp" srcset="../scaffold/images/card.webp 640w, ../scaffold/images/tn.webp 900w, ../scaffold/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Scaffold." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="almanac">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Publication</p>
+          <h3>Almanac</h3>
+          <p class="tile-subhead">Des archives de contenu quotidien. Une entrée par jour, en grand sur une carte de papier au-dessus d’une photographie plein écran, une page datée pour chaque jour, des archives classées par thème et des pages de texte sobres, chaque nom, icône, lien et photographie venant de l’en-tête des pages.</p>
+          <p class="tile-callout">4 gabarits · Entrée du jour, page d’entrée, page de texte, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../almanac/" aria-label="Voir la démo : Almanac">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/almanac.zip" aria-label="Télécharger .zip : Almanac" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/almanac.tar.gz" aria-label="Télécharger .tar.gz : Almanac" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../almanac/images/card.webp" srcset="../almanac/images/card.webp 640w, ../almanac/images/tn.webp 900w, ../almanac/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Almanac." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

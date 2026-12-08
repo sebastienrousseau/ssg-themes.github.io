@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- `no-js` is removed by theme-init.js. Until then, and forever if
+     scripting is unavailable, the page is complete: only the colour mode
+     control needs script. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {{> partials/csp}}
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+    <link rel="canonical" href="{{permalink}}" />
+    <meta property="og:type" content="{{og_type}}" />
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:url" content="{{permalink}}" />
+    {{#if social_image}}<meta property="og:image" content="{{social_image}}" />
+    <meta name="twitter:image" content="{{social_image}}" />{{/if}}
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="{{theme_color_light}}" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="{{theme_color_dark}}" media="(prefers-color-scheme: dark)" />
+    {{#if icon_ico}}<link rel="icon" type="image/x-icon" href="{{icon_ico}}" />{{/if}}
+    {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" />{{/if}}
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    <!-- Authored structured data: the site and this page. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "{{brand_name}}",
+            "inLanguage": "{{language}}"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "datePublished": "{{date}}"{{#if social_image}},
+            "image": "{{social_image}}"{{/if}}
+          }
+        ]
+      }
+    </script>
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    {{> partials/backdrop}}
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+  <body{{#if banner}} class="has-backdrop"{{/if}}>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    {{> header}}
+
+    <main id="main">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+  </body>
+</html>

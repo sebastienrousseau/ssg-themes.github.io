@@ -94,6 +94,15 @@ step by 0.0.1 per release. The full notes for each release live in
   and software facts are front matter, and `text_dir` sets right-to-left
   pages. The sample is a generic framework at example.com in English
   and French.
+- Almanac: a daily-content archive, from the production layouts of a
+  live site. One shell with header and footer partials, the gallery's
+  three-state colour mode control and token vocabulary, and light,
+  dark and Display P3 tokens gated at AAA. Each entry sits on an
+  opaque paper card over a full-screen photograph that CSS paints,
+  so no text is laid on the image. The theme is anonymous: every
+  name, icon, link, photograph and image host comes from front
+  matter, and the eleven sample pages are generic and MIT. English
+  only.
 
 ### Changed
 

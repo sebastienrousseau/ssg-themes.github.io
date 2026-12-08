@@ -1,0 +1,21 @@
+# Almanac: a daily-content archive. The sample is anonymous; base_url is
+# overridden by scripts/build.sh for the gallery.
+site_name = "Your Almanac"
+site_title = "Your Almanac: one entry a day, kept in an archive"
+site_description = "Your Almanac publishes one short entry a day and keeps every one of them in an archive."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/almanac/content"
+template_dir = "themes/almanac/_layouts"
+output_dir = "public/almanac"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

@@ -1,0 +1,573 @@
+/*!
+ * Almanac: site stylesheet. SPDX-License-Identifier: MIT
+ *
+ * A quiet, typographic archive of daily entries: one entry a day, set
+ * large in a serif on an opaque paper card over a full-screen photograph,
+ * with an archive and prose pages on plain paper. One stylesheet, no
+ * framework.
+ *
+ * Colours are the gallery's design tokens, declared for light, for a
+ * dark operating system (unless the visitor chose light) and for an
+ * explicit dark choice, then restated in Display P3 for wide-gamut
+ * screens. scripts/contrast.py holds every pair to WCAG AAA (text 7:1,
+ * non-text 3:1).
+ *
+ * Text never sits on the photograph. The header, the entry card and the
+ * footer are opaque, so every run of text has a known, flat ground.
+ */
+
+/* Light: the default, and what an unstamped light-preferring viewer
+   sees. */
+:root,
+:root[data-theme="light"] {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --surface-soft: #f3f0ea;
+
+  --ink: #16161a;
+  --ink-soft: #414141;
+  --ink-muted: #414141;
+
+  --accent: #5b3413;
+  --accent-hover: #3d220b;
+  --accent-ink: #ffffff;
+  --accent-soft: #f1e8dc;
+  --on-accent-soft: #3d220b;
+
+  --line: #77736b;
+  --focus: #5b3413;
+
+  color-scheme: light;
+
+  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: ui-serif, "Iowan Old Style", Georgia, serif;
+  --measure: 40rem;
+  --pad: clamp(1.25rem, 5vw, 5rem);
+}
+
+/* Dark: redefine colour tokens only. Guarded so an explicit light
+   choice still wins on a dark operating system. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d0d0f;
+    --surface: #17171a;
+    --surface-soft: #1f1f23;
+
+    --ink: #ece9e3;
+    --ink-soft: #bcbcbc;
+    --ink-muted: #bcbcbc;
+
+    --accent: #e6c7a3;
+    --accent-hover: #f5e3cc;
+    --accent-ink: #0d0d0f;
+    --accent-soft: #2e2418;
+    --on-accent-soft: #f5e3cc;
+
+    --line: #8a8680;
+    --focus: #e6c7a3;
+
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0d0d0f;
+  --surface: #17171a;
+  --surface-soft: #1f1f23;
+
+  --ink: #ece9e3;
+  --ink-soft: #bcbcbc;
+  --ink-muted: #bcbcbc;
+
+  --accent: #e6c7a3;
+  --accent-hover: #f5e3cc;
+  --accent-ink: #0d0d0f;
+  --accent-soft: #2e2418;
+  --on-accent-soft: #f5e3cc;
+
+  --line: #8a8680;
+  --focus: #e6c7a3;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Full-screen photograph -------------------------------------------------
+   A page whose front matter names a `banner` gets the class has-backdrop,
+   and partials/backdrop.html sets the image on the stage that fills the
+   space between the top bar and the footer. It is decoration, painted by
+   CSS rather than an <img>: it carries no meaning, and no text is ever
+   laid on it. */
+.has-backdrop .stage {
+  background-color: var(--surface-soft);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 20;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  color: var(--accent);
+  border: 2px solid var(--focus);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Header ------------------------------------------------------------------ */
+
+.site-header {
+  background: var(--bg);
+}
+
+.header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: clamp(0.75rem, 2.5vh, 1.5rem) var(--pad);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 0.625rem;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.search-slot:empty {
+  display: none;
+}
+
+/* The generator's search trigger, placed in the slot above. Its own
+   stylesheet is linked after this one and styles the dark scheme under
+   `:root:not([data-theme="light"])`, so these rules are prefixed with
+   `:root:root` to outrank it without !important. */
+:root:root .site-nav #ssg-search-btn {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 0.625rem;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--ink-soft);
+  font-family: inherit;
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+:root:root .site-nav #ssg-search-btn:hover {
+  color: var(--ink);
+}
+
+:root:root .site-nav #ssg-search-btn svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+:root:root .site-nav #ssg-search-btn kbd {
+  /* The shortcut hint stays out of view: shown, it joins the button's
+     visible text ("Search K") and no longer matches its accessible
+     name, "Search" (WCAG 2.5.3 Label in Name). */
+  display: none;
+}
+
+:root:root body #ssg-search-overlay {
+  background: var(--bg);
+}
+
+:root:root body #ssg-search-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  box-shadow: none;
+  font-family: inherit;
+}
+
+:root:root body #ssg-search-input {
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+:root:root body #ssg-search-input::placeholder {
+  color: var(--ink-soft);
+}
+
+:root:root body #ssg-search-header svg {
+  stroke: var(--ink-soft);
+  fill: none;
+}
+
+:root:root body .ssg-search-footer,
+:root:root body .ssg-search-footer kbd {
+  color: var(--ink-soft);
+  background: none;
+  font-family: inherit;
+  font-size: 0.875rem;
+}
+
+/* Main -------------------------------------------------------------------- */
+
+main {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+
+main > * {
+  flex: 1 0 auto;
+}
+
+/* The daily entry: an opaque paper card, centred in the space between
+   header and footer, with the photograph around it. */
+.stage {
+  display: flex;
+  align-items: center;
+  min-height: 100%;
+  padding: clamp(2rem, 10vh, 7rem) var(--pad);
+}
+
+.entry {
+  width: 100%;
+  max-width: calc(var(--measure) + 6rem);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* The date stamp: the first paragraph of the entry. */
+.entry > p:first-child,
+.entry > div > p:first-child {
+  margin: 0 0 clamp(1.5rem, 4vh, 2.5rem);
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.entry blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* The entry itself is the page's h1. */
+.entry h1 {
+  margin: 0;
+  padding-block-end: 0.35em;
+  font-family: var(--serif);
+  font-size: clamp(1.5rem, 1rem + 2.1vw, 2.5rem);
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: -0.012em;
+  text-wrap: pretty;
+}
+
+/* The attribution under it. */
+.entry h1 + p {
+  margin: clamp(1.25rem, 3vh, 2rem) 0 0;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Prose pages: archive, about and the 404. */
+.sheet {
+  padding: clamp(2.5rem, 10vh, 7rem) var(--pad) clamp(2.5rem, 8vh, 5rem);
+}
+
+.prose {
+  max-width: var(--measure);
+}
+
+.prose h1 {
+  margin: 0 0 clamp(1.5rem, 4vh, 2.5rem);
+  padding-block-end: 0.35em;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.prose h2 {
+  margin: 2.5rem 0 1rem;
+  padding-block-end: 0.35em;
+  font-family: var(--serif);
+  font-size: 1.375rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.prose p {
+  margin: 0 0 1.25rem;
+  line-height: 1.75;
+}
+
+.prose :is(p, ul, ol, blockquote) + p {
+  /* WCAG 1.4.8 (AAA): a paragraph after running text sits at least 1.5x
+     the line spacing below it (line-height 1.75 x 1.5). */
+  margin-top: 2.625em;
+}
+
+/* The archive list: one serif line per entry, each a full-width target. */
+.prose ul {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.prose li {
+  border-top: 1px solid var(--line);
+}
+
+.prose li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.prose li a {
+  display: block;
+  min-height: 44px;
+  padding-block: 0.875rem;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.prose li a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.back a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* Footer ------------------------------------------------------------------ */
+
+.site-footer {
+  background: var(--bg);
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: 1.25rem var(--pad);
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links a,
+.footer-credit a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* The gallery's three-state mode control (system, light, dark). */
+#mode-toggle.theme-toggle {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1;
+  cursor: pointer;
+}
+#mode-toggle.theme-toggle:hover {
+  border-color: var(--accent);
+}
+#mode-toggle .theme-icon { line-height: 1; }
+#mode-toggle .theme-icon::before { content: "🖥️"; font-size: 1.125rem; }
+:root[data-theme="light"] #mode-toggle .theme-icon::before { content: "☀️"; }
+:root[data-theme="dark"] #mode-toggle .theme-icon::before { content: "🌙"; }
+
+/* Display P3: the accent, its hover and the focus ring restated with a
+   little more chroma at unchanged luminance, for wide-gamut screens.
+   scripts/contrast.py gates these too. */
+@media (color-gamut: p3) {
+  :root,
+  :root[data-theme="light"] {
+    --accent: color(display-p3 0.3511 0.2046 0.0360);
+    --accent-hover: color(display-p3 0.2352 0.1338 0.0217);
+    --focus: color(display-p3 0.3511 0.2046 0.0360);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: color(display-p3 0.8897 0.7833 0.6397);
+      --accent-hover: color(display-p3 0.9535 0.8919 0.8003);
+      --focus: color(display-p3 0.8897 0.7833 0.6397);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --accent: color(display-p3 0.8897 0.7833 0.6397);
+    --accent-hover: color(display-p3 0.9535 0.8919 0.8003);
+    --focus: color(display-p3 0.8897 0.7833 0.6397);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  #mode-toggle.theme-toggle,
+  :root:root .site-nav #ssg-search-btn {
+    border: 1px solid ButtonText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
+}

@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: forty-seven gated themes for Static Site Generator"
-description: "Forty-seven distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold"
+title: "SSG Themes: forty-eight gated themes for Static Site Generator"
+description: "Forty-eight distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Forty-seven themes. One architecture. Every claim gated."
-lead: "Forty-seven themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Forty-eight themes. One architecture. Every claim gated."
+lead: "Forty-eight themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -992,6 +992,26 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="scaffold/images/card.webp" srcset="scaffold/images/card.webp 640w, scaffold/images/tn.webp 900w, scaffold/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Scaffold theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="almanac">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Publication</p>
+          <h3>Almanac</h3>
+          <p class="tile-subhead">A daily-content archive. One entry a day set large on a paper card over a full-screen photograph, a dated page for every day, an archive grouped by theme and quiet prose pages, with every name, icon, link and photograph taken from front matter.</p>
+          <p class="tile-callout">4 layouts · Today’s entry, entry page, prose page, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="almanac/" aria-label="View demo: Almanac">View demo</a>
+          <a class="button button-secondary" href="downloads/almanac.zip" aria-label="Download .zip: Almanac" download>.zip</a>
+          <a class="button button-secondary" href="downloads/almanac.tar.gz" aria-label="Download .tar.gz: Almanac" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="almanac/images/card.webp" srcset="almanac/images/card.webp 640w, almanac/images/tn.webp 900w, almanac/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Almanac theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
