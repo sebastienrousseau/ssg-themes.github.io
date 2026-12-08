@@ -61,6 +61,12 @@ class RebaseMarkup(unittest.TestCase):
         self.assertIn('fetch("/api/")', out)
         self.assertIn("url(/x.png)", out)
 
+    def test_cloudcdn_favicon_is_served_locally(self) -> None:
+        html = '<link rel="icon" href="https://cloudcdn.pro/example/favicon.ico" />'
+        out = rebase_links.rebase_markup(html, PREFIX)
+        self.assertIn('href="/profile/favicon.ico"', out)
+        self.assertNotIn("cloudcdn.pro", out)
+
 
 if __name__ == "__main__":
     unittest.main()
