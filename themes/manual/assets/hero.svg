@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" width="320" height="200" fill="none" role="img" aria-label="A laptop showing a terminal">
+  <!-- SPDX-License-Identifier: MIT -->
+  <rect x="40" y="20" width="240" height="145" rx="8" fill="#141922" stroke="#5f6976" stroke-width="2"/>
+  <rect x="52" y="30" width="216" height="120" rx="4" fill="#0b0e14"/>
+  <rect x="64" y="48" width="140" height="7" rx="3" fill="#a6e3a1"/>
+  <rect x="64" y="64" width="110" height="7" rx="3" fill="#adb7c5"/>
+  <rect x="64" y="80" width="160" height="7" rx="3" fill="#adb7c5"/>
+  <rect x="64" y="96" width="124" height="7" rx="3" fill="#a6e3a1"/>
+  <rect x="64" y="112" width="96" height="7" rx="3" fill="#a6e3a1"/>
+  <rect x="64" y="128" width="6" height="10" rx="1" fill="#a6e3a1"/>
+  <path d="M24 165 Q24 178 40 178 H280 Q296 178 296 165 Z" fill="#141922" stroke="#5f6976" stroke-width="2"/>
+  <rect x="140" y="167" width="40" height="4" rx="2" fill="#5f6976"/>
+</svg>

@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: cinquante-six thèmes contrôlés pour Static Site Generator"
-description: "Cinquante-six thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook"
+title: "SSG Themes: cinquante-sept thèmes contrôlés pour Static Site Generator"
+description: "Cinquante-sept thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Cinquante-six thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Cinquante-six thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Cinquante-sept thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Cinquante-sept thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -1172,6 +1172,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../handbook/images/card.webp" srcset="../handbook/images/card.webp 640w, ../handbook/images/tn.webp 900w, ../handbook/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Handbook." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="manual">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Manual</h3>
+          <p class="tile-subhead">Un guide technique sur plusieurs pages : un accueil avec des cartes de fonctionnalités, des pages de guide avec une barre latérale par sections, un sommaire et une pagination, et des encadrés astuce, avertissement et danger. Chaque élément de marque vient du front matter : les gabarits ne portent aucun site.</p>
+          <p class="tile-callout">5 gabarits · Accueil, pages de guide, page de texte et 404, sur un même gabarit de base</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../manual/" aria-label="Voir la démo : Manual">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/manual.zip" aria-label="Télécharger .zip : Manual" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/manual.tar.gz" aria-label="Télécharger .tar.gz : Manual" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../manual/images/card.webp" srcset="../manual/images/card.webp 640w, ../manual/images/tn.webp 900w, ../manual/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Manual." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

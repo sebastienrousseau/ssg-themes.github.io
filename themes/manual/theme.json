@@ -1,0 +1,18 @@
+{
+  "name": "manual",
+  "title": "Manual",
+  "display_name": "Manual",
+  "category": "Documentation",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "Multi-page technical guide: a sticky top bar with section links, a hero home page with feature cards, guide pages with a grouped sidebar, breadcrumbs, an in-page contents list and a pager, tip, warning and danger callouts, prose pages and a 404, on AAA-gated green light and dark tokens with a Display P3 accent. Every brand string comes from front matter.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/manual/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

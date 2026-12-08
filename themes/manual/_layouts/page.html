@@ -1,0 +1,17 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- A prose page (privacy, accessibility, changelog): breadcrumb,
+     headline and the page body in one reading column. -->
+<article class="band band-page">
+  <div class="lu-shell lu-shell-narrow">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol><li><a href="{{site_path}}">Home</a></li><li><span aria-current="page">{{headline}}</span></li></ol>
+    </nav>
+    <h1 class="doc-h">{{headline}}</h1>
+    <div class="prose">
+      {{!content}}
+    </div>
+  </div>
+</article>
+{{/block}}

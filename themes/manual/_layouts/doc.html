@@ -1,0 +1,43 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- A guide page: the section sidebar, the reading column with its
+     breadcrumb, eyebrow and pager, and an in-page contents list that
+     main.js fills from the headings. -->
+<div class="lu-shell doc-shell">
+  {{> partials/sidebar}}
+
+  <article class="doc-main">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="{{site_path}}">Home</a></li>
+        {{#if section}}<li><a href="{{section_href}}">{{section}}</a></li>{{/if}}
+        <li><span aria-current="page">{{headline}}</span></li>
+      </ol>
+    </nav>
+
+    {{#if eyebrow}}<p class="eyebrow">{{eyebrow}}</p>{{/if}}
+    <h1 class="doc-h">{{headline}}</h1>
+
+    <div class="prose">
+      {{!content}}
+    </div>
+
+    <nav class="pager" aria-label="Previous and next page">
+      {{#if prev_href}}<a class="pager-link pager-prev" href="{{prev_href}}">
+        <span class="pager-dir">Previous</span>
+        <span class="pager-name">{{prev_label}}</span>
+      </a>{{/if}}
+      {{#if next_href}}<a class="pager-link pager-next" href="{{next_href}}">
+        <span class="pager-dir">Next</span>
+        <span class="pager-name">{{next_label}}</span>
+      </a>{{/if}}
+    </nav>
+  </article>
+
+  <aside class="doc-toc" aria-labelledby="toc-h" hidden>
+    <h2 class="side-h" id="toc-h">On this page</h2>
+    <ul class="toc-list"></ul>
+  </aside>
+</div>
+{{/block}}

@@ -146,6 +146,7 @@ THEMES = (
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
     "settlement", "workspace", "waveform", "handbook",
+    "manual",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the

@@ -1,0 +1,7 @@
+<!-- Same-origin policy. `img_origin` names the one extra host images may
+     come from (an image CDN, say); leave it empty and images are
+     same-origin only, so the layouts name no third party. -->
+<meta
+  http-equiv="Content-Security-Policy"
+  content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: {{img_origin}}; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self'"
+/>

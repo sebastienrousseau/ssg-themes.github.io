@@ -174,6 +174,14 @@ step by 0.0.1 per release. The full notes for each release live in
   layouts are anonymous: the site name, links, images, software facts
   and copyright holder are front matter. The sample is a generic
   workstation setup guide at example.com.
+- Manual: a multi-page technical guide, from the production layouts
+  of a live installation guide. A hero home page with feature cards,
+  guide pages with a grouped section sidebar, breadcrumbs, an in-page
+  contents list and a pager, tip, warning and danger callouts, prose
+  pages and a 404. The layouts are anonymous: the site name, logo,
+  links, sidebar, images and copyright holder are front matter. Light,
+  dark and Display P3 tokens gated at AAA; the sample is a generic
+  laptop-installation guide at example.com, MIT like the layouts.
 
 ### Changed
 

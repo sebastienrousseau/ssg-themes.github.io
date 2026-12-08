@@ -1,0 +1,21 @@
+# Manual: a multi-page technical guide. The sample is anonymous;
+# base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Your Guide"
+site_title = "Your Guide"
+site_description = "A field-tested, step-by-step guide to installing and tuning a Linux workstation on a laptop, with the scripts that automate each step."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/manual/content"
+template_dir = "themes/manual/_layouts"
+output_dir = "public/manual"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]
