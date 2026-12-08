@@ -159,4 +159,4 @@ side_3_cur: " aria-current=\"page\""
 
 <h2 id="engine">Votre propre moteur</h2>
 
-Cet exemple vérifie les documents avec l’analyseur intégré au navigateur. Un vrai site branche le même balisage sur sa propre version WebAssembly, chargée sur cette seule page pour que le reste du site reste léger.
+Cet exemple vérifie qu’un document est bien formé avec un petit analyseur qui le lit comme du texte, sans jamais le transformer en balisage. Un vrai site branche le même balisage sur sa propre version WebAssembly, chargée sur cette seule page pour que le reste du site reste léger.

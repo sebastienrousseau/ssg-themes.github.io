@@ -159,4 +159,4 @@ side_3_cur: " aria-current=\"page\""
 
 <h2 id="engine">Bring your own engine</h2>
 
-This sample checks documents with the parser built into the browser. A real site points the same markup at its own WebAssembly build, loaded only on this page so the rest of the site stays light.
+This sample checks that a document is well-formed with a small scanner that reads it as text and never turns it into markup. A real site points the same markup at its own WebAssembly build, loaded only on this page so the rest of the site stays light.

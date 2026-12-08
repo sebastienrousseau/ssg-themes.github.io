@@ -24,7 +24,7 @@ The layouts are anonymous: they print no site, library or person. Every brand st
 
 ## The playground
 
-The playground is content, not layout: its markup sits in the page body with a `<script type="module">` that only that page loads, so its engine never weighs on the rest of the site. The styles (`.playground-box`, `.demo-step`, `.pill`, `.stat-pill`, `.output-view` and friends) are in `styles.css`. The sample's `assets/playground.js` checks the document with the browser's own parser; a site points the same markup at its own engine, such as a WebAssembly build, which the CSP allows to compile.
+The playground is content, not layout: its markup sits in the page body with a `<script type="module">` that only that page loads, so its engine never weighs on the rest of the site. The styles (`.playground-box`, `.demo-step`, `.pill`, `.stat-pill`, `.output-view` and friends) are in `styles.css`. The sample's `assets/playground.js` checks that the document is well-formed with a small scanner that reads it as a string and writes results as text, so input never becomes markup; a site points the same markup at its own engine, such as a WebAssembly build, which the CSP allows to compile.
 
 ## Front matter
 

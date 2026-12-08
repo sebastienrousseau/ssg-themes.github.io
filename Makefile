@@ -256,11 +256,13 @@ build-settlement:
 check: test check-structure check-contrast check-wordlist build check-weight check-sri check-a11y-report check-chrome check-audit check-responsive check-aaa check-links check-pa11y check-schema
 	@echo "All gates passed."
 
-# Unit tests for the scripts that rewrite built HTML. Standard library only
-# (unittest), so they need nothing installed and run first.
+# Unit tests for the scripts that rewrite built HTML, and for the theme
+# JavaScript that runs logic of its own. Standard library only (unittest,
+# node:test), so they need nothing installed and run first.
 .PHONY: test
 test:
 	@PYTHONDONTWRITEBYTECODE=1 $(PYTHON) -m unittest discover -s tests/unit -v
+	@node --test tests/unit/*.test.mjs
 
 .PHONY: check-sri check-a11y-report
 

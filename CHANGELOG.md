@@ -109,8 +109,9 @@ step by 0.0.1 per release. The full notes for each release live in
   and pager, an in-browser playground page and a 404. The layouts are
   anonymous: the site name, links, labels, software facts, images and
   copyright holder are front matter. The sample is a generic library at
-  example.com in English and French, and its playground checks a
-  document with the browser's own parser.
+  example.com in English and French, and its playground checks that a
+  document is well-formed with a small scanner that never turns the
+  input into markup.
 
 - Keyless: a product site for a passwordless security tool, from the
   production layouts of a live site. One shell with header and footer
