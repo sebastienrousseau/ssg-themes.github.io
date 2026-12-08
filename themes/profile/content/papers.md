@@ -139,7 +139,7 @@ site_software: "Static Site Generator, Rust"
 
 <section class="ap-section page-moved">
 
-<p>Papers now live in <a href="/research/index.html">Research</a>.</p>
+<p>Papers, white papers and research notes now live together in <a href="/research/index.html">Research</a>.</p>
 
 <p class="link-row"><a href="/research/index.html">Go to Research &#8250;</a></p>
 

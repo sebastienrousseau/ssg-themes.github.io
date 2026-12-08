@@ -139,7 +139,7 @@ site_software: "Static Site Generator, Rust"
 
 <section class="ap-section page-moved">
 
-<p>Les publications se trouvent désormais dans <a href="/fr/recherche/index.html">Recherche</a>.</p>
+<p>Les articles, livres blancs et notes de recherche se trouvent désormais ensemble dans <a href="/fr/recherche/index.html">Recherche</a>.</p>
 
 <p class="link-row"><a href="/fr/recherche/index.html">Aller à Recherche &#8250;</a></p>
 
