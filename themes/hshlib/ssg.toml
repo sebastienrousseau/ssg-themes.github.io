@@ -1,0 +1,21 @@
+# Site theme of hshlib.com, extracted from the site's own _layouts/ and
+# _posts/. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "hsh"
+site_title = "hsh: password hashing for Rust"
+site_description = "hsh is a password hashing library for Rust: Argon2id, bcrypt, scrypt and PBKDF2 behind one policy, PHC strings, rehash on login when the policy changes, a versioned pepper and a FIPS 140-3 mode."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/hshlib/content"
+template_dir = "themes/hshlib/_layouts"
+output_dir = "public/hshlib"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

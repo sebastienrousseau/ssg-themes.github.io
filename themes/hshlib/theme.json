@@ -1,0 +1,18 @@
+{
+  "name": "hshlib",
+  "title": "hshlib.com",
+  "display_name": "hshlib.com",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://hshlib.com",
+  "version": "1.0.0",
+  "description": "Site theme of hshlib.com: the product site of hsh, a password hashing library for Rust, with a sticky top bar, a hero home page, docs-style content pages, a contact form and AAA-gated tokens, derived from cipher and extracted from the live site.",
+  "author": "Sebastien Rousseau",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/hshlib/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

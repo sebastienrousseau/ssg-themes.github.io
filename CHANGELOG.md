@@ -72,6 +72,10 @@ step by 0.0.1 per release. The full notes for each release live in
   is. It ships no images of its own: every image loads from
   cloudcdn.pro. It carries the site's security.txt, which its security
   page links.
+- hshlib: the hshlib.com layouts as a site-tier theme, derived from
+  the cipher theme, with the site's sixteen pages and 404 in English
+  only, as the site is. cipher's MIT licence travels with it in
+  LICENSES/.
 
 ### Changed
 

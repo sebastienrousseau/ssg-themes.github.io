@@ -42,7 +42,7 @@
 
 ## Themes
 
-Thirty-seven themes ship in this repository. Every one is held to the same
+Thirty-eight themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -84,6 +84,7 @@ requests.
 | [eaglerex.com](themes/eaglerex/) | Marketing | Site theme of eaglerex.com: the website of the Eagle Rex Cycling Club, with a full-height ride video behind the club crest, card links to its training plans and workout routines, and plain policy pages, ported from the Jekyll site. English only, as the site is. |
 | [camt053.com](themes/camt053/) | Developer Tools | Site theme of camt053.com: the product site of camt053, an open-source Python library for ISO 20022 camt.053 bank statements, derived from the pain001.com theme on the PRISM design, with mega-menu navigation, a product home page and long-form content pages, kept identical to the live site. English only, as the site is. |
 | [static-site-generator.com](themes/static-site-generator/) | Developer Tools | Site theme of static-site-generator.com: the product site of Static Site Generator (ssg), the Velocity layout set with the terracotta accent of the ssg logo, sticky top bar, docs-style content pages and a contact form, extracted from the live site. English only, as the site is. |
+| [hshlib.com](themes/hshlib/) | Developer Tools | Site theme of hshlib.com: the product site of hsh, a password hashing library for Rust, derived from the cipher theme, with a sticky top bar, docs-style content pages and a contact form, extracted from the live site. English only, as the site is. |
 | [Sebastienrousseau](themes/sebastienrousseau/) | Publication | Site theme of sebastienrousseau.com: twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD, flattened back to the live site byte for byte. |
 
 Each links to its own README for installation and layout details.
@@ -113,7 +114,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 37 themes into public/
+# Build the gallery and all 38 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

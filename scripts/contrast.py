@@ -141,7 +141,7 @@ THEMES = (
     "quill", "curio", "passmcp", "jspassgen", "signal", "stablo", "steward",
     "velocity", "visage", "vista", "corrallib", "jspassgen-site",
     "audioanalyser", "kyberlib", "rustlogs", "vrdlib", "crypto-service",
-    "pain001", "eaglerex", "camt053", "static-site-generator",
+    "pain001", "eaglerex", "camt053", "static-site-generator", "hshlib",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
