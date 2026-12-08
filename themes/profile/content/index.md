@@ -154,7 +154,7 @@ site_software: "Static Site Generator, Rust"
 <section class="feat offer reveal" aria-labelledby="what-i-do">
 <div class="offer-grid">
 <figure class="offer-media">
-<img alt="Soft light across a quiet architectural space." src="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp" srcset="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-640.webp 640w, https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp 1200w" sizes="(min-width: 64em) min(37vw, 547px), 94vw" loading="lazy" decoding="async" width="1200" height="1942" />
+<img alt="Soft light across a quiet architectural space." src="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp" srcset="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-640.webp 640w, https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp 1200w" sizes="(min-width: 64em) min(37vw, 547px), 94vw" fetchpriority="high" decoding="async" width="1200" height="1942" />
 </figure>
 <div class="offer-panel">
 <p class="offer-eyebrow">What I work on</p>
