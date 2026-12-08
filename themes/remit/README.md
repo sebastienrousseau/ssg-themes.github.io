@@ -1,40 +1,61 @@
-# pain001.com
+# Remit
 
-The production theme of <https://pain001.com>: the website of Pain001, an open-source ISO 20022 payment initiation suite (a Python library and CLI, a REST API, an MCP server for AI agents, an LSP server, and SWIFT MT101 and Excel loaders). It is built on the PRISM design, as crypto-service.co is, with a mega-menu top bar, a product home page, an in-browser demo layout, a comparison layout, a bank-evidence layout, a contact form, long-form content pages and a 404, on light and dark tokens gated at WCAG AAA.
+A site-tier theme for a payments and finance product, built on the PRISM design: a mega-menu top bar, a product home page, an in-browser demo layout, a comparison layout, a bank-evidence layout, a contact form, long-form content pages and a 404, on light and dark tokens gated at WCAG AAA.
 
 - **Demo:** <https://themes.static-site-generator.com/remit/>
-- **Licence:** MIT
-- **Requires:** ssg 0.0.50+ (the site builds with the latest release)
-- **Tier:** site theme. This is the theme of one live site, carrying its chrome, origins and page budget.
+- **Licence:** MIT, sample content included
+- **Requires:** ssg 0.0.50+
+- **Tier:** site theme. A live site builds from these layouts and keeps its `_layouts/` byte-identical to `themes/remit/_layouts/`; everything that names the site lives in the site's own front matter.
 
-## Where it comes from
-
-`_layouts/` is the site's own layout set, copied from `pain001.github.io` and kept identical to it:
+## Layouts
 
 | File | Role |
 | --- | --- |
 | `_layouts/base.html` | The shell: head, CSP, JSON-LD, `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Top bar with the Developers and For banks panels; footer with the mode control and the author credit |
+| `_layouts/header.html`, `footer.html` | Top bar with the Developers and For banks panels; footer with the language menu and the mode control |
 | `_layouts/index.html`, `page.html`, `404.html` | The home page, the content page and the not-found page |
-| `_layouts/try.html`, `comparison.html`, `for-banks.html`, `contact.html` | The browser demo, the competitor comparison, the bank-evidence page and the contact form |
-| `_layouts/styles.css`, `main.js`, `theme-init.js` | PRISM's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet, so the fonts load under `/pain001/` |
-| `_layouts/pain001-prism.css`, `pain001-prism.js` | The site's additions on top of PRISM |
+| `_layouts/try.html` | The browser demo: guidance rail, file input, findings table and XML output |
+| `_layouts/comparison.html` | A comparison hero with a summary card; the comparison sections are the page body |
+| `_layouts/for-banks.html` | The evidence page: verification steps, evidence grid and review table |
+| `_layouts/contact.html` | The contact form |
+| `_layouts/styles.css`, `main.js`, `theme-init.js` | PRISM's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
+| `_layouts/remit-prism.css`, `remit-prism.js` | Additions on top of PRISM: the Contents rail, the matrix, the demo and the form |
 
-The theme has no `skeletonic.min.css`: PRISM is its own design system, and a site theme is not required to carry the gallery archetypes' core.
+`content/` holds neutral sample pages for every link the header and footer carry, including short sample pages for the French, German, Dutch, Spanish and Italian editions the language menu links to. `assets/_root/` holds the Inter and JetBrains Mono subsets (SIL Open Font License 1.1), the demo scripts, three sample CSV files and a sample `security.txt`. Photographs are served from cloudcdn.pro.
 
-`content/` holds the English pages the site's header and footer link to, copied from its `_posts/`. Links to pages the demo does not carry point at pain001.com. The site generates some pages at build time, from the pain001 library (message specifications, the example corpus) or from translation tables (its other languages); the theme has a short page in their place that links to the live one.
+## Front matter a site sets to brand it
 
-`assets/_root/` holds the files the layouts and pages load from the site root: the Inter and JetBrains Mono subsets (SIL Open Font License 1.1), the logo, the photographs the home page uses, the social card, the page scripts and `security.txt`.
+The layouts read only the page's own front matter, so the site-wide keys go on every page.
 
-## Fidelity gate
+Every page:
 
-The site's CI checks out this repository at a pinned commit and fails when its `_layouts/` differ from `themes/remit/_layouts/`. A layout change is made here first, then the site bumps its pin in the same pull request that copies the change.
+| Key | Used for |
+| --- | --- |
+| `brand_name` | Logo text, nav labels, feed titles, JSON-LD `WebSite` name |
+| `brand_url` | JSON-LD `WebSite` `@id` and `url` (with a trailing slash) |
+| `og_image`, `og_image_width`, `og_image_height` | Social card; the meta tags are omitted when `og_image` is unset |
+| `brand_icon` | Favicon and touch icon; omitted when unset |
+| `form_origin` | Added to the CSP `form-action` |
+| `csp_script_origins`, `csp_frame_origins`, `csp_connect_origins` | Optional extra CSP origins for `script-src`, `frame-src` and `connect-src` |
+| `storage_prefix` | Prefix of the saved-pages key in local storage (`<prefix>:bookmarks`) |
+| `analytics_script`, `analytics_token`, `events_script` | Optional analytics scripts; nothing loads when unset |
+| `mcp_name`, `mcp_url`, `lsp_name`, `lsp_url`, `mt101_url`, `xlsx_url` | Product names and links in the Developers panel and the footer |
+| `repo_url`, `repo_label` | Optional source-code link in the footer |
+| `footer_note` (HTML), `footer_independence`, `footer_origin` | Optional footer lines |
+
+Home page (`layout: index`): `ribbon_html`, `ribbon_expires`, `hero_picture`, `tile_picture_1` to `tile_picture_3`, `feature_picture`, `briefing_picture` (each a whole `<picture>` element), `install_command`, `cli_name`, `package_name`, `module_name`, `mt101_package`, `xlsx_package`, `specimen_bic`, `proof_strip`, `proof_grid`, `sdk_tile`, `spec_strip` (HTML).
+
+Demo (`layout: try`): `network_note`, `sample_prefix`, `package_name`, and optionally `source_url`.
+
+Comparison (`layout: comparison`): `hero_label`, `hero_heading` (HTML), `hero_lead`, `summary_items` (HTML `<li>` elements), `summary_source` (HTML); the sections go in the page body.
+
+Evidence (`layout: for-banks`): `headline`, `fetch_command`, `provenance_command`, `releases_url`, `attestations_url`, `scorecard_url`, `scorecard_note`.
+
+Contact (`layout: contact`): `form_action`, `form_subject`, `form_note` (HTML), `security_url`, and optionally `recaptcha_sitekey` and `form_script` for a spam check.
 
 ## Known limits
 
-- **Root-only.** Links and assets are root-absolute, as on the live site. The gallery build re-bases them onto `/pain001/` (`scripts/rebase_links.py`).
-- **English only.** The site's other languages are generated at build time and are not carried here.
-- **The demo does not run here.** `/try/` loads the Python runtime and the example corpus from the site root, which the theme does not ship (tens of megabytes); its page and layout render, and the validator itself runs on pain001.com.
-- **Mode control.** The footer's three-state control draws SVG glyphs in the theme's colours rather than the gallery's emoji, which the site's own gate rejects in a stylesheet's `content`. The modes suite checks what the control does, so it passes.
-- **Contents rail by script.** On pain001.com the post-build adds heading anchors and the Contents rail. ssg has no table-of-contents step a layout can call, so here `pain001-prism.js` builds the same markup when the page loads; the site holds both to one fixture.
-- **No analytics.** The site's beacon and event scripts send nothing from any host but pain001.com.
+- **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/remit/` (`scripts/rebase_links.py`).
+- **The demo does not run here.** `/try/` loads a Python runtime and a library bundle that a site ships beside its pages; the theme does not carry them, so the page and its layout render without the validator.
+- **Contents rail by script.** `remit-prism.js` builds the heading anchors and the Contents rail when the page loads, because ssg has no table-of-contents step a layout can call.
+- **Mode control.** The footer's three-state control draws SVG glyphs in the theme's colours rather than the gallery's emoji.

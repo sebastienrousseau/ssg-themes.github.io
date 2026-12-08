@@ -1,5 +1,4 @@
 /*
- * SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau
  * SPDX-License-Identifier: Apache-2.0 OR MIT
  */
 /* Homepage behaviour: recorded-run tabs, scroll reveals, the pipeline

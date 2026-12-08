@@ -1,14 +1,13 @@
 /*
- * SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau
  * SPDX-License-Identifier: Apache-2.0 OR MIT
  */
-/* Pain001 browser demo: input handling.
+/* Browser demo: input handling.
  *
  * ES module, zero dependencies, hand-auditable by design: a security
  * reviewer should be able to read this file top to bottom and confirm
  * that no function performs any network I/O. It reads CSV text into
  * records, ships the sample batches and the error scenarios, and writes
- * the error report. Every verdict comes from the pain001 library itself,
+ * the error report. Every verdict comes from the remit library itself,
  * running in the browser through try-engine.js: there is no second rule
  * engine here to drift from the one in the package.
  *
@@ -131,13 +130,13 @@ export const SAMPLES = {
   "sepa-sct": {
     label: "SEPA credit transfer (2 records, EUR)",
     csv: HEADER + "\n" +
-      "1,2026-08-01,Acme Global Corp,TXN-001,2026-08-03,1250.00,EUR,Acme Global Corp,DE89370400440532013000,DEUTDEFFXXX,Supplier SARL,FR1420041010050500013M02606,BNPAFRPPXXX,INVOICE-2026-4411\n" +
-      "2,2026-08-01,Acme Global Corp,TXN-002,2026-08-03,890.50,EUR,Acme Global Corp,DE89370400440532013000,DEUTDEFFXXX,Northwind Ltd,GB29NWBK60161331926819,NWBKGB2LXXX,INVOICE-2026-4412",
+      "1,2026-08-01,Acme Global Corp,TXN-001,2026-08-03,1250.00,EUR,Acme Global Corp,DE89370400440532013000,EXMPDEFFXXX,Supplier SARL,FR1420041010050500013M02606,SMPLFRPPXXX,INVOICE-2026-4411\n" +
+      "2,2026-08-01,Acme Global Corp,TXN-002,2026-08-03,890.50,EUR,Acme Global Corp,DE89370400440532013000,EXMPDEFFXXX,Northwind Ltd,GB29NWBK60161331926819,TESTGB2LXXX,INVOICE-2026-4412",
   },
   "cross-border": {
     label: "Cross-border (GBP, escaped chars)",
     csv: HEADER + "\n" +
-      '1,2026-08-01,Acme Global Corp,XB-001,2026-08-05,4500.00,GBP,Acme Global Corp,DE89370400440532013000,DEUTDEFFXXX,"Smith & Sons <Holdings> Ltd",GB29NWBK60161331926819,NWBKGB2LXXX,PO-2026-889 R&D',
+      '1,2026-08-01,Acme Global Corp,XB-001,2026-08-05,4500.00,GBP,Acme Global Corp,DE89370400440532013000,EXMPDEFFXXX,"Smith & Sons <Holdings> Ltd",GB29NWBK60161331926819,TESTGB2LXXX,PO-2026-889 R&D',
   },
   "batch-20": {
     label: "Larger batch (20 records)",
@@ -148,8 +147,8 @@ export const SAMPLES = {
         rows.push([
           i, "2026-08-01", "Acme Global Corp", "BATCH-" + String(i).padStart(3, "0"),
           "2026-08-07", amt, "EUR", "Acme Global Corp",
-          "DE89370400440532013000", "DEUTDEFFXXX", "Payee " + i,
-          "FR1420041010050500013M02606", "BNPAFRPPXXX", "BATCH-INV-" + i,
+          "DE89370400440532013000", "EXMPDEFFXXX", "Payee " + i,
+          "FR1420041010050500013M02606", "SMPLFRPPXXX", "BATCH-INV-" + i,
         ].join(","));
       }
       return HEADER + "\n" + rows.join("\n");
@@ -168,7 +167,7 @@ export const SCENARIOS = {
   },
   "bic-structure": {
     label: "Malformed BIC (wrong structure)",
-    apply: (csv) => csv.replace("DEUTDEFFXXX", "DEUTDE1"),
+    apply: (csv) => csv.replace("EXMPDEFFXXX", "EXMPDE1"),
   },
   "missing-column": {
     label: "Missing required column (execution date)",

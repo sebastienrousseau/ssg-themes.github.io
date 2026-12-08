@@ -4,8 +4,12 @@
 
 ### Added
 
-- The pain001.com layouts as a site-tier theme: PRISM as the site defines it, with the site's additions, its English pages as samples, and a short page for each page the site generates at build time.
-- The Contents rail and heading anchors on long pages, built by `pain001-prism.js` where the site's post-build has not run.
+- A site-tier payments product theme on PRISM: home, content, browser demo, comparison, evidence, contact and not-found layouts, with neutral sample pages for every page the header and footer link to.
+- The Contents rail and heading anchors on long pages, built by `remit-prism.js`.
+
+### Changed
+
+- Every brand value (product name, site address, social card, favicon, form endpoint, CSP origins, analytics, product links, footer lines) is read from front matter, so the layouts carry no site's brand. The README lists the keys.
 
 ### Fixed
 

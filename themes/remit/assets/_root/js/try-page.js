@@ -1,11 +1,10 @@
 /*
- * SPDX-FileCopyrightText: 2023-2026 Sebastien Rousseau
  * SPDX-License-Identifier: Apache-2.0 OR MIT
  */
-/* Pain001 browser demo: page wiring.
+/* Browser demo: page wiring.
  *
  * Input handling lives in ./try-demo.js (pure, unit-tested); the
- * verdicts come from the pain001 library itself, loaded into a Python
+ * verdicts come from the remit library itself, loaded into a Python
  * runtime (WebAssembly) by ./try-engine.js. This file binds the DOM,
  * drives the state machine and shows what the library said. No network
  * request in this file ever carries user data: the only fetches are
@@ -51,7 +50,7 @@ const state = {
   scenarioActive: false,
   xsdVerdict: null,      // null | "valid" | "invalid"
   schemeVerdict: null,   // null | { scheme, valid, violations }
-  version: "",           // pain001 version reported by the runtime
+  version: "",           // remit version reported by the runtime
 };
 
 /** Scheme rulebooks the library ships that fit a credit-transfer batch. */
@@ -224,7 +223,7 @@ function reportProgress(p) {
   } else if (p.phase === "boot") {
     els.status.textContent = t("Booting Python runtime…");
   } else if (p.phase === "install") {
-    els.status.textContent = t("Installing pain001 and its dependencies…");
+    els.status.textContent = t("Installing remit and its dependencies…");
   } else if (p.phase === "warm") {
     els.status.textContent = t("Warming the official schema (once per visit)…");
   }
@@ -306,7 +305,7 @@ async function runValidation() {
   state.phase = "running";
   state.findings = [];
   els.status.className = "status";
-  els.status.textContent = t("Running pain001 in your browser…");
+  els.status.textContent = t("Running remit in your browser…");
   setXml("");
   render();
 
@@ -347,7 +346,7 @@ async function runValidation() {
     state.phase = "valid";
     setXml(out.xml, out.twin);
     showXsd(out.xsd_errors, secs);
-    els.status.textContent = t("✓ {n} record(s) valid. pain001 {version} generated the file and the official XSD accepted it ({s}s).",
+    els.status.textContent = t("✓ {n} record(s) valid. remit {version} generated the file and the official XSD accepted it ({s}s).",
       { n: out.records, version: out.version, s: secs });
     els.status.className = "status pass";
   }
@@ -533,14 +532,14 @@ function downloadBlob(content, type, filename) {
 
 els.downloadBtn.addEventListener("click", () => {
   downloadBlob(state.xml, "application/xml",
-    "pain001-demo-" + new Date().toISOString().slice(0, 10) + ".xml");
+    "remit-demo-" + new Date().toISOString().slice(0, 10) + ".xml");
 });
 
 if (els.downloadJsonBtn) {
   els.downloadJsonBtn.addEventListener("click", () => {
     if (!state.twin) return;
     downloadBlob(JSON.stringify(state.twin, null, 2), "application/json",
-      "pain001-demo-" + new Date().toISOString().slice(0, 10) + ".iso.json");
+      "remit-demo-" + new Date().toISOString().slice(0, 10) + ".iso.json");
   });
 }
 
@@ -572,7 +571,7 @@ function layerSummaryRows() {
 
 els.reportBtn.addEventListener("click", () => {
   downloadBlob(errorReportCsv(state.findings, layerSummaryRows()), "text/csv",
-    "pain001-error-report-" + new Date().toISOString().slice(0, 10) + ".csv");
+    "remit-error-report-" + new Date().toISOString().slice(0, 10) + ".csv");
 });
 
 /* ==== Step 3: re-run the official XSD gate on the XML shown ==== */

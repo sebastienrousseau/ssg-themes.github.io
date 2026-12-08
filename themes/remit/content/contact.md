@@ -1,94 +1,66 @@
 ---
-author: "contact@pain001.com (Sebastien Rousseau)"
-banner_alt: "The contact channels for the Pain001 open-source project: issue tracker, private security reporting, and direct email."
-banner_height: 500
-banner_width: 1200
-banner: "https://pain001.com/og/pain001-card.jpg"
-cdn: "https://pain001.com"
-changefreq: weekly
-charset: utf-8
-cname: pain001.com
-copyright: "© 2023 - 2026 Sebastien Rousseau. Dual Apache-2.0 / MIT."
-date: "2026-07-26T08:00:00+00:00"
-description: "Where to report bugs, disclose security issues privately, and reach the maintainer, with what to include for the fastest possible fix."
-download: "https://pypi.org/project/pain001/"
-format-detection: telephone=no
-hreflang: en
-icon: "img/pain001.svg"
-id: "https://example.com/pain001/contact/"
-image_alt: "The contact channels for the Pain001 open-source project: issue tracker, private security reporting, and direct email."
-image_height: 120
-image_width: 120
-image: "https://pain001.com/img/pain001.svg"
-keywords: "pain001 contact, pain001 support, security disclosure, report bug pain001"
-language: en-GB
-layout: contact
-locale: en_GB
-logo_alt: "Pain001 Logo"
-logo_height: 36
-logo_width: 36
-logo: "https://pain001.com/img/pain001.svg"
-menu: active
-name: Pain001
-permalink: "https://example.com/pain001/contact/"
-rating: general
-referrer: no-referrer
-revisit-after: "7 days"
+title: "Contact"
+description: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
+layout: "contact"
+date: "2026-01-15T08:00:00+00:00"
+author: "SSG Theme Suite"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+name: "Remit"
+short_name: "remit"
+keywords: "ISO 20022, pain.001, payment initiation, sample"
+url: "https://example.com/contact/"
+permalink: "https://example.com/contact/"
+id: "https://example.com/contact/"
+banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+banner_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+banner_width: "1200"
+banner_height: "742"
+image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_card: "summary_large_image"
+twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+twitter_image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_title: "Contact"
+twitter_description: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
+twitter_url: "https://example.com/contact/"
+changefreq: "weekly"
+charset: "utf-8"
 robots: "index, follow"
-short_name: pain001
-subtitle: "Bugs to the issue tracker, vulnerabilities to private reporting, everything else to a human."
 theme_color: "#0b0e14"
-title: "Contact Pain001: Support, Security and Enquiries"
-url: "https://example.com/pain001/contact/"
-viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-atom_link: "https://pain001.com/contact/rss.xml"
-category: Technology
-docs: "https://validator.w3.org/feed/docs/rss2.html"
-generator: "Static Site Generator (SSG) (version 0.0.77)"
-item_description: "Where to report bugs, disclose security issues privately, and reach the maintainer, with what to include for the fastest possible fix."
-item_guid: "https://pain001.com/contact/rss.xml"
-item_link: "https://pain001.com/contact/rss.xml"
-item_pub_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-item_title: "Contact Pain001: Support, Security and Enquiries"
-last_build_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-managing_editor: "contact@pain001.com (Sebastien Rousseau)"
-pub_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-ttl: 60
-type: website
-webmaster: contact@pain001.com
-apple_mobile_web_app_orientations: portrait
-apple_touch_icon_sizes: 192x192
-apple-mobile-web-app-capable: yes
-apple-mobile-web-app-status-bar-inset: black
-apple-mobile-web-app-status-bar-style: black-translucent
-apple-mobile-web-app-title: "Contact Pain001: Support, Security and Enquiries"
-apple-touch-fullscreen: yes
-msapplication-navbutton-color: "rgb(2, 132, 199)"
-twitter_card: summary_large_image
-twitter_creator: "@wwdseb"
-twitter_description: "Where to report bugs, disclose security issues privately, and reach the maintainer, with what to include for the fastest possible fix."
-twitter_image: "https://pain001.com/og/pain001-card.jpg"
-twitter_image_alt: "Pain001 Logo"
-twitter_site: "@wwdseb"
-twitter_title: "Contact Pain001: Support, Security and Enquiries"
-twitter_url: "https://pain001.com/contact/"
-author_website: "https://sebastienrousseau.com"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
-thanks: "Thank you for using Pain001 Suite!"
-site_last_updated: 2026-07-26
-site_standards: "ISO 20022, WCAG 2.2 AAA, SWIFT CBPR+, W3C HTML5, CSS3, RSS, Atom, JSON-LD"
-site_components: "Pain001 Core, pain001-mcp, pain001-lsp, loader-mt101, loader-xlsx"
-site_software: "Static Site Generator (SSG), Python 3.12, Rust, FastMCP, PyGLS"
+type: "website"
+category: "Technology"
+managing_editor: "hello@example.com (SSG Theme Suite)"
+webmaster: "hello@example.com"
+item_title: "Contact"
+item_description: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Contact"
-excerpt: "How to reach the Pain001 project: GitHub issues for bugs and features with the details that get them fixed fastest, private vulnerability reporting for security disclosures with coordinated credit, and the contact form or direct email for everything else. An open-source project triaged in public, where well-written reports win."
-last_reviewed: "2026-07-26"
+subtitle: "Bugs to the issue tracker, vulnerabilities to private reporting, everything else to a person."
+excerpt: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
+last_reviewed: "2026-01-15"
+news_publication_date: "2026-01-15"
+brand_name: "Remit"
+brand_url: "https://example.com/"
+og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+storage_prefix: "remit"
+form_origin: "https://example.com"
+mcp_name: "remit-mcp"
+mcp_url: "/mcp-server/"
+lsp_name: "remit-lsp"
+lsp_url: "/lsp-server/"
+mt101_url: "/loader-mt101/"
+xlsx_url: "/loader-xlsx/"
+footer_note: "Example Co. Sample content under the MIT licence: replace it with your own."
+security_url: "mailto:security@example.com"
+form_action: "https://example.com/your-form-endpoint"
+form_subject: "Website contact"
+form_note: "Your name, email address and message are used only to reply to you. Without JavaScript, email <a href=\"mailto:hello@example.com\">hello@example.com</a>. The <a href=\"/privacy/\">privacy page</a> has the details."
 ---
 
-**Bug reports and feature requests.** Use [GitHub issues](https://github.com/sebastienrousseau/pain001/issues) for the core, or the matching repository for [pain001-mcp](https://github.com/sebastienrousseau/pain001-mcp), [pain001-lsp](https://github.com/sebastienrousseau/pain001-lsp), and the loaders. Include your package version (`pain001 --version`), the message type, and a minimal reproducing input with **real account data removed**.
-
-**Security disclosures.** Please use [GitHub's private vulnerability reporting](https://github.com/sebastienrousseau/pain001/security) rather than a public issue. Coordinated disclosure is welcomed and credited. A machine-readable policy is published at [/security.txt](/security.txt).
-
-**Everything else.** Use the form below, email [contact@pain001.com](mailto:contact@pain001.com), or find the maintainer at [sebastienrousseau.com](https://sebastienrousseau.com).
-
-This is an open-source project, not a vendor helpdesk: issues are triaged in public, and well-written reports with reproductions get fixed fastest.
+Write to [hello@example.com](mailto:hello@example.com), or use the form below. Security issues go to the address in [security.txt](/.well-known/security.txt).

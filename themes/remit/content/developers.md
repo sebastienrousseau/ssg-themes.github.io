@@ -1,112 +1,84 @@
 ---
-author: "contact@pain001.com (Sebastien Rousseau)"
-banner_alt: "Everything a developer needs to run pain001: install from PyPI, use it as a library, CLI, REST API, MCP or language server, and check payment files in CI."
-banner_height: 500
-banner_width: 1200
-banner: "https://pain001.com/og/pain001-card.jpg"
-cdn: "https://pain001.com"
-changefreq: weekly
-charset: utf-8
-cname: pain001.com
-copyright: "© 2023 - 2026 Sebastien Rousseau. Dual Apache-2.0 / MIT."
-date: "2026-11-10T08:00:00+00:00"
-description: "Everything a developer needs to run pain001: install from PyPI, use it as a library, CLI, REST API, MCP or language server, and check payment files in CI."
-download: "https://pypi.org/project/pain001/"
-format-detection: telephone=no
-hreflang: en
-icon: "img/pain001.svg"
-id: "https://example.com/pain001/developers/"
-image_alt: "Everything a developer needs to run pain001: install from PyPI, use it as a library, CLI, REST API, MCP or language server, and check payment files in CI."
-image_height: 120
-image_width: 120
-image: "https://pain001.com/img/pain001.svg"
-keywords: "pain001 developers, pain.001 python library, pain001 cli, pain001 rest api, pain001 mcp, pain001 github action"
-language: en-GB
+title: "Remit for developers: install, integrate, check in CI"
+description: "Sample developer landing page: install the library, call it from code, and check every payment file in continuous integration."
 layout: "page"
-locale: en_GB
-logo_alt: "Pain001 Logo"
-logo_height: 36
-logo_width: 36
-logo: "https://pain001.com/img/pain001.svg"
-menu: active
-name: Pain001
-permalink: "https://example.com/pain001/developers/"
-rating: general
-referrer: no-referrer
-revisit-after: "7 days"
+date: "2026-01-15T08:00:00+00:00"
+author: "SSG Theme Suite"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+name: "Remit"
+short_name: "remit"
+keywords: "ISO 20022, pain.001, payment initiation, sample"
+url: "https://example.com/developers/"
+permalink: "https://example.com/developers/"
+id: "https://example.com/developers/"
+banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+banner_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+banner_width: "1200"
+banner_height: "742"
+image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_card: "summary_large_image"
+twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+twitter_image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_title: "Remit for developers: install, integrate, check in CI"
+twitter_description: "Sample developer landing page: install the library, call it from code, and check every payment file in continuous integration."
+twitter_url: "https://example.com/developers/"
+changefreq: "weekly"
+charset: "utf-8"
 robots: "index, follow"
-short_name: pain001
-subtitle: "Install it, call it from your code, and check every payment file before it reaches the bank."
 theme_color: "#0b0e14"
-title: "Pain001 for developers: install, integrate, check in CI"
-url: "https://example.com/pain001/developers/"
-viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-atom_link: "https://pain001.com/developers/rss.xml"
-category: Technology
-docs: "https://validator.w3.org/feed/docs/rss2.html"
-generator: "Static Site Generator (SSG) (version 0.0.77)"
-item_description: "Everything a developer needs to run pain001: install from PyPI, use it as a library, CLI, REST API, MCP or language server, and check payment files in CI."
-item_guid: "https://pain001.com/developers/rss.xml"
-item_link: "https://pain001.com/developers/rss.xml"
-item_pub_date: "Tue, 10 Nov 2026 08:00:00 +0000"
-item_title: "Pain001 for developers: install, integrate, check in CI"
-last_build_date: "Tue, 10 Nov 2026 08:00:00 +0000"
-managing_editor: "contact@pain001.com (Sebastien Rousseau)"
-pub_date: "Tue, 10 Nov 2026 08:00:00 +0000"
-ttl: 60
-type: website
-webmaster: contact@pain001.com
-apple_mobile_web_app_orientations: portrait
-apple_touch_icon_sizes: 192x192
-apple-mobile-web-app-capable: yes
-apple-mobile-web-app-status-bar-inset: black
-apple-mobile-web-app-status-bar-style: black-translucent
-apple-mobile-web-app-title: "Pain001 for developers: install, integrate, check in CI"
-apple-touch-fullscreen: yes
-msapplication-navbutton-color: "rgb(2, 132, 199)"
-twitter_card: summary_large_image
-twitter_creator: "@wwdseb"
-twitter_description: "Everything a developer needs to run pain001: install from PyPI, use it as a library, CLI, REST API, MCP or language server, and check payment files in CI."
-twitter_image: "https://pain001.com/og/pain001-card.jpg"
-twitter_image_alt: "Pain001 Logo"
-twitter_site: "@wwdseb"
-twitter_title: "Pain001 for developers: install, integrate, check in CI"
-twitter_url: "https://pain001.com/developers/"
-author_website: "https://sebastienrousseau.com"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
-thanks: "Thank you for using Pain001 Suite!"
-site_last_updated: 2026-07-26
-site_standards: "ISO 20022, WCAG 2.2 AAA, SWIFT CBPR+, W3C HTML5, CSS3, RSS, Atom, JSON-LD"
-site_components: "Pain001 Core, pain001-mcp, pain001-lsp, loader-mt101, loader-xlsx"
-site_software: "Static Site Generator (SSG), Python 3.12, Rust, FastMCP, PyGLS"
+type: "website"
+category: "Technology"
+managing_editor: "hello@example.com (SSG Theme Suite)"
+webmaster: "hello@example.com"
+item_title: "Remit for developers: install, integrate, check in CI"
+item_description: "Sample developer landing page: install the library, call it from code, and check every payment file in continuous integration."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Developers"
-excerpt: "Everything a developer needs to run pain001: install from PyPI, use it as a library, CLI, REST API, MCP or language server, and check payment files in CI."
-last_reviewed: "2026-11-10"
+subtitle: "Install it, call it from your code, and check every payment file before it reaches the bank."
+excerpt: "Sample developer landing page: install the library, call it from code, and check every payment file in continuous integration."
+last_reviewed: "2026-01-15"
+news_publication_date: "2026-01-15"
+brand_name: "Remit"
+brand_url: "https://example.com/"
+og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+storage_prefix: "remit"
+form_origin: "https://example.com"
+mcp_name: "remit-mcp"
+mcp_url: "/mcp-server/"
+lsp_name: "remit-lsp"
+lsp_url: "/lsp-server/"
+mt101_url: "/loader-mt101/"
+xlsx_url: "/loader-xlsx/"
+footer_note: "Example Co. Sample content under the MIT licence: replace it with your own."
 ---
-```sh
-pip install pain001
+
+## Install
+
+Install the package with your language's package manager, then run `remit --help` to see the commands. The [installation guide](/installation/) covers containers and offline installs.
+
+## Use it as a library
+
+```python
+from remit import validate_scheme
+
+result = validate_scheme(rows, profile="sepa-sct")
+for finding in result.violations:
+    print(finding.index, finding.rule, finding.message)
 ```
-
-## Ways to run it
-
-| Interface | Use it for | Start here |
-| :--- | :--- | :--- |
-| Python library | Generating and validating files inside your own code | [Technical reference](/documentation/) |
-| Command line | Batch jobs and scripts | [Installation](/installation/) |
-| REST API | A service other systems call, inside your network | [Technical reference](/documentation/) |
-| MCP server | Read-only payment tools for AI agents | [pain001-mcp](/pain001-mcp/) |
-| Language server | Diagnostics in your editor while you write the data | [pain001-lsp](/pain001-lsp/) |
-| Loaders | MT101 requests and Excel workbooks as input | [MT101 loader](/pain001-loader-mt101/), [Excel loader](/pain001-loader-xlsx/) |
 
 ## Check files in CI
 
-The core repository is also a GitHub Action: [check payment files on every pull request](https://pain001.com/developers/ci/).
+Run `remit validate` on every change to the data that feeds a payment run. A non-zero exit code fails the job, and every finding names the rule it came from.
 
-## Bank-specific rules
+## Other interfaces
 
-[Build your own bank profile](/docs/bank-profiles/) to validate against your bank's usage guideline, privately.
-
-## Source and contributions
-
-The source, issues and releases are on [GitHub](https://github.com/sebastienrousseau/pain001). Questions and ideas go to [GitHub issues](https://github.com/sebastienrousseau/pain001/issues).
+- A REST service for systems that cannot call the library directly.
+- [remit-mcp](/mcp-server/) for AI agents, with a human reviewing every change.
+- [remit-lsp](/lsp-server/) for live diagnostics in an editor.

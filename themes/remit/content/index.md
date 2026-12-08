@@ -1,92 +1,95 @@
 ---
-author: "contact@pain001.com (Sebastien Rousseau)"
-banner_alt: "A terminal rendering a validated ISO 20022 pain.001 payment file, as the Pain001 suite turns everyday spreadsheets and exports into bank-ready XML."
-banner_height: 500
-banner_width: 1200
-banner: "https://pain001.com/og/pain001-card.jpg"
-cdn: "https://pain001.com"
-changefreq: weekly
-charset: utf-8
-cname: pain001.com
-copyright: "© 2023 - 2026 Sebastien Rousseau. Dual Apache-2.0 / MIT."
-date: "2026-07-26T08:00:00+00:00"
-description: "Generate and validate ISO 20022 pain.001 and pain.008 XML against the official XSD, from CSV, Excel or MT101. Free, open source, runs on your machine."
-download: "https://pypi.org/project/pain001/"
-format-detection: telephone=no
-hreflang: en
-icon: "img/pain001.svg"
-id: "https://example.com/pain001/"
-image_alt: "A terminal rendering a validated ISO 20022 pain.001 payment file, as the Pain001 suite turns everyday spreadsheets and exports into bank-ready XML."
-image_height: 120
-image_width: 120
-image: "https://pain001.com/img/pain001.svg"
-keywords: "pain001, ISO 20022, pain.001, payment initiation, SEPA XML generator, credit transfer, pain.008, Python, MCP server, LSP, SWIFT MT101, CBPR+, XSD validation"
-language: en-GB
-layout: index
-locale: en_GB
-logo_alt: "Pain001 Logo"
-logo_height: 36
-logo_width: 36
-logo: "https://pain001.com/img/pain001.svg"
-menu: active
-name: Pain001
-permalink: "https://example.com/pain001/"
-rating: general
-referrer: no-referrer
-revisit-after: "7 days"
+title: "Remit: a sample ISO 20022 payment initiation product"
+description: "Sample home page of the Remit theme: generate and validate ISO 20022 pain.001 files from the data you already have, on infrastructure you control."
+layout: "index"
+date: "2026-01-15T08:00:00+00:00"
+author: "SSG Theme Suite"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+name: "Remit"
+short_name: "remit"
+keywords: "ISO 20022, pain.001, payment initiation, sample"
+url: "https://example.com/"
+permalink: "https://example.com/"
+id: "https://example.com/"
+banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+banner_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+banner_width: "1200"
+banner_height: "742"
+image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_card: "summary_large_image"
+twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+twitter_image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_title: "Remit: a sample ISO 20022 payment initiation product"
+twitter_description: "Sample home page of the Remit theme: generate and validate ISO 20022 pain.001 files from the data you already have, on infrastructure you control."
+twitter_url: "https://example.com/"
+changefreq: "weekly"
+charset: "utf-8"
 robots: "index, follow"
-short_name: pain001
-subtitle: "The open-source suite that turns the payment data you already have into schema-validated ISO 20022 XML, proven clean before your bank ever sees it."
 theme_color: "#0b0e14"
-title: "Pain001: Open-Source pain.001 and ISO 20022 Payments"
-url: "https://example.com/pain001/"
-viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-atom_link: "https://pain001.com/rss.xml"
-category: Technology
-docs: "https://validator.w3.org/feed/docs/rss2.html"
-generator: "Static Site Generator (SSG) (version 0.0.77)"
-item_description: "Generate and validate ISO 20022 pain.001 and pain.008 XML against the official XSD, from CSV, Excel or MT101. Free, open source, runs on your machine."
-item_guid: "https://pain001.com/rss.xml"
-item_link: "https://pain001.com/rss.xml"
-item_pub_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-item_title: "Pain001: Open-Source pain.001 and ISO 20022 Payments"
-last_build_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-managing_editor: "contact@pain001.com (Sebastien Rousseau)"
-pub_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-ttl: 60
-type: website
-webmaster: contact@pain001.com
-apple_mobile_web_app_orientations: portrait
-apple_touch_icon_sizes: 192x192
-apple-mobile-web-app-capable: yes
-apple-mobile-web-app-status-bar-inset: black
-apple-mobile-web-app-status-bar-style: black-translucent
-apple-mobile-web-app-title: "Pain001: Open-Source pain.001 and ISO 20022 Payments"
-apple-touch-fullscreen: yes
-msapplication-navbutton-color: "rgb(2, 132, 199)"
-twitter_card: summary_large_image
-twitter_creator: "@wwdseb"
-twitter_description: "Generate and validate ISO 20022 pain.001 and pain.008 XML against the official XSD, from CSV, Excel or MT101. Free, open source, runs on your machine."
-twitter_image: "https://pain001.com/og/pain001-card.jpg"
-twitter_image_alt: "Pain001 Logo"
-twitter_site: "@wwdseb"
-twitter_title: "Pain001: Open-Source pain.001 and ISO 20022 Payments"
-twitter_url: "https://pain001.com/"
-author_website: "https://sebastienrousseau.com"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
-thanks: "Thank you for using Pain001 Suite!"
-site_last_updated: 2026-07-26
-site_standards: "ISO 20022, WCAG 2.2 AAA, SWIFT CBPR+, W3C HTML5, CSS3, RSS, Atom, JSON-LD"
-site_components: "Pain001 Core, pain001-mcp, pain001-lsp, loader-mt101, loader-xlsx"
-site_software: "Static Site Generator (SSG), Python 3.12, Rust, FastMCP, PyGLS"
+type: "website"
+category: "Technology"
+managing_editor: "hello@example.com (SSG Theme Suite)"
+webmaster: "hello@example.com"
+item_title: "Remit: a sample ISO 20022 payment initiation product"
+item_description: "Sample home page of the Remit theme: generate and validate ISO 20022 pain.001 files from the data you already have, on infrastructure you control."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Open source · ISO 20022"
-excerpt: "Pain001 converts CSV, Excel, SQLite, JSON, Parquet, and legacy SWIFT MT101 into validated pain.001 credit transfer and pain.008 direct debit XML. Five packages share one validation pipeline: JSON Schema per record, IBAN and BIC checks, SEPA and cross-border rulebooks, recomputed control totals, and final XSD validation. AI-agent MCP tools and editor LSP diagnostics are built in."
-last_reviewed: "2026-07-26"
+subtitle: "A sample product that turns everyday payment data into schema-validated ISO 20022 XML before a bank sees it."
+excerpt: "Sample home page of the Remit theme: generate and validate ISO 20022 pain.001 files from the data you already have, on infrastructure you control."
+last_reviewed: "2026-01-15"
+news_publication_date: "2026-01-15"
+brand_name: "Remit"
+brand_url: "https://example.com/"
+og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+storage_prefix: "remit"
+form_origin: "https://example.com"
+mcp_name: "remit-mcp"
+mcp_url: "/mcp-server/"
+lsp_name: "remit-lsp"
+lsp_url: "/lsp-server/"
+mt101_url: "/loader-mt101/"
+xlsx_url: "/loader-xlsx/"
+footer_note: "Example Co. Sample content under the MIT licence: replace it with your own."
+ribbon_html: "Sample notice: set <code>ribbon_html</code> in front matter to announce a deadline or a release. <a class=\"text-link\" href=\"/2026-iso20022-migration-trends/\">See the briefing</a>"
+ribbon_expires: "2099-12-31"
+hero_picture: "<picture><img class=\"hero-banner-photo\" src=\"https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp\" srcset=\"https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-640.webp 640w, https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp 1200w, https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1920.webp 1920w\" sizes=\"(min-width: 102rem) 100rem, calc(100vw - 2rem)\" width=\"1200\" height=\"742\" alt=\"\" aria-hidden=\"true\" fetchpriority=\"high\" decoding=\"async\" /></picture>"
+tile_picture_1: "<picture><img class=\"tile-photo\" src=\"https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA-640.webp\" srcset=\"https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA-320.webp 320w, https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA-640.webp 640w, https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA-1200.webp 1200w\" sizes=\"(min-width: 64rem) 24rem, (min-width: 40rem) 45vw, 92vw\" width=\"1200\" height=\"742\" alt=\"\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\" /></picture>"
+tile_picture_2: "<picture><img class=\"tile-photo\" src=\"https://cloudcdn.pro/stocks/images/kirill-sh-eVWWr6nmDf8-unsplash-640.webp\" srcset=\"https://cloudcdn.pro/stocks/images/kirill-sh-eVWWr6nmDf8-unsplash-320.webp 320w, https://cloudcdn.pro/stocks/images/kirill-sh-eVWWr6nmDf8-unsplash-640.webp 640w, https://cloudcdn.pro/stocks/images/kirill-sh-eVWWr6nmDf8-unsplash-1200.webp 1200w\" sizes=\"(min-width: 64rem) 24rem, (min-width: 40rem) 45vw, 92vw\" width=\"1200\" height=\"803\" alt=\"\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\" /></picture>"
+tile_picture_3: "<picture><img class=\"tile-photo\" src=\"https://cloudcdn.pro/stocks/images/getty-images-uEGPW7Q6Uhc-640.webp\" srcset=\"https://cloudcdn.pro/stocks/images/getty-images-uEGPW7Q6Uhc-320.webp 320w, https://cloudcdn.pro/stocks/images/getty-images-uEGPW7Q6Uhc-640.webp 640w, https://cloudcdn.pro/stocks/images/getty-images-uEGPW7Q6Uhc-1200.webp 1200w\" sizes=\"(min-width: 64rem) 24rem, (min-width: 40rem) 45vw, 92vw\" width=\"1200\" height=\"675\" alt=\"\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\" /></picture>"
+feature_picture: "<picture><img class=\"feature-photo\" src=\"https://cloudcdn.pro/stocks/images/inside-1499607-640.webp\" srcset=\"https://cloudcdn.pro/stocks/images/inside-1499607-320.webp 320w, https://cloudcdn.pro/stocks/images/inside-1499607-640.webp 640w, https://cloudcdn.pro/stocks/images/inside-1499607-1200.webp 1200w\" sizes=\"(min-width: 64rem) 36rem, 92vw\" width=\"1200\" height=\"742\" alt=\"\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\" /></picture>"
+briefing_picture: "<picture><img class=\"briefing-photo\" src=\"https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-640.webp\" srcset=\"https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-320.webp 320w, https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-640.webp 640w, https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-1200.webp 1200w\" sizes=\"(min-width: 64rem) 28rem, 92vw\" width=\"1200\" height=\"742\" alt=\"\" aria-hidden=\"true\" loading=\"lazy\" decoding=\"async\" /></picture>"
+install_command: "pip install remit"
+cli_name: "remit"
+package_name: "remit"
+module_name: "remit"
+mt101_package: "remit-loader-mt101"
+xlsx_package: "remit-loader-xlsx"
+specimen_bic: "EXMPDEFFXXX"
+proof_strip: |
+  <ul class="spec-line proof-strip"><li>Open source</li><li>Signed releases</li><li>Published SBOM</li><li>Runs offline</li></ul>
+  <p class="spec-line">Using it? <a href="/contact/">Tell us how you use it</a>.</p>
+proof_grid: |
+  <div class="proof-item" data-reveal><dt><strong>Sample scenarios</strong> <span>Each passing the official ISO 20022 XSD</span></dt><dd>12</dd></div>
+  <div class="proof-item" data-reveal><dt><strong>Countries</strong> <span>Covered by those scenarios</span></dt><dd>8</dd></div>
+  <div class="proof-item" data-reveal><dt><strong>Message editions</strong> <span>Specified field by field</span></dt><dd>4</dd></div>
+  <div class="proof-item" data-reveal><dt><strong>Input formats</strong> <span>Read without rekeying</span></dt><dd>6</dd></div>
+sdk_tile: "<article class=\"tile\" data-reveal><p class=\"tile-eyebrow\">Other languages</p><h3>Client SDKs</h3><p>Thin clients for the REST API, with one method surface in every language. Each runs the same conformance kit against a live server in CI.</p><a class=\"text-link\" href=\"/developers/\">Developer guide</a></article>"
+spec_strip: |
+  <div><dt>Website accessibility target</dt><dd>WCAG 2.2 AAA</dd></div>
+  <div><dt>Payment-data processing</dt><dd>Local only</dd></div>
+  <div><dt>Deployment</dt><dd>Self-hosted</dd></div>
+  <div><dt>Sample content licence</dt><dd>MIT</dd></div>
 ---
 
 ## The deadlines are data deadlines
 
-The ISO 20022 cutover is done: MT–MX coexistence on Swift ended on 22 November 2025, and more than 98% of payment instructions now travel as ISO 20022 ([Swift](https://www.swift.com/news-events/news/swift-accepts-community-request-extend-structured-address-migration-iso-20022-payment-messages)). What remains is data quality. Swift deferred its November 2026 rule against fully unstructured postal addresses in CBPR+ payments and will set a new date by December 2026; the requirement itself stands.
+Most payment networks now carry ISO 20022 messages end to end. What remains is data quality: structured postal addresses, clean party identifiers and control totals that add up before a file leaves your systems.
 
-Pain001 ships both requirements today: structured and hybrid address elements in generated XML, and one-command MT101 conversion to `pain.001` version 9.
+This paragraph is the page body of `content/index.md`. Replace it with your own briefing; the layout renders it beside the further-reading links.

@@ -1,88 +1,72 @@
 ---
-author: "contact@pain001.com (Sebastien Rousseau)"
-banner_alt: "The French edition of pain001.com, translated at build time from the site's tables; this theme demo ships English pages only."
-banner_height: 500
-banner_width: 1200
-banner: "https://pain001.com/og/pain001-card.jpg"
-cdn: "https://pain001.com"
-changefreq: weekly
-charset: utf-8
-cname: pain001.com
-copyright: "© 2023 - 2026 Sebastien Rousseau. Dual Apache-2.0 / MIT."
-date: "2026-07-26T08:00:00+00:00"
-description: "The French edition of pain001.com, translated at build time from the site's tables; this theme demo ships English pages only."
-download: "https://pypi.org/project/pain001/"
-format-detection: telephone=no
-hreflang: en
-icon: "img/pain001.svg"
-id: "https://example.com/pain001/fr/"
-image_alt: "The French edition of pain001.com, translated at build time from the site's tables; this theme demo ships English pages only."
-image_height: 120
-image_width: 120
-image: "https://pain001.com/img/pain001.svg"
-keywords: "pain001, fr, ISO 20022"
-language: en-GB
-layout: page
-locale: en_GB
-logo_alt: "Pain001 Logo"
-logo_height: 36
-logo_width: 36
-logo: "https://pain001.com/img/pain001.svg"
-menu: active
-name: Pain001
-permalink: "https://example.com/pain001/fr/"
-rating: general
-referrer: no-referrer
-revisit-after: "7 days"
+title: "Français"
+description: "Sample landing page for the French edition of a site built with the Remit theme."
+layout: "page"
+date: "2026-01-15T08:00:00+00:00"
+author: "SSG Theme Suite"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+name: "Remit"
+short_name: "remit"
+keywords: "fr, ISO 20022, sample"
+url: "https://example.com/fr/"
+permalink: "https://example.com/fr/"
+id: "https://example.com/fr/"
+banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+banner_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+banner_width: "1200"
+banner_height: "742"
+image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_card: "summary_large_image"
+twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+twitter_image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_title: "Français"
+twitter_description: "Sample landing page for the French edition of a site built with the Remit theme."
+twitter_url: "https://example.com/fr/"
+changefreq: "weekly"
+charset: "utf-8"
 robots: "index, follow"
-short_name: pain001
-subtitle: "The French edition of pain001.com, translated at build time from the site's tables; this theme demo ships English pages only."
 theme_color: "#0b0e14"
-title: "Pain001 in French: Live on pain001.com"
-url: "https://example.com/pain001/fr/"
-viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-atom_link: "https://pain001.com/fr/rss.xml"
-category: Technology
-docs: "https://validator.w3.org/feed/docs/rss2.html"
-generator: "Static Site Generator (SSG) (version 0.0.77)"
-item_description: "The French edition of pain001.com, translated at build time from the site's tables; this theme demo ships English pages only."
-item_guid: "https://pain001.com/fr/rss.xml"
-item_link: "https://pain001.com/fr/rss.xml"
-item_pub_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-item_title: "Pain001 in French: Live on pain001.com"
-last_build_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-managing_editor: "contact@pain001.com (Sebastien Rousseau)"
-pub_date: "Sun, 26 Jul 2026 08:00:00 +0000"
-ttl: 60
-type: website
-webmaster: contact@pain001.com
-apple_mobile_web_app_orientations: portrait
-apple_touch_icon_sizes: 192x192
-apple-mobile-web-app-capable: yes
-apple-mobile-web-app-status-bar-inset: black
-apple-mobile-web-app-status-bar-style: black-translucent
-apple-mobile-web-app-title: "Pain001 in French: Live on pain001.com"
-apple-touch-fullscreen: yes
-msapplication-navbutton-color: "rgb(2, 132, 199)"
-twitter_card: summary_large_image
-twitter_creator: "@wwdseb"
-twitter_description: "The French edition of pain001.com, translated at build time from the site's tables; this theme demo ships English pages only."
-twitter_image: "https://pain001.com/og/pain001-card.jpg"
-twitter_image_alt: "Pain001 Logo"
-twitter_site: "@wwdseb"
-twitter_title: "Pain001 in French: Live on pain001.com"
-twitter_url: "https://pain001.com/fr/"
-author_website: "https://sebastienrousseau.com"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
-thanks: "Thank you for using Pain001 Suite!"
-site_last_updated: 2026-07-26
-site_standards: "ISO 20022, WCAG 2.2 AAA, SWIFT CBPR+, W3C HTML5, CSS3, RSS, Atom, JSON-LD"
-site_components: "Pain001 Core, pain001-mcp, pain001-lsp, loader-mt101, loader-xlsx"
-site_software: "Static Site Generator (SSG), Python 3.12, Rust, FastMCP, PyGLS"
-eyebrow: "Languages"
-excerpt: "The French edition of pain001.com, translated at build time from the site's tables; this theme demo ships English pages only."
-last_reviewed: "2026-07-26"
+type: "website"
+category: "Technology"
+managing_editor: "hello@example.com (SSG Theme Suite)"
+webmaster: "hello@example.com"
+item_title: "Français"
+item_description: "Sample landing page for the French edition of a site built with the Remit theme."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+eyebrow: "Language"
+subtitle: "A sample page for the French edition. The body below is written in French."
+excerpt: "Sample landing page for the French edition of a site built with the Remit theme."
+last_reviewed: "2026-01-15"
+news_publication_date: "2026-01-15"
+brand_name: "Remit"
+brand_url: "https://example.com/"
+og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+storage_prefix: "remit"
+form_origin: "https://example.com"
+mcp_name: "remit-mcp"
+mcp_url: "/mcp-server/"
+lsp_name: "remit-lsp"
+lsp_url: "/lsp-server/"
+mt101_url: "/loader-mt101/"
+xlsx_url: "/loader-xlsx/"
+footer_note: "Example Co. Sample content under the MIT licence: replace it with your own."
 ---
 
-pain001.com publishes a French edition of its home page and guides. The site builds it from translation tables after the English pages, so this theme demo, which carries the English pages only, does not include it: read it on [pain001.com](https://pain001.com/fr/).
+<div lang="fr">
+
+## Édition française
+
+Cette page est un exemple de page d'accueil pour une édition traduite. Un site qui utilise ce thème peut générer ses autres langues au moment de la construction, à partir de ses propres tables de traduction.
+
+Remplacez ce texte par votre propre contenu en français, ou supprimez le lien du sélecteur de langue si votre site n'est publié qu'en une seule langue.
+
+[Retour à l'accueil](/) · [Toutes les langues](/languages/)
+
+</div>

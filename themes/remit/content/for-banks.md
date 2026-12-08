@@ -1,146 +1,89 @@
 ---
-author: "contact@pain001.com (Sebastien Rousseau)"
-banner_alt: "Free, open source and run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one download."
-banner_height: 500
-banner_width: 1200
-banner: "https://pain001.com/og/pain001-card.jpg"
-cdn: "https://pain001.com"
-changefreq: "monthly"
-charset: utf-8
-cname: pain001.com
-copyright: "© 2023 - 2026 Sebastien Rousseau. Dual Apache-2.0 / MIT."
-date: "2026-11-10T08:00:00+00:00"
-description: "Free, open source and run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one download."
-download: "https://pypi.org/project/pain001/"
-format-detection: telephone=no
-hreflang: en
-icon: "img/pain001.svg"
-id: "https://example.com/pain001/for-banks/"
-image_alt: "Free, open source and run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one download."
-image_height: 120
-image_width: 120
-image: "https://pain001.com/img/pain001.svg"
-keywords: "pain001 bank review, ISO 20022 evidence pack, open source payment validation due diligence, DORA ICT third-party evidence, SBOM, SLSA provenance, bank usage guideline profile"
-language: en-GB
-headline: "Everything your review needs, without a sales call"
+title: "Remit for banks: what your review needs"
+description: "Sample evidence page for a bank's risk, security and procurement review."
 layout: "for-banks"
-locale: en_GB
-logo_alt: "Pain001 Logo"
-logo_height: 36
-logo_width: 36
-logo: "https://pain001.com/img/pain001.svg"
-menu: active
-name: Pain001
-permalink: "https://example.com/pain001/for-banks/"
-rating: general
-referrer: no-referrer
-revisit-after: "7 days"
+date: "2026-01-15T08:00:00+00:00"
+author: "SSG Theme Suite"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+name: "Remit"
+short_name: "remit"
+keywords: "ISO 20022, pain.001, payment initiation, sample"
+url: "https://example.com/for-banks/"
+permalink: "https://example.com/for-banks/"
+id: "https://example.com/for-banks/"
+banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+banner_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+banner_width: "1200"
+banner_height: "742"
+image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_card: "summary_large_image"
+twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+twitter_image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_title: "Remit for banks: what your review needs"
+twitter_description: "Sample evidence page for a bank's risk, security and procurement review."
+twitter_url: "https://example.com/for-banks/"
+changefreq: "weekly"
+charset: "utf-8"
 robots: "index, follow"
-short_name: pain001
-subtitle: "Free, open source and run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one download."
 theme_color: "#0b0e14"
-title: "Pain001 for banks: what your review needs, without a sales call"
-url: "https://example.com/pain001/for-banks/"
-viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
-atom_link: "https://pain001.com/for-banks/"
-category: Technology
-docs: "https://validator.w3.org/feed/docs/rss2.html"
-generator: "Static Site Generator (SSG) (version 0.0.77)"
-item_description: "Free, open source and run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one download."
-item_guid: "https://pain001.com/for-banks/"
-item_link: "https://pain001.com/for-banks/"
-item_pub_date: "Tue, 10 Nov 2026 08:00:00 +0000"
-item_title: "Pain001 for banks: what your review needs, without a sales call"
-last_build_date: "Tue, 10 Nov 2026 08:00:00 +0000"
-managing_editor: "contact@pain001.com (Sebastien Rousseau)"
-pub_date: "Tue, 10 Nov 2026 08:00:00 +0000"
-ttl: 60
-type: website
-webmaster: contact@pain001.com
-apple_mobile_web_app_orientations: portrait
-apple_touch_icon_sizes: 192x192
-apple-mobile-web-app-capable: yes
-apple-mobile-web-app-status-bar-inset: black
-apple-mobile-web-app-status-bar-style: black-translucent
-apple-mobile-web-app-title: "Pain001 for banks: what your review needs, without a sales call"
-apple-touch-fullscreen: yes
-msapplication-navbutton-color: "rgb(2, 132, 199)"
-twitter_card: summary_large_image
-twitter_creator: "@wwdseb"
-twitter_description: "Free, open source and run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one download."
-twitter_image: "https://pain001.com/og/pain001-card.jpg"
-twitter_image_alt: "Pain001 Logo"
-twitter_site: "@wwdseb"
-twitter_title: "Pain001 for banks: what your review needs, without a sales call"
-twitter_url: "https://pain001.com/for-banks/"
-author_website: "https://sebastienrousseau.com"
-author_twitter: "@wwdseb"
-author_location: "London, UK"
-thanks: "Thank you for using Pain001 Suite!"
-site_last_updated: 2026-07-26
-site_standards: "ISO 20022, WCAG 2.2 AAA, SWIFT CBPR+, W3C HTML5, CSS3, RSS, Atom, JSON-LD"
-site_components: "Pain001 Core, pain001-mcp, pain001-lsp, loader-mt101, loader-xlsx"
-site_software: "Static Site Generator (SSG), Python 3.12, Rust, FastMCP, PyGLS"
+type: "website"
+category: "Technology"
+managing_editor: "hello@example.com (SSG Theme Suite)"
+webmaster: "hello@example.com"
+item_title: "Remit for banks: what your review needs"
+item_description: "Sample evidence page for a bank's risk, security and procurement review."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "For banks"
-excerpt: "Free, open source and run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one download."
-last_reviewed: "2026-11-10"
-
+subtitle: "Run entirely on your own infrastructure. The evidence your risk, security and procurement teams ask for, in one place."
+excerpt: "Sample evidence page for a bank's risk, security and procurement review."
+last_reviewed: "2026-01-15"
+news_publication_date: "2026-01-15"
+brand_name: "Remit"
+brand_url: "https://example.com/"
+og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+storage_prefix: "remit"
+form_origin: "https://example.com"
+mcp_name: "remit-mcp"
+mcp_url: "/mcp-server/"
+lsp_name: "remit-lsp"
+lsp_url: "/lsp-server/"
+mt101_url: "/loader-mt101/"
+xlsx_url: "/loader-xlsx/"
+footer_note: "Example Co. Sample content under the MIT licence: replace it with your own."
+headline: "Everything your review needs, without a sales call"
+fetch_command: |
+  curl -LO https://example.com/releases/latest/site.tar.gz \
+    -LO https://example.com/releases/latest/SHA256SUMS
+provenance_command: |
+  cosign verify-blob-attestation site.tar.gz \
+    --bundle site.tar.gz.sigstore.json
+releases_url: "https://example.com/releases/"
+attestations_url: "https://example.com/releases/attestations/"
+scorecard_url: "https://example.com/security/"
+scorecard_note: "Scored continuously; static analysis and dependency updates run on every change."
 ---
-
-Pain001 is free open-source software, dual-licensed Apache-2.0 or MIT, maintained in a personal capacity. There is no paid tier, no sales team and no one to call: everything a bank's review needs is published, so the review can be done without talking to anyone.
 
 ## What the evidence pack holds
 
-One ZIP, rebuilt with every release, with no form in front of it:
-
-- the CycloneDX SBOM of the release;
-- SLSA build provenance and the Sigstore attestation, with step-by-step verification commands;
-- the signed tag and SHA256SUMS of every release file;
-- the OpenSSF Scorecard result;
-- security.txt and the vulnerability disclosure policy;
-- a data-handling statement: no network calls, no telemetry, no hosted service;
-- a DORA ICT third-party evidence map, from each question to the artefact that answers it, with no claim of compliance;
-- a licence summary (Apache-2.0 or MIT);
-- a pre-filled security questionnaire, CAIQ-lite style, as a spreadsheet;
-- the support and maintenance policy below;
-- the accessibility statement.
-
-## Free resources for your team
-
-| Resource | What it gives you |
-| :--- | :--- |
-| [Maintenance policy](#maintenance-policy) | Fixes, including security fixes, ship in the next release. There is no long-term-support line at present. |
-| [Build your own bank profile](/docs/bank-profiles/) | A step-by-step guide and tooling (template, validator, examples), so your team turns the bank's usage guideline into a validated profile in-house, with the data never leaving your network. Public, non-confidential profiles may be contributed to the repository. |
-| [Open integration recipes](/documentation/) | ERP or TMS CSV export to `pain.001` mapping, batch and API pipeline patterns, `pain.002` handling, and camt.052, camt.053 and camt.054 reconciliation through `pain001[camt]`. Contributions welcome. |
+- The bill of materials for the release.
+- The checksums and signatures of every file.
+- The data-handling notes and the maintenance policy below.
 
 ## Maintenance policy
 
-- Fixes, including security fixes, ship in the next release and arrive by upgrading. There is no long-term-support line at present.
-- Security reports are acknowledged within 5 working days as a goal, not a guarantee.
-- There is no SLA and no out-of-hours cover.
+Security reports are acknowledged within a stated number of working days, as a goal rather than a guarantee. Supported releases receive fixes; older ones are listed with their end dates.
 
 ## What this is not
 
-No hosted service, no telemetry, no paid tier, no SLA and no certification. Nothing on this page certifies Pain001 against any regulation, and none of it replaces your own assessment.
-
-## Need paid help?
-
-Pain001's licence lets any firm support it commercially. The project has no commercial partners and takes no fees or referrals.
-
-## Contact
-
-Report a vulnerability through [security.txt](/.well-known/security.txt). Ask everything else in [GitHub issues](https://github.com/sebastienrousseau/pain001/issues). The address contact@pain001.com is for confidential security matters only.
+It is not a certification and does not replace your own assessment.
 
 ## Questions a review asks
 
-**Will this be maintained in three years?**
-
-It has been maintained since 2023, with signed, reproducible releases under a permissive licence, a published maintenance policy and an open [governance model](/governance/). Anyone can fork it or support it.
-
-**What does support cost?**
-
-Nothing. There is no paid tier. The maintenance policy says what to expect, and the licence lets any firm offer commercial support independently.
-
-**Will my bank accept the file?**
-
-Pain001 checks the ISO 20022 schema and the scheme rulebook. Your bank's own rules are a third layer: [build a private profile with the guide](/docs/bank-profiles/) and validate against it before you send a test file to the bank.
+Use the table above as a starting point, and [contact the maintainers](/contact/) for anything it does not answer.
