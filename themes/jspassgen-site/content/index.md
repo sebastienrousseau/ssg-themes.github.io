@@ -47,7 +47,7 @@ sets out what it does and does not protect against.
 ## Can I use it in a browser?
 
 The jspassgen repository also publishes a web version at
-[doc.jspassgen.com](https://doc.jspassgen.com/).
+[docs.jspassgen.com](https://docs.jspassgen.com/).
 In code, the generators live in a core package that takes its random source
 as a parameter, and the repository ships a Web Crypto adapter for it; see
 the [API reference](/documentation/#the-core-package).

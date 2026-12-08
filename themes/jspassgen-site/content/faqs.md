@@ -58,7 +58,7 @@ decoy reveals a stolen password database. jspassgen generates the set; see
 ## Can I use it in a browser?
 
 Yes. A web version is published from the repository at
-[doc.jspassgen.com](https://doc.jspassgen.com/),
+[docs.jspassgen.com](https://docs.jspassgen.com/),
 and the core package runs with the repository's Web Crypto adapter.
 
 ## Is jspassgen a password manager?

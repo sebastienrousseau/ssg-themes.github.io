@@ -61,7 +61,7 @@ l'ensemble ; voir les [honeywords](/features/#honeywords).
 ## Puis-je l'utiliser dans un navigateur ?
 
 Oui. Une version web est publiée depuis le dépôt sur
-[doc.jspassgen.com](https://doc.jspassgen.com/),
+[docs.jspassgen.com](https://docs.jspassgen.com/),
 et le paquet core fonctionne avec l'adaptateur Web Crypto du dépôt.
 
 ## jspassgen est-il un gestionnaire de mots de passe ?

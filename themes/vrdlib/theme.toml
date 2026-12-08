@@ -22,6 +22,7 @@ transfer_budget_kb = 1024
 allowed_origins = [
   "vrdlib.com",             # canonical host in JSON-LD and samples
   "formspree.io",           # contact form action
+  "cloudcdn.pro",           # logo and favicon the site serves (img-src)
   "sebastienrousseau.com",  # author and copyright link (AGENTS.md 7.1.2)
 ]
 

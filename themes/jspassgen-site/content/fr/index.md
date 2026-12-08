@@ -48,7 +48,7 @@ expose ce contre quoi il protège et ne protège pas.
 ## Puis-je l'utiliser dans un navigateur ?
 
 Le dépôt jspassgen publie aussi une version web sur
-[doc.jspassgen.com](https://doc.jspassgen.com/).
+[docs.jspassgen.com](https://docs.jspassgen.com/).
 Dans le code, les générateurs résident dans un paquet core qui reçoit sa
 source d'aléa en paramètre, et le dépôt fournit pour lui un adaptateur Web
 Crypto ; voir la [référence de l'API](/documentation/#the-core-package).
