@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: cinquante thèmes contrôlés pour Static Site Generator"
-description: "Cinquante thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless"
+title: "SSG Themes: cinquante et un thèmes contrôlés pour Static Site Generator"
+description: "Cinquante et un thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Cinquante thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Cinquante thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "Cinquante et un thèmes. Une architecture. Chaque promesse vérifiée."
+lead: "Cinquante et un thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -1052,6 +1052,26 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../keyless/images/card.webp" srcset="../keyless/images/card.webp 640w, ../keyless/images/tn.webp 900w, ../keyless/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Keyless." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="arena">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Arena</h3>
+          <p class="tile-subhead">Pour un club de sport ou de remise en forme. Une page d’accueil partagée entre texte et photographie, un bandeau de références, des cartes de programmes, un plan d’entraînement en quatre phases, les fiches des entraîneurs, des questions et une page de contact, chaque nom, numéro, lien et photographie venant de l’en-tête des pages.</p>
+          <p class="tile-callout">5 gabarits · Accueil, page de contenu, page de contact, 404, gabarit de base</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="../arena/" aria-label="Voir la démo : Arena">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/arena.zip" aria-label="Télécharger .zip : Arena" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/arena.tar.gz" aria-label="Télécharger .tar.gz : Arena" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="../arena/images/card.webp" srcset="../arena/images/card.webp 640w, ../arena/images/tn.webp 900w, ../arena/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Arena." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

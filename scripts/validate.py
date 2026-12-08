@@ -45,7 +45,7 @@ THEMES = (
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless",
+    "scaffold", "almanac", "document", "keyless", "arena",
 )
 
 REQUIRED_FILES = (
@@ -136,7 +136,7 @@ ANONYMOUS_THEMES = (
     "enclave", "remit", "journal", "profile", "entropy", "relay",
     "statement", "launch", "digest", "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless",
+    "scaffold", "almanac", "document", "keyless", "arena",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -147,6 +147,7 @@ BRAND_NAMES = (
     "frontmatter-gen", "frontmatter gen", "satellion", "open-sans",
     "l90s", "noyalib", "nucleusflow", "nucleus flow", "oxml",
     "wiserone", "wiser one",
+    "whitecollarboxing", "white collar boxing", "anchor hall",
 )
 # Brand names too short to match inside other text: these fail only as
 # whole words, so "uon" is caught in "uon.me" or "uon-exec" but not in

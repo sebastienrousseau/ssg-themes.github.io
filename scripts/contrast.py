@@ -144,7 +144,7 @@ THEMES = (
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless",
+    "scaffold", "almanac", "document", "keyless", "arena",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
@@ -251,6 +251,24 @@ EXTRA_PAIRS = {
         ("--hero-button-bg", "--hero-bg", UI_NONTEXT, "hero primary button against navy"),
         ("--accent-hover", "--bg", AAA_TEXT, "hovered link on ground"),
         ("--accent-ink", "--accent-hover", AAA_TEXT, "button label on hovered accent"),
+    ],
+    # arena: the top bar, home hero, closing band and footer stay dark
+    # in both modes and carry their own `--band-*` inks.
+    "arena": [
+        ("--band-ink", "--band", AAA_TEXT, "band text on band"),
+        ("--band-ink-soft", "--band", AAA_TEXT, "band secondary text on band"),
+        ("--band-ink", "--band-raised", AAA_TEXT, "band text on raised band"),
+        ("--band-ink-soft", "--band-raised", AAA_TEXT, "band secondary text on raised band"),
+        ("--band-accent", "--band", AAA_TEXT, "band accent text on band"),
+        ("--band-accent", "--band-raised", AAA_TEXT, "band accent text on raised band"),
+        ("--band-accent-ink", "--band-accent", AAA_TEXT, "band button label"),
+        ("--band-accent-ink", "--band-accent-hover", AAA_TEXT, "hovered band button label"),
+        ("--band-line", "--band", UI_NONTEXT, "band border against band"),
+        ("--band-line", "--band-raised", UI_NONTEXT, "band border against raised band"),
+        ("--band-accent", "--band", UI_NONTEXT, "band focus ring against band"),
+        ("--ink", "--surface-soft", AAA_TEXT, "body text on soft surface"),
+        ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
+        ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
     ],
     "prism": [
         ("--hero-ink", "--hero-bg", AAA_TEXT, "masthead text on navy"),

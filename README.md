@@ -42,7 +42,7 @@
 
 ## Themes
 
-Fifty themes ship in this repository. Every one is held to the same
+Fifty-one themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -97,6 +97,7 @@ requests.
 | [Almanac](themes/almanac/) | Publication | Daily-content archive theme: one entry a day set large in a serif on an opaque paper card over a full-screen photograph, a dated page for every day, an archive grouped by theme and quiet prose pages, on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, icon, link and photograph comes from front matter. English only. |
 | [Document](themes/document/) | Documentation | Document-format library theme with a playground: a language menu, a hero home page with code tabs and a comparison table, docs pages with a sidebar, contents and pager, an in-browser playground page and a 404, in English and French. Every brand string comes from front matter. |
 | [Keyless](themes/keyless/) | Developer Tools | A product site for a passwordless security tool: a fixed top bar, a hero with the mark and the brand word, bento feature cards, linked deep-dive cards, an FAQ of disclosure items, a download call to action, a guide page and a 404, with one bright accent on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, mark and link comes from front matter. English only. |
+| [Arena](themes/arena/) | Marketing | Sports and fitness training club theme: a top bar with the address and direct lines, a split hero with a photograph beside the copy, a credentials strip, programme cards, a four-phase training plan, coach cards, questions and an enquiry page, on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, link, number and photograph comes from front matter. English only. |
 | [Profile](themes/profile/) | Publication | Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD. |
 
 Each links to its own README for installation and layout details.
@@ -126,7 +127,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 50 themes into public/
+# Build the gallery and all 51 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

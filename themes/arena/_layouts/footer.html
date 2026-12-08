@@ -1,0 +1,55 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The footer: the club's mark and a short description, then up to three
+     link columns (`footer_N_title`, `footer_N_M_label`, `footer_N_M_url`).
+     A column whose title is empty is dropped, and so is an empty link. -->
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <a class="footer-brand" href="/">
+        {{#if logo}}<img class="brand-mark" src="{{logo}}" alt="{{name}}" width="32" height="32" />
+        <span aria-hidden="true">{{name}}</span>{{else}}<span>{{name}}</span>{{/if}}
+      </a>
+      <p>{{footer_about}}</p>
+      <p class="fine-print">&copy; {{copyright_year}} <a href="{{owner_url}}" rel="author">{{owner}}</a>. {{legal_note}}</p>
+    </div>
+    {{#if footer_1_title}}
+    <div>
+      <h2>{{footer_1_title}}</h2>
+      <ul>
+        {{#if footer_1_1_label}}<li><a href="{{footer_1_1_url}}">{{footer_1_1_label}}</a></li>{{/if}}
+        {{#if footer_1_2_label}}<li><a href="{{footer_1_2_url}}">{{footer_1_2_label}}</a></li>{{/if}}
+        {{#if footer_1_3_label}}<li><a href="{{footer_1_3_url}}">{{footer_1_3_label}}</a></li>{{/if}}
+        {{#if footer_1_4_label}}<li><a href="{{footer_1_4_url}}">{{footer_1_4_label}}</a></li>{{/if}}
+        {{#if footer_1_5_label}}<li><a href="{{footer_1_5_url}}">{{footer_1_5_label}}</a></li>{{/if}}
+      </ul>
+    </div>
+    {{/if}}
+    {{#if footer_2_title}}
+    <div>
+      <h2>{{footer_2_title}}</h2>
+      <ul>
+        {{#if footer_2_1_label}}<li><a href="{{footer_2_1_url}}">{{footer_2_1_label}}</a></li>{{/if}}
+        {{#if footer_2_2_label}}<li><a href="{{footer_2_2_url}}">{{footer_2_2_label}}</a></li>{{/if}}
+        {{#if footer_2_3_label}}<li><a href="{{footer_2_3_url}}">{{footer_2_3_label}}</a></li>{{/if}}
+        {{#if footer_2_4_label}}<li><a href="{{footer_2_4_url}}">{{footer_2_4_label}}</a></li>{{/if}}
+        {{#if footer_2_5_label}}<li><a href="{{footer_2_5_url}}">{{footer_2_5_label}}</a></li>{{/if}}
+      </ul>
+    </div>
+    {{/if}}
+    {{#if footer_3_title}}
+    <div>
+      <h2>{{footer_3_title}}</h2>
+      <ul>
+        {{#if footer_3_1_label}}<li><a href="{{footer_3_1_url}}">{{footer_3_1_label}}</a></li>{{/if}}
+        {{#if footer_3_2_label}}<li><a href="{{footer_3_2_url}}">{{footer_3_2_label}}</a></li>{{/if}}
+        {{#if footer_3_3_label}}<li><a href="{{footer_3_3_url}}">{{footer_3_3_label}}</a></li>{{/if}}
+        {{#if footer_3_4_label}}<li><a href="{{footer_3_4_url}}">{{footer_3_4_label}}</a></li>{{/if}}
+        {{#if footer_3_5_label}}<li><a href="{{footer_3_5_url}}">{{footer_3_5_label}}</a></li>{{/if}}
+      </ul>
+    </div>
+    {{/if}}
+  </div>
+  <div class="wrap footer-base">
+    <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+  </div>
+</footer>

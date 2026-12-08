@@ -1,0 +1,21 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<article class="page-shell">
+  <div class="wrap page-grid">
+    <header class="page-header">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol>
+          <li><a href="/">Home</a></li>
+          <li class="sep" aria-hidden="true">/</li>
+          <li aria-current="page">{{crumb}}</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1>{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+    </header>
+    <div class="prose">{{!content}}</div>
+  </div>
+</article>
+{{/block}}

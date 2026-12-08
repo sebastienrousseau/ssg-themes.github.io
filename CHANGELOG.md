@@ -120,6 +120,15 @@ step by 0.0.1 per release. The full notes for each release live in
   AAA. The layouts are anonymous: the name, mark, links, product facts
   and copyright holder are front matter, and the image host is one key.
   The sample is a generic tool at example.com. English only.
+- Arena: a sports and fitness training club, from the production
+  layouts of a live site. One shell with header and footer partials,
+  the gallery's three-state colour mode control and token vocabulary,
+  and light, dark and Display P3 tokens gated at AAA. The hero sets
+  its photograph beside the copy, and every band is one flat colour,
+  so no text is laid on an image or a gradient. The theme is
+  anonymous: every name, telephone line, coach, link and photograph
+  comes from front matter, and the nine sample pages are generic and
+  MIT. English only.
 
 ### Changed
 

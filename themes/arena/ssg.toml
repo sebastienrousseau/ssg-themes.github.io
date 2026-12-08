@@ -1,0 +1,21 @@
+# Sample configuration for the Arena theme. base_url is overridden by the
+# gallery build. Paths are relative to the directory ssg runs from.
+site_name = "Your club"
+site_title = "Your club: boxing and fitness training for every level"
+site_description = "Coached boxing and fitness classes, one-to-one sessions and a twelve-week programme for your first bout."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/arena/content"
+template_dir = "themes/arena/_layouts"
+output_dir = "public/arena"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]
