@@ -7,7 +7,6 @@
   'use strict';
 
   var root = document.documentElement;
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   /* Three states: "system" is the absence of `data-theme` and of the
      stored value, which is what theme-init.js expects. */
