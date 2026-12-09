@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: thirty-four gated themes for Static Site Generator"
-description: "Thirty-four distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, jspassgen, kairo, kaishi, kinetic, lucid, noir, passmcp, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, sebastienrousseau, corrallib, jspassgen-site, audioanalyser, kyberlib, rustlogs, vrdlib, crypto-service, pain001"
+title: "SSG Themes: fifty-seven gated themes for Static Site Generator"
+description: "Fifty-seven distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Thirty-four themes. One architecture. Every claim gated."
-lead: "Thirty-four themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Fifty-seven themes. One architecture. Every claim gated."
+lead: "Fifty-seven themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -475,43 +475,43 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="passmcp">
+    <article class="tile-wrapper theme-dark" data-tile-id="relay">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>passmcp</h3>
-          <p class="tile-subhead">Protocol diagnostics. A verdict-first readout, severity ledger and request-level evidence for local verification tools.</p>
+          <h3>Relay</h3>
+          <p class="tile-subhead">MCP server and connector theme: a verdict-first readout, severity ledgers and request-level evidence for verification tools.</p>
           <p class="tile-callout">4 layouts · Scanners, protocol tools, engineering reports</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="passmcp/" aria-label="View demo: passmcp">View demo</a>
-          <a class="button button-secondary" href="downloads/passmcp.zip" aria-label="Download .zip: passmcp" download>.zip</a>
-          <a class="button button-secondary" href="downloads/passmcp.tar.gz" aria-label="Download .tar.gz: passmcp" download>.tar.gz</a>
+          <a class="button" href="relay/" aria-label="View demo: Relay">View demo</a>
+          <a class="button button-secondary" href="downloads/relay.zip" aria-label="Download .zip: Relay" download>.zip</a>
+          <a class="button button-secondary" href="downloads/relay.tar.gz" aria-label="Download .tar.gz: Relay" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="passmcp/images/card.webp" srcset="passmcp/images/card.webp 640w, passmcp/images/tn.webp 900w, passmcp/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the passmcp theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="relay/images/card.webp" srcset="relay/images/card.webp 640w, relay/images/tn.webp 900w, relay/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Relay theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="jspassgen">
+    <article class="tile-wrapper theme-dark" data-tile-id="passphrase">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>jspassgen</h3>
-          <p class="tile-subhead">Cryptographic password generator. Quantum-resistant entropy estimators, offline Diceware tables, and interactive configuration consoles.</p>
+          <h3>Passphrase</h3>
+          <p class="tile-subhead">Password-generator app theme: entropy estimators, offline Diceware tables and interactive configuration consoles.</p>
           <p class="tile-callout">4 layouts · Password utilities, security tools, audit reports</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="jspassgen/" aria-label="View demo: jspassgen">View demo</a>
-          <a class="button button-secondary" href="downloads/jspassgen.zip" aria-label="Download .zip: jspassgen" download>.zip</a>
-          <a class="button button-secondary" href="downloads/jspassgen.tar.gz" aria-label="Download .tar.gz: jspassgen" download>.tar.gz</a>
+          <a class="button" href="passphrase/" aria-label="View demo: Passphrase">View demo</a>
+          <a class="button button-secondary" href="downloads/passphrase.zip" aria-label="Download .zip: Passphrase" download>.zip</a>
+          <a class="button button-secondary" href="downloads/passphrase.tar.gz" aria-label="Download .tar.gz: Passphrase" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="jspassgen/images/card.webp" srcset="jspassgen/images/card.webp 640w, jspassgen/images/tn.webp 900w, jspassgen/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the jspassgen theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="passphrase/images/card.webp" srcset="passphrase/images/card.webp 640w, passphrase/images/tn.webp 900w, passphrase/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Passphrase theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -555,182 +555,643 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="sebastienrousseau">
+    <article class="tile-wrapper theme-dark" data-tile-id="profile">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
-          <h3>Sebastienrousseau</h3>
-          <p class="tile-subhead">A live research site as a theme. Twelve editorial layouts, light and dark tokens, a hash-strict CSP and per-page JSON-LD graphs, extracted from sebastienrousseau.com and flattened back to it byte for byte.</p>
+          <h3>Profile</h3>
+          <p class="tile-subhead">Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD.</p>
           <p class="tile-callout">12 layouts · Research publishing, long-form articles, 34 locales</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="sebastienrousseau/" aria-label="View demo: Sebastienrousseau">View demo</a>
-          <a class="button button-secondary" href="downloads/sebastienrousseau.zip" aria-label="Download .zip: Sebastienrousseau" download>.zip</a>
-          <a class="button button-secondary" href="downloads/sebastienrousseau.tar.gz" aria-label="Download .tar.gz: Sebastienrousseau" download>.tar.gz</a>
+          <a class="button" href="profile/" aria-label="View demo: Profile">View demo</a>
+          <a class="button button-secondary" href="downloads/profile.zip" aria-label="Download .zip: Profile" download>.zip</a>
+          <a class="button button-secondary" href="downloads/profile.tar.gz" aria-label="Download .tar.gz: Profile" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="sebastienrousseau/images/card.webp" srcset="sebastienrousseau/images/card.webp 640w, sebastienrousseau/images/tn.webp 900w, sebastienrousseau/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Sebastienrousseau theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="profile/images/card.webp" srcset="profile/images/card.webp 640w, profile/images/tn.webp 900w, profile/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Profile theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="corrallib">
+    <article class="tile-wrapper theme-dark" data-tile-id="fleet">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>Corrallib</h3>
-          <p class="tile-subhead">A live product site as a theme. The corrallib.com layouts for an open-source CLI and MCP server, extracted from the site and kept byte for byte in step with it.</p>
+          <h3>Fleet</h3>
+          <p class="tile-subhead">Command-line tool theme for managing many repositories: a product home page and documentation-style content pages behind a sticky top bar, English and French.</p>
           <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="corrallib/" aria-label="View demo: Corrallib">View demo</a>
-          <a class="button button-secondary" href="downloads/corrallib.zip" aria-label="Download .zip: Corrallib" download>.zip</a>
-          <a class="button button-secondary" href="downloads/corrallib.tar.gz" aria-label="Download .tar.gz: Corrallib" download>.tar.gz</a>
+          <a class="button" href="fleet/" aria-label="View demo: Fleet">View demo</a>
+          <a class="button button-secondary" href="downloads/fleet.zip" aria-label="Download .zip: Fleet" download>.zip</a>
+          <a class="button button-secondary" href="downloads/fleet.tar.gz" aria-label="Download .tar.gz: Fleet" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="corrallib/images/card.webp" srcset="corrallib/images/card.webp 640w, corrallib/images/tn.webp 900w, corrallib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Corrallib theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="fleet/images/card.webp" srcset="fleet/images/card.webp 640w, fleet/images/tn.webp 900w, fleet/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Fleet theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="jspassgen-site">
+    <article class="tile-wrapper theme-dark" data-tile-id="keystone">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>jspassgen.com</h3>
-          <p class="tile-subhead">A live product site as a theme. The jspassgen.com layouts for a Node.js password and passphrase generator, extracted from the site and kept in step with it by a CI check.</p>
+          <h3>Keystone</h3>
+          <p class="tile-subhead">JavaScript library product theme: a product home page and documentation-style content pages behind a sticky top bar, English and French.</p>
           <p class="tile-callout">3 layouts · Product page, documentation pages, 404</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="jspassgen-site/" aria-label="View demo: jspassgen.com">View demo</a>
-          <a class="button button-secondary" href="downloads/jspassgen-site.zip" aria-label="Download .zip: jspassgen.com" download>.zip</a>
-          <a class="button button-secondary" href="downloads/jspassgen-site.tar.gz" aria-label="Download .tar.gz: jspassgen.com" download>.tar.gz</a>
+          <a class="button" href="keystone/" aria-label="View demo: Keystone">View demo</a>
+          <a class="button button-secondary" href="downloads/keystone.zip" aria-label="Download .zip: Keystone" download>.zip</a>
+          <a class="button button-secondary" href="downloads/keystone.tar.gz" aria-label="Download .tar.gz: Keystone" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="jspassgen-site/images/card.webp" srcset="jspassgen-site/images/card.webp 640w, jspassgen-site/images/tn.webp 900w, jspassgen-site/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the jspassgen.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="keystone/images/card.webp" srcset="keystone/images/card.webp 640w, keystone/images/tn.webp 900w, keystone/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Keystone theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="audioanalyser">
+    <article class="tile-wrapper theme-dark" data-tile-id="spectrum">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>audioanalyser.pro</h3>
-          <p class="tile-subhead">A live product site as a theme. The audioanalyser.pro layouts for a Python speech-to-text and text analysis tool, extracted from the site and kept in step with it by a CI check.</p>
+          <h3>Spectrum</h3>
+          <p class="tile-subhead">Audio and signal tool theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, AAA-gated tokens, English and French.</p>
           <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="audioanalyser/" aria-label="View demo: audioanalyser.pro">View demo</a>
-          <a class="button button-secondary" href="downloads/audioanalyser.zip" aria-label="Download .zip: audioanalyser.pro" download>.zip</a>
-          <a class="button button-secondary" href="downloads/audioanalyser.tar.gz" aria-label="Download .tar.gz: audioanalyser.pro" download>.tar.gz</a>
+          <a class="button" href="spectrum/" aria-label="View demo: Spectrum">View demo</a>
+          <a class="button button-secondary" href="downloads/spectrum.zip" aria-label="Download .zip: Spectrum" download>.zip</a>
+          <a class="button button-secondary" href="downloads/spectrum.tar.gz" aria-label="Download .tar.gz: Spectrum" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="audioanalyser/images/card.webp" srcset="audioanalyser/images/card.webp 640w, audioanalyser/images/tn.webp 900w, audioanalyser/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the audioanalyser.pro theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="spectrum/images/card.webp" srcset="spectrum/images/card.webp 640w, spectrum/images/tn.webp 900w, spectrum/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Spectrum theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="kyberlib">
+    <article class="tile-wrapper theme-dark" data-tile-id="enclave">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>kyberlib.com</h3>
-          <p class="tile-subhead">A live product site as a theme. The kyberlib.com layouts for a pure-Rust FIPS 203 ML-KEM library, extracted from the site and kept in step with it by a CI check.</p>
+          <h3>Enclave</h3>
+          <p class="tile-subhead">Cryptography library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French.</p>
           <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="kyberlib/" aria-label="View demo: kyberlib.com">View demo</a>
-          <a class="button button-secondary" href="downloads/kyberlib.zip" aria-label="Download .zip: kyberlib.com" download>.zip</a>
-          <a class="button button-secondary" href="downloads/kyberlib.tar.gz" aria-label="Download .tar.gz: kyberlib.com" download>.tar.gz</a>
+          <a class="button" href="enclave/" aria-label="View demo: Enclave">View demo</a>
+          <a class="button button-secondary" href="downloads/enclave.zip" aria-label="Download .zip: Enclave" download>.zip</a>
+          <a class="button button-secondary" href="downloads/enclave.tar.gz" aria-label="Download .tar.gz: Enclave" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="kyberlib/images/card.webp" srcset="kyberlib/images/card.webp 640w, kyberlib/images/tn.webp 900w, kyberlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the kyberlib.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="enclave/images/card.webp" srcset="enclave/images/card.webp 640w, enclave/images/tn.webp 900w, enclave/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Enclave theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="rustlogs">
+    <article class="tile-wrapper theme-dark" data-tile-id="journal">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>rustlogs.com</h3>
-          <p class="tile-subhead">A live product site as a theme. The rustlogs.com layouts for rlg, a structured logging library for Rust, extracted from the site and kept in step with it by a CI check.</p>
+          <h3>Journal</h3>
+          <p class="tile-subhead">Logging library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French.</p>
           <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="rustlogs/" aria-label="View demo: rustlogs.com">View demo</a>
-          <a class="button button-secondary" href="downloads/rustlogs.zip" aria-label="Download .zip: rustlogs.com" download>.zip</a>
-          <a class="button button-secondary" href="downloads/rustlogs.tar.gz" aria-label="Download .tar.gz: rustlogs.com" download>.tar.gz</a>
+          <a class="button" href="journal/" aria-label="View demo: Journal">View demo</a>
+          <a class="button button-secondary" href="downloads/journal.zip" aria-label="Download .zip: Journal" download>.zip</a>
+          <a class="button button-secondary" href="downloads/journal.tar.gz" aria-label="Download .tar.gz: Journal" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="rustlogs/images/card.webp" srcset="rustlogs/images/card.webp 640w, rustlogs/images/tn.webp 900w, rustlogs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the rustlogs.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="journal/images/card.webp" srcset="journal/images/card.webp 640w, journal/images/tn.webp 900w, journal/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Journal theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="vrdlib">
+    <article class="tile-wrapper theme-dark" data-tile-id="entropy">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>vrdlib.com</h3>
-          <p class="tile-subhead">A live product site as a theme. The vrdlib.com layouts for vrd, a random number generator library for Rust, extracted from the site and kept in step with it by a CI check.</p>
+          <h3>Entropy</h3>
+          <p class="tile-subhead">Random-number library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French.</p>
           <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="vrdlib/" aria-label="View demo: vrdlib.com">View demo</a>
-          <a class="button button-secondary" href="downloads/vrdlib.zip" aria-label="Download .zip: vrdlib.com" download>.zip</a>
-          <a class="button button-secondary" href="downloads/vrdlib.tar.gz" aria-label="Download .tar.gz: vrdlib.com" download>.tar.gz</a>
+          <a class="button" href="entropy/" aria-label="View demo: Entropy">View demo</a>
+          <a class="button button-secondary" href="downloads/entropy.zip" aria-label="Download .zip: Entropy" download>.zip</a>
+          <a class="button button-secondary" href="downloads/entropy.tar.gz" aria-label="Download .tar.gz: Entropy" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="vrdlib/images/card.webp" srcset="vrdlib/images/card.webp 640w, vrdlib/images/tn.webp 900w, vrdlib/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the vrdlib.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="entropy/images/card.webp" srcset="entropy/images/card.webp 640w, entropy/images/tn.webp 900w, entropy/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Entropy theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="crypto-service">
+    <article class="tile-wrapper theme-dark" data-tile-id="vault">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>crypto-service.co</h3>
-          <p class="tile-subhead">A live product site as a theme. The crypto-service.co layouts for Crypto Service Suite, a self-hosted post-quantum cryptography toolkit, on the PRISM design, extracted from the site and kept in step with it by a CI check. English only, as the site is.</p>
+          <h3>Vault</h3>
+          <p class="tile-subhead">Security-service theme on the PRISM design: mega-menu navigation, a product home page, white papers, comparison tables and SDK pages.</p>
           <p class="tile-callout">3 layouts · Product page, white papers and comparisons, mega-menu navigation</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="crypto-service/" aria-label="View demo: crypto-service.co">View demo</a>
-          <a class="button button-secondary" href="downloads/crypto-service.zip" aria-label="Download .zip: crypto-service.co" download>.zip</a>
-          <a class="button button-secondary" href="downloads/crypto-service.tar.gz" aria-label="Download .tar.gz: crypto-service.co" download>.tar.gz</a>
+          <a class="button" href="vault/" aria-label="View demo: Vault">View demo</a>
+          <a class="button button-secondary" href="downloads/vault.zip" aria-label="Download .zip: Vault" download>.zip</a>
+          <a class="button button-secondary" href="downloads/vault.tar.gz" aria-label="Download .tar.gz: Vault" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="crypto-service/images/card.webp" srcset="crypto-service/images/card.webp 640w, crypto-service/images/tn.webp 900w, crypto-service/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the crypto-service.co theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="vault/images/card.webp" srcset="vault/images/card.webp 640w, vault/images/tn.webp 900w, vault/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Vault theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
-    <article class="tile-wrapper theme-dark" data-tile-id="pain001">
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="remit">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
-          <h3>pain001.com</h3>
-          <p class="tile-subhead">A live product site as a theme. The pain001.com layouts for Pain001, an open-source ISO 20022 payment initiation suite, on the PRISM design, extracted from the site and kept in step with it by a CI check. The demo carries its English pages.</p>
+          <h3>Remit</h3>
+          <p class="tile-subhead">Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form.</p>
           <p class="tile-callout">7 layouts · Product page, browser demo, comparison, bank evidence, contact form</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="pain001/" aria-label="View demo: pain001.com">View demo</a>
-          <a class="button button-secondary" href="downloads/pain001.zip" aria-label="Download .zip: pain001.com" download>.zip</a>
-          <a class="button button-secondary" href="downloads/pain001.tar.gz" aria-label="Download .tar.gz: pain001.com" download>.tar.gz</a>
+          <a class="button" href="remit/" aria-label="View demo: Remit">View demo</a>
+          <a class="button button-secondary" href="downloads/remit.zip" aria-label="Download .zip: Remit" download>.zip</a>
+          <a class="button button-secondary" href="downloads/remit.tar.gz" aria-label="Download .tar.gz: Remit" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="pain001/images/card.webp" srcset="pain001/images/card.webp 640w, pain001/images/tn.webp 900w, pain001/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the pain001.com theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="remit/images/card.webp" srcset="remit/images/card.webp 640w, remit/images/tn.webp 900w, remit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Remit theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="ride">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Ride</h3>
+          <p class="tile-subhead">Sports-club theme for cycling and training: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages.</p>
+          <p class="tile-callout">3 layouts · Video home page, content page with banner, not-found page</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="ride/" aria-label="View demo: Ride">View demo</a>
+          <a class="button button-secondary" href="downloads/ride.zip" aria-label="Download .zip: Ride" download>.zip</a>
+          <a class="button button-secondary" href="downloads/ride.tar.gz" aria-label="Download .tar.gz: Ride" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="ride/images/card.webp" srcset="ride/images/card.webp 640w, ride/images/tn.webp 900w, ride/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Ride theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="statement">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Statement</h3>
+          <p class="tile-subhead">Bank-statement parser theme on the PRISM design: mega-menu navigation, a product home page and long-form content pages.</p>
+          <p class="tile-callout">3 layouts · Product page, content pages, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="statement/" aria-label="View demo: Statement">View demo</a>
+          <a class="button button-secondary" href="downloads/statement.zip" aria-label="Download .zip: Statement" download>.zip</a>
+          <a class="button button-secondary" href="downloads/statement.tar.gz" aria-label="Download .tar.gz: Statement" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="statement/images/card.webp" srcset="statement/images/card.webp 640w, statement/images/tn.webp 900w, statement/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Statement theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="launch">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Launch</h3>
+          <p class="tile-subhead">Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="launch/" aria-label="View demo: Launch">View demo</a>
+          <a class="button button-secondary" href="downloads/launch.zip" aria-label="Download .zip: Launch" download>.zip</a>
+          <a class="button button-secondary" href="downloads/launch.tar.gz" aria-label="Download .tar.gz: Launch" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="launch/images/card.webp" srcset="launch/images/card.webp 640w, launch/images/tn.webp 900w, launch/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Launch theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="digest">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Digest</h3>
+          <p class="tile-subhead">Hashing library theme derived from Cipher: a product home page, documentation-style content pages and a contact form behind a sticky top bar.</p>
+          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="digest/" aria-label="View demo: Digest">View demo</a>
+          <a class="button button-secondary" href="downloads/digest.zip" aria-label="Download .zip: Digest" download>.zip</a>
+          <a class="button button-secondary" href="downloads/digest.tar.gz" aria-label="Download .tar.gz: Digest" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="digest/images/card.webp" srcset="digest/images/card.webp 640w, digest/images/tn.webp 900w, digest/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Digest theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="passkey">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Passkey</h3>
+          <p class="tile-subhead">Multilingual password app theme: a language menu, a logo hero home page and documentation-style content pages in English, German, Spanish and French.</p>
+          <p class="tile-callout">3 layouts · Product page, content pages, 404 in four languages</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="passkey/" aria-label="View demo: Passkey">View demo</a>
+          <a class="button button-secondary" href="downloads/passkey.zip" aria-label="Download .zip: Passkey" download>.zip</a>
+          <a class="button button-secondary" href="downloads/passkey.tar.gz" aria-label="Download .tar.gz: Passkey" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="passkey/images/card.webp" srcset="passkey/images/card.webp 640w, passkey/images/tn.webp 900w, passkey/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Passkey theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="toolkit">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Toolkit</h3>
+          <p class="tile-subhead">Utility library documentation theme in rust orange: a language menu, a hero home page and documentation-style content pages in English, German, Spanish and French.</p>
+          <p class="tile-callout">3 layouts · Home page, documentation pages, 404 in four languages</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="toolkit/" aria-label="View demo: Toolkit">View demo</a>
+          <a class="button button-secondary" href="downloads/toolkit.zip" aria-label="Download .zip: Toolkit" download>.zip</a>
+          <a class="button button-secondary" href="downloads/toolkit.tar.gz" aria-label="Download .tar.gz: Toolkit" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="toolkit/images/card.webp" srcset="toolkit/images/card.webp 640w, toolkit/images/tn.webp 900w, toolkit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Toolkit theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="metadata">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Metadata</h3>
+          <p class="tile-subhead">A documentation site for a developer library: a hero with a code terminal, guide and reference pages, a filterable FAQ and a contact form. Every brand string comes from front matter, so the layouts carry no site of their own.</p>
+          <p class="tile-callout">6 layouts · Home, docs pages, FAQ, contact, offline and 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="metadata/" aria-label="View demo: Metadata">View demo</a>
+          <a class="button button-secondary" href="downloads/metadata.zip" aria-label="Download .zip: Metadata" download>.zip</a>
+          <a class="button button-secondary" href="downloads/metadata.tar.gz" aria-label="Download .tar.gz: Metadata" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="metadata/images/card.webp" srcset="metadata/images/card.webp 640w, metadata/images/tn.webp 900w, metadata/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Metadata theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="orbit">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Orbit</h3>
+          <p class="tile-subhead">A company and its family of products. A home page with the company mark, product cards and a family table, a long product page with a scored readout, comparison and FAQ, and documentation pages, with every name, logo and link taken from front matter.</p>
+          <p class="tile-callout">4 layouts · Company home, product page, documentation pages, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="orbit/" aria-label="View demo: Orbit">View demo</a>
+          <a class="button button-secondary" href="downloads/orbit.zip" aria-label="Download .zip: Orbit" download>.zip</a>
+          <a class="button button-secondary" href="downloads/orbit.tar.gz" aria-label="Download .tar.gz: Orbit" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="orbit/images/card.webp" srcset="orbit/images/card.webp 640w, orbit/images/tn.webp 900w, orbit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Orbit theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="specimen">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Specimen</h3>
+          <p class="tile-subhead">A typeface specimen: a navy hero, one row per weight and style of the family, and a right-to-left page for a second script. Every name, link and font stylesheet comes from front matter, so the layouts carry no typeface of their own.</p>
+          <p class="tile-callout">3 layouts · Specimen, prose page and 404, left to right and right to left</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="specimen/" aria-label="View demo: Specimen">View demo</a>
+          <a class="button button-secondary" href="downloads/specimen.zip" aria-label="Download .zip: Specimen" download>.zip</a>
+          <a class="button button-secondary" href="downloads/specimen.tar.gz" aria-label="Download .tar.gz: Specimen" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="specimen/images/card.webp" srcset="specimen/images/card.webp 640w, specimen/images/tn.webp 900w, specimen/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Specimen theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="studio">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Studio</h3>
+          <p class="tile-subhead">A small studio or agency. A white top bar with a colour mode control, a deep navy hero band with two calls to action, warm paper prose pages and a contact form, with every name, logo and link taken from front matter.</p>
+          <p class="tile-callout">5 layouts · Home, content page, contact page, 404, shared shell</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="studio/" aria-label="View demo: Studio">View demo</a>
+          <a class="button button-secondary" href="downloads/studio.zip" aria-label="Download .zip: Studio" download>.zip</a>
+          <a class="button button-secondary" href="downloads/studio.tar.gz" aria-label="Download .tar.gz: Studio" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="studio/images/card.webp" srcset="studio/images/card.webp 640w, studio/images/tn.webp 900w, studio/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Studio theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="syntax">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Syntax</h3>
+          <p class="tile-subhead">For a parser library with a playground. A banner-led home page with an install line, docs-style pages, release notes, shell sessions that type themselves out, and a playground that runs your WebAssembly build in the visitor's tab.</p>
+          <p class="tile-callout">4 layouts · Home page, content pages, playground, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="syntax/" aria-label="View demo: Syntax">View demo</a>
+          <a class="button button-secondary" href="downloads/syntax.zip" aria-label="Download .zip: Syntax" download>.zip</a>
+          <a class="button button-secondary" href="downloads/syntax.tar.gz" aria-label="Download .tar.gz: Syntax" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="syntax/images/card.webp" srcset="syntax/images/card.webp 640w, syntax/images/tn.webp 900w, syntax/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Syntax theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="pipeline">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Pipeline</h3>
+          <p class="tile-subhead">Documentation for a content pipeline or developer library. A glass top bar with search and a three-way colour mode, a hero home page with a terminal panel, docs pages with breadcrumbs, an FAQ you can filter, a contact form and an offline page, on lilac tokens gated at AAA.</p>
+          <p class="tile-callout">7 layouts · Home page, docs pages, FAQ, contact, offline page, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="pipeline/" aria-label="View demo: Pipeline">View demo</a>
+          <a class="button button-secondary" href="downloads/pipeline.zip" aria-label="Download .zip: Pipeline" download>.zip</a>
+          <a class="button button-secondary" href="downloads/pipeline.tar.gz" aria-label="Download .tar.gz: Pipeline" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="pipeline/images/card.webp" srcset="pipeline/images/card.webp 640w, pipeline/images/tn.webp 900w, pipeline/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Pipeline theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="scaffold">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Scaffold</h3>
+          <p class="tile-subhead">A documentation site for a CSS framework in many languages: a glass top bar, centred headings over one raised content card, and a contact form. Every brand string and label comes from front matter, so any locale, right-to-left included, can use it.</p>
+          <p class="tile-callout">7 layouts · Home, pages, contact, thanks, offline and 404 in English and French</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="scaffold/" aria-label="View demo: Scaffold">View demo</a>
+          <a class="button button-secondary" href="downloads/scaffold.zip" aria-label="Download .zip: Scaffold" download>.zip</a>
+          <a class="button button-secondary" href="downloads/scaffold.tar.gz" aria-label="Download .tar.gz: Scaffold" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="scaffold/images/card.webp" srcset="scaffold/images/card.webp 640w, scaffold/images/tn.webp 900w, scaffold/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Scaffold theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="almanac">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Publication</p>
+          <h3>Almanac</h3>
+          <p class="tile-subhead">A daily-content archive. One entry a day set large on a paper card over a full-screen photograph, a dated page for every day, an archive grouped by theme and quiet prose pages, with every name, icon, link and photograph taken from front matter.</p>
+          <p class="tile-callout">4 layouts · Today’s entry, entry page, prose page, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="almanac/" aria-label="View demo: Almanac">View demo</a>
+          <a class="button button-secondary" href="downloads/almanac.zip" aria-label="Download .zip: Almanac" download>.zip</a>
+          <a class="button button-secondary" href="downloads/almanac.tar.gz" aria-label="Download .tar.gz: Almanac" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="almanac/images/card.webp" srcset="almanac/images/card.webp 640w, almanac/images/tn.webp 900w, almanac/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Almanac theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="document">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Document</h3>
+          <p class="tile-subhead">A documentation site for a document-format library: code tabs and a comparison table on the home page, docs pages with a sidebar and contents, and an in-browser playground. Every brand string comes from front matter, so the layouts carry no site of their own.</p>
+          <p class="tile-callout">5 layouts · Home, docs pages, playground, prose page and 404, in English and French</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="document/" aria-label="View demo: Document">View demo</a>
+          <a class="button button-secondary" href="downloads/document.zip" aria-label="Download .zip: Document" download>.zip</a>
+          <a class="button button-secondary" href="downloads/document.tar.gz" aria-label="Download .tar.gz: Document" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="document/images/card.webp" srcset="document/images/card.webp 640w, document/images/tn.webp 900w, document/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Document theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="keyless">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Keyless</h3>
+          <p class="tile-subhead">A passwordless security tool. A hero with the mark and the brand word, bento feature cards, linked deep dives, an FAQ and a download call to action, with every name, mark and link taken from front matter.</p>
+          <p class="tile-callout">3 layouts · Product home, guide page, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="keyless/" aria-label="View demo: Keyless">View demo</a>
+          <a class="button button-secondary" href="downloads/keyless.zip" aria-label="Download .zip: Keyless" download>.zip</a>
+          <a class="button button-secondary" href="downloads/keyless.tar.gz" aria-label="Download .tar.gz: Keyless" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="keyless/images/card.webp" srcset="keyless/images/card.webp 640w, keyless/images/tn.webp 900w, keyless/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Keyless theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="arena">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Marketing</p>
+          <h3>Arena</h3>
+          <p class="tile-subhead">For a sports or fitness training club. A split hero with a photograph, a credentials strip, programme cards, a four-phase training plan, coach cards, questions and an enquiry page, with every name, number, link and photograph taken from front matter.</p>
+          <p class="tile-callout">5 layouts · Home page, content page, enquiry page, 404, shell</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="arena/" aria-label="View demo: Arena">View demo</a>
+          <a class="button button-secondary" href="downloads/arena.zip" aria-label="Download .zip: Arena" download>.zip</a>
+          <a class="button button-secondary" href="downloads/arena.tar.gz" aria-label="Download .tar.gz: Arena" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="arena/images/card.webp" srcset="arena/images/card.webp 640w, arena/images/tn.webp 900w, arena/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Arena theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="assistant">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Assistant</h3>
+          <p class="tile-subhead">Documentation for an AI assistant product in many locales: search, version and language menus, a section sidebar, a table of contents, an interactive terminal demo and an offline search and ask dialog. Every brand string and label comes from front matter.</p>
+          <p class="tile-callout">3 layouts · Landing page, documentation pages and 404, in English and French</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="assistant/" aria-label="View demo: Assistant">View demo</a>
+          <a class="button button-secondary" href="downloads/assistant.zip" aria-label="Download .zip: Assistant" download>.zip</a>
+          <a class="button button-secondary" href="downloads/assistant.tar.gz" aria-label="Download .tar.gz: Assistant" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="assistant/images/card.webp" srcset="assistant/images/card.webp 640w, assistant/images/tn.webp 900w, assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Assistant theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="settlement">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Settlement</h3>
+          <p class="tile-subhead">A product site for payments and finance tools. A mega menu with a language menu, a terminal hero with proof figures, long-form reference pages and an app layout for tools that run in the browser.</p>
+          <p class="tile-callout">4 layouts · Product home, reference pages, in-browser app, 404 in two languages</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="settlement/" aria-label="View demo: Settlement">View demo</a>
+          <a class="button button-secondary" href="downloads/settlement.zip" aria-label="Download .zip: Settlement" download>.zip</a>
+          <a class="button button-secondary" href="downloads/settlement.tar.gz" aria-label="Download .tar.gz: Settlement" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="settlement/images/card.webp" srcset="settlement/images/card.webp 640w, settlement/images/tn.webp 900w, settlement/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Settlement theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="workspace">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Workspace</h3>
+          <p class="tile-subhead">An in-browser app and validator. A three-column workspace with one input that works out what you pasted, a tabbed playground, a product home page with a notice band, a contact form and content pages, with every name, link and app script taken from front matter.</p>
+          <p class="tile-callout">8 layouts · Home page, workspace, playground, notice page, contact, content pages, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="workspace/" aria-label="View demo: Workspace">View demo</a>
+          <a class="button button-secondary" href="downloads/workspace.zip" aria-label="Download .zip: Workspace" download>.zip</a>
+          <a class="button button-secondary" href="downloads/workspace.tar.gz" aria-label="Download .tar.gz: Workspace" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="workspace/images/card.webp" srcset="workspace/images/card.webp 640w, workspace/images/tn.webp 900w, workspace/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Workspace theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="waveform">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Developer Tools</p>
+          <h3>Waveform</h3>
+          <p class="tile-subhead">A product site for an animation library. Canvas demos beside short copy, an examples gallery whose every live canvas has its own pause button, and guide and API pages with code samples, with every name, link, script and image host taken from front matter.</p>
+          <p class="tile-callout">4 layouts · Home, wide page, guide page, 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="waveform/" aria-label="View demo: Waveform">View demo</a>
+          <a class="button button-secondary" href="downloads/waveform.zip" aria-label="Download .zip: Waveform" download>.zip</a>
+          <a class="button button-secondary" href="downloads/waveform.tar.gz" aria-label="Download .tar.gz: Waveform" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="waveform/images/card.webp" srcset="waveform/images/card.webp 640w, waveform/images/tn.webp 900w, waveform/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Waveform theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="handbook">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Handbook</h3>
+          <p class="tile-subhead">A single-page setup guide: a soft hero with two calls to action and a picture, then the whole guide in one reading column, with a contents list and command blocks that wrap on a phone. Every name, link and image comes from front matter.</p>
+          <p class="tile-callout">3 layouts · Guide, appendix page and 404</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="handbook/" aria-label="View demo: Handbook">View demo</a>
+          <a class="button button-secondary" href="downloads/handbook.zip" aria-label="Download .zip: Handbook" download>.zip</a>
+          <a class="button button-secondary" href="downloads/handbook.tar.gz" aria-label="Download .tar.gz: Handbook" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="handbook/images/card.webp" srcset="handbook/images/card.webp 640w, handbook/images/tn.webp 900w, handbook/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Handbook theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+        </picture>
+      </div>
+    </article>
+    <article class="tile-wrapper theme-dark" data-tile-id="manual">
+      <div class="tile-content">
+        <div class="tile-copy-wrapper">
+          <p class="eyebrow">Documentation</p>
+          <h3>Manual</h3>
+          <p class="tile-subhead">A multi-page technical guide: a hero home page with feature cards, guide pages with a grouped section sidebar, contents and pager, and tip, warning and danger callouts. Every brand string comes from front matter, so the layouts carry no site of their own.</p>
+          <p class="tile-callout">5 layouts · Home, guide pages, prose page and 404, on one shared shell</p>
+        </div>
+        <div class="tile-ctas">
+          <a class="button" href="manual/" aria-label="View demo: Manual">View demo</a>
+          <a class="button button-secondary" href="downloads/manual.zip" aria-label="Download .zip: Manual" download>.zip</a>
+          <a class="button button-secondary" href="downloads/manual.tar.gz" aria-label="Download .tar.gz: Manual" download>.tar.gz</a>
+        </div>
+      </div>
+      <div class="tile-image-wrapper">
+        <picture class="static">
+          <img src="manual/images/card.webp" srcset="manual/images/card.webp 640w, manual/images/tn.webp 900w, manual/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Manual theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

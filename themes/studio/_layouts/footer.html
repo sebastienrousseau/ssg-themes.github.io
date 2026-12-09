@@ -1,0 +1,19 @@
+<!-- SPDX-License-Identifier: MIT -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p class="footer-brand">
+      {{#if logo}}<img src="{{logo}}" alt="{{brand_name}} logo" width="32" height="32" />{{/if}}
+      <span>© {{copyright_year}} {{copyright_holder}}. All rights reserved.</span>
+    </p>
+    <nav aria-label="Footer">
+      <ul class="footer-links">
+        {{#if foot_1_label}}<li><a href="{{foot_1_url}}">{{foot_1_label}}</a></li>{{/if}}
+        {{#if foot_2_label}}<li><a href="{{foot_2_url}}">{{foot_2_label}}</a></li>{{/if}}
+        {{#if foot_3_label}}<li><a href="{{foot_3_url}}">{{foot_3_label}}</a></li>{{/if}}
+        {{#if foot_4_label}}<li><a href="{{foot_4_url}}">{{foot_4_label}}</a></li>{{/if}}
+        {{#if foot_5_label}}<li><a href="{{foot_5_url}}">{{foot_5_label}}</a></li>{{/if}}
+      </ul>
+    </nav>
+    <p class="footer-credit">Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a>.</p>
+  </div>
+</footer>

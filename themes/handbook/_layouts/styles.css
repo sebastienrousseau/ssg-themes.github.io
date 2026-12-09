@@ -1,0 +1,663 @@
+/*!
+ * Handbook: a single-page setup guide theme for Static Site Generator
+ * (SSG). One long guide on a plain, readable column: a header with the
+ * section links, a soft hero with the calls to action and an optional
+ * picture, the guide, and a footer. SPDX-License-Identifier: MIT
+ *
+ * Token contract
+ * --------------
+ * The gallery vocabulary (--bg, --surface, --ink, --accent, --line, ...).
+ * Every colour is gated by scripts/contrast.py: text 7:1 (WCAG 1.4.6,
+ * AAA) on every ground, borders and the focus ring 3:1 (WCAG 1.4.11), in
+ * the light block, both dark blocks and the Display P3 restatement.
+ * Colours are flat: no gradients, no translucent grounds, so every pair
+ * the page paints is one the gates can measure.
+ */
+
+/* Light: the default, and what an unstamped light-preferring viewer sees. */
+:root,
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --bg-soft: #f4f5f7;
+  --surface: #ffffff;
+  --surface-soft: #f4f5f7;
+  --ink: #111317;
+  --ink-soft: #2b2f36;
+  --ink-muted: #434852;
+  --accent: #0a4a9e;
+  --accent-hover: #083a7c;
+  --accent-ink: #ffffff;
+  --accent-soft: #dbe7f7;
+  --on-accent-soft: #083a7c;
+  --line: #868c96;
+  --line-soft: #d6d9de;
+  --focus: #0a4a9e;
+  color-scheme: light;
+}
+
+/* Dark: tokens only. Guarded so an explicit light choice still wins on a
+   dark operating system. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111317;
+    --bg-soft: #1b1e24;
+    --surface: #111317;
+    --surface-soft: #1b1e24;
+    --ink: #f2f4f7;
+    --ink-soft: #d6dae0;
+    --ink-muted: #b9bec7;
+    --accent: #9ec5ff;
+    --accent-hover: #c4dcff;
+    --accent-ink: #111317;
+    --accent-soft: #1c2a44;
+    --on-accent-soft: #c4dcff;
+    --line: #737a85;
+    --line-soft: #2f343d;
+    --focus: #9ec5ff;
+    color-scheme: dark;
+  }
+}
+
+/* The mode control wins in both directions. */
+:root[data-theme="dark"] {
+  --bg: #111317;
+  --bg-soft: #1b1e24;
+  --surface: #111317;
+  --surface-soft: #1b1e24;
+  --ink: #f2f4f7;
+  --ink-soft: #d6dae0;
+  --ink-muted: #b9bec7;
+  --accent: #9ec5ff;
+  --accent-hover: #c4dcff;
+  --accent-ink: #111317;
+  --accent-soft: #1c2a44;
+  --on-accent-soft: #c4dcff;
+  --line: #737a85;
+  --line-soft: #2f343d;
+  --focus: #9ec5ff;
+  color-scheme: dark;
+}
+
+/* Display P3: the same accent colours, restated for wide-gamut screens at
+   the same luminance, and gated like the sRGB values. */
+@media (color-gamut: p3) {
+  :root,
+  :root[data-theme="light"] {
+    --accent: color(display-p3 0.1266 0.2856 0.5981);
+    --accent-hover: color(display-p3 0.0966 0.2237 0.4692);
+    --focus: color(display-p3 0.1266 0.2856 0.5981);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: color(display-p3 0.6502 0.7681 0.9808);
+      --accent-hover: color(display-p3 0.7864 0.8598 0.9875);
+      --focus: color(display-p3 0.6502 0.7681 0.9808);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --accent: color(display-p3 0.6502 0.7681 0.9808);
+    --accent-hover: color(display-p3 0.7864 0.8598 0.9875);
+    --focus: color(display-p3 0.6502 0.7681 0.9808);
+  }
+}
+
+:root {
+  --radius: 10px;
+  --measure: 46rem;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.18em;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 2px;
+}
+
+h1, h2, h3, h4, p, li, dd, dt, figcaption {
+  overflow-wrap: break-word;
+}
+
+/* A consistent proportional rhythm below every heading level. */
+:where(h1, h2, h3, h4, h5, h6) {
+  padding-block-end: 0.35em;
+}
+
+.container {
+  width: min(100% - 2.5rem, 72rem);
+  margin-inline: auto;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Parked above the page until focused: never sideways, which would widen
+   the page, and never display: none, which would drop it from the tab
+   order. */
+.skip-link {
+  position: absolute;
+  inset-inline-start: 1rem;
+  top: -5rem;
+  z-index: 10;
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius);
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Header: opaque, in the flow, so it never covers a focused element. */
+
+.site-header {
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.header-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "brand actions"
+    "nav nav";
+  align-items: center;
+  gap: 0.25rem 1rem;
+  padding-block: 0.5rem;
+}
+
+@media (min-width: 60rem) {
+  .header-inner {
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    grid-template-areas: "brand nav actions";
+  }
+}
+
+.brand {
+  grid-area: brand;
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  color: var(--ink);
+  font-weight: 800;
+  font-size: 1.25rem;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--ink);
+}
+
+.brand-dot {
+  color: var(--accent);
+}
+
+.site-nav {
+  grid-area: nav;
+  min-width: 0;
+}
+
+@media (min-width: 60rem) {
+  .site-nav {
+    justify-self: end;
+  }
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 0.5rem;
+  color: var(--ink-soft);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  color: var(--accent-hover);
+  text-decoration: underline;
+}
+
+.header-actions {
+  grid-area: actions;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* The generator prints a shortcut hint ("K") after the search label,
+   which makes the visible text "Search K" while the accessible name is
+   "Search" (WCAG 2.5.3, axe label-content-name-mismatch). The hint is
+   not needed to use the button, so it is not shown. !important because
+   the generator injects its stylesheet after this one. */
+#ssg-search-btn kbd {
+  display: none !important;
+}
+
+/* The three-state mode control: System, Light, Dark. */
+#mode-toggle.theme-toggle {
+  appearance: none;
+  display: flex;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--bg-soft);
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+#mode-toggle.theme-toggle:hover {
+  border-color: var(--accent);
+}
+
+#mode-toggle .theme-icon {
+  line-height: 1;
+}
+
+#mode-toggle .theme-icon::before { content: "🖥️"; font-size: 1.2rem; }
+:root[data-theme="light"] #mode-toggle .theme-icon::before { content: "☀️"; }
+:root[data-theme="dark"] #mode-toggle .theme-icon::before { content: "🌙"; }
+
+.no-js #mode-toggle {
+  display: none;
+}
+
+/* Hero */
+
+.hero {
+  background: var(--bg-soft);
+  border-bottom: 1px solid var(--line);
+  padding-block: 3rem;
+}
+
+.hero-inner {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 60rem) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr) 26rem;
+  }
+}
+
+.hero-copy {
+  min-width: 0;
+}
+
+.hero h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  overflow-wrap: anywhere;
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  color: var(--ink-muted);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.lead {
+  margin: 0;
+  max-width: var(--measure);
+  color: var(--ink-soft);
+  font-size: 1.1875rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #ffffff;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.5rem 1.1rem;
+  border: 2px solid var(--accent);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn:hover {
+  border-color: var(--accent-hover);
+  color: var(--accent-hover);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+
+.btn-primary:hover {
+  background: var(--accent-hover);
+  color: var(--accent-ink);
+}
+
+/* The guide */
+
+.section {
+  padding-block: 2.5rem 3.5rem;
+}
+
+.prose {
+  max-width: var(--measure);
+}
+
+.prose h2 {
+  margin: 2.75rem 0 0.75rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  font-size: 1.625rem;
+  line-height: 1.25;
+}
+
+.prose > h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+}
+
+.prose h3 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+/* WCAG 1.4.8 (AAA): blocks of running text sit at least 1.5 line
+   heights apart; 1.6 leaves room for rounding. The gap is measured in
+   the body text size (rem), so a block set smaller, such as a command
+   block, still leaves a full gap before the paragraph that follows. */
+.prose p,
+.prose ul,
+.prose ol,
+.prose pre,
+.prose table,
+.prose blockquote {
+  margin-block: 0 calc(1.0625rem * 1.65 * 1.6);
+}
+
+.prose ul,
+.prose ol {
+  padding-left: 1.4rem;
+}
+
+.prose li + li {
+  margin-top: 0.3rem;
+}
+
+.prose li > ul,
+.prose li > ol {
+  margin-block: 0.3rem 0;
+}
+
+.prose code {
+  font-family: var(--font-mono);
+  font-size: 0.92em;
+}
+
+.prose :not(pre) > code {
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: var(--bg-soft);
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+
+/* Commands wrap rather than scroll, so the page reflows at 320 px. */
+.prose pre {
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  color: var(--ink);
+  line-height: 1.5;
+  white-space: break-spaces;
+  overflow-wrap: anywhere;
+}
+
+.prose pre code,
+.prose pre code span {
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  white-space: break-spaces;
+  overflow-wrap: anywhere;
+}
+
+.prose blockquote {
+  padding: 0.25rem 1rem;
+  border-left: 4px solid var(--accent);
+  color: var(--ink-soft);
+}
+
+.prose table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+}
+
+.prose th,
+.prose td {
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--line);
+  text-align: start;
+}
+
+.toc ul {
+  margin-block: 0.25rem;
+}
+
+/* Footer */
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  background: var(--bg-soft);
+  color: var(--ink-muted);
+  font-size: 0.9375rem;
+}
+
+.footer-inner {
+  padding-block: 1.25rem 1.75rem;
+}
+
+.footer-inner p {
+  margin: 0 0 0.5rem;
+}
+
+.site-footer a {
+  color: var(--accent);
+}
+
+.footer-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+/* WCAG 2.5.5: the footer links are a list of controls, not running text. */
+.footer-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; padding: 0; margin: 0; white-space: nowrap; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+/* WCAG 2.3.3: a reduced-motion preference stops every transition and
+   animation on the page, the generator's search button included. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Increase Contrast: the soft inks collapse onto the full-strength ink. */
+@media (prefers-contrast: more) {
+  :root,
+  :root[data-theme="light"],
+  :root[data-theme="dark"] {
+    --ink-soft: var(--ink);
+    --ink-muted: var(--ink);
+    --line-soft: var(--line);
+  }
+}
+
+/* Forced colours: nothing carried by colour alone may disappear. */
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
+
+  .btn,
+  .btn-primary,
+  #mode-toggle.theme-toggle {
+    border: 1px solid ButtonText;
+    background: ButtonFace;
+    color: ButtonText;
+    forced-color-adjust: none;
+  }
+
+  .skip-link {
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+  }
+}
+
+@media print {
+  .site-header,
+  .site-footer,
+  .hero-actions,
+  .skip-link,
+  #ssg-search-widget {
+    display: none !important;
+  }
+
+  :root,
+  :root[data-theme="dark"] {
+    --bg: #ffffff;
+    --bg-soft: #ffffff;
+    --ink: #000000;
+    --ink-soft: #1a1a1a;
+    --ink-muted: #333333;
+    --accent: #000000;
+    --line: #666666;
+    color-scheme: light;
+  }
+
+  .prose a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    word-break: break-all;
+  }
+}

@@ -1,0 +1,73 @@
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="topbar-brand" href="{{locale_path}}" rel="home">
+      {{#if logo_url}}<img class="brand-logo" src="{{logo_url}}" alt="{{label_home}}" width="{{logo_width}}" height="{{logo_height}}" />{{else}}<span class="visually-hidden">{{label_home}}</span>{{/if}}
+      <span class="brand-word" aria-hidden="true">{{brand_word}}<span class="brand-dot">{{brand_word_accent}}</span></span>
+    </a>
+
+    <!-- Always present; skeletonic hides it from 64em up. -->
+    <button
+      class="topbar-toggle"
+      id="navToggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="navMenu"
+    >
+      <span class="visually-hidden">{{label_menu}}</span>
+      <span class="topbar-toggle-icon" aria-hidden="true"></span>
+    </button>
+
+    <div class="topbar-panel" id="navMenu">
+      <nav class="topbar-nav" aria-label="{{label_nav}}">
+        <ul class="topbar-links">
+          <li>
+            <a class="topbar-link" href="{{locale_path}}" {{#if nav_home}}aria-current="page"{{/if}}>{{nav_home_label}}</a>
+          </li>
+          <li>
+            <a class="topbar-link" href="{{locale_path}}functions/" {{#if nav_functions}}aria-current="page"{{/if}}>{{nav_functions_label}}</a>
+          </li>
+          <li>
+            <a class="topbar-link" href="{{locale_path}}qrcode/" {{#if nav_qrcode}}aria-current="page"{{/if}}>{{nav_qrcode_label}}</a>
+          </li>
+          <li>
+            <a class="topbar-link" href="{{locale_path}}about/" {{#if nav_about}}aria-current="page"{{/if}}>{{nav_about_label}}</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="topbar-actions">
+        <!-- Search trigger slot: the generator puts its search button here.
+             Without it the button stays fixed over the language and mode
+             controls at desktop widths. -->
+        <span data-ssg-search></span>
+
+        <!-- Each language links to this page in that language. -->
+        <details class="lang-menu">
+          <summary class="lang-toggle">
+            <span class="visually-hidden">{{label_langs}}: </span>
+            <span class="lang-current">{{lang_code}}</span>
+          </summary>
+          <ul class="lang-list">
+            <li><a href="{{alt_en}}" hreflang="en" lang="en"{{!en_current}}>English</a></li>
+            <li><a href="{{alt_de}}" hreflang="de" lang="de"{{!de_current}}>Deutsch</a></li>
+            <li><a href="{{alt_es}}" hreflang="es" lang="es"{{!es_current}}>Español</a></li>
+            <li><a href="{{alt_fr}}" hreflang="fr" lang="fr"{{!fr_current}}>Français</a></li>
+          </ul>
+        </details>
+
+        <!-- Icon swapped by CSS on [data-theme]; no scripted relabelling. -->
+        <button
+          class="theme-toggle"
+          id="mode-toggle"
+          type="button"
+          data-label-light="{{label_theme_light}}"
+          data-label-dark="{{label_theme_dark}}"
+        >
+          <span class="visually-hidden">{{label_theme}}</span>
+          <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>

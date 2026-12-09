@@ -1,0 +1,23 @@
+# Assistant: documentation for an AI assistant product in many locales.
+# The sample is anonymous; base_url is overridden by scripts/build.sh for
+# the gallery. The chrome keys in every page come from chrome/chrome.toml
+# (python3 scripts/sync-chrome.py --config chrome/chrome.toml --content content).
+site_name = "Your Assistant"
+site_title = "Your Assistant: a self-hosted AI assistant for your team"
+site_description = "Your Assistant is a self-hosted AI assistant: chat from the apps your team already uses, with the model you choose and approvals you control."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/assistant/content"
+template_dir = "themes/assistant/_layouts"
+output_dir = "public/assistant"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

@@ -1,0 +1,30 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Arena"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "A site theme for a sports or fitness training club: a top bar with the address and direct telephone lines, a split hero with a photograph, a credentials strip, programme cards, a four-phase training plan, coach profiles, questions and a closing call to action, then content and enquiry pages. Dark bands and heavy uppercase type, AAA colour in light and dark, with a Display P3 accent."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/arena/"
+
+min_version = "0.0.77"
+
+# A site-tier theme: the production layouts of a live site, kept
+# byte-identical to it by that site's CI. Every brand string is front
+# matter, so the layouts name no club.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 20
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",   # sample links, form endpoint and canonical host
+  "cloudcdn.pro",  # sample photographs and the social card (img-src)
+]
+
+tags = ["sport","fitness","gym","club","training","local-business","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","display-p3","contact-form","local-business"]
+
+[[authors]]
+name = "SSG Themes"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

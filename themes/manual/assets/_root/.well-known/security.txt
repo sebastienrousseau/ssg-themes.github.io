@@ -1,0 +1,6 @@
+# RFC 9116 security contact for the Manual theme's sample site.
+# Replace the addresses with your own before you publish.
+Contact: https://example.com/security/
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://example.com/.well-known/security.txt

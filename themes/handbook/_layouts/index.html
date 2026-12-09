@@ -1,0 +1,29 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The guide: a hero with the calls to action and an optional picture,
+     then the whole guide in one reading column. headline_id keeps an
+     anchor that older links may point at. -->
+<section class="hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1{{#if headline_id}} id="{{headline_id}}"{{/if}}>{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      {{#if cta_1_label}}<p class="hero-actions">
+        <a class="btn btn-primary" href="{{cta_1_url}}"{{#if cta_1_rel}} rel="{{cta_1_rel}}"{{/if}}>{{cta_1_label}}</a>
+        {{#if cta_2_label}}<a class="btn" href="{{cta_2_url}}"{{#if cta_2_rel}} rel="{{cta_2_rel}}"{{/if}}>{{cta_2_label}}</a>{{/if}}
+      </p>{{/if}}
+    </div>
+    {{#if hero_img}}<img class="hero-image" src="{{hero_img}}"{{#if hero_srcset}} srcset="{{hero_srcset}}" sizes="(min-width: 60rem) 26rem, 100vw"{{/if}} width="{{hero_img_width}}" height="{{hero_img_height}}" alt="{{hero_img_alt}}" />{{/if}}
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose">
+      {{!content}}
+    </article>
+  </div>
+</section>
+{{/block}}

@@ -1,0 +1,4 @@
+{
+  "simple": "# A service configuration.\nname = example-service\nreplicas = 3\ndebug = false\n\n[server]\nhost = 0.0.0.0\nport = 8080\n",
+  "complex": "; Settings for two environments.\nversion = 1.4.2\nowner = \"Platform team\"\n\n[database]\nhost = db.internal.example.com\nport = 5432\npool = 10\ntimeout_ms = 5000\n\n[logging]\nlevel = info\nformat = json\nsample_rate = 0.25\n\n[features]\nnew_dashboard = true\nlegacy_api = false\n"
+}

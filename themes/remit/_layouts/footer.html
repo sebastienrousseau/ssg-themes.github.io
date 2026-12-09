@@ -1,0 +1,83 @@
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <h2>Documentation</h2>
+        <ul>
+          <li><a href="/try/">Try it in your browser</a></li>
+          <li><a href="/documentation/">Technical reference</a></li>
+          <li><a href="/installation/">Installation &amp; Docker</a></li>
+          <li><a href="/pain-001/">What is pain.001?</a></li>
+          <li><a href="/message-specs/">Message specifications</a></li>
+          <li><a href="/example-corpus/">Example corpus</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Products</h2>
+        <ul>
+          <li><a href="{{mcp_url}}">{{mcp_name}} · AI agents</a></li>
+          <li><a href="{{lsp_url}}">{{lsp_name}} · editors</a></li>
+          <li><a href="{{mt101_url}}">MT101 loader</a></li>
+          <li><a href="{{xlsx_url}}">Excel loader</a></li>
+          {{#if repo_url}}<li><a href="{{repo_url}}" rel="noopener noreferrer">{{repo_label}}</a></li>{{/if}}
+        </ul>
+      </div>
+      <div>
+        <h2>Research &amp; trust</h2>
+        <ul>
+          <li><a href="/iso20022-roadmap/">ISO 20022 roadmap</a></li>
+          <li><a href="/2026-iso20022-migration-trends/">2026 briefing</a></li>
+          <li><a href="/compliance-toolkit/">Compliance toolkit</a></li>
+          <li><a href="/architecture-and-patents/">Architecture &amp; security</a></li>
+          <li><a href="/accessibility/">Accessibility</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="/why/">Why {{brand_name}}</a></li>
+          <li><a href="/for-banks/">For banks</a></li>
+          <li><a href="/governance/">Governance</a></li>
+          <li><a href="/privacy/">Privacy</a></li>
+          <li><a href="/terms/">Terms</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-status"><span class="status-dot" aria-hidden="true"></span>Open source · Local processing · No lock-in</p>
+      {{#if footer_note}}<p class="footer-note">{{!footer_note}}</p>{{/if}}
+      {{#if footer_independence}}<p class="footer-independence">{{footer_independence}}</p>{{/if}}
+      <p class="footer-credit">{{#if footer_origin}}{{footer_origin}} {{/if}}Built with the <a class="made-with-ssg" href="https://docs.static-site-generator.com/ssg/">Static Site Generator (ssg)</a>.</p>
+      <div class="footer-utilities">
+        <details class="ap-lang">
+          <summary class="ap-lang-toggle" title="Language">
+            <span class="ap-lang-globe" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18a14 14 0 0 1 0-18"/></svg></span>
+            <span class="ap-lang-current">EN</span>
+            <span class="visually-hidden">, change language</span>
+          </summary>
+          <div class="ap-lang-menu">
+            <div class="ap-lang-menu-grid">
+              <a class="ap-lang-item" href="/" hreflang="en" lang="en">English</a>
+              <a class="ap-lang-item" href="/fr/" hreflang="fr" lang="fr">Français</a>
+              <a class="ap-lang-item" href="/de/" hreflang="de" lang="de">Deutsch</a>
+              <a class="ap-lang-item" href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
+              <a class="ap-lang-item" href="/es/" hreflang="es" lang="es">Español</a>
+              <a class="ap-lang-item" href="/it/" hreflang="it" lang="it">Italiano</a>
+              <a class="ap-lang-item" href="/languages/">More languages</a>
+            </div>
+          </div>
+        </details>
+        <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+          <span class="visually-hidden">Colour theme:</span>
+          <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+          <span class="theme-icon" aria-hidden="true"><svg class="theme-glyph glyph-system" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2.6" y="4.2" width="18.8" height="12.4" rx="1.8"/><path d="M9 20.2h6M12 16.6v3.6"/></svg><svg class="theme-glyph glyph-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.4M12 19.2v2.4M4.2 12H1.8M22.2 12h-2.4M6.5 6.5 4.8 4.8M19.2 19.2l-1.7-1.7M17.5 6.5l1.7-1.7M4.8 19.2l1.7-1.7"/></svg><svg class="theme-glyph glyph-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" focusable="false"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg></span>
+        </button>
+        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Reduce motion</button>
+      </div>
+    </div>
+  </div>
+</footer>

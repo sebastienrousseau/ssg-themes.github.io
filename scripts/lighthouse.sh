@@ -75,7 +75,8 @@ run_profile() {
     "${settings[@]}" \
     --collect.numberOfRuns="${LIGHTHOUSE_RUNS:-3}" \
     --upload.target=filesystem \
-    --upload.outputDir="./.lighthouse/${profile}"
+    --upload.outputDir="./.lighthouse/${profile}" \
+    || FAILED+=("${profile}: archetype pages")
   local t config
   for t in "${SITE_TIER[@]}"; do
     config=".lighthouse/site-tier-${t}.json"
@@ -88,9 +89,15 @@ run_profile() {
       "${settings[@]}" \
       --collect.numberOfRuns="${LIGHTHOUSE_RUNS:-3}" \
       --upload.target=filesystem \
-      --upload.outputDir="./.lighthouse/${profile}-${t}"
+      --upload.outputDir="./.lighthouse/${profile}-${t}" \
+      || FAILED+=("${profile}: ${t}")
   done
 }
+
+# Every run is asserted and a failure fails the script, but only at the
+# end: stopping at the first failing theme hid every later one, so each CI
+# run could reveal one failure at a time.
+FAILED=()
 
 case "${LIGHTHOUSE_PRESET:-both}" in
   both)
@@ -105,3 +112,10 @@ case "${LIGHTHOUSE_PRESET:-both}" in
     exit 1
     ;;
 esac
+
+if (( ${#FAILED[@]} )); then
+  echo "lighthouse: ${#FAILED[@]} run set(s) failed an assertion:" >&2
+  printf '  %s\n' "${FAILED[@]}" >&2
+  exit 1
+fi
+echo "lighthouse: every run set passed"

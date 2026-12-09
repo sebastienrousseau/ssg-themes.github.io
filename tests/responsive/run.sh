@@ -72,9 +72,21 @@ for _ in $(seq 1 40); do
 done
 
 # Only audit pages that render; redirect stubs navigate off-origin.
-find public -name '*.html' ! -path '*_islands*' -print0 \
-  | xargs -0 grep -L 'http-equiv="refresh"' \
-  | sed 's|^public||' | sort > tests/responsive/pages.txt
+# Not `xargs grep -L`: GNU grep 3.5+ exits 1 from -L when no file in a
+# batch holds the pattern, so a build without a redirect stub aborted the
+# suite here under pipefail. Python's exit status means only "it failed".
+python3 - <<'PY' | sort > tests/responsive/pages.txt
+import os
+for d, _, files in os.walk('public'):
+    for name in files:
+        path = os.path.join(d, name)
+        if not name.endswith('.html') or '_islands' in path:
+            continue
+        with open(path, encoding='utf-8', errors='replace') as fh:
+            if 'http-equiv="refresh"' in fh.read():
+                continue
+        print(path[len('public'):])
+PY
 
 # Each gate runs over RESPONSIVE_BATCHES groups of pages, restarting its
 # browser between them. A single Chromium held open across every page grows
@@ -84,6 +96,16 @@ find public -name '*.html' ! -path '*_islands*' -print0 \
 # leave the suite measuring a subset next time. RESPONSIVE_BATCHES=1 gives
 # the old single pass.
 BATCHES="${RESPONSIVE_BATCHES:-5}"
+# RESPONSIVE_GATES picks which gates run, all four by default. CI runs one
+# job per gate: together, at ~980 pages, they outran the 120-minute job
+# limit (layout 24 min, interaction 61 min, then semantics and axe).
+GATES="${RESPONSIVE_GATES:-audit interaction semantics axe}"
+for gate in ${GATES}; do
+  case "${gate}" in
+    audit | interaction | semantics | axe) ;;
+    *) echo "error: unknown gate '${gate}' in RESPONSIVE_GATES" >&2; exit 2 ;;
+  esac
+done
 ALL="$(mktemp)"
 cp tests/responsive/pages.txt "${ALL}"
 PAGES_BACKUP="${ALL}"
@@ -95,7 +117,7 @@ per=$(( (total + BATCHES - 1) / BATCHES ))
 # wrong reason.
 node tests/responsive/clip-selftest.mjs
 
-for gate in audit interaction semantics axe; do
+for gate in ${GATES}; do
   for (( i = 0; i < BATCHES; i++ )); do
     # The blocked-island check looks for a pricing page and falls back to
     # the first page in the list when it finds none, so every batch keeps

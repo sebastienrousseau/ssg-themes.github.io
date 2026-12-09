@@ -1,0 +1,89 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The home page: a hero with up to three calls to action and an optional
+     illustration, up to nine feature cards and an optional banner. Every
+     string and image is the page's front matter. -->
+<section class="hero" aria-labelledby="hero-h">
+  <div class="lu-shell hero-in hero-grid">
+    <div class="hero-copy">
+      <h1 id="hero-h" class="hero-h">{{hero_name}} <span class="hero-h-text">{{hero_text}}</span></h1>
+      <p class="hero-lead">{{tagline}}</p>
+      <p class="hero-actions">
+        {{#if cta_1_label}}<a class="btn btn-primary" href="{{cta_1_url}}">{{cta_1_label}}</a>{{/if}}
+        {{#if cta_2_label}}<a class="btn btn-quiet" href="{{cta_2_url}}">{{cta_2_label}}</a>{{/if}}
+        {{#if cta_3_label}}<a class="btn btn-quiet" href="{{cta_3_url}}">{{cta_3_label}}</a>{{/if}}
+      </p>
+    </div>
+    {{#if hero_image}}<figure class="hero-figure">
+      <img src="{{hero_image}}" width="{{hero_image_width}}" height="{{hero_image_height}}" alt="{{hero_image_alt}}" fetchpriority="high" />
+    </figure>{{/if}}
+  </div>
+</section>
+
+<section class="band band-soft" aria-labelledby="feat-h">
+  <div class="lu-shell">
+    <h2 id="feat-h" class="band-h">{{features_h}}</h2>
+    <ul class="cards">
+      {{#if f1_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f1_icon}}</p>
+        <h3 class="card-h">{{f1_title}}</h3>
+        <p>{{f1_details}}</p>
+      </li>{{/if}}
+      {{#if f2_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f2_icon}}</p>
+        <h3 class="card-h">{{f2_title}}</h3>
+        <p>{{f2_details}}</p>
+      </li>{{/if}}
+      {{#if f3_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f3_icon}}</p>
+        <h3 class="card-h">{{f3_title}}</h3>
+        <p>{{f3_details}}</p>
+      </li>{{/if}}
+      {{#if f4_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f4_icon}}</p>
+        <h3 class="card-h">{{f4_title}}</h3>
+        <p>{{f4_details}}</p>
+      </li>{{/if}}
+      {{#if f5_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f5_icon}}</p>
+        <h3 class="card-h">{{f5_title}}</h3>
+        <p>{{f5_details}}</p>
+      </li>{{/if}}
+      {{#if f6_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f6_icon}}</p>
+        <h3 class="card-h">{{f6_title}}</h3>
+        <p>{{f6_details}}</p>
+      </li>{{/if}}
+      {{#if f7_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f7_icon}}</p>
+        <h3 class="card-h">{{f7_title}}</h3>
+        <p>{{f7_details}}</p>
+      </li>{{/if}}
+      {{#if f8_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f8_icon}}</p>
+        <h3 class="card-h">{{f8_title}}</h3>
+        <p>{{f8_details}}</p>
+      </li>{{/if}}
+      {{#if f9_title}}<li class="card">
+        <p class="card-icon" aria-hidden="true">{{f9_icon}}</p>
+        <h3 class="card-h">{{f9_title}}</h3>
+        <p>{{f9_details}}</p>
+      </li>{{/if}}
+    </ul>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="banner-h">
+  <div class="lu-shell banner">
+    <h2 id="banner-h" class="band-h{{#if banner_image}} visually-hidden{{/if}}">{{banner_h}}</h2>
+    {{#if banner_image}}<figure class="banner-figure">
+      <img src="{{banner_image}}" width="{{banner_image_width}}" height="{{banner_image_height}}" alt="{{banner_alt}}" loading="lazy" />
+      <figcaption><strong>{{banner_caption}}</strong></figcaption>
+    </figure>{{/if}}
+    <div class="prose banner-prose">
+      {{!content}}
+    </div>
+  </div>
+</section>
+{{/block}}

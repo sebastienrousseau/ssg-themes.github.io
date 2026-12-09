@@ -1,0 +1,26 @@
+site_name = "Your product"
+site_title = "Settlement: a multilingual product theme for SSG"
+site_description = "A product theme for payments and finance tools: mega menu, language menu, a terminal hero, long-form reference pages and an in-browser app layout."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/settlement/content"
+template_dir = "themes/settlement/_layouts"
+output_dir = "public/settlement"
+
+# Slugs are translated, not prefixed: `/settlement/about/` pairs with
+# `/settlement/fr/a-propos/`. The pairing comes from `translation_key`.
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

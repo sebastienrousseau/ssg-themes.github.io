@@ -6,7 +6,7 @@
     <title>{{title}}</title>
     <meta name="description" content="{{description}}" />
 
-    <!-- Strict same-origin policy; see README "Security". `form_origin`
+    <!-- Strict same-origin policy; see the Security section of the README. `form_origin`
          must name your form endpoint or the browser blocks the POST. -->
     <meta
       http-equiv="Content-Security-Policy"
@@ -68,8 +68,7 @@
     }
     </script>
 
-    <!-- Skeletonic Stylus core, loaded before the theme's own
-         stylesheet so its @layer skeletonic.* blocks are declared
+    <!-- Skeletonic Stylus core, loaded before the theme stylesheet so its @layer skeletonic.* blocks are declared
          first and the theme wins every overlap. -->
     <link rel="stylesheet" href="{{base_path}}skeletonic.min.css" />
     <link rel="stylesheet" href="{{base_path}}styles.css" />

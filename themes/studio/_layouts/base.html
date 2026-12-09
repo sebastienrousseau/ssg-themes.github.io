@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- `no-js` is removed by theme-init.js. Until then, and forever if
+     scripting is unavailable, the page is complete: only the colour mode
+     control needs script. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <title>{{title}}</title>
+
+    <!-- Same-origin policy. The one image host and the one form host are
+         front matter (img_origin, form_origin), so the layouts name no
+         third party. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               base-uri 'none';
+               object-src 'none';
+               script-src 'self';
+               style-src 'self';
+               img-src 'self' {{img_origin}} data:;
+               font-src 'self';
+               connect-src 'self';
+               manifest-src 'self';
+               form-action 'self' {{form_origin}}"
+    />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <!-- Absolute URLs: Open Graph consumers do not resolve relative paths. -->
+    {{#if social_image}}
+    <meta property="og:image" content="{{social_image}}" />
+    <meta property="og:image:width" content="{{social_image_width}}" />
+    <meta property="og:image:height" content="{{social_image_height}}" />
+    <meta property="og:image:alt" content="{{social_image_alt}}" />
+    <meta name="twitter:image" content="{{social_image}}" />
+    {{/if}}
+
+    <link rel="canonical" href="{{permalink}}" />
+
+    <link rel="alternate" type="application/rss+xml" title="{{brand_name}} - RSS" href="{{site_path}}rss.xml" />
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    {{#if icon_svg}}
+    <link rel="icon" href="{{icon_svg}}" type="image/svg+xml" />
+    {{/if}}
+    {{#if icon_ico}}
+    <link rel="icon" href="{{icon_ico}}" sizes="32x32" />
+    {{/if}}
+    {{#if touch_icon}}
+    <link rel="apple-touch-icon" href="{{touch_icon}}" />
+    {{/if}}
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="{{theme_color}}" />
+
+    <!-- Authored structured data. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "{{brand_name}}",
+            "description": "{{org_description}}",
+            "inLanguage": "{{language}}",
+            "publisher": { "@id": "{{site_url}}#organization" }
+          },
+          {
+            "@type": "{{org_type}}",
+            "@id": "{{site_url}}#organization",
+            "name": "{{brand_name}}",
+            "url": "{{site_url}}",{{#if org_logo}}
+            "logo": "{{org_logo}}",{{/if}}
+            "description": "{{org_description}}"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "publisher": { "@id": "{{site_url}}#organization" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    {{> header}}
+
+    <main id="main">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+  </body>
+</html>

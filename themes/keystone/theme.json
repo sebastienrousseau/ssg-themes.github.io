@@ -1,0 +1,18 @@
+{
+  "name": "keystone",
+  "title": "Keystone",
+  "display_name": "Keystone",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "JavaScript library product theme: a product home page and documentation-style content pages behind a sticky top bar, English and French.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/keystone/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

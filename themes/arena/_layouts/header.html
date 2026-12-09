@@ -1,0 +1,59 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The top bar: the club's address and up to two direct telephone lines,
+     all from front matter. Leave `topbar_text` empty to drop the bar. -->
+{{#if topbar_text}}
+<div class="topbar" role="region" aria-label="{{topbar_aria}}">
+  <div class="wrap topbar-inner">
+    <p class="topbar-item"><strong>{{topbar_label}}</strong> {{topbar_text}}</p>
+    {{#if contact_1_tel}}
+    <p class="topbar-links">
+      <a href="tel:{{contact_1_tel}}"><strong>{{contact_1_label}}</strong> {{contact_1_display}}</a>
+      {{#if contact_2_tel}}<a href="tel:{{contact_2_tel}}"><strong>{{contact_2_label}}</strong> {{contact_2_display}}</a>{{/if}}
+    </p>
+    {{/if}}
+  </div>
+</div>
+{{/if}}
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/" rel="home">
+      <!-- The mark carries the name for assistive technology, so the
+           visible name beside it is not read twice. -->
+      {{#if logo}}<img class="brand-mark" src="{{logo}}" alt="{{name}}" width="38" height="38" />{{/if}}
+      <span class="brand-text">
+        <strong {{#if logo}}aria-hidden="true"{{/if}}>{{name}}</strong>
+        {{#if tagline}}<small>{{tagline}}</small>{{/if}}
+      </span>
+    </a>
+
+    <nav class="site-nav" aria-label="Main">
+      <!-- Always present; CSS hides it on wide screens. -->
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span>Menu</span>
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      </button>
+      <!-- Five sections and one call to action, labels and addresses from
+           front matter (`nav_1_label`/`nav_1_url` ... `nav_cta_url`). -->
+      <ul class="nav-menu" id="navMenu">
+        {{#if nav_1_label}}<li><a class="nav-link" href="{{nav_1_url}}">{{nav_1_label}}</a></li>{{/if}}
+        {{#if nav_2_label}}<li><a class="nav-link" href="{{nav_2_url}}">{{nav_2_label}}</a></li>{{/if}}
+        {{#if nav_3_label}}<li><a class="nav-link" href="{{nav_3_url}}">{{nav_3_label}}</a></li>{{/if}}
+        {{#if nav_4_label}}<li><a class="nav-link" href="{{nav_4_url}}">{{nav_4_label}}</a></li>{{/if}}
+        {{#if nav_5_label}}<li><a class="nav-link" href="{{nav_5_url}}">{{nav_5_label}}</a></li>{{/if}}
+        {{#if nav_cta_label}}<li><a class="nav-link nav-cta" href="{{nav_cta_url}}">{{nav_cta_label}}</a></li>{{/if}}
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <!-- Search trigger slot; main.js moves the generator's button here. -->
+      <span data-ssg-search></span>
+      <!-- Three states: System, Light, Dark. The glyph is drawn by CSS from
+           [data-theme]; #mode-state carries the state into the name. -->
+      <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+        <span class="visually-hidden">Colour theme</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>

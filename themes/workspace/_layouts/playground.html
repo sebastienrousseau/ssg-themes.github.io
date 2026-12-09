@@ -1,0 +1,99 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The playground: three tools behind tabs (generate a sample, look up a
+     code, summarise the data set), every label from front matter (`pg_*`).
+     The app is up to five scripts the page names (`app_script_1` to
+     `app_script_5`); they own #gen-*, #codes-* and #stats-out (README.md). -->
+<section class="hero" aria-labelledby="pg-heading">
+  <div class="container stack">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1 id="pg-heading">{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+    <p class="privacy"><span class="dot" aria-hidden="true"></span>{{pg_privacy}}</p>
+    <p id="status">{{pg_status}}</p>
+  </div>
+</section>
+
+<!-- Scoped: the app brings its own .panel, .row and .field, and every one of
+     those names means something else in the design system. -->
+<div class="playground">
+<nav class="tabs" aria-label="Tools" id="tools">
+  <div class="wrap">
+    <div class="tablist" role="tablist">
+      <button role="tab" type="button" id="tab-generate" aria-controls="panel-generate" aria-selected="true" data-panel="generate">{{pg_tab1}}</button>
+      <button role="tab" type="button" id="tab-codes" aria-controls="panel-codes" aria-selected="false" data-panel="codes">{{pg_tab2}}</button>
+      <button role="tab" type="button" id="tab-stats" aria-controls="panel-stats" aria-selected="false" data-panel="stats">{{pg_tab3}}</button>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+
+  <!-- GENERATE -->
+  <section class="panel" id="panel-generate" data-panel="generate" data-active="true" role="tabpanel" aria-labelledby="tab-generate">
+    <h2>{{pg_gen_title}}</h2>
+    <p class="hint">{{pg_gen_hint}}</p>
+    <div class="row">
+      <div class="field">
+        <label for="gen-type">{{pg_type_label}}</label>
+        <select id="gen-type">{{!pg_type_options}}</select>
+      </div>
+      <div class="field">
+        <label for="gen-preset">{{pg_preset_label}}</label>
+        <select id="gen-preset">{{!pg_preset_options}}</select>
+      </div>
+      <div class="field">
+        <label for="gen-amount">{{pg_amount_label}}</label>
+        <input type="text" id="gen-amount" value="{{pg_amount_value}}" size="10">
+      </div>
+      <button class="act" id="gen-go">Generate</button>
+    </div>
+    <div class="out" id="gen-out"></div>
+  </section>
+
+  <!-- CODES -->
+  <section class="panel" id="panel-codes" data-panel="codes" role="tabpanel" aria-labelledby="tab-codes">
+    <h2>{{pg_codes_title}}</h2>
+    <p class="hint">{{pg_codes_hint}}</p>
+    <div class="row">
+      <div class="field grow-240">
+        <label for="codes-q">{{pg_codes_label}}</label>
+        <input type="text" id="codes-q" value="{{pg_codes_value}}" placeholder="{{pg_codes_placeholder}}">
+      </div>
+      <button class="act" id="codes-go">Look up</button>
+    </div>
+    <div class="out" id="codes-out"></div>
+  </section>
+
+  <!-- STATS -->
+  <section class="panel" id="panel-stats" data-panel="stats" role="tabpanel" aria-labelledby="tab-stats">
+    <h2>{{pg_stats_title}}</h2>
+    <p class="hint">{{pg_stats_hint}}</p>
+    <div class="out" id="stats-out"></div>
+  </section>
+
+  <div class="notice">{{!pg_notice}}</div>
+</div>
+
+<div class="pg-footer">
+  <div class="wrap">{{!pg_footer}}</div>
+</div>
+</div>
+
+<!-- Prose below the tools, for the visitor choosing between this page and
+     the workspace, and for search engines. -->
+<section class="section" aria-labelledby="pg-about-heading">
+  <div class="container prose">
+    <h2 id="pg-about-heading">{{about_heading}}</h2>
+    {{!content}}
+  </div>
+</section>
+
+<!-- Deferred, in order: an engine runtime first, then the app. -->
+{{#if app_script_1}}<script src="{{app_script_1}}" defer></script>{{/if}}
+{{#if app_script_2}}<script src="{{app_script_2}}" defer></script>{{/if}}
+{{#if app_script_3}}<script src="{{app_script_3}}" defer></script>{{/if}}
+{{#if app_script_4}}<script src="{{app_script_4}}" defer></script>{{/if}}
+{{#if app_script_5}}<script src="{{app_script_5}}" defer></script>{{/if}}
+{{/block}}

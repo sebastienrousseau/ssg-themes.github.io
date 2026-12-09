@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Assistant theme shell: one document for every page. Every brand
+     string, icon, link and interface label comes from the page front
+     matter (README.md lists the keys), so the layouts carry no site of
+     their own and a locale carries its own words. -->
+<html lang="{{language}}" class="no-js" data-theme-mode="system">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{#block "title"}}{{title}}{{/block}}</title>
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: {{img_origin}}; media-src 'self' {{media_origin}}; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self'" />
+  <meta name="description" content="{{description}}" />
+  {{#if keywords}}<meta name="keywords" content="{{keywords}}" />{{/if}}
+  {{#if author}}<meta name="author" content="{{author}}" />{{/if}}
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="{{theme_color}}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="{{name}}" />
+  <meta property="og:title" content="{{#block "og_title"}}{{title}}{{/block}}" />
+  <meta property="og:description" content="{{description}}" />
+  <meta property="og:url" content="{{permalink}}" />
+  <meta property="og:locale" content="{{locale}}" />
+  {{#if og_image}}<meta property="og:image" content="{{og_image}}" />
+  <meta property="og:image:width" content="{{og_image_width}}" />
+  <meta property="og:image:height" content="{{og_image_height}}" />
+  <meta property="og:image:alt" content="{{og_image_alt}}" />
+  <meta name="twitter:image" content="{{og_image}}" />{{/if}}
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{title}}" />
+  <meta name="twitter:description" content="{{description}}" />
+  <link rel="canonical" href="{{permalink}}" />
+  {{#if favicon_ico}}<link rel="icon" href="{{favicon_ico}}" sizes="any" />{{/if}}
+  {{#if favicon_svg}}<link rel="icon" href="{{favicon_svg}}" type="image/svg+xml" />{{/if}}
+  {{#if apple_touch_icon}}<link rel="apple-touch-icon" href="{{apple_touch_icon}}" />{{/if}}
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="alternate" type="application/rss+xml" title="{{name}}" href="/rss.xml" />
+  {{#if fonts_css}}<link rel="stylesheet" href="{{fonts_css}}" />{{/if}}
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/theme-init.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "{{site_url}}#website",
+        "url": "{{site_url}}",
+        "name": "{{name}}",
+        "inLanguage": "{{language}}",
+        "publisher": { "@type": "Organization", "name": "{{org_name}}", "url": "{{org_url}}" }
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "{{permalink}}#article",
+        "url": "{{permalink}}",
+        "headline": "{{title}}",
+        "description": "{{description}}",
+        "inLanguage": "{{language}}",
+        "isPartOf": { "@id": "{{site_url}}#website" },
+        "publisher": { "@type": "Organization", "name": "{{org_name}}", "url": "{{org_url}}" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body data-t-search="{{t_search}}" data-t-copy="{{t_copy}}" data-t-copy-label="{{t_copy_label}}" data-t-copied="{{t_copied}}" data-t-copied-status="{{t_copied_status}}" data-t-home="{{t_home}}" data-t-prev="{{t_prev}}" data-t-next="{{t_next}}" data-t-no-match="{{t_no_match}}" data-t-answer-direct="{{t_answer_direct}}" data-t-answer-sources="{{t_answer_sources}}" data-t-answer-sources-lead="{{t_answer_sources_lead}}" data-t-answer-none="{{t_answer_none}}" data-t-answer-none-lead="{{t_answer_none_lead}}" data-t-source="{{t_source}}" data-t-match="{{t_match}}" data-t-install="{{t_install}}" data-sw="{{sw_url}}">
+  <a class="skip-link" href="#main">{{t_skip}}</a>
+  {{> header}}
+  {{#block "main"}}{{/block}}
+  {{> footer}}
+  {{> partials/search}}
+  <p class="visually-hidden" id="sr-status" role="status" aria-live="polite"></p>
+  <script src="/main.js" defer></script>
+</body>
+</html>

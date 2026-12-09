@@ -1,0 +1,186 @@
+---
+
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
+
+title: "Projets"
+name: "Projets"
+subtitle: "De petits outils libres, documentés pour la personne suivante."
+description: "La mise en page project : un titre animé, un catalogue et une section de questions-réponses."
+layout: "project"
+permalink: "https://example.com/fr/projets/"
+url: "https://example.com/profile/fr/projets/"
+id: "https://example.com/fr/projets/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "fr-FR"
+locale: "fr_FR"
+hreflang: "fr"
+translation_key: "projects"
+keywords: "projets, logiciel libre"
+tags: "projets, logiciel libre"
+category: "Writing"
+type: "website"
+menu: "active"
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/matheus-natan-3297593-1920.webp"
+banner_alt: "Photographie abstraite d'exemple."
+banner_width: "1920"
+banner_height: "1187"
+collection_about: "Projets libres"
+faq_entities: "[\u007b\"@type\":\"Question\",\"name\":\"Sous quelle licence sont ces projets ?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Les projets d'exemple sont présentés sous licence MIT. Vérifiez le fichier de licence de tout projet réel que vous publiez.\"\u007d\u007d,\u007b\"@type\":\"Question\",\"name\":\"Comment contribuer ?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Ouvrez un ticket ou proposez une modification avec une courte description. Cette page d'exemple remplace votre propre guide de contribution.\"\u007d\u007d]"
+atom_link: "https://example.com/fr/projets/rss.xml"
+item_guid: "https://example.com/fr/projets/rss.xml"
+item_link: "https://example.com/fr/projets/rss.xml"
+item_title: "Projets"
+item_description: "La mise en page project : un titre animé, un catalogue et une section de questions-réponses."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Projets"
+twitter_title: "Projets"
+twitter_description: "La mise en page project : un titre animé, un catalogue et une section de questions-réponses."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
+twitter_url: "https://example.com/fr/projets/"
+author_website: "https://example.com/fr/projets/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "x-black.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "linkedin-black.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "medium-black.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "youtube-black.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Alex Morgan est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Profile.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Écrits, recherches, conférences et projets d'Alex Morgan, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Contenu d'exemple sous licence MIT."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
+logo_height: "44"
+logo_width: "44"
+measurementID: "G-XXXXXXXXXX"
+rating: "general"
+referrer: "no-referrer"
+revisit-after: "30 days"
+robots: "index, follow"
+short_name: "Profile"
+theme-color: "0, 67, 165"
+viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
+ttl: "60"
+apple_mobile_web_app_orientations: "portrait"
+apple_touch_icon_sizes: "192x192"
+apple-mobile-web-app-capable: "yes"
+apple-mobile-web-app-status-bar-inset: "black"
+apple-mobile-web-app-status-bar-style: "black-translucent"
+apple-touch-fullscreen: "yes"
+msapplication-navbutton-color: "0, 67, 165"
+twitter_card: "summary_large_image"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
+thanks: "Thanks for reading!"
+site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
+site_components: "Static Site Generator, Profile theme"
+site_software: "Static Site Generator, Rust"
+---
+
+<section class="newsroom" aria-labelledby="catalog">
+<header class="cat-section-head">
+<p class="cat-kicker">Catalogue</p>
+<h2 id="catalog" class="cat-headline">Chaque projet, une page chacun.</h2>
+</header>
+<div class="newsroom-grid cat-grid">
+<article class="newsroom-card">
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Boîte à outils</span>
+<h3><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></h3>
+<p class="newsroom-excerpt">Un ensemble d'outils en ligne de commande avec documentation, référence et recettes.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Étude de cas</span>
+<h3><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></h3>
+<p class="newsroom-excerpt">Un récit plus long d'un projet, dans la mise en page story.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Portail</span>
+<h3><a href="/fr/suite/index.html">Logiciel libre</a></h3>
+<p class="newsroom-excerpt">Le portail qui liste chaque projet et sa documentation.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section class="qa" aria-labelledby="qa-heading">
+<header class="qa-head">
+<h2 id="qa-heading" class="qa-headline">Des questions ? <span class="qa-headline-soft">Des réponses.</span></h2>
+</header>
+<section class="qa-list">
+<details class="qa-item">
+<summary class="qa-q">Sous quelle licence sont ces projets ?</summary>
+<section class="qa-a"><p>Les projets d'exemple sont présentés sous licence MIT. Vérifiez le fichier de licence de tout projet réel que vous publiez.</p></section>
+</details>
+<details class="qa-item">
+<summary class="qa-q">Comment contribuer ?</summary>
+<section class="qa-a"><p>Ouvrez un ticket ou proposez une modification avec une courte description. Cette page d'exemple remplace votre propre guide de contribution.</p></section>
+</details>
+</section>
+</section>

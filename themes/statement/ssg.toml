@@ -1,0 +1,21 @@
+# Statement: a site-tier theme for a bank-statement parser library.
+# base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: ISO 20022 bank statements in Python"
+site_description = "A sample bank-statement parser library: read ISO 20022 camt.053, camt.052 and camt.054 statements and generate validated reversing entries."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/statement/content"
+template_dir = "themes/statement/_layouts"
+output_dir = "public/statement"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

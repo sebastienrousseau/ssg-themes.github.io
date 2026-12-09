@@ -1,0 +1,23 @@
+{{#extends "base"}}
+{{#block "main"}}
+<div class="container masthead">
+  <figure class="brand">
+    <a href="{{site_path}}" rel="home" aria-label="{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home">
+      {{#if logo_on_light}}
+      <img class="logo-on-light" src="{{site_path}}{{logo_on_light}}" alt="" aria-hidden="true" width="{{logo_width}}" height="{{logo_height}}" />
+      {{/if}}
+      {{#if logo_on_dark}}
+      <img class="logo-on-dark" src="{{site_path}}{{logo_on_dark}}" alt="" aria-hidden="true" width="{{logo_width}}" height="{{logo_height}}" />
+      {{/if}}
+      {{#if brand_mark}}
+      <span class="wordmark" aria-hidden="true">{{brand_mark}}</span>
+      {{/if}}
+    </a>
+    <figcaption>{{brand_name}}</figcaption>
+  </figure>
+  <h1>{{headline}}</h1>
+  <p class="subtitle"><em>{{subtitle}}</em></p>
+  <p class="lead">{{lead}}</p>
+  <p><a class="button" href="{{site_path}}">Go to the home page</a></p>
+</div>
+{{/block}}

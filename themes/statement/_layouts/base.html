@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- The shared PRISM shell. `no-js` is removed before first paint. The
+     site name, origin, images, publisher and software facts come from the
+     page front matter (see README.md). -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta itemprop="datePublished" content="{{item_pub_date}}" id="date" />
+    <meta itemprop="dateModified" content="{{last_build_date}}" id="last-modified" />
+    <title>{{title}}</title>
+
+    <!-- Same-origin scripts, styles and fonts. Images come only from
+         cloudcdn.pro. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: https://cloudcdn.pro; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self'"
+    />
+    <meta http-equiv="Permissions-Policy" content="accelerometer=(), autoplay=(self), camera=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), microphone=(), payment=(), usb=()" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <meta property="og:image" content="{{social_image}}" />
+    <meta property="og:image:alt" content="{{social_image_alt}}" />
+    <meta name="twitter:image" content="{{social_image}}" />
+    <meta name="accessibility" content="ARIA, fullKeyboardControl, noFlashingHazard" />
+
+    <link rel="alternate" href="{{url}}" hreflang="{{hreflang}}" />
+    <link rel="canonical" href="{{url}}" />
+    <link rel="alternate" type="application/rss+xml" title="{{brand_name}} RSS" href="/rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{brand_name}} Atom" href="/atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{brand_name}} JSON Feed" href="/feed.json" />
+    <link rel="manifest" href="/manifest.json" />
+    {{#if icon_url}}<link rel="icon" type="image/svg+xml" href="{{icon_url}}" sizes="any" />{{/if}}
+    {{#if touch_icon_url}}<link rel="apple-touch-icon" href="{{touch_icon_url}}" />{{/if}}
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)" />
+    <meta name="view-transition" content="same-origin" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_origin}}/#website",
+            "url": "{{site_origin}}/",
+            "name": "{{brand_name}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "publisher": { "@id": "{{site_origin}}/#author" }
+          },
+          {
+            "@type": "{{publisher_type}}",
+            "@id": "{{site_origin}}/#author",
+            "name": "{{publisher_name}}",
+            "url": "{{publisher_url}}"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "{{site_origin}}/#{{app_id}}",
+            "name": "{{brand_name}}",
+            "description": "{{app_description}}",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Linux, macOS, Windows",
+            "programmingLanguage": "{{app_language}}",
+            "license": {{!app_license}},
+            "codeRepository": "{{repo_url}}",
+            "downloadUrl": "{{package_url}}",
+            "author": { "@id": "{{site_origin}}/#author" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{url}}#webpage",
+            "url": "{{url}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_origin}}/#website" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <!-- PRISM, followed only by the theme component extensions. Both
+         stylesheets and the PRISM scripts live in _layouts/, so ssg
+         fingerprints them and adds integrity hashes. The latin subset of
+         the interface face is preloaded; latin-ext is fetched on demand. -->
+    <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <link rel="stylesheet" href="{{site_path}}statement-prism.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+    {{#block "head"}}{{/block}}
+  </head>
+
+  <body class="prism-theme">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    {{> header}}
+
+    <main id="main-content">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+    <script src="{{site_path}}statement-prism.js" defer></script>
+    {{#block "scripts"}}{{/block}}
+  </body>
+</html>

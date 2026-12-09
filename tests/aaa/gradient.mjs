@@ -23,7 +23,7 @@ import { PNG } from 'pngjs';
 const BASE = process.env.BASE || 'http://127.0.0.1:8732';
 const SEL = [
   '.brand-mark', '.hero h1', '.hero .lead',
-  // sebastienrousseau: text on a photograph or a gradient, which axe
+  // profile: text on a photograph or a gradient, which axe
   // cannot rule on and scripts/pa11y.sh therefore leaves to this gate.
   '.feat-finale .feat-eyebrow', '.feat-finale .feat-headline', '.feat-finale .feat-sub',
   '.feat-finale .pill.ghost', '.pl-topper h1', '.pl-topper .sub',
@@ -37,6 +37,14 @@ const SEL = [
   '.feat-hero .feat-cta .pill.ghost', '.feat-hero .hero-creds',
   // The Contact note sits over the clock's glow.
   '.contact-aside-note', '.contact-aside-note a',
+  // ride: the crest caption, the text wordmark that stands in for a crest
+  // image, and the subtitle sit on the dimmed hero
+  // video (its poster when motion is reduced), which axe cannot rule on.
+  '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
+  // syntax: the masthead copy sits on a dark gradient and the use-case
+  // captions on photographs, which axe cannot rule on.
+  '.style-syntax .page-banner .eyebrow', '.style-syntax .page-banner h1', '.style-syntax .page-banner .lead', '.style-syntax .page-banner .btn',
+  '.style-syntax .hero-install code', '.style-syntax .hero-install .prompt', '.style-syntax .trust-strip li', '.style-syntax .usecase h3', '.style-syntax .usecase p',
 ];
 // A colour transition on the text would fade it out over the second capture
 // and leave half a glyph in the "ground": a white link on black read 2.7:1.

@@ -1,0 +1,26 @@
+# Sample site for the Journal theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: structured logging"
+site_description = "Sample site for an open-source logging library, built with the Journal theme."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/journal/content"
+template_dir = "themes/journal/_layouts"
+output_dir = "public/journal"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

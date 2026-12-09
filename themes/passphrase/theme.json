@@ -1,0 +1,24 @@
+{
+  "name": "passphrase",
+  "display_name": "Passphrase",
+  "version": "1.0.0",
+  "license": "MIT",
+  "category": "Developer Tools",
+  "description": "Password-generator app theme: entropy estimators, offline Diceware tables and interactive configuration consoles.",
+  "author": "SSG Theme Suite",
+  "origin": "https://example.com",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/passphrase/",
+  "demosite": "https://themes.static-site-generator.com/passphrase/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "entropy-calculator",
+    "interactive-generator",
+    "print-stylesheet"
+  ],
+  "title": "Passphrase"
+}

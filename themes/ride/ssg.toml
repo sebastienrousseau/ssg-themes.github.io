@@ -1,0 +1,21 @@
+# Ride: a site-tier theme for a cycling and training club, with sample
+# pages. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Example Cycling Club"
+site_title = "Example Cycling Club: Ride together"
+site_description = "Example Cycling Club offers structured training and friendly group rides for cyclists of every level."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/ride/content"
+template_dir = "themes/ride/_layouts"
+output_dir = "public/ride"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

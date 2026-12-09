@@ -1,0 +1,23 @@
+{{#extends "base"}}
+{{#block "main"}}
+        <section class="ap-hero">
+      <h1>{{name}}</h1>
+      <p class="sub">{{subtitle}}</p>
+    </section>
+
+    <main id="main" class="content ap-section">
+      <div class="wrap">{{!content}}</div>
+    </main>
+
+<!-- gen-layouts:footer-start -->
+{{/block}}
+{{#block "schema"}}
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+{{!schema_graph}}
+    </script>
+
+        <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","about":"{{collection_about}}","author":{"@id":"{{brand_url}}#person"},"isPartOf":{"@id":"{{brand_url}}#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}{{#if faq_entities}},{"@type":"FAQPage","@id":"{{url}}#faq","mainEntity":{{!faq_entities}}}{{/if}}]}
+    </script>
+{{/block}}

@@ -1,0 +1,35 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="hero" aria-labelledby="hero-title">
+  <!-- Decorative: muted, no captions needed. preload="none" fetches
+       nothing until play(): main.js plays it after the page has loaded,
+       and not at all when the visitor asks for reduced motion or reduced
+       data, so the still frame (the poster) is all a first view
+       downloads. The source is markup, never copied from the DOM by
+       script. -->
+  {{#if video_src}}
+  <video class="hero-video" muted loop playsinline preload="none" width="960" height="540" poster="{{site_path}}{{video_poster}}" aria-hidden="true" tabindex="-1"><source src="{{site_path}}{{video_src}}" type="video/mp4" /></video>
+  {{/if}}
+  <figure class="brand">
+    <a href="{{site_path}}" rel="home" aria-label="{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home">
+      {{#if logo_on_dark}}
+      <img src="{{site_path}}{{logo_on_dark}}" alt="" aria-hidden="true" width="{{logo_width}}" height="{{logo_height}}" />
+      {{/if}}
+      {{#if brand_mark}}
+      <span class="wordmark" aria-hidden="true">{{brand_mark}}</span>
+      {{/if}}
+    </a>
+    <figcaption>{{brand_name}}</figcaption>
+  </figure>
+  <h1 id="hero-title">{{headline}}</h1>
+  <p class="subtitle"><em>{{subtitle}}</em></p>
+  <p class="lead">{{lead}}</p>
+  <a class="arrow-link" href="#section" aria-label="Learn more">
+    <img src="{{site_path}}assets/images/arrow.svg" width="60" height="33" alt="" aria-hidden="true" />
+  </a>
+</section>
+
+<div class="container">
+  {{!content}}
+</div>
+{{/block}}

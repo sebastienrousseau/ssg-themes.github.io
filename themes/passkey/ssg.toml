@@ -1,0 +1,26 @@
+# Sample configuration of the Passkey theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your App"
+site_title = "Your App: strong passwords on your desktop"
+site_description = "Your App is a free, open-source desktop app for macOS, Linux and Windows that creates strong, unique and random passwords on your device."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/passkey/content"
+template_dir = "themes/passkey/_layouts"
+output_dir = "public/passkey"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "de", "es", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

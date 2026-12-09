@@ -1,0 +1,549 @@
+/* SPDX-License-Identifier: MIT */
+
+/* ---------------------------------------------------------------------------
+   Shell
+   --------------------------------------------------------------------------- */
+
+/* The hero sits outside .playground in the markup, so the old `.playground
+   .hero` rule never matched anything and the section kept the full landing-page
+   padding. Above a strip of tools that reads as a void rather than as space.
+   This stylesheet is only linked on this page, so the bare selector is scoped
+   by the page, not by luck. */
+.hero {
+  padding-block-start: var(--space-l);
+  padding-block-end: clamp(1.25rem, 2.5vw, 2rem);
+}
+
+.playground * {
+  box-sizing: border-box;
+}
+
+/* The app uses .wrap for its own content columns. It is not site chrome and
+   cannot be dropped: without it every panel sits flush against the viewport
+   edge with no width limit. */
+.playground .wrap {
+  width: min(72rem, 100% - 2.5rem);
+  margin-inline: auto;
+}
+
+/* The privacy pill and the status line live in the hero, which sits outside
+   .playground in the markup. Scoping them under it meant neither rule ever
+   matched: the pill rendered as plain body text and the status line lost its
+   monospace treatment. Unscoped is correct here, because this stylesheet is
+   only linked on this page. */
+.privacy {
+  display: inline-flex;
+  /* The hero is a stack, which stretches its children: without this the pill
+     runs the full width of the column and stops reading as a badge. */
+  width: fit-content;
+  align-self: start;
+  align-items: center;
+  gap: 0.55rem;
+  background: var(--good-bg);
+  color: var(--good);
+  border-radius: 999px;
+  padding: 0.4rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.privacy .dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+
+#status {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  margin-top: 1.1rem;
+}
+
+#status.ready { color: var(--good); }
+#status.error { color: var(--crit); }
+
+/* ---------------------------------------------------------------------------
+   Tools
+   --------------------------------------------------------------------------- */
+
+/* A segmented control rather than a strip of uppercase mono labels. Ten tools
+   is a lot to present at once, and shouting each one in letterspaced capitals
+   made the row read as decoration instead of as the navigation it is. */
+.playground nav.tabs {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  padding-block: 0.85rem;
+  margin-top: 0;
+  /* Opaque first: if color-mix is unsupported the bar still has a background
+     rather than letting the panel scroll through it. */
+  background: var(--bg);
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.playground .tablist {
+  display: flex;
+  gap: 0.25rem;
+  overflow-x: auto;
+  padding: 0.25rem;
+  margin: 0;
+  list-style: none;
+  scrollbar-width: thin;
+  background: var(--bg-soft);
+  border: 1px solid var(--line-soft);
+  border-radius: 999px;
+}
+
+.playground .tablist button {
+  appearance: none;
+  min-height: 44px;
+  background: none;
+  /* Transparent, not none: forced colours paint it, so the tab keeps an
+     outline when backgrounds are dropped. */
+  border: 1px solid transparent;
+  border-radius: 999px;
+  padding: 0.5rem 0.95rem;
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: var(--ink-muted);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.playground .tablist button:hover {
+  color: var(--ink);
+  background: var(--surface);
+}
+
+.playground .tablist button[aria-selected="true"] {
+  color: var(--accent-ink, var(--surface));
+  background: var(--accent);
+  font-weight: 600;
+}
+
+.playground .tablist button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------------------------------------------------
+   Panels
+   --------------------------------------------------------------------------- */
+
+.playground .panel {
+  display: none;
+  padding: 2.25rem 0 3rem;
+}
+
+.playground .panel[data-active="true"] {
+  display: block;
+}
+
+/* Sans, like every other heading on the site. This was set in Spectral, a
+   serif the rest of the site does not use anywhere. */
+.playground .panel h2 {
+  font-size: 1.55rem;
+  font-weight: 600;
+  letter-spacing: -0.018em;
+  line-height: 1.2;
+  margin: 0 0 0.45rem;
+}
+
+.playground .panel p.hint {
+  color: var(--ink-muted);
+  font-size: 0.94rem;
+  line-height: 1.6;
+  margin: 0 0 1.5rem;
+  max-width: 66ch;
+}
+
+/* ---------------------------------------------------------------------------
+   Controls
+   --------------------------------------------------------------------------- */
+
+.playground .row {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  margin-bottom: 1rem;
+}
+
+.playground .field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  /* A flex item refuses to shrink below its content by default, and the
+     content here is a `select` as wide as its longest option. */
+  min-width: 0;
+}
+
+.playground .field label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.playground input[type="text"],
+.playground select,
+.playground textarea {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.6rem 0.75rem;
+}
+
+.playground select {
+  font-family: inherit;
+  /* A `select` sizes itself to its widest option, and the widest here is
+     a long sample name. At 320px that made the
+     control 353px wide inside a 280px column and the whole page scrolled
+     sideways, which is the one thing WCAG 1.4.10 asks a layout not to do. */
+  width: 100%;
+  max-width: 100%;
+}
+
+.playground input[type="text"]:focus,
+.playground select:focus,
+.playground textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -1px;
+  border-color: var(--accent);
+}
+
+.playground textarea {
+  width: 100%;
+  min-height: 190px;
+  line-height: 1.55;
+  resize: vertical;
+  tab-size: 2;
+}
+
+.playground button.act {
+  appearance: none;
+  min-height: 44px;
+  background: var(--accent);
+  color: var(--accent-ink, var(--surface));
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  padding: 0.55rem 1.15rem;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: filter 120ms ease, border-color 120ms ease;
+}
+
+.playground button.act:hover {
+  filter: brightness(1.08);
+}
+
+.playground button.act:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+/* Secondary actions sit back: they are offers, not the thing to press. */
+.playground button.act.ghost {
+  background: none;
+  color: var(--accent);
+  border-color: var(--line);
+  font-weight: 500;
+}
+
+.playground button.act.ghost:hover {
+  filter: none;
+  border-color: var(--accent);
+}
+
+.playground button.act:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  filter: none;
+}
+
+/* ---------------------------------------------------------------------------
+   Output
+   --------------------------------------------------------------------------- */
+
+.playground .out {
+  margin-top: 1.3rem;
+}
+
+.playground pre.code {
+  background: var(--bg-soft);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-sm);
+  padding: 1rem 1.1rem;
+  overflow-x: auto;
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+}
+
+.playground .empty {
+  color: var(--ink-muted);
+  font-size: 0.92rem;
+}
+
+.playground .verdict {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1.05rem;
+  border-radius: var(--radius-sm);
+  margin-bottom: 1.1rem;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.playground .verdict.pass { background: var(--good-bg); color: var(--good); }
+.playground .verdict.fail { background: var(--crit-bg); color: var(--crit); }
+.playground .verdict.warn { background: var(--warn-bg); color: var(--warn); }
+
+.playground ul.issues {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.playground ul.issues li {
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+}
+
+.playground .issue-head {
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin-bottom: 0.3rem;
+}
+
+.playground .issue-rule { font-weight: 600; font-size: 0.92rem; }
+.playground .issue-msg { font-size: 0.9rem; color: var(--ink-soft); }
+
+.playground .issue-val {
+  font-family: var(--font-mono);
+  font-size: 0.79rem;
+  color: var(--ink-muted);
+  margin-top: 0.25rem;
+  word-break: break-all;
+}
+
+.playground .chip {
+  font-family: var(--font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.25em 0.6em;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.playground .chip.err { background: var(--crit-bg); color: var(--crit); }
+.playground .chip.warnc { background: var(--warn-bg); color: var(--warn); }
+.playground .chip.info { background: var(--bg-soft); color: var(--ink-muted); }
+.playground .chip.ok { background: var(--good-bg); color: var(--good); }
+
+/* ---------------------------------------------------------------------------
+   Tables
+   --------------------------------------------------------------------------- */
+
+.playground .tablewrap {
+  overflow-x: auto;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+}
+
+.playground table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.88rem;
+  min-width: 520px;
+}
+
+.playground th,
+.playground td {
+  text-align: left;
+  padding: 0.6rem 0.85rem;
+  border-bottom: 1px solid var(--line-soft);
+  vertical-align: top;
+}
+
+.playground thead th {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  background: var(--bg-soft);
+  border-bottom: 1px solid var(--line);
+  white-space: nowrap;
+}
+
+.playground tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+/* Digits in a column only line up with tabular figures. */
+.playground td.mono {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.playground td a { color: var(--accent); }
+
+.playground .bar {
+  display: inline-block;
+  height: 8px;
+  background: var(--accent);
+  border-radius: 999px;
+  vertical-align: middle;
+}
+
+/* ---------------------------------------------------------------------------
+   Notices
+   --------------------------------------------------------------------------- */
+
+.playground .notice {
+  border: 1px solid var(--line-soft);
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  padding: 1rem 1.15rem;
+  border-radius: var(--radius-sm);
+  margin-top: 1.2rem;
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.playground .notice a { color: var(--accent); }
+.playground .notice strong { color: var(--ink); }
+
+.playground .sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+
+/* ---------------------------------------------------------------------------
+   Classes replacing inline style attributes.
+
+   The site's CSP is style-src 'self', which blocks style="..." in markup. The
+   playground generated nine of them, so they were silently dropped: bold text
+   that should have been regular, table cells that would not wrap, and -- the
+   one that actually broke something -- the distribution bars, whose entire
+   width was an inline style and therefore never applied.
+   --------------------------------------------------------------------------- */
+
+.playground .fw-normal { font-weight: 400; }
+.playground .wrap-normal { white-space: normal; }
+.playground .mb-block { margin-bottom: 1.2rem; }
+.playground .mt-tight { margin-top: 0.35rem; }
+.playground .mt-loose { margin-top: 0.8rem; }
+.playground .mt-section { margin-top: 2rem; }
+.playground .lede-tight { margin-top: 0; margin-bottom: 1.4rem; }
+.playground .items-stretch { align-items: stretch; }
+
+.playground .pct {
+  font-size: 0.79rem;
+  color: var(--ink-muted);
+}
+
+.playground .grow-240,
+.playground .grow-260,
+.playground .grow-280 {
+  flex: 1;
+}
+
+.playground .grow-240 { min-width: 240px; }
+.playground .grow-260 { min-width: 260px; }
+.playground .grow-280 { min-width: 280px; }
+
+/* ---------------------------------------------------------------------------
+   Local catalogue picker
+
+   The visitor points the page at the schemas they downloaded themselves. The
+   status line is the load-bearing part of the interface: it has to say where
+   the files came from and that they stayed put, because "select a folder" on
+   a payments site is a reasonable thing to hesitate over.
+   --------------------------------------------------------------------------- */
+
+.playground .cat-picker {
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  padding: 1rem 1.1rem;
+  margin-bottom: 1.2rem;
+  background: var(--bg-soft);
+}
+
+.playground .cat-status {
+  margin: 0.6rem 0 0;
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+}
+
+.playground .cat-status.is-ready { color: var(--good); }
+.playground .cat-status.is-error { color: var(--crit); }
+
+/* A disabled picker is not a broken one -- the browser simply cannot do it,
+   and the status line says so. */
+.playground #cat-pick:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Nothing to forget until something has been chosen. */
+.playground #cat-forget { display: none; }
+body.has-catalogue .playground #cat-forget { display: inline-flex; }
+
+/* The sticky tool bar and the segmented control both animate; neither should
+   when the visitor has asked for less motion. The previous version of this
+   block opened with a rule that had no selector at all. */
+@media (prefers-reduced-motion: reduce) {
+  .playground *,
+  .playground *::before,
+  .playground *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* The install command is a single unbroken token — no space, no hyphen, so no
+   break opportunity — and at 320px it reached 486px wide and took the page
+   with it. Breaking anywhere is right for a URL: it is read, not parsed. */
+.playground code {
+  overflow-wrap: anywhere;
+}
+
+/* On paper the tool bar is a heading row, not a sticky strip that would
+   repeat at the top of every printed page. */
+@media print {
+  .playground nav.tabs {
+    position: static;
+  }
+}

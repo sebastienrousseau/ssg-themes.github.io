@@ -1,0 +1,25 @@
+<header class="site-controls">
+  {{#if video}}
+  <!-- Shown by main.js once the background video plays (WCAG 2.2.2). -->
+  <button class="round-control" id="video-toggle" type="button" aria-pressed="false" hidden>
+    <span class="visually-hidden">Pause the background video</span>
+    <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>
+    <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4l13 8-13 8z" /></svg>
+  </button>
+  {{/if}}
+  <!-- Search trigger slot: the generator puts its search button here. -->
+  <span data-ssg-search></span>
+
+  <!-- Icon swapped by CSS on [data-theme]; no scripted relabelling. -->
+  <button
+    class="theme-toggle"
+    id="mode-toggle"
+    type="button"
+    data-label-light="Light"
+    data-label-dark="Dark"
+  >
+    <span class="visually-hidden">Theme</span>
+    <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+    <span class="theme-icon" aria-hidden="true"></span>
+  </button>
+</header>

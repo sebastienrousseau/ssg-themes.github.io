@@ -1,0 +1,70 @@
+    <footer class="ap-foot">
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <h2 class="ap-foot-title">{{brand_name}}</h2>
+            <ul>
+              <li><a href="/about/index.html">About</a></li>
+              <li><a href="/contact/index.html">Contact</a></li>
+              <li><a href="/speaking/index.html">Speaking</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="ap-foot-title">Writing</h2>
+            <ul>
+              <li><a href="/articles/index.html">Articles</a></li>
+              <li><a href="/research/index.html">Research</a></li>
+              <li><a href="/papers/index.html">Papers</a></li>
+              <li><a href="/topics/index.html">Topics</a></li>
+              <li><a href="/tags/index.html">Tags</a></li>
+              <li><a href="/rss.xml">RSS</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="ap-foot-title">Work</h2>
+            <ul>
+              <li><a href="/projects/index.html">Projects</a></li><li><a href="/{{product_slug}}/index.html">{{product_short_name}}</a></li>
+              <li><a href="/trust/index.html">Trust</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="ap-foot-title">Reach</h2>
+            <ul>
+              <li><a href="{{social_1_url}}" target="_blank" rel="noopener noreferrer">{{social_1_label}}</a></li>
+              <li><a href="{{social_2_url}}" target="_blank" rel="noopener noreferrer">{{social_2_label}}</a></li>
+              <li><a href="{{social_3_url}}" target="_blank" rel="noopener noreferrer">{{social_3_label}}</a></li>
+              <li><a href="{{social_4_url}}" target="_blank" rel="noopener noreferrer">{{social_4_label}}</a></li>
+              <li><a href="/playlists/index.html">Playlists</a></li>
+            </ul>
+          </div>
+        </div>
+{{#block "newsletter"}}        <form class="ap-newsletter" action="{{newsletter_action}}" method="post" aria-label="Newsletter signup">
+          <label for="ap-newsletter-email" class="ap-newsletter-label">{{newsletter_label}}</label>
+          <div class="ap-newsletter-row">
+            <input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="{{newsletter_placeholder}}" />
+            <input type="hidden" name="_subject" value="New newsletter subscriber" />
+            <input type="hidden" name="_resource" value="newsletter" />
+            <button type="submit">Subscribe</button>
+          </div>
+        </form>
+{{/block}}        <div class="legal">
+          <span>{{copyright}}</span>
+          <nav class="social" aria-label="Social links">
+            <a href="{{social_1_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_1_label}}"><img src="{{cdn}}/common/images/buttons/{{social_1_icon}}" alt="{{brand_name}} on {{social_1_alt}}" width="18" height="18" /></a>
+            <a href="{{social_2_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_2_label}}"><img src="{{cdn}}/common/images/buttons/{{social_2_icon}}" alt="{{brand_name}} on {{social_2_alt}}" width="18" height="18" /></a>
+            <a href="{{social_3_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_3_label}}"><img src="{{cdn}}/common/images/buttons/{{social_3_icon}}" alt="{{brand_name}} on {{social_3_alt}}" width="18" height="18" /></a>
+            <a href="{{social_4_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_4_label}}"><img src="{{cdn}}/common/images/buttons/{{social_4_icon}}" alt="{{brand_name}} on {{social_4_alt}}" width="18" height="18" /></a>
+          </nav>
+          <p class="ap-foot-disclosure">{{footer_disclosure}} <a href="/editorial/index.html#conflicts">Disclosure policy</a></p>
+          <p>
+            <a href="/editorial/index.html">Editorial policy</a> ·
+            <a href="/accessibility/index.html">Accessibility</a> ·
+            <a href="/privacy/index.html">Privacy</a> ·
+            <a href="/terms/index.html">Terms</a> ·
+            <a href="/made-with-static-site-generator/index.html">Made with Static Site Generator</a> ·
+            <a href="https://www.thegreenwebfoundation.org/green-web-check/?url={{brand_domain}}" target="_blank" rel="noopener noreferrer" title="Hosted on 100% renewable energy (Cloudflare), estimated with the Sustainable Web Design v4 model">Carbon: ~0.04 g/visit · green-hosted</a> ·
+            <a href="{{signatures_url}}" target="_blank" rel="noopener noreferrer" title="Every dated article is signed with Sigstore. Verify the bytes match what was published">Verify signatures</a>
+          </p>
+        </div>
+      </div>
+    </footer>

@@ -1,0 +1,35 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Top bar: brand, up to six section links (nav_N_cur marks the current
+     section; nav_N_external gives an off-site link rel=noopener noreferrer),
+     the search slot and the System / Light / Dark control. -->
+<header class="masthead">
+  <div class="lu-shell masthead-in">
+    <a class="brand" href="{{site_path}}">
+      {{#if logo}}<img class="brand-mark" src="{{logo}}" width="28" height="28" alt="" />{{/if}}
+      <span class="brand-name">{{brand_label}}</span>
+    </a>
+
+    <button class="nav-btn" type="button" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+      <ul class="nav-list">
+        {{#if nav_1_label}}<li><a href="{{nav_1_url}}"{{!nav_1_cur}}{{#if nav_1_external}} rel="noopener noreferrer"{{/if}}>{{nav_1_label}}</a></li>{{/if}}
+        {{#if nav_2_label}}<li><a href="{{nav_2_url}}"{{!nav_2_cur}}{{#if nav_2_external}} rel="noopener noreferrer"{{/if}}>{{nav_2_label}}</a></li>{{/if}}
+        {{#if nav_3_label}}<li><a href="{{nav_3_url}}"{{!nav_3_cur}}{{#if nav_3_external}} rel="noopener noreferrer"{{/if}}>{{nav_3_label}}</a></li>{{/if}}
+        {{#if nav_4_label}}<li><a href="{{nav_4_url}}"{{!nav_4_cur}}{{#if nav_4_external}} rel="noopener noreferrer"{{/if}}>{{nav_4_label}}</a></li>{{/if}}
+        {{#if nav_5_label}}<li><a href="{{nav_5_url}}"{{!nav_5_cur}}{{#if nav_5_external}} rel="noopener noreferrer"{{/if}}>{{nav_5_label}}</a></li>{{/if}}
+        {{#if nav_6_label}}<li><a href="{{nav_6_url}}"{{!nav_6_cur}}{{#if nav_6_external}} rel="noopener noreferrer"{{/if}}>{{nav_6_label}}</a></li>{{/if}}
+      </ul>
+    </nav>
+
+    <div class="masthead-tools">
+      <!-- Search trigger slot: the generator puts its search button here. -->
+      <span data-ssg-search></span>
+      <button class="theme-toggle" type="button" id="mode-toggle" data-label-light="Light" data-label-dark="Dark">
+        <span class="visually-hidden">Colour theme:</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>

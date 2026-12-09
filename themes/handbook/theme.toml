@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Handbook"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "A single-page setup guide: a header with the section links and a three-state mode control, a soft hero with two calls to action and a picture, the whole guide in one reading column with a contents list and wrapping command blocks, an appendix page and a 404, on AAA-gated blue light and dark tokens. Every name, link, image and software fact comes from front matter."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/handbook/"
+
+# The layouts need nothing newer than the gallery's floor; sites using
+# them build with the latest ssg.
+min_version = "0.0.50"
+
+# The production layouts of a live site, kept byte-identical to it by that
+# site's CI (see README.md). They are anonymous: the site's name, links,
+# images, software facts and copyright holder are front matter.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 96
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",    # canonical host and sample links
+]
+
+tags = ["documentation","guide","setup","single-page","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","search"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

@@ -1,0 +1,835 @@
+/*
+ * SPDX-License-Identifier: MIT
+ *
+ * Keyless: bento cards, pill buttons and one bright accent, on a flat
+ * white or near-black ground. Every colour is a token below, in the
+ * gallery vocabulary (--bg, --surface, --ink, --accent, --line, ...).
+ * The gallery contrast gate holds each text pair to WCAG AAA (7:1) and
+ * each control border and focus ring to 3:1, in both schemes and in
+ * the Display P3 restatement after the token blocks.
+ */
+
+/* --- 1. Tokens ----------------------------------------------------------- */
+:root,
+:root[data-theme="light"] {
+  --bg: #ffffff;
+  --surface: #f5f5f7;
+  --surface-soft: #f5f5f7;
+  --ink: #0d0d11;
+  --ink-soft: #4a4a52;
+  --ink-muted: #4a4a52;
+  --accent: #4d5600;
+  --accent-ink: #ffffff;
+  --accent-hover: #3d4400;
+  --accent-soft: #f3f5e6;
+  --on-accent-soft: #4d5600;
+  --focus: #4d5600;
+  --line: #8a8a94;
+  --hairline: #e6e6ea;
+  --icon-bg: #f0f2e0;
+  --mark-filter: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d0d11;
+    --surface: #141418;
+    --surface-soft: #141418;
+    --ink: #ffffff;
+    --ink-soft: #a0a0ab;
+    --ink-muted: #a0a0ab;
+    --accent: #dfff00;
+    --accent-ink: #0d0d11;
+    --accent-hover: #ecff66;
+    --accent-soft: #1e2009;
+    --on-accent-soft: #dfff00;
+    --focus: #dfff00;
+    --line: #75757f;
+    --hairline: #26262c;
+    --icon-bg: #20230a;
+    --mark-filter: invert(1);
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0d0d11;
+  --surface: #141418;
+  --surface-soft: #141418;
+  --ink: #ffffff;
+  --ink-soft: #a0a0ab;
+  --ink-muted: #a0a0ab;
+  --accent: #dfff00;
+  --accent-ink: #0d0d11;
+  --accent-hover: #ecff66;
+  --accent-soft: #1e2009;
+  --on-accent-soft: #dfff00;
+  --focus: #dfff00;
+  --line: #75757f;
+  --hairline: #26262c;
+  --icon-bg: #20230a;
+  --mark-filter: invert(1);
+}
+
+/* Wide-gamut displays get the accent at full chroma; the gate checks
+   these against the same thresholds as the sRGB values above. */
+@media (color-gamut: p3) {
+  :root,
+  :root[data-theme="light"] {
+    --accent: color(display-p3 0.3 0.335 0.02);
+    --focus: color(display-p3 0.3 0.335 0.02);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: color(display-p3 0.88 1 0.3);
+      --focus: color(display-p3 0.88 1 0.3);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --accent: color(display-p3 0.88 1 0.3);
+    --focus: color(display-p3 0.88 1 0.3);
+  }
+}
+
+/* --- 2. Base ------------------------------------------------------------- */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.92em;
+  overflow-wrap: anywhere;
+}
+
+pre {
+  max-width: 100%;
+  box-sizing: border-box;
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  white-space: break-spaces;
+  overflow-wrap: anywhere;
+}
+
+pre code {
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+  white-space: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+main:focus {
+  outline: none;
+}
+
+/* Above the top bar until focused; never moved sideways. */
+.skip-link {
+  position: absolute;
+  top: -64px;
+  left: 0;
+  z-index: 1000;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font-weight: 800;
+  text-decoration: none;
+  border-radius: 0 0 16px 0;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+.skip-link:hover {
+  color: var(--accent-ink);
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* --- 3. Top bar ---------------------------------------------------------- */
+.site-nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 72px;
+  background: var(--bg);
+  border-bottom: 1px solid var(--hairline);
+  z-index: 50;
+}
+
+.nav-content {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  font-weight: 900;
+  font-size: 1.75rem;
+  letter-spacing: -0.06em;
+  color: var(--ink);
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.logo:hover {
+  color: var(--ink);
+}
+
+.logo span,
+.hero-logo .dot {
+  color: var(--accent);
+}
+
+.nav-icon-btn {
+  min-width: 44px;
+  min-height: 44px;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink);
+  font: inherit;
+}
+
+.nav-icon-btn svg {
+  width: 28px;
+  height: 28px;
+  transition: transform 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+}
+
+.nav-icon-btn:hover svg {
+  transform: scale(1.1) rotate(5deg);
+}
+
+.nav-icon-btn:hover {
+  color: var(--accent);
+}
+
+.repo-link svg {
+  fill: currentColor;
+}
+
+#mode-toggle svg {
+  stroke: currentColor;
+  fill: none;
+}
+
+/* The icon of the mode in force: a screen while following the system,
+   a sun in Light, a moon in Dark. */
+#mode-toggle .icon-sun,
+#mode-toggle .icon-moon {
+  display: none;
+}
+
+:root[data-theme="light"] #mode-toggle .icon-system,
+:root[data-theme="dark"] #mode-toggle .icon-system {
+  display: none;
+}
+
+:root[data-theme="light"] #mode-toggle .icon-sun,
+:root[data-theme="dark"] #mode-toggle .icon-moon {
+  display: block;
+}
+
+.no-js #mode-toggle {
+  display: none;
+}
+
+/* The generator search trigger, in the slot: an icon button the size
+   of its neighbours, drawn in the page tokens. */
+.nav-actions > #ssg-search-btn {
+  position: static;
+  width: 44px;
+  height: 44px;
+  min-height: 44px;
+  padding: 0;
+  justify-content: center;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 9999px;
+  color: var(--ink);
+  box-shadow: none;
+}
+
+.nav-actions > #ssg-search-btn span,
+.nav-actions > #ssg-search-btn kbd {
+  display: none;
+}
+
+/* --- 4. Hero ------------------------------------------------------------- */
+.hero,
+.page-hero {
+  padding-top: calc(72px + 14vh);
+  padding-bottom: 10vh;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.page-hero {
+  padding-top: calc(72px + 10vh);
+  padding-bottom: 6vh;
+}
+
+.hero-logo {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  font-size: clamp(4rem, 10vw, 8rem);
+  font-weight: 900;
+  line-height: 1;
+  margin: 0 0 2rem;
+  letter-spacing: -0.05em;
+  overflow-wrap: anywhere;
+}
+
+/* A square box whether or not the image loads, and no alt text drawn
+   at the heading size if it does not: the mark is decorative there. */
+.hero-mark {
+  display: block;
+  width: clamp(96px, 12vw, 120px);
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+  overflow: hidden;
+  font-size: 0;
+  filter: var(--mark-filter);
+}
+
+.hero-kicker,
+.page-hero h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  font-weight: 800;
+  line-height: 1.05;
+  color: var(--accent);
+  margin: 0 0 1.5rem;
+  letter-spacing: -0.04em;
+  max-width: 1000px;
+  overflow-wrap: anywhere;
+}
+
+.eyebrow {
+  font-weight: 800;
+  color: var(--ink-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin: 0 0 1rem;
+}
+
+.hero-lead {
+  font-size: clamp(1.25rem, 2vw, 1.75rem);
+  color: var(--ink-muted);
+  max-width: 680px;
+  margin: 0 auto 3.5rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+}
+
+.cta-row {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+}
+
+.hero .cta-row,
+.page-hero .cta-row {
+  margin-top: 0;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  padding: 20px 48px;
+  font-weight: 800;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 9999px;
+  transition: transform 0.4s cubic-bezier(0.19, 1, 0.22, 1), background-color 0.3s;
+  font-size: 1.25rem;
+  letter-spacing: -0.01em;
+}
+
+.btn-primary,
+.btn-primary:hover {
+  background-color: var(--accent);
+  color: var(--accent-ink);
+}
+
+.btn-primary:hover {
+  transform: translateY(-4px) scale(1.02);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--ink);
+  border: 1.5px solid var(--line);
+}
+
+.btn-secondary:hover {
+  background-color: var(--surface);
+  color: var(--ink);
+}
+
+/* --- 5. Bento cards ------------------------------------------------------ */
+.features {
+  padding: 80px 24px 120px;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 32px;
+  padding: 48px;
+  box-sizing: border-box;
+  min-width: 0;
+  transition: border-color 0.4s;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.card:hover {
+  border-color: var(--accent);
+}
+
+.features .card {
+  grid-column: span 6;
+}
+
+.features .card-wide {
+  grid-column: span 12;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+}
+
+.card-icon {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 20px;
+  background-color: var(--icon-bg);
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.features .card:not(.card-wide) .card-icon {
+  margin-bottom: 40px;
+}
+
+.card-icon svg {
+  width: 32px;
+  height: 32px;
+  fill: currentColor;
+}
+
+.card h3 {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 800;
+  margin: 0 0 16px;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+
+.card p {
+  color: var(--ink-muted);
+  margin: 0;
+  font-size: 1.125rem;
+  max-width: 560px;
+  line-height: 1.6;
+}
+
+/* --- 6. Deep dives ------------------------------------------------------- */
+.articles-section,
+.faq-section {
+  padding-bottom: 120px;
+}
+
+.section-title {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 900;
+  letter-spacing: -0.04em;
+  margin: 0 0 32px;
+}
+
+.articles-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 24px;
+}
+
+.article-card {
+  position: relative;
+  padding: 32px;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.article-card .tag {
+  background: var(--accent-soft);
+  color: var(--on-accent-soft);
+  padding: 6px 12px;
+  border-radius: 12px;
+  font-size: 0.875rem;
+  font-weight: 800;
+}
+
+.article-card h3 {
+  font-size: 1.5rem;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* The whole card is the link hit area; the heading stays the link text. */
+.card-link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 32px;
+}
+
+.card-link:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+/* --- 7. FAQ -------------------------------------------------------------- */
+.faq-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 24px;
+  overflow: hidden;
+  transition: border-color 0.3s ease;
+}
+
+.faq-item:hover {
+  border-color: var(--accent);
+}
+
+.faq-item summary {
+  padding: 24px 32px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.5rem;
+  color: var(--accent);
+  transition: transform 0.3s;
+}
+
+.faq-item[open] summary::after {
+  transform: rotate(45deg);
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-content {
+  padding: 0 32px 32px;
+  color: var(--ink-muted);
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+.faq-content p {
+  margin: 0;
+}
+
+/* --- 8. Download --------------------------------------------------------- */
+.download-section {
+  padding: 80px 40px;
+  margin-bottom: 120px;
+  background: var(--surface);
+  border-radius: 40px;
+  border: 1px solid var(--accent);
+}
+
+.download-section h2 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  font-weight: 900;
+  margin: 0 0 16px;
+  letter-spacing: -0.04em;
+  overflow-wrap: anywhere;
+}
+
+.download-copy {
+  font-size: 1.25rem;
+  color: var(--ink-muted);
+  max-width: 640px;
+  margin: 0 auto;
+  font-weight: 500;
+}
+
+/* --- 9. Content pages ---------------------------------------------------- */
+.prose-section {
+  padding-bottom: 120px;
+}
+
+.prose {
+  max-width: 760px;
+  margin: 0 auto;
+  font-size: 1.125rem;
+  line-height: 1.7;
+}
+
+.prose p,
+.prose li {
+  color: var(--ink-muted);
+}
+
+/* WCAG 1.4.8: paragraph spacing at least 1.5 times the line spacing. */
+.prose p {
+  margin: 0 0 2.55em;
+}
+
+.prose p:last-child {
+  margin-bottom: 0;
+}
+
+.prose h2 {
+  font-size: 1.75rem;
+  letter-spacing: -0.03em;
+  margin: 2rem 0 1rem;
+}
+
+.prose h2:first-child {
+  margin-top: 0;
+}
+
+/* --- 10. Footer ---------------------------------------------------------- */
+.site-footer {
+  text-align: center;
+  padding: 60px 24px;
+  color: var(--ink-muted);
+  font-size: 1rem;
+  font-weight: 500;
+  border-top: 1px solid var(--hairline);
+}
+
+.site-footer p {
+  margin: 0 0 0.5rem;
+}
+
+/* --- 11. Small screens --------------------------------------------------- */
+@media (max-width: 900px) {
+  .features .card-wide {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+}
+
+@media (max-width: 768px) {
+  .features {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .features .card,
+  .features .card-wide {
+    grid-column: span 1;
+    padding: 32px;
+  }
+
+  .article-card {
+    padding: 24px;
+  }
+
+  .download-section {
+    padding: 56px 20px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 16px 24px;
+  }
+
+  .cta-row {
+    flex-direction: column;
+    width: 100%;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+
+  .features {
+    padding: 48px 16px 80px;
+  }
+
+  .features .card,
+  .features .card-wide {
+    padding: 24px;
+  }
+
+  .faq-item summary {
+    padding: 20px;
+  }
+
+  .faq-content {
+    padding: 0 20px 24px;
+  }
+}
+
+/* --- 12. Reduced motion, forced colours, print -------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .btn-primary:hover,
+  .nav-icon-btn:hover svg {
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .btn,
+  .card,
+  .faq-item {
+    border: 1px solid CanvasText;
+  }
+
+  .nav-icon-btn {
+    border: 1px solid ButtonText;
+    border-radius: 9999px;
+  }
+}
+
+@media print {
+  .site-nav,
+  .skip-link,
+  #ssg-search-widget {
+    display: none !important;
+  }
+
+  .hero,
+  .page-hero {
+    padding-top: 2rem;
+  }
+}

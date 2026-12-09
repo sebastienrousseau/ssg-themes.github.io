@@ -1,0 +1,91 @@
+<footer class="site-footer">
+  <div class="container">
+
+    <!-- Organised by what somebody is trying to do, not by what happens to
+         have been built. This is where people land when the page above did
+         not answer them. Project links come from front matter (repo_url,
+         package_url, api_url, manual_url, and up to five more as
+         foot_link_N_label with foot_link_N_url); a key left empty drops
+         its link. -->
+    <div class="footer-cols">
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="{{locale_path}}solutions/">All solutions</a></li>
+          <li><a href="{{locale_path}}migration/">Migration guide</a></li>
+          <li><a href="{{locale_path}}playground/">Try it in the browser</a></li>
+          <li><a href="{{locale_path}}docs/">Getting started</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ecosystem</h2>
+        <ul>
+          <li><a href="{{locale_path}}ecosystem/">The whole family</a></li>
+          {{#if package_url}}<li><a href="{{package_url}}" rel="noopener noreferrer">Package registry</a></li>{{/if}}
+          {{#if api_url}}<li><a href="{{api_url}}" rel="noopener noreferrer">API reference</a></li>{{/if}}
+          {{#if manual_url}}<li><a href="{{manual_url}}" rel="noopener noreferrer">The manual</a></li>{{/if}}
+        </ul>
+      </div>
+      <div>
+        <h2>Developers</h2>
+        <ul>
+          <li><a href="{{locale_path}}docs/">Developer docs</a></li>
+          <li><a href="{{locale_path}}faq/">Frequently asked questions</a></li>
+          {{#if repo_url}}<li><a href="{{repo_url}}" rel="noopener noreferrer">Source code</a></li>
+          <li><a href="{{repo_url}}/releases" rel="noopener noreferrer">Releases</a></li>{{/if}}
+          {{#if foot_link_1_label}}<li><a href="{{foot_link_1_url}}" rel="noopener noreferrer">{{foot_link_1_label}}</a></li>{{/if}}
+          {{#if foot_link_2_label}}<li><a href="{{foot_link_2_url}}" rel="noopener noreferrer">{{foot_link_2_label}}</a></li>{{/if}}
+          {{#if foot_link_3_label}}<li><a href="{{foot_link_3_url}}" rel="noopener noreferrer">{{foot_link_3_label}}</a></li>{{/if}}
+          {{#if foot_link_4_label}}<li><a href="{{foot_link_4_url}}" rel="noopener noreferrer">{{foot_link_4_label}}</a></li>{{/if}}
+          {{#if foot_link_5_label}}<li><a href="{{foot_link_5_url}}" rel="noopener noreferrer">{{foot_link_5_label}}</a></li>{{/if}}
+        </ul>
+      </div>
+      <div>
+        <h2>About</h2>
+        <ul>
+          <li><a href="{{locale_path}}about/">Who builds it</a></li>
+          <li><a href="{{locale_path}}news/">News and releases</a></li>
+          <li><a href="{{locale_path}}contact/">Contact</a></li>
+          {{#if repo_url}}<li><a href="{{repo_url}}/discussions" rel="noopener noreferrer">Discussions</a></li>{{/if}}
+        </ul>
+      </div>
+      <div>
+        <h2>Why trust it</h2>
+        <ul>
+          <li><a href="{{locale_path}}compliance/">Compliance evidence</a></li>
+          <li><a href="{{locale_path}}conformance/">Conformance evidence</a></li>
+          <li><a href="{{locale_path}}security/">Security and supply chain</a></li>
+          <li><a href="{{locale_path}}legal/">Legal and privacy</a></li>
+          <li><a href="{{site_path}}sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Stay connected</h2>
+        <ul>
+          <li><a href="{{locale_path}}news/">Release notes</a></li>
+          <li><a href="{{site_path}}rss.xml">RSS</a></li>
+          <li><a href="{{site_path}}atom.xml">Atom</a></li>
+          <li><a href="{{site_path}}feed.json">JSON Feed</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- The three questions a team asks before adopting a library: where
+         their data goes, whether it is safe on untrusted input, and whether
+         it is a licence risk. Each answer is front matter. -->
+    {{#if assurance_data}}
+    <div class="footer-assurance">
+      <p><strong>{{assurance_data_title}}</strong> {{assurance_data}}</p>
+      <p><strong>{{assurance_input_title}}</strong> {{assurance_input}}</p>
+      <p><strong>{{assurance_licence_title}}</strong> {{assurance_licence}}</p>
+    </div>
+    {{/if}}
+
+    <div class="footer-legal">
+      <span>&copy; {{copyright_year}} <a href="{{owner_url}}" rel="author">{{owner}}</a>. {{name}} {{release}}, released under {{licence}}.</span>
+      <span>{{legal_note}} <a href="{{locale_path}}legal/">Legal and privacy</a>.</span>
+      <span>WCAG 2.2 AAA colour, checked on every deploy.</span>
+    </div>
+
+  </div>
+</footer>

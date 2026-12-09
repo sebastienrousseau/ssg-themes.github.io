@@ -1,0 +1,126 @@
+{{#extends "base"}}{{#block "main"}}
+<section class="product-hero" aria-labelledby="hero-heading">
+  <div class="container product-hero-grid">
+    <div class="product-copy bento-cell">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      <div class="actions"><a class="button primary" href="#install">{{cta_primary}}</a><a class="button secondary" href="{{cta_secondary_href}}">{{cta_secondary}}</a><a class="button secondary" href="{{cta_tertiary_href}}">{{cta_tertiary}}</a></div>
+    </div>
+    <figure class="product-photo"><img src="{{hero_image}}" srcset="{{hero_image_srcset}}" sizes="(max-width: 64rem) calc(100vw - 2rem), 34rem" width="1200" height="774" alt="{{hero_image_alt}}"></figure>
+  </div>
+</section>
+
+<section class="readout-section" id="findings" aria-labelledby="readout-heading">
+  <div class="container readout-grid"><div class="instrument bento-cell"><p class="eyebrow">{{readout_kicker}}</p><p class="target">{{readout_target}}</p><h2 id="readout-heading">{{readout_verdict}}</h2><p>{{readout_note}}</p></div><div class="score bento-cell" role="img" aria-label="Score {{readout_score}} out of 100, grade {{readout_grade}}"><strong>{{readout_score}}</strong><span>/ 100</span><b>Grade {{readout_grade}}</b></div>
+  <dl class="metrics"><div><dt>{{metric_one_label}}</dt><dd>{{metric_one_value}}</dd></div><div><dt>{{metric_two_label}}</dt><dd>{{metric_two_value}}</dd></div><div><dt>{{metric_three_label}}</dt><dd>{{metric_three_value}}</dd></div></dl><p class="proof-note">{{proof_note}} {{readout_by}} {{readout_version}} {{readout_when}}</p></div>
+</section>
+
+<section class="section" id="only" aria-labelledby="only-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{only_eyebrow}}</p><h2 id="only-heading">{{only_title}}</h2></div><p class="lead">{{only_lead}}</p></div>
+  <div class="container cards bento bento-4">
+    <article><span>01</span><h3>{{only_one_title}}</h3><p>{{only_one_text}}</p></article>
+    <article><span>02</span><h3>{{only_two_title}}</h3><p>{{only_two_text}}</p></article>
+    <article><span>03</span><h3>{{only_three_title}}</h3><p>{{only_three_text}}</p></article>
+    <article><span>04</span><h3>{{only_four_title}}</h3><p>{{only_four_text}}</p></article>
+  </div>
+</section>
+
+<section class="section section-soft" id="why" aria-labelledby="why-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{why_eyebrow}}</p><h2 id="why-heading">{{why_title}}</h2></div><p class="lead">{{why_lead}}</p></div>
+  <div class="container cards bento bento-3"><article><span>01</span><h3>{{why_one_title}}</h3><p>{{why_one_text}}</p></article><article><span>02</span><h3>{{why_two_title}}</h3><p>{{why_two_text}}</p></article><article><span>03</span><h3>{{why_three_title}}</h3><p>{{why_three_text}}</p></article></div>
+</section>
+
+<section class="section" id="compare" aria-labelledby="compare-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{compare_eyebrow}}</p><h2 id="compare-heading">{{compare_title}}</h2></div><p class="lead">{{compare_lead}}</p></div>
+  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="Comparison table, scrollable horizontally" tabindex="0">
+    <!-- The comparison is content: a whole <table class="compare-table">
+         from the front matter (compare_table). -->
+    {{!compare_table}}
+  </div></div>
+  <div class="container"><p class="footnote">{{compare_note}}</p></div>
+</section>
+
+<section class="section section-soft" id="ledger" aria-labelledby="ledger-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{ledger_eyebrow}}</p><h2 id="ledger-heading">{{ledger_title}}</h2></div><p class="lead">{{ledger_lead}}</p></div>
+  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="Scoring ledger, scrollable horizontally" tabindex="0"><table><thead><tr><th scope="col">Category</th><th scope="col">Weight</th><th scope="col">Score</th><th scope="col">Deduction</th></tr></thead><tbody>
+    <tr><th scope="row">{{ledger_1_area}}</th><td>{{ledger_1_weight}}</td><td><span class="status {{ledger_1_status}}">{{ledger_1_score}}</span></td><td>{{ledger_1_deduction}}</td></tr>
+    <tr><th scope="row">{{ledger_2_area}}</th><td>{{ledger_2_weight}}</td><td><span class="status {{ledger_2_status}}">{{ledger_2_score}}</span></td><td>{{ledger_2_deduction}}</td></tr>
+    <tr><th scope="row">{{ledger_3_area}}</th><td>{{ledger_3_weight}}</td><td><span class="status {{ledger_3_status}}">{{ledger_3_score}}</span></td><td>{{ledger_3_deduction}}</td></tr>
+    <tr><th scope="row">{{ledger_4_area}}</th><td>{{ledger_4_weight}}</td><td><span class="status {{ledger_4_status}}">{{ledger_4_score}}</span></td><td>{{ledger_4_deduction}}</td></tr>
+    <tr><th scope="row">{{ledger_5_area}}</th><td>{{ledger_5_weight}}</td><td><span class="status {{ledger_5_status}}">{{ledger_5_score}}</span></td><td>{{ledger_5_deduction}}</td></tr>
+    <tr><th scope="row">{{ledger_6_area}}</th><td>{{ledger_6_weight}}</td><td><span class="status {{ledger_6_status}}">{{ledger_6_score}}</span></td><td>{{ledger_6_deduction}}</td></tr>
+  </tbody></table></div></div>
+</section>
+
+<section class="section" id="evidence" aria-labelledby="evidence-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{evidence_eyebrow}}</p><h2 id="evidence-heading">{{evidence_title}}</h2></div><p class="lead">{{evidence_lead}}</p></div>
+  <div class="container evidence">
+    <article><p><b>{{evidence_1_req}}</b> · <code>{{evidence_1_id}}</code></p><h3>{{evidence_1_title}}</h3><pre tabindex="0"><code>{{evidence_1_detail}}</code></pre></article>
+    <article><p><b>{{evidence_2_req}}</b> · <code>{{evidence_2_id}}</code></p><h3>{{evidence_2_title}}</h3><pre tabindex="0"><code>{{evidence_2_detail}}</code></pre></article>
+  </div>
+</section>
+
+<section class="section section-dark" id="method" aria-labelledby="method-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{phases_eyebrow}}</p><h2 id="method-heading">{{phases_title}}</h2></div><p class="lead">{{phases_lead}}</p></div>
+  <div class="container phases"><ol><li>{{phase_1}}</li><li>{{phase_2}}</li><li>{{phase_3}}</li><li>{{phase_4}}</li><li>{{phase_5}}</li><li>{{phase_6}}</li><li>{{phase_7}}</li><li>{{phase_8}}</li><li>{{phase_9}}</li></ol></div>
+</section>
+
+<section class="section" id="integrations" aria-labelledby="integrations-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{integrations_eyebrow}}</p><h2 id="integrations-heading">{{integrations_title}}</h2></div><p class="lead">{{integrations_lead}}</p></div>
+  <div class="container cards bento bento-6">
+    <article><h3>{{int_one_title}}</h3><p>{{int_one_text}}</p></article>
+    <article><h3>{{int_two_title}}</h3><p>{{int_two_text}}</p></article>
+    <article><h3>{{int_three_title}}</h3><p>{{int_three_text}}</p></article>
+    <article><h3>{{int_four_title}}</h3><p>{{int_four_text}}</p></article>
+    <article><h3>{{int_five_title}}</h3><p>{{int_five_text}}</p></article>
+    <article><h3>{{int_six_title}}</h3><p>{{int_six_text}}</p></article>
+  </div>
+</section>
+
+<section class="section section-dark" id="graph" aria-labelledby="graph-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{graph_eyebrow}}</p><h2 id="graph-heading">{{graph_title}}</h2></div><p class="lead">{{graph_lead}}</p></div>
+  <div class="container graph-demo">
+    <figure class="graph-shot"><img src="{{graph_image}}" srcset="{{graph_image_srcset}}" sizes="(max-width: 64rem) calc(100vw - 2rem), 60rem" width="1200" height="750" loading="lazy" alt="{{graph_alt}}"><figcaption>{{graph_caption}} {{graph_tool}} {{graph_version}}.</figcaption></figure>
+    <div class="actions"><a class="button primary" href="{{graph_cta_href}}">{{graph_cta}}</a><a class="button secondary" href="{{graph_cta_secondary_href}}">{{graph_cta_secondary}}</a></div>
+  </div>
+</section>
+
+<section class="section section-soft" id="trust" aria-labelledby="trust-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{trust_eyebrow}}</p><h2 id="trust-heading">{{trust_title}}</h2></div><p class="lead">{{trust_lead}}</p></div>
+  <div class="container cards bento bento-4">
+    <article><h3>{{trust_one_title}}</h3><p>{{trust_one_text}}</p></article>
+    <article><h3>{{trust_two_title}}</h3><p>{{trust_two_text}}</p></article>
+    <article><h3>{{trust_three_title}}</h3><p>{{trust_three_text}}</p></article>
+    <article><h3>{{trust_four_title}}</h3><p>{{trust_four_text}}</p></article>
+  </div>
+</section>
+
+<section class="section" id="context" aria-labelledby="context-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{context_eyebrow}}</p><h2 id="context-heading">{{context_title}}</h2></div><p class="lead">{{context_lead}}</p></div>
+  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="Dates that matter, scrollable horizontally" tabindex="0">
+    <!-- A whole <table> from the front matter (context_table). -->
+    {{!context_table}}
+  </div></div>
+</section>
+
+{{> partials/family}}
+
+<section class="section" id="faq" aria-labelledby="faq-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{faq_eyebrow}}</p><h2 id="faq-heading">{{faq_title}}</h2></div><p class="lead">{{faq_lead}}</p></div>
+  <div class="container faq">
+    <details><summary>{{faq_one_q}}</summary><p>{{faq_one_a}}</p></details>
+    <details><summary>{{faq_two_q}}</summary><p>{{faq_two_a}}</p></details>
+    <details><summary>{{faq_three_q}}</summary><p>{{faq_three_a}}</p></details>
+    <details><summary>{{faq_four_q}}</summary><p>{{faq_four_a}}</p></details>
+    <details><summary>{{faq_five_q}}</summary><p>{{faq_five_a}}</p></details>
+    <details><summary>{{faq_six_q}}</summary><p>{{faq_six_a}}</p></details>
+    <details><summary>{{faq_seven_q}}</summary><p>{{faq_seven_a}}</p></details>
+  </div>
+</section>
+
+<section class="section section-soft" id="install" aria-labelledby="install-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{install_eyebrow}}</p><h2 id="install-heading">{{install_title}}</h2></div><p class="lead">{{install_lead}}</p></div>
+  <div class="container"><div class="prose">{{!content}}</div></div>
+</section>
+{{/block}}

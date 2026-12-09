@@ -1,0 +1,45 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="section company-hero" aria-labelledby="hero-heading">
+  <div class="container company-hero-grid">
+    <div class="bento-cell hero-copy">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      <div class="actions"><a class="button primary" href="{{cta_primary_href}}">{{cta_primary}}</a><a class="button secondary" href="{{cta_secondary_href}}">{{cta_secondary}}</a></div>
+    </div>
+    <div class="bento-cell hero-mark"><img class="company-mark logo-for-light" src="{{hero_mark}}" alt="" role="presentation" width="352" height="352" /><img class="company-mark logo-for-dark" src="{{hero_mark_dark}}" alt="" role="presentation" width="352" height="352" /></div>
+  </div>
+</section>
+
+<section class="section section-soft" id="build" aria-labelledby="build-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{build_kicker}}</p><h2 id="build-heading">{{build_heading}}</h2></div><p class="lead">{{build_lead}}</p></div>
+  <div class="container cards bento bento-4 company-products">
+    <article><h3>{{product_one_title}}</h3><p>{{product_one_text}}</p><a href="{{product_one_href}}">{{product_one_cta}}</a></article>
+    <article><h3>{{product_two_title}}</h3><p>{{product_two_text}}</p><a href="{{product_two_href}}">{{product_two_cta}}</a></article>
+    <article><h3>{{product_three_title}}</h3><p>{{product_three_text}}</p><a href="{{product_three_href}}">{{product_three_cta}}</a></article>
+    <article><h3>{{product_four_title}}</h3><p>{{product_four_text}}</p><a href="{{product_four_href}}">{{product_four_cta}}</a></article>
+  </div>
+</section>
+
+{{> partials/family}}
+
+<section class="section" id="principles" aria-labelledby="principles-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{principles_kicker}}</p><h2 id="principles-heading">{{principles_heading}}</h2></div></div>
+  <div class="container cards bento bento-4">
+    <article><h3>{{principle_one_title}}</h3><p>{{principle_one_text}}</p></article>
+    <article><h3>{{principle_two_title}}</h3><p>{{principle_two_text}}</p></article>
+    <article><h3>{{principle_three_title}}</h3><p>{{principle_three_text}}</p></article>
+    <article><h3>{{principle_four_title}}</h3><p>{{principle_four_text}}</p></article>
+  </div>
+</section>
+
+<section class="section section-dark" id="trust" aria-labelledby="trust-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{trust_kicker}}</p><h2 id="trust-heading">{{trust_heading}}</h2></div></div>
+  <div class="container cards bento bento-3 company-trust">
+    <article><h3>{{trust_one_title}}</h3><p>{{trust_one_text}}</p><a href="{{trust_one_href}}">{{trust_one_cta}}</a></article>
+    <article><h3>{{trust_two_title}}</h3><p>{{trust_two_text}}</p><a href="{{trust_two_href}}">{{trust_two_cta}}</a></article>
+    <article><h3>{{trust_three_title}}</h3><p>{{trust_three_text}}</p><a href="{{trust_three_href}}">{{trust_three_cta}}</a></article>
+  </div>
+</section>
+{{/block}}

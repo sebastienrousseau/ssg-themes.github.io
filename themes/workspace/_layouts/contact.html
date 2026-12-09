@@ -1,0 +1,86 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<section class="page-hero" aria-labelledby="contact-heading">
+  <div class="container hero-copy">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="/">Home</a></li><li aria-current="page">{{headline}}</li></ol>
+    </nav>
+    <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+    <h1 id="contact-heading">{{headline}}</h1>
+    <p class="lead hero-lead">{{lead}}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container contact-grid">
+
+    <div class="contact-main">
+      <h2 id="contact-form-heading">Send a message</h2>
+      <p class="contact-intro">{{contact_intro}}</p>
+
+      <!-- Posts to the form service named by `form_action` (its host is
+           `form_host`, which the CSP allows as a form action). A static site
+           cannot receive a message on its own. No CAPTCHA script: the
+           honeypot below covers ordinary spam without a third-party request. -->
+      <form class="contact-form" action="{{form_action}}" method="POST">
+        <!-- Where the visitor lands once the message is accepted, as an
+             absolute URL because the form service issues the redirect. -->
+        <input type="hidden" name="_next" value="{{form_origin}}/thanks/" />
+        <fieldset>
+          <legend class="visually-hidden">Send a message to {{brand_name}}</legend>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="contact-name">Your name</label>
+              <input type="text" id="contact-name" name="name" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" autocomplete="email" required />
+            </div>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="contact-org">Organisation <span class="field-optional">optional</span></label>
+              <input type="text" id="contact-org" name="organisation" autocomplete="organization" />
+            </div>
+            <div class="field">
+              <label for="contact-subject">What is this about?</label>
+              <select id="contact-subject" name="subject" required>
+                {{!contact_subjects}}
+              </select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="7" required
+              placeholder="{{contact_placeholder}}"></textarea>
+          </div>
+
+          <!-- Left empty by a person and filled in by a bot. Hidden from sight
+               and from assistive technology, and never autofilled. -->
+          <div class="field honeypot" aria-hidden="true">
+            <label for="contact-website">Leave this field empty</label>
+            <input type="text" id="contact-website" name="_gotcha" tabindex="-1" autocomplete="off" />
+          </div>
+
+          <p class="contact-privacy">{{!contact_privacy}}</p>
+
+          <div class="contact-actions">
+            <button type="submit" class="btn btn-primary">Send message</button>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+
+    <aside class="contact-aside" aria-labelledby="contact-aside-heading">
+      <h2 id="contact-aside-heading">Faster routes</h2>
+      {{!content}}
+    </aside>
+
+  </div>
+</section>
+{{/block}}

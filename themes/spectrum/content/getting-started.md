@@ -1,0 +1,100 @@
+---
+name: "Spectrum"
+short_name: "Spectrum"
+title: "Getting started | Spectrum"
+description: "Install the sample tool, record a first clip and read its report."
+keywords: "install audio tool, first transcript, getting started"
+author: "SSG Theme Suite"
+date: "2026-12-08"
+news_publication_date: "2026-12-08"
+layout: "page"
+language: "en-GB"
+translation_key: "getting-started"
+schema: "page"
+changefreq: "monthly"
+eyebrow: "Getting started"
+headline: "From install to a first report"
+lead: "Three steps: install, record, analyse."
+nav_docs: "true"
+brand_name: "Spectrum"
+brand_word: "spectrum"
+app_id: "app"
+app_name: "Spectrum"
+app_os: "macOS, Linux, Windows"
+app_language: "Python"
+app_license_url: "https://opensource.org/licenses/MIT"
+app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
+repo_url: "https://example.com/source/"
+download_url: "https://example.com/download/"
+author_type: "Organization"
+author_name: "Example Co"
+author_url: "https://example.com/"
+author_same_as: "https://example.com/about/"
+form_origin: "https://example.com"
+nav_feature_1_path: "features/#capture"
+nav_feature_2_path: "features/#transcription"
+nav_feature_3_path: "features/#signal-analysis"
+nav_feature_4_path: "features/#dashboard"
+nav_doc_1_path: "getting-started/"
+nav_doc_2_path: "documentation/"
+nav_doc_3_path: "providers/"
+nav_doc_4_path: "changelog/"
+footer_feature_1_path: "features/#capture"
+footer_feature_2_path: "features/#transcription"
+footer_feature_3_path: "features/#signal-analysis"
+footer_feature_4_path: "features/#reports"
+footer_feature_5_path: "features/#export"
+footer_feature_6_path: "features/#dashboard"
+footer_doc_1_path: "documentation/"
+footer_doc_2_path: "providers/"
+app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
+repo_label: "Source code"
+nav_feature_1_title: "Capture"
+nav_feature_1_desc: "Record from any input device."
+nav_feature_2_title: "Speech to text"
+nav_feature_2_desc: "Transcripts with timestamps."
+nav_feature_3_title: "Signal analysis"
+nav_feature_3_desc: "Levels, loudness and spectrum."
+nav_feature_4_title: "Dashboard"
+nav_feature_4_desc: "A local web UI and REST API."
+nav_doc_1_title: "Getting started"
+nav_doc_1_desc: "Install and analyse a first file."
+nav_doc_2_title: "Reference"
+nav_doc_2_desc: "Commands and configuration."
+nav_doc_3_title: "Providers"
+nav_doc_3_desc: "Local and remote processing engines."
+nav_doc_4_title: "Changelog"
+nav_doc_4_desc: "What changed recently."
+footer_feature_1_label: "Capture"
+footer_feature_2_label: "Speech to text"
+footer_feature_3_label: "Signal analysis"
+footer_feature_4_label: "Reports"
+footer_feature_5_label: "Export"
+footer_feature_6_label: "Dashboard"
+footer_doc_1_label: "Reference"
+footer_doc_2_label: "Providers"
+footer_tagline: "Sample content for the Spectrum theme."
+---
+## 1. Install
+
+```bash
+git clone https://example.com/spectrum.git
+cd spectrum
+pip install -r requirements.txt
+```
+
+## 2. Record
+
+```bash
+spectrum record --seconds 10 talk.wav
+```
+
+## 3. Analyse
+
+```bash
+spectrum transcribe talk.wav
+spectrum analyse talk.wav --report
+```
+
+The report opens from `reports/talk.html`. The [reference](/documentation/)
+lists every command and option.

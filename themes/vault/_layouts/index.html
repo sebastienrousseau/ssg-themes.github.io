@@ -1,0 +1,20 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<section class="hero" id="overview" aria-labelledby="hero-heading">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="lead hero-lead">{{lead}}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#quickstart">Try the quick start</a>
+        <a class="btn btn-secondary" href="/solutions/">What it does today</a>
+      </div>
+      <p class="spec-line">Suite version {{version}}{{#if spec_line}} · {{spec_line}}{{/if}}</p>
+    </div>
+  </div>
+</section>
+
+{{!content}}
+{{/block}}

@@ -1,0 +1,31 @@
+# Remit: a site-tier theme for a payments and finance product, with
+# neutral sample pages. base_url is overridden by scripts/build.sh for
+# the gallery.
+site_name = "Remit"
+site_title = "Remit: a payments product theme for SSG"
+site_description = "Sample site for a payments and finance product: product page, browser demo, comparison, evidence pages and a contact form."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/remit/content"
+template_dir = "themes/remit/_layouts"
+output_dir = "public/remit"
+
+# The gallery publishes the generator's agent files for every demo
+# (scripts/audit.sh asserts them). A site built from this theme keeps
+# its own ssg.toml and decides which of them to publish.
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+# The page bodies carry raw HTML, which the markdownlint gate reads as
+# Markdown and reports every absolute href as a bare URL (MD034). Links
+# are checked on the built HTML instead.
+[audit.disabled]
+gates = ["markdownlint"]
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

@@ -11,9 +11,9 @@ generator [`ssg`](https://static-site-generator.com/), published at
 ## 0. About This Repository
 
 - `themes/<slug>/`: one theme each (`theme.toml`, `ssg.toml`, Tera
-  `_layouts/`, `content/` in English and French). `themes/sebastienrousseau`
-  is a site-tier theme extracted from sebastienrousseau.com by its
-  `tools/extract_from_site.py`.
+  `_layouts/`, `content/` in English and French). A `tier = "site"`
+  theme holds the layouts a live site builds from; its site keeps its
+  own brand in its own config and content, never in the theme.
 - `showcase/`: the gallery site that links every theme.
 - `scripts/`: the build (`build.sh`) and the post-processing and gate scripts.
 - `tests/responsive/`, `tests/aaa/`: Playwright browser gates; `tests/unit/`:

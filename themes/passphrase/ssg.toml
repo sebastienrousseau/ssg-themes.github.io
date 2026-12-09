@@ -1,0 +1,24 @@
+site_name = "Passphrase"
+site_title = "Passphrase: password generator theme for SSG"
+site_description = "A password and passphrase generator theme with local entropy generation, Diceware phrase models and entropy estimators."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/passphrase/content"
+template_dir = "themes/passphrase/_layouts"
+output_dir = "public/passphrase"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

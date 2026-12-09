@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Launch"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/launch/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: the layouts a live site builds from. The site keeps
+# its own brand in its own content and front matter, never in the theme.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 96
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",  # canonical host in JSON-LD and samples, form endpoint
+  "cloudcdn.pro", # stock social card image
+]
+
+tags = ["product","developer-tools","cli","documentation","dark-mode","json-ld"]
+features = ["dark-mode","search","json-ld","wcag-aaa","contact-form"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

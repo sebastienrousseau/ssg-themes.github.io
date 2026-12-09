@@ -1,0 +1,18 @@
+{
+  "name": "passkey",
+  "title": "Passkey",
+  "display_name": "Passkey",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "Multilingual password app theme: a language menu, an image hero home page and documentation-style content pages in English, German, Spanish and French.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/passkey/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

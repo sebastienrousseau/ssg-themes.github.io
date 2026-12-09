@@ -84,14 +84,16 @@ overlay_text = [
     # "↓" in an aria-hidden span, which axe cannot rule on because the element
     # "contains only non-text characters". It is white on #211728 at 17.24:1.
     '.privacy-panel a span',
-    # sebastienrousseau. Text on a photograph or gradient (axe: "background
+    # profile. Text on a photograph or gradient (axe: "background
     # gradient", "pseudo element" for the finale's darkening layer): each of
     # these selectors is in tests/aaa/gradient.mjs and measured from rendered
     # pixels at every animation-free frame; the tightest is the story-hero
     # subtitle at 8.20:1. Text with its own opaque ground that axe reports as
     # "overlapped" (the menu links beside their sub-menu toggles, and the
-    # rotating title's stacked words, of which one shows at a time) is
-    # measured by the AAA contrast audit like every other text run, as are
+    # rotating title's stacked words, of which one shows at a time, and the
+    # projects page's "Catalogue" kicker, whose box the hidden words' column
+    # reaches below the hero) is measured by the AAA contrast audit like
+    # every other text run, as are
     # the finale's solid pill (own accent ground), the playlists jump pill
     # (near-black on its own white), the hero subtitle and title lead (on
     # the hero's opaque card) and the playlist cards' descriptions (#3a3a3c
@@ -101,7 +103,7 @@ overlay_text = [
     '.pl-hero-kicker', '.pl-hero-title', '.pl-hero-desc', '.pl-hero-meta',
     '.story-hero-inner h1', '.story-hero-sub',
     '.ap-menu .has-sub > a', '.rotating-title-words > span', '.rotating-title-lead',
-    '.ap-hero .sub', '.pl-topper .pl-jump', '.pl-card .pl-desc',
+    '.ap-hero .sub', '.pl-topper .pl-jump', '.pl-card .pl-desc', '.cat-kicker',
     # The home page's offer section and the finale's AI links sit on a
     # gradient or the finale's pseudo-element; tests/aaa/gradient.mjs
     # measures them from pixels. The "Learn more" links count as a gradient
@@ -125,6 +127,15 @@ overlay_text = [
     # the clock's own SVG text only. The note above it sits over the glow
     # and is measured from pixels by tests/aaa/gradient.mjs.
     '.contact-clock',
+    # ride: the crest caption, the text wordmark (brand_mark) and the
+    # subtitle sit on the dimmed hero
+    # video, which axe cannot see through (CI reported both as failing
+    # contrast). tests/aaa/gradient.mjs measures them from pixels.
+    '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
+    # syntax: the masthead copy sits on its dark gradient and the use-case
+    # captions on their photographs; tests/aaa/gradient.mjs measures them.
+    '.style-syntax .page-banner .eyebrow', '.style-syntax .page-banner h1', '.style-syntax .page-banner .lead', '.style-syntax .page-banner .btn',
+    '.style-syntax .hero-install code', '.style-syntax .hero-install .prompt', '.style-syntax .trust-strip li', '.style-syntax .usecase h3', '.style-syntax .usecase p',
 ]
 cfg.setdefault('defaults', {})['hideElements'] = ', '.join([
     '.brand-mark', '.hero h1', '.hero .lead', *overlay_text,

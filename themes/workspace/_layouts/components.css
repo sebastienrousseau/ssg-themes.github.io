@@ -1,0 +1,589 @@
+/* SPDX-License-Identifier: MIT
+
+   App and product components on PRISM.
+
+   Loaded after styles.css and workspace-prism.css. PRISM carries the
+   shared tokens (--ink, --surface, --accent, --line ...); this file adds
+   the tokens the workspace and the playground use that PRISM does not
+   define, and the components PRISM has no opinion about: status colours,
+   terminal sessions, the notice band and countdown, the contact form,
+   metric tiles and the footer assurance. */
+
+/* ---------------------------------------------------------------------------
+   Tokens the app stylesheets use and PRISM does not define
+   --------------------------------------------------------------------------- */
+
+:root {
+  --radius-sm: 8px;
+  --space-l: 2.5rem;
+}
+
+/* ---------------------------------------------------------------------------
+   Four tiles across, two on tablets, one on phones
+   --------------------------------------------------------------------------- */
+
+.tiles-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+@media (max-width: 62rem) {
+  .tiles-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 34rem) {
+  .tiles-4 {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.metric-value {
+  margin: 0;
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  line-height: 1;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.tile .metric-title {
+  font-size: 1.05rem;
+  letter-spacing: normal;
+  line-height: 1.3;
+}
+
+/* ---------------------------------------------------------------------------
+   Status colours
+
+   Validation output needs to say pass, warn and fail in colour as well as in
+   words. These live here rather than in the playground because a diagnostic is
+   a diagnostic wherever it is rendered, and the two should not drift.
+   --------------------------------------------------------------------------- */
+
+:root,
+:root[data-theme="light"] {
+  /* Each ink holds 7:1 on its own tint and on white. */
+  --crit: #8a1532;
+  --crit-bg: #fbe9ee;
+  --warn: #7a3e05;
+  --warn-bg: #fcefe0;
+  --good: #0b5640;
+  --good-bg: #e2f1ea;
+  --shadow: 0 1px 2px rgb(14 26 29 / 5%), 0 8px 24px -18px rgb(14 26 29 / 35%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --crit: #f2919f;
+    --crit-bg: #2c1119;
+    --warn: #e0a668;
+    --warn-bg: #2a1c0d;
+    --good: #74c9a5;
+    --good-bg: #0e2620;
+    --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 24px -18px rgb(0 0 0 / 70%);
+  }
+}
+
+:root[data-theme="dark"] {
+  --crit: #f2919f;
+  --crit-bg: #2c1119;
+  --warn: #e0a668;
+  --warn-bg: #2a1c0d;
+  --good: #74c9a5;
+  --good-bg: #0e2620;
+  --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 8px 24px -18px rgb(0 0 0 / 70%);
+}
+
+/* ---------------------------------------------------------------------------
+   Terminal blocks
+
+   Shell examples are wrapped in window chrome and typed out on scroll. The
+   text is in the HTML either way — the animation reveals it, it never supplies
+   it — so a reader without scripting, a crawler, or an assistant quoting the
+   page all get the complete command.
+   --------------------------------------------------------------------------- */
+
+.terminal {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--line-soft);
+  background: #0c1418;
+  box-shadow: var(--shadow);
+  margin-block: 1.75rem;
+}
+
+.terminal-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 0.95rem;
+  background: #16232a;
+  border-bottom: 1px solid #22333c;
+}
+
+.terminal-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  background: #2f4650;
+}
+
+.terminal-title {
+  margin-left: 0.5rem;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  /* 8.2:1 on the bar. */
+  color: #a9bcc6;
+}
+
+/* The block sits on its own dark ground regardless of theme: a terminal that
+   turns white in light mode stops reading as a terminal. */
+/* Not the transcript. It is the accessible text behind the animation, sized to
+   a single pixel and hidden; giving it a terminal's padding and horizontal
+   overflow turned it into a scroll region with no keyboard access, which
+   axe-core reports as a serious AA failure on every page carrying a session.
+   This selector is more specific than the transcript's own class, so excluding
+   it here is what actually settles the cascade. */
+.terminal pre:not(.terminal-transcript),
+.terminal pre.highlight:not(.terminal-transcript) {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: #d6e4ea;
+  padding: 1.15rem 1.25rem;
+  overflow-x: auto;
+}
+
+/* A replayed session: the prompt, the command being typed, then the output.
+   The caret sits on whichever command is currently being typed and stops when
+   the session finishes, because a terminal nobody is typing into does not
+   blink at you forever. */
+.terminal-screen {
+  padding: 1.15rem 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: #d6e4ea;
+  overflow-x: auto;
+  min-height: 3rem;
+}
+
+.term-cmd {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.term-prompt {
+  color: #4ade80;
+  user-select: none;
+}
+
+.term-cmd.is-typing .term-typed::after,
+.term-cmd.is-done:last-of-type .term-typed::after {
+  content: "";
+  display: inline-block;
+  width: 0.55em;
+  height: 1.05em;
+  margin-left: 0.1em;
+  vertical-align: -0.18em;
+  background: #4ade80;
+  animation: term-caret 1s step-end infinite;
+}
+
+.terminal.is-settled .term-cmd.is-done:last-of-type .term-typed::after {
+  animation: none;
+  opacity: 0.35;
+}
+
+@keyframes term-caret {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+/* Output is printed, so it arrives whole. The slight rise is the only thing
+   that distinguishes an instant paint from a page that failed to update. */
+.term-out {
+  white-space: pre;
+  color: #9fb4bd;
+  opacity: 0;
+  transform: translateY(2px);
+  /* Each output block adds this to the terminal's height and nothing to the
+     transcript it replaces, so on a session with several commands the margins
+     were most of the remaining difference between the two boxes. Trimmed to
+     the least that still separates an output from the command after it. */
+  margin: 0.1rem 0 0.5rem;
+}
+
+.term-out.is-shown {
+  opacity: 1;
+  transform: none;
+  transition: opacity 0.14s ease-out, transform 0.14s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .term-out,
+  .term-out.is-shown {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .term-cmd.is-typing .term-typed::after,
+  .term-cmd.is-done:last-of-type .term-typed::after {
+    animation: none;
+  }
+}
+
+/* A command that has not started yet is not shown. A real terminal does not
+   display the prompts you are about to type at.
+   visibility rather than display: the space stays reserved, so the block does
+   not grow line by line and shove the page around while it plays. */
+.terminal .term-cmd {
+  visibility: hidden;
+}
+
+.terminal .term-cmd.is-typing,
+.terminal .term-cmd.is-done {
+  visibility: visible;
+}
+
+/* ---------- footer assurance ---------- */
+
+/* The three questions a payments team asks before adopting anything: where
+   does our data go, what does it cost, and is this a licence risk. They are
+   answered in the footer because that is where somebody goes when the page
+   above did not tell them, and because burying them would look evasive. */
+
+.footer-assurance {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  margin-block: 2rem 1.5rem;
+  padding-block: 1.75rem;
+  border-block: 1px solid var(--line-soft);
+}
+
+.footer-assurance p {
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.footer-assurance strong {
+  display: block;
+  color: var(--ink);
+  margin-block-end: 0.25rem;
+}
+
+/* ---------- deadline band ---------- */
+
+/* The one dated fact on the page that costs money if it is missed. It gets a
+   band of its own rather than a card in a grid, because a deadline that looks
+   like a feature reads as marketing. */
+
+.deadline-band {
+  border-block: 1px solid var(--accent);
+  background: var(--accent-soft, var(--bg-soft));
+}
+
+.deadline-band .eyebrow {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.deadline-band h2 {
+  margin-block: 0.35rem 0.6rem;
+  max-width: 24ch;
+}
+
+.deadline-band .lead {
+  max-width: 62ch;
+  margin-block-end: 1.4rem;
+}
+
+/* ---------- transcripts, before they become terminals ---------- */
+
+/* terminal.js turns shell blocks into a terminal with a title bar and padded
+   screen. Until it runs -- and for anyone without JavaScript -- the plain <pre>
+   stands in its place, and the two boxes were different heights, so the swap
+   pushed the page around.
+
+   Matching the metrics here means the replacement is close to height-neutral.
+   It also means the fallback looks deliberate rather than like an unstyled
+   remnant, which is what somebody with JavaScript off actually sees. */
+
+/* .highlight is on the same element, and ssg's highlight.css sets pre.highlight
+   with the same specificity but loads later, so it won. Naming both classes
+   raises the specificity enough to take the padding back. */
+pre.highlight.language-bash,
+pre.highlight.language-console {
+  font-family: var(--font-mono);
+  font-size: 0.86rem;
+  line-height: 1.6;
+  /* This block becomes a terminal, and the swap must not move the page. So
+     the box is the box the terminal has, stated in the terminal's own terms:
+     the title bar it will add (2.5625rem) plus the screen's own block-start
+     padding (1.15rem). It read 3.35rem, which is 5.8px short of the two, and
+     every shell block on the page therefore grew by that much the moment the
+     script ran. Matched here rather than approximated, and asserted by
+     web/tests/terminal-swap.mjs so it cannot drift apart again. */
+  padding: calc(2.5625rem + 1.15rem) 1.25rem 1.15rem;
+  border-radius: var(--radius-sm);
+  overflow-x: auto;
+  /* .terminal sets the same, and a margin that changes moves the page just as
+     surely as a height that does. */
+  margin-block: 1.75rem;
+}
+
+
+/* ---------- contact ---------- */
+
+.contact-grid {
+  display: grid;
+  gap: clamp(2rem, 5vw, 3.5rem);
+  grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+  align-items: start;
+}
+
+@media (max-width: 58rem) {
+  .contact-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+.contact-main h2,
+.contact-aside h2 {
+  margin-block: 0 0.6rem;
+  font-size: 1.4rem;
+}
+
+.contact-intro {
+  color: var(--ink-soft);
+  max-width: 60ch;
+  margin-block-end: 1.75rem;
+}
+
+.contact-form fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form .field-row {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+}
+
+.contact-form .field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.contact-form label {
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+}
+
+.field-optional {
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.8rem;
+  width: 100%;
+}
+
+.contact-form textarea {
+  line-height: 1.55;
+  resize: vertical;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 2px solid var(--accent);
+  outline-offset: -1px;
+  border-color: var(--accent);
+}
+
+/* Off-screen rather than display:none: a field that is not rendered is not
+   submitted, and a bot filling it in is the entire point. */
+.contact-form .honeypot {
+  /* Not rendered at all: a field parked off-screen is still a tab-order
+     and target-size problem, and form bots read the HTML, not the page. */
+  display: none;
+}
+
+.contact-privacy {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--ink-muted);
+  background: var(--bg-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  padding: 0.9rem 1rem;
+  margin: 0;
+  max-width: 62ch;
+}
+
+.contact-actions { margin-block-start: 0.25rem; }
+
+.contact-aside {
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  padding: 1.5rem 1.6rem;
+}
+
+.contact-aside h3 {
+  font-size: 1rem;
+  margin-block: 1.5rem 0.35rem;
+}
+
+.contact-aside h3:first-of-type { margin-block-start: 0.5rem; }
+
+.contact-aside p {
+  font-size: 0.92rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  margin-block: 0 0.5rem;
+}
+
+
+/* ---------- countdown ---------- */
+
+.countdown-band {
+  padding-block: clamp(2rem, 4vw, 3rem);
+  background: var(--bg-soft);
+  border-block-end: 1px solid var(--line-soft);
+}
+
+/* Stacked, not side by side.
+   
+   deadline.js replaces the printed date with a day count, and the two strings
+   are very different widths. Beside each other that needed a reserved width,
+   which at display size left the label stranded a quarter of the way across
+   the page. Stacked, the number can change width without moving anything —
+   the label starts at the same left edge either way — so the reservation is
+   unnecessary and the pair reads as one figure. */
+.countdown {
+  display: grid;
+  justify-items: start;
+  gap: 0.35rem;
+}
+
+.countdown-value {
+  margin: 0;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent);
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown-label {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.7vw, 1.25rem);
+  color: var(--ink-soft);
+  max-width: 40ch;
+}
+
+/* The replayed session's transcript: the accessible text behind the animation.
+
+   It must be reachable by a screen reader and invisible to everyone else, and
+   it must not become a scroll region. A `pre` scrolls horizontally by design,
+   and a scrollable region a keyboard user cannot focus holds content they
+   cannot reach — which is what axe-core reports, correctly, as a serious AA
+   failure. Unlayered, so nothing else can win the box back. */
+/* Specific enough to win outright. Several unlayered rules address `.prose pre`
+   and `.terminal pre` at two components each, and a single class loses to all
+   of them; excluding the transcript from each in turn would mean revisiting
+   this every time another `pre` rule is written. */
+.terminal pre.terminal-transcript {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  border: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---------- syntax-highlighted blocks ---------- */
+
+/* The generator's highlight stylesheet switches on prefers-color-scheme alone.
+   The site also has a theme toggle, so a visitor on a light system who chooses
+   dark got light code blocks with the dark theme's ink on them: #eef4f6 on
+   #f6f8fa, a contrast ratio of 1.04, which is invisible. It only appears in the
+   combination of a light system and a dark choice, which is why it survived
+   local testing and was caught in CI.
+
+   Styling these from the tokens instead makes them follow whichever theme is
+   actually in effect, in all three states: an explicit choice either way, and
+   no choice at all. */
+pre.highlight,
+:root[data-theme="light"] pre.highlight,
+:root[data-theme="dark"] pre.highlight {
+  background: var(--bg-soft);
+  border-color: var(--line-soft);
+  color: var(--ink-soft);
+}
+
+/* ssg 0.0.76 also colours the tokens inside a block, and switches that palette
+   on prefers-color-scheme alone too. A visitor who chose the opposite of their
+   system therefore got one theme's token ink on the other theme's background:
+   #032563 strings on the dark block (1.24:1), #addcff on the light one
+   (1.35:1). An explicit choice now selects the matching palette, the
+   generator's own colours for that theme. With no choice, the generator's
+   media query still decides, and it agrees with the background above. */
+:root[data-theme="light"] pre.highlight .comment { color: #4b535d; }
+:root[data-theme="light"] pre.highlight .string { color: #032563; }
+:root[data-theme="light"] pre.highlight .constant,
+:root[data-theme="light"] pre.highlight .support.type { color: #023b95; }
+:root[data-theme="light"] pre.highlight .keyword,
+:root[data-theme="light"] pre.highlight .storage,
+:root[data-theme="light"] pre.highlight .invalid { color: #a0111f; }
+:root[data-theme="light"] pre.highlight .entity.name,
+:root[data-theme="light"] pre.highlight .support.function { color: #622cbc; }
+:root[data-theme="light"] pre.highlight .entity.name.tag { color: #024c1a; }
+:root[data-theme="light"] pre.highlight .variable,
+:root[data-theme="light"] pre.highlight .entity.other.attribute-name { color: #702c00; }
+
+:root[data-theme="dark"] pre.highlight .comment { color: #a2acb7; }
+:root[data-theme="dark"] pre.highlight .string { color: #addcff; }
+:root[data-theme="dark"] pre.highlight .constant,
+:root[data-theme="dark"] pre.highlight .support.type { color: #91cbff; }
+:root[data-theme="dark"] pre.highlight .keyword,
+:root[data-theme="dark"] pre.highlight .storage,
+:root[data-theme="dark"] pre.highlight .invalid { color: #ff9492; }
+:root[data-theme="dark"] pre.highlight .entity.name,
+:root[data-theme="dark"] pre.highlight .support.function { color: #dbb7ff; }
+:root[data-theme="dark"] pre.highlight .entity.name.tag { color: #72f088; }
+:root[data-theme="dark"] pre.highlight .variable,
+:root[data-theme="dark"] pre.highlight .entity.other.attribute-name { color: #ffb757; }
+
+/* A code block scrolls horizontally, so it is a scroll region, and a scroll
+   region a keyboard user cannot focus holds content they cannot reach. The
+   attribute is added at build time; this is the visible half of the same fix. */
+pre.highlight:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+

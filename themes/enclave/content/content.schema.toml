@@ -1,0 +1,96 @@
+# Typed front-matter contract for the Enclave theme.
+#
+# ssg validates every page carrying `schema = "page"` against this at
+# compile time, so a page missing one of the fields its layout prints fails
+# the build with a named error instead of rendering a blank.
+
+[[schemas]]
+name = "page"
+
+[[schemas.fields]]
+name = "title"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "description"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "layout"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "date"
+type = "date"
+required = true
+
+[[schemas.fields]]
+name = "author"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "language"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "eyebrow"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "headline"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "lead"
+type = "string"
+required = true
+
+# Brand keys the shared chrome (base, header, footer) prints on every
+# page; see README.md for the full list.
+
+[[schemas.fields]]
+name = "brand_name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "brand_id"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "product_description"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "product_license"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "author_type"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "author_name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "author_url"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "licence_note"
+type = "string"
+required = true

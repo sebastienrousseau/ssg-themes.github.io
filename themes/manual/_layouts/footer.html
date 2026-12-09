@@ -1,0 +1,49 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Footer: the site name and note, up to three link columns of six
+     links (foot_a_*, foot_b_*, foot_c_*), the copyright line and the
+     generator credit. -->
+<footer class="footer site-footer">
+  <div class="lu-shell footer-in">
+    <div class="footer-about">
+      <strong class="footer-name">{{name}}</strong>
+      <p class="footer-note">{{footer_note}}</p>
+    </div>
+    {{#if foot_a_title}}<nav class="footer-nav" aria-labelledby="footer-a">
+      <h2 class="footer-h" id="footer-a">{{foot_a_title}}</h2>
+      <ul>
+        {{#if foot_a_1_label}}<li><a href="{{foot_a_1_url}}">{{foot_a_1_label}}</a></li>{{/if}}
+        {{#if foot_a_2_label}}<li><a href="{{foot_a_2_url}}">{{foot_a_2_label}}</a></li>{{/if}}
+        {{#if foot_a_3_label}}<li><a href="{{foot_a_3_url}}">{{foot_a_3_label}}</a></li>{{/if}}
+        {{#if foot_a_4_label}}<li><a href="{{foot_a_4_url}}">{{foot_a_4_label}}</a></li>{{/if}}
+        {{#if foot_a_5_label}}<li><a href="{{foot_a_5_url}}">{{foot_a_5_label}}</a></li>{{/if}}
+        {{#if foot_a_6_label}}<li><a href="{{foot_a_6_url}}">{{foot_a_6_label}}</a></li>{{/if}}
+      </ul>
+    </nav>{{/if}}
+    {{#if foot_b_title}}<nav class="footer-nav" aria-labelledby="footer-b">
+      <h2 class="footer-h" id="footer-b">{{foot_b_title}}</h2>
+      <ul>
+        {{#if foot_b_1_label}}<li><a href="{{foot_b_1_url}}">{{foot_b_1_label}}</a></li>{{/if}}
+        {{#if foot_b_2_label}}<li><a href="{{foot_b_2_url}}">{{foot_b_2_label}}</a></li>{{/if}}
+        {{#if foot_b_3_label}}<li><a href="{{foot_b_3_url}}">{{foot_b_3_label}}</a></li>{{/if}}
+        {{#if foot_b_4_label}}<li><a href="{{foot_b_4_url}}">{{foot_b_4_label}}</a></li>{{/if}}
+        {{#if foot_b_5_label}}<li><a href="{{foot_b_5_url}}">{{foot_b_5_label}}</a></li>{{/if}}
+        {{#if foot_b_6_label}}<li><a href="{{foot_b_6_url}}">{{foot_b_6_label}}</a></li>{{/if}}
+      </ul>
+    </nav>{{/if}}
+    {{#if foot_c_title}}<nav class="footer-nav" aria-labelledby="footer-c">
+      <h2 class="footer-h" id="footer-c">{{foot_c_title}}</h2>
+      <ul>
+        {{#if foot_c_1_label}}<li><a href="{{foot_c_1_url}}">{{foot_c_1_label}}</a></li>{{/if}}
+        {{#if foot_c_2_label}}<li><a href="{{foot_c_2_url}}">{{foot_c_2_label}}</a></li>{{/if}}
+        {{#if foot_c_3_label}}<li><a href="{{foot_c_3_url}}">{{foot_c_3_label}}</a></li>{{/if}}
+        {{#if foot_c_4_label}}<li><a href="{{foot_c_4_url}}">{{foot_c_4_label}}</a></li>{{/if}}
+        {{#if foot_c_5_label}}<li><a href="{{foot_c_5_url}}">{{foot_c_5_label}}</a></li>{{/if}}
+        {{#if foot_c_6_label}}<li><a href="{{foot_c_6_url}}">{{foot_c_6_label}}</a></li>{{/if}}
+      </ul>
+    </nav>{{/if}}
+  </div>
+  <div class="lu-shell footer-legal">
+    <p>© {{copyright_year}} <a href="{{org_url}}" rel="author">{{org_name}}</a>{{#if licence_note}}. {{licence_note}}{{/if}}</p>
+    <p class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+  </div>
+</footer>

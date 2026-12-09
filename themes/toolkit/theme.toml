@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Toolkit"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Utility library documentation theme in rust orange: a language menu, a hero home page and documentation-style content pages in English, German, Spanish and French."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/toolkit/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: a live site builds from these layouts and keeps its
+# own brand in its own front matter (see README.md).
+tier = "site"
+origin = "https://example.com"
+budget_kb = 96
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",   # sample host, links and contact address
+  "cloudcdn.pro",  # sample social card and hero image (img-src)
+]
+
+tags = ["library","rust","documentation","i18n","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","four-locales"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

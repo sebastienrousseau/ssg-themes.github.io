@@ -1,0 +1,19 @@
+name = "Passphrase"
+license = "MIT"
+licenselink = "https://opensource.org/license/mit"
+description = "Password-generator app theme: entropy estimators, offline Diceware tables and interactive configuration consoles."
+homepage = "https://themes.static-site-generator.com/passphrase/"
+demosite = "https://themes.static-site-generator.com/passphrase/"
+tags = ["developer-tools", "security", "cryptography", "passwords", "accessible", "responsive"]
+features = ["dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "entropy calculator", "interactive generator", "print stylesheet"]
+min_version = "0.0.56"
+
+# Sample host only: the sample pages link to example.com placeholders.
+origin = "https://example.com"
+allowed_origins = [
+  "example.com",  # sample links, contact form and addresses
+]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

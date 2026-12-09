@@ -1,0 +1,22 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="container hero-copy">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1 id="hero-heading">{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+    {{#if cta_1_label}}
+    <div class="cta-row">
+      <a class="btn btn-primary" href="{{cta_1_url}}">{{cta_1_label}}</a>
+      {{#if cta_2_label}}<a class="btn btn-secondary" href="{{cta_2_url}}">{{cta_2_label}}</a>{{/if}}
+    </div>
+    {{/if}}
+  </div>
+</section>
+
+<article class="section">
+  <div class="container prose">
+    {{!content}}
+  </div>
+</article>
+{{/block}}

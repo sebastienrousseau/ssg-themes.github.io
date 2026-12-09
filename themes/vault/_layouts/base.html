@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- PRISM shell. `no-js` is removed before first paint by theme-init.js.
+     Brand values (name, links, structured data) come from front matter. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{{title}}</title>
+    <meta name="description" content="{{description}}" />
+
+    <!-- Strict same-origin policy: every script, style and font is served
+         from this origin. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               base-uri 'none';
+               object-src 'none';
+               script-src 'self';
+               style-src 'self';
+               img-src 'self' data:;
+               font-src 'self';
+               connect-src 'self';
+               manifest-src 'self';
+               form-action 'self' {{form_origin}}"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <meta property="og:title" content="{{title}}" />
+    <meta property="og:description" content="{{description}}" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="{{permalink}}" />
+    <meta property="og:image" content="{{site_url}}images/screenshot.png" />
+    <meta property="og:image:width" content="1500" />
+    <meta property="og:image:height" content="1000" />
+    <meta property="og:image:alt" content="{{title}}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="{{title}}" />
+    <meta name="twitter:description" content="{{description}}" />
+    <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
+
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="alternate" type="application/rss+xml" title="{{brand_name}} RSS" href="/rss.xml" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="/images/favicon.svg" />
+    <link rel="apple-touch-icon" href="/images/favicon.svg" />
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)" />
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {{#if jsonld_site}}{{!jsonld_site}},{{/if}}
+        {
+          "@type": "WebPage",
+          "@id": "{{permalink}}#webpage",
+          "url": "{{permalink}}",
+          "name": "{{title}}",
+          "description": "{{description}}",
+          "inLanguage": "{{language}}"{{#if org_id}},
+          "isPartOf": { "@id": "{{org_id}}" }{{/if}}
+        }
+      ]
+    }
+    </script>
+
+    <!-- PRISM, followed only by the site extensions. Both
+         stylesheets and every script live in _layouts/, so ssg fingerprints
+         them and adds integrity hashes. The interface face is preloaded
+         because it paints the first text. -->
+    <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <link rel="stylesheet" href="{{site_path}}extensions.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+
+  <body class="prism-theme">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    {{> header}}
+
+    <main id="main-content">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+    <script src="{{site_path}}extensions.js" defer></script>
+  </body>
+</html>

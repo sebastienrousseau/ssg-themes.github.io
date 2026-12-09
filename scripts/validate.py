@@ -14,6 +14,7 @@ specific regressions that shipped in 1.0.0:
   * every theme uses Voxt's canonical system/light/dark mode control
   * no third-party host, tracker or CDN reference anywhere in the sources
   * no leftover personal identifiers from the 1.0.0 Atlas snapshot
+  * no site, product or person name in a theme renamed to be anonymous
   * every `translation_key` resolves in every locale a theme declares
 
 The last check exists because a missing translation does not break a
@@ -38,10 +39,15 @@ CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfoli
 THEMES = (
     "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
-    "quill", "curio", "passmcp", "jspassgen", "signal", "stablo", "steward",
-    "velocity", "visage", "vista", "voxt", "sebastienrousseau", "corrallib", "jspassgen-site",
-    "audioanalyser", "kyberlib", "rustlogs", "vrdlib", "crypto-service",
-    "pain001",
+    "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
+    "velocity", "visage", "vista", "voxt", "profile", "fleet", "keystone",
+    "spectrum", "enclave", "journal", "entropy", "vault",
+    "remit", "ride", "statement", "launch", "digest",
+    "passkey", "toolkit",
+    "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
+    "scaffold", "almanac", "document", "keyless", "arena", "assistant",
+    "settlement", "workspace", "waveform", "handbook",
+    "manual",
 )
 
 REQUIRED_FILES = (
@@ -118,6 +124,47 @@ FORBIDDEN = (
     "bootstrap@",
     "sebastienrousseau.com",
     "orcid.org",
+)
+
+# Themes are anonymous: named for what they are for, never for a site,
+# product or person, and so are their manifests, samples and layouts. The
+# themes below were renamed from brand names on 2026-12-08 or arrived
+# anonymous from a live site after that, and these are the names they
+# shed, matched case-insensitively anywhere in the theme.
+# A site keeps its brand in its own config and front matter. The gallery's
+# own repository and the generator credit are the only owner URLs allowed.
+ANONYMOUS_THEMES = (
+    "spectrum", "fleet", "vault", "ride", "passphrase", "keystone",
+    "enclave", "remit", "journal", "profile", "entropy", "relay",
+    "statement", "launch", "digest", "passkey", "toolkit",
+    "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
+    "scaffold", "almanac", "document", "keyless", "arena", "assistant",
+    "settlement", "workspace", "waveform", "handbook",
+    "manual",
+)
+BRAND_NAMES = (
+    "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
+    "crypto-service", "crypto service suite", "eaglerex", "eagle rex",
+    "jspassgen", "kyberlib", "pain001", "rustlogs", "vrdlib", "passmcp",
+    "camt053", "hshlib", "password-generator.pro", "password generator pro",
+    "minifunctions", "mini functions", "mini-functions", "formspree",
+    "frontmatter-gen", "frontmatter gen", "satellion", "open-sans",
+    "l90s", "noyalib", "nucleusflow", "nucleus flow", "oxml",
+    "wiserone", "wiser one",
+    "whitecollarboxing", "white collar boxing", "anchor hall",
+    "rousseau-agent",
+    "pacs008", "askiso",
+    "sine-wave-generator", "sine wave generator",
+    "maccfg",
+    "iceunit",
+)
+# Brand names too short to match inside other text: these fail only as
+# whole words, so "uon" is caught in "uon.me" or "uon-exec" but not in
+# base64 image data or a longer word that happens to hold the letters.
+BRAND_WORDS = ("uon",)
+OWNER_URLS_ALLOWED = (
+    "github.com/sebastienrousseau/ssg-themes.github.io",
+    "github.com/sebastienrousseau/static-site-generator",
 )
 
 # Screenshot sizes required by theme registries (Hugo's is the strictest).
@@ -268,10 +315,21 @@ def tracked_junk(root: Path) -> list[str]:
 # resolving — silently turning a working URL into a 404 is the failure this
 # guards against, and it is invisible without a check because the build
 # succeeds either way.
-# `sebastienrousseau` left this map on 2026-10-06: the path is a real theme
-# again (the site's own), so the redirect to atlas would shadow it.
+# The brand-named themes were renamed on 2026-12-08; the slugs below had
+# been deployed from main. Keep in step with LEGACY_RENAMES in build.sh.
 LEGACY_PATHS = {
     "portfolio": "apex",
+    "audioanalyser": "spectrum",
+    "corrallib": "fleet",
+    "crypto-service": "vault",
+    "jspassgen-site": "keystone",
+    "jspassgen": "passphrase",
+    "kyberlib": "enclave",
+    "pain001": "remit",
+    "passmcp": "relay",
+    "rustlogs": "journal",
+    "sebastienrousseau": "profile",
+    "vrdlib": "entropy",
 }
 
 
@@ -322,6 +380,88 @@ def check_legacy_redirects(root: Path) -> list[str]:
             )
         if "canonical" not in html:
             errors.append(f"repo: /{legacy}/ redirect has no canonical link")
+    return errors
+
+
+def brands_named(text: str) -> list[str]:
+    """The banned brands in lower-cased `text`, owner URLs already removed."""
+    found = [brand for brand in BRAND_NAMES if brand in text]
+    found += [
+        word for word in BRAND_WORDS
+        if re.search(rf"(?<![a-z0-9]){re.escape(word)}(?![a-z0-9])", text)
+    ]
+    return found
+
+
+def check_anonymous(theme: Path, name: str) -> list[str]:
+    """Fails when an anonymous theme names a site, product or person."""
+    errors: list[str] = []
+    for path in sorted(theme.rglob("*")):
+        # A licence text under LICENSES/ is a legal notice whose copyright
+        # line must be kept as written, not branding.
+        if not path.is_file() or "LICENSES" in path.relative_to(theme).parts:
+            continue
+        try:
+            text = path.read_text(encoding="utf-8").lower()
+        except (OSError, UnicodeDecodeError):
+            continue
+        for url in OWNER_URLS_ALLOWED:
+            text = text.replace(url, "")
+        errors.extend(
+            f"{name}: {path.relative_to(theme)} names {brand!r}; "
+            "an anonymous theme takes brands from site front matter"
+            for brand in brands_named(text)
+        )
+    return errors
+
+
+HEAD_RE = re.compile(r"<head\b.*?</head>", re.DOTALL | re.IGNORECASE)
+COMMENT_RE = re.compile(r"<!--(.*?)-->", re.DOTALL)
+PARTIAL_RE = re.compile(r"\{\{>\s*([\w/.-]+)")
+QUOTES = "'\"\u2018\u2019\u201c\u201d"
+
+
+def head_regions(theme: Path) -> list[tuple[Path, str, int]]:
+    """Each layout's <head>, and every partial it includes, as (file, text, offset).
+
+    The offset is where the text starts in its file, for line numbers.
+    """
+    layouts = theme / "_layouts"
+    regions: list[tuple[Path, str, int]] = []
+    for path in sorted(layouts.glob("*.html")):
+        text = path.read_text(encoding="utf-8")
+        head = HEAD_RE.search(text)
+        if not head:
+            continue
+        regions.append((path, head.group(0), head.start()))
+        for include in PARTIAL_RE.findall(head.group(0)):
+            stem = include.rsplit("/", 1)[-1]
+            for partial in sorted(layouts.rglob(f"{stem}.html")):
+                regions.append((partial, partial.read_text(encoding="utf-8"), 0))
+    return regions
+
+
+def check_head_comments(theme: Path, name: str) -> list[str]:
+    """Fails on a quote or apostrophe inside a comment in a layout's <head>.
+
+    ssg 0.0.77's SRI pillar misreads a <head> holding a comment with an
+    unpaired apostrophe and reports "SRI mismatch" for a correct hash,
+    which fails a site's build. Any quote is refused, so a pair cannot
+    become unpaired in a later edit. Partials included in a <head> count.
+    """
+    errors: list[str] = []
+    seen: set[tuple[Path, int]] = set()
+    for path, region, offset in head_regions(theme):
+        text = path.read_text(encoding="utf-8")
+        for comment in COMMENT_RE.finditer(region):
+            line = text.count("\n", 0, offset + comment.start()) + 1
+            if (path, line) in seen or not any(q in comment.group(1) for q in QUOTES):
+                continue
+            seen.add((path, line))
+            errors.append(
+                f"{name}: {path.relative_to(theme).as_posix()}:{line} has a quote "
+                "in a <head> comment; ssg's SRI check misreads it, so reword it"
+            )
     return errors
 
 
@@ -513,6 +653,8 @@ def check_theme(root: Path, name: str) -> list[str]:
             )
 
     errors.extend(check_translations(theme, name))
+    if name in ANONYMOUS_THEMES:
+        errors.extend(check_anonymous(theme, name))
 
     # --- no third-party or personal references anywhere in the theme ---
     allowed = frozenset(str(h).lower() for h in site_manifest.get("allowed_origins", []))
@@ -763,6 +905,7 @@ def main() -> int:
 
     for name in THEMES:
         all_errors.extend(check_theme(root, name))
+        all_errors.extend(check_head_comments(root / "themes" / name, name))
 
     all_errors.extend(check_registration(root))
     all_errors.extend(tracked_junk(root))

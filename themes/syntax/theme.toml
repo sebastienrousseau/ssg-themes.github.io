@@ -1,0 +1,29 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Syntax"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "A product-site theme for a parser library with an in-browser WebAssembly playground: a banner-led home page with an install line and a trust strip, docs-style content pages, release notes, terminal-style shell sessions that type themselves out, and a playground page that runs any engine module in the visitor's tab. AAA colour in light and dark, with a Display P3 accent."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/syntax/"
+
+min_version = "0.0.50"
+
+# A site-tier theme: the production layouts of a live site, kept
+# byte-identical to it by that site's CI. Every brand string is front
+# matter, so the layouts name no product.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 20
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",            # sample links and canonical host
+]
+
+tags = ["product","developer-tools","library","parser","webassembly","playground","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","display-p3","playground","release-notes"]
+
+[[authors]]
+name = "SSG Themes"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

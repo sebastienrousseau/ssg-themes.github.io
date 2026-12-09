@@ -1,0 +1,19 @@
+{
+ "pairs": [
+  {
+   "q": "Does the assistant send data anywhere else?",
+   "a": "Only to the model provider you configure and the chat apps you turn on. There is no telemetry.",
+   "src": "/faq/"
+  },
+  {
+   "q": "Where are conversations stored?",
+   "a": "In one file on your own disk. Delete it to forget them.",
+   "src": "/faq/"
+  },
+  {
+   "q": "Which tools need approval?",
+   "a": "Every tool that changes files or runs commands waits for a person to approve it, unless a rule says otherwise.",
+   "src": "/faq/"
+  }
+ ]
+}

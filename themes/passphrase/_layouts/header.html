@@ -1,0 +1,37 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{locale_path}}">
+      <svg class="brand-logo" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0zm3 4a1.5 1.5 0 0 0-.75 2.8V19h1.5v-2.2A1.5 1.5 0 0 0 12 14z"/></svg>
+      <span class="brand-name">{{brand_name}}</span>
+      {{#if brand_badge}}<span class="brand-badge">{{brand_badge}}</span>{{/if}}
+    </a>
+    
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+      <span>Menu</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+    
+    <nav class="site-nav" id="navMenu" aria-label="Main Navigation">
+      <a href="{{locale_path}}#generator">Console</a>
+      <a href="{{locale_path}}#manifesto">Philosophy</a>
+      <a href="{{locale_path}}#architecture">Architecture</a>
+      <a href="{{locale_path}}#cli">CLI</a>
+      <a href="{{locale_path}}#faq">FAQ</a>
+    </nav>
+    
+    <div class="header-actions">
+      <span data-ssg-search></span>
+      {{#if repo_url}}
+      <a href="{{repo_url}}" class="btn-header-cli" target="_blank" rel="noopener noreferrer">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+        <span>{{repo_label}}</span>
+      </a>
+      {{/if}}
+      <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+        <span class="visually-hidden">Change color theme</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>

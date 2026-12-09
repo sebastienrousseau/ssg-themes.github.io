@@ -1,0 +1,125 @@
+{{#extends "base"}}
+{{#block "styles"}}      .contact-wrap{max-width:var(--max-wide)}
+      .contact-wrap .lede{font-size:var(--fs-lead);color:var(--ink-mute);margin:0 0 36px;line-height:var(--lh-lead)}
+      .contact-promise{max-width:var(--frame-wide);margin-block:0}
+      /* Contact rhythm (audit P1). The generic hero, the promise rail and
+         main.ap-section each carry their own block padding, which stacked
+         to ~200px of dead space above the form. Scoped to this layout:
+         the hero closes on the site's 96px section scale and the form grid
+         rides main.ap-section's padding instead of adding its own. */
+      section.ap-hero{padding-block:clamp(56px,8vw,112px) clamp(40px,6vw,72px)}
+      .contact-layout{display:grid;grid-template-columns:1fr;gap:48px;padding-block:0}
+      @media (min-width:64em){.contact-layout{grid-template-columns:minmax(0,1fr) 320px;gap:64px;align-items:start}}
+      .contact-form-col{min-width:0;max-width:680px}
+      .ap-form{display:flex;flex-direction:column;gap:20px}
+      .ap-form fieldset{border:0;margin:0;padding:0;min-inline-size:0;display:flex;flex-direction:column;gap:20px}
+      .ap-form-row{display:flex;flex-direction:column;gap:6px}
+      .ap-form-row label{font-size:var(--fs-meta);font-weight:600;color:var(--ink);letter-spacing:-.005em}
+      .ap-form input[type=text],.ap-form input[type=email],.ap-form select,.ap-form textarea{
+        font-family:inherit;font-size:var(--fs-ui);line-height:1.4;color:var(--ink);
+        background:var(--paper);border:1px solid var(--border);border-radius:12px;
+        padding:14px 16px;width:100%;min-height:48px;transition:border-color .15s,box-shadow .15s;
+      }
+      .ap-form textarea{min-height:160px;resize:vertical}
+      .ap-form input:focus,.ap-form select:focus,.ap-form textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(var(--accent-rgb),.15)}
+      .ap-form-actions{align-items:flex-start;margin-top:8px}
+      .ap-form button.pill{font-size:var(--fs-ui);padding:14px 28px;border-color:transparent;cursor:pointer}
+      .contact-aside{padding:28px 28px 32px;background:var(--card);border:1px solid var(--rule);border-radius:var(--radius);position:sticky;top:calc(var(--nav-h) + 24px)}
+      .contact-aside-title{font-family:var(--type-body);font-size:var(--fs-micro);font-weight:600;letter-spacing:var(--track-micro);text-transform:uppercase;color:var(--ink-mute);margin:0 0 18px}
+      .contact-aside-list{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-direction:column;gap:18px}
+      .contact-aside-list li{display:flex;flex-direction:column;gap:4px}
+      .contact-aside-eyebrow{font-family:var(--type-body);font-size:var(--fs-micro);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-mute)}
+      .contact-aside-list a{font-size:var(--fs-small);font-weight:500;color:var(--ink-deep);text-decoration:none;line-height:1.35;word-break:break-word}
+      .contact-aside-list a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+      .contact-aside-note{font-size:var(--fs-meta);line-height:1.5;color:var(--ink-mute);margin:0;padding-block-start:18px;border-block-start:1px solid var(--rule)}
+{{/block}}
+{{#block "main"}}
+        <section class="ap-hero">
+      <span class="eyebrow">Contact</span>
+      <h1>{{title}}</h1>
+      <p class="sub">{{subtitle}}</p>
+    </section>
+
+    <section class="proof-rail contact-promise" aria-label="What to expect" data-reveal>
+      <div class="kpi-cell"><span class="kpi-cell-value">{{contact_kpi_1_value}}</span><span class="kpi-cell-label">{{contact_kpi_1_label}}</span></div>
+      <div class="kpi-cell"><span class="kpi-cell-value">{{contact_kpi_2_value}}</span><span class="kpi-cell-label">{{contact_kpi_2_label}}</span></div>
+      <div class="kpi-cell"><span class="kpi-cell-value">{{contact_kpi_3_value}}</span><span class="kpi-cell-label">{{contact_kpi_3_label}}</span></div>
+    </section>
+
+    <main id="main" class="content ap-section">
+      <div class="wrap contact-wrap">
+        <div class="contact-layout" data-reveal>
+          <div class="contact-form-col">
+            <p class="lede">{{!content}}</p>
+            <form class="ap-form" action="{{form_action}}" method="POST">
+              <fieldset>
+              <legend class="visually-hidden">Send a message</legend>
+              <div class="ap-form-row">
+                <label for="sender">Name</label>
+                <input type="text" id="sender" name="name" autocomplete="name" required />
+              </div>
+              <div class="ap-form-row">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required />
+              </div>
+              <div class="ap-form-row">
+                <label for="subject">Subject</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Choose a subject</option>
+                  <option value="business">Consulting / advisory engagement</option>
+                  <option value="press">Press, podcast or speaking</option>
+                  <option value="papers">White paper / research collaboration</option>
+                  <option value="product">Open-source project question</option>
+                  <option value="feedback">Editorial feedback</option>
+                  <option value="support">Product support</option>
+                  <option value="general">Something else</option>
+                </select>
+              </div>
+              <div class="ap-form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required placeholder="{{contact_message_placeholder}}"></textarea>
+              </div>
+              <div class="ap-form-row">
+                <label class="visually-hidden" for="g-recaptcha-response">Google reCAPTCHA</label>
+                <div class="g-recaptcha" data-sitekey="{{recaptcha}}"></div>
+              </div>
+              <div class="ap-form-row ap-form-actions">
+                <button type="submit" class="pill no-chev">Send message</button>
+              </div>
+              </fieldset>
+            </form>
+          </div>
+          <aside class="contact-aside" aria-label="Other ways to reach {{brand_first_name}}">
+            <h2 class="contact-aside-title">Faster paths</h2>
+            <ul class="contact-aside-list">
+              <li>
+                <span class="contact-aside-eyebrow">Direct</span>
+                <a href="mailto:{{contact_email}}">{{contact_email}}</a>
+              </li>
+              <li>
+                <span class="contact-aside-eyebrow">Verified</span>
+                <a href="{{contact_verified_url}}" rel="external me noopener">{{contact_verified_label}}</a>
+              </li>
+              <li>
+                <span class="contact-aside-eyebrow">Editorial</span>
+                <a href="{{contact_editorial_url}}" rel="external noopener">{{contact_editorial_label}}</a>
+              </li>
+            </ul>
+            <p class="contact-aside-note">If your question is already covered in the <a href="/research/index.html">research FAQ</a> or a <a href="/case-studies/index.html">case study</a>, link to it, which saves a round trip.</p>
+          </aside>
+        </div>
+      </div>
+    </main>
+
+<!-- gen-layouts:footer-start -->
+{{/block}}
+{{#block "schema"}}
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+{{!schema_graph}}
+    </script>
+
+        <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"ContactPage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","mainEntity":{"@id":"{{brand_url}}#person"},"isPartOf":{"@id":"{{brand_url}}#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}]}
+    </script>
+{{/block}}

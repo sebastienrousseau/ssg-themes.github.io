@@ -1,0 +1,62 @@
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <h2>Developers</h2>
+        <ul>
+          <li><a href="/#quickstart">Quick start</a></li>
+          <li><a href="/ecosystem/">{{footer_packages_label}}</a></li>
+          <li><a href="/sdks/">{{footer_sdks_label}}</a></li>
+          {{#if docs_url}}<li><a href="{{docs_url}}">{{footer_docs_label}}</a></li>{{/if}}
+          {{#if repo_url}}<li><a href="{{repo_url}}">{{footer_source_label}}</a></li>{{/if}}
+        </ul>
+      </div>
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="/solutions/#post-quantum">Post-quantum cryptography</a></li>
+          <li><a href="/solutions/#caas-server">Self-hosted service</a></li>
+          <li><a href="/solutions/#multi-cloud-kms">KMS interface</a></li>
+          <li><a href="/solutions/#field-encryption">Field encryption</a></li>
+          <li><a href="/solutions/#governance-ai">CBOM, LSP and MCP</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Research &amp; trust</h2>
+        <ul>
+          <li><a href="/standards/">Standards coverage</a></li>
+          <li><a href="/research/">Research</a></li>
+          <li><a href="/whitepapers/">White papers</a></li>
+          <li><a href="/compare/">Compare options</a></li>
+          {{#if security_policy_url}}<li><a href="{{security_policy_url}}">Security policy</a></li>{{/if}}
+        </ul>
+      </div>
+      <div>
+        <h2>Project</h2>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/news/">News &amp; releases</a></li>
+          <li><a href="/contact/">Contact</a></li>
+          <li><a href="/.well-known/security.txt">security.txt</a></li>
+          <li><a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-status"><span class="status-dot" aria-hidden="true"></span>Open source · Self-hosted · <a href="/news/#release-{{version}}">Suite version {{version}}</a></p>
+      {{#if licence_note}}<p class="footer-note">{{#if copyright_holder}}© {{copyright_years}} <a href="{{copyright_url}}" rel="external author">{{copyright_holder}}</a>. {{/if}}{{licence_note}}</p>{{/if}}
+      {{#if footer_independence}}<p class="footer-independence">{{footer_independence}}</p>{{/if}}
+      <p class="footer-credit">{{#if footer_made_in}}{{footer_made_in}} {{/if}}Built with the <a class="made-with-ssg" href="https://docs.static-site-generator.com/ssg/">Static Site Generator (ssg)</a> and the PRISM theme.</p>
+      <div class="footer-utilities">
+        <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+          <span class="visually-hidden">Colour theme:</span>
+          <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+          <span class="theme-icon" aria-hidden="true"></span>
+        </button>
+        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Reduce motion</button>
+      </div>
+    </div>
+  </div>
+</footer>

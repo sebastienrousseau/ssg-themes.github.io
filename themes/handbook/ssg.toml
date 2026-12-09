@@ -1,0 +1,21 @@
+# Handbook: a single-page setup guide. The sample is anonymous; base_url is
+# overridden by scripts/build.sh for the gallery.
+site_name = "Your Project"
+site_title = "Workstation Setup Guide"
+site_description = "Set up a new workstation for software development in one page: the command-line tools, a package manager, the apps and fonts it installs, and system preferences."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/handbook/content"
+template_dir = "themes/handbook/_layouts"
+output_dir = "public/handbook"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

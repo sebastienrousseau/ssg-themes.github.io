@@ -1,0 +1,27 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<div class="docs-shell is-landing">
+  {{> partials/sidebar}}
+  <main id="main" class="docs-main">
+    <div class="docs-hero">
+      {{#if hero_eyebrow}}<p class="docs-hero-eyebrow">{{hero_eyebrow}}</p>{{/if}}
+      <h1>{{hero_title}}</h1>
+      <p class="docs-hero-tagline">{{hero_lead}}</p>
+      {{#if badge_1}}<ul class="docs-hero-badges">
+        <li>{{badge_1}}</li>
+        {{#if badge_2}}<li>{{badge_2}}</li>{{/if}}
+        {{#if badge_3}}<li>{{badge_3}}</li>{{/if}}
+        {{#if badge_4}}<li>{{badge_4}}</li>{{/if}}
+        {{#if badge_5}}<li>{{badge_5}}</li>{{/if}}
+        {{#if badge_6}}<li>{{badge_6}}</li>{{/if}}
+      </ul>{{/if}}
+      <div class="docs-hero-actions">
+        {{#if cta_1_label}}<a class="btn btn-primary" href="{{cta_1_url}}">{{cta_1_label}}</a>{{/if}}
+        {{#if cta_2_label}}<a class="btn btn-outline" href="{{cta_2_url}}">{{cta_2_label}}</a>{{/if}}
+      </div>
+    </div>
+    <div class="content">{{!content}}</div>
+  </main>
+</div>
+{{/block}}

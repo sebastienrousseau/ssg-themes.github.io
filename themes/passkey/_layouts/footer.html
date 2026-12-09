@@ -1,0 +1,39 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <h2>{{foot_app}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}#features">{{nav_features_label}}</a></li>
+          <li><a href="{{locale_path}}about/">{{nav_about_label}}</a></li>
+          <li><a href="{{download_url}}">{{foot_releases}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{foot_project}}</h2>
+        <ul>
+          <li><a href="{{repo_url}}">{{foot_source}}</a></li>
+          <li><a href="{{issues_url}}">{{foot_issues}}</a></li>
+          <li><a href="{{contributing_url}}">{{foot_contributing}}</a></li>
+          <li><a href="{{security_url}}">{{foot_security}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{foot_site}}</h2>
+        <ul>
+          <li><a href="{{site_repo_url}}">{{foot_site_source}}</a></li>
+          <li><a href="{{site_path}}llms.txt">llms.txt</a></li>
+          <li><a href="{{site_path}}sitemap.xml">{{foot_sitemap}}</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-note">
+        © {{copyright_years}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>.
+        {{foot_licence}}
+      </p>
+      <p class="footer-credit">{{foot_built}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> &amp; <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+    </div>
+  </div>
+</footer>

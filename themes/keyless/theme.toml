@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Keyless"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "A product site for a passwordless security tool: a fixed top bar, a hero with the mark and the brand word, bento feature cards, linked deep-dive cards, an FAQ, a download call to action, a guide page and a 404, with one bright accent on AAA-gated light and dark tokens. Every name, logo and link comes from front matter."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/keyless/"
+
+# The layouts need nothing newer than the gallery's floor; sites using
+# them build with the latest ssg.
+min_version = "0.0.50"
+
+# The production layouts of a live site, kept byte-identical to it by that
+# site's CI (see README.md). They are anonymous: the site's name, mark,
+# links, product facts and copyright holder are front matter.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 64
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",    # canonical host and sample links
+]
+
+tags = ["product","security","cli","passwordless","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","faq"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

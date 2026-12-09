@@ -1,0 +1,167 @@
+---
+
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
+
+title: "Notes on writing in public: a year of open drafts, early readers and slower, better research"
+name: "Alex Morgan"
+subtitle: "Why a short, dated note with its sources often does more than a long essay."
+description: "A sample article for the report layout: headings, a list, a quote, an author card and related reading."
+layout: "report"
+permalink: "https://example.com/2026-05-11-notes-on-writing-in-public/"
+url: "https://example.com/profile/2026-05-11-notes-on-writing-in-public/"
+id: "https://example.com/2026-05-11-notes-on-writing-in-public/"
+date: "May 11, 2026"
+last_reviewed: "2026-05-11"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+translation_key: "sample-article"
+keywords: "writing, notes, research practice"
+tags: "writing, notes, research practice"
+category: "Writing"
+type: "article"
+menu: ""
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Abstract photograph of a glass building against a blue sky."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1920.webp"
+banner_alt: "Abstract sample photograph."
+banner_width: "1920"
+banner_height: "1187"
+excerpt: "Why a short, dated note with its sources often does more than a long essay."
+download: ""
+banner_url: "https://example.com/"
+atom_link: "https://example.com/2026-05-11-notes-on-writing-in-public/rss.xml"
+item_guid: "https://example.com/2026-05-11-notes-on-writing-in-public/rss.xml"
+item_link: "https://example.com/2026-05-11-notes-on-writing-in-public/rss.xml"
+item_title: "Notes on writing in public: a year of open drafts, early readers and slower, better research"
+item_description: "A sample article for the report layout: headings, a list, a quote, an author card and related reading."
+item_pub_date: "Mon, 11 May 2026 08:00:00 +0000"
+last_build_date: "Mon, 11 May 2026 08:00:00 +0000"
+pub_date: "Mon, 11 May 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Notes on writing"
+twitter_title: "Notes on writing in public: a year of open drafts, early readers and slower, better research"
+twitter_description: "A sample article for the report layout: headings, a list, a quote, an author card and related reading."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
+twitter_url: "https://example.com/2026-05-11-notes-on-writing-in-public/"
+author_website: "https://example.com/2026-05-11-notes-on-writing-in-public/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "x-black.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "linkedin-black.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "medium-black.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "youtube-black.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Occasional notes on writing, research and talks. No spam; unsubscribe at any time."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Personal site. Views are my own."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Alex Morgan is a fictional independent researcher and writer. This profile is sample content for the Profile theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Writing, research, talks and projects by Alex Morgan, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Sample content under the MIT licence."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
+logo_height: "44"
+logo_width: "44"
+measurementID: "G-XXXXXXXXXX"
+rating: "general"
+referrer: "no-referrer"
+revisit-after: "30 days"
+robots: "index, follow"
+short_name: "Profile"
+theme-color: "0, 67, 165"
+viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
+ttl: "60"
+apple_mobile_web_app_orientations: "portrait"
+apple_touch_icon_sizes: "192x192"
+apple-mobile-web-app-capable: "yes"
+apple-mobile-web-app-status-bar-inset: "black"
+apple-mobile-web-app-status-bar-style: "black-translucent"
+apple-touch-fullscreen: "yes"
+msapplication-navbutton-color: "0, 67, 165"
+twitter_card: "summary_large_image"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
+thanks: "Thanks for reading!"
+site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
+site_components: "Static Site Generator, Profile theme"
+site_software: "Static Site Generator, Rust"
+---
+
+## Start small
+
+A note that answers one question, carries a date and lists its sources is easier to write, easier to check and easier to update than an essay that tries to cover everything. This sample article exercises the report layout with ordinary Markdown.
+
+## What a good note carries
+
+- **A date.** Readers can tell at a glance whether it is current.
+- **Its sources.** Each claim points to where it came from.
+- **A last-reviewed line.** Updating a note is part of writing it.
+
+> Write the note you would have wanted to find when you started.
+
+## Keep it going
+
+Publishing in small pieces builds a record over time. The archive becomes the long essay, written one note at a time.
+
+<aside class="author-card" aria-label="About the author"><img alt="Sample portrait" src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/about/index.html">Alex Morgan</a></strong><span class="author-card-bio">A fictional independent researcher and writer, used as the sample author of this theme.</span><span class="author-credentials">Twenty years of research, writing and public speaking. <a href="/about/index.html">Full profile</a> &middot; <a href="/contact/index.html">Contact</a></span></span></aside>
+<p class="post-reviewed">Last reviewed <time datetime="2026-05-11">2026-05-11</time>.</p>
+<aside class="related-posts" aria-labelledby="related-heading">
+<h2 id="related-heading" class="related-heading">Related reading</h2>
+<div class="related-grid">
+<article class="related-card"><a href="/research/index.html" class="related-media" aria-label="Research: papers, preprints and working notes in progress" tabindex="-1"><img alt="A building facade of blue glass windows." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/research/index.html">Research: papers, preprints and working notes in progress</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
+<article class="related-card"><a href="/speaking/index.html" class="related-media" aria-label="Speaking: talks, panels and workshops from the past year" tabindex="-1"><img alt="A city grid seen from above at night." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="400" /></a><footer class="related-body"><h3><a href="/speaking/index.html">Speaking: talks, panels and workshops from the past year</a></h3><p><time datetime="2026-05-11">2026-05-11</time></p></footer></article>
+</div>
+</aside>

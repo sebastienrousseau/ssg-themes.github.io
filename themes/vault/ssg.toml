@@ -1,0 +1,32 @@
+# Vault: a site-tier PRISM theme for a self-hosted security service, with
+# neutral sample content. base_url is overridden by scripts/build.sh for
+# the gallery.
+site_name = "vault"
+site_title = "Vault: a theme for a self-hosted security service"
+site_description = "Sample site for a self-hosted cryptography service: a product home page, white papers, comparison tables and SDK pages."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/vault/content"
+template_dir = "themes/vault/_layouts"
+output_dir = "public/vault"
+
+# The gallery publishes the generator's agent files for every demo
+# (scripts/audit.sh asserts them). A live site may turn ai-plugin.json and
+# mcp.json off in its own ssg.toml when it has no /openapi.yaml or HTTP MCP
+# endpoint to advertise.
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+# The page bodies are raw HTML, which the markdownlint gate reads as
+# Markdown and reports every absolute href as a bare URL (MD034). Links
+# are checked on the built HTML instead.
+[audit.disabled]
+gates = ["markdownlint"]
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

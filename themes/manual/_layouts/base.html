@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Manual theme shell: a multi-page technical guide. Every brand string
+     (site name, logo, icons, links, images, copyright holder) comes from
+     the front matter of each page, so the layouts carry no site of their
+     own. README.md lists the keys. `no-js` is removed by theme-init.js. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta itemprop="datePublished" content="{{item_pub_date}}" id="date" />
+    <meta itemprop="dateModified" content="{{last_build_date}}" id="last-modified" />
+    <title>{{title}}</title>
+
+    {{> partials/csp}}
+    <meta http-equiv="Permissions-Policy" content="accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <!-- Open Graph consumers do not resolve relative paths: og_image is
+         an absolute URL, and og_image_local a path on this site, joined
+         to its URL here. Set one of them. -->
+    {{#if og_image}}<meta property="og:image" content="{{og_image}}" />
+    <meta property="og:image:width" content="{{og_image_width}}" />
+    <meta property="og:image:height" content="{{og_image_height}}" />
+    <meta property="og:image:alt" content="{{og_image_alt}}" />
+    <meta name="twitter:image" content="{{og_image}}" />
+    <meta name="twitter:image:alt" content="{{og_image_alt}}" />{{/if}}
+    {{#if og_image_local}}<meta property="og:image" content="{{site_url}}{{og_image_local}}" />
+    <meta property="og:image:alt" content="{{og_image_alt}}" />
+    <meta name="twitter:image" content="{{site_url}}{{og_image_local}}" />
+    <meta name="twitter:image:alt" content="{{og_image_alt}}" />{{/if}}
+
+    <link rel="alternate" href="{{permalink}}" hreflang="{{hreflang}}" />
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="alternate" type="application/rss+xml" title="{{name}} RSS" href="{{site_path}}rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{name}} Atom" href="{{site_path}}atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{name}} JSON Feed" href="{{site_path}}feed.json" />
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    {{#if favicon}}<link rel="icon" type="image/svg+xml" href="{{favicon}}" sizes="any" />{{/if}}
+    {{#if icon_apple}}<link rel="apple-touch-icon" href="{{icon_apple}}" />{{/if}}
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "{{name}}",
+            "description": "{{site_description}}",
+            "inLanguage": "{{language}}",
+            "author": { "@id": "{{site_url}}#author" }
+          },
+          {
+            "@type": "{{org_type}}",
+            "@id": "{{site_url}}#author",
+            "name": "{{org_name}}",
+            "url": "{{org_url}}"
+          },
+          {
+            "@type": "{{schema_type}}",
+            "@id": "{{permalink}}#page",
+            "url": "{{permalink}}",
+            "name": "{{headline}}",
+            "headline": "{{headline}}",{{#if og_image}}
+            "image": "{{og_image}}",{{/if}}{{#if og_image_local}}
+            "image": "{{site_url}}{{og_image_local}}",{{/if}}
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "author": { "@id": "{{site_url}}#author" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <!-- Skeletonic core first, so its layers are declared before the theme
+         stylesheet and the theme wins every overlap. Both stylesheets and
+         the scripts live in the layouts folder, so ssg fingerprints them
+         and adds integrity hashes. -->
+    <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    {{> header}}
+    <main id="main">
+      {{#block "main"}}{{/block}}
+    </main>
+    {{> footer}}
+    <script src="{{site_path}}main.js" defer></script>
+  </body>
+</html>

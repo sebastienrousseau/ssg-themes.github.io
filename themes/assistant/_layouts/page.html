@@ -1,0 +1,23 @@
+{{#extends "base"}}
+{{#block "title"}}{{title}}{{title_suffix}}{{/block}}
+{{#block "og_title"}}{{title}}{{title_suffix}}{{/block}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<div class="docs-shell" id="docsShell">
+  {{> partials/sidebar}}
+  <main id="main" class="docs-main" data-jsonld="{{jsonld_kind}}">
+    <nav class="breadcrumbs" id="breadcrumbs" aria-label="{{t_breadcrumb}}" hidden></nav>
+    <div class="page-header">
+      {{#if category}}<p class="page-eyebrow">{{category}}</p>{{/if}}
+      <h1 class="page-title">{{title}}</h1>
+      <p class="page-subtitle">{{description}}</p>
+    </div>
+    <div class="content">{{!content}}</div>
+    <nav class="pagination" id="pagination" aria-label="{{t_pagination}}" hidden></nav>
+  </main>
+  <aside class="toc" id="toc" aria-labelledby="tocHeading" hidden>
+    <p class="toc-heading" id="tocHeading">{{t_toc}}</p>
+    <ul class="toc-list" id="tocList"></ul>
+  </aside>
+</div>
+{{/block}}

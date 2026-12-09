@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The shared PRISM shell, with what an in-browser app needs on top: a
+     WebAssembly engine, a contact form host and the two app stylesheets.
+     `no-js` is removed before first paint. The site name, origin, images,
+     form host and publisher come from the page front matter (README.md). -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{{title}}</title>
+
+    <!-- Same-origin scripts, styles and fonts. Images may also come from
+         the one host named by `image_origin`, and the contact form may post
+         to the one host named by `form_host`. wasm-unsafe-eval lets the
+         workspace and the playground compile a WebAssembly engine; it
+         allows WebAssembly compilation only, not eval() in JavaScript. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: {{image_origin}}; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self' {{form_host}}"
+    />
+    <meta http-equiv="Permissions-Policy" content="accelerometer=(), autoplay=(self), camera=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), microphone=(), payment=(), usb=()" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <meta property="og:image" content="{{social_image}}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{social_image_alt}}" />
+    <meta name="twitter:image" content="{{social_image}}" />
+    <meta name="accessibility" content="ARIA, fullKeyboardControl, noFlashingHazard" />
+
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="alternate" hreflang="{{language}}" href="{{permalink}}" />
+    <link rel="alternate" hreflang="x-default" href="{{permalink}}" />
+    <link rel="alternate" type="application/rss+xml" title="{{brand_name}} RSS" href="/rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{brand_name}} Atom" href="/atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{brand_name}} JSON Feed" href="/feed.json" />
+    <link rel="manifest" href="/manifest.json" />
+    {{#if icon_url}}<link rel="icon" type="image/svg+xml" href="{{icon_url}}" sizes="any" />{{/if}}
+    {{#if touch_icon_url}}<link rel="apple-touch-icon" href="{{touch_icon_url}}" />{{/if}}
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)" />
+    <meta name="view-transition" content="same-origin" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_origin}}/#website",
+            "url": "{{site_origin}}/",
+            "name": "{{brand_name}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "publisher": { "@id": "{{site_origin}}/#organization" }
+          },
+          {
+            "@type": "Organization",
+            "@id": "{{site_origin}}/#organization",
+            "name": "{{brand_name}}",
+            "url": "{{site_origin}}/",
+            "logo": "{{logo_url}}",
+            "description": "{{org_description}}",
+            "sameAs": ["{{repo_url}}"]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_origin}}/#website" },
+            "publisher": { "@id": "{{site_origin}}/#organization" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <!-- PRISM, then the product-site extensions, then the components PRISM
+         has no opinion about (terminal sessions, the notice band, the
+         contact form, status colours). The workspace and the playground
+         load their own app stylesheet, and only those two pages pay for
+         it. Everything here lives in _layouts/, so ssg fingerprints it and
+         adds integrity hashes. -->
+    <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <link rel="stylesheet" href="{{site_path}}workspace-prism.css" />
+    <link rel="stylesheet" href="{{site_path}}components.css" />
+    {{#if nav_playground}}<link rel="stylesheet" href="{{site_path}}playground.css" />{{/if}}
+    {{#if nav_workspace}}<link rel="stylesheet" href="{{site_path}}workspace.css" />{{/if}}
+    <link rel="preload" href="{{site_path}}terminal.js" as="script" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+
+  <body class="prism-theme" data-terminal-title="{{short_name}}">
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    {{> header}}
+
+    <main id="main-content">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+    <script src="{{site_path}}workspace-prism.js" defer></script>
+    <!-- Wraps shell blocks in terminal chrome and types them out. Not
+         deferred: it is the last element in the body, so everything it
+         changes is already parsed, and it runs before the first paint. -->
+    <script src="{{site_path}}terminal.js"></script>
+  </body>
+</html>

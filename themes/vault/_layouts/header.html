@@ -1,0 +1,55 @@
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="/" aria-label="{{brand_name}} home">
+      <span class="brand-text">{{brand_name}}<span class="brand-dot" aria-hidden="true">.</span></span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary navigation">
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span class="visually-hidden">Menu</span>
+        <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
+        <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="5" y1="5" x2="19" y2="19" /><line x1="19" y1="5" x2="5" y2="19" /></svg>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item"><a class="nav-link" href="/#quickstart">Try it</a></li>
+
+        <li class="nav-item has-panel">
+          <a class="nav-link" href="/ecosystem/">Developers</a>
+          <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-developers">
+            <span class="visually-hidden">Developers menu</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" /></svg>
+          </button>
+          <div class="nav-panel" id="panel-developers" hidden>
+            {{!nav_developers_html}}
+          </div>
+        </li>
+
+        {{#if docs_url}}<li class="nav-item"><a class="nav-link" href="{{docs_url}}">Docs</a></li>{{/if}}
+
+        <li class="nav-item has-panel">
+          <a class="nav-link" href="/solutions/">For banks</a>
+          <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-banks">
+            <span class="visually-hidden">For banks menu</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" /></svg>
+          </button>
+          <div class="nav-panel" id="panel-banks" hidden>
+            <ul class="panel-grid">
+              <li><a class="panel-item" href="/solutions/"><span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg></span><span class="panel-text"><span class="panel-title">Solutions</span><span class="panel-desc">What each package does today, and what it does not.</span></span></a></li>
+              <li><a class="panel-item" href="/standards/"><span class="panel-icon badge-gold" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3" /><line x1="7" y1="8" x2="17" y2="8" /><line x1="7" y1="12" x2="17" y2="12" /><line x1="7" y1="16" x2="13" y2="16" /></svg></span><span class="panel-text"><span class="panel-title">Standards</span><span class="panel-desc">FIPS, CNSA 2.0 and CBOM coverage; nothing is validated.</span></span></a></li>
+              <li><a class="panel-item" href="/compare/"><span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19V9" /><path d="M10 19V5" /><path d="M16 19v-7" /><path d="M22 19V2" /></svg></span><span class="panel-text"><span class="panel-title">Compare options</span><span class="panel-desc">Architectural differences from hosted custody platforms.</span></span></a></li>
+              <li><a class="panel-item" href="/whitepapers/"><span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 4h16v16H4z" /><path d="M8 8h8M8 12h8M8 16h5" /></svg></span><span class="panel-text"><span class="panel-title">White papers</span><span class="panel-desc">Threat models, migration planning and architecture notes.</span></span></a></li>
+            </ul>
+          </div>
+        </li>
+
+        <li class="nav-item"><a class="nav-link" href="/news/">Insights</a></li>
+      </ul>
+
+      <span data-ssg-search></span>
+
+      {{#if repo_url}}<a class="btn btn-primary btn-cta" href="{{repo_url}}">View source</a>{{/if}}
+    </nav>
+  </div>
+</header>

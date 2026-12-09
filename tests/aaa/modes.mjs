@@ -69,7 +69,7 @@ for (const site of SITES) {
     }
 
     // The attribute must beat the OS preference in both directions.
-    // A theme may animate the switch (sebastienrousseau cross-fades its
+    // A theme may animate the switch (profile cross-fades its
     // colours over about a second). What the mode delivers is where those
     // transitions end, so read after them; only transitions are awaited,
     // since an endless animation elsewhere on the page never finishes.

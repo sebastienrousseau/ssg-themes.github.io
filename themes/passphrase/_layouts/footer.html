@@ -1,0 +1,46 @@
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="{{locale_path}}">
+        <svg class="brand-logo" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0zm3 4a1.5 1.5 0 0 0-.75 2.8V19h1.5v-2.2A1.5 1.5 0 0 0 12 14z"/></svg>
+        <span>{{brand_name}}</span>
+      </a>
+      <p>{{footer_tagline}}</p>
+    </div>
+    
+    <div class="footer-col">
+      <p class="footer-col-title">Core Features</p>
+      <ul>
+        <li><a href="{{locale_path}}#tab-random">Random Passwords</a></li>
+        <li><a href="{{locale_path}}#tab-diceware">Diceware</a></li>
+        <li><a href="{{locale_path}}#tab-quantum">Quantum Resistance</a></li>
+        <li><a href="{{locale_path}}#tab-honeywords">Honeyword Decoys</a></li>
+        <li><a href="{{locale_path}}#searchSpaceShowcase">Shannon Entropy</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-col">
+      <p class="footer-col-title">Ecosystem</p>
+      <ul>
+        {{#if package_url}}<li><a href="{{package_url}}" target="_blank" rel="noopener noreferrer">Package</a></li>{{/if}}
+        {{#if repo_url}}<li><a href="{{repo_url}}" target="_blank" rel="noopener noreferrer">Source code</a></li>{{/if}}
+        {{#if releases_url}}<li><a href="{{releases_url}}" target="_blank" rel="noopener noreferrer">Releases</a></li>{{/if}}
+        <li><a href="{{site_path}}llms.txt">llms.txt (AI Specification)</a></li>
+        <li><a href="{{site_path}}agents.txt">agents.txt (AI Discovery)</a></li>
+      </ul>
+    </div>
+    
+    <div class="footer-col">
+      <p class="footer-col-title">Security & Standards</p>
+      <ul>
+        {{#if security_url}}<li><a href="{{security_url}}" target="_blank" rel="noopener noreferrer">Security Policy</a></li>{{/if}}
+        {{#if license_url}}<li><a href="{{license_url}}" target="_blank" rel="noopener noreferrer">Licence</a></li>{{/if}}
+      </ul>
+    </div>
+  </div>
+  
+  <div class="container footer-bottom">
+    <p class="fine-print">{{footer_note}}</p>
+    <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+  </div>
+</footer>

@@ -1,0 +1,22 @@
+# Orbit: a company home with a family of products, a product page and
+# documentation pages. base_url is overridden by scripts/build.sh for the
+# gallery.
+site_name = "Your Company"
+site_title = "Your Company: tools your customers can check for themselves"
+site_description = "Your Company builds a family of open-source products, each with its own page, documentation and release notes."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/orbit/content"
+template_dir = "themes/orbit/_layouts"
+output_dir = "public/orbit"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

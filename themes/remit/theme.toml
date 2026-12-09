@@ -1,0 +1,32 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Remit"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/remit/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: a live site builds from these layouts, keeps them
+# byte-identical, and sets its own brand in its own front matter (see
+# README.md).
+tier = "site"
+origin = "https://example.com"
+budget_kb = 160
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",   # sample links, form endpoint and canonical URLs
+  "cloudcdn.pro",  # sample photographs and the social card
+]
+
+tags = ["product","developer-tools","finance","payments","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","mega-menu","contact-form"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

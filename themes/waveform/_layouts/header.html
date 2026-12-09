@@ -1,0 +1,46 @@
+<!-- SPDX-License-Identifier: MIT -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{site_path}}" rel="home">
+      {{#if brand_logo}}<img class="brand-logo" src="{{brand_logo}}" alt="{{brand_logo_alt}}" width="36" height="36" />{{/if}}
+      <span>{{brand_name}}</span>
+    </a>
+    <!-- The menu button shows below the wide breakpoint; main.js opens
+         and closes the list it controls. Without script the list stays
+         open (see .no-js in styles.css). -->
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul class="nav-menu">
+        {{#if nav_1_label}}<li><a class="nav-link" href="{{nav_1_url}}">{{nav_1_label}}</a></li>{{/if}}
+        {{#if nav_2_label}}<li><a class="nav-link" href="{{nav_2_url}}">{{nav_2_label}}</a></li>{{/if}}
+        {{#if nav_3_label}}<li><a class="nav-link" href="{{nav_3_url}}">{{nav_3_label}}</a></li>{{/if}}
+        {{#if nav_4_label}}<li><a class="nav-link" href="{{nav_4_url}}">{{nav_4_label}}</a></li>{{/if}}
+        {{#if nav_5_label}}<li><a class="nav-link" href="{{nav_5_url}}">{{nav_5_label}}</a></li>{{/if}}
+        {{#if nav_6_label}}<li><a class="nav-link" href="{{nav_6_url}}">{{nav_6_label}}</a></li>{{/if}}
+        {{#if nav_7_label}}<li><a class="nav-link" href="{{nav_7_url}}">{{nav_7_label}}</a></li>{{/if}}
+        {{#if nav_8_label}}<li><a class="nav-link" href="{{nav_8_url}}">{{nav_8_label}}</a></li>{{/if}}
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <!-- Search trigger slot: the generator puts its search button here. -->
+      <span class="search-slot" data-ssg-search></span>
+      {{#if repo_label}}<a class="repo-link" href="{{repo_url}}">{{repo_label}}</a>{{/if}}
+      <!-- The gallery's three-state colour mode control (system, light,
+           dark). The icon is swapped by CSS on [data-theme]; main.js
+           cycles the state and updates the hidden label, so the name a
+           screen reader hears always carries the current state. -->
+      <button
+        class="theme-toggle"
+        id="mode-toggle"
+        type="button"
+        data-label-light="Light"
+        data-label-dark="Dark"
+      >
+        <span class="visually-hidden">Colour theme:</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+      {{#if cta_label}}<a class="button header-cta" href="{{cta_url}}">{{cta_label}}</a>{{/if}}
+    </div>
+  </div>
+</header>

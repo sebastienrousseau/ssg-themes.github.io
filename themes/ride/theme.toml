@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Ride"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Sports-club theme for cycling and training: a full-height ride video behind the club crest or wordmark that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/ride/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: a live site builds from these layouts and keeps its
+# own brand in its own config and front matter (see README.md).
+tier = "site"
+origin = "https://example.com"
+budget_kb = 20
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",   # sample host and contact address
+  "cloudcdn.pro",  # sample social card image
+]
+
+tags = ["club","sport","cycling","video","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","background-video"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

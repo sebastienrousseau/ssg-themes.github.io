@@ -11,57 +11,199 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Added
 
-- corrallib: a site-tier theme holding the corrallib.com layouts, the
-  first of the portfolio sites to build from a theme in this gallery
-  after sebastienrousseau. It carries the site's pages as English
-  samples with French translations, and passes the gallery contrast
-  gate with a new Display P3 block that the site adopts. It carries the
-  gallery's 44px round mode control and 44px masthead links, which the
-  AAA gate requires of every theme.
-- jspassgen-site: the jspassgen.com layouts as a site-tier theme, built
-  the same way. It is a separate design from the `jspassgen` gallery
-  theme.
-- audioanalyser: the audioanalyser.pro layouts as a site-tier theme,
-  built the same way, with the site's sixteen pages in English and
-  French. Its dark-mode Display P3 tokens gain about a tenth more chroma
-  rather than a fifth, which would leave the P3 gamut.
-- kyberlib: the kyberlib.com layouts as a site-tier theme, built the
-  same way, with the site's seventeen pages in English and French. Its
-  P3 tokens follow the same rule: a fifth more chroma in light mode, a
-  tenth in dark mode.
-- rustlogs: the rustlogs.com layouts as a site-tier theme, built the
-  same way, with the site's seventeen pages in English and French. Its
-  P3 tokens gain about a fifth more chroma, a little less for the
-  light accent and its hover, which would otherwise leave the gamut.
-- vrdlib: the vrdlib.com layouts as a site-tier theme, built the same
-  way, with the site's seventeen pages in English and French. Its P3
-  tokens gain a fifth more chroma in light mode and about a tenth in
-  dark mode, where a fifth would leave the gamut.
-- crypto-service: the crypto-service.co layouts as a site-tier theme.
-  It is the PRISM design as pain001.com uses it, with the site's own
-  additions and its thirty pages, in English only because the site has
-  no other locale. It takes the gallery's mode control, and its tables
-  scroll inside their wrapper on a phone; the site carries both.
-- pain001: the pain001.com layouts as a site-tier theme: PRISM as the
-  site defines it, with its demo, comparison, bank-evidence and contact
-  layouts, its English pages, and a short page for each page the site
-  generates at build time (message specifications, the example corpus,
-  its other languages) that links to the live one. Its gallery run found
+- Fourteen site-tier themes, each the layouts of a live site, named for
+  what they are for rather than for the site: Fleet (a command-line tool
+  for many repositories), Keystone (a JavaScript library), Spectrum (an
+  audio and signal tool), Enclave (a cryptography library), Journal (a
+  logging library), Entropy (a random-number library), Vault (a security
+  service on the PRISM design), Remit (a payments and finance product on
+  PRISM, with demo, comparison, evidence and contact layouts), Ride (a
+  cycling and training club, with a full-height ride video), Statement
+  (a bank-statement parser on PRISM), Launch (a developer-tool launch
+  site on the Velocity layouts), Digest (a hashing library, derived from
+  Cipher, whose MIT licence travels with it in `LICENSES/`), Passkey (a
+  password app in English, German, Spanish and French) and Toolkit (a
+  utility library's documentation in the same four languages). Each
+  passes the gallery contrast gate, several with a Display P3 block
+  that restates the accent and focus tokens with more chroma at
+  unchanged luminance, and each carries the gallery's 44px round mode
+  control and 44px masthead links, which the AAA gate requires of
+  every theme. Every image loads from cloudcdn.pro.
+- Ride's ride video is one 604 KiB 960x540 file that starts after the
+  page loads, never for reduced motion or Save-Data, behind a 44px
+  pause button, and its banners are 800 and 1600 pixel WebP. It adds
+  the gallery's mode control and dark tokens.
+- Passkey and Toolkit add a 404 page in each of their three other
+  languages, which the translation gate requires; Toolkit's header
+  gains the generator's search slot.
+- Remit's layouts build their own Contents rail, and its tick marks,
+  run-panel glow, select chevrons and figure reveal let axe measure
+  every text run: pa11y passes all of its pages. Its gallery run found
   standalone links under 44px, code blocks wider than a phone and an
-  empty tab stop on the demo page, fixed in the layouts and so on the
-  site. It keeps the site's SVG mode control, because the site's own
-  gate rejects emoji in CSS `content`. Its layouts build the Contents
-  rail the site adds after its build, and its tick marks, run-panel
-  glow, select chevrons and figure reveal changed on the site so that
-  axe can measure every text run: pa11y passes all 34 of its pages.
+  empty tab stop on the demo page, all fixed in the layouts. It keeps
+  an SVG mode control rather than emoji in CSS `content`.
+- Metadata: documentation site for a developer library, with a hero
+  home page and code terminal, guide and reference pages, a filterable
+  FAQ, a contact form, an offline page and a 404. The layouts are
+  anonymous: the site name, logo, icons, navigation, footer links,
+  copyright holder and software facts are front matter, so a site keeps
+  its brand in its own content. The sample is a generic library at
+  example.com.
+- Orbit: a company home with a family of products, a long product page
+  and documentation pages, from the production layouts of a live site.
+  The theme is anonymous: every name, logo, card image and link comes
+  from front matter, and the sample content is generic and MIT. One
+  shell, one header and one footer serve both the company chrome and a
+  product's chrome. English only.
+- Specimen: a typeface specimen site, with a navy hero, one row per
+  weight and style of the family, a right-to-left page for a second
+  script, a prose page and a 404. The layouts are anonymous: the site
+  name, logo, links, typeface facts, font stylesheets and copyright
+  holder are front matter, and the family on show is one custom
+  property. The sample is a generic typeface at example.com and ships
+  no font files, so the gallery shows it in the system sans-serif.
+
+- Studio: a small studio or agency site, from the production layouts
+  of a live site. One shell with header and footer partials, the
+  gallery's three-state colour mode control and token vocabulary, and
+  light, dark and Display P3 tokens gated at AAA, the navy hero's own
+  inks included. The theme is anonymous: every name, logo, link and
+  the image and form hosts come from front matter, and the seven
+  sample pages are generic and MIT. English only.
+- Syntax: a site-tier theme for a parser library with an in-browser
+  playground, from the layouts of a live library site. Every brand
+  string is front matter; the playground runs whichever engine module
+  front matter names, and the theme ships a small MIT demo engine. AAA
+  colour in light and dark (the tokens are the colours the page
+  renders), a Display P3 accent, the three-state mode control, and
+  44px targets throughout.
+- Pipeline: an anonymous documentation theme for a content pipeline or
+  developer library, on the archetype tier (no site allowances). A glass
+  top bar with the search slot and the three-way mode control, a hero
+  home page with a terminal panel, docs pages with breadcrumbs, an FAQ
+  filter, a contact form, an offline page and a 404. The site name, logo,
+  author, licence line and the image and form origins in the CSP all
+  come from front matter, so a site keeps its brand in its own content
+  and its `_layouts/` stay identical to the theme. MIT, sample content
+  included.
+- Scaffold: documentation site for a CSS framework published in many
+  languages, with a glass top bar, centred page headings over one
+  raised content card, a contact form, a thank-you page, an offline
+  page and a 404. The layouts are anonymous: the site name, logo,
+  icons, navigation, footer links, interface labels, copyright holder
+  and software facts are front matter, and `text_dir` sets right-to-left
+  pages. The sample is a generic framework at example.com in English
+  and French.
+- Almanac: a daily-content archive, from the production layouts of a
+  live site. One shell with header and footer partials, the gallery's
+  three-state colour mode control and token vocabulary, and light,
+  dark and Display P3 tokens gated at AAA. Each entry sits on an
+  opaque paper card over a full-screen photograph that CSS paints,
+  so no text is laid on the image. The theme is anonymous: every
+  name, icon, link, photograph and image host comes from front
+  matter, and the eleven sample pages are generic and MIT. English
+  only.
+- Document: a documentation site for a document-format library with a
+  playground, with a language menu, a hero home page with code tabs and
+  a comparison table, docs pages with a sidebar, breadcrumbs, contents
+  and pager, an in-browser playground page and a 404. The layouts are
+  anonymous: the site name, links, labels, software facts, images and
+  copyright holder are front matter. The sample is a generic library at
+  example.com in English and French, and its playground checks that a
+  document is well-formed with a small scanner that never turns the
+  input into markup.
+
+- Keyless: a product site for a passwordless security tool, from the
+  production layouts of a live site. One shell with header and footer
+  partials, a hero with the mark and the brand word, bento feature
+  cards, linked deep-dive cards, an FAQ, a download call to action, a
+  guide page and a 404, on light, dark and Display P3 tokens gated at
+  AAA. The layouts are anonymous: the name, mark, links, product facts
+  and copyright holder are front matter, and the image host is one key.
+  The sample is a generic tool at example.com. English only.
+- Arena: a sports and fitness training club, from the production
+  layouts of a live site. One shell with header and footer partials,
+  the gallery's three-state colour mode control and token vocabulary,
+  and light, dark and Display P3 tokens gated at AAA. The hero sets
+  its photograph beside the copy, and every band is one flat colour,
+  so no text is laid on an image or a gradient. The theme is
+  anonymous: every name, telephone line, coach, link and photograph
+  comes from front matter, and the nine sample pages are generic and
+  MIT. English only.
+- Assistant: documentation for an AI assistant product in many
+  locales, from the layouts of a live site: a top bar with search,
+  version and language menus and the three-state mode control, a
+  collapsible section sidebar that opens the current page's group,
+  docs pages with a table of contents, breadcrumbs and previous and
+  next links, a landing page with an interactive terminal demo whose
+  replies are page content, and an offline search and ask dialog over
+  same-origin indexes. One shell with header and footer partials
+  replaces per-locale copies of every layout: the brand, links, sidebar
+  and every interface label are front matter, written into each page
+  by the theme's `scripts/sync-chrome.py` from one `chrome/chrome.toml`.
+  The sample is a generic assistant at example.com in English and
+  French.
+- Settlement: a multilingual product theme for payments and finance
+  tools, from the production layouts of a live site made anonymous. A
+  mega menu with a `<details>` language menu, a terminal hero with four
+  linked proof figures, long-form pages with on-page contents and code
+  copy, and an app layout for tools that run in the browser, on one
+  shared base with header and footer partials and AAA light, dark and
+  Display P3 tokens. Every brand string, link and label is front matter,
+  and the image host is one key. English and French samples.
+- Workspace: a site-tier theme for an in-browser app and validator, on
+  PRISM, from the layouts of a live site. A three-column workspace
+  (sources, one input dispatched by what it is, exports), a tabbed
+  playground, a product home page with a notice band, a notice page
+  with a countdown, a contact form and content pages. The layouts are
+  anonymous: the brand, navigation panel, footer columns, form host and
+  the app's own scripts are front matter, and the sample ships a small
+  MIT demo app. AAA colour in light and dark and 44px targets.
+- Waveform: a product site for an animation library with live
+  demos, from the production layouts of a live site. One shell with
+  header and footer partials, the gallery's three-state colour mode
+  control and token vocabulary, and light, dark and Display P3 tokens
+  gated at AAA. Every canvas is an animation region on its own opaque
+  stage, with its caption and a pause button below it; motion stops
+  for reduced motion and off screen. The theme is anonymous: every
+  name, icon, link, script and image host comes from front matter,
+  and the five sample pages are generic and MIT. English only.
+
+- Handbook: a single-page setup guide, with a soft hero, two calls
+  to action and an optional picture, the whole guide in one reading
+  column with wrapping command blocks, an appendix page and a 404. The
+  layouts are anonymous: the site name, links, images, software facts
+  and copyright holder are front matter. The sample is a generic
+  workstation setup guide at example.com.
+- Manual: a multi-page technical guide, from the production layouts
+  of a live installation guide. A hero home page with feature cards,
+  guide pages with a grouped section sidebar, breadcrumbs, an in-page
+  contents list and a pager, tip, warning and danger callouts, prose
+  pages and a 404. The layouts are anonymous: the site name, logo,
+  links, sidebar, images and copyright holder are front matter. Light,
+  dark and Display P3 tokens gated at AAA; the sample is a generic
+  laptop-installation guide at example.com, MIT like the layouts.
 
 ### Changed
 
+- Every brand-named theme is renamed and made anonymous: its name says
+  what it is for, and its manifests, README, sample content in every
+  language, screenshots and layouts carry no site, product, person or
+  company name. A site keeps its own brand in its own config and front
+  matter. The renames are audioanalyser to spectrum, corrallib to fleet,
+  crypto-service to vault, eaglerex to ride, jspassgen to passphrase,
+  jspassgen-site to keystone, kyberlib to enclave, pain001 to remit,
+  rustlogs to journal, sebastienrousseau to profile, vrdlib to entropy,
+  passmcp to relay, camt053 to statement, static-site-generator to
+  launch, hshlib to digest, password-generator to passkey and
+  minifunctions to toolkit. The slugs already deployed keep a redirect
+  stub at their old path and their old download URLs, both gated by
+  `validate.py`.
 - The modes suite checks what the colour-mode control does, not how it
   is drawn: three states in order, an accessible name that carries the
   announced state, a 44px target, a choice that survives a reload, and
   the canvas each mode gives. It no longer requires Voxt's emoji glyphs
-  and exact colours, which failed pain001's SVG control while it worked.
+  and exact colours, which failed Remit's SVG control while it worked.
   A self-test runs it on a fixture control broken six ways.
 - CI builds the themes against ssg 0.0.77 (was 0.0.72), the latest
   release; 0.0.76's code highlighting uses its own AAA token palette.
@@ -69,37 +211,33 @@ step by 0.0.1 per release. The full notes for each release live in
   actions 4.39.5, actions/setup-node 7.2.0, and @playwright/test 1.65.1,
   axe-core 4.14.1 and @axe-core/playwright 4.14.1 in `tests/responsive`
   (Dependabot #60, #61, #62, #65 and #67).
-- kyberlib: the home page's "In numbers" block is recounted at
-  kyberlib 0.0.21, the latest release. The four figures are unchanged.
 
 ### Fixed
 
-- sebastienrousseau: the theme is the one sebastienrousseau.com runs
-  again. The site reverted design v3 (site v0.0.36) on 12 November,
-  after it rendered pages incorrectly in production, and has since
-  pinned theme commits on a `site-pin/` line that never reached this
-  branch: the gallery kept showing v3 and its demo pages for the v3
-  menus. The theme now equals the site's pin (`feec851`, with the live
-  clock and the Formspree newsletter form), plus the story hero image
-  sizes from `15dd583`, which the pin line lacked.
-  The hero's live clock is drawn by the site's Worker at
-  `/api/clock/`; the demo ships the profile's two plain clock panels
-  there (`assets/_root/api/clock/`), and both clock images carry
-  `aria-hidden="true"`, the decorative marker ssg's WCAG 1.1.1 check
-  reads, beside their empty `alt`. Phones (under 48em) no longer show the
-  clock: there it was the hero's largest element and held Largest
-  Contentful Paint at 2.7 s on Lighthouse CI's mobile profile. Hidden,
-  its lazy images are never fetched.
+- The Vault gallery card, in English and French, closes its
+  `<article>`; the Remit card had been nested inside it.
+- Enclave and Journal: the API guide moves from /documentation/ to
+  /guide/, with every link, the header panel, the footer and the French
+  page following it; their sites redirect /documentation to an API
+  reference, so a page there would be unreachable.
+- Profile: the theme is the one its site runs again, after the site
+  reverted a design that rendered pages incorrectly in production; the
+  gallery had kept showing the reverted design. The hero's live clock
+  is drawn by the site's Worker at `/api/clock/`; the demo ships two
+  plain clock panels there (`assets/_root/api/clock/`), and both clock
+  images carry `aria-hidden="true"` beside their empty `alt`. Phones
+  (under 48em) no longer show the clock, which held Largest Contentful
+  Paint at 2.7 s on Lighthouse CI's mobile profile.
 - The "All N themes" return pill sits in the page flow after each theme
   demo instead of fixed to the bottom-left corner, where it covered a
-  theme's own sticky or fixed content (pain001's section menu at
+  theme's own sticky or fixed content (Remit's section menu at
   1024x768). It is the last stop of the keyboard order.
 - cipher: the home page sends 50885 bytes, 315 under the 50 KiB budget
   it had come within 4 bytes of. `main.js` loses `dockSearchButton()`
   and `styles.css` its `[data-ssg-search]` rule: ssg 0.0.77 puts its
   search button in the header slot at build time, so no built page has
   a slot left for either to act on.
-- jspassgen: the header no longer shifts the page on load (CLS 0.028,
+- Passphrase: the header no longer shifts the page on load (CLS 0.028,
   now 0). `theme-init.js` was the only theme script loaded with `defer`,
   so the `no-js` header, with its navigation laid out as an open row,
   painted first and collapsed behind the menu button once the script ran.
@@ -114,24 +252,17 @@ step by 0.0.1 per release. The full notes for each release live in
   archetypes' shared base and is only checked on them; a site theme
   ships its own design system, so the rule asked for a file nothing
   loads.
-- jspassgen: without JavaScript the header links sat in one row beside
+- Passphrase: without JavaScript the header links sat in one row beside
   the brand and ran past a 320px screen (WCAG 1.4.10); below 62rem they
   now take a row of their own and wrap.
-- sebastienrousseau: the home credentials line counts packages with a
-  `packages_published` KPI span, filled at build time like the numbers
-  rail; it said "179 open-source packages" as plain text while the rail
-  read 199.
-- sebastienrousseau: the EPAA white paper links (13 layouts and the demo
-  research pages) point at EPAA's new address; the old 2025/09 file
-  returns 404. The papers page states the new file's size, 18.7 MB.
-- sebastienrousseau: two or more buttons in a feature card wrap as a row
+- Profile: two or more buttons in a feature card wrap as a row
   with a 12px gap; on a phone they stacked with no space between them.
 - Every theme with a `.section` rule (21 of them): the rule no longer
   reaches inside code blocks. The highlighter names brackets
   `punctuation section`, so each `(`, `)` and `{` took the section's
   vertical padding and its box covered the tokens on nearby lines.
   Nothing moved on screen, but axe could not measure the covered text
-  and pa11y failed the jspassgen-site documentation pages. The selector
+  and pa11y failed the Keystone documentation pages. The selector
   is now `.section:where(:not(pre *))`, with the same specificity.
 - Deploy: every theme's `.well-known/` folder (mcp.json, ai-plugin.json,
   security.txt) is published. The build artifact left hidden files out,
@@ -142,13 +273,13 @@ step by 0.0.1 per release. The full notes for each release live in
   checked, so it was measured as a standalone target.
 - CI: the focus suite runs as three jobs (`AAA_PART`); with the two new
   themes it ran past the 120-minute job limit as one.
-- pain001: without JavaScript, below 64rem, the brand sits on the first
+- Remit: without JavaScript, below 64rem, the brand sits on the first
   row beside the search button and "Try it free". The open menu made the
   header 294px tall and the brand was centred on all of it, 125px below
   the two actions; the responsive audit reported the search trigger as
   `control-misaligned` at 768 and 820px. The actions now share a
   `.nav-actions` row, and the no-script header aligns to its first row.
-- pain001: on the comparison layout below 48rem, the matrix becomes one
+- Remit: on the comparison layout below 48rem, the matrix becomes one
   card per question, each value under its column's name, and the
   section menu wraps in the page flow instead of pinning. Both scrolled
   sideways, and at 390px axe could not check the contrast of the two
@@ -163,7 +294,7 @@ step by 0.0.1 per release. The full notes for each release live in
   viewport and tab, and `run.sh` retries the batch once in a fresh
   browser. The focus self-test plants both hangs and checks each fails
   by name.
-- pain001: on phones (up to 30rem) the home hero card overlaps the
+- Remit: on phones (up to 30rem) the home hero card overlaps the
   photo by its own 1.5rem padding instead of 3rem. At 320px the
   photo's lower edge ran through the wrapped eyebrow; the text sat on
   the solid card, but axe reported it as partly obscured.

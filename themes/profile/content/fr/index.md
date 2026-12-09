@@ -1,0 +1,268 @@
+---
+
+# Sample content for the Profile theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
+
+title: "Alex Morgan : écrits, recherches et conférences"
+name: "Alex Morgan"
+subtitle: "Chercheuse et autrice indépendante. Le logiciel, les normes et l'art de les expliquer."
+description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
+layout: "index"
+permalink: "https://example.com/fr/"
+url: "https://example.com/profile/fr/"
+id: "https://example.com/fr/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "fr-FR"
+locale: "fr_FR"
+hreflang: "fr"
+translation_key: "index"
+keywords: "profil, écriture, recherche, conférences, projets"
+tags: "profil, écriture, recherche, conférences, projets"
+category: "Writing"
+type: "website"
+menu: "active"
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-1920.webp"
+banner_alt: "Photographie abstraite d'exemple."
+banner_width: "1920"
+banner_height: "1187"
+hero_credentials: "<a href=\"/fr/a-propos/index.html\">Chercheuse et autrice indépendante</a> · <a href=\"/fr/recherche/index.html\">Autrice de publications d'exemple</a> · Intervenante lors d'<a href=\"/fr/speaking/index.html\">événements communautaires</a>"
+hero_headline: "Des notes sur le logiciel, les normes et l'art de les mettre par écrit."
+hero_sub: "Écrits, recherches, conférences et projets d'une seule personne, au même endroit."
+hero_clock_caption: "Heure locale · Horloge d'exemple"
+promo_banner_title: "Une question sur une conférence, une publication ou un projet ?"
+promo_banner_sub: "Écrivez une courte note avec un peu de contexte. La réponse arrive en général sous quelques jours ouvrés."
+promo_secondary_label: "Lettre d'information"
+promo_banner_alt: "Une carte électronique avec une puce lumineuse, en gros plan."
+promo_secondary_url: "https://example.com/newsletter"
+ai_summary_query: ""
+promo_banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1920.webp"
+promo_banner_height: "1187"
+promo_banner_width: "1920"
+promo_banner_url: "https://example.com/"
+atom_link: "https://example.com/fr/rss.xml"
+item_guid: "https://example.com/fr/rss.xml"
+item_link: "https://example.com/fr/rss.xml"
+item_title: "Alex Morgan : écrits, recherches et conférences"
+item_description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Alex Morgan : écrits, recherches et conférences"
+twitter_title: "Alex Morgan : écrits, recherches et conférences"
+twitter_description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
+twitter_url: "https://example.com/fr/"
+author_website: "https://example.com/fr/"
+site_last_updated: "2026-05-11"
+brand_name: "Alex Morgan"
+brand_first_name: "Alex"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+icon_base: "https://cloudcdn.pro/static-site-generator"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/alex"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "x-black.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "linkedin-black.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "medium-black.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "youtube-black.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Alex Morgan est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Profile.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Écrits, recherches, conférences et projets d'Alex Morgan, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Alex Morgan)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Alex Morgan. Contenu d'exemple sous licence MIT."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Profile theme icon"
+logo_height: "44"
+logo_width: "44"
+measurementID: "G-XXXXXXXXXX"
+rating: "general"
+referrer: "no-referrer"
+revisit-after: "30 days"
+robots: "index, follow"
+short_name: "Profile"
+theme-color: "0, 67, 165"
+viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Alex Morgan)"
+webmaster: "hello@example.com"
+ttl: "60"
+apple_mobile_web_app_orientations: "portrait"
+apple_touch_icon_sizes: "192x192"
+apple-mobile-web-app-capable: "yes"
+apple-mobile-web-app-status-bar-inset: "black"
+apple-mobile-web-app-status-bar-style: "black-translucent"
+apple-touch-fullscreen: "yes"
+msapplication-navbutton-color: "0, 67, 165"
+twitter_card: "summary_large_image"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
+thanks: "Thanks for reading!"
+site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
+site_components: "Static Site Generator, Profile theme"
+site_software: "Static Site Generator, Rust"
+---
+
+<section class="feat offer reveal" aria-labelledby="what-i-do">
+<div class="offer-grid">
+<figure class="offer-media">
+<img alt="Une lumière douce dans un espace architectural calme." src="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp" srcset="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-640.webp 640w, https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp 1200w" sizes="(min-width: 64em) min(37vw, 547px), 94vw" fetchpriority="high" decoding="async" width="1200" height="1942" />
+</figure>
+<div class="offer-panel">
+<p class="offer-eyebrow">Mes sujets</p>
+<h2 id="what-i-do" class="offer-headline">Écrits, recherches et conférences, au même endroit.</h2>
+<div class="offer-cards">
+<article class="offer-card">
+<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<h3>Écriture</h3>
+<p>Essais et notes sur le logiciel, les normes et l'art de les expliquer.</p>
+<a class="offer-link" href="/fr/articles/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
+</article>
+<article class="offer-card">
+<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<h3>Recherche</h3>
+<p>Articles et rapports, chacun avec ses sources et un résumé lisible en une minute.</p>
+<a class="offer-link" href="/fr/recherche/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
+</article>
+<article class="offer-card">
+<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<h3>Projets</h3>
+<p>De petits outils libres, documentés pour que d'autres puissent les reprendre.</p>
+<a class="offer-link" href="/fr/projets/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
+</article>
+</div>
+</div>
+</div>
+</section>
+
+<section class="feat alt reveal" aria-labelledby="proof">
+<div class="wrap">
+<p class="feat-eyebrow">En bref</p>
+<h2 id="proof" class="feat-headline center">Un aperçu du parcours.</h2>
+<section class="proof-rail" aria-label="Chiffres d'exemple">
+<div class="kpi-cell">
+  <span class="kpi-cell-value">24</span>
+  <span class="kpi-cell-label">Articles</span>
+</div>
+<div class="kpi-cell">
+  <span class="kpi-cell-value">6</span>
+  <span class="kpi-cell-label">Publications</span>
+</div>
+<div class="kpi-cell">
+  <span class="kpi-cell-value">12</span>
+  <span class="kpi-cell-label">Conférences</span>
+</div>
+<div class="kpi-cell">
+  <span class="kpi-cell-value">5</span>
+  <span class="kpi-cell-label">Projets</span>
+</div>
+</section>
+</div>
+</section>
+
+<section class="feat reveal" aria-labelledby="featured">
+<article class="feat-card">
+<div class="feat-card-media">
+<img alt="Un ordinateur portable sur une table en bois." src="https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-640.webp" loading="lazy" decoding="async" width="800" height="800" />
+</div>
+<div class="feat-card-body">
+<p class="feat-eyebrow">À la une</p>
+<h3 id="featured">Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure.</h3>
+<p>Pourquoi une note courte, datée et sourcée apporte souvent plus qu'un long essai. L'article d'exemple qui illustre la mise en page report.</p>
+<p><a class="pill" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Lire l'article</a></p>
+</div>
+</article>
+</section>
+
+<section class="feat reveal" aria-labelledby="latest">
+<div class="wrap">
+<p class="feat-eyebrow">Récents</p>
+<h2 id="latest" class="feat-headline center">Depuis le bureau.</h2>
+<div class="newsroom-grid feat-latest-grid">
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure" aria-label="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure">
+<img alt="Des crêtes montagneuses qui s'estompent dans la brume." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-640.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Récents</span>
+<h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure</a></h3>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Une note courte, datée et sourcée vaut mieux qu'un long essai que personne ne termine.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/recherche/index.html" title="Recherche" aria-label="Recherche">
+<img alt="Une façade de fenêtres en verre bleu." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Récents</span>
+<h3><a href="/fr/recherche/index.html">Recherche</a></h3>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Articles et rapports, avec un résumé en langage clair pour chacun.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/speaking/index.html" title="Conférences" aria-label="Conférences">
+<img alt="Une ville vue d'en haut, de nuit." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="600" />
+</a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Récents</span>
+<h3><a href="/fr/speaking/index.html">Conférences</a></h3>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Sujets et formats de conférence, avec diapositives et notes après chaque événement.</p>
+</div>
+</article>
+</div>
+<div class="feat-cta-row">
+<a class="pill ghost" href="/fr/articles/index.html">Voir tous les articles</a>
+</div>
+</div>
+</section>

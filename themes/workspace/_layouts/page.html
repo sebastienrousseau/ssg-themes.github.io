@@ -1,0 +1,25 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The PRISM content page, on the page front matter: eyebrow,
+     headline and lead. -->
+<section class="page-hero" aria-labelledby="page-heading">
+  <div class="container hero-copy">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="/">Home</a></li><li aria-current="page">{{headline}}</li></ol>
+    </nav>
+    <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+    <h1 id="page-heading">{{headline}}</h1>
+    <p class="lead hero-lead">{{lead}}</p>
+    <button class="bookmark-button" id="bookmark-page" type="button" aria-pressed="false" data-bookmark-key="{{bookmark_key}}"><span>Save page</span></button>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="prose content-body">
+      {{!content}}
+    </article>
+  </div>
+</section>
+{{/block}}

@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Workspace"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "In-browser app and validator theme on the PRISM design: a three-column workspace, a tabbed playground, a product home page, a notice page, a contact form and long-form content pages."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/workspace/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: a live site builds from these layouts and keeps its
+# own brand and its own app in its own front matter and files (README.md).
+tier = "site"
+origin = "https://example.com"
+budget_kb = 160
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",              # sample origin in JSON-LD, links and samples
+  "cloudcdn.pro",             # every image (the social card)
+]
+
+tags = ["product","developer-tools","web-app","dark-mode","json-ld","webassembly"]
+features = ["dark-mode","json-ld","wcag-aaa","mega-menu","in-browser-app"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

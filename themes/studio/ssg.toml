@@ -1,0 +1,21 @@
+# Studio: site for a small studio or agency. The sample is anonymous;
+# base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Your Studio"
+site_title = "Your Studio: Independent Advice for Growing Businesses"
+site_description = "Your Studio is a small independent practice that gives growing businesses clear advice, careful work and a single point of contact."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/studio/content"
+template_dir = "themes/studio/_layouts"
+output_dir = "public/studio"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

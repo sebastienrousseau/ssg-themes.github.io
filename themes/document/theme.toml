@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Document"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Documentation site for a document-format library with a playground: a sticky top bar with a language menu, a hero home page with code tabs and a comparison table, docs pages with a sidebar, breadcrumbs, contents and pager, an in-browser playground page and a 404, on AAA-gated light and dark tokens. Every brand string comes from front matter."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/document/"
+
+# The layouts need nothing newer than the gallery's floor; sites using
+# them build with the latest ssg.
+min_version = "0.0.50"
+
+# The production layouts of a live site, kept byte-identical to it by that
+# site's CI (see README.md). They are anonymous: the site's name, links,
+# labels, software facts, images and copyright holder are front matter.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 24
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",    # canonical host and sample links
+]
+
+tags = ["documentation","library","developer-tools","playground","webassembly","dark-mode","json-ld","i18n"]
+features = ["dark-mode","json-ld","wcag-aaa","playground","i18n","search"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

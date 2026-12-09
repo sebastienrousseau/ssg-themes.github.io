@@ -1,0 +1,14 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The not-found page: headline, body and a way home. -->
+<article class="band band-page">
+  <div class="lu-shell lu-shell-narrow">
+    <h1 class="doc-h">{{headline}}</h1>
+    <div class="prose">
+      {{!content}}
+    </div>
+    <p class="band-cta"><a class="btn btn-primary" href="{{site_path}}">Go to Home</a></p>
+  </div>
+</article>
+{{/block}}

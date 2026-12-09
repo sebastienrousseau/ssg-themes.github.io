@@ -1,0 +1,26 @@
+# Sample site for the Enclave theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: post-quantum key exchange"
+site_description = "Sample site for an open-source cryptography library, built with the Enclave theme."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/enclave/content"
+template_dir = "themes/enclave/_layouts"
+output_dir = "public/enclave"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

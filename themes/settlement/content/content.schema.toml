@@ -1,0 +1,101 @@
+# Typed front-matter contract for the Settlement theme. Every brand
+# string, link and label reaches the layouts through front matter, so the
+# layouts carry none. Layout-specific keys (the home hero, the page
+# eyebrow and deck, page_scripts) are optional and documented in README.md.
+[[schemas]]
+name = "page"
+
+[[schemas.fields]]
+name = "title"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "description"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "layout"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "date"
+type = "date"
+required = true
+
+[[schemas.fields]]
+name = "author"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "language"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "translation_key"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "site_name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "home_path"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "logo_url"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "favicon_url"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "og_image"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cta_href"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cta_label"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_items"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "lang_items"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "footer_columns"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "copyright"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "legal_items"
+type = "string"
+required = true

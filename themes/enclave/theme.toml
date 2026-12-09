@@ -1,0 +1,32 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Enclave"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Cryptography library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/enclave/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: live sites build from these layouts and keep their
+# _layouts/ identical to them; each site sets its brand in front matter
+# (see README.md).
+tier = "site"
+origin = "https://example.com"
+budget_kb = 96
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",   # sample host: canonical URLs, links and the form action
+  "cloudcdn.pro",  # image host a site may load a logo from (img-src)
+]
+
+tags = ["product","developer-tools","library","rust","cryptography","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","contact-form"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

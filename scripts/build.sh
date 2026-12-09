@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio passmcp jspassgen signal stablo steward velocity visage vista voxt sebastienrousseau corrallib jspassgen-site audioanalyser kyberlib rustlogs vrdlib crypto-service pain001)
+THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio relay passphrase signal stablo steward velocity visage vista voxt profile fleet keystone spectrum enclave journal entropy vault remit ride statement launch digest passkey toolkit metadata orbit specimen studio syntax pipeline scaffold almanac document keyless arena assistant settlement workspace waveform handbook manual)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:
@@ -171,7 +171,7 @@ build_theme() {
   fi
   # Files a theme's templates load from a fixed root path rather than from
   # `assets/`: `assets/_root/` is published onto the theme root as-is. The
-  # sebastienrousseau playlist layout, for one, loads a store badge from
+  # profile playlist layout, for one, loads a store badge from
   # `/_csp/`, where its site's build places it beside the fingerprinted
   # assets, so a copy of the theme must serve the same path.
   if [[ -d "themes/${theme}/assets/_root" ]]; then
@@ -208,10 +208,10 @@ fi
 
 # Legacy theme paths.
 #
-# The themes were renamed (portfolio -> apex, sebastienrousseau -> atlas)
-# and the old build mirrored the output into both. Those paths are live and
-# may have inbound links, so dropping the mirror without a redirect would
-# turn working URLs into 404s.
+# The themes were renamed (portfolio -> apex, and the brand-named themes
+# below) and the old build mirrored the output into both. Those paths are
+# live and may have inbound links, so dropping the mirror without a
+# redirect would turn working URLs into 404s.
 #
 # `kaishi` was also on this list, redirecting to velocity. It is a theme in
 # its own right again, so /kaishi/ now serves that theme and the redirect is
@@ -296,10 +296,39 @@ HTML
   echo "==> redirect ${legacy}/ -> ${target}/"
 }
 
+# The brand-named themes became anonymous on 2026-12-08 (theme names
+# describe what a theme is for, never a site, product or person). These
+# old slugs were deployed from main, so each keeps a redirect stub, and its
+# published download URLs keep serving the renamed theme's archives. The
+# slugs that never reached main (eaglerex, camt053, static-site-generator,
+# hshlib, password-generator, minifunctions) have nothing to keep.
+# Keep in step with LEGACY_PATHS in scripts/validate.py.
+LEGACY_RENAMES=(
+  audioanalyser:spectrum
+  corrallib:fleet
+  crypto-service:vault
+  jspassgen-site:keystone
+  jspassgen:passphrase
+  kyberlib:enclave
+  pain001:remit
+  passmcp:relay
+  rustlogs:journal
+  sebastienrousseau:profile
+  vrdlib:entropy
+)
+
 if [[ "${TARGET}" == "all" ]]; then
   emit_legacy_redirect portfolio apex
-  # sebastienrousseau -> atlas was retired on 2026-10-06: the path is the
-  # site's own theme again.
+  for pair in "${LEGACY_RENAMES[@]}"; do
+    legacy="${pair%%:*}"
+    target="${pair#*:}"
+    emit_legacy_redirect "${legacy}" "${target}"
+    for ext in zip tar.gz; do
+      if [[ -f "public/downloads/${target}.${ext}" ]]; then
+        cp -f "public/downloads/${target}.${ext}" "public/downloads/${legacy}.${ext}"
+      fi
+    done
+  done
 fi
 
 # Gallery landing page.

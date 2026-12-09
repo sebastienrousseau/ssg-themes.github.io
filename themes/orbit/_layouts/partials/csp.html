@@ -1,0 +1,5 @@
+<!-- The one Content-Security-Policy every page carries: its own origin
+     only, no inline script or style. A site that serves its images from
+     an image host adds that origin to img-src in its own copy of this
+     partial. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; form-action 'self'" />

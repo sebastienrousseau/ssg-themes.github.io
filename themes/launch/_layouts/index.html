@@ -1,0 +1,133 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="section" aria-labelledby="hero-heading">
+  <div class="container hero-grid">
+    <div class="stack">
+      <p><span class="badge">{{eyebrow}}</span></p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
+        <a class="btn btn-secondary" href="{{site_path}}features/">See what it does</a>
+      </div>
+    </div>
+    <!--
+      The commands the site documents: install, set up, build, check.
+      hero_code is printed as text, so markup in it is escaped.
+    -->
+    <figure class="card stack">
+      <figcaption class="eyebrow">{{hero_code_caption}}</figcaption>
+      <pre><code>{{hero_code}}</code></pre>
+    </figure>
+  </div>
+</section>
+
+<section class="section section-soft" aria-labelledby="numbers-heading">
+  <div class="container stack">
+    <h2 id="numbers-heading" class="text-center">{{numbers_title}}</h2>
+    <p class="lead text-center mx-auto">{{numbers_lead}}</p>
+    <div class="grid">
+      <div class="card metric"><div class="metric-value">{{metric_1_value}}</div><div class="metric-title">{{metric_1_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{metric_2_value}}</div><div class="metric-title">{{metric_2_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{metric_3_value}}</div><div class="metric-title">{{metric_3_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{metric_4_value}}</div><div class="metric-title">{{metric_4_title}}</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features" aria-labelledby="features-heading">
+  <div class="container stack">
+    <p class="eyebrow">{{features_eyebrow}}</p>
+    <h2 id="features-heading">{{features_title}}</h2>
+    <p class="lead">{{features_lead}}</p>
+    <div class="grid">
+      <div class="card">
+        <h3>{{feature_1_title}}</h3>
+        <p>{{feature_1_text}}</p>
+        <p><a href="{{site_path}}{{feature_1_href}}">{{feature_1_link}}</a></p>
+      </div>
+      <div class="card">
+        <h3>{{feature_2_title}}</h3>
+        <p>{{feature_2_text}}</p>
+        <p><a href="{{site_path}}{{feature_2_href}}">{{feature_2_link}}</a></p>
+      </div>
+      <div class="card">
+        <h3>{{feature_3_title}}</h3>
+        <p>{{feature_3_text}}</p>
+        <p><a href="{{site_path}}{{feature_3_href}}">{{feature_3_link}}</a></p>
+      </div>
+      <div class="card">
+        <h3>{{feature_4_title}}</h3>
+        <p>{{feature_4_text}}</p>
+        <p><a href="{{site_path}}{{feature_4_href}}">{{feature_4_link}}</a></p>
+      </div>
+      <div class="card">
+        <h3>{{feature_5_title}}</h3>
+        <p>{{feature_5_text}}</p>
+        <p><a href="{{site_path}}{{feature_5_href}}">{{feature_5_link}}</a></p>
+      </div>
+      <div class="card">
+        <h3>{{feature_6_title}}</h3>
+        <p>{{feature_6_text}}</p>
+        <p><a href="{{site_path}}{{feature_6_href}}">{{feature_6_link}}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="commands" aria-labelledby="commands-heading">
+  <div class="container stack">
+    <p class="eyebrow">{{commands_eyebrow}}</p>
+    <h2 id="commands-heading">{{commands_title}}</h2>
+    <p class="lead">{{commands_lead}}</p>
+    <div class="grid">
+      <div class="card">
+        <p><span class="badge">{{command_1_badge}}</span></p>
+        <h3>{{command_1_title}}</h3>
+        <p>{{command_1_text}}</p>
+        <p><a href="{{site_path}}{{command_1_href}}">{{command_1_link}}</a></p>
+      </div>
+      <div class="card">
+        <p><span class="badge">{{command_2_badge}}</span></p>
+        <h3>{{command_2_title}}</h3>
+        <p>{{command_2_text}}</p>
+        <p><a href="{{site_path}}{{command_2_href}}">{{command_2_link}}</a></p>
+      </div>
+      <div class="card">
+        <p><span class="badge">{{command_3_badge}}</span></p>
+        <h3>{{command_3_title}}</h3>
+        <p>{{command_3_text}}</p>
+        <p><a href="{{site_path}}{{command_3_href}}">{{command_3_link}}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="trust" aria-labelledby="trust-heading">
+  <div class="container stack">
+    <p class="eyebrow">{{trust_eyebrow}}</p>
+    <h2 id="trust-heading">{{trust_title}}</h2>
+    <p class="lead">{{trust_lead}}</p>
+    <p>{{trust_text}}</p>
+    <div class="grid">
+      <div class="card metric"><div class="metric-value">{{trust_1_value}}</div><div class="metric-title">{{trust_1_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{trust_2_value}}</div><div class="metric-title">{{trust_2_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{trust_3_value}}</div><div class="metric-title">{{trust_3_title}}</div></div>
+      <div class="card metric"><div class="metric-value">{{trust_4_value}}</div><div class="metric-title">{{trust_4_title}}</div></div>
+    </div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="{{site_path}}security/">Read the security page</a>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container prose stack">
+    {{!content}}
+    <div class="cta-row">
+      <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
+      <a class="btn btn-secondary" href="{{repo_url}}">{{repo_label}}</a>
+    </div>
+  </div>
+</section>
+{{/block}}

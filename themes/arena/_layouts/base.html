@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Arena: a site theme for a sports or fitness training club.
+     Every brand string (name, logo, address, telephone numbers, coaches,
+     programmes, navigation and footer links) is page front matter, so the
+     layouts name no club. `no-js` is removed by theme-init.js. -->
+<html lang="{{language}}" class="no-js">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{{title}}</title>
+  <meta name="author" content="{{author}}" />
+  <meta name="description" content="{{description}}" />
+  {{#if geo_region}}<meta name="geo.region" content="{{geo_region}}" />
+  <meta name="geo.placename" content="{{geo_placename}}" />
+  <meta name="geo.position" content="{{latitude}};{{longitude}}" />
+  <meta name="ICBM" content="{{latitude}}, {{longitude}}" />{{/if}}
+  {{#block "meta_robots"}}<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />{{/block}}
+  <!-- Same-origin by default. `image_origin` adds the one host photographs
+       and icons may come from; `form_origin` the one host an enquiry form
+       may post to. Either left empty keeps that directive same-origin. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data: {{image_origin}}; media-src 'self'; font-src 'self'; connect-src 'self' {{form_origin}}; manifest-src 'self'; form-action 'self' {{form_origin}}" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="{{name}}" />
+  <meta property="og:locale" content="{{og_locale}}" />
+  <meta property="og:title" content="{{title}}" />
+  <meta property="og:description" content="{{description}}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{{title}}" />
+  <meta name="twitter:description" content="{{description}}" />
+  {{#if banner}}<meta property="og:image" content="{{banner}}" />
+  <meta name="twitter:image" content="{{banner}}" />{{/if}}
+
+  <!-- The canonical address of the page. The not-found page replaces this block with
+       nothing: it has no canonical address to declare. -->
+  {{#block "address"}}<link rel="canonical" href="{{permalink}}" />
+  <meta property="og:url" content="{{permalink}}" />
+  <link rel="alternate" hreflang="{{language}}" href="{{permalink}}" />
+  <link rel="alternate" hreflang="x-default" href="{{permalink}}" />{{/block}}
+  {{#if favicon}}<link rel="icon" type="image/svg+xml" href="{{favicon}}" />{{/if}}
+  {{#if icon_32}}<link rel="icon" type="image/png" href="{{icon_32}}" sizes="32x32" />{{/if}}
+  {{#if icon_16}}<link rel="icon" type="image/png" href="{{icon_16}}" sizes="16x16" />{{/if}}
+  {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" sizes="180x180" />{{/if}}
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="alternate" type="application/rss+xml" href="/rss.xml" title="{{name}} RSS feed" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#f4f4f6" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#050608" media="(prefers-color-scheme: dark)" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script src="/theme-init.js"></script>
+
+  <!-- Structured data. `org_type` is the schema.org type of the club
+       (ExerciseGym, SportsClub, SportsActivityLocation...). The coaches and
+       programmes are optional: leave `coach_1_name` or `offer_1_name` empty
+       to omit them. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": ["{{org_type}}", "LocalBusiness"],
+        "@id": "{{site_url}}#club",
+        "name": "{{name}}",
+        "url": "{{site_url}}",
+        "logo": "{{logo}}",
+        "image": "{{social_image}}",
+        "description": "{{org_description}}",
+        "telephone": "{{telephone}}",
+        "priceRange": "{{price_range}}",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "{{street_address}}",
+          "addressLocality": "{{locality}}",
+          "addressRegion": "{{region}}",
+          "postalCode": "{{postal_code}}",
+          "addressCountry": "{{country}}"
+        }{{#if latitude}},
+        "geo": { "@type": "GeoCoordinates", "latitude": {{latitude}}, "longitude": {{longitude}} }{{/if}}{{#if coach_1_name}},
+        "employee": [
+          {
+            "@type": "Person",
+            "@id": "{{coach_1_id}}",
+            "name": "{{coach_1_name}}",
+            "jobTitle": "{{coach_1_title}}",
+            "telephone": "{{coach_1_tel}}",
+            "image": "{{coach_1_image}}",
+            "description": "{{coach_1_bio}}"
+          }{{#if coach_2_name}},
+          {
+            "@type": "Person",
+            "@id": "{{coach_2_id}}",
+            "name": "{{coach_2_name}}",
+            "jobTitle": "{{coach_2_title}}",
+            "telephone": "{{coach_2_tel}}",
+            "image": "{{coach_2_image}}",
+            "description": "{{coach_2_bio}}"
+          }{{/if}}
+        ]{{/if}}{{#if offer_1_name}},
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "{{offer_catalog}}",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "{{offer_1_name}}", "description": "{{offer_1_desc}}" } }{{#if offer_2_name}},
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "{{offer_2_name}}", "description": "{{offer_2_desc}}" } }{{/if}}{{#if offer_3_name}},
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "{{offer_3_name}}", "description": "{{offer_3_desc}}" } }{{/if}}
+          ]
+        }{{/if}}
+      },
+      {
+        "@type": "WebSite",
+        "@id": "{{site_url}}#website",
+        "url": "{{site_url}}",
+        "name": "{{name}}",
+        "inLanguage": "{{language}}",
+        "publisher": { "@id": "{{site_url}}#club" }
+      },
+      {
+        "@type": "WebPage",
+        "@id": "{{permalink}}#webpage",
+        "url": "{{permalink}}",
+        "name": "{{title}}",
+        "description": "{{description}}",
+        "inLanguage": "{{language}}",
+        "isPartOf": { "@id": "{{site_url}}#website" },
+        "about": { "@id": "{{site_url}}#club" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body class="style-arena">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  {{> header}}
+  <main id="main">{{#block "main"}}{{/block}}</main>
+  {{> footer}}
+  <script src="/main.js" defer></script>
+</body>
+</html>

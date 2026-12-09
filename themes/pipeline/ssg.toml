@@ -1,0 +1,21 @@
+# Pipeline: documentation theme for a content pipeline or developer library.
+# base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Your Pipeline"
+site_title = "Your Pipeline: a fast, safe content pipeline"
+site_description = "Documentation theme for a content pipeline or developer library: a hero home page, docs pages, an FAQ filter, a contact form and an offline page, on AAA-gated light and dark tokens."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/pipeline/content"
+template_dir = "themes/pipeline/_layouts"
+output_dir = "public/pipeline"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

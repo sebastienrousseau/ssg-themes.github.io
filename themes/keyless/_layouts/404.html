@@ -1,0 +1,19 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The not-found page; a host serves it with a 404 status. -->
+<header class="container page-hero">
+  <p class="eyebrow">{{eyebrow}}</p>
+  <h1>{{headline}}</h1>
+  <p class="hero-lead">{{subtitle}}</p>
+  <div class="cta-row">
+    <a href="{{site_path}}" class="btn btn-primary">{{cta_home}}</a>
+  </div>
+</header>
+
+<section class="container prose-section">
+  <article class="card prose">
+    {{!content}}
+  </article>
+</section>
+{{/block}}

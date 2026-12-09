@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{{title}}</title>
-    <!-- Strict same-origin policy; see README "Security". `form_origin`
+    <!-- Strict same-origin policy; see the Security section of the README. `form_origin`
          must name your form endpoint or the browser blocks the POST. -->
     <meta
       http-equiv="Content-Security-Policy"
@@ -64,7 +64,7 @@
       }
     </script>
     <!-- Skeletonic Stylus core. Loaded first so its @layer skeletonic.*
-         blocks are declared before the theme's own, which means the
+         blocks are declared before those of the theme, which means the
          theme wins every overlap regardless of specificity. -->
     <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
     <link rel="stylesheet" href="{{site_path}}styles.css" />

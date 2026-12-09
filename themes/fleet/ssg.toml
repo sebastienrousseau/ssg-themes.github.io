@@ -1,0 +1,26 @@
+# Fleet sample site. A real site sets its own name, title and
+# description here. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Fleet"
+site_title = "Fleet: a theme for a command-line tool that manages many repositories"
+site_description = "Sample product site for a command-line tool that clones, syncs and organises many repositories and serves them to coding agents."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/fleet/content"
+template_dir = "themes/fleet/_layouts"
+output_dir = "public/fleet"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

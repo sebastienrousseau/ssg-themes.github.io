@@ -1,0 +1,21 @@
+# Digest: a site-tier theme for a hashing library. base_url is overridden
+# by scripts/build.sh for the gallery.
+site_name = "Your library"
+site_title = "Your library: password hashing with rehash on sign-in"
+site_description = "A sample password hashing library: several algorithms behind one policy, rehash on sign-in, an optional pepper and a compliance mode."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/digest/content"
+template_dir = "themes/digest/_layouts"
+output_dir = "public/digest"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

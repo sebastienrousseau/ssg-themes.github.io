@@ -1,0 +1,25 @@
+{{#extends "base"}}
+{{#block "head_extra"}}    <meta name="banner-src" content="{{banner}}" />
+{{/block}}
+{{#block "main"}}
+        <section class="ap-hero">
+      <h1>{{name}}</h1>
+      <p class="sub">{{subtitle}}</p>
+    </section>
+
+    <main id="main" class="content ap-section">
+      <div class="wrap">{{!content}}</div>
+    </main>
+
+<!-- gen-layouts:footer-start -->
+{{/block}}
+{{#block "schema"}}
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+{{!schema_graph}}
+    </script>
+
+        <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","mainEntity":{"@id":"{{brand_url}}#person"},"isPartOf":{"@id":"{{brand_url}}#website"},"dateCreated":"2007-01-01","dateModified":"{{last_reviewed}}"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}]}
+    </script>
+{{/block}}

@@ -1,0 +1,21 @@
+# Metadata: documentation site for a developer library. The sample is
+# anonymous; base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Your Library"
+site_title = "Your Library"
+site_description = "Your Library reads YAML, TOML and JSON metadata from the top of a document and returns typed values, with limits for untrusted files."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/metadata/content"
+template_dir = "themes/metadata/_layouts"
+output_dir = "public/metadata"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

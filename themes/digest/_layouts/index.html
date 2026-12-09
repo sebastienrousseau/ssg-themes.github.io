@@ -1,0 +1,188 @@
+{{#extends "base"}}{{#block "main"}}
+<section class="hero-section" id="hero" aria-labelledby="hero-heading">
+  <div class="container hero-container">
+    <div class="hero-eyebrow">
+      <span class="eyebrow-dot"></span>
+      <span class="eyebrow-text">{{eyebrow}}</span>
+    </div>
+    <h1 class="hero-headline" id="hero-heading">{{headline}}</h1>
+    <p class="hero-lead">{{lead}}</p>
+    <div class="hero-actions">
+      <a href="{{site_path}}getting-started/" class="btn-primary">
+        <span>Get started</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+      <a href="{{site_path}}features/" class="btn-secondary">
+        <span>See what it does</span>
+      </a>
+    </div>
+  </div>
+  <!-- Four short facts from front matter: hero_fact_N_term and hero_fact_N_value. -->
+  <div class="container">
+    <dl class="crypto-metrics-grid">
+      <div class="metric-card">
+        <dt>{{hero_fact_1_term}}</dt>
+        <dd>{{hero_fact_1_value}}</dd>
+      </div>
+      <div class="metric-card">
+        <dt>{{hero_fact_2_term}}</dt>
+        <dd>{{hero_fact_2_value}}</dd>
+      </div>
+      <div class="metric-card">
+        <dt>{{hero_fact_3_term}}</dt>
+        <dd>{{hero_fact_3_value}}</dd>
+      </div>
+      <div class="metric-card">
+        <dt>{{hero_fact_4_term}}</dt>
+        <dd>{{hero_fact_4_value}}</dd>
+      </div>
+    </dl>
+  </div>
+</section>
+
+<section class="chapters-section" id="features" aria-labelledby="features-heading">
+  <div class="container">
+    <div class="chapters-header">
+      <div class="chapters-header-left">
+        <div class="section-label">What it does</div>
+        <h2 class="section-title text-left" id="features-heading">{{features_title}}</h2>
+      </div>
+      <div class="chapters-header-right">
+        <p class="section-lead">{{features_lead}}</p>
+      </div>
+    </div>
+    <div class="bento-grid">
+      <article class="bento-card bento-hero">
+        <div class="bento-content">
+          <span class="chapter-num">01</span>
+          <h3 class="bento-title">{{card_1_title}}</h3>
+          <p class="bento-text">{{card_1_text}}</p>
+          <ul class="chapter-specs">
+            <li>{{!card_1_spec_1}}</li>
+            <li>{{!card_1_spec_2}}</li>
+            <li>{{!card_1_spec_3}}</li>
+          </ul>
+          <p><a href="{{site_path}}features/#{{card_1_anchor}}">{{card_1_link}}</a> · <a href="{{site_path}}features/#{{card_1_anchor_2}}">{{card_1_link_2}}</a></p>
+        </div>
+      </article>
+      <article class="bento-card bento-sub">
+        <div class="bento-sub-content">
+          <span class="chapter-num">02</span>
+          <h3 class="bento-sub-title">{{card_2_title}}</h3>
+          <p class="bento-sub-text">{{card_2_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_2_anchor}}">{{card_2_link}}</a></p>
+        </div>
+      </article>
+      <article class="bento-card bento-sub">
+        <div class="bento-sub-content">
+          <span class="chapter-num">03</span>
+          <h3 class="bento-sub-title">{{card_3_title}}</h3>
+          <p class="bento-sub-text">{{card_3_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_3_anchor}}">{{card_3_link}}</a></p>
+        </div>
+      </article>
+    </div>
+    <div class="bento-grid">
+      <article class="bento-card bento-hero">
+        <div class="bento-content">
+          <span class="chapter-num">04</span>
+          <h3 class="bento-title">{{card_4_title}}</h3>
+          <p class="bento-text">{{card_4_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_4_anchor}}">{{card_4_link}}</a></p>
+        </div>
+      </article>
+      <article class="bento-card bento-sub">
+        <div class="bento-sub-content">
+          <span class="chapter-num">05</span>
+          <h3 class="bento-sub-title">{{card_5_title}}</h3>
+          <p class="bento-sub-text">{{card_5_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_5_anchor}}">{{card_5_link}}</a></p>
+        </div>
+      </article>
+      <article class="bento-card bento-sub">
+        <div class="bento-sub-content">
+          <span class="chapter-num">06</span>
+          <h3 class="bento-sub-title">{{card_6_title}}</h3>
+          <p class="bento-sub-text">{{card_6_text}}</p>
+          <p><a href="{{site_path}}features/#{{card_6_anchor}}">{{card_6_link}}</a></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cinematic-section" id="developers" aria-labelledby="dev-heading">
+  <div class="container">
+    <div class="cinematic-wrapper">
+      <div class="cinematic-inner">
+        <div class="cinematic-badge">Install</div>
+        <h2 class="cinematic-heading" id="dev-heading">{{install_title}}</h2>
+        <p class="cinematic-lead">{{!install_lead}}</p>
+        <div class="cinematic-terminal">
+          <div class="terminal-bar">
+            <div class="terminal-dots"><span></span><span></span><span></span></div>
+            <div class="terminal-label">{{install_file}}</div>
+          </div>
+          <div class="terminal-screen">
+            <pre><code>{{!install_code}}</code></pre>
+          </div>
+        </div>
+        <div class="cinematic-actions">
+          <a href="{{site_path}}getting-started/" class="btn-cinematic-primary"><span>Read the getting started guide</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto-section" id="trust" aria-labelledby="trust-heading">
+  <div class="container narrow">
+    <div class="section-label">Security</div>
+    <h2 class="manifesto-heading" id="trust-heading">{{trust_title}}</h2>
+    <div class="manifesto-body">
+      <p class="manifesto-lead">{{trust_lead}}</p>
+      <p>{{trust_text}}</p>
+    </div>
+    <dl class="crypto-metrics-grid">
+      <div class="metric-card"><dt>{{trust_fact_1_term}}</dt><dd>{{trust_fact_1_value}}</dd></div>
+      <div class="metric-card"><dt>{{trust_fact_2_term}}</dt><dd>{{trust_fact_2_value}}</dd></div>
+      <div class="metric-card"><dt>{{trust_fact_3_term}}</dt><dd>{{trust_fact_3_value}}</dd></div>
+      <div class="metric-card"><dt>{{trust_fact_4_term}}</dt><dd>{{trust_fact_4_value}}</dd></div>
+    </dl>
+    <div class="hero-actions">
+      <a href="{{site_path}}security/" class="btn-primary"><span>Read the security page</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="chapters-section" id="scale" aria-labelledby="scale-heading">
+  <div class="container">
+    <div class="section-label">In numbers</div>
+    <h2 class="section-title" id="scale-heading">{{scale_title}}</h2>
+    <p class="section-subtitle">{{scale_lead}}</p>
+    <dl class="crypto-metrics-grid">
+      <div class="metric-card"><dt>{{scale_fact_1_term}}</dt><dd>{{scale_fact_1_value}}</dd></div>
+      <div class="metric-card"><dt>{{scale_fact_2_term}}</dt><dd>{{scale_fact_2_value}}</dd></div>
+      <div class="metric-card"><dt>{{scale_fact_3_term}}</dt><dd>{{scale_fact_3_value}}</dd></div>
+      <div class="metric-card"><dt>{{scale_fact_4_term}}</dt><dd>{{scale_fact_4_value}}</dd></div>
+    </dl>
+    <ul class="chapter-specs" aria-label="{{scale_list_label}}">
+      <li>{{scale_item_1}}</li>
+      <li>{{scale_item_2}}</li>
+      <li>{{scale_item_3}}</li>
+      <li>{{scale_item_4}}</li>
+      <li>{{scale_item_5}}</li>
+    </ul>
+  </div>
+</section>
+
+<section class="closing-section">
+  <div class="container narrow">
+    <div class="prose">{{!content}}</div>
+    <div class="closing-actions">
+      <a href="{{site_path}}getting-started/" class="btn-primary"><span>Get started</span></a>
+      <a href="{{repo_url}}" class="btn-secondary"><span>{{repo_label}}</span></a>
+    </div>
+  </div>
+</section>
+{{/block}}

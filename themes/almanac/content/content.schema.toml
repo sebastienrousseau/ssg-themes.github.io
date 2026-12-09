@@ -1,0 +1,48 @@
+# Typed front-matter contract for the Almanac theme.
+#
+# ssg validates every page carrying `schema = "page"` against this at
+# compile time, so a page missing one of the fields its layout prints fails
+# the build with a named error instead of rendering a blank.
+
+[[schemas]]
+name = "page"
+
+[[schemas.fields]]
+name = "title"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "description"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "layout"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "date"
+type = "date"
+required = true
+
+[[schemas.fields]]
+name = "author"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "language"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "brand_name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "og_type"
+type = "string"
+required = true

@@ -1,0 +1,30 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Digest"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Hashing library theme derived from Cipher: a product home page, documentation-style content pages and a contact form behind a sticky top bar."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/digest/"
+
+# The layouts need nothing newer than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: a live site can build from these layouts, setting its
+# own brand in front matter (see README.md).
+tier = "site"
+origin = "https://example.com"
+budget_kb = 96
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",            # canonical host in JSON-LD, sample links and the sample form
+  "cloudcdn.pro",           # img-src in the CSP, for an optional logo (logo_url)
+]
+
+tags = ["product","developer-tools","library","documentation","security","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","contact-form"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

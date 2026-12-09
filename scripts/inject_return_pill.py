@@ -30,7 +30,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 PILL_CSS = (
     # The pill sits in the document flow after the theme's page, not fixed
     # to a corner: a fixed pill covered a theme's own sticky and fixed
-    # content (pain001's section menu at 1024x768), and a theme cannot know
+    # content (remit's section menu at 1024x768), and a theme cannot know
     # where the gallery puts it. In flow it covers nothing and nothing
     # covers it, and it is the last stop of the keyboard order. It needs
     # no elevation shadow, and every byte counts on each archetype page's

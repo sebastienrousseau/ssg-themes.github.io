@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- SPDX-License-Identifier: MIT -->
+<!-- Keyless theme shell: bento cards, pill buttons and one bright accent.
+     Every brand string (name, logo, links, product facts, copyright
+     holder) comes from the front matter of each page, so the layouts
+     carry no site of their own. README.md lists the keys.
+     `no-js` is removed by theme-init.js; until then the stylesheet hides
+     the controls that need JavaScript. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta itemprop="datePublished" content="{{item_pub_date}}" id="date" />
+    <meta itemprop="dateModified" content="{{last_build_date}}" id="last-modified" />
+    <title>{{title}}</title>
+
+    <!-- Same-origin scripts, styles and fonts. img_origin names the one
+         extra host images may come from; leave it empty and images are
+         same-origin only. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: {{img_origin}}; style-src 'self'; script-src 'self'; connect-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self'"
+    />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <!-- banner is an absolute URL (Open Graph does not resolve relative
+         paths); banner_local a path on this site, joined to its URL. -->
+    {{#if banner}}<meta property="og:image" content="{{banner}}" />
+    <meta property="og:image:alt" content="{{banner_alt}}" />
+    <meta name="twitter:image" content="{{banner}}" />{{/if}}
+    {{#if banner_local}}<meta property="og:image" content="{{site_url}}{{banner_local}}" />
+    <meta property="og:image:alt" content="{{banner_alt}}" />
+    <meta name="twitter:image" content="{{site_url}}{{banner_local}}" />{{/if}}
+    <meta name="accessibility" content="ARIA, fullKeyboardControl, noFlashingHazard" />
+
+    <link rel="alternate" href="{{permalink}}" hreflang="{{hreflang}}" />
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    {{#if logo}}<link rel="icon" type="{{logo_type}}" href="{{logo}}" sizes="any" />{{/if}}
+    {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" />{{/if}}
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0d0d11" media="(prefers-color-scheme: dark)" />
+
+    <!-- Authored structured data: the site, its author, the product and
+         this page. Every value is front matter; see README.md. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "{{name}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "publisher": { "@id": "{{site_url}}#author" }
+          },
+          {
+            "@type": "{{org_type}}",
+            "@id": "{{site_url}}#author",
+            "name": "{{org_name}}",
+            "url": "{{org_url}}"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "{{site_url}}#product",
+            "name": "{{app_name}}",
+            "description": "{{app_description}}",
+            "applicationCategory": "{{app_category}}",
+            "operatingSystem": "{{app_os}}",
+            "license": "{{app_license}}",
+            "codeRepository": "{{repo_url}}",
+            "author": { "@id": "{{site_url}}#author" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <!-- The stylesheet and scripts live in _layouts/, so ssg fingerprints
+         them and adds integrity hashes. No apostrophes in head comments:
+         the ssg quality gate reads one as an opening quote. -->
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">{{label_skip}}</a>
+
+    {{> header}}
+
+    <main id="main-content" tabindex="-1">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    {{> footer}}
+
+    <script src="{{site_path}}main.js" defer></script>
+  </body>
+</html>

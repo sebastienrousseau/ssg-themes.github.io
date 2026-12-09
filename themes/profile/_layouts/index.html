@@ -1,0 +1,60 @@
+{{#extends "base"}}
+{{#block "main"}}
+    <!-- gen-layouts:hero-start -->
+    <section class="feat feat-hero" aria-labelledby="hero-headline">
+      <div class="wrap feat-hero-grid">
+        <div class="feat-hero-copy">
+          <img class="hero-portrait" src="{{portrait_url}}" srcset="{{portrait_url}} 192w, {{portrait_url_large}} 288w" sizes="96px" alt="{{image_alt}}" width="96" height="96" loading="eager" fetchpriority="high" decoding="async" />
+          <p class="feat-credentials">{{!hero_credentials}}</p>
+          <h1 id="hero-headline" class="feat-headline center" itemprop="headline">{{hero_headline}}</h1>
+          <p class="feat-sub center">{{hero_sub}}</p>
+          <div class="feat-cta">
+            <a class="pill" href="/articles/index.html">Read latest research</a>
+            <a class="pill ghost" href="/contact/index.html">Get in touch</a>
+          </div>
+        </div>
+        <div class="feat-hero-stage" aria-hidden="true">
+          <!-- The clock panels, one per colour scheme, served from
+               /api/clock/ (the theme ships static sample panels; a site may
+               serve live ones from the same path). Both images are
+               lazy, so only the one the theme shows is fetched, and none on
+               a phone, where the stage is hidden. -->
+          <img class="hero-lattice-clock hero-clock-dark" src="/api/clock/clock-dark.svg" width="640" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
+          <img class="hero-lattice-clock hero-clock-light" src="/api/clock/clock-light.svg" width="640" height="600" alt="" aria-hidden="true" loading="lazy" decoding="async"/>
+          <p class="hero-clock-caption">{{hero_clock_caption}}</p>
+        </div>
+      </div>
+    </section>
+
+    <main id="main" class="prose">
+      <div class="home-content">{{!content}}</div>
+    </main>
+
+    <aside class="feat dark feat-finale feat-with-bg" aria-labelledby="finale-headline">
+      <img class="feat-bg" src="{{promo_banner}}" alt="{{promo_banner_alt}}" loading="lazy" decoding="async" width="1600" height="600" />
+      <div class="wrap">
+        <p class="feat-eyebrow">Get in touch</p>
+        <h2 id="finale-headline" class="feat-headline center">{{promo_banner_title}}</h2>
+        <p class="feat-sub center">{{promo_banner_sub}}</p>
+        <div class="feat-cta">
+          <a class="pill" href="/contact/index.html">Get in touch</a>
+          <a class="feat-secondary-link" href="{{promo_secondary_url}}" target="_blank" rel="noopener noreferrer">{{promo_secondary_label}} ›</a>
+        </div>
+        {{#if ai_summary_query}}<div class="finale-ai-verify">
+          <p class="finale-ai-kicker">AI Due Diligence · ChatGPT · Claude · Perplexity</p>
+          <div class="finale-ai-pills">
+            <a class="finale-ai-pill" href="https://chatgpt.com/?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6 5.6 18.4"/></svg><span>ChatGPT</span></a>
+            <a class="finale-ai-pill" href="https://claude.ai/new?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg><span>Claude</span></a>
+            <a class="finale-ai-pill" href="https://www.perplexity.ai/search/new?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Perplexity</span></a>
+          </div>
+        </div>{{/if}}
+      </div>
+    </aside>
+
+    <button type="button" class="ap-totop" aria-label="Back to top" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- gen-layouts:footer-start -->
+{{/block}}
+{{#block "newsletter"}}{{/block}}

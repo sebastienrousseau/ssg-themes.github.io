@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Assistant"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Documentation for an AI assistant product in many locales: a top bar with search, version and language menus, a collapsible section sidebar, docs pages with a table of contents, breadcrumbs and previous and next links, a landing page with an interactive terminal demo, and an offline search and ask dialog. Every brand string and interface label comes from front matter, so each locale carries its own words."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/assistant/"
+
+# The layouts need nothing newer than the gallery's floor; sites using
+# them build with the latest ssg.
+min_version = "0.0.50"
+
+# The production layouts of a live site, kept byte-identical to it by that
+# site's CI (see README.md). They are anonymous: the site's name, icons,
+# links, sidebar and every interface label are front matter.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 40
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",   # sample host, release and source links
+]
+
+tags = ["documentation","ai-assistant","i18n","search","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","offline-search","ask-dialog","terminal-demo","two-locales"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

@@ -1,0 +1,86 @@
+# Changelog
+
+All notable changes to the Profile theme are recorded here. The format
+follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+
+## [Unreleased]
+
+### Changed
+
+- The theme is anonymous and named for its purpose: a personal profile
+  site. The layouts name no site, person, product or host. The site's
+  name, URL, product links, portrait, icons, social links, newsletter
+  and contact form endpoints, disclosure line, CSP hosts, home-page
+  copy, contact-page copy, playlist board and site-wide JSON-LD graph
+  all come from page front matter; the README lists every key.
+- The sample content is a fictional person, Alex Morgan, in short
+  English and French pages that exercise every layout, plus a landing
+  page with one translated sentence for each of the other 32 languages
+  in the menu. The sample content is MIT.
+- The hero portrait, client logos, store badge and favicon that shipped
+  under `assets/` are gone; images come from the image CDN.
+- `main.js` reads the lens titles' name from the header wordmark, and
+  tracks paper downloads from a `data-paper-id` attribute.
+- The 12-column editorial grid classes are `.ed-grid-12` and
+  `.ed-col-*`.
+- `fonts.css` is MIT; the font files it loads stay under the SIL Open
+  Font License 1.1.
+- The home hero shows a clock panel per colour scheme
+  (`/api/clock/clock-dark.svg`, `/api/clock/clock-light.svg`), lazy
+  images in place of the inline clock and its script.
+- Playlist players load only when the reader presses play, so the page
+  sends nothing to the player's host on load.
+- Design system v2: `base.html` wraps the shell stylesheet in
+  `@layer legacy { ... }` and appends `design-system.css` unlayered
+  through `{{> partials/ds}}`: one column system and one fluid type
+  scale across every layout.
+- Every layout loads `/_csp/web-vitals.js` (first-party Core Web
+  Vitals) after `main.js`.
+- The self-hosted variable fonts carry only the weights their
+  `@font-face` rules declare; a first view renders in metric-matched
+  system faces and later views use the webfonts from the start.
+
+### Fixed
+
+- Nothing escapes a 320 px viewport; the header's utility group uses
+  tighter gaps below 375 px.
+- The home page no longer shifts when its "Read as" control appears.
+- Links to ask an AI assistant and card title links are 44 px targets.
+- The eyebrow in dark sections meets AAA over the closing photograph.
+- Revealed sections end on `filter: none` and `transform: none`, so no
+  stacking context outlives the reveal.
+- The service worker registers only where the theme is served from the
+  host root.
+
+## [1.2.1] - 2026-10-06
+
+### Changed
+
+- The theme meets the gallery's design contract: a three-state
+  colour-scheme control (`#mode-toggle`), 44 px targets for every
+  navigation, footer, card, chip, breadcrumb and credential link,
+  inline-block prose links, 3:2 card and featured media frames, no line
+  clamps on titles and excerpts, closed `details` hidden with
+  `visibility`, decorative clipping with `overflow: clip`, 12 px table
+  headers and code blocks that wrap.
+- `ssg.toml` sets `no_taxonomy_pages = true`; the samples carry their
+  own tags landing.
+
+### Fixed
+
+- Text on photographs and gradients meets AAA, measured from rendered
+  pixels.
+- The demo's self-hosted fonts load under the gallery path.
+- Focus stays in view when it enters the reCAPTCHA widget; the loader
+  skips a placeholder site key.
+- The on-request playlist loader builds the embed URL from the playlist
+  id in the link's href instead of a data attribute.
+- The gallery demo resolves under its sub-path through
+  `scripts/rebase_links.py`.
+
+### Added
+
+- First release: one shell (`base.html`, `header.html`, `footer.html`,
+  `styles.css`) and twelve layouts that extend it.
+- `tools/extract_from_site.py` and `tools/flatten.py`: flat layouts in,
+  theme out, and back, byte for byte.

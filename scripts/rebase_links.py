@@ -48,8 +48,12 @@ URL_FN_RE = re.compile(r"url\((['\"]?)(/(?!/)[^)'\"]*)\1\)")
 # is a reference); only the element body between the tags is kept verbatim.
 SKIP_BODY_RE = re.compile(r"(<(?:script|style)\b[^>]*>)(.*?)(</(?:script|style)\b[^>]*>)", re.DOTALL | re.IGNORECASE)
 THEME_INIT_RE = re.compile(r'<script src="[^"]*theme-init[^"]*"[^>]*></script>')
+NO_JS_HTML_RE = re.compile(r'<html\b[^>]*\bclass="[^"]*\bno-js\b')
 CSP_SCRIPT_RE = re.compile(r'<script src="([^"]*/_csp/[0-9a-f]+\.js)"')
 CLOUDCDN_TAG_RE = re.compile(r"<(?:img|link)\b[^>]*https://cloudcdn\.pro/[^>]*>", re.IGNORECASE)
+# A cross-origin favicon costs Lighthouse best-practices; a site theme's
+# CloudCDN favicon is served from the theme's own path instead.
+CLOUDCDN_FAVICON_RE = re.compile(r"https://cloudcdn\.pro/[A-Za-z0-9_./-]*/favicon\.ico")
 
 
 def rebase_value(value: str, prefix: str) -> str:
@@ -79,10 +83,7 @@ def _optimise_cloudcdn_tag(tag: str) -> str:
     if tag.startswith("<link") and 'rel="preload"' in tag and 'as="image"' in tag:
         return ""
     if tag.startswith("<img") and 'class="hero-portrait"' in tag:
-        return tag.replace(
-            "https://cloudcdn.pro/stocks/images/sebastienrousseau.webp",
-            "https://cloudcdn.pro/stocks/images/sebastienrousseau-320.webp",
-        ).replace('fetchpriority="high"', 'fetchpriority="low"')
+        return tag.replace('fetchpriority="high"', 'fetchpriority="low"')
     if tag.startswith("<img") and "toa-heftiba-sinca-940295" in tag:
         return tag.replace(
             'sizes="(min-width: 64em) min(37vw, 547px), 94vw"',
@@ -115,10 +116,7 @@ def rebase_markup(markup: str, prefix: str) -> str:
         return tag[:-1].rstrip() + ' crossorigin="anonymous">'
 
     def rewrite(chunk: str) -> str:
-        chunk = chunk.replace(
-            "https://cloudcdn.pro/clients/sebastienrousseau/favicon.ico",
-            f"{prefix}favicon.ico",
-        )
+        chunk = CLOUDCDN_FAVICON_RE.sub(f"{prefix}favicon.ico", chunk)
         chunk = URL_FN_RE.sub(url_fn, ATTR_RE.sub(attr, chunk))
         return CLOUDCDN_TAG_RE.sub(add_cloudcdn_cors, chunk)
 
@@ -146,9 +144,15 @@ def load_fonts_css(root: Path, prefix: str) -> str:
 
 
 def _defer_theme_init(markup: str) -> str:
-    """Moves theme-init script to the end of <head> with defer."""
+    """Moves theme-init script to the end of <head> with defer.
+
+    Not on a page whose <html> starts as `no-js`: its layout styles the
+    no-script state (an expanded menu, say) and relies on theme-init
+    removing the class before the first paint. Deferred, that state paints
+    first and the page shifts when the script runs.
+    """
     init_match = THEME_INIT_RE.search(markup)
-    if not init_match or "</head>" not in markup:
+    if not init_match or "</head>" not in markup or NO_JS_HTML_RE.search(markup):
         return markup
     init_tag = init_match.group(0)
     if "defer" not in init_tag:

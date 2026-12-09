@@ -1,0 +1,72 @@
+---
+title: "Italiano"
+description: "Sample landing page for the Italian edition of a site built with the Remit theme."
+layout: "page"
+date: "2026-01-15T08:00:00+00:00"
+author: "SSG Theme Suite"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+name: "Remit"
+short_name: "remit"
+keywords: "it, ISO 20022, sample"
+url: "https://example.com/remit/it/"
+permalink: "https://example.com/it/"
+id: "https://example.com/it/"
+banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+banner_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+banner_width: "1200"
+banner_height: "742"
+image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_card: "summary_large_image"
+twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+twitter_image_alt: "Abstract blue layers, the sample artwork of the Remit theme."
+twitter_title: "Italiano"
+twitter_description: "Sample landing page for the Italian edition of a site built with the Remit theme."
+twitter_url: "https://example.com/it/"
+changefreq: "weekly"
+charset: "utf-8"
+robots: "index, follow"
+theme_color: "#0b0e14"
+type: "website"
+category: "Technology"
+managing_editor: "hello@example.com (SSG Theme Suite)"
+webmaster: "hello@example.com"
+item_title: "Italiano"
+item_description: "Sample landing page for the Italian edition of a site built with the Remit theme."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+eyebrow: "Language"
+subtitle: "A sample page for the Italian edition. The body below is written in Italian."
+excerpt: "Sample landing page for the Italian edition of a site built with the Remit theme."
+last_reviewed: "2026-01-15"
+news_publication_date: "2026-01-15"
+brand_name: "Remit"
+brand_url: "https://example.com/"
+og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+storage_prefix: "remit"
+form_origin: "https://example.com"
+mcp_name: "remit-mcp"
+mcp_url: "/mcp-server/"
+lsp_name: "remit-lsp"
+lsp_url: "/lsp-server/"
+mt101_url: "/loader-mt101/"
+xlsx_url: "/loader-xlsx/"
+footer_note: "Example Co. Sample content under the MIT licence: replace it with your own."
+---
+
+<div lang="it">
+
+## Edizione italiana
+
+Questa pagina è un esempio di home page per un'edizione tradotta. Un sito che usa questo tema può generare le altre lingue durante la build, a partire dalle proprie tabelle di traduzione.
+
+Sostituisci questo testo con i tuoi contenuti in italiano, oppure rimuovi il link dal selettore della lingua se il tuo sito è pubblicato in una sola lingua.
+
+[Torna alla home](/) · [Tutte le lingue](/languages/)
+
+</div>

@@ -1,0 +1,17 @@
+# Changelog
+
+## [1.0.0] - Unreleased
+
+### Added
+
+- Metadata: a documentation site for a developer library, with a hero home page and code terminal, guide and reference pages, a filterable FAQ, a contact form, an offline page and a 404.
+- Anonymous layouts: the site name, logo, icons, navigation, footer links, copyright holder, CSP origins and software facts are front matter, and internal links use `{{site_path}}`.
+- Sample content for a generic library at example.com, MIT-licensed like the layouts.
+
+### Accessibility
+
+- The mode control's accessible name includes its state ("Colour theme: System / Light / Dark"), restored on reload.
+- Code blocks and terminals wrap instead of scrolling, and the terminal grid stacks below 64rem, so pages reflow at 320 px.
+- The code-block window bar is a border rather than a pseudo-element overlay, so contrast tools can measure the code.
+- Breadcrumb links, FAQ filter pills and FAQ buttons are 44 px targets; the filter is a group of pressed-state buttons.
+- The breadcrumb separator, FAQ counts and button-styled links in prose meet AAA contrast in every mode.

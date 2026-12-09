@@ -1,0 +1,26 @@
+# Sample configuration of the Toolkit theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Your Library"
+site_title = "Your Library: small utility functions"
+site_description = "Your Library is a utility library of small, well-tested functions for dates, hashing, logging, QR codes and random numbers."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/toolkit/content"
+template_dir = "themes/toolkit/_layouts"
+output_dir = "public/toolkit"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "de", "es", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

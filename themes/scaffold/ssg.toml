@@ -1,0 +1,27 @@
+# Scaffold: documentation site for a CSS framework in many languages. The
+# sample is anonymous; base_url is overridden by scripts/build.sh for the
+# gallery.
+site_name = "Your Framework"
+site_title = "Your Framework"
+site_description = "Your Framework is a small, accessible CSS framework: one stylesheet, cascade layers, light and dark tokens, and no JavaScript."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/scaffold/content"
+template_dir = "themes/scaffold/_layouts"
+output_dir = "public/scaffold"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

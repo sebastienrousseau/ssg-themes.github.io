@@ -1,0 +1,26 @@
+# Spectrum sample site. A real site sets its own name, title and
+# description here. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Spectrum"
+site_title = "Spectrum: an audio and signal tool theme"
+site_description = "Sample product site for an audio and signal tool: a command-line tool that records audio, transcribes speech and measures the signal."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/spectrum/content"
+template_dir = "themes/spectrum/_layouts"
+output_dir = "public/spectrum"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

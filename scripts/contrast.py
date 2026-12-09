@@ -138,10 +138,15 @@ PAIRS = [
 THEMES = (
     "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
-    "quill", "curio", "passmcp", "jspassgen", "signal", "stablo", "steward",
-    "velocity", "visage", "vista", "corrallib", "jspassgen-site",
-    "audioanalyser", "kyberlib", "rustlogs", "vrdlib", "crypto-service",
-    "pain001",
+    "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
+    "velocity", "visage", "vista", "fleet", "keystone",
+    "spectrum", "enclave", "journal", "entropy", "vault",
+    "remit", "ride", "statement", "launch", "digest",
+    "passkey", "toolkit",
+    "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
+    "scaffold", "almanac", "document", "keyless", "arena", "assistant",
+    "settlement", "workspace", "waveform", "handbook",
+    "manual",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
@@ -228,13 +233,65 @@ EXTRA_PAIRS = {
         ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
         ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
     ],
-    # jspassgen's and cipher's badges and segment readout put accent text
+    # passphrase's and cipher's badges and segment readout put accent text
     # on the accent tint, not the --on-accent-soft ink.
-    "jspassgen": [
+    "passphrase": [
         ("--accent", "--accent-soft", AAA_TEXT, "accent text on accent tint"),
     ],
     "cipher": [
         ("--accent", "--accent-soft", AAA_TEXT, "accent text on accent tint"),
+    ],
+    # Studio's hero band is deep navy in both schemes and carries its own
+    # inks, eyebrow, outline-button border and a white primary button.
+    "studio": [
+        ("--hero-ink", "--hero-bg", AAA_TEXT, "hero heading on navy"),
+        ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "hero lead on navy"),
+        ("--hero-accent", "--hero-bg", AAA_TEXT, "hero eyebrow on navy"),
+        ("--hero-accent", "--hero-bg", UI_NONTEXT, "hero focus ring against navy"),
+        ("--hero-line", "--hero-bg", UI_NONTEXT, "outline button border on navy"),
+        ("--hero-button-ink", "--hero-button-bg", AAA_TEXT, "hero primary button label"),
+        ("--hero-button-bg", "--hero-bg", UI_NONTEXT, "hero primary button against navy"),
+        ("--accent-hover", "--bg", AAA_TEXT, "hovered link on ground"),
+        ("--accent-ink", "--accent-hover", AAA_TEXT, "button label on hovered accent"),
+    ],
+    # arena: the top bar, home hero, closing band and footer stay dark
+    # in both modes and carry their own `--band-*` inks.
+    "arena": [
+        ("--band-ink", "--band", AAA_TEXT, "band text on band"),
+        ("--band-ink-soft", "--band", AAA_TEXT, "band secondary text on band"),
+        ("--band-ink", "--band-raised", AAA_TEXT, "band text on raised band"),
+        ("--band-ink-soft", "--band-raised", AAA_TEXT, "band secondary text on raised band"),
+        ("--band-accent", "--band", AAA_TEXT, "band accent text on band"),
+        ("--band-accent", "--band-raised", AAA_TEXT, "band accent text on raised band"),
+        ("--band-accent-ink", "--band-accent", AAA_TEXT, "band button label"),
+        ("--band-accent-ink", "--band-accent-hover", AAA_TEXT, "hovered band button label"),
+        ("--band-line", "--band", UI_NONTEXT, "band border against band"),
+        ("--band-line", "--band-raised", UI_NONTEXT, "band border against raised band"),
+        ("--band-accent", "--band", UI_NONTEXT, "band focus ring against band"),
+        ("--ink", "--surface-soft", AAA_TEXT, "body text on soft surface"),
+        ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
+        ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
+    ],
+    # Waveform's code samples sit on a navy ground in both schemes, its
+    # canvases on a stage colour with three wave inks (non-text, 3:1), and
+    # a demo's error pill has its own ink and tint.
+    "waveform": [
+        ("--code-ink", "--code-bg", AAA_TEXT, "code text"),
+        ("--code-comment", "--code-bg", AAA_TEXT, "code comment"),
+        ("--code-keyword", "--code-bg", AAA_TEXT, "code keyword"),
+        ("--code-function", "--code-bg", AAA_TEXT, "code function"),
+        ("--code-string", "--code-bg", AAA_TEXT, "code string"),
+        ("--code-number", "--code-bg", AAA_TEXT, "code number"),
+        ("--wave-1", "--stage", UI_NONTEXT, "first wave against its stage"),
+        ("--wave-2", "--stage", UI_NONTEXT, "second wave against its stage"),
+        ("--wave-3", "--stage", UI_NONTEXT, "third wave against its stage"),
+        ("--line", "--stage", UI_NONTEXT, "stage border against the stage"),
+        ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
+        ("--ink", "--surface-soft", AAA_TEXT, "body text on soft surface"),
+        ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
+        ("--on-accent-soft", "--accent-soft", AAA_TEXT, "quiet button label"),
+        ("--error-ink", "--error-soft", AAA_TEXT, "demo error text on its tint"),
+        ("--accent-ink", "--accent-hover", AAA_TEXT, "button label on hovered accent"),
     ],
     "prism": [
         ("--hero-ink", "--hero-bg", AAA_TEXT, "masthead text on navy"),

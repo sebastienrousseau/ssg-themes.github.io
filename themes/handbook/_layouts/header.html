@@ -1,0 +1,37 @@
+<!-- SPDX-License-Identifier: MIT -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{site_path}}" rel="home" aria-label="{{label_home}}">{{brand_lead}}<span class="brand-dot" aria-hidden="true">{{brand_tail}}</span></a>
+
+    <!-- Up to four links: sections of the guide, or another site. Set
+         nav_N_rel to "noopener noreferrer" on a link that leaves it. -->
+    <nav class="site-nav" aria-label="{{label_nav}}">
+      <ul class="nav-menu">
+        {{#if nav_1_label}}<li><a class="nav-link" href="{{nav_1_url}}"{{#if nav_1_rel}} rel="{{nav_1_rel}}"{{/if}}>{{nav_1_label}}</a></li>{{/if}}
+        {{#if nav_2_label}}<li><a class="nav-link" href="{{nav_2_url}}"{{#if nav_2_rel}} rel="{{nav_2_rel}}"{{/if}}>{{nav_2_label}}</a></li>{{/if}}
+        {{#if nav_3_label}}<li><a class="nav-link" href="{{nav_3_url}}"{{#if nav_3_rel}} rel="{{nav_3_rel}}"{{/if}}>{{nav_3_label}}</a></li>{{/if}}
+        {{#if nav_4_label}}<li><a class="nav-link" href="{{nav_4_url}}"{{#if nav_4_rel}} rel="{{nav_4_rel}}"{{/if}}>{{nav_4_label}}</a></li>{{/if}}
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <!-- Search trigger slot: the generator puts its search button here. -->
+      <span data-ssg-search></span>
+
+      <!-- Three states: System, Light, Dark. The icon is swapped by CSS on
+           data-theme; main.js writes the state into #mode-state, so the
+           button is named for the mode it is in. -->
+      <button
+        class="theme-toggle"
+        id="mode-toggle"
+        type="button"
+        data-label-light="{{label_theme_light}}"
+        data-label-dark="{{label_theme_dark}}"
+      >
+        <span class="visually-hidden">{{label_theme}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>

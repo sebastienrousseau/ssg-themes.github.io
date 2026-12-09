@@ -24,8 +24,8 @@
 - [Noir](https://themes.static-site-generator.com/noir/): streetwear-commerce theme. Near-black staging, hard editorial rules and transparent product information.
 - [Prism](https://themes.static-site-generator.com/prism/): financial-infrastructure marketing theme. Navy masthead with a disclosure mega-menu, sloped hero with product mock-ups, four semantic tints, four layouts.
 - [Quill](https://themes.static-site-generator.com/quill/): typographic blog theme. Large tight-tracked wordmark, full-bleed hero, monochrome palette, English and French.
-- [passmcp](https://themes.static-site-generator.com/passmcp/): diagnostic-instrument theme for protocol and server verification tools. Evidence tables, severity ledgers and a readout hero.
-- [jspassgen](https://themes.static-site-generator.com/jspassgen/): cryptographic password and passphrase generator theme. Entropy estimators, offline Diceware tables and interactive configuration consoles.
+- [Relay](https://themes.static-site-generator.com/relay/): MCP server and connector theme for protocol and server verification tools. Evidence tables, severity ledgers and a readout hero.
+- [Passphrase](https://themes.static-site-generator.com/passphrase/): password-generator app theme. Entropy estimators, offline Diceware tables and interactive configuration consoles.
 - [Signal](https://themes.static-site-generator.com/signal/): revenue-intelligence theme. Luminous dashboard surfaces and explainable AI content.
 - [Stablo](https://themes.static-site-generator.com/stablo/): editorial blog theme. Centred wordmark, large featured cards, category labels and bylines, English and French.
 - [Steward](https://themes.static-site-generator.com/steward/): institutional-finance theme. Editorial serif type, ledger grid and trust-led service narratives.
@@ -33,14 +33,14 @@
 - [Visage](https://themes.static-site-generator.com/visage/): aesthetic-health theme. Clinical whitespace, consent-led copy and a private consultation journey.
 - [Vista](https://themes.static-site-generator.com/vista/): spatial-computing product theme. Full-bleed dark stage, snap-scrolling feature rail, silicon spec panel, four layouts.
 - [Voxt](https://themes.static-site-generator.com/voxt/): developer tools and AI environment showcase theme. Terminal IDE dock preview, feature grids, strict CSP.
-- [Sebastienrousseau](https://themes.static-site-generator.com/sebastienrousseau/): research-publishing theme behind sebastienrousseau.com. Twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD graphs.
+- [Profile](https://themes.static-site-generator.com/profile/): personal profile theme. Twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD graphs.
 
 ## Verified properties
 
 - Colour tokens clear WCAG 1.4.6 AAA contrast (7:1 for text, 3:1 for borders and focus rings) in both light and dark, checked by `scripts/contrast.py` on every commit.
 - Rendered contrast, 44px target size, heading order, reflow at 320px and focus visibility are measured in a browser by `tests/aaa/` and `tests/responsive/` over every built page.
 - Zero third-party requests on every page: no CDN, webfont host, analytics or tag manager.
-- Every gallery theme page under 20 KB gzipped including CSS and JS, gated by `scripts/pageweight.py`. A site-tier theme (Sebastienrousseau) is held to the budget its `theme.toml` declares instead.
+- Every gallery theme page under 20 KB gzipped including CSS and JS, gated by `scripts/pageweight.py`. A site-tier theme (Profile, for one) is held to the budget its `theme.toml` declares instead.
 
 ## Not claimed
 

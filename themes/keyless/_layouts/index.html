@@ -1,0 +1,114 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The home page: a hero with the mark and the brand word, three bento
+     feature cards, three linked deep-dive cards, an FAQ of <details>
+     items and a download call to action. Every string is front matter;
+     values ending in _html may hold inline markup such as <code>. -->
+<header class="container hero">
+  <h1 class="hero-logo">
+    {{#if hero_mark}}<img class="hero-mark" src="{{hero_mark}}" alt="{{hero_mark_alt}}" aria-hidden="true" width="120" height="120" />{{/if}}
+    <span class="hero-word">{{brand_name}}{{#if brand_dot}}<span class="dot" aria-hidden="true">{{brand_dot}}</span>{{/if}}</span>
+  </h1>
+  <h2 class="hero-kicker">{{hero_kicker}}</h2>
+  <p class="hero-lead">{{hero_lead}}</p>
+  <div class="cta-row">
+    <a href="{{cta_primary_href}}" class="btn btn-primary">{{cta_primary}}</a>
+    <a href="#features" class="btn btn-secondary">{{cta_secondary}}</a>
+  </div>
+</header>
+
+<section id="features" class="container features" aria-labelledby="features-heading">
+  <h2 id="features-heading" class="visually-hidden">{{features_title}}</h2>
+
+  <article class="card card-wide">
+    <div class="card-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" focusable="false"><path d="M12.65 10A5.99 5.99 0 0 0 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6a5.99 5.99 0 0 0 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z" /></svg>
+    </div>
+    <div>
+      <h3>{{feature_1_title}}</h3>
+      <p>{{!feature_1_html}}</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" focusable="false"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z" /></svg>
+    </div>
+    <div>
+      <h3>{{feature_2_title}}</h3>
+      <p>{{!feature_2_html}}</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="card-icon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72l5 2.73 5-2.73v3.72z" /></svg>
+    </div>
+    <div>
+      <h3>{{feature_3_title}}</h3>
+      <p>{{!feature_3_html}}</p>
+    </div>
+  </article>
+</section>
+
+<section id="articles" class="container articles-section" aria-labelledby="articles-heading">
+  <h2 id="articles-heading" class="section-title">{{dives_title}}</h2>
+  <div class="articles-grid">
+    <article class="card article-card">
+      <span class="tag">{{dive_1_tag}}</span>
+      <h3><a class="card-link" href="{{dive_1_href}}">{{dive_1_title}}</a></h3>
+      <p>{{!dive_1_html}}</p>
+    </article>
+    <article class="card article-card">
+      <span class="tag">{{dive_2_tag}}</span>
+      <h3><a class="card-link" href="{{dive_2_href}}">{{dive_2_title}}</a></h3>
+      <p>{{!dive_2_html}}</p>
+    </article>
+    <article class="card article-card">
+      <span class="tag">{{dive_3_tag}}</span>
+      <h3><a class="card-link" href="{{dive_3_href}}">{{dive_3_title}}</a></h3>
+      <p>{{!dive_3_html}}</p>
+    </article>
+  </div>
+</section>
+
+<section id="faq" class="container faq-section" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="section-title text-center">{{faq_title}}</h2>
+  <div class="faq-grid">
+    {{#if faq_1_q}}<details class="faq-item">
+      <summary>{{faq_1_q}}</summary>
+      <div class="faq-content"><p>{{!faq_1_html}}</p></div>
+    </details>{{/if}}
+    {{#if faq_2_q}}<details class="faq-item">
+      <summary>{{faq_2_q}}</summary>
+      <div class="faq-content"><p>{{!faq_2_html}}</p></div>
+    </details>{{/if}}
+    {{#if faq_3_q}}<details class="faq-item">
+      <summary>{{faq_3_q}}</summary>
+      <div class="faq-content"><p>{{!faq_3_html}}</p></div>
+    </details>{{/if}}
+    {{#if faq_4_q}}<details class="faq-item">
+      <summary>{{faq_4_q}}</summary>
+      <div class="faq-content"><p>{{!faq_4_html}}</p></div>
+    </details>{{/if}}
+    {{#if faq_5_q}}<details class="faq-item">
+      <summary>{{faq_5_q}}</summary>
+      <div class="faq-content"><p>{{!faq_5_html}}</p></div>
+    </details>{{/if}}
+    {{#if faq_6_q}}<details class="faq-item">
+      <summary>{{faq_6_q}}</summary>
+      <div class="faq-content"><p>{{!faq_6_html}}</p></div>
+    </details>{{/if}}
+  </div>
+</section>
+
+<section id="download" class="container download-section text-center" aria-labelledby="download-heading">
+  <h2 id="download-heading">{{download_title}}</h2>
+  <div class="download-copy">{{!content}}</div>
+  <div class="cta-row">
+    <a href="{{download_primary_href}}" class="btn btn-primary">{{download_primary}}</a>
+    <a href="{{download_secondary_href}}" class="btn btn-secondary">{{download_secondary}}</a>
+  </div>
+</section>
+{{/block}}

@@ -1,0 +1,18 @@
+{
+  "name": "scaffold",
+  "title": "Scaffold",
+  "display_name": "Scaffold",
+  "category": "Documentation",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "Documentation site for a CSS framework published in many languages: a glass top bar, centred page headings over one raised content card, a contact form, a thank-you page, an offline page and a 404, on AAA-gated light and dark tokens. Every brand string and label comes from front matter, so any locale and right-to-left script can use it.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/scaffold/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

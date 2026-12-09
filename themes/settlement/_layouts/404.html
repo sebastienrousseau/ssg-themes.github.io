@@ -1,0 +1,26 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- The not-found page: the page layout without a review date, which means
+     nothing on an address that does not exist. -->
+<div class="page-header">
+  <div class="wrap">
+    <div class="page-header-inner">
+      <nav class="breadcrumb" aria-label="{{label_breadcrumb}}">
+        <ol>
+          <li><a href="{{home_path}}">{{label_home_crumb}}</a></li>
+          <li aria-current="page">{{title}}</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">{{eyebrow}}</p>
+      <p class="page-title">{{title}}</p>
+      <p class="deck">{{subtitle}}</p>
+    </div>
+  </div>
+</div>
+
+<div class="wrap content-shell">
+  <article class="content-body">
+    {{!content}}
+  </article>
+</div>
+{{/block}}

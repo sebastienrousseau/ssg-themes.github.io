@@ -1,0 +1,29 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<section class="page-hero">
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol><li><a href="/">Home</a></li><li aria-current="page">{{hero_label}}</li></ol>
+      </nav>
+      <p class="eyebrow eyebrow-hero">{{hero_label}}</p>
+      <h1>{{!hero_heading}}</h1>
+      <p class="lead hero-lead">{{hero_lead}}</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="/try/">Try it free</a>
+        <a class="btn btn-secondary" href="#decision">Decision paths</a>
+      </div>
+      <div class="article-meta">Last reviewed <time datetime="{{last_reviewed}}">{{last_reviewed}}</time></div>
+    </div>
+
+    <aside class="summary-card" aria-labelledby="summary-heading">
+      <h2 id="summary-heading">The short version</h2>
+      <ul class="summary-list">{{!summary_items}}</ul>
+      <div class="summary-source">{{!summary_source}}</div>
+    </aside>
+  </div>
+</section>
+
+{{!content}}
+{{/block}}

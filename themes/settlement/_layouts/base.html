@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<!-- Settlement theme for SSG. MIT licence. `no-js` is removed by
+     theme-init.js before first paint; until then, and for good without
+     script, the stylesheet keeps every control usable. -->
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta itemprop="datePublished" content="{{item_pub_date}}" id="date" />
+    <meta itemprop="dateModified" content="{{last_build_date}}" id="last-modified" />
+    <title>{{title}}</title>
+
+    <!-- Same-origin scripts, styles and fonts. Images may also come from the
+         one origin a site names in `image_origin`; `script_src_extra`,
+         `style_src_extra` and `form_origin` widen the policy only where a
+         site declares a need. All four are empty by default. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; img-src 'self' data: {{!image_origin}}; style-src 'self' {{!style_src_extra}}; script-src 'self' {{!script_src_extra}}; connect-src 'self'; font-src 'self'; manifest-src 'self'; form-action 'self' {{!form_origin}}"
+    />
+    <meta http-equiv="Permissions-Policy" content="accelerometer=(), autoplay=(self), camera=(), encrypted-media=(), fullscreen=(self), geolocation=(), gyroscope=(), microphone=(), payment=(), usb=()" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <meta property="og:image" content="{{og_image}}" />
+    <meta property="og:image:width" content="{{og_image_width}}" />
+    <meta property="og:image:height" content="{{og_image_height}}" />
+    <meta property="og:image:alt" content="{{og_image_alt}}" />
+    <meta name="twitter:image" content="{{og_image}}" />
+    <meta name="accessibility" content="ARIA, fullKeyboardControl, noFlashingHazard" />
+
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="icon" href="{{favicon_url}}" sizes="{{favicon_sizes}}" />
+    {{#if touch_icon}}<link rel="apple-touch-icon" sizes="180x180" href="{{touch_icon}}" />{{/if}}
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    <link rel="alternate" type="application/rss+xml" title="{{site_name}} RSS" href="{{site_path}}rss.xml" />
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0e14" media="(prefers-color-scheme: dark)" />
+    <meta name="view-transition" content="same-origin" />
+
+    <!-- The display face is preloaded at the weight the headings use. -->
+    <link rel="preload" href="{{site_path}}fonts/source-serif-4-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Skeletonic core first, so the unlayered theme rules win every
+         overlap. Both live in _layouts/, so the generator fingerprints them
+         and adds integrity hashes. -->
+    <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+    {{#block "head"}}{{/block}}
+  </head>
+
+  <body data-label-copy="{{label_copy}}" data-label-copied="{{label_copied}}" data-label-copy-aria="{{label_copy_aria}}" data-label-toc="{{label_toc}}">
+    <a class="skip-link" href="#main-content">{{label_skip}}</a>
+    <div class="progress" aria-hidden="true"></div>
+
+    {{> header}}
+
+    <main id="main-content">
+      {{#block "main"}}{{/block}}
+    </main>
+
+    <button class="totop" id="toTop" type="button" hidden aria-label="{{label_top}}">&uarr;</button>
+
+    {{> footer}}
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "{{permalink}}",
+          "url": "{{permalink}}",
+          "name": "{{title}}",
+          "description": "{{description}}",
+          "inLanguage": "{{language}}",
+          "isPartOf": { "@id": "{{site_url}}#website" },
+          "publisher": { "@id": "{{site_url}}#organization" }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "{{label_home_crumb}}", "item": "{{site_url}}" },
+            { "@type": "ListItem", "position": 2, "name": "{{title}}" }
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "{{site_url}}#organization",
+          "name": "{{site_name}}",
+          "url": "{{site_url}}",
+          "logo": "{{logo_url}}",
+          "founder": { "@type": "Person", "name": "{{founder_name}}", "url": "{{founder_url}}" },
+          "sameAs": {{!same_as}}
+        },
+        {
+          "@type": "WebSite",
+          "@id": "{{site_url}}#website",
+          "url": "{{site_url}}",
+          "name": "{{site_name}}",
+          "inLanguage": "{{language}}",
+          "publisher": { "@id": "{{site_url}}#organization" }
+        }
+      ]
+    }
+    </script>
+    <script src="{{site_path}}main.js" defer></script>
+    {{!page_scripts}}
+    {{#block "scripts"}}{{/block}}
+  </body>
+</html>

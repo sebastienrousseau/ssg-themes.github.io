@@ -1,0 +1,29 @@
+<!-- SPDX-License-Identifier: MIT -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{site_path}}" rel="home">{{brand_name}}</a>
+    <nav class="site-nav" aria-label="Primary">
+      <ul class="nav-menu">
+        {{#if nav_1_label}}<li><a class="nav-link" href="{{nav_1_url}}">{{nav_1_label}}</a></li>{{/if}}
+        {{#if nav_2_label}}<li><a class="nav-link" href="{{nav_2_url}}">{{nav_2_label}}</a></li>{{/if}}
+        {{#if nav_3_label}}<li><a class="nav-link" href="{{nav_3_url}}">{{nav_3_label}}</a></li>{{/if}}
+      </ul>
+      <!-- Search trigger slot: the generator puts its search button here. -->
+      <span class="search-slot" data-ssg-search></span>
+      <!-- The gallery's three-state colour mode control (system, light,
+           dark). The icon is swapped by CSS on [data-theme]; main.js
+           cycles the state and updates the hidden label. -->
+      <button
+        class="theme-toggle"
+        id="mode-toggle"
+        type="button"
+        data-label-light="Light"
+        data-label-dark="Dark"
+      >
+        <span class="visually-hidden">Colour theme:</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </nav>
+  </div>
+</header>
