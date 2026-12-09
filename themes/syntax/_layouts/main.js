@@ -100,8 +100,9 @@
        wrong in a way that matters, because a visitor without scripting has no
        search overlay for the shortcut to open.
 
-       The trigger is positioned by the generator's stylesheet, which fixes it to
-       the viewport, so the badge growing a character moves nothing on the page. */
+       The trigger sits in the header row (moved there above), so the badge
+       growing would push the nav sideways after first paint. styles.css sizes
+       the badge for the longest label up front, so this only swaps glyphs. */
     var shortcutHint = document.querySelector('#ssg-search-btn kbd');
 
     if (shortcutHint) {

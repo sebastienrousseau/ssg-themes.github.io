@@ -748,6 +748,24 @@ main {
   margin-top: 0.75rem;
 }
 
+/* waves.js appends each region's pause control after first paint. Added
+   into flow, it grew the figure by its own height and moved everything
+   below (and, in a centred grid, beside) it: a layout shift. The control
+   is a block of the .button minimum height, and until it exists the figure
+   holds that much room with a placeholder of the same box. Without
+   scripting there is no control and no placeholder. */
+.wave-stage .wave-toggle {
+  display: flex;
+  inline-size: fit-content;
+}
+
+html:not(.no-js) .wave-stage:not(:has(> .wave-toggle))::after {
+  content: "";
+  display: block;
+  block-size: 44px;
+  margin-top: 0.75rem;
+}
+
 .card .demo-canvas,
 .gallery-card .demo-canvas,
 .showcase-card .demo-canvas {

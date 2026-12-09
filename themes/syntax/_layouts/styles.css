@@ -2958,3 +2958,19 @@ html {
 pre.highlight .section {
   padding: 0;
 }
+
+/* The generator ships the search badge as "K"; main.js rewrites it to
+   "Ctrl K" or "⌘K" after first paint. main.js also moves the trigger into
+   the header row, so a wider badge pushed the nav sideways: a layout shift,
+   and an intermittent Lighthouse CLS failure. The badge is sized for the
+   longest label up front, so the rewrite only changes the glyphs inside it.
+   Below 48rem the generator hides the badge, so this stays out of its way. */
+@media (min-width: 48rem) {
+  #ssg-search-btn kbd {
+    display: inline-block;
+    box-sizing: content-box;
+    inline-size: 6ch;
+    white-space: nowrap;
+    text-align: center;
+  }
+}
