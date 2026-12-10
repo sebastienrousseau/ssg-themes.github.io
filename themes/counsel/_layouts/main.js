@@ -575,6 +575,27 @@
     articleMeta.insertAdjacentElement("afterend", actions);
   }
 
+  // Populate Apple Style Guide running print footer title via same-origin CSSOM
+  (function () {
+    var headingEl = document.querySelector(".essay-title, h1");
+    var authorEl = document.querySelector('meta[name="author"]');
+    var headingText = headingEl ? (headingEl.textContent || "").replace(/\s+/g, " ").trim() : "";
+    var authorText = authorEl ? (authorEl.getAttribute("content") || "").trim() : "";
+    var combined = authorText && headingText ? authorText + " \u00b7 " + headingText : (headingText || authorText);
+    var safeFooter = combined.replace(/["\\\r\n{}<>]/g, "").trim();
+    if (!safeFooter || !document.styleSheets) return;
+    if (safeFooter.length > 76) safeFooter = safeFooter.slice(0, 75).trimEnd() + "\u2026";
+    for (var i = 0; i < document.styleSheets.length; i += 1) {
+      try {
+        var sheet = document.styleSheets[i];
+        if (sheet && sheet.cssRules) {
+          sheet.insertRule(':root { --print-footer-title: "' + safeFooter + '"; }', sheet.cssRules.length);
+          break;
+        }
+      } catch (e) { /* skip cross-origin or locked stylesheet */ }
+    }
+  })();
+
   // Gentle scroll reveal where motion is permitted
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reduceMotion && "IntersectionObserver" in window) {
