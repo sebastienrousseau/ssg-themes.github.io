@@ -183,6 +183,15 @@ step by 0.0.1 per release. The full notes for each release live in
   links, sidebar, images and copyright holder are front matter. Light,
   dark and Display P3 tokens gated at AAA; the sample is a generic
   laptop-installation guide at example.com, MIT like the layouts.
+- Counsel: an executive advisory, studio and research-note portfolio,
+  from the production layouts of a live advisory and research
+  publication. A translucent sticky top bar, a split portrait hero,
+  alternating full-bleed practice and timeline sections, long-form
+  research notes with share actions and a print QR citation box, and a
+  progressive contact intake form with email-reveal fallback, in
+  English and French. The layouts are anonymous: every brand string,
+  monogram, portrait path, social link and copyright holder comes from
+  front matter. Light, dark and Display P3 tokens gated at AAA.
 
 ### Changed
 

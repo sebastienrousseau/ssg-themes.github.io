@@ -1,0 +1,41 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{locale_path}}">
+      <span class="brand-mark" aria-hidden="true">{{short_name}}</span>
+      <span class="brand-text">{{brand_label}}</span>
+    </a>
+    <nav class="site-nav" aria-label="{{label_nav}}">
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span class="visually-hidden">{{label_open_nav}}</span>
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link" href="{{locale_path}}" {{#if nav_home}}aria-current="page"{{/if}}>{{label_home}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_projects}}" {{#if nav_projects}}aria-current="page"{{/if}}>{{label_projects}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_historian}}" {{#if nav_historian}}aria-current="page"{{/if}}>{{label_historian}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_studio}}" {{#if nav_studio}}aria-current="page"{{/if}}>{{label_studio}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_notes}}" {{#if nav_notes}}aria-current="page"{{/if}}>{{label_notes}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_contact}}" {{#if nav_contact}}aria-current="page"{{/if}}>{{label_contact}}</a></li>
+      </ul>
+      <span data-ssg-search></span>
+      <div class="lang-switch" data-lang-switch data-open="false">
+        <button class="lang-switch-trigger" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="langMenu" aria-label="{{label_langs}}: {{lang_code}} — {{lang_change}}">
+          <svg class="lang-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14 14 0 0 1 0 18"/><path d="M12 3a14 14 0 0 0 0 18"/></svg>
+          <span class="lang-switch-current">{{lang_code}}</span>
+          <svg class="lang-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+        <ul class="lang-switch-menu" id="langMenu" role="menu">
+          <li role="none"><a role="menuitem" hreflang="en" href="{{site_path}}" lang="en"{{!en_current}}><span class="lang-code">EN</span><span class="lang-name">English</span></a></li>
+          <li role="none"><a role="menuitem" hreflang="fr" href="{{site_path}}fr/" lang="fr"{{!fr_current}}><span class="lang-code">FR</span><span class="lang-name">Français</span></a></li>
+          {{#if has_de}}<li role="none"><a role="menuitem" hreflang="de" href="{{site_path}}de/" lang="de"{{!de_current}}><span class="lang-code">DE</span><span class="lang-name">Deutsch</span></a></li>{{/if}}
+        </ul>
+      </div>
+      <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+        <span class="visually-hidden">{{label_theme}}: </span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>

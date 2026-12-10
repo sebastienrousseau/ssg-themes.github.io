@@ -1,0 +1,18 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="studio-hero" aria-labelledby="studio-heading">
+  <div class="container grid grid-cols-12 hero-grid">
+    <div class="col-span-5 hero-image-wrap">
+      <div class="hero-image square">
+        <img src="{{site_path}}assets/{{studio_image}}" alt="{{og_image_alt}}" width="512" height="512" loading="eager" fetchpriority="high" decoding="async" />
+      </div>
+    </div>
+    <div class="col-span-7 hero-content">
+      <p class="section-eyebrow">{{eyebrow}}</p>
+      <h1 id="studio-heading">{{headline}}</h1>
+      <p class="hero-subhead">{{lead}}</p>
+    </div>
+  </div>
+</section>
+{{!content}}
+{{/block}}

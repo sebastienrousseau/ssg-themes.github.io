@@ -1,0 +1,29 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Counsel"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Executive advisory and research portfolio theme: translucent sticky masthead, split portrait hero, alternating full-bleed practice and timeline bands, long-form research notes with share and print-QR chrome, and a progressive contact intake form, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/counsel/"
+
+min_version = "0.0.67"
+
+# Site-tier theme: the production layouts of a live executive advisory and
+# research publication, kept anonymous so every brand string, link and asset
+# comes from front matter.
+tier = "site"
+origin = "https://example.com"
+budget_kb = 48
+transfer_budget_kb = 512
+allowed_origins = [
+  "example.com",
+]
+
+tags = ["portfolio","advisory","publication","research","i18n","dark-mode","json-ld","wcag-aaa"]
+features = ["dark-mode","search","rss","json-ld","wcag-aaa","i18n","sri","contact-form","print-qr"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

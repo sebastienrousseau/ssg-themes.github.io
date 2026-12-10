@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+    <title>{{title}}</title>
+
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               base-uri 'self';
+               object-src 'none';
+               script-src 'self';
+               style-src 'self';
+               img-src 'self' data:;
+               font-src 'self';
+               connect-src 'self'{{#if csp_connect}} {{csp_connect}}{{/if}};
+               manifest-src 'self';
+               form-action 'self' {{form_origin}}"
+    />
+
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+
+    <meta property="og:site_name" content="{{name}}" />
+    <meta property="og:image" content="{{site_url}}assets/social/{{og_image}}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    {{#if og_image_type}}<meta property="og:image:type" content="{{og_image_type}}" />{{/if}}
+    <meta property="og:image:alt" content="{{og_image_alt}}" />
+    <meta name="twitter:image" content="{{site_url}}assets/social/{{og_image}}" />
+    <meta name="twitter:image:alt" content="{{og_image_alt}}" />
+
+    <link rel="canonical" href="{{permalink}}" />
+    {{#if alt_base_url}}
+    <link rel="alternate" hreflang="en-GB" href="{{alt_base_url}}{{en_url}}" />
+    <link rel="alternate" hreflang="fr-FR" href="{{alt_base_url}}{{fr_url}}" />
+    <link rel="alternate" hreflang="de-DE" href="{{alt_base_url}}{{de_url}}" />
+    <link rel="alternate" hreflang="x-default" href="{{alt_base_url}}{{en_url}}" />
+    {{/if}}
+
+    <link rel="alternate" type="application/rss+xml" title="{{name}} — RSS" href="{{locale_path}}rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{name}} — Atom" href="{{site_path}}atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{name}} — JSON Feed" href="{{site_path}}feed.json" />
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    {{#if favicon_ico}}<link rel="icon" href="{{site_path}}{{favicon_ico}}" sizes="any" />{{/if}}
+    <link rel="icon" type="image/svg+xml" href="{{site_path}}favicon.svg" />
+    {{#if icon_apple}}<link rel="apple-touch-icon" href="{{site_path}}{{icon_apple}}" />{{/if}}
+    <link rel="preload" href="{{site_path}}assets/fonts/atkinson-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="{{site_path}}assets/fonts/atkinson-700-latin.woff2" as="font" type="font/woff2" crossorigin />
+
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <meta name="view-transition" content="same-origin" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "{{name}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}"
+          },
+          {
+            "@type": "Person",
+            "@id": "{{site_url}}#person",
+            "name": "{{name}}",
+            {{#if person_gender}}"gender": "{{person_gender}}",{{/if}}
+            {{#if person_job_title}}"jobTitle": "{{person_job_title}}",{{/if}}
+            {{#if social_url}}"sameAs": ["{{social_url}}"],{{/if}}
+            {{#if person_knows_about}}"knowsAbout": {{!person_knows_about}},{{/if}}
+            "url": "{{site_url}}",
+            "image": "{{site_url}}assets/{{hero_image}}"
+          },
+          {{#if is_article}}
+          {
+            "@type": "Article",
+            "@id": "{{permalink}}#article",
+            "headline": "{{headline}}",
+            "description": "{{description}}",
+            "datePublished": "{{date}}",
+            "dateModified": "{{date}}",
+            "url": "{{permalink}}",
+            "inLanguage": "{{language}}",
+            "author": { "@id": "{{site_url}}#person" },
+            "publisher": { "@id": "{{site_url}}#person" },
+            "image": "{{site_url}}assets/social/{{og_image}}",
+            "mainEntityOfPage": { "@id": "{{permalink}}#webpage" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "{{permalink}}#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "{{label_home}}", "item": "{{site_url}}{{locale_root}}" },
+              { "@type": "ListItem", "position": 2, "name": "{{label_notes}}", "item": "{{site_url}}{{locale_root}}{{slug_notes}}" },
+              { "@type": "ListItem", "position": 3, "name": "{{headline}}", "item": "{{permalink}}" }
+            ]
+          },
+          {{/if}}
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "about": { "@id": "{{site_url}}#person" },
+            "datePublished": "{{date}}"
+          }
+        ]
+      }
+    </script>
+
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+  <body{{#if analytics_endpoint}} data-analytics="{{analytics_endpoint}}"{{/if}}>
+    <a class="skip-link" href="#main">{{label_skip}}</a>
+    {{> header}}
+    <main id="main" class="reader-content" tabindex="-1">
+      {{#block "main"}}{{/block}}
+    </main>
+    {{> footer}}
+    <script src="{{site_path}}main.js" defer></script>
+  </body>
+</html>

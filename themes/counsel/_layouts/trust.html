@@ -1,0 +1,15 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="essay-hero">
+  <div class="container">
+    <p class="essay-eyebrow">{{eyebrow}}</p>
+    <h1 class="essay-title">{{headline}}</h1>
+    <p class="essay-dek">{{lead}}</p>
+  </div>
+</section>
+<article class="essay-body reader-content" role="article">
+  <div class="container">
+    {{!content}}
+  </div>
+</article>
+{{/block}}

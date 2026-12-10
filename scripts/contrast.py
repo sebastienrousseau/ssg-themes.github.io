@@ -147,6 +147,7 @@ THEMES = (
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
+    "counsel",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the

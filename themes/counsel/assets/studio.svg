@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Advisory studio illustration">
+  <rect width="512" height="512" rx="36" fill="#f5f5f7"/>
+  <rect x="72" y="96" width="368" height="240" rx="20" fill="#ffffff" stroke="#8a8a90" stroke-width="4"/>
+  <rect x="108" y="136" width="140" height="20" rx="6" fill="#00458f"/>
+  <rect x="108" y="176" width="296" height="14" rx="5" fill="#505056"/>
+  <rect x="108" y="206" width="248" height="14" rx="5" fill="#505056"/>
+  <circle cx="148" cy="396" r="24" fill="#00458f"/>
+  <circle cx="256" cy="396" r="24" fill="#1d1d1f"/>
+  <circle cx="364" cy="396" r="24" fill="#505056"/>
+</svg>

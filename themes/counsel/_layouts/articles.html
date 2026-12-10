@@ -1,0 +1,16 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="page-hero" aria-labelledby="page-heading">
+  <div class="container narrow">
+    <p class="section-eyebrow">{{eyebrow}}</p>
+    <h1 id="page-heading">{{headline}}</h1>
+    <p>{{lead}}</p>
+  </div>
+</section>
+<section class="content-section" aria-labelledby="notes-heading">
+  <div class="container">
+    <h2 id="notes-heading" class="sr-only">{{label_notes}}</h2>
+    {{!content}}
+  </div>
+</section>
+{{/block}}

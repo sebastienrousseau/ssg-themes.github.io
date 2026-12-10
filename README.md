@@ -42,7 +42,7 @@
 
 ## Themes
 
-Fifty-seven themes ship in this repository. Every one is held to the same
+Fifty-eight themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -104,6 +104,7 @@ requests.
 | [Handbook](themes/handbook/) | Documentation | Single-page setup guide theme: a soft hero with two calls to action and a picture, the whole guide in one reading column with wrapping command blocks, an appendix page and a 404, on AAA-gated blue light and dark tokens. Every name, link, image and software fact comes from front matter. |
 | [Profile](themes/profile/) | Publication | Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD. |
 | [Settlement](themes/settlement/) | Developer Tools | Multilingual product theme for payments and finance tools: a mega menu with a language menu, a terminal hero with proof figures, long-form reference pages and an in-browser app layout, in English and French. Every brand string comes from front matter. |
+| [Counsel](themes/counsel/) | Portfolio | Executive advisory and research portfolio theme: translucent sticky top bar, split portrait hero, full-bleed practice and timeline sections, long-form research notes with share and print-QR chrome, and a progressive contact intake form, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter. |
 | [Manual](themes/manual/) | Documentation | Multi-page technical guide theme: a hero home page with feature cards, guide pages with a grouped section sidebar, breadcrumbs, an in-page contents list and a pager, tip, warning and danger callouts, prose pages and a 404, on AAA-gated green light, dark and Display P3 tokens. Every brand string comes from front matter.
 
 Each links to its own README for installation and layout details.
@@ -133,7 +134,7 @@ Clone the repository and compile the static assets:
 git clone https://github.com/sebastienrousseau/ssg-themes.github.io.git
 cd ssg-themes.github.io
 
-# Build the gallery and all 57 themes into public/
+# Build the gallery and all 58 themes into public/
 make build
 
 # Serve the built site locally at http://127.0.0.1:8099/

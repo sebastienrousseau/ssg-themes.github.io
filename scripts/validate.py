@@ -48,6 +48,7 @@ THEMES = (
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
+    "counsel",
 )
 
 REQUIRED_FILES = (
@@ -141,6 +142,7 @@ ANONYMOUS_THEMES = (
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
+    "counsel",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -157,6 +159,8 @@ BRAND_NAMES = (
     "sine-wave-generator", "sine wave generator",
     "maccfg",
     "iceunit",
+    "bamidele",
+    "bamidelealy",
 )
 # Brand names too short to match inside other text: these fail only as
 # whole words, so "uon" is caught in "uon.me" or "uon-exec" but not in
