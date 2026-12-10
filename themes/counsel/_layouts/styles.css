@@ -759,11 +759,13 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     box-shadow: var(--shadow-md);
     border-color: var(--line);
   }
+  .card,
   .feature-card,
   .timeline-item,
   .publication {
     padding: clamp(1.3rem, 2.4vw, 1.75rem);
   }
+  .card h3,
   .feature-card h3,
   .timeline-item h3,
   .publication h3,
@@ -771,13 +773,20 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     margin: 0 0 .55rem;
     font-size: clamp(1.1rem, 1.7vw, 1.32rem);
     letter-spacing: -.015em;
+    color: var(--ink);
   }
+  .card h3,
+  .feature-card h3 {
+    background-color: var(--surface);
+  }
+  .card p,
   .feature-card p,
   .timeline-item p,
   .publication p {
     margin: 0;
     color: var(--ink-soft);
   }
+  .card p + p,
   .feature-card p + p,
   .timeline-item p + p,
   .publication p + p { margin-block-start: .6rem; }
@@ -1066,6 +1075,8 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
      Responsive
      ============================================================ */
   @media (min-width: 768px) {
+    .grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .col-span-4 { grid-column: span 4 / span 4; }
     .col-span-5 { grid-column: span 5 / span 5; }
     .col-span-7 { grid-column: span 7 / span 7; }
@@ -1780,6 +1791,32 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       size: A4;
       margin: 0.72in 0.68in 0.78in;
     }
+    :root,
+    :root[data-theme="light"],
+    :root[data-theme="dark"] {
+      --bg: #ffffff;
+      --bg-soft: #ffffff;
+      --surface: #ffffff;
+      --surface-soft: #ffffff;
+      --surface-elev: #ffffff;
+      --ink: #000000;
+      --ink-soft: #000000;
+      --ink-muted: #1a1a1a;
+      --line: #000000;
+      --line-soft: #000000;
+      --accent: #000000;
+      --accent-hover: #000000;
+      --accent-press: #000000;
+      --accent-soft: #ffffff;
+      --on-accent-soft: #000000;
+      --accent-ink: #ffffff;
+      --dark: #000000;
+      --dark-ink: #ffffff;
+      --focus: #000000;
+      --header-bg: #ffffff;
+      --header-border: #000000;
+      color-scheme: light;
+    }
     *,
     *::before,
     *::after {
@@ -1798,8 +1835,8 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       font-family: Georgia, "Times New Roman", Times, serif !important;
       font-size: 11pt !important;
       line-height: 1.45 !important;
-      print-color-adjust: exact;
-      -webkit-print-color-adjust: exact;
+      print-color-adjust: economy;
+      -webkit-print-color-adjust: economy;
     }
     body {
       overflow: visible !important;
@@ -1811,9 +1848,14 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     .theme-toggle,
     .search-trigger,
     .search-overlay,
+    #ssg-search-btn,
+    #ssg-search-modal,
+    .ssg-return-nav,
     .lang-switch,
     .article-actions,
     .article-toc,
+    .report-nav,
+    .essay-footer,
     .cta-row,
     .contact-links,
     .trusted-section,
@@ -1838,7 +1880,7 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       inline-size: auto !important;
       max-inline-size: none !important;
       margin: 0 !important;
-      padding: .1in .16in .14in !important;
+      padding: 0 !important;
       background: #fff !important;
       border: 0 !important;
     }
@@ -1860,6 +1902,44 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       padding-block: 0 !important;
       background: transparent !important;
     }
+    .essay-hero {
+      padding-block-end: 8pt !important;
+      margin-block-end: 10pt !important;
+      border-block-end: 1.25pt solid #000 !important;
+    }
+    .essay-dek {
+      color: #000 !important;
+      font-size: 11.5pt !important;
+      line-height: 1.38 !important;
+      margin: 0 0 8pt !important;
+    }
+    .essay-chapter {
+      margin-block-start: 14pt !important;
+      padding-block: 10pt 0 !important;
+      border-block-start: 0.75pt solid #000 !important;
+    }
+    .essay-chapter:first-of-type {
+      margin-block-start: 8pt !important;
+      padding-block-start: 0 !important;
+      border-block-start: 0 !important;
+    }
+    .essay-chapter h2::before {
+      color: #000 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 8.5pt !important;
+      font-weight: 700 !important;
+      letter-spacing: .08em !important;
+      margin-block-end: 2pt !important;
+    }
+    .essay-chapter p:first-of-type:first-letter {
+      float: none !important;
+      color: #000 !important;
+      font-family: inherit !important;
+      font-size: inherit !important;
+      font-weight: inherit !important;
+      line-height: inherit !important;
+      padding: 0 !important;
+    }
     h1,
     h2,
     h3,
@@ -1870,18 +1950,26 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       break-after: avoid-page;
     }
     h1 {
-      font-size: 22pt !important;
-      line-height: 1.08 !important;
-      margin: 0 0 10pt !important;
+      font-size: 20pt !important;
+      line-height: 1.12 !important;
+      letter-spacing: -.015em !important;
+      margin: 3pt 0 8pt !important;
       string-set: article-title content(text);
     }
     h2 {
-      font-size: 16pt !important;
-      margin: 20pt 0 8pt !important;
+      font-size: 14pt !important;
+      line-height: 1.2 !important;
+      margin: 0 0 7pt !important;
     }
     h3 {
-      font-size: 13pt !important;
-      margin: 14pt 0 6pt !important;
+      font-size: 11.5pt !important;
+      line-height: 1.25 !important;
+      margin: 12pt 0 5pt !important;
+    }
+    h4 {
+      font-size: 10.5pt !important;
+      line-height: 1.25 !important;
+      margin: 10pt 0 4pt !important;
     }
     p,
     li,
@@ -1894,15 +1982,159 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       orphans: 3;
       widows: 3;
     }
+    ul,
+    ol {
+      margin-block: 0 9pt !important;
+      padding-inline-start: 16pt !important;
+    }
+    li {
+      margin-block-end: 3pt !important;
+    }
+    #references li,
+    #literatur li {
+      font-size: 9.5pt !important;
+      line-height: 1.38 !important;
+      margin-block-end: 4.5pt !important;
+      overflow-wrap: anywhere !important;
+    }
     a {
       color: #000 !important;
       text-decoration: underline;
-      text-underline-offset: 2pt;
+      text-decoration-thickness: 0.5pt;
+      text-underline-offset: 1.5pt;
     }
-    a[href^="http"]::after {
-      content: " (" attr(href) ")";
-      font-size: 8.5pt;
-      word-break: break-all;
+    .essay-meta a,
+    .session-index a {
+      text-decoration: none !important;
+    }
+    .essay-pull {
+      margin: 12pt 0 !important;
+      padding: 8pt 10pt !important;
+      border: 0 !important;
+      border-inline-start: 2.5pt solid #000 !important;
+      border-block: 0.75pt solid #000 !important;
+      background: transparent !important;
+      color: #000 !important;
+      font-family: Georgia, "Times New Roman", Times, serif !important;
+      font-size: 11.5pt !important;
+      font-style: italic !important;
+      font-weight: 700 !important;
+      line-height: 1.38 !important;
+      letter-spacing: 0 !important;
+      text-align: left !important;
+      page-break-inside: avoid;
+      break-inside: avoid-page;
+    }
+    .essay-pull::before,
+    .essay-pull::after {
+      display: none !important;
+      content: none !important;
+    }
+    .editorial-callout,
+    .essay-note,
+    blockquote {
+      margin: 10pt 0 !important;
+      padding: 7pt 10pt !important;
+      background: transparent !important;
+      color: #000 !important;
+      border: 0.75pt solid #000 !important;
+      border-inline-start: 3pt solid #000 !important;
+      border-radius: 0 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 9.5pt !important;
+      line-height: 1.38 !important;
+      page-break-inside: avoid;
+      break-inside: avoid-page;
+    }
+    .editorial-callout p,
+    .essay-note p {
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 9.5pt !important;
+      line-height: 1.38 !important;
+    }
+    .editorial-table-wrap,
+    .essay-table-wrap {
+      margin: 10pt 0 5pt !important;
+      overflow: visible !important;
+      border: 0 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+    }
+    table,
+    .editorial-table,
+    .essay-table {
+      width: 100% !important;
+      border-collapse: collapse !important;
+      background: transparent !important;
+      color: #000 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 8.75pt !important;
+      line-height: 1.34 !important;
+      border: 0 !important;
+    }
+    thead {
+      display: table-header-group !important;
+    }
+    tr {
+      background: transparent !important;
+      page-break-inside: avoid;
+      break-inside: avoid-page;
+    }
+    caption,
+    .editorial-table caption,
+    .essay-table caption {
+      caption-side: top !important;
+      text-align: left !important;
+      padding: 0 0 5pt !important;
+      background: transparent !important;
+      color: #000 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 9.5pt !important;
+      font-weight: 700 !important;
+      border: 0 !important;
+    }
+    th,
+    td,
+    .editorial-table th,
+    .editorial-table td,
+    .essay-table th,
+    .essay-table td {
+      text-align: left !important;
+      vertical-align: top !important;
+      padding: 4.5pt 6pt !important;
+      background: transparent !important;
+      color: #000 !important;
+      border-block-end: 0.5pt solid #000 !important;
+      word-break: normal !important;
+      overflow-wrap: break-word !important;
+    }
+    thead th,
+    .editorial-table thead th,
+    .essay-table thead th {
+      font-weight: 700 !important;
+      border-block-start: 1.25pt solid #000 !important;
+      border-block-end: 1pt solid #000 !important;
+    }
+    tbody tr:last-child th,
+    tbody tr:last-child td,
+    .editorial-table tbody tr:last-child th,
+    .editorial-table tbody tr:last-child td,
+    .essay-table tbody tr:last-child th,
+    .essay-table tbody tr:last-child td {
+      border-block-end: 1.25pt solid #000 !important;
+    }
+    tbody th,
+    .editorial-table tbody th,
+    .essay-table tbody th {
+      font-weight: 700 !important;
+      width: 23% !important;
+    }
+    .essay-table-source {
+      margin: 3pt 0 10pt !important;
+      color: #1a1a1a !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 8pt !important;
+      line-height: 1.35 !important;
     }
     img,
     picture,
@@ -1924,7 +2156,7 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       width: 5.4in !important;
       inline-size: 5.4in !important;
       max-inline-size: 100% !important;
-      margin: 16pt auto !important;
+      margin: 12pt auto !important;
       page-break-inside: avoid;
       break-inside: avoid-page;
     }
@@ -1934,6 +2166,17 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       inline-size: 5.4in !important;
       max-inline-size: 100% !important;
       block-size: auto !important;
+      border-radius: 0 !important;
+      border: 0.5pt solid #000 !important;
+      background: #fff !important;
+    }
+    .report-figure figcaption {
+      padding-inline-end: 0 !important;
+      margin-block-start: 4pt !important;
+      color: #000 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 8.5pt !important;
+      line-height: 1.35 !important;
     }
     .report-figure figcaption::after {
       display: none !important;
@@ -1944,9 +2187,16 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     .section-eyebrow,
     .essay-meta,
     .note-meta {
-      color: #333 !important;
-      font-size: 9pt !important;
+      color: #000 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 8.75pt !important;
       line-height: 1.35 !important;
+    }
+    .essay-eyebrow,
+    .section-eyebrow {
+      font-weight: 700 !important;
+      letter-spacing: .08em !important;
+      text-transform: uppercase !important;
     }
     .card,
     .feature-card,
@@ -1954,14 +2204,61 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     .publication,
     .contact-card,
     .report-nav-card,
-    .programme-map,
-    .session-index article,
-    .faq-list details,
     .note-card {
-      border: 1pt solid #bbb !important;
+      border: 0.75pt solid #000 !important;
+      border-radius: 0 !important;
       background: transparent !important;
       page-break-inside: avoid;
       break-inside: avoid-page;
+    }
+    .card h3,
+    .feature-card h3 {
+      background: transparent !important;
+    }
+    .programme-map {
+      margin-block-start: 12pt !important;
+      padding: 10pt 0 0 !important;
+      border: 0 !important;
+      border-block-start: 0.75pt solid #000 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+    }
+    .programme-details {
+      margin-block-start: 6pt !important;
+    }
+    .programme-details > summary {
+      color: #000 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 9.5pt !important;
+      font-weight: 700 !important;
+      margin-block-end: 6pt !important;
+    }
+    .session-index {
+      display: grid !important;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: 6pt 9pt !important;
+      margin-block-start: 4pt !important;
+    }
+    .session-index article {
+      padding: 5pt 7pt !important;
+      border: 0.75pt solid #000 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+      page-break-inside: avoid;
+      break-inside: avoid-page;
+    }
+    .session-index h3 {
+      margin: 0 0 2.5pt !important;
+      font-size: 9.25pt !important;
+      line-height: 1.24 !important;
+    }
+    .session-index p,
+    .session-index .session-meta {
+      margin: 0 !important;
+      color: #000 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 8.25pt !important;
+      line-height: 1.32 !important;
     }
     details {
       display: block !important;
@@ -1970,6 +2267,7 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       display: block !important;
       cursor: default !important;
       list-style: none !important;
+      color: #000 !important;
     }
     summary::-webkit-details-marker {
       display: none !important;
@@ -1985,36 +2283,92 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     details:not([open]) > :not(summary) {
       display: block !important;
     }
+    .apple-faq {
+      margin-block-start: 14pt !important;
+      padding-block-start: 10pt !important;
+      border-block-start: 0.75pt solid #000 !important;
+    }
+    .apple-faq h2 {
+      display: block !important;
+      color: #000 !important;
+      font-size: 14pt !important;
+      line-height: 1.2 !important;
+      letter-spacing: 0 !important;
+      margin: 0 0 7pt !important;
+    }
+    .faq-list,
+    .apple-faq .faq-list {
+      display: block !important;
+      margin: 0 !important;
+      border-block-start: 1pt solid #000 !important;
+    }
+    .faq-list details,
+    .apple-faq .faq-list details {
+      border: 0 !important;
+      border-block-end: 0.5pt solid #000 !important;
+      border-radius: 0 !important;
+      background: transparent !important;
+      padding: 5.5pt 0 !important;
+      margin: 0 !important;
+      page-break-inside: avoid;
+      break-inside: avoid-page;
+    }
+    .faq-list summary,
+    .apple-faq .faq-list summary {
+      min-height: 0 !important;
+      padding: 0 0 2.5pt !important;
+      border: 0 !important;
+      color: #000 !important;
+      font-family: Arial, Helvetica, sans-serif !important;
+      font-size: 10pt !important;
+      font-weight: 700 !important;
+      line-height: 1.3 !important;
+      letter-spacing: 0 !important;
+    }
     .faq-list p,
     .apple-faq .faq-list p {
       display: block !important;
       max-inline-size: none !important;
-      padding: 0 0 10pt !important;
+      max-width: none !important;
+      padding: 0 !important;
+      margin: 0 !important;
       color: #000 !important;
+      font-size: 10pt !important;
+      line-height: 1.4 !important;
     }
     .print-source {
       display: grid !important;
-      grid-template-columns: 1fr 1.25in;
-      gap: .2in;
+      grid-template-columns: 1fr 1.15in;
+      gap: .18in;
       align-items: center;
-      margin-block-start: .32in;
-      padding: .18in;
-      border: 1pt solid #999;
+      margin-block-start: 16pt;
+      padding: 10pt 12pt;
+      border: 1pt solid #000;
+      border-inline-start: 3pt solid #000;
       border-radius: 0;
+      background: transparent !important;
+      color: #000 !important;
       page-break-inside: avoid;
       break-inside: avoid-page;
       font-family: Arial, Helvetica, sans-serif !important;
     }
     .print-source p {
-      margin: 0 0 6pt !important;
+      margin: 0 0 4pt !important;
+      color: #000 !important;
       font-family: Arial, Helvetica, sans-serif !important;
-      font-size: 9pt !important;
+      font-size: 8.5pt !important;
       line-height: 1.35 !important;
     }
+    .print-source p:last-child {
+      margin-block-end: 0 !important;
+    }
     .print-source img {
-      inline-size: 1.25in !important;
-      block-size: 1.25in !important;
+      inline-size: 1.15in !important;
+      block-size: 1.15in !important;
+      border: 0 !important;
       justify-self: end;
+      print-color-adjust: exact;
+      -webkit-print-color-adjust: exact;
     }
     .print-source a[href^="http"]::after {
       content: "" !important;
@@ -2036,30 +2390,35 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     /* SSG injected search trigger is styled unlayered below to beat _csp/*.css without !important */
   
     /* Editorial research tables and callouts (Beyond GenAI & Governing Autonomous Finance) */
-    .editorial-callout {
-      margin-block: 1.75rem;
-      padding: 1.25rem 1.4rem;
+    .editorial-callout,
+    .essay-note {
+      margin-block: 1.5rem;
+      padding: 1.1rem 1.3rem;
       border-radius: var(--radius-sm);
       background: var(--surface-soft);
       border: 1px solid var(--line-soft);
       border-inline-start: 4px solid var(--accent);
       color: var(--ink-soft);
     }
-    .editorial-callout p:last-child { margin-block-end: 0; }
-    .editorial-table-wrap {
-      margin-block: 1.75rem;
+    .editorial-callout p:last-child,
+    .essay-note p:last-child { margin-block-end: 0; }
+    .editorial-table-wrap,
+    .essay-table-wrap {
+      margin-block: 1.75rem 1rem;
       overflow-x: auto;
       border: 1px solid var(--line-soft);
       border-radius: var(--radius-sm);
       background: var(--surface);
     }
-    .editorial-table {
+    .editorial-table,
+    .essay-table {
       width: 100%;
       border-collapse: collapse;
       font-size: .92rem;
       line-height: 1.5;
     }
-    .editorial-table caption {
+    .editorial-table caption,
+    .essay-table caption {
       text-align: start;
       padding: .85rem 1rem;
       font-weight: 700;
@@ -2068,19 +2427,31 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       border-block-end: 1px solid var(--line-soft);
     }
     .editorial-table th,
-    .editorial-table td {
+    .editorial-table td,
+    .essay-table th,
+    .essay-table td {
       text-align: start;
       vertical-align: top;
       padding: .75rem 1rem;
       border-block-end: 1px solid var(--line-soft);
       color: var(--ink-soft);
     }
-    .editorial-table th {
+    .editorial-table th,
+    .essay-table th {
       font-weight: 700;
       color: var(--ink);
       background: var(--surface-soft);
     }
-    .editorial-table tr:last-child td { border-block-end: 0; }
+    .editorial-table tr:last-child td,
+    .editorial-table tr:last-child th,
+    .essay-table tr:last-child td,
+    .essay-table tr:last-child th { border-block-end: 0; }
+    .essay-table-source {
+      margin-block: 0 1.5rem;
+      color: var(--ink-muted);
+      font-size: .82rem;
+      line-height: 1.45;
+    }
 
     /* WCAG 2.5.5 AAA target sizing (44x44 CSS px) and system-mode dark parity */
     .brand,
