@@ -113,9 +113,8 @@
       var text = headingEl.textContent.trim().replace(/\s+/g, " ");
       var item = document.createElement("li");
       var link = document.createElement("a");
-      link.href = "#" + targetId;
+      link.href = "#" + encodeURIComponent(targetId);
       link.textContent = text;
-      link.setAttribute("aria-label", tocLabels.jump + text);
       link.addEventListener("click", function () {
         trackEvent("article_toc_click", { target: targetId, label: text });
       });
@@ -299,12 +298,29 @@
       try { return atob(b64 || ""); } catch (e) { return ""; }
     };
 
+    var parseSafeEmail = function (b64) {
+      var raw = decodeAddr(b64).trim();
+      var parts = raw.split("@");
+      if (parts.length !== 2) return null;
+      var local = parts[0];
+      var domain = parts[1];
+      if (!/^[A-Za-z0-9.!#$%&'*+/=?^_`{|}~-]+$/.test(local)) return null;
+      if (!/^[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+$/.test(domain)) return null;
+      var domainLabels = domain.split(".").map(function (seg) {
+        return encodeURIComponent(seg);
+      });
+      return {
+        display: local + "@" + domain,
+        href: "mailto:" + encodeURIComponent(local) + "@" + domainLabels.join(".")
+      };
+    };
+
     if (revealBtn && revealedEl) {
       revealBtn.addEventListener("click", function () {
-        var addr = decodeAddr(form.getAttribute("data-mailto"));
-        if (!addr) return;
-        revealedEl.href = "mailto:" + addr;
-        revealedEl.textContent = addr;
+        var mail = parseSafeEmail(form.getAttribute("data-mailto"));
+        if (!mail) return;
+        revealedEl.href = mail.href;
+        revealedEl.textContent = mail.display;
         revealedEl.hidden = false;
         revealBtn.hidden = true;
       });
@@ -350,6 +366,21 @@
       }
     });
 
+    var sanitizeSameOriginPath = function (raw, fallback) {
+      var candidate = (raw || "").trim();
+      if (!candidate) return fallback;
+      try {
+        var parsed = new URL(candidate, window.location.origin);
+        if (parsed.origin !== window.location.origin) return fallback;
+        var segments = parsed.pathname.split("/").map(function (seg) {
+          return encodeURIComponent(decodeURIComponent(seg));
+        });
+        return segments.join("/") + (parsed.hash ? "#" + encodeURIComponent(parsed.hash.slice(1)) : "");
+      } catch (e) {
+        return fallback;
+      }
+    };
+
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var gotcha = form.querySelector('input[name="_gotcha"]');
@@ -357,7 +388,7 @@
       if (!validate()) return;
 
       var endpoint = (form.getAttribute("action") || "").trim();
-      var redirect = form.getAttribute("data-redirect") || "/thanks/";
+      var redirect = sanitizeSameOriginPath(form.getAttribute("data-redirect"), "/thanks/");
       var useEndpoint = endpoint && /^https?:\/\//.test(endpoint) && endpoint.indexOf("YOUR_FORM_ID") === -1;
 
       if (useEndpoint) {
@@ -371,7 +402,7 @@
           headers: { Accept: "application/json" }
         }).then(function (r) {
           if (r.ok) {
-            window.location.href = redirect;
+            window.location.assign(redirect);
             return null;
           }
           return r.json().catch(function () { return {}; }).then(function (body) {
@@ -405,20 +436,37 @@
         "—",
         "Submitted from " + host
       ].join("\n");
-      var to = decodeAddr(form.getAttribute("data-mailto"));
-      if (!to) { setStatus(fT.mailFail, "error"); return; }
+      var toMail = parseSafeEmail(form.getAttribute("data-mailto"));
+      if (!toMail) { setStatus(fT.mailFail, "error"); return; }
       setStatus(fT.opening);
-      window.location.href = "mailto:" + to + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+      window.location.assign(toMail.href + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body));
     });
   }
 
   // Article sharing, copy-link, and static PDF download toolbar
+  var buildSafePdfPath = function (raw) {
+    var candidate = (raw || "").trim();
+    if (!candidate) return "";
+    try {
+      var parsed = new URL(candidate, window.location.origin);
+      if (parsed.origin !== window.location.origin || !/\.pdf$/i.test(parsed.pathname)) return "";
+      var segments = parsed.pathname.split("/").map(function (seg) {
+        return encodeURIComponent(decodeURIComponent(seg));
+      });
+      return {
+        href: segments.join("/"),
+        filename: segments[segments.length - 1] || "article.pdf"
+      };
+    } catch (e) {
+      return "";
+    }
+  };
   var articleEl = document.querySelector('article[role="article"]');
   var articleHero = document.querySelector(".essay-hero");
   var articleMeta = articleHero && articleHero.querySelector(".essay-meta");
   if (articleHero && articleMeta && !articleHero.querySelector(".article-actions")) {
     var shareUrl = canonicalUrl();
-    var pdfUrl = (articleEl && articleEl.getAttribute("data-pdf-href")) || "";
+    var pdfInfo = buildSafePdfPath(articleEl && articleEl.getAttribute("data-pdf-href"));
     var titleEl = articleHero.querySelector(".essay-title");
     var shareTitle = titleEl ? titleEl.textContent.trim() : document.title;
     var encodedUrl = encodeURIComponent(shareUrl);
@@ -450,6 +498,7 @@
       prompt: "Copy article link",
       print: "Download PDF"
     };
+    actions.setAttribute("role", "group");
     actions.setAttribute("aria-label", actionLabels.group);
 
     var icons = {
@@ -505,16 +554,16 @@
       }
     });
     actions.appendChild(copyButton);
-    if (pdfUrl) {
+    if (pdfInfo) {
       var pdfLink = document.createElement("a");
       pdfLink.className = "article-pdf-link";
-      pdfLink.href = pdfUrl;
-      pdfLink.download = pdfUrl.split("/").pop();
+      pdfLink.href = pdfInfo.href;
+      pdfLink.download = pdfInfo.filename;
       pdfLink.setAttribute("aria-label", actionLabels.print + ": " + shareTitle);
       pdfLink.setAttribute("title", actionLabels.print);
       pdfLink.innerHTML = icons.pdf;
       pdfLink.addEventListener("click", function (event) {
-        trackEvent("article_pdf_download", { url: shareUrl, pdf: pdfUrl });
+        trackEvent("article_pdf_download", { url: shareUrl, pdf: pdfInfo.href });
         if (event.altKey) {
           event.preventDefault();
           openDetailsForPrint();
