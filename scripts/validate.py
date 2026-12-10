@@ -49,6 +49,7 @@ THEMES = (
     "settlement", "workspace", "waveform", "handbook",
     "manual",
     "counsel",
+    "lapis",
 )
 
 REQUIRED_FILES = (
@@ -143,6 +144,7 @@ ANONYMOUS_THEMES = (
     "settlement", "workspace", "waveform", "handbook",
     "manual",
     "counsel",
+    "lapis",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",

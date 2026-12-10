@@ -1,0 +1,76 @@
+{{#extends "base"}}
+{{#block "main"}}
+<div class="page-band">
+  <div class="lu-shell">
+    <nav class="crumbs" aria-label="{{label_crumbs}}">
+      <ol>
+        <li><a href="{{locale_path}}">{{nav_home}}</a></li>
+        <li><span aria-current="page">{{headline}}</span></li>
+      </ol>
+    </nav>
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1 class="doc-h">{{headline}}</h1>
+    <p class="doc-lead">{{lead}}</p>
+  </div>
+</div>
+<div class="lu-shell doc-shell">
+  <nav class="doc-side" aria-label="{{label_docs_nav}}">
+    <p class="side-h">{{label_docs}}</p>
+    <ul class="side-list">
+      {{#if side_1_label}}<li><a href="{{side_1_url}}"{{!side_1_cur}}>{{side_1_label}}</a></li>{{/if}}
+      {{#if side_2_label}}<li><a href="{{side_2_url}}"{{!side_2_cur}}>{{side_2_label}}</a></li>{{/if}}
+      {{#if side_3_label}}<li><a href="{{side_3_url}}"{{!side_3_cur}}>{{side_3_label}}</a></li>{{/if}}
+      {{#if side_4_label}}<li><a href="{{side_4_url}}"{{!side_4_cur}}>{{side_4_label}}</a></li>{{/if}}
+      {{#if side_5_label}}<li><a href="{{side_5_url}}"{{!side_5_cur}}>{{side_5_label}}</a></li>{{/if}}
+      {{#if side_6_label}}<li><a href="{{side_6_url}}"{{!side_6_cur}}>{{side_6_label}}</a></li>{{/if}}
+      {{#if side_7_label}}<li><a href="{{side_7_url}}"{{!side_7_cur}}>{{side_7_label}}</a></li>{{/if}}
+      {{#if side_8_label}}<li><a href="{{side_8_url}}"{{!side_8_cur}}>{{side_8_label}}</a></li>{{/if}}
+      {{#if side_9_label}}<li><a href="{{side_9_url}}"{{!side_9_cur}}>{{side_9_label}}</a></li>{{/if}}
+      {{#if side_10_label}}<li><a href="{{side_10_url}}"{{!side_10_cur}}>{{side_10_label}}</a></li>{{/if}}
+      {{#if side_11_label}}<li><a href="{{side_11_url}}"{{!side_11_cur}}>{{side_11_label}}</a></li>{{/if}}
+      {{#if side_12_label}}<li><a href="{{side_12_url}}"{{!side_12_cur}}>{{side_12_label}}</a></li>{{/if}}
+      {{#if side_13_label}}<li><a href="{{side_13_url}}"{{!side_13_cur}}>{{side_13_label}}</a></li>{{/if}}
+      {{#if side_14_label}}<li><a href="{{side_14_url}}"{{!side_14_cur}}>{{side_14_label}}</a></li>{{/if}}
+      {{#if side_15_label}}<li><a href="{{side_15_url}}"{{!side_15_cur}}>{{side_15_label}}</a></li>{{/if}}
+      {{#if side_16_label}}<li><a href="{{side_16_url}}"{{!side_16_cur}}>{{side_16_label}}</a></li>{{/if}}
+      {{#if side_17_label}}<li><a href="{{side_17_url}}"{{!side_17_cur}}>{{side_17_label}}</a></li>{{/if}}
+      {{#if side_18_label}}<li><a href="{{side_18_url}}"{{!side_18_cur}}>{{side_18_label}}</a></li>{{/if}}
+      {{#if side_19_label}}<li><a href="{{side_19_url}}"{{!side_19_cur}}>{{side_19_label}}</a></li>{{/if}}
+      {{#if side_20_label}}<li><a href="{{side_20_url}}"{{!side_20_cur}}>{{side_20_label}}</a></li>{{/if}}
+    </ul>
+  </nav>
+
+  <article class="doc-main">
+
+    {{#if label_copy_md}}<div class="doc-actions-bar">
+      <button type="button" class="btn-copy-md" id="btn-copy-page-md" data-label-copied="{{label_copied}}" title="{{label_copy_md_title}}"><span aria-hidden="true">📋</span> {{label_copy_md}}</button>
+      {{#if llms_url}}<a class="doc-agent-link" href="{{llms_url}}" title="{{label_llms_title}}">llms.txt</a>{{/if}}
+    </div>{{/if}}
+
+    <div class="prose">
+      {{!content}}
+    </div>
+
+    <nav class="pager" aria-label="{{label_pager}}">
+      {{#if prev_href}}<a class="pager-link pager-prev" href="{{prev_href}}">
+        <span class="pager-dir">{{label_prev}}</span>
+        <span class="pager-name">{{prev_label}}</span>
+      </a>{{/if}}
+      {{#if next_href}}<a class="pager-link pager-next" href="{{next_href}}">
+        <span class="pager-dir">{{label_next}}</span>
+        <span class="pager-name">{{next_label}}</span>
+      </a>{{/if}}
+    </nav>
+  </article>
+
+  {{#if toc_1}}<aside class="doc-toc" aria-labelledby="toc-h">
+    <h2 class="side-h" id="toc-h">{{label_toc}}</h2>
+    <ul class="toc-list">
+      <li><a href="#{{toc_1_id}}">{{toc_1}}</a></li>
+      {{#if toc_2}}<li><a href="#{{toc_2_id}}">{{toc_2}}</a></li>{{/if}}
+      {{#if toc_3}}<li><a href="#{{toc_3_id}}">{{toc_3}}</a></li>{{/if}}
+      {{#if toc_4}}<li><a href="#{{toc_4_id}}">{{toc_4}}</a></li>{{/if}}
+    </ul>
+  </aside>{{/if}}
+</div>
+{{/block}}
