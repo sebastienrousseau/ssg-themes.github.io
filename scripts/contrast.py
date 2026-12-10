@@ -147,6 +147,8 @@ THEMES = (
     "scaffold", "almanac", "document", "keyless", "arena", "assistant",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
+    "counsel",
+    "lapis",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
@@ -199,6 +201,22 @@ VOXT_MODES = (("dark", ":root"), ("light", '[data-theme="light"]'))
 # voxt was checked under its own vocabulary rather than exempted — so these
 # are held to the same thresholds as the shared pairs.
 EXTRA_PAIRS = {
+    # lapis: the home banner, page bands and install terminal are navy in
+    # both schemes, so their inks are held against --hero-bg and the
+    # terminal's raised --hero-surface in every mode.
+    "lapis": [
+        ("--hero-ink", "--hero-bg", AAA_TEXT, "banner heading on navy"),
+        ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "banner lead on navy"),
+        ("--hero-accent", "--hero-bg", AAA_TEXT, "banner eyebrow and links on navy"),
+        ("--hero-accent", "--hero-bg", UI_NONTEXT, "banner focus ring against navy"),
+        ("--hero-line", "--hero-bg", UI_NONTEXT, "outline button border on navy"),
+        ("--hero-button-ink", "--hero-button-bg", AAA_TEXT, "banner primary button label"),
+        ("--hero-button-bg", "--hero-bg", UI_NONTEXT, "banner primary button against navy"),
+        ("--hero-ink", "--hero-surface", AAA_TEXT, "terminal command on raised navy"),
+        ("--hero-ink-soft", "--hero-surface", AAA_TEXT, "terminal tab label on raised navy"),
+        ("--hero-accent", "--hero-surface", AAA_TEXT, "selected terminal tab on raised navy"),
+        ("--hero-line", "--hero-surface", UI_NONTEXT, "terminal border against raised navy"),
+    ],
     # Control Centre's severity palette. Each level has a solid colour for
     # dots, ring arcs, flows and pill borders (non-text, 3:1 against every
     # surface it is drawn on) and a tint-and-ink pair for the pill label

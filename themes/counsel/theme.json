@@ -1,0 +1,18 @@
+{
+  "name": "counsel",
+  "title": "Counsel",
+  "display_name": "Counsel",
+  "category": "Portfolio",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "1.0.0",
+  "description": "Executive advisory and research portfolio theme: translucent sticky masthead, split portrait hero, alternating full-bleed practice and timeline bands, long-form research notes with share and print-QR chrome, and a progressive contact intake form, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/counsel/",
+  "min_ssg_version": "0.0.67",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png"
+}

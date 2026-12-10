@@ -64,6 +64,8 @@ help:
 	@echo "  make build-waveform   Build the Waveform theme"
 	@echo "  make build-handbook   Build the Handbook theme"
 	@echo "  make build-manual     Build the Manual theme"
+	@echo "  make build-counsel    Build the Counsel theme"
+	@echo "  make build-lapis      Build the Lapis theme"
 	@echo "  make build-voxt       Build the Voxt theme"
 	@echo "  make build-settlement Build the Settlement theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
@@ -144,7 +146,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-assistant build-settlement build-workspace build-waveform build-handbook build-manual
+.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-assistant build-settlement build-workspace build-waveform build-handbook build-manual build-counsel build-lapis
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -241,6 +243,12 @@ build-handbook:
 
 build-manual:
 	@bash scripts/build.sh manual
+
+build-counsel:
+	@bash scripts/build.sh counsel
+
+build-lapis:
+	@bash scripts/build.sh lapis
 
 build-relay:
 	@bash scripts/build.sh relay

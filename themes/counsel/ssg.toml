@@ -1,0 +1,28 @@
+# Sample configuration for the Counsel theme.
+site_name = "Alex Rivera"
+site_title = "Alex Rivera — Governance, Risk & Research Advisory"
+site_description = "Independent executive advisory, applied research notes, and speaking on model governance, financial controls, and institutional resilience."
+base_url = "https://example.com"
+language = "en-GB"
+
+no_taxonomy_pages = true
+
+content_dir = "themes/counsel/content"
+template_dir = "themes/counsel/_layouts"
+output_dir = "public/counsel"
+static_dir = "themes/counsel/assets"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

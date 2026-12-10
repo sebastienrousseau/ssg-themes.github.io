@@ -183,6 +183,22 @@ step by 0.0.1 per release. The full notes for each release live in
   links, sidebar, images and copyright holder are front matter. Light,
   dark and Display P3 tokens gated at AAA; the sample is a generic
   laptop-installation guide at example.com, MIT like the layouts.
+- Counsel: an executive advisory, studio and research-note portfolio,
+  from the production layouts of a live advisory and research
+  publication. A translucent sticky top bar, a split portrait hero,
+  alternating full-bleed practice and timeline sections, long-form
+  research notes with share actions and a print QR citation box, and a
+  progressive contact intake form with email-reveal fallback, in
+  English and French. The layouts are anonymous: every brand string,
+  monogram, portrait path, social link and copyright holder comes from
+  front matter. Light, dark and Display P3 tokens gated at AAA.
+- Lapis: library documentation in Luminous Blue, the WGSN x Coloro
+  Colour of the Year 2027 (Coloro 125-28-38, read as #13427c). It keeps
+  the Document theme's layouts and front matter, so a Document site
+  moves to it with a theme sync, and gives them a new face: centred
+  links and a call-to-action pill, a navy home banner with artwork,
+  code tabs drawn as a terminal window, and navy bands over every page.
+  The navy grounds carry their own tokens, held at AAA in both schemes.
 
 ### Changed
 
@@ -214,6 +230,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- Document: the copy-as-Markdown button's hover state drew the accent
+  on `--line`, under 2:1 in both schemes. It now uses `--surface-soft`,
+  above 8:1.
 - The Vault gallery card, in English and French, closes its
   `<article>`; the Remit card had been nested inside it.
 - Enclave and Journal: the API guide moves from /documentation/ to

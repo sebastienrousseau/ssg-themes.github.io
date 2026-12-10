@@ -5,7 +5,7 @@
   "description": "Cross-viewport layout audit for the SSG themes",
   "devDependencies": {
     "@axe-core/playwright": "4.14.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "axe-core": "4.14.1",
     "pngjs": "7.0.0"
   }

@@ -1,0 +1,36 @@
+{{#extends "base"}}
+{{#block "main"}}
+<article class="reader-content" role="article"{{#if has_pdf}} data-pdf-href="{{site_path}}assets/pdfs/{{pdf_stem}}.pdf"{{/if}}>
+  <section class="essay-hero">
+    <div class="container">
+      <span class="essay-eyebrow">{{eyebrow}}</span>
+      <h1 class="essay-title">{{headline}}</h1>
+      <p class="essay-dek">{{lead}}</p>
+      <p class="essay-meta">
+        <span><strong>{{label_by}} <a href="{{locale_path}}">{{author}}</a></strong></span>
+        <span aria-hidden="true" class="dot"></span>
+        <span>{{reading_time}}</span>
+        <span aria-hidden="true" class="dot"></span>
+        <time datetime="{{date}}">{{date_human}}</time>
+      </p>
+    </div>
+  </section>
+  <section class="essay-body">
+    <div class="container">
+      {{!content}}
+      {{#if pdf_stem}}
+      <aside class="print-source" aria-label="Print source">
+        <div>
+          <p class="print-source-label">{{label_print_digital}}</p>
+          <p><strong>{{headline}}</strong></p>
+          <p>{{author}} · {{date_human}}</p>
+          <p class="print-source-url"><a href="{{permalink}}">{{permalink}}</a></p>
+          <p>{{label_print_scan}}</p>
+        </div>
+        <img src="{{site_path}}assets/qr/{{pdf_stem}}.svg" width="180" height="180" alt="QR code for {{permalink}}" />
+      </aside>
+      {{/if}}
+    </div>
+  </section>
+</article>
+{{/block}}

@@ -1,0 +1,16 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="err-hero" aria-labelledby="err-heading">
+  <div class="err-inner">
+    <p class="err-code" aria-hidden="true">404</p>
+    <p class="err-eyebrow">{{eyebrow}}</p>
+    <h1 id="err-heading" class="err-heading">{{headline}}</h1>
+    <p class="err-sub">{{lead}}</p>
+    <div class="err-actions">
+      <a class="btn-primary" href="{{locale_path}}">{{nf_cta}}</a>
+      <a class="btn-secondary" href="{{locale_path}}{{slug_notes}}">{{label_notes}}</a>
+    </div>
+    {{!content}}
+  </div>
+</section>
+{{/block}}

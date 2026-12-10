@@ -1,0 +1,14 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="thanks-hero" aria-labelledby="thanks-heading">
+  <div class="thanks-inner">
+    <div class="thanks-check" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>
+    </div>
+    <p class="thanks-eyebrow">{{eyebrow}}</p>
+    <h1 id="thanks-heading" class="thanks-heading">{{headline}}</h1>
+    <p class="thanks-sub">{{lead}}</p>
+    {{!content}}
+  </div>
+</section>
+{{/block}}

@@ -1,0 +1,83 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="page-hero" aria-labelledby="page-heading">
+  <div class="container narrow">
+    <p class="section-eyebrow">{{eyebrow}}</p>
+    <h1 id="page-heading">{{headline}}</h1>
+    <p>{{lead}}</p>
+  </div>
+</section>
+{{!content}}
+<section class="contact-card-section" aria-labelledby="intake-heading">
+  <div class="container narrow">
+    <p class="section-eyebrow">{{form_eyebrow}}</p>
+    <h2 id="intake-heading">{{form_heading}}</h2>
+    <p>{{form_intro}}</p>
+
+    <form class="intake-form" id="intakeForm" action="{{form_action}}" method="POST" data-redirect="{{locale_path}}{{slug_thanks}}" data-mailto="{{form_mailto_b64}}" novalidate>
+      <input type="hidden" name="_next" value="{{site_url}}{{locale_root}}{{slug_thanks}}" />
+      <input type="hidden" name="_subject" value="{{form_subject}}" />
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" aria-label="{{form_honeypot}}" class="honeypot" />
+
+      <div class="field-row">
+        <div class="field">
+          <label for="intake-name">{{form_name}} <span class="required-mark" aria-hidden="true">{{form_required}}</span></label>
+          <input id="intake-name" name="name" type="text" autocomplete="name" placeholder="{{form_name_ph}}" required aria-required="true" />
+        </div>
+        <div class="field">
+          <label for="intake-org">{{form_org}}</label>
+          <input id="intake-org" name="organisation" type="text" autocomplete="organization" placeholder="{{form_org_ph}}" />
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="intake-email">{{form_email}} <span class="required-mark" aria-hidden="true">{{form_required}}</span></label>
+        <input id="intake-email" name="email" type="email" autocomplete="email" placeholder="{{form_email_ph}}" required aria-required="true" />
+      </div>
+
+      <div class="field-row">
+        <div class="field">
+          <label for="intake-purpose">{{form_purpose}} <span class="required-mark" aria-hidden="true">{{form_required}}</span></label>
+          <select id="intake-purpose" name="purpose" required aria-required="true">
+            <option value="" selected hidden>{{form_purpose_ph}}</option>
+            <option value="Speaking">{{form_purpose_speaking}}</option>
+            <option value="Advisory">{{form_purpose_advisory}}</option>
+            <option value="Academic">{{form_purpose_academic}}</option>
+            <option value="Press">{{form_purpose_press}}</option>
+            <option value="Other">{{form_purpose_other}}</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="intake-timeline">{{form_timeline}}</label>
+          <select id="intake-timeline" name="timeline">
+            <option value="" selected>{{form_timeline_ph}}</option>
+            <option value="This quarter">{{form_tl_q1}}</option>
+            <option value="Next quarter">{{form_tl_q2}}</option>
+            <option value="Within 6 months">{{form_tl_6m}}</option>
+            <option value="Exploratory">{{form_tl_open}}</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="intake-message">{{form_message}} <span class="required-mark" aria-hidden="true">{{form_required}}</span></label>
+        <p class="field-hint" id="intake-message-hint">{{form_message_hint}}</p>
+        <textarea id="intake-message" name="message" rows="5" placeholder="{{form_message_ph}}" required aria-required="true" aria-describedby="intake-message-hint"></textarea>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn-primary">{{form_submit}}</button>
+        {{#if social_url}}<a class="btn-secondary" href="{{social_url}}" target="_blank" rel="noopener noreferrer">{{form_linkedin}}</a>{{/if}}
+      </div>
+
+      <p class="form-status" id="intakeStatus" role="status" aria-live="polite" hidden></p>
+
+      <p class="form-fallback">
+        <span>{{form_fallback}}</span>
+        <button type="button" class="email-reveal" id="emailReveal">{{form_reveal}}</button>
+        <a class="email-revealed" id="emailRevealed" href="#" hidden>{{form_email}}</a>
+      </p>
+    </form>
+  </div>
+</section>
+{{/block}}

@@ -1580,7 +1580,9 @@ h1 {
   transition: all 0.15s ease;
 }
 .btn-copy-md:hover {
-  background: var(--line);
+  /* --line under --accent fell below 2:1; the soft surface keeps the
+   * label above 8:1 in both schemes. */
+  background: var(--surface-soft);
   color: var(--accent);
 }
 .doc-agent-link {

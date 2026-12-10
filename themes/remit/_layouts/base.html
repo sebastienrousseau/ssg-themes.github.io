@@ -78,6 +78,7 @@
     <!-- The interface face is needed for the first text painted, so it is
          fetched in parallel with the stylesheet rather than after it. Only the
          latin subset is preloaded; latin-ext is fetched on demand. -->
+    <link rel="preconnect" href="https://cloudcdn.pro" />
     <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="{{site_path}}styles.css" />
     <link rel="stylesheet" href="{{site_path}}remit-prism.css" />

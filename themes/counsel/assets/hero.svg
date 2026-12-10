@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Advisory portrait illustration">
+  <rect width="512" height="512" rx="36" fill="#e8f1fd"/>
+  <circle cx="256" cy="196" r="84" fill="#00458f" opacity="0.16"/>
+  <circle cx="256" cy="196" r="64" fill="#00458f"/>
+  <path d="M128 430c18-74 68-114 128-114s110 40 128 114" fill="#1d1d1f"/>
+</svg>
