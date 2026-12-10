@@ -223,6 +223,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
+- Document: the copy-as-Markdown button's hover state drew the accent
+  on `--line`, under 2:1 in both schemes. It now uses `--surface-soft`,
+  above 8:1.
 - The Vault gallery card, in English and French, closes its
   `<article>`; the Remit card had been nested inside it.
 - Enclave and Journal: the API guide moves from /documentation/ to
