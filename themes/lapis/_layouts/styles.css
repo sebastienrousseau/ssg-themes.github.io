@@ -319,14 +319,20 @@ a:hover { color: var(--accent-hover); }
   padding: clamp(4rem, 10vw, 7.5rem) 0 clamp(3.5rem, 8vw, 6rem);
 }
 .hero-art {
+  /* Drawn at its own aspect ratio, never cropped: stretched to the full
+   * banner height it kept under 60% of its frame at 1440px. Centred on
+   * the banner, with every edge but the right one faded into it. */
   position: absolute;
-  inset-block: 0;
+  inset-block-start: 50%;
   inset-inline-end: 0;
   z-index: -1;
   width: 56%;
-  height: 100%;
-  object-fit: cover;
-  mask-image: linear-gradient(to right, transparent 0%, black 45%);
+  height: auto;
+  transform: translateY(-50%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 45%), linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+  -webkit-mask-composite: source-in;
+  mask-image: linear-gradient(to right, transparent 0%, black 45%), linear-gradient(to bottom, transparent 0%, black 18%, black 82%, transparent 100%);
+  mask-composite: intersect;
 }
 @media (max-width: 64rem) {
   .hero-art { display: none; }
