@@ -7,7 +7,11 @@ All notable changes to this project are recorded here. The format follows
 step by 0.0.1 per release. The full notes for each release live in
 [`releases/`](releases/).
 
-## [0.0.9] - Unreleased
+## [0.0.5] - Unreleased
+
+Everything since 0.0.4. Iterations numbered 0.0.5 to 0.0.13 were
+merged into `main` but never tagged, so they ship together here. See
+[releases/v0.0.5.md](releases/v0.0.5.md).
 
 ### Added
 
@@ -200,6 +204,28 @@ step by 0.0.1 per release. The full notes for each release live in
   code tabs drawn as a terminal window, and navy bands over every page.
   The navy grounds carry their own tokens, held at AAA in both schemes.
 
+- sebastienrousseau: design system v3 (spacing, rhythm, radii, surfaces,
+  shadows, motion) and Inter on the first view (preloaded, `swap` over
+  the metric-matched fallback, Inter 4.1 variable with `opsz`).
+- sebastienrousseau: a seven-section home with one primary action, a
+  "Work with me" nav item, a footer Contact column, Media kit and
+  Changelog links, and a search box on the 404 page.
+
+- `make test`: unit tests for the scripts that rewrite built HTML, run first
+  in `make check` and in CI.
+- `scripts/resolve-ssg.sh`: one place that finds the `ssg` binary and fails
+  when it differs from `.github/ssg-version`.
+- A category filter on the gallery: one toggle button per category, with
+  counts taken from the tiles. Without JavaScript every theme still shows.
+- Every theme demo carries a fixed "All N themes" link back to the
+  gallery, in English or French, with N counted from `themes/*/theme.toml`.
+  The downloadable theme sources do not include it. Its CSS ships as its
+  own fingerprinted stylesheet; the generator's bundles are not modified.
+- `make check-sri`: every local `integrity` hash in the built site is
+  recomputed from the file it pins.
+- `make check-a11y-report`: the CI step that asserts each theme's
+  generated accessibility report is clean now also runs in `make check`.
+
 ### Changed
 
 - Every brand-named theme is renamed and made anonymous: its name says
@@ -227,6 +253,27 @@ step by 0.0.1 per release. The full notes for each release live in
   actions 4.39.5, actions/setup-node 7.2.0, and @playwright/test 1.65.1,
   axe-core 4.14.1 and @axe-core/playwright 4.14.1 in `tests/responsive`
   (Dependabot #60, #61, #62, #65 and #67).
+
+- sebastienrousseau: the footer newsletter form, which put the reader's
+  address in the URL, is a link to the newsletter; the contact form
+  names its processors, redirects to `/thanks/` and pre-fills only the
+  subject; the live clock moves from the home hero to Contact.
+
+- The sebastienrousseau theme takes the site's column layouts and type scale.
+- The sebastienrousseau theme takes the site's design system v2: the
+  shell stylesheet in `@layer legacy`, with `design-system.css` after it
+  as the one source of the type scale.
+- The generator pin moves to ssg 0.0.72.
+- Every GitHub Action is pinned to a full commit SHA. Checkouts no longer
+  keep the token, jobs have timeouts, and a deploy on `main` is never
+  cancelled midway.
+- The Pages artifact is uploaded straight after the build, before any
+  npm-installed test tool runs.
+- Dependabot groups its updates per ecosystem and may open up to ten PRs.
+- `ssg-version.yml` opens its bump PR against the open release branch
+  rather than `main`.
+
+- ssg, GitHub Actions, Playwright and axe-core dependencies bumped.
 
 ### Fixed
 
@@ -318,61 +365,6 @@ step by 0.0.1 per release. The full notes for each release live in
   photo's lower edge ran through the wrapped eyebrow; the text sat on
   the solid card, but axe reported it as partly obscured.
 
-## [0.0.8] - Unreleased
-
-### Added
-
-- sebastienrousseau: design system v3 (spacing, rhythm, radii, surfaces,
-  shadows, motion) and Inter on the first view (preloaded, `swap` over
-  the metric-matched fallback, Inter 4.1 variable with `opsz`).
-- sebastienrousseau: a seven-section home with one primary action, a
-  "Work with me" nav item, a footer Contact column, Media kit and
-  Changelog links, and a search box on the 404 page.
-
-### Changed
-
-- sebastienrousseau: the footer newsletter form, which put the reader's
-  address in the URL, is a link to the newsletter; the contact form
-  names its processors, redirects to `/thanks/` and pre-fills only the
-  subject; the live clock moves from the home hero to Contact.
-
-## [0.0.7] - Unreleased
-
-### Added
-
-- `make test`: unit tests for the scripts that rewrite built HTML, run first
-  in `make check` and in CI.
-- `scripts/resolve-ssg.sh`: one place that finds the `ssg` binary and fails
-  when it differs from `.github/ssg-version`.
-- A category filter on the gallery: one toggle button per category, with
-  counts taken from the tiles. Without JavaScript every theme still shows.
-- Every theme demo carries a fixed "All N themes" link back to the
-  gallery, in English or French, with N counted from `themes/*/theme.toml`.
-  The downloadable theme sources do not include it. Its CSS ships as its
-  own fingerprinted stylesheet; the generator's bundles are not modified.
-- `make check-sri`: every local `integrity` hash in the built site is
-  recomputed from the file it pins.
-- `make check-a11y-report`: the CI step that asserts each theme's
-  generated accessibility report is clean now also runs in `make check`.
-
-### Changed
-
-- The sebastienrousseau theme takes the site's column layouts and type scale.
-- The sebastienrousseau theme takes the site's design system v2: the
-  shell stylesheet in `@layer legacy`, with `design-system.css` after it
-  as the one source of the type scale.
-- The generator pin moves to ssg 0.0.72.
-- Every GitHub Action is pinned to a full commit SHA. Checkouts no longer
-  keep the token, jobs have timeouts, and a deploy on `main` is never
-  cancelled midway.
-- The Pages artifact is uploaded straight after the build, before any
-  npm-installed test tool runs.
-- Dependabot groups its updates per ecosystem and may open up to ten PRs.
-- `ssg-version.yml` opens its bump PR against the open release branch
-  rather than `main`.
-
-### Fixed
-
 - Brand links, copy buttons and search triggers in 18 themes now have an
   accessible name that contains their visible text (WCAG 2.5.3), which axe
   4.14 reports and which had turned `main` red.
@@ -413,17 +405,6 @@ step by 0.0.1 per release. The full notes for each release live in
   across lines fragment by fragment, so the words beside it no longer
   count as covering it; a self-test proves both directions.
 
-## [0.0.6] - 2026-11-01
-
-### Changed
-
-- ssg, GitHub Actions, Playwright and axe-core dependencies bumped. See
-  [releases/v0.0.6.md](releases/v0.0.6.md).
-
-## [0.0.5] - 2026-11-01
-
-See [releases/v0.0.5.md](releases/v0.0.5.md).
-
 ## [0.0.4] - 2026-09-27
 
 See [releases/v0.0.4.md](releases/v0.0.4.md).
@@ -440,10 +421,6 @@ See [releases/v0.0.2.md](releases/v0.0.2.md).
 
 See [releases/v0.0.1.md](releases/v0.0.1.md).
 
-[0.0.9]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.8...feat/v0.0.9
-[0.0.8]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.7...v0.0.8
-[0.0.7]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.6...feat/v0.0.7
-[0.0.6]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.5...v0.0.6
 [0.0.5]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.4...v0.0.5
 [0.0.4]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.3...v0.0.4
 [0.0.3]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.2...v0.0.3
