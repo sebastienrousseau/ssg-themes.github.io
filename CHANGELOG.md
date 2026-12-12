@@ -7,7 +7,26 @@ All notable changes to this project are recorded here. The format follows
 step by 0.0.1 per release. The full notes for each release live in
 [`releases/`](releases/).
 
-## [0.0.5] - Unreleased
+## [0.0.6] - Unreleased
+
+### Fixed
+
+- Scaffold: the stylesheet passes Stylelint's standard rules, which
+  Codacy reports on every site built from the theme. Rules with several
+  declarations on one line are written one per line, blank lines and
+  colour and media notation follow the standard, and nine rules move so
+  no selector follows a more specific one for the same element. The
+  font stack names `system-ui` in place of `BlinkMacSystemFont`, its
+  older alias in Chrome; Firefox, which ignored the alias, now uses the
+  system font too. Computed styles in Chrome match the previous build
+  on all 14 pages at 400 and 1280 px in light, dark and forced modes,
+  hover states included.
+- Scaffold: `main.js` loads as a module (`type="module"`), which is
+  deferred and strict by definition, so it no longer carries a
+  `'use strict'` that Biome reports as redundant. The colour toggle,
+  navigation drawer and search button behave as before on every page.
+
+## [0.0.5] - 2026-12-12
 
 Everything since 0.0.4. Iterations numbered 0.0.5 to 0.0.13 were
 merged into `main` but never tagged, so they ship together here. See
@@ -421,6 +440,7 @@ See [releases/v0.0.2.md](releases/v0.0.2.md).
 
 See [releases/v0.0.1.md](releases/v0.0.1.md).
 
+[0.0.6]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.5...feat/v0.0.6
 [0.0.5]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.4...v0.0.5
 [0.0.4]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.3...v0.0.4
 [0.0.3]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.2...v0.0.3

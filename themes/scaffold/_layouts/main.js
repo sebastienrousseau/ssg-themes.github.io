@@ -5,8 +5,7 @@
  * fetches off-origin.
  */
 
-/* jshint browser: true, esversion: 11 */
-'use strict';
+/* jshint browser: true, esversion: 11, module: true */
 
 (() => {
   const root = document.documentElement;
