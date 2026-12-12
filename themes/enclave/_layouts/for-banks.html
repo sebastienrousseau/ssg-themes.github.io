@@ -45,6 +45,10 @@
     </figure>
   </div>
 </section>
+{{#if photo}}<picture>
+  <source type="image/avif" srcset="{{photo}}-wide-768.avif 768w, {{photo}}-wide-1280.avif 1280w, {{photo}}-wide-1920.avif 1920w" sizes="(min-width: 48rem) 760px, calc(100vw - 2rem)" />
+  <img class="page-photo" src="{{photo}}-wide-1280.webp" srcset="{{photo}}-wide-768.webp 768w, {{photo}}-wide-1280.webp 1280w, {{photo}}-wide-1920.webp 1920w" sizes="(min-width: 48rem) 760px, calc(100vw - 2rem)" width="1280" height="640" alt="{{photo_alt}}" loading="lazy" decoding="async" />
+</picture>{{/if}}
 
 <section class="section" id="evidence" aria-labelledby="evidence-heading">
   <div class="container">
