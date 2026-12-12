@@ -9,7 +9,23 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ## [0.0.6] - Unreleased
 
+### Added
+
+- Enclave: the layouts now match the kyberlib.com site. The home page
+  reads as a product page with optional highlights, how-it-works,
+  why-now, pillars and research sections; `for-banks.html` and
+  `why.html` are new optional layouts; and Security, Benchmarks, FAQ
+  and For banks can each open a menu panel. Every new section and panel
+  renders only when its front matter keys are set, so a site without
+  them keeps the previous plain links. The keys are listed in
+  `themes/enclave/README.md`.
+
 ### Fixed
+
+- Enclave: the menu collapses into the drawer below 75rem instead of
+  64rem, so the French menu no longer overflows at 1,024px, and the
+  contact fields and home page detail stack no longer overflow at
+  320px.
 
 - Scaffold: the stylesheet passes Stylelint's standard rules, which
   Codacy reports on every site built from the theme. Rules with several

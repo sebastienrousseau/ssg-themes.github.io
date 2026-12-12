@@ -1,0 +1,147 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!--
+  The Why page tells one story in order: the risk, the deadlines, what
+  the project does, whether it is safe, who is behind it, further reading
+  and the next step. Photographs sit beside the text, never under it, so
+  every colour pair stays measurable. Every word comes from the page
+  front matter or its Markdown body.
+-->
+<section class="hero-banner theme-dark" id="overview" aria-labelledby="hero-heading">
+  <div class="container hero-banner-inner">
+    {{#if breadcrumb_name}}<nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="{{site_path}}">Home</a></li><li aria-current="page">{{breadcrumb_name}}</li></ol>
+    </nav>{{/if}}
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1 id="hero-heading">{{headline}}</h1>
+    <p class="lead hero-lead">{{lead}}</p>
+    <div class="cta-row cta-centred">
+      <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
+      <a class="btn btn-secondary" href="{{site_path}}for-banks/">See the evidence</a>
+    </div>
+  </div>
+  {{#if photo}}<picture>
+    <source type="image/avif" srcset="{{photo}}-wide-768.avif 768w, {{photo}}-wide-1280.avif 1280w, {{photo}}-wide-1920.avif 1920w" sizes="(min-width: 90rem) 1440px, 100vw" />
+    <img class="hero-banner-photo" src="{{photo}}-wide-1280.webp" srcset="{{photo}}-wide-768.webp 768w, {{photo}}-wide-1280.webp 1280w, {{photo}}-wide-1920.webp 1920w" sizes="(min-width: 90rem) 1440px, 100vw" width="1920" height="960" alt="{{photo_alt}}" fetchpriority="high" decoding="async" />
+  </picture>{{/if}}
+</section>
+
+<section class="why-stats theme-dark" aria-label="{{brand_name}} at a glance">
+  <dl class="container why-stats-grid">
+    <div class="why-stat"><dt>{{stat_1_label}}</dt><dd>{{stat_1_value}}</dd></div>
+    <div class="why-stat"><dt>{{stat_2_label}}</dt><dd>{{stat_2_value}}</dd></div>
+    <div class="why-stat"><dt>{{stat_3_label}}</dt><dd>{{stat_3_value}}</dd></div>
+    <div class="why-stat"><dt>{{stat_4_label}}</dt><dd>{{stat_4_value}}</dd></div>
+  </dl>
+</section>
+
+<section class="section" id="the-risk" aria-labelledby="row-1-heading">
+  <div class="container story-row" data-reveal>
+    <picture>
+      <source type="image/avif" srcset="{{row_1_photo}}-card-480.avif 480w, {{row_1_photo}}-card-960.avif 960w" sizes="(min-width: 64rem) 36rem, 100vw" />
+      <img class="story-photo" src="{{row_1_photo}}-card-960.webp" srcset="{{row_1_photo}}-card-480.webp 480w, {{row_1_photo}}-card-960.webp 960w" sizes="(min-width: 64rem) 36rem, 100vw" width="960" height="640" alt="{{row_1_alt}}" loading="lazy" decoding="async" />
+    </picture>
+    <div class="story-copy">
+      <p class="eyebrow">{{row_1_eyebrow}}</p>
+      <h2 id="row-1-heading">{{row_1_heading}}</h2>
+      {{!row_1_body}}
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="why-now" aria-labelledby="row-2-heading">
+  <div class="container story-row story-row-flip" data-reveal>
+    <picture>
+      <source type="image/avif" srcset="{{row_2_photo}}-card-480.avif 480w, {{row_2_photo}}-card-960.avif 960w" sizes="(min-width: 64rem) 36rem, 100vw" />
+      <img class="story-photo" src="{{row_2_photo}}-card-960.webp" srcset="{{row_2_photo}}-card-480.webp 480w, {{row_2_photo}}-card-960.webp 960w" sizes="(min-width: 64rem) 36rem, 100vw" width="960" height="640" alt="{{row_2_alt}}" loading="lazy" decoding="async" />
+    </picture>
+    <div class="story-copy">
+      <p class="eyebrow">{{row_2_eyebrow}}</p>
+      <h2 id="row-2-heading">{{row_2_heading}}</h2>
+      {{!row_2_body}}
+    </div>
+  </div>
+</section>
+
+<section class="section" id="what-it-does" aria-labelledby="row-3-heading">
+  <div class="container story-row" data-reveal>
+    <picture>
+      <source type="image/avif" srcset="{{row_3_photo}}-wide-768.avif 768w, {{row_3_photo}}-wide-1280.avif 1280w" sizes="(min-width: 64rem) 36rem, 100vw" />
+      <img class="story-photo" src="{{row_3_photo}}-wide-1280.webp" srcset="{{row_3_photo}}-wide-768.webp 768w, {{row_3_photo}}-wide-1280.webp 1280w" sizes="(min-width: 64rem) 36rem, 100vw" width="1280" height="640" alt="{{row_3_alt}}" loading="lazy" decoding="async" />
+    </picture>
+    <div class="story-copy">
+      <p class="eyebrow">{{row_3_eyebrow}}</p>
+      <h2 id="row-3-heading">{{row_3_heading}}</h2>
+      {{!row_3_body}}
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="is-it-safe" aria-labelledby="safe-heading">
+  <div class="container">
+    <div class="section-head section-head-centred">
+      <p class="eyebrow">{{safe_eyebrow}}</p>
+      <h2 id="safe-heading">{{safe_heading}}</h2>
+      <p class="lead">{{safe_lead}}</p>
+    </div>
+  </div>
+  <div class="container page-column">
+    <article class="prose content-body">{{!content}}</article>
+  </div>
+</section>
+
+<section class="section theme-dark why-people" id="who-is-behind-it" aria-labelledby="people-heading">
+  <div class="container story-row" data-reveal>
+    <figure class="story-figure">
+      <picture>
+        <source type="image/avif" srcset="{{people_photo}}-card-480.avif 480w, {{people_photo}}-card-960.avif 960w" sizes="(min-width: 64rem) 36rem, 100vw" />
+        <img class="story-photo" src="{{people_photo}}-card-960.webp" srcset="{{people_photo}}-card-480.webp 480w, {{people_photo}}-card-960.webp 960w" sizes="(min-width: 64rem) 36rem, 100vw" width="960" height="640" alt="{{people_alt}}" loading="lazy" decoding="async" />
+      </picture>
+      <figcaption>{{people_caption}}</figcaption>
+    </figure>
+    <div class="story-copy">
+      <p class="eyebrow">{{people_eyebrow}}</p>
+      <h2 id="people-heading">{{people_heading}}</h2>
+      {{!people_body}}
+      <div class="paper-list">
+        <a class="paper-card" href="{{paper_1_href}}"><span class="paper-tag">{{paper_1_tag}}</span><span class="paper-title">{{paper_1_title}}</span></a>
+        <a class="paper-card" href="{{paper_2_href}}"><span class="paper-tag">{{paper_2_tag}}</span><span class="paper-title">{{paper_2_title}}</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="further-reading" aria-labelledby="reading-heading">
+  <div class="container">
+    <div class="section-head section-head-centred">
+      <p class="eyebrow">{{reading_eyebrow}}</p>
+      <h2 id="reading-heading">{{reading_heading}}</h2>
+      <p class="lead">{{reading_lead}}</p>
+    </div>
+    <ul class="reading-grid" role="list">
+      <li><a class="reading-card" href="{{reading_1_href}}"><span class="reading-tag">{{reading_1_tag}}</span><span class="reading-title">{{reading_1_title}}</span><span class="reading-date">{{reading_1_date}}</span></a></li>
+      <li><a class="reading-card" href="{{reading_2_href}}"><span class="reading-tag">{{reading_2_tag}}</span><span class="reading-title">{{reading_2_title}}</span><span class="reading-date">{{reading_2_date}}</span></a></li>
+      <li><a class="reading-card" href="{{reading_3_href}}"><span class="reading-tag">{{reading_3_tag}}</span><span class="reading-title">{{reading_3_title}}</span><span class="reading-date">{{reading_3_date}}</span></a></li>
+      <li><a class="reading-card" href="{{reading_4_href}}"><span class="reading-tag">{{reading_4_tag}}</span><span class="reading-title">{{reading_4_title}}</span><span class="reading-date">{{reading_4_date}}</span></a></li>
+      <li><a class="reading-card" href="{{reading_5_href}}"><span class="reading-tag">{{reading_5_tag}}</span><span class="reading-title">{{reading_5_title}}</span><span class="reading-date">{{reading_5_date}}</span></a></li>
+      <li><a class="reading-card" href="{{reading_6_href}}"><span class="reading-tag">{{reading_6_tag}}</span><span class="reading-title">{{reading_6_title}}</span><span class="reading-date">{{reading_6_date}}</span></a></li>
+      <li><a class="reading-card" href="{{reading_7_href}}"><span class="reading-tag">{{reading_7_tag}}</span><span class="reading-title">{{reading_7_title}}</span><span class="reading-date">{{reading_7_date}}</span></a></li>
+      <li><a class="reading-card" href="{{reading_8_href}}"><span class="reading-tag">{{reading_8_tag}}</span><span class="reading-title">{{reading_8_title}}</span><span class="reading-date">{{reading_8_date}}</span></a></li>
+      <li><a class="reading-card" href="{{reading_9_href}}"><span class="reading-tag">{{reading_9_tag}}</span><span class="reading-title">{{reading_9_title}}</span><span class="reading-date">{{reading_9_date}}</span></a></li>
+    </ul>
+    <p class="reading-more">{{!reading_more}}</p>
+  </div>
+</section>
+
+<section class="section section-soft why-next" id="next-step" aria-labelledby="next-heading">
+  <div class="container section-head section-head-centred">
+    <h2 id="next-heading">{{next_heading}}</h2>
+    <p class="lead">{{next_lead}}</p>
+    <div class="cta-row cta-centred">
+      <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
+      <a class="btn btn-secondary" href="{{site_path}}for-banks/">Evidence for a review</a>
+      <a class="btn btn-secondary" href="{{site_path}}faqs/#when-should-i-use-a-different-library">Compare options</a>
+    </div>
+  </div>
+</section>
+{{/block}}

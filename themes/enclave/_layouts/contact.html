@@ -1,23 +1,27 @@
 {{#extends "base"}}
 {{#block "main"}}
 <section class="page-hero">
-  <div class="container hero-copy">
+  <div class="container hero-copy page-column">
+    {{#if breadcrumb_name}}<nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="{{site_path}}">Home</a></li><li aria-current="page">{{breadcrumb_name}}</li></ol>
+    </nav>{{/if}}
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
     <h1>{{headline}}</h1>
     <p class="lead hero-lead">{{lead}}</p>
   </div>
-    <div class="hero-slope" aria-hidden="true"></div>
 </section>
 
-<article class="section">
-  <div class="container narrow stack">
-    <div class="prose">{{!content}}</div>
+<section class="section page-body">
+  <div class="container page-column">
+    <article class="narrow prose content-body">
+      {{!content}}
+    </article>
 
     <!--
       Posts to the endpoint in form_action; base.html allows its origin
       (form_origin) in the form-action policy.
     -->
-    <form class="stack" action="{{form_action}}" method="post">
+    <form class="narrow stack contact-form" action="{{form_action}}" method="post">
       <div class="field">
         <label for="cf-name">Your name</label>
         <input id="cf-name" name="name" type="text" autocomplete="name" required />
@@ -36,5 +40,5 @@
       </div>
     </form>
   </div>
-</article>
+</section>
 {{/block}}

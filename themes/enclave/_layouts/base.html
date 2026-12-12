@@ -9,8 +9,9 @@
 
     <title>{{title}}</title>
 
-    <!-- Strict same-origin policy. form-action also allows the origin
-         the contact form posts to, set per page as form_origin. -->
+    <!-- Strict same-origin policy. Images may also come from the image
+         CDN; form-action also allows the origin the contact form posts
+         to, set per page as form_origin. -->
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'self';
@@ -24,6 +25,7 @@
                manifest-src 'self';
                form-action 'self' {{form_origin}}"
     />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
 
     {{!primary}}
     {{!opengraph}}
@@ -31,12 +33,14 @@
     {{!apple}}
     {{!microsoft}}
 
-    <!-- Absolute URLs: Open Graph consumers do not resolve relative paths. -->
-    <meta property="og:image" content="{{site_url}}images/screenshot.png" />
-    <meta property="og:image:width" content="1500" />
-    <meta property="og:image:height" content="1000" />
+    <!-- Absolute URLs: Open Graph consumers do not resolve relative paths.
+         og_image is a 1200x630 card per page, set in its front matter. -->
+    <meta property="og:image" content="{{og_image}}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="{{title}}" />
-    <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
+    <meta name="twitter:image" content="{{og_image}}" />
+    <meta name="twitter:image:alt" content="{{title}}" />
 
     <link rel="canonical" href="{{permalink}}" />
 
@@ -44,10 +48,13 @@
     <link rel="alternate" type="application/atom+xml" title="{{brand_name}} - Atom" href="{{site_path}}atom.xml" />
     <link rel="alternate" type="application/feed+json" title="{{brand_name}} - JSON Feed" href="{{site_path}}feed.json" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
-    {{#if logo_url}}<link rel="icon" href="{{logo_url}}" type="image/svg+xml" />{{else}}<link rel="icon" href="{{site_path}}favicon.ico" sizes="any" />{{/if}}
+    {{#if logo_url}}<link rel="icon" href="{{logo_url}}" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="{{logo_url}}" />{{else}}<link rel="icon" href="{{site_path}}favicon.ico" sizes="any" />{{/if}}
+    {{#if photo}}<link rel="preload" as="image" type="image/avif" imagesrcset="{{photo}}-wide-768.avif 768w, {{photo}}-wide-1280.avif 1280w, {{photo}}-wide-1920.avif 1920w" imagesizes="(min-width: 90rem) 1440px, 100vw" fetchpriority="high" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#141416" />
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)" />
 
     <!-- Native cross-document View Transitions. Browsers without support
          ignore the hint and perform an ordinary navigation. -->
@@ -63,23 +70,21 @@
             "@id": "{{site_url}}#website",
             "url": "{{site_url}}",
             "name": "{{brand_name}}",
-            "description": "{{description}}",
+            "description": "{{product_description}}",
             "inLanguage": "{{language}}",
             "publisher": { "@id": "{{site_url}}#author" }
           },
           {
-            "@type": "SoftwareApplication",
+            "@type": "SoftwareSourceCode",
             "@id": "{{site_url}}#{{brand_id}}",
             "name": "{{brand_name}}",
             "description": "{{product_description}}",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "{{product_os}}",
-            "programmingLanguage": "{{product_language}}",{{#if product_version}}
-            "softwareVersion": "{{product_version}}",{{/if}}
+            "programmingLanguage": "{{product_language}}",
+            "runtimePlatform": "{{product_os}}",{{#if product_version}}
+            "version": "{{product_version}}",{{/if}}
             "license": {{product_license}},{{#if repo_url}}
             "codeRepository": "{{repo_url}}",{{/if}}{{#if package_url}}
-            "downloadUrl": "{{package_url}}",{{/if}}{{#if api_docs_url}}
-            "softwareHelp": "{{api_docs_url}}",{{/if}}
+            "sameAs": ["{{package_url}}"],{{/if}}
             "isAccessibleForFree": true,
             "author": { "@id": "{{site_url}}#author" },
             "url": "{{site_url}}"
@@ -102,17 +107,22 @@
             "about": { "@id": "{{site_url}}#{{brand_id}}" },
             "author": { "@id": "{{site_url}}#author" },
             "datePublished": "{{date}}"
-          }
+          }{{#if breadcrumb_name}},
+          {
+            "@type": "BreadcrumbList",
+            "@id": "{{permalink}}#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "{{brand_name}}", "item": "{{site_url}}" },
+              { "@type": "ListItem", "position": 2, "name": "{{breadcrumb_name}}", "item": "{{permalink}}" }
+            ]
+          }{{/if}}
         ]
       }
     </script>
 
-    <!-- Skeletonic Stylus core, loaded before the theme stylesheet
-         so its @layer skeletonic.* blocks are declared first and the
-         theme wins every overlap. No apostrophes in head comments:
-         the ssg 0.0.69 quality gate reads one as an opening quote and
-         then pairs the wrong integrity value with theme-init.js. -->
-    <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
+    <!-- One stylesheet, then the theme script that must run before
+         first paint. No head comment may hold an apostrophe: the ssg
+         quality gate reads one as an opening quote. -->
     <link rel="stylesheet" href="{{site_path}}styles.css" />
     <script src="{{site_path}}theme-init.js"></script>
   </head>
@@ -129,5 +139,6 @@
     {{> footer}}
 
     <script src="{{site_path}}main.js" defer></script>
+    <script src="{{site_path}}site.js" defer></script>
   </body>
 </html>
