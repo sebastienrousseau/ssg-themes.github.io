@@ -7,7 +7,7 @@ All notable changes to this project are recorded here. The format follows
 step by 0.0.1 per release. The full notes for each release live in
 [`releases/`](releases/).
 
-## [0.0.5] - Unreleased
+## [0.0.5] - 2026-12-12
 
 Everything since 0.0.4. Iterations numbered 0.0.5 to 0.0.13 were
 merged into `main` but never tagged, so they ship together here. See
