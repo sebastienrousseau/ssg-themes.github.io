@@ -20,8 +20,11 @@ step by 0.0.1 per release. The full notes for each release live in
   older alias in Chrome; Firefox, which ignored the alias, now uses the
   system font too. Computed styles in Chrome match the previous build
   on all 14 pages at 400 and 1280 px in light, dark and forced modes,
-  hover states included. `'use strict'` moves inside the script's
-  wrapping function, where the other themes keep it.
+  hover states included.
+- Scaffold: `main.js` loads as a module (`type="module"`), which is
+  deferred and strict by definition, so it no longer carries a
+  `'use strict'` that Biome reports as redundant. The colour toggle,
+  navigation drawer and search button behave as before on every page.
 
 ## [0.0.5] - 2026-12-12
 
