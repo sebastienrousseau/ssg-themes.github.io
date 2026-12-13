@@ -125,7 +125,7 @@ body { margin: 0; font-family: var(--font-sans); font-size: 15.5px; line-height:
 a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: from-font; }
 a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
 img, svg, video { max-width: 100%; height: auto; }
-:where(h1, h2, h3, h4, h5, h6) { padding-block-end: 0.35em; }
+:where(h1, h2, h3, h4, h5, h6) { padding-block-end: calc(1em / var(--gr) / var(--gr)); }
 :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 3px; }
 [hidden] { display: none !important; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }

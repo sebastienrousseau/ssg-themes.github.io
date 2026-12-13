@@ -611,7 +611,7 @@ h1, h2, h3, h4, h5, h6 {
 .fine-print a:hover { color: var(--ink); }
 
 /* A consistent proportional rhythm below every heading level. */
-:where(h1, h2, h3, h4, h5, h6) { padding-block-end: 0.35em; }
+:where(h1, h2, h3, h4, h5, h6) { padding-block-end: calc(1em / var(--gr) / var(--gr)); }
 
 .site-footer .footer-credit a {
   display: inline;

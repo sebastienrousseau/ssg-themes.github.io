@@ -9,6 +9,11 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ## [0.0.6] - Unreleased
 
+### Changed
+
+- Share an audited Skeletonic Core across all themes, and use its spacing
+  ratio and drawn system, light and dark icons in the shared theme chrome.
+
 ### Added
 
 - Enclave: the layouts now match the kyberlib.com site. The home page

@@ -31,21 +31,15 @@ def missing_skeletonic_errors(theme: str) -> list[str]:
 
 
 class RequiredFiles(unittest.TestCase):
-    def test_archetype_requires_skeletonic(self) -> None:
-        self.assertIn(SKELETONIC, validate.required_files(site_theme=False))
-
-    def test_site_theme_does_not(self) -> None:
-        required = validate.required_files(site_theme=True)
-        self.assertNotIn(SKELETONIC, required)
-        self.assertIn("_layouts/styles.css", required)
-
     def test_archetype_without_core_fails(self) -> None:
         self.assertEqual(
             missing_skeletonic_errors("apex"), [f"apex: missing {SKELETONIC}"]
         )
 
-    def test_site_theme_without_core_passes(self) -> None:
-        self.assertEqual(missing_skeletonic_errors("entropy"), [])
+    def test_site_theme_without_core_fails(self) -> None:
+        self.assertEqual(
+            missing_skeletonic_errors("entropy"), [f"entropy: missing {SKELETONIC}"]
+        )
 
 
 if __name__ == "__main__":

@@ -896,7 +896,7 @@ html { scroll-padding-block-start: 5.5rem; }
 }
 
 /* A consistent proportional rhythm below every heading level. */
-:where(h1, h2, h3, h4, h5, h6) { padding-block-end: 0.35em; }
+:where(h1, h2, h3, h4, h5, h6) { padding-block-end: calc(1em / var(--gr) / var(--gr)); }
 .site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; padding: 0; margin: 0; white-space: nowrap; }
 .site-footer .footer-brand { color: inherit; }
 
@@ -932,15 +932,54 @@ html { scroll-padding-block-start: 5.5rem; }
   white-space: nowrap;
   border: 0;
 }
-#mode-toggle .theme-icon { line-height: 1; }
-#mode-toggle .theme-icon::before { content: "🖥️"; font-size: 1.2rem; }
+#mode-toggle .theme-icon {
+  display: block;
+  position: relative;
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}
+
+#mode-toggle .theme-icon::before,
+#mode-toggle .theme-icon::after {
+  content: "";
+  position: absolute;
+  box-sizing: border-box;
+}
+
+:root:not([data-theme]) #mode-toggle .theme-icon::before {
+  inset: 5% 0 24%;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+}
+
+:root:not([data-theme]) #mode-toggle .theme-icon::after {
+  inset: auto 25% 8%;
+  border-block-end: 1.5px solid currentColor;
+}
+
+:root[data-theme="light"] #mode-toggle .theme-icon::before {
+  inset: 25%;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+
+:root[data-theme="light"] #mode-toggle .theme-icon::after {
+  inset: 0;
+  background: repeating-conic-gradient(currentColor 0deg 10deg, transparent 10deg 45deg);
+  mask-image: radial-gradient(circle, transparent 51%, #000 53%, #000 68%, transparent 70%);
+}
+
+:root[data-theme="dark"] #mode-toggle .theme-icon::before {
+  inset: 4%;
+  border-radius: 50%;
+  background: currentColor;
+  mask-image: radial-gradient(circle at 70% 25%, transparent 47%, #000 50%);
+}
 :root[data-theme="light"] #mode-toggle.theme-toggle {
   border-color: #878d9b;
   background: #f3f4f6;
   color: #090a0f;
 }
-:root[data-theme="light"] #mode-toggle .theme-icon::before { content: "☀️"; }
-:root[data-theme="dark"] #mode-toggle .theme-icon::before { content: "🌙"; }
 @media (prefers-color-scheme: light) {
   :root:not([data-theme="dark"]) #mode-toggle.theme-toggle {
     border-color: #878d9b;

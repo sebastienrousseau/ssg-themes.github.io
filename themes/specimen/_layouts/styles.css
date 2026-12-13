@@ -1929,7 +1929,7 @@ html { scroll-padding-block-start: 5.5rem; }
 }
 
 /* A consistent proportional rhythm below every heading level. */
-:where(h1, h2, h3, h4, h5, h6) { padding-block-end: 0.35em; }
+:where(h1, h2, h3, h4, h5, h6) { padding-block-end: calc(1em / var(--gr) / var(--gr)); }
 
 /* WCAG 2.5.5: a masthead link is at least 44px wide. "FAQ" and "Docs"
    are narrower than that as text, so the box grows and the word sits

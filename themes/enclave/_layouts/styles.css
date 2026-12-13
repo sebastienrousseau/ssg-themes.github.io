@@ -3014,7 +3014,7 @@ html { scroll-padding-block-start: 5.5rem; }
 .site-footer .ap-lang-toggle { border-color: var(--line-soft); color: var(--ink-soft); }
 
 /* A consistent proportional rhythm below every heading level. */
-:where(h1, h2, h3, h4, h5, h6) { padding-block-end: 0.35em; }
+:where(h1, h2, h3, h4, h5, h6) { padding-block-end: calc(1em / var(--gr) / var(--gr)); }
 .site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; padding: 0; margin: 0; white-space: nowrap; }
 
 /* The three-state mode control. Tokens, not literals, so it follows
