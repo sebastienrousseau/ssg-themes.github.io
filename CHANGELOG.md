@@ -13,6 +13,8 @@ step by 0.0.1 per release. The full notes for each release live in
 
 - Share an audited Skeletonic Core across all themes, and use its spacing
   ratio and drawn system, light and dark icons in the shared theme chrome.
+- Keep the independent masthead styles of nine existing site themes and make
+  Voxt code samples wrap within the reading column.
 
 ### Added
 

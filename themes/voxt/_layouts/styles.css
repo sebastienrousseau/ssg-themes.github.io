@@ -843,7 +843,8 @@ pre code {
   color: inherit;
   display: block;
   max-width: 100%;
-  overflow-x: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .table-responsive {
