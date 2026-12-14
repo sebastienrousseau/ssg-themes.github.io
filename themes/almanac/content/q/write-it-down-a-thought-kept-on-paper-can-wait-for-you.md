@@ -36,3 +36,5 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 > # Write it down. A thought kept on paper can wait for you.
 >
 > Almanac
+
+Capture the idea in a notebook or a trusted notes app. Add a date or a next action if it will help you find the thought later.

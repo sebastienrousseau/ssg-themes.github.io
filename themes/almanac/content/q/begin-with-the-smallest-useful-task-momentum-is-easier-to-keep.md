@@ -36,3 +36,5 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 > # Begin with the smallest useful task. Momentum is easier to keep than to find.
 >
 > Almanac
+
+Pick a task small enough to begin in ten minutes. When you finish, leave a note about the next step so it is easier to return.

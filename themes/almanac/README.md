@@ -7,6 +7,26 @@ A site-tier theme for a daily-content archive: one short entry a day, set large 
 - **Requires:** ssg 0.0.50+
 - **Tier:** site theme. A live site builds from these layouts and keeps its own brand in its own config and front matter, never in the theme.
 
+## Build a local copy
+
+The following steps were verified on Linux with Python 3, `unzip` and ssg
+0.0.77. Download the [ZIP archive](https://themes.static-site-generator.com/downloads/almanac.zip)
+and place it in an empty working directory as `almanac.zip`:
+
+```sh
+mkdir -p themes
+unzip almanac.zip -d themes
+ssg build -f themes/almanac/ssg.toml
+python3 -m http.server 8000 --directory public/almanac
+```
+
+Open `http://localhost:8000/` and stop the server with Ctrl+C. If `ssg` is
+not found, install the generator and check your PATH. Set `base_url` in
+`themes/almanac/ssg.toml` to your production HTTPS address before publishing,
+then rebuild and upload the contents of `public/almanac/` to your host. Root
+links assume the site is hosted at the domain root. Test navigation, search,
+the archive and both colour modes after deployment.
+
 ## Layouts
 
 | File | Role |

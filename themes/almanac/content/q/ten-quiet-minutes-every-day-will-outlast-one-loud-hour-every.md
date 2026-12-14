@@ -36,3 +36,5 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 > # Ten quiet minutes every day will outlast one loud hour every month.
 >
 > Almanac
+
+Choose a practice and a time you can return to regularly. Keep the first session short enough that it fits an ordinary day.

@@ -36,3 +36,5 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 > # Leave the desk tidy for the person you will be tomorrow.
 >
 > Almanac
+
+Clear the work surface and leave out only what you need first. A short note can capture anything you do not want to forget.

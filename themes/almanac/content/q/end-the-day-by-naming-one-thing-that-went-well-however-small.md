@@ -36,3 +36,5 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 > # End the day by naming one thing that went well, however small.
 >
 > Almanac
+
+Before you close the day, write down one helpful moment or small success. A specific detail makes the reflection easier to remember.

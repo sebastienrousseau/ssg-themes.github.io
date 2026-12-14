@@ -36,3 +36,5 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 > # A clear plan for one day beats a vague plan for a year.
 >
 > Almanac
+
+Choose one outcome you can finish today. Write the next action beside it, then give it a place in your calendar.

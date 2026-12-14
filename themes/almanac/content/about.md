@@ -42,4 +42,4 @@ This site is a theme demonstration, not a live daily publication. Its entries an
 
 ## Find your way around
 
-Start with the [featured entry](/), then browse the [archive](/archive/) by topic. Use the colour control to choose a light or dark appearance, or follow your device setting. For theme files and configuration, see the [Almanac source and README](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/almanac).
+Start with the [featured entry](/), then browse the [archive](/archive/) by topic. Use the colour control to choose a light or dark appearance, or follow your device setting. Download the [Almanac theme ZIP](https://themes.static-site-generator.com/downloads/almanac.zip), then follow the tested build and publishing steps in the [source and README](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/almanac).
