@@ -30,13 +30,8 @@ news_publication_date: "2026-08-11"
 nav_contact: "true"
 eyebrow: "Contact"
 headline: "Engager la conversation"
-lead: "Découvrez comment ajouter un formulaire de contact à votre portfolio Apex."
-form_action: ""
-form_name: "Votre nom"
-form_email: "Adresse e-mail"
-form_email_hint: "Utilisée pour répondre à votre demande."
-form_message: "Message"
-form_submit: "Envoyer la demande"
+lead: "Dites-nous ce que vous construisez et nous vous indiquerons la configuration de départ la plus adaptée."
+form_action: "https://example.com/your-form-endpoint"
 label_theme_system: "Système"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -56,7 +51,10 @@ en_current: ""
 fr_current: ' aria-current="true"'
 translation_key: "contact"
 ---
+Replace `form_action` in `content/contact.md` with your own endpoint before
+you deploy. Any service that accepts a standard `POST` will work — the
+theme ships no JavaScript for this form, so it degrades to a normal browser
+submission.
 
-Cette page présente le thème. Le formulaire reste masqué tant que vous n’avez pas configuré un service de réception. Pour l’activer, renseignez `form_action` dans les métadonnées de la page et autorisez l’origine du service dans la politique de sécurité du contenu.
-
-Avant publication, testez un envoi et publiez une politique de confidentialité expliquant le traitement des demandes.
+Nothing you enter is stored by the theme, and no third-party script runs on
+this page.

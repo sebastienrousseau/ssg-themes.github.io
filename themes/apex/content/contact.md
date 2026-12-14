@@ -30,13 +30,8 @@ news_publication_date: "2026-08-11"
 nav_contact: "true"
 eyebrow: "Contact"
 headline: "Start a conversation"
-lead: "See how to add a contact form to your Apex portfolio."
-form_action: ""
-form_name: "Your name"
-form_email: "Email address"
-form_email_hint: "Used to reply to your enquiry."
-form_message: "Message"
-form_submit: "Send enquiry"
+lead: "Tell us what you are building and we will point you at the right starting configuration."
+form_action: "https://example.com/your-form-endpoint"
 label_theme_system: "System"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
@@ -57,6 +52,10 @@ fr_current: ""
 translation_key: "contact"
 ---
 
-This is a theme demonstration. The contact form is hidden until you configure a real endpoint. To enable it, set `form_action` in the contact page’s front matter and allow the endpoint origin in the site’s content security policy.
+Replace `form_action` in `content/contact.md` with your own endpoint before
+you deploy. Any service that accepts a standard `POST` will work — the
+theme ships no JavaScript for this form, so it degrades to a normal browser
+submission.
 
-Before publishing, test a submission and provide a privacy notice that explains how your chosen service handles enquiries.
+Nothing you enter is stored by the theme, and no third-party script runs on
+this page.
