@@ -31,6 +31,13 @@
 <article class="section">
   <div class="container prose stack">
     {{!content}}
+    {{#if support_issues_url}}
+    <form class="support-search" action="{{support_issues_url}}" method="get" role="search">
+      <label for="support-query">Search the theme’s GitHub issues</label>
+      <input id="support-query" name="q" type="search" required />
+      <button type="submit">Search issues</button>
+    </form>
+    {{/if}}
   </div>
 </article>
 {{/block}}

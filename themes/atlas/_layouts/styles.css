@@ -1526,3 +1526,21 @@ html { scroll-padding-block-start: 5.5rem; }
     color: #090a0f;
   }
 }
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.016em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}

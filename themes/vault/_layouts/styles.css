@@ -3534,3 +3534,21 @@ picture:has(> .tile-photo, > .feature-photo, > .briefing-photo, > .hero-banner-p
    object-fit keep the crop. The aspect-ratio still sizes the box before
    the image arrives, so nothing shifts. */
 @media (min-width: 64rem) { .page-photo { max-block-size: 24rem; } }
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.026em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}

@@ -2195,7 +2195,9 @@ html { scroll-padding-block-start: 5.5rem; }
       padding-inline: .75rem;
     }
     .topbar .ap-lang-item:hover,.topbar .ap-lang-item[aria-current] {
-      background: var(--topbar-control-bg,      color-mix(in oklch, currentColor 10%, transparent)    );
+      background: var(--topbar-control-bg,
+      color-mix(in oklch, currentColor 10%, transparent)
+    );
     }
     .topbar-actions>#mode-toggle,.topbar-actions>#ssg-search-btn {
       background: var(--topbar-control-bg, transparent)!important;
@@ -2344,8 +2346,27 @@ html { scroll-padding-block-start: 5.5rem; }
   border-color: var(--line);
   font-family: ui-monospace, monospace;
 }
+.hero--fleet .preview-repos li { background: var(--hero-bg); }
 @media (min-width: 60rem) {
   .hero--fleet .hero-inner { grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); }
   .hero--fleet .theme-preview { grid-column: 1; grid-row: 1; }
   .hero--fleet .hero-copy { grid-column: 2; grid-row: 1; }
+}
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.026em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
 }

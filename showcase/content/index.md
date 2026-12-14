@@ -1237,6 +1237,22 @@ stat_thirdparty: "third-party requests, on every page"
     </article>
 </section>
 
+<section class="section sc-gates" aria-labelledby="scorecards-heading">
+  <div class="container stack">
+    <h2 id="scorecards-heading">Theme scorecards</h2>
+    <p>See how each theme scored across the ten quality checks built into Static Site Generator. Open a report for the results by category.</p>
+    <details>
+      <summary>Compare the theme scorecards</summary>
+      <div class="scroll" role="region" aria-label="Theme quality scores" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Theme</th><th scope="col">Passed</th><th scope="col">Pages scanned</th><th scope="col">Details</th></tr></thead>
+          <tbody data-scorecards></tbody>
+        </table>
+      </div>
+    </details>
+  </div>
+</section>
+
 <section class="section sc-gates" aria-labelledby="gates-heading">
   <div class="container stack">
       <h2 id="gates-heading">What each gate checks</h2>

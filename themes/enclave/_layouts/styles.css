@@ -3723,3 +3723,21 @@ html.no-js .motion-toggle { display: none; }
 .why-now-band { background: var(--bg); color: var(--ink); }
 .why-now-band .story-copy .btn { margin-block-start: var(--space-2); }
 .badge-pill { display: inline-block; margin-inline-start: var(--space-2); padding: 0.1rem 0.6rem; border-radius: 999px; background: var(--accent-soft); color: var(--ink); font-size: 0.75rem; font-weight: 600; letter-spacing: 0; vertical-align: middle; }
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.026em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}

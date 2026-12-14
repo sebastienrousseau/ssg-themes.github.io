@@ -28,7 +28,7 @@
                font-src 'self';
                connect-src 'self';
                manifest-src 'self';
-               form-action 'none'"
+               form-action {{#if support_form_origin}}{{support_form_origin}}{{else}}'none'{{/if}}"
     />
 
     {{!primary}}

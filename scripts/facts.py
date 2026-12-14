@@ -19,6 +19,7 @@ import pathlib
 import re
 import subprocess
 import sys
+from html import escape
 
 
 def run(script: str) -> str:
@@ -27,6 +28,31 @@ def run(script: str) -> str:
         capture_output=True, text=True, check=False,
     )
     return out.stdout + out.stderr
+
+
+
+def scorecards(root: pathlib.Path, require_complete: bool) -> str:
+    rows = []
+    for theme in sorted((root / "themes").glob("*/theme.toml")):
+        slug = theme.parent.name
+        report = root / "public" / slug / "quality-gate-report.json"
+        if not report.exists() and not require_complete:
+            continue
+        result = json.loads(report.read_text(encoding="utf-8"))
+        passed = result["passed_pillars"]
+        total = result["total_pillars"]
+        if require_complete and (passed != 10 or total != 10 or result["total_issues"]):
+            failed = [name for name, pillar in result["pillars"].items() if not pillar["pass"]]
+            raise ValueError(f"{slug}: {passed}/{total} quality checks passed. " + ", ".join(failed))
+        manifest = json.loads((theme.parent / "theme.json").read_text(encoding="utf-8"))
+        name = escape(manifest.get("display_name") or manifest["title"])
+        rows.append(
+            f'<tr><th scope="row"><a href="/{slug}/">{name}</a></th>'
+            f'<td>{passed}/{total}</td><td>{result["pages_scanned"]}</td>'
+            f'<td><a href="/{slug}/quality-gate-report.json">View {name} report</a></td></tr>'
+        )
+    print(f"scorecards: {len(rows)} theme reports verified")
+    return "".join(rows)
 
 
 def main() -> int:
@@ -69,6 +95,20 @@ def main() -> int:
             lambda mm, value=value: mm.group(1) + value + mm.group(2),
             html,
         )
+
+    try:
+        rows = scorecards(root, sys.argv[1:] == ["all"])
+    except (OSError, ValueError) as exc:
+        print(f"scorecards: {exc}", file=sys.stderr)
+        return 1
+    html, marker = re.subn(
+        r'<tbody data-scorecards(?:="")?>.*?</tbody>',
+        lambda _: f'<tbody data-scorecards>{rows}</tbody>',
+        html, flags=re.DOTALL,
+    )
+    if marker != 1:
+        print("scorecards: catalogue table not found", file=sys.stderr)
+        return 1
 
     # An unfilled placeholder means a gate changed its wording and this stopped
     # reading it. Better to fail than to publish a dash under a promise.

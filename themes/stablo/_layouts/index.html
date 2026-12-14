@@ -1,7 +1,10 @@
 {{#extends "base"}}
 {{#block "main"}}
 <section class="wrap feature" aria-labelledby="feature-h">
-  <h1 id="feature-h" class="vh">{{headline}}</h1>
+  <header class="magazine-intro">
+    <h1 id="feature-h">{{headline}}</h1>
+    {{#if lead}}<p class="lead">{{lead}}</p>{{/if}}
+  </header>
   <ul class="card-grid card-grid-2">
     <li class="card card-lg">
       <span class="card-media">

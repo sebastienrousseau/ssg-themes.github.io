@@ -37,12 +37,12 @@ hero_clock_caption: "Local time · Sample clock panel"
 promo_banner_title: "Have a question about a talk, a paper or a project?"
 promo_banner_sub: "Write a short note with some context. Replies usually arrive within a few working days."
 promo_secondary_label: "Newsletter"
-promo_banner_alt: "A circuit board with a glowing chip, close up."
+promo_banner_alt: "Repeating angled windows on a modern building."
 promo_secondary_url: "https://example.com/newsletter"
 ai_summary_query: ""
-promo_banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1920.webp"
-promo_banner_height: "1187"
-promo_banner_width: "1920"
+promo_banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk-1200.webp"
+promo_banner_height: "742"
+promo_banner_width: "1200"
 promo_banner_url: "https://example.com/"
 atom_link: "https://example.com/rss.xml"
 item_guid: "https://example.com/rss.xml"
@@ -158,7 +158,7 @@ site_software: "Static Site Generator, Rust"
 </figure>
 <div class="offer-panel">
 <p class="offer-eyebrow">What I work on</p>
-<h2 id="what-i-do" class="offer-headline">Writing, research and talks, in one place.</h2>
+<h2 id="what-i-do" class="offer-headline">The work behind the talks</h2>
 <div class="offer-cards">
 <article class="offer-card">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>

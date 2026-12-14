@@ -2215,3 +2215,21 @@
       .cluster-links-list li{margin:0}
       .cluster-links-list a{color:var(--link-color);text-underline-offset:2px}
       .cluster-links-list a:hover{color:var(--link-color-hover)}
+
+/* Keep display headings balanced as their container narrows. */
+main h1, .feat-hero h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr), .feat-hero h1:lang(en, fr) {
+  letter-spacing: -.016em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}

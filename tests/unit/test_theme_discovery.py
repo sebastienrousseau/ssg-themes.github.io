@@ -46,6 +46,13 @@ class ThemeDiscovery(unittest.TestCase):
         self.assertIn(f"<loc>{self.home}</loc>", xml)
         self.assertNotIn("offline", xml)
         self.assertNotIn("example.com", xml)
+        self.assertNotIn("lastmod", xml)
+
+    def test_restore_missing_homepage_after_canonical_check(self):
+        self.write_page()
+        self.write_sitemap()
+        self.assertEqual(publish_sitemap(self.sitemap, self.home, self.metadata), 1)
+        self.assertIn(f"<loc>{self.home}</loc>", self.sitemap.read_text())
 
     def test_canonical_mismatch_fails(self):
         self.write_page(canonical="https://example.com/")

@@ -11,6 +11,11 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Refine headline rhythm across all 59 themes, add CloudCDN photography
+  to selected demos, and recapture the complete preview set.
+- Show each theme's SSG scorecard in the catalogue and require all ten
+  checks to pass on every theme before a full build can publish.
+
 - Share an audited Skeletonic Core across all themes, and use its spacing
   ratio and drawn system, light and dark icons in the shared theme chrome.
 - Give every theme a distinct use case and search listing, replace shared

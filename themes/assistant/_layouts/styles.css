@@ -495,3 +495,21 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
   --accent: color(display-p3 0.55 0.68 1);
 }
 }
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.022em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 32ch;
+}

@@ -574,3 +574,46 @@ a:hover {
     outline: 3px solid Highlight;
   }
 }
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.032em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 23ch;
+}
+
+.studio-hero {
+  display: grid;
+  align-items: center;
+  gap: calc(var(--sk-gap) * var(--gr));
+}
+
+.studio-photo {
+  min-inline-size: 0;
+  margin: 0;
+}
+
+.studio-photo img {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 1.618;
+  object-fit: cover;
+  border-radius: calc(var(--sk-unit) * var(--gr));
+}
+
+@media (min-width: 58rem) {
+  .studio-hero:has(.studio-photo) {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.618fr);
+  }
+}

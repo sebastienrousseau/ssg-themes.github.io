@@ -825,3 +825,39 @@ h1 {
    its accessible name (WCAG 2.5.3, axe label-content-name-mismatch). The
    shortcut still works; only the hint is hidden. */
 #ssg-search-btn kbd { display: none; }
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.012em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 31ch;
+}
+
+.hero-post .journal-intro {
+  display: grid;
+  gap: var(--sk-inset);
+  margin-block-end: calc(var(--sk-gap) * var(--gr));
+}
+
+.journal-intro h1 {
+  max-inline-size: 28ch;
+  margin: 0;
+  font-size: clamp(2rem, 1.45rem + 2.3vw, 3.55rem);
+  line-height: 1.1;
+}
+
+.journal-intro p {
+  max-inline-size: 56ch;
+  margin: 0;
+}
