@@ -3,7 +3,7 @@ name: "SSG Themes"
 short_name: "SSG"
 title: "Static Site Generator Themes | Live Demos and Downloads"
 description: "Compare static site themes for documentation, portfolios, publications and product sites. Open a live demo, see how the layout works and download its source."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
@@ -212,26 +212,6 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="stablo/images/card.webp" srcset="stablo/images/card.webp 640w, stablo/images/tn.webp 900w, stablo/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Stablo theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="velocity">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Velocity</h3>
-          <p class="tile-subhead">Set up a product landing page with short feature sections, clear calls to action and room for a quick-start or pricing message.</p>
-          <p class="tile-callout">7 layouts · Compact product marketing site</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="velocity/" aria-label="View demo: Velocity">View demo</a>
-          <a class="button button-secondary" href="downloads/velocity.zip" aria-label="Download .zip: Velocity" download>.zip</a>
-          <a class="button button-secondary" href="downloads/velocity.tar.gz" aria-label="Download .tar.gz: Velocity" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="velocity/images/card.webp" srcset="velocity/images/card.webp 640w, velocity/images/tn.webp 900w, velocity/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Velocity theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

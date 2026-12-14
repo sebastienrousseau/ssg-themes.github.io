@@ -69,7 +69,6 @@ requests.
 | [Signal](themes/signal/) | Marketing | Revenue-intelligence theme: luminous dashboard surfaces and grounded, explainable AI copy. |
 | [Stablo](themes/stablo/) | Blog | Editorial blog theme: centred wordmark, large featured cards, category labels and author bylines. AAA-gated tokens, English and French. |
 | [Steward](themes/steward/) | Marketing | Institutional-finance theme: editorial serif type, a ledger grid and trust-led service narratives. |
-| [Velocity](themes/velocity/) | Marketing | Product and starter theme: smallest useful layout set, no build toolchain, AAA-gated tokens. |
 | [Visage](themes/visage/) | Marketing | Aesthetic-health theme: clinical whitespace, consent-led copy and a private consultation journey. |
 | [Vista](themes/vista/) | Marketing | Spatial-computing product theme: full-bleed dark stage, snap-scrolling feature rail, immersive environment band and silicon spec panel, AAA-gated tokens. |
 | [Voxt](themes/voxt/) | Marketing | Developer tools and AI environment showcase theme: high-contrast terminal IDE dock preview, AAA colour tokens, zero third-party requests. |
@@ -83,7 +82,7 @@ requests.
 | [Remit](themes/remit/) | Developer Tools | Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form. |
 | [Ride](themes/ride/) | Marketing | Sports-club theme for cycling and training: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages. |
 | [Statement](themes/statement/) | Developer Tools | Bank-statement parser theme on the PRISM design: mega-menu navigation, a product home page and long-form content pages. |
-| [Launch](themes/launch/) | Developer Tools | Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar. |
+| [Launch](themes/launch/) | Developer Tools | Developer-tool launch theme: a product launch layout with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar. |
 | [Digest](themes/digest/) | Developer Tools | Hashing library theme derived from Cipher: a product home page, documentation-style content pages and a contact form behind a sticky top bar. |
 | [Passkey](themes/passkey/) | Marketing | Multilingual password app theme: a language menu, a logo hero home page and documentation-style content pages in English, German, Spanish and French. |
 | [Toolkit](themes/toolkit/) | Documentation | Utility library documentation theme in rust orange: a language menu, a hero home page and documentation-style content pages in English, German, Spanish and French. |

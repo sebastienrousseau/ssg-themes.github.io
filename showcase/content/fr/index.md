@@ -3,7 +3,7 @@ name: "SSG Themes"
 short_name: "SSG"
 title: "Thèmes pour Static Site Generator | Démonstrations et téléchargements"
 description: "Explorez des thèmes de sites statiques pour la documentation, les portfolios, les publications et les sites produits. Consultez les démonstrations et téléchargez les sources."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
@@ -212,26 +212,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../stablo/images/card.webp" srcset="../stablo/images/card.webp 640w, ../stablo/images/tn.webp 900w, ../stablo/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Stablo." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="velocity">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Velocity</h3>
-          <p class="tile-subhead">Pages produit et starters. Ardoise rehaussée de bronze, rayons serrés et jeu de gabarits délibérément restreint.</p>
-          <p class="tile-callout">7 gabarits · Pages SaaS, sites de projet</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../velocity/fr/" aria-label="Voir la démo : Velocity">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/velocity.zip" aria-label="Télécharger .zip : Velocity" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/velocity.tar.gz" aria-label="Télécharger .tar.gz : Velocity" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../velocity/images/card.webp" srcset="../velocity/images/card.webp 640w, ../velocity/images/tn.webp 900w, ../velocity/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Velocity." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

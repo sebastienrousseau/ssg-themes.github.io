@@ -3,7 +3,7 @@
 # impossible to run locally while CI passed. Override with `make PYTHON=...`.
 PYTHON ?= python3
 
-.PHONY: help check-chrome check-aaa check-pa11y check-lighthouse check-audit check-responsive check-links check-schema check-cloudcdn check-wordlist build build-apex build-atlas build-kinetic build-lucid build-quill build-stablo build-velocity build-voxt check check-contrast check-weight check-structure clean preview
+.PHONY: help check-chrome check-aaa check-pa11y check-lighthouse check-audit check-responsive check-links check-schema check-cloudcdn check-wordlist build build-apex build-atlas build-kinetic build-lucid build-quill build-stablo build-voxt check check-contrast check-weight check-structure clean preview
 
 help:
 	@echo "SSG theme showcase"
@@ -30,7 +30,7 @@ help:
 	@echo "  make build-signal     Build the Signal theme"
 	@echo "  make build-stablo     Build the Stablo theme"
 	@echo "  make build-steward    Build the Steward theme"
-	@echo "  make build-velocity   Build the Velocity theme"
+	@echo "  make   Build the Velocity theme"
 	@echo "  make build-visage     Build the Visage theme"
 	@echo "  make build-vista      Build the Vista theme"
 	@echo "  make build-profile    Build the Profile theme"
@@ -136,9 +136,6 @@ build-signal:
 
 build-steward:
 	@bash scripts/build.sh steward
-
-build-velocity:
-	@bash scripts/build.sh velocity
 
 build-visage:
 	@bash scripts/build.sh visage

@@ -11,6 +11,8 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Retire the duplicate Velocity starter and redirect its demo to Kaishi.
+
 - Make Profile follow an explicit light or dark choice, and give the
   scorecard and Syntax support controls accessible target sizes.
 

@@ -139,7 +139,7 @@ THEMES = (
     "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
     "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
-    "velocity", "visage", "vista", "fleet", "keystone",
+    "visage", "vista", "fleet", "keystone",
     "spectrum", "enclave", "journal", "entropy", "vault",
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
