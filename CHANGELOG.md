@@ -11,6 +11,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Make Profile follow an explicit light or dark choice, and give the
+  scorecard and Syntax support controls accessible target sizes.
+
 - Give Fleet an editorial repository workspace, Entropy a centered
   comparison of seeded sequences, and Enclave a dark ML-KEM product stage.
 

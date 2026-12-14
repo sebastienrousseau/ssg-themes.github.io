@@ -30,7 +30,7 @@
 
 - [Features](#features) — core capabilities and performance highlights
 - [Technology Stack](#technology-stack) — SSG, Rust, and modern web standards
-- [Accessibility & Compliance](#accessibility--compliance) — 100% WCAG 2.2 AAA and Lighthouse scores
+- [Accessibility checks](#accessibility-checks)
 
 **Operational**
 
@@ -152,7 +152,7 @@ make preview
 - **Content Security Policy (CSP)**: Hardened security headers restricting unvetted origins while permitting high-performance execution.
 - **Full Client Search Engine**: Instant multi-term indexing and live modal search via `search-index.json`.
 - **System Theme Auto-Detection**: Instant switching between Light, Dark, and System modes with zero visual flash.
-- **100% WCAG AAA Compliance**: High contrast ratios, full keyboard navigation, ARIA landmarks, and semantic heading hierarchies.
+- **Accessibility checks** for contrast, keyboard navigation, landmarks, and heading hierarchy.
 
 ---
 
@@ -166,6 +166,13 @@ make preview
 | **Runtime** | Vanilla ECMAScript | Zero runtime framework overhead |
 
 ---
+
+## Accessibility checks
+
+The release workflow tests rendered contrast, touch targets, keyboard focus,
+reflow, and page semantics. Its SSG scorecards report generator checks.
+WCAG 2.2 AAA conformance also requires review of the applicable criteria
+across complete pages and processes.
 
 ## Development
 

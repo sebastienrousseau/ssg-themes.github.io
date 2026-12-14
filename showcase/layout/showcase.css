@@ -455,6 +455,13 @@ html.no-js .sc-filter-bar {
   letter-spacing: -0.03em;
 }
 
+tbody[data-scorecards] a {
+  display: inline-flex;
+  align-items: center;
+  min-inline-size: 44px;
+  min-block-size: 44px;
+}
+
 /* ---- accessibility overrides for high contrast, forced colours, print - */
 @media (prefers-contrast: more) {
   .tile-wrapper.theme-dark {
