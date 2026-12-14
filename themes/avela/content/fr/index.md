@@ -116,7 +116,7 @@ badge_6: "Guide de configuration"
 
 ## Personnaliser le thème
 
-Avela est un thème de documentation statique pour présenter votre produit. Téléchargez le thème, adaptez les pages et publiez votre site avec votre générateur.
+Avela est un thème de documentation statique pour aider les lecteurs à trouver rapidement des réponses. Il réunit des guides en français et en anglais, une recherche dans le navigateur et un service d’assistant facultatif. Utilisez la recherche locale seule ou connectez votre propre serveur pour générer des réponses. Le thème n’héberge ni modèle ni serveur.
 
 <a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/avela.zip">Télécharger Avela · ZIP</a>
 

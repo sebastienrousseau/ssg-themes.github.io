@@ -133,7 +133,7 @@ Try the interactive illustration below. Its replies are prepared in advance and 
 
 ## Make the theme yours
 
-Avela is a static documentation theme for explaining your product. Download the theme, adapt the pages and publish with your static site generator.
+Avela is a static documentation theme for teams that want readers to find answers quickly. It combines English and French guides, browser-based search and an optional assistant endpoint. Choose local-only search to avoid a model service, or connect your own server when generated answers are useful. The theme does not host a model or provide the server itself.
 
 <a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/avela.zip">Download Avela · ZIP</a>
 

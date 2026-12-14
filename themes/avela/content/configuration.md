@@ -125,3 +125,20 @@ See the [search setup notes](https://github.com/sebastienrousseau/ssg-themes.git
 Avela can use local documentation search without a model. To offer generated answers, configure `assistant_endpoint` as a same-origin URL. Your server must accept a JSON request such as `{"question":"How do I install it?"}` and return a JSON object such as `{"answer":"Follow the getting started guide."}`. The server is responsible for model integration and credentials. If the endpoint fails, the interface shows local documentation results instead.
 
 Never put API keys in a browser or a page’s front matter. Explain how questions are processed in your site’s privacy notice.
+
+## Test the endpoint locally
+
+The theme archive includes a local demonstration server. It returns a fixed test response and does not call an AI model. To try the complete request path:
+
+1. Add `assistant_endpoint = "/api/ask"` under `[all]` in `themes/avela/chrome/chrome.toml`.
+2. Run the navigation sync command above, then rebuild and copy the assets using the search commands above.
+3. From the same working directory, start `python3 themes/avela/examples/assistant_demo.py` and open `http://127.0.0.1:8000/?open=ask`.
+4. Ask a question. The panel should show a test response. Stop the server with Ctrl+C.
+
+The example listens only on your own computer and is for testing. To use a real model, implement the same contract on your own server, then add authentication, rate limiting, logging and privacy controls appropriate to your site. A static host cannot execute the server for you. If the server is unavailable, the panel falls back to local results after the request fails or times out. Remove `assistant_endpoint` and resynchronise to return to local-only mode.
+
+## Publish and verify
+
+Set `base_url` in `themes/avela/ssg.toml` to your actual HTTPS site root, rebuild, and upload the **contents** of `public/avela/` to your static host. Configure your host to serve the site from the root; if using a subpath, adjust the root-relative URLs and test them before launch. The local Python server is a preview tool, not a production host.
+
+After publishing, open the homepage and each language, use Search docs, test the FAQ and follow the internal links. Inspect the canonical and language-alternate URLs in the page source. If using an endpoint, verify the response and fallback with your own server. Submit the production sitemap to your search tools only after the URLs are live.

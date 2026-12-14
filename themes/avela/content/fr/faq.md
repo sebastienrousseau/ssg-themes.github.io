@@ -100,7 +100,7 @@ Des réponses sur le téléchargement, la configuration et la publication du th�
 
 <details class="faq-item"><summary><span>Qu’est-ce qu’Avela ?</span></summary><div class="faq-answer"><p>Avela est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.</p></div></details>
 
-<details class="faq-item"><summary><span>Où télécharger Avela ?</span></summary><div class="faq-answer"><p>Les archives ZIP et tar.gz sont accessibles depuis la page Premiers pas.</p></div></details>
+<details class="faq-item"><summary><span>Où télécharger Avela ?</span></summary><div class="faq-answer"><p>Les archives ZIP et tar.gz sont accessibles depuis les <a href="/fr/getting-started/">premiers pas</a>.</p></div></details>
 
 <details class="faq-item"><summary><span>Avela comprend-il une application d’assistant IA ?</span></summary><div class="faq-answer"><p>Non. Le thème fournit l’interface documentaire. Vous pouvez connecter votre propre serveur pour générer des réponses.</p></div></details>
 
@@ -110,9 +110,9 @@ Des réponses sur le téléchargement, la configuration et la publication du th�
 
 <details class="faq-item"><summary><span>La recherche fonctionne-t-elle sans modèle IA ?</span></summary><div class="faq-answer"><p>Oui. La recherche et les questions peuvent utiliser des index locaux dans le navigateur.</p></div></details>
 
-<details class="faq-item"><summary><span>Comment actualiser la recherche ?</span></summary><div class="faq-answer"><p>Exécutez le script build-search.py après toute modification, puis publiez les fichiers JSON mis à jour.</p></div></details>
+<details class="faq-item"><summary><span>Comment actualiser la recherche ?</span></summary><div class="faq-answer"><p>Suivez les <a href="/fr/configuration/#actualiser-la-recherche">étapes de mise à jour de la recherche</a> après toute modification, puis publiez les fichiers JSON.</p></div></details>
 
-<details class="faq-item"><summary><span>Puis-je connecter mon propre service IA ?</span></summary><div class="faq-answer"><p>Oui. Configurez une URL de même origine. Votre serveur gère le modèle et protège les clés.</p></div></details>
+<details class="faq-item"><summary><span>Puis-je connecter mon propre service IA ?</span></summary><div class="faq-answer"><p>Oui. Configurez une URL de même origine. Votre serveur gère le modèle et protège les clés. Suivez le <a href="/fr/configuration/#tester-le-service-localement">test du service local</a> pour essayer le parcours.</p></div></details>
 
 <details class="faq-item"><summary><span>Que se passe-t-il si le service est indisponible ?</span></summary><div class="faq-answer"><p>Le panneau le signale et affiche les résultats de la recherche documentaire locale.</p></div></details>
 

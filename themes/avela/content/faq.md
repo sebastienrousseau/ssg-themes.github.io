@@ -100,19 +100,19 @@ Answers about downloading, configuring and publishing the Avela documentation th
 
 <details class="faq-item"><summary><span>What is Avela?</span></summary><div class="faq-answer"><p>Avela is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.</p></div></details>
 
-<details class="faq-item"><summary><span>Where can I download Avela?</span></summary><div class="faq-answer"><p>Download the ZIP or tar.gz archive from the getting started page, or browse the theme source.</p></div></details>
+<details class="faq-item"><summary><span>Where can I download Avela?</span></summary><div class="faq-answer"><p>Download the ZIP or tar.gz archive from <a href="/getting-started/">getting started</a>, or browse the theme source.</p></div></details>
 
 <details class="faq-item"><summary><span>Does Avela include an AI assistant application?</span></summary><div class="faq-answer"><p>No. Avela provides the documentation interface. You can connect your own server if you want generated answers.</p></div></details>
 
-<details class="faq-item"><summary><span>How do I change the brand and navigation?</span></summary><div class="faq-answer"><p>Edit the shared chrome configuration and sidebar, then sync those values into your content pages. The configuration guide explains where to start.</p></div></details>
+<details class="faq-item"><summary><span>How do I change the brand and navigation?</span></summary><div class="faq-answer"><p>Edit the shared chrome configuration and sidebar, then sync those values into your content pages. The <a href="/configuration/">configuration guide</a> explains where to start.</p></div></details>
 
 ## Search and answers
 
 <details class="faq-item"><summary><span>Can visitors search without an AI model?</span></summary><div class="faq-answer"><p>Yes. The search and question panel can use local documentation indexes in the browser without a model endpoint.</p></div></details>
 
-<details class="faq-item"><summary><span>How do I update the search index?</span></summary><div class="faq-answer"><p>Run the included build-search.py script after editing content, then publish the updated JSON files.</p></div></details>
+<details class="faq-item"><summary><span>How do I update the search index?</span></summary><div class="faq-answer"><p>Follow the <a href="/configuration/#keep-search-current">search update steps</a> after editing content, then publish the updated JSON files.</p></div></details>
 
-<details class="faq-item"><summary><span>Can I connect my own AI service?</span></summary><div class="faq-answer"><p>Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials.</p></div></details>
+<details class="faq-item"><summary><span>Can I connect my own AI service?</span></summary><div class="faq-answer"><p>Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials. Follow the <a href="/configuration/#test-the-endpoint-locally">local endpoint test</a> to try the request path.</p></div></details>
 
 <details class="faq-item"><summary><span>What happens if the assistant endpoint is unavailable?</span></summary><div class="faq-answer"><p>The question panel explains that the service is unavailable and shows results from the local documentation index.</p></div></details>
 

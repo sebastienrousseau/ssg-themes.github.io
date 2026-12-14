@@ -123,3 +123,20 @@ cp -R themes/avela/assets/_root/. public/avela/
 La recherche fonctionne sans modèle. Pour générer des réponses, configurez `assistant_endpoint` avec une URL de même origine. Votre serveur reçoit un objet JSON comme `{"question":"Comment installer le thème ?"}` et renvoie une réponse comme `{"answer":"Consultez les premiers pas."}`. En cas d’échec, Avela affiche les résultats de la recherche locale.
 
 Conservez les clés API sur le serveur et expliquez le traitement des questions dans votre politique de confidentialité.
+
+## Tester le service localement
+
+L’archive contient un serveur de démonstration local. Il renvoie une réponse fixe et ne fait appel à aucun modèle IA. Pour tester le parcours :
+
+1. Ajoutez `assistant_endpoint = "/api/ask"` sous `[all]` dans `themes/avela/chrome/chrome.toml`.
+2. Exécutez la commande de synchronisation, puis générez le site et copiez les ressources avec les commandes ci-dessus.
+3. Lancez `python3 themes/avela/examples/assistant_demo.py`, puis ouvrez `http://127.0.0.1:8000/?open=ask`.
+4. Posez une question : le panneau affiche une réponse de test. Arrêtez le serveur avec Ctrl+C.
+
+Cet exemple écoute uniquement sur votre ordinateur. Pour un vrai modèle, implémentez le même contrat sur votre serveur avec les protections et la politique de confidentialité adaptées. Un hébergement statique ne peut pas exécuter ce service. En cas d’échec ou de délai dépassé, le panneau revient aux résultats locaux. Pour revenir au mode local seul, supprimez `assistant_endpoint` et synchronisez à nouveau.
+
+## Publier et vérifier
+
+Définissez `base_url` dans `themes/avela/ssg.toml` avec l’adresse HTTPS de votre site, régénérez-le et transférez le **contenu** de `public/avela/` vers votre hébergement statique. Configurez l’hébergement à la racine du domaine. Pour un sous-chemin, adaptez les URL relatives à la racine et testez-les. Le serveur Python local sert uniquement à prévisualiser le site.
+
+Après publication, ouvrez les pages dans chaque langue, testez la recherche et la FAQ, puis vérifiez les liens et les URL canoniques et alternatives dans le code source. Si vous utilisez un service d’assistant, vérifiez sa réponse et le repli local avant de soumettre le plan de site aux outils de recherche.

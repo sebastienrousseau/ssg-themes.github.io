@@ -7,7 +7,7 @@
     },
     {
       "q": "Where can I download Avela?",
-      "a": "Download the ZIP or tar.gz archive from the getting started page, or browse the theme source.",
+      "a": "Download the ZIP or tar.gz archive from getting started, or browse the theme source.",
       "src": "/faq/"
     },
     {
@@ -27,12 +27,12 @@
     },
     {
       "q": "How do I update the search index?",
-      "a": "Run the included build-search.py script after editing content, then publish the updated JSON files.",
+      "a": "Follow the search update steps after editing content, then publish the updated JSON files.",
       "src": "/faq/"
     },
     {
       "q": "Can I connect my own AI service?",
-      "a": "Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials.",
+      "a": "Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials. Follow the local endpoint test to try the request path.",
       "src": "/faq/"
     },
     {
@@ -67,7 +67,7 @@
     },
     {
       "q": "Où télécharger Avela ?",
-      "a": "Les archives ZIP et tar.gz sont accessibles depuis la page Premiers pas.",
+      "a": "Les archives ZIP et tar.gz sont accessibles depuis les premiers pas.",
       "src": "/fr/faq/"
     },
     {
@@ -87,12 +87,12 @@
     },
     {
       "q": "Comment actualiser la recherche ?",
-      "a": "Exécutez le script build-search.py après toute modification, puis publiez les fichiers JSON mis à jour.",
+      "a": "Suivez les étapes de mise à jour de la recherche après toute modification, puis publiez les fichiers JSON.",
       "src": "/fr/faq/"
     },
     {
       "q": "Puis-je connecter mon propre service IA ?",
-      "a": "Oui. Configurez une URL de même origine. Votre serveur gère le modèle et protège les clés.",
+      "a": "Oui. Configurez une URL de même origine. Votre serveur gère le modèle et protège les clés. Suivez le test du service local pour essayer le parcours.",
       "src": "/fr/faq/"
     },
     {
