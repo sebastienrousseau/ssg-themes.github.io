@@ -29,7 +29,7 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "archive"
-social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
+social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 ---
 
 # Archive

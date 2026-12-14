@@ -29,8 +29,8 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-2"
-social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 ---
 
 > # Ten quiet minutes every day will outlast one loud hour every month.
@@ -55,4 +55,4 @@ Adjust the time or the activity rather than treating a missed session as a reaso
 
 Which small practice would I like to make easier to return to?
 
-Continue with [Begin with a small task](/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/).
+Continue with [Begin with a small task.](/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/)

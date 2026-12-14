@@ -4,7 +4,7 @@
 name = "Almanac"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Daily-content archive: one entry a day set large in a serif on an opaque paper card over a full-screen photograph, a dated page for every day, an archive grouped by theme and quiet prose pages, with the three-state colour mode control on AAA-gated light, dark and Display P3 tokens. Every brand string comes from front matter."
+description = "A quiet publication theme for short reflections, with a spacious featured page, separate landscape photography and reading columns, an archive grouped by topic, and light, dark and system colour modes."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/almanac/"
 

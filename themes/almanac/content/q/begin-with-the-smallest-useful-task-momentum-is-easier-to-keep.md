@@ -29,8 +29,8 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-0"
-social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 ---
 
 > # Begin with the smallest useful task. Momentum is easier to keep than to find.
@@ -55,4 +55,4 @@ For a report, “started” might mean opening the file and writing three questi
 
 What is the smallest useful action I can take now?
 
-Continue with [Make space for daily practice](/q/ten-quiet-minutes-every-day-will-outlast-one-loud-hour-every/).
+Continue with [Make space for daily practice.](/q/ten-quiet-minutes-every-day-will-outlast-one-loud-hour-every/)

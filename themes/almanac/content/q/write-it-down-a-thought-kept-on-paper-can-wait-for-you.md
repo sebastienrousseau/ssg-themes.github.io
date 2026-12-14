@@ -29,8 +29,8 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-3"
-social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 ---
 
 > # Write it down. A thought kept on paper can wait for you.
@@ -55,4 +55,4 @@ For example, “Ask Maya about the draft on Friday” is easier to use later tha
 
 What would I like to put down so I do not have to hold it in mind?
 
-Continue with [Notice one good thing today](/q/end-the-day-by-naming-one-thing-that-went-well-however-small/).
+Continue with [Notice one good thing today.](/q/end-the-day-by-naming-one-thing-that-went-well-however-small/)

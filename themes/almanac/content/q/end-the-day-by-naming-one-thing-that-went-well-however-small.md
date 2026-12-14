@@ -29,8 +29,8 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-4"
-social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 ---
 
 > # End the day by naming one thing that went well, however small.
@@ -55,4 +55,4 @@ A useful note could be as simple as “I asked for help before the meeting, and 
 
 What is one moment from today that I would like to remember?
 
-Continue with [Write down the thought](/q/write-it-down-a-thought-kept-on-paper-can-wait-for-you/).
+Continue with [Write down the thought.](/q/write-it-down-a-thought-kept-on-paper-can-wait-for-you/)

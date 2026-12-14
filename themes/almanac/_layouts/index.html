@@ -7,12 +7,11 @@
   {{#if feature_action_label}}<a class="feature-intro-link" href="{{feature_action_url}}">{{feature_action_label}} <span aria-hidden="true">↗</span></a>{{/if}}
 </section>{{else}}<h1 class="visually-hidden">{{title}}</h1>{{/if}}
 <div class="feature-frame">
-  <div class="stage stage--feature">
-    <article class="entry">
-      {{!content}}
-      {{#if feature_entry_label}}<a class="feature-entry-link" href="{{feature_entry_url}}">{{feature_entry_label}} <span aria-hidden="true">↗</span></a>{{/if}}
-    </article>
-  </div>
+  <div class="stage stage--feature" aria-hidden="true"></div>
+  <article class="entry feature-entry">
+    {{!content}}
+    {{#if feature_entry_label}}<a class="feature-entry-link" href="{{feature_entry_url}}">{{feature_entry_label}} <span aria-hidden="true">↗</span></a>{{/if}}
+  </article>
 </div>
 {{#if collection_title}}<section class="feature-collection" aria-labelledby="collection-title">
   <div class="collection-heading">

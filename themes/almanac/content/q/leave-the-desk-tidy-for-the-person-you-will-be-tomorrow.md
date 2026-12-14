@@ -29,8 +29,8 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-5"
-social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 ---
 
 > # Leave the desk tidy for the person you will be tomorrow.
@@ -55,4 +55,4 @@ For a shared table, the reset might mean closing the laptop and putting the note
 
 What could I leave ready for my next session?
 
-Continue with [Make a clear plan for today](/q/a-clear-plan-for-one-day-beats-a-vague-plan-for-a-year/).
+Continue with [Make a clear plan for today.](/q/a-clear-plan-for-one-day-beats-a-vague-plan-for-a-year/)

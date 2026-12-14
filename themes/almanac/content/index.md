@@ -48,8 +48,8 @@ collection_3_title: "Evening"
 collection_3_description: "Leave the day a little lighter."
 collection_3_url: "/archive/#evening"
 translation_key: "index"
-social_image: "https://cloudcdn.pro/stocks/images/benjamin-voros-phIFdC6lA4Ea.webp"
-banner: "https://cloudcdn.pro/stocks/images/benjamin-voros-phIFdC6lA4Ea-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 ---
 
 12 January 2026

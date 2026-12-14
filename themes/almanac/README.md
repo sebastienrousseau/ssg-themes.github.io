@@ -1,6 +1,6 @@
 # Almanac
 
-A site-tier theme for a daily-content archive: one short entry a day, set large in a serif on an opaque paper card over a full-screen photograph; a dated page for every day and a canonical page for every entry; an archive grouped by theme; quiet prose pages; and a not-found page. A plain top bar carries up to three links, the search slot and a three-state colour mode control. Light, dark and Display P3 tokens are gated at WCAG AAA.
+A site-tier theme for short reflections: a spacious featured page, a separate landscape image and reading column for each entry, an archive grouped by theme, quiet prose pages and a not-found page. A plain top bar carries up to three links, the search slot and a three-state colour mode control. Light, dark and Display P3 tokens are gated at WCAG AAA.
 
 - **Demo:** <https://themes.static-site-generator.com/almanac/>
 - **Licence:** MIT, sample content included
@@ -31,10 +31,10 @@ the archive and both colour modes after deployment.
 
 | File | Role |
 | --- | --- |
-| `_layouts/base.html` | The shell: head, CSP (one image host from front matter), Open Graph, icons, JSON-LD (`WebSite`, `WebPage`), the photograph, `{{> header}}`, main region, `{{> footer}}` |
+| `_layouts/base.html` | The shell: head, CSP (one image host from front matter), Open Graph, icons, JSON-LD (`WebSite`, `WebPage`), `{{> header}}`, main region, `{{> footer}}` |
 | `_layouts/header.html`, `footer.html` | Top bar with the brand, up to three links, the search slot and the mode control; footer with the copyright line, up to three links and the SSG credit |
 | `_layouts/partials/csp.html`, `partials/backdrop.html` | The Content-Security-Policy, and the one rule that sets a page's photograph |
-| `_layouts/index.html`, `quote.html` | Today's entry, and a dated or canonical entry page: the entry on its card over the photograph |
+| `_layouts/index.html`, `quote.html` | Today's entry and a dated or canonical entry page, with a separate photograph and reading column |
 | `_layouts/page.html`, `404.html` | Prose page (the archive and about pages) and the not-found page |
 | `_layouts/styles.css` | Design tokens (light, dark, Display P3) and components; no framework |
 | `_layouts/theme-init.js`, `main.js` | Applies a stored mode before first paint; the system, light and dark mode control |
@@ -61,7 +61,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | --- | --- | --- |
 | `brand_name` | Wordmark in the top bar | yes |
 | `og_type` | Open Graph type (`website` or `article`) | yes |
-| `banner` | The page's full-screen photograph (absolute URL), shown from 48rem wide; without it, and on narrower screens, the page sits on plain paper | no |
+| `banner` | The page's photograph (absolute URL), shown in a separate frame; article pages omit the frame when it is absent | no |
 | `social_image` | Open Graph, Twitter card and JSON-LD image (absolute URL) | no |
 | `img_origin` | The one extra origin the CSP allows for images | with `banner` or icons |
 | `icon_ico`, `touch_icon` | Favicon and apple-touch-icon (absolute URLs) | no |
@@ -79,7 +79,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 
 ## Accessibility
 
-Text never sits on the photograph: the top bar, the entry card and the footer are opaque, so every run of text has a flat, known ground and the contrast gates measure it. The photograph is decoration, painted by CSS, and carries no meaning. Every link and control is at least 44 by 44 pixels.
+Text never sits on the photograph: the top bar, the entry card and the footer are opaque, so every run of text has a flat, known ground and the contrast gates measure it. Photographs are decorative and separated from the reading column. The same image is used in light, dark and system appearances. Every link and control is at least 44 by 44 pixels.
 
 ## Known limits
 

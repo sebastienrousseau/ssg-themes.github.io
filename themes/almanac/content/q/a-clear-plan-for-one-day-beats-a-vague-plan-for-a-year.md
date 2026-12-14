@@ -29,8 +29,8 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-1"
-social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 ---
 
 > # A clear plan for one day beats a vague plan for a year.
@@ -55,4 +55,4 @@ For example, an outcome might be “send the proposal.” The first action could
 
 What is one outcome I can make room for today?
 
-Continue with [Begin with a small task](/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/).
+Continue with [Begin with a small task.](/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/)

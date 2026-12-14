@@ -2,9 +2,8 @@
  * Almanac: site stylesheet. SPDX-License-Identifier: MIT
  *
  * A quiet, typographic archive of daily entries: one entry a day, set
- * large in a serif on an opaque paper card over a full-screen photograph,
- * with an archive and prose pages on plain paper. One stylesheet, no
- * framework.
+ * large in a serif beneath a framed photograph, with an archive and
+ * prose pages on plain paper. One stylesheet, no framework.
  *
  * Colours are the gallery's design tokens, declared for light, for a
  * dark operating system (unless the visitor chose light) and for an
@@ -12,8 +11,8 @@
  * screens. scripts/contrast.py holds every pair to WCAG AAA (text 7:1,
  * non-text 3:1).
  *
- * Text never sits on the photograph. The header, the entry card and the
- * footer are opaque, so every run of text has a known, flat ground.
+ * Text never sits on the photograph, so every run of text has a known,
+ * flat ground.
  */
 
 /* Light: the default, and what an unstamped light-preferring viewer
@@ -117,15 +116,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Full-screen photograph -------------------------------------------------
-   A page whose front matter names a `banner` gets the class has-backdrop,
-   and partials/backdrop.html sets the image on the stage that fills the
-   space between the top bar and the footer, from 48rem up. On a phone the
-   stage is a short band, and the photo (a cross-origin request) became
-   the page's largest paint, about a second after the quote; there the
-   stage keeps its soft surface and the photo is never fetched. It is
-   decoration, painted by CSS rather than an <img>: it carries no meaning,
-   and no text is ever laid on it. */
+/* The featured photograph is decorative and sits apart from the text. */
 .has-backdrop .stage {
   background-color: var(--surface-soft);
   background-size: cover;
@@ -322,8 +313,7 @@ main > * {
   flex: 1 0 auto;
 }
 
-/* The daily entry: an opaque paper card, centred in the space between
-   header and footer, with the photograph around it. */
+/* Shared entry layout. */
 .stage {
   display: flex;
   align-items: center;
@@ -674,18 +664,22 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   padding: 0 clamp(1rem, 3.2vw, 3.5rem);
 }
 .stage--feature {
-  min-height: clamp(33rem, 65vw, 47rem);
-  padding: clamp(1.25rem, 5vw, 4.5rem);
+  width: 100%;
+  min-height: 0;
+  max-width: calc(48rem * var(--almanac-phi));
+  aspect-ratio: 1.618 / 1;
+  margin-inline: auto;
+  padding: 0;
   border-radius: clamp(1.25rem, 2.5vw, 2rem);
   overflow: hidden;
 }
-.stage--feature .entry {
-  max-width: 43rem;
-  padding: clamp(2rem, 5vw, 4.5rem);
-  border-radius: clamp(1.25rem, 2vw, 1.75rem);
-  box-shadow: 0 1.5rem 4rem rgb(0 0 0 / .16);
+.feature-entry {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 6rem) clamp(1rem, 3vw, 2rem);
+  border-radius: 0;
 }
-.stage--feature .entry :is(h1, h2) {
+.feature-entry :is(h1, h2) {
   font-size: clamp(1.8rem, 1.3rem + 2vw, 3.2rem);
   line-height: 1.22;
   letter-spacing: -.025em;
@@ -739,7 +733,58 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .collection-arrow { align-self: end; font-size: 1.35rem; }
 @media (max-width: 42rem) {
   .feature-intro { padding-top: 3.75rem; }
-  .stage--feature { min-height: 34rem; }
+  .stage--feature { min-height: 0; }
   .collection-grid { grid-template-columns: 1fr; }
   .collection-item { min-height: 12rem; }
+}
+
+/* Photography is a separate chapter from text: it never grows with the
+   article or touches the footer, and both modes keep an opaque reading area. */
+.article-layout {
+  flex: 0 0 auto;
+  width: 100%;
+  padding: clamp(1rem, 3.2vw, 3.5rem) clamp(1rem, 3.2vw, 3.5rem) clamp(4rem, 8vw, 7rem);
+}
+.article-media {
+  width: 100%;
+  max-width: calc(40rem * var(--almanac-phi));
+  aspect-ratio: 1.618 / 1;
+  margin-inline: auto;
+  border-radius: clamp(1.25rem, 2.5vw, 2rem);
+  background-color: var(--surface-soft);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.article-entry {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 6rem) clamp(.25rem, 2vw, 1.5rem);
+  border-radius: 0;
+  background: var(--bg);
+}
+.article-entry blockquote h1 {
+  font-size: clamp(2.25rem, 1.6rem + 2.4vw, 4.25rem);
+  line-height: 1.15;
+  letter-spacing: -.03em;
+}
+.article-entry > p, .article-entry > ol { font-size: clamp(1.0625rem, 1rem + .25vw, 1.1875rem); }
+.article-return {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.article-return a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 48px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.article-return a:hover { text-decoration: underline; }
+@media (max-width: 42rem) {
+  .article-layout { padding-top: 1rem; }
+  .article-entry { padding-inline: .25rem; }
 }
