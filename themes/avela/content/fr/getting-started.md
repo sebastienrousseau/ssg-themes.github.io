@@ -1,8 +1,8 @@
 ---
-title: "Documentation d’assistant IA : premiers pas"
-description: "Découvrez un exemple de configuration, du choix d’un modèle à la connexion d’une messagerie et à la première conversation."
-keywords: "installation, premiers pas, première conversation, messagerie, fournisseur"
-author: "Your Organisation"
+title: "Premiers pas avec le thème de documentation Avela"
+description: "Téléchargez Avela, découvrez ses mises en page et préparez un site de documentation avec recherche et identité personnalisée."
+keywords: "Avela, thème documentation, installation, générateur de site statique"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "fr"
@@ -25,28 +25,28 @@ favicon_ico: "/favicon.ico"
 favicon_svg: ""
 apple_touch_icon: ""
 og_image: ""
-org_name: "Your Organisation"
-org_url: "https://example.com/"
+org_name: "SSG Theme Suite"
+org_url: "https://themes.static-site-generator.com/"
 search_index: "/search.json"
 qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: "howto"
 top_1_label: "Source"
 top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
-ver_current: "1.0"
-copyright: "© 2026 Your Organisation. Released under the MIT licence."
+ver_current: "v0.0.1"
+copyright: "Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
 home_url: "/fr/"
 lang_code: "FR"
 lang_links: "<li><a href=\"/\" hreflang=\"en-GB\" lang=\"en-GB\">English (GB)</a></li><li><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\" aria-current=\"true\">Français</a></li>"
 top_2_label: "FAQ"
 top_2_url: "/faq/"
-ver_links: "<li><a href=\"/\" aria-current=\"true\">1.0 (latest)</a></li><li><a href=\"https://example.com/releases\">Toutes les versions</a></li>"
+ver_links: "<li><a href=\"/\" aria-current=\"true\">v0.0.1</a></li>"
 foot_1_label: "Aide"
 foot_1_url: "/faq/"
 foot_2_label: "Interroger la documentation"
 foot_2_url: "/fr/?open=ask"
-footer_note: "Un thème de documentation avec du contenu d’exemple"
+footer_note: "Une documentation pour des réponses claires"
 t_skip: "Aller au contenu"
 t_menu: "Sections"
 t_search: "Rechercher"
@@ -73,7 +73,7 @@ t_search_placeholder: "Rechercher dans toutes les pages…"
 t_search_hint: "Saisissez votre recherche. Les résultats sont classés hors ligne, dans votre navigateur."
 t_no_match: "Aucun résultat. Essayez une autre formulation."
 t_ask_label: "Posez une question sur la documentation"
-t_ask_placeholder: "Par exemple : comment connecter une application de messagerie ?"
+t_ask_placeholder: "Par exemple : comment actualiser l’index de recherche ?"
 t_ask_button: "Demander"
 t_assistant_fallback: "L’assistant est indisponible. Voici les résultats de la documentation."
 t_answer_direct: "Réponse directe"
@@ -92,39 +92,21 @@ t_built_with: "Construit avec"
 # End of theme chrome.
 ---
 
-Ce guide illustre la documentation d’un assistant fictif. Avela fournit le thème de documentation, pas l’application d’assistant. Remplacez les commandes, fournisseurs et intégrations d’exemple par des étapes vérifiées pour votre produit.
+Avela est un thème de documentation avec des pages adaptatives, une recherche, une FAQ et des modes clair et sombre. Ce thème n’est pas une application d’assistant IA.
 
-## Avant de publier
+## Télécharger le thème
 
-1. Remplacez l’adresse de téléchargement fictive et testez l’installation.
-2. Présentez les fournisseurs, prérequis et intégrations réellement pris en charge.
-3. Actualisez la navigation, l’index de recherche et la FAQ.
-4. Testez une première conversation et expliquez les choix de confidentialité et d’approbation.
+Téléchargez [l’archive ZIP d’Avela](https://themes.static-site-generator.com/downloads/avela.zip) ou [l’archive tar.gz](https://themes.static-site-generator.com/downloads/avela.tar.gz). Le [code source du thème](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela) est également disponible.
 
-Consultez le [code source et les notes du thème](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela) pour le personnaliser.
+## Découvrir les fichiers
 
-## Exemple d’installation
+Le dossier `_layouts/` contient les mises en page et les styles. Rédigez vos pages dans `content/` et adaptez la navigation et les libellés partagés dans `chrome/chrome.toml`. Le fichier README du thème décrit les réglages et la génération du site.
 
-Cette commande utilise une adresse fictive. Remplacez-la par l’adresse de publication de votre produit.
+## Personnaliser votre site
 
-Adaptez les étapes suivantes à votre produit avant de publier votre documentation.
+1. Remplacez l’identité Avela, la navigation et les pages de démonstration par les informations de votre produit.
+2. Définissez l’adresse du site et vérifiez le titre et la description de chaque page.
+3. Actualisez les index de recherche et de questions après chaque modification du contenu.
+4. Générez le site et vérifiez les liens, la navigation et l’affichage sur plusieurs écrans.
 
-```sh
-curl -LO https://example.com/releases/assistant-1.0.0.tar.gz
-tar -xzf assistant-1.0.0.tar.gz
-./assistant --version
-```
-
-## Choisir un fournisseur
-
-Indiquez le fournisseur de modèles dans `config.yaml`. L’assistant le lit au démarrage.
-
-## Tenir une première conversation
-
-Lancez l’assistant dans le terminal et posez-lui une question.
-
-```sh
-./assistant chat
-```
-
-<div class="admonition" data-type="note"><span class="admonition-title">Remarque</span><p>Cet exemple décrit une étape d’approbation. Vérifiez le fonctionnement de votre propre produit.</p></div>
+Consultez la [configuration en anglais](/configuration/) pour la recherche et le service d’assistant facultatif.

@@ -1,8 +1,8 @@
 ---
-title: "AI Assistant Documentation FAQ"
-description: "Explore answers about getting started, model providers, privacy, approvals and searching the documentation."
-keywords: "faq, questions, privacy, approvals, providers"
-author: "Your Organisation"
+title: "Avela FAQ: Search, Setup and AI Integration"
+description: "Find answers about downloading and configuring Avela, updating documentation search, language support and optional AI integration."
+keywords: "Avela FAQ, documentation theme, search, setup, AI integration"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
@@ -25,28 +25,28 @@ favicon_ico: "/favicon.ico"
 favicon_svg: ""
 apple_touch_icon: ""
 og_image: ""
-org_name: "Your Organisation"
-org_url: "https://example.com/"
+org_name: "SSG Theme Suite"
+org_url: "https://themes.static-site-generator.com/"
 search_index: "/search.json"
 qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: "faq"
 top_1_label: "Source"
 top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
-ver_current: "1.0"
-copyright: "© 2026 Your Organisation. Released under the MIT licence."
+ver_current: "v0.0.1"
+copyright: "Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
 home_url: "/"
 lang_code: "EN"
 lang_links: "<li><a href=\"/\" hreflang=\"en-GB\" lang=\"en-GB\" aria-current=\"true\">English (GB)</a></li><li><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\">Français</a></li>"
 top_2_label: "FAQ"
 top_2_url: "/faq/"
-ver_links: "<li><a href=\"/\" aria-current=\"true\">1.0 (latest)</a></li><li><a href=\"https://example.com/releases\">All releases</a></li>"
+ver_links: "<li><a href=\"/\" aria-current=\"true\">v0.0.1</a></li>"
 foot_1_label: "Help"
 foot_1_url: "/faq/"
 foot_2_label: "Ask the docs"
 foot_2_url: "/?open=ask"
-footer_note: "A documentation theme with sample content"
+footer_note: "Documentation made for clear answers"
 t_skip: "Skip to content"
 t_menu: "Sections"
 t_search: "Search docs"
@@ -73,7 +73,7 @@ t_search_placeholder: "Search every page…"
 t_search_hint: "Type to search every page. Results are ranked offline, in your browser."
 t_no_match: "No matches. Try a different phrase."
 t_ask_label: "Ask a question about the documentation"
-t_ask_placeholder: "For example: how do I connect a chat app?"
+t_ask_placeholder: "For example: how do I update the search index?"
 t_ask_button: "Ask"
 t_assistant_fallback: "The assistant is unavailable. Showing documentation results instead."
 t_answer_direct: "Direct answer"
@@ -92,36 +92,34 @@ t_built_with: "Built with"
 # End of theme chrome.
 ---
 
+Answers about downloading, configuring and publishing the Avela documentation theme.
+
 ## Getting started
 
-These answers explain the Avela documentation theme and its fictional assistant example. Replace product-specific details with verified information before publishing your own site.
+<details class="faq-item"><summary><span>What is Avela?</span></summary><div class="faq-answer"><p>Avela is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.</p></div></details>
 
-<details class="faq-item"><summary><span>How do I get started?</span></summary><div class="faq-answer"><p>Start with the <a href="/getting-started/">getting started guide</a> to understand the example, then replace its fictional steps with instructions tested for your own product.</p></div></details>
+<details class="faq-item"><summary><span>Where can I download Avela?</span></summary><div class="faq-answer"><p>Download the ZIP or tar.gz archive from the getting started page, or browse the theme source.</p></div></details>
 
-<details class="faq-item"><summary><span>Where do I configure the assistant?</span></summary><div class="faq-answer"><p>The example uses a <code>config.yaml</code> file. Command-line values take precedence over environment values, which take precedence over the file. See the <a href="/configuration/">configuration reference</a>.</p></div></details>
+<details class="faq-item"><summary><span>Does Avela include an AI assistant application?</span></summary><div class="faq-answer"><p>No. Avela provides the documentation interface. You can connect your own server if you want generated answers.</p></div></details>
 
-<details class="faq-item"><summary><span>Which chat apps can I connect?</span></summary><div class="faq-answer"><p>The example guide describes team chat and email. The integrations available to you depend on the product you deploy and how you configure it.</p></div></details>
+<details class="faq-item"><summary><span>How do I change the brand and navigation?</span></summary><div class="faq-answer"><p>Edit the shared chrome configuration and sidebar, then sync those values into your content pages. The configuration guide explains where to start.</p></div></details>
 
-## Models and answers
+## Search and answers
 
-<details class="faq-item"><summary><span>Can I choose a model provider?</span></summary><div class="faq-answer"><p>The fictional assistant configuration illustrates choosing a provider and model in <code>config.yaml</code>. Check your provider’s documentation for available models and requirements.</p></div></details>
+<details class="faq-item"><summary><span>Can visitors search without an AI model?</span></summary><div class="faq-answer"><p>Yes. The search and question panel can use local documentation indexes in the browser without a model endpoint.</p></div></details>
 
-<details class="faq-item"><summary><span>Can I search these docs without an AI model?</span></summary><div class="faq-answer"><p>Yes. Open Search docs or Ask the docs to look up information in the documentation index. A site owner can optionally connect an assistant endpoint; if it is unavailable, Ask the docs falls back to the local index.</p></div></details>
+<details class="faq-item"><summary><span>How do I update the search index?</span></summary><div class="faq-answer"><p>Run the included build-search.py script after editing content, then publish the updated JSON files.</p></div></details>
 
-<details class="faq-item"><summary><span>What if I cannot find an answer?</span></summary><div class="faq-answer"><p>Try a shorter phrase or a different term, then follow a relevant result to its source. You can also browse the sections in the navigation.</p></div></details>
+<details class="faq-item"><summary><span>Can I connect my own AI service?</span></summary><div class="faq-answer"><p>Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials.</p></div></details>
 
-## Privacy and storage
+<details class="faq-item"><summary><span>What happens if the assistant endpoint is unavailable?</span></summary><div class="faq-answer"><p>The question panel explains that the service is unavailable and shows results from the local documentation index.</p></div></details>
 
-<details class="faq-item"><summary><span>Where are conversations stored?</span></summary><div class="faq-answer"><p>The fictional example describes conversations kept in a file on the user’s disk. See <a href="/configuration/">Storage</a> for the sample configuration.</p></div></details>
+## Publishing and privacy
 
-<details class="faq-item"><summary><span>Can I delete a conversation?</span></summary><div class="faq-answer"><p>The fictional example describes storing conversations in a local file. Your own product’s retention and deletion instructions must be checked and documented separately.</p></div></details>
+<details class="faq-item"><summary><span>Are questions sent to a server?</span></summary><div class="faq-answer"><p>Without an assistant endpoint, the question matching and documentation search run in the browser. When an endpoint is configured, questions are sent to that endpoint.</p></div></details>
 
-<details class="faq-item"><summary><span>Does the assistant send information to a model provider?</span></summary><div class="faq-answer"><p>When you use a model provider, requests can be sent to that provider. The destination and data handling depend on your chosen provider and configuration. Review its privacy terms before connecting it.</p></div></details>
+<details class="faq-item"><summary><span>Where should I store model API keys?</span></summary><div class="faq-answer"><p>Keep credentials on your server. Do not place API keys in page content, front matter or browser code.</p></div></details>
 
-## Control and approvals
+<details class="faq-item"><summary><span>Which languages are included?</span></summary><div class="faq-answer"><p>The theme includes English and French pages and interface labels. You can adapt the content and navigation for your own languages.</p></div></details>
 
-<details class="faq-item"><summary><span>What happens before a tool changes files?</span></summary><div class="faq-answer"><p>The example uses approval rules to control tools that change files. Without a rule, a tool that changes files is refused. Review the <a href="/configuration/">approval settings</a> before enabling tools.</p></div></details>
-
-<details class="faq-item"><summary><span>Can I keep the assistant in read-only mode?</span></summary><div class="faq-answer"><p>Yes. In the example configuration, set <code>approvals.read_only</code> to <code>true</code> to refuse tools that write, including tools previously approved in the session.</p></div></details>
-
-<details class="faq-item"><summary><span>Who can approve a tool?</span></summary><div class="faq-answer"><p>An approval rule names the tool and its permitted approvers. The configuration reference includes an example rule for an owner.</p></div></details>
+<details class="faq-item"><summary><span>Does Avela support dark mode?</span></summary><div class="faq-answer"><p>Yes. Readers can choose light or dark mode, or follow their device setting.</p></div></details>

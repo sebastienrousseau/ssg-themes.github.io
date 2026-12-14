@@ -1,8 +1,8 @@
 ---
-title: "Avela | Modèle de documentation pour assistant IA"
-description: "Créez la documentation d’un assistant IA auto-hébergé avec des guides consultables, un exemple de terminal et des pages adaptées aux écrans."
-keywords: "assistant ia, auto-hébergé, messagerie, fournisseurs de modèles, approbations"
-author: "Your Organisation"
+title: "Avela | Thème de documentation IA avec recherche"
+description: "Créez une documentation claire avec Avela : guides adaptatifs, recherche locale, FAQ et connexion facultative à un service d’assistant."
+keywords: "Avela, thème documentation IA, recherche documentaire, générateur de site statique"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "index"
 language: "fr"
@@ -26,28 +26,28 @@ favicon_ico: "/favicon.ico"
 favicon_svg: ""
 apple_touch_icon: ""
 og_image: ""
-org_name: "Your Organisation"
-org_url: "https://example.com/"
+org_name: "SSG Theme Suite"
+org_url: "https://themes.static-site-generator.com/"
 search_index: "/search.json"
 qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: ""
 top_1_label: "Source"
 top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
-ver_current: "1.0"
-copyright: "© 2026 Your Organisation. Released under the MIT licence."
+ver_current: "v0.0.1"
+copyright: "Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
 home_url: "/fr/"
 lang_code: "FR"
 lang_links: "<li><a href=\"/\" hreflang=\"en-GB\" lang=\"en-GB\">English (GB)</a></li><li><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\" aria-current=\"true\">Français</a></li>"
 top_2_label: "FAQ"
 top_2_url: "/faq/"
-ver_links: "<li><a href=\"/\" aria-current=\"true\">1.0 (latest)</a></li><li><a href=\"https://example.com/releases\">Toutes les versions</a></li>"
+ver_links: "<li><a href=\"/\" aria-current=\"true\">v0.0.1</a></li>"
 foot_1_label: "Aide"
 foot_1_url: "/faq/"
 foot_2_label: "Interroger la documentation"
 foot_2_url: "/fr/?open=ask"
-footer_note: "Un thème de documentation avec du contenu d’exemple"
+footer_note: "Une documentation pour des réponses claires"
 t_skip: "Aller au contenu"
 t_menu: "Sections"
 t_search: "Rechercher"
@@ -74,7 +74,7 @@ t_search_placeholder: "Rechercher dans toutes les pages…"
 t_search_hint: "Saisissez votre recherche. Les résultats sont classés hors ligne, dans votre navigateur."
 t_no_match: "Aucun résultat. Essayez une autre formulation."
 t_ask_label: "Posez une question sur la documentation"
-t_ask_placeholder: "Par exemple : comment connecter une application de messagerie ?"
+t_ask_placeholder: "Par exemple : comment actualiser l’index de recherche ?"
 t_ask_button: "Demander"
 t_assistant_fallback: "L’assistant est indisponible. Voici les résultats de la documentation."
 t_answer_direct: "Réponse directe"
@@ -98,7 +98,7 @@ cta_2_label: "Voir le code source"
 cta_2_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
 badge_1: "Guides consultables"
 badge_2: "Service IA facultatif"
-badge_3: "FAQ d’exemple"
+badge_3: "FAQ pratique"
 badge_4: "Recherche hors ligne"
 badge_5: "Premiers pas"
 badge_6: "Guide de configuration"
@@ -107,29 +107,21 @@ badge_6: "Guide de configuration"
 
 <section class="landing-features" aria-labelledby="features-heading">
 <h2 class="visually-hidden" id="features-heading">Fonctionnalités</h2>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Des réponses à portée de main</h3><p>Les lecteurs recherchent dans la documentation et consultent les pages utiles depuis leur navigateur.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Des réponses à portée de main</h3><p>Les lecteurs recherchent dans votre documentation et consultent les pages utiles depuis leur navigateur.</p></article>
 <article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>Une IA selon vos besoins</h3><p>Utilisez la recherche documentaire seule ou connectez votre propre service pour générer des réponses.</p></article>
 <article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Un thème à personnaliser</h3><p>Adaptez les guides, la navigation et la FAQ à votre produit, en français ou en anglais.</p></article>
 </section>
 
 ## Personnaliser le thème
 
-Avela est un thème de documentation statique, pas une application d’assistant IA. Les guides présentent un produit fictif pour illustrer la mise en page. Avant publication, remplacez les commandes, liens et fonctionnalités d’exemple par les informations vérifiées de votre produit.
+Avela est un thème de documentation statique pour présenter votre produit. Téléchargez le thème, adaptez les pages et publiez votre site avec votre générateur.
 
-Consultez le [code source et les notes de configuration](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela), puis adaptez les guides à votre public.
-
-## Exemple d’installation
-
-Cette commande utilise une adresse fictive. Remplacez-la par l’adresse de publication de votre produit.
-
-```sh
-curl -LO https://example.com/releases/assistant-1.0.0.tar.gz
-tar -xzf assistant-1.0.0.tar.gz && ./assistant chat
-```
+<a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/avela.zip">Télécharger Avela · ZIP</a>
 
 ## Pour aller plus loin
 
 <div class="landing-links">
-<a class="landing-link-card" href="/fr/getting-started/"><h3>Premiers pas</h3><p>Installer, connecter une messagerie et tenir une première conversation.</p></a>
-<a class="landing-link-card" href="/configuration/" hreflang="en"><h3>Configuration (en anglais)</h3><p>Découvrez les réglages fictifs à adapter à votre produit.</p></a>
+<a class="landing-link-card" href="/fr/getting-started/"><h3>Premiers pas</h3><p>Téléchargez Avela et préparez votre documentation.</p></a>
+<a class="landing-link-card" href="/configuration/" hreflang="en"><h3>Configuration (en anglais)</h3><p>Configurez la navigation, la recherche et le service d’assistant facultatif.</p></a>
+<a class="landing-link-card" href="/faq/" hreflang="en"><h3>FAQ (en anglais)</h3><p>Trouvez des réponses pratiques sur le thème.</p></a>
 </div>

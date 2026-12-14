@@ -1,8 +1,8 @@
 ---
-title: "Avela | AI Assistant Documentation Template"
-description: "Create documentation for a self-hosted AI assistant with searchable guides, an interactive terminal example and responsive English and French layouts."
-keywords: "ai assistant, self-hosted, chat apps, model providers, tool approvals, documentation"
-author: "Your Organisation"
+title: "Avela | AI Documentation Theme with Search"
+description: "Build clear AI product documentation with Avela: responsive guides, local search, a helpful FAQ and an optional assistant endpoint."
+keywords: "Avela, AI documentation theme, documentation search, static site generator"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "index"
 language: "en-GB"
@@ -26,28 +26,28 @@ favicon_ico: "/favicon.ico"
 favicon_svg: ""
 apple_touch_icon: ""
 og_image: ""
-org_name: "Your Organisation"
-org_url: "https://example.com/"
+org_name: "SSG Theme Suite"
+org_url: "https://themes.static-site-generator.com/"
 search_index: "/search.json"
 qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: ""
 top_1_label: "Source"
 top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
-ver_current: "1.0"
-copyright: "© 2026 Your Organisation. Released under the MIT licence."
+ver_current: "v0.0.1"
+copyright: "Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
 home_url: "/"
 lang_code: "EN"
 lang_links: "<li><a href=\"/\" hreflang=\"en-GB\" lang=\"en-GB\" aria-current=\"true\">English (GB)</a></li><li><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\">Français</a></li>"
 top_2_label: "FAQ"
 top_2_url: "/faq/"
-ver_links: "<li><a href=\"/\" aria-current=\"true\">1.0 (latest)</a></li><li><a href=\"https://example.com/releases\">All releases</a></li>"
+ver_links: "<li><a href=\"/\" aria-current=\"true\">v0.0.1</a></li>"
 foot_1_label: "Help"
 foot_1_url: "/faq/"
 foot_2_label: "Ask the docs"
 foot_2_url: "/?open=ask"
-footer_note: "A documentation theme with sample content"
+footer_note: "Documentation made for clear answers"
 t_skip: "Skip to content"
 t_menu: "Sections"
 t_search: "Search docs"
@@ -74,7 +74,7 @@ t_search_placeholder: "Search every page…"
 t_search_hint: "Type to search every page. Results are ranked offline, in your browser."
 t_no_match: "No matches. Try a different phrase."
 t_ask_label: "Ask a question about the documentation"
-t_ask_placeholder: "For example: how do I connect a chat app?"
+t_ask_placeholder: "For example: how do I update the search index?"
 t_ask_button: "Ask"
 t_assistant_fallback: "The assistant is unavailable. Showing documentation results instead."
 t_answer_direct: "Direct answer"
@@ -98,7 +98,7 @@ cta_2_label: "View the source"
 cta_2_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
 badge_1: "Searchable guides"
 badge_2: "Optional AI endpoint"
-badge_3: "Sample FAQ"
+badge_3: "Helpful FAQ"
 badge_4: "Offline search"
 badge_5: "Getting started"
 badge_6: "Configuration guide"
@@ -107,65 +107,38 @@ badge_6: "Configuration guide"
 
 <section class="landing-features" aria-labelledby="features-heading">
 <h2 class="visually-hidden" id="features-heading">Features</h2>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Answers close at hand</h3><p>Readers can search the documentation and browse relevant pages directly in their browser.</p></article>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>AI on your terms</h3><p>Use local documentation search on its own, or connect your own assistant endpoint for generated answers.</p></article>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Ready to make yours</h3><p>Adapt the sample guides, navigation and FAQ to explain your own product in English or French.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Answers close at hand</h3><p>Readers can search your documentation and open relevant pages directly in their browser.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>AI on your terms</h3><p>Use documentation search on its own, or connect your own assistant endpoint for generated answers.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Ready to make yours</h3><p>Adapt the guides, navigation and FAQ to explain your product in English or French.</p></article>
 </section>
 
-## Explore a sample conversation
+## Explore the experience
 
-This interactive example uses prepared responses. It runs in your browser and does not connect to an AI model.
+Try the interactive illustration below. Its replies are prepared in advance and it does not connect to an AI model.
 
-<figure class="tui-demo tui-interactive" aria-label="Interactive terminal demo: type help to see what it answers">
-<div class="tui-demo-titlebar"><span class="tui-demo-dot r"></span><span class="tui-demo-dot y"></span><span class="tui-demo-dot g"></span><span class="tui-demo-title">assistant chat · demo</span></div>
-<div class="tui-demo-body" id="tuiBody"><p class="tui-line dim">$ assistant chat</p><p class="tui-line dim">session 4f2a · provider=local · workspace=~/projects</p><p class="tui-line dim">type <kbd>help</kbd> or ask anything · <kbd>Ctrl</kbd>+<kbd>L</kbd> clears</p></div>
-<form class="tui-input-form" id="tuiForm" autocomplete="off" data-thinking="thinking…"><span class="tui-prompt" aria-hidden="true">you ›</span><label class="visually-hidden" for="tuiInput">Type a message to the demo assistant</label><input id="tuiInput" type="text" class="tui-input" placeholder="try: help, list chat apps, how do approvals work" autocomplete="off" spellcheck="false"><button type="submit" class="tui-send">Send</button></form>
+<figure class="tui-demo tui-interactive" aria-label="Interactive documentation example">
+<div class="tui-demo-titlebar"><span class="tui-demo-dot r"></span><span class="tui-demo-dot y"></span><span class="tui-demo-dot g"></span><span class="tui-demo-title">Documentation assistant · example</span></div>
+<div class="tui-demo-body" id="tuiBody"><p class="tui-line dim">Ask about search, themes or getting started.</p><p class="tui-line dim">Type <kbd>help</kbd> for suggestions. <kbd>Ctrl</kbd>+<kbd>L</kbd> clears the conversation.</p></div>
+<form class="tui-input-form" id="tuiForm" autocomplete="off" data-thinking="thinking…"><span class="tui-prompt" aria-hidden="true">you ›</span><label class="visually-hidden" for="tuiInput">Type a message to the demonstration</label><input id="tuiInput" type="text" class="tui-input" placeholder="Try: how does search work?" autocomplete="off" spellcheck="false"><button type="submit" class="tui-send">Send</button></form>
 <div class="tui-replies" hidden>
-<div data-reply data-match="^(help|\?)$"><strong>assistant ›</strong> Try: <code>list chat apps</code>, <code>list providers</code>, <code>how do approvals work</code>, or ask anything else.</div>
-<div data-reply data-match="chat|apps?"><strong>assistant ›</strong> Every chat app connects through the same interface. See <a href="/getting-started/">Getting started</a>.</div>
-<div data-reply data-match="provider|model" data-tool="→ read config.yaml|← provider settings"><strong>assistant ›</strong> Providers are set in one place. See <a href="/configuration/">Configuration</a>.</div>
-<div data-reply data-match="approv|tool"><strong>assistant ›</strong> This sample describes approval rules. See <a href="/faq/">Questions and answers</a>.</div>
-<div data-reply><strong>assistant ›</strong> I have no answer for that in this demo. Try <code>help</code>, or press <kbd>Ctrl</kbd>+<kbd>K</kbd> to search the docs.</div>
+<div data-reply data-match="^(help|\?)$"><strong>assistant ›</strong> Try asking about <code>search</code>, <code>theme</code> or <code>getting started</code>.</div>
+<div data-reply data-match="search|index"><strong>assistant ›</strong> Avela searches an index in your browser. Learn how to update it in <a href="/configuration/">configuration</a>.</div>
+<div data-reply data-match="theme|dark|light"><strong>assistant ›</strong> Avela includes light and dark modes, plus a system setting.</div>
+<div data-reply data-match="start|install|download"><strong>assistant ›</strong> Find the theme archives and setup steps in <a href="/getting-started/">getting started</a>.</div>
+<div data-reply><strong>assistant ›</strong> This illustration has a few prepared replies. Use Search docs to find more information.</div>
 </div>
 </figure>
 
 ## Make the theme yours
 
-Avela is a static documentation theme, not an AI assistant application. The guides below use a fictional product to demonstrate the layout. Before publishing, replace the sample commands, capabilities, links and policies with information verified for your product.
+Avela is a static documentation theme for explaining your product. Download the theme, adapt the pages and publish with your static site generator.
 
-Start with the [theme source and setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela), then adapt the [sample configuration](/configuration/) and [FAQ](/faq/).
-
-## Example installation
-
-These commands use a placeholder address. Replace it with your product’s release URL before publishing.
-
-<div class="tabs" data-tabs="install">
-  <div class="tab-list" data-label="Install method">
-    <button type="button" data-selected>Package</button>
-    <button type="button">Container</button>
-  </div>
-  <div class="tab-panel">
-
-```sh
-curl -LO https://example.com/releases/assistant-1.0.0.tar.gz
-tar -xzf assistant-1.0.0.tar.gz
-./assistant --version
-```
-
-  </div>
-  <div class="tab-panel">
-
-```sh
-podman run --rm -it example.com/assistant:1.0.0 --version
-```
-
-  </div>
-</div>
+<a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/avela.zip">Download Avela · ZIP</a>
 
 ## Where to next
 
 <div class="landing-links">
-<a class="landing-link-card" href="/getting-started/"><h3>Getting started</h3><p>Install, connect a chat app and hold a first conversation.</p></a>
-<a class="landing-link-card" href="/configuration/"><h3>Configuration</h3><p>Explore example settings and learn how to adapt the documentation.</p></a>
-<a class="landing-link-card" href="/faq/"><h3>Questions and answers</h3><p>Answers about this theme and its sample assistant.</p></a>
+<a class="landing-link-card" href="/getting-started/"><h3>Getting started</h3><p>Download Avela and prepare your documentation.</p></a>
+<a class="landing-link-card" href="/configuration/"><h3>Configuration</h3><p>Set up navigation, search and your optional assistant endpoint.</p></a>
+<a class="landing-link-card" href="/faq/"><h3>Questions and answers</h3><p>Find practical answers about the theme.</p></a>
 </div>

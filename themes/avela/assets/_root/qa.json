@@ -1,63 +1,63 @@
 {
   "pairs": [
     {
-      "q": "How do I get started?",
-      "a": "Start with the getting started guide to understand the example, then replace its fictional steps with instructions tested for your own product.",
+      "q": "What is Avela?",
+      "a": "Avela is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.",
       "src": "/faq/"
     },
     {
-      "q": "Where do I configure the assistant?",
-      "a": "The example uses a config.yaml file. Command-line values take precedence over environment values, which take precedence over the file. See the configuration reference.",
+      "q": "Where can I download Avela?",
+      "a": "Download the ZIP or tar.gz archive from the getting started page, or browse the theme source.",
       "src": "/faq/"
     },
     {
-      "q": "Which chat apps can I connect?",
-      "a": "The example guide describes team chat and email. The integrations available to you depend on the product you deploy and how you configure it.",
+      "q": "Does Avela include an AI assistant application?",
+      "a": "No. Avela provides the documentation interface. You can connect your own server if you want generated answers.",
       "src": "/faq/"
     },
     {
-      "q": "Can I choose a model provider?",
-      "a": "The fictional assistant configuration illustrates choosing a provider and model in config.yaml. Check your provider’s documentation for available models and requirements.",
+      "q": "How do I change the brand and navigation?",
+      "a": "Edit the shared chrome configuration and sidebar, then sync those values into your content pages. The configuration guide explains where to start.",
       "src": "/faq/"
     },
     {
-      "q": "Can I search these docs without an AI model?",
-      "a": "Yes. Open Search docs or Ask the docs to look up information in the documentation index. A site owner can optionally connect an assistant endpoint; if it is unavailable, Ask the docs falls back to the local index.",
+      "q": "Can visitors search without an AI model?",
+      "a": "Yes. The search and question panel can use local documentation indexes in the browser without a model endpoint.",
       "src": "/faq/"
     },
     {
-      "q": "What if I cannot find an answer?",
-      "a": "Try a shorter phrase or a different term, then follow a relevant result to its source. You can also browse the sections in the navigation.",
+      "q": "How do I update the search index?",
+      "a": "Run the included build-search.py script after editing content, then publish the updated JSON files.",
       "src": "/faq/"
     },
     {
-      "q": "Where are conversations stored?",
-      "a": "The fictional example describes conversations kept in a file on the user’s disk. See Storage for the sample configuration.",
+      "q": "Can I connect my own AI service?",
+      "a": "Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials.",
       "src": "/faq/"
     },
     {
-      "q": "Can I delete a conversation?",
-      "a": "The fictional example describes storing conversations in a local file. Your own product’s retention and deletion instructions must be checked and documented separately.",
+      "q": "What happens if the assistant endpoint is unavailable?",
+      "a": "The question panel explains that the service is unavailable and shows results from the local documentation index.",
       "src": "/faq/"
     },
     {
-      "q": "Does the assistant send information to a model provider?",
-      "a": "When you use a model provider, requests can be sent to that provider. The destination and data handling depend on your chosen provider and configuration. Review its privacy terms before connecting it.",
+      "q": "Are questions sent to a server?",
+      "a": "Without an assistant endpoint, the question matching and documentation search run in the browser. When an endpoint is configured, questions are sent to that endpoint.",
       "src": "/faq/"
     },
     {
-      "q": "What happens before a tool changes files?",
-      "a": "The example uses approval rules to control tools that change files. Without a rule, a tool that changes files is refused. Review the approval settings before enabling tools.",
+      "q": "Where should I store model API keys?",
+      "a": "Keep credentials on your server. Do not place API keys in page content, front matter or browser code.",
       "src": "/faq/"
     },
     {
-      "q": "Can I keep the assistant in read-only mode?",
-      "a": "Yes. In the example configuration, set approvals.read_only to true to refuse tools that write, including tools previously approved in the session.",
+      "q": "Which languages are included?",
+      "a": "The theme includes English and French pages and interface labels. You can adapt the content and navigation for your own languages.",
       "src": "/faq/"
     },
     {
-      "q": "Who can approve a tool?",
-      "a": "An approval rule names the tool and its permitted approvers. The configuration reference includes an example rule for an owner.",
+      "q": "Does Avela support dark mode?",
+      "a": "Yes. Readers can choose light or dark mode, or follow their device setting.",
       "src": "/faq/"
     }
   ]

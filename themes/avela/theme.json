@@ -5,7 +5,7 @@
   "category": "Documentation",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Documentation for an AI assistant product in many locales: a top bar with search, version and language menus, a collapsible section sidebar, docs pages with a table of contents, breadcrumbs and previous and next links, a landing page with an interactive terminal demo, and an offline search and ask dialog. Every brand string and interface label comes from front matter, so each locale carries its own words.",
   "author": "SSG Theme Suite",
   "license": "MIT",

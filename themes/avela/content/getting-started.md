@@ -1,8 +1,8 @@
 ---
-title: "AI Assistant Documentation: Getting Started"
-description: "Follow a sample setup for an AI assistant, from choosing a model provider to connecting a chat app and starting a conversation."
-keywords: "install, getting started, first conversation, chat app, provider"
-author: "Your Organisation"
+title: "Get Started with the Avela Documentation Theme"
+description: "Download Avela, explore its layouts and content, and prepare your documentation site with searchable guides and your own brand."
+keywords: "Avela, documentation theme, installation, static site generator"
+author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
@@ -25,28 +25,28 @@ favicon_ico: "/favicon.ico"
 favicon_svg: ""
 apple_touch_icon: ""
 og_image: ""
-org_name: "Your Organisation"
-org_url: "https://example.com/"
+org_name: "SSG Theme Suite"
+org_url: "https://themes.static-site-generator.com/"
 search_index: "/search.json"
 qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: "howto"
 top_1_label: "Source"
 top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
-ver_current: "1.0"
-copyright: "© 2026 Your Organisation. Released under the MIT licence."
+ver_current: "v0.0.1"
+copyright: "Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
 home_url: "/"
 lang_code: "EN"
 lang_links: "<li><a href=\"/\" hreflang=\"en-GB\" lang=\"en-GB\" aria-current=\"true\">English (GB)</a></li><li><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\">Français</a></li>"
 top_2_label: "FAQ"
 top_2_url: "/faq/"
-ver_links: "<li><a href=\"/\" aria-current=\"true\">1.0 (latest)</a></li><li><a href=\"https://example.com/releases\">All releases</a></li>"
+ver_links: "<li><a href=\"/\" aria-current=\"true\">v0.0.1</a></li>"
 foot_1_label: "Help"
 foot_1_url: "/faq/"
 foot_2_label: "Ask the docs"
 foot_2_url: "/?open=ask"
-footer_note: "A documentation theme with sample content"
+footer_note: "Documentation made for clear answers"
 t_skip: "Skip to content"
 t_menu: "Sections"
 t_search: "Search docs"
@@ -73,7 +73,7 @@ t_search_placeholder: "Search every page…"
 t_search_hint: "Type to search every page. Results are ranked offline, in your browser."
 t_no_match: "No matches. Try a different phrase."
 t_ask_label: "Ask a question about the documentation"
-t_ask_placeholder: "For example: how do I connect a chat app?"
+t_ask_placeholder: "For example: how do I update the search index?"
 t_ask_button: "Ask"
 t_assistant_fallback: "The assistant is unavailable. Showing documentation results instead."
 t_answer_direct: "Direct answer"
@@ -92,54 +92,21 @@ t_built_with: "Built with"
 # End of theme chrome.
 ---
 
-This guide demonstrates how you might document a fictional AI assistant. Avela supplies the documentation theme, not the assistant application. The commands, provider names and integrations below are examples; replace them with verified steps for your own product.
+Avela gives your documentation a clear starting point: responsive layouts, search, a question-and-answer panel and light and dark themes. It is a documentation theme, not an AI assistant application.
 
-## Before you publish
+## Get the theme
 
-1. Replace the placeholder download URL and confirm the installation steps on a supported system.
-2. Document your real model providers, prerequisites and supported integrations.
-3. Update the navigation, search index and FAQ to match the pages you publish.
-4. Test a first conversation and document any approval or privacy choices.
+Download the [Avela ZIP archive](https://themes.static-site-generator.com/downloads/avela.zip) or [tar.gz archive](https://themes.static-site-generator.com/downloads/avela.tar.gz). You can also browse the [theme source](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela).
 
-For the theme files and configuration, see the [Avela source and setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela).
+## Explore the files
 
-## Install
+The `_layouts/` directory holds the page layouts and styles. Write pages in `content/` and update the shared navigation and interface labels in `chrome/chrome.toml`. The theme’s README explains the available keys and how to build with the static site generator.
 
-This example uses a placeholder download address. Replace it with your product’s release URL and installation steps before publishing.
+## Make it your own
 
-```sh
-curl -LO https://example.com/releases/assistant-1.0.0.tar.gz
-tar -xzf assistant-1.0.0.tar.gz
-./assistant --version
-```
+1. Replace the Avela branding, navigation and sample pages with your own product information.
+2. Set your site URL in the generator configuration and verify page titles and descriptions.
+3. Rebuild the search and question indexes after changing the content.
+4. Build and review your site at different screen sizes, then test navigation and links.
 
-<div class="admonition" data-type="tip"><span class="admonition-title">Tip</span><p>Document how readers can verify a release before they run it.</p></div>
-
-## Choose a provider
-
-Set the model provider in `config.yaml`. The assistant reads it at start-up.
-
-```yaml
-provider:
-  name: local
-  model: your-model
-```
-
-## Connect a chat app
-
-Turn on one chat app first. You can add more once the first one works.
-
-| Chat app | Needs | Notes |
-| --- | --- | --- |
-| Team chat | A bot token | Answers in the channels you invite it to |
-| Email | An IMAP account | Replies to messages sent to one address |
-
-## Hold a first conversation
-
-Start the assistant in the terminal and ask it something.
-
-```sh
-./assistant chat
-```
-
-<div class="admonition" data-type="note"><span class="admonition-title">Note</span><p>This example describes an approval step for tools that change files. Verify the behaviour for your own product. See <a href="/faq/">Questions and answers</a>.</p></div>
+Continue with [configuration](/configuration/) for search, language and assistant options, or browse the [FAQ](/faq/).
