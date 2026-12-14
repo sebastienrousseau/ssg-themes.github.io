@@ -140,6 +140,7 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
 .brand:hover { color: var(--ink); text-decoration: none; }
 .brand-mark { flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: #000000; color: #ffffff; display: grid; place-items: center; font-size: 14px; font-weight: 700; }
 .brand-mark span { display: inline-block; transform: translateY(-1px); }
+.brand-logo { display: block; flex: 0 0 32px; inline-size: 32px; block-size: 32px; }
 .brand-name { color: var(--ink); font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .brand-name b { color: var(--accent); }
 .topnav-links { display: flex; align-items: center; gap: 4px; font-size: 13.5px; }

@@ -1059,19 +1059,19 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
-          <h3>Assistant</h3>
+          <h3>Avela</h3>
           <p class="tile-subhead">Introduce an assistant with a terminal demo, then guide readers through a collapsible sidebar, search and help pages.</p>
           <p class="tile-callout">3 layouts · AI assistant documentation</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="assistant/" aria-label="View demo: Assistant">View demo</a>
-          <a class="button button-secondary" href="downloads/assistant.zip" aria-label="Download .zip: Assistant" download>.zip</a>
-          <a class="button button-secondary" href="downloads/assistant.tar.gz" aria-label="Download .tar.gz: Assistant" download>.tar.gz</a>
+          <a class="button" href="assistant/" aria-label="View demo: Avela">View demo</a>
+          <a class="button button-secondary" href="downloads/assistant.zip" aria-label="Download .zip: Avela" download>.zip</a>
+          <a class="button button-secondary" href="downloads/assistant.tar.gz" aria-label="Download .tar.gz: Avela" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="assistant/images/card.webp" srcset="assistant/images/card.webp 640w, assistant/images/tn.webp 900w, assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Assistant theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="assistant/images/card.webp" srcset="assistant/images/card.webp 640w, assistant/images/tn.webp 900w, assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Avela theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

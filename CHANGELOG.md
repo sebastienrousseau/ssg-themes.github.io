@@ -11,6 +11,8 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Give the AI assistant demo the Avela name and a distinct mark.
+
 - Replace generic demo navigation names with descriptive theme identities.
 
 - Align the Assistant terminal and footer with the landing-page grid.

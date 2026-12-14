@@ -7,9 +7,10 @@ locales = ["fr"]
 
 [all]
 brand_mark = "A"
-brand_strong = "Assistant"
-brand_rest = " · AI documentation"
-title_suffix = " · Assistant documentation"
+brand_logo = "/avela-mark.svg"
+brand_strong = "Avela"
+brand_rest = ""
+title_suffix = " · Avela"
 theme_color = "#1a3a8a"
 fonts_css = ""
 img_origin = ""

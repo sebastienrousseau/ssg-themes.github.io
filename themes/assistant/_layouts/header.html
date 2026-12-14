@@ -11,7 +11,7 @@
       <span class="visually-hidden">{{t_menu}}</span>
     </button>
     <a class="brand" href="{{home_url}}" rel="home">
-      <span class="brand-mark" aria-hidden="true"><span>{{brand_mark}}</span></span>
+      {{#if brand_logo}}<img class="brand-logo" src="{{brand_logo}}" alt="" width="32" height="32" />{{else}}<span class="brand-mark" aria-hidden="true"><span>{{brand_mark}}</span></span>{{/if}}
       <span class="brand-name"><b>{{brand_strong}}</b>{{brand_rest}}</span>
     </a>
     <span data-ssg-search></span>

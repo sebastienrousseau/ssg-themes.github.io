@@ -1059,19 +1059,19 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
-          <h3>Assistant</h3>
+          <h3>Avela</h3>
           <p class="tile-subhead">La documentation d’un assistant IA en plusieurs langues : recherche, menus de version et de langue, barre latérale des sections, table des matières, démo de terminal interactive et dialogue de recherche et de questions hors ligne. Chaque élément de marque et chaque libellé vient du front matter.</p>
           <p class="tile-callout">3 gabarits · Page d’accueil, pages de documentation et 404, en anglais et en français</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../assistant/fr/" aria-label="Voir la démo : Assistant">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/assistant.zip" aria-label="Télécharger .zip : Assistant" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/assistant.tar.gz" aria-label="Télécharger .tar.gz : Assistant" download>.tar.gz</a>
+          <a class="button" href="../assistant/fr/" aria-label="Voir la démo : Avela">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/assistant.zip" aria-label="Télécharger .zip : Avela" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/assistant.tar.gz" aria-label="Télécharger .tar.gz : Avela" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="../assistant/images/card.webp" srcset="../assistant/images/card.webp 640w, ../assistant/images/tn.webp 900w, ../assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Assistant." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="../assistant/images/card.webp" srcset="../assistant/images/card.webp 640w, ../assistant/images/tn.webp 900w, ../assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Avela." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
