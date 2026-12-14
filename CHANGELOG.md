@@ -11,6 +11,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Align Avela’s light and dark interface colours with its logo and remove
+  the unrelated decorative mark from the introduction.
+
 - Refine Avela’s proportional spacing and align its artwork and terminal
   accents with the blue and violet mark.
 

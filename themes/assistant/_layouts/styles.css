@@ -10,17 +10,17 @@
 :root,
 :root[data-theme="light"] {
   --bg: #ffffff;
-  --surface: #fafafa;
-  --surface-soft: #f6f6f7;
+  --surface: #f9f8ff;
+  --surface-soft: #f2efff;
   --ink: #111827;
   --ink-soft: #374151;
   --ink-muted: #434b57;
-  --accent: #1a3a8a;
-  --accent-hover: #122a63;
+  --accent: #343bb4;
+  --accent-hover: #3e2695;
   --accent-ink: #ffffff;
-  --accent-soft: #eaf0ff;
-  --on-accent-soft: #122a63;
-  --focus: #1a3a8a;
+  --accent-soft: #eeeaff;
+  --on-accent-soft: #3e2695;
+  --focus: #343bb4;
   --line: #7c828d;
   --line-soft: #d1d5db;
   --code-ink: #7c1d6f;
@@ -42,17 +42,17 @@
 
 :root[data-theme="dark"] {
   --bg: #0b0d12;
-  --surface: #141621;
-  --surface-soft: #1a1c26;
+  --surface: #151127;
+  --surface-soft: #211b38;
   --ink: #f3f4f6;
   --ink-soft: #d1d5db;
   --ink-muted: #adb5c2;
-  --accent: #86adff;
-  --accent-hover: #a4c1ff;
+  --accent: #cbb7ff;
+  --accent-hover: #d6c8ff;
   --accent-ink: #0b0d12;
-  --accent-soft: #1c2340;
-  --on-accent-soft: #e6eeff;
-  --focus: #a4c1ff;
+  --accent-soft: #302050;
+  --on-accent-soft: #f4f1ff;
+  --focus: #d6c8ff;
   --line: #6b7280;
   --line-soft: #3a3d48;
   --code-ink: #f0abfc;
@@ -75,17 +75,17 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0b0d12;
-    --surface: #141621;
-    --surface-soft: #1a1c26;
+    --surface: #151127;
+    --surface-soft: #211b38;
     --ink: #f3f4f6;
     --ink-soft: #d1d5db;
     --ink-muted: #adb5c2;
-    --accent: #86adff;
-    --accent-hover: #a4c1ff;
+    --accent: #cbb7ff;
+    --accent-hover: #d6c8ff;
     --accent-ink: #0b0d12;
-    --accent-soft: #1c2340;
-    --on-accent-soft: #e6eeff;
-    --focus: #a4c1ff;
+    --accent-soft: #302050;
+    --on-accent-soft: #f4f1ff;
+    --focus: #d6c8ff;
     --line: #6b7280;
     --line-soft: #3a3d48;
     --code-ink: #f0abfc;
@@ -486,15 +486,10 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
   body { background: #ffffff; color: #000000; }
 }
 
-/* -- Display P3 --------------------------------------------------- */
 @media (color-gamut: p3) {
-:root,
-:root[data-theme="light"] {
-  --accent: color(display-p3 0.11 0.22 0.53);
-}
-:root[data-theme="dark"] {
-  --accent: color(display-p3 0.55 0.68 1);
-}
+  :root,
+  :root[data-theme="light"] { --accent: color(display-p3 .20 .22 .65); }
+  :root[data-theme="dark"] { --accent: color(display-p3 .80 .73 1); }
 }
 
 /* Keep display headings balanced as their container narrows. */
@@ -571,44 +566,4 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .is-landing .landing-link-card {
   padding: var(--avela-gap);
   border-radius: var(--avela-step);
-}
-.avela-art {
-  position: relative;
-  display: grid;
-  place-items: center;
-  inline-size: min(100%, calc(var(--avela-section) * var(--gr) * var(--gr) * var(--gr) * var(--gr)));
-  aspect-ratio: 1.618 / 1;
-  margin-block-start: var(--avela-step);
-}
-.avela-art-orbit {
-  position: absolute;
-  inline-size: 61.8%;
-  aspect-ratio: 1;
-  border: 1px solid #8c78d8;
-  border-radius: 50%;
-  transform: rotate(-28deg) scaleY(.46);
-}
-.avela-art-core {
-  position: relative;
-  inline-size: 34%;
-  aspect-ratio: 1;
-  border-radius: 32%;
-  background: linear-gradient(135deg, #295fe8, #772bd2);
-  box-shadow: 0 1rem 2.5rem -1rem #6255c780;
-  transform: rotate(12deg);
-}
-.avela-art-core::after {
-  position: absolute;
-  inset: 23%;
-  content: "";
-  background: #fff;
-  clip-path: polygon(50% 0, 61% 37%, 100% 50%, 61% 63%, 50% 100%, 39% 63%, 0 50%, 39% 37%);
-}
-.avela-art-spark {
-  position: absolute;
-  inline-size: 12%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: #d3dfff;
-  transform: translate(170%, 130%);
 }
