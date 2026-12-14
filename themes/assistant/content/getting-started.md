@@ -1,6 +1,6 @@
 ---
-title: "Getting started"
-description: "Install Your Assistant, choose a model provider, connect a chat app and hold your first conversation, in about five minutes."
+title: "Set Up Your AI Assistant"
+description: "Follow a sample setup for an AI assistant, from choosing a model provider to connecting a chat app and starting a conversation."
 keywords: "install, getting started, first conversation, chat app, provider"
 author: "Your Organisation"
 date: "2026-12-08"
@@ -93,7 +93,7 @@ t_built_with: "Built with"
 
 ## Install
 
-Download the release for your platform and check that it runs.
+This example uses a placeholder download address. Replace it with your product’s release URL and installation steps before publishing.
 
 ```sh
 curl -LO https://example.com/releases/assistant-1.0.0.tar.gz
@@ -101,7 +101,7 @@ tar -xzf assistant-1.0.0.tar.gz
 ./assistant --version
 ```
 
-<div class="admonition" data-type="tip"><span class="admonition-title">Tip</span><p>Every release is signed. Check the signature before you run a new version.</p></div>
+<div class="admonition" data-type="tip"><span class="admonition-title">Tip</span><p>Document how readers can verify a release before they run it.</p></div>
 
 ## Choose a provider
 

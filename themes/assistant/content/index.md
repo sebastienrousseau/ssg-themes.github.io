@@ -1,6 +1,6 @@
 ---
 title: "Avela | AI Assistant Documentation Template"
-description: "Introduce an assistant with a terminal demo, then guide readers through a collapsible sidebar, search and help pages."
+description: "Create documentation for a self-hosted AI assistant with searchable guides, an interactive terminal example and responsive English and French layouts."
 keywords: "ai assistant, self-hosted, chat apps, model providers, tool approvals, documentation"
 author: "Your Organisation"
 date: "2026-12-08"
@@ -10,7 +10,7 @@ locale: "en_GB"
 name: "Avela"
 category: "welcome"
 translation_key: "home"
-hero_lead: "A self-hosted AI assistant for your team: chat from the apps you already use, with the model you choose and approvals you control."
+hero_lead: "Avela is a documentation template for self-hosted AI assistants. Help your team set up a model, connect chat apps and understand tool approvals."
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_mark: "A"
@@ -89,8 +89,8 @@ t_copied: "Copied"
 t_copied_status: "Code copied to clipboard"
 t_install: "Install the docs app"
 t_built_with: "Built with"
-hero_eyebrow: "Your Assistant · 1.0"
-hero_title: "Your Assistant"
+hero_eyebrow: "AI assistant documentation template"
+hero_title: "Give good answers a great home."
 cta_1_label: "Get started →"
 cta_1_url: "/getting-started/"
 cta_2_label: "View the source"
@@ -99,8 +99,8 @@ badge_1: "Chat apps"
 badge_2: "Several model providers"
 badge_3: "Tool approvals"
 badge_4: "Offline search"
-badge_5: "Signed releases"
-badge_6: "No telemetry"
+badge_5: "Getting started"
+badge_6: "Configuration guide"
 # End of theme chrome.
 ---
 
@@ -111,7 +111,9 @@ badge_6: "No telemetry"
 <article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Approvals you control</h3><p>Every tool the assistant can use is listed, and the ones that change things wait for a person to approve them.</p></article>
 </section>
 
-## Try it in the terminal
+## Explore a sample conversation
+
+This interactive example uses prepared responses. It runs in your browser and does not connect to an AI model.
 
 <figure class="tui-demo tui-interactive" aria-label="Interactive terminal demo: type help to see what it answers">
 <div class="tui-demo-titlebar"><span class="tui-demo-dot r"></span><span class="tui-demo-dot y"></span><span class="tui-demo-dot g"></span><span class="tui-demo-title">assistant chat · demo</span></div>
@@ -126,7 +128,9 @@ badge_6: "No telemetry"
 </div>
 </figure>
 
-## Install
+## Example installation
+
+These commands use a placeholder address. Replace it with your product’s release URL before publishing.
 
 <div class="tabs" data-tabs="install">
   <div class="tab-list" data-label="Install method">

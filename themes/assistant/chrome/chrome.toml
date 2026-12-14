@@ -140,8 +140,8 @@ t_install = "Installer l’application de documentation"
 t_built_with = "Construit avec"
 
 [layout.index."en"]
-hero_eyebrow = "Your Assistant · 1.0"
-hero_title = "Your Assistant"
+hero_eyebrow = "AI assistant documentation template"
+hero_title = "Give good answers a great home."
 cta_1_label = "Get started →"
 cta_1_url = "/getting-started/"
 cta_2_label = "View the source"
@@ -150,12 +150,12 @@ badge_1 = "Chat apps"
 badge_2 = "Several model providers"
 badge_3 = "Tool approvals"
 badge_4 = "Offline search"
-badge_5 = "Signed releases"
-badge_6 = "No telemetry"
+badge_5 = "Getting started"
+badge_6 = "Configuration guide"
 
 [layout.index."fr"]
-hero_eyebrow = "Your Assistant · 1.0"
-hero_title = "Your Assistant"
+hero_eyebrow = "Modèle de documentation pour assistant IA"
+hero_title = "Une place pour les bonnes réponses."
 cta_1_label = "Commencer →"
 cta_1_url = "/fr/getting-started/"
 cta_2_label = "Voir le code source"
@@ -164,8 +164,8 @@ badge_1 = "Applications de messagerie"
 badge_2 = "Plusieurs fournisseurs de modèles"
 badge_3 = "Approbation des outils"
 badge_4 = "Recherche hors ligne"
-badge_5 = "Versions signées"
-badge_6 = "Aucune télémétrie"
+badge_5 = "Premiers pas"
+badge_6 = "Guide de configuration"
 
 [[paths]]
 match = ["getting-started"]

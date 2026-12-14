@@ -1,6 +1,6 @@
 ---
-title: "Questions and answers"
-description: "Answers to common questions about Your Assistant: privacy, approvals, providers and what the assistant can see."
+title: "AI Assistant Privacy and Approvals FAQ"
+description: "Find sample answers about assistant privacy, model providers, conversation storage and approval rules for tools."
 keywords: "faq, questions, privacy, approvals, providers"
 author: "Your Organisation"
 date: "2026-12-08"

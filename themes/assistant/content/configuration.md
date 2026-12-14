@@ -1,6 +1,6 @@
 ---
-title: "Configuration"
-description: "Every setting of Your Assistant in one file: the provider, the chat apps, approvals and storage, with defaults and examples."
+title: "Configure Your AI Assistant"
+description: "Explore sample configuration for model providers, chat apps, tool approvals and storage in an AI assistant documentation site."
 keywords: "configuration, settings, provider, approvals, storage"
 author: "Your Organisation"
 date: "2026-12-08"

@@ -1,6 +1,6 @@
 ---
-title: "Premiers pas"
-description: "Installez Your Assistant, choisissez un fournisseur de modèles, connectez une messagerie et tenez votre première conversation en cinq minutes environ."
+title: "Configurer votre assistant IA"
+description: "Découvrez un exemple de configuration, du choix d’un modèle à la connexion d’une messagerie et à la première conversation."
 keywords: "installation, premiers pas, première conversation, messagerie, fournisseur"
 author: "Your Organisation"
 date: "2026-12-08"
@@ -91,9 +91,11 @@ t_built_with: "Construit avec"
 # End of theme chrome.
 ---
 
-## Installer
+## Exemple d’installation
 
-Téléchargez la version adaptée à votre plateforme et vérifiez qu’elle s’exécute.
+Cette commande utilise une adresse fictive. Remplacez-la par l’adresse de publication de votre produit.
+
+Adaptez les étapes suivantes à votre produit avant de publier votre documentation.
 
 ```sh
 curl -LO https://example.com/releases/assistant-1.0.0.tar.gz

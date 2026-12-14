@@ -1,6 +1,6 @@
 ---
-title: "Your Assistant : un assistant IA auto-hébergé pour votre équipe"
-description: "Your Assistant est un assistant IA auto-hébergé : discutez depuis les applications que votre équipe utilise déjà, avec le modèle de votre choix et des approbations que vous contrôlez."
+title: "Avela | Modèle de documentation pour assistant IA"
+description: "Créez la documentation d’un assistant IA auto-hébergé avec des guides consultables, un exemple de terminal et des pages adaptées aux écrans."
 keywords: "assistant ia, auto-hébergé, messagerie, fournisseurs de modèles, approbations"
 author: "Your Organisation"
 date: "2026-12-08"
@@ -10,7 +10,7 @@ locale: "fr_FR"
 name: "Avela"
 category: "accueil"
 translation_key: "home"
-hero_lead: "Un assistant IA auto-hébergé pour votre équipe : discutez depuis vos applications habituelles, avec le modèle de votre choix et des approbations que vous contrôlez."
+hero_lead: "Avela est un modèle de documentation pour assistant IA auto-hébergé. Guidez votre équipe dans le choix d’un modèle, la connexion des messageries et les autorisations."
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_mark: "A"
@@ -89,8 +89,8 @@ t_copied: "Copié"
 t_copied_status: "Code copié dans le presse-papiers"
 t_install: "Installer l’application de documentation"
 t_built_with: "Construit avec"
-hero_eyebrow: "Your Assistant · 1.0"
-hero_title: "Your Assistant"
+hero_eyebrow: "Modèle de documentation pour assistant IA"
+hero_title: "Une place pour les bonnes réponses."
 cta_1_label: "Commencer →"
 cta_1_url: "/fr/getting-started/"
 cta_2_label: "Voir le code source"
@@ -99,8 +99,8 @@ badge_1: "Applications de messagerie"
 badge_2: "Plusieurs fournisseurs de modèles"
 badge_3: "Approbation des outils"
 badge_4: "Recherche hors ligne"
-badge_5: "Versions signées"
-badge_6: "Aucune télémétrie"
+badge_5: "Premiers pas"
+badge_6: "Guide de configuration"
 # End of theme chrome.
 ---
 
@@ -111,7 +111,9 @@ badge_6: "Aucune télémétrie"
 <article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Des approbations maîtrisées</h3><p>Chaque outil est listé, et ceux qui modifient quelque chose attendent l’accord d’une personne.</p></article>
 </section>
 
-## Installer
+## Exemple d’installation
+
+Cette commande utilise une adresse fictive. Remplacez-la par l’adresse de publication de votre produit.
 
 ```sh
 curl -LO https://example.com/releases/assistant-1.0.0.tar.gz
