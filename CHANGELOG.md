@@ -11,6 +11,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Refine Avela’s proportional spacing and align its artwork and terminal
+  accents with the blue and violet mark.
+
 - Clarify Avela’s sample content and improve page-specific search titles.
 
 - Give the AI assistant demo the Avela name and a distinct mark.
