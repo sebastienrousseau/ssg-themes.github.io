@@ -9,16 +9,16 @@ scores are provisional until live-device and field performance data are availabl
 
 | Page | I | O | A | R | U | Total |
 | --- | -: | -: | -: | -: | -: | -: |
-| Featured page | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| Featured page | 4 | 3 | 4 | 5 | 4 | 20/25 |
 | About | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| Archive | 4 | 2 | 4 | 4 | 4 | 18/25 |
-| Dated entry | 3 | 2 | 4 | 4 | 4 | 17/25 |
-| A clear plan for today | 3 | 2 | 4 | 4 | 4 | 17/25 |
-| Begin with a small task | 3 | 2 | 4 | 4 | 4 | 17/25 |
-| Notice one good thing | 3 | 2 | 4 | 4 | 4 | 17/25 |
-| Make tomorrow easier | 3 | 2 | 4 | 4 | 4 | 17/25 |
-| Daily practice | 3 | 2 | 4 | 4 | 4 | 17/25 |
-| Write down the thought | 3 | 2 | 4 | 4 | 4 | 17/25 |
+| Archive | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| Dated entry | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| A clear plan for today | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| Begin with a small task | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| Notice one good thing | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| Make tomorrow easier | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| Daily practice | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| Write down the thought | 4 | 3 | 4 | 4 | 4 | 19/25 |
 
 The 404 page is excluded because it is not an indexable content page.
 
@@ -30,11 +30,12 @@ The 404 page is excluded because it is not an indexable content page.
 - The theme demonstrates a publication while its page title describes a theme.
   The intended audience for a production site should determine the final copy,
   title and canonical domain.
-- The reflections are deliberately short sample entries. Their new prompts add
-  a useful action, but they do not yet offer the depth or first-hand experience
-  needed to compete with comprehensive journal resources. The featured entry,
-  dated page and its individual page share a quotation; their publication and
-  canonical strategy needs a product decision before indexing a real site.
+- The archive now explains its groupings, and reflections link to related entries.
+  The reflections include specific examples and questions, but they remain
+  short sample entries rather than first-hand research or comprehensive guides.
+  The dated page now has a distinct subject; the featured page links to its full
+  reflection. A production publisher should still assess indexing and canonical
+  URLs against their own content and audience.
 - The installation instructions were tested from the theme archive with ssg
   0.0.77 on Linux. Other platforms and production hosting remain unverified.
 - The local homepage passed responsive, semantic, axe, painted-contrast,

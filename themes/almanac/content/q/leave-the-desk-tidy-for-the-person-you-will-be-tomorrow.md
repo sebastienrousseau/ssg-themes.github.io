@@ -37,4 +37,14 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 >
 > Almanac
 
-Clear the work surface and leave out only what you need first. A short note can capture anything you do not want to forget.
+## Make a gentle handover
+
+Before you finish, clear enough space for the work you want to begin next. Put away what you no longer need, leave the relevant notebook or document within reach, and write down anything that would otherwise stay on your mind.
+
+A tidy desk is not a test of discipline. Even on a crowded day, placing one item where you can find it tomorrow is a useful handover.
+
+## A question to keep
+
+What could I leave ready for my next session?
+
+Continue with [Make a clear plan for today](/q/a-clear-plan-for-one-day-beats-a-vague-plan-for-a-year/).

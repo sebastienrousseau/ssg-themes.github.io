@@ -38,15 +38,21 @@ Six sample entries, grouped by topic. Select a reflection to see its individual 
 
 ## Morning
 
+Begin with a clear intention and a first step that fits the time you have.
+
 - [Begin with the smallest useful task. Momentum is easier to keep than to find.](/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/)
 - [A clear plan for one day beats a vague plan for a year.](/q/a-clear-plan-for-one-day-beats-a-vague-plan-for-a-year/)
 
 ## Practice
 
+Return to small habits and keep useful thoughts somewhere you can find them.
+
 - [Ten quiet minutes every day will outlast one loud hour every month.](/q/ten-quiet-minutes-every-day-will-outlast-one-loud-hour-every/)
 - [Write it down. A thought kept on paper can wait for you.](/q/write-it-down-a-thought-kept-on-paper-can-wait-for-you/)
 
 ## Evening
+
+Notice what helped today and make a little room for tomorrow.
 
 - [End the day by naming one thing that went well, however small.](/q/end-the-day-by-naming-one-thing-that-went-well-however-small/)
 - [Leave the desk tidy for the person you will be tomorrow.](/q/leave-the-desk-tidy-for-the-person-you-will-be-tomorrow/)

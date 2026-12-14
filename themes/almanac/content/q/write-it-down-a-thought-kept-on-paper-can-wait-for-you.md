@@ -37,4 +37,14 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 >
 > Almanac
 
-Capture the idea in a notebook or a trusted notes app. Add a date or a next action if it will help you find the thought later.
+## Give the thought a home
+
+Capture an idea where you will know to look for it: a notebook, a note on your phone or a single list on your desk. A sentence is enough. Add a date or a next action when that context will help later.
+
+You do not have to act on every thought you save. Set aside a short moment to review the list, keep what is useful and let the rest go.
+
+## A question to keep
+
+What would I like to put down so I do not have to hold it in mind?
+
+Continue with [Notice one good thing today](/q/end-the-day-by-naming-one-thing-that-went-well-however-small/).

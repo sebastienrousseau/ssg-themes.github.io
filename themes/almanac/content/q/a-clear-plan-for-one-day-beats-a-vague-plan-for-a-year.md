@@ -37,4 +37,14 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 >
 > Almanac
 
-Choose one outcome you can finish today. Write the next action beside it, then give it a place in your calendar.
+## Give the day a shape
+
+A useful plan names an outcome and leaves room for the unexpected. Choose one thing that would make today feel purposeful, then write the next action in words you can carry out: “send the draft” is easier to start than “move the project forward.”
+
+Give that action a place in your calendar, alongside the commitments already there. If the day changes, make the plan smaller instead of treating it as a failure.
+
+## A question to keep
+
+What is one outcome I can make room for today?
+
+Continue with [Begin with a small task](/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/).

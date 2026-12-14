@@ -37,4 +37,14 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 >
 > Almanac
 
-Choose a practice and a time you can return to regularly. Keep the first session short enough that it fits an ordinary day.
+## Make practice fit
+
+Choose a practice and a place for it in an ordinary day. Ten minutes of reading after breakfast, a short walk after work or a few lines in a notebook can all be starting points. The right length is one you can adjust when life is busy.
+
+Missing a day does not erase earlier work. Return when you can, and change the routine if it no longer fits.
+
+## A question to keep
+
+Which small practice would I like to make easier to return to?
+
+Continue with [Begin with a small task](/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/).

@@ -37,4 +37,14 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 >
 > Almanac
 
-Pick a task small enough to begin in ten minutes. When you finish, leave a note about the next step so it is easier to return.
+## Find a beginning
+
+When a task feels too large, look for a first action that takes ten minutes or less. Open the document and write a heading. Put the ingredients on the counter. Send the message that makes the next decision possible.
+
+A small beginning does not have to become a long session. If you stop, leave a note about the next step so you do not have to find your place again.
+
+## A question to keep
+
+What is the smallest useful action I can take now?
+
+Continue with [Make space for daily practice](/q/ten-quiet-minutes-every-day-will-outlast-one-loud-hour-every/).

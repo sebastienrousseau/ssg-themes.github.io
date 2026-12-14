@@ -37,4 +37,14 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 >
 > Almanac
 
-Before you close the day, write down one helpful moment or small success. A specific detail makes the reflection easier to remember.
+## Notice the detail
+
+At the end of the day, choose one moment that helped: a conversation that made something clearer, a task you finished, or a pause you gave yourself. Write down what happened rather than searching for the most impressive answer.
+
+Some days the useful detail will be very small. You can acknowledge what was difficult at the same time; this is an invitation to notice, not a requirement to feel positive.
+
+## A question to keep
+
+What is one moment from today that I would like to remember?
+
+Continue with [Write down the thought](/q/write-it-down-a-thought-kept-on-paper-can-wait-for-you/).

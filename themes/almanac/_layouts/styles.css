@@ -368,13 +368,24 @@ main > * {
 }
 
 /* The attribution under it. */
-.entry :is(h1, h2) + p {
+.entry blockquote :is(h1, h2) + p {
   margin: clamp(1.25rem, 3vh, 2rem) 0 0;
   color: var(--ink-soft);
   font-size: 0.875rem;
   letter-spacing: 0.12em;
   text-transform: uppercase;
 }
+
+.entry > h2 {
+  margin: 2.25rem 0 .75rem;
+  padding: 0;
+  font-size: clamp(1.375rem, 1.2rem + .5vw, 1.75rem);
+  line-height: 1.25;
+}
+.entry > p { line-height: 1.7; }
+.entry > p a { display: inline-flex; align-items: center; min-height: 44px; }
+.feature-entry-link { display: inline-flex; align-items: center; min-height: 48px; margin-top: 1.5rem; font-weight: 600; text-decoration: none; }
+.feature-entry-link:hover { text-decoration: underline; }
 
 /* Prose pages: archive, about and the 404. */
 .sheet {
@@ -632,6 +643,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   margin: 0 auto;
   color: var(--ink);
   font-family: var(--serif);
+  font-weight: 400;
   font-size: clamp(3rem, 2.2rem + 4vw, 6.25rem);
   line-height: 1.04;
   letter-spacing: -.045em;
