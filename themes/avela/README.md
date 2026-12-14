@@ -10,7 +10,7 @@ Documentation for an AI assistant product in many locales. One shell with header
 
 The tokens are flat light and dark colours gated at WCAG AAA.
 
-- **Demo:** <https://themes.static-site-generator.com/assistant/>
+- **Demo:** <https://themes.static-site-generator.com/avela/>
 - **Licence:** MIT, layouts and sample content alike
 - **Requires:** ssg 0.0.50+ (built and gated with 0.0.77)
 - **Category:** Documentation
@@ -59,7 +59,7 @@ The dialog first matches optional `qa_index` pairs, then shows ranked pages and
 their indexed descriptions. Rebuild the example indexes whenever content changes:
 
 ```sh
-python3 themes/assistant/scripts/build-search.py
+python3 themes/avela/scripts/build-search.py
 ```
 
 The script reads the theme content, titles, descriptions and FAQ disclosure rows.

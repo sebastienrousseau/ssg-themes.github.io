@@ -32,7 +32,7 @@ qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: ""
 top_1_label: "Source"
-top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
+top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
 ver_current: "1.0"
 copyright: "© 2026 Your Organisation. Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
@@ -128,4 +128,4 @@ The fictional product stores conversations in a local file. Document where your 
 
 ## Configure the documentation assistant
 
-Avela’s Ask the docs feature searches the local documentation index by default. You can also configure a same-origin endpoint that accepts a question and returns an answer; failures fall back to the local index. The [theme setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant#ask-the-documentation) describe the request format and configuration.
+Avela’s Ask the docs feature searches the local documentation index by default. You can also configure a same-origin endpoint that accepts a question and returns an answer; failures fall back to the local index. The [theme setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela#ask-the-documentation) describe the request format and configuration.

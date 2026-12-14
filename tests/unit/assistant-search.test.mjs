@@ -4,7 +4,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { runInNewContext } from 'node:vm';
 
-const source = readFileSync('themes/assistant/_layouts/main.js', 'utf8');
+const source = readFileSync('themes/avela/_layouts/main.js', 'utf8');
 const code = source.slice(source.indexOf('  var dialog = document.getElementById(\'searchDialog\');'), source.indexOf('  function initDialog()'));
 
 async function question(endpoint, endpointResponse) {

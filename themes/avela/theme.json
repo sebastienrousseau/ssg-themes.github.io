@@ -1,5 +1,5 @@
 {
-  "name": "assistant",
+  "name": "avela",
   "title": "Avela",
   "display_name": "Avela",
   "category": "Documentation",
@@ -11,7 +11,7 @@
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
   "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
-  "demosite": "https://themes.static-site-generator.com/assistant/",
+  "demosite": "https://themes.static-site-generator.com/avela/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",

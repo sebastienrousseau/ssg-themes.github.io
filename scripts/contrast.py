@@ -144,7 +144,7 @@ THEMES = (
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "assistant",
+    "scaffold", "almanac", "document", "keyless", "arena", "avela",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
     "counsel",

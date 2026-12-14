@@ -1055,7 +1055,7 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="assistant">
+    <article class="tile-wrapper theme-dark" data-tile-id="avela">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
@@ -1064,14 +1064,14 @@ stat_thirdparty: "third-party requests, on every page"
           <p class="tile-callout">3 layouts · AI assistant documentation</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="assistant/" aria-label="View demo: Avela">View demo</a>
-          <a class="button button-secondary" href="downloads/assistant.zip" aria-label="Download .zip: Avela" download>.zip</a>
-          <a class="button button-secondary" href="downloads/assistant.tar.gz" aria-label="Download .tar.gz: Avela" download>.tar.gz</a>
+          <a class="button" href="avela/" aria-label="View demo: Avela">View demo</a>
+          <a class="button button-secondary" href="downloads/avela.zip" aria-label="Download .zip: Avela" download>.zip</a>
+          <a class="button button-secondary" href="downloads/avela.tar.gz" aria-label="Download .tar.gz: Avela" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="assistant/images/card.webp" srcset="assistant/images/card.webp 640w, assistant/images/tn.webp 900w, assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Avela theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="avela/images/card.webp" srcset="avela/images/card.webp 640w, avela/images/tn.webp 900w, avela/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Avela theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

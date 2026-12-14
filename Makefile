@@ -59,7 +59,7 @@ help:
 	@echo "  make build-document   Build the Document theme"
 	@echo "  make build-keyless    Build the Keyless theme"
 	@echo "  make build-arena      Build the Arena theme"
-	@echo "  make build-assistant  Build the Assistant theme"
+	@echo "  make build-avela  Build the Assistant theme"
 	@echo "  make build-workspace  Build the Workspace theme"
 	@echo "  make build-waveform   Build the Waveform theme"
 	@echo "  make build-handbook   Build the Handbook theme"
@@ -143,7 +143,7 @@ build-visage:
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-assistant build-settlement build-workspace build-waveform build-handbook build-manual build-counsel build-lapis
+.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-avela build-settlement build-workspace build-waveform build-handbook build-manual build-counsel build-lapis
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -226,8 +226,8 @@ build-keyless:
 build-arena:
 	@bash scripts/build.sh arena
 
-build-assistant:
-	@bash scripts/build.sh assistant
+build-avela:
+	@bash scripts/build.sh avela
 
 build-workspace:
 	@bash scripts/build.sh workspace

@@ -8,9 +8,9 @@ site_description = "Your Assistant is a self-hosted AI assistant: chat from the 
 base_url = "https://example.com"
 language = "en-GB"
 
-content_dir = "themes/assistant/content"
-template_dir = "themes/assistant/_layouts"
-output_dir = "public/assistant"
+content_dir = "themes/avela/content"
+template_dir = "themes/avela/_layouts"
+output_dir = "public/avela"
 
 [agents]
 agents_txt = true

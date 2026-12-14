@@ -1055,7 +1055,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="assistant">
+    <article class="tile-wrapper theme-dark" data-tile-id="avela">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
@@ -1064,14 +1064,14 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
           <p class="tile-callout">3 gabarits · Page d’accueil, pages de documentation et 404, en anglais et en français</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../assistant/fr/" aria-label="Voir la démo : Avela">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/assistant.zip" aria-label="Télécharger .zip : Avela" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/assistant.tar.gz" aria-label="Télécharger .tar.gz : Avela" download>.tar.gz</a>
+          <a class="button" href="../avela/fr/" aria-label="Voir la démo : Avela">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/avela.zip" aria-label="Télécharger .zip : Avela" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/avela.tar.gz" aria-label="Télécharger .tar.gz : Avela" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="../assistant/images/card.webp" srcset="../assistant/images/card.webp 640w, ../assistant/images/tn.webp 900w, ../assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Avela." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="../avela/images/card.webp" srcset="../avela/images/card.webp 640w, ../avela/images/tn.webp 900w, ../avela/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Avela." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

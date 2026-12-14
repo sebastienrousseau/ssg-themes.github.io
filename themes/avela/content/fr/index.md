@@ -33,7 +33,7 @@ qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: ""
 top_1_label: "Source"
-top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
+top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
 ver_current: "1.0"
 copyright: "© 2026 Your Organisation. Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
@@ -95,7 +95,7 @@ hero_title: "Une place pour les bonnes réponses."
 cta_1_label: "Commencer →"
 cta_1_url: "/fr/getting-started/"
 cta_2_label: "Voir le code source"
-cta_2_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
+cta_2_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
 badge_1: "Guides consultables"
 badge_2: "Service IA facultatif"
 badge_3: "FAQ d’exemple"
@@ -116,7 +116,7 @@ badge_6: "Guide de configuration"
 
 Avela est un thème de documentation statique, pas une application d’assistant IA. Les guides présentent un produit fictif pour illustrer la mise en page. Avant publication, remplacez les commandes, liens et fonctionnalités d’exemple par les informations vérifiées de votre produit.
 
-Consultez le [code source et les notes de configuration](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant), puis adaptez les guides à votre public.
+Consultez le [code source et les notes de configuration](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela), puis adaptez les guides à votre public.
 
 ## Exemple d’installation
 

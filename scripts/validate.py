@@ -45,7 +45,7 @@ THEMES = (
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "assistant",
+    "scaffold", "almanac", "document", "keyless", "arena", "avela",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
     "counsel",
@@ -124,7 +124,7 @@ ANONYMOUS_THEMES = (
     "enclave", "remit", "journal", "profile", "entropy", "relay",
     "statement", "launch", "digest", "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "assistant",
+    "scaffold", "almanac", "document", "keyless", "arena", "avela",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
     "counsel",
@@ -308,6 +308,7 @@ def tracked_junk(root: Path) -> list[str]:
 # The brand-named themes were renamed on 2026-12-08; the slugs below had
 # been deployed from main. Keep in step with LEGACY_RENAMES in build.sh.
 LEGACY_PATHS = {
+    "assistant": "avela",
     "portfolio": "apex",
     "audioanalyser": "spectrum",
     "corrallib": "fleet",

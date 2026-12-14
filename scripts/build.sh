@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio relay passphrase signal stablo steward visage vista voxt profile fleet keystone spectrum enclave journal entropy vault remit ride statement launch digest passkey toolkit metadata orbit specimen studio syntax pipeline scaffold almanac document keyless arena assistant settlement workspace waveform handbook manual counsel lapis)
+THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio relay passphrase signal stablo steward visage vista voxt profile fleet keystone spectrum enclave journal entropy vault remit ride statement launch digest passkey toolkit metadata orbit specimen studio syntax pipeline scaffold almanac document keyless arena avela settlement workspace waveform handbook manual counsel lapis)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:
@@ -304,6 +304,7 @@ HTML
 # hshlib, password-generator, minifunctions) have nothing to keep.
 # Keep in step with LEGACY_PATHS in scripts/validate.py.
 LEGACY_RENAMES=(
+  assistant:avela
   audioanalyser:spectrum
   corrallib:fleet
   crypto-service:vault

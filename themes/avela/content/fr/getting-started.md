@@ -32,7 +32,7 @@ qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: "howto"
 top_1_label: "Source"
-top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
+top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
 ver_current: "1.0"
 copyright: "© 2026 Your Organisation. Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
@@ -101,7 +101,7 @@ Ce guide illustre la documentation d’un assistant fictif. Avela fournit le th�
 3. Actualisez la navigation, l’index de recherche et la FAQ.
 4. Testez une première conversation et expliquez les choix de confidentialité et d’approbation.
 
-Consultez le [code source et les notes du thème](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant) pour le personnaliser.
+Consultez le [code source et les notes du thème](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela) pour le personnaliser.
 
 ## Exemple d’installation
 
