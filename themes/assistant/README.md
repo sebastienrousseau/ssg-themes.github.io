@@ -6,7 +6,7 @@ Documentation for an AI assistant product in many locales. One shell with header
 - a collapsible section sidebar
 - docs pages with breadcrumbs, a table of contents, and previous and next links
 - a landing page with an interactive terminal demo
-- an offline search and ask dialog over same-origin JSON indexes
+- a documentation search and ask dialog over same-origin JSON indexes, with an optional assistant endpoint
 
 The tokens are flat light and dark colours gated at WCAG AAA.
 
@@ -46,11 +46,37 @@ ssg 0.0.77 gives layouts no site-wide variables and no nested front matter, so e
 | `sidebar` | The sidebar: raw `<details>` groups of links; main.js marks the current page and opens its group |
 | `foot_1_label` ... `foot_4_url`, `copyright`, `footer_note` | Footer |
 | `org_name`, `org_url` | JSON-LD publisher |
-| `search_index`, `qa_index`, `sw_url` | Search index (`{docs:[{u,t,d}], postings}`), question-and-answer pairs (`{pairs:[{q,a,src}]}`), service worker |
+| `search_index`, `qa_index`, `assistant_endpoint`, `sw_url` | Search index (`{docs:[{u,t,d}], postings}`), optional question-and-answer pairs (`{pairs:[{q,a,src}]}`), optional assistant endpoint, service worker |
 | `hero_eyebrow`, `hero_title`, `hero_lead`, `badge_1` ... `badge_6`, `cta_1_label` ... `cta_2_url` | Landing page |
 | `jsonld_kind` | `howto` or `faq` adds that structured data from the page body |
 | `t_*` | Every interface label (skip link, menus, search, ask, copy, pagination, mode names) |
 | `title`, `description`, `category`, `language`, `locale`, `translation_key` | Per-page head and heading |
+
+### Ask the documentation
+
+With `search_index` set, visitors can ask a question without an AI service.
+The dialog first matches optional `qa_index` pairs, then shows ranked pages and
+their indexed descriptions. Rebuild the example indexes whenever content changes:
+
+```sh
+python3 themes/assistant/scripts/build-search.py
+```
+
+The script reads the theme content, titles, descriptions and FAQ disclosure rows.
+For a separate site, adapt its content path, public URLs and output path to match
+your site before using it.
+
+To use a language model, set `assistant_endpoint` in the front matter of each
+page (or in `chrome/chrome.toml` and sync the pages). It must be a same-origin
+URL controlled by the site owner. The browser sends a JSON POST with
+`{"question":"..."}` and expects a JSON response containing a non-empty
+`answer` string. The endpoint is responsible for retrieving documentation,
+calling the chosen model, protecting credentials, and applying its own access
+controls and rate limits. Do not put model API keys in the site or endpoint URL.
+Questions are sent to that endpoint when configured; tell visitors about any
+further processing in your privacy notice. If the endpoint fails, times out, or
+returns an invalid response, the dialog identifies the fallback and searches
+the local indexes. Without an endpoint, questions stay in the browser.
 
 ### Keeping the keys in one place
 

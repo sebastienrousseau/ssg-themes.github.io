@@ -10,7 +10,7 @@ locale: "fr_FR"
 name: "Avela"
 category: "accueil"
 translation_key: "home"
-hero_lead: "Avela est un modèle de documentation pour assistant IA auto-hébergé. Guidez votre équipe dans le choix d’un modèle, la connexion des messageries et les autorisations."
+hero_lead: "Avela est un thème de documentation pour les produits IA. Publiez des guides consultables et une FAQ, avec une connexion facultative à votre propre service d’assistant."
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_mark: "A"
@@ -33,7 +33,7 @@ qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: ""
 top_1_label: "Source"
-top_1_url: "https://example.com/source"
+top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
 ver_current: "1.0"
 copyright: "© 2026 Your Organisation. Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
@@ -47,7 +47,7 @@ foot_1_label: "Aide"
 foot_1_url: "/faq/"
 foot_2_label: "Interroger la documentation"
 foot_2_url: "/fr/?open=ask"
-footer_note: "Pages légères · polices d’une seule origine · aucune télémétrie · <a href=\"/configuration/\">empreinte carbone</a>"
+footer_note: "Un thème de documentation avec du contenu d’exemple"
 t_skip: "Aller au contenu"
 t_menu: "Sections"
 t_search: "Rechercher"
@@ -67,7 +67,7 @@ t_prev: "Précédent"
 t_next: "Suivant"
 t_dialog: "Rechercher et demander"
 t_tab_search: "Rechercher"
-t_tab_ask: "Demander à l’IA"
+t_tab_ask: "Interroger la documentation"
 t_close: "Fermer"
 t_search_query: "Recherche"
 t_search_placeholder: "Rechercher dans toutes les pages…"
@@ -76,6 +76,7 @@ t_no_match: "Aucun résultat. Essayez une autre formulation."
 t_ask_label: "Posez une question sur la documentation"
 t_ask_placeholder: "Par exemple : comment connecter une application de messagerie ?"
 t_ask_button: "Demander"
+t_assistant_fallback: "L’assistant est indisponible. Voici les résultats de la documentation."
 t_answer_direct: "Réponse directe"
 t_answer_sources: "Sources de réponse"
 t_answer_sources_lead: "Pas de réponse exacte. Ces pages devraient vous aider :"
@@ -94,10 +95,10 @@ hero_title: "Une place pour les bonnes réponses."
 cta_1_label: "Commencer →"
 cta_1_url: "/fr/getting-started/"
 cta_2_label: "Voir le code source"
-cta_2_url: "https://example.com/source"
-badge_1: "Applications de messagerie"
-badge_2: "Plusieurs fournisseurs de modèles"
-badge_3: "Approbation des outils"
+cta_2_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
+badge_1: "Guides consultables"
+badge_2: "Service IA facultatif"
+badge_3: "FAQ d’exemple"
 badge_4: "Recherche hors ligne"
 badge_5: "Premiers pas"
 badge_6: "Guide de configuration"
@@ -106,10 +107,16 @@ badge_6: "Guide de configuration"
 
 <section class="landing-features" aria-labelledby="features-heading">
 <h2 class="visually-hidden" id="features-heading">Fonctionnalités</h2>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Là où votre équipe discute</h3><p>Connectez les applications de messagerie que votre équipe utilise déjà. Un seul assistant répond dans chaque canal activé, et nulle part ailleurs.</p></article>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>Le modèle de votre choix</h3><p>Choisissez un fournisseur hébergé ou exécutez votre propre modèle. Changez de fournisseur dans la configuration, sans toucher à vos flux.</p></article>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Des approbations maîtrisées</h3><p>Chaque outil est listé, et ceux qui modifient quelque chose attendent l’accord d’une personne.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Des réponses à portée de main</h3><p>Les lecteurs recherchent dans la documentation et consultent les pages utiles depuis leur navigateur.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>Une IA selon vos besoins</h3><p>Utilisez la recherche documentaire seule ou connectez votre propre service pour générer des réponses.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Un thème à personnaliser</h3><p>Adaptez les guides, la navigation et la FAQ à votre produit, en français ou en anglais.</p></article>
 </section>
+
+## Personnaliser le thème
+
+Avela est un thème de documentation statique, pas une application d’assistant IA. Les guides présentent un produit fictif pour illustrer la mise en page. Avant publication, remplacez les commandes, liens et fonctionnalités d’exemple par les informations vérifiées de votre produit.
+
+Consultez le [code source et les notes de configuration](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant), puis adaptez les guides à votre public.
 
 ## Exemple d’installation
 
@@ -124,5 +131,5 @@ tar -xzf assistant-1.0.0.tar.gz && ./assistant chat
 
 <div class="landing-links">
 <a class="landing-link-card" href="/fr/getting-started/"><h3>Premiers pas</h3><p>Installer, connecter une messagerie et tenir une première conversation.</p></a>
-<a class="landing-link-card" href="/configuration/" hreflang="en"><h3>Configuration (en anglais)</h3><p>Tous les réglages dans un seul fichier, avec leur valeur par défaut.</p></a>
+<a class="landing-link-card" href="/configuration/" hreflang="en"><h3>Configuration (en anglais)</h3><p>Découvrez les réglages fictifs à adapter à votre produit.</p></a>
 </div>

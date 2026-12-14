@@ -285,6 +285,16 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
 .content h2 { font-family: var(--font-serif); font-size: 1.6rem; font-weight: 600; letter-spacing: -0.015em; margin: 44px 0 12px; border-bottom: 1px solid var(--line-soft); }
 .content h2:first-child { margin-top: 0; }
 .content h3 { font-size: 1.2rem; font-weight: 600; margin: 32px 0 10px; }
+/* Native disclosure rows keep the FAQ usable with keyboard and without script. */
+.content .faq-item { border-bottom: 1px solid var(--line-soft); }
+.content .faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 1.25rem; min-height: 4.5rem; padding: 1.125rem 0; color: var(--ink); font-size: clamp(1.0625rem, 1rem + .3vw, 1.2rem); font-weight: 650; line-height: 1.4; cursor: pointer; list-style: none; }
+.content .faq-item summary::-webkit-details-marker { display: none; }
+.content .faq-item summary::after { content: "+"; display: grid; place-items: center; flex: 0 0 2rem; width: 2rem; height: 2rem; border-radius: 50%; background: var(--surface-soft); color: var(--ink); font-size: 1.4rem; font-weight: 400; line-height: 1; }
+.content .faq-item[open] summary::after { content: "−"; }
+.content .faq-item summary:hover { color: var(--accent); }
+.content .faq-item summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
+.content .faq-answer { max-width: 62ch; padding: 0 3.25rem 1.5rem 0; color: var(--ink-soft); line-height: 1.65; }
+.content .faq-answer p { margin: 0; }
 .content h4 { font-size: 1.02rem; font-weight: 600; margin: 22px 0 8px; }
 .content p { margin: 12px 0; }
 .content ul, .content ol { margin: 12px 0; padding-left: 1.4em; }

@@ -1,19 +1,64 @@
 {
- "pairs": [
-  {
-   "q": "Does the assistant send data anywhere else?",
-   "a": "Only to the model provider you configure and the chat apps you turn on. There is no telemetry.",
-   "src": "/faq/"
-  },
-  {
-   "q": "Where are conversations stored?",
-   "a": "In one file on your own disk. Delete it to forget them.",
-   "src": "/faq/"
-  },
-  {
-   "q": "Which tools need approval?",
-   "a": "Every tool that changes files or runs commands waits for a person to approve it, unless a rule says otherwise.",
-   "src": "/faq/"
-  }
- ]
+  "pairs": [
+    {
+      "q": "How do I get started?",
+      "a": "Start with the getting started guide to understand the example, then replace its fictional steps with instructions tested for your own product.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Where do I configure the assistant?",
+      "a": "The example uses a config.yaml file. Command-line values take precedence over environment values, which take precedence over the file. See the configuration reference.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Which chat apps can I connect?",
+      "a": "The example guide describes team chat and email. The integrations available to you depend on the product you deploy and how you configure it.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Can I choose a model provider?",
+      "a": "The fictional assistant configuration illustrates choosing a provider and model in config.yaml. Check your provider’s documentation for available models and requirements.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Can I search these docs without an AI model?",
+      "a": "Yes. Open Search docs or Ask the docs to look up information in the documentation index. A site owner can optionally connect an assistant endpoint; if it is unavailable, Ask the docs falls back to the local index.",
+      "src": "/faq/"
+    },
+    {
+      "q": "What if I cannot find an answer?",
+      "a": "Try a shorter phrase or a different term, then follow a relevant result to its source. You can also browse the sections in the navigation.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Where are conversations stored?",
+      "a": "The fictional example describes conversations kept in a file on the user’s disk. See Storage for the sample configuration.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Can I delete a conversation?",
+      "a": "The fictional example describes storing conversations in a local file. Your own product’s retention and deletion instructions must be checked and documented separately.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Does the assistant send information to a model provider?",
+      "a": "When you use a model provider, requests can be sent to that provider. The destination and data handling depend on your chosen provider and configuration. Review its privacy terms before connecting it.",
+      "src": "/faq/"
+    },
+    {
+      "q": "What happens before a tool changes files?",
+      "a": "The example uses approval rules to control tools that change files. Without a rule, a tool that changes files is refused. Review the approval settings before enabling tools.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Can I keep the assistant in read-only mode?",
+      "a": "Yes. In the example configuration, set approvals.read_only to true to refuse tools that write, including tools previously approved in the session.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Who can approve a tool?",
+      "a": "An approval rule names the tool and its permitted approvers. The configuration reference includes an example rule for an owner.",
+      "src": "/faq/"
+    }
+  ]
 }

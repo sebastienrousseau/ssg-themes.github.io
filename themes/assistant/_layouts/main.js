@@ -273,6 +273,11 @@
         while (el && el.tagName !== 'H3' && el.tagName !== 'H2') { text += el.textContent + ' '; el = el.nextElementSibling; }
         if (text.trim()) faqs.push({ '@type': 'Question', name: h.textContent.trim(), acceptedAnswer: { '@type': 'Answer', text: text.trim() } });
       });
+      Array.prototype.forEach.call(document.querySelectorAll('.content details.faq-item'), function (item) {
+        var question = item.querySelector('summary');
+        var answer = item.querySelector('.faq-answer');
+        if (question && answer && answer.textContent.trim()) faqs.push({ '@type': 'Question', name: question.textContent.trim(), acceptedAnswer: { '@type': 'Answer', text: answer.textContent.trim() } });
+      });
       if (faqs.length) addJsonLd({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs });
     }
   }
@@ -432,13 +437,9 @@
     switchTab(tab || 'search');
   }
 
-  function ask() {
-    var input = document.getElementById('raAskInput');
-    var out = document.getElementById('raAskAnswer');
-    var q = input && input.value.trim();
-    if (!q || !out) return;
+  function askLocal(q, out, fallback) {
     var url = dialog.getAttribute('data-href');
-    var load = qa ? Promise.resolve(qa) : fetch(url).then(function (r) { return r.ok ? r.json() : { pairs: [] }; }).catch(function () { return { pairs: [] }; });
+    var load = qa ? Promise.resolve(qa) : !url ? Promise.resolve({ pairs: [] }) : fetch(url).then(function (r) { return r.ok ? r.json() : { pairs: [] }; }).catch(function () { return { pairs: [] }; });
     Promise.all([load, loadIndex()]).then(function (res) {
       qa = res[0];
       var asked = tokens(q);
@@ -451,19 +452,51 @@
         if (s > bestScore) { bestScore = s; best = p; }
       });
       out.hidden = false;
+      var notice = fallback ? '<p>' + escapeHtml(t('assistant-fallback', 'The assistant is unavailable. Showing documentation results instead.')) + '</p>' : '';
       if (best && bestScore >= 0.5) {
-        out.innerHTML = '<h3>' + escapeHtml(t('answer-direct', 'Direct answer')) + '</h3><p><strong>' + escapeHtml(best.q) + '</strong></p><p>' +
+        out.innerHTML = notice + '<h3>' + escapeHtml(t('answer-direct', 'Direct answer')) + '</h3><p><strong>' + escapeHtml(best.q) + '</strong></p><p>' +
           escapeHtml(best.a) + '</p><p class="ra-meta">' + escapeHtml(t('source', 'Source')) + ': <a href="' + escapeHtml(siteUrl(best.src)) + '">' +
           escapeHtml(best.src) + '</a> · ' + escapeHtml(t('match', 'match')) + ' ' + Math.round(bestScore * 100) + '%</p>';
         return;
       }
       var top = score(q).slice(0, 3).map(function (pair) { return index.docs[pair[0]]; });
       if (!top.length) {
-        out.innerHTML = '<h3>' + escapeHtml(t('answer-none', 'No relevant pages found')) + '</h3><p>' + escapeHtml(t('answer-none-lead', 'Try rephrasing the question.')) + '</p>';
+        out.innerHTML = notice + '<h3>' + escapeHtml(t('answer-none', 'No relevant pages found')) + '</h3><p>' + escapeHtml(t('answer-none-lead', 'Try rephrasing the question.')) + '</p>';
         return;
       }
-      out.innerHTML = '<h3>' + escapeHtml(t('answer-sources', 'Answer sources')) + '</h3><p>' + escapeHtml(t('answer-sources-lead', 'These pages are most likely to answer your question:')) +
+      out.innerHTML = notice + '<h3>' + escapeHtml(t('answer-sources', 'Answer sources')) + '</h3><p>' + escapeHtml(t('answer-sources-lead', 'These pages are most likely to answer your question:')) +
         '</p><ul>' + top.map(function (d) { return '<li><a href="' + escapeHtml(siteUrl(d.u)) + '">' + escapeHtml(d.t) + '</a>: ' + escapeHtml(d.d || '') + '</li>'; }).join('') + '</ul>';
+    });
+  }
+
+  function ask() {
+    var input = document.getElementById('raAskInput');
+    var out = document.getElementById('raAskAnswer');
+    var q = input && input.value.trim();
+    if (!q || !out) return;
+    var endpoint = dialog.getAttribute('data-assistant-endpoint');
+    if (!endpoint) { askLocal(q, out, false); return; }
+    try {
+      var target = new URL(endpoint, location.href);
+      if (target.origin !== location.origin || !/^https?:$/.test(target.protocol)) throw new Error('Invalid endpoint');
+    } catch (error) { askLocal(q, out, true); return; }
+    var button = document.getElementById('raAskGo');
+    if (button) button.disabled = true;
+    var controller = new AbortController();
+    var timeout = setTimeout(function () { controller.abort(); }, 10000);
+    fetch(target.href, {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ question: q }), signal: controller.signal
+    }).then(function (response) {
+      if (!response.ok) throw new Error('Assistant unavailable');
+      return response.json();
+    }).then(function (result) {
+      if (!result || typeof result.answer !== 'string' || !result.answer.trim()) throw new Error('Invalid answer');
+      out.hidden = false;
+      out.innerHTML = '<p>' + escapeHtml(result.answer) + '</p>';
+    }).catch(function () { askLocal(q, out, true); }).finally(function () {
+      clearTimeout(timeout);
+      if (button) button.disabled = false;
     });
   }
 

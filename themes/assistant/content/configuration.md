@@ -1,5 +1,5 @@
 ---
-title: "Configure Your AI Assistant"
+title: "AI Assistant Configuration Example"
 description: "Explore sample configuration for model providers, chat apps, tool approvals and storage in an AI assistant documentation site."
 keywords: "configuration, settings, provider, approvals, storage"
 author: "Your Organisation"
@@ -32,7 +32,7 @@ qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: ""
 top_1_label: "Source"
-top_1_url: "https://example.com/source"
+top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
 ver_current: "1.0"
 copyright: "© 2026 Your Organisation. Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
@@ -46,7 +46,7 @@ foot_1_label: "Help"
 foot_1_url: "/faq/"
 foot_2_label: "Ask the docs"
 foot_2_url: "/?open=ask"
-footer_note: "Small pages · single-origin fonts · no telemetry · <a href=\"/configuration/\">carbon posture</a>"
+footer_note: "A documentation theme with sample content"
 t_skip: "Skip to content"
 t_menu: "Sections"
 t_search: "Search docs"
@@ -66,7 +66,7 @@ t_prev: "Previous"
 t_next: "Next"
 t_dialog: "Search and ask"
 t_tab_search: "Search docs"
-t_tab_ask: "Ask AI"
+t_tab_ask: "Ask the docs"
 t_close: "Close"
 t_search_query: "Search query"
 t_search_placeholder: "Search every page…"
@@ -75,6 +75,7 @@ t_no_match: "No matches. Try a different phrase."
 t_ask_label: "Ask a question about the documentation"
 t_ask_placeholder: "For example: how do I connect a chat app?"
 t_ask_button: "Ask"
+t_assistant_fallback: "The assistant is unavailable. Showing documentation results instead."
 t_answer_direct: "Direct answer"
 t_answer_sources: "Answer sources"
 t_answer_sources_lead: "No exact answer. These pages are most likely to help:"
@@ -91,7 +92,9 @@ t_built_with: "Built with"
 # End of theme chrome.
 ---
 
-The assistant reads one file, `config.yaml`. A value set on the command line wins over the environment, which wins over the file.
+This page demonstrates a fictional assistant configuration. Avela does not supply an assistant application or implement these settings. Replace every key, default and behaviour with the verified configuration of your product before publishing.
+
+In this example, the assistant reads `config.yaml`. A value set on the command line takes precedence over the environment, which takes precedence over the file.
 
 ## Provider
 
@@ -121,4 +124,8 @@ Set `approvals.read_only: true` to refuse every tool that writes.
 
 ## Storage
 
-Conversations are kept on your own disk, in one file. Delete the file to forget them.
+The fictional product stores conversations in a local file. Document where your own product stores data, who can access it, and how readers can delete it.
+
+## Configure the documentation assistant
+
+Avela’s Ask the docs feature searches the local documentation index by default. You can also configure a same-origin endpoint that accepts a question and returns an answer; failures fall back to the local index. The [theme setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant#ask-the-documentation) describe the request format and configuration.

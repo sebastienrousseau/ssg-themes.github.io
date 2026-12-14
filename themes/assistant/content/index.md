@@ -10,7 +10,7 @@ locale: "en_GB"
 name: "Avela"
 category: "welcome"
 translation_key: "home"
-hero_lead: "Avela is a documentation template for self-hosted AI assistants. Help your team set up a model, connect chat apps and understand tool approvals."
+hero_lead: "Avela is a documentation theme for AI products. Publish searchable guides, a helpful FAQ and a sample terminal, with an optional connection to your own assistant service."
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_mark: "A"
@@ -33,7 +33,7 @@ qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: ""
 top_1_label: "Source"
-top_1_url: "https://example.com/source"
+top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
 ver_current: "1.0"
 copyright: "© 2026 Your Organisation. Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
@@ -47,7 +47,7 @@ foot_1_label: "Help"
 foot_1_url: "/faq/"
 foot_2_label: "Ask the docs"
 foot_2_url: "/?open=ask"
-footer_note: "Small pages · single-origin fonts · no telemetry · <a href=\"/configuration/\">carbon posture</a>"
+footer_note: "A documentation theme with sample content"
 t_skip: "Skip to content"
 t_menu: "Sections"
 t_search: "Search docs"
@@ -67,7 +67,7 @@ t_prev: "Previous"
 t_next: "Next"
 t_dialog: "Search and ask"
 t_tab_search: "Search docs"
-t_tab_ask: "Ask AI"
+t_tab_ask: "Ask the docs"
 t_close: "Close"
 t_search_query: "Search query"
 t_search_placeholder: "Search every page…"
@@ -76,6 +76,7 @@ t_no_match: "No matches. Try a different phrase."
 t_ask_label: "Ask a question about the documentation"
 t_ask_placeholder: "For example: how do I connect a chat app?"
 t_ask_button: "Ask"
+t_assistant_fallback: "The assistant is unavailable. Showing documentation results instead."
 t_answer_direct: "Direct answer"
 t_answer_sources: "Answer sources"
 t_answer_sources_lead: "No exact answer. These pages are most likely to help:"
@@ -94,10 +95,10 @@ hero_title: "Give good answers a great home."
 cta_1_label: "Get started →"
 cta_1_url: "/getting-started/"
 cta_2_label: "View the source"
-cta_2_url: "https://example.com/source"
-badge_1: "Chat apps"
-badge_2: "Several model providers"
-badge_3: "Tool approvals"
+cta_2_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
+badge_1: "Searchable guides"
+badge_2: "Optional AI endpoint"
+badge_3: "Sample FAQ"
 badge_4: "Offline search"
 badge_5: "Getting started"
 badge_6: "Configuration guide"
@@ -106,9 +107,9 @@ badge_6: "Configuration guide"
 
 <section class="landing-features" aria-labelledby="features-heading">
 <h2 class="visually-hidden" id="features-heading">Features</h2>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Where your team talks</h3><p>Connect the chat apps your team already uses. One assistant answers in every channel you enable, and nowhere else.</p></article>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>Your choice of model</h3><p>Pick a hosted model provider or run your own. Switch providers in configuration without changing a line of your workflows.</p></article>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Approvals you control</h3><p>Every tool the assistant can use is listed, and the ones that change things wait for a person to approve them.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Answers close at hand</h3><p>Readers can search the documentation and browse relevant pages directly in their browser.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>AI on your terms</h3><p>Use local documentation search on its own, or connect your own assistant endpoint for generated answers.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Ready to make yours</h3><p>Adapt the sample guides, navigation and FAQ to explain your own product in English or French.</p></article>
 </section>
 
 ## Explore a sample conversation
@@ -123,10 +124,16 @@ This interactive example uses prepared responses. It runs in your browser and do
 <div data-reply data-match="^(help|\?)$"><strong>assistant ›</strong> Try: <code>list chat apps</code>, <code>list providers</code>, <code>how do approvals work</code>, or ask anything else.</div>
 <div data-reply data-match="chat|apps?"><strong>assistant ›</strong> Every chat app connects through the same interface. See <a href="/getting-started/">Getting started</a>.</div>
 <div data-reply data-match="provider|model" data-tool="→ read config.yaml|← provider settings"><strong>assistant ›</strong> Providers are set in one place. See <a href="/configuration/">Configuration</a>.</div>
-<div data-reply data-match="approv|tool"><strong>assistant ›</strong> Tools that change files wait for a person to approve them. See <a href="/faq/">Questions and answers</a>.</div>
+<div data-reply data-match="approv|tool"><strong>assistant ›</strong> This sample describes approval rules. See <a href="/faq/">Questions and answers</a>.</div>
 <div data-reply><strong>assistant ›</strong> I have no answer for that in this demo. Try <code>help</code>, or press <kbd>Ctrl</kbd>+<kbd>K</kbd> to search the docs.</div>
 </div>
 </figure>
+
+## Make the theme yours
+
+Avela is a static documentation theme, not an AI assistant application. The guides below use a fictional product to demonstrate the layout. Before publishing, replace the sample commands, capabilities, links and policies with information verified for your product.
+
+Start with the [theme source and setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant), then adapt the [sample configuration](/configuration/) and [FAQ](/faq/).
 
 ## Example installation
 
@@ -159,6 +166,6 @@ podman run --rm -it example.com/assistant:1.0.0 --version
 
 <div class="landing-links">
 <a class="landing-link-card" href="/getting-started/"><h3>Getting started</h3><p>Install, connect a chat app and hold a first conversation.</p></a>
-<a class="landing-link-card" href="/configuration/"><h3>Configuration</h3><p>Every setting in one file, with its default and what it changes.</p></a>
-<a class="landing-link-card" href="/faq/"><h3>Questions and answers</h3><p>Privacy, approvals, providers and what the assistant can see.</p></a>
+<a class="landing-link-card" href="/configuration/"><h3>Configuration</h3><p>Explore example settings and learn how to adapt the documentation.</p></a>
+<a class="landing-link-card" href="/faq/"><h3>Questions and answers</h3><p>Answers about this theme and its sample assistant.</p></a>
 </div>

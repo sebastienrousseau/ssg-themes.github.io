@@ -1,5 +1,5 @@
 ---
-title: "Set Up Your AI Assistant"
+title: "AI Assistant Documentation: Getting Started"
 description: "Follow a sample setup for an AI assistant, from choosing a model provider to connecting a chat app and starting a conversation."
 keywords: "install, getting started, first conversation, chat app, provider"
 author: "Your Organisation"
@@ -32,7 +32,7 @@ qa_index: "/qa.json"
 sw_url: ""
 jsonld_kind: "howto"
 top_1_label: "Source"
-top_1_url: "https://example.com/source"
+top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant"
 ver_current: "1.0"
 copyright: "© 2026 Your Organisation. Released under the MIT licence."
 sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
@@ -46,7 +46,7 @@ foot_1_label: "Help"
 foot_1_url: "/faq/"
 foot_2_label: "Ask the docs"
 foot_2_url: "/?open=ask"
-footer_note: "Small pages · single-origin fonts · no telemetry · <a href=\"/configuration/\">carbon posture</a>"
+footer_note: "A documentation theme with sample content"
 t_skip: "Skip to content"
 t_menu: "Sections"
 t_search: "Search docs"
@@ -66,7 +66,7 @@ t_prev: "Previous"
 t_next: "Next"
 t_dialog: "Search and ask"
 t_tab_search: "Search docs"
-t_tab_ask: "Ask AI"
+t_tab_ask: "Ask the docs"
 t_close: "Close"
 t_search_query: "Search query"
 t_search_placeholder: "Search every page…"
@@ -75,6 +75,7 @@ t_no_match: "No matches. Try a different phrase."
 t_ask_label: "Ask a question about the documentation"
 t_ask_placeholder: "For example: how do I connect a chat app?"
 t_ask_button: "Ask"
+t_assistant_fallback: "The assistant is unavailable. Showing documentation results instead."
 t_answer_direct: "Direct answer"
 t_answer_sources: "Answer sources"
 t_answer_sources_lead: "No exact answer. These pages are most likely to help:"
@@ -90,6 +91,17 @@ t_install: "Install the docs app"
 t_built_with: "Built with"
 # End of theme chrome.
 ---
+
+This guide demonstrates how you might document a fictional AI assistant. Avela supplies the documentation theme, not the assistant application. The commands, provider names and integrations below are examples; replace them with verified steps for your own product.
+
+## Before you publish
+
+1. Replace the placeholder download URL and confirm the installation steps on a supported system.
+2. Document your real model providers, prerequisites and supported integrations.
+3. Update the navigation, search index and FAQ to match the pages you publish.
+4. Test a first conversation and document any approval or privacy choices.
+
+For the theme files and configuration, see the [Avela source and setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/assistant).
 
 ## Install
 
@@ -130,4 +142,4 @@ Start the assistant in the terminal and ask it something.
 ./assistant chat
 ```
 
-<div class="admonition" data-type="note"><span class="admonition-title">Note</span><p>Tools that change files wait for your approval. See <a href="/faq/">Questions and answers</a>.</p></div>
+<div class="admonition" data-type="note"><span class="admonition-title">Note</span><p>This example describes an approval step for tools that change files. Verify the behaviour for your own product. See <a href="/faq/">Questions and answers</a>.</p></div>
