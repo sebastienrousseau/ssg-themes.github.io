@@ -34,12 +34,16 @@ social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4
 
 # About
 
-Almanac is a static site theme for short reflections, reading notes and daily journals. A spacious reading card puts each entry first, while the archive groups related entries so readers can find them again.
+Almanac is a static site theme for short reflections, reading notes and daily journals. A spacious reading card puts each entry first. The archive groups related entries so readers can find them again.
 
 ## Make Almanac yours
 
 This site is a theme demonstration, not a live daily publication. Its entries and dates are examples. Replace them with your own writing, publication dates and attribution before publishing. You can also change the brand, navigation and photograph in each page’s front matter.
 
+## What the theme includes
+
+Almanac provides a featured page, individual entries, a dated entry layout, an archive and an about page. The sample is in English. The entries and featured page are static. To publish a new reflection, update the content and rebuild the site.
+
 ## Find your way around
 
-Start with the [featured entry](/), then browse the [archive](/archive/) by topic. Use the colour control to choose a light or dark appearance, or follow your device setting. Download the [Almanac theme ZIP](https://themes.static-site-generator.com/downloads/almanac.zip), then follow the tested build and publishing steps in the [source and README](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/almanac).
+Start with the [featured entry](/), then browse the [archive](/archive/) by topic. Use the colour control to choose a light or dark appearance, or follow your device setting. Download the [Almanac theme ZIP](https://themes.static-site-generator.com/downloads/almanac.zip). Then follow the build and publishing steps in the [source and README](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/almanac).

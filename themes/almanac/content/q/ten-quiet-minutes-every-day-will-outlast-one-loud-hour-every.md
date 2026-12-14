@@ -39,9 +39,17 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 
 ## Make practice fit
 
-Choose a practice and a place for it in an ordinary day. Ten minutes of reading after breakfast, a short walk after work or a few lines in a notebook can all be starting points. The right length is one you can adjust when life is busy.
+Choose a practice and a place for it in an ordinary day. You might read for ten minutes after breakfast or take a short walk after work. A few lines in a notebook can be a starting point too. The right length is one you can adjust when life is busy.
 
-Missing a day does not erase earlier work. Return when you can, and change the routine if it no longer fits.
+Missing a day does not erase earlier work. When you can, return to the practice. Change the routine if it no longer fits.
+
+## Try a week of small sessions
+
+1. Choose one practice and make its first step visible.
+2. Pick a time that usually has a little room, and try ten minutes.
+3. At the end of the week, notice what made returning easier or harder.
+
+Adjust the time or the activity rather than treating a missed session as a reason to stop.
 
 ## A question to keep
 

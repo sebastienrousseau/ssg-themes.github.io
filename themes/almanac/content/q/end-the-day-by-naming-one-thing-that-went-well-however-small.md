@@ -39,9 +39,17 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 
 ## Notice the detail
 
-At the end of the day, choose one moment that helped: a conversation that made something clearer, a task you finished, or a pause you gave yourself. Write down what happened rather than searching for the most impressive answer.
+At the end of the day, choose one moment that helped. It might be a clarifying conversation, a finished task or a pause you gave yourself. Write down what happened rather than searching for the most impressive answer.
 
-Some days the useful detail will be very small. You can acknowledge what was difficult at the same time; this is an invitation to notice, not a requirement to feel positive.
+Some days the useful detail will be very small. You can acknowledge what was difficult too. This is an invitation to notice, not a requirement to feel positive.
+
+## Try a short evening note
+
+1. Name a moment that went a little better than expected.
+2. Describe one detail: who was there, what changed or what you noticed.
+3. If it helps, write down something you might repeat.
+
+A useful note could be as simple as “I asked for help before the meeting, and the explanation saved me time.”
 
 ## A question to keep
 

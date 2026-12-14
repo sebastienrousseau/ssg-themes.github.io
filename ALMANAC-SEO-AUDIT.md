@@ -10,15 +10,15 @@ scores are provisional until live-device and field performance data are availabl
 | Page | I | O | A | R | U | Total |
 | --- | -: | -: | -: | -: | -: | -: |
 | Featured page | 4 | 3 | 4 | 5 | 4 | 20/25 |
-| About | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| Archive | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| Dated entry | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| A clear plan for today | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| Begin with a small task | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| Notice one good thing | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| Make tomorrow easier | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| Daily practice | 4 | 3 | 4 | 4 | 4 | 19/25 |
-| Write down the thought | 4 | 3 | 4 | 4 | 4 | 19/25 |
+| About | 4 | 3 | 4 | 5 | 4 | 20/25 |
+| Archive | 4 | 3 | 4 | 5 | 4 | 20/25 |
+| Dated entry | 4 | 4 | 4 | 4 | 4 | 20/25 |
+| A clear plan for today | 4 | 4 | 4 | 4 | 4 | 20/25 |
+| Begin with a small task | 4 | 4 | 4 | 4 | 4 | 20/25 |
+| Notice one good thing | 4 | 4 | 4 | 4 | 4 | 20/25 |
+| Make tomorrow easier | 4 | 4 | 4 | 4 | 4 | 20/25 |
+| Daily practice | 4 | 4 | 4 | 4 | 4 | 20/25 |
+| Write down the thought | 4 | 4 | 4 | 4 | 4 | 20/25 |
 
 The 404 page is excluded because it is not an indexable content page.
 
@@ -31,7 +31,7 @@ The 404 page is excluded because it is not an indexable content page.
   About page explains that it is a theme demonstration. A production publisher
   should still adapt the copy and canonical domain for its own audience.
 - The archive now explains its groupings, and reflections link to related entries.
-  The reflections include specific examples and questions, but they remain
+  The reflections include original exercises, specific examples and questions, but they remain
   short sample entries rather than first-hand research or comprehensive guides.
   The dated page now has a distinct subject; the featured page links to its full
   reflection. A production publisher should still assess indexing and canonical
@@ -43,7 +43,34 @@ The 404 page is excluded because it is not an indexable content page.
   accessibility or field performance. The gradient check measured no text
   over a gradient or photograph; text is placed on opaque surfaces.
 - The live site, Search Console, Bing, Ahrefs, engagement and Core Web Vitals
-  were not available for this local review. The H&U checker was not run.
+  were not available for this local review.
+
+## H&U checker results
+
+On 14 December 2026, the H&U checker was run on the local demo's main text.
+Headings and lists were represented as Markdown; navigation and footer were
+excluded. No target keyword was supplied, so these are content checks rather
+than keyword-specific SEO scores. This semantic-text run supersedes an earlier
+run that did not preserve list markers.
+
+| Page | H&U score |
+| --- | ---: |
+| Featured page | 80/100 |
+| About | 84/100 |
+| Archive | 73/100 |
+| Dated entry | 78/100 |
+| A clear plan for today | 75/100 |
+| Begin with a small task | 82/100 |
+| Notice one good thing | 79/100 |
+| Make tomorrow easier | 77/100 |
+| Daily practice | 81/100 |
+| Write down the thought | 79/100 |
+
+The checker rewards headings and readability but assigns low depth scores to
+these short pages. Its heuristic counts archive navigation labels in its text
+analysis, so the archive score should be interpreted with the page's navigation
+purpose in mind. A tool score is not a ranking prediction or proof of accuracy.
+The scores do not replace the five-pillar editorial review above.
 
 For the editorial benchmark, Google recommends original, helpful content that
 satisfies a reader's purpose: [Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).

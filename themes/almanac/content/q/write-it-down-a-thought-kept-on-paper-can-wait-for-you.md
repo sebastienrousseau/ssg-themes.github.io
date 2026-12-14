@@ -39,9 +39,17 @@ banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.
 
 ## Give the thought a home
 
-Capture an idea where you will know to look for it: a notebook, a note on your phone or a single list on your desk. A sentence is enough. Add a date or a next action when that context will help later.
+Capture an idea where you will know to find it. Use a notebook, a note on your phone or a list on your desk. A sentence is enough. Add a date or a next action when that context will help later.
 
-You do not have to act on every thought you save. Set aside a short moment to review the list, keep what is useful and let the rest go.
+You do not have to act on every thought you save. Later, review the list. Keep what is useful and let the rest go.
+
+## Try a simple capture list
+
+1. Keep one place for ideas you do not need to act on immediately.
+2. Write each thought in a few words, with a date if useful.
+3. Review the list when you have time; keep, act on or remove each item.
+
+For example, “Ask Maya about the draft on Friday” is easier to use later than a note that only says “draft.”
 
 ## A question to keep
 

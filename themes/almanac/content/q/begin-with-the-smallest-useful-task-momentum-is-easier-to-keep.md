@@ -43,6 +43,14 @@ When a task feels too large, look for a first action that takes ten minutes or l
 
 A small beginning does not have to become a long session. If you stop, leave a note about the next step so you do not have to find your place again.
 
+## Try a ten-minute start
+
+1. Choose one unfinished task and write down what “started” looks like.
+2. Set a timer for ten minutes and remove one obvious distraction.
+3. Stop or continue when it rings, then note the next action.
+
+For a report, “started” might mean opening the file and writing three questions the report should answer.
+
 ## A question to keep
 
 What is the smallest useful action I can take now?

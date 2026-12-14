@@ -43,6 +43,14 @@ Before you finish, clear enough space for the work you want to begin next. Put a
 
 A tidy desk is not a test of discipline. Even on a crowded day, placing one item where you can find it tomorrow is a useful handover.
 
+## Try a two-minute reset
+
+1. Put away what belongs elsewhere, without trying to organise the room.
+2. Leave the first item you need tomorrow within reach.
+3. Write a one-line note about where to begin.
+
+For a shared table, the reset might mean closing the laptop and putting the notebook in a bag, ready for the next session.
+
 ## A question to keep
 
 What could I leave ready for my next session?
