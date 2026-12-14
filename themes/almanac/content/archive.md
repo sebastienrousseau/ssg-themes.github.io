@@ -1,24 +1,24 @@
 ---
-name: "Your Almanac"
+name: "Almanac"
 short_name: "Almanac"
 keywords: "daily entries, almanac, archive, one a day"
-author: "Your Almanac"
+author: "Almanac"
 language: "en-GB"
 schema: "page"
-title: "Archive | Your Almanac"
-description: "Every entry in Your Almanac, 6 in all, grouped by theme."
+title: "Reflection Archive | Almanac Theme"
+description: "Explore six sample reflections organised by morning, practice and evening in the Almanac static site theme archive."
 layout: "page"
 date: "2026-01-17"
 news_publication_date: "2026-01-17"
 og_type: "website"
-brand_name: "Your Almanac"
+brand_name: "Almanac"
 img_origin: "https://cloudcdn.pro"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Your Almanac"
-home_label: "Back to today’s entry"
-nav_1_label: "Today"
+copyright_holder: "Almanac"
+home_label: "Back to the featured entry"
+nav_1_label: "Featured"
 nav_1_url: "/"
 nav_2_label: "Archive"
 nav_2_url: "/archive/"
@@ -34,7 +34,7 @@ social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4
 
 # Archive
 
-6 entries.
+Six sample entries, grouped by topic. Select a reflection to see its individual page.
 
 ## Morning
 

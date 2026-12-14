@@ -1,7 +1,7 @@
 {
   "name": "settlement",
   "display_name": "Settlement",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "license": "MIT",
   "category": "Developer Tools",
   "description": "Multilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout.",

@@ -1,24 +1,24 @@
 ---
-name: "Your Almanac"
+name: "Almanac"
 short_name: "Almanac"
 keywords: "daily entries, almanac, archive, one a day"
-author: "Your Almanac"
+author: "Almanac"
 language: "en-GB"
 schema: "page"
-title: "About | Your Almanac"
-description: "Your Almanac publishes one short entry a day and keeps every one of them in an archive."
+title: "About Almanac | A Theme for Short Reflections"
+description: "Explore how the Almanac theme presents short reflections, organised archives and a focused reading experience for your own publication."
 layout: "page"
 date: "2026-01-12"
 news_publication_date: "2026-01-12"
 og_type: "website"
-brand_name: "Your Almanac"
+brand_name: "Almanac"
 img_origin: "https://cloudcdn.pro"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Your Almanac"
-home_label: "Back to today’s entry"
-nav_1_label: "Today"
+copyright_holder: "Almanac"
+home_label: "Back to the featured entry"
+nav_1_label: "Featured"
 nav_1_url: "/"
 nav_2_label: "Archive"
 nav_2_url: "/archive/"
@@ -34,6 +34,12 @@ social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4
 
 # About
 
-Your Almanac publishes one short entry a day: a line worth keeping, set large on a quiet page. Every entry keeps its own address, and the archive lists them all, grouped by theme.
+Almanac is a static site theme for short reflections, reading notes and daily journals. A spacious reading card puts each entry first, while the archive groups related entries so readers can find them again.
 
-This sample site shows the Almanac theme. Replace the name, the entries and the photograph with your own in front matter.
+## Make Almanac yours
+
+This site is a theme demonstration, not a live daily publication. Its entries and dates are examples. Replace them with your own writing, publication dates and attribution before publishing. You can also change the brand, navigation and photograph in each page’s front matter.
+
+## Find your way around
+
+Start with the [featured entry](/), then browse the [archive](/archive/) by topic. Use the colour control to choose a light or dark appearance, or follow your device setting. For theme files and configuration, see the [Almanac source and README](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/almanac).

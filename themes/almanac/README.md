@@ -19,7 +19,7 @@ A site-tier theme for a daily-content archive: one short entry a day, set large 
 | `_layouts/styles.css` | Design tokens (light, dark, Display P3) and components; no framework |
 | `_layouts/theme-init.js`, `main.js` | Applies a stored mode before first paint; the system, light and dark mode control |
 
-`content/` holds the sample: today's entry, one dated page, six entry pages, the archive, an about page and a 404, in English. There is no `assets/` directory: the sample loads its one photograph from cloudcdn.pro.
+`content/` holds the sample: a featured entry, one dated page, six entry pages, the archive, an about page and a 404, in English. The sample does not rotate entries automatically; update the featured content and publication dates when you publish. There is no `assets/` directory: the sample loads its one photograph from cloudcdn.pro.
 
 ## Writing an entry
 
@@ -30,7 +30,7 @@ An entry page's body is Markdown: an optional date line, then the entry as a lev
 
 > # Begin with the smallest useful task.
 >
-> — Your Almanac
+> Almanac
 ```
 
 ## Branding a site with front matter

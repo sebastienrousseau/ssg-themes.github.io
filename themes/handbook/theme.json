@@ -5,7 +5,7 @@
   "category": "Documentation",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "A single-page setup guide: a header with the section links and a three-state mode control, a soft hero with two calls to action and a picture, the whole guide in one reading column with a contents list and wrapping command blocks, an appendix page and a 404, on AAA-gated blue light and dark tokens. Every name, link, image and software fact comes from front matter.",
   "author": "SSG Theme Suite",
   "license": "MIT",

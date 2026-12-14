@@ -1,7 +1,7 @@
 {
   "name": "passphrase",
   "display_name": "Passphrase",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "license": "MIT",
   "category": "Developer Tools",
   "description": "Password-generator app theme: entropy estimators, offline Diceware tables and interactive configuration consoles.",

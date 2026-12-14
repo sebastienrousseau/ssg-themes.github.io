@@ -3,7 +3,7 @@
   "title": "Pipeline",
   "display_name": "Pipeline",
   "category": "Documentation",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Documentation theme for a content pipeline or developer library: a sticky glass top bar with search and a three-way colour mode, a hero home page with a terminal panel, docs pages with breadcrumbs, an FAQ filter, a contact form, an offline page and a 404, on AAA-gated lilac tokens.",
   "author": "SSG Theme Suite",
   "license": "MIT",

@@ -5,7 +5,7 @@
   "category": "Documentation",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Documentation site for a document-format library with a playground: a sticky top bar with a language menu, a hero home page with code tabs and a comparison table, docs pages with a sidebar, breadcrumbs, contents and pager, an in-browser playground page and a 404, on AAA-gated light and dark tokens. Every brand string comes from front matter.",
   "author": "SSG Theme Suite",
   "license": "MIT",
