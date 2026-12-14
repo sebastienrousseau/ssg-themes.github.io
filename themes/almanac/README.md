@@ -68,6 +68,8 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `theme_color_light`, `theme_color_dark` | `theme-color` meta per colour scheme | yes |
 | `copyright_year`, `copyright_holder` | Footer copyright line | yes |
 | `home_label` | The not-found page's link home | 404 only |
+| `feature_label`, `feature_intro`, `feature_description`, `feature_action_label`, `feature_action_url` | Optional homepage introduction and link | no |
+| `collection_label`, `collection_title`, `collection_description`, `collection_1_title` ... `collection_3_url` | Optional homepage collection cards | no |
 | `nav_1_label` ... `nav_3_label`, `nav_N_url` | Top bar links | no |
 | `foot_1_label` ... `foot_3_label`, `foot_N_url` | Footer links | no |
 

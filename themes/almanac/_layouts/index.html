@@ -1,8 +1,28 @@
 {{#extends "base"}}
 {{#block "main"}}
-<div class="stage">
-  <article class="entry">
-    {{!content}}
-  </article>
+{{#if feature_intro}}<section class="feature-intro" aria-label="{{feature_label}}">
+  {{#if feature_label}}<p class="feature-intro-label">{{feature_label}}</p>{{/if}}
+  <h1 class="feature-intro-title">{{feature_intro}}</h1>
+  {{#if feature_description}}<p class="feature-intro-description">{{feature_description}}</p>{{/if}}
+  {{#if feature_action_label}}<a class="feature-intro-link" href="{{feature_action_url}}">{{feature_action_label}} <span aria-hidden="true">↗</span></a>{{/if}}
+</section>{{else}}<h1 class="visually-hidden">{{title}}</h1>{{/if}}
+<div class="feature-frame">
+  <div class="stage stage--feature">
+    <article class="entry">
+      {{!content}}
+    </article>
+  </div>
 </div>
+{{#if collection_title}}<section class="feature-collection" aria-labelledby="collection-title">
+  <div class="collection-heading">
+    {{#if collection_label}}<p class="collection-label">{{collection_label}}</p>{{/if}}
+    <h2 id="collection-title">{{collection_title}}</h2>
+    {{#if collection_description}}<p>{{collection_description}}</p>{{/if}}
+  </div>
+  <div class="collection-grid">
+    {{#if collection_1_title}}<a class="collection-item" href="{{collection_1_url}}"><span class="collection-number" aria-hidden="true">01</span><span><strong>{{collection_1_title}}</strong><span>{{collection_1_description}}</span></span><span class="collection-arrow" aria-hidden="true">↗</span></a>{{/if}}
+    {{#if collection_2_title}}<a class="collection-item" href="{{collection_2_url}}"><span class="collection-number" aria-hidden="true">02</span><span><strong>{{collection_2_title}}</strong><span>{{collection_2_description}}</span></span><span class="collection-arrow" aria-hidden="true">↗</span></a>{{/if}}
+    {{#if collection_3_title}}<a class="collection-item" href="{{collection_3_url}}"><span class="collection-number" aria-hidden="true">03</span><span><strong>{{collection_3_title}}</strong><span>{{collection_3_description}}</span></span><span class="collection-arrow" aria-hidden="true">↗</span></a>{{/if}}
+  </div>
+</section>{{/if}}
 {{/block}}

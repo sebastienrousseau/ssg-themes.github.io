@@ -28,6 +28,23 @@ foot_1_label: "Archive"
 foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
+feature_label: "An Almanac for everyday life"
+feature_intro: "Make room for a clearer day."
+feature_description: "A quiet collection of thoughts for finding focus, noticing more and beginning again."
+feature_action_label: "Explore the collection"
+feature_action_url: "/archive/"
+collection_label: "THE COLLECTION"
+collection_title: "A little space for what matters."
+collection_description: "Short reflections to return to, wherever you are in your day."
+collection_1_title: "Morning"
+collection_1_description: "Start with intention."
+collection_1_url: "/archive/#morning"
+collection_2_title: "Practice"
+collection_2_description: "Make space for the work."
+collection_2_url: "/archive/#practice"
+collection_3_title: "Evening"
+collection_3_description: "Leave the day a little lighter."
+collection_3_url: "/archive/#evening"
 translation_key: "index"
 social_image: "https://cloudcdn.pro/stocks/images/benjamin-voros-phIFdC6lA4Ea.webp"
 banner: "https://cloudcdn.pro/stocks/images/benjamin-voros-phIFdC6lA4Ea-1200.webp"
@@ -35,6 +52,6 @@ banner: "https://cloudcdn.pro/stocks/images/benjamin-voros-phIFdC6lA4Ea-1200.web
 
 12 January 2026
 
-> # Begin with the smallest useful task. Momentum is easier to keep than to find.
+> ## Begin with the smallest useful task. Momentum is easier to keep than to find.
 >
 > Almanac

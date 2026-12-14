@@ -42,6 +42,8 @@
   --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --serif: ui-serif, "Iowan Old Style", Georgia, serif;
   --measure: 40rem;
+  --almanac-phi: 1.618;
+  --almanac-space: clamp(.75rem, .55rem + .4vw, 1rem);
   --pad: clamp(1.25rem, 5vw, 5rem);
 }
 
@@ -354,7 +356,7 @@ main > * {
 }
 
 /* The entry itself is the page's h1. */
-.entry h1 {
+.entry :is(h1, h2) {
   margin: 0;
   padding-block-end: 0.35em;
   font-family: var(--serif);
@@ -366,7 +368,7 @@ main > * {
 }
 
 /* The attribution under it. */
-.entry h1 + p {
+.entry :is(h1, h2) + p {
   margin: clamp(1.25rem, 3vh, 2rem) 0 0;
   color: var(--ink-soft);
   font-size: 0.875rem;
@@ -608,4 +610,122 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .entry {
   margin-inline: auto;
   border-radius: calc(var(--sk-unit) * var(--gr));
+}
+
+/* The featured page moves from a quiet introduction to an immersive image,
+   then returns to an easy-to-scan collection. Text surfaces remain opaque. */
+.feature-intro {
+  flex: 0 0 auto;
+  padding: clamp(4rem, 8vw, 7rem) var(--pad) clamp(3rem, 6vw, 5rem);
+  text-align: center;
+}
+.feature-intro-label, .collection-label {
+  margin: 0 auto 1.25rem;
+  color: var(--ink-soft);
+  font-size: .8125rem;
+  font-weight: 650;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.feature-intro-title {
+  max-width: 14ch;
+  margin: 0 auto;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(3rem, 2.2rem + 4vw, 6.25rem);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.feature-intro-description {
+  max-width: 38rem;
+  margin: clamp(1.25rem, 2.5vw, 2rem) auto 0;
+  color: var(--ink-soft);
+  font-size: clamp(1.0625rem, .98rem + .4vw, 1.25rem);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.feature-intro-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 48px;
+  margin-top: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.feature-intro-link:hover { text-decoration: underline; }
+.feature-frame {
+  flex: 0 0 auto;
+  padding: 0 clamp(1rem, 3.2vw, 3.5rem);
+}
+.stage--feature {
+  min-height: clamp(33rem, 65vw, 47rem);
+  padding: clamp(1.25rem, 5vw, 4.5rem);
+  border-radius: clamp(1.25rem, 2.5vw, 2rem);
+  overflow: hidden;
+}
+.stage--feature .entry {
+  max-width: 43rem;
+  padding: clamp(2rem, 5vw, 4.5rem);
+  border-radius: clamp(1.25rem, 2vw, 1.75rem);
+  box-shadow: 0 1.5rem 4rem rgb(0 0 0 / .16);
+}
+.stage--feature .entry :is(h1, h2) {
+  font-size: clamp(1.8rem, 1.3rem + 2vw, 3.2rem);
+  line-height: 1.22;
+  letter-spacing: -.025em;
+}
+.feature-collection {
+  flex: 0 0 auto;
+  width: min(100%, 78rem);
+  margin: 0 auto;
+  padding: clamp(5rem, 10vw, 9rem) var(--pad);
+}
+.collection-heading { max-width: 42rem; }
+.collection-heading h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 1.8rem + 2.8vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.collection-heading > p:last-child {
+  max-width: 35rem;
+  margin: 1.5rem 0 0;
+  color: var(--ink-soft);
+  font-size: clamp(1rem, .95rem + .25vw, 1.125rem);
+}
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(var(--almanac-space) * var(--almanac-phi));
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+.collection-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: space-between;
+  gap: 2.5rem 1rem;
+  min-height: 15rem;
+  padding: clamp(1.5rem, 2.5vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--surface-soft);
+  color: var(--ink);
+  text-decoration: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+.collection-item:hover { background: var(--surface); border-color: var(--accent); color: var(--ink); }
+.collection-number { grid-column: 1 / -1; color: var(--ink-soft); font-size: .8125rem; letter-spacing: .1em; }
+.collection-item strong { display: block; font-family: var(--serif); font-size: clamp(1.5rem, 1.25rem + .8vw, 2rem); font-weight: 400; line-height: 1.15; }
+.collection-item strong + span { display: block; margin-top: .6rem; color: var(--ink-soft); font-size: 1rem; line-height: 1.5; }
+.collection-arrow { align-self: end; font-size: 1.35rem; }
+@media (max-width: 42rem) {
+  .feature-intro { padding-top: 3.75rem; }
+  .stage--feature { min-height: 34rem; }
+  .collection-grid { grid-template-columns: 1fr; }
+  .collection-item { min-height: 12rem; }
 }

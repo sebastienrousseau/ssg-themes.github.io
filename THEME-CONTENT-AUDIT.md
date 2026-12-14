@@ -6,7 +6,7 @@ The version field in each theme manifest is `0.0.1`; this does not create or cha
 
 | Theme | Review status |
 | --- | --- |
-| almanac | In progress: archive build, metadata, responsive, focus and accessibility checks passed locally; final brand and live SEO review pending |
+| almanac | In progress: local build, design and browser checks passed; [page scores](ALMANAC-SEO-AUDIT.md), final brand and live SEO review pending |
 | apex | Pending: contact form uses a placeholder endpoint; full page review required |
 | arena | Pending |
 | atlas | Pending |
