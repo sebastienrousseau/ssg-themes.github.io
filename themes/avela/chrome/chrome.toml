@@ -142,7 +142,7 @@ t_install = "Installer l’application de documentation"
 t_built_with = "Construit avec"
 
 [layout.index."en"]
-hero_eyebrow = "AI assistant documentation template"
+hero_eyebrow = "A Versatile Environment for Learning and Answers"
 hero_title = "Give good answers a great home."
 cta_1_label = "Get started →"
 cta_1_url = "/getting-started/"
@@ -156,7 +156,7 @@ badge_5 = "Getting started"
 badge_6 = "Configuration guide"
 
 [layout.index."fr"]
-hero_eyebrow = "Modèle de documentation pour assistant IA"
+hero_eyebrow = "A Versatile Environment for Learning and Answers"
 hero_title = "Une place pour les bonnes réponses."
 cta_1_label = "Commencer →"
 cta_1_url = "/fr/getting-started/"

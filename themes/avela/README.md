@@ -1,4 +1,6 @@
-# Assistant
+# Avela
+
+A Versatile Environment for Learning and Answers.
 
 Documentation for an AI assistant product in many locales. One shell with header and footer partials gives every page:
 
