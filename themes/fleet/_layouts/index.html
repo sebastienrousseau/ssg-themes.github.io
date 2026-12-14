@@ -1,24 +1,27 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="hero hero--fleet" aria-labelledby="hero-heading">
-  <div class="container hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+<section class="fleet-intro" aria-labelledby="hero-heading">
+  <div class="container fleet-layout">
+    <div class="fleet-copy">
+      <p class="eyebrow">{{eyebrow}}</p>
       <h1 id="hero-heading">{{headline}}</h1>
-      <p class="lead hero-lead">{{lead}}</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-        <a class="btn btn-hero-secondary" href="{{site_path}}features/">See what it does</a>
+      <div class="fleet-summary">
+        <p class="lead">{{lead}}</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="{{hero_locale}}getting-started/">{{#if hero_start}}{{hero_start}}{{else}}Get started{{/if}}</a>
+          <a class="btn btn-secondary" href="{{hero_locale}}features/">{{#if hero_more}}{{hero_more}}{{else}}Explore features{{/if}}</a>
+        </div>
       </div>
     </div>
-    <div class="theme-preview theme-preview--fleet" aria-hidden="true">
-      <p class="preview-label">{{mock_1_label}}</p>
-      <ul class="preview-repos">
-        <li><strong>{{mock_1_value}}</strong><span>{{mock_1_code}}</span></li>
-        <li><strong>{{mock_2_value}}</strong><span>{{mock_2_code}}</span></li>
-        <li><strong>{{mock_3_value}}</strong><span>{{mock_3_meta}}</span></li>
+    {{#if demo_caption}}<figure class="fleet-workspace">
+      <figcaption><span>{{demo_caption}}</span><code>~/work</code></figcaption>
+      <ul class="fleet-repositories" role="list">
+        <li><strong>github.com</strong><code>studio / web</code><span>{{demo_synced}}</span></li>
+        <li><strong>gitlab.com</strong><code>studio / docs</code><span>{{demo_synced}}</span></li>
+        <li><strong>codeberg.org</strong><code>studio / tools</code><span>{{demo_local}}</span></li>
       </ul>
-    </div>
+      <p class="fleet-note">{{demo_note}}</p>
+    </figure>{{/if}}
   </div>
 </section>
 

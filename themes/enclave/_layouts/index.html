@@ -1,33 +1,36 @@
 {{#extends "base"}}
 {{#block "main"}}
-<!--
-  The home page opens on a dark product stage, as a hardware launch
-  page does: the headline, the lead and the install command centred on
-  a solid background, then the photograph below them. Text never sits on
-  the photo, so every colour pair stays measurable. Every word comes
-  from the page front matter.
--->
-<section class="hero-banner theme-dark" id="overview" aria-labelledby="hero-heading">
-  <div class="container hero-banner-inner">
-    <p class="eyebrow">{{eyebrow}}</p>
-    <h1 id="hero-heading">{{headline}}{{#if headline_muted}} <span class="h-muted">{{headline_muted}}</span>{{/if}}</h1>
-    <p class="lead hero-lead">{{lead}}</p>
-    <div class="cta-row cta-centred">
-      <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-      {{#if hero_cta_2}}<a class="btn btn-secondary" href="{{site_path}}{{hero_cta_2_href}}">{{hero_cta_2}}</a>{{else}}<a class="btn btn-secondary" href="{{site_path}}features/">See what it does</a>{{/if}}
+<section class="enclave-intro theme-dark" id="overview" aria-labelledby="hero-heading">
+  <div class="container enclave-layout">
+    <div class="enclave-copy">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1 id="hero-heading">{{headline}}{{#if headline_muted}} <span class="h-muted">{{headline_muted}}</span>{{/if}}</h1>
+      <p class="lead">{{lead}}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="{{hero_locale}}getting-started/">{{#if hero_start}}{{hero_start}}{{else}}Get started{{/if}}</a>
+        {{#if hero_cta_2}}<a class="btn btn-secondary" href="{{site_path}}{{hero_cta_2_href}}">{{hero_cta_2}}</a>
+        {{else}}<a class="btn btn-secondary" href="{{hero_locale}}security/">{{#if hero_more}}{{hero_more}}{{else}}Security notes{{/if}}</a>{{/if}}
+      </div>
+      {{#if install_1}}<div class="hero-install">
+        <code id="hero-install-cmd">{{install_1}}</code>
+        <button class="copy-btn" type="button" data-copy="hero-install-cmd" aria-label="{{#if hero_copy_label}}{{hero_copy_label}}{{else}}Copy the install command{{/if}}">{{#if hero_copy}}{{hero_copy}}{{else}}Copy{{/if}}</button>
+        <p class="visually-hidden" aria-live="polite" data-copy-status></p>
+      </div>{{/if}}
+      {{#if spec_line}}<p class="spec-line">{{spec_line}}</p>{{/if}}
+      {{#if hero_link}}<a class="text-link" href="{{site_path}}{{hero_link_href}}">{{hero_link}}</a>{{/if}}
     </div>
-    {{#if install_1}}<div class="hero-install">
-      <code id="hero-install-cmd">{{install_1}}</code>
-      <button class="copy-btn" type="button" data-copy="hero-install-cmd" aria-label="Copy the install command">Copy</button>
-      <p class="visually-hidden" aria-live="polite" data-copy-status></p>
-    </div>{{/if}}
-    {{#if spec_line}}<p class="spec-line">{{spec_line}}</p>{{/if}}
-    {{#if hero_link}}<a class="text-link" href="{{site_path}}{{hero_link_href}}">{{hero_link}}</a>{{/if}}
+    <figure class="enclave-figure">
+      {{#if photo}}<picture>
+        <source type="image/avif" srcset="{{photo}}-wide-768.avif 768w, {{photo}}-wide-1280.avif 1280w, {{photo}}-wide-1920.avif 1920w" sizes="(min-width: 76rem) 42rem, (min-width: 58rem) 57vw, calc(100vw - 2rem)" />
+        <img class="enclave-photo" src="{{photo}}-wide-1280.webp" srcset="{{photo}}-wide-768.webp 768w, {{photo}}-wide-1280.webp 1280w, {{photo}}-wide-1920.webp 1920w" sizes="(min-width: 76rem) 42rem, (min-width: 58rem) 57vw, calc(100vw - 2rem)" width="1920" height="960" alt="{{photo_alt}}" fetchpriority="high" decoding="async" />
+      </picture>{{else}}<div class="enclave-art" aria-hidden="true">
+        <span class="enclave-orbit"></span>
+        <span class="enclave-orbit"></span>
+        <span class="enclave-core"></span>
+      </div>{{#if demo_caption}}
+      <figcaption><strong>ML-KEM</strong><span>{{demo_caption}}</span></figcaption>{{/if}}{{/if}}
+    </figure>
   </div>
-  {{#if photo}}<picture>
-    <source type="image/avif" srcset="{{photo}}-wide-768.avif 768w, {{photo}}-wide-1280.avif 1280w, {{photo}}-wide-1920.avif 1920w" sizes="(min-width: 90rem) 1440px, 100vw" />
-    <img class="hero-banner-photo" src="{{photo}}-wide-1280.webp" srcset="{{photo}}-wide-768.webp 768w, {{photo}}-wide-1280.webp 1280w, {{photo}}-wide-1920.webp 1920w" sizes="(min-width: 90rem) 1440px, 100vw" width="1920" height="960" alt="{{photo_alt}}" fetchpriority="high" decoding="async" />
-  </picture>{{/if}}
 </section>
 
 {{#if hl_heading}}<section class="section highlights-band" id="highlights" aria-labelledby="highlights-heading">

@@ -3741,3 +3741,89 @@ main :is(.lead, .hero-lead) {
 main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-inline-size: 29ch;
 }
+
+/* Keep the artwork on its own plane so the copy sits on a solid ground. */
+.enclave-intro {
+  --enclave-space: clamp(1.625rem, 1rem + 2.3vi, 4rem);
+  padding-block: calc(var(--enclave-space) * var(--gr));
+  background: var(--bg);
+  color: var(--ink);
+}
+
+.enclave-layout { display: grid; gap: var(--enclave-space); align-items: center; }
+
+.enclave-copy {
+  display: grid;
+  justify-items: start;
+  gap: var(--sk-unit);
+  min-inline-size: 0;
+}
+
+.enclave-copy :is(h1, p) { margin: 0; }
+.enclave-copy h1 {
+  max-inline-size: 15ch;
+  font-size: clamp(2.45rem, 1.65rem + 3.2vi, 5.25rem);
+  line-height: 1.04;
+  color: var(--ink);
+}
+
+.enclave-copy .lead { max-inline-size: 41ch; color: var(--ink-soft); }
+.enclave-copy .hero-install { max-inline-size: 100%; }
+.enclave-copy .hero-install code { overflow-wrap: anywhere; white-space: normal; }
+
+.enclave-figure { min-inline-size: 0; margin: 0; }
+.enclave-photo {
+  display: block;
+  inline-size: 100%;
+  aspect-ratio: 1.618;
+  object-fit: cover;
+  border-radius: calc(var(--sk-unit) * var(--gr));
+}
+.enclave-art {
+  position: relative;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  aspect-ratio: 1.618;
+  overflow: hidden;
+  border: 1px solid #30486d;
+  border-radius: calc(var(--sk-unit) * var(--gr));
+  background: radial-gradient(ellipse at 56% 62%, #2c5697, #151e3b 54%, #0e1427);
+}
+
+.enclave-orbit {
+  position: absolute;
+  inset-inline-start: 17%;
+  inline-size: 66%;
+  aspect-ratio: 1;
+  border: 1px solid #8cc6ff;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #70b8fd44, #11203410 72%);
+  transform: rotate(-28deg) scaleY(.44);
+}
+
+.enclave-orbit:nth-child(2) { transform: rotate(28deg) scaleY(.44); }
+.enclave-core {
+  z-index: 1;
+  inline-size: 26%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 32%, #e9fdff 3%, #72bfff 30%, #486ee9 53%, #12234c 74%);
+  box-shadow: 0 0 2.625rem #78b9ff6b;
+}
+
+.enclave-figure figcaption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--sk-inset);
+  padding-block-start: var(--sk-unit);
+}
+
+.enclave-figure figcaption span { color: var(--ink-soft); }
+
+@media (min-width: 58rem) {
+  .enclave-layout { grid-template-columns: minmax(0, 1fr) minmax(0, calc((100% - var(--enclave-space)) / var(--gr))); }
+  .enclave-art { aspect-ratio: 1; }
+}

@@ -1,21 +1,24 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="hero hero--entropy" aria-labelledby="hero-heading">
-  <div class="container hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+<section class="entropy-intro" aria-labelledby="hero-heading">
+  <div class="container entropy-layout">
+    <div class="entropy-copy">
+      <p class="eyebrow">{{eyebrow}}</p>
       <h1 id="hero-heading">{{headline}}</h1>
-      <p class="lead hero-lead">{{lead}}</p>
+      <p class="lead">{{lead}}</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-        <a class="btn btn-hero-secondary" href="{{site_path}}features/">See what it does</a>
+        <a class="btn btn-primary" href="{{hero_locale}}getting-started/">{{#if hero_start}}{{hero_start}}{{else}}Get started{{/if}}</a>
+        <a class="btn btn-secondary" href="{{hero_locale}}features/">{{#if hero_more}}{{hero_more}}{{else}}Explore features{{/if}}</a>
       </div>
     </div>
-    <div class="theme-preview theme-preview--entropy" aria-hidden="true">
-      <p class="preview-label">{{mock_1_label}}</p>
-      <div class="preview-samples"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-      <strong>{{mock_1_value}}</strong><span>{{mock_2_value}}</span>
-    </div>
+    {{#if demo_caption}}<figure class="entropy-figure">
+      <figcaption><strong>{{demo_caption}}</strong><span>{{demo_note}}</span></figcaption>
+      <div class="entropy-trace" aria-hidden="true">
+        <div class="entropy-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="entropy-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <div class="entropy-legend"><span>{{demo_first}}</span><span>{{demo_second}}</span></div>
+    </figure>{{/if}}
   </div>
 </section>
 

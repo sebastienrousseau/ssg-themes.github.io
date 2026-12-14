@@ -11,6 +11,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Give Fleet an editorial repository workspace, Entropy a centered
+  comparison of seeded sequences, and Enclave a dark ML-KEM product stage.
+
 - Refine headline rhythm across all 59 themes, add CloudCDN photography
   to selected demos, and recapture the complete preview set.
 - Show each theme's SSG scorecard in the catalogue and require all ten
