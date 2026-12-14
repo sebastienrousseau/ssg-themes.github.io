@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "Legal and privacy: Your library"
+title: "Legal and privacy: Syntax"
 description: "The licence, the trademarks and the privacy position of this site."
 keywords: "parser library, playground, documentation"
 author: "Your name"

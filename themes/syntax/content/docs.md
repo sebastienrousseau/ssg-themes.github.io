@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "Developer docs: install and use Your library"
+title: "Developer docs: install and use Syntax"
 description: "Install the library and the command line, parse your first document and turn on strict mode."
 keywords: "parser library, playground, documentation"
 author: "Your name"

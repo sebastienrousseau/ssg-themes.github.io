@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "Your library v1.2.0: clearer errors"
+title: "Syntax v1.2.0: clearer errors"
 description: "Release notes for Your library v1.2.0: every error now names the line, the column and what was expected."
 keywords: "parser library, playground, documentation"
 author: "Your name"

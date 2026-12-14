@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "Your library v1.1.0: a playground in the browser"
+title: "Syntax v1.1.0: a playground in the browser"
 description: "Release notes for Your library v1.1.0: the WebAssembly build and an in-browser playground."
 keywords: "parser library, playground, documentation"
 author: "Your name"

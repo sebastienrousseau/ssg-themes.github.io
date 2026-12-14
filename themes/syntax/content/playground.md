@@ -1,6 +1,6 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
 title: "Playground: run the parser in your browser"
 description: "Paste a document and see the JSON the parser produces, then turn it back. The engine runs inside your tab; nothing is uploaded."

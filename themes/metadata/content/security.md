@@ -1,6 +1,6 @@
 ---
-name: "Your Library"
-short_name: "yourlib"
+name: "Metadata"
+short_name: "Metadata"
 author: "Your Name"
 language: "en-GB"
 locale: "en_GB"

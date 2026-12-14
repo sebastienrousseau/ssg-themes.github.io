@@ -1,6 +1,6 @@
 ---
-name: "Your App"
-short_name: "Your App"
+name: "Passkey"
+short_name: "Passkey"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -9,16 +9,16 @@ language: "en-GB"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-title: "About Your App: features and licence"
-description: "What Your App does, the platforms it runs on, how to contribute and its open-source licence."
-keywords: "Your App features, password generator licence, passphrase, desktop app, open source"
+title: "About Passkey: features and licence"
+description: "What Passkey does, the platforms it runs on, how to contribute and its open-source licence."
+keywords: "Passkey features, password generator licence, passphrase, desktop app, open source"
 eyebrow: "About"
-headline: "About Your App"
+headline: "About Passkey"
 lead: "A desktop password generator, free and open source, made by its contributors."
 lang_code: "EN"
 locale_path: "/"
 label_skip: "Skip to main content"
-label_home: "Your App home"
+label_home: "Passkey home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -40,7 +40,7 @@ foot_security: "Security policy"
 foot_site: "This site"
 foot_site_source: "Website source"
 foot_sitemap: "Sitemap"
-foot_licence: "Your App is free software under the MIT licence."
+foot_licence: "Passkey is free software under the MIT licence."
 foot_built: "Built with"
 cta_primary: "Download"
 cta_secondary: "About the app"
@@ -56,10 +56,10 @@ alt_es: "/es/about/"
 es_current: ""
 alt_fr: "/fr/about/"
 fr_current: ""
-brand_name: "Your App"
-brand_word: "Your"
-brand_word_accent: " App"
-software_name: "Your App"
+brand_name: "Passkey"
+brand_word: "Passkey"
+brand_word_accent: ""
+software_name: "Passkey"
 software_os: "macOS, Linux, Windows"
 license_json: "[\"https://opensource.org/licenses/MIT\"]"
 repo_url: "https://example.com/your-app/source/"
@@ -80,7 +80,7 @@ software_description: "A desktop password generator for macOS, Linux and Windows
 ---
 ## What does it do?
 
-Your App creates a strong, unique and random password for you. You set
+Passkey creates a strong, unique and random password for you. You set
 the length and the kinds of characters to include, or ask for a
 passphrase of several words joined by a separator, and the app generates
 it on your device.
@@ -102,7 +102,7 @@ macOS, Linux and Windows.
 
 ## How is it versioned?
 
-Your App follows Semantic Versioning. The
+Passkey follows Semantic Versioning. The
 [download page](https://example.com/your-app/download/) lists every
 version and what changed.
 
@@ -114,9 +114,9 @@ before you propose a change.
 
 ## What is the licence?
 
-Your App is free software under the MIT licence.
+Passkey is free software under the MIT licence.
 
 ## Who makes it?
 
-Your App is made by its contributors. Write to them at
+Passkey is made by its contributors. Write to them at
 [hello@example.com](mailto:hello@example.com).

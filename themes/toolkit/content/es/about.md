@@ -1,6 +1,6 @@
 ---
-name: "Your Library"
-short_name: "Your Library"
+name: "Toolkit"
+short_name: "Toolkit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
@@ -8,16 +8,16 @@ language: "es-ES"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-title: "Acerca de Your Library, biblioteca de utilidades para Rust"
-description: "Qué cubre Your Library, cómo se versiona y se mantiene, y cuál es su licencia."
-keywords: "acerca de Your Library, biblioteca de Rust, funciones de utilidad, licencia"
+title: "Acerca de Toolkit, biblioteca de utilidades para Rust"
+description: "Qué cubre Toolkit, cómo se versiona y se mantiene, y cuál es su licencia."
+keywords: "acerca de Toolkit, biblioteca de Rust, funciones de utilidad, licencia"
 eyebrow: "Acerca de"
-headline: "Acerca de Your Library"
+headline: "Acerca de Toolkit"
 lead: "Una biblioteca de Rust con pequeñas funciones de utilidad, hecha por sus colaboradores."
 lang_code: "ES"
 locale_path: "/es/"
 label_skip: "Saltar al contenido principal"
-label_home: "Inicio de Your Library"
+label_home: "Inicio de Toolkit"
 label_menu: "Menú"
 label_nav: "Principal"
 label_langs: "Idioma"
@@ -38,7 +38,7 @@ foot_readme: "README"
 foot_site: "Este sitio"
 foot_site_source: "Código del sitio"
 foot_sitemap: "Mapa del sitio"
-foot_licence: "Your Library es software libre bajo la licencia MIT."
+foot_licence: "Toolkit es software libre bajo la licencia MIT."
 foot_built: "Hecho con"
 cta_primary: "Ver las funciones"
 cta_secondary: "Referencia de la API"
@@ -53,9 +53,9 @@ alt_es: "/es/about/"
 es_current: " aria-current=\"true\""
 alt_fr: "/fr/about/"
 fr_current: ""
-brand_name: "Your Library"
-brand_word: "Your"
-brand_word_accent: " Library"
+brand_name: "Toolkit"
+brand_word: "Toolkit"
+brand_word_accent: ""
 software_name: "your-library"
 software_language: "Rust"
 software_platform: "Rust stable"
@@ -80,21 +80,21 @@ package_label: "Paquete"
 ---
 ## Qué es
 
-Your Library reúne tareas comunes en una sola dependencia: fechas y
+Toolkit reúne tareas comunes en una sola dependencia: fechas y
 horas, hashing de contraseñas, registros, códigos QR, números aleatorios
 y constantes comunes. Cada una vive en su propio módulo, así que solo
 importa lo que usa.
 
 ## Cómo se mantiene
 
-Your Library sigue el versionado semántico. La
+Toolkit sigue el versionado semántico. La
 [página de versiones](https://example.com/your-library/releases/) lista
 cada versión y sus cambios, y la [página de funciones](/es/functions/)
 indica el tipo por el que empezar en cada módulo.
 
 ## Licencia
 
-Your Library es software libre bajo la licencia MIT.
+Toolkit es software libre bajo la licencia MIT.
 
 ## Contacto
 

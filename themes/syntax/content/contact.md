@@ -1,6 +1,6 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
 title: "Contact: ask a question or report a problem"
 description: "How to reach the maintainers: discussions for questions, issues for bugs and a private channel for security reports."

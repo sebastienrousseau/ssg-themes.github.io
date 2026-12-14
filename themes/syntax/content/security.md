@@ -1,6 +1,6 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
 title: "Security and supply chain: how releases are made"
 description: "How Your library handles untrusted input, signs its releases and takes vulnerability reports."

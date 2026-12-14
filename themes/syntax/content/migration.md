@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "Migration guide: move to Your library"
+title: "Migration guide: move to Syntax"
 description: "Move from another parser to Your library in one change, with the same functions and clear notes on what differs."
 keywords: "parser library, playground, documentation"
 author: "Your name"

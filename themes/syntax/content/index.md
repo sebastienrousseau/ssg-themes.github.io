@@ -1,6 +1,6 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
 title: "Syntax | Multi-platform parser website template for SSG"
 description: "Present a parser with runtime coverage, strict parsing behaviour and entry points for developers working across different environments."

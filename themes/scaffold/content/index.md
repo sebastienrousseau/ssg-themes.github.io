@@ -1,5 +1,5 @@
 ---
-name: "Your Framework"
+name: "Scaffold"
 short_name: "Framework"
 author: "Your Name"
 theme_color: "#0050a8"

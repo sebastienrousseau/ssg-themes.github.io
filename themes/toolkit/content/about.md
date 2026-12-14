@@ -1,6 +1,6 @@
 ---
-name: "Your Library"
-short_name: "Your Library"
+name: "Toolkit"
+short_name: "Toolkit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
@@ -8,16 +8,16 @@ language: "en-GB"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-title: "About Your Library, a Rust utility library"
-description: "What Your Library covers, how it is versioned and maintained, and its licence."
-keywords: "about Your Library, Rust library, utility functions, licence"
+title: "About Toolkit, a Rust utility library"
+description: "What Toolkit covers, how it is versioned and maintained, and its licence."
+keywords: "about Toolkit, Rust library, utility functions, licence"
 eyebrow: "About"
-headline: "About Your Library"
+headline: "About Toolkit"
 lead: "A Rust library of small utility functions, made by its contributors."
 lang_code: "EN"
 locale_path: "/"
 label_skip: "Skip to main content"
-label_home: "Your Library home"
+label_home: "Toolkit home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -38,7 +38,7 @@ foot_readme: "README"
 foot_site: "This site"
 foot_site_source: "Website source"
 foot_sitemap: "Sitemap"
-foot_licence: "Your Library is free software under the MIT licence."
+foot_licence: "Toolkit is free software under the MIT licence."
 foot_built: "Built with"
 cta_primary: "Browse the functions"
 cta_secondary: "API reference"
@@ -53,9 +53,9 @@ alt_es: "/es/about/"
 es_current: ""
 alt_fr: "/fr/about/"
 fr_current: ""
-brand_name: "Your Library"
-brand_word: "Your"
-brand_word_accent: " Library"
+brand_name: "Toolkit"
+brand_word: "Toolkit"
+brand_word_accent: ""
 software_name: "your-library"
 software_language: "Rust"
 software_platform: "Rust stable"
@@ -80,20 +80,20 @@ package_label: "Package"
 ---
 ## What it is
 
-Your Library puts common tasks behind one dependency: dates and times,
+Toolkit puts common tasks behind one dependency: dates and times,
 password hashing, logging, QR codes, random numbers and shared
 constants. Each lives in its own module, so you import only what you use.
 
 ## How it is maintained
 
-Your Library follows Semantic Versioning. The
+Toolkit follows Semantic Versioning. The
 [releases page](https://example.com/your-library/releases/) lists every
 version and what changed, and the [functions page](/functions/) names the
 type to start from in each module.
 
 ## Licence
 
-Your Library is free software under the MIT licence.
+Toolkit is free software under the MIT licence.
 
 ## Contact
 
