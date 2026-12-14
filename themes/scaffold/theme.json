@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/scaffold/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Minimal CSS documentation starter",
+  "catalogue_description": "Start a documentation site with restrained typography, language navigation and a focused overview of an accessible CSS toolkit."
 }

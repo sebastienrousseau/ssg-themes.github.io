@@ -1,6 +1,6 @@
 ---
-title: "Bac à sable : Your Library"
-description: "Collez un document et vérifiez-le dans votre navigateur : le bac à sable indique l’élément racine et compte les éléments, sans rien envoyer à un serveur."
+title: "Bac à sable : Document"
+description: "Document · Collez un document et vérifiez-le dans votre navigateur : le bac à sable indique l’élément racine et compte les éléments, sans rien envoyer à un serveur."
 keywords: "documentation, playground"
 layout: "doc"
 language: "fr"

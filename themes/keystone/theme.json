@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/keystone/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "JavaScript library product site",
+  "catalogue_description": "Explain a typed JavaScript package with runtime coverage, features and installation examples for browsers and Node.js."
 }

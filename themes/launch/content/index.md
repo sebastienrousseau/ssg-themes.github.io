@@ -1,8 +1,8 @@
 ---
 name: "Your tool"
 short_name: "Your tool"
-title: "Your tool: a developer tool that checks its work"
-description: "Your tool is a sample open-source command-line developer tool. It builds a project, checks the result and ships signed releases."
+title: "Launch | Build validation CLI website template for SSG"
+description: "Introduce a developer tool through the checks it runs, examples of its output, and a short route from installation to first use."
 keywords: "developer tool, command line, build, checks, signed releases"
 author: "SSG Theme Suite"
 date: "2026-10-26"

@@ -3,7 +3,7 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Accessibility"
+title: "Accessibility | Profile"
 name: "Accessibility"
 subtitle: "Built to be read by everyone."
 description: "The accessibility statement of this sample site."

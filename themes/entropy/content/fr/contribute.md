@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Contribuer à Your library | Your library"
-description: "Comment proposer une modification à Your library : les contrôles de chaque pull request, les conventions de commit et la licence des contributions."
+name: "Entropy"
+short_name: "Entropy"
+title: "Contribuer à Entropy | Entropy"
+description: "Comment proposer une modification à Entropy : les contrôles de chaque pull request, les conventions de commit et la licence des contributions."
 keywords: "contribuer, pull request, logiciel libre"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Contribuer"
 headline: "Contribuer"
 lead: "Les tickets, les corrections de documentation et le code sont tous les bienvenus."
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Entropy est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "Un défaut rapide"
@@ -80,5 +80,5 @@ etc.), avec un sujet à l'impératif de 50 caractères au plus.
 
 ## Licence des contributions
 
-Your library est publiée sous licence MIT, comme chaque contribution qui
+Entropy est publiée sous licence MIT, comme chaque contribution qui
 lui est faite.

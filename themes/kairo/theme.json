@@ -9,5 +9,13 @@
   "homepage": "https://themes.static-site-generator.com/kairo/",
   "demosite": "https://themes.static-site-generator.com/kairo/",
   "screenshot": "images/screenshot.png",
-  "features": ["dark-mode", "wcag-aaa-tokens", "structured-data", "agent-discovery", "responsive-navigation"]
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Creative direction portfolio",
+  "catalogue_description": "Present visual work through strong typography, a high-contrast hero and room for full project stories and selected commissions."
 }

@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/arena/",
   "min_ssg_version": "0.0.77",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Boxing and fitness gym",
+  "catalogue_description": "Present classes, coaches and entry points for new members with a cinematic hero and clear sections for training at different levels."
 }

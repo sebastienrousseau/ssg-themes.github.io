@@ -15,7 +15,7 @@ en_current: ' aria-current="true"'
 fr_current: ""
 name: "Stablo"
 short_name: "ST"
-tagline: "Notes on building for the web, slowly and on purpose."
+tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
 slug_about: "about"
 nav_home: "Home"
@@ -46,8 +46,8 @@ footer_note: "A blog theme for Static Site Generator, published under MIT."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
 screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
 translation_key: "archive"
-title: "Archive — Stablo"
-description: "Every Stablo post in one place, newest first. Browse the complete archive by date, skim each summary, and open any article you want to read in full."
+title: "Stablo | Editorial magazine archive"
+description: "Browse Stablo’s sample magazine archive for articles on publishing, editorial photography and bilingual production."
 keywords: "archive, blog"
 eyebrow: "Archive"
 headline: "Archive"
@@ -59,6 +59,6 @@ label_theme_dark: "Dark"
 
 | Post | Category | Author | Date |
 | --- | --- | --- | --- |
-| [Measuring instead of claiming](/stablo/posts/measuring-instead-of-claiming/) | Craft | Ada Whitfield | 21 August 2026 |
-| [The real cost of a sticky header](/stablo/posts/the-cost-of-a-sticky-header/) | Design | Ada Whitfield | 12 August 2026 |
-| [Writing for two languages from the start](/stablo/posts/writing-for-two-languages/) | Writing | Ines Moreau | 3 August 2026 |
+| [Plan a print run with real orders](/stablo/posts/measuring-instead-of-claiming/) | Publishing | Ada Whitfield | 21 August 2026 |
+| [Give a magazine’s photographs room](/stablo/posts/the-cost-of-a-sticky-header/) | Photography | Ada Whitfield | 12 August 2026 |
+| [Publish one issue in two languages](/stablo/posts/writing-for-two-languages/) | Editing | Ines Moreau | 3 August 2026 |

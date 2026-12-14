@@ -1,6 +1,6 @@
 ---
-title: "Your library: ISO 20022 camt.053 statements in Python"
-description: "Parse ISO 20022 camt.053, camt.052 and camt.054 bank statements, find entries by return reason code, and generate validated reversing entries."
+title: "Statement | Bank statement processing website template for SSG"
+description: "Explain statement parsing, filters and reversal workflows through practical examples for finance operations and integration teams."
 keywords: "bank statement parser, camt.053, camt.052, camt.054, ISO 20022, reversing entry, Python"
 author: "SSG Theme Suite"
 date: "2026-12-08"

@@ -3,10 +3,10 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Alex Morgan: writing, research and talks"
+title: "Profile | Researcher and author profile template for SSG"
 name: "Alex Morgan"
 subtitle: "Independent researcher and writer. Software, standards and the craft of explaining them."
-description: "The sample home page of the Profile theme: a personal site for one person's writing, research, talks and projects."
+description: "Bring writing, research, talks and a CV together in a personal site for academics, authors and independent practitioners."
 layout: "index"
 permalink: "https://example.com/"
 url: "https://example.com/profile/"
@@ -31,7 +31,7 @@ banner_alt: "Abstract sample photograph."
 banner_width: "1920"
 banner_height: "1187"
 hero_credentials: "<a href=\"/about/index.html\">Independent researcher and writer</a> · <a href=\"/research/index.html\">Author of sample papers</a> · Speaker at <a href=\"/speaking/index.html\">community events</a>"
-hero_headline: "Notes on software, standards and the craft of writing them down."
+hero_headline: "Writing, research and talks by Alex Morgan"
 hero_sub: "Writing, research, talks and projects from one person, in one place."
 hero_clock_caption: "Local time · Sample clock panel"
 promo_banner_title: "Have a question about a talk, a paper or a project?"

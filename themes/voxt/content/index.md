@@ -1,8 +1,8 @@
 ---
 form_origin: "https://example.com"
 layout: index
-title: Voxt — Modern Developer & AI Single Page Showcase
-description: "Portable, disposable AI developer environments featuring 4-pane TMUX IDE, MCP AI agents, and sub-500ms startup times."
+title: "Voxt | AI development environment website template for SSG"
+description: "Introduce a disposable developer environment with a terminal preview and a quick start for engineers and AI tool builders."
 eyebrow: "Dev Tools & AI Showcase"
 author: "SSG Theme Suite"
 name: Voxt

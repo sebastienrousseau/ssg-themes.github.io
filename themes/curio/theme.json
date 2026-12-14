@@ -9,5 +9,13 @@
   "homepage": "https://themes.static-site-generator.com/curio/",
   "demosite": "https://themes.static-site-generator.com/curio/",
   "screenshot": "images/screenshot.png",
-  "features": ["dark-mode", "wcag-aaa-tokens", "structured-data", "agent-discovery", "responsive-navigation"]
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Online retail and shopping discovery",
+  "catalogue_description": "Lead shoppers into curated collections and product categories with a retail layout that combines editorial features and shopping guidance."
 }

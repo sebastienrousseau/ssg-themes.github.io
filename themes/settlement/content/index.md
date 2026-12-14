@@ -1,6 +1,6 @@
 ---
-title: "Your product: payment files that clear first time"
-description: "Check, build and explain payment messages before you send them. Sample content for the Settlement theme."
+title: "Settlement | Clearing-file validation website template for SSG"
+description: "Explain which file formats can be checked before submission, with sample outcomes and context for operations teams."
 layout: "index"
 language: "en-GB"
 lang_code: "EN"

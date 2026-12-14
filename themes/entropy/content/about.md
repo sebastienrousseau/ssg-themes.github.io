@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "About Your library | Your library"
-description: "Who maintains Your library, the random-number library, how it is versioned and where its source lives."
+name: "Entropy"
+short_name: "Entropy"
+title: "About the project | Entropy"
+description: "Who maintains Entropy, the random-number library, how it is versioned and where its source lives."
 keywords: "about, random-number library, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Your library"
+headline: "About Entropy"
 lead: "An open-source random-number library, written and maintained in the open."
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Entropy is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
@@ -61,9 +61,9 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## Who builds Your library?
+## Who builds Entropy?
 
-Your library is written by the maintainers at Example Co and its
+Entropy is written by the maintainers at Example Co and its
 contributors. Everyone who has sent a change is credited in the
 repository.
 
@@ -79,5 +79,5 @@ repository.
 
 ## How is it versioned?
 
-Your library follows Semantic Versioning. Breaking changes are listed in the
+Entropy follows Semantic Versioning. Breaking changes are listed in the
 [changelog](/changelog/) and explained in the [migration guide](/migration/).

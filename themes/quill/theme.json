@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/quill/",
   "min_ssg_version": "0.0.56",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Personal development blog",
+  "catalogue_description": "Publish reflective notes and technical essays in a typography-led layout, with a featured article and a chronological archive."
 }

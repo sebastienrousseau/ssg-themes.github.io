@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/kinetic/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "SaaS workspace marketing site",
+  "catalogue_description": "Show a product tour, features and pricing with a tabbed interface and sections for a team evaluating a shared workspace."
 }

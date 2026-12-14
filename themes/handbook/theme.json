@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/handbook/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Workstation setup handbook",
+  "catalogue_description": "Walk readers through workstation setup with a table of contents, ordered steps and commands that show what each script does."
 }

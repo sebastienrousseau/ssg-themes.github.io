@@ -14,5 +14,7 @@
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "display_name": "Fleet"
+  "display_name": "Fleet",
+  "use_case": "Repository management CLI website",
+  "catalogue_description": "Explain how a command-line tool clones and organises repositories, with host coverage, workflow examples and install guidance."
 }

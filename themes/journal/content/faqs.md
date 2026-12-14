@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Frequently asked questions | Your library"
-description: "Answers about Your library: crashes, sinks, existing log calls, AI agents and the licence."
+name: "Journal"
+short_name: "Journal"
+title: "Frequently asked questions | Journal"
+description: "Answers about Journal: crashes, sinks, existing log calls, AI agents and the licence."
 keywords: "faq, structured logging, mcp"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,7 +16,7 @@ eyebrow: "FAQ"
 headline: "Frequently asked questions"
 lead: "Short answers first; the other pages have the detail."
 nav_faqs: "true"
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
 product_os: "Linux, macOS, Windows"
@@ -33,7 +33,7 @@ manual_label: "User manual"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Journal is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Off-thread logging"
@@ -64,7 +64,7 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## What is Your library?
+## What is Journal?
 
 A free, open-source structured logging library for Rust that formats and writes records on a background thread.
 
@@ -86,7 +86,7 @@ Yes, through the MCP server, which exposes log files as tools over stdio or HTTP
 
 ## What does it cost, and under which licence?
 
-Nothing. Your library is free software under the MIT licence.
+Nothing. Journal is free software under the MIT licence.
 
 <script type="application/ld+json">
 {
@@ -95,7 +95,7 @@ Nothing. Your library is free software under the MIT licence.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is Your library?",
+      "name": "What is Journal?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A free, open-source structured logging library for Rust that formats and writes records on a background thread."
@@ -138,7 +138,7 @@ Nothing. Your library is free software under the MIT licence.
       "name": "What does it cost, and under which licence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing. Your library is free software under the MIT licence."
+        "text": "Nothing. Journal is free software under the MIT licence."
       }
     }
   ]

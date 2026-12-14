@@ -13,6 +13,10 @@ step by 0.0.1 per release. The full notes for each release live in
 
 - Share an audited Skeletonic Core across all themes, and use its spacing
   ratio and drawn system, light and dark icons in the shared theme chrome.
+- Give every theme a distinct use case and search listing, replace shared
+  demo layouts and articles, and refresh previews for the revised themes.
+- Verify each sitemap URL against its published canonical URL and rebase
+  sample permalinks for the public catalogue.
 - Keep the independent masthead styles of nine existing site themes and make
   Voxt code samples wrap within the reading column.
 

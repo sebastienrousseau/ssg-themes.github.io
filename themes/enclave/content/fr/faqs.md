@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Questions fréquentes | Your library"
-description: "Réponses sur Your library : jeux de paramètres, FIPS 140-3, no_std, JavaScript et licence."
+name: "Enclave"
+short_name: "Enclave"
+title: "Questions fréquentes | Enclave"
+description: "Réponses sur Enclave : jeux de paramètres, FIPS 140-3, no_std, JavaScript et licence."
 keywords: "faq, ML-KEM, no_std, WebAssembly"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,7 +16,7 @@ eyebrow: "FAQ"
 headline: "Questions fréquentes"
 lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
-brand_name: "Your library"
+brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Enclave est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -62,7 +62,7 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Qu'est-ce que Your library ?
+## Qu'est-ce que Enclave ?
 
 Une bibliothèque Rust libre qui implémente ML-KEM, le mécanisme d'encapsulation de clé post-quantique normalisé par FIPS 203, avec les jeux de paramètres ML-KEM-512, ML-KEM-768 et ML-KEM-1024.
 
@@ -84,7 +84,7 @@ Oui, grâce à la crate de liaisons WebAssembly, qui encapsule ML-KEM-768.
 
 ## Combien coûte-t-elle, et sous quelle licence ?
 
-Rien. Your library est un logiciel libre sous licence MIT.
+Rien. Enclave est un logiciel libre sous licence MIT.
 
 <script type="application/ld+json">
 {
@@ -93,7 +93,7 @@ Rien. Your library est un logiciel libre sous licence MIT.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que Your library ?",
+      "name": "Qu'est-ce que Enclave ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Une bibliothèque Rust libre qui implémente ML-KEM, le mécanisme d'encapsulation de clé post-quantique normalisé par FIPS 203, avec les jeux de paramètres ML-KEM-512, ML-KEM-768 et ML-KEM-1024."
@@ -136,7 +136,7 @@ Rien. Your library est un logiciel libre sous licence MIT.
       "name": "Combien coûte-t-elle, et sous quelle licence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rien. Your library est un logiciel libre sous licence MIT."
+        "text": "Rien. Enclave est un logiciel libre sous licence MIT."
       }
     }
   ]

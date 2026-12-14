@@ -1,6 +1,6 @@
 ---
-title: "Formats : Your Library"
-description: "Les formats de document et les encodages que Your Library lit et écrit."
+title: "Formats : Lapis"
+description: "Les formats de document et les encodages que Lapis lit et écrit."
 keywords: "documentation, formats"
 layout: "doc"
 language: "fr"

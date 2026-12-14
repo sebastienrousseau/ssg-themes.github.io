@@ -9,5 +9,13 @@
   "homepage": "https://themes.static-site-generator.com/steward/",
   "demosite": "https://themes.static-site-generator.com/steward/",
   "screenshot": "images/screenshot.png",
-  "features": ["dark-mode", "wcag-aaa-tokens", "structured-data", "agent-discovery", "responsive-navigation"]
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Financial planning practice website",
+  "catalogue_description": "Introduce a financial practice through client questions, planning services and a clear route to enquire."
 }

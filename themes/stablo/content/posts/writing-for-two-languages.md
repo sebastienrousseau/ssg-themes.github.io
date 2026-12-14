@@ -15,7 +15,7 @@ en_current: ' aria-current="true"'
 fr_current: ""
 name: "Stablo"
 short_name: "ST"
-tagline: "Notes on building for the web, slowly and on purpose."
+tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
 slug_about: "about"
 nav_home: "Home"
@@ -46,17 +46,17 @@ footer_note: "A blog theme for Static Site Generator, published under MIT."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
 screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
 translation_key: "post-3"
-title: "Writing for two languages from the start — Stablo"
-description: "Retrofitting a second locale finds every place a layout assumed English."
+title: "Publish one issue in two languages | Stablo"
+description: "Set up translation, captions and editorial review before publishing a bilingual magazine issue."
 keywords: "blog, writing"
-post_title: "Writing for two languages from the start"
-post_cat: "Writing"
+post_title: "Publish one issue in two languages"
+post_cat: "Editing"
 post_author: "Ines Moreau"
 post_date: "3 August 2026"
 post_iso: "2026-08-03"
 post_read: "7 min read"
 prev_href: "/stablo/posts/the-cost-of-a-sticky-header/"
-prev_label: "The real cost of a sticky header"
+prev_label: "Give a magazine’s photographs room"
 next_href: "/stablo/archive/"
 next_label: "Archive"
 layout: "post"
@@ -64,50 +64,12 @@ label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-Adding a second language to a finished site is an audit you did not ask
-for. Every assumption about the length of a word, the shape of a date, and
-the characters an identifier may contain gets tested at once.
+Give the two editions a shared outline before commissioning the articles. Decide which interviews will be translated and where readers should switch languages. Reserve space for longer captions and headings before the first layout proof.
 
-## Length is the obvious one
+## Keep the handoff small
 
-German compounds and French phrasing are routinely longer than their English
-equivalents. A navigation bar sized to fit *Home, Archive, About* has no room
-for *Accueil, Archives, À propos* — so it wraps, the header grows, and every
-offset measured from it is wrong.
+Give translators a glossary, approved names and the image captions in the same document. Mark headlines as editable so each edition can lead with wording that fits its readers.
 
-The fix is not to shorten the translation. It is to stop hard-coding the
-consequence:
+## Review each edition as a reader
 
-```js
-root.style.setProperty("--masthead-h", head.getBoundingClientRect().height + "px");
-```
-
-## Identifiers are the subtle one
-
-The one that is easy to miss is slugs. A common way to build a heading id is
-to lowercase the text and replace anything that is not a letter or digit with
-a hyphen:
-
-```js
-text.toLowerCase().replace(/[^a-z0-9]+/g, "-")
-```
-
-That is fine until a heading is *Conformité*, which becomes `conformit`. Or
-*Comment c'est mesuré*, which becomes `comment-c-est-mesur`. Every accented
-character is treated as a separator, so the tail of the word disappears and
-the link that pointed at it no longer resolves.
-
-Normalising first fixes it:
-
-```js
-text.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase()
-```
-
-> An identifier scheme that only survives ASCII is a trap for whoever adds
-> the next language.
-
-## Ship the second locale early
-
-The value of shipping two languages from the first release is not the second
-audience. It is that every one of these assumptions is caught while the code
-is small enough to change.
+Check that the issue index, stories and captions are complete in each language. Test the language links from a story as well as from the issue cover. Keep the publication dates visible on both editions.

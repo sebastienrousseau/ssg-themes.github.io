@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/specimen/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Typeface specimen website",
+  "catalogue_description": "Show font styles and web usage on an editorial page that gives readers room to compare how a typeface looks and behaves."
 }

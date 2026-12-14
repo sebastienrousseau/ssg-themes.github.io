@@ -1,7 +1,8 @@
 {{#extends "base"}}
 {{#block "main"}}
 <section class="hero" aria-labelledby="hero-h">
-  <div class="lu-shell hero-in">
+  <div class="lu-shell hero-in document-hero">
+    <div>
     <p class="eyebrow"><span class="eyebrow-tag">{{hero_tag}}</span> {{hero_tagline}}</p>
     {{#if version_banner_text}}<div class="version-banner" role="status"><span class="version-banner-dot" aria-hidden="true"></span> {{version_banner_text}}</div>{{/if}}
     <h1 id="hero-h" class="hero-h">{{headline}}</h1>
@@ -10,6 +11,12 @@
       <a class="btn btn-primary" href="{{cta_primary_url}}">{{cta_primary}}</a>
       {{#if cta_secondary}}<a class="btn btn-quiet" href="{{cta_secondary_url}}">{{cta_secondary}}</a>{{/if}}
     </p>
+    </div>
+    {{#if start_h}}<aside class="document-index" aria-labelledby="document-index-title">
+      <h2 id="document-index-title">{{start_h}}</h2>
+      <p>{{start_lead}}</p>
+      <a class="btn btn-quiet" href="#start-h">{{cta_primary}}</a>
+    </aside>{{/if}}
     {{#if hero_img}}<figure class="hero-photo">
       <img src="{{hero_img}}" srcset="{{hero_img_srcset}}" sizes="(max-width: 54rem) 100vw, 54rem" width="{{hero_img_width}}" height="{{hero_img_height}}" alt="{{hero_image_alt}}" fetchpriority="high">
     </figure>{{/if}}

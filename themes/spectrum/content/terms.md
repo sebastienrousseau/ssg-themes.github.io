@@ -2,7 +2,7 @@
 name: "Spectrum"
 short_name: "Spectrum"
 title: "Terms | Spectrum"
-description: "Terms of use for this site and the sample content."
+description: "Spectrum · Terms of use for this site and the sample content."
 keywords: "terms of use"
 author: "SSG Theme Suite"
 date: "2026-12-08"

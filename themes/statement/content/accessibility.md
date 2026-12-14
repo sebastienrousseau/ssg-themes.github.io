@@ -1,5 +1,5 @@
 ---
-title: "Accessibility statement | Your library"
+title: "Accessibility statement | Statement"
 description: "How this site is built to be accessible: semantic markup, keyboard navigation, light and dark modes, and an automated audit on every build."
 keywords: "accessibility, WCAG, keyboard navigation, dark mode"
 author: "SSG Theme Suite"

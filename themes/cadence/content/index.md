@@ -1,8 +1,8 @@
 ---
 name: "Cadence"
 short_name: "CA"
-title: "Cadence — performance cycling theme for SSG"
-description: "A dark, kinetic cycling theme with oversized typography, an original rider abstraction and high-contrast performance data."
+title: "Cadence | Road cycling product launch template for SSG"
+description: "Lead with riding photography and performance details, with sections for bike ranges and the features that distinguish each model."
 keywords: "cycling theme, performance bicycle, sports landing page, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

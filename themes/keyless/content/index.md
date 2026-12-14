@@ -1,6 +1,6 @@
 ---
-title: "Your Tool: passwordless approval for every remote command"
-description: "Your Tool runs a remote command only after a fresh approval from your hardware security key, checked on the server before anything runs."
+title: "Keyless | Command approval tool website template for SSG"
+description: "Explain an approval workflow around commands, with space for an example session, capabilities and deployment guidance."
 keywords: "passwordless, hardware security key, passkey, SSH, remote commands, zero trust"
 date: "2026-12-08"
 layout: "index"

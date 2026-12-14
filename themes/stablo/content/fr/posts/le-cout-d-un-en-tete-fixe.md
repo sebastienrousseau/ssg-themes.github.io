@@ -15,7 +15,7 @@ en_current: ""
 fr_current: ' aria-current="true"'
 name: "Stablo"
 short_name: "ST"
-tagline: "Notes sur la fabrication du web, lentement et volontairement."
+tagline: "Dans les coulisses d’un magazine indépendant."
 slug_archive: "archives"
 slug_about: "a-propos"
 nav_home: "Accueil"
@@ -46,54 +46,30 @@ footer_note: "Un thème de blog pour Static Site Generator, publié sous licence
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
 screenshot_alt: "La page d'accueil du blog : articles en vedette avec catégories, auteurs et dates."
 translation_key: "post-2"
-title: "Le coût réel d'un en-tête fixe — Stablo"
-description: "Cela ressemble à une petite commodité jusqu'à ce qu'on le mesure."
+title: "Donner de la place aux photos d’un magazine | Stablo"
+description: "Préparez le cadrage, la légende et le crédit des images d’un reportage pour le papier et le téléphone."
 keywords: "blog, design"
-post_title: "Le coût réel d'un en-tête fixe"
-post_cat: "Design"
+post_title: "Donner de la place aux photos d’un magazine"
+post_cat: "Photographie"
 post_author: "Ada Whitfield"
 post_date: "12 août 2026"
 post_iso: "2026-08-12"
 post_read: "5 min de lecture"
 prev_href: "/stablo/fr/posts/mesurer-plutot-que-declarer/"
-prev_label: "Mesurer plutôt que déclarer"
+prev_label: "Préparer un tirage à partir des commandes"
 next_href: "/stablo/fr/posts/ecrire-pour-deux-langues/"
-next_label: "Écrire pour deux langues dès le départ"
+next_label: "Publier un numéro dans deux langues"
 layout: "post"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-Un en-tête qui vous suit au fil de la page est une décision qui semble
-gratuite. Elle coûte une bande fixe de l'écran, et la taille de cette bande
-est rarement celle de la maquette.
+Ouvrez le reportage avec une photo qui situe la scène. Choisissez ensuite des plans rapprochés qui ajoutent des détails. Chaque image doit apporter quelque chose au récit.
 
-## Mesurer à la largeur réellement utilisée
+## Vérifier le cadrage sur téléphone
 
-L'en-tête de ce thème tient sur une ligne au bureau. Rétrécissez la fenêtre :
-la navigation passe à la ligne, le sélecteur de langue aussi.
+Examinez les visages et les détails près des bords. Placez les explications importantes dans une légende que le lecteur peut agrandir.
 
-| Fenêtre | Hauteur | Part d'un écran de 700 px |
-| --- | --- | --- |
-| 1280 px | 69 px | 10 % |
-| 480 px | 128 px | 18 % |
-| 320 px | 181 px | 26 % |
+## Préparer les légendes sur le terrain
 
-Un quart d'un petit écran, en permanence.
-
-## Ce qui n'est pas une question de goût
-
-Un en-tête collant casse aussi deux critères d'accessibilité. Un lien d'ancre
-amène sa cible en haut de la fenêtre, c'est-à-dire sous l'en-tête. Le
-déplacement du focus également.
-
-```css
-html { scroll-padding-top: calc(var(--masthead-h) + 1rem); }
-```
-
-Cela ne fonctionne que si le décalage est la hauteur *mesurée*.
-
-## Un réglage raisonnable
-
-Fixer l'en-tête tant qu'il tient sur une ligne, et le laisser défiler dès
-qu'il occupe une part trop grande de la fenêtre.
+Notez les noms, les lieux et les crédits pendant le reportage. Vérifiez les autorisations et le crédit du photographe avant l’envoi à l’imprimeur.

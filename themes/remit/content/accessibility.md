@@ -1,5 +1,5 @@
 ---
-title: "Accessibility"
+title: "Accessibility | Remit"
 description: "Sample accessibility statement for a site built with the Remit theme."
 layout: "page"
 date: "2026-01-15T08:00:00+00:00"

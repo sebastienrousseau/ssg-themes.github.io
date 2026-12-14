@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/statement/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Bank statement processing website",
+  "catalogue_description": "Explain statement parsing, filters and reversal workflows through practical examples for finance operations and integration teams."
 }

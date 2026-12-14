@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Your library : une journalisation structurée hors du chemin critique"
-description: "Your library est un exemple de bibliothèque de journalisation structurée : un tampon circulaire côté appelant, le formatage en arrière-plan, de nombreux formats de sortie et les journaux natifs du système."
+name: "Journal"
+short_name: "Journal"
+title: "Journal : une journalisation structurée hors du chemin critique"
+description: "Journal est un exemple de bibliothèque de journalisation structurée : un tampon circulaire côté appelant, le formatage en arrière-plan, de nombreux formats de sortie et les journaux natifs du système."
 keywords: "bibliothèque de journalisation, journalisation structurée, journaux json, opentelemetry, rust"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -14,8 +14,8 @@ schema: "page"
 changefreq: "weekly"
 eyebrow: "Bibliothèque de journalisation libre"
 headline: "Une journalisation structurée hors de votre chemin critique"
-lead: "Your library confie chaque enregistrement à un fil d'arrière-plan par un tampon circulaire : un appel de journalisation ne coûte presque rien à l'appelant."
-brand_name: "Your library"
+lead: "Journal confie chaque enregistrement à un fil d'arrière-plan par un tampon circulaire : un appel de journalisation ne coûte presque rien à l'appelant."
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
 product_os: "Linux, macOS, Windows"
@@ -32,7 +32,7 @@ manual_label: "Manuel"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Journal est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Journalisation hors du fil"
@@ -124,12 +124,12 @@ highlight_3_link: "Connecter un agent"
 highlight_3_text: "Un serveur MCP qui permet à un agent IA de suivre, filtrer et résumer des fichiers journaux."
 install_heading: "Un enregistrement structuré en quelques lignes de Rust"
 install_lead: "Initialisez une fois, gardez le garde, et émettez des enregistrements de partout."
-install_label: "Installer Your library"
+install_label: "Installer Journal"
 install_1: "cargo add your-library"
 install_2: "cargo install your-library-cli"
 code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::Log;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() \u007b\n    <span class\u003d\"syn-comment\">// Dropping the guard flushes pending records.</span>\n    <span class\u003d\"syn-keyword\">let</span> _guard \u003d your_library::<span class\u003d\"syn-function\">init</span>();\n\n    Log::<span class\u003d\"syn-function\">info</span>(<span class\u003d\"syn-string\">\"User signed in\"</span>)\n        .<span class\u003d\"syn-function\">component</span>(<span class\u003d\"syn-string\">\"auth\"</span>)\n        .<span class\u003d\"syn-function\">with</span>(<span class\u003d\"syn-string\">\"user_id\"</span>, <span class\u003d\"syn-number\">42</span>)\n        .<span class\u003d\"syn-function\">fire</span>();\n\u007d"
 trust_heading: "Vérifiée au-delà de ses propres tests"
-trust_lead: "Your library teste son moteur avec un vérificateur de concurrence, soumet ses entrées au fuzzing et signe ce qu'elle publie."
+trust_lead: "Journal teste son moteur avec un vérificateur de concurrence, soumet ses entrées au fuzzing et signe ce qu'elle publie."
 trust_text: "La page sécurité indique ce qui a été vérifié et ce qui ne l'a pas été."
 trust_cta: "Lire la page sécurité"
 metric_1_label: "Code unsafe"
@@ -158,9 +158,9 @@ stream_4: "your-library-report : résumés de journaux"
 stream_5: "your-library-mcp : serveur MCP"
 stream_6: "your-library-otlp : export OTLP/HTTP"
 ---
-## Qu'est-ce que Your library ?
+## Qu'est-ce que Journal ?
 
-Your library est une bibliothèque libre de journalisation structurée pour
+Journal est une bibliothèque libre de journalisation structurée pour
 Rust. Un appel vérifie le niveau, copie l'enregistrement dans un tampon
 circulaire et rend la main ; un fil d'arrière-plan le formate et l'écrit
 vers la destination choisie.
@@ -179,5 +179,5 @@ compromis.
 
 ## Qui la développe ?
 
-Your library est écrite par les mainteneurs d'Example Co et ses
+Journal est écrite par les mainteneurs d'Example Co et ses
 contributeurs. Pour en savoir plus, consultez la [page à propos](/fr/about/).

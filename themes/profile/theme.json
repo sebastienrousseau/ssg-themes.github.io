@@ -14,5 +14,7 @@
   "min_ssg_version": "0.0.67",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "display_name": "Profile"
+  "display_name": "Profile",
+  "use_case": "Researcher and author profile",
+  "catalogue_description": "Bring writing, research, talks and a CV together in a personal site for academics, authors and independent practitioners."
 }

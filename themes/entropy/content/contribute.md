@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Contributing to Your library | Your library"
-description: "How to propose a change to Your library: the checks every pull request passes, commit conventions and the licence of contributions."
+name: "Entropy"
+short_name: "Entropy"
+title: "Contributing to Entropy | Entropy"
+description: "How to propose a change to Entropy: the checks every pull request passes, commit conventions and the licence of contributions."
 keywords: "contribute, pull request, open source"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Contributing"
 headline: "Contributing"
 lead: "Issues, documentation fixes and code are all welcome."
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Entropy is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
@@ -80,5 +80,5 @@ with a subject in the imperative of 50 characters or fewer.
 
 ## Licence of contributions
 
-Your library is released under the MIT licence, and so is every
+Entropy is released under the MIT licence, and so is every
 contribution to it.

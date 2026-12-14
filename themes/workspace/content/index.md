@@ -1,6 +1,6 @@
 ---
-title: "Your app: check structured records in your browser"
-description: "A sample in-browser validator: paste a record, see which rule failed, in which field, and what to change. Nothing is uploaded."
+title: "Workspace | Contact-data validation website template for SSG"
+description: "Explain how to prepare contact records for acceptance, with field examples and guidance for teams importing contact data."
 keywords: "record validator, in-browser validator, JSON records, data quality, rule checks"
 layout: "index"
 eyebrow: "Structured records · checked in your tab"

@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/assistant/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "AI assistant documentation",
+  "catalogue_description": "Introduce an assistant with a terminal demo, then guide readers through a collapsible sidebar, search and help pages."
 }

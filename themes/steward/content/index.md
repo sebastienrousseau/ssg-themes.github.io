@@ -1,8 +1,8 @@
 ---
 name: "Steward"
 short_name: "ST"
-title: "Steward — institutional financial advisory theme for SSG"
-description: "An assured institutional-finance theme with editorial typography, disciplined grids and original architectural compositions."
+title: "Steward | Financial planning practice website template for SSG"
+description: "Introduce a financial practice through client questions, planning services and a clear route to enquire."
 keywords: "institutional finance theme, wealth management, financial advisory, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

@@ -1,8 +1,8 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Prism — financial-infrastructure marketing theme for SSG"
-description: "A financial-infrastructure marketing theme for SSG: navy masthead with disclosure menus, a sloped hero, product grids and a developer code panel, gated at WCAG AAA."
+title: "Prism | Payments infrastructure marketing site template for SSG"
+description: "Present payment capabilities with a disclosure menu, product illustrations and separate paths for technical and commercial readers."
 keywords: "prism, ssg theme, fintech marketing theme, financial infrastructure, static site generator"
 author: "SSG Theme Suite"
 date: "2026-09-13"

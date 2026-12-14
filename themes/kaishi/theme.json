@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/kaishi/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "New product landing page",
+  "catalogue_description": "Introduce an early-stage product with pill-shaped controls, a translucent header and a compact set of launch sections."
 }

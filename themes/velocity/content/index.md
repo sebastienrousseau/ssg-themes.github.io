@@ -1,8 +1,8 @@
 ---
 name: "Velocity"
 short_name: "VL"
-title: "Velocity — product and starter theme for SSG"
-description: "A lightweight landing-page and documentation starter for Static Site Generator. No bundler, no third-party requests, and a colour system gated at AAA for text."
+title: "Velocity | Compact product marketing site template for SSG"
+description: "Set up a product landing page with short feature sections, clear calls to action and room for a quick-start or pricing message."
 keywords: "velocity, ssg theme, starter theme, landing page, static site generator"
 author: "SSG Theme Suite"
 date: "2026-08-11"

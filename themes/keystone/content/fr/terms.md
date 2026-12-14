@@ -2,7 +2,7 @@
 name: "Keystone"
 short_name: "Keystone"
 title: "Conditions | Keystone"
-description: "Conditions d'utilisation de ce site et du contenu d'exemple."
+description: "Keystone · Conditions d'utilisation de ce site et du contenu d'exemple."
 keywords: "conditions d'utilisation"
 author: "SSG Theme Suite"
 date: "2026-12-08"

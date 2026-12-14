@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/metadata/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Metadata parser documentation",
+  "catalogue_description": "Explain structured front matter and typed values, with integration examples for developers building content pipelines."
 }

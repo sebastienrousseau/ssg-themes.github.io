@@ -1640,3 +1640,11 @@ h1 {
 .doc-agent-link:hover {
   color: var(--accent);
 }
+
+/* Turn the document editor homepage into an entry point for the editing flow. */
+.document-hero { display: grid; gap: var(--sk-gap); }
+.document-index { align-self: center; padding: var(--sk-gap); border: 1px solid var(--cl-border); border-radius: var(--radius-lg); }
+.document-hero > .hero-photo { grid-column: 1 / -1; }
+@media (min-width: 56rem) {
+  .document-hero { grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); }
+}

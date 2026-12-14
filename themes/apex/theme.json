@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/apex/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Consulting portfolio",
+  "catalogue_description": "Lead with a project photograph, show outcomes with a metrics grid, and give prospective clients a clear route to your services and contact page."
 }

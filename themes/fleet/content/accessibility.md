@@ -2,7 +2,7 @@
 name: "Fleet"
 short_name: "Fleet"
 title: "Accessibility | Fleet"
-description: "The accessibility target of this site and how to report a barrier."
+description: "Fleet · The accessibility target of this site and how to report a barrier."
 keywords: "accessibility statement, wcag"
 author: "SSG Theme Suite"
 date: "2026-12-08"

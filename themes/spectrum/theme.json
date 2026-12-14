@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/spectrum/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Audio analysis product site",
+  "catalogue_description": "Introduce a recording-to-report workflow with export examples, supported tools and a feature tour for audio teams."
 }

@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Confidentialité | Your library"
-description: "Ce que ce site collecte : le formulaire de contact et la préférence de thème enregistrée dans votre navigateur."
+name: "Journal"
+short_name: "Journal"
+title: "Confidentialité | Journal"
+description: "Journal · Ce que ce site collecte : le formulaire de contact et la préférence de thème enregistrée dans votre navigateur."
 keywords: "confidentialité, politique de confidentialité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Confidentialité"
 headline: "Ce que ce site collecte"
 lead: "Très peu de choses, et rien qui vous identifie, sauf si vous envoyez un message."
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
 product_os: "Linux, macOS, Windows"
@@ -32,7 +32,7 @@ manual_label: "Manuel"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Journal est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Journalisation hors du fil"
@@ -80,6 +80,6 @@ Le formulaire de contact transmet votre nom, votre adresse e-mail et votre
 message au service de formulaires choisi par le site. Ils servent uniquement
 à vous répondre.
 
-## Your library envoie-t-elle des données quelque part ?
+## Journal envoie-t-elle des données quelque part ?
 
 Uniquement là où vous le lui demandez. La bibliothèque écrit dans le journal du système ou sur la sortie standard, et l'exportateur envoie les enregistrements au collecteur que vous configurez. Rien n'est envoyé aux mainteneurs.

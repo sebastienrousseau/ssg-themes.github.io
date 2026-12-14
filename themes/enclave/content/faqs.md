@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Frequently asked questions | Your library"
-description: "Answers about Your library: parameter sets, FIPS 140-3, no_std, JavaScript and the licence."
+name: "Enclave"
+short_name: "Enclave"
+title: "Frequently asked questions | Enclave"
+description: "Answers about Enclave: parameter sets, FIPS 140-3, no_std, JavaScript and the licence."
 keywords: "faq, ML-KEM, no_std, WebAssembly"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,7 +16,7 @@ eyebrow: "FAQ"
 headline: "Frequently asked questions"
 lead: "Short answers first; the other pages have the detail."
 nav_faqs: "true"
-brand_name: "Your library"
+brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Enclave is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -62,7 +62,7 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## What is Your library?
+## What is Enclave?
 
 A free, open-source Rust library implementing ML-KEM, the post-quantum key-encapsulation mechanism standardised in FIPS 203, with the ML-KEM-512, ML-KEM-768 and ML-KEM-1024 parameter sets.
 
@@ -84,7 +84,7 @@ Yes, through the WebAssembly bindings crate, which wraps ML-KEM-768.
 
 ## What does it cost, and under which licence?
 
-Nothing. Your library is free software under the MIT licence.
+Nothing. Enclave is free software under the MIT licence.
 
 <script type="application/ld+json">
 {
@@ -93,7 +93,7 @@ Nothing. Your library is free software under the MIT licence.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is Your library?",
+      "name": "What is Enclave?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A free, open-source Rust library implementing ML-KEM, the post-quantum key-encapsulation mechanism standardised in FIPS 203, with the ML-KEM-512, ML-KEM-768 and ML-KEM-1024 parameter sets."
@@ -136,7 +136,7 @@ Nothing. Your library is free software under the MIT licence.
       "name": "What does it cost, and under which licence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing. Your library is free software under the MIT licence."
+        "text": "Nothing. Enclave is free software under the MIT licence."
       }
     }
   ]

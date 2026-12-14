@@ -20,12 +20,12 @@
   {{#if locale}}<meta property="og:locale" content="{{locale}}">{{/if}}
   <meta property="og:title" content="{{title}}">
   <meta property="og:description" content="{{description}}">
-  {{#if banner}}<meta property="og:image" content="{{banner}}">{{/if}}
+  {{#if banner}}<meta property="og:image" content="{{banner}}">{{else}}<meta property="og:image" content="{{site_url}}images/screenshot.png">{{/if}}
   <meta property="og:url" content="{{permalink}}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{title}}">
   <meta name="twitter:description" content="{{description}}">
-  {{#if banner}}<meta name="twitter:image" content="{{banner}}">{{/if}}
+  {{#if banner}}<meta name="twitter:image" content="{{banner}}">{{else}}<meta name="twitter:image" content="{{site_url}}images/screenshot.png">{{/if}}
 
   {{#block "hreflang"}}<link rel="alternate" href="{{permalink}}" hreflang="{{language}}" />{{/block}}
   <link rel="canonical" href="{{permalink}}" />

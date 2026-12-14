@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/counsel/",
   "min_ssg_version": "0.0.67",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Risk and governance consultancy",
+  "catalogue_description": "Show a specialist practice through service areas, its evidence standards, and clear points of contact for regulated organisations."
 }

@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/ride/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Cycling club website",
+  "catalogue_description": "Present training plans, workout routines and club information with a structure that helps members find their next ride."
 }

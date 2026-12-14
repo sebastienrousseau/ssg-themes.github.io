@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/lapis/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "API documentation and playground",
+  "catalogue_description": "Teach a developer library through a reference sidebar, code examples and an in-browser playground on a blue documentation layout."
 }

@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/toolkit/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Utility library documentation",
+  "catalogue_description": "Show what a utility library provides, how its modules fit together and how to use them in everyday development."
 }

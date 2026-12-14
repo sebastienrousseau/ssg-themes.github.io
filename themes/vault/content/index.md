@@ -1,7 +1,7 @@
 ---
 layout: "index"
-title: "Example Vault: a self-hosted cryptography service"
-description: "Sample home page of the Vault theme: a self-hosted cryptography service with post-quantum algorithms, a REST API, language SDKs and field encryption."
+title: "Vault | Cryptography toolkit website template for SSG"
+description: "Present a self-hosted cryptography toolkit, with command and API examples that show how to start integrating it."
 eyebrow: "Self-hosted cryptography · Post-quantum algorithms"
 headline: "Cryptography you run yourself."
 lead: "Example Vault is sample copy for a security service: post-quantum encryption and signatures, a self-hosted REST service with language SDKs, a key-management interface and database field encryption, all on your own infrastructure."

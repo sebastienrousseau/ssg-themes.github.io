@@ -21,5 +21,7 @@
     "code-copy",
     "on-page-contents",
     "print-stylesheet"
-  ]
+  ],
+  "use_case": "Clearing-file validation website",
+  "catalogue_description": "Explain which file formats can be checked before submission, with sample outcomes and context for operations teams."
 }

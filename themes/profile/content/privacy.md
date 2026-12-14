@@ -3,7 +3,7 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Privacy"
+title: "Privacy | Profile"
 name: "Privacy"
 subtitle: "Your privacy matters."
 description: "The privacy notice of this sample site."

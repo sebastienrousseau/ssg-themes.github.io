@@ -1,5 +1,5 @@
 ---
-title: "Contact"
+title: "Contact | Remit"
 description: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
 layout: "contact"
 date: "2026-01-15T08:00:00+00:00"

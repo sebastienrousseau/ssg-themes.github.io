@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/manual/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Linux laptop setup guide",
+  "catalogue_description": "Help developers prepare a Linux laptop with prerequisite checks, setup steps and reference pages for equipment and tools."
 }

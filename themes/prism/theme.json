@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/prism/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Payments infrastructure marketing site",
+  "catalogue_description": "Present payment capabilities with a disclosure menu, product illustrations and separate paths for technical and commercial readers."
 }

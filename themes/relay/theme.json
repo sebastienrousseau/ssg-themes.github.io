@@ -20,5 +20,7 @@
     "evidence-tables",
     "print-stylesheet"
   ],
-  "title": "Relay"
+  "title": "Relay",
+  "use_case": "Local diagnostics tool website",
+  "catalogue_description": "Explain a locally run diagnostic tool with examples, a short quick start and information about how its results are handled."
 }

@@ -2,7 +2,7 @@
 name: "Keystone"
 short_name: "Keystone"
 title: "Terms | Keystone"
-description: "Terms of use for this site and the sample content."
+description: "Keystone · Terms of use for this site and the sample content."
 keywords: "terms of use"
 author: "SSG Theme Suite"
 date: "2026-12-08"

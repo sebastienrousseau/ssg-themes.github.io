@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/journal/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Structured logging library website",
+  "catalogue_description": "Show log capture and integration details with developer examples, tests and notes on the platforms the library supports."
 }

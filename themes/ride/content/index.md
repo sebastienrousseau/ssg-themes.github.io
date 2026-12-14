@@ -1,6 +1,6 @@
 ---
-title: "Example Cycling Club: Ride together"
-description: "Example Cycling Club offers structured training and friendly group rides for cyclists of every level."
+title: "Ride | Cycling club website template for SSG"
+description: "Present training plans, workout routines and club information with a structure that helps members find their next ride."
 keywords: "cycling club, cycling, training, workouts, group rides"
 layout: "index"
 changefreq: "monthly"

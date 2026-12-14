@@ -1,5 +1,5 @@
 ---
-title: "Privacy | Your library"
+title: "Privacy | Statement"
 description: "This site sets no cookies, runs no analytics and has no forms. What is processed when you visit the site, and what the library does with your data."
 keywords: "privacy, no cookies, no analytics"
 author: "SSG Theme Suite"

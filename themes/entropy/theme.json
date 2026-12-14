@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/entropy/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Random-number library website",
+  "catalogue_description": "Help developers choose a random source with platform coverage, implementation notes and examples for integrating the library."
 }

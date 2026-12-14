@@ -1,8 +1,8 @@
 ---
 name: "Covenant"
 short_name: "CO"
-title: "Covenant — private equity and capital theme for SSG"
-description: "A rigorous private-capital theme with black, ivory and red geometry, editorial type and evidence-led portfolio storytelling."
+title: "Covenant | Corporate advisory website template for SSG"
+description: "Explain advisory capabilities, firm history and long-term stewardship through restrained editorial sections and a clear catalogue of services."
 keywords: "private equity theme, capital investment, institutional portfolio, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

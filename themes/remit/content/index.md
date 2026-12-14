@@ -1,6 +1,6 @@
 ---
-title: "Remit: a sample ISO 20022 payment initiation product"
-description: "Sample home page of the Remit theme: generate and validate ISO 20022 pain.001 files from the data you already have, on infrastructure you control."
+title: "Remit | Payment-file validation website template for SSG"
+description: "Guide teams through payment-file validation with example findings, supported rules and ways to resolve rejected records."
 layout: "index"
 date: "2026-01-15T08:00:00+00:00"
 author: "SSG Theme Suite"

@@ -1,6 +1,6 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="hero" aria-labelledby="hero-heading">
+<section class="hero hero--keystone" aria-labelledby="hero-heading">
   <div class="container hero-inner">
     <div class="hero-copy">
       <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
@@ -11,40 +11,11 @@
         <a class="btn btn-hero-secondary" href="{{site_path}}features/">See what it does</a>
       </div>
     </div>
-    <!--
-      Three decorative cards filled from front matter (mock_*).
-      Hidden from assistive technology: the page text below
-      carries the same facts.
-    -->
-    <div class="hero-stage" aria-hidden="true">
-      <div class="hero-glow"></div>
-      <div class="mock mock-treasury">
-        <div class="mock-row">
-          <svg class="mock-icon" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
-        </div>
-        <p class="mock-label">{{mock_1_label}}</p>
-        <strong class="mock-amount">{{mock_1_value}}</strong>
-        <div class="mock-row">
-          <span class="mock-mono">{{mock_1_code}}</span>
-          <span class="mock-pill">{{mock_1_tag}}</span>
-        </div>
-      </div>
-      <div class="mock mock-growth">
-        <p class="mock-label mock-label-clay">{{mock_2_label}}</p>
-        <strong class="mock-amount">{{mock_2_value}} <span class="mock-pill">{{mock_2_value_tag}}</span></strong>
-        <div class="mock-row">
-          <span class="mock-mono">{{mock_2_code}}</span>
-          <span class="mock-pill">{{mock_2_tag}}</span>
-        </div>
-      </div>
-      <div class="mock mock-phone">
-        <span class="mock-notch"></span>
-        <div class="mock-notice">
-          <p class="mock-notice-title">{{mock_3_label}}</p>
-          <strong class="mock-notice-amount">{{mock_3_value}}</strong>
-          <p class="mock-notice-meta">{{mock_3_meta}}</p>
-        </div>
-      </div>
+    <div class="theme-preview theme-preview--keystone" aria-hidden="true">
+      <p class="preview-label">{{mock_1_label}}</p>
+      <code>{{mock_1_code}}</code>
+      <div class="preview-runtime"><span>{{mock_2_label}}</span><strong>{{mock_2_value}}</strong></div>
+      <div class="preview-runtime"><span>{{mock_3_label}}</span><strong>{{mock_3_value}}</strong></div>
     </div>
   </div>
   <div class="hero-slope" aria-hidden="true"></div>

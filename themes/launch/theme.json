@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/launch/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Build validation CLI website",
+  "catalogue_description": "Introduce a developer tool through the checks it runs, examples of its output, and a short route from installation to first use."
 }

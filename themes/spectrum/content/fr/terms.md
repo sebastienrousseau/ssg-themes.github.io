@@ -2,7 +2,7 @@
 name: "Spectrum"
 short_name: "Spectrum"
 title: "Conditions | Spectrum"
-description: "Conditions d'utilisation de ce site et du contenu d'exemple."
+description: "Spectrum · Conditions d'utilisation de ce site et du contenu d'exemple."
 keywords: "conditions d'utilisation"
 author: "SSG Theme Suite"
 date: "2026-12-08"

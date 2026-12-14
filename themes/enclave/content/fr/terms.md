@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Conditions d'utilisation | Your library"
-description: "La licence qui s'applique à Your library et au contenu de ce site."
+name: "Enclave"
+short_name: "Enclave"
+title: "Conditions d'utilisation | Enclave"
+description: "La licence qui s'applique à Enclave et au contenu de ce site."
 keywords: "conditions, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Conditions"
 headline: "Conditions d'utilisation"
 lead: "Des conditions simples : une licence libre pour le code, et pour ce site."
-brand_name: "Your library"
+brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Enclave est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -61,9 +61,9 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Quelle licence s'applique à Your library ?
+## Quelle licence s'applique à Enclave ?
 
-Your library est un logiciel libre sous licence MIT. Elle est fournie en
+Enclave est un logiciel libre sous licence MIT. Elle est fournie en
 l'état, sans garantie d'aucune sorte.
 
 ## Quelle licence s'applique à ce site ?

@@ -20,5 +20,7 @@
     "interactive-generator",
     "print-stylesheet"
   ],
-  "title": "Passphrase"
+  "title": "Passphrase",
+  "use_case": "Passphrase utility product site",
+  "catalogue_description": "Introduce a credential utility with a configuration console, practical usage guidance and a clear path to the tool itself."
 }

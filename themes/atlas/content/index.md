@@ -1,8 +1,8 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Atlas — editorial and knowledge-hub theme for SSG"
-description: "A long-form publishing theme for Static Site Generator: a serif reading column, citation-friendly structure, and a colour system gated at AAA for text."
+title: "Atlas | Research and essay publication template for SSG"
+description: "Publish long-form work in a serif reading column, with visible recent writing and room for research notes and reference material."
 keywords: "atlas, editorial theme, knowledge hub, ssg theme, long-form publishing"
 author: "SSG Theme Suite"
 date: "2026-08-11"

@@ -2323,3 +2323,33 @@ html { scroll-padding-block-start: 5.5rem; }
     }
   }
 }
+
+/* The homepage preview follows the product workflow. */
+.theme-preview {
+  display: grid;
+  gap: var(--sk-unit);
+  min-inline-size: 0;
+  padding: var(--sk-gap);
+  border: 1px solid var(--cl-border);
+  border-radius: var(--radius-lg);
+  color: var(--cl-grey-1000);
+  background: var(--cl-surface);
+  overflow-wrap: anywhere;
+}
+
+.preview-label { margin: 0; font-weight: 650; }
+
+.theme-preview--entropy { border-inline-start: .3rem solid var(--hero-gold); }
+.preview-samples { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: var(--radius-sm); }
+.preview-samples span { aspect-ratio: 1; border-radius: var(--radius-sm); background: var(--cl-grey-300); }
+.preview-samples span:nth-child(3n+1), .preview-samples span:nth-child(5n) { background: var(--cl-primary); }
+.preview-samples span:nth-child(even) { scale: .74; }
+
+.hero--entropy {
+  padding-block: calc(var(--sk-gap) * var(--gr));
+}
+.hero--entropy .theme-preview {
+  inline-size: min(100%, 34rem);
+  justify-self: start;
+  padding: calc(var(--sk-gap) * var(--gr));
+}

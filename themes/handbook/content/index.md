@@ -1,6 +1,6 @@
 ---
-title: "Workstation Setup Guide | Your Project"
-description: "Set up a new workstation for software development in one page: the command-line tools, a package manager, the apps and fonts it installs, and system preferences."
+title: "Handbook | Workstation setup handbook template for SSG"
+description: "Walk readers through workstation setup with a table of contents, ordered steps and commands that show what each script does."
 keywords: "setup guide, workstation, developer setup, shell scripts, package manager, dotfiles"
 date: "2026-12-08"
 layout: "index"

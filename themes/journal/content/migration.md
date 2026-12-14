@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Migration guide | Your library"
-description: "How to move to Your library from another logging library, and between its versions."
+name: "Journal"
+short_name: "Journal"
+title: "Migration guide | Journal"
+description: "How to move to Journal from another logging library, and between its versions."
 keywords: "migration, logging, upgrade"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Moving to Your library"
+headline: "Moving to Journal"
 lead: "Keep your existing calls, then move them over at your own pace."
 nav_migration: "true"
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
 product_os: "Linux, macOS, Windows"
@@ -33,7 +33,7 @@ manual_label: "User manual"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Journal is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Off-thread logging"
@@ -66,12 +66,12 @@ footer_feature_6_label: "MCP server"
 ---
 ## From a logging facade
 
-Turn on the bridge feature and initialise Your library: calls made through
+Turn on the bridge feature and initialise Journal: calls made through
 the facade are forwarded as records, with their level and target.
 
 ## Level mapping
 
-| Facade level | Your library |
+| Facade level | Journal |
 | :--- | :--- |
 | `error` | `error` |
 | `warn` | `warn` |

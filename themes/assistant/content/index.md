@@ -1,6 +1,6 @@
 ---
-title: "Your Assistant: a self-hosted AI assistant for your team"
-description: "Your Assistant is a self-hosted AI assistant: chat from the apps your team already uses, with the model you choose and approvals you control."
+title: "Assistant | AI assistant documentation template for SSG"
+description: "Introduce an assistant with a terminal demo, then guide readers through a collapsible sidebar, search and help pages."
 keywords: "ai assistant, self-hosted, chat apps, model providers, tool approvals, documentation"
 author: "Your Organisation"
 date: "2026-12-08"

@@ -9,5 +9,13 @@
   "homepage": "https://themes.static-site-generator.com/signal/",
   "demosite": "https://themes.static-site-generator.com/signal/",
   "screenshot": "images/screenshot.png",
-  "features": ["dark-mode", "wcag-aaa-tokens", "structured-data", "agent-discovery", "responsive-navigation"]
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Growth analytics marketing site",
+  "catalogue_description": "Tell a product story through performance signals, capability sections and clear paths for teams comparing growth tools."
 }

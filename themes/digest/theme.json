@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/digest/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Password hashing library website",
+  "catalogue_description": "Explain installation, password verification and policy upgrades, with documentation for developers maintaining a password store."
 }

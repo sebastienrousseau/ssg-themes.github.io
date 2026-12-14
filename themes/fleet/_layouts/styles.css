@@ -2314,3 +2314,38 @@ html { scroll-padding-block-start: 5.5rem; }
     }
   }
 }
+
+/* The homepage preview follows the product workflow. */
+.theme-preview {
+  display: grid;
+  gap: var(--sk-unit);
+  min-inline-size: 0;
+  padding: var(--sk-gap);
+  border: 1px solid var(--cl-border);
+  border-radius: var(--radius-lg);
+  color: var(--cl-grey-1000);
+  background: var(--cl-surface);
+  overflow-wrap: anywhere;
+}
+
+.preview-label { margin: 0; font-weight: 650; }
+
+.theme-preview--fleet { border-block-end: .3rem solid var(--hero-gold); }
+.preview-repos { display: grid; gap: var(--sk-inset); margin: 0; padding: 0; list-style: none; }
+.preview-repos li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--radius-sm) var(--sk-unit); padding: var(--sk-inset); background: var(--cl-grey-100); border-radius: var(--radius-md); }
+.preview-repos strong { overflow-wrap: anywhere; }
+
+.hero--fleet {
+  padding-block: calc(var(--sk-gap) * var(--gr));
+}
+.hero--fleet .theme-preview {
+  color: var(--hero-ink);
+  background: var(--hero-stage);
+  border-color: var(--line);
+  font-family: ui-monospace, monospace;
+}
+@media (min-width: 60rem) {
+  .hero--fleet .hero-inner { grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); }
+  .hero--fleet .theme-preview { grid-column: 1; grid-row: 1; }
+  .hero--fleet .hero-copy { grid-column: 2; grid-row: 1; }
+}

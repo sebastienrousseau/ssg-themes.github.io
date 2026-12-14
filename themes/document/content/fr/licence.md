@@ -1,6 +1,6 @@
 ---
-title: "Licence : Your Library"
-description: "Your Library est publiée sous licence MIT ; cette page explique ce que cela permet et sous quelle licence sont acceptées les contributions."
+title: "Licence : Document"
+description: "Document est publiée sous licence MIT ; cette page explique ce que cela permet et sous quelle licence sont acceptées les contributions."
 keywords: "licence, mit"
 layout: "page"
 language: "fr"

@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "About Your library | Your library"
-description: "Who builds Your library, and the facts about the project: its packages, licence and where its source and security policy live."
+name: "Digest"
+short_name: "Digest"
+title: "About the project | Digest"
+description: "Who builds Digest, and the facts about the project: its packages, licence and where its source and security policy live."
 keywords: "about, password hashing library, licence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -12,8 +12,8 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Your library"
-lead: "Your library is an open-source project run by its maintainers and contributors."
+headline: "About Digest"
+lead: "Digest is an open-source project run by its maintainers and contributors."
 brand_badge: "1.0"
 cta_label: "Get the library"
 footer_note: "Password hashing that upgrades old hashes as users sign in."
@@ -38,7 +38,7 @@ repo_label: "Source code"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Digest is free software under the MIT licence."
 footer_made_in: "Sample content for the Digest theme."
 form_origin: "https://example.com"
 software_id: "library"
@@ -52,7 +52,7 @@ author_same_as: "https://example.com/about/"
 ---
 ## Who builds it?
 
-Your library is written by the maintainers and its contributors. Anyone can
+Digest is written by the maintainers and its contributors. Anyone can
 propose a change; the [contributing page](/contribute/) explains how.
 
 ## Project facts

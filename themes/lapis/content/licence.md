@@ -1,6 +1,6 @@
 ---
-title: "Licence: Your Library"
-description: "Your Library is released under the MIT licence; this page says what that allows and how contributions are licensed."
+title: "Licence: Lapis"
+description: "Lapis is released under the MIT licence; this page says what that allows and how contributions are licensed."
 keywords: "licence, mit"
 layout: "page"
 language: "en"

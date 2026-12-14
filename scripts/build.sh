@@ -438,11 +438,13 @@ Sitemap: ${SHOWCASE_BASE_URL}/sitemap.xml
 EOF
   echo "==> robots.txt -> ${SHOWCASE_BASE_URL}/sitemap.xml"
 
+
   # A sitemap index rather than a copy of one theme's sitemap: it points at
   # each theme's own, which the generator already writes and keeps current.
   {
     printf '%s\n' '<?xml version="1.0" encoding="UTF-8"?>'
     printf '%s\n' '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+    printf '  <sitemap><loc>%s/catalogue-sitemap.xml</loc></sitemap>\n' "${SHOWCASE_BASE_URL}"
     for theme in "${THEMES[@]}"; do
       [[ -f "public/${theme}/sitemap.xml" ]] || continue
       printf '  <sitemap><loc>%s/%s/sitemap.xml</loc></sitemap>\n' \
@@ -450,7 +452,8 @@ EOF
     done
     printf '%s\n' '</sitemapindex>'
   } > "public/sitemap.xml"
-  echo "==> sitemap.xml indexes $(grep -c '<sitemap>' "public/sitemap.xml") theme sitemap(s)"
+  echo "==> sitemap.xml indexes $(grep -c '<sitemap>' "public/sitemap.xml") sitemap(s)"
+  python3 scripts/theme_discovery.py "${SHOWCASE_BASE_URL}"
 fi
 
 # ssg emits no heading ids, so a theme declaring an "On this page" list

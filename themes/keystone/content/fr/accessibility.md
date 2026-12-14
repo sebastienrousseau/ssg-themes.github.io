@@ -2,7 +2,7 @@
 name: "Keystone"
 short_name: "Keystone"
 title: "Accessibilité | Keystone"
-description: "L'objectif d'accessibilité de ce site et comment signaler un obstacle."
+description: "Keystone · L'objectif d'accessibilité de ce site et comment signaler un obstacle."
 keywords: "déclaration d'accessibilité, wcag"
 author: "SSG Theme Suite"
 date: "2026-12-08"

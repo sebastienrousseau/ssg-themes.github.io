@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/studio/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Professional services studio website",
+  "catalogue_description": "Describe a studio’s services, working process and fit for prospective clients with an approachable, structured landing page."
 }

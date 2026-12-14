@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/keyless/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Command approval tool website",
+  "catalogue_description": "Explain an approval workflow around commands, with space for an example session, capabilities and deployment guidance."
 }

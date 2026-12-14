@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Contributing to Your library | Your library"
-description: "How to propose a change to Your library: the checks every pull request passes, commit conventions and the licence of contributions."
+name: "Journal"
+short_name: "Journal"
+title: "Contributing to Journal | Journal"
+description: "How to propose a change to Journal: the checks every pull request passes, commit conventions and the licence of contributions."
 keywords: "contribute, pull request, open source"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Contributing"
 headline: "Contributing"
 lead: "Issues, documentation fixes and code are all welcome."
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
 product_os: "Linux, macOS, Windows"
@@ -32,7 +32,7 @@ manual_label: "User manual"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Journal is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Off-thread logging"
@@ -82,5 +82,5 @@ with a subject in the imperative of 50 characters or fewer.
 
 ## Licence of contributions
 
-Your library is released under the MIT licence, and so is every
+Journal is released under the MIT licence, and so is every
 contribution to it.

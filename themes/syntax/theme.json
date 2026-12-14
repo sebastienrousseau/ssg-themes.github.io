@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/syntax/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Multi-platform parser website",
+  "catalogue_description": "Present a parser with runtime coverage, strict parsing behaviour and entry points for developers working across different environments."
 }

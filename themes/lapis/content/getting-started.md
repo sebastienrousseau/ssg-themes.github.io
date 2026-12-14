@@ -1,6 +1,6 @@
 ---
-title: "Get started: Your Library"
-description: "Install Your Library, parse your first document and learn the default limits for untrusted input."
+title: "Lapis quick start | Install and try a query"
+description: "Start the Lapis documentation demo with a small input and see the result in the playground."
 keywords: "documentation, getting-started"
 layout: "doc"
 language: "en"
@@ -112,6 +112,8 @@ side_1_cur: " aria-current=\"page\""
 side_2_cur: ""
 side_3_cur: ""
 ---
+
+Use a small input you can read in one glance. This makes it easier to check whether the query selected the intended field. Compare the format reference before using data from a different tool.
 
 <h2 id="install">Install</h2>
 

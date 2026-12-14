@@ -2,7 +2,7 @@
 name: "Vista"
 short_name: "PR"
 title: "Contact — Vista"
-description: "A worked example of a contact page with a real form endpoint and a same-origin content security policy."
+description: "Vista · A worked example of a contact page with a real form endpoint and a same-origin content security policy."
 keywords: "vista contact page, contact form example"
 author: "SSG Theme Suite"
 date: "2026-09-16"

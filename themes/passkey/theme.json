@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/passkey/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Desktop password app landing page",
+  "catalogue_description": "Introduce a password generator with platform support, download links and short explanations of on-device generation."
 }

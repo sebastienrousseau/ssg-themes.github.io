@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/waveform/",
   "min_ssg_version": "0.0.77",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Interactive wave visualisation documentation",
+  "catalogue_description": "Show how individual waves combine, using an interactive playground and practical explanations for developers and learners."
 }

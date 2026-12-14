@@ -2,7 +2,7 @@
 name: "Spectrum"
 short_name: "Spectrum"
 title: "Confidentialité | Spectrum"
-description: "Ce que ce site collecte : aucun cookie, aucune mesure d'audience, et un message de contact seulement si vous en envoyez un."
+description: "Spectrum · Ce que ce site collecte : aucun cookie, aucune mesure d'audience, et un message de contact seulement si vous en envoyez un."
 keywords: "politique de confidentialité, cookies, mesure d'audience"
 author: "SSG Theme Suite"
 date: "2026-12-08"

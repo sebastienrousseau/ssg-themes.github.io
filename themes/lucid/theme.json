@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/lucid/",
   "min_ssg_version": "0.0.56",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Technical documentation site",
+  "catalogue_description": "Organise a technical reference with side navigation, breadcrumb links, a page index and space for bilingual documentation."
 }

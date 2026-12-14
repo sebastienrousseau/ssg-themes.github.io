@@ -13,5 +13,7 @@
   "demosite": "https://themes.static-site-generator.com/orbit/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Developer platform evidence site",
+  "catalogue_description": "Explain a suite of developer tools through product details, documentation and evidence readers can consult while evaluating it."
 }

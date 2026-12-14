@@ -1,6 +1,6 @@
 ---
-title: "Premiers pas : Your Library"
-description: "Installez Your Library, analysez votre premier document et découvrez les limites par défaut pour les entrées non fiables."
+title: "Premiers pas : Document"
+description: "Installez Document, analysez votre premier document et découvrez les limites par défaut pour les entrées non fiables."
 keywords: "documentation, getting-started"
 layout: "doc"
 language: "fr"

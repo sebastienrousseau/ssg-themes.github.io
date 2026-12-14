@@ -1,6 +1,6 @@
 ---
-title: "Your club: boxing and fitness training for every level"
-description: "Coached boxing and fitness classes, one-to-one sessions and a twelve-week programme for your first bout, at a club that keeps sparring optional."
+title: "Arena | Boxing and fitness gym template for SSG"
+description: "Present classes, coaches and entry points for new members with a cinematic hero and clear sections for training at different levels."
 keywords: "boxing club, fitness training, coached classes, fight camp"
 layout: "index"
 date: "2026-12-01"

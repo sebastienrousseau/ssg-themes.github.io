@@ -1,6 +1,6 @@
 ---
-title: "Your library: smooth canvas waves for the web"
-description: "A small JavaScript library for layered, animated sine waves on a canvas, with live demos, a guide and an API reference."
+title: "Waveform | Interactive wave visualisation documentation template for SSG"
+description: "Show how individual waves combine, using an interactive playground and practical explanations for developers and learners."
 author: "Your library"
 date: "2026-01-12"
 layout: "index"

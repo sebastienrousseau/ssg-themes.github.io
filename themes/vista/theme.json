@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/vista/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Hardware product launch",
+  "catalogue_description": "Present a device with an immersive stage, an interactive feature gallery and a dedicated section for hardware capabilities."
 }

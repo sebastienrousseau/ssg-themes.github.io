@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/workspace/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Contact-data validation website",
+  "catalogue_description": "Explain how to prepare contact records for acceptance, with field examples and guidance for teams importing contact data."
 }

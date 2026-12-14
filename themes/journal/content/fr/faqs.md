@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Questions fréquentes | Your library"
-description: "Réponses sur Your library : plantages, destinations, appels existants, agents IA et licence."
+name: "Journal"
+short_name: "Journal"
+title: "Questions fréquentes | Journal"
+description: "Réponses sur Journal : plantages, destinations, appels existants, agents IA et licence."
 keywords: "faq, journalisation structurée, mcp"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,7 +16,7 @@ eyebrow: "FAQ"
 headline: "Questions fréquentes"
 lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
 product_os: "Linux, macOS, Windows"
@@ -33,7 +33,7 @@ manual_label: "Manuel"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Journal est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Journalisation hors du fil"
@@ -64,7 +64,7 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Qu'est-ce que Your library ?
+## Qu'est-ce que Journal ?
 
 Une bibliothèque libre de journalisation structurée pour Rust, qui formate et écrit les enregistrements dans un fil d'arrière-plan.
 
@@ -86,7 +86,7 @@ Oui, grâce au serveur MCP, qui expose les fichiers journaux comme outils sur st
 
 ## Combien coûte-t-elle, et sous quelle licence ?
 
-Rien. Your library est un logiciel libre sous licence MIT.
+Rien. Journal est un logiciel libre sous licence MIT.
 
 <script type="application/ld+json">
 {
@@ -95,7 +95,7 @@ Rien. Your library est un logiciel libre sous licence MIT.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que Your library ?",
+      "name": "Qu'est-ce que Journal ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Une bibliothèque libre de journalisation structurée pour Rust, qui formate et écrit les enregistrements dans un fil d'arrière-plan."
@@ -138,7 +138,7 @@ Rien. Your library est un logiciel libre sous licence MIT.
       "name": "Combien coûte-t-elle, et sous quelle licence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rien. Your library est un logiciel libre sous licence MIT."
+        "text": "Rien. Journal est un logiciel libre sous licence MIT."
       }
     }
   ]

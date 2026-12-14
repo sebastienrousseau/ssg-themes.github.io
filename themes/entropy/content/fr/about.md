@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "À propos de Your library | Your library"
-description: "Qui maintient Your library, la bibliothèque de nombres aléatoires, comment elle est versionnée et où se trouve son code source."
+name: "Entropy"
+short_name: "Entropy"
+title: "À propos de Entropy | Entropy"
+description: "Qui maintient Entropy, la bibliothèque de nombres aléatoires, comment elle est versionnée et où se trouve son code source."
 keywords: "à propos, bibliothèque de nombres aléatoires, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de Your library"
+headline: "À propos de Entropy"
 lead: "Une bibliothèque de nombres aléatoires libre, écrite et maintenue au grand jour."
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Entropy est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "Un défaut rapide"
@@ -61,9 +61,9 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Qui développe Your library ?
+## Qui développe Entropy ?
 
-Your library est écrite par les mainteneurs d'Example Co et ses
+Entropy est écrite par les mainteneurs d'Example Co et ses
 contributeurs. Toute personne ayant proposé une modification est créditée
 dans le dépôt.
 
@@ -79,6 +79,6 @@ dans le dépôt.
 
 ## Comment est-elle versionnée ?
 
-Your library suit le versionnage sémantique. Les changements incompatibles
+Entropy suit le versionnage sémantique. Les changements incompatibles
 sont listés dans le [journal des modifications](/fr/changelog/) et expliqués
 dans le [guide de migration](/fr/migration/).

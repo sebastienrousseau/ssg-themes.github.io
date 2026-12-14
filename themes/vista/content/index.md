@@ -1,8 +1,8 @@
 ---
 name: "Vista"
 short_name: "VS"
-title: "Vista — spatial-computing product theme for SSG"
-description: "A spatial-computing product theme for SSG: full-bleed hero, a snap-scrolling feature rail and an immersive environment band, gated at WCAG AAA."
+title: "Vista | Hardware product launch template for SSG"
+description: "Present a device with an immersive stage, an interactive feature gallery and a dedicated section for hardware capabilities."
 keywords: "vista, ssg theme, product marketing theme, spatial computing, static site generator"
 author: "SSG Theme Suite"
 date: "2026-09-16"

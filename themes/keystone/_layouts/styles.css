@@ -2321,3 +2321,22 @@ html { scroll-padding-block-start: 5.5rem; }
     }
   }
 }
+
+/* The homepage preview follows the product workflow. */
+.theme-preview {
+  display: grid;
+  gap: var(--sk-unit);
+  min-inline-size: 0;
+  padding: var(--sk-gap);
+  border: 1px solid var(--cl-border);
+  border-radius: var(--radius-lg);
+  color: var(--cl-grey-1000);
+  background: var(--cl-surface);
+  overflow-wrap: anywhere;
+}
+
+.preview-label { margin: 0; font-weight: 650; }
+
+.theme-preview--keystone { border-block-start: .3rem solid var(--hero-gold); }
+.theme-preview--keystone code { display: block; white-space: normal; overflow-wrap: anywhere; }
+.preview-runtime { display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--sk-inset); border-block-start: 1px solid var(--cl-border); padding-block-start: var(--sk-inset); }

@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Your library: random numbers for Rust"
-description: "Your library is a sample random-number library: a fast default generator, optional backends including a cryptographically secure one, distributions and quasi-random sequences."
+name: "Entropy"
+short_name: "Entropy"
+title: "Entropy | Random-number library website template for SSG"
+description: "Help developers choose a random source with platform coverage, implementation notes and examples for integrating the library."
 keywords: "random number generator, rng, rust, distributions, quasi-random"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "index"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Open-source random-number library"
-headline: "The random numbers a program needs, in one library"
-lead: "Your library gives you a fast default generator, reproducible sequences when you need them, and a secure backend for secrets."
-brand_name: "Your library"
+headline: "Choose the right source of randomness"
+lead: "Compare the supported targets, find out what each generator is for, and use the integration examples to start a program."
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Entropy is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
@@ -122,7 +122,7 @@ highlight_3_link: "When you need it"
 highlight_3_text: "A cryptographically secure generator for tokens, keys and anything an attacker would want to predict."
 install_heading: "Random numbers in a few lines of Rust"
 install_lead: "Add the library, create a generator and draw."
-install_label: "Ways to add Your library"
+install_label: "Ways to add Entropy"
 install_1: "cargo add your-library"
 install_2: "cargo install your-library"
 code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::Random;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() \u007b\n    <span class\u003d\"syn-comment\">// The default generator, seeded by the operating system</span>\n    <span class\u003d\"syn-keyword\">let mut</span> rng \u003d Random::<span class\u003d\"syn-function\">new</span>();\n\n    <span class\u003d\"syn-keyword\">let</span> roll \u003d rng.<span class\u003d\"syn-function\">int</span>(<span class\u003d\"syn-number\">1</span>, <span class\u003d\"syn-number\">6</span>);  <span class\u003d\"syn-comment\">// i32 in [1, 6]</span>\n    <span class\u003d\"syn-keyword\">let</span> x \u003d rng.<span class\u003d\"syn-function\">double</span>();      <span class\u003d\"syn-comment\">// f64 in [0, 1)</span>\n    <span class\u003d\"syn-keyword\">let</span> pick \u003d rng.<span class\u003d\"syn-function\">choose</span>(&amp;[<span class\u003d\"syn-string\">\"a\"</span>, <span class\u003d\"syn-string\">\"b\"</span>, <span class\u003d\"syn-string\">\"c\"</span>]);\n    <span class\u003d\"syn-function\">println!</span>(<span class\u003d\"syn-string\">\"\u007broll\u007d \u007bx\u007d \u007bpick:?\u007d\"</span>);\n\u007d"
@@ -148,7 +148,7 @@ stat_3_label: "Quasi-random sequences"
 stat_3_value: "3"
 stat_4_label: "Build features"
 stat_4_value: "7"
-stream_label: "Build features of Your library"
+stream_label: "Build features of Entropy"
 stream_1: "std (default)"
 stream_2: "alloc"
 stream_3: "serde"
@@ -157,9 +157,9 @@ stream_5: "pcg"
 stream_6: "crypto"
 stream_7: "quasirandom"
 ---
-## What is Your library?
+## What is Entropy?
 
-Your library is a free, open-source random-number library for Rust. One
+Entropy is a free, open-source random-number library for Rust. One
 `Random` type covers everyday needs: integers in a range, floats, shuffles,
 choices and samples from common distributions.
 
@@ -176,5 +176,5 @@ and WebAssembly.
 
 ## Who makes it?
 
-Your library is written by the maintainers at Example Co and its
+Entropy is written by the maintainers at Example Co and its
 contributors. Read more on the [about page](/about/).

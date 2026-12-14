@@ -1,8 +1,8 @@
 ---
 name: "Your Studio"
 short_name: "Your Studio"
-title: "Your Studio: Independent Advice for Growing Businesses"
-description: "Your Studio is a small independent practice that gives growing businesses clear advice, careful work and a single point of contact."
+title: "Studio | Professional services studio website template for SSG"
+description: "Describe a studio’s services, working process and fit for prospective clients with an approachable, structured landing page."
 author: "Your Studio"
 date: "2026-01-15"
 news_publication_date: "2026-01-15"

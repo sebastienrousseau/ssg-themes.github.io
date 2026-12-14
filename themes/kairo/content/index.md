@@ -1,8 +1,8 @@
 ---
 name: "Kairo"
 short_name: "KA"
-title: "Kairo — expressive creative portfolio theme for SSG"
-description: "A cinematic creative portfolio with oversized type, energetic geometry and editorial CloudCDN photography."
+title: "Kairo | Creative direction portfolio template for SSG"
+description: "Present visual work through strong typography, a high-contrast hero and room for full project stories and selected commissions."
 keywords: "creative portfolio theme, designer portfolio, art direction, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

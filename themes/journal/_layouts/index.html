@@ -1,6 +1,6 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="hero" aria-labelledby="hero-heading">
+<section class="hero hero--journal" aria-labelledby="hero-heading">
   <div class="container hero-inner">
     <div class="hero-copy">
       <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
@@ -11,44 +11,15 @@
         <a class="btn btn-hero-secondary" href="{{site_path}}features/">See what it does</a>
       </div>
     </div>
-    <!--
-      Three cards, each a fact about the library, set in the home page
-      front matter (stage_1_*, stage_2_*, stage_3_*). Decorative, so
-      hidden from assistive technology: the same facts belong in the
-      page text below.
-    -->
-    <div class="hero-stage" aria-hidden="true">
-      <div class="hero-glow"></div>
-      <div class="mock mock-treasury">
-        <div class="mock-row">
-          <svg class="mock-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg>
-        </div>
-        <p class="mock-label">{{stage_1_label}}</p>
-        <strong class="mock-amount">{{stage_1_value}}</strong>
-        <div class="mock-row">
-          <span class="mock-mono">{{stage_1_code}}</span>
-          <span class="mock-pill">{{stage_1_pill}}</span>
-        </div>
-      </div>
-      <div class="mock mock-growth">
-        <p class="mock-label mock-label-clay">{{stage_2_label}}</p>
-        <strong class="mock-amount">{{stage_2_value}} <span class="mock-pill">{{stage_2_pill}}</span></strong>
-        <div class="mock-row">
-          <span class="mock-mono">{{stage_2_code}}</span>
-          {{#if stage_2_note}}<span class="mock-pill">{{stage_2_note}}</span>{{/if}}
-        </div>
-      </div>
-      <div class="mock mock-phone">
-        <span class="mock-notch"></span>
-        <div class="mock-notice">
-          <p class="mock-notice-title">{{stage_3_title}}</p>
-          <strong class="mock-notice-amount">{{stage_3_value}}</strong>
-          <p class="mock-notice-meta">{{stage_3_meta}}</p>
-        </div>
-      </div>
+    <div class="theme-preview theme-preview--journal" aria-hidden="true">
+      <p class="preview-label">{{stage_2_label}}</p>
+      <ol class="preview-log">
+        <li><code>{{stage_1_code}}</code><span>{{stage_1_pill}}</span></li>
+        <li><code>{{stage_2_code}}</code><span>{{stage_2_pill}}</span></li>
+        <li><strong>{{stage_3_value}}</strong><span>{{stage_3_meta}}</span></li>
+      </ol>
     </div>
   </div>
-  <div class="hero-slope" aria-hidden="true"></div>
 </section>
 
 <section class="section section-partners" aria-labelledby="targets-heading">
