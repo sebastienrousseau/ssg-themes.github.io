@@ -116,7 +116,9 @@ The search dialog reads a local JSON index. The question panel also uses optiona
 python3 themes/avela/scripts/build-search.py
 ssg build -f themes/avela/ssg.toml
 cp -R themes/avela/assets/_root/. public/avela/
-``` See the [search setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela#ask-the-documentation) for paths and the index format.
+```
+
+See the [search setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela#ask-the-documentation) for paths and the index format.
 
 ## Connect an assistant endpoint
 
