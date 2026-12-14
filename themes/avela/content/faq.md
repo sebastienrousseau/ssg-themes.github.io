@@ -9,6 +9,8 @@ language: "en-GB"
 locale: "en_GB"
 name: "Avela"
 category: "Help and support"
+alternate_en: "faq/"
+alternate_fr: "fr/faq/"
 translation_key: "faq"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.

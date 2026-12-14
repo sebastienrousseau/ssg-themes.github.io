@@ -9,6 +9,8 @@ language: "fr"
 locale: "fr_FR"
 name: "Avela"
 category: "accueil"
+alternate_home: "true"
+alternate_fr: "fr/"
 translation_key: "home"
 hero_lead: "Donnez vie à votre documentation avec des guides consultables, une FAQ et une connexion facultative à votre propre service d’assistant."
 
@@ -36,15 +38,15 @@ top_1_label: "Source"
 top_1_url: "https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela"
 ver_current: "v0.0.1"
 copyright: "Released under the MIT licence."
-sidebar: "<details> <summary>Getting started</summary> <ul><li><a href=\"/\">Overview</a></li><li><a href=\"/getting-started/\">Getting started</a></li></ul> </details> <details> <summary>Reference</summary> <ul><li><a href=\"/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Help</summary> <ul><li><a href=\"/faq/\">Questions and answers</a></li></ul> </details>"
+sidebar: "<details> <summary>Premiers pas</summary> <ul><li><a href=\"/fr/\">Présentation</a></li><li><a href=\"/fr/getting-started/\">Premiers pas</a></li></ul> </details> <details> <summary>Référence</summary> <ul><li><a href=\"/fr/configuration/\">Configuration</a></li></ul> </details> <details> <summary>Aide</summary> <ul><li><a href=\"/fr/faq/\">Questions fréquentes</a></li></ul> </details>"
 home_url: "/fr/"
 lang_code: "FR"
 lang_links: "<li><a href=\"/\" hreflang=\"en-GB\" lang=\"en-GB\">English (GB)</a></li><li><a href=\"/fr/\" hreflang=\"fr\" lang=\"fr\" aria-current=\"true\">Français</a></li>"
 top_2_label: "FAQ"
-top_2_url: "/faq/"
+top_2_url: "/fr/faq/"
 ver_links: "<li><a href=\"/\" aria-current=\"true\">v0.0.1</a></li>"
 foot_1_label: "Aide"
-foot_1_url: "/faq/"
+foot_1_url: "/fr/faq/"
 foot_2_label: "Interroger la documentation"
 foot_2_url: "/fr/?open=ask"
 footer_note: "Une documentation pour des réponses claires"
@@ -90,7 +92,7 @@ t_copied: "Copié"
 t_copied_status: "Code copié dans le presse-papiers"
 t_install: "Installer l’application de documentation"
 t_built_with: "Construit avec"
-hero_eyebrow: "A Versatile Environment for Learning and Answers"
+hero_eyebrow: "Atelier Virtuel pour Explorer, Lire et Apprendre"
 hero_title: "Une place pour les bonnes réponses."
 cta_1_label: "Commencer →"
 cta_1_url: "/fr/getting-started/"
@@ -122,6 +124,6 @@ Avela est un thème de documentation statique pour présenter votre produit. Té
 
 <div class="landing-links">
 <a class="landing-link-card" href="/fr/getting-started/"><h3>Premiers pas</h3><p>Téléchargez Avela et préparez votre documentation.</p></a>
-<a class="landing-link-card" href="/configuration/" hreflang="en"><h3>Configuration (en anglais)</h3><p>Configurez la navigation, la recherche et le service d’assistant facultatif.</p></a>
-<a class="landing-link-card" href="/faq/" hreflang="en"><h3>FAQ (en anglais)</h3><p>Trouvez des réponses pratiques sur le thème.</p></a>
+<a class="landing-link-card" href="/fr/configuration/"><h3>Configuration</h3><p>Configurez la navigation, la recherche et le service d’assistant facultatif.</p></a>
+<a class="landing-link-card" href="/fr/faq/"><h3>FAQ</h3><p>Trouvez des réponses pratiques sur le thème.</p></a>
 </div>

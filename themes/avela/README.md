@@ -97,4 +97,4 @@ python3 scripts/sync-chrome.py --check --config chrome/chrome.toml --content con
 
 ## Sample
 
-The sample content is a generic assistant at example.com in English and French, MIT-licensed like the layouts.
+The included pages document Avela in English and French and are MIT-licensed like the layouts.

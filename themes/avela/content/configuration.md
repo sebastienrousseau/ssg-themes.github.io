@@ -9,6 +9,8 @@ language: "en-GB"
 locale: "en_GB"
 name: "Avela"
 category: "reference"
+alternate_en: "configuration/"
+alternate_fr: "fr/configuration/"
 translation_key: "configuration"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
@@ -96,7 +98,11 @@ Avela uses page front matter for branding, navigation, metadata and interface la
 
 ## Update the shared navigation
 
-Edit `chrome/chrome.toml` and `chrome/sidebar.html` in your theme copy. Use the included `scripts/sync-chrome.py` script to apply shared values to the content pages. The [theme README](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela#keeping-the-keys-in-one-place) documents the command and locale settings.
+Edit `chrome/chrome.toml` and `chrome/sidebar.html` in your theme copy. Use the included `scripts/sync-chrome.py` script to apply shared values to the content pages. From the working directory used in [getting started](/getting-started/), apply the shared values with:
+
+```sh
+python3 themes/avela/scripts/sync-chrome.py --config themes/avela/chrome/chrome.toml --content themes/avela/content
+```
 
 ## Set page metadata
 
@@ -104,10 +110,16 @@ Give each page a descriptive title and a useful description that reflects its co
 
 ## Keep search current
 
-The search dialog reads a local JSON index. The question panel also uses optional question-and-answer pairs. After changing content, run the included `scripts/build-search.py` script and publish the updated index files. See the [search setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela#ask-the-documentation) for paths and the index format.
+The search dialog reads a local JSON index. The question panel also uses optional question-and-answer pairs. After changing content, rebuild the indexes, build the site and copy the assets:
+
+```sh
+python3 themes/avela/scripts/build-search.py
+ssg build -f themes/avela/ssg.toml
+cp -R themes/avela/assets/_root/. public/avela/
+``` See the [search setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela#ask-the-documentation) for paths and the index format.
 
 ## Connect an assistant endpoint
 
-Avela can use local documentation search without a model. To offer generated answers, configure `assistant_endpoint` as a same-origin URL. Your server must accept a JSON question and return an answer; it is responsible for model integration and credentials. If the endpoint fails, the interface shows local documentation results instead.
+Avela can use local documentation search without a model. To offer generated answers, configure `assistant_endpoint` as a same-origin URL. Your server must accept a JSON request such as `{"question":"How do I install it?"}` and return a JSON object such as `{"answer":"Follow the getting started guide."}`. The server is responsible for model integration and credentials. If the endpoint fails, the interface shows local documentation results instead.
 
 Never put API keys in a browser or a page’s front matter. Explain how questions are processed in your site’s privacy notice.

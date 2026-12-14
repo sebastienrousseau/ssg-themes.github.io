@@ -9,6 +9,8 @@ language: "en-GB"
 locale: "en_GB"
 name: "Avela"
 category: "getting-started"
+alternate_en: "getting-started/"
+alternate_fr: "fr/getting-started/"
 translation_key: "getting-started"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
@@ -98,9 +100,25 @@ Avela gives your documentation a clear starting point: responsive layouts, searc
 
 Download the [Avela ZIP archive](https://themes.static-site-generator.com/downloads/avela.zip) or [tar.gz archive](https://themes.static-site-generator.com/downloads/avela.tar.gz). You can also browse the [theme source](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/avela).
 
+## Build a local copy
+
+You need Python 3, `unzip` and ssg 0.0.77. The sequence below was tested with the theme ZIP and ssg 0.0.77 on Linux. Start in an empty working directory and put the downloaded `avela.zip` there:
+
+```sh
+mkdir -p themes
+unzip avela.zip -d themes
+ssg build -f themes/avela/ssg.toml
+cp -R themes/avela/assets/_root/. public/avela/
+python3 -m http.server 8000 --directory public/avela
+```
+
+Open `http://localhost:8000/`. The build writes the home page to `public/avela/index.html`. The copy step publishes the logo and search indexes where the theme expects them. Stop the server with Ctrl+C.
+
+If `ssg` is not found, install the generator and check that it is on your PATH. If search has no results or the logo is missing, repeat the copy step after the build. The configuration’s `base_url` is a placeholder for your own domain: set it before publishing and verify the generated canonical URLs.
+
 ## Explore the files
 
-The `_layouts/` directory holds the page layouts and styles. Write pages in `content/` and update the shared navigation and interface labels in `chrome/chrome.toml`. The theme’s README explains the available keys and how to build with the static site generator.
+The `_layouts/` directory holds the page layouts and styles. Write pages in `content/` and update the shared navigation and interface labels in `chrome/chrome.toml`. The theme README explains the available keys and generator configuration.
 
 ## Make it your own
 

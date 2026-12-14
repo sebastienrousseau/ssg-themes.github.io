@@ -9,6 +9,8 @@ language: "en-GB"
 locale: "en_GB"
 name: "Avela"
 category: "welcome"
+alternate_home: "true"
+alternate_fr: "fr/"
 translation_key: "home"
 hero_lead: "Bring your documentation to life with searchable guides, a helpful FAQ and an optional connection to your own assistant service."
 

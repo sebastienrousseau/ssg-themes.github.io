@@ -37,6 +37,8 @@
   <meta name="twitter:title" content="{{title}}" />
   <meta name="twitter:description" content="{{description}}" />
   <link rel="canonical" href="{{permalink}}" />
+  {{#if alternate_en}}<link rel="alternate" hreflang="en-GB" href="{{site_url}}{{alternate_en}}" />{{else}}{{#if alternate_home}}<link rel="alternate" hreflang="en-GB" href="{{site_url}}" />{{/if}}{{/if}}
+  {{#if alternate_fr}}<link rel="alternate" hreflang="fr" href="{{site_url}}{{alternate_fr}}" />{{/if}}
   {{#if favicon_ico}}<link rel="icon" href="{{favicon_ico}}" sizes="any" />{{/if}}
   {{#if favicon_svg}}<link rel="icon" href="{{favicon_svg}}" type="image/svg+xml" />{{/if}}
   {{#if apple_touch_icon}}<link rel="apple-touch-icon" href="{{apple_touch_icon}}" />{{/if}}

@@ -72,7 +72,9 @@ def main():
         text = Text()
         text.feed(re.sub(r'https?://[^\s<>"\)]+', "", body))
         if path.name == 'faq.md':
-            pairs.extend(text.pairs)
+            for pair in text.pairs:
+                pair['src'] = url
+                pairs.append(pair)
         words = Counter(tokens(' '.join(text.parts)))
         words.update({word: 3 * count for word, count in Counter(tokens(fields['title'])).items()})
         words.update(Counter(tokens(fields['description'])))

@@ -59,6 +59,66 @@
       "q": "Does Avela support dark mode?",
       "a": "Yes. Readers can choose light or dark mode, or follow their device setting.",
       "src": "/faq/"
+    },
+    {
+      "q": "Qu’est-ce qu’Avela ?",
+      "a": "Avela est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Où télécharger Avela ?",
+      "a": "Les archives ZIP et tar.gz sont accessibles depuis la page Premiers pas.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Avela comprend-il une application d’assistant IA ?",
+      "a": "Non. Le thème fournit l’interface documentaire. Vous pouvez connecter votre propre serveur pour générer des réponses.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Comment modifier l’identité et la navigation ?",
+      "a": "Modifiez la configuration partagée et la barre latérale, puis synchronisez-les avec les pages.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "La recherche fonctionne-t-elle sans modèle IA ?",
+      "a": "Oui. La recherche et les questions peuvent utiliser des index locaux dans le navigateur.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Comment actualiser la recherche ?",
+      "a": "Exécutez le script build-search.py après toute modification, puis publiez les fichiers JSON mis à jour.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Puis-je connecter mon propre service IA ?",
+      "a": "Oui. Configurez une URL de même origine. Votre serveur gère le modèle et protège les clés.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Que se passe-t-il si le service est indisponible ?",
+      "a": "Le panneau le signale et affiche les résultats de la recherche documentaire locale.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Les questions sont-elles envoyées à un serveur ?",
+      "a": "Sans service configuré, la recherche et les questions sont traitées dans le navigateur. Sinon, les questions sont envoyées au service configuré.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Où conserver les clés API ?",
+      "a": "Conservez-les sur votre serveur, jamais dans le contenu, les métadonnées ou le code du navigateur.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Quelles langues sont incluses ?",
+      "a": "Le thème comprend des pages et des libellés en anglais et en français.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Le mode sombre est-il disponible ?",
+      "a": "Oui. Le lecteur peut choisir le mode clair, le mode sombre ou le réglage de son appareil.",
+      "src": "/fr/faq/"
     }
   ]
 }
