@@ -532,3 +532,20 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .docs-hero-tagline { max-inline-size: 48ch; }
 .docs-hero { justify-items: start; text-align: start; }
 .docs-hero-badges, .docs-hero-actions { justify-content: flex-start; }
+
+/* Keep the landing page on one shared content grid. */
+.is-landing .docs-hero {
+  justify-items: center;
+  text-align: center;
+  margin-block-end: clamp(2rem, 1rem + 3vw, 4rem);
+}
+.is-landing .docs-hero-tagline { margin-inline: auto; }
+.is-landing .docs-hero-badges,
+.is-landing .docs-hero-actions { justify-content: center; }
+.is-landing .content figure.tui-demo {
+  inline-size: 100%;
+  max-inline-size: none;
+  margin: var(--sk-unit) 0 calc(var(--sk-unit) * var(--gr));
+}
+.site-footer p { margin-inline: auto; }
+.tui-demo .tui-line code { background: #13233a; color: #f0abfc; }

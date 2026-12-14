@@ -11,6 +11,8 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Align the Assistant terminal and footer with the landing-page grid.
+
 - Give Assistant and Waveform clearer introductions and balanced
   typography for their distinct documentation purposes.
 
