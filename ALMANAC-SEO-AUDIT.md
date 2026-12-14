@@ -27,9 +27,9 @@ The 404 page is excluded because it is not an indexable content page.
 - All ten generated content pages have distinct titles, descriptions, one H1,
   and a canonical URL. The internal links and homepage collection fragments
   checked against the local output resolve.
-- The theme demonstrates a publication while its page title describes a theme.
-  The intended audience for a production site should determine the final copy,
-  title and canonical domain.
+- The homepage title and description describe the sample publication; the
+  About page explains that it is a theme demonstration. A production publisher
+  should still adapt the copy and canonical domain for its own audience.
 - The archive now explains its groupings, and reflections link to related entries.
   The reflections include specific examples and questions, but they remain
   short sample entries rather than first-hand research or comprehensive guides.
