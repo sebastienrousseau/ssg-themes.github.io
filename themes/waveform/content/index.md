@@ -43,8 +43,8 @@ wave_regions: "true"
 ---
 <section class="editorial-hero">
 <p class="eyebrow">Canvas animation library</p>
-<h1>Your library</h1>
-<p>Layered, smooth sine waves for the web, drawn on a canvas in a few lines of code.</p>
+<h1>Bring motion into focus.</h1>
+<p>Create layered canvas waves with a small API. Adjust the motion, preview the result and keep reduced-motion preferences in mind.</p>
 <p class="cta-row"><a class="button" href="/getting-started/">Get started</a> <a class="btn-secondary" href="/examples/">See the examples</a></p>
 </section>
 <section class="editorial-section">

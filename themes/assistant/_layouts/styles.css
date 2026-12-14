@@ -513,3 +513,22 @@ main :is(.lead, .hero-lead) {
 main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-inline-size: 32ch;
 }
+
+/* Give the documentation introduction a clear reading measure. */
+.docs-hero {
+  display: grid;
+  justify-items: center;
+  gap: var(--sk-unit);
+  padding-block: clamp(3rem, 2rem + 5vw, 7rem);
+}
+.docs-hero :is(h1, p, ul) { margin: 0; }
+.docs-hero h1 {
+  max-inline-size: 18ch;
+  color: var(--ink);
+  font-size: clamp(2.5rem, 1.3rem + 4.5vw, 5rem);
+  line-height: 1.05;
+  text-wrap: balance;
+}
+.docs-hero-tagline { max-inline-size: 48ch; }
+.docs-hero { justify-items: start; text-align: start; }
+.docs-hero-badges, .docs-hero-actions { justify-content: flex-start; }

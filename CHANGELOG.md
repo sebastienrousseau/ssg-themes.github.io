@@ -11,6 +11,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Give Assistant and Waveform clearer introductions and balanced
+  typography for their distinct documentation purposes.
+
 - Retire the duplicate Velocity starter and redirect its demo to Kaishi.
 
 - Make Profile follow an explicit light or dark choice, and give the
