@@ -17,6 +17,7 @@ and place it in an empty working directory as `almanac.zip`:
 mkdir -p themes
 unzip almanac.zip -d themes
 ssg build -f themes/almanac/ssg.toml
+python3 themes/almanac/sitemap.py public/almanac/sitemap.xml
 python3 -m http.server 8000 --directory public/almanac
 ```
 
@@ -25,7 +26,9 @@ not found, install the generator and check your PATH. Set `base_url` in
 `themes/almanac/ssg.toml` to your production HTTPS address before publishing,
 then rebuild and upload the contents of `public/almanac/` to your host. Root
 links assume the site is hosted at the domain root. Test navigation, search,
-the archive and both colour modes after deployment.
+the archive and both colour modes after deployment. The sitemap step lists the built pages using their canonical URLs and omits
+unverified modification dates from ssg 0.0.77. Add dates only when you can
+supply the actual date of each page’s significant changes.
 
 ## Layouts
 

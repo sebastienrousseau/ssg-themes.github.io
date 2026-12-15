@@ -50,7 +50,7 @@ A tidy desk is not a test of discipline. Even on a crowded day, placing one item
 2. Leave the first item you need tomorrow within reach.
 3. Write a one-line note about where to begin.
 
-For a shared table, the reset might mean closing the laptop and putting the notebook in a bag, ready for the next session.
+For a shared table, the reset might mean closing the laptop and putting the notebook in a bag, ready for the next session. For digital work, close unrelated tabs and leave the relevant document and a one-line next step easy to find.
 
 ## A question to keep
 

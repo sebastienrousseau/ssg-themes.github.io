@@ -6,7 +6,7 @@ author: "Almanac"
 language: "en-GB"
 schema: "page"
 title: "Make Space for Daily Practice | Almanac"
-description: "A sample Almanac reflection on the value of a quiet, consistent practice over an occasional long session."
+description: "A sample Almanac reflection on building a quiet daily practice and adapting it when life changes."
 layout: "quote"
 date: "2026-01-14"
 news_publication_date: "2026-01-14"
@@ -34,7 +34,7 @@ social_image: "https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-1200.w
 banner: "https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-1200.webp"
 ---
 
-> # Ten quiet minutes every day will outlast one loud hour every month.
+> # Make room for a quiet practice, one day at a time.
 >
 > Almanac
 
@@ -42,7 +42,7 @@ banner: "https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-1200.webp"
 
 Choose a practice and a place for it in an ordinary day. You might read for ten minutes after breakfast or take a short walk after work. A few lines in a notebook can be a starting point too. The right length is one you can adjust when life is busy.
 
-Missing a day does not erase earlier work. When you can, return to the practice. Change the routine if it no longer fits.
+Missing a day does not erase earlier work. When you can, return to the practice. Change the routine if it no longer fits. If your usual morning is interrupted, try a few pages at lunch, or leave the book where you will see it tomorrow.
 
 ## Try a week of small sessions
 

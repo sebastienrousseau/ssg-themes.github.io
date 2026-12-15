@@ -42,7 +42,7 @@ banner: "https://cloudcdn.pro/stocks/images/benjamin-davies-mqN-EV9rNlY-1200.web
 
 When a task feels too large, look for a first action that takes ten minutes or less. Open the document and write a heading. Put the ingredients on the counter. Send the message that makes the next decision possible.
 
-A small beginning does not have to become a long session. If you stop, leave a note about the next step so you do not have to find your place again.
+If several things feel urgent, check for a real deadline or a person waiting on your reply. Begin with the smallest action that makes that commitment clearer, even if it is only sending an update. A small beginning does not have to become a long session. If you stop, leave a note about the next step so you do not have to find your place again.
 
 ## Try a ten-minute start
 

@@ -40,7 +40,7 @@ Explore six short reflections by topic, plus a dated journal entry. Select an en
 
 ## Find a starting point
 
-Choose the section that fits your moment. Each reflection offers a concrete example, a short exercise and a question to keep. You can read the entries in any order, then return when another idea feels useful.
+Choose Morning when you need a starting point, Practice when you want to return to a habit, or Evening when you are ready to pause. Each reflection offers a concrete example, a short exercise and a question to keep. The dated journal entry shows how the same format can hold a longer moment in time.
 
 ## Morning
 

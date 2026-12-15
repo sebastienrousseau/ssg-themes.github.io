@@ -1,7 +1,8 @@
 # Almanac SEO content review
 
-Reviewed 15 December 2026. Scope: the ten indexable pages in the locally built
-Almanac theme at `ffd00ba`; the publicly deployed site was checked separately.
+Reviewed 15 December 2026 after the content and sitemap changes on
+`feat/v0.0.7`. Scope: the ten indexable pages in the locally built Almanac
+theme; the publicly deployed site was checked separately.
 Almanac is a theme demonstration, so the assessment considers both people
 looking for a reflection and people evaluating a theme. The 404 page is not
 scored as an indexable content page.
@@ -12,52 +13,36 @@ completeness (I), originality and information gain (O), accuracy and freshness
 (A), readability and structure (R), and on-page SEO and UX (U). A 5 requires
 strong evidence for the page's purpose, not a target word count. The UX score
 is provisional: field performance, indexing and visitor behaviour have not
-been verified. The common sitemap defect below also limits this pillar.
+been verified. The public deployment still needs verification.
 
 | Page | I | O | A | R | U | Total | H&U /100 |
 | --- | -: | -: | -: | -: | -: | -: | -: |
-| [Featured](/almanac/) | 4 | 3 | 4 | 5 | 3 | 19 | 80 |
-| [About](/almanac/about/) | 4 | 3 | 5 | 5 | 3 | 20 | 84 |
-| [Archive](/almanac/archive/) | 4 | 3 | 4 | 4 | 3 | 18 | 73 |
-| [When plans change](/almanac/2026-01-12/) | 4 | 3 | 4 | 5 | 3 | 19 | 78 |
-| [Make a clear plan](/almanac/q/a-clear-plan-for-one-day-beats-a-vague-plan-for-a-year/) | 4 | 3 | 4 | 5 | 3 | 19 | 75 |
-| [Begin with a small task](/almanac/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/) | 5 | 3 | 4 | 5 | 3 | 20 | 82 |
-| [Notice one good thing](/almanac/q/end-the-day-by-naming-one-thing-that-went-well-however-small/) | 4 | 3 | 5 | 5 | 3 | 20 | 79 |
-| [Make tomorrow easier](/almanac/q/leave-the-desk-tidy-for-the-person-you-will-be-tomorrow/) | 4 | 3 | 5 | 5 | 3 | 20 | 77 |
-| [Daily practice](/almanac/q/ten-quiet-minutes-every-day-will-outlast-one-loud-hour-every/) | 4 | 3 | 3 | 5 | 3 | 18 | 80 |
-| [Write down the thought](/almanac/q/write-it-down-a-thought-kept-on-paper-can-wait-for-you/) | 4 | 3 | 5 | 5 | 3 | 20 | 79 |
+| [Featured](/almanac/) | 4 | 3 | 4 | 5 | 4 | 20 | 77 |
+| [About](/almanac/about/) | 5 | 4 | 5 | 5 | 4 | 23 | 85 |
+| [Archive](/almanac/archive/) | 5 | 3 | 4 | 4 | 4 | 20 | 69 |
+| [When plans change](/almanac/2026-01-12/) | 4 | 4 | 4 | 5 | 4 | 21 | 78 |
+| [Make a clear plan](/almanac/q/a-clear-plan-for-one-day-beats-a-vague-plan-for-a-year/) | 5 | 4 | 4 | 5 | 4 | 22 | 81 |
+| [Begin with a small task](/almanac/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/) | 5 | 4 | 4 | 5 | 4 | 22 | 83 |
+| [Notice one good thing](/almanac/q/end-the-day-by-naming-one-thing-that-went-well-however-small/) | 5 | 3 | 5 | 5 | 4 | 22 | 80 |
+| [Make tomorrow easier](/almanac/q/leave-the-desk-tidy-for-the-person-you-will-be-tomorrow/) | 5 | 3 | 5 | 5 | 4 | 22 | 75 |
+| [Daily practice](/almanac/q/ten-quiet-minutes-every-day-will-outlast-one-loud-hour-every/) | 5 | 3 | 4 | 5 | 4 | 21 | 78 |
+| [Write down the thought](/almanac/q/write-it-down-a-thought-kept-on-paper-can-wait-for-you/) | 5 | 4 | 5 | 5 | 4 | 23 | 84 |
 
-## What would improve each page
+## Changes made and remaining editorial work
 
-- **Featured:** The design communicates calm and the links expose the archive.
-  Make the theme demonstration clearer above the fold and explain what a visitor
-  can explore or use; the page currently reads like a finished publication.
-- **About:** The page honestly identifies the sample and gives a download and
-  setup link. Add a concise, specific explanation of whom the theme serves and
-  what makes its reading and archive experience distinctive.
-- **Archive:** The categories and links are useful, but there is little guidance
-  for choosing an entry beyond time of day. Introduce each group with the reader's
-  likely need and distinguish the dated journal entry more clearly.
-- **When plans change:** The three-step reset is useful. A second example for a
-  different constraint would make the advice more adaptable and distinctive.
-- **Make a clear plan:** The three-line exercise is actionable. Show how to
-  choose between competing commitments, not only how to record one outcome.
-- **Begin with a small task:** Concrete starting actions match the page's intent.
-  Add a helpful way to choose a starting action when several tasks feel urgent.
-- **Notice one good thing:** The page allows difficult days and avoids promising
-  a wellbeing outcome. A second non-work example could make it more inclusive.
-- **Make tomorrow easier:** The shared-table example usefully broadens the
-  advice. Include a digital-workspace handover for readers without a fixed desk.
-- **Daily practice:** The headline makes an absolute comparison that the page
-  does not establish. Rephrase it as an invitation or qualify the comparison;
-  offer an example of adapting a practice when a routine is interrupted.
-- **Write down the thought:** The capture example and review steps are clear.
-  Explain when a private note is preferable and how to avoid accumulating a
-  list that is never reviewed.
-
-These opportunities should be judged against the purpose of a short theme
-sample. Do not inflate the pages merely to chase a score. The examples are
-editorial prompts, not evidence of first-hand research or measured outcomes.
+- The featured page now identifies Almanac as a journal theme, and About
+  explains who it is for. The archive helps readers choose a section by need.
+- The dated entry adds an example for a change in energy. The planning and
+  small-task entries address competing commitments and people waiting for a
+  response. The evening reflection adds a non-work example; the desk entry adds
+  a digital handover.
+- The daily-practice headline no longer presents an unsupported comparison as
+  fact, and its text shows how to adapt when a routine is interrupted. The
+  thought-capture page adds privacy and review guidance.
+- The examples are editorial prompts. They do not establish first-hand
+  research, demonstrate measured outcomes, or guarantee search performance.
+  Editorial scores reflect the revised pages and remain provisional. None is
+  asserted to be 25/25. Avoid adding filler merely to raise a checker score.
 
 ## Technical and live findings
 
@@ -65,12 +50,11 @@ editorial prompts, not evidence of first-hand research or measured outcomes.
   page, absolute canonicals, and no missing `alt` attribute on HTML images.
   Banner photographs are decorative CSS backgrounds, so they do not have alt
   text. The internal links and fragments checked in the local build resolve.
-- The local Almanac sitemap lists ten content URLs, but its `lastmod` data is
-  unreliable: two entries are empty, and some values precede the associated
-  source page's stated publication date. For example, the archive has source
-  date `2026-01-17` but sitemap `lastmod` `2026-01-13`. Investigate generator
-  association of dates to URLs and omit `lastmod` until it can be supplied
-  accurately. A publication date alone does not establish a last-modified date.
+- The sitemap step now derives the ten URLs from indexable canonical pages and
+  omits `lastmod` because the generator can produce empty or misassociated
+  dates. The gallery build and a fresh build from the downloaded theme both
+  produced ten URLs and no unverified dates. The standalone README includes the
+  required sitemap step. Reliable significant-change dates can be added later.
 - At the time of this review, the public Almanac sitemap contained an empty
   `urlset`, and the public pages still showed the older Your Almanac content.
   The newer main-branch deployment was in progress. Recheck the live pages and
@@ -88,7 +72,7 @@ editorial prompts, not evidence of first-hand research or measured outcomes.
 On 15 December 2026, the [H&U Content Quality Checker](https://hnusolutions.com/content-quality-checker/)
 was run against the locally rendered main content of each page. Headings and
 list items were represented as Markdown. Navigation and footer were excluded,
-and no target keyword was provided. The checker reported 73 to 84 out of 100.
+and no target keyword was provided. After the revisions the checker reported 69 to 85 out of 100.
 Its text heuristics count short archive navigation labels as sentence fragments
 and reward length, so its depth and sentence scores should not be mistaken for
 search rankings or an instruction to add filler. The five-pillar scores above

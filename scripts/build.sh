@@ -133,6 +133,12 @@ build_theme() {
 
   python3 scripts/publish_404.py "public/${theme}"
 
+  # Build Almanac's sitemap from indexable canonicals and omit dates until
+  # reliable modification dates are available.
+  if [[ "${theme}" == "almanac" ]]; then
+    python3 "themes/${theme}/sitemap.py" "public/${theme}/sitemap.xml"
+  fi
+
   # The stylesheet and scripts that live in `_layouts/` beside the templates
   # referencing them are staged and fingerprinted by the generator itself, so
   # they are not copied here.
