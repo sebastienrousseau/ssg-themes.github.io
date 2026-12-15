@@ -719,12 +719,18 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   line-height: 1.55;
   text-wrap: pretty;
 }
+.feature-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 2rem;
+  margin-top: 1.25rem;
+}
 .feature-intro-link {
   display: inline-flex;
   align-items: center;
   gap: .4rem;
   min-height: 48px;
-  margin-top: 1.25rem;
   font-weight: 600;
   text-decoration: none;
 }

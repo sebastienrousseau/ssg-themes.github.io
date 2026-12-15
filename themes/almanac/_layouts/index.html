@@ -4,7 +4,10 @@
   {{#if feature_label}}<p class="feature-intro-label">{{feature_label}}</p>{{/if}}
   <h1 class="feature-intro-title">{{feature_intro}}</h1>
   {{#if feature_description}}<p class="feature-intro-description">{{feature_description}}</p>{{/if}}
-  {{#if feature_action_label}}<a class="feature-intro-link" href="{{feature_action_url}}">{{feature_action_label}} <span aria-hidden="true">↗</span></a>{{/if}}
+  <div class="feature-intro-actions">
+    {{#if feature_action_label}}<a class="feature-intro-link" href="{{feature_action_url}}">{{feature_action_label}} <span aria-hidden="true">↗</span></a>{{/if}}
+    {{#if feature_download_label}}<a class="feature-intro-link" href="{{feature_download_url}}">{{feature_download_label}} <span aria-hidden="true">↗</span></a>{{/if}}
+  </div>
 </section>{{else}}<h1 class="visually-hidden">{{title}}</h1>{{/if}}
 <div class="feature-frame">
   <div class="stage stage--feature" aria-hidden="true"></div>

@@ -31,10 +31,11 @@ been verified. The public deployment still needs verification.
 
 ## Changes made and remaining editorial work
 
-- The featured page now identifies Almanac as a journal theme and explains
-  its reflections, prompts and archive. About explains who it is for. The
-  archive describes what each group helps the reader do and offers a way to
-  use its questions. These two refinements are in the follow-up preview.
+- The featured page identifies Almanac as a journal theme, explains its
+  reflections and prompts, and links directly to the theme download. About
+  explains who it is for. The archive describes what each group helps the
+  reader do and offers a way to use its questions. These homepage and archive
+  refinements are in the follow-up preview.
 - The dated entry adds an example for a change in energy. The planning and
   small-task entries address competing commitments and people waiting for a
   response. The evening reflection adds a non-work example; the desk entry adds
