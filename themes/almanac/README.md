@@ -39,7 +39,7 @@ the archive and both colour modes after deployment.
 | `_layouts/styles.css` | Design tokens (light, dark, Display P3) and components; no framework |
 | `_layouts/theme-init.js`, `main.js` | Applies a stored mode before first paint; the system, light and dark mode control |
 
-`content/` holds the sample: a featured entry, one dated page, six entry pages, the archive, an about page and a 404, in English. The sample does not rotate entries automatically; update the featured content and publication dates when you publish. There is no `assets/` directory: the sample loads its one photograph from cloudcdn.pro.
+`content/` holds the sample: a featured entry, one dated page, six entry pages, the archive, an about page and a 404, in English. The sample does not rotate entries automatically; update the featured content and publication dates when you publish. There is no `assets/` directory: the sample loads its photographs from cloudcdn.pro.
 
 ## Writing an entry
 
@@ -61,11 +61,12 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | --- | --- | --- |
 | `brand_name` | Wordmark in the top bar | yes |
 | `og_type` | Open Graph type (`website` or `article`) | yes |
-| `banner` | The page's photograph (absolute URL), shown in a separate frame; article pages omit the frame when it is absent | no |
+| `banner` | The page's photograph (absolute URL), shown in a separate frame; article and prose pages omit the frame when it is absent | no |
 | `social_image` | Open Graph, Twitter card and JSON-LD image (absolute URL) | no |
 | `img_origin` | The one extra origin the CSP allows for images | with `banner` or icons |
 | `icon_ico`, `touch_icon` | Favicon and apple-touch-icon (absolute URLs) | no |
 | `theme_color_light`, `theme_color_dark` | `theme-color` meta per colour scheme | yes |
+| `theme-color` | Colour used by the generator in the web app manifest | yes |
 | `copyright_year`, `copyright_holder` | Footer copyright line | yes |
 | `home_label` | The not-found page's link home | 404 only |
 | `feature_label`, `feature_intro`, `feature_description`, `feature_action_label`, `feature_action_url`, `feature_entry_label`, `feature_entry_url` | Optional homepage introduction and links | no |
@@ -79,7 +80,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 
 ## Accessibility
 
-Text never sits on the photograph: the top bar, the entry card and the footer are opaque, so every run of text has a flat, known ground and the contrast gates measure it. Photographs are decorative and separated from the reading column. The same image is used in light, dark and system appearances. Every link and control is at least 44 by 44 pixels.
+Text never sits on the photograph: the top bar, the reading area and the footer are opaque, so every run of text has a flat, known ground and the contrast gates measure it. Photographs are decorative and separated from the reading column. Each page uses the same image in light, dark and system appearances. Every link and control is at least 44 by 44 pixels.
 
 ## Known limits
 

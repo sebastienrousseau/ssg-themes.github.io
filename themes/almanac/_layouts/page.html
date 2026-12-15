@@ -1,6 +1,7 @@
 {{#extends "base"}}
 {{#block "main"}}
-<div class="sheet">
+<div class="sheet{{#if banner}} sheet--illustrated{{/if}}">
+  {{#if banner}}<div class="article-media" aria-hidden="true"></div>{{/if}}
   <article class="prose">
     {{!content}}
   </article>

@@ -394,6 +394,14 @@ main > * {
   margin-inline: auto;
 }
 
+.sheet--illustrated {
+  padding: clamp(1rem, 3.2vw, 3.5rem) clamp(1rem, 3.2vw, 3.5rem) clamp(4rem, 8vw, 7rem);
+}
+
+.sheet--illustrated .prose {
+  margin-top: clamp(3rem, 6vw, 6rem);
+}
+
 .prose h1 {
   margin: 0 0 clamp(1.5rem, 4vh, 2.5rem);
   padding-block-end: 0.35em;
@@ -472,6 +480,9 @@ main > * {
 
 .footer-inner {
   display: flex;
+  width: 100%;
+  max-width: calc(40rem * var(--almanac-phi) + 2 * var(--pad));
+  margin-inline: auto;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;

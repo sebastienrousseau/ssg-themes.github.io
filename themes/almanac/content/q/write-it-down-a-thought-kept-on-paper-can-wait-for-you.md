@@ -13,6 +13,7 @@ news_publication_date: "2026-01-15"
 og_type: "article"
 brand_name: "Almanac"
 img_origin: "https://cloudcdn.pro"
+theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
@@ -29,8 +30,8 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-3"
-social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
-banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q-1200.webp"
 ---
 
 > # Write it down. A thought kept on paper can wait for you.

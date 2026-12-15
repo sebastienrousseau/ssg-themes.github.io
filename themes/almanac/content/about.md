@@ -13,6 +13,7 @@ news_publication_date: "2026-01-12"
 og_type: "website"
 brand_name: "Almanac"
 img_origin: "https://cloudcdn.pro"
+theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
@@ -29,12 +30,13 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "about"
-social_image: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1200.webp"
 ---
 
 # About
 
-Almanac is a static site theme for short reflections, reading notes and daily journals. A spacious reading card puts each entry first. The archive groups related entries so readers can find them again.
+Almanac is a static site theme for short reflections, reading notes and daily journals. A spacious reading column gives each entry room to breathe. The archive groups related entries so readers can find them again.
 
 ## Make Almanac yours
 
