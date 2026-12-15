@@ -1,79 +1,94 @@
 # Almanac SEO content review
 
-Scope: the locally generated Almanac demonstration, reviewed on 14 December
-2026. Scores are editorial judgements, not Google scores or guarantees of
-rankings. Each pillar is rated from 1 to 5: search intent and completeness (I),
-originality and information gain (O), accuracy and freshness (A), readability
-and structure (R), and on-page SEO and user experience (U). The user experience
-scores are provisional until live-device and field performance data are available.
+Reviewed 15 December 2026 after the content and sitemap changes on
+`feat/v0.0.7`, including the homepage and archive refinements. Scope: the ten indexable pages in the locally built Almanac
+theme; the publicly deployed site was checked separately.
+Almanac is a theme demonstration, so the assessment considers both people
+looking for a reflection and people evaluating a theme. The 404 page is not
+scored as an indexable content page.
 
-| Page | I | O | A | R | U | Total |
-| --- | -: | -: | -: | -: | -: | -: |
-| Featured page | 4 | 3 | 4 | 5 | 4 | 20/25 |
-| About | 4 | 3 | 4 | 5 | 4 | 20/25 |
-| Archive | 4 | 3 | 4 | 5 | 4 | 20/25 |
-| Dated entry | 4 | 4 | 4 | 4 | 4 | 20/25 |
-| A clear plan for today | 4 | 4 | 4 | 4 | 4 | 20/25 |
-| Begin with a small task | 4 | 4 | 4 | 4 | 4 | 20/25 |
-| Notice one good thing | 4 | 4 | 4 | 4 | 4 | 20/25 |
-| Make tomorrow easier | 4 | 4 | 4 | 4 | 4 | 20/25 |
-| Daily practice | 4 | 4 | 4 | 4 | 4 | 20/25 |
-| Write down the thought | 4 | 4 | 4 | 4 | 4 | 20/25 |
+These scores are editorial judgements, not Google scores, evidence of rankings,
+or guarantees of traffic. Each pillar is scored from 1 to 5: intent and
+completeness (I), originality and information gain (O), accuracy and freshness
+(A), readability and structure (R), and on-page SEO and UX (U). A 5 requires
+strong evidence for the page's purpose, not a target word count. The UX score
+is provisional: field performance, indexing and visitor behaviour have not
+been verified. The public deployment still needs verification.
 
-The 404 page is excluded because it is not an indexable content page.
+| Page | I | O | A | R | U | Total | H&U /100 |
+| --- | -: | -: | -: | -: | -: | -: | -: |
+| [Featured](/almanac/) | 5 | 3 | 4 | 5 | 4 | 21 | 77 |
+| [About](/almanac/about/) | 5 | 4 | 5 | 5 | 4 | 23 | 85 |
+| [Archive](/almanac/archive/) | 5 | 3 | 4 | 5 | 4 | 21 | 72 |
+| [When plans change](/almanac/2026-01-12/) | 4 | 4 | 4 | 5 | 4 | 21 | 78 |
+| [Make a clear plan](/almanac/q/a-clear-plan-for-one-day-beats-a-vague-plan-for-a-year/) | 5 | 4 | 4 | 5 | 4 | 22 | 81 |
+| [Begin with a small task](/almanac/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/) | 5 | 4 | 4 | 5 | 4 | 22 | 83 |
+| [Notice one good thing](/almanac/q/end-the-day-by-naming-one-thing-that-went-well-however-small/) | 5 | 3 | 5 | 5 | 4 | 22 | 80 |
+| [Make tomorrow easier](/almanac/q/leave-the-desk-tidy-for-the-person-you-will-be-tomorrow/) | 5 | 3 | 5 | 5 | 4 | 22 | 75 |
+| [Daily practice](/almanac/q/ten-quiet-minutes-every-day-will-outlast-one-loud-hour-every/) | 5 | 3 | 4 | 5 | 4 | 21 | 78 |
+| [Write down the thought](/almanac/q/write-it-down-a-thought-kept-on-paper-can-wait-for-you/) | 5 | 4 | 5 | 5 | 4 | 23 | 84 |
 
-## Evidence and remaining work
+## Changes made and remaining editorial work
 
-- All ten generated content pages have distinct titles, descriptions, one H1,
-  and a canonical URL. The internal links and homepage collection fragments
-  checked against the local output resolve.
-- The homepage title and description describe the sample publication; the
-  About page explains that it is a theme demonstration. A production publisher
-  should still adapt the copy and canonical domain for its own audience.
-- The archive now explains its groupings, and reflections link to related entries.
-  The reflections include original exercises, specific examples and questions, but they remain
-  short sample entries rather than first-hand research or comprehensive guides.
-  The dated page now has a distinct subject; the featured page links to its full
-  reflection. A production publisher should still assess indexing and canonical
-  URLs against their own content and audience.
-- The installation instructions were tested from the theme archive with ssg
-  0.0.77 on Linux. Other platforms and production hosting remain unverified.
-- The local homepage passed responsive, semantic, axe, painted-contrast,
-  reflow, focus and composition checks. These tests do not prove universal
-  accessibility or field performance. The gradient check measured no text
-  over a gradient or photograph; text is placed on opaque surfaces.
-- The live site, Search Console, Bing, Ahrefs, engagement and Core Web Vitals
-  were not available for this local review.
+- The featured page identifies Almanac as a journal theme, explains its
+  reflections and prompts, and links directly to the theme download. About
+  explains who it is for. The archive describes what each group helps the
+  reader do and offers a way to use its questions.
+- The dated entry adds an example for a change in energy. The planning and
+  small-task entries address competing commitments and people waiting for a
+  response. The evening reflection adds a non-work example; the desk entry adds
+  a digital handover.
+- The daily-practice headline no longer presents an unsupported comparison as
+  fact, and its text shows how to adapt when a routine is interrupted. The
+  thought-capture page adds privacy and review guidance.
+- The examples are editorial prompts. They do not establish first-hand
+  research, demonstrate measured outcomes, or guarantee search performance.
+  Editorial scores reflect the revised pages and remain provisional. None is
+  asserted to be 25/25. Avoid adding filler merely to raise a checker score.
 
-## H&U checker results
+## Technical and live findings
 
-On 14 December 2026, the H&U checker was run on the local demo's main text.
-Headings and lists were represented as Markdown; navigation and footer were
-excluded. No target keyword was supplied, so these are content checks rather
-than keyword-specific SEO scores. This semantic-text run supersedes an earlier
-run that did not preserve list markers.
+- The local build has ten unique titles and descriptions, one H1 per content
+  page, absolute canonicals, and no missing `alt` attribute on HTML images.
+  Banner photographs are decorative CSS backgrounds, so they do not have alt
+  text. The internal links and fragments checked in the local build resolve.
+- The sitemap step now derives the ten URLs from indexable canonical pages and
+  omits `lastmod` because the generator can produce empty or misassociated
+  dates. The gallery build and a fresh build from the downloaded theme both
+  produced ten URLs and no unverified dates. The standalone README includes the
+  required sitemap step. Reliable significant-change dates can be added later.
+- At the time of this review, the public Almanac sitemap contained an empty
+  `urlset`, and the public pages still showed the older Your Almanac content.
+  The newer main-branch deployment was in progress. Recheck the live pages and
+  sitemap after the [deployment run](https://github.com/sebastienrousseau/ssg-themes.github.io/actions/runs/49616678971)
+  finishes. An empty sitemap does not by itself prove pages are unindexed.
+- Previous local browser checks exercised 11 pages at five viewport widths in
+  light and dark modes and verified the ten search destinations. This is not
+  field data, universal accessibility conformance, or a ranking measurement.
+- Search Console, Bing Webmaster Tools, Ahrefs and analytics data were not
+  available in this review. Clicks, impressions, query intent, indexing,
+  conversions, engagement and field Core Web Vitals remain unverified.
 
-| Page | H&U score |
-| --- | ---: |
-| Featured page | 80/100 |
-| About | 84/100 |
-| Archive | 73/100 |
-| Dated entry | 78/100 |
-| A clear plan for today | 75/100 |
-| Begin with a small task | 82/100 |
-| Notice one good thing | 79/100 |
-| Make tomorrow easier | 77/100 |
-| Daily practice | 81/100 |
-| Write down the thought | 79/100 |
+## H&U method and limitations
 
-The checker rewards headings and readability but assigns low depth scores to
-these short pages. Its heuristic counts archive navigation labels in its text
-analysis, so the archive score should be interpreted with the page's navigation
-purpose in mind. A tool score is not a ranking prediction or proof of accuracy.
-The scores do not replace the five-pillar editorial review above.
+On 15 December 2026, the [H&U Content Quality Checker](https://hnusolutions.com/content-quality-checker/)
+was run against the locally rendered main content of each page. Headings and
+list items were represented as Markdown. Navigation and footer were excluded,
+and no target keyword was provided. After the revisions the checker reported 72 to 85 out of 100. The homepage
+and archive were rechecked after their latest changes; the other page results
+are from the preceding local build.
+Its text heuristics count short archive navigation labels as sentence fragments
+and reward length, so its depth and sentence scores should not be mistaken for
+search rankings or an instruction to add filler. The five-pillar scores above
+are independent editorial judgements.
 
-For the editorial benchmark, Google recommends original, helpful content that
-satisfies a reader's purpose: [Google Search Central](https://developers.google.com/search/docs/fundamentals/creating-helpful-content).
-A sampled comparison is [The Finger Bowl's daily reflection journal](https://thefingerbowl.com/tools/daily-journal),
-which offers prompts and an interactive journal; it is a different product,
-not evidence of Almanac's ranking.
+The sampled comparison [The Finger Bowl's daily reflection journal](https://thefingerbowl.com/tools/daily-journal)
+provides four prompts and a private interactive journal. It shows an additional
+way to satisfy reflection intent; its product differs from this static theme,
+and this review does not establish either site's search ranking.
+
+Google recommends [people-first content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content)
+and explicitly says it has no preferred word count. Google also recommends
+[descriptive page titles](https://developers.google.com/search/docs/appearance/title-link),
+[useful descriptions](https://developers.google.com/search/docs/appearance/snippet),
+and [accurate sitemap modification dates](https://developers.google.com/search/docs/crawling-indexing/sitemaps/build-sitemap).

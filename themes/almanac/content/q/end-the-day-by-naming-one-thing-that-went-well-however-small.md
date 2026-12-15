@@ -50,7 +50,7 @@ Some days the useful detail will be very small. You can acknowledge what was dif
 2. Describe one detail: who was there, what changed or what you noticed.
 3. If it helps, write down something you might repeat.
 
-A useful note could be as simple as “I asked for help before the meeting, and the explanation saved me time.”
+A useful note could be as simple as “I asked for help before the meeting, and the explanation saved me time.” Away from work, it might be “I noticed the light on the walk home and took a slower route.”
 
 ## A question to keep
 

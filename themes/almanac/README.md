@@ -17,6 +17,7 @@ and place it in an empty working directory as `almanac.zip`:
 mkdir -p themes
 unzip almanac.zip -d themes
 ssg build -f themes/almanac/ssg.toml
+python3 themes/almanac/sitemap.py public/almanac/sitemap.xml
 python3 -m http.server 8000 --directory public/almanac
 ```
 
@@ -25,7 +26,9 @@ not found, install the generator and check your PATH. Set `base_url` in
 `themes/almanac/ssg.toml` to your production HTTPS address before publishing,
 then rebuild and upload the contents of `public/almanac/` to your host. Root
 links assume the site is hosted at the domain root. Test navigation, search,
-the archive and both colour modes after deployment.
+the archive and both colour modes after deployment. The sitemap step lists the built pages using their canonical URLs and omits
+unverified modification dates from ssg 0.0.77. Add dates only when you can
+supply the actual date of each page’s significant changes.
 
 ## Layouts
 
@@ -69,7 +72,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `theme-color` | Colour used by the generator in the web app manifest | yes |
 | `copyright_year`, `copyright_holder` | Footer copyright line | yes |
 | `home_label` | The not-found page's link home | 404 only |
-| `feature_label`, `feature_intro`, `feature_description`, `feature_action_label`, `feature_action_url`, `feature_entry_label`, `feature_entry_url` | Optional homepage introduction and links | no |
+| `feature_label`, `feature_intro`, `feature_description`, `feature_action_label`, `feature_action_url`, `feature_download_label`, `feature_download_url`, `feature_entry_label`, `feature_entry_url` | Optional homepage introduction and links | no |
 | `collection_label`, `collection_title`, `collection_description`, `collection_1_title` ... `collection_3_url` | Optional homepage collection cards | no |
 | `nav_1_label` ... `nav_3_label`, `nav_N_url` | Top bar links | no |
 | `foot_1_label` ... `foot_3_label`, `foot_N_url` | Footer links | no |

@@ -42,7 +42,7 @@ banner: "https://cloudcdn.pro/stocks/images/federico-respini-sYffw0LNr7s-1200.we
 
 A useful plan names an outcome and leaves room for the unexpected. Choose one thing that would make today feel purposeful. Then name the next action in words you can carry out. “Send the draft” is easier to start than “move the project forward.”
 
-Give that action a place in your calendar, alongside the commitments already there. If the day changes, make the plan smaller instead of treating it as a failure.
+Give that action a place in your calendar, alongside the commitments already there. If two priorities compete, first check which has a real deadline or affects someone waiting. Choose the next action for that one, and tell the other person when you can return to theirs. If the day changes, make the plan smaller instead of treating it as a failure.
 
 ## Try a three-line plan
 

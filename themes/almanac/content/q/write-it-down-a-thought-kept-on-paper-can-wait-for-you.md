@@ -42,7 +42,7 @@ banner: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q-1200.w
 
 Capture an idea where you will know to find it. Use a notebook, a note on your phone or a list on your desk. A sentence is enough. Add a date or a next action when that context will help later.
 
-You do not have to act on every thought you save. Later, review the list. Keep what is useful and let the rest go.
+You do not have to act on every thought you save. Choose a private place for sensitive details, and leave out information you do not need to keep. Set a regular moment to review the list: keep what is useful, turn a timely item into a next action, and let the rest go.
 
 ## Try a simple capture list
 
