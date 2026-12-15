@@ -36,33 +36,35 @@ social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-C4HO6MzEWrU-1
 
 # Archive
 
-Explore six short reflections by topic, plus a dated journal entry. Select an entry to read the full page.
+Explore six short reflections for different moments in the day, plus a dated journal entry. Each one pairs a practical exercise with a question you can answer in your own time.
 
 ## Find a starting point
 
-Choose Morning when you need a starting point, Practice when you want to return to a habit, or Evening when you are ready to pause. Each reflection offers a concrete example, a short exercise and a question to keep. The dated journal entry shows how the same format can hold a longer moment in time.
+Choose Morning when you need a starting point, Practice when you want to return to a habit, or Evening when you are ready to pause. Read in any order. If one question feels useful, write down an answer and return to it when you need it.
 
 ## Morning
 
-Begin with a clear intention and a first step that fits the time you have.
+When the day feels crowded, choose a first action or make a small plan. The first reflection offers a ten-minute start; the second helps you choose a priority among existing commitments.
 
 - [Begin with a small task](/q/begin-with-the-smallest-useful-task-momentum-is-easier-to-keep/)
 - [Make a clear plan for today](/q/a-clear-plan-for-one-day-beats-a-vague-plan-for-a-year/)
 
 ## Practice
 
-Return to small habits and keep useful thoughts somewhere you can find them.
+Choose a practice that fits an ordinary day, or give an idea a safe place to wait. These reflections offer ways to return after an interruption and review a simple capture list.
 
 - [Make space for daily practice](/q/ten-quiet-minutes-every-day-will-outlast-one-loud-hour-every/)
 - [Write down the thought](/q/write-it-down-a-thought-kept-on-paper-can-wait-for-you/)
 
 ## Evening
 
-Notice what helped today and make a little room for tomorrow.
+End the day by noticing one helpful detail or leaving a gentle handover for your next session. Neither exercise asks you to tidy everything or feel positive about a difficult day.
 
 - [Notice one good thing today](/q/end-the-day-by-naming-one-thing-that-went-well-however-small/)
 - [Make tomorrow easier](/q/leave-the-desk-tidy-for-the-person-you-will-be-tomorrow/)
 
 ## From the journal
+
+See how the same format can hold a dated entry about adapting when plans change.
 
 - [When plans change: a dated reflection](/2026-01-12/)
