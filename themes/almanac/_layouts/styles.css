@@ -101,6 +101,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -161,6 +162,9 @@ a:hover {
 
 .header-inner {
   display: flex;
+  width: 100%;
+  max-width: calc(40rem * var(--almanac-phi) + 2 * var(--pad));
+  margin-inline: auto;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
