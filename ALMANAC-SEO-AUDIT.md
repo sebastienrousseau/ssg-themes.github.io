@@ -1,8 +1,7 @@
 # Almanac SEO content review
 
 Reviewed 15 December 2026 after the content and sitemap changes on
-`feat/v0.0.7`, with additional homepage and archive copy prepared in the
-follow-up preview. Scope: the ten indexable pages in the locally built Almanac
+`feat/v0.0.7`, including the homepage and archive refinements. Scope: the ten indexable pages in the locally built Almanac
 theme; the publicly deployed site was checked separately.
 Almanac is a theme demonstration, so the assessment considers both people
 looking for a reflection and people evaluating a theme. The 404 page is not
@@ -34,8 +33,7 @@ been verified. The public deployment still needs verification.
 - The featured page identifies Almanac as a journal theme, explains its
   reflections and prompts, and links directly to the theme download. About
   explains who it is for. The archive describes what each group helps the
-  reader do and offers a way to use its questions. These homepage and archive
-  refinements are in the follow-up preview.
+  reader do and offers a way to use its questions.
 - The dated entry adds an example for a change in energy. The planning and
   small-task entries address competing commitments and people waiting for a
   response. The evening reflection adds a non-work example; the desk entry adds
@@ -77,8 +75,8 @@ On 15 December 2026, the [H&U Content Quality Checker](https://hnusolutions.com/
 was run against the locally rendered main content of each page. Headings and
 list items were represented as Markdown. Navigation and footer were excluded,
 and no target keyword was provided. After the revisions the checker reported 72 to 85 out of 100. The homepage
-and archive were rechecked against the follow-up preview; the other page
-results are from the preceding local build.
+and archive were rechecked after their latest changes; the other page results
+are from the preceding local build.
 Its text heuristics count short archive navigation labels as sentence fragments
 and reward length, so its depth and sentence scores should not be mistaken for
 search rankings or an instruction to add filler. The five-pillar scores above
