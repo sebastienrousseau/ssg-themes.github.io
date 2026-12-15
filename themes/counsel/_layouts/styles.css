@@ -275,7 +275,6 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     border-radius: var(--radius-sm);
     font-weight: 600;
     box-shadow: var(--shadow-md);
-    transition: transform .25s var(--ease-out);
   }
   .skip-link:focus { transform: translateY(0); text-decoration: none; }
 
