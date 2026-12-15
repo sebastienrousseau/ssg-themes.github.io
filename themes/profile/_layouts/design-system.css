@@ -50,6 +50,11 @@
   --track-micro: 0.08em;
 }
 
+/* Skeletonic's unlayered tokens use light-dark(). Match their cascade
+   so the selected mode controls the canvas even against the OS preference. */
+:root[data-theme="light"] { color-scheme: light; }
+:root[data-theme="dark"] { color-scheme: dark; }
+
 /* Large and ultra-wide screens keep growing gently instead of freezing at
    the 1440px values (1440 -> 2560px viewport). */
 @media (min-width: 1920px) {

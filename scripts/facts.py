@@ -19,6 +19,7 @@ import pathlib
 import re
 import subprocess
 import sys
+from html import escape
 
 
 def run(script: str) -> str:
@@ -27,6 +28,56 @@ def run(script: str) -> str:
         capture_output=True, text=True, check=False,
     )
     return out.stdout + out.stderr
+
+
+
+def stamp_filter_counts(html: str) -> str:
+    """Stamp live tile category counts onto .sc-filter-chip buttons before first paint."""
+    categories = [
+        m.strip()
+        for m in re.findall(
+            r'<article\b[^>]*\btile-wrapper\b[\s\S]*?<p\b[^>]*\beyebrow\b[^>]*>([^<]+)</p>',
+            html,
+        )
+    ]
+    if not categories:
+        return html
+
+    def replace_chip(match: re.Match[str]) -> str:
+        open_tag, filt, label_text, close_tag = match.groups()
+        total = len(categories) if filt == "all" else sum(1 for c in categories if c == filt)
+        base = re.sub(r"\s*\(\d+\)$", "", label_text.strip())
+        return f"{open_tag}{base} ({total}){close_tag}"
+
+    return re.sub(
+        r'(<button\b[^>]*\bclass="[^"]*\bsc-filter-chip\b[^"]*"[^>]*\bdata-filter="([^"]+)"[^>]*>)([^<]*)(</button>)',
+        replace_chip,
+        html,
+    )
+
+
+def scorecards(root: pathlib.Path, require_complete: bool) -> str:
+    rows = []
+    for theme in sorted((root / "themes").glob("*/theme.toml")):
+        slug = theme.parent.name
+        report = root / "public" / slug / "quality-gate-report.json"
+        if not report.exists() and not require_complete:
+            continue
+        result = json.loads(report.read_text(encoding="utf-8"))
+        passed = result["passed_pillars"]
+        total = result["total_pillars"]
+        if require_complete and (passed != 10 or total != 10 or result["total_issues"]):
+            failed = [name for name, pillar in result["pillars"].items() if not pillar["pass"]]
+            raise ValueError(f"{slug}: {passed}/{total} quality checks passed. " + ", ".join(failed))
+        manifest = json.loads((theme.parent / "theme.json").read_text(encoding="utf-8"))
+        name = escape(manifest.get("display_name") or manifest["title"])
+        rows.append(
+            f'<tr><th scope="row"><a href="/{slug}/">{name}</a></th>'
+            f'<td>{passed}/{total}</td><td>{result["pages_scanned"]}</td>'
+            f'<td><a href="/{slug}/quality-gate-report.json">View {name} report</a></td></tr>'
+        )
+    print(f"scorecards: {len(rows)} theme reports verified")
+    return "".join(rows)
 
 
 def main() -> int:
@@ -70,6 +121,20 @@ def main() -> int:
             html,
         )
 
+    try:
+        rows = scorecards(root, sys.argv[1:] == ["all"])
+    except (OSError, ValueError) as exc:
+        print(f"scorecards: {exc}", file=sys.stderr)
+        return 1
+    html, marker = re.subn(
+        r'<tbody data-scorecards(?:="")?>.*?</tbody>',
+        lambda _: f'<tbody data-scorecards>{rows}</tbody>',
+        html, flags=re.DOTALL,
+    )
+    if marker != 1:
+        print("scorecards: catalogue table not found", file=sys.stderr)
+        return 1
+
     # An unfilled placeholder means a gate changed its wording and this stopped
     # reading it. Better to fail than to publish a dash under a promise.
     left = re.findall(r'<b data-fact="([a-z]+)">\s*(?:—|-)?\s*</b>', html)
@@ -77,7 +142,11 @@ def main() -> int:
         print(f"facts: no value for {', '.join(left)}", file=sys.stderr)
         return 1
 
+    html = stamp_filter_counts(html)
     page.write_text(html, encoding="utf-8")
+    fr_page = root / "public" / "fr" / "index.html"
+    if fr_page.is_file():
+        fr_page.write_text(stamp_filter_counts(fr_page.read_text(encoding="utf-8")), encoding="utf-8")
     print("facts: " + ", ".join(f"{k}={v}" for k, v in sorted(facts.items())))
     return 0
 

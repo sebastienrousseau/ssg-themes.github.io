@@ -2974,3 +2974,37 @@ pre.highlight .section {
     text-align: center;
   }
 }
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.026em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}
+
+.support-search {
+  display: grid;
+  justify-items: start;
+  gap: var(--space-2xs);
+}
+.support-search input {
+  inline-size: min(100%, 22rem);
+  min-block-size: 44px;
+}
+.support-search .btn,
+.footer-legal .made-with-ssg {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+}

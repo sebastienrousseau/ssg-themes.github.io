@@ -1,7 +1,7 @@
 {
   "name": "settlement",
   "display_name": "Settlement",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "license": "MIT",
   "category": "Developer Tools",
   "description": "Multilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout.",
@@ -21,5 +21,7 @@
     "code-copy",
     "on-page-contents",
     "print-stylesheet"
-  ]
+  ],
+  "use_case": "Clearing-file validation website",
+  "catalogue_description": "Explain which file formats can be checked before submission, with sample outcomes and context for operations teams."
 }

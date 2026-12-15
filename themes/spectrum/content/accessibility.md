@@ -2,7 +2,7 @@
 name: "Spectrum"
 short_name: "Spectrum"
 title: "Accessibility | Spectrum"
-description: "The accessibility target of this site and how to report a barrier."
+description: "Spectrum · The accessibility target of this site and how to report a barrier."
 keywords: "accessibility statement, wcag"
 author: "SSG Theme Suite"
 date: "2026-12-08"

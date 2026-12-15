@@ -5,7 +5,7 @@
   "category": "Developer Tools",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Bank-statement parser theme on the PRISM design: mega-menu navigation, a product home page and long-form content pages.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/statement/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Bank statement processing website",
+  "catalogue_description": "Explain statement parsing, filters and reversal workflows through practical examples for finance operations and integration teams."
 }

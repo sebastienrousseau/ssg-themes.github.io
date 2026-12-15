@@ -7,7 +7,83 @@ All notable changes to this project are recorded here. The format follows
 step by 0.0.1 per release. The full notes for each release live in
 [`releases/`](releases/).
 
-## [0.0.5] - Unreleased
+## [0.0.6] - Unreleased
+
+### Changed
+
+- Align Avela’s light and dark interface colours with its logo and remove
+  the unrelated decorative mark from the introduction.
+
+- Refine Avela’s proportional spacing and align its artwork and terminal
+  accents with the blue and violet mark.
+
+- Clarify Avela’s sample content and improve page-specific search titles.
+
+- Give the AI assistant demo the Avela name and a distinct mark.
+
+- Replace generic demo navigation names with descriptive theme identities.
+
+- Align the Assistant terminal and footer with the landing-page grid.
+
+- Give Assistant and Waveform clearer introductions and balanced
+  typography for their distinct documentation purposes.
+
+- Retire the duplicate Velocity starter and redirect its demo to Kaishi.
+
+- Make Profile follow an explicit light or dark choice, and give the
+  scorecard and Syntax support controls accessible target sizes.
+
+- Give Fleet an editorial repository workspace, Entropy a centered
+  comparison of seeded sequences, and Enclave a dark ML-KEM product stage.
+
+- Refine headline rhythm across all 59 themes, add CloudCDN photography
+  to selected demos, and recapture the complete preview set.
+- Show each theme's SSG scorecard in the catalogue and require all ten
+  checks to pass on every theme before a full build can publish.
+
+- Share an audited Skeletonic Core across all themes, and use its spacing
+  ratio and drawn system, light and dark icons in the shared theme chrome.
+- Give every theme a distinct use case and search listing, replace shared
+  demo layouts and articles, and refresh previews for the revised themes.
+- Verify each sitemap URL against its published canonical URL and rebase
+  sample permalinks for the public catalogue.
+- Keep the independent masthead styles of nine existing site themes and make
+  Voxt code samples wrap within the reading column.
+
+### Added
+
+- Enclave: the layouts now match the kyberlib.com site. The home page
+  reads as a product page with optional highlights, how-it-works,
+  why-now, pillars and research sections; `for-banks.html` and
+  `why.html` are new optional layouts; and Security, Benchmarks, FAQ
+  and For banks can each open a menu panel. Every new section and panel
+  renders only when its front matter keys are set, so a site without
+  them keeps the previous plain links. The keys are listed in
+  `themes/enclave/README.md`.
+
+### Fixed
+
+- Enclave: the menu collapses into the drawer below 75rem instead of
+  64rem, so the French menu no longer overflows at 1,024px, and the
+  contact fields and home page detail stack no longer overflow at
+  320px.
+
+- Scaffold: the stylesheet passes Stylelint's standard rules, which
+  Codacy reports on every site built from the theme. Rules with several
+  declarations on one line are written one per line, blank lines and
+  colour and media notation follow the standard, and nine rules move so
+  no selector follows a more specific one for the same element. The
+  font stack names `system-ui` in place of `BlinkMacSystemFont`, its
+  older alias in Chrome; Firefox, which ignored the alias, now uses the
+  system font too. Computed styles in Chrome match the previous build
+  on all 14 pages at 400 and 1280 px in light, dark and forced modes,
+  hover states included.
+- Scaffold: `main.js` loads as a module (`type="module"`), which is
+  deferred and strict by definition, so it no longer carries a
+  `'use strict'` that Biome reports as redundant. The colour toggle,
+  navigation drawer and search button behave as before on every page.
+
+## [0.0.5] - 2026-12-12
 
 Everything since 0.0.4. Iterations numbered 0.0.5 to 0.0.13 were
 merged into `main` but never tagged, so they ship together here. See
@@ -421,6 +497,7 @@ See [releases/v0.0.2.md](releases/v0.0.2.md).
 
 See [releases/v0.0.1.md](releases/v0.0.1.md).
 
+[0.0.6]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.5...feat/v0.0.6
 [0.0.5]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.4...v0.0.5
 [0.0.4]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.3...v0.0.4
 [0.0.3]: https://github.com/sebastienrousseau/ssg-themes.github.io/compare/v0.0.2...v0.0.3

@@ -1,5 +1,5 @@
 ---
-title: "Privacy"
+title: "Privacy | Remit"
 description: "Sample privacy notice for a site built with the Remit theme."
 layout: "page"
 date: "2026-01-15T08:00:00+00:00"

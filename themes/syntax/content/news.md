@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "News: releases and notes from Your library"
+title: "News: releases and notes from Syntax"
 description: "Release notes for Your library, newest first, with what changed and why."
 keywords: "parser library, playground, documentation"
 author: "Your name"

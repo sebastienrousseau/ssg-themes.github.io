@@ -3,7 +3,7 @@
 # impossible to run locally while CI passed. Override with `make PYTHON=...`.
 PYTHON ?= python3
 
-.PHONY: help check-chrome check-aaa check-pa11y check-lighthouse check-audit check-responsive check-links check-schema check-cloudcdn check-wordlist build build-apex build-atlas build-kinetic build-lucid build-quill build-stablo build-velocity build-voxt check check-contrast check-weight check-structure clean preview
+.PHONY: help check-chrome check-aaa check-pa11y check-lighthouse check-audit check-responsive check-links check-schema check-cloudcdn check-wordlist build build-apex build-atlas build-kinetic build-lucid build-quill build-stablo build-voxt check check-contrast check-weight check-structure clean preview
 
 help:
 	@echo "SSG theme showcase"
@@ -30,7 +30,7 @@ help:
 	@echo "  make build-signal     Build the Signal theme"
 	@echo "  make build-stablo     Build the Stablo theme"
 	@echo "  make build-steward    Build the Steward theme"
-	@echo "  make build-velocity   Build the Velocity theme"
+	@echo "  make   Build the Velocity theme"
 	@echo "  make build-visage     Build the Visage theme"
 	@echo "  make build-vista      Build the Vista theme"
 	@echo "  make build-profile    Build the Profile theme"
@@ -59,7 +59,7 @@ help:
 	@echo "  make build-document   Build the Document theme"
 	@echo "  make build-keyless    Build the Keyless theme"
 	@echo "  make build-arena      Build the Arena theme"
-	@echo "  make build-assistant  Build the Assistant theme"
+	@echo "  make build-avela  Build the Assistant theme"
 	@echo "  make build-workspace  Build the Workspace theme"
 	@echo "  make build-waveform   Build the Waveform theme"
 	@echo "  make build-handbook   Build the Handbook theme"
@@ -137,16 +137,13 @@ build-signal:
 build-steward:
 	@bash scripts/build.sh steward
 
-build-velocity:
-	@bash scripts/build.sh velocity
-
 build-visage:
 	@bash scripts/build.sh visage
 
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-assistant build-settlement build-workspace build-waveform build-handbook build-manual build-counsel build-lapis
+.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-avela build-settlement build-workspace build-waveform build-handbook build-manual build-counsel build-lapis
 
 build-vista:
 	@bash scripts/build.sh vista
@@ -229,8 +226,8 @@ build-keyless:
 build-arena:
 	@bash scripts/build.sh arena
 
-build-assistant:
-	@bash scripts/build.sh assistant
+build-avela:
+	@bash scripts/build.sh avela
 
 build-workspace:
 	@bash scripts/build.sh workspace

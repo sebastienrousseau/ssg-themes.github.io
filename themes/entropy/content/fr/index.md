@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Your library : des nombres aléatoires pour Rust"
-description: "Your library est un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+name: "Entropy"
+short_name: "Entropy"
+title: "Entropy : des nombres aléatoires pour Rust"
+description: "Entropy est un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
 keywords: "générateur de nombres aléatoires, rng, rust, lois de probabilité, quasi aléatoire"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -12,10 +12,17 @@ language: "fr-FR"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Bibliothèque de nombres aléatoires libre"
-headline: "Les nombres aléatoires dont un programme a besoin, dans une seule bibliothèque"
-lead: "Your library offre un générateur par défaut rapide, des suites reproductibles quand il le faut, et un moteur sûr pour les secrets."
-brand_name: "Your library"
+hero_locale: "/fr/"
+hero_start: "Démarrer avec Rust"
+hero_more: "Comparer les générateurs"
+demo_caption: "Une graine. Deux suites identiques."
+demo_note: "Illustration d’une suite reproductible."
+demo_first: "Première suite"
+demo_second: "Deuxième suite"
+eyebrow: "Nombres aléatoires pour Rust"
+headline: "Le hasard, à dessein."
+lead: "Utilisez un générateur rapide par défaut. Fixez la graine pour reproduire un résultat. Choisissez un générateur cryptographique pour les secrets."
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +37,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Entropy est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "Un défaut rapide"
@@ -122,7 +129,7 @@ highlight_3_link: "Quand en avoir besoin"
 highlight_3_text: "Un générateur cryptographiquement sûr pour les jetons, les clés et tout ce qu'un attaquant voudrait prédire."
 install_heading: "Des nombres aléatoires en quelques lignes de Rust"
 install_lead: "Ajoutez la bibliothèque, créez un générateur et tirez."
-install_label: "Ajouter Your library"
+install_label: "Ajouter Entropy"
 install_1: "cargo add your-library"
 install_2: "cargo install your-library"
 code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::Random;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() \u007b\n    <span class\u003d\"syn-comment\">// The default generator, seeded by the operating system</span>\n    <span class\u003d\"syn-keyword\">let mut</span> rng \u003d Random::<span class\u003d\"syn-function\">new</span>();\n\n    <span class\u003d\"syn-keyword\">let</span> roll \u003d rng.<span class\u003d\"syn-function\">int</span>(<span class\u003d\"syn-number\">1</span>, <span class\u003d\"syn-number\">6</span>);  <span class\u003d\"syn-comment\">// i32 in [1, 6]</span>\n    <span class\u003d\"syn-keyword\">let</span> x \u003d rng.<span class\u003d\"syn-function\">double</span>();      <span class\u003d\"syn-comment\">// f64 in [0, 1)</span>\n    <span class\u003d\"syn-keyword\">let</span> pick \u003d rng.<span class\u003d\"syn-function\">choose</span>(&amp;[<span class\u003d\"syn-string\">\"a\"</span>, <span class\u003d\"syn-string\">\"b\"</span>, <span class\u003d\"syn-string\">\"c\"</span>]);\n    <span class\u003d\"syn-function\">println!</span>(<span class\u003d\"syn-string\">\"\u007broll\u007d \u007bx\u007d \u007bpick:?\u007d\"</span>);\n\u007d"
@@ -148,7 +155,7 @@ stat_3_label: "Suites quasi aléatoires"
 stat_3_value: "3"
 stat_4_label: "Options de compilation"
 stat_4_value: "7"
-stream_label: "Options de compilation de Your library"
+stream_label: "Options de compilation de Entropy"
 stream_1: "std (par défaut)"
 stream_2: "alloc"
 stream_3: "serde"
@@ -157,9 +164,9 @@ stream_5: "pcg"
 stream_6: "crypto"
 stream_7: "quasirandom"
 ---
-## Qu'est-ce que Your library ?
+## Qu'est-ce que Entropy ?
 
-Your library est une bibliothèque libre de nombres aléatoires pour Rust. Un
+Entropy est une bibliothèque libre de nombres aléatoires pour Rust. Un
 seul type `Random` couvre les besoins courants : entiers dans un intervalle,
 flottants, mélanges, choix et tirages selon les lois usuelles.
 
@@ -177,5 +184,5 @@ embarquées et WebAssembly.
 
 ## Qui la développe ?
 
-Your library est écrite par les mainteneurs d'Example Co et ses
+Entropy est écrite par les mainteneurs d'Example Co et ses
 contributeurs. Pour en savoir plus, consultez la [page à propos](/fr/about/).

@@ -1,8 +1,8 @@
 ---
 name: "Noir"
 short_name: "NO"
-title: "Noir — monochrome streetwear commerce theme for SSG"
-description: "A high-contrast streetwear theme with a sculptural product silhouette, hard editorial rules and accessible catalogue storytelling."
+title: "Noir | Outdoor apparel storefront template for SSG"
+description: "Present technical clothing with editorial photography, seasonal collections and product copy focused on weather and everyday use."
 keywords: "streetwear theme, fashion ecommerce, monochrome shop, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

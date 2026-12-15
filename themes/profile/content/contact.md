@@ -3,7 +3,7 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Contact"
+title: "Contact | Profile"
 name: "Contact"
 subtitle: "Questions, invitations and feedback are welcome."
 description: "The contact layout: a short promise rail, a form and a list of other ways to get in touch."

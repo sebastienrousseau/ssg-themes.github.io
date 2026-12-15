@@ -5,7 +5,7 @@
   "category": "Developer Tools",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Security-service theme on the PRISM design: mega-menu navigation, a product home page, white papers, comparison tables and SDK pages.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/vault/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Cryptography toolkit website",
+  "catalogue_description": "Present a self-hosted cryptography toolkit, with command and API examples that show how to start integrating it."
 }

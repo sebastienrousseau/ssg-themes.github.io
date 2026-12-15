@@ -1,24 +1,25 @@
 ---
-name: "Your Almanac"
+name: "Almanac"
 short_name: "Almanac"
 keywords: "daily entries, almanac, archive, one a day"
-author: "Your Almanac"
+author: "Almanac"
 language: "en-GB"
 schema: "page"
-title: "Write it down. A thought kept on paper can… | Your Almanac"
-description: "Write it down. A thought kept on paper can wait for you."
+title: "Write Down the Thought | Almanac"
+description: "A sample Almanac reflection on writing a thought down so it can wait until you are ready to return to it."
 layout: "quote"
 date: "2026-01-15"
 news_publication_date: "2026-01-15"
 og_type: "article"
-brand_name: "Your Almanac"
+brand_name: "Almanac"
 img_origin: "https://cloudcdn.pro"
+theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Your Almanac"
-home_label: "Back to today’s entry"
-nav_1_label: "Today"
+copyright_holder: "Almanac"
+home_label: "Back to the featured entry"
+nav_1_label: "Featured"
 nav_1_url: "/"
 nav_2_label: "Archive"
 nav_2_url: "/archive/"
@@ -29,10 +30,30 @@ foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
 translation_key: "q-3"
-social_image: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4.webp"
-banner: "https://cloudcdn.pro/stocks/images/vitalis-hirschmann-4ErRQkRiOv4-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q-1200.webp"
 ---
 
 > # Write it down. A thought kept on paper can wait for you.
 >
-> — Your Almanac
+> Almanac
+
+## Give the thought a home
+
+Capture an idea where you will know to find it. Use a notebook, a note on your phone or a list on your desk. A sentence is enough. Add a date or a next action when that context will help later.
+
+You do not have to act on every thought you save. Later, review the list. Keep what is useful and let the rest go.
+
+## Try a simple capture list
+
+1. Keep one place for ideas you do not need to act on immediately.
+2. Write each thought in a few words, with a date if useful.
+3. Review the list when you have time; keep, act on or remove each item.
+
+For example, “Ask Maya about the draft on Friday” is easier to use later than a note that only says “draft.”
+
+## A question to keep
+
+What would I like to put down so I do not have to hold it in mind?
+
+Continue with [Notice one good thing today.](/q/end-the-day-by-naming-one-thing-that-went-well-however-small/)

@@ -15,7 +15,7 @@ en_current: ' aria-current="true"'
 fr_current: ""
 name: "Stablo"
 short_name: "ST"
-tagline: "Notes on building for the web, slowly and on purpose."
+tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
 slug_about: "about"
 nav_home: "Home"
@@ -46,11 +46,11 @@ footer_note: "A blog theme for Static Site Generator, published under MIT."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
 screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
 translation_key: "post-1"
-title: "Measuring instead of claiming — Stablo"
-description: "A stylesheet can declare a rule that matches nothing, and read as correct for months."
+title: "Plan a print run with real orders | Stablo"
+description: "A small magazine can use preorders, postage and paper samples to choose a print run that fits its audience."
 keywords: "blog, craft"
-post_title: "Measuring instead of claiming"
-post_cat: "Craft"
+post_title: "Plan a print run with real orders"
+post_cat: "Publishing"
 post_author: "Ada Whitfield"
 post_date: "21 August 2026"
 post_iso: "2026-08-21"
@@ -58,58 +58,18 @@ post_read: "6 min read"
 prev_href: "/stablo/archive/"
 prev_label: "Archive"
 next_href: "/stablo/posts/the-cost-of-a-sticky-header/"
-next_label: "The real cost of a sticky header"
+next_label: "Give a magazine’s photographs room"
 layout: "post"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-A stylesheet is a set of claims. Each rule says that when this pattern
-appears, these properties apply. The trouble is that a claim can be false and
-still look entirely reasonable in the file.
+Consider a first issue with 80 preorders. Before choosing a print run, set aside contributor copies and ask local shops how many copies they can actually take. Keep those numbers separate from the number of people who signed up for the newsletter.
 
-## A rule that matched nothing
+## Price the whole issue
 
-Consider a rule meant to put space between paragraphs:
+Get quotes for two print runs. Add proofs, packaging and delivery before comparing the cost per copy. A lower unit price can still mean a larger cash commitment and more stock in storage.
 
-```css
-.prose > * + * { margin-top: 2.5em; }
-```
+## Decide what can change
 
-It reads correctly. It is also inert when the generator wraps rendered
-Markdown in an element of its own, because then the paragraphs are not
-children of `.prose` — they are grandchildren, and the child combinator does
-not reach them.
-
-Nothing complains. The stylesheet parses, the page renders, and the spacing
-is simply absent. The only way to find it is to ask the browser what it
-actually computed:
-
-```js
-getComputedStyle(paragraph).marginTop
-```
-
-Zero, where the design called for forty pixels.
-
-## Why review does not catch this
-
-Reading a diff tells you what a rule says, not whether it applies. Both
-require knowing the shape of the DOM the rule will meet, and that shape is
-decided somewhere else — by a generator, a component, a wrapper added six
-months ago for an unrelated reason.
-
-> A rule you have read is not a rule you have verified.
-
-## Measure the output, not the source
-
-The useful checks all share a shape. They load the built page in a real
-browser, ask it what it painted, and compare that against the claim:
-
-| Claim | What to measure |
-| --- | --- |
-| Text meets a contrast ratio | The computed colour against its actual background |
-| Nothing overflows on a phone | Every element's horizontal extent at that width |
-| Focus is never hidden | Which element a click would hit, at the focus ring |
-
-None of these can be answered from the source. All of them can be answered
-in a few lines against the output.
+Agree on a print date, set a deadline for preorders and keep one person responsible for the final quantity. After publication, record subscriptions, returns and replacements separately. That record makes the next decision more useful than the original estimate.

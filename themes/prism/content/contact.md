@@ -2,7 +2,7 @@
 name: "Prism"
 short_name: "PR"
 title: "Contact — Prism"
-description: "A worked example of a contact page with a real form endpoint and a same-origin content security policy."
+description: "Prism · A worked example of a contact page with a real form endpoint and a same-origin content security policy."
 keywords: "prism contact page, contact form example"
 author: "SSG Theme Suite"
 date: "2026-09-13"

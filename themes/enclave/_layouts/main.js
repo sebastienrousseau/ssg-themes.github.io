@@ -1,3 +1,6 @@
+/*
+ * SPDX-License-Identifier: MIT
+ */
 /*!
  * Prism behaviour: a navigation disclosure, a mega-menu of disclosure
  * panels, and a theme toggle.
@@ -19,7 +22,7 @@
 
   ready(function () {
     var root = document.documentElement;
-    var wide = window.matchMedia('(min-width: 64em)');
+    var wide = window.matchMedia('(min-width: 75rem)');
     var hoverable = window.matchMedia('(hover: hover)');
 
     /* ssg 0.0.62 replaces the slot in-place. The published 0.0.56 search
@@ -253,14 +256,14 @@
           root.removeAttribute('data-theme');
           try {
             localStorage.removeItem('theme');
-          } catch (e) {
+          } catch {
             /* Storage unavailable: the choice applies for this page only. */
           }
         } else {
           root.setAttribute('data-theme', next);
           try {
             localStorage.setItem('theme', next);
-          } catch (e) {
+          } catch {
             /* Storage unavailable: the choice applies for this page only. */
           }
         }

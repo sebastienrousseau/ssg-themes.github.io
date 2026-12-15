@@ -61,6 +61,7 @@
     <link rel="alternate" type="application/rss+xml" href="/rss.xml" />
     <link rel="alternate" type="application/feed+json" href="/feed.json" title="JSON Feed" />
     <link rel="preconnect" href="https://cloudcdn.pro" crossorigin />
+    <link rel="stylesheet" href="/skeletonic.min.css" />
 {{#block "font_preload"}}{{/block}}    <link rel="stylesheet" href="/fonts/fonts.css" />
     <!-- Preload the LCP hero portrait so it does not compete with the
          render-blocking JS bundle on throttled mobile connections.
@@ -78,6 +79,7 @@
 {{/if}}    <script src="/theme-init.js"></script>
 
     <style>
+      @layer skeletonic, legacy;
       @layer legacy { /* ds:legacy-start */
 {{> partials/styles}}{{#block "styles"}}{{/block}}      } /* ds:legacy-end */
 /* ds:start */

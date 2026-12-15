@@ -30,7 +30,7 @@
 
 - [Features](#features) — core capabilities and performance highlights
 - [Technology Stack](#technology-stack) — SSG, Rust, and modern web standards
-- [Accessibility & Compliance](#accessibility--compliance) — 100% WCAG 2.2 AAA and Lighthouse scores
+- [Accessibility checks](#accessibility-checks)
 
 **Operational**
 
@@ -69,7 +69,6 @@ requests.
 | [Signal](themes/signal/) | Marketing | Revenue-intelligence theme: luminous dashboard surfaces and grounded, explainable AI copy. |
 | [Stablo](themes/stablo/) | Blog | Editorial blog theme: centred wordmark, large featured cards, category labels and author bylines. AAA-gated tokens, English and French. |
 | [Steward](themes/steward/) | Marketing | Institutional-finance theme: editorial serif type, a ledger grid and trust-led service narratives. |
-| [Velocity](themes/velocity/) | Marketing | Product and starter theme: smallest useful layout set, no build toolchain, AAA-gated tokens. |
 | [Visage](themes/visage/) | Marketing | Aesthetic-health theme: clinical whitespace, consent-led copy and a private consultation journey. |
 | [Vista](themes/vista/) | Marketing | Spatial-computing product theme: full-bleed dark stage, snap-scrolling feature rail, immersive environment band and silicon spec panel, AAA-gated tokens. |
 | [Voxt](themes/voxt/) | Marketing | Developer tools and AI environment showcase theme: high-contrast terminal IDE dock preview, AAA colour tokens, zero third-party requests. |
@@ -83,7 +82,7 @@ requests.
 | [Remit](themes/remit/) | Developer Tools | Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form. |
 | [Ride](themes/ride/) | Marketing | Sports-club theme for cycling and training: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages. |
 | [Statement](themes/statement/) | Developer Tools | Bank-statement parser theme on the PRISM design: mega-menu navigation, a product home page and long-form content pages. |
-| [Launch](themes/launch/) | Developer Tools | Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar. |
+| [Launch](themes/launch/) | Developer Tools | Developer-tool launch theme: a product launch layout with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar. |
 | [Digest](themes/digest/) | Developer Tools | Hashing library theme derived from Cipher: a product home page, documentation-style content pages and a contact form behind a sticky top bar. |
 | [Passkey](themes/passkey/) | Marketing | Multilingual password app theme: a language menu, a logo hero home page and documentation-style content pages in English, German, Spanish and French. |
 | [Toolkit](themes/toolkit/) | Documentation | Utility library documentation theme in rust orange: a language menu, a hero home page and documentation-style content pages in English, German, Spanish and French. |
@@ -98,7 +97,7 @@ requests.
 | [Document](themes/document/) | Documentation | Document-format library theme with a playground: a language menu, a hero home page with code tabs and a comparison table, docs pages with a sidebar, contents and pager, an in-browser playground page and a 404, in English and French. Every brand string comes from front matter. |
 | [Keyless](themes/keyless/) | Developer Tools | A product site for a passwordless security tool: a fixed top bar, a hero with the mark and the brand word, bento feature cards, linked deep-dive cards, an FAQ of disclosure items, a download call to action, a guide page and a 404, with one bright accent on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, mark and link comes from front matter. English only. |
 | [Arena](themes/arena/) | Marketing | Sports and fitness training club theme: a top bar with the address and direct lines, a split hero with a photograph beside the copy, a credentials strip, programme cards, a four-phase training plan, coach cards, questions and an enquiry page, on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, link, number and photograph comes from front matter. English only. |
-| [Assistant](themes/assistant/) | Documentation | Documentation theme for an AI assistant product in many locales: a top bar with search, version and language menus, a collapsible section sidebar, docs pages with a table of contents, a landing page with an interactive terminal demo, and an offline search and ask dialog. Every brand string and interface label comes from front matter. |
+| [Avela](themes/avela/) | Documentation | Documentation theme for an AI assistant product in many locales: a top bar with search, version and language menus, a collapsible section sidebar, docs pages with a table of contents, a landing page with an interactive terminal demo, and an offline search and ask dialog. Every brand string and interface label comes from front matter. |
 | [Workspace](themes/workspace/) | Developer Tools | In-browser app and validator theme on the PRISM design: a three-column workspace (sources, one input, exports), a tabbed playground, a product home page with a notice band, a notice page with a countdown, a contact form and long-form content pages, at AAA colour in light and dark. Anonymous: the brand, navigation panel, footer, form host and the app's own scripts come from front matter, and the sample ships a small MIT demo app. |
 | [Waveform](themes/waveform/) | Developer Tools | A product site for an animation library with live demos: canvas demos beside short copy, an examples gallery whose every live canvas has its own pause button, guide and API pages with code samples and option tables, and a 404, on AAA-gated light, dark and Display P3 tokens. Canvases sit on opaque stages and stop for reduced motion. Anonymous: every name, link, script and image host comes from front matter. English only. |
 | [Handbook](themes/handbook/) | Documentation | Single-page setup guide theme: a soft hero with two calls to action and a picture, the whole guide in one reading column with wrapping command blocks, an appendix page and a 404, on AAA-gated blue light and dark tokens. Every name, link, image and software fact comes from front matter. |
@@ -152,7 +151,7 @@ make preview
 - **Content Security Policy (CSP)**: Hardened security headers restricting unvetted origins while permitting high-performance execution.
 - **Full Client Search Engine**: Instant multi-term indexing and live modal search via `search-index.json`.
 - **System Theme Auto-Detection**: Instant switching between Light, Dark, and System modes with zero visual flash.
-- **100% WCAG AAA Compliance**: High contrast ratios, full keyboard navigation, ARIA landmarks, and semantic heading hierarchies.
+- **Accessibility checks** for contrast, keyboard navigation, landmarks, and heading hierarchy.
 
 ---
 
@@ -166,6 +165,13 @@ make preview
 | **Runtime** | Vanilla ECMAScript | Zero runtime framework overhead |
 
 ---
+
+## Accessibility checks
+
+The release workflow tests rendered contrast, touch targets, keyboard focus,
+reflow, and page semantics. Its SSG scorecards report generator checks.
+WCAG 2.2 AAA conformance also requires review of the applicable criteria
+across complete pages and processes.
 
 ## Development
 

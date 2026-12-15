@@ -1,6 +1,6 @@
 ---
-title: "Your Guide: install and tune a Linux workstation"
-description: "A field-tested, step-by-step guide to installing and tuning a Linux workstation on a laptop, with the scripts that automate each step."
+title: "Manual | Linux laptop setup guide template for SSG"
+description: "Help developers prepare a Linux laptop with prerequisite checks, setup steps and reference pages for equipment and tools."
 keywords: "linux, laptop, installation guide, workstation, scripts"
 layout: "index"
 schema_type: "WebPage"

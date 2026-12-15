@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "Solutions: where Your library fits"
+title: "Solutions: where Syntax fits"
 description: "How teams use Your library in services, platforms, build pipelines and the browser, and which tool to reach for in each."
 keywords: "parser library, playground, documentation"
 author: "Your name"

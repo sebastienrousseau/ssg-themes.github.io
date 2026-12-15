@@ -1,1 +1,3 @@
-{{#if banner}}<style>@media (min-width:48rem){.has-backdrop .stage{background-image:url("{{banner}}")}}</style>{{/if}}
+{{#if banner}}<style>
+.has-backdrop :is(.stage--feature,.article-media){background-image:url("{{banner}}")}
+</style>{{/if}}

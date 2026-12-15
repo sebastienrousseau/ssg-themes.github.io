@@ -1,8 +1,8 @@
 ---
 name: "Your Company"
 short_name: "Your Company"
-title: "Your Company: tools your customers can check for themselves"
-description: "Your Company builds a family of open-source products. Every result they produce cites its evidence, and anyone can verify it without trusting us."
+title: "Orbit | Developer platform evidence site template for SSG"
+description: "Explain a suite of developer tools through product details, documentation and evidence readers can consult while evaluating it."
 keywords: "company, products, open source, documentation"
 author: "Your Company"
 date: "2026-12-08"

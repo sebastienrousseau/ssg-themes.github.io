@@ -4,6 +4,10 @@
 
 ### Added
 
+- A home page ordered as a product page: a dark hero on a photograph, an optional highlights strip, a three-step how-it-works section, a why-now band and optional pillars and research sections, each rendered only when its keys are set.
+- Two optional layouts: `for-banks.html` (review evidence with a verify panel, evidence grid and review table) and `why.html` (a stat band, photo-and-text story rows, a dark band and article cards).
+- A For banks menu panel whose first entry is "Why {{brand_name}}?".
+- Optional Security, Benchmarks and FAQ menu panels, four items each, set with `nav_security_*`, `nav_benchmarks_*` and `nav_faq_*`.
 - The Enclave layouts as a site-tier theme, with seventeen sample pages in English and their French translations.
 - Front-matter keys for every brand value the layouts print (name, logo, links, publisher, copyright, form endpoint, menu and home page copy), listed in the README.
 - A Display P3 block restating the accent and focus tokens with more chroma at unchanged luminance, so the theme passes the gallery contrast gate.

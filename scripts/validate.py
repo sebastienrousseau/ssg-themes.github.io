@@ -40,12 +40,12 @@ THEMES = (
     "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
     "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
     "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
-    "velocity", "visage", "vista", "voxt", "profile", "fleet", "keystone",
+    "visage", "vista", "voxt", "profile", "fleet", "keystone",
     "spectrum", "enclave", "journal", "entropy", "vault",
     "remit", "ride", "statement", "launch", "digest",
     "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "assistant",
+    "scaffold", "almanac", "document", "keyless", "arena", "avela",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
     "counsel",
@@ -73,29 +73,13 @@ REQUIRED_FILES = (
     "_layouts/theme-init.js",
 )
 
-# The Skeletonic core is the gallery archetypes' shared base (checked
-# against SKELETONIC_CORE_SHA256 below). A site theme ships its own
-# design system, so it is not required to carry an unused copy.
-ARCHETYPE_ONLY_FILES = frozenset({"_layouts/skeletonic.min.css"})
-
-
-def required_files(site_theme: bool) -> tuple[str, ...]:
-    """The files a theme must ship; a site theme skips the archetype core."""
-    if site_theme:
-        return tuple(f for f in REQUIRED_FILES if f not in ARCHETYPE_ONLY_FILES)
-    return REQUIRED_FILES
-
-# Published @sebastienrousseau/skeletonic-stylus 3.0.0 core.  Keeping the
-# digest here makes the framework version measurable: a missing, stale or
-# locally edited copy fails all theme builds instead of relying on a comment
-# or filename that can drift independently from the CSS bytes.
-SKELETONIC_VERSION = "3.0.0"
+# Every theme loads the exact audited Skeletonic Core before theme-specific CSS.
 SKELETONIC_CORE_SHA256 = (
-    "116dcdcf51009485eb2dbb6f5c773856f437d972ef277b31e2ee4ef587e1fb09"
+    "cab5b7bd5996127c172c78ca8ba7302b7bcd41a741667f63d394ff0d93ff4759"
 )
 
 HEADING_RHYTHM_RULE = (
-    ":where(h1, h2, h3, h4, h5, h6) { padding-block-end: 0.35em; }"
+    ":where(h1, h2, h3, h4, h5, h6) { padding-block-end: calc(1em / var(--gr) / var(--gr)); }"
 )
 FOOTER_CREDIT_LINK_RULE = (
     ".site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; "
@@ -140,7 +124,7 @@ ANONYMOUS_THEMES = (
     "enclave", "remit", "journal", "profile", "entropy", "relay",
     "statement", "launch", "digest", "passkey", "toolkit",
     "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "assistant",
+    "scaffold", "almanac", "document", "keyless", "arena", "avela",
     "settlement", "workspace", "waveform", "handbook",
     "manual",
     "counsel",
@@ -324,6 +308,7 @@ def tracked_junk(root: Path) -> list[str]:
 # The brand-named themes were renamed on 2026-12-08; the slugs below had
 # been deployed from main. Keep in step with LEGACY_RENAMES in build.sh.
 LEGACY_PATHS = {
+    "assistant": "avela",
     "portfolio": "apex",
     "audioanalyser": "spectrum",
     "corrallib": "fleet",
@@ -478,24 +463,21 @@ def check_theme(root: Path, name: str) -> list[str]:
     if not theme.is_dir():
         return [f"{name}: directory missing"]
 
-    for rel in required_files(bool(site_theme_manifest(theme))):
+    for rel in REQUIRED_FILES:
         if not (theme / rel).is_file():
             errors.append(f"{name}: missing {rel}")
 
-    # --- every theme ships the exact v3 core, before its own overrides ---
+    # Check the same framework digest used by the Skeletonic preview.
     skeletonic = theme / "_layouts" / "skeletonic.min.css"
     base = theme / "_layouts" / "base.html"
-    # A site theme ships its own design system; the Skeletonic core and its
-    # link order are the gallery archetypes' shared base, not a site's.
-    if skeletonic.is_file() and not site_theme_manifest(theme):
+    if skeletonic.is_file():
         digest = hashlib.sha256(skeletonic.read_bytes()).hexdigest()
         if digest != SKELETONIC_CORE_SHA256:
             errors.append(
-                f"{name}: skeletonic.min.css is not the published "
-                f"Skeletonic Stylus {SKELETONIC_VERSION} core "
+                f"{name}: skeletonic.min.css does not match the audited Core "
                 f"(sha256 {digest})"
             )
-    if base.is_file() and not site_theme_manifest(theme):
+    if base.is_file():
         base_text = base.read_text(encoding="utf-8")
         core_link = re.search(
             r'href="[^"]*skeletonic\.min\.css"', base_text
@@ -505,12 +487,12 @@ def check_theme(root: Path, name: str) -> list[str]:
             errors.append(
                 f"{name}: base.html does not load skeletonic.min.css"
             )
-        elif theme_link is None:
+        elif theme_link is None and not site_theme_manifest(theme):
             errors.append(f"{name}: base.html does not load styles.css")
-        elif core_link.start() > theme_link.start():
+        elif theme_link is not None and core_link.start() > theme_link.start():
             errors.append(
                 f"{name}: base.html loads styles.css before Skeletonic; "
-                "the v3 core must load first so theme overrides win"
+                "Core must load first so theme overrides win"
             )
 
     # --- manifests agree with each other and with the directory ---
@@ -630,9 +612,9 @@ def check_theme(root: Path, name: str) -> list[str]:
                 )
         for fragment in (
             "#mode-toggle.theme-toggle {",
-            '#mode-toggle .theme-icon::before { content: "🖥️";',
-            ':root[data-theme="light"] #mode-toggle .theme-icon::before { content: "☀️"; }',
-            ':root[data-theme="dark"] #mode-toggle .theme-icon::before { content: "🌙"; }',
+            ":root:not([data-theme]) #mode-toggle .theme-icon::before {",
+            ':root[data-theme="light"] #mode-toggle .theme-icon::before {',
+            ':root[data-theme="dark"] #mode-toggle .theme-icon::before {',
         ):
             if fragment not in css_text:
                 errors.append(

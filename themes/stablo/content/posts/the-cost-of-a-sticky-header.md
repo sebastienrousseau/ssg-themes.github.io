@@ -15,7 +15,7 @@ en_current: ' aria-current="true"'
 fr_current: ""
 name: "Stablo"
 short_name: "ST"
-tagline: "Notes on building for the web, slowly and on purpose."
+tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
 slug_about: "about"
 nav_home: "Home"
@@ -46,60 +46,30 @@ footer_note: "A blog theme for Static Site Generator, published under MIT."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
 screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
 translation_key: "post-2"
-title: "The real cost of a sticky header — Stablo"
-description: "It looks like a small convenience until you measure it on a phone."
+title: "Give a magazine’s photographs room | Stablo"
+description: "Use image selection, captions and cropping to tell an editorial story in print or on a narrow screen."
 keywords: "blog, design"
-post_title: "The real cost of a sticky header"
-post_cat: "Design"
+post_title: "Give a magazine’s photographs room"
+post_cat: "Photography"
 post_author: "Ada Whitfield"
 post_date: "12 August 2026"
 post_iso: "2026-08-12"
 post_read: "5 min read"
 prev_href: "/stablo/posts/measuring-instead-of-claiming/"
-prev_label: "Measuring instead of claiming"
+prev_label: "Plan a print run with real orders"
 next_href: "/stablo/posts/writing-for-two-languages/"
-next_label: "Writing for two languages from the start"
+next_label: "Publish one issue in two languages"
 layout: "post"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-A header that follows you down the page is one of those decisions that
-sounds free. It costs a fixed strip of the screen, and the size of that strip
-is rarely the number in the design.
+When laying out a feature, start with the photograph that establishes the place. Follow it with closer images that add details a reader could miss in the opening frame. Keep the sequence short enough that every picture adds information.
 
-## Measure it at the width people use
+## Plan for the narrow layout
 
-The header in this theme is one row on a desktop. Narrow the window and the
-navigation wraps, the language switcher wraps, and the row count grows:
+Crop a copy of each photo to preview it on a phone. Check faces and details near the edge before passing the crop to the editor. Keep important text in a caption that the reader can enlarge.
 
-| Viewport | Header height | Share of a 700px screen |
-| --- | --- | --- |
-| 1280px | 69px | 10% |
-| 480px | 128px | 18% |
-| 320px | 181px | 26% |
+## Write captions while reporting
 
-A quarter of a small screen, permanently, in exchange for not scrolling back
-up.
-
-## The part that is not a taste question
-
-Sticky headers also break two accessibility criteria in a way that is not a
-matter of preference. An anchor link scrolls its target to the top of the
-viewport — which is underneath the header. So does moving focus.
-
-The fix is to tell the browser where the top really is:
-
-```css
-html { scroll-padding-top: calc(var(--masthead-h) + 1rem); }
-```
-
-That works only if the offset is the *measured* height. Hard-coding a value
-from one viewport leaves every other width wrong, and the widths where it is
-most wrong are the narrow ones where the header is tallest.
-
-## A reasonable default
-
-Stick the header while it is a single row. When it wraps past a share of the
-viewport, let it scroll away. That keeps the convenience where it is cheap
-and drops it where it is not.
+Record names, places and credits in the field. A useful caption explains what the picture adds to the story and identifies the photographer. Confirm permission and credit before an image is sent to print.

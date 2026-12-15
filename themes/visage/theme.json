@@ -1,7 +1,7 @@
 {
   "name": "visage",
   "display_name": "Visage",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "license": "MIT",
   "category": "Marketing",
   "description": "Evidence-led aesthetic-health theme with a calm consultation journey and generous whitespace.",
@@ -9,5 +9,13 @@
   "homepage": "https://themes.static-site-generator.com/visage/",
   "demosite": "https://themes.static-site-generator.com/visage/",
   "screenshot": "images/screenshot.png",
-  "features": ["dark-mode", "wcag-aaa-tokens", "structured-data", "agent-discovery", "responsive-navigation"]
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Personal consultation booking site",
+  "catalogue_description": "Give prospective clients a clear explanation of a one-to-one consultation, what to expect and what is included."
 }

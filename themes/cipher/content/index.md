@@ -1,8 +1,8 @@
 ---
 name: "Cipher"
 short_name: "CI"
-title: "Cipher: offline passphrase generator | SSG theme"
-description: "Cipher rolls Diceware words and random keys on your own device and shows the entropy of each setting. Demo of Cipher, a password tool theme for SSG."
+title: "Cipher | Passphrase generator interface template for SSG"
+description: "Show how word-list choices and phrase length affect a passphrase, using an interactive configuration panel and supporting explanations."
 keywords: "Cipher, offline passphrase generator, Diceware word list, entropy readout, Cipher theme, SSG theme"
 author: "Cipher"
 date: "2026-10-10"

@@ -1,22 +1,22 @@
 ---
-title: "Your library: smooth canvas waves for the web"
-description: "A small JavaScript library for layered, animated sine waves on a canvas, with live demos, a guide and an API reference."
-author: "Your library"
+title: "Waveform | Interactive wave visualisation documentation template for SSG"
+description: "Show how individual waves combine, using an interactive playground and practical explanations for developers and learners."
+author: "Waveform"
 date: "2026-01-12"
 layout: "index"
 language: "en-GB"
 schema: "page"
 translation_key: "index"
-name: "Your library"
+name: "Waveform"
 short_name: "Library"
 keywords: "animation library, canvas, sine waves, live demos"
 news_publication_date: "2026-01-12"
-brand_name: "Your library"
+brand_name: "Waveform"
 og_type: "website"
 theme_color_light: "#f8fafc"
 theme_color_dark: "#020617"
 copyright_year: "2026"
-copyright_holder: "Your library contributors"
+copyright_holder: "Waveform contributors"
 licence_note: "Sample content, MIT licence."
 repo_label: "Source"
 repo_url: "https://example.com/your-library"
@@ -43,8 +43,8 @@ wave_regions: "true"
 ---
 <section class="editorial-hero">
 <p class="eyebrow">Canvas animation library</p>
-<h1>Your library</h1>
-<p>Layered, smooth sine waves for the web, drawn on a canvas in a few lines of code.</p>
+<h1>Bring motion into focus.</h1>
+<p>Create layered canvas waves with a small API. Adjust the motion, preview the result and keep reduced-motion preferences in mind.</p>
 <p class="cta-row"><a class="button" href="/getting-started/">Get started</a> <a class="btn-secondary" href="/examples/">See the examples</a></p>
 </section>
 <section class="editorial-section">

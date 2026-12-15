@@ -2,9 +2,8 @@
  * Almanac: site stylesheet. SPDX-License-Identifier: MIT
  *
  * A quiet, typographic archive of daily entries: one entry a day, set
- * large in a serif on an opaque paper card over a full-screen photograph,
- * with an archive and prose pages on plain paper. One stylesheet, no
- * framework.
+ * large in a serif beneath a framed photograph, with an archive and
+ * prose pages on plain paper. One stylesheet, no framework.
  *
  * Colours are the gallery's design tokens, declared for light, for a
  * dark operating system (unless the visitor chose light) and for an
@@ -12,8 +11,8 @@
  * screens. scripts/contrast.py holds every pair to WCAG AAA (text 7:1,
  * non-text 3:1).
  *
- * Text never sits on the photograph. The header, the entry card and the
- * footer are opaque, so every run of text has a known, flat ground.
+ * Text never sits on the photograph, so every run of text has a known,
+ * flat ground.
  */
 
 /* Light: the default, and what an unstamped light-preferring viewer
@@ -42,6 +41,8 @@
   --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --serif: ui-serif, "Iowan Old Style", Georgia, serif;
   --measure: 40rem;
+  --almanac-phi: 1.618;
+  --almanac-space: clamp(.75rem, .55rem + .4vw, 1rem);
   --pad: clamp(1.25rem, 5vw, 5rem);
 }
 
@@ -100,6 +101,7 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  scrollbar-gutter: stable;
 }
 
 body {
@@ -115,15 +117,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Full-screen photograph -------------------------------------------------
-   A page whose front matter names a `banner` gets the class has-backdrop,
-   and partials/backdrop.html sets the image on the stage that fills the
-   space between the top bar and the footer, from 48rem up. On a phone the
-   stage is a short band, and the photo (a cross-origin request) became
-   the page's largest paint, about a second after the quote; there the
-   stage keeps its soft surface and the photo is never fetched. It is
-   decoration, painted by CSS rather than an <img>: it carries no meaning,
-   and no text is ever laid on it. */
+/* The featured photograph is decorative and sits apart from the text. */
 .has-backdrop .stage {
   background-color: var(--surface-soft);
   background-size: cover;
@@ -168,6 +162,9 @@ a:hover {
 
 .header-inner {
   display: flex;
+  width: 100%;
+  max-width: calc(40rem * var(--almanac-phi) + 2 * var(--pad));
+  margin-inline: auto;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
@@ -274,18 +271,26 @@ a:hover {
 }
 
 :root:root body #ssg-search-overlay {
-  background: var(--bg);
+  background: rgba(13, 13, 15, 0.58);
+  backdrop-filter: blur(6px);
+  padding: clamp(1.5rem, 12vh, 7rem) 1rem 1rem;
 }
 
 :root:root body #ssg-search-box {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 4px;
-  box-shadow: none;
+  border-radius: 1.25rem;
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.24);
   font-family: inherit;
 }
 
+:root:root body #ssg-search-header,
+:root:root body .ssg-search-footer {
+  border-color: var(--line);
+}
+
 :root:root body #ssg-search-input {
+  min-width: 0;
   color: var(--ink);
   font-family: inherit;
   font-size: 1rem;
@@ -293,6 +298,49 @@ a:hover {
 
 :root:root body #ssg-search-input::placeholder {
   color: var(--ink-soft);
+}
+
+:root:root body #ssg-search-input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -3px;
+}
+
+:root:root body #almanac-search-close {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+:root:root body #almanac-search-close:hover {
+  background: var(--surface-soft);
+}
+
+:root:root body .ssg-result {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+:root:root body .ssg-result:hover,
+:root:root body .ssg-result.active {
+  background: var(--surface-soft);
+}
+
+:root:root body .ssg-result-snippet,
+:root:root body .ssg-no-results {
+  color: var(--ink-soft);
+}
+
+:root:root body .ssg-result mark {
+  color: var(--on-accent-soft);
+  background: var(--accent-soft);
 }
 
 :root:root body #ssg-search-header svg {
@@ -308,6 +356,10 @@ a:hover {
   font-size: 0.875rem;
 }
 
+:root:root body .ssg-search-footer {
+  flex-wrap: wrap;
+}
+
 /* Main -------------------------------------------------------------------- */
 
 main {
@@ -320,8 +372,7 @@ main > * {
   flex: 1 0 auto;
 }
 
-/* The daily entry: an opaque paper card, centred in the space between
-   header and footer, with the photograph around it. */
+/* Shared entry layout. */
 .stage {
   display: flex;
   align-items: center;
@@ -354,7 +405,7 @@ main > * {
 }
 
 /* The entry itself is the page's h1. */
-.entry h1 {
+.entry :is(h1, h2) {
   margin: 0;
   padding-block-end: 0.35em;
   font-family: var(--serif);
@@ -366,7 +417,7 @@ main > * {
 }
 
 /* The attribution under it. */
-.entry h1 + p {
+.entry blockquote :is(h1, h2) + p {
   margin: clamp(1.25rem, 3vh, 2rem) 0 0;
   color: var(--ink-soft);
   font-size: 0.875rem;
@@ -374,23 +425,47 @@ main > * {
   text-transform: uppercase;
 }
 
+.entry > h2 {
+  margin: 2.25rem 0 .75rem;
+  padding: 0;
+  font-size: clamp(1.375rem, 1.2rem + .5vw, 1.75rem);
+  line-height: 1.25;
+}
+.entry > p, .entry > ol { line-height: 1.7; }
+.entry > ol { padding-inline-start: 1.5rem; }
+.entry > ol li + li { margin-top: .5rem; }
+.entry > p a { display: inline-flex; align-items: center; min-height: 44px; }
+.feature-entry-link { display: inline-flex; align-items: center; min-height: 48px; margin-top: 1.5rem; font-weight: 600; text-decoration: none; }
+.feature-entry-link:hover { text-decoration: underline; }
+
 /* Prose pages: archive, about and the 404. */
 .sheet {
   padding: clamp(2.5rem, 10vh, 7rem) var(--pad) clamp(2.5rem, 8vh, 5rem);
 }
 
 .prose {
+  width: 100%;
   max-width: var(--measure);
+  margin-inline: auto;
+}
+
+.sheet--illustrated {
+  padding: clamp(1rem, 3.2vw, 3.5rem) clamp(1rem, 3.2vw, 3.5rem) clamp(4rem, 8vw, 7rem);
+}
+
+.sheet--illustrated .prose {
+  margin-top: clamp(3rem, 6vw, 6rem);
 }
 
 .prose h1 {
   margin: 0 0 clamp(1.5rem, 4vh, 2.5rem);
   padding-block-end: 0.35em;
-  color: var(--ink-soft);
-  font-size: 0.875rem;
-  font-weight: 600;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
 }
 
 .prose h2 {
@@ -460,6 +535,9 @@ main > * {
 
 .footer-inner {
   display: flex;
+  width: 100%;
+  max-width: calc(40rem * var(--almanac-phi) + 2 * var(--pad));
+  margin-inline: auto;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
@@ -523,10 +601,19 @@ main > * {
 #mode-toggle.theme-toggle:hover {
   border-color: var(--accent);
 }
-#mode-toggle .theme-icon { line-height: 1; }
-#mode-toggle .theme-icon::before { content: "🖥️"; font-size: 1.125rem; }
-:root[data-theme="light"] #mode-toggle .theme-icon::before { content: "☀️"; }
-:root[data-theme="dark"] #mode-toggle .theme-icon::before { content: "🌙"; }
+#mode-toggle .theme-icon { display: inline-flex; line-height: 1; }
+#mode-toggle .theme-icon svg { display: none; width: 20px; height: 20px; }
+:root:not([data-theme]) #mode-toggle .icon-system,
+:root[data-theme="light"] #mode-toggle .icon-light,
+:root[data-theme="dark"] #mode-toggle .icon-dark { display: block; }
+
+@media (max-width: 40rem) {
+  .header-inner { position: relative; display: block; }
+  .brand { padding-right: 60px; }
+  .site-nav { width: 100%; }
+  .nav-link { padding-inline: 0.375rem; font-size: 0.75rem; letter-spacing: 0.06em; }
+  #mode-toggle.theme-toggle { position: absolute; top: clamp(0.75rem, 2.5vh, 1.5rem); right: var(--pad); }
+}
 
 /* Display P3: the accent, its hover and the focus ring restated with a
    little more chroma at unchanged luminance, for wide-gamut screens.
@@ -573,4 +660,201 @@ main > * {
   :focus-visible {
     outline: 3px solid Highlight;
   }
+}
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.016em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}
+
+.entry {
+  margin-inline: auto;
+  border-radius: calc(var(--sk-unit) * var(--gr));
+}
+
+/* The featured page moves from a quiet introduction to an immersive image,
+   then returns to an easy-to-scan collection. Text surfaces remain opaque. */
+.feature-intro {
+  flex: 0 0 auto;
+  padding: clamp(4rem, 8vw, 7rem) var(--pad) clamp(3rem, 6vw, 5rem);
+  text-align: center;
+}
+.feature-intro-label, .collection-label {
+  margin: 0 auto 1.25rem;
+  color: var(--ink-soft);
+  font-size: .8125rem;
+  font-weight: 650;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.feature-intro-title {
+  max-width: 14ch;
+  margin: 0 auto;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(3rem, 2.2rem + 4vw, 6.25rem);
+  line-height: 1.04;
+  letter-spacing: -.045em;
+  text-wrap: balance;
+}
+.feature-intro-description {
+  max-width: 38rem;
+  margin: clamp(1.25rem, 2.5vw, 2rem) auto 0;
+  color: var(--ink-soft);
+  font-size: clamp(1.0625rem, .98rem + .4vw, 1.25rem);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.feature-intro-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 48px;
+  margin-top: 1.25rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.feature-intro-link:hover { text-decoration: underline; }
+.feature-frame {
+  flex: 0 0 auto;
+  padding: 0 clamp(1rem, 3.2vw, 3.5rem);
+}
+.stage--feature {
+  width: 100%;
+  min-height: 0;
+  max-width: calc(48rem * var(--almanac-phi));
+  aspect-ratio: 1.618 / 1;
+  margin-inline: auto;
+  padding: 0;
+  border-radius: clamp(1.25rem, 2.5vw, 2rem);
+  overflow: hidden;
+}
+.feature-entry {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 6rem) clamp(1rem, 3vw, 2rem);
+  border-radius: 0;
+}
+.feature-entry :is(h1, h2) {
+  font-size: clamp(1.8rem, 1.3rem + 2vw, 3.2rem);
+  line-height: 1.22;
+  letter-spacing: -.025em;
+}
+.feature-collection {
+  flex: 0 0 auto;
+  width: min(100%, 78rem);
+  margin: 0 auto;
+  padding: clamp(5rem, 10vw, 9rem) var(--pad);
+}
+.collection-heading { max-width: 42rem; }
+.collection-heading h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 1.8rem + 2.8vw, 4.5rem);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -.035em;
+  text-wrap: balance;
+}
+.collection-heading > p:last-child {
+  max-width: 35rem;
+  margin: 1.5rem 0 0;
+  color: var(--ink-soft);
+  font-size: clamp(1rem, .95rem + .25vw, 1.125rem);
+}
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(var(--almanac-space) * var(--almanac-phi));
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+.collection-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: space-between;
+  gap: 2.5rem 1rem;
+  min-height: 15rem;
+  padding: clamp(1.5rem, 2.5vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--surface-soft);
+  color: var(--ink);
+  text-decoration: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+.collection-item:hover { background: var(--surface); border-color: var(--accent); color: var(--ink); }
+.collection-number { grid-column: 1 / -1; color: var(--ink-soft); font-size: .8125rem; letter-spacing: .1em; }
+.collection-item strong { display: block; font-family: var(--serif); font-size: clamp(1.5rem, 1.25rem + .8vw, 2rem); font-weight: 400; line-height: 1.15; }
+.collection-item strong + span { display: block; margin-top: .6rem; color: var(--ink-soft); font-size: 1rem; line-height: 1.5; }
+.collection-arrow { align-self: end; font-size: 1.35rem; }
+@media (max-width: 42rem) {
+  .feature-intro { padding-top: 3.75rem; }
+  .stage--feature { min-height: 0; }
+  .collection-grid { grid-template-columns: 1fr; }
+  .collection-item { min-height: 12rem; }
+}
+
+/* Photography is a separate chapter from text: it never grows with the
+   article or touches the footer, and both modes keep an opaque reading area. */
+.article-layout {
+  flex: 0 0 auto;
+  width: 100%;
+  padding: clamp(1rem, 3.2vw, 3.5rem) clamp(1rem, 3.2vw, 3.5rem) clamp(4rem, 8vw, 7rem);
+}
+.article-media {
+  width: 100%;
+  max-width: calc(40rem * var(--almanac-phi));
+  aspect-ratio: 1.618 / 1;
+  margin-inline: auto;
+  border-radius: clamp(1.25rem, 2.5vw, 2rem);
+  background-color: var(--surface-soft);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.article-entry {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 6rem) clamp(.25rem, 2vw, 1.5rem);
+  border-radius: 0;
+  background: var(--bg);
+}
+.article-entry blockquote h1 {
+  font-size: clamp(2.25rem, 1.6rem + 2.4vw, 4.25rem);
+  line-height: 1.15;
+  letter-spacing: -.03em;
+}
+.article-entry > p, .article-entry > ol { font-size: clamp(1.0625rem, 1rem + .25vw, 1.1875rem); }
+.article-return {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.article-return a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 48px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.article-return a:hover { text-decoration: underline; }
+@media (max-width: 42rem) {
+  .article-layout { padding-top: 1rem; }
+  .article-entry { padding-inline: .25rem; }
 }

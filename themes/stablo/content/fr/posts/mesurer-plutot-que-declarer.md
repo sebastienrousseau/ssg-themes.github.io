@@ -15,7 +15,7 @@ en_current: ""
 fr_current: ' aria-current="true"'
 name: "Stablo"
 short_name: "ST"
-tagline: "Notes sur la fabrication du web, lentement et volontairement."
+tagline: "Dans les coulisses d’un magazine indépendant."
 slug_archive: "archives"
 slug_about: "a-propos"
 nav_home: "Accueil"
@@ -46,11 +46,11 @@ footer_note: "Un thème de blog pour Static Site Generator, publié sous licence
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
 screenshot_alt: "La page d'accueil du blog : articles en vedette avec catégories, auteurs et dates."
 translation_key: "post-1"
-title: "Mesurer plutôt que déclarer — Stablo"
-description: "Une feuille de style peut déclarer une règle qui ne correspond à rien."
+title: "Préparer un tirage à partir des commandes | Stablo"
+description: "Calculez le premier tirage d’un magazine à partir des précommandes, des exemplaires réservés et des frais réels."
 keywords: "blog, artisanat"
-post_title: "Mesurer plutôt que déclarer"
-post_cat: "Artisanat"
+post_title: "Préparer un tirage à partir des commandes"
+post_cat: "Édition"
 post_author: "Ada Whitfield"
 post_date: "21 août 2026"
 post_iso: "2026-08-21"
@@ -58,47 +58,18 @@ post_read: "6 min de lecture"
 prev_href: "/stablo/fr/archives/"
 prev_label: "Archives"
 next_href: "/stablo/fr/posts/le-cout-d-un-en-tete-fixe/"
-next_label: "Le coût réel d'un en-tête fixe"
+next_label: "Donner de la place aux photos d’un magazine"
 layout: "post"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-Une feuille de style est un ensemble d'affirmations. Chaque règle dit que
-lorsque ce motif apparaît, ces propriétés s'appliquent. L'ennui est qu'une
-affirmation peut être fausse tout en paraissant parfaitement raisonnable.
+Avec 80 précommandes, commencez par compter les exemplaires destinés aux auteurs et les quantités que les libraires souhaitent recevoir. Gardez ces chiffres distincts du nombre d’inscriptions à la lettre d’information.
 
-## Une règle qui ne correspondait à rien
+## Établir le coût de la parution
 
-Prenons une règle censée espacer les paragraphes :
+Demandez un devis pour deux tirages. Ajoutez les épreuves, les emballages et les frais d’expédition avant de comparer le coût par exemplaire. Tenez aussi compte du stockage.
 
-```css
-.prose > * + * { margin-top: 2.5em; }
-```
+## Préparer le prochain numéro
 
-Elle se lit correctement. Elle est aussi inerte lorsque le générateur
-enveloppe le Markdown rendu dans son propre élément : les paragraphes ne sont
-alors plus des enfants de `.prose`, et le combinateur enfant ne les atteint
-pas.
-
-Rien ne proteste. La feuille se charge, la page s'affiche, et l'espacement est
-simplement absent.
-
-## Pourquoi la relecture ne suffit pas
-
-Lire une différence vous dit ce qu'une règle affirme, pas si elle s'applique.
-Les deux exigent de connaître la forme du DOM que la règle rencontrera, et
-cette forme est décidée ailleurs.
-
-> Une règle que vous avez lue n'est pas une règle que vous avez vérifiée.
-
-## Mesurer la sortie, pas la source
-
-Les contrôles utiles ont tous la même forme : charger la page construite dans
-un vrai navigateur, lui demander ce qu'elle a peint, et comparer.
-
-| Affirmation | Ce qu'il faut mesurer |
-| --- | --- |
-| Le texte atteint un rapport de contraste | La couleur calculée face à son fond réel |
-| Rien ne déborde sur un téléphone | L'étendue horizontale de chaque élément |
-| Le focus n'est jamais masqué | Quel élément recevrait un clic à cet endroit |
+Fixez une date limite pour les commandes et désignez une personne pour décider du tirage final. Notez séparément les ventes, les retours et les remplacements.

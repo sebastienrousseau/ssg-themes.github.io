@@ -5,7 +5,7 @@
   "category": "Developer Tools",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "A product-site theme for a parser library with an in-browser WebAssembly playground: a banner-led home page, docs-style content pages, release notes, terminal-style shell sessions and a playground page that runs any engine module in the visitor's tab. AAA colour in light and dark, with a Display P3 accent.",
   "author": "SSG Themes",
   "license": "MIT",
@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/syntax/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Multi-platform parser website",
+  "catalogue_description": "Present a parser with runtime coverage, strict parsing behaviour and entry points for developers working across different environments."
 }

@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/voxt/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "AI development environment website",
+  "catalogue_description": "Introduce a disposable developer environment with a terminal preview and a quick start for engineers and AI tool builders."
 }

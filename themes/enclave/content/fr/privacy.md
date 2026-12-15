@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Confidentialité | Your library"
-description: "Ce que ce site collecte : le formulaire de contact et la préférence de thème enregistrée dans votre navigateur."
+name: "Enclave"
+short_name: "Enclave"
+title: "Confidentialité | Enclave"
+description: "Enclave · Ce que ce site collecte : le formulaire de contact et la préférence de thème enregistrée dans votre navigateur."
 keywords: "confidentialité, politique de confidentialité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Confidentialité"
 headline: "Ce que ce site collecte"
 lead: "Très peu de choses, et rien qui vous identifie, sauf si vous envoyez un message."
-brand_name: "Your library"
+brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Enclave est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -78,6 +78,6 @@ Le formulaire de contact transmet votre nom, votre adresse e-mail et votre
 message au service de formulaires choisi par le site. Ils servent uniquement
 à vous répondre.
 
-## Your library envoie-t-elle des données quelque part ?
+## Enclave envoie-t-elle des données quelque part ?
 
-Non. Your library s'exécute dans votre programme et n'effectue aucune requête réseau de son propre chef.
+Non. Enclave s'exécute dans votre programme et n'effectue aucune requête réseau de son propre chef.

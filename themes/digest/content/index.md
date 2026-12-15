@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Your library: password hashing with rehash on sign-in"
-description: "Your library is a sample password hashing library: Argon2id, bcrypt, scrypt and PBKDF2 behind one policy, with rehash on sign-in and a compliance mode."
+name: "Digest"
+short_name: "Digest"
+title: "Digest | Password hashing library website template for SSG"
+description: "Explain installation, password verification and policy upgrades, with documentation for developers maintaining a password store."
 keywords: "password hashing, Argon2id, bcrypt, scrypt, PBKDF2, PHC string, password pepper, rehash"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,7 +13,7 @@ schema: "page"
 changefreq: "weekly"
 eyebrow: "Open-source library"
 headline: "Password hashing that upgrades old hashes as users sign in"
-lead: "Your library hashes passwords under one policy, and when a stored hash falls behind that policy, the next successful sign-in replaces it."
+lead: "Digest hashes passwords under one policy, and when a stored hash falls behind that policy, the next successful sign-in replaces it."
 brand_badge: "1.0"
 cta_label: "Get the library"
 footer_note: "Password hashing that upgrades old hashes as users sign in."
@@ -38,7 +38,7 @@ repo_label: "Source code"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Digest is free software under the MIT licence."
 footer_made_in: "Sample content for the Digest theme."
 form_origin: "https://example.com"
 software_id: "library"
@@ -58,7 +58,7 @@ hero_fact_3_value: "Rejected, exit code 1"
 hero_fact_4_term: "Platforms"
 hero_fact_4_value: "Linux, macOS, Windows"
 features_title: "Password storage that keeps up with its own policy"
-features_lead: "Each card opens its section on the features page. Replace this copy with what your library does."
+features_lead: "Each card opens its section on the features page. Replace this copy with what Digest does."
 card_1_title: "One policy, several algorithms"
 card_1_text: "Argon2id, bcrypt, scrypt and PBKDF2 behind one policy. New hashes use its algorithm; any of them verifies."
 card_1_spec_1: "Argon2id: memory-hard, the usual choice for new systems."
@@ -120,9 +120,9 @@ scale_item_3: "your-library-pepper: key handling for the pepper"
 scale_item_4: "Digests: SHA-256, SHA-3, BLAKE3"
 scale_item_5: "Documentation and examples"
 ---
-## What is Your library?
+## What is Digest?
 
-Your library is the sample product of the Digest theme: a password hashing
+Digest is the sample product of the Digest theme: a password hashing
 library. You describe how passwords should be stored in a policy; `hash` turns
 a password into a PHC string to store, and `verify_and_upgrade` checks a
 password against a stored hash and, when the hash was made under an older or

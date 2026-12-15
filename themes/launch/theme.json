@@ -5,7 +5,7 @@
   "category": "Developer Tools",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/launch/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Build validation CLI website",
+  "catalogue_description": "Introduce a developer tool through the checks it runs, examples of its output, and a short route from installation to first use."
 }

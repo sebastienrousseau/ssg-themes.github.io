@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Migration guide | Your library"
-description: "How to move to Your library from another random-number library, and between its versions."
+name: "Entropy"
+short_name: "Entropy"
+title: "Migration guide | Entropy"
+description: "How to move to Entropy from another random-number library, and between its versions."
 keywords: "migration, random numbers, upgrade"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Moving to Your library"
+headline: "Moving to Entropy"
 lead: "Most calls map one to one."
 nav_migration: "true"
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Entropy is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
@@ -64,7 +64,7 @@ footer_feature_6_label: "no_std and WebAssembly"
 ---
 ## From another random-number library
 
-| Elsewhere | Your library |
+| Elsewhere | Entropy |
 | :--- | :--- |
 | A thread-local generator | `Random::new()` |
 | A seeded generator | `Random::from_u64_seed(seed)` |

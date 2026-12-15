@@ -1,6 +1,6 @@
 ---
-name: "Your App"
-short_name: "Your App"
+name: "Passkey"
+short_name: "Passkey"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -9,16 +9,16 @@ language: "de-DE"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-title: "Über Your App: Funktionen und Lizenz"
-description: "Was Your App kann, auf welchen Plattformen die App läuft, wie Sie mitwirken und unter welcher Open-Source-Lizenz sie steht."
-keywords: "Your App Funktionen, Passwort-Generator Lizenz, Passphrase, Desktop-App, Open Source"
+title: "Über Passkey: Funktionen und Lizenz"
+description: "Was Passkey kann, auf welchen Plattformen die App läuft, wie Sie mitwirken und unter welcher Open-Source-Lizenz sie steht."
+keywords: "Passkey Funktionen, Passwort-Generator Lizenz, Passphrase, Desktop-App, Open Source"
 eyebrow: "Über"
-headline: "Über Your App"
+headline: "Über Passkey"
 lead: "Ein Passwort-Generator für den Desktop, kostenlos und quelloffen, entwickelt von seinen Mitwirkenden."
 lang_code: "DE"
 locale_path: "/de/"
 label_skip: "Zum Hauptinhalt springen"
-label_home: "Your App Startseite"
+label_home: "Passkey Startseite"
 label_menu: "Menü"
 label_nav: "Hauptnavigation"
 label_langs: "Sprache"
@@ -40,7 +40,7 @@ foot_security: "Sicherheitsrichtlinie"
 foot_site: "Diese Website"
 foot_site_source: "Quellcode der Website"
 foot_sitemap: "Sitemap"
-foot_licence: "Your App ist freie Software unter der MIT-Lizenz."
+foot_licence: "Passkey ist freie Software unter der MIT-Lizenz."
 foot_built: "Erstellt mit"
 cta_primary: "Herunterladen"
 cta_secondary: "Über die App"
@@ -56,10 +56,10 @@ alt_es: "/es/about/"
 es_current: ""
 alt_fr: "/fr/about/"
 fr_current: ""
-brand_name: "Your App"
-brand_word: "Your"
-brand_word_accent: " App"
-software_name: "Your App"
+brand_name: "Passkey"
+brand_word: "Passkey"
+brand_word_accent: ""
+software_name: "Passkey"
 software_os: "macOS, Linux, Windows"
 license_json: "[\"https://opensource.org/licenses/MIT\"]"
 repo_url: "https://example.com/your-app/source/"
@@ -80,7 +80,7 @@ software_description: "Ein Passwort-Generator für macOS, Linux und Windows: sta
 ---
 ## Was macht die App?
 
-Your App erzeugt ein starkes, einzigartiges und zufälliges Passwort für
+Passkey erzeugt ein starkes, einzigartiges und zufälliges Passwort für
 Sie. Sie legen die Länge und die Zeichenarten fest oder lassen eine
 Passphrase aus mehreren Wörtern mit einem Trennzeichen erstellen, und die
 App erzeugt sie auf Ihrem Gerät.
@@ -102,7 +102,7 @@ macOS, Linux und Windows.
 
 ## Wie wird versioniert?
 
-Your App folgt der semantischen Versionierung. Die
+Passkey folgt der semantischen Versionierung. Die
 [Download-Seite](https://example.com/your-app/download/) listet jede
 Version und ihre Änderungen.
 
@@ -114,9 +114,9 @@ bevor Sie eine Änderung vorschlagen.
 
 ## Unter welcher Lizenz steht die App?
 
-Your App ist freie Software unter der MIT-Lizenz.
+Passkey ist freie Software unter der MIT-Lizenz.
 
 ## Wer entwickelt die App?
 
-Your App wird von ihren Mitwirkenden entwickelt. Schreiben Sie an
+Passkey wird von ihren Mitwirkenden entwickelt. Schreiben Sie an
 [hello@example.com](mailto:hello@example.com).

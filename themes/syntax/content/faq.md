@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "FAQ: questions about Your library"
+title: "FAQ: questions about Syntax"
 description: "Answers to common questions about Your library: formats, limits, licences and the playground."
 keywords: "parser library, playground, documentation"
 author: "Your name"

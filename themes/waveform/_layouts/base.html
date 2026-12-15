@@ -21,7 +21,14 @@
     {{#if social_image}}<meta property="og:image" content="{{social_image}}" />
     <meta property="og:image:alt" content="{{social_image_alt}}" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="{{social_image}}" />{{/if}}
+    <meta name="twitter:image" content="{{social_image}}" />
+    {{else}}
+    <meta property="og:image" content="{{site_url}}images/screenshot.png" />
+    <meta property="og:image:alt" content="{{title}}" />
+    <meta property="og:image:width" content="1500" />
+    <meta property="og:image:height" content="1000" />
+    <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
+    {{/if}}
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="{{theme_color_light}}" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="{{theme_color_dark}}" media="(prefers-color-scheme: dark)" />
@@ -30,6 +37,7 @@
     {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" />{{/if}}
     <link rel="manifest" href="{{site_path}}manifest.json" />
     {{> partials/jsonld}}
+    <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
     <link rel="stylesheet" href="{{site_path}}styles.css" />
     <script src="{{site_path}}theme-init.js"></script>
   </head>

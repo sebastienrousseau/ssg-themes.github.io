@@ -3,7 +3,7 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Terms"
+title: "Terms | Profile"
 name: "Terms"
 subtitle: "The terms of use of this site."
 description: "Terms of use for this sample site."

@@ -1,6 +1,6 @@
 ---
-title: "Get started: Your Library"
-description: "Install Your Library, parse your first document and learn the default limits for untrusted input."
+title: "Lapis quick start | Install and try a query"
+description: "Start the Lapis documentation demo with a small input and see the result in the playground."
 keywords: "documentation, getting-started"
 layout: "doc"
 language: "en"
@@ -21,8 +21,8 @@ toc_2: "Your first document"
 toc_2_id: "first"
 toc_3: "Limits"
 toc_3_id: "limits"
-name: "Your Library"
-short_name: "Your Library"
+name: "Lapis"
+short_name: "Lapis"
 author: "Your Team"
 lang_code: "EN"
 lang_change: "Change language"
@@ -37,7 +37,7 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Your Library documentation home page"
+og_image_alt: "Lapis documentation home page"
 org_type: "Organization"
 org_name: "Your Team"
 org_url: "https://example.com/"
@@ -112,6 +112,8 @@ side_1_cur: " aria-current=\"page\""
 side_2_cur: ""
 side_3_cur: ""
 ---
+
+Use a small input you can read in one glance. This makes it easier to check whether the query selected the intended field. Compare the format reference before using data from a different tool.
 
 <h2 id="install">Install</h2>
 

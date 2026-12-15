@@ -15,7 +15,7 @@ en_current: ""
 fr_current: ' aria-current="true"'
 name: "Stablo"
 short_name: "ST"
-tagline: "Notes sur la fabrication du web, lentement et volontairement."
+tagline: "Dans les coulisses d’un magazine indépendant."
 slug_archive: "archives"
 slug_about: "a-propos"
 nav_home: "Accueil"
@@ -46,8 +46,8 @@ footer_note: "Un thème de blog pour Static Site Generator, publié sous licence
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
 screenshot_alt: "La page d'accueil du blog : articles en vedette avec catégories, auteurs et dates."
 translation_key: "archive"
-title: "Archives — Stablo"
-description: "Tous les articles de Stablo au même endroit, du plus récent au plus ancien. Parcourez les archives par date, lisez les résumés et ouvrez un article."
+title: "Stablo | Archives du magazine indépendant"
+description: "Parcourez les articles sur l’édition, la photographie de reportage et la publication bilingue."
 keywords: "archive, blog"
 eyebrow: "Archives"
 headline: "Archives"
@@ -59,6 +59,6 @@ label_theme_dark: "Dark"
 
 | Article | Catégorie | Auteur | Date |
 | --- | --- | --- | --- |
-| [Mesurer plutôt que déclarer](/stablo/fr/posts/mesurer-plutot-que-declarer/) | Artisanat | Ada Whitfield | 21 août 2026 |
-| [Le coût réel d'un en-tête fixe](/stablo/fr/posts/le-cout-d-un-en-tete-fixe/) | Design | Ada Whitfield | 12 août 2026 |
-| [Écrire pour deux langues dès le départ](/stablo/fr/posts/ecrire-pour-deux-langues/) | Écriture | Inès Moreau | 3 août 2026 |
+| [Préparer un tirage à partir des commandes](/stablo/fr/posts/mesurer-plutot-que-declarer/) | Édition | Ada Whitfield | 21 août 2026 |
+| [Donner de la place aux photos d’un magazine](/stablo/fr/posts/le-cout-d-un-en-tete-fixe/) | Photographie | Ada Whitfield | 12 août 2026 |
+| [Publier un numéro dans deux langues](/stablo/fr/posts/ecrire-pour-deux-langues/) | Rédaction | Inès Moreau | 3 août 2026 |

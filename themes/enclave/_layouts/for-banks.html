@@ -1,0 +1,106 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!--
+  For banks and regulated firms: the evidence a risk, security or
+  procurement review asks for, each item resolving to an artefact the
+  reader can fetch. The verify commands were run against the release
+  named in the panel. Every word comes from the page front matter or
+  from the published repository.
+-->
+<section class="page-hero banks-hero">
+  <div class="container banks-hero-inner">
+    <div class="banks-hero-copy">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol><li><a href="{{site_path}}">Home</a></li><li aria-current="page">{{breadcrumb_name}}</li></ol>
+      </nav>
+      <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+      <h1>{{headline}}</h1>
+      <p class="lead hero-lead">{{lead}}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#evidence">See the evidence</a>
+        <a class="btn btn-secondary" href="{{site_path}}security/">Read the security model</a>
+      </div>
+      <p class="spec-line">Last reviewed <time datetime="{{last_reviewed}}">{{last_reviewed_label}}</time></p>
+    </div>
+
+    <figure class="verify-panel theme-dark">
+      <figcaption class="verify-bar"><span class="verify-title">Verify a release yourself</span><span class="verify-note">No account, no NDA</span></figcaption>
+      <ol class="verify-steps">
+        <li><p class="verify-label">Fetch the crate and its checksums</p><pre tabindex="0"><code>gh release download v{{verified_version}} \
+  -R {{verify_owner}}/{{verify_crate}} \
+  --pattern '{{verify_crate}}-{{verified_version}}.crate*' \
+  --pattern 'SHA256SUMS'</code></pre></li>
+        <li><p class="verify-label">Check every file against SHA256SUMS</p><pre tabindex="0"><code>shasum -a 256 -c SHA256SUMS --ignore-missing</code></pre><p class="verify-result"><span aria-hidden="true">✓</span> OK for every file</p></li>
+        <li><p class="verify-label">Verify the SLSA build provenance</p><pre tabindex="0"><code>gh attestation verify --owner {{verify_owner}} \
+  {{verify_crate}}-{{verified_version}}.crate</code></pre><p class="verify-result"><span aria-hidden="true">✓</span> Exit 0</p></li>
+        <li><p class="verify-label">Verify the keyless cosign signature</p><pre tabindex="0"><code>cosign verify-blob \
+  --certificate-identity-regexp \
+    '^https://github\.com/{{verify_owner}}/{{verify_crate}}/' \
+  --certificate-oidc-issuer \
+    https://token.actions.githubusercontent.com \
+  --bundle {{verify_crate}}-{{verified_version}}.crate.sigstore.json \
+  {{verify_crate}}-{{verified_version}}.crate</code></pre><p class="verify-result"><span aria-hidden="true">✓</span> Verified OK</p></li>
+      </ol>
+      <p class="verify-foot">{{verified_note}}</p>
+    </figure>
+  </div>
+</section>
+{{#if photo}}<picture>
+  <source type="image/avif" srcset="{{photo}}-wide-768.avif 768w, {{photo}}-wide-1280.avif 1280w, {{photo}}-wide-1920.avif 1920w" sizes="(min-width: 48rem) 760px, calc(100vw - 2rem)" />
+  <img class="page-photo" src="{{photo}}-wide-1280.webp" srcset="{{photo}}-wide-768.webp 768w, {{photo}}-wide-1280.webp 1280w, {{photo}}-wide-1920.webp 1920w" sizes="(min-width: 48rem) 760px, calc(100vw - 2rem)" width="1280" height="640" alt="{{photo_alt}}" loading="lazy" decoding="async" />
+</picture>{{/if}}
+
+<section class="section" id="evidence" aria-labelledby="evidence-heading">
+  <div class="container">
+    <div class="section-head section-head-centred">
+      <p class="eyebrow">{{evidence_eyebrow}}</p>
+      <h2 id="evidence-heading">{{evidence_heading}}</h2>
+      <p class="lead">{{evidence_lead}}</p>
+    </div>
+    <ul class="evidence-grid">
+      <li class="evidence-item"><p class="evidence-label">{{evidence_1_label}}</p><a class="evidence-link" href="{{evidence_1_href}}">{{evidence_1_link}}</a><p>{{evidence_1_text}}</p></li>
+      <li class="evidence-item"><p class="evidence-label">{{evidence_2_label}}</p><a class="evidence-link" href="{{evidence_2_href}}">{{evidence_2_link}}</a><p>{{evidence_2_text}}</p></li>
+      <li class="evidence-item"><p class="evidence-label">{{evidence_3_label}}</p><a class="evidence-link" href="{{evidence_3_href}}">{{evidence_3_link}}</a><p>{{evidence_3_text}}</p></li>
+      <li class="evidence-item"><p class="evidence-label">{{evidence_4_label}}</p><a class="evidence-link" href="{{evidence_4_href}}">{{evidence_4_link}}</a><p>{{evidence_4_text}}</p></li>
+      <li class="evidence-item"><p class="evidence-label">{{evidence_5_label}}</p><a class="evidence-link" href="{{evidence_5_href}}">{{evidence_5_link}}</a><p>{{evidence_5_text}}</p></li>
+      <li class="evidence-item"><p class="evidence-label">{{evidence_6_label}}</p><a class="evidence-link" href="{{evidence_6_href}}">{{evidence_6_link}}</a><p>{{evidence_6_text}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section-soft" id="review" aria-labelledby="review-heading">
+  <div class="container">
+    <div class="section-head section-head-centred">
+      <p class="eyebrow">{{review_eyebrow}}</p>
+      <h2 id="review-heading">{{review_heading}} <span class="h-muted">{{review_heading_muted}}</span></h2>
+      <p class="lead">{{review_lead}}</p>
+    </div>
+    <div class="review-table-wrap" tabindex="0" role="region" aria-labelledby="review-heading">
+      <table class="review-table">
+        <thead><tr><th scope="col">The question</th><th scope="col">The answer</th><th scope="col">Where to check</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">{{review_1_q}}</th><td>{{review_1_a}}</td><td><a href="{{review_1_href}}">{{review_1_link}}</a></td></tr>
+          <tr><th scope="row">{{review_2_q}}</th><td>{{review_2_a}}</td><td><a href="{{review_2_href}}">{{review_2_link}}</a></td></tr>
+          <tr><th scope="row">{{review_3_q}}</th><td>{{review_3_a}}</td><td><a href="{{review_3_href}}">{{review_3_link}}</a></td></tr>
+          <tr><th scope="row">{{review_4_q}}</th><td>{{review_4_a}}</td><td><a href="{{review_4_href}}">{{review_4_link}}</a></td></tr>
+          <tr><th scope="row">{{review_5_q}}</th><td>{{review_5_a}}</td><td><a href="{{review_5_href}}">{{review_5_link}}</a></td></tr>
+          <tr><th scope="row">{{review_6_q}}</th><td>{{review_6_a}}</td><td><a href="{{review_6_href}}">{{review_6_link}}</a></td></tr>
+          <tr><th scope="row">{{review_7_q}}</th><td>{{review_7_a}}</td><td><a href="{{review_7_href}}">{{review_7_link}}</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cta-row cta-centred review-cta">
+      <a class="btn btn-primary" href="#evidence">See the evidence</a>
+      <a class="btn btn-secondary" href="{{site_path}}security/">Read the security model</a>
+    </div>
+  </div>
+</section>
+
+<section class="section page-body">
+  <div class="container page-column">
+    <article class="prose content-body">
+      {{!content}}
+    </article>
+  </div>
+</section>
+{{/block}}

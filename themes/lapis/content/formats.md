@@ -1,6 +1,6 @@
 ---
-title: "Formats: Your Library"
-description: "The document formats and encodings Your Library reads and writes."
+title: "Lapis supported formats | Input and output reference"
+description: "Compare the input and output formats used in the Lapis documentation demo before you choose an integration."
 keywords: "documentation, formats"
 layout: "doc"
 language: "en"
@@ -21,8 +21,8 @@ toc_2: "Formats it writes"
 toc_2_id: "write"
 toc_3: "Encodings"
 toc_3_id: "encodings"
-name: "Your Library"
-short_name: "Your Library"
+name: "Lapis"
+short_name: "Lapis"
 author: "Your Team"
 lang_code: "EN"
 lang_change: "Change language"
@@ -37,7 +37,7 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Your Library documentation home page"
+og_image_alt: "Lapis documentation home page"
 org_type: "Organization"
 org_name: "Your Team"
 org_url: "https://example.com/"
@@ -112,6 +112,8 @@ side_1_cur: ""
 side_2_cur: " aria-current=\"page\""
 side_3_cur: ""
 ---
+
+Choose the format your downstream tools can read. If you change an existing integration, test a round trip on a small representative file before switching data sources.
 
 <h2 id="read">Formats it reads</h2>
 

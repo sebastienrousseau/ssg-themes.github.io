@@ -2,7 +2,7 @@
 name: "Spectrum"
 short_name: "Spectrum"
 title: "Accessibilité | Spectrum"
-description: "L'objectif d'accessibilité de ce site et comment signaler un obstacle."
+description: "Spectrum · L'objectif d'accessibilité de ce site et comment signaler un obstacle."
 keywords: "déclaration d'accessibilité, wcag"
 author: "SSG Theme Suite"
 date: "2026-12-08"

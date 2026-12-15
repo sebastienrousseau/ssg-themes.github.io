@@ -1,6 +1,6 @@
 ---
-title: "Playground: Your Library"
-description: "Paste a document and check it in your browser: the playground reports the root element and counts the elements, with nothing sent to a server."
+title: "Lapis playground | Try a document query"
+description: "Use the Lapis playground to try a small document and inspect the query result in the browser."
 keywords: "documentation, playground"
 layout: "doc"
 language: "en"
@@ -19,8 +19,8 @@ toc_1: "Try it in your browser"
 toc_1_id: "try"
 toc_2: "Bring your own engine"
 toc_2_id: "engine"
-name: "Your Library"
-short_name: "Your Library"
+name: "Lapis"
+short_name: "Lapis"
 author: "Your Team"
 lang_code: "EN"
 lang_change: "Change language"
@@ -35,7 +35,7 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Your Library documentation home page"
+og_image_alt: "Lapis documentation home page"
 org_type: "Organization"
 org_name: "Your Team"
 org_url: "https://example.com/"
@@ -110,6 +110,8 @@ side_1_cur: ""
 side_2_cur: ""
 side_3_cur: " aria-current=\"page\""
 ---
+
+Start with the sample and change one part of the query at a time. Compare the output after each change so you can see which field was selected.
 
 <div class="playground-box" id="doc-playground">
 <div class="playground-header">

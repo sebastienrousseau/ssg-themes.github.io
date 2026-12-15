@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: cinquante-neuf thèmes contrôlés pour Static Site Generator"
-description: "Cinquante-neuf thèmes distincts pour Static Site Generator, couvrant l’édition, les portfolios, la finance, le commerce et les outils pour développeurs, chaque promesse étant vérifiée par un contrôle en CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
+title: "Thèmes pour Static Site Generator | Démonstrations et téléchargements"
+description: "Explorez des thèmes de sites statiques pour la documentation, les portfolios, les publications et les sites produits. Consultez les démonstrations et téléchargez les sources."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
-headline: "Cinquante-neuf thèmes. Une architecture. Chaque promesse vérifiée."
-lead: "Cinquante-neuf thèmes couvrent désormais l’édition, les portfolios, les produits, la finance, le commerce, la santé, le sport et les outils pour développeurs. Chacun possède son propre système de design et son jeu de gabarits, sur une architecture de templates partagée. Les chiffres ci-dessous sont produits par des contrôles exécutés à chaque commit: aucun badge de score n’est codé en dur ici."
+headline: "À chaque projet, sa mise en page."
+lead: "Un guide technique ne se lit pas comme un magazine ou une page de lancement. Explorez les démonstrations, choisissez un thème adapté à votre projet et téléchargez les sources."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -212,26 +212,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../stablo/images/card.webp" srcset="../stablo/images/card.webp 640w, ../stablo/images/tn.webp 900w, ../stablo/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Stablo." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="velocity">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Velocity</h3>
-          <p class="tile-subhead">Pages produit et starters. Ardoise rehaussée de bronze, rayons serrés et jeu de gabarits délibérément restreint.</p>
-          <p class="tile-callout">7 gabarits · Pages SaaS, sites de projet</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../velocity/fr/" aria-label="Voir la démo : Velocity">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/velocity.zip" aria-label="Télécharger .zip : Velocity" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/velocity.tar.gz" aria-label="Télécharger .tar.gz : Velocity" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../velocity/images/card.webp" srcset="../velocity/images/card.webp 640w, ../velocity/images/tn.webp 900w, ../velocity/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Velocity." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -1075,23 +1055,23 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="assistant">
+    <article class="tile-wrapper theme-dark" data-tile-id="avela">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
-          <h3>Assistant</h3>
+          <h3>Avela</h3>
           <p class="tile-subhead">La documentation d’un assistant IA en plusieurs langues : recherche, menus de version et de langue, barre latérale des sections, table des matières, démo de terminal interactive et dialogue de recherche et de questions hors ligne. Chaque élément de marque et chaque libellé vient du front matter.</p>
           <p class="tile-callout">3 gabarits · Page d’accueil, pages de documentation et 404, en anglais et en français</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../assistant/fr/" aria-label="Voir la démo : Assistant">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/assistant.zip" aria-label="Télécharger .zip : Assistant" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/assistant.tar.gz" aria-label="Télécharger .tar.gz : Assistant" download>.tar.gz</a>
+          <a class="button" href="../avela/fr/" aria-label="Voir la démo : Avela">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/avela.zip" aria-label="Télécharger .zip : Avela" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/avela.tar.gz" aria-label="Télécharger .tar.gz : Avela" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="../assistant/images/card.webp" srcset="../assistant/images/card.webp 640w, ../assistant/images/tn.webp 900w, ../assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Assistant." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="../avela/images/card.webp" srcset="../avela/images/card.webp 640w, ../avela/images/tn.webp 900w, ../avela/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Avela." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

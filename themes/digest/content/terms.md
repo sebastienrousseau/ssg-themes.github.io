@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Terms of use | Your library"
-description: "The terms for using this site, and the licence that applies to Your library and to the site's source: MIT."
+name: "Digest"
+short_name: "Digest"
+title: "Terms of use | Digest"
+description: "The terms for using this site, and the licence that applies to Digest and to the site's source: MIT."
 keywords: "terms of use, licence, MIT"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -38,7 +38,7 @@ repo_label: "Source code"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Digest is free software under the MIT licence."
 footer_made_in: "Sample content for the Digest theme."
 form_origin: "https://example.com"
 software_id: "library"
@@ -52,7 +52,7 @@ author_same_as: "https://example.com/about/"
 ---
 ## The software
 
-Your library is released under the MIT licence. It is provided as is, without
+Digest is released under the MIT licence. It is provided as is, without
 warranty of any kind.
 
 ## This site

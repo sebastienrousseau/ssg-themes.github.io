@@ -2,7 +2,7 @@
 name: "Fleet"
 short_name: "Fleet"
 title: "Conditions | Fleet"
-description: "Conditions d'utilisation de ce site et du contenu d'exemple."
+description: "Fleet · Conditions d'utilisation de ce site et du contenu d'exemple."
 keywords: "conditions d'utilisation"
 author: "SSG Theme Suite"
 date: "2026-12-08"

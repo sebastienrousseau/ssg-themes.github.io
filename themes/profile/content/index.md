@@ -3,10 +3,10 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Alex Morgan: writing, research and talks"
+title: "Profile | Researcher and author profile template for SSG"
 name: "Alex Morgan"
 subtitle: "Independent researcher and writer. Software, standards and the craft of explaining them."
-description: "The sample home page of the Profile theme: a personal site for one person's writing, research, talks and projects."
+description: "Bring writing, research, talks and a CV together in a personal site for academics, authors and independent practitioners."
 layout: "index"
 permalink: "https://example.com/"
 url: "https://example.com/profile/"
@@ -31,18 +31,18 @@ banner_alt: "Abstract sample photograph."
 banner_width: "1920"
 banner_height: "1187"
 hero_credentials: "<a href=\"/about/index.html\">Independent researcher and writer</a> · <a href=\"/research/index.html\">Author of sample papers</a> · Speaker at <a href=\"/speaking/index.html\">community events</a>"
-hero_headline: "Notes on software, standards and the craft of writing them down."
+hero_headline: "Writing, research and talks by Alex Morgan"
 hero_sub: "Writing, research, talks and projects from one person, in one place."
 hero_clock_caption: "Local time · Sample clock panel"
 promo_banner_title: "Have a question about a talk, a paper or a project?"
 promo_banner_sub: "Write a short note with some context. Replies usually arrive within a few working days."
 promo_secondary_label: "Newsletter"
-promo_banner_alt: "A circuit board with a glowing chip, close up."
+promo_banner_alt: "Repeating angled windows on a modern building."
 promo_secondary_url: "https://example.com/newsletter"
 ai_summary_query: ""
-promo_banner: "https://cloudcdn.pro/stocks/images/circuit_board_cityscape-1920.webp"
-promo_banner_height: "1187"
-promo_banner_width: "1920"
+promo_banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk-1200.webp"
+promo_banner_height: "742"
+promo_banner_width: "1200"
 promo_banner_url: "https://example.com/"
 atom_link: "https://example.com/rss.xml"
 item_guid: "https://example.com/rss.xml"
@@ -158,7 +158,7 @@ site_software: "Static Site Generator, Rust"
 </figure>
 <div class="offer-panel">
 <p class="offer-eyebrow">What I work on</p>
-<h2 id="what-i-do" class="offer-headline">Writing, research and talks, in one place.</h2>
+<h2 id="what-i-do" class="offer-headline">The work behind the talks</h2>
 <div class="offer-cards">
 <article class="offer-card">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>

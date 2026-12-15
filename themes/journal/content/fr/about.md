@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "À propos de Your library | Your library"
-description: "Qui maintient Your library, la bibliothèque de journalisation, comment elle est versionnée et où se trouve son code source."
+name: "Journal"
+short_name: "Journal"
+title: "À propos de Journal | Journal"
+description: "Qui maintient Journal, la bibliothèque de journalisation, comment elle est versionnée et où se trouve son code source."
 keywords: "à propos, bibliothèque de journalisation, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de Your library"
+headline: "À propos de Journal"
 lead: "Une bibliothèque de journalisation libre, écrite et maintenue au grand jour."
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
 product_os: "Linux, macOS, Windows"
@@ -32,7 +32,7 @@ manual_label: "Manuel"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Journal est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Journalisation hors du fil"
@@ -63,9 +63,9 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Qui développe Your library ?
+## Qui développe Journal ?
 
-Your library est écrite par les mainteneurs d'Example Co et ses
+Journal est écrite par les mainteneurs d'Example Co et ses
 contributeurs. Toute personne ayant proposé une modification est créditée
 dans le dépôt.
 
@@ -81,6 +81,6 @@ dans le dépôt.
 
 ## Comment est-elle versionnée ?
 
-Your library suit le versionnage sémantique. Les changements incompatibles
+Journal suit le versionnage sémantique. Les changements incompatibles
 sont listés dans le [journal des modifications](/fr/changelog/) et expliqués
 dans le [guide de migration](/fr/migration/).

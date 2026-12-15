@@ -2,7 +2,7 @@
   "name": "apex",
   "title": "Apex",
   "category": "Portfolio",
-  "version": "2.0.0",
+  "version": "0.0.1",
   "description": "Executive portfolio theme: template inheritance, AAA-gated colour tokens, zero third-party requests.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/apex/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Consulting portfolio",
+  "catalogue_description": "Lead with a project photograph, show outcomes with a metrics grid, and give prospective clients a clear route to your services and contact page."
 }

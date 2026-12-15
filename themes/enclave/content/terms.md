@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Terms of use | Your library"
-description: "The licence that applies to Your library and to the content of this site."
+name: "Enclave"
+short_name: "Enclave"
+title: "Terms of use | Enclave"
+description: "The licence that applies to Enclave and to the content of this site."
 keywords: "terms, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Terms"
 headline: "Terms of use"
 lead: "Plain terms: an open licence for the code, and for this site."
-brand_name: "Your library"
+brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Enclave is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -61,9 +61,9 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Which licence applies to Your library?
+## Which licence applies to Enclave?
 
-Your library is free software under the MIT licence. It is provided as is,
+Enclave is free software under the MIT licence. It is provided as is,
 without warranty of any kind.
 
 ## Which licence applies to this website?

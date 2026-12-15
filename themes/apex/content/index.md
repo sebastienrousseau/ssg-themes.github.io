@@ -1,8 +1,8 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Apex — executive portfolio theme for SSG"
-description: "A production-ready portfolio theme for Static Site Generator: WCAG 2.2 AA verified in CI, zero third-party requests, and a token system you can re-skin without touching a layout."
+title: "Apex | Consulting portfolio template for SSG"
+description: "Lead with a project photograph, show outcomes with a metrics grid, and give prospective clients a clear route to your services and contact page."
 keywords: "apex, ssg theme, static site generator, portfolio theme, accessible theme"
 author: "SSG Theme Suite"
 date: "2026-08-11"

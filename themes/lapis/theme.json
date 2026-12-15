@@ -5,7 +5,7 @@
   "category": "Documentation",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Documentation theme for a library with a playground, in Luminous Blue: a sticky top bar with centred links, a call-to-action pill and a language menu, a navy home banner with wave artwork, terminal-style code tabs, feature cards and a comparison table, navy page bands over docs pages with a sidebar, breadcrumbs, contents and pager, an in-browser playground page and a 404, on AAA-gated light and dark tokens. Every brand string comes from front matter.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/lapis/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "API documentation and playground",
+  "catalogue_description": "Teach a developer library through a reference sidebar, code examples and an in-browser playground on a blue documentation layout."
 }

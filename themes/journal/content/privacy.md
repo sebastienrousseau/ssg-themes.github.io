@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Privacy | Your library"
-description: "What this site collects: the contact form, and the theme preference stored in your browser."
+name: "Journal"
+short_name: "Journal"
+title: "Privacy | Journal"
+description: "Journal · What this site collects: the contact form, and the theme preference stored in your browser."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Privacy"
 headline: "What this site collects"
 lead: "Very little, and nothing that identifies you unless you send a message."
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
 product_os: "Linux, macOS, Windows"
@@ -32,7 +32,7 @@ manual_label: "User manual"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Journal is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Off-thread logging"
@@ -79,6 +79,6 @@ the technical data any web request carries, such as your IP address.
 The contact form posts your name, email address and message to the form
 service set by the site. They are used only to reply to you.
 
-## Does Your library send data anywhere?
+## Does Journal send data anywhere?
 
 Only where you tell it to. The library writes to your system log or standard output, and the exporter sends records to the collector you configure. Nothing is sent to the maintainers.

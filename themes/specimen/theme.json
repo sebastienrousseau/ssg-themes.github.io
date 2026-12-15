@@ -5,7 +5,7 @@
   "category": "Marketing",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "A typeface specimen: a sticky top bar, a navy hero, one row per weight and style of the family, a right-to-left page for a second script, a prose page and a 404, on AAA-gated blue light and dark tokens. Every name, link and font stylesheet comes from front matter, and the sample ships no font files.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/specimen/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Typeface specimen website",
+  "catalogue_description": "Show font styles and web usage on an editorial page that gives readers room to compare how a typeface looks and behaves."
 }

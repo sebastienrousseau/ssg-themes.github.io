@@ -1,7 +1,7 @@
 {
   "name": "intent",
   "display_name": "Intent",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "license": "MIT",
   "category": "Portfolio",
   "description": "Editorial design-portfolio theme with monochrome fields, studio colour and structured case studies.",
@@ -9,5 +9,13 @@
   "homepage": "https://themes.static-site-generator.com/intent/",
   "demosite": "https://themes.static-site-generator.com/intent/",
   "screenshot": "images/screenshot.png",
-  "features": ["dark-mode", "wcag-aaa-tokens", "structured-data", "agent-discovery", "responsive-navigation"]
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Independent design portfolio",
+  "catalogue_description": "Use editorial type and selected work to explain a designer’s approach, then lead readers into case studies and contact information."
 }

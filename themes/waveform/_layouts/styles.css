@@ -1245,3 +1245,43 @@ th {
     display: none;
   }
 }
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.026em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}
+
+/* A calm introduction leaves room for the live wave demonstrations. */
+.editorial-hero {
+  display: grid;
+  justify-items: center;
+  gap: var(--sk-unit);
+  padding-block: clamp(3rem, 2rem + 5vw, 7rem);
+  text-align: center;
+}
+.editorial-hero :is(h1, p) { margin: 0; }
+.editorial-hero h1 {
+  max-inline-size: 15ch;
+  font-size: clamp(2.75rem, 1.4rem + 5vw, 5.75rem);
+  line-height: 1.04;
+  text-wrap: balance;
+}
+.editorial-hero > p:not(.eyebrow, .cta-row) {
+  max-inline-size: 50ch;
+  color: var(--ink-soft);
+  font-size: clamp(1.125rem, 1rem + .45vw, 1.375rem);
+}
+.editorial-hero .cta-row { justify-content: center; }

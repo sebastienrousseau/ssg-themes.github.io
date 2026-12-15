@@ -2,7 +2,7 @@
 name: "Spectrum"
 short_name: "Spectrum"
 title: "Privacy | Spectrum"
-description: "What this site collects: no cookies, no analytics, and contact messages only when you send one."
+description: "Spectrum · What this site collects: no cookies, no analytics, and contact messages only when you send one."
 keywords: "privacy policy, cookies, analytics"
 author: "SSG Theme Suite"
 date: "2026-12-08"

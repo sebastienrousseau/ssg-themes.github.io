@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Your library: structured logging that stays off your hot path"
-description: "Your library is a sample structured logging library: a ring buffer on the calling thread, formatting in the background, many output formats and native system sinks."
+name: "Journal"
+short_name: "Journal"
+title: "Journal | Structured logging library website template for SSG"
+description: "Show log capture and integration details with developer examples, tests and notes on the platforms the library supports."
 keywords: "logging library, structured logging, json logs, opentelemetry, rust"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "index"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Open-source logging library"
-headline: "Structured logging that stays off your hot path"
-lead: "Your library hands each record to a background thread through a ring buffer, so a log call costs the caller almost nothing."
-brand_name: "Your library"
+headline: "Read the events behind an application incident"
+lead: "See how structured fields travel from an application to its logs, then compare the integration options."
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
 product_os: "Linux, macOS, Windows"
@@ -32,7 +32,7 @@ manual_label: "User manual"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Journal is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Off-thread logging"
@@ -124,12 +124,12 @@ highlight_3_link: "Connect an agent"
 highlight_3_text: "An MCP server that lets an AI agent tail, filter and summarise log files."
 install_heading: "A structured record in a few lines of Rust"
 install_lead: "Initialise once, keep the guard, and fire records from anywhere."
-install_label: "Ways to install Your library"
+install_label: "Ways to install Journal"
 install_1: "cargo add your-library"
 install_2: "cargo install your-library-cli"
 code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::Log;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() \u007b\n    <span class\u003d\"syn-comment\">// Dropping the guard flushes pending records.</span>\n    <span class\u003d\"syn-keyword\">let</span> _guard \u003d your_library::<span class\u003d\"syn-function\">init</span>();\n\n    Log::<span class\u003d\"syn-function\">info</span>(<span class\u003d\"syn-string\">\"User signed in\"</span>)\n        .<span class\u003d\"syn-function\">component</span>(<span class\u003d\"syn-string\">\"auth\"</span>)\n        .<span class\u003d\"syn-function\">with</span>(<span class\u003d\"syn-string\">\"user_id\"</span>, <span class\u003d\"syn-number\">42</span>)\n        .<span class\u003d\"syn-function\">fire</span>();\n\u007d"
 trust_heading: "Checked by more than its own tests"
-trust_lead: "Your library tests its engine under a concurrency checker, fuzzes the inputs it parses, and signs what it releases."
+trust_lead: "Journal tests its engine under a concurrency checker, fuzzes the inputs it parses, and signs what it releases."
 trust_text: "The security page lists what has and has not been checked."
 trust_cta: "Read the security page"
 metric_1_label: "Unsafe code"
@@ -158,9 +158,9 @@ stream_4: "your-library-report: log summaries"
 stream_5: "your-library-mcp: MCP server"
 stream_6: "your-library-otlp: OTLP/HTTP export"
 ---
-## What is Your library?
+## What is Journal?
 
-Your library is a free, open-source structured logging library for Rust. A
+Journal is a free, open-source structured logging library for Rust. A
 log call checks the level, copies the record into a ring buffer and returns;
 a background thread formats it and writes it to the sink you chose.
 
@@ -177,5 +177,5 @@ synchronously instead. The [FAQ](/faqs/) covers the trade-off.
 
 ## Who makes it?
 
-Your library is written by the maintainers at Example Co and its
+Journal is written by the maintainers at Example Co and its
 contributors. Read more on the [about page](/about/).

@@ -5,7 +5,7 @@
   "category": "Marketing",
   "tier": "site",
   "origin": "https://example.com",
-  "version": "1.0.0",
+  "version": "0.0.1",
   "description": "Site for a small studio or agency: a white top bar with a three-state colour mode control, a deep navy hero band with an eyebrow and two calls to action, warm paper prose pages, a contact form and a 404, on AAA-gated light, dark and Display P3 tokens. Every brand string comes from front matter.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -14,5 +14,7 @@
   "demosite": "https://themes.static-site-generator.com/studio/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Professional services studio website",
+  "catalogue_description": "Describe a studio’s services, working process and fit for prospective clients with an approachable, structured landing page."
 }

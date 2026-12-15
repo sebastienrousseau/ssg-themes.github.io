@@ -2,7 +2,7 @@
   "name": "stablo",
   "title": "Stablo",
   "category": "Blog",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "description": "Editorial blog theme: centred wordmark, large featured cards, category labels and author bylines. AAA-gated tokens, English and French.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/stablo/",
   "min_ssg_version": "0.0.56",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Editorial magazine and blog",
+  "catalogue_description": "Feature stories and explore topics with an image-led layout suited to a publication with multiple sections."
 }

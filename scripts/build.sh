@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio relay passphrase signal stablo steward velocity visage vista voxt profile fleet keystone spectrum enclave journal entropy vault remit ride statement launch digest passkey toolkit metadata orbit specimen studio syntax pipeline scaffold almanac document keyless arena assistant settlement workspace waveform handbook manual counsel lapis)
+THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio relay passphrase signal stablo steward visage vista voxt profile fleet keystone spectrum enclave journal entropy vault remit ride statement launch digest passkey toolkit metadata orbit specimen studio syntax pipeline scaffold almanac document keyless arena avela settlement workspace waveform handbook manual counsel lapis)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:
@@ -213,7 +213,7 @@ fi
 # live and may have inbound links, so dropping the mirror without a
 # redirect would turn working URLs into 404s.
 #
-# `kaishi` was also on this list, redirecting to velocity. It is a theme in
+# Kaishi is retained as an independent theme. It is a theme in
 # its own right again, so /kaishi/ now serves that theme and the redirect is
 # deliberately gone — the path resolves, just to different content.
 #
@@ -256,7 +256,7 @@ CSS
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Moved to ${target} — SSG Themes</title>
-    <meta name="description" content="The ${legacy} theme was renamed to ${target}. This page redirects to its new home." />
+    <meta name="description" content="The ${legacy} theme is available at ${target}. This page redirects to its new home." />
 
     <!-- The same policy every theme page carries. This stub used to relax
          style-src to 'unsafe-inline' for the one inline style block it
@@ -275,7 +275,7 @@ CSS
          that unfurls this URL should show the theme it redirects to. -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="${target} — SSG Themes" />
-    <meta property="og:description" content="The ${legacy} theme was renamed to ${target}." />
+    <meta property="og:description" content="The ${legacy} theme is available at ${target}." />
     <meta property="og:url" content="${SHOWCASE_BASE_URL}/${target}/" />
     <meta property="og:image" content="${SHOWCASE_BASE_URL}/${target}/images/screenshot.png" />
     <meta name="twitter:card" content="summary_large_image" />
@@ -286,8 +286,8 @@ CSS
   </head>
   <body>
     <main>
-      <h1>This theme was renamed</h1>
-      <p><code>${legacy}</code> is now <strong>${target}</strong>.</p>
+      <h1>This theme has moved</h1>
+      <p>Continue to <strong>${target}</strong>.</p>
       <p><a href="${SHOWCASE_BASE_URL}/${target}/">Continue to ${target}</a></p>
     </main>
   </body>
@@ -304,6 +304,7 @@ HTML
 # hshlib, password-generator, minifunctions) have nothing to keep.
 # Keep in step with LEGACY_PATHS in scripts/validate.py.
 LEGACY_RENAMES=(
+  assistant:avela
   audioanalyser:spectrum
   corrallib:fleet
   crypto-service:vault
@@ -318,6 +319,9 @@ LEGACY_RENAMES=(
 )
 
 if [[ "${TARGET}" == "all" ]]; then
+  rm -rf public/velocity
+  rm -f public/downloads/velocity.zip public/downloads/velocity.tar.gz
+  emit_legacy_redirect velocity kaishi
   emit_legacy_redirect portfolio apex
   for pair in "${LEGACY_RENAMES[@]}"; do
     legacy="${pair%%:*}"
@@ -438,19 +442,24 @@ Sitemap: ${SHOWCASE_BASE_URL}/sitemap.xml
 EOF
   echo "==> robots.txt -> ${SHOWCASE_BASE_URL}/sitemap.xml"
 
-  # A sitemap index rather than a copy of one theme's sitemap: it points at
-  # each theme's own, which the generator already writes and keeps current.
-  {
-    printf '%s\n' '<?xml version="1.0" encoding="UTF-8"?>'
-    printf '%s\n' '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-    for theme in "${THEMES[@]}"; do
-      [[ -f "public/${theme}/sitemap.xml" ]] || continue
-      printf '  <sitemap><loc>%s/%s/sitemap.xml</loc></sitemap>\n' \
-        "${SHOWCASE_BASE_URL}" "${theme}"
-    done
-    printf '%s\n' '</sitemapindex>'
-  } > "public/sitemap.xml"
-  echo "==> sitemap.xml indexes $(grep -c '<sitemap>' "public/sitemap.xml") theme sitemap(s)"
+
+  if [[ "${TARGET}" == "all" ]]; then
+    # A sitemap index rather than a copy of one theme's sitemap: it points at
+    # each theme's own, which the generator already writes and keeps current.
+    {
+      printf '%s\n' '<?xml version="1.0" encoding="UTF-8"?>'
+      printf '%s\n' '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
+      printf '  <sitemap><loc>%s/catalogue-sitemap.xml</loc></sitemap>\n' "${SHOWCASE_BASE_URL}"
+      for theme in "${THEMES[@]}"; do
+        [[ -f "public/${theme}/sitemap.xml" ]] || continue
+        printf '  <sitemap><loc>%s/%s/sitemap.xml</loc></sitemap>\n' \
+          "${SHOWCASE_BASE_URL}" "${theme}"
+      done
+      printf '%s\n' '</sitemapindex>'
+    } > "public/sitemap.xml"
+    echo "==> sitemap.xml indexes $(grep -c '<sitemap>' "public/sitemap.xml") sitemap(s)"
+    python3 scripts/theme_discovery.py "${SHOWCASE_BASE_URL}"
+  fi
 fi
 
 # ssg emits no heading ids, so a theme declaring an "On this page" list
@@ -475,7 +484,7 @@ python3 scripts/anchor_headings.py public
 # whoever last edited the page. This runs last, after anchoring: adding
 # heading ids grows every page, so measuring before it reported a heaviest
 # page of 12.2 KB when the file finally published was 12.4 KB.
-python3 scripts/facts.py
+python3 scripts/facts.py "${TARGET}"
 
 # The AI-discovery surface is a claim like any other: JSON-LD must parse,
 # posts must carry article-level schema, and llms.txt/agents.txt must exist.

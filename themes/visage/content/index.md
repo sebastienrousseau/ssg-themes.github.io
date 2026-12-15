@@ -1,8 +1,8 @@
 ---
 name: "Visage"
 short_name: "VI"
-title: "Visage — evidence-led aesthetic health theme for SSG"
-description: "A calm clinical-aesthetics theme with generous whitespace, a centred consultation journey and privacy-first static delivery."
+title: "Visage | Personal consultation booking site template for SSG"
+description: "Give prospective clients a clear explanation of a one-to-one consultation, what to expect and what is included."
 keywords: "aesthetic clinic theme, wellness website, consultation, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

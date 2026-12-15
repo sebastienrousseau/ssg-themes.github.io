@@ -1,8 +1,8 @@
 ---
 name: "Curio"
 short_name: "CU"
-title: "Curio — AI shopping assistant theme for SSG"
-description: "A bold AI shopping theme with oversized type, modular product cards and transparent recommendation principles."
+title: "Curio | Online retail and shopping discovery template for SSG"
+description: "Lead shoppers into curated collections and product categories with a retail layout that combines editorial features and shopping guidance."
 keywords: "AI shopping theme, product discovery, ecommerce assistant, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

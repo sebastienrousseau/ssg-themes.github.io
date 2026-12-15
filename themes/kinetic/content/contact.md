@@ -2,7 +2,7 @@
 name: "Kinetic"
 short_name: "KN"
 title: "Contact — Kinetic"
-description: "A worked example of a contact page with a real form endpoint and a same-origin content security policy."
+description: "Kinetic · A worked example of a contact page with a real form endpoint and a same-origin content security policy."
 keywords: "kinetic contact page, contact form example"
 author: "SSG Theme Suite"
 date: "2026-08-15"

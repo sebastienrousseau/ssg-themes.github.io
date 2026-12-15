@@ -2,7 +2,7 @@
 name: "Fleet"
 short_name: "Fleet"
 title: "Confidentialité | Fleet"
-description: "Ce que ce site collecte : aucun cookie, aucune mesure d'audience, et un message de contact seulement si vous en envoyez un."
+description: "Fleet · Ce que ce site collecte : aucun cookie, aucune mesure d'audience, et un message de contact seulement si vous en envoyez un."
 keywords: "politique de confidentialité, cookies, mesure d'audience"
 author: "SSG Theme Suite"
 date: "2026-12-08"

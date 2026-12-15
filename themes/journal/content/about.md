@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "About Your library | Your library"
-description: "Who maintains Your library, the logging library, how it is versioned and where its source lives."
+name: "Journal"
+short_name: "Journal"
+title: "About the project | Journal"
+description: "Who maintains Journal, the logging library, how it is versioned and where its source lives."
 keywords: "about, logging library, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Your library"
+headline: "About Journal"
 lead: "An open-source logging library, written and maintained in the open."
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
 product_os: "Linux, macOS, Windows"
@@ -32,7 +32,7 @@ manual_label: "User manual"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Journal is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Off-thread logging"
@@ -63,9 +63,9 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## Who builds Your library?
+## Who builds Journal?
 
-Your library is written by the maintainers at Example Co and its
+Journal is written by the maintainers at Example Co and its
 contributors. Everyone who has sent a change is credited in the
 repository.
 
@@ -81,5 +81,5 @@ repository.
 
 ## How is it versioned?
 
-Your library follows Semantic Versioning. Breaking changes are listed in the
+Journal follows Semantic Versioning. Breaking changes are listed in the
 [changelog](/changelog/) and explained in the [migration guide](/migration/).

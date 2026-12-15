@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "À propos de Your library | Your library"
-description: "Qui maintient Your library, la bibliothèque de cryptographie, comment elle est versionnée et où se trouve son code source."
+name: "Enclave"
+short_name: "Enclave"
+title: "À propos de Enclave | Enclave"
+description: "Qui maintient Enclave, la bibliothèque de cryptographie, comment elle est versionnée et où se trouve son code source."
 keywords: "à propos, bibliothèque de cryptographie, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de Your library"
+headline: "À propos de Enclave"
 lead: "Une bibliothèque de cryptographie libre, écrite et maintenue au grand jour."
-brand_name: "Your library"
+brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Enclave est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -61,9 +61,9 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Qui développe Your library ?
+## Qui développe Enclave ?
 
-Your library est écrite par les mainteneurs d'Example Co et ses
+Enclave est écrite par les mainteneurs d'Example Co et ses
 contributeurs. Toute personne ayant proposé une modification est créditée
 dans le dépôt.
 
@@ -79,6 +79,6 @@ dans le dépôt.
 
 ## Comment est-elle versionnée ?
 
-Your library suit le versionnage sémantique. Les changements incompatibles
+Enclave suit le versionnage sémantique. Les changements incompatibles
 sont listés dans le [journal des modifications](/fr/changelog/) et expliqués
 dans le [guide de migration](/fr/migration/).

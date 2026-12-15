@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Guide de migration | Your library"
-description: "Comment passer à Your library depuis une autre bibliothèque de journalisation, et d'une version à l'autre."
+name: "Journal"
+short_name: "Journal"
+title: "Guide de migration | Journal"
+description: "Comment passer à Journal depuis une autre bibliothèque de journalisation, et d'une version à l'autre."
 keywords: "migration, journalisation, mise à jour"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Passer à Your library"
+headline: "Passer à Journal"
 lead: "Gardez vos appels existants, puis migrez-les à votre rythme."
 nav_migration: "true"
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
 product_os: "Linux, macOS, Windows"
@@ -33,7 +33,7 @@ manual_label: "Manuel"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Journal est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Journalisation hors du fil"
@@ -66,13 +66,13 @@ footer_feature_6_label: "Serveur MCP"
 ---
 ## Depuis une façade de journalisation
 
-Activez l'option de passerelle et initialisez Your library : les appels
+Activez l'option de passerelle et initialisez Journal : les appels
 faits avec la façade sont transmis comme enregistrements, avec leur niveau
 et leur cible.
 
 ## Correspondance des niveaux
 
-| Niveau de la façade | Your library |
+| Niveau de la façade | Journal |
 | :--- | :--- |
 | `error` | `error` |
 | `warn` | `warn` |

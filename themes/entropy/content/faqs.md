@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Frequently asked questions | Your library"
-description: "Answers about Your library: security, reproducibility, no_std, backends and the licence."
+name: "Entropy"
+short_name: "Entropy"
+title: "Frequently asked questions | Entropy"
+description: "Answers about Entropy: security, reproducibility, no_std, backends and the licence."
 keywords: "faq, random numbers, reproducible, no_std"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,7 +16,7 @@ eyebrow: "FAQ"
 headline: "Frequently asked questions"
 lead: "Short answers first; the other pages have the detail."
 nav_faqs: "true"
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Entropy is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
@@ -62,7 +62,7 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## What is Your library?
+## What is Entropy?
 
 A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences.
 
@@ -84,7 +84,7 @@ The default for simulations, games and tests; PCG when memory is tight; ChaCha20
 
 ## What does it cost, and under which licence?
 
-Nothing. Your library is free software under the MIT licence.
+Nothing. Entropy is free software under the MIT licence.
 
 <script type="application/ld+json">
 {
@@ -93,7 +93,7 @@ Nothing. Your library is free software under the MIT licence.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is Your library?",
+      "name": "What is Entropy?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences."
@@ -136,7 +136,7 @@ Nothing. Your library is free software under the MIT licence.
       "name": "What does it cost, and under which licence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing. Your library is free software under the MIT licence."
+        "text": "Nothing. Entropy is free software under the MIT licence."
       }
     }
   ]

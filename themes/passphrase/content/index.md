@@ -1,8 +1,8 @@
 ---
 name: "Passphrase"
 short_name: "Passphrase"
-title: "Passphrase: password generator theme for SSG"
-description: "A cryptographic password and passphrase generator theme: quantum-resistant entropy estimators, offline Diceware tables, and interactive configuration consoles."
+title: "Passphrase | Passphrase utility product site template for SSG"
+description: "Introduce a credential utility with a configuration console, practical usage guidance and a clear path to the tool itself."
 keywords: "password generator theme, cryptography theme, security theme, diceware theme, developer tools theme, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-10-10"

@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Contributing to Your library | Your library"
-description: "How to propose a change to Your library: the checks every pull request passes, commit conventions and the licence of contributions."
+name: "Enclave"
+short_name: "Enclave"
+title: "Contributing to Enclave | Enclave"
+description: "How to propose a change to Enclave: the checks every pull request passes, commit conventions and the licence of contributions."
 keywords: "contribute, pull request, open source"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Contributing"
 headline: "Contributing"
 lead: "Issues, documentation fixes and code are all welcome."
-brand_name: "Your library"
+brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Enclave is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -80,5 +80,5 @@ with a subject in the imperative of 50 characters or fewer.
 
 ## Licence of contributions
 
-Your library is released under the MIT licence, and so is every
+Enclave is released under the MIT licence, and so is every
 contribution to it.

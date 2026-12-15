@@ -28,7 +28,7 @@
                font-src 'self';
                connect-src 'self';
                manifest-src 'self';
-               form-action 'none'"
+               form-action {{#if support_form_origin}}{{support_form_origin}}{{else}}'none'{{/if}}"
     />
 
     {{!primary}}
@@ -45,6 +45,12 @@
     <meta property="og:image:height" content="630" />
     <meta property="og:image:alt" content="{{title}}" />
     <meta name="twitter:image" content="{{social_image}}" />
+    {{else}}
+    <meta property="og:image" content="{{site_url}}images/screenshot.png" />
+    <meta property="og:image:alt" content="{{title}}" />
+    <meta property="og:image:width" content="1500" />
+    <meta property="og:image:height" content="1000" />
+    <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
     {{/if}}
 
     <link rel="canonical" href="{{permalink}}" />
@@ -105,6 +111,7 @@
 
     <!-- One stylesheet: the design tokens, the layout system and the
          components, in that order. -->
+    <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
     <link rel="stylesheet" href="{{site_path}}styles.css" />
     <!-- Fetched early so it is already in cache when the parser reaches its
          tag at the end of the body. Without this the browser paints the plain

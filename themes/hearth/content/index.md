@@ -1,8 +1,8 @@
 ---
 name: "Hearth"
 short_name: "HE"
-title: "Hearth — considered furniture catalogue theme for SSG"
-description: "An airy furniture catalogue with an original CSS chair study, generous product grids and material-led storytelling."
+title: "Hearth | Furniture and interiors storefront template for SSG"
+description: "Browse room collections and featured furniture, with an image-led hero and guidance on materials, comfort and everyday use."
 keywords: "furniture theme, interiors catalogue, product design, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

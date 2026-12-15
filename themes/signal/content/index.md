@@ -1,8 +1,8 @@
 ---
 name: "Signal"
 short_name: "SI"
-title: "Signal — revenue intelligence SaaS theme for SSG"
-description: "A precise AI revenue-intelligence theme with a luminous dashboard composition, modular capabilities and grounded product copy."
+title: "Signal | Growth analytics marketing site template for SSG"
+description: "Tell a product story through performance signals, capability sections and clear paths for teams comparing growth tools."
 keywords: "SaaS theme, revenue intelligence, AI marketing, dashboard, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

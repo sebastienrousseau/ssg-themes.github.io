@@ -1,6 +1,6 @@
 ---
-name: "Your Library"
-short_name: "Your Library"
+name: "Toolkit"
+short_name: "Toolkit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
@@ -8,16 +8,16 @@ language: "de-DE"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-title: "Über Your Library, eine Rust-Hilfsbibliothek"
-description: "Was Your Library abdeckt, wie sie versioniert und gepflegt wird und unter welcher Lizenz sie steht."
-keywords: "über Your Library, Rust-Bibliothek, Hilfsfunktionen, Lizenz"
+title: "Über Toolkit, eine Rust-Hilfsbibliothek"
+description: "Was Toolkit abdeckt, wie sie versioniert und gepflegt wird und unter welcher Lizenz sie steht."
+keywords: "über Toolkit, Rust-Bibliothek, Hilfsfunktionen, Lizenz"
 eyebrow: "Über"
-headline: "Über Your Library"
+headline: "Über Toolkit"
 lead: "Eine Rust-Bibliothek mit kleinen Hilfsfunktionen, entwickelt von ihren Mitwirkenden."
 lang_code: "DE"
 locale_path: "/de/"
 label_skip: "Zum Hauptinhalt springen"
-label_home: "Your Library Startseite"
+label_home: "Toolkit Startseite"
 label_menu: "Menü"
 label_nav: "Hauptnavigation"
 label_langs: "Sprache"
@@ -38,7 +38,7 @@ foot_readme: "README"
 foot_site: "Diese Website"
 foot_site_source: "Quellcode der Website"
 foot_sitemap: "Sitemap"
-foot_licence: "Your Library ist freie Software unter der MIT-Lizenz."
+foot_licence: "Toolkit ist freie Software unter der MIT-Lizenz."
 foot_built: "Erstellt mit"
 cta_primary: "Funktionen ansehen"
 cta_secondary: "API-Referenz"
@@ -53,9 +53,9 @@ alt_es: "/es/about/"
 es_current: ""
 alt_fr: "/fr/about/"
 fr_current: ""
-brand_name: "Your Library"
-brand_word: "Your"
-brand_word_accent: " Library"
+brand_name: "Toolkit"
+brand_word: "Toolkit"
+brand_word_accent: ""
 software_name: "your-library"
 software_language: "Rust"
 software_platform: "Rust stable"
@@ -80,21 +80,21 @@ package_label: "Paket"
 ---
 ## Was sie ist
 
-Your Library bündelt häufige Aufgaben in einer Abhängigkeit: Datum und
+Toolkit bündelt häufige Aufgaben in einer Abhängigkeit: Datum und
 Uhrzeit, Passwort-Hashing, Logging, QR-Codes, Zufallszahlen und
 gemeinsame Konstanten. Jede Aufgabe hat ein eigenes Modul, sodass Sie nur
 importieren, was Sie nutzen.
 
 ## Wie sie gepflegt wird
 
-Your Library folgt der semantischen Versionierung. Die
+Toolkit folgt der semantischen Versionierung. Die
 [Versionsseite](https://example.com/your-library/releases/) listet jede
 Version und ihre Änderungen, und die [Funktionsseite](/de/functions/)
 nennt für jedes Modul den Typ, mit dem Sie beginnen.
 
 ## Lizenz
 
-Your Library ist freie Software unter der MIT-Lizenz.
+Toolkit ist freie Software unter der MIT-Lizenz.
 
 ## Kontakt
 

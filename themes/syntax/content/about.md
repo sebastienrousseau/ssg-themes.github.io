@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "About: who builds Your library and why"
+title: "About: who builds Syntax and why"
 description: "Who builds Your library, how it is run and the rule that every tool ships together."
 keywords: "parser library, playground, documentation"
 author: "Your name"

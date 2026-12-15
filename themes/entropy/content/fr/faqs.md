@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Questions fréquentes | Your library"
-description: "Réponses sur Your library : sécurité, reproductibilité, no_std, moteurs et licence."
+name: "Entropy"
+short_name: "Entropy"
+title: "Questions fréquentes | Entropy"
+description: "Réponses sur Entropy : sécurité, reproductibilité, no_std, moteurs et licence."
 keywords: "faq, nombres aléatoires, reproductible, no_std"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,7 +16,7 @@ eyebrow: "FAQ"
 headline: "Questions fréquentes"
 lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Entropy est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "Un défaut rapide"
@@ -62,7 +62,7 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Qu'est-ce que Your library ?
+## Qu'est-ce que Entropy ?
 
 Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires.
 
@@ -84,7 +84,7 @@ Le moteur par défaut pour les simulations, les jeux et les tests ; PCG quand la
 
 ## Combien coûte-t-elle, et sous quelle licence ?
 
-Rien. Your library est un logiciel libre sous licence MIT.
+Rien. Entropy est un logiciel libre sous licence MIT.
 
 <script type="application/ld+json">
 {
@@ -93,7 +93,7 @@ Rien. Your library est un logiciel libre sous licence MIT.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que Your library ?",
+      "name": "Qu'est-ce que Entropy ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires."
@@ -136,7 +136,7 @@ Rien. Your library est un logiciel libre sous licence MIT.
       "name": "Combien coûte-t-elle, et sous quelle licence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rien. Your library est un logiciel libre sous licence MIT."
+        "text": "Rien. Entropy est un logiciel libre sous licence MIT."
       }
     }
   ]

@@ -59,6 +59,12 @@ def assets(pattern: re.Pattern[str], html: str) -> frozenset[str]:
     )
 
 
+def usual_assets(asset_sets: list[frozenset[str]]) -> frozenset[str]:
+    """Choose the most common set; a tied smaller set permits page extras."""
+    counts = collections.Counter(asset_sets)
+    return min(counts, key=lambda group: (-counts[group], len(group), sorted(group)))
+
+
 def main() -> int:
     themes = sorted(p.name for p in THEMES.iterdir() if p.is_dir())
     if not themes or not ROOT.is_dir():
@@ -91,7 +97,7 @@ def main() -> int:
                     failures.append(f"{theme} ({locale}) {part} differs on: {', '.join(odd)}")
             for part in ("css", "js"):
                 base = frozenset.intersection(*(chrome[part] for _, chrome in pages))
-                usual = collections.Counter(chrome[part] for _, chrome in pages).most_common(1)[0][0]
+                usual = usual_assets([chrome[part] for _, chrome in pages])
                 missing = [rel for rel, chrome in pages if not usual <= chrome[part]]
                 if missing and base != usual:
                     failures.append(

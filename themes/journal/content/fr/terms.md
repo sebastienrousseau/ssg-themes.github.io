@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Conditions d'utilisation | Your library"
-description: "La licence qui s'applique à Your library et au contenu de ce site."
+name: "Journal"
+short_name: "Journal"
+title: "Conditions d'utilisation | Journal"
+description: "La licence qui s'applique à Journal et au contenu de ce site."
 keywords: "conditions, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Conditions"
 headline: "Conditions d'utilisation"
 lead: "Des conditions simples : une licence libre pour le code, et pour ce site."
-brand_name: "Your library"
+brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
 product_os: "Linux, macOS, Windows"
@@ -32,7 +32,7 @@ manual_label: "Manuel"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Journal est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "logging-off-the-calling-thread"
 nav_feature_1_title: "Journalisation hors du fil"
@@ -63,9 +63,9 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Quelle licence s'applique à Your library ?
+## Quelle licence s'applique à Journal ?
 
-Your library est un logiciel libre sous licence MIT. Elle est fournie en
+Journal est un logiciel libre sous licence MIT. Elle est fournie en
 l'état, sans garantie d'aucune sorte.
 
 ## Quelle licence s'applique à ce site ?

@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Guide de migration | Your library"
-description: "Comment passer à Your library depuis une autre bibliothèque de nombres aléatoires, et d'une version à l'autre."
+name: "Entropy"
+short_name: "Entropy"
+title: "Guide de migration | Entropy"
+description: "Comment passer à Entropy depuis une autre bibliothèque de nombres aléatoires, et d'une version à l'autre."
 keywords: "migration, nombres aléatoires, mise à jour"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Passer à Your library"
+headline: "Passer à Entropy"
 lead: "La plupart des appels se transposent un pour un."
 nav_migration: "true"
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library est un logiciel libre sous licence MIT."
+licence_note: "Entropy est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "Un défaut rapide"
@@ -64,7 +64,7 @@ footer_feature_6_label: "no_std et WebAssembly"
 ---
 ## Depuis une autre bibliothèque de nombres aléatoires
 
-| Ailleurs | Your library |
+| Ailleurs | Entropy |
 | :--- | :--- |
 | Un générateur propre au fil | `Random::new()` |
 | Un générateur amorcé | `Random::from_u64_seed(seed)` |

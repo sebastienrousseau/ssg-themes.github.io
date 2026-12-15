@@ -2,7 +2,7 @@
 name: "Fleet"
 short_name: "Fleet"
 title: "Terms | Fleet"
-description: "Terms of use for this site and the sample content."
+description: "Fleet · Terms of use for this site and the sample content."
 keywords: "terms of use"
 author: "SSG Theme Suite"
 date: "2026-12-08"

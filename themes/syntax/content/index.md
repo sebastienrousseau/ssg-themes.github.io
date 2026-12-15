@@ -1,9 +1,9 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
-title: "Your library: a fast, strict parser for your format"
-description: "A parser library for your format, with a command line, editor support and an in-browser playground. Every test case, clear errors and one version."
+title: "Syntax | Multi-platform parser website template for SSG"
+description: "Present a parser with runtime coverage, strict parsing behaviour and entry points for developers working across different environments."
 keywords: "parser library, playground, documentation"
 author: "Your name"
 date: "2026-12-01"

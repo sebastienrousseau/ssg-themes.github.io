@@ -1,8 +1,8 @@
 ---
 name: "Relay"
 short_name: "Relay"
-title: "Relay: MCP server and connector theme for SSG"
-description: "A measured theme for verification tools: severity ledgers, evidence tables and a readout hero that puts the verdict first."
+title: "Relay | Local diagnostics tool website template for SSG"
+description: "Explain a locally run diagnostic tool with examples, a short quick start and information about how its results are handled."
 keywords: "diagnostic theme, security scanner theme, developer tools theme, MCP server testing, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-16"

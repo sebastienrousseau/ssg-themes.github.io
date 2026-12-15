@@ -1,6 +1,6 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
 title: "Conformance: what is measured on every change"
 description: "The official test suite through every tool of Your library, measured on every change rather than asserted."

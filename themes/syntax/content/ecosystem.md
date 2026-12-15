@@ -1,6 +1,6 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
 title: "The ecosystem: four tools, one version"
 description: "The library, the command line, the language server and the WebAssembly build, released together at one version number."

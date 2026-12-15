@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Privacy | Your library"
-description: "What this site collects: the contact form, and the theme preference stored in your browser."
+name: "Enclave"
+short_name: "Enclave"
+title: "Privacy | Enclave"
+description: "Enclave · What this site collects: the contact form, and the theme preference stored in your browser."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Privacy"
 headline: "What this site collects"
 lead: "Very little, and nothing that identifies you unless you send a message."
-brand_name: "Your library"
+brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Enclave is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -77,6 +77,6 @@ the technical data any web request carries, such as your IP address.
 The contact form posts your name, email address and message to the form
 service set by the site. They are used only to reply to you.
 
-## Does Your library send data anywhere?
+## Does Enclave send data anywhere?
 
-No. Your library runs inside your program and makes no network requests of its own.
+No. Enclave runs inside your program and makes no network requests of its own.

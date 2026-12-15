@@ -2,7 +2,7 @@
   "name": "quill",
   "title": "Quill",
   "category": "Blog",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "description": "Typographic blog theme: a large tight-tracked wordmark, full-bleed hero, two-column post headers and a monochrome palette. AAA-gated tokens, English and French.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/quill/",
   "min_ssg_version": "0.0.56",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Personal development blog",
+  "catalogue_description": "Publish reflective notes and technical essays in a typography-led layout, with a featured article and a chronological archive."
 }

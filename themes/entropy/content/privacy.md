@@ -1,8 +1,8 @@
 ---
-name: "Your library"
-short_name: "Your library"
-title: "Privacy | Your library"
-description: "What this site collects: the contact form, and the theme preference stored in your browser."
+name: "Entropy"
+short_name: "Entropy"
+title: "Privacy | Entropy"
+description: "Entropy · What this site collects: the contact form, and the theme preference stored in your browser."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,7 +15,7 @@ changefreq: "monthly"
 eyebrow: "Privacy"
 headline: "What this site collects"
 lead: "Very little, and nothing that identifies you unless you send a message."
-brand_name: "Your library"
+brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Your library is free software under the MIT licence."
+licence_note: "Entropy is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
@@ -77,6 +77,6 @@ the technical data any web request carries, such as your IP address.
 The contact form posts your name, email address and message to the form
 service set by the site. They are used only to reply to you.
 
-## Does Your library send data anywhere?
+## Does Entropy send data anywhere?
 
-No. Your library runs inside your program and makes no network requests of its own.
+No. Entropy runs inside your program and makes no network requests of its own.

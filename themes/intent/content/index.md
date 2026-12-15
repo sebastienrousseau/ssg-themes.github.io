@@ -1,8 +1,8 @@
 ---
 name: "Intent"
 short_name: "IN"
-title: "Intent — editorial design portfolio theme for SSG"
-description: "A monochrome editorial portfolio cut with a vivid studio ribbon, expressive serif type and structured project narratives."
+title: "Intent | Independent design portfolio template for SSG"
+description: "Use editorial type and selected work to explain a designer’s approach, then lead readers into case studies and contact information."
 keywords: "design portfolio theme, art director, editorial portfolio, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

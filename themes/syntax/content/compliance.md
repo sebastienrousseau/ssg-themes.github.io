@@ -1,6 +1,6 @@
 ---
-name: "Your library"
-short_name: "Your library"
+name: "Syntax"
+short_name: "Syntax"
 theme_color: "#ffffff"
 title: "Compliance: what every release ships for your review"
 description: "The artefacts a reviewer asks for in every release of Your library: a bill of materials, signatures and measured conformance."

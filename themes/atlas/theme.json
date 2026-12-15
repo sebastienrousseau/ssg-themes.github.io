@@ -2,7 +2,7 @@
   "name": "atlas",
   "title": "Atlas",
   "category": "Publication",
-  "version": "2.0.0",
+  "version": "0.0.1",
   "description": "Editorial and knowledge-hub theme: serif reading column, citation-friendly structure, AAA-gated tokens.",
   "author": "SSG Theme Suite",
   "license": "MIT",
@@ -11,5 +11,7 @@
   "demosite": "https://themes.static-site-generator.com/atlas/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
-  "thumbnail": "images/tn.png"
+  "thumbnail": "images/tn.png",
+  "use_case": "Research and essay publication",
+  "catalogue_description": "Publish long-form work in a serif reading column, with visible recent writing and room for research notes and reference material."
 }

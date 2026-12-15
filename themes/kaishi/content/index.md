@@ -1,8 +1,8 @@
 ---
 name: "Kaishi"
 short_name: "KA"
-title: "Kaishi — Apple-inspired starter theme for SSG"
-description: "Apple-inspired starter theme: translucent sticky header, pill controls and a soft card geometry, on a colour system gated at WCAG AAA."
+title: "Kaishi | New product landing page template for SSG"
+description: "Introduce an early-stage product with pill-shaped controls, a translucent header and a compact set of launch sections."
 keywords: "kaishi, ssg theme, starter theme, apple design, accessible theme"
 author: "SSG Theme Suite"
 date: "2026-09-01"

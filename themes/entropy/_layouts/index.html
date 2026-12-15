@@ -1,54 +1,25 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="hero" aria-labelledby="hero-heading">
-  <div class="container hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+<section class="entropy-intro" aria-labelledby="hero-heading">
+  <div class="container entropy-layout">
+    <div class="entropy-copy">
+      <p class="eyebrow">{{eyebrow}}</p>
       <h1 id="hero-heading">{{headline}}</h1>
-      <p class="lead hero-lead">{{lead}}</p>
+      <p class="lead">{{lead}}</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-        <a class="btn btn-hero-secondary" href="{{site_path}}features/">See what it does</a>
+        <a class="btn btn-primary" href="{{hero_locale}}getting-started/">{{#if hero_start}}{{hero_start}}{{else}}Get started{{/if}}</a>
+        <a class="btn btn-secondary" href="{{hero_locale}}features/">{{#if hero_more}}{{hero_more}}{{else}}Explore features{{/if}}</a>
       </div>
     </div>
-    <!--
-      Three cards, each a fact about the library, set in the home page
-      front matter (stage_1_*, stage_2_*, stage_3_*). Decorative, so
-      hidden from assistive technology: the same facts belong in the
-      page text below.
-    -->
-    <div class="hero-stage" aria-hidden="true">
-      <div class="hero-glow"></div>
-      <div class="mock mock-treasury">
-        <div class="mock-row">
-          <svg class="mock-icon" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12" /></svg>
-        </div>
-        <p class="mock-label">{{stage_1_label}}</p>
-        <strong class="mock-amount">{{stage_1_value}}</strong>
-        <div class="mock-row">
-          <span class="mock-mono">{{stage_1_code}}</span>
-          <span class="mock-pill">{{stage_1_pill}}</span>
-        </div>
+    {{#if demo_caption}}<figure class="entropy-figure">
+      <figcaption><strong>{{demo_caption}}</strong><span>{{demo_note}}</span></figcaption>
+      <div class="entropy-trace" aria-hidden="true">
+        <div class="entropy-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="entropy-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
       </div>
-      <div class="mock mock-growth">
-        <p class="mock-label mock-label-clay">{{stage_2_label}}</p>
-        <strong class="mock-amount">{{stage_2_value}} <span class="mock-pill">{{stage_2_pill}}</span></strong>
-        <div class="mock-row">
-          <span class="mock-mono">{{stage_2_code}}</span>
-          {{#if stage_2_note}}<span class="mock-pill">{{stage_2_note}}</span>{{/if}}
-        </div>
-      </div>
-      <div class="mock mock-phone">
-        <span class="mock-notch"></span>
-        <div class="mock-notice">
-          <p class="mock-notice-title">{{stage_3_title}}</p>
-          <strong class="mock-notice-amount">{{stage_3_value}}</strong>
-          <p class="mock-notice-meta">{{stage_3_meta}}</p>
-        </div>
-      </div>
-    </div>
+      <div class="entropy-legend"><span>{{demo_first}}</span><span>{{demo_second}}</span></div>
+    </figure>{{/if}}
   </div>
-  <div class="hero-slope" aria-hidden="true"></div>
 </section>
 
 <section class="section section-partners" aria-labelledby="targets-heading">

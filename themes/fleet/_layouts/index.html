@@ -1,52 +1,28 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="hero" aria-labelledby="hero-heading">
-  <div class="container hero-inner">
-    <div class="hero-copy">
-      <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
+<section class="fleet-intro" aria-labelledby="hero-heading">
+  <div class="container fleet-layout">
+    <div class="fleet-copy">
+      <p class="eyebrow">{{eyebrow}}</p>
       <h1 id="hero-heading">{{headline}}</h1>
-      <p class="lead hero-lead">{{lead}}</p>
-      <div class="cta-row">
-        <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
-        <a class="btn btn-hero-secondary" href="{{site_path}}features/">See what it does</a>
-      </div>
-    </div>
-    <!--
-      Three decorative cards filled from front matter (mock_*).
-      Hidden from assistive technology: the page text below
-      carries the same facts.
-    -->
-    <div class="hero-stage" aria-hidden="true">
-      <div class="hero-glow"></div>
-      <div class="mock mock-treasury">
-        <div class="mock-row">
-          <svg class="mock-icon" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8" /><line x1="21" y1="21" x2="16.65" y2="16.65" /></svg>
-        </div>
-        <p class="mock-label">{{mock_1_label}}</p>
-        <strong class="mock-amount">{{mock_1_value}}</strong>
-        <div class="mock-row">
-          <span class="mock-mono">{{mock_1_code}}</span>
-          <span class="mock-pill">{{mock_1_tag}}</span>
-        </div>
-      </div>
-      <div class="mock mock-growth">
-        <p class="mock-label mock-label-clay">{{mock_2_label}}</p>
-        <strong class="mock-amount">{{mock_2_value}} <span class="mock-pill">{{mock_2_value_tag}}</span></strong>
-        <svg class="mock-chart" viewBox="0 0 300 95" preserveAspectRatio="none">
-          <path d="M0 70 L 60 70 L 60 40 L 140 40 L 140 70 L 220 70 L 220 25 L 300 25" fill="none" stroke="#fb7185" stroke-width="3" stroke-linecap="round" />
-        </svg>
-      </div>
-      <div class="mock mock-phone">
-        <span class="mock-notch"></span>
-        <div class="mock-notice">
-          <p class="mock-notice-title">{{mock_3_label}}</p>
-          <strong class="mock-notice-amount">{{mock_3_value}}</strong>
-          <p class="mock-notice-meta">{{mock_3_meta}}</p>
+      <div class="fleet-summary">
+        <p class="lead">{{lead}}</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="{{hero_locale}}getting-started/">{{#if hero_start}}{{hero_start}}{{else}}Get started{{/if}}</a>
+          <a class="btn btn-secondary" href="{{hero_locale}}features/">{{#if hero_more}}{{hero_more}}{{else}}Explore features{{/if}}</a>
         </div>
       </div>
     </div>
+    {{#if demo_caption}}<figure class="fleet-workspace">
+      <figcaption><span>{{demo_caption}}</span><code>~/work</code></figcaption>
+      <ul class="fleet-repositories" role="list">
+        <li><strong>github.com</strong><code>studio / web</code><span>{{demo_synced}}</span></li>
+        <li><strong>gitlab.com</strong><code>studio / docs</code><span>{{demo_synced}}</span></li>
+        <li><strong>codeberg.org</strong><code>studio / tools</code><span>{{demo_local}}</span></li>
+      </ul>
+      <p class="fleet-note">{{demo_note}}</p>
+    </figure>{{/if}}
   </div>
-  <div class="hero-slope" aria-hidden="true"></div>
 </section>
 
 <section class="section section-partners" aria-labelledby="forges-heading">

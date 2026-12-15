@@ -1,16 +1,16 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "SSG Themes: fifty-nine gated themes for Static Site Generator"
-description: "Fifty-nine distinct themes for Static Site Generator, spanning publishing, portfolios, finance, commerce and developer tools, with every claim checked by a gate in CI."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, velocity, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
+title: "Static Site Generator Themes | Live Demos and Downloads"
+description: "Compare static site themes for documentation, portfolios, publications and product sites. Open a live demo, see how the layout works and download its source."
+keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
-headline: "Fifty-nine themes. One architecture. Every claim gated."
-lead: "Fifty-nine themes now cover publications, portfolios, products, finance, retail, health, sport and developer tools. Each has its own design system and layout set on a shared template architecture. The numbers below are produced by gates that run on every commit: there are no hardcoded score badges here."
+headline: "Good design starts with a purpose."
+lead: "A technical reference needs a different layout from a magazine or a product launch. Explore live demos, find a theme that fits the work, and download the source."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -60,8 +60,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Apex</h3>
-          <p class="tile-subhead">Portfolio and consulting. Cool neutrals with a deep blue accent, an image-led hero and a metric grid.</p>
-          <p class="tile-callout">7 layouts · Advisors, directors, consultants</p>
+          <p class="tile-subhead">Lead with a project photograph, show outcomes with a metrics grid, and give prospective clients a clear route to your services and contact page.</p>
+          <p class="tile-callout">7 layouts · Consulting portfolio</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="apex/" aria-label="View demo: Apex">View demo</a>
@@ -80,8 +80,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Atlas</h3>
-          <p class="tile-subhead">Editorial and knowledge hubs. A serif reading column at a 72-character measure, with a forest-green accent.</p>
-          <p class="tile-callout">7 layouts · Research, essays, reference</p>
+          <p class="tile-subhead">Publish long-form work in a serif reading column, with visible recent writing and room for research notes and reference material.</p>
+          <p class="tile-callout">7 layouts · Research and essay publication</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="atlas/" aria-label="View demo: Atlas">View demo</a>
@@ -100,8 +100,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Kaishi</h3>
-          <p class="tile-subhead">An Apple-inspired starter. Translucent sticky header, pill controls and generous type, on a palette gated at AAA.</p>
-          <p class="tile-callout">6 layouts · New sites, starters, prototypes</p>
+          <p class="tile-subhead">Introduce an early-stage product with pill-shaped controls, a translucent header and a compact set of launch sections.</p>
+          <p class="tile-callout">6 layouts · New product landing page</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="kaishi/" aria-label="View demo: Kaishi">View demo</a>
@@ -120,8 +120,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Kinetic</h3>
-          <p class="tile-subhead">Work-platform marketing. Violet-to-cyan gradients used as decoration only, with a tabbed platform tour and an island-enhanced pricing table.</p>
-          <p class="tile-callout">5 layouts · Multi-product SaaS, launch sites</p>
+          <p class="tile-subhead">Show a product tour, features and pricing with a tabbed interface and sections for a team evaluating a shared workspace.</p>
+          <p class="tile-callout">5 layouts · SaaS workspace marketing site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="kinetic/" aria-label="View demo: Kinetic">View demo</a>
@@ -140,8 +140,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Lucid</h3>
-          <p class="tile-subhead">Technical documentation in the U.S. Web Design System documentation-page pattern. Side navigation, in-page contents, breadcrumbs, English and French.</p>
-          <p class="tile-callout">4 layouts · Software docs, handbooks, references</p>
+          <p class="tile-subhead">Organise a technical reference with side navigation, breadcrumb links, a page index and space for bilingual documentation.</p>
+          <p class="tile-callout">4 layouts · Technical documentation site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="lucid/" aria-label="View demo: Lucid">View demo</a>
@@ -160,8 +160,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Prism</h3>
-          <p class="tile-subhead">Financial infrastructure. A navy masthead with a disclosure mega-menu, a sloped hero with product mock-ups, and four semantic tints on a warm off-white ground.</p>
-          <p class="tile-callout">4 layouts · Fintech, payments, enterprise platforms</p>
+          <p class="tile-subhead">Present payment capabilities with a disclosure menu, product illustrations and separate paths for technical and commercial readers.</p>
+          <p class="tile-callout">4 layouts · Payments infrastructure marketing site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="prism/" aria-label="View demo: Prism">View demo</a>
@@ -180,8 +180,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Blog</p>
           <h3>Quill</h3>
-          <p class="tile-subhead">Typographic and monochrome. A large tight-tracked wordmark, full-bleed hero, two-column post headers.</p>
-          <p class="tile-callout">4 layouts · Writing-led blogs, essays, changelogs</p>
+          <p class="tile-subhead">Publish reflective notes and technical essays in a typography-led layout, with a featured article and a chronological archive.</p>
+          <p class="tile-callout">4 layouts · Personal development blog</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="quill/" aria-label="View demo: Quill">View demo</a>
@@ -200,8 +200,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Blog</p>
           <h3>Stablo</h3>
-          <p class="tile-subhead">Airy and editorial. A centred wordmark with navigation either side, large featured cards with category labels.</p>
-          <p class="tile-callout">4 layouts · Editorial blogs, magazines, personal writing</p>
+          <p class="tile-subhead">Feature stories and explore topics with an image-led layout suited to a publication with multiple sections.</p>
+          <p class="tile-callout">4 layouts · Editorial magazine and blog</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="stablo/" aria-label="View demo: Stablo">View demo</a>
@@ -215,33 +215,13 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper" data-tile-id="velocity">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Velocity</h3>
-          <p class="tile-subhead">Product landings and starters. Slate with a bronze accent, tight radii, and a deliberately small layout set.</p>
-          <p class="tile-callout">7 layouts · SaaS pages, project sites</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="velocity/" aria-label="View demo: Velocity">View demo</a>
-          <a class="button button-secondary" href="downloads/velocity.zip" aria-label="Download .zip: Velocity" download>.zip</a>
-          <a class="button button-secondary" href="downloads/velocity.tar.gz" aria-label="Download .tar.gz: Velocity" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="velocity/images/card.webp" srcset="velocity/images/card.webp 640w, velocity/images/tn.webp 900w, velocity/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Velocity theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="vista">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Vista</h3>
-          <p class="tile-subhead">Spatial-computing hardware. A dark full-bleed stage, a snap-scrolling feature rail and a silicon panel, on charcoal and near-white.</p>
-          <p class="tile-callout">4 layouts · Devices, hardware, product launches</p>
+          <p class="tile-subhead">Present a device with an immersive stage, an interactive feature gallery and a dedicated section for hardware capabilities.</p>
+          <p class="tile-callout">4 layouts · Hardware product launch</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="vista/" aria-label="View demo: Vista">View demo</a>
@@ -260,8 +240,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Voxt</h3>
-          <p class="tile-subhead">Developer tools and AI environment showcase. High-contrast terminal IDE preview, clean feature grids, and strict security compliance.</p>
-          <p class="tile-callout">3 layouts · Developer tools, CLI &amp; AI showcase, single-page landing</p>
+          <p class="tile-subhead">Introduce a disposable developer environment with a terminal preview and a quick start for engineers and AI tool builders.</p>
+          <p class="tile-callout">3 layouts · AI development environment website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="voxt/" aria-label="View demo: Voxt">View demo</a>
@@ -280,8 +260,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Steward</h3>
-          <p class="tile-subhead">Institutional finance. Editorial serif type, a disciplined ledger grid and trust-led service narratives.</p>
-          <p class="tile-callout">3 layouts · Advisers, family offices, institutions</p>
+          <p class="tile-subhead">Introduce a financial practice through client questions, planning services and a clear route to enquire.</p>
+          <p class="tile-callout">3 layouts · Financial planning practice website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="steward/" aria-label="View demo: Steward">View demo</a>
@@ -300,8 +280,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Kairo</h3>
-          <p class="tile-subhead">Creative direction. Cinematic type, energetic orange geometry and substantial case-study framing.</p>
-          <p class="tile-callout">3 layouts · Designers, studios, art directors</p>
+          <p class="tile-subhead">Present visual work through strong typography, a high-contrast hero and room for full project stories and selected commissions.</p>
+          <p class="tile-callout">3 layouts · Creative direction portfolio</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="kairo/" aria-label="View demo: Kairo">View demo</a>
@@ -320,8 +300,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Visage</h3>
-          <p class="tile-subhead">Aesthetic health. Calm clinical whitespace, consent-led copy and a private consultation journey.</p>
-          <p class="tile-callout">3 layouts · Clinics, practitioners, wellness services</p>
+          <p class="tile-subhead">Give prospective clients a clear explanation of a one-to-one consultation, what to expect and what is included.</p>
+          <p class="tile-callout">3 layouts · Personal consultation booking site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="visage/" aria-label="View demo: Visage">View demo</a>
@@ -340,8 +320,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Signal</h3>
-          <p class="tile-subhead">Revenue intelligence. Luminous dashboard surfaces, modular capabilities and explainable AI copy.</p>
-          <p class="tile-callout">4 layouts · SaaS, analytics, revenue platforms</p>
+          <p class="tile-subhead">Tell a product story through performance signals, capability sections and clear paths for teams comparing growth tools.</p>
+          <p class="tile-callout">4 layouts · Growth analytics marketing site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="signal/" aria-label="View demo: Signal">View demo</a>
@@ -360,8 +340,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Cadence</h3>
-          <p class="tile-subhead">Performance cycling. Dark cinematic staging, oversized type and evidence-led specification content.</p>
-          <p class="tile-callout">4 layouts · Cycle makers, teams, endurance brands</p>
+          <p class="tile-subhead">Lead with riding photography and performance details, with sections for bike ranges and the features that distinguish each model.</p>
+          <p class="tile-callout">4 layouts · Road cycling product launch</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="cadence/" aria-label="View demo: Cadence">View demo</a>
@@ -380,8 +360,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Noir</h3>
-          <p class="tile-subhead">Streetwear commerce. Near-black catalogue staging, hard rules and transparent product information.</p>
-          <p class="tile-callout">4 layouts · Fashion labels, lookbooks, catalogues</p>
+          <p class="tile-subhead">Present technical clothing with editorial photography, seasonal collections and product copy focused on weather and everyday use.</p>
+          <p class="tile-callout">4 layouts · Outdoor apparel storefront</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="noir/" aria-label="View demo: Noir">View demo</a>
@@ -400,8 +380,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Covenant</h3>
-          <p class="tile-subhead">Private capital. Black, ivory and red geometry with rigorous portfolio and disclosure narratives.</p>
-          <p class="tile-callout">4 layouts · Investment firms, portfolio groups, institutions</p>
+          <p class="tile-subhead">Explain advisory capabilities, firm history and long-term stewardship through restrained editorial sections and a clear catalogue of services.</p>
+          <p class="tile-callout">4 layouts · Corporate advisory website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="covenant/" aria-label="View demo: Covenant">View demo</a>
@@ -420,8 +400,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Hearth</h3>
-          <p class="tile-subhead">Furniture catalogue. Airy product staging, warm material tones and practical ownership content.</p>
-          <p class="tile-callout">4 layouts · Furniture makers, interiors, product studios</p>
+          <p class="tile-subhead">Browse room collections and featured furniture, with an image-led hero and guidance on materials, comfort and everyday use.</p>
+          <p class="tile-callout">4 layouts · Furniture and interiors storefront</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="hearth/" aria-label="View demo: Hearth">View demo</a>
@@ -440,8 +420,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Intent</h3>
-          <p class="tile-subhead">Editorial design. Expressive serif typography, monochrome fields and a vivid studio-ribbon motif.</p>
-          <p class="tile-callout">4 layouts · Designers, illustrators, creative directors</p>
+          <p class="tile-subhead">Use editorial type and selected work to explain a designer’s approach, then lead readers into case studies and contact information.</p>
+          <p class="tile-callout">4 layouts · Independent design portfolio</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="intent/" aria-label="View demo: Intent">View demo</a>
@@ -460,8 +440,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Curio</h3>
-          <p class="tile-subhead">AI shopping. Bold commerce type, modular product cards and transparent recommendation principles.</p>
-          <p class="tile-callout">4 layouts · Comparison tools, marketplaces, shopping agents</p>
+          <p class="tile-subhead">Lead shoppers into curated collections and product categories with a retail layout that combines editorial features and shopping guidance.</p>
+          <p class="tile-callout">4 layouts · Online retail and shopping discovery</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="curio/" aria-label="View demo: Curio">View demo</a>
@@ -480,8 +460,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Relay</h3>
-          <p class="tile-subhead">MCP server and connector theme: a verdict-first readout, severity ledgers and request-level evidence for verification tools.</p>
-          <p class="tile-callout">4 layouts · Scanners, protocol tools, engineering reports</p>
+          <p class="tile-subhead">Explain a locally run diagnostic tool with examples, a short quick start and information about how its results are handled.</p>
+          <p class="tile-callout">4 layouts · Local diagnostics tool website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="relay/" aria-label="View demo: Relay">View demo</a>
@@ -500,8 +480,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Passphrase</h3>
-          <p class="tile-subhead">Password-generator app theme: entropy estimators, offline Diceware tables and interactive configuration consoles.</p>
-          <p class="tile-callout">4 layouts · Password utilities, security tools, audit reports</p>
+          <p class="tile-subhead">Introduce a credential utility with a configuration console, practical usage guidance and a clear path to the tool itself.</p>
+          <p class="tile-callout">4 layouts · Passphrase utility product site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="passphrase/" aria-label="View demo: Passphrase">View demo</a>
@@ -520,8 +500,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Control Centre</h3>
-          <p class="tile-subhead">Operations and security dashboard. A sidebar app shell, a status ring joined by flows to the systems either side, KPI tiles and severity pills.</p>
-          <p class="tile-callout">4 layouts · Security posture, status pages, operations reports</p>
+          <p class="tile-subhead">Display tools, permissions and review states in a dashboard that gives operators a clear place to inspect and triage findings.</p>
+          <p class="tile-callout">4 layouts · Control-plane operations dashboard</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="control-centre/" aria-label="View demo: Control Centre">View demo</a>
@@ -540,8 +520,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Cipher</h3>
-          <p class="tile-subhead">Security utility. Diceware word tables, an entropy readout for every setting and a configuration console, with nothing sent over the network.</p>
-          <p class="tile-callout">4 layouts · Password generators, security utilities, offline tools</p>
+          <p class="tile-subhead">Show how word-list choices and phrase length affect a passphrase, using an interactive configuration panel and supporting explanations.</p>
+          <p class="tile-callout">4 layouts · Passphrase generator interface</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="cipher/" aria-label="View demo: Cipher">View demo</a>
@@ -560,8 +540,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Profile</h3>
-          <p class="tile-subhead">Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD.</p>
-          <p class="tile-callout">12 layouts · Research publishing, long-form articles, 34 locales</p>
+          <p class="tile-subhead">Bring writing, research, talks and a CV together in a personal site for academics, authors and independent practitioners.</p>
+          <p class="tile-callout">12 layouts · Researcher and author profile</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="profile/" aria-label="View demo: Profile">View demo</a>
@@ -580,8 +560,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Fleet</h3>
-          <p class="tile-subhead">Command-line tool theme for managing many repositories: a product home page and documentation-style content pages behind a sticky top bar, English and French.</p>
-          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+          <p class="tile-subhead">Explain how a command-line tool clones and organises repositories, with host coverage, workflow examples and install guidance.</p>
+          <p class="tile-callout">4 layouts · Repository management CLI website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="fleet/" aria-label="View demo: Fleet">View demo</a>
@@ -600,8 +580,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Keystone</h3>
-          <p class="tile-subhead">JavaScript library product theme: a product home page and documentation-style content pages behind a sticky top bar, English and French.</p>
-          <p class="tile-callout">3 layouts · Product page, documentation pages, 404</p>
+          <p class="tile-subhead">Explain a typed JavaScript package with runtime coverage, features and installation examples for browsers and Node.js.</p>
+          <p class="tile-callout">3 layouts · JavaScript library product site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="keystone/" aria-label="View demo: Keystone">View demo</a>
@@ -620,8 +600,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Spectrum</h3>
-          <p class="tile-subhead">Audio and signal tool theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, AAA-gated tokens, English and French.</p>
-          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+          <p class="tile-subhead">Introduce a recording-to-report workflow with export examples, supported tools and a feature tour for audio teams.</p>
+          <p class="tile-callout">4 layouts · Audio analysis product site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="spectrum/" aria-label="View demo: Spectrum">View demo</a>
@@ -640,8 +620,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Enclave</h3>
-          <p class="tile-subhead">Cryptography library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French.</p>
-          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+          <p class="tile-subhead">Explain security levels and integration paths with a code-first hero, an API example and reference sections for technical evaluation.</p>
+          <p class="tile-callout">4 layouts · Cryptography library product site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="enclave/" aria-label="View demo: Enclave">View demo</a>
@@ -660,8 +640,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Journal</h3>
-          <p class="tile-subhead">Logging library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French.</p>
-          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+          <p class="tile-subhead">Show log capture and integration details with developer examples, tests and notes on the platforms the library supports.</p>
+          <p class="tile-callout">4 layouts · Structured logging library website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="journal/" aria-label="View demo: Journal">View demo</a>
@@ -680,8 +660,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Entropy</h3>
-          <p class="tile-subhead">Random-number library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French.</p>
-          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+          <p class="tile-subhead">Help developers choose a random source with platform coverage, implementation notes and examples for integrating the library.</p>
+          <p class="tile-callout">4 layouts · Random-number library website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="entropy/" aria-label="View demo: Entropy">View demo</a>
@@ -700,8 +680,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Vault</h3>
-          <p class="tile-subhead">Security-service theme on the PRISM design: mega-menu navigation, a product home page, white papers, comparison tables and SDK pages.</p>
-          <p class="tile-callout">3 layouts · Product page, white papers and comparisons, mega-menu navigation</p>
+          <p class="tile-subhead">Present a self-hosted cryptography toolkit, with command and API examples that show how to start integrating it.</p>
+          <p class="tile-callout">3 layouts · Cryptography toolkit website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="vault/" aria-label="View demo: Vault">View demo</a>
@@ -720,8 +700,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Remit</h3>
-          <p class="tile-subhead">Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form.</p>
-          <p class="tile-callout">7 layouts · Product page, browser demo, comparison, bank evidence, contact form</p>
+          <p class="tile-subhead">Guide teams through payment-file validation with example findings, supported rules and ways to resolve rejected records.</p>
+          <p class="tile-callout">7 layouts · Payment-file validation website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="remit/" aria-label="View demo: Remit">View demo</a>
@@ -740,8 +720,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Ride</h3>
-          <p class="tile-subhead">Sports-club theme for cycling and training: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages.</p>
-          <p class="tile-callout">3 layouts · Video home page, content page with banner, not-found page</p>
+          <p class="tile-subhead">Present training plans, workout routines and club information with a structure that helps members find their next ride.</p>
+          <p class="tile-callout">3 layouts · Cycling club website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="ride/" aria-label="View demo: Ride">View demo</a>
@@ -760,8 +740,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Statement</h3>
-          <p class="tile-subhead">Bank-statement parser theme on the PRISM design: mega-menu navigation, a product home page and long-form content pages.</p>
-          <p class="tile-callout">3 layouts · Product page, content pages, 404</p>
+          <p class="tile-subhead">Explain statement parsing, filters and reversal workflows through practical examples for finance operations and integration teams.</p>
+          <p class="tile-callout">3 layouts · Bank statement processing website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="statement/" aria-label="View demo: Statement">View demo</a>
@@ -780,8 +760,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Launch</h3>
-          <p class="tile-subhead">Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar.</p>
-          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+          <p class="tile-subhead">Introduce a developer tool through the checks it runs, examples of its output, and a short route from installation to first use.</p>
+          <p class="tile-callout">4 layouts · Build validation CLI website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="launch/" aria-label="View demo: Launch">View demo</a>
@@ -800,8 +780,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Digest</h3>
-          <p class="tile-subhead">Hashing library theme derived from Cipher: a product home page, documentation-style content pages and a contact form behind a sticky top bar.</p>
-          <p class="tile-callout">4 layouts · Product page, documentation pages, contact form</p>
+          <p class="tile-subhead">Explain installation, password verification and policy upgrades, with documentation for developers maintaining a password store.</p>
+          <p class="tile-callout">4 layouts · Password hashing library website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="digest/" aria-label="View demo: Digest">View demo</a>
@@ -820,8 +800,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Passkey</h3>
-          <p class="tile-subhead">Multilingual password app theme: a language menu, a logo hero home page and documentation-style content pages in English, German, Spanish and French.</p>
-          <p class="tile-callout">3 layouts · Product page, content pages, 404 in four languages</p>
+          <p class="tile-subhead">Introduce a password generator with platform support, download links and short explanations of on-device generation.</p>
+          <p class="tile-callout">3 layouts · Desktop password app landing page</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="passkey/" aria-label="View demo: Passkey">View demo</a>
@@ -840,8 +820,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Toolkit</h3>
-          <p class="tile-subhead">Utility library documentation theme in rust orange: a language menu, a hero home page and documentation-style content pages in English, German, Spanish and French.</p>
-          <p class="tile-callout">3 layouts · Home page, documentation pages, 404 in four languages</p>
+          <p class="tile-subhead">Show what a utility library provides, how its modules fit together and how to use them in everyday development.</p>
+          <p class="tile-callout">3 layouts · Utility library documentation</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="toolkit/" aria-label="View demo: Toolkit">View demo</a>
@@ -860,8 +840,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Metadata</h3>
-          <p class="tile-subhead">A documentation site for a developer library: a hero with a code terminal, guide and reference pages, a filterable FAQ and a contact form. Every brand string comes from front matter, so the layouts carry no site of their own.</p>
-          <p class="tile-callout">6 layouts · Home, docs pages, FAQ, contact, offline and 404</p>
+          <p class="tile-subhead">Explain structured front matter and typed values, with integration examples for developers building content pipelines.</p>
+          <p class="tile-callout">6 layouts · Metadata parser documentation</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="metadata/" aria-label="View demo: Metadata">View demo</a>
@@ -880,8 +860,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Orbit</h3>
-          <p class="tile-subhead">A company and its family of products. A home page with the company mark, product cards and a family table, a long product page with a scored readout, comparison and FAQ, and documentation pages, with every name, logo and link taken from front matter.</p>
-          <p class="tile-callout">4 layouts · Company home, product page, documentation pages, 404</p>
+          <p class="tile-subhead">Explain a suite of developer tools through product details, documentation and evidence readers can consult while evaluating it.</p>
+          <p class="tile-callout">4 layouts · Developer platform evidence site</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="orbit/" aria-label="View demo: Orbit">View demo</a>
@@ -900,8 +880,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Specimen</h3>
-          <p class="tile-subhead">A typeface specimen: a navy hero, one row per weight and style of the family, and a right-to-left page for a second script. Every name, link and font stylesheet comes from front matter, so the layouts carry no typeface of their own.</p>
-          <p class="tile-callout">3 layouts · Specimen, prose page and 404, left to right and right to left</p>
+          <p class="tile-subhead">Show font styles and web usage on an editorial page that gives readers room to compare how a typeface looks and behaves.</p>
+          <p class="tile-callout">3 layouts · Typeface specimen website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="specimen/" aria-label="View demo: Specimen">View demo</a>
@@ -920,8 +900,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Studio</h3>
-          <p class="tile-subhead">A small studio or agency. A white top bar with a colour mode control, a deep navy hero band with two calls to action, warm paper prose pages and a contact form, with every name, logo and link taken from front matter.</p>
-          <p class="tile-callout">5 layouts · Home, content page, contact page, 404, shared shell</p>
+          <p class="tile-subhead">Describe a studio’s services, working process and fit for prospective clients with an approachable, structured landing page.</p>
+          <p class="tile-callout">5 layouts · Professional services studio website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="studio/" aria-label="View demo: Studio">View demo</a>
@@ -940,8 +920,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Syntax</h3>
-          <p class="tile-subhead">For a parser library with a playground. A banner-led home page with an install line, docs-style pages, release notes, shell sessions that type themselves out, and a playground that runs your WebAssembly build in the visitor's tab.</p>
-          <p class="tile-callout">4 layouts · Home page, content pages, playground, 404</p>
+          <p class="tile-subhead">Present a parser with runtime coverage, strict parsing behaviour and entry points for developers working across different environments.</p>
+          <p class="tile-callout">4 layouts · Multi-platform parser website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="syntax/" aria-label="View demo: Syntax">View demo</a>
@@ -960,8 +940,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Pipeline</h3>
-          <p class="tile-subhead">Documentation for a content pipeline or developer library. A glass top bar with search and a three-way colour mode, a hero home page with a terminal panel, docs pages with breadcrumbs, an FAQ you can filter, a contact form and an offline page, on lilac tokens gated at AAA.</p>
-          <p class="tile-callout">7 layouts · Home page, docs pages, FAQ, contact, offline page, 404</p>
+          <p class="tile-subhead">Explain a Markdown publishing pipeline in distinct stages, with examples of how content becomes a built site.</p>
+          <p class="tile-callout">7 layouts · Static publishing engine documentation</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="pipeline/" aria-label="View demo: Pipeline">View demo</a>
@@ -980,8 +960,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Scaffold</h3>
-          <p class="tile-subhead">A documentation site for a CSS framework in many languages: a glass top bar, centred headings over one raised content card, and a contact form. Every brand string and label comes from front matter, so any locale, right-to-left included, can use it.</p>
-          <p class="tile-callout">7 layouts · Home, pages, contact, thanks, offline and 404 in English and French</p>
+          <p class="tile-subhead">Start a documentation site with restrained typography, language navigation and a focused overview of an accessible CSS toolkit.</p>
+          <p class="tile-callout">7 layouts · Minimal CSS documentation starter</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="scaffold/" aria-label="View demo: Scaffold">View demo</a>
@@ -1000,8 +980,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Almanac</h3>
-          <p class="tile-subhead">A daily-content archive. One entry a day set large on a paper card over a full-screen photograph, a dated page for every day, an archive grouped by theme and quiet prose pages, with every name, icon, link and photograph taken from front matter.</p>
-          <p class="tile-callout">4 layouts · Today’s entry, entry page, prose page, 404</p>
+          <p class="tile-subhead">A quiet layout for routines, study notes and weekly reflections, with a reading column and entries arranged around manageable tasks.</p>
+          <p class="tile-callout">4 layouts · Personal productivity journal</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="almanac/" aria-label="View demo: Almanac">View demo</a>
@@ -1020,8 +1000,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Document</h3>
-          <p class="tile-subhead">A documentation site for a document-format library: code tabs and a comparison table on the home page, docs pages with a sidebar and contents, and an in-browser playground. Every brand string comes from front matter, so the layouts carry no site of their own.</p>
-          <p class="tile-callout">5 layouts · Home, docs pages, playground, prose page and 404, in English and French</p>
+          <p class="tile-subhead">Demonstrate a document editing workflow through quick-start examples, a format matrix and a dedicated playground.</p>
+          <p class="tile-callout">5 layouts · Structured document editor documentation</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="document/" aria-label="View demo: Document">View demo</a>
@@ -1040,8 +1020,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Keyless</h3>
-          <p class="tile-subhead">A passwordless security tool. A hero with the mark and the brand word, bento feature cards, linked deep dives, an FAQ and a download call to action, with every name, mark and link taken from front matter.</p>
-          <p class="tile-callout">3 layouts · Product home, guide page, 404</p>
+          <p class="tile-subhead">Explain an approval workflow around commands, with space for an example session, capabilities and deployment guidance.</p>
+          <p class="tile-callout">3 layouts · Command approval tool website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="keyless/" aria-label="View demo: Keyless">View demo</a>
@@ -1060,8 +1040,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Arena</h3>
-          <p class="tile-subhead">For a sports or fitness training club. A split hero with a photograph, a credentials strip, programme cards, a four-phase training plan, coach cards, questions and an enquiry page, with every name, number, link and photograph taken from front matter.</p>
-          <p class="tile-callout">5 layouts · Home page, content page, enquiry page, 404, shell</p>
+          <p class="tile-subhead">Present classes, coaches and entry points for new members with a cinematic hero and clear sections for training at different levels.</p>
+          <p class="tile-callout">5 layouts · Boxing and fitness gym</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="arena/" aria-label="View demo: Arena">View demo</a>
@@ -1075,23 +1055,23 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="assistant">
+    <article class="tile-wrapper theme-dark" data-tile-id="avela">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
-          <h3>Assistant</h3>
-          <p class="tile-subhead">Documentation for an AI assistant product in many locales: search, version and language menus, a section sidebar, a table of contents, an interactive terminal demo and an offline search and ask dialog. Every brand string and label comes from front matter.</p>
-          <p class="tile-callout">3 layouts · Landing page, documentation pages and 404, in English and French</p>
+          <h3>Avela</h3>
+          <p class="tile-subhead">Introduce an assistant with a terminal demo, then guide readers through a collapsible sidebar, search and help pages.</p>
+          <p class="tile-callout">3 layouts · AI assistant documentation</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="assistant/" aria-label="View demo: Assistant">View demo</a>
-          <a class="button button-secondary" href="downloads/assistant.zip" aria-label="Download .zip: Assistant" download>.zip</a>
-          <a class="button button-secondary" href="downloads/assistant.tar.gz" aria-label="Download .tar.gz: Assistant" download>.tar.gz</a>
+          <a class="button" href="avela/" aria-label="View demo: Avela">View demo</a>
+          <a class="button button-secondary" href="downloads/avela.zip" aria-label="Download .zip: Avela" download>.zip</a>
+          <a class="button button-secondary" href="downloads/avela.tar.gz" aria-label="Download .tar.gz: Avela" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="assistant/images/card.webp" srcset="assistant/images/card.webp 640w, assistant/images/tn.webp 900w, assistant/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Assistant theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="avela/images/card.webp" srcset="avela/images/card.webp 640w, avela/images/tn.webp 900w, avela/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Avela theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -1100,8 +1080,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Settlement</h3>
-          <p class="tile-subhead">A product site for payments and finance tools. A mega menu with a language menu, a terminal hero with proof figures, long-form reference pages and an app layout for tools that run in the browser.</p>
-          <p class="tile-callout">4 layouts · Product home, reference pages, in-browser app, 404 in two languages</p>
+          <p class="tile-subhead">Explain which file formats can be checked before submission, with sample outcomes and context for operations teams.</p>
+          <p class="tile-callout">4 layouts · Clearing-file validation website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="settlement/" aria-label="View demo: Settlement">View demo</a>
@@ -1120,8 +1100,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Workspace</h3>
-          <p class="tile-subhead">An in-browser app and validator. A three-column workspace with one input that works out what you pasted, a tabbed playground, a product home page with a notice band, a contact form and content pages, with every name, link and app script taken from front matter.</p>
-          <p class="tile-callout">8 layouts · Home page, workspace, playground, notice page, contact, content pages, 404</p>
+          <p class="tile-subhead">Explain how to prepare contact records for acceptance, with field examples and guidance for teams importing contact data.</p>
+          <p class="tile-callout">8 layouts · Contact-data validation website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="workspace/" aria-label="View demo: Workspace">View demo</a>
@@ -1140,8 +1120,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Waveform</h3>
-          <p class="tile-subhead">A product site for an animation library. Canvas demos beside short copy, an examples gallery whose every live canvas has its own pause button, and guide and API pages with code samples, with every name, link, script and image host taken from front matter.</p>
-          <p class="tile-callout">4 layouts · Home, wide page, guide page, 404</p>
+          <p class="tile-subhead">Show how individual waves combine, using an interactive playground and practical explanations for developers and learners.</p>
+          <p class="tile-callout">4 layouts · Interactive wave visualisation documentation</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="waveform/" aria-label="View demo: Waveform">View demo</a>
@@ -1160,8 +1140,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Handbook</h3>
-          <p class="tile-subhead">A single-page setup guide: a soft hero with two calls to action and a picture, then the whole guide in one reading column, with a contents list and command blocks that wrap on a phone. Every name, link and image comes from front matter.</p>
-          <p class="tile-callout">3 layouts · Guide, appendix page and 404</p>
+          <p class="tile-subhead">Walk readers through workstation setup with a table of contents, ordered steps and commands that show what each script does.</p>
+          <p class="tile-callout">3 layouts · Workstation setup handbook</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="handbook/" aria-label="View demo: Handbook">View demo</a>
@@ -1180,8 +1160,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Manual</h3>
-          <p class="tile-subhead">A multi-page technical guide: a hero home page with feature cards, guide pages with a grouped section sidebar, contents and pager, and tip, warning and danger callouts. Every brand string comes from front matter, so the layouts carry no site of their own.</p>
-          <p class="tile-callout">5 layouts · Home, guide pages, prose page and 404, on one shared shell</p>
+          <p class="tile-subhead">Help developers prepare a Linux laptop with prerequisite checks, setup steps and reference pages for equipment and tools.</p>
+          <p class="tile-callout">5 layouts · Linux laptop setup guide</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="manual/" aria-label="View demo: Manual">View demo</a>
@@ -1200,8 +1180,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Counsel</h3>
-          <p class="tile-subhead">Executive advisory, studio and research notes: a translucent sticky top bar, a split portrait hero, alternating practice bands, long-form notes with share and print-QR chrome, and a progressive intake form. Every brand string comes from front matter.</p>
-          <p class="tile-callout">10 layouts · Advisory, research, studio and speaking, in English and French</p>
+          <p class="tile-subhead">Show a specialist practice through service areas, its evidence standards, and clear points of contact for regulated organisations.</p>
+          <p class="tile-callout">10 layouts · Risk and governance consultancy</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="counsel/" aria-label="View demo: Counsel">View demo</a>
@@ -1220,8 +1200,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Lapis</h3>
-          <p class="tile-subhead">Library documentation in Luminous Blue: centred links and a call-to-action pill, a navy banner with artwork, code tabs in a terminal window, navy bands over every page, a sidebar, contents and a playground. Every brand string comes from front matter.</p>
-          <p class="tile-callout">7 layouts · Documentation and a playground, in English and French</p>
+          <p class="tile-subhead">Teach a developer library through a reference sidebar, code examples and an in-browser playground on a blue documentation layout.</p>
+          <p class="tile-callout">7 layouts · API documentation and playground</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="lapis/" aria-label="View demo: Lapis">View demo</a>
@@ -1235,6 +1215,22 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
+</section>
+
+<section class="section sc-gates" aria-labelledby="scorecards-heading">
+  <div class="container stack">
+    <h2 id="scorecards-heading">Theme scorecards</h2>
+    <p>See how each theme scored across the ten quality checks built into Static Site Generator. Open a report for the results by category.</p>
+    <details>
+      <summary>Compare the theme scorecards</summary>
+      <div class="scroll" role="region" aria-label="Theme quality scores" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Theme</th><th scope="col">Passed</th><th scope="col">Pages scanned</th><th scope="col">Details</th></tr></thead>
+          <tbody data-scorecards></tbody>
+        </table>
+      </div>
+    </details>
+  </div>
 </section>
 
 <section class="section sc-gates" aria-labelledby="gates-heading">

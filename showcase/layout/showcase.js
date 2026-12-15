@@ -36,7 +36,9 @@
     chips.forEach(function (chip) {
       var filter = chip.getAttribute('data-filter') || 'all';
       var count = tiles.filter(function (t) { return matches(t, filter); }).length;
-      chip.textContent = chip.textContent.trim() + ' (' + count + ')';
+      var base = chip.textContent.trim().replace(/\s*\(\d+\)$/, '');
+      var next = base + ' (' + count + ')';
+      if (chip.textContent !== next) chip.textContent = next;
     });
   }
 
