@@ -271,18 +271,26 @@ a:hover {
 }
 
 :root:root body #ssg-search-overlay {
-  background: var(--bg);
+  background: rgba(13, 13, 15, 0.58);
+  backdrop-filter: blur(6px);
+  padding: clamp(1.5rem, 12vh, 7rem) 1rem 1rem;
 }
 
 :root:root body #ssg-search-box {
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: 4px;
-  box-shadow: none;
+  border-radius: 1.25rem;
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.24);
   font-family: inherit;
 }
 
+:root:root body #ssg-search-header,
+:root:root body .ssg-search-footer {
+  border-color: var(--line);
+}
+
 :root:root body #ssg-search-input {
+  min-width: 0;
   color: var(--ink);
   font-family: inherit;
   font-size: 1rem;
@@ -290,6 +298,49 @@ a:hover {
 
 :root:root body #ssg-search-input::placeholder {
   color: var(--ink-soft);
+}
+
+:root:root body #ssg-search-input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -3px;
+}
+
+:root:root body #almanac-search-close {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+:root:root body #almanac-search-close:hover {
+  background: var(--surface-soft);
+}
+
+:root:root body .ssg-result {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+:root:root body .ssg-result:hover,
+:root:root body .ssg-result.active {
+  background: var(--surface-soft);
+}
+
+:root:root body .ssg-result-snippet,
+:root:root body .ssg-no-results {
+  color: var(--ink-soft);
+}
+
+:root:root body .ssg-result mark {
+  color: var(--on-accent-soft);
+  background: var(--accent-soft);
 }
 
 :root:root body #ssg-search-header svg {
@@ -303,6 +354,10 @@ a:hover {
   background: none;
   font-family: inherit;
   font-size: 0.875rem;
+}
+
+:root:root body .ssg-search-footer {
+  flex-wrap: wrap;
 }
 
 /* Main -------------------------------------------------------------------- */

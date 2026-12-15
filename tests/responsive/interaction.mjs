@@ -171,6 +171,28 @@ const browser = await chromium.launch(HERMETIC);
     return !o || getComputedStyle(o).display === 'none';
   });
   if (!closed) fail('keyboard', '/apex/index.html', 'search-dialog', 'Escape did not close it');
+
+  if (pages.includes('/almanac/index.html')) {
+    await page.goto(`${BASE}/almanac/index.html`, { waitUntil: 'networkidle' });
+    await page.locator('#ssg-search-btn').click();
+    await page.locator('#ssg-search-overlay.active').waitFor();
+    await page.locator('#ssg-search-input').fill('practice');
+    await page.locator('.ssg-result').first().waitFor();
+    await page.locator('#almanac-search-close').focus();
+    await page.keyboard.press('Enter');
+    const closeState = await page.evaluate(() => ({
+      open: document.getElementById('ssg-search-overlay').classList.contains('active'),
+      focus: document.activeElement.id,
+    }));
+    if (closeState.open || closeState.focus !== 'ssg-search-btn') {
+      fail('keyboard', '/almanac/index.html', 'search-close',
+        'Enter must close search and return focus to its trigger');
+    }
+    await page.locator('#ssg-search-btn').click();
+    await page.locator('#ssg-search-input').fill('zzzxxyyqq');
+    await page.waitForFunction(() =>
+      document.querySelector('.ssg-no-results')?.textContent === 'No results for “zzzxxyyqq”.');
+  }
   await ctx.close();
 }
 

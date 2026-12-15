@@ -1,5 +1,5 @@
 /*!
- * Almanac runtime: the three-state colour mode control. No dependencies;
+ * Almanac runtime: colour mode and search controls. No dependencies;
  * loaded with `defer`. SPDX-License-Identifier: MIT
  */
 (function () {
@@ -52,5 +52,48 @@
     });
   }
 
+  function setupSearch() {
+    var overlay = document.getElementById('ssg-search-overlay');
+    var header = document.getElementById('ssg-search-header');
+    var input = document.getElementById('ssg-search-input');
+    var trigger = document.getElementById('ssg-search-btn');
+    if (!overlay || !header || !input || !trigger) return;
+
+    input.placeholder = 'Search reflections...';
+    var close = document.createElement('button');
+    close.id = 'almanac-search-close';
+    close.type = 'button';
+    close.setAttribute('aria-label', 'Close search');
+    close.textContent = '\u00d7';
+    header.appendChild(close);
+
+    close.addEventListener('keydown', function (event) {
+      if (event.key === 'Enter') event.stopPropagation();
+    });
+
+    close.addEventListener('click', function () {
+      overlay.click();
+      trigger.focus();
+    });
+
+    input.addEventListener('input', function () {
+      setTimeout(function () {
+        var empty = overlay.querySelector('.ssg-no-results');
+        if (empty) empty.textContent = 'No results for “' + input.value.trim() + '”.';
+      }, 0);
+    });
+
+    overlay.addEventListener('click', function (event) {
+      if (event.target === overlay) trigger.focus();
+    });
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && overlay.classList.contains('active')) {
+        trigger.focus();
+      }
+    });
+  }
+
   setupMode();
+  setupSearch();
 })();
