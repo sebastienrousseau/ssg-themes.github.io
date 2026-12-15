@@ -31,6 +31,31 @@ def run(script: str) -> str:
 
 
 
+def stamp_filter_counts(html: str) -> str:
+    """Stamp live tile category counts onto .sc-filter-chip buttons before first paint."""
+    categories = [
+        m.strip()
+        for m in re.findall(
+            r'<article\b[^>]*\btile-wrapper\b[\s\S]*?<p\b[^>]*\beyebrow\b[^>]*>([^<]+)</p>',
+            html,
+        )
+    ]
+    if not categories:
+        return html
+
+    def replace_chip(match: re.Match[str]) -> str:
+        open_tag, filt, label_text, close_tag = match.groups()
+        total = len(categories) if filt == "all" else sum(1 for c in categories if c == filt)
+        base = re.sub(r"\s*\(\d+\)$", "", label_text.strip())
+        return f"{open_tag}{base} ({total}){close_tag}"
+
+    return re.sub(
+        r'(<button\b[^>]*\bclass="[^"]*\bsc-filter-chip\b[^"]*"[^>]*\bdata-filter="([^"]+)"[^>]*>)([^<]*)(</button>)',
+        replace_chip,
+        html,
+    )
+
+
 def scorecards(root: pathlib.Path, require_complete: bool) -> str:
     rows = []
     for theme in sorted((root / "themes").glob("*/theme.toml")):
@@ -117,7 +142,11 @@ def main() -> int:
         print(f"facts: no value for {', '.join(left)}", file=sys.stderr)
         return 1
 
+    html = stamp_filter_counts(html)
     page.write_text(html, encoding="utf-8")
+    fr_page = root / "public" / "fr" / "index.html"
+    if fr_page.is_file():
+        fr_page.write_text(stamp_filter_counts(fr_page.read_text(encoding="utf-8")), encoding="utf-8")
     print("facts: " + ", ".join(f"{k}={v}" for k, v in sorted(facts.items())))
     return 0
 

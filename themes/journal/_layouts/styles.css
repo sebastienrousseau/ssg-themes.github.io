@@ -2352,7 +2352,7 @@ html { scroll-padding-block-start: 5.5rem; }
 }
 .hero--journal .theme-preview {
   color: var(--hero-ink);
-  background: var(--hero-stage);
+  background: var(--hero-surface);
   border-color: var(--line);
 }
 .hero--journal .preview-log code { color: inherit; }

@@ -272,8 +272,7 @@
 
 @layer theme.tokens {
 :root,
-:root[data-theme="light"],
-:root[data-theme-mode="light"] {
+:root[data-theme="light"] {
   --bg: #ffffff;
   --bg-soft: #f4f7ff;
   --surface: #ffffff;
@@ -366,8 +365,7 @@
   --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-:root[data-theme="dark"],
-:root[data-theme-mode="dark"] {
+:root[data-theme="dark"] {
   --bg: #0c0d11;
   --bg-soft: #14161d;
   --surface: #14161d;
@@ -378,8 +376,6 @@
   --accent: #96aafa;
   --accent-hover: #adc0ff;
   --accent-ink: #0c0d11;
-  /* #1e243d held --accent text, used on this tint by the badges and the
-     segment readout, at 6.86:1. */
   --accent-soft: #191e33;
   --on-accent-soft: #adc0ff;
   --focus: #96aafa;
@@ -391,47 +387,15 @@
   --scene-accent: #96aafa;
   --glow: rgba(150, 170, 250, 0.25);
   --shadow: 0 1.5rem 4rem rgb(0 0 0 / 50%);
-  --background-color: var(--bg);
-  --foreground-color: var(--ink);
-  --focus-ring-color: var(--focus);
   color-scheme: dark;
-
-  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-mono: "SF Mono", ui-monospace, Menlo, Monaco, Consolas, monospace;
-
-  --bg-canvas: var(--bg);
-  --bg-surface: var(--surface);
-  --bg-subtle: var(--surface-soft);
-  --bg-card: var(--surface);
-  --bg-card-hover: var(--surface-soft);
-  --text-main: var(--ink);
-  --text-muted: var(--ink-soft);
-  --text-dim: var(--ink-muted);
-  --border-subtle: var(--line-soft);
   --border-strong: var(--line);
-  --border-focus: var(--focus);
-  --accent-primary: var(--accent);
-  --accent-primary-hover: var(--accent-hover);
-  --accent-primary-subtle: var(--accent-soft);
-
   --strength-weak: #ff453a;
   --strength-strong: #30d158;
   --strength-quantum: #96aafa;
-
-  --container-max: 1200px;
-  --radius-sm: 6px;
-  --radius-md: 10px;
-  --radius-lg: 16px;
-  --radius-xl: 24px;
-  --radius-pill: 9999px;
-
-  --transition-fast: 0.15s cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-normal: 0.25s cubic-bezier(0.16, 1, 0.3, 1);
-  --transition-smooth: 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]):not([data-theme-mode="light"]) {
+  :root:not([data-theme="light"]) {
     --bg: #0c0d11;
     --bg-soft: #14161d;
     --surface: #14161d;
@@ -453,29 +417,8 @@
     --scene-accent: #96aafa;
     --glow: rgba(150, 170, 250, 0.25);
     --shadow: 0 1.5rem 4rem rgb(0 0 0 / 50%);
-    --background-color: var(--bg);
-    --foreground-color: var(--ink);
-    --focus-ring-color: var(--focus);
     color-scheme: dark;
-
-    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
-    --font-mono: "SF Mono", ui-monospace, Menlo, Monaco, Consolas, monospace;
-
-    --bg-canvas: var(--bg);
-    --bg-surface: var(--surface);
-    --bg-subtle: var(--surface-soft);
-    --bg-card: var(--surface);
-    --bg-card-hover: var(--surface-soft);
-    --text-main: var(--ink);
-    --text-muted: var(--ink-soft);
-    --text-dim: var(--ink-muted);
-    --border-subtle: var(--line-soft);
     --border-strong: var(--line);
-    --border-focus: var(--focus);
-    --accent-primary: var(--accent);
-    --accent-primary-hover: var(--accent-hover);
-    --accent-primary-subtle: var(--accent-soft);
-
     --strength-weak: #ff453a;
     --strength-strong: #30d158;
     --strength-quantum: #96aafa;
@@ -889,8 +832,7 @@ body {
   text-align: left;
 }
 
-:root[data-theme="dark"] .console-wrapper,
-:root[data-theme-mode="dark"] .console-wrapper {
+:root[data-theme="dark"] .console-wrapper {
   box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--border-subtle);
 }
 
@@ -2620,23 +2562,21 @@ input[type="range"] {
 /* Display P3 Wide Gamut Enhancements */
 @media (color-gamut: p3) {
   :root,
-  :root[data-theme="light"],
-  :root[data-theme-mode="light"] {
+  :root[data-theme="light"] {
     --accent: color(display-p3 0.1176 0.2510 0.6863);
     --accent-hover: color(display-p3 0.0902 0.1451 0.3294);
     --focus: color(display-p3 0.1176 0.2510 0.6863);
   }
 
   @media (prefers-color-scheme: dark) {
-    :root:not([data-theme="light"]):not([data-theme-mode="light"]) {
+    :root:not([data-theme="light"]) {
       --accent: color(display-p3 0.5882 0.6667 0.9804);
       --accent-hover: color(display-p3 0.6784 0.7529 1.0000);
       --focus: color(display-p3 0.5882 0.6667 0.9804);
     }
   }
 
-  :root[data-theme="dark"],
-  :root[data-theme-mode="dark"] {
+  :root[data-theme="dark"] {
     --accent: color(display-p3 0.5882 0.6667 0.9804);
     --accent-hover: color(display-p3 0.6784 0.7529 1.0000);
     --focus: color(display-p3 0.5882 0.6667 0.9804);
@@ -2687,8 +2627,4 @@ main h1:lang(en, fr) {
 
 main :is(.lead, .hero-lead) {
   text-wrap: pretty;
-}
-
-main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
-  max-inline-size: 29ch;
 }
