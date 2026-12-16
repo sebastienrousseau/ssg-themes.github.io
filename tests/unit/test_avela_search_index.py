@@ -11,7 +11,7 @@ class AvelaSearchIndex(unittest.TestCase):
         docs = json.loads((root / 'search.json').read_text())['docs']
         answers = json.loads((root / 'qa.json').read_text())['pairs']
         urls = {doc['u'] for doc in docs}
-        self.assertTrue({'/faq/', '/fr/faq/', '/configuration/', '/fr/configuration/'} <= urls)
+        self.assertLessEqual({'/faq/', '/fr/faq/', '/configuration/', '/fr/configuration/'}, urls)
         self.assertEqual(sum(pair['src'] == '/faq/' for pair in answers), 12)
         self.assertEqual(sum(pair['src'] == '/fr/faq/' for pair in answers), 12)
         self.assertTrue(all(pair['q'] and pair['a'] and pair['src'] in urls for pair in answers))
