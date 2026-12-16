@@ -82,6 +82,9 @@ step by 0.0.1 per release. The full notes for each release live in
   deferred and strict by definition, so it no longer carries a
   `'use strict'` that Biome reports as redundant. The colour toggle,
   navigation drawer and search button behave as before on every page.
+- Tests: the Avela search-index test checks its FAQ and configuration
+  URLs with `assertLessEqual`, which names both sets when it fails
+  (CodeQL alert 26).
 
 ## [0.0.5] - 2026-12-12
 
