@@ -86,6 +86,12 @@ step by 0.0.1 per release. The full notes for each release live in
   URLs with `assertLessEqual`, which names both sets when it fails
   (CodeQL alert 26).
 
+### Dependencies
+
+- `@playwright/test` 1.66.0 for the browser gates (Dependabot #80);
+  cargo-binstall 1.30.0 and codeql-action 4.39.7, which fixes
+  GHSA-r4rr-x8p7-qv2x (Dependabot #81).
+
 ## [0.0.5] - 2026-12-12
 
 Everything since 0.0.4. Iterations numbered 0.0.5 to 0.0.13 were
