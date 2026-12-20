@@ -17,6 +17,6 @@
   "thumbnail": "images/tn.png",
   "use_case": "Command approval tool website",
   "use_case_fr": "Site d’un outil d’approbation des commandes",
-  "catalogue_description": "Product theme for a passwordless security tool: a hero with the mark, bento feature cards, deep-dive articles, an FAQ and a download call to action.",
-  "catalogue_description_fr": "Thème produit pour un outil de sécurité sans mot de passe : accueil avec le logo, cartes de fonctionnalités, articles de fond, FAQ et appel au téléchargement."
+  "catalogue_description": "A site for a passwordless security tool. It has a hero with the mark, feature cards, in-depth articles, answers and a download button.",
+  "catalogue_description_fr": "Un site pour un outil de sécurité sans mot de passe. Accueil avec le logo, cartes de fonctions, articles de fond, FAQ et bouton de téléchargement."
 }

@@ -17,6 +17,6 @@
   "thumbnail": "images/tn.png",
   "use_case": "AI assistant documentation",
   "use_case_fr": "Documentation d’un assistant IA",
-  "catalogue_description": "Documentation theme for an AI assistant: a collapsible section sidebar, a terminal demo on the landing page and an offline search and ask dialog.",
-  "catalogue_description_fr": "Thème de documentation pour un assistant IA : barre latérale repliable, démo de terminal sur l’accueil et dialogue de recherche et de questions hors ligne."
+  "catalogue_description": "Docs for an AI assistant. It has a folding side menu, a terminal demo on the home page and a search box that works offline.",
+  "catalogue_description_fr": "Une documentation pour un assistant IA. Menu latéral repliable, démo de terminal sur l’accueil et recherche qui marche hors ligne."
 }

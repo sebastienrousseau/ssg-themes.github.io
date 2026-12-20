@@ -17,6 +17,6 @@
   "thumbnail": "images/tn.png",
   "use_case": "Personal productivity journal",
   "use_case_fr": "Journal personnel d’organisation",
-  "catalogue_description": "Journal theme for short daily reflections: a featured entry with landscape photography, a page for each date and an archive grouped by topic.",
-  "catalogue_description_fr": "Thème de journal pour de courtes réflexions quotidiennes : une entrée à la une avec photographie de paysage, une page par date et des archives classées par thème."
+  "catalogue_description": "A journal for short daily notes. It has a lead entry with a landscape photo, a page for each date and an archive sorted by topic.",
+  "catalogue_description_fr": "Un journal pour de courtes notes du jour. Une entrée à la une avec photo de paysage, une page par date et des archives classées par thème."
 }

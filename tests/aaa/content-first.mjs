@@ -47,9 +47,7 @@ import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8732';
-export const CONTENT_PENDING = new Set([
-  '(gallery)',
-]);
+export const CONTENT_PENDING = new Set([]);
 const VIEWPORTS = [
   { name: '390', width: 390, height: 844, fold: true },
   { name: '1440', width: 1440, height: 900, fold: false },

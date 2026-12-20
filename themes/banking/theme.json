@@ -24,6 +24,6 @@
   ],
   "use_case": "Clearing-file validation website",
   "use_case_fr": "Site d’un outil de validation de fichiers de compensation",
-  "catalogue_description": "Bilingual theme for payment-file tools: a mega-menu with a language menu, a home page that leads with what gets rejected, reference pages and an app layout.",
-  "catalogue_description_fr": "Thème bilingue pour les outils de fichiers de paiement : méga-menu avec choix de la langue, accueil qui commence par ce qui sera rejeté, pages de référence et gabarit d’application."
+  "catalogue_description": "A site for tools that check payment files, in two languages. The home page leads with what gets rejected, then reference pages and an app view.",
+  "catalogue_description_fr": "Un site bilingue pour des outils qui vérifient les fichiers de paiement. L’accueil montre d’abord ce qui sera rejeté, puis les pages de référence et une vue d’application."
 }

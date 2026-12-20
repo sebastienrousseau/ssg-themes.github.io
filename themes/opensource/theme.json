@@ -17,6 +17,6 @@
   "thumbnail": "images/tn.png",
   "use_case": "Open-source project website",
   "use_case_fr": "Site d’un projet open source",
-  "catalogue_description": "Theme for an open-source project: a download hero with the app on screen, features in alternating bands, editions compared, downloads, release, contributors and sponsors.",
-  "catalogue_description_fr": "Thème pour un projet open source : accueil centré sur le téléchargement avec l’application à l’écran, fonctionnalités en bandes alternées, éditions comparées, téléchargements, version, contributeurs et mécènes."
+  "catalogue_description": "A site for an open-source project. A download hero shows the app, then features in bands, editions side by side, downloads, releases, contributors and sponsors.",
+  "catalogue_description_fr": "Un site pour un projet open source. L’application à l’écran avec le téléchargement, puis les fonctions en bandes, les éditions comparées, les versions, les contributeurs et les mécènes."
 }

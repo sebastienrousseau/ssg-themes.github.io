@@ -17,6 +17,6 @@
   "display_name": "CLI",
   "use_case": "Repository management CLI website",
   "use_case_fr": "Site d’un outil en ligne de commande pour dépôts Git",
-  "catalogue_description": "Theme for a command-line tool that manages many Git repositories: a product home page with install and workflow guides, in English and French.",
-  "catalogue_description_fr": "Thème pour un outil en ligne de commande qui gère de nombreux dépôts Git : page produit, guides d’installation et d’usage, en anglais et en français."
+  "catalogue_description": "A site for a command-line tool that manages many Git repos. A product home page leads to install and workflow guides, in English and French.",
+  "catalogue_description_fr": "Un site pour un outil en ligne de commande qui gère de nombreux dépôts Git. Page produit, guides d’installation et d’usage, en anglais et en français."
 }

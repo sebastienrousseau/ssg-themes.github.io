@@ -61,7 +61,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Research</h3>
-          <p class="tile-subhead">Essay and research theme in a blue-hour palette: a calm reading column, citation cards, dated corrections, tag pages and room for long-form research notes.</p>
+          <p class="tile-subhead">A site for essays and research in blue-hour colours. It has a calm reading column, citation cards, dated corrections, tag pages and room for long notes.</p>
           <p class="tile-callout">8 layouts · Research and essay publication</p>
         </div>
         <div class="tile-ctas">
@@ -81,7 +81,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>SaaS</h3>
-          <p class="tile-subhead">SaaS marketing theme: a hero, a tabbed platform tour, a feature grid and a pricing table with a monthly and annual toggle.</p>
+          <p class="tile-subhead">A marketing site for a SaaS product. It has a hero, a tabbed tour, a feature grid and a price table with a monthly and yearly switch.</p>
           <p class="tile-callout">5 layouts · SaaS workspace marketing site</p>
         </div>
         <div class="tile-ctas">
@@ -101,7 +101,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Docs</h3>
-          <p class="tile-subhead">Documentation theme: API reference, SDK guides and app manuals with built-in semantic search, cited answers, Markdown copies and llms.txt.</p>
+          <p class="tile-subhead">Docs for an API, a library or an app. Reference pages, guides and manuals come with built-in search, answers that cite their source, Markdown copies and llms.txt.</p>
           <p class="tile-callout">4 layouts · API, library and app documentation with built-in search</p>
         </div>
         <div class="tile-ctas">
@@ -121,7 +121,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Blog</p>
           <h3>Blog</h3>
-          <p class="tile-subhead">Editorial blog theme: a featured story, topic and author pages, long-form posts with a contents box, related stories and a newsletter form.</p>
+          <p class="tile-subhead">A magazine-style blog. It has a lead story, topic and author pages, long posts with a contents box, related stories and a sign-up form.</p>
           <p class="tile-callout">5 layouts · Editorial magazine and blog</p>
         </div>
         <div class="tile-ctas">
@@ -161,7 +161,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Advisor</h3>
-          <p class="tile-subhead">Financial advisory theme: a statement hero beside a menu of client situations, planning services, client questions and a clear route to an enquiry.</p>
+          <p class="tile-subhead">A site for a financial planner. A bold opening sits beside common client needs, then services, client questions and a clear way to get in touch.</p>
           <p class="tile-callout">3 layouts · Financial planning practice website</p>
         </div>
         <div class="tile-ctas">
@@ -221,7 +221,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Investment</h3>
-          <p class="tile-subhead">Private equity firm theme: an investment criteria sheet, a sample portfolio grid, team, insights and responsible investment, with every figure labelled.</p>
+          <p class="tile-subhead">A site for a private equity firm. It shows what the firm backs, a sample portfolio, the team, insights and responsible investing, with every figure marked as a sample.</p>
           <p class="tile-callout">4 layouts · Private equity firm website</p>
         </div>
         <div class="tile-ctas">
@@ -241,7 +241,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Ecommerce</h3>
-          <p class="tile-subhead">Storefront theme for furniture and homeware: collection filters, product pages with dimensions and care, a demo basket and clear delivery terms.</p>
+          <p class="tile-subhead">A shop for furniture and homeware. It has collection filters, product pages with size and care notes, a demo basket and clear delivery terms.</p>
           <p class="tile-callout">6 layouts · Furniture and homeware storefront</p>
         </div>
         <div class="tile-ctas">
@@ -261,7 +261,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>App</h3>
-          <p class="tile-subhead">Theme for a Mac and Windows app: the app’s own window as the hero, one feature per section, a price card, downloads with requirements, release notes and an FAQ.</p>
+          <p class="tile-subhead">A site for a Mac and Windows app. The app’s window leads, then one feature per section, a price card, downloads, release notes and answers.</p>
           <p class="tile-callout">4 layouts · Desktop app download website</p>
         </div>
         <div class="tile-ctas">
@@ -281,7 +281,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Generator</h3>
-          <p class="tile-subhead">Theme for a single-purpose generator tool: the working passphrase and password generator is the hero, followed by the method, privacy notes, preset uses and an FAQ.</p>
+          <p class="tile-subhead">A site for a one-job tool. The working password and passphrase generator comes first, then how it works, privacy notes, presets and answers.</p>
           <p class="tile-callout">4 layouts · Single-purpose online generator tool</p>
         </div>
         <div class="tile-ctas">
@@ -301,7 +301,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Dashboard</h3>
-          <p class="tile-subhead">Admin dashboard theme: a sidebar app shell, KPI tiles, SVG charts, sortable tables, a detail drawer and a settings page.</p>
+          <p class="tile-subhead">An admin dashboard with a side menu, key number tiles, SVG charts, tables you can sort, a detail panel and a settings page.</p>
           <p class="tile-callout">5 layouts · Admin and operations dashboard</p>
         </div>
         <div class="tile-ctas">
@@ -321,7 +321,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Academic</h3>
-          <p class="tile-subhead">Personal site theme for researchers and writers: articles, papers, talks, projects and playlists in one place, in English and French.</p>
+          <p class="tile-subhead">A personal site for researchers and writers. Articles, papers, talks, projects and playlists sit in one place, in English and French.</p>
           <p class="tile-callout">13 layouts · Researcher and author profile</p>
         </div>
         <div class="tile-ctas">
@@ -341,7 +341,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>CLI</h3>
-          <p class="tile-subhead">Theme for a command-line tool that manages many Git repositories: a product home page with install and workflow guides, in English and French.</p>
+          <p class="tile-subhead">A site for a command-line tool that manages many Git repos. A product home page leads to install and workflow guides, in English and French.</p>
           <p class="tile-callout">4 layouts · Repository management CLI website</p>
         </div>
         <div class="tile-ctas">
@@ -361,7 +361,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Audio</h3>
-          <p class="tile-subhead">Theme for a DJ, producer, band or label: latest release with a track-list player, tour dates, press kit and booking, in English and French.</p>
+          <p class="tile-subhead">A site for a DJ, band or label. It has the latest release with a track player, tour dates, a press kit and booking, in English and French.</p>
           <p class="tile-callout">4 layouts · Musician, DJ, band or label website</p>
         </div>
         <div class="tile-ctas">
@@ -381,7 +381,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Science</h3>
-          <p class="tile-subhead">Theme for a scientific or numerical library: a plotted hero figure, maths set in MathML, benchmarks shown with their method, reproducibility facts and a citation to copy.</p>
+          <p class="tile-subhead">A site for a science or maths library. A plotted chart leads, then maths in MathML, benchmarks with their method, facts to rerun the results and a citation to copy.</p>
           <p class="tile-callout">4 layouts · Scientific or numerical library website</p>
         </div>
         <div class="tile-ctas">
@@ -401,7 +401,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Payments</h3>
-          <p class="tile-subhead">Payments infrastructure theme: payment-tracking hero, ISO 20022 standards, developer API, global reach, security evidence and insights.</p>
+          <p class="tile-subhead">A site for a payments company. It covers payment tracking, ISO 20022 standards, a developer API, global reach, security proof and insights.</p>
           <p class="tile-callout">6 layouts · Payments-infrastructure website</p>
         </div>
         <div class="tile-ctas">
@@ -421,7 +421,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Club</h3>
-          <p class="tile-subhead">Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, taster booking, membership, results and coaches.</p>
+          <p class="tile-subhead">A site for a sports club: cycling, running, boxing and more. It has a page per sport, one weekly timetable, taster booking, membership, results and coaches.</p>
           <p class="tile-callout">3 layouts · Sports club website</p>
         </div>
         <div class="tile-ctas">
@@ -441,7 +441,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Accounting</h3>
-          <p class="tile-subhead">Theme for a small accountancy practice: a services mega-menu, a home page with a sample filing diary, service pages with FAQs, pricing and contact.</p>
+          <p class="tile-subhead">A site for a small accounting firm. It has a services menu, a sample tax diary, service pages with answers, prices and a contact page.</p>
           <p class="tile-callout">3 layouts · Small-business accountancy practice website</p>
         </div>
         <div class="tile-ctas">
@@ -461,7 +461,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Opensource</h3>
-          <p class="tile-subhead">Theme for an open-source project: a download hero with the app on screen, features in alternating bands, editions compared, downloads, release, contributors and sponsors.</p>
+          <p class="tile-subhead">A site for an open-source project. A download hero shows the app, then features in bands, editions side by side, downloads, releases, contributors and sponsors.</p>
           <p class="tile-callout">4 layouts · Open-source project website</p>
         </div>
         <div class="tile-ctas">
@@ -521,7 +521,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Font</h3>
-          <p class="tile-subhead">Typeface specimen theme: a navy hero, one row per weight and style, a right-to-left page for a second script and a prose page.</p>
+          <p class="tile-subhead">A specimen site for a typeface. A navy hero leads to one row per weight and style, a right-to-left page for a second script and a page of text.</p>
           <p class="tile-callout">3 layouts · Typeface specimen website</p>
         </div>
         <div class="tile-ctas">
@@ -541,7 +541,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Planner</h3>
-          <p class="tile-subhead">Journal theme for short daily reflections: a featured entry with landscape photography, a page for each date and an archive grouped by topic.</p>
+          <p class="tile-subhead">A journal for short daily notes. It has a lead entry with a landscape photo, a page for each date and an archive sorted by topic.</p>
           <p class="tile-callout">4 layouts · Personal productivity journal</p>
         </div>
         <div class="tile-ctas">
@@ -561,7 +561,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Security</h3>
-          <p class="tile-subhead">Product theme for a passwordless security tool: a hero with the mark, bento feature cards, deep-dive articles, an FAQ and a download call to action.</p>
+          <p class="tile-subhead">A site for a passwordless security tool. It has a hero with the mark, feature cards, in-depth articles, answers and a download button.</p>
           <p class="tile-callout">3 layouts · Command approval tool website</p>
         </div>
         <div class="tile-ctas">
@@ -581,7 +581,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>AI</h3>
-          <p class="tile-subhead">Documentation theme for an AI assistant: a collapsible section sidebar, a terminal demo on the landing page and an offline search and ask dialog.</p>
+          <p class="tile-subhead">Docs for an AI assistant. It has a folding side menu, a terminal demo on the home page and a search box that works offline.</p>
           <p class="tile-callout">3 layouts · AI assistant documentation</p>
         </div>
         <div class="tile-ctas">
@@ -601,7 +601,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Banking</h3>
-          <p class="tile-subhead">Bilingual theme for payment-file tools: a mega-menu with a language menu, a home page that leads with what gets rejected, reference pages and an app layout.</p>
+          <p class="tile-subhead">A site for tools that check payment files, in two languages. The home page leads with what gets rejected, then reference pages and an app view.</p>
           <p class="tile-callout">4 layouts · Clearing-file validation website</p>
         </div>
         <div class="tile-ctas">
@@ -621,7 +621,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Data</h3>
-          <p class="tile-subhead">In-browser validator theme: a three-column workspace with one paste field, a tabbed playground, a product home page and a contact form.</p>
+          <p class="tile-subhead">A site for a tool that checks contact data in the browser. It has a three-column workspace with one paste box, a tabbed test area, a home page and a contact form.</p>
           <p class="tile-callout">7 layouts · Contact-data validation website</p>
         </div>
         <div class="tile-ctas">
@@ -641,7 +641,7 @@ stat_thirdparty: "requests to other sites, on any page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Consulting</h3>
-          <p class="tile-subhead">Independent consultant theme: a hero that names the audience and the outcome, fixed-scope services, proof from a sample deliverable, a four-step process and one booking path.</p>
+          <p class="tile-subhead">A site for an independent consultant. It names who you help and what they get. Then come fixed-price services, sample proof, a four-step process and one way to book.</p>
           <p class="tile-callout">10 layouts · Independent consultant or advisory practice</p>
         </div>
         <div class="tile-ctas">

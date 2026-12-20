@@ -55,9 +55,7 @@ import readability_text as rt
 # The lead removes a theme as its rewrite merges; the set may only shrink
 # (tests/unit/test_readability.py), and tests/aaa/content-first.mjs holds
 # the same set as CONTENT_PENDING.
-READABILITY_PENDING = frozenset({
-    "(gallery)",
-})
+READABILITY_PENDING = frozenset({})
 
 GALLERY = {"/": "(gallery)", "/fr/": "(gallery)", "/404.html": "(gallery)", "/fr/404.html": "(gallery)"}
 PROSE_MIN = 80

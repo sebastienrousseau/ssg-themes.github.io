@@ -14,6 +14,6 @@
   "thumbnail": "images/tn.png",
   "use_case": "API, library and app documentation with built-in search",
   "use_case_fr": "Documentation d’API, de bibliothèques et d’applications avec recherche intégrée",
-  "catalogue_description": "Documentation theme: API reference, SDK guides and app manuals with built-in semantic search, cited answers, Markdown copies and llms.txt.",
-  "catalogue_description_fr": "Thème de documentation : référence d’API, guides de SDK et manuels d’application avec recherche sémantique intégrée, réponses sourcées, copies en Markdown et llms.txt."
+  "catalogue_description": "Docs for an API, a library or an app. Reference pages, guides and manuals come with built-in search, answers that cite their source, Markdown copies and llms.txt.",
+  "catalogue_description_fr": "Une documentation pour une API, une bibliothèque ou une application. Référence, guides et manuels, avec recherche intégrée, réponses sourcées, copies Markdown et llms.txt."
 }

@@ -61,7 +61,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Research</h3>
-          <p class="tile-subhead">Thème d’essais et de recherche aux tons de l’heure bleue&nbsp;: une colonne de lecture sereine, des fiches de citation, des corrections datées, des pages d’étiquettes et de la place pour des notes de recherche longues.</p>
+          <p class="tile-subhead">Un site d’essais et de recherche aux tons de l’heure bleue. Colonne de lecture calme, fiches de citation, corrections datées, étiquettes et place pour de longues notes.</p>
           <p class="tile-callout">8 gabarits · Publication de recherche et d’essais</p>
         </div>
         <div class="tile-ctas">
@@ -81,7 +81,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>SaaS</h3>
-          <p class="tile-subhead">Thème marketing SaaS&nbsp;: accueil, visite de la plateforme par onglets, grille de fonctionnalités et tableau tarifaire avec bascule mensuelle et annuelle.</p>
+          <p class="tile-subhead">Un site marketing pour un produit SaaS. Accueil, visite par onglets, grille de fonctions et tableau de prix avec choix mensuel ou annuel.</p>
           <p class="tile-callout">5 gabarits · Site marketing d’un espace de travail SaaS</p>
         </div>
         <div class="tile-ctas">
@@ -101,7 +101,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Docs</h3>
-          <p class="tile-subhead">Thème de documentation&nbsp;: référence d’API, guides de SDK et manuels d’application avec recherche sémantique intégrée, réponses sourcées, copies en Markdown et llms.txt.</p>
+          <p class="tile-subhead">Une documentation pour une API, une bibliothèque ou une application. Référence, guides et manuels, avec recherche intégrée, réponses sourcées, copies Markdown et llms.txt.</p>
           <p class="tile-callout">4 gabarits · Documentation d’API, de bibliothèques et d’applications avec recherche intégrée</p>
         </div>
         <div class="tile-ctas">
@@ -121,7 +121,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Blog</p>
           <h3>Blog</h3>
-          <p class="tile-subhead">Thème de blog éditorial&nbsp;: un article à la une, des pages par rubrique et par auteur, des articles longs avec sommaire, des articles liés et un formulaire d’inscription à la lettre d’information.</p>
+          <p class="tile-subhead">Un blog façon magazine. Article à la une, pages par rubrique et par auteur, longs articles avec sommaire, articles liés et inscription à la lettre.</p>
           <p class="tile-callout">5 gabarits · Magazine éditorial et blog</p>
         </div>
         <div class="tile-ctas">
@@ -161,7 +161,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Advisor</h3>
-          <p class="tile-subhead">Thème de conseil financier&nbsp;: une accroche forte à côté d’un menu de situations clients, des services de planification, les questions des clients et une prise de contact claire.</p>
+          <p class="tile-subhead">Un site pour un conseiller en patrimoine. Une accroche forte à côté des besoins des clients, puis les services, les questions et une prise de contact claire.</p>
           <p class="tile-callout">3 gabarits · Site d’un cabinet de conseil en gestion de patrimoine</p>
         </div>
         <div class="tile-ctas">
@@ -221,7 +221,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Investment</h3>
-          <p class="tile-subhead">Thème de société de capital-investissement&nbsp;: fiche des critères d’investissement, grille de portefeuille d’exemple, équipe, analyses et investissement responsable, chaque chiffre étant signalé comme exemple.</p>
+          <p class="tile-subhead">Un site pour une société de capital-investissement. Critères d’investissement, portefeuille d’exemple, équipe, analyses et investissement responsable, chaque chiffre marqué comme exemple.</p>
           <p class="tile-callout">4 gabarits · Site d’une société de capital-investissement</p>
         </div>
         <div class="tile-ctas">
@@ -241,7 +241,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Ecommerce</h3>
-          <p class="tile-subhead">Thème de boutique de mobilier et de décoration&nbsp;: filtres de collection, fiches produit avec dimensions et entretien, panier de démonstration et conditions de livraison claires.</p>
+          <p class="tile-subhead">Une boutique de meubles et de décoration. Filtres par collection, fiches produit avec dimensions et entretien, panier de démonstration et livraison claire.</p>
           <p class="tile-callout">6 gabarits · Boutique de mobilier et de décoration</p>
         </div>
         <div class="tile-ctas">
@@ -261,7 +261,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>App</h3>
-          <p class="tile-subhead">Thème pour une application Mac et Windows&nbsp;: la fenêtre de l’application en accueil, une fonctionnalité par section, une carte tarifaire, des téléchargements avec la configuration requise, les notes de version et une FAQ.</p>
+          <p class="tile-subhead">Un site pour une application Mac et Windows. La fenêtre de l’app en tête, puis une fonction par section, une carte de prix, les téléchargements, les nouveautés et une FAQ.</p>
           <p class="tile-callout">4 gabarits · Site de téléchargement d’une application de bureau</p>
         </div>
         <div class="tile-ctas">
@@ -281,7 +281,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Generator</h3>
-          <p class="tile-subhead">Thème pour un outil générateur à usage unique&nbsp;: le générateur de phrases de passe et de mots de passe est l’accueil, suivi de la méthode, des notes de confidentialité, d’usages prédéfinis et d’une FAQ.</p>
+          <p class="tile-subhead">Un site pour un outil à usage unique. Le générateur de mots de passe et de phrases de passe vient d’abord, puis la méthode, la confidentialité, des préréglages et une FAQ.</p>
           <p class="tile-callout">4 gabarits · Outil générateur en ligne à usage unique</p>
         </div>
         <div class="tile-ctas">
@@ -301,7 +301,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Dashboard</h3>
-          <p class="tile-subhead">Thème de tableau de bord d’administration&nbsp;: application avec barre latérale, indicateurs clés, graphiques SVG, tableaux triables, panneau de détail et page de réglages.</p>
+          <p class="tile-subhead">Un tableau de bord d’administration. Menu latéral, chiffres clés, graphiques SVG, tableaux triables, panneau de détail et page de réglages.</p>
           <p class="tile-callout">5 gabarits · Tableau de bord d’administration et d’exploitation</p>
         </div>
         <div class="tile-ctas">
@@ -321,7 +321,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Academic</h3>
-          <p class="tile-subhead">Thème de site personnel pour chercheurs et auteurs&nbsp;: articles, publications, interventions, projets et playlists au même endroit, en anglais et en français.</p>
+          <p class="tile-subhead">Un site personnel pour chercheurs et auteurs. Articles, publications, conférences, projets et playlists au même endroit, en anglais et en français.</p>
           <p class="tile-callout">13 gabarits · Profil de chercheur ou d’auteur</p>
         </div>
         <div class="tile-ctas">
@@ -341,7 +341,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>CLI</h3>
-          <p class="tile-subhead">Thème pour un outil en ligne de commande qui gère de nombreux dépôts Git&nbsp;: page produit, guides d’installation et d’usage, en anglais et en français.</p>
+          <p class="tile-subhead">Un site pour un outil en ligne de commande qui gère de nombreux dépôts Git. Page produit, guides d’installation et d’usage, en anglais et en français.</p>
           <p class="tile-callout">4 gabarits · Site d’un outil en ligne de commande pour dépôts Git</p>
         </div>
         <div class="tile-ctas">
@@ -361,7 +361,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Audio</h3>
-          <p class="tile-subhead">Thème pour un DJ, un producteur, un groupe ou un label&nbsp;: dernière sortie avec lecteur de titres, dates de tournée, dossier de presse et réservation, en anglais et en français.</p>
+          <p class="tile-subhead">Un site pour un DJ, un groupe ou un label. Dernière sortie avec lecteur, dates de tournée, dossier de presse et réservation, en anglais et en français.</p>
           <p class="tile-callout">4 gabarits · Site de musicien, de DJ, de groupe ou de label</p>
         </div>
         <div class="tile-ctas">
@@ -381,7 +381,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Science</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque scientifique ou numérique&nbsp;: figure tracée en accueil, mathématiques en MathML, bancs d’essai accompagnés de leur méthode, informations de reproductibilité et citation à copier.</p>
+          <p class="tile-subhead">Un site pour une bibliothèque scientifique. Graphique en tête, maths en MathML, mesures de performance avec leur méthode, données pour refaire les calculs et citation à copier.</p>
           <p class="tile-callout">4 gabarits · Site d’une bibliothèque scientifique ou numérique</p>
         </div>
         <div class="tile-ctas">
@@ -401,7 +401,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Payments</h3>
-          <p class="tile-subhead">Thème d’infrastructure de paiement&nbsp;: suivi des paiements en accueil, normes ISO 20022, API pour les développeurs, couverture mondiale, preuves de sécurité et analyses.</p>
+          <p class="tile-subhead">Un site pour une entreprise de paiement. Suivi des paiements, normes ISO 20022, API pour développeurs, couverture mondiale, preuves de sécurité et analyses.</p>
           <p class="tile-callout">6 gabarits · Site d’une infrastructure de paiement</p>
         </div>
         <div class="tile-ctas">
@@ -421,7 +421,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Club</h3>
-          <p class="tile-subhead">Thème de club multisport, du cyclisme à la course et à la boxe&nbsp;: pages par sport, planning hebdomadaire commun, séance d’essai, adhésion, résultats et entraîneurs.</p>
+          <p class="tile-subhead">Un site pour un club multisport : vélo, course, boxe et plus. Une page par sport, un planning commun, séance d’essai, adhésion, résultats et entraîneurs.</p>
           <p class="tile-callout">3 gabarits · Site de club sportif</p>
         </div>
         <div class="tile-ctas">
@@ -441,7 +441,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Accounting</h3>
-          <p class="tile-subhead">Thème pour un petit cabinet comptable&nbsp;: méga-menu des services, accueil avec un agenda fiscal d’exemple, pages de services avec FAQ, tarifs et contact.</p>
+          <p class="tile-subhead">Un site pour un petit cabinet comptable. Menu des services, agenda fiscal d’exemple, pages de services avec questions, tarifs et contact.</p>
           <p class="tile-callout">3 gabarits · Site d’un cabinet comptable pour petites entreprises</p>
         </div>
         <div class="tile-ctas">
@@ -461,7 +461,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Opensource</h3>
-          <p class="tile-subhead">Thème pour un projet open source&nbsp;: accueil centré sur le téléchargement avec l’application à l’écran, fonctionnalités en bandes alternées, éditions comparées, téléchargements, version, contributeurs et mécènes.</p>
+          <p class="tile-subhead">Un site pour un projet open source. L’application à l’écran avec le téléchargement, puis les fonctions en bandes, les éditions comparées, les versions, les contributeurs et les mécènes.</p>
           <p class="tile-callout">4 gabarits · Site d’un projet open source</p>
         </div>
         <div class="tile-ctas">
@@ -521,7 +521,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Font</h3>
-          <p class="tile-subhead">Thème de spécimen typographique&nbsp;: bandeau bleu marine, une ligne par graisse et par style, une page de droite à gauche pour une seconde écriture et une page de texte.</p>
+          <p class="tile-subhead">Un site de spécimen pour une police. Bandeau bleu marine, une ligne par graisse et par style, une page de droite à gauche pour une autre écriture et une page de texte.</p>
           <p class="tile-callout">3 gabarits · Site de spécimen typographique</p>
         </div>
         <div class="tile-ctas">
@@ -541,7 +541,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Planner</h3>
-          <p class="tile-subhead">Thème de journal pour de courtes réflexions quotidiennes&nbsp;: une entrée à la une avec photographie de paysage, une page par date et des archives classées par thème.</p>
+          <p class="tile-subhead">Un journal pour de courtes notes du jour. Une entrée à la une avec photo de paysage, une page par date et des archives classées par thème.</p>
           <p class="tile-callout">4 gabarits · Journal personnel d’organisation</p>
         </div>
         <div class="tile-ctas">
@@ -561,7 +561,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Security</h3>
-          <p class="tile-subhead">Thème produit pour un outil de sécurité sans mot de passe&nbsp;: accueil avec le logo, cartes de fonctionnalités, articles de fond, FAQ et appel au téléchargement.</p>
+          <p class="tile-subhead">Un site pour un outil de sécurité sans mot de passe. Accueil avec le logo, cartes de fonctions, articles de fond, FAQ et bouton de téléchargement.</p>
           <p class="tile-callout">3 gabarits · Site d’un outil d’approbation des commandes</p>
         </div>
         <div class="tile-ctas">
@@ -581,7 +581,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>AI</h3>
-          <p class="tile-subhead">Thème de documentation pour un assistant IA&nbsp;: barre latérale repliable, démo de terminal sur l’accueil et dialogue de recherche et de questions hors ligne.</p>
+          <p class="tile-subhead">Une documentation pour un assistant IA. Menu latéral repliable, démo de terminal sur l’accueil et recherche qui marche hors ligne.</p>
           <p class="tile-callout">3 gabarits · Documentation d’un assistant IA</p>
         </div>
         <div class="tile-ctas">
@@ -601,7 +601,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Banking</h3>
-          <p class="tile-subhead">Thème bilingue pour les outils de fichiers de paiement&nbsp;: méga-menu avec choix de la langue, accueil qui commence par ce qui sera rejeté, pages de référence et gabarit d’application.</p>
+          <p class="tile-subhead">Un site bilingue pour des outils qui vérifient les fichiers de paiement. L’accueil montre d’abord ce qui sera rejeté, puis les pages de référence et une vue d’application.</p>
           <p class="tile-callout">4 gabarits · Site d’un outil de validation de fichiers de compensation</p>
         </div>
         <div class="tile-ctas">
@@ -621,7 +621,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Data</h3>
-          <p class="tile-subhead">Thème de validateur dans le navigateur&nbsp;: espace de travail en trois colonnes avec un seul champ de collage, bac à sable à onglets, page produit et formulaire de contact.</p>
+          <p class="tile-subhead">Un site pour un outil qui vérifie des données de contact dans le navigateur. Espace en trois colonnes avec un seul champ, bac à sable à onglets, page produit et formulaire de contact.</p>
           <p class="tile-callout">7 gabarits · Site d’un outil de validation de données de contact</p>
         </div>
         <div class="tile-ctas">
@@ -641,7 +641,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Consulting</h3>
-          <p class="tile-subhead">Thème pour consultant indépendant&nbsp;: une accroche qui nomme le public et le résultat, des prestations au périmètre fixe, des preuves tirées d’un livrable d’exemple, une méthode en quatre étapes et une seule prise de rendez-vous.</p>
+          <p class="tile-subhead">Un site pour un consultant indépendant. L’accueil nomme le public et le résultat. Suivent des offres à prix fixe, un exemple de livrable, une méthode en quatre étapes et un seul moyen de réserver.</p>
           <p class="tile-callout">10 gabarits · Consultant indépendant ou cabinet de conseil</p>
         </div>
         <div class="tile-ctas">
