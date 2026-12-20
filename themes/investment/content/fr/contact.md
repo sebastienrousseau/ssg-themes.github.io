@@ -1,72 +1,83 @@
 ---
 title: "Parler à l'équipe | thème capital-investissement Investment"
-description: "Comment joindre l'équipe Halverton Capital pour un co-investissement, un reporting ou un partenariat, et sous quel délai elle répond."
-keywords: "contact Halverton, co-investissement, reporting investisseurs"
+description: "Comment les fondateurs, les dirigeants et les investisseurs contactent la société fictive Halverton Capital, quoi joindre et sous quel délai."
+keywords: "contact Halverton Capital, présentation d'entreprise, relations investisseurs"
+date: "2026-12-20"
 layout: "contact"
-label_skip: "Aller au contenu principal"
-translation_key: "contact"
-name: "Halverton"
-short_name: "CO"
-author: "SSG Theme Suite"
-date: "2026-09-13"
-language: "fr-FR"
-lang_code: "FR"
-lang_change: "Changer de langue"
-schema: "page"
 changefreq: "yearly"
-copyright_year: "2026"
-form_origin: "https://example.com"
-theme_style: "style-investment"
-theme_colour: "#090909"
-brand_mark: "C"
-footer_note: "Actionnariat patient, discipline opérationnelle et partenariat responsable. Halverton Capital est une société fictive ; rien ici n'est un conseil en investissement."
-cta_primary: "Parler à l'équipe"
-locale_path: "/investment/fr/"
-base_path: "/investment/"
-en_current: ""
-fr_current: ' aria-current="true"'
-label_home: "Accueil Halverton"
-label_menu: "Menu"
-label_nav: "Principale"
-label_langs: "Langue"
-label_theme: "Changer le thème de couleur"
-label_theme_light: "Clair"
-label_theme_dark: "Sombre"
-label_theme_system: "Système"
-label_explore: "Explorer"
-label_start: "Parler à l'équipe"
-label_demo_content: "Contenu de démonstration."
-label_made_with: "Réalisé avec SSG"
-nav_services: "Stratégies"
-nav_work: "Étude de cas"
-nav_work_long: "Étude de cas du portefeuille"
-nav_about: "À propos"
-nav_contact: "Contact"
-slug_about: "a-propos"
-slug_contact: "contact"
+translation_key: "contact"
 eyebrow: "Contact"
-headline: "Parler au partenariat."
-lead: "Les demandes sur le portefeuille, le co-investissement ou le reporting arrivent au même bureau. Précisez la société ou le fonds concerné."
+headline: "Parler aux associés."
+lead: "Fondateurs, dirigeants et investisseurs écrivent au même interlocuteur. Dites-nous qui vous êtes et ce dont vous souhaitez parler."
 form_action: "https://example.com/your-form-endpoint"
 label_form_name: "Votre nom"
 label_form_email: "Adresse e-mail"
 label_form_email_hint: "Utilisée uniquement pour répondre à ce message."
 label_form_message: "Message"
 label_form_send: "Envoyer le message"
+name: "Halverton Capital"
+short_name: "HC"
+author: "SSG Theme Suite"
+schema: "page"
+copyright_year: "2026"
+form_origin: "https://example.com"
+theme_style: "style-investment"
+theme_colour: "#141414"
+brand_mark: "H"
+base_path: "/investment/"
+label_menu: "Menu"
+language: "fr-FR"
+lang_code: "FR"
+lang_change: "Changer de langue"
+locale_path: "/investment/fr/"
+en_current: ""
+fr_current: ' aria-current="true"'
+footer_note: "Un capital patient pour les entreprises de taille intermédiaire au Royaume-Uni et en France. Une société fictive qui sert d'exemple au thème Investment."
+cta_primary: "Nous contacter"
+label_home: "Accueil Halverton Capital"
+label_nav: "Principale"
+label_langs: "Langue"
+label_theme: "Changer le thème de couleur"
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
+label_theme_system: "Système"
+label_skip: "Aller au contenu principal"
+label_firm: "La société"
+label_read: "À lire"
+label_start: "Contact"
+label_demo_content: "Contenu de démonstration."
+label_legal_heading: "Mentions légales (exemple)"
+legal_notice: "Halverton Capital est une société fictive créée pour présenter ce thème. Elle n'est agréée ni réglementée par aucune autorité, ne gère aucun fonds et ne propose aucun produit ni service. Rien sur ce site ne constitue une offre, une sollicitation ni un conseil en investissement, juridique ou fiscal. Les chiffres, les entreprises et les personnes sont fictifs, et les performances passées ne préjugent pas des performances futures."
+nav_approach: "Approche"
+nav_sectors: "Secteurs"
+nav_portfolio: "Portefeuille"
+nav_team: "Équipe"
+nav_insights: "Analyses"
+nav_responsible: "Durabilité"
+nav_responsible_long: "Investissement responsable"
+nav_about: "À propos du thème"
+nav_contact: "Contact"
+nav_legal: "Mentions légales"
+slug_about: "a-propos"
+slug_contact: "contact"
+slug_legal: "mentions-legales"
+slug_made_with: "fait-avec-static-site-generator"
+foot_made_with: "Fait avec Static Site Generator"
 ---
+## Fondateurs et équipes dirigeantes
 
-## Écrire à la société
+Envoyez une présentation de deux pages : l'activité, l'équipe dirigeante, le
+chiffre d'affaires et le résultat des trois dernières années, et ce que vous
+feriez avec un nouvel actionnaire. Un associé lit chaque présentation et
+répond sous dix jours ouvrés.
 
-Écrivez à [hello@example.com](mailto:hello@example.com) en indiquant la
-société ou le fonds concerné en objet. Les demandes de reporting sont
-traitées sous cinq jours ouvrés.
+## Investisseurs et consultants
 
-## Avant d'écrire
+Les informations sur les fonds sont réservées aux investisseurs
+professionnels. Écrivez à [hello@example.com](mailto:hello@example.com) en
+précisant votre organisation, votre mandat et la période concernée.
 
-Une demande de co-investissement doit préciser la taille du mandat et les
-secteurs visés. Une demande de reporting doit nommer la période et l'entité.
-Les équipes dirigeantes qui cherchent un partenaire peuvent envoyer une
-présentation de deux pages.
+## Pour les propriétaires du site
 
 Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de
 cette page. Remplacez-la par votre propre point de réception, et indiquez son

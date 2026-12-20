@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+- Redesigned the home page for private equity firms: criteria sheet, figures,
+  approach, sectors, sample portfolio and case study, team, insights,
+  responsible investment and a contact section for founders and investors.
+- Added an Important information page (Mentions légales in French) and a
+  sample legal notice in the footer.
+- Renamed the sample brand in the header and footer to Halverton Capital.
+- Rewrote the stylesheet around one set of light and dark tokens.
+
 ## 1.0.0 — 2026-09-13
 
 - Initial Covenant theme.

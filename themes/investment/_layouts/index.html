@@ -1,9 +1,138 @@
 {{#extends "base"}}{{#block "main"}}
-<section class="investment-hero" aria-labelledby="hero-heading"><div class="wrap"><p class="red-label">{{hero_kicker}}</p><h1 id="hero-heading">{{hero_a}} <br>{{hero_b}} <br>{{hero_c}}</h1><a href="#strategy">{{hero_cta}} <span aria-hidden="true">↗</span></a><div class="asset-ticket"><strong>{{ticket_value}}</strong><span>{{ticket_label}}</span></div><div class="investment-photo" aria-hidden="true"></div><div class="partner-strip"><span>{{partners_label}}</span><b>{{partner_one}}</b><b>{{partner_two}}</b><b>{{partner_three}}</b><b>{{partner_four}}</b></div></div></section>
-<section class="legacy" aria-labelledby="legacy-heading"><div class="wrap"><div><p class="red-label">{{profile_kicker}}</p><h2 id="legacy-heading">{{profile_a}} <br>{{profile_b}} <br><em>{{profile_c}}</em></h2></div><p>{{profile_text}}</p><div class="legacy-metrics"><dl><dt>{{m_one_label}}</dt><dd>{{m_one_value}}</dd></dl><dl><dt>{{m_two_label}}</dt><dd>{{m_two_value}}</dd></dl><dl><dt>{{m_three_label}}</dt><dd>{{m_three_value}}</dd></dl><dl><dt>{{m_four_label}}</dt><dd>{{m_four_value}}</dd></dl></div></div></section>
-<section class="strategy" id="strategy" aria-labelledby="strategy-heading"><div class="wrap"><header><p class="red-label">{{strategy_kicker}}</p><h2 id="strategy-heading">{{strategy_title}}</h2></header><div class="strategy-grid"><article><span>{{s_one_tag}}</span><h3>{{s_one_a}} <br>{{s_one_b}}</h3><p>{{s_one_text}}</p><a href="#contact">{{s_one_link}}</a></article><article><span>{{s_two_tag}}</span><h3>{{s_two_a}} <br>{{s_two_b}}</h3><p>{{s_two_text}}</p><a href="#contact">{{s_two_link}}</a></article><article class="red-card"><span>{{s_three_tag}}</span><h3>{{s_three_a}} <br>{{s_three_b}}</h3><p>{{s_three_text}}</p><a href="#contact">{{s_three_link}}</a></article></div></div></section>
-<section class="investment-record" aria-labelledby="investment-record-heading"><div class="wrap"><div class="vertical-word" aria-hidden="true">{{record_word}}</div><div><p class="red-label">{{record_kicker}}</p><h2 id="investment-record-heading">{{record_value}}</h2><p>{{record_text}}</p></div><blockquote>{{record_quote}}</blockquote><div class="bar-chart" role="img" aria-label="{{record_chart}}"><i></i><i></i><i></i><i></i></div></div></section>
-<section class="investment-case" id="work" aria-labelledby="case-heading"><div class="wrap"><picture><source media="(max-width: 64rem)" srcset="{{site_path}}images/architecture-m320.webp 320w, {{site_path}}images/architecture-m480.webp 480w, {{site_path}}images/architecture-m640.webp 640w, {{site_path}}images/architecture-m768.webp 768w" sizes="100vw"><img class="art-mobile-crop" src="{{site_path}}images/architecture-640.webp" srcset="{{site_path}}images/architecture-320.webp 320w, {{site_path}}images/architecture-480.webp 480w, {{site_path}}images/architecture-640.webp 640w, {{site_path}}images/architecture-768.webp 768w, {{site_path}}images/architecture-960.webp 960w, {{site_path}}images/architecture.webp 1200w" sizes="(max-width: 64rem) 100vw, 62vw" width="1200" height="1500" alt="{{architecture_alt}}" loading="lazy"></picture><div><p class="red-label">{{case_kicker}}</p><h2 id="case-heading">{{case_a}} <br>{{case_b}} <br>{{case_c}}</h2><dl><div><dt>{{case_one_label}}</dt><dd>{{case_one_value}}</dd></div><div><dt>{{case_two_label}}</dt><dd>{{case_two_value}}</dd></div><div><dt>{{case_three_label}}</dt><dd>{{case_three_value}}</dd></div></dl></div></div></section>
-<section class="worldwide" aria-labelledby="worldwide-heading"><div class="wrap"><p>{{voices_kicker}}</p><h2 id="worldwide-heading">{{voices_title}}</h2><div class="press-grid"><article>{{voice_one}}</article><article>{{voice_two}}</article><article>{{voice_three}}</article></div></div></section>
-<section class="fund-close" aria-labelledby="fund-heading"><div class="wrap"><p class="red-label">{{fund_kicker}}</p><h2 id="fund-heading">{{fund_a}} <br>{{fund_b}}</h2><div><a href="#contact">{{fund_cta_one}}</a><a href="#contact">{{fund_cta_two}}</a></div></div></section>
+<section class="hv-hero" aria-labelledby="hero-heading">
+  <div class="hv-wrap hv-hero-grid">
+    <div class="hv-hero-copy">
+      <span class="hv-rule" aria-hidden="true"></span>
+      <p class="hv-eyebrow">{{hero_kicker}}</p>
+      <h1 id="hero-heading">{{hero_title}}</h1>
+      <p class="hv-lead">{{hero_lead}}</p>
+      <div class="hv-actions">
+        <a class="hv-btn hv-btn-primary" href="{{locale_path}}{{slug_contact}}/">{{hero_cta_founders}}</a>
+        <a class="hv-btn hv-btn-quiet" href="{{locale_path}}#contact">{{hero_cta_investors}}</a>
+      </div>
+    </div>
+    <aside class="hv-sheet" aria-labelledby="sheet-heading">
+      <div class="hv-sheet-head"><h2 id="sheet-heading">{{sheet_title}}</h2><span class="hv-tag">{{label_sample}}</span></div>
+      <dl>
+        <div><dt>{{sh1_label}}</dt><dd>{{sh1_value}}</dd></div>
+        <div><dt>{{sh2_label}}</dt><dd>{{sh2_value}}</dd></div>
+        <div><dt>{{sh3_label}}</dt><dd>{{sh3_value}}</dd></div>
+        <div><dt>{{sh4_label}}</dt><dd>{{sh4_value}}</dd></div>
+        <div><dt>{{sh5_label}}</dt><dd>{{sh5_value}}</dd></div>
+      </dl>
+      <p class="hv-note">{{sheet_note}}</p>
+    </aside>
+  </div>
+</section>
+
+<section class="hv-scene hv-figures" aria-labelledby="figures-heading">
+  <div class="hv-wrap">
+    <h2 class="visually-hidden" id="figures-heading">{{figures_title}}</h2>
+    <dl class="hv-figures-grid">
+      <div><dt>{{f1_label}}</dt><dd>{{f1_value}}</dd></div>
+      <div><dt>{{f2_label}}</dt><dd>{{f2_value}}</dd></div>
+      <div><dt>{{f3_label}}</dt><dd>{{f3_value}}</dd></div>
+      <div><dt>{{f4_label}}</dt><dd>{{f4_value}}</dd></div>
+    </dl>
+    <p class="hv-note">{{figures_note}}</p>
+  </div>
+</section>
+
+<section class="hv-band" id="approach" aria-labelledby="approach-heading">
+  <div class="hv-wrap">
+    <header class="hv-head"><p class="hv-eyebrow">{{approach_kicker}}</p><h2 id="approach-heading">{{approach_title}}</h2><p class="hv-lead">{{approach_lead}}</p></header>
+    <ol class="hv-steps">
+      <li class="hv-reveal"><h3>{{st1_title}}</h3><p>{{st1_text}}</p></li>
+      <li class="hv-reveal"><h3>{{st2_title}}</h3><p>{{st2_text}}</p></li>
+      <li class="hv-reveal"><h3>{{st3_title}}</h3><p>{{st3_text}}</p></li>
+      <li class="hv-reveal"><h3>{{st4_title}}</h3><p>{{st4_text}}</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="hv-band hv-soft" id="sectors" aria-labelledby="sectors-heading">
+  <div class="hv-wrap">
+    <header class="hv-head"><p class="hv-eyebrow">{{sectors_kicker}}</p><h2 id="sectors-heading">{{sectors_title}}</h2></header>
+    <ul class="hv-sectors">
+      <li class="hv-reveal"><h3>{{se1_title}}</h3><p>{{se1_text}}</p></li>
+      <li class="hv-reveal"><h3>{{se2_title}}</h3><p>{{se2_text}}</p></li>
+      <li class="hv-reveal"><h3>{{se3_title}}</h3><p>{{se3_text}}</p></li>
+      <li class="hv-reveal"><h3>{{se4_title}}</h3><p>{{se4_text}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hv-band" id="portfolio" aria-labelledby="portfolio-heading">
+  <div class="hv-wrap">
+    <header class="hv-head"><p class="hv-eyebrow">{{portfolio_kicker}}</p><h2 id="portfolio-heading">{{portfolio_title}}</h2><p class="hv-lead">{{portfolio_lead}}</p></header>
+    <ul class="hv-portfolio">
+      <li class="hv-company hv-reveal"><div class="hv-company-top"><span class="hv-tag">{{label_sample_company}}</span><span class="hv-sector">{{co1_sector}}</span></div><h3>{{co1_name}}</h3><p>{{co1_text}}</p><dl><div><dt>{{label_invested}}</dt><dd>{{co1_year}}</dd></div><div><dt>{{label_status}}</dt><dd>{{co1_status}}</dd></div></dl></li>
+      <li class="hv-company hv-reveal"><div class="hv-company-top"><span class="hv-tag">{{label_sample_company}}</span><span class="hv-sector">{{co2_sector}}</span></div><h3>{{co2_name}}</h3><p>{{co2_text}}</p><dl><div><dt>{{label_invested}}</dt><dd>{{co2_year}}</dd></div><div><dt>{{label_status}}</dt><dd>{{co2_status}}</dd></div></dl></li>
+      <li class="hv-company hv-reveal"><div class="hv-company-top"><span class="hv-tag">{{label_sample_company}}</span><span class="hv-sector">{{co3_sector}}</span></div><h3>{{co3_name}}</h3><p>{{co3_text}}</p><dl><div><dt>{{label_invested}}</dt><dd>{{co3_year}}</dd></div><div><dt>{{label_status}}</dt><dd>{{co3_status}}</dd></div></dl></li>
+      <li class="hv-company hv-reveal"><div class="hv-company-top"><span class="hv-tag">{{label_sample_company}}</span><span class="hv-sector">{{co4_sector}}</span></div><h3>{{co4_name}}</h3><p>{{co4_text}}</p><dl><div><dt>{{label_invested}}</dt><dd>{{co4_year}}</dd></div><div><dt>{{label_status}}</dt><dd>{{co4_status}}</dd></div></dl></li>
+      <li class="hv-company hv-reveal"><div class="hv-company-top"><span class="hv-tag">{{label_sample_company}}</span><span class="hv-sector">{{co5_sector}}</span></div><h3>{{co5_name}}</h3><p>{{co5_text}}</p><dl><div><dt>{{label_invested}}</dt><dd>{{co5_year}}</dd></div><div><dt>{{label_status}}</dt><dd>{{co5_status}}</dd></div></dl></li>
+      <li class="hv-company hv-reveal"><div class="hv-company-top"><span class="hv-tag">{{label_sample_company}}</span><span class="hv-sector">{{co6_sector}}</span></div><h3>{{co6_name}}</h3><p>{{co6_text}}</p><dl><div><dt>{{label_invested}}</dt><dd>{{co6_year}}</dd></div><div><dt>{{label_status}}</dt><dd>{{co6_status}}</dd></div></dl></li>
+    </ul>
+    <article class="hv-case" aria-labelledby="case-heading">
+      <picture><source media="(max-width: 64rem)" srcset="{{site_path}}images/architecture-m320.webp 320w, {{site_path}}images/architecture-m480.webp 480w, {{site_path}}images/architecture-m640.webp 640w, {{site_path}}images/architecture-m768.webp 768w" sizes="100vw"><img src="{{site_path}}images/architecture-640.webp" srcset="{{site_path}}images/architecture-320.webp 320w, {{site_path}}images/architecture-480.webp 480w, {{site_path}}images/architecture-640.webp 640w, {{site_path}}images/architecture-768.webp 768w, {{site_path}}images/architecture-960.webp 960w, {{site_path}}images/architecture.webp 1200w" sizes="(max-width: 64rem) 100vw, 534px" width="1200" height="1500" alt="{{architecture_alt}}" loading="lazy"></picture>
+      <div class="hv-case-body">
+        <span class="hv-tag">{{case_kicker}}</span>
+        <h3 id="case-heading">{{case_title}}</h3>
+        <p>{{case_text}}</p>
+        <dl>
+          <div><dt>{{case1_label}}</dt><dd>{{case1_value}}</dd></div>
+          <div><dt>{{case2_label}}</dt><dd>{{case2_value}}</dd></div>
+          <div><dt>{{case3_label}}</dt><dd>{{case3_value}}</dd></div>
+          <div><dt>{{case4_label}}</dt><dd>{{case4_value}}</dd></div>
+        </dl>
+        <p class="hv-note">{{case_note}}</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="hv-band hv-soft" id="team" aria-labelledby="team-heading">
+  <div class="hv-wrap">
+    <header class="hv-head"><p class="hv-eyebrow">{{team_kicker}}</p><h2 id="team-heading">{{team_title}}</h2><p class="hv-lead">{{team_lead}}</p></header>
+    <ul class="hv-team">
+      <li class="hv-person hv-reveal"><span class="hv-monogram" aria-hidden="true">{{p1_initials}}</span><h3>{{p1_name}}</h3><p class="hv-role">{{p1_role}}</p><p>{{p1_text}}</p></li>
+      <li class="hv-person hv-reveal"><span class="hv-monogram" aria-hidden="true">{{p2_initials}}</span><h3>{{p2_name}}</h3><p class="hv-role">{{p2_role}}</p><p>{{p2_text}}</p></li>
+      <li class="hv-person hv-reveal"><span class="hv-monogram" aria-hidden="true">{{p3_initials}}</span><h3>{{p3_name}}</h3><p class="hv-role">{{p3_role}}</p><p>{{p3_text}}</p></li>
+      <li class="hv-person hv-reveal"><span class="hv-monogram" aria-hidden="true">{{p4_initials}}</span><h3>{{p4_name}}</h3><p class="hv-role">{{p4_role}}</p><p>{{p4_text}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hv-band" id="insights" aria-labelledby="insights-heading">
+  <div class="hv-wrap">
+    <header class="hv-head"><p class="hv-eyebrow">{{insights_kicker}}</p><h2 id="insights-heading">{{insights_title}}</h2><p class="hv-lead">{{insights_lead}}</p></header>
+    <ul class="hv-insights">
+      <li class="hv-insight hv-reveal"><span class="hv-tag">{{in1_type}}</span><div><h3>{{in1_title}}</h3><p>{{in1_text}}</p></div><p class="hv-meta">{{in1_meta}}</p></li>
+      <li class="hv-insight hv-reveal"><span class="hv-tag">{{in2_type}}</span><div><h3>{{in2_title}}</h3><p>{{in2_text}}</p></div><p class="hv-meta">{{in2_meta}}</p></li>
+      <li class="hv-insight hv-reveal"><span class="hv-tag">{{in3_type}}</span><div><h3>{{in3_title}}</h3><p>{{in3_text}}</p></div><p class="hv-meta">{{in3_meta}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hv-band hv-soft" id="responsible" aria-labelledby="responsible-heading">
+  <div class="hv-wrap hv-split">
+    <header class="hv-head"><p class="hv-eyebrow">{{responsible_kicker}}</p><h2 id="responsible-heading">{{responsible_title}}</h2><p class="hv-lead">{{responsible_lead}}</p><p class="hv-note">{{responsible_note}}</p></header>
+    <ul class="hv-commitments">
+      <li><h3>{{rc1_title}}</h3><p>{{rc1_text}}</p></li>
+      <li><h3>{{rc2_title}}</h3><p>{{rc2_text}}</p></li>
+      <li><h3>{{rc3_title}}</h3><p>{{rc3_text}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="hv-band hv-scene hv-close" id="contact" aria-labelledby="contact-heading">
+  <div class="hv-wrap">
+    <header class="hv-head"><p class="hv-eyebrow">{{contact_kicker}}</p><h2 id="contact-heading">{{contact_title}}</h2></header>
+    <div class="hv-audiences">
+      <div class="hv-audience"><h3>{{aud1_title}}</h3><p>{{aud1_text}}</p><a class="hv-btn hv-btn-primary" href="{{locale_path}}{{slug_contact}}/">{{aud1_cta}}</a></div>
+      <div class="hv-audience"><h3>{{aud2_title}}</h3><p>{{aud2_text}}</p><a class="hv-btn hv-btn-quiet" href="mailto:hello@example.com">{{aud2_cta}}</a></div>
+    </div>
+    <p class="hv-note">{{contact_note}}</p>
+  </div>
+</section>
 {{/block}}
