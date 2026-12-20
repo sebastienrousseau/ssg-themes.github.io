@@ -20,7 +20,7 @@ footer_note: "Une direction indépendante pour les identités, les produits et l
 cta_primary: "Parlez-moi du problème"
 eyebrow: "À propos du thème"
 headline: "Le contexte avant la décoration."
-lead: "Le thème Portfolio assume une écriture visuelle forte tout en gardant chaque information lisible et navigable."
+lead: "Cette page présente la construction du thème Portfolio. Il marie une typographie spectaculaire à des pages qui restent lisibles et solides."
 ui_projects: "Projets"
 ui_services: "Services"
 ui_primary: "Principale"
@@ -165,25 +165,26 @@ label_made_with: "Fait avec Static Site Generator"
 label_langs: "Langue"
 ---
 
-## Un portfolio qui a de l'amplitude
+## Un design inspiré des livres d’art
 
-Le thème Portfolio s'inspire des monographies imprimées de direction artistique : grands
-caractères de titrage, palette ivoire et or ancien, et proportions tirées du nombre d'or,
-de l'échelle typographique au partage des colonnes 61,8 / 38,2. Ses photographies sont
-livrées avec le thème, et il n'appelle aucun service de polices ni script de suivi.
+Le thème Portfolio s'inspire des monographies imprimées. Il mise sur de grands
+caractères de titrage et une palette ivoire et or ancien.
 
-## Du spectaculaire sans exclure personne
+Ses proportions viennent du nombre d'or, de l'échelle typographique au partage
+des colonnes 61,8 / 38,2. Le thème fournit ses propres photographies. Il
+n'appelle aucun service de polices ni script de suivi.
 
-Le texte repose toujours sur une surface pleine, jamais directement sur les
-dégradés décoratifs. La couche visuelle est masquée aux technologies
-d'assistance, tandis que la hiérarchie de l'information reste complète en HTML,
-à l'impression, en couleurs forcées et sans CSS.
+## Un design fort qui reste lisible
 
-## Conçu pour être modifié
+Le texte repose toujours sur une surface pleine, jamais sur les dégradés
+décoratifs. Les lecteurs d'écran ignorent la couche décorative. Titres et
+textes restent complets en HTML, à l'impression, en couleurs forcées et sans
+CSS.
 
-Remplacez les projets fictifs par vos propres réalisations, conservez un ordre
-de titres cohérent et donnez à chaque image un texte alternatif informatif
-lorsque vous ajoutez des visuels.
+## Adapter le thème à votre travail
+
+Remplacez les projets fictifs par vos propres réalisations. Gardez des titres
+dans un ordre logique. Donnez à chaque nouvelle image un texte alternatif utile.
 
 <section class="faq" aria-labelledby="faq-heading">
   <h2 id="faq-heading" class="faq-title">Questions ? Réponses.</h2>

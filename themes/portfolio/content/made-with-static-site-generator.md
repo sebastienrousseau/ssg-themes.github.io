@@ -21,7 +21,7 @@ footer_note: "Independent direction for identities, products and digital experie
 cta_primary: "Begin a project"
 eyebrow: "Credits"
 headline: "Credits, studio side."
-lead: "Every portfolio lists its collaborators. These are the two behind the canvas."
+lead: "Every portfolio credits its collaborators. Here are the two tools behind this site: Static Site Generator and Skeletonic."
 ui_projects: "Projects"
 ui_services: "Services"
 ui_primary: "Primary"
@@ -52,18 +52,22 @@ label_langs: "Language"
 
 ## Production: Static Site Generator
 
-The studio's pages are drafted in Markdown and rendered to finished HTML by
-[Static Site Generator](https://static-site-generator.com/) before anyone visits. The bold headlines,
-selected work and service list arrive as one static document, in English or
-French, with no rendering on a server. The generator is an open project;
-its workshop is the [Static Site Generator source on GitHub](https://github.com/sebastienrousseau/static-site-generator).
+The studio's pages start as Markdown.
+[Static Site Generator](https://static-site-generator.com/) turns them into
+finished HTML before anyone visits. Nothing renders on a server.
+
+The bold headlines, the selected work and the service list arrive as one
+static page, in English or French. The generator is an open project: see the
+[Static Site Generator source on GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 ## Structure: Skeletonic
 
-Behind the large display type and the golden-ratio grid sits
-[Skeletonic](https://skeletonic.com/), a small CSS framework that handles spacing, the grid and
-the base type. The Portfolio theme draws its art direction over that frame,
-and its colour tokens pass WCAG AAA contrast checks in the gallery's build.
+[Skeletonic](https://skeletonic.com/) sits behind the large type and the
+golden-ratio grid. It is a small CSS framework for spacing, the grid and the
+base type.
+
+The Portfolio theme draws its art direction over that frame. Its colours pass
+the gallery's WCAG AAA contrast checks, the strictest level.
 
 ## No outside hands
 

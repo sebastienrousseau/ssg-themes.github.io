@@ -21,7 +21,7 @@ footer_note: "Independent direction for identities, products and digital experie
 cta_primary: "Begin a project"
 eyebrow: "About the theme"
 headline: "Expression with a job to do."
-lead: "The Portfolio theme balances portfolio-scale drama with the discipline required for readable, resilient pages."
+lead: "This page explains how the Portfolio theme works. It pairs big, dramatic type with pages that stay easy to read and hard to break."
 ui_projects: "Projects"
 ui_services: "Services"
 ui_primary: "Primary"
@@ -50,23 +50,25 @@ nav_contact: "Contact"
 label_langs: "Language"
 ---
 
-## A portfolio with range
+## Design inspired by art books
 
-The Portfolio theme takes its cue from printed art-direction monographs: large display
-type, an ivory and antique-gold palette, and proportions drawn from the golden ratio, from
-the type scale to the 61.8 / 38.2 column split. Its photographs ship with the theme, and it
-calls no font service or tracking script.
+The Portfolio theme takes its cue from printed art books. It uses large
+display type and an ivory and antique-gold palette.
 
-## Drama without exclusion
+Its proportions come from the golden ratio, from the type scale to the
+61.8 / 38.2 column split. The photographs ship with the theme. It calls no
+font service and no tracking script.
 
-Text always sits on a solid surface, never directly over decorative gradients.
-The visual layer is hidden from assistive technology, while the information
-hierarchy remains complete in HTML, print, forced colours and without CSS.
+## Bold design that still reads well
 
-## Built to be changed
+Text always sits on a solid surface, never on the decorative gradients.
+Screen readers skip the decorative layer. The headings and copy stay complete
+in HTML, in print, in forced colours and without CSS.
 
-Replace the fictional projects with your own work, preserve meaningful heading
-order, and give every image an informative alternative when you add media.
+## Changing the theme for your work
+
+Replace the made-up projects with your own work. Keep the headings in a
+sensible order. Give every new image a useful text alternative.
 
 <section class="faq" aria-labelledby="faq-heading">
   <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>

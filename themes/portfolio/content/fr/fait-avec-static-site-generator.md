@@ -20,7 +20,7 @@ footer_note: "Une direction indépendante pour les identités, les produits et l
 cta_primary: "Parlez-moi du problème"
 eyebrow: "Crédits"
 headline: "Crédits, côté atelier."
-lead: "Tout portfolio cite ses collaborateurs. Voici les deux qui tiennent la toile."
+lead: "Tout portfolio cite ses collaborateurs. Voici les deux outils derrière ce site : Static Site Generator et Skeletonic."
 ui_projects: "Projets"
 ui_services: "Services"
 ui_primary: "Principale"
@@ -167,20 +167,24 @@ label_langs: "Langue"
 
 ## Production : Static Site Generator
 
-Les pages de l’atelier sont rédigées en Markdown puis rendues en HTML
-achevé par [Static Site Generator](https://static-site-generator.com/) avant toute visite. Les grands
-titres, les travaux choisis et la liste des services arrivent en un seul
-document statique, en anglais ou en français, sans rendu sur un serveur. Le
-générateur est un projet ouvert ; son atelier est le
+Les pages de l’atelier partent de fichiers Markdown.
+[Static Site Generator](https://static-site-generator.com/) en fait du HTML
+achevé avant toute visite. Aucun serveur ne calcule les pages.
+
+Les grands titres, les travaux choisis et la liste des services arrivent en
+une seule page statique, en anglais ou en français. Le générateur est un projet
+ouvert : voyez le
 [code source de Static Site Generator sur GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 ## Structure : Skeletonic
 
-Derrière les grands caractères de titrage et la grille au nombre d'or se
-trouve [Skeletonic](https://skeletonic.com/), un petit cadre CSS qui gère les espacements, la
-grille et le texte de base. Le thème Portfolio pose sa direction artistique
-sur cette trame, et ses couleurs passent les contrôles de contraste WCAG AAA
-de la galerie.
+[Skeletonic](https://skeletonic.com/) se cache derrière les grands titres et la
+grille au nombre d'or. C’est un petit cadre CSS pour les espacements, la grille
+et le texte de base.
+
+Le thème Portfolio pose sa direction artistique sur cette trame. Ses couleurs
+passent les contrôles de contraste WCAG AAA de la galerie, le niveau le plus
+strict.
 
 ## Aucune main extérieure
 
