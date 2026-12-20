@@ -1,8 +1,8 @@
 ---
-name: "Hearth"
+name: "Larchwood"
 short_name: "HE"
-title: "À propos du thème | thème de catalogue Hearth"
-description: "À quoi sert le thème de catalogue de mobilier Hearth, comment il associe photos et icônes en CSS, et pourquoi il place tailles et entretien en tête."
+title: "À propos du thème | thème de catalogue Ecommerce"
+description: "À quoi sert le thème Ecommerce de catalogue de mobilier, comment il associe photos et icônes en CSS, et pourquoi il place tailles et entretien en tête."
 keywords: "thème Ecommerce, catalogue de mobilier, boutique accessible"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -17,16 +17,16 @@ form_origin: "https://example.com"
 theme_style: "style-ecommerce"
 theme_colour: "#7b3f00"
 brand_mark: "H"
-footer_note: "Du mobilier utile, des matériaux honnêtes et des pièces faites pour être vécues. Hearth est un fabricant fictif."
+footer_note: "Du mobilier utile, des matériaux honnêtes et des pièces faites pour être vécues. Larchwood est un fabricant fictif."
 cta_primary: "Poser une question"
-eyebrow: "À propos de Hearth"
+eyebrow: "À propos du thème"
 headline: "La matière avant l'effet."
-lead: "Hearth donne aux dimensions, à l'origine et à l'entretien la même place qu'aux images."
+lead: "Le thème Ecommerce donne aux dimensions, à l'origine et à l'entretien la même place qu'aux images."
 locale_path: "/ecommerce/fr/"
 base_path: "/ecommerce/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil Hearth"
+label_home: "Accueil Larchwood"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"
@@ -49,7 +49,7 @@ label_skip: "Aller au contenu principal"
 translation_key: "about"
 ---
 
-## À quoi sert Hearth
+## À quoi sert ce thème
 
 Ecommerce est un thème de catalogue pour les fabricants de meubles, les
 tapissiers et les ateliers d'intérieur. La page d'accueil s'ouvre sur une
@@ -80,6 +80,6 @@ contraste de la galerie.
 
 ## La marque d'exemple
 
-Hearth, ses meubles et l'avis de la page d'accueil sont inventés pour cette
+Larchwood, ses meubles et l'avis de la page d'accueil sont inventés pour cette
 démonstration. Remplacez-les par votre propre gamme et par des avis que vous
 avez le droit de publier.

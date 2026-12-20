@@ -1,9 +1,9 @@
 ---
-name: "Kinetic"
+name: "Joinery"
 short_name: "KN"
 title: "Tarifs | SaaS, thème de plateforme de travail"
-description: "Une page de tarifs d'exemple pour une plateforme de travail fictive, avec le tableau comparatif de Kinetic et son îlot de tarifs annuels."
-keywords: "kinetic, page de tarifs, tableau comparatif, thème ssg"
+description: "Une page de tarifs d'exemple pour une plateforme de travail fictive, avec le tableau comparatif de Joinery et son îlot de tarifs annuels."
+keywords: "joinery, page de tarifs, tableau comparatif, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"

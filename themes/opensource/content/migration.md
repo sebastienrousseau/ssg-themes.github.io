@@ -1,72 +1,80 @@
 ---
-name: "Launch"
-short_name: "Launch"
-title: "Migrating from Launch 1 to Launch 2 | Launch"
-description: "How the version 1 command line of Launch maps to the version 2 subcommands, and how long the old flags keep working."
-keywords: "launch migration, upgrade, legacy flags"
+name: "Tamberly"
+short_name: "Tamberly"
+title: "Migrating from Tamberly 1 to Tamberly 2 | Tamberly"
+description: "How each version 1 flag of Tamberly maps to a version 2 subcommand, how long the old flags keep working, and what to change in CI."
+keywords: "migration, upgrade, version 2, subcommands"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
 layout: "page"
 language: "en-GB"
 schema: "page"
-changefreq: "monthly"
-eyebrow: "Migration"
+changefreq: "yearly"
+eyebrow: "Guide"
 headline: "From version 1 flags to version 2 subcommands"
-lead: "The command line changed in version 2. The old flags still work, with a warning."
+lead: "The command line changed in version 2. The old flags still work, with a warning, until version 3."
 nav_migration: "true"
-brand_mark: "L"
-brand_name: "Launch"
+crumb_label: "Migration guide"
+prev_href: "documentation/"
+prev_label: "Command reference"
+next_href: "security/"
+next_label: "Verifying releases"
+docs_nav: "true"
+crumb_section_label: "Docs"
+crumb_section_href: "getting-started/"
+issue_url: "https://example.com/opensource/source/issues/new"
+pager: "true"
+edit_url: "https://example.com/opensource/source/edit/main/docs/migration.md"
+brand_mark: "T"
+brand_name: "Tamberly"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
+nav_install_label: "Install v2.1.0"
+nav_install_href: "getting-started/#install-tamberly"
+nav_repo_label: "Tamberly on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Launch"
-app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_name: "Tamberly"
+app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
+app_price_currency: "GBP"
 repo_url: "https://example.com/opensource/source/"
 repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
-package_label: "Download Launch"
+package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The maintainers"
+author_name: "The Tamberly maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
-foot_feature_1_anchor: "fast-builds"
-foot_feature_1_label: "Fast builds"
-foot_feature_2_anchor: "checks-before-you-ship"
-foot_feature_2_label: "Checks"
-foot_feature_3_anchor: "plain-configuration"
-foot_feature_3_label: "Configuration"
-foot_feature_4_anchor: "signed-releases"
-foot_feature_4_label: "Signed releases"
-foot_feature_5_anchor: "plugins"
-foot_feature_5_label: "Plugins"
-foot_feature_6_anchor: "runs-anywhere"
-foot_feature_6_label: "Platforms"
+licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The maintainers"
-licence_note: "Launch is free software under the MIT licence."
+copyright_holder: "The Tamberly maintainers"
+licence_note: "Tamberly is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## What changed?
 
-Version 2 replaced the single command with its flags by subcommands. The
-old forms still run and print a deprecation warning.
+Version 2 replaced the single command and its flags with subcommands, and
+the default output directory became `dist/`. The old forms still run and
+print a deprecation warning.
 
 ## How do the old flags map to the new commands?
 
-| Version 1 command | Current command |
+| Version 1 command | Version 2 command |
 | :--- | :--- |
-| `launch --new my-project` | `launch init my-project` |
-| `launch -o dist` | `launch build -o dist` |
-| `launch --validate` | `launch check` |
+| `tamberly --new my-project` | `tamberly init my-project` |
+| `tamberly -o dist` | `tamberly build -o dist` |
+| `tamberly --validate` | `tamberly check` |
 
-Move scripts and CI jobs to the subcommands before the old forms are
-removed.
+## What should I change in CI?
+
+Replace each old form with its subcommand, then run the job once and
+confirm no deprecation warning appears in the log. Version 3 removes the
+old flags.

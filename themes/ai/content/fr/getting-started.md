@@ -1,13 +1,13 @@
 ---
 title: "Premiers pas : installer la documentation"
-description: "Téléchargez Avela, découvrez ses mises en page et préparez un site de documentation avec recherche et identité personnalisée."
+description: "Téléchargez Sylvane, découvrez ses mises en page et préparez un site de documentation avec recherche et identité personnalisée."
 keywords: "AI, thème documentation, installation, générateur de site statique"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "fr"
 locale: "fr_FR"
-name: "Avela"
+name: "Sylvane"
 category: "premiers pas"
 alternate_en: "getting-started/"
 alternate_fr: "fr/getting-started/"
@@ -15,10 +15,10 @@ translation_key: "getting-started"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_mark: "A"
-brand_logo: "/avela-mark.svg"
-brand_strong: "Avela"
+brand_logo: "/sylvane-mark.svg"
+brand_strong: "Sylvane"
 brand_rest: ""
-title_suffix: " · Avela"
+title_suffix: " · Sylvane"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -94,19 +94,19 @@ t_built_with: "Construit avec"
 # End of theme chrome.
 ---
 
-Avela est un thème de documentation avec des pages adaptatives, une recherche, une FAQ et des modes clair et sombre. Ce thème n’est pas une application d’assistant IA.
+Sylvane est un thème de documentation avec des pages adaptatives, une recherche, une FAQ et des modes clair et sombre. Ce thème n’est pas une application d’assistant IA.
 
 ## Télécharger le thème
 
-Téléchargez [l’archive ZIP d’Avela](https://themes.static-site-generator.com/downloads/ai.zip) ou [l’archive tar.gz](https://themes.static-site-generator.com/downloads/ai.tar.gz). Le [code source du thème](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/ai) est également disponible.
+Téléchargez [l’archive ZIP de Sylvane](https://themes.static-site-generator.com/downloads/ai.zip) ou [l’archive tar.gz](https://themes.static-site-generator.com/downloads/ai.tar.gz). Le [code source du thème](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/ai) est également disponible.
 
 ## Générer une copie locale
 
-Il vous faut Python 3, `unzip` et ssg 0.0.77. Cette procédure a été vérifiée sous Linux avec l’archive ZIP et ssg 0.0.77. Dans un dossier de travail vide, placez le fichier `avela.zip`, puis lancez :
+Il vous faut Python 3, `unzip` et ssg 0.0.77. Cette procédure a été vérifiée sous Linux avec l’archive ZIP et ssg 0.0.77. Dans un dossier de travail vide, placez le fichier `ai.zip`, puis lancez :
 
 ```sh
 mkdir -p themes
-unzip avela.zip -d themes
+unzip ai.zip -d themes
 ssg build -f themes/ai/ssg.toml
 cp -R themes/ai/assets/_root/. public/ai/
 python3 -m http.server 8000 --directory public/ai
@@ -122,7 +122,7 @@ Le dossier `_layouts/` contient les mises en page et les styles. Rédigez vos pa
 
 ## Personnaliser votre site
 
-1. Remplacez l’identité Avela, la navigation et les pages de démonstration par les informations de votre produit.
+1. Remplacez l’identité Sylvane, la navigation et les pages de démonstration par les informations de votre produit.
 2. Définissez l’adresse du site et vérifiez le titre et la description de chaque page.
 3. Actualisez les index de recherche et de questions après chaque modification du contenu.
 4. Générez le site et vérifiez les liens, la navigation et l’affichage sur plusieurs écrans.

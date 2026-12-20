@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Comment ce site de cryptographie est construit | Enclave"
-description: "Le site d'Enclave est généré par Static Site Generator à partir de Markdown, avec une politique de sécurité stricte et Subresource Integrity partout."
+name: "Lattis"
+short_name: "Lattis"
+title: "Comment ce site de cryptographie est construit | Lattis"
+description: "Le site de Lattis est généré par Static Site Generator à partir de Markdown, avec une politique de sécurité stricte et Subresource Integrity partout."
 keywords: "static site generator, ssg, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "La fabrication du site d'Enclave"
+headline: "La fabrication du site de Lattis"
 lead: "Le site d'une bibliothèque de cryptographie ne doit charger aucun code dont il ne répond pas. Celui-ci est statique, épinglé et vérifié."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave est un logiciel libre sous licence MIT."
+licence_note: "Lattis est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "encapsulation-de-cle-ml-kem"
 nav_feature_1_title: "ML-KEM"
@@ -64,7 +64,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Enclave"
+label_home: "Accueil de Lattis"
 label_theme: "Thème de couleur :"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -109,7 +109,7 @@ label_what_it_does: "Ce qu'il fait"
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_code_example: "Exemple : un secret partagé en dix lignes de Rust"
-label_in_detail: "Enclave en détail"
+label_in_detail: "Lattis en détail"
 ---
 ## Les outils
 
@@ -135,6 +135,6 @@ déploiement.
 
 ## Réutiliser le thème
 
-Enclave fait partie de la
+Lattis fait partie de la
 [galerie de thèmes SSG](https://themes.static-site-generator.com/).
 Remplacez la bibliothèque d'exemple par la vôtre pour l'utiliser.

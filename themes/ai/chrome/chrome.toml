@@ -7,10 +7,10 @@ locales = ["fr"]
 
 [all]
 brand_mark = "A"
-brand_logo = "/avela-mark.svg"
-brand_strong = "Avela"
+brand_logo = "/sylvane-mark.svg"
+brand_strong = "Sylvane"
 brand_rest = ""
-title_suffix = " · Avela"
+title_suffix = " · Sylvane"
 theme_color = "#343bb4"
 fonts_css = ""
 img_origin = ""

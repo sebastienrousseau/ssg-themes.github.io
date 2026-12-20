@@ -1,6 +1,6 @@
 # Cryptography
 
-A site-tier theme for an open-source cryptography library: one base layout with a sticky top bar and mega-panel menus, a hero home page, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample content describes a fictional post-quantum cryptography library, also named Enclave, from a fictional publisher, Example Co; crate names and URLs use the placeholder `your-library`.
+A site-tier theme for an open-source cryptography library: one base layout with a sticky top bar and mega-panel menus, a hero home page, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample content describes a fictional post-quantum cryptography library, also named Lattis, from a fictional publisher, Example Co; crate names and URLs use the placeholder `your-library`.
 
 - **Demo:** <https://themes.static-site-generator.com/cryptography/>
 - **Licence:** MIT, sample content included

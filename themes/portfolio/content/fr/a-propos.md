@@ -1,9 +1,9 @@
 ---
-name: "Kairo"
+name: "Ferrant"
 short_name: "KA"
-title: "À propos de Kairo | Thème de portfolio créatif"
-description: "La méthode de direction créative et les principes de lisibilité qui sous-tendent le thème portfolio Kairo."
-keywords: "à propos de Kairo, portfolio créatif, direction artistique"
+title: "À propos du thème Portfolio | Direction artistique"
+description: "La méthode de direction créative et les principes de lisibilité qui sous-tendent le thème Portfolio."
+keywords: "à propos de Ferrant, portfolio créatif, direction artistique"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "page"
@@ -19,9 +19,9 @@ theme_colour: "#0a0a0a"
 brand_mark: "K"
 footer_note: "Une direction indépendante pour les identités, les produits et les expériences numériques."
 cta_primary: "Parlez-moi du problème"
-eyebrow: "À propos de Kairo"
+eyebrow: "À propos du thème"
 headline: "Le contexte avant la décoration."
-lead: "Kairo assume une écriture visuelle forte tout en gardant chaque information lisible et navigable."
+lead: "Le thème Portfolio assume une écriture visuelle forte tout en gardant chaque information lisible et navigable."
 ui_projects: "Projets"
 ui_services: "Services"
 ui_primary: "Principale"
@@ -75,7 +75,7 @@ project_two_text: "Des outils denses organisés en un espace de travail direct p
 project_three_tag: "Campagne"
 project_three_title: "Un système de lancement conçu pour continuer d'évoluer"
 project_three_text: "Une direction artistique souple qui reste reconnaissable au cinéma, sur les réseaux et dans l'espace physique."
-quote: "Kairo a rendu la stratégie visible avant de la rendre belle."
+quote: "Ferrant a rendu la stratégie visible avant de la rendre belle."
 quote_author: "Amara Bell"
 quote_role: "Fondatrice, studio de design (exemple)"
 closing_eyebrow: "Un problème intéressant ?"
@@ -84,7 +84,7 @@ kai_creative: "Créatif"
 kai_designer: "Designer"
 kai_independent_creative_direction_for: "Une direction créative indépendante pour des marques, des produits et des expériences numériques faits pour rester en mémoire."
 kai_see_selected_work: "Voir les travaux choisis"
-kai_kairo_lane: "Kairo Lane"
+kai_kairo_lane: "Ferrant Lane"
 kai_london_worldwide: "Londres · International"
 kai_brand_identity: "Identité de marque"
 kai_digital_products: "Produits numériques"
@@ -144,7 +144,7 @@ kai_taste_gets_attention_useful: "Le goût attire l'attention. Le travail utile 
 kai_projects_shipped: "Projets livrés"
 kai_businesses_partnered: "Entreprises accompagnées"
 kai_markets_reached: "Marchés touchés"
-kai_kairo_made_the_strategy: "« Kairo a rendu la stratégie visible avant de la rendre belle. »"
+kai_kairo_made_the_strategy: "« Ferrant a rendu la stratégie visible avant de la rendre belle. »"
 kai_amara_bell_founder_illustrative: "Amara Bell · Fondatrice, studio de design (exemple)"
 kai_demonstration_proof_only_replace: "Preuves de démonstration uniquement. Remplacez chiffres, clients et citations par des éléments approuvés."
 kai_07_next_project: "07 / Prochain projet"
@@ -166,7 +166,7 @@ nav_contact: "Contact"
 
 ## Un portfolio qui a de l'amplitude
 
-Kairo s'inspire des portfolios de direction artistique au cinéma : typographie
+Le thème Portfolio s'inspire des portfolios de direction artistique au cinéma : typographie
 géante, géométrie recadrée et vides assumés. La composition est originale, ses photographies sont livrées avec le thème,
 et elle n'appelle aucun service de polices ni script de suivi.
 

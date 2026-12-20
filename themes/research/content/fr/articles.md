@@ -1,9 +1,9 @@
 ---
-name: "Atlas"
+name: "Penwick"
 short_name: "AT"
-title: "Articles de démonstration sur les pôles de savoir | Atlas"
+title: "Articles de démonstration sur les pôles de savoir | Penwick"
 description: "Des essais de démonstration sur la structure d’un pôle de connaissances, l’écriture pour la citation et la mise à jour des pages."
-keywords: "atlas articles, index d'articles, démonstration de thème éditorial"
+keywords: "penwick articles, index d'articles, démonstration de thème éditorial"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"
@@ -67,7 +67,7 @@ suppose des intertitres stables, une date de publication visible doublée d'un
 élément `<time>` lisible par machine, et une note de correction lorsque
 quelque chose de substantiel change, plutôt qu'une retouche silencieuse.
 
-Le gabarit `article` d'Atlas produit les deux formes de date et ménage, au
+Le gabarit `article` du thème Research produit les deux formes de date et ménage, au
 dessus de la prose, la place d'un chapeau énonçant la thèse.
 
 ## Mettre à jour plutôt que réécrire

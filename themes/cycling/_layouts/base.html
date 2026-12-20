@@ -9,8 +9,9 @@
 
     <title>{{title}}</title>
 
-    <!-- Strict same-origin policy: every asset, including the home video,
-         is served from this host. -->
+    <!-- Strict policy: scripts, styles and fonts from this host only.
+         Images and the home video may also come from cloudcdn.pro, the
+         one media host the theme uses; nothing else loads. -->
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'self';
@@ -18,12 +19,12 @@
                object-src 'none';
                script-src 'self';
                style-src 'self';
-               img-src 'self' data:;
-               media-src 'self';
+               img-src 'self' https://cloudcdn.pro data:;
+               media-src 'self' https://cloudcdn.pro;
                font-src 'self';
                connect-src 'self';
                manifest-src 'self';
-               form-action 'self'"
+               form-action 'self'{{#if form_origin}} {{form_origin}}{{/if}}"
     />
 
     {{!primary}}
@@ -109,11 +110,19 @@
             "description": "{{description}}",
             "url": "{{permalink}}",
             "mainEntityOfPage": { "@id": "{{permalink}}#webpage" },
-            "image": "{{site_url}}assets/images/backgrounds/{{banner}}-1600.webp",
+            {{#if banner_url}}"image": "{{banner_url}}-1200.webp",{{else}}"image": "{{site_url}}assets/images/backgrounds/{{banner}}-1600.webp",{{/if}}
             "inLanguage": "{{language}}",
             "author": { "@id": "{{site_url}}#organization" },
             "publisher": { "@id": "{{site_url}}#organization" },
             "datePublished": "{{date}}"
+          }{{/if}}{{#if crumb}},
+          {
+            "@type": "BreadcrumbList",
+            "@id": "{{permalink}}#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "{{brand_name}}", "item": "{{site_url}}" },
+              { "@type": "ListItem", "position": 2, "name": "{{crumb}}", "item": "{{permalink}}" }
+            ]
           }{{/if}}
         ]
       }

@@ -1,6 +1,6 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
+name: "Lattis"
+short_name: "Lattis"
 title: "Cryptography : thème pour bibliothèque de cryptographie"
 description: "Cryptography est un thème SSG pour le site d'une bibliothèque de cryptographie, présenté avec un exemple en Rust qui implémente ML-KEM selon FIPS 203."
 keywords: "bibliothèque de cryptographie, ML-KEM, FIPS 203, cryptographie post-quantique, encapsulation de clé"
@@ -21,7 +21,7 @@ hero_copy_label: "Copier la commande d’installation"
 eyebrow: "Cryptographie post-quantique"
 headline: "Établissez un secret partagé."
 lead: "Utilisez ML-KEM, le mécanisme d’encapsulation de clés défini par FIPS 203, via une API Rust typée."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -36,7 +36,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave est un logiciel libre sous licence MIT."
+licence_note: "Lattis est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "encapsulation-de-cle-ml-kem"
 nav_feature_1_title: "ML-KEM"
@@ -129,12 +129,12 @@ highlight_3_link: "Comparer les jeux de paramètres"
 highlight_3_text: "Clé publique 1 568, clé secrète 3 168, chiffré 1 568. Le niveau de sécurité le plus élevé."
 install_heading: "Un secret partagé en dix lignes de Rust"
 install_lead: "Ajoutez la bibliothèque, générez une paire de clés, encapsulez avec la clé publique et décapsulez avec la clé secrète."
-install_label: "Ajouter Enclave"
+install_label: "Ajouter Lattis"
 install_1: "cargo add your-library"
 install_2: "cargo add your-library-wasm"
 code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::\u007bKemCore, MlKem768\u007d;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() -&gt; Result&lt;(), your_library::Error&gt; \u007b\n    <span class\u003d\"syn-keyword\">let mut</span> rng \u003d your_library::<span class\u003d\"syn-function\">os_rng</span>();\n    <span class\u003d\"syn-comment\">// Receiver: a key pair</span>\n    <span class\u003d\"syn-keyword\">let</span> (dk, ek) \u003d MlKem768::<span class\u003d\"syn-function\">generate</span>(&amp;<span class\u003d\"syn-keyword\">mut</span> rng)?;\n    <span class\u003d\"syn-comment\">// Sender: a ciphertext and its shared secret</span>\n    <span class\u003d\"syn-keyword\">let</span> (ct, ss_sender) \u003d ek.<span class\u003d\"syn-function\">encapsulate</span>(&amp;<span class\u003d\"syn-keyword\">mut</span> rng)?;\n    <span class\u003d\"syn-comment\">// Receiver: the same shared secret</span>\n    <span class\u003d\"syn-keyword\">let</span> ss_receiver \u003d dk.<span class\u003d\"syn-function\">decapsulate</span>(&amp;ct);\n    <span class\u003d\"syn-function\">assert_eq!</span>(ss_sender, ss_receiver);\n    Ok(())\n\u007d"
 trust_heading: "Conçue pour être vérifiée, pas crue sur parole"
-trust_lead: "Enclave publie son modèle de menace, ses garanties de temps constant fonction par fonction et les contrôles qui les appuient."
+trust_lead: "Lattis publie son modèle de menace, ses garanties de temps constant fonction par fonction et les contrôles qui les appuient."
 trust_text: "Lisez la page sécurité avant d'en dépendre : elle dit ce qui a été vérifié, et ce qui ne l'a pas été."
 trust_cta: "Lire le modèle de sécurité"
 metric_1_label: "Tests à réponse connue"
@@ -164,7 +164,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Enclave"
+label_home: "Accueil de Lattis"
 label_theme: "Thème de couleur :"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -209,11 +209,11 @@ label_what_it_does: "Ce qu'il fait"
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_code_example: "Exemple : un secret partagé en dix lignes de Rust"
-label_in_detail: "Enclave en détail"
+label_in_detail: "Lattis en détail"
 ---
-## Qu'est-ce qu'Enclave ?
+## Qu'est-ce que Lattis ?
 
-Enclave est une bibliothèque Rust libre qui implémente **ML-KEM**, le
+Lattis est une bibliothèque Rust libre qui implémente **ML-KEM**, le
 mécanisme d'encapsulation de clé post-quantique normalisé par FIPS 203. Deux
 parties l'utilisent pour s'accorder sur un secret partagé de 32 octets : le
 destinataire génère une paire de clés, l'expéditeur encapsule un secret avec
@@ -228,5 +228,5 @@ bibliothèque protège, ce qui est vérifié et ce qui ne l'est pas. La
 
 ## Qui la développe ?
 
-Enclave est écrite par les mainteneurs d'Example Co et ses
+Lattis est écrite par les mainteneurs d'Example Co et ses
 contributeurs. Pour en savoir plus, consultez la [page à propos](/fr/about/).

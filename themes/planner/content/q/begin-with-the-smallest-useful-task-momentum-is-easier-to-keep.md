@@ -1,23 +1,23 @@
 ---
-name: "Almanac"
-short_name: "Almanac"
-keywords: "daily entries, almanac, archive, one a day"
-author: "Almanac"
+name: "Linnet"
+short_name: "Linnet"
+keywords: "daily entries, linnet, archive, one a day"
+author: "Linnet"
 language: "en-GB"
 schema: "page"
-title: "Begin with a Small Task | Almanac"
-description: "A sample Almanac reflection on starting with a small useful task and building momentum one step at a time."
+title: "Begin with a Small Task | Linnet"
+description: "A sample Linnet reflection on starting with a small useful task and building momentum one step at a time."
 layout: "quote"
 date: "2026-01-12"
 news_publication_date: "2026-01-12"
 og_type: "article"
-brand_name: "Almanac"
+brand_name: "Linnet"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Almanac"
+copyright_holder: "Linnet"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -36,7 +36,7 @@ banner: "https://cloudcdn.pro/stocks/images/benjamin-davies-mqN-EV9rNlY-1200.web
 
 > # Begin with one small task. Momentum is easier to keep than to find.
 >
-> Almanac
+> Linnet
 
 ## Find a beginning
 

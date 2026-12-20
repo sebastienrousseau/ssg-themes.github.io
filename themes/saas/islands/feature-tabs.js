@@ -1,5 +1,5 @@
 /*!
- * Kinetic island: platform-surface tabs.
+ * Joinery island: platform-surface tabs.
  *
  * Progressive enhancement, not replacement. The panels this enhances are
  * already complete in the HTML — four sections, each with its own heading,

@@ -1,7 +1,7 @@
 ---
-title: "Lapis licence: layouts, artwork and sample copy | Lapis"
-description: "The MIT licence covers the Lapis layouts, its wave artwork and logo, and this sample copy. What you may do with them and what to replace first."
-keywords: "lapis licence, mit licence, theme artwork"
+title: "Smalt licence: layouts, artwork and sample copy | Smalt"
+description: "The MIT licence covers the Smalt layouts, its wave artwork and logo, and this sample copy. What you may do with them and what to replace first."
+keywords: "smalt licence, mit licence, theme artwork"
 layout: "page"
 language: "en"
 translation_key: "licence"
@@ -9,11 +9,11 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Legal"
-headline: "Lapis licence"
+headline: "Smalt licence"
 lead: "Layouts, artwork and sample copy, all under the MIT licence."
-name: "Lapis"
-short_name: "Lapis"
-author: "Lapis maintainers"
+name: "Smalt"
+short_name: "Smalt"
+author: "Smalt maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -29,18 +29,18 @@ og_image_height: ""
 og_image_local: "images/screenshot.png"
 og_image_alt: "API theme home page with its navy banner and blue wave artwork"
 org_type: "Organization"
-org_name: "Lapis maintainers"
+org_name: "Smalt maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Lapis"
+software_name: "Smalt"
 software_description: "A fictional sample library that checks markup documents before they enter a pipeline and reports each fault with its line and column, from code, a terminal or the browser."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Lapis CLI"
+app_name: "Smalt CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -97,17 +97,17 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "Lapis is a fictional checking library that demonstrates this theme. The sample content is published under the MIT licence."
+footer_note: "Smalt is a fictional checking library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: ""
 side_2_cur: ""
 side_3_cur: ""
 ---
 
-Lapis is released under the MIT licence: the layouts, the stylesheet, the wave artwork and logo in `assets/`, and this sample content. You may use, copy, change and redistribute them in any project, open or closed, provided the copyright notice and the licence text stay with the files.
+Smalt is released under the MIT licence: the layouts, the stylesheet, the wave artwork and logo in `assets/`, and this sample content. You may use, copy, change and redistribute them in any project, open or closed, provided the copyright notice and the licence text stay with the files.
 
 ## Swap the sample brand
 
-On these pages Lapis is also the name of a fictional checking library, used to fill the home page, the quick start and the playground. Change the name, code and figures in front matter, and replace `assets/logo.svg` with your own mark, so readers never take the sample for a real package.
+On these pages Smalt is also the name of a fictional checking library, used to fill the home page, the quick start and the playground. Change the name, code and figures in front matter, and replace `assets/logo.svg` with your own mark, so readers never take the sample for a real package.
 
 ## The footer credit
 
@@ -115,4 +115,4 @@ The footer credits SSG and Skeletonic. The MIT licence asks for the notice to st
 
 ## Contributions
 
-Proposals for Lapis are accepted under the same licence. A change to the colour tokens should show the result in both light and dark mode, since both schemes are checked against WCAG AAA contrast on every build.
+Proposals for Smalt are accepted under the same licence. A change to the colour tokens should show the result in both light and dark mode, since both schemes are checked against WCAG AAA contrast on every build.
