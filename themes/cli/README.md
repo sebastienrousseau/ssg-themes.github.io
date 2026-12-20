@@ -2,7 +2,7 @@
 
 Product site theme for a command-line tool that manages many repositories: cloning, syncing, running commands across them and serving them to coding agents. One base layout with a sticky top bar, a hero home page, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA.
 
-The look is terminal-native: a cyan accent, Bubble Tea violets and pink for highlights, green, amber and red for status, and terminal panes drawn like a TUI (rounded border, title chip, coloured status words), dark in both colour schemes. Spacing, type and layout proportions come from the golden ratio (`--phi`, `--space-*`, `--step-*`, `--measure`, `--wide`).
+The look is terminal-native: the Bubble Tea violets as the accent (buttons, links, focus), pink for selection, green, amber and red for status, and terminal panes drawn like a TUI (rounded border, title chip, coloured status words), dark in both colour schemes. Spacing, type and layout proportions come from the golden ratio (`--phi`, `--space-*`, `--step-*`, `--measure`, `--wide`).
 
 - **Demo:** <https://themes.static-site-generator.com/cli/>
 - **Licence:** MIT, sample content included

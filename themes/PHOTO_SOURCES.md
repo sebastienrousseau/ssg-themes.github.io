@@ -9,6 +9,7 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | Investment | `investment/images/architecture.webp` | `https://cloudcdn.pro/stocks/images/tadas-petrokas-ITqpES3TycI-unsplash-1200.webp` |
 | Investment | `investment/images/usa-2661656-{640,1200,1920}.webp` (hero: Charging Bull, Bowling Green, New York; credited in cloudcdn.pro `clients/pain001/v1/images/CREDITS.md` to a Pexels contributor, https://www.pexels.com/photo/2661656/, Pexels License) | `https://cloudcdn.pro/stocks/images/usa-2661656-{640,1200,1920}.webp` |
 | Investment | `investment/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` (page ground, CSS) | `https://cloudcdn.pro/stocks/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` |
+| CLI | `cli/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` (page ground, CSS) | `https://cloudcdn.pro/stocks/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` |
 | Ecommerce | `ecommerce/images/chair-{320,640}.webp`, `ecommerce/images/chair.webp`, `ecommerce/images/chair-1920.webp` | `https://cloudcdn.pro/stocks/images/sinclair-creates-xKi8yLviaSw-{320,640,1200,1920}.webp` |
 | Ecommerce | `ecommerce/images/desk-{320,640}.webp`, `ecommerce/images/desk.webp` | `https://cloudcdn.pro/stocks/images/karolina-grabowska-8092366-{320,640,1200}.webp` |
 | Ecommerce | `ecommerce/images/floor-lamp-{320,640}.webp`, `ecommerce/images/floor-lamp.webp` | `https://cloudcdn.pro/stocks/images/david-van-dijk-3LTht2nxd34-{320,640,1200}.webp` |
