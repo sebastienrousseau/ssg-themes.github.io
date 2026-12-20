@@ -1,9 +1,9 @@
 ---
 name: "Covenant"
 short_name: "CO"
-title: "About — Covenant"
-description: "The disclosure and accessibility principles behind the Covenant private-capital theme."
-keywords: "about Covenant theme, investment disclosure design"
+title: "About the theme | Covenant private equity theme"
+description: "What the Covenant private equity theme is for, how its black, ivory and red grid works, and how it keeps performance figures honest."
+keywords: "Covenant theme, investment firm website, disclosure design"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "page"
@@ -17,11 +17,11 @@ form_origin: "https://example.com"
 theme_style: "style-covenant"
 theme_colour: "#090909"
 brand_mark: "C"
-footer_note: "Patient ownership, operational discipline and accountable partnership."
+footer_note: "Patient ownership, operational discipline and accountable partnership. Covenant Capital is a fictional firm; nothing here is investment advice."
 cta_primary: "Speak with the team"
 eyebrow: "About Covenant"
 headline: "Conviction deserves context."
-lead: "Covenant brings a disciplined editorial system to investment stories, operating capabilities and institutional disclosures."
+lead: "Covenant brings a disciplined editorial system to investment stories, operating capabilities and disclosures."
 locale_path: "/covenant/"
 base_path: "/covenant/"
 en_current: ' aria-current="true"'
@@ -35,32 +35,49 @@ label_theme_light: "Light"
 label_theme_dark: "Dark"
 label_theme_system: "System"
 label_explore: "Explore"
-label_start: "Start a conversation"
+label_start: "Speak with the team"
 label_demo_content: "Demonstration content."
 label_made_with: "Made with SSG"
-nav_services: "Services"
-nav_work: "Work"
-nav_work_long: "Selected work"
+nav_services: "Strategies"
+nav_work: "Case study"
+nav_work_long: "Portfolio case study"
 nav_about: "About"
 nav_contact: "Contact"
 slug_about: "about"
 slug_contact: "contact"
+label_skip: "Skip to main content"
 translation_key: "about"
 ---
 
+## What Covenant is for
+
+Covenant is a website theme for private equity, infrastructure and other
+private capital firms. The home page sets out the firm's profile and four key
+figures, three strategies, a record of capital deployed, a portfolio case
+study, quotes from portfolio leaders and a call for professional investors.
+
 ## A decisive visual language
 
-Black, warm white and red form a strict grid inspired by institutional
-editorial design. Architectural forms are created in CSS and remain purely
-decorative, so no meaning disappears when presentation is removed.
+Black, warm white and red form a strict grid drawn from institutional
+editorial design. The geometric shapes are drawn in CSS and are purely
+decorative; the one photograph, in the case study, is served in sizes from
+320 to 1,200 pixels wide and cropped for small screens.
 
 ## Responsible performance communication
 
-Real deployments should distinguish unrealised value from realised proceeds,
-identify reporting periods, explain methodology and place risk beside return.
-This theme does not provide investment or legal advice.
+A real firm should separate realised proceeds from unrealised value, name the
+reporting period, explain how each figure was calculated and put risk next to
+return. Every figure in the demonstration is labelled as a sample, and the
+theme does not provide investment or legal advice.
 
 ## Accessible by design
 
-The palette targets AAA text contrast in both schemes. Keyboard focus, target
-size, heading order and responsive reflow are enforced by repository gates.
+The palette meets WCAG AAA text contrast in both schemes. Keyboard focus,
+target size, heading order and responsive reflow are checked by the gallery's
+gates on every build.
+
+## The sample firm
+
+Covenant Capital, its fund, its portfolio companies, figures and quotes are
+invented for this demonstration. Replace them with your own approved
+disclosures before you publish.

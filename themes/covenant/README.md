@@ -1,8 +1,11 @@
 # Covenant
 
-Covenant is a private-capital theme for Static Site Generator. It translates
-strict black, ivory and red editorial systems into an original, image-free
-portfolio composition.
+Covenant is a private-capital theme for Static Site Generator. It sets a
+strict black, ivory and red grid around a firm profile, three strategies, a
+portfolio case study with one photograph and a call for professional
+investors, in English and French. The firm, fund and figures are fictional
+sample content, each labelled as a sample, and nothing in the theme is
+investment advice.
 
 ![Covenant screenshot](images/screenshot.png)
 

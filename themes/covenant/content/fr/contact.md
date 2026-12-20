@@ -1,8 +1,9 @@
 ---
-title: "Contact — Covenant"
-description: "Comment joindre l'équipe Covenant, ce qu'il faut préciser pour obtenir une réponse utile, et les délais de réponse."
-keywords: "contact Covenant, demandes"
+title: "Parler à l'équipe | thème capital-investissement Covenant"
+description: "Comment joindre l'équipe Covenant Capital pour un co-investissement, un reporting ou un partenariat, et sous quel délai elle répond."
+keywords: "contact Covenant, co-investissement, reporting investisseurs"
 layout: "contact"
+label_skip: "Aller au contenu principal"
 translation_key: "contact"
 name: "Covenant"
 short_name: "CO"
@@ -18,7 +19,7 @@ form_origin: "https://example.com"
 theme_style: "style-covenant"
 theme_colour: "#090909"
 brand_mark: "C"
-footer_note: "Actionnariat patient, discipline opérationnelle et partenariat responsable."
+footer_note: "Actionnariat patient, discipline opérationnelle et partenariat responsable. Covenant Capital est une société fictive ; rien ici n'est un conseil en investissement."
 cta_primary: "Parler à l'équipe"
 locale_path: "/covenant/fr/"
 base_path: "/covenant/"
@@ -33,12 +34,12 @@ label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
 label_explore: "Explorer"
-label_start: "Engager la conversation"
+label_start: "Parler à l'équipe"
 label_demo_content: "Contenu de démonstration."
 label_made_with: "Réalisé avec SSG"
-nav_services: "Capacités d'investissement"
-nav_work: "Participations"
-nav_work_long: "Participations choisies"
+nav_services: "Stratégies"
+nav_work: "Étude de cas"
+nav_work_long: "Étude de cas du portefeuille"
 nav_about: "À propos"
 nav_contact: "Contact"
 slug_about: "a-propos"
@@ -54,15 +55,19 @@ label_form_message: "Message"
 label_form_send: "Envoyer le message"
 ---
 
-## Nous écrire
+## Écrire à la société
 
-Écrivez à [hello@example.com](mailto:hello@example.com) en indiquant la société
-ou le fonds concerné en objet. Les demandes de reporting sont traitées sous cinq
-jours ouvrés.
+Écrivez à [hello@example.com](mailto:hello@example.com) en indiquant la
+société ou le fonds concerné en objet. Les demandes de reporting sont
+traitées sous cinq jours ouvrés.
 
 ## Avant d'écrire
 
 Une demande de co-investissement doit préciser la taille du mandat et les
 secteurs visés. Une demande de reporting doit nommer la période et l'entité.
+Les équipes dirigeantes qui cherchent un partenaire peuvent envoyer une
+présentation de deux pages.
 
-Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de cette page. Remplacez-la par votre propre point de réception, et indiquez son origine dans `form_origin`, avant de publier.
+Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de
+cette page. Remplacez-la par votre propre point de réception, et indiquez son
+origine dans `form_origin`, avant de publier.
