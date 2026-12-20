@@ -52,7 +52,63 @@ The home page (`layout: index`) sets its own copy: `stage_1_*` to `stage_3_*` (t
 
 Every value is printed unescaped, so write `&amp;` and `&lt;` where HTML needs them. The template engine sees only the page's own front matter, so the site-wide keys go in every page; a key left out prints as nothing, and the keys marked required are enforced by `content/content.schema.toml`.
 
+## Translating the interface
+
+Every interface string in the layouts has an optional key. A page that
+leaves a key unset prints the English default below, so an English site
+sets none of them; a translated page sets them in its front matter (the
+French samples in `content/fr/` set every one).
+
+| Key | English default |
+| --- | --- |
+| `link_prefix` | `{{site_path}}`: the prefix of the header, footer and home page links to other pages. A translated page sets its locale's root (`/fr/`) so those links stay in its language; feeds, the sitemap and assets keep the site root. |
+| `label_about` | About |
+| `label_accessibility` | Accessibility |
+| `label_and` | and |
+| `label_api_guide` | API guide |
+| `label_built_with` | Built with |
+| `label_cards_lead` | Each card opens its section on the features page. |
+| `label_changelog` | Changelog |
+| `label_colophon` | Colophon |
+| `label_contact` | Contact |
+| `label_contributing` | Contributing |
+| `label_docs` | Docs |
+| `label_docs_menu` | Docs menu |
+| `label_faqs` | FAQ |
+| `label_features` | Features |
+| `label_features_menu` | Features menu |
+| `label_form_email` | Email |
+| `label_form_email_hint` | Used only to reply to you. |
+| `label_form_message` | Message |
+| `label_form_name` | Your name |
+| `label_form_send` | Send message |
+| `label_getting_started` | Getting started |
+| `label_home` | `{{brand_name}} home` |
+| `label_home_page` | Go to the home page |
+| `label_in_numbers` | In numbers |
+| `label_install` | Install |
+| `label_menu` | Menu |
+| `label_migrate` | Migrate |
+| `label_migration` | Migration |
+| `label_nav` | Primary |
+| `label_performance` | Performance |
+| `label_platforms` | Platforms and targets |
+| `label_privacy` | Privacy |
+| `label_project` | Project |
+| `label_read_guide` | Read the getting started guide |
+| `label_security` | Security |
+| `label_site` | Site |
+| `label_sitemap` | Sitemap |
+| `label_skip` | Skip to main content |
+| `label_start` | Get started |
+| `label_terms` | Terms |
+| `label_theme` | Theme |
+| `label_theme_dark` | Dark |
+| `label_theme_light` | Light |
+| `label_theme_system` | System |
+| `label_what_it_does` | What it does |
+
 ## Known limits
 
 - **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/entropy/` (`scripts/rebase_links.py`).
-- **English chrome.** Structural labels in the header and footer (Features, Docs, Contact), the skip link and the contact form labels are English in both locales; the product copy keys are set per locale. The search panel the generator injects is English too.
+- **Generator-injected English.** The search panel the generator adds (its button, placeholder and key hints) and the label it gives scrollable tables are English on every page; the theme cannot translate them.
