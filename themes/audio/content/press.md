@@ -37,7 +37,7 @@ nav_press: "true"
 ---
 <h2 id="downloads">Photos and artwork</h2>
 
-<p>Credit photos as “Press photo: Audio”. Cover art may be cropped to a square but not recoloured.</p>
+<p>Credit photos as “Press photo: Audio”. You may crop cover art to a square, but please do not recolour it.</p>
 
 <div class="block">
 <ul class="kit"><li><a href="/images/hero-1920.webp" download><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg><b>Press photo, neon corridor</b><span>WebP, 1920 × 1187</span></a></li><li><a href="/images/booth-1200.webp" download><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg><b>Press photo, record player</b><span>WebP, 1200 × 742</span></a></li><li><a href="/images/night-signal-1200.webp" download><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg><b>Cover art, Night Signal</b><span>WebP, 1200 × 742</span></a></li></ul>
@@ -45,13 +45,13 @@ nav_press: "true"
 
 <h2 id="short-bio">Short biography</h2>
 
-<p>Audio is a London producer and DJ working between deep house and techno. Since 2019 they have self-released two EPs, a single and the album Spectrum Line, and play both long DJ sets and a seventy-minute live hybrid show. The new EP, Night Signal, is out now.</p>
+<p>Audio is a London producer and DJ working between deep house and techno. Since 2019 they have self-released two EPs, a single and the album Spectrum Line. They play long DJ sets and a seventy-minute live hybrid show. The new EP, Night Signal, is out now.</p>
 
 <h2 id="long-bio">Long biography</h2>
 
-<p>Audio started in 2019 with a simple rule: finish tracks. The debut EP Ember Coast was made at home on one synthesiser and a drum machine, and its slow, warm tempo became a staple of warm-up sets. The 2025 album Spectrum Line was written to be heard in order across a long night, from opening tempo to peak time and back down.</p>
+<p>Audio started in 2019 with a simple rule: finish tracks. Audio made the debut EP, Ember Coast, at home on one synthesiser and a drum machine. Its slow, warm tempo became a staple of warm-up sets. The 2025 album Spectrum Line plays in order across a long night, from opening tempo to peak time and back down.</p>
 
-<p>On stage, Audio plays two to four hour DJ sets and a live hybrid show built from the records’ stems, a synthesiser and a drum machine. Night Signal, released in November 2026, is four tracks for the last hour of a club night, and leads the winter 2027 tour.</p>
+<p>On stage, Audio plays DJ sets of two to four hours. The live hybrid show uses stems from the records, a synthesiser and a drum machine. Night Signal, released in November 2026, is four tracks for the last hour of a club night, and leads the winter 2027 tour.</p>
 
 <h2 id="rider">Technical rider</h2>
 

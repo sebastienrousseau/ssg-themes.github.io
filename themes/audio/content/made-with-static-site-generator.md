@@ -36,16 +36,16 @@ fr_current: ''
 ---
 ## Built with SSG
 
-[Static Site Generator](https://static-site-generator.com/) (SSG), an open-source generator written in Rust, turns this site's Markdown into static HTML in English and French, with feeds, a sitemap and search. Its source is in [the generator's GitHub repository](https://github.com/sebastienrousseau/static-site-generator).
+[Static Site Generator](https://static-site-generator.com/) (SSG) is an open-source generator written in Rust. It turns this site's Markdown into static HTML in English and French, with feeds, a sitemap and search. Its source is in [the generator's GitHub repository](https://github.com/sebastienrousseau/static-site-generator).
 
 ## Styled with Skeletonic
 
-The type, the reset and the layout primitives come from [Skeletonic](https://skeletonic.com/), a compact CSS framework, with the system font stack it ships: SF Pro on Apple devices and each platform's own interface face elsewhere, so no font is downloaded. The stage colours, the bold capitals and the golden-ratio spacing are the Audio theme's own.
+The type, the reset and the layout blocks come from [Skeletonic](https://skeletonic.com/), a compact CSS framework. It uses each device's own system font, such as SF Pro on Apple devices, so no font needs a download. The stage colours, the bold capitals and the golden-ratio spacing are the Audio theme's own.
 
 ## A player without a streaming service
 
-The track lists are plain HTML. A small script on this site turns them into preview buttons with a waveform and a clock; nothing loads from another host, and no streaming service sees who listens.
+The track lists are plain HTML. A small script on this site turns them into preview buttons with a waveform and a clock. Nothing loads from another host, and no streaming service sees who listens.
 
 ## Gates before publishing
 
-The theme is published only when its pages pass AAA contrast in light and dark, a link check, a structured data check and a page weight budget. Find it alongside the others in [the SSG themes gallery](https://themes.static-site-generator.com/).
+We publish the theme only when its pages pass four checks: AAA contrast in light and dark, links, structured data and page weight. Find it alongside the others in [the SSG themes gallery](https://themes.static-site-generator.com/).

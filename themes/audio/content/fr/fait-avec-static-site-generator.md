@@ -72,16 +72,16 @@ fr_current: ' aria-current="true"'
 ---
 ## Construit avec SSG
 
-[Static Site Generator](https://static-site-generator.com/) (SSG), un générateur libre écrit en Rust, transforme le Markdown de ce site en HTML statique, en anglais et en français, avec flux, plan du site et recherche. Son code se trouve dans [le dépôt GitHub du générateur](https://github.com/sebastienrousseau/static-site-generator).
+[Static Site Generator](https://static-site-generator.com/) (SSG) est un générateur libre écrit en Rust. Il transforme le Markdown de ce site en HTML statique, en anglais et en français, avec flux, plan du site et recherche. Son code se trouve dans [le dépôt GitHub du générateur](https://github.com/sebastienrousseau/static-site-generator).
 
 ## Mis en forme avec Skeletonic
 
-La typographie, la remise à zéro et les briques de mise en page viennent de [Skeletonic](https://skeletonic.com/), un framework CSS compact, avec la pile de polices système qu’il fournit : SF Pro sur les appareils Apple et la police d’interface de chaque plateforme ailleurs, sans aucun téléchargement. Les couleurs de scène, les capitales grasses et les espacements au nombre d’or sont propres au thème Audio.
+La typographie, la remise à zéro et les briques de mise en page viennent de [Skeletonic](https://skeletonic.com/), un framework CSS compact. Il utilise la police système de chaque appareil, comme SF Pro chez Apple : aucune police à télécharger. Les couleurs de scène, les capitales grasses et les espacements au nombre d’or sont propres au thème Audio.
 
 ## Un lecteur sans service de streaming
 
-Les listes de titres sont du HTML simple. Un petit script servi par ce site en fait des boutons d’aperçu avec une forme d’onde et un compteur ; rien ne vient d’un autre hébergement, et aucun service de streaming ne sait qui écoute.
+Les listes de titres sont du HTML simple. Un petit script servi par ce site en fait des boutons d’aperçu avec une forme d’onde et un compteur. Rien ne vient d’un autre hébergeur, et aucun service de streaming ne sait qui écoute.
 
 ## Contrôles avant publication
 
-Le thème n’est publié que si ses pages passent le contraste AAA en clair et en sombre, la vérification des liens, celle des données structurées et un budget de poids. Retrouvez-le avec les autres dans [la galerie de thèmes SSG](https://themes.static-site-generator.com/).
+Nous publions le thème quand ses pages passent quatre contrôles : contraste AAA en clair et en sombre, liens, données structurées et poids. Retrouvez-le avec les autres dans [la galerie de thèmes SSG](https://themes.static-site-generator.com/).

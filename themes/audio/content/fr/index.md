@@ -119,7 +119,7 @@ tour_cta: "Dates de concerts"
 <div class="split-main">
 <p class="eyebrow">Depuis la cabine</p>
 <h2 id="about-title">Fait pour la dernière heure</h2>
-<p>Audio a commencé dans une chambre avec un synthétiseur et une boîte à rythmes, puis est devenu un projet de club qui joue en DJ set comme en live hybride. La musique se situe entre deep house et techno : des montées patientes, un grave généreux et des mélodies qui restent dans la salle une fois les lumières rallumées.</p>
+<p>Audio a commencé dans une chambre, avec un synthétiseur et une boîte à rythmes. C’est devenu un projet de club, en DJ set comme en live hybride. La musique se situe entre deep house et techno. Des montées patientes, un grave généreux, et des mélodies qui restent dans la salle une fois les lumières rallumées.</p>
 <dl class="facts"><div><dt>Basé à</dt><dd>Londres</dd></div><div><dt>Formats</dt><dd>DJ et live</dd></div><div><dt>Sorties</dt><dd>Autoproduites</dd></div></dl>
 <div class="cta-row"><a class="btn btn-ghost" href="/fr/about/">Lire la biographie <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
 </div>

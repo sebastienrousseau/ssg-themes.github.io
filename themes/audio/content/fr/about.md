@@ -75,22 +75,22 @@ nav_about: "true"
 <figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Un tourne-disque portable, photographié en noir et blanc" loading="lazy" decoding="async"></figure>
 <div class="split-main">
 <h2 id="story">L’histoire jusqu’ici</h2>
-<p>Audio est né en 2019 pour finir des morceaux plutôt que d’accumuler des boucles. Le premier EP, Ember Coast, a été fait à la maison avec un synthétiseur et une boîte à rythmes, et son tempo lent s’est fait une place dans les sets d’ouverture de la ville.</p>
-<p>L’album Spectrum Line a suivi en 2025, écrit pour être joué dans l’ordre sur une longue nuit. Night Signal, le nouvel EP, prend l’autre direction : quatre titres pour la dernière heure, quand la salle est plus petite et plus bruyante.</p>
+<p>Audio est né en 2019 pour finir des morceaux plutôt que d’accumuler des boucles. Audio a enregistré le premier EP, Ember Coast, à la maison, avec un synthétiseur et une boîte à rythmes. Son tempo lent s’est vite fait une place dans les sets d’ouverture de la ville.</p>
+<p>L’album Spectrum Line a suivi en 2025. Il s’écoute dans l’ordre, le temps d’une longue nuit. Night Signal, le nouvel EP, prend l’autre direction : quatre titres pour la dernière heure, quand la salle est plus petite et plus bruyante.</p>
 <dl class="facts"><div><dt>Basé à</dt><dd>Londres</dd></div><div><dt>Depuis</dt><dd>2019</dd></div><div><dt>Sets</dt><dd>DJ et live</dd></div></dl>
 </div>
 </div>
 
 <h2 id="sound">Le son</h2>
 
-<p>Quelque part entre deep house et techno, entre 120 et 128 battements par minute. Les rythmiques restent simples pour laisser bouger la basse et les accords ; la plupart des titres dépassent cinq minutes, car ils sont faits pour être mixés.</p>
+<p>Quelque part entre deep house et techno, entre 120 et 128 battements par minute. Les rythmiques restent simples pour laisser bouger la basse et les accords. La plupart des titres dépassent cinq minutes : les DJ ont le temps de les mixer.</p>
 
 <h2 id="live">DJ sets et live</h2>
 
-<p>Les DJ sets durent de deux à quatre heures et mêlent les disques d’Audio à ceux d’autres producteurs. Le live hybride dure soixante-dix minutes : les pistes des disques jouées depuis un ordinateur, avec un synthétiseur et une boîte à rythmes sur scène, pour que deux soirs ne sonnent jamais pareil.</p>
+<p>Les DJ sets durent de deux à quatre heures et mêlent les disques d’Audio à ceux d’autres producteurs. Le live hybride dure soixante-dix minutes. Un ordinateur joue les pistes des disques, et un synthétiseur et une boîte à rythmes sur scène rendent chaque soir unique.</p>
 
 <h2 id="label">Sortir la musique</h2>
 
-<p>Tous les disques sont autoproduits à ce jour, sur les plateformes numériques et en petits tirages vinyle. Organisateurs, journalistes et radios trouveront photos, pochettes et fiche technique dans le <a href="/fr/press/">kit presse</a>.</p>
+<p>Audio produit lui-même tous ses disques, sur les plateformes numériques et en petits tirages vinyle. Organisateurs, journalistes et radios trouveront photos, pochettes et fiche technique dans le <a href="/fr/press/">kit presse</a>.</p>
 
 <p class="sample-note">Audio est un artiste d’exemple écrit pour ce thème. Cette biographie montre la forme qu’une vraie peut prendre : d’où vient le projet, ce qu’il joue et comment il se produit sur scène.</p>

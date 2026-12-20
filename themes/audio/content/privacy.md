@@ -40,7 +40,7 @@ Pages, styles, photos and scripts all come from this site's own host. There are 
 
 ## Your colour scheme
 
-The Theme button remembers light or dark in your browser's local storage and nowhere else. Leave it on System and nothing is stored.
+The Theme button remembers light or dark in your browser's local storage and nowhere else. Leave it on System and it stores nothing.
 
 ## The newsletter and the forms
 
@@ -48,7 +48,7 @@ The newsletter form sends your email address, and the booking form sends what yo
 
 ## Tickets and shops
 
-Ticket and store links open other sites, which have their own privacy notices. Nothing about you is passed to them by this site.
+Ticket and store links open other sites, which have their own privacy notices. This site passes nothing about you to them.
 
 ## Sample content
 

@@ -39,19 +39,19 @@ nav_about: "true"
 <figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="A portable record player, photographed in black and white" loading="lazy" decoding="async"></figure>
 <div class="split-main">
 <h2 id="story">The story so far</h2>
-<p>Audio began in 2019 as a way to finish tracks instead of collecting loops. The first EP, Ember Coast, was made at home on one synthesiser and a drum machine, and its slow tempo found its way into warm-up sets across the city.</p>
-<p>The album Spectrum Line followed in 2025, written to be played in order on a long night. Night Signal, the new EP, goes the other way: four tracks for the last hour, when the room is smaller and louder.</p>
+<p>Audio began in 2019 as a way to finish tracks instead of collecting loops. Audio made the first EP, Ember Coast, at home on one synthesiser and a drum machine. Its slow tempo found its way into warm-up sets across the city.</p>
+<p>The album Spectrum Line followed in 2025. It is meant to play in order across a long night. Night Signal, the new EP, goes the other way: four tracks for the last hour, when the room is smaller and louder.</p>
 <dl class="facts"><div><dt>Based in</dt><dd>London</dd></div><div><dt>Since</dt><dd>2019</dd></div><div><dt>Sets</dt><dd>DJ and live</dd></div></dl>
 </div>
 </div>
 
 <h2 id="sound">The sound</h2>
 
-<p>Somewhere between deep house and techno, at 120 to 128 beats per minute. The drums stay simple so the bass and the chords can move; most tracks run past five minutes because they are built to be mixed.</p>
+<p>Somewhere between deep house and techno, at 120 to 128 beats per minute. The drums stay simple so the bass and the chords can move. Most tracks run past five minutes, because DJs mix them.</p>
 
 <h2 id="live">DJ sets and the live show</h2>
 
-<p>The DJ sets run from two to four hours and mix Audio’s own records with music by other producers. The live hybrid show is seventy minutes: stems from the records played from a laptop, with a synthesiser and a drum machine on stage so no two nights sound the same.</p>
+<p>The DJ sets run from two to four hours and mix Audio’s own records with music by other producers. The live hybrid show lasts seventy minutes. A laptop plays stems from the records, while a synthesiser and a drum machine on stage make each night different.</p>
 
 <h2 id="label">Releasing the music</h2>
 

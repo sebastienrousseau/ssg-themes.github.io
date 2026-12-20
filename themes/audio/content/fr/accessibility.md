@@ -72,7 +72,7 @@ fr_current: ' aria-current="true"'
 ---
 ## Contraste et couleur
 
-Le texte atteint le rapport WCAG 2.2 AAA de 7:1 en mode clair comme en mode sombre, et les bordures et anneaux de focus atteignent 3:1. Un script vérifie les couleurs du thème à chaque construction, et une suite de tests mesure dans un navigateur les couleurs réellement affichées. Les états des dates de concert sont écrits en toutes lettres, jamais indiqués par la seule couleur.
+Le texte atteint le rapport WCAG 2.2 AAA de 7:1 en mode clair comme en mode sombre. Les bordures et anneaux de focus atteignent 3:1. Un script vérifie les couleurs du thème à chaque construction, et une suite de tests mesure dans un navigateur les couleurs réellement affichées. L’état de chaque date de concert s’écrit en toutes lettres, jamais avec la seule couleur.
 
 ## Clavier et menu
 
@@ -80,7 +80,7 @@ Chaque lien et chaque bouton s’atteint au clavier et affiche un anneau de focu
 
 ## Le lecteur d’exemple
 
-Chaque titre a un bouton Écouter dont le nom comprend le titre du morceau et dont l’état enfoncé est annoncé. Le titre en cours et la durée sont annoncés sans interrompre. Les aperçus sont muets dans cette démo, et le lecteur le dit.
+Chaque titre a un bouton Écouter qui porte le nom du morceau, et le lecteur d’écran signale quand il est enfoncé. Il donne aussi le titre en cours et la durée, sans vous interrompre. Les aperçus sont muets dans cette démo, et le lecteur le dit.
 
 ## Animations
 

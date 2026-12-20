@@ -36,7 +36,7 @@ fr_current: ''
 ---
 ## The theme
 
-The Audio layouts, styles and scripts are released under the MIT licence. You can use them for your own music site, change them and publish the result.
+The Audio layouts, styles and scripts use the MIT licence. You can use them for your own music site, change them and publish the result.
 
 ## Photos
 
@@ -44,7 +44,7 @@ The photos are stock images from the gallery's image library, used under the lic
 
 ## Sample content
 
-Releases, dates, ticket links, prices and contacts are examples. Nothing on this site is an offer, and no ticket or record can be bought through it.
+Releases, dates, ticket links, prices and contacts are examples. Nothing on this site is an offer, and you cannot buy a ticket or record through it.
 
 ## Links to other sites
 
