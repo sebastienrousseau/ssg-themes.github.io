@@ -52,9 +52,10 @@
   <script src="/theme-init.js"></script>
 
   <!-- Structured data. `org_type` is the schema.org type of the club
-       (ExerciseGym, SportsClub, SportsActivityLocation...). The coaches and
-       programmes are optional: leave `coach_1_name` or `offer_1_name` empty
-       to omit them. -->
+       (ExerciseGym, SportsClub, SportsActivityLocation...). The coaches,
+       programmes and opening hours are optional: leave `coach_1_name`,
+       `offer_1_name` or `hours_1` empty (or unset) to omit them. `hours_1`
+       to `hours_4` take schema.org openingHours text, such as Mo-Th 06:00-21:00. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -68,7 +69,8 @@
         "image": "{{social_image}}",
         "description": "{{org_description}}",
         "telephone": "{{telephone}}",
-        "priceRange": "{{price_range}}",
+        "priceRange": "{{price_range}}",{{#if hours_1}}
+        "openingHours": ["{{hours_1}}"{{#if hours_2}}, "{{hours_2}}"{{/if}}{{#if hours_3}}, "{{hours_3}}"{{/if}}{{#if hours_4}}, "{{hours_4}}"{{/if}}],{{/if}}
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "{{street_address}}",

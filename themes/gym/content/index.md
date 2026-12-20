@@ -1,36 +1,40 @@
 ---
-title: "Gym: a theme for boxing and fitness gym websites"
-description: "Present classes, coaches and entry points for new members with a cinematic hero and clear sections for training at different levels."
-keywords: "boxing club, fitness training, coached classes, fight camp"
+title: "Gym theme for boxing clubs | Kilnyard Boxing Club"
+description: "A boxing gym and sports club website: weekly timetable, classes, coaches, sample membership prices, opening hours and a free trial to book."
+keywords: "boxing gym, boxing club, beginners boxing, class timetable, free trial"
 layout: "index"
 date: "2026-12-01"
 schema: "page"
-eyebrow: "Your club"
-headline: "Train like a fighter"
+eyebrow: "Kilnyard Boxing Club"
+headline: "Learn to box. First session free."
 lead: "Coached boxing and fitness for every level."
 crumb: "Home"
-banner: "https://cloudcdn.pro/stocks/images/mitchell-luo-H3htK85wwnU-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/cottonbro-studio-4753879-1200.webp"
 # --- brand keys (scripts/brand_sync.py) ---
-name: "Your club"
-short_name: "Your club"
-author: "Your club"
+name: "Kilnyard Boxing Club"
+short_name: "Kilnyard"
+author: "Kilnyard Boxing Club"
 language: "en-GB"
 og_locale: "en_GB"
-tagline: "Boxing and fitness since 2010"
+tagline: "Boxing and fitness, every level"
 logo: "/logo.svg"
 favicon: "/logo.svg"
 icon_32: ""
 icon_16: ""
 touch_icon: ""
-social_image: "https://cloudcdn.pro/stocks/images/mitchell-luo-H3htK85wwnU-1200.webp"
+social_image: "https://cloudcdn.pro/stocks/images/cottonbro-studio-4753879-1200.webp"
 image_origin: "https://cloudcdn.pro"
 form_origin: "https://example.com"
 site_url: "https://example.com/"
 org_type: "ExerciseGym"
-org_description: "A boxing and fitness club with coached classes, one-to-one sessions and a twelve-week programme for first bouts."
+org_description: "A sample boxing and fitness club: coached classes for beginners, juniors and competitors, a free first session and sparring only when a member chooses it."
 telephone: "+44-7700-900123"
 price_range: "££"
-street_address: "1 Example Street"
+hours_1: "Mo-Th 06:00-21:00"
+hours_2: "Fr 06:00-20:00"
+hours_3: "Sa 09:00-13:00"
+hours_4: "Su 10:00-12:30"
+street_address: "Unit 4, Kiln Yard"
 locality: "Your Town"
 region: "Your County"
 postal_code: "AB1 2CD"
@@ -43,69 +47,69 @@ coach_1_name: "Sam Taylor"
 coach_1_title: "Head coach"
 coach_1_tel: "+44-7700-900123"
 coach_1_image: ""
-coach_1_id: "https://example.com/coaches/#sam-taylor"
-coach_1_bio: "Fifteen years of coaching beginners and competitors, and a qualified strength and conditioning coach."
+coach_1_id: "https://example.com/coaches/#sam-taylor-head-coach"
+coach_1_bio: "Runs the beginners' classes and the twelve-week fight camp, and plans every member's first session."
 coach_2_name: "Jordan Lee"
 coach_2_title: "Senior coach"
 coach_2_tel: "+44-7700-900456"
 coach_2_image: ""
-coach_2_id: "https://example.com/coaches/#jordan-lee"
-coach_2_bio: "A former national champion who coaches technique, ring craft and competition preparation."
-offer_catalog: "Training programmes"
+coach_2_id: "https://example.com/coaches/#jordan-lee-senior-coach"
+coach_2_bio: "Coaches technique, ring craft and the juniors' classes, and supervises every sparring round."
+offer_catalog: "Classes"
 offer_1_name: "Foundations"
-offer_1_desc: "Stance, footwork, defence and conditioning for complete beginners."
+offer_1_desc: "Stance, footwork, guard and straight punches for complete beginners, with no contact."
 offer_2_name: "Development"
-offer_2_desc: "Combinations, head movement and supervised technical sparring."
+offer_2_desc: "Combinations, defence and supervised technical sparring for members a coach has cleared."
 offer_3_name: "Fight camp"
-offer_3_desc: "A twelve-week programme for a first bout, with corner support on the night."
+offer_3_desc: "Twelve weeks for a member with a bout booked, with a coach in the corner on the night."
 topbar_aria: "Club address and direct telephone lines"
 topbar_label: "Club:"
-topbar_text: "1 Example Street, Your Town AB1 2CD"
+topbar_text: "Unit 4, Kiln Yard, Your Town AB1 2CD"
 contact_1_label: "Head coach:"
 contact_1_tel: "+447700900123"
 contact_1_display: "07700 900123"
 contact_2_label: "Senior coach:"
 contact_2_tel: "+447700900456"
 contact_2_display: "07700 900456"
-nav_1_label: "About"
-nav_1_url: "/about/"
-nav_2_label: "Programmes"
-nav_2_url: "/programmes/"
-nav_3_label: "Coaches"
-nav_3_url: "/coaches/"
-nav_4_label: "Timetable"
-nav_4_url: "/timetable/"
-nav_5_label: "FAQ"
-nav_5_url: "/faqs/"
-nav_cta_label: "Book a session"
+nav_1_label: "Classes"
+nav_1_url: "/programmes/"
+nav_2_label: "Timetable"
+nav_2_url: "/timetable/"
+nav_3_label: "Membership"
+nav_3_url: "/membership/"
+nav_4_label: "Beginners"
+nav_4_url: "/beginners/"
+nav_5_label: "Visit"
+nav_5_url: "/visit/"
+nav_cta_label: "Book a free trial"
 nav_cta_url: "/contact/"
-footer_about: "Coached boxing and fitness for every level, from your first class to your first bout, at 1 Example Street, Your Town."
+footer_about: "Kilnyard Boxing Club is a fictional sample club: coached boxing and fitness for every level, from a free first session to a first bout."
 copyright_year: "2026"
-owner: "Your club"
+owner: "Kilnyard Boxing Club"
 owner_url: "https://example.com/"
 legal_note: "Sample content, MIT licensed."
 footer_1_title: "Training"
-footer_1_1_label: "Programmes"
+footer_1_1_label: "Classes"
 footer_1_1_url: "/programmes/"
 footer_1_2_label: "Timetable"
 footer_1_2_url: "/timetable/"
 footer_1_3_label: "Coaches"
 footer_1_3_url: "/coaches/"
-footer_1_4_label: "Questions"
-footer_1_4_url: "/faqs/"
-footer_1_5_label: ""
-footer_1_5_url: ""
-footer_2_title: "Visit"
-footer_2_1_label: "Book a session"
+footer_1_4_label: "Beginners and safety"
+footer_1_4_url: "/beginners/"
+footer_1_5_label: "Questions"
+footer_1_5_url: "/faqs/"
+footer_2_title: "Club"
+footer_2_1_label: "Book a free trial"
 footer_2_1_url: "/contact/"
-footer_2_2_label: "Call 07700 900123"
-footer_2_2_url: "tel:+447700900123"
-footer_2_3_label: "About the club"
-footer_2_3_url: "/about/"
-footer_2_4_label: ""
-footer_2_4_url: ""
-footer_2_5_label: ""
-footer_2_5_url: ""
+footer_2_2_label: "Membership and prices"
+footer_2_2_url: "/membership/"
+footer_2_3_label: "Opening hours and directions"
+footer_2_3_url: "/visit/"
+footer_2_4_label: "About the club"
+footer_2_4_url: "/about/"
+footer_2_5_label: "Call 07700 900123"
+footer_2_5_url: "tel:+447700900123"
 footer_3_title: "Legal"
 footer_3_1_label: "Privacy"
 footer_3_1_url: "/privacy/"
@@ -123,24 +127,18 @@ news_publication_date: "2026-12-01"
   <div class="wrap hero-split">
     <div class="hero-copy">
       <p class="pill">Open seven days · Beginners welcome</p>
-      <h1 id="hero-heading">Step through the ropes. <em>Train like a fighter.</em></h1>
-      <p class="hero-lead">Coached boxing and conditioning for complete beginners, regular members and first-time competitors. Train one-to-one, join a group class, or prepare for your first bout over twelve structured weeks.</p>
+      <h1 id="hero-heading">Learn to box. <em>First session free.</em></h1>
+      <p class="hero-lead">Coached classes for complete beginners, juniors and first-time competitors. We lend the gloves and wraps, and you only spar when you choose to.</p>
       <div class="actions">
-        <a class="primary" href="/contact/">Book a first session</a>
-        <a class="secondary-btn" href="tel:+447700900123">Call 07700 900123</a>
+        <a class="primary" href="/contact/">Book a free trial</a>
+        <a class="secondary-btn" href="/timetable/">See the timetable</a>
       </div>
-      <ul class="hero-assurances" aria-label="What every member gets">
-        <li>Qualified coaches at every session</li>
-        <li>Sparring is always optional</li>
-        <li>Beginner to competitor in three levels</li>
-        <li>One-to-one and group training</li>
-      </ul>
     </div>
-    <figure class="hero-media">
-      <img src="https://cloudcdn.pro/stocks/images/mitchell-luo-H3htK85wwnU-1200.webp" srcset="https://cloudcdn.pro/stocks/images/mitchell-luo-H3htK85wwnU-640.webp 640w, https://cloudcdn.pro/stocks/images/mitchell-luo-H3htK85wwnU-1200.webp 1200w" sizes="(max-width: 62rem) 100vw, 40vw" alt="A rowing crew training together on still water at dusk" width="1200" height="742" fetchpriority="high" />
+    <figure class="hero-media hero-portrait">
+      <img src="https://cloudcdn.pro/stocks/images/cottonbro-studio-4753879-1200.webp" srcset="https://cloudcdn.pro/stocks/images/cottonbro-studio-4753879-640.webp 640w, https://cloudcdn.pro/stocks/images/cottonbro-studio-4753879-1200.webp 1200w" sizes="(max-width: 62rem) 100vw, 40vw" alt="A white neon sign reading Fight for your right on a dark brick wall" width="1200" height="1942" fetchpriority="high" />
       <figcaption>
-        <strong>Team training · Every weekday evening</strong>
-        <p>Group conditioning and technique classes, coached from the first warm-up to the last round.</p>
+        <strong>Beginners' class · Foundations</strong>
+        <p>Monday and Wednesday at 18:00, Saturday at 10:00. No experience needed.</p>
       </figcaption>
     </figure>
   </div>
@@ -149,113 +147,149 @@ news_publication_date: "2026-12-01"
 <section class="trust-strip" aria-label="The club at a glance">
   <div class="wrap">
     <ul>
-      <li><b>15 years</b><span>Coaching beginners, members and competitors.</span></li>
-      <li><b>Two coaches</b><span>A head coach and a former national champion.</span></li>
-      <li><b>Three levels</b><span>Foundations, development and fight camp.</span></li>
-      <li><b>One address</b><span>1 Example Street, Your Town, with parking nearby.</span></li>
+      <li><b>Free</b><span>Your first session, with gloves and wraps lent.</span></li>
+      <li><b>Seven days</b><span>Early, evening and weekend classes.</span></li>
+      <li><b>Optional</b><span>Sparring, always supervised, never required.</span></li>
+      <li><b>From £10</b><span>A class, pay as you go. Sample prices.</span></li>
     </ul>
   </div>
 </section>
 
-<section class="gym-stage" aria-labelledby="stage-heading">
-  <div class="wrap stage-split">
-    <div class="image-shell">
-      <img src="https://cloudcdn.pro/stocks/images/johannes-plenio-1103969-1200.webp" srcset="https://cloudcdn.pro/stocks/images/johannes-plenio-1103969-640.webp 640w, https://cloudcdn.pro/stocks/images/johannes-plenio-1103969-1200.webp 1200w" sizes="(max-width: 62rem) 100vw, 50vw" alt="A floodlit stadium at night beside a motorway of light trails" width="1200" height="742" loading="lazy" />
-      <div class="consultation-card">
-        <p class="kicker">Inside the club</p>
-        <h2 id="stage-heading">A real training gym, with no egos</h2>
-        <p>Whether you are new to the sport or sharpening up for an event, every session is built around technique, composure and your safety.</p>
-        <div class="actions">
-          <a class="primary" href="/contact/">Book a session</a>
-          <a class="secondary-btn" href="/coaches/">Meet the coaches</a>
-        </div>
-      </div>
-    </div>
-    <div class="pathway-grid">
-      <div class="pathway-box">
-        <p class="kicker">Option one · Fitness</p>
-        <h3>Train for fitness and skill</h3>
-        <p>Pad work, footwork drills, bag rounds and conditioning, the same as a competitor, with no contact and no pressure to spar.</p>
-      </div>
-      <div class="pathway-box alt">
-        <p class="kicker">Option two · Competition</p>
-        <h3>Train for your first bout</h3>
-        <p>Twelve weeks from novice to composed competitor: defence, ring craft, weight and medical checks, and a coach in your corner.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="gym-features" aria-labelledby="programmes-heading">
+<section class="gym-week" aria-labelledby="week-heading">
   <div class="wrap">
     <div class="section-heading">
-      <p class="kicker">Three levels</p>
-      <h2 id="programmes-heading">Coaching for every stage</h2>
-      <p>Everyone starts with a one-to-one assessment, so we can match your fitness and goals to the right level.</p>
+      <p class="kicker">This week</p>
+      <h2 id="week-heading">Seven days of coached classes</h2>
+      <p>Every class has a coach on the floor. Beginners can start at any Foundations class.</p>
     </div>
-    <div class="three-cells">
-      <article>
-        <img src="https://cloudcdn.pro/stocks/images/ian-schneider-TamMbr4okv4-1200.webp" srcset="https://cloudcdn.pro/stocks/images/ian-schneider-TamMbr4okv4-640.webp 640w, https://cloudcdn.pro/stocks/images/ian-schneider-TamMbr4okv4-1200.webp 1200w" sizes="(max-width: 62rem) 100vw, 30vw" alt="Two pairs of trainers on a pavement painted with the words passion led us here" width="1200" height="742" loading="lazy" />
-        <div class="cell-body">
-          <p class="tier">Level one</p>
-          <h3>Foundations</h3>
-          <p>For complete newcomers: stance, footwork, guard and straight punches, with no contact.</p>
-          <ul>
-            <li>Stance and balance</li>
-            <li>Six two-minute pad rounds</li>
-            <li>No contact at all</li>
-          </ul>
-        </div>
-      </article>
-      <article>
-        <img src="https://cloudcdn.pro/stocks/images/clark-tibbs-oqStl2L5oxI-1200.webp" srcset="https://cloudcdn.pro/stocks/images/clark-tibbs-oqStl2L5oxI-640.webp 640w, https://cloudcdn.pro/stocks/images/clark-tibbs-oqStl2L5oxI-1200.webp 1200w" sizes="(max-width: 62rem) 100vw, 30vw" alt="A neon sign reading do something great on a dark wall" width="1200" height="742" loading="lazy" />
-        <div class="cell-body">
-          <p class="tier">Level two</p>
-          <h3>Development</h3>
-          <p>Combinations, head movement and ring craft, with closely supervised technical sparring.</p>
-          <ul>
-            <li>Three to five punch combinations</li>
-            <li>Supervised technical sparring</li>
-            <li>Round pacing and conditioning</li>
-          </ul>
-        </div>
-      </article>
-      <article>
-        <img src="https://cloudcdn.pro/stocks/images/isaac-quesada-0-idx4o9_2o-1200.webp" srcset="https://cloudcdn.pro/stocks/images/isaac-quesada-0-idx4o9_2o-640.webp 640w, https://cloudcdn.pro/stocks/images/isaac-quesada-0-idx4o9_2o-1200.webp 1200w" sizes="(max-width: 62rem) 100vw, 30vw" alt="A road bicycle hung against a plain white wall" width="1200" height="742" loading="lazy" />
-        <div class="cell-body">
-          <p class="tier">Level three</p>
-          <h3>Fight camp</h3>
-          <p>Twelve weeks for an experienced member with a bout booked: game plans, rounds and corner support.</p>
-          <ul>
-            <li>Eight to ten rounds a session</li>
-            <li>Weight and recovery planning</li>
-            <li>Warm-up and corner on the night</li>
-          </ul>
-        </div>
-      </article>
-    </div>
+    <ol class="week-grid">
+      <li>
+        <h3>Monday</h3>
+        <ul>
+          <li class="session"><time>06:30</time><span>Conditioning</span><span class="level">All levels</span></li>
+          <li class="session"><time>18:00</time><span>Foundations</span><span class="level">Beginners</span></li>
+          <li class="session"><time>19:15</time><span>Development</span><span class="level">Members</span></li>
+        </ul>
+      </li>
+      <li>
+        <h3>Tuesday</h3>
+        <ul>
+          <li class="session"><time>18:00</time><span>Juniors</span><span class="level">Ages 11 to 16</span></li>
+          <li class="session"><time>19:15</time><span>Technical sparring</span><span class="level">Cleared members</span></li>
+        </ul>
+      </li>
+      <li>
+        <h3>Wednesday</h3>
+        <ul>
+          <li class="session"><time>06:30</time><span>Conditioning</span><span class="level">All levels</span></li>
+          <li class="session"><time>18:00</time><span>Foundations</span><span class="level">Beginners</span></li>
+          <li class="session"><time>19:15</time><span>Fight camp</span><span class="level">Bout booked</span></li>
+        </ul>
+      </li>
+      <li>
+        <h3>Thursday</h3>
+        <ul>
+          <li class="session"><time>18:00</time><span>Boxing fitness</span><span class="level">No contact</span></li>
+          <li class="session"><time>19:15</time><span>Development</span><span class="level">Members</span></li>
+        </ul>
+      </li>
+      <li>
+        <h3>Friday</h3>
+        <ul>
+          <li class="session"><time>06:30</time><span>Conditioning</span><span class="level">All levels</span></li>
+          <li class="session"><time>18:00</time><span>Bags and pads</span><span class="level">All levels</span></li>
+        </ul>
+      </li>
+      <li>
+        <h3>Saturday</h3>
+        <ul>
+          <li class="session"><time>10:00</time><span>Foundations</span><span class="level">Beginners</span></li>
+          <li class="session"><time>11:15</time><span>Juniors</span><span class="level">Ages 11 to 16</span></li>
+        </ul>
+      </li>
+      <li>
+        <h3>Sunday</h3>
+        <ul>
+          <li class="session"><time>10:30</time><span>Open gym</span><span class="level">Members</span></li>
+        </ul>
+      </li>
+    </ol>
+    <p class="section-link"><a href="/timetable/">The full timetable, with class lengths and coaches</a></p>
   </div>
 </section>
 
-<section class="gym-process" aria-labelledby="process-heading">
+<section class="gym-bento" aria-labelledby="classes-heading">
   <div class="wrap">
-    <p class="kicker">The twelve-week programme</p>
-    <h2 id="process-heading">From first class to final bell in four phases</h2>
-    <div class="process-grid">
-      <article><p class="phase">Weeks 1 to 3</p><h3>Stance and engine</h3><p>Assessment, hand wrapping, footwork, a tight guard and an aerobic base.</p></article>
-      <article><p class="phase">Weeks 4 to 6</p><h3>Combinations</h3><p>One-to-one pad work: parries, slips, counters and interval circuits.</p></article>
-      <article><p class="phase">Weeks 7 to 10</p><h3>Ring craft</h3><p>Coached technical sparring in full protective kit, and breathing under pressure.</p></article>
-      <article><p class="phase">Weeks 11 to 12</p><h3>Taper and bout</h3><p>Sharp pad rounds, a taper, medical checks and your coach in the corner.</p></article>
+    <div class="section-heading">
+      <p class="kicker">Classes</p>
+      <h2 id="classes-heading">A class for every reason to train</h2>
+      <p>Start with Foundations, then move on when your coach says you are ready.</p>
     </div>
+    <div class="bento">
+      <article class="tile-lead">
+        <img src="https://cloudcdn.pro/stocks/images/clark-tibbs-oqStl2L5oxI-1200.webp" srcset="https://cloudcdn.pro/stocks/images/clark-tibbs-oqStl2L5oxI-640.webp 640w, https://cloudcdn.pro/stocks/images/clark-tibbs-oqStl2L5oxI-1200.webp 1200w" sizes="(max-width: 40rem) 100vw, 60vw" alt="A neon sign reading Do something great on a dark wall" width="1200" height="742" loading="lazy" />
+        <div class="tile-body">
+          <p class="tier">Start here</p>
+          <h3>Foundations</h3>
+          <p>Stance, footwork, guard and straight punches on the pads, for complete beginners and with no contact at all.</p>
+        </div>
+      </article>
+      <article>
+        <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 12h4l2-5 4 10 2-5h6" /></svg>
+        <h3>Boxing fitness</h3>
+        <p>Pads, bags and circuits for fitness alone. Nobody spars.</p>
+      </article>
+      <article>
+        <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="3" /></svg>
+        <h3>Development</h3>
+        <p>Combinations, defence and technical sparring once a coach clears you.</p>
+      </article>
+      <article>
+        <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="8" cy="8" r="3" /><circle cx="17" cy="9" r="2.5" /><path d="M2.5 20c0-3.5 2.5-6 5.5-6s5.5 2.5 5.5 6M13.5 20c.3-3 1.6-5 3.5-5s3.5 2 3.5 5" /></svg>
+        <h3>Juniors, 11 to 16</h3>
+        <p>Technique and games in small groups, with two adults always present.</p>
+      </article>
+      <article>
+        <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v3M5 21h14M7 21l1.5-9h7L17 21M8 8h8" /></svg>
+        <h3>Fight camp</h3>
+        <p>Twelve weeks for a member with a bout booked, and a coach in the corner.</p>
+      </article>
+      <article>
+        <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="7" r="3.5" /><path d="M5 21c0-4 3-7 7-7s7 3 7 7" /></svg>
+        <h3>One-to-one</h3>
+        <p>An hour with a coach, planned around your goals and your diary.</p>
+      </article>
+    </div>
+    <p class="section-link"><a href="/programmes/">How each class works, and who it suits</a></p>
+  </div>
+</section>
+
+<section class="gym-process" aria-labelledby="first-heading">
+  <div class="wrap">
+    <p class="kicker">New to boxing</p>
+    <h2 id="first-heading">Your first session, round by round</h2>
+    <div class="process-grid">
+      <article><p class="phase">Round 1</p><h3>Arrive early</h3><p>Come ten minutes before the class. A coach meets you and goes through a short health form.</p></article>
+      <article><p class="phase">Round 2</p><h3>Wrap up</h3><p>We lend gloves and hand wraps, and show you how to wrap your hands safely.</p></article>
+      <article><p class="phase">Round 3</p><h3>Learn the basics</h3><p>Stance, guard, footwork, then the jab and cross on the pads. There is no contact.</p></article>
+      <article><p class="phase">Round 4</p><h3>Cool down</h3><p>Stretch, then talk to your coach about which class suits you next.</p></article>
+    </div>
+    <ul class="safety-list" aria-label="How the club keeps you safe">
+      <li>Sparring is optional, and a coach watches every round.</li>
+      <li>Gloves, head guards and gum shields are checked before sparring.</li>
+      <li>Every coach holds a current first-aid certificate.</li>
+      <li>Juniors train with a parent's consent and two adults present.</li>
+    </ul>
+    <p class="section-link"><a href="/beginners/">Beginners and safety, in full</a></p>
   </div>
 </section>
 
 <section class="gym-coaches" aria-labelledby="coaches-heading">
   <div class="wrap">
     <div class="section-heading">
-      <p class="kicker">Meet your coaches</p>
-      <h2 id="coaches-heading">Experience you can train with</h2>
-      <p>Train directly with coaches who have competed and coached at every level.</p>
+      <p class="kicker">Coaches</p>
+      <h2 id="coaches-heading">Two coaches, on the floor every session</h2>
+      <p>You train with the people who run the club, from your first class onwards.</p>
     </div>
     <div class="coach-grid">
       <article>
@@ -263,15 +297,14 @@ news_publication_date: "2026-12-01"
           <span class="trainer-initials" aria-hidden="true">ST</span>
           <div><p class="kicker">Head coach</p><h3>Sam Taylor</h3></div>
         </div>
-        <ul class="badge-row" aria-label="Sam Taylor's credentials">
-          <li>15 years coaching</li>
-          <li>Qualified coach</li>
-          <li>Strength and conditioning</li>
+        <ul class="badge-row" aria-label="What Sam Taylor coaches">
+          <li>Beginners</li>
+          <li>Fight camp</li>
+          <li>First aid</li>
         </ul>
-        <p>Sam turns first-time members into calm, technically sound boxers, and runs the twelve-week programme.</p>
+        <p>Sam plans every new member's first session and runs the twelve-week fight camp.</p>
         <div class="actions">
-          <a class="primary" href="tel:+447700900123">Call Sam</a>
-          <a class="secondary-btn" href="/coaches/">Coach profile</a>
+          <a class="secondary-btn" href="tel:+447700900123">Call Sam</a>
         </div>
       </article>
       <article>
@@ -279,18 +312,86 @@ news_publication_date: "2026-12-01"
           <span class="trainer-initials" aria-hidden="true">JL</span>
           <div><p class="kicker">Senior coach</p><h3>Jordan Lee</h3></div>
         </div>
-        <ul class="badge-row" aria-label="Jordan Lee's credentials">
-          <li>National champion</li>
-          <li>Ten years competing</li>
-          <li>Technique specialist</li>
+        <ul class="badge-row" aria-label="What Jordan Lee coaches">
+          <li>Technique</li>
+          <li>Juniors</li>
+          <li>Sparring</li>
         </ul>
-        <p>Jordan coaches ring craft and precise pad work, and prepares members for competition.</p>
+        <p>Jordan coaches ring craft and the juniors' classes, and supervises every sparring round.</p>
         <div class="actions">
-          <a class="primary" href="tel:+447700900456">Call Jordan</a>
-          <a class="secondary-btn" href="/coaches/">Coach profile</a>
+          <a class="secondary-btn" href="tel:+447700900456">Call Jordan</a>
         </div>
       </article>
     </div>
+    <p class="section-link"><a href="/coaches/">Coach profiles and one-to-one sessions</a></p>
+  </div>
+</section>
+
+<section class="gym-plans" aria-labelledby="plans-heading">
+  <div class="wrap">
+    <div class="section-heading">
+      <p class="kicker">Membership · Sample prices</p>
+      <h2 id="plans-heading">Pay as you go, or train all month</h2>
+      <p>Your first session is free on every plan. The prices are sample figures for this demo.</p>
+    </div>
+    <div class="plan-grid">
+      <article class="plan">
+        <h3>Pay as you go</h3>
+        <p class="plan-price"><b>£10</b> a class</p>
+        <p class="plan-text">Any group class, booked when it suits you.</p>
+        <ul>
+          <li>Gloves and wraps lent</li>
+          <li>No contract</li>
+        </ul>
+      </article>
+      <article class="plan plan-featured">
+        <p class="plan-tag">Unlimited</p>
+        <h3>Monthly</h3>
+        <p class="plan-price"><b>£45</b> a month</p>
+        <p class="plan-text">Every group class, every week, and open gym on Sundays.</p>
+        <ul>
+          <li>All group classes</li>
+          <li>Cancel with a month's notice</li>
+        </ul>
+      </article>
+      <article class="plan">
+        <h3>One-to-one</h3>
+        <p class="plan-price"><b>£35</b> an hour</p>
+        <p class="plan-text">A coach's full attention, at a time you choose.</p>
+        <ul>
+          <li>A plan written for you</li>
+          <li>Mornings, evenings or weekends</li>
+        </ul>
+      </article>
+    </div>
+    <p class="section-link">Juniors and students pay £30 a month. <a href="/membership/">Compare memberships and what each includes</a></p>
+  </div>
+</section>
+
+<section class="gym-visit" aria-labelledby="visit-heading">
+  <div class="wrap">
+    <div class="section-heading">
+      <p class="kicker">Visit</p>
+      <h2 id="visit-heading">Find us at Kiln Yard</h2>
+      <p>Five minutes' walk from Your Town station, with free parking in the yard after 17:00.</p>
+    </div>
+    <div class="visit-grid">
+      <div class="visit-card">
+        <h3>Address</h3>
+        <address>Kilnyard Boxing Club<br />Unit 4, Kiln Yard<br />Your Town AB1 2CD</address>
+        <p class="visit-call"><a href="tel:+447700900123">Call 07700 900123</a></p>
+      </div>
+      <div class="visit-card">
+        <h3>Opening hours</h3>
+        <dl class="hours">
+          <dt>Monday to Thursday</dt><dd>06:00 to 21:00</dd>
+          <dt>Friday</dt><dd>06:00 to 20:00</dd>
+          <dt>Saturday</dt><dd>09:00 to 13:00</dd>
+          <dt>Sunday</dt><dd>10:00 to 12:30</dd>
+        </dl>
+      </div>
+    </div>
+    <p class="section-link"><a href="/visit/">Directions, parking and access</a></p>
   </div>
 </section>
 
@@ -304,15 +405,15 @@ news_publication_date: "2026-12-01"
     <div>
       <details open>
         <summary>Do I need any experience?</summary>
-        <p>No. Most members start with none, and every new member begins with a one-to-one assessment.</p>
+        <p>No. Most members start with none, and Foundations is built for exactly that.</p>
       </details>
       <details>
         <summary>Do I have to spar?</summary>
-        <p>No. Many members train for fitness and skill alone, through pad work and non-contact classes.</p>
+        <p>No. Many members train for fitness and skill alone, and Boxing fitness has no contact at all.</p>
       </details>
       <details>
         <summary>What should I bring?</summary>
-        <p>Comfortable kit, water and a towel. We lend gloves and wraps for your first sessions.</p>
+        <p>Trainers, comfortable kit, water and a towel. We lend gloves and wraps for your first sessions.</p>
       </details>
     </div>
   </div>
@@ -321,13 +422,13 @@ news_publication_date: "2026-12-01"
 <section class="gym-closing" aria-labelledby="closing-heading">
   <div class="wrap">
     <div>
-      <p class="kicker">Step into the ring</p>
-      <h2 id="closing-heading">Ready for your first session?</h2>
+      <p class="kicker">Your first round</p>
+      <h2 id="closing-heading">Your first session is on us</h2>
     </div>
     <div>
-      <p>Call the head coach on <strong>07700 900123</strong> or send an enquiry, and we will book your assessment.</p>
+      <p>Book a free trial at any Foundations class, or call the head coach on <strong>07700 900123</strong>.</p>
       <div class="actions">
-        <a class="primary" href="/contact/">Book now</a>
+        <a class="primary" href="/contact/">Book a free trial</a>
         <a class="secondary-btn" href="tel:+447700900123">Call 07700 900123</a>
       </div>
     </div>

@@ -1,6 +1,6 @@
 # Gym
 
-A site theme for a sports or fitness training club: a boxing gym, a martial-arts school, a running or rowing club, a personal-training studio. A top bar with the address and two direct telephone lines, a split hero with a photograph beside the copy, a credentials strip, programme cards, a four-phase training plan, coach cards, common questions and a closing call to action, then plain content pages and an enquiry page. Near-black bands, heavy uppercase type, a gold accent in dark mode and a deep red one in light mode, light and dark modes at WCAG AAA, Display P3 on wide-gamut screens, and no webfont.
+A site theme for a boxing gym or sports club: a martial-arts school, a running or rowing club, a personal-training studio. The sample is Kilnyard Boxing Club, a fictional club. A top bar with the address and two direct telephone lines; a split hero with one primary action, a free first session; this week's classes as a seven-day timetable; a bento of classes; the first session round by round with the safety rules; coach cards; membership plans at clearly labelled sample prices; the address and opening hours; common questions and a closing call to action. Content pages cover classes, the full timetable, membership, beginners and safety, opening hours and directions, coaches and a booking form. Near-black bands, heavy uppercase type, a gold accent in dark mode and a deep red one in light mode, light and dark modes at WCAG AAA, Display P3 on wide-gamut screens, and no webfont.
 
 - **Demo:** <https://themes.static-site-generator.com/gym/>
 - **Licence:** MIT, sample content included
@@ -32,6 +32,7 @@ ssg passes page front matter, not config keys, to layouts, and a layout cannot r
 | `banner` (per page), `social_image` | The page's Open Graph image, and the club's image in structured data |
 | `image_origin`, `form_origin` | The one extra host the CSP allows for images, and the one an enquiry form may post to |
 | `site_url`, `org_type`, `org_description`, `telephone`, `price_range` | Structured data (`org_type` is the schema.org type: `ExerciseGym`, `SportsClub`, ...) |
+| `hours_1` to `hours_4` (optional) | Opening hours in structured data, as schema.org `openingHours` text (`Mo-Th 06:00-21:00`); unset, nothing is emitted |
 | `street_address`, `locality`, `region`, `postal_code`, `country` | Postal address |
 | `latitude`, `longitude`, `geo_region`, `geo_placename` | Map position and the geo meta tags |
 | `coach_1_*`, `coach_2_*` (`name`, `title`, `tel`, `image`, `id`, `bio`) | Coaches in structured data |
@@ -48,6 +49,12 @@ ssg passes page front matter, not config keys, to layouts, and a layout cannot r
 
 - `gym-hero` with `hero-split`: `pill`, the page's one `h1` (an `em` inside it takes the accent), `hero-lead`, `actions` (`primary`, `secondary-btn`), `hero-assurances`, and a `hero-media` figure with its `figcaption`.
 - `trust-strip`: four `li`, each a `b` figure and a `span` line.
+- `hero-media` takes `hero-portrait` for a portrait photograph, cropped square.
+- `gym-week`: `section-heading`, then an `ol.week-grid` of days, each an `h3` and a list of `li.session` (`time`, a `span` class name, `span.level`). A `p.section-link` closes any home section with one text link.
+- `gym-bento`: `section-heading`, then `.bento` of `article` tiles (`svg.tile-icon`, `h3`, one sentence); the first, `tile-lead`, takes a photograph and a `tile-body`, and spans two columns and two rows.
+- `gym-plans`: `section-heading`, then `.plan-grid` of `article.plan` (`h3` or `h2.plan-name`, `p.plan-price` with a `b` figure, `p.plan-text`, a list; `plan-featured` and `p.plan-tag` mark one). The same markup works inside a content page.
+- `gym-visit`: `section-heading`, then `.visit-grid` of `.visit-card` (an `address`, `p.visit-call`, or `dl.hours`).
+- `safety-list`: a list of short safety rules, placed after the `process-grid`.
 - `gym-stage` with `stage-split`: an `image-shell` holding an image and a `consultation-card` (an optional `video-drawer` disclosure goes inside), and a `pathway-grid` of `pathway-box` (add `alt` for the second rule colour).
 - `gym-features`: `section-heading`, then `three-cells` of `article` (image, `cell-body` with `tier`, `h3`, text and a list).
 - `gym-process`: `process-grid` of four `article` with a `phase` label.
