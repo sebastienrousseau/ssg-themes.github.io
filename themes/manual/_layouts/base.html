@@ -46,7 +46,7 @@
          language models, both optional: see README.md. -->
     {{#if markdown_url}}<link rel="alternate" type="text/markdown" href="{{markdown_url}}" />{{/if}}
     {{#if llms_url}}<link rel="describedby" type="text/plain" href="{{llms_url}}" />{{/if}}
-    {{#if favicon}}<link rel="icon" type="image/svg+xml" href="{{favicon}}" sizes="any" />{{/if}}
+    {{#if favicon}}<link rel="icon" type="image/svg+xml" href="{{favicon}}" sizes="any" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/manual-favicon.svg" />{{/if}}
     {{#if icon_apple}}<link rel="apple-touch-icon" href="{{icon_apple}}" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
