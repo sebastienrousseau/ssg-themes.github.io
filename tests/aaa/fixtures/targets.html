@@ -13,4 +13,9 @@
 <p class="case"><a data-expect="flag" href="#e">One ›</a> · <a data-expect="flag" href="#f">Two ›</a></p>
 <div class="case"><h3>Card title</h3><a data-expect="flag" href="#g">Card link</a></div>
 <p class="case">Text with an <a data-expect="flag" style="display:inline-block" href="#h">inline-block</a> link.</p>
+<!-- A skip link's target is focusable by script only (tabindex="-1"); it is
+     a container, not a control, so the sentence inside it still counts. -->
+<section class="case" tabindex="-1"><p><a data-expect="exempt" href="#i">skip target</a> link inside the skip link's target.</p>
+<p><a data-expect="flag" href="#j">Alone in target ›</a></p></section>
+<p class="case"><span tabindex="0">Focusable words</span> <a data-expect="flag" href="#k">beside a control</a></p>
 </main></body></html>
