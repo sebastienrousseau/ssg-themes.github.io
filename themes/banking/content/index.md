@@ -70,6 +70,17 @@ kpi3_href: "/banking/try/"
 kpi4_value: "MIT"
 kpi4_label: "Licence"
 kpi4_href: "/banking/about/"
+faq_title: "Questions about Banking"
+faq_q1: "Are my payment files uploaded?"
+faq_a1: "No. Files are read by your browser and never leave your machine, and the site sets no cookies."
+faq_q2: "What does a check tell me?"
+faq_a2: "Each finding names the rule, the field and the fix in plain language, so a rejected record becomes a quick correction instead of a ticket."
+faq_q3: "Can a result be reproduced later?"
+faq_a3: "Yes. Rules are versioned and dated, and each rule page lists its sources, so a check can be rerun months later with the same outcome."
+faq_q4: "Can I run the checks in my own systems?"
+faq_a4: "Yes. The same checks run from the command line, so developers can add them to their own pipelines."
+faq_q5: "Is this a real product?"
+faq_a5: "No. Banking is a sample theme: its copy and figures are placeholders, released under the MIT licence, for you to replace with your own."
 ---
 
 ## Built for the people who send the files

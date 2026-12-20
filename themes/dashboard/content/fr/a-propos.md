@@ -81,6 +81,17 @@ current_about: "true"
 crumb: "À propos du thème"
 headline: "À propos du thème Dashboard"
 lead: "Un tableau de bord d’administration et d’exploitation publié en pages statiques : l’allure d’une application, les données d’un rapport."
+faq_title: "Questions sur Dashboard"
+faq_q1: "Les données de ces pages sont-elles réelles ?"
+faq_a1: "Non. Il s’agit du parc MCP d’une entreprise fictive : trois agents, cinq serveurs sur des domaines d’exemple et deux semaines de trafic inventé. Remplacez-les par les vôtres avant de publier."
+faq_q2: "D’où une page tire-t-elle ses chiffres ?"
+faq_a2: "De son propre fichier, à la construction. Les chiffres clés et l’anneau d’état sont des champs d’en-tête ; graphiques, tableaux et tiroirs sont du HTML dans le corps Markdown. Ni base de données, ni chargement côté navigateur."
+faq_q3: "Le tableau de bord se met-il à jour tout seul ?"
+faq_a3: "Non. C’est un site statique : reconstruisez-le pour afficher de nouveaux chiffres. Le formulaire des paramètres n’envoie rien tant que vous ne lui donnez pas de point d’accès."
+faq_q4: "Fonctionne-t-il sans JavaScript ?"
+faq_a4: "Les pages, les graphiques et les tableaux, oui. Le tri, le filtrage et le tiroir demandent JavaScript ; sans lui, les tableaux restent lisibles dans leur ordre d’écriture."
+faq_q5: "Puis-je l’utiliser au clavier ?"
+faq_a5: "Oui. Appuyez sur <kbd>?</kbd> sur n’importe quelle page pour voir les raccourcis : <kbd>/</kbd> lance la recherche, <kbd>G</kbd> suivi d’une lettre change de page et <kbd>Échap</kbd> ferme le tiroir."
 ---
 ## À quoi il sert
 

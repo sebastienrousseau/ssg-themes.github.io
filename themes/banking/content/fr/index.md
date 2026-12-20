@@ -72,6 +72,17 @@ kpi4_label: "Licence"
 kpi4_href: "/banking/fr/a-propos/"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+faq_title: "Questions sur Banking"
+faq_q1: "Mes fichiers de paiement sont-ils envoyés en ligne ?"
+faq_a1: "Non. Votre navigateur lit les fichiers, qui ne quittent jamais votre poste, et le site ne dépose aucun cookie."
+faq_q2: "Que m’apprend une vérification ?"
+faq_a2: "Chaque constat nomme la règle, le champ et la correction en langage clair : un enregistrement rejeté devient une correction rapide plutôt qu’un ticket."
+faq_q3: "Peut-on reproduire un résultat plus tard ?"
+faq_a3: "Oui. Les règles sont versionnées et datées, et chaque page de règle cite ses sources : une vérification relancée des mois plus tard donne le même résultat."
+faq_q4: "Puis-je lancer les vérifications dans mes propres systèmes ?"
+faq_a4: "Oui. Les mêmes vérifications s’exécutent en ligne de commande, pour que les développeurs les ajoutent à leurs propres chaînes."
+faq_q5: "S’agit-il d’un vrai produit ?"
+faq_a5: "Non. Banking est un thème d’exemple : ses textes et ses chiffres sont des espaces réservés, publiés sous licence MIT, à remplacer par les vôtres."
 ---
 
 ## Conçu pour celles et ceux qui envoient les fichiers
