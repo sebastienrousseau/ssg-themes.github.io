@@ -5,7 +5,7 @@
 
 title: "Insights: articles, research, case studies | Academic"
 name: "Insights"
-subtitle: "Articles, research, case studies and talks: everything written, published and presented, in one place."
+subtitle: "One library for everything Nora writes, publishes and presents: articles, research, case studies and talks. Pick the kind of reading you need."
 description: "Everything Nora Valcourt has written, in one library: articles, research papers, case studies and a topic index, each one click away."
 layout: "page"
 permalink: "https://example.com/library/"
@@ -145,7 +145,7 @@ announce_url: '/toolkit-docs/index.html'
 
 <section class="newsroom insights-hub">
 <header class="newsroom-section-head"><p class="newsroom-kicker">INSIGHTS</p><h2>Everything written, published and presented.</h2></header>
-<p class="cat-lede">Insights gathers the writing and the evidence behind this site in one place: dated articles, papers and research notes, case studies and talks. Start with the kind of reading you need. Every item here is sample content for the Academic theme.</p>
+<p class="cat-lede">Insights holds the writing and the evidence behind this site. You will find dated articles, papers, research notes, case studies and talks. Every item here is sample content for the Academic theme.</p>
 <div class="books-shelf">
 <article class="book book-no-cover">
 <div class="book-body">
@@ -167,7 +167,7 @@ announce_url: '/toolkit-docs/index.html'
 <header class="newsroom-section-head" id="browse"><p class="newsroom-kicker">BROWSE</p><h2>Two ways into the archive.</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">
 <article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">FIVE SUBJECTS</span><h3><a href="/topics/index.html">Topics</a></h3><p class="newsroom-excerpt">Writing in public, research methods, research software, standards and teaching, each with its best starting points.</p></div></article>
-<article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">A FIXED VOCABULARY</span><h3><a href="/tags/index.html">Tags</a></h3><p class="newsroom-excerpt">The small set of tags every article is filed under, so a tag always means the same thing.</p></div></article>
+<article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">A FIXED VOCABULARY</span><h3><a href="/tags/index.html">Tags</a></h3><p class="newsroom-excerpt">A small, fixed set of tags, so each tag always means the same thing.</p></div></article>
 </div>
 <header class="newsroom-section-head" id="newest"><p class="newsroom-kicker">NEWEST FIRST</p><h2>Latest on the site.</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">

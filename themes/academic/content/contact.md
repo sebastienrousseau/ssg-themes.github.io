@@ -5,7 +5,7 @@
 
 title: 'Let''s talk.'
 name: "Contact"
-subtitle: 'Talks, papers, projects or a question about the work. A short note gets a useful reply.'
+subtitle: 'Write to Nora about a talk, a paper or a project. Use the form below; a short note with some context gets the most useful reply.'
 description: "Write to Nora Valcourt about a talk, a paper or a project: a short promise rail, a contact form and other ways to get in touch."
 layout: "contact"
 permalink: "https://example.com/contact/"
@@ -161,7 +161,7 @@ crumb_section_url: '/about/index.html'
 crumb_url: '/contact/index.html'
 crumb_label: 'Contact'
 contact_subject_options: '<option value="">Choose a subject</option><option value="talk">Invitation to speak or teach</option><option value="press">Press, podcast or interview</option><option value="papers">Paper, review or research collaboration</option><option value="project">Question about a project</option><option value="feedback">Editorial feedback or a correction</option><option value="general">Something else</option>'
-contact_aside_note: 'If your question is already covered in the <a href="/research/index.html">research pages</a> or a <a href="/case-studies/index.html">case study</a>, link to it, which saves a round trip.'
+contact_aside_note: 'Is your question about a <a href="/research/index.html">research page</a> or a <a href="/case-studies/index.html">case study</a>? Link to it. That saves a round trip.'
 ---
 
-Questions about a talk, a paper or a project are welcome. A short note with some context (who you are and what you are trying to do) gets a more useful reply. Your details are used only to answer your message.
+Say who you are and what you are trying to do. Two or three lines are enough. Nora uses your details only to answer you.

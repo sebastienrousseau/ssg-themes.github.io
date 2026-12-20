@@ -5,7 +5,7 @@
 
 title: 'Articles : essais et notes récents | Academic'
 name: 'Tous les articles'
-subtitle: 'Essais et notes, les plus récents d’abord.'
+subtitle: 'Tous les essais et notes de Nora Valcourt, autrice fictive, du plus récent au plus ancien. Filtrez les cartes par thème ou par année.'
 description: 'Les essais et notes de Nora Valcourt sur l’écriture du logiciel et des normes, du plus récent au plus ancien : un article à la une et ses archives.'
 layout: "articles"
 permalink: "https://example.com/fr/articles/"
@@ -130,7 +130,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"

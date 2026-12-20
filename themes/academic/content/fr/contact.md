@@ -5,7 +5,7 @@
 
 title: 'Parlons-en.'
 name: "Contact"
-subtitle: 'Conférences, publications, projets ou une question sur le travail. Un mot bref appelle une réponse utile.'
+subtitle: 'Écrivez à Nora au sujet d’une conférence, d’une publication ou d’un projet. Utilisez le formulaire ci-dessous ; un mot bref avec un peu de contexte appelle la réponse la plus utile.'
 description: "Écrire à Nora Valcourt au sujet d'une conférence, d'une publication ou d'un projet : des engagements, un formulaire et d'autres moyens de contact."
 layout: "contact"
 permalink: "https://example.com/fr/contact/"
@@ -143,7 +143,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -204,7 +204,7 @@ contact_eyebrow_verified: 'Vérifié'
 contact_eyebrow_editorial: 'Éditorial'
 contact_aside_label: 'Autres moyens de joindre Nora'
 contact_promise_label: 'À quoi vous attendre'
-contact_aside_note: 'Si votre question est déjà traitée dans les <a href="/fr/recherche/index.html">pages de recherche</a> ou dans une <a href="/fr/etudes-de-cas/index.html">étude de cas</a>, indiquez le lien : cela évite un aller-retour.'
+contact_aside_note: 'Votre question porte sur une <a href="/fr/recherche/index.html">page de recherche</a> ou une <a href="/fr/etudes-de-cas/index.html">étude de cas</a> ? Donnez le lien : cela évite un aller-retour.'
 ---
 
-Les questions sur une conférence, une publication ou un projet sont les bienvenues. Une courte note avec un peu de contexte (qui vous êtes et ce que vous cherchez à faire) permet une réponse plus utile. Vos coordonnées servent uniquement à répondre à votre message.
+Dites qui vous êtes et ce que vous cherchez à faire. Deux ou trois lignes suffisent. Nora se sert de vos coordonnées pour vous répondre, et pour rien d’autre.

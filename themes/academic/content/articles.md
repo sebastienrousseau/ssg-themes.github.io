@@ -5,7 +5,7 @@
 
 title: "Articles: essays and notes, newest first | Academic"
 name: 'Articles'
-subtitle: "Essays and notes, newest first."
+subtitle: "Every essay and note by the fictional Nora Valcourt, newest first. Filter the cards by topic or year."
 description: "Essays and notes by Nora Valcourt on writing about software and standards, newest first: one featured story above an archive grid of cards."
 layout: "articles"
 permalink: "https://example.com/articles/"

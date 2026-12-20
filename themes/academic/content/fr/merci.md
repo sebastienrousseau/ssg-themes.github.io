@@ -5,7 +5,7 @@
 
 title: "Merci : votre message est bien parti | Academic"
 name: 'Nora Valcourt vous remercie'
-subtitle: 'Votre message est bien arrivé.'
+subtitle: 'Votre message est bien arrivé. Nora répond en général sous quelques jours ouvrés.'
 description: "Affichée après l'envoi du formulaire de contact : une réponse arrive en général sous quelques jours ouvrés, avec trois pistes de lecture d'ici là."
 layout: "thank-you"
 permalink: "https://example.com/fr/merci/"
@@ -129,7 +129,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -174,18 +174,18 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
-Merci pour votre message. Il est bien arrivé, et une réponse suit en général sous quelques jours ouvrés, plus vite s’il précise qui vous êtes et ce que vous cherchez à faire. D’ici là, voici trois bons endroits où passer les cinq prochaines minutes.
+Merci de votre message. S’il dit qui vous êtes et ce que vous cherchez, la réponse viendra plus vite. En attendant, voici trois bonnes pistes pour les cinq prochaines minutes.
 
 <section class="story-cta thanks-onward" aria-labelledby="thanks-onward" data-reveal>
   <header class="story-head">
     <p class="story-eyebrow">Et maintenant</p>
-    <h2 id="thanks-onward" class="story-title">Trois portes. Choisissez la plus proche de votre question.</h2>
+    <h2 id="thanks-onward" class="story-title">Et maintenant : choisissez la piste la plus proche de votre question.</h2>
   </header>
   <div class="story-grid">
     <a class="story-card" href="/fr/articles/index.html">
       <span class="story-card-eyebrow">Écrits</span>
       <h3 class="story-card-title">Lire le dernier article</h3>
-      <p class="story-card-body">Essais et notes sur l’écriture en public, les méthodes de recherche et les logiciels qui les servent, du plus récent au plus ancien.</p>
+      <p class="story-card-body">Essais et notes sur l’écriture en public, les méthodes et les logiciels de recherche. Les plus récents d’abord.</p>
       <span class="story-card-link">Parcourir les archives</span>
     </a>
     <a class="story-card" href="/fr/etudes-de-cas/index.html">

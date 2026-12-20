@@ -5,7 +5,7 @@
 
 title: "About Nora Valcourt: research, writing and talks"
 name: "Nora Valcourt"
-subtitle: "Independent researcher in research software, open standards and technical writing."
+subtitle: "A fictional independent researcher who helps teams check what their research software does. This page covers her work, career, skills and talks."
 description: "About the sample person behind this profile: what Nora Valcourt works on, how they write and where to find their papers, talks and projects."
 layout: "about"
 permalink: "https://example.com/about/"
@@ -154,12 +154,12 @@ announce_url: '/toolkit-docs/index.html'
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">The work</p>
-      <h2 id="about-work" class="narrative-head">Software that has to be correct, explained plainly.</h2>
+      <h2 id="about-work" class="narrative-head">Work: software that must be right, explained plainly.</h2>
       <div class="narrative-body">
-        <p>Nora Valcourt is a fictional independent researcher, created to show this theme. Her work sits where research software, open standards and technical writing meet: describing what a system really does, so that a reviewer can check the claim.</p>
-        <p>She writes dated research notes, publishes short reports with their sources, and teaches small groups how to read a specification without getting lost. Replace this copy with your own story: what you work on, for whom, and why it matters.</p>
+        <p>Nora Valcourt is not a real person. She was made up to show this theme. Her work joins research software, open standards and technical writing. She writes down what a system really does, so a reviewer can check the claim.</p>
+        <p>She keeps dated research notes and puts out short reports with their sources. She also teaches small groups to read a standard without getting lost. Replace this text with your own story: what you work on, for whom, and why it matters.</p>
       </div>
-      <a class="pill" href="/case-studies/index.html">See the case studies ›</a>
+      <a class="pill" href="/case-studies/index.html">See the case studies</a>
     </div>
     <figure class="narrative-visual">
       <img src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-640.webp" alt="Sample portrait: a researcher smiling beside a whiteboard covered in notes." width="480" height="480" loading="eager" fetchpriority="high" decoding="async" />
@@ -170,12 +170,12 @@ announce_url: '/toolkit-docs/index.html'
 <section class="story-cta" aria-labelledby="about-career" data-reveal>
   <header class="story-head">
     <p class="story-eyebrow">Career</p>
-    <h2 id="about-career" class="story-title">Twelve years between the lab, the library and the classroom.</h2>
-    <p>Every organisation below is fictional. The cards show how a researcher can list roles, dates and one line of outcome each.</p>
+    <h2 id="about-career" class="story-title">Career: twelve years in the lab, the library and the classroom.</h2>
+    <p>Every organisation below is made up. Each card shows a role, its dates and one line on what came of it.</p>
   </header>
   <div class="story-grid">
-    <article class="story-card"><span class="story-card-eyebrow">Valcourt Research · 2021–present</span><h3 class="story-card-title">Independent researcher</h3><p class="story-card-body">Runs a one-person practice: research notes, short reports and documentation reviews for research teams.</p></article>
-    <article class="story-card"><span class="story-card-eyebrow">Northfield University Press · 2018–2021</span><h3 class="story-card-title">Technical editor</h3><p class="story-card-body">Edited methods chapters and software appendices so that each claim pointed to a source or a test.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Valcourt Research · 2021–present</span><h3 class="story-card-title">Independent researcher</h3><p class="story-card-body">Runs a one-person practice. She writes research notes and short reports, and reviews docs for research teams.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Northfield University Press · 2018–2021</span><h3 class="story-card-title">Technical editor</h3><p class="story-card-body">Edited methods chapters and software notes, so each claim led to a source or a test.</p></article>
     <article class="story-card"><span class="story-card-eyebrow">Open Data Standards Group · 2016–2018</span><h3 class="story-card-title">Working group editor</h3><p class="story-card-body">Kept the minutes, the issue list and the reading guide for a sample data specification.</p></article>
     <article class="story-card"><span class="story-card-eyebrow">Harbour Lab · 2014–2016</span><h3 class="story-card-title">Research software engineer</h3><p class="story-card-body">Wrote and documented the analysis tools behind three sample studies.</p></article>
     <article class="story-card"><span class="story-card-eyebrow">Riverside College · 2012–2014</span><h3 class="story-card-title">Teaching assistant</h3><p class="story-card-body">Ran the weekly lab on reproducible analysis for second-year students.</p></article>
@@ -187,7 +187,7 @@ announce_url: '/toolkit-docs/index.html'
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">Credentials</p>
-      <h2 id="about-credentials" class="narrative-head">Education, languages and memberships.</h2>
+      <h2 id="about-credentials" class="narrative-head">Credentials: education, languages and memberships.</h2>
       <dl class="author-ids">
         <dt>Education</dt>
         <dd>MSc, Information Science (sample)<br />BA, Mathematics (sample)</dd>
@@ -206,11 +206,11 @@ announce_url: '/toolkit-docs/index.html'
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">The research</p>
-      <h2 id="about-research" class="narrative-head">Every note dated, sourced and reviewed.</h2>
+      <h2 id="about-research" class="narrative-head">Research: every note dated, sourced and checked.</h2>
       <div class="narrative-body">
-        <p>Research notes carry their sources and a last-reviewed date, so a reader can tell how current each one is. Longer reports collect those notes into one argument, with a plain-language summary at the top.</p>
+        <p>Each research note lists its sources and the date it was last checked. So you can tell how fresh it is. Longer reports pull the notes into one case, with a plain summary at the top.</p>
       </div>
-      <a class="pill" href="/research/index.html">Browse the research ›</a>
+      <a class="pill" href="/research/index.html">Browse the research</a>
     </div>
     <figure class="narrative-visual">
       <img src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" alt="Handwritten equations on a sheet of paper." width="480" height="480" loading="lazy" decoding="async" />
@@ -222,11 +222,11 @@ announce_url: '/toolkit-docs/index.html'
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">The output</p>
-      <h2 id="about-output" class="narrative-head">Small tools, documented for their next maintainer.</h2>
+      <h2 id="about-output" class="narrative-head">Projects: small tools, with docs for the next person.</h2>
       <div class="narrative-body">
-        <p>The software on this site is written for research and documented so that someone else can run it on their first day: a getting-started page, a reference built from the code and a few worked recipes.</p>
+        <p>Nora writes her tools for research and documents them so a new person can run them on day one. Each tool has a first-steps page, a full list of commands and a few worked recipes.</p>
       </div>
-      <a class="pill" href="/projects/index.html">See the projects ›</a>
+      <a class="pill" href="/projects/index.html">See the projects</a>
     </div>
     <figure class="narrative-visual">
       <img src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" alt="Source code on a dark editor screen." width="480" height="480" loading="lazy" decoding="async" />
@@ -248,11 +248,11 @@ announce_url: '/toolkit-docs/index.html'
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">Speaking and events</p>
-      <h2 id="about-speaking" class="narrative-head">Talks, workshops and guest lectures.</h2>
+      <h2 id="about-speaking" class="narrative-head">Talks, workshops and guest classes.</h2>
       <div class="narrative-body">
-        <p>Short talks on documenting software behaviour, half-day workshops on reading standards, and guest lectures for university courses. Every abstract and format is on the speaking page.</p>
+        <p>Nora gives short talks on how to describe what software does. She runs half-day workshops on reading standards and teaches guest classes at universities. Every talk and format is on the <a href="/speaking/index.html">speaking page</a>.</p>
       </div>
-      <a class="pill" href="/speaking/index.html">See the talks ›</a>
+      <a class="pill" href="/speaking/index.html">See the talks</a>
     </div>
     <figure class="narrative-visual">
       <img src="https://cloudcdn.pro/stocks/images/nicolas-lysandrou-kDRYBXWFRTI-640.webp" alt="Visitors in a bright hall under a glass roof." width="480" height="480" loading="lazy" decoding="async" />
@@ -263,7 +263,7 @@ announce_url: '/toolkit-docs/index.html'
 <section class="story-cta" aria-labelledby="about-next" data-reveal>
   <header class="story-head">
     <p class="story-eyebrow">Where to next</p>
-    <h2 id="about-next" class="story-title">Three places to start.</h2>
+    <h2 id="about-next" class="story-title">Next steps: three places to start.</h2>
   </header>
   <div class="story-grid">
     <a class="story-card" href="/library/index.html"><span class="story-card-eyebrow">Read</span><h3 class="story-card-title">Insights</h3><p class="story-card-body">Articles, papers, case studies and talks in one place.</p><span class="story-card-link">Browse</span></a>
@@ -282,5 +282,5 @@ announce_url: '/toolkit-docs/index.html'
     <dt>Editorial policy</dt>
     <dd><a href="/editorial/index.html">How articles are sourced and reviewed</a></dd>
   </dl>
-  <p>The identifiers above are placeholders. Replace them with your own ORCID iD, code host and profiles, and say under which licence others may reuse your writing.</p>
+  <p>The IDs above are stand-ins. Put in your own ORCID iD, code host and profiles. Then say which licence lets others reuse your writing.</p>
 </details>

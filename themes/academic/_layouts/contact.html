@@ -27,7 +27,9 @@
       .ap-form input:focus,.ap-form select:focus,.ap-form textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(var(--accent-rgb),.15)}
       .ap-form-actions{align-items:flex-start;margin-top:8px}
       .ap-form button.pill{font-size:var(--fs-ui);padding:14px 28px;border-color:transparent;cursor:pointer}
-      .contact-aside{padding:28px 28px 32px;background:var(--card);border:1px solid var(--rule);border-radius:var(--radius);position:sticky;top:calc(var(--nav-h) + 24px)}
+      .contact-aside{padding:28px 28px 32px;background:var(--card);border:1px solid var(--rule);border-radius:var(--radius)}
+      /* Sticky only beside the form: stacked under it, there is nothing to stay beside. */
+      @media (min-width:900px){.contact-aside{position:sticky;top:calc(var(--nav-h) + 24px)}}
       .contact-aside-title{font-family:var(--type-body);font-size:var(--fs-micro);font-weight:600;letter-spacing:var(--track-micro);text-transform:uppercase;color:var(--ink-mute);margin:0 0 18px}
       .contact-aside-list{list-style:none;margin:0 0 20px;padding:0;display:flex;flex-direction:column;gap:18px}
       .contact-aside-list li{display:flex;flex-direction:column;gap:4px}
@@ -37,7 +39,8 @@
       .contact-aside-note{font-size:var(--fs-meta);line-height:1.5;color:var(--ink-mute);margin:0;padding-block-start:18px;border-block-start:1px solid var(--rule)}
 {{/block}}
 {{#block "main"}}
-{{> partials/crumbs}}        <section class="ap-hero">
+{{> partials/crumbs}}        <main id="main" class="ap-page">
+        <section class="ap-hero">
       <span class="eyebrow">{{#if eyebrow}}{{eyebrow}}{{else}}Contact{{/if}}</span>
       <h1>{{title}}</h1>
       <p class="sub">{{subtitle}}</p>
@@ -49,7 +52,7 @@
       <div class="kpi-cell"><span class="kpi-cell-value">{{contact_kpi_3_value}}</span><span class="kpi-cell-label">{{contact_kpi_3_label}}</span></div>
     </section>
 
-    <main id="main" class="content ap-section">
+    <div class="content ap-section">
       <div class="wrap contact-wrap">
         <div class="contact-layout" data-reveal>
           <div class="contact-form-col">
@@ -112,6 +115,7 @@
           </aside>
         </div>
       </div>
+    </div>
     </main>
 
 <!-- gen-layouts:footer-start -->

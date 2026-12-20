@@ -5,7 +5,7 @@
 
 title: "Recherche : publications et rapports | Academic"
 name: "Recherche : publications et rapports"
-subtitle: "Publications et rapports, chacun avec un court résumé."
+subtitle: "Les publications et notes de recherche, fictives, de Nora Valcourt sur la documentation des logiciels et la lecture des normes. Chaque entrée indique sa date, son format et son sujet en une ligne : choisissez par où commencer."
 description: "Les publications et rapports de Nora Valcourt sur la documentation du logiciel et des normes, chacun résumé, avec des réponses sur la manière de les citer."
 layout: "papers"
 crumb_label: "Recherche"
@@ -35,7 +35,7 @@ banner_alt: "Photographie abstraite d'exemple."
 banner_width: "1920"
 banner_height: "1187"
 collection_about: "Publications et rapports de recherche"
-faq_entities: "[\u007b\"@type\":\"Question\",\"name\":\"Quel type de recherche est publié ici ?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"De courts rapports et des notes de recherche sur le logiciel, les normes et la rédaction technique. Toutes les publications de cet exemple sont fictives.\"\u007d\u007d,\u007b\"@type\":\"Question\",\"name\":\"Puis-je citer ces publications ?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Oui. Citez l'autrice, l'année, le titre et l'adresse de la page. Les publications d'exemple remplacent les vôtres.\"\u007d\u007d]"
+faq_entities: "[\u007b\"@type\":\"Question\",\"name\":\"Quelles recherches cette page présente-t-elle ?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"De courts rapports et des notes de recherche sur le logiciel, les normes et la rédaction technique. Toutes les publications de cet exemple sont fictives.\"\u007d\u007d,\u007b\"@type\":\"Question\",\"name\":\"Puis-je citer ces publications ?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Oui. Citez l'autrice, l'année, le titre et l'adresse de la page. Les publications d'exemple remplacent les vôtres.\"\u007d\u007d]"
 atom_link: "https://example.com/fr/recherche/rss.xml"
 item_guid: "https://example.com/fr/recherche/rss.xml"
 item_link: "https://example.com/fr/recherche/rss.xml"
@@ -135,7 +135,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -186,9 +186,9 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="book-body">
 <p class="book-eyebrow">RAPPORT D’EXEMPLE · LOGICIELS DE RECHERCHE</p>
 <h2 class="book-title"><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Écrire ce que fait un système">Écrire ce que fait un système : documenter le comportement des logiciels de recherche</a></h2>
-<p class="book-meta"><time datetime="2026-03-02">Mars 2026</time> &middot ; Éditeur d’exemple</p>
+<p class="book-meta"><time datetime="2026-03-02">Mars 2026</time> &middot; Éditeur d’exemple</p>
 <p class="book-meta book-meta-faint">Anglais · PDF · 24 pages · Fichier d’exemple</p>
-<p class="book-excerpt">Un court rapport sur la documentation du comportement d’un logiciel, pour que d’autres puissent le vérifier : quoi écrire, où le conserver et comment un relecteur confronte chaque affirmation au code.</p>
+<p class="book-excerpt">Un court rapport pour documenter un logiciel de sorte qu’un autre puisse le vérifier. Il dit quoi écrire, où le ranger et comment un relecteur confronte chaque affirmation au code.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Lire le résumé</a> <a class="pill ghost no-chev" href="/fr/publications/index.html">Toutes les publications</a></p>
 </div>
 </article>
@@ -196,22 +196,22 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="book-body">
 <p class="book-eyebrow">NOTE D’EXEMPLE · NORMES OUVERTES</p>
 <h2 class="book-title"><a href="/fr/sujets/index.html#standards" title="Lire une norme sans s’y perdre">Lire une norme sans s’y perdre : la méthode de la liste de contrôle</a></h2>
-<p class="book-meta"><time datetime="2026-01-19">Janvier 2026</time> &middot ; Autoédité</p>
+<p class="book-meta"><time datetime="2026-01-19">Janvier 2026</time> &middot; Autoédité</p>
 <p class="book-meta book-meta-faint">Français · HTML · 12 minutes · Lecture libre</p>
-<p class="book-excerpt">Une note de recherche pour transformer une spécification en liste de contrôle testable par une équipe, avec un exemple conforme et un exemple non conforme pour chaque exigence.</p>
+<p class="book-excerpt">Une note de recherche qui change une spécification en liste de contrôle à tester en équipe. Chaque exigence reçoit un exemple conforme et un exemple non conforme.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/fr/sujets/index.html#standards">Lire la note</a> <a class="pill ghost no-chev" href="/fr/etudes-de-cas/index.html">Voir la méthode appliquée</a></p>
 </div>
 </article>
 </div>
 
-<header class="newsroom-section-head"><p class="newsroom-kicker">NOTES DE RECHERCHE</p><h2>Recherches et analyses récentes</h2></header>
+<header class="newsroom-section-head"><p class="newsroom-kicker">NOTES DE RECHERCHE</p><h2>Notes de recherche, des plus récentes aux plus anciennes</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" tabindex="-1" aria-label="Notes sur l’écriture en public"><img alt="" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · ÉCRITURE</span>
 <h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l’écriture en public</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> &middot ; Nora Valcourt</p>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> &middot; Nora Valcourt</p>
 <p class="newsroom-excerpt">Pourquoi une note datée et sourcée, écrite le jour même, survit à l’essai soigné qui ne paraît jamais.</p>
 </div>
 </article>
@@ -220,7 +220,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · MÉTHODES</span>
 <h3><a href="/fr/sujets/index.html#methods">Une note par expérience</a></h3>
-<p class="newsroom-meta"><time datetime="2026-04-07">7 avril 2026</time> &middot ; Nora Valcourt</p>
+<p class="newsroom-meta"><time datetime="2026-04-07">7 avril 2026</time> &middot; Nora Valcourt</p>
 <p class="newsroom-excerpt">Une méthode d’exemple pour les cahiers de laboratoire : une entrée datée, un jeu d’étiquettes fixe et un lien hebdomadaire vers les données.</p>
 </div>
 </article>
@@ -229,8 +229,8 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · LOGICIELS</span>
 <h3><a href="/fr/sujets/index.html#software">Une référence générée depuis le code</a></h3>
-<p class="newsroom-meta"><time datetime="2026-03-16">16 mars 2026</time> &middot ; Nora Valcourt</p>
-<p class="newsroom-excerpt">Générer les pages de référence à partir des commentaires du code, et les trois pages qu’il faut encore écrire à la main.</p>
+<p class="newsroom-meta"><time datetime="2026-03-16">16 mars 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Tirer les pages de référence des commentaires du code, et les trois pages qu’on écrit encore à la main.</p>
 </div>
 </article>
 <article class="newsroom-card">
@@ -238,8 +238,8 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · NORMES</span>
 <h3><a href="/fr/sujets/index.html#standards">Dates, heures et fuseaux dans les fichiers de données</a></h3>
-<p class="newsroom-meta"><time datetime="2026-02-23">23 février 2026</time> &middot ; Nora Valcourt</p>
-<p class="newsroom-excerpt">Une lecture d’exemple d’une norme de dates et d’heures, avec les cinq erreurs les plus fréquentes dans les jeux de données partagés.</p>
+<p class="newsroom-meta"><time datetime="2026-02-23">23 février 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Une lecture d’exemple d’une norme de dates et d’heures. Elle relève les cinq erreurs les plus courantes des jeux de données partagés.</p>
 </div>
 </article>
 <article class="newsroom-card">
@@ -247,7 +247,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · ENSEIGNEMENT</span>
 <h3><a href="/fr/sujets/index.html#teaching">Enseigner l’analyse reproductible en un semestre</a></h3>
-<p class="newsroom-meta"><time datetime="2026-02-02">2 février 2026</time> &middot ; Nora Valcourt</p>
+<p class="newsroom-meta"><time datetime="2026-02-02">2 février 2026</time> &middot; Nora Valcourt</p>
 <p class="newsroom-excerpt">Ce qu’un cours de travaux pratiques de dix semaines peut couvrir, et la seule habitude que les étudiants gardent ensuite.</p>
 </div>
 </article>
@@ -256,7 +256,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · ÉCRITURE</span>
 <h3><a href="/fr/sujets/index.html#writing">Corriger au grand jour</a></h3>
-<p class="newsroom-meta"><time datetime="2026-01-12">12 janvier 2026</time> &middot ; Nora Valcourt</p>
+<p class="newsroom-meta"><time datetime="2026-01-12">12 janvier 2026</time> &middot; Nora Valcourt</p>
 <p class="newsroom-excerpt">Comment corriger une note publiée pour que les lecteurs voient ce qui a changé, quand et pourquoi.</p>
 </div>
 </article>
@@ -264,9 +264,9 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 </section>
 
 <section class="faq" aria-labelledby="faq-heading">
-<h2 id="faq-heading" class="faq-title">Des questions ? Des réponses.</h2>
+<h2 id="faq-heading" class="faq-title">Recherche : questions et réponses</h2>
 <div class="faq-list">
-<details class="faq-item"><summary>Quel type de recherche est publié ici ?</summary><div class="faq-answer"><p>De courts rapports et des notes de recherche sur le logiciel, les normes et la rédaction technique. Toutes les publications de cet exemple sont fictives.</p></div></details>
+<details class="faq-item"><summary>Quelles recherches cette page présente-t-elle ?</summary><div class="faq-answer"><p>De courts rapports et des notes de recherche sur le logiciel, les normes et la rédaction technique. Toutes les publications de cet exemple sont fictives.</p></div></details>
 <details class="faq-item"><summary>Puis-je citer ces publications ?</summary><div class="faq-answer"><p>Oui. Citez l'autrice, l'année, le titre et l'adresse de la page. Les publications d'exemple remplacent les vôtres.</p></div></details>
 </div>
 </section>

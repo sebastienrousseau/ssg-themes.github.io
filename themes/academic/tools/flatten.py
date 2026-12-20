@@ -42,6 +42,7 @@ ASSETS = {
     "theme-init.js": "theme-init.js",
     "search.js": "search.js",
     "search.css": "search.css",
+    "hubs.css": "hubs.css",
     "sw.js": "sw.js",
     "skeletonic.min.css": "_skeletonic.min.css",
 }

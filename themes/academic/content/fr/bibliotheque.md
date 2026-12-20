@@ -5,7 +5,7 @@
 
 title: "Articles, recherche, études de cas | Academic"
 name: "Analyses"
-subtitle: "Articles, recherche, études de cas et conférences : tout ce qui est écrit, publié et présenté, au même endroit."
+subtitle: "Une seule bibliothèque pour tout ce que Nora écrit, publie et présente : articles, recherche, études de cas et conférences. Choisissez votre lecture."
 description: "Tout ce que Nora Valcourt a écrit, réuni dans une bibliothèque : articles, publications de recherche, études de cas et index des sujets."
 layout: "page"
 permalink: "https://example.com/fr/bibliotheque/"
@@ -129,7 +129,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -176,14 +176,14 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 
 <section class="newsroom insights-hub">
 <header class="newsroom-section-head"><p class="newsroom-kicker">ANALYSES</p><h2>Tout ce qui est écrit, publié et présenté.</h2></header>
-<p class="cat-lede">Les analyses rassemblent les écrits et les preuves de ce site au même endroit : articles datés, publications et notes de recherche, études de cas et conférences. Commencez par le type de lecture qu’il vous faut. Tous les contenus ici sont des exemples du thème Academic.</p>
+<p class="cat-lede">Les analyses réunissent les écrits et les preuves de ce site. Vous y trouverez des articles datés, des publications, des notes de recherche, des études de cas et des conférences. Tous ces contenus sont des exemples du thème Academic.</p>
 <div class="books-shelf">
 <article class="book book-no-cover">
 <div class="book-body">
-<p class="book-eyebrow">À LA UNE &middot ; RAPPORT D’EXEMPLE</p>
+<p class="book-eyebrow">À LA UNE &middot; RAPPORT D’EXEMPLE</p>
 <h2 class="book-title"><a href="/fr/recherche/index.html" title="Toute la recherche">Écrire ce que fait un système : documenter le comportement des logiciels de recherche</a></h2>
 <p class="book-meta">Un court rapport pour les ingénieurs en logiciels de recherche et leurs relecteurs.</p>
-<p class="book-meta book-meta-faint">Anglais &middot ; PDF &middot ; 24 pages &middot ; Fichier d’exemple</p>
+<p class="book-meta book-meta-faint">Anglais &middot; PDF &middot; 24 pages &middot; Fichier d’exemple</p>
 <p class="book-excerpt">Quoi écrire sur le comportement d’un outil, où le conserver et comment un relecteur confronte chaque affirmation au code.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/fr/recherche/index.html">Lire le résumé</a> <a class="pill ghost no-chev" href="/fr/publications/index.html">Toutes les publications</a></p>
 </div>
@@ -198,7 +198,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <header class="newsroom-section-head" id="browse"><p class="newsroom-kicker">PARCOURIR</p><h2>Deux entrées dans les archives.</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">
 <article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">CINQ THÈMES</span><h3><a href="/fr/sujets/index.html">Sujets</a></h3><p class="newsroom-excerpt">Écrire en public, méthodes de recherche, logiciels de recherche, normes et enseignement, chacun avec ses meilleurs points de départ.</p></div></article>
-<article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">UN VOCABULAIRE FIXE</span><h3><a href="/fr/etiquettes/index.html">Étiquettes</a></h3><p class="newsroom-excerpt">Le petit jeu d’étiquettes sous lequel chaque article est classé, pour qu’une étiquette ait toujours le même sens.</p></div></article>
+<article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">UN VOCABULAIRE FIXE</span><h3><a href="/fr/etiquettes/index.html">Étiquettes</a></h3><p class="newsroom-excerpt">Un petit jeu d’étiquettes fixe : chacune garde toujours le même sens.</p></div></article>
 </div>
 <header class="newsroom-section-head" id="newest"><p class="newsroom-kicker">LES PLUS RÉCENTS</p><h2>Dernières parutions.</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">

@@ -509,7 +509,7 @@ function fallbackCopy(text, done) {
  */
 (function readingProgress() {
     "use strict";
-    var main = document.querySelector("main.content");
+    var main = document.querySelector("main.content,main>.content");
     if (!main) return;
     var minHeight = window.innerHeight * 1.5;
     if (main.offsetHeight < minHeight) return;

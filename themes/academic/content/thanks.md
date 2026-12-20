@@ -5,7 +5,7 @@
 
 title: "Thank you: your message is on its way | Academic"
 name: 'Thank you from Nora Valcourt'
-subtitle: 'Thank you for getting in touch!'
+subtitle: 'Your message has arrived. Nora usually replies within a few working days.'
 description: "Shown after the contact form is sent: a reply usually follows within a few working days, with three places to read in the meantime."
 layout: "thank-you"
 permalink: "https://example.com/thanks/"
@@ -143,18 +143,18 @@ announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
 ---
 
-Thanks for getting in touch. Your message is in, and a reply usually arrives within a few working days, sooner when it says who you are and what you are trying to do. In the meantime, here are three good places to spend the next five minutes.
+Thanks for writing. A note that says who you are and what you need gets a faster reply. While you wait, here are three good places to spend five minutes.
 
 <section class="story-cta thanks-onward" aria-labelledby="thanks-onward" data-reveal>
   <header class="story-head">
     <p class="story-eyebrow">Where to next</p>
-    <h2 id="thanks-onward" class="story-title">Three doors. Pick the one closest to your question.</h2>
+    <h2 id="thanks-onward" class="story-title">Next steps: pick the one closest to your question.</h2>
   </header>
   <div class="story-grid">
     <a class="story-card" href="/articles/index.html">
       <span class="story-card-eyebrow">Writing</span>
       <h3 class="story-card-title">Read the latest article</h3>
-      <p class="story-card-body">Essays and notes on writing in public, research methods and the software behind them, newest first.</p>
+      <p class="story-card-body">Essays and notes on writing in public, research methods and research software. Newest first.</p>
       <span class="story-card-link">Browse the archive</span>
     </a>
     <a class="story-card" href="/case-studies/index.html">

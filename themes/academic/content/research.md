@@ -5,7 +5,7 @@
 
 title: "Research: papers and reports | Academic"
 name: "Research: papers and reports"
-subtitle: "Papers and reports, each with a short summary."
+subtitle: "Nora Valcourt's sample papers and research notes on documenting software and reading standards. Each entry gives its date, its format and a one-line summary, so you can choose what to read first."
 description: "Nora Valcourt's papers and reports on documenting software and standards, each with a short summary, plus answers on citing them."
 layout: "papers"
 crumb_label: "Research"
@@ -35,7 +35,7 @@ banner_alt: "Abstract sample photograph."
 banner_width: "1920"
 banner_height: "1187"
 collection_about: "Research papers and reports"
-faq_entities: "[\u007b\"@type\":\"Question\",\"name\":\"What kind of research is published here?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Short reports and research notes on software, standards and technical writing. Every paper in this sample is fictional.\"\u007d\u007d,\u007b\"@type\":\"Question\",\"name\":\"May I cite these papers?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Yes. Cite the author, the year, the title and the page address. The sample papers here are placeholders for your own.\"\u007d\u007d]"
+faq_entities: "[\u007b\"@type\":\"Question\",\"name\":\"What research does this page list?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Short reports and research notes on software, standards and technical writing. Every paper in this sample is fictional.\"\u007d\u007d,\u007b\"@type\":\"Question\",\"name\":\"May I cite these papers?\",\"acceptedAnswer\":\u007b\"@type\":\"Answer\",\"text\":\"Yes. Cite the author, the year, the title and the page address. The sample papers here are placeholders for your own.\"\u007d\u007d]"
 atom_link: "https://example.com/research/rss.xml"
 item_guid: "https://example.com/research/rss.xml"
 item_link: "https://example.com/research/rss.xml"
@@ -157,7 +157,7 @@ announce_url: '/toolkit-docs/index.html'
 <h2 class="book-title"><a href="/2026-05-11-notes-on-writing-in-public/index.html" title="Writing Down What a System Does">Writing Down What a System Does: Behavioural Documentation for Research Software</a></h2>
 <p class="book-meta"><time datetime="2026-03-02">March 2026</time> &middot; Sample publisher</p>
 <p class="book-meta book-meta-faint">English · PDF · 24 pages · Sample file</p>
-<p class="book-excerpt">A short report on documenting software behaviour so that someone else can verify it: what to write down, where to keep it and how a reviewer checks each claim against the code.</p>
+<p class="book-excerpt">A short report on documenting software so that someone else can check it. It covers what to write down, where to keep it and how a reviewer tests each claim against the code.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/2026-05-11-notes-on-writing-in-public/index.html">Read the summary</a> <a class="pill ghost no-chev" href="/papers/index.html">All papers</a></p>
 </div>
 </article>
@@ -167,13 +167,13 @@ announce_url: '/toolkit-docs/index.html'
 <h2 class="book-title"><a href="/topics/index.html#standards" title="Reading a Standard Without Getting Lost">Reading a Standard Without Getting Lost: A Checklist Method</a></h2>
 <p class="book-meta"><time datetime="2026-01-19">January 2026</time> &middot; Self-published</p>
 <p class="book-meta book-meta-faint">English · HTML · 12 minutes · Free to read</p>
-<p class="book-excerpt">A research note on turning a specification into a checklist a team can test against, with one passing and one failing example for every requirement.</p>
+<p class="book-excerpt">A research note that turns a specification into a checklist a team can test. Every requirement gets one passing and one failing example.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/topics/index.html#standards">Read the note</a> <a class="pill ghost no-chev" href="/case-studies/index.html">See it applied</a></p>
 </div>
 </article>
 </div>
 
-<header class="newsroom-section-head"><p class="newsroom-kicker">RESEARCH NOTES</p><h2>Recent research and analysis</h2></header>
+<header class="newsroom-section-head"><p class="newsroom-kicker">RESEARCH NOTES</p><h2>Research notes, newest first</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">
 <article class="newsroom-card">
 <a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" tabindex="-1" aria-label="Notes on writing in public"><img alt="" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
@@ -199,7 +199,7 @@ announce_url: '/toolkit-docs/index.html'
 <span class="newsroom-eyebrow">RESEARCH NOTE · SOFTWARE</span>
 <h3><a href="/topics/index.html#software">A reference built from the code</a></h3>
 <p class="newsroom-meta"><time datetime="2026-03-16">16 March 2026</time> &middot; Nora Valcourt</p>
-<p class="newsroom-excerpt">Generating reference pages from source comments, and the three pages that still have to be written by hand.</p>
+<p class="newsroom-excerpt">How to build reference pages from code comments, and the three pages you still write by hand.</p>
 </div>
 </article>
 <article class="newsroom-card">
@@ -233,9 +233,9 @@ announce_url: '/toolkit-docs/index.html'
 </section>
 
 <section class="faq" aria-labelledby="faq-heading">
-<h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
+<h2 id="faq-heading" class="faq-title">Research questions and answers</h2>
 <div class="faq-list">
-<details class="faq-item"><summary>What kind of research is published here?</summary><div class="faq-answer"><p>Short reports and research notes on software, standards and technical writing. Every paper in this sample is fictional.</p></div></details>
+<details class="faq-item"><summary>What research does this page list?</summary><div class="faq-answer"><p>Short reports and research notes on software, standards and technical writing. Every paper in this sample is fictional.</p></div></details>
 <details class="faq-item"><summary>May I cite these papers?</summary><div class="faq-answer"><p>Yes. Cite the author, the year, the title and the page address. The sample papers here are placeholders for your own.</p></div></details>
 </div>
 </section>
