@@ -1,8 +1,8 @@
 ---
-name: "Corvane"
-short_name: "Corvane"
-title: "Features: build, check and release | Corvane"
-description: "What Corvane does at each step: incremental builds, checks that stop a CI job, signed release packages, plugins, platforms and its limits."
+name: "Tamberly"
+short_name: "Tamberly"
+title: "Features: build, check and release | Tamberly"
+description: "What Tamberly does at each step: incremental builds, checks that stop a CI job, signed release packages, plugins, platforms and its limits."
 keywords: "features, incremental build, checks, signed releases, plugins"
 author: "SSG Theme Suite"
 date: "2026-10-26"
@@ -12,23 +12,23 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Features"
-headline: "What Corvane does, and where it stops"
-lead: "Three jobs in the order you run them, then the ways to extend Corvane and the things it leaves to other tools."
+headline: "What Tamberly does, and where it stops"
+lead: "Three jobs in the order you run them, then the ways to extend Tamberly and the things it leaves to other tools."
 nav_features: "true"
 crumb_label: "Features"
-brand_mark: "C"
-brand_name: "Corvane"
+brand_mark: "T"
+brand_name: "Tamberly"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
 nav_install_label: "Install v2.1.0"
-nav_install_href: "getting-started/#install-corvane"
-nav_repo_label: "Corvane on GitHub"
+nav_install_href: "getting-started/#install-tamberly"
+nav_repo_label: "Tamberly on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Corvane"
+app_name: "Tamberly"
 app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
@@ -38,45 +38,45 @@ repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
 package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The Corvane maintainers"
+author_name: "The Tamberly maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
 licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The Corvane maintainers"
-licence_note: "Corvane is a fictional sample project, free and open source under the MIT licence."
+copyright_holder: "The Tamberly maintainers"
+licence_note: "Tamberly is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Build
 
-**`corvane build` rebuilds only the files a change affects.** It keeps a
+**`tamberly build` rebuilds only the files a change affects.** It keeps a
 record of what each output came from, so a one-line edit rebuilds one
 page rather than the project. When it finishes it prints a summary of
 every file it wrote.
 
 ```bash
-corvane build
+tamberly build
 ```
 
 ## Check
 
-**`corvane check` runs every check and writes nothing.** It reports each
+**`tamberly check` runs every check and writes nothing.** It reports each
 problem with its file and line number and exits non-zero when a finding
 reaches the level set in `fail_on`, so it can stop a CI job.
 
-- **Configuration:** unknown keys and wrong types in `corvane.toml`.
+- **Configuration:** unknown keys and wrong types in `tamberly.toml`.
 - **Links:** every internal link resolves to a built file.
 - **Images:** every image has a text alternative.
 
 ```bash
-corvane check --json
+tamberly check --json
 ```
 
 ## Release
 
-**`corvane release` packages the build for each platform** and writes a
+**`tamberly release` packages the build for each platform** and writes a
 `.sha256` sum and an OpenPGP `.asc` signature beside every package. The
 [verification guide](/security/#check-a-download) shows how a user checks
 them.
@@ -84,7 +84,7 @@ them.
 ## Extend with plugins
 
 **A plugin adds a step to the build.** Plugins run in the order
-`corvane.toml` lists them, and a failing plugin stops the build with its
+`tamberly.toml` lists them, and a failing plugin stops the build with its
 own message.
 
 ## Platforms
@@ -92,7 +92,7 @@ own message.
 **One self-contained binary for Linux, macOS and Windows**, on x86_64 and
 arm64. Nothing else needs installing first.
 
-## What Corvane does not do
+## What Tamberly does not do
 
 - It does not deploy. Upload the release packages with the tool you
   already use.

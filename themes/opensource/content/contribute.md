@@ -1,8 +1,8 @@
 ---
-name: "Corvane"
-short_name: "Corvane"
-title: "Community: contribute to or sponsor Corvane | Corvane"
-description: "How to help Corvane: report a bug, pick a good first issue, send a pull request, follow the code of conduct, or sponsor the maintainers."
+name: "Tamberly"
+short_name: "Tamberly"
+title: "Community: contribute to or sponsor Tamberly | Tamberly"
+description: "How to help Tamberly: report a bug, pick a good first issue, send a pull request, follow the code of conduct, or sponsor the maintainers."
 keywords: "contributing, good first issue, code of conduct, sponsor"
 author: "SSG Theme Suite"
 date: "2026-10-26"
@@ -12,23 +12,23 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Community"
-headline: "Help build Corvane"
+headline: "Help build Tamberly"
 lead: "Bug reports, documentation fixes, code and sponsorship all move the project forward."
 nav_community: "true"
 crumb_label: "Community"
-brand_mark: "C"
-brand_name: "Corvane"
+brand_mark: "T"
+brand_name: "Tamberly"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
 nav_install_label: "Install v2.1.0"
-nav_install_href: "getting-started/#install-corvane"
-nav_repo_label: "Corvane on GitHub"
+nav_install_href: "getting-started/#install-tamberly"
+nav_repo_label: "Tamberly on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Corvane"
+app_name: "Tamberly"
 app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
@@ -38,22 +38,22 @@ repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
 package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The Corvane maintainers"
+author_name: "The Tamberly maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
 licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The Corvane maintainers"
-licence_note: "Corvane is a fictional sample project, free and open source under the MIT licence."
+copyright_holder: "The Tamberly maintainers"
+licence_note: "Tamberly is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Report a bug or ask for a feature
 
 Open an issue in the [tracker](https://example.com/opensource/source/issues/)
 with the steps to reproduce, what you expected, what happened and the
-output of `corvane --version`. Report security problems privately instead,
+output of `tamberly --version`. Report security problems privately instead,
 as the [security page](/security/#report-a-vulnerability) explains.
 
 ## Good first issues
@@ -64,14 +64,14 @@ maintainer ready to help. Comment on one to claim it.
 ## Send a change
 
 ```bash
-git clone https://example.com/opensource/source.git corvane
-cd corvane
+git clone https://example.com/opensource/source.git tamberly
+cd tamberly
 cargo test
 ```
 
 Create a branch, make the change with its tests, run `cargo test` and open
 a pull request. A maintainer reviews every pull request, and CI runs
-`corvane check` on the project's own documentation.
+`tamberly check` on the project's own documentation.
 
 ## Code of conduct
 
