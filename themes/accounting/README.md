@@ -1,10 +1,12 @@
 # Accounting
 
-A product-site theme for a bank-statement parser library, on the PRISM
-design: a mega-menu top bar with a Developers panel, a product home page
-(hero with an install command, a terminal window of CLI commands,
-capability tiles, the package suite and an about briefing), long-form
-content pages and a 404, on light and dark tokens gated at WCAG AAA.
+A website theme for a small accountancy practice, on the PRISM design: a
+top bar with a Services panel, a home page (hero, a sample filing diary,
+six service tiles, three onboarding steps, an about briefing and an FAQ),
+service pages with their own FAQ and call to action, a services hub,
+pricing, contact, accessibility, privacy and a 404, on light and dark
+tokens gated at WCAG AAA. Type is the Skeletonic system stack, so no font
+is downloaded.
 
 - **Demo:** <https://themes.static-site-generator.com/accounting/>
 - **Licence:** MIT, sample content included
@@ -16,19 +18,19 @@ content pages and a 404, on light and dark tokens gated at WCAG AAA.
 
 | File | Role |
 | --- | --- |
-| `_layouts/base.html` | The shell: head, CSP, JSON-LD (`WebSite`, publisher, `SoftwareApplication`, `WebPage`), `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Top bar with the Developers panel; footer with link columns, the mode and motion controls and the copyright line |
-| `_layouts/index.html` | The product home page |
-| `_layouts/page.html` | A content page with a review date and a "Save page" bookmark button |
+| `_layouts/base.html` | The shell: head, CSP, JSON-LD (`WebSite`, the practice as `AccountingService`, `WebPage`), `{{> header}}`, main region, `{{> footer}}`, scripts |
+| `_layouts/header.html`, `footer.html` | Top bar with the Services panel; footer with link columns, the mode and motion controls and the copyright line |
+| `_layouts/index.html` | The practice home page, with `FAQPage` JSON-LD when it has questions |
+| `_layouts/page.html` | A content page with a review date, a "Save page" button, an optional FAQ and call to action, and `BreadcrumbList`, `Service` and `FAQPage` JSON-LD where the page sets their keys |
 | `_layouts/404.html` | The not-found page |
-| `_layouts/styles.css`, `main.js`, `theme-init.js` | The PRISM design's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
-| `_layouts/accounting-prism.css`, `accounting-prism.js` | The product-site components layered on the PRISM design (copy buttons, tables, bookmarks) |
+| `_layouts/styles.css`, `main.js`, `theme-init.js` | The PRISM design's stylesheet and scripts |
+| `_layouts/accounting-prism.css`, `accounting-prism.js` | The practice-site components layered on the PRISM design (filing diary, service tiles, contact list, tables, bookmarks) |
 
-`content/` holds English sample pages for a fictional library ("Your
-library", CLI `yourlib`). `assets/_root/` holds the files the layouts load
-from the site root: the Inter and JetBrains Mono subsets (SIL Open Font
-License 1.1) and a sample `security.txt`. The only image, the social card,
-loads from cloudcdn.pro, which the CSP allows for `img-src`.
+`content/` holds English sample pages for a fictional practice named
+Accounting. Its address, telephone number (an Ofcom drama number),
+prices and dates are sample data. The only image, the social card, loads
+from cloudcdn.pro, which the CSP allows for `img-src`. Icons are beonux
+glyphs, inlined.
 
 ## Branding a site
 
@@ -38,32 +40,39 @@ every page:
 
 | Key | Used for |
 | --- | --- |
-| `brand_name` | Header wordmark, feed titles, JSON-LD names, suite labels |
+| `brand_name` | Header wordmark, feed titles, JSON-LD names |
 | `site_origin` | JSON-LD `@id` and `url` prefix, without a trailing slash |
 | `social_image`, `social_image_alt` | `og:image`, `twitter:image` and their alt text |
-| `icon_url`, `touch_icon_url` | Optional SVG favicon and Apple touch icon; omitted when unset |
-| `publisher_type`, `publisher_name`, `publisher_url` | The JSON-LD publisher (`Person` or `Organization`) |
-| `app_id`, `app_description`, `app_language`, `app_license` | The `SoftwareApplication` node; `app_license` is raw JSON (a URL string or an array) |
-| `repo_url`, `repo_label`, `package_url`, `package_label` | Source and package links in the footer, JSON-LD and home page |
+| `icon_url`, `touch_icon_url` | Optional SVG favicon and Apple touch icon; the theme mark is the default |
+| `business_type` | The JSON-LD type of the practice, such as `AccountingService` |
+| `business_description`, `business_email`, `business_phone`, `business_street`, `business_locality`, `business_country`, `business_area`, `business_hours`, `price_range` | The practice's JSON-LD node |
 | `footer_status`, `copyright_year`, `copyright_url`, `copyright_holder`, `licence_note` | The footer status and copyright lines |
 | `bookmark_key` | The `localStorage` key of the "Save page" button (pages using `page`) |
 
-The home page (`layout: index`) also sets its copy: `hero_eyebrow`,
-`hero_title`, `hero_title_muted`, `hero_lead`, `install_command`,
-`spec_line`; `dev_eyebrow`, `dev_title`, `dev_title_muted`, `dev_lead`;
-`cmd1_name`, `cmd1_label`, `cmd1` (and `cmd2_*`, `cmd3_*`); `cap_eyebrow`,
-`cap_title`, `cap1_eyebrow`, `cap1_title`, `cap1_body` (to `cap6_*`);
-`suite_title`, `suite_title_muted`, `suite_lead`, `suite1_eyebrow`,
-`suite1_name`, `suite1_body`, `suite1_url`, `suite1_link` (to `suite3_*`)
-and `suite_cta`. Keys rendered raw (`hero_lead`, `dev_lead`, `cmd1` to
-`cmd3`, `cap1_body` to `cap6_body`, `suite_lead`) may hold inline HTML.
-`content/index.md` sets every key and is the reference.
+A content page (`layout: page`) may also set `service_name` and
+`service_type` (a `Service` node), `faq_title` with `faq_q1`/`faq_a1` to
+`faq_q5`/`faq_a5` (the question list and its `FAQPage` node; answers are
+plain text), and `cta_title` with `cta_body` (the closing call to action;
+`cta_url` and `cta_link` replace its default link to `/pricing/`).
+
+The home page (`layout: index`) sets its copy: `hero_eyebrow`,
+`hero_title`, `hero_title_muted`, `hero_lead`, `cta_label`, `hero_link`,
+`spec_line`; `diary_eyebrow`, `diary_title`, `diary_title_muted`,
+`diary_lead`, `diary_link`, `diary_caption` and `diary1_date`,
+`diary1_when`, `diary1_what`, `diary1_note` (to `diary4_*`);
+`svc_eyebrow`, `svc_title`, `svc1_eyebrow`, `svc1_title`, `svc1_body`,
+`svc1_url`, `svc1_link` (to `svc6_*`) and `svc_cta`; `steps_eyebrow`,
+`steps_title`, `steps_title_muted`, `steps_lead`, `step1_eyebrow`,
+`step1_title`, `step1_body` (to `step3_*`) and `steps_cta`;
+`about_link`; and the FAQ keys. `content/index.md` sets every key and is
+the reference.
 
 ## Known limits
 
 - **Root-only.** Links and assets are root-absolute. The gallery build
   re-bases them onto the theme's sub-path (`scripts/rebase_links.py`).
 - **English only.**
-- **Fixed navigation.** The header and footer link to `/features/`,
-  `/getting-started/`, `/camt-053/`, `/documentation/`, `/ecosystem/`,
-  `/security/`, `/accessibility/` and `/privacy/`; a site keeps those pages.
+- **Fixed navigation.** The header and footer link to `/services/`,
+  `/bookkeeping/`, `/year-end-accounts/`, `/tax-returns/`, `/payroll/`,
+  `/advisory/`, `/pricing/`, `/contact/`, `/accessibility/` and
+  `/privacy/`; a site keeps those pages.

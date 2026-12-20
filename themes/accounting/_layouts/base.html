@@ -1,8 +1,8 @@
 <!DOCTYPE html>
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 <!-- The shared PRISM shell. `no-js` is removed before first paint. The
-     site name, origin, images, publisher and software facts come from the
-     page front matter (see README.md). -->
+     practice name, origin, images and business facts come from the page
+     front matter (see README.md). -->
 <html lang="{{language}}" class="no-js">
   <head>
     <meta charset="utf-8" />
@@ -56,26 +56,26 @@
             "name": "{{brand_name}}",
             "description": "{{description}}",
             "inLanguage": "{{language}}",
-            "publisher": { "@id": "{{site_origin}}/#author" }
+            "publisher": { "@id": "{{site_origin}}/#business" }
           },
           {
-            "@type": "{{publisher_type}}",
-            "@id": "{{site_origin}}/#author",
-            "name": "{{publisher_name}}",
-            "url": "{{publisher_url}}"
-          },
-          {
-            "@type": "SoftwareApplication",
-            "@id": "{{site_origin}}/#{{app_id}}",
+            "@type": "{{business_type}}",
+            "@id": "{{site_origin}}/#business",
             "name": "{{brand_name}}",
-            "description": "{{app_description}}",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "Linux, macOS, Windows",
-            "programmingLanguage": "{{app_language}}",
-            "license": {{!app_license}},
-            "codeRepository": "{{repo_url}}",
-            "downloadUrl": "{{package_url}}",
-            "author": { "@id": "{{site_origin}}/#author" }
+            "description": "{{business_description}}",
+            "url": "{{site_origin}}/",
+            "email": "{{business_email}}",
+            "telephone": "{{business_phone}}",
+            "priceRange": "{{price_range}}",
+            "openingHours": "{{business_hours}}",
+            "image": "{{social_image}}",
+            "areaServed": { "@type": "Country", "name": "{{business_area}}" },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "{{business_street}}",
+              "addressLocality": "{{business_locality}}",
+              "addressCountry": "{{business_country}}"
+            }
           },
           {
             "@type": "WebPage",
@@ -93,9 +93,8 @@
 
     <!-- PRISM, followed only by the theme component extensions. Both
          stylesheets and the PRISM scripts live in _layouts/, so ssg
-         fingerprints them and adds integrity hashes. The latin subset of
-         the interface face is preloaded; latin-ext is fetched on demand. -->
-    <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+         fingerprints them and adds integrity hashes. Type is the system
+         stack, so no font is fetched. -->
     <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
     <link rel="stylesheet" href="{{site_path}}styles.css" />
     <link rel="stylesheet" href="{{site_path}}accounting-prism.css" />
