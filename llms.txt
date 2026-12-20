@@ -11,28 +11,28 @@
 A selection; the gallery at https://themes.static-site-generator.com/ lists
 every theme.
 
-- [Atlas](https://themes.static-site-generator.com/atlas/): editorial and knowledge-hub theme. Serif reading column at a 72-character measure, forest-green accent, eight layouts.
-- [Cadence](https://themes.static-site-generator.com/cadence/): performance-cycling theme. Dark cinematic stage, rider abstraction and evidence-led specifications.
-- [Control Centre](https://themes.static-site-generator.com/control-centre/): operations and security dashboard theme. Sidebar app shell, a status ring joined by flows to the systems either side, KPI tiles, severity pills and evidence tables, English and French.
-- [Covenant](https://themes.static-site-generator.com/covenant/): private-capital theme. Black, ivory and red geometry with rigorous portfolio narratives.
-- [Hearth](https://themes.static-site-generator.com/hearth/): furniture-catalogue theme. Airy product staging, warm materials and practical ownership content.
-- [Kairo](https://themes.static-site-generator.com/kairo/): creative-direction portfolio. Cinematic type, energetic orange geometry and substantial case studies.
-- [Kinetic](https://themes.static-site-generator.com/kinetic/): multi-product SaaS and launch theme. Violet-to-cyan decoration, tabbed tour, five layouts.
-- [Lucid](https://themes.static-site-generator.com/lucid/): documentation theme in the U.S. Web Design System documentation-page pattern. Side navigation, in-page contents, English and French.
-- [Prism](https://themes.static-site-generator.com/prism/): financial-infrastructure marketing theme. Navy masthead with a disclosure mega-menu, sloped hero with product mock-ups, four semantic tints, four layouts.
-- [Relay](https://themes.static-site-generator.com/relay/): MCP server and connector theme for protocol and server verification tools. Evidence tables, severity ledgers and a readout hero.
-- [Passphrase](https://themes.static-site-generator.com/passphrase/): password-generator app theme. Entropy estimators, offline Diceware tables and interactive configuration consoles.
-- [Stablo](https://themes.static-site-generator.com/stablo/): editorial blog theme. Centred wordmark, large featured cards, category labels and bylines, English and French.
-- [Steward](https://themes.static-site-generator.com/steward/): institutional-finance theme. Editorial serif type, ledger grid and trust-led service narratives.
-- [Voxt](https://themes.static-site-generator.com/voxt/): developer tools and AI environment showcase theme. Terminal IDE dock preview, feature grids, strict CSP.
-- [Profile](https://themes.static-site-generator.com/profile/): personal profile theme. Twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD graphs.
+- [Research](https://themes.static-site-generator.com/research/): editorial and knowledge-hub theme. Serif reading column at a 72-character measure, forest-green accent, eight layouts.
+- [Product](https://themes.static-site-generator.com/product/): performance-cycling theme. Dark cinematic stage, rider abstraction and evidence-led specifications.
+- [Dashboard](https://themes.static-site-generator.com/dashboard/): operations and security dashboard theme. Sidebar app shell, a status ring joined by flows to the systems either side, KPI tiles, severity pills and evidence tables, English and French.
+- [Investment](https://themes.static-site-generator.com/investment/): private-capital theme. Black, ivory and red geometry with rigorous portfolio narratives.
+- [Ecommerce](https://themes.static-site-generator.com/ecommerce/): furniture-catalogue theme. Airy product staging, warm materials and practical ownership content.
+- [Portfolio](https://themes.static-site-generator.com/portfolio/): creative-direction portfolio. Cinematic type, energetic orange geometry and substantial case studies.
+- [SaaS](https://themes.static-site-generator.com/saas/): multi-product SaaS and launch theme. Violet-to-cyan decoration, tabbed tour, five layouts.
+- [Docs](https://themes.static-site-generator.com/docs/): documentation theme in the U.S. Web Design System documentation-page pattern. Side navigation, in-page contents, English and French.
+- [Fintech](https://themes.static-site-generator.com/fintech/): financial-infrastructure marketing theme. Navy masthead with a disclosure mega-menu, sloped hero with product mock-ups, four semantic tints, four layouts.
+- [App](https://themes.static-site-generator.com/app/): MCP server and connector theme for protocol and server verification tools. Evidence tables, severity ledgers and a readout hero.
+- [Generator](https://themes.static-site-generator.com/generator/): password-generator app theme. Entropy estimators, offline Diceware tables and interactive configuration consoles.
+- [Blog](https://themes.static-site-generator.com/blog/): editorial blog theme. Centred wordmark, large featured cards, category labels and bylines, English and French.
+- [Advisor](https://themes.static-site-generator.com/advisor/): institutional-finance theme. Editorial serif type, ledger grid and trust-led service narratives.
+- [IDE](https://themes.static-site-generator.com/ide/): developer tools and AI environment showcase theme. Terminal IDE dock preview, feature grids, strict CSP.
+- [Academic](https://themes.static-site-generator.com/academic/): personal profile theme. Twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD graphs.
 
 ## Verified properties
 
 - Colour tokens clear WCAG 1.4.6 AAA contrast (7:1 for text, 3:1 for borders and focus rings) in both light and dark, checked by `scripts/contrast.py` on every commit.
 - Rendered contrast, 44px target size, heading order, reflow at 320px and focus visibility are measured in a browser by `tests/aaa/` and `tests/responsive/` over every built page.
 - Zero third-party requests on every page: no CDN, webfont host, analytics or tag manager.
-- Every gallery theme page under 20 KB gzipped including CSS and JS, gated by `scripts/pageweight.py`. A site-tier theme (Profile, for one) is held to the budget its `theme.toml` declares instead.
+- Every gallery theme page under 20 KB gzipped including CSS and JS, gated by `scripts/pageweight.py`. A site-tier theme (Academic, for one) is held to the budget its `theme.toml` declares instead.
 
 ## Not claimed
 

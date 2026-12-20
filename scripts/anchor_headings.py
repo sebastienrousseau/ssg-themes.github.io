@@ -8,7 +8,7 @@ front matter declares an "On this page" list produces a table of contents
 whose every entry points at an id that was never emitted.
 
 Measured on this repository when the check was written: 19 distinct dangling
-fragments, 17 in lucid and 2 in voxt. Every in-page link the two themes
+fragments, 17 in docs and 2 in ide. Every in-page link the two themes
 offered was inert, in both languages, on every page.
 
 Nothing catches that on its own: linkinator resolves `/page/#thing` by

@@ -1,0 +1,20 @@
+{
+  "name": "library",
+  "title": "Library",
+  "display_name": "Library",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "JavaScript library product theme: a product home page and documentation-style content pages behind a sticky top bar, English and French.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/library/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "JavaScript library product site",
+  "catalogue_description": "Theme for a JavaScript library: a product home page with install snippets, an API reference and guides, in English and French."
+}

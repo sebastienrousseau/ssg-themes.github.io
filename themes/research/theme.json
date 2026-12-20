@@ -1,0 +1,17 @@
+{
+  "name": "research",
+  "title": "Research",
+  "category": "Publication",
+  "version": "0.0.1",
+  "description": "Editorial and knowledge-hub theme: serif reading column, citation-friendly structure, AAA-gated tokens.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/research/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Research and essay publication",
+  "catalogue_description": "Essay and research theme: a serif reading column, citation-friendly articles, tag pages and room for long-form research notes."
+}

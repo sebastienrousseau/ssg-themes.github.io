@@ -1,0 +1,20 @@
+{
+  "name": "security",
+  "title": "Security",
+  "display_name": "Security",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "A product site for a passwordless security tool: a fixed top bar, a hero with the mark and the brand word, bento feature cards, linked deep-dive cards, an FAQ, a download call to action, a guide page and a 404, with one bright accent on AAA-gated light and dark tokens. Every name, logo and link comes from front matter.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/security/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Command approval tool website",
+  "catalogue_description": "Product theme for a passwordless security tool: a hero with the mark, bento feature cards, deep-dive articles, an FAQ and a download call to action."
+}

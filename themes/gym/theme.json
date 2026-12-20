@@ -1,0 +1,20 @@
+{
+  "name": "gym",
+  "title": "Gym",
+  "display_name": "Gym",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "A site theme for a sports or fitness training club: a split hero with a photograph, a credentials strip, programme cards, a four-phase training plan, coach profiles, questions and a closing call to action, then content and enquiry pages. AAA colour in light and dark, with a Display P3 accent.",
+  "author": "SSG Themes",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/gym/",
+  "min_ssg_version": "0.0.77",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Boxing and fitness gym",
+  "catalogue_description": "Theme for a sports or fitness club: a split photo hero, programme cards, a four-phase training plan, coach profiles and an enquiry page."
+}
