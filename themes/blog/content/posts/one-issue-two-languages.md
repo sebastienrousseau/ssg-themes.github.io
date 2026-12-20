@@ -107,11 +107,11 @@ r2_iso: "2026-08-12"
 r2_excerpt: "Use image selection, captions and cropping to tell an editorial story in print or on a narrow screen."
 ---
 
-Give the two editions a shared outline before commissioning the articles. Decide which interviews will be translated, which will be written twice, and where readers should be able to switch languages. Reserve space for longer captions and headings before the first layout proof, because a translation rarely fits the space its original was given.
+Give the two editions a shared outline before commissioning the articles. Decide which interviews to translate, which to write twice, and where readers can switch languages. Leave room for longer captions and headings before the first layout proof. A translation rarely fits the space its original had.
 
 ## Agree the outline first
 
-A bilingual issue is two editions that share a structure, not one edition and its copy. Write the running order once, with a line for each story that says who writes it, who translates it and which language it starts in. Both editors sign off the outline before anyone is commissioned.
+A bilingual issue is two editions that share a structure, not one edition and its copy. Write the running order once, with a line for each story that says who writes it, who translates it and which language it starts in. Both editors sign off the outline before anyone gets a commission.
 
 > Two editions that share a structure, not one edition and its copy.
 
@@ -143,4 +143,6 @@ The generator then links the pair for readers and declares it to search engines 
 
 ## Review each edition as a reader
 
-Before publishing, read each edition from its own cover. Check that the index, stories and captions are complete in that language, that the language links work from a story as well as from the cover, and that both editions show the same publication date. A missing caption is easy to overlook when you compare the two side by side, and obvious when you read one alone.
+Before publishing, read each edition from its own cover. Check that the index, stories and captions are complete in that language. Make sure the language links work from a story as well as from the cover. Both editions should show the same publication date.
+
+A missing caption is easy to overlook when you compare the two side by side, and obvious when you read one alone.

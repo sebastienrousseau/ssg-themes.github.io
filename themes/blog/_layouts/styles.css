@@ -275,7 +275,7 @@ a:hover { color: var(--accent-hover); }
 .story-link:focus-visible::after { outline: 3px solid var(--focus); outline-offset: 4px; }
 
 .byline { display: flex; align-items: center; gap: 0.75rem; margin-top: 1.25rem; }
-.byline-text { display: flex; flex-direction: column; align-items: flex-start; margin: 0; line-height: 1.35; }
+.byline-text { display: flex; flex-direction: column; align-items: flex-start; margin: 0; line-height: 1.5; }
 .byline-name {
   position: relative;
   z-index: 1;
@@ -664,7 +664,7 @@ a:hover { color: var(--accent-hover); }
 .story-list h3 { font-size: 1.5rem; }
 .story-list :is(h2, h3) a { display: inline-block; min-height: 44px; padding-block: 0.2rem; color: var(--ink); text-decoration: none; }
 .story-list :is(h2, h3) a:hover { color: var(--accent-hover); text-decoration: underline; }
-.story-list :is(h2, h3) + p { margin-top: 0.4rem; font-size: 0.9375rem; color: var(--ink-muted); }
+.story-list :is(h2, h3) + p { margin-top: 0.4rem; font-size: 1rem; color: var(--ink-muted); }
 .story-list p + p { margin-top: 0.6rem; }
 .story-list p a { display: inline-flex; align-items: center; min-height: 44px; }
 .story-list h2:not(:has(a)) {

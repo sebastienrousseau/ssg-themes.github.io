@@ -67,7 +67,7 @@ description: "Meet the two fictional contributors to the Blog sample magazine an
 keywords: "magazine authors, contributors, bylines"
 eyebrow: "Authors"
 headline: "The people who write the magazine"
-lead: "Two contributors, both invented for this demo. Replace them with your own bylines and biographies."
+lead: "Meet the two writers behind Blog. Both are made up for this demo, so swap in your own names and bios."
 layout: "list"
 list_type: "CollectionPage"
 ---
@@ -76,10 +76,10 @@ list_type: "CollectionPage"
 
 Writer, publishing and photography
 
-Nora writes about the practical side of making a small magazine: print runs, budgets, and the photographs that carry a feature. She is a fictional contributor, written for this demo.
+Nora writes about the hands-on side of a small magazine: print runs, costs and the photos that carry a story. She is a made-up writer for this demo.
 
 ## [Inès Moreau](/blog/authors/ines-moreau/)
 
 Editor, bilingual issues
 
-Inès edits the magazine’s bilingual issues, from the shared outline to the last caption check in both languages. She is a fictional contributor, written for this demo.
+Inès edits the issues that come out in two languages, from the shared plan to the last caption check. She is a made-up writer for this demo.

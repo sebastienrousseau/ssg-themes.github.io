@@ -123,13 +123,13 @@ Commencez par les exemplaires qui quittent l’atelier, que quelqu’un les ach�
 - les exemplaires des épreuves de l’imprimeur et ceux de vos propres archives ;
 - les exemplaires de présentation pour les librairies et les bibliothèques que vous comptez démarcher.
 
-Ajoutez ensuite les précommandes. Gardez les inscriptions à la lettre d’information dans une colonne à part. Une inscription traduit un intérêt, pas une commande, et la compter comme telle mène tout droit à des cartons d’anciens numéros entassés au fond d’une cave.
+Ajoutez ensuite les précommandes. Gardez les inscriptions à la lettre d’information dans une colonne à part. Une inscription traduit un intérêt, pas une commande. La compter comme une vente mène tout droit à des cartons d’anciens numéros au fond d’une cave.
 
 > Une inscription traduit un intérêt, pas une commande.
 
 ## Demander aux libraires ce qu’ils peuvent vraiment prendre
 
-Les librairies indépendantes sont généreuses en enthousiasme et prudentes avec leurs rayonnages. Demandez à chacune un nombre précis, et si les exemplaires sont achetés ferme ou pris en dépôt. Un exemplaire en dépôt peut revenir des mois plus tard : considérez-le comme un stock qui vous appartient tant que la librairie ne l’a pas payé.
+Les librairies indépendantes sont généreuses en enthousiasme et prudentes avec leurs rayonnages. Demandez à chacune un nombre précis, et si elle achète ferme ou prend en dépôt. Un exemplaire en dépôt peut revenir des mois plus tard : considérez-le comme un stock qui vous appartient tant que la librairie ne l’a pas payé.
 
 ## Chiffrer le numéro entier, pas l’exemplaire
 

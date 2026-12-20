@@ -77,17 +77,19 @@ label_made_with: "Fait avec Static Site Generator"
 Les contributeurs remettent leurs articles en Markdown, précédés de quelques
 lignes d’en-tête : titre, rubrique, auteur, date.
 [Static Site Generator](https://static-site-generator.com/) lit tout le numéro et l’imprime en HTML
-achevé, avec les flux RSS et Atom du pied de page et l’édition française de
-chaque page. Rien n’est assemblé à l’arrivée du lecteur : la page qu’il
-ouvre est celle que nous avons imprimée. Le code du générateur est public
+achevé. Il produit aussi les flux RSS et Atom du pied de page et l’édition
+française de chaque page.
+
+Rien ne s’assemble à l’arrivée du lecteur : la
+page qu’il ouvre est celle que nous avons imprimée. Le code du générateur est public
 dans le [projet Static Site Generator sur GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 ## La composition
 
 La longue justification en romain, la grille des articles et l’encadré de
 sommaire partent de [Skeletonic](https://skeletonic.com/), un cadre CSS compact. Blog y
-ajoute sa palette et son échelle typographique, et la construction vérifie
-chaque couple de couleurs au niveau WCAG AAA pour que les dossiers restent
+ajoute sa palette et son échelle typographique. La construction vérifie
+chaque couple de couleurs au niveau WCAG AAA, pour que les dossiers restent
 lisibles en mode clair comme en mode sombre.
 
 ## Ce que les lecteurs n’ont pas
