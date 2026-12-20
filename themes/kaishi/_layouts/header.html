@@ -14,7 +14,7 @@
         aria-expanded="false"
         aria-controls="navMenu"
       >
-        <span class="visually-hidden">Menu</span>
+        <span class="visually-hidden">{{ui_menu}}</span>
         <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
           <line x1="3" y1="6" x2="21" y2="6" />
           <line x1="3" y1="12" x2="21" y2="12" />
@@ -31,10 +31,10 @@
           <a class="nav-link" href="{{locale_path}}{{slug_features}}/" {{#if nav_features}}aria-current="page"{{/if}}>{{ui_features}}</a>
         </li>
         <li>
-          <a class="nav-link" href="{{locale_path}}{{slug_about}}/" {{#if nav_about}}aria-current="page"{{/if}}>About</a>
+          <a class="nav-link" href="{{locale_path}}{{slug_about}}/" {{#if nav_about}}aria-current="page"{{/if}}>{{ui_about}}</a>
         </li>
         <li>
-          <a class="nav-link" href="{{locale_path}}{{slug_contact}}/" {{#if nav_contact}}aria-current="page"{{/if}}>Contact</a>
+          <a class="nav-link" href="{{locale_path}}{{slug_contact}}/" {{#if nav_contact}}aria-current="page"{{/if}}>{{ui_contact}}</a>
         </li>
       </ul>
 

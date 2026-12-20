@@ -1,8 +1,8 @@
 ---
 name: "Kaishi"
 short_name: "KA"
-title: "Fonctionnalités — Kaishi"
-description: "Tout ce que contient le thème Kaishi, et ce qu'il laisse délibérément de côté."
+title: "Fonctionnalités et absences | thème Kaishi"
+description: "Tout ce que contient le thème de départ Kaishi, ce qui vient du générateur plutôt que du thème, et ce qu'il laisse délibérément de côté."
 keywords: "kaishi features, ssg theme features"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -37,36 +37,47 @@ locale_path: "/kaishi/fr/"
 base_path: "/kaishi/"
 en_current: ""
 fr_current: ' aria-current="true"'
+ui_skip: "Aller au contenu principal"
+ui_menu: "Menu"
+ui_about: "À propos"
+ui_contact: "Contact"
+ui_product: "Produit"
+ui_company: "Le projet"
+ui_feeds: "Flux"
+ui_sitemap: "Plan du site"
+ui_licence: "Publié sous licence MIT."
 translation_key: "features"
 slug_about: "a-propos"
 slug_contact: "contact"
 slug_features: "fonctionnalites"
 ---
-## From the theme
 
-- Five page layouts sharing one `base.html` through template inheritance
-- Header, footer and navigation as partials — one file to edit, not five
-- A token-based colour system with light and dark palettes, both gated
-- A navigation disclosure that works with keyboard and pointer
-- A contact form that posts to an endpoint you configure
-- `:focus-visible` rings and a global `prefers-reduced-motion` block
+## Ce que fournit le thème
 
-## From the generator
+- Six gabarits de page qui partagent un même `base.html` par héritage
+- En-tête, pied de page et navigation en partiels : un fichier à modifier, pas six
+- Un système de couleurs à base de jetons, avec palettes claire et sombre, toutes deux vérifiées
+- Un menu dépliant qui fonctionne au clavier comme à la souris
+- Un formulaire de contact envoyé à l'adresse que vous configurez
+- Des anneaux `:focus-visible` et un bloc global `prefers-reduced-motion`
 
-These arrive because you are using Static Site Generator, not because of
-anything in the theme. The theme's job is to link and style them.
+## Ce que fournit le générateur
 
-- Client-side search, injected as an accessible dialog with SRI on its script
-- RSS, Atom and JSON Feed, generated from the same content
-- `sitemap.xml`, `robots.txt` and a web app manifest
-- A CycloneDX SBOM for the build
-- `llms.txt` for agent discovery, populated from `ssg.toml`
-- CSS and JS fingerprinting with Subresource Integrity hashes
+Ces éléments viennent de Static Site Generator, pas du thème. Le rôle du
+thème est de les relier et de les habiller.
 
-## Deliberately absent
+- Une recherche côté client, injectée sous forme de boîte de dialogue accessible, avec SRI sur son script
+- Des flux RSS, Atom et JSON Feed, générés depuis le même contenu
+- `sitemap.xml`, `robots.txt` et un manifeste d'application web
+- Une nomenclature logicielle CycloneDX de la construction
+- Un `llms.txt` pour la découverte par les agents, rempli depuis `ssg.toml`
+- Des empreintes CSS et JS avec des hachages Subresource Integrity
 
-- No webfonts. The type stack resolves to fonts already on the device, so
-  nothing reflows late and no third party sees your visitors' IP addresses.
-- No icon font or icon library. The handful of icons are inline SVG.
-- No carousel, no modal system, no animation library.
-- No analytics. Add your own if you need it, and disclose it.
+## Délibérément absent
+
+- Aucune police web. La pile typographique utilise les polices déjà présentes
+  sur l'appareil : rien ne se recompose tardivement et aucun tiers ne voit
+  l'adresse IP de vos visiteurs.
+- Aucune police d'icônes ni bibliothèque d'icônes. Les quelques icônes sont en SVG intégré.
+- Pas de carrousel, pas de système de fenêtres modales, pas de bibliothèque d'animation.
+- Pas de mesure d'audience. Ajoutez la vôtre si besoin, et déclarez-la.

@@ -14,7 +14,7 @@
 # `content`, `_layouts` and `public`.
 
 site_name = "Kaishi"
-site_title = "Kaishi — Apple-inspired starter theme for SSG"
+site_title = "Kaishi: Apple-inspired starter theme for SSG"
 site_description = "Apple-inspired starter theme: translucent sticky header, pill controls and a soft card geometry, on a colour system gated at WCAG AAA."
 base_url = "https://example.com"
 language = "en-GB"

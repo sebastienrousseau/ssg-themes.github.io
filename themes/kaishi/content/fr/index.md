@@ -1,8 +1,8 @@
 ---
 name: "Kaishi"
 short_name: "KA"
-title: "Kaishi — thème starter d'inspiration Apple pour SSG"
-description: "Thème starter d'inspiration Apple : en-tête translucide fixe, contrôles en pastille et cartes aux angles doux, sur un système de couleurs validé WCAG AAA."
+title: "Kaishi | Thème de départ inspiré d'Apple pour SSG"
+description: "Un thème de départ pour SSG : en-tête translucide fixe, boutons en pastille et cartes douces, chaque paire de couleurs validée WCAG AAA."
 keywords: "kaishi, ssg theme, starter theme, apple design, accessible theme"
 author: "SSG Theme Suite"
 date: "2026-09-01"
@@ -19,7 +19,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Thème starter"
 headline: "Un départ net, accessible dès le premier commit"
-lead: "Kaishi est un thème starter qui emprunte la retenue d'Apple — en-tête translucide fixe, contrôles en pastille, typographie généreuse — et tient chaque paire de couleurs au niveau WCAG AAA plutôt qu'AA."
+lead: "Kaishi est un thème de départ qui emprunte la retenue d'Apple (en-tête translucide fixe, boutons en pastille, typographie généreuse) et tient chaque paire de couleurs au niveau WCAG AAA plutôt qu'AA."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -54,6 +54,16 @@ kai_feeds_included: "Flux inclus"
 kai_rss_atom_and_json: "RSS, Atom et JSON Feed sont générés depuis le même contenu et référencés dans l'en-tête du document."
 kai_one_file_to_re: "Un seul fichier à redécliner"
 kai_the_whole_palette_is: "Toute la palette tient dans un bloc de jetons en tête de"
+ui_skip: "Aller au contenu principal"
+ui_menu: "Menu"
+ui_about: "À propos"
+ui_contact: "Contact"
+ui_product: "Produit"
+ui_company: "Le projet"
+ui_feeds: "Flux"
+ui_sitemap: "Plan du site"
+ui_licence: "Publié sous licence MIT."
+kai_change_it: "Modifiez-le, puis relancez le contrôle."
 translation_key: "home"
 slug_about: "a-propos"
 slug_contact: "contact"
@@ -88,7 +98,7 @@ le balisage :
 ## Accessibilité
 
 Chaque paire de couleurs de ce thème est vérifiée au niveau **AAA (7:1)** pour
-le texte par `scripts/contrast.py` en intégration continue — pas AA, et pas à
+le texte par `scripts/contrast.py` en intégration continue : pas AA, et pas à
 l'œil. Le mode sombre est vérifié comme une palette à part entière, et c'est
 précisément là que les thèmes échouent d'ordinaire : un gris atténué qui se
 lit bien sur blanc devient souvent invisible sur noir.

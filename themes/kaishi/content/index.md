@@ -1,8 +1,8 @@
 ---
 name: "Kaishi"
 short_name: "KA"
-title: "Kaishi | New product landing page template for SSG"
-description: "Introduce an early-stage product with pill-shaped controls, a translucent header and a compact set of launch sections."
+title: "Kaishi | Apple-inspired starter theme for SSG"
+description: "A starter theme for SSG with a translucent sticky header, pill controls and soft cards, every colour pair gated at WCAG AAA, in two languages."
 keywords: "kaishi, ssg theme, starter theme, apple design, accessible theme"
 author: "SSG Theme Suite"
 date: "2026-09-01"
@@ -19,7 +19,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Starter theme"
 headline: "A clean start, accessible from the first commit"
-lead: "Kaishi is a starter theme that borrows Apple's restraint — a translucent sticky header, pill controls, generous type — and holds every colour pair to WCAG AAA rather than AA."
+lead: "Kaishi is a starter theme that borrows Apple's restraint (a translucent sticky header, pill controls, generous type) and holds every colour pair to WCAG AAA rather than AA."
 label_theme: "Theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -54,6 +54,16 @@ kai_feeds_included: "Feeds included"
 kai_rss_atom_and_json: "RSS, Atom and JSON Feed are generated from the same content and linked in the document head."
 kai_one_file_to_re: "One file to re-skin"
 kai_the_whole_palette_is: "The whole palette is a token block at the top of"
+ui_skip: "Skip to main content"
+ui_menu: "Menu"
+ui_about: "About"
+ui_contact: "Contact"
+ui_product: "Product"
+ui_company: "Company"
+ui_feeds: "Feeds"
+ui_sitemap: "Sitemap"
+ui_licence: "Released under the MIT licence."
+kai_change_it: "Change it, run the gate."
 translation_key: "home"
 slug_about: "about"
 slug_contact: "contact"
@@ -85,7 +95,7 @@ The look rests on three details, all of them tokens rather than markup:
 ## Accessibility
 
 Every colour pair in this theme is checked at **AAA (7:1)** for text by
-`scripts/contrast.py` in CI — not AA, and not by eye. Dark mode is checked
+`scripts/contrast.py` in CI: not AA, and not by eye. Dark mode is checked
 as its own palette, which is where themes usually fail: a muted grey that
 reads well on white is often invisible on black.
 
