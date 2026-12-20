@@ -7,8 +7,8 @@ author: "SSG Theme Suite"
 language: "en-GB"
 locale: "en_GB"
 hreflang: "en"
-name: "Virel"
-short_name: "virel"
+name: "Payments"
+short_name: "payments"
 keywords: "ISO 20022, pain.001, payment initiation, sample"
 url: "https://example.com/payments/loader-mt101/"
 permalink: "https://example.com/loader-mt101/"
@@ -43,16 +43,16 @@ subtitle: "Convert MT101 request-for-transfer messages to pain.001 with explicit
 excerpt: "Sample product page for a loader that converts MT101 request-for-transfer messages into pain.001."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
-brand_name: "Virel"
+brand_name: "Payments"
 brand_url: "https://example.com/"
 og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
 og_image_width: "1200"
 og_image_height: "742"
-storage_prefix: "virel"
+storage_prefix: "payments"
 form_origin: "https://example.com"
-mcp_name: "virel-mcp"
+mcp_name: "payments-mcp"
 mcp_url: "/mcp-server/"
-lsp_name: "virel-lsp"
+lsp_name: "payments-lsp"
 lsp_url: "/lsp-server/"
 mt101_url: "/loader-mt101/"
 xlsx_url: "/loader-xlsx/"
@@ -73,5 +73,5 @@ Many treasury systems still produce MT101 messages. The loader reads them and pr
 ## Usage
 
 ```sh
-virel generate -d transfers.mt101 -t pain.001.001.09 -o out/
+payments generate -d transfers.mt101 -t pain.001.001.09 -o out/
 ```

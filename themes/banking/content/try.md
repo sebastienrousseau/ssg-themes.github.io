@@ -1,11 +1,11 @@
 ---
-title: "Try it live: the in-browser tool page | Clearwell"
-description: "The Clearwell app layout for a tool that runs in the browser: a file drop zone, a guidance rail and a sample validation result. Sample content."
+title: "Try it live: the in-browser tool page | Banking"
+description: "The Banking app layout for a tool that runs in the browser: a file drop zone, a guidance rail and a sample validation result. Sample content."
 layout: "app"
 language: "en-GB"
 lang_code: "EN"
-site_name: "Clearwell"
-label_home: "Clearwell home"
+site_name: "Banking"
+label_home: "Banking home"
 label_nav: "Primary navigation"
 label_menu: "Menu"
 label_theme: "Colour scheme"
@@ -52,7 +52,7 @@ changefreq: "monthly"
 <div class="page-header">
   <div class="wrap">
     <p class="eyebrow">Interactive demo</p>
-    <h1>Try your product in the browser</h1>
+    <h1>Try Banking in the browser</h1>
     <p class="deck">Drop in a file or load a sample. Records are processed by your browser and never uploaded.</p>
   </div>
 </div>

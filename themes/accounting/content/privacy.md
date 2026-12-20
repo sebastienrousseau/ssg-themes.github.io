@@ -1,5 +1,5 @@
 ---
-title: "Privacy: no cookies, no analytics | Tallis"
+title: "Privacy: no cookies, no analytics | Accounting"
 description: "This site sets no cookies, runs no analytics and has no forms. What your browser keeps locally, and what the library does with your statements."
 keywords: "privacy, no cookies, no analytics"
 author: "SSG Theme Suite"
@@ -10,8 +10,8 @@ hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/privacy/"
 permalink: "https://example.com/privacy/"
-name: "Tallis"
-short_name: "Tallis"
+name: "Accounting"
+short_name: "Accounting"
 schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
@@ -23,7 +23,7 @@ banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
-brand_name: "Tallis"
+brand_name: "Accounting"
 site_origin: "https://example.com"
 social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
@@ -59,7 +59,7 @@ site's data in your browser removes them.
 
 ## The library
 
-Your library runs where you install it. Parsing, filtering, validation and
+Accounting runs where you install it. Parsing, filtering, validation and
 reversal happen in your process, against schemas bundled with the
 package; the library sends your statements nowhere.
 

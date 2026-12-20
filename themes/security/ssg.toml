@@ -1,8 +1,8 @@
 # Security: a product site for a passwordless security tool. The sample is
 # anonymous; base_url is overridden by scripts/build.sh for the gallery.
-site_name = "Your Tool"
-site_title = "Your Tool: passwordless approval for every remote command"
-site_description = "Your Tool runs a remote command only after a fresh approval from your hardware security key, checked on the server before anything runs."
+site_name = "Security"
+site_title = "Security: passwordless approval for every remote command"
+site_description = "Security runs a remote command only after a fresh approval from your hardware security key, checked on the server before anything runs."
 base_url = "https://example.com"
 language = "en-GB"
 

@@ -1,13 +1,13 @@
 ---
-title: "Fait avec Static Site Generator | Sylvane"
-description: "Comment la documentation d’exemple Sylvane est construite : Static Site Generator produit ses guides et son index de recherche, Skeletonic son style de base."
-keywords: "Sylvane, générateur de site statique, Skeletonic, construction de la documentation"
+title: "Fait avec Static Site Generator"
+description: "Comment la documentation d’exemple AI est construite : Static Site Generator produit ses guides et son index de recherche, Skeletonic son style de base."
+keywords: "AI, générateur de site statique, Skeletonic, construction de la documentation"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "fr"
 locale: "fr_FR"
-name: "Sylvane"
+name: "AI"
 category: "à propos"
 alternate_en: "made-with-static-site-generator/"
 alternate_fr: "fr/fait-avec-static-site-generator/"
@@ -15,9 +15,9 @@ translation_key: "made-with-static-site-generator"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -96,7 +96,7 @@ label_made_with: "Fait avec Static Site Generator"
 ---
 ## Des réponses livrées sous forme de fichiers
 
-Les guides de Sylvane, des premiers pas à la référence de configuration
+Les guides d’AI, des premiers pas à la référence de configuration
 en passant par la FAQ, sont rédigés en Markdown. [Static Site
 Generator](https://static-site-generator.com/) les compile avec les
 gabarits du thème Assistant en HTML statique, en anglais comme en
@@ -118,6 +118,6 @@ la barre latérale, la fenêtre de recherche et les blocs de code.
 
 ## Contenu d’exemple
 
-Sylvane est un nom de produit fictif qui sert à présenter le thème
+AI est un nom de produit fictif qui sert à présenter le thème
 Assistant. La [galerie des thèmes SSG](https://themes.static-site-generator.com/)
 réunit les autres thèmes construits de la même manière.

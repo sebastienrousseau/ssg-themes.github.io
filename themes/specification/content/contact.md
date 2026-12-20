@@ -1,6 +1,6 @@
 ---
-name: "Frontis"
-short_name: "Frontis"
+name: "Specification"
+short_name: "Specification"
 author: "Your Name"
 language: "en-GB"
 locale: "en_GB"
@@ -54,17 +54,17 @@ foot_c_2_label: "RSS feed"
 foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
-title: "Contact the Frontis maintainers by message"
-description: "Send the maintainers of Frontis a question about using it in your project, reporting a problem or contributing a change."
+title: "Contact the Specification maintainers by message"
+description: "Send the maintainers of Specification a question about using it in your project, reporting a problem or contributing a change."
 keywords: "document metadata, front matter parser, yaml, toml, json, library, cli"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "contact"
 slug: "contact"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Frontis documentation"
+banner_alt: "Specification documentation"
 eyebrow: "Contact"
-headline: "Contact the Frontis maintainers"
+headline: "Contact the Specification maintainers"
 lead: "Questions, problems and ideas are all welcome."
 category: "Documentation"
 changefreq: "monthly"
@@ -72,7 +72,7 @@ priority: "0.6"
 schema_type: "WebPage"
 ---
 
-Have a question about using Frontis in your project? Send a message and we will reply by email.
+Have a question about using Specification in your project? Send a message and we will reply by email.
 
 <div class="card-surface p-4 p-md-5 my-4">
 <form action="https://example.com/contact" method="POST" class="contact-form">

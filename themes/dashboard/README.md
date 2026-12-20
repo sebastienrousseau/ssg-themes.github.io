@@ -10,7 +10,7 @@ palette, not an inversion, and every page works from the keyboard.
 
 ![Dashboard screenshot](images/screenshot.png)
 
-The demonstration is the MCP estate of Belvedere, a fictional company: three
+The demonstration is the MCP estate of Dashboard, a fictional company: three
 agents, five servers on example domains, eight findings and two weeks of
 invented traffic. Every figure is sample data. Replace all of it before you
 publish.

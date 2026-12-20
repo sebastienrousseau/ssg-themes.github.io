@@ -2,13 +2,13 @@
 
 A documentation portal theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator): a search-first home page that sends readers to the right topic, and documentation pages built for reading, scanning and copying code.
 
-Live demo: <https://themes.static-site-generator.com/docs/>. The demo carries the fictional sample brand **Tarnel**; its pages document the theme itself.
+Live demo: <https://themes.static-site-generator.com/docs/>. The demo carries the fictional sample brand **Docs**; its pages document the theme itself.
 
 ![Docs screenshot](images/screenshot.png)
 
 ## What it is for
 
-Product and project documentation: install guides, configuration guides, reference pages and release notes, in more than one language. Where the [Manual](../manual/) theme is a step-by-step user manual, Docs is the portal a product's documentation lives in.
+Product and project documentation: install guides, configuration guides, reference pages and release notes, in more than one language. Docs is the gallery's one documentation theme: the portal a product's guides, reference pages and release notes live in.
 
 ## Home page
 

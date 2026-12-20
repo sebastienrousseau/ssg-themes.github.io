@@ -1,13 +1,13 @@
 ---
 title: "Premiers pas : installer la documentation"
-description: "Téléchargez Sylvane, découvrez ses mises en page et préparez un site de documentation avec recherche et identité personnalisée."
+description: "Téléchargez AI, découvrez ses mises en page et préparez un site de documentation avec recherche et identité personnalisée."
 keywords: "AI, thème documentation, installation, générateur de site statique"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "fr"
 locale: "fr_FR"
-name: "Sylvane"
+name: "AI"
 category: "premiers pas"
 alternate_en: "getting-started/"
 alternate_fr: "fr/getting-started/"
@@ -15,9 +15,9 @@ translation_key: "getting-started"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -95,11 +95,11 @@ label_made_with: "Fait avec Static Site Generator"
 # End of theme chrome.
 ---
 
-Sylvane est un thème de documentation avec des pages adaptatives, une recherche, une FAQ et des modes clair et sombre. Ce thème n’est pas une application d’assistant IA.
+AI est un thème de documentation avec des pages adaptatives, une recherche, une FAQ et des modes clair et sombre. Ce thème n’est pas une application d’assistant IA.
 
 ## Télécharger le thème
 
-Téléchargez [l’archive ZIP de Sylvane](https://themes.static-site-generator.com/downloads/ai.zip) ou [l’archive tar.gz](https://themes.static-site-generator.com/downloads/ai.tar.gz). Le [code source du thème](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/ai) est également disponible.
+Téléchargez [l’archive ZIP d’AI](https://themes.static-site-generator.com/downloads/ai.zip) ou [l’archive tar.gz](https://themes.static-site-generator.com/downloads/ai.tar.gz). Le [code source du thème](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/ai) est également disponible.
 
 ## Générer une copie locale
 
@@ -123,7 +123,7 @@ Le dossier `_layouts/` contient les mises en page et les styles. Rédigez vos pa
 
 ## Personnaliser votre site
 
-1. Remplacez l’identité Sylvane, la navigation et les pages de démonstration par les informations de votre produit.
+1. Remplacez l’identité AI, la navigation et les pages de démonstration par les informations de votre produit.
 2. Définissez l’adresse du site et vérifiez le titre et la description de chaque page.
 3. Actualisez les index de recherche et de questions après chaque modification du contenu.
 4. Générez le site et vérifiez les liens, la navigation et l’affichage sur plusieurs écrans.

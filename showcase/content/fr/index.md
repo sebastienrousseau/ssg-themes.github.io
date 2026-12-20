@@ -3,7 +3,7 @@ name: "SSG Themes"
 short_name: "SSG"
 title: "Thèmes Static Site Generator | Démos et sources"
 description: "Comparez des thèmes de sites statiques pour la documentation, les portfolios et les publications. Ouvrez une démo, puis téléchargez la source."
-keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, fintech, blog, advisor, ide, academic, cli, library, audio, cryptography, science, payments, cycling, accounting, opensource, specification, platform, font, agency, planner, security, gym, ai, banking, data, manual, consulting, api"
+keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, blog, advisor, ide, academic, cli, audio, science, payments, club, accounting, opensource, specification, platform, font, planner, security, ai, banking, data, consulting"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
@@ -113,26 +113,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../docs/images/card.webp" srcset="../docs/images/card.webp 640w, ../docs/images/tn.webp 900w, ../docs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu du thème de documentation Docs." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="fintech">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Fintech</h3>
-          <p class="tile-subhead">Thème marketing d’infrastructure de paiement : bandeau bleu marine avec menus à divulgation, hero inclinée avec maquettes produit et panneau de code pour développeurs.</p>
-          <p class="tile-callout">4 gabarits · Fintech, paiements, plateformes d’entreprise</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../fintech/fr/" aria-label="Voir la démo : Fintech">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/fintech.zip" aria-label="Télécharger .zip : Fintech" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/fintech.tar.gz" aria-label="Télécharger .tar.gz : Fintech" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../fintech/images/card.webp" srcset="../fintech/images/card.webp 640w, ../fintech/images/tn.webp 900w, ../fintech/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Fintech." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -376,26 +356,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="library">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Outils pour développeurs</p>
-          <h3>Library</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque JavaScript : page produit avec extraits d’installation, référence d’API et guides, en anglais et en français.</p>
-          <p class="tile-callout">3 gabarits · Page produit, pages de documentation, 404</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../library/fr/" aria-label="Voir la démo : Library">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/library.zip" aria-label="Télécharger .zip : Library" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/library.tar.gz" aria-label="Télécharger .tar.gz : Library" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../library/images/card.webp" srcset="../library/images/card.webp 640w, ../library/images/tn.webp 900w, ../library/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Library." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="audio">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -413,26 +373,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../audio/images/card.webp" srcset="../audio/images/card.webp 640w, ../audio/images/tn.webp 900w, ../audio/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Audio." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="cryptography">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Outils pour développeurs</p>
-          <h3>Cryptography</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque de cryptographie : accueil centré sur le code, exemple d’API et documentation sur les niveaux de sécurité et la migration.</p>
-          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../cryptography/fr/" aria-label="Voir la démo : Cryptography">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/cryptography.zip" aria-label="Télécharger .zip : Cryptography" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/cryptography.tar.gz" aria-label="Télécharger .tar.gz : Cryptography" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../cryptography/images/card.webp" srcset="../cryptography/images/card.webp 640w, ../cryptography/images/tn.webp 900w, ../cryptography/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Cryptography." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -476,23 +416,23 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="cycling">
+    <article class="tile-wrapper theme-dark" data-tile-id="club">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
-          <h3>Cycling</h3>
-          <p class="tile-subhead">Thème de club cycliste : vidéo plein écran derrière l’écusson, arrêtée si le mouvement réduit est demandé, cartes de plans et de séances, et pages de politique.</p>
+          <h3>Club</h3>
+          <p class="tile-subhead">Thème de club sportif, du cyclisme à la course et à la boxe : vidéo plein écran derrière l’écusson, arrêtée si le mouvement réduit est demandé, et pages de plans et de séances.</p>
           <p class="tile-callout">3 gabarits · Accueil vidéo, page de contenu avec bandeau, page introuvable</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../cycling/" aria-label="Voir la démo (en anglais) : Cycling" hreflang="en">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/cycling.zip" aria-label="Télécharger .zip : Cycling" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/cycling.tar.gz" aria-label="Télécharger .tar.gz : Cycling" download>.tar.gz</a>
+          <a class="button" href="../club/" aria-label="Voir la démo (en anglais) : Club" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/club.zip" aria-label="Télécharger .zip : Club" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/club.tar.gz" aria-label="Télécharger .tar.gz : Club" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="../cycling/images/card.webp" srcset="../cycling/images/card.webp 640w, ../cycling/images/tn.webp 900w, ../cycling/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Cycling." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="../club/images/card.webp" srcset="../club/images/card.webp 640w, ../club/images/tn.webp 900w, ../club/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Club." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -596,26 +536,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="agency">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Agency</h3>
-          <p class="tile-subhead">Thème de petit studio ou d’agence : mode de couleur à trois états, bandeau marine avec deux appels à l’action, pages de texte sur fond papier et formulaire de contact.</p>
-          <p class="tile-callout">5 gabarits · Accueil, page de contenu, page de contact, 404, ossature commune</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../agency/" aria-label="Voir la démo : Agency">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/agency.zip" aria-label="Télécharger .zip : Agency" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/agency.tar.gz" aria-label="Télécharger .tar.gz : Agency" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../agency/images/card.webp" srcset="../agency/images/card.webp 640w, ../agency/images/tn.webp 900w, ../agency/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Agency." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="planner">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -653,26 +573,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../security/images/card.webp" srcset="../security/images/card.webp 640w, ../security/images/tn.webp 900w, ../security/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Security." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="gym">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Gym</h3>
-          <p class="tile-subhead">Thème pour un club de sport ou de remise en forme : hero partagée avec photographie, cartes de programmes, plan d’entraînement en quatre phases, fiches des entraîneurs et page de contact.</p>
-          <p class="tile-callout">5 gabarits · Accueil, page de contenu, page de contact, 404, gabarit de base</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../gym/" aria-label="Voir la démo : Gym">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/gym.zip" aria-label="Télécharger .zip : Gym" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/gym.tar.gz" aria-label="Télécharger .tar.gz : Gym" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../gym/images/card.webp" srcset="../gym/images/card.webp 640w, ../gym/images/tn.webp 900w, ../gym/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Gym." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -736,26 +636,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="manual">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>Manual</h3>
-          <p class="tile-subhead">Thème de guide d’installation sur plusieurs pages : barre latérale par sections, fil d’Ariane, sommaire, pagination et encadrés astuce, avertissement et danger.</p>
-          <p class="tile-callout">5 gabarits · Accueil, pages de guide, page de texte et 404, sur un même gabarit de base</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../manual/" aria-label="Voir la démo : Manual">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/manual.zip" aria-label="Télécharger .zip : Manual" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/manual.tar.gz" aria-label="Télécharger .tar.gz : Manual" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../manual/images/card.webp" srcset="../manual/images/card.webp 640w, ../manual/images/tn.webp 900w, ../manual/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Manual." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper" data-tile-id="consulting">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -773,26 +653,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../consulting/images/card.webp" srcset="../consulting/images/card.webp 640w, ../consulting/images/tn.webp 900w, ../consulting/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Consulting." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="api">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>API</h3>
-          <p class="tile-subhead">Thème de documentation en Luminous Blue : bandeau bleu nuit avec illustration en vagues, onglets de code en terminal, documentation avec barre latérale et bac à sable.</p>
-          <p class="tile-callout">7 gabarits · Documentation et terrain d’essai, en anglais et en français</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../api/" aria-label="Voir la démo : API">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/api.zip" aria-label="Télécharger .zip : API" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/api.tar.gz" aria-label="Télécharger .tar.gz : API" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../api/images/card.webp" srcset="../api/images/card.webp 640w, ../api/images/tn.webp 900w, ../api/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème API." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

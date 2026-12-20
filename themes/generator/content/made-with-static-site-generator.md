@@ -1,7 +1,7 @@
 ---
-name: "Dicewright"
-title: "Made with Static Site Generator | Dicewright"
-description: "How Static Site Generator builds the Dicewright passphrase tool as plain static pages, and how Skeletonic styles its controls, both kept free of trackers."
+name: "Generator"
+title: "Made with Static Site Generator | Generator"
+description: "How Static Site Generator builds the Generator passphrase tool as plain static pages, and how Skeletonic styles its controls, both kept free of trackers."
 keywords: "Static Site Generator, SSG, Skeletonic, static passphrase generator"
 author: "SSG Theme Suite"
 date: "2026-10-10"
@@ -13,8 +13,8 @@ copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-generator"
 theme_colour: "#07523d"
-brand_mark: "D"
-footer_note: "Dicewright is a fictional sample brand for the Generator theme. Every result on this page is generated on your own device."
+brand_mark: "G"
+footer_note: "Generator is a fictional sample brand for the Generator theme. Every result on this page is generated on your own device."
 locale_path: "/generator/"
 base_path: "/generator/"
 alt_locale_path: "/generator/fr/"
@@ -40,7 +40,7 @@ slug_about: "about"
 slug_contact: "contact"
 slug_made_with: "made-with-static-site-generator"
 foot_made_with: "Made with Static Site Generator"
-brand_name: "Dicewright"
+brand_name: "Generator"
 brand_badge: "Sample"
 repo_url: "https://example.com/source"
 releases_url: "https://example.com/releases"
@@ -66,7 +66,7 @@ headline: "A generator built by a generator."
 lead: "This sample tool is a handful of static files: no server works out your passphrase, and none could."
 ---
 
-Dicewright is built with [Static Site Generator](https://static-site-generator.com/), an open-source
+Generator is built with [Static Site Generator](https://static-site-generator.com/), an open-source
 site builder written in Rust ([source on GitHub](https://github.com/sebastienrousseau/static-site-generator)), and styled with
 [Skeletonic](https://skeletonic.com/).
 

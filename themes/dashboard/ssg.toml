@@ -1,4 +1,4 @@
-site_name = "Belvedere"
+site_name = "Dashboard"
 site_title = "Dashboard: an admin and operations dashboard theme"
 site_description = "An admin dashboard theme for SSG: sidebar app shell, KPI tiles with sparklines, SVG charts, a status ring and sortable tables, with sample data."
 base_url = "https://example.com"

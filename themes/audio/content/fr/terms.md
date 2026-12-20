@@ -1,9 +1,9 @@
 ---
-name: "Ondalo"
-short_name: "Ondalo"
-title: "Conditions d'utilisation de la démo audio | Ondalo"
-description: "Les conditions du site d'exemple Ondalo : des commandes et moteurs illustratifs, aucun audio traité par le site, et la licence MIT du thème."
-keywords: "conditions d'utilisation ondalo, licence mit"
+name: "Audio"
+short_name: "Audio"
+title: "Conditions d'utilisation de la démo audio | Audio"
+description: "Les conditions du site d'exemple Audio : des commandes et moteurs illustratifs, aucun audio traité par le site, et la licence MIT du thème."
+keywords: "conditions d'utilisation audio, licence mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation de Ondalo"
+headline: "Conditions d'utilisation d’Audio"
 lead: "Ce que vous pouvez attendre du site de démonstration d'un outil audio, et ce que vous pouvez réutiliser."
-brand_name: "Ondalo"
-brand_word: "ondalo"
+brand_name: "Audio"
+brand_word: "audio"
 app_id: "app"
-app_name: "Ondalo"
+app_name: "Audio"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -77,7 +77,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Ondalo"
+label_home: "Accueil d’Audio"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -127,7 +127,7 @@ label_made_with: "Fait avec Static Site Generator"
 ---
 ## Ce que sont ces pages
 
-Les pages Ondalo décrivent un outil audio et signal d'exemple. Ses
+Les pages Audio décrivent un outil audio et signal d'exemple. Ses
 commandes, réglages, moteurs et chiffres illustrent une page produit ;
 aucun n'est un logiciel à télécharger, et le dépôt sur example.com est un
 exemple.
@@ -140,11 +140,11 @@ aucune condition d'un tiers ne s'applique à une visite.
 
 ## Licence du thème
 
-Les gabarits, les styles et les textes d'exemple de Ondalo sont publiés
+Les gabarits, les styles et les textes d'exemple d’Audio sont publiés
 sous licence MIT. Réutilisez-les pour votre propre produit audio en
 gardant l'avis de licence avec les fichiers.
 
 ## Des noms fictifs
 
-Ondalo en tant que produit, et son éditeur Example Co, sont inventés
+Audio en tant que produit, et son éditeur Example Co, sont inventés
 pour cette démonstration.

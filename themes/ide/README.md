@@ -1,7 +1,7 @@
 # IDE: an SSG theme
 
 IDE is a product site theme for an AI code editor or IDE, built for
-Static Site Generator (SSG). Its demo presents Ondine, a fictional AI code
+Static Site Generator (SSG). Its demo presents IDE, a fictional AI code
 editor; every price, version, download and policy in the demo is sample
 content.
 

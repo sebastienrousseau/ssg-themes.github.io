@@ -1,20 +1,20 @@
 ---
 layout: "page"
-title: "Prise en main : installation, modèles, raccourcis | Ondine"
-description: "Installer Ondine, ouvrir un projet, faire une première modification avec l’agent, choisir un modèle par tâche et apprendre les raccourcis. Exemple fictif."
-keywords: "documentation ondine, installer un éditeur de code ia, raccourcis clavier"
+title: "Prise en main : installation, modèles, raccourcis | IDE"
+description: "Installer IDE, ouvrir un projet, faire une première modification avec l’agent, choisir un modèle par tâche et apprendre les raccourcis. Exemple fictif."
+keywords: "documentation ide, installer un éditeur de code ia, raccourcis clavier"
 date: "2026-12-12"
 translation_key: "docs"
 breadcrumb_name: "Documentation"
-headline: "Bien démarrer avec Ondine"
+headline: "Bien démarrer avec IDE"
 lead: "Installez l’éditeur, ouvrez un projet et faites votre première modification avec l’agent. Comptez une dizaine de minutes."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
-name: "Ondine"
+name: "IDE"
 language: "fr-FR"
 app_version: "2.4.0"
 app_category: "Éditeur de code IA"
-app_summary: "Ondine est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
+app_summary: "IDE est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
 price_currency: "EUR"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -29,7 +29,7 @@ fr_current: " aria-current=\"true\""
 locale_suffix: "fr/"
 slug_docs: "documentation"
 slug_changelog: "notes-de-version"
-label_home: "Accueil Ondine"
+label_home: "Accueil IDE"
 label_menu: "Menu"
 label_menu_toggle: "Ouvrir ou fermer le menu de navigation"
 label_nav: "Navigation principale"
@@ -52,22 +52,22 @@ link_privacy: "Confidentialité"
 link_security: "Données et sécurité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Un éditeur de code IA pour macOS, Windows et Linux qui planifie, modifie et teste avec vous."
-footer_note: "Ondine est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
+footer_note: "IDE est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
 <h2 id="install">Installation</h2>
 
-<p>Téléchargez la version de votre système depuis la <a href="../#download">section Téléchargement</a>, ou installez Ondine depuis un terminal :</p>
+<p>Téléchargez la version de votre système depuis la <a href="../#download">section Téléchargement</a>, ou installez IDE depuis un terminal :</p>
 
-<pre><code>curl -fsSL https://example.com/ondine/install.sh | sh</code></pre>
+<pre><code>curl -fsSL https://example.com/ide/install.sh | sh</code></pre>
 
-<p>Sous Windows, lancez <code>irm https://example.com/ondine/install.ps1 | iex</code> dans PowerShell. Ondine cherche les mises à jour au démarrage et les installe au redémarrage suivant.</p>
+<p>Sous Windows, lancez <code>irm https://example.com/ide/install.ps1 | iex</code> dans PowerShell. IDE cherche les mises à jour au démarrage et les installe au redémarrage suivant.</p>
 
 <h2 id="open">Ouvrir un projet</h2>
 
-<p>Choisissez <strong>Fichier › Ouvrir un dossier</strong>, ou lancez <code>ondine .</code> depuis un terminal dans le projet. Ondine indexe le dossier en arrière-plan ; la recherche et les complétions utilisent l’index dès qu’il est prêt.</p>
+<p>Choisissez <strong>Fichier › Ouvrir un dossier</strong>, ou lancez <code>ide .</code> depuis un terminal dans le projet. IDE indexe le dossier en arrière-plan ; la recherche et les complétions utilisent l’index dès qu’il est prêt.</p>
 
 <h2 id="first-change">Faire une première modification</h2>
 
@@ -83,13 +83,13 @@ label_made_with: "Fait avec Static Site Generator"
 
 <p>Chaque tâche peut avoir son propre modèle. Les modèles locaux passent par Ollama ou tout serveur compatible OpenAI ; les modèles hébergés sont fournis avec Pro ou avec votre propre clé d’API. Réglez-les dans <strong>Réglages › Modèles</strong>, ou dans le fichier de réglages :</p>
 
-<pre><code># ~/.config/ondine/settings.toml
+<pre><code># ~/.config/ide/settings.toml
 [models]
 plan   = "local:coder-14b"
 write  = "local:coder-7b"
 review = "hosted:default"</code></pre>
 
-<p>Un modèle local demande 16 Go de mémoire. Si une tâche n’a pas de modèle défini, Ondine utilise celui choisi pour l’écriture.</p>
+<p>Un modèle local demande 16 Go de mémoire. Si une tâche n’a pas de modèle défini, IDE utilise celui choisi pour l’écriture.</p>
 
 <h2 id="shortcuts">Raccourcis clavier</h2>
 
@@ -108,7 +108,7 @@ review = "hosted:default"</code></pre>
 <h2 id="security">Données et sécurité</h2>
 
 <ul>
-<li>Les réglages, l’historique et l’index du projet restent dans <code>~/.config/ondine</code> et dans le dossier du projet.</li>
+<li>Les réglages, l’historique et l’index du projet restent dans <code>~/.config/ide</code> et dans le dossier du projet.</li>
 <li>Avec un modèle hébergé, seuls les fichiers et les lignes utiles à l’étape en cours sont envoyés, directement au fournisseur.</li>
 <li>Les rapports d’usage sont désactivés par défaut. Activez-les dans <strong>Réglages › Confidentialité</strong>.</li>
 <li>Signalez une vulnérabilité à <a href="mailto:security@example.com">security@example.com</a>.</li>

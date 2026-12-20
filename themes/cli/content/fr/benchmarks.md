@@ -1,8 +1,8 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Mesurer une synchronisation sur votre poste | Shoal"
-description: "Comment chronométrer une synchronisation, une recherche de symbole et un premier clonage avec Shoal, et quoi publier à côté de chaque chiffre."
+name: "CLI"
+short_name: "CLI"
+title: "Mesurer une synchronisation sur votre poste | CLI"
+description: "Comment chronométrer une synchronisation, une recherche de symbole et un premier clonage avec CLI, et quoi publier à côté de chaque chiffre."
 keywords: "performances, méthode de mesure"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,11 +15,11 @@ changefreq: "monthly"
 eyebrow: "Performances"
 headline: "Comment le mesurer sur votre espace"
 lead: "Cette page d'exemple ne publie aucun chiffre ; elle montre comment un vrai site peut présenter les siens."
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Shoal"
+label_home: "Accueil de CLI"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -174,9 +174,9 @@ next_label: "Fonctionnement"
 
 | Mesure | Comment |
 | :--- | :--- |
-| Synchronisation complète, rien de changé | `time shoal sync` deux fois de suite |
-| Recherche de symbole | `time shoal find YourType` |
-| Premier clonage | `time shoal clone your-account` dans un dossier vide |
+| Synchronisation complète, rien de changé | `time cli sync` deux fois de suite |
+| Recherche de symbole | `time cli find YourType` |
+| Premier clonage | `time cli clone your-account` dans un dossier vide |
 
 ## Publier la méthode avec le chiffre
 

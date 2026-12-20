@@ -1142,7 +1142,7 @@ h1, h2, h3, h4, p, li, dd, dt, figcaption { overflow-wrap: break-word; }
 
 /* A grid or flex item's automatic minimum size is its min-content width, so
    one long word can push its track wider than the viewport however narrow
-   the column is meant to be. Fintech's French home page overflowed by three
+   the column is meant to be. A French theme home page overflowed by three
    pixels at 320px on CI and not at all locally: the same markup, different
    font metrics, a min-content floor that landed either side of the track on
    each platform. `min-width: 0` removes the floor so the track honours the

@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Editorial standards and structure | Penwick"
+title: "Editorial standards and structure | Research"
 description: "The corrections policy and sourcing rules Research ships as a template, and how its layouts and colour tokens are put together."
-keywords: "penwick about, editorial standards, corrections policy"
+keywords: "research about, editorial standards, corrections policy"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

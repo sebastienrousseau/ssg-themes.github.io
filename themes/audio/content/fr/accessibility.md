@@ -1,9 +1,9 @@
 ---
-name: "Ondalo"
-short_name: "Ondalo"
-title: "Déclaration d'accessibilité du site audio | Ondalo"
-description: "Comment le site Ondalo atteint le contraste WCAG AAA en clair et en sombre, s'utilise sans le son, et comment signaler un obstacle."
-keywords: "accessibilité ondalo, wcag aaa, formulaire accessible"
+name: "Audio"
+short_name: "Audio"
+title: "Déclaration d'accessibilité du site audio | Audio"
+description: "Comment le site Audio atteint le contraste WCAG AAA en clair et en sombre, s'utilise sans le son, et comment signaler un obstacle."
+keywords: "accessibilité audio, wcag aaa, formulaire accessible"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité de Ondalo"
+headline: "Déclaration d'accessibilité d’Audio"
 lead: "Comment le site de cet outil audio fonctionne pour les personnes qui naviguent au clavier, au lecteur d'écran ou avec un zoom."
-brand_name: "Ondalo"
-brand_word: "ondalo"
+brand_name: "Audio"
+brand_word: "audio"
 app_id: "app"
-app_name: "Ondalo"
+app_name: "Audio"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -77,7 +77,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Ondalo"
+label_home: "Accueil d’Audio"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -127,7 +127,7 @@ label_made_with: "Fait avec Static Site Generator"
 ---
 ## Le contraste
 
-Chaque couleur de texte et de commande du site Ondalo atteint le
+Chaque couleur de texte et de commande du site Audio atteint le
 contraste WCAG 2.2 de niveau AAA, en mode clair comme en mode sombre. Les
 contrôles du thème mesurent les couleurs affichées dans un navigateur :
 un changement qui fait chuter un ratio bloque la construction.

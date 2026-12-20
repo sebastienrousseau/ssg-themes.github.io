@@ -1,11 +1,11 @@
 ---
-title: "Made with Static Site Generator | Clearwell"
-description: "How the Clearwell sample is put together: Static Site Generator writes its reference and try-it pages, Skeletonic sets the mega menu and reading column."
+title: "Made with Static Site Generator | Banking"
+description: "How the Banking sample is put together: Static Site Generator writes its reference and try-it pages, Skeletonic sets the mega menu and reading column."
 layout: "page"
 language: "en-GB"
 lang_code: "EN"
-site_name: "Clearwell"
-label_home: "Clearwell home"
+site_name: "Banking"
+label_home: "Banking home"
 label_nav: "Primary navigation"
 label_menu: "Menu"
 label_theme: "Colour scheme"
@@ -51,11 +51,11 @@ eyebrow: "Colophon"
 subtitle: "The tools behind these pages, and what each one is responsible for."
 ---
 
-# The tools behind Clearwell
+# The tools behind Banking
 
 ## Pages compiled ahead of time
 
-Every Clearwell page, from the product home to the payment-file checker, is
+Every Banking page, from the product home to the payment-file checker, is
 plain HTML written once at build time by
 [Static Site Generator](https://static-site-generator.com/). It reads Markdown and front matter, applies
 the Banking theme's templates, and writes the English and French editions
@@ -66,7 +66,7 @@ code lives in the [Static Site Generator repository on GitHub](https://github.co
 
 The mega menu, the language menu, the long reference column and the
 in-browser tool share one base stylesheet: [Skeletonic](https://skeletonic.com/). The theme's
-own rules sit on top of it for the Clearwell palette, and its light and dark
+own rules sit on top of it for the Banking palette, and its light and dark
 colour pairs are checked against WCAG AAA contrast in the gallery's build.
 
 ## Nothing sent elsewhere
@@ -74,5 +74,5 @@ colour pairs are checked against WCAG AAA contrast in the gallery's build.
 No analytics, fonts or scripts load from another host. The try-it page
 checks a sample file inside your browser and uploads nothing.
 
-Clearwell is a fictional brand. The Banking theme is one of many in the
+Banking is a fictional brand. The Banking theme is one of many in the
 [gallery of Static Site Generator themes](https://themes.static-site-generator.com/).

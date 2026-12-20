@@ -1,23 +1,23 @@
 ---
-name: "Linnet"
-short_name: "Linnet"
-keywords: "daily entries, linnet, archive, one a day"
-author: "Linnet"
+name: "Planner"
+short_name: "Planner"
+keywords: "daily entries, planner, archive, one a day"
+author: "Planner"
 language: "en-GB"
 schema: "page"
-title: "Write Down the Thought | Linnet"
-description: "A sample Linnet reflection on writing a thought down so it can wait until you are ready to return to it."
+title: "Write Down the Thought | Planner"
+description: "A sample Planner reflection on writing a thought down so it can wait until you are ready to return to it."
 layout: "quote"
 date: "2026-01-15"
 news_publication_date: "2026-01-15"
 og_type: "article"
-brand_name: "Linnet"
+brand_name: "Planner"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Linnet"
+copyright_holder: "Planner"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -36,7 +36,7 @@ banner: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q-1200.w
 
 > # Write it down. A thought kept on paper can wait for you.
 >
-> Linnet
+> Planner
 
 ## Give the thought a home
 

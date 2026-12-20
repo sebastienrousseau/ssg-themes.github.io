@@ -1,9 +1,9 @@
 # Platform: a company home with a family of products, a product page and
 # documentation pages. base_url is overridden by scripts/build.sh for the
 # gallery.
-site_name = "Your Company"
-site_title = "Your Company: tools your customers can check for themselves"
-site_description = "Your Company builds a family of open-source products, each with its own page, documentation and release notes."
+site_name = "Platform"
+site_title = "Platform: tools your customers can check for themselves"
+site_description = "Platform builds a family of open-source products, each with its own page, documentation and release notes."
 base_url = "https://example.com"
 language = "en-GB"
 

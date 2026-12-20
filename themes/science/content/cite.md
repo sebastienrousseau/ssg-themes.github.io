@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Cite Varilo and reproduce a result | Varilo"
-description: "How to cite Varilo in a paper with BibTeX or CITATION.cff, what to record so others can rerun your numbers, and sample work that cites it."
+name: "Science"
+short_name: "Science"
+title: "Cite Science and reproduce a result | Science"
+description: "How to cite Science in a paper with BibTeX or CITATION.cff, what to record so others can rerun your numbers, and sample work that cites it."
 keywords: "cite software, bibtex, citation.cff, reproducibility, research software"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "cite"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Cite"
-headline: "Cite Varilo and make your results reproducible"
+headline: "Cite Science and make your results reproducible"
 lead: "Citing the exact version you used gives credit to the maintainers and tells your readers which numbers to expect."
 nav_cite: "true"
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo is free software under the MIT licence."
+licence_note: "Science is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -70,9 +70,9 @@ footer_feature_6_label: "no_std and WebAssembly"
 Cite the version you used. This BibTeX entry is for 1.1.0:
 
 ```bibtex
-@software{varilo_1_1_0,
+@software{science_1_1_0,
   author  = {Example Co and contributors},
-  title   = {Varilo: random sampling for scientific Rust},
+  title   = {Science: random sampling for scientific Rust},
   version = {1.1.0},
   year    = {2026},
   url     = {https://example.com/your-library/source/}
@@ -87,7 +87,7 @@ File Format can offer the reference directly:
 ```text
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Varilo: random sampling for scientific Rust"
+title: "Science: random sampling for scientific Rust"
 version: 1.1.0
 authors:
   - name: "Example Co and contributors"
@@ -97,7 +97,7 @@ license: MIT
 
 ## What should I record to make a result reproducible?
 
-- The version of Varilo, pinned in `Cargo.lock`.
+- The version of Science, pinned in `Cargo.lock`.
 - Every seed passed to `Random::from_u64_seed`.
 - The build features in `Cargo.toml`, since some change which backend runs.
 - The Rust toolchain, from `rustc --version`.

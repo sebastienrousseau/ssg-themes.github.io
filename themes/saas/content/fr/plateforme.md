@@ -1,9 +1,9 @@
 ---
-name: "Joinery"
+name: "SaaS"
 short_name: "KN"
 title: "Plateforme | SaaS, thème de plateforme de travail"
-description: "La page de visite d'une plateforme de travail fictive : planifier, construire, relire et mesurer, dans la mise en page longue de Joinery."
-keywords: "joinery, visite de plateforme, page produit saas, thème ssg"
+description: "La page de visite d'une plateforme de travail fictive : planifier, construire, relire et mesurer, dans la mise en page longue de SaaS."
+keywords: "saas, visite de plateforme, page produit saas, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"

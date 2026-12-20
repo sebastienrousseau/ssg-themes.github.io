@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Fait avec Static Site Generator | Penwick"
-description: "Note de méthode de Penwick sur sa propre publication : Static Site Generator compile articles, publications et trois flux ; Skeletonic compose la colonne."
-keywords: "méthode de publication penwick, static site generator, skeletonic"
+title: "Fait avec Static Site Generator | Research"
+description: "Note de méthode de Research sur sa propre publication : Static Site Generator compile articles, publications et trois flux ; Skeletonic compose la colonne."
+keywords: "méthode de publication research, static site generator, skeletonic"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 news_publication_date: "2026-08-11"
@@ -72,5 +72,5 @@ niveau WCAG AAA en mode clair et en mode sombre.
 Lire un article ne déclenche aucune requête vers un autre domaine. Pas de
 script de mesure d’audience, pas de police hébergée ailleurs.
 
-Penwick est un centre fictif. Le thème Research figure avec les autres au
+Research est un centre fictif. Le thème Research figure avec les autres au
 catalogue de la [galerie de thèmes Static Site Generator](https://themes.static-site-generator.com/).

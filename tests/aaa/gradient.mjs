@@ -37,7 +37,7 @@ const SEL = [
   '.feat-hero .feat-cta .pill.ghost', '.feat-hero .hero-creds',
   // The Contact note sits over the clock's glow.
   '.contact-aside-note', '.contact-aside-note a',
-  // cycling: the crest caption, the text wordmark that stands in for a crest
+  // club: the crest caption, the text wordmark that stands in for a crest
   // image, and the subtitle sit on the dimmed hero
   // video (its poster when motion is reduced), which axe cannot rule on.
   '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',

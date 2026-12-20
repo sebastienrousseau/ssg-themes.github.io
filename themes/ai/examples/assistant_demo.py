@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Local-only demo of Sylvane's assistant endpoint; it does not call an AI model."""
+"""Local-only demo of AI's assistant endpoint; it does not call an AI model."""
 import json
 import os
 from functools import partial
@@ -36,7 +36,7 @@ class Handler(SimpleHTTPRequestHandler):
 def main():
     if not (SITE / 'index.html').is_file():
         raise SystemExit('Build the site into public/ai before starting the demo.')
-    port = int(os.environ.get('SYLVANE_DEMO_PORT', '8000'))
+    port = int(os.environ.get('AI_DEMO_PORT', '8000'))
     handler = partial(Handler, directory=str(SITE))
     with ThreadingHTTPServer(('127.0.0.1', port), handler) as server:
         print(f'Local demo: http://127.0.0.1:{port}/', flush=True)

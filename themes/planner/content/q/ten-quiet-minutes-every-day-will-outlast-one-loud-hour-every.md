@@ -1,23 +1,23 @@
 ---
-name: "Linnet"
-short_name: "Linnet"
-keywords: "daily entries, linnet, archive, one a day"
-author: "Linnet"
+name: "Planner"
+short_name: "Planner"
+keywords: "daily entries, planner, archive, one a day"
+author: "Planner"
 language: "en-GB"
 schema: "page"
-title: "Make Space for Daily Practice | Linnet"
-description: "A sample Linnet reflection on building a quiet daily practice and adapting it when life changes."
+title: "Make Space for Daily Practice | Planner"
+description: "A sample Planner reflection on building a quiet daily practice and adapting it when life changes."
 layout: "quote"
 date: "2026-01-14"
 news_publication_date: "2026-01-14"
 og_type: "article"
-brand_name: "Linnet"
+brand_name: "Planner"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Linnet"
+copyright_holder: "Planner"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -36,7 +36,7 @@ banner: "https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-1200.webp"
 
 > # Make room for a quiet practice, one day at a time.
 >
-> Linnet
+> Planner
 
 ## Make practice fit
 

@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Écrire aux mainteneurs de la bibliothèque | Varilo"
-description: "Comment joindre les mainteneurs de Varilo : un ticket pour une sortie biaisée, une adresse privée pour une faille du moteur sûr, sinon le formulaire."
+name: "Science"
+short_name: "Science"
+title: "Écrire aux mainteneurs de la bibliothèque | Science"
+description: "Comment joindre les mainteneurs de Science : un ticket pour une sortie biaisée, une adresse privée pour une faille du moteur sûr, sinon le formulaire."
 keywords: "contact, assistance, avis"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Joindre les mainteneurs de Varilo"
+headline: "Joindre les mainteneurs de Science"
 lead: "Un ticket public aide la personne suivante ; une faiblesse du générateur sûr demande un signalement privé."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -74,7 +74,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -121,7 +121,7 @@ label_made_with: "Fait avec Static Site Generator"
 ---
 - **Une sortie semble biaisée, ou une graine donne d'autres nombres sur une
   autre plateforme :** ouvrez un ticket dans le
-  [dépôt du code source de Varilo](https://example.com/your-library/source/)
+  [dépôt du code source de Science](https://example.com/your-library/source/)
   avec la graine, le moteur et les deux plateformes.
 - **Le moteur sûr pourrait être prédit :** signalez-le en privé, comme
   l'explique la [page sécurité](/fr/security/). N'utilisez ni ce formulaire

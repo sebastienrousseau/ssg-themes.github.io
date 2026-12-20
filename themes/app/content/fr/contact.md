@@ -1,15 +1,15 @@
 ---
-name: "Plumbline"
-title: "Assistance et contact Plumbline | Thème App"
-description: "Obtenir de l’aide pour Plumbline sur Mac ou Windows : ce qu’il faut vérifier d’abord, ce qu’il faut indiquer dans un message et le délai de réponse."
-keywords: "assistance application, aide, contact, Plumbline"
+name: "App"
+title: "Assistance et contact App | Thème App"
+description: "Obtenir de l’aide pour App sur Mac ou Windows : ce qu’il faut vérifier d’abord, ce qu’il faut indiquer dans un message et le délai de réponse."
+keywords: "assistance application, aide, contact, App"
 layout: "contact"
 date: "2026-12-20"
 translation_key: "support"
 breadcrumb_name: "Assistance"
 eyebrow: "Assistance"
 headline: "L’aide de ceux qui la conçoivent."
-lead: "Écrivez-nous pour un bogue, une licence ou une idée. Chaque message est lu par une personne qui travaille sur Plumbline."
+lead: "Écrivez-nous pour un bogue, une licence ou une idée. Chaque message est lu par une personne qui travaille sur App."
 form_action: "https://example.com/your-form-endpoint"
 label_form_name: "Votre nom"
 label_form_email: "Adresse e-mail"
@@ -27,7 +27,7 @@ app_version: "3.2.0"
 app_os: "macOS 13 ou version ultérieure, Windows 10 ou 11"
 app_price: "29"
 price_currency: "EUR"
-app_summary: "Plumbline est une règle d’écran fictive pour macOS et Windows qui mesure tailles, espacements et contrastes de couleur. Contenu d’exemple du thème App."
+app_summary: "App est une règle d’écran fictive pour macOS et Windows qui mesure tailles, espacements et contrastes de couleur. Contenu d’exemple du thème App."
 locale_path: "/app/fr/"
 base_path: "/app/"
 locale_suffix: "fr/"
@@ -35,7 +35,7 @@ en_current: ""
 fr_current: " aria-current=\"true\""
 lang_code: "FR"
 lang_change: "Changer de langue"
-label_home: "Accueil Plumbline"
+label_home: "Accueil App"
 label_menu: "Menu"
 label_nav: "Navigation principale"
 label_langs: "Langue"
@@ -57,26 +57,26 @@ slug_about: "a-propos"
 label_col_product: "Produit"
 label_col_support: "Assistance"
 label_col_legal: "Société"
-link_about: "À propos de Plumbline"
+link_about: "À propos d’App"
 link_contact: "Aide et contact"
 link_faq: "Questions et réponses"
 link_requirements: "Configuration requise"
 link_privacy: "Confidentialité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Une règle d’écran pour Mac et Windows : tailles, espacements et contrastes, mesurés là où ils s’affichent."
-footer_note: "Plumbline est une application fictive présentée par le thème App. Ses prix, versions, téléchargements et règles sont du contenu d’exemple."
+footer_note: "App est une application fictive présentée par le thème App. Ses prix, versions, téléchargements et règles sont du contenu d’exemple."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Avant d’écrire
 
-- Vérifiez que vous avez la dernière version : ouvrez Plumbline, puis **Rechercher des mises à jour** dans son menu.
+- Vérifiez que vous avez la dernière version : ouvrez App, puis **Rechercher des mises à jour** dans son menu.
 - Les [questions et réponses](/app/fr/#faq) traitent de l’essai, des licences et de l’autorisation Enregistrement de l’écran de macOS.
 - Les [notes de version](/app/fr/notes-de-version/) listent chaque correction par version.
 
 ## Ce qu’il faut indiquer
 
-Votre version de Plumbline, votre système (par exemple macOS 15.2 ou Windows 11 24H2) et les étapes qui mènent au problème. Une capture avec les mesures en dit souvent plus qu’un paragraphe.
+Votre version d’App, votre système (par exemple macOS 15.2 ou Windows 11 24H2) et les étapes qui mènent au problème. Une capture avec les mesures en dit souvent plus qu’un paragraphe.
 
 Nous répondons sous deux jours ouvrés, en français ou en anglais.

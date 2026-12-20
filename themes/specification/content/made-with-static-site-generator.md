@@ -1,6 +1,6 @@
 ---
-name: "Frontis"
-short_name: "Frontis"
+name: "Specification"
+short_name: "Specification"
 author: "Your Name"
 language: "en-GB"
 locale: "en_GB"
@@ -54,17 +54,17 @@ foot_c_2_label: "RSS feed"
 foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
-title: "Made with Static Site Generator | Frontis"
-description: "The Frontis library docs, from the code terminal hero to the filterable FAQ, are built by Static Site Generator and styled with Skeletonic."
+title: "Made with Static Site Generator | Specification"
+description: "The Specification library docs, from the code terminal hero to the filterable FAQ, are built by Static Site Generator and styled with Skeletonic."
 keywords: "static site generator, Skeletonic, library documentation"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "made-with-static-site-generator"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Frontis documentation"
+banner_alt: "Specification documentation"
 eyebrow: "Colophon"
-headline: "How the Frontis docs are made"
+headline: "How the Specification docs are made"
 lead: "A documentation site generated ahead of time, page by page."
 category: "Documentation"
 changefreq: "monthly"
@@ -72,7 +72,7 @@ priority: "0.3"
 schema_type: "WebPage"
 ---
 
-Frontis reads front matter for a living, so its own documentation is fitting proof: each guide and reference page is Markdown with a front-matter block, compiled into HTML by [Static Site Generator](https://static-site-generator.com/).
+Specification reads front matter for a living, so its own documentation is fitting proof: each guide and reference page is Markdown with a front-matter block, compiled into HTML by [Static Site Generator](https://static-site-generator.com/).
 
 ## What the build produces
 

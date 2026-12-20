@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Textes au long cours et références | Penwick"
+title: "Textes au long cours et références | Research"
 description: "Index de démonstration pour les textes au long cours et les documents de référence."
-keywords: "penwick publications, index de recherche, écriture technique"
+keywords: "research publications, index de recherche, écriture technique"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

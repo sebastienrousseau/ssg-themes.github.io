@@ -1,18 +1,18 @@
 {
   "pairs": [
     {
-      "q": "What is Sylvane?",
-      "a": "Sylvane is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.",
+      "q": "What is AI?",
+      "a": "AI is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.",
       "src": "/faq/"
     },
     {
-      "q": "Where can I download Sylvane?",
+      "q": "Where can I download AI?",
       "a": "Download the ZIP or tar.gz archive from getting started, or browse the theme source.",
       "src": "/faq/"
     },
     {
-      "q": "Does Sylvane include an AI assistant application?",
-      "a": "No. Sylvane provides the documentation interface. You can connect your own server if you want generated answers.",
+      "q": "Does AI include an AI assistant application?",
+      "a": "No. AI provides the documentation interface. You can connect your own server if you want generated answers.",
       "src": "/faq/"
     },
     {
@@ -56,22 +56,22 @@
       "src": "/faq/"
     },
     {
-      "q": "Does Sylvane support dark mode?",
+      "q": "Does AI support dark mode?",
       "a": "Yes. Readers can choose light or dark mode, or follow their device setting.",
       "src": "/faq/"
     },
     {
-      "q": "Qu’est-ce que Sylvane ?",
-      "a": "Sylvane est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.",
+      "q": "Qu’est-ce qu’AI ?",
+      "a": "AI est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.",
       "src": "/fr/faq/"
     },
     {
-      "q": "Où télécharger Sylvane ?",
+      "q": "Où télécharger AI ?",
       "a": "Les archives ZIP et tar.gz sont accessibles depuis les premiers pas.",
       "src": "/fr/faq/"
     },
     {
-      "q": "Sylvane comprend-il une application d’assistant IA ?",
+      "q": "AI comprend-il une application d’assistant IA ?",
       "a": "Non. Le thème fournit l’interface documentaire. Vous pouvez connecter votre propre serveur pour générer des réponses.",
       "src": "/fr/faq/"
     },

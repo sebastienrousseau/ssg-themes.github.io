@@ -1,6 +1,6 @@
 ---
 title: "Mentions légales | thème capital-investissement Investment"
-description: "Les mentions légales d'exemple de Halverton Capital, société fictive : aucune offre, aucun conseil, des chiffres illustratifs et ce qu'il faut ajouter."
+description: "Les mentions légales d'exemple d’Investment, société fictive : aucune offre, aucun conseil, des chiffres illustratifs et ce qu'il faut ajouter."
 keywords: "mentions légales capital-investissement, avertissement sur les risques"
 date: "2026-12-20"
 layout: "page"
@@ -8,8 +8,8 @@ changefreq: "yearly"
 translation_key: "legal"
 eyebrow: "Mentions légales"
 headline: "À lire avant de vous fier à ce site."
-lead: "Des mentions légales d'exemple. Halverton Capital n'existe pas, et cette page montre où une vraie société indique son statut, ses limites et ses risques."
-name: "Halverton Capital"
+lead: "Des mentions légales d'exemple. Investment n'existe pas, et cette page montre où une vraie société indique son statut, ses limites et ses risques."
+name: "Investment"
 short_name: "HC"
 author: "SSG Theme Suite"
 schema: "page"
@@ -27,7 +27,7 @@ en_current: ""
 fr_current: ' aria-current="true"'
 footer_note: "Un capital patient pour les entreprises de taille intermédiaire au Royaume-Uni et en France. Une société fictive qui sert d'exemple au thème Investment."
 cta_primary: "Nous contacter"
-label_home: "Accueil Halverton Capital"
+label_home: "Accueil Investment"
 label_nav: "Principale"
 label_langs: "Langue"
 label_theme: "Changer le thème de couleur"
@@ -40,7 +40,7 @@ label_read: "À lire"
 label_start: "Contact"
 label_demo_content: "Contenu de démonstration."
 label_legal_heading: "Mentions légales (exemple)"
-legal_notice: "Halverton Capital est une société fictive créée pour présenter ce thème. Elle n'est agréée ni réglementée par aucune autorité, ne gère aucun fonds et ne propose aucun produit ni service. Rien sur ce site ne constitue une offre, une sollicitation ni un conseil en investissement, juridique ou fiscal. Les chiffres, les entreprises et les personnes sont fictifs, et les performances passées ne préjugent pas des performances futures."
+legal_notice: "Investment est une société fictive créée pour présenter ce thème. Elle n'est agréée ni réglementée par aucune autorité, ne gère aucun fonds et ne propose aucun produit ni service. Rien sur ce site ne constitue une offre, une sollicitation ni un conseil en investissement, juridique ou fiscal. Les chiffres, les entreprises et les personnes sont fictifs, et les performances passées ne préjugent pas des performances futures."
 nav_approach: "Approche"
 nav_sectors: "Secteurs"
 nav_portfolio: "Portefeuille"
@@ -59,7 +59,7 @@ foot_made_with: "Fait avec Static Site Generator"
 ---
 ## À propos de ce site
 
-Halverton Capital est une société fictive créée pour présenter le thème
+Investment est une société fictive créée pour présenter le thème
 Investment. Elle n'est agréée ni réglementée par aucune autorité, ne gère
 aucun fonds et ne propose aucun produit ni service.
 

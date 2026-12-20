@@ -19,31 +19,24 @@ help:
 	@echo "  make build-docs       Build the Docs theme"
 	@echo "  make build-generator  Build the Generator theme"
 	@echo "  make build-app        Build the App theme"
-	@echo "  make build-fintech    Build the Fintech theme"
 	@echo "  make build-blog       Build the Blog theme"
 	@echo "  make build-advisor    Build the Advisor theme"
 	@echo "  make build-academic   Build the Academic theme"
 	@echo "  make build-cli        Build the CLI theme"
-	@echo "  make build-library    Build the Library theme"
 	@echo "  make build-audio      Build the Audio theme"
-	@echo "  make build-cryptography Build the Cryptography theme"
 	@echo "  make build-science    Build the Science theme"
 	@echo "  make build-payments   Build the Payments theme"
-	@echo "  make build-cycling    Build the Cycling theme"
+	@echo "  make build-club       Build the Club theme"
 	@echo "  make build-accounting Build the Accounting theme"
 	@echo "  make build-opensource Build the Opensource theme"
 	@echo "  make build-specification Build the Specification theme"
 	@echo "  make build-platform   Build the Platform theme"
 	@echo "  make build-font       Build the Font theme"
-	@echo "  make build-agency     Build the Agency theme"
 	@echo "  make build-planner    Build the Planner theme"
 	@echo "  make build-security   Build the Security theme"
-	@echo "  make build-gym        Build the Gym theme"
 	@echo "  make build-ai         Build the AI theme"
 	@echo "  make build-data       Build the Data theme"
-	@echo "  make build-manual     Build the Manual theme"
 	@echo "  make build-consulting Build the Consulting theme"
-	@echo "  make build-api        Build the API theme"
 	@echo "  make build-ide        Build the IDE theme"
 	@echo "  make build-banking    Build the Banking theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
@@ -60,7 +53,7 @@ build-blog:
 build-research:
 	@bash scripts/build.sh research
 
-.PHONY: build-fintech
+.PHONY:
 
 .PHONY: build-product build-dashboard build-investment build-ecommerce build-portfolio build-app build-generator build-advisor
 
@@ -85,16 +78,13 @@ build-saas:
 build-docs:
 	@bash scripts/build.sh docs
 
-build-fintech:
-	@bash scripts/build.sh fintech
-
 build-advisor:
 	@bash scripts/build.sh advisor
 
 build-ide:
 	@bash scripts/build.sh ide
 
-.PHONY: build-academic build-cli build-library build-audio build-cryptography build-science build-payments build-cycling build-accounting build-opensource build-specification build-platform build-font build-agency build-planner build-security build-gym build-ai build-banking build-data build-manual build-consulting build-api
+.PHONY: build-academic build-cli build-audio build-science build-payments build-club build-accounting build-opensource build-specification build-platform build-font build-planner build-security build-ai build-banking build-data build-consulting
 
 build-academic:
 	@bash scripts/build.sh academic
@@ -102,14 +92,8 @@ build-academic:
 build-cli:
 	@bash scripts/build.sh cli
 
-build-library:
-	@bash scripts/build.sh library
-
 build-audio:
 	@bash scripts/build.sh audio
-
-build-cryptography:
-	@bash scripts/build.sh cryptography
 
 build-science:
 	@bash scripts/build.sh science
@@ -117,8 +101,8 @@ build-science:
 build-payments:
 	@bash scripts/build.sh payments
 
-build-cycling:
-	@bash scripts/build.sh cycling
+build-club:
+	@bash scripts/build.sh club
 
 build-accounting:
 	@bash scripts/build.sh accounting
@@ -135,17 +119,11 @@ build-platform:
 build-font:
 	@bash scripts/build.sh font
 
-build-agency:
-	@bash scripts/build.sh agency
-
 build-planner:
 	@bash scripts/build.sh planner
 
 build-security:
 	@bash scripts/build.sh security
-
-build-gym:
-	@bash scripts/build.sh gym
 
 build-ai:
 	@bash scripts/build.sh ai
@@ -153,14 +131,8 @@ build-ai:
 build-data:
 	@bash scripts/build.sh data
 
-build-manual:
-	@bash scripts/build.sh manual
-
 build-consulting:
 	@bash scripts/build.sh consulting
-
-build-api:
-	@bash scripts/build.sh api
 
 build-app:
 	@bash scripts/build.sh app

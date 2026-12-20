@@ -1,6 +1,6 @@
 ---
-name: "Tessaro"
-short_name: "Tessaro"
+name: "Product"
+short_name: "Product"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 schema: "page"
@@ -13,12 +13,12 @@ label_explore: "Aero R1"
 language: "fr-FR"
 lang_code: "FR"
 lang_change: "Changer de langue"
-footer_note: "Tessaro est un fabricant de vélos fictif inventé pour ce thème. Les modèles, prix, dates et caractéristiques de ces pages sont des exemples."
+footer_note: "Product est un fabricant de vélos fictif inventé pour ce thème. Les modèles, prix, dates et caractéristiques de ces pages sont des exemples."
 cta_primary: "Précommander"
 locale_path: "/product/fr/"
 en_current: ""
 fr_current: " aria-current=\"true\""
-label_home: "Accueil Tessaro"
+label_home: "Accueil Product"
 label_menu: "Menu"
 label_nav: "Principal"
 label_langs: "Langue"
@@ -45,7 +45,7 @@ slug_about: "a-propos"
 slug_contact: "contact"
 slug_made_with: "fait-avec-static-site-generator"
 foot_made_with: "Fait avec Static Site Generator"
-title: "À propos du thème de lancement Product | Tessaro"
+title: "À propos du thème de lancement Product | Product"
 description: "Comment le thème Product présente un produit physique : ordre des pages, points forts, choix de finition, solutions de repli et marque d’exemple."
 keywords: "thème Product, page de lancement produit, thème SSG"
 layout: "page"
@@ -59,7 +59,7 @@ cur_support: ""
 cur_buy: ""
 eyebrow: "À propos du thème"
 headline: "Une page de lancement pour les objets que l’on tient en main."
-lead: "Product est un thème pour les fabricants qui lancent un produit physique, qu’il s’agisse d’un vélo, d’une enceinte, d’un appareil photo ou d’une bouilloire. Tessaro sert d’exemple."
+lead: "Product est un thème pour les fabricants qui lancent un produit physique, qu’il s’agisse d’un vélo, d’une enceinte, d’un appareil photo ou d’une bouilloire. Product sert d’exemple."
 ---
 
 ## Ce que font les pages
@@ -88,4 +88,4 @@ Les textes et les commandes atteignent les seuils de contraste WCAG AAA vérifi�
 
 ## La marque d’exemple
 
-Tessaro, ses trois vélos, leurs prix, leurs dates et leurs chiffres sont inventés. Remplacez-les, ainsi que les engagements de la section durabilité, par des faits que votre entreprise peut assumer.
+Product, ses trois vélos, leurs prix, leurs dates et leurs chiffres sont inventés. Remplacez-les, ainsi que les engagements de la section durabilité, par des faits que votre entreprise peut assumer.

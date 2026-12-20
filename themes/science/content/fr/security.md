@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Génération sûre et signalement de failles | Varilo"
-description: "Quel générateur de Varilo convient aux clés et aux jetons, ce que la bibliothèque ne promet pas sur le temps d'exécution, et le signalement privé."
+name: "Science"
+short_name: "Science"
+title: "Génération sûre et signalement de failles | Science"
+description: "Quel générateur de Science convient aux clés et aux jetons, ce que la bibliothèque ne promet pas sur le temps d'exécution, et le signalement privé."
 keywords: "sécurité, aléatoire cryptographiquement sûr, signalement de vulnérabilité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Utiliser Varilo pour des secrets"
+headline: "Utiliser Science pour des secrets"
 lead: "Les générateurs rapides sont prévisibles par conception. Voici lequel choisir pour les secrets, et comment signaler une faiblesse."
 nav_security: "true"
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -74,7 +74,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -130,7 +130,7 @@ des mots de passe.
 ## Ce qui n'est pas promis
 
 Un temps d'exécution constant. Des méthodes comme l'échantillonnage par
-rejet prennent un nombre d'étapes variable : n'utilisez pas Varilo là où la
+rejet prennent un nombre d'étapes variable : n'utilisez pas Science là où la
 durée pourrait trahir un secret.
 
 ## Signaler une faiblesse

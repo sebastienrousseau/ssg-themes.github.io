@@ -1,5 +1,5 @@
 ---
-name: "Belvedere"
+name: "Dashboard"
 author: "SSG Theme Suite"
 schema: "page"
 changefreq: "weekly"
@@ -13,12 +13,12 @@ language: "en-GB"
 lang_code: "EN"
 lang_change: "Change language"
 brand_tagline: "MCP estate · sample"
-footer_note: "Belvedere is a fictional company. Every name, host and figure on these pages is sample data."
+footer_note: "Dashboard is a fictional company. Every name, host and figure on these pages is sample data."
 locale_path: "/dashboard/"
 en_current: ' aria-current="true"'
 fr_current: ""
 label_skip: "Skip to main content"
-label_home: "Belvedere overview"
+label_home: "Dashboard overview"
 label_menu: "Menu"
 label_nav: "Workspace"
 label_langs: "Language"
@@ -37,7 +37,7 @@ label_footer_nav: "Workspace pages"
 label_breadcrumb: "Breadcrumb"
 slug_made_with: "made-with-static-site-generator"
 foot_made_with: "Made with Static Site Generator"
-crumb_root: "Belvedere · MCP estate"
+crumb_root: "Dashboard · MCP estate"
 nav_group_monitor: "Monitor"
 nav_group_configure: "Configure"
 nav_group_help: "Help"
@@ -72,7 +72,7 @@ keys_help: "Show this list"
 keys_toggle: "Single-key shortcuts"
 keys_toggle_hint: "Turn off if they clash with your screen reader or speech input."
 drawer_close: "Close details"
-title: "About the Dashboard theme and its panels | Belvedere"
+title: "About the Dashboard theme and its panels | Dashboard"
 description: "What the Dashboard theme is for, the pages and panels it ships, how sample data gets in, and the keyboard and accessibility rules it keeps."
 keywords: "dashboard theme, admin template, static dashboard, SSG theme"
 layout: "page"
@@ -86,7 +86,7 @@ lead: "An admin and operations dashboard you publish as static pages: the shell 
 
 Dashboard lays out a status, security or operations report the way a product console does. A sidebar groups the pages into Monitor, Configure and Help. A top bar holds search, the sample-data badge, language, colour mode and the account menu. Every page then opens with its title, one line on what it answers, and the panels in order of urgency.
 
-The demonstration is the MCP estate of Belvedere, a fictional company: three agents, five servers on example domains, eight findings and two weeks of invented traffic. Every figure is sample data. Replace it with your own before you publish.
+The demonstration is the MCP estate of Dashboard, a fictional company: three agents, five servers on example domains, eight findings and two weeks of invented traffic. Every figure is sample data. Replace it with your own before you publish.
 
 ## The pages
 

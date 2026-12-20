@@ -1,13 +1,13 @@
 ---
 title: "Get Started: Download and Set Up the Docs"
-description: "Download Sylvane, explore its layouts and content, and prepare your documentation site with searchable guides and your own brand."
+description: "Download AI, explore its layouts and content, and prepare your documentation site with searchable guides and your own brand."
 keywords: "AI, documentation theme, installation, static site generator"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 locale: "en_GB"
-name: "Sylvane"
+name: "AI"
 category: "getting-started"
 alternate_en: "getting-started/"
 alternate_fr: "fr/getting-started/"
@@ -15,9 +15,9 @@ translation_key: "getting-started"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -93,11 +93,11 @@ t_built_with: "Built with"
 # End of theme chrome.
 ---
 
-Sylvane gives your documentation a clear starting point: responsive layouts, search, a question-and-answer panel and light and dark themes. It is a documentation theme, not an AI assistant application.
+AI gives your documentation a clear starting point: responsive layouts, search, a question-and-answer panel and light and dark themes. It is a documentation theme, not an AI assistant application.
 
 ## Get the theme
 
-Download the [Sylvane ZIP archive](https://themes.static-site-generator.com/downloads/ai.zip) or [tar.gz archive](https://themes.static-site-generator.com/downloads/ai.tar.gz). You can also browse the [theme source](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/ai).
+Download the [AI ZIP archive](https://themes.static-site-generator.com/downloads/ai.zip) or [tar.gz archive](https://themes.static-site-generator.com/downloads/ai.tar.gz). You can also browse the [theme source](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/ai).
 
 ## Build a local copy
 
@@ -121,7 +121,7 @@ The `_layouts/` directory holds the page layouts and styles. Write pages in `con
 
 ## Make it your own
 
-1. Replace the Sylvane branding, navigation and sample pages with your own product information.
+1. Replace the AI branding, navigation and sample pages with your own product information.
 2. Set your site URL in the generator configuration and verify page titles and descriptions.
 3. Rebuild the search and question indexes after changing the content.
 4. Build and review your site at different screen sizes, then test navigation and links.

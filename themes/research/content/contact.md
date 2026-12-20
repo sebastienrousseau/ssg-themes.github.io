@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Corrections and enquiries | Penwick"
-description: "Send the Penwick editorial desk a correction or an enquiry through a plain HTML form that needs no JavaScript and loads no third-party script."
-keywords: "penwick contact, corrections"
+title: "Corrections and enquiries | Research"
+description: "Send the Research editorial desk a correction or an enquiry through a plain HTML form that needs no JavaScript and loads no third-party script."
+keywords: "research contact, corrections"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

@@ -12,7 +12,7 @@ locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
 fr_current: ' aria-current="true"'
-name: "Margelle"
+name: "Blog"
 short_name: "MG"
 tagline: "Dans les coulisses d’un magazine indépendant."
 slug_archive: "archives"
@@ -40,13 +40,13 @@ nf_lead: "Le lien est peut-être ancien, ou l'article a été renommé. Les arch
 nf_cta: "Retour au blog"
 footer_note: "Un thème de magazine éditorial pour Static Site Generator, publié sous licence MIT. Les articles et leurs auteurs sont des exemples fictifs."
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
-screenshot_alt: "La page d’accueil de Margelle : un article à la une avec une grande photo, une grille des derniers articles et des tuiles de rubriques, sous un logotype centré."
+screenshot_alt: "La page d’accueil de Blog : un article à la une avec une grande photo, une grille des derniers articles et des tuiles de rubriques, sous un logotype centré."
 translation_key: "made-with-static-site-generator"
-title: "Fait avec Static Site Generator | Margelle"
-description: "Le colophon de Margelle : Static Site Generator transforme chaque article en page et en entrée de flux, Skeletonic compose les colonnes du magazine."
-keywords: "colophon margelle, static site generator, skeletonic"
+title: "Fait avec Static Site Generator | Blog"
+description: "Le colophon de Blog : Static Site Generator transforme chaque article en page et en entrée de flux, Skeletonic compose les colonnes du magazine."
+keywords: "colophon blog, static site generator, skeletonic"
 eyebrow: "Colophon"
-headline: "Comment Margelle part à l’impression"
+headline: "Comment Blog part à l’impression"
 lead: "Un magazine a besoin d’un imprimeur. Le nôtre est un générateur de site statique, et la composition vient d’une petite feuille de style."
 layout: "page"
 label_theme_light: "Clair"
@@ -85,7 +85,7 @@ dans le [projet Static Site Generator sur GitHub](https://github.com/sebastienro
 ## La composition
 
 La longue justification en romain, la grille des articles et l’encadré de
-sommaire partent de [Skeletonic](https://skeletonic.com/), un cadre CSS compact. Margelle y
+sommaire partent de [Skeletonic](https://skeletonic.com/), un cadre CSS compact. Blog y
 ajoute sa palette et son échelle typographique, et la construction vérifie
 chaque couple de couleurs au niveau WCAG AAA pour que les dossiers restent
 lisibles en mode clair comme en mode sombre.
@@ -96,5 +96,5 @@ Ni pixel de suivi, ni police tierce, ni module de commentaires hébergé
 ailleurs. Le formulaire de lettre d’information est une démonstration : il
 n’envoie rien tant qu’un site n’y a pas mis sa propre adresse.
 
-Margelle et ses contributeurs sont fictifs. D’autres mises en page de ce
+Blog et ses contributeurs sont fictifs. D’autres mises en page de ce
 genre attendent dans la [galerie de thèmes Static Site Generator](https://themes.static-site-generator.com/).

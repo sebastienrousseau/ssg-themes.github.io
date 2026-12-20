@@ -1,9 +1,9 @@
 ---
-name: "Joinery"
+name: "SaaS"
 short_name: "KN"
 title: "Platform tour | SaaS work platform theme"
 description: "A product-tour page for a fictional work platform: plan, build, review and report, set in the SaaS theme's prose layout at full length."
-keywords: "joinery platform page, product tour example"
+keywords: "saas platform page, product tour example"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"

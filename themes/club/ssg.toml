@@ -1,0 +1,21 @@
+# Club: a site-tier theme for a sports club, with sample
+# pages. base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Club"
+site_title = "Club: Ride further, together"
+site_description = "Club offers structured training and friendly group rides for cyclists of every level."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/club/content"
+template_dir = "themes/club/_layouts"
+output_dir = "public/club"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

@@ -1,6 +1,6 @@
-# Ondalo sample site. A real site sets its own name, title and
+# Audio sample site. A real site sets its own name, title and
 # description here. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "Ondalo"
+site_name = "Audio"
 site_title = "Audio: a theme for audio analysis product websites"
 site_description = "Sample product site for an audio and signal tool: a command-line tool that records audio, transcribes speech and measures the signal."
 base_url = "https://example.com"

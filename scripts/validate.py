@@ -37,12 +37,11 @@ from pathlib import Path
 CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfolio", "Publication")
 
 THEMES = (
-    "research", "product", "dashboard", "investment", "ecommerce", "portfolio",
-    "saas", "docs", "fintech", "app", "generator", "blog", "advisor",
-    "ide", "academic", "cli", "library", "audio", "cryptography", "science",
-    "payments", "cycling", "accounting", "opensource", "specification", "platform", "font",
-    "agency", "planner", "security", "gym", "ai", "banking",
-    "data", "manual", "consulting", "api",
+    "research", "product", "dashboard", "investment", "ecommerce",
+    "portfolio", "saas", "docs", "app", "generator", "blog", "advisor",
+    "ide", "academic", "cli", "audio", "science", "payments", "club",
+    "accounting", "opensource", "specification", "platform", "font",
+    "planner", "security", "ai", "banking", "data", "consulting",
 )
 
 REQUIRED_FILES = (
@@ -132,10 +131,10 @@ FORBIDDEN = (
 # A site keeps its brand in its own config and front matter. The gallery's
 # own repository and the generator credit are the only owner URLs allowed.
 ANONYMOUS_THEMES = (
-    "audio", "cli", "cycling", "generator", "library", "cryptography", "payments",
-    "academic", "science", "app", "accounting", "opensource", "specification", "platform",
-    "font", "agency", "planner", "security", "gym", "ai", "banking",
-    "data", "manual", "consulting", "api",
+    "audio", "cli", "club", "generator", "payments", "academic",
+    "science", "app", "accounting", "opensource", "specification",
+    "platform", "font", "planner", "security", "ai", "banking", "data",
+    "consulting",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -322,110 +321,87 @@ def tracked_junk(root: Path) -> list[str]:
 # guards against, and it is invisible without a check because the build
 # succeeds either way.
 # The brand-named themes were renamed on 2026-12-08; the slugs below had
-# been deployed from main. A rename whose theme was later retired points
-# straight at that theme's closest kept theme. Keep in step with
+# been deployed from main. A rename whose theme was later retired is
+# listed with the retired themes instead. Keep in step with
 # LEGACY_RENAMES in build.sh. The themes were renamed again on 2026-12-20,
 # each to the one-word keyword it is searched for; those slugs follow.
 LEGACY_PATHS = {
     "assistant": "ai",
     "audioanalyser": "audio",
     "corrallib": "cli",
-    "crypto-service": "cryptography",
-    "jspassgen-site": "library",
     "jspassgen": "generator",
-    "kyberlib": "cryptography",
     "pain001": "payments",
     "passmcp": "app",
-    "rustlogs": "library",
     "sebastienrousseau": "academic",
     "vrdlib": "science",
     "almanac": "planner",
-    "arena": "gym",
     "atlas": "research",
     "avela": "ai",
     "cadence": "product",
     "control-centre": "dashboard",
     "counsel": "consulting",
     "covenant": "investment",
-    "enclave": "cryptography",
     "entropy": "science",
     "fleet": "cli",
     "hearth": "ecommerce",
     "kairo": "portfolio",
     "keyless": "security",
-    "keystone": "library",
     "kinetic": "saas",
-    "lapis": "api",
     "launch": "opensource",
     "lucid": "docs",
     "metadata": "specification",
     "orbit": "platform",
     "passphrase": "generator",
-    "prism": "fintech",
     "profile": "academic",
     "relay": "app",
     "remit": "payments",
-    "ride": "cycling",
+    "ride": "club",
     "settlement": "banking",
     "specimen": "font",
     "spectrum": "audio",
     "stablo": "blog",
     "statement": "accounting",
     "steward": "advisor",
-    "studio": "agency",
     "voxt": "ide",
     "workspace": "data",
+    "cycling": "club",
 }
 # Renamed themes whose French root (/<slug>/fr/) also keeps a stub.
 LEGACY_WITH_FR = frozenset({
     "atlas", "avela", "cadence", "control-centre", "counsel", "covenant",
-    "enclave", "entropy", "fleet", "hearth", "kairo", "keystone", "kinetic",
-    "lapis", "lucid", "passphrase", "prism", "profile", "relay", "remit",
-    "settlement", "spectrum", "stablo", "steward", "voxt",
+    "entropy", "fleet", "hearth", "kairo", "kinetic", "lucid", "passphrase",
+    "profile", "relay", "remit", "settlement", "spectrum", "stablo",
+    "steward", "voxt",
 })
 
-# Retired themes and the closest kept theme their paths redirect to.
-# Velocity was retired on 2026-12-08, the rest on 2026-12-20. Keep in step
-# with RETIRED_THEMES in build.sh, as are the ones whose French root
-# (/<slug>/fr/) also keeps a stub.
-RETIRED_PATHS = {
-    "velocity": "saas",
-    "apex": "consulting",
-    "cipher": "generator",
-    "curio": "ecommerce",
-    "digest": "cryptography",
-    "document": "docs",
-    "handbook": "manual",
-    "intent": "portfolio",
-    "journal": "library",
-    "kaishi": "saas",
-    "noir": "ecommerce",
-    "passkey": "generator",
-    "pipeline": "docs",
-    "quill": "blog",
-    "scaffold": "docs",
-    "signal": "saas",
-    "syntax": "library",
-    "toolkit": "library",
-    "vault": "cryptography",
-    "visage": "agency",
-    "vista": "saas",
-    "waveform": "audio",
-}
-# Deep pages of a retired theme that moved into a kept theme, as
-# old path: new path under public/. Each keeps a stub of its own, the only
-# pages besides the root stubs a retired slug may hold. Keep in step with
-# the retired-theme entries of PAGE_REDIRECTS in build.sh.
-RETIRED_PAGES = {
-    "waveform/examples": "audio/signal-views",
-    "waveform/getting-started": "audio/getting-started",
-    "waveform/api": "audio/documentation",
-}
-RETIRED_WITH_FR = frozenset({
-    "apex", "cipher", "curio", "document", "intent", "journal", "kaishi",
-    "noir", "passkey", "quill", "scaffold", "signal", "toolkit", "visage",
-    "vista",
-})
+# Retired themes and the closest kept theme their paths redirect to, and
+# the ones whose French root (/<slug>/fr/) also keeps a stub, read from
+# scripts/retired-themes.txt, the list build.sh writes their stubs from.
+# Their deep pages come from scripts/retired-pages.txt, as old path: new
+# path under public/; each keeps a stub of its own, the only pages besides
+# the root stubs a retired slug may hold.
+RETIRED_THEMES_FILE = Path(__file__).resolve().parent / "retired-themes.txt"
+RETIRED_PAGES_FILE = Path(__file__).resolve().parent / "retired-pages.txt"
+
+
+def data_rows(path: Path) -> list[list[str]]:
+    """The whitespace-separated fields of each line of `path`, skipping
+    blank and comment lines."""
+    return [
+        line.split() for line in path.read_text(encoding="utf-8").splitlines()
+        if line.strip() and not line.startswith("#")
+    ]
+
+
+def load_retired_pages(path: Path = RETIRED_PAGES_FILE) -> dict[str, str]:
+    """The `old new` pairs of `path`."""
+    return {old: new for old, new in data_rows(path)}
+
+
+RETIRED_ROWS = data_rows(RETIRED_THEMES_FILE)
+RETIRED_PATHS = {row[0]: row[1] for row in RETIRED_ROWS}
+RETIRED_WITH_FR = frozenset(row[0] for row in RETIRED_ROWS if row[2:] == ["fr"])
+RETIRED_PAGES = load_retired_pages()
 
 
 def site_theme_manifest(theme: Path) -> dict:

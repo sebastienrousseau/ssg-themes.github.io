@@ -1,6 +1,6 @@
 # SSG Themes
 
-> Thirty-seven production themes for Static Site Generator (SSG), spanning
+> Thirty production themes for Static Site Generator (SSG), spanning
 > publishing, portfolios, finance, commerce, health, sport and SaaS. Each has
 > its own design system and layout set, built on a shared template
 > architecture, with every accessibility and performance claim enforced by
@@ -19,7 +19,6 @@ every theme.
 - [Portfolio](https://themes.static-site-generator.com/portfolio/): creative-direction portfolio. Cinematic type, energetic orange geometry and substantial case studies.
 - [SaaS](https://themes.static-site-generator.com/saas/): multi-product SaaS and launch theme. Violet-to-cyan decoration, tabbed tour, five layouts.
 - [Docs](https://themes.static-site-generator.com/docs/): documentation theme in the U.S. Web Design System documentation-page pattern. Side navigation, in-page contents, English and French.
-- [Fintech](https://themes.static-site-generator.com/fintech/): financial-infrastructure marketing theme. Navy masthead with a disclosure mega-menu, sloped hero with product mock-ups, four semantic tints, four layouts.
 - [App](https://themes.static-site-generator.com/app/): MCP server and connector theme for protocol and server verification tools. Evidence tables, severity ledgers and a readout hero.
 - [Generator](https://themes.static-site-generator.com/generator/): password-generator app theme. Entropy estimators, offline Diceware tables and interactive configuration consoles.
 - [Blog](https://themes.static-site-generator.com/blog/): editorial blog theme. Centred wordmark, large featured cards, category labels and bylines, English and French.

@@ -122,7 +122,7 @@
   var subtotal = basket.querySelector('[data-basket-subtotal]');
   var status = basket.querySelector('[data-basket-status]');
   var currency = basket.dataset.currency || 'GBP';
-  var key = 'larchwood-basket-' + currency;
+  var key = 'ecommerce-basket-' + currency;
   var money = new Intl.NumberFormat(basket.dataset.locale || 'en-GB', { style: 'currency', currency: currency });
 
   function read() {

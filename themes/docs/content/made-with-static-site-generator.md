@@ -53,12 +53,12 @@ grp_start: "Get started"
 grp_guides: "Guides"
 grp_ref: "Reference"
 grp_releases: "Releases"
-name: "Tarnel"
-short_name: "Tarnel"
+name: "Docs"
+short_name: "Docs"
 version_label: "v0.1.0"
-footer_note: "Tarnel is a fictional sample brand. These pages document the Docs theme for Static Site Generator."
+footer_note: "Docs is a fictional sample brand. These pages document the Docs theme for Static Site Generator."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT or Apache-2.0."
-screenshot_alt: "The Docs portal theme, branded with the fictional Tarnel: a search-first home page with topic cards, and documentation pages with side navigation and an in-page contents list."
+screenshot_alt: "The Docs portal theme, branded with the fictional Docs: a search-first home page with topic cards, and documentation pages with side navigation and an in-page contents list."
 issues_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/issues"
 licence_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
 security_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/SECURITY.md"
@@ -66,11 +66,11 @@ label_security: "Security"
 search_placeholder: "Search the documentation"
 date: "2026-12-20"
 date_label: "20 December 2026"
-title: "Made with Static Site Generator | Tarnel docs"
-description: "Which parts of the Tarnel documentation Static Site Generator compiles, from side navigation to llms.txt, and what the Skeletonic stylesheet lays out."
+title: "Made with Static Site Generator | Docs"
+description: "Which parts of the Docs documentation Static Site Generator compiles, from side navigation to llms.txt, and what the Skeletonic stylesheet lays out."
 keywords: "docs theme colophon, static site generator, skeletonic css"
 translation_key: "made-with-static-site-generator"
-headline: "The toolchain under the Tarnel docs"
+headline: "The toolchain under the Docs documentation"
 lead: "A short reference for the toolchain under these docs: what compiles them, what styles them, and where each project lives."
 cur_install: ""
 cur_config: ""
@@ -102,7 +102,7 @@ writes static files only. Report problems or read the source in the
 
 Callouts, code blocks, tables and the three-column docs grid use
 [Skeletonic](https://skeletonic.com/) as their base. The Docs theme loads Skeletonic first and
-its own `styles.css` second, so a site can retheme Tarnel without touching
+its own `styles.css` second, so a site can retheme Docs without touching
 the base.
 
 ## Runtime
@@ -111,5 +111,5 @@ There is no server code. Search, copy buttons and code tabs are small
 scripts served from the same origin, and the pages read correctly with
 scripts switched off.
 
-Tarnel is a sample product. Compare other layouts in the
+Docs is a sample product. Compare other layouts in the
 [SSG themes gallery](https://themes.static-site-generator.com/).

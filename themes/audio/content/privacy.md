@@ -1,9 +1,9 @@
 ---
-name: "Ondalo"
-short_name: "Ondalo"
-title: "Privacy notice: your audio stays yours | Ondalo"
-description: "What the Ondalo site collects: no cookies, analytics or players, a colour choice in your browser, and contact messages you choose to send."
-keywords: "ondalo privacy, no cookies, audio privacy"
+name: "Audio"
+short_name: "Audio"
+title: "Privacy notice: your audio stays yours | Audio"
+description: "What the Audio site collects: no cookies, analytics or players, a colour choice in your browser, and contact messages you choose to send."
+keywords: "audio privacy, no cookies, audio privacy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "Ondalo privacy notice"
-lead: "The Ondalo site never hears your audio: no cookies, no analytics, no third-party requests."
-brand_name: "Ondalo"
-brand_word: "ondalo"
+headline: "Audio privacy notice"
+lead: "The Audio site never hears your audio: no cookies, no analytics, no third-party requests."
+brand_name: "Audio"
+brand_word: "audio"
 app_id: "app"
-app_name: "Ondalo"
+app_name: "Audio"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -99,7 +99,7 @@ pressing the button again, or leaving the page, turns the microphone off.
 
 ## The contact form
 
-Your name, email address and message reach Ondalo's maintainers and
+Your name, email address and message reach Audio's maintainers and
 are used to reply. The form takes text only, so no recording can be
 attached.
 

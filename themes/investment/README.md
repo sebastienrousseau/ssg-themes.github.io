@@ -9,7 +9,7 @@ insights, responsible investment and a closing contact section. The footer
 carries a sample legal notice, and an Important information page shows where
 a real firm states its regulatory status and risk warnings.
 
-The sample firm, Halverton Capital, is fictional, and so are its companies,
+The sample firm, Investment, is fictional, and so are its companies,
 people, figures and articles. Each is labelled as a sample, and nothing in
 the theme is investment advice.
 

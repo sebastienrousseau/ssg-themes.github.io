@@ -1,13 +1,13 @@
 ---
 title: "Configure Navigation, Search and the Assistant"
-description: "Configure Sylvane navigation, page metadata, local documentation search and an optional assistant endpoint for your static site."
-keywords: "Sylvane configuration, documentation search, metadata, assistant endpoint"
+description: "Configure AI navigation, page metadata, local documentation search and an optional assistant endpoint for your static site."
+keywords: "AI configuration, documentation search, metadata, assistant endpoint"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 locale: "en_GB"
-name: "Sylvane"
+name: "AI"
 category: "reference"
 alternate_en: "configuration/"
 alternate_fr: "fr/configuration/"
@@ -15,9 +15,9 @@ translation_key: "configuration"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -93,7 +93,7 @@ t_built_with: "Built with"
 # End of theme chrome.
 ---
 
-Sylvane uses page front matter for branding, navigation, metadata and interface labels. The shared `chrome/chrome.toml` file keeps those values consistent across pages.
+AI uses page front matter for branding, navigation, metadata and interface labels. The shared `chrome/chrome.toml` file keeps those values consistent across pages.
 
 ## Update the shared navigation
 
@@ -121,7 +121,7 @@ See the [search setup notes](https://github.com/sebastienrousseau/ssg-themes.git
 
 ## Connect an assistant endpoint
 
-Sylvane can use local documentation search without a model. To offer generated answers, configure `assistant_endpoint` as a same-origin URL. Your server must accept a JSON request such as `{"question":"How do I install it?"}` and return a JSON object such as `{"answer":"Follow the getting started guide."}`. The server is responsible for model integration and credentials. If the endpoint fails, the interface shows local documentation results instead.
+AI can use local documentation search without a model. To offer generated answers, configure `assistant_endpoint` as a same-origin URL. Your server must accept a JSON request such as `{"question":"How do I install it?"}` and return a JSON object such as `{"answer":"Follow the getting started guide."}`. The server is responsible for model integration and credentials. If the endpoint fails, the interface shows local documentation results instead.
 
 Never put API keys in a browser or a page’s front matter. Explain how questions are processed in your site’s privacy notice.
 

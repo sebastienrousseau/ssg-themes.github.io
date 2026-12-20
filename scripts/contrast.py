@@ -136,12 +136,11 @@ PAIRS = [
 ]
 
 THEMES = (
-    "research", "product", "dashboard", "investment", "ecommerce", "portfolio",
-    "saas", "docs", "fintech", "app", "generator", "blog", "advisor",
-    "cli", "library", "audio", "cryptography", "science", "payments", "cycling",
-    "accounting", "opensource", "specification", "platform", "font", "agency",
-    "planner", "security", "gym", "ai", "banking", "data",
-    "manual", "consulting", "api",
+    "research", "product", "dashboard", "investment", "ecommerce",
+    "portfolio", "saas", "docs", "app", "generator", "blog", "advisor",
+    "cli", "audio", "science", "payments", "club", "accounting",
+    "opensource", "specification", "platform", "font", "planner",
+    "security", "ai", "banking", "data", "consulting",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
@@ -187,29 +186,12 @@ IDE_MODES = (("dark", ":root"), ("light", '[data-theme="light"]'))
 # the AA *text* threshold applied to borders and focus rings. It is the
 # strictest defensible bar for non-text, and opt-in because raising it for
 # every theme would fail four of them on a rule they never claimed.
-# Tokens a theme declares beyond the shared vocabulary. Fintech's masthead,
-# hero and developer panel are navy in both schemes and carry their own
-# `--hero-*` inks, and its code window has its own `--code-*` colours. A
-# colour the gate does not name is a colour outside the gate — the reason
-# ide was checked under its own vocabulary rather than exempted — so these
-# are held to the same thresholds as the shared pairs.
+# Tokens a theme declares beyond the shared vocabulary, such as
+# Dashboard's severity palette. A colour the gate does not name is a colour
+# outside the gate — the reason ide was checked under its own vocabulary
+# rather than exempted — so these are held to the same thresholds as the
+# shared pairs.
 EXTRA_PAIRS = {
-    # api: the home banner, page bands and install terminal are navy in
-    # both schemes, so their inks are held against --hero-bg and the
-    # terminal's raised --hero-surface in every mode.
-    "api": [
-        ("--hero-ink", "--hero-bg", AAA_TEXT, "banner heading on navy"),
-        ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "banner lead on navy"),
-        ("--hero-accent", "--hero-bg", AAA_TEXT, "banner eyebrow and links on navy"),
-        ("--hero-accent", "--hero-bg", UI_NONTEXT, "banner focus ring against navy"),
-        ("--hero-line", "--hero-bg", UI_NONTEXT, "outline button border on navy"),
-        ("--hero-button-ink", "--hero-button-bg", AAA_TEXT, "banner primary button label"),
-        ("--hero-button-bg", "--hero-bg", UI_NONTEXT, "banner primary button against navy"),
-        ("--hero-ink", "--hero-surface", AAA_TEXT, "terminal command on raised navy"),
-        ("--hero-ink-soft", "--hero-surface", AAA_TEXT, "terminal tab label on raised navy"),
-        ("--hero-accent", "--hero-surface", AAA_TEXT, "selected terminal tab on raised navy"),
-        ("--hero-line", "--hero-surface", UI_NONTEXT, "terminal border against raised navy"),
-    ],
     # Dashboard's severity palette. Each level has a solid colour for
     # dots, ring arcs, flows and pill borders (non-text, 3:1 against every
     # surface it is drawn on) and a tint-and-ink pair for the pill label
@@ -248,90 +230,6 @@ EXTRA_PAIRS = {
     # accent tint, not the --on-accent-soft ink.
     "generator": [
         ("--accent", "--accent-soft", AAA_TEXT, "accent text on accent tint"),
-    ],
-    # Agency's hero band is deep navy in both schemes and carries its own
-    # inks, eyebrow, outline-button border and a white primary button.
-    "agency": [
-        ("--hero-ink", "--hero-bg", AAA_TEXT, "hero heading on navy"),
-        ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "hero lead on navy"),
-        ("--hero-accent", "--hero-bg", AAA_TEXT, "hero eyebrow on navy"),
-        ("--hero-accent", "--hero-bg", UI_NONTEXT, "hero focus ring against navy"),
-        ("--hero-line", "--hero-bg", UI_NONTEXT, "outline button border on navy"),
-        ("--hero-button-ink", "--hero-button-bg", AAA_TEXT, "hero primary button label"),
-        ("--hero-button-bg", "--hero-bg", UI_NONTEXT, "hero primary button against navy"),
-        ("--accent-hover", "--bg", AAA_TEXT, "hovered link on ground"),
-        ("--accent-ink", "--accent-hover", AAA_TEXT, "button label on hovered accent"),
-    ],
-    # gym: the top bar, home hero, closing band and footer stay dark
-    # in both modes and carry their own `--band-*` inks.
-    "gym": [
-        ("--band-ink", "--band", AAA_TEXT, "band text on band"),
-        ("--band-ink-soft", "--band", AAA_TEXT, "band secondary text on band"),
-        ("--band-ink", "--band-raised", AAA_TEXT, "band text on raised band"),
-        ("--band-ink-soft", "--band-raised", AAA_TEXT, "band secondary text on raised band"),
-        ("--band-accent", "--band", AAA_TEXT, "band accent text on band"),
-        ("--band-accent", "--band-raised", AAA_TEXT, "band accent text on raised band"),
-        ("--band-accent-ink", "--band-accent", AAA_TEXT, "band button label"),
-        ("--band-accent-ink", "--band-accent-hover", AAA_TEXT, "hovered band button label"),
-        ("--band-line", "--band", UI_NONTEXT, "band border against band"),
-        ("--band-line", "--band-raised", UI_NONTEXT, "band border against raised band"),
-        ("--band-accent", "--band", UI_NONTEXT, "band focus ring against band"),
-        ("--ink", "--surface-soft", AAA_TEXT, "body text on soft surface"),
-        ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
-        ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
-    ],
-    "fintech": [
-        ("--hero-ink", "--hero-bg", AAA_TEXT, "masthead text on navy"),
-        ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "masthead secondary text on navy"),
-        ("--hero-ink", "--hero-surface", AAA_TEXT, "masthead text on raised navy"),
-        ("--hero-ink-soft", "--hero-surface", AAA_TEXT, "masthead secondary text on raised navy"),
-        ("--hero-accent", "--hero-bg", AAA_TEXT, "eyebrow on navy"),
-        ("--hero-accent", "--hero-bg", UI_NONTEXT, "masthead focus ring against navy"),
-        ("--hero-accent", "--hero-surface", UI_NONTEXT, "masthead focus ring against raised navy"),
-        ("--hero-clay", "--hero-bg", AAA_TEXT, "developer eyebrow on navy"),
-        ("--hero-clay", "--hero-surface", AAA_TEXT, "notification title on raised navy"),
-        ("--hero-gold", "--hero-bg", AAA_TEXT, "wordmark dot on navy"),
-        ("--hero-line", "--hero-bg", UI_NONTEXT, "masthead border against navy"),
-        ("--hero-bg", "--hero-ink", AAA_TEXT, "hero button label on white"),
-        ("--code-plain", "--code-bg", AAA_TEXT, "code text"),
-        ("--code-keyword", "--code-bg", AAA_TEXT, "code keyword"),
-        ("--code-function", "--code-bg", AAA_TEXT, "code function"),
-        ("--code-string", "--code-bg", AAA_TEXT, "code string"),
-        ("--code-comment", "--code-bg", AAA_TEXT, "code comment"),
-        ("--code-comment", "--code-bar", AAA_TEXT, "code window title"),
-        ("--code-property", "--code-bg", AAA_TEXT, "code property"),
-        ("--code-number", "--code-bg", AAA_TEXT, "code number"),
-        ("--green-text", "--green-soft", AAA_TEXT, "green tag text on tint"),
-        ("--green-text", "--surface", AAA_TEXT, "green text on surface"),
-        ("--green-text", "--bg-soft", AAA_TEXT, "metric figure on soft ground"),
-        ("--green", "--surface", UI_NONTEXT, "green rule against surface"),
-        ("--green", "--bg-soft", UI_NONTEXT, "green rule against soft ground"),
-        ("--clay-text", "--clay-soft", AAA_TEXT, "clay tag text on tint"),
-        ("--clay-text", "--surface", AAA_TEXT, "clay label on surface"),
-        ("--gold-text", "--gold-soft", AAA_TEXT, "gold tag text on tint"),
-        ("--burgundy-text", "--burgundy-soft", AAA_TEXT, "burgundy tag text on tint"),
-        ("--ink-soft", "--bg-soft", AAA_TEXT, "secondary text on soft ground"),
-        ("--ink", "--bg-soft", AAA_TEXT, "body text on soft ground"),
-        ("--accent", "--bg-soft", AAA_TEXT, "link on soft ground"),
-        ("--ink-muted", "--bg-soft", AAA_TEXT, "muted text on soft ground"),
-        ("--line", "--bg-soft", UI_NONTEXT, "control border against soft ground"),
-        # The white glyph on each icon badge, against the *lightest* stop of
-        # that badge's gradient — the stop that decides whether the icon can
-        # be seen. WCAG 1.4.11 (3:1). These were literals inside the
-        # component rule until the gate could reach them, and two of them
-        # sat at 2.5:1.
-        ("--badge-ink", "--badge-blue-to", UI_NONTEXT, "glyph on the blue badge"),
-        ("--badge-ink", "--badge-clay-to", UI_NONTEXT, "glyph on the clay badge"),
-        ("--badge-ink", "--badge-green-to", UI_NONTEXT, "glyph on the green badge"),
-        ("--badge-ink", "--badge-gold-to", UI_NONTEXT, "glyph on the gold badge"),
-        ("--badge-ink", "--badge-burgundy-to", UI_NONTEXT, "glyph on the burgundy badge"),
-        ("--badge-ink", "--badge-navy-to", UI_NONTEXT, "glyph on the navy badge"),
-        ("--badge-ink", "--badge-blue-from", UI_NONTEXT, "glyph on the blue badge, dark stop"),
-        ("--badge-ink", "--badge-clay-from", UI_NONTEXT, "glyph on the clay badge, dark stop"),
-        ("--badge-ink", "--badge-green-from", UI_NONTEXT, "glyph on the green badge, dark stop"),
-        ("--badge-ink", "--badge-gold-from", UI_NONTEXT, "glyph on the gold badge, dark stop"),
-        ("--badge-ink", "--badge-burgundy-from", UI_NONTEXT, "glyph on the burgundy badge, dark stop"),
-        ("--badge-ink", "--badge-navy-from", UI_NONTEXT, "glyph on the navy badge, dark stop"),
     ],
 }
 

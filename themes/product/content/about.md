@@ -1,6 +1,6 @@
 ---
-name: "Tessaro"
-short_name: "Tessaro"
+name: "Product"
+short_name: "Product"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 schema: "page"
@@ -13,12 +13,12 @@ label_explore: "Aero R1"
 language: "en-GB"
 lang_code: "EN"
 lang_change: "Change language"
-footer_note: "Tessaro is a fictional bicycle maker invented for this theme. Every model, price, date and specification on these pages is sample content."
+footer_note: "Product is a fictional bicycle maker invented for this theme. Every model, price, date and specification on these pages is sample content."
 cta_primary: "Pre-order"
 locale_path: "/product/"
 en_current: " aria-current=\"true\""
 fr_current: ""
-label_home: "Tessaro home"
+label_home: "Product home"
 label_menu: "Menu"
 label_nav: "Main"
 label_langs: "Language"
@@ -45,7 +45,7 @@ slug_about: "about"
 slug_contact: "contact"
 slug_made_with: "made-with-static-site-generator"
 foot_made_with: "Made with Static Site Generator"
-title: "About the Product launch page theme | Tessaro"
+title: "About the Product launch page theme | Product"
 description: "How the Product theme presents a physical product launch: the page order, the sticky highlights, the finish picker, their fallbacks and the sample brand."
 keywords: "Product theme, product launch page design, SSG theme"
 layout: "page"
@@ -59,7 +59,7 @@ cur_support: ""
 cur_buy: ""
 eyebrow: "About this theme"
 headline: "A launch page for things you can hold."
-lead: "Product is a theme for makers launching a physical product, whether a bike, a speaker, a camera or a kettle. Tessaro is the sample."
+lead: "Product is a theme for makers launching a physical product, whether a bike, a speaker, a camera or a kettle. Product is the sample."
 ---
 
 ## What the pages do
@@ -88,4 +88,4 @@ Text and controls meet the WCAG AAA contrast targets that the gallery's gates ch
 
 ## The sample brand
 
-Tessaro, its three bikes and their prices, dates and figures are invented. Replace them, and the commitments in the sustainability section, with facts your company can stand behind.
+Product, its three bikes and their prices, dates and figures are invented. Replace them, and the commitments in the sustainability section, with facts your company can stand behind.

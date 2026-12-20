@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Confidentialité du site et de la bibliothèque | Varilo"
-description: "Le site de Varilo ne garde que votre choix de thème, transmet un message de contact à son service de formulaires, et la bibliothèque n'utilise jamais le réseau."
+name: "Science"
+short_name: "Science"
+title: "Confidentialité du site et de la bibliothèque | Science"
+description: "Le site de Science ne garde que votre choix de thème et transmet un message de contact à son service de formulaires ; la bibliothèque n'utilise pas le réseau."
 keywords: "confidentialité, politique de confidentialité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Ce que Varilo collecte, sur le site et dans votre code"
+headline: "Ce que Science collecte, sur le site et dans votre code"
 lead: "Un réglage du navigateur sur le site, un message seulement si vous en envoyez un, et rien du tout côté bibliothèque."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -73,7 +73,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -137,6 +137,6 @@ répondre.
 
 ## Dans votre programme
 
-Varilo ne fait aucune requête réseau. Quand elle prend sa graine auprès du
+Science ne fait aucune requête réseau. Quand elle prend sa graine auprès du
 système, elle interroge la source d'entropie locale, et rien de ce qu'elle
 produit ne quitte votre processus sans que votre code l'envoie.

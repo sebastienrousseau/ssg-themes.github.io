@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Les méthodes et leurs mathématiques | Varilo"
-description: "Les algorithmes de Varilo écrits en MathML : Xoshiro256++, entiers sans biais, flottants, tirages normaux et exponentiels, points quasi aléatoires."
+name: "Science"
+short_name: "Science"
+title: "Les méthodes et leurs mathématiques | Science"
+description: "Les algorithmes de Science écrits en MathML : Xoshiro256++, entiers sans biais, flottants, tirages normaux et exponentiels, points quasi aléatoires."
 keywords: "algorithmes, xoshiro256++, box-muller, quasi-monte-carlo, mathml"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -14,9 +14,9 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Méthodes"
 headline: "Les méthodes derrière chaque tirage"
-lead: "Chaque nombre renvoyé par Varilo vient d'une méthode publiée. Cette page énonce chacune, avec son équation et sa source."
+lead: "Chaque nombre renvoyé par Science vient d'une méthode publiée. Cette page énonce chacune, avec son équation et sa source."
 nav_methods: "true"
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -74,7 +74,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -134,7 +134,7 @@ son état.
 <h2 id="entiers-sans-biais">Des entiers sans biais</h2>
 
 Prendre un tirage *x* de 64 bits modulo *n* favorise les petites valeurs dès
-que *n* ne divise pas 2⁶⁴. Varilo rejette tout tirage supérieur ou égal au
+que *n* ne divise pas 2⁶⁴. Science rejette tout tirage supérieur ou égal au
 plus grand multiple de *n*, si bien que chaque valeur de [0, *n*) est
 équiprobable :
 
@@ -142,7 +142,7 @@ plus grand multiple de *n*, si bien que chaque valeur de [0, *n*) est
 
 <h2 id="nombres-flottants">Les nombres flottants</h2>
 
-Un double offre 53 bits de précision. Varilo garde les 53 bits de poids fort
+Un double offre 53 bits de précision. Science garde les 53 bits de poids fort
 d'un tirage et les met à l'échelle : le résultat tombe dans [0, 1) sur une
 grille régulière de pas 2⁻⁵³ :
 

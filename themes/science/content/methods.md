@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Methods and the maths behind them | Varilo"
-description: "The algorithms Varilo uses, written out in MathML: Xoshiro256++, unbiased integers, floats, normal and exponential draws and quasi-random points."
+name: "Science"
+short_name: "Science"
+title: "Methods and the maths behind them | Science"
+description: "The algorithms Science uses, written out in MathML: Xoshiro256++, unbiased integers, floats, normal and exponential draws and quasi-random points."
 keywords: "algorithms, xoshiro256++, box-muller, quasi-monte carlo, mathml"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -14,9 +14,9 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Methods"
 headline: "The methods behind each draw"
-lead: "Every number Varilo returns comes from a published method. This page states each one, with the equation and its source."
+lead: "Every number Science returns comes from a published method. This page states each one, with the equation and its source."
 nav_methods: "true"
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo is free software under the MIT licence."
+licence_note: "Science is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -78,14 +78,14 @@ and it is not cryptographically secure: enough output reveals the state.
 <h2 id="unbiased-integers">Unbiased integers</h2>
 
 Taking a 64-bit draw *x* modulo *n* favours small values whenever *n* does
-not divide 2⁶⁴. Varilo rejects any draw at or above the largest multiple of
+not divide 2⁶⁴. Science rejects any draw at or above the largest multiple of
 *n*, so every value in [0, *n*) is equally likely:
 
 <div class="sci-equation"><math display="block"><mi>x</mi><mo>&lt;</mo><msup><mn>2</mn><mn>64</mn></msup><mo>−</mo><mo>(</mo><msup><mn>2</mn><mn>64</mn></msup><mo lspace="0.3em" rspace="0.3em">mod</mo><mi>n</mi><mo>)</mo></math><span class="sci-eqno">(2)</span></div>
 
 <h2 id="floating-point-numbers">Floating-point numbers</h2>
 
-A double has 53 bits of precision. Varilo keeps the top 53 bits of a draw
+A double has 53 bits of precision. Science keeps the top 53 bits of a draw
 and scales them, so the result lies in [0, 1) on an even grid of step 2⁻⁵³:
 
 <div class="sci-equation"><math display="block"><mi>u</mi><mo>=</mo><mo>⌊</mo><mi>x</mi><mo>/</mo><msup><mn>2</mn><mn>11</mn></msup><mo>⌋</mo><mo>·</mo><msup><mn>2</mn><mrow><mo>−</mo><mn>53</mn></mrow></msup></math><span class="sci-eqno">(3)</span></div>

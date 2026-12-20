@@ -1,13 +1,13 @@
 ---
 title: "AI : thème de documentation IA avec recherche"
-description: "Créez une documentation claire avec Sylvane : guides adaptatifs, recherche locale, FAQ et connexion facultative à un service d’assistant."
+description: "Créez une documentation claire avec AI : guides adaptatifs, recherche locale, FAQ et connexion facultative à un service d’assistant."
 keywords: "AI, thème documentation IA, recherche documentaire, générateur de site statique"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "index"
 language: "fr"
 locale: "fr_FR"
-name: "Sylvane"
+name: "AI"
 category: "accueil"
 alternate_home: "true"
 alternate_fr: "fr/"
@@ -16,9 +16,9 @@ hero_lead: "Donnez vie à votre documentation avec des guides consultables, une 
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -117,14 +117,14 @@ badge_6: "Guide de configuration"
 
 ## Personnaliser le thème
 
-Sylvane est un thème de documentation statique pour aider les lecteurs à trouver rapidement des réponses. Il réunit des guides en français et en anglais, une recherche dans le navigateur et un service d’assistant facultatif. Utilisez la recherche locale seule ou connectez votre propre serveur pour générer des réponses. Le thème n’héberge ni modèle ni serveur.
+AI est un thème de documentation statique pour aider les lecteurs à trouver rapidement des réponses. Il réunit des guides en français et en anglais, une recherche dans le navigateur et un service d’assistant facultatif. Utilisez la recherche locale seule ou connectez votre propre serveur pour générer des réponses. Le thème n’héberge ni modèle ni serveur.
 
-<a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/ai.zip">Télécharger Sylvane · ZIP</a>
+<a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/ai.zip">Télécharger AI · ZIP</a>
 
 ## Pour aller plus loin
 
 <div class="landing-links">
-<a class="landing-link-card" href="/fr/getting-started/"><h3>Premiers pas</h3><p>Téléchargez Sylvane et préparez votre documentation.</p></a>
+<a class="landing-link-card" href="/fr/getting-started/"><h3>Premiers pas</h3><p>Téléchargez AI et préparez votre documentation.</p></a>
 <a class="landing-link-card" href="/fr/configuration/"><h3>Configuration</h3><p>Configurez la navigation, la recherche et le service d’assistant facultatif.</p></a>
 <a class="landing-link-card" href="/fr/faq/"><h3>FAQ</h3><p>Trouvez des réponses pratiques sur le thème.</p></a>
 </div>

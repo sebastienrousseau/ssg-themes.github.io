@@ -1,6 +1,6 @@
 ---
-name: "Your Typeface"
-short_name: "Your Typeface"
+name: "Font"
+short_name: "Font"
 author: "Your Foundry"
 brand_lead: "Your"
 brand_tail: "Typeface"
@@ -14,7 +14,7 @@ org_name: "Your Foundry"
 org_url: "https://example.com/"
 org_same_as: ""
 copyright_years: "2026"
-typeface_name: "Your Typeface"
+typeface_name: "Font"
 typeface_description: "A humanist sans-serif typeface with upright and italic styles in five weights, and a Hebrew extension."
 typeface_designer: "Type Designer"
 typeface_designer_2: ""
@@ -29,11 +29,11 @@ nav_2_dir: "rtl"
 nav_3_label: "Licence"
 nav_3_url: "/licence/"
 nav_4_label: ""
-foot_a_1_label: "Your Typeface"
+foot_a_1_label: "Font"
 foot_a_1_url: "/"
 foot_a_1_lang: "en"
 foot_a_1_dir: "ltr"
-foot_a_2_label: "Your Typeface עברית"
+foot_a_2_label: "Font עברית"
 foot_a_2_url: "/hebrew/"
 foot_a_2_lang: "he"
 foot_a_2_dir: "rtl"
@@ -50,14 +50,14 @@ language: "en-GB"
 dir: "ltr"
 schema: "page"
 changefreq: "yearly"
-title: "Made with Static Site Generator | Your Typeface"
-description: "How the Your Typeface specimen site is built: Static Site Generator renders the Latin and Hebrew specimens, Skeletonic provides the base styles."
+title: "Made with Static Site Generator | Font"
+description: "How the Font specimen site is built: Static Site Generator renders the Latin and Hebrew specimens, Skeletonic provides the base styles."
 keywords: "type specimen site, static site generator, Skeletonic"
 eyebrow: "Colophon"
 headline: "Set in the typeface, built with Static Site Generator"
 lead: "A specimen site should show the letters, not the machinery. Here is the machinery, briefly."
 label_skip: "Skip to main content"
-label_home: "Your Typeface home"
+label_home: "Font home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_theme: "Colour theme"
@@ -97,7 +97,7 @@ so the letters stay the centre of every page.
 
 ## Placeholder names
 
-Your Typeface and Your Foundry are placeholders for your own type
+Font and Your Foundry are placeholders for your own type
 family and studio. The [SSG themes
 gallery](https://themes.static-site-generator.com/) shows the other
 designs made with the same generator.

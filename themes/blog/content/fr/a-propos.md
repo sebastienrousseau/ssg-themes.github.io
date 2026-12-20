@@ -12,7 +12,7 @@ locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
 fr_current: ' aria-current="true"'
-name: "Margelle"
+name: "Blog"
 short_name: "MG"
 tagline: "Dans les coulisses d’un magazine indépendant."
 slug_archive: "archives"
@@ -40,13 +40,13 @@ nf_lead: "Le lien est peut-être ancien, ou l'article a été renommé. Les arch
 nf_cta: "Retour au blog"
 footer_note: "Un thème de magazine éditorial pour Static Site Generator, publié sous licence MIT. Les articles et leurs auteurs sont des exemples fictifs."
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
-screenshot_alt: "La page d’accueil de Margelle : un article à la une avec une grande photo, une grille des derniers articles et des tuiles de rubriques, sous un logotype centré."
+screenshot_alt: "La page d’accueil de Blog : un article à la une avec une grande photo, une grille des derniers articles et des tuiles de rubriques, sous un logotype centré."
 translation_key: "about"
-title: "Le magazine et ses collaborateurs | Margelle"
-description: "Découvrez Margelle, magazine fictif, et la façon dont le thème présente un article : carte à la une, rubriques, autrices, sommaire et abonnement."
+title: "Le magazine et ses collaborateurs | Blog"
+description: "Découvrez Blog, magazine fictif, et la façon dont le thème présente un article : carte à la une, rubriques, autrices, sommaire et abonnement."
 keywords: "thème magazine blog, blog éditorial, auteurs"
 eyebrow: "Le magazine"
-headline: "À propos du magazine d'exemple Margelle"
+headline: "À propos du magazine d'exemple Blog"
 lead: "Un petit titre indépendant consacré à la fabrication des magazines, écrit pour remplir un thème éditorial de vrais articles."
 layout: "page"
 label_theme_light: "Clair"
@@ -72,7 +72,7 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-**Margelle** est un magazine indépendant fictif, et ce site est la
+**Blog** est un magazine indépendant fictif, et ce site est la
 démonstration livrée avec le thème Blog. Il suit celles et ceux qui
 fabriquent un petit titre imprimé : combien d'exemplaires commander, comment
 donner de la place aux photos, comment publier un numéro en deux langues.

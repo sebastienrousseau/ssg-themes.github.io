@@ -71,5 +71,28 @@ class RetiredPages(unittest.TestCase):
         )
 
 
+class RetiredPagesFile(unittest.TestCase):
+    def test_comments_and_blank_lines_are_skipped(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "pages.txt"
+            path.write_text(
+                "# a comment\n\nold/page new/page\nold/fr/page new\n#\n",
+                encoding="utf-8",
+            )
+            self.assertEqual(
+                validate.load_retired_pages(path),
+                {"old/page": "new/page", "old/fr/page": "new"},
+            )
+
+    def test_french_flag_marks_french_roots(self) -> None:
+        self.assertEqual(validate.RETIRED_PATHS["library"], "docs")
+        self.assertIn("library", validate.RETIRED_WITH_FR)
+        self.assertNotIn("manual", validate.RETIRED_WITH_FR)
+
+    def test_every_retired_page_belongs_to_a_retired_slug(self) -> None:
+        slugs = {old.split("/", 1)[0] for old in validate.RETIRED_PAGES}
+        self.assertEqual(slugs - set(validate.RETIRED_PATHS), set())
+
+
 if __name__ == "__main__":
     unittest.main()

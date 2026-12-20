@@ -4,7 +4,7 @@
 name = "Data"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "In-browser app and validator theme on the Fintech theme's design: a three-column workspace, a tabbed playground, a product home page, a notice page, a contact form and long-form content pages."
+description = "In-browser app and validator theme on the PRISM design: a three-column workspace, a tabbed playground, a product home page, a notice page, a contact form and long-form content pages."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/data/"
 

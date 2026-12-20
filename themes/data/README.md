@@ -1,7 +1,7 @@
 # Data
 
-A product-site theme for an in-browser app and validator, on the Fintech
-theme's design: a mega-menu top bar with a Developers panel, a product home page
+A product-site theme for an in-browser app and validator, on the PRISM
+design: a mega-menu top bar with a Developers panel, a product home page
 (hero, notice band, four audience tiles, four measured figures and an
 about briefing), a three-column **workspace** (sources, one input that
 works out what was pasted, exports), a tabbed **playground**, a notice
@@ -27,13 +27,13 @@ page with a countdown, a contact form, long-form content pages and a
 | `_layouts/deadline.html` | A notice page: a countdown band under the masthead, then the prose |
 | `_layouts/contact.html` | A contact form posting to `form_action`, with a honeypot and no CAPTCHA script |
 | `_layouts/page.html`, `404.html` | A content page with a "Save page" bookmark button, and the not-found page |
-| `_layouts/styles.css`, `main.js`, `theme-init.js` | The Fintech theme's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
-| `_layouts/data-prism.css`, `data-prism.js` | The product-site components layered on the Fintech design (copy buttons, tables, heading anchors, bookmarks) |
+| `_layouts/styles.css`, `main.js`, `theme-init.js` | The PRISM design's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
+| `_layouts/data-prism.css`, `data-prism.js` | The product-site components layered on the PRISM design (copy buttons, tables, heading anchors, bookmarks) |
 | `_layouts/components.css` | Status colours, terminal sessions, the notice band and countdown, the contact form, metric tiles and the footer assurance |
 | `_layouts/workspace.css`, `playground.css` | The two app frames, loaded only on the pages that set `nav_workspace` or `nav_playground` |
 | `_layouts/terminal.js` | Wraps `console` code blocks in terminal chrome titled with `short_name` |
 
-`content/` holds English sample pages for a fictional app ("Carnet").
+`content/` holds English sample pages for a fictional app ("Data").
 `assets/_root/` holds the files the layouts load from the site root: the
 Inter and JetBrains Mono subsets (SIL Open Font License 1.1), a sample
 `security.txt`, and the sample app in `app/`. The only image, the social

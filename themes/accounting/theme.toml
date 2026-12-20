@@ -4,7 +4,7 @@
 name = "Accounting"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Bank-statement parser theme on the Fintech theme's design: mega-menu navigation, a product home page and long-form content pages."
+description = "Bank-statement parser theme on the PRISM design: mega-menu navigation, a product home page and long-form content pages."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/accounting/"
 

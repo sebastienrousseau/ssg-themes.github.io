@@ -1,13 +1,13 @@
 ---
 title: "Configurer navigation, recherche et assistant"
-description: "Configurez la navigation, les métadonnées, la recherche locale et un service d’assistant facultatif pour votre site Sylvane."
-keywords: "configuration Sylvane, recherche documentaire, métadonnées, service assistant"
+description: "Configurez la navigation, les métadonnées, la recherche locale et un service d’assistant facultatif pour votre site AI."
+keywords: "configuration AI, recherche documentaire, métadonnées, service assistant"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "fr"
 locale: "fr_FR"
-name: "Sylvane"
+name: "AI"
 category: "référence"
 alternate_en: "configuration/"
 alternate_fr: "fr/configuration/"
@@ -15,9 +15,9 @@ translation_key: "configuration"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -95,7 +95,7 @@ label_made_with: "Fait avec Static Site Generator"
 # End of theme chrome.
 ---
 
-Sylvane utilise les métadonnées de chaque page pour l’identité, la navigation et les libellés. Le fichier `chrome/chrome.toml` permet de conserver des valeurs communes.
+AI utilise les métadonnées de chaque page pour l’identité, la navigation et les libellés. Le fichier `chrome/chrome.toml` permet de conserver des valeurs communes.
 
 ## Modifier la navigation
 
@@ -121,7 +121,7 @@ cp -R themes/ai/assets/_root/. public/ai/
 
 ## Connecter un service d’assistant
 
-La recherche fonctionne sans modèle. Pour générer des réponses, configurez `assistant_endpoint` avec une URL de même origine. Votre serveur reçoit un objet JSON comme `{"question":"Comment installer le thème ?"}` et renvoie une réponse comme `{"answer":"Consultez les premiers pas."}`. En cas d’échec, Sylvane affiche les résultats de la recherche locale.
+La recherche fonctionne sans modèle. Pour générer des réponses, configurez `assistant_endpoint` avec une URL de même origine. Votre serveur reçoit un objet JSON comme `{"question":"Comment installer le thème ?"}` et renvoie une réponse comme `{"answer":"Consultez les premiers pas."}`. En cas d’échec, AI affiche les résultats de la recherche locale.
 
 Conservez les clés API sur le serveur et expliquez le traitement des questions dans votre politique de confidentialité.
 

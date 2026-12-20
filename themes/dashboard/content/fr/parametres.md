@@ -1,5 +1,5 @@
 ---
-name: "Belvedere"
+name: "Dashboard"
 author: "SSG Theme Suite"
 schema: "page"
 changefreq: "weekly"
@@ -13,12 +13,12 @@ language: "fr-FR"
 lang_code: "FR"
 lang_change: "Changer de langue"
 brand_tagline: "Parc MCP · exemple"
-footer_note: "Belvedere est une entreprise fictive. Noms, hôtes et chiffres de ces pages sont des données d’exemple."
+footer_note: "Dashboard est une entreprise fictive. Noms, hôtes et chiffres de ces pages sont des données d’exemple."
 locale_path: "/dashboard/fr/"
 en_current: ""
 fr_current: ' aria-current="true"'
 label_skip: "Aller au contenu principal"
-label_home: "Vue d’ensemble de Belvedere"
+label_home: "Vue d’ensemble de Dashboard"
 label_menu: "Menu"
 label_nav: "Espace de travail"
 label_langs: "Langue"
@@ -37,7 +37,7 @@ label_footer_nav: "Pages de l’espace"
 label_breadcrumb: "Fil d’Ariane"
 slug_made_with: "fait-avec-static-site-generator"
 foot_made_with: "Fait avec Static Site Generator"
-crumb_root: "Belvedere · parc MCP"
+crumb_root: "Dashboard · parc MCP"
 nav_group_monitor: "Surveiller"
 nav_group_configure: "Configurer"
 nav_group_help: "Aide"
@@ -72,8 +72,8 @@ keys_help: "Afficher cette liste"
 keys_toggle: "Raccourcis à une touche"
 keys_toggle_hint: "Désactivez-les s’ils gênent votre lecteur d’écran ou la saisie vocale."
 drawer_close: "Fermer le détail"
-title: "Paramètres de l’espace et jetons d’accès | Belvedere"
-description: "Une page de paramètres d’exemple pour l’espace Belvedere : rangées groupées, interrupteurs de notification, jetons d’accès et zone sensible."
+title: "Paramètres de l’espace et jetons d’accès | Dashboard"
+description: "Une page de paramètres d’exemple pour l’espace Dashboard : rangées groupées, interrupteurs de notification, jetons d’accès et zone sensible."
 keywords: "page de paramètres, formulaire de réglages, jetons d’accès, thème d’administration"
 crumb: "Paramètres"
 headline: "Paramètres"
@@ -87,7 +87,7 @@ current_settings: "true"
 <form class="cc-settings-form" action="https://example.com/your-form-endpoint" method="post">
 <section class="cc-group" id="general" aria-labelledby="general-h"><h2 id="general-h">Général</h2><p class="cc-group-note">Comment cet espace se nomme et affiche l’heure.</p>
 <div class="cc-rows">
-<div class="cc-row"><label for="s-name">Nom de l’espace</label><input id="s-name" name="workspace" type="text" value="Belvedere" autocomplete="organization"/></div>
+<div class="cc-row"><label for="s-name">Nom de l’espace</label><input id="s-name" name="workspace" type="text" value="Dashboard" autocomplete="organization"/></div>
 <div class="cc-row"><label for="s-tz">Fuseau horaire</label><select id="s-tz" name="timezone"><option selected>UTC</option><option>Europe/London</option><option>Europe/Paris</option><option>America/New_York</option></select></div>
 <div class="cc-row"><label for="s-range">Période par défaut</label><select id="s-range" name="range"><option>7 derniers jours</option><option selected>14 derniers jours</option><option>30 derniers jours</option></select></div>
 </div></section>

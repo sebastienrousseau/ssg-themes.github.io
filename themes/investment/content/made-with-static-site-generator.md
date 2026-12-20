@@ -1,6 +1,6 @@
 ---
-title: "Made with Static Site Generator | Halverton Capital"
-description: "How the Halverton Capital sample site for private equity firms is built with Static Site Generator and styled with Skeletonic."
+title: "Made with Static Site Generator | Investment"
+description: "How the Investment sample site for private equity firms is built with Static Site Generator and styled with Skeletonic."
 keywords: "Static Site Generator, Skeletonic, private equity website"
 date: "2026-12-20"
 layout: "page"
@@ -8,8 +8,8 @@ changefreq: "yearly"
 translation_key: "made-with"
 eyebrow: "Made with Static Site Generator"
 headline: "How this firm website is built."
-lead: "The Halverton Capital demo is plain HTML and CSS, written once and published in English and French."
-name: "Halverton Capital"
+lead: "The Investment demo is plain HTML and CSS, written once and published in English and French."
+name: "Investment"
 short_name: "HC"
 author: "SSG Theme Suite"
 schema: "page"
@@ -27,7 +27,7 @@ en_current: ' aria-current="true"'
 fr_current: ""
 footer_note: "Patient capital for mid-market companies in the UK and France. A fictional sample firm for the Investment theme."
 cta_primary: "Get in touch"
-label_home: "Halverton Capital home"
+label_home: "Investment home"
 label_nav: "Primary"
 label_langs: "Language"
 label_theme: "Change colour theme"
@@ -40,7 +40,7 @@ label_read: "Read"
 label_start: "Contact"
 label_demo_content: "Demonstration content."
 label_legal_heading: "Important information (sample)"
-legal_notice: "Halverton Capital is a fictional firm created to demonstrate this theme. It is not authorised or regulated by any authority, manages no fund and offers no product or service. Nothing on this site is an offer, a solicitation, or investment, legal or tax advice. All figures, companies and people are illustrative, and past performance is not a guide to future returns."
+legal_notice: "Investment is a fictional firm created to demonstrate this theme. It is not authorised or regulated by any authority, manages no fund and offers no product or service. Nothing on this site is an offer, a solicitation, or investment, legal or tax advice. All figures, companies and people are illustrative, and past performance is not a guide to future returns."
 nav_approach: "Approach"
 nav_sectors: "Sectors"
 nav_portfolio: "Portfolio"
@@ -61,7 +61,7 @@ foot_made_with: "Made with Static Site Generator"
 
 [Static Site Generator](https://static-site-generator.com/) turns this
 theme's Markdown pages and front matter into static HTML. Each page of the
-Halverton Capital demo, from the criteria sheet to the important information
+Investment demo, from the criteria sheet to the important information
 notice, is a file a server can hand over as it is: no database and no
 application code run when a founder or an investor opens it. The project is
 open source on

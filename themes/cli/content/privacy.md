@@ -1,9 +1,9 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Privacy notice: no cookies, no analytics | Shoal"
-description: "What the Shoal site collects: no cookies or analytics, a colour choice kept in your browser, and contact messages only when you send one."
-keywords: "shoal privacy, no cookies, no analytics"
+name: "CLI"
+short_name: "CLI"
+title: "Privacy notice: no cookies, no analytics | CLI"
+description: "What the CLI site collects: no cookies or analytics, a colour choice kept in your browser, and contact messages only when you send one."
+keywords: "cli privacy, no cookies, no analytics"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "Shoal privacy notice"
-lead: "The Shoal site sets no cookies, runs no analytics and loads nothing from other hosts."
-brand_name: "Shoal"
-brand_word: "Shoal"
+headline: "CLI privacy notice"
+lead: "The CLI site sets no cookies, runs no analytics and loads nothing from other hosts."
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -109,10 +109,10 @@ It stays on your device; switch back to System to remove it.
 ## Messages you send
 
 The [contact form](/contact/) asks for your name, your email address and
-a message. They go to Shoal's maintainers and are used only to reply.
+a message. They go to CLI's maintainers and are used only to reply.
 
 ## The tool itself
 
-Shoal runs on your machine with your own Git host tokens, which this site
+CLI runs on your machine with your own Git host tokens, which this site
 never sees. The [security page](/security/) explains how the tool keeps
 them out of command lines.

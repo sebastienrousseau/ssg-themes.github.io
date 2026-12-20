@@ -1,7 +1,7 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Cas d'usage pour gérer de nombreux dépôts | Shoal"
+name: "CLI"
+short_name: "CLI"
+title: "Cas d'usage pour gérer de nombreux dépôts | CLI"
 description: "Quatre tâches que l'outil d'exemple fait bien, et celles pour lesquelles il n'est pas fait."
 keywords: "gérer de nombreux dépôts, espace de travail pour agent, changer d'hébergeur git, synchronisation git planifiée"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Cas d'usage"
 headline: "Quatre tâches que l'outil fait bien"
 lead: "Et, à la fin, celles pour lesquelles il n'est pas fait."
 nav_use_cases: "true"
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -96,7 +96,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Shoal"
+label_home: "Accueil de CLI"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -163,7 +163,7 @@ label_next: "Suivant"
 ---
 <h2 id="many-repositories">Vous avez des centaines de dépôts</h2>
 
-Un seul `shoal sync` clone ce qui manque, met à jour ce qui est en retard
+Un seul `cli sync` clone ce qui manque, met à jour ce qui est en retard
 et laisse le reste tranquille.
 
 <h2 id="coding-agents">Votre agent a besoin de tout l'espace de travail</h2>

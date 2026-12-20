@@ -45,7 +45,7 @@ Keys ending in `_html` are printed unescaped, so they may hold inline markup suc
 
 ## Sample content
 
-`content/` describes a sample tool called Bascule (at example.com): the home page, a guide page and the 404. The header, the hero heading and the favicon show the theme mark (`assets/marks/`) unless `logo` or `hero_mark` is set, and its Open Graph image is the theme screenshot (`banner_local`).
+`content/` describes a sample tool called Security (at example.com): the home page, a guide page and the 404. The header, the hero heading and the favicon show the theme mark (`assets/marks/`) unless `logo` or `hero_mark` is set, and its Open Graph image is the theme screenshot (`banner_local`).
 
 ## Accessibility
 

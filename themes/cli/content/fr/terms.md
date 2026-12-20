@@ -1,9 +1,9 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Conditions d'utilisation du site d'exemple | Shoal"
-description: "Les conditions du site d'exemple Shoal : des pages fournies en l'état, un produit et un éditeur fictifs, et la licence MIT pour les textes du thème."
-keywords: "conditions d'utilisation shoal, licence mit"
+name: "CLI"
+short_name: "CLI"
+title: "Conditions d'utilisation du site d'exemple | CLI"
+description: "Les conditions du site d'exemple CLI : des pages fournies en l'état, un produit et un éditeur fictifs, et la licence MIT pour les textes du thème."
+keywords: "conditions d'utilisation cli, licence mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation de Shoal"
+headline: "Conditions d'utilisation de CLI"
 lead: "Des conditions courtes pour la démonstration d'un outil de dépôts qui n'existe pas."
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Shoal"
+label_home: "Accueil de CLI"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -162,14 +162,14 @@ label_next: "Suivant"
 ---
 ## Utiliser ce site
 
-Ces pages décrivent Shoal, un outil d'exemple en ligne de commande. Elles
+Ces pages décrivent CLI, un outil d'exemple en ligne de commande. Elles
 sont fournies en l'état, à titre d'information. Le script d'installation,
 les noms de compte et les hébergeurs Git qui y figurent sont des
 exemples sur example.com, pas un logiciel à télécharger.
 
 ## Des noms fictifs
 
-Le produit Shoal et son éditeur, Example Co, sont inventés pour cette
+Le produit CLI et son éditeur, Example Co, sont inventés pour cette
 démonstration. Un vrai site construit avec le thème remplace les deux dans
 l'en-tête de ses pages.
 

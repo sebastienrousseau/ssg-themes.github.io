@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Licence and terms for the library and site | Varilo"
-description: "Varilo and its documentation site are under the MIT licence. What you may do with the code, the examples and the text, and where to ask."
+name: "Science"
+short_name: "Science"
+title: "Licence and terms for the library and site | Science"
+description: "Science and its documentation site are under the MIT licence. What you may do with the code, the examples and the text, and where to ask."
 keywords: "terms, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Varilo licence and terms"
+headline: "Science licence and terms"
 lead: "The MIT licence applies to the library, the dice-roll examples and the words on this site."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo is free software under the MIT licence."
+licence_note: "Science is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -65,7 +65,7 @@ footer_feature_6_label: "no_std and WebAssembly"
 ---
 ## Using the library
 
-Varilo is free software under the MIT licence: use, change and ship it in
+Science is free software under the MIT licence: use, change and ship it in
 open or closed products, keeping the copyright and licence notice. There is
 no warranty, including for the statistical quality of any backend.
 

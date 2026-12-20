@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Licence et conditions de la bibliothèque | Varilo"
-description: "Varilo et son site de documentation sont sous licence MIT. Ce que vous pouvez faire du code, des exemples et des textes, et à qui écrire."
+name: "Science"
+short_name: "Science"
+title: "Licence et conditions de la bibliothèque | Science"
+description: "Science et son site de documentation sont sous licence MIT. Ce que vous pouvez faire du code, des exemples et des textes, et à qui écrire."
 keywords: "conditions, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Licence et conditions de Varilo"
+headline: "Licence et conditions de Science"
 lead: "La licence MIT s'applique à la bibliothèque, aux exemples de lancer de dé et aux textes de ce site."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -73,7 +73,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -120,7 +120,7 @@ label_made_with: "Fait avec Static Site Generator"
 ---
 ## Utiliser la bibliothèque
 
-Varilo est un logiciel libre sous licence MIT : utilisez-la, modifiez-la
+Science est un logiciel libre sous licence MIT : utilisez-la, modifiez-la
 et livrez-la dans des produits ouverts ou fermés, en conservant la mention
 de copyright et de licence. Elle est fournie sans garantie, y compris sur la
 qualité statistique d'un moteur.

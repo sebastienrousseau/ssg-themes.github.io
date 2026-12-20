@@ -1,7 +1,7 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "MCP server for coding agents, read-only | Shoal"
+name: "CLI"
+short_name: "CLI"
+title: "MCP server for coding agents, read-only | CLI"
 description: "The sample tool's MCP server: your local clones, served read-only to coding agents."
 keywords: "mcp server, coding agent, local repositories, read-only"
 author: "SSG Theme Suite"
@@ -14,12 +14,12 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "MCP server"
 headline: "Your local workspace, served to coding agents"
-lead: "shoal mcp gives an agent every clone on the machine to search and read, without writing anything unless you allow it."
-brand_name: "Shoal"
-brand_word: "Shoal"
+lead: "cli mcp gives an agent every clone on the machine to search and read, without writing anything unless you allow it."
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -107,7 +107,7 @@ next_label: "Changelog"
 ## Start it
 
 ```bash
-shoal mcp
+cli mcp
 ```
 
 Point your MCP client at that command. It speaks MCP over standard input

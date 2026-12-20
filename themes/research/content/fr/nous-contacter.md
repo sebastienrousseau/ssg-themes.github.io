@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Corrections et demandes à la rédaction | Penwick"
-description: "Écrivez à la rédaction de Penwick pour signaler une correction ou poser une question, via un formulaire HTML simple, sans JavaScript ni script tiers."
-keywords: "penwick contact, corrections"
+title: "Corrections et demandes à la rédaction | Research"
+description: "Écrivez à la rédaction de Research pour signaler une correction ou poser une question, via un formulaire HTML simple, sans JavaScript ni script tiers."
+keywords: "research contact, corrections"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

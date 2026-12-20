@@ -1,6 +1,6 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
+name: "Science"
+short_name: "Science"
 title: "Science : thème pour bibliothèque scientifique"
 description: "Science est un thème SSG pour bibliothèques scientifiques et numériques, présenté avec un exemple en Rust : échantillonnage, lois, Monte-Carlo."
 keywords: "calcul scientifique, bibliothèque numérique, rust, échantillonnage aléatoire, monte-carlo"
@@ -18,8 +18,8 @@ hero_more: "Lire les méthodes"
 hero_more_href: "methods/"
 eyebrow: "Libre et open source, licence MIT"
 headline: "L'échantillonnage aléatoire reproductible pour le Rust scientifique."
-lead: "Varilo offre aux simulations, aux statistiques et au code Monte-Carlo un seul type Random : générateurs à graine, lois sans biais et suites à faible discrépance."
-brand_name: "Varilo"
+lead: "Science offre aux simulations, aux statistiques et au code Monte-Carlo un seul type Random : générateurs à graine, lois sans biais et suites à faible discrépance."
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -34,7 +34,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -73,7 +73,7 @@ footer_feature_5_anchor: "suites-quasi-aleatoires"
 footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-et-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
-install_label: "Façons d'installer Varilo"
+install_label: "Façons d'installer Science"
 install_tab_1_label: "cargo"
 install_tab_1_cmd: "cargo add your-library"
 install_tab_2_label: "Avec options"
@@ -174,9 +174,9 @@ example_3_anchor: "processus-de-poisson"
 example_3_text: "Tirez les intervalles exponentiels entre événements et comparez leur histogramme à la densité."
 cite_eyebrow: "Citer"
 cite_heading: "Citez la version utilisée"
-cite_lead: "Si Varilo a servi à vos recherches, citez-la avec son numéro de version pour que vos lecteurs puissent refaire vos calculs."
-cite_file: "varilo.bib"
-cite_bibtex: "@software\u007bvarilo_1_1_0,\n  author  \u003d \u007bExample Co and contributors\u007d,\n  title   \u003d \u007bVarilo: random sampling for scientific Rust\u007d,\n  version \u003d \u007b1.1.0\u007d,\n  year    \u003d \u007b2026\u007d,\n  url     \u003d \u007bhttps://example.com/your-library/source/\u007d,\n  note    \u003d \u007bSample entry\u007d\n\u007d"
+cite_lead: "Si Science a servi à vos recherches, citez-la avec son numéro de version pour que vos lecteurs puissent refaire vos calculs."
+cite_file: "science.bib"
+cite_bibtex: "@software\u007bscience_1_1_0,\n  author  \u003d \u007bExample Co and contributors\u007d,\n  title   \u003d \u007bScience: random sampling for scientific Rust\u007d,\n  version \u003d \u007b1.1.0\u007d,\n  year    \u003d \u007b2026\u007d,\n  url     \u003d \u007bhttps://example.com/your-library/source/\u007d,\n  note    \u003d \u007bSample entry\u007d\n\u007d"
 papers_heading: "Travaux qui la citent"
 papers_tag: "Exemples fictifs"
 paper_1: "Example, A. et Placeholder, B. (2026). <em>Intégration quasi-Monte-Carlo en Rust</em>. Sample Journal of Computation, 1(1)."
@@ -186,7 +186,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -232,9 +232,9 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-## Qu'est-ce que Varilo ?
+## Qu'est-ce que Science ?
 
-Varilo est une bibliothèque libre d'échantillonnage aléatoire pour Rust,
+Science est une bibliothèque libre d'échantillonnage aléatoire pour Rust,
 pensée pour le travail scientifique : simulations, statistiques et intégration
 Monte-Carlo. Un seul type `Random` couvre les entiers, les flottants, les
 mélanges, les lois de probabilité et les suites quasi aléatoires.
@@ -253,5 +253,5 @@ embarquées et WebAssembly.
 
 ## Qui la développe ?
 
-Varilo est écrite par les mainteneurs d'Example Co et ses
+Science est écrite par les mainteneurs d'Example Co et ses
 contributeurs. Leur histoire est sur la [page à propos](/fr/about/).

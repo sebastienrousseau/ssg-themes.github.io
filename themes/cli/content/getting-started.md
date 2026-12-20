@@ -1,7 +1,7 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Getting started: install, authenticate, clone | Shoal"
+name: "CLI"
+short_name: "CLI"
+title: "Getting started: install, authenticate, clone | CLI"
 description: "Install the sample tool, give it a token and clone your first account."
 keywords: "install, first clone, getting started"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Getting started"
 headline: "From install to an organised workspace"
 lead: "Three steps: install, authenticate, clone."
 nav_docs: "true"
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -106,7 +106,7 @@ next_label: "Examples"
 <h2 id="requirements">Requirements</h2>
 
 macOS 13 or later, Linux (glibc or musl) or Windows 10 or later, on x86-64
-or arm64. Shoal needs Git 2.30 or later and a token for each Git host you
+or arm64. CLI needs Git 2.30 or later and a token for each Git host you
 clone from.
 
 <h2 id="install">1. Install</h2>
@@ -126,20 +126,20 @@ irm https://example.com/install.ps1 | iex
 Homebrew:
 
 ```bash
-brew install example/tap/shoal
+brew install example/tap/cli
 ```
 
 ## 2. Authenticate
 
 ```bash
-export SHOAL_TOKEN=your-token
+export CLI_TOKEN=your-token
 ```
 
 ## 3. Clone
 
 ```bash
-shoal plan your-account
-shoal clone your-account
+cli plan your-account
+cli clone your-account
 ```
 
 `plan` shows what would happen without touching the disk. The

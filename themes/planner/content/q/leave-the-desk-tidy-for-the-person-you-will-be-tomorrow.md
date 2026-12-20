@@ -1,23 +1,23 @@
 ---
-name: "Linnet"
-short_name: "Linnet"
-keywords: "daily entries, linnet, archive, one a day"
-author: "Linnet"
+name: "Planner"
+short_name: "Planner"
+keywords: "daily entries, planner, archive, one a day"
+author: "Planner"
 language: "en-GB"
 schema: "page"
-title: "Make Tomorrow a Little Easier | Linnet"
-description: "A sample Linnet reflection on ending the day with a tidy desk and a welcoming space for tomorrow."
+title: "Make Tomorrow a Little Easier | Planner"
+description: "A sample Planner reflection on ending the day with a tidy desk and a welcoming space for tomorrow."
 layout: "quote"
 date: "2026-01-17"
 news_publication_date: "2026-01-17"
 og_type: "article"
-brand_name: "Linnet"
+brand_name: "Planner"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Linnet"
+copyright_holder: "Planner"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -36,7 +36,7 @@ banner: "https://cloudcdn.pro/stocks/images/daniel-leone-v7daTKlZzaw-1200.webp"
 
 > # Leave the desk tidy for the person you will be tomorrow.
 >
-> Linnet
+> Planner
 
 ## Make a gentle handover
 

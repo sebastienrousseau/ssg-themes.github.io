@@ -1,8 +1,8 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "How to benchmark a sync on your workspace | Shoal"
-description: "How to time a Shoal sync, a symbol lookup and a first clone on your own workspace, and what to publish alongside each figure."
+name: "CLI"
+short_name: "CLI"
+title: "How to benchmark a sync on your workspace | CLI"
+description: "How to time a CLI sync, a symbol lookup and a first clone on your own workspace, and what to publish alongside each figure."
 keywords: "performance, benchmark method"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,11 +15,11 @@ changefreq: "monthly"
 eyebrow: "Performance"
 headline: "How to measure it on your workspace"
 lead: "This sample page publishes no figures; it shows how a real site can present its own."
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -108,9 +108,9 @@ next_label: "How it works"
 
 | Measurement | How |
 | :--- | :--- |
-| Full sync, nothing changed | `time shoal sync` twice in a row |
-| Symbol lookup | `time shoal find YourType` |
-| First clone | `time shoal clone your-account` on an empty folder |
+| Full sync, nothing changed | `time cli sync` twice in a row |
+| Symbol lookup | `time cli find YourType` |
+| First clone | `time cli clone your-account` on an empty folder |
 
 ## Publish the method with the number
 

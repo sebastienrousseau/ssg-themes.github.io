@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
 title: "Research: a theme for research and essay publications"
 description: "Publish long-form work in a serif reading column, with visible recent writing and room for research notes and reference material."
-keywords: "penwick, editorial theme, knowledge hub, ssg theme, long-form publishing"
+keywords: "research, editorial theme, knowledge hub, ssg theme, long-form publishing"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"
@@ -71,7 +71,7 @@ gradient anywhere. The design gets out of the way.
 
 ## Structure over feed
 
-A knowledge hub needs durable pages more than it needs a stream. Penwick
+A knowledge hub needs durable pages more than it needs a stream. Research
 gives you an articles index, a papers index and an about page carrying
 editorial standards, all built from Markdown you control.
 

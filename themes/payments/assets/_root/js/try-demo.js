@@ -7,7 +7,7 @@
  * reviewer should be able to read this file top to bottom and confirm
  * that no function performs any network I/O. It reads CSV text into
  * records, ships the sample batches and the error scenarios, and writes
- * the error report. Every verdict comes from the virel library itself,
+ * the error report. Every verdict comes from the payments library itself,
  * running in the browser through try-engine.js: there is no second rule
  * engine here to drift from the one in the package.
  *

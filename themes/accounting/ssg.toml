@@ -1,7 +1,7 @@
 # Accounting: a site-tier theme for a bank-statement parser library.
 # base_url is overridden by scripts/build.sh for the gallery.
-site_name = "Your library"
-site_title = "Your library: ISO 20022 bank statements in Python"
+site_name = "Accounting"
+site_title = "Accounting: ISO 20022 bank statements in Python"
 site_description = "A sample bank-statement parser library: read ISO 20022 camt.053, camt.052 and camt.054 statements and generate validated reversing entries."
 base_url = "https://example.com"
 language = "en-GB"

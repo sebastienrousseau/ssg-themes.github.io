@@ -3,7 +3,7 @@ layout: "product"
 date: "2026-12-20"
 changefreq: "monthly"
 translation_key: "product-calder"
-name: "Larchwood"
+name: "Ecommerce"
 author: "SSG Theme Suite"
 language: "en-GB"
 lang_code: "EN"
@@ -14,12 +14,12 @@ form_origin: "https://example.com"
 theme_style: "style-ecommerce"
 theme_colour: "#24432f"
 currency: "GBP"
-footer_note: "Larchwood is a fictional furniture and homeware shop. Its pieces, prices, stock and policies are samples, and nothing on this site is for sale."
+footer_note: "Ecommerce is a fictional furniture and homeware shop. Its pieces, prices, stock and policies are samples, and nothing on this site is for sale."
 locale_path: "/ecommerce/"
 base_path: "/ecommerce/"
 en_current: " aria-current=\"true\""
 fr_current: ""
-label_home: "Larchwood home"
+label_home: "Ecommerce home"
 label_home_short: "Home"
 label_menu: "Menu"
 label_nav: "Shop by category"
@@ -95,7 +95,7 @@ label_weight: "Weight"
 label_tolerance: "Sizes can vary by up to 1 cm from piece to piece."
 label_size_link: "Check it will fit"
 label_back_shop: "Back to all pieces"
-title: "Calder writing desk in solid oak, two drawers | Larchwood"
+title: "Calder writing desk in solid oak, two drawers | Ecommerce"
 description: "A compact solid oak writing desk with two soft-close drawers and brass pulls. Sample dimensions, finishes, assembly and delivery in full."
 keywords: "Calder writing desk, desks, solid oak and brass"
 eyebrow: "Desks"
@@ -163,7 +163,7 @@ than a cloth. Use a mat under hot mugs on every finish.
 
 ## Sample review
 
-<p class="sample-note">This review is invented to show the layout. Larchwood is fictional.</p>
+<p class="sample-note">This review is invented to show the layout. Ecommerce is fictional.</p>
 <ul class="reviews">
 <li><p class="review-rating">Rated 5 out of 5</p><blockquote><p>“Fits our 115 cm alcove with room to spare, and the drawers close with no slam.”</p></blockquote><p class="review-by">Sample reviewer, York</p></li>
 </ul>

@@ -1,6 +1,6 @@
 ---
-title: "Features: parse, filter, reverse, validate | Tallis"
-description: "What Your library does with ISO 20022 statements: parsing, filtering, reversing entries, XSD validation, identifiers and exports."
+title: "Features: parse, filter, reverse, validate | Accounting"
+description: "What Accounting does with ISO 20022 statements: parsing, filtering, reversing entries, XSD validation, identifiers and exports."
 keywords: "features, camt.053 parser, return reason codes, reversing entry, ISO 20022 XSD validation"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -10,8 +10,8 @@ hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/features/"
 permalink: "https://example.com/features/"
-name: "Tallis"
-short_name: "Tallis"
+name: "Accounting"
+short_name: "Accounting"
 schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
@@ -23,7 +23,7 @@ banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
-brand_name: "Tallis"
+brand_name: "Accounting"
 site_origin: "https://example.com"
 social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
@@ -47,7 +47,7 @@ bookmark_key: "statement:bookmarks"
 ---
 ## Parse
 
-Your library reads camt.052, camt.053 and camt.054 into a typed,
+Accounting reads camt.052, camt.053 and camt.054 into a typed,
 JSON-serialisable model. Parsing is namespace-agnostic, so each message
 version reads the same way. Missing optional elements read as `None` or
 empty, unknown elements are ignored, and XML that is not well-formed
@@ -93,6 +93,6 @@ A Python API, a CLI and a REST API, with MCP and LSP servers through the
 
 ## Where it stops
 
-Your library does not generate payment files, parse pacs.\* messages,
+Accounting does not generate payment files, parse pacs.\* messages,
 move files over bank transports, or authenticate REST API callers: put an
 authenticating gateway in front of it.

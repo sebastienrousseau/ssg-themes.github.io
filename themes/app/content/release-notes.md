@@ -1,15 +1,15 @@
 ---
-name: "Plumbline"
-title: "Plumbline 3.2 release notes | App theme"
-description: "Every change in Plumbline 3.2, 3.1 and 3.0, newest first: what was added, changed and fixed in the sample Mac and Windows screen ruler."
-keywords: "app release notes, changelog, Plumbline"
+name: "App"
+title: "App 3.2 release notes | App theme"
+description: "Every change in App 3.2, 3.1 and 3.0, newest first: what was added, changed and fixed in the sample Mac and Windows screen ruler."
+keywords: "app release notes, changelog, App"
 layout: "page"
 date: "2026-11-24"
 translation_key: "release-notes"
 breadcrumb_name: "Release notes"
 eyebrow: "Release notes"
 headline: "What changed, and when."
-lead: "Every Plumbline release, newest first. Versions follow semantic versioning; dates are in ISO format."
+lead: "Every App release, newest first. Versions follow semantic versioning; dates are in ISO format."
 author: "SSG Theme Suite"
 language: "en-GB"
 schema: "page"
@@ -21,7 +21,7 @@ app_version: "3.2.0"
 app_os: "macOS 13 or later, Windows 10 or 11"
 app_price: "24"
 price_currency: "GBP"
-app_summary: "Plumbline is a fictional screen ruler for macOS and Windows that measures sizes, spacing and colour contrast. Sample content for the App theme."
+app_summary: "App is a fictional screen ruler for macOS and Windows that measures sizes, spacing and colour contrast. Sample content for the App theme."
 locale_path: "/app/"
 base_path: "/app/"
 locale_suffix: ""
@@ -29,7 +29,7 @@ en_current: " aria-current=\"true\""
 fr_current: ""
 lang_code: "EN"
 lang_change: "Change language"
-label_home: "Plumbline home"
+label_home: "App home"
 label_menu: "Menu"
 label_nav: "Main navigation"
 label_langs: "Language"
@@ -51,14 +51,14 @@ slug_about: "about"
 label_col_product: "Product"
 label_col_support: "Support"
 label_col_legal: "Company"
-link_about: "About Plumbline"
+link_about: "About App"
 link_contact: "Help and contact"
 link_faq: "Questions and answers"
 link_requirements: "System requirements"
 link_privacy: "Privacy"
 link_licence: "Theme licence (MIT)"
 footer_desc: "A screen ruler for Mac and Windows: sizes, spacing and contrast, measured where they appear."
-footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, versions, downloads and policies are sample content."
+footer_note: "App is a fictional app shown by the App theme. Its prices, versions, downloads and policies are sample content."
 ---
 
 ## 3.2.0 (2026-11-24)
@@ -82,7 +82,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 ### Added
 
 - Millimetres as a unit, for print layouts checked on screen.
-- A setting to start Plumbline when you log in.
+- A setting to start App when you log in.
 
 ### Fixed
 
@@ -97,6 +97,6 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 
 ### Removed
 
-- Support for macOS 12 Monterey. Plumbline 2.9 keeps working there.
+- Support for macOS 12 Monterey. App 2.9 keeps working there.
 
 *Sample release notes for a fictional app.*

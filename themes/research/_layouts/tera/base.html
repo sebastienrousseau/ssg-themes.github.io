@@ -1,11 +1,11 @@
 {#
-  MiniJinja base for Penwick's generated taxonomy pages.
+  MiniJinja base for Research's generated taxonomy pages.
 
   Taxonomy pages are produced by the generator, not by the content
   pipeline, so they render through MiniJinja while every authored page
   renders through StaticWeaver. Without this file they fell back to the
   generator's built-in template: no theme stylesheet, no navigation, no
-  footer. A visitor following a tag link left Penwick and landed on
+  footer. A visitor following a tag link left Research and landed on
   something that looked like a different site.
 
   The markup below mirrors base.html, header.html and footer.html. Those
@@ -30,7 +30,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{{ page_title | default(taxonomy_title) }} — {{ site.name | default('Penwick') }} — {% if fr %}thème d’essais et de recherche{% else %}essay and research theme{% endif %}</title>
+  <title>{{ page_title | default(taxonomy_title) }} — {{ site.name | default('Research') }} — {% if fr %}thème d’essais et de recherche{% else %}essay and research theme{% endif %}</title>
   <meta name="description" content="{{ page_description | default(site.description) }}">
   {% if site.base_url %}<link rel="canonical" href="{{ site.base_url | safe }}{{ page_url | default('/') | safe }}">{% endif %}
   <meta name="generator" content="ssg-taxonomy">
@@ -64,7 +64,7 @@
     <div class="container header-inner">
       <a class="brand" href="{{ url_prefix | safe }}/">
         <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5A6.5 6.5 0 1 0 17 10.5A6.5 6.5 0 1 0 4 10.5Z"/><path d="M15.3 15.3L20 20"/><path d="M7 12.5L9.3 9.8L11.3 11.5L14 8.2"/></svg></span>
-        <span class="brand-text">{{ site.name | default('Penwick') }}</span>
+        <span class="brand-text">{{ site.name | default('Research') }}</span>
       </a>
 
       <nav class="site-nav" aria-label="Primary">
@@ -208,10 +208,10 @@
 
       <div class="footer-legal">
         {% if fr %}
-        <span>&copy; 2026 {{ site.name | default('Penwick') }}. Publié sous licence MIT.</span>
+        <span>&copy; 2026 {{ site.name | default('Research') }}. Publié sous licence MIT.</span>
         <span>Réalisé avec Static Site Generator (SSG). Conformité WCAG 2.2 AA vérifiée en intégration continue.</span>
         {% else %}
-        <span>&copy; 2026 {{ site.name | default('Penwick') }}. Released under the MIT licence.</span>
+        <span>&copy; 2026 {{ site.name | default('Research') }}. Released under the MIT licence.</span>
         <span>Built with Static Site Generator (SSG). WCAG 2.2 AA verified in CI.</span>
         {% endif %}
         <span class="footer-credit"><a class="made-with-ssg" href="{{ url_prefix | safe }}/{% if fr %}fait-avec-static-site-generator/{% else %}made-with-static-site-generator/{% endif %}">{% if fr %}Fait avec Static Site Generator{% else %}Made with Static Site Generator{% endif %}</a></span>

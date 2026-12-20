@@ -97,4 +97,4 @@ python3 scripts/sync-chrome.py --check --config chrome/chrome.toml --content con
 
 ## Sample
 
-The included pages document Sylvane in English and French and are MIT-licensed like the layouts.
+The included pages document AI in English and French and are MIT-licensed like the layouts.

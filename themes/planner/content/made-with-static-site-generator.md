@@ -1,23 +1,23 @@
 ---
-name: "Linnet"
-short_name: "Linnet"
+name: "Planner"
+short_name: "Planner"
 keywords: "static site generator, Skeletonic, daily journal"
-author: "Linnet"
+author: "Planner"
 language: "en-GB"
 schema: "page"
-title: "Made with Static Site Generator | Linnet"
-description: "Linnet's daily entries are plain Markdown turned into quiet static pages by Static Site Generator, with Skeletonic shaping the reading column."
+title: "Made with Static Site Generator | Planner"
+description: "Planner's daily entries are plain Markdown turned into quiet static pages by Static Site Generator, with Skeletonic shaping the reading column."
 layout: "page"
 date: "2026-01-12"
 news_publication_date: "2026-01-12"
 og_type: "website"
-brand_name: "Linnet"
+brand_name: "Planner"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Linnet"
+copyright_holder: "Planner"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -36,7 +36,7 @@ social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1
 
 # Made with Static Site Generator
 
-Linnet publishes one short entry a day, and each one is a Markdown file with a date. [Static Site Generator](https://static-site-generator.com/) reads those files and writes the featured page, every entry and the archive grouped by topic as finished HTML. There is no database and no editor running behind the page.
+Planner publishes one short entry a day, and each one is a Markdown file with a date. [Static Site Generator](https://static-site-generator.com/) reads those files and writes the featured page, every entry and the archive grouped by topic as finished HTML. There is no database and no editor running behind the page.
 
 ## A calm stylesheet
 

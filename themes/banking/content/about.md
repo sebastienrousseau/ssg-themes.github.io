@@ -1,11 +1,11 @@
 ---
-title: "About the product: what it checks | Clearwell"
+title: "About the product: what it checks | Banking"
 description: "What the sample product checks, who sends the files, how its rules are dated and maintained, plus privacy, contact and terms for the Banking theme."
 layout: "page"
 language: "en-GB"
 lang_code: "EN"
-site_name: "Clearwell"
-label_home: "Clearwell home"
+site_name: "Banking"
+label_home: "Banking home"
 label_nav: "Primary navigation"
 label_menu: "Menu"
 label_theme: "Colour scheme"
@@ -54,7 +54,7 @@ subtitle: "One paragraph on what the product does and for whom. Replace it with 
 # Payment files, checked before they leave
 ## What it does
 
-Your product reads payment files, checks every record against the scheme's
+Banking reads payment files, checks every record against the scheme's
 published rules and writes a compliant message. Nothing is uploaded.
 
 ## Who it is for

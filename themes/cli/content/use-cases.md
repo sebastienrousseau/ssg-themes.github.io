@@ -1,7 +1,7 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Use cases for managing many repositories | Shoal"
+name: "CLI"
+short_name: "CLI"
+title: "Use cases for managing many repositories | CLI"
 description: "Four jobs the sample tool does well, and the jobs it is the wrong tool for."
 keywords: "manage many repositories, coding agent workspace, git host migration, scheduled git sync"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Use cases"
 headline: "Four jobs the tool does well"
 lead: "And, at the end, the jobs it is the wrong tool for."
 nav_use_cases: "true"
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -98,7 +98,7 @@ app_price_currency: "GBP"
 ---
 <h2 id="many-repositories">You own hundreds of repositories</h2>
 
-One `shoal sync` clones what is missing, pulls what is stale and leaves
+One `cli sync` clones what is missing, pulls what is stale and leaves
 the rest alone.
 
 <h2 id="coding-agents">Your coding agent needs the whole workspace</h2>

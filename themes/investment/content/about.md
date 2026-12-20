@@ -9,7 +9,7 @@ translation_key: "about"
 eyebrow: "About the theme"
 headline: "A firm website that earns trust."
 lead: "Investment is a theme for private equity and private capital firms that want to explain how they invest, plainly and with evidence."
-name: "Halverton Capital"
+name: "Investment"
 short_name: "HC"
 author: "SSG Theme Suite"
 schema: "page"
@@ -27,7 +27,7 @@ en_current: ' aria-current="true"'
 fr_current: ""
 footer_note: "Patient capital for mid-market companies in the UK and France. A fictional sample firm for the Investment theme."
 cta_primary: "Get in touch"
-label_home: "Halverton Capital home"
+label_home: "Investment home"
 label_nav: "Primary"
 label_langs: "Language"
 label_theme: "Change colour theme"
@@ -40,7 +40,7 @@ label_read: "Read"
 label_start: "Contact"
 label_demo_content: "Demonstration content."
 label_legal_heading: "Important information (sample)"
-legal_notice: "Halverton Capital is a fictional firm created to demonstrate this theme. It is not authorised or regulated by any authority, manages no fund and offers no product or service. Nothing on this site is an offer, a solicitation, or investment, legal or tax advice. All figures, companies and people are illustrative, and past performance is not a guide to future returns."
+legal_notice: "Investment is a fictional firm created to demonstrate this theme. It is not authorised or regulated by any authority, manages no fund and offers no product or service. Nothing on this site is an offer, a solicitation, or investment, legal or tax advice. All figures, companies and people are illustrative, and past performance is not a guide to future returns."
 nav_approach: "Approach"
 nav_sectors: "Sectors"
 nav_portfolio: "Portfolio"
@@ -106,6 +106,6 @@ the gallery's gates on every build.
 
 ## The sample firm
 
-Halverton Capital, its portfolio companies, people, figures and articles are
+Investment, its portfolio companies, people, figures and articles are
 invented for this demonstration. Replace them with your own approved content
 before you publish.

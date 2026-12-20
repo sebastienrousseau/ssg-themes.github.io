@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Questions sur le hasard en Rust | Varilo"
-description: "Réponses courtes sur Varilo : sécurité, mêmes nombres à chaque exécution, builds no_std, choix d'un moteur et licence."
+name: "Science"
+short_name: "Science"
+title: "Questions sur le hasard en Rust | Science"
+description: "Réponses courtes sur Science : sécurité, mêmes nombres à chaque exécution, builds no_std, choix d'un moteur et licence."
 keywords: "faq, nombres aléatoires, reproductible, no_std"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions sur Varilo"
+headline: "Questions sur Science"
 lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -74,7 +74,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -119,7 +119,7 @@ label_platforms: "Plateformes et cibles"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
-## Qu'est-ce que Varilo ?
+## Qu'est-ce que Science ?
 
 Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires.
 
@@ -141,7 +141,7 @@ Le moteur par défaut pour les simulations, les jeux et les tests ; PCG quand la
 
 ## Combien coûte-t-elle, et sous quelle licence ?
 
-Rien. Varilo est un logiciel libre sous licence MIT.
+Rien. Science est un logiciel libre sous licence MIT.
 
 <script type="application/ld+json">
 {
@@ -150,7 +150,7 @@ Rien. Varilo est un logiciel libre sous licence MIT.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que Varilo ?",
+      "name": "Qu'est-ce que Science ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires."
@@ -193,7 +193,7 @@ Rien. Varilo est un logiciel libre sous licence MIT.
       "name": "Combien coûte-t-elle, et sous quelle licence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rien. Varilo est un logiciel libre sous licence MIT."
+        "text": "Rien. Science est un logiciel libre sous licence MIT."
       }
     }
   ]

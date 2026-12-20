@@ -1,15 +1,15 @@
 ---
-name: "Plumbline"
-title: "Notes de version de Plumbline 3.2 | Thème App"
-description: "Toutes les modifications de Plumbline 3.2, 3.1 et 3.0, de la plus récente à la plus ancienne : ajouts, changements et corrections de la règle d’écran."
-keywords: "notes de version, journal des modifications, Plumbline"
+name: "App"
+title: "Notes de version d’App 3.2 | Thème App"
+description: "Toutes les modifications d’App 3.2, 3.1 et 3.0, de la plus récente à la plus ancienne : ajouts, changements et corrections de la règle d’écran."
+keywords: "notes de version, journal des modifications, App"
 layout: "page"
 date: "2026-11-24"
 translation_key: "release-notes"
 breadcrumb_name: "Notes de version"
 eyebrow: "Notes de version"
 headline: "Ce qui a changé, et quand."
-lead: "Chaque version de Plumbline, de la plus récente à la plus ancienne. Les numéros suivent la gestion sémantique de version ; les dates sont au format ISO."
+lead: "Chaque version d’App, de la plus récente à la plus ancienne. Les numéros suivent la gestion sémantique de version ; les dates sont au format ISO."
 author: "SSG Theme Suite"
 language: "fr-FR"
 schema: "page"
@@ -21,7 +21,7 @@ app_version: "3.2.0"
 app_os: "macOS 13 ou version ultérieure, Windows 10 ou 11"
 app_price: "29"
 price_currency: "EUR"
-app_summary: "Plumbline est une règle d’écran fictive pour macOS et Windows qui mesure tailles, espacements et contrastes de couleur. Contenu d’exemple du thème App."
+app_summary: "App est une règle d’écran fictive pour macOS et Windows qui mesure tailles, espacements et contrastes de couleur. Contenu d’exemple du thème App."
 locale_path: "/app/fr/"
 base_path: "/app/"
 locale_suffix: "fr/"
@@ -29,7 +29,7 @@ en_current: ""
 fr_current: " aria-current=\"true\""
 lang_code: "FR"
 lang_change: "Changer de langue"
-label_home: "Accueil Plumbline"
+label_home: "Accueil App"
 label_menu: "Menu"
 label_nav: "Navigation principale"
 label_langs: "Langue"
@@ -51,14 +51,14 @@ slug_about: "a-propos"
 label_col_product: "Produit"
 label_col_support: "Assistance"
 label_col_legal: "Société"
-link_about: "À propos de Plumbline"
+link_about: "À propos d’App"
 link_contact: "Aide et contact"
 link_faq: "Questions et réponses"
 link_requirements: "Configuration requise"
 link_privacy: "Confidentialité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Une règle d’écran pour Mac et Windows : tailles, espacements et contrastes, mesurés là où ils s’affichent."
-footer_note: "Plumbline est une application fictive présentée par le thème App. Ses prix, versions, téléchargements et règles sont du contenu d’exemple."
+footer_note: "App est une application fictive présentée par le thème App. Ses prix, versions, téléchargements et règles sont du contenu d’exemple."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
@@ -84,7 +84,7 @@ label_made_with: "Fait avec Static Site Generator"
 ### Ajouts
 
 - Le millimètre comme unité, pour vérifier à l’écran une mise en page destinée à l’impression.
-- Un réglage pour lancer Plumbline à l’ouverture de session.
+- Un réglage pour lancer App à l’ouverture de session.
 
 ### Corrections
 
@@ -99,6 +99,6 @@ label_made_with: "Fait avec Static Site Generator"
 
 ### Retraits
 
-- Fin de la prise en charge de macOS 12 Monterey. Plumbline 2.9 continue d’y fonctionner.
+- Fin de la prise en charge de macOS 12 Monterey. App 2.9 continue d’y fonctionner.
 
 *Notes de version d’exemple pour une application fictive.*

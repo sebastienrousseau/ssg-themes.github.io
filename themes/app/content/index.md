@@ -1,5 +1,5 @@
 ---
-name: "Plumbline"
+name: "App"
 title: "App: a theme for desktop app websites"
 description: "Sample site for a Mac and Windows app: a live window hero, features named for jobs, pricing, downloads with requirements, release notes and an FAQ."
 keywords: "desktop app website theme, app landing page, Mac and Windows app download page"
@@ -10,15 +10,15 @@ language: "en-GB"
 schema: "page"
 changefreq: "weekly"
 translation_key: "home"
-eyebrow: "Plumbline for Mac and Windows"
+eyebrow: "App for Mac and Windows"
 headline: "Every pixel, on the level."
-lead: "Plumbline is a screen ruler for Mac and Windows. Point at anything on your screen to read its size, its spacing and its colour contrast."
+lead: "App is a screen ruler for Mac and Windows. Point at anything on your screen to read its size, its spacing and its colour contrast."
 pill_tag: "New"
-pill_text: "Plumbline 3.2: contrast checks in the inspector"
+pill_text: "App 3.2: contrast checks in the inspector"
 cta_mac: "Download for Mac"
 cta_windows: "Download for Windows"
-dl_mac_url: "https://example.com/plumbline/download/mac"
-dl_windows_url: "https://example.com/plumbline/download/windows"
+dl_mac_url: "https://example.com/app/download/mac"
+dl_windows_url: "https://example.com/app/download/windows"
 hero_note: "Free for 14 days, then £24 once. No account needed."
 shot_title: "Basket card · Design review"
 tool_measure: "Measure"
@@ -40,12 +40,12 @@ ins_copy: "Copy as CSS"
 status_hint: "Hold ⌥ to measure to the nearest edge"
 status_units: "Units: px"
 status_display: "Built-in Retina display"
-shot_caption: "The Plumbline window over a product card under review: the Measure tool has selected the Add to basket button, which is 296 by 48 pixels, 24 pixels below the text and 16 pixels from the card edge. The inspector shows its fill colour, white text and a contrast ratio of 9.09 to 1, which passes WCAG AAA."
+shot_caption: "The App window over a product card under review: the Measure tool has selected the Add to basket button, which is 296 by 48 pixels, 24 pixels below the text and 16 pixels from the card edge. The inspector shows its fill colour, white text and a contrast ratio of 9.09 to 1, which passes WCAG AAA."
 app_version: "3.2.0"
 app_os: "macOS 13 or later, Windows 10 or 11"
 app_price: "24"
 price_currency: "GBP"
-app_summary: "Plumbline is a fictional screen ruler for macOS and Windows that measures sizes, spacing and colour contrast. Sample content for the App theme."
+app_summary: "App is a fictional screen ruler for macOS and Windows that measures sizes, spacing and colour contrast. Sample content for the App theme."
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-app"
@@ -57,7 +57,7 @@ en_current: ' aria-current="true"'
 fr_current: ""
 lang_code: "EN"
 lang_change: "Change language"
-label_home: "Plumbline home"
+label_home: "App home"
 label_menu: "Menu"
 label_nav: "Main navigation"
 label_langs: "Language"
@@ -79,14 +79,14 @@ slug_about: "about"
 label_col_product: "Product"
 label_col_support: "Support"
 label_col_legal: "Company"
-link_about: "About Plumbline"
+link_about: "About App"
 link_contact: "Help and contact"
 link_faq: "Questions and answers"
 link_requirements: "System requirements"
 link_privacy: "Privacy"
 link_licence: "Theme licence (MIT)"
 footer_desc: "A screen ruler for Mac and Windows: sizes, spacing and contrast, measured where they appear."
-footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, versions, downloads and policies are sample content."
+footer_note: "App is a fictional app shown by the App theme. Its prices, versions, downloads and policies are sample content."
 ---
 
 <section id="features" class="band band-intro">
@@ -101,7 +101,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <div class="feature-copy">
 <p class="job">Measure</p>
 <h2 id="f-measure">Point at it. Read the distance.</h2>
-<p>Hover over any element in any app and Plumbline draws its width, its height and the space to its neighbours. Hold Option on a Mac, or Alt on Windows, to measure to the nearest edge instead.</p>
+<p>Hover over any element in any app and App draws its width, its height and the space to its neighbours. Hold Option on a Mac, or Alt on Windows, to measure to the nearest edge instead.</p>
 </div>
 <div class="panel" aria-hidden="true">
 <div class="p-measure">
@@ -119,7 +119,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <div class="feature-copy">
 <p class="job">Align</p>
 <h2 id="f-align">Guides that stay where you put them.</h2>
-<p>Drag a guide from the edge of the screen and it stays on top of every window, across every Space or virtual desktop. Plumbline says when an edge or a centre line meets it.</p>
+<p>Drag a guide from the edge of the screen and it stays on top of every window, across every Space or virtual desktop. App says when an edge or a centre line meets it.</p>
 </div>
 <div class="panel" aria-hidden="true">
 <div class="p-align">
@@ -138,7 +138,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <div class="feature-copy">
 <p class="job">Check colour</p>
 <h2 id="f-colour">Pick two colours. Get the verdict.</h2>
-<p>Click the text, then the ground behind it. Plumbline gives the contrast ratio and whether it passes WCAG AA and AAA, so a review comment can quote a number instead of an opinion.</p>
+<p>Click the text, then the ground behind it. App gives the contrast ratio and whether it passes WCAG AA and AAA, so a review comment can quote a number instead of an opinion.</p>
 </div>
 <div class="panel" aria-hidden="true">
 <div class="p-colour">
@@ -192,7 +192,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <section id="privacy" class="band band-quiet" aria-labelledby="privacy-heading">
 <div class="wrap band-head">
 <h2 id="privacy-heading">What is on your screen stays on your screen.</h2>
-<p>Plumbline reads pixels on your computer and sends none of them anywhere. There is no account to create and no analytics to opt out of. <a href="/app/privacy/">Read the privacy policy</a></p>
+<p>App reads pixels on your computer and sends none of them anywhere. There is no account to create and no analytics to opt out of. <a href="/app/privacy/">Read the privacy policy</a></p>
 </div>
 </section>
 
@@ -204,7 +204,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 </div>
 <div class="price-card">
 <div class="price-main">
-<h3>Plumbline licence</h3>
+<h3>App licence</h3>
 <p class="price">£24 <small>one-time payment</small></p>
 <p>Keep the version you bought for as long as you like. Renew updates for £12 a year, or don't.</p>
 </div>
@@ -215,7 +215,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <li>Email support from the people who make it</li>
 </ul>
 <div class="price-actions">
-<a class="btn btn-primary" href="https://example.com/plumbline/buy">Buy Plumbline</a>
+<a class="btn btn-primary" href="https://example.com/app/buy">Buy App</a>
 <a class="btn btn-secondary" href="#download">Start the free trial</a>
 </div>
 </div>
@@ -226,7 +226,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <section id="download" class="band" aria-labelledby="download-heading">
 <div class="wrap">
 <div class="band-head">
-<h2 id="download-heading">Download Plumbline 3.2.</h2>
+<h2 id="download-heading">Download App 3.2.</h2>
 <p>Signed builds for both desktops. The trial starts the first time you open it.</p>
 </div>
 <div id="requirements" class="platforms">
@@ -234,15 +234,15 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
 <h3>Mac</h3>
 <dl><dt>Requires</dt><dd>macOS 13 Ventura or later</dd><dt>Chip</dt><dd>Apple silicon or Intel</dd><dt>Package</dt><dd>Universal .dmg, 18 MB</dd></dl>
-<a class="btn btn-primary" href="https://example.com/plumbline/download/mac">Download for Mac</a>
-<div class="cmd" data-copy-label="Copy" data-copied-label="Copied"><pre tabindex="0"><code>brew install --cask plumbline</code></pre></div>
+<a class="btn btn-primary" href="https://example.com/app/download/mac">Download for Mac</a>
+<div class="cmd" data-copy-label="Copy" data-copied-label="Copied"><pre tabindex="0"><code>brew install --cask app</code></pre></div>
 </div>
 <div class="platform">
 <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l8-1v8H3zM13 3.8 21 3v9h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-1z"/></svg>
 <h3>Windows</h3>
 <dl><dt>Requires</dt><dd>Windows 10 (22H2) or Windows 11</dd><dt>Chip</dt><dd>x64 or Arm64</dd><dt>Package</dt><dd>.msix installer, 22 MB</dd></dl>
-<a class="btn btn-primary" href="https://example.com/plumbline/download/windows">Download for Windows</a>
-<div class="cmd" data-copy-label="Copy" data-copied-label="Copied"><pre tabindex="0"><code>winget install Plumbline.Plumbline</code></pre></div>
+<a class="btn btn-primary" href="https://example.com/app/download/windows">Download for Windows</a>
+<div class="cmd" data-copy-label="Copy" data-copied-label="Copied"><pre tabindex="0"><code>winget install App.App</code></pre></div>
 </div>
 </div>
 <p class="fine">Sample downloads and package names for a fictional app.</p>
@@ -253,7 +253,7 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <div class="wrap">
 <div class="release">
 <p class="release-meta"><span class="version-tag">3.2.0</span> <time datetime="2026-11-24">24 November 2026</time></p>
-<h2 id="release-heading">New in Plumbline 3.2</h2>
+<h2 id="release-heading">New in App 3.2</h2>
 <ul class="ticks">
 <li>The inspector shows the contrast ratio of the selected text against its ground.</li>
 <li>Guides follow you across Spaces on Mac and virtual desktops on Windows.</li>
@@ -268,9 +268,9 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <div class="wrap-read">
 <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
 <div class="faq">
-<details><summary>What happens when the trial ends?</summary><p>Plumbline keeps opening, but the tools stop until you enter a licence key. Your guides and settings are kept, so nothing has to be set up again.</p></details>
+<details><summary>What happens when the trial ends?</summary><p>App keeps opening, but the tools stop until you enter a licence key. Your guides and settings are kept, so nothing has to be set up again.</p></details>
 <details><summary>Can I use one licence on my Mac and my PC?</summary><p>Yes. A licence covers every computer you use yourself, on either system. Teams buy one licence per person.</p></details>
-<details><summary>Why does macOS ask for Screen Recording permission?</summary><p>macOS only lets an app read the colours on screen with that permission. Plumbline uses it to measure and to pick colours, and never records or uploads your screen. Windows does not ask.</p></details>
+<details><summary>Why does macOS ask for Screen Recording permission?</summary><p>macOS only lets an app read the colours on screen with that permission. App uses it to measure and to pick colours, and never records or uploads your screen. Windows does not ask.</p></details>
 <details><summary>Does it work with several displays?</summary><p>Yes. Each display keeps its own guides and scale, and a measurement can cross from one display to the next.</p></details>
 <details><summary>What do updates cost after the first year?</summary><p>Renewal is £12 for another year of updates. If you do not renew, the version you have keeps working.</p></details>
 <details><summary>Can I get a refund?</summary><p>Yes, within 30 days of buying, by replying to your receipt. No questions asked.</p></details>
@@ -281,10 +281,10 @@ footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, v
 <section class="band band-close" aria-labelledby="close-heading">
 <div class="wrap band-head">
 <h2 id="close-heading">Measure twice. Ship once.</h2>
-<p>Plumbline 3.2 for Mac and Windows. Free for 14 days.</p>
+<p>App 3.2 for Mac and Windows. Free for 14 days.</p>
 <div class="cta-row">
-<a class="btn btn-primary btn-lg" href="https://example.com/plumbline/download/mac">Download for Mac</a>
-<a class="btn btn-secondary btn-lg" href="https://example.com/plumbline/download/windows">Download for Windows</a>
+<a class="btn btn-primary btn-lg" href="https://example.com/app/download/mac">Download for Mac</a>
+<a class="btn btn-secondary btn-lg" href="https://example.com/app/download/windows">Download for Windows</a>
 </div>
 </div>
 </section>

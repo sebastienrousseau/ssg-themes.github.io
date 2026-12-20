@@ -1,9 +1,9 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "About the project and its maintainers | Shoal"
-description: "Who maintains Shoal, the sample command-line tool for many Git repositories, how its releases are numbered and where to ask a question."
-keywords: "about shoal, maintainers, release numbering"
+name: "CLI"
+short_name: "CLI"
+title: "About the project and its maintainers | CLI"
+description: "Who maintains CLI, the sample command-line tool for many Git repositories, how its releases are numbered and where to ask a question."
+keywords: "about cli, maintainers, release numbering"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Shoal"
+headline: "About CLI"
 lead: "Who looks after the sample tool, how releases are numbered and where to ask."
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ nav_install_label: "Install v2.4.0"
 nav_install_href: "getting-started/#install"
 app_price_currency: "GBP"
 ---
-## Who maintains Shoal?
+## Who maintains CLI?
 
 Example Co, a fictional maintainer invented for this demo. A real site
 built from the CLI theme names the people who review pull requests and

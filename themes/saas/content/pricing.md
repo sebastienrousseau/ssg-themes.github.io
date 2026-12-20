@@ -1,9 +1,9 @@
 ---
-name: "Joinery"
+name: "SaaS"
 short_name: "KN"
 title: "Pricing | SaaS work platform theme"
 description: "A sample pricing page for a fictional work platform, built on the SaaS theme's comparison table and its island that switches to annual rates."
-keywords: "joinery pricing page, pricing table example"
+keywords: "saas pricing page, pricing table example"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"

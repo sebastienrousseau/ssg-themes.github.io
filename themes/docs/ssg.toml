@@ -1,4 +1,4 @@
-site_name = "Tarnel"
+site_name = "Docs"
 site_title = "Docs: documentation portal theme for SSG"
 site_description = "A documentation portal theme for SSG: a search-first home, topic cards, side navigation, in-page contents, code tabs with copy and callouts."
 base_url = "https://example.com"

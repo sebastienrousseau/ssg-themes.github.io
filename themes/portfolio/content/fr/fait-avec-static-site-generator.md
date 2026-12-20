@@ -1,9 +1,9 @@
 ---
-name: "Ferrant"
+name: "Portfolio"
 short_name: "KA"
-title: "Fait avec Static Site Generator | Ferrant"
-description: "Crédits du portfolio Ferrant : Static Site Generator rend ses études de cas en pages statiques, Skeletonic donne sa grille à la grande typographie."
-keywords: "crédits ferrant, static site generator, skeletonic"
+title: "Fait avec Static Site Generator | Portfolio"
+description: "Crédits du portfolio Portfolio : Static Site Generator rend ses études de cas en pages statiques, Skeletonic donne sa grille à la grande typographie."
+keywords: "crédits portfolio, static site generator, skeletonic"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
@@ -74,7 +74,7 @@ project_two_text: "Des outils denses organisés en un espace de travail direct p
 project_three_tag: "Campagne"
 project_three_title: "Un système de lancement conçu pour continuer d'évoluer"
 project_three_text: "Une direction artistique souple qui reste reconnaissable au cinéma, sur les réseaux et dans l'espace physique."
-quote: "Ferrant a rendu la stratégie visible avant de la rendre belle."
+quote: "Portfolio a rendu la stratégie visible avant de la rendre belle."
 quote_author: "Amara Bell"
 quote_role: "Fondatrice, studio de design (exemple)"
 closing_eyebrow: "Un problème intéressant ?"
@@ -83,7 +83,7 @@ kai_creative: "Créatif"
 kai_designer: "Designer"
 kai_independent_creative_direction_for: "Une direction créative indépendante pour des marques, des produits et des expériences numériques faits pour rester en mémoire."
 kai_see_selected_work: "Voir les travaux choisis"
-kai_kairo_lane: "Ferrant Lane"
+kai_kairo_lane: "Portfolio Lane"
 kai_london_worldwide: "Londres · International"
 kai_brand_identity: "Identité de marque"
 kai_digital_products: "Produits numériques"
@@ -143,7 +143,7 @@ kai_taste_gets_attention_useful: "Le goût attire l'attention. Le travail utile 
 kai_projects_shipped: "Projets livrés"
 kai_businesses_partnered: "Entreprises accompagnées"
 kai_markets_reached: "Marchés touchés"
-kai_kairo_made_the_strategy: "« Ferrant a rendu la stratégie visible avant de la rendre belle. »"
+kai_kairo_made_the_strategy: "« Portfolio a rendu la stratégie visible avant de la rendre belle. »"
 kai_amara_bell_founder_illustrative: "Amara Bell · Fondatrice, studio de design (exemple)"
 kai_demonstration_proof_only_replace: "Preuves de démonstration uniquement. Remplacez chiffres, clients et citations par des éléments approuvés."
 kai_07_next_project: "07 / Prochain projet"
@@ -187,5 +187,5 @@ de la galerie.
 Les pages n’appellent aucun autre domaine, ni pour les polices, ni pour la
 mesure d’audience, ni pour des contenus intégrés.
 
-Ferrant est un atelier inventé. Retrouvez ses voisins dans la
+Portfolio est un atelier inventé. Retrouvez ses voisins dans la
 [collection de thèmes SSG](https://themes.static-site-generator.com/).

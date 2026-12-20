@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Questions about random numbers in Rust | Varilo"
-description: "Short answers about Varilo: whether it is secure, getting the same numbers on every run, no_std builds, picking a backend and the licence."
+name: "Science"
+short_name: "Science"
+title: "Questions about random numbers in Rust | Science"
+description: "Short answers about Science: whether it is secure, getting the same numbers on every run, no_std builds, picking a backend and the licence."
 keywords: "faq, random numbers, reproducible, no_std"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions about Varilo"
+headline: "Questions about Science"
 lead: "Short answers first; the other pages have the detail."
 nav_faqs: "true"
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo is free software under the MIT licence."
+licence_note: "Science is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -64,7 +64,7 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## What is Varilo?
+## What is Science?
 
 A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences.
 
@@ -86,7 +86,7 @@ The default for simulations, games and tests; PCG when memory is tight; ChaCha20
 
 ## What does it cost, and under which licence?
 
-Nothing. Varilo is free software under the MIT licence.
+Nothing. Science is free software under the MIT licence.
 
 <script type="application/ld+json">
 {
@@ -95,7 +95,7 @@ Nothing. Varilo is free software under the MIT licence.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is Varilo?",
+      "name": "What is Science?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences."
@@ -138,7 +138,7 @@ Nothing. Varilo is free software under the MIT licence.
       "name": "What does it cost, and under which licence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing. Varilo is free software under the MIT licence."
+        "text": "Nothing. Science is free software under the MIT licence."
       }
     }
   ]

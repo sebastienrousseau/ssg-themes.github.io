@@ -50,7 +50,7 @@ Each page carries the site's brand keys. Leave a key empty and its element is le
 
 ## Sample content
 
-`content/` is a generic typeface, "Your Typeface" at example.com: the Latin specimen, a Hebrew specimen (`language: "he"`, `dir: "rtl"`, no Semibold rows), a licence page and the 404. It has no logo and no font files; its Open Graph image is the theme screenshot (`banner_local`).
+`content/` is a generic typeface, "Font" at example.com: the Latin specimen, a Hebrew specimen (`language: "he"`, `dir: "rtl"`, no Semibold rows), a licence page and the 404. It has no logo and no font files; its Open Graph image is the theme screenshot (`banner_local`).
 
 ## Accessibility
 

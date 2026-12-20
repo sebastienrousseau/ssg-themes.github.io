@@ -1,6 +1,6 @@
 # Audio
 
-Product site theme for audio software: a command-line tool, a library or a desktop app that records, transcribes, measures or visualises audio. The home page opens on a live analyser (layered waves and a frequency spectrum, with an opt-in microphone source), the feature tiles and a Signal views guide carry smaller live visuals, and the rest is documentation-style pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample product, Ondalo, is fictional.
+Product site theme for audio software: a command-line tool, a library or a desktop app that records, transcribes, measures or visualises audio. The home page opens on a live analyser (layered waves and a frequency spectrum, with an opt-in microphone source), the feature tiles and a Signal views guide carry smaller live visuals, and the rest is documentation-style pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample product, Audio, is fictional.
 
 - **Demo:** <https://themes.static-site-generator.com/audio/>
 - **Licence:** MIT, sample content included

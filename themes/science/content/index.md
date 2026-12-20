@@ -1,6 +1,6 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
+name: "Science"
+short_name: "Science"
 title: "Science: a theme for scientific library websites"
 description: "Science is an SSG theme for scientific and numerical libraries, shown with a sample Rust library for random sampling, distributions and Monte Carlo."
 keywords: "scientific computing, numerical library, rust, random sampling, monte carlo"
@@ -18,8 +18,8 @@ hero_more: "Read the methods"
 hero_more_href: "methods/"
 eyebrow: "Free and open source, MIT licence"
 headline: "Reproducible random sampling for scientific Rust."
-lead: "Varilo gives simulations, statistics and Monte Carlo code one Random type: seeded generators, unbiased distributions and low-discrepancy sequences."
-brand_name: "Varilo"
+lead: "Science gives simulations, statistics and Monte Carlo code one Random type: seeded generators, unbiased distributions and low-discrepancy sequences."
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
@@ -34,7 +34,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo is free software under the MIT licence."
+licence_note: "Science is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -66,7 +66,7 @@ footer_feature_5_anchor: "quasi-random-sequences"
 footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
-install_label: "Ways to install Varilo"
+install_label: "Ways to install Science"
 install_tab_1_label: "cargo"
 install_tab_1_cmd: "cargo add your-library"
 install_tab_2_label: "With features"
@@ -167,9 +167,9 @@ example_3_anchor: "poisson-process"
 example_3_text: "Draw exponential gaps between events and check their histogram against the density."
 cite_eyebrow: "Cite"
 cite_heading: "Cite the version you used"
-cite_lead: "If Varilo helped your research, cite it with its version number so readers can rerun your work."
-cite_file: "varilo.bib"
-cite_bibtex: "@software\u007bvarilo_1_1_0,\n  author  \u003d \u007bExample Co and contributors\u007d,\n  title   \u003d \u007bVarilo: random sampling for scientific Rust\u007d,\n  version \u003d \u007b1.1.0\u007d,\n  year    \u003d \u007b2026\u007d,\n  url     \u003d \u007bhttps://example.com/your-library/source/\u007d,\n  note    \u003d \u007bSample entry\u007d\n\u007d"
+cite_lead: "If Science helped your research, cite it with its version number so readers can rerun your work."
+cite_file: "science.bib"
+cite_bibtex: "@software\u007bscience_1_1_0,\n  author  \u003d \u007bExample Co and contributors\u007d,\n  title   \u003d \u007bScience: random sampling for scientific Rust\u007d,\n  version \u003d \u007b1.1.0\u007d,\n  year    \u003d \u007b2026\u007d,\n  url     \u003d \u007bhttps://example.com/your-library/source/\u007d,\n  note    \u003d \u007bSample entry\u007d\n\u007d"
 papers_heading: "Work that cites it"
 papers_tag: "Sample entries"
 paper_1: "Example, A. and Placeholder, B. (2026). <em>Quasi-Monte Carlo integration in Rust</em>. Sample Journal of Computation, 1(1)."
@@ -177,9 +177,9 @@ paper_2: "Sample, C. (2026). <em>Seeded simulation for reproducible ecology mode
 paper_3: "Placeholder, D. et al. (2025). <em>A bootstrap study with fixed seeds</em>. Sample Letters in Statistics, 4(2)."
 ---
 
-## What is Varilo?
+## What is Science?
 
-Varilo is a free, open-source library for random sampling in Rust, made
+Science is a free, open-source library for random sampling in Rust, made
 for scientific work: simulations, statistics and Monte Carlo integration.
 One `Random` type covers integers, floats, shuffles, distributions and
 quasi-random sequences.
@@ -197,5 +197,5 @@ and WebAssembly.
 
 ## Who makes it?
 
-Varilo is written by the maintainers at Example Co and its
+Science is written by the maintainers at Example Co and its
 contributors. The [about page](/about/) tells their story.

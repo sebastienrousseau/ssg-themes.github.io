@@ -1,6 +1,6 @@
 ---
-title: "Fait avec Static Site Generator | Halverton Capital"
-description: "Comment le site d'exemple Halverton Capital, pour fonds de capital-investissement, est construit avec Static Site Generator et Skeletonic."
+title: "Fait avec Static Site Generator | Investment"
+description: "Comment le site d'exemple Investment, pour fonds de capital-investissement, est construit avec Static Site Generator et Skeletonic."
 keywords: "Static Site Generator, Skeletonic, site de capital-investissement"
 date: "2026-12-20"
 layout: "page"
@@ -8,8 +8,8 @@ changefreq: "yearly"
 translation_key: "made-with"
 eyebrow: "Fait avec Static Site Generator"
 headline: "Comment ce site de fonds est construit."
-lead: "La démonstration Halverton Capital est faite de HTML et de CSS simples, rédigés une fois et publiés en anglais et en français."
-name: "Halverton Capital"
+lead: "La démonstration Investment est faite de HTML et de CSS simples, rédigés une fois et publiés en anglais et en français."
+name: "Investment"
 short_name: "HC"
 author: "SSG Theme Suite"
 schema: "page"
@@ -27,7 +27,7 @@ en_current: ""
 fr_current: ' aria-current="true"'
 footer_note: "Un capital patient pour les entreprises de taille intermédiaire au Royaume-Uni et en France. Une société fictive qui sert d'exemple au thème Investment."
 cta_primary: "Nous contacter"
-label_home: "Accueil Halverton Capital"
+label_home: "Accueil Investment"
 label_nav: "Principale"
 label_langs: "Langue"
 label_theme: "Changer le thème de couleur"
@@ -40,7 +40,7 @@ label_read: "À lire"
 label_start: "Contact"
 label_demo_content: "Contenu de démonstration."
 label_legal_heading: "Mentions légales (exemple)"
-legal_notice: "Halverton Capital est une société fictive créée pour présenter ce thème. Elle n'est agréée ni réglementée par aucune autorité, ne gère aucun fonds et ne propose aucun produit ni service. Rien sur ce site ne constitue une offre, une sollicitation ni un conseil en investissement, juridique ou fiscal. Les chiffres, les entreprises et les personnes sont fictifs, et les performances passées ne préjugent pas des performances futures."
+legal_notice: "Investment est une société fictive créée pour présenter ce thème. Elle n'est agréée ni réglementée par aucune autorité, ne gère aucun fonds et ne propose aucun produit ni service. Rien sur ce site ne constitue une offre, une sollicitation ni un conseil en investissement, juridique ou fiscal. Les chiffres, les entreprises et les personnes sont fictifs, et les performances passées ne préjugent pas des performances futures."
 nav_approach: "Approche"
 nav_sectors: "Secteurs"
 nav_portfolio: "Portefeuille"
@@ -61,7 +61,7 @@ foot_made_with: "Fait avec Static Site Generator"
 
 [Static Site Generator](https://static-site-generator.com/) transforme les
 pages Markdown et les métadonnées de ce thème en HTML statique. Chaque page
-de la démonstration Halverton Capital, de la fiche de critères aux mentions
+de la démonstration Investment, de la fiche de critères aux mentions
 légales, est un fichier que le serveur transmet tel quel : aucune base de
 données ni aucun code applicatif ne s'exécute quand un fondateur ou un
 investisseur l'ouvre. Le projet est libre et publié sur
