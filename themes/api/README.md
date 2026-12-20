@@ -50,7 +50,7 @@ ssg gives a layout no site-wide variables and no nested front matter, so each pa
 
 ## Sample content
 
-`content/` documents Lapis as a fictional library that checks markup documents and reports each fault with its line and column, at example.com, in English and French: the home page, a getting-started page, a formats page, the playground, a licence page and the 404. Its logo (`assets/logo.svg`) and banner artwork (`assets/hero.svg`) are plain SVGs drawn for the sample; its Open Graph image is the theme screenshot (`og_image_local`).
+`content/` documents Smalt as a fictional library that checks markup documents and reports each fault with its line and column, at example.com, in English and French: the home page, a getting-started page, a formats page, the playground, a licence page and the 404. Its logo (`assets/logo.svg`) and banner artwork (`assets/hero.svg`) are plain SVGs drawn for the sample; its Open Graph image is the theme screenshot (`og_image_local`).
 
 ## Accessibility
 
