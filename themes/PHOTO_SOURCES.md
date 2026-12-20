@@ -15,7 +15,6 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | SaaS | `saas/images/momentum-{320,640}.webp`, `saas/images/momentum.webp` | `https://cloudcdn.pro/stocks/images/tom-parkes-Ns-BIiW_cNU-{320,640,1200}.webp` |
 | Docs | `docs/images/handbook-{320,640}.webp`, `docs/images/handbook.webp` | `https://cloudcdn.pro/stocks/images/austin-distel-Etxsv8WiFjM-{320,640,1200}.webp` |
 | Fintech | `fintech/images/institution-{320,640}.webp`, `fintech/images/institution.webp` | `https://cloudcdn.pro/stocks/images/joel-filipe-jU9VAZDGMzs-{320,640,1200}.webp` |
-| passmcp | `passmcp/images/diagnostic-{320,640}.webp`, `passmcp/images/diagnostic.webp` | `https://cloudcdn.pro/stocks/images/getty-images-dqHskSJDfe4-{320,640,1200}.webp` |
 | jspassgen | `jspassgen/images/pierre-chatel-innocenti-N5RN0JE5kaY-{320,640,1920}.webp`, `jspassgen/images/pierre-chatel-innocenti-N5RN0JE5kaY-{320,640}.avif` | `https://cloudcdn.pro/stocks/images/pierre-chatel-innocenti-N5RN0JE5kaY-{320,640,1920}.webp` |
 | jspassgen | `jspassgen/images/pawel-czerwinski-7LoWpCOAn6k-{320,640,1200,1920}.webp` | `https://cloudcdn.pro/stocks/images/pawel-czerwinski-7LoWpCOAn6k-{320,640,1200,1920}.webp` |
 | Blog | `blog/images/city-{320,640}.webp`, `blog/images/city.webp` | `https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-{320,640,1200}.webp` |
