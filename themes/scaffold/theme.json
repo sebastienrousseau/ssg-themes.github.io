@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Minimal CSS documentation starter",
-  "catalogue_description": "Start a documentation site with restrained typography, language navigation and a focused overview of an accessible CSS toolkit."
+  "catalogue_description": "Documentation theme for a CSS framework in many languages: a glass top bar, centred headings over one raised card and right-to-left support."
 }

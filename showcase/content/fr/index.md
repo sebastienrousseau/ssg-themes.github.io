@@ -101,7 +101,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Kaishi</h3>
-          <p class="tile-subhead">Un starter d’inspiration Apple. En-tête translucide collant, contrôles en pilule et typographie généreuse, sur une palette contrôlée au niveau AAA.</p>
+          <p class="tile-subhead">Thème de départ pour un lancement de produit : en-tête translucide fixe, contrôles en pilule, cartes aux angles doux et quelques sections de lancement.</p>
           <p class="tile-callout">6 gabarits · Nouveaux sites, starters, prototypes</p>
         </div>
         <div class="tile-ctas">
@@ -141,7 +141,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Lucid</h3>
-          <p class="tile-subhead">Documentation technique suivant le modèle de page du U.S. Web Design System. Navigation latérale, sommaire en page, fil d’Ariane, anglais et français.</p>
+          <p class="tile-subhead">Thème de documentation sur le modèle de page du U.S. Web Design System : navigation latérale, sommaire en page, fil d’Ariane et liens précédent et suivant.</p>
           <p class="tile-callout">4 gabarits · Documentation logicielle, manuels, références</p>
         </div>
         <div class="tile-ctas">
@@ -321,7 +321,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Signal</h3>
-          <p class="tile-subhead">Intelligence des revenus. Surfaces de tableau de bord lumineuses, capacités modulaires et discours d’IA explicable.</p>
+          <p class="tile-subhead">Thème SaaS d’analyse des revenus : composition de tableau de bord lumineuse, sections de fonctionnalités et textes mesurés sur ce que fait l’IA.</p>
           <p class="tile-callout">4 gabarits · SaaS, analytique, plateformes de revenus</p>
         </div>
         <div class="tile-ctas">
@@ -341,7 +341,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Cadence</h3>
-          <p class="tile-subhead">Cyclisme de performance. Mise en scène sombre et cinématographique, typographie surdimensionnée et contenu technique fondé sur les preuves.</p>
+          <p class="tile-subhead">Thème de cyclisme de performance : typographie cinématographique, photographies de route, gammes de vélos et détails techniques propres à chaque modèle.</p>
           <p class="tile-callout">4 gabarits · Fabricants de vélos, équipes, marques d’endurance</p>
         </div>
         <div class="tile-ctas">
@@ -361,7 +361,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Noir</h3>
-          <p class="tile-subhead">Commerce streetwear. Mise en scène de catalogue quasi noire, filets marqués et information produit transparente.</p>
+          <p class="tile-subhead">Thème de boutique streetwear monochrome : silhouette produit sculpturale, collections de saison et textes de catalogue et de produit clairs.</p>
           <p class="tile-callout">4 gabarits · Marques de mode, lookbooks, catalogues</p>
         </div>
         <div class="tile-ctas">
@@ -381,7 +381,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Covenant</h3>
-          <p class="tile-subhead">Capital privé. Géométrie noire, ivoire et rouge, avec des récits de portefeuille et d’information rigoureux.</p>
+          <p class="tile-subhead">Thème de société de capital privé : géométrie noire, ivoire et rouge, catalogue de services et récits de portefeuille aux chiffres clairement signalés.</p>
           <p class="tile-callout">4 gabarits · Sociétés d’investissement, groupes de portefeuille, institutions</p>
         </div>
         <div class="tile-ctas">
@@ -401,7 +401,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Hearth</h3>
-          <p class="tile-subhead">Catalogue de mobilier. Mise en scène produit aérée, tonalités de matières chaudes et contenu pratique sur l’usage.</p>
+          <p class="tile-subhead">Thème de catalogue de mobilier : photographies à l’échelle de la pièce, collections par pièce et conseils pratiques sur les matières, le confort et l’entretien.</p>
           <p class="tile-callout">4 gabarits · Fabricants de mobilier, intérieurs, studios produit</p>
         </div>
         <div class="tile-ctas">
@@ -421,7 +421,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Intent</h3>
-          <p class="tile-subhead">Design éditorial. Typographie serif expressive, aplats monochromes et motif de ruban de studio éclatant.</p>
+          <p class="tile-subhead">Thème de portfolio de design : typographie serif éditoriale, aplats monochromes avec une couleur de studio, études de cas structurées et page de contact.</p>
           <p class="tile-callout">4 gabarits · Designers, illustrateurs, directions de création</p>
         </div>
         <div class="tile-ctas">
@@ -441,7 +441,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Curio</h3>
-          <p class="tile-subhead">Achat assisté par IA. Typographie commerciale affirmée, cartes produit modulaires et principes de recommandation transparents.</p>
+          <p class="tile-subhead">Thème de boutique avec assistant d’achat : typographie surdimensionnée, collections choisies, cartes produit et explications claires sur les recommandations.</p>
           <p class="tile-callout">4 gabarits · Comparateurs, places de marché, agents d’achat</p>
         </div>
         <div class="tile-ctas">
@@ -821,7 +821,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Toolkit</h3>
-          <p class="tile-subhead">Thème de documentation pour une bibliothèque utilitaire en orange rouille : menu des langues, page d’accueil et pages de documentation en anglais, allemand, espagnol et français.</p>
+          <p class="tile-subhead">Thème de documentation pour une bibliothèque utilitaire en orange rouille : menu des langues, accueil et documentation en anglais, allemand, espagnol et français.</p>
           <p class="tile-callout">3 gabarits · Page d’accueil, pages de documentation, 404 en quatre langues</p>
         </div>
         <div class="tile-ctas">
@@ -921,7 +921,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Syntax</h3>
-          <p class="tile-subhead">Pour une bibliothèque d’analyse avec un bac à sable. Une page d’accueil à bannière avec sa ligne d’installation, des pages de documentation, des notes de version, des sessions de terminal qui se tapent d’elles-mêmes, et un bac à sable qui exécute votre build WebAssembly dans l’onglet du visiteur.</p>
+          <p class="tile-subhead">Thème pour une bibliothèque d’analyse : accueil à bannière avec ligne d’installation, notes de version, sessions de terminal animées et bac à sable WebAssembly.</p>
           <p class="tile-callout">4 gabarits · Page d’accueil, pages de contenu, bac à sable, 404</p>
         </div>
         <div class="tile-ctas">
@@ -961,7 +961,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Scaffold</h3>
-          <p class="tile-subhead">Un site de documentation pour un framework CSS en plusieurs langues : une barre supérieure translucide, des titres centrés sur une carte de contenu et un formulaire de contact. Chaque élément de marque et chaque libellé vient du front matter, pour toutes les langues, y compris de droite à gauche.</p>
+          <p class="tile-subhead">Thème de documentation pour un framework CSS en plusieurs langues : barre supérieure translucide, titres centrés sur une carte et écriture de droite à gauche.</p>
           <p class="tile-callout">7 gabarits · Accueil, pages, contact, remerciements, hors ligne et 404 en anglais et en français</p>
         </div>
         <div class="tile-ctas">
@@ -1161,7 +1161,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Manual</h3>
-          <p class="tile-subhead">Un guide technique sur plusieurs pages : un accueil avec des cartes de fonctionnalités, des pages de guide avec une barre latérale par sections, un sommaire et une pagination, et des encadrés astuce, avertissement et danger. Chaque élément de marque vient du front matter : les gabarits ne portent aucun site.</p>
+          <p class="tile-subhead">Thème de guide d’installation sur plusieurs pages : barre latérale par sections, fil d’Ariane, sommaire, pagination et encadrés astuce, avertissement et danger.</p>
           <p class="tile-callout">5 gabarits · Accueil, pages de guide, page de texte et 404, sur un même gabarit de base</p>
         </div>
         <div class="tile-ctas">

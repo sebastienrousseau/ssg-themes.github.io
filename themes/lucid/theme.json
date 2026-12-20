@@ -13,5 +13,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Technical documentation site",
-  "catalogue_description": "Organise a technical reference with side navigation, breadcrumb links, a page index and space for bilingual documentation."
+  "catalogue_description": "Documentation theme on the U.S. Web Design System page pattern: side navigation, in-page contents, breadcrumbs and previous and next links."
 }

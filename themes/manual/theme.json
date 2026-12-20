@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Linux laptop setup guide",
-  "catalogue_description": "Help developers prepare a Linux laptop with prerequisite checks, setup steps and reference pages for equipment and tools."
+  "catalogue_description": "Multi-page setup guide theme: a grouped sidebar, breadcrumbs, in-page contents, a pager and tip, warning and danger callouts."
 }

@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Utility library documentation",
-  "catalogue_description": "Show what a utility library provides, how its modules fit together and how to use them in everyday development."
+  "catalogue_description": "Utility library documentation theme in rust orange: a language menu, a hero home page and docs in English, German, Spanish and French."
 }

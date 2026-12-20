@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Multi-platform parser website",
-  "catalogue_description": "Present a parser with runtime coverage, strict parsing behaviour and entry points for developers working across different environments."
+  "catalogue_description": "Parser library theme: a banner home page with an install line, release notes, self-typing terminal sessions and a WebAssembly playground."
 }

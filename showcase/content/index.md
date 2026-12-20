@@ -101,7 +101,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Kaishi</h3>
-          <p class="tile-subhead">Introduce an early-stage product with pill-shaped controls, a translucent header and a compact set of launch sections.</p>
+          <p class="tile-subhead">Product launch starter theme: a translucent sticky header, pill-shaped controls, soft card geometry and a compact set of launch sections.</p>
           <p class="tile-callout">6 layouts · New product landing page</p>
         </div>
         <div class="tile-ctas">
@@ -141,7 +141,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Lucid</h3>
-          <p class="tile-subhead">Organise a technical reference with side navigation, breadcrumb links, a page index and space for bilingual documentation.</p>
+          <p class="tile-subhead">Documentation theme on the U.S. Web Design System page pattern: side navigation, in-page contents, breadcrumbs and previous and next links.</p>
           <p class="tile-callout">4 layouts · Technical documentation site</p>
         </div>
         <div class="tile-ctas">
@@ -321,7 +321,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Signal</h3>
-          <p class="tile-subhead">Tell a product story through performance signals, capability sections and clear paths for teams comparing growth tools.</p>
+          <p class="tile-subhead">Revenue analytics SaaS theme: a luminous dashboard composition, capability sections and grounded copy on what the AI does.</p>
           <p class="tile-callout">4 layouts · Growth analytics marketing site</p>
         </div>
         <div class="tile-ctas">
@@ -341,7 +341,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Cadence</h3>
-          <p class="tile-subhead">Lead with riding photography and performance details, with sections for bike ranges and the features that distinguish each model.</p>
+          <p class="tile-subhead">Performance cycling theme: cinematic type, riding photography, bike ranges and technical detail on what sets each model apart.</p>
           <p class="tile-callout">4 layouts · Road cycling product launch</p>
         </div>
         <div class="tile-ctas">
@@ -361,7 +361,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Noir</h3>
-          <p class="tile-subhead">Present technical clothing with editorial photography, seasonal collections and product copy focused on weather and everyday use.</p>
+          <p class="tile-subhead">Monochrome streetwear store theme: a sculptural product silhouette, seasonal collections and clear catalogue and product copy.</p>
           <p class="tile-callout">4 layouts · Outdoor apparel storefront</p>
         </div>
         <div class="tile-ctas">
@@ -381,7 +381,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Covenant</h3>
-          <p class="tile-subhead">Explain advisory capabilities, firm history and long-term stewardship through restrained editorial sections and a clear catalogue of services.</p>
+          <p class="tile-subhead">Private-capital firm theme: black, ivory and red geometry, a services catalogue and portfolio stories with every figure labelled.</p>
           <p class="tile-callout">4 layouts · Corporate advisory website</p>
         </div>
         <div class="tile-ctas">
@@ -401,7 +401,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Hearth</h3>
-          <p class="tile-subhead">Browse room collections and featured furniture, with an image-led hero and guidance on materials, comfort and everyday use.</p>
+          <p class="tile-subhead">Furniture catalogue theme: room-scale photography, collections by room and practical copy on materials, comfort and care.</p>
           <p class="tile-callout">4 layouts · Furniture and interiors storefront</p>
         </div>
         <div class="tile-ctas">
@@ -421,7 +421,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Intent</h3>
-          <p class="tile-subhead">Use editorial type and selected work to explain a designer’s approach, then lead readers into case studies and contact information.</p>
+          <p class="tile-subhead">Design portfolio theme: editorial serif type, monochrome fields with one studio colour, structured case studies and a contact page.</p>
           <p class="tile-callout">4 layouts · Independent design portfolio</p>
         </div>
         <div class="tile-ctas">
@@ -441,7 +441,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Curio</h3>
-          <p class="tile-subhead">Lead shoppers into curated collections and product categories with a retail layout that combines editorial features and shopping guidance.</p>
+          <p class="tile-subhead">Shopping-assistant store theme: oversized type, curated collections, product cards and plain notes on how recommendations are made.</p>
           <p class="tile-callout">4 layouts · Online retail and shopping discovery</p>
         </div>
         <div class="tile-ctas">
@@ -821,7 +821,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Toolkit</h3>
-          <p class="tile-subhead">Show what a utility library provides, how its modules fit together and how to use them in everyday development.</p>
+          <p class="tile-subhead">Utility library documentation theme in rust orange: a language menu, a hero home page and docs in English, German, Spanish and French.</p>
           <p class="tile-callout">3 layouts · Utility library documentation</p>
         </div>
         <div class="tile-ctas">
@@ -921,7 +921,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Syntax</h3>
-          <p class="tile-subhead">Present a parser with runtime coverage, strict parsing behaviour and entry points for developers working across different environments.</p>
+          <p class="tile-subhead">Parser library theme: a banner home page with an install line, release notes, self-typing terminal sessions and a WebAssembly playground.</p>
           <p class="tile-callout">4 layouts · Multi-platform parser website</p>
         </div>
         <div class="tile-ctas">
@@ -961,7 +961,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Scaffold</h3>
-          <p class="tile-subhead">Start a documentation site with restrained typography, language navigation and a focused overview of an accessible CSS toolkit.</p>
+          <p class="tile-subhead">Documentation theme for a CSS framework in many languages: a glass top bar, centred headings over one raised card and right-to-left support.</p>
           <p class="tile-callout">7 layouts · Minimal CSS documentation starter</p>
         </div>
         <div class="tile-ctas">
@@ -1161,7 +1161,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Manual</h3>
-          <p class="tile-subhead">Help developers prepare a Linux laptop with prerequisite checks, setup steps and reference pages for equipment and tools.</p>
+          <p class="tile-subhead">Multi-page setup guide theme: a grouped sidebar, breadcrumbs, in-page contents, a pager and tip, warning and danger callouts.</p>
           <p class="tile-callout">5 layouts · Linux laptop setup guide</p>
         </div>
         <div class="tile-ctas">
