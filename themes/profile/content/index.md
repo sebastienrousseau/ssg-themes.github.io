@@ -6,7 +6,7 @@
 title: "Profile | Researcher and author profile template for SSG"
 name: "Alex Morgan"
 subtitle: "Independent researcher and writer. Software, standards and the craft of explaining them."
-description: "Bring writing, research, talks and a CV together in a personal site for academics, authors and independent practitioners."
+description: "Profile is a personal site theme for researchers and writers: articles, papers, talks and projects in one place, shown with a fictional author."
 layout: "index"
 permalink: "https://example.com/"
 url: "https://example.com/profile/"
@@ -164,19 +164,19 @@ site_software: "Static Site Generator, Rust"
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
 <h3>Writing</h3>
 <p>Essays and notes on software, standards and the craft of explaining them.</p>
-<a class="offer-link" href="/articles/index.html">Learn more <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/articles/index.html">Read the articles <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
 <h3>Research</h3>
 <p>Papers and reports, each with its sources and a summary you can read in a minute.</p>
-<a class="offer-link" href="/research/index.html">Learn more <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/research/index.html">See the research <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
 <h3>Projects</h3>
 <p>Small open-source tools, documented so that someone else can pick them up.</p>
-<a class="offer-link" href="/projects/index.html">Learn more <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/projects/index.html">Browse the projects <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 </div>
 </div>
@@ -186,22 +186,22 @@ site_software: "Static Site Generator, Rust"
 <section class="feat alt reveal" aria-labelledby="proof">
 <div class="wrap">
 <p class="feat-eyebrow">At a glance</p>
-<h2 id="proof" class="feat-headline center">A sample of the record.</h2>
+<h2 id="proof" class="feat-headline center">What this sample site holds.</h2>
 <section class="proof-rail" aria-label="Sample figures">
 <div class="kpi-cell">
-  <span class="kpi-cell-value">24</span>
-  <span class="kpi-cell-label">Articles</span>
+  <span class="kpi-cell-value">1</span>
+  <span class="kpi-cell-label">Article</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value">6</span>
+  <span class="kpi-cell-value">2</span>
   <span class="kpi-cell-label">Papers</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value">12</span>
-  <span class="kpi-cell-label">Talks</span>
+  <span class="kpi-cell-value">3</span>
+  <span class="kpi-cell-label">Talk formats</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value">5</span>
+  <span class="kpi-cell-value">2</span>
   <span class="kpi-cell-label">Projects</span>
 </div>
 </section>

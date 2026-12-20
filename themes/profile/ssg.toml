@@ -11,7 +11,7 @@
 
 site_name = "Alex Morgan"
 site_title = "Alex Morgan: writing, research and talks"
-site_description = "A sample personal profile site: writing, research, talks and projects by one person, in English and French with landing pages for 32 more languages."
+site_description = "A sample personal profile site: writing, research, talks and projects by one person, in English and French with landing pages for 33 more languages."
 base_url = "https://example.com"
 language = "en-GB"
 
@@ -25,9 +25,9 @@ content_dir = "themes/profile/content"
 template_dir = "themes/profile/_layouts"
 output_dir = "public/profile"
 
-# The shell's language menu offers 34 locales. The sample content ships
+# The shell's language menu offers 35 locales. The sample content ships
 # English plus French in full, so the pairing contract (`translation_key`)
-# is exercised, and a short landing page for each of the other 32.
+# is exercised, and a short landing page for each of the other 33.
 [i18n]
 default_locale = "en"
 locales = ["en", "fr"]

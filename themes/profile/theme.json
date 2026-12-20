@@ -5,7 +5,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD.",
+  "description": "Personal profile theme: twelve editorial layouts for writing, research and talks, a 35-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
