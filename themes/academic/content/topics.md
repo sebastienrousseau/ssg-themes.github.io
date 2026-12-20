@@ -139,6 +139,8 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 Readers often arrive with a question rather than a title. The subjects below group every piece on the site, so you can follow one thread from a short note to a full paper.
 

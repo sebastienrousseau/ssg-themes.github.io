@@ -139,6 +139,8 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 The library gathers everything written on this site in one place. Start with the kind of reading you need: a short article, a full paper, a worked example, or a subject index.
 

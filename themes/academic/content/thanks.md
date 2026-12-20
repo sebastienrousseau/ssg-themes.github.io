@@ -139,6 +139,8 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 
 Thanks for getting in touch. A reply usually arrives within a few working days. In the meantime, here are three places to look.

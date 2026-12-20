@@ -141,6 +141,8 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 
 Four sample playlists for the hours that need a soundtrack: deep work, long reads and late edits.

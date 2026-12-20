@@ -139,6 +139,8 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 Research software is part of the research. Each tool here comes with the pages a newcomer needs: what it does, how to start, every command, and worked recipes. The Example Toolkit is a fictional sample that shows the full set.
 
