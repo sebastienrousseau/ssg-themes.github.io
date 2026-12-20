@@ -1,7 +1,7 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Getting started: install, authenticate, clone | Fleet"
+name: "Shoal"
+short_name: "Shoal"
+title: "Getting started: install, authenticate, clone | Shoal"
 description: "Install the sample tool, give it a token and clone your first account."
 keywords: "install, first clone, getting started"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Getting started"
 headline: "From install to an organised workspace"
 lead: "Three steps: install, authenticate, clone."
 nav_docs: "true"
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -102,14 +102,14 @@ curl -fsSL https://example.com/install.sh | sh
 ## 2. Authenticate
 
 ```bash
-export FLEET_TOKEN=your-token
+export SHOAL_TOKEN=your-token
 ```
 
 ## 3. Clone
 
 ```bash
-fleet plan your-account
-fleet clone your-account
+shoal plan your-account
+shoal clone your-account
 ```
 
 `plan` shows what would happen without touching the disk. The

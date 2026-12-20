@@ -1,9 +1,9 @@
 ---
-name: "Launch"
-short_name: "Launch"
-title: "Features: builds, checks and signed releases | Launch"
-description: "What Launch does: incremental builds, checks before you ship, one plain configuration file, signed releases, plugins and every major platform."
-keywords: "features, builds, checks, plugins"
+name: "Tamberly"
+short_name: "Tamberly"
+title: "Features: build, check and release | Tamberly"
+description: "What Tamberly does at each step: incremental builds, checks that stop a CI job, signed release packages, plugins, platforms and its limits."
+keywords: "features, incremental build, checks, signed releases, plugins"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -12,85 +12,90 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Features"
-headline: "What Launch does, and where it stops"
-lead: "Each section says what the feature is and how to use it."
+headline: "What Tamberly does, and where it stops"
+lead: "Three jobs in the order you run them, then the ways to extend Tamberly and the things it leaves to other tools."
 nav_features: "true"
-brand_mark: "L"
-brand_name: "Launch"
+crumb_label: "Features"
+brand_mark: "T"
+brand_name: "Tamberly"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
+nav_install_label: "Install v2.1.0"
+nav_install_href: "getting-started/#install-tamberly"
+nav_repo_label: "Tamberly on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Launch"
-app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_name: "Tamberly"
+app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
+app_price_currency: "GBP"
 repo_url: "https://example.com/opensource/source/"
 repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
-package_label: "Download Launch"
+package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The maintainers"
+author_name: "The Tamberly maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
-foot_feature_1_anchor: "fast-builds"
-foot_feature_1_label: "Fast builds"
-foot_feature_2_anchor: "checks-before-you-ship"
-foot_feature_2_label: "Checks"
-foot_feature_3_anchor: "plain-configuration"
-foot_feature_3_label: "Configuration"
-foot_feature_4_anchor: "signed-releases"
-foot_feature_4_label: "Signed releases"
-foot_feature_5_anchor: "plugins"
-foot_feature_5_label: "Plugins"
-foot_feature_6_anchor: "runs-anywhere"
-foot_feature_6_label: "Platforms"
+licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The maintainers"
-licence_note: "Launch is free software under the MIT licence."
+copyright_holder: "The Tamberly maintainers"
+licence_note: "Tamberly is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
-## Fast builds
+## Build
 
-**`launch build` rebuilds only what a change affects**, and prints a
-summary of what it wrote.
-
-## Checks before you ship
-
-**`launch check` runs every check and writes nothing.** It reports each
-problem with a file and a line number, and exits non-zero when a finding
-reaches the configured level, so it can stop a CI job.
+**`tamberly build` rebuilds only the files a change affects.** It keeps a
+record of what each output came from, so a one-line edit rebuilds one
+page rather than the project. When it finishes it prints a summary of
+every file it wrote.
 
 ```bash
-launch check --json
+tamberly build
 ```
 
-## Plain configuration
+## Check
 
-**One TOML file holds every setting.** A new project starts with defaults
-that work, and the [command reference](/documentation/#configuration-file)
-lists the keys.
+**`tamberly check` runs every check and writes nothing.** It reports each
+problem with its file and line number and exits non-zero when a finding
+reaches the level set in `fail_on`, so it can stop a CI job.
 
-## Signed releases
+- **Configuration:** unknown keys and wrong types in `tamberly.toml`.
+- **Links:** every internal link resolves to a built file.
+- **Images:** every image has a text alternative.
 
-**Every release package has a SHA-256 sum and an OpenPGP signature.** The
-[security page](/security/#how-do-i-check-a-download) shows how to check
+```bash
+tamberly check --json
+```
+
+## Release
+
+**`tamberly release` packages the build for each platform** and writes a
+`.sha256` sum and an OpenPGP `.asc` signature beside every package. The
+[verification guide](/security/#check-a-download) shows how a user checks
 them.
 
-## Plugins
+## Extend with plugins
 
-**A plugin adds a step to the build.** Plugins run in the order the
-configuration lists them.
+**A plugin adds a step to the build.** Plugins run in the order
+`tamberly.toml` lists them, and a failing plugin stops the build with its
+own message.
 
-## Runs anywhere
+## Platforms
 
-**One binary for Linux, macOS and Windows**, with nothing else to install.
+**One self-contained binary for Linux, macOS and Windows**, on x86_64 and
+arm64. Nothing else needs installing first.
 
-## Where it stops
+## What Tamberly does not do
 
-Say plainly what your product does not do, so readers can choose quickly.
+- It does not deploy. Upload the release packages with the tool you
+  already use.
+- It does not host anything or run as a service.
+- It does not send data over the network, except when the install script
+  downloads a package you asked for.

@@ -1,5 +1,5 @@
 ---
-name: "Control Centre"
+name: "Belvedere"
 author: "SSG Theme Suite"
 language: "en-GB"
 lang_code: "EN"
@@ -18,7 +18,7 @@ base_path: "/dashboard/"
 en_current: ' aria-current="true"'
 fr_current: ""
 label_skip: "Skip to main content"
-label_home: "Control Centre home"
+label_home: "Belvedere home"
 label_menu: "Menu"
 label_nav: "Dashboard"
 label_langs: "Language"
@@ -48,7 +48,7 @@ snapshot_time: "2026-10-14 09:00 UTC"
 snapshot_note: "Read-only view of captured configuration. Nothing here is live."
 slug_about: "about"
 slug_contact: "contact"
-title: "About Control Centre | Operations dashboard theme"
+title: "About the Dashboard theme | Operations consoles"
 description: "What the Dashboard theme is for, how its status ring and severity palette work, and how to replace the demonstration data."
 date: "2026-10-14"
 layout: "page"
@@ -60,7 +60,7 @@ lead: "Dashboard is a dashboard-shaped theme for status, security and operations
 ---
 ## What it is for
 
-Control Centre lays out a report the way an operations console does: a sidebar of places to go, a top bar with search and the colour mode, and a main column that starts with the one thing that needs attention. Below that sit a status ring with the systems on either side, a row of key figures, and panels for findings, steps and tables.
+The Dashboard theme lays out a report the way an operations console does: a sidebar of places to go, a top bar with search and the colour mode, and a main column that starts with the one thing that needs attention. Below that sit a status ring with the systems on either side, a row of key figures, and panels for findings, steps and tables.
 
 The demonstration is the MCP estate of Example Co., a fictional company: three agents, four servers on example domains, and invented findings. Replace it with your own data.
 

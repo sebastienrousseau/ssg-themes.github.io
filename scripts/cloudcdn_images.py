@@ -35,8 +35,8 @@ REFERENCE_EXTENSIONS = {".css", ".html", ".js", ".json", ".md", ".styl", ".toml"
 
 
 # Themes that render exclusively with inline SVG diagrams and carry no
-# raster photography.
-VECTOR_ONLY_THEMES = {"dashboard", "consulting"}
+# raster photography. IDE draws its product shot in HTML and CSS.
+VECTOR_ONLY_THEMES = {"dashboard", "consulting", "ide"}
 
 
 def has_client_logo_master(theme: str, stem: str) -> bool:

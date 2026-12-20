@@ -1,9 +1,9 @@
 ---
-name: "Your Studio"
-short_name: "Your Studio"
+name: "Hollin"
+short_name: "Hollin"
 title: "Agency: a theme for small studio and agency websites"
 description: "Describe a studio’s services, working process and fit for prospective clients with an approachable, structured landing page."
-author: "Your Studio"
+author: "Hollin"
 date: "2026-01-15"
 news_publication_date: "2026-01-15"
 layout: "index"
@@ -14,7 +14,7 @@ changefreq: "monthly"
 eyebrow: "Independent studio"
 headline: "Make room for the work that matters"
 lead: "Get senior design and strategy help for the decisions that move your business forward."
-brand_name: "Your Studio"
+brand_name: "Hollin"
 social_image: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q-1200.webp"
 social_image_width: "1200"
 social_image_height: "742"
@@ -27,7 +27,7 @@ form_origin: "https://example.com"
 org_type: "ProfessionalService"
 org_description: "A small independent studio: clear advice and careful work for growing businesses."
 copyright_year: "2026"
-copyright_holder: "Your Studio"
+copyright_holder: "Hollin"
 nav_1_label: "Home"
 nav_1_url: "/"
 nav_2_label: "About"
@@ -49,7 +49,7 @@ cta_2_label: "About"
 cta_2_url: "/about/"
 ---
 Many growing businesses need senior help before they can justify a full-time
-hire. Your Studio works alongside your team for a few days a month: we plan the
+hire. Hollin works alongside your team for a few days a month: we plan the
 work with you, do it carefully, and hand it back in a shape your team can keep
 running.
 

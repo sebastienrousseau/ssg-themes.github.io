@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Solutions | Fintech, thème d'infrastructure financière"
-description: "Les mêmes modules Prism, configurés pour quatre secteurs aux exigences différentes."
-keywords: "prism, page solutions, exemple de solutions fintech, thème ssg"
+description: "Les mêmes modules Corvane, configurés pour quatre secteurs aux exigences différentes."
+keywords: "corvane, page solutions, exemple de solutions fintech, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"

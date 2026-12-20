@@ -1,5 +1,5 @@
 ---
-name: "Cadence"
+name: "Tessaro"
 short_name: "CA"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -13,13 +13,13 @@ form_origin: "https://example.com"
 theme_style: "style-product"
 theme_colour: "#101214"
 brand_mark: "C"
-footer_note: "Des vélos de route, d'endurance et de gravel pour les longues journées en selle. Cadence est un fabricant fictif."
+footer_note: "Des vélos de route, d'endurance et de gravel pour les longues journées en selle. Tessaro est un fabricant fictif."
 cta_primary: "Demander une étude posturale"
 locale_path: "/product/fr/"
 base_path: "/product/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil Cadence"
+label_home: "Accueil Tessaro"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"
@@ -41,15 +41,15 @@ slug_contact: "contact"
 layout: "page"
 label_skip: "Aller au contenu principal"
 translation_key: "about"
-title: "À propos du thème | thème cyclisme Cadence"
-description: "À quoi sert le thème de lancement Cadence, comment il traite la photographie et les cotes des vélos, et comment il reste utilisable partout."
+title: "À propos du thème | thème cyclisme Product"
+description: "À quoi sert le thème de lancement Product, comment il traite la photographie et les cotes des vélos, et comment il reste utilisable partout."
 keywords: "thème Product, site de cyclisme, page de lancement de vélo"
-eyebrow: "À propos de Cadence"
+eyebrow: "À propos du thème"
 headline: "De l'énergie, avec des preuves."
-lead: "Cadence emprunte l'échelle et la chaleur d'une affiche de course tout en gardant des cotes directes et vérifiables."
+lead: "Le thème Product emprunte l'échelle et la chaleur d'une affiche de course tout en gardant des cotes directes et vérifiables."
 ---
 
-## À quoi sert Cadence
+## À quoi sert ce thème
 
 Product est un thème de lancement pour les fabricants de vélos, les
 cadreurs et les marques de cyclisme. La page d'accueil s'ouvre sur une
@@ -79,6 +79,6 @@ contraste de la galerie.
 
 ## La marque d'exemple
 
-Cadence, ses trois vélos et leurs cotes sont inventés pour cette
+Tessaro, ses trois vélos et leurs cotes sont inventés pour cette
 démonstration. Remplacez-les par votre propre gamme et des spécifications
 mesurées avant de publier.

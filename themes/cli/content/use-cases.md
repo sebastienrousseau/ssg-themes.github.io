@@ -1,7 +1,7 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Use cases for managing many repositories | Fleet"
+name: "Shoal"
+short_name: "Shoal"
+title: "Use cases for managing many repositories | Shoal"
 description: "Four jobs the sample tool does well, and the jobs it is the wrong tool for."
 keywords: "manage many repositories, coding agent workspace, git host migration, scheduled git sync"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Use cases"
 headline: "Four jobs the tool does well"
 lead: "And, at the end, the jobs it is the wrong tool for."
 nav_use_cases: "true"
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ footer_tagline: "Sample content for the CLI theme."
 ---
 <h2 id="many-repositories">You own hundreds of repositories</h2>
 
-One `fleet sync` clones what is missing, pulls what is stale and leaves
+One `shoal sync` clones what is missing, pulls what is stale and leaves
 the rest alone.
 
 <h2 id="coding-agents">Your coding agent needs the whole workspace</h2>

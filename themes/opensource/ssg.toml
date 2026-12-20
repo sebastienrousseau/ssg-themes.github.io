@@ -1,8 +1,8 @@
-# Opensource: a developer-tool launch site theme. base_url is overridden by
+# Opensource: an open-source project site theme. base_url is overridden by
 # scripts/build.sh for the gallery.
-site_name = "Launch"
-site_title = "Launch: a developer tool that checks its work"
-site_description = "Launch is a fictional sample open-source command-line developer tool. It builds a project, checks the result and ships signed releases."
+site_name = "Tamberly"
+site_title = "Tamberly: a developer tool that checks its work"
+site_description = "Tamberly is a fictional sample open-source command-line developer tool. It builds a project, checks the result and ships signed releases."
 base_url = "https://example.com"
 language = "en-GB"
 

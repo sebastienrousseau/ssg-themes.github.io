@@ -4,7 +4,7 @@
 name = "Opensource"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar."
+description = "Open-source project theme: a home page with a one-line install and copy button, version and licence badges, three jobs, a real config and terminal example, platforms, the latest release, docs, community and sponsors; documentation pages with a section menu, breadcrumbs and previous/next links."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/opensource/"
 
@@ -23,8 +23,8 @@ allowed_origins = [
   "cloudcdn.pro", # stock social card image
 ]
 
-tags = ["product","developer-tools","cli","documentation","dark-mode","json-ld"]
-features = ["dark-mode","search","json-ld","wcag-aaa","contact-form"]
+tags = ["open-source","developer-tools","cli","documentation","dark-mode","json-ld"]
+features = ["dark-mode","search","json-ld","wcag-aaa","contact-form","copy-button","breadcrumbs"]
 
 [[authors]]
 name = "SSG Theme Suite"

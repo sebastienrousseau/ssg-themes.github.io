@@ -1,4 +1,4 @@
-site_name = "Control Centre"
+site_name = "Belvedere"
 site_title = "Dashboard: an MCP operations dashboard theme for SSG"
 site_description = "An app-shell theme for status and security reporting: a status ring with flows to the systems either side, KPI tiles, severity pills and evidence tables."
 base_url = "https://example.com"

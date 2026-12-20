@@ -1,6 +1,6 @@
 # Planner: a daily-content archive. The sample is anonymous; base_url is
 # overridden by scripts/build.sh for the gallery.
-site_name = "Almanac"
+site_name = "Linnet"
 site_title = "Planner: a theme for daily reflections and archives"
 site_description = "Planner is a static site theme for short reflections and organised archives."
 base_url = "https://example.com"

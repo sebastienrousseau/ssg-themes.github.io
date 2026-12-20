@@ -1,15 +1,51 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="hero" aria-labelledby="hero-title">
+<section class="hero{{#if nav_1_label}} hero-club{{/if}}" aria-labelledby="hero-title">
   <!-- Decorative: muted, no captions needed. preload="none" fetches
        nothing until play(): main.js plays it after the page has loaded,
        and not at all when the visitor asks for reduced motion or reduced
        data, so the still frame (the poster) is all a first view
        downloads. The source is markup, never copied from the DOM by
        script. -->
+  {{#if video_mp4}}
+  <!-- Full URLs (`video_webm`, `video_mp4`, `video_poster_url`), for media
+       on a CDN: a 1920x1080 AV1 WebM first, then H.264 MP4 for browsers
+       without AV1. Cover-scaled to the viewport, so the source must be
+       at least as tall as the screen's device pixels to stay sharp. -->
+  <video class="hero-video" muted loop playsinline preload="none" width="1920" height="1080" poster="{{video_poster_url}}" aria-hidden="true" tabindex="-1">{{#if video_webm}}<source src="{{video_webm}}" type="video/webm; codecs=av01.0.08M.10" />{{/if}}<source src="{{video_mp4}}" type="video/mp4" /></video>
+  {{else}}
   {{#if video_src}}
   <video class="hero-video" muted loop playsinline preload="none" width="960" height="540" poster="{{site_path}}{{video_poster}}" aria-hidden="true" tabindex="-1"><source src="{{site_path}}{{video_src}}" type="video/mp4" /></video>
   {{/if}}
+  {{/if}}
+  {{#if nav_1_label}}
+  <div class="hero-copy">
+    <p class="subtitle"><em>{{subtitle}}</em></p>
+    <h1 id="hero-title">{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+    {{#if hero_cta_url}}
+    <p class="hero-actions">
+      <a class="button" href="{{hero_cta_url}}">{{hero_cta_label}}</a>
+      {{#if hero_cta2_url}}<a class="button button-secondary" href="{{hero_cta2_url}}">{{hero_cta2_label}}</a>{{/if}}
+    </p>
+    {{/if}}
+  </div>
+  <div class="hero-tools">
+    {{#if arrow_target}}
+    <a class="arrow-link" href="#{{arrow_target}}" aria-label="{{arrow_label}}">
+      <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M5 9l7 7 7-7" /></svg>
+    </a>
+    {{/if}}
+    {{#if video}}
+    <!-- Shown by main.js once the background video plays (WCAG 2.2.2). -->
+    <button class="round-control" id="video-toggle" type="button" aria-pressed="false" hidden>
+      <span class="visually-hidden">Pause the background video</span>
+      <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>
+      <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4l13 8-13 8z" /></svg>
+    </button>
+    {{/if}}
+  </div>
+  {{else}}
   <figure class="brand">
     <a href="{{site_path}}" rel="home" aria-label="{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home">
       {{#if logo_on_dark}}
@@ -28,6 +64,7 @@
   <a class="arrow-link" href="#{{arrow_target}}" aria-label="{{arrow_label}}">
     <img src="{{site_path}}assets/images/arrow.svg" width="60" height="33" alt="" aria-hidden="true" />
   </a>
+  {{/if}}
   {{/if}}
 </section>
 

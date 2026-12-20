@@ -1,3 +1,43 @@
+{{#if nav_1_label}}
+<!-- Club bar: the crest or wordmark, up to five section links and one
+     call to action, all from front matter (`nav_1_label`/`nav_1_url` ...
+     `nav_cta_label`/`nav_cta_url`). Opaque by default; translucent only
+     where backdrop-filter is supported. The video pause button lives on
+     the video itself, so this bar is identical on every page. -->
+<header class="site-header">
+  <div class="bar">
+    <a class="bar-brand" href="{{site_path}}" rel="home">
+      {{#if brand_mark}}<span class="roundel" aria-hidden="true">{{brand_mark}}</span>{{/if}}
+      <span class="bar-name">{{brand_name}}</span>
+    </a>
+    <nav class="bar-nav" aria-label="Main">
+      <ul>
+        <li><a href="{{nav_1_url}}">{{nav_1_label}}</a></li>
+        {{#if nav_2_label}}<li><a href="{{nav_2_url}}">{{nav_2_label}}</a></li>{{/if}}
+        {{#if nav_3_label}}<li><a href="{{nav_3_url}}">{{nav_3_label}}</a></li>{{/if}}
+        {{#if nav_4_label}}<li><a href="{{nav_4_url}}">{{nav_4_label}}</a></li>{{/if}}
+        {{#if nav_5_label}}<li><a href="{{nav_5_url}}">{{nav_5_label}}</a></li>{{/if}}
+      </ul>
+    </nav>
+    <div class="bar-actions">
+      {{#if nav_cta_label}}<a class="button bar-cta" href="{{nav_cta_url}}">{{nav_cta_label}}</a>{{/if}}
+      <!-- Search trigger slot: the generator puts its search button here. -->
+      <span data-ssg-search></span>
+      <button
+        class="theme-toggle"
+        id="mode-toggle"
+        type="button"
+        data-label-light="Light"
+        data-label-dark="Dark"
+      >
+        <span class="visually-hidden">Theme</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+  </div>
+</header>
+{{else}}
 <header class="site-controls">
   {{#if video}}
   <!-- Shown by main.js once the background video plays (WCAG 2.2.2). -->
@@ -23,3 +63,4 @@
     <span class="theme-icon" aria-hidden="true"></span>
   </button>
 </header>
+{{/if}}

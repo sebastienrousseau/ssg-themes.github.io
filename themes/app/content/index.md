@@ -1,6 +1,6 @@
 ---
-name: "Relay"
-short_name: "Relay"
+name: "Plumbline"
+short_name: "Plumbline"
 title: "App: a theme for MCP diagnostics app websites"
 description: "Present a locally run MCP server test: a verdict-first readout, a severity ledger, numbered request evidence and the nine phases behind the score."
 keywords: "diagnostic theme, security scanner theme, developer tools theme, MCP server testing, SSG theme"
@@ -62,7 +62,7 @@ locale_path: "/app/"
 base_path: "/app/"
 en_current: ' aria-current="true"'
 fr_current: ""
-label_home: "Relay home"
+label_home: "Plumbline home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"

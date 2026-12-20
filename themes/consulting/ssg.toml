@@ -1,6 +1,6 @@
 # Sample configuration for the Consulting theme.
-site_name = "Alex Rivera"
-site_title = "Alex Rivera | Governance, risk and research advisory"
+site_name = "Maren Hollowell"
+site_title = "Maren Hollowell | Governance, risk and research advisory"
 site_description = "Independent executive advisory, applied research notes, and speaking on model governance, financial controls, and institutional resilience."
 base_url = "https://example.com"
 language = "en-GB"

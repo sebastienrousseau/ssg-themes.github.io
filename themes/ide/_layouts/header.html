@@ -1,7 +1,7 @@
 <header class="site-header" role="banner">
-  <div class="container header-inner">
-    <a class="brand" href="{{locale_path}}#hero" aria-label="{{label_home}}">
-      <img src="{{site_path}}assets/logo.svg" alt="{{logo_alt}}" class="brand-logo" width="32" height="32" />
+  <div class="wrap header-inner">
+    <a class="brand" href="{{locale_path}}" aria-label="{{label_home}}">
+      <img src="{{site_path}}assets/logo.svg" alt="{{logo_alt}}" class="brand-logo" width="28" height="28" />
       <span class="brand-text">{{name}}</span>
     </a>
     <button
@@ -15,13 +15,15 @@
       <span class="visually-hidden">{{label_menu}}</span>
       <span class="nav-toggle-icon" aria-hidden="true">☰</span>
     </button>
+    <!-- Four labels in the order a developer evaluates an app: what it
+         does, how to use it, what it costs, how actively it ships. The one
+         action, Download, sits on the right. -->
     <nav class="nav-menu" id="navMenu" aria-label="{{label_nav}}">
-      <a class="nav-link" href="{{locale_path}}#overview">{{nav_overview}}</a>
-      <a class="nav-link" href="{{locale_path}}#features">{{nav_features}}</a>
-      <a class="nav-link" href="{{locale_path}}#ai-ide">{{nav_ai_ide}}</a>
-      <a class="nav-link" href="{{locale_path}}#suite">{{nav_suite}}</a>
-      <a class="nav-link" href="{{locale_path}}#security">{{nav_security}}</a>
-      <a class="nav-link" href="{{locale_path}}#faq">{{nav_faq}}</a>
+      <a class="nav-link" href="{{locale_path}}#product">{{nav_product}}</a>
+      <a class="nav-link" href="{{locale_path}}{{slug_docs}}/">{{nav_docs}}</a>
+      <a class="nav-link" href="{{locale_path}}#pricing">{{nav_pricing}}</a>
+      <a class="nav-link" href="{{locale_path}}{{slug_changelog}}/">{{nav_changelog}}</a>
+      <a class="nav-link nav-cta" href="{{locale_path}}#download">{{cta_download}}</a>
     </nav>
     <div class="header-actions">
       <!-- Search trigger slot. The generator replaces this element with
@@ -53,8 +55,7 @@
         <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
         <span class="theme-icon" aria-hidden="true"></span>
       </button>
-      <a class="btn btn-outline btn-sm" href="https://github.com/sebastienrousseau/{{name}}" target="_blank" rel="noopener noreferrer" aria-label="{{label_github}}">GitHub</a>
-      <a class="btn btn-primary btn-sm" href="{{locale_path}}#quickstart">{{cta_primary}}</a>
+      <a class="btn btn-primary btn-sm header-cta" href="{{locale_path}}#download">{{cta_download}}</a>
     </div>
   </div>
 </header>

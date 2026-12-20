@@ -1,9 +1,9 @@
 ---
-name: "Kinetic"
+name: "Joinery"
 short_name: "KN"
 title: "Nous parler | SaaS, thème de plateforme de travail"
 description: "Décrivez à l'équipe d'une plateforme de travail fictive comment la vôtre planifie et livre. Un formulaire simple, qui fonctionne sans script."
-keywords: "kinetic contact, mise en place d'un espace de travail, intégration d'équipe"
+keywords: "joinery contact, mise en place d'un espace de travail, intégration d'équipe"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -55,7 +55,7 @@ ui_form_name: "Votre nom"
 ui_form_email: "E-mail professionnel"
 ui_form_email_hint: "Utilisé uniquement pour vous répondre au sujet de votre espace."
 ui_form_message: "Comment votre équipe travaille aujourd'hui"
-ui_form_submit: "Envoyer à l'équipe Kinetic"
+ui_form_submit: "Envoyer à l'équipe Joinery"
 ---
 
 ## Trois informations utiles
@@ -67,7 +67,7 @@ ui_form_submit: "Envoyer à l'équipe Kinetic"
 3. **L'offre envisagée.** Gratuite, Team ou Scale, pour que la réponse
    précise les limites qui vous concernent.
 
-Kinetic est un produit fictif : ce formulaire ne parvient à personne tant
+Joinery est un produit fictif : ce formulaire ne parvient à personne tant
 que vous ne l'avez pas relié.
 
 ## Diriger le formulaire vers votre boîte

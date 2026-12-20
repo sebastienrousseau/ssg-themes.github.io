@@ -1,9 +1,9 @@
 ---
 schema: "page"
-name: "Alex Rivera"
-short_name: "AR"
-brand_label: "ALEX RIVERA"
-author: "Alex Rivera"
+name: "Maren Hollowell"
+short_name: "MH"
+brand_label: "MAREN HOLLOWELL"
+author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
 form_origin: "https://example.com"
@@ -13,7 +13,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Alex Rivera advisory and research overview"
+og_image_alt: "Maren Hollowell advisory and research overview"
 person_job_title: "Principal Advisor, Financial Controls & AI Governance"
 language: "en-GB"
 locale_root: ""
@@ -42,7 +42,7 @@ slug_accessibility: "accessibility/"
 slug_privacy: "privacy/"
 slug_thanks: "thanks/"
 footer_sitemap: "Sitemap"
-footer_licence: "Alex Rivera is a fictional sample advisor. Content under the MIT licence."
+footer_licence: "Maren Hollowell is a fictional sample advisor. Content under the MIT licence."
 label_theme: "Colour theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -50,7 +50,7 @@ label_theme_dark: "Dark"
 label_by: "By"
 label_print_digital: "Accessible digital version"
 label_print_scan: "Scan the QR code to open the canonical note."
-title: "Research notes on governance and controls | Alex Rivera"
+title: "Research notes on governance and controls | Maren Hollowell"
 description: "Long-form research notes and field reports on governing autonomous finance and institutional resilience, written for board packs and audit committees."
 layout: "articles"
 translation_key: "notes"
@@ -64,7 +64,7 @@ lead: "Essay-length analyses designed for board packs, audit committees and offl
 
 <div class="notes-grid">
   <article class="note">
-    <p class="note-meta">Alex Rivera · <time datetime="2026-11-24">24 November 2026</time> · 6 min read</p>
+    <p class="note-meta">Maren Hollowell · <time datetime="2026-11-24">24 November 2026</time> · 6 min read</p>
     <h3><a href="sample-note/">Supervisory Controls for Multi-Agent Financial Workflows</a></h3>
     <p>How three-line governance adapts when execution speed exceeds manual review cycles.</p>
   </article>
