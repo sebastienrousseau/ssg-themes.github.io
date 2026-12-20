@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Privacy | Spectrum"
-description: "Spectrum · What this site collects: no cookies, no analytics, and contact messages only when you send one."
-keywords: "privacy policy, cookies, analytics"
+title: "Privacy notice: your audio stays yours | Spectrum"
+description: "What the Spectrum site collects: no cookies, analytics or players, a colour choice in your browser, and contact messages you choose to send."
+keywords: "spectrum privacy, no cookies, audio privacy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "Privacy notice"
-lead: "This site sets no cookies and runs no analytics."
+headline: "Spectrum privacy notice"
+lead: "The Spectrum site never hears your audio: no cookies, no analytics, no third-party requests."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,16 +74,25 @@ footer_doc_1_label: "Reference"
 footer_doc_2_label: "Providers"
 footer_tagline: "Sample content for the Spectrum theme."
 ---
-## What this site collects
+## Visiting the site
 
-Nothing by itself: no cookies, no analytics and no third-party requests.
+Pages, styles and scripts all come from this site's own host. There are
+no cookies, no analytics tags and no embedded players.
+
+## Your colour scheme
+
+The Theme button remembers light or dark in your browser's local storage
+and nowhere else. Leave it on System and nothing is stored.
 
 ## The contact form
 
-A message you send through the [contact page](/contact/) is used only to
-reply to you.
+Your name, email address and message reach Spectrum's maintainers and
+are used to reply. The form takes text only, so no recording can be
+attached.
 
-## The tool
+## Audio in the tool
 
-The sample tool keeps audio and results on your machine unless you choose
-a remote engine. See [security](/security/).
+The site and the tool are separate. With the default local engine, the
+tool keeps recordings, transcripts and reports in local folders; with a
+remote engine, the audio you choose goes to the service you configure.
+See [providers](/providers/) and [security](/security/).

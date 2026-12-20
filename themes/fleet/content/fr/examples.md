@@ -1,8 +1,8 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Exemples | Fleet"
-description: "Des commandes à copier pour l'outil d'exemple."
+title: "Exemples de commandes à copier et adapter | Fleet"
+description: "Des commandes Fleet à copier : cloner un seul langage, chercher le travail non validé dans chaque clone, répliquer vers un second hébergeur à blanc."
 keywords: "exemples, commandes"
 author: "SSG Theme Suite"
 date: "2026-12-08"

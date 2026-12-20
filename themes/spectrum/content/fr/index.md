@@ -172,17 +172,18 @@ stream_3: "Notes de version : le journal des modifications"
 
 Voici le contenu d'exemple du thème Spectrum, le site produit d'un outil
 audio et signal. Chaque nom, chiffre et lien est un exemple : un vrai site
-définit les siens dans son front matter.
+définit les siens dans l'en-tête
+(front matter) de ses pages.
 
 ## De quoi ai-je besoin ?
 
 L'outil d'exemple demande Python 3.10 ou plus récent et un microphone ou
-un fichier audio. Le [guide de démarrage](/getting-started/) détaille
+un fichier audio. Le [guide de démarrage](/fr/getting-started/) détaille
 l'installation.
 
 ## Où vont mes données ?
 
 Avec le moteur local par défaut, nulle part : l'audio, les transcriptions
 et les rapports restent dans des dossiers locaux. La
-[page sécurité](/security/) liste chaque appel sortant d'un moteur
+[page sécurité](/fr/security/) liste chaque appel sortant d'un moteur
 distant.

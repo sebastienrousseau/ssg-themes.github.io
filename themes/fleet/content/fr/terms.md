@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Conditions | Fleet"
-description: "Fleet · Conditions d'utilisation de ce site et du contenu d'exemple."
-keywords: "conditions d'utilisation"
+title: "Conditions d'utilisation du site d'exemple | Fleet"
+description: "Les conditions du site d'exemple Fleet : des pages fournies en l'état, un produit et un éditeur fictifs, et la licence MIT pour les textes du thème."
+keywords: "conditions d'utilisation fleet, licence mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation"
-lead: "Des conditions simples pour un site d'exemple."
+headline: "Conditions d'utilisation de Fleet"
+lead: "Des conditions courtes pour la démonstration d'un outil de dépôts qui n'existe pas."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,12 +92,21 @@ footer_doc_3_label: "Fonctionnement"
 footer_doc_4_label: "Performances"
 footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Ce site
+## Utiliser ce site
 
-Le contenu est fourni tel quel, à titre d'information. Un vrai site
-remplace cette page par ses propres conditions.
+Ces pages décrivent Fleet, un outil d'exemple en ligne de commande. Elles
+sont fournies en l'état, à titre d'information. Le script d'installation,
+les noms de compte et les hébergeurs Git qui y figurent sont des
+exemples sur example.com, pas un logiciel à télécharger.
 
-## Le contenu d'exemple
+## Des noms fictifs
 
-Les textes et les gabarits du thème Fleet sont disponibles sous licence
-MIT.
+Le produit Fleet et son éditeur, Example Co, sont inventés pour cette
+démonstration. Un vrai site construit avec le thème remplace les deux dans
+l'en-tête de ses pages.
+
+## Réutiliser le thème
+
+Les gabarits et les textes d'exemple du thème Fleet sont publiés sous
+licence MIT : copiez-les, modifiez-les et publiez-les sur votre propre
+site, en gardant l'avis de licence avec les fichiers.

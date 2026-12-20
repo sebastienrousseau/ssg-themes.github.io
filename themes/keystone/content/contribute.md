@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Contributing | Keystone"
-description: "How to contribute to the sample library."
-keywords: "contribute, pull request, development setup"
+title: "Contributing to the library: setup and rules | Keystone"
+description: "How to set up Keystone with npm ci, keep code, types and docs in step in one pull request, and why a new runtime dependency is not accepted."
+keywords: "contribute to keystone, npm, typescript declarations"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Help improve the library"
-lead: "Small, focused changes are the easiest to review."
+headline: "Contribute to Keystone"
+lead: "Small pull requests with a test and matching types are the quickest to review."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -80,14 +80,21 @@ footer_tagline: "Sample content for the Keystone theme."
 ---
 ## Set up
 
-Clone the repository, run `npm ci` and `npm test` before you change
-anything.
+Clone the repository, run `npm ci`, then `npm test`. The tests need
+Node.js 22 or newer.
 
-## Make a change
+## Changing the API
 
-Keep each change to one purpose, add a test when behaviour changes, and
-describe what and why in the pull request.
+A change to an export updates three things together: the code,
+`index.d.ts` and the [API reference](/documentation/). A breaking change
+also needs a section in the [migration guide](/migration/).
 
-## Report a security problem
+## No new dependencies
 
-Not in public: see the [security page](/security/).
+Keystone installs nothing else, so a pull request that adds a runtime
+dependency is declined.
+
+## Security problems
+
+Do not report them in a public issue: see the
+[security page](/security/).

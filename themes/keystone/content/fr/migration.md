@@ -1,8 +1,8 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Migration | Keystone"
-description: "Passer depuis la version majeure précédente de la bibliothèque d'exemple."
+title: "Guide de migration vers la version majeure | Keystone"
+description: "Passez à la nouvelle version majeure de la bibliothèque d'exemple Keystone : exports nommés au lieu d'un export par défaut, promesses et Node.js 22."
 keywords: "guide de migration, mise à jour, changements incompatibles"
 author: "SSG Theme Suite"
 date: "2026-12-08"

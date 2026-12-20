@@ -2,7 +2,7 @@
 name: "Fleet"
 short_name: "Fleet"
 title: "Fleet | Repository management CLI website template for SSG"
-description: "Explain how a command-line tool clones and organises repositories, with host coverage, workflow examples and install guidance."
+description: "Sample home page of the Fleet theme: the product site of a command-line tool that clones, syncs and organises many Git repositories."
 keywords: "repository manager, clone many repositories, git sync, mcp server, command-line tool"
 author: "SSG Theme Suite"
 date: "2026-12-08"

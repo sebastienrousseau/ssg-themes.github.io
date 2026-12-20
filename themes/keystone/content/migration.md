@@ -1,8 +1,8 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Migration | Keystone"
-description: "Upgrade from the previous major version of the sample library."
+title: "Migration guide to the new major version | Keystone"
+description: "Upgrade to the new major version of the sample Keystone library: named exports instead of a default export, promises and Node.js 22."
 keywords: "migration guide, upgrade, breaking changes"
 author: "SSG Theme Suite"
 date: "2026-12-08"

@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Privacy | Fleet"
-description: "Fleet · What this site collects: no cookies, no analytics, and contact messages only when you send one."
-keywords: "privacy policy, cookies, analytics"
+title: "Privacy notice: no cookies, no analytics | Fleet"
+description: "What the Fleet site collects: no cookies or analytics, a colour choice kept in your browser, and contact messages only when you send one."
+keywords: "fleet privacy, no cookies, no analytics"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "Privacy notice"
-lead: "This site sets no cookies and runs no analytics."
+headline: "Fleet privacy notice"
+lead: "The Fleet site sets no cookies, runs no analytics and loads nothing from other hosts."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,15 +92,24 @@ footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the Fleet theme."
 ---
-## What this site collects
+## What a visit sends
 
-Nothing by itself: no cookies, no analytics and no third-party requests.
+Your browser asks this site's host for the page, its styles and its
+scripts. Nothing is requested from another domain and no cookie is set.
 
-## The contact form
+## What your browser keeps
 
-A message you send through the [contact page](/contact/) is used only to
-reply to you.
+If you choose a light or dark colour scheme with the Theme button, the
+choice is saved in your browser's local storage under the key `theme`.
+It stays on your device; switch back to System to remove it.
 
-## The tool
+## Messages you send
 
-The sample tool works on your own machine with your own credentials. See [security](/security/).
+The [contact form](/contact/) asks for your name, your email address and
+a message. They go to Fleet's maintainers and are used only to reply.
+
+## The tool itself
+
+Fleet runs on your machine with your own Git host tokens, which this site
+never sees. The [security page](/security/) explains how the tool keeps
+them out of command lines.

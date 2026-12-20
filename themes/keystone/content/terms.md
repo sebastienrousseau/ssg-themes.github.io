@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Terms | Keystone"
-description: "Keystone · Terms of use for this site and the sample content."
-keywords: "terms of use"
+title: "Terms of use for the library demo | Keystone"
+description: "The terms of the Keystone sample site: placeholder package names, illustrative API samples, and the MIT licence for the theme and its copy."
+keywords: "keystone terms of use, mit licence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Terms of use"
-lead: "Plain terms for a sample site."
+headline: "Keystone terms of use"
+lead: "The rules for a demo site about a JavaScript library that is not published."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -78,12 +78,25 @@ footer_doc_1_label: "API reference"
 footer_doc_2_label: "Migration"
 footer_tagline: "Sample content for the Keystone theme."
 ---
-## This site
+## Scope
 
-The content is provided as is, for information. A real site replaces this
-page with its own terms.
+These terms cover the Keystone sample site: pages that describe a
+fictional JavaScript library. The package name `your-library` and the
+commands that install it are placeholders, with no published package
+behind them.
 
-## The sample content
+## Code on these pages
 
-The text and layouts of the Keystone theme are available under the MIT
-licence.
+The import statements and API tables are illustrations. Use them as a
+pattern for your own documentation, not as a working API.
+
+## Licence
+
+The Keystone theme, its layouts and this sample copy are MIT licensed.
+Reuse them for your own library's site and keep the licence text with
+your copy.
+
+## Names
+
+Keystone as a library, and its publisher Example Co, are invented for
+this demo.

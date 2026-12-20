@@ -207,14 +207,15 @@ stream_6: "Tout client MCP"
 
 Voici le contenu d'exemple du thème Fleet, le site produit d'un outil en
 ligne de commande qui gère de nombreux dépôts. Chaque nom, chiffre et lien
-est un exemple : un vrai site définit les siens dans son front matter.
+est un exemple : un vrai site définit les siens dans l'en-tête
+(front matter) de ses pages.
 
 ## De quoi ai-je besoin ?
 
 L'outil d'exemple demande Git et un jeton pour chaque hébergeur Git d'où
-vous clonez. Le [guide de démarrage](/getting-started/) détaille
+vous clonez. Le [guide de démarrage](/fr/getting-started/) détaille
 l'installation.
 
 ## Va-t-il supprimer quelque chose ?
 
-Pas sans demander. Voir le [modèle de sécurité](/security/).
+Pas sans demander. Voir le [modèle de sécurité](/fr/security/).

@@ -1,7 +1,7 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Questions fréquentes | Keystone"
+title: "Questions fréquentes sur la bibliothèque | Keystone"
 description: "Des réponses courtes sur la bibliothèque d'exemple : environnements, types, taille et assistance."
 keywords: "faq, environnements, typescript, taille du paquet"
 author: "SSG Theme Suite"
@@ -13,7 +13,7 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions fréquentes"
+headline: "Questions sur Keystone"
 lead: "Les réponses courtes d'abord ; chacune renvoie à la page détaillée."
 nav_faqs: "true"
 brand_name: "Keystone"
@@ -81,7 +81,7 @@ footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
 ## Fonctionne-t-elle dans le navigateur ?
 
-Oui. Voir [partout](/features/#runs-everywhere).
+Oui. Voir [partout](/fr/features/#runs-everywhere).
 
 ## Faut-il un paquet de types séparé ?
 
@@ -93,4 +93,4 @@ Utilisez un `import()` dynamique depuis du code CommonJS.
 
 ## Comment passer depuis la version précédente ?
 
-Suivez le [guide de migration](/migration/).
+Suivez le [guide de migration](/fr/migration/).

@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Accessibilité | Fleet"
-description: "Fleet · L'objectif d'accessibilité de ce site et comment signaler un obstacle."
-keywords: "déclaration d'accessibilité, wcag"
+title: "Déclaration d'accessibilité et contraste AAA | Fleet"
+description: "Comment le site Fleet atteint le contraste WCAG AAA en mode clair et sombre, se parcourt au clavier, et comment signaler un obstacle sur une page."
+keywords: "accessibilité fleet, wcag aaa, navigation au clavier"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité"
-lead: "Ce que vise ce site, et comment nous dire quand il n'y parvient pas."
+headline: "Déclaration d'accessibilité de Fleet"
+lead: "Ce que fait le site pour les personnes qui naviguent au clavier, au lecteur d'écran ou avec un zoom, et comment nous signaler un échec."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,17 +92,31 @@ footer_doc_3_label: "Fonctionnement"
 footer_doc_4_label: "Performances"
 footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Objectif
+## Le contraste dans les deux modes
 
-Ce site vise le niveau AA des WCAG 2.2, avec un contraste du texte de
-niveau AAA, en mode clair comme en mode sombre.
+Le texte et les commandes de chaque page atteignent le contraste
+WCAG 2.2 de niveau AAA, en mode clair comme en mode sombre. Les contrôles
+du thème Fleet mesurent les couleurs affichées dans un navigateur : une
+couleur qui fait chuter un ratio bloque la construction du thème avant
+d'arriver jusqu'à vous.
 
-## Ce que nous faisons
+## Se déplacer au clavier
 
-Le thème garde un lien d'évitement, un focus visible, des cibles tactiles
-de 44 px et un menu qui fonctionne sans JavaScript.
+Le premier arrêt de tabulation est un lien d'évitement vers le contenu
+principal. Dans la barre du haut, Features, Use cases et Docs sont chacun
+deux commandes : un lien qui ouvre la page et fonctionne sans JavaScript,
+et un bouton qui déplie un panneau de raccourcis. Chaque commande affiche
+un contour de focus visible et mesure au moins 44 pixels de côté.
+
+## Commandes et tableaux
+
+La référence des commandes est un tableau HTML avec des cellules
+d'en-tête, et chaque exemple est du texte sélectionnable dans un bloc de
+code, jamais une image de terminal. Les pages passent sur une seule
+colonne sur un écran étroit ou avec un fort zoom.
 
 ## Signaler un obstacle
 
-Utilisez la [page contact](/contact/) en indiquant la page et ce qui vous
-a gêné.
+Si un élément du site vous bloque, passez par la
+[page de contact](/fr/contact/). Indiquez la page, ce que vous cherchiez
+à faire et le navigateur ou la technologie d'assistance utilisés.

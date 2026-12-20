@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Security | Spectrum"
+title: "Security: keys, audio and network calls | Spectrum"
 description: "How the sample tool handles keys, audio and network calls, and how to report a vulnerability."
 keywords: "audio tool security, api keys, report a vulnerability"
 author: "SSG Theme Suite"

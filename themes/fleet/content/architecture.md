@@ -1,8 +1,8 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "How it works | Fleet"
-description: "What happens in one run of the sample tool, step by step."
+title: "How one sync run works, step by step | Fleet"
+description: "The five steps of one Fleet run, from listing repositories on each Git host to the exit code, and how --dry-run shows them first."
 keywords: "architecture, how it works, worker pool"
 author: "SSG Theme Suite"
 date: "2026-12-08"

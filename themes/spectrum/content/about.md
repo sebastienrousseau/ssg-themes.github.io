@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "About | Spectrum"
-description: "About the sample audio tool and the Spectrum theme."
-keywords: "about, audio tool, spectrum theme"
+title: "About the audio tool and its maintainers | Spectrum"
+description: "Who maintains Spectrum, the sample tool that records, transcribes and analyses audio, how releases are announced and where to ask a question."
+keywords: "about spectrum, audio tool maintainers, releases"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About this project"
-lead: "Who maintains it and how it is versioned."
+headline: "About Spectrum"
+lead: "The team behind the sample audio tool, how releases are announced and where to ask."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,16 +74,18 @@ footer_doc_1_label: "Reference"
 footer_doc_2_label: "Providers"
 footer_tagline: "Sample content for the Spectrum theme."
 ---
-## Who maintains it?
+## Who makes Spectrum?
 
-The maintainers at Example Co. This is sample copy: a real site names its
-own team here.
+Example Co, a fictional maintainer used for this demo. A real site built
+from the Spectrum theme names the people who review changes and answer
+questions about recording and transcription.
 
-## How is it versioned?
+## How are releases announced?
 
-Each release is listed in the [changelog](/changelog/) with what changed
-and what to check before upgrading.
+Every release appears in the [changelog](/changelog/) with what changed
+and what to check before you upgrade, such as a new default engine or a
+renamed setting in `.env`.
 
-## How do I get in touch?
+## Where can I ask?
 
-Use the [contact page](/contact/), or email hello@example.com.
+Use the [contact form](/contact/), or email hello@example.com.

@@ -1,8 +1,8 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Sécurité | Fleet"
-description: "Le modèle de sécurité de l'outil d'exemple : aucune suppression de travail non publié, des jetons hors des lignes de commande, et comment signaler une vulnérabilité."
+title: "Modèle de sécurité et signalement des failles | Fleet"
+description: "Le modèle de sécurité de l'outil d'exemple : aucun travail non publié supprimé, des jetons hors des lignes de commande, et comment signaler une faille."
 keywords: "modèle de sécurité, jetons, signaler une vulnérabilité"
 author: "SSG Theme Suite"
 date: "2026-12-08"

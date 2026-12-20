@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "MCP server | Fleet"
+title: "MCP server for coding agents, read-only | Fleet"
 description: "The sample tool's MCP server: your local clones, served read-only to coding agents."
 keywords: "mcp server, coding agent, local repositories, read-only"
 author: "SSG Theme Suite"

@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Sécurité | Spectrum"
+title: "Sécurité : clés, audio et appels réseau | Spectrum"
 description: "Comment l'outil d'exemple traite les clés, l'audio et les appels réseau, et comment signaler une vulnérabilité."
 keywords: "sécurité outil audio, clés d'api, signaler une vulnérabilité"
 author: "SSG Theme Suite"

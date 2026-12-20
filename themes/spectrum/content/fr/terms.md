@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Conditions | Spectrum"
-description: "Spectrum · Conditions d'utilisation de ce site et du contenu d'exemple."
-keywords: "conditions d'utilisation"
+title: "Conditions d'utilisation de la démo audio | Spectrum"
+description: "Les conditions du site d'exemple Spectrum : des commandes et moteurs illustratifs, aucun audio traité par le site, et la licence MIT du thème."
+keywords: "conditions d'utilisation spectrum, licence mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation"
-lead: "Des conditions simples pour un site d'exemple."
+headline: "Conditions d'utilisation de Spectrum"
+lead: "Ce que vous pouvez attendre du site de démonstration d'un outil audio, et ce que vous pouvez réutiliser."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,12 +74,26 @@ footer_doc_1_label: "Référence"
 footer_doc_2_label: "Moteurs"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Ce site
+## Ce que sont ces pages
 
-Le contenu est fourni tel quel, à titre d'information. Un vrai site
-remplace cette page par ses propres conditions.
+Les pages Spectrum décrivent un outil audio et signal d'exemple. Ses
+commandes, réglages, moteurs et chiffres illustrent une page produit ;
+aucun n'est un logiciel à télécharger, et le dépôt sur example.com est un
+exemple.
 
-## Le contenu d'exemple
+## Enregistrements et moteurs
 
-Les textes et les gabarits du thème Spectrum sont disponibles sous licence
-MIT.
+Rien sur ce site n'enregistre, n'envoie ni ne traite d'audio. Les moteurs
+distants de la page des moteurs sont une catégorie, pas un service nommé :
+aucune condition d'un tiers ne s'applique à une visite.
+
+## Licence du thème
+
+Les gabarits, les styles et les textes d'exemple de Spectrum sont publiés
+sous licence MIT. Réutilisez-les pour votre propre produit audio en
+gardant l'avis de licence avec les fichiers.
+
+## Des noms fictifs
+
+Spectrum en tant que produit, et son éditeur Example Co, sont inventés
+pour cette démonstration.

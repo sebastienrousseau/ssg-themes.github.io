@@ -1,8 +1,8 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Getting started | Spectrum"
-description: "Install the sample tool, record a first clip and read its report."
+title: "Getting started: install, record, analyse | Spectrum"
+description: "Install the sample Spectrum tool with pip, record a ten-second clip, then transcribe and analyse it to get a first HTML report."
 keywords: "install audio tool, first transcript, getting started"
 author: "SSG Theme Suite"
 date: "2026-12-08"

@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "À propos | Fleet"
-description: "À propos de l'outil de dépôts d'exemple et du thème Fleet."
-keywords: "à propos, outil de dépôts, thème fleet"
+title: "À propos du projet et de ses mainteneurs | Fleet"
+description: "Qui maintient Fleet, l'outil d'exemple en ligne de commande pour de nombreux dépôts Git, comment ses versions sont numérotées et où poser une question."
+keywords: "à propos de fleet, mainteneurs, numérotation des versions"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de ce projet"
-lead: "Qui le maintient et comment il est versionné."
+headline: "À propos de Fleet"
+lead: "Qui s'occupe de l'outil d'exemple, comment les versions sont numérotées et où poser vos questions."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,15 +92,22 @@ footer_doc_3_label: "Fonctionnement"
 footer_doc_4_label: "Performances"
 footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Qui le maintient ?
+## Qui maintient Fleet ?
 
-Les mainteneurs d'Example Co. Ceci est un texte d'exemple : un vrai site
-nomme ici sa propre équipe.
+Example Co, un mainteneur fictif inventé pour cette démonstration. Un vrai
+site construit avec le thème Fleet nomme les personnes qui relisent les
+demandes de fusion et publient les versions.
 
-## Comment est-il versionné ?
+## Comment les versions sont-elles numérotées ?
 
-Chaque version figure dans le [journal des modifications](/changelog/).
+Chaque version porte un numéro majeur et un numéro mineur. Une version
+majeure peut renommer une commande ou une option ; le
+[journal des modifications](/fr/changelog/) les liste donc en premier.
+Vérifiez vos scripts et vos synchronisations planifiées avant de mettre à
+jour.
 
-## Comment prendre contact ?
+## Où poser une question ?
 
-Utilisez la [page contact](/contact/) ou écrivez à hello@example.com.
+Passez par la [page de contact](/fr/contact/) ou écrivez à
+hello@example.com. Signalez une vulnérabilité en privé, comme l'explique
+la [page sécurité](/fr/security/).

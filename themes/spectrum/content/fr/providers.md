@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Moteurs | Spectrum"
+title: "Moteurs vocaux : local, distant ou hybride | Spectrum"
 description: "Les moteurs de traitement que l'outil d'exemple peut utiliser : local, distant et hybride."
 keywords: "moteur vocal, transcription locale, service vocal distant"
 author: "SSG Theme Suite"

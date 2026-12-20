@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Fonctionnalités | Spectrum"
+title: "Fonctionnalités : capture, transcription, analyse | Spectrum"
 description: "Ce que fait l'outil d'exemple : capture, transcription, analyse du signal, rapports, export et tableau de bord local."
 keywords: "capture audio, transcription, sonie, spectre, rapport audio, export"
 author: "SSG Theme Suite"
@@ -86,7 +86,7 @@ réglages peut garder vos valeurs par défaut.
 
 `spectrum transcribe` transforme la parole en texte horodaté et écrit un
 fichier `.txt` et un fichier `.json` à côté de l'audio. Le
-[moteur](/providers/) choisi fait la reconnaissance.
+[moteur](/fr/providers/) choisi fait la reconnaissance.
 
 <h2 id="signal-analysis">Analyse du signal</h2>
 

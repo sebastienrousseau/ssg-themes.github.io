@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Confidentialité | Fleet"
-description: "Fleet · Ce que ce site collecte : aucun cookie, aucune mesure d'audience, et un message de contact seulement si vous en envoyez un."
-keywords: "politique de confidentialité, cookies, mesure d'audience"
+title: "Confidentialité : ni cookie, ni mesure d'audience | Fleet"
+description: "Ce que collecte le site Fleet : ni cookie ni mesure d'audience, un choix de couleurs gardé par votre navigateur, et vos messages si vous en envoyez."
+keywords: "confidentialité fleet, sans cookie, sans mesure d'audience"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Avis de confidentialité"
-lead: "Ce site ne dépose aucun cookie et ne mesure pas l'audience."
+headline: "Avis de confidentialité de Fleet"
+lead: "Le site Fleet ne dépose aucun cookie, ne mesure pas l'audience et ne charge rien depuis d'autres hôtes."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,16 +92,26 @@ footer_doc_3_label: "Fonctionnement"
 footer_doc_4_label: "Performances"
 footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Ce que ce site collecte
+## Ce qu'envoie une visite
 
-Rien de lui-même : aucun cookie, aucune mesure d'audience et aucune
-requête tierce.
+Votre navigateur demande à l'hôte du site la page, ses styles et ses
+scripts. Rien n'est demandé à un autre domaine et aucun cookie n'est
+déposé.
 
-## Le formulaire de contact
+## Ce que garde votre navigateur
 
-Un message envoyé depuis la [page contact](/contact/) ne sert qu'à vous
-répondre.
+Si vous choisissez le mode clair ou sombre avec le bouton Theme, ce choix
+est enregistré dans le stockage local du navigateur sous la clé `theme`.
+Il reste sur votre appareil ; revenez à System pour l'effacer.
 
-## L'outil
+## Les messages que vous envoyez
 
-L'outil d'exemple travaille sur votre machine avec vos propres identifiants. Voir la [sécurité](/security/).
+Le [formulaire de contact](/fr/contact/) demande votre nom, votre adresse
+e-mail et un message. Ils parviennent aux mainteneurs de Fleet et ne
+servent qu'à vous répondre.
+
+## L'outil lui-même
+
+Fleet tourne sur votre machine avec vos propres jetons d'hébergeur Git,
+que ce site ne voit jamais. La [page sécurité](/fr/security/) explique
+comment l'outil les tient hors des lignes de commande.

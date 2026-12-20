@@ -2,8 +2,8 @@
 name: "Fleet"
 short_name: "Fleet"
 title: "Réalisé avec Static Site Generator | Fleet"
-description: "Ce site est construit avec Static Site Generator (SSG) et le thème Fleet."
-keywords: "static site generator, ssg rust, thème fleet"
+description: "Comment le site Fleet est construit : Static Site Generator, des gabarits sans marque, et les contrôles lancés à chaque construction du thème."
+keywords: "static site generator, thème fleet, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Réalisé avec Static Site Generator"
-lead: "Comment ce site est construit."
+headline: "Comment le site Fleet est construit"
+lead: "Des pages statiques générées en Rust, avec la marque rangée dans l'en-tête des pages."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,15 +92,22 @@ footer_doc_3_label: "Fonctionnement"
 footer_doc_4_label: "Performances"
 footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
-## Comment ce site est-il construit ?
+## Le générateur
 
 Ce site est généré par
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, avec le thème Fleet.
+générateur libre écrit en Rust, à partir de pages Markdown et des
+gabarits du thème Fleet.
 
-## Que vérifie la construction ?
+## Où se trouve la marque
 
-Chaque construction vérifie le contraste des couleurs du thème, puis lance
-le contrôle qualité et l'audit du générateur : données structurées, liens,
-métadonnées, accessibilité, politique de sécurité du contenu et
-empreintes Subresource Integrity.
+Les gabarits ne contiennent aucun nom de produit. Le nom de Fleet, ses
+liens, ses panneaux de menu et les colonnes du pied de page viennent de
+l'en-tête de chaque page : les mêmes gabarits peuvent porter tels quels la
+marque d'un autre outil en ligne de commande.
+
+## Ce que vérifie chaque construction
+
+Avant la publication du thème, sa construction mesure le contraste dans
+les deux modes, suit chaque lien, valide les données structurées et
+vérifie qu'aucune page ne charge quoi que ce soit depuis un autre hôte.

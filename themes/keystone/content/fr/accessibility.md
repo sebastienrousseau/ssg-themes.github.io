@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Accessibilité | Keystone"
-description: "Keystone · L'objectif d'accessibilité de ce site et comment signaler un obstacle."
-keywords: "déclaration d'accessibilité, wcag"
+title: "Accessibilité de la documentation | Keystone"
+description: "Comment la documentation Keystone atteint le contraste WCAG AAA en clair et en sombre, garde ses exemples de code lisibles et reçoit vos signalements."
+keywords: "accessibilité keystone, wcag aaa, documentation accessible"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité"
-lead: "Ce que vise ce site, et comment nous dire quand il n'y parvient pas."
+headline: "Déclaration d'accessibilité de Keystone"
+lead: "Ce que la documentation de la bibliothèque garantit à ses lecteurs, du contraste aux exemples de code."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -78,17 +78,29 @@ footer_doc_1_label: "Référence de l'API"
 footer_doc_2_label: "Migration"
 footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## Objectif
+## Le contraste dans les deux modes
 
-Ce site vise le niveau AA des WCAG 2.2, avec un contraste du texte de
-niveau AAA, en mode clair comme en mode sombre.
+Le texte, les liens et le code du site Keystone atteignent le contraste
+WCAG 2.2 de niveau AAA, en mode clair comme en mode sombre. Un contrôle
+mesure les couleurs affichées dans un navigateur à chaque construction du
+thème.
 
-## Ce que nous faisons
+## Exemples de code et tableaux
 
-Le thème garde un lien d'évitement, un focus visible, des cibles tactiles
-de 44 px et un menu qui fonctionne sans JavaScript.
+Les commandes d'installation et les instructions d'import sont du texte
+brut dans des blocs de code : un lecteur d'écran les lit, et vous pouvez
+les sélectionner et les copier. La référence de l'API est un tableau HTML
+avec des en-têtes de colonnes.
+
+## Navigation
+
+Un lien d'évitement vient en premier. Dans la barre du haut, Features et
+Docs ouvrent leur page comme des liens ordinaires, sans JavaScript ; le
+bouton fléché à côté de chacun déplie un panneau de raccourcis. Chaque
+cible mesure au moins 44 pixels de côté.
 
 ## Signaler un obstacle
 
-Utilisez les [coordonnées](/about/#how-do-i-get-in-touch) en indiquant la page et ce qui vous
-a gêné.
+Utilisez les [coordonnées](/fr/about/#how-do-i-get-in-touch) de la page
+à propos, en indiquant la page et ce que vous faisiez quand l'obstacle
+est apparu.

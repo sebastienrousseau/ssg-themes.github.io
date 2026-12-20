@@ -1,8 +1,8 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Performance | Fleet"
-description: "How to measure the sample tool on your own workspace."
+title: "How to benchmark a sync on your workspace | Fleet"
+description: "How to time a Fleet sync, a symbol lookup and a first clone on your own workspace, and what to publish alongside each figure."
 keywords: "performance, benchmark method"
 author: "SSG Theme Suite"
 date: "2026-12-08"

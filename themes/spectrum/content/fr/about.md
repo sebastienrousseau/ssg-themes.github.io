@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "À propos | Spectrum"
-description: "À propos de l'outil audio d'exemple et du thème Spectrum."
-keywords: "à propos, outil audio, thème spectrum"
+title: "À propos de l'outil audio et de l'équipe | Spectrum"
+description: "Qui maintient Spectrum, l'outil d'exemple qui enregistre, transcrit et analyse l'audio, comment les versions sont annoncées et où poser une question."
+keywords: "à propos de spectrum, mainteneurs, versions"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de ce projet"
-lead: "Qui le maintient et comment il est versionné."
+headline: "À propos de Spectrum"
+lead: "L'équipe derrière l'outil audio d'exemple, l'annonce des versions et l'adresse où poser vos questions."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,16 +74,21 @@ footer_doc_1_label: "Référence"
 footer_doc_2_label: "Moteurs"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Qui le maintient ?
+## Qui fait Spectrum ?
 
-Les mainteneurs d'Example Co. Ceci est un texte d'exemple : un vrai site
-nomme ici sa propre équipe.
+Example Co, un mainteneur fictif utilisé pour cette démonstration. Un vrai
+site construit avec le thème Spectrum nomme les personnes qui relisent
+les changements et répondent aux questions sur l'enregistrement et la
+transcription.
 
-## Comment est-il versionné ?
+## Comment les versions sont-elles annoncées ?
 
-Chaque version figure dans le [journal des modifications](/changelog/),
-avec ce qui a changé et ce qu'il faut vérifier avant de mettre à jour.
+Chaque version figure dans le
+[journal des modifications](/fr/changelog/), avec ce qui a changé et ce
+qu'il faut vérifier avant de mettre à jour, comme un nouveau moteur par
+défaut ou un réglage renommé dans `.env`.
 
-## Comment prendre contact ?
+## Où poser une question ?
 
-Utilisez la [page contact](/contact/) ou écrivez à hello@example.com.
+Passez par le [formulaire de contact](/fr/contact/) ou écrivez à
+hello@example.com.

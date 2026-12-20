@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "About | Fleet"
-description: "About the sample repository tool and the Fleet theme."
-keywords: "about, repository tool, fleet theme"
+title: "About the project and its maintainers | Fleet"
+description: "Who maintains Fleet, the sample command-line tool for many Git repositories, how its releases are numbered and where to ask a question."
+keywords: "about fleet, maintainers, release numbering"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About this project"
-lead: "Who maintains it and how it is versioned."
+headline: "About Fleet"
+lead: "Who looks after the sample tool, how releases are numbered and where to ask."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,15 +92,20 @@ footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the Fleet theme."
 ---
-## Who maintains it?
+## Who maintains Fleet?
 
-The maintainers at Example Co. This is sample copy: a real site names its
-own team here.
+Example Co, a fictional maintainer invented for this demo. A real site
+built from the Fleet theme names the people who review pull requests and
+publish releases.
 
-## How is it versioned?
+## How are releases numbered?
 
-Each release is listed in the [changelog](/changelog/).
+Each release has a major and a minor number. A major release may rename a
+command or a flag, so the [changelog](/changelog/) lists those changes
+first: check your scripts and scheduled syncs against it before you
+upgrade.
 
-## How do I get in touch?
+## Where can I ask a question?
 
-Use the [contact page](/contact/), or email hello@example.com.
+Use the [contact page](/contact/), or email hello@example.com. Report a
+vulnerability privately, as the [security page](/security/) explains.

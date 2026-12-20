@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Contributing | Fleet"
-description: "How to contribute to the sample project."
-keywords: "contribute, pull request, development setup"
+title: "Contributing code and docs to the project | Fleet"
+description: "How to set up the Fleet sources, keep a change to one purpose and send a pull request, and where to report a security problem privately."
+keywords: "contribute to fleet, pull request, go toolchain"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contributing"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Help improve the project"
-lead: "Small, focused changes are the easiest to review."
+headline: "Contribute to Fleet"
+lead: "Fixes to syncing, mirroring and the command reference are all welcome."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -94,14 +94,16 @@ footer_tagline: "Sample content for the Fleet theme."
 ---
 ## Set up
 
-Clone the repository, install the toolchain and run the tests before you
-change anything.
+Clone the source, install the Go toolchain and run the test suite before
+your first change. Try `clone` and `mirror` against a test account with a
+handful of repositories, never your main one.
 
-## Make a change
+## Shape a good change
 
-Keep each change to one purpose, add a test when behaviour changes, and
-describe what and why in the pull request.
+Keep each pull request to one purpose and add a test when behaviour
+changes. When you add or rename a flag, update the
+[command reference](/documentation/) in the same pull request.
 
 ## Report a security problem
 
-Not in public: see the [security page](/security/).
+Never in a public issue: see the [security page](/security/).

@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Confidentialité | Spectrum"
-description: "Spectrum · Ce que ce site collecte : aucun cookie, aucune mesure d'audience, et un message de contact seulement si vous en envoyez un."
-keywords: "politique de confidentialité, cookies, mesure d'audience"
+title: "Confidentialité : votre audio reste à vous | Spectrum"
+description: "Ce que collecte le site Spectrum : ni cookie, ni mesure d'audience, ni lecteur intégré, un choix de couleurs local, et les messages que vous envoyez."
+keywords: "confidentialité spectrum, sans cookie, audio privé"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Avis de confidentialité"
-lead: "Ce site ne dépose aucun cookie et ne mesure pas l'audience."
+headline: "Avis de confidentialité de Spectrum"
+lead: "Le site Spectrum n'entend jamais votre audio : ni cookie, ni mesure d'audience, ni requête vers un tiers."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,17 +74,27 @@ footer_doc_1_label: "Référence"
 footer_doc_2_label: "Moteurs"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Ce que ce site collecte
+## Visiter le site
 
-Rien de lui-même : aucun cookie, aucune mesure d'audience et aucune
-requête tierce.
+Les pages, les styles et les scripts viennent tous de l'hôte du site. Il
+n'y a ni cookie, ni balise de mesure d'audience, ni lecteur intégré.
+
+## Votre mode de couleurs
+
+Le bouton Theme retient le mode clair ou sombre dans le stockage local de
+votre navigateur, et nulle part ailleurs. Restez sur System et rien n'est
+enregistré.
 
 ## Le formulaire de contact
 
-Un message envoyé depuis la [page contact](/contact/) ne sert qu'à vous
-répondre.
+Votre nom, votre adresse e-mail et votre message parviennent aux
+mainteneurs de Spectrum et servent à vous répondre. Le formulaire
+n'accepte que du texte : impossible d'y joindre un enregistrement.
 
-## L'outil
+## L'audio dans l'outil
 
-L'outil d'exemple garde l'audio et les résultats sur votre machine, sauf
-si vous choisissez un moteur distant. Voir la [sécurité](/security/).
+Le site et l'outil sont distincts. Avec le moteur local par défaut,
+l'outil garde enregistrements, transcriptions et rapports dans des
+dossiers locaux ; avec un moteur distant, l'audio choisi part vers le
+service que vous configurez. Voir les [moteurs](/fr/providers/) et la
+[sécurité](/fr/security/).
