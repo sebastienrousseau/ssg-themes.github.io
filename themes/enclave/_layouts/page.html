@@ -2,8 +2,8 @@
 {{#block "main"}}
 <section class="page-hero">
   <div class="container hero-copy page-column">
-    {{#if breadcrumb_name}}<nav class="breadcrumb" aria-label="Breadcrumb">
-      <ol><li><a href="{{site_path}}">Home</a></li><li aria-current="page">{{breadcrumb_name}}</li></ol>
+    {{#if breadcrumb_name}}<nav class="breadcrumb" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}">
+      <ol><li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}">{{#if label_home_crumb}}{{label_home_crumb}}{{else}}Home{{/if}}</a></li><li aria-current="page">{{breadcrumb_name}}</li></ol>
     </nav>{{/if}}
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
     <h1>{{headline}}</h1>
