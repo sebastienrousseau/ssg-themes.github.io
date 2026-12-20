@@ -228,9 +228,6 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 
 /* Will it fit: a dimension plate drawn in CSS */
 .fit-band { background: var(--surface); }
-/* The shared FAQ block sizes its 44px summary as border-box; this theme has
-   no global box-sizing reset, so give the summary one here. */
-.ecommerce-faq .faq-item > summary { box-sizing: border-box; }
 .fit-grid { display: grid; gap: clamp(2rem, 4vw, 4rem); grid-template-columns: 1fr 1fr; align-items: center; }
 .fit-copy { display: grid; gap: 1rem; }
 .fit-copy p { color: var(--ink-soft); font-size: 1.1875rem; }
@@ -766,6 +763,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .faq-item > summary {
   position: relative;
   display: block;
+  box-sizing: border-box;
   min-block-size: 2.75rem;
   margin: 0;
   padding-block: 1rem;

@@ -1546,6 +1546,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .prose .faq {
   margin-block-start: 4.236rem;
 }
+
 /* ==========================================================================
    FAQ: the gallery's shared question list (same markup in every theme).
    section.faq > .faq-title + .faq-list > details.faq-item > summary
@@ -1583,6 +1584,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .faq-item > summary {
   position: relative;
   display: block;
+  box-sizing: border-box;
   min-block-size: 2.75rem;
   margin: 0;
   padding-block: 1rem;
