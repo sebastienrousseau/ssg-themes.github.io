@@ -1,7 +1,7 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Premiers pas : installer, enregistrer, analyser | Spectrum"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Premiers pas : installer, enregistrer, analyser | Ondalo"
 description: "Installez l'outil d'exemple, enregistrez un premier extrait et lisez son rapport."
 keywords: "installer outil audio, première transcription, premiers pas"
 author: "SSG Theme Suite"
@@ -16,10 +16,10 @@ eyebrow: "Premiers pas"
 headline: "De l'installation au premier rapport"
 lead: "Trois étapes : installer, enregistrer, analyser."
 nav_docs: "true"
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -46,7 +46,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
 repo_label: "Code source"
 nav_feature_1_title: "Capture"
@@ -72,13 +72,13 @@ footer_feature_4_label: "Rapports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Tableau de bord"
 footer_doc_1_label: "Référence"
-footer_doc_2_label: "Moteurs"
+footer_doc_2_label: "Vues du signal"
 footer_tagline: "Contenu d'exemple du thème Audio."
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -117,26 +117,32 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+cta_label: "Installer"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d'exemple sous licence MIT."
 ---
 ## 1. Installer
 
 ```bash
 git clone https://example.com/audio.git
-cd spectrum
+cd ondalo
 pip install -r requirements.txt
 ```
 
 ## 2. Enregistrer
 
 ```bash
-spectrum record --seconds 10 talk.wav
+ondalo record --seconds 10 talk.wav
 ```
 
 ## 3. Analyser
 
 ```bash
-spectrum transcribe talk.wav
-spectrum analyse talk.wav --report
+ondalo transcribe talk.wav
+ondalo analyse talk.wav --report
 ```
 
 Le rapport s'ouvre depuis `reports/talk.html`. La

@@ -1,9 +1,9 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Déclaration d'accessibilité du site audio | Spectrum"
-description: "Comment le site Spectrum atteint le contraste WCAG AAA en clair et en sombre, s'utilise sans le son, et comment signaler un obstacle."
-keywords: "accessibilité spectrum, wcag aaa, formulaire accessible"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Déclaration d'accessibilité du site audio | Ondalo"
+description: "Comment le site Ondalo atteint le contraste WCAG AAA en clair et en sombre, s'utilise sans le son, et comment signaler un obstacle."
+keywords: "accessibilité ondalo, wcag aaa, formulaire accessible"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité de Spectrum"
+headline: "Déclaration d'accessibilité de Ondalo"
 lead: "Comment le site de cet outil audio fonctionne pour les personnes qui naviguent au clavier, au lecteur d'écran ou avec un zoom."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
 repo_label: "Code source"
 nav_feature_1_title: "Capture"
@@ -71,13 +71,13 @@ footer_feature_4_label: "Rapports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Tableau de bord"
 footer_doc_1_label: "Référence"
-footer_doc_2_label: "Moteurs"
+footer_doc_2_label: "Vues du signal"
 footer_tagline: "Contenu d'exemple du thème Audio."
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -116,10 +116,16 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+cta_label: "Installer"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d'exemple sous licence MIT."
 ---
 ## Le contraste
 
-Chaque couleur de texte et de commande du site Spectrum atteint le
+Chaque couleur de texte et de commande du site Ondalo atteint le
 contraste WCAG 2.2 de niveau AAA, en mode clair comme en mode sombre. Les
 contrôles du thème mesurent les couleurs affichées dans un navigateur :
 un changement qui fait chuter un ratio bloque la construction.
@@ -130,6 +136,12 @@ Aucune page ne joue d'audio ni de vidéo. Les commandes, les réglages et
 le choix des moteurs sont du texte et des tableaux qu'un lecteur d'écran
 lit dans l'ordre, et chaque page passe sur une seule colonne sur un écran
 étroit ou avec un fort zoom.
+
+Les ondes et le spectre animés sont décoratifs et légendés : rien de ce
+qu'ils montrent n'est nécessaire pour utiliser le site. Chacun a un
+bouton de pause, reste immobile tant que vous ne lancez pas l'animation
+si votre système demande moins de mouvement, et cesse de dessiner hors
+de l'écran. Sans JavaScript, une image fixe prend sa place.
 
 ## Le formulaire de contact
 

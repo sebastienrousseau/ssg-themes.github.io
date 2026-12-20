@@ -1,7 +1,7 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Fonctionnalités : capture, transcription, analyse | Spectrum"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Fonctionnalités : capture, transcription, analyse | Ondalo"
 description: "Ce que fait l'outil d'exemple : capture, transcription, analyse du signal, rapports, export et tableau de bord local."
 keywords: "capture audio, transcription, sonie, spectre, rapport audio, export"
 author: "SSG Theme Suite"
@@ -16,10 +16,10 @@ eyebrow: "Fonctionnalités"
 headline: "Ce que fait l'outil, et ses limites"
 lead: "Chaque section explique la fonctionnalité, la commande qui la lance et ses limites."
 nav_features: "true"
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -46,7 +46,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
 repo_label: "Code source"
 nav_feature_1_title: "Capture"
@@ -72,13 +72,13 @@ footer_feature_4_label: "Rapports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Tableau de bord"
 footer_doc_1_label: "Référence"
-footer_doc_2_label: "Moteurs"
+footer_doc_2_label: "Vues du signal"
 footer_tagline: "Contenu d'exemple du thème Audio."
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -117,24 +117,32 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+cta_label: "Installer"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d'exemple sous licence MIT."
 ---
 <h2 id="capture">Capture</h2>
 
-`spectrum record` enregistre depuis l'entrée par défaut, ou depuis le
+`ondalo record` enregistre depuis l'entrée par défaut, ou depuis le
 périphérique indiqué avec `--device`. La durée, la fréquence
 d'échantillonnage et le nombre de canaux sont des options ; un fichier de
 réglages peut garder vos valeurs par défaut.
 
 <h2 id="transcription">Transcription</h2>
 
-`spectrum transcribe` transforme la parole en texte horodaté et écrit un
+`ondalo transcribe` transforme la parole en texte horodaté et écrit un
 fichier `.txt` et un fichier `.json` à côté de l'audio. Le
 [moteur](/fr/providers/) choisi fait la reconnaissance.
 
 <h2 id="signal-analysis">Analyse du signal</h2>
 
-`spectrum analyse` mesure les niveaux de crête et moyens, la sonie dans le
+`ondalo analyse` mesure les niveaux de crête et moyens, la sonie dans le
 temps et un spectre de fréquences. Les mesures tournent toujours en local.
+Le [guide des vues du signal](/fr/signal-views/) explique comment lire
+chaque graphique.
 
 <h2 id="reports">Rapports</h2>
 
@@ -147,6 +155,6 @@ graphiques et un court résumé, dans un seul fichier à partager.
 
 <h2 id="dashboard">Tableau de bord</h2>
 
-`spectrum serve` démarre une interface web locale et une API REST pour
+`ondalo serve` démarre une interface web locale et une API REST pour
 enregistrer, analyser et parcourir les rapports. Il n'écoute que sur
 localhost.

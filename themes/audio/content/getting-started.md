@@ -1,8 +1,8 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Getting started: install, record, analyse | Spectrum"
-description: "Install the sample Spectrum tool with pip, record a ten-second clip, then transcribe and analyse it to get a first HTML report."
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Getting started: install, record, analyse | Ondalo"
+description: "Install the sample Ondalo tool with pip, record a ten-second clip, then transcribe and analyse it to get a first HTML report."
 keywords: "install audio tool, first transcript, getting started"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,10 +16,10 @@ eyebrow: "Getting started"
 headline: "From install to a first report"
 lead: "Three steps: install, record, analyse."
 nav_docs: "true"
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -46,7 +46,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
 repo_label: "Source code"
 nav_feature_1_title: "Capture"
@@ -72,28 +72,34 @@ footer_feature_4_label: "Reports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Dashboard"
 footer_doc_1_label: "Reference"
-footer_doc_2_label: "Providers"
+footer_doc_2_label: "Signal views"
 footer_tagline: "Sample content for the Audio theme."
+cta_label: "Install"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Sample content under the MIT licence."
 ---
 ## 1. Install
 
 ```bash
 git clone https://example.com/audio.git
-cd spectrum
+cd ondalo
 pip install -r requirements.txt
 ```
 
 ## 2. Record
 
 ```bash
-spectrum record --seconds 10 talk.wav
+ondalo record --seconds 10 talk.wav
 ```
 
 ## 3. Analyse
 
 ```bash
-spectrum transcribe talk.wav
-spectrum analyse talk.wav --report
+ondalo transcribe talk.wav
+ondalo analyse talk.wav --report
 ```
 
 The report opens from `reports/talk.html`. The [reference](/documentation/)
