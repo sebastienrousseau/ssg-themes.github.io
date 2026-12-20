@@ -42,7 +42,7 @@
 
 ## Themes
 
-Thirty-eight themes ship in this repository. Every one is held to the same
+Thirty-seven themes ship in this repository. Every one is held to the same
 gates: WCAG AAA colour, a page-weight budget, and no third-party
 requests.
 
@@ -80,7 +80,6 @@ requests.
 | [Gym](themes/gym/) | Marketing | Sports and fitness training club theme: a top bar with the address and direct lines, a split hero with a photograph beside the copy, a credentials strip, programme cards, a four-phase training plan, coach cards, questions and an enquiry page, on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, link, number and photograph comes from front matter. English only. |
 | [AI](themes/ai/) | Documentation | Documentation theme for an AI assistant product in many locales: a top bar with search, version and language menus, a collapsible section sidebar, docs pages with a table of contents, a landing page with an interactive terminal demo, and an offline search and ask dialog. Every brand string and interface label comes from front matter. |
 | [Data](themes/data/) | Developer Tools | In-browser app and validator theme on the PRISM design: a three-column workspace (sources, one input, exports), a tabbed playground, a product home page with a notice band, a notice page with a countdown, a contact form and long-form content pages, at AAA colour in light and dark. Anonymous: the brand, navigation panel, footer, form host and the app's own scripts come from front matter, and the sample ships a small MIT demo app. |
-| [Waveform](themes/waveform/) | Developer Tools | A product site for an animation library with live demos: canvas demos beside short copy, an examples gallery whose every live canvas has its own pause button, guide and API pages with code samples and option tables, and a 404, on AAA-gated light, dark and Display P3 tokens. Canvases sit on opaque stages and stop for reduced motion. Anonymous: every name, link, script and image host comes from front matter. English only. |
 | [Academic](themes/academic/) | Publication | Personal profile theme: twelve editorial layouts for writing, research and talks, a 34-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD. |
 | [Banking](themes/banking/) | Developer Tools | Multilingual product theme for payments and finance tools: a mega menu with a language menu, a terminal hero with proof figures, long-form reference pages and an in-browser app layout, in English and French. Every brand string comes from front matter. |
 | [Consulting](themes/consulting/) | Portfolio | Executive advisory and research portfolio theme: translucent sticky top bar, split portrait hero, full-bleed practice and timeline sections, long-form research notes with share and print-QR chrome, and a progressive contact intake form, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter. |
