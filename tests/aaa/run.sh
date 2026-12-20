@@ -76,7 +76,7 @@ python3 -m http.server "${PORT}" --directory public >/dev/null 2>&1 &
 SERVER=$!
 trap 'kill "${SERVER}" 2>/dev/null || true' EXIT
 for _ in $(seq 1 40); do
-  curl -sf "http://127.0.0.1:${PORT}/lucid/" >/dev/null && break
+  curl -sf "http://127.0.0.1:${PORT}/docs/" >/dev/null && break
   sleep 0.25
 done
 

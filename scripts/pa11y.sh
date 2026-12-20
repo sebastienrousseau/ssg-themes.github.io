@@ -67,10 +67,10 @@ cfg['urls'] = sorted(urls)
 # suppression narrow so every other rule and element remains measured here.
 overlay_text = [
     '.ride-copy > p', '.machines h2', '.ride-close h2',
-    '.style-cadence:not(:has(.ride-poster)) .eyebrow',
-    '.covenant-hero h1', '.covenant-case .red-label', '.covenant-case h2',
-    '.covenant-case dt', '.covenant-case dd', '.fund-close .red-label',
-    '.fund-close h2', '.hearth-copy h1', '.stars',
+    '.style-product:not(:has(.ride-poster)) .eyebrow',
+    '.investment-hero h1', '.investment-case .red-label', '.investment-case h2',
+    '.investment-case dt', '.investment-case dd', '.fund-close .red-label',
+    '.fund-close h2', '.ecommerce-copy h1', '.stars',
     '.editorial-grid h3',
     '.poster-title span', '.poster-intro a span', '.poster-proof dt',
     '.project > span', '.project h3', '.project p', '.project b',
@@ -81,7 +81,7 @@ overlay_text = [
     # "↓" in an aria-hidden span, which axe cannot rule on because the element
     # "contains only non-text characters". It is white on #211728 at 17.24:1.
     '.privacy-panel a span',
-    # profile. Text on a photograph or gradient (axe: "background
+    # academic. Text on a photograph or gradient (axe: "background
     # gradient", "pseudo element" for the finale's darkening layer): each of
     # these selectors is in tests/aaa/gradient.mjs and measured from rendered
     # pixels at every animation-free frame; the tightest is the story-hero
@@ -124,7 +124,7 @@ overlay_text = [
     # the clock's own SVG text only. The note above it sits over the glow
     # and is measured from pixels by tests/aaa/gradient.mjs.
     '.contact-clock',
-    # ride: the crest caption, the text wordmark (brand_mark) and the
+    # cycling: the crest caption, the text wordmark (brand_mark) and the
     # subtitle sit on the dimmed hero
     # video, which axe cannot see through (CI reported both as failing
     # contrast). tests/aaa/gradient.mjs measures them from pixels.

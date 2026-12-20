@@ -1,0 +1,20 @@
+{
+  "name": "cli",
+  "title": "CLI",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Command-line tool theme for managing many repositories: a product home page and documentation-style content pages behind a sticky top bar, English and French.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/cli/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "display_name": "CLI",
+  "use_case": "Repository management CLI website",
+  "catalogue_description": "Theme for a command-line tool that manages many Git repositories: a product home page with install and workflow guides, in English and French."
+}

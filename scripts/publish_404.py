@@ -111,7 +111,7 @@ def drop_empty_feeds(root: Path) -> None:
     # same happened to a theme's French home when its /fr/ feed was empty.
     #
     # `here` is the root's URL path, taken from its path under `public/`:
-    # `public` is `/`, `public/prism/fr` is `/prism/fr/`. Pages link a feed
+    # `public` is `/`, `public/fintech/fr` is `/fintech/fr/`. Pages link a feed
     # either root-relative or by absolute URL, so an origin is optional.
     parts = root.parts[root.parts.index("public") + 1:] if "public" in root.parts else (root.name,)
     here = "/" + "".join(f"{part}/" for part in parts)

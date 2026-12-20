@@ -32,7 +32,7 @@ fi
 missing=0
 # Derived from themes/, not listed here: this list named eight themes while
 # nine were on disk, so kaishi's site-root conventions were never once
-# asserted on - the same drift the build workflow documents for Kinetic.
+# asserted on - the same drift the build workflow documents for SaaS.
 for theme in $(find themes -mindepth 1 -maxdepth 1 -type d -exec basename {} \; | sort); do
   for f in llms.txt agents.txt .well-known/ai-plugin.json .well-known/mcp.json _headers robots.txt sitemap.xml; do
     if [[ ! -f "public/${theme}/${f}" ]]; then
