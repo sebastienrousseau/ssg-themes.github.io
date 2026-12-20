@@ -97,6 +97,9 @@
 :root,
 :root[data-theme="light"] {
   --bg: #f6f3ec;
+  --fold-s: url("images/beonux-fold-light-640.webp");
+  --fold-m: url("images/beonux-fold-light-1200.webp");
+  --fold-l: url("images/beonux-fold-light-1920.webp");
   --bg-soft: #ece7dc;
   --surface: #fffdf8;
   --surface-soft: #f1ece2;
@@ -124,6 +127,9 @@
 
 :root[data-theme="dark"] {
   --bg: #0d0c0b;
+  --fold-s: url("images/beonux-fold-dark-640.webp");
+  --fold-m: url("images/beonux-fold-dark-1200.webp");
+  --fold-l: url("images/beonux-fold-dark-1920.webp");
   --bg-soft: #161412;
   --surface: #1a1816;
   --surface-soft: #24211e;
@@ -152,6 +158,9 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0d0c0b;
+    --fold-s: url("images/beonux-fold-dark-640.webp");
+    --fold-m: url("images/beonux-fold-dark-1200.webp");
+    --fold-l: url("images/beonux-fold-dark-1920.webp");
     --bg-soft: #161412;
     --surface: #1a1816;
     --surface-soft: #24211e;
@@ -255,7 +264,7 @@ button { font: inherit; }
 @media (prefers-reduced-transparency: reduce) {
   .site-header { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
-.header-inner { display: flex; align-items: center; gap: 0.75rem; min-height: 4rem; width: min(100% - 2.5rem, var(--wide)); }
+.header-inner { display: flex; align-items: center; gap: 0.5rem; min-height: 4rem; width: min(100% - 2.5rem, var(--wide)); }
 .brand { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; color: var(--ink); font-family: var(--font-serif); font-size: 1.1875rem; font-weight: 600; letter-spacing: 0; text-decoration: none; }
 .brand:hover { color: var(--ink); }
 /* Logo hook: the mark becomes the beonux glyph when the theme logo lands. */
@@ -263,18 +272,11 @@ button { font: inherit; }
 .site-nav { display: flex; align-items: center; gap: 0.15rem; margin-inline-start: auto; }
 .site-nav a, .nav-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding-inline: 0.7rem; border: 0; background: transparent; color: var(--ink-soft); font-size: var(--fs-small); font-weight: 500; text-decoration: none; cursor: pointer; }
 .site-nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 0.35em; }
-.site-nav .nav-cta { margin-inline-start: 0.5rem; padding-inline: 1rem; border-radius: var(--radius); background: var(--accent); color: var(--accent-ink); font-weight: 600; }
-.site-nav .nav-cta:hover { background: var(--accent-hover); color: var(--accent-ink); text-decoration: none; }
-.nav-toggle { display: none; gap: 0.5rem; border: 1px solid var(--line); border-radius: var(--radius); color: var(--ink); }
+.nav-toggle { display: none; gap: 0.5rem; color: var(--ink); }
 .nav-toggle svg { width: 1.15rem; height: 1.15rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
-#ssg-search-btn { --ssg-search-top: 14px; }
-#ssg-search-btn kbd { margin-block: 0; }
-.site-nav > #ssg-search-btn { position: static; inset: auto; flex: 0 0 auto; width: 2.75rem; padding: 0; box-shadow: none; }
-.site-nav > #ssg-search-btn span, .site-nav > #ssg-search-btn kbd { display: none; }
-/* The generator styles its search control for a navy header; re-ground it on
-   this theme's surface so it reads as one of the header controls. */
-.site-nav > #ssg-search-btn { height: 2.75rem; margin-inline-start: 0.5rem; border: 1px solid var(--line) !important; border-radius: var(--radius) !important; background: var(--surface) !important; color: var(--ink) !important; }
-.site-nav:not(:has(> #ssg-search-btn))::after { content: ""; flex: 0 0 2.75rem; width: 2.75rem; min-height: 2.75rem; }
+/* Reserves the search trigger's slot until SSG's widget script adopts it,
+   so the row does not shift when it arrives. */
+.site-nav:not(:has(> #ssg-search-btn))::after { content: ""; flex: 0 0 2.75rem; width: 2.75rem; min-height: 2.75rem; margin-inline-start: 0.5rem; }
 
 /* ---------- hero ---------- */
 .hv-hero { padding-block: clamp(3.5rem, 2rem + 6vw, 7.5rem) clamp(3.5rem, 2rem + 5vw, 6.5rem); }
@@ -428,7 +430,8 @@ button { font: inherit; }
   .site-nav { order: 4; display: none; width: 100%; flex-direction: column; align-items: stretch; padding-block: 0.5rem; }
   .site-nav[data-open="true"] { display: flex; }
   .site-nav a { justify-content: flex-start; }
-  .site-nav .nav-cta { margin-inline-start: 0; justify-content: center; }
+  .site-nav { margin-inline: 0; }
+  .site-nav::after { display: none; }
   .no-js .nav-toggle { display: none; }
   .no-js .site-nav { display: flex; }
   .hv-hero-grid, .hv-split, .page-grid { grid-template-columns: 1fr; }
@@ -704,3 +707,66 @@ html { scroll-padding-block-start: 5.5rem; }
 .contact-form .field-hint { margin: 0; color: var(--ink-muted); font-size: var(--step--1); }
 .contact-form .button { justify-self: start; }
 
+/* ---------- header controls: one system ----------
+   Every control in the header row is a 44px target with the theme's square
+   radius, a --line border on --surface and an --ink glyph. The language
+   and mode controls come from the gallery-wide component above (a pill and
+   a circle) and SSG styles its search trigger as a floating chip, so this
+   block, last in the file, re-grounds all of them. Order follows the
+   rulebook: section links, then utilities (search, language, mode), then
+   the one primary action at the far right. */
+.site-header .nav-toggle,
+.site-header .site-nav > #ssg-search-btn,
+.site-header .ap-lang-toggle,
+.site-header #mode-toggle.theme-toggle {
+  box-sizing: border-box;
+  height: 2.75rem;
+  min-height: 2.75rem;
+  border: 1px solid var(--line) !important;
+  border-radius: var(--radius) !important;
+  background: var(--surface) !important;
+  color: var(--ink) !important;
+  box-shadow: none !important;
+}
+.site-header .nav-toggle:hover,
+.site-header .site-nav > #ssg-search-btn:hover,
+.site-header .ap-lang-toggle:hover,
+.site-header #mode-toggle.theme-toggle:hover { border-color: var(--ink) !important; }
+.site-header .site-nav > #ssg-search-btn { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; gap: 0; width: 2.75rem; margin-inline-start: 0.5rem; padding: 0; }
+.site-header .site-nav > #ssg-search-btn svg { width: 1.125rem; height: 1.125rem; flex: none; }
+.site-header .site-nav > #ssg-search-btn span,
+.site-header .site-nav > #ssg-search-btn kbd { display: none; }
+.site-header .ap-lang { display: flex; }
+.site-header .ap-lang-toggle { gap: 0.45rem; padding: 0 0.8rem; font-size: var(--fs-small); }
+/* A drawn globe in the header's line weight, in place of the colour emoji
+   that clashed with the monochrome row. The character stays in the
+   accessible name. */
+.site-header .ap-lang-globe { position: relative; flex: none; width: 1rem; height: 1rem; overflow: hidden; border: 1.5px solid currentColor; border-radius: 50%; font-size: 0; }
+.site-header .ap-lang-globe::before,
+.site-header .ap-lang-globe::after { content: ""; position: absolute; box-sizing: border-box; }
+.site-header .ap-lang-globe::before { inset: -1.5px 22%; border: 1.5px solid currentColor; border-radius: 50%; }
+.site-header .ap-lang-globe::after { inset: calc(50% - 0.75px) 0 auto; border-block-start: 1.5px solid currentColor; }
+.site-header .ap-lang-menu { border-radius: var(--radius); }
+.site-header .nav-cta { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding: 0 1.1rem; border: 1px solid var(--accent); border-radius: var(--radius); background: var(--accent); color: var(--accent-ink); font-size: var(--fs-small); font-weight: 600; text-decoration: none; white-space: nowrap; }
+.site-header .nav-cta:hover { border-color: var(--accent-hover); background: var(--accent-hover); color: var(--accent-ink); text-decoration: none; }
+.site-header .header-cta { margin-inline-start: 0.5rem; }
+.site-header .nav-cta-menu { display: none; }
+@media (max-width: 64rem) {
+  .site-header .site-nav > #ssg-search-btn { order: 0; justify-content: flex-start; gap: 0.6rem; width: 100%; margin: 0.25rem 0 0; padding-inline: 0.7rem; font-size: var(--fs-small); }
+  .site-header .site-nav > #ssg-search-btn span { display: inline; }
+}
+@media (max-width: 48rem) {
+  .site-header .header-cta { display: none; }
+  .site-header .nav-cta-menu { display: inline-flex; margin-block-start: 0.5rem; }
+}
+
+/* ---------- page ground: the beonux Fold wallpaper ----------
+   A fixed layer under every band, at a strength low enough that the page
+   ground still reads as --bg: the opaque bands (soft, scene, cards,
+   footer) cover it, and it only shows faintly through the plain ones.
+   The rung follows the viewport so a phone fetches the 640px file, and
+   only the active scheme's file is requested. */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--fold-s) center / cover no-repeat; opacity: var(--fold-strength, 0.07); }
+@media (min-width: 40.0625rem) { body::before { background-image: var(--fold-m); } }
+@media (min-width: 75.0625rem) { body::before { background-image: var(--fold-l); } }
+@media (prefers-reduced-transparency: reduce), (forced-colors: active), print { body::before { display: none; } }
