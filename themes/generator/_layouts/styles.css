@@ -1504,6 +1504,7 @@ html:root .ssg-search-footer kbd { padding: 1px 5px; border: 1px solid var(--lin
 .faq-item > summary {
   position: relative;
   display: block;
+  box-sizing: border-box;
   min-block-size: 2.75rem;
   margin: 0;
   padding-block: 1rem;

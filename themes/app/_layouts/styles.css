@@ -943,6 +943,7 @@ html { scroll-padding-block-start: 5rem; }
 .faq-item > summary {
   position: relative;
   display: block;
+  box-sizing: border-box;
   min-block-size: 2.75rem;
   margin: 0;
   padding-block: 1rem;

@@ -792,11 +792,6 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .logo .theme-mark, .logo-mark { margin-inline-end: 0.5rem; }
 .hero-logo .theme-mark { width: clamp(96px, 12vw, 120px); height: clamp(96px, 12vw, 120px); }
 
-/* This stylesheet keeps content-box sizing; the FAQ row's 44px minimum
-   is meant to include its padding. */
-.faq-item > summary {
-  box-sizing: border-box;
-}
 
 /* ==========================================================================
    FAQ: the gallery's shared question list (same markup in every theme).
@@ -835,6 +830,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .faq-item > summary {
   position: relative;
   display: block;
+  box-sizing: border-box;
   min-block-size: 2.75rem;
   margin: 0;
   padding-block: 1rem;

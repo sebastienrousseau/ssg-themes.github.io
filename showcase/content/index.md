@@ -481,7 +481,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Specification</h3>
-          <p class="tile-subhead">Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a filterable FAQ, a contact form and an offline page.</p>
+          <p class="tile-subhead">Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a grouped FAQ, a contact form and an offline page.</p>
           <p class="tile-callout">6 layouts · Metadata parser documentation</p>
         </div>
         <div class="tile-ctas">

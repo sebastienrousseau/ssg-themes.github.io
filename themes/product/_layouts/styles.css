@@ -713,11 +713,6 @@ main:has(> .footnotes:last-child) { padding-bottom: 2.5rem; }
 .theme-mark svg { display: block; width: 100%; height: 100%; }
 .brand .theme-mark { margin-inline-end: 0.5rem; }
 
-/* This stylesheet keeps content-box sizing; the FAQ row's 44px minimum
-   is meant to include its padding. */
-.faq-item > summary {
-  box-sizing: border-box;
-}
 
 /* ==========================================================================
    FAQ: the gallery's shared question list (same markup in every theme).
@@ -756,6 +751,7 @@ main:has(> .footnotes:last-child) { padding-bottom: 2.5rem; }
 .faq-item > summary {
   position: relative;
   display: block;
+  box-sizing: border-box;
   min-block-size: 2.75rem;
   margin: 0;
   padding-block: 1rem;

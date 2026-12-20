@@ -481,7 +481,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Specification</h3>
-          <p class="tile-subhead">Thème de documentation pour une bibliothèque d’analyse : en-tête avec terminal de code, pages de guide et de référence, FAQ filtrable, formulaire de contact et page hors ligne.</p>
+          <p class="tile-subhead">Thème de documentation pour une bibliothèque d’analyse : en-tête avec terminal de code, pages de guide et de référence, FAQ par thèmes, formulaire de contact et page hors ligne.</p>
           <p class="tile-callout">6 gabarits · Accueil, documentation, FAQ, contact, hors ligne et 404</p>
         </div>
         <div class="tile-ctas">
