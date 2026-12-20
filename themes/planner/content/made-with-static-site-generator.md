@@ -63,12 +63,14 @@ social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1
 
 # Made with Static Site Generator
 
-Planner publishes one short entry a day, and each one is a Markdown file with a date. [Static Site Generator](https://static-site-generator.com/) reads those files and writes the featured page, every entry and the archive grouped by topic as finished HTML. There is no database and no editor running behind the page.
+Planner publishes one short entry a day, and each one is a dated Markdown file. [Static Site Generator](https://static-site-generator.com/) turns those files into finished HTML pages.
+
+It writes the featured page, every entry and the archive, grouped by topic. There is no database and no editor running behind the page.
 
 ## A calm stylesheet
 
-The reading column, the landscape photographs and the light, dark and system colour modes rest on [Skeletonic](https://skeletonic.com/), a small CSS base that the Planner theme extends with its own warm paper tones.
+The reading column, the landscape photographs and the light, dark and system colour modes rest on [Skeletonic](https://skeletonic.com/). It is a small CSS base, and Planner adds its own warm paper tones on top.
 
 ## Look closer
 
-If you want to see how the generator works, its code is published in the [Static Site Generator repository](https://github.com/sebastienrousseau/static-site-generator). For other designs built the same way, browse the [collection of SSG themes](https://themes.static-site-generator.com/).
+To see how the generator works, read its code in the [Static Site Generator repository](https://github.com/sebastienrousseau/static-site-generator). For other designs built the same way, browse the [collection of SSG themes](https://themes.static-site-generator.com/).

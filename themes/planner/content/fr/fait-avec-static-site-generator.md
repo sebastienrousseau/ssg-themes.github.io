@@ -63,12 +63,14 @@ translation_key: "made-with-static-site-generator"
 
 # Planner, fait avec Static Site Generator
 
-Planner publie une courte entrée par jour, et chacune est un fichier Markdown daté. [Static Site Generator](https://static-site-generator.com/) (SSG), un générateur libre écrit en Rust, lit ces fichiers et produit en HTML statique la page à la une, chaque entrée et les archives classées par thème. Aucune base de données ni aucun éditeur ne tourne derrière la page.
+Planner publie une courte entrée par jour, et chacune est un fichier Markdown daté. [Static Site Generator](https://static-site-generator.com/) (SSG) transforme ces fichiers en pages HTML statiques.
+
+SSG est un générateur libre écrit en Rust. Il produit la page à la une, chaque entrée et les archives classées par thème. Aucune base de données ni aucun éditeur ne tourne derrière la page.
 
 ## Une feuille de style sereine
 
-La colonne de lecture, les photographies de paysage et les modes de couleur clair, sombre et système reposent sur [Skeletonic](https://skeletonic.com/), un petit socle CSS que le thème Planner prolonge avec ses propres tons de papier chaleureux.
+La colonne de lecture, les photographies de paysage et les modes de couleur clair, sombre et système reposent sur [Skeletonic](https://skeletonic.com/). C’est un petit socle CSS, que Planner prolonge avec ses propres tons de papier chaleureux.
 
 ## Pour aller plus loin
 
-Pour voir comment fonctionne le générateur, consultez son code dans [le dépôt de Static Site Generator](https://github.com/sebastienrousseau/static-site-generator). Pour découvrir d’autres designs construits de la même façon, parcourez [la galerie de thèmes SSG](https://themes.static-site-generator.com/).
+Pour voir comment fonctionne le générateur, consultez son code dans [le dépôt de Static Site Generator](https://github.com/sebastienrousseau/static-site-generator). Pour d’autres designs construits de la même façon, parcourez [la galerie de thèmes SSG](https://themes.static-site-generator.com/).

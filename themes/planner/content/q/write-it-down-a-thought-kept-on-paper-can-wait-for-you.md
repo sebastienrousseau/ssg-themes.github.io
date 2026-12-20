@@ -65,6 +65,8 @@ banner: "https://cloudcdn.pro/stocks/images/alexandr-podvalny-n_Jb_d8O43Q-1200.w
 >
 > Planner
 
+Write a thought down and your mind can let it go. This entry shows where to keep it and how to find it again.
+
 ## Give the thought a home
 
 Capture an idea where you will know to find it. Use a notebook, a note on your phone or a list on your desk. A sentence is enough. Add a date or a next action when that context will help later.

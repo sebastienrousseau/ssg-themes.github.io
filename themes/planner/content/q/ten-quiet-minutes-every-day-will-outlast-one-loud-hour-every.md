@@ -65,6 +65,8 @@ banner: "https://cloudcdn.pro/stocks/images/daniel-olah-6KQETG8J-zI-1200.webp"
 >
 > Planner
 
+A small daily practice lasts longer than a big one you skip. This entry shows how to choose one and fit it into an ordinary day.
+
 ## Make practice fit
 
 Choose a practice and a place for it in an ordinary day. You might read for ten minutes after breakfast or take a short walk after work. A few lines in a notebook can be a starting point too. The right length is one you can adjust when life is busy.

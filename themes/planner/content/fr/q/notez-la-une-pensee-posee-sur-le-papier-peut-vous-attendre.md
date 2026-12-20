@@ -65,6 +65,8 @@ translation_key: "q-3"
 >
 > Planner
 
+Notez une pensée et votre esprit peut la lâcher. Cette entrée montre où la garder et comment la retrouver.
+
 ## Offrir une place à la pensée
 
 Notez une idée là où vous saurez la retrouver : un carnet, une note sur votre téléphone ou une liste sur votre bureau. Une phrase suffit. Ajoutez une date ou une prochaine action quand ce contexte vous aidera plus tard.

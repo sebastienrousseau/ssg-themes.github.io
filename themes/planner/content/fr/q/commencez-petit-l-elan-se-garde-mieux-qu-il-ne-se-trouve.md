@@ -65,6 +65,8 @@ translation_key: "q-0"
 >
 > Planner
 
+Une tâche vous bloque ? Commencez par une étape de dix minutes. Cette entrée montre comment la trouver, puis garder l’élan.
+
 ## Trouver un début
 
 Quand une tâche paraît trop grande, cherchez une première action qui prend dix minutes ou moins. Ouvrez le document et écrivez un titre. Sortez les ingrédients sur le plan de travail. Envoyez le message qui rend possible la décision suivante.

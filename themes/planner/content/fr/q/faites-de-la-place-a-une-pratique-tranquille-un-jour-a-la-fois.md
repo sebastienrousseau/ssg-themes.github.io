@@ -65,6 +65,8 @@ translation_key: "q-2"
 >
 > Planner
 
+Une petite pratique quotidienne dure plus qu’une grande que l’on saute. Cette entrée vous aide à la choisir et à lui faire une place.
+
 ## Ajuster la pratique
 
 Choisissez une pratique et une place pour elle dans une journée ordinaire. Vous pouvez lire dix minutes après le petit-déjeuner ou faire une courte marche après le travail. Quelques lignes dans un carnet peuvent aussi être un point de départ. La bonne durée est celle que vous pouvez ajuster quand la vie s’accélère.

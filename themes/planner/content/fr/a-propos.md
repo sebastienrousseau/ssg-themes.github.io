@@ -63,7 +63,9 @@ translation_key: "about"
 
 # À propos du thème Planner
 
-Planner est un thème de site statique pour les réflexions courtes, les notes de lecture et les journaux quotidiens. Une colonne de lecture aérée laisse respirer chaque entrée. Les archives regroupent les entrées apparentées pour que les lecteurs les retrouvent facilement. Il s’adresse à celles et ceux qui veulent un lieu calme pour de courts textes reliés entre eux, plutôt qu’un fil d’actualité chargé.
+Planner est un thème de site statique pour les réflexions courtes, les notes de lecture et les journaux. Il offre un lieu calme à de courts textes reliés, loin d’un fil d’actualité chargé.
+
+Une colonne de lecture aérée laisse respirer chaque entrée. Les archives regroupent les entrées proches, pour que les lecteurs les retrouvent sans peine.
 
 ## Adaptez le thème
 
@@ -71,7 +73,7 @@ Ce site est une démonstration du thème, pas une publication quotidienne réell
 
 ## Ce que comprend le thème
 
-Le thème Planner propose une page à la une, des entrées individuelles, une mise en page pour les entrées datées, des archives et une page « À propos ». L’exemple est proposé en anglais et en français. Les entrées et la page à la une sont statiques : pour publier une nouvelle réflexion, modifiez le contenu et reconstruisez le site.
+Le thème Planner propose une page à la une, des entrées seules et une mise en page pour les entrées datées. Il ajoute des archives et une page « À propos ». L’exemple est proposé en anglais et en français. Les entrées et la page à la une sont statiques : pour publier une nouvelle réflexion, modifiez le contenu et reconstruisez le site.
 
 ## Trouver votre chemin
 
