@@ -107,8 +107,10 @@ class LangPairs(unittest.TestCase):
             self.theme(Path(tmp), {"index.md": page("home")})
             self.assertEqual(lang_pairs.check(Path(tmp), ["t"], pending=frozenset({"t"})), [])
 
-    def test_pending_set_names_the_other_streams(self) -> None:
-        self.assertEqual(lang_pairs.LANG_PENDING, frozenset({
+    def test_pending_set_only_shrinks(self) -> None:
+        # The set started with the eleven themes other streams were
+        # translating; nothing may join it, it only empties as they merge.
+        self.assertLessEqual(lang_pairs.LANG_PENDING, frozenset({
             "academic", "payments", "club", "opensource", "accounting", "data",
             "specification", "platform", "planner", "font", "security",
         }))

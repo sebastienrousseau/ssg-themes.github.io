@@ -17,6 +17,17 @@
 
 /* Light: the default, and what an unstamped light-preferring viewer
    sees. */
+/* Form controls and code do not take the page's type on their own:
+   Chromium sets <button> and <input> in its own face and <code> in bare
+   `monospace`. Zero specificity, so every rule of the theme still wins. */
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: inherit;
+}
+:where(code, kbd, samp, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
 :root,
 :root[data-theme="light"] {
   --bg: #fbfaf7;
@@ -409,7 +420,7 @@ main > * {
   padding-block-end: 0.35em;
   font-family: var(--sans);
   font-size: clamp(1.5rem, 1rem + 2.1vw, 2.5rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.4;
   letter-spacing: -0.012em;
   text-wrap: pretty;
@@ -462,7 +473,7 @@ main > * {
   color: var(--ink);
   font-family: var(--sans);
   font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.2;
   letter-spacing: -0.02em;
 }
@@ -472,7 +483,7 @@ main > * {
   padding-block-end: 0.35em;
   font-family: var(--sans);
   font-size: 1.375rem;
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.3;
 }
 
@@ -713,7 +724,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   margin: 0 auto;
   color: var(--ink);
   font-family: var(--sans);
-  font-weight: 400;
+  font-weight: 600;
   font-size: clamp(3rem, 2.2rem + 4vw, 6.25rem);
   line-height: 1.04;
   letter-spacing: -0.022em;
@@ -779,7 +790,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   margin: 0;
   font-family: var(--sans);
   font-size: clamp(2.4rem, 1.8rem + 2.8vw, 4.5rem);
-  font-weight: 400;
+  font-weight: 600;
   line-height: 1.08;
   letter-spacing: -0.022em;
   text-wrap: balance;

@@ -87,6 +87,18 @@
   --bp-xxl: 96em;
 }
 @layer theme.tokens, theme.base, theme.layout, theme.components, theme.variants;
+/* Form controls and code do not take the page's type on their own:
+   Chromium sets <button> and <input> in its own face and <code> in bare
+   `monospace`. Zero specificity, so every rule of the theme still wins. */
+@layer theme.base {
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: inherit;
+}
+:where(code, kbd, samp, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+}
 
 @layer theme.tokens {
 :root,
@@ -222,7 +234,7 @@ body.style-visage {
   --accent-ink:#1b0802;
 }}
 .style-visage .wrap { width:min(calc(100% - 3rem),80rem); margin-inline:auto; }
-.style-visage h1,.style-visage h2,.style-visage h3 { color:inherit; font-family:-apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight:500; }
+.style-visage h1,.style-visage h2,.style-visage h3 { color:inherit; font-family:-apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; font-weight:650; }
 .style-visage .site-header { background:var(--vi-bg); border-color:var(--vi-line); }
 .style-visage .brand-mark { display:none; }
 .style-visage .site-header .brand { color:var(--vi-ink); font-weight:800; font-size:1.15rem; gap:.75rem; text-decoration:none; }
@@ -342,7 +354,7 @@ body.style-visage {
 .visage-closing { padding:clamp(6rem,10vw,9rem) 0; background:var(--vi-highlight); color:var(--vi-highlight-ink); }
 .visage-closing .wrap { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(17rem,.45fr); gap:3rem 7rem; align-items:end; }
 .visage-closing .lilac-label { color:var(--vi-highlight-ink); }
-.visage-closing h2 { max-width:15ch; margin-top:.8rem; font-size:clamp(3rem,6vw,5.75rem); line-height:1; letter-spacing:-0.022em; }
+.visage-closing h2 { max-width:15ch; margin-top:.8rem; font-size:clamp(2.25rem,6vw,5.75rem); line-height:1; letter-spacing:-0.022em; }
 .visage-closing h2 em { color:var(--vi-highlight-ink); font-style:normal; }
 .visage-closing .wrap>div:last-child>p { margin-bottom:1.5rem; line-height:1.6; }
 .style-visage .site-footer { background:var(--vi-footer); color:#fff; border-color:#807687; }

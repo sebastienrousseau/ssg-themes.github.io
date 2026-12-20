@@ -10,6 +10,17 @@
  */
 
 /* --- 1. Tokens ----------------------------------------------------------- */
+/* Form controls and code do not take the page's type on their own:
+   Chromium sets <button> and <input> in its own face and <code> in bare
+   `monospace`. Zero specificity, so every rule of the theme still wins. */
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: inherit;
+}
+:where(code, kbd, samp, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
 :root,
 :root[data-theme="light"] {
   --bg: #ffffff;
@@ -234,7 +245,7 @@ main:focus {
   align-items: center;
   min-height: 44px;
   min-width: 44px;
-  font-weight: 900;
+  font-weight: 800;
   font-size: 1.75rem;
   letter-spacing: -0.022em;
   color: var(--ink);
@@ -418,7 +429,7 @@ textarea {
   justify-content: center;
   gap: 24px;
   font-size: clamp(4rem, 10vw, 8rem);
-  font-weight: 900;
+  font-weight: 800;
   line-height: 1;
   margin: 0 0 2rem;
   letter-spacing: -0.022em;
@@ -600,7 +611,7 @@ textarea {
 
 .section-title {
   font-size: clamp(2rem, 4vw, 3rem);
-  font-weight: 900;
+  font-weight: 800;
   letter-spacing: -0.022em;
   margin: 0 0 32px;
 }
@@ -666,7 +677,7 @@ textarea {
 
 .download-section h2 {
   font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 900;
+  font-weight: 800;
   margin: 0 0 16px;
   letter-spacing: -0.022em;
   overflow-wrap: anywhere;
