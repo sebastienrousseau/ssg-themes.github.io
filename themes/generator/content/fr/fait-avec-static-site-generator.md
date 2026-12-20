@@ -58,35 +58,36 @@ foot_wordlist: "Liste de mots de l’EFF (CC BY 3.0 US)"
 translation_key: "made-with"
 eyebrow: "Fait avec Static Site Generator"
 headline: "Un générateur construit par un générateur."
-lead: "Cet outil d’exemple tient en quelques fichiers statiques : aucun serveur ne calcule votre phrase de passe, et aucun ne le pourrait."
+lead: "Cet outil d’exemple tient en quelques fichiers statiques, produits par Static Site Generator. Aucun serveur ne calcule votre phrase de passe, et aucun ne le pourrait."
 lang_change: "Changer de langue"
 label_langs: "Langue"
 en_current: ''
 fr_current: ' aria-current="true"'
 ---
-
-Generator est construit avec [Static Site Generator](https://static-site-generator.com/), un
-générateur de sites open source écrit en Rust ([code source sur GitHub](https://github.com/sebastienrousseau/static-site-generator)),
-et mis en forme avec [Skeletonic](https://skeletonic.com/).
+Generator repose sur [Static Site Generator](https://static-site-generator.com/),
+un générateur de sites open source écrit en Rust
+([code source sur GitHub](https://github.com/sebastienrousseau/static-site-generator)).
+[Skeletonic](https://skeletonic.com/) lui donne sa mise en forme.
 
 ## Ce que fait Static Site Generator ici
 
 Il transforme le Markdown et l’en-tête de chaque page en HTML simple, en
-anglais et en français, avec les liens entre les deux éditions, les plans du
-site et le résumé `llms.txt`. Chaque page porte une politique de sécurité du
-contenu limitée à sa propre origine, et les scripts comme les feuilles de style
-sont verrouillés par des empreintes d’intégrité. La liste de mots voyage dans
-le script de la page : une fois la page chargée, plus rien n’est à télécharger
-pour générer.
+anglais et en français. Il ajoute les liens entre les deux langues, les
+plans du site et le résumé `llms.txt`.
+
+Chaque page porte une politique de sécurité limitée à sa propre origine.
+Des empreintes d’intégrité verrouillent chaque script et chaque feuille de
+style. La liste de mots voyage dans le script de la page : une fois chargée,
+la page n’a plus rien à télécharger.
 
 ## Ce que fait Skeletonic ici
 
-Skeletonic fournit la couche de base de la feuille de style : la remise à zéro,
-l’échelle typographique et d’espacement, et des réglages accessibles par
-défaut. Le thème construit par-dessus sa carte d’outil, ses curseurs et ses dés.
+Skeletonic fournit la base de la feuille de style : la remise à zéro,
+l’échelle de texte et d’espacement, et des réglages accessibles. Le thème construit par-dessus sa carte d’outil, ses curseurs et ses
+dés.
 
-## Voir d’autres thèmes
+## D’autres thèmes dans la galerie
 
-Generator est l’un des thèmes de la [galerie des thèmes SSG](https://themes.static-site-generator.com/), où
-chaque thème est vérifié avant publication : contraste AAA, usage au clavier et
-poids des pages.
+Generator est l’un des thèmes de la [galerie des thèmes SSG](https://themes.static-site-generator.com/).
+La galerie contrôle chaque thème avant sa mise en ligne : contraste AAA,
+usage au clavier et poids des pages.

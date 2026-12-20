@@ -58,25 +58,26 @@ foot_wordlist: "EFF word list (CC BY 3.0 US)"
 translation_key: "made-with"
 eyebrow: "Made with Static Site Generator"
 headline: "A generator built by a generator."
-lead: "This sample tool is a handful of static files: no server works out your passphrase, and none could."
+lead: "This sample tool is a handful of static files, built by Static Site Generator. No server works out your passphrase, and none could."
 lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
-
-Generator is built with [Static Site Generator](https://static-site-generator.com/), an open-source
-site builder written in Rust ([source on GitHub](https://github.com/sebastienrousseau/static-site-generator)), and styled with
-[Skeletonic](https://skeletonic.com/).
+Generator uses [Static Site Generator](https://static-site-generator.com/), an
+open-source site builder written in Rust
+([source on GitHub](https://github.com/sebastienrousseau/static-site-generator)).
+[Skeletonic](https://skeletonic.com/) styles it.
 
 ## What Static Site Generator does here
 
-It turns the Markdown and front matter of each page into plain HTML, in English
-and French, with the links between the two editions, the sitemaps and the
-`llms.txt` summary. Every page carries a same-origin Content Security Policy,
-and scripts and stylesheets are pinned with integrity hashes. The passphrase
-word list travels inside the page script, so once a page has loaded, nothing
-else needs fetching to generate.
+It turns each page's Markdown and front matter into plain HTML, in English
+and French. It adds the links between the two languages, the sitemaps and
+the `llms.txt` summary.
+
+Every page carries a same-origin Content Security Policy. Integrity hashes
+pin each script and stylesheet. The word list ships inside the page script,
+so once a page loads, it needs nothing else to generate.
 
 ## What Skeletonic does here
 
@@ -84,8 +85,8 @@ Skeletonic supplies the base layer of the stylesheet: the reset, the type and
 spacing scale and the accessible defaults. The theme builds its tool card,
 sliders and dice on top of it.
 
-## See more themes
+## More themes in the gallery
 
-Generator is one theme in the [SSG themes gallery](https://themes.static-site-generator.com/), where every
-theme is checked for AAA contrast, keyboard use and page weight before it is
-published.
+Generator is one theme in the [SSG themes gallery](https://themes.static-site-generator.com/).
+The gallery checks every theme for AAA contrast, keyboard use and page
+weight before it goes live.

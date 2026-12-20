@@ -58,36 +58,39 @@ foot_wordlist: "EFF word list (CC BY 3.0 US)"
 translation_key: "about"
 eyebrow: "About Generator"
 headline: "Pick fairly, count honestly."
-lead: "Generator is a fictional sample generator for people who want to see how a secret was made before they trust it."
+lead: "Generator makes passphrases and passwords in your browser, and shows how it made them. It is a sample tool for people who check before they trust."
 lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
-
-Generator makes two things: passphrases of random words and random
+You get two kinds of result: passphrases of random words and random
 passwords. Both run entirely in the page, with no account and no server.
 
-## How each pick is made
+## How Generator picks each word
 
-Every word or character comes from `window.crypto.getRandomValues`. A random
-number that would favour one part of the list is discarded and drawn again, so
-every word in the 7,776-word list and every character in the chosen set is
-exactly as likely as any other.
+Every word or character comes from `window.crypto.getRandomValues`. Some
+random numbers would favour one part of the list. Generator throws those
+away and draws again.
 
-## How strength is counted
+So each word in the 7,776-word list is exactly as likely as any other. The
+same goes for each character in the sets you choose.
+
+## How strength is counted in bits
 
 For a fair pick, strength in bits is the number of picks times log₂ of the
-number of choices: 12.9 bits per word, and between 3.3 and 6.5 bits per
-character depending on the sets you tick. The figure describes the method, so
-it stops being exact once a result is edited by hand.
+number of choices. That gives 12.9 bits per word. A character gives between
+3.3 and 6.5 bits, depending on the sets you tick.
+
+The figure describes the method. Once you edit a result by hand, it stops
+being exact.
 
 ## What Generator leaves out
 
 It does not store, sync or fill in passwords, and it does not stretch or derive
 keys. Put the result in the password manager you already use.
 
-## The word list
+## The EFF word list
 
-Passphrases use the EFF large word list, published by the Electronic Frontier
-Foundation under CC BY 3.0 US.
+Passphrases use the EFF large word list. The Electronic Frontier Foundation
+publishes it under CC BY 3.0 US.
