@@ -60,7 +60,7 @@ footer5_links: "<li><a href=\"/rss.xml\">RSS</a></li><li><a href=\"/atom.xml\">A
 assurance1: "<strong>Your records never leave your machine.</strong> The app runs inside your tab, and there is no service behind it that could receive what you paste."
 assurance2: "<strong>Every finding cites its rule.</strong> Each answer names the rule and the field it came from, so it can be checked rather than taken on trust."
 assurance3: "<strong>Open source, permissively licensed.</strong> MIT, with no account, API key or licence server."
-footer_status: "Your app 1.0 · MIT"
+footer_status: "Workspace 1.0 · MIT"
 copyright_url: "https://example.com/"
 copyright_holder: "Example Co"
 legal_note: "Sample content under the MIT licence. <a href=\"/legal/\">Legal and privacy</a>."
