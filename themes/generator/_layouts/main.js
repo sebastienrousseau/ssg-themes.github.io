@@ -425,6 +425,12 @@
     outputs();
     paint(made);
     renderStrength(made);
+    if (spoken) {
+      /* Restart the settle animation on every fresh draw the reader asked for. */
+      result.classList.remove('is-new');
+      void result.offsetWidth;
+      result.classList.add('is-new');
+    }
     if (spoken) announce((latest.mode === 'password' ? text.newPassword : text.newPhrase) + ' ' + byId('strengthLabel').textContent + '.');
   }
 
