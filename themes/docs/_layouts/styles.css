@@ -497,7 +497,7 @@ kbd {
   background: var(--bg);
   overflow: hidden;
 }
-.tab-list, .code-bar {
+.tab-bar, .code-bar {
   display: flex;
   align-items: center;
   gap: 0.25rem;
@@ -552,8 +552,7 @@ kbd {
   color: var(--ink);
 }
 .callout p { color: var(--ink) !important; }
-.callout-h { font-weight: 600; }
-.callout-h + p { margin-top: 0.25rem; }
+.callout-h { display: block; font-weight: 600; margin-bottom: 0.25rem; }
 .callout-caution { border-inline-start-color: var(--warn-edge); background: var(--warn-soft); }
 
 /* ---------- documentation pages ---------- */
@@ -603,7 +602,7 @@ kbd {
   position: sticky;
   top: calc(var(--masthead-h) + 1.5rem);
 }
-.doc-toc .fold-h { display: block; margin-bottom: 0.35rem; padding-inline-start: 0.75rem; font-size: 0.8125rem; font-weight: 600; color: var(--ink-muted); list-style: none; }
+.doc-toc .fold-h { display: flex; align-items: center; min-height: 44px; cursor: pointer; padding-inline-start: 0.75rem; font-size: 0.8125rem; font-weight: 600; color: var(--ink-muted); list-style: none; }
 .doc-toc .fold-h::-webkit-details-marker { display: none; }
 .toc-list { border-inline-start: 1px solid var(--hair); }
 .toc-list a { border-radius: 0 10px 10px 0; font-size: 0.875rem; }
@@ -612,7 +611,7 @@ kbd {
 .crumbs ol { display: flex; flex-wrap: wrap; gap: 0.4rem; list-style: none; padding: 0; margin: 0; }
 .crumbs li + li::before { content: "/"; color: var(--ink-muted); margin-inline-end: 0.4rem; }
 .crumbs li { display: flex; align-items: center; }
-.crumbs a, .crumbs [aria-current] { display: inline-flex; align-items: center; min-height: 44px; }
+.crumbs a, .crumbs [aria-current] { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
 .crumbs [aria-current] { color: var(--ink-muted); }
 
 .doc-h { margin-top: 0.5rem; font-size: clamp(2rem, 4vw, 2.5rem); line-height: 1.1; font-weight: 600; letter-spacing: 0; text-wrap: balance; }
@@ -630,6 +629,9 @@ kbd {
 .prose h3 { margin-top: 2rem; font-size: 1.25rem; font-weight: 600; scroll-margin-top: calc(var(--masthead-h) + 1rem); }
 .prose :where(h2, h3, h4) + * { margin-top: 0.9em; }
 .prose p, .prose li { color: var(--ink-soft); }
+/* 1.4.8 (AAA): no more than 80 characters a line. 70ch of "0" widths
+ * holds an average line under that in English and French. */
+.prose p, .prose li, .doc-lead { max-width: 70ch; }
 .prose ul, .prose ol { padding-inline-start: 1.4rem; }
 .prose li + li { margin-top: 0.4rem; }
 .prose code {
@@ -679,10 +681,9 @@ kbd {
   padding: 0.65rem 0.75rem;
   border-bottom: 1px solid var(--hair);
   font-size: 0.9375rem;
-  /* Break only a word that cannot fit, and hyphenate first: breaking
-   * anywhere split "Criterion" into "Criterio" and "n" at 390px. */
+  /* Break only a word that cannot fit: breaking anywhere split
+   * "Criterion" into "Criterio" and "n" at 390px. */
   overflow-wrap: break-word;
-  hyphens: auto;
 }
 .prose th { color: var(--ink); font-weight: 600; background: var(--surface); }
 .prose td { color: var(--ink-soft); }
@@ -783,6 +784,59 @@ kbd {
   .prose th, .prose td { padding: 0.55rem 0.5rem; font-size: 0.875rem; }
 }
 
+/* ---------- fixes found in the first screenshot pass ---------- */
+.tab-bar .copy-btn { border: 1px solid var(--line); background: var(--bg); border-radius: var(--pill); padding: 0 0.9rem; align-self: center; }
+.prose .tab-panel > *, .prose .code-wrap > *, .prose .callout > * { margin-top: 0; }
+.prose .callout > * + * { margin-top: 0.25rem; }
+.prose > h2:first-child, .prose > :first-child > h2:first-child { margin-top: 0; }
+/* The rule sits inside the shell padding, on the same edges as the text. */
+.footer-legal { position: relative; border-top: 0; }
+.footer-legal::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  inset-inline: clamp(1rem, 3vw, 1.5rem);
+  height: 1px;
+  background: var(--hair);
+}
+.tab-bar { flex-wrap: wrap; }
+.tab-list { display: flex; gap: 0.25rem; align-self: stretch; flex-wrap: wrap; }
+.fold-h::after {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-inline: auto 0.25rem;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: rotate(45deg);
+}
+details[open] > .fold-h::after { transform: rotate(-135deg); }
+.fold-h { list-style: none; }
+.fold-h::-webkit-details-marker { display: none; }
+.hero-search-text { overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.nav-btn-icon, .nav-btn-icon::before, .nav-btn-icon::after { display: block; width: 18px; height: 2px; border-radius: 1px; background: currentColor; }
+.nav-btn-icon { position: relative; }
+.nav-btn-icon::before, .nav-btn-icon::after { content: ""; position: absolute; left: 0; }
+.nav-btn-icon::before { top: -6px; }
+.nav-btn-icon::after { top: 6px; }
+@media (max-width: 48rem) {
+  :root:not(.no-js) .nav-btn { width: 44px; padding: 0; }
+  .nav-btn-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .hero-search-key { display: none; }
+  .hero-search { font-size: 1rem; }
+  .masthead-in { gap: 0.5rem; }
+}
+.no-js .nav-btn-icon { display: none; }
+
+/* Tablet widths: the full header fits on one row once the version badge
+ * and the search label step aside. */
+@media (max-width: 64rem) {
+  .brand-ver { display: none; }
+  .nav-list a { padding: 0 0.55rem; }
+  #ssg-search-btn { padding: 0 !important; justify-content: center; }
+  #ssg-search-btn span { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;
@@ -823,6 +877,31 @@ kbd {
   .topic, .callout, .tabs, .code-wrap, .term { border: 1px solid CanvasText; }
   .tab-list button[aria-selected="true"] { border-bottom-color: Highlight; }
   .skip-link { background: Canvas; color: CanvasText; border: 1px solid CanvasText; }
+}
+
+/* Wide colour (Display P3): only the accent tokens are restated, with the
+ * same OKLCH lightness and hue and a fifth more chroma. contrast.py checks
+ * these values against the same thresholds as the sRGB ones. */
+@media (color-gamut: p3) {
+  :root,
+  :root[data-theme="light"] {
+    --accent: color(display-p3 0.1950 0.0450 0.6977);
+    --accent-hover: color(display-p3 0.1320 0.0324 0.4838);
+    --focus: color(display-p3 0.1950 0.0450 0.6977);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: color(display-p3 0.7178 0.6878 1.0000);
+      --accent-hover: color(display-p3 0.8265 0.8067 1.0000);
+      --focus: color(display-p3 0.7178 0.6878 1.0000);
+    }
+  }
+  :root[data-theme="dark"] {
+    --accent: color(display-p3 0.7178 0.6878 1.0000);
+    --accent-hover: color(display-p3 0.8265 0.8067 1.0000);
+    --focus: color(display-p3 0.7178 0.6878 1.0000);
+  }
 }
 
 /* Bilingual safety net: a heading that cannot break pushes its grid past
@@ -979,3 +1058,4 @@ h1 {
 #ssg-search-btn kbd { display: none; }
 
 main h1 { font-optical-sizing: auto; }
+.page-shell { max-width: calc(var(--read) + 3rem); padding-block: 3rem 4.5rem; }

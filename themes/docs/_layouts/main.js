@@ -151,11 +151,16 @@
       else return;
       e.preventDefault();
     });
-    list.appendChild(copyButton(function () {
+    // The copy button sits beside the tablist, not in it: a tablist may
+    // only own tabs.
+    var bar = document.createElement("div");
+    bar.className = "tab-bar";
+    bar.appendChild(list);
+    bar.appendChild(copyButton(function () {
       for (var j = 0; j < panels.length; j++) if (!panels[j].hidden) return panels[j].querySelector("pre").textContent;
       return "";
     }));
-    set.insertBefore(list, set.firstChild);
+    set.insertBefore(bar, set.firstChild);
     set.classList.add("is-ready");
     select(0, false);
   }

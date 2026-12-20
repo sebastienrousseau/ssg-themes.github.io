@@ -1,14 +1,46 @@
 # Changelog
 
-All notable changes to the Lucid theme are documented here. The format follows
-[Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
+All notable changes to the Docs theme are documented here. The format follows
+[Keep a Changelog](https://keepachangelog.com/en/1.1.0/). The demo's
+`changelog` page (`notes-de-version` in French) carries the same entries.
 
-## [0.1.0] — 2026-08-30
+## [Unreleased]
+
+### Changed
+
+- The home page is a documentation portal: a search field first, then topic
+  cards, popular tasks, a live code demo and a closing call to action.
+- Documentation pages group the side navigation into Get started, Guides,
+  Reference and Releases, and show a version badge and an Updated date.
+- The palette moves to an indigo accent; every pair is still checked at
+  WCAG AAA in both schemes. The demo's sample brand is now the fictional
+  Tarnel.
+
+### Added
+
+- A front-matter reference page and a changelog page, in English and French.
+- Code tabs per platform, a copy button on every code block, and note and
+  caution callouts.
+- Edit this page and Report a problem links on each documentation page.
+
+### Fixed
+
+- The terminal title bar on the home page stopped halfway across its window:
+  Skeletonic caps paragraphs at 65ch and the bar was a paragraph.
+- Code colours followed the operating system rather than the theme's own
+  light and dark control.
+- Narrow table columns split words in the middle.
+
+### Removed
+
+- The stock photograph on the home page.
+
+## [0.1.0]: 2026-08-30
 
 ### Added
 
 - Initial release: a documentation theme following the U.S. Web Design System
-  documentation-page pattern — side navigation, in-page contents, breadcrumb
+  documentation-page pattern: side navigation, in-page contents, breadcrumb
   and named prev/next pagination.
 - Light and dark colour schemes, both verified at WCAG AAA. Every token pair
   the theme renders is asserted at 7:1 for text and 3:1 for non-text by
@@ -21,10 +53,10 @@ All notable changes to the Lucid theme are documented here. The format follows
 - A typed front-matter contract in `content/content.schema.toml`, separating
   the 37 fields the shell needs on every page from the 48 that belong to a
   single layout.
-- Colour-scheme control that cycles system, light and dark — including back
+- Colour-scheme control that cycles system, light and dark: including back
   to system, which a two-way switch cannot express.
 - `make check-aaa`: two Playwright suites measuring what a browser paints
-  rather than what the stylesheet declares — rendered contrast against
+  rather than what the stylesheet declares: rendered contrast against
   computed backgrounds, 44px targets, heading order, landmarks, accessible
   names and 1.4.8 paragraph spacing across 8 pages and both colour schemes,
   plus reflow across 11 viewports (176 combinations).
@@ -36,7 +68,7 @@ All notable changes to the Lucid theme are documented here. The format follows
 
 - `.prose > * + *` matched nothing: the generator wraps rendered Markdown in
   its own element, so every paragraph had 0px spacing where 1.4.8 requires
-  1.5x the line height. The rule read correctly and did nothing — found by
+  1.5x the line height. The rule read correctly and did nothing: found by
   measuring the page rather than trusting the stylesheet.
 - The syntax highlighter labels shell tokens with the scope name `shell`,
   which collided with the layout container class of the same name and gave

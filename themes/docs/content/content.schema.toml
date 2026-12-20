@@ -1,20 +1,16 @@
-# Typed front-matter contract for Docs.
+# Typed front-matter contract for the Docs theme.
 #
 # `ssg` validates every page carrying `schema = "page"` against this at
-# compile time. That matters more than usual here: the template engine
-# treats an unresolved `{{tag}}` as a hard error, so a layout referencing a
-# field no content file defines breaks the build anyway — this schema turns
-# that into a named, actionable message instead of a template failure.
+# compile time and names any required field that is missing.
 #
-# The required set is exactly the shell contract: the fields every page
-# needs because the base layout, header and footer reference them. Because
-# every visible string is a field rather than markup, this list is also the
-# translation checklist — a new locale is complete when each of these is
-# present in its content files.
+# The required set is the shell contract: the fields every page needs
+# because the base layout, header and footer reference them. Because every
+# visible string is a field rather than markup, this list is also the
+# translation checklist.
 #
-# The optional set covers the per-layout fields: hero and card copy for the
-# index layout, and navigation state, pagination and contents for the doc
-# layout. A page using a layout must define that layout's fields.
+# The optional set covers the per-layout fields: hero, topic and task copy
+# for the index layout, and navigation state, pagination and contents for
+# the doc layout. An optional field a page omits renders empty.
 
 [[schemas]]
 name = "page"
@@ -45,7 +41,17 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "crumb"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "date"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "date_label"
 type = "string"
 required = true
 
@@ -65,7 +71,32 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "form_origin"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "fr_current"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_guides"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_ref"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_releases"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_start"
 type = "string"
 required = true
 
@@ -75,12 +106,47 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "home_rel"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "issues_href"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "keywords"
 type = "string"
 required = true
 
 [[schemas.fields]]
+name = "label_copied"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_copy"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_crumbs"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "label_docs"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_docs_nav"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_edit"
 type = "string"
 required = true
 
@@ -95,7 +161,7 @@ type = "string"
 required = true
 
 [[schemas.fields]]
-name = "label_made_with"
+name = "label_licence"
 type = "string"
 required = true
 
@@ -110,6 +176,31 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "label_next"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_pager"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_prev"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_project"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_report"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "label_skip"
 type = "string"
 required = true
@@ -120,7 +211,7 @@ type = "string"
 required = true
 
 [[schemas.fields]]
-name = "label_theme_system"
+name = "label_theme_dark"
 type = "string"
 required = true
 
@@ -130,7 +221,27 @@ type = "string"
 required = true
 
 [[schemas.fields]]
-name = "label_theme_dark"
+name = "label_theme_system"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_toc"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_updated"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "lang_change"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "lang_code"
 type = "string"
 required = true
 
@@ -150,6 +261,11 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "licence_href"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "locale_path"
 type = "string"
 required = true
@@ -165,7 +281,22 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "nav_changes"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "nav_config"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_fields"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_guides"
 type = "string"
 required = true
 
@@ -180,12 +311,27 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "nav_ref"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_start"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "schema"
 type = "string"
 required = true
 
 [[schemas.fields]]
 name = "screenshot_alt"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "search_placeholder"
 type = "string"
 required = true
 
@@ -200,12 +346,22 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "slug_changes"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "slug_config"
 type = "string"
 required = true
 
 [[schemas.fields]]
 name = "slug_install"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_ref"
 type = "string"
 required = true
 
@@ -220,12 +376,32 @@ type = "string"
 required = true
 
 [[schemas.fields]]
+name = "version_label"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_security"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "security_href"
+type = "string"
+required = true
+
+[[schemas.fields]]
 name = "cta_final"
 type = "string"
 required = false
 
 [[schemas.fields]]
 name = "cta_primary"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "cta_report"
 type = "string"
 required = false
 
@@ -240,6 +416,11 @@ type = "string"
 required = false
 
 [[schemas.fields]]
+name = "cur_changes"
+type = "string"
+required = false
+
+[[schemas.fields]]
 name = "cur_config"
 type = "string"
 required = false
@@ -250,97 +431,57 @@ type = "string"
 required = false
 
 [[schemas.fields]]
+name = "cur_ref"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "demo_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "demo_lead"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "demo_note"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "demo_note_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "edit_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
 name = "eyebrow"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "f1_body"
+name = "help_h"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "f1_h"
+name = "help_lead"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "f2_body"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "f2_h"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "f3_body"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "f3_h"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "f4_body"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "f4_h"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "features_h"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "features_lead"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "hero_tag"
+name = "hero_meta"
 type = "string"
 required = false
 
 [[schemas.fields]]
 name = "hero_tagline"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "label_crumbs"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "label_docs_nav"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "label_next"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "label_pager"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "label_prev"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "label_toc"
 type = "string"
 required = false
 
@@ -370,62 +511,157 @@ type = "string"
 required = false
 
 [[schemas.fields]]
-name = "proof_1_d"
+name = "t1_body"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "proof_1_t"
+name = "t1_h"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "proof_2_d"
+name = "t1_kind"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "proof_2_t"
+name = "t2_body"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "proof_3_d"
+name = "t2_h"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "proof_3_t"
+name = "t2_kind"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "proof_h"
+name = "t3_body"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "proof_lead"
+name = "t3_h"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "snippet_caption"
+name = "t3_kind"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "snippet_code"
+name = "t4_body"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "start_h"
+name = "t4_h"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "start_lead"
+name = "t4_kind"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t5_body"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t5_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t5_kind"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "tab_1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "tab_1_code"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "tab_2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "tab_2_code"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_1_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_2_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_3"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_3_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_4"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_4_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "tasks_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "tasks_lead"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "term_code"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "term_title"
 type = "string"
 required = false
 
@@ -456,5 +692,15 @@ required = false
 
 [[schemas.fields]]
 name = "toc_3_id"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "topics_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "topics_lead"
 type = "string"
 required = false
