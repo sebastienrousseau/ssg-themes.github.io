@@ -115,10 +115,6 @@ FAQ_BLOCK_END = "/* End FAQ. */"
 FAQ_TOKEN_RE = re.compile(r"(  --faq-(?:ink|soft|line|accent|focus): )[^;\n]+;")
 FAQ_SECTION_RE = re.compile(r'<section class="faq[ "][^>]*>.*?</section>', re.DOTALL)
 FAQ_ITEM_RE = re.compile(r'<details class="faq-item"[^>]*>(.*?)</details>', re.DOTALL)
-# TEMPORARY: docs and payments are being redesigned on other branches and
-# adopt the shared FAQ when those passes merge. Empty this set as each one
-# lands; it must end empty (AGENTS.md invariant 5).
-FAQ_PENDING: frozenset[str] = frozenset({"docs", "payments"})
 
 # Hosts and vendor names that must never reappear in theme sources.
 FORBIDDEN = (
@@ -694,9 +690,7 @@ def check_faq(theme: Path, name: str, template: str) -> list[str]:
             where = f"{name}: {path.relative_to(theme).as_posix()}"
             errors.extend(faq_section_errors(where, section))
     if not found:
-        if name not in FAQ_PENDING:
-            errors.append(f'{name}: no <section class="faq"> (the shared FAQ)')
-        return errors
+        return [f'{name}: no <section class="faq"> (the shared FAQ)']
     css_path = theme / "_layouts" / "styles.css"
     css = css_path.read_text(encoding="utf-8") if css_path.is_file() else ""
     wanted = faq_block(template)

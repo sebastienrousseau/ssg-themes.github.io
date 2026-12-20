@@ -168,7 +168,7 @@ def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", fold(text)).strip("-")
 
 
-HEAD_RE = re.compile(r'^(#{2,3}) (.+)$|^<h([23]) id="([^"]+)">(.*?)</h[23]>', re.M)
+HEAD_RE = re.compile(r'^(#{2,3}) (.+)$|^<h([23]) id="([^"]+)"[^>]*>(.*?)</h[23]>', re.M)
 FENCE_RE = re.compile(r"^```[^\n]*\n(.*?)^```", re.M | re.S)
 
 
@@ -215,7 +215,10 @@ def sections(meta: dict, body: str) -> list[dict]:
 
 def markdown_copy(meta: dict, body: str) -> str:
     md = body
-    md = re.sub(r'<h([23]) id="[^"]+">(.*?)</h[23]>', lambda m: "#" * int(m.group(1)) + " " + m.group(2), md)
+    md = re.sub(r'<h([23]) id="[^"]+"[^>]*>(.*?)</h[23]>', lambda m: "#" * int(m.group(1)) + " " + m.group(2), md)
+    # The shared FAQ: each question becomes a level-3 heading, as it was
+    # written before the page moved to <details>.
+    md = re.sub(r'<details class="faq-item"><summary>(.*?)</summary><div class="faq-answer">(.*?)</div></details>', r"### \1\n\n\2\n", md)
     md = re.sub(r'<p class="(?:tab-label|code-cap)">(.*?)</p>', r"**\1**", md)
     md = re.sub(r'<p class="endpoint-line">(.*?)</p>', r"\1", md)
     md = re.sub(r'<strong class="callout-h">(.*?)</strong>\s*', r"**\1:** ", md)

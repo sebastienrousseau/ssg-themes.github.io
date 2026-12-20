@@ -191,20 +191,12 @@ Chaque page de documentation propose « Copier la page » et « Voir en Markdown
 | `Entrée` | Ouvrir la section choisie |
 | `Échap` | Fermer les résultats, puis quitter le champ |
 
-## Questions
-
-### La recherche envoie-t-elle ma requête quelque part ?
-
-Non. L'index est un fichier du même site, chargé à la première utilisation du champ de recherche, et la correspondance s'effectue dans le navigateur.
-
-### « Demander à la documentation » utilise-t-il un modèle de langage ?
-
-Non. Il choisit et cite des phrases de la documentation, avec la source de chacune. Il ne peut pas inventer une étape qu'aucune page ne décrit.
-
-### Quelle est la taille de l'index ?
-
-L'index français de cette démonstration pèse environ 75 Ko, 23 Ko compressé, et ne se charge qu'à la première utilisation du champ de recherche. Le script de construction affiche la taille de chaque index, pour que le coût reste visible à mesure que la documentation grandit.
-
-### Cela fonctionne-t-il sans JavaScript ?
-
-Les pages, la navigation, le sommaire et le code fonctionnent sans scripts. La recherche et les réponses demandent JavaScript : le champ de recherche est masqué quand les scripts sont désactivés.
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions" class="faq-title">Questions</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>La recherche envoie-t-elle ma requête quelque part ?</summary><div class="faq-answer"><p>Non. L'index est un fichier du même site, chargé à la première utilisation du champ de recherche, et la correspondance s'effectue dans le navigateur.</p></div></details>
+<details class="faq-item"><summary>« Demander à la documentation » utilise-t-il un modèle de langage ?</summary><div class="faq-answer"><p>Non. Il choisit et cite des phrases de la documentation, avec la source de chacune. Il ne peut pas inventer une étape qu'aucune page ne décrit.</p></div></details>
+<details class="faq-item"><summary>Quelle est la taille de l'index ?</summary><div class="faq-answer"><p>L'index français de cette démonstration pèse environ 75 Ko, 23 Ko compressé, et ne se charge qu'à la première utilisation du champ de recherche. Le script de construction affiche la taille de chaque index, pour que le coût reste visible à mesure que la documentation grandit.</p></div></details>
+<details class="faq-item"><summary>Cela fonctionne-t-il sans JavaScript ?</summary><div class="faq-answer"><p>Les pages, la navigation, le sommaire et le code fonctionnent sans scripts. La recherche et les réponses demandent JavaScript : le champ de recherche est masqué quand les scripts sont désactivés.</p></div></details>
+</div>
+</section>

@@ -144,8 +144,8 @@ related_1_href: "/docs/quickstart/"
 related_1_label: "API quickstart"
 related_2_href: "/docs/api/"
 related_2_label: "Endpoints"
-related_3_href: "/docs/sdks/"
-related_3_label: "JavaScript and Python"
+related_3_href: "/docs/search/"
+related_3_label: "Search and answers"
 ---
 
 <div class="callout callout-sample" role="note">

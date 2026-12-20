@@ -60,10 +60,6 @@ class FaqTest(unittest.TestCase):
         errors = faq_errors({"content/index.md": "---\n---\n", "_layouts/styles.css": CSS})
         self.assertIn('blog: no <section class="faq"> (the shared FAQ)', errors)
 
-    def test_pending_theme_may_lack_section(self) -> None:
-        errors = faq_errors({"content/index.md": "---\n---\n"}, name="docs")
-        self.assertEqual(errors, [])
-
     def test_bare_details_fails(self) -> None:
         section = SECTION.replace(ITEM, "<details><summary>Q?</summary><p>A.</p></details>")
         errors = faq_errors({"content/index.md": section, "_layouts/styles.css": CSS})
