@@ -53,6 +53,11 @@ form_origin: "https://example.com"
 footer_note: "Payments is a sample brand. Sample content under the MIT licence: replace it with your own."
 headline: "A payments network, shown clearly."
 crumb: "About"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="section" aria-labelledby="ab-what">

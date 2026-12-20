@@ -57,6 +57,11 @@ hero_cta_url: "/contact/#banks"
 hero_cta_label: "Talk to partnerships"
 hero_cta2_url: "/developers/"
 hero_cta2_label: "Connect by API"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="section" aria-labelledby="net-reach">

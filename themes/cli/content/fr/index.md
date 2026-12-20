@@ -262,6 +262,11 @@ req_6_value: "Gratuit, sans compte à créer"
 faq_heading: "Des questions ? Des réponses."
 closing_heading: "Installez CLI en une ligne."
 closing_lead: "Lancez ensuite cli plan pour voir ce qu’il ferait avant de toucher au disque."
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 
 ### Qu’est-ce que ce site ?

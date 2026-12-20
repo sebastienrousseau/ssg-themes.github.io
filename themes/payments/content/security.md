@@ -57,6 +57,11 @@ hero_cta_url: "/for-banks/"
 hero_cta_label: "Get the evidence pack"
 hero_cta2_url: "/security.txt"
 hero_cta2_label: "Report a weakness"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="section" aria-labelledby="sec-model">

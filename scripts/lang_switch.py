@@ -48,9 +48,9 @@ SHARED = REPO / "shared" / "lang-switch"
 PARTIAL = Path("_layouts") / "partials" / "lang-switch.html"
 INCLUDE = "{{> partials/lang-switch}}"
 
-# Themes whose redesign is still in flight. They adopt the partial when it
-# lands (see DEVELOPMENT.md, "Language selector"); the set must end empty.
-PENDING: frozenset[str] = frozenset({"docs", "cli", "payments"})
+# Themes that may not carry the shared selector yet (a redesign in flight
+# adopts it when it lands); the set must end empty.
+PENDING: frozenset[str] = frozenset()
 
 # Placeholder -> the CloudCDN master it is inlined from, relative to
 # clients/beonux-icons/v1/.
@@ -125,8 +125,10 @@ def fill(partial: str, lang: str, site_path: str) -> str:
 
 
 def is_bilingual(theme: Path) -> bool:
-    """Whether a theme builds French pages: an [i18n] locale or content/fr/."""
-    if (theme / "content" / "fr").is_dir():
+    """Whether a theme builds French pages: an [i18n] locale, content/fr/,
+    or a French edition landing page (content/fr.md)."""
+    content = theme / "content"
+    if (content / "fr").is_dir() or (content / "fr.md").is_file():
         return True
     config = theme / "ssg.toml"
     if not config.is_file():

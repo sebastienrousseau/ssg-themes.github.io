@@ -3349,6 +3349,19 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
    are the shared block below (shared/lang-switch/lang-switch.css). */
 .ap-lang { --ap-lang-surface: var(--surface); --ap-lang-ink: var(--ink); --ap-lang-focus: var(--focus); }
 
+/* In the top bar the menu takes the bar's own ground and ink, so it reads
+   as part of the bar in both colour schemes. */
+.topbar .ap-lang { --ap-lang-surface: var(--topbar-bg); --ap-lang-ink: var(--topbar-fg); }
+
+/* From the wide breakpoint to 80em the one-row bar is tight, longest in
+   French: the toggle shows the glyph alone (the code stays in its
+   accessible name) and the actions close up. */
+@media (min-width: 64em) and (max-width: 79.999em) {
+  .topbar .ap-lang-toggle { inline-size: 2.75rem; justify-content: center; padding-inline: 0; }
+  .topbar .ap-lang-current { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .topbar-actions, .topbar-actions:has(> .topbar-cta) { column-gap: .375rem; }
+}
+
 /* lang-switch:start
    The language selector every theme shares. Source:
    shared/lang-switch/lang-switch.css; `python3 scripts/lang_switch.py sync`

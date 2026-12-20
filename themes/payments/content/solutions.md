@@ -57,6 +57,11 @@ hero_cta_url: "/contact/"
 hero_cta_label: "Talk to our team"
 hero_cta2_url: "/tracking/"
 hero_cta2_label: "See tracking"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="section" id="cross-border" aria-labelledby="xb-heading">

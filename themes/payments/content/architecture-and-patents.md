@@ -54,6 +54,11 @@ footer_note: "Payments is a sample brand. Sample content under the MIT licence: 
 crumb: "Architecture"
 parent_url: "/security/"
 parent_label: "Security"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## Data flow

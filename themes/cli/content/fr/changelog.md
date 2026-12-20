@@ -167,6 +167,11 @@ issue_url: "https://example.com/source/issues/new"
 crumb_locale: "fr/"
 prev_href: "mcp-server/"
 prev_label: "Serveur MCP"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 Des notes de version d'exemple au format
 [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) : la plus récente

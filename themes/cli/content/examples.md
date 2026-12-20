@@ -104,6 +104,11 @@ prev_href: "getting-started/"
 prev_label: "Getting started"
 next_href: "benchmarks/"
 next_label: "Performance"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## Clone only one language
 

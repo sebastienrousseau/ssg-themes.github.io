@@ -82,6 +82,14 @@ class SharedSelector(unittest.TestCase):
             theme(root, "saas")
             self.assertEqual(self.check(root), [])
 
+    def test_french_edition_page_makes_a_theme_bilingual(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            site = Path(tmp) / "payments"
+            (site / "content").mkdir(parents=True)
+            self.assertFalse(lang_switch.is_bilingual(site))
+            (site / "content" / "fr.md").write_text("---\ntitle: Paiements\n---\n", encoding="utf-8")
+            self.assertTrue(lang_switch.is_bilingual(site))
+
     def test_inline_svg_drops_only_the_title(self) -> None:
         self.assertEqual(lang_switch.inline_svg(MASTERS["flags/gb.svg"]), SVGS["FLAG_GB"])
 
@@ -98,8 +106,8 @@ class SharedSelector(unittest.TestCase):
             edited = lang_switch.render(SOURCE.replace("English (UK)", "English"), SVGS)
             theme(root, "blog", partial=edited)
             self.assertEqual(self.check(root), [
-                "blog: _layouts/partials/lang-switch.html differs from "
-                "shared/lang-switch/lang-switch.html"])
+                ("blog: _layouts/partials/lang-switch.html differs from "
+                 "shared/lang-switch/lang-switch.html")])
 
     def test_drifted_css_block_fails(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -184,8 +192,8 @@ class InlinedSvgsOnCloudCdn(unittest.TestCase):
     def test_edited_inline_copy_fails(self) -> None:
         edited = lang_switch.render(SOURCE, dict(SVGS, FLAG_GB='<svg><circle r="10"/></svg>'))
         self.assertEqual(self.run_check(flags=True, pending=frozenset(), partial=edited), [
-            "blog: inlined flags/gb.svg does not match its CloudCDN master "
-            "(re-run scripts/lang_switch.py sync)"])
+            ("blog: inlined flags/gb.svg does not match its CloudCDN master "
+             "(re-run scripts/lang_switch.py sync)")])
 
     def test_glyph_is_never_pending(self) -> None:
         edited = lang_switch.render(SOURCE, dict(SVGS, GLYPH_LANGUAGE="<svg/>"))

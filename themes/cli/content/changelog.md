@@ -101,6 +101,11 @@ edit_url: "https://example.com/source/edit/main/docs/changelog.md"
 issue_url: "https://example.com/source/issues/new"
 prev_href: "mcp-server/"
 prev_label: "MCP server"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 Sample release notes in the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 format: newest first, with dates in ISO 8601.

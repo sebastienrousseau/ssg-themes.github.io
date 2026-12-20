@@ -95,6 +95,11 @@ form_action: "https://example.com/contact"
 nav_install_label: "Install v2.4.0"
 nav_install_href: "getting-started/#install"
 app_price_currency: "GBP"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 - **Bug reports:** give the exact command you ran, its exit code and the
   Git host involved.

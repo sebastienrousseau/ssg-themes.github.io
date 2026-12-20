@@ -169,6 +169,11 @@ prev_href: "documentation/"
 prev_label: "Référence des commandes"
 next_href: "changelog/"
 next_label: "Nouveautés"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 ## Le démarrer
 

@@ -72,24 +72,7 @@
   <p class="footer-credit">{{#if footer_origin}}{{footer_origin}} {{/if}}<a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
       </div>
       <div class="footer-utilities">
-        <details class="ap-lang">
-          <summary class="ap-lang-toggle" title="Language">
-            <span class="ap-lang-globe" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.64 16.75C2.51 13.06 3.44 8.35 6.83 5.76C10.21 3.16 14.99 3.47 18.01 6.49C21.03 9.51 21.34 14.29 18.74 17.67C16.15 21.06 11.44 21.99 7.75 19.86L4 21Z"/><path d="M12 4C8.2 8 8.2 17 12 21C15.8 17 15.8 8 12 4Z"/><path d="M3.5 12.5L20.5 12.5"/></svg></span>
-            <span class="ap-lang-current">EN</span>
-            <span class="visually-hidden">, change language</span>
-          </summary>
-          <div class="ap-lang-menu">
-            <div class="ap-lang-menu-grid">
-              <a class="ap-lang-item" href="/" hreflang="en" lang="en">English</a>
-              <a class="ap-lang-item" href="/fr/" hreflang="fr" lang="fr">Français</a>
-              <a class="ap-lang-item" href="/de/" hreflang="de" lang="de">Deutsch</a>
-              <a class="ap-lang-item" href="/nl/" hreflang="nl" lang="nl">Nederlands</a>
-              <a class="ap-lang-item" href="/es/" hreflang="es" lang="es">Español</a>
-              <a class="ap-lang-item" href="/it/" hreflang="it" lang="it">Italiano</a>
-              <a class="ap-lang-item" href="/languages/">More languages</a>
-            </div>
-          </div>
-        </details>
+        {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
         <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
           <span class="visually-hidden">Colour theme:</span>
           <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>

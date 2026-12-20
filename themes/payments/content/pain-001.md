@@ -54,6 +54,11 @@ footer_note: "Payments is a sample brand. Sample content under the MIT licence: 
 crumb: "pain.001"
 parent_url: "/standards/"
 parent_label: "Standards"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## The message in one paragraph

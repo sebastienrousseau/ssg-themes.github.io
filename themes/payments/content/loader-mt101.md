@@ -54,6 +54,11 @@ footer_note: "Payments is a sample brand. Sample content under the MIT licence: 
 crumb: "MT101 migration"
 parent_url: "/solutions/"
 parent_label: "Solutions"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## Why convert

@@ -2426,7 +2426,7 @@ main h3 { font-weight: 600; }
    focus ring (3px outline, 2px offset). */
 @media (min-width: 64em) {
   .topbar-actions:has(> .topbar-cta) {
-    grid-template-columns: auto auto auto;
+    grid-template-columns: auto auto auto auto;
     column-gap: 0.75rem;
   }
 }
@@ -2614,6 +2614,20 @@ main h3 { font-weight: 600; }
 /* Language selector colours, from this theme's own tokens. The rules
    are the shared block below (shared/lang-switch/lang-switch.css). */
 .ap-lang { --ap-lang-surface: var(--surface); --ap-lang-ink: var(--ink); --ap-lang-focus: var(--focus); }
+
+/* In the top bar the menu takes the bar's own ground and ink, so it reads
+   as part of the bar in both colour schemes. */
+.topbar .ap-lang { --ap-lang-surface: var(--topbar-bg); --ap-lang-ink: var(--topbar-fg); }
+
+/* From the wide breakpoint to 80em the one-row bar is tight, longest in
+   French: the toggle shows the glyph alone (the code stays in its
+   accessible name) and the actions close up. */
+@media (min-width: 64em) and (max-width: 79.999em) {
+  .topbar .ap-lang-toggle { inline-size: 2.75rem; justify-content: center; padding-inline: 0; }
+  .topbar .ap-lang-current { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .topbar-actions, .topbar-actions:has(> .topbar-cta) { column-gap: .375rem; }
+  .topbar-links { --topbar-gap: .75rem; }
+}
 
 /* lang-switch:start
    The language selector every theme shares. Source:

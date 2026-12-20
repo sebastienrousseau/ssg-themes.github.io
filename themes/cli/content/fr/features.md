@@ -160,6 +160,11 @@ label_report: "Signaler un problème sur cette page"
 label_pager: "Pages précédente et suivante"
 label_prev: "Précédent"
 label_next: "Suivant"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 <h2 id="organised-layout">Arborescence ordonnée</h2>
 

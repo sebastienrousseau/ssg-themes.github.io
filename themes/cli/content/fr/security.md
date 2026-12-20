@@ -170,6 +170,11 @@ prev_href: "architecture/"
 prev_label: "Fonctionnement"
 next_href: "documentation/"
 next_label: "Référence des commandes"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 ## Le travail non publié n'est jamais supprimé
 

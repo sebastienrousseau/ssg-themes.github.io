@@ -104,6 +104,11 @@ prev_href: "benchmarks/"
 prev_label: "Performance"
 next_href: "security/"
 next_label: "Security"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 1. **List.** Ask each Git host's API for the account's repositories.
 2. **Plan.** Compare each one with the local clone and its last known push.

@@ -203,6 +203,11 @@ req_6_value: "Free, with no account to create"
 faq_heading: "Questions? Answers."
 closing_heading: "Install CLI in one line."
 closing_lead: "Then run cli plan to see what it would do before it touches the disk."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ### What is this site?

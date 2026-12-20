@@ -57,6 +57,11 @@ hero_cta_url: "/pain-001/"
 hero_cta_label: "Start with pain.001"
 hero_cta2_url: "/iso20022-roadmap/"
 hero_cta2_label: "Migration roadmap"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="section" aria-labelledby="std-what">

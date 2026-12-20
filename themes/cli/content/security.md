@@ -104,6 +104,11 @@ prev_href: "architecture/"
 prev_label: "How it works"
 next_href: "documentation/"
 next_label: "Command reference"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## Unpublished work is never deleted
 

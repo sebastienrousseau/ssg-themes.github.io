@@ -128,9 +128,9 @@
       </nav>
 
       <div class="topbar-actions">
+        {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
         <!-- Search trigger slot: the generator puts its search button here. -->
         <span data-ssg-search></span>
-        {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
 
         <!-- Icon swapped by CSS on [data-theme]; no scripted relabelling. -->
         <button

@@ -55,6 +55,11 @@ crumb: "Browser sandbox"
 network_note: "You will see same-origin requests for this page's assets, the WebAssembly engine and the schema. None of them carries your data."
 sample_prefix: "/samples/sample-"
 package_name: "payments"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## What this demo shows, and what the full pipeline adds

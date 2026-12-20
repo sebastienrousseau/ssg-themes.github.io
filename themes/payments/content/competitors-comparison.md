@@ -55,6 +55,11 @@ headline: "Where the toolkit fits, and where it does not."
 crumb: "Compare options"
 parent_url: "/insights/"
 parent_label: "Insights"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## Three kinds of tool, three different jobs

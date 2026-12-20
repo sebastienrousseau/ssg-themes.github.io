@@ -53,6 +53,11 @@ form_origin: "https://example.com"
 footer_note: "Payments is a sample brand. Sample content under the MIT licence: replace it with your own."
 ribbon_html: "Sample notice: set <code>ribbon_html</code> in front matter to announce a scheme date or a release. <a href=\"/2026-iso20022-migration-trends/\">Read the 2026 briefing</a>"
 ribbon_expires: "2099-12-31"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="hero" aria-labelledby="hero-heading">

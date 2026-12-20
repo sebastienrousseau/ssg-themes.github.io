@@ -168,6 +168,11 @@ issue_url: "https://example.com/source/issues/new"
 crumb_locale: "fr/"
 next_href: "examples/"
 next_label: "Exemples"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 <h2 id="requirements">Prérequis</h2>
 
