@@ -5,8 +5,8 @@ cd "$(git rev-parse --show-toplevel)"
 # Crawls the built site the way CI does and fails on a broken link.
 #
 # This existed only in CI, which is how two 404s reached the live site: every
-# lucid page carrying a code block linked to a /highlight.css that was never
-# published. It went unseen because the showcase index did not list lucid, so
+# docs page carrying a code block linked to a /highlight.css that was never
+# published. It went unseen because the showcase index did not list docs, so
 # the crawler — which starts at / and follows links — never reached those
 # pages at all. Running it locally closes that gap.
 

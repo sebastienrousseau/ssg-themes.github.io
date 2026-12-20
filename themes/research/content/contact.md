@@ -1,0 +1,62 @@
+---
+name: "Atlas"
+short_name: "AT"
+title: "Corrections and enquiries | Atlas"
+description: "Send the Atlas editorial desk a correction or an enquiry through a plain HTML form that needs no JavaScript and loads no third-party script."
+keywords: "atlas contact, corrections"
+author: "SSG Theme Suite"
+date: "2026-08-11"
+news_publication_date: "2026-08-11"
+layout: "contact"
+language: "en-GB"
+lang_code: "EN"
+lang_change: "Change language"
+base_path: "/research/"
+en_current: ' aria-current="true"'
+fr_current: ''
+schema: "page"
+changefreq: "yearly"
+copyright_year: "2026"
+label_made_with: "Made with SSG"
+form_origin: "https://example.com"
+nav_contact: "true"
+form_action: "https://example.com/your-form-endpoint"
+eyebrow: "Contact"
+headline: "Corrections and enquiries"
+lead: "Corrections are welcome and are acted on. Tell us what is wrong and where."
+translation_key: "contact"
+slug_articles: "articles/"
+slug_papers: "papers/"
+slug_about: "about/"
+slug_contact: "contact/"
+label_skip: "Skip to main content"
+label_home: "Home"
+label_langs: "Language"
+label_articles: "Articles"
+label_papers: "Papers"
+label_about: "About"
+label_contact: "Contact"
+footer_writing: "Writing"
+footer_hub: "Hub"
+footer_feeds: "Feeds"
+footer_built: "Built with"
+footer_sitemap: "Sitemap"
+footer_licence: "Released under the MIT licence."
+footer_colophon: "Built with Static Site Generator (SSG). WCAG 2.2 AA verified in CI."
+form_name: "Your name"
+form_email: "Email address"
+form_email_hint: "Used only to reply to this enquiry."
+form_message: "Message"
+form_submit: "Send enquiry"
+label_theme: "Theme"
+label_theme_system: "System"
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+---
+
+Set `form_action` in `content/contact.md` to your own endpoint before
+deploying. The form ships no JavaScript, so it degrades to a plain browser
+submission.
+
+Nothing you type is stored by the theme, and no third-party script runs on
+this page.

@@ -30,7 +30,7 @@ REPO_ROOT = Path(__file__).resolve().parents[1]
 PILL_CSS = (
     # The pill sits in the document flow after the theme's page, not fixed
     # to a corner: a fixed pill covered a theme's own sticky and fixed
-    # content (remit's section menu at 1024x768), and a theme cannot know
+    # content (payments's section menu at 1024x768), and a theme cannot know
     # where the gallery puts it. In flow it covers nothing and nothing
     # covers it, and it is the last stop of the keyboard order. It needs
     # no elevation shadow, and every byte counts on each archetype page's
@@ -39,7 +39,7 @@ PILL_CSS = (
     ".ssg-return-pill{display:inline-flex;align-items:center;"
     "min-height:2.75rem;padding:.5rem 1rem;"
     # Fixed colours, not the theme's tokens: `--bg` and `--ink` mean
-    # different things from theme to theme (voxt's dark scheme left the
+    # different things from theme to theme (ide's dark scheme left the
     # label at 1.05:1). Near-black with white text is 18:1, the white border
     # keeps it visible on a dark page, and the focus ring is two-tone so it
     # shows on any background.
