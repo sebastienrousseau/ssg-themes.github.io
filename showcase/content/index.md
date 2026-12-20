@@ -461,8 +461,8 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Opensource</h3>
-          <p class="tile-subhead">Theme for a developer tool launch: a terracotta accent, a product home page, documentation pages and a contact form behind a sticky top bar.</p>
-          <p class="tile-callout">4 layouts · Build validation CLI website</p>
+          <p class="tile-subhead">Theme for an open-source project: a download hero with the app on screen, features in alternating bands, editions compared, downloads, release, contributors and sponsors.</p>
+          <p class="tile-callout">4 layouts · Open-source desktop and CLI project website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="opensource/" aria-label="View demo: Opensource">View demo</a>

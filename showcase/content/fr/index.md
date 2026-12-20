@@ -461,8 +461,8 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Opensource</h3>
-          <p class="tile-subhead">Thème de lancement pour un outil de développement : accent terre cuite, page produit, pages de documentation et formulaire de contact sous une barre fixe.</p>
-          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+          <p class="tile-subhead">Thème pour un projet open source : accueil centré sur le téléchargement avec l’application à l’écran, fonctionnalités en bandes alternées, éditions comparées, téléchargements, version, contributeurs et mécènes.</p>
+          <p class="tile-callout">4 gabarits · Site d’un projet open source, bureau et ligne de commande</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="../opensource/" aria-label="Voir la démo (en anglais) : Opensource" hreflang="en">Voir la démo</a>
