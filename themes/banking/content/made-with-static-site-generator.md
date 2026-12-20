@@ -46,32 +46,35 @@ reviewed_on_label: "20 December 2026"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-subtitle: "The tools behind these pages, and what each one is responsible for."
+subtitle: "Banking is plain HTML, built ahead of time by Static Site Generator, with Skeletonic as its base stylesheet. Here is what each tool does."
+heading: "The tools behind Banking"
 lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
+## Static Site Generator builds every page
 
-# The tools behind Banking
+Every Banking page is plain HTML, from the product home to the payment-file
+checker. [Static Site Generator](https://static-site-generator.com/) writes
+each one once, at build time.
 
-## Pages compiled ahead of time
+It reads the Markdown and front matter and applies the Banking templates.
+It then writes the English and French pages side by side, with links
+between them. The generator is open source, and its code lives in the
+[Static Site Generator repository on GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-Every Banking page, from the product home to the payment-file checker, is
-plain HTML written once at build time by
-[Static Site Generator](https://static-site-generator.com/). It reads Markdown and front matter, applies
-the Banking theme's templates, and writes the English and French editions
-side by side with their language links. The generator is open source; its
-code lives in the [Static Site Generator repository on GitHub](https://github.com/sebastienrousseau/static-site-generator).
-
-## Layout and colour from Skeletonic
+## Skeletonic sets the layout and colour
 
 The mega menu, the language menu, the long reference column and the
-in-browser tool share one base stylesheet: [Skeletonic](https://skeletonic.com/). The theme's
-own rules sit on top of it for the Banking palette, and its light and dark
-colour pairs are checked against WCAG AAA contrast in the gallery's build.
+in-browser tool share one base stylesheet:
+[Skeletonic](https://skeletonic.com/). The theme adds its own rules for the
+Banking palette.
 
-## Nothing sent elsewhere
+The gallery build checks each light and dark colour pair against WCAG AAA
+contrast.
+
+## Nothing loads from another host
 
 No analytics, fonts or scripts load from another host. The try-it page
 checks a sample file inside your browser and uploads nothing.

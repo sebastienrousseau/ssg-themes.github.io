@@ -1,6 +1,6 @@
 ---
 title: "How these docs are built with Static Site Generator"
-description: "How the AI docs sample is built: Static Site Generator writes its guides and offline search index, Skeletonic lays down the base styles."
+description: "How we build the AI docs sample. Static Site Generator writes the guides and the offline search index. Skeletonic sets the base styles."
 keywords: "AI, static site generator, Skeletonic, how the docs are built"
 author: "SSG Theme Suite"
 date: "2026-12-20"
@@ -94,29 +94,29 @@ t_install: "Install the docs app"
 t_built_with: "Built with"
 # End of theme chrome.
 ---
-## Answers served as files
+## Guides and search ship as plain files
 
-AI's guides, from getting started to the configuration reference
-and the FAQ, are Markdown files. [Static Site
-Generator](https://static-site-generator.com/) compiles them with the
-Assistant theme's templates into static HTML, in English and in French,
-and a script shipped with the theme writes the JSON index that the search box
-reads. Searching therefore happens in your browser, against files
-published with the pages; only the optional assistant endpoint, when a
-site configures one, sends a question anywhere.
+AI's guides are Markdown files, from getting started to the FAQ.
+[Static Site Generator](https://static-site-generator.com/) turns them
+into static HTML with the Assistant theme's templates, in English and
+French.
+
+A script that ships with the theme writes the JSON index behind the search
+box. So search runs in your browser, on files published with the pages.
+Only the optional assistant sends a question anywhere, and only when a
+site sets one up.
 
 The generator's code is open in the [Static Site Generator repository
 on GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-## A shared base for the layout
+## Skeletonic sets the base layout
 
-[Skeletonic](https://skeletonic.com/) is the stylesheet underneath: its
-type scale, spacing and colour tokens set the rhythm of every page. The
-theme styles the sidebar, the search dialog and the code blocks on
-top of it.
+[Skeletonic](https://skeletonic.com/) is the stylesheet underneath. Its
+type scale, spacing and colours set the rhythm of every page. The theme
+styles the sidebar, the search dialog and the code blocks on top.
 
-## Sample content
+## Sample content only
 
-AI is a fictional product name used to demonstrate the Assistant
-theme. The [SSG themes gallery](https://themes.static-site-generator.com/)
-lists the other themes built the same way.
+AI is a made-up product name that shows off the Assistant theme. The
+[SSG themes gallery](https://themes.static-site-generator.com/) lists the
+other themes built the same way.

@@ -58,29 +58,33 @@ foot_wordlist: "Liste de mots de l’EFF (CC BY 3.0 US)"
 translation_key: "about"
 eyebrow: "À propos de Generator"
 headline: "Tirer équitablement, compter honnêtement."
-lead: "Generator est un générateur d’exemple fictif, pour qui veut savoir comment un secret a été créé avant de s’y fier."
+lead: "Generator crée des phrases de passe et des mots de passe dans votre navigateur, et montre comment il s’y prend. C’est un outil d’exemple pour qui vérifie avant de faire confiance."
 lang_change: "Changer de langue"
 label_langs: "Langue"
 en_current: ''
 fr_current: ' aria-current="true"'
 ---
-
-Generator produit deux choses : des phrases de passe faites de mots tirés
+Vous obtenez deux types de résultat : des phrases de passe faites de mots tirés
 au hasard et des mots de passe aléatoires. Tout se passe dans la page, sans
 compte ni serveur.
 
-## Comment chaque tirage est fait
+## Comment Generator tire chaque mot
 
-Chaque mot ou caractère provient de `window.crypto.getRandomValues`. Un nombre
-qui favoriserait une partie de la liste est écarté puis tiré de nouveau : chacun
-des 7 776 mots, et chaque caractère du jeu choisi, a exactement la même chance.
+Chaque mot ou caractère provient de `window.crypto.getRandomValues`.
+Certains nombres favoriseraient une partie de la liste. Generator les
+écarte et tire de nouveau.
 
-## Comment la robustesse est comptée
+Chacun des 7 776 mots a donc exactement la même chance. Il en va de même
+pour chaque caractère des jeux que vous cochez.
+
+## La robustesse, comptée en bits
 
 Pour un tirage équitable, la robustesse en bits vaut le nombre de tirages
-multiplié par le log₂ du nombre de choix : 12,9 bits par mot, et de 3,3 à
-6,5 bits par caractère selon les jeux cochés. Ce chiffre décrit la méthode : il
-n’est plus exact dès qu’un résultat est retouché à la main.
+multiplié par le log₂ du nombre de choix. Cela donne 12,9 bits par mot. Un
+caractère apporte de 3,3 à 6,5 bits, selon les jeux cochés.
+
+Ce chiffre décrit la méthode. Dès que vous retouchez un résultat à la main,
+il n’est plus exact.
 
 ## Ce que Generator laisse de côté
 
@@ -88,8 +92,8 @@ Il ne conserve, ne synchronise et ne remplit aucun mot de passe, et il ne dériv
 ni n’étire de clés. Rangez le résultat dans le gestionnaire de mots de passe que
 vous utilisez déjà.
 
-## La liste de mots
+## La liste de mots de l’EFF
 
-Les phrases de passe utilisent la grande liste de mots de l’EFF, publiée par
-l’Electronic Frontier Foundation sous licence CC BY 3.0 US. Les mots sont en
-anglais.
+Les phrases de passe utilisent la grande liste de mots de l’EFF.
+L’Electronic Frontier Foundation la publie sous licence CC BY 3.0 US. Les
+mots sont en anglais.

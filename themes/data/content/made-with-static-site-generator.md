@@ -5,7 +5,7 @@ keywords: "static site generator, Skeletonic, record validator website"
 layout: "page"
 eyebrow: "Colophon"
 headline: "How the Data pages are made"
-lead: "The pages that explain Data are built the way Data checks records: ahead of time, on your side."
+lead: "Static Site Generator builds these pages ahead of time, the same way Data checks records: before anything leaves your side."
 author: "SSG Theme Suite"
 date: "2026-12-20"
 language: "en-GB"
@@ -111,28 +111,28 @@ copyright_holder: "Example Co"
 legal_note: "Sample content under the MIT licence. <a href=\"/legal/\">Legal and privacy</a>."
 nav_legal: "true"
 ---
+## Pages built ahead of time
 
-## Compiled, then shipped
+The documentation, the FAQ, the rule-change notice and the playground page
+are all Markdown with front matter.
+[Static Site Generator](https://static-site-generator.com/) turns them into
+static HTML with the Data theme's layouts.
 
-The documentation, the FAQ, the rule-change notice and the playground
-page are all Markdown with front matter.
-[Static Site Generator](https://static-site-generator.com/) renders them
-through the Data theme's layouts into static HTML, plus the RSS and Atom
-feeds and the sitemap listed in the footer. What you download is the
-finished page; the record checks themselves run in your browser tab.
+It also writes the RSS and Atom feeds and the sitemap listed in the footer.
+You download the finished page. The record checks run in your browser tab.
 
-Static Site Generator is open source, with its code published in the
+Static Site Generator is open source. Its code lives in the
 [static-site-generator GitHub
 repository](https://github.com/sebastienrousseau/static-site-generator).
 
-## Styling
+## Skeletonic for the styling
 
 [Skeletonic](https://skeletonic.com/) gives every page the same
-foundations: typographic scale, spacing and colour tokens. The Data
-theme adds the panels, the workspace and the findings tables on top.
+foundations: type scale, spacing and colour tokens. The Data theme adds
+the panels, the workspace and the findings tables on top.
 
 ## A fictional product
 
-Data and Example Co are sample names for the Data theme. More themes
-built with the same generator are in the
+Data and Example Co are sample names for the Data theme. You can find more
+themes built with the same generator in the
 [SSG themes gallery](https://themes.static-site-generator.com/).

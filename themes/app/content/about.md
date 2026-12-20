@@ -9,7 +9,7 @@ translation_key: "about"
 breadcrumb_name: "About"
 eyebrow: "About"
 headline: "Made by people who measure for a living."
-lead: "App started as a tool its makers built for their own design reviews, and grew into an app for anyone who checks a screen for a living."
+lead: "App is made by a small, independent team and paid for by one licence. It began as a tool for our own design reviews."
 author: "SSG Theme Suite"
 language: "en-GB"
 schema: "page"
@@ -61,15 +61,17 @@ footer_desc: "A screen ruler for Mac and Windows: sizes, spacing and contrast, m
 footer_note: "App is a fictional app shown by the App theme. Its prices, versions, downloads and policies are sample content."
 ---
 
-## Why it exists
+## Why App exists
 
-Design reviews kept stalling on the same question: is that gap 16 pixels or 20? App answers it where the pixels are, in whichever app is showing them, and puts the answer in a form a ticket can quote.
+Our design reviews kept stalling on one question: is that gap 16 pixels or 20? App answers it where the pixels are, in whatever app shows them. It gives the answer in a form a ticket can quote.
 
-## How it is paid for
+It soon grew into an app for anyone who checks screens for a living.
 
-By the licence, and nothing else. There are no investors to repay, no advertising and no data to sell, which is why the app has no account and no analytics.
+## How App is paid for
 
-## Who makes it
+By the licence, and nothing else. We have no investors to repay, no ads and no data to sell. That is why the app has no account and no analytics.
+
+## Who makes App
 
 A small team that answers its own support email. [Write to us](/app/contact/) about a bug, a licence or an idea.
 

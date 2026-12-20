@@ -46,36 +46,37 @@ reviewed_on_label: "8 December 2026"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Overview"
-subtitle: "One paragraph on what the product does and for whom. Replace it with your own."
+subtitle: "Banking checks payment files in your browser before you send them. It tests each record against the scheme’s published rules and writes a clean message."
+heading: "Payment files, checked before they leave"
 lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
+## What Banking checks
 
-# Payment files, checked before they leave
-## What it does
+Banking reads a payment file and checks every record against the scheme’s
+published rules. It then writes a message that meets them. Your file never
+leaves your computer.
 
-Banking reads payment files, checks every record against the scheme's
-published rules and writes a compliant message. Nothing is uploaded.
+## Who uses Banking
 
-## Who it is for
-
-Treasury and payments teams who prepare files, and the developers who
-integrate the checks into their own systems.
+Treasury and payments teams use it to prepare files. Developers build the
+same checks into their own systems.
 
 ```sh
 yourtool check payments.csv --scheme example
 ```
 
-## How it is maintained
+## How the rules stay current
 
-Rules are versioned and dated, so a result can be reproduced months later.
-Sources are listed on each rule page.
+Each rule carries a version and a date, so you can repeat a result months
+later. Each rule page lists its sources.
 
 ## Privacy
 
-Files are read by your browser and never uploaded. The site sets no cookies.
+Your browser reads the files, and we never upload them. The site sets no
+cookies.
 
 ## Contact
 
@@ -83,4 +84,4 @@ Write to the team at example.com. Replace this section with your own details.
 
 ## Terms
 
-The sample content of this theme is released under the MIT licence.
+We release the sample content of this theme under the MIT licence.

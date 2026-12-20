@@ -46,7 +46,8 @@ reviewed_on_label: "20 décembre 2026"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-subtitle: "Les outils derrière ces pages, et le rôle de chacun."
+subtitle: "Banking est du HTML simple, préparé à l’avance par Static Site Generator, sur la feuille de style Skeletonic. Voici le rôle de chaque outil."
+heading: "Les outils derrière Banking"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 lang_change: "Changer de langue"
@@ -54,28 +55,28 @@ label_langs: "Langue"
 en_current: ''
 fr_current: ' aria-current="true"'
 ---
+## Static Site Generator construit chaque page
 
-# Les outils derrière Banking
+Chaque page de Banking est du HTML simple, de l’accueil au vérificateur de
+fichiers de paiement. [Static Site Generator](https://static-site-generator.com/)
+l’écrit une seule fois, au moment de la construction.
 
-## Des pages compilées à l’avance
-
-Chaque page de Banking, de l’accueil du produit au vérificateur de fichiers
-de paiement, est du HTML simple écrit une seule fois au moment de la
-construction par [Static Site Generator](https://static-site-generator.com/). Il lit le Markdown et
-l’en-tête de chaque page, applique les gabarits du thème Banking et produit
-côte à côte les éditions anglaise et française, reliées entre elles. Le code
-du générateur est libre : il se trouve dans le
+Il lit le Markdown et l’en-tête de chaque page, puis applique les gabarits
+du thème. Il produit côte à côte les pages en anglais et en français,
+reliées entre elles. Le code du générateur est libre, dans le
 [dépôt GitHub de Static Site Generator](https://github.com/sebastienrousseau/static-site-generator).
 
-## Mise en page et couleurs signées Skeletonic
+## Skeletonic pour la mise en page et les couleurs
 
-Le méga-menu, le menu des langues, la longue colonne de référence et l’outil
-dans le navigateur partagent une même feuille de style de base :
-[Skeletonic](https://skeletonic.com/). Les règles propres au thème s’y ajoutent pour la palette
-Banking, et ses couples de couleurs clairs et sombres sont contrôlés au
-niveau de contraste WCAG AAA lors de la construction de la galerie.
+Le méga-menu, le menu des langues, la colonne de référence et l’outil du
+navigateur partagent une même feuille de style :
+[Skeletonic](https://skeletonic.com/). Le thème y ajoute ses propres règles
+pour la palette Banking.
 
-## Rien n’est envoyé ailleurs
+La construction de la galerie contrôle chaque couple de couleurs, clair et
+sombre, au niveau de contraste WCAG AAA.
+
+## Rien ne vient d’un autre domaine
 
 Aucune mesure d’audience, police ou script ne vient d’un autre domaine. La
 page « Essayer en direct » vérifie un fichier d’exemple dans votre navigateur

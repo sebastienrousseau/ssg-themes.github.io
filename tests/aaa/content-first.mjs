@@ -48,10 +48,9 @@ import { HERMETIC } from '../hermetic.mjs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8732';
 export const CONTENT_PENDING = new Set([
-  '(gallery)', 'accounting', 'advisor', 'ai', 'app', 'audio', 'banking',
-  'blog', 'cli', 'club', 'consulting', 'dashboard', 'data', 'docs', 'ecommerce',
-  'font', 'generator', 'investment', 'opensource', 'payments', 'planner',
-  'research', 'saas', 'science', 'security',
+  '(gallery)', 'accounting', 'advisor', 'audio', 'blog', 'cli', 'club',
+  'consulting', 'docs', 'ecommerce', 'investment', 'opensource', 'payments', 'planner',
+  'research', 'science', 'security',
 ]);
 const VIEWPORTS = [
   { name: '390', width: 390, height: 844, fold: true },

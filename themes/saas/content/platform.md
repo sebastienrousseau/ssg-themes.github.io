@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_platform: "true"
 eyebrow: "Platform"
 headline: "One record type, four ways to look at it"
-lead: "Sample content demonstrating the prose and card components at a longer length than the home page uses."
+lead: "The platform has four parts: plan, build, review and report. This sample tour shows what each one does, in the order a team uses them."
 label_theme: "Theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -51,27 +51,27 @@ ui_pricing: "Pricing"
 ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
 label_langs: "Language"
 ---
+## Plan work in weekly pieces
 
-## Plan
+You break each goal down until every piece fits in a week. You declare a
+dependency once, and the platform draws it everywhere it matters. When a
+date slips, it shows up on the plan it affects. Nobody finds out from their
+inbox two weeks later.
 
-Work is broken down until a unit fits inside a week. Dependencies are
-declared once and drawn everywhere they matter, so a date that slips shows
-up on the plan it affects rather than in somebody's inbox a fortnight later.
+## Build with views over the same records
 
-## Build
+Boards, lists and a calendar all show the same records. Changing the view
+never changes the data. Two teams can read one backlog in the way each
+prefers, with no argument about tools.
 
-Boards, lists and a calendar are views over the same records. Changing the
-view never changes the data, which is what lets two teams look at one
-backlog through the lens each prefers without arguing about the tool.
+## Review against a fixed revision
 
-## Review
+Each comment closes against a revision, so none float free. An approval
+records who approved what, not just that someone did. That detail matters
+the first time someone questions a decision six months on.
 
-Comments resolve against a revision rather than floating free. An approval
-records who approved what, not merely that somebody did; the distinction
-matters the first time a decision is questioned six months on.
-
-## Report
+## Report straight from the work
 
 Dashboards read the records the work already lives in. There is no export
-step, so a number on a dashboard is never a fortnight behind the thing it
-claims to describe.
+step. A number on a dashboard is never two weeks behind the thing it
+describes.

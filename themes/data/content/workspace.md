@@ -155,7 +155,7 @@ copyright_holder: "Example Co"
 legal_note: "Sample content under the MIT licence. <a href=\"/legal/\">Legal and privacy</a>."
 nav_workspace: "true"
 ws_status: "The app starts as soon as the page has loaded."
-ws_sources_note: "The rules are built into this page. Your input is read in this tab and never uploaded."
+ws_sources_note: "The rules live in this page. Only this tab reads what you type, and nothing leaves it."
 ws_input_label: "A record, a record type, or a reference number"
 ws_placeholder: "Paste a JSON record, or type order.v2, or a reference number."
 ws_ex1_value: "order.v2"
@@ -164,7 +164,7 @@ ws_ex2_value: "&#123;&quot;type&quot;: &quot;order.v2&quot;, &quot;id&quot;: &qu
 ws_ex2_label: "Check a record"
 ws_ex3_value: "7992 7398 713"
 ws_ex3_label: "Check a reference number"
-ws_answer_note: "Answers appear here. Every finding names the rule it came from and the path in the record, so it can be checked rather than taken on trust."
+ws_answer_note: "Answers appear here. Each finding names its rule and its path in the record, so you can check it for yourself."
 about_heading: "About the workspace"
 app_script_1: "/app/workspace-demo.js"
 ---
@@ -172,7 +172,7 @@ app_script_1: "/app/workspace-demo.js"
 ## What you can paste
 
 - A **JSON record** with a `type` field, such as an order. The workspace checks
-  that the type is known and that every field the type requires is present.
+  that it knows the type and that the record has every field the type needs.
 - A **record type** such as `order.v2`. The workspace lists its fields.
 - A **reference number**. The workspace checks its Luhn check digit, which
   catches most single-digit typing mistakes.

@@ -150,7 +150,7 @@
 :root {
   --fs-xs: 0.8125rem;
   --fs-sm: 0.875rem;
-  --fs-md: 0.9375rem;
+  --fs-md: 1rem;
   --fs-lg: 1.0625rem;
   --fs-xl: clamp(1.625rem, 1.4rem + 0.8vw, 2rem);
   --fs-kpi: clamp(1.5rem, 1.3rem + 0.7vw, 1.875rem);
@@ -339,8 +339,8 @@ kbd { display: inline-grid; place-items: center; min-width: 1.5rem; margin: 0; p
 /* Panels */
 .cc-panel { display: grid; align-content: start; gap: 0.9rem; min-width: 0; padding: 1.1rem 1.25rem 1.25rem; border: 1px solid var(--line-soft); border-radius: var(--radius-xl); background: var(--surface); box-shadow: var(--shadow); }
 .cc-panel-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; }
-.cc-panel-head h2 { flex: 0 0 auto; font-size: var(--fs-md); }
-.cc-panel-head p { flex: 1 1 14rem; max-width: none; color: var(--ink-soft); font-size: var(--fs-xs); }
+.cc-panel-head h2 { flex: 0 0 auto; font-size: var(--fs-lg); }
+.cc-panel-head p { flex: 1 1 14rem; max-width: none; color: var(--ink-soft); font-size: var(--fs-md); }
 /* FAQ panel under the page text: the shared question list on the panel surface. */
 .cc-faq { padding: 1.618rem; }
 .cc-head-link { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: var(--fs-sm); font-weight: 600; text-decoration: none; }
@@ -355,7 +355,7 @@ kbd { display: inline-grid; place-items: center; min-width: 1.5rem; margin: 0; p
 .cc-alert-icon { display: grid; place-items: center; flex: 0 0 auto; width: 2.25rem; height: 2.25rem; border-radius: var(--radius-md); background: var(--sev-soft); color: var(--sev-ink); }
 .cc-alert-body { display: grid; gap: 0.25rem; flex: 1 1 22rem; min-width: 0; }
 .cc-alert h2 { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 0.6rem; font-size: var(--fs-md); }
-.cc-alert p { color: var(--ink-soft); font-size: var(--fs-sm); }
+.cc-alert p { color: var(--ink-soft); font-size: var(--fs-md); }
 .cc-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
 
 /* Buttons: style, not size, tells the primary action apart. */
@@ -406,7 +406,7 @@ kbd { display: inline-grid; place-items: center; min-width: 1.5rem; margin: 0; p
 .cc-barlist-track { fill: var(--surface-soft); }
 .cc-barlist-fill { fill: var(--accent); }
 .cc-feed { display: grid; padding: 0; list-style: none; }
-.cc-feed li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; gap: 0.75rem; padding-block: 0.6rem; border-block-end: 1px solid var(--line-soft); font-size: var(--fs-sm); }
+.cc-feed li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: baseline; gap: 0.75rem; padding-block: 0.6rem; border-block-end: 1px solid var(--line-soft); font-size: var(--fs-md); }
 .cc-feed li:last-child { border-block-end: 0; }
 .cc-feed time { color: var(--ink-soft); font-size: var(--fs-xs); font-variant-numeric: tabular-nums; white-space: nowrap; }
 
@@ -486,7 +486,7 @@ th.cc-num .cc-sort { flex-direction: row-reverse; }
 .cc-result { margin-inline-start: auto; color: var(--ink-soft); font-size: var(--fs-xs); font-variant-numeric: tabular-nums; }
 
 /* Panel states: loading, empty and error share one frame. */
-.cc-state { display: grid; justify-items: center; align-content: center; gap: 0.4rem; min-height: 11rem; padding: 1.5rem; border: 1px dashed var(--line); border-radius: var(--radius-lg); background: var(--surface); text-align: center; font-size: var(--fs-sm); }
+.cc-state { display: grid; justify-items: center; align-content: center; gap: 0.4rem; min-height: 11rem; padding: 1.5rem; border: 1px dashed var(--line); border-radius: var(--radius-lg); background: var(--surface); text-align: center; font-size: var(--fs-md); }
 .cc-state > svg { width: 2.5rem; height: 2.5rem; padding: 0.55rem; border-radius: 50%; background: var(--surface-soft); color: var(--ink-soft); }
 .cc-state p { color: var(--ink-soft); }
 .cc-state .cc-state-title { color: var(--ink); font-weight: 650; }

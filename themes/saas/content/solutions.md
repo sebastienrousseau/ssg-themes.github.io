@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_solutions: "true"
 eyebrow: "Solutions"
 headline: "Start from how your team already works"
-lead: "Sample content showing how a solutions page reads when each entry is a paragraph rather than a slogan."
+lead: "Each team uses the platform in its own way. This sample page shows what product, marketing, operations and engineering teams get from it."
 label_theme: "Theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -51,24 +51,23 @@ ui_pricing: "Pricing"
 ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
 label_langs: "Language"
 ---
+## Product teams: roadmaps tied to tickets
 
-## Product teams
+Your roadmap holds up when a ship date moves, because the roadmap and the
+tickets are the same records. Move a date, and the work linked to it moves
+too.
 
-A roadmap that survives contact with a shipping date, because the roadmap
-and the tickets are the same records. Moving a date moves the thing the date
-was attached to.
+## Marketing teams: one campaign calendar
 
-## Marketing teams
+Assets sit on the dates they belong to. Ask "what goes out on Thursday?"
+and you get one answer, not three.
 
-A campaign calendar with the assets attached to the dates, so the question
-"what is going out on Thursday" has one answer rather than three.
+## Operations teams: recurring work on autopilot
 
-## Operations teams
+Recurring work runs without anyone having to remember it. You also keep a
+record of the last forty runs.
 
-Recurring work that does not depend on anyone remembering it, and a record
-of what happened the last forty times it ran.
+## Engineering teams: incident trails for free
 
-## Engineering teams
-
-Incidents that leave a written trail without anyone writing a report. The
-timeline is assembled from the record, not from memory.
+Incidents leave a written trail, and nobody has to write a report. The
+platform builds the timeline from the record, not from memory.

@@ -513,7 +513,7 @@ h1, h2, h3, h4, p, li, dd, dt, figcaption { overflow-wrap: break-word; }
 .terminal-dots { display: inline-flex; gap: 0.35rem; }
 .terminal-dots span { width: 10px; height: 10px; border-radius: 50%; background: var(--code-mute); }
 .terminal pre { margin: 0; padding: 1.25rem 1.4rem; overflow-x: auto; font-family: var(--type-mono); font-size: 0.9rem; line-height: 1.7; white-space: pre; }
-.terminal-caption { font-size: 0.9rem; color: var(--ink-muted); margin-top: 1rem; }
+.terminal-caption { font-size: 1rem; color: var(--ink-muted); margin-top: 1rem; }
 .proof { background: var(--surface-soft); border-bottom: 1px solid var(--rule); }
 .proof-rail { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.25rem; padding-block: 2.5rem; }
 .kpi {

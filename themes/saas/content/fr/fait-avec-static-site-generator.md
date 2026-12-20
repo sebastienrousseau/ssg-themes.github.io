@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_platform: "true"
 eyebrow: "Pile technique"
 headline: "La pile derrière ce site"
-lead: "Le produit SaaS compte beaucoup de pièces mobiles. Son site, très peu."
+lead: "Ce site est en HTML simple, préparé à l’avance par Static Site Generator. Le produit SaaS compte beaucoup de rouages ; son site, très peu."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -53,28 +53,29 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 label_langs: "Langue"
 ---
+## Une seule construction pour toutes les pages
 
-## Une construction, toutes les pages
+[Static Site Generator](https://static-site-generator.com/) prépare chaque
+page à l’avance, en HTML simple, en anglais et en français. Cela couvre
+l’accueil, la visite, les solutions et la grille des tarifs.
 
-L’accueil, la visite de la plateforme, les pages de solutions et la grille
-tarifaire sont compilés à l’avance par [Static Site Generator](https://static-site-generator.com/) en HTML
-simple, en anglais et en français. Modifier un tarif revient à éditer le
-contenu et à reconstruire, sans déployer de code serveur. Le projet est
-libre, et son code se trouve dans le
+Changer un prix, c’est modifier le contenu puis reconstruire. Aucun code
+serveur ne part en ligne. Le projet est libre, et son code se trouve dans le
 [dépôt static-site-generator sur GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-## Composants
+## Des composants issus de Skeletonic
 
-Boutons, cartes, visite à onglets et grille tarifaire partent de
-[Skeletonic](https://skeletonic.com/) ; le thème SaaS y superpose les couleurs de SaaS. La
-page des tarifs ajoute un seul petit îlot, la commande qui passe la grille
-en facturation annuelle ; la grille fonctionne sans lui.
+Boutons, cartes, visite à onglets et grille des tarifs partent de
+[Skeletonic](https://skeletonic.com/). Le thème SaaS y ajoute ses couleurs.
 
-## Vérifié, pas proclamé
+La page des tarifs ajoute un seul petit îlot : le bouton de facturation
+annuelle. La grille marche très bien sans lui.
 
-La construction de la galerie tient les couples de couleurs du thème au
-niveau de contraste WCAG AAA et échoue à la moindre requête vers un domaine tiers :
-ces pages n’embarquent donc aucun traceur.
+## Les contrôles de la construction
+
+La construction de la galerie vérifie le contraste des couleurs du thème
+au niveau WCAG AAA. Elle échoue aussi dès qu’une page appelle un domaine
+tiers. Ces pages n’embarquent donc aucun traceur.
 
 SaaS est une marque d’exemple. Retrouvez des modèles voisins dans la
 [galerie de thèmes Static Site Generator](https://themes.static-site-generator.com/).

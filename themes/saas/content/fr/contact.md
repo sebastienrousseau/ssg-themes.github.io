@@ -60,7 +60,7 @@ label_made_with: "Fait avec Static Site Generator"
 label_langs: "Langue"
 ---
 
-## Trois informations utiles
+## Que mettre dans votre message
 
 1. **La taille et l'organisation de l'équipe.** Une équipe de huit ne
    travaille pas comme quatre escouades qui partagent un même carnet.
@@ -72,11 +72,12 @@ label_langs: "Langue"
 SaaS est un produit fictif : ce formulaire ne parvient à personne tant
 que vous ne l'avez pas relié.
 
-## Diriger le formulaire vers votre boîte
+## Réglage du formulaire : recevoir les messages
 
-Le formulaire est du HTML simple, sans script, et il est envoyé à
-l'adresse que désigne `form_action` dans les métadonnées de cette page,
-une adresse `example.com` par défaut. La politique de sécurité du contenu
-limite les envois de formulaires à ce site et à la seule origine inscrite
-dans `form_origin` ; gardez ce champ en accord avec `form_action`, sinon le
-navigateur bloquera les envois.
+Le formulaire est du HTML simple, sans script. Il envoie les messages à
+l'adresse de `form_action`, dans les métadonnées de cette page. Par défaut,
+c'est une adresse `example.com`.
+
+La politique de sécurité de la page n'accepte que deux destinations : ce
+site et l'origine de `form_origin`. Gardez ce champ en accord avec
+`form_action`, sinon le navigateur bloque chaque envoi.

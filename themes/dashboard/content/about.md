@@ -80,10 +80,10 @@ translation_key: "about"
 current_about: "true"
 crumb: "About this theme"
 headline: "About the Dashboard theme"
-lead: "An admin and operations dashboard you publish as static pages: the shell of an app, the data of a report."
+lead: "Dashboard is an admin and operations theme you publish as static pages. It looks like an app console and reads like a report."
 faq_title: "Questions about Dashboard"
 faq_q1: "Is the data on these pages real?"
-faq_a1: "No. It is the MCP estate of a fictional company: three agents, five servers on example domains and two weeks of invented traffic. Replace it with your own before you publish."
+faq_a1: "No. It shows the MCP estate of a made-up company: three agents, five servers and two weeks of invented traffic. Replace it with your own before you publish."
 faq_q2: "Where does a page get its figures?"
 faq_a2: "From its own file at build time. Key figures and the status ring are front-matter fields; charts, tables and drawers are HTML in the Markdown body. There is no database and no client-side fetch."
 faq_q3: "Does the dashboard update by itself?"
@@ -91,32 +91,49 @@ faq_a3: "No. It is a static site: rebuild it to show new figures. The settings f
 faq_q4: "Does it work without JavaScript?"
 faq_a4: "The pages, charts and tables do. Sorting, filtering and the drawer need JavaScript; without it the tables stay readable in their written order."
 faq_q5: "Can I use it from the keyboard?"
-faq_a5: "Yes. Press <kbd>?</kbd> on any page for the shortcuts: <kbd>/</kbd> searches, <kbd>G</kbd> then a letter moves between pages, and <kbd>Esc</kbd> closes the drawer."
+faq_a5: "Yes. Press <kbd>?</kbd> on any page for the shortcuts. <kbd>/</kbd> searches, <kbd>G</kbd> then a letter changes page, and <kbd>Esc</kbd> closes the drawer."
 ---
-## What it is for
+## What Dashboard is for
 
-Dashboard lays out a status, security or operations report the way a product console does. A sidebar groups the pages into Monitor, Configure and Help. A top bar holds search, the sample-data badge, language, colour mode and the account menu. Every page then opens with its title, one line on what it answers, and the panels in order of urgency.
+Dashboard lays out a status, security or operations report the way a
+product console does. A sidebar groups the pages into Monitor, Configure
+and Help. A top bar holds search, the sample-data badge, language, colour
+mode and the account menu.
 
-The demonstration is the MCP estate of Dashboard, a fictional company: three agents, five servers on example domains, eight findings and two weeks of invented traffic. Every figure is sample data. Replace it with your own before you publish.
+Each page opens with its title and one line on the question it answers.
+The panels follow in order of urgency.
 
-## The pages
+## Sample data: a made-up MCP estate
 
-- **Overview.** A critical alert, four key figures with sparklines, a status ring joined by flows to the agents and servers, two charts, the open findings, recent activity and calls by server.
-- **Findings.** One table you can sort by any column and filter by text or severity, an empty state when nothing matches, and a drawer with each finding's steps.
-- **Servers.** A sortable server table and 30 days of nightly checks per server, with an inline error state for the server whose evidence has stopped.
+The demo shows the MCP estate of Dashboard, a fictional company. It has
+three agents, five servers on example domains and eight findings. It also
+has two weeks of invented traffic.
+
+Every figure is sample data. Replace it with your own before you publish.
+
+## The four pages
+
+- **Overview.** A critical alert and four key figures with sparklines come first. Then a status ring links the agents and servers. Two charts, the open findings, recent activity and calls by server follow.
+- **Findings.** One table you can sort by any column and filter by text or severity. An empty state shows when nothing matches, and a drawer holds each finding's steps.
+- **Servers.** A server table you can sort, with 30 days of nightly checks for each server. An error state marks the server whose evidence has stopped.
 - **Settings.** Grouped form rows, switches, an access-token table and a danger zone.
 
-## How the data gets in
+## How data gets into a page
 
-There is no database and no client-side fetch. Each page is built once from its own file.
+There is no database, and the browser fetches nothing. The build writes
+each page once, from its own file.
 
 - The overview's ring, lists and key figures are front-matter fields such as `server_1_name`, `server_1_sev` and `kpi_1_value`. A sparkline is an SVG path in `kpi_1_line` and `kpi_1_area`, drawn on a 100 by 32 grid.
-- Charts, tables and drawers are HTML in the Markdown body. A table marked `data-cc-sortable` gets sort buttons; a `data-value` on a cell sets its sort key; a link marked `data-cc-drawer` opens the matching `article` in the drawer.
-- Every chart carries a text description, and the calls chart a data table behind a disclosure.
+- Charts, tables and drawers are HTML in the Markdown body.
+- A table marked `data-cc-sortable` gets sort buttons. A `data-value` on a cell sets its sort key.
+- A link marked `data-cc-drawer` opens the matching `article` in the drawer.
+- Every chart has a text description. The calls chart also has a data table behind a disclosure.
 
-## Panel states
+## Panel states: loading, empty and error
 
-A panel can be loading, empty or in error. The theme draws all three the same way in both colour modes, with a title that says what happened and, where there is one, a single next step.
+A panel can be loading, empty or in error. The theme draws all three the
+same way in both colour modes. Each has a title that says what happened,
+and at most one next step.
 
 <div class="cc-states">
 <figure class="cc-state-demo"><div class="cc-state cc-state-loading" aria-busy="true"><p class="cc-state-title">Loading servers</p><span class="visually-hidden">Loading sample data.</span><span class="cc-skel" aria-hidden="true"></span><span class="cc-skel" aria-hidden="true"></span><span class="cc-skel cc-skel-short" aria-hidden="true"></span></div><figcaption>Loading</figcaption></figure>
@@ -124,14 +141,29 @@ A panel can be loading, empty or in error. The theme draws all three the same wa
 <figure class="cc-state-demo"><div class="cc-state cc-state-error"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v4M12 17v.5"/></svg><p class="cc-state-title">Could not read the snapshot</p><p>The file is missing or damaged. Rebuild the site from a fresh capture.</p><a class="button button-secondary" href="../contact/">Report the problem</a></div><figcaption>Error</figcaption></figure>
 </div>
 
-## Keyboard
+## Keyboard shortcuts
 
-Press <kbd>?</kbd> on any page for the list. <kbd>/</kbd> searches, <kbd>G</kbd> then <kbd>O</kbd>, <kbd>F</kbd>, <kbd>S</kbd> or <kbd>T</kbd> moves between pages, <kbd>J</kbd> and <kbd>K</kbd> move between table rows, and <kbd>Esc</kbd> closes the drawer. Single-key shortcuts can be turned off in that same list, and the choice is kept in your browser.
+Press <kbd>?</kbd> on any page for the full list. <kbd>/</kbd> searches.
+<kbd>G</kbd> then <kbd>O</kbd>, <kbd>F</kbd>, <kbd>S</kbd> or <kbd>T</kbd>
+moves between pages. <kbd>J</kbd> and <kbd>K</kbd> move between table rows,
+and <kbd>Esc</kbd> closes the drawer.
+
+You can turn off single-key shortcuts in that same list. Your browser
+remembers the choice.
 
 ## Colour and contrast
 
-Five severity levels, `critical`, `high`, `medium`, `low` and `ok`, each with a solid colour for dots, arcs and bars and a tint-and-ink pair for pills. Every text pair clears 7:1 in light and dark, and every solid colour clears 3:1 against the surfaces it sits on; `scripts/contrast.py` checks both on every commit. Severity is always written as a word as well, so colour is never the only signal.
+There are five severity levels: `critical`, `high`, `medium`, `low` and
+`ok`. Each has a solid colour for dots, arcs and bars, and a tint and ink
+pair for pills.
 
-## What it does not do
+Every text pair clears 7:1 in light and dark. Every solid colour clears 3:1
+against the surfaces it sits on. `scripts/contrast.py` checks both on every
+commit. Each severity also appears as a word, so colour is never the only
+signal.
 
-It is a static site. Nothing updates by itself, the settings form posts nowhere until you give it an endpoint, and sorting and filtering need JavaScript: without it the tables stay readable in their written order.
+## What Dashboard does not do
+
+It is a static site, so nothing updates by itself. The settings form posts
+nowhere until you give it an endpoint. Sorting and filtering need
+JavaScript. Without it, the tables still read in their written order.

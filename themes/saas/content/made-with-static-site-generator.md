@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_platform: "true"
 eyebrow: "Site stack"
 headline: "The stack behind this site"
-lead: "SaaS the product has many moving parts. Its website has very few."
+lead: "This site is plain HTML, built ahead of time by Static Site Generator. The SaaS product has many moving parts, but its website has very few."
 label_theme: "Theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -51,27 +51,30 @@ ui_pricing: "Pricing"
 ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
 label_langs: "Language"
 ---
+## One build makes every page
 
-## One build, every page
+[Static Site Generator](https://static-site-generator.com/) builds every
+page ahead of time as plain HTML, in English and French. That covers the
+home page, the platform tour, the solutions pages and the pricing table.
 
-The home page, the platform tour, the solutions pages and the pricing
-table are compiled ahead of time by [Static Site Generator](https://static-site-generator.com/) into
-plain HTML, in English and French. Shipping a pricing change is a content
-edit and a rebuild, not a deploy of server code. The project is open source,
-with its code in the [static-site-generator repository on GitHub](https://github.com/sebastienrousseau/static-site-generator).
+A price change is a content edit and a rebuild. No server code ships. The
+project is open source, and its code lives in the
+[static-site-generator repository on GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-## Components
+## Components start from Skeletonic
 
 Buttons, cards, the tabbed tour and the pricing grid start from
-[Skeletonic](https://skeletonic.com/); the SaaS theme layers its own colours over it. The
-pricing page adds a single small island, the control that switches the
-table to annual billing; the table itself works without it.
+[Skeletonic](https://skeletonic.com/). The SaaS theme adds its own colours
+on top.
 
-## Checked, not claimed
+The pricing page adds one small island: the switch for annual billing. The
+table works without it.
 
-The gallery's build holds the theme's colour pairs to WCAG AAA contrast and
-fails on any request to a third-party host, so there are no trackers on
-these pages.
+## Checks the build runs
+
+The gallery build holds the theme's colour pairs to WCAG AAA contrast. It
+also fails on any request to a third-party host, so these pages carry no
+trackers.
 
 SaaS is a sample brand. Find related designs in the
 [Static Site Generator themes gallery](https://themes.static-site-generator.com/).

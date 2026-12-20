@@ -79,22 +79,24 @@ layout: "page"
 translation_key: "made-with-ssg"
 crumb: "Made with Static Site Generator"
 headline: "How this dashboard is built"
-lead: "A dashboard that needs no server: every page here was written to disk once, before you opened it."
+lead: "This dashboard needs no server. Static Site Generator wrote every page to disk once, before you opened it."
 ---
-## Built by Static Site Generator
+## Static Site Generator builds the pages
 
-[Static Site Generator](https://static-site-generator.com/) turns this theme's Markdown files and front matter into the pages you are reading. The KPI tiles, the status ring, the charts and every table are plain HTML and inline SVG in the built files, so the overview loads without a database, an API call or a client-side framework. The source is [on GitHub](https://github.com/sebastienrousseau/static-site-generator).
+[Static Site Generator](https://static-site-generator.com/) turns this theme's Markdown files and front matter into the pages you are reading. The source is [on GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-The generator also writes the search index behind the top bar, the French edition beside the English one, the sitemaps and the JSON-LD on each page.
+The KPI tiles, the status ring, the charts and every table are plain HTML and inline SVG. So the overview loads with no database, no API call and no browser framework.
 
-## Styled with Skeletonic
+The generator also writes the search index behind the top bar and the French pages beside the English ones. It writes the sitemaps and each page's JSON-LD too.
 
-[Skeletonic](https://skeletonic.com/) is the CSS core under the theme's own stylesheet. It resets the browser defaults and supplies the tokens this dashboard restates for its light and dark palettes, its 20px grid and its severity colours.
+## Skeletonic styles the theme
 
-## What that means for this demo
+[Skeletonic](https://skeletonic.com/) is the CSS core under the theme's own stylesheet. It resets the browser defaults and supplies the base tokens. This dashboard sets its own values for the light and dark palettes, the 20px grid and the severity colours.
 
-- No cookies, analytics or third-party requests: a same-origin content security policy blocks them.
-- Sorting, filtering, the drawer and the shortcuts are a small script; without it the tables and finding cards still read in order.
-- The colour tokens and the rendered pages are checked against WCAG AAA by the gallery's gates on every commit.
+## What this means for the demo
+
+- No cookies, analytics or third-party requests: a same-origin security policy blocks them.
+- A small script runs sorting, filtering, the drawer and the shortcuts. Without it, the tables and finding cards still read in order.
+- The gallery's gates check the colour tokens and the built pages against WCAG AAA on every commit.
 
 Browse the other themes in the [SSG themes gallery](https://themes.static-site-generator.com/).

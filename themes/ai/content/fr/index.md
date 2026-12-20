@@ -12,7 +12,7 @@ category: "accueil"
 alternate_home: "true"
 alternate_fr: "fr/"
 translation_key: "home"
-hero_lead: "Donnez vie à votre documentation avec des guides consultables, une FAQ et une connexion facultative à votre propre service d’assistant."
+hero_lead: "AI est un thème pour la documentation produit. Vos lecteurs y trouvent des guides à fouiller, une FAQ claire et, si vous le voulez, votre propre assistant."
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
@@ -123,7 +123,7 @@ AI est un thème de documentation statique pour aider les lecteurs à trouver ra
 
 <a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/ai.zip">Télécharger AI · ZIP</a>
 
-## Pour aller plus loin
+## La suite : guides et réponses
 
 <div class="landing-links">
 <a class="landing-link-card" href="/fr/getting-started/"><h3>Premiers pas</h3><p>Téléchargez AI et préparez votre documentation.</p></a>

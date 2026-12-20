@@ -58,7 +58,7 @@ ui_form_submit: "Send to the SaaS team"
 label_langs: "Language"
 ---
 
-## Three things that help
+## What to include in your message
 
 1. **Team size and shape.** One team of eight works differently from four
    squads sharing a backlog.
@@ -70,10 +70,12 @@ label_langs: "Language"
 SaaS is a fictional product, so this form reaches nobody until you
 connect it.
 
-## Pointing the form at your inbox
+## Form setup: send messages to your inbox
 
-The form is plain HTML with no script, and it sends to whatever
-`form_action` names in this page's front matter, an `example.com` address
-by default. The page's content security policy restricts form submissions
-to this site plus the single origin held in `form_origin`; keep that field
-in step with `form_action`, or submissions will be blocked by the browser.
+The form is plain HTML with no script. It sends to the address in
+`form_action`, set in this page's front matter. By default that is an
+`example.com` address.
+
+The page's security policy only allows forms to post to this site and to
+the one origin in `form_origin`. Keep that field in step with
+`form_action`, or the browser blocks each message.

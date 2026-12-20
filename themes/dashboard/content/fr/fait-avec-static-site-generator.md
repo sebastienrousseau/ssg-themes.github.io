@@ -79,22 +79,24 @@ layout: "page"
 translation_key: "made-with-ssg"
 crumb: "Fait avec Static Site Generator"
 headline: "Comment ce tableau de bord est construit"
-lead: "Un tableau de bord sans serveur : chaque page a été écrite sur disque une fois, avant que vous ne l’ouvriez."
+lead: "Ce tableau de bord se passe de serveur. Static Site Generator a écrit chaque page sur disque une fois, avant votre visite."
 ---
-## Construit par Static Site Generator
+## Static Site Generator construit les pages
 
-[Static Site Generator](https://static-site-generator.com/) transforme les fichiers Markdown et les en-têtes de ce thème en pages. Les indicateurs, l’anneau d’état, les graphiques et chaque tableau sont du HTML et du SVG en ligne dans les fichiers produits : la vue d’ensemble s’affiche sans base de données, sans appel d’API et sans framework côté navigateur. Le code source est [sur GitHub](https://github.com/sebastienrousseau/static-site-generator).
+[Static Site Generator](https://static-site-generator.com/) transforme les fichiers Markdown et les en-têtes de ce thème en pages. Le code source est [sur GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-Le générateur écrit aussi l’index de recherche de la barre supérieure, l’édition française à côté de l’anglaise, les plans du site et le JSON-LD de chaque page.
+Les indicateurs, l’anneau d’état, les graphiques et chaque tableau sont du HTML et du SVG en ligne. La vue d’ensemble s’affiche donc sans base de données, sans appel d’API et sans framework dans le navigateur.
 
-## Mis en forme avec Skeletonic
+Le générateur écrit aussi l’index de recherche de la barre du haut et les pages françaises à côté des anglaises. Il produit enfin les plans du site et le JSON-LD de chaque page.
 
-[Skeletonic](https://skeletonic.com/) est le socle CSS sous la feuille de style du thème. Il remet à zéro les styles du navigateur et fournit les jetons que ce tableau de bord redéfinit pour ses palettes claire et sombre, sa grille de 20 px et ses couleurs de sévérité.
+## Skeletonic pour la mise en forme
 
-## Ce que cela change pour cette démonstration
+[Skeletonic](https://skeletonic.com/) est le socle CSS sous la feuille de style du thème. Il remet à zéro les styles du navigateur et fournit les jetons de base. Ce tableau de bord y fixe ses propres valeurs : palettes claire et sombre, grille de 20 px et couleurs de sévérité.
 
-- Ni cookies, ni mesure d’audience, ni requêtes tierces : une politique de sécurité limitée à la même origine les bloque.
-- Le tri, le filtrage, le volet et les raccourcis tiennent dans un petit script ; sans lui, les tableaux et les fiches de constats restent lisibles dans l’ordre.
-- Les jetons de couleur et les pages rendues sont vérifiés au niveau WCAG AAA par les contrôles de la galerie à chaque commit.
+## Ce que cela change pour la démonstration
+
+- Ni cookies, ni mesure d’audience, ni requêtes tierces : une politique de sécurité limitée au site les bloque.
+- Un petit script gère le tri, le filtrage, le volet et les raccourcis. Sans lui, les tableaux et les fiches de constats restent lisibles dans l’ordre.
+- Les contrôles de la galerie vérifient les jetons de couleur et les pages au niveau WCAG AAA, à chaque commit.
 
 Parcourez les autres thèmes dans la [galerie de thèmes SSG](https://themes.static-site-generator.com/).

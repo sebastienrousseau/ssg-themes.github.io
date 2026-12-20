@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_solutions: "true"
 eyebrow: "Solutions"
 headline: "Pensé pour la façon dont les équipes se répartissent"
-lead: "Des modèles par équipe, décrits par le travail qu'ils rendent possible."
+lead: "Chaque équipe se sert de la plateforme à sa façon. Cette page d'exemple montre ce qu'y trouvent le produit, le marketing, les opérations et l'ingénierie."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -53,25 +53,24 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 label_langs: "Langue"
 ---
+## Équipes produit : une feuille de route liée aux tickets
 
-## Équipes produit
+Votre feuille de route tient bon quand une date de livraison bouge, car
+elle et les tickets sont les mêmes fiches. Déplacez une date, et tout ce
+qui s'y rattache suit.
 
-Une feuille de route qui résiste à une date de livraison, parce que la
-feuille de route et les tickets sont les mêmes enregistrements. Déplacer une
-date déplace ce à quoi elle était rattachée.
+## Équipes marketing : un seul calendrier de campagne
 
-## Équipes marketing
+Chaque contenu se range à sa date. À la question « qu'est-ce qui part
+jeudi ? », vous obtenez une réponse, pas trois.
 
-Un calendrier de campagnes où les contenus sont attachés aux dates : la
-question « qu'est-ce qui part jeudi ? » a une seule réponse, et non trois.
+## Équipes opérations : des tâches récurrentes qui tournent seules
 
-## Équipes opérations
+Les tâches récurrentes partent sans que personne n'ait à s'en souvenir.
+Vous gardez aussi la trace des quarante derniers passages.
 
-Un travail récurrent qui ne dépend de la mémoire de personne, et la trace
-de ce qui s'est passé lors des quarante dernières exécutions.
+## Équipes ingénierie : un historique d'incident sans effort
 
-## Équipes d'ingénierie
-
-Des incidents qui laissent une trace écrite sans que personne ne rédige de
-rapport. La chronologie se reconstitue à partir des enregistrements, pas
-des souvenirs.
+Chaque incident laisse une trace écrite, sans que personne ne rédige de
+rapport. La plateforme bâtit la chronologie à partir des fiches, pas des
+souvenirs.

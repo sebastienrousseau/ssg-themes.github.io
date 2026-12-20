@@ -136,10 +136,16 @@ L’archive contient un serveur de démonstration local. Il renvoie une réponse
 3. Lancez `python3 themes/ai/examples/assistant_demo.py`, puis ouvrez `http://127.0.0.1:8000/?open=ask`.
 4. Posez une question : le panneau affiche une réponse de test. Arrêtez le serveur avec Ctrl+C.
 
-Cet exemple écoute uniquement sur votre ordinateur. Pour un vrai modèle, implémentez le même contrat sur votre serveur avec les protections et la politique de confidentialité adaptées. Un hébergement statique ne peut pas exécuter ce service. En cas d’échec ou de délai dépassé, le panneau revient aux résultats locaux. Pour revenir au mode local seul, supprimez `assistant_endpoint` et synchronisez à nouveau.
+Cet exemple écoute uniquement sur votre ordinateur. Pour un vrai modèle, reprenez le même échange JSON sur votre serveur, avec les protections et la politique de confidentialité qui conviennent.
+
+Un hébergement statique ne peut pas faire tourner ce service. En cas d’échec ou de délai dépassé, le panneau revient aux résultats locaux. Pour revenir à la recherche seule, supprimez `assistant_endpoint` et synchronisez à nouveau.
 
 ## Publier et vérifier
 
-Définissez `base_url` dans `themes/ai/ssg.toml` avec l’adresse HTTPS de votre site, régénérez-le et transférez le **contenu** de `public/ai/` vers votre hébergement statique. Configurez l’hébergement à la racine du domaine. Pour un sous-chemin, adaptez les URL relatives à la racine et testez-les. Le serveur Python local sert uniquement à prévisualiser le site.
+Définissez `base_url` dans `themes/ai/ssg.toml` avec l’adresse HTTPS de votre site. Régénérez-le, puis transférez le **contenu** de `public/ai/` vers votre hébergement statique.
 
-Après publication, ouvrez les pages dans chaque langue, testez la recherche et la FAQ, puis vérifiez les liens et les URL canoniques et alternatives dans le code source. Si vous utilisez un service d’assistant, vérifiez sa réponse et le repli local avant de soumettre le plan de site aux outils de recherche.
+Configurez l’hébergement à la racine du domaine. Pour un sous-chemin, adaptez les URL relatives à la racine et testez-les. Le serveur Python local sert uniquement à prévisualiser le site.
+
+Une fois le site en ligne, ouvrez les pages dans chaque langue. Testez la recherche et la FAQ, puis suivez les liens.
+
+Dans le code source, vérifiez les URL canoniques et les liens de langue. Avec un assistant, testez sa réponse et le repli local. Ensuite seulement, soumettez le plan du site aux outils de recherche.

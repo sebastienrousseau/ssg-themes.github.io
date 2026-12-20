@@ -19,7 +19,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Plateforme de travail"
 headline: "Tout ce que fait l'équipe, au même endroit"
-lead: "SaaS est un thème marketing pour un SaaS multiproduit : un en-tête, une visite de plateforme à onglets, une grille de fonctionnalités et un tableau tarifaire, le tout statique et utilisable sans JavaScript."
+lead: "SaaS est un thème marketing pour une plateforme de travail. Il réunit un en-tête, une visite à onglets, une grille de fonctions et un tableau des tarifs. Tout est statique et marche sans JavaScript."
 cta_primary: "Nous parler"
 cta_secondary: "Visiter la plateforme"
 label_theme: "Thème"
@@ -50,23 +50,23 @@ kin_integrations: "Intégrations"
 kin_uptime_trailing_year: "Disponibilité sur douze mois"
 kin_one_workspace_four_surfaces: "Un espace de travail, quatre surfaces"
 kin_each_surface_is_a: "Chaque surface est une page de contenu à part entière. La barre d'onglets est un enrichissement, pas la structure."
-kin_break_an_objective_into: "Découpez un objectif en travaux qui tiennent dans une semaine. Les dépendances sont déclarées une fois et tracées partout : une date qui glisse apparaît sur le plan qu'elle affecte, et non dans la boîte mail de quelqu'un."
-kin_boards_lists_and_a: "Tableaux, listes et calendrier sur les mêmes enregistrements. Changer de vue ne change jamais les données : deux équipes peuvent regarder un même backlog par le prisme qu'elles préfèrent."
-kin_comments_resolve_against_a: "Les commentaires se résolvent sur une révision plutôt que de flotter librement, et une validation enregistre qui a approuvé quoi, pas seulement que quelqu'un l'a fait."
+kin_break_an_objective_into: "Découpez un objectif en tâches d'une semaine au plus. Déclarez chaque dépendance une fois, elle s'affiche partout. Une date qui glisse se voit sur le plan concerné, pas dans une boîte mail."
+kin_boards_lists_and_a: "Tableaux, listes et calendrier lisent les mêmes fiches. Changer de vue ne touche jamais aux données. Deux équipes regardent la même liste de travail, chacune à sa façon."
+kin_comments_resolve_against_a: "Chaque commentaire se clôt sur une révision précise. Une validation garde la trace de qui a approuvé quoi, et pas seulement du fait qu'on a dit oui."
 kin_dashboards_read_from_the: "Les tableaux de bord lisent les enregistrements où vit le travail. Sans étape d'export, un chiffre affiché n'a jamais quinze jours de retard sur ce qu'il décrit."
 kin_what_you_get_on: "Ce que vous avez dès le premier jour"
 kin_structured_work: "Un travail structuré"
-kin_tasks_docs_and_decisions: "Tâches, documents et décisions dans un même type d'enregistrement : une recherche retrouve la décision aussi facilement que le ticket qui l'a provoquée."
+kin_tasks_docs_and_decisions: "Tâches, documents et décisions partagent un seul type de fiche. Une recherche trouve la décision aussi vite que le ticket qui l'a lancée."
 kin_views_that_compose: "Des vues qui se composent"
-kin_filter_group_and_sort: "Filtrer, grouper et trier sont indépendants. Toute combinaison est une URL, donc une vue est quelque chose que l'on peut envoyer à un collègue."
+kin_filter_group_and_sort: "Filtrer, grouper et trier restent indépendants. Chaque combinaison a sa propre URL : vous envoyez une vue à un collègue comme un lien."
 kin_automation_you_can_read: "Une automatisation lisible"
-kin_rules_are_stated_as: "Les règles sont énoncées en phrases et affichées intégralement avant de s'exécuter. Une automatisation que personne ne peut lire est une panne qui attend un après-midi calme."
+kin_rules_are_stated_as: "Chaque règle se lit comme une phrase, et vous la voyez en entier avant qu'elle tourne. Une automatisation illisible est une panne en attente."
 kin_history_that_survives: "Un historique qui subsiste"
 kin_every_field_keeps_its: "Chaque champ conserve ses valeurs précédentes. Revenir en arrière, c'est lire l'enregistrement, pas restaurer une sauvegarde."
 kin_permissions_by_default: "Des permissions par défaut"
-kin_a_workspace_starts_closed: "Un espace de travail démarre fermé. Le partage est un acte délibéré, assorti d'une ligne d'audit."
+kin_a_workspace_starts_closed: "Un espace de travail démarre fermé. Vous partagez par choix, et chaque partage laisse une ligne d'audit."
 kin_exports_that_round_trip: "Des exports réversibles"
-kin_what_you_export_imports: "Ce que vous exportez se réimporte. Partir est pris en charge, et pas seulement toléré."
+kin_what_you_export_imports: "Ce que vous exportez se réimporte. Nous vous aidons à partir, pas seulement à quitter."
 kin_built_for_the_way: "Pensé pour la façon dont les équipes se répartissent réellement"
 kin_roadmaps_that_survive_contact: "Des feuilles de route qui survivent au contact d'une date de livraison."
 kin_marketing: "Marketing"
@@ -95,30 +95,29 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 label_langs: "Langue"
 ---
+## Le thème SaaS, une plateforme de travail fictive
 
-## Ce qu'est ce thème
+SaaS est le site marketing d'une plateforme de travail fictive. Le produit,
+les clients et les chiffres sont des exemples. Ils montrent les composants
+en action et ne décrivent aucune entreprise réelle.
 
-SaaS est le site marketing d'une plateforme de travail fictive. Le
-produit, les clients et les chiffres sont illustratifs : ils servent à
-faire travailler les composants, non à décrire une entreprise réelle.
+Beaucoup de sites SaaS misent sur des dégradés vifs et des titres immenses.
+Ce thème garde les deux, mais réserve les dégradés au décor. Aucun texte ne
+s'y pose, car on ne peut pas vérifier le contraste d'un dégradé. Chaque
+couleur qui porte un sens vient d'un jeton validé au niveau AAA.
 
-Les sites SaaS multiproduits recourent d'ordinaire aux dégradés saturés et
-aux très grands corps de texte. SaaS garde les deux, mais cantonne les
-dégradés à la décoration. Rien de lisible n'est jamais posé dessus, car un
-dégradé ne se prête à aucun contrôle de contraste, et chaque couleur
-porteuse de sens vient d'un jeton validé au niveau AAA.
+## La visite et les tarifs marchent sans JavaScript
 
-## Ce qui le distingue
+Deux parties de la page profitent de JavaScript sans en dépendre. La
+[visite de la plateforme](plateforme/) tient en quatre sections simples. Un
+petit script les change en onglets quand elles entrent à l'écran.
 
-Deux composants sont ici des enrichissements progressifs plutôt que des
-fonctions qui exigent JavaScript. La visite de la plateforme se compose de
-quatre sections ordinaires qu'un petit îlot transforme en barre d'onglets
-lorsqu'elle entre dans la fenêtre ; le tableau tarifaire est un tableau
-mensuel complet auquel un autre îlot apprend à afficher les tarifs annuels.
-Dans les deux cas, la version sans script est la réponse entière, pas un
-repli.
+Le [tableau des tarifs](tarifs/) affiche tous les prix mensuels. Un second
+script ajoute un bouton pour les tarifs annuels. Sans script, chaque partie
+donne déjà la réponse entière.
 
-Cette contrainte explique aussi pourquoi la visite ne porte aucun
-`role="tab"` dans son HTML. Les rôles ARIA d'onglets promettent une
-navigation aux flèches que seul le script peut assurer : l'annoncer
-d'emblée sans l'honorer serait pire qu'une simple pile de sections.
+## Des onglets seulement avec le script
+
+Le HTML de la visite ne porte aucun `role="tab"`. Ce rôle promet une
+navigation aux flèches, et seul le script sait la fournir. Une promesse que
+la page ne tient pas est pire qu'une simple pile de sections.

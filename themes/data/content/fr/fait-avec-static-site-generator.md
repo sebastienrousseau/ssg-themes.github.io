@@ -5,7 +5,7 @@ keywords: "static site generator, Skeletonic, site de validateur d'enregistremen
 layout: "page"
 eyebrow: "Colophon"
 headline: "Comment les pages de Data sont fabriquées"
-lead: "Les pages qui présentent Data sont construites comme Data vérifie les enregistrements&#160;: à l'avance, et de votre côté."
+lead: "Static Site Generator prépare ces pages à l'avance, comme Data vérifie les fiches&#160;: avant que rien ne quitte votre poste."
 author: "SSG Theme Suite"
 date: "2026-12-20"
 language: "fr-FR"
@@ -111,30 +111,30 @@ copyright_holder: "Example Co"
 legal_note: "Contenu d'exemple sous licence MIT. <a href=\"/fr/mentions-legales/\">Mentions légales et confidentialité</a>."
 nav_legal: "true"
 ---
-
-## Compilé, puis publié
+## Des pages préparées à l'avance
 
 La documentation, la FAQ, l'avis de changement de règle et la page du bac à
-sable sont tous écrits en Markdown, avec un en-tête de métadonnées.
-[Static Site Generator](https://static-site-generator.com/) les fait passer
-par les gabarits du thème Data pour produire du HTML statique, ainsi que les
-flux RSS et Atom et le plan du site cités dans le pied de page. Ce que vous
-téléchargez est la page finie ; les vérifications d'enregistrements, elles,
-s'exécutent dans votre onglet.
+sable sont des fichiers Markdown avec un en-tête de métadonnées.
+[Static Site Generator](https://static-site-generator.com/) les change en
+HTML statique avec les gabarits du thème Data.
 
-Static Site Generator est open source, et son code est publié dans le
+Il produit aussi les flux RSS et Atom et le plan du site du pied de page.
+Vous téléchargez la page finie. Les vérifications, elles, tournent dans
+votre onglet.
+
+Static Site Generator est open source. Son code se trouve dans le
 [dépôt GitHub
 static-site-generator](https://github.com/sebastienrousseau/static-site-generator).
 
-## Mise en forme
+## Skeletonic pour la mise en forme
 
 [Skeletonic](https://skeletonic.com/) donne à chaque page les mêmes
-fondations : échelle typographique, espacements et jetons de couleur. Le
-thème Data y ajoute les panneaux, l'espace de travail et les tableaux
+fondations : échelle de texte, espacements et jetons de couleur. Le thème
+Data y ajoute les panneaux, l'espace de travail et les tableaux
 d'anomalies.
 
 ## Un produit fictif
 
-Data et Example Co sont des noms d'exemple pour le thème Data. D'autres
-thèmes construits avec le même générateur sont réunis dans la
-[galerie des thèmes SSG](https://themes.static-site-generator.com/).
+Data et Example Co sont des noms d'exemple pour le thème Data. La
+[galerie des thèmes SSG](https://themes.static-site-generator.com/) réunit
+d'autres thèmes faits avec le même générateur.
