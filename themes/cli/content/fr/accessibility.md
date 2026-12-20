@@ -169,27 +169,29 @@ fr_current: ' aria-current="true"'
 
 Le texte et les commandes de chaque page atteignent le contraste
 WCAG 2.2 de niveau AAA, en mode clair comme en mode sombre. Les contrôles
-du thème CLI mesurent les couleurs affichées dans un navigateur : une
-couleur qui fait chuter un ratio bloque la construction du thème avant
-d'arriver jusqu'à vous.
+du thème CLI mesurent les couleurs affichées dans un navigateur. Une
+couleur qui fait chuter un ratio bloque la construction : elle ne vous
+parvient jamais.
 
 ## Se déplacer au clavier
 
 Le premier arrêt de tabulation est un lien d'évitement vers le contenu
 principal. Dans la barre du haut, Features, Use cases et Docs sont chacun
-deux commandes : un lien qui ouvre la page et fonctionne sans JavaScript,
-et un bouton qui déplie un panneau de raccourcis. Chaque commande affiche
-un contour de focus visible et mesure au moins 44 pixels de côté.
+deux commandes. Le lien ouvre la page et fonctionne sans JavaScript. Le
+bouton déplie un panneau de raccourcis.
+
+Chaque commande affiche un contour de focus net et mesure au moins
+44 pixels de côté.
 
 ## Commandes et tableaux
 
 La référence des commandes est un tableau HTML avec des cellules
-d'en-tête, et chaque exemple est du texte sélectionnable dans un bloc de
-code, jamais une image de terminal. Les pages passent sur une seule
-colonne sur un écran étroit ou avec un fort zoom.
+d'en-tête. Chaque exemple est du texte à sélectionner dans un bloc de
+code, jamais une image de terminal. Sur un écran étroit ou avec un fort
+zoom, les pages passent sur une seule colonne.
 
 ## Signaler un obstacle
 
 Si un élément du site vous bloque, passez par la
 [page de contact](/fr/contact/). Indiquez la page, ce que vous cherchiez
-à faire et le navigateur ou la technologie d'assistance utilisés.
+à faire, et votre navigateur ou votre aide technique.

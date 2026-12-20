@@ -104,27 +104,27 @@ fr_current: ''
 ## The generator
 
 CLI's command reference, guides and changelog start as Markdown.
-[Static Site Generator](https://static-site-generator.com/) (SSG), an
-open-source generator written in Rust, renders them with the CLI theme's
-layouts into static HTML, with a sitemap and RSS feed beside them. Its
+[Static Site Generator](https://static-site-generator.com/) (SSG) turns
+them into static HTML with the CLI theme's layouts. SSG is a free generator
+written in Rust, and it also writes a sitemap and an RSS feed. Its
 code lives in [the Static Site Generator repository](https://github.com/sebastienrousseau/static-site-generator).
 
 ## The stylesheet underneath
 
 The sticky top bar, the menu panels and the code blocks sit on
-[Skeletonic](https://skeletonic.com/), a small CSS framework the theme
-loads before its own stylesheet, in light and dark.
+[Skeletonic](https://skeletonic.com/). It is a small CSS framework that the
+theme loads before its own styles, in light and dark.
 
 ## Where the brand lives
 
 The layouts hold no product name. CLI's name, links, menu panels and
-footer columns come from each page's front matter, so the same layouts
-can carry another command-line tool's brand unchanged.
+footer columns come from each page's front matter. The same layouts can
+carry another command-line tool's brand with no change.
 
 ## What each build checks
 
-Before the theme is published, its build measures colour contrast in both
-schemes, follows every link, validates the structured data and confirms
-that no page loads anything from another host. CLI is sample content;
-the theme itself is one of many in
+Before each release, the build measures colour contrast in both schemes
+and follows every link. It checks the structured data and makes sure no
+page loads anything from another host. CLI is sample content. The theme
+itself is one of many in
 [the SSG themes gallery](https://themes.static-site-generator.com/).

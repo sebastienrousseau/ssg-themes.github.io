@@ -2,13 +2,31 @@
 {{#block "main"}}
 {{#if docs_nav}}
 <!--
-  Documentation page, when the page sets docs_nav: a section menu in
-  four groups (get started, guides, concepts, reference), breadcrumbs,
-  the article, a maintenance line and previous/next links. Other pages
+  Documentation page, when the page sets docs_nav: breadcrumbs, the
+  article, a maintenance line and previous/next links, then a section
+  menu in four groups (get started, guides, concepts, reference). The
+  menu follows the article in the DOM so the h1 and lead come first;
+  on wide screens the grid places it in the left column. Other pages
   keep the single-column article in the else branch.
 -->
 <div class="sh-docs-shell">
   <div class="sh-wrap sh-docs-layout">
+    <article class="sh-docs-article">
+      <nav class="sh-crumbs" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}"><ol><li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}">{{#if label_crumb_home}}{{label_crumb_home}}{{else}}Home{{/if}}</a></li><li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{#if label_docs}}{{label_docs}}{{else}}Docs{{/if}}</a></li><li><span aria-current="page">{{crumb_label}}</span></li></ol></nav>
+      <p class="eyebrow sh-docs-eyebrow">{{eyebrow}}</p>
+      <h1>{{headline}}</h1>
+      <p class="sh-sub">{{lead}}</p>
+      <div class="prose sh-docs-prose">{{!content}}</div>
+      <p class="sh-docs-meta">
+        <span>{{#if label_updated}}{{label_updated}}{{else}}Last updated{{/if}} <time datetime="{{date}}">{{date}}</time></span>
+        {{#if edit_url}}<a href="{{edit_url}}">{{#if label_edit}}{{label_edit}}{{else}}Edit this page{{/if}}</a>{{/if}}
+        {{#if issue_url}}<a href="{{issue_url}}">{{#if label_report}}{{label_report}}{{else}}Report a problem with this page{{/if}}</a>{{/if}}
+      </p>
+      <nav class="sh-pager" aria-label="{{#if label_pager}}{{label_pager}}{{else}}Previous and next pages{{/if}}">
+        {{#if prev_href}}<a class="sh-pager-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{prev_href}}" rel="prev"><span class="sh-pager-dir">{{#if label_prev}}{{label_prev}}{{else}}Previous{{/if}}</span> <span class="sh-pager-title">{{prev_label}}</span></a>{{/if}}
+        {{#if next_href}}<a class="sh-pager-link sh-pager-next" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{next_href}}" rel="next"><span class="sh-pager-dir">{{#if label_next}}{{label_next}}{{else}}Next{{/if}}</span> <span class="sh-pager-title">{{next_label}}</span></a>{{/if}}
+      </nav>
+    </article>
     <nav class="sh-docs-nav" aria-label="{{#if label_docs_title}}{{label_docs_title}}{{else}}Documentation{{/if}}">
         <p class="sh-docs-group">{{#if label_group_start}}{{label_group_start}}{{else}}Get started{{/if}}</p>
         <ul>
@@ -31,22 +49,6 @@
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}changelog/" {{#if cur_changelog}}aria-current="page"{{/if}}>{{#if label_changelog}}{{label_changelog}}{{else}}Changelog{{/if}}</a></li>
         </ul>
     </nav>
-    <article class="sh-docs-article">
-      <nav class="sh-crumbs" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}"><ol><li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}">{{#if label_crumb_home}}{{label_crumb_home}}{{else}}Home{{/if}}</a></li><li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{#if label_docs}}{{label_docs}}{{else}}Docs{{/if}}</a></li><li><span aria-current="page">{{crumb_label}}</span></li></ol></nav>
-      <p class="eyebrow sh-docs-eyebrow">{{eyebrow}}</p>
-      <h1>{{headline}}</h1>
-      <p class="sh-sub">{{lead}}</p>
-      <div class="prose sh-docs-prose">{{!content}}</div>
-      <p class="sh-docs-meta">
-        <span>{{#if label_updated}}{{label_updated}}{{else}}Last updated{{/if}} <time datetime="{{date}}">{{date}}</time></span>
-        {{#if edit_url}}<a href="{{edit_url}}">{{#if label_edit}}{{label_edit}}{{else}}Edit this page{{/if}}</a>{{/if}}
-        {{#if issue_url}}<a href="{{issue_url}}">{{#if label_report}}{{label_report}}{{else}}Report a problem with this page{{/if}}</a>{{/if}}
-      </p>
-      <nav class="sh-pager" aria-label="{{#if label_pager}}{{label_pager}}{{else}}Previous and next pages{{/if}}">
-        {{#if prev_href}}<a class="sh-pager-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{prev_href}}" rel="prev"><span class="sh-pager-dir">{{#if label_prev}}{{label_prev}}{{else}}Previous{{/if}}</span> <span class="sh-pager-title">{{prev_label}}</span></a>{{/if}}
-        {{#if next_href}}<a class="sh-pager-link sh-pager-next" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{next_href}}" rel="next"><span class="sh-pager-dir">{{#if label_next}}{{label_next}}{{else}}Next{{/if}}</span> <span class="sh-pager-title">{{next_label}}</span></a>{{/if}}
-      </nav>
-    </article>
   </div>
 </div>
 {{else}}
@@ -54,7 +56,7 @@
   <div class="container hero-copy">
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
     <h1>{{headline}}</h1>
-    <div class="lead hero-lead">{{lead}}</div>
+    <p class="lead hero-lead">{{lead}}</p>
   </div>
     <div class="hero-slope" aria-hidden="true"></div>
 </section>

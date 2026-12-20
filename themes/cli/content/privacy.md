@@ -103,18 +103,18 @@ fr_current: ''
 ## What a visit sends
 
 Your browser asks this site's host for the page, its styles and its
-scripts. Nothing is requested from another domain and no cookie is set.
+scripts. The site asks no other domain for anything and sets no cookie.
 
 ## What your browser keeps
 
-If you choose a light or dark colour scheme with the Theme button, the
-choice is saved in your browser's local storage under the key `theme`.
-It stays on your device; switch back to System to remove it.
+You can pick a light or dark scheme with the Theme button. Your browser
+then keeps that choice in local storage, under the key `theme`. It stays on
+your device. Switch back to System to remove it.
 
 ## Messages you send
 
 The [contact form](/contact/) asks for your name, your email address and
-a message. They go to CLI's maintainers and are used only to reply.
+a message. They go to CLI's maintainers, who use them only to reply.
 
 ## The tool itself
 

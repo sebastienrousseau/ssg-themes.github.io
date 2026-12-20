@@ -167,19 +167,19 @@ fr_current: ' aria-current="true"'
 ---
 ## Utiliser ce site
 
-Ces pages décrivent CLI, un outil d'exemple en ligne de commande. Elles
-sont fournies en l'état, à titre d'information. Le script d'installation,
+Ces pages décrivent CLI, un outil d'exemple en ligne de commande. Nous les
+proposons telles quelles, à titre d'information. Le script d'installation,
 les noms de compte et les hébergeurs Git qui y figurent sont des
 exemples sur example.com, pas un logiciel à télécharger.
 
 ## Des noms fictifs
 
-Le produit CLI et son éditeur, Example Co, sont inventés pour cette
+Nous avons inventé le produit CLI et son éditeur, Example Co, pour cette
 démonstration. Un vrai site construit avec le thème remplace les deux dans
 l'en-tête de ses pages.
 
 ## Réutiliser le thème
 
-Les gabarits et les textes d'exemple du thème CLI sont publiés sous
-licence MIT : copiez-les, modifiez-les et publiez-les sur votre propre
-site, en gardant l'avis de licence avec les fichiers.
+Les gabarits et les textes d'exemple du thème CLI relèvent de la licence
+MIT. Copiez-les, modifiez-les et publiez-les sur votre propre site.
+Gardez l'avis de licence avec les fichiers.

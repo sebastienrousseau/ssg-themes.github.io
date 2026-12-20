@@ -2159,7 +2159,7 @@ html { scroll-padding-block-start: 6.854rem; }
 }
 .sh-news a:hover { border-color: var(--focus); color: var(--ink); }
 .sh-news-tag { padding: 0 var(--space-2xs); border-radius: var(--space-3xs); background: var(--accent-soft); color: var(--on-accent-soft); font-weight: 700; line-height: 1.618; white-space: nowrap; }
-.sh-facts { margin: var(--space-s) 0 0; color: var(--ink-muted); font-size: var(--step--1); }
+.sh-facts { margin: var(--space-s) 0 0; color: var(--ink-muted); font-size: 1rem; }
 
 /* Install box: every method stacked without scripting; tabs with it. */
 .sh-install { margin-block-start: var(--space-s); max-inline-size: 34rem; }
@@ -2309,7 +2309,7 @@ pre.sh-tree { margin: 0; padding: var(--space-xs) var(--space-s); border: 1px so
 .sh-crumbs li + li::before { content: "/"; margin-inline-end: var(--space-2xs); color: var(--ink-muted); }
 .sh-crumbs a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; min-width: 2.75rem; color: var(--accent); }
 .sh-crumbs span[aria-current] { display: inline-flex; align-items: center; min-height: 2.75rem; color: var(--ink); }
-.sh-docs-meta { display: flex; flex-wrap: wrap; gap: 0 var(--space-s); align-items: center; margin: var(--space-m) 0 0; padding-block-start: var(--space-xs); border-block-start: 1px solid var(--line-soft); color: var(--ink-muted); font-size: var(--step--1); }
+.sh-docs-meta { display: flex; flex-wrap: wrap; gap: 0 var(--space-s); align-items: center; margin: var(--space-m) 0 0; padding-block-start: var(--space-xs); border-block-start: 1px solid var(--line-soft); color: var(--ink-muted); font-size: 1rem; }
 .sh-docs-meta a { display: inline-flex; align-items: center; min-height: 2.75rem; }
 .sh-pager { display: grid; gap: var(--space-s); margin-block-start: var(--space-s); }
 .sh-pager-link { display: flex; flex-direction: column; gap: 0; padding: var(--space-xs) var(--space-s); border-radius: var(--radius); border: 1px solid var(--line-soft); background: var(--surface); color: var(--ink); text-decoration: none; }
@@ -2401,7 +2401,8 @@ pre.sh-tree { margin: 0; padding: var(--space-xs) var(--space-s); border: 1px so
   /* The menu is the measure divided by phi squared; the article keeps
      the measure. */
   .sh-docs-layout { grid-template-columns: var(--side) minmax(0, 1fr); gap: var(--space-l); align-items: start; }
-  .sh-docs-nav { position: sticky; top: 6.854rem; }
+  .sh-docs-nav { position: sticky; top: 6.854rem; grid-column: 1; grid-row: 1; }
+  .sh-docs-article { grid-column: 2; grid-row: 1; }
 }
 
 @media (min-width: 80rem) {

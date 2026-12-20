@@ -109,9 +109,8 @@ publish releases.
 ## How are releases numbered?
 
 Each release has a major and a minor number. A major release may rename a
-command or a flag, so the [changelog](/changelog/) lists those changes
-first: check your scripts and scheduled syncs against it before you
-upgrade.
+command or a flag. The [changelog](/changelog/) lists those changes first.
+Check your scripts and scheduled syncs against it before you upgrade.
 
 ## Where can I ask a question?
 
