@@ -18,7 +18,7 @@ A gallery theme for a single-purpose online generator tool. The tool is the hero
 | File | Role |
 | --- | --- |
 | `_layouts/base.html` | Shell: head, CSP, social tags, JSON-LD (`WebSite`, `WebPage`), header, main, footer |
-| `_layouts/header.html` | Die logo and brand, five section links, search, language link, colour-mode control |
+| `_layouts/header.html` | Theme mark and brand, five section links, search, language link, colour-mode control |
 | `_layouts/footer.html` | Brand, tagline, tool, project and legal columns, word-list credit, fine print |
 | `_layouts/index.html` | The generator and the sections above |
 | `_layouts/page.html`, `contact.html`, `404.html` | Text page, contact form, not-found page |
