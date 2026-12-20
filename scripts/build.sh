@@ -133,11 +133,6 @@ build_theme() {
 
   python3 scripts/publish_404.py "public/${theme}"
 
-  # Build Almanac's sitemap from indexable canonicals and omit dates until
-  # reliable modification dates are available.
-  if [[ "${theme}" == "almanac" ]]; then
-    python3 "themes/${theme}/sitemap.py" "public/${theme}/sitemap.xml"
-  fi
 
   # The stylesheet and scripts that live in `_layouts/` beside the templates
   # referencing them are staged and fingerprinted by the generator itself, so
@@ -194,6 +189,17 @@ build_theme() {
     python3 scripts/rebase_links.py "public/${theme}" "/${theme}/"
   fi
   python3 scripts/inject_return_pill.py "public/${theme}"
+
+  # Canonical hreflang, og:url and social descriptions, and no stray
+  # per-folder sitemaps: generator faults; see the script's header.
+  python3 scripts/seo_head.py "public/${theme}"
+
+  # ssg 0.0.77 writes an empty sitemap.xml (publish_404.py then leaves the
+  # home page alone in it), so search engines were offered one URL per
+  # theme. List every indexable canonical page instead, without the dates
+  # the generator cannot be trusted to assign. Runs after every pass that
+  # writes pages or canonicals.
+  python3 scripts/sitemap.py "public/${theme}/sitemap.xml"
 }
 
 mkdir -p public
