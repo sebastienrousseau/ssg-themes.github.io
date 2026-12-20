@@ -42,19 +42,19 @@ nf_eyebrow: "404"
 nf_h: "That page is not here"
 nf_lead: "The link may be old, or the post may have been renamed. The archive lists everything that exists."
 nf_cta: "Back to the blog"
-footer_note: "A blog theme for Static Site Generator, published under MIT."
+footer_note: "A typographic blog theme for Static Site Generator, published under MIT. Ada Whitfield is a fictional sample author."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
+screenshot_alt: "The Quill home page: a large wordmark, a full-bleed photograph and a two-column header for the featured essay."
 translation_key: "post-1"
-title: "Measuring instead of claiming — Quill"
+title: "Measuring instead of claiming | Quill"
 description: "A stylesheet can declare a rule that matches nothing, and read as correct for months."
-keywords: "blog, craft"
+keywords: "css testing, computed style, browser measurement"
 post_title: "Measuring instead of claiming"
 post_cat: "Craft"
 post_author: "Ada Whitfield"
 post_date: "21 August 2026"
 post_iso: "2026-08-21"
-post_read: "6 min read"
+post_read: "2 min read"
 prev_href: "/quill/archive/"
 prev_label: "Archive"
 next_href: "/quill/posts/the-cost-of-a-sticky-header/"
@@ -78,7 +78,7 @@ Consider a rule meant to put space between paragraphs:
 
 It reads correctly. It is also inert when the generator wraps rendered
 Markdown in an element of its own, because then the paragraphs are not
-children of `.prose` — they are grandchildren, and the child combinator does
+children of `.prose`. They are grandchildren, and the child combinator does
 not reach them.
 
 Nothing complains. The stylesheet parses, the page renders, and the spacing
@@ -95,7 +95,7 @@ Zero, where the design called for forty pixels.
 
 Reading a diff tells you what a rule says, not whether it applies. Both
 require knowing the shape of the DOM the rule will meet, and that shape is
-decided somewhere else — by a generator, a component, a wrapper added six
+decided somewhere else: by a generator, a component, a wrapper added six
 months ago for an unrelated reason.
 
 > A rule you have read is not a rule you have verified.

@@ -1,8 +1,8 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Products — Prism"
-description: "The six modules of a fictional platform — ledger, treasury, billing, settlements, risk and static delivery — as a worked example of Prism’s page layout."
+title: "Products | Prism financial infrastructure theme"
+description: "The six modules of a fictional payments platform: ledger, treasury, billing, settlements, risk and static delivery, set in Prism’s page layout."
 keywords: "prism products page, fintech product page example, ssg theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -76,7 +76,7 @@ ui_governance_2: "Governance"
 ui_security: "Security"
 ui_accessibility: "Accessibility"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systems operational — 99.999% availability, trailing year. Illustrative."
+ui_systems_operational_99_999: "Systems operational: 99.999% availability, trailing year. Illustrative."
 ui_made_with_ssg: "Made with SSG"
 ui_language: "Language"
 locale_path: "/prism/"
@@ -89,44 +89,49 @@ slug_developers: "developers"
 slug_governance: "governance"
 slug_products: "products"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_company: "Company"
+ui_footer_note: "A demonstration theme: the company, the products, the partners and the figures on these pages are illustrative and describe no real business."
 ---
 
 ## Core Ledger Engine
 
-An immutable double-entry ledger that records millions of daily asset
-movements with a cryptographic audit trail. Every posting is balanced at
-write time, so reconciliation is a read rather than a nightly job, and a
-balance is never a fortnight behind the entries that produced it.
+An immutable double-entry ledger that records every asset movement with a
+cryptographic audit trail. Each posting is balanced at write time, so
+reconciliation is a read rather than a nightly job, and a balance is never
+a fortnight behind the entries that produced it.
 
 ## Global Treasury
 
-Multi-currency reserve balances across 140 jurisdictions, with automated FX
-hedging and inter-entity rebalancing. Liquidity moves to where it is needed
-before the cut-off, not after the shortfall shows up in a report.
+Multi-currency reserve balances across many jurisdictions, with automated
+FX hedging and inter-entity rebalancing. Liquidity moves to where it is
+needed before the cut-off, not after the shortfall shows up in a report.
 
 ## Subscription Billing
 
 Recurring billing for seat-based tiers, consumption meters and hybrid
-contracts, with automated tax remittance and dunning that retries on a
-schedule you can read. An invoice is generated from the same records the
-usage was metered against, so the two cannot disagree.
+contracts, with tax remittance and dunning that retries on a schedule you
+can read. An invoice is generated from the same records the usage was
+metered against, so the two cannot disagree.
 
 ## Marketplace Settlements
 
-Payouts to tens of thousands of vendors and service providers, with
-programmable split fees and local bank rails in each market. A platform
-fee, a tax withholding and a vendor share are one instruction, settled
-atomically or not at all.
+Payouts to large vendor networks, with programmable split fees and local
+bank rails in each market. A platform fee, a tax withholding and a vendor
+share are one instruction, settled atomically or not at all.
 
 ## Risk & Heuristic Guard
 
-Adaptive models score each transaction in under twenty milliseconds, with
-every decision explained in terms an operations team can act on. A block is
-a sentence, not a score.
+Adaptive models score each transaction before it settles, and every
+decision is explained in terms an operations team can act on. A block is a
+sentence, not a score.
 
 ## Static Frontend Architecture
 
-Deterministic static delivery for the customer-facing surfaces: no layout
-shift, subresource integrity on every asset, and a content security policy
+Static delivery for the customer-facing surfaces: images with intrinsic
+dimensions, subresource integrity on scripts, and a content security policy
 that admits nothing from another origin. It is the architecture this theme
 is built with, which is why the claim can be checked rather than asserted.
+
+All six modules are sample content for a fictional company.

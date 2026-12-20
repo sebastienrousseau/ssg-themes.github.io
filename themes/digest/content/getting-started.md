@@ -1,7 +1,7 @@
 ---
 name: "Digest"
 short_name: "Digest"
-title: "Getting started | Digest"
+title: "Getting started: hash your first password | Digest"
 description: "Add Digest to a project, hash a password under the recommended policy, verify it and save the upgraded hash."
 keywords: "getting started, install, hash a password"
 author: "SSG Theme Suite"

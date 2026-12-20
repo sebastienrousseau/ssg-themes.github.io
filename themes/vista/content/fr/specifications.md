@@ -1,9 +1,9 @@
 ---
 name: "Vista"
 short_name: "VS"
-title: "Spécifications — Vista"
-description: "Les chiffres du produit fictif Vista, énoncés simplement et dans un tableau lisible au clavier."
-keywords: "vista specifications page, product spec page example"
+title: "Spécifications | Vista, thème d'informatique spatiale"
+description: "Silicium, optique, capteurs et matériaux d'un casque fictif : un exemple de la façon dont Vista présente un tableau de caractéristiques."
+keywords: "vista, page spécifications, fiche technique, exemple de tableau"
 author: "SSG Theme Suite"
 date: "2026-09-16"
 news_publication_date: "2026-09-16"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_specs: "true"
 eyebrow: "Spécifications"
 headline: "Les chiffres, sans emphase"
-lead: "Des valeurs illustratives, présentées dans un tableau que l'on peut lire, trier et parcourir au clavier."
+lead: "Des valeurs illustratives pour un appareil qui n'existe pas, présentées pour montrer comment le thème compose un tableau de caractéristiques."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -41,35 +41,42 @@ translation_key: "specs"
 slug_contact: "contact"
 slug_features: "fonctionnalites"
 slug_specs: "specifications"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_product: "Produit"
+ui_feeds: "Flux"
+ui_footer_note: "Thème de démonstration : l'appareil, ses caractéristiques et les chiffres de ces pages sont fictifs et ne décrivent aucun produit réel."
 ---
-## Silicon
 
-Two processors. One runs the system; the second does nothing but process
-the sensor array, which is why the picture reaches the panels before the
-inner ear registers a delay.
+## Silicium
 
-| Component | Figure |
+Deux processeurs. L'un fait tourner le système ; le second ne fait que
+traiter les capteurs, et c'est pourquoi l'image atteint les écrans avant
+que l'oreille interne ne perçoive le moindre retard.
+
+| Composant | Valeur |
 | --- | --- |
-| Sensor-to-photon latency | 12 ms |
-| Cameras and sensors | 17 |
+| Latence capteur-photon | 12 ms |
+| Caméras et capteurs | 17 |
 | Microphones | 6 |
-| Sustained refresh | 90–100 Hz |
+| Fréquence soutenue | 90 à 100 Hz |
 
-## Optics
+## Optique
 
-| Component | Figure |
+| Composant | Valeur |
 | --- | --- |
-| Pixels, both panels | 23 million |
-| Panel size | 27.5 mm diagonal |
-| Colour | Wide gamut, 92% DCI-P3 |
+| Pixels, deux écrans | 23 millions |
+| Taille d'écran | 27,5 mm de diagonale |
+| Couleur | Gamut étendu, 92 % DCI-P3 |
 
-## Materials and fit
+## Matériaux et ajustement
 
-An aluminium frame, a woven band and a light seal in three depths. The
-weight sits on the cheekbones rather than the bridge of the nose, which is
-the difference between forty minutes and four hours.
+Un cadre en aluminium, un bandeau tissé et un joint occultant en trois
+profondeurs. Le poids repose sur les pommettes plutôt que sur l'arête du
+nez, et c'est ce qui décide combien de temps le casque reste confortable.
 
-## What is not claimed
+## Ce qui n'est pas affirmé
 
-Nothing on this page describes a real product. The theme is the deliverable;
-the device is a way to exercise it.
+Rien sur cette page ne décrit un produit réel. Le livrable, c'est le thème ;
+le casque n'est qu'un moyen de le mettre à l'épreuve.

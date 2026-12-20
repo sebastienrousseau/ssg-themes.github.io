@@ -1,9 +1,9 @@
 ---
 name: "Launch"
 short_name: "Launch"
-title: "Contact | Launch"
-description: "Send a question or feedback about Your tool or this website."
-keywords: "contact, support, feedback"
+title: "Contact the Launch maintainers | Launch"
+description: "Ask a question or send feedback about Launch. Bugs go to the issue tracker and security problems go privately to the maintainers."
+keywords: "launch contact, support, feedback"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -12,7 +12,7 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Get in touch"
+headline: "Ask the Launch maintainers"
 lead: "For bugs and feature requests, an issue reaches the maintainers and helps the next person with the same question."
 form_action: "https://example.com/contact"
 brand_mark: "L"
@@ -24,15 +24,15 @@ og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Your tool"
+app_name: "Launch"
 app_description: "A command-line developer tool that builds a project and checks the result before it ships."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
-repo_url: "https://example.com/your-tool/source/"
+repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
-package_url: "https://example.com/your-tool/download/"
-package_label: "Download your-tool"
-api_url: "https://example.com/your-tool/api/"
+package_url: "https://example.com/launch/download/"
+package_label: "Download Launch"
+api_url: "https://example.com/launch/api/"
 author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
@@ -52,11 +52,13 @@ foot_feature_6_label: "Platforms"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your tool is free software under the MIT licence."
+licence_note: "Launch is free software under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
+
 - **Bugs and feature requests:** open an issue in the
-  [project's tracker](https://example.com/your-tool/source/).
+  [project's tracker](https://example.com/launch/source/), with the output
+  of `launch --version`.
 - **Security problems:** report them privately, as the
   [security page](/security/) explains. Do not use this form or a public
   issue.

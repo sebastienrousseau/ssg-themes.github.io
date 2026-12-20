@@ -13,10 +13,10 @@ schema: "page"
 changefreq: "weekly"
 eyebrow: "Open source, written in Rust"
 headline: "A developer tool that checks what it builds"
-lead: "your-tool builds your project, checks the result on every run and ships releases you can verify. Replace this copy with your own product's."
+lead: "Launch builds your project, checks the result on every run and ships releases you can verify. Replace this copy with your own product's."
 hero_code_caption: "From nothing to a checked build"
-hero_code: "# Install your-tool with your package manager, then:\nyour-tool --version\n\n# Set up a project\nyour-tool init my-project\ncd my-project\n\n# Build it, then check the result\nyour-tool build\nyour-tool check"
-numbers_title: "What your-tool ships"
+hero_code: "# Install launch with your package manager, then:\nlaunch --version\n\n# Set up a project\nlaunch init my-project\ncd my-project\n\n# Build it, then check the result\nlaunch build\nlaunch check"
+numbers_title: "What Launch ships"
 numbers_lead: "Sample figures: replace them with numbers you can back up."
 metric_1_value: "4"
 metric_1_title: "Commands"
@@ -34,7 +34,7 @@ feature_1_text: "Only the files a change affects are rebuilt, so a small edit gi
 feature_1_href: "features/#fast-builds"
 feature_1_link: "How builds work"
 feature_2_title: "Checks before you ship"
-feature_2_text: "your-tool check reports problems with a file and a line number, and exits non-zero on an error."
+feature_2_text: "The launch check command reports problems with a file and a line number, and exits non-zero on an error."
 feature_2_href: "features/#checks-before-you-ship"
 feature_2_link: "What it checks"
 feature_3_title: "Plain configuration"
@@ -55,18 +55,18 @@ feature_6_href: "features/#runs-anywhere"
 feature_6_link: "Supported platforms"
 commands_eyebrow: "Commands"
 commands_title: "Build, check, release"
-commands_lead: "Three of the commands in your-tool."
-command_1_badge: "your-tool build"
+commands_lead: "Three of the commands in launch."
+command_1_badge: "launch build"
 command_1_title: "Build the project"
 command_1_text: "Builds the project into its output directory and prints a summary."
 command_1_href: "documentation/#subcommands"
 command_1_link: "All commands"
-command_2_badge: "your-tool check"
+command_2_badge: "launch check"
 command_2_title: "Check without writing"
 command_2_text: "Runs every check and writes no output, so it is safe in CI."
 command_2_href: "documentation/#subcommands"
 command_2_link: "All commands"
-command_3_badge: "your-tool release"
+command_3_badge: "launch release"
 command_3_title: "Package a release"
 command_3_text: "Builds release packages with their checksums and signatures."
 command_3_href: "security/#how-do-i-check-a-download"
@@ -92,15 +92,15 @@ og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Your tool"
+app_name: "Launch"
 app_description: "A command-line developer tool that builds a project and checks the result before it ships."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
-repo_url: "https://example.com/your-tool/source/"
+repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
-package_url: "https://example.com/your-tool/download/"
-package_label: "Download your-tool"
-api_url: "https://example.com/your-tool/api/"
+package_url: "https://example.com/launch/download/"
+package_label: "Download Launch"
+api_url: "https://example.com/launch/api/"
 author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
@@ -120,22 +120,22 @@ foot_feature_6_label: "Platforms"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your tool is free software under the MIT licence."
+licence_note: "Launch is free software under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
-## What is Your tool?
+## What is Launch?
 
-Your tool, or `your-tool`, is the sample product of this theme: a free,
+Launch, or `launch`, is the sample product of this theme: a free,
 open-source command-line tool for developers. Replace this section with a
 plain description of what your product does and who it is for.
 
 ## How do I install it?
 
-Install `your-tool` with your package manager, or download a signed package
-from the [download page](https://example.com/your-tool/download/). The
+Install `launch` with your package manager, or download a signed package
+from the [download page](https://example.com/launch/download/). The
 [getting started guide](/getting-started/) goes from there to a first build.
 
 ## Where is the reference?
 
 The [command reference](/documentation/) lists every command, and the API
-reference is at [example.com](https://example.com/your-tool/api/).
+reference is at [example.com](https://example.com/launch/api/).

@@ -1,9 +1,9 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Kinetic — thème marketing de plateforme de travail pour SSG"
-description: "Un thème marketing SaaS multiproduit : en-tête, visite de plateforme à onglets, grille de fonctionnalités et tableau tarifaire, avec des couleurs validées AAA et rien chargé depuis le serveur d'un tiers."
-keywords: "kinetic, ssg theme, saas marketing theme, work platform, static site generator"
+title: "Kinetic | Thème marketing de plateforme de travail"
+description: "Thème marketing pour un SaaS multiproduit : visite de plateforme à onglets, grille de fonctionnalités et tableau tarifaire, utilisables sans JavaScript."
+keywords: "kinetic, thème ssg, thème marketing saas, plateforme de travail, générateur de site statique"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -81,31 +81,42 @@ slug_contact: "contact"
 slug_platform: "plateforme"
 slug_pricing: "tarifs"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_feeds: "Flux"
+ui_pricing: "Tarifs"
+ui_footer_note: "Thème de démonstration : le produit, les clients et les chiffres de ces pages sont fictifs et ne décrivent aucune entreprise réelle."
+kin_tabs_label: "Surfaces de la plateforme"
+kin_tab_plan: "Planifier"
+kin_tab_build: "Construire"
+kin_tab_review: "Relire"
+kin_tab_report: "Mesurer"
+kin_product: "Produit"
 ---
 
 ## Ce qu'est ce thème
 
-Kinetic est la vitrine marketing d'une plateforme de travail fictive. Le
-produit, les clients et les chiffres sont illustratifs : ils existent pour
-exercer les composants, non pour décrire une entreprise réelle.
+Kinetic est le site marketing d'une plateforme de travail fictive. Le
+produit, les clients et les chiffres sont illustratifs : ils servent à
+faire travailler les composants, non à décrire une entreprise réelle.
 
-La catégorie à laquelle il appartient — le marketing SaaS multiproduit —
-recourt d'ordinaire aux dégradés saturés et aux très grands corps. Kinetic
-garde les deux, mais cantonne les dégradés à la décoration. Rien de lisible
-n'est jamais posé dessus, car un dégradé ne peut pas être contrôlé en
-contraste, et chaque couleur porteuse de sens vient d'un jeton validé au
-niveau AAA.
+Les sites SaaS multiproduits recourent d'ordinaire aux dégradés saturés et
+aux très grands corps de texte. Kinetic garde les deux, mais cantonne les
+dégradés à la décoration. Rien de lisible n'est jamais posé dessus, car un
+dégradé ne se prête à aucun contrôle de contraste, et chaque couleur
+porteuse de sens vient d'un jeton validé au niveau AAA.
 
 ## Ce qui le distingue
 
 Deux composants sont ici des enrichissements progressifs plutôt que des
-composants exigeant JavaScript. La visite de la plateforme est constituée de
-quatre sections ordinaires qu'un petit module transforme en barre d'onglets ;
-le tableau tarifaire est un tableau mensuel complet auquel un module apprend à
-afficher les tarifs annuels. Dans les deux cas, la version sans script est la
-réponse entière, pas un repli.
+fonctions qui exigent JavaScript. La visite de la plateforme se compose de
+quatre sections ordinaires qu'un petit îlot transforme en barre d'onglets
+lorsqu'elle entre dans la fenêtre ; le tableau tarifaire est un tableau
+mensuel complet auquel un autre îlot apprend à afficher les tarifs annuels.
+Dans les deux cas, la version sans script est la réponse entière, pas un
+repli.
 
-Cette contrainte explique aussi pourquoi le balisage des onglets ne porte
-aucun `role="tab"` dans le HTML. Les rôles ARIA d'onglets promettent une
+Cette contrainte explique aussi pourquoi la visite ne porte aucun
+`role="tab"` dans son HTML. Les rôles ARIA d'onglets promettent une
 navigation aux flèches que seul le script peut assurer : l'annoncer
-statiquement sans l'honorer est pire qu'une simple pile de sections.
+d'emblée sans l'honorer serait pire qu'une simple pile de sections.

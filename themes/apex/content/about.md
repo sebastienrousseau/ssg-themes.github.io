@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Specifications — Apex"
-description: "How Apex is built: template inheritance, the token system, the accessibility gates it passes, and the browser support it targets."
-keywords: "apex specifications, ssg theme architecture, wcag 2.2, design tokens"
+title: "How Apex is built | Apex executive portfolio theme"
+description: "How Apex is built: template inheritance and partials, cascade-layered colour tokens, the WCAG criteria it targets and the browsers it supports."
+keywords: "apex theme architecture, template inheritance, design tokens, wcag 2.2"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "about"
@@ -30,7 +30,7 @@ news_publication_date: "2026-08-11"
 nav_about: "true"
 eyebrow: "Specifications"
 headline: "How Apex is put together"
-lead: "A short, honest account of the architecture, the gates, and the trade-offs."
+lead: "A short account of the templates, the tokens, the accessibility targets and the trade-offs behind them."
 label_theme_system: "System"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
@@ -49,32 +49,39 @@ base_path: "/apex/"
 en_current: ' aria-current="true"'
 fr_current: ""
 translation_key: "about"
+ui_footer_work: "Work"
+ui_footer_theme: "Theme"
+ui_footer_feeds: "Feeds"
+ui_footer_sitemap: "Sitemap"
+ui_footer_licence: "Released under the MIT licence."
+label_skip: "Skip to main content"
 ---
 
 ## Template architecture
 
-Layouts use StaticWeaver's inheritance and partials, both of which SSG has
-supported for some time:
+Every layout in `_layouts/` inherits from one document shell:
 
-- `base.html` holds the document shell and declares a `main` block.
-- Every page layout opens with `{{#extends "base"}}` and fills that block.
-- `header.html` and `footer.html` are partials, included with `{{> header}}`.
+- `base.html` holds the `<head>`, the skip link and a `main` block.
+- Each page layout opens with `{{#extends "base"}}` and fills that block.
+- `header.html` and `footer.html` are partials, pulled in with
+  `{{> header}}` and `{{> footer}}`.
 
-Page copy lives in `content/*.md` and is injected with `{{!content}}` —
-the unescaped form. The escaped `{{content}}` renders Markdown output as
-visible source text, which is why earlier releases shipped empty bodies.
+Page copy is the Markdown body of each file in `content/`, injected with
+`{{!content}}`. The `!` marks the unescaped form; plain `{{content}}` would
+print the rendered HTML as visible text.
 
 ## Design tokens
 
-Colour, type scale and spacing are custom properties in a single
-`@layer tokens` block. Layers keep specificity flat, so a site can override
-any component from its own stylesheet without `!important`.
+Colour, type scale and spacing are custom properties inside
+`@layer tokens`. The stylesheet declares its layer order once (reset,
+tokens, base, layout, components, utilities), so a site can override any
+component from its own stylesheet without `!important`.
 
-Dark mode is defined three times on purpose: once on bare `:root` for the
-light default, once inside `prefers-color-scheme: dark` guarded by
-`:root:not([data-theme="light"])`, and once on `:root[data-theme="dark"]`.
-That covers all three viewer states — explicit light, explicit dark, and
-the unstamped "follow the system" default.
+Dark mode is written three times on purpose: on `:root` for the light
+default, inside `prefers-color-scheme: dark` guarded by
+`:root:not([data-theme="light"])`, and on `:root[data-theme="dark"]`.
+That covers the three states a visitor can be in: explicit light, explicit
+dark, and following the system.
 
 ## Accessibility
 
@@ -84,14 +91,14 @@ the unstamped "follow the system" default.
 | 1.4.10 Reflow | AA | Auto-fit grids; no horizontal scroll at 320px |
 | 1.4.11 Non-text contrast | AA | Borders and focus ring gated at 3:1 |
 | 2.1.1 Keyboard | A | Every control is a real button or link |
-| 2.4.5 Multiple ways | AA | Nav, footer map, search and sitemap |
-| 2.4.7 / 2.4.13 Focus | AA / AAA | 3px `:focus-visible` ring with offset |
+| 2.4.5 Multiple ways | AA | Navigation, footer links, search and sitemap |
+| 2.4.7 / 2.4.13 Focus | AA / AAA | 3px `:focus-visible` outline with offset |
 | 2.3.3 Animation | AAA | Global `prefers-reduced-motion` block |
-| 2.5.8 Target size | AA | Controls are at least 44px |
+| 2.5.8 Target size | AA | Buttons and links are at least 44px tall |
 
 ## Browser support
 
-Apex targets browsers supporting cascade layers, container queries and
-`:focus-visible` — Chrome 111+, Firefox 128+, Safari 16.4+. Older browsers
-get an unstyled but fully readable document, since layout uses flow and
-grid rather than absolute positioning.
+Apex relies on cascade layers, container queries and `:focus-visible`,
+so it targets Chrome 111+, Firefox 128+ and Safari 16.4+. Older browsers
+get a readable document in normal flow, because nothing on the page
+depends on absolute positioning.

@@ -1,9 +1,9 @@
 ---
 name: "Launch"
 short_name: "Launch"
-title: "Getting started | Launch"
-description: "Install Your tool, set up a project, build it and check the result."
-keywords: "getting started, install, first build"
+title: "Getting started: install and first build | Launch"
+description: "Install Launch, set up a project, run a first build and check the result: from an empty machine to a built and checked project."
+keywords: "launch, getting started, install, first build"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -12,7 +12,7 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Getting started"
-headline: "Your first project with your-tool"
+headline: "Your first project with Launch"
 lead: "From nothing installed to a built and checked project."
 nav_docs: "true"
 brand_mark: "L"
@@ -24,15 +24,15 @@ og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Your tool"
+app_name: "Launch"
 app_description: "A command-line developer tool that builds a project and checks the result before it ships."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
-repo_url: "https://example.com/your-tool/source/"
+repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
-package_url: "https://example.com/your-tool/download/"
-package_label: "Download your-tool"
-api_url: "https://example.com/your-tool/api/"
+package_url: "https://example.com/launch/download/"
+package_label: "Download Launch"
+api_url: "https://example.com/launch/api/"
 author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
@@ -52,37 +52,37 @@ foot_feature_6_label: "Platforms"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your tool is free software under the MIT licence."
+licence_note: "Launch is free software under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## How do I install it?
 
-Install `your-tool` with your package manager, or download a release
-package from the [download page](https://example.com/your-tool/download/),
+Install `launch` with your package manager, or download a release
+package from the [download page](https://example.com/launch/download/),
 and check it as the [security page](/security/#how-do-i-check-a-download)
 shows.
 
 ```bash
-your-tool --version
+launch --version
 ```
 
 ## How do I start a project?
 
 ```bash
-your-tool init my-project
+launch init my-project
 cd my-project
 ```
 
 ## How do I build it?
 
 ```bash
-your-tool build
+launch build
 ```
 
 ## How do I check it?
 
 ```bash
-your-tool check
+launch check
 ```
 
 Run the check before you ship, and fix each finding it reports.

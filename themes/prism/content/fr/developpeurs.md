@@ -1,9 +1,9 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Développeurs — Prism"
+title: "Développeurs | Prism, thème d'infrastructure financière"
 description: "Spécifications OpenAPI, SDK typés et bac à sable local : ce dont une équipe a besoin pour intégrer la plateforme."
-keywords: "prism developers page, api documentation example, ssg theme code block"
+keywords: "prism, page développeurs, exemple de documentation d'api, bloc de code"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_developers: "true"
 eyebrow: "Développeurs"
 headline: "Intégrer en quelques minutes"
-lead: "Des spécifications propres, des SDK typés et un bac à sable qui tient dans un binaire."
+lead: "Des SDK typés, une spécification OpenAPI et un bac à sable local. Le code ci-dessous est illustratif et n'appelle aucun service réel : il montre comment le thème présente un bloc de code."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -76,7 +76,7 @@ ui_governance_2: "Gouvernance"
 ui_security: "Sécurité"
 ui_accessibility: "Accessibilité"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systèmes opérationnels — 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
+ui_systems_operational_99_999: "Systèmes opérationnels : 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
 ui_made_with_ssg: "Réalisé avec SSG"
 ui_language: "Langue"
 locale_path: "/prism/fr/"
@@ -89,19 +89,24 @@ slug_developers: "developpeurs"
 slug_governance: "gouvernance"
 slug_products: "produits"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_footer_note: "Thème de démonstration : l'entreprise, les produits, les partenaires et les chiffres de ces pages sont fictifs et ne décrivent aucune activité réelle."
 ---
-## API Documentation
 
-Every endpoint is described in an OpenAPI 3.1 document, from which the
-reference pages, the SDK types and the request validator are all generated.
-There is one source, so the documentation cannot describe a field the API
-no longer accepts.
+<h2 id="api-documentation">Documentation de l'API</h2>
 
-## SDKs & CLI
+Chaque point d'accès est décrit dans un document OpenAPI 3.1, dont sont
+tirés les pages de référence, les types des SDK et le validateur de
+requêtes. La source est unique : la documentation ne peut pas décrire un
+champ que l'API n'accepte plus.
 
-Client libraries for TypeScript, Python, Rust and Go, each generated from
-the same specification and each shipped with its types. A settlement in the
-TypeScript client looks like this:
+<h2 id="sdks-and-cli">SDK et ligne de commande</h2>
+
+Des bibliothèques clientes pour TypeScript, Python, Rust et Go, toutes
+générées à partir de la même spécification et livrées avec leurs types.
+Voici un règlement passé avec le client TypeScript :
 
 ```ts
 import { PrismClient } from "@prism/sdk";
@@ -111,31 +116,32 @@ const prism = new PrismClient({
   environment: "sandbox",
 });
 
-const settlement = await prism.treasury.settlements.create({
+const reglement = await prism.treasury.settlements.create({
   sourceAccount: "acct_prime_9421",
   destinationAccount: "acct_meridian_0814",
   amount: { value: 45_000_000, currency: "EUR" },
-  compliance: { esgTracking: true, auditTag: "Q3_CAPITAL" },
+  compliance: { esgTracking: true, auditTag: "T3_CAPITAL" },
 });
 
-console.log(settlement.referenceId);
+console.log(reglement.referenceId);
 ```
 
-## Real-time Webhooks
+<h2 id="real-time-webhooks">Webhooks en temps réel</h2>
 
-Event streams are signed with a per-endpoint key and delivered with an
-idempotency header, so a retry can be recognised rather than processed
-twice. Delivery is retried on an exponential schedule for 72 hours and
-every attempt is visible in the dashboard.
+Les flux d'événements sont signés avec une clé propre à chaque point de
+réception et livrés avec un en-tête d'idempotence : une nouvelle tentative
+se reconnaît au lieu d'être traitée deux fois. La livraison est retentée
+selon un calendrier exponentiel pendant 72 heures, et chaque tentative
+reste visible dans le tableau de bord.
 
-## Static Architecture
+<h2 id="static-architecture">Architecture statique</h2>
 
-The customer-facing surfaces are compiled ahead of time and served as
-static files with subresource integrity. The theme you are reading is built
-the same way, by the same generator, and passes the same gates.
+Les interfaces destinées aux clients sont compilées à l'avance et servies
+sous forme de fichiers statiques. Le thème que vous lisez est construit de
+la même façon, par le même générateur, et passe les mêmes contrôles.
 
-## Local Sandbox
+<h2 id="local-sandbox">Bac à sable local</h2>
 
-A single binary runs the whole platform locally with deterministic test
-data: fixed exchange rates, a clock you can set, and every failure mode
-reachable by a documented account number.
+Un seul binaire fait tourner toute la plateforme en local avec des données
+de test déterministes : des taux de change fixes, une horloge réglable et
+chaque cas d'échec accessible par un numéro de compte documenté.

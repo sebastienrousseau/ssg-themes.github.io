@@ -4,7 +4,7 @@ Executive portfolio theme for consultants, directors and advisors. Five page typ
 
 ![Apex screenshot](images/screenshot.png)
 
-- **Demo:** <https://ssg-themes.github.io/apex/>
+- **Demo:** <https://themes.static-site-generator.com/apex/>
 - **Licence:** MIT
 - **Requires:** ssg 0.0.50+
 
@@ -35,7 +35,7 @@ stylesheet on any site published under a sub-path.
 | `index` | Home page: hero, metric grid, prose |
 | `projects` | Case-study index |
 | `frameworks` | Method and conventions |
-| `about` | Specifications |
+| `about` | How the theme is built |
 | `contact` | Contact form posting to `form_action` |
 | `page` | Generic interior page |
 | `404` | Not-found page |
@@ -54,12 +54,11 @@ A missing or mistyped required field fails the build.
 | --- | --- |
 | `title`, `description` | `<title>`, meta description, JSON-LD |
 | `layout` | Which layout renders the page |
-| `permalink` | Canonical URL for this page |
 | `date` | Publication date (ISO 8601) |
-| `base_path` | Root-relative prefix for internal links, e.g. `/apex/` |
-| `site_url` | Absolute site root, used in JSON-LD |
+| `base_path` | Root-relative prefix for the language switcher, e.g. `/apex/` |
 | `eyebrow`, `headline`, `lead` | The three elements each page opens with |
 | `nav_*` | Marks the current item with `aria-current="page"` |
+| `ui_*`, `cf_*`, `ape_*` | Interface strings (footer, form, metric cards), set per language |
 
 Page copy is the Markdown body, injected with `{{!content}}`. Note the
 `!` — it is the unescaped form. Plain `{{content}}` renders Markdown

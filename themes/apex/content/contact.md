@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Contact — Apex"
-description: "How to get in touch, and what happens to what you send."
-keywords: "apex contact, enquiries"
+title: "Send an enquiry | Apex executive portfolio theme"
+description: "The Apex enquiry page: a three-field form a prospective client uses to describe an engagement, posting to an endpoint you set in front matter."
+keywords: "apex contact form, consulting enquiry form"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "contact"
@@ -29,8 +29,8 @@ form_origin: "https://example.com"
 news_publication_date: "2026-08-11"
 nav_contact: "true"
 eyebrow: "Contact"
-headline: "Start a conversation"
-lead: "Tell us what you are building and we will point you at the right starting configuration."
+headline: "Open an engagement enquiry"
+lead: "On a finished site, this is how a prospective client reaches you: a name, an address and a few lines about the engagement."
 form_action: "https://example.com/your-form-endpoint"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -50,12 +50,24 @@ base_path: "/apex/"
 en_current: ' aria-current="true"'
 fr_current: ""
 translation_key: "contact"
+ui_footer_work: "Work"
+ui_footer_theme: "Theme"
+ui_footer_feeds: "Feeds"
+ui_footer_sitemap: "Sitemap"
+ui_footer_licence: "Released under the MIT licence."
+cf_label_name: "Your name"
+cf_label_email: "Email address"
+cf_hint_email: "Used only to reply to this enquiry."
+cf_label_message: "The engagement in a few lines"
+cf_submit: "Send enquiry"
+label_skip: "Skip to main content"
 ---
 
-Replace `form_action` in `content/contact.md` with your own endpoint before
-you deploy. Any service that accepts a standard `POST` will work — the
-theme ships no JavaScript for this form, so it degrades to a normal browser
-submission.
+In this demo the form posts to a placeholder at `example.com`, so nothing
+you type here reaches anyone. On your own site, set `form_action` in this
+page's front matter and `form_origin` on every page to your form service.
+Any endpoint that accepts a standard `POST` works.
 
-Nothing you enter is stored by the theme, and no third-party script runs on
-this page.
+The form needs no JavaScript: it is a plain HTML form with labelled
+fields, and the browser submits it as it would any other. The theme
+stores nothing and runs no third-party script on this page.

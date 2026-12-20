@@ -1,9 +1,9 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Solutions — Kinetic"
-description: "Comment Kinetic s'organise par équipe, du produit au marketing et aux opérations."
-keywords: "kinetic solutions page, use case example"
+title: "Solutions | Kinetic, thème de plateforme de travail"
+description: "Des points d'entrée par équipe pour une plateforme de travail fictive, du produit au marketing, aux opérations et à l'ingénierie."
+keywords: "kinetic, solutions par équipe, modèles d'équipe, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -45,24 +45,31 @@ slug_contact: "contact"
 slug_platform: "plateforme"
 slug_pricing: "tarifs"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_feeds: "Flux"
+ui_pricing: "Tarifs"
+ui_footer_note: "Thème de démonstration : le produit, les clients et les chiffres de ces pages sont fictifs et ne décrivent aucune entreprise réelle."
 ---
-## Product teams
 
-A roadmap that survives contact with a shipping date, because the roadmap
-and the tickets are the same records. Moving a date moves the thing the date
-was attached to.
+## Équipes produit
 
-## Marketing teams
+Une feuille de route qui résiste à une date de livraison, parce que la
+feuille de route et les tickets sont les mêmes enregistrements. Déplacer une
+date déplace ce à quoi elle était rattachée.
 
-A campaign calendar with the assets attached to the dates, so the question
-"what is going out on Thursday" has one answer rather than three.
+## Équipes marketing
 
-## Operations teams
+Un calendrier de campagnes où les contenus sont attachés aux dates : la
+question « qu'est-ce qui part jeudi ? » a une seule réponse, et non trois.
 
-Recurring work that does not depend on anyone remembering it, and a record
-of what happened the last forty times it ran.
+## Équipes opérations
 
-## Engineering teams
+Un travail récurrent qui ne dépend de la mémoire de personne, et la trace
+de ce qui s'est passé lors des quarante dernières exécutions.
 
-Incidents that leave a written trail without anyone writing a report. The
-timeline is assembled from the record, not from memory.
+## Équipes d'ingénierie
+
+Des incidents qui laissent une trace écrite sans que personne ne rédige de
+rapport. La chronologie se reconstitue à partir des enregistrements, pas
+des souvenirs.

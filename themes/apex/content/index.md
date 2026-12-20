@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Apex | Consulting portfolio template for SSG"
-description: "Lead with a project photograph, show outcomes with a metrics grid, and give prospective clients a clear route to your services and contact page."
-keywords: "apex, ssg theme, static site generator, portfolio theme, accessible theme"
+title: "Apex | Executive portfolio theme for SSG"
+description: "Apex is a portfolio theme for consultants, directors and advisors: a photo-led hero, a metric grid with a source under every figure, and an enquiry form."
+keywords: "executive portfolio theme, consulting website, ssg theme, accessible portfolio"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "index"
@@ -58,41 +58,47 @@ ape_wcag_2_2_conformance: "WCAG 2.2 conformance"
 ape_verified_by_axe_core: "Verified by axe-core and"
 ape_third_party_requests: "Third-party requests"
 ape_no_cdn_no_webfont: "No CDN, no webfont host, no analytics. Everything ships from your own origin."
-ape_lt_7_nbsp_kb: "&lt;7&nbsp;KB"
+ape_lt_7_nbsp_kb: "&lt;20&nbsp;KB"
 ape_heaviest_page_compressed: "Heaviest page, compressed"
-ape_html_plus_the_fingerprinted: "HTML plus the fingerprinted CSS and JS it references. Enforced at 20&nbsp;KB by"
+ape_html_plus_the_fingerprinted: "HTML plus the fingerprinted CSS and JS it references, held under that budget on every build by"
 ape_cumulative_layout_shift: "Cumulative layout shift"
 ape_every_image_carries_intrinsic: "Every image carries intrinsic dimensions; no late-loading webfont reflows the page."
 ape_about_this_theme: "About this theme"
 translation_key: "home"
+ui_footer_work: "Work"
+ui_footer_theme: "Theme"
+ui_footer_feeds: "Feeds"
+ui_footer_sitemap: "Sitemap"
+ui_footer_licence: "Released under the MIT licence."
+ape_tokens_aaa: "Colour tokens additionally clear AAA 7:1 for text."
+label_skip: "Skip to main content"
 ---
 
 ## What you get
 
-Apex ships five page types — home, case studies, frameworks, about and
-contact — sharing a single `base.html` through template inheritance. The
+Apex ships five page types (home, case studies, frameworks, about and
+contact) that share a single `base.html` through template inheritance. The
 header, footer and navigation live in partials, so changing a menu item is
-a one-line edit in one file rather than a find-and-replace across layouts.
+one edit in one file rather than a find-and-replace across layouts.
 
 The colour system is defined once as custom properties and re-checked on
-every commit by `scripts/contrast.py`. Text pairs clear WCAG 1.4.6 at
-7:1 — the AAA threshold — and borders and the focus ring clear 1.4.11 at
-3:1. Change a token and the gate tells you if you have broken something.
+every commit by `scripts/contrast.py`. Text pairs clear WCAG 1.4.6 at 7:1,
+the AAA threshold, and borders and the focus ring clear 1.4.11 at 3:1.
+Change a token and the gate tells you whether you have broken a pair.
 
-## What it deliberately does not do
+## What it deliberately leaves out
 
 There is no CDN, no webfont host, no analytics snippet and no cookie
 banner, because there is nothing to consent to. The type stack resolves to
-fonts already on the device, which is why there is no layout shift when a
-webfont arrives late — none arrives at all.
+fonts already on the device, so no late webfont reflows the page.
 
-Search is provided by SSG itself. The generator injects an accessible
-search widget with a proper dialog role, live-region result announcements
-and a Subresource Integrity hash on its script; the theme only re-skins it
-to match your palette.
+Search comes from SSG itself. The generator places its search button in
+the header slot and opens results in a dialog with a polite live region;
+the theme only restyles it to match the palette.
 
 ## Making it yours
 
-Start with `_layouts/styles.css`. The `@layer tokens` block at the top is
-the whole design system: change `--accent`, run `make check`, and the
-contrast gate confirms the new value still passes before you ship it.
+Start with `_layouts/styles.css`. The `@layer tokens` block at the top
+holds the colours, type scale and spacing: change `--accent`, run
+`make check`, and the contrast gate confirms the new value still passes
+before you publish.

@@ -1,9 +1,9 @@
 ---
 name: "Digest"
 short_name: "Digest"
-title: "Contact | Digest"
-description: "Send a question or feedback about Digest. Security reports go privately."
-keywords: "contact, support, feedback"
+title: "Contact the Digest maintainers | Digest"
+description: "Send a question or feedback about Digest, the password hashing library. Vulnerability reports go privately through the security page."
+keywords: "digest contact, support, feedback"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -12,7 +12,7 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Get in touch"
+headline: "Write to the Digest maintainers"
 lead: "Questions, feedback and ideas are welcome. Security reports go privately."
 form_action: "https://example.com/contact"
 brand_badge: "1.0"
@@ -51,6 +51,10 @@ author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 ---
-- **Bugs and feature requests:** describe what you expected and what happened.
-- **Security problems:** report them privately, as the [security page](/security/) explains. Do not use this form.
+
+- **Bugs and feature requests:** say which policy and algorithm you use,
+  what you expected and what happened. Never paste a real password or a
+  production hash.
+- **Security problems:** report them privately, as the
+  [security page](/security/) explains. Do not use this form.
 - **Anything else:** use the form below, or write to hello@example.com.

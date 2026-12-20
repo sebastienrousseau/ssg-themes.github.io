@@ -14,8 +14,8 @@
 # `content`, `_layouts` and `public`.
 
 site_name = "Vista"
-site_title = "Vista — spatial-computing product theme for SSG"
-site_description = "A spatial-computing product theme for SSG: full-bleed hero, snap-scrolling feature carousel and an immersive environment band, gated at WCAG AAA."
+site_title = "Vista | spatial-computing product theme for SSG"
+site_description = "A spatial-computing product theme for SSG: a dark stage with an environment shot, a scroll-snap feature rail and a silicon spec panel, gated at WCAG AAA."
 base_url = "https://example.com"
 language = "en-GB"
 

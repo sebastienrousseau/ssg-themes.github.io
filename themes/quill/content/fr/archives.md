@@ -42,23 +42,23 @@ nf_eyebrow: "404"
 nf_h: "Cette page n'est pas ici"
 nf_lead: "Le lien est peut-être ancien, ou l'article a été renommé. Les archives listent tout ce qui existe."
 nf_cta: "Retour au blog"
-footer_note: "Un thème de blog pour Static Site Generator, publié sous licence MIT."
+footer_note: "Un thème de blog typographique pour Static Site Generator, publié sous licence MIT. Ada Whitfield est une autrice fictive."
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
-screenshot_alt: "La page d'accueil du blog : articles en vedette avec catégories, auteurs et dates."
+screenshot_alt: "La page d'accueil de Quill : un grand logotype, une photographie pleine largeur et un en-tête sur deux colonnes pour l'essai à la une."
 translation_key: "archive"
-title: "Archives — Quill"
-description: "Tous les articles de Quill au même endroit, du plus récent au plus ancien. Parcourez les archives par date, lisez les résumés et ouvrez un article."
-keywords: "archive, blog"
+title: "Archives des essais sur le web | Quill"
+description: "Tous les essais du carnet d'exemple Quill, du plus récent au plus ancien : mesurer le CSS, le coût d'un en-tête fixe et écrire en deux langues."
+keywords: "archives quill, essais de développement web"
 eyebrow: "Archives"
-headline: "Archives"
-lead: "Tous les articles publiés ici, du plus récent au plus ancien."
+headline: "Tous les essais, du plus récent au plus ancien"
+lead: "Trois essais à ce jour, chacun avec son sujet et sa date."
 layout: "page"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-| Article | Catégorie | Auteur | Date |
+| Essai | Sujet | Autrice | Date |
 | --- | --- | --- | --- |
-| [Mesurer plutôt que déclarer](/quill/fr/posts/mesurer-plutot-que-declarer/) | Artisanat | Ada Whitfield | 21 août 2026 |
+| [Mesurer plutôt que déclarer](/quill/fr/posts/mesurer-plutot-que-declarer/) | Métier | Ada Whitfield | 21 août 2026 |
 | [Le coût réel d'un en-tête fixe](/quill/fr/posts/le-cout-d-un-en-tete-fixe/) | Design | Ada Whitfield | 12 août 2026 |
-| [Écrire pour deux langues dès le départ](/quill/fr/posts/ecrire-pour-deux-langues/) | Écriture | Inès Moreau | 3 août 2026 |
+| [Écrire pour deux langues dès le départ](/quill/fr/posts/ecrire-pour-deux-langues/) | Écriture | Ada Whitfield | 3 août 2026 |

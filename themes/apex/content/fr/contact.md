@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Contact — Apex"
-description: "Comment nous joindre au sujet du thème Apex, ce qu'il faut préciser et ce qu'il advient de ce que vous envoyez."
-keywords: "apex contact, enquiries"
+title: "Envoyer une demande | Thème portfolio Apex"
+description: "La page de demande d'Apex : un formulaire de trois champs pour décrire une mission, envoyé vers l'adresse que vous fixez dans l'en-tête de la page."
+keywords: "formulaire de contact apex, demande de mission de conseil"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "contact"
@@ -29,8 +29,8 @@ form_origin: "https://example.com"
 news_publication_date: "2026-08-11"
 nav_contact: "true"
 eyebrow: "Contact"
-headline: "Engager la conversation"
-lead: "Dites-nous ce que vous construisez et nous vous indiquerons la configuration de départ la plus adaptée."
+headline: "Proposer une mission"
+lead: "Sur un site achevé, c'est ici qu'un futur client vous écrit : un nom, une adresse et quelques lignes sur la mission envisagée."
 form_action: "https://example.com/your-form-endpoint"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -38,7 +38,7 @@ label_theme_dark: "Sombre"
 ui_case_studies: "Études de cas"
 ui_frameworks: "Référentiels"
 ui_specifications: "Spécifications"
-ui_json_feed: "JSON Feed"
+ui_json_feed: "Flux JSON"
 ui_built_with: "Construit avec"
 ui_static_site_generator: "Static Site Generator"
 ui_built_with_2: "Construit avec"
@@ -50,11 +50,27 @@ base_path: "/apex/"
 en_current: ""
 fr_current: ' aria-current="true"'
 translation_key: "contact"
+ui_footer_work: "Travaux"
+ui_footer_theme: "Thème"
+ui_footer_feeds: "Flux"
+ui_footer_sitemap: "Plan du site"
+ui_footer_licence: "Publié sous licence MIT."
+cf_label_name: "Votre nom"
+cf_label_email: "Adresse électronique"
+cf_hint_email: "Utilisée uniquement pour répondre à cette demande."
+cf_label_message: "La mission en quelques lignes"
+cf_submit: "Envoyer la demande"
+label_skip: "Aller au contenu principal"
 ---
-Replace `form_action` in `content/contact.md` with your own endpoint before
-you deploy. Any service that accepts a standard `POST` will work — the
-theme ships no JavaScript for this form, so it degrades to a normal browser
-submission.
 
-Nothing you enter is stored by the theme, and no third-party script runs on
-this page.
+Dans cette démonstration, le formulaire est envoyé vers une adresse
+fictive sur `example.com` : rien de ce que vous saisissez ne parvient à
+quiconque. Sur votre propre site, renseignez `form_action` dans l'en-tête
+de cette page et `form_origin` sur chaque page avec l'adresse de votre
+service de formulaires. Tout point d'arrivée acceptant une requête `POST`
+standard convient.
+
+Le formulaire ne demande aucun JavaScript : c'est un formulaire HTML
+classique aux champs étiquetés, que le navigateur envoie comme n'importe
+quel autre. Le thème ne conserve rien et n'exécute aucun script tiers sur
+cette page.

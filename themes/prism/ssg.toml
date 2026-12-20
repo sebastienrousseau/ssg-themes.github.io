@@ -14,7 +14,7 @@
 # `content`, `_layouts` and `public`.
 
 site_name = "Prism"
-site_title = "Prism — financial-infrastructure marketing theme for SSG"
+site_title = "Prism | financial-infrastructure marketing theme for SSG"
 site_description = "A financial-infrastructure marketing theme for SSG: navy masthead with disclosure menus, a sloped hero, product grids and a developer code panel, gated at WCAG AAA."
 base_url = "https://example.com"
 language = "en-GB"

@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "À propos — Apex"
-description: "Comment Apex est structuré, ce qu'il vise et comment l'adapter à votre pratique."
-keywords: "apex specifications, ssg theme architecture, wcag 2.2, design tokens"
+title: "Comment Apex est construit | Thème portfolio Apex"
+description: "Comment Apex est construit : héritage de gabarits et partiels, jetons de couleur en couches, critères WCAG visés et navigateurs pris en charge."
+keywords: "architecture du thème apex, héritage de gabarits, jetons de design, wcag 2.2"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "about"
@@ -29,15 +29,15 @@ form_origin: "https://example.com"
 news_publication_date: "2026-08-11"
 nav_about: "true"
 eyebrow: "À propos"
-headline: "Comment Apex est construit"
-lead: "L'architecture en bref, et les fichiers que vous modifierez réellement."
+headline: "Comment Apex est assemblé"
+lead: "Un aperçu des gabarits, des jetons, des objectifs d'accessibilité et des compromis qui les accompagnent."
 label_theme_system: "Système"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 ui_case_studies: "Études de cas"
 ui_frameworks: "Référentiels"
 ui_specifications: "Spécifications"
-ui_json_feed: "JSON Feed"
+ui_json_feed: "Flux JSON"
 ui_built_with: "Construit avec"
 ui_static_site_generator: "Static Site Generator"
 ui_built_with_2: "Construit avec"
@@ -49,48 +49,59 @@ base_path: "/apex/"
 en_current: ""
 fr_current: ' aria-current="true"'
 translation_key: "about"
+ui_footer_work: "Travaux"
+ui_footer_theme: "Thème"
+ui_footer_feeds: "Flux"
+ui_footer_sitemap: "Plan du site"
+ui_footer_licence: "Publié sous licence MIT."
+label_skip: "Aller au contenu principal"
 ---
-## Template architecture
 
-Layouts use StaticWeaver's inheritance and partials, both of which SSG has
-supported for some time:
+## Architecture des gabarits
 
-- `base.html` holds the document shell and declares a `main` block.
-- Every page layout opens with `{{#extends "base"}}` and fills that block.
-- `header.html` and `footer.html` are partials, included with `{{> header}}`.
+Chaque mise en page du dossier `_layouts/` hérite d'une seule coquille de
+document :
 
-Page copy lives in `content/*.md` and is injected with `{{!content}}` —
-the unescaped form. The escaped `{{content}}` renders Markdown output as
-visible source text, which is why earlier releases shipped empty bodies.
+- `base.html` contient le `<head>`, le lien d'évitement et un bloc `main`.
+- Chaque mise en page commence par `{{#extends "base"}}` et remplit ce bloc.
+- `header.html` et `footer.html` sont des partiels, inclus avec
+  `{{> header}}` et `{{> footer}}`.
 
-## Design tokens
+Le texte de chaque page est le corps Markdown du fichier correspondant
+dans `content/`, injecté avec `{{!content}}`. Le `!` désigne la forme non
+échappée ; un simple `{{content}}` afficherait le HTML produit sous forme
+de texte visible.
 
-Colour, type scale and spacing are custom properties in a single
-`@layer tokens` block. Layers keep specificity flat, so a site can override
-any component from its own stylesheet without `!important`.
+## Jetons de design
 
-Dark mode is defined three times on purpose: once on bare `:root` for the
-light default, once inside `prefers-color-scheme: dark` guarded by
-`:root:not([data-theme="light"])`, and once on `:root[data-theme="dark"]`.
-That covers all three viewer states — explicit light, explicit dark, and
-the unstamped "follow the system" default.
+Couleurs, échelle typographique et espacements sont des propriétés
+personnalisées regroupées dans `@layer tokens`. La feuille de style déclare
+une fois l'ordre de ses couches (reset, tokens, base, layout, components,
+utilities) : un site peut donc surcharger n'importe quel composant depuis
+sa propre feuille sans recourir à `!important`.
 
-## Accessibility
+Le mode sombre est écrit trois fois, à dessein : sur `:root` pour le thème
+clair par défaut, dans `prefers-color-scheme: dark` protégé par
+`:root:not([data-theme="light"])`, et sur `:root[data-theme="dark"]`. Ces
+trois règles couvrent les trois situations possibles : clair choisi,
+sombre choisi, ou réglage du système.
 
-| Criterion | Level | How it is met |
+## Accessibilité
+
+| Critère | Niveau | Mise en œuvre |
 | --- | --- | --- |
-| 1.4.3 / 1.4.6 Contrast | AA / AAA | Token pairs gated at 7:1 for text |
-| 1.4.10 Reflow | AA | Auto-fit grids; no horizontal scroll at 320px |
-| 1.4.11 Non-text contrast | AA | Borders and focus ring gated at 3:1 |
-| 2.1.1 Keyboard | A | Every control is a real button or link |
-| 2.4.5 Multiple ways | AA | Nav, footer map, search and sitemap |
-| 2.4.7 / 2.4.13 Focus | AA / AAA | 3px `:focus-visible` ring with offset |
-| 2.3.3 Animation | AAA | Global `prefers-reduced-motion` block |
-| 2.5.8 Target size | AA | Controls are at least 44px |
+| 1.4.3 / 1.4.6 Contraste | AA / AAA | Paires de jetons vérifiées à 7:1 pour le texte |
+| 1.4.10 Redistribution | AA | Grilles adaptatives, aucun défilement horizontal à 320 px |
+| 1.4.11 Contraste non textuel | AA | Bordures et anneau de focus vérifiés à 3:1 |
+| 2.1.1 Clavier | A | Chaque commande est un vrai bouton ou un vrai lien |
+| 2.4.5 Accès multiples | AA | Navigation, liens de pied de page, recherche et plan du site |
+| 2.4.7 / 2.4.13 Focus | AA / AAA | Contour `:focus-visible` de 3 px, décalé |
+| 2.3.3 Animations | AAA | Bloc global `prefers-reduced-motion` |
+| 2.5.8 Taille des cibles | AA | Boutons et liens d'au moins 44 px de haut |
 
-## Browser support
+## Navigateurs pris en charge
 
-Apex targets browsers supporting cascade layers, container queries and
-`:focus-visible` — Chrome 111+, Firefox 128+, Safari 16.4+. Older browsers
-get an unstyled but fully readable document, since layout uses flow and
-grid rather than absolute positioning.
+Apex s'appuie sur les couches de cascade, les requêtes de conteneur et
+`:focus-visible` ; il vise donc Chrome 111+, Firefox 128+ et Safari 16.4+.
+Les navigateurs plus anciens affichent un document lisible en flux normal,
+car rien dans la page ne dépend d'un positionnement absolu.

@@ -4,7 +4,7 @@
 name = "Vista"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Spatial-computing product theme: full-bleed hero, a snap-scrolling feature carousel, an immersive environment band and a silicon spec panel, on Apple's charcoal-on-white palette, AAA-gated."
+description = "Spatial-computing product theme: a dark stage with an environment shot, a scroll-snap feature rail, a silicon spec panel and a closing call to action, on a charcoal-on-white palette, AAA-gated."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/vista/"
 

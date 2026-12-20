@@ -1,9 +1,9 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Tarifs — Kinetic"
-description: "Un exemple travaillé de page tarifaire construite avec le tableau et les cartes de Kinetic."
-keywords: "kinetic pricing page, pricing table example"
+title: "Tarifs | Kinetic, thème de plateforme de travail"
+description: "Une page de tarifs d'exemple pour une plateforme de travail fictive, avec le tableau comparatif de Kinetic et son îlot de tarifs annuels."
+keywords: "kinetic, page de tarifs, tableau comparatif, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_pricing: "true"
 eyebrow: "Tarifs"
 headline: "Une page de tarifs, à titre d'exemple"
-lead: "Contenu d'exemple illustrant le tableau et les cartes. Le thème lui-même est gratuit et sous licence MIT."
+lead: "Des chiffres illustratifs pour un produit fictif. Le thème lui-même est gratuit et sous licence MIT."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -45,20 +45,42 @@ slug_contact: "contact"
 slug_platform: "plateforme"
 slug_pricing: "tarifs"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_feeds: "Flux"
+ui_pricing: "Tarifs"
+ui_footer_note: "Thème de démonstration : le produit, les clients et les chiffres de ces pages sont fictifs et ne décrivent aucune entreprise réelle."
+kin_pricing_saving: "La facturation annuelle revient environ 17 % moins cher."
+kin_pricing_region: "Comparatif des offres, défilement horizontal"
+kin_pricing_caption: "Comparatif des offres. Les prix sont par utilisateur et par mois ; la commande de période de facturation bascule entre tarifs mensuels et annuels."
+kin_col_plan: "Offre"
+kin_col_price: "Prix"
+kin_col_workspaces: "Espaces de travail"
+kin_col_members: "Membres"
+kin_col_support: "Assistance"
+kin_plan_free: "Gratuite"
+kin_plan_free_price: "Gratuit"
+kin_support_community: "Communauté"
+kin_per_user_month: "/utilisateur/mois"
+kin_support_email: "E-mail, sous 2 jours ouvrés"
+kin_unlimited: "Illimité"
+kin_support_named: "Interlocuteur dédié"
 ---
-## How this page works
 
-The table above is an **island**: static HTML that a small module enhances
-once it scrolls into view. Without JavaScript you get the complete monthly
-table — which is also what a crawler indexes and what prints. The
-billing-period control is created by the module, so the page never shows a
-control that cannot work.
+## Comment fonctionne cette page
 
-The table sits in its own horizontal scroll container, focusable from the
-keyboard, so the columns stay reachable at 320px without the page itself
-scrolling sideways.
+Le tableau ci-dessus est un **îlot** : du HTML statique qu'un petit module
+enrichit lorsqu'il entre dans la fenêtre. Sans JavaScript, vous obtenez le
+tableau mensuel complet, qui est aussi ce qu'indexent les robots et ce qui
+s'imprime. Le module crée lui-même la commande de période de facturation :
+la page n'affiche donc jamais une commande incapable de fonctionner.
 
-## What the figures mean
+Le tableau occupe son propre conteneur à défilement horizontal, accessible
+au clavier : les colonnes restent atteignables à 320 px sans que la page
+elle-même défile de côté.
 
-Nothing. They are placeholders sized to look plausible in a layout. Replace
-them with your own before deploying, along with the plan names.
+## Ce que signifient les chiffres
+
+Rien. Ce sont des valeurs de remplissage, dimensionnées pour paraître
+plausibles dans la mise en page. Remplacez-les par les vôtres avant la mise
+en ligne, ainsi que les noms des offres.

@@ -1,7 +1,7 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Prism | Payments infrastructure marketing site template for SSG"
+title: "Prism | Financial infrastructure marketing theme"
 description: "Present payment capabilities with a disclosure menu, product illustrations and separate paths for technical and commercial readers."
 keywords: "prism, ssg theme, fintech marketing theme, financial infrastructure, static site generator"
 author: "SSG Theme Suite"
@@ -79,7 +79,7 @@ ui_governance_2: "Governance"
 ui_security: "Security"
 ui_accessibility: "Accessibility"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systems operational — 99.999% availability, trailing year. Illustrative."
+ui_systems_operational_99_999: "Systems operational: 99.999% availability, trailing year. Illustrative."
 ui_made_with_ssg: "Made with SSG"
 ui_language: "Language"
 locale_path: "/prism/"
@@ -94,7 +94,7 @@ pri_18_4_esg: "+18.4% ESG"
 pri_disbursement_approved: "Disbursement approved"
 pri_450_000_eur: "€450,000 EUR"
 pri_recipient_meridian_capital_trust: "Recipient: Meridian Capital Trust"
-pri_trusted_by_financial_institutions: "Trusted by financial institutions and digital platforms — illustrative"
+pri_trusted_by_financial_institutions: "Trusted by financial institutions and digital platforms (illustrative names)"
 pri_aura_capital: "Aura Capital"
 pri_nexus_global: "Nexus Global"
 pri_vertex_pay: "Vertex Pay"
@@ -182,31 +182,34 @@ slug_developers: "developers"
 slug_governance: "governance"
 slug_products: "products"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_company: "Company"
+ui_footer_note: "A demonstration theme: the company, the products, the partners and the figures on these pages are illustrative and describe no real business."
 ---
 
 ## What this theme is
 
-Prism is the marketing front of a fictional financial-infrastructure
-company. The products, the partners and the figures are illustrative: they
-exist to exercise the components, not to describe a real business.
+Prism is the marketing site of a fictional financial-infrastructure
+company. The products, the partner names and the figures are illustrative:
+they exist to exercise the components, not to describe a real business.
 
-The category it belongs to — enterprise fintech — conventionally opens with
-a dark masthead over a saturated mesh gradient, a sloped hero and a
-composition of floating product mock-ups. Prism keeps all three, but the
-gradient sits behind the mock-ups only, never behind text, because a
-gradient cannot be contrast-checked. Every glyph on every page takes its
-colour from a token gated at 7:1.
+Enterprise fintech sites usually open with a dark masthead over a saturated
+mesh gradient, a sloped hero and a cluster of floating product mock-ups.
+Prism keeps all three, but the gradient sits behind the mock-ups only, never
+behind text, because a gradient cannot be contrast-checked. Every glyph on
+every page takes its colour from a token gated at 7:1.
 
 ## What is different about it
 
-The mega-menu is two controls per item rather than one. "Products" is a
-link to the products page, which works without JavaScript and is what a
-crawler follows; the chevron beside it is a button with `aria-expanded`
-that opens the panel. Hover opens it too, for pointer users, but nothing
-depends on hover.
+Each masthead menu is two controls rather than one. "Products" is a link to
+the products page, which works without JavaScript and is what a crawler
+follows; the chevron beside it is a button with `aria-expanded` that opens
+the panel. Hover opens it too on devices that support hover, but nothing
+depends on it.
 
 The settlement stream at the foot of the home page was an auto-scrolling
-marquee in the template this theme grew from. It is a static, wrapping list
-here: a strip that scrolls forever needs a pause control under WCAG 2.2.2,
+marquee in the template this theme grew from. Here it is a static, wrapping
+list: a strip that scrolls forever needs a pause control under WCAG 2.2.2,
 and its `max-content` track was wider than every viewport the reflow gate
 measures.

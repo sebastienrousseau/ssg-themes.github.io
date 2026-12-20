@@ -1,8 +1,8 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Platform — Kinetic"
-description: "A worked example of a product-tour page built with Kinetic’s card grid, statistics and prose components."
+title: "Platform tour | Kinetic work platform theme"
+description: "A product-tour page for a fictional work platform: plan, build, review and report, set in Kinetic's prose layout at full length."
 keywords: "kinetic platform page, product tour example"
 author: "SSG Theme Suite"
 date: "2026-08-15"
@@ -45,6 +45,11 @@ slug_contact: "contact"
 slug_platform: "platform"
 slug_pricing: "pricing"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_feeds: "Feeds"
+ui_pricing: "Pricing"
+ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
 ---
 
 ## Plan
@@ -62,7 +67,7 @@ backlog through the lens each prefers without arguing about the tool.
 ## Review
 
 Comments resolve against a revision rather than floating free. An approval
-records who approved what, not merely that somebody did — the distinction
+records who approved what, not merely that somebody did; the distinction
 matters the first time a decision is questioned six months on.
 
 ## Report

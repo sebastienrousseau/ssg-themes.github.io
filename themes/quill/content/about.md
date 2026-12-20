@@ -42,40 +42,50 @@ nf_eyebrow: "404"
 nf_h: "That page is not here"
 nf_lead: "The link may be old, or the post may have been renamed. The archive lists everything that exists."
 nf_cta: "Back to the blog"
-footer_note: "A blog theme for Static Site Generator, published under MIT."
+footer_note: "A typographic blog theme for Static Site Generator, published under MIT. Ada Whitfield is a fictional sample author."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
+screenshot_alt: "The Quill home page: a large wordmark, a full-bleed photograph and a two-column header for the featured essay."
 translation_key: "about"
-title: "About — Quill"
-description: "Quill · About this demonstration site and what the theme verifies."
-keywords: "about, colophon"
-eyebrow: "About"
-headline: "About"
-lead: "A demonstration site for the theme, and a note on what is actually verified."
+title: "About this notebook and its checks | Quill"
+description: "Who writes this sample notebook, what the Quill theme gives a writer, and which contrast and layout checks run before every build."
+keywords: "quill blog theme, typographic blog, about"
+eyebrow: "Colophon"
+headline: "About this notebook"
+lead: "One writer, three essays, and a theme that lets type size and white space carry the hierarchy."
 layout: "page"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-This is a demonstration site for the **Quill** theme. The posts are
-real prose rather than filler, because a theme that has only been tested
-against *lorem ipsum* has not been tested against the thing it is for.
+This is the sample notebook that ships with **Quill**. Its author, Ada
+Whitfield, is fictional; the essays are not filler. Each one is written to
+exercise something the theme has to get right: long code lines, tables,
+block quotes and headings that wrap at narrow widths.
 
-## What the theme provides
+## Why it looks the way it does
 
-- A post index, an archive, and an about page
-- English and French, with a `translation_key` on every page and `hreflang`
-  alternates emitted from it
-- A colour scheme the reader chooses: system, light or dark
-- No client-side framework, and nothing that requires JavaScript to read
+Quill is built for writing that is read from top to bottom. The wordmark is
+large and tightly tracked, the featured essay opens under a full-bleed
+photograph, and its title and excerpt sit side by side in two columns.
+Everything else is black, white and grey, with one rust accent kept for
+links. Rank comes from type size and spacing, not from colour.
 
-## What is verified
+## What a writer gets
 
-Every colour pair is checked at WCAG AAA — 7:1 for text — in both schemes
-before the site builds. Borders and focus rings are held to 4.5:1, which is
-stricter than the 3:1 that criterion asks, because it has no AAA level.
+- A home page with one featured essay and two more beneath it
+- A post layout with breadcrumbs, a byline, a reading time and links to the
+  previous and next essay
+- An archive table and this colophon page
+- English and French editions linked through `translation_key`, with
+  `hreflang` alternates on every page
+- System, light and dark schemes, chosen by the reader; the text is readable
+  with JavaScript switched off
 
-Beyond the tokens, the built pages are measured in a real browser: the
-computed colour of every text run against the background it is actually
-painted on, every target at 44 by 44 pixels, no horizontal overflow at any
-width, and no focus ring that another element covers.
+## What is checked before it ships
+
+Text colours are gated at 7:1 against every ground they appear on, in light
+and dark. Quill is one of the themes whose borders and focus rings are held
+to 4.5:1, above the 3:1 that WCAG 1.4.11 sets. The built pages are then
+opened in a browser and measured: painted text contrast, 44 by 44 pixel
+targets, no sideways scrolling from 320 pixels up, and no focus ring hidden
+behind another element.

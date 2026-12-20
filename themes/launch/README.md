@@ -1,6 +1,6 @@
 # Launch
 
-A launch site theme for a developer tool: the Velocity layout set with a terracotta accent. One base layout with a sticky top bar and the generator's search slot, a home page with a command sample, figures, feature and command cards and a release-verification section, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample product is a neutral command-line tool called "Your tool" (`your-tool`).
+A launch site theme for a developer tool: the Velocity layout set with a terracotta accent. One base layout with a sticky top bar and the generator's search slot, a home page with a command sample, figures, feature and command cards and a release-verification section, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample product is a neutral command-line tool called Launch (`launch`), a fictional sample shared with the theme's name.
 
 - **Demo:** <https://themes.static-site-generator.com/launch/>
 - **Licence:** MIT, sample content included (Velocity, from this repository, is MIT too)

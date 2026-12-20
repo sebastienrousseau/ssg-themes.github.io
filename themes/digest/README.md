@@ -18,7 +18,7 @@ A site-tier theme for a hashing library: a product home page with fact cards, a 
 | `_layouts/styles.css`, `skeletonic.min.css` | Cipher's tokens and components; Skeletonic CSS |
 | `_layouts/main.js`, `theme-init.js` | Navigation, mode toggle, search and FAQ |
 
-`content/` holds seventeen English sample pages for a fictional library, "Your library". `assets/_root/` holds a sample `.well-known/security.txt`.
+`content/` holds seventeen English sample pages for Digest, a fictional password hashing library that shares the theme's name. Its package, crate and command names use the placeholder `your-library`, so no sample snippet points at a real registry package. `assets/_root/` holds a sample `.well-known/security.txt`.
 
 ## Branding a site
 

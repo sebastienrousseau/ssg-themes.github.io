@@ -1,9 +1,9 @@
 ---
 name: "Launch"
 short_name: "Launch"
-title: "Migration guide | Launch"
-description: "How the version 1 command line maps to the current your-tool commands."
-keywords: "migration, upgrade, legacy flags"
+title: "Migrating from Launch 1 to Launch 2 | Launch"
+description: "How the version 1 command line of Launch maps to the version 2 subcommands, and how long the old flags keep working."
+keywords: "launch migration, upgrade, legacy flags"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -12,7 +12,7 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Migration guide"
+headline: "From version 1 flags to version 2 subcommands"
 lead: "The command line changed in version 2. The old flags still work, with a warning."
 nav_migration: "true"
 brand_mark: "L"
@@ -24,15 +24,15 @@ og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Your tool"
+app_name: "Launch"
 app_description: "A command-line developer tool that builds a project and checks the result before it ships."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
-repo_url: "https://example.com/your-tool/source/"
+repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
-package_url: "https://example.com/your-tool/download/"
-package_label: "Download your-tool"
-api_url: "https://example.com/your-tool/api/"
+package_url: "https://example.com/launch/download/"
+package_label: "Download Launch"
+api_url: "https://example.com/launch/api/"
 author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
@@ -52,7 +52,7 @@ foot_feature_6_label: "Platforms"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your tool is free software under the MIT licence."
+licence_note: "Launch is free software under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## What changed?
@@ -64,9 +64,9 @@ old forms still run and print a deprecation warning.
 
 | Version 1 command | Current command |
 | :--- | :--- |
-| `your-tool --new my-project` | `your-tool init my-project` |
-| `your-tool -o dist` | `your-tool build -o dist` |
-| `your-tool --validate` | `your-tool check` |
+| `launch --new my-project` | `launch init my-project` |
+| `launch -o dist` | `launch build -o dist` |
+| `launch --validate` | `launch check` |
 
 Move scripts and CI jobs to the subcommands before the old forms are
 removed.

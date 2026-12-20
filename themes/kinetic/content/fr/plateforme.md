@@ -1,9 +1,9 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Plateforme — Kinetic"
-description: "Les quatre surfaces de la plateforme Kinetic, présentées comme des pages complètes plutôt que comme des onglets exigeant du script."
-keywords: "kinetic platform page, product tour example"
+title: "Plateforme | Kinetic, thème de plateforme de travail"
+description: "La page de visite d'une plateforme de travail fictive : planifier, construire, relire et mesurer, dans la mise en page longue de Kinetic."
+keywords: "kinetic, visite de plateforme, page produit saas, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -45,27 +45,36 @@ slug_contact: "contact"
 slug_platform: "plateforme"
 slug_pricing: "tarifs"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_feeds: "Flux"
+ui_pricing: "Tarifs"
+ui_footer_note: "Thème de démonstration : le produit, les clients et les chiffres de ces pages sont fictifs et ne décrivent aucune entreprise réelle."
 ---
-## Plan
 
-Work is broken down until a unit fits inside a week. Dependencies are
-declared once and drawn everywhere they matter, so a date that slips shows
-up on the plan it affects rather than in somebody's inbox a fortnight later.
+## Planifier
 
-## Build
+Le travail est découpé jusqu'à ce que chaque unité tienne dans une semaine.
+Les dépendances sont déclarées une fois et tracées partout où elles
+comptent : une date qui glisse apparaît sur le plan qu'elle touche, et non
+dans la boîte de réception de quelqu'un quinze jours plus tard.
 
-Boards, lists and a calendar are views over the same records. Changing the
-view never changes the data, which is what lets two teams look at one
-backlog through the lens each prefers without arguing about the tool.
+## Construire
 
-## Review
+Tableaux, listes et calendrier sont des vues sur les mêmes
+enregistrements. Changer de vue ne change jamais les données : deux équipes
+peuvent regarder le même carnet de travail sous l'angle qu'elles préfèrent
+sans se disputer sur l'outil.
 
-Comments resolve against a revision rather than floating free. An approval
-records who approved what, not merely that somebody did — the distinction
-matters the first time a decision is questioned six months on.
+## Relire
 
-## Report
+Les commentaires se rattachent à une révision au lieu de flotter librement.
+Une validation enregistre qui a approuvé quoi, et pas seulement que
+quelqu'un l'a fait ; la nuance compte la première fois qu'une décision est
+contestée six mois plus tard.
 
-Dashboards read the records the work already lives in. There is no export
-step, so a number on a dashboard is never a fortnight behind the thing it
-claims to describe.
+## Mesurer
+
+Les tableaux de bord lisent les enregistrements où le travail vit déjà. Il
+n'y a pas d'étape d'export : un chiffre affiché n'a jamais quinze jours de
+retard sur ce qu'il prétend décrire.

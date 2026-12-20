@@ -1,7 +1,7 @@
 ---
 name: "Digest"
 short_name: "Digest"
-title: "Performance: calibrating the cost of a password hash | Digest"
+title: "Calibrating the cost of a password hash | Digest"
 description: "How long a password hash takes depends on the parameters and the machine: measure it on your own hardware before you choose a policy."
 keywords: "password hash cost, calibration, Argon2id parameters, benchmarks"
 author: "SSG Theme Suite"

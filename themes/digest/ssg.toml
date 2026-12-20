@@ -1,7 +1,7 @@
 # Digest: a site-tier theme for a hashing library. base_url is overridden
 # by scripts/build.sh for the gallery.
-site_name = "Your library"
-site_title = "Your library: password hashing with rehash on sign-in"
+site_name = "Digest"
+site_title = "Digest: password hashing with rehash on sign-in"
 site_description = "A sample password hashing library: several algorithms behind one policy, rehash on sign-in, an optional pepper and a compliance mode."
 base_url = "https://example.com"
 language = "en-GB"

@@ -1,8 +1,8 @@
 ---
 name: "Vista"
 short_name: "VS"
-title: "Specifications — Vista"
-description: "Silicon, optics, sensors and materials for a fictional spatial device, as a worked example of Vista's table and prose styling."
+title: "Specifications | Vista spatial computing theme"
+description: "Silicon, optics, sensors and materials for a fictional headset, as a worked example of how Vista sets a specification table and prose."
 keywords: "vista specifications page, product spec page example"
 author: "SSG Theme Suite"
 date: "2026-09-16"
@@ -41,6 +41,12 @@ translation_key: "specs"
 slug_contact: "contact"
 slug_features: "features"
 slug_specs: "specs"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_company: "Company"
+ui_product: "Product"
+ui_feeds: "Feeds"
+ui_footer_note: "A demonstration theme: the device, its specifications and the figures on these pages are illustrative and describe no real product."
 ---
 
 ## Silicon
@@ -54,7 +60,7 @@ inner ear registers a delay.
 | Sensor-to-photon latency | 12 ms |
 | Cameras and sensors | 17 |
 | Microphones | 6 |
-| Sustained refresh | 90–100 Hz |
+| Sustained refresh | 90 to 100 Hz |
 
 ## Optics
 
@@ -67,10 +73,10 @@ inner ear registers a delay.
 ## Materials and fit
 
 An aluminium frame, a woven band and a light seal in three depths. The
-weight sits on the cheekbones rather than the bridge of the nose, which is
-the difference between forty minutes and four hours.
+weight rests on the cheekbones rather than the bridge of the nose, which
+decides how long the headset stays comfortable.
 
 ## What is not claimed
 
-Nothing on this page describes a real product. The theme is the deliverable;
-the device is a way to exercise it.
+Nothing on this page describes a real product. The theme is the
+deliverable; the headset is a way to exercise it.

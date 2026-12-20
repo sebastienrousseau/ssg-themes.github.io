@@ -1,8 +1,8 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Developers — Prism"
-description: "API documentation, SDKs, webhooks and a local sandbox, as a worked example of Prism’s prose and fenced code-block styling."
+title: "Developers | Prism financial infrastructure theme"
+description: "API reference, typed SDKs, signed webhooks and a local sandbox for a fictional payments platform, in Prism’s prose and code-block styles."
 keywords: "prism developers page, api documentation example, ssg theme code block"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -76,7 +76,7 @@ ui_governance_2: "Governance"
 ui_security: "Security"
 ui_accessibility: "Accessibility"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systems operational — 99.999% availability, trailing year. Illustrative."
+ui_systems_operational_99_999: "Systems operational: 99.999% availability, trailing year. Illustrative."
 ui_made_with_ssg: "Made with SSG"
 ui_language: "Language"
 locale_path: "/prism/"
@@ -89,6 +89,10 @@ slug_developers: "developers"
 slug_governance: "governance"
 slug_products: "products"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_company: "Company"
+ui_footer_note: "A demonstration theme: the company, the products, the partners and the figures on these pages are illustrative and describe no real business."
 ---
 
 ## API Documentation
@@ -132,8 +136,8 @@ every attempt is visible in the dashboard.
 ## Static Architecture
 
 The customer-facing surfaces are compiled ahead of time and served as
-static files with subresource integrity. The theme you are reading is built
-the same way, by the same generator, and passes the same gates.
+static files. The theme you are reading is built the same way, by the same
+generator, and passes the same gates.
 
 ## Local Sandbox
 

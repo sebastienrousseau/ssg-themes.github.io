@@ -1,7 +1,7 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Governance — Prism"
+title: "Governance | Prism financial infrastructure theme"
 description: "Security attestations, sustainability accounting and accessibility conformance for a fictional platform, in Prism’s prose layout."
 keywords: "prism governance page, esg page example, ssg theme"
 author: "SSG Theme Suite"
@@ -76,7 +76,7 @@ ui_governance_2: "Governance"
 ui_security: "Security"
 ui_accessibility: "Accessibility"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systems operational — 99.999% availability, trailing year. Illustrative."
+ui_systems_operational_99_999: "Systems operational: 99.999% availability, trailing year. Illustrative."
 ui_made_with_ssg: "Made with SSG"
 ui_language: "Language"
 locale_path: "/prism/"
@@ -89,15 +89,19 @@ slug_developers: "developers"
 slug_governance: "governance"
 slug_products: "products"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_company: "Company"
+ui_footer_note: "A demonstration theme: the company, the products, the partners and the figures on these pages are illustrative and describe no real business."
 ---
 
 ## Security & Encryption
 
-Key material is generated and held in hardware security modules, data is
-encrypted at rest and in transit, and every administrative action is
-recorded against a named person and a mandate. The controls are attested
-annually under SOC 2 Type II and ISO 27001; the attestation letters are
-available to customers under NDA.
+In this sample, key material is generated and held in hardware security
+modules, data is encrypted at rest and in transit, and every administrative
+action is recorded against a named person and a mandate. A real company
+would list its independent attestations here, with the scope and date of
+each; this fictional one has none to list.
 
 ## Sustainability Accounting
 
@@ -107,10 +111,10 @@ therefore reconciled the way money is, and are exactly as current.
 
 ## Accessibility Conformance
 
-The customer-facing surfaces target WCAG 2.2 at level AAA for colour
-contrast, target size and focus visibility, and the claim is checked by
-automated gates on every change. This theme is one of those surfaces: the
-gates it passes are listed in the repository it ships from.
+The theme behind these pages is gated at WCAG AAA for colour contrast on
+every change: each text pair must clear 7:1 and each border and focus ring
+3:1, in light and dark. The gates it passes are listed in the repository it
+ships from.
 
 ## About the Company
 

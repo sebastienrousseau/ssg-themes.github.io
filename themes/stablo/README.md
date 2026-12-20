@@ -2,7 +2,7 @@
 
 An airy editorial blog theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator).
 
-A centred wordmark with navigation either side, large featured cards with category labels, author bylines and dates, on a white ground with an indigo accent.
+A centred wordmark between the page links and the reader controls, large featured cards with category labels, author bylines and dates, on a white ground with an indigo accent.
 
 ![Stablo screenshot](images/screenshot.png)
 
@@ -16,13 +16,13 @@ A centred wordmark with navigation either side, large featured cards with catego
 | Content | A post index, three posts, an archive and an about page |
 | Locales | English and French, with a `translation_key` on every page |
 | Colour schemes | System, light and dark, chosen by the reader |
-| JavaScript | Progressive enhancement only — nothing here is needed to read the blog |
+| JavaScript | Progressive enhancement only: nothing here is needed to read the blog |
 
 ## Accessibility
 
 Every colour pair is verified at **WCAG AAA** before the site builds: 7:1 for
 text in both schemes. Borders and focus rings are held to **4.5:1**, which is
-stricter than the 3:1 that 1.4.11 asks — that criterion has no AAA level, so
+stricter than the 3:1 that 1.4.11 asks. That criterion has no AAA level, so
 the AA *text* threshold is the strictest defensible bar.
 
 The built pages are then measured in a real browser, because a token can pass
@@ -44,7 +44,7 @@ ssg build -f themes/stablo/ssg.toml
 ```
 
 Then copy `_layouts/styles.css`, `_layouts/main.js` and
-`_layouts/theme-init.js` alongside the output — `ssg` renders templates but
+`_layouts/theme-init.js` alongside the output: `ssg` renders templates but
 does not copy the assets that sit beside them.
 
 ## Security

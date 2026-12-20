@@ -1,9 +1,9 @@
 ---
 name: "Launch"
 short_name: "Launch"
-title: "About the project | Launch"
-description: "Who builds Your tool, and the facts about it: licence, platforms, source and security policy."
-keywords: "your tool, about, licence"
+title: "Who maintains Launch, and project facts | Launch"
+description: "Who builds Launch, and the facts about it: the command, its licence, the platforms it runs on, the source and the security policy."
+keywords: "launch, about, maintainers, licence"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -12,8 +12,8 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About the project"
-lead: "Your tool is an open-source project run by its maintainers."
+headline: "Who makes Launch"
+lead: "Launch is a fictional open-source command-line tool, used here as sample content and run by its maintainers."
 brand_mark: "L"
 brand_name: "Launch"
 nav_extra_label: "Changelog"
@@ -23,15 +23,15 @@ og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Your tool"
+app_name: "Launch"
 app_description: "A command-line developer tool that builds a project and checks the result before it ships."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
-repo_url: "https://example.com/your-tool/source/"
+repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
-package_url: "https://example.com/your-tool/download/"
-package_label: "Download your-tool"
-api_url: "https://example.com/your-tool/api/"
+package_url: "https://example.com/launch/download/"
+package_label: "Download Launch"
+api_url: "https://example.com/launch/api/"
 author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
@@ -51,12 +51,13 @@ foot_feature_6_label: "Platforms"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your tool is free software under the MIT licence."
+licence_note: "Launch is free software under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
+
 ## Who builds it?
 
-Your tool is written and maintained by a small group of maintainers.
+Launch is written and maintained by a small group of maintainers.
 Replace this paragraph with the people or the organisation behind your
 product, and how to reach them.
 
@@ -64,19 +65,22 @@ product, and how to reach them.
 
 | | |
 | :--- | :--- |
-| **Command** | `your-tool` |
+| **Command** | `launch` |
 | **Language** | Rust |
 | **Licence** | MIT |
 | **Platforms** | Linux, macOS and Windows |
-| **Source** | [example.com/your-tool/source](https://example.com/your-tool/source/) |
-| **API reference** | [example.com/your-tool/api](https://example.com/your-tool/api/) |
+| **Source** | [example.com/launch/source](https://example.com/launch/source/) |
+| **API reference** | [example.com/launch/api](https://example.com/launch/api/) |
 | **Security policy** | [Security](/security/) |
 
 ## How is it versioned?
 
-Your tool follows Semantic Versioning. Read the [changelog](/changelog/)
-before upgrading.
+Launch follows Semantic Versioning. Read the [changelog](/changelog/)
+before upgrading, and the [migration guide](/migration/) when the major
+version changes.
 
 ## What is this website?
 
-This is the project's homepage, built with the Launch theme.
+The project's home page, built with the Launch theme for SSG. The product
+and the theme share a name; the copy on every page is sample content to
+replace with your own.

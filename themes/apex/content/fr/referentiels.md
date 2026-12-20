@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Référentiels — Apex"
-description: "Les référentiels et méthodes qu'Apex met en avant, présentés comme des outils de décision plutôt que comme des promesses."
-keywords: "apex frameworks, content structure, editorial conventions"
+title: "Conventions du portfolio | Thème portfolio Apex"
+description: "Les conventions éditoriales qu'Apex applique à un portfolio de conseil : l'objet d'abord, des chiffres sourcés, une navigation unique et des formulaires utiles."
+keywords: "structure de portfolio, conventions éditoriales, thème apex"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "frameworks"
@@ -29,15 +29,15 @@ form_origin: "https://example.com"
 news_publication_date: "2026-08-11"
 nav_frameworks: "true"
 eyebrow: "Référentiels"
-headline: "Des méthodes, pas des slogans"
-lead: "Des cadres de travail décrits avec leurs limites et les conditions dans lesquelles ils s'appliquent."
+headline: "Des conventions qui méritent d'être gardées"
+lead: "Apex applique un petit nombre de partis pris. Chacun est là parce que le retirer a un coût réel."
 label_theme_system: "Système"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 ui_case_studies: "Études de cas"
 ui_frameworks: "Référentiels"
 ui_specifications: "Spécifications"
-ui_json_feed: "JSON Feed"
+ui_json_feed: "Flux JSON"
 ui_built_with: "Construit avec"
 ui_static_site_generator: "Static Site Generator"
 ui_built_with_2: "Construit avec"
@@ -49,36 +49,45 @@ base_path: "/apex/"
 en_current: ""
 fr_current: ' aria-current="true"'
 translation_key: "frameworks"
+ui_footer_work: "Travaux"
+ui_footer_theme: "Thème"
+ui_footer_feeds: "Flux"
+ui_footer_sitemap: "Plan du site"
+ui_footer_licence: "Publié sous licence MIT."
+label_skip: "Aller au contenu principal"
 ---
-## One idea per page, stated first
 
-Each layout opens with an eyebrow, a headline and a lead paragraph, drawn
-from front matter rather than written into the HTML. That ordering gives
-screen-reader users the page's purpose in the first three elements after
-the landmark, and gives search engines a description that matches what the
-page actually says.
+## Une idée par page, énoncée d'emblée
 
-## Numbers need provenance
+Chaque mise en page commence par un surtitre, un titre et un chapeau, tirés
+de l'en-tête de la page plutôt qu'écrits dans le HTML. Les utilisateurs de
+lecteurs d'écran connaissent ainsi l'objet de la page dès les trois
+premiers éléments qui suivent le repère principal, et les moteurs de
+recherche reçoivent une description fidèle à son contenu.
 
-The metric cards deliberately carry a sentence of explanation under each
-figure. A number without a source is decoration; the previous release of
-this theme advertised "100/100 Lighthouse" from a hardcoded image badge,
-which is exactly the failure mode this convention exists to prevent.
+## Un chiffre a besoin d'une source
 
-## Navigation lives in one file
+Chaque carte de la page d'accueil porte, sous son chiffre, une phrase qui
+en indique l'origine. Un client de haut niveau lit un chiffre sans source
+comme un ornement ; avec une source, il le lit comme une preuve.
 
-`header.html` is a partial. Every layout includes it. There is no second
-copy to drift, and the current page is marked with `aria-current="page"`
-driven by a front-matter flag rather than by duplicated markup.
+## La navigation tient dans un seul fichier
 
-## Forms must have a destination
+`header.html` est un partiel inclus par chaque mise en page. Il n'existe
+aucune seconde copie susceptible de diverger, et la page courante reçoit
+`aria-current="page"` grâce à un indicateur de l'en-tête, tel que
+`nav_projects`.
 
-`contact.html` reads its endpoint from the `form_action` front-matter
-field. If you do not set it, the build fails rather than shipping a form
-that silently discards what visitors type.
+## Un formulaire doit avoir une destination
 
-## Content is content
+`contact.html` lit son point d'arrivée dans le champ `form_action`. Le
+moteur de gabarits traite une balise non résolue comme une erreur de
+construction : une page de contact sans destination fait donc échouer la
+construction, au lieu de publier un formulaire qui perdrait ce que les
+visiteurs saisissent.
 
-Page copy is Markdown, not HTML. It is injected with `{{!content}}`, which
-means you can restructure the prose on any page without opening a layout —
-and translators can work on the Markdown alone.
+## Le contenu reste du contenu
+
+Le texte des pages est écrit en Markdown, pas en HTML. Vous pouvez
+réorganiser la prose de n'importe quelle page sans ouvrir de mise en page,
+et un traducteur peut travailler sur le seul Markdown.

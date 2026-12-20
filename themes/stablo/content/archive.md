@@ -42,23 +42,23 @@ nf_eyebrow: "404"
 nf_h: "That page is not here"
 nf_lead: "The link may be old, or the post may have been renamed. The archive lists everything that exists."
 nf_cta: "Back to the blog"
-footer_note: "A blog theme for Static Site Generator, published under MIT."
+footer_note: "An editorial magazine theme for Static Site Generator, published under MIT. The stories and contributors are fictional samples."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
+screenshot_alt: "The Stablo home page: a centred wordmark between the page links and the reader controls, and large story cards with section labels, bylines and dates."
 translation_key: "archive"
-title: "Stablo | Editorial magazine archive"
+title: "Story archive by section and date | Stablo"
 description: "Browse Stablo’s sample magazine archive for articles on publishing, editorial photography and bilingual production."
-keywords: "archive, blog"
+keywords: "stablo archive, magazine stories"
 eyebrow: "Archive"
-headline: "Archive"
-lead: "Every post published here, newest first."
+headline: "All stories from the magazine"
+lead: "Every story so far, newest first, with its section and author."
 layout: "page"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-| Post | Category | Author | Date |
+| Story | Section | Author | Date |
 | --- | --- | --- | --- |
-| [Plan a print run with real orders](/stablo/posts/measuring-instead-of-claiming/) | Publishing | Ada Whitfield | 21 August 2026 |
-| [Give a magazine’s photographs room](/stablo/posts/the-cost-of-a-sticky-header/) | Photography | Ada Whitfield | 12 August 2026 |
-| [Publish one issue in two languages](/stablo/posts/writing-for-two-languages/) | Editing | Ines Moreau | 3 August 2026 |
+| [Plan a print run with real orders](/stablo/posts/plan-a-print-run-from-orders/) | Publishing | Nora Lindqvist | 21 August 2026 |
+| [Give a magazine’s photographs room](/stablo/posts/give-photographs-room/) | Photography | Nora Lindqvist | 12 August 2026 |
+| [Publish one issue in two languages](/stablo/posts/one-issue-two-languages/) | Editing | Inès Moreau | 3 August 2026 |

@@ -1,9 +1,9 @@
 ---
 name: "Vista"
 short_name: "VS"
-title: "Vista — thème produit d'informatique spatiale pour SSG"
-description: "Un thème produit d'informatique spatiale : en-tête pleine largeur, rail de fonctionnalités à défilement magnétique et bandeau d'environnement immersif, validé WCAG AAA."
-keywords: "vista, ssg theme, product marketing theme, spatial computing, static site generator"
+title: "Vista | Thème produit d'informatique spatiale pour SSG"
+description: "Thème de lancement pour un casque d'informatique spatiale fictif : scène sombre, rail de fonctionnalités à défilement aimanté et panneau de silicium, AAA."
+keywords: "vista, thème ssg, page produit, informatique spatiale, générateur de site statique"
 author: "SSG Theme Suite"
 date: "2026-09-16"
 news_publication_date: "2026-09-16"
@@ -23,7 +23,7 @@ headline: "L'écran n'a jamais été le sujet"
 lead: "Vista est la page produit d'un appareil qui n'existe pas : une scène pleine largeur, un rail de fonctionnalités que l'on fait défiler plutôt qu'un rail qui défile tout seul, et un panneau de silicium qui énonce ses chiffres sans emphase."
 cta_primary: "Voir les fonctionnalités"
 cta_secondary: "Lire les spécifications"
-close_heading: "Posez-nous toutes vos questions"
+close_heading: "Voyez-le avant de bâtir dessus"
 close_lead: "L'appareil est fictif. L'architecture de la page, le système de couleurs et les portes de qualité qui les sous-tendent ne le sont pas."
 label_theme: "Thème"
 label_theme_system: "Système"
@@ -48,7 +48,7 @@ vis_built_around_what_you: "Construit autour de ce que vous faites vraiment"
 vis_show_previous_features: "Afficher les fonctionnalités précédentes"
 vis_show_more_features: "Afficher plus de fonctionnalités"
 vis_an_display_for_every: "Un affichage pour chaque tâche"
-vis_two_panels_the_size: "Deux dalles de la taille d'un timbre-poste portent chacune plus de pixels qu'un téléviseur 4K : le texte reste du texte, à toute distance."
+vis_two_panels_the_size: "Deux micro-écrans denses, un par œil : le texte reste assez net pour être lu à toute distance."
 vis_input_without_hardware: "Une saisie sans périphérique"
 vis_look_at_a_control: "Regardez un contrôle et pincez. Pas de baguette, pas de gant, rien à recharger sur un second câble la nuit."
 vis_sound_that_stays_put: "Un son qui reste en place"
@@ -70,28 +70,35 @@ translation_key: "home"
 slug_contact: "contact"
 slug_features: "fonctionnalites"
 slug_specs: "specifications"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_product: "Produit"
+ui_feeds: "Flux"
+ui_footer_note: "Thème de démonstration : l'appareil, ses caractéristiques et les chiffres de ces pages sont fictifs et ne décrivent aucun produit réel."
+vis_silicon: "Silicium"
+close_cta: "Réserver une démonstration"
 ---
 
 ## Ce qu'est ce thème
 
-Vista est la page d'accueil d'un produit d'informatique spatiale qui n'existe
-pas. Les spécifications, les latences et le nombre de pixels sont
-illustratifs : ils sont là pour exercer les composants, non pour décrire un
-appareil réel.
+Vista est la page de lancement d'un casque d'informatique spatiale qui
+n'existe pas. Les caractéristiques, les latences et le nombre de pixels
+sont illustratifs : ils sont là pour faire travailler les composants, non
+pour décrire un appareil réel.
 
-La catégorie à laquelle il appartient — le marketing de matériel haut de gamme
-— ouvre d'ordinaire sur une photographie pleine largeur et pose le titre
-par-dessus. Vista place le titre au-dessus de la photographie. Un texte posé
-sur une photographie ne peut pas être contrôlé en contraste, et un paysage
-dont la luminosité varie sur sa propre largeur en est le pire support
-possible.
+Les pages de matériel haut de gamme s'ouvrent d'ordinaire sur une
+photographie pleine largeur et posent le titre par-dessus. Vista place le
+titre au-dessus de la photographie. Un texte posé sur une photographie ne
+peut pas être contrôlé en contraste, et un paysage dont la luminosité varie
+sur sa propre largeur en est le pire support possible.
 
 ## Ce qui le distingue
 
-Le rail de fonctionnalités défile, il ne joue pas. Tout ce qui bouge plus de
-cinq secondes doit pouvoir être arrêté au titre du critère WCAG 2.2.2, et une
-liste de six fonctionnalités n'a aucune raison de bouger d'elle-même. C'est
-une zone de défilement ordinaire, avec un nom et un arrêt de tabulation :
-pavé tactile, glissement, touches fléchées et les deux boutons atteignent tous
-le même contenu. Les boutons se désactivent à chaque extrémité plutôt que de
-paraître actifs sans rien faire.
+Le rail de fonctionnalités se fait défiler ; il ne défile pas seul. Tout ce
+qui bouge plus de cinq secondes doit pouvoir être arrêté selon le critère
+WCAG 2.2.2, et une liste de six fonctionnalités n'a aucune raison de bouger
+d'elle-même. C'est une zone de défilement ordinaire, avec un nom et un arrêt
+de tabulation : pavé tactile, glissement, touches fléchées et les deux
+boutons atteignent tous le même contenu. Les boutons se désactivent à
+chaque extrémité plutôt que de paraître actifs sans rien faire.

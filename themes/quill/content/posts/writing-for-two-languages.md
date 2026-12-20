@@ -42,19 +42,19 @@ nf_eyebrow: "404"
 nf_h: "That page is not here"
 nf_lead: "The link may be old, or the post may have been renamed. The archive lists everything that exists."
 nf_cta: "Back to the blog"
-footer_note: "A blog theme for Static Site Generator, published under MIT."
+footer_note: "A typographic blog theme for Static Site Generator, published under MIT. Ada Whitfield is a fictional sample author."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
+screenshot_alt: "The Quill home page: a large wordmark, a full-bleed photograph and a two-column header for the featured essay."
 translation_key: "post-3"
-title: "Writing for two languages from the start — Quill"
-description: "Retrofitting a second locale finds every place a layout assumed English."
-keywords: "blog, writing"
+title: "Writing for two languages from the start | Quill"
+description: "Retrofitting a second locale finds every place a layout assumed English word lengths and every heading id that only survives ASCII."
+keywords: "localisation, multilingual site, slugs, hreflang"
 post_title: "Writing for two languages from the start"
 post_cat: "Writing"
-post_author: "Ines Moreau"
+post_author: "Ada Whitfield"
 post_date: "3 August 2026"
 post_iso: "2026-08-03"
-post_read: "7 min read"
+post_read: "2 min read"
 prev_href: "/quill/posts/the-cost-of-a-sticky-header/"
 prev_label: "The real cost of a sticky header"
 next_href: "/quill/archive/"
@@ -72,7 +72,7 @@ the characters an identifier may contain gets tested at once.
 
 German compounds and French phrasing are routinely longer than their English
 equivalents. A navigation bar sized to fit *Home, Archive, About* has no room
-for *Accueil, Archives, À propos* — so it wraps, the header grows, and every
+for *Accueil, Archives, À propos*, so it wraps, the header grows, and every
 offset measured from it is wrong.
 
 The fix is not to shorten the translation. It is to stop hard-coding the

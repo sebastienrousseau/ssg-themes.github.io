@@ -6,14 +6,16 @@ with none of the weight that category usually carries.
 
 ![Prism screenshot](images/screenshot.png)
 
-- **Six pages** — home, products, solutions, developers, governance,
+Live demo: <https://themes.static-site-generator.com/prism/>
+
+- **Six pages:** home, products, solutions, developers, governance,
   contact, plus a 404.
 - **No build step.** No `package.json`, no bundler. Hand-authored CSS using
   cascade layers and custom properties.
 - **No third-party requests.** No fonts, analytics or CDNs. Everything is
   same-origin, enforced by a strict content security policy.
 - **AAA colour.** Every token pair is checked by `scripts/contrast.py` at
-  7:1 for text and 3:1 for non-text, in light and dark — including the
+  7:1 for text and 3:1 for non-text, in light and dark, including the
   navy masthead, the hero and the developer code panel, which carry their
   own tokens.
 
@@ -50,7 +52,7 @@ withdrawn and the menu is shown expanded.
 ## Design
 
 The palette is a navy base with a luminous blue accent, warm off-white
-grounds, and four semantic tints — green for governance, clay for
+grounds, and four semantic tints: green for governance, clay for
 commerce, gold for wealth and burgundy for risk. Each tint has a text
 token and a soft ground, and every pair is gated.
 
