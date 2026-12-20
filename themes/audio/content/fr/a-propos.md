@@ -63,6 +63,14 @@ label_form_event: "Date et ville (facultatif)"
 label_form_message: "Votre message"
 label_form_send: "Envoyer la demande"
 slug_made_with: "fait-avec-static-site-generator/"
+slug_music: "musique/"
+slug_tour: "tournee/"
+slug_about: "a-propos/"
+slug_press: "presse/"
+slug_faqs: "questions-frequentes/"
+slug_accessibility: "accessibilite/"
+slug_privacy: "confidentialite/"
+slug_terms: "conditions/"
 label_made_with: "Fait avec Static Site Generator"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -91,6 +99,6 @@ nav_about: "true"
 
 <h2 id="label">Sortir la musique</h2>
 
-<p>Audio produit lui-même tous ses disques, sur les plateformes numériques et en petits tirages vinyle. Organisateurs, journalistes et radios trouveront photos, pochettes et fiche technique dans le <a href="/fr/press/">kit presse</a>.</p>
+<p>Audio produit lui-même tous ses disques, sur les plateformes numériques et en petits tirages vinyle. Organisateurs, journalistes et radios trouveront photos, pochettes et fiche technique dans le <a href="/fr/presse/">kit presse</a>.</p>
 
 <p class="sample-note">Audio est un artiste d’exemple écrit pour ce thème. Cette biographie montre la forme qu’une vraie peut prendre : d’où vient le projet, ce qu’il joue et comment il se produit sur scène.</p>

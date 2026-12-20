@@ -125,14 +125,22 @@ PAGE_REDIRECTS=(
   audio/documentation:audio/press
   audio/contribute:audio/contact
   audio/security:audio/privacy
-  audio/fr/features:audio/fr/music
-  audio/fr/signal-views:audio/fr/music
-  audio/fr/changelog:audio/fr/music
-  audio/fr/getting-started:audio/fr/about
-  audio/fr/providers:audio/fr/about
-  audio/fr/documentation:audio/fr/press
+  audio/fr/features:audio/fr/musique
+  audio/fr/signal-views:audio/fr/musique
+  audio/fr/changelog:audio/fr/musique
+  audio/fr/getting-started:audio/fr/a-propos
+  audio/fr/providers:audio/fr/a-propos
+  audio/fr/documentation:audio/fr/presse
   audio/fr/contribute:audio/fr/contact
-  audio/fr/security:audio/fr/privacy
+  audio/fr/security:audio/fr/confidentialite
+  audio/fr/music:audio/fr/musique
+  audio/fr/tour:audio/fr/tournee
+  audio/fr/about:audio/fr/a-propos
+  audio/fr/press:audio/fr/presse
+  audio/fr/faqs:audio/fr/questions-frequentes
+  audio/fr/accessibility:audio/fr/accessibilite
+  audio/fr/privacy:audio/fr/confidentialite
+  audio/fr/terms:audio/fr/conditions
   cli/made-with-ssg:cli/made-with-static-site-generator
   cli/fr/made-with-ssg:cli/fr/fait-avec-static-site-generator
   science/made-with-ssg:science/made-with-static-site-generator

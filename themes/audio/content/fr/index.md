@@ -63,6 +63,14 @@ label_form_event: "Date et ville (facultatif)"
 label_form_message: "Votre message"
 label_form_send: "Envoyer la demande"
 slug_made_with: "fait-avec-static-site-generator/"
+slug_music: "musique/"
+slug_tour: "tournee/"
+slug_about: "a-propos/"
+slug_press: "presse/"
+slug_faqs: "questions-frequentes/"
+slug_accessibility: "accessibilite/"
+slug_privacy: "confidentialite/"
+slug_terms: "conditions/"
 label_made_with: "Fait avec Static Site Generator"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -75,7 +83,7 @@ release_kicker: "Dernière sortie · EP"
 release_title: "Night Signal"
 release_alt: "Pochette de Night Signal : des fils de lumière violets et rouges dans le noir"
 release_meta: "4 titres · 17 min · sorti le 21 nov. 2026"
-release_path: "music/#night-signal"
+release_path: "musique/#night-signal"
 release_cta: "Écouter Night Signal"
 tour_cta: "Dates de concerts"
 ---
@@ -101,15 +109,15 @@ tour_cta: "Dates de concerts"
 
 <section class="section" aria-labelledby="tour-title">
 <div class="wrap">
-<div class="section-head section-head-row"><div><p class="eyebrow">En tournée, hiver 2027</p><h2 id="tour-title">Dates de concerts</h2></div><a class="more" href="/fr/tour/">Toutes les dates et les concerts passés <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+<div class="section-head section-head-row"><div><p class="eyebrow">En tournée, hiver 2027</p><h2 id="tour-title">Dates de concerts</h2></div><a class="more" href="/fr/tournee/">Toutes les dates et les concerts passés <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
 <ol class="dates"><li class="date"><time class="date-day" datetime="2027-01-16"><b>16</b><span>janv. 2027</span></time><div class="date-where"><p class="date-city">Londres</p><p class="date-venue">Nuit en club, set de fin de soirée</p></div><div class="date-act"><span class="status">En vente</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-01-16/">Billets<span class="visually-hidden">, Londres, 16 janvier 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-01-30"><b>30</b><span>janv. 2027</span></time><div class="date-where"><p class="date-city">Paris</p><p class="date-venue">Scène d’entrepôt, DJ set</p></div><div class="date-act"><span class="status">Dernières places</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-01-30/">Billets<span class="visually-hidden">, Paris, 30 janvier 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-02-13"><b>13</b><span>févr. 2027</span></time><div class="date-where"><p class="date-city">Lisbonne</p><p class="date-venue">Live hybride</p></div><div class="date-act"><span class="status">En vente</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-02-13/">Billets<span class="visually-hidden">, Lisbonne, 13 février 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-02-27"><b>27</b><span>févr. 2027</span></time><div class="date-where"><p class="date-city">Berlin</p><p class="date-venue">Nuit en club, set de clôture</p></div><div class="date-act"><span class="status status-out">Complet</span></div></li></ol>
 </div>
 </section>
 
 <section class="section" aria-labelledby="discs-title">
 <div class="wrap">
-<div class="section-head section-head-row"><div><p class="eyebrow">Discographie</p><h2 id="discs-title">Autres sorties</h2></div><a class="more" href="/fr/music/">Toute la discographie <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
-<ul class="discs"><li class="disc"><img src="/images/gold-dust-640.webp" width="640" height="396" alt="Pochette de Gold Dust : des traînées dorées qui tombent dans le noir" loading="lazy" decoding="async"><h3><a href="/fr/music/#gold-dust">Gold Dust</a></h3><p>Single · 2026</p></li><li class="disc"><img src="/images/spectrum-line-640.webp" width="640" height="396" alt="Pochette de Spectrum Line : des bandes de lumière bleue et ambre alignées" loading="lazy" decoding="async"><h3><a href="/fr/music/#spectrum-line">Spectrum Line</a></h3><p>Album · 2025</p></li><li class="disc"><img src="/images/ember-coast-640.webp" width="640" height="396" alt="Pochette d’Ember Coast : une montagne sous un ciel rouge" loading="lazy" decoding="async"><h3><a href="/fr/music/#ember-coast">Ember Coast</a></h3><p>EP · 2024</p></li></ul>
+<div class="section-head section-head-row"><div><p class="eyebrow">Discographie</p><h2 id="discs-title">Autres sorties</h2></div><a class="more" href="/fr/musique/">Toute la discographie <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+<ul class="discs"><li class="disc"><img src="/images/gold-dust-640.webp" width="640" height="396" alt="Pochette de Gold Dust : des traînées dorées qui tombent dans le noir" loading="lazy" decoding="async"><h3><a href="/fr/musique/#gold-dust">Gold Dust</a></h3><p>Single · 2026</p></li><li class="disc"><img src="/images/spectrum-line-640.webp" width="640" height="396" alt="Pochette de Spectrum Line : des bandes de lumière bleue et ambre alignées" loading="lazy" decoding="async"><h3><a href="/fr/musique/#spectrum-line">Spectrum Line</a></h3><p>Album · 2025</p></li><li class="disc"><img src="/images/ember-coast-640.webp" width="640" height="396" alt="Pochette d’Ember Coast : une montagne sous un ciel rouge" loading="lazy" decoding="async"><h3><a href="/fr/musique/#ember-coast">Ember Coast</a></h3><p>EP · 2024</p></li></ul>
 </div>
 </section>
 
@@ -121,7 +129,7 @@ tour_cta: "Dates de concerts"
 <h2 id="about-title">Fait pour la dernière heure</h2>
 <p>Audio a commencé dans une chambre, avec un synthétiseur et une boîte à rythmes. C’est devenu un projet de club, en DJ set comme en live hybride. La musique se situe entre deep house et techno. Des montées patientes, un grave généreux, et des mélodies qui restent dans la salle une fois les lumières rallumées.</p>
 <dl class="facts"><div><dt>Basé à</dt><dd>Londres</dd></div><div><dt>Formats</dt><dd>DJ et live</dd></div><div><dt>Sorties</dt><dd>Autoproduites</dd></div></dl>
-<div class="cta-row"><a class="btn btn-ghost" href="/fr/about/">Lire la biographie <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+<div class="cta-row"><a class="btn btn-ghost" href="/fr/a-propos/">Lire la biographie <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
 </div>
 </div>
 </section>
@@ -130,7 +138,7 @@ tour_cta: "Dates de concerts"
 <div class="wrap">
 <div class="section-head"><p class="eyebrow">Travailler avec Audio</p><h2 id="work-title">Presse et réservations</h2></div>
 <div class="cards">
-<article class="card"><h3>Kit presse</h3><p>Photos, pochettes, une biographie courte et une longue, et la fiche technique, prêtes à télécharger et à citer.</p><div class="cta-row"><a class="btn btn-primary" href="/fr/press/">Ouvrir le kit presse <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div></article>
+<article class="card"><h3>Kit presse</h3><p>Photos, pochettes, une biographie courte et une longue, et la fiche technique, prêtes à télécharger et à citer.</p><div class="cta-row"><a class="btn btn-primary" href="/fr/presse/">Ouvrir le kit presse <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div></article>
 <article class="card"><h3>Réservations</h3><p>Nuits en club, festivals et lives hybrides. Indiquez la date, la ville et la taille de la salle : l’agent répond sous une semaine.</p><div class="cta-row"><a class="btn btn-ghost" href="/fr/contact/">Envoyer une demande de date <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div></article>
 </div>
 </div>
