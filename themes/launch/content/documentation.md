@@ -1,9 +1,9 @@
 ---
 name: "Launch"
 short_name: "Launch"
-title: "Command line reference for launch | Launch"
-description: "Reference for the launch command line: every subcommand, its options and the settings in the configuration file."
-keywords: "launch command reference, options, configuration"
+title: "Command reference for launch | Launch"
+description: "Reference for the launch command line: every subcommand, global option, exit code and setting in the launch.toml configuration file."
+keywords: "command reference, options, exit codes, launch.toml"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -13,66 +13,78 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Reference"
 headline: "The launch command line"
-lead: "Every subcommand and option, as printed by launch --help."
+lead: "Every subcommand and option, as launch --help prints them."
 nav_reference: "true"
+crumb_label: "Command reference"
+prev_href: "getting-started/"
+prev_label: "Getting started"
+next_href: "migration/"
+next_label: "Migration guide"
+docs_nav: "true"
+crumb_section_label: "Docs"
+crumb_section_href: "getting-started/"
+issue_url: "https://example.com/launch/source/issues/new"
+pager: "true"
+edit_url: "https://example.com/launch/source/edit/main/docs/documentation.md"
 brand_mark: "L"
 brand_name: "Launch"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
+nav_install_label: "Install v2.1.0"
+nav_install_href: "getting-started/#install-launch"
+nav_repo_label: "Launch on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
 app_name: "Launch"
-app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
+app_price_currency: "GBP"
 repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
 package_url: "https://example.com/launch/download/"
-package_label: "Download Launch"
+package_label: "Downloads"
 api_url: "https://example.com/launch/api/"
-author_name: "The maintainers"
+author_name: "The Launch maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
-foot_feature_1_anchor: "fast-builds"
-foot_feature_1_label: "Fast builds"
-foot_feature_2_anchor: "checks-before-you-ship"
-foot_feature_2_label: "Checks"
-foot_feature_3_anchor: "plain-configuration"
-foot_feature_3_label: "Configuration"
-foot_feature_4_anchor: "signed-releases"
-foot_feature_4_label: "Signed releases"
-foot_feature_5_anchor: "plugins"
-foot_feature_5_label: "Plugins"
-foot_feature_6_anchor: "runs-anywhere"
-foot_feature_6_label: "Platforms"
+licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The maintainers"
-licence_note: "Launch is free software under the MIT licence."
+copyright_holder: "The Launch maintainers"
+licence_note: "Launch is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Subcommands
 
 | Command | What it does |
 | :--- | :--- |
-| `launch init` | Set up a new project in a directory |
+| `launch init <DIR>` | Set up a new project in a directory |
 | `launch build` | Build the project into the output directory |
 | `launch check` | Run every check without writing output |
-| `launch release` | Build release packages with checksums and signatures |
+| `launch release` | Build release packages with sums and signatures |
 
-## Options
+## Global options
 
 | Option | Meaning |
 | :--- | :--- |
-| `-c, --config <FILE>` | Configuration file |
+| `-c, --config <FILE>` | Configuration file, `launch.toml` by default |
 | `-o, --output <DIR>` | Output directory |
 | `-j, --jobs <N>` | Number of threads |
 | `-q, --quiet` / `--verbose` | Less or more output |
 | `--json` | Machine-readable output |
+
+## Exit codes
+
+| Code | Meaning |
+| :--- | :--- |
+| `0` | Success, or findings below the `fail_on` level |
+| `1` | A finding reached the `fail_on` level |
+| `2` | The command line or the configuration file is invalid |
 
 ## Configuration file
 
@@ -82,4 +94,14 @@ output_dir = "dist"
 
 [check]
 fail_on = "error"
+links = true
+images_need_alt = true
 ```
+
+| Key | Default | Meaning |
+| :--- | :--- | :--- |
+| `name` | directory name | Project name used in package names |
+| `output_dir` | `dist` | Where `launch build` writes |
+| `check.fail_on` | `error` | Lowest level that fails: `warning` or `error` |
+| `check.links` | `true` | Check internal links |
+| `check.images_need_alt` | `true` | Require a text alternative on images |

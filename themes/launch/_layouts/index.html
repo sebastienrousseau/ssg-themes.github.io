@@ -1,5 +1,236 @@
 {{#extends "base"}}
 {{#block "main"}}
+{{#if install_command}}
+<!--
+  Open-source project home. Rendered when the page sets install_command;
+  a site that does not set it keeps the earlier product home below
+  (the else branch), unchanged.
+
+  Order follows what open-source project sites share: the install line
+  and the release facts first, the three jobs, a real example, platforms,
+  the latest release, the docs, the community and sponsors, questions,
+  and a closing install line.
+-->
+<section class="foss-hero" aria-labelledby="hero-heading">
+  <div class="container foss-hero-grid">
+    <div class="foss-hero-copy stack">
+      <ul class="badge-row" aria-label="Project facts">
+        <li><a class="fact-badge" href="{{site_path}}changelog/"><span class="fact-key">Version</span> <span class="fact-value">{{release_version}}</span></a></li>
+        <li><a class="fact-badge" href="{{site_path}}{{licence_href}}"><span class="fact-key">Licence</span> <span class="fact-value">{{licence_name}}</span></a></li>
+        {{#if hero_badge_3_value}}<li><span class="fact-badge"><span class="fact-key">{{hero_badge_3_key}}</span> <span class="fact-value">{{hero_badge_3_value}}</span></span></li>{{/if}}
+        {{#if hero_badge_4_value}}<li><span class="fact-badge"><span class="fact-key">{{hero_badge_4_key}}</span> <span class="fact-value">{{hero_badge_4_value}}</span></span></li>{{/if}}
+      </ul>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      <div class="install">
+        <p class="install-caption" id="install-caption">{{install_caption}}</p>
+        <div class="install-line">
+          <code class="install-code" id="install-command" aria-describedby="install-caption">{{install_command}}</code>
+          <button class="copy-btn" type="button" data-copy="install-command" data-copied="Copied">Copy<span class="visually-hidden"> the install command</span></button>
+        </div>
+        <p class="install-more"><a href="{{site_path}}{{install_more_href}}">{{install_more_label}}</a></p>
+      </div>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
+        <a class="btn btn-secondary" href="{{repo_url}}">{{repo_cta_label}}</a>
+      </div>
+    </div>
+    <figure class="terminal">
+      <div class="terminal-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+      <pre class="terminal-body"><code><span class="terminal-prompt">$ </span>{{demo_command}}
+{{demo_output}}</code></pre>
+      <figcaption class="terminal-caption">{{demo_caption}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="band" id="jobs" aria-labelledby="jobs-heading">
+  <div class="container stack">
+    <header class="band-head">
+      <h2 id="jobs-heading">{{jobs_title}}</h2>
+      <p class="lead">{{jobs_lead}}</p>
+    </header>
+    <ol class="bento bento-3" role="list">
+      <li class="tile reveal">
+        <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7l8-4 8 4-8 4-8-4z" /><path d="M4 12l8 4 8-4" /><path d="M4 17l8 4 8-4" /></svg>
+        <p class="tile-step">{{job_1_verb}}</p>
+        <h3>{{job_1_title}}</h3>
+        <p>{{job_1_text}}</p>
+        <code class="tile-code">{{job_1_code}}</code>
+        <a class="tile-link" href="{{site_path}}{{job_1_href}}">{{job_1_link}}</a>
+      </li>
+      <li class="tile reveal">
+        <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z" /><path d="M8.5 12l2.5 2.5 4.5-5" /></svg>
+        <p class="tile-step">{{job_2_verb}}</p>
+        <h3>{{job_2_title}}</h3>
+        <p>{{job_2_text}}</p>
+        <code class="tile-code">{{job_2_code}}</code>
+        <a class="tile-link" href="{{site_path}}{{job_2_href}}">{{job_2_link}}</a>
+      </li>
+      <li class="tile reveal">
+        <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 8l9-5 9 5v8l-9 5-9-5V8z" /><path d="M3 8l9 5 9-5" /><path d="M12 13v8" /></svg>
+        <p class="tile-step">{{job_3_verb}}</p>
+        <h3>{{job_3_title}}</h3>
+        <p>{{job_3_text}}</p>
+        <code class="tile-code">{{job_3_code}}</code>
+        <a class="tile-link" href="{{site_path}}{{job_3_href}}">{{job_3_link}}</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="band band-soft" id="example" aria-labelledby="example-heading">
+  <div class="container stack">
+    <header class="band-head">
+      <h2 id="example-heading">{{example_title}}</h2>
+      <p class="lead">{{example_lead}}</p>
+    </header>
+    <div class="example-grid">
+      <figure class="code-pane reveal">
+        <figcaption class="code-pane-name">{{example_file}}</figcaption>
+        <pre><code>{{example_code}}</code></pre>
+      </figure>
+      <figure class="code-pane reveal">
+        <figcaption class="code-pane-name">{{example_run_caption}}</figcaption>
+        <pre><code>{{example_run}}</code></pre>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="platforms" aria-labelledby="platforms-heading">
+  <div class="container stack">
+    <header class="band-head">
+      <h2 id="platforms-heading">{{platforms_title}}</h2>
+      <p class="lead">{{platforms_lead}}</p>
+    </header>
+    <ul class="bento bento-3" role="list">
+      <li class="tile reveal">
+        <h3>{{platform_1_name}}</h3>
+        <p>{{platform_1_detail}}</p>
+        <code class="tile-code">{{platform_1_install}}</code>
+      </li>
+      <li class="tile reveal">
+        <h3>{{platform_2_name}}</h3>
+        <p>{{platform_2_detail}}</p>
+        <code class="tile-code">{{platform_2_install}}</code>
+      </li>
+      <li class="tile reveal">
+        <h3>{{platform_3_name}}</h3>
+        <p>{{platform_3_detail}}</p>
+        <code class="tile-code">{{platform_3_install}}</code>
+      </li>
+    </ul>
+    <p class="band-note">{{platforms_note}}</p>
+  </div>
+</section>
+
+<section class="band band-soft" id="release" aria-labelledby="release-heading">
+  <div class="container">
+    <div class="release-band reveal">
+      <div class="release-meta">
+        <p class="tile-step">Latest release</p>
+        <h2 id="release-heading">{{release_version}}</h2>
+        <p><time datetime="{{release_date}}">{{release_date_label}}</time></p>
+      </div>
+      <div class="release-notes">
+        <ul>
+          <li>{{release_1}}</li>
+          <li>{{release_2}}</li>
+          <li>{{release_3}}</li>
+        </ul>
+        <p><a class="tile-link" href="{{site_path}}changelog/">Read the full changelog</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="docs" aria-labelledby="docs-heading">
+  <div class="container stack">
+    <header class="band-head">
+      <h2 id="docs-heading">{{docs_title}}</h2>
+      <p class="lead">{{docs_lead}}</p>
+    </header>
+    <ul class="bento bento-4" role="list">
+      <li class="tile tile-link-card reveal"><a href="{{site_path}}{{doc_1_href}}"><span class="tile-step">{{doc_1_kind}}</span><span class="tile-title">{{doc_1_title}}</span><span class="tile-text">{{doc_1_text}}</span></a></li>
+      <li class="tile tile-link-card reveal"><a href="{{site_path}}{{doc_2_href}}"><span class="tile-step">{{doc_2_kind}}</span><span class="tile-title">{{doc_2_title}}</span><span class="tile-text">{{doc_2_text}}</span></a></li>
+      <li class="tile tile-link-card reveal"><a href="{{site_path}}{{doc_3_href}}"><span class="tile-step">{{doc_3_kind}}</span><span class="tile-title">{{doc_3_title}}</span><span class="tile-text">{{doc_3_text}}</span></a></li>
+      <li class="tile tile-link-card reveal"><a href="{{site_path}}{{doc_4_href}}"><span class="tile-step">{{doc_4_kind}}</span><span class="tile-title">{{doc_4_title}}</span><span class="tile-text">{{doc_4_text}}</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band band-soft" id="community" aria-labelledby="community-heading">
+  <div class="container community-grid">
+    <div class="stack">
+      <h2 id="community-heading">{{community_title}}</h2>
+      <p class="lead">{{community_lead}}</p>
+      <ul class="link-list">
+        <li><a href="{{site_path}}{{community_1_href}}">{{community_1_label}}</a></li>
+        <li><a href="{{site_path}}{{community_2_href}}">{{community_2_label}}</a></li>
+        <li><a href="{{site_path}}{{community_3_href}}">{{community_3_label}}</a></li>
+      </ul>
+    </div>
+    <div class="tile people reveal">
+      <h3>{{contributors_title}}</h3>
+      <ul class="chips" role="list">
+        <li>{{contributor_1}}</li>
+        <li>{{contributor_2}}</li>
+        <li>{{contributor_3}}</li>
+        <li>{{contributor_4}}</li>
+        <li>{{contributor_5}}</li>
+        <li>{{contributor_6}}</li>
+      </ul>
+      <p class="sample-note">{{contributors_note}}</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="sponsors" aria-labelledby="sponsors-heading">
+  <div class="container stack">
+    <header class="band-head">
+      <h2 id="sponsors-heading">{{sponsors_title}}</h2>
+      <p class="lead">{{sponsors_lead}}</p>
+    </header>
+    <ul class="sponsor-grid" role="list">
+      <li class="sponsor reveal">{{sponsor_1}}</li>
+      <li class="sponsor reveal">{{sponsor_2}}</li>
+      <li class="sponsor reveal">{{sponsor_3}}</li>
+      <li class="sponsor reveal">{{sponsor_4}}</li>
+    </ul>
+    <p class="sample-note">{{sponsors_note}}</p>
+    <div class="cta-row">
+      <a class="btn btn-secondary" href="{{site_path}}{{sponsor_href}}">{{sponsor_label}}</a>
+    </div>
+  </div>
+</section>
+
+<section class="band band-soft" id="questions" aria-labelledby="questions-heading">
+  <div class="container">
+    <div class="prose stack faq">
+      <h2 id="questions-heading">{{questions_title}}</h2>
+      {{!content}}
+    </div>
+  </div>
+</section>
+
+<section class="band closing" aria-labelledby="closing-heading">
+  <div class="container narrow stack text-center">
+    <h2 id="closing-heading">{{closing_title}}</h2>
+    <p class="lead mx-auto">{{closing_lead}}</p>
+    <div class="install install-centred">
+      <div class="install-line">
+        <code class="install-code" id="closing-command">{{install_command}}</code>
+        <button class="copy-btn" type="button" data-copy="closing-command" data-copied="Copied">Copy<span class="visually-hidden"> the install command</span></button>
+      </div>
+    </div>
+    <div class="cta-row cta-row-centred">
+      <a class="btn btn-primary" href="{{site_path}}getting-started/">Get started</a>
+      <a class="btn btn-secondary" href="{{repo_url}}">{{repo_cta_label}}</a>
+    </div>
+  </div>
+</section>
+{{else}}
 <section class="section" aria-labelledby="hero-heading">
   <div class="container hero-grid">
     <div class="stack">
@@ -130,4 +361,5 @@
     </div>
   </div>
 </section>
+{{/if}}
 {{/block}}

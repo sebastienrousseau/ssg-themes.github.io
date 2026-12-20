@@ -1,11 +1,50 @@
 {{#extends "base"}}
 {{#block "main"}}
+{{#if docs_nav}}
+<!--
+  Documentation page: breadcrumbs, a section menu, the article, its
+  maintenance line and previous/next links. Rendered when the page sets
+  docs_nav; other pages keep the single-column article below.
+-->
+<div class="section">
+  <div class="container docs-layout">
+    <nav class="docs-nav" aria-label="Documentation">
+      <p class="docs-nav-title">Documentation</p>
+      <ul>
+        <li><a href="{{site_path}}getting-started/" {{#if nav_docs}}aria-current="page"{{/if}}>Getting started</a></li>
+        <li><a href="{{site_path}}documentation/" {{#if nav_reference}}aria-current="page"{{/if}}>Command reference</a></li>
+        <li><a href="{{site_path}}migration/" {{#if nav_migration}}aria-current="page"{{/if}}>{{migration_label}}</a></li>
+        <li><a href="{{site_path}}security/" {{#if nav_security}}aria-current="page"{{/if}}>Verifying releases</a></li>
+        <li><a href="{{api_url}}">API reference</a></li>
+      </ul>
+    </nav>
+    <article class="docs-article prose stack">
+      {{#if crumb_label}}<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{site_path}}">Home</a></li>{{#if crumb_section_label}}<li><a href="{{site_path}}{{crumb_section_href}}">{{crumb_section_label}}</a></li>{{/if}}<li><span aria-current="page">{{crumb_label}}</span></li></ol></nav>{{/if}}
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1>{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      {{!content}}
+      <div class="docs-meta">
+        <p>Last updated <time datetime="{{date}}">{{date}}</time></p>
+        {{#if edit_url}}<p><a href="{{edit_url}}">Edit this page</a></p>{{/if}}
+        {{#if issue_url}}<p><a href="{{issue_url}}">Report a problem with this page</a></p>{{/if}}
+      </div>
+      {{#if pager}}<nav class="pager" aria-label="Previous and next pages">
+        {{#if prev_href}}<a class="pager-link" href="{{site_path}}{{prev_href}}" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">{{prev_label}}</span></a>{{/if}}
+        {{#if next_href}}<a class="pager-link pager-next" href="{{site_path}}{{next_href}}" rel="next"><span class="pager-dir">Next</span> <span class="pager-title">{{next_label}}</span></a>{{/if}}
+      </nav>{{/if}}
+    </article>
+  </div>
+</div>
+{{else}}
 <article class="section">
   <div class="container prose stack">
+    {{#if crumb_label}}<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="{{site_path}}">Home</a></li>{{#if crumb_section_label}}<li><a href="{{site_path}}{{crumb_section_href}}">{{crumb_section_label}}</a></li>{{/if}}<li><span aria-current="page">{{crumb_label}}</span></li></ol></nav>{{/if}}
     <p class="eyebrow">{{eyebrow}}</p>
     <h1>{{headline}}</h1>
     <p class="lead">{{lead}}</p>
     {{!content}}
   </div>
 </article>
+{{/if}}
 {{/block}}
