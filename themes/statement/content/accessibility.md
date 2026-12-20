@@ -16,7 +16,7 @@ schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
 eyebrow: "Accessibility"
-headline: "Accessibility statement"
+headline: "Accessibility of the Your library website"
 subtitle: "What the site does for accessibility, and how to report a problem."
 last_reviewed: "2026-12-08"
 banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
@@ -56,7 +56,9 @@ another to reduce motion.
 ## How it is checked
 
 Every build runs the `ssg audit` gates, which include accessibility
-checks, and the build fails on a finding.
+checks, and the build fails on a finding. Text in the light and dark
+colour modes, the camt.053 tables and code samples included, is checked
+against the WCAG AAA contrast ratio.
 
 ## Reporting a problem
 

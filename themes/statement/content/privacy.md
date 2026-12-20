@@ -1,6 +1,6 @@
 ---
-title: "Privacy | Statement"
-description: "This site sets no cookies, runs no analytics and has no forms. What is processed when you visit the site, and what the library does with your data."
+title: "Privacy: no cookies, no analytics | Statement"
+description: "This site sets no cookies, runs no analytics and has no forms. What your browser keeps locally, and what the library does with your statements."
 keywords: "privacy, no cookies, no analytics"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,8 +16,8 @@ schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
 eyebrow: "Privacy"
-headline: "Privacy"
-subtitle: "No cookies, no analytics, no forms."
+headline: "Privacy: no cookies, no analytics, no forms"
+subtitle: "What the site keeps in your browser, and what the library does with your statements."
 last_reviewed: "2026-12-08"
 banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
@@ -51,6 +51,11 @@ This is a static site. It sets no cookies, runs no analytics or tracking
 scripts and has no forms. Your hosting provider processes the request your
 browser makes, including its IP address, to deliver the page. Images load
 from an image CDN.
+
+Three controls remember your choice in your browser's local storage: the
+colour mode, the reduced-motion switch and the "Save page" bookmarks. The
+values stay on your device and are never sent to the site; clearing the
+site's data in your browser removes them.
 
 ## The library
 
