@@ -91,6 +91,18 @@ footer_doc_2_label: "Examples"
 footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the CLI theme."
+nav_install_label: "Install v2.4.0"
+nav_install_href: "getting-started/#install"
+app_price_currency: "GBP"
+docs_nav: "true"
+cur_benchmarks: "true"
+crumb_label: "Performance"
+edit_url: "https://example.com/source/edit/main/docs/benchmarks.md"
+issue_url: "https://example.com/source/issues/new"
+prev_href: "examples/"
+prev_label: "Examples"
+next_href: "architecture/"
+next_label: "How it works"
 ---
 ## What to measure
 

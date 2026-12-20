@@ -92,6 +92,9 @@ footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the CLI theme."
 form_action: "https://example.com/contact"
+nav_install_label: "Install v2.4.0"
+nav_install_href: "getting-started/#install"
+app_price_currency: "GBP"
 ---
 - **Bug reports:** give the exact command you ran, its exit code and the
   Git host involved.

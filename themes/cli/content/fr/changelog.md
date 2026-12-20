@@ -1,8 +1,8 @@
 ---
 name: "Shoal"
 short_name: "Shoal"
-title: "Journal des modifications | Shoal"
-description: "Ce qui a changé à chaque version de Shoal, l'outil de dépôts d'exemple, de la plus récente à la première : serveur MCP et synchronisation intelligente."
+title: "Nouveautés et notes de version | Shoal"
+description: "Ce qui a changé à chaque version de Shoal, l'outil de dépôts d'exemple, de la plus récente à la première : langages de la 2.4.0 et serveur MCP."
 keywords: "journal des modifications, notes de version"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -12,7 +12,7 @@ language: "fr-FR"
 translation_key: "changelog"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Journal des modifications"
+eyebrow: "Nouveautés"
 headline: "Notes de version de Shoal"
 lead: "Des notes de version d'exemple, de la plus récente à la plus ancienne."
 brand_name: "Shoal"
@@ -113,7 +113,7 @@ label_project: "Projet"
 label_site: "Site"
 label_getting_started: "Premiers pas"
 label_about: "À propos"
-label_changelog: "Journal des modifications"
+label_changelog: "Nouveautés"
 label_contributing: "Contribuer"
 label_contact: "Contact"
 label_accessibility: "Accessibilité"
@@ -137,17 +137,70 @@ label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+nav_install_label: "Installer v2.4.0"
+nav_install_href: "getting-started/#install"
+app_price_currency: "GBP"
+label_product: "Produit"
+label_community: "Communauté"
+label_legal: "Juridique"
+label_licence: "Licence"
+label_copy: "Copier"
+label_copied: "Copié"
+label_docs_title: "Documentation"
+label_group_start: "Bien démarrer"
+label_group_guides: "Guides"
+label_group_concepts: "Concepts"
+label_group_reference: "Référence"
+label_breadcrumb: "Fil d'Ariane"
+label_crumb_home: "Accueil"
+label_updated: "Dernière mise à jour"
+label_edit: "Modifier cette page"
+label_report: "Signaler un problème sur cette page"
+label_pager: "Pages précédente et suivante"
+label_prev: "Précédent"
+label_next: "Suivant"
+docs_nav: "true"
+cur_changelog: "true"
+crumb_label: "Nouveautés"
+edit_url: "https://example.com/source/edit/main/docs/fr/changelog.md"
+issue_url: "https://example.com/source/issues/new"
+crumb_locale: "fr/"
+prev_href: "mcp-server/"
+prev_label: "Serveur MCP"
 ---
-## Prochaine version
+Des notes de version d'exemple au format
+[Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) : la plus récente
+en premier, avec des dates au format ISO 8601.
 
-- `find` indexe deux langages de plus.
-- `mirror` garde les descriptions des dépôts.
+## Non publié
 
-## Version 2.0
+### Ajouté
+
+- `plan` affiche la taille totale des clones qu'il récupérerait.
+
+## [2.4.0] - 2026-12-08
+
+### Ajouté
+
+- `find` indexe les déclarations Rust et Python.
+
+### Modifié
+
+- `mirror` copie la description de chaque dépôt.
+
+### Corrigé
+
+- `sync` n'attend plus un hébergeur resté sans réponse au-delà de 30 secondes.
+
+## [2.0.0] - 2026-06-02
+
+### Ajouté
 
 - Le serveur MCP, en lecture seule par défaut.
-- La synchronisation intelligente évite les clones inchangés.
+- La synchronisation intelligente saute les clones sans nouveau push.
 
-## Version 1.0
+## [1.0.0] - 2025-11-10
 
-- Première version : clone, sync et exec.
+### Ajouté
+
+- Première version : `clone`, `sync` et `exec`.
