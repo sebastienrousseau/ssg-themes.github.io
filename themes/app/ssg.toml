@@ -1,6 +1,6 @@
 site_name = "Plumbline"
-site_title = "App: a theme for MCP diagnostics app websites"
-site_description = "A measured theme for verification tools: severity ledgers, evidence tables and a readout hero that puts the verdict first."
+site_title = "App: a theme for desktop app websites"
+site_description = "A theme for Mac and Windows app websites: an app-window hero, features named for jobs, downloads with requirements, release notes and an FAQ."
 base_url = "https://example.com"
 language = "en-GB"
 

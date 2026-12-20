@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "license": "MIT",
   "category": "Developer Tools",
-  "description": "MCP server and connector theme: a verdict-first readout, severity ledgers and request-level evidence for verification tools.",
+  "description": "Desktop app website theme for a Mac and Windows utility: an HTML app-window hero, features named for jobs, pricing, downloads with requirements, release notes and an FAQ.",
   "author": "SSG Theme Suite",
   "origin": "https://example.com",
   "min_ssg_version": "0.0.56",
@@ -15,12 +15,14 @@
     "dark-mode",
     "wcag-aaa-tokens",
     "structured-data",
+    "app-window-hero",
+    "download-band",
+    "release-notes",
+    "faq",
     "agent-discovery",
-    "severity-ledger",
-    "evidence-tables",
     "print-stylesheet"
   ],
   "title": "App",
-  "use_case": "Local diagnostics tool website",
-  "catalogue_description": "Theme for an MCP server test tool: a verdict-first readout, a severity ledger, numbered request evidence and the phases behind the score."
+  "use_case": "Desktop app download website",
+  "catalogue_description": "Theme for a Mac and Windows app: a live app window as the hero, one job per section, a price card, platform downloads with requirements, a release band and Questions? Answers."
 }

@@ -1,34 +1,72 @@
 {{#extends "base"}}{{#block "main"}}
-<section class="app-hero" aria-labelledby="hero-heading">
-  <div class="container app-hero-grid">
-    <div class="app-copy">
-      <p class="eyebrow">{{eyebrow}}</p>
-      <h1 id="hero-heading">{{headline}}</h1>
-      <p class="lead">{{lead}}</p>
-      <div class="actions"><a class="button primary" href="#findings">{{cta_primary}}</a><a class="button secondary" href="#evidence">{{cta_secondary}}</a></div>
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="wrap hero-copy">
+    <a class="release-pill" href="{{locale_path}}{{slug_notes}}/"><span class="pill-tag">{{pill_tag}}</span><span>{{pill_text}}</span></a>
+    <h1 id="hero-heading">{{headline}}</h1>
+    <p class="hero-lead">{{lead}}</p>
+    <div class="cta-row">
+      <a class="btn btn-primary btn-lg" href="{{dl_mac_url}}">{{cta_mac}}</a>
+      <a class="btn btn-secondary btn-lg" href="{{dl_windows_url}}">{{cta_windows}}</a>
     </div>
-    <figure class="app-photo"><img src="{{site_path}}images/diagnostic-640.webp" srcset="{{site_path}}images/diagnostic-320.webp 320w, {{site_path}}images/diagnostic-480.webp 480w, {{site_path}}images/diagnostic-640.webp 640w, {{site_path}}images/diagnostic-768.webp 768w, {{site_path}}images/diagnostic-960.webp 960w, {{site_path}}images/diagnostic.webp 1200w" sizes="(max-width: 64rem) 100vw, 50vw" width="1200" height="774" alt="{{diagnostic_alt}}" fetchpriority="high"></figure>
+    <p class="hero-note">{{hero_note}}</p>
   </div>
+
+  <!-- The product shot is HTML, not a picture: a real window with the
+       measuring overlay on a design under review, so it stays sharp at every
+       width and costs no image request. The distances are drawn by the
+       elements they measure (a 24px spacer is the 24px gap), and the
+       contrast figure is the true ratio of the two colours shown. Assistive
+       technology gets the caption instead. -->
+  <figure class="wrap hero-shot">
+    <div class="win" aria-hidden="true">
+      <div class="win-bar">
+        <span class="win-dots"><i></i><i></i><i></i></span>
+        <span class="win-title">{{shot_title}}</span>
+        <span class="win-tools">
+          <span class="tool is-on">{{tool_measure}} <kbd>M</kbd></span>
+          <span class="tool">{{tool_guides}} <kbd>G</kbd></span>
+          <span class="tool">{{tool_colour}} <kbd>C</kbd></span>
+          <span class="tool">{{tool_capture}} <kbd>S</kbd></span>
+        </span>
+      </div>
+      <div class="win-body">
+        <div class="canvas">
+          <div class="guide guide-v"></div>
+          <div class="mock">
+            <div class="mock-img"><span class="m-tag">{{mock_tag}}</span></div>
+            <div class="mock-text">
+              <span class="mock-h">{{mock_title}}</span>
+              <span class="mock-p">{{mock_price}}</span>
+            </div>
+            <div class="m-gap"><span class="m-label">24</span></div>
+            <div class="mock-row">
+              <span class="m-pad"><span class="m-label">16</span></span>
+              <span class="mock-btn is-selected">{{mock_button}}<span class="m-size">296 × 48</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="inspector">
+          <span class="ins-head">{{ins_heading}}</span>
+          <span class="ins-row"><span>{{ins_size}}</span><b>296 × 48</b></span>
+          <span class="ins-row"><span>{{ins_position}}</span><b>x 16 · y 312</b></span>
+          <span class="ins-row"><span>{{ins_gap}}</span><b>24</b></span>
+          <span class="ins-row"><span>{{ins_fill}}</span><b><i class="sw sw-fill"></i>#8A1650</b></span>
+          <span class="ins-row"><span>{{ins_text}}</span><b><i class="sw sw-text"></i>#FFFFFF</b></span>
+          <span class="ins-score"><span>{{ins_contrast}}</span><b>9.09:1</b><em>AAA</em></span>
+          <span class="ins-copy">{{ins_copy}} <kbd>⌘C</kbd></span>
+        </div>
+      </div>
+      <div class="win-status">
+        <span>{{status_hint}}</span>
+        <span>{{status_units}}</span>
+        <span>{{status_display}}</span>
+      </div>
+    </div>
+    <figcaption class="visually-hidden">{{shot_caption}}</figcaption>
+  </figure>
 </section>
-<section class="readout-section" id="findings" aria-labelledby="readout-heading">
-  <div class="container readout-grid"><div class="instrument"><p class="eyebrow">{{readout_kicker}}</p><p class="target">{{readout_target}}</p><h2 id="readout-heading">{{readout_verdict}}</h2><p>{{readout_note}}</p></div><div class="score" role="img" aria-label="{{label_score}} {{readout_score}}, {{label_grade}} {{readout_grade}}"><strong>{{readout_score}}</strong><span>/ 100</span><b>{{readout_grade}}</b></div></div>
-  <div class="container"><dl class="metrics"><div><dt>{{metric_one_label}}</dt><dd>{{metric_one_value}}</dd></div><div><dt>{{metric_two_label}}</dt><dd>{{metric_two_value}}</dd></div><div><dt>{{metric_three_label}}</dt><dd>{{metric_three_value}}</dd></div></dl><p class="proof-note">{{proof_note}}</p></div>
-</section>
-<section class="section" id="services" aria-labelledby="why-heading">
-  <div class="container split-heading"><div><p class="eyebrow">{{why_eyebrow}}</p><h2 id="why-heading">{{why_title}}</h2></div><p class="lead">{{why_lead}}</p></div>
-  <div class="container cards"><article><span>01</span><h3>{{why_one_title}}</h3><p>{{why_one_text}}</p></article><article><span>02</span><h3>{{why_two_title}}</h3><p>{{why_two_text}}</p></article><article><span>03</span><h3>{{why_three_title}}</h3><p>{{why_three_text}}</p></article></div>
-</section>
-<section class="section section-soft" id="work" aria-labelledby="ledger-heading">
-  <div class="container split-heading"><div><p class="eyebrow">{{ledger_eyebrow}}</p><h2 id="ledger-heading">{{ledger_title}}</h2></div><p class="lead">{{ledger_lead}}</p></div>
-  <div class="container table-scroll" role="region" aria-label="{{label_ledger_region}}" tabindex="0"><table><thead><tr><th scope="col">{{col_area}}</th><th scope="col">{{col_weight}}</th><th scope="col">{{col_result}}</th><th scope="col">{{col_deduction}}</th></tr></thead><tbody><tr><th scope="row">{{row_handshake}}</th><td>20</td><td><span class="status pass">{{status_pass}}</span></td><td>0</td></tr><tr><th scope="row">{{row_tools}}</th><td>25</td><td><span class="status warn">{{status_review}}</span></td><td>−6</td></tr><tr><th scope="row">{{row_errors}}</th><td>30</td><td><span class="status warn">{{status_review}}</span></td><td>−10</td></tr><tr><th scope="row">{{row_transport}}</th><td>25</td><td><span class="status pass">{{status_pass}}</span></td><td>0</td></tr></tbody></table></div>
-</section>
-<section class="section" id="evidence" aria-labelledby="evidence-heading">
-  <div class="container split-heading"><div><p class="eyebrow">{{evidence_eyebrow}}</p><h2 id="evidence-heading">{{evidence_title}}</h2></div><p class="lead">{{evidence_lead}}</p></div>
-  <div class="container evidence"><article><p><b>{{label_request}} 017</b> · 184 ms</p><h3>{{ev_one_title}}</h3><pre tabindex="0"><code>HTTP/2 200&#10;content-type: application/json&#10;x-request-id: req_017</code></pre></article><article><p><b>{{label_request}} 031</b> · 226 ms</p><h3>{{ev_two_title}}</h3><pre tabindex="0"><code>tools/list&#10;expected: inputSchema&#10;received: schema</code></pre></article></div>
-</section>
-<section class="section section-dark" aria-labelledby="method-heading">
-  <div class="container split-heading"><div><p class="eyebrow">{{phases_eyebrow}}</p><h2 id="method-heading">{{phases_title}}</h2></div><p class="lead">{{phases_lead}}</p></div>
-  <div class="container phases"><ol><li>{{phase_1}}</li><li>{{phase_2}}</li><li>{{phase_3}}</li><li>{{phase_4}}</li><li>{{phase_5}}</li><li>{{phase_6}}</li><li>{{phase_7}}</li><li>{{phase_8}}</li><li>{{phase_9}}</li></ol></div>
-</section>
-<section class="section report" aria-labelledby="report-heading"><div class="container split-heading"><div><p class="eyebrow">{{report_eyebrow}}</p><h2 id="report-heading">{{report_title}}</h2></div><div><p class="lead">{{report_lead}}</p><div class="prose">{{!content}}</div></div></div></section>
+
+<div class="sections">
+{{!content}}
+</div>
 {{/block}}
