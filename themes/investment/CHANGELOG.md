@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+- Repainted in navy, ivory and brass for an institutional finance look, with
+  every pair still at WCAG AAA and the Fold page ground retuned to it.
+- Put a photograph of the Charging Bull in the hero and moved the criteria
+  sheet into its own section after the figures.
+- Rebuilt spacing, type and layout on the golden ratio (phi tokens, 61.8/38.2
+  splits, a 67.15rem shared width).
+- Swapped the menu icon for the beonux menu glyph.
 - Redesigned the home page for private equity firms: criteria sheet, figures,
   approach, sectors, sample portfolio and case study, team, insights,
   responsible investment and a contact section for founders and investors.

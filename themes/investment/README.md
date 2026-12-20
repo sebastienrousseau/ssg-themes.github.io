@@ -30,9 +30,15 @@ and the contact address before deployment.
 
 ## Design
 
-- Ivory paper, near-black ink and one oxblood accent, with serif headings at
-  56, 40 and 32 pixels and 17-pixel body text
-- 1,068-pixel bands, 734-pixel reading columns and a 20-pixel grid gap
+- Ivory paper, navy ink and brass rules (brass carries the actions in dark
+  mode), with serif headings and 17-pixel body text on a 1.618 line height
+- golden-ratio proportions: spacing `--space-3xs` to `--space-xl` (0.382 to
+  6.854rem, 1rem times powers of phi), type steps of the body size times
+  powers of sqrt(phi), a 41.5rem reading measure, a 67.15rem wide width
+  (measure times phi) shared by header, content and footer, and 61.8/38.2
+  two-column splits
+- a hero photograph of the Charging Bull (a local copy of the shared stock
+  master), over a faint beonux Fold wallpaper page ground
 - a header that is opaque by default and translucent only inside
   `@supports (backdrop-filter)`, with a `prefers-reduced-transparency`
   override
