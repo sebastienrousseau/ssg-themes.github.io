@@ -4,8 +4,8 @@
 # figure here is fictional; replace them with your own.
 
 title: "Confidentialité : ni cookies, ni traceurs | Academic"
-name: "Confidentialité sur ce site"
-subtitle: "Votre vie privée compte."
+name: 'Déclaration de confidentialité'
+subtitle: 'Votre vie privée nous importe.'
 description: "Le site d'exemple de Nora Valcourt ne dépose aucun cookie ni traceur. Les messages servent seulement à répondre, et les lecteurs ne se chargent qu'à la demande."
 layout: "link"
 permalink: "https://example.com/fr/confidentialite/"
@@ -174,14 +174,40 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
-## Ce qui est collecté
+_Dernière mise à jour : 11 mai 2026._
 
-Ce site d'exemple ne dépose aucun cookie et ne charge aucun traceur. Un message envoyé par le formulaire de contact sert uniquement à y répondre.
+## Responsable du traitement
 
-## Lecteurs intégrés
+Nora Valcourt gère ce site et décide de l’usage des rares données personnelles qu’il reçoit. Il s’agit d’une notice d’exemple pour une personne fictive : un site construit avec ce thème la remplace par son propre nom et sa propre adresse.
 
-La mise en page des playlists peut charger un lecteur tiers lorsque vous appuyez sur lecture. Rien n'est demandé à ce service avant.
+## Ce que le site traite, et pourquoi
 
-## Questions
+### Lire le site
 
-Écrivez à hello@example.com.
+Vous pouvez lire chaque page sans fournir la moindre donnée personnelle. Le site ne dépose aucun cookie, n’exécute aucun outil de mesure d’audience et ne charge aucun script publicitaire ou de suivi. Comme tout serveur web, l’hébergeur conserve de brefs journaux techniques (adresse, heure, page demandée) pour servir les pages et prévenir les abus.
+
+### Écrire via le formulaire de contact
+
+Lorsque vous envoyez le [formulaire de contact](/fr/contact/index.html), vos nom, adresse électronique, objet et message sont transmis au service de formulaire indiqué dans le formulaire, uniquement pour vous répondre. Une vérification anti-spam de Google reCAPTCHA ne se charge sur la page de contact que si le site définit sa propre clé ; cet exemple ne le fait pas.
+
+### S’inscrire à la lettre
+
+Le formulaire d’inscription du pied de page transmet votre adresse électronique au service d’envoi, uniquement pour vous adresser la lettre. Chaque numéro contient un lien de désinscription.
+
+## Stockage sur votre appareil
+
+Le site conserve au plus trois préférences dans le stockage local de votre navigateur, sans jamais les transmettre : votre thème de couleurs, l’angle de lecture choisi sur la page d’accueil et l’assistant retenu sur la page de la boîte à outils. Lorsque le site est servi à la racine de son propre domaine, un service worker garde aussi une copie des pages consultées pour les ouvrir hors ligne. Vous pouvez effacer l’un et l’autre à tout moment dans les réglages de votre navigateur.
+
+## Services chargés seulement au besoin
+
+- Les images proviennent du service d’images cloudcdn.pro.
+- Un lecteur de musique n’est demandé à son fournisseur que lorsque vous appuyez sur lecture, sur la page des playlists.
+- Une bibliothèque de schémas est chargée depuis cdn.jsdelivr.net, seulement sur une page qui contient un schéma.
+
+## Vos droits
+
+Vous pouvez demander à consulter, rectifier ou effacer les données personnelles vous concernant, ou vous opposer à leur utilisation, en écrivant via la [page de contact](/fr/contact/index.html). Vous pouvez aussi saisir votre autorité de protection des données, en France la CNIL.
+
+## Évolution de cette notice
+
+Lorsque cette notice change, la date en tête de page change avec elle, et toute modification importante figure dans l’historique des révisions de la [charte éditoriale](/fr/editorial/index.html).

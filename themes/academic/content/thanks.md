@@ -4,8 +4,8 @@
 # figure here is fictional; replace them with your own.
 
 title: "Thank you: your message is on its way | Academic"
-name: "Thank you for your message"
-subtitle: "Your message is on its way."
+name: 'Nora Valcourt'
+subtitle: 'Thank you for getting in touch!'
 description: "Shown after the contact form is sent: a reply usually follows within a few working days, with three places to read in the meantime."
 layout: "thank-you"
 permalink: "https://example.com/thanks/"
@@ -143,31 +143,31 @@ announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
 ---
 
-Thanks for getting in touch. A reply usually arrives within a few working days. In the meantime, here are three places to look.
+Thanks for getting in touch. Your message is in, and a reply usually arrives within a few working days, sooner when it says who you are and what you are trying to do. In the meantime, here are three good places to spend the next five minutes.
 
 <section class="story-cta thanks-onward" aria-labelledby="thanks-onward" data-reveal>
   <header class="story-head">
     <p class="story-eyebrow">Where to next</p>
-    <h2 id="thanks-onward" class="story-title">Three places to start.</h2>
+    <h2 id="thanks-onward" class="story-title">Three doors. Pick the one closest to your question.</h2>
   </header>
   <div class="story-grid">
     <a class="story-card" href="/articles/index.html">
       <span class="story-card-eyebrow">Writing</span>
       <h3 class="story-card-title">Read the latest article</h3>
-      <p class="story-card-body">Essays and notes, newest first.</p>
-      <span class="story-card-link">Browse</span>
+      <p class="story-card-body">Essays and notes on writing in public, research methods and the software behind them, newest first.</p>
+      <span class="story-card-link">Browse the archive</span>
     </a>
-    <a class="story-card" href="/research/index.html">
-      <span class="story-card-eyebrow">Research</span>
-      <h3 class="story-card-title">See the research</h3>
-      <p class="story-card-body">Papers and reports with short summaries.</p>
-      <span class="story-card-link">Explore</span>
+    <a class="story-card" href="/case-studies/index.html">
+      <span class="story-card-eyebrow">Proof</span>
+      <h3 class="story-card-title">See the case studies</h3>
+      <p class="story-card-body">Three projects told from question to result, each with its sources and what it changed.</p>
+      <span class="story-card-link">Explore the case studies</span>
     </a>
     <a class="story-card" href="/playlists/index.html">
       <span class="story-card-eyebrow">Off the clock</span>
       <h3 class="story-card-title">Listen while you read</h3>
-      <p class="story-card-body">Playlists for focused work.</p>
-      <span class="story-card-link">Listen</span>
+      <p class="story-card-body">Playlists for long reading sessions and focused writing, one mood at a time.</p>
+      <span class="story-card-link">Open the playlists</span>
     </a>
   </div>
 </section>

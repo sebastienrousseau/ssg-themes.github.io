@@ -1,5 +1,8 @@
 {{#extends "base"}}
 {{#block "styles"}}      .contact-wrap{max-width:var(--max-wide)}
+      /* AAA 2.5.5: the crumbs are 44px tall site-wide; short labels such
+         as "Home" also need the 44px width. */
+      .crumbs a{min-width:48px;justify-content:center;padding:0 4px}
       .contact-wrap .lede{font-size:var(--fs-lead);color:var(--ink-mute);margin:0 0 36px;line-height:var(--lh-lead)}
       .contact-promise{max-width:var(--frame-wide);margin-block:0}
       /* Contact rhythm (audit P1). The generic hero, the promise rail and
@@ -35,12 +38,12 @@
 {{/block}}
 {{#block "main"}}
 {{> partials/crumbs}}        <section class="ap-hero">
-      <span class="eyebrow">Contact</span>
+      <span class="eyebrow">{{#if eyebrow}}{{eyebrow}}{{else}}Contact{{/if}}</span>
       <h1>{{title}}</h1>
       <p class="sub">{{subtitle}}</p>
     </section>
 
-    <section class="proof-rail contact-promise" aria-label="What to expect" data-reveal>
+    <section class="proof-rail contact-promise" aria-label="{{#if contact_promise_label}}{{contact_promise_label}}{{else}}What to expect{{/if}}" data-reveal>
       <div class="kpi-cell"><span class="kpi-cell-value">{{contact_kpi_1_value}}</span><span class="kpi-cell-label">{{contact_kpi_1_label}}</span></div>
       <div class="kpi-cell"><span class="kpi-cell-value">{{contact_kpi_2_value}}</span><span class="kpi-cell-label">{{contact_kpi_2_label}}</span></div>
       <div class="kpi-cell"><span class="kpi-cell-value">{{contact_kpi_3_value}}</span><span class="kpi-cell-label">{{contact_kpi_3_label}}</span></div>
@@ -53,30 +56,30 @@
             <p class="lede">{{!content}}</p>
             <form class="ap-form" action="{{form_action}}" method="POST">
               <fieldset>
-              <legend class="visually-hidden">Send a message</legend>
+              <legend class="visually-hidden">{{#if contact_legend}}{{contact_legend}}{{else}}Send a message{{/if}}</legend>
               <div class="ap-form-row">
-                <label for="sender">Name</label>
+                <label for="sender">{{#if contact_label_name}}{{contact_label_name}}{{else}}Name{{/if}}</label>
                 <input type="text" id="sender" name="name" autocomplete="name" required />
               </div>
               <div class="ap-form-row">
-                <label for="email">Email</label>
+                <label for="email">{{#if contact_label_email}}{{contact_label_email}}{{else}}Email{{/if}}</label>
                 <input type="email" id="email" name="email" autocomplete="email" required />
               </div>
               <div class="ap-form-row">
-                <label for="subject">Subject</label>
+                <label for="subject">{{#if contact_label_subject}}{{contact_label_subject}}{{else}}Subject{{/if}}</label>
                 <select id="subject" name="subject" required>
-                  <option value="">Choose a subject</option>
+                  {{#if contact_subject_options}}{{!contact_subject_options}}{{else}}<option value="">Choose a subject</option>
                   <option value="business">Consulting / advisory engagement</option>
                   <option value="press">Press, podcast or speaking</option>
                   <option value="papers">White paper / research collaboration</option>
                   <option value="product">Open-source project question</option>
                   <option value="feedback">Editorial feedback</option>
                   <option value="support">Product support</option>
-                  <option value="general">Something else</option>
+                  <option value="general">Something else</option>{{/if}}
                 </select>
               </div>
               <div class="ap-form-row">
-                <label for="message">Message</label>
+                <label for="message">{{#if contact_label_message}}{{contact_label_message}}{{else}}Message{{/if}}</label>
                 <textarea id="message" name="message" rows="6" required placeholder="{{contact_message_placeholder}}"></textarea>
               </div>
               <div class="ap-form-row">
@@ -84,28 +87,28 @@
                 <div class="g-recaptcha" data-sitekey="{{recaptcha}}"></div>
               </div>
               <div class="ap-form-row ap-form-actions">
-                <button type="submit" class="pill no-chev">Send message</button>
+                <button type="submit" class="pill no-chev">{{#if contact_submit}}{{contact_submit}}{{else}}Send message{{/if}}</button>
               </div>
               </fieldset>
             </form>
           </div>
-          <aside class="contact-aside" aria-label="Other ways to reach {{brand_first_name}}">
-            <h2 class="contact-aside-title">Faster paths</h2>
+          <aside class="contact-aside" aria-label="{{#if contact_aside_label}}{{contact_aside_label}}{{else}}Other ways to reach {{brand_first_name}}{{/if}}">
+            <h2 class="contact-aside-title">{{#if contact_aside_title}}{{contact_aside_title}}{{else}}Faster paths{{/if}}</h2>
             <ul class="contact-aside-list">
               <li>
-                <span class="contact-aside-eyebrow">Direct</span>
+                <span class="contact-aside-eyebrow">{{#if contact_eyebrow_direct}}{{contact_eyebrow_direct}}{{else}}Direct{{/if}}</span>
                 <a href="mailto:{{contact_email}}">{{contact_email}}</a>
               </li>
               <li>
-                <span class="contact-aside-eyebrow">Verified</span>
+                <span class="contact-aside-eyebrow">{{#if contact_eyebrow_verified}}{{contact_eyebrow_verified}}{{else}}Verified{{/if}}</span>
                 <a href="{{contact_verified_url}}" rel="external me noopener">{{contact_verified_label}}</a>
               </li>
               <li>
-                <span class="contact-aside-eyebrow">Editorial</span>
+                <span class="contact-aside-eyebrow">{{#if contact_eyebrow_editorial}}{{contact_eyebrow_editorial}}{{else}}Editorial{{/if}}</span>
                 <a href="{{contact_editorial_url}}" rel="external noopener">{{contact_editorial_label}}</a>
               </li>
             </ul>
-            <p class="contact-aside-note">If your question is already covered in the <a href="/research/index.html">research FAQ</a> or a <a href="/case-studies/index.html">case study</a>, link to it, which saves a round trip.</p>
+            {{#if contact_aside_note}}<p class="contact-aside-note">{{!contact_aside_note}}</p>{{else}}<p class="contact-aside-note">If your question is already covered in the <a href="/research/index.html">research FAQ</a> or a <a href="/case-studies/index.html">case study</a>, link to it, which saves a round trip.</p>{{/if}}
           </aside>
         </div>
       </div>
@@ -120,6 +123,6 @@
     </script>
 
         <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"ContactPage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","mainEntity":{"@id":"{{brand_url}}#person"},"isPartOf":{"@id":"{{brand_url}}#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"ContactPage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","mainEntity":{"@id":"{{brand_url}}#person"},"isPartOf":{"@id":"{{brand_url}}#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"{{#if ui_home}}{{ui_home}}{{else}}Home{{/if}}","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}]}
     </script>
 {{/block}}

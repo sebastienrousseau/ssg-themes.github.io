@@ -143,6 +143,8 @@ announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
 ---
 
+<img alt="The Static Site Generator banner" src="https://cloudcdn.pro/clients/static-site-generator/v1/banners/banner-static-site-generator.svg" width="2128" height="628" class="w-50 p-3 me-3 float-end" decoding="async" fetchpriority="high" />
+
 ## How this site is built
 
 The essays, papers, talks and reading lists are Markdown with front matter. [Static Site Generator](https://static-site-generator.com/), written in Rust, compiles them with the Academic theme into plain HTML, CSS and a little JavaScript, then writes the feeds, the sitemap and the JSON-LD that describes each page. The generator is open source: read it on [GitHub](https://github.com/sebastienrousseau/static-site-generator).

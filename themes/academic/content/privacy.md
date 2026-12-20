@@ -4,8 +4,8 @@
 # figure here is fictional; replace them with your own.
 
 title: "Privacy notice: no cookies, no trackers | Academic"
-name: "Privacy on this site"
-subtitle: "Your privacy matters."
+name: 'Privacy statement'
+subtitle: 'Your privacy is important to us.'
 description: "Nora Valcourt's sample site sets no cookies and loads no trackers. Contact messages are used only to reply, and players load only on request."
 layout: "link"
 permalink: "https://example.com/privacy/"
@@ -143,14 +143,40 @@ announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
 ---
 
-## What is collected
+_Last updated: 11 May 2026._
 
-This sample site sets no cookies and loads no trackers. A message sent through the contact form is used only to answer it.
+## Who is responsible
 
-## Embedded players
+Nora Valcourt runs this site and decides how the little personal data it receives is used. This is a sample notice for a fictional person: a site built from this theme replaces it with its own name and address.
 
-The playlist layout can load a third-party player when you press play. Until then, nothing is requested from that service.
+## What the site processes, and why
 
-## Questions
+### Reading the site
 
-Write to hello@example.com.
+You can read every page without giving any personal data. The site sets no cookies, runs no analytics and loads no advertising or tracking scripts. Like any web server, the host keeps short technical logs (address, time, page requested) to deliver pages and stop abuse.
+
+### Writing through the contact form
+
+When you send the [contact form](/contact/index.html), your name, email address, subject and message go to the form service named in the form, only so that a reply can be sent. A spam check from Google reCAPTCHA loads on the contact page only when the site sets its own key; this sample does not.
+
+### Signing up for the newsletter
+
+The sign-up form in the footer sends your email address to the newsletter service, only to send the newsletter. Each issue carries a link to unsubscribe.
+
+## Storage on your device
+
+The site keeps up to three preferences in your browser's local storage, and never sends them anywhere: your colour scheme, the reading lens you chose on the home page, and the assistant you picked on the toolkit page. When the site is served from the root of its own domain, a service worker also keeps copies of pages you have visited so they open offline. You can clear both in your browser's settings at any time.
+
+## Services that load only when needed
+
+- Images come from the cloudcdn.pro image service.
+- A music player is requested from its provider only when you press play on the playlists page.
+- A diagram library is loaded from cdn.jsdelivr.net only on a page that holds a diagram.
+
+## Your rights
+
+You can ask to see, correct or delete any personal data held about you, or object to its use, by writing through the [contact page](/contact/index.html). You can also complain to your data protection authority.
+
+## Changes to this notice
+
+When this notice changes, the date at the top changes with it, and a significant change is listed in the [editorial policy](/editorial/index.html)'s revision history.

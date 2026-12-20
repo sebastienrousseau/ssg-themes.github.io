@@ -3,9 +3,9 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Contacter Nora Valcourt : questions et invitations"
+title: 'Parlons-en.'
 name: "Contact"
-subtitle: "Questions, invitations et retours sont les bienvenus."
+subtitle: 'Conférences, publications, projets ou une question sur le travail. Un mot bref appelle une réponse utile.'
 description: "Écrire à Nora Valcourt au sujet d'une conférence, d'une publication ou d'un projet : des engagements, un formulaire et d'autres moyens de contact."
 layout: "contact"
 permalink: "https://example.com/fr/contact/"
@@ -186,6 +186,25 @@ ui_home: 'Accueil'
 ui_topics: 'Sujets'
 rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
+seo_title: 'Contacter Nora Valcourt : questions et invitations'
+crumb_section_label: 'À propos'
+crumb_section_url: '/fr/a-propos/index.html'
+crumb_url: '/fr/contact/index.html'
+crumb_label: 'Contact'
+contact_subject_options: '<option value="">Choisissez un objet</option><option value="talk">Invitation à intervenir ou enseigner</option><option value="press">Presse, podcast ou entretien</option><option value="papers">Article, relecture ou collaboration de recherche</option><option value="project">Question sur un projet</option><option value="feedback">Remarque éditoriale ou correction</option><option value="general">Autre chose</option>'
+contact_legend: 'Envoyer un message'
+contact_label_name: 'Nom'
+contact_label_email: 'Adresse électronique'
+contact_label_subject: 'Objet'
+contact_label_message: 'Message'
+contact_submit: 'Envoyer le message'
+contact_aside_title: 'Raccourcis'
+contact_eyebrow_direct: 'Direct'
+contact_eyebrow_verified: 'Vérifié'
+contact_eyebrow_editorial: 'Éditorial'
+contact_aside_label: 'Autres moyens de joindre Nora'
+contact_promise_label: 'À quoi vous attendre'
+contact_aside_note: 'Si votre question est déjà traitée dans les <a href="/fr/recherche/index.html">pages de recherche</a> ou dans une <a href="/fr/etudes-de-cas/index.html">étude de cas</a>, indiquez le lien : cela évite un aller-retour.'
 ---
 
 Les questions sur une conférence, une publication ou un projet sont les bienvenues. Une courte note avec un peu de contexte (qui vous êtes et ce que vous cherchez à faire) permet une réponse plus utile. Vos coordonnées servent uniquement à répondre à votre message.

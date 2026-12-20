@@ -2484,3 +2484,9 @@ pre, code, kbd, samp, .artefact-code { font-family: var(--type-mono); }
 #ssg-search-widget #ssg-search-box,
 #ssg-search-widget #ssg-search-input { font-family: var(--type-body); }
 #ssg-search-widget kbd { font-family: var(--type-mono); }
+
+/* AAA in the header: the featured-product line keeps 7:1 on the dark
+   submenu card, and the search control is never narrower than 44px. */
+html[data-theme="dark"] .ap-feat-desc { color: #c8c8d0; }
+@media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .ap-feat-desc { color: #c8c8d0; } }
+.ap-nav .ap-search { min-width: 44px; }

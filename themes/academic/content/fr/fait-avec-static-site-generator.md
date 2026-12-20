@@ -174,6 +174,9 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
+<img alt="La bannière de Static Site Generator" src="https://cloudcdn.pro/clients/static-site-generator/v1/banners/banner-static-site-generator.svg" width="2128" height="628" class="w-50 p-3 me-3 float-end" decoding="async" fetchpriority="high" />
+
+
 ## Comment ce site est construit
 
 Les essais, articles, conférences et listes de lecture sont écrits en Markdown avec un en-tête. [Static Site Generator](https://static-site-generator.com/), écrit en Rust, les compile avec le thème Academic en HTML, CSS et un peu de JavaScript, puis rédige les flux, le plan du site et le JSON-LD qui décrit chaque page. Le générateur est libre : son code est sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).

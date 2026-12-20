@@ -4,8 +4,8 @@
 # figure here is fictional; replace them with your own.
 
 title: "Merci : votre message est bien parti | Academic"
-name: "Merci pour votre message"
-subtitle: "Votre message est bien parti."
+name: 'Nora Valcourt vous remercie'
+subtitle: 'Votre message est bien arrivé.'
 description: "Affichée après l'envoi du formulaire de contact : une réponse arrive en général sous quelques jours ouvrés, avec trois pistes de lecture d'ici là."
 layout: "thank-you"
 permalink: "https://example.com/fr/merci/"
@@ -174,31 +174,31 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
-Merci pour votre message. La réponse arrive en général sous quelques jours ouvrés. En attendant, voici trois pistes.
+Merci pour votre message. Il est bien arrivé, et une réponse suit en général sous quelques jours ouvrés, plus vite s’il précise qui vous êtes et ce que vous cherchez à faire. D’ici là, voici trois bons endroits où passer les cinq prochaines minutes.
 
 <section class="story-cta thanks-onward" aria-labelledby="thanks-onward" data-reveal>
   <header class="story-head">
-    <p class="story-eyebrow">Et ensuite</p>
-    <h2 id="thanks-onward" class="story-title">Trois points de départ.</h2>
+    <p class="story-eyebrow">Et maintenant</p>
+    <h2 id="thanks-onward" class="story-title">Trois portes. Choisissez la plus proche de votre question.</h2>
   </header>
   <div class="story-grid">
     <a class="story-card" href="/fr/articles/index.html">
-      <span class="story-card-eyebrow">Écriture</span>
+      <span class="story-card-eyebrow">Écrits</span>
       <h3 class="story-card-title">Lire le dernier article</h3>
-      <p class="story-card-body">Essais et notes, les plus récents d'abord.</p>
-      <span class="story-card-link">Parcourir</span>
+      <p class="story-card-body">Essais et notes sur l’écriture en public, les méthodes de recherche et les logiciels qui les servent, du plus récent au plus ancien.</p>
+      <span class="story-card-link">Parcourir les archives</span>
     </a>
-    <a class="story-card" href="/fr/recherche/index.html">
-      <span class="story-card-eyebrow">Recherche</span>
-      <h3 class="story-card-title">Voir la recherche</h3>
-      <p class="story-card-body">Publications et rapports avec de courts résumés.</p>
-      <span class="story-card-link">Explorer</span>
+    <a class="story-card" href="/fr/etudes-de-cas/index.html">
+      <span class="story-card-eyebrow">Preuves</span>
+      <h3 class="story-card-title">Voir les études de cas</h3>
+      <p class="story-card-body">Trois projets racontés de la question au résultat, chacun avec ses sources et ce qu’il a changé.</p>
+      <span class="story-card-link">Explorer les études de cas</span>
     </a>
     <a class="story-card" href="/fr/playlists/index.html">
-      <span class="story-card-eyebrow">Pause</span>
+      <span class="story-card-eyebrow">Hors du bureau</span>
       <h3 class="story-card-title">Écouter en lisant</h3>
-      <p class="story-card-body">Des playlists pour travailler concentré.</p>
-      <span class="story-card-link">Écouter</span>
+      <p class="story-card-body">Des playlists pour les longues séances de lecture et l’écriture concentrée, une ambiance à la fois.</p>
+      <span class="story-card-link">Ouvrir les playlists</span>
     </a>
   </div>
 </section>

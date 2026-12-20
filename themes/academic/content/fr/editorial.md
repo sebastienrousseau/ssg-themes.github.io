@@ -5,7 +5,7 @@
 
 title: "Principes éditoriaux : sources, corrections | Academic"
 name: "Principes éditoriaux"
-subtitle: "Sources, corrections et conflits d'intérêts."
+subtitle: 'Sources, corrections, outils d’écriture et conflits d’intérêts. En vigueur pour chaque article de ce site.'
 description: "Comment le site de Nora Valcourt traite sources, corrections et conflits d'intérêts : chaque affirmation cite sa source, chaque correction est datée."
 layout: "page"
 permalink: "https://example.com/fr/editorial/"
@@ -174,14 +174,61 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
+## Notre façon de travailler
+
+Cette page est la charte éditoriale en vigueur pour chaque essai, résumé de publication et note de conférence que Nora Valcourt publie ici. Elle couvre les deux éditions, anglaise et française, et reste en vigueur jusqu’à ce qu’une révision datée ci-dessous la remplace. Chaque article y renvoie depuis son pied de page.
+
 ## Sources
 
-Les affirmations renvoient à leurs sources. Une personne citée ne l'est qu'avec son accord.
+Chaque affirmation sur laquelle repose un raisonnement renvoie à une source que vous pouvez ouvrir. Lorsque plusieurs types de sources existent, Nora les privilégie dans cet ordre :
 
-<h2 id="corrections">Corrections</h2>
+1. **La recherche primaire** : l’article évalué par les pairs, la prépublication avec son numéro de version, ou le jeu de données lui-même.
+2. **Les normes et spécifications** : le texte publié de la norme, cité par section, jamais un résumé.
+3. **Les documents officiels** : procès-verbaux, dépôts et rapports de l’organisme qui détient l’archive.
+4. **Les entretiens** : une personne n’est nommée qu’avec son accord, et sa citation lui est relue avant publication.
+5. **Les écrits secondaires** : livres, comptes rendus et articles de presse, cités comme commentaire et jamais comme seule preuve.
 
-Les erreurs sont corrigées sur place, avec une note datée en bas de page.
+Chaque référence porte un lien stable et la date de sa vérification. Un lien devenu mort est remplacé par une copie archivée plutôt que supprimé.
 
-<h2 id="conflicts">Conflits d'intérêts</h2>
+<h2 id="corrections">Politique de correction</h2>
 
-Ceci est un site personnel. Les opinions n'engagent que l'autrice, et tout intérêt pertinent est signalé sur la page concernée.
+Une erreur factuelle est corrigée dès qu’elle est confirmée, en général sous deux jours ouvrés après le signalement.
+
+- La correction est faite sur place, et une note datée est ajoutée en bas de la page.
+- Une correction qui change une conclusion, un chiffre ou une recommandation figure aussi dans le journal ci-dessous.
+- Les fautes d’orthographe, de mise en forme et les liens réparés sont corrigés sans mention.
+
+Pour signaler une erreur, passez par la [page de contact](/fr/contact/index.html) en indiquant la page et la phrase concernées.
+
+### Journal des corrections
+
+Corrections portant sur tout le site, de la plus récente à la plus ancienne. Les corrections d’un seul article sont aussi signalées sur cet article.
+
+- **11 mai 2026** : l’article d’exemple sur l’écriture en public donnait une durée d’atelier de trois heures ; la séance dure une demi-journée. Le chiffre est corrigé sur la page.
+- **2 mars 2026** : une entrée de liste de lecture renvoyait à une prépublication retirée. Elle cite désormais la version publiée et explique pourquoi le lien a changé.
+
+## Outils d’écriture
+
+Chaque essai est rédigé et révisé par l’autrice. Un correcteur orthographique et grammatical passe sur chaque page, et les exemples de code sont exécutés avant publication. Aucun paragraphe n’est publié sans avoir été écrit ou réécrit par l’autrice, et chaque citation est ouverte et lue avant d’être citée.
+
+<h2 id="conflicts">Conflits d’intérêts</h2>
+
+Ceci est un site personnel. Les opinions qui y figurent n’engagent que l’autrice et ne parlent au nom d’aucun employeur, financeur ou organisateur d’événement. Lorsqu’une page traite d’un projet, d’un éditeur ou d’un organisme avec lequel l’autrice a travaillé ou qui l’a rémunérée, la page le dit dès son premier paragraphe.
+
+## Qui répond de quoi
+
+| Question | Qui répond | Où |
+| --- | --- | --- |
+| Une erreur factuelle | L’autrice | [Page de contact](/fr/contact/index.html) |
+| La reprise d’un article | L’autrice | [Conditions d’utilisation](/fr/conditions/index.html) |
+| Les données personnelles | L’autrice, responsable du traitement | [Confidentialité](/fr/confidentialite/index.html) |
+| Un obstacle à l’accès | L’autrice | [Déclaration d’accessibilité](/fr/accessibilite/index.html) |
+
+## Reprendre un article
+
+Vous pouvez citer un article, quelle que soit la longueur, avec un lien vers la page d’origine. Pour le republier en entier, écrivez d’abord : la réponse est en général oui, avec une mention de l’autrice et le lien canonique.
+
+## Historique des révisions
+
+- **11 mai 2026** : ajout de la section sur les outils d’écriture et du tableau des responsabilités.
+- **15 janvier 2026** : première version de cette charte.
