@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "API documentation and playground",
-  "catalogue_description": "Teach a developer library through a reference sidebar, code examples and an in-browser playground on a blue documentation layout."
+  "catalogue_description": "Documentation theme in Luminous Blue: a navy home banner with wave artwork, terminal-style code tabs, sidebar docs and an in-browser playground."
 }

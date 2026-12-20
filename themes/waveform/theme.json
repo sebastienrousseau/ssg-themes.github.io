@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Interactive wave visualisation documentation",
-  "catalogue_description": "Show how individual waves combine, using an interactive playground and practical explanations for developers and learners."
+  "catalogue_description": "Theme for a canvas animation library: live demos beside short copy, an examples gallery with pause buttons, and guide and API pages."
 }

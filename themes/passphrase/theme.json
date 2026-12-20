@@ -22,5 +22,5 @@
   ],
   "title": "Passphrase",
   "use_case": "Passphrase utility product site",
-  "catalogue_description": "Introduce a credential utility with a configuration console, practical usage guidance and a clear path to the tool itself."
+  "catalogue_description": "Theme for an open-source password generator: a live console with Diceware and honeyword modes, an entropy readout, a terminal demo and an FAQ."
 }

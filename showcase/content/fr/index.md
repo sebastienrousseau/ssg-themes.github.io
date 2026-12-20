@@ -61,7 +61,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Apex</h3>
-          <p class="tile-subhead">Portfolio et conseil. Neutres froids rehaussés d’un bleu profond, une hero menée par l’image et une grille de chiffres.</p>
+          <p class="tile-subhead">Thème de portfolio pour consultants et conseillers : une hero menée par la photographie, une grille de chiffres tous sourcés et un formulaire de demande.</p>
           <p class="tile-callout">7 gabarits · Conseils, dirigeants, consultants</p>
         </div>
         <div class="tile-ctas">
@@ -81,7 +81,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Atlas</h3>
-          <p class="tile-subhead">Pôles éditoriaux et de connaissance. Une colonne de lecture en serif sur une justification de 72 caractères, accent vert forêt.</p>
+          <p class="tile-subhead">Thème d’essais et de recherche : une colonne de lecture en serif, des articles faciles à citer, des pages d’étiquettes et de la place pour des notes de recherche longues.</p>
           <p class="tile-callout">7 gabarits · Recherche, essais, référence</p>
         </div>
         <div class="tile-ctas">
@@ -121,7 +121,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Kinetic</h3>
-          <p class="tile-subhead">Marketing de plateforme de travail. Dégradés violet-cyan purement décoratifs, visite de la plateforme par onglets et tableau tarifaire enrichi par îlot.</p>
+          <p class="tile-subhead">Thème marketing SaaS : hero, visite de la plateforme par onglets, grille de fonctionnalités et tableau tarifaire avec bascule mensuelle et annuelle.</p>
           <p class="tile-callout">5 gabarits · SaaS multi-produits, sites de lancement</p>
         </div>
         <div class="tile-ctas">
@@ -161,7 +161,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Prism</h3>
-          <p class="tile-subhead">Infrastructure financière. Bandeau bleu marine avec méga-menu à divulgation, hero incliné présentant des maquettes produit et quatre teintes sémantiques sur un blanc cassé chaud.</p>
+          <p class="tile-subhead">Thème marketing d’infrastructure de paiement : bandeau bleu marine avec menus à divulgation, hero inclinée avec maquettes produit et panneau de code pour développeurs.</p>
           <p class="tile-callout">4 gabarits · Fintech, paiements, plateformes d’entreprise</p>
         </div>
         <div class="tile-ctas">
@@ -181,7 +181,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Blog</p>
           <h3>Quill</h3>
-          <p class="tile-subhead">Typographique et monochrome. Un grand logotype à approche resserrée, une hero pleine page, des en-têtes d’article sur deux colonnes.</p>
+          <p class="tile-subhead">Thème de blog typographique : grand logotype, images pleine largeur, en-têtes d’article sur deux colonnes et palette monochrome avec un accent rouille.</p>
           <p class="tile-callout">4 gabarits · Blogs portés par l’écriture, essais, journaux de version</p>
         </div>
         <div class="tile-ctas">
@@ -201,7 +201,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Blog</p>
           <h3>Stablo</h3>
-          <p class="tile-subhead">Aéré et éditorial. Un logotype centré encadré par la navigation, de grandes cartes à la une avec étiquettes de catégorie.</p>
+          <p class="tile-subhead">Thème de magazine éditorial : logotype centré entre les liens et les réglages, grandes cartes à la une, étiquettes de catégorie et signatures.</p>
           <p class="tile-callout">4 gabarits · Blogs éditoriaux, magazines, écriture personnelle</p>
         </div>
         <div class="tile-ctas">
@@ -221,7 +221,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Vista</h3>
-          <p class="tile-subhead">Matériel d’informatique spatiale. Une scène sombre pleine page, un rail de fonctionnalités à défilement magnétique et un panneau silicium, sur anthracite et blanc cassé.</p>
+          <p class="tile-subhead">Thème de lancement matériel : scène sombre, rail de fonctionnalités à défilement magnétique, panneau de spécifications et appel final, sur anthracite et blanc.</p>
           <p class="tile-callout">4 gabarits · Appareils, matériel, lancements de produit</p>
         </div>
         <div class="tile-ctas">
@@ -241,7 +241,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Voxt</h3>
-          <p class="tile-subhead">Vitrine d’outils pour développeurs et d’environnements IA. Aperçu d’IDE en terminal à fort contraste, grilles de fonctionnalités nettes et conformité de sécurité stricte.</p>
+          <p class="tile-subhead">Thème d’une page pour un outil de développement : aperçu d’IDE en terminal à quatre panneaux, cartes de fonctionnalités, démarrage rapide, comparatif et FAQ.</p>
           <p class="tile-callout">3 gabarits · Outils pour développeurs, vitrine CLI &amp; IA, page unique</p>
         </div>
         <div class="tile-ctas">
@@ -261,7 +261,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Steward</h3>
-          <p class="tile-subhead">Finance institutionnelle. Typographie serif éditoriale, grille comptable rigoureuse et récits de service fondés sur la confiance.</p>
+          <p class="tile-subhead">Thème de conseil financier : typographie serif éditoriale, grilles rigoureuses, questions des clients, services de planification et prise de contact.</p>
           <p class="tile-callout">3 gabarits · Conseils, family offices, institutions</p>
         </div>
         <div class="tile-ctas">
@@ -281,7 +281,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Kairo</h3>
-          <p class="tile-subhead">Direction de création. Typographie cinématographique, géométrie orange énergique et mise en scène substantielle des études de cas.</p>
+          <p class="tile-subhead">Thème de portfolio de direction artistique : typographie surdimensionnée, géométrie originale et place pour des études de cas complètes et des commandes.</p>
           <p class="tile-callout">3 gabarits · Designers, studios, directions artistiques</p>
         </div>
         <div class="tile-ctas">
@@ -301,7 +301,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Visage</h3>
-          <p class="tile-subhead">Santé esthétique. Blancs cliniques apaisés, discours guidé par le consentement et parcours de consultation privée.</p>
+          <p class="tile-subhead">Thème de prise de rendez-vous : un parcours apaisé et guidé vers une consultation individuelle, avec de larges blancs et des explications claires.</p>
           <p class="tile-callout">3 gabarits · Cliniques, praticiens, services de bien-être</p>
         </div>
         <div class="tile-ctas">
@@ -461,7 +461,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Relay</h3>
-          <p class="tile-subhead">Thème pour un serveur et un connecteur MCP : un verdict d’abord, des registres de sévérité et des preuves au niveau de la requête pour les outils de vérification.</p>
+          <p class="tile-subhead">Thème pour un outil de test de serveurs MCP : verdict d’abord, registre de sévérité, preuves numérotées par requête et phases du score.</p>
           <p class="tile-callout">4 gabarits · Scanners, outils de protocole, rapports d’ingénierie</p>
         </div>
         <div class="tile-ctas">
@@ -481,7 +481,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Passphrase</h3>
-          <p class="tile-subhead">Thème d’application de génération de mots de passe : estimateurs d’entropie, tables Diceware hors ligne et consoles de configuration interactives.</p>
+          <p class="tile-subhead">Thème pour un générateur de mots de passe libre : console en direct avec modes Diceware et honeywords, mesure d’entropie, démo de terminal et FAQ.</p>
           <p class="tile-callout">4 gabarits · Utilitaires de mots de passe, outils de sécurité, rapports d'audit</p>
         </div>
         <div class="tile-ctas">
@@ -501,7 +501,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Control Centre</h3>
-          <p class="tile-subhead">Tableau de bord d’exploitation et de sécurité. Une application avec barre latérale, un anneau d’état relié par des flux aux systèmes de part et d’autre, des indicateurs et des pastilles de sévérité.</p>
+          <p class="tile-subhead">Thème de tableau de bord d’exploitation : application avec barre latérale, anneau d’état, indicateurs clés, pastilles de sévérité et tableaux de preuves.</p>
           <p class="tile-callout">4 gabarits · Posture de sécurité, pages d’état, rapports d’exploitation</p>
         </div>
         <div class="tile-ctas">
@@ -521,7 +521,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Cipher</h3>
-          <p class="tile-subhead">Utilitaire de sécurité. Des tables de mots Diceware, une mesure d’entropie pour chaque réglage et une console de configuration, sans rien envoyer sur le réseau.</p>
+          <p class="tile-subhead">Thème de générateur de phrases de passe : console de configuration en direct, liste Diceware hors ligne et mesure d’entropie claire pour chaque réglage.</p>
           <p class="tile-callout">4 gabarits · Générateurs de mots de passe, utilitaires de sécurité, outils hors ligne</p>
         </div>
         <div class="tile-ctas">
@@ -541,7 +541,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Profile</h3>
-          <p class="tile-subhead">Thème de profil personnel : douze gabarits éditoriaux pour les écrits, la recherche et les interventions, une structure en 34 langues, des jetons clair et sombre, une CSP par empreintes et du JSON-LD par page.</p>
+          <p class="tile-subhead">Thème de site personnel pour chercheurs et auteurs : douze gabarits pour les articles, les publications et les interventions, et un menu de 35 langues.</p>
           <p class="tile-callout">12 gabarits · Publication de recherche, articles longs, 34 langues</p>
         </div>
         <div class="tile-ctas">
@@ -561,7 +561,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Fleet</h3>
-          <p class="tile-subhead">Thème pour un outil en ligne de commande qui gère de nombreux dépôts : page produit et pages de documentation sous une barre supérieure fixe, en anglais et en français.</p>
+          <p class="tile-subhead">Thème pour un outil en ligne de commande qui gère de nombreux dépôts Git : page produit, guides d’installation et d’usage, en anglais et en français.</p>
           <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
         </div>
         <div class="tile-ctas">
@@ -581,7 +581,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Keystone</h3>
-          <p class="tile-subhead">Thème de site produit pour une bibliothèque JavaScript : page produit et pages de documentation sous une barre supérieure fixe, en anglais et en français.</p>
+          <p class="tile-subhead">Thème pour une bibliothèque JavaScript : page produit avec extraits d’installation, référence d’API et guides, en anglais et en français.</p>
           <p class="tile-callout">3 gabarits · Page produit, pages de documentation, 404</p>
         </div>
         <div class="tile-ctas">
@@ -601,7 +601,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Spectrum</h3>
-          <p class="tile-subhead">Thème pour un outil audio et de traitement du signal : page produit, pages de documentation et formulaire de contact sous une barre supérieure fixe, jetons validés AAA, en anglais et en français.</p>
+          <p class="tile-subhead">Thème pour un outil d’analyse audio : page produit et guides de l’enregistrement à la transcription et au rapport de signal, en anglais et en français.</p>
           <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
         </div>
         <div class="tile-ctas">
@@ -621,7 +621,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Enclave</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque de cryptographie : page produit, pages de documentation et formulaire de contact sous une barre supérieure fixe, en anglais et en français.</p>
+          <p class="tile-subhead">Thème pour une bibliothèque de cryptographie : accueil centré sur le code, exemple d’API et documentation sur les niveaux de sécurité et la migration.</p>
           <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
         </div>
         <div class="tile-ctas">
@@ -641,7 +641,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Journal</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque de journalisation : page produit, pages de documentation et formulaire de contact sous une barre supérieure fixe, en anglais et en français.</p>
+          <p class="tile-subhead">Thème pour une bibliothèque de journalisation structurée : page produit, guides sur les enregistrements, les destinations et le masquage, mesures et formulaire de contact.</p>
           <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
         </div>
         <div class="tile-ctas">
@@ -661,7 +661,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Entropy</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque de nombres aléatoires : page produit, pages de documentation et formulaire de contact sous une barre supérieure fixe, en anglais et en français.</p>
+          <p class="tile-subhead">Thème pour une bibliothèque de nombres aléatoires : accueil produit avec exemple de code, documentation sur les graines et les sources, et formulaire de contact.</p>
           <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
         </div>
         <div class="tile-ctas">
@@ -681,7 +681,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Vault</h3>
-          <p class="tile-subhead">Thème de service de sécurité sur le design PRISM : menu déroulant, page produit, livres blancs, tableaux comparatifs et pages de SDK.</p>
+          <p class="tile-subhead">Thème de boîte à outils cryptographique : méga-menu, page produit, livres blancs, tableaux comparatifs et pages de SDK pour six langages.</p>
           <p class="tile-callout">3 gabarits · Page produit, livres blancs et comparatifs, menu déroulant</p>
         </div>
         <div class="tile-ctas">
@@ -701,7 +701,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Remit</h3>
-          <p class="tile-subhead">Thème de produit de paiement et de finance sur le design PRISM : menu déroulant, gabarit de démo dans le navigateur, pages de comparatif et de preuves, et formulaire de contact.</p>
+          <p class="tile-subhead">Thème produit pour les paiements : méga-menu, démo pain.001 dans le navigateur, pages de comparatif et de preuves, et formulaire de contact.</p>
           <p class="tile-callout">7 gabarits · Page produit, démo dans le navigateur, comparatif, dossier pour les banques, formulaire de contact</p>
         </div>
         <div class="tile-ctas">
@@ -721,7 +721,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Ride</h3>
-          <p class="tile-subhead">Thème de club sportif pour le cyclisme et l’entraînement : une vidéo plein écran derrière l’écusson du club, chargée après la page et arrêtée si le mouvement réduit est demandé, des cartes vers les plans d’entraînement et les séances, et des pages de politique sobres.</p>
+          <p class="tile-subhead">Thème de club cycliste : vidéo plein écran derrière l’écusson, arrêtée si le mouvement réduit est demandé, cartes de plans et de séances, et pages de politique.</p>
           <p class="tile-callout">3 gabarits · Accueil vidéo, page de contenu avec bandeau, page introuvable</p>
         </div>
         <div class="tile-ctas">
@@ -741,7 +741,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Statement</h3>
-          <p class="tile-subhead">Thème pour un analyseur de relevés bancaires sur le design PRISM : menu déroulant, page produit et pages de contenu détaillées.</p>
+          <p class="tile-subhead">Thème pour un analyseur de relevés bancaires : méga-menu, accueil camt.053 avec exemple en ligne de commande, tuiles de fonctionnalités et pages de référence.</p>
           <p class="tile-callout">3 gabarits · Page produit, pages de contenu, 404</p>
         </div>
         <div class="tile-ctas">
@@ -761,7 +761,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Launch</h3>
-          <p class="tile-subhead">Thème de lancement pour un outil de développement : le jeu de gabarits Velocity avec un accent terre cuite, page produit, pages de documentation et formulaire de contact sous une barre supérieure fixe.</p>
+          <p class="tile-subhead">Thème de lancement pour un outil de développement : accent terre cuite, page produit, pages de documentation et formulaire de contact sous une barre fixe.</p>
           <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
         </div>
         <div class="tile-ctas">
@@ -781,7 +781,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Digest</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque de hachage, dérivé de Cipher : page produit, pages de documentation et formulaire de contact sous une barre supérieure fixe.</p>
+          <p class="tile-subhead">Thème pour une bibliothèque de hachage de mots de passe : page produit, documentation sur l’installation et la vérification, et formulaire de contact.</p>
           <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
         </div>
         <div class="tile-ctas">
@@ -801,7 +801,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Passkey</h3>
-          <p class="tile-subhead">Thème multilingue d’application de mots de passe : menu des langues, page d’accueil avec logo et pages de documentation en anglais, allemand, espagnol et français.</p>
+          <p class="tile-subhead">Thème multilingue d’application de mots de passe : hero avec image, menu des langues et pages de documentation en anglais, allemand, espagnol et français.</p>
           <p class="tile-callout">3 gabarits · Page produit, pages de contenu, 404 en quatre langues</p>
         </div>
         <div class="tile-ctas">
@@ -841,7 +841,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Metadata</h3>
-          <p class="tile-subhead">Un site de documentation pour une bibliothèque de développement : un en-tête avec terminal de code, des pages de guide et de référence, une FAQ filtrable et un formulaire de contact. Chaque élément de marque vient du front matter : les gabarits ne portent aucun site.</p>
+          <p class="tile-subhead">Thème de documentation pour une bibliothèque d’analyse : en-tête avec terminal de code, pages de guide et de référence, FAQ filtrable, formulaire de contact et page hors ligne.</p>
           <p class="tile-callout">6 gabarits · Accueil, documentation, FAQ, contact, hors ligne et 404</p>
         </div>
         <div class="tile-ctas">
@@ -861,7 +861,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Orbit</h3>
-          <p class="tile-subhead">Une entreprise et sa famille de produits. Une page d’accueil avec le logo de l’entreprise, des cartes de produits et un tableau de la famille, une longue page produit avec un score, une comparaison et une FAQ, et des pages de documentation, chaque nom, logo et lien venant de l’en-tête des pages.</p>
+          <p class="tile-subhead">Thème d’entreprise et de famille de produits : cartes de produits et tableau de la famille, longue page produit avec score, et documentation.</p>
           <p class="tile-callout">4 gabarits · Accueil de l’entreprise, page produit, pages de documentation, 404</p>
         </div>
         <div class="tile-ctas">
@@ -881,7 +881,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Specimen</h3>
-          <p class="tile-subhead">Un spécimen de caractère : un bandeau bleu marine, une ligne par graisse et par style de la famille, et une page de droite à gauche pour une seconde écriture. Chaque nom, lien et feuille de style de police vient du front matter, si bien que les gabarits ne portent aucun caractère qui leur soit propre.</p>
+          <p class="tile-subhead">Thème de spécimen typographique : bandeau bleu marine, une ligne par graisse et par style, une page de droite à gauche pour une seconde écriture et une page de texte.</p>
           <p class="tile-callout">3 gabarits · Spécimen, page de texte et 404, de gauche à droite et de droite à gauche</p>
         </div>
         <div class="tile-ctas">
@@ -901,7 +901,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Studio</h3>
-          <p class="tile-subhead">Un petit studio ou une agence. Une barre supérieure blanche avec un sélecteur de mode de couleur, un bandeau marine avec deux appels à l’action, des pages de texte sur fond papier et un formulaire de contact, chaque nom, logo et lien venant de l’en-tête des pages.</p>
+          <p class="tile-subhead">Thème de petit studio ou d’agence : mode de couleur à trois états, bandeau marine avec deux appels à l’action, pages de texte sur fond papier et formulaire de contact.</p>
           <p class="tile-callout">5 gabarits · Accueil, page de contenu, page de contact, 404, ossature commune</p>
         </div>
         <div class="tile-ctas">
@@ -941,7 +941,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Pipeline</h3>
-          <p class="tile-subhead">La documentation d’un pipeline de contenu ou d’une bibliothèque pour développeurs. Une barre supérieure translucide avec recherche et mode de couleur à trois états, une page d’accueil avec un terminal, des pages de documentation avec fil d’Ariane, une FAQ filtrable, un formulaire de contact et une page hors ligne, sur des jetons lilas contrôlés au niveau AAA.</p>
+          <p class="tile-subhead">Thème de documentation pour un moteur de publication : barre supérieure translucide avec recherche, terminal sur l’accueil, FAQ filtrable et jetons lilas.</p>
           <p class="tile-callout">7 gabarits · Accueil, documentation, FAQ, contact, page hors ligne, 404</p>
         </div>
         <div class="tile-ctas">
@@ -981,7 +981,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Almanac</h3>
-          <p class="tile-subhead">Des archives de contenu quotidien. Une entrée par jour, en grand sur une carte de papier au-dessus d’une photographie plein écran, une page datée pour chaque jour, des archives classées par thème et des pages de texte sobres, chaque nom, icône, lien et photographie venant de l’en-tête des pages.</p>
+          <p class="tile-subhead">Thème de journal pour de courtes réflexions quotidiennes : une entrée à la une avec photographie de paysage, une page par date et des archives classées par thème.</p>
           <p class="tile-callout">4 gabarits · Entrée du jour, page d’entrée, page de texte, 404</p>
         </div>
         <div class="tile-ctas">
@@ -1001,7 +1001,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Document</h3>
-          <p class="tile-subhead">Un site de documentation pour une bibliothèque de formats de document : onglets de code et tableau comparatif sur l’accueil, pages de documentation avec barre latérale et sommaire, et un bac à sable dans le navigateur. Chaque élément de marque vient du front matter : les gabarits ne portent aucun site.</p>
+          <p class="tile-subhead">Thème de documentation pour une bibliothèque de formats de document : onglets de code et tableau comparatif sur l’accueil, documentation avec barre latérale et bac à sable dans le navigateur.</p>
           <p class="tile-callout">5 gabarits · Accueil, documentation, bac à sable, page de texte et 404, en anglais et en français</p>
         </div>
         <div class="tile-ctas">
@@ -1021,7 +1021,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Keyless</h3>
-          <p class="tile-subhead">Un outil de sécurité sans mot de passe. Un bandeau avec le logo et le nom, des cartes de fonctionnalités, des articles de fond, une FAQ et un appel au téléchargement, chaque nom, logo et lien venant du front matter.</p>
+          <p class="tile-subhead">Thème produit pour un outil de sécurité sans mot de passe : hero avec le logo, cartes de fonctionnalités, articles de fond, FAQ et appel au téléchargement.</p>
           <p class="tile-callout">3 gabarits · Accueil du produit, page de guide, 404</p>
         </div>
         <div class="tile-ctas">
@@ -1041,7 +1041,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Arena</h3>
-          <p class="tile-subhead">Pour un club de sport ou de remise en forme. Une page d’accueil partagée entre texte et photographie, un bandeau de références, des cartes de programmes, un plan d’entraînement en quatre phases, les fiches des entraîneurs, des questions et une page de contact, chaque nom, numéro, lien et photographie venant de l’en-tête des pages.</p>
+          <p class="tile-subhead">Thème pour un club de sport ou de remise en forme : hero partagée avec photographie, cartes de programmes, plan d’entraînement en quatre phases, fiches des entraîneurs et page de contact.</p>
           <p class="tile-callout">5 gabarits · Accueil, page de contenu, page de contact, 404, gabarit de base</p>
         </div>
         <div class="tile-ctas">
@@ -1061,7 +1061,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Avela</h3>
-          <p class="tile-subhead">La documentation d’un assistant IA en plusieurs langues : recherche, menus de version et de langue, barre latérale des sections, table des matières, démo de terminal interactive et dialogue de recherche et de questions hors ligne. Chaque élément de marque et chaque libellé vient du front matter.</p>
+          <p class="tile-subhead">Thème de documentation pour un assistant IA : barre latérale repliable, démo de terminal sur l’accueil et dialogue de recherche et de questions hors ligne.</p>
           <p class="tile-callout">3 gabarits · Page d’accueil, pages de documentation et 404, en anglais et en français</p>
         </div>
         <div class="tile-ctas">
@@ -1081,7 +1081,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Settlement</h3>
-          <p class="tile-subhead">Un site produit pour les outils de paiement et de finance. Un méga-menu avec menu des langues, un bandeau terminal avec chiffres clés, des pages de référence longues et une mise en page d’application pour les outils qui tournent dans le navigateur.</p>
+          <p class="tile-subhead">Thème bilingue pour les outils de fichiers de paiement : méga-menu avec menu des langues, terminal avec chiffres clés, pages de référence et gabarit d’application.</p>
           <p class="tile-callout">4 gabarits · Accueil produit, pages de référence, application, 404 en deux langues</p>
         </div>
         <div class="tile-ctas">
@@ -1101,7 +1101,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Workspace</h3>
-          <p class="tile-subhead">Une application et un validateur dans le navigateur. Un espace de travail en trois colonnes avec un seul champ qui reconnaît ce que vous collez, un bac à sable à onglets, une page d’accueil produit avec un bandeau d’annonce, un formulaire de contact et des pages de contenu, chaque nom, lien et script de l’application venant du front matter.</p>
+          <p class="tile-subhead">Thème de validateur dans le navigateur : espace de travail en trois colonnes avec un seul champ de collage, bac à sable à onglets, page produit et formulaire de contact.</p>
           <p class="tile-callout">8 gabarits · Accueil, espace de travail, bac à sable, page d’annonce, contact, pages de contenu, 404</p>
         </div>
         <div class="tile-ctas">
@@ -1121,7 +1121,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Waveform</h3>
-          <p class="tile-subhead">Un site produit pour une bibliothèque d’animation. Des démos sur canvas à côté de textes courts, une galerie d’exemples dont chaque canvas animé a son propre bouton pause, et des pages de guide et d’API avec des exemples de code, chaque nom, lien, script et hôte d’images venant de l’en-tête des pages.</p>
+          <p class="tile-subhead">Thème pour une bibliothèque d’animation sur canvas : démos en direct à côté de textes courts, galerie d’exemples avec boutons pause, et pages de guide et d’API.</p>
           <p class="tile-callout">4 gabarits · Accueil, page large, page de guide, 404</p>
         </div>
         <div class="tile-ctas">
@@ -1141,7 +1141,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Handbook</h3>
-          <p class="tile-subhead">Un guide d’installation sur une seule page : un bandeau clair avec deux appels à l’action et une image, puis tout le guide sur une seule colonne de lecture, avec un sommaire et des blocs de commandes qui passent à la ligne sur un téléphone. Chaque nom, lien et image vient du front matter.</p>
+          <p class="tile-subhead">Thème de guide d’installation sur une page : bandeau avec deux appels à l’action, une colonne de lecture avec sommaire et des blocs de commandes qui passent à la ligne sur téléphone.</p>
           <p class="tile-callout">3 gabarits · Guide, page d’annexe et 404</p>
         </div>
         <div class="tile-ctas">
@@ -1181,7 +1181,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Counsel</h3>
-          <p class="tile-subhead">Conseil exécutif, atelier et notes de recherche : barre supérieure translucide, accueil avec portrait, sections alternées, notes longues avec barre de partage et code QR d'impression, et formulaire de prise de contact. Chaque élément de marque vient du front matter.</p>
+          <p class="tile-subhead">Thème de cabinet de conseil : accueil avec portrait, bandes alternées de pratiques et de parcours, notes de recherche longues et formulaire de contact par étapes.</p>
           <p class="tile-callout">10 gabarits · Conseil, recherche, atelier et conférences, en anglais et en français</p>
         </div>
         <div class="tile-ctas">
@@ -1201,7 +1201,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Lapis</h3>
-          <p class="tile-subhead">Documentation de bibliothèque en Luminous Blue : liens centrés et bouton pilule, bandeau bleu nuit avec illustration, onglets de code en fenêtre de terminal, bandes bleu nuit au-dessus des pages, barre latérale, sommaire et terrain d’essai. Chaque élément de marque vient du front matter.</p>
+          <p class="tile-subhead">Thème de documentation en Luminous Blue : bandeau bleu nuit avec illustration en vagues, onglets de code en terminal, documentation avec barre latérale et bac à sable.</p>
           <p class="tile-callout">7 gabarits · Documentation et terrain d’essai, en anglais et en français</p>
         </div>
         <div class="tile-ctas">

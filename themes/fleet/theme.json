@@ -16,5 +16,5 @@
   "thumbnail": "images/tn.png",
   "display_name": "Fleet",
   "use_case": "Repository management CLI website",
-  "catalogue_description": "Explain how a command-line tool clones and organises repositories, with host coverage, workflow examples and install guidance."
+  "catalogue_description": "Theme for a command-line tool that manages many Git repositories: a product home page with install and workflow guides, in English and French."
 }

@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Structured logging library website",
-  "catalogue_description": "Show log capture and integration details with developer examples, tests and notes on the platforms the library supports."
+  "catalogue_description": "Theme for a structured logging library: a product home page, guides on records, sinks and redaction, benchmarks and a contact form."
 }

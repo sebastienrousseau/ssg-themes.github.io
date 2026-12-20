@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "AI assistant documentation",
-  "catalogue_description": "Introduce an assistant with a terminal demo, then guide readers through a collapsible sidebar, search and help pages."
+  "catalogue_description": "Documentation theme for an AI assistant: a collapsible section sidebar, a terminal demo on the landing page and an offline search and ask dialog."
 }

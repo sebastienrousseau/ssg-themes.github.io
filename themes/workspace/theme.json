@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Contact-data validation website",
-  "catalogue_description": "Explain how to prepare contact records for acceptance, with field examples and guidance for teams importing contact data."
+  "catalogue_description": "In-browser validator theme: a three-column workspace with one paste field, a tabbed playground, a product home page and a contact form."
 }

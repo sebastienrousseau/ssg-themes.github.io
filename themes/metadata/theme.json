@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Metadata parser documentation",
-  "catalogue_description": "Explain structured front matter and typed values, with integration examples for developers building content pipelines."
+  "catalogue_description": "Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a filterable FAQ, a contact form and an offline page."
 }

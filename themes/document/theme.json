@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Structured document editor documentation",
-  "catalogue_description": "Demonstrate a document editing workflow through quick-start examples, a format matrix and a dedicated playground."
+  "catalogue_description": "Documentation theme for a document-format library: code tabs and a comparison table on the home page, sidebar docs and an in-browser playground."
 }

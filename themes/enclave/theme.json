@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Cryptography library product site",
-  "catalogue_description": "Explain security levels and integration paths with a code-first hero, an API example and reference sections for technical evaluation."
+  "catalogue_description": "Theme for a cryptography library: a code-first home page, an API example and documentation on security levels and migration."
 }

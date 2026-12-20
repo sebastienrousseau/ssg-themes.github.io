@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Bank statement processing website",
-  "catalogue_description": "Explain statement parsing, filters and reversal workflows through practical examples for finance operations and integration teams."
+  "catalogue_description": "Theme for a bank-statement parser: mega-menu navigation, a camt.053 home page with a CLI sample, feature tiles and reference pages."
 }

@@ -21,5 +21,5 @@
     "print-stylesheet"
   ],
   "use_case": "Control-plane operations dashboard",
-  "catalogue_description": "Display tools, permissions and review states in a dashboard that gives operators a clear place to inspect and triage findings."
+  "catalogue_description": "Operations dashboard theme: an app shell with sidebar navigation, a status ring, KPI tiles, severity pills and evidence tables."
 }

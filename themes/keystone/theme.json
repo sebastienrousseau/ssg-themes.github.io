@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "JavaScript library product site",
-  "catalogue_description": "Explain a typed JavaScript package with runtime coverage, features and installation examples for browsers and Node.js."
+  "catalogue_description": "Theme for a JavaScript library: a product home page with install snippets, an API reference and guides, in English and French."
 }

@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Workstation setup handbook",
-  "catalogue_description": "Walk readers through workstation setup with a table of contents, ordered steps and commands that show what each script does."
+  "catalogue_description": "Single-page setup guide theme: a hero with two calls to action, one reading column with a contents list and command blocks that wrap on phones."
 }

@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Random-number library website",
-  "catalogue_description": "Help developers choose a random source with platform coverage, implementation notes and examples for integrating the library."
+  "catalogue_description": "Theme for a random-number library: a product home page with a code sample, documentation on seeds and backends, and a contact form."
 }

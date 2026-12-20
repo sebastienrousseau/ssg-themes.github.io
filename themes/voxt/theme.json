@@ -13,5 +13,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "AI development environment website",
-  "catalogue_description": "Introduce a disposable developer environment with a terminal preview and a quick start for engineers and AI tool builders."
+  "catalogue_description": "Single-page developer tool theme: a four-pane terminal IDE preview, feature cards, a quick start, a comparison table and an FAQ."
 }

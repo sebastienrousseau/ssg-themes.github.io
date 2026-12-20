@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Audio analysis product site",
-  "catalogue_description": "Introduce a recording-to-report workflow with export examples, supported tools and a feature tour for audio teams."
+  "catalogue_description": "Theme for an audio analysis tool: a product home page and guides from recording to transcript and signal report, in English and French."
 }

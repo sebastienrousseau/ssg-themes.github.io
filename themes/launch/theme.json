@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Build validation CLI website",
-  "catalogue_description": "Introduce a developer tool through the checks it runs, examples of its output, and a short route from installation to first use."
+  "catalogue_description": "Theme for a developer tool launch: a terracotta accent, a product home page, documentation pages and a contact form behind a sticky top bar."
 }

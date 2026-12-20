@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Password hashing library website",
-  "catalogue_description": "Explain installation, password verification and policy upgrades, with documentation for developers maintaining a password store."
+  "catalogue_description": "Theme for a password-hashing library: a product home page, documentation on installation and verification, and a contact form."
 }

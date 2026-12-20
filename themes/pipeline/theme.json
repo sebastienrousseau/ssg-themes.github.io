@@ -14,5 +14,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Static publishing engine documentation",
-  "catalogue_description": "Explain a Markdown publishing pipeline in distinct stages, with examples of how content becomes a built site."
+  "catalogue_description": "Documentation theme for a publishing engine: a glass top bar with search, a terminal panel on the home page, a filterable FAQ and lilac tokens."
 }
