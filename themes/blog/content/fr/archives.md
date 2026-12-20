@@ -8,13 +8,12 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
 fr_current: ' aria-current="true"'
-name: "Stablo"
-short_name: "ST"
+name: "Margelle"
+short_name: "MG"
 tagline: "Dans les coulisses d’un magazine indépendant."
 slug_archive: "archives"
 slug_about: "a-propos"
@@ -33,9 +32,6 @@ label_theme_system: "Système"
 label_light: "Clair"
 label_dark: "Sombre"
 label_crumbs: "Fil d'Ariane"
-label_pager: "Article"
-label_prev: "Précédent"
-label_next: "Suivant"
 label_footer_nav: "Pied de page"
 label_sections: "Sections"
 nf_eyebrow: "404"
@@ -44,21 +40,55 @@ nf_lead: "Le lien est peut-être ancien, ou l'article a été renommé. Les arch
 nf_cta: "Retour au blog"
 footer_note: "Un thème de magazine éditorial pour Static Site Generator, publié sous licence MIT. Les articles et leurs auteurs sont des exemples fictifs."
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
-screenshot_alt: "La page d'accueil de Stablo : un logotype centré entre les liens de pages et les réglages, et de grandes cartes d'articles avec rubrique, signature et date."
+screenshot_alt: "La page d’accueil de Margelle : un article à la une avec une grande photo, une grille des derniers articles et des tuiles de rubriques, sous un logotype centré."
 translation_key: "archive"
-title: "Archives des articles par rubrique | Stablo"
+title: "Archives des articles par rubrique | Margelle"
 description: "Parcourez les articles sur l’édition, la photographie de reportage et la publication bilingue."
-keywords: "archives stablo, articles de magazine"
+keywords: "archives margelle, articles de magazine"
 eyebrow: "Archives"
 headline: "Tous les articles du magazine"
 lead: "Tous les articles parus, du plus récent au plus ancien, avec leur rubrique et leur auteur."
-layout: "page"
-label_theme_light: "Light"
-label_theme_dark: "Dark"
+layout: "list"
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
+nav_topics: "Rubriques"
+slug_topics: "rubriques"
+cur_topics: ""
+nav_authors: "Auteurs"
+slug_authors: "auteurs"
+cur_authors: ""
+label_subscribe: "S’abonner"
+label_follow: "Suivre"
+label_rss: "Flux RSS"
+label_atom: "Flux Atom"
+label_by_email: "Lettre d’information"
+nl_h: "Les nouveaux articles par e-mail"
+nl_lead: "Recevez chaque nouvel article dans votre boîte de réception le jour de sa parution."
+nl_label: "Adresse e-mail"
+nl_button: "S’abonner"
+nl_note: "Formulaire de démonstration : il n’envoie rien tant que l’adresse de votre prestataire n’est pas indiquée dans newsletter_action."
+newsletter_action: "https://example.com/subscribe"
+list_type: "CollectionPage"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
-| Article | Rubrique | Auteur | Date |
-| --- | --- | --- | --- |
-| [Préparer un tirage à partir des commandes](/blog/fr/posts/preparer-un-tirage/) | Édition | Nora Lindqvist | 21 août 2026 |
-| [Donner de la place aux photos d’un magazine](/blog/fr/posts/donner-de-la-place-aux-photos/) | Photographie | Nora Lindqvist | 12 août 2026 |
-| [Publier un numéro dans deux langues](/blog/fr/posts/un-numero-en-deux-langues/) | Rédaction | Inès Moreau | 3 août 2026 |
+## Août 2026
+
+### [Préparer un tirage à partir des commandes](/blog/fr/posts/preparer-un-tirage/)
+
+Édition · Nora Lindqvist · 21 août 2026 · 2 min de lecture
+
+Calculez le premier tirage d’un magazine à partir des précommandes, des exemplaires réservés et des frais réels.
+
+### [Donner de la place aux photos d’un magazine](/blog/fr/posts/donner-de-la-place-aux-photos/)
+
+Photographie · Nora Lindqvist · 12 août 2026 · 2 min de lecture
+
+Préparez le cadrage, la légende et le crédit des images d’un reportage pour le papier et le téléphone.
+
+### [Publier un numéro dans deux langues](/blog/fr/posts/un-numero-en-deux-langues/)
+
+Rédaction · Inès Moreau · 3 août 2026 · 2 min de lecture
+
+Organisez la traduction, les légendes et la relecture d’un numéro de magazine bilingue.

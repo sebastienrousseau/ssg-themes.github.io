@@ -68,6 +68,20 @@
     });
   }
 
+  /* Copy link. Shown only where the Clipboard API exists, so a reader never
+   * meets a button that does nothing; the share links above it need no
+   * script and send no request until the reader follows one. */
+  var copy = document.querySelector(".share-copy");
+  var status = document.querySelector(".share-status");
+  if (copy && navigator.clipboard && window.isSecureContext) {
+    copy.hidden = false;
+    copy.addEventListener("click", function () {
+      navigator.clipboard.writeText(copy.getAttribute("data-url")).then(function () {
+        if (status) status.textContent = copy.getAttribute("data-done");
+      });
+    });
+  }
+
   var mode = document.getElementById("mode-toggle");
   var state = document.getElementById("mode-state");
   if (!mode || !state) return;

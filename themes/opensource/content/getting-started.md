@@ -1,9 +1,9 @@
 ---
-name: "Launch"
-short_name: "Launch"
-title: "Getting started: install and first build | Launch"
-description: "Install Launch, set up a project, run a first build and check the result: from an empty machine to a built and checked project."
-keywords: "launch, getting started, install, first build"
+name: "Tamberly"
+short_name: "Tamberly"
+title: "Getting started: install and first build | Tamberly"
+description: "Install Tamberly, check the download, set up a project, build it and run the checks: from an empty machine to a checked project in five commands."
+keywords: "install, getting started, tutorial, first build"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -11,78 +11,101 @@ layout: "page"
 language: "en-GB"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Getting started"
-headline: "Your first project with Launch"
-lead: "From nothing installed to a built and checked project."
+eyebrow: "Tutorial"
+headline: "Your first project with Tamberly"
+lead: "From nothing installed to a built and checked project. It takes five commands."
 nav_docs: "true"
-brand_mark: "L"
-brand_name: "Launch"
+crumb_label: "Getting started"
+next_href: "documentation/"
+next_label: "Command reference"
+docs_nav: "true"
+crumb_section_label: "Docs"
+crumb_section_href: "getting-started/"
+issue_url: "https://example.com/opensource/source/issues/new"
+pager: "true"
+edit_url: "https://example.com/opensource/source/edit/main/docs/getting-started.md"
+brand_mark: "T"
+brand_name: "Tamberly"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
+nav_install_label: "Install v2.1.0"
+nav_install_href: "getting-started/#install-tamberly"
+nav_repo_label: "Tamberly on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Launch"
-app_description: "A command-line developer tool that builds a project and checks the result before it ships."
+app_name: "Tamberly"
+app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
+app_price_currency: "GBP"
 repo_url: "https://example.com/opensource/source/"
 repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
-package_label: "Download Launch"
+package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The maintainers"
+author_name: "The Tamberly maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
-foot_feature_1_anchor: "fast-builds"
-foot_feature_1_label: "Fast builds"
-foot_feature_2_anchor: "checks-before-you-ship"
-foot_feature_2_label: "Checks"
-foot_feature_3_anchor: "plain-configuration"
-foot_feature_3_label: "Configuration"
-foot_feature_4_anchor: "signed-releases"
-foot_feature_4_label: "Signed releases"
-foot_feature_5_anchor: "plugins"
-foot_feature_5_label: "Plugins"
-foot_feature_6_anchor: "runs-anywhere"
-foot_feature_6_label: "Platforms"
+licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The maintainers"
-licence_note: "Launch is free software under the MIT licence."
+copyright_holder: "The Tamberly maintainers"
+licence_note: "Tamberly is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
-## How do I install it?
+## Install Tamberly
 
-Install `launch` with your package manager, or download a release
-package from the [download page](https://example.com/opensource/download/),
-and check it as the [security page](/security/#how-do-i-check-a-download)
-shows.
+On Linux or macOS, the install script downloads the package for your
+machine, checks its signature and puts `tamberly` on your path:
 
 ```bash
-launch --version
+curl -fsSL https://example.com/opensource/install.sh | sh
 ```
 
-## How do I start a project?
+On Windows, in PowerShell:
+
+```powershell
+irm https://example.com/opensource/install.ps1 | iex
+```
+
+To install by hand instead, take the package for your platform from the
+[downloads page](https://example.com/opensource/download/) and
+[verify it](/security/#check-a-download) before you unpack it. Then confirm
+the version:
 
 ```bash
-launch init my-project
+tamberly --version
+```
+
+## Start a project
+
+```bash
+tamberly init my-project
 cd my-project
 ```
 
-## How do I build it?
+`tamberly init` writes a `tamberly.toml` with working defaults.
+
+## Build it
 
 ```bash
-launch build
+tamberly build
 ```
 
-## How do I check it?
+## Check it
 
 ```bash
-launch check
+tamberly check
 ```
 
-Run the check before you ship, and fix each finding it reports.
+Fix each finding it reports, then run it again. In CI, the non-zero exit
+code stops the job for you.
+
+## Next steps
+
+Look up every option in the [command reference](/documentation/), or read
+how releases are [signed and verified](/security/).

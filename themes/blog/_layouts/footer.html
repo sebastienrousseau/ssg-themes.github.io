@@ -1,19 +1,49 @@
-<footer class="footer site-footer">
+<footer class="site-footer">
+  <!-- The newsletter sits in the footer so it is one tap from every page and
+       the header Subscribe link always has a target. The form posts to
+       newsletter_action; form_origin must name the same host for the CSP. -->
+  <section class="newsletter" id="subscribe" aria-labelledby="nl-h">
+    <div class="wrap newsletter-in">
+      <div class="newsletter-copy">
+        <h2 class="newsletter-h" id="nl-h">{{nl_h}}</h2>
+        <p class="newsletter-lead">{{nl_lead}}</p>
+      </div>
+      <form class="nl-form" action="{{newsletter_action}}" method="post">
+        <label class="nl-label" for="nl-email">{{nl_label}}</label>
+        <div class="nl-row">
+          <input class="nl-input" id="nl-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="nl-note" />
+          <button class="btn btn-primary nl-btn" type="submit">{{nl_button}}</button>
+        </div>
+        <p class="nl-note" id="nl-note">{{nl_note}}</p>
+      </form>
+    </div>
+  </section>
+
   <div class="wrap footer-in">
     <div class="footer-about">
-      <strong class="footer-name">{{name}}</strong>
+      <a class="footer-name" href="{{locale_path}}">{{name}}</a>
       <p class="footer-note">{{footer_note}}</p>
     </div>
     <nav class="footer-nav" aria-label="{{label_footer_nav}}">
       <h2 class="footer-h">{{label_sections}}</h2>
       <ul>
+        <li><a href="{{locale_path}}{{slug_topics}}/">{{nav_topics}}</a></li>
+        <li><a href="{{locale_path}}{{slug_authors}}/">{{nav_authors}}</a></li>
         <li><a href="{{locale_path}}{{slug_archive}}/">{{nav_archive}}</a></li>
         <li><a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a></li>
       </ul>
     </nav>
+    <div class="footer-nav">
+      <h2 class="footer-h">{{label_follow}}</h2>
+      <ul>
+        <li><a href="{{base_path}}rss.xml" type="application/rss+xml">{{label_rss}}</a></li>
+        <li><a href="{{base_path}}atom.xml" type="application/atom+xml">{{label_atom}}</a></li>
+        <li><a href="#subscribe">{{label_by_email}}</a></li>
+      </ul>
+    </div>
   </div>
   <div class="wrap footer-legal">
     <p>{{copyright}}</p>
-    <p class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+    <p class="footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
   </div>
 </footer>

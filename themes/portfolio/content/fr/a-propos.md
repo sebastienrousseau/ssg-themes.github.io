@@ -162,6 +162,8 @@ nav_about: "À propos"
 slug_about: "a-propos"
 nav_process: "Processus"
 nav_contact: "Contact"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Un portfolio qui a de l'amplitude

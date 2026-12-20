@@ -4,7 +4,7 @@
 name = "Audio"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Audio and signal tool theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, AAA-gated tokens, English and French."
+description = "Audio software theme: a home page with a live waveform and spectrum analyser, live visuals in a bento grid and a Signal views guide, documentation-style pages and a contact form, reduced-motion safe, AAA-gated tokens, English and French."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/audio/"
 
@@ -23,8 +23,8 @@ allowed_origins = [
   "example.com",  # sample host for links, JSON-LD and the contact form
 ]
 
-tags = ["product","developer-tools","cli","audio","dark-mode","json-ld"]
-features = ["dark-mode","json-ld","wcag-aaa","contact-form"]
+tags = ["product","developer-tools","cli","audio","waveform","spectrum","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","contact-form","live-demos","reduced-motion"]
 
 [[authors]]
 name = "SSG Theme Suite"

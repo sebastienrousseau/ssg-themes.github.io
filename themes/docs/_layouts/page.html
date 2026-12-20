@@ -1,13 +1,12 @@
 {{#extends "base"}}
 {{#block "main"}}
-<article class="band">
-  <div class="lu-shell lu-shell-narrow">
-    <p class="eyebrow">{{eyebrow}}</p>
-    <h1 class="doc-h">{{headline}}</h1>
-    <p class="doc-lead">{{lead}}</p>
-    <div class="prose">
-      {{!content}}
-    </div>
+<!-- Plain prose page: no side navigation, for pages outside the docs
+     tree such as legal notes. No shipped page uses it yet. -->
+<article class="lu-wide page-shell">
+  <h1 class="doc-h">{{headline}}</h1>
+  <p class="doc-lead">{{lead}}</p>
+  <div class="prose">
+    {{!content}}
   </div>
 </article>
 {{/block}}

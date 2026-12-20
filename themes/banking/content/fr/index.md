@@ -73,6 +73,8 @@ kpi3_href: "/banking/fr/essayer/"
 kpi4_value: "MIT"
 kpi4_label: "Licence"
 kpi4_href: "/banking/fr/a-propos/"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Conçu pour celles et ceux qui envoient les fichiers

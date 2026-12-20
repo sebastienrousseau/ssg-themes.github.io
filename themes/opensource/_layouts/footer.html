@@ -1,5 +1,51 @@
 <footer class="site-footer">
   <div class="container">
+    <!-- licence_href opts a site into the open-source footer, grouped as
+         Product, Docs, Community and Governance. Without it the earlier
+         four columns render unchanged. -->
+    {{#if licence_href}}
+    <div class="footer-cols">
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="{{site_path}}features/">Features</a></li>
+          <li><a href="{{site_path}}changelog/">Changelog</a></li>
+          <li><a href="{{package_url}}">{{package_label}}</a></li>
+          <li><a href="{{site_path}}about/">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Docs</h2>
+        <ul>
+          <li><a href="{{site_path}}getting-started/">Getting started</a></li>
+          <li><a href="{{site_path}}documentation/">Command reference</a></li>
+          <li><a href="{{site_path}}migration/">{{migration_label}}</a></li>
+          <li><a href="{{api_url}}">API reference</a></li>
+          <li><a href="{{site_path}}faqs/">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Community</h2>
+        <ul>
+          <li><a href="{{site_path}}contribute/">Contributing</a></li>
+          <li><a href="{{repo_url}}">{{repo_label}}</a></li>
+          <li><a href="{{site_path}}contact/">Contact</a></li>
+          <li><a href="{{site_path}}rss.xml">RSS</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Governance</h2>
+        <ul>
+          <li><a href="{{site_path}}{{licence_href}}">Licence</a></li>
+          <li><a href="{{site_path}}security/">Security</a></li>
+          <li><a href="{{site_path}}privacy/">Privacy</a></li>
+          <li><a href="{{site_path}}accessibility/">Accessibility</a></li>
+          <li><a href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">Colophon</a></li>
+          <li><a href="{{site_path}}sitemap.xml">Sitemap</a></li>
+        </ul>
+      </div>
+    </div>
+    {{else}}
     <div class="footer-cols">
       <div>
         <h2>Features</h2>
@@ -41,16 +87,18 @@
           <li><a href="{{site_path}}accessibility/">Accessibility</a></li>
           <li><a href="{{site_path}}privacy/">Privacy</a></li>
           <li><a href="{{site_path}}terms/">Terms</a></li>
-          <li><a href="{{site_path}}made-with-ssg/">Colophon</a></li>
+          <li><a href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">Colophon</a></li>
           <li><a href="{{site_path}}rss.xml">RSS</a></li>
           <li><a href="{{site_path}}sitemap.xml">Sitemap</a></li>
         </ul>
       </div>
     </div>
 
+    {{/if}}
+
     <div class="footer-legal">
       <span>© {{copyright_year}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>. {{licence_note}}</span>
-      <span class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</span>
+      <span class="footer-credit"><a class="made-with-ssg" href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></span>
     </div>
   </div>
 </footer>

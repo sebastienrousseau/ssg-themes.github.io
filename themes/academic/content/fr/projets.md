@@ -146,6 +146,8 @@ hero_title_label: "Du logiciel libre pour écrire, chercher, relire et partager.
 hero_contact_url: "/fr/contact/index.html"
 hero_contact_label: "Prendre contact"
 hero_catalog_label: "Parcourir les projets"
+slug_made_with: "fr/fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <section class="newsroom" aria-labelledby="catalog">

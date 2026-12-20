@@ -2,7 +2,7 @@
 
 An airy editorial blog theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator).
 
-A centred wordmark between the page links and the reader controls, large featured cards with category labels, author bylines and dates, on a white ground with an indigo accent.
+A centred wordmark between the section links and the reader controls, a featured story above a latest-story grid, topic and author pages, and long-form posts set in a serif reading column with a contents box, share links, an author note and related stories. A newsletter form and RSS and Atom links close every page.
 
 ![Blog screenshot](images/screenshot.png)
 
@@ -12,8 +12,10 @@ A centred wordmark between the page links and the reader controls, large feature
 
 | | |
 | --- | --- |
-| Layouts | `index`, `post`, `page`, `404`, plus the header and footer partials |
-| Content | A post index, three posts, an archive and an about page |
+| Layouts | `index`, `post`, `list` (topics, authors, archive), `page`, `404`, plus the header and footer partials |
+| Content | A home page, three long-form posts, three topic pages, two author pages, an archive and an about page |
+| Posts | Standfirst, byline with reading time, lead photograph with caption, contents box, pull quotes, share links without third-party scripts, author note, two related stories, `BlogPosting` and `BreadcrumbList` JSON-LD |
+| Newsletter | A footer form posting to `newsletter_action`; set `form_origin` to the same host so the CSP allows it |
 | Locales | English and French, with a `translation_key` on every page |
 | Colour schemes | System, light and dark, chosen by the reader |
 | JavaScript | Progressive enhancement only: nothing here is needed to read the blog |

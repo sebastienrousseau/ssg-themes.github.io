@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Historique des versions de la bibliothèque | Entropy"
-description: "Exemples de notes de version d'Entropy : suites de Sobol, moteur ChaCha20, entiers bornés sans biais et premier générateur stable."
+name: "Varilo"
+short_name: "Varilo"
+title: "Historique des versions de la bibliothèque | Varilo"
+description: "Exemples de notes de version de Varilo : suites de Sobol, moteur ChaCha20, entiers bornés sans biais et premier générateur stable."
 keywords: "journal des modifications, notes de version"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,11 +13,11 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Journal des modifications"
-headline: "Historique des versions d'Entropy"
+headline: "Historique des versions de Varilo"
 lead: "Ce qui a changé à chaque version, de la plus récente à la plus ancienne, y compris toute modification des suites à graine fixe."
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -30,8 +30,17 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy est un logiciel libre sous licence MIT."
+licence_note: "Varilo est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
+label_methods: "Méthodes"
+label_examples: "Exemples"
+label_benchmarks: "Mesures"
+label_cite: "Citer"
+label_research: "Recherche"
+label_copy: "Copier"
+label_copied: "Copié"
 nav_feature_1_anchor: "un-generateur-par-defaut-rapide"
 nav_feature_1_title: "Un défaut rapide"
 nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
@@ -64,7 +73,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Entropy"
+label_home: "Accueil de Varilo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -106,22 +115,25 @@ label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
 label_platforms: "Plateformes et cibles"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 Ces entrées sont des exemples qui montrent la forme d'un historique des
 versions.
 
 ## Non publié
 
+- Ajouté : une loi `Beta` dans `dist`.
+
+## 1.1.0 - 30 novembre 2026
+
 - Ajouté : les suites de Sobol, avec l'option `quasirandom`.
-
-## 1.1.0
-
 - Ajouté : un moteur ChaCha20, avec l'option `crypto`.
 - Modifié : les entiers bornés utilisent l'échantillonnage par rejet et
   sont donc sans biais. Les suites d'entiers bornés à graine fixe diffèrent
   de la version 1.0.
 
-## 1.0.0
+## 1.0.0 - 15 juin 2026
 
 - Première version stable : le générateur par défaut Xoshiro256++, les lois
   uniforme et normale, et les builds `no_std`.

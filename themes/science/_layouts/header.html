@@ -25,7 +25,25 @@
           page and works without JavaScript; the button beside it discloses
           the panel and carries the expanded state.
         -->
-        <ul class="topbar-links">
+        <!-- nav_science opts a page into the five-link research
+             navigation; without it the menu below is the original one. -->
+        {{#if nav_science}}<ul class="topbar-links">
+          <li>
+            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/" {{#if nav_docs}}aria-current="page"{{/if}}>{{#if label_docs}}{{label_docs}}{{else}}Docs{{/if}}</a>
+          </li>
+          <li>
+            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}methods/" {{#if nav_methods}}aria-current="page"{{/if}}>{{#if label_methods}}{{label_methods}}{{else}}Methods{{/if}}</a>
+          </li>
+          <li>
+            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}examples/" {{#if nav_examples}}aria-current="page"{{/if}}>{{#if label_examples}}{{label_examples}}{{else}}Examples{{/if}}</a>
+          </li>
+          <li>
+            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}benchmarks/" {{#if nav_benchmarks}}aria-current="page"{{/if}}>{{#if label_benchmarks}}{{label_benchmarks}}{{else}}Benchmarks{{/if}}</a>
+          </li>
+          <li>
+            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}cite/" {{#if nav_cite}}aria-current="page"{{/if}}>{{#if label_cite}}{{label_cite}}{{else}}Cite{{/if}}</a>
+          </li>
+        </ul>{{else}}<ul class="topbar-links">
           <li class="nav-item has-panel">
             <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/" {{#if nav_features}}aria-current="page"{{/if}}>{{#if label_features}}{{label_features}}{{else}}Features{{/if}}</a>
             <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-features">
@@ -105,7 +123,7 @@
           <li>
             <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}faqs/" {{#if nav_faqs}}aria-current="page"{{/if}}>{{#if label_faqs}}{{label_faqs}}{{else}}FAQ{{/if}}</a>
           </li>
-        </ul>
+        </ul>{{/if}}
       </nav>
 
       <div class="topbar-actions">
@@ -124,6 +142,8 @@
           <span class="visually-hidden" id="mode-state" data-label-system="{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}">{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}</span>
           <span class="theme-icon" aria-hidden="true"></span>
         </button>
+        {{#if nav_science}}{{#if repo_url}}<a class="topbar-icon" href="{{repo_url}}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><polyline points="16 18 22 12 16 6" /><polyline points="8 6 2 12 8 18" /><line x1="14" y1="4" x2="10" y2="20" /></svg><span class="visually-hidden">{{repo_label}}</span></a>{{/if}}
+        <a class="topbar-cta" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{#if label_start}}{{label_start}}{{else}}Get started{{/if}}{{#if version_label}} <span class="topbar-version">{{version_label}}</span>{{/if}}</a>{{/if}}
       </div>
     </div>
   </div>

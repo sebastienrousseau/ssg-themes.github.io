@@ -2,6 +2,13 @@
 
 ## [1.0.0] - Unreleased
 
+### Software manual
+
+- Opt-in reader tools, each behind a new front-matter key so a site that sets none of them renders as before: a primary top-bar action, a version menu, a source-code link, release facts, an install one-liner and a text terminal session on the home page, Diátaxis tiles and popular tasks, linked area cards; on guide pages an abstract, a version badge, View as Markdown and Copy page, copy buttons on code, See also, last updated, edit and report links, and arrow-key paging with a shortcut list.
+- JSON-LD `dateModified` and `BreadcrumbList`; Markdown alternate and `llms.txt` links in the head; `tools/export_markdown.py` writes the Markdown copies, `llms.txt` and `llms-full.txt`.
+- Type, widths and surfaces on the apple.com web scale; a translucent top bar with a solid default; print styles.
+- The sample is now the manual for Sablo, a fictional command-line tool, organised as tutorials, how-to guides, concepts and reference.
+
 ### Added
 
 - Manual: a multi-page technical guide, from the production layouts of a live installation guide. A hero home page with up to nine feature cards and an optional banner, guide pages with a grouped section sidebar, breadcrumbs, an in-page contents list and a pager, tip, warning and danger callouts, prose pages and a 404.

@@ -162,42 +162,12 @@ type = "string"
 required = false
 
 [[schemas.fields]]
-name = "label_next"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "label_pager"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "label_prev"
-type = "string"
-required = false
-
-[[schemas.fields]]
 name = "lead"
 type = "string"
 required = false
 
 [[schemas.fields]]
 name = "more_cta"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "more_h"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "next_href"
-type = "string"
-required = false
-
-[[schemas.fields]]
-name = "next_label"
 type = "string"
 required = false
 
@@ -342,11 +312,466 @@ type = "string"
 required = false
 
 [[schemas.fields]]
-name = "prev_href"
+name = "nav_topics"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_topics"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_topics"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_authors"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_authors"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_authors"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_subscribe"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_follow"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_rss"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_atom"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_by_email"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nl_h"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nl_lead"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nl_label"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nl_button"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nl_note"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "newsletter_action"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_featured"
 type = "string"
 required = false
 
 [[schemas.fields]]
-name = "prev_label"
+name = "latest_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "topics_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "topics_cta"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p1_excerpt"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p2_excerpt"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p3_excerpt"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p3_quote"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p1_cat_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p1_author_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p1_initials"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p1_read"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p2_cat_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p2_author_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p2_initials"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p2_read"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p3_cat_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p3_author_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p3_initials"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "p3_read"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t1_name"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t1_desc"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t1_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t1_count"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t2_name"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t2_desc"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t2_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t2_count"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t3_name"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t3_desc"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t3_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t3_count"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_toc"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_share"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_email"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_copy"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_copied"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_new_tab"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_written_by"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_related"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "label_all_stories"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "post_cat_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "topic_url"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "post_author_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "author_url"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "author_initials"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "author_role"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "author_bio"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "post_img"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "post_img_w"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "post_img_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "post_img_alt"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "post_img_caption"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r1_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r1_title"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r1_cat"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r1_cat_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r1_author"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r1_date"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r1_iso"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r1_excerpt"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r2_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r2_title"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r2_cat"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r2_cat_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r2_author"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r2_date"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r2_iso"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "r2_excerpt"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "list_type"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "parent_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "parent_label"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "person_name"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "person_role"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "person_initials"
 type = "string"
 required = false

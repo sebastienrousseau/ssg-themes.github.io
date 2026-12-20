@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Guide de l'API : constructeurs et moteurs | Entropy"
-description: "Comment s'articule l'API d'Entropy : les trois constructeurs, les méthodes de tirage de Random, chaque moteur et les options qui les activent."
+name: "Varilo"
+short_name: "Varilo"
+title: "Guide de l'API : constructeurs et moteurs | Varilo"
+description: "Comment s'articule l'API de Varilo : les trois constructeurs, les méthodes de tirage de Random, chaque moteur et les options qui les activent."
 keywords: "guide de l'API, méthodes, options de compilation, moteurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,9 +16,9 @@ eyebrow: "Guide de l'API"
 headline: "Constructeurs, méthodes et moteurs"
 lead: "Les constructeurs, méthodes et options entre lesquels choisir, avec la référence complète en fin de page."
 nav_docs: "true"
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -31,8 +31,17 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy est un logiciel libre sous licence MIT."
+licence_note: "Varilo est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
+label_methods: "Méthodes"
+label_examples: "Exemples"
+label_benchmarks: "Mesures"
+label_cite: "Citer"
+label_research: "Recherche"
+label_copy: "Copier"
+label_copied: "Copié"
 nav_feature_1_anchor: "un-generateur-par-defaut-rapide"
 nav_feature_1_title: "Un défaut rapide"
 nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
@@ -65,7 +74,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Entropy"
+label_home: "Accueil de Varilo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -107,6 +116,8 @@ label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
 label_platforms: "Plateformes et cibles"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 ## Constructeurs
 
@@ -121,6 +132,11 @@ label_platforms: "Plateformes et cibles"
 - Nombres : `int`, `uint`, `double`, `float`, `bool`.
 - Collections : `choose`, `shuffle`, `sample`.
 - Octets et texte : `fill_bytes`, `base64_token`.
+- Lois de probabilité, dans `dist` : `Uniform`, `Normal`, `Exponential`,
+  `Poisson`, tirées avec `sample(&mut rng)`.
+- Points quasi aléatoires, dans `quasi` : `Halton`, `Sobol`, `VanDerCorput`.
+
+La [page des méthodes](/fr/methods/) donne l'algorithme de chacun.
 
 ## Options de compilation
 

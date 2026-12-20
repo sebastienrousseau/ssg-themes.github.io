@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "API guide: constructors, methods, backends | Entropy"
-description: "How Entropy's API fits together: the three constructors, the drawing methods on Random, each backend and the build features that turn them on."
+name: "Varilo"
+short_name: "Varilo"
+title: "API guide: constructors, methods, backends | Varilo"
+description: "How Varilo's API fits together: the three constructors, the drawing methods on Random, each backend and the build features that turn them on."
 keywords: "API guide, random methods, build features, backends"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,9 +16,9 @@ eyebrow: "API guide"
 headline: "Constructors, methods and backends"
 lead: "The constructors, methods and features you choose between, with the full reference linked at the end."
 nav_docs: "true"
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -31,8 +31,10 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy is free software under the MIT licence."
+licence_note: "Varilo is free software under the MIT licence."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
 nav_feature_1_desc: "Small state, seeded from the operating system."
@@ -75,6 +77,11 @@ footer_feature_6_label: "no_std and WebAssembly"
 - Numbers: `int`, `uint`, `double`, `float`, `bool`.
 - Collections: `choose`, `shuffle`, `sample`.
 - Bytes and text: `fill_bytes`, `base64_token`.
+- Distributions, in `dist`: `Uniform`, `Normal`, `Exponential`, `Poisson`,
+  each drawn with `sample(&mut rng)`.
+- Quasi-random points, in `quasi`: `Halton`, `Sobol`, `VanDerCorput`.
+
+The [methods page](/methods/) gives the algorithm behind each one.
 
 ## Build features
 

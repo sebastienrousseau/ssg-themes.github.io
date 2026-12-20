@@ -111,7 +111,7 @@ On these pages Smalt is also the name of a fictional checking library, used to f
 
 ## The footer credit
 
-The footer credits SSG and Skeletonic. The MIT licence asks for the notice to stay with the source files, not for a credit on your pages, so keeping that line is your choice.
+The footer links to a page that credits SSG and Skeletonic. The MIT licence asks for the notice to stay with the source files, not for a credit on your pages, so keeping that line is your choice.
 
 ## Contributions
 

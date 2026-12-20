@@ -6,7 +6,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Random-number library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French.",
+  "description": "Scientific-library theme: a home page with a plotted figure, notebook cells, MathML methods, sample-labelled benchmarks and a BibTeX block, docs pages and a contact form, English and French.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -15,6 +15,6 @@
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "use_case": "Random-number library website",
-  "catalogue_description": "Theme for a random-number library: a product home page with a code sample, documentation on seeds and backends, and a contact form."
+  "use_case": "Scientific or numerical library website",
+  "catalogue_description": "Theme for a scientific or numerical library: a plotted hero figure, maths set in MathML, benchmarks shown with their method, reproducibility facts and a citation to copy."
 }

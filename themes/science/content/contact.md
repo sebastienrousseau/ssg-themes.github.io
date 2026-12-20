@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Ask the random-number library maintainers | Entropy"
-description: "How to reach the Entropy maintainers: an issue for wrong or biased output, a private address for weaknesses in the secure backend, a form for the rest."
+name: "Varilo"
+short_name: "Varilo"
+title: "Ask the random-number library maintainers | Varilo"
+description: "How to reach the Varilo maintainers: an issue for wrong or biased output, a private address for weaknesses in the secure backend, a form for the rest."
 keywords: "contact, support, feedback"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,11 +13,11 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Reach the Entropy maintainers"
+headline: "Reach the Varilo maintainers"
 lead: "A public issue helps the next person with the same question; a weakness in the secure generator needs a private report."
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -30,8 +30,10 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy is free software under the MIT licence."
+licence_note: "Varilo is free software under the MIT licence."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
 nav_feature_1_desc: "Small state, seeded from the operating system."
@@ -64,7 +66,7 @@ form_action: "https://example.com/forms/contact"
 ---
 - **Output looks biased, or a seed gives different numbers on another
   platform:** open an issue in the
-  [Entropy source repository](https://example.com/your-library/source/) with
+  [Varilo source repository](https://example.com/your-library/source/) with
   the seed, the backend and both platforms.
 - **The secure backend could be predicted:** report it privately, as the
   [security page](/security/) explains. Do not use this form or a public

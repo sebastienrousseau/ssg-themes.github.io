@@ -4,7 +4,7 @@
 name = "Science"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Random-number library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French."
+description = "Scientific-library theme: a home page with a plotted figure, notebook cells, MathML methods, sample-labelled benchmarks and a BibTeX block, docs pages and a contact form, English and French."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/science/"
 
@@ -24,7 +24,7 @@ allowed_origins = [
   "cloudcdn.pro",  # image host a site may load a logo from (img-src)
 ]
 
-tags = ["product","developer-tools","library","rust","random","dark-mode","json-ld"]
+tags = ["science","scientific-computing","library","rust","mathml","random","dark-mode","json-ld"]
 features = ["dark-mode","json-ld","wcag-aaa","contact-form"]
 
 [[authors]]

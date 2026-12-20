@@ -1,6 +1,6 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
+name: "Ondalo"
+short_name: "Ondalo"
 title: "Audio : thème pour un outil d’analyse audio"
 description: "Page d'accueil d'exemple du thème Audio : le site produit d'un outil en ligne de commande qui enregistre l'audio, transcrit la parole et mesure le signal."
 keywords: "outil audio, transcription, analyse du signal, spectre, outil en ligne de commande"
@@ -14,11 +14,11 @@ schema: "page"
 changefreq: "weekly"
 eyebrow: "Outil audio et signal"
 headline: "Transformez vos enregistrements en transcriptions, mesures et rapports"
-lead: "Spectrum est un produit d'exemple : un outil en ligne de commande qui enregistre ou lit votre audio, transcrit la parole, mesure le signal et rédige un rapport à partager."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+lead: "Un outil d'exemple en ligne de commande qui enregistre l'audio, transcrit la parole et mesure le signal sur votre propre machine."
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
 repo_label: "Code source"
 nav_feature_1_title: "Capture"
@@ -71,7 +71,7 @@ footer_feature_4_label: "Rapports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Tableau de bord"
 footer_doc_1_label: "Référence"
-footer_doc_2_label: "Moteurs"
+footer_doc_2_label: "Vues du signal"
 footer_tagline: "Contenu d'exemple du thème Audio."
 mock_1_label: "Transcription"
 mock_1_value: "Texte"
@@ -137,10 +137,10 @@ showcase_3_path: "providers/"
 dev_heading: "Lancez-le depuis un clone"
 dev_lead: "Clonez le dépôt, installez les dépendances et indiquez un fichier audio à l'outil. Il faut Python 3.10 ou plus récent."
 dev_pills_label: "Commandes"
-dev_pill_1: "spectrum record"
-dev_pill_2: "spectrum analyse"
+dev_pill_1: "ondalo record"
+dev_pill_2: "ondalo analyse"
 code_filename: "terminal"
-code_html: "<span class=\"syn-function\">git</span> clone https://example.com/audio.git\n<span class=\"syn-keyword\">cd</span> spectrum\n<span class=\"syn-function\">pip</span> install -r requirements.txt\n\n<span class=\"syn-comment\"># Enregistrer dix secondes, puis transcrire et analyser</span>\n<span class=\"syn-function\">spectrum</span> record --seconds 10 talk.wav\n<span class=\"syn-function\">spectrum</span> transcribe talk.wav\n<span class=\"syn-function\">spectrum</span> analyse talk.wav"
+code_html: "<span class=\"syn-function\">git</span> clone https://example.com/audio.git\n<span class=\"syn-keyword\">cd</span> ondalo\n<span class=\"syn-function\">pip</span> install -r requirements.txt\n\n<span class=\"syn-comment\"># Enregistrer dix secondes, puis transcrire et analyser</span>\n<span class=\"syn-function\">ondalo</span> record --seconds 10 talk.wav\n<span class=\"syn-function\">ondalo</span> transcribe talk.wav\n<span class=\"syn-function\">ondalo</span> analyse talk.wav"
 trust_heading: "Votre audio, vos fichiers"
 trust_lead: "L'outil tourne sur votre machine et n'envoie l'audio qu'aux services que vous configurez."
 trust_text: "Les clés restent dans un fichier .env local. Avec le moteur local, rien ne quitte l'ordinateur ; avec un moteur distant, seul l'audio choisi est envoyé. La page sécurité liste chaque appel sortant."
@@ -166,12 +166,12 @@ stat_4_value: "3.10"
 stream_label: "Où l'obtenir"
 stream_1: "Source : example.com/source"
 stream_2: "Paquet : votre index de paquets"
-stream_3: "Notes de version : le journal des modifications"
+stream_3: "Version 2.0, publiée le 20 novembre 2026"
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -210,6 +210,31 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+cta_label: "Installer"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d'exemple sous licence MIT."
+hero_live: "true"
+wave_scripts: "true"
+audio_sync: "true"
+feature_visuals: "true"
+live_title: "Analyseur en direct : signal de démonstration à 120 BPM"
+live_caption: "Une suite d'accords avec grosse caisse et charleston, synthétisée dans votre navigateur et mesurée par une transformée de Fourier. Sine Wave Generator, une bibliothèque libre de dessin sur canevas, trace les ondes. Essayez votre propre voix avec le microphone : le son reste dans cet onglet, rien n'est enregistré ni envoyé."
+feature_1_visual: "Forme d'onde en direct du signal de démonstration."
+feature_3_visual: "Spectre en direct du signal de démonstration, des graves à gauche aux aigus à droite."
+label_pause: "Mettre l'animation en pause"
+label_play: "Lancer l'animation"
+label_waveform: "Forme d'onde"
+label_spectrum: "Spectre"
+label_mic_on: "Utiliser mon microphone"
+label_mic_off: "Couper le microphone"
+label_mic_listening: "Écoute dans cet onglet. Rien n'est enregistré ni envoyé."
+label_mic_denied: "Le microphone n'est pas disponible : le signal de démonstration continue."
+label_mic_stopped: "Microphone coupé. Retour au signal de démonstration."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 ## Qu'est-ce que ce site ?
 
@@ -220,9 +245,20 @@ définit les siens dans l'en-tête
 
 ## De quoi ai-je besoin ?
 
-L'outil d'exemple demande Python 3.10 ou plus récent et un microphone ou
-un fichier audio. Le [guide de démarrage](/fr/getting-started/) détaille
+macOS, Linux ou Windows avec Python 3.10 ou plus récent, et un microphone
+ou un fichier audio. Le [guide de démarrage](/fr/getting-started/) détaille
 l'installation.
+
+## Est-ce gratuit ?
+
+Oui. L'outil d'exemple est libre, sous licence MIT, et le moteur local ne
+demande ni compte ni clé.
+
+## Comment lire les vues en direct ?
+
+Le [guide des vues du signal](/fr/signal-views/) explique la forme d'onde
+et le spectre, chacun avec un exemple en direct que vous pouvez mettre en
+pause.
 
 ## Où vont mes données ?
 

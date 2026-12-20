@@ -1,8 +1,8 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Release notes for the audio tool | Spectrum"
-description: "What changed in each release of Spectrum, the sample audio tool, newest first: engines, HTML reports, subtitle export and the first release."
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Release notes for the audio tool | Ondalo"
+description: "What changed in each release of Ondalo, the sample audio tool, newest first: engines, HTML reports, subtitle export and the first release."
 keywords: "changelog, release notes"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Changelog"
-headline: "Spectrum release notes"
+headline: "Ondalo release notes"
 lead: "Sample release notes, newest first."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
 repo_label: "Source code"
 nav_feature_1_title: "Capture"
@@ -71,8 +71,14 @@ footer_feature_4_label: "Reports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Dashboard"
 footer_doc_1_label: "Reference"
-footer_doc_2_label: "Providers"
+footer_doc_2_label: "Signal views"
 footer_tagline: "Sample content for the Audio theme."
+cta_label: "Install"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Sample content under the MIT licence."
 ---
 ## Next release
 
@@ -81,9 +87,13 @@ footer_tagline: "Sample content for the Audio theme."
 
 ## Version 2.0
 
+Released on 20 November 2026.
+
 - A choice of local, remote and hybrid engines.
 - One HTML report per recording.
 
 ## Version 1.0
+
+Released on 3 March 2026.
 
 - First release: record, transcribe and analyse.

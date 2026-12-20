@@ -35,7 +35,7 @@
         © {{copyright_years}} {{#if org_url}}<a href="{{org_url}}" rel="author">{{org_name}}</a>{{/if}}.
         {{foot_licence}}
       </p>
-      <p class="footer-credit">{{foot_built}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> &amp; <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+      <p class="footer-credit"><a class="made-with-ssg" href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
     </div>
   </div>
 </footer>

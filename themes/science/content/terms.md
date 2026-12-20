@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Licence and terms for the library and site | Entropy"
-description: "Entropy and its documentation site are under the MIT licence. What you may do with the code, the examples and the text, and where to ask."
+name: "Varilo"
+short_name: "Varilo"
+title: "Licence and terms for the library and site | Varilo"
+description: "Varilo and its documentation site are under the MIT licence. What you may do with the code, the examples and the text, and where to ask."
 keywords: "terms, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,11 +13,11 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Entropy licence and terms"
+headline: "Varilo licence and terms"
 lead: "The MIT licence applies to the library, the dice-roll examples and the words on this site."
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -30,8 +30,10 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy is free software under the MIT licence."
+licence_note: "Varilo is free software under the MIT licence."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
 nav_feature_1_desc: "Small state, seeded from the operating system."
@@ -63,7 +65,7 @@ footer_feature_6_label: "no_std and WebAssembly"
 ---
 ## Using the library
 
-Entropy is free software under the MIT licence: use, change and ship it in
+Varilo is free software under the MIT licence: use, change and ship it in
 open or closed products, keeping the copyright and licence notice. There is
 no warranty, including for the statistical quality of any backend.
 

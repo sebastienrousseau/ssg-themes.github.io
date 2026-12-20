@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Chronométrer chaque moteur aléatoire | Entropy"
-description: "Comment chronométrer les moteurs Xoshiro256++, PCG et ChaCha20 d'Entropy sur votre matériel, et pourquoi les tests statistiques comptent autant."
+name: "Varilo"
+short_name: "Varilo"
+title: "Chronométrer chaque moteur aléatoire | Varilo"
+description: "Comment chronométrer les moteurs Xoshiro256++, PCG et ChaCha20 de Varilo sur votre matériel, et pourquoi les tests statistiques comptent autant."
 keywords: "mesures de performance, performances, vitesse du générateur"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performances"
-headline: "Chronométrer les moteurs d'Entropy"
+headline: "Chronométrer les moteurs de Varilo"
 lead: "Chaque moteur arbitre autrement entre vitesse, taille d'état et sécurité : mesurez-les sur le matériel visé."
-nav_docs: "true"
-brand_name: "Entropy"
+nav_benchmarks: "true"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -31,8 +31,17 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy est un logiciel libre sous licence MIT."
+licence_note: "Varilo est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
+label_methods: "Méthodes"
+label_examples: "Exemples"
+label_benchmarks: "Mesures"
+label_cite: "Citer"
+label_research: "Recherche"
+label_copy: "Copier"
+label_copied: "Copié"
 nav_feature_1_anchor: "un-generateur-par-defaut-rapide"
 nav_feature_1_title: "Un défaut rapide"
 nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
@@ -65,7 +74,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Entropy"
+label_home: "Accueil de Varilo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -107,6 +116,8 @@ label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
 label_platforms: "Plateformes et cibles"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 ## Que tirent les bancs d'essai ?
 
@@ -130,7 +141,22 @@ batteries de tests statistiques reconnues, et un moteur qui en échoue une
 n'est pas publié. Pour les secrets, seul ChaCha20 convient, quelle que soit
 sa vitesse.
 
-## Où sont les chiffres ?
+## Comment présenter les chiffres ?
 
-Pas sur cette page. Les résultats varient avec le processeur et le
-compilateur : seuls ceux de votre machine ont un sens.
+Sous forme de tableau, avec la méthode à côté. Les chiffres ci-dessous sont
+des données d'exemple qui montrent le format ; ce ne sont pas des mesures,
+et seuls ceux de votre machine ont un sens.
+
+| Générateur | Temps pour tirer 10⁸ doubles (ms, exemple) |
+| :--- | ---: |
+| Xoshiro256++ | 210 |
+| PCG64 | 240 |
+| PCG32 | 280 |
+| ChaCha20 | 610 |
+
+Indiquez ces quatre éléments avec chaque tableau :
+
+- **Machine :** modèle de processeur, nombre de cœurs et mémoire.
+- **Compilation :** `rustc --version` et le profil de compilation.
+- **Commande :** la ligne `cargo bench` exacte, avec ses options.
+- **Date :** le jour de la mesure, car les chaînes de compilation évoluent.

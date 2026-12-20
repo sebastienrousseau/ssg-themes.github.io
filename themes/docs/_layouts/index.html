@@ -1,76 +1,124 @@
 {{#extends "base"}}
 {{#block "main"}}
 <section class="hero" aria-labelledby="hero-h">
-  <div class="lu-shell hero-in">
-    <p class="eyebrow"><span class="eyebrow-tag">{{hero_tag}}</span> {{hero_tagline}}</p>
+  <div class="lu-wide hero-in">
+    <p class="eyebrow"><span class="pill">{{version_label}}</span> {{hero_tagline}}</p>
     <h1 id="hero-h" class="hero-h">{{headline}}</h1>
     <p class="hero-lead">{{lead}}</p>
+    <!-- Shown only when scripts run: it opens the generator search, which
+         needs JavaScript. Without scripts the topic cards below are the way in. -->
+    <button class="hero-search" type="button" data-search-open>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="hero-search-text">{{search_placeholder}}</span>
+      <kbd class="hero-search-key" data-kbd>Ctrl K</kbd>
+    </button>
     <p class="hero-actions">
       <a class="btn btn-primary" href="{{locale_path}}{{slug_install}}/">{{cta_primary}}</a>
-      <a class="btn btn-quiet" href="{{locale_path}}{{slug_a11y}}/">{{cta_secondary}}</a>
+      <a class="btn btn-quiet" href="{{locale_path}}{{slug_ref}}/">{{cta_secondary}}</a>
     </p>
-    <figure class="hero-photo">
-      <img src="{{site_path}}images/handbook-640.webp" srcset="{{site_path}}images/handbook-320.webp 320w, {{site_path}}images/handbook-480.webp 480w, {{site_path}}images/handbook-640.webp 640w, {{site_path}}images/handbook-768.webp 768w, {{site_path}}images/handbook-960.webp 960w, {{site_path}}images/handbook.webp 1200w" sizes="(max-width: 54rem) 100vw, 54rem" width="1200" height="742" alt="{{handbook_alt}}" fetchpriority="high">
-    </figure>
+    <p class="hero-meta">{{hero_meta}}</p>
   </div>
 </section>
 
-<section class="band" aria-labelledby="start-h">
-  <div class="lu-shell">
-    <h2 id="start-h" class="band-h">{{start_h}}</h2>
-    <p class="band-lead">{{start_lead}}</p>
-    <div class="snippet">
-      <p class="snippet-h" id="snippet-cap">{{snippet_caption}}</p>
-      <pre class="snippet-body" tabindex="0" role="group" aria-labelledby="snippet-cap"><code>{{snippet_code}}</code></pre>
-    </div>
-  </div>
-</section>
-
-<section class="band band-soft" aria-labelledby="feat-h">
-  <div class="lu-shell">
-    <h2 id="feat-h" class="band-h">{{features_h}}</h2>
-    <p class="band-lead">{{features_lead}}</p>
-    <ul class="cards">
-      <li class="card">
-        <h3 class="card-h">{{f1_h}}</h3>
-        <p>{{f1_body}}</p>
+<section class="band" aria-labelledby="topics-h">
+  <div class="lu-wide">
+    <h2 id="topics-h" class="band-h">{{topics_h}}</h2>
+    <p class="band-lead">{{topics_lead}}</p>
+    <ul class="bento">
+      <li class="topic topic-lead">
+        <a class="topic-link" href="{{locale_path}}{{slug_install}}/">
+          <span class="topic-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false"><path d="M5 12h12m-5-5 5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="topic-kind">{{t1_kind}}</span>
+          <span class="topic-h">{{t1_h}}</span>
+          <span class="topic-p">{{t1_body}}</span>
+        </a>
+        <div class="term">
+          <p class="term-bar"><span class="term-dots" aria-hidden="true"></span><span class="term-title">{{term_title}}</span></p>
+          <pre class="term-body" tabindex="0" role="group" aria-label="{{term_title}}"><code>{{term_code}}</code></pre>
+        </div>
       </li>
-      <li class="card">
-        <h3 class="card-h">{{f2_h}}</h3>
-        <p>{{f2_body}}</p>
+      <li class="topic">
+        <a class="topic-link" href="{{locale_path}}{{slug_config}}/">
+          <span class="topic-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false"><path d="M4 7h10m4 0h2M4 17h4m4 0h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2" fill="none" stroke="currentColor" stroke-width="2"/></svg></span>
+          <span class="topic-kind">{{t2_kind}}</span>
+          <span class="topic-h">{{t2_h}}</span>
+          <span class="topic-p">{{t2_body}}</span>
+        </a>
       </li>
-      <li class="card">
-        <h3 class="card-h">{{f3_h}}</h3>
-        <p>{{f3_body}}</p>
+      <li class="topic">
+        <a class="topic-link" href="{{locale_path}}{{slug_ref}}/">
+          <span class="topic-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false"><path d="M6 4h9l3 3v13H6zM9 11h6M9 15h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></span>
+          <span class="topic-kind">{{t3_kind}}</span>
+          <span class="topic-h">{{t3_h}}</span>
+          <span class="topic-p">{{t3_body}}</span>
+        </a>
       </li>
-      <li class="card">
-        <h3 class="card-h">{{f4_h}}</h3>
-        <p>{{f4_body}}</p>
+      <li class="topic">
+        <a class="topic-link" href="{{locale_path}}{{slug_a11y}}/">
+          <span class="topic-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="5" r="2" fill="currentColor"/><path d="M5 9l7 1.5L19 9M12 10.5V15m0 0-3 5m3-5 3 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="topic-kind">{{t4_kind}}</span>
+          <span class="topic-h">{{t4_h}}</span>
+          <span class="topic-p">{{t4_body}}</span>
+        </a>
+      </li>
+      <li class="topic">
+        <a class="topic-link" href="{{locale_path}}{{slug_changes}}/">
+          <span class="topic-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 8v4l3 2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+          <span class="topic-kind">{{t5_kind}}</span>
+          <span class="topic-h">{{t5_h}}</span>
+          <span class="topic-p">{{t5_body}}</span>
+        </a>
       </li>
     </ul>
   </div>
 </section>
 
-<section class="band" aria-labelledby="proof-h">
-  <div class="lu-shell">
-    <h2 id="proof-h" class="band-h">{{proof_h}}</h2>
-    <p class="band-lead">{{proof_lead}}</p>
-    <dl class="facts">
-      <div class="fact">
-        <dt class="fact-t">{{proof_1_t}}</dt>
-        <dd class="fact-d">{{proof_1_d}}</dd>
+<section class="band band-soft" aria-labelledby="tasks-h">
+  <div class="lu-wide split">
+    <div class="split-copy">
+      <h2 id="tasks-h" class="band-h">{{tasks_h}}</h2>
+      <p class="band-lead">{{tasks_lead}}</p>
+    </div>
+    <ul class="tasks">
+      <li><a href="{{locale_path}}{{task_1_href}}">{{task_1}}</a></li>
+      <li><a href="{{locale_path}}{{task_2_href}}">{{task_2}}</a></li>
+      <li><a href="{{locale_path}}{{task_3_href}}">{{task_3}}</a></li>
+      <li><a href="{{locale_path}}{{task_4_href}}">{{task_4}}</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="demo-h">
+  <div class="lu-wide split">
+    <div class="split-copy">
+      <h2 id="demo-h" class="band-h">{{demo_h}}</h2>
+      <p class="band-lead">{{demo_lead}}</p>
+    </div>
+    <div class="demo">
+      <div class="tabs" data-tabs>
+        <div class="tab-panel">
+          <p class="tab-label">{{tab_1}}</p>
+          <pre class="code" tabindex="0" role="group" aria-label="{{tab_1}}"><code>{{tab_1_code}}</code></pre>
+        </div>
+        <div class="tab-panel">
+          <p class="tab-label">{{tab_2}}</p>
+          <pre class="code" tabindex="0" role="group" aria-label="{{tab_2}}"><code>{{tab_2_code}}</code></pre>
+        </div>
       </div>
-      <div class="fact">
-        <dt class="fact-t">{{proof_2_t}}</dt>
-        <dd class="fact-d">{{proof_2_d}}</dd>
+      <div class="callout callout-note" role="note">
+        <p><strong class="callout-h">{{demo_note_h}}</strong> {{demo_note}}</p>
       </div>
-      <div class="fact">
-        <dt class="fact-t">{{proof_3_t}}</dt>
-        <dd class="fact-d">{{proof_3_d}}</dd>
-      </div>
-    </dl>
-    <p class="band-cta">
+    </div>
+  </div>
+</section>
+
+<section class="band band-close" aria-labelledby="help-h">
+  <div class="lu-wide close-in">
+    <h2 id="help-h" class="band-h">{{help_h}}</h2>
+    <p class="band-lead">{{help_lead}}</p>
+    <p class="hero-actions">
       <a class="btn btn-primary" href="{{locale_path}}{{slug_install}}/">{{cta_final}}</a>
+      <a class="btn btn-quiet" href="{{issues_href}}">{{cta_report}}</a>
     </p>
   </div>
 </section>

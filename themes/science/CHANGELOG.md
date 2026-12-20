@@ -4,6 +4,8 @@
 
 ### Added
 
+- A research-library design: paper and ink tokens with one teal accent, serif display type, 1068px bands, a translucent masthead with an opaque default, and home sections for a captioned SVG figure with install tabs, notebook cells, MathML methods, a sample-labelled benchmark table, reproducibility facts, examples and a BibTeX block with a copy button. Each prints only when its keys are set, and `nav_science` opts into the research header and footer; see the README.
+- `methods/`, `examples/` and `cite/` sample pages in English and French. The sample library is now Varilo.
 - Optional `label_*` keys for every interface string and a `link_prefix` key for page links, each falling back to the English default, so the French pages show French navigation, footer, mode control and form labels and link to French pages.
 - The Entropy layouts as a site-tier theme, with seventeen sample pages in English and their French translations.
 - Front-matter keys for every brand value the layouts print (name, logo, links, publisher, copyright, form endpoint, menu and home page copy), listed in the README.

@@ -3,7 +3,7 @@
   "title": "Docs",
   "category": "Documentation",
   "version": "0.0.1",
-  "description": "Documentation theme in the U.S. Web Design System documentation-page pattern: side navigation, in-page contents, prev/next pagination, AAA-gated tokens, multilingual.",
+  "description": "Documentation portal theme: a search-first home with topic cards and popular tasks, grouped side navigation, an in-page contents column, version badge and updated date, code tabs with copy buttons, note and caution callouts, and a front-matter reference and changelog, in English and French on AAA-gated light and dark tokens.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -12,6 +12,6 @@
   "min_ssg_version": "0.0.56",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "use_case": "Technical documentation site",
-  "catalogue_description": "Documentation theme on the U.S. Web Design System page pattern: side navigation, in-page contents, breadcrumbs and previous and next links."
+  "use_case": "Product or project documentation portal",
+  "catalogue_description": "Documentation portal theme: search-first home, topic cards, side navigation, in-page contents, code tabs with copy and callouts."
 }
