@@ -1,0 +1,36 @@
+{{#extends "base"}}
+{{#block "head"}}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{brand_url}}" },
+          { "@type": "ListItem", "position": 2, "name": "{{#if crumb}}{{crumb}}{{else}}{{title}}{{/if}}", "item": "{{url}}" }
+        ]
+      }
+    </script>
+{{/block}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- A section front (Solutions, Network, Standards...): the page hero,
+     then bands written in the page body from the stylesheet's components. -->
+<section class="page-hero">
+  <div class="container hero-copy">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="/">Home</a></li>{{#if parent_url}}<li><a href="{{parent_url}}">{{parent_label}}</a></li>{{/if}}<li aria-current="page">{{#if crumb}}{{crumb}}{{else}}{{title}}{{/if}}</li></ol>
+    </nav>
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{#if headline}}{{headline}}{{else}}{{title}}{{/if}}</h1>
+    <p class="lead">{{subtitle}}</p>
+    {{#if hero_cta_url}}<div class="cta-row">
+      <a class="btn btn-primary" href="{{hero_cta_url}}">{{hero_cta_label}}</a>
+      {{#if hero_cta2_url}}<a class="btn btn-secondary" href="{{hero_cta2_url}}">{{hero_cta2_label}}</a>{{/if}}
+    </div>{{/if}}
+  </div>
+</section>
+{{!content}}
+{{/block}}
+{{#block "scripts"}}
+<script src="/js/home.js" defer></script>
+{{/block}}

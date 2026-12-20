@@ -3,305 +3,30 @@
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
     <!-- The demo is dense with IBANs, BICs and generated XML, so the mono
          face is on the critical path here in a way it is not elsewhere.
-         Fetch it alongside the stylesheet instead of after it. -->
+         Its styles live in styles.css (the demo section), not inline. -->
     <link rel="preload" href="/fonts/jetbrains-mono-var-latin.woff2" as="font"
           type="font/woff2" crossorigin />
-    <style>
-      /* ==== Overflow safety net ====
-         Every layout gets this. The article rules live under
-         .content-body, so a table or code block rendered by any other
-         layout had no overflow handling at all: the homepage clipped a
-         table by up to 298px on a phone, and /try/ pushed the whole
-         page 334px sideways from one <pre>. Content that outgrows its
-         column must scroll inside its own box, never move the page. */
-      .table-responsive, .matrix-wrap { overflow-x: auto; max-width: 100%; }
-      pre { overflow-x: auto; max-width: 100%; }
-      /* Unbreakable tokens — ISO type names, namespaces, URLs — must
-         wrap rather than widen their container. */
-      li, p, dd, dt, td, th, h1, h2, h3, h4, figcaption, blockquote, a {
-        overflow-wrap: break-word;
-      }
-
-
-      .back-link { color: var(--link); text-decoration: none; font-weight: 600; display: inline-flex; align-items: center; min-height: 44px; }
-      .back-link:hover { text-decoration: underline; }
-
-      .page-header { padding: 3.5rem 0 2rem; }
-      /* Eyebrow and headline come from PRISM, like every other page hero. */
-      .deck { font-size: 1.2rem; color: var(--ink-soft); max-width: 58ch; }
-
-      .demo-grid {
-        display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem;
-        padding: 2.5rem 0;
-      }
-      @media (max-width: 900px) { .demo-grid { grid-template-columns: 1fr; } }
-      .demo-panel {
-        border: 1px solid var(--rule); border-radius: var(--radius-md);
-        background: var(--bg-card); padding: 1.5rem; box-shadow: var(--shadow-sm);
-        display: flex; flex-direction: column; gap: 1rem;
-      }
-      .demo-panel h2 { font-size: 1.05rem; font-weight: 600; }
-      textarea {
-        width: 100%; min-height: 260px;
-        font-family: var(--type-mono); font-size: 0.85rem; line-height: 1.6;
-        color: var(--ink); background: var(--bg-page);
-        border: 1px solid var(--rule-strong); border-radius: var(--radius-sm);
-        padding: 0.9rem; resize: vertical;
-      }
-      .demo-actions { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-      .pill {
-        display: inline-flex; align-items: center; justify-content: center;
-        min-height: 46px; padding: 0 1.5rem;
-        border-radius: var(--radius-pill); font-size: 0.95rem; font-weight: 600;
-        text-decoration: none; border: 1px solid transparent;
-        cursor: pointer; font-family: inherit;
-      }
-      .pill-primary { background: var(--btn-bg); color: var(--btn-text); }
-      .pill-primary:hover { opacity: 0.85; }
-      .pill-ghost { background: transparent; color: var(--ink); border-color: var(--rule-strong); }
-      .pill-ghost:hover { border-color: var(--ink); }
-
-      .status {
-        font-weight: 600; font-size: 0.95rem;
-        padding: 0.6rem 1rem; border-radius: var(--radius-sm);
-        border: 1px solid var(--rule);
-      }
-      .status.pass { color: var(--ok); border-color: var(--ok); }
-      .status.fail { color: var(--bad); border-color: var(--bad); }
-      .error-list { list-style: none; display: flex; flex-direction: column; gap: 0.4rem; font-size: 0.9rem; }
-      .error-list li { color: var(--bad); font-family: var(--type-mono); font-size: 0.82rem; }
-      .xml-out {
-        background: var(--code-bg); color: var(--code-text);
-        font-family: var(--type-mono); font-size: 0.8rem; line-height: 1.6;
-        border-radius: var(--radius-sm); padding: 1rem;
-        overflow: auto; max-height: 420px; white-space: pre;
-        flex-grow: 1;
-      }
-      .fineprint { color: var(--ink-mute); font-size: 0.9rem; max-width: 70ch; }
-      .fineprint a { color: var(--link); }
-
-      /* The gutter comes from the container's width, not padding, so the
-         note starts on the hero's left edge. */
-      .content-note { padding: 1.5rem 0 3rem; }
-      .content-note article { max-width: 68ch; color: var(--ink-soft); }
-      .content-note article h1 { display: none; }
-      .content-note article h2 { font-family: var(--type-display); font-size: 1.5rem; margin: 2rem 0 0.8rem; color: var(--ink); }
-      .content-note article p { margin-bottom: 1.2rem; }
-      .content-note article a { color: var(--link); }
-      .content-note article code {
-        font-family: var(--type-mono); font-size: 0.86em;
-        background: var(--bg-alt); border: 1px solid var(--rule);
-        border-radius: 6px; padding: 0.15rem 0.4rem;
-      }
-      .footer {
-        border-top: 1px solid var(--rule); background: var(--bg-alt);
-        padding: 1.75rem 0; margin-top: auto;
-        color: var(--ink-mute); font-size: 0.9rem;
-      }
-      .footer a { color: var(--ink-mute); }
-      .footer a:hover { color: var(--link); }
-
-      /* ==== Guided layout: guidance rail + stepped tool column ==== */
-      .guide-grid {
-        display: grid; grid-template-columns: minmax(280px, 1fr) 2fr;
-        gap: 2rem;
-        /* No inline padding: the gutter is the container's width
-           (min(100% - 2rem, 76rem)), so the columns start on the
-           hero's left edge and still clear the screen edge on a
-           phone. */
-        padding: 2.5rem 0 1.5rem;
-        align-items: start;
-      }
-      @media (max-width: 980px) { .guide-grid { grid-template-columns: 1fr; } }
-      .guide-rail { display: flex; flex-direction: column; gap: 2rem; }
-      .guide-block h2 {
-        font-family: var(--type-display);
-        font-size: 1.35rem; font-weight: 600; letter-spacing: -0.01em;
-        margin-bottom: 1rem;
-      }
-      .check-list, .info-list { list-style: none; display: flex; flex-direction: column; gap: 0.8rem; }
-      .check-list li {
-        display: flex; gap: 0.7rem; color: var(--ink-soft); line-height: 1.55;
-      }
-      .check-list .tick { color: var(--ok); font-weight: 600; flex-shrink: 0; }
-      /* A flex item defaults to min-width:auto, so the text beside the
-         tick refused to wrap below its longest line and pushed the whole
-         page 92px sideways at 320px. The tick keeps flex-shrink:0; the
-         text must be allowed to shrink. */
-      .check-list li > :not(.tick) { min-width: 0; }
-
-      /* Same defect one level up. A grid or flex child gets
-         min-width:auto, so its widest descendant sets a floor the
-         column can never go below. Here a <select> is sized by its
-         longest <option> ("Introduce an error… / Flipped IBAN check
-         digits"), which pinned the demo column at 362px inside a 264px
-         container and pushed /try/ 92px sideways on a 320px phone.
-         Let the containers shrink, and stop form controls from
-         exceeding their column in the first place. */
-      .guide-grid > *, .tool-col, .step-head, .demo-actions,
-      .dropzone, .demo-panel, .xml-out { min-width: 0; }
-      select, input, textarea, .pill-select { max-width: 100%; }
-      .info-list li { color: var(--ink-soft); line-height: 1.55; padding-left: 1.1rem; position: relative; }
-      .info-list li::before { content: "•"; position: absolute; left: 0; color: var(--ink-mute); }
-      .info-list strong { color: var(--ink); }
-
-      .tool-col { display: flex; flex-direction: column; gap: 1.5rem; }
-      .step-head { display: flex; align-items: center; gap: 0.8rem; }
-      .step-num {
-        display: inline-flex; align-items: center; justify-content: center;
-        width: 32px; height: 32px; flex-shrink: 0;
-        border-radius: 50%;
-        background: var(--btn-bg); color: var(--btn-text);
-        font-weight: 600; font-size: 0.95rem;
-      }
-      .dropzone {
-        border: 2px dashed var(--rule-strong);
-        border-radius: var(--radius-md);
-        padding: 2rem 1.5rem;
-        text-align: center;
-        display: flex; flex-direction: column; align-items: center; gap: 0.9rem;
-        background: var(--bg-page);
-      }
-      .dropzone.dragover { border-color: var(--link); background: var(--bg-alt); }
-      .dropzone p { color: var(--ink-soft); margin: 0; }
-      .dropzone .hint { color: var(--ink-mute); font-size: 0.88rem; }
-      .editor-block[hidden] { display: none; }
-      .editor-label { font-weight: 600; color: var(--ink); }
-
-      /* ==== Demo controls ==== */
-      .pill[disabled] { opacity: 0.45; cursor: not-allowed; }
-      .pill-select {
-        min-height: 46px; padding: 0 2.4rem 0 1.3rem;
-        border-radius: var(--radius-pill);
-        border: 1px solid var(--rule-strong);
-        background: transparent; color: var(--ink);
-        font-size: 0.95rem; font-weight: 600; font-family: inherit;
-        cursor: pointer;
-        appearance: none; -webkit-appearance: none;
-      }
-      /* The chevron is a bordered box on the wrapper, not two gradients
-         on the select: axe cannot compute text contrast over a gradient
-         background, so it left each select's label unmeasured. */
-      .select-wrap { position: relative; display: inline-flex; max-width: 100%; color: var(--ink); }
-      .select-wrap::after {
-        content: ""; position: absolute; inset-inline-end: 1.1rem; inset-block-start: 50%;
-        inline-size: 0.4rem; block-size: 0.4rem; margin-block-start: -0.3rem;
-        border: solid currentColor; border-width: 0 2px 2px 0;
-        transform: rotate(45deg); pointer-events: none;
-      }
-      .pill-select:hover { border-color: var(--ink); }
-      .dialect-note { color: var(--ink-mute); font-size: 0.85rem; margin: 0; }
-      .dialect-note a { color: var(--link); }
-      .xml-placeholder { color: var(--code-comment); font-family: var(--type-body); font-style: italic; white-space: normal; display: block; }
-
-      .verify-lede { color: var(--ink-soft); margin-bottom: 0.8rem; line-height: 1.55; }
-      .verify-steps { margin: 0 0 0.8rem 1.3rem; display: flex; flex-direction: column; gap: 0.7rem; color: var(--ink-soft); line-height: 1.55; }
-      .verify-steps li::marker { color: var(--ink-mute); font-weight: 600; }
-      .verify-steps a { color: var(--link); }
-      /* PRISM's .verify-steps (the bank page's command list) lays each
-         step out as a grid, which put every inline element of a sentence
-         here on a line of its own. These steps are numbered prose. */
-      .guide-block .verify-steps { margin: 0 0 0.8rem 1.3rem; padding: 0; list-style: decimal; }
-      .guide-block .verify-steps li { display: list-item; padding: 0; }
-      .guide-block .verify-steps li + li { border-block-start: 0; }
-
-      .error-table-wrap { overflow-x: auto; }
-      .error-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
-      .error-table th, .error-table td {
-        padding: 0.5rem 0.7rem; text-align: left; vertical-align: top;
-        border-bottom: 1px solid var(--rule);
-      }
-      .error-table thead th {
-        font-size: 0.8125rem; font-weight: 500;
-        color: var(--ink-mute);
-        border-bottom: 2px solid var(--rule-strong);
-      }
-      .error-table td { color: var(--ink-soft); }
-      .error-table .cell-rule, .error-table .cell-value { font-family: var(--type-mono); font-size: 0.8rem; }
-      .error-table .cell-problem { color: var(--bad); }
-
-      .xsd-progress {
-        height: 6px; border-radius: 3px;
-        background: var(--bg-alt); border: 1px solid var(--rule);
-        overflow: hidden;
-      }
-      .xsd-progress-bar {
-        height: 100%; width: 0%;
-        background: var(--link);
-        transition: width 0.25s ease;
-      }
-      @media (prefers-reduced-motion: reduce) { .xsd-progress-bar { transition: none; } }
-
-      /* Layered result summary. The "not evaluated" rows are permanent
-         and must not read as errors — neutral rule, never a fail colour. */
-      .layer-summary {
-        width: 100%; border-collapse: collapse; margin: 1.1rem 0 0;
-        font-size: 0.9rem;
-      }
-      .layer-summary caption {
-        text-align: left; font-weight: 600; color: var(--ink-soft);
-        padding-bottom: 0.5rem;
-      }
-      .layer-summary th, .layer-summary td {
-        text-align: left; padding: 0.55rem 0.7rem;
-        border-top: 1px solid var(--rule); vertical-align: top;
-      }
-      .layer-summary th { font-weight: 600; white-space: nowrap; }
-      .layer-hint { font-weight: 400; color: var(--ink-mute); }
-      .layer-state { color: var(--ink-soft); }
-      .layer-state.is-pass { color: var(--ok); font-weight: 600; }
-      .layer-state.is-fail { color: var(--bad); font-weight: 600; }
-      .layer-summary tr[data-layer="bank"] th,
-      .layer-summary tr[data-layer="channel"] th,
-      .layer-summary tr[data-layer="scheme"] th { color: var(--ink-mute); }
-      @media (max-width: 560px) {
-        .layer-summary th, .layer-summary td { display: block; padding: 0.3rem 0; }
-        .layer-summary th { border-top: 1px solid var(--rule); padding-top: 0.6rem; }
-        .layer-summary td { border-top: none; padding-bottom: 0.6rem; }
-      }
-
-      /* Status strip — same facts bar as the homepage; HTML is injected
-         by postbuild from the homepage strip so values cannot drift. */
-      .status-strip {
-        background: var(--bg-alt);
-        border-bottom: 1px solid var(--rule);
-        font-size: 0.82rem;
-      }
-      .status-strip-inner {
-        display: flex; flex-wrap: wrap; gap: 0.25rem 1.75rem;
-        padding-top: 0.55rem; padding-bottom: 0.55rem;
-      }
-      .status-strip a {
-        color: var(--ink-mute); text-decoration: none;
-        display: inline-flex; align-items: center; min-height: 32px;
-        white-space: nowrap;
-      }
-      .status-strip a:hover { color: var(--link); text-decoration: underline; }
-      .status-strip strong { color: var(--ink-soft); font-weight: 600; margin-inline-end: 0.3rem; }
-      @media (max-width: 720px) { .status-strip { display: none; } }
-    </style>
-
 {{/block}}
 {{#block "main"}}
-      <section class="page-hero">
-        <div class="container hero-copy">
-          <nav class="breadcrumb" aria-label="Breadcrumb">
-            <ol><li><a href="/">Home</a></li><li aria-current="page">{{title}}</li></ol>
-          </nav>
-          <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
-          <h1>{{title}}</h1>
-          <p class="lead hero-lead">{{subtitle}}</p>
-        </div>
-      </section>
+<section class="page-hero"{{#if service_worker}} data-service-worker="{{service_worker}}"{{/if}}{{#if corpus_manifest}} data-corpus-manifest="{{corpus_manifest}}"{{/if}}>
+  <div class="container hero-copy">
+    <nav class="breadcrumb" aria-label="Breadcrumb">
+      <ol><li><a href="/">Home</a></li><li><a href="/developers/">Developers</a></li><li aria-current="page">{{#if crumb}}{{crumb}}{{else}}{{title}}{{/if}}</li></ol>
+    </nav>
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{#if headline}}{{headline}}{{else}}{{title}}{{/if}}</h1>
+    <p class="lead">{{subtitle}}</p>
+  </div>
+</section>
 
-      <div class="container guide-grid">
+      <div class="container guide-grid section">
         <aside class="guide-rail">
           <div class="guide-block">
             <h2>How this validator helps you</h2>
             <ul class="check-list">
-              <li><span class="tick" aria-hidden="true"><svg class="glyph-check" viewBox="0 0 16 16" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></span><span>Test payment data against the checks banks apply: required fields, IBAN checksums, BIC structure, control totals</span></li>
-              <li><span class="tick" aria-hidden="true"><svg class="glyph-check" viewBox="0 0 16 16" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></span><span>Generate a working <code>pain.001.001.09</code> credit-transfer file you can inspect, copy, or download</span></li>
-              <li><span class="tick" aria-hidden="true"><svg class="glyph-check" viewBox="0 0 16 16" focusable="false"><path d="M3.5 8.5l3 3 6-7"/></svg></span><span>Prove the result against the official ISO 20022 schema, using the genuine XSD in your browser</span></li>
+              <li><span class="tick" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Test payment data against the checks banks apply: required fields, IBAN checksums, BIC structure, control totals</span></li>
+              <li><span class="tick" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Generate a working <code>pain.001.001.09</code> credit-transfer file you can inspect, copy, or download</span></li>
+              <li><span class="tick" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Prove the result against the official ISO 20022 schema, using the genuine XSD in your browser</span></li>
             </ul>
           </div>
           <div class="guide-block">
@@ -465,7 +190,7 @@
       </div>
 
       <div class="container content-note">
-        <article>
+        <article class="content-body">
           {{!content}}
         </article>
       </div>

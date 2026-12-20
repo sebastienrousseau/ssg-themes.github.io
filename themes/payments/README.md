@@ -1,27 +1,58 @@
 # Payments
 
-A site-tier theme for a payments and finance product, built on the PRISM design: a mega-menu top bar, a product home page, an in-browser demo layout, a comparison layout, a bank-evidence layout, a contact form, long-form content pages and a 404, on light and dark tokens gated at WCAG AAA.
+A site-tier theme for a payments-infrastructure website: a network, a bank or a payment provider that moves money on ISO 20022. The home page leads with the product itself, a payment tracker drawn in HTML, then sample-labelled figures, a solutions bento, the message flow from `pain.001` to `camt.054`, the standards and regulatory timeline, a developer band with a real API request and response, regional reach with currencies and cut-offs, security evidence, insights and a contact route per audience. Light and dark tokens are gated at WCAG 2.2 AAA.
 
 - **Demo:** <https://themes.static-site-generator.com/payments/>
 - **Licence:** MIT, sample content included
 - **Requires:** ssg 0.0.50+
-- **Tier:** site theme. A live site builds from these layouts and keeps its `_layouts/` byte-identical to `themes/payments/_layouts/`; everything that names the site lives in the site's own front matter.
+- **Tier:** site theme. A live site builds from these layouts and keeps its `_layouts/` byte-identical to `themes/payments/_layouts/`; everything that names the site lives in the site's own front matter and page bodies.
+
+## Information architecture
+
+Seven sections, the set an institutional payments site needs: **Solutions** (with a panel), **Network**, **Standards** (with a panel), **Developers** (with a panel), **Security**, **Insights** and **About**, then search and one call to action, "Talk to us". The footer repeats them in five columns (Solutions, Standards, Developers, Trust, Company) above the legal line, the language menu and the colour and motion controls.
+
+## Proportion
+
+One ratio, phi (1.618), runs the stylesheet:
+
+| Token | Values |
+| --- | --- |
+| `--space-3xs` to `--space-2xl` | 0.382, 0.618, 1, 1.618, 2.618, 4.236, 6.854rem: the only margins, gaps and paddings |
+| `--fs--1` to `--fs-5` | 17px body times the square root of phi to the power -1 to 5 (0.786, 1, 1.272, 1.618, 2.058, 2.618, 3.33) |
+| `--measure`, `--wide` | 41.5rem reading measure; 67.15rem (measure times phi) for the header, every band and the footer |
+| Splits | `.split` is 61.8 / 38.2, `.split-flip` the reverse; the article and its Contents rail use the same split |
+
+Body line height is 1.618, headings 1.1 to 1.236.
 
 ## Layouts
 
 | File | Role |
 | --- | --- |
 | `_layouts/base.html` | The shell: head, CSP, JSON-LD, `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Top bar with the Developers and For banks panels; footer with the "Made with Static Site Generator" link, the language menu and the mode control |
-| `_layouts/index.html`, `page.html`, `404.html` | The home page, the content page and the not-found page |
-| `_layouts/try.html` | The browser demo: guidance rail, file input, findings table and XML output |
-| `_layouts/comparison.html` | A comparison hero with a summary card; the comparison sections are the page body |
-| `_layouts/for-banks.html` | The evidence page: verification steps, evidence grid and review table |
-| `_layouts/contact.html` | The contact form |
-| `_layouts/styles.css`, `main.js`, `theme-init.js` | The PRISM design's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
-| `_layouts/payments-prism.css`, `payments-prism.js` | Additions on top of the PRISM design: the Contents rail, the matrix, the demo and the form |
+| `_layouts/header.html`, `footer.html` | Top bar with the Solutions, Standards and Developers panels; footer with the credit link, language menu, colour and motion controls |
+| `_layouts/index.html` | The home page: an optional dated ribbon, then the page body |
+| `_layouts/hub.html` | A section front: breadcrumb hero with up to two calls to action, then bands written in the page body |
+| `_layouts/page.html` | A reading page: the article at the measure with a Contents rail |
+| `_layouts/contact.html` | Routes per audience (page body), then the form and the security route |
+| `_layouts/try.html` | The browser sandbox: guidance rail, file input, findings table and XML output |
+| `_layouts/404.html` | The not-found page |
+| `_layouts/styles.css`, `main.js`, `payments-prism.js`, `theme-init.js` | The stylesheet (fonts relative to it) and the scripts: navigation panels and mode control; Contents rail, current-page marks and the motion control; theme before first paint |
 
-`content/` holds neutral sample pages for every link the header and footer carry, including short sample pages for the French, German, Dutch, Spanish and Italian editions the language menu links to. `assets/_root/` holds the Inter and JetBrains Mono subsets (SIL Open Font License 1.1), the demo scripts, three sample CSV files and a sample `security.txt`. Photographs are served from cloudcdn.pro.
+The home page and the section fronts are composed in their Markdown bodies from the stylesheet's components, so a site rewrites them without touching a layout:
+
+| Component | Markup |
+| --- | --- |
+| Hero with product visual | `section.hero > .split > .hero-copy` + `figure.tracker` (`.tracker-steps > .tracker-step`) |
+| Figures | `dl.stats > .stat`, with a `.sample-note` while they are samples |
+| Bento | `ul.bento > li.tile` (`.tile-wide`, `.tile-feature`; `.bento-4` for four across) |
+| Message flow | `ol.flow > .flow-node` and `.flow-link` |
+| Timeline | `ol.timeline[data-timeline] > .milestone` (past and next marked by date) |
+| Code | `figure.code-window` with optional `[data-tabs]` request and response tabs and a copy button |
+| Reach | `ul.reach > li.region` with currency chips and a cut-off list |
+| Cards, routes, steps, FAQ | `ul.cards > .card`, `.audience`, `ol.steps`, `.faq details` |
+| Deep band | `section.band`, the same navy in both schemes, with `.closing` for the final call |
+
+Icons are beonux web glyphs, inlined without their `<title>` and hidden from assistive technology.
 
 ## Front matter a site sets to brand it
 
@@ -31,32 +62,33 @@ Every page:
 
 | Key | Used for |
 | --- | --- |
-| `brand_name` | Logo text, nav labels, feed titles, JSON-LD `WebSite` name |
-| `brand_url` | JSON-LD `WebSite` `@id` and `url` (with a trailing slash) |
+| `brand_name` | Logo text and accessible names, feed titles, JSON-LD `WebSite` name |
+| `brand_url` | JSON-LD `WebSite` `@id` and `url`, and the breadcrumb's first item |
 | `og_image`, `og_image_width`, `og_image_height` | Social card; the meta tags are omitted when `og_image` is unset |
-| `brand_icon` | Favicon and touch icon; omitted when unset |
+| `brand_icon` | Favicon and touch icon; the theme mark is used when unset |
 | `form_origin` | Added to the CSP `form-action` |
-| `csp_script_origins`, `csp_frame_origins`, `csp_connect_origins` | Optional extra CSP origins for `script-src`, `frame-src` and `connect-src` |
+| `csp_script_origins`, `csp_frame_origins`, `csp_connect_origins` | Optional extra CSP origins |
 | `storage_prefix` | Prefix of the saved-pages key in local storage (`<prefix>:bookmarks`) |
 | `analytics_script`, `analytics_token`, `events_script` | Optional analytics scripts; nothing loads when unset |
-| `mcp_name`, `mcp_url`, `lsp_name`, `lsp_url`, `mt101_url`, `xlsx_url` | Product names and links in the Developers panel and the footer |
 | `repo_url`, `repo_label` | Optional source-code link in the footer |
 | `footer_note` (HTML), `footer_independence`, `footer_origin` | Optional footer lines |
-| `slug_made_with`, `label_made_with` | Path (after the site root) and text of the footer credit link; they default to `made-with-static-site-generator/` and "Made with Static Site Generator" |
+| `slug_made_with`, `label_made_with` | Path and text of the footer credit link; they default to `made-with-static-site-generator/` and "Made with Static Site Generator" |
 
-Home page (`layout: index`): `ribbon_html`, `ribbon_expires`, `hero_picture`, `tile_picture_1` to `tile_picture_3`, `feature_picture`, `briefing_picture` (each a whole `<picture>` element), `install_command`, `cli_name`, `package_name`, `module_name`, `mt101_package`, `xlsx_package`, `specimen_bic`, `proof_strip`, `proof_grid`, `sdk_tile`, `spec_strip` (HTML).
+Section fronts and reading pages: `eyebrow`, `subtitle`, and optionally `headline` (the h1, else `title`), `crumb` (the breadcrumb label, else `title`), `parent_url` and `parent_label` (a middle breadcrumb), `hero_cta_url`, `hero_cta_label`, `hero_cta2_url`, `hero_cta2_label` (hub only).
 
-Demo (`layout: try`): `network_note`, `sample_prefix`, `package_name`, and optionally `source_url`.
+Home page (`layout: index`): `ribbon_html`, `ribbon_expires`.
 
-Comparison (`layout: comparison`): `hero_label`, `hero_heading` (HTML), `hero_lead`, `summary_items` (HTML `<li>` elements), `summary_source` (HTML); the sections go in the page body.
+Sandbox (`layout: try`): `network_note`, `sample_prefix`, `package_name`, and optionally `source_url` `corpus_manifest` (the path of an example-corpus manifest such as `corpus/try-samples.json`, whose scenarios join the sample menu) and `service_worker` (the path of an offline worker the site ships, such as `sw.js`; none is registered when unset).
 
-Evidence (`layout: for-banks`): `headline`, `fetch_command`, `provenance_command`, `releases_url`, `attestations_url`, `scorecard_url`, `scorecard_note`.
+Contact (`layout: contact`): `form_action`, `form_subject`, `form_note` (HTML), `security_url`, and optionally `recaptcha_sitekey` and `form_script`.
 
-Contact (`layout: contact`): `form_action`, `form_subject`, `form_note` (HTML), `security_url`, and optionally `recaptcha_sitekey` and `form_script` for a spam check.
+## Sample content
+
+Payments is a sample brand. Every figure, corridor, cut-off and payment on the demo is marked "Sample" where it appears; the ISO 20022 message names, the status codes and the regulatory dates are real. `content/` also holds short sample pages for the French, German, Dutch, Spanish and Italian editions the language menu links to. `assets/_root/` holds the Inter and JetBrains Mono subsets (SIL Open Font License 1.1), the sandbox scripts, three sample CSV files and a sample `security.txt`.
 
 ## Known limits
 
-- **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/payments/` (`scripts/rebase_links.py`).
-- **The demo does not run here.** `/try/` loads a Python runtime and a library bundle that a site ships beside its pages; the theme does not carry them, so the page and its layout render without the validator.
+- **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/payments/` (`scripts/rebase_links.py`); the sandbox scripts resolve their own URLs from the script's address.
+- **The sandbox's verdicts need a runtime.** `/try/` reads and parses a file on the device, then loads a Python runtime and the validation library that a site ships beside its pages under `/pyodide/`. The theme does not carry them, so on the demo the page says plainly that no verdict can be given there.
 - **Contents rail by script.** `payments-prism.js` builds the heading anchors and the Contents rail when the page loads, because ssg has no table-of-contents step a layout can call.
-- **Mode control.** The footer's three-state control draws SVG glyphs in the theme's colours rather than the gallery's emoji.
+- **Flags.** The regional cards use the beonux map-marker glyph; beonux flags can replace it once they are published on CloudCDN.
