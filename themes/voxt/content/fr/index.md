@@ -1,20 +1,41 @@
 ---
+layout: "index"
+title: "IDE : thème pour sites d’éditeurs de code IA"
+description: "Un site d’éditeur de code IA d’exemple : planifier, écrire, relire, tester et livrer dans une seule fenêtre, avec modèles locaux, tarifs et téléchargements."
+keywords: "thème site ide, éditeur de code ia, page produit application développeur"
+date: "2026-12-12"
+news_publication_date: "2026-12-12"
+translation_key: "home"
+pill_tag: "Nouveau"
+pill_text: "Voxt 2.4 : des agents en parallèle dans des worktrees"
+headline: "L’éditeur qui montre son travail."
+lead: "Voxt est un éditeur de code IA qui planifie une modification, édite vos fichiers et lance vos tests, puis attend que vous validiez chaque ligne."
+cta_download_mac: "Télécharger pour Mac"
+hero_note: "Aussi pour Windows et Linux. Gratuit pour un usage personnel."
+ed_explorer: "Explorateur"
+ed_accept: "Accepter"
+ed_reject: "Refuser"
+ed_agent: "Agent"
+ed_model: "Modèle local"
+ed_prompt: "Calcule la TVA par ligne, pas par commande, et garde les tests au vert."
+ed_step_1: "Lu checkout.ts et tax.ts"
+ed_step_2: "Arrondi déplacé dans lineTotal()"
+ed_step_3: "npm test lancé : 14 réussis"
+ed_reply: "Deux fichiers modifiés. Le total de la commande correspond désormais à la facture au centime près. Voir le diff ?"
+ed_input: "Demandez une modification à Voxt…"
+ed_tests: "✓ 14 tests réussis"
+ed_caption: "L’éditeur Voxt : une arborescence de fichiers, checkout.ts avec un diff en ligne qui déplace l’arrondi de la TVA dans une fonction lineTotal, et un volet d’agent qui liste les étapes suivies et une série de tests réussie."
 form_origin: "https://example.com"
-layout: index
-title: "Voxt | Environnements de dev IA jetables pour SSG"
-description: "Environnements de développement IA portables et jetables : IDE TMUX à quatre volets, agents MCP et worktrees Git appariés."
-eyebrow: "Outils de développement et IA"
 author: "SSG Theme Suite"
-name: Voxt
-headline: "Des environnements de développement IA portables et jetables"
-lead: "Des conteneurs de développement avec un IDE TMUX à quatre volets, des agents Model Context Protocol (MCP) en stdio, des worktrees Git appariés et des dotfiles intégrés dès la construction de l’image."
+name: "Voxt"
 language: "fr-FR"
-logo_alt: "Logo de l'environnement de conteneurs Voxt"
-light_trace_alt: "Traînées lumineuses circulaires bleues et magenta tracées sur un fond noir"
+app_version: "2.4.0"
+app_category: "Éditeur de code IA"
+app_summary: "Voxt est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
+price_currency: "EUR"
+logo_alt: "Logo de Voxt"
 lang_code: "FR"
 lang_change: "Changer de langue"
-date: 2026-08-29
-news_publication_date: 2026-08-29
 label_theme: "Changer le thème de couleur"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -22,204 +43,266 @@ label_theme_dark: "Sombre"
 locale_path: "/voxt/fr/"
 base_path: "/voxt/"
 en_current: ""
-fr_current: ' aria-current="true"'
+fr_current: " aria-current=\"true\""
+slug_docs: "documentation"
+slug_changelog: "notes-de-version"
 label_home: "Accueil Voxt"
 label_menu: "Menu"
 label_menu_toggle: "Ouvrir ou fermer le menu de navigation"
 label_nav: "Navigation principale"
 label_langs: "Langue"
-label_github: "Voir Voxt sur GitHub"
-label_suite: "Suite Hyperbox"
-label_docs: "Documentation"
-label_security_model: "Modèle de sécurité"
-label_security_policy: "Politique de sécurité"
-label_contributing: "Contribuer"
-label_made_with: "Réalisé avec SSG"
-nav_overview: "Aperçu"
-nav_features: "Fonctionnalités"
-nav_ai_ide: "IDE IA"
-nav_suite: "Suite"
-nav_security: "Sécurité"
-nav_faq: "FAQ"
-cta_primary: "Commencer"
-translation_key: "home"
 label_skip: "Aller au contenu principal"
-footer_desc: "Des environnements de développement IA portables et jetables, issus de la suite Hyperbox."
-footer_copy: "Double licence Apache 2.0 et MIT."
-pill_tag: "Nouveau"
-pill_text: "Version 0.0.4 · IDE TMUX · agent MCP · worktrees"
-cta_quickstart: "Démarrage rapide"
-cta_github: "Suivre sur GitHub"
-label_ide_preview: "Aperçu de l’IDE TMUX à quatre volets"
-label_editor: "Éditeur de code Neovim"
-label_terminal: "Terminal intégré"
-label_agent: "Volet de l’agent IA"
+label_breadcrumb: "Fil d’Ariane"
+nav_product: "Produit"
+nav_docs: "Documentation"
+nav_pricing: "Tarifs"
+nav_changelog: "Nouveautés"
+cta_download: "Télécharger"
+cta_docs: "Lire la documentation"
+label_col_product: "Produit"
+label_col_resources: "Ressources"
+label_col_legal: "Mentions légales"
+link_models: "Choisir un modèle"
+link_shortcuts: "Raccourcis clavier"
+link_faq: "Questions et réponses"
+link_privacy: "Confidentialité"
+link_security: "Données et sécurité"
+link_licence: "Licence du thème (MIT)"
+footer_desc: "Un éditeur de code IA pour macOS, Windows et Linux qui planifie, modifie et teste avec vous."
+footer_note: "Voxt est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
+label_built_with: "Construit avec"
+label_and: "et"
 ---
 
-<section id="overview" class="section">
-  <div class="container text-center">
-    <h2 class="section-title">Conçu pour les agents IA autonomes et les développeurs</h2>
-    <p class="section-desc">Un environnement de conteneurs unifié qui supprime les frictions de contexte entre les développeurs et les agents de code IA en terminal.</p>
-    <div class="grid-2x2" id="features">
-      <div class="card">
-        <h3>IDE TMUX à quatre volets (Prefix + i)</h3>
-        <p>Une grille de multiplexeur de terminal préconfigurée, façon VS Code : explorateur de projet, Neovim avec LSP, interface bash et volet dédié à l’agent IA.</p>
+<section id="product" class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>De la première idée à la pull request.</h2>
+      <p>Cinq tâches, une seule fenêtre, dans l’ordre où vous travaillez déjà.</p>
+    </div>
+    <div class="bento">
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
+        <span class="job">Planifier</span>
+        <h3>Validez le plan avant toute modification.</h3>
+        <p>Décrivez la modification en une phrase. Voxt lit le code nécessaire et répond par des étapes numérotées que vous pouvez corriger.</p>
+<pre class="well"><code>1  Lire src/checkout.ts et src/tax.ts
+2  Déplacer l’arrondi dans lineTotal()
+3  Mettre à jour tests/checkout.test.ts
+<span class="d">Valider le plan  ⌘↵</span></code></pre>
       </div>
-      <div class="card">
-        <h3>Worktrees parallèles pour les tâches IA (muxtree)</h3>
-        <p>Automatisez des worktrees Git isolés, appariés à des sessions TMUX distinctes, pour mener de front les branches des agents et celles des développeurs.</p>
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/></svg></span>
+        <span class="job">Écrire</span>
+        <h3>Des suggestions qui connaissent tout le projet.</h3>
+        <p>Les complétions s’appuient sur vos types, vos tests et vos dernières modifications, pas seulement sur le fichier ouvert. Tab accepte, Échap ignore.</p>
+<pre class="well"><code><span class="k">export function</span> <span class="f">lineTotal</span>(l: <span class="t">Line</span>) {
+  <span class="k">return</span> <span class="d">round(l.price * l.qty * (1 + TAX_RATE));</span>
+}</code></pre>
       </div>
-      <div class="card">
-        <h3>Model Context Protocol (MCP)</h3>
-        <p>Un serveur stdio JSON-RPC 2.0 natif qui permet à Claude Code, Cursor et Aider d’exécuter directement requêtes et diagnostics dans le bac à sable.</p>
+      <div class="tile tile-sm">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 3v12M18 9v12M6 15a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM18 3a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM6 6h6a3 3 0 0 1 3 3"/></svg></span>
+        <span class="job">Relire</span>
+        <h3>Chaque modification est un diff à valider.</h3>
+        <p>Les changements arrivent par blocs que vous acceptez ou refusez. Rien n’est enregistré sans votre accord.</p>
+<pre class="well"><code>src/checkout.ts  <span class="add">+6</span> <span class="del">−2</span>
+src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code></pre>
       </div>
-      <div class="card">
-        <h3>Compacteur de contexte haute vitesse (ai-pack)</h3>
-        <p>Transformez un dépôt entier en contexte de prompt XML ou Markdown économe en jetons, sans aucune dépendance externe.</p>
+      <div class="tile tile-sm">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span>
+        <span class="job">Tester</span>
+        <h3>Les tests passent avant que vous voyiez le résultat.</h3>
+        <p>L’agent lance votre commande de test et corrige ce qui échoue, dans la limite que vous fixez.</p>
+<pre class="well"><code>$ npm test
+<span class="ok">✓ 14 réussis</span> <span class="d">(1,9 s)</span></code></pre>
+      </div>
+      <div class="tile tile-sm">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></span>
+        <span class="job">Livrer</span>
+        <h3>Commitez et ouvrez la pull request.</h3>
+        <p>Voxt rédige le message de commit à partir du diff et ouvre la pull request avec les résultats des tests.</p>
+<pre class="well"><code>$ git commit -m "TVA arrondie par ligne"
+<span class="ok">→ Pull request ouverte</span></code></pre>
       </div>
     </div>
   </div>
 </section>
 
-<section id="quickstart" class="section">
-  <div class="container narrow">
-    <h2 class="section-title text-center">Démarrage en 30 secondes</h2>
-    <p class="section-desc text-center">Un environnement de développement jetable, exécutable partout où Docker ou Podman fonctionne.</p>
-    <pre><code>&#35; 1. Cloner le dépôt
-git clone https://github.com/sebastienrousseau/voxt.git
-cd voxt
-
-&#35; 2. Construire et lancer l’IDE TMUX à quatre volets
-make up
-
-&#35; 3. WebTTY mobile (port 7681) et itinérance Mosh
-make web
-make mosh</code></pre>
-  </div>
-</section>
-
-<section id="suite" class="section">
-  <div class="container">
-    <h2 class="section-title text-center">Une suite multilangage unifiée</h2>
-    <p class="section-desc text-center">Chaque conteneur partage le même socle de sécurité, les mêmes raccourcis TMUX et les mêmes interfaces MCP.</p>
-    <div class="table-responsive">
-      <table>
-        <thead>
-          <tr>
-            <th scope="col">Conteneur</th>
-            <th scope="col">Pile de langage</th>
-            <th scope="col">Outillage intégré</th>
-            <th scope="col">Version</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/langdev/" class="suite-link"><strong>langdev</strong></a></td>
-            <td>Socle commun</td>
-            <td>TMUX IDE, MCP server, ai-pack, WebTTY, OSC 52</td>
-            <td>v0.0.4</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/tsdev/" class="suite-link"><strong>tsdev</strong></a></td>
-            <td>TypeScript 5.8+</td>
-            <td>pnpm, vtsls, Biome, Vitest, TMUX IDE</td>
-            <td>v0.0.1</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/jsdev/" class="suite-link"><strong>jsdev</strong></a></td>
-            <td>Node.js 22 LTS</td>
-            <td>Biome, ESLint, Prettier, testeur Node natif</td>
-            <td>v0.0.1</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/pythondev/" class="suite-link"><strong>pythondev</strong></a></td>
-            <td>Python 3.12+</td>
-            <td>uv, ruff, mypy, pytest, debugpy, Pyright</td>
-            <td>v0.0.4</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/rustdev/" class="suite-link"><strong>rustdev</strong></a></td>
-            <td>Rust 1.85+</td>
-            <td>rustup, rust-analyzer, clippy, cargo-audit, sccache</td>
-            <td>v0.0.4</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/godev/" class="suite-link"><strong>godev</strong></a></td>
-            <td>Go 1.24+</td>
-            <td>gopls, golangci-lint, delve, chaîne Go</td>
-            <td>v0.0.4</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/javadev/" class="suite-link"><strong>javadev</strong></a></td>
-            <td>Java 21+</td>
-            <td>OpenJDK 21, Maven, Gradle, JDTLS</td>
-            <td>v0.0.4</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/kotlindev/" class="suite-link"><strong>kotlindev</strong></a></td>
-            <td>Kotlin 2.1+</td>
-            <td>kotlinc, OpenJDK 21, Gradle, Maven, KLS</td>
-            <td>v0.0.4</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/swiftdev/" class="suite-link"><strong>swiftdev</strong></a></td>
-            <td>Swift 6.0+</td>
-            <td>Chaîne Swift, SourceKit-LSP, swift-format</td>
-            <td>v0.0.4</td>
-          </tr>
-          <tr>
-            <td><a href="https://github.com/sebastienrousseau/llamadev/" class="suite-link"><strong>llamadev</strong></a></td>
-            <td>Ollama &amp; LLMs locaux</td>
-            <td>Ollama, Python 3.12, LiteLLM, HF CLI</td>
-            <td>v0.0.1</td>
-          </tr>
-        </tbody>
-      </table>
+<section id="privacy" class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Votre code reste sur votre machine.</h2>
+      <p>Choisissez le modèle de chaque tâche. Les modèles locaux ne quittent jamais votre ordinateur ; les modèles hébergés ne voient que ce que vous envoyez.</p>
     </div>
-  </div>
-</section>
-
-<section id="security" class="section">
-  <div class="container text-center">
-    <h2 class="section-title">Sécurité durcie, confiance zéro</h2>
-    <p class="section-desc">Des garanties de sécurité strictes, vérifiées en intégration continue et à l’exécution du conteneur.</p>
-    <div class="grid-2x2">
-      <div class="card">
-        <h3>Utilisateur non privilégié</h3>
-        <p>S’exécute avec un utilisateur non privilégié (UID/GID 1000). Abandonne toutes les capacités Linux (<code>cap_drop: [ALL]</code>) avec <code>no-new-privileges:true</code>.</p>
+    <div class="bento bento-3">
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/></svg></span>
+        <h3>Des modèles locaux, hors ligne.</h3>
+        <p>Faites tourner des modèles à poids ouverts avec Ollama ou tout serveur compatible OpenAI sur votre propre matériel, réseau coupé.</p>
       </div>
-      <div class="card">
-        <h3>Système de fichiers racine en lecture seule</h3>
-        <p>Une racine immuable empêche toute modification du conteneur ou logiciel malveillant persistant. L’état modifiable est limité à des montages tmpfs explicites.</p>
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/></svg></span>
+        <h3>Vos clés, votre facture.</h3>
+        <p>Utilisez la clé d’API du fournisseur que vous payez déjà. Les requêtes vont de votre machine à la sienne, sans passer par Voxt.</p>
       </div>
-      <div class="card">
-        <h3>Intégrité de la chaîne d’approvisionnement</h3>
-        <p>Images de base épinglées à des empreintes SHA256. Aucun script curl-to-sh non épinglé. Génération automatique d’une nomenclature CycloneDX.</p>
-      </div>
-      <div class="card">
-        <h3>Intégration continue hermétique et analyse statique</h3>
-        <p>Tests unitaires avec Bats, analyse ShellCheck, audit OCI Hadolint et détection de vulnérabilités Trivy.</p>
+      <div class="tile">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>
+        <h3>Rien de conservé, rien d’entraîné.</h3>
+        <p>Voxt ne stocke aucun code sur ses serveurs et n’entraîne aucun modèle avec. Les rapports d’usage restent désactivés tant que vous ne les activez pas.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="faq" class="section">
-  <div class="container narrow">
-    <h2 class="section-title text-center">Questions fréquentes</h2>
-    <div class="faq-stack">
-      <div class="card">
-        <h3>En combien de temps un conteneur démarre-t-il ?</h3>
-        <p>Rapidement : les dotfiles et les greffons sont intégrés à l’image dès sa construction, si bien qu’un lancement ne télécharge rien sur le réseau.</p>
+<section id="integrations" class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Compatible avec vos outils actuels.</h2>
+      <p>Les standards ouverts d’abord, pour que votre configuration vous suive.</p>
+    </div>
+    <ul class="chips">
+      <li><strong>Git</strong>Branches, worktrees, blame et indexation, intégrés.</li>
+      <li><strong>Serveurs de langage</strong>Tout serveur LSP pour les définitions, les renommages et les diagnostics.</li>
+      <li><strong>Model Context Protocol</strong>Donnez à l’agent vos propres outils : bases de données, tickets, documentation.</li>
+      <li><strong>Dev Containers</strong>Ouvrez un projet devcontainer.json et travaillez à l’intérieur.</li>
+      <li><strong>À distance via SSH</strong>Modifiez et exécutez du code sur un serveur comme en local.</li>
+      <li><strong>Vos raccourcis</strong>Raccourcis Vim, Emacs ou VS Code, avec import des réglages.</li>
+    </ul>
+  </div>
+</section>
+
+<section id="pricing" class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Gratuit pour commencer. Pro quand il vous en faut plus.</h2>
+      <p>Chaque formule comprend l’éditeur, les modèles locaux et Git. Vous payez les modèles hébergés et les outils d’équipe.</p>
+    </div>
+    <div class="bento bento-3">
+      <div class="tile plan">
+        <h3>Gratuit</h3>
+        <p class="price">0 € <small>par mois</small></p>
+        <p>Pour les projets personnels.</p>
+        <ul><li>Usage illimité avec des modèles locaux</li><li>Planifier, écrire, relire et tester</li><li>Forum de la communauté</li></ul>
+        <a class="btn btn-secondary" href="#download">Télécharger gratuitement</a>
       </div>
-      <div class="card">
-        <h3>Puis-je personnaliser les dotfiles ?</h3>
-        <p>Oui. Passez les arguments de construction <code>DOTFILES_REPO</code> et <code>DOTFILES_REF</code> pour injecter directement votre propre dépôt chezmoi.</p>
+      <div class="tile plan is-featured">
+        <h3>Pro</h3>
+        <p class="price">19 € <small>par mois</small></p>
+        <p>Pour les développeurs professionnels.</p>
+        <ul><li>Modèles hébergés, 500 exécutions d’agent par mois</li><li>Agents en parallèle dans des worktrees</li><li>Assistance par e-mail</li></ul>
+        <a class="btn btn-primary" href="#download">Essayer 14 jours</a>
       </div>
-      <div class="card">
-        <h3>Comment fonctionne WebTTY sur mobile et tablette ?</h3>
-        <p><code>make web</code> lance une session ttyd authentifiée, avec synchronisation du presse-papiers OSC 52, accessible depuis Safari ou Chrome.</p>
+      <div class="tile plan">
+        <h3>Équipe</h3>
+        <p class="price">38 € <small>par utilisateur et par mois</small></p>
+        <p>Pour les équipes qui partagent un code.</p>
+        <ul><li>Règles et prompts partagés</li><li>Authentification unique et journal d’audit</li><li>Une seule facture pour l’équipe</li></ul>
+        <a class="btn btn-secondary" href="mailto:sales@example.com">Contacter l’équipe commerciale</a>
       </div>
+    </div>
+    <p class="fine">Tarifs d’exemple pour un produit fictif.</p>
+  </div>
+</section>
+
+<section id="download" class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Téléchargez Voxt 2.4.</h2>
+      <p>Des versions signées pour chaque système. Aucun compte requis.</p>
+    </div>
+    <div class="bento bento-3">
+      <div class="tile platform">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
+        <h3>macOS</h3>
+        <dl><dt>Puce</dt><dd>Apple silicon ou Intel</dd><dt>Requiert</dt><dd>macOS 13 Ventura ou ultérieur</dd><dt>Paquet</dt><dd>.dmg universel</dd></dl>
+        <a class="btn btn-primary" href="https://example.com/voxt/download/macos">Télécharger pour Mac</a>
+      </div>
+      <div class="tile platform">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5l8-1v8H3zM13 3.8 21 3v9h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-1z"/></svg></span>
+        <h3>Windows</h3>
+        <dl><dt>Puce</dt><dd>x64 ou Arm64</dd><dt>Requiert</dt><dd>Windows 10 (22H2) ou 11</dd><dt>Paquet</dt><dd>programme d’installation .exe</dd></dl>
+        <a class="btn btn-primary" href="https://example.com/voxt/download/windows">Télécharger pour Windows</a>
+      </div>
+      <div class="tile platform">
+        <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></svg></span>
+        <h3>Linux</h3>
+        <dl><dt>Puce</dt><dd>x86-64 ou Arm64</dd><dt>Requiert</dt><dd>glibc 2.31 ou ultérieure</dd><dt>Paquet</dt><dd>.deb, .rpm, AppImage</dd></dl>
+        <a class="btn btn-primary" href="https://example.com/voxt/download/linux">Télécharger pour Linux</a>
+      </div>
+    </div>
+    <div class="cmds" data-copy-label="Copier" data-copied-label="Copié">
+      <h3>Ou installez depuis un terminal</h3>
+      <div class="cmd" data-cmd="macOS et Linux">
+        <p>macOS et Linux</p>
+<pre class="well"><code>curl -fsSL https://example.com/voxt/install.sh | sh</code></pre>
+      </div>
+      <div class="cmd" data-cmd="Windows PowerShell">
+        <p>Windows PowerShell</p>
+<pre class="well"><code>irm https://example.com/voxt/install.ps1 | iex</code></pre>
+      </div>
+      <p class="fine">Chaque système requiert 8 Go de mémoire, ou 16 Go pour les modèles locaux.</p>
+    </div>
+  </div>
+</section>
+
+<section id="release" class="band">
+  <div class="wrap">
+    <div class="release">
+      <div>
+        <p class="eyebrow">Dernière version</p>
+        <p class="release-version">Voxt 2.4</p>
+        <p><time datetime="2026-12-12">12 décembre 2026</time></p>
+      </div>
+      <div>
+        <h2>Les nouveautés de la 2.4</h2>
+        <ul><li>Jusqu’à quatre agents à la fois, chacun dans son propre worktree Git.</li><li>Les plans indiquent les fichiers touchés par chaque étape avant votre validation.</li><li>La sortie des tests s’affiche dans le volet de l’agent au fil de l’exécution.</li></ul>
+        <a class="inline-link" href="notes-de-version/">Lire les notes de version 2.4</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="band">
+  <div class="wrap">
+    <div class="band-head">
+      <h2>Questions et réponses</h2>
+    </div>
+    <div class="faq">
+    <details>
+      <summary>Voxt est-il gratuit ?</summary>
+      <p>L’éditeur, les modèles locaux et les fonctions Git sont gratuits pour un usage personnel, sans limite de durée. Pro ajoute les modèles hébergés et les agents en parallèle ; Équipe ajoute les règles partagées, l’authentification unique et un journal d’audit.</p>
+    </details>
+    <details>
+      <summary>Peut-on essayer Pro ?</summary>
+      <p>Oui. Pro est gratuit pendant 14 jours, sans carte bancaire. À la fin de l’essai, Voxt repasse à la formule Gratuit sauf si vous vous abonnez.</p>
+    </details>
+    <details>
+      <summary>Mon code quitte-t-il ma machine ?</summary>
+      <p>Pas avec un modèle local. Avec un modèle hébergé, Voxt n’envoie que les fichiers et les lignes dont l’agent a besoin pour l’étape en cours, directement au fournisseur choisi.</p>
+    </details>
+    <details>
+      <summary>Quels modèles puis-je utiliser ?</summary>
+      <p>Tout modèle servi par Ollama ou par un point d’accès compatible OpenAI, ainsi que les modèles hébergés inclus dans Pro. Vous pouvez choisir un modèle différent pour planifier, écrire et relire.</p>
+    </details>
+    <details>
+      <summary>Puis-je reprendre mes réglages VS Code ?</summary>
+      <p>Oui. Au premier lancement, Voxt propose d’importer vos raccourcis, votre thème de couleurs et vos réglages depuis VS Code. Les extensions ne sont pas importées.</p>
+    </details>
+    <details>
+      <summary>De quoi ai-je besoin pour l’utiliser ?</summary>
+      <p>macOS 13 ou ultérieur, Windows 10 (22H2) ou ultérieur, ou Linux avec glibc 2.31 ou ultérieure, et 8 Go de mémoire. Les modèles locaux demandent 16 Go.</p>
+    </details>
+    </div>
+  </div>
+</section>
+
+<section class="band closing">
+  <div class="wrap-read">
+    <h2>Votre prochaine modification commence ici.</h2>
+    <p>Téléchargez Voxt et confiez-lui la première tâche de votre liste.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary btn-lg" href="#download">Télécharger pour Mac</a>
+      <a class="btn btn-secondary btn-lg" href="documentation/">Lire la documentation</a>
     </div>
   </div>
 </section>

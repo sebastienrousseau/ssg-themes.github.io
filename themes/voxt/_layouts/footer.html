@@ -1,35 +1,34 @@
 <footer class="site-footer">
-  <div class="container footer-inner">
-    <div class="footer-left">
-      <div class="footer-brand">
-        <span class="brand-text">{{site_name}}</span>
-        <span class="version-tag">v0.0.4</span>
-      </div>
+  <div class="wrap footer-inner">
+    <div class="footer-about">
+      <p class="footer-brand"><span class="brand-text">{{name}}</span> <span class="version-tag">{{app_version}}</span></p>
       <p class="footer-desc">{{footer_desc}}</p>
-      <p class="footer-copy">{{footer_copy}}</p>
-      <p class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+      <p class="footer-note">{{footer_note}}</p>
     </div>
     <div class="footer-links">
       <div class="footer-col">
-        <h2>{{label_suite}}</h2>
-        <a href="https://langdev.hyperbox.run/">langdev</a>
-        <a href="https://tsdev.hyperbox.run/">tsdev</a>
-        <a href="https://jsdev.hyperbox.run/">jsdev</a>
-        <a href="https://pythondev.hyperbox.run/">pythondev</a>
-        <a href="https://rustdev.hyperbox.run/">rustdev</a>
-        <a href="https://godev.hyperbox.run/">godev</a>
-        <a href="https://javadev.hyperbox.run/">javadev</a>
-        <a href="https://kotlindev.hyperbox.run/">kotlindev</a>
-        <a href="https://swiftdev.hyperbox.run/">swiftdev</a>
-        <a href="https://llamadev.hyperbox.run/">llamadev</a>
+        <h2>{{label_col_product}}</h2>
+        <a href="{{locale_path}}#product">{{nav_product}}</a>
+        <a href="{{locale_path}}#pricing">{{nav_pricing}}</a>
+        <a href="{{locale_path}}#download">{{cta_download}}</a>
+        <a href="{{locale_path}}{{slug_changelog}}/">{{nav_changelog}}</a>
       </div>
       <div class="footer-col">
-        <h2>{{label_docs}}</h2>
-        <a href="https://github.com/sebastienrousseau/{{site_name}}#security-model">{{label_security_model}}</a>
-        <a href="https://github.com/sebastienrousseau/{{site_name}}#2026-developer--ai-capabilities">{{nav_ai_ide}}</a>
-        <a href="https://github.com/sebastienrousseau/{{site_name}}/blob/main/CONTRIBUTING.md">{{label_contributing}}</a>
-        <a href="https://github.com/sebastienrousseau/{{site_name}}/blob/main/SECURITY.md">{{label_security_policy}}</a>
+        <h2>{{label_col_resources}}</h2>
+        <a href="{{locale_path}}{{slug_docs}}/">{{nav_docs}}</a>
+        <a href="{{locale_path}}{{slug_docs}}/#models">{{link_models}}</a>
+        <a href="{{locale_path}}{{slug_docs}}/#shortcuts">{{link_shortcuts}}</a>
+        <a href="{{locale_path}}#faq">{{link_faq}}</a>
+      </div>
+      <div class="footer-col">
+        <h2>{{label_col_legal}}</h2>
+        <a href="{{locale_path}}#privacy">{{link_privacy}}</a>
+        <a href="{{locale_path}}{{slug_docs}}/#security">{{link_security}}</a>
+        <a href="https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE">{{link_licence}}</a>
       </div>
     </div>
+  </div>
+  <div class="wrap footer-base">
+    <p class="footer-credit">{{label_built_with}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> {{label_and}} <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
   </div>
 </footer>

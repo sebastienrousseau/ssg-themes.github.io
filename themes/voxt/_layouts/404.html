@@ -1,11 +1,14 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="section text-center">
-  <div class="container narrow stack">
+<section class="band text-center">
+  <div class="wrap-read nf">
     <p class="eyebrow">{{eyebrow}}</p>
-    <h1>{{headline}}</h1>
-    <p>{{lead}}</p>
-    <p><a class="btn btn-primary" href="{{site_path}}">{{nf_cta}}</a></p>
+    <h1 class="page-title">{{headline}}</h1>
+    <p class="page-lead">{{lead}}</p>
+    <div class="cta-row">
+      <a class="btn btn-primary btn-lg" href="{{locale_path}}">{{nf_cta}}</a>
+      <a class="btn btn-secondary btn-lg" href="{{locale_path}}{{slug_docs}}/">{{cta_docs}}</a>
+    </div>
   </div>
 </section>
 {{/block}}
