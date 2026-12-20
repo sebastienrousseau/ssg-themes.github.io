@@ -268,7 +268,6 @@ button { font: inherit; }
 .brand { display: inline-flex; align-items: center; gap: 0.6rem; min-height: 2.75rem; color: var(--ink); font-family: var(--font-serif); font-size: 1.1875rem; font-weight: 600; letter-spacing: 0; text-decoration: none; }
 .brand:hover { color: var(--ink); }
 /* Logo hook: the mark becomes the beonux glyph when the theme logo lands. */
-.brand-mark { display: grid; place-items: center; width: 1.75rem; height: 1.75rem; background: var(--accent); color: var(--accent-ink); font-size: 0.9375rem; line-height: 1; }
 .site-nav { display: flex; align-items: center; gap: 0.15rem; margin-inline-start: auto; }
 .site-nav a, .nav-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding-inline: 0.7rem; border: 0; background: transparent; color: var(--ink-soft); font-size: var(--fs-small); font-weight: 500; text-decoration: none; cursor: pointer; }
 .site-nav a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 0.35em; }
@@ -472,7 +471,7 @@ button { font: inherit; }
 }
 
 @media (forced-colors: active) {
-  .brand-mark, .button, .hv-btn, .hv-tag, .hv-sheet, .hv-company, .hv-steps li, .hv-insight { border: 2px solid CanvasText; }
+  .button, .hv-btn, .hv-tag, .hv-sheet, .hv-company, .hv-steps li, .hv-insight { border: 2px solid CanvasText; }
   .hv-rule { background: CanvasText; }
 }
 
@@ -770,3 +769,8 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 @media (min-width: 40.0625rem) { body::before { background-image: var(--fold-m); } }
 @media (min-width: 75.0625rem) { body::before { background-image: var(--fold-l); } }
 @media (prefers-reduced-transparency: reduce), (forced-colors: active), print { body::before { display: none; } }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 1.75rem; height: 1.75rem; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
