@@ -17,5 +17,7 @@
     "responsive-navigation"
   ],
   "use_case": "Financial planning practice website",
-  "catalogue_description": "Financial advisory theme: system-font editorial typography, disciplined grids, client questions, planning services and an enquiry route."
+  "use_case_fr": "Site d’un cabinet de conseil en gestion de patrimoine",
+  "catalogue_description": "Financial advisory theme: a statement hero beside a menu of client situations, planning services, client questions and a clear route to an enquiry.",
+  "catalogue_description_fr": "Thème de conseil financier : une accroche forte à côté d’un menu de situations clients, des services de planification, les questions des clients et une prise de contact claire."
 }

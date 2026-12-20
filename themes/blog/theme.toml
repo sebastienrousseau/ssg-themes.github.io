@@ -1,7 +1,7 @@
 name = "Blog"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "An editorial blog theme for SSG: a featured story, a latest-story grid, topic and author pages, a contents box, share links, related stories and a newsletter form, with serif long-form typography. Every colour pair is verified at WCAG AAA in CI."
+description = "Editorial blog theme: featured story, topic and author pages, contents box, share links, related stories and a newsletter form. AAA-gated tokens, English and French."
 homepage = "https://themes.static-site-generator.com/blog/"
 demosite = "https://themes.static-site-generator.com/blog/"
 tags = ["blog", "editorial", "magazine", "accessible", "multilingual"]

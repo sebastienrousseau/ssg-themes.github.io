@@ -21,8 +21,20 @@
  *
  * Type is the Skeletonic system stack: SF Pro on Apple devices, each
  * platform's own UI face elsewhere, nothing downloaded. The bold stage
- * look comes from weight (800 to 900), capitals and tight tracking.
+ * look comes from weight (800, the top of the shared 600-800 heading
+ * scale), capitals and tight tracking.
  */
+
+/* Form controls and code do not take the page's type on their own:
+   Chromium sets <button> and <input> in its own face and <code> in bare
+   `monospace`. Zero specificity, so every rule of the theme still wins. */
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: inherit;
+}
+:where(code, kbd, samp, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
 
 :root,
 :root[data-theme="light"] {
@@ -293,7 +305,7 @@ code, kbd, pre { font-family: var(--font-mono); font-size: 0.9375em; }
 
 .display {
   font-size: clamp(var(--step-5), 9vw, var(--step-8));
-  font-weight: 900;
+  font-weight: 800;
   line-height: 0.95;
   letter-spacing: -0.022em;
   text-transform: uppercase;
@@ -385,7 +397,7 @@ main > .stage:first-child {
 .brand-word {
   overflow: hidden;
   font-size: var(--step-0);
-  font-weight: 900;
+  font-weight: 800;
   letter-spacing: 0.06em;
   text-overflow: ellipsis;
   text-transform: uppercase;
@@ -496,7 +508,7 @@ main > .stage:first-child {
   padding-block: var(--space-3xs);
   border-block-end: 1px solid #2d2427;
   font-size: var(--step-3);
-  font-weight: 900;
+  font-weight: 800;
   letter-spacing: -0.011em;
 }
 .bar-links-cta .bar-link { color: var(--stage-accent); }
@@ -644,7 +656,7 @@ main > .stage:first-child {
 .hero-word {
   display: block;
   font-size: clamp(var(--step-6), 25vw, 17.94rem);
-  font-weight: 900;
+  font-weight: 800;
   line-height: 0.82;
   letter-spacing: -0.04em;
   text-transform: uppercase;
@@ -692,7 +704,7 @@ main > .stage:first-child {
 }
 .release-card-text { display: grid; gap: 0.1rem; min-inline-size: 0; }
 .release-card .kicker { color: var(--stage-accent); }
-.release-card-title { font-size: var(--step-2); font-weight: 900; line-height: 1.1; text-transform: uppercase; letter-spacing: -0.011em; }
+.release-card-title { font-size: var(--step-2); font-weight: 800; line-height: 1.1; text-transform: uppercase; letter-spacing: -0.011em; }
 .release-card-meta { font-size: var(--step--1); color: var(--stage-ink-soft); }
 
 @media (min-width: 60em) {
@@ -723,7 +735,7 @@ main > .stage:first-child {
 }
 .section-head h2 {
   font-size: clamp(var(--step-4), 6vw, var(--step-6));
-  font-weight: 900;
+  font-weight: 800;
   line-height: 0.95;
   letter-spacing: -0.022em;
   text-transform: uppercase;
@@ -764,7 +776,7 @@ main > .stage:first-child {
   padding: 0;
   list-style: none;
   font-size: clamp(var(--step-3), 6vw, var(--step-6));
-  font-weight: 900;
+  font-weight: 800;
   line-height: 1;
   letter-spacing: -0.022em;
   text-transform: uppercase;
@@ -793,7 +805,7 @@ main > .stage:first-child {
 .release-body { display: grid; align-content: start; gap: var(--space-s); min-inline-size: 0; }
 .release-title {
   font-size: clamp(var(--step-4), 6vw, var(--step-6));
-  font-weight: 900;
+  font-weight: 800;
   line-height: 0.95;
   letter-spacing: -0.022em;
   text-transform: uppercase;
@@ -906,10 +918,10 @@ main > .stage:first-child {
   transition: background-color 0.2s var(--ease);
 }
 .date-day { display: grid; justify-items: start; line-height: 1; }
-.date-day b { font-size: var(--step-4); font-weight: 900; letter-spacing: -0.022em; }
+.date-day b { font-size: var(--step-4); font-weight: 800; letter-spacing: -0.022em; }
 .date-day span { font-size: var(--step--1); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
 .date-where { display: grid; gap: 0.1rem; min-inline-size: 0; }
-.date-city { font-size: var(--step-2); font-weight: 900; line-height: 1.1; text-transform: uppercase; letter-spacing: -0.011em; }
+.date-city { font-size: var(--step-2); font-weight: 800; line-height: 1.1; text-transform: uppercase; letter-spacing: -0.011em; }
 .date-venue { color: var(--ink-soft); }
 .date-act { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs); }
 .status {
@@ -954,7 +966,7 @@ main > .stage:first-child {
   transition: transform 0.4s var(--ease);
 }
 .disc:hover img { transform: scale(1.02); }
-.disc h3 { font-size: var(--step-1); font-weight: 900; text-transform: uppercase; }
+.disc h3 { font-size: var(--step-1); font-weight: 800; text-transform: uppercase; }
 .disc h3 a { display: flex; align-items: center; min-block-size: 2.75rem; color: var(--ink); text-decoration: none; }
 .disc h3 a::after { content: ""; position: absolute; inset: 0; border-radius: var(--radius-l); }
 .disc p { font-size: var(--step--1); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-soft); }
@@ -976,7 +988,7 @@ main > .stage:first-child {
 .split-main { display: grid; align-content: start; gap: var(--space-s); min-inline-size: 0; }
 .split-main > h2 {
   font-size: clamp(var(--step-4), 6vw, var(--step-6));
-  font-weight: 900;
+  font-weight: 800;
   line-height: 0.95;
   letter-spacing: -0.022em;
   text-transform: uppercase;
@@ -991,7 +1003,7 @@ main > .stage:first-child {
   border-block-start: 1px solid var(--line);
 }
 .facts dt { font-size: var(--step--1); font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-soft); }
-.facts dd { margin: 0; font-size: var(--step-2); font-weight: 900; line-height: 1.1; text-transform: uppercase; letter-spacing: -0.011em; }
+.facts dd { margin: 0; font-size: var(--step-2); font-weight: 800; line-height: 1.1; text-transform: uppercase; letter-spacing: -0.011em; }
 
 @media (min-width: 48em) {
   .split { grid-template-columns: 1fr 1.618fr; align-items: center; }
@@ -1014,7 +1026,7 @@ main > .stage:first-child {
   border-radius: var(--radius-l);
   background: var(--surface);
 }
-.card h3 { font-size: var(--step-2); font-weight: 900; text-transform: uppercase; letter-spacing: -0.011em; }
+.card h3 { font-size: var(--step-2); font-weight: 800; text-transform: uppercase; letter-spacing: -0.011em; }
 .card p { color: var(--ink-soft); }
 .card .cta-row { margin-block-start: var(--space-2xs); }
 
@@ -1040,7 +1052,7 @@ main > .stage:first-child {
 .signup-inner { display: grid; gap: var(--space-s); }
 .signup h2 {
   font-size: clamp(var(--step-4), 7vw, var(--step-8));
-  font-weight: 900;
+  font-weight: 800;
   line-height: 0.9;
   letter-spacing: -0.022em;
   text-transform: uppercase;
@@ -1056,7 +1068,7 @@ main > .stage:first-child {
 /* --------------------------------------------------------------- forms */
 
 .form { display: grid; gap: var(--space-xs); }
-.form-title { font-size: var(--step-2); font-weight: 900; text-transform: uppercase; letter-spacing: -0.011em; }
+.form-title { font-size: var(--step-2); font-weight: 800; text-transform: uppercase; letter-spacing: -0.011em; }
 .field { display: grid; gap: var(--space-3xs); }
 .field label { font-size: var(--step--1); font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
 .field input,
@@ -1084,7 +1096,7 @@ main > .stage:first-child {
 
 .page-body { padding-block: var(--space-l) var(--space-xl); display: grid; gap: var(--space-s); }
 .page-body > :where(p, ul, ol, dl, blockquote, h2, h3, h4, details) { max-inline-size: var(--measure); }
-.page-body > h2 { margin-block-start: var(--space-m); font-size: var(--step-3); font-weight: 900; text-transform: uppercase; letter-spacing: -0.018em; }
+.page-body > h2 { margin-block-start: var(--space-m); font-size: var(--step-3); font-weight: 800; text-transform: uppercase; letter-spacing: -0.018em; }
 .page-body > h3 { margin-block-start: var(--space-xs); }
 .page-body > :first-child { margin-block-start: 0; }
 .page-body > ul,
@@ -1119,7 +1131,7 @@ main > .stage:first-child {
   pointer-events: none;
   user-select: none;
   font-size: clamp(var(--step-6), 25vw, 17.94rem);
-  font-weight: 900;
+  font-weight: 800;
   line-height: 0.82;
   letter-spacing: -0.04em;
   text-transform: uppercase;

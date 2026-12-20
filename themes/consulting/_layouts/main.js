@@ -56,9 +56,6 @@
   var L = hLang === "fr" ? {
     openNav: "Ouvrir la navigation",
     closeNav: "Fermer la navigation"
-  } : hLang === "de" ? {
-    openNav: "Navigation öffnen",
-    closeNav: "Navigation schließen"
   } : {
     openNav: "Open navigation",
     closeNav: "Close navigation"
@@ -94,7 +91,6 @@
     var headings = Array.prototype.slice.call(body.querySelectorAll(".report-nav h2, .programme-map h2, .essay-chapter > h2"));
     if (headings.length < 4) return;
     var tocLabels = hLang === "fr" ? { title: "Dans cet article", jump: "Aller à " }
-      : hLang === "de" ? { title: "In diesem Artikel", jump: "Springen zu " }
       : { title: "In this article", jump: "Jump to " };
     var nav = document.createElement("nav");
     nav.className = "article-toc";
@@ -232,15 +228,6 @@
       retry: " Veuillez réessayer plus tard.",
       network: "Erreur réseau. Veuillez réessayer plus tard.",
       mailFail: "Impossible de composer l’e-mail. Veuillez réessayer le formulaire."
-    } : hLang === "de" ? {
-      sending: "Wird gesendet…",
-      opening: "Ihr E-Mail-Programm wird mit einem vorausgefüllten Entwurf geöffnet…",
-      required: "Bitte füllen Sie die hervorgehobenen Pflichtfelder aus.",
-      invalidEmail: "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
-      failPrefix: "Senden fehlgeschlagen (HTTP ",
-      retry: " Bitte versuchen Sie es später erneut.",
-      network: "Netzwerkfehler. Bitte versuchen Sie es später erneut.",
-      mailFail: "E-Mail kann nicht erstellt werden. Bitte das Formular erneut versuchen."
     } : {
       sending: "Sending…",
       opening: "Opening your email client with a pre-filled draft…",
@@ -439,14 +426,6 @@
       copied: "Lien de l’article copié",
       prompt: "Copier le lien de l’article",
       print: "Télécharger le PDF"
-    } : hLang === "de" ? {
-      group: "Artikel teilen, speichern oder drucken",
-      visible: "Artikel teilen oder drucken",
-      sharePrefix: "Teilen auf ",
-      copy: "Artikellink kopieren",
-      copied: "Artikellink kopiert",
-      prompt: "Artikellink kopieren",
-      print: "PDF herunterladen"
     } : {
       group: "Share, save or print article",
       visible: "Share or print article",

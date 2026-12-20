@@ -108,9 +108,14 @@
   }
 
   :root {
-    --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI",
-      Roboto, Helvetica, Arial, sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
+    /* The Skeletonic system and mono stacks, exactly as every theme sets
+       them (scripts/font_stack.py). The vendored core's --font-system adds
+       BlinkMacSystemFont and drops "Helvetica Neue"; it is overridden here
+       so the gallery renders the same family as the demos it links to. */
+    --font-system: -apple-system, system-ui, "SF Pro Text", "Segoe UI",
+      Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-sans: var(--font-system);
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
       monospace;
 
     --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.9rem);

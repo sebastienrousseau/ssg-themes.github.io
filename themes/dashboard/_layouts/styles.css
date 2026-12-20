@@ -188,6 +188,17 @@
 }
 
 @layer theme.base {
+  /* Form controls and code do not take the page's type on their own:
+     Chromium sets <button> and <input> in its own face and <code> in bare
+     `monospace`. Zero specificity, so every rule of the theme still wins. */
+  :where(button, input, select, textarea) {
+    font: inherit;
+    letter-spacing: inherit;
+  }
+  :where(code, kbd, samp, pre) {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar-h) + 1rem); overflow-x: clip; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }

@@ -15,5 +15,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Developer platform evidence site",
-  "catalogue_description": "Company and product-family theme: product cards and a family table on the home page, a long product page with a scored readout, and docs."
+  "use_case_fr": "Site d’une plateforme pour développeurs",
+  "catalogue_description": "Company and product-family theme: product cards and a family table on the home page, a long product page with a scored readout, and docs.",
+  "catalogue_description_fr": "Thème d’entreprise et de famille de produits : cartes de produits et tableau de la famille sur l’accueil, longue page produit avec score, et documentation."
 }

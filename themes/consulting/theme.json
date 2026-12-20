@@ -16,5 +16,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Independent consultant or advisory practice",
-  "catalogue_description": "Independent consultant theme: an audience-and-outcome hero, fixed-scope services, honest proof, a four-step process and one booking path."
+  "use_case_fr": "Consultant indépendant ou cabinet de conseil",
+  "catalogue_description": "Independent consultant theme: a hero that names the audience and the outcome, fixed-scope services, proof from a sample deliverable, a four-step process and one booking path.",
+  "catalogue_description_fr": "Thème pour consultant indépendant : une accroche qui nomme le public et le résultat, des prestations au périmètre fixe, des preuves tirées d’un livrable d’exemple, une méthode en quatre étapes et une seule prise de rendez-vous."
 }

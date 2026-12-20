@@ -13,6 +13,8 @@
 # loads, so the two could — and did — fall out of step. This does both.
 #
 # Usage:  scripts/screenshots.sh [theme ...]     (default: every theme)
+#         make screenshots                        (build, then every theme)
+#         SHOT_PORT=18733 scripts/screenshots.sh research docs
 set -euo pipefail
 cd "$(git rev-parse --show-toplevel)"
 
@@ -37,6 +39,17 @@ for t in "${THEMES[@]}"; do
     exit 1
   fi
 done
+
+# The capture scripts import @playwright/test from tests/aaa/, which resolves
+# by walking node_modules upward from the file (ESM ignores NODE_PATH). CI
+# and `npm ci` in tests/responsive install it there; link it the way
+# tests/aaa/run.sh does, so this is one command on a fresh checkout.
+if [[ ! -d tests/aaa/node_modules/@playwright/test ]]; then
+  if [[ ! -d tests/responsive/node_modules/@playwright/test ]]; then
+    (cd tests/responsive && npm ci --no-audit --no-fund >/dev/null)
+  fi
+  ln -sfn "${PWD}/tests/responsive/node_modules" tests/aaa/node_modules
+fi
 
 # Serve the built site exactly as published; a file:// capture would miss
 # the absolute asset paths every theme uses.

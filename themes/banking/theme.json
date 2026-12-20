@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "license": "MIT",
   "category": "Developer Tools",
-  "description": "Multilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout.",
+  "description": "Bilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout, in English and French.",
   "min_ssg_version": "0.0.77",
   "homepage": "https://themes.static-site-generator.com/banking/",
   "demosite": "https://themes.static-site-generator.com/banking/",
@@ -23,5 +23,7 @@
     "print-stylesheet"
   ],
   "use_case": "Clearing-file validation website",
-  "catalogue_description": "Bilingual theme for payment-file tools: a mega-menu with a language menu, a terminal sample with proof figures, reference pages and an app layout."
+  "use_case_fr": "Site d’un outil de validation de fichiers de compensation",
+  "catalogue_description": "Bilingual theme for payment-file tools: a mega-menu with a language menu, a home page that leads with what gets rejected, reference pages and an app layout.",
+  "catalogue_description_fr": "Thème bilingue pour les outils de fichiers de paiement : méga-menu avec choix de la langue, accueil qui commence par ce qui sera rejeté, pages de référence et gabarit d’application."
 }

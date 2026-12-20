@@ -16,5 +16,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Sports club website",
-  "catalogue_description": "Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, taster booking, membership, results and coaches."
+  "use_case_fr": "Site de club sportif",
+  "catalogue_description": "Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, taster booking, membership, results and coaches.",
+  "catalogue_description_fr": "Thème de club multisport, du cyclisme à la course et à la boxe : pages par sport, planning hebdomadaire commun, séance d’essai, adhésion, résultats et entraîneurs."
 }

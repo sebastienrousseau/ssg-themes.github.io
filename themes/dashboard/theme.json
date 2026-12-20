@@ -24,5 +24,7 @@
     "print-stylesheet"
   ],
   "use_case": "Admin and operations dashboard",
-  "catalogue_description": "Admin dashboard theme: a sidebar app shell, KPI tiles, SVG charts, sortable tables, a detail drawer and a settings page."
+  "use_case_fr": "Tableau de bord d’administration et d’exploitation",
+  "catalogue_description": "Admin dashboard theme: a sidebar app shell, KPI tiles, SVG charts, sortable tables, a detail drawer and a settings page.",
+  "catalogue_description_fr": "Thème de tableau de bord d’administration : application avec barre latérale, indicateurs clés, graphiques SVG, tableaux triables, panneau de détail et page de réglages."
 }

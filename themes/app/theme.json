@@ -24,5 +24,7 @@
   ],
   "title": "App",
   "use_case": "Desktop app download website",
-  "catalogue_description": "Theme for a Mac and Windows app: a live app window as the hero, one job per section, a price card, platform downloads with requirements, a release band and Questions? Answers."
+  "use_case_fr": "Site de téléchargement d’une application de bureau",
+  "catalogue_description": "Theme for a Mac and Windows app: the app’s own window as the hero, one feature per section, a price card, downloads with requirements, release notes and an FAQ.",
+  "catalogue_description_fr": "Thème pour une application Mac et Windows : la fenêtre de l’application en accueil, une fonctionnalité par section, une carte tarifaire, des téléchargements avec la configuration requise, les notes de version et une FAQ."
 }

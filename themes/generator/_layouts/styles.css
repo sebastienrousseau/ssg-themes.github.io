@@ -11,6 +11,19 @@
 
 @layer theme.tokens, theme.base, theme.layout, theme.components, theme.variants;
 
+@layer theme.base {
+  /* Form controls and code do not take the page's type on their own:
+     Chromium sets <button> and <input> in its own face and <code> in bare
+     `monospace`. Zero specificity, so every rule of the theme still wins. */
+  :where(button, input, select, textarea) {
+    font: inherit;
+    letter-spacing: inherit;
+  }
+  :where(code, kbd, samp, pre) {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+}
+
 @layer theme.tokens {
 :root,
 :root[data-theme="light"],
@@ -424,7 +437,10 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
 .site-nav a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   min-height: 44px;
+  /* A three-letter label ("FAQ") measured 43px wide: AAA targets are 44. */
+  min-width: 44px;
   padding: 0 var(--space-2xs);
   color: var(--ink-soft);
   font-size: var(--step--1);

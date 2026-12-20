@@ -5,6 +5,7 @@
  * picture cannot drift from what the theme actually renders. */
 import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
+import { settle } from './settle.mjs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8733';
 const THEMES = (process.env.SHOT_THEMES || 'blog,docs').split(',');
@@ -20,9 +21,13 @@ for (const theme of THEMES) {
       viewport: { width: size.width, height: size.height },
       deviceScaleFactor: 1,
       colorScheme: 'light',
+      // Reveal-on-scroll and intro animations rest at their final frame, and
+      // a background video shows its poster, so every run captures the same
+      // picture.
+      reducedMotion: 'reduce',
     });
     await page.goto(`${BASE}/${theme}/`, { waitUntil: 'load' });
-    await page.waitForTimeout(400);
+    await settle(page);
     await page.screenshot({ path: `themes/${theme}/images/${size.file}` });
     await page.close();
     console.log(`  ${theme}/${size.file}  ${size.width}x${size.height}`);

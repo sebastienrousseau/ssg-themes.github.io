@@ -12,6 +12,17 @@
      band from the berry family that pairs with gold. Every text pair clears
      7:1 (WCAG 1.4.6, AAA); gold is used as text only where it does too. */
 
+/* Form controls and code do not take the page's type on their own:
+   Chromium sets <button> and <input> in its own face and <code> in bare
+   `monospace`. Zero specificity, so every rule of the theme still wins. */
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: inherit;
+}
+:where(code, kbd, samp, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
 /* ---------- colour tokens (read by scripts/contrast.py) ---------- */
 :root,
 :root[data-theme="light"] {
@@ -184,7 +195,7 @@ h1, h2, h3, p, ul, ol, dl, dd, figure, blockquote { margin: 0; }
 h1, h2, h3 {
   color: inherit;
   font-family: var(--font-sans);
-  font-weight: 500;
+  font-weight: 600;
   line-height: var(--lh-display);
   letter-spacing: -0.022em;
   text-wrap: balance;
@@ -427,7 +438,7 @@ button { font: inherit; }
   margin-block: var(--space-xs) var(--space-s);
   max-width: none;
   font-size: clamp(var(--step-6), 8vw, var(--step-7));
-  font-weight: 500;
+  font-weight: 600;
   line-height: var(--lh-display);
   letter-spacing: -0.024em;
 }
@@ -607,12 +618,14 @@ button { font: inherit; }
   .pf-hero-title em { padding-inline-start: 0; }
   .pf-hero-split { grid-template-columns: 1fr; gap: var(--space-m); }
   .pf-hero-media { margin-inline-end: 0; }
-  .pf-split, .page-grid, .process-list li { grid-template-columns: 1fr; }
+  /* minmax(0, …): a long French word in a 600-weight heading must not
+     widen the column past the phone (it did at 320px). */
+  .pf-split, .page-grid, .process-list li { grid-template-columns: minmax(0, 1fr); }
+  .pf-about h2, .pf-close h2, .pf-split-main h2 { font-size: min(var(--step-4), 11.5vw); }
   .pf-split > :first-child, .page-grid header { padding-inline-end: 0; }
   .pf-split > :first-child { margin-block-end: var(--space-s); }
   .page-grid header { position: static; margin-block-end: var(--space-m); }
   .pf-head { margin-block-end: var(--space-m); }
-  .pf-about h2, .pf-close h2 { font-size: var(--step-4); }
   h2 { font-size: var(--step-3); }
   .project-grid { grid-template-columns: 1fr; }
   .project-uncommon .project-media img, .project-media img { aspect-ratio: 1.618; }

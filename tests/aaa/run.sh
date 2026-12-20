@@ -138,9 +138,13 @@ run_batched() {
 #
 # AAA_SUITES runs a subset. CI runs one suite per job, in parallel: run in
 # sequence in one job, the five outgrew its time limit at ~420 pages.
-for suite in ${AAA_SUITES:-a11y reflow focus gradient composition}; do
+#
+# fonts: the computed family of every text-bearing element, form control,
+# code block and inline SVG text on every page, against the two Skeletonic
+# stacks (see tests/aaa/fonts.mjs). About 45 s for the whole site.
+for suite in ${AAA_SUITES:-a11y reflow focus gradient composition fonts}; do
   case "${suite}" in
-    a11y | reflow | focus | gradient | composition) run_batched "${suite}" ;;
+    a11y | reflow | focus | gradient | composition | fonts) run_batched "${suite}" ;;
     *) echo "error: unknown AAA suite '${suite}'" >&2; exit 1 ;;
   esac
 done

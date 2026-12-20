@@ -19,5 +19,7 @@
     "finish-picker"
   ],
   "use_case": "Physical product launch page",
-  "catalogue_description": "Product launch theme for things you can hold: highlights that walk through the product, a bento of specs as benefits, finishes, a model comparison, tech specs and a pre-order form."
+  "use_case_fr": "Page de lancement d’un produit physique",
+  "catalogue_description": "Product launch theme for things you can hold: highlights that walk through the product, a bento of specs as benefits, finishes, a model comparison, tech specs and a pre-order form.",
+  "catalogue_description_fr": "Thème de lancement pour un produit que l’on tient en main : points forts qui présentent le produit, caractéristiques traduites en bénéfices, finitions, comparatif des modèles, fiche technique et formulaire de précommande."
 }

@@ -45,7 +45,10 @@ PILL_CSS = (
     # shows on any background.
     "border-radius:980px;background:#111;color:#fff;"
     "border:2px solid #fff;"
-    "font:600 .875rem/1.2 system-ui,sans-serif;text-decoration:none}"
+    # No family of its own: it inherits the page's, which is the Skeletonic
+    # system stack on every theme. A `system-ui` here was the one place a
+    # demo page showed a second family.
+    "font-weight:600;font-size:.875rem;line-height:1.2;text-decoration:none}"
     ".ssg-return-pill:hover{background:#333;text-decoration:underline}"
     ".ssg-return-pill:focus-visible{outline:3px solid #fff;"
     "outline-offset:2px;box-shadow:0 0 0 7px #111}"

@@ -698,6 +698,13 @@ else
   echo "==> no highlighter stylesheet emitted; skipping root copy"
 fi
 
+# The generator's search widget and highlighter carry families of their own;
+# set them in the Skeletonic stacks every theme uses. See the script.
+python3 scripts/generator_fonts.py public
+# Its search widget is English on every page and misquotes its no-results
+# message: French pages get French, every page gets the message fixed.
+python3 scripts/generator_search.py public
+
 python3 scripts/anchor_headings.py public
 
 # The showcase's headline figures come from the gates rather than from
