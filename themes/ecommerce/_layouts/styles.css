@@ -90,8 +90,8 @@
   --tile-radius: 28px;
   --card-radius: 18px;
   --header-h: 3.5rem;
-  --font-sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
-  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", system-ui, Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-sans: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font-sans);
   /* Swatches are decorative colour chips; every one is named in text. */
   --sw-charcoal: #3d3b39;
   --sw-oat: #d9ccb6;
@@ -121,7 +121,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
   -webkit-font-smoothing: antialiased;
 }
 .style-ecommerce :is(h1, h2, h3) { margin: 0; color: var(--ink); font-family: var(--font-display); font-weight: 600; text-wrap: balance; }
-.style-ecommerce h1 { font-size: clamp(2rem, 1.3rem + 2.6vw, 3rem); line-height: 1.083; letter-spacing: -0.003em; }
+.style-ecommerce h1 { font-size: clamp(2rem, 1.3rem + 2.6vw, 3rem); line-height: 1.083; letter-spacing: -0.022em; }
 .style-ecommerce h2 { font-size: clamp(1.75rem, 1.35rem + 1.5vw, 2.5rem); line-height: 1.1; letter-spacing: 0; }
 .style-ecommerce h3 { font-size: 1.3125rem; line-height: 1.19; letter-spacing: 0.011em; }
 .style-ecommerce p { margin: 0; }
@@ -189,7 +189,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 /* Home hero: one claim, one sub-claim, two actions, one photograph. */
 .hero { padding-block: clamp(2.5rem, 1.5rem + 4vw, 4.5rem) clamp(3rem, 2rem + 4vw, 5rem); }
 .hero-copy { display: grid; justify-items: center; gap: 1rem; text-align: center; }
-.hero-copy h1 { max-width: 16ch; font-size: clamp(2.5rem, 1.5rem + 4vw, 3.5rem); line-height: 1.07; letter-spacing: -0.005em; }
+.hero-copy h1 { max-width: 16ch; font-size: clamp(2.5rem, 1.5rem + 4vw, 3.5rem); line-height: 1.07; letter-spacing: -0.022em; }
 .hero-lead { max-width: 36ch; }
 .hero-copy .actions { justify-content: center; margin-block-start: 0.5rem; }
 .sample-pill { padding: 0.3rem 0.85rem; border-radius: 980px; background: var(--accent-soft); color: var(--on-accent-soft); font-size: 0.875rem; font-weight: 600; }
@@ -616,7 +616,7 @@ main h1 {
 }
 
 main h1:lang(en, fr) {
-  letter-spacing: -.032em;
+  letter-spacing: -0.022em;
 }
 
 main :is(.lead, .hero-lead) {

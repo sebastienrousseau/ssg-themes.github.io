@@ -6,6 +6,7 @@ All notable changes to this theme. Format follows [Keep a Changelog](https://kee
 
 ### Changed
 
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
 - Rebuilt as a product site for an AI code editor: Product, Docs, Pricing
   and Changelog navigation with one Download action, an HTML editor
   product shot, Plan to Ship workflow bands, models and privacy,

@@ -15,6 +15,7 @@
 
 ### Changed
 
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
 - The accent is the Bubble Tea violet family, with no cyan left: #4b2bbf (white on it, 8.8:1) on light grounds and #b69cff (deep ink on it, 8.5:1) on dark grounds and the masthead, for buttons, links, the Install action and the brand mark, in sRGB and Display P3. Pink stays for selection, green, amber and red for status.
 - The beonux Fold wallpaper is the page ground in both modes (light Fold at 8%, dark Fold at 6%), off under reduced transparency, forced colours and print. The light status inks are a shade darker so every text pair keeps 7:1 over the wallpaper's darkest pixel.
 - The accent and focus ring are green rather than rose, in sRGB and Display P3.

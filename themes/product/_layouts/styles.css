@@ -113,8 +113,8 @@
 
 :root {
   --gr: 1.62;
-  --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
-  --font-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", "Segoe UI", Roboto, Arial, sans-serif;
+  --font: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font);
   --band: 1068px;
   --read: 734px;
   --gutter: max(1.25rem, 4vw);
@@ -152,8 +152,8 @@ body.style-product {
   color: var(--ink);
   text-wrap: balance;
 }
-.style-product h1 { font-size: clamp(2rem, 1.2rem + 3.4vw, 3rem); line-height: 1.083; letter-spacing: -0.003em; }
-.style-product h2 { font-size: clamp(2rem, 1.5rem + 2vw, 3rem); line-height: 1.1; letter-spacing: 0; }
+.style-product h1 { font-size: clamp(2rem, 1.2rem + 3.4vw, 3rem); line-height: 1.083; letter-spacing: -0.022em; }
+.style-product h2 { font-size: clamp(2rem, 1.5rem + 2vw, 3rem); line-height: 1.1; letter-spacing: -0.022em; }
 .style-product h3 { font-size: 1.3125rem; line-height: 1.19; letter-spacing: 0.011em; }
 .style-product p { margin: 0; text-wrap: pretty; }
 .style-product a { color: var(--accent); text-underline-offset: 0.2em; }
@@ -353,7 +353,7 @@ body.style-product {
 .tile { box-sizing: border-box; padding: 1.75rem; border-radius: var(--radius); background: var(--surface); }
 .tile h3 { margin-top: 0.5rem; }
 .tile p:not(.tile-figure) { margin-top: 0.5rem; color: var(--ink-soft); }
-.tile-figure { font-family: var(--font-display); font-size: 2.5rem; font-weight: 600; line-height: 1.1; letter-spacing: 0; color: var(--ink); }
+.tile-figure { font-family: var(--font-display); font-size: 2.5rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.022em; color: var(--ink); }
 .tile-hero .bike { max-width: 26rem; margin: 0 auto 1rem; }
 .tile-hero .tile-figure { font-size: clamp(3rem, 2rem + 4vw, 5rem); line-height: 1; }
 

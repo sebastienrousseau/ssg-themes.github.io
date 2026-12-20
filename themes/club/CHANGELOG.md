@@ -32,4 +32,5 @@
 
 ### Changed
 
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
 - The layouts take the club name, crest, social card, JSON-LD facts, footer note and video paths from front matter, with a text wordmark when there is no crest image. The home page cards moved into the page body.

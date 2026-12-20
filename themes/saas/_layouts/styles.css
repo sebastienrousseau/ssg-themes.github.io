@@ -145,10 +145,8 @@
     --gap: clamp(1rem, 0.8rem + 1vw, 1.75rem);
     --section-y: clamp(3rem, 2rem + 5vw, 6rem);
 
-    --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-      "Helvetica Neue", Arial, sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
-      "Liberation Mono", monospace;
+    --font-sans: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   }
 }
 
@@ -1263,7 +1261,7 @@ main h1 {
 }
 
 main h1:lang(en, fr) {
-  letter-spacing: -.032em;
+  letter-spacing: -0.022em;
 }
 
 main :is(.lead, .hero-lead) {

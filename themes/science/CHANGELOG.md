@@ -2,6 +2,10 @@
 
 ## [1.0.0] - Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded. MathML keeps the browser's own math font.
+
 ### Added
 
 - A research-library design: paper and ink tokens with one teal accent, serif display type, 1068px bands, a translucent masthead with an opaque default, and home sections for a captioned SVG figure with install tabs, notebook cells, MathML methods, a sample-labelled benchmark table, reproducibility facts, examples and a BibTeX block with a copy button. Each prints only when its keys are set, and `nav_science` opts into the research header and footer; see the README.

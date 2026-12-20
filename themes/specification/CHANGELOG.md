@@ -2,6 +2,10 @@
 
 ## [1.0.0] - Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
+
 ### Added
 
 - Metadata: a documentation site for a developer library, with a hero home page and code terminal, guide and reference pages, a filterable FAQ, a contact form, an offline page and a 404.

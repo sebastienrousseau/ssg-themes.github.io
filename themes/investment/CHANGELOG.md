@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
+
 - Repainted in navy, ivory and brass for an institutional finance look, with
   every pair still at WCAG AAA and the Fold page ground retuned to it.
 - Put a photograph of the Charging Bull in the hero and moved the criteria

@@ -82,9 +82,10 @@ or colours.
 
 ## Fonts
 
-Headings use Source Serif 4 (`assets/_root/fonts/`), under the SIL Open Font
-License 1.1. Body text uses the system font stack.
+Headings and body text use the Skeletonic system stack (SF Pro on Apple
+devices, the platform UI face elsewhere) and code the system monospace. The
+theme downloads no font files.
 
 ## Licence
 
-MIT. The fonts keep their own licence, above.
+MIT.

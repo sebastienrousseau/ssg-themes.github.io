@@ -1,6 +1,6 @@
 /*!
  * Scientific-library theme for Static Site Generator (SSG): paper, ink and
- * one teal accent, serif display type, figures and MathML.
+ * one teal accent, system display type, figures and MathML.
  *
  * Token contract
  * --------------
@@ -302,17 +302,11 @@
     --topbar-cta-bg: var(--accent);
     --topbar-cta-fg: var(--accent-ink);
 
-    --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-      "Helvetica Neue", Arial, sans-serif;
+    --font-sans: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
     /* Book faces shipped with the operating system: Iowan Old Style and
        Palatino on Apple systems, Palatino Linotype on Windows, P052 and
        URW Palladio on Linux. No web font is downloaded. */
-    --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, P052,
-      "URW Palladio L", "Book Antiqua", Georgia, serif;
-    --font-math: "STIX Two Math", "Cambria Math", "Latin Modern Math", math,
-      var(--font-serif);
-    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
-      "Liberation Mono", monospace;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   }
 }
 
@@ -397,7 +391,7 @@
 
   h1 {
     font-size: var(--step-4);
-    letter-spacing: -0.035em;
+    letter-spacing: -0.022em;
   }
 
   h2 {
@@ -581,7 +575,7 @@
 
   .brand-word {
     font-size: 1.5rem;
-    letter-spacing: -0.04em;
+    letter-spacing: -0.022em;
   }
 
   .brand-dot {
@@ -2430,7 +2424,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 /* =====================================================================
    Science: the research-library design.
 
-   Paper and ink, one teal accent, serif display type, and the parts a
+   Paper and ink, one teal accent, system display type, and the parts a
    scientific library is judged by: a figure with a caption, notebook
    cells, MathML, a sample-labelled benchmark table, reproducibility
    facts and a citation block. The home page prints the new markup only
@@ -2447,19 +2441,23 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   h1,
   h2,
   h3 {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-weight: 600;
     letter-spacing: -0.005em;
     line-height: 1.1;
+  }
+
+  h1 {
+    letter-spacing: -0.022em;
   }
 
   h3 {
     line-height: 1.25;
   }
 
-  math {
-    font-family: var(--font-math);
-  }
+  /* MathML sets no family here: the browser's own `math` default keeps
+     formulas in a face with an OpenType MATH table, which stretchy
+     operators and radicals need and no UI face has. */
 
   table {
     font-variant-numeric: tabular-nums;
@@ -2504,7 +2502,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   }
 
   .brand-word {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-size: 1.375rem;
     font-weight: 600;
     letter-spacing: -0.01em;
@@ -2643,7 +2641,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 
   .sci-eqno {
     color: var(--ink-muted);
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
   }
 
   /* ---- home: hero with Figure 1 ---- */
@@ -2831,7 +2829,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   .sci-figure figcaption,
   .sci-bench figcaption {
     color: var(--ink-soft);
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-size: 0.9375rem;
     line-height: 1.5;
   }
@@ -2871,7 +2869,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   }
 
   .plot-label {
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-style: italic;
   }
 
@@ -2905,7 +2903,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   .sci-eyebrow::before {
     content: "§" counter(sci) "\2003" / "";
     color: var(--ink-muted);
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-weight: 400;
   }
 
@@ -3164,7 +3162,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 
   .sci-facts dd {
     color: var(--ink);
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
     font-size: var(--step-1);
     line-height: 1.35;
     overflow-wrap: anywhere;
@@ -3257,7 +3255,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
     gap: 0.75rem;
     padding-inline-start: 1.5rem;
     color: var(--ink-soft);
-    font-family: var(--font-serif);
+    font-family: var(--font-sans);
   }
 
   .sci-closing .prose h2 {
