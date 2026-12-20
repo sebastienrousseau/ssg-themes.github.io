@@ -63,6 +63,11 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 form_action: "https://example.com/forms/contact"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 - **Output looks biased, or a seed gives different numbers on another
   platform:** open an issue in the

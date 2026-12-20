@@ -136,6 +136,11 @@ thanks: "Thanks for reading!"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 Four sample playlists for the hours that need a soundtrack: deep work, long reads and late edits.

@@ -118,6 +118,11 @@ label_in_numbers: "En chiffres"
 label_platforms: "Plateformes et cibles"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 
 <h2 id="estimer-pi">Estimer π avec des points de Halton</h2>

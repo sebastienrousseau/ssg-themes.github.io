@@ -125,6 +125,11 @@ copyright_url: "https://example.com/"
 licence_note: "Contenu d'exemple sous licence MIT."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 - **Bogues :** indiquez la commande en échec, le `ENGINE` choisi et le
   format audio. Ne collez jamais de clé d'API et n'envoyez pas

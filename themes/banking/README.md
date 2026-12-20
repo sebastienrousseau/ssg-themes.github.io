@@ -40,12 +40,15 @@ file. The contract is `content/content.schema.toml`; the main keys:
 - `site_name`, `home_path`, `logo_url` (the organisation logo in JSON-LD),
   `favicon_url` (an SVG icon; empty uses the theme mark), `og_image`; the
   header draws the theme mark from `assets/marks/`
-- `nav_items` (the `<li>` items of the menu), `lang_items` (one
-  `<a class="ap-lang-item" lang="...">` per language), `lang_code`
+- `nav_items` (the `<li>` items of the menu)
+- the language selector (`_layouts/partials/lang-switch.html`, shared
+  by every theme): `lang_code`, `lang_change`, `label_langs`, and
+  `en_current`/`fr_current` (`' aria-current="true"'` on the page's own
+  language, empty on the other)
 - `cta_href`, `cta_label` (the header call to action)
 - `footer_tagline`, `footer_columns`, `copyright`, `legal_items`
 - every visible control label: `label_nav`, `label_menu`, `label_theme*`,
-  `label_language`, `label_skip`, `label_top`, `label_copy*`, `label_toc`...
+  `label_skip`, `label_top`, `label_copy*`, `label_toc`...
 - for structured data: `founder_name`, `founder_url` and `same_as` (a JSON
   array, `[]` when empty)
 

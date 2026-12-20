@@ -63,6 +63,11 @@ footer_feature_5_anchor: "quasi-random-sequences"
 footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <h2 id="the-default-generator">The default generator</h2>

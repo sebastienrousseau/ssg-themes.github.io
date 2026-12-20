@@ -81,11 +81,6 @@ type = "string"
 required = true
 
 [[schemas.fields]]
-name = "lang_items"
-type = "string"
-required = true
-
-[[schemas.fields]]
 name = "footer_columns"
 type = "string"
 required = true

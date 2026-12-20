@@ -17,10 +17,6 @@ theme_colour: "#fbfbfd"
 footer_note: "Generator is a fictional sample brand for the Generator theme. Every result on this page is generated on your own device."
 locale_path: "/generator/"
 base_path: "/generator/"
-alt_locale_path: "/generator/fr/"
-alt_lang: "fr"
-alt_lang_code: "FR"
-alt_lang_name: "Français"
 label_skip: "Skip to main content"
 label_theme: "Change colour theme"
 label_theme_light: "Light"
@@ -176,6 +172,10 @@ t_close_h2: "Need another one?"
 t_close_lead: "Every press of Generate is a fresh draw, unrelated to the last."
 t_close_cta: "Generate a passphrase"
 t_close_source: "Read the source"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 Generator is a fictional sample site for the Generator theme: a single-purpose

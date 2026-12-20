@@ -104,6 +104,11 @@ prev_href: "security/"
 prev_label: "Security"
 next_href: "mcp-server/"
 next_label: "MCP server"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 | Command | What it does |
 | :--- | :--- |

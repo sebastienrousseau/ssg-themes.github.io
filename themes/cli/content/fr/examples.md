@@ -170,6 +170,11 @@ prev_href: "getting-started/"
 prev_label: "Premiers pas"
 next_href: "benchmarks/"
 next_label: "Performances"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 ## Ne cloner qu'un langage
 

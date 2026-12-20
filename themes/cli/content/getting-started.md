@@ -102,6 +102,11 @@ edit_url: "https://example.com/source/edit/main/docs/getting-started.md"
 issue_url: "https://example.com/source/issues/new"
 next_href: "examples/"
 next_label: "Examples"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 <h2 id="requirements">Requirements</h2>
 

@@ -175,6 +175,11 @@ papers_tag: "Sample entries"
 paper_1: "Example, A. and Placeholder, B. (2026). <em>Quasi-Monte Carlo integration in Rust</em>. Sample Journal of Computation, 1(1)."
 paper_2: "Sample, C. (2026). <em>Seeded simulation for reproducible ecology models</em>. Example Proceedings, 12."
 paper_3: "Placeholder, D. et al. (2025). <em>A bootstrap study with fixed seeds</em>. Sample Letters in Statistics, 4(2)."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## What is Science?

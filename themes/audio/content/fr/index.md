@@ -235,6 +235,11 @@ label_mic_denied: "Le microphone n'est pas disponible : le signal de démonstrat
 label_mic_stopped: "Microphone coupé. Retour au signal de démonstration."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 ## Qu'est-ce que ce site ?
 

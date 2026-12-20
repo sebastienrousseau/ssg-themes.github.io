@@ -170,6 +170,11 @@ prev_href: "benchmarks/"
 prev_label: "Performances"
 next_href: "security/"
 next_label: "Sécurité"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 1. **Lister.** Demander à l'API de chaque hébergeur les dépôts du compte.
 2. **Planifier.** Comparer chacun au clone local et à son dernier push

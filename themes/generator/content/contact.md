@@ -16,10 +16,6 @@ theme_colour: "#fbfbfd"
 footer_note: "Generator is a fictional sample brand for the Generator theme. Every result on this page is generated on your own device."
 locale_path: "/generator/"
 base_path: "/generator/"
-alt_locale_path: "/generator/fr/"
-alt_lang: "fr"
-alt_lang_code: "FR"
-alt_lang_name: "Français"
 label_skip: "Skip to main content"
 label_theme: "Change colour theme"
 label_theme_light: "Light"
@@ -69,6 +65,10 @@ label_form_email: "Email address"
 label_form_email_hint: "Used only to reply to you. Never shared."
 label_form_message: "Message"
 label_form_send: "Send message"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 For a security report, include the browser and version, the mode and

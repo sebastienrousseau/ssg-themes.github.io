@@ -169,6 +169,11 @@ prev_href: "examples/"
 prev_label: "Exemples"
 next_href: "architecture/"
 next_label: "Fonctionnement"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 ## Que mesurer
 

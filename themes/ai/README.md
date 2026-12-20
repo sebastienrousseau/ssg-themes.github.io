@@ -44,7 +44,7 @@ ssg 0.0.77 gives layouts no site-wide variables and no nested front matter, so e
 | `img_origin`, `media_origin` | Extra origins the CSP allows for images and media |
 | `top_1_label` ... `top_3_url` | Top bar links |
 | `ver_current`, `ver_links` | Version menu: the current label and raw `<li>` links |
-| `lang_code`, `lang_links` | Language menu: the current code and raw `<li>` links |
+| `lang_code`, `lang_change`, `label_langs`, `en_current`, `fr_current` | Language selector (`_layouts/partials/lang-switch.html`): the current code, the toggle's action and group labels, and `' aria-current="true"'` on the current language |
 | `sidebar` | The sidebar: raw `<details>` groups of links; main.js marks the current page and opens its group |
 | `foot_1_label` ... `foot_4_url`, `copyright`, `footer_note` | Footer |
 | `org_name`, `org_url` | JSON-LD publisher |

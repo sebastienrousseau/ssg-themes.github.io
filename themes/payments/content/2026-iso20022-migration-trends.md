@@ -54,6 +54,11 @@ footer_note: "Payments is a sample brand. Sample content under the MIT licence: 
 crumb: "2026 briefing"
 parent_url: "/insights/"
 parent_label: "Insights"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## Data quality is the next deadline

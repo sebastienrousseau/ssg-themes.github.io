@@ -59,6 +59,11 @@ form_action: "https://example.com/your-form-endpoint"
 form_subject: "Website contact"
 form_note: "Your name, email address and message are used only to reply to you. Without JavaScript, email <a href=\"mailto:hello@example.com\">hello@example.com</a>. The <a href=\"/privacy/\">privacy page</a> has the details."
 security_url: "mailto:security@example.com"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="section" aria-labelledby="ct-routes">

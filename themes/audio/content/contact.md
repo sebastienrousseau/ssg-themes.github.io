@@ -80,6 +80,11 @@ copyright_year: "2026"
 copyright_holder: "Example Co"
 copyright_url: "https://example.com/"
 licence_note: "Sample content under the MIT licence."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 - **Bugs:** name the command that failed, the `ENGINE` you set and the
   audio format. Never paste an API key, and do not send recordings.

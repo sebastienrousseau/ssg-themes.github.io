@@ -16,6 +16,8 @@ specific regressions that shipped in 1.0.0:
   * no leftover personal identifiers from the 1.0.0 Atlas snapshot
   * no site, product or person name in a theme renamed to be anonymous
   * every `translation_key` resolves in every locale a theme declares
+  * every bilingual theme carries the shared language selector unchanged
+    (shared/lang-switch/, see scripts/lang_switch.py)
 
 The last check exists because a missing translation does not break a
 build: the generator's i18n plugin simply emits no `hreflang` alternates
@@ -33,6 +35,8 @@ import subprocess
 import sys
 import tomllib
 from pathlib import Path
+
+import lang_switch
 
 CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfolio", "Publication")
 
@@ -1140,6 +1144,8 @@ def main() -> int:
     all_errors.extend(tracked_junk(root))
     all_errors.extend(check_legacy_redirects(root))
     all_errors.extend(check_retired_redirects(root))
+    # Every bilingual theme carries the shared language selector unchanged.
+    all_errors.extend(lang_switch.check(root / "themes"))
 
     if all_errors:
         print(f"validate: {len(all_errors)} failure(s)\n")

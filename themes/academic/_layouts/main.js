@@ -582,77 +582,6 @@ function fallbackCopy(text, done) {
 })();
 
 /**
- * Language selector — wires up the .ap-lang button + flag-grid menu in
- * the nav.
- *   - Reflects the current language on the toggle (globe + code).
- *   - Marks the current language item with aria-current="true".
- *   - Active live languages (those with real /{lang}/ routes) get their
- *     hrefs rewired to the per-page hreflang alternate when one exists.
- *   - Disabled placeholder languages stay non-clickable.
- *   - Toggle: button click + outside-click close + Escape close.
- */
-(function langSelector() {
-    "use strict";
-    var box = document.querySelector(".ap-lang");
-    if (!box) return;
-    var toggle = box.querySelector(".ap-lang-toggle");
-    var menu = box.querySelector(".ap-lang-menu");
-    if (!toggle || !menu) return;
-
-    var current = (document.documentElement.getAttribute("lang") || "en").slice(0, 2).toLowerCase();
-    var items = box.querySelectorAll(".ap-lang-item");
-    items.forEach(function (a) {
-        var lang = a.getAttribute("data-lang");
-        if (lang === current || lang.indexOf(current + "-") === 0) {
-            a.setAttribute("aria-current", "true");
-            a.classList.add("active");
-        }
-        // Per-page hreflang override (live links only — placeholders
-        // are <span> with no href and aria-disabled, skipped here).
-        // Extract just the pathname so the link is origin-relative —
-        // a localhost click shouldn't navigate to prod.
-        if (a.tagName !== "A") return;
-        var alt = document.querySelector(
-            'link[rel="alternate"][hreflang="' + lang + '"]'
-        );
-        if (!alt) return;
-        try {
-            var url = new URL(alt.getAttribute("href"), window.location.href);
-            a.setAttribute("href", url.pathname + url.search + url.hash);
-        } catch (err) {
-            a.setAttribute("href", alt.getAttribute("href"));
-        }
-    });
-    // Visible label + aria-label come from the SSR + chrome patches —
-    // JS leaves them alone.
-
-    function setOpen(open) {
-        if (open) {
-            menu.removeAttribute("hidden");
-            toggle.setAttribute("aria-expanded", "true");
-        } else {
-            menu.setAttribute("hidden", "");
-            toggle.setAttribute("aria-expanded", "false");
-        }
-    }
-
-    toggle.addEventListener("click", function (e) {
-        e.stopPropagation();
-        setOpen(toggle.getAttribute("aria-expanded") !== "true");
-    });
-    document.addEventListener("click", function (e) {
-        if (toggle.getAttribute("aria-expanded") !== "true") return;
-        if (!box.contains(e.target)) setOpen(false);
-    });
-    document.addEventListener("keydown", function (e) {
-        if (e.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
-            setOpen(false);
-            toggle.focus();
-        }
-    });
-})();
-
-/**
  * Pre-fill the contact form from URL query parameters. The footer
  * newsletter widget submits as GET to /contact/?email=…&subject=newsletter
  * &message=…, so on arrival we pull those values into the matching
@@ -1503,3 +1432,69 @@ document.addEventListener("click", function (event) {
   btn.replaceWith(frame);
   frame.focus();
 });
+
+/* lang-switch:start
+   The language selector every theme shares. Source:
+   shared/lang-switch/lang-switch.js; `python3 scripts/lang_switch.py sync`
+   copies it here. The menu is a <details> that works without script; this
+   adds what a disclosure lacks: Escape closes it and returns focus to the
+   toggle, and a click or tap outside closes it. Each entry also takes the
+   page's own same-origin hreflang alternate, so a theme built without the
+   i18n plugin (which rewrites data-lang entries) still links to this page's
+   translation rather than the locale home. When the menu opens it is
+   nudged sideways, if need be, to stay inside the viewport: where the
+   toggle sits in a header row varies by theme and by width. */
+(function langSwitch() {
+  "use strict";
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("details.ap-lang"));
+  if (!boxes.length) return;
+  var alternates = {};
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (link) {
+    var code = (link.getAttribute("hreflang") || "").slice(0, 2).toLowerCase();
+    if (!code || code === "x-" || alternates[code]) return;
+    try {
+      var url = new URL(link.getAttribute("href"), window.location.href);
+      if (url.origin === window.location.origin) alternates[code] = url.pathname + url.search + url.hash;
+    } catch (err) { /* keep the entry's own link */ }
+  });
+  boxes.forEach(function (box) {
+    box.querySelectorAll(".ap-lang-item[data-lang]").forEach(function (item) {
+      var target = alternates[item.getAttribute("data-lang")];
+      if (target) item.setAttribute("href", target);
+    });
+  });
+  function keepInView(box) {
+    var menu = box.querySelector(".ap-lang-menu");
+    if (!menu) return;
+    menu.style.removeProperty("translate");
+    if (!box.open) return;
+    var rect = menu.getBoundingClientRect();
+    var edge = 8;
+    var shift = 0;
+    if (rect.left < edge) shift = edge - rect.left;
+    else if (rect.right > window.innerWidth - edge) shift = window.innerWidth - edge - rect.right;
+    if (shift) menu.style.setProperty("translate", Math.round(shift) + "px 0");
+  }
+  boxes.forEach(function (box) {
+    box.addEventListener("toggle", function () { keepInView(box); });
+  });
+  window.addEventListener("resize", function () { boxes.forEach(keepInView); });
+  document.addEventListener("click", function (event) {
+    boxes.forEach(function (box) {
+      if (box.open && !box.contains(event.target)) box.open = false;
+    });
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Escape") return;
+    boxes.forEach(function (box) {
+      if (!box.open) return;
+      var inside = box.contains(document.activeElement);
+      box.open = false;
+      if (inside) {
+        var toggle = box.querySelector("summary");
+        if (toggle) toggle.focus();
+      }
+    });
+  });
+})();
+/* lang-switch:end */

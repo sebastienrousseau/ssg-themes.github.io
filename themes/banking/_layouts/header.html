@@ -25,18 +25,7 @@
            search button, so the button sits in the header row. -->
       <span data-ssg-search></span>
 
-      <details class="ap-lang">
-        <summary class="ap-lang-toggle" title="{{label_language}}">
-          <span class="ap-lang-globe" aria-hidden="true">🌐</span>
-          <span class="ap-lang-current">{{lang_code}}</span>
-          <span class="visually-hidden">, {{label_language}}</span>
-        </summary>
-        <div class="ap-lang-menu">
-          <div class="ap-lang-menu-grid">
-            {{!lang_items}}
-          </div>
-        </div>
-      </details>
+      {{> partials/lang-switch}}
 
       <a class="ap-cta-mini" href="{{cta_href}}">{{!cta_label}}</a>
 

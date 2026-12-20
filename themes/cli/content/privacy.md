@@ -94,6 +94,11 @@ footer_tagline: "Sample content for the CLI theme."
 nav_install_label: "Install v2.4.0"
 nav_install_href: "getting-started/#install"
 app_price_currency: "GBP"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## What a visit sends
 

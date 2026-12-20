@@ -103,6 +103,11 @@ prev_href: "examples/"
 prev_label: "Examples"
 next_href: "architecture/"
 next_label: "How it works"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## What to measure
 

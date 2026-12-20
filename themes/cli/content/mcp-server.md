@@ -103,6 +103,11 @@ prev_href: "documentation/"
 prev_label: "Command reference"
 next_href: "changelog/"
 next_label: "Changelog"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## Start it
 

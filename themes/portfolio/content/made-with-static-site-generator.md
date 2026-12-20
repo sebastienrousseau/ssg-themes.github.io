@@ -31,7 +31,6 @@ ui_selected_work: "Selected work"
 ui_start_a_conversation: "Start a conversation"
 ui_hello_example_com: "hello@example.com"
 ui_made_with_ssg: "Made with SSG"
-ui_language: "Language"
 locale_path: "/portfolio/"
 base_path: "/portfolio/"
 en_current: ' aria-current="true"'
@@ -48,6 +47,7 @@ nav_about: "About"
 slug_about: "about"
 nav_process: "Process"
 nav_contact: "Contact"
+label_langs: "Language"
 ---
 
 ## Production: Static Site Generator

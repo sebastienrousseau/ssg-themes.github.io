@@ -160,6 +160,11 @@ label_report: "Signaler un problème sur cette page"
 label_pager: "Pages précédente et suivante"
 label_prev: "Précédent"
 label_next: "Suivant"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 | | Cet outil | Option A : un lanceur sur liste de dépôts | Option B : un outil de build de monodépôt |
 | :--- | :--- | :--- | :--- |

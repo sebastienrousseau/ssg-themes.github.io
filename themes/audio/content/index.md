@@ -181,6 +181,11 @@ live_title: "Live analyser: demo signal at 120 BPM"
 live_caption: "A chord sequence with a kick and a hi-hat, synthesised in your browser and measured with a Fourier transform. Sine Wave Generator, an open-source canvas library, draws the waves. Try your own voice with the microphone: the sound stays in this tab and nothing is recorded or sent."
 feature_1_visual: "Live waveform of the demo signal."
 feature_3_visual: "Live spectrum of the demo signal, from bass on the left to treble on the right."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## What is this site?
 

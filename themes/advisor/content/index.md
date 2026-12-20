@@ -78,7 +78,6 @@ ui_selected_work: "Selected work"
 ui_start_a_conversation: "Start a conversation"
 ui_hello_example_com: "hello@example.com"
 ui_made_with_ssg: "Made with SSG"
-ui_language: "Language"
 locale_path: "/advisor/"
 base_path: "/advisor/"
 en_current: ' aria-current="true"'
@@ -204,4 +203,5 @@ faq_q4: "Who is accountable for the advice?"
 faq_a4: "A named senior lead, from the first conversation through ongoing governance. Technology speeds up preparation and reporting; responsibility stays with qualified people."
 faq_q5: "Are the figures on this page real?"
 faq_a5: "No. Advisor is a demonstration theme: every figure, profile and disclosure here is illustrative and must be replaced with verified, approved information before publication."
+label_langs: "Language"
 ---

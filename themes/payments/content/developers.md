@@ -57,6 +57,11 @@ hero_cta_url: "/documentation/"
 hero_cta_label: "Read the reference"
 hero_cta2_url: "/try/"
 hero_cta2_label: "Open the sandbox"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="section" aria-labelledby="dev-start">

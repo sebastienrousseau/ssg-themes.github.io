@@ -36,7 +36,6 @@ ui_json_feed: "JSON Feed"
 ui_built_with: "Built with"
 ui_static_site_generator: "Static Site Generator"
 ui_made_with_ssg: "Made with SSG"
-ui_language: "Language"
 locale_path: "/saas/"
 base_path: "/saas/"
 en_current: ' aria-current="true"'
@@ -56,6 +55,7 @@ ui_form_email: "Work email"
 ui_form_email_hint: "Used only to reply about your workspace."
 ui_form_message: "How your team works today"
 ui_form_submit: "Send to the SaaS team"
+label_langs: "Language"
 ---
 
 ## Three things that help

@@ -21,7 +21,7 @@
 
     <div class="header-actions">
       <span data-ssg-search></span>
-      <a class="lang-link" href="{{alt_locale_path}}" hreflang="{{alt_lang}}" lang="{{alt_lang}}"><span aria-hidden="true">{{alt_lang_code}}</span><span class="visually-hidden">{{alt_lang_name}}</span></a>
+      {{> partials/lang-switch}}
       <a class="nav-cta" href="{{locale_path}}#generator"><span>{{nav_cta}}</span></a>
       <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
         <span class="visually-hidden">{{label_theme}}</span>

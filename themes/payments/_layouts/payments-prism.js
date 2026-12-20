@@ -74,10 +74,6 @@
       }
     });
 
-    var locale = (document.documentElement.lang || "en").toUpperCase();
-    var localeLabel = document.querySelector(".ap-lang-current");
-    if (localeLabel) localeLabel.textContent = locale.split("-")[0];
-
     /* Local navigation and article contents rails: mark the section in
        view with aria-current. */
     document.querySelectorAll("[data-local-nav]").forEach(function (localNav) {

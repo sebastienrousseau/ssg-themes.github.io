@@ -12,7 +12,6 @@ label_theme: "Jeu de couleurs"
 label_theme_system: "Système"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
-label_language: "Changer de langue"
 label_skip: "Aller au contenu principal"
 label_top: "Retour en haut"
 label_breadcrumb: "Fil d’Ariane"
@@ -33,7 +32,6 @@ og_image_height: "1000"
 og_image_alt: "Capture d’écran de la page d’accueil du thème Banking"
 cta_href: "/banking/fr/essayer/"
 nav_items: "<li class=\"has-sub\"><a href=\"/banking/fr/a-propos/\">Produit</a><button type=\"button\" class=\"ap-sub-toggle\" aria-expanded=\"false\" aria-controls=\"sub-product\" aria-label=\"Ouvrir le sous-menu Produit\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 9l6 6 6-6\"/></svg></button><ul id=\"sub-product\" class=\"ap-sub\"><li><a href=\"/banking/fr/a-propos/\">À propos</a></li><li><a href=\"/banking/fr/essayer/\">Essayer en direct</a></li></ul></li><li class=\"has-sub\"><a href=\"/banking/fr/a-propos/#pour-qui\">Docs</a><button type=\"button\" class=\"ap-sub-toggle\" aria-expanded=\"false\" aria-controls=\"sub-docs\" aria-label=\"Ouvrir le sous-menu Docs\"><svg viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"M6 9l6 6 6-6\"/></svg></button><ul id=\"sub-docs\" class=\"ap-sub\"><li><a href=\"/banking/fr/a-propos/#pour-qui\">Premiers pas</a></li></ul></li>"
-lang_items: "<a class=\"ap-lang-item\" href=\"/banking/\" hreflang=\"en\" lang=\"en-GB\">English</a><a class=\"ap-lang-item\" href=\"/banking/fr/\" hreflang=\"fr\" lang=\"fr-FR\">Français</a>"
 footer_columns: "<div><h2 class=\"footer-heading\">Produit</h2><ul class=\"footer-links\"><li><a href=\"/banking/fr/a-propos/\">À propos</a></li><li><a href=\"/banking/fr/essayer/\">Essayer en direct</a></li></ul></div><div><h2 class=\"footer-heading\">Docs</h2><ul class=\"footer-links\"><li><a href=\"/banking/fr/a-propos/#pour-qui\">Premiers pas</a></li></ul></div>"
 copyright: "&copy; 2026 Example Team. Contenu d’exemple sous licence MIT."
 legal_items: "<li><a href=\"/banking/fr/a-propos/#confidentialite\">Confidentialité</a></li><li><a href=\"/banking/fr/a-propos/#conditions\">Conditions</a></li><li><a href=\"/banking/fr/a-propos/#contact\">Contact</a></li>"
@@ -51,6 +49,10 @@ eyebrow: "Colophon"
 subtitle: "Les outils derrière ces pages, et le rôle de chacun."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 
 # Les outils derrière Banking

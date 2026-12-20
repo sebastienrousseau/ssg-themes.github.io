@@ -12,15 +12,19 @@ generator's own markup untouched. It is idempotent: a page that already
 carries a piece keeps the one it has.
 
 It also swaps the generator's own language switcher for the one the rest of
-the suite uses. The injected version lists two-letter codes in 19x24 links,
-under the 44px target every other control on these themes clears, and it is
-the only place in the suite where the switcher looks different.
+the suite uses (the theme's `_layouts/partials/lang-switch.html`, from
+scripts/lang_switch.py). The injected version lists two-letter codes in
+19x24 links, under the 44px target every other control on these themes
+clears, and it is the only place in the suite where the switcher looks
+different.
 """
 import html
 import json
 import re
 import sys
 from pathlib import Path
+
+import lang_switch
 
 MARKER = 'content="ssg-taxonomy"'
 
@@ -73,29 +77,21 @@ def canonical_csp(root: Path) -> str | None:
 
 SWITCHER = re.compile(r'<nav class="lang-switcher".*?</nav>\s*', re.DOTALL)
 
-LANG_STRINGS = {
-    "en": ("EN", "Change language", "Language"),
-    "fr": ("FR", "Changer de langue", "Langue"),
-}
+THEMES = Path(__file__).resolve().parents[1] / "themes"
 
 
 def shared_switcher(markup: str, lang: str, base_path: str) -> str:
-    """The suite's switcher, in place of the generator's own."""
-    code, action, label = LANG_STRINGS.get(lang, LANG_STRINGS["en"])
-    current = ' aria-current="true"'
-    return SWITCHER.sub(
-        '<details class="ap-lang">'
-        f'<summary class="ap-lang-toggle" title="{label}">'
-        '<span class="ap-lang-globe">\U0001F310</span>'
-        f'<span class="ap-lang-current">{code}</span>'
-        f'<span class="visually-hidden">, {action}</span></summary>'
-        '<div class="ap-lang-menu"><div class="ap-lang-menu-grid">'
-        f'<a class="ap-lang-item" href="{base_path}?lang=en" hreflang="en" lang="en"'
-        f'{current if lang == "en" else ""}>English</a>'
-        f'<a class="ap-lang-item" href="{base_path}fr/?lang=fr" hreflang="fr" lang="fr"'
-        f'{current if lang == "fr" else ""}>Français</a>'
-        '</div></div></details>',
-        markup, count=1)
+    """The suite's switcher (scripts/lang_switch.py), in place of the generator's own.
+
+    It is the theme's own partial with the page's values filled in, so a
+    listing shows exactly the control every other page of the theme shows.
+    A theme without the partial keeps the generator's switcher.
+    """
+    partial = THEMES / base_path.strip("/") / lang_switch.PARTIAL
+    if not partial.is_file():
+        return markup
+    switcher = lang_switch.fill(partial.read_text(encoding="utf-8"), lang, base_path)
+    return SWITCHER.sub(lambda _m: switcher, markup, count=1)
 
 
 def enrich(path: Path, csp: str | None = None) -> bool:
