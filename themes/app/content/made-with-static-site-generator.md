@@ -9,7 +9,7 @@ translation_key: "made-with-static-site-generator"
 breadcrumb_name: "Made with Static Site Generator"
 eyebrow: "Colophon"
 headline: "A small site for a small app."
-lead: "App measures your screen without a server. Its website is built the same way."
+lead: "This site is a set of static pages, built ahead of time by Static Site Generator. Like App itself, it needs no server."
 author: "SSG Theme Suite"
 language: "en-GB"
 schema: "page"
@@ -61,16 +61,16 @@ footer_desc: "A screen ruler for Mac and Windows: sizes, spacing and contrast, m
 footer_note: "App is a fictional app shown by the App theme. Its prices, versions, downloads and policies are sample content."
 ---
 
-## Built before you arrive
+## Pages built before you arrive
 
-The features, pricing, release notes and support pages for App are written in Markdown and compiled by [Static Site Generator](https://static-site-generator.com/) into static HTML, one English and one French copy of each. The app-window hero is HTML and CSS too, not a screenshot.
+We write the features, pricing, release notes and support pages in Markdown. [Static Site Generator](https://static-site-generator.com/) turns each one into static HTML, in English and French. The app window at the top of the home page is HTML and CSS too, not a screenshot.
 
-The copy buttons beside the install commands and the light and dark switch run on a small script served from this site, not from another host.
+A small script from this site runs the copy buttons and the light and dark switch. No other host serves code here.
 
-## The CSS foundation
+## Skeletonic, the CSS base
 
-[Skeletonic](https://skeletonic.com/) gives the App theme its base stylesheet; the theme adds the window chrome, the bento of details and the one-licence price card.
+[Skeletonic](https://skeletonic.com/) gives the App theme its base stylesheet. The theme adds the window frame, the grid of details and the one-licence price card.
 
-## Behind the generator
+## The generator's source
 
-Static Site Generator is developed in the open in [its source repository](https://github.com/sebastienrousseau/static-site-generator). To see what else it can build, visit the [SSG themes showcase](https://themes.static-site-generator.com/).
+Static Site Generator is built in the open, in [its source repository](https://github.com/sebastienrousseau/static-site-generator). To see what else it can build, visit the [SSG themes showcase](https://themes.static-site-generator.com/).

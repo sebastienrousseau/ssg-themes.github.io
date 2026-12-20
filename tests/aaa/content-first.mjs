@@ -48,7 +48,7 @@ import { HERMETIC } from '../hermetic.mjs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8732';
 export const CONTENT_PENDING = new Set([
-  '(gallery)', 'academic', 'accounting', 'advisor', 'app', 'audio', 'banking',
+  '(gallery)', 'academic', 'accounting', 'advisor', 'audio', 'banking',
   'blog', 'cli', 'club', 'consulting', 'dashboard', 'data', 'docs', 'ecommerce',
   'font', 'generator', 'ide', 'investment', 'opensource', 'payments', 'planner',
   'platform', 'portfolio', 'product', 'research', 'science', 'security',

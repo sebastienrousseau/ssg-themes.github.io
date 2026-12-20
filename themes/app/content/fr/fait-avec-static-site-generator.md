@@ -9,7 +9,7 @@ translation_key: "made-with-static-site-generator"
 breadcrumb_name: "Fait avec Static Site Generator"
 eyebrow: "Colophon"
 headline: "Un petit site pour une petite application."
-lead: "App mesure votre écran sans serveur. Son site est construit selon le même principe."
+lead: "Ce site est un ensemble de pages statiques, préparées à l’avance par Static Site Generator. Comme App, il se passe de serveur."
 author: "SSG Theme Suite"
 language: "fr-FR"
 schema: "page"
@@ -63,16 +63,16 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-## Construit avant votre visite
+## Des pages prêtes avant votre visite
 
-Les pages Fonctionnalités, Tarifs, Notes de version et Assistance d’App sont rédigées en Markdown, puis compilées en HTML statique par [Static Site Generator](https://static-site-generator.com/), en une version française et une version anglaise. La fenêtre d'application de l'accueil est elle aussi faite de HTML et de CSS, et non d'une capture d'écran.
+Nous écrivons les pages Fonctionnalités, Tarifs, Notes de version et Assistance en Markdown. [Static Site Generator](https://static-site-generator.com/) en fait du HTML statique, en français et en anglais. La fenêtre d’application de l’accueil est elle aussi en HTML et en CSS, pas une capture d’écran.
 
-Les boutons de copie des commandes d'installation et le sélecteur clair ou sombre reposent sur un petit script servi par ce site, et non par un autre hôte.
+Un petit script de ce site fait marcher les boutons de copie et le choix clair ou sombre. Aucun autre hôte ne sert de code ici.
 
-## Le socle CSS
+## Skeletonic, le socle CSS
 
-[Skeletonic](https://skeletonic.com/) fournit la feuille de style de base du thème App ; le thème y ajoute le cadre de fenêtre, la grille de détails et la carte de prix à licence unique.
+[Skeletonic](https://skeletonic.com/) fournit la feuille de style de base du thème App. Le thème y ajoute le cadre de fenêtre, la grille de détails et la carte de prix à licence unique.
 
-## Du côté du générateur
+## Le code source du générateur
 
-Static Site Generator est développé en public dans [son dépôt de code source](https://github.com/sebastienrousseau/static-site-generator). Pour voir ce qu'il permet de construire d'autre, parcourez la [vitrine des thèmes SSG](https://themes.static-site-generator.com/).
+L’équipe de Static Site Generator travaille en public, dans [son dépôt de code source](https://github.com/sebastienrousseau/static-site-generator). Pour voir ce qu'il permet de construire d'autre, parcourez la [vitrine des thèmes SSG](https://themes.static-site-generator.com/).

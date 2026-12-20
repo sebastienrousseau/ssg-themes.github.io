@@ -9,7 +9,7 @@ translation_key: "about"
 breadcrumb_name: "À propos"
 eyebrow: "À propos"
 headline: "Conçu par des gens qui mesurent tous les jours."
-lead: "App est né d’un outil que ses auteurs ont créé pour leurs propres revues de maquettes, avant de devenir une application pour tous ceux qui vérifient un écran."
+lead: "App est fait par une petite équipe indépendante et financé par une seule licence. Au départ, c’était un outil pour nos propres revues de maquettes."
 author: "SSG Theme Suite"
 language: "fr-FR"
 schema: "page"
@@ -63,15 +63,17 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-## Pourquoi il existe
+## Pourquoi App existe
 
-Les revues de maquettes butaient toujours sur la même question : cet espace fait-il 16 pixels ou 20 ? App y répond là où se trouvent les pixels, dans l’application qui les affiche, et sous une forme qu’un ticket peut citer.
+Nos revues de maquettes butaient toujours sur la même question : cet espace fait-il 16 pixels ou 20 ? App y répond là où sont les pixels, dans l’application qui les affiche. Sa réponse se colle telle quelle dans un ticket.
 
-## Comment il est financé
+L’outil est vite devenu une application pour tous ceux qui vérifient des écrans.
 
-Par la licence, et rien d’autre. Pas d’investisseurs à rembourser, pas de publicité, pas de données à vendre : c’est pourquoi l’application n’a ni compte ni mesure d’audience.
+## Comment App se finance
 
-## Qui le développe
+Par la licence, et rien d’autre. Nous n’avons ni investisseurs à rembourser, ni publicité, ni données à vendre. L’application n’a donc ni compte ni mesure d’audience.
+
+## Qui fait App
 
 Une petite équipe qui répond elle-même aux e-mails d’assistance. [Écrivez-nous](/app/fr/contact/) pour un bogue, une licence ou une idée.
 

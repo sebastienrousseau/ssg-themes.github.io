@@ -65,7 +65,7 @@ label_made_with: "Fait avec Static Site Generator"
 
 ## Ce qu’App lit
 
-Pour mesurer et prélever des couleurs, App lit les pixels sous le pointeur pendant qu’un outil est actif. Sur Mac, il lui faut l’autorisation Enregistrement de l’écran. Rien de ce qu’il lit n’est conservé, sauf si vous faites une capture, et une capture ne va que là où vous l’enregistrez ou la collez.
+Pour mesurer et prélever des couleurs, App lit les pixels sous le pointeur pendant qu’un outil est actif. Sur Mac, il lui faut l’autorisation Enregistrement de l’écran. App ne garde rien de ce qu’il lit, sauf si vous faites une capture. Cette capture ne va que là où vous l’enregistrez ou la collez.
 
 ## Ce qu’il conserve sur votre ordinateur
 
