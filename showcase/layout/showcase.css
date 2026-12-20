@@ -216,7 +216,7 @@
   max-width: 56ch;
   margin: 1rem auto 0;
   color: var(--ink-soft);
-  font-size: clamp(1.0625rem, 1rem + 0.45vw, 1.35rem);
+  font-size: clamp(1.25rem, 1.1rem + 0.45vw, 1.35rem);
   line-height: 1.48;
   font-weight: 400;
   letter-spacing: 0.004em;
@@ -229,10 +229,10 @@
 
 /* ---- the numbers, as a quiet rule inside the hero stage -------------- */
 .sc-facts {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: var(--s-2) var(--s-4);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  justify-items: center;
+  gap: var(--s-2) var(--s-3);
   width: 100%;
   max-width: 68rem;
   margin-top: var(--s-3);
@@ -256,8 +256,8 @@
 .sc-facts p {
   margin: 0.3rem 0 0;
   color: var(--ink-muted);
-  font-size: var(--step--1);
-  line-height: 1.42;
+  font-size: 1rem;
+  line-height: 1.5;
 }
 
 /* ---- section-promo (Apple two-column promo grid for all 26 themes) --- */
@@ -327,8 +327,8 @@
   margin: 0.45rem auto 0;
   max-width: 38ch;
   color: var(--ink-soft);
-  font-size: clamp(1.02rem, 0.96rem + 0.25vw, 1.25rem);
-  line-height: 1.34;
+  font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  line-height: 1.5;
   font-weight: 400;
   letter-spacing: 0.009em;
 }
@@ -336,8 +336,8 @@
 .section-promo .tile-callout {
   margin: 0.55rem auto 0;
   color: var(--ink-muted);
-  font-size: var(--step--1);
-  line-height: 1.35;
+  font-size: 1rem;
+  line-height: 1.5;
   font-weight: 400;
   letter-spacing: -0.01em;
 }

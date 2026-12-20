@@ -14,7 +14,7 @@
   "thumbnail": "images/tn.png",
   "use_case": "AI code editor or IDE website",
   "use_case_fr": "Site d’un éditeur de code ou d’un IDE avec IA",
-  "catalogue_description": "Theme for an AI code editor: an editor product shot, workflow bands from plan to ship, pricing, downloads, release notes, docs and a changelog.",
-  "catalogue_description_fr": "Thème pour un éditeur de code IA : capture produit de l’éditeur, bandes de workflow de la planification à la livraison, tarifs, téléchargements, notes de version, documentation et journal des modifications.",
+  "catalogue_description": "A site for an AI code editor. It shows the editor, then the steps from plan to ship, prices, downloads, release notes, docs and a changelog.",
+  "catalogue_description_fr": "Un site pour un éditeur de code avec IA. L’éditeur en tête, puis les étapes du plan à la livraison, les tarifs, les téléchargements, les nouveautés et la documentation.",
   "display_name": "IDE"
 }

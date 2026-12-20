@@ -104,9 +104,9 @@ schema_type: "SoftwareSourceCode"
 
 <section class="visage-intro" aria-labelledby="hero-heading">
 <div class="wrap">
-<p class="lilac-label">Bibliothèque de métadonnées · v1.0 · Code source ouvert</p>
+<p class="lilac-label">Bibliothèque de métadonnées · v1.0 · Open source</p>
 <h1 id="hero-heading">Des métadonnées en entrée, <em>des valeurs typées en sortie.</em></h1>
-<p>Specification lit le bloc YAML, TOML ou JSON placé en tête d'un document, le confronte aux limites que vous fixez, puis renvoie des valeurs typées et le corps intact. Elle est livrée sous forme de bibliothèque, accompagnée d'un petit outil en ligne de commande.</p>
+<p>Specification lit le bloc YAML, TOML ou JSON placé en tête d'un document. Elle le confronte aux limites que vous fixez, puis renvoie des valeurs typées et le corps intact. Elle se présente comme une bibliothèque, avec un petit outil en ligne de commande.</p>
 <div class="actions">
 <a class="primary" href="/fr/premiers-pas/">Installer la bibliothèque</a>
 <a href="/fr/formats/">Voir les formats</a>
@@ -123,7 +123,7 @@ schema_type: "SoftwareSourceCode"
 <div class="wrap">
 <ul>
 <li><b>3 formats</b><span>YAML (<code>---</code>), TOML (<code>+++</code>) et JSON (<code>{ }</code>), reconnus à leur délimiteur.</span></li>
-<li><b>Corps sans copie</b><span>Le corps du document est renvoyé sous forme de tranche de votre entrée, jamais copié.</span></li>
+<li><b>Corps sans copie</b><span>Vous recevez le corps du document comme une tranche de votre entrée, jamais comme une copie.</span></li>
 <li><b>Couverture de tests complète</b><span>Tests unitaires, tests de propriétés et fuzzing à chaque modification.</span></li>
 <li><b>Limites d'entrée</b><span>Plafonnez la profondeur d'imbrication et le nombre de clés avant qu'un fichier malveillant ne vous coûte de la mémoire.</span></li>
 </ul>
@@ -223,8 +223,8 @@ schema_type: "SoftwareSourceCode"
 <h2 id="faq-heading" class="faq-title">Questions fréquentes</h2>
 <div class="faq-list">
 <details class="faq-item"><summary>Quels formats sait-elle lire ?</summary><div class="faq-answer"><p>Le YAML entre deux délimiteurs <code>---</code>, le TOML entre deux délimiteurs <code>+++</code>, et un objet JSON en tête de fichier. Les trois produisent le même modèle de valeurs.</p></div></details>
-<details class="faq-item"><summary>Copie-t-elle le corps du document ?</summary><div class="faq-answer"><p>Non. Le corps est renvoyé sous forme de tranche de votre entrée. Seul l'en-tête est analysé en valeurs possédées.</p></div></details>
-<details class="faq-item"><summary>Comment limiter les fichiers non fiables ?</summary><div class="faq-answer"><p>Passez des options fixant une profondeur maximale et un nombre maximal de clés. Un fichier qui dépasse l'une de ces limites renvoie une erreur avant d'être entièrement analysé.</p></div></details>
+<details class="faq-item"><summary>Copie-t-elle le corps du document ?</summary><div class="faq-answer"><p>Non. Vous recevez le corps comme une tranche de votre entrée. Seul l'en-tête devient des valeurs possédées.</p></div></details>
+<details class="faq-item"><summary>Comment limiter les fichiers non fiables ?</summary><div class="faq-answer"><p>Passez des options fixant une profondeur maximale et un nombre maximal de clés. Un fichier qui dépasse l'une de ces limites renvoie une erreur avant la fin de la lecture.</p></div></details>
 <details class="faq-item"><summary>L'outil en ligne de commande est-il obligatoire ?</summary><div class="faq-answer"><p>Non. La compilation par défaut ne contient que la bibliothèque ; l'outil est un complément facultatif.</p></div></details>
 </div>
 </div>

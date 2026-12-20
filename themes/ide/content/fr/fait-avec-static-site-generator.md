@@ -7,7 +7,7 @@ date: "2026-12-20"
 translation_key: "made-with-static-site-generator"
 breadcrumb_name: "Fait avec Static Site Generator"
 headline: "Comment le site d’IDE est compilé"
-lead: "IDE écrit du code. Son site, lui aussi, est compilé."
+lead: "IDE écrit du code, et son site est compilé lui aussi. Static Site Generator construit chaque page, Skeletonic les met en forme."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
 name: "IDE"
@@ -57,27 +57,30 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-## Étape de compilation
+## Compilation : du Markdown au HTML
 
-Voyez le site comme un projet à une seule cible. Les sources Markdown de la
-page produit, de la documentation et des notes de version entrent ;
-[Static Site Generator](https://static-site-generator.com/) produit du HTML statique en anglais et en
-français, un plan du site et un flux RSS. Publier une version revient à
-ajouter un fichier et à relancer la construction. Son code source est
-ouvert dans le [dépôt static-site-generator](https://github.com/sebastienrousseau/static-site-generator).
+Voyez le site comme un projet à une seule cible. La page produit, la
+documentation et les notes de version partent de fichiers Markdown.
+[Static Site Generator](https://static-site-generator.com/) en tire du HTML
+statique, en anglais et en français. Il écrit aussi un plan du site et un
+flux RSS.
 
-## Styles
+Pour publier une version, il suffit d’ajouter un fichier et de relancer la
+construction. Le code du générateur est ouvert dans le
+[dépôt static-site-generator](https://github.com/sebastienrousseau/static-site-generator).
 
-La capture de l’éditeur, les bandes de flux de travail, la grille tarifaire
-et les cartes de téléchargement reposent sur [Skeletonic](https://skeletonic.com/). La feuille
-de style du thème IDE ajoute les couleurs d’IDE et les modes clair et
-sombre, chaque couple de couleurs étant tenu au niveau WCAG AAA par les
-contrôles de la galerie.
+## Styles : la base Skeletonic
 
-## La confidentialité du site lui-même
+La capture de l’éditeur, les bandes de flux de travail, la grille tarifaire et
+les cartes de téléchargement reposent sur [Skeletonic](https://skeletonic.com/).
+Le thème IDE y ajoute ses couleurs et les modes clair et sombre. Les contrôles
+de la galerie tiennent chaque couple de couleurs au niveau WCAG AAA, le plus
+exigeant en contraste.
 
-Comme les modèles locaux de l’éditeur, le site reste chez lui : aucune mesure
-d’audience et aucune ressource chargée depuis un autre domaine.
+## Confidentialité du site lui-même
 
-IDE est un produit d’exemple. Le thème IDE est une entrée de la
+Comme les modèles locaux de l’éditeur, le site reste chez lui. Il ne mesure
+pas l’audience et ne charge rien depuis un autre domaine.
+
+IDE est un produit d’exemple. Le thème IDE fait partie de la
 [galerie de thèmes pour Static Site Generator](https://themes.static-site-generator.com/).

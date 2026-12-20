@@ -52,18 +52,18 @@ the gallery cards and `llms.txt` are generated from each theme's
 | Theme | Category | Description |
 | --- | --- | --- |
 | [Research](themes/research/) | Publication | Essay and research theme in a blue-hour palette: a calm reading column, citation cards, dated corrections, tag pages and room for long-form research notes. |
-| [Product](themes/product/) | Marketing | Product launch theme for things you can hold: highlights that walk through the product, a bento of specs as benefits, finishes, a model comparison, tech specs and a pre-order form. |
+| [Product](themes/product/) | Marketing | A launch page for things you can hold. It walks through the product and turns specs into benefits, then shows finishes, models, tech specs and a pre-order form. |
 | [Dashboard](themes/dashboard/) | Developer Tools | Admin dashboard theme: a sidebar app shell, KPI tiles, SVG charts, sortable tables, a detail drawer and a settings page. |
 | [Investment](themes/investment/) | Marketing | Private equity firm theme: an investment criteria sheet, a sample portfolio grid, team, insights and responsible investment, with every figure labelled. |
 | [Ecommerce](themes/ecommerce/) | Marketing | Storefront theme for furniture and homeware: collection filters, product pages with dimensions and care, a demo basket and clear delivery terms. |
-| [Portfolio](themes/portfolio/) | Portfolio | Creative direction portfolio theme: an ivory and antique-gold palette, golden-ratio proportions and photo-led case studies and commissions. |
+| [Portfolio](themes/portfolio/) | Portfolio | A portfolio for a creative director. It uses ivory and antique gold, golden-ratio proportions and case studies led by photos. |
 | [SaaS](themes/saas/) | Marketing | SaaS marketing theme: a hero, a tabbed platform tour, a feature grid and a pricing table with a monthly and annual toggle. |
 | [Docs](themes/docs/) | Documentation | Documentation theme: API reference, SDK guides and app manuals with built-in semantic search, cited answers, Markdown copies and llms.txt. |
 | [App](themes/app/) | Developer Tools | Theme for a Mac and Windows app: the app’s own window as the hero, one feature per section, a price card, downloads with requirements, release notes and an FAQ. |
 | [Generator](themes/generator/) | Developer Tools | Theme for a single-purpose generator tool: the working passphrase and password generator is the hero, followed by the method, privacy notes, preset uses and an FAQ. |
 | [Blog](themes/blog/) | Blog | Editorial blog theme: a featured story, topic and author pages, long-form posts with a contents box, related stories and a newsletter form. |
 | [Advisor](themes/advisor/) | Marketing | Financial advisory theme: a statement hero beside a menu of client situations, planning services, client questions and a clear route to an enquiry. |
-| [IDE](themes/ide/) | Marketing | Theme for an AI code editor: an editor product shot, workflow bands from plan to ship, pricing, downloads, release notes, docs and a changelog. |
+| [IDE](themes/ide/) | Marketing | A site for an AI code editor. It shows the editor, then the steps from plan to ship, prices, downloads, release notes, docs and a changelog. |
 | [CLI](themes/cli/) | Developer Tools | Theme for a command-line tool that manages many Git repositories: a product home page with install and workflow guides, in English and French. |
 | [Audio](themes/audio/) | Portfolio | Theme for a DJ, producer, band or label: latest release with a track-list player, tour dates, press kit and booking, in English and French. |
 | [Science](themes/science/) | Developer Tools | Theme for a scientific or numerical library: a plotted hero figure, maths set in MathML, benchmarks shown with their method, reproducibility facts and a citation to copy. |
@@ -71,8 +71,8 @@ the gallery cards and `llms.txt` are generated from each theme's
 | [Club](themes/club/) | Marketing | Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, taster booking, membership, results and coaches. |
 | [Accounting](themes/accounting/) | Marketing | Theme for a small accountancy practice: a services mega-menu, a home page with a sample filing diary, service pages with FAQs, pricing and contact. |
 | [Opensource](themes/opensource/) | Developer Tools | Theme for an open-source project: a download hero with the app on screen, features in alternating bands, editions compared, downloads, release, contributors and sponsors. |
-| [Specification](themes/specification/) | Documentation | Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a grouped FAQ, a contact form and an offline page. |
-| [Platform](themes/platform/) | Developer Tools | Company and product-family theme: product cards and a family table on the home page, a long product page with a scored readout, and docs. |
+| [Specification](themes/specification/) | Documentation | Docs for a parsing library. A code terminal leads, then guide and reference pages, grouped answers, a contact form and an offline page. |
+| [Platform](themes/platform/) | Developer Tools | A site for a company with a family of products. The home page has product cards and a family table, then a long product page with a score, and docs. |
 | [Font](themes/font/) | Marketing | Typeface specimen theme: a navy hero, one row per weight and style, a right-to-left page for a second script and a prose page. |
 | [Planner](themes/planner/) | Publication | Journal theme for short daily reflections: a featured entry with landscape photography, a page for each date and an archive grouped by topic. |
 | [Security](themes/security/) | Developer Tools | Product theme for a passwordless security tool: a hero with the mark, bento feature cards, deep-dive articles, an FAQ and a download call to action. |

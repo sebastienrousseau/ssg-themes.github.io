@@ -95,27 +95,29 @@ banner: "https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-12
 banner_alt: "Documentation de Specification"
 eyebrow: "Colophon"
 headline: "Comment la documentation de Specification est construite"
-lead: "Un site de documentation généré à l'avance, page par page."
+lead: "Static Site Generator construit ce site de documentation à l'avance, page par page. Voici comment."
 category: "Documentation"
 changefreq: "monthly"
 priority: "0.3"
 schema_type: "WebPage"
 ---
 
-Lire des en-têtes de métadonnées, c'est le métier de Specification : sa propre documentation en est la meilleure démonstration. Chaque guide et chaque page de référence est un fichier Markdown doté d'un en-tête de métadonnées, compilé en HTML par [Static Site Generator](https://static-site-generator.com/) (SSG), un générateur libre écrit en Rust.
+Lire des en-têtes de métadonnées, c'est le métier de Specification. Sa propre documentation en fait donc la preuve. Chaque guide et chaque page de référence est un fichier Markdown, avec un en-tête de métadonnées. [Static Site Generator](https://static-site-generator.com/) (SSG), un générateur libre écrit en Rust, les compile en HTML.
 
 ## Ce que produit la construction
 
-Le guide de démarrage, les formats pris en charge, la référence de l'API et des commandes, la FAQ et la page hors ligne sont tous écrits sous forme de fichiers statiques, accompagnés d'un plan du site et d'un flux RSS. Les quelques scripts du thème agissent sur la page déjà chargée dans votre navigateur et ne chargent rien depuis un autre site.
+La construction écrit chaque page sous forme de fichier statique. Cela vaut pour le guide de démarrage, les formats, la référence de l'API et des commandes, la FAQ et la page hors ligne. S'y ajoutent un plan du site et un flux RSS.
+
+Les quelques scripts du thème agissent sur la page déjà chargée dans votre navigateur. Ils ne chargent rien depuis un autre site.
 
 ## La feuille de style de base
 
-L'espacement, la typographie et les jetons de couleur clairs et sombres du thème Specification prolongent [Skeletonic](https://skeletonic.com/), une base CSS légère que le thème charge avant sa propre feuille de style.
+Le thème Specification pose son espacement, sa typographie et ses couleurs claires et sombres sur [Skeletonic](https://skeletonic.com/). Cette base CSS légère se charge avant la feuille de style du thème.
 
 ## Où se trouve la marque
 
-Les gabarits ne contiennent aucun nom de produit. Le nom de Specification, ses liens, sa navigation et les colonnes du pied de page viennent de l'en-tête de chaque page : les mêmes gabarits peuvent porter tels quels la documentation d'une autre bibliothèque.
+Les gabarits ne contiennent aucun nom de produit. Le nom de Specification, ses liens, sa navigation et le pied de page viennent de l'en-tête de chaque page. Les mêmes gabarits peuvent donc servir tels quels à la documentation d'une autre bibliothèque.
 
 ## Pour aller plus loin
 
-Le code du générateur se trouve dans [son dépôt GitHub](https://github.com/sebastienrousseau/static-site-generator). Specification est un contenu d'exemple ; le thème figure parmi d'autres dans [la galerie de thèmes Static Site Generator](https://themes.static-site-generator.com/), où vous trouverez une mise en page pour votre propre projet.
+Le code du générateur se trouve dans [son dépôt GitHub](https://github.com/sebastienrousseau/static-site-generator). Specification est un contenu d'exemple. Le thème figure parmi d'autres dans [la galerie de thèmes Static Site Generator](https://themes.static-site-generator.com/), où vous trouverez une mise en page pour votre projet.

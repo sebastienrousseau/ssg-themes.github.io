@@ -102,7 +102,7 @@ priority: "0.9"
 schema_type: "WebPage"
 ---
 
-Specification lit le bloc de métadonnées placé en tête d'un document. Ce guide vous montre comment l'ajouter à un projet, essayer l'outil en ligne de commande et fixer des limites pour les fichiers dont vous n'êtes pas l'auteur.
+Specification lit le bloc de métadonnées placé en tête d'un document. Ce guide montre comment l'ajouter à un projet et essayer l'outil en ligne de commande. Il explique aussi comment limiter les fichiers venus d'autres auteurs.
 
 <div class="install-grid">
 <div class="install-card">
