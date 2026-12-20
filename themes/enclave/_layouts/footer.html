@@ -2,51 +2,51 @@
   <div class="container">
     <div class="footer-cols">
       <div>
-        <h2>Features</h2>
+        <h2>{{#if label_features}}{{label_features}}{{else}}Features{{/if}}</h2>
         <ul>
-          <li><a href="{{site_path}}features/#{{footer_feature_1_anchor}}">{{footer_feature_1_label}}</a></li>
-          <li><a href="{{site_path}}features/#{{footer_feature_2_anchor}}">{{footer_feature_2_label}}</a></li>
-          <li><a href="{{site_path}}features/#{{footer_feature_3_anchor}}">{{footer_feature_3_label}}</a></li>
-          <li><a href="{{site_path}}features/#{{footer_feature_4_anchor}}">{{footer_feature_4_label}}</a></li>
-          <li><a href="{{site_path}}features/#{{footer_feature_5_anchor}}">{{footer_feature_5_label}}</a></li>
-          <li><a href="{{site_path}}features/#{{footer_feature_6_anchor}}">{{footer_feature_6_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_1_anchor}}">{{footer_feature_1_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_2_anchor}}">{{footer_feature_2_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_3_anchor}}">{{footer_feature_3_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_4_anchor}}">{{footer_feature_4_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_5_anchor}}">{{footer_feature_5_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_6_anchor}}">{{footer_feature_6_label}}</a></li>
         </ul>
       </div>
       <div>
-        <h2>Docs</h2>
+        <h2>{{#if label_docs}}{{label_docs}}{{else}}Docs{{/if}}</h2>
         <ul>
-          <li><a href="{{site_path}}getting-started/">Getting started</a></li>
-          <li><a href="{{site_path}}guide/">API guide</a></li>
-          <li><a href="{{site_path}}migration/">Migration</a></li>
-          <li><a href="{{site_path}}benchmarks/">Performance</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{#if label_getting_started}}{{label_getting_started}}{{else}}Getting started{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}guide/">{{#if label_api_guide}}{{label_api_guide}}{{else}}API guide{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}migration/">{{#if label_migration}}{{label_migration}}{{else}}Migration{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}benchmarks/">{{#if label_performance}}{{label_performance}}{{else}}Performance{{/if}}</a></li>
           {{#if manual_url}}<li><a href="{{manual_url}}">{{manual_label}}</a></li>{{/if}}
           {{#if api_docs_url}}<li><a href="{{api_docs_url}}">{{api_docs_label}}</a></li>{{/if}}
         </ul>
       </div>
       <div>
-        <h2>Project</h2>
+        <h2>{{#if label_project}}{{label_project}}{{else}}Project{{/if}}</h2>
         <ul>
-          <li><a href="{{site_path}}about/">About</a></li>
-          <li><a href="{{site_path}}security/">Security</a></li>
-          {{#if banks_menu}}<li><a href="{{site_path}}why/">Why {{brand_name}}?</a></li>
-          <li><a href="{{site_path}}for-banks/">For banks</a></li>{{/if}}
-          <li><a href="{{site_path}}changelog/">Changelog</a></li>
-          <li><a href="{{site_path}}contribute/">Contributing</a></li>
-          <li><a href="{{site_path}}faqs/">FAQ</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}about/">{{#if label_about}}{{label_about}}{{else}}About{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}security/">{{#if label_security}}{{label_security}}{{else}}Security{{/if}}</a></li>
+          {{#if banks_menu}}<li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}why/">Why {{brand_name}}?</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}for-banks/">For banks</a></li>{{/if}}
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}changelog/">{{#if label_changelog}}{{label_changelog}}{{else}}Changelog{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}contribute/">{{#if label_contributing}}{{label_contributing}}{{else}}Contributing{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}faqs/">{{#if label_faqs}}{{label_faqs}}{{else}}FAQ{{/if}}</a></li>
           {{#if package_url}}<li><a href="{{package_url}}">{{package_label}}</a></li>{{/if}}
           {{#if repo_url}}<li><a href="{{repo_url}}">{{repo_label}}</a></li>{{/if}}
         </ul>
       </div>
       <div>
-        <h2>Site</h2>
+        <h2>{{#if label_site}}{{label_site}}{{else}}Site{{/if}}</h2>
         <ul>
-          <li><a href="{{site_path}}contact/">Contact</a></li>
-          <li><a href="{{site_path}}accessibility/">Accessibility</a></li>
-          <li><a href="{{site_path}}privacy/">Privacy</a></li>
-          <li><a href="{{site_path}}terms/">Terms</a></li>
-          <li><a href="{{site_path}}made-with-ssg/">Colophon</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}contact/">{{#if label_contact}}{{label_contact}}{{else}}Contact{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}accessibility/">{{#if label_accessibility}}{{label_accessibility}}{{else}}Accessibility{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}privacy/">{{#if label_privacy}}{{label_privacy}}{{else}}Privacy{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}terms/">{{#if label_terms}}{{label_terms}}{{else}}Terms{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}made-with-ssg/">{{#if label_colophon}}{{label_colophon}}{{else}}Colophon{{/if}}</a></li>
           <li><a href="{{site_path}}rss.xml">RSS</a></li>
-          <li><a href="{{site_path}}sitemap.xml">Sitemap</a></li>
+          <li><a href="{{site_path}}sitemap.xml">{{#if label_sitemap}}{{label_sitemap}}{{else}}Sitemap{{/if}}</a></li>
         </ul>
       </div>
     </div>
@@ -61,15 +61,15 @@
       <!-- photo_credits is HTML: each photographer and the photo page,
            as the image licence asks. -->
       {{#if photo_credits}}<p class="footer-note footer-credits">{{!photo_credits}}</p>{{/if}}
-      <p class="footer-credit">{{#if footer_tagline}}{{footer_tagline}} {{/if}}Built with the <a class="made-with-ssg" href="https://static-site-generator.com/">Static Site Generator (ssg)</a>.</p>
+      <p class="footer-credit">{{#if footer_tagline}}{{footer_tagline}} {{/if}}{{#if label_built_with}}{{label_built_with}}{{else}}Built with the{{/if}} <a class="made-with-ssg" href="https://static-site-generator.com/">Static Site Generator (ssg)</a>.</p>
       <div class="footer-utilities">
         <!-- Icon swapped by CSS on [data-theme]; no scripted relabelling. -->
-        <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
-          <span class="visually-hidden">Colour theme:</span>
-          <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{#if label_theme_light}}{{label_theme_light}}{{else}}Light{{/if}}" data-label-dark="{{#if label_theme_dark}}{{label_theme_dark}}{{else}}Dark{{/if}}">
+          <span class="visually-hidden">{{#if label_theme}}{{label_theme}}{{else}}Colour theme:{{/if}}</span>
+          <span class="visually-hidden" id="mode-state" data-label-system="{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}">{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}</span>
           <span class="theme-icon" aria-hidden="true"><svg class="theme-glyph glyph-system" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" focusable="false"><rect x="2.6" y="4.2" width="18.8" height="12.4" rx="1.8"/><path d="M9 20.2h6M12 16.6v3.6"/></svg><svg class="theme-glyph glyph-light" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" focusable="false"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.4v2.4M12 19.2v2.4M4.2 12H1.8M22.2 12h-2.4M6.5 6.5 4.8 4.8M19.2 19.2l-1.7-1.7M17.5 6.5l1.7-1.7M4.8 19.2l1.7-1.7"/></svg><svg class="theme-glyph glyph-dark" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" focusable="false"><path d="M20.5 14.2A8.6 8.6 0 0 1 9.8 3.5a8.6 8.6 0 1 0 10.7 10.7Z"/></svg></span>
         </button>
-        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Reduce motion</button>
+        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">{{#if label_reduce_motion}}{{label_reduce_motion}}{{else}}Reduce motion{{/if}}</button>
       </div>
     </div>
   </div>

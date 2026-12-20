@@ -2,8 +2,8 @@
 {{#block "main"}}
 <section class="page-hero">
   <div class="container hero-copy page-column">
-    {{#if breadcrumb_name}}<nav class="breadcrumb" aria-label="Breadcrumb">
-      <ol><li><a href="{{site_path}}">Home</a></li><li aria-current="page">{{breadcrumb_name}}</li></ol>
+    {{#if breadcrumb_name}}<nav class="breadcrumb" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}">
+      <ol><li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}">{{#if label_home_crumb}}{{label_home_crumb}}{{else}}Home{{/if}}</a></li><li aria-current="page">{{breadcrumb_name}}</li></ol>
     </nav>{{/if}}
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
     <h1>{{headline}}</h1>
@@ -23,20 +23,20 @@
     -->
     <form class="narrow stack contact-form" action="{{form_action}}" method="post">
       <div class="field">
-        <label for="cf-name">Your name</label>
+        <label for="cf-name">{{#if label_form_name}}{{label_form_name}}{{else}}Your name{{/if}}</label>
         <input id="cf-name" name="name" type="text" autocomplete="name" required />
       </div>
       <div class="field">
-        <label for="cf-email">Email</label>
+        <label for="cf-email">{{#if label_form_email}}{{label_form_email}}{{else}}Email{{/if}}</label>
         <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-hint" />
-        <p class="hint" id="cf-email-hint">Used only to reply to you.</p>
+        <p class="hint" id="cf-email-hint">{{#if label_form_email_hint}}{{label_form_email_hint}}{{else}}Used only to reply to you.{{/if}}</p>
       </div>
       <div class="field">
-        <label for="cf-message">Message</label>
+        <label for="cf-message">{{#if label_form_message}}{{label_form_message}}{{else}}Message{{/if}}</label>
         <textarea id="cf-message" name="message" required></textarea>
       </div>
       <div class="cta-row">
-        <button class="btn btn-primary" type="submit">Send message</button>
+        <button class="btn btn-primary" type="submit">{{#if label_form_send}}{{label_form_send}}{{else}}Send message{{/if}}</button>
       </div>
     </form>
   </div>

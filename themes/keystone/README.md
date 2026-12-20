@@ -46,6 +46,54 @@ The home page (`layout: "index"`) also sets its section copy: `mock_*`
 HTML for the code window), `trust_*` and `metric_N_{label,value}`,
 `stats_*`, `stat_N_{label,value}`, `stream_label` and `stream_N`.
 
+## Translating the interface
+
+Every interface string in the layouts has an optional key. A page that
+leaves a key unset prints the English default below, so an English site
+sets none of them; a translated page sets them in its front matter (the
+French samples in `content/fr/` set every one).
+
+| Key | English default |
+| --- | --- |
+| `link_prefix` | `{{site_path}}`: the prefix of the header, footer and home page links to other pages. A translated page sets its locale's root (`/fr/`) so those links stay in its language; feeds, the sitemap and assets keep the site root. |
+| `label_about` | About |
+| `label_accessibility` | Accessibility |
+| `label_and` | and |
+| `label_built_with` | Built with |
+| `label_cards_lead` | Each card opens its section on the features page. |
+| `label_changelog` | Changelog |
+| `label_colophon` | Colophon |
+| `label_contact` | Contact |
+| `label_contributing` | Contributing |
+| `label_docs` | Docs |
+| `label_docs_menu` | Docs menu |
+| `label_faqs` | FAQ |
+| `label_features` | Features |
+| `label_features_menu` | Features menu |
+| `label_getting_started` | Getting started |
+| `label_home` | `{{brand_name}} home` |
+| `label_home_page` | Go to the home page |
+| `label_in_numbers` | In numbers |
+| `label_install` | Install |
+| `label_menu` | Menu |
+| `label_migrate` | Migrate |
+| `label_nav` | Primary |
+| `label_privacy` | Privacy |
+| `label_project` | Project |
+| `label_read_guide` | Read the getting started guide |
+| `label_security` | Security |
+| `label_see_features` | See what it does |
+| `label_site` | Site |
+| `label_sitemap` | Sitemap |
+| `label_skip` | Skip to main content |
+| `label_start` | Get started |
+| `label_terms` | Terms |
+| `label_theme` | Theme |
+| `label_theme_dark` | Dark |
+| `label_theme_light` | Light |
+| `label_theme_system` | System |
+| `label_what_it_does` | What it does |
+
 ## Fidelity gate
 
 A site that builds from this theme copies `_layouts/` unchanged and can
@@ -55,4 +103,4 @@ fail its CI when its copy differs. A layout change is made here first.
 
 - **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/keystone/` (`scripts/rebase_links.py`).
 - **Fixed asset paths.** The top bar and favicon load `logo.svg` from the site root (the theme ships a neutral mark in `assets/_root/logo.svg`), and `og:image` points at `images/screenshot.png` under the site root.
-- **English chrome.** Structural header and footer labels are English in both locales; the panel and footer item text comes from front matter and is translated.
+- **Generator-injected English.** The search panel the generator adds (its button, placeholder and key hints) and the label it gives scrollable tables are English on every page; the theme cannot translate them.
