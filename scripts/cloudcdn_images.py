@@ -38,8 +38,11 @@ REFERENCE_EXTENSIONS = {".css", ".html", ".js", ".json", ".md", ".styl", ".toml"
 
 # Themes that render exclusively with inline SVG diagrams and carry no
 # raster photography. IDE and App draw their product shots in HTML and CSS;
-# Generator's only visuals are its live tool, a code panel and dice.
-VECTOR_ONLY_THEMES = {"dashboard", "consulting", "ide", "app", "generator"}
+# Generator's only visuals are its live tool, a code panel and dice. AI,
+# Banking, Docs, Font, Science and Security draw every figure in SVG and CSS
+# since their wave-4 redesigns.
+VECTOR_ONLY_THEMES = {"dashboard", "consulting", "ide", "app", "generator",
+                      "ai", "banking", "docs", "font", "science", "security"}
 
 # Every theme's header mark and favicon are its beonux mark, whose masters
 # live on CloudCDN under clients/beonux-icons/v1/ssg-themes/. A theme ships
@@ -61,6 +64,33 @@ TITLE_RE = re.compile(rb"<title>[^<]*</title>")
 # The set must end empty.
 FLAGS_PENDING: frozenset[str] = frozenset()
 BEONUX = Path("clients") / "beonux-icons" / "v1"
+
+
+# Themes that list cloudcdn.pro in their allowed origins load photography
+# straight from it, e.g. https://cloudcdn.pro/stocks/images/x-640.webp. A
+# client asset is served without its `clients/` prefix, so a URL path
+# resolves to either <cdn>/<path> or <cdn>/clients/<path>.
+CDN_URL = re.compile(
+    rb"https://cloudcdn\.pro/([A-Za-z0-9_./-]+?\.(?:avif|gif|jpe?g|png|webp))\b"
+)
+
+
+def cdn_url_rasters(theme_root: Path, cdn: Path) -> tuple[set[str], set[str]]:
+    """Return the CloudCDN raster URL paths a theme uses, split by presence."""
+    found: set[str] = set()
+    missing: set[str] = set()
+    for source in theme_root.rglob("*"):
+        if not source.is_file() or source.suffix.lower() not in REFERENCE_EXTENSIONS:
+            continue
+        try:
+            data = source.read_bytes()
+        except OSError:
+            continue
+        for match in CDN_URL.finditer(data):
+            rel = match.group(1).decode()
+            exists = (cdn / rel).is_file() or (cdn / "clients" / rel).is_file()
+            (found if exists else missing).add(rel)
+    return found, missing
 
 
 def has_client_logo_master(theme: str, stem: str) -> bool:
@@ -247,6 +277,15 @@ def main() -> int:
         photographic_themes.add(theme)
         if any(is_referenced(member, THEMES / theme) for member in members):
             referenced_themes.add(theme)
+
+    for theme_root in theme_dirs:
+        found, missing = cdn_url_rasters(theme_root, CDN)
+        for rel in sorted(missing):
+            failures.append(theme_root / rel)
+            print(f"NOT ON CLOUDCDN  {theme_root.name}: https://cloudcdn.pro/{rel}")
+        if found:
+            photographic_themes.add(theme_root.name)
+            referenced_themes.add(theme_root.name)
 
     if failures:
         print(
