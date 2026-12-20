@@ -359,10 +359,10 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
     <article class="tile-wrapper theme-dark" data-tile-id="audio">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
-          <p class="eyebrow">Outils pour développeurs</p>
+          <p class="eyebrow">Portfolio</p>
           <h3>Audio</h3>
-          <p class="tile-subhead">Thème pour un outil d’analyse audio : page produit et guides de l’enregistrement à la transcription et au rapport de signal, en anglais et en français.</p>
-          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+          <p class="tile-subhead">Thème pour un DJ, un producteur, un groupe ou un label : dernière sortie avec lecteur de titres, dates de tournée, dossier de presse et réservation, en anglais et en français.</p>
+          <p class="tile-callout">4 gabarits · Site d’artiste musical ou de DJ</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="../audio/fr/" aria-label="Voir la démo : Audio">Voir la démo</a>

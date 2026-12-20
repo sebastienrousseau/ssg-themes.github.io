@@ -62,7 +62,7 @@ requests.
 | [Advisor](themes/advisor/) | Marketing | Institutional-finance theme: editorial serif type, a ledger grid and trust-led service narratives. |
 | [IDE](themes/ide/) | Marketing | Developer tools and AI environment showcase theme: high-contrast terminal IDE dock preview, AAA colour tokens, zero third-party requests. |
 | [CLI](themes/cli/) | Developer Tools | Command-line tool theme for managing many repositories: a product home page and documentation-style content pages behind a sticky top bar, English and French. |
-| [Audio](themes/audio/) | Developer Tools | Audio and signal tool theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, AAA-gated tokens, English and French. |
+| [Audio](themes/audio/) | Portfolio | Music artist theme for a DJ, producer, band or label: release player, tour dates, press kit and booking, AAA-gated tokens, English and French. |
 | [Science](themes/science/) | Developer Tools | Random-number library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French. |
 | [Payments](themes/payments/) | Developer Tools | Payments network theme on the PRISM design: audience utility bar, full-width mega-menus, payment tracking, service status, ISO 20022 standards, news and events. |
 | [Club](themes/club/) | Marketing | Sports club theme for cycling, running, boxing and more: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages. |

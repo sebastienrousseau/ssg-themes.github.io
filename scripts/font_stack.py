@@ -27,7 +27,7 @@ MONO_STACK = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 # Themes another stream is converting right now. The lead empties this set
 # once those branches have merged; nothing else may be added to it.
 FONT_PENDING = frozenset({
-    "academic", "advisor", "audio",
+    "academic", "advisor",
 })
 
 FONT_FILE_SUFFIXES = frozenset({".woff", ".woff2", ".ttf", ".otf", ".eot"})
