@@ -1,8 +1,8 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Exemples de commandes à copier et adapter | Fleet"
-description: "Des commandes Fleet à copier : cloner un seul langage, chercher le travail non validé dans chaque clone, répliquer vers un second hébergeur à blanc."
+name: "Shoal"
+short_name: "Shoal"
+title: "Exemples de commandes à copier et adapter | Shoal"
+description: "Des commandes Shoal à copier : cloner un seul langage, chercher le travail non validé dans chaque clone, répliquer vers un second hébergeur à blanc."
 keywords: "exemples, commandes"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,11 +16,11 @@ eyebrow: "Exemples"
 headline: "Des commandes à copier"
 lead: "Remplacez les noms de compte par les vôtres."
 nav_docs: "true"
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -96,7 +96,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Fleet"
+label_home: "Accueil de Shoal"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -140,17 +140,17 @@ label_in_numbers: "En chiffres"
 ## Ne cloner qu'un langage
 
 ```bash
-fleet clone your-account --lang go
+shoal clone your-account --lang go
 ```
 
 ## Chercher du travail non validé dans chaque clone
 
 ```bash
-fleet exec -- git status --short
+shoal exec -- git status --short
 ```
 
 ## Répliquer vers un second hébergeur, à blanc
 
 ```bash
-fleet mirror backup-host --dry-run
+shoal mirror backup-host --dry-run
 ```

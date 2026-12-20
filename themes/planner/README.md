@@ -11,11 +11,11 @@ A site-tier theme for short reflections: a spacious featured page, a separate la
 
 The following steps were verified on Linux with Python 3, `unzip` and ssg
 0.0.77. Download the [ZIP archive](https://themes.static-site-generator.com/downloads/planner.zip)
-and place it in an empty working directory as `almanac.zip`:
+and place it in an empty working directory as `planner.zip`:
 
 ```sh
 mkdir -p themes
-unzip almanac.zip -d themes
+unzip planner.zip -d themes
 ssg build -f themes/planner/ssg.toml
 python3 themes/planner/sitemap.py public/planner/sitemap.xml
 python3 -m http.server 8000 --directory public/planner

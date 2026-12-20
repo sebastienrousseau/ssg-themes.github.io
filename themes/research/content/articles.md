@@ -1,9 +1,9 @@
 ---
-name: "Atlas"
+name: "Penwick"
 short_name: "AT"
-title: "Sample articles on running a knowledge hub | Atlas"
-description: "Sample essays on structuring a knowledge hub, writing for citation and updating pages, showing how Atlas lays out an article index."
-keywords: "atlas articles, article index, editorial theme demo"
+title: "Sample articles on running a knowledge hub | Penwick"
+description: "Sample essays on structuring a knowledge hub, writing for citation and updating pages, showing how the Research theme lays out an article index."
+keywords: "penwick articles, article index, editorial theme demo"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"
@@ -65,7 +65,7 @@ stable headings, a visible publication date paired with a machine-readable
 `<time>` element, and a correction note when something material changes,
 not a silent edit.
 
-Atlas's `article` layout emits both date forms and leaves room above the
+The Research theme's `article` layout emits both date forms and leaves room above the
 prose for a standfirst that states the claim.
 
 ## On updating rather than rewriting

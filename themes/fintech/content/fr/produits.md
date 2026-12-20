@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Produits | Fintech, thème d'infrastructure financière"
-description: "Les six modules de la plateforme Prism, décrits par ce qu'ils garantissent plutôt que par leur vocabulaire commercial."
-keywords: "prism, page produits, exemple de page produit fintech, thème ssg"
+description: "Les six modules de la plateforme Corvane, décrits par ce qu'ils garantissent plutôt que par leur vocabulaire commercial."
+keywords: "corvane, page produits, exemple de page produit fintech, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"

@@ -1,13 +1,13 @@
 ---
 title: "FAQ : installation, recherche et intégration IA"
-description: "Réponses sur le téléchargement et la configuration d’Avela, la recherche documentaire, les langues et l’intégration IA facultative."
+description: "Réponses sur le téléchargement et la configuration de Sylvane, la recherche documentaire, les langues et l’intégration IA facultative."
 keywords: "FAQ AI, thème documentation, recherche, installation, intégration IA"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "fr"
 locale: "fr_FR"
-name: "Avela"
+name: "Sylvane"
 category: "aide et assistance"
 alternate_en: "faq/"
 alternate_fr: "fr/faq/"
@@ -15,10 +15,10 @@ translation_key: "faq"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_mark: "A"
-brand_logo: "/avela-mark.svg"
-brand_strong: "Avela"
+brand_logo: "/sylvane-mark.svg"
+brand_strong: "Sylvane"
 brand_rest: ""
-title_suffix: " · Avela"
+title_suffix: " · Sylvane"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -98,11 +98,11 @@ Des réponses sur le téléchargement, la configuration et la publication du th�
 
 ## Premiers pas
 
-<details class="faq-item"><summary><span>Qu’est-ce qu’Avela ?</span></summary><div class="faq-answer"><p>Avela est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.</p></div></details>
+<details class="faq-item"><summary><span>Qu’est-ce que Sylvane ?</span></summary><div class="faq-answer"><p>Sylvane est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.</p></div></details>
 
-<details class="faq-item"><summary><span>Où télécharger Avela ?</span></summary><div class="faq-answer"><p>Les archives ZIP et tar.gz sont accessibles depuis les <a href="/fr/getting-started/">premiers pas</a>.</p></div></details>
+<details class="faq-item"><summary><span>Où télécharger Sylvane ?</span></summary><div class="faq-answer"><p>Les archives ZIP et tar.gz sont accessibles depuis les <a href="/fr/getting-started/">premiers pas</a>.</p></div></details>
 
-<details class="faq-item"><summary><span>Avela comprend-il une application d’assistant IA ?</span></summary><div class="faq-answer"><p>Non. Le thème fournit l’interface documentaire. Vous pouvez connecter votre propre serveur pour générer des réponses.</p></div></details>
+<details class="faq-item"><summary><span>Sylvane comprend-il une application d’assistant IA ?</span></summary><div class="faq-answer"><p>Non. Le thème fournit l’interface documentaire. Vous pouvez connecter votre propre serveur pour générer des réponses.</p></div></details>
 
 <details class="faq-item"><summary><span>Comment modifier l’identité et la navigation ?</span></summary><div class="faq-answer"><p>Modifiez la configuration partagée et la barre latérale, puis synchronisez-les avec les pages.</p></div></details>
 

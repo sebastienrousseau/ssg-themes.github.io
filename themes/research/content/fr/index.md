@@ -1,9 +1,9 @@
 ---
-name: "Atlas"
+name: "Penwick"
 short_name: "AT"
 title: "Research : thème de publication d’essais et de recherche"
 description: "Un thème pour les essais et la recherche au long cours avec SSG : colonne de lecture à empattements, structure propice à la citation, contrastes AAA."
-keywords: "atlas, thème éditorial, pôle de connaissances, thème ssg, publication au long cours"
+keywords: "penwick, thème éditorial, pôle de connaissances, thème ssg, publication au long cours"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"
@@ -23,7 +23,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Pôle éditorial"
 headline: "Un thème pour les textes que l'on relit"
-lead: "Atlas est conçu pour les notes de recherche, les essais techniques et les pages de référence : le genre d’écrits que l’on découvre par un résultat de recherche, des années après leur publication."
+lead: "Le thème Research est conçu pour les notes de recherche, les essais techniques et les pages de référence : le genre d’écrits que l’on découvre par un résultat de recherche, des années après leur publication."
 translation_key: "home"
 slug_articles: "articles/"
 slug_papers: "publications/"
@@ -73,7 +73,7 @@ d'accentuation nulle part. Le dessin s'efface devant le texte.
 ## La structure plutôt que le flux
 
 Un pôle de connaissances a davantage besoin de pages durables que d'un flux.
-Atlas vous donne un index d'articles, un index de publications et une page
+Le thème Research vous donne un index d'articles, un index de publications et une page
 « À propos » portant vos règles éditoriales, tous construits à partir de
 fichiers Markdown que vous maîtrisez.
 
@@ -83,7 +83,7 @@ flux en obtiennent un sans que vous ayez à entretenir une seconde source.
 
 ## Ce qu'il n'est pas
 
-Atlas ne livre ni système de commentaires, ni capture d'adresses courriel, ni
+Le thème Research ne livre ni système de commentaires, ni capture d'adresses courriel, ni
 boutons de partage, ni barre de progression de lecture. Chacun de ces éléments
 représente une requête vers un tiers, une obligation de consentement, ou les
 deux. Ajoutez-les délibérément si vous en avez besoin.

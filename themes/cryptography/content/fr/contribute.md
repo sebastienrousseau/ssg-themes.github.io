@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Contribuer à une bibliothèque de cryptographie | Enclave"
-description: "Comment contribuer à Enclave : pourquoi discuter avant de toucher à l'arithmétique, les contrôles à réponse connue et de temps constant."
+name: "Lattis"
+short_name: "Lattis"
+title: "Contribuer à une bibliothèque de cryptographie | Lattis"
+description: "Comment contribuer à Lattis : pourquoi discuter avant de toucher à l'arithmétique, les contrôles à réponse connue et de temps constant."
 keywords: "contribuer, pull request, logiciel libre"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer à Enclave"
+headline: "Contribuer à Lattis"
 lead: "La documentation, les tests et les liaisons sont les points d'entrée les plus simples. L'arithmétique reçoit la relecture la plus stricte."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave est un logiciel libre sous licence MIT."
+licence_note: "Lattis est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "encapsulation-de-cle-ml-kem"
 nav_feature_1_title: "ML-KEM"
@@ -64,7 +64,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Enclave"
+label_home: "Accueil de Lattis"
 label_theme: "Thème de couleur :"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -109,7 +109,7 @@ label_what_it_does: "Ce qu'il fait"
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_code_example: "Exemple : un secret partagé en dix lignes de Rust"
-label_in_detail: "Enclave en détail"
+label_in_detail: "Lattis en détail"
 ---
 ## Parlez-nous avant de toucher à l'arithmétique
 
@@ -136,5 +136,5 @@ Suivez les Conventional Commits, par exemple
 
 ## Licence
 
-Enclave est sous licence MIT, et les contributions sont acceptées aux mêmes
+Lattis est sous licence MIT, et les contributions sont acceptées aux mêmes
 conditions.

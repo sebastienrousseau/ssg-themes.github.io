@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Questions sur l'échange de clés post-quantique | Enclave"
-description: "Réponses courtes sur Enclave : choix d'un jeu de paramètres ML-KEM, statut FIPS 140-3, builds no_std, usage depuis JavaScript et licence."
+name: "Lattis"
+short_name: "Lattis"
+title: "Questions sur l'échange de clés post-quantique | Lattis"
+description: "Réponses courtes sur Lattis : choix d'un jeu de paramètres ML-KEM, statut FIPS 140-3, builds no_std, usage depuis JavaScript et licence."
 keywords: "faq, ML-KEM, no_std, WebAssembly"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions sur Enclave"
+headline: "Questions sur Lattis"
 lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave est un logiciel libre sous licence MIT."
+licence_note: "Lattis est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "encapsulation-de-cle-ml-kem"
 nav_feature_1_title: "ML-KEM"
@@ -65,7 +65,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Enclave"
+label_home: "Accueil de Lattis"
 label_theme: "Thème de couleur :"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -110,9 +110,9 @@ label_what_it_does: "Ce qu'il fait"
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_code_example: "Exemple : un secret partagé en dix lignes de Rust"
-label_in_detail: "Enclave en détail"
+label_in_detail: "Lattis en détail"
 ---
-## Qu'est-ce qu'Enclave ?
+## Qu'est-ce que Lattis ?
 
 Une bibliothèque Rust libre qui implémente ML-KEM, le mécanisme d'encapsulation de clé post-quantique normalisé par FIPS 203, avec les jeux de paramètres ML-KEM-512, ML-KEM-768 et ML-KEM-1024.
 
@@ -134,7 +134,7 @@ Oui, grâce à la crate de liaisons WebAssembly, qui encapsule ML-KEM-768.
 
 ## Combien coûte-t-elle, et sous quelle licence ?
 
-Rien. Enclave est un logiciel libre sous licence MIT.
+Rien. Lattis est un logiciel libre sous licence MIT.
 
 <script type="application/ld+json">
 {
@@ -143,7 +143,7 @@ Rien. Enclave est un logiciel libre sous licence MIT.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce qu'Enclave ?",
+      "name": "Qu'est-ce que Lattis ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Une bibliothèque Rust libre qui implémente ML-KEM, le mécanisme d'encapsulation de clé post-quantique normalisé par FIPS 203, avec les jeux de paramètres ML-KEM-512, ML-KEM-768 et ML-KEM-1024."
@@ -186,7 +186,7 @@ Rien. Enclave est un logiciel libre sous licence MIT.
       "name": "Combien coûte-t-elle, et sous quelle licence ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Rien. Enclave est un logiciel libre sous licence MIT."
+        "text": "Rien. Lattis est un logiciel libre sous licence MIT."
       }
     }
   ]

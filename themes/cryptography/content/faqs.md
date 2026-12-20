@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Questions about post-quantum key exchange | Enclave"
-description: "Short answers about Enclave: choosing an ML-KEM parameter set, FIPS 140-3 status, no_std builds, use from JavaScript and the licence."
+name: "Lattis"
+short_name: "Lattis"
+title: "Questions about post-quantum key exchange | Lattis"
+description: "Short answers about Lattis: choosing an ML-KEM parameter set, FIPS 140-3 status, no_std builds, use from JavaScript and the licence."
 keywords: "faq, ML-KEM, no_std, WebAssembly"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions about Enclave"
+headline: "Questions about Lattis"
 lead: "Short answers first; the other pages have the detail."
 nav_faqs: "true"
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave is free software under the MIT licence."
+licence_note: "Lattis is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -62,7 +62,7 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## What is Enclave?
+## What is Lattis?
 
 A free, open-source Rust library implementing ML-KEM, the post-quantum key-encapsulation mechanism standardised in FIPS 203, with the ML-KEM-512, ML-KEM-768 and ML-KEM-1024 parameter sets.
 
@@ -84,7 +84,7 @@ Yes, through the WebAssembly bindings crate, which wraps ML-KEM-768.
 
 ## What does it cost, and under which licence?
 
-Nothing. Enclave is free software under the MIT licence.
+Nothing. Lattis is free software under the MIT licence.
 
 <script type="application/ld+json">
 {
@@ -93,7 +93,7 @@ Nothing. Enclave is free software under the MIT licence.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is Enclave?",
+      "name": "What is Lattis?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A free, open-source Rust library implementing ML-KEM, the post-quantum key-encapsulation mechanism standardised in FIPS 203, with the ML-KEM-512, ML-KEM-768 and ML-KEM-1024 parameter sets."
@@ -136,7 +136,7 @@ Nothing. Enclave is free software under the MIT licence.
       "name": "What does it cost, and under which licence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing. Enclave is free software under the MIT licence."
+        "text": "Nothing. Lattis is free software under the MIT licence."
       }
     }
   ]

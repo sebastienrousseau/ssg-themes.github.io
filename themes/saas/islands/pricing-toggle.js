@@ -1,5 +1,5 @@
 /*!
- * Kinetic island: billing-period toggle.
+ * Joinery island: billing-period toggle.
  *
  * Progressive enhancement, not replacement. The table this enhances is
  * already complete and correct in the HTML — it shows monthly prices, which

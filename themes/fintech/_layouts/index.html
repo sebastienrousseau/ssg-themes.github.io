@@ -38,12 +38,12 @@
         <strong class="mock-amount">+$2.48M <span class="mock-pill">{{pri_18_4_esg}}</span></strong>
         <svg class="mock-chart" viewBox="0 0 300 95" preserveAspectRatio="none">
           <defs>
-            <linearGradient id="prismGrowth" x1="0" y1="0" x2="0" y2="1">
+            <linearGradient id="corvaneGrowth" x1="0" y1="0" x2="0" y2="1">
               <stop offset="0%" stop-color="#2d6a4f" stop-opacity="0.32" />
               <stop offset="100%" stop-color="#2d6a4f" stop-opacity="0" />
             </linearGradient>
           </defs>
-          <path d="M0 80 Q 40 65, 80 70 T 160 45 T 230 35 T 300 12 L 300 95 L 0 95 Z" fill="url(#prismGrowth)" />
+          <path d="M0 80 Q 40 65, 80 70 T 160 45 T 230 35 T 300 12 L 300 95 L 0 95 Z" fill="url(#corvaneGrowth)" />
           <path d="M0 80 Q 40 65, 80 70 T 160 45 T 230 35 T 300 12" fill="none" stroke="#2d6a4f" stroke-width="3" stroke-linecap="round" />
           <circle cx="300" cy="12" r="4.5" fill="#2d6a4f" />
         </svg>
@@ -185,15 +185,15 @@
         <span class="code-filename">{{pri_settlement_pipeline_ts}}</span>
       </figcaption>
       <pre class="code-body"><code><span class="syn-comment">// Initialise the client with mutual TLS credentials</span>
-<span class="syn-keyword">import</span> { <span class="syn-variable">PrismClient</span> } <span class="syn-keyword">from</span> <span class="syn-string">"@prism/sdk"</span>;
+<span class="syn-keyword">import</span> { <span class="syn-variable">CorvaneClient</span> } <span class="syn-keyword">from</span> <span class="syn-string">"@corvane/sdk"</span>;
 
-<span class="syn-keyword">const</span> <span class="syn-variable">prism</span> = <span class="syn-keyword">new</span> <span class="syn-function">PrismClient</span>({
-  <span class="syn-property">apiKey</span>: <span class="syn-variable">process</span>.<span class="syn-property">env</span>.<span class="syn-variable">PRISM_SECRET_KEY</span>,
+<span class="syn-keyword">const</span> <span class="syn-variable">corvane</span> = <span class="syn-keyword">new</span> <span class="syn-function">CorvaneClient</span>({
+  <span class="syn-property">apiKey</span>: <span class="syn-variable">process</span>.<span class="syn-property">env</span>.<span class="syn-variable">CORVANE_SECRET_KEY</span>,
   <span class="syn-property">environment</span>: <span class="syn-string">"production"</span>,
 });
 
 <span class="syn-comment">// Execute a multi-currency treasury settlement</span>
-<span class="syn-keyword">const</span> <span class="syn-variable">settlement</span> = <span class="syn-keyword">await</span> <span class="syn-variable">prism</span>.<span class="syn-property">treasury</span>.<span class="syn-property">settlements</span>.<span class="syn-function">create</span>({
+<span class="syn-keyword">const</span> <span class="syn-variable">settlement</span> = <span class="syn-keyword">await</span> <span class="syn-variable">corvane</span>.<span class="syn-property">treasury</span>.<span class="syn-property">settlements</span>.<span class="syn-function">create</span>({
   <span class="syn-property">sourceAccount</span>: <span class="syn-string">"acct_prime_9421"</span>,
   <span class="syn-property">destinationAccount</span>: <span class="syn-string">"acct_meridian_0814"</span>,
   <span class="syn-property">amount</span>: { <span class="syn-property">value</span>: <span class="syn-number">45_000_000</span>, <span class="syn-property">currency</span>: <span class="syn-string">"EUR"</span> },

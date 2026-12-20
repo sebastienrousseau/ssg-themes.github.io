@@ -1,9 +1,9 @@
 ---
-name: "Kinetic"
+name: "Joinery"
 short_name: "KN"
 title: "Solutions by team | SaaS work platform theme"
-description: "Team-shaped entry points for a fictional work platform, from product and marketing to operations and engineering, in Kinetic's card layout."
-keywords: "kinetic solutions page, use case example"
+description: "Team-shaped entry points for a fictional work platform, from product and marketing to operations and engineering, in the SaaS theme's card layout."
+keywords: "joinery solutions page, use case example"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"

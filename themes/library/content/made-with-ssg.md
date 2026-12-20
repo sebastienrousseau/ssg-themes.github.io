@@ -1,8 +1,8 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "Made with Static Site Generator | Keystone"
-description: "How the Keystone site is built: Static Site Generator, no server code or forms, and the checks every build of the theme runs."
+name: "Voussoir"
+short_name: "Voussoir"
+title: "Made with Static Site Generator | Voussoir"
+description: "How the Voussoir site is built: Static Site Generator, no server code or forms, and the checks every build of the theme runs."
 keywords: "static site generator, library theme, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "How the Keystone site is built"
+headline: "How the Voussoir site is built"
 lead: "Why a library's documentation can be a set of static files."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -80,7 +80,7 @@ footer_tagline: "Sample content for the Library theme."
 ---
 ## The generator
 
-The Keystone pages are Markdown, built by
+The Voussoir pages are Markdown, built by
 [Static Site Generator](https://static-site-generator.com/) (SSG), an
 open-source generator written in Rust, into static HTML that describes
 the library in JSON-LD on every page.

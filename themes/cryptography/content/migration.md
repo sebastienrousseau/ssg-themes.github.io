@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Upgrading and switching ML-KEM libraries | Enclave"
-description: "What changes from Enclave 1.0 to 1.1, and how to move from another ML-KEM library while keeping keys and ciphertexts that follow FIPS 203."
+name: "Lattis"
+short_name: "Lattis"
+title: "Upgrading and switching ML-KEM libraries | Lattis"
+description: "What changes from Lattis 1.0 to 1.1, and how to move from another ML-KEM library while keeping keys and ciphertexts that follow FIPS 203."
 keywords: "migration, upgrade, breaking changes"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Upgrading to a new Enclave release"
+headline: "Upgrading to a new Lattis release"
 lead: "Key and ciphertext encodings stay fixed by FIPS 203, so upgrades change code, never stored keys."
 nav_migration: "true"
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave is free software under the MIT licence."
+licence_note: "Lattis is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -73,7 +73,7 @@ update the test.
 Keys and ciphertexts use the FIPS 203 encodings, so existing keys can be
 loaded as they are. Map the three calls:
 
-| Operation | Enclave |
+| Operation | Lattis |
 | :--- | :--- |
 | Key generation | `generate` |
 | Encapsulation | `encapsulate` |

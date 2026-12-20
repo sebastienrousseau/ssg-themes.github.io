@@ -4,7 +4,7 @@
 name = "Cycling"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Sports-club theme for cycling and training: a full-height ride video behind the club crest or wordmark that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages."
+description = "Cycling club theme: a club bar, a full-height ride video that stays still for reduced motion or data saving, a ride calendar with routes and pace grades, membership tiers, safety and kit pages, news and results, sponsors and a contact form."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/cycling/"
 
@@ -20,10 +20,10 @@ budget_kb = 20
 transfer_budget_kb = 1024
 allowed_origins = [
   "example.com",   # sample host and contact address
-  "cloudcdn.pro",  # sample social card image
+  "cloudcdn.pro",  # sample video, poster, banners and social card
 ]
 
-tags = ["club","sport","cycling","video","dark-mode","json-ld"]
+tags = ["club","sport","cycling","events","membership","video","dark-mode","json-ld"]
 features = ["dark-mode","json-ld","wcag-aaa","background-video"]
 
 [[authors]]

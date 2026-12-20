@@ -1,10 +1,34 @@
-# Changelog — Voxt
+# Changelog: IDE
 
 All notable changes to this theme. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+
+- Rebuilt as a product site for an AI code editor: Product, Docs, Pricing
+  and Changelog navigation with one Download action, an HTML editor
+  product shot, Plan to Ship workflow bands, models and privacy,
+  integrations, pricing, downloads with requirements, a release band, an
+  FAQ and a closing call to action.
+- The sample product is now Ondine, a fictional AI code editor, in
+  place of the theme's old name; links to real repositories and sites
+  were replaced with `example.com` addresses.
+
+### Added
+
+- Docs and Changelog pages in English and French, with breadcrumbs and
+  `BreadcrumbList` structured data.
+- Copy buttons for install commands, added by script so readers without
+  JavaScript never meet a dead control.
+
+### Removed
+
+- The abstract light-trail hero photograph and the terminal grid preview.
+
 ## [0.0.1] — 2026-08-29
 
-Initial release of the Voxt theme for Static Site Generator (SSG).
+Initial release of the theme (then named Voxt) for Static Site Generator (SSG).
 
 ### Added
 

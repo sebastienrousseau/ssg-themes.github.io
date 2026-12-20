@@ -1,9 +1,9 @@
 ---
-name: "Your Studio"
-short_name: "Your Studio"
-title: "About Your Studio: Who We Are and How We Work"
-description: "Your Studio is a small team of experienced practitioners who help growing businesses plan, decide and deliver, one client at a time."
-author: "Your Studio"
+name: "Hollin"
+short_name: "Hollin"
+title: "About Hollin: Who We Are and How We Work"
+description: "Hollin is a small team of experienced practitioners who help growing businesses plan, decide and deliver, one client at a time."
+author: "Hollin"
 date: "2026-01-15"
 news_publication_date: "2026-01-15"
 layout: "page"
@@ -14,7 +14,7 @@ changefreq: "monthly"
 eyebrow: "About"
 headline: "A small studio with long experience"
 lead: "Who we are, how we work, and what you can expect from us."
-brand_name: "Your Studio"
+brand_name: "Hollin"
 social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 social_image_width: "1200"
 social_image_height: "742"
@@ -25,7 +25,7 @@ form_origin: "https://example.com"
 org_type: "ProfessionalService"
 org_description: "A small independent studio: clear advice and careful work for growing businesses."
 copyright_year: "2026"
-copyright_holder: "Your Studio"
+copyright_holder: "Hollin"
 nav_1_label: "Home"
 nav_1_url: "/"
 nav_2_label: "About"
@@ -42,7 +42,7 @@ foot_4_label: "Terms of use"
 foot_4_url: "/terms/"
 nav_2_current: true
 ---
-Your Studio was set up to give growing businesses the kind of senior help that
+Hollin was set up to give growing businesses the kind of senior help that
 is usually only available to much larger ones. We keep the team small on
 purpose, so the person you meet is the person who does the work.
 
@@ -62,3 +62,6 @@ with clear milestones and a fixed price for each stage.
 
 If this sounds like the help you need, [get in touch](/contact/) and tell us a
 little about your business.
+
+Hollin is a fictional studio. This site is sample content for the Agency
+theme, and no real practice stands behind it.

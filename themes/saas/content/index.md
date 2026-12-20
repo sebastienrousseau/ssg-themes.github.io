@@ -1,9 +1,9 @@
 ---
-name: "Kinetic"
+name: "Joinery"
 short_name: "KN"
 title: "SaaS: a marketing theme for work platform software"
 description: "Show a product tour, features and pricing with a tabbed interface and sections for a team evaluating a shared workspace."
-keywords: "kinetic, ssg theme, saas marketing theme, work platform, static site generator"
+keywords: "joinery, ssg theme, saas marketing theme, work platform, static site generator"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -112,12 +112,12 @@ kin_product: "Product"
 
 ## What this theme is
 
-Kinetic is the marketing site of a fictional work platform. The product,
+Joinery is the marketing site of a fictional work platform. The product,
 the customers and the figures are illustrative: they exist to exercise the
 components, not to describe a real company.
 
 Multi-product SaaS sites usually reach for saturated gradients and very
-large type. Kinetic keeps both, but confines the gradients to decoration.
+large type. Joinery keeps both, but confines the gradients to decoration.
 Nothing legible is ever placed on one, because a gradient cannot be
 contrast-checked, and every colour that carries meaning comes from a token
 gated at AAA.

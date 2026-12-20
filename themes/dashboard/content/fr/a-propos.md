@@ -1,5 +1,5 @@
 ---
-name: "Control Centre"
+name: "Belvedere"
 author: "SSG Theme Suite"
 language: "fr-FR"
 lang_code: "FR"
@@ -18,7 +18,7 @@ base_path: "/dashboard/"
 en_current: ""
 fr_current: ' aria-current="true"'
 label_skip: "Aller au contenu principal"
-label_home: "Accueil de Control Centre"
+label_home: "Accueil de Belvedere"
 label_menu: "Menu"
 label_nav: "Tableau de bord"
 label_langs: "Langue"
@@ -48,7 +48,7 @@ snapshot_time: "2026-10-14 09:00 UTC"
 snapshot_note: "Vue en lecture seule d’une configuration capturée. Rien n’est en direct."
 slug_about: "a-propos"
 slug_contact: "contact"
-title: "À propos de Control Centre | Thème de tableau de bord"
+title: "À propos du thème Dashboard | Tableau de bord"
 description: "À quoi sert le thème Dashboard, comment fonctionnent son anneau d’état et sa palette de sévérité, et comment remplacer les données de démonstration."
 date: "2026-10-14"
 layout: "page"
@@ -60,7 +60,7 @@ lead: "Dashboard est un thème en forme de tableau de bord pour les rapports d�
 ---
 ## À quoi il sert
 
-Control Centre présente un rapport comme une console d’exploitation : une barre latérale de destinations, une barre supérieure avec la recherche et le mode de couleur, et une colonne principale qui commence par ce qui demande de l’attention. Viennent ensuite un anneau d’état entouré des systèmes concernés, une rangée de chiffres clés, et des panneaux pour les constats, les étapes et les tableaux.
+Le thème Dashboard présente un rapport comme une console d’exploitation : une barre latérale de destinations, une barre supérieure avec la recherche et le mode de couleur, et une colonne principale qui commence par ce qui demande de l’attention. Viennent ensuite un anneau d’état entouré des systèmes concernés, une rangée de chiffres clés, et des panneaux pour les constats, les étapes et les tableaux.
 
 La démonstration est le parc MCP d’Example Co., une entreprise fictive : trois agents, quatre serveurs sur des domaines d’exemple et des constats inventés. Remplacez-la par vos propres données.
 

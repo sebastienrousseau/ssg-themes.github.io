@@ -1,8 +1,8 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Example commands to copy and adapt | Fleet"
-description: "Fleet commands you can copy: clone one language only, check every clone for uncommitted work and mirror to a second host as a dry run."
+name: "Shoal"
+short_name: "Shoal"
+title: "Example commands to copy and adapt | Shoal"
+description: "Shoal commands you can copy: clone one language only, check every clone for uncommitted work and mirror to a second host as a dry run."
 keywords: "examples, commands"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,11 +16,11 @@ eyebrow: "Examples"
 headline: "Commands you can copy"
 lead: "Swap in your own account names."
 nav_docs: "true"
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -96,17 +96,17 @@ footer_tagline: "Sample content for the CLI theme."
 ## Clone only one language
 
 ```bash
-fleet clone your-account --lang go
+shoal clone your-account --lang go
 ```
 
 ## Check every clone for uncommitted work
 
 ```bash
-fleet exec -- git status --short
+shoal exec -- git status --short
 ```
 
 ## Mirror to a second host, as a dry run
 
 ```bash
-fleet mirror backup-host --dry-run
+shoal mirror backup-host --dry-run
 ```
