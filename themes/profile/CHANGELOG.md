@@ -7,6 +7,13 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- The `project` and `playlist` heroes take their heading, accessible
+  name and call-to-action labels from optional front-matter keys, so a
+  French or product page no longer repeats the built-in English heading.
+  Unset, both layouts render the same built-in English hero.
+- Every sample page has its own title (30 to 60 characters, `<topic> |
+  Alex Morgan`), description (70 to 160) and heading, unique across
+  the gallery and between English and French.
 - The theme is anonymous and named for its purpose: a personal profile
   site. The layouts name no site, person, product or host. The site's
   name, URL, product links, portrait, icons, social links, newsletter
@@ -15,7 +22,7 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   all come from page front matter; the README lists every key.
 - The sample content is a fictional person, Alex Morgan, in short
   English and French pages that exercise every layout, plus a landing
-  page with one translated sentence for each of the other 32 languages
+  page with one translated sentence for each of the other 33 languages
   in the menu. The sample content is MIT.
 - The hero portrait, client logos, store badge and favicon that shipped
   under `assets/` are gone; images come from the image CDN.

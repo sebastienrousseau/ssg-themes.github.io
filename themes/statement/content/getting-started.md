@@ -1,5 +1,5 @@
 ---
-title: "Get started with Statement | Statement"
+title: "Get started: install and parse camt.053 | Statement"
 description: "Install the package, parse a camt.053 statement, select the AC04 returns and generate the validated reversing entry in Python or the CLI."
 keywords: "install, quickstart, parse camt.053 python, generate reversing entry"
 author: "SSG Theme Suite"

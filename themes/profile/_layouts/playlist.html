@@ -264,9 +264,9 @@
         <section class="ap-hero pl-topper">
         <div class="pl-aurora" aria-hidden="true"><div class="pl-aurora-wrap"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
         <div class="pl-topper-panel">
-        <h1>Playlists</h1>
+        <h1>{{#if playlist_heading}}{{playlist_heading}}{{else}}Playlists{{/if}}</h1>
         <p class="sub">{{subtitle}}</p>
-        <a class="pl-jump" href="#latest">Hear the latest playlist</a>
+        <a class="pl-jump" href="#latest">{{#if playlist_jump_label}}{{playlist_jump_label}}{{else}}Hear the latest playlist{{/if}}</a>
         </div>
       </section>
 

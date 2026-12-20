@@ -3,10 +3,10 @@
 # Sample content for the Profile theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Alex Morgan : écrits, recherches et conférences"
+title: "Profile | Thème de profil pour chercheurs et auteurs"
 name: "Alex Morgan"
 subtitle: "Chercheuse et autrice indépendante. Le logiciel, les normes et l'art de les expliquer."
-description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
+description: "Profile est un thème de site personnel pour chercheurs et auteurs : articles, publications, conférences et projets réunis, avec une autrice fictive."
 layout: "index"
 permalink: "https://example.com/fr/"
 url: "https://example.com/profile/fr/"
@@ -19,7 +19,7 @@ hreflang: "fr"
 translation_key: "index"
 keywords: "profil, écriture, recherche, conférences, projets"
 tags: "profil, écriture, recherche, conférences, projets"
-category: "Writing"
+category: "Écriture"
 type: "website"
 menu: "active"
 image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
@@ -31,7 +31,7 @@ banner_alt: "Photographie abstraite d'exemple."
 banner_width: "1920"
 banner_height: "1187"
 hero_credentials: "<a href=\"/fr/a-propos/index.html\">Chercheuse et autrice indépendante</a> · <a href=\"/fr/recherche/index.html\">Autrice de publications d'exemple</a> · Intervenante lors d'<a href=\"/fr/speaking/index.html\">événements communautaires</a>"
-hero_headline: "Des notes sur le logiciel, les normes et l'art de les mettre par écrit."
+hero_headline: "Écrits, recherches et conférences d'Alex Morgan"
 hero_sub: "Écrits, recherches, conférences et projets d'une seule personne, au même endroit."
 hero_clock_caption: "Heure locale · Horloge d'exemple"
 promo_banner_title: "Une question sur une conférence, une publication ou un projet ?"
@@ -47,14 +47,14 @@ promo_banner_url: "https://example.com/"
 atom_link: "https://example.com/fr/rss.xml"
 item_guid: "https://example.com/fr/rss.xml"
 item_link: "https://example.com/fr/rss.xml"
-item_title: "Alex Morgan : écrits, recherches et conférences"
-item_description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
+item_title: "Profile | Thème de profil pour chercheurs et auteurs"
+item_description: "Profile est un thème de site personnel pour chercheurs et auteurs : articles, publications, conférences et projets réunis, avec une autrice fictive."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Alex Morgan : écrits, recherches et conférences"
-twitter_title: "Alex Morgan : écrits, recherches et conférences"
-twitter_description: "La page d'accueil d'exemple du thème Profile : un site personnel pour les écrits, recherches, conférences et projets d'une personne."
+twitter_title: "Profile | Thème de profil pour chercheurs et auteurs"
+twitter_description: "Profile est un thème de site personnel pour chercheurs et auteurs : articles, publications, conférences et projets réunis, avec une autrice fictive."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/"
@@ -73,8 +73,8 @@ portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJG
 me_url_1: "https://example.com/alex"
 me_url_2: ""
 me_url_3: ""
-sample_query_1: "Writing in public"
-sample_query_2: "Research notes and reading lists"
+sample_query_1: "Écrire en public"
+sample_query_2: "Notes de recherche et listes de lecture"
 sample_query_3: ""
 sample_query_4: ""
 print_footer: "example.com"
@@ -87,24 +87,24 @@ csp_style_src: ""
 csp_font_src: ""
 csp_media_src: ""
 social_1_url: "https://example.com/social"
-social_1_label: "Social"
-social_1_alt: "Social"
+social_1_label: "Réseaux sociaux"
+social_1_alt: "Réseaux sociaux"
 social_1_icon: "x-black.svg"
 social_2_url: "https://example.com/network"
-social_2_label: "Network"
-social_2_alt: "Network"
+social_2_label: "Réseau"
+social_2_alt: "Réseau"
 social_2_icon: "linkedin-black.svg"
 social_3_url: "https://example.com/blog"
 social_3_label: "Blog"
 social_3_alt: "Blog"
 social_3_icon: "medium-black.svg"
 social_4_url: "https://example.com/video"
-social_4_label: "Video"
-social_4_alt: "Video"
+social_4_label: "Vidéo"
+social_4_alt: "Vidéo"
 social_4_icon: "youtube-black.svg"
 newsletter_action: "https://example.com/newsletter"
 newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
-newsletter_placeholder: "you@example.com"
+newsletter_placeholder: "vous@example.com"
 footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
 signatures_url: "/trust/index.html"
 schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Alex Morgan est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Profile.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Écrits, recherches, conférences et projets d'Alex Morgan, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
@@ -164,19 +164,19 @@ site_software: "Static Site Generator, Rust"
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
 <h3>Écriture</h3>
 <p>Essais et notes sur le logiciel, les normes et l'art de les expliquer.</p>
-<a class="offer-link" href="/fr/articles/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/fr/articles/index.html">Lire les articles <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
 <h3>Recherche</h3>
 <p>Articles et rapports, chacun avec ses sources et un résumé lisible en une minute.</p>
-<a class="offer-link" href="/fr/recherche/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/fr/recherche/index.html">Voir la recherche <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card">
 <svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
 <h3>Projets</h3>
 <p>De petits outils libres, documentés pour que d'autres puissent les reprendre.</p>
-<a class="offer-link" href="/fr/projets/index.html">En savoir plus <span aria-hidden="true">&rsaquo;</span></a>
+<a class="offer-link" href="/fr/projets/index.html">Parcourir les projets <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 </div>
 </div>
@@ -186,22 +186,22 @@ site_software: "Static Site Generator, Rust"
 <section class="feat alt reveal" aria-labelledby="proof">
 <div class="wrap">
 <p class="feat-eyebrow">En bref</p>
-<h2 id="proof" class="feat-headline center">Un aperçu du parcours.</h2>
+<h2 id="proof" class="feat-headline center">Ce que contient ce site d'exemple.</h2>
 <section class="proof-rail" aria-label="Chiffres d'exemple">
 <div class="kpi-cell">
-  <span class="kpi-cell-value">24</span>
-  <span class="kpi-cell-label">Articles</span>
+  <span class="kpi-cell-value">1</span>
+  <span class="kpi-cell-label">Article</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value">6</span>
+  <span class="kpi-cell-value">2</span>
   <span class="kpi-cell-label">Publications</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value">12</span>
-  <span class="kpi-cell-label">Conférences</span>
+  <span class="kpi-cell-value">3</span>
+  <span class="kpi-cell-label">Formats d'intervention</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value">5</span>
+  <span class="kpi-cell-value">2</span>
   <span class="kpi-cell-label">Projets</span>
 </div>
 </section>

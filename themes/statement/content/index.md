@@ -1,6 +1,6 @@
 ---
-title: "Statement | Bank statement processing website template for SSG"
-description: "Explain statement parsing, filters and reversal workflows through practical examples for finance operations and integration teams."
+title: "Statement | Bank-statement parser theme for SSG"
+description: "Statement is a product-site theme for a bank-statement parser: a camt.053 home page, a CLI terminal sample, feature tiles and reference pages."
 keywords: "bank statement parser, camt.053, camt.052, camt.054, ISO 20022, reversing entry, Python"
 author: "SSG Theme Suite"
 date: "2026-12-08"

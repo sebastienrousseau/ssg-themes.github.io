@@ -1,6 +1,6 @@
 # Profile
 
-A personal profile theme for one person's writing, research, talks and projects. Twelve editorial layouts share one shell with a hash-strict Content Security Policy, per-page JSON-LD graphs, a light and dark token system, a service worker, an on-site search runtime and a language menu for 34 locales.
+A personal profile theme for one person's writing, research, talks and projects. Twelve editorial layouts share one shell with a hash-strict Content Security Policy, per-page JSON-LD graphs, a light and dark token system, a service worker, an on-site search runtime and a language menu for 35 locales.
 
 - **Demo:** <https://themes.static-site-generator.com/profile/>
 - **Licence:** MIT, sample content included
@@ -33,7 +33,7 @@ A personal profile theme for one person's writing, research, talks and projects.
 | `thank-you` | After a form is sent | `/thanks/` |
 | `page`, `link` (and its `404` alias) | Prose pages and policies | `/editorial/`, `/privacy/`, `/404/` |
 
-The sample person, Alex Morgan, is fictional. English and French are complete and paired by `translation_key`; each of the other 32 languages in the menu has a short landing page with one translated sentence (right-to-left for Arabic, Hebrew and Persian).
+The sample person, Alex Morgan, is fictional. English and French are complete and paired by `translation_key`; each of the other 33 languages in the menu has a short landing page with one translated sentence (right-to-left for Arabic, Hebrew and Persian).
 
 ## Branding a site
 
@@ -64,7 +64,9 @@ Pages using the `index` layout: `hero_credentials` (raw HTML), `hero_headline`, 
 
 Pages using `contact`: `form_action`, `contact_email`, `contact_message_placeholder`, `contact_kpi_N_value` and `contact_kpi_N_label` (N = 1 to 3), `contact_verified_url`, `contact_verified_label`, `contact_editorial_url`, `contact_editorial_label`, `brand_first_name`, `recaptcha` (a placeholder key skips the widget).
 
-Pages using `articles`, `papers`, `playlist` or `project`: `collection_about`, the JSON-LD `about` text. Pages using `papers` or `project`: `faq_entities`, the JSON array of the FAQPage's questions (escaped as for `schema_graph`; empty leaves the FAQPage out). Pages using `playlist`: `playlist_collection`, the raw HTML of the board under the intro.
+Pages using `articles`, `papers`, `playlist` or `project`: `collection_about`, the JSON-LD `about` text. Pages using `papers` or `project`: `faq_entities`, the JSON array of the FAQPage's questions (escaped as for `schema_graph`; empty leaves the FAQPage out). Pages using `playlist`: `playlist_collection`, the raw HTML of the board under the intro, and the optional `playlist_heading` and `playlist_jump_label` (unset, the hero reads "Playlists" and "Hear the latest playlist").
+
+Pages using `project` may set their own rotating hero: `hero_title_lead`, `hero_title_word_1` to `hero_title_word_4`, `hero_title_label` (the heading's accessible name), `hero_contact_url`, `hero_contact_label` and `hero_catalog_label`. When `hero_title_lead` is unset the layout renders its built-in English hero, so a site that sets none of these keys gets the same page as before. Keep the lead and the four words under 70 characters together: the first word is repeated to close the loop, and search engines read every word as the heading.
 
 The required keys every page carries are declared in `content/content.schema.toml`: `title`, `description`, `layout`, `permalink`, `date`, `language`, `image`, `translation_key`.
 
