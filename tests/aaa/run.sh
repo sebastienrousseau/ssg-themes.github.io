@@ -85,6 +85,7 @@ node tests/aaa/composition-selftest.mjs
 node tests/aaa/targets-selftest.mjs
 node tests/aaa/focus-selftest.mjs
 node tests/aaa/modes-selftest.mjs
+node tests/aaa/content-first-selftest.mjs
 node tests/aaa/modes.mjs
 
 # The page-walking gates run in AAA_BATCHES groups, each in its own browser.
@@ -142,9 +143,13 @@ run_batched() {
 # fonts: the computed family of every text-bearing element, form control,
 # code block and inline SVG text on every page, against the two Skeletonic
 # stacks (see tests/aaa/fonts.mjs). About 45 s for the whole site.
-for suite in ${AAA_SUITES:-a11y reflow focus gradient composition fonts}; do
+#
+# content-first: the h1 and opening paragraph come first in the DOM, sit
+# above the fold at 390x844 uncovered, are set at 16px/1.5 or more, and
+# render with JavaScript off (see tests/aaa/content-first.mjs).
+for suite in ${AAA_SUITES:-a11y reflow focus gradient composition fonts content-first}; do
   case "${suite}" in
-    a11y | reflow | focus | gradient | composition | fonts) run_batched "${suite}" ;;
+    a11y | reflow | focus | gradient | composition | fonts | content-first) run_batched "${suite}" ;;
     *) echo "error: unknown AAA suite '${suite}'" >&2; exit 1 ;;
   esac
 done

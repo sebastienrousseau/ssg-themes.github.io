@@ -42,11 +42,13 @@ Lighthouse):
 | `make check-structure` | manifests, layouts, translations (`scripts/validate.py`) |
 | `make check-contrast` | colour tokens at WCAG AAA (`scripts/contrast.py`) |
 | `make check-wordlist` | the packed Diceware lists decode byte for byte |
+| `make check-copy` | reading ease (Flesch EN, Kandel-Moles FR), sentence and paragraph length, answer-first lead, no throat-clearing (`scripts/readability.py`) |
 | `make check-weight` | gzipped page weight and third-party requests |
 | `make check-chrome` | one header, footer and asset set per theme and locale |
 | `make check-audit` | `ssg audit` over the built output |
 | `make check-responsive` | 13 viewports x 2 schemes: layout, interaction, semantics, axe |
-| `make check-aaa` | painted contrast, target size, reflow, focus |
+| `make check-aaa` | painted contrast, target size, reflow, focus, fonts, content first |
+| `make check-readability` | `check-copy` plus the content-first browser probe (`tests/aaa/content-first.mjs`) |
 | `make check-links` | internal links (linkinator) |
 | `make check-pa11y` | axe and HTML_CodeSniffer at WCAG2AAA |
 | `make check-schema` | JSON-LD on every page |

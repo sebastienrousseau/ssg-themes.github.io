@@ -40,6 +40,7 @@ help:
 	@echo "  make build-ide        Build the IDE theme"
 	@echo "  make build-banking    Build the Banking theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
+	@echo "  make check-readability Readability and content-first gates on the build"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
 	@echo "  make clean            Remove build output"
 	@echo "  make screenshots      Recapture the gallery screenshots from the build"
@@ -145,7 +146,7 @@ build-banking:
 
 # `check-weight` needs a build to inspect, so it depends on one. The other
 # two gates read source and run standalone.
-check: test check-structure check-contrast check-wordlist build check-weight check-sri check-a11y-report check-chrome check-audit check-responsive check-aaa check-links check-pa11y check-schema
+check: test check-structure check-contrast check-wordlist build check-copy check-weight check-sri check-a11y-report check-chrome check-audit check-responsive check-aaa check-links check-pa11y check-schema
 	@echo "All gates passed."
 
 # Unit tests for the scripts that rewrite built HTML, and for the theme
@@ -224,6 +225,20 @@ check-aaa:
 .PHONY: check-fonts
 check-fonts:
 	@AAA_SUITES=fonts AAA_BATCHES=1 bash tests/aaa/run.sh
+
+# Readability and content first, on the built site. check-copy reads the
+# words of every page (scripts/readability.py: reading ease, sentence and
+# paragraph length, the answer in the first 50 words, no throat-clearing);
+# content-first.mjs reads the layout in a browser at 390x844 and 1440x900
+# and with JavaScript off (the h1 and opening paragraph first, above the
+# fold, at 16px/1.5, uncovered). Themes awaiting their rewrite report as
+# PENDING. content-first is also part of check-aaa.
+.PHONY: check-copy check-readability
+check-copy:
+	@$(PYTHON) scripts/readability.py
+
+check-readability: check-copy
+	@AAA_SUITES=content-first AAA_BATCHES=$${AAA_BATCHES:-4} bash tests/aaa/run.sh
 
 # axe + htmlcs at WCAG2AAA over every built page. The two runners disagree
 # often enough to be worth running both, and neither overlaps much with the
