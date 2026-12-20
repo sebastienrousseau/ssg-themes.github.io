@@ -5,7 +5,7 @@
 
 title: "Déclaration d'accessibilité | Academic"
 name: 'L’accessibilité de ce site'
-subtitle: 'Pour un site que chacun peut lire et utiliser.'
+subtitle: 'Ce site veut servir chaque lecteur. Voici ce qu’il fait, ce qui reste à améliorer et comment signaler un obstacle.'
 description: "Comment le site d'exemple de Nora Valcourt sert chaque lecteur : WCAG 2.2 AA, contraste AAA du texte, lien d'évitement, menus au clavier, cibles de 44 px."
 layout: "link"
 permalink: "https://example.com/fr/accessibilite/"
@@ -129,7 +129,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -174,32 +174,34 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
-Nora Valcourt veut que chacun puisse utiliser ce site, quels que soient l’appareil, le navigateur ou la technologie d’assistance employés. Cette déclaration dit ce que fait le site, où il reste en deçà et comment signaler un problème.
+Nora Valcourt veut que chacun puisse utiliser ce site. Peu importe l’appareil, le navigateur ou la technologie d’assistance employés. On appelle ainsi les outils comme les lecteurs d’écran, les contacteurs ou les loupes.
 
 ## Ce que le site fait pour vous
 
-Le site vise la conformité aux règles pour l’accessibilité des contenus web (WCAG) 2.2 au niveau AA, avec un contraste du texte tenu au niveau AAA. Concrètement, vous pouvez :
+Le site vise le niveau AA des règles pour l’accessibilité des contenus web (WCAG) 2.2. Les WCAG sont la norme internationale en la matière. Le contraste du texte va plus loin et atteint le niveau AAA. Concrètement, vous pouvez :
 
-- parcourir chaque page au clavier, en commençant par un lien d’évitement vers le contenu principal ;
+- parcourir chaque page au clavier, en partant d’un lien d’évitement vers le contenu principal ;
 - ouvrir chaque menu et sous-menu au clavier, et le refermer avec Échap ;
 - utiliser un lecteur d’écran, grâce aux régions, à un seul titre principal par page et à des titres dans l’ordre ;
-- agrandir jusqu’à 400 % et lire sans défilement horizontal ;
+- agrandir jusqu’à 400 % et lire sans défilement horizontal ;
 - choisir un thème clair ou sombre, ou suivre le réglage de votre système ;
-- réduire les animations : elles s’arrêtent lorsque votre système demande moins de mouvement ;
-- toucher chaque commande sans peine, chaque cible mesurant au moins 44 × 44 pixels.
+- réduire les animations : elles s’arrêtent quand votre système demande moins de mouvement ;
+- toucher chaque commande sans peine, car chaque cible mesure au moins 44 × 44 pixels.
 
-## Ce qui reste à améliorer
+## Ce qui reste à améliorer sur le site
 
 Certaines parties ne sont pas encore pleinement accessibles :
 
-- les lecteurs de musique intégrés viennent d’un service tiers et ne se chargent qu’à votre demande ; leurs commandes échappent à ce site ;
-- les schémas générés à partir de texte gardent ce texte dans la page, mais un schéma complexe peut rester difficile à suivre avec un lecteur d’écran ;
-- les fichiers PDF liés depuis les pages de recherche ne sont pas forcément balisés pour les technologies d’assistance.
+- les lecteurs de musique intégrés viennent d’un service tiers et ne se chargent qu’à votre demande ; ce site ne maîtrise pas leurs commandes ;
+- les schémas tirés d’un texte gardent ce texte dans la page, mais un schéma complexe peut rester difficile à suivre au lecteur d’écran ;
+- les PDF liés depuis les pages de recherche n’ont pas toujours le balisage que lisent les technologies d’assistance.
 
-## Comment c’est vérifié
+## Comment l’accessibilité est vérifiée
 
-Avant chaque mise en ligne, chaque page est testée pour le contraste réellement affiché dans les deux thèmes, la taille des cibles, l’ordre des titres et la réorganisation du contenu sur onze largeurs, ainsi qu’avec deux outils automatiques de vérification WCAG. Les tests automatiques laissent passer ce qu’une personne remarque : vos signalements comptent.
+Avant chaque mise en ligne, des tests passent sur chaque page. Ils mesurent le contraste affiché dans les deux thèmes, la taille des cibles et l’ordre des titres. Ils vérifient aussi que la page tient sans défilement horizontal sur onze largeurs. Deux outils automatiques de vérification WCAG complètent l’ensemble.
+
+Les tests automatiques ratent ce qu’une personne remarque. Vos signalements comptent donc.
 
 ## Signaler un obstacle
 
-Si quelque chose vous gêne, décrivez-le sur la [page de contact](/fr/contact/index.html) : la page, ce que vous cherchiez à faire et le navigateur ou la technologie d’assistance utilisés. Vous recevrez une réponse sous quelques jours ouvrés.
+Si quelque chose vous gêne, décrivez-le sur la [page de contact](/fr/contact/index.html). Indiquez la page, ce que vous cherchiez à faire et le navigateur ou la technologie d’assistance utilisés. Vous recevrez une réponse sous quelques jours ouvrés.

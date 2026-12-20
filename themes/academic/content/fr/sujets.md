@@ -5,7 +5,7 @@
 
 title: "Sujets : de l’écriture à l’enseignement | Academic"
 name: "Sujets : tout, par thème"
-subtitle: "Tout, regroupé par sujet."
+subtitle: "Tous les articles, notes, conférences et outils du site, rangés en cinq thèmes."
 description: "Le travail de Nora Valcourt en cinq thèmes : écrire en public, méthodes de recherche, logiciels de recherche, normes et enseignement."
 layout: "page"
 page_no_hero: "true"
@@ -130,7 +130,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -176,12 +176,12 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 ---
 
 <section class="newsroom topic-hub">
-<nav aria-label="Fil d’Ariane" class="topic-breadcrumb"><a href="/fr/index.html">Accueil</a> &middot ; <span aria-current="page">Sujets</span></nav>
+<nav aria-label="Fil d’Ariane" class="topic-breadcrumb"><a href="/fr/index.html">Accueil</a> &middot; <span aria-current="page">Sujets</span></nav>
 <header class="newsroom-section-head topic-hub-head" data-reveal>
 <p class="newsroom-kicker">THÈMES</p>
 <h1>Sujets</h1>
-<p class="topic-lede">Les lecteurs arrivent souvent avec une question plutôt qu’avec un titre. Les cinq thèmes ci-dessous regroupent tous les contenus du site, pour suivre un fil d’une courte note à une publication complète.</p>
-<p class="topic-glossary">Vous cherchez un mot plutôt qu’un thème ? La <a href="/fr/etiquettes/index.html">page des étiquettes</a> présente le vocabulaire fixe sous lequel chaque article est classé.</p>
+<p class="topic-lede">Chaque article, note, conférence ou outil du site appartient à l’un de ces cinq thèmes. Choisissez-en un et suivez le fil, de la courte note à la publication complète.</p>
+<p class="topic-glossary">Vous cherchez un mot plutôt qu’un thème ? La <a href="/fr/etiquettes/index.html">page des étiquettes</a> donne la liste fixe des mots qui servent à classer les articles.</p>
 <nav class="topic-chips" aria-label="Aller à un thème"><a class="topic-chip" href="#writing">Écrire en public</a><a class="topic-chip" href="#methods">Méthodes de recherche</a><a class="topic-chip" href="#software">Logiciels de recherche</a><a class="topic-chip" href="#standards">Normes et spécifications</a><a class="topic-chip" href="#teaching">Enseignement et conférences</a></nav>
 </header>
 
@@ -191,7 +191,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <header class="topic-pillar-head"><p class="newsroom-kicker">THÈME</p><h2>Écrire en public</h2><p class="topic-pillar-lede">Publier un travail en cours : notes datées, premiers lecteurs et corrections faites au grand jour.</p></header>
 <div class="newsroom-grid">
 <article class="newsroom-card"><a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" tabindex="-1" aria-label="Notes sur l’écriture en public"><img src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">ÉCRITURE · ARTICLE</span><h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l’écriture en public</a></h3><p class="newsroom-excerpt">Une année de brouillons ouverts, et ce qui a changé quand chaque note a porté une date.</p><p class="newsroom-meta">Commencer ici</p></div></article>
-<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/editorial/index.html" tabindex="-1" aria-label="Charte éditoriale"><img src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">ÉCRITURE · CHARTE</span><h3><a href="/fr/editorial/index.html">Charte éditoriale</a></h3><p class="newsroom-excerpt">Comment chaque article est sourcé, daté, relu et corrigé.</p><p class="newsroom-meta">Charte</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/editorial/index.html" tabindex="-1" aria-label="Charte éditoriale"><img src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">ÉCRITURE · CHARTE</span><h3><a href="/fr/editorial/index.html">Charte éditoriale</a></h3><p class="newsroom-excerpt">Sources, date, relecture et corrections : la règle suivie pour chaque article.</p><p class="newsroom-meta">Charte</p></div></article>
 <article class="newsroom-card"><a class="newsroom-card-media" href="/fr/articles/index.html" tabindex="-1" aria-label="Tous les articles"><img src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">ÉCRITURE · ARCHIVES</span><h3><a href="/fr/articles/index.html">Tous les articles</a></h3><p class="newsroom-excerpt">Tous les essais et notes du site, du plus récent au plus ancien.</p><p class="newsroom-meta">Archives</p></div></article>
 </div>
 </section>
@@ -214,7 +214,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 </section>
 
 <section class="topic-pillar" id="standards" data-reveal>
-<header class="topic-pillar-head"><p class="newsroom-kicker">THÈME</p><h2>Normes et spécifications</h2><p class="topic-pillar-lede">Transformer une spécification en un référentiel qu’une équipe peut tester.</p></header>
+<header class="topic-pillar-head"><p class="newsroom-kicker">THÈME</p><h2>Normes et spécifications</h2><p class="topic-pillar-lede">Faire d’une spécification une liste qu’une équipe peut tester.</p></header>
 <div class="newsroom-grid">
 <article class="newsroom-card"><a class="newsroom-card-media" href="/fr/recherche/index.html" tabindex="-1" aria-label="Lire une norme sans s’y perdre"><img src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">NORMES · NOTE</span><h3><a href="/fr/recherche/index.html">Lire une norme sans s’y perdre</a></h3><p class="newsroom-excerpt">La méthode de la liste de contrôle, avec un exemple conforme et un exemple non conforme par exigence.</p><p class="newsroom-meta">Note de recherche</p></div></article>
 <article class="newsroom-card"><a class="newsroom-card-media" href="/fr/etudes-de-cas/index.html" tabindex="-1" aria-label="Une norme lue de trois façons"><img src="https://cloudcdn.pro/stocks/images/research-paper-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">NORMES · ÉTUDE DE CAS</span><h3><a href="/fr/etudes-de-cas/index.html">Une norme lue de trois façons</a></h3><p class="newsroom-excerpt">Comment trois équipes ont transformé leurs désaccords en cas de test communs.</p><p class="newsroom-meta">Étude de cas</p></div></article>

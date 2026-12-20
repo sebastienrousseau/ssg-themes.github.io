@@ -5,7 +5,7 @@
 
 title: "Papers: reports and research notes | Academic"
 name: "Papers"
-subtitle: "Reports and research notes, each with a plain-language summary."
+subtitle: "Every paper, report and research note by Nora Valcourt, newest first. Each one has a plain-language summary and a link to its sources."
 description: "Every paper, report and research note by Nora Valcourt in one list, newest first, each with a plain-language summary and its sources."
 layout: "page"
 crumb_label: "Papers"
@@ -148,7 +148,7 @@ announce_url: '/toolkit-docs/index.html'
 ---
 
 <section class="newsroom papers">
-<p class="cat-lede">Every paper, report and research note in one list, newest first. Each one has a plain-language summary and its sources. All four are fictional samples for the Academic theme.</p>
+<p class="cat-lede">All four entries are fictional samples for the Academic theme. Two are reports with a PDF; two are short notes you can read on the page.</p>
 <div class="books-shelf">
 <article class="book book-no-cover">
 <div class="book-body">
@@ -156,7 +156,7 @@ announce_url: '/toolkit-docs/index.html'
 <h2 class="book-title"><a href="/research/index.html">Writing Down What a System Does: Behavioural Documentation for Research Software</a></h2>
 <p class="book-meta"><time datetime="2026-03-02">March 2026</time> &middot; Sample publisher</p>
 <p class="book-meta book-meta-faint">English · PDF · 24 pages · Sample file</p>
-<p class="book-excerpt">What to write down about a tool’s behaviour, where to keep it and how a reviewer checks each claim against the code.</p>
+<p class="book-excerpt">What to write down about a tool, where to keep it and how a reviewer checks each claim against the code.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/research/index.html">Read the summary</a> <a class="pill ghost no-chev" href="/case-studies/index.html">See the case study</a></p>
 </div>
 </article>
@@ -166,7 +166,7 @@ announce_url: '/toolkit-docs/index.html'
 <h2 class="book-title"><a href="/topics/index.html#standards">Reading a Standard Without Getting Lost: A Checklist Method</a></h2>
 <p class="book-meta"><time datetime="2026-01-19">January 2026</time> &middot; Self-published</p>
 <p class="book-meta book-meta-faint">English · HTML · 12 minutes · Free to read</p>
-<p class="book-excerpt">Turning a specification into a checklist a team can test against, with one passing and one failing example per requirement.</p>
+<p class="book-excerpt">How to turn a specification into a checklist a team can test. Each requirement gets one passing and one failing example.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/topics/index.html#standards">Read the note</a> <a class="pill ghost no-chev" href="/speaking/index.html">The workshop</a></p>
 </div>
 </article>
@@ -186,10 +186,10 @@ announce_url: '/toolkit-docs/index.html'
 <h2 class="book-title"><a href="/topics/index.html#teaching">Teaching Reproducible Analysis in One Term</a></h2>
 <p class="book-meta"><time datetime="2025-06-30">June 2025</time> &middot; Sample college press</p>
 <p class="book-meta book-meta-faint">English · PDF · 18 pages · Sample file</p>
-<p class="book-excerpt">A ten-week lab course from first commit to a fully rerunnable report, with three graded exercises.</p>
+<p class="book-excerpt">A ten-week lab course that runs from a first commit to a report anyone can rerun. It has three graded exercises.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/topics/index.html#teaching">Read the summary</a> <a class="pill ghost no-chev" href="/topics/index.html#teaching">Teaching and talks</a></p>
 </div>
 </article>
 </div>
-<p class="link-row"><a href="/research/index.html">Recent research notes on the Research page ›</a></p>
+<p class="link-row"><a href="/research/index.html">Read the latest research notes ›</a></p>
 </section>

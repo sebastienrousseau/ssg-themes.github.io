@@ -5,7 +5,7 @@
 
 title: "Privacy notice: no cookies, no trackers | Academic"
 name: 'Privacy statement'
-subtitle: 'Your privacy is important to us.'
+subtitle: 'This site sets no cookies and runs no trackers. It uses your details only to answer a message or send a newsletter you asked for.'
 description: "Nora Valcourt's sample site sets no cookies and loads no trackers. Contact messages are used only to reply, and players load only on request."
 layout: "link"
 permalink: "https://example.com/privacy/"
@@ -147,36 +147,46 @@ _Last updated: 11 May 2026._
 
 ## Who is responsible
 
-Nora Valcourt runs this site and decides how the little personal data it receives is used. This is a sample notice for a fictional person: a site built from this theme replaces it with its own name and address.
+Nora Valcourt runs this site. She decides how it uses the little personal data it receives. Nora is a fictional person, and this is a sample notice. A site built from this theme puts its own name and address here.
 
-## What the site processes, and why
+## What the site collects, and why
 
 ### Reading the site
 
-You can read every page without giving any personal data. The site sets no cookies, runs no analytics and loads no advertising or tracking scripts. Like any web server, the host keeps short technical logs (address, time, page requested) to deliver pages and stop abuse.
+You can read every page without giving any personal data. The site sets no cookies and runs no analytics. It loads no advertising or tracking scripts.
+
+Like any web server, the host keeps short technical logs: your address, the time and the page you asked for. The host uses them to deliver pages and stop abuse.
 
 ### Writing through the contact form
 
-When you send the [contact form](/contact/index.html), your name, email address, subject and message go to the form service named in the form, only so that a reply can be sent. A spam check from Google reCAPTCHA loads on the contact page only when the site sets its own key; this sample does not.
+When you send the [contact form](/contact/index.html), the form service named in the form receives your name, email address, subject and message. Nora uses them only to reply to you.
+
+The contact page can also load a spam check, Google reCAPTCHA. It loads only when a site sets its own key, and this sample sets none.
 
 ### Signing up for the newsletter
 
-The sign-up form in the footer sends your email address to the newsletter service, only to send the newsletter. Each issue carries a link to unsubscribe.
+The sign-up form in the footer sends your email address to the newsletter service. The service uses it only to send you the newsletter. Every issue has a link to unsubscribe.
 
-## Storage on your device
+## What the site keeps on your device
 
-The site keeps up to three preferences in your browser's local storage, and never sends them anywhere: your colour scheme, the reading lens you chose on the home page, and the assistant you picked on the toolkit page. When the site is served from the root of its own domain, a service worker also keeps copies of pages you have visited so they open offline. You can clear both in your browser's settings at any time.
+Your browser can keep up to three settings in its local storage, a small store on your own device. The site never sends them anywhere:
 
-## Services that load only when needed
+- your colour scheme;
+- the reading lens you chose on the home page;
+- the assistant you picked on the toolkit page.
 
-- Images come from the cloudcdn.pro image service.
-- A music player is requested from its provider only when you press play on the playlists page.
-- A diagram library is loaded from cdn.jsdelivr.net only on a page that holds a diagram.
+A site served from the root of its own domain also runs a service worker. This small script keeps copies of the pages you visited, so they open offline. You can clear the settings and the copies in your browser at any time.
+
+## Outside services, loaded only when needed
+
+- The cloudcdn.pro image service sends the images.
+- The playlists page asks a provider for its music player only when you press play.
+- A page with a diagram loads a diagram library from cdn.jsdelivr.net. Other pages do not.
 
 ## Your rights
 
-You can ask to see, correct or delete any personal data held about you, or object to its use, by writing through the [contact page](/contact/index.html). You can also complain to your data protection authority.
+You can ask to see, correct or delete the personal data the site holds about you. You can also object to its use. Write through the [contact page](/contact/index.html) to do so. You can also complain to your data protection authority.
 
 ## Changes to this notice
 
-When this notice changes, the date at the top changes with it, and a significant change is listed in the [editorial policy](/editorial/index.html)'s revision history.
+The date at the top changes whenever this notice changes. The revision history in the [editorial policy](/editorial/index.html) lists any significant change.

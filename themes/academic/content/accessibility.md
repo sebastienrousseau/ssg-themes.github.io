@@ -5,7 +5,7 @@
 
 title: "Accessibility statement | Academic"
 name: 'Accessibility on this site'
-subtitle: 'Dedicated to a site that everyone can read and use.'
+subtitle: 'This site aims to work for every reader. Here is what it does, where it falls short and how to report a barrier.'
 description: "How Nora Valcourt's sample site works for every reader: WCAG 2.2 AA with AAA text contrast, a skip link, keyboard menus and 44-pixel targets."
 layout: "link"
 permalink: "https://example.com/accessibility/"
@@ -143,32 +143,34 @@ announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
 ---
 
-Nora Valcourt wants every reader to be able to use this site, whatever device, browser or assistive technology they rely on. This statement says what the site does, where it still falls short and how to report a problem.
+Nora Valcourt wants everyone to be able to use this site. That holds whatever device, browser or assistive technology you use. Assistive technology means tools such as screen readers, switches or magnifiers.
 
 ## What the site does for you
 
-The site aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA, with text contrast held to level AAA. In practice you can:
+The site aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. WCAG is the international standard for accessible web pages. Text contrast goes further and meets level AAA. In practice you can:
 
 - move through every page with a keyboard, starting from a skip link to the main content;
 - open every menu and submenu with the keyboard, and close it with Escape;
-- use a screen reader, with landmarks, a single top-level heading per page and headings in order;
+- use a screen reader, with landmarks, one top-level heading per page and headings in order;
 - zoom to 400 per cent and read without scrolling sideways;
 - choose a light or dark colour scheme, or follow your system setting;
 - reduce motion: animations stop when your system asks for less motion;
 - tap any control easily, as every target is at least 44 by 44 pixels.
 
-## Where it still falls short
+## Where the site still falls short
 
 Some parts are not yet fully accessible:
 
-- embedded music players come from a third party and load only when you ask for them; their controls are outside this site's control;
+- embedded music players come from a third party and load only when you ask; this site does not control them;
 - diagrams drawn from text keep that text in the page, but a complex diagram may still be hard to follow with a screen reader;
-- PDF files linked from the research pages may not be tagged for assistive technology.
+- PDF files linked from the research pages may lack the tags that assistive technology reads.
 
-## How this is checked
+## How accessibility is checked
 
-Every page is tested before release for rendered contrast in both colour schemes, target size, heading order and reflow at eleven widths, and with two automated WCAG checkers. Automated tests miss things a person notices, so reports from readers matter.
+Each page goes through tests before release. They measure contrast as rendered in both colour schemes, target size and heading order. They also check reflow, which means the page fits without sideways scrolling, at eleven widths. Two automated WCAG checkers run as well.
 
-## Tell us about a barrier
+Automated tests miss things a person notices. That is why reports from readers matter.
 
-If something gets in your way, please describe it on the [contact page](/contact/index.html): the page, what you were trying to do and the browser or assistive technology you use. You should get a reply within a few working days.
+## Report a barrier
+
+If something gets in your way, describe it on the [contact page](/contact/index.html). Say which page, what you were trying to do and which browser or assistive technology you use. You should get a reply within a few working days.

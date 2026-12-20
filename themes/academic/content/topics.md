@@ -5,7 +5,7 @@
 
 title: "Topics: five subjects, from writing to teaching | Academic"
 name: "Topics: everything by subject"
-subtitle: "Everything, grouped by subject."
+subtitle: "Every article, note, talk and tool on the site, sorted into five subjects."
 description: "Nora Valcourt's work grouped into five subjects: writing in public, research methods, research software, standards and teaching."
 layout: "page"
 page_no_hero: "true"
@@ -149,8 +149,8 @@ announce_url: '/toolkit-docs/index.html'
 <header class="newsroom-section-head topic-hub-head" data-reveal>
 <p class="newsroom-kicker">SUBJECTS</p>
 <h1>Topics</h1>
-<p class="topic-lede">Readers often arrive with a question rather than a title. The five subjects below group every piece on the site, so you can follow one thread from a short note to a full paper.</p>
-<p class="topic-glossary">Looking for one word rather than a subject? The <a href="/tags/index.html">tags page</a> lists the fixed vocabulary each article is filed under.</p>
+<p class="topic-lede">Every article, note, talk and tool on this site sits under one of five subjects. Pick a subject to follow one thread, from a short note to a full paper.</p>
+<p class="topic-glossary">Need a single word rather than a subject? The <a href="/tags/index.html">tags page</a> lists the fixed words that sort each article.</p>
 <nav class="topic-chips" aria-label="Jump to a subject"><a class="topic-chip" href="#writing">Writing in public</a><a class="topic-chip" href="#methods">Research methods</a><a class="topic-chip" href="#software">Research software</a><a class="topic-chip" href="#standards">Standards and specifications</a><a class="topic-chip" href="#teaching">Teaching and talks</a></nav>
 </header>
 
@@ -160,7 +160,7 @@ announce_url: '/toolkit-docs/index.html'
 <header class="topic-pillar-head"><p class="newsroom-kicker">SUBJECT</p><h2>Writing in public</h2><p class="topic-pillar-lede">How to publish work in progress: dated notes, early readers and corrections made in the open.</p></header>
 <div class="newsroom-grid">
 <article class="newsroom-card"><a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" tabindex="-1" aria-label="Notes on writing in public"><img src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">WRITING · ARTICLE</span><h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public</a></h3><p class="newsroom-excerpt">A year of open drafts, and what changed when every note carried a date.</p><p class="newsroom-meta">Start here</p></div></article>
-<article class="newsroom-card"><a class="newsroom-card-media" href="/editorial/index.html" tabindex="-1" aria-label="Editorial standards"><img src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">WRITING · POLICY</span><h3><a href="/editorial/index.html">Editorial standards</a></h3><p class="newsroom-excerpt">How every article is sourced, dated, reviewed and corrected.</p><p class="newsroom-meta">Policy</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/editorial/index.html" tabindex="-1" aria-label="Editorial standards"><img src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">WRITING · POLICY</span><h3><a href="/editorial/index.html">Editorial standards</a></h3><p class="newsroom-excerpt">How each article gets its sources, its date, a review and its corrections.</p><p class="newsroom-meta">Policy</p></div></article>
 <article class="newsroom-card"><a class="newsroom-card-media" href="/articles/index.html" tabindex="-1" aria-label="All articles"><img src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">WRITING · ARCHIVE</span><h3><a href="/articles/index.html">All articles</a></h3><p class="newsroom-excerpt">Every essay and note on the site, newest first.</p><p class="newsroom-meta">Archive</p></div></article>
 </div>
 </section>
@@ -185,7 +185,7 @@ announce_url: '/toolkit-docs/index.html'
 <section class="topic-pillar" id="standards" data-reveal>
 <header class="topic-pillar-head"><p class="newsroom-kicker">SUBJECT</p><h2>Standards and specifications</h2><p class="topic-pillar-lede">Turning a specification into something a team can test against.</p></header>
 <div class="newsroom-grid">
-<article class="newsroom-card"><a class="newsroom-card-media" href="/research/index.html" tabindex="-1" aria-label="Reading a standard without getting lost"><img src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">STANDARDS · NOTE</span><h3><a href="/research/index.html">Reading a standard without getting lost</a></h3><p class="newsroom-excerpt">A checklist method with one passing and one failing example per requirement.</p><p class="newsroom-meta">Research note</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/research/index.html" tabindex="-1" aria-label="Reading a standard without getting lost"><img src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">STANDARDS · NOTE</span><h3><a href="/research/index.html">Reading a standard without getting lost</a></h3><p class="newsroom-excerpt">A checklist method: one passing and one failing example for each requirement.</p><p class="newsroom-meta">Research note</p></div></article>
 <article class="newsroom-card"><a class="newsroom-card-media" href="/case-studies/index.html" tabindex="-1" aria-label="A standard read three ways"><img src="https://cloudcdn.pro/stocks/images/research-paper-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">STANDARDS · CASE STUDY</span><h3><a href="/case-studies/index.html">A standard read three ways</a></h3><p class="newsroom-excerpt">How three teams turned their disagreements into shared test cases.</p><p class="newsroom-meta">Case study</p></div></article>
 </div>
 </section>

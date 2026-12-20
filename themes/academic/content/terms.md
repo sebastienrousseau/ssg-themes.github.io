@@ -5,7 +5,7 @@
 
 title: "Terms of use for this sample site | Academic"
 name: 'Terms of use'
-subtitle: 'The terms that apply when you use this site and its content.'
+subtitle: 'These terms apply when you use this site. You may reuse its content under the MIT licence, and its articles inform rather than advise.'
 description: "The terms for Nora Valcourt's sample site: its content is published under the MIT licence, and its articles are information, not advice."
 layout: "link"
 permalink: "https://example.com/terms/"
@@ -145,36 +145,36 @@ announce_url: '/toolkit-docs/index.html'
 
 ## Agreeing to these terms
 
-By using this site you accept these terms. They cover the writing, papers, talk notes, playlists and code published here by Nora Valcourt, a fictional researcher whose profile shows what the Academic theme can do. A site built from the theme replaces these terms with its own.
+By using this site you accept these terms. They cover the writing, papers, talk notes, playlists and code that Nora Valcourt publishes here. Nora is a fictional researcher whose profile shows what the Academic theme can do. A site built from the theme puts its own terms here.
 
 ### Ownership and licence
 
-The sample content of this site is published under the MIT licence: you may copy, adapt and republish it, provided the licence notice travels with it. Names of third-party projects, standards and services belong to their owners and are used only to identify them.
+The sample content here is published under the MIT licence. You may copy, adapt and republish it, as long as the licence notice goes with it. Third-party projects, standards and services keep their own names. Their owners hold those names, and the site uses them only to identify them.
 
 ### Links to other sites
 
-Pages link to papers, standards and projects run by others. Those sites have their own terms and privacy practices, and a link is not an endorsement of everything they publish.
+Pages link to papers, standards and projects that others run. Those sites have their own terms and privacy practices. A link does not endorse everything they publish.
 
-### Information, not advice
+### Articles inform, they do not advise
 
-Articles and papers explain and argue; they are not professional, legal or financial advice. Check anything you plan to rely on against its primary source, which each page cites.
+Articles and papers explain and argue. They are not professional, legal or financial advice. Before you rely on a claim, check it against its primary source. Every page cites its sources.
 
 ### Limits of liability
 
-The site is offered as it is, without any promise that it will always be available or free of errors. As far as the law allows, the author is not liable for loss arising from its use.
+The site comes as it is. Nobody promises it will always be online or free of errors. As far as the law allows, the author is not liable for any loss that comes from using it.
 
-## Privacy
+## Privacy and these terms
 
-How personal data is handled is set out in the [privacy notice](/privacy/index.html), which forms part of these terms.
+The [privacy notice](/privacy/index.html) explains how the site handles personal data. It forms part of these terms.
 
 ## Governing law
 
-These sample terms are written for illustration and name no jurisdiction. A site that adopts them states the law and courts that apply.
+These sample terms illustrate a layout and name no jurisdiction. A site that adopts them states which law and courts apply.
 
-## Changes
+## Changes to the terms
 
-The terms may change as the site does. The version on this page is the one in force, and changes are dated in the [editorial policy](/editorial/index.html)'s revision history.
+The terms may change as the site changes. The version on this page is the one in force. The revision history in the [editorial policy](/editorial/index.html) dates each change.
 
-## Questions
+## Questions about the terms
 
 For any question about these terms, write through the [contact page](/contact/index.html).

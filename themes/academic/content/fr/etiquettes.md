@@ -5,7 +5,7 @@
 
 title: "Étiquettes : le vocabulaire des articles | Academic"
 name: "Étiquettes"
-subtitle: "Le vocabulaire fixe sous lequel chaque article est classé."
+subtitle: "Chaque article porte l’une de quatre étiquettes : écriture, recherche, projets ou conférences. Ouvrez-en une pour voir son contenu."
 description: "La courte liste d'étiquettes sous laquelle chaque article du site de Nora Valcourt est classé : écriture, recherche, projets et conférences."
 layout: "page"
 tag_toggle_hide: "masquer"
@@ -135,7 +135,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -181,7 +181,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 ---
 
 <img alt="Façade d’immeuble aux fenêtres de verre bleu." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-1200.webp" width="1200" height="742" class="img-fluid clearfix" loading="lazy" decoding="async" />
-<p class="deck">Chaque article est classé sous un petit vocabulaire fixe, pour qu’une étiquette ait toujours le même sens. Parcourez par groupe, par étiquette à la une, ou ouvrez une étiquette pour voir ce qu’elle contient. Un site bâti sur ce thème peut générer cette page depuis sa propre taxonomie.</p>
+<p class="deck">La liste des étiquettes est courte et fixe : une étiquette garde donc toujours le même sens. Parcourez-les par groupe ou par étiquette à la une, ou ouvrez-en une pour voir ses contenus. Un site bâti sur ce thème peut produire cette page à partir de ses propres étiquettes.</p>
 <nav aria-label="Groupes d’étiquettes" class="tag-pillar-grid">
 <a href="#pillar-writing" class="tag-pillar-card"><p class="eyebrow">Écriture</p><p class="tag-pillar-count"><strong>1 étiquette</strong> · 3 contenus</p><p>Essais, notes, conseils de rédaction et la charte qui les encadre.</p></a>
 <a href="#pillar-research" class="tag-pillar-card"><p class="eyebrow">Recherche</p><p class="tag-pillar-count"><strong>1 étiquette</strong> · 3 contenus</p><p>Publications, rapports et les notes datées qui les fondent.</p></a>
@@ -206,4 +206,4 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <section id="pillar-talks" class="tag-pillar-section"><h2>Conférences</h2><p class="deck">Résumés, diapositives et notes des événements.</p><ul class="tag-list">
 <li id="tag-talks"><strong>conférences</strong> <span class="meta">2 contenus</span><p>Conférences, ateliers et cours invités.</p><details class="tag-posts"><summary>2 contenus</summary><ul><li><a href="/fr/speaking/index.html">Conférences</a> <time datetime="2026-01-20">2026-01-20</time></li><li><a href="/fr/sujets/index.html#teaching">Enseignement et conférences</a> <time datetime="2026-01-20">2026-01-20</time></li></ul></details></li>
 </ul></section>
-<p>Une nouvelle étiquette n’est ajoutée que lorsque trois contenus au moins en ont besoin ; d’ici là, la page des <a href="/fr/sujets/index.html">sujets</a> se charge du regroupement.</p>
+<p>Une étiquette n’entre dans la liste que si trois contenus au moins en ont besoin. D’ici là, la page des <a href="/fr/sujets/index.html">sujets</a> les regroupe.</p>

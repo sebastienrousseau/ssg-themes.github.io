@@ -5,7 +5,7 @@
 
 title: "Tags: the vocabulary of every article | Academic"
 name: "Tags"
-subtitle: "The fixed vocabulary every article is filed under."
+subtitle: "Every article carries one of four tags: writing, research, projects or talks. Open a tag to see what it holds."
 description: "The short, curated list of tags every article on Nora Valcourt's site is filed under: writing, research, projects and talks."
 layout: "page"
 crumb_label: "Tags"
@@ -148,7 +148,7 @@ announce_url: '/toolkit-docs/index.html'
 ---
 
 <img alt="A building facade of blue glass windows." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-1200.webp" width="1200" height="742" class="img-fluid clearfix" loading="lazy" decoding="async" />
-<p class="deck">Every article is filed under a small, fixed vocabulary, so a tag always means the same thing. Browse by subject group, by featured tag, or open a tag to see what is filed under it. A site built from this theme can generate this page from its own taxonomy.</p>
+<p class="deck">The list of tags is short and fixed, so a tag always means the same thing. Browse by group or by featured tag, or open a tag to see its items. A site built from this theme can generate this page from its own tags.</p>
 <nav aria-label="Tag groups" class="tag-pillar-grid">
 <a href="#pillar-writing" class="tag-pillar-card"><p class="eyebrow">Writing</p><p class="tag-pillar-count"><strong>1 tag</strong> · 3 items</p><p>Essays, notes, editing advice and the policy behind them.</p></a>
 <a href="#pillar-research" class="tag-pillar-card"><p class="eyebrow">Research</p><p class="tag-pillar-count"><strong>1 tag</strong> · 3 items</p><p>Papers, reports and the dated notes behind them.</p></a>
@@ -173,4 +173,4 @@ announce_url: '/toolkit-docs/index.html'
 <section id="pillar-talks" class="tag-pillar-section"><h2>Talks</h2><p class="deck">Abstracts, slides and notes from events.</p><ul class="tag-list">
 <li id="tag-talks"><strong>talks</strong> <span class="meta">2 items</span><p>Talks, workshops and guest lectures.</p><details class="tag-posts"><summary>2 items</summary><ul><li><a href="/speaking/index.html">Speaking</a> <time datetime="2026-01-20">2026-01-20</time></li><li><a href="/topics/index.html#teaching">Teaching and talks</a> <time datetime="2026-01-20">2026-01-20</time></li></ul></details></li>
 </ul></section>
-<p>A new tag is added only when at least three pieces need it; until then, the <a href="/topics/index.html">topics</a> page does the grouping.</p>
+<p>A new tag joins the list only when at least three pieces need it. Until then, the <a href="/topics/index.html">topics</a> page groups them.</p>

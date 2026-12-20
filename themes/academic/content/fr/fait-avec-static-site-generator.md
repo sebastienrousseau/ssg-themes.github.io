@@ -5,7 +5,7 @@
 
 title: "Fait avec Static Site Generator | Academic"
 name: "Construit avec Static Site Generator et Academic"
-subtitle: "Comment ce site est construit."
+subtitle: 'Static Site Generator construit ce site à partir de simples fichiers texte. Cette page présente ses outils et la façon de reprendre le thème.'
 description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
 layout: "link"
 permalink: "https://example.com/fr/fait-avec-static-site-generator/"
@@ -129,7 +129,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -176,19 +176,22 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 
 <img alt="La bannière de Static Site Generator" src="https://cloudcdn.pro/clients/static-site-generator/v1/banners/banner-static-site-generator.svg" width="2128" height="628" class="w-50 p-3 me-3 float-end" decoding="async" fetchpriority="high" />
 
-
 ## Comment ce site est construit
 
-Les essais, articles, conférences et listes de lecture sont écrits en Markdown avec un en-tête. [Static Site Generator](https://static-site-generator.com/), écrit en Rust, les compile avec le thème Academic en HTML, CSS et un peu de JavaScript, puis rédige les flux, le plan du site et le JSON-LD qui décrit chaque page. Le générateur est libre : son code est sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).
+Les essais, articles, conférences et listes de lecture sont des fichiers Markdown. Le Markdown est du texte brut, avec quelques signes pour les titres et les liens. Chaque fichier commence par un en-tête qui décrit la page.
 
-## La couche de style
+[Static Site Generator](https://static-site-generator.com/) transforme ces fichiers en site. Écrit en Rust, il s’appuie sur le thème Academic. Il produit du HTML, du CSS et un peu de JavaScript.
 
-[Skeletonic](https://skeletonic.com/) est chargé en premier et fournit la remise à zéro, la grille et l'échelle typographique ; la feuille de style Academic y ajoute l'allure éditoriale et les variables des modes clair et sombre.
+Il écrit aussi les flux, le plan du site et les données JSON-LD de chaque page. Le générateur est libre : son code est sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-## Ce que reçoit le navigateur
+## Comment les styles s’assemblent
 
-Les gabarits ne contiennent aucune balise de mesure d'audience. Une politique de sécurité du contenu stricte limite les scripts, les cadres et les connexions à ce site et aux quelques origines qu'un site déclare dans son en-tête ; le bloc JSON-LD est prévu pour n'être autorisé que par son empreinte.
+[Skeletonic](https://skeletonic.com/) se charge en premier. Il apporte la remise à zéro, la grille et l’échelle des caractères. La feuille de style Academic y ajoute l’allure éditoriale et les couleurs des modes clair et sombre.
+
+## Ce que reçoit votre navigateur
+
+Les gabarits ne contiennent aucune balise de mesure d’audience. Une politique de sécurité stricte figure en tête de chaque page. Elle n’accepte les scripts, cadres et connexions que de ce site et des rares origines qu’un site déclare dans son en-tête. Le bloc JSON-LD ne s’exécute que parce que son empreinte figure sur cette liste.
 
 ## Reprendre le thème
 
-Nora Valcourt est un profil fictif. Le thème de cette page est libre de réutilisation depuis [la galerie de thèmes SSG](https://themes.static-site-generator.com/).
+Nora Valcourt est un profil fictif. Vous pouvez reprendre gratuitement le thème de cette page depuis [la galerie de thèmes SSG](https://themes.static-site-generator.com/).

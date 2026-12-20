@@ -5,7 +5,7 @@
 
 title: "Conditions d'utilisation du site d'exemple | Academic"
 name: 'Conditions d''utilisation'
-subtitle: 'Les conditions qui s''appliquent lorsque vous utilisez ce site et son contenu.'
+subtitle: 'Ces conditions s’appliquent quand vous utilisez ce site. Vous pouvez reprendre son contenu sous licence MIT, et ses articles informent sans conseiller.'
 description: "Les conditions du site d'exemple de Nora Valcourt : son contenu est publié sous licence MIT et ses articles informent sans constituer un conseil."
 layout: "link"
 permalink: "https://example.com/fr/conditions/"
@@ -129,7 +129,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -176,36 +176,36 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 
 ## Acceptation des conditions
 
-En utilisant ce site, vous acceptez ces conditions. Elles couvrent les écrits, publications, notes de conférence, playlists et le code publiés ici par Nora Valcourt, chercheuse fictive dont le profil montre ce que permet le thème Academic. Un site construit avec ce thème les remplace par les siennes.
+En utilisant ce site, vous acceptez ces conditions. Elles couvrent les écrits, publications, notes de conférence, playlists et le code que Nora Valcourt publie ici. Nora est une chercheuse fictive : son profil montre ce que permet le thème Academic. Un site construit avec ce thème y place ses propres conditions.
 
 ### Propriété et licence
 
-Le contenu d’exemple de ce site est publié sous licence MIT : vous pouvez le copier, l’adapter et le republier, à condition que la mention de licence l’accompagne. Les noms de projets, de normes et de services tiers appartiennent à leurs titulaires et ne servent qu’à les désigner.
+Le contenu d’exemple de ce site est sous licence MIT. Vous pouvez le copier, l’adapter et le republier, à condition de joindre la mention de licence. Les noms de projets, de normes et de services tiers restent à leurs titulaires. Le site ne les cite que pour les désigner.
 
 ### Liens vers d’autres sites
 
-Les pages renvoient à des publications, des normes et des projets gérés par d’autres. Ces sites ont leurs propres conditions et pratiques de confidentialité, et un lien ne vaut pas approbation de tout ce qu’ils publient.
+Les pages renvoient à des publications, des normes et des projets que d’autres gèrent. Ces sites ont leurs propres conditions et règles de confidentialité. Un lien ne vaut pas approbation de tout ce qu’ils publient.
 
-### De l’information, pas un conseil
+### Les articles informent, sans conseiller
 
-Les articles et publications expliquent et argumentent ; ils ne constituent pas un conseil professionnel, juridique ou financier. Vérifiez tout ce sur quoi vous comptez vous appuyer auprès de sa source primaire, que chaque page cite.
+Les articles et publications expliquent et argumentent. Ils ne remplacent pas un conseil professionnel, juridique ou financier. Avant de vous appuyer sur une affirmation, vérifiez-la à sa source primaire. Chaque page cite ses sources.
 
 ### Limites de responsabilité
 
-Le site est proposé en l’état, sans garantie qu’il soit toujours disponible ou exempt d’erreurs. Dans la mesure permise par la loi, l’autrice n’est pas responsable des pertes liées à son utilisation.
+Le site est fourni tel quel. Personne ne garantit qu’il reste toujours en ligne ou sans erreur. Dans la mesure permise par la loi, l’autrice ne répond d’aucune perte liée à son utilisation.
 
-## Confidentialité
+## Confidentialité et conditions
 
-Le traitement des données personnelles est décrit dans la [notice de confidentialité](/fr/confidentialite/index.html), qui fait partie de ces conditions.
+La [notice de confidentialité](/fr/confidentialite/index.html) explique comment le site traite les données personnelles. Elle fait partie de ces conditions.
 
 ## Droit applicable
 
-Ces conditions d’exemple sont rédigées à titre d’illustration et ne désignent aucune juridiction. Un site qui les adopte précise le droit et les tribunaux compétents.
+Ces conditions d’exemple illustrent une mise en page et ne désignent aucune juridiction. Un site qui les adopte précise le droit et les tribunaux compétents.
 
-## Modifications
+## Modification des conditions
 
-Les conditions peuvent évoluer avec le site. La version affichée sur cette page est celle en vigueur, et les changements sont datés dans l’historique des révisions de la [charte éditoriale](/fr/editorial/index.html).
+Les conditions peuvent évoluer avec le site. La version affichée ici est celle en vigueur. L’historique des révisions de la [charte éditoriale](/fr/editorial/index.html) date chaque changement.
 
-## Questions
+## Questions sur les conditions
 
 Pour toute question sur ces conditions, écrivez via la [page de contact](/fr/contact/index.html).

@@ -5,7 +5,7 @@
 
 title: "Publications : rapports et notes de recherche | Academic"
 name: "Publications"
-subtitle: "Rapports et notes de recherche, chacun avec un résumé en langage clair."
+subtitle: "Toutes les publications de Nora Valcourt, de la plus récente à la plus ancienne. Chaque rapport ou note a un résumé en langage courant et renvoie à ses sources."
 description: "Toutes les publications, rapports et notes de recherche de Nora Valcourt dans une seule liste, chacun avec un résumé clair et ses sources."
 layout: "page"
 crumb_label: "Publications"
@@ -133,7 +133,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -179,15 +179,15 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 ---
 
 <section class="newsroom papers">
-<p class="cat-lede">Toutes les publications, rapports et notes de recherche dans une seule liste, de la plus récente à la plus ancienne. Chacune a un résumé en langage clair et ses sources. Les quatre sont des exemples fictifs du thème Academic.</p>
+<p class="cat-lede">Les quatre titres sont des exemples fictifs du thème Academic. Deux rapports existent en PDF ; deux notes courtes se lisent directement sur la page.</p>
 <div class="books-shelf">
 <article class="book book-no-cover">
 <div class="book-body">
 <p class="book-eyebrow">RAPPORT D’EXEMPLE · LOGICIELS DE RECHERCHE</p>
 <h2 class="book-title"><a href="/fr/recherche/index.html">Écrire ce que fait un système : documenter le comportement des logiciels de recherche</a></h2>
-<p class="book-meta"><time datetime="2026-03-02">Mars 2026</time> &middot ; Éditeur d’exemple</p>
+<p class="book-meta"><time datetime="2026-03-02">Mars 2026</time> &middot; Éditeur d’exemple</p>
 <p class="book-meta book-meta-faint">Anglais · PDF · 24 pages · Fichier d’exemple</p>
-<p class="book-excerpt">Quoi écrire sur le comportement d’un outil, où le conserver et comment un relecteur confronte chaque affirmation au code.</p>
+<p class="book-excerpt">Ce qu’il faut écrire sur un outil, où le ranger et comment un relecteur vérifie chaque affirmation dans le code.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/fr/recherche/index.html">Lire le résumé</a> <a class="pill ghost no-chev" href="/fr/etudes-de-cas/index.html">Voir l’étude de cas</a></p>
 </div>
 </article>
@@ -195,9 +195,9 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="book-body">
 <p class="book-eyebrow">NOTE D’EXEMPLE · NORMES OUVERTES</p>
 <h2 class="book-title"><a href="/fr/sujets/index.html#standards">Lire une norme sans s’y perdre : la méthode de la liste de contrôle</a></h2>
-<p class="book-meta"><time datetime="2026-01-19">Janvier 2026</time> &middot ; Autoédité</p>
+<p class="book-meta"><time datetime="2026-01-19">Janvier 2026</time> &middot; Autoédité</p>
 <p class="book-meta book-meta-faint">Français · HTML · 12 minutes · Lecture libre</p>
-<p class="book-excerpt">Transformer une spécification en liste de contrôle testable par une équipe, avec un exemple conforme et un exemple non conforme par exigence.</p>
+<p class="book-excerpt">Faire d’une spécification une liste de contrôle qu’une équipe peut tester. Chaque exigence reçoit un exemple conforme et un exemple non conforme.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/fr/sujets/index.html#standards">Lire la note</a> <a class="pill ghost no-chev" href="/fr/speaking/index.html">L’atelier</a></p>
 </div>
 </article>
@@ -205,7 +205,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="book-body">
 <p class="book-eyebrow">NOTE D’EXEMPLE · MÉTHODES DE RECHERCHE</p>
 <h2 class="book-title"><a href="/fr/sujets/index.html#methods">Petites notes, longues archives : la note datée comme méthode de recherche</a></h2>
-<p class="book-meta"><time datetime="2025-11-10">Novembre 2025</time> &middot ; Autoédité</p>
+<p class="book-meta"><time datetime="2025-11-10">Novembre 2025</time> &middot; Autoédité</p>
 <p class="book-meta book-meta-faint">Français · HTML · 9 minutes · Lecture libre</p>
 <p class="book-excerpt">Comment de courtes notes datées et sourcées forment des archives qu’un groupe peut encore consulter des années plus tard.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/fr/sujets/index.html#methods">Lire la note</a> <a class="pill ghost no-chev" href="/fr/sujets/index.html#methods">Méthodes de recherche</a></p>
@@ -215,12 +215,12 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="book-body">
 <p class="book-eyebrow">RAPPORT D’EXEMPLE · ENSEIGNEMENT</p>
 <h2 class="book-title"><a href="/fr/sujets/index.html#teaching">Enseigner l’analyse reproductible en un semestre</a></h2>
-<p class="book-meta"><time datetime="2025-06-30">Juin 2025</time> &middot ; Presses universitaires d’exemple</p>
+<p class="book-meta"><time datetime="2025-06-30">Juin 2025</time> &middot; Presses universitaires d’exemple</p>
 <p class="book-meta book-meta-faint">Français · PDF · 18 pages · Fichier d’exemple</p>
-<p class="book-excerpt">Dix semaines de travaux pratiques, du premier commit à un rapport entièrement réexécutable, avec trois exercices notés.</p>
+<p class="book-excerpt">Dix semaines de travaux pratiques, du premier commit à un rapport que chacun peut relancer. Le cours compte trois exercices notés.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/fr/sujets/index.html#teaching">Lire le résumé</a> <a class="pill ghost no-chev" href="/fr/sujets/index.html#teaching">Enseignement et conférences</a></p>
 </div>
 </article>
 </div>
-<p class="link-row"><a href="/fr/recherche/index.html">Les notes de recherche récentes sur la page Recherche ›</a></p>
+<p class="link-row"><a href="/fr/recherche/index.html">Lire les dernières notes de recherche ›</a></p>
 </section>

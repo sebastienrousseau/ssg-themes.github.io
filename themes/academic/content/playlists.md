@@ -5,7 +5,7 @@
 
 title: "Playlists for focused work | Academic"
 name: "Playlists"
-subtitle: "Ambient, piano, lo-fi and quiet jazz: four sample playlists for deep work, long reads and late edits."
+subtitle: "Four sample playlists of ambient, piano, lo-fi and quiet jazz, about 120 tracks in all. Each one suits a kind of work: deep focus, long reads or late edits."
 description: "Music Nora Valcourt writes to: a featured playlist, mood lanes and answers to common questions. Players load only when you press play."
 layout: "playlist"
 crumb_label: "Playlists"
@@ -149,8 +149,6 @@ announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
 ---
 
-<p>Four sample playlists and around 120 tracks, built for the hours that need a soundtrack: deep work, long reads and late edits.</p>
+<p>Choose ambient or piano when the work needs patience. Choose lo-fi or quiet jazz when it needs momentum.</p>
 
-<p>Ambient and piano when the work needs patience. Lo-fi and quiet jazz when it needs momentum. Every cover and link on this page is a placeholder for your own playlists.</p>
-
-<p>Players load only when you ask for them, so nothing is fetched from a music service until you press play.</p>
+<p>Every cover and link on this page is a placeholder for your own playlists. Players load only when you ask: no music service hears from this page until you press play.</p>

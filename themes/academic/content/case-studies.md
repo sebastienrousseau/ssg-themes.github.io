@@ -147,7 +147,7 @@ announce_url: '/toolkit-docs/index.html'
 ---
 
 <div class="case-study-wrap">
-<section class="cs-stage cs-hero cs-hub-hero" data-stage><figure class="cs-hero-media" aria-hidden="true"><img alt="" src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-1920.webp" loading="eager" fetchpriority="high" decoding="async" width="1600" height="900" /></figure><div class="cs-stage-row"><div class="cs-hero-text"><nav class="cs-breadcrumb" aria-label="Breadcrumb"><a href="/index.html">Home</a><span aria-hidden="true"> › </span><a href="/library/index.html">Insights</a><span aria-hidden="true"> › </span><a href="/case-studies/index.html" aria-current="page">Case studies</a></nav><p class="cs-kicker">CASE STUDIES</p><h1>Research Case Studies: Problem, Approach, Result</h1><p class="cs-deck">Three fictional projects told in the same shape, so they can be compared at a glance: the problem as the people involved described it, the approach taken and what changed afterwards.</p><a class="cs-hero-cta" href="#hub-grid">Read the case studies</a></div></div></section>
+<section class="cs-stage cs-hero cs-hub-hero" data-stage><figure class="cs-hero-media" aria-hidden="true"><img alt="" src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-1920.webp" loading="eager" fetchpriority="high" decoding="async" width="1600" height="900" /></figure><div class="cs-stage-row"><div class="cs-hero-text"><nav class="cs-breadcrumb" aria-label="Breadcrumb"><a href="/index.html">Home</a><span aria-hidden="true"> › </span><a href="/library/index.html">Insights</a><span aria-hidden="true"> › </span><a href="/case-studies/index.html" aria-current="page">Case studies</a></nav><p class="cs-kicker">CASE STUDIES</p><h1>Research Case Studies: Problem, Approach, Result</h1><p class="cs-deck">Three fictional research projects, each told in three parts: the problem, the approach and the result. The same shape lets you compare them at a glance.</p><a class="cs-hero-cta" href="#hub-grid">Read the case studies</a></div></div></section>
 
 <section class="cs-stage cs-hub-metrics-bar" data-stage aria-label="By the numbers"><div class="cs-stage-row"><dl class="cs-hub-metrics"><div class="cs-hub-metric"><dt>Case studies</dt><dd>3</dd></div><div class="cs-hub-metric"><dt>Fields</dt><dd>3</dd></div><div class="cs-hub-metric"><dt>Shape</dt><dd>1</dd></div><div class="cs-hub-metric"><dt>Fictional, for the demo</dt><dd>100%</dd></div></dl></div></section>
 
@@ -161,25 +161,25 @@ announce_url: '/toolkit-docs/index.html'
 <section id="case-notebook" aria-labelledby="case-notebook-h">
 <p class="cs-card-kicker">CASE STUDY 01 · METHODS</p>
 <h2 id="case-notebook-h" class="cs-stage-headline"><span aria-hidden="true">01 · </span>A lab notebook that nobody could search</h2>
-<h3>Problem</h3><p>A small research group kept five years of notes in shared documents with no dates or tags, and could not find the run behind a published figure.</p>
-<h3>Approach</h3><p>One dated note per experiment, a fixed set of tags and a weekly review to link each note to its data.</p>
-<h3>Result</h3><p>The group could trace every figure in its next paper to a note and a dataset before submission.</p>
+<h3>Problem</h3><p>A small research group kept five years of notes in shared documents, with no dates or tags. Nobody could find the run behind a published figure.</p>
+<h3>Approach</h3><p>Each experiment got one dated note and tags from a fixed list. A weekly review linked each note to its data.</p>
+<h3>Result</h3><p>Before its next paper went out, the group traced every figure to a note and a dataset.</p>
 </section>
 <section id="case-standard" aria-labelledby="case-standard-h">
 <p class="cs-card-kicker">CASE STUDY 02 · STANDARDS</p>
 <h2 id="case-standard-h" class="cs-stage-headline"><span aria-hidden="true">02 · </span>A standard read three different ways</h2>
-<h3>Problem</h3><p>Three teams implementing the same data standard disagreed on what a required field meant.</p>
-<h3>Approach</h3><p>A one-page reading guide that quoted each requirement and gave one passing and one failing example.</p>
+<h3>Problem</h3><p>Three teams built the same data standard. They disagreed on what one required field meant.</p>
+<h3>Approach</h3><p>A one-page reading guide quoted each rule. It gave one example that passes and one that fails.</p>
 <h3>Result</h3><p>The disagreements became test cases, and the teams agreed on them in a single meeting.</p>
 </section>
 <section id="case-tool" aria-labelledby="case-tool-h">
 <p class="cs-card-kicker">CASE STUDY 03 · SOFTWARE</p>
 <h2 id="case-tool-h" class="cs-stage-headline"><span aria-hidden="true">03 · </span>A tool documented for its next maintainer</h2>
 <h3>Problem</h3><p>A command-line tool written for a thesis had one user who understood it: its author.</p>
-<h3>Approach</h3><p>A getting-started page, a reference generated from the code and three recipes for common tasks. See the <a href="/projects-featured/index.html">featured project</a> for the full write-up.</p>
+<h3>Approach</h3><p>The tool got a getting-started page, a reference built from the code and three recipes for common tasks. Read the <a href="/projects-featured/index.html">featured project</a> for the full write-up.</p>
 <h3>Result</h3><p>A second researcher ran the tool unaided within a day.</p>
 </section>
 </div></div></section>
 
-<section class="cs-stage cs-cta" data-stage><div class="cs-stage-row"><p class="cs-stage-no">NEXT</p><h2>Want this kind of record for your project?</h2><p>Documentation reviews, reading guides for standards and note-taking methods for research groups.</p><a class="cs-cta-btn" href="/contact/index.html">Get in touch</a></div></section>
+<section class="cs-stage cs-cta" data-stage><div class="cs-stage-row"><p class="cs-stage-no">NEXT</p><h2>Clear records for your own project</h2><p>Nora offers documentation reviews, reading guides for standards and note-taking methods for research groups.</p><a class="cs-cta-btn" href="/contact/index.html">Get in touch</a></div></section>
 </div>

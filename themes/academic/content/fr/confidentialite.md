@@ -5,7 +5,7 @@
 
 title: "Confidentialité : ni cookies, ni traceurs | Academic"
 name: 'Déclaration de confidentialité'
-subtitle: 'Votre vie privée nous importe.'
+subtitle: 'Ce site ne dépose aucun cookie et ne vous suit pas. Il n’utilise vos coordonnées que pour répondre à un message ou envoyer la lettre demandée.'
 description: "Le site d'exemple de Nora Valcourt ne dépose aucun cookie ni traceur. Les messages servent seulement à répondre, et les lecteurs ne se chargent qu'à la demande."
 layout: "link"
 permalink: "https://example.com/fr/confidentialite/"
@@ -129,7 +129,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -174,40 +174,50 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
-_Dernière mise à jour : 11 mai 2026._
+_Dernière mise à jour : 11 mai 2026._
 
 ## Responsable du traitement
 
-Nora Valcourt gère ce site et décide de l’usage des rares données personnelles qu’il reçoit. Il s’agit d’une notice d’exemple pour une personne fictive : un site construit avec ce thème la remplace par son propre nom et sa propre adresse.
+Nora Valcourt gère ce site. Elle décide de l’usage des rares données personnelles qu’il reçoit. Nora est une personne fictive et cette notice sert d’exemple. Un site construit avec ce thème y met son propre nom et sa propre adresse.
 
-## Ce que le site traite, et pourquoi
+## Ce que le site recueille, et pourquoi
 
 ### Lire le site
 
-Vous pouvez lire chaque page sans fournir la moindre donnée personnelle. Le site ne dépose aucun cookie, n’exécute aucun outil de mesure d’audience et ne charge aucun script publicitaire ou de suivi. Comme tout serveur web, l’hébergeur conserve de brefs journaux techniques (adresse, heure, page demandée) pour servir les pages et prévenir les abus.
+Vous pouvez lire chaque page sans donner la moindre donnée personnelle. Le site ne dépose aucun cookie et ne mesure pas l’audience. Il ne charge aucun script de publicité ou de suivi.
+
+Comme tout serveur web, l’hébergeur garde de brefs journaux techniques : votre adresse, l’heure et la page demandée. Il s’en sert pour servir les pages et bloquer les abus.
 
 ### Écrire via le formulaire de contact
 
-Lorsque vous envoyez le [formulaire de contact](/fr/contact/index.html), vos nom, adresse électronique, objet et message sont transmis au service de formulaire indiqué dans le formulaire, uniquement pour vous répondre. Une vérification anti-spam de Google reCAPTCHA ne se charge sur la page de contact que si le site définit sa propre clé ; cet exemple ne le fait pas.
+Quand vous envoyez le [formulaire de contact](/fr/contact/index.html), le service indiqué dans le formulaire reçoit vos nom, adresse électronique, objet et message. Nora s’en sert uniquement pour vous répondre.
+
+La page de contact peut aussi charger un filtre anti-spam, Google reCAPTCHA. Il ne se charge que si le site fixe sa propre clé, et cet exemple n’en fixe aucune.
 
 ### S’inscrire à la lettre
 
-Le formulaire d’inscription du pied de page transmet votre adresse électronique au service d’envoi, uniquement pour vous adresser la lettre. Chaque numéro contient un lien de désinscription.
+Le formulaire du pied de page envoie votre adresse électronique au service d’envoi. Ce service s’en sert uniquement pour vous adresser la lettre. Chaque numéro contient un lien de désinscription.
 
-## Stockage sur votre appareil
+## Ce que le site garde sur votre appareil
 
-Le site conserve au plus trois préférences dans le stockage local de votre navigateur, sans jamais les transmettre : votre thème de couleurs, l’angle de lecture choisi sur la page d’accueil et l’assistant retenu sur la page de la boîte à outils. Lorsque le site est servi à la racine de son propre domaine, un service worker garde aussi une copie des pages consultées pour les ouvrir hors ligne. Vous pouvez effacer l’un et l’autre à tout moment dans les réglages de votre navigateur.
+Votre navigateur peut garder jusqu’à trois réglages dans son stockage local, une petite mémoire sur votre appareil. Le site ne les transmet jamais :
 
-## Services chargés seulement au besoin
+- votre thème de couleurs ;
+- l’angle de lecture choisi sur la page d’accueil ;
+- l’assistant retenu sur la page de la boîte à outils.
 
-- Les images proviennent du service d’images cloudcdn.pro.
-- Un lecteur de musique n’est demandé à son fournisseur que lorsque vous appuyez sur lecture, sur la page des playlists.
-- Une bibliothèque de schémas est chargée depuis cdn.jsdelivr.net, seulement sur une page qui contient un schéma.
+Un site servi à la racine de son propre domaine lance aussi un service worker. Ce petit script garde une copie des pages visitées, pour les ouvrir hors ligne. Vous pouvez effacer réglages et copies à tout moment dans votre navigateur.
+
+## Services extérieurs, chargés seulement au besoin
+
+- Le service cloudcdn.pro fournit les images.
+- La page des playlists demande son lecteur de musique au fournisseur seulement quand vous appuyez sur lecture.
+- Une page avec un schéma charge une bibliothèque de schémas depuis cdn.jsdelivr.net. Les autres pages ne la chargent pas.
 
 ## Vos droits
 
-Vous pouvez demander à consulter, rectifier ou effacer les données personnelles vous concernant, ou vous opposer à leur utilisation, en écrivant via la [page de contact](/fr/contact/index.html). Vous pouvez aussi saisir votre autorité de protection des données, en France la CNIL.
+Vous pouvez demander à consulter, rectifier ou effacer les données personnelles que le site détient sur vous. Vous pouvez aussi vous opposer à leur usage. Écrivez pour cela via la [page de contact](/fr/contact/index.html). Vous pouvez aussi saisir votre autorité de protection des données, en France la CNIL.
 
 ## Évolution de cette notice
 
-Lorsque cette notice change, la date en tête de page change avec elle, et toute modification importante figure dans l’historique des révisions de la [charte éditoriale](/fr/editorial/index.html).
+La date en tête de page change à chaque modification de la notice. L’historique des révisions de la [charte éditoriale](/fr/editorial/index.html) signale tout changement important.

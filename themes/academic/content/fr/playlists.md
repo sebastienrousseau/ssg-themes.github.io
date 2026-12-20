@@ -5,7 +5,7 @@
 
 title: "Listes de lecture pour se concentrer | Academic"
 name: "Playlists"
-subtitle: "Ambient, piano, lo-fi et jazz feutré : quatre playlists d’exemple pour le travail de fond, les longues lectures et les relectures tardives."
+subtitle: "Quatre playlists d’exemple, environ 120 titres d’ambient, de piano, de lo-fi et de jazz feutré. À chacune son usage : travail de fond, longues lectures ou relectures tardives."
 description: "La musique sur laquelle écrit Nora Valcourt : une liste à la une, des ambiances et des réponses aux questions. Les lecteurs se chargent à la demande."
 layout: "playlist"
 crumb_label: "Playlists"
@@ -135,7 +135,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -182,8 +182,6 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
-<p>Quatre playlists d’exemple et environ 120 titres, pensées pour les heures qui ont besoin d’une bande-son : travail de fond, longues lectures et relectures tardives.</p>
+<p>L’ambient et le piano aident quand le travail demande de la patience. Le lo-fi et le jazz feutré donnent de l’élan.</p>
 
-<p>Ambient et piano quand le travail demande de la patience. Lo-fi et jazz feutré quand il demande de l’élan. Chaque pochette et chaque lien de cette page remplacent vos propres playlists.</p>
-
-<p>Les lecteurs ne se chargent qu’à votre demande : rien n’est récupéré auprès d’un service de musique avant que vous appuyiez sur lecture.</p>
+<p>Pochettes et liens ne sont que des exemples, à remplacer par vos propres playlists. Chaque lecteur se charge à votre demande : aucun service de musique ne reçoit rien avant que vous lanciez la lecture.</p>

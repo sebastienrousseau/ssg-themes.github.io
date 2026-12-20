@@ -132,7 +132,7 @@ twitter_card: "summary_large_image"
 twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
-author_location: "Remote"
+author_location: "À distance"
 thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
@@ -178,7 +178,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 ---
 
 <div class="case-study-wrap">
-<section class="cs-stage cs-hero cs-hub-hero" data-stage><figure class="cs-hero-media" aria-hidden="true"><img alt="" src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-1920.webp" loading="eager" fetchpriority="high" decoding="async" width="1600" height="900" /></figure><div class="cs-stage-row"><div class="cs-hero-text"><nav class="cs-breadcrumb" aria-label="Fil d’Ariane"><a href="/fr/index.html">Accueil</a><span aria-hidden="true"> › </span><a href="/fr/bibliotheque/index.html">Analyses</a><span aria-hidden="true"> › </span><a href="/fr/etudes-de-cas/index.html" aria-current="page">Études de cas</a></nav><p class="cs-kicker">ÉTUDES DE CAS</p><h1>Études de cas de recherche : problème, approche, résultat</h1><p class="cs-deck">Trois projets fictifs racontés de la même façon, pour les comparer d’un coup d’œil : le problème tel que les personnes concernées l’ont décrit, l’approche retenue et ce qui a changé ensuite.</p><a class="cs-hero-cta" href="#hub-grid">Lire les études de cas</a></div></div></section>
+<section class="cs-stage cs-hero cs-hub-hero" data-stage><figure class="cs-hero-media" aria-hidden="true"><img alt="" src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-1920.webp" loading="eager" fetchpriority="high" decoding="async" width="1600" height="900" /></figure><div class="cs-stage-row"><div class="cs-hero-text"><nav class="cs-breadcrumb" aria-label="Fil d’Ariane"><a href="/fr/index.html">Accueil</a><span aria-hidden="true"> › </span><a href="/fr/bibliotheque/index.html">Analyses</a><span aria-hidden="true"> › </span><a href="/fr/etudes-de-cas/index.html" aria-current="page">Études de cas</a></nav><p class="cs-kicker">ÉTUDES DE CAS</p><h1>Études de cas de recherche : problème, approche, résultat</h1><p class="cs-deck">Trois projets de recherche fictifs, chacun raconté en trois temps : le problème, l’approche et le résultat. Ce même modèle permet de les comparer d’un coup d’œil.</p><a class="cs-hero-cta" href="#hub-grid">Lire les études de cas</a></div></div></section>
 
 <section class="cs-stage cs-hub-metrics-bar" data-stage aria-label="En chiffres"><div class="cs-stage-row"><dl class="cs-hub-metrics"><div class="cs-hub-metric"><dt>Études de cas</dt><dd>3</dd></div><div class="cs-hub-metric"><dt>Domaines</dt><dd>3</dd></div><div class="cs-hub-metric"><dt>Structure</dt><dd>1</dd></div><div class="cs-hub-metric"><dt>Fictives, pour la démonstration</dt><dd>100 %</dd></div></dl></div></section>
 
@@ -192,25 +192,25 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <section id="case-notebook" aria-labelledby="case-notebook-h">
 <p class="cs-card-kicker">ÉTUDE DE CAS 01 · MÉTHODES</p>
 <h2 id="case-notebook-h" class="cs-stage-headline"><span aria-hidden="true">01 · </span>Un cahier de laboratoire introuvable</h2>
-<h3>Problème</h3><p>Un petit groupe de recherche conservait cinq ans de notes dans des documents partagés, sans dates ni étiquettes, et ne retrouvait pas l’expérience derrière une figure publiée.</p>
-<h3>Approche</h3><p>Une note datée par expérience, un jeu d’étiquettes fixe et une revue hebdomadaire pour relier chaque note à ses données.</p>
-<h3>Résultat</h3><p>Avant la soumission de son article suivant, le groupe a pu relier chaque figure à une note et à un jeu de données.</p>
+<h3>Problème</h3><p>Un petit groupe gardait cinq ans de notes dans des documents partagés, sans dates ni étiquettes. Personne ne retrouvait l’expérience à l’origine d’une figure publiée.</p>
+<h3>Approche</h3><p>Chaque expérience a reçu une note datée et des étiquettes tirées d’une liste fixe. Une revue chaque semaine reliait chaque note à ses données.</p>
+<h3>Résultat</h3><p>Avant d’envoyer son article suivant, le groupe a relié chaque figure à une note et à des données.</p>
 </section>
 <section id="case-standard" aria-labelledby="case-standard-h">
 <p class="cs-card-kicker">ÉTUDE DE CAS 02 · NORMES</p>
 <h2 id="case-standard-h" class="cs-stage-headline"><span aria-hidden="true">02 · </span>Une norme lue de trois façons</h2>
-<h3>Problème</h3><p>Trois équipes qui mettaient en œuvre la même norme de données ne s’accordaient pas sur le sens d’un champ obligatoire.</p>
-<h3>Approche</h3><p>Un guide de lecture d’une page citant chaque exigence, avec un exemple conforme et un exemple non conforme.</p>
-<h3>Résultat</h3><p>Les désaccords sont devenus des cas de test, validés par les trois équipes en une seule réunion.</p>
+<h3>Problème</h3><p>Trois équipes appliquaient la même norme de données. Elles ne donnaient pas le même sens à un champ obligatoire.</p>
+<h3>Approche</h3><p>Un guide de lecture d’une page citait chaque exigence. Il donnait un exemple conforme et un exemple qui échoue.</p>
+<h3>Résultat</h3><p>Les désaccords sont devenus des cas de test. Les trois équipes les ont acceptés en une seule réunion.</p>
 </section>
 <section id="case-tool" aria-labelledby="case-tool-h">
 <p class="cs-card-kicker">ÉTUDE DE CAS 03 · LOGICIELS</p>
 <h2 id="case-tool-h" class="cs-stage-headline"><span aria-hidden="true">03 · </span>Un outil documenté pour son prochain mainteneur</h2>
 <h3>Problème</h3><p>Un outil en ligne de commande écrit pour une thèse n’avait qu’un utilisateur capable de le comprendre : son auteur.</p>
-<h3>Approche</h3><p>Une page de démarrage, une référence générée depuis le code et trois recettes pour les tâches courantes. Le <a href="/fr/projets-a-la-une/index.html">projet à la une</a> présente le détail.</p>
+<h3>Approche</h3><p>L’outil a reçu une page de démarrage, une référence tirée du code et trois recettes pour les tâches courantes. Le <a href="/fr/projets-a-la-une/index.html">projet à la une</a> présente le détail.</p>
 <h3>Résultat</h3><p>Une deuxième chercheuse a lancé l’outil seule en moins d’une journée.</p>
 </section>
 </div></div></section>
 
-<section class="cs-stage cs-cta" data-stage><div class="cs-stage-row"><p class="cs-stage-no">ENSUITE</p><h2>Vous voulez ce type de dossier pour votre projet ?</h2><p>Relectures de documentation, guides de lecture de normes et méthodes de prise de notes pour les équipes de recherche.</p><a class="cs-cta-btn" href="/fr/contact/index.html">Écrivez-nous</a></div></section>
+<section class="cs-stage cs-cta" data-stage><div class="cs-stage-row"><p class="cs-stage-no">ENSUITE</p><h2>Des traces claires pour votre projet</h2><p>Nora propose des relectures de documentation, des guides de lecture de normes et des méthodes de prise de notes pour les équipes de recherche.</p><a class="cs-cta-btn" href="/fr/contact/index.html">Écrivez-nous</a></div></section>
 </div>

@@ -5,7 +5,7 @@
 
 title: "Made with Static Site Generator | Academic"
 name: "Built with Static Site Generator and Academic"
-subtitle: "How this site is built."
+subtitle: 'Static Site Generator builds this site from plain text files. This page explains the tools behind it and how you can reuse the theme.'
 description: "Nora Valcourt's sample site: essays, papers and talks compiled by Static Site Generator, styled with Skeletonic, served under a strict CSP."
 layout: "link"
 permalink: "https://example.com/made-with-static-site-generator/"
@@ -147,16 +147,20 @@ announce_url: '/toolkit-docs/index.html'
 
 ## How this site is built
 
-The essays, papers, talks and reading lists are Markdown with front matter. [Static Site Generator](https://static-site-generator.com/), written in Rust, compiles them with the Academic theme into plain HTML, CSS and a little JavaScript, then writes the feeds, the sitemap and the JSON-LD that describes each page. The generator is open source: read it on [GitHub](https://github.com/sebastienrousseau/static-site-generator).
+The essays, papers, talks and reading lists are Markdown files. Markdown is plain text with light marks for headings and links. Each file starts with front matter, a short block of page details.
 
-## The styling layer
+[Static Site Generator](https://static-site-generator.com/) turns those files into the site. This Rust program applies the Academic theme and writes plain HTML, CSS and a little JavaScript.
 
-[Skeletonic](https://skeletonic.com/) loads first and supplies the reset, grid and type scale; the Academic stylesheet layers the editorial look and the light and dark tokens on top.
+It also writes the feeds, the sitemap and the JSON-LD data that describes each page. The generator is open source, and you can read it on [GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-## What the browser receives
+## How the styles fit together
 
-The layouts carry no analytics tag. A strict content security policy in the head limits scripts, frames and connections to this site and the few origins a site names in its front matter, and the JSON-LD block is meant to be allowed by its hash alone.
+[Skeletonic](https://skeletonic.com/) loads first. It supplies the reset, the grid and the type scale. The Academic stylesheet adds the editorial look and the light and dark colours on top.
 
-## Borrow the theme
+## What your browser receives
 
-Nora Valcourt is a fictional profile. The theme behind this page is free to reuse from [the SSG themes gallery](https://themes.static-site-generator.com/).
+The layouts carry no analytics tag. A strict content security policy sits in the head of each page. It lets scripts, frames and connections come only from this site and the few origins a site lists in its front matter. The JSON-LD block runs only because its hash is on that list.
+
+## Reuse the theme
+
+Nora Valcourt is a fictional profile. You can reuse the theme behind this page for free from [the SSG themes gallery](https://themes.static-site-generator.com/).
