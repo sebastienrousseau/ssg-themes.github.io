@@ -98,7 +98,7 @@ kpi_3_sev: "low"
 kpi_3_value: "3/4"
 kpi_4_sev: "ok"
 kpi_4_value: "69"
-title: "Control Centre | Control-plane operations dashboard template for SSG"
+title: "Control Centre | MCP operations dashboard template for SSG"
 description: "Display tools, permissions and review states in a dashboard that gives operators a clear place to inspect and triage findings."
 keywords: "dashboard theme, security dashboard, operations theme, MCP, SSG theme"
 date: "2026-10-14"
@@ -140,6 +140,8 @@ kpi_3_label: "Servers with evidence"
 kpi_3_note: "One server has none"
 kpi_4_label: "Mean server score"
 kpi_4_note: "Out of 100, scored servers only"
+label_credit: "Made in London. Built with"
+label_and: "and"
 ---
 <section class="cc-panel cc-span-7" id="findings" aria-labelledby="findings-heading">
 <div class="cc-panel-head"><h2 id="findings-heading">Findings</h2><p>4 open, newest first</p></div>

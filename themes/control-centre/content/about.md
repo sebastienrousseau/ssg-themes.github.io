@@ -48,7 +48,7 @@ snapshot_time: "2026-10-14 09:00 UTC"
 snapshot_note: "Read-only view of captured configuration. Nothing here is live."
 slug_about: "about"
 slug_contact: "contact"
-title: "About Control Centre: an operations dashboard theme for SSG"
+title: "About Control Centre | Operations dashboard theme"
 description: "What the Control Centre theme is for, how its status ring and severity palette work, and how to replace the demonstration data."
 date: "2026-10-14"
 layout: "page"
@@ -57,6 +57,8 @@ current_about: "true"
 eyebrow: "About the theme"
 headline: "One screen for the state of a system."
 lead: "Control Centre is a dashboard-shaped theme for status, security and operations reports that publish as static pages."
+label_credit: "Made in London. Built with"
+label_and: "and"
 ---
 ## What it is for
 

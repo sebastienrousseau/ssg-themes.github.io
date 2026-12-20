@@ -48,7 +48,7 @@ snapshot_time: "2026-10-14 09:00 UTC"
 snapshot_note: "Read-only view of captured configuration. Nothing here is live."
 slug_about: "about"
 slug_contact: "contact"
-title: "Contact: Control Centre"
+title: "Report an issue | Control Centre"
 description: "How to report an issue with the Example Co. MCP estate, what to include, and how the form works."
 keywords: "control centre contact, report an issue"
 date: "2026-10-14"
@@ -65,6 +65,8 @@ label_form_email: "Email address"
 label_form_email_hint: "Used only to reply to this report."
 label_form_message: "What did you see?"
 label_form_send: "Send report"
+label_credit: "Made in London. Built with"
+label_and: "and"
 ---
 ## Before you write
 

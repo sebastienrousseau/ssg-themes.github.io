@@ -48,7 +48,7 @@ snapshot_time: "2026-10-14 09:00 UTC"
 snapshot_note: "Vue en lecture seule d’une configuration capturée. Rien n’est en direct."
 slug_about: "a-propos"
 slug_contact: "contact"
-title: "À propos de Control Centre : un thème de tableau de bord pour SSG"
+title: "À propos de Control Centre | Thème de tableau de bord"
 description: "À quoi sert le thème Control Centre, comment fonctionnent son anneau d’état et sa palette de sévérité, et comment remplacer les données de démonstration."
 date: "2026-10-14"
 layout: "page"
@@ -57,6 +57,8 @@ current_about: "true"
 eyebrow: "À propos du thème"
 headline: "Un seul écran pour l’état d’un système."
 lead: "Control Centre est un thème en forme de tableau de bord pour les rapports d’état, de sécurité et d’exploitation publiés en pages statiques."
+label_credit: "Conçu à Londres. Construit avec"
+label_and: "et"
 ---
 ## À quoi il sert
 

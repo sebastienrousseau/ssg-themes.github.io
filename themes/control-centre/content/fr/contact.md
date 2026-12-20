@@ -48,7 +48,7 @@ snapshot_time: "2026-10-14 09:00 UTC"
 snapshot_note: "Vue en lecture seule d’une configuration capturée. Rien n’est en direct."
 slug_about: "a-propos"
 slug_contact: "contact"
-title: "Contact : Control Centre"
+title: "Signaler un problème | Control Centre"
 description: "Comment signaler un problème dans le parc MCP d’Example Co., quoi indiquer et comment fonctionne le formulaire."
 keywords: "contact control centre, signaler un problème"
 date: "2026-10-14"
@@ -65,6 +65,8 @@ label_form_email: "Adresse e-mail"
 label_form_email_hint: "Utilisée uniquement pour répondre à ce signalement."
 label_form_message: "Qu’avez-vous constaté ?"
 label_form_send: "Envoyer le signalement"
+label_credit: "Conçu à Londres. Construit avec"
+label_and: "et"
 ---
 ## Avant d’écrire
 
