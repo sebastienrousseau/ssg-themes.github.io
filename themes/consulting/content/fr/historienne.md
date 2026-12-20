@@ -60,6 +60,8 @@ nav_historian: "true"
 eyebrow: "Recherche d'archives"
 headline: "Histoire monétaire et institutionnelle de temps long."
 lead: "Étudier la manière dont les réseaux de règlement préservent la responsabilité lors des transitions techniques."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <section class="content-section" aria-labelledby="hist-1-fr">

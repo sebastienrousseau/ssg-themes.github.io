@@ -39,7 +39,7 @@
     <div class="footer-bottom">
       <p class="footer-status"><span class="status-dot" aria-hidden="true"></span>{{footer_status}}</p>
       <p class="footer-note">© {{copyright_year}} <a href="{{copyright_url}}" rel="external author">{{copyright_holder}}</a>. {{!legal_note}}</p>
-      <p class="footer-credit">Built with the <a class="made-with-ssg" href="https://docs.static-site-generator.com/ssg/">Static Site Generator (ssg)</a>.</p>
+      <p class="footer-credit"><a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
       <div class="footer-utilities">
         <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
           <span class="visually-hidden">Colour theme:</span>

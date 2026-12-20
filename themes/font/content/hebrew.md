@@ -82,7 +82,7 @@ foot_b_3_label: "קבצי מקור"
 foot_c_title: "האתר"
 foot_c_2_label: "מפת אתר"
 foot_licence: "טקסט הדוגמה ברישיון MIT."
-foot_built: "נבנה עם"
+label_made_with: "נבנה עם Static Site Generator"
 ---
 עמוד זה מציג את הגופן מימין לשמאל. כל משקל וסגנון מופיע בשורה משלו,
 כך שאפשר להשוות ביניהם במבט אחד.

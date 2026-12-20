@@ -60,6 +60,8 @@ nav_studio: "true"
 eyebrow: "Atelier"
 headline: "Prototyper des contrôles vérifiables."
 lead: "Des outils déterministes permettant d'éprouver les règles prudentielles sur des cas limites réels."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <section class="agents-section" aria-labelledby="studio-cards-fr">
