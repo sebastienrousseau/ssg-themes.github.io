@@ -1,6 +1,6 @@
 ---
 title: "Remit | Payment-file validation website template for SSG"
-description: "Guide teams through payment-file validation with example findings, supported rules and ways to resolve rejected records."
+description: "Remit is a payments product theme for SSG: mega-menu navigation, a pain.001 browser demo, comparison and evidence pages and a contact form."
 layout: "index"
 date: "2026-01-15T08:00:00+00:00"
 author: "SSG Theme Suite"
