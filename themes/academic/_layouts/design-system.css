@@ -1257,7 +1257,9 @@ summary.cs-dropdown-summary {
   }
   .profile-home-story section[aria-labelledby="latest"] > .wrap > #latest { line-height: 1.25; }
   .profile-home-story section[aria-labelledby="latest"] .feat-latest-grid { margin-block-start: var(--profile-large); }
-  .profile-home-story section[aria-labelledby="latest"] .feat-latest-grid .newsroom-card-media { aspect-ratio: 140 / 193; }
+  /* 4:3, not the reference's portrait 140:193: landscape card photos keep
+     over 70% of their frame (the gallery's composition rule). */
+  .profile-home-story section[aria-labelledby="latest"] .feat-latest-grid .newsroom-card-media { aspect-ratio: 4 / 3; }
 }
 @media (prefers-reduced-motion: reduce) {
   .profile-home-story section[aria-labelledby="latest"] .feat-latest-grid { scroll-behavior: auto; }
