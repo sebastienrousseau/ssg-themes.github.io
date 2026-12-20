@@ -1,0 +1,14 @@
+{{#extends "base"}}
+{{#block "main"}}
+<div class="cc-pagehead">
+  <nav class="cc-crumbs" aria-label="{{label_breadcrumb}}"><ol><li><a href="{{locale_path}}">{{name}}</a></li><li><span aria-current="page">{{crumb}}</span></li></ol></nav>
+  <div class="cc-pagehead-row">
+    <div class="cc-pagehead-text">
+      <h1 id="page-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+    </div>
+    {{#if range_label}}<p class="cc-range"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2" /><path d="M4 10h16M9 3v4M15 3v4" /></svg>{{range_label}}</p>{{/if}}
+  </div>
+</div>
+<div class="cc-board">{{!content}}</div>
+{{/block}}
