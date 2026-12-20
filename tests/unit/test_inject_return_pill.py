@@ -118,3 +118,10 @@ class WriteStylesheet(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PillFont(unittest.TestCase):
+    def test_pill_inherits_the_page_family(self) -> None:
+        # The page's family is the Skeletonic system stack; a family of the
+        # pill's own was the second face a visitor saw on every demo.
+        self.assertNotRegex(pill.PILL_CSS, r"font-family|font:")

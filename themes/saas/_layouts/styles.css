@@ -151,6 +151,17 @@
 }
 
 @layer reset {
+  /* Form controls and code do not take the page's type on their own:
+     Chromium sets <button> and <input> in its own face and <code> in bare
+     `monospace`. Zero specificity, so every rule of the theme still wins. */
+  :where(button, input, select, textarea) {
+    font: inherit;
+    letter-spacing: inherit;
+  }
+  :where(code, kbd, samp, pre) {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
   *,
   *::before,
   *::after {
@@ -565,9 +576,11 @@
     object-fit: cover;
   }
 
+  /* The copy takes the wider track: at 5fr the display headline broke
+     "Everything" mid-word from 768px to 1500px. */
   @media (min-width: 48rem) {
     .hero-inner {
-      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
     }
   }
 

@@ -218,6 +218,13 @@ check-responsive:
 check-aaa:
 	@bash tests/aaa/run.sh
 
+# The family every visitor sees, measured in a browser on every page: text,
+# form controls, code, generator chrome and SVG text in the two Skeletonic
+# stacks. Part of check-aaa; this runs it alone.
+.PHONY: check-fonts
+check-fonts:
+	@AAA_SUITES=fonts AAA_BATCHES=1 bash tests/aaa/run.sh
+
 # axe + htmlcs at WCAG2AAA over every built page. The two runners disagree
 # often enough to be worth running both, and neither overlaps much with the
 # rendered-contrast suite above.

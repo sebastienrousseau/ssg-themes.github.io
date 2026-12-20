@@ -7,6 +7,17 @@
  * is the strictest defensible bar since that criterion has no AAA level.
  */
 
+/* Form controls and code do not take the page's type on their own:
+   Chromium sets <button> and <input> in its own face and <code> in bare
+   `monospace`. Zero specificity, so every rule of the theme still wins. */
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: inherit;
+}
+:where(code, kbd, samp, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
 :root,
 :root[data-theme="light"] {
   --sans: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;

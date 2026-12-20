@@ -215,6 +215,7 @@ jobs:
           - { suite: focus, part: "2/3" }
           - { suite: gradient, part: "0/1" }
           - { suite: composition, part: "0/1" }
+          - { suite: fonts, part: "0/1" }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
