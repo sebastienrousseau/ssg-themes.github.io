@@ -8,7 +8,6 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
@@ -69,6 +68,8 @@ nl_label: "Adresse e-mail"
 nl_button: "S’abonner"
 nl_note: "Formulaire de démonstration : il n’envoie rien tant que l’adresse de votre prestataire n’est pas indiquée dans newsletter_action."
 newsletter_action: "https://example.com/subscribe"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 **Margelle** est un magazine indépendant fictif, et ce site est la

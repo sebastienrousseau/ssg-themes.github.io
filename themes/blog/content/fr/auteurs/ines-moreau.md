@@ -8,7 +8,6 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
@@ -75,6 +74,8 @@ parent_label: "Auteurs"
 person_name: "Inès Moreau"
 person_role: "Rédactrice en chef des numéros bilingues"
 person_initials: "IM"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Inès dirige les numéros qui paraissent à la fois en anglais et en français. Elle écrit sur le travail éditorial qui les rend possibles : sommaires, dossiers de traduction et dernière relecture dans chaque langue.

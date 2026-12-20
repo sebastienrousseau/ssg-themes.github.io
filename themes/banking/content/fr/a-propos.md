@@ -52,6 +52,8 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Présentation"
 subtitle: "Un paragraphe sur ce que fait le produit et pour qui. Remplacez-le par le vôtre."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 # Des fichiers de paiement vérifiés avant l’envoi
