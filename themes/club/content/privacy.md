@@ -1,7 +1,7 @@
 ---
 title: "Privacy Policy and Disclaimer | Club"
 description: "Sample privacy policy for a club website: what information is collected, how it is used and protected, and how cookies apply."
-keywords: "cycling club, privacy policy and disclaimer"
+keywords: "sports club, privacy policy and disclaimer"
 layout: "page"
 changefreq: "yearly"
 headline: "Privacy Policy and Disclaimer"
@@ -17,32 +17,33 @@ language: "en-GB"
 schema: "page"
 brand_name: "Club"
 brand_alt_name: "Club"
-brand_slogan: "Ride further, together"
+brand_slogan: "Train together, any sport, any level"
+sport: "Cycling, running and boxing"
 social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
 social_image_width: "1200"
-social_image_height: "675"
+social_image_height: "676"
 social_image_alt: "A road cyclist pedalling along a forest road"
-footer_note: "Sample content for a fictional cycling club: the rides, prices, results and sponsors on this site are examples. MIT licensed."
+footer_note: "Sample content for a fictional sports club: the sessions, prices, results, coaches and sponsors on this site are examples. MIT licensed."
 footer_columns: "true"
-nav_1_label: "Rides"
-nav_1_url: "/rides/"
-nav_2_label: "Membership"
-nav_2_url: "/membership/"
-nav_3_label: "Safety"
-nav_3_url: "/safety/"
-nav_4_label: "News"
-nav_4_url: "/news/"
-nav_5_label: "Contact"
-nav_5_url: "/contact/"
-nav_cta_label: "Join the club"
-nav_cta_url: "/membership/"
+footer_sports: "true"
+nav_1_label: "Cycling"
+nav_1_url: "/cycling/"
+nav_2_label: "Running"
+nav_2_url: "/running/"
+nav_3_label: "Boxing"
+nav_3_url: "/boxing/"
+nav_4_label: "Timetable"
+nav_4_url: "/timetable/"
+nav_5_label: "Membership"
+nav_5_url: "/membership/"
+nav_cta_label: "Book a free taster"
+nav_cta_url: "/contact/"
 ---
-
 This sample policy shows how a policy page looks in this theme. Replace it with a policy that fits your club.
 
 ## Information we collect
 
-When you join a ride or write to us, we keep your name and email address so we can reply.
+When you book a taster, join a session or write to us, we keep your name and email address so we can reply.
 
 ## How we use it
 

@@ -1,15 +1,15 @@
 ---
-title: "Kit list for club rides | Club"
-description: "What to carry on every club ride, the lights and mudguards needed in winter, how to order club kit and a two-minute bike check."
-keywords: "cycling kit list, winter cycling kit, club jersey"
+title: "What to bring for each sport | Club"
+description: "What to bring to a ride, a run or a boxing class, the lights and layers needed in winter, what the club lends and how to order club kit."
+keywords: "club kit list, what to bring, cycling kit, running kit, boxing kit"
 layout: "page"
-changefreq: "yearly"
+changefreq: "monthly"
 headline: "What to bring"
-subtitle: "Kit list"
-lead: "Most of it fits in a jersey pocket, and the ride leader carries a first aid kit and a spare tube for emergencies."
-crumb: "Kit"
+subtitle: "Kit"
+lead: "Not much for a first session. The club lends boxing gloves and wraps, and leaders carry a first aid kit and spares."
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
+crumb: "Kit"
 name: "Club"
 short_name: "Club"
 author: "SSG Theme Suite"
@@ -17,45 +17,58 @@ language: "en-GB"
 schema: "page"
 brand_name: "Club"
 brand_alt_name: "Club"
-brand_slogan: "Ride further, together"
+brand_slogan: "Train together, any sport, any level"
+sport: "Cycling, running and boxing"
 social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
 social_image_width: "1200"
-social_image_height: "675"
+social_image_height: "676"
 social_image_alt: "A road cyclist pedalling along a forest road"
-footer_note: "Sample content for a fictional cycling club: the rides, prices, results and sponsors on this site are examples. MIT licensed."
+footer_note: "Sample content for a fictional sports club: the sessions, prices, results, coaches and sponsors on this site are examples. MIT licensed."
 footer_columns: "true"
-nav_1_label: "Rides"
-nav_1_url: "/rides/"
-nav_2_label: "Membership"
-nav_2_url: "/membership/"
-nav_3_label: "Safety"
-nav_3_url: "/safety/"
-nav_4_label: "News"
-nav_4_url: "/news/"
-nav_5_label: "Contact"
-nav_5_url: "/contact/"
-nav_cta_label: "Join the club"
-nav_cta_url: "/membership/"
+footer_sports: "true"
+nav_1_label: "Cycling"
+nav_1_url: "/cycling/"
+nav_2_label: "Running"
+nav_2_url: "/running/"
+nav_3_label: "Boxing"
+nav_3_url: "/boxing/"
+nav_4_label: "Timetable"
+nav_4_url: "/timetable/"
+nav_5_label: "Membership"
+nav_5_url: "/membership/"
+nav_cta_label: "Book a free taster"
+nav_cta_url: "/contact/"
 ---
-## Every ride
+## For each sport
 
-<ul class="bento">
-<li class="tile"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg><h3>Helmet</h3><p>Required on every club ride, done up and fitted.</p></li>
-<li class="tile"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 8h14l-1 13H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><h3>Puncture kit</h3><p>Two inner tubes, tyre levers, a pump or gas canisters, and a multi-tool.</p></li>
-<li class="tile"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M7 3v2M11 3v2"/></svg><h3>Food and water</h3><p>Two bottles, and something to eat for every hour on the bike.</p></li>
-<li class="tile"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><h3>Phone and contact card</h3><p>A charged phone, a card with your emergency contact, and money for the café.</p></li>
+<ul class="bento bento-3">
+<li class="tile s-cycling"><span class="sport-tag">Cycling</span><h3>For a ride</h3><ul class="checks">
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>A road-worthy bike and a fitted helmet</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Two inner tubes, tyre levers and a pump</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Two bottles, and food for every hour</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Lights and mudguards, November to March</span></li>
+</ul></li>
+<li class="tile s-running"><span class="sport-tag">Running</span><h3>For a run</h3><ul class="checks">
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Running shoes you are comfortable in</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>A layer you can tie round your waist</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Something reflective and a light after dark</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Water for the Sunday long run</span></li>
+</ul></li>
+<li class="tile s-boxing"><span class="sport-tag">Boxing</span><h3>For a class</h3><ul class="checks">
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Trainers and comfortable kit</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Water and a towel</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Gloves and wraps: lent for your first sessions</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>A gum shield, once you start sparring</span></li>
+</ul></li>
 </ul>
 
-## November to March
+## For every session
 
-<ul class="bento">
-<li class="tile"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></svg><h3>Lights</h3><p>A white front light and a red rear light, on and charged, on every winter ride.</p></li>
-<li class="tile"><svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></svg><h3>Mudguards</h3><p>Full mudguards, so the rider behind you stays dry and can see.</p></li>
-</ul>
+A charged phone, a card with your emergency contact, and anything you need for a health condition. Tell the coach or leader about it at the start.
 
 ## Club kit
 
-Members order jerseys, gilets and bib shorts twice a year, in March and September, at the members' rate. Sizing samples are at the club room on Wednesday evenings.
+Members order cycling jerseys, running vests and club hoodies twice a year, in March and September, at the members' rate. Sizing samples are in the clubhouse.
 
 ## Bike check
 

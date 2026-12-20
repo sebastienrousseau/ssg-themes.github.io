@@ -117,6 +117,7 @@ PAGE_REDIRECTS=(
   science/made-with-ssg:science/made-with-static-site-generator
   science/fr/made-with-ssg:science/fr/fait-avec-static-site-generator
   opensource/made-with-ssg:opensource/made-with-static-site-generator
+  club/rides:club/cycling
 )
 
 # A noindex stub at public/<old>/ that sends readers to public/<new>/,

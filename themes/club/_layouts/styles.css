@@ -1,11 +1,21 @@
 /*!
  * Club: site stylesheet.
  *
- * A cycling club on tarmac and hi-vis: a club bar, a full-height ride
- * video behind left-aligned type, then a ride calendar, pace grades,
- * membership tiers and safety pages on quiet surfaces. Light mode is
- * road-sign green on paper; dark mode is hi-vis lime on asphalt. Every
- * token pair is gated at WCAG AAA by the gallery (scripts/contrast.py).
+ * A sports club for cycling, running, boxing and more: a club bar with a
+ * three-colour sport ribbon, a full-height session video behind
+ * left-aligned type, then sports, a combined week, membership, events,
+ * coaches and the clubhouse on quiet surfaces. Light mode is club cobalt
+ * on white with a flame call to action; dark mode is the same family on
+ * a night-track navy. Each sport has its own colour (teal for cycling,
+ * flame for running, violet for boxing), always printed beside the
+ * sport's name, never alone. Every text pair is gated at WCAG AAA by
+ * the gallery (scripts/contrast.py and the browser suites).
+ *
+ * Proportions come from the golden ratio, phi = 1.618: spacing is
+ * 1rem times a power of phi, type steps by the square root of phi,
+ * body text runs at line-height phi, the reading measure is 41.5rem
+ * and the wide column is that times phi (67.15rem), and two-column
+ * splits are 61.8 / 38.2.
  *
  * The rules for the earlier centred-crest markup (no `nav_1_label`) are
  * kept, so a site built from these layouts without the new keys keeps
@@ -16,77 +26,139 @@
 @layer reset, tokens, base, layout, components, utilities;
 
 @layer tokens {
+  :root {
+    --phi: 1.618;
+
+    /* Spacing: 1rem x phi^n, n = -2 .. 4. The only values used for
+       margins, gaps and padding. */
+    --space-3xs: 0.382rem;
+    --space-2xs: 0.618rem;
+    --space-xs: 1rem;
+    --space-s: 1.618rem;
+    --space-m: 2.618rem;
+    --space-l: 4.236rem;
+    --space-xl: 6.854rem;
+
+    /* Type: 1rem x sqrt(phi)^n. Body sits at 1.0625rem (17px). */
+    --step--1: 0.786rem;
+    --step-0: 1rem;
+    --step-body: 1.0625rem;
+    --step-1: 1.272rem;
+    --step-2: 1.618rem;
+    --step-3: 2.058rem;
+    --step-4: 2.618rem;
+    --step-5: 3.33rem;
+
+    /* Layout: the reading measure, and the wide column = measure x phi,
+       shared by the bar, the bands, the mastheads and the footer. */
+    --measure: 41.5rem;
+    --wide: 67.15rem;
+    --gutter: var(--space-xs);
+    --column: min(100% - 2 * var(--gutter), var(--wide));
+
+    --radius: var(--space-s);
+    --radius-s: var(--space-xs);
+    --radius-xs: var(--space-2xs);
+    --pill: 999px;
+  }
+
   :root,
   :root[data-theme="light"] {
     --bg: #ffffff;
-    --surface: #f6f6f3;
-    --surface-soft: #eeefea;
+    --surface: #f3f5f9;
+    --surface-soft: #e8ecf3;
 
-    --ink: #111312;
-    --ink-soft: #353937;
-    --ink-muted: #3b3f3d;
+    --ink: #0a1224;
+    --ink-soft: #2a3346;
+    --ink-muted: #3a4355;
 
-    --accent: #0b5a35;
-    --accent-hover: #084428;
+    --accent: #1a37a3;
+    --accent-hover: #122a80;
     --accent-ink: #ffffff;
-    --accent-soft: #dcf2e3;
-    --on-accent-soft: #063d24;
+    --accent-soft: #e4eaff;
+    --on-accent-soft: #122a80;
 
-    --line: #6d726e;
-    --hairline: #d9dad4;
-    --focus: #b3261e;
+    /* The call to action: flame with navy type (7.2:1). */
+    --energy: #ff7a3d;
+    --energy-hover: #ff8f5c;
+    --energy-ink: #0a1224;
+
+    /* Sport colours: non-text, at least 3:1 on every surface. */
+    --cycling: #0e8a78;
+    --running: #d4420f;
+    --boxing: #6d35d6;
+
+    --line: #5f6879;
+    --hairline: #d5dbe6;
+    --focus: #c2410c;
     --bar: rgb(255 255 255 / 0.97);
-    --bar-glass: rgb(255 255 255 / 0.78);
+    --bar-glass: rgb(255 255 255 / 0.8);
 
     color-scheme: light;
   }
 
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #0b0c0c;
-      --surface: #17191a;
-      --surface-soft: #202324;
+      --bg: #070b14;
+      --surface: #111827;
+      --surface-soft: #1a2233;
 
-      --ink: #f3f4f1;
-      --ink-soft: #d8dbd5;
-      --ink-muted: #c3c7c0;
+      --ink: #f3f5fa;
+      --ink-soft: #d3d9e5;
+      --ink-muted: #bac3d3;
 
-      --accent: #c6ef3e;
-      --accent-hover: #dbff70;
-      --accent-ink: #0b0c0c;
-      --accent-soft: #27311a;
-      --on-accent-soft: #dbff70;
+      --accent: #9fb4ff;
+      --accent-hover: #c2d0ff;
+      --accent-ink: #070b14;
+      --accent-soft: #1c2850;
+      --on-accent-soft: #c2d0ff;
 
-      --line: #878d86;
-      --hairline: #2c3030;
-      --focus: #ff9e8f;
-      --bar: rgb(11 12 12 / 0.97);
-      --bar-glass: rgb(11 12 12 / 0.76);
+      --energy: #ff8a52;
+      --energy-hover: #ffa478;
+      --energy-ink: #070b14;
+
+      --cycling: #2ec4ae;
+      --running: #ff8a52;
+      --boxing: #b49bff;
+
+      --line: #8a94a8;
+      --hairline: #263044;
+      --focus: #ff8a52;
+      --bar: rgb(7 11 20 / 0.97);
+      --bar-glass: rgb(7 11 20 / 0.8);
 
       color-scheme: dark;
     }
   }
 
   :root[data-theme="dark"] {
-    --bg: #0b0c0c;
-    --surface: #17191a;
-    --surface-soft: #202324;
+    --bg: #070b14;
+    --surface: #111827;
+    --surface-soft: #1a2233;
 
-    --ink: #f3f4f1;
-    --ink-soft: #d8dbd5;
-    --ink-muted: #c3c7c0;
+    --ink: #f3f5fa;
+    --ink-soft: #d3d9e5;
+    --ink-muted: #bac3d3;
 
-    --accent: #c6ef3e;
-    --accent-hover: #dbff70;
-    --accent-ink: #0b0c0c;
-    --accent-soft: #27311a;
-    --on-accent-soft: #dbff70;
+    --accent: #9fb4ff;
+    --accent-hover: #c2d0ff;
+    --accent-ink: #070b14;
+    --accent-soft: #1c2850;
+    --on-accent-soft: #c2d0ff;
 
-    --line: #878d86;
-    --hairline: #2c3030;
-    --focus: #ff9e8f;
-    --bar: rgb(11 12 12 / 0.97);
-    --bar-glass: rgb(11 12 12 / 0.76);
+    --energy: #ff8a52;
+    --energy-hover: #ffa478;
+    --energy-ink: #070b14;
+
+    --cycling: #2ec4ae;
+    --running: #ff8a52;
+    --boxing: #b49bff;
+
+    --line: #8a94a8;
+    --hairline: #263044;
+    --focus: #ff8a52;
+    --bar: rgb(7 11 20 / 0.97);
+    --bar-glass: rgb(7 11 20 / 0.8);
 
     color-scheme: dark;
   }
@@ -102,7 +174,7 @@
   html {
     -webkit-text-size-adjust: 100%;
     text-size-adjust: 100%;
-    scroll-padding-top: 5rem;
+    scroll-padding-top: var(--space-xl);
   }
 
   body,
@@ -136,8 +208,8 @@
     background: var(--bg);
     color: var(--ink);
     font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    font-size: 1.0625rem;
-    line-height: 1.6;
+    font-size: var(--step-body);
+    line-height: var(--phi);
     letter-spacing: -0.016em;
     overflow-wrap: break-word;
     font-variant-numeric: tabular-nums;
@@ -146,21 +218,27 @@
   h1,
   h2,
   h3 {
-    font-weight: 600;
-    line-height: 1.125;
-    letter-spacing: 0;
+    font-weight: 700;
+    line-height: 1.236;
+    letter-spacing: -0.01em;
+  }
+
+  h1,
+  h2 {
+    line-height: 1.1;
+    letter-spacing: -0.022em;
   }
 
   a {
     color: var(--accent);
     text-decoration: underline;
-    text-underline-offset: 0.15em;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
   }
 
-  /* Lime is a ground colour, not an ink, on a light surface; in light
-     mode the green carries links. */
   a:hover {
     color: var(--accent-hover);
+    text-decoration-thickness: 2px;
   }
 
   :focus-visible {
@@ -171,95 +249,104 @@
 
 @layer layout {
   .container {
-    width: min(96%, 76rem);
+    width: var(--column);
     margin-inline: auto;
   }
 
   /* Earlier centred masthead: crest, title, italic subtitle, lead. */
   .masthead {
-    padding-block: 1.5rem 2rem;
+    padding-block: var(--space-s) var(--space-m);
     text-align: center;
   }
 
   @media (max-width: 40em) {
     .masthead {
-      padding-block-start: 4.25rem;
+      padding-block-start: var(--space-l);
     }
   }
 
   .masthead h1 {
-    font-size: 2.625rem;
-    margin-block: 1.5rem 1.25rem;
+    font-size: var(--step-4);
+    margin-block: var(--space-s) var(--space-xs);
   }
 
   .subtitle {
-    font-size: 2rem;
+    font-size: var(--step-3);
     font-style: italic;
-    line-height: 1.35;
-    margin-block-end: 1.25rem;
+    line-height: 1.236;
+    margin-block-end: var(--space-xs);
   }
 
   .lead {
-    font-size: 1.3125rem;
+    font-size: var(--step-1);
     line-height: 1.5;
   }
 
-  /* Club masthead: left-aligned on the 734px reading measure. */
+  /* Club masthead: left-aligned on the reading measure, with the
+     three-colour club ribbon above the eyebrow. */
   .masthead-club.masthead {
-    width: min(100% - 2.5rem, 1068px);
-    padding-block: 3.5rem 2rem;
+    padding-block: var(--space-l) var(--space-m);
     text-align: start;
   }
 
   .masthead-club h1 {
-    max-width: 734px;
-    margin-block: 0.5rem 1rem;
-    font-size: clamp(2rem, 1.2rem + 2.6vw, 3rem);
+    max-width: var(--measure);
+    margin-block: var(--space-2xs) var(--space-xs);
+    font-size: clamp(var(--step-3), 1.2rem + 3vw, var(--step-5));
   }
 
   .masthead-club .lead {
-    max-width: 734px;
+    max-width: var(--measure);
     color: var(--ink-soft);
   }
 
   .eyebrow {
-    font-size: 1.0625rem;
-    font-weight: 600;
-    letter-spacing: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2xs);
     color: var(--accent);
+    font-size: var(--step-0);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  .masthead-club .eyebrow::before {
+    content: "";
+    flex: none;
+    width: var(--space-m);
+    height: var(--space-3xs);
+    border-radius: var(--pill);
+    background: linear-gradient(90deg, var(--cycling) 0 33.3%, var(--running) 33.3% 66.6%, var(--boxing) 66.6%);
   }
 
   .prose {
-    padding-block-end: 3rem;
-  }
-
-  .masthead-club + .prose {
-    width: min(100% - 2.5rem, 1068px);
+    padding-block-end: var(--space-l);
   }
 
   .prose > :where(h2, h3, p, ul, ol, dl) {
-    max-width: 734px;
+    max-width: var(--measure);
   }
 
   .prose h2 {
-    font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem);
-    margin-block: 3rem 1rem;
+    font-size: var(--step-3);
+    margin-block: var(--space-l) var(--space-xs);
   }
 
   .prose h3 {
-    font-size: 1.3125rem;
-    margin-block: 2rem 0.5rem;
+    font-size: var(--step-1);
+    margin-block: var(--space-m) var(--space-2xs);
   }
 
   /* WCAG 1.4.8: paragraph spacing at least 1.5 times the line height. */
   .prose p,
   .prose ul,
   .prose ol {
-    margin-block: 0 2.5rem;
+    margin-block: 0 var(--space-m);
   }
 
   .prose li + li {
-    margin-block-start: 0.5rem;
+    margin-block-start: var(--space-2xs);
   }
 
   .banner {
@@ -267,18 +354,17 @@
     height: auto;
     aspect-ratio: 3 / 1;
     object-fit: cover;
-    margin-block-end: 2.5rem;
-    border-radius: 28px;
+    margin-block-end: var(--space-m);
+    border-radius: var(--radius);
     background: var(--surface-soft);
   }
 
-  /* One column edge for the bar, hero, bands, mastheads and footer:
-     1068px, with no extra container padding. */
+  /* One column edge for the bar, hero, bands, mastheads and footer. */
   .hero-club ~ .container,
   .masthead-club.masthead,
   .masthead-club + .prose,
   .site-footer:has(.footer-columns) .container {
-    width: min(100% - 2.5rem, 1068px);
+    width: var(--column);
     padding-inline: 0;
   }
 }
@@ -286,19 +372,19 @@
 @layer components {
   .skip-link {
     position: absolute;
-    inset-inline-start: 0.75rem;
+    inset-inline-start: var(--space-2xs);
     top: -10rem;
     z-index: 10;
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    padding: 0.5rem 1rem;
+    padding: var(--space-2xs) var(--space-xs);
     background: var(--accent);
     color: var(--accent-ink);
   }
 
   .skip-link:focus {
-    top: 0.75rem;
+    top: var(--space-2xs);
   }
 
   .visually-hidden {
@@ -315,12 +401,22 @@
 
   /* ---------- Club bar ---------- */
   /* Opaque by default; translucent only where backdrop-filter works and
-     the visitor has not asked for reduced transparency. */
+     the visitor has not asked for reduced transparency. The bottom edge
+     is the club ribbon: one band per sport. */
   .site-header {
     position: relative;
     z-index: 5;
     background: var(--bar);
     border-block-end: 1px solid var(--hairline);
+  }
+
+  .site-header::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 -1px;
+    height: 3px;
+    background: linear-gradient(90deg, var(--cycling) 0 33.3%, var(--running) 33.3% 66.6%, var(--boxing) 66.6%);
+    pointer-events: none;
   }
 
   @media (min-width: 48em) {
@@ -351,16 +447,17 @@
     grid-template-columns: 1fr auto;
     grid-template-areas: "brand actions" "nav nav";
     align-items: center;
-    gap: 0.25rem 1rem;
-    width: min(100% - 2.5rem, 1068px);
+    gap: 0 var(--space-xs);
+    width: var(--column);
     margin-inline: auto;
-    padding-block: 0.5rem;
+    padding-block: var(--space-3xs);
   }
 
   @media (min-width: 64em) {
     .bar {
       grid-template-columns: auto 1fr auto;
       grid-template-areas: "brand nav actions";
+      padding-block: var(--space-2xs);
     }
   }
 
@@ -368,11 +465,13 @@
     grid-area: brand;
     display: inline-flex;
     align-items: center;
-    gap: 0.625rem;
+    gap: var(--space-2xs);
     min-height: 44px;
     color: var(--ink);
-    font-weight: 600;
-    line-height: 1.2;
+    font-size: var(--step-1);
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.236;
     text-decoration: none;
   }
 
@@ -388,7 +487,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0;
-    margin-inline: -0.5rem;
+    margin-inline: calc(-1 * var(--space-2xs));
     padding: 0;
     list-style: none;
   }
@@ -403,10 +502,11 @@
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    padding-inline: 0.5rem;
-    border-radius: 980px;
+    padding-inline: var(--space-2xs);
+    border-radius: var(--pill);
     color: var(--ink);
-    font-size: 0.9375rem;
+    font-size: var(--step-0);
+    font-weight: 600;
     text-decoration: none;
   }
 
@@ -424,22 +524,18 @@
     grid-area: actions;
     display: flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: var(--space-2xs);
   }
 
   .bar-cta.button {
     min-width: 0;
-    padding: 0.5rem 1.125rem;
-    font-size: 0.9375rem;
+    padding: var(--space-3xs) var(--space-xs);
+    font-size: var(--step-0);
   }
 
   @media (max-width: 30em) {
     .bar-cta.button {
       display: none;
-    }
-
-    .bar-name {
-      font-size: 0.9375rem;
     }
   }
 
@@ -448,7 +544,7 @@
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 0.5rem;
+    gap: var(--space-2xs);
   }
 
   .brand a {
@@ -466,14 +562,14 @@
     align-items: center;
     justify-content: center;
     min-height: 2.75rem;
-    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-size: clamp(var(--step-3), 6vw, var(--step-5));
     font-weight: 700;
     letter-spacing: 0.08em;
     line-height: 1.1;
   }
 
   .brand figcaption {
-    font-size: 1rem;
+    font-size: var(--step-0);
   }
 
   .logo-on-dark {
@@ -500,11 +596,11 @@
 
   .site-controls {
     position: absolute;
-    top: 0.75rem;
-    inset-inline-end: 0.75rem;
+    top: var(--space-2xs);
+    inset-inline-end: var(--space-2xs);
     z-index: 3;
     display: flex;
-    gap: 0.5rem;
+    gap: var(--space-2xs);
   }
 
   /* ---------- Hero ---------- */
@@ -513,7 +609,7 @@
     isolation: isolate;
     min-height: 100vh;
     min-height: 100svh;
-    padding: 1.5rem 1rem 2rem;
+    padding: var(--space-s) var(--space-xs) var(--space-m);
     overflow: hidden;
     background: #000000;
     color: #ffffff;
@@ -522,7 +618,7 @@
 
   @media (max-width: 40em) {
     .hero {
-      padding-block-start: 4.25rem;
+      padding-block-start: var(--space-l);
     }
   }
 
@@ -540,12 +636,12 @@
   }
 
   .hero h1 {
-    font-size: 2.625rem;
-    margin-block: 1.5rem 1.75rem;
+    font-size: var(--step-4);
+    margin-block: var(--space-s);
   }
 
   .hero .subtitle {
-    margin-block-end: 1.5rem;
+    margin-block-end: var(--space-s);
   }
 
   .hero a:not(.button) {
@@ -556,16 +652,16 @@
     outline-color: #ffffff;
   }
 
-  /* Club hero: type sits bottom-left on the 1068px grid. The video is
-     dimmed only to 72 percent, so the ride reads; a scrim that starts
-     8rem above the copy and runs to the bottom adds 56 percent black
+  /* Club hero: type sits bottom-left on the wide column. The video is
+     dimmed only to 72 percent, so the session reads; a scrim that starts
+     6.854rem above the copy and runs to the bottom adds 56 percent black
      under every glyph: 255 x 0.72 x 0.44 = sRGB 81 at most, so white
      text keeps at least 7.9:1 on any frame. */
   .hero-club {
     display: grid;
     grid-template-rows: 1fr auto auto;
     min-height: max(34rem, 100svh - 7.5rem);
-    padding: 2rem max(1.25rem, (100% - 1068px) / 2) 1.5rem;
+    padding: var(--space-m) max(var(--gutter), (100% - var(--wide)) / 2) var(--space-s);
     text-align: start;
   }
 
@@ -583,7 +679,7 @@
   .hero-copy {
     position: relative;
     grid-row: 2;
-    max-width: 734px;
+    max-width: var(--measure);
   }
 
   .hero-copy::before {
@@ -592,22 +688,38 @@
     z-index: -1;
     /* Down to the hero's bottom edge exactly (tools row, its margin and
        the hero padding), so the scrim never adds scrollable overflow. */
-    inset: -8rem -100vw calc(-3rem - 44px);
-    background: linear-gradient(to bottom, rgb(0 0 0 / 0) 0, rgb(0 0 0 / 0.56) 8rem);
+    inset: calc(-1 * var(--space-xl)) -100vw calc(-1 * (var(--space-s) + var(--space-s) + 44px));
+    background: linear-gradient(to bottom, rgb(0 0 0 / 0) 0, rgb(0 0 0 / 0.56) var(--space-xl));
     pointer-events: none;
   }
 
   .hero-club h1 {
-    margin-block: 0.5rem 1rem;
-    font-size: clamp(2rem, 1.2rem + 2.6vw, 3rem);
-    line-height: 1.083;
+    margin-block: var(--space-2xs) var(--space-xs);
+    font-size: clamp(var(--step-4), 1.2rem + 4vw, 4.236rem);
+    font-weight: 800;
+    line-height: 1.04;
+    letter-spacing: -0.03em;
   }
 
   .hero-club .subtitle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2xs);
     margin: 0;
-    font-size: 1.3125rem;
-    font-weight: 600;
-    line-height: 1.3;
+    font-size: var(--step-0);
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    line-height: 1.236;
+    text-transform: uppercase;
+  }
+
+  .hero-club .subtitle::before {
+    content: "";
+    flex: none;
+    width: var(--space-m);
+    height: var(--space-3xs);
+    border-radius: var(--pill);
+    background: linear-gradient(90deg, #2ec4ae 0 33.3%, #ff8a52 33.3% 66.6%, #b49bff 66.6%);
   }
 
   .hero-club .subtitle em {
@@ -615,14 +727,14 @@
   }
 
   .hero-club .lead {
-    max-width: 40ch;
+    max-width: 36ch;
   }
 
   .hero-actions {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.75rem;
-    margin-block-start: 1.75rem;
+    gap: var(--space-2xs);
+    margin-block-start: var(--space-s);
   }
 
   .hero-tools {
@@ -630,9 +742,9 @@
     grid-row: 3;
     display: flex;
     justify-content: flex-end;
-    gap: 0.75rem;
+    gap: var(--space-2xs);
     min-height: 44px;
-    margin-block-start: 1.5rem;
+    margin-block-start: var(--space-s);
   }
 
   .arrow-link {
@@ -641,7 +753,7 @@
     justify-content: center;
     width: 60px;
     height: 60px;
-    margin-block-start: 1.5rem;
+    margin-block-start: var(--space-s);
   }
 
   .arrow-link img {
@@ -681,7 +793,7 @@
     background: #151928;
     color: #ffffff;
     cursor: pointer;
-    font-size: 1.2rem;
+    font-size: var(--step-1);
     line-height: 1;
   }
 
@@ -749,51 +861,56 @@
   }
 
   /* ---------- Buttons ---------- */
-  /* Pills: the primary is filled, the secondary outlined. Style, not
-     size, tells them apart. */
+  /* Pills. The primary is flame with navy type, the one action a
+     visitor should take; the secondary is outlined. Style, not size,
+     tells them apart. */
   .button {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-width: min(12rem, 100%);
+    gap: var(--space-3xs);
+    min-width: min(11rem, 100%);
     min-height: 44px;
-    padding: 0.75rem 1.5rem;
-    border: 2px solid var(--accent);
-    border-radius: 980px;
-    background: var(--accent);
-    color: var(--accent-ink);
-    font-weight: 600;
+    padding: var(--space-2xs) var(--space-s);
+    border: 2px solid var(--energy);
+    border-radius: var(--pill);
+    background: var(--energy);
+    color: var(--energy-ink);
+    font-weight: 700;
     text-decoration: none;
   }
 
   .button:hover {
-    border-color: var(--accent-hover);
-    background: var(--accent-hover);
-    color: var(--accent-ink);
+    border-color: var(--energy-hover);
+    background: var(--energy-hover);
+    color: var(--energy-ink);
+    text-decoration: none;
   }
 
   .button-secondary {
-    background: var(--bg);
+    border-color: var(--ink);
+    background: transparent;
     color: var(--ink);
   }
 
   .button-secondary:hover {
+    border-color: var(--ink);
     background: var(--surface-soft);
     color: var(--ink);
   }
 
-  /* On the video the pills are fixed colours: hi-vis lime with black
-     type (14.8:1), and black with white type and a white rim. */
+  /* On the video the pills are fixed colours: flame with navy type
+     (8.0:1), and black with white type and a white rim. */
   .hero .button {
-    border-color: #c6ef3e;
-    background: #c6ef3e;
-    color: #0b0c0c;
+    border-color: #ff8a52;
+    background: #ff8a52;
+    color: #0a1224;
   }
 
   .hero .button:hover {
-    border-color: #dbff70;
-    background: #dbff70;
-    color: #0b0c0c;
+    border-color: #ffa478;
+    background: #ffa478;
+    color: #0a1224;
   }
 
   .hero .button-secondary,
@@ -807,8 +924,8 @@
   .cards {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 20px;
-    padding-block: 1.5rem;
+    gap: var(--space-xs);
+    padding-block: var(--space-s);
   }
 
   @media (min-width: 48em) {
@@ -822,39 +939,63 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    gap: 1.25rem;
-    padding: 3rem 1.5rem;
-    border-radius: 28px;
+    gap: var(--space-xs);
+    padding: var(--space-m) var(--space-s);
+    border-radius: var(--radius);
     background: var(--surface-soft);
     text-align: center;
   }
 
   .card h2 {
-    font-size: 1.625rem;
+    font-size: var(--step-2);
   }
 
   /* ---------- Home bands ---------- */
   .band {
-    padding-block: 4.5rem 0;
+    padding-block: var(--space-xl) 0;
+  }
+
+  /* A band on the surface colour, bleeding to the viewport edges
+     without widening the page (the shadow paints, the clip trims). */
+  .band-alt {
+    margin-block-start: var(--space-xl);
+    padding-block: var(--space-l);
+    background: var(--surface);
+    box-shadow: 0 0 0 100vmax var(--surface);
+    clip-path: inset(0 -100vmax);
+  }
+
+  .band-alt + .band {
+    padding-block-start: var(--space-l);
   }
 
   .band-head {
-    max-width: 734px;
-    margin-block-end: 1.5rem;
+    max-width: var(--measure);
+    margin-block-end: var(--space-s);
+  }
+
+  .kicker {
+    margin-block-end: var(--space-3xs);
+    color: var(--accent);
+    font-size: var(--step-0);
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
   }
 
   .band-head h2 {
-    font-size: clamp(2rem, 1.4rem + 1.8vw, 2.5rem);
+    font-size: clamp(var(--step-3), 1.2rem + 2vw, var(--step-4));
   }
 
-  .band-head p {
-    margin-block-start: 0.75rem;
+  .band-head p:not(.kicker) {
+    margin-block-start: var(--space-2xs);
     color: var(--ink-soft);
-    font-size: 1.1875rem;
+    font-size: var(--step-1);
+    line-height: 1.5;
   }
 
   .band-foot {
-    margin-block-start: 1.75rem;
+    margin-block-start: var(--space-s);
   }
 
   /* Text links outside running prose get a 44px target. */
@@ -862,20 +1003,21 @@
   .tile-link {
     display: inline-flex;
     align-items: center;
+    gap: var(--space-3xs);
     min-height: 44px;
-    font-weight: 600;
+    font-weight: 700;
   }
 
   .tile .tile-link {
     align-self: flex-start;
   }
 
-  /* A grid of tiles: 20px gap, 28px radius, surface contrast instead of
-     shadows. Weight by importance: a `.wide` tile spans two columns. */
+  /* A grid of tiles: surface contrast instead of shadows. Weight by
+     importance: a `.wide` tile spans two columns. */
   .bento {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: var(--space-xs);
     padding: 0;
     list-style: none;
   }
@@ -905,15 +1047,19 @@
   .tile {
     display: flex;
     flex-direction: column;
-    gap: 0.625rem;
-    padding: 1.75rem;
-    border-radius: 28px;
+    gap: var(--space-2xs);
+    padding: var(--space-s);
+    border-radius: var(--radius);
     background: var(--surface);
     border: 1px solid var(--hairline);
   }
 
+  .band-alt .tile {
+    background: var(--bg);
+  }
+
   .tile h3 {
-    font-size: 1.3125rem;
+    font-size: var(--step-1);
   }
 
   .tile p {
@@ -922,7 +1068,37 @@
 
   .tile .tile-link {
     margin-block-start: auto;
-    padding-block-start: 0.5rem;
+    padding-block-start: var(--space-3xs);
+  }
+
+  /* A beonux glyph, inlined and drawn in currentColor. */
+  .glyph {
+    display: inline-grid;
+    place-items: center;
+    flex: none;
+    width: var(--space-m);
+    height: var(--space-m);
+    border-radius: var(--radius-xs);
+    background: var(--accent-soft);
+    color: var(--on-accent-soft);
+  }
+
+  .glyph svg {
+    width: var(--space-s);
+    height: var(--space-s);
+  }
+
+  /* An arrow after a text link: the glyph alone, at text size. */
+  :is(.tile-link, .band-foot a) .glyph {
+    width: var(--space-s);
+    height: var(--space-s);
+    background: none;
+    color: currentcolor;
+  }
+
+  :is(.tile-link, .band-foot a) .glyph svg {
+    width: var(--space-s);
+    height: var(--space-s);
   }
 
   .tile-icon {
@@ -936,41 +1112,388 @@
     stroke-linejoin: round;
   }
 
+  /* ---------- Sports ---------- */
+  /* Each sport sets --sport; the colour marks the card's top edge and
+     the dot beside the sport's name, never carrying meaning alone. */
+  .s-cycling {
+    --sport: var(--cycling);
+  }
+
+  .s-running {
+    --sport: var(--running);
+  }
+
+  .s-boxing {
+    --sport: var(--boxing);
+  }
+
+  .sports {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xs);
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (min-width: 40em) {
+    .sports {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 64em) {
+    .sports {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .sport {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xs);
+    padding: var(--space-m) var(--space-s) var(--space-s);
+    overflow: hidden;
+    border: 1px solid var(--hairline);
+    border-radius: var(--radius);
+    background: var(--surface);
+  }
+
+  .sport::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: var(--space-3xs);
+    background: var(--sport, var(--line));
+  }
+
+  .sport h3 {
+    font-size: var(--step-3);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+
+  .sport-claim {
+    color: var(--ink);
+    font-size: var(--step-1);
+    font-weight: 600;
+    line-height: 1.236;
+  }
+
+  .sport p {
+    color: var(--ink-soft);
+  }
+
+  .sport .sport-claim {
+    color: var(--ink);
+  }
+
+  .sport-facts {
+    display: grid;
+    gap: var(--space-3xs);
+    margin-block-start: var(--space-3xs);
+    padding: var(--space-2xs) 0 0;
+    border-block-start: 1px solid var(--hairline);
+    list-style: none;
+    color: var(--ink-soft);
+    font-size: var(--step-0);
+  }
+
+  .sport-facts b {
+    color: var(--ink);
+  }
+
+  .sport .tile-link {
+    margin-block-start: auto;
+  }
+
+  /* Room for the next sport: a full-width strip under the three. */
+  .sport-more {
+    padding-block-start: var(--space-s);
+    border-style: dashed;
+    border-color: var(--line);
+    background: transparent;
+  }
+
+  .sport-more::before {
+    content: none;
+  }
+
+  @media (min-width: 40em) {
+    .sport-more {
+      grid-column: 1 / -1;
+      flex-direction: row;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--space-2xs) var(--space-s);
+    }
+
+    .sport-more p {
+      flex: 1 1 20rem;
+    }
+
+    .sport-more .tile-link {
+      margin-block-start: 0;
+    }
+  }
+
+  .sport-more h3 {
+    font-size: var(--step-1);
+    letter-spacing: -0.01em;
+  }
+
+  /* A sport label: the coloured dot, then the sport's name in text. */
+  .sport-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3xs);
+    color: var(--ink-soft);
+    font-size: var(--step-0);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .sport-tag::before {
+    content: "";
+    flex: none;
+    width: var(--space-2xs);
+    height: var(--space-2xs);
+    border-radius: 50%;
+    background: var(--sport, var(--line));
+  }
+
+  /* ---------- The week ---------- */
+  /* Seven days side by side on wide screens, a stacked list on narrow
+     ones. Each session's left edge carries its sport colour, and the
+     sport is named in text under the session. */
+  .week {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xs);
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (min-width: 40em) {
+    .week {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 64em) {
+    .week {
+      grid-template-columns: repeat(7, 1fr);
+      gap: var(--space-2xs);
+    }
+  }
+
+  .week > li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2xs);
+  }
+
+  .week h3 {
+    padding-block-end: var(--space-3xs);
+    border-block-end: 2px solid var(--ink);
+    font-size: var(--step-0);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .week ul {
+    display: grid;
+    gap: var(--space-3xs);
+    padding: 0;
+    list-style: none;
+  }
+
+  .session {
+    display: grid;
+    gap: 0;
+    padding: var(--space-2xs) var(--space-2xs) var(--space-2xs) var(--space-xs);
+    border-radius: var(--radius-xs);
+    background: var(--bg);
+    box-shadow: inset var(--space-3xs) 0 0 var(--sport, var(--line));
+    line-height: 1.382;
+  }
+
+  .session time {
+    font-weight: 700;
+  }
+
+  .session .what {
+    color: var(--ink);
+  }
+
+  .session .sport-tag {
+    font-size: var(--step--1);
+    font-weight: 600;
+    white-space: normal;
+  }
+
+  .week-key {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2xs) var(--space-s);
+    margin-block: 0 var(--space-s);
+    padding: 0;
+    list-style: none;
+  }
+
+  /* ---------- Photo split: 61.8 / 38.2 ---------- */
+  .split {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-s);
+    align-items: center;
+  }
+
+  @media (min-width: 48em) {
+    .split {
+      grid-template-columns: 1.618fr 1fr;
+      gap: var(--space-m);
+    }
+
+    .split-flip {
+      grid-template-columns: 1fr 1.618fr;
+    }
+  }
+
+  .split-photo {
+    width: 100%;
+    height: auto;
+    /* phi squared to one: 87 percent of the 3:1 frame stays in view. */
+    aspect-ratio: 2.618 / 1;
+    object-fit: cover;
+    border-radius: var(--radius);
+    background: var(--surface-soft);
+  }
+
+  .split h2 {
+    font-size: clamp(var(--step-3), 1.2rem + 2vw, var(--step-4));
+  }
+
+  .split p:not(.kicker) {
+    margin-block-start: var(--space-xs);
+    color: var(--ink-soft);
+  }
+
+  .checks {
+    display: grid;
+    gap: var(--space-2xs);
+    margin-block-start: var(--space-s);
+    padding: 0;
+    list-style: none;
+  }
+
+  .checks li {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: var(--space-2xs);
+    align-items: start;
+  }
+
+  .checks .glyph {
+    width: var(--space-s);
+    height: var(--space-s);
+    border-radius: 50%;
+  }
+
+  .checks .glyph svg {
+    width: var(--space-xs);
+    height: var(--space-xs);
+  }
+
+  /* ---------- First session, step by step ---------- */
+  .rounds {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xs);
+    padding: 0;
+    list-style: none;
+    counter-reset: round;
+  }
+
+  @media (min-width: 40em) {
+    .rounds {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 64em) {
+    .rounds {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  .rounds li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3xs);
+    padding: var(--space-s);
+    border-radius: var(--radius);
+    background: var(--surface);
+    counter-increment: round;
+  }
+
+  .band-alt .rounds li {
+    background: var(--bg);
+  }
+
+  .rounds li::before {
+    content: counter(round, decimal-leading-zero);
+    margin-block-end: var(--space-2xs);
+    color: var(--accent);
+    font-size: var(--step-3);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1;
+  }
+
+  .rounds h3 {
+    font-size: var(--step-1);
+  }
+
+  .rounds p {
+    color: var(--ink-soft);
+  }
+
   /* ---------- Ride cards ---------- */
   .ride-card {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
-    padding: 1.75rem;
-    border-radius: 28px;
+    gap: var(--space-2xs);
+    padding: var(--space-s);
+    border-radius: var(--radius);
     background: var(--surface);
     border: 1px solid var(--hairline);
   }
 
   .ride-when {
-    font-weight: 600;
+    font-weight: 700;
     color: var(--accent);
   }
 
   .ride-card h3 {
-    font-size: 1.3125rem;
+    font-size: var(--step-1);
   }
 
   .ride-stats {
     display: grid;
     grid-template-columns: repeat(3, auto);
     justify-content: start;
-    gap: 0.25rem 1.5rem;
+    gap: var(--space-3xs) var(--space-s);
   }
 
   .ride-stats dt {
     color: var(--ink-muted);
-    font-size: 0.875rem;
+    font-size: var(--step--1);
   }
 
   .ride-stats dd {
-    font-size: 1.1875rem;
-    font-weight: 600;
+    font-size: var(--step-1);
+    font-weight: 700;
   }
 
   .ride-stats div {
@@ -985,13 +1508,13 @@
   /* Elevation profile: decoration under the figures it repeats. */
   .elev {
     width: 100%;
-    height: 3rem;
+    height: var(--space-l);
     margin-block-start: auto;
-    color: var(--accent);
+    color: var(--sport, var(--accent));
   }
 
   .elev path {
-    fill: var(--accent-soft);
+    fill: color-mix(in srgb, currentcolor 16%, transparent);
     stroke: currentcolor;
     stroke-width: 2;
     vector-effect: non-scaling-stroke;
@@ -1001,7 +1524,7 @@
   .grade {
     display: inline-flex;
     align-items: center;
-    gap: 0.5rem;
+    gap: var(--space-2xs);
     font-weight: 600;
   }
 
@@ -1012,18 +1535,57 @@
     height: 2rem;
     border: 2px solid var(--accent);
     border-radius: 50%;
-    font-size: 0.9375rem;
+    font-size: var(--step-0);
+  }
+
+  /* Key facts strip on a sport page: when, where, level, cost. */
+  .facts {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-xs);
+    margin-block-end: var(--space-m);
+    padding: var(--space-s);
+    border-radius: var(--radius);
+    background: var(--surface);
+    box-shadow: inset 0 var(--space-3xs) 0 var(--sport, var(--accent));
+  }
+
+  @media (min-width: 48em) {
+    .facts {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  .facts div {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: var(--space-3xs);
+  }
+
+  .facts dt {
+    color: var(--ink-muted);
+    font-size: var(--step-0);
+  }
+
+  .facts dd {
+    font-size: var(--step-2);
+    font-weight: 700;
+    line-height: 1.236;
   }
 
   /* ---------- Membership tiers ---------- */
   .tier {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
-    padding: 2rem 1.75rem;
-    border-radius: 28px;
+    gap: var(--space-2xs);
+    padding: var(--space-m) var(--space-s) var(--space-s);
+    border-radius: var(--radius);
     background: var(--surface);
     border: 1px solid var(--hairline);
+  }
+
+  .band-alt .tier {
+    background: var(--bg);
   }
 
   .tier.featured {
@@ -1031,25 +1593,27 @@
   }
 
   .tier h3 {
-    font-size: 1.3125rem;
+    font-size: var(--step-1);
   }
 
   .price {
-    font-size: 2.5rem;
-    font-weight: 600;
+    font-size: var(--step-4);
+    font-weight: 800;
+    letter-spacing: -0.03em;
     line-height: 1.1;
   }
 
   .price small {
-    font-size: 1.0625rem;
+    font-size: var(--step-body);
     font-weight: 400;
+    letter-spacing: 0;
     color: var(--ink-soft);
   }
 
   .tier ul {
     display: grid;
-    gap: 0.5rem;
-    padding-inline-start: 1.25rem;
+    gap: var(--space-3xs);
+    padding-inline-start: var(--space-s);
     color: var(--ink-soft);
   }
 
@@ -1060,12 +1624,106 @@
 
   .tag {
     align-self: start;
-    padding: 0.125rem 0.625rem;
-    border-radius: 980px;
+    padding: 0 var(--space-2xs);
+    border-radius: var(--pill);
     background: var(--accent-soft);
     color: var(--on-accent-soft);
-    font-size: 0.875rem;
-    font-weight: 600;
+    font-size: var(--step-0);
+    font-weight: 700;
+  }
+
+  /* ---------- People ---------- */
+  .people {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xs);
+    padding: 0;
+    list-style: none;
+  }
+
+  @media (min-width: 40em) {
+    .people {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 64em) {
+    .people {
+      grid-template-columns: repeat(4, 1fr);
+    }
+  }
+
+  .person {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3xs);
+    padding: var(--space-s);
+    border-radius: var(--radius);
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+  }
+
+  .initials {
+    display: grid;
+    place-items: center;
+    width: var(--space-l);
+    height: var(--space-l);
+    margin-block-end: var(--space-2xs);
+    border-radius: 50%;
+    background: var(--ink);
+    color: var(--bg);
+    box-shadow: 0 0 0 3px var(--bg), 0 0 0 6px var(--sport, var(--accent));
+    font-size: var(--step-1);
+    font-weight: 800;
+    letter-spacing: 0.02em;
+  }
+
+  .person .kicker {
+    display: block;
+    margin: 0;
+  }
+
+  .person h3 {
+    font-size: var(--step-1);
+  }
+
+  .person p {
+    color: var(--ink-soft);
+  }
+
+  /* ---------- Visit ---------- */
+  .place {
+    display: grid;
+    gap: var(--space-xs);
+    padding: var(--space-s);
+    border-radius: var(--radius);
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+  }
+
+  .place h3 {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2xs);
+    font-size: var(--step-1);
+  }
+
+  .place address {
+    font-style: normal;
+  }
+
+  .hours {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: var(--space-3xs) var(--space-xs);
+  }
+
+  .hours dt {
+    color: var(--ink-soft);
+  }
+
+  .hours dd {
+    font-weight: 700;
   }
 
   /* ---------- News and sponsors ---------- */
@@ -1079,28 +1737,43 @@
 
   .news-list li {
     display: grid;
-    gap: 0.25rem;
-    padding-block: 1.25rem;
+    gap: var(--space-3xs);
+    padding-block: var(--space-s);
     border-block-end: 1px solid var(--hairline);
   }
 
   @media (min-width: 48em) {
     .news-list li {
-      grid-template-columns: 11rem 1fr;
-      column-gap: 2rem;
+      grid-template-columns: 1fr 1.618fr;
+      column-gap: var(--space-m);
     }
 
-    .news-list li > :not(time) {
+    .news-list li > :not(time, .sport-tag) {
       grid-column: 2;
+    }
+
+    .news-list li > .sport-tag {
+      grid-column: 1;
+      grid-row: 2;
+      align-self: start;
+    }
+
+    .news-list li > time {
+      grid-row: 1;
     }
   }
 
   .news-list time {
     color: var(--ink-muted);
+    font-weight: 600;
   }
 
   .news-list h3 {
-    font-size: 1.1875rem;
+    font-size: var(--step-1);
+  }
+
+  .news-list p {
+    color: var(--ink-soft);
   }
 
   .sponsor {
@@ -1108,27 +1781,37 @@
   }
 
   .tile .sponsor-name {
-    font-size: 1.3125rem;
-    font-weight: 700;
+    font-size: var(--step-1);
+    font-weight: 800;
     letter-spacing: 0.02em;
   }
 
   /* ---------- Closing call ---------- */
   .closing {
-    margin-block: 4.5rem 1rem;
-    padding: 3rem 1.75rem;
-    border-radius: 28px;
+    position: relative;
+    margin-block: var(--space-xl) var(--space-xs);
+    padding: var(--space-l) var(--space-s);
+    overflow: hidden;
+    border-radius: var(--radius);
     background: var(--surface-soft);
     text-align: center;
   }
 
+  .closing::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto;
+    height: var(--space-3xs);
+    background: linear-gradient(90deg, var(--cycling) 0 33.3%, var(--running) 33.3% 66.6%, var(--boxing) 66.6%);
+  }
+
   .closing h2 {
-    font-size: clamp(2rem, 1.4rem + 1.8vw, 2.5rem);
+    font-size: clamp(var(--step-3), 1.2rem + 2vw, var(--step-4));
   }
 
   .closing p {
-    max-width: 734px;
-    margin: 0.75rem auto 0;
+    max-width: var(--measure);
+    margin: var(--space-2xs) auto 0;
     color: var(--ink-soft);
   }
 
@@ -1139,10 +1822,10 @@
   /* ---------- Content pages ---------- */
   .table-scroll {
     max-width: 100%;
-    margin-block-end: 2rem;
+    margin-block-end: var(--space-m);
     overflow-x: auto;
     border: 1px solid var(--hairline);
-    border-radius: 20px;
+    border-radius: var(--radius-s);
   }
 
   .calendar {
@@ -1156,14 +1839,14 @@
   }
 
   .calendar caption {
-    padding: 1rem 1.25rem 0.5rem;
-    font-weight: 600;
+    padding: var(--space-xs) var(--space-xs) var(--space-2xs);
+    font-weight: 700;
     text-align: start;
   }
 
   .calendar th,
   .calendar td {
-    padding: 0.75rem 1.25rem;
+    padding: var(--space-2xs) var(--space-xs);
     border-block-start: 1px solid var(--hairline);
     text-align: start;
     vertical-align: top;
@@ -1171,17 +1854,28 @@
 
   .calendar thead th {
     color: var(--ink-muted);
-    font-size: 0.875rem;
+    font-size: var(--step-0);
     font-weight: 600;
+  }
+
+  .calendar .sport-tag {
+    white-space: normal;
   }
 
   .calendar td.num {
     text-align: end;
   }
 
+  .calendar .day th {
+    background: var(--surface);
+    font-size: var(--step-0);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
   .steps {
     display: grid;
-    gap: 1rem;
+    gap: var(--space-xs);
     padding: 0;
     list-style: none;
     counter-reset: step;
@@ -1189,7 +1883,7 @@
 
   .steps li {
     position: relative;
-    padding-inline-start: 3.25rem;
+    padding-inline-start: var(--space-m);
     counter-increment: step;
   }
 
@@ -1197,31 +1891,40 @@
     content: counter(step);
     position: absolute;
     inset-inline-start: 0;
-    top: -0.125rem;
+    top: 0;
     display: grid;
     place-items: center;
-    width: 2.25rem;
-    height: 2.25rem;
+    width: var(--space-s);
+    height: var(--space-s);
     border-radius: 50%;
     background: var(--accent);
     color: var(--accent-ink);
-    font-weight: 600;
+    font-size: var(--step-0);
+    font-weight: 700;
   }
 
-  .prose .bento,
-  .prose .table-scroll {
+  .prose :is(.bento, .table-scroll, .sports, .week, .rounds, .people, .split, .facts, .week-key) {
     max-width: none;
-    margin-block-end: 2.5rem;
+    margin-block-end: var(--space-m);
   }
 
   /* Tiles inside prose keep their own rhythm, not the paragraph one. */
-  .prose .bento > li + li,
+  .prose :is(.bento, .sports, .week, .rounds, .people, .week-key, .checks, .sport-facts) > li + li,
+  .prose .week ul > li + li,
   .prose .tier li + li {
     margin-block-start: 0;
   }
 
-  .prose :is(.tile, .tier, .ride-card) :is(p, ul) {
+  .prose :is(.tile, .tier, .ride-card, .sport, .person, .place, .rounds li, .split) :is(p, ul) {
     margin-block: 0;
+  }
+
+  .prose .split p:not(.kicker) {
+    margin-block-start: var(--space-xs);
+  }
+
+  .prose :is(.tile, .tier, .sport, .person, .place, .rounds li, .ride-card) h3 {
+    margin: 0;
   }
 
   .prose :is(.tile, .tier) .tile-link {
@@ -1237,11 +1940,11 @@
   }
 
   .prose .news-list h2 {
-    font-size: 1.3125rem;
+    font-size: var(--step-1);
   }
 
   .faq {
-    max-width: 734px;
+    max-width: var(--measure);
     border-block-start: 1px solid var(--hairline);
   }
 
@@ -1253,20 +1956,20 @@
     display: flex;
     align-items: center;
     min-height: 44px;
-    padding-block: 0.75rem;
-    font-weight: 600;
+    padding-block: var(--space-2xs);
+    font-weight: 700;
     cursor: pointer;
   }
 
   .faq details p {
-    margin-block: 0 1rem;
+    margin-block: 0 var(--space-xs);
     color: var(--ink-soft);
   }
 
   .note {
-    max-width: 734px;
-    padding: 1.25rem 1.5rem;
-    border-radius: 20px;
+    max-width: var(--measure);
+    padding: var(--space-xs) var(--space-s);
+    border-radius: var(--radius-s);
     background: var(--accent-soft);
     color: var(--on-accent-soft);
   }
@@ -1277,27 +1980,27 @@
 
   .contact-form {
     display: grid;
-    gap: 1rem;
-    max-width: 734px;
-    margin-block-end: 2rem;
+    gap: var(--space-xs);
+    max-width: var(--measure);
+    margin-block-end: var(--space-m);
   }
 
   .contact-form .field {
     display: grid;
-    gap: 0.375rem;
+    gap: var(--space-3xs);
     margin: 0;
   }
 
   .contact-form label {
-    font-weight: 600;
+    font-weight: 700;
   }
 
   .contact-form :is(input, select, textarea) {
     width: 100%;
     min-height: 44px;
-    padding: 0.625rem 0.875rem;
+    padding: var(--space-2xs) var(--space-xs);
     border: 1px solid var(--line);
-    border-radius: 12px;
+    border-radius: var(--radius-xs);
     background: var(--bg);
     color: var(--ink);
     font: inherit;
@@ -1305,8 +2008,8 @@
 
   /* ---------- Footer ---------- */
   .site-footer {
-    margin-block-start: 3rem;
-    padding-block: 2rem 2.5rem;
+    margin-block-start: var(--space-m);
+    padding-block: var(--space-m) var(--space-m);
     border-block-start: 1px solid var(--hairline);
     text-align: center;
   }
@@ -1315,9 +2018,9 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0 1.5rem;
+    gap: 0 var(--space-s);
     padding: 0;
-    margin-block-start: 0.75rem;
+    margin-block-start: var(--space-2xs);
     list-style: none;
   }
 
@@ -1325,18 +2028,18 @@
     display: inline-flex;
     align-items: center;
     min-height: 44px;
-    padding-inline: 0.25rem;
+    padding-inline: var(--space-3xs);
   }
 
   .footer-credit {
-    margin-block-start: 0.75rem;
+    margin-block-start: var(--space-2xs);
   }
 
   .footer-columns {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 1.5rem 20px;
-    margin-block-end: 2rem;
+    gap: var(--space-s) var(--space-xs);
+    margin-block-end: var(--space-m);
     text-align: start;
   }
 
@@ -1347,18 +2050,22 @@
   }
 
   .site-footer:has(.footer-columns) .container {
-    width: min(100% - 2.5rem, 1068px);
+    width: var(--column);
   }
 
   .site-footer:has(.footer-columns) :is(.footer-note, .footer-credit) {
+    max-width: var(--measure);
     text-align: start;
     color: var(--ink-soft);
-    font-size: 0.875rem;
+    font-size: var(--step-0);
   }
 
   .footer-columns h2 {
-    font-size: 0.875rem;
+    margin-block-end: var(--space-3xs);
     color: var(--ink);
+    font-size: var(--step-0);
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
   }
 
   .footer-columns ul {
@@ -1372,7 +2079,7 @@
     min-width: 44px;
     min-height: 44px;
     color: var(--ink-soft);
-    font-size: 0.875rem;
+    font-size: var(--step-0);
     text-decoration: none;
   }
 
@@ -1398,7 +2105,7 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.2rem;
+  font-size: var(--step-1);
   line-height: 1;
 }
 #mode-toggle .theme-icon {
@@ -1464,46 +2171,46 @@
   color: var(--ink);
 }
 
-/* Display P3: the accents and focus restated with about a tenth more
-   chroma at unchanged luminance, for wide-gamut screens: a truer
-   hi-vis lime. scripts/contrast.py gates these too. */
+/* Display P3: the accents and focus restated with a little more chroma
+   at about the same luminance, for wide-gamut screens: a truer cobalt
+   and flame. scripts/contrast.py gates these too. */
 @media (color-gamut: p3) {
   :root,
   :root[data-theme="light"] {
-    --accent: color(display-p3 0.1244 0.3520 0.2075);
-    --accent-hover: color(display-p3 0.0899 0.2659 0.1566);
-    --focus: color(display-p3 0.6696 0.1698 0.1008);
+    --accent: color(display-p3 0.1150 0.2100 0.6450);
+    --accent-hover: color(display-p3 0.0800 0.1600 0.5100);
+    --focus: color(display-p3 0.7300 0.2800 0.1000);
   }
 
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --accent: color(display-p3 0.7995 0.9390 0.2238);
-      --accent-hover: color(display-p3 0.8788 1.0000 0.4296);
-      --focus: color(display-p3 0.9695 0.6263 0.5561);
+      --accent: color(display-p3 0.6200 0.7000 1.0000);
+      --accent-hover: color(display-p3 0.7600 0.8100 1.0000);
+      --focus: color(display-p3 0.9700 0.5500 0.3300);
     }
   }
 
   :root[data-theme="dark"] {
-    --accent: color(display-p3 0.7995 0.9390 0.2238);
-    --accent-hover: color(display-p3 0.8788 1.0000 0.4296);
-    --focus: color(display-p3 0.9695 0.6263 0.5561);
+    --accent: color(display-p3 0.6200 0.7000 1.0000);
+    --accent-hover: color(display-p3 0.7600 0.8100 1.0000);
+    --focus: color(display-p3 0.9700 0.5500 0.3300);
   }
 }
 
-/* Scroll-driven reveal: tiles rise 24px as they enter the viewport.
-   Transform only, so text is never faded below its contrast; off for
-   reduced motion and where view timelines are unsupported. */
+/* Scroll-driven reveal: cards rise 1.618rem as they enter the
+   viewport. Transform only, so text is never faded below its contrast;
+   off for reduced motion and where view timelines are unsupported. */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    :is(.tile, .ride-card, .tier) {
+    :is(.tile, .ride-card, .tier, .sport, .person, .rounds li) {
       animation: rise linear both;
       animation-timeline: view();
-      animation-range: entry 0% entry 60%;
+      animation-range: entry 0% entry 61.8%;
     }
 
     @keyframes rise {
       from {
-        transform: translateY(24px);
+        transform: translateY(var(--space-s));
       }
     }
   }
@@ -1530,8 +2237,17 @@
   .card,
   .tile,
   .tier,
-  .ride-card {
+  .ride-card,
+  .sport,
+  .person,
+  .place,
+  .session,
+  .rounds li {
     border: 1px solid CanvasText;
+  }
+
+  .sport-tag::before {
+    background: CanvasText;
   }
 
   :focus-visible {
@@ -1562,8 +2278,14 @@
     display: none;
   }
 
+  .band-alt {
+    box-shadow: none;
+  }
+
   .card,
-  .tile {
+  .tile,
+  .sport,
+  .person {
     border: 1px solid #000000;
   }
 }
@@ -1595,5 +2317,5 @@ main :is(.lead, .hero-lead) {
 
 /* Theme mark: the beonux mark inlined in the brand link, drawn in
    currentColor so it follows the light and dark modes. */
-.theme-mark { display: inline-flex; flex: none; width: 2.75rem; height: 2.75rem; }
+.theme-mark { display: inline-flex; flex: none; width: 2.618rem; height: 2.618rem; }
 .theme-mark svg { display: block; width: 100%; height: 100%; }

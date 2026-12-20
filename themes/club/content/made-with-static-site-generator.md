@@ -1,12 +1,12 @@
 ---
 title: "Made with Static Site Generator | Club"
-description: "How the Club sample is built: Static Site Generator turns ride calendars into HTML pages, Skeletonic gives them a shared base style."
-keywords: "cycling club website, static site generator, Skeletonic"
+description: "How the Club sample is built: Static Site Generator turns the timetable, sport pages and results into HTML; Skeletonic gives them a base style."
+keywords: "sports club website, static site generator, Skeletonic"
 layout: "page"
 changefreq: "yearly"
 headline: "How the Club website is built"
 subtitle: "About the site"
-lead: "The club website is built like a good group ride: planned before anyone sets off."
+lead: "The club website is built like a good training session: planned before anyone arrives."
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
 crumb: "Made with Static Site Generator"
@@ -17,34 +17,35 @@ language: "en-GB"
 schema: "page"
 brand_name: "Club"
 brand_alt_name: "Club"
-brand_slogan: "Ride further, together"
+brand_slogan: "Train together, any sport, any level"
+sport: "Cycling, running and boxing"
 social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
 social_image_width: "1200"
-social_image_height: "675"
+social_image_height: "676"
 social_image_alt: "A road cyclist pedalling along a forest road"
-footer_note: "Sample content for a fictional cycling club: the rides, prices, results and sponsors on this site are examples. MIT licensed."
+footer_note: "Sample content for a fictional sports club: the sessions, prices, results, coaches and sponsors on this site are examples. MIT licensed."
 footer_columns: "true"
-nav_1_label: "Rides"
-nav_1_url: "/rides/"
-nav_2_label: "Membership"
-nav_2_url: "/membership/"
-nav_3_label: "Safety"
-nav_3_url: "/safety/"
-nav_4_label: "News"
-nav_4_url: "/news/"
-nav_5_label: "Contact"
-nav_5_url: "/contact/"
-nav_cta_label: "Join the club"
-nav_cta_url: "/membership/"
+footer_sports: "true"
+nav_1_label: "Cycling"
+nav_1_url: "/cycling/"
+nav_2_label: "Running"
+nav_2_url: "/running/"
+nav_3_label: "Boxing"
+nav_3_url: "/boxing/"
+nav_4_label: "Timetable"
+nav_4_url: "/timetable/"
+nav_5_label: "Membership"
+nav_5_url: "/membership/"
+nav_cta_label: "Book a free taster"
+nav_cta_url: "/contact/"
 ---
-
 ## Route planned in advance
 
-The ride calendar, training plans, membership prices and race reports
+The timetable, the sport pages, membership prices and results
 on this site are Markdown files kept by volunteers.
 [Static Site Generator](https://static-site-generator.com/) builds them,
-with the Cycling theme's templates, into static HTML pages before they
-go online. When a ride leader changes a meeting point, the page is
+with the Club theme's templates, into static HTML pages before they
+go online. When a coach moves a class or a leader changes a meeting point, the page is
 rebuilt and published again; there is no club database to log into.
 
 The generator is free and open source. Its code is on GitHub in the
@@ -54,12 +55,12 @@ repository](https://github.com/sebastienrousseau/static-site-generator).
 ## A common frame
 
 [Skeletonic](https://skeletonic.com/) is the base stylesheet: type,
-spacing and colour tokens that every page shares. The Cycling theme
-paints the club colours, the ride listings and the footer columns over
-it.
+spacing and colour tokens that every page shares. The Club theme
+paints the club colours, the sport cards, the weekly timetable and the
+footer columns over it.
 
 ## Sample club
 
-Club is fictional, and so are its rides, results and
-sponsors. Other themes built on the same tools are collected in the
+Club is fictional, and so are its sessions, coaches, results
+and sponsors. Other themes built on the same tools are collected in the
 [SSG themes gallery](https://themes.static-site-generator.com/).
