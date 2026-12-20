@@ -125,6 +125,13 @@ jobs:
             !public/**/.meta/**
             !public/**/.ssg-plugin-cache.json
 
+      # Reading ease, sentence and paragraph length, answer-first leads and
+      # throat-clearing on every built page, EN and FR (scripts/readability.py).
+      # Themes awaiting their rewrite are in READABILITY_PENDING and report
+      # without failing. The JSON report goes to dist/, never into public/.
+      - name: Readability gate
+        run: python3 scripts/readability.py
+
       - name: SRI gate (every integrity hash matches its file)
         run: make check-sri
 
@@ -216,6 +223,7 @@ jobs:
           - { suite: gradient, part: "0/1" }
           - { suite: composition, part: "0/1" }
           - { suite: fonts, part: "0/1" }
+          - { suite: content-first, part: "0/1" }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
