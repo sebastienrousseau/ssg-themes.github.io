@@ -27,7 +27,7 @@ Every page carries the same chrome keys, so the header and footer are identical 
 
 - **Head:** `title`, `description`, `og_locale`, `og_image`, `og_image_width`, `og_image_height`, `favicon_ico`, `favicon_svg`, `apple_touch_icon`, `theme-color`, and `go_import` when a page answers `go get`.
 - **Style:** `theme_style` is `style-company` (deep blue) or `style-product` (amber on graphite).
-- **Header:** `brand_href`, `brand_label`, `brand_text`, `brand_logo`, `brand_logo_dark`, `brand_logo_width`, `brand_logo_height`, and `nav_links` (raw HTML anchors).
+- **Header:** `brand_href`, `brand_label`, `brand_text`, `brand_logo`, `brand_logo_dark`, `brand_logo_width`, `brand_logo_height` (empty `brand_logo` shows the theme mark from `assets/marks/`; so do empty `footer_logo` and `hero_mark`, and empty `favicon_svg` makes it the favicon), and `nav_links` (raw HTML anchors).
 - **Footer:** `footer_brand`, `footer_logo`, `footer_logo_dark`, `footer_logo_class`, `footer_logo_width`, `footer_logo_height`, `footer_note`, `footer_links_title`, `footer_links`, `footer_project_title`, `footer_project_links` (raw HTML list items), `copyright_year`, `copyright_holder`, `copyright_url`, `footer_license`, and `footer_after_license` (raw HTML). `slug_made_with` and `label_made_with` set the path and text of the credit link, defaulting to `made-with-static-site-generator/` and "Made with Static Site Generator".
 - **Product page:** `software_*` keys add a SoftwareApplication to the JSON-LD; `faq_*_q` and `faq_*_a` add a FAQPage. `compare_table` and `context_table` are raw HTML tables.
 
