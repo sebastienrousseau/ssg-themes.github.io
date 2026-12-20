@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Questions about random numbers in Rust | Entropy"
-description: "Short answers about Entropy: whether it is secure, getting the same numbers on every run, no_std builds, picking a backend and the licence."
+name: "Varilo"
+short_name: "Varilo"
+title: "Questions about random numbers in Rust | Varilo"
+description: "Short answers about Varilo: whether it is secure, getting the same numbers on every run, no_std builds, picking a backend and the licence."
 keywords: "faq, random numbers, reproducible, no_std"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions about Entropy"
+headline: "Questions about Varilo"
 lead: "Short answers first; the other pages have the detail."
 nav_faqs: "true"
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -31,8 +31,10 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy is free software under the MIT licence."
+licence_note: "Varilo is free software under the MIT licence."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
 nav_feature_1_desc: "Small state, seeded from the operating system."
@@ -62,7 +64,7 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## What is Entropy?
+## What is Varilo?
 
 A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences.
 
@@ -84,7 +86,7 @@ The default for simulations, games and tests; PCG when memory is tight; ChaCha20
 
 ## What does it cost, and under which licence?
 
-Nothing. Entropy is free software under the MIT licence.
+Nothing. Varilo is free software under the MIT licence.
 
 <script type="application/ld+json">
 {
@@ -93,7 +95,7 @@ Nothing. Entropy is free software under the MIT licence.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "What is Entropy?",
+      "name": "What is Varilo?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences."
@@ -136,7 +138,7 @@ Nothing. Entropy is free software under the MIT licence.
       "name": "What does it cost, and under which licence?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nothing. Entropy is free software under the MIT licence."
+        "text": "Nothing. Varilo is free software under the MIT licence."
       }
     }
   ]

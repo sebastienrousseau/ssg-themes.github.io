@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Who maintains the random-number library | Entropy"
-description: "Who writes Entropy, the sample random-number library for Rust, how its versions treat seeded sequences and where to find its source."
+name: "Varilo"
+short_name: "Varilo"
+title: "Who maintains the random-number library | Varilo"
+description: "Who writes Varilo, the sample random-number library for Rust, how its versions treat seeded sequences and where to find its source."
 keywords: "about, random-number library, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,11 +13,11 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "The people and promises behind Entropy"
+headline: "The people and promises behind Varilo"
 lead: "A random-number library for Rust, maintained in the open, with a versioning rule written around reproducible sequences."
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -30,8 +30,10 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy is free software under the MIT licence."
+licence_note: "Varilo is free software under the MIT licence."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
 nav_feature_1_desc: "Small state, seeded from the operating system."
@@ -61,25 +63,25 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## Who maintains Entropy?
+## Who maintains Varilo?
 
 The maintainers at Example Co, a fictional company that stands in for a
-real team in this sample, review and release Entropy. Outside contributors
+real team in this sample, review and release Varilo. Outside contributors
 add backends, distributions and fixes, and the repository lists each of
 them.
 
 ## Where can I find things?
 
 - The code, written in Rust and released under the MIT licence, is in the
-  [Entropy source repository](https://example.com/your-library/source/).
+  [Varilo source repository](https://example.com/your-library/source/).
 - Every public type and method is described in the
-  [Entropy API reference](https://example.com/your-library/api/).
+  [Varilo API reference](https://example.com/your-library/api/).
 - Questions go through the [contact page](/contact/); weaknesses in the
   secure backend go through the [security page](/security/).
 
 ## What does a version number promise?
 
-Entropy follows Semantic Versioning, with one extra rule: any change to the
+Varilo follows Semantic Versioning, with one extra rule: any change to the
 numbers a seeded generator returns is listed in the [changelog](/changelog/)
 and explained in the [migration guide](/migration/), even when the API stays
 the same. Saved test expectations then never break without warning.

@@ -225,6 +225,84 @@
       wide.addEventListener('change', syncWidth);
     }
 
+    /* ---------------- install tabs ---------------- */
+    /* Without JavaScript every panel shows, each under its own label, and
+       the plain button strip stays hidden by CSS. With it, one panel shows at a time and
+       the arrow keys move between tabs (WAI-ARIA tabs pattern). */
+    document.querySelectorAll('[data-tabs]').forEach(function (group) {
+      /* The roles are added here, not in the markup: a tab strip promises
+         arrow-key navigation that only this script delivers. */
+      var list = group.querySelector('.sci-tablist');
+      var tabs = Array.prototype.slice.call(group.querySelectorAll('.sci-tab'));
+      if (list) {
+        list.setAttribute('role', 'tablist');
+        list.setAttribute('aria-label', list.getAttribute('data-label') || '');
+      }
+      tabs.forEach(function (tab) {
+        var panel = document.getElementById(tab.getAttribute('data-controls'));
+        tab.setAttribute('role', 'tab');
+        tab.setAttribute('aria-controls', tab.getAttribute('data-controls'));
+        if (panel) {
+          panel.setAttribute('role', 'tabpanel');
+          panel.setAttribute('aria-labelledby', tab.id);
+        }
+      });
+      var select = function (tab, focus) {
+        tabs.forEach(function (other) {
+          var on = other === tab;
+          other.setAttribute('aria-selected', String(on));
+          other.tabIndex = on ? 0 : -1;
+          var panel = document.getElementById(other.getAttribute('aria-controls'));
+          if (panel) {
+            panel.hidden = !on;
+          }
+        });
+        if (focus) {
+          tab.focus();
+        }
+      };
+      tabs.forEach(function (tab, index) {
+        tab.addEventListener('click', function () {
+          select(tab, false);
+        });
+        tab.addEventListener('keydown', function (event) {
+          var step = { ArrowRight: 1, ArrowLeft: -1 }[event.key];
+          if (event.key === 'Home' || event.key === 'End') {
+            event.preventDefault();
+            select(tabs[event.key === 'Home' ? 0 : tabs.length - 1], true);
+          } else if (step) {
+            event.preventDefault();
+            select(tabs[(index + step + tabs.length) % tabs.length], true);
+          }
+        });
+      });
+      if (tabs.length) {
+        select(tabs[0], false);
+      }
+    });
+
+    /* ---------------- copy buttons ---------------- */
+    /* Each button copies the text of the element named in data-copy and
+       says so in its own label for two seconds. Hidden without script. */
+    document.querySelectorAll('[data-copy]').forEach(function (button) {
+      var source = document.getElementById(button.getAttribute('data-copy'));
+      var label = button.textContent;
+      if (!source || !navigator.clipboard) {
+        button.hidden = true;
+        return;
+      }
+      button.addEventListener('click', function () {
+        navigator.clipboard.writeText(source.textContent.trim()).then(function () {
+          button.textContent = button.getAttribute('data-done') || label;
+          window.setTimeout(function () {
+            button.textContent = label;
+          }, 2000);
+        }, function () {
+          /* Clipboard refused: the text stays selectable on the page. */
+        });
+      });
+    });
+
     /* ---------------- theme mode (system / light / dark) ---------------- */
     /* Three states, not two. A two-way switch gives no way back to following
        the operating system once it has been touched: the first click stamps

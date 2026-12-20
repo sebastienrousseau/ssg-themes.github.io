@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Timing each random-number backend | Entropy"
-description: "How to time Entropy's Xoshiro256++, PCG and ChaCha20 backends on your own hardware, and why statistical tests matter as much as speed."
+name: "Varilo"
+short_name: "Varilo"
+title: "Timing each random-number backend | Varilo"
+description: "How to time Varilo's Xoshiro256++, PCG and ChaCha20 backends on your own hardware, and why statistical tests matter as much as speed."
 keywords: "benchmarks, performance, random number generator speed"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performance"
-headline: "Timing Entropy's backends"
+headline: "Timing Varilo's backends"
 lead: "Each backend trades speed, state size and security differently, so time them on the hardware you will ship to."
-nav_docs: "true"
-brand_name: "Entropy"
+nav_benchmarks: "true"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -31,8 +31,10 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy is free software under the MIT licence."
+licence_note: "Varilo is free software under the MIT licence."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
 nav_feature_1_desc: "Small state, seeded from the operating system."
@@ -82,7 +84,22 @@ Not on its own. The test suite feeds each backend's output to standard
 statistical test batteries, and a backend that fails one is not released.
 For secrets, only ChaCha20 is suitable, whatever its speed.
 
-## Where are the numbers?
+## How should I report the numbers?
 
-Not on this page. Results change with the processor and compiler, so the
-only meaningful figures are the ones from your own machine.
+As a table with its method beside it. The figures below are sample data
+that show the format; they are not measurements, and only the ones from
+your own machine mean anything.
+
+| Generator | Time to draw 10⁸ doubles (ms, sample) |
+| :--- | ---: |
+| Xoshiro256++ | 210 |
+| PCG64 | 240 |
+| PCG32 | 280 |
+| ChaCha20 | 610 |
+
+Report these four facts with every table:
+
+- **Machine:** processor model, core count and memory.
+- **Toolchain:** `rustc --version` and the build profile.
+- **Command:** the exact `cargo bench` line, with its features.
+- **Date:** when you ran it, since toolchains change.

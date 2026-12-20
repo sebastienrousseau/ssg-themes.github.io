@@ -7,20 +7,20 @@
       <h1 id="hero-heading">{{headline}}</h1>
       <p class="lead">{{lead}}</p>
       {{#if install_tab_1_cmd}}<div class="sci-install" data-tabs>
-        <div class="sci-tablist" role="tablist" aria-label="{{install_label}}">
-          {{#if install_tab_1_cmd}}<button class="sci-tab" type="button" role="tab" id="install-tab-1" aria-controls="install-panel-1" aria-selected="true">{{install_tab_1_label}}</button>{{/if}}
-          {{#if install_tab_2_cmd}}<button class="sci-tab" type="button" role="tab" id="install-tab-2" aria-controls="install-panel-2" aria-selected="false" tabindex="-1">{{install_tab_2_label}}</button>{{/if}}
-          {{#if install_tab_3_cmd}}<button class="sci-tab" type="button" role="tab" id="install-tab-3" aria-controls="install-panel-3" aria-selected="false" tabindex="-1">{{install_tab_3_label}}</button>{{/if}}
+        <div class="sci-tablist" data-label="{{install_label}}">
+          {{#if install_tab_1_cmd}}<button class="sci-tab" type="button" id="install-tab-1" data-controls="install-panel-1">{{install_tab_1_label}}</button>{{/if}}
+          {{#if install_tab_2_cmd}}<button class="sci-tab" type="button" id="install-tab-2" data-controls="install-panel-2">{{install_tab_2_label}}</button>{{/if}}
+          {{#if install_tab_3_cmd}}<button class="sci-tab" type="button" id="install-tab-3" data-controls="install-panel-3">{{install_tab_3_label}}</button>{{/if}}
         </div>
-        {{#if install_tab_1_cmd}}<div class="sci-tabpanel" role="tabpanel" id="install-panel-1" aria-labelledby="install-tab-1">
+        {{#if install_tab_1_cmd}}<div class="sci-tabpanel" id="install-panel-1">
             <p class="sci-tabpanel-label">{{install_tab_1_label}}</p>
             <div class="sci-command"><pre><code id="install-cmd-1">{{install_tab_1_cmd}}</code></pre><button class="sci-copy" type="button" data-copy="install-cmd-1" data-done="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}">{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}</button></div>
           </div>{{/if}}
-        {{#if install_tab_2_cmd}}<div class="sci-tabpanel" role="tabpanel" id="install-panel-2" aria-labelledby="install-tab-2">
+        {{#if install_tab_2_cmd}}<div class="sci-tabpanel" id="install-panel-2">
             <p class="sci-tabpanel-label">{{install_tab_2_label}}</p>
             <div class="sci-command"><pre><code id="install-cmd-2">{{install_tab_2_cmd}}</code></pre><button class="sci-copy" type="button" data-copy="install-cmd-2" data-done="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}">{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}</button></div>
           </div>{{/if}}
-        {{#if install_tab_3_cmd}}<div class="sci-tabpanel" role="tabpanel" id="install-panel-3" aria-labelledby="install-tab-3">
+        {{#if install_tab_3_cmd}}<div class="sci-tabpanel" id="install-panel-3">
             <p class="sci-tabpanel-label">{{install_tab_3_label}}</p>
             <div class="sci-command"><pre><code id="install-cmd-3">{{install_tab_3_cmd}}</code></pre><button class="sci-copy" type="button" data-copy="install-cmd-3" data-done="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}">{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}</button></div>
           </div>{{/if}}

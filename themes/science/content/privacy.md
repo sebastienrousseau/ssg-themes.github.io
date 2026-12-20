@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Privacy for site visitors and library users | Entropy"
-description: "The Entropy website keeps only your theme choice, sends a contact message to its form service, and the library itself never uses the network."
+name: "Varilo"
+short_name: "Varilo"
+title: "Privacy for site visitors and library users | Varilo"
+description: "The Varilo website keeps only your theme choice, sends a contact message to its form service, and the library itself never uses the network."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,11 +13,11 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "What Entropy collects, on this site and in your code"
+headline: "What Varilo collects, on this site and in your code"
 lead: "One browser setting on the site, a message only if you send one, and nothing at all from the library."
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -30,8 +30,10 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy is free software under the MIT licence."
+licence_note: "Varilo is free software under the MIT licence."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
 nav_feature_1_desc: "Small state, seeded from the operating system."
@@ -79,6 +81,6 @@ form service, and the maintainers use them only to reply.
 
 ## Inside your program
 
-Entropy makes no network requests. When it seeds from the operating system
+Varilo makes no network requests. When it seeds from the operating system
 it asks the local entropy source, and nothing it generates leaves your
 process unless your code sends it.

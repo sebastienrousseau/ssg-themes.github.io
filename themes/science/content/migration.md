@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Switching random-number libraries in Rust | Entropy"
-description: "How common calls from other random-number libraries map to Entropy, why seeded sequences change, and what to regenerate when moving to 1.1."
+name: "Varilo"
+short_name: "Varilo"
+title: "Switching random-number libraries in Rust | Varilo"
+description: "How common calls from other random-number libraries map to Varilo, why seeded sequences change, and what to regenerate when moving to 1.1."
 keywords: "migration, random numbers, upgrade"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Switching to Entropy"
+headline: "Switching to Varilo"
 lead: "Most calls have a direct equivalent; the numbers a seed produces do not, so plan to refresh stored expectations."
 nav_migration: "true"
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
+product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -31,8 +31,10 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy is free software under the MIT licence."
+licence_note: "Varilo is free software under the MIT licence."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
 nav_feature_1_anchor: "a-fast-default-generator"
 nav_feature_1_title: "A fast default"
 nav_feature_1_desc: "Small state, seeded from the operating system."
@@ -64,7 +66,7 @@ footer_feature_6_label: "no_std and WebAssembly"
 ---
 ## Equivalent calls
 
-| In another library | In Entropy |
+| In another library | In Varilo |
 | :--- | :--- |
 | A thread-local generator | `Random::new()` |
 | A generator from a fixed seed | `Random::from_u64_seed(seed)` |

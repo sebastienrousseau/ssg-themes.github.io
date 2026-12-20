@@ -1,8 +1,8 @@
 # Sample site for the Science theme. base_url is overridden by
 # scripts/build.sh for the gallery.
 site_name = "Your library"
-site_title = "Your library: random numbers"
-site_description = "Sample site for an open-source random-number library, built with the Science theme."
+site_title = "Your library: scientific computing"
+site_description = "Sample site for an open-source scientific library, built with the Science theme."
 base_url = "https://example.com"
 language = "en-GB"
 
