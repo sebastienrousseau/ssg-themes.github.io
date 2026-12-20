@@ -59,10 +59,12 @@
      reduced motion or Save-Data, so it cannot delay the page. Once it plays, the pause button appears:
      motion that lasts more than five seconds must be stoppable
      (WCAG 2.2.2). */
+  var motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+
   function stillWanted() {
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var reduceData = window.matchMedia('(prefers-reduced-data: reduce)').matches;
     var saveData = navigator.connection && navigator.connection.saveData;
-    return reduce || saveData;
+    return motionQuery.matches || reduceData || saveData;
   }
 
   function setupVideo() {
@@ -89,6 +91,30 @@
     function start() {
       video.muted = true;
       video.play().then(function () { show(false); }, function () {});
+    }
+
+    /* Reduced motion switched on mid-visit: stop, and leave the choice
+       to play again with the visitor. */
+    if (motionQuery.addEventListener) {
+      motionQuery.addEventListener('change', function () {
+        if (motionQuery.matches && !video.paused) {
+          video.pause();
+          show(true);
+        }
+      });
+    }
+
+    /* Off screen, the loop only spends battery: pause it there and
+       resume on return, unless the visitor paused it. */
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (entries) {
+        var userPaused = toggle.getAttribute('aria-pressed') === 'true';
+        if (entries[0].isIntersecting) {
+          if (!userPaused && !toggle.hidden && video.paused) video.play().catch(function () {});
+        } else if (!video.paused) {
+          video.pause();
+        }
+      }).observe(video);
     }
 
     if (document.readyState === 'complete') start();

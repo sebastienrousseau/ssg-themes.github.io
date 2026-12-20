@@ -1,5 +1,13 @@
 {{#extends "base"}}
 {{#block "main"}}
+{{#if nav_1_label}}
+<div class="container masthead masthead-club">
+  <p class="eyebrow">{{subtitle}}</p>
+  <h1>{{headline}}</h1>
+  <p class="lead">{{lead}}</p>
+  <p class="hero-actions"><a class="button" href="{{site_path}}">Go to the home page</a><a class="button button-secondary" href="{{nav_1_url}}">{{nav_1_label}}</a></p>
+</div>
+{{else}}
 <div class="container masthead">
   <figure class="brand">
     <a href="{{site_path}}" rel="home" aria-label="{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home">
@@ -20,4 +28,5 @@
   <p class="lead">{{lead}}</p>
   <p><a class="button" href="{{site_path}}">Go to the home page</a></p>
 </div>
+{{/if}}
 {{/block}}
