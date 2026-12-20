@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "license": "MIT",
   "category": "Marketing",
-  "description": "Private-capital theme with black, ivory and red geometry and evidence-led portfolio storytelling.",
+  "description": "Private equity firm theme: investment criteria, approach, sectors, a labelled sample portfolio, team, insights and a sample legal notice.",
   "min_ssg_version": "0.0.56",
   "homepage": "https://themes.static-site-generator.com/investment/",
   "demosite": "https://themes.static-site-generator.com/investment/",
@@ -16,6 +16,6 @@
     "agent-discovery",
     "responsive-navigation"
   ],
-  "use_case": "Corporate advisory website",
-  "catalogue_description": "Private-capital firm theme: black, ivory and red geometry, a services catalogue and portfolio stories with every figure labelled."
+  "use_case": "Private equity firm website",
+  "catalogue_description": "Private equity firm theme: an investment criteria sheet, a sample portfolio grid, team, insights and responsible investment, with every figure labelled."
 }

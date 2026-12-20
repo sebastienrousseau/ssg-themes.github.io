@@ -1,86 +1,117 @@
 ---
-name: "Halverton"
-short_name: "CO"
 title: "À propos du thème | thème capital-investissement Investment"
-description: "À quoi sert le thème Investment pour le capital-investissement, comment fonctionne sa grille noir, ivoire et rouge, et ses chiffres prudents."
-keywords: "thème Investment, site de fonds d'investissement, transparence"
-author: "SSG Theme Suite"
-date: "2026-09-13"
+description: "À quoi sert le thème Investment, comment sa page d'accueil s'organise pour les fondateurs et les investisseurs, et ses chiffres prudents."
+keywords: "thème Investment, site de capital-investissement, transparence"
+date: "2026-12-20"
 layout: "page"
-language: "fr-FR"
-lang_code: "FR"
-lang_change: "Changer de langue"
-schema: "page"
 changefreq: "yearly"
+translation_key: "about"
+eyebrow: "À propos du thème"
+headline: "Un site de fonds qui inspire confiance."
+lead: "Investment est un thème pour les sociétés de capital-investissement qui veulent expliquer leur façon d'investir, simplement et preuves à l'appui."
+name: "Halverton Capital"
+short_name: "HC"
+author: "SSG Theme Suite"
+schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-investment"
-theme_colour: "#090909"
-brand_mark: "C"
-footer_note: "Actionnariat patient, discipline opérationnelle et partenariat responsable. Halverton Capital est une société fictive ; rien ici n'est un conseil en investissement."
-cta_primary: "Parler à l'équipe"
-eyebrow: "À propos du thème"
-headline: "La rigueur comme parti pris graphique."
-lead: "Le thème Investment traite l'information financière comme un objet éditorial : affirmée dans la forme, prudente dans le propos."
-locale_path: "/investment/fr/"
+theme_colour: "#141414"
+brand_mark: "H"
 base_path: "/investment/"
+label_menu: "Menu"
+language: "fr-FR"
+lang_code: "FR"
+lang_change: "Changer de langue"
+locale_path: "/investment/fr/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil Halverton"
-label_menu: "Menu"
+footer_note: "Un capital patient pour les entreprises de taille intermédiaire au Royaume-Uni et en France. Une société fictive qui sert d'exemple au thème Investment."
+cta_primary: "Nous contacter"
+label_home: "Accueil Halverton Capital"
 label_nav: "Principale"
 label_langs: "Langue"
 label_theme: "Changer le thème de couleur"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
-label_explore: "Explorer"
-label_start: "Parler à l'équipe"
+label_skip: "Aller au contenu principal"
+label_firm: "La société"
+label_read: "À lire"
+label_start: "Contact"
 label_demo_content: "Contenu de démonstration."
-label_made_with: "Réalisé avec SSG"
-nav_services: "Stratégies"
-nav_work: "Étude de cas"
-nav_work_long: "Étude de cas du portefeuille"
-nav_about: "À propos"
+label_legal_heading: "Mentions légales (exemple)"
+legal_notice: "Halverton Capital est une société fictive créée pour présenter ce thème. Elle n'est agréée ni réglementée par aucune autorité, ne gère aucun fonds et ne propose aucun produit ni service. Rien sur ce site ne constitue une offre, une sollicitation ni un conseil en investissement, juridique ou fiscal. Les chiffres, les entreprises et les personnes sont fictifs, et les performances passées ne préjugent pas des performances futures."
+nav_approach: "Approche"
+nav_sectors: "Secteurs"
+nav_portfolio: "Portefeuille"
+nav_team: "Équipe"
+nav_insights: "Analyses"
+nav_responsible: "Durabilité"
+nav_responsible_long: "Investissement responsable"
+nav_about: "À propos du thème"
 nav_contact: "Contact"
+nav_legal: "Mentions légales"
 slug_about: "a-propos"
 slug_contact: "contact"
-label_skip: "Aller au contenu principal"
-translation_key: "about"
+slug_legal: "mentions-legales"
+slug_made_with: "fait-avec-static-site-generator"
+label_made_with: "Fait avec Static Site Generator"
 ---
-
 ## À quoi sert ce thème
 
 Investment est un thème de site pour les sociétés de capital-investissement,
-d'infrastructure et de capital privé. La page d'accueil présente le profil de
-la société et quatre chiffres clés, trois stratégies, le capital investi, une
-étude de cas, des citations de dirigeants et une invitation destinée aux
-investisseurs professionnels.
+de capital-développement et de capital privé. Sa page d'accueil suit l'ordre
+dans lequel un fondateur ou un investisseur découvre une société : ce qu'elle
+recherche, sa méthode, les secteurs qu'elle connaît, les entreprises
+accompagnées, les personnes, ses publications, son approche de
+l'investissement responsable et la façon de la contacter.
 
-## Un langage visuel affirmé
+## Deux publics, deux chemins
 
-Le noir, l'ivoire et le rouge forment une grille stricte inspirée de l'édition
-institutionnelle. Les formes géométriques sont dessinées en CSS et restent
-décoratives ; la seule photographie, dans l'étude de cas, est servie en
-largeurs de 320 à 1 200 pixels et recadrée pour les petits écrans.
+L'en-tête de page propose deux actions, pas davantage. Les fondateurs et les
+équipes dirigeantes vont vers la page de contact ; les investisseurs et les
+consultants vers la section des relations investisseurs. La dernière section
+reprend les deux, pour que personne n'ait à remonter en haut de la page.
 
-## Communiquer la performance avec rigueur
+## La fiche de critères
 
-Une vraie société doit distinguer les produits réalisés de la valeur latente,
-nommer la période de référence, expliquer le calcul de chaque chiffre et
-placer le risque à côté du rendement. Chaque chiffre de la démonstration est
-signalé comme exemple, et le thème ne fournit aucun conseil en investissement
-ni conseil juridique.
+Plutôt qu'une image abstraite, l'en-tête présente les critères
+d'investissement sous forme de tableau court : valeur d'entreprise, fonds
+propres investis, type de participation, régions et durée de détention.
+C'est la synthèse que les conseils demandent en premier, et un vrai texte que
+les moteurs de recherche et les lecteurs d'écran peuvent lire.
+
+## Des chiffres honnêtes
+
+Chaque chiffre de la démonstration porte la mention « exemple », et l'étude
+de cas précise que son multiple brut s'entend avant frais, coûts et
+intéressement. Une vraie société doit indiquer la période de référence et la
+méthode de chaque chiffre, distinguer valeur réalisée et valeur latente, et
+placer le risque à côté du rendement. Le pied de page contient des mentions
+d'exemple, à remplacer par votre statut réglementaire et vos avertissements.
+
+## Conception
+
+Papier ivoire, encre presque noire et une seule couleur d'accent bordeaux ;
+des titres à empattements en trois tailles ; une largeur de contenu de
+1 068 pixels et une gouttière de 20 pixels. L'en-tête est opaque par défaut
+et translucide seulement quand le navigateur le permet et que le lecteur n'a
+pas demandé moins de transparence. Les cartes montent légèrement à leur
+apparition, par simple transformation, et restent immobiles quand la
+réduction des animations est activée. La seule photographie, dans l'étude de
+cas, est servie en largeurs de 320 à 1 200 pixels, avec un recadrage dédié
+aux petits écrans.
 
 ## Accessible par conception
 
-La palette atteint le contraste de texte WCAG AAA dans les deux modes. Le
-focus clavier, la taille des cibles, l'ordre des titres et la recomposition
-responsive sont vérifiés par les contrôles de la galerie à chaque
-construction.
+Le texte atteint le contraste WCAG AAA en mode clair comme en mode sombre. Le
+focus clavier, les cibles de 44 pixels, l'ordre des titres et la
+recomposition jusqu'à 320 pixels sont vérifiés par les contrôles de la
+galerie à chaque construction.
 
 ## La société d'exemple
 
-Halverton Capital, son fonds, ses participations, ses chiffres et ses
-citations sont inventés pour cette démonstration. Remplacez-les par vos
-propres informations validées avant de publier.
+Halverton Capital, ses participations, ses associés, ses chiffres et ses
+articles sont inventés pour cette démonstration. Remplacez-les par vos
+propres contenus validés avant de publier.
