@@ -172,29 +172,16 @@ ui_home: 'Accueil'
 ui_topics: 'Sujets'
 rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
+crumb_section_label: 'Logiciel libre'
+crumb_section_url: '/fr/suite/index.html'
+crumb_url: '/fr/projets-a-la-une/index.html'
+crumb_label: 'Projet à la une'
 ---
 
-<section class="story-intro">
-<p>Une page de projet à la une raconte une histoire : le problème, ce qui a été construit et ce qui a changé. Cet exemple est fictif.</p>
-</section>
+<p class="story-intro">Une équipe d’enquête fictive partageait des fichiers qui s’ouvraient bien et restaient faux : des dates en trois formats, des identifiants en double et une colonne décalée. Cette étude de cas d’exemple montre ce qu’a changé un petit vérificateur lancé avant chaque partage.</p>
 
-<section class="newsroom" aria-labelledby="projects-featured-why">
-<header class="cat-section-head">
-<p class="cat-kicker">Le projet</p>
-<h2 id="projects-featured-why" class="cat-headline">Problème, approche, résultat.</h2>
-</header>
-<div class="story-why">
-<ul class="story-why-list">
-<li><strong>Problème :</strong> une équipe ne savait pas quels fichiers étaient valides.</li>
-<li><strong>Approche :</strong> un petit vérificateur aux messages clairs.</li>
-<li><strong>Résultat :</strong> moins de surprises au moment de publier.</li>
-</ul>
-</div>
-</section>
+<section class="newsroom" id="tools"><header class="cat-section-head"><p class="cat-kicker">LES OUTILS</p><h2 class="cat-headline">Une commande pour chaque étape.</h2></header><div class="newsroom-grid cat-grid"><article class="newsroom-card"><a class="newsroom-card-media" href="/fr/boite-a-outils-reference/index.html#check" aria-label="extk check"><img alt="" src="https://cloudcdn.pro/stocks/images/benjamin-suter-2400547-640.webp" loading="lazy" decoding="async" width="640" height="396" /></a><div class="newsroom-card-body"><h3><a href="/fr/boite-a-outils-reference/index.html#check">extk check</a></h3><p class="newsroom-excerpt">Lit chaque export et liste chaque ligne qui enfreint le schéma de l’équipe.</p><p class="newsroom-more"><a href="/fr/boite-a-outils-reference/index.html#check" aria-label="En savoir plus: extk check">En savoir plus <span aria-hidden="true">›</span></a></p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/fr/boite-a-outils-reference/index.html#convert" aria-label="extk convert"><img alt="" src="https://cloudcdn.pro/stocks/images/pierre-chatel-innocenti-6BqbZjy1AoY-640.webp" loading="lazy" decoding="async" width="640" height="396" /></a><div class="newsroom-card-body"><h3><a href="/fr/boite-a-outils-reference/index.html#convert">extk convert</a></h3><p class="newsroom-excerpt">Transforme les tableurs en CSV pour l’archive, en vérifiant que rien n’est perdu.</p><p class="newsroom-more"><a href="/fr/boite-a-outils-reference/index.html#convert" aria-label="En savoir plus: extk convert">En savoir plus <span aria-hidden="true">›</span></a></p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/fr/boite-a-outils-reference/index.html#explain" aria-label="extk explain"><img alt="" src="https://cloudcdn.pro/stocks/images/daniel-stiel-wfH7b-1pf6g-unsplash-640.webp" loading="lazy" decoding="async" width="640" height="396" /></a><div class="newsroom-card-body"><h3><a href="/fr/boite-a-outils-reference/index.html#explain">extk explain</a></h3><p class="newsroom-excerpt">Explique chaque erreur en clair : un nouveau doctorant la corrige seul.</p><p class="newsroom-more"><a href="/fr/boite-a-outils-reference/index.html#explain" aria-label="En savoir plus: extk explain">En savoir plus <span aria-hidden="true">›</span></a></p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/fr/boite-a-outils-reference/index.html#report" aria-label="extk report"><img alt="" src="https://cloudcdn.pro/stocks/images/s-tsuchiya-LCiB1L8CACM-640.webp" loading="lazy" decoding="async" width="640" height="396" /></a><div class="newsroom-card-body"><h3><a href="/fr/boite-a-outils-reference/index.html#report">extk report</a></h3><p class="newsroom-excerpt">Écrit le rapport qui accompagne désormais chaque fichier partagé.</p><p class="newsroom-more"><a href="/fr/boite-a-outils-reference/index.html#report" aria-label="En savoir plus: extk report">En savoir plus <span aria-hidden="true">›</span></a></p></div></article></div></section>
 
-<section class="setup-finale" aria-labelledby="projects-featured-next">
-<p class="setup-finale-eyebrow">Plus</p>
-<h2 id="projects-featured-next" class="setup-finale-headline">Voir tous les projets.</h2>
-<p class="setup-finale-lede">Le catalogue liste chaque projet avec un résumé d'une ligne.</p>
-<p class="setup-finale-cta"><a class="pill" href="/fr/projets/index.html">Parcourir les projets</a></p>
-</section>
+<section class="story-why"><h2>Pourquoi l’équipe l’a adopté</h2><ul class="story-why-list"><li>Chaque contrôle tient en une commande : il s’intègre au geste d’enregistrer un fichier.</li><li>Le rapport accompagne les données : vos partenaires voient ce qui a été vérifié sans demander.</li><li>Les règles sont écrites une fois : un nouveau doctorant en hérite dès son premier jour.</li></ul></section>
+
+<aside class="setup-finale" aria-label="Contact"><p class="setup-finale-eyebrow">CONTACT</p><h2 class="setup-finale-headline">Des contrôles pour votre équipe ? Parlons-en.</h2><p class="setup-finale-lede">Décrivez vos fichiers et je vous dirai par où commencer. Une offre d’exemple pour cette page de démonstration.</p><p class="setup-finale-cta"><a class="pill" href="/fr/contact/index.html">Prendre contact</a> <a class="pill ghost" href="/fr/projets/index.html">Tous les projets</a></p></aside>

@@ -141,29 +141,18 @@ en_current: ' aria-current="true"'
 fr_current: ''
 announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
+crumb_section_label: 'Open source'
+crumb_section_url: '/suite/index.html'
+crumb_url: '/toolkit-docs/index.html'
+crumb_label: 'Docs'
+crumb_parent_label: 'Example Toolkit'
+crumb_parent_url: '/toolkit/index.html'
 ---
 
-<section class="story-intro">
-<p>This sample page stands in for a product's getting-started guide. It shows the story layout with an image hero, an introduction, a list and a closing call to action.</p>
-</section>
+<p class="story-intro">Example Toolkit is a fictional set of command-line tools that check research files before you share them. This guide takes you from install to a first report in about fifteen minutes. Everything here is sample content.</p>
 
-<section class="newsroom" aria-labelledby="toolkit-docs-why">
-<header class="cat-section-head">
-<p class="cat-kicker">Getting started</p>
-<h2 id="toolkit-docs-why" class="cat-headline">Three steps.</h2>
-</header>
-<div class="story-why">
-<ul class="story-why-list">
-<li>Install the toolkit with your package manager.</li>
-<li>Run the first command on a sample file.</li>
-<li>Read the report it prints, then fix what it flags.</li>
-</ul>
-</div>
-</section>
+<div class="docs-shell"><nav class="newsroom docs-rail" aria-label="Tutorial path"><ol class="tut-path"><li class="tut-path-item"><a href="#chapter-1"><span class="tut-path-chapter">Chapter 1</span><span class="tut-path-title">Install</span><span class="tut-path-sub">Add the toolkit to your machine with one command.</span><span class="tut-mins">About 5 minutes</span></a></li><li class="tut-path-item"><a href="#chapter-2"><span class="tut-path-chapter">Chapter 2</span><span class="tut-path-title">First check</span><span class="tut-path-sub">Run a check on a sample file and read the summary.</span><span class="tut-mins">About 5 minutes</span></a></li><li class="tut-path-item"><a href="#chapter-3"><span class="tut-path-chapter">Chapter 3</span><span class="tut-path-title">Reports</span><span class="tut-path-sub">Read the report, fix what it lists and share both.</span><span class="tut-mins">About 5 minutes</span></a></li></ol></nav><div class="docs-flow"><div class="tut-chapter-head" id="chapter-1"><span class="tut-chapter-num" aria-hidden="true">1</span><p class="cat-kicker">CHAPTER 1 · INSTALL</p><h2 class="cat-headline">Put the toolkit on your machine.</h2><p class="cat-lede">One command for most systems. Pick the one you already use; every path ends at the same four commands.</p><span class="tut-mins">About 5 minutes</span></div><section class="newsroom docs-split" id="pipx"><div class="cat-section-head"><p class="cat-kicker">PIPX</p><h3 class="cat-headline">One command in your terminal.</h3><p class="cat-lede">pipx keeps the toolkit in its own environment, away from your projects.</p></div><div class="story-why"><ul class="story-why-list"><li><strong>1 · Check the prerequisites.</strong> Python 3.10 or later and pipx (<code>python3 -m pip install --user pipx</code>).</li><li><strong>2 · Install.</strong> From any directory:</li></ul></div><div class="docs-code-col"><pre class="highlight language-bash"><code class="language-bash" data-lang="bash">pipx install example-toolkit</code></pre></div><div class="story-why"><ul class="story-why-list"><li><strong>3 · Verify.</strong> <code>extk --version</code> prints the version, and <code>extk --help</code> lists the four commands.</li></ul></div></section><section class="newsroom docs-cardlist" id="other"><div class="cat-section-head"><p class="cat-kicker">OTHER SYSTEMS</p><h3 class="cat-headline">Containers, lab servers and everything else.</h3><p class="cat-lede">The toolkit is a single command with no service to run.</p></div><div class="story-why"><ul class="story-why-list"><li><strong>Container.</strong> Run <code>docker run --rm -v $PWD:/data example/toolkit check /data/file.csv</code> (a sample image name).</li><li><strong>Shared server.</strong> Install once per user with pipx; there is nothing to configure system-wide.</li><li><strong>Offline.</strong> After install the toolkit makes no network calls, so it works on air-gapped machines.</li></ul></div></section><div class="tut-chapter-head" id="chapter-2"><span class="tut-chapter-num" aria-hidden="true">2</span><p class="cat-kicker">CHAPTER 2 · FIRST CHECK</p><h2 class="cat-headline">Check your first file.</h2><p class="cat-lede">One command reads the file, compares it with a schema and prints what it found.</p><span class="tut-mins">About 5 minutes</span></div><section class="newsroom docs-split" id="first-check"><div class="cat-section-head"><p class="cat-kicker">CHECK</p><h3 class="cat-headline">Point it at a file.</h3><p class="cat-lede">Without a schema the toolkit infers one from the first hundred rows.</p></div><div class="story-why"><ul class="story-why-list"><li><strong>1 · Run the check.</strong> From the folder that holds your data:</li></ul></div><div class="docs-code-col"><pre class="highlight language-bash"><code class="language-bash" data-lang="bash">extk check survey.csv
+312 rows read · 2 issues found
+report written to survey.report.md</code></pre></div><div class="story-why"><ul class="story-why-list"><li><strong>2 · Read the summary.</strong> Each issue names its row, its column and an error code.</li><li><strong>3 · Ask for an explanation.</strong> <code>extk explain E104</code> describes the error and how to fix it.</li></ul></div></section><div class="tut-chapter-head" id="chapter-3"><span class="tut-chapter-num" aria-hidden="true">3</span><p class="cat-kicker">CHAPTER 3 · REPORTS</p><h2 class="cat-headline">Hand in a report with the data.</h2><p class="cat-lede">The report is plain Markdown, so a supervisor can read it without running anything.</p><span class="tut-mins">About 5 minutes</span></div><section class="newsroom docs-cardlist docs-cards-3" id="report"><div class="cat-section-head"><p class="cat-kicker">THE REPORT</p><h3 class="cat-headline">What the report contains.</h3></div><div class="story-why"><ul class="story-why-list"><li><strong>Summary.</strong> Rows read, issues found and the schema used.</li><li><strong>Issues.</strong> One line per issue, with its row, column and code.</li><li><strong>Provenance.</strong> The toolkit version and the date of the run, for your methods section.</li></ul></div></section></div></div>
 
-<section class="setup-finale" aria-labelledby="toolkit-docs-next">
-<p class="setup-finale-eyebrow">Next</p>
-<h2 id="toolkit-docs-next" class="setup-finale-headline">Look up every command.</h2>
-<p class="setup-finale-lede">The reference lists each command and its options.</p>
-<p class="setup-finale-cta"><a class="pill" href="/toolkit-reference/index.html">Open the reference</a></p>
-</section>
+<section class="setup-finale" aria-labelledby="finale-heading"><p class="setup-finale-eyebrow">OPEN SOURCE · MIT · SAMPLE PRODUCT</p><h3 id="finale-heading" class="setup-finale-headline">Back to the toolkit.</h3><p class="setup-finale-lede">Four commands, one report, no uploads.</p><p class="setup-finale-cta"><a href="/toolkit/index.html">Explore the toolkit <span aria-hidden="true">›</span></a> · <a href="/toolkit-reference/index.html">Command reference <span aria-hidden="true">›</span></a></p></section>

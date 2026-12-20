@@ -172,55 +172,9 @@ ui_home: 'Accueil'
 ui_topics: 'Sujets'
 rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
+crumb_section_label: 'Logiciel libre'
+crumb_section_url: '/fr/suite/index.html'
+crumb_url: '/fr/suite/index.html'
 ---
-Le logiciel de recherche fait partie de la recherche. Chaque outil présenté ici s’accompagne des pages dont une nouvelle venue a besoin : ce qu’il fait, comment démarrer, chaque commande et des recettes commentées. Example Toolkit est un exemple fictif qui montre l’ensemble.
 
-<section class="newsroom suite-hub">
-<header class="newsroom-section-head"><p class="newsroom-kicker">PORTAIL</p><h2>Logiciels de recherche</h2></header>
-<div class="newsroom-grid newsroom-grid-tight">
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Boîte à outils</span>
-<h3><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></h3>
-<p class="newsroom-excerpt">Un outil en ligne de commande d’exemple qui valide, convertit et décrit des fichiers de données de recherche.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Docs</span>
-<h3><a href="/fr/boite-a-outils-docs/index.html">Documentation</a></h3>
-<p class="newsroom-excerpt">L’installer et lancer une première vérification en trois étapes.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Référence</span>
-<h3><a href="/fr/boite-a-outils-reference/index.html">Référence des commandes</a></h3>
-<p class="newsroom-excerpt">Chaque commande et chaque option, avec ce qu’elle renvoie.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Recettes</span>
-<h3><a href="/fr/boite-a-outils-recettes/index.html">Recettes</a></h3>
-<p class="newsroom-excerpt">De courts exemples commentés pour les tâches les plus demandées.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Catalogue</span>
-<h3><a href="/fr/projets/index.html">Tous les projets</a></h3>
-<p class="newsroom-excerpt">Chaque projet libre du site, une page par projet.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Étude de cas</span>
-<h3><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></h3>
-<p class="newsroom-excerpt">Comment un outil de thèse a été documenté pour la personne qui le reprendra.</p>
-</div>
-</article>
-</div>
-</section>
-
-Chaque projet est publié sous une licence libre indiquée sur sa page. Questions et correctifs sont bienvenus depuis la [page de contact](/fr/contact/index.html).
+<section class="newsroom suite-hub"><header class="newsroom-section-head"><p class="newsroom-kicker">LA SUITE</p><h2>Des logiciels pour une recherche soignée.</h2></header><div class="books-shelf"><article class="book book-no-cover"><div class="book-body"><p class="book-eyebrow">PRODUIT PHARE · OUTILS EN LIGNE DE COMMANDE</p><h2 class="book-title"><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></h2><p class="book-meta">Des contrôles pour chaque fichier de recherche, avant son partage.</p><p class="book-meta book-meta-faint">MIT &middot; 4 commandes &middot; Hors ligne &middot; Produit d’exemple</p><p class="book-excerpt">Demandez un contrôle. Obtenez un rapport à archiver. Example Toolkit est une suite fictive d’outils en ligne de commande qui valident des fichiers au regard d’un schéma (<code>extk check</code>), changent de format sans perte (<code>extk convert</code>), expliquent les erreurs en clair (<code>extk explain</code>) et écrivent un rapport lisible par un encadrant (<code>extk report</code>).</p><p class="book-actions"><a class="pill primary no-chev" href="/fr/boite-a-outils/index.html">Découvrir la boîte à outils</a> <a class="pill ghost no-chev" href="/fr/boite-a-outils-docs/index.html">Documentation</a> <a class="pill ghost no-chev" href="/fr/boite-a-outils-reference/index.html">Référence</a> <a class="pill ghost no-chev" href="/fr/boite-a-outils-recettes/index.html">Recettes</a></p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">QUATRE COMMANDES · UN PARCOURS</p><h2>Chaque étape d’un contrôle, couverte.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">VÉRIFIER · EXPLIQUER</span><h3>Trouver et comprendre.</h3><p class="newsroom-excerpt"><code>extk check</code> liste chaque ligne qui enfreint le schéma ; <code>extk explain</code> dit pourquoi et comment corriger.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">CONVERTIR</span><h3>Changer de format sans risque.</h3><p class="newsroom-excerpt"><code>extk convert</code> écrit du CSV, du JSON ou du Parquet et compare lignes et sommes de contrôle avant de finir.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">RENDRE COMPTE</span><h3>Partager la preuve.</h3><p class="newsroom-excerpt"><code>extk report</code> écrit un rapport Markdown qui accompagne les données.</p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">POURQUOI ÇA MARCHE</p><h2>Pensée pour le laboratoire. Documentée pour la suite.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">LOCALE PAR CONCEPTION</span><h3>Vos données ne sortent pas.</h3><p class="newsroom-excerpt">Chaque commande tourne sur votre machine. Ni compte, ni envoi, ni clé.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">LES RÈGLES D’ABORD</span><h3>Écrites une fois.</h3><p class="newsroom-excerpt">Un schéma lisible par tous décide de ce qui est juste : le résultat ne dépend pas de la personne.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">PROUVÉE EN PUBLIC</span><h3>Code ouvert, preuves ouvertes.</h3><p class="newsroom-excerpt">Sous licence MIT. Voir l’<a href="/fr/projets-a-la-une/index.html">étude de cas</a> et la <a href="/fr/trust/index.html">page confiance</a>.</p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">LA SUITE</p><h2>De la place pour la suite.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">AU LABORATOIRE</span><h3>D’autres outils arrivent.</h3><p class="newsroom-excerpt">La suite est conçue pour grandir. Suivez le <a href="/fr/projets/index.html">catalogue des projets</a> pour voir les ajouts.</p></div></article></div></section>

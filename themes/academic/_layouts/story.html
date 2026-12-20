@@ -99,16 +99,41 @@
       .docs-client pre{background:var(--card);border-color:var(--rule);margin:4px 0 0;max-width:none;font-size:12.5px}
       @media (max-width:1200px){.docs-client-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
       @media (max-width:720px){.docs-client-grid{grid-template-columns:1fr}}
+      /* --- Q&A accordion (.qa, .qa-list, .qa-item), as on the live site:
+         the shared stylesheets carry no base rules for it. */
+      .qa-q,.qa-q code{overflow-wrap:anywhere;white-space:normal}
+      .qa{margin:80px 0 16px;border-top:1px solid var(--border);padding-top:64px}
+      .qa-head{margin:0 0 32px}
+      .qa-headline{margin:0;font-size:var(--fs-h2);line-height:1.1;font-weight:600;letter-spacing:-.018em;color:var(--ink)}
+      .qa-headline-soft{color:var(--ink-mute)}
+      .qa-list{border-top:1px solid var(--border)}
+      .qa-item{border-bottom:1px solid var(--border)}
+      .qa-item>summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 4px;font-size:var(--fs-h4);font-weight:500;line-height:var(--lh-card);color:var(--ink);cursor:pointer;transition:color .15s ease}
+      .qa-item>summary::-webkit-details-marker{display:none}
+      .qa-item>summary::after{content:"+";flex:none;width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;font-size:22px;font-weight:300;line-height:1;color:var(--ink-mute);border:1px solid var(--border);border-radius:50%;transition:transform .25s ease,background .15s ease,color .15s ease;background:transparent}
+      .qa-item[open]>summary::after{content:"\2212";transform:rotate(0)}
+      .qa-item>summary:hover{color:var(--accent)}
+      .qa-item>summary:hover::after{color:var(--accent);border-color:var(--accent)}
+      .qa-item>summary:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:6px}
+      .qa-a{padding:0 4px 24px;max-width:none;width:100%}
+      .qa-a p+p{margin-top:12px}
+      .qa-head h2.qa-headline{font-size:var(--fs-h2);line-height:var(--lh-heading);letter-spacing:-0.016em}
+      .qa-a p{font-size:var(--fs-body);line-height:var(--lh-body)}
+      main .qa-item>summary{padding-block:var(--space-6)}
+      .qa-headline{margin-block-end:var(--space-5)}
+
+      /* Breadcrumb links are standalone targets: hold them at 44x44. */
+      .crumbs a{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:44px;min-height:44px}
 {{/block}}
 {{#block "main"}}
-{{> partials/crumbs}}        <section class="story-hero">
+        <section class="story-hero">
       <img class="story-hero-img" src="{{banner}}" alt="{{banner_alt}}" width="{{banner_width}}" height="{{banner_height}}" loading="eager" fetchpriority="high" decoding="async" />
       <div class="story-hero-inner">
         <h1>{{name}}</h1>
         <p class="story-hero-sub">{{subtitle}}</p>
       </div>
     </section>
-
+{{> partials/crumbs}}
     <main id="main" class="content ap-section">
       <div class="wrap">{{!content}}</div>
     </main>

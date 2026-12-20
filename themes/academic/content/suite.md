@@ -141,55 +141,9 @@ en_current: ' aria-current="true"'
 fr_current: ''
 announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
+crumb_section_label: 'Open source'
+crumb_section_url: '/suite/index.html'
+crumb_url: '/suite/index.html'
 ---
-Research software is part of the research. Each tool here comes with the pages a newcomer needs: what it does, how to start, every command, and worked recipes. The Example Toolkit is a fictional sample that shows the full set.
 
-<section class="newsroom suite-hub">
-<header class="newsroom-section-head"><p class="newsroom-kicker">HUB</p><h2>Research software</h2></header>
-<div class="newsroom-grid newsroom-grid-tight">
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Toolkit</span>
-<h3><a href="/toolkit/index.html">Example Toolkit</a></h3>
-<p class="newsroom-excerpt">A sample command-line tool that validates, converts and reports on research data files.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Docs</span>
-<h3><a href="/toolkit-docs/index.html">Documentation</a></h3>
-<p class="newsroom-excerpt">Install it and run a first check in three steps.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Reference</span>
-<h3><a href="/toolkit-reference/index.html">Command reference</a></h3>
-<p class="newsroom-excerpt">Every command and option, with what it returns.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Recipes</span>
-<h3><a href="/toolkit-recipes/index.html">Recipes</a></h3>
-<p class="newsroom-excerpt">Short worked examples for the tasks people ask about most.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Catalogue</span>
-<h3><a href="/projects/index.html">All projects</a></h3>
-<p class="newsroom-excerpt">Every open-source project on the site, one page each.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Case study</span>
-<h3><a href="/projects-featured/index.html">Featured project</a></h3>
-<p class="newsroom-excerpt">How one thesis tool was documented for its next maintainer.</p>
-</div>
-</article>
-</div>
-</section>
-
-Every project is released under an open licence stated on its page. Questions or patches are welcome through the [contact page](/contact/index.html).
+<section class="newsroom suite-hub"><header class="newsroom-section-head"><p class="newsroom-kicker">THE SUITE</p><h2>Software for careful research.</h2></header><div class="books-shelf"><article class="book book-no-cover"><div class="book-body"><p class="book-eyebrow">FLAGSHIP · COMMAND-LINE TOOLS</p><h2 class="book-title"><a href="/toolkit/index.html">Example Toolkit</a></h2><p class="book-meta">Checks for every research file, before you share it.</p><p class="book-meta book-meta-faint">MIT &middot; 4 commands &middot; Runs offline &middot; Sample product</p><p class="book-excerpt">Ask for a check. Get a report you can file. Example Toolkit is a fictional set of command-line tools that validate data files against a schema (<code>extk check</code>), change format without loss (<code>extk convert</code>), explain errors in plain words (<code>extk explain</code>) and write a report a supervisor can read (<code>extk report</code>).</p><p class="book-actions"><a class="pill primary no-chev" href="/toolkit/index.html">Explore the toolkit</a> <a class="pill ghost no-chev" href="/toolkit-docs/index.html">Documentation</a> <a class="pill ghost no-chev" href="/toolkit-reference/index.html">Reference</a> <a class="pill ghost no-chev" href="/toolkit-recipes/index.html">Recipes</a></p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">FOUR COMMANDS · ONE WORKFLOW</p><h2>Every step of a data check, covered.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">CHECK · EXPLAIN</span><h3>Find and understand.</h3><p class="newsroom-excerpt"><code>extk check</code> lists every row that breaks the schema; <code>extk explain</code> says why and how to fix it.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">CONVERT</span><h3>Change format safely.</h3><p class="newsroom-excerpt"><code>extk convert</code> writes CSV, JSON or Parquet and compares row counts and checksums before it finishes.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">REPORT</span><h3>Share the evidence.</h3><p class="newsroom-excerpt"><code>extk report</code> writes a Markdown report that travels with the data.</p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">WHY IT WORKS</p><h2>Built for the lab. Documented for the next person.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">LOCAL BY DESIGN</span><h3>Your data never leaves.</h3><p class="newsroom-excerpt">Every command runs on your own machine. No accounts, no uploads and no keys.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">RULES FIRST</span><h3>Written down once.</h3><p class="newsroom-excerpt">A schema anyone can read decides what is right, so results do not depend on who ran them.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">PROVEN IN PUBLIC</span><h3>Open source, open evidence.</h3><p class="newsroom-excerpt">MIT licensed. See the <a href="/projects-featured/index.html">case study</a> and the <a href="/trust/index.html">trust page</a>.</p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">WHAT IS NEXT</p><h2>Room for what comes next.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">IN THE LAB</span><h3>More tools are on the way.</h3><p class="newsroom-excerpt">The suite is built to grow. Follow the <a href="/projects/index.html">projects catalogue</a> to see what is added.</p></div></article></div></section>

@@ -141,29 +141,16 @@ en_current: ' aria-current="true"'
 fr_current: ''
 announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
+crumb_section_label: 'Open source'
+crumb_section_url: '/suite/index.html'
+crumb_url: '/toolkit-recipes/index.html'
+crumb_label: 'Recipes'
+crumb_parent_label: 'Example Toolkit'
+crumb_parent_url: '/toolkit/index.html'
 ---
 
-<section class="story-intro">
-<p>Recipes show a task from start to finish in a few lines. These are placeholders for your own.</p>
-</section>
+<p class="story-intro">Four short flows, each a chain of two or three commands. Every step writes a report, so you can stop at any point. New here? Read <a href="/toolkit-docs/index.html">the guide</a> first, or the <a href="/toolkit-reference/index.html">command reference</a>.</p>
 
-<section class="newsroom" aria-labelledby="toolkit-recipes-why">
-<header class="cat-section-head">
-<p class="cat-kicker">Recipes</p>
-<h2 id="toolkit-recipes-why" class="cat-headline">Common tasks.</h2>
-</header>
-<div class="story-why">
-<ul class="story-why-list">
-<li>Check every file in a folder before a release.</li>
-<li>Convert a batch of files and keep the originals.</li>
-<li>Explain the errors from the last run in a short report.</li>
-</ul>
-</div>
-</section>
+<section class="newsroom" id="clean-survey"><header class="cat-section-head"><p class="cat-kicker">RECIPE 01 · CLEAN</p><h2 class="cat-headline">A messy survey export becomes a clean, checked file.</h2></header><div class="story-why"><ul class="story-why-list"><li><strong>Check.</strong> <code>extk check survey.csv</code> → a list of bad rows, by row and column.</li><li><strong>Explain.</strong> <code>extk explain code E104</code> → what each code means and how to fix it.</li><li><strong>Write.</strong> <code>extk check survey.csv --write clean.csv</code> → a new file with the safe fixes applied.</li></ul></div><p class="story-intro">The original file is never changed. Keep it with the report as a record of what you did.</p></section><section class="newsroom" id="convert-archive"><header class="cat-section-head"><p class="cat-kicker">RECIPE 02 · ARCHIVE</p><h2 class="cat-headline">A spreadsheet becomes an archive-ready file.</h2></header><div class="story-why"><ul class="story-why-list"><li><strong>Convert.</strong> <code>extk convert to data.xlsx --to csv</code> → a plain-text copy for long-term storage.</li><li><strong>Prove it.</strong> The command compares row counts and checksums and stops if they differ.</li></ul></div></section><section class="newsroom" id="check-folder"><header class="cat-section-head"><p class="cat-kicker">RECIPE 03 · BATCH</p><h2 class="cat-headline">A whole folder, checked in one pass.</h2></header><div class="story-why"><ul class="story-why-list"><li><strong>Check.</strong> <code>extk check dir data/ --glob "*.csv"</code> → one report for every file.</li><li><strong>Gate.</strong> The exit code is non-zero when any file fails, so a script or CI job can stop there.</li></ul></div></section><section class="newsroom" id="report-supervisor"><header class="cat-section-head"><p class="cat-kicker">RECIPE 04 · SHARE</p><h2 class="cat-headline">A report your supervisor can read.</h2></header><div class="story-why"><ul class="story-why-list"><li><strong>Write.</strong> <code>extk report write survey.csv</code> → a Markdown report next to the data.</li><li><strong>Share.</strong> Send the data and the report together. The report names the toolkit version and the run date.</li></ul></div></section>
 
-<section class="setup-finale" aria-labelledby="toolkit-recipes-next">
-<p class="setup-finale-eyebrow">Questions</p>
-<h2 id="toolkit-recipes-next" class="setup-finale-headline">Stuck on a recipe?</h2>
-<p class="setup-finale-lede">Send a short note describing what you tried.</p>
-<p class="setup-finale-cta"><a class="pill" href="/contact/index.html">Get in touch</a></p>
-</section>
+<section class="setup-finale" aria-labelledby="finale-heading"><p class="setup-finale-eyebrow">ONE TOOLKIT · THE WHOLE WORKFLOW</p><h2 id="finale-heading" class="setup-finale-headline">Compose your own.</h2><p class="setup-finale-lede">These four chain the commands end to end. Mix them to fit your own data.</p><p class="setup-finale-cta"><a href="/toolkit-docs/index.html">Guide <span aria-hidden="true">›</span></a> · <a href="/toolkit-reference/index.html">Command reference <span aria-hidden="true">›</span></a> · <a href="/toolkit/index.html">The toolkit <span aria-hidden="true">›</span></a></p></section>

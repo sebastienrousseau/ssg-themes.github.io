@@ -172,29 +172,16 @@ ui_home: 'Accueil'
 ui_topics: 'Sujets'
 rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
+crumb_section_label: 'Logiciel libre'
+crumb_section_url: '/fr/suite/index.html'
+crumb_url: '/fr/boite-a-outils-recettes/index.html'
+crumb_label: 'Recettes'
+crumb_parent_label: 'Example Toolkit'
+crumb_parent_url: '/fr/boite-a-outils/index.html'
 ---
 
-<section class="story-intro">
-<p>Les recettes montrent une tâche du début à la fin en quelques lignes. Elles remplacent les vôtres.</p>
-</section>
+<p class="story-intro">Quatre enchaînements courts, chacun de deux ou trois commandes. Chaque étape écrit un rapport : vous pouvez vous arrêter à tout moment. Vous débutez ? Lisez d’abord <a href="/fr/boite-a-outils-docs/index.html">le guide</a> ou la <a href="/fr/boite-a-outils-reference/index.html">référence des commandes</a>.</p>
 
-<section class="newsroom" aria-labelledby="toolkit-recipes-why">
-<header class="cat-section-head">
-<p class="cat-kicker">Recettes</p>
-<h2 id="toolkit-recipes-why" class="cat-headline">Tâches courantes.</h2>
-</header>
-<div class="story-why">
-<ul class="story-why-list">
-<li>Vérifier chaque fichier d'un dossier avant une publication.</li>
-<li>Convertir un lot de fichiers en gardant les originaux.</li>
-<li>Expliquer les erreurs du dernier passage dans un court rapport.</li>
-</ul>
-</div>
-</section>
+<section class="newsroom" id="clean-survey"><header class="cat-section-head"><p class="cat-kicker">RECETTE 01 · NETTOYER</p><h2 class="cat-headline">Un export d’enquête désordonné devient un fichier propre et vérifié.</h2></header><div class="story-why"><ul class="story-why-list"><li><strong>Vérifier.</strong> <code>extk check enquete.csv</code> → la liste des lignes fautives, par ligne et par colonne.</li><li><strong>Expliquer.</strong> <code>extk explain code E104</code> → le sens de chaque code et la façon de le corriger.</li><li><strong>Écrire.</strong> <code>extk check enquete.csv --write propre.csv</code> → un nouveau fichier avec les correctifs sûrs.</li></ul></div><p class="story-intro">Le fichier d’origine n’est jamais modifié. Gardez-le avec le rapport comme trace de votre travail.</p></section><section class="newsroom" id="convert-archive"><header class="cat-section-head"><p class="cat-kicker">RECETTE 02 · ARCHIVER</p><h2 class="cat-headline">Un tableur devient un fichier prêt à archiver.</h2></header><div class="story-why"><ul class="story-why-list"><li><strong>Convertir.</strong> <code>extk convert to donnees.xlsx --to csv</code> → une copie en texte brut pour la conservation.</li><li><strong>Le prouver.</strong> La commande compare le nombre de lignes et les sommes de contrôle, et s’arrête en cas d’écart.</li></ul></div></section><section class="newsroom" id="check-folder"><header class="cat-section-head"><p class="cat-kicker">RECETTE 03 · LOT</p><h2 class="cat-headline">Un dossier entier, vérifié en une passe.</h2></header><div class="story-why"><ul class="story-why-list"><li><strong>Vérifier.</strong> <code>extk check dir donnees/ --glob "*.csv"</code> → un rapport pour tous les fichiers.</li><li><strong>Bloquer.</strong> Le code de sortie est non nul si un fichier échoue : un script ou une tâche CI peut s’arrêter là.</li></ul></div></section><section class="newsroom" id="report-supervisor"><header class="cat-section-head"><p class="cat-kicker">RECETTE 04 · PARTAGER</p><h2 class="cat-headline">Un rapport lisible par votre encadrant.</h2></header><div class="story-why"><ul class="story-why-list"><li><strong>Écrire.</strong> <code>extk report write enquete.csv</code> → un rapport Markdown à côté des données.</li><li><strong>Partager.</strong> Envoyez les données et le rapport ensemble. Le rapport indique la version de la suite et la date d’exécution.</li></ul></div></section>
 
-<section class="setup-finale" aria-labelledby="toolkit-recipes-next">
-<p class="setup-finale-eyebrow">Questions</p>
-<h2 id="toolkit-recipes-next" class="setup-finale-headline">Bloqué sur une recette ?</h2>
-<p class="setup-finale-lede">Envoyez une courte note décrivant ce que vous avez essayé.</p>
-<p class="setup-finale-cta"><a class="pill" href="/fr/contact/index.html">Prendre contact</a></p>
-</section>
+<section class="setup-finale" aria-labelledby="finale-heading"><p class="setup-finale-eyebrow">UNE SUITE · TOUT LE PARCOURS</p><h2 id="finale-heading" class="setup-finale-headline">Composez les vôtres.</h2><p class="setup-finale-lede">Ces quatre recettes enchaînent les commandes de bout en bout. Combinez-les selon vos données.</p><p class="setup-finale-cta"><a href="/fr/boite-a-outils-docs/index.html">Guide <span aria-hidden="true">›</span></a> · <a href="/fr/boite-a-outils-reference/index.html">Référence des commandes <span aria-hidden="true">›</span></a> · <a href="/fr/boite-a-outils/index.html">La boîte à outils <span aria-hidden="true">›</span></a></p></section>

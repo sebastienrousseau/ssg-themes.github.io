@@ -1015,9 +1015,10 @@ window.__srEmitTrack = emitTrack;
  * Progressive enhancement: the control ships [hidden] in static HTML,
  * so a JS-off reader gets the full page in document order and no
  * inert widget. On load we reveal it, then re-order the tagged sections
- * so the ones tagged for the chosen audience (boards / engineers /
- * regulators) lead: nothing is ever removed, so it's a lens, not a
- * destructive filter.
+ * so the ones tagged for the chosen audience lead: nothing is ever
+ * removed, so it's a lens, not a destructive filter. The audiences are
+ * the buttons' data-read values; optional per-audience hero lines and
+ * titles come from data-sub-<aud> and data-title-<aud> on .read-as.
  *
  * The preference is cookie-free: `?read=<audience>` in the URL (a
  * shareable, bookmarkable permalink) plus `localStorage`. URL wins on
@@ -1037,12 +1038,14 @@ window.__srEmitTrack = emitTrack;
         document.querySelector(".product-hub-page");
     if (!home) return;
 
-    // Only these three lenses are honoured: everything else (including a
-    // crafted ?for= or ?read= value) falls back to the authored "Everyone"
-    // order, so a hostile query string can never drive the DOM.
-    var ALLOWED = ["boards", "engineers", "regulators"];
     var STORE_KEY = "read-as";
     var buttons = Array.prototype.slice.call(root.querySelectorAll(".read-as-btn"));
+    // Only the lenses the page's own buttons offer are honoured: anything
+    // else (including a crafted ?for= or ?read= value) falls back to the
+    // authored "Everyone" order, so a query string can never drive the DOM.
+    var ALLOWED = buttons.map(function (b) {
+        return b.getAttribute("data-read") || "";
+    }).filter(Boolean);
     var status = root.querySelector("[data-read-status]");
     var summaryEl = root.querySelector("[data-read-summary]");
     var announce = root.getAttribute("data-announce") || "";
@@ -1052,23 +1055,18 @@ window.__srEmitTrack = emitTrack;
     var metaDesc = document.querySelector('meta[name="description"]');
     var ogDesc = document.querySelector('meta[property="og:description"]');
     var defaultDesc = metaDesc ? (metaDesc.getAttribute("content") || "") : "";
-    var isEn = (document.documentElement.getAttribute("lang") || "en")
-        .toLowerCase()
-        .indexOf("en") === 0;
-    var HERO_SUB_LENS = {
-        boards: "Fiduciary risk, capital resilience, and board-level governance for AI and post-quantum migration.",
-        engineers: "Zero-unsafe Rust crates, ISO 20022 message schemas, and NIST FIPS 203 ML-KEM primitives ready to ship.",
-        regulators: "Supervisory evidence, DORA and Cyber Resilience Act alignment, and quantum-safe wholesale payment rails."
-    };
-    // The lens titles lead with the site's name, read from the header's
-    // brand mark so the theme names no one.
+    // Per-audience hero line and title, authored on the control itself.
+    // The titles lead with the site's name, read from the header's brand
+    // mark so the theme names no one.
     var brandEl = document.querySelector(".ap-brand-name");
     var brand = brandEl ? (brandEl.textContent || "").trim() : "";
-    var TITLE_LENS = {
-        boards: brand + " · For Boards: AI & Post-Quantum Banking Governance",
-        engineers: brand + " · For Engineers: ISO 20022 & FIPS 203 Open Source",
-        regulators: brand + " · For Regulators: Quantum-Safe Payments & DORA"
-    };
+    function lensSub(aud) {
+        return aud ? root.getAttribute("data-sub-" + aud) || "" : "";
+    }
+    function lensTitle(aud) {
+        var t = aud ? root.getAttribute("data-title-" + aud) || "" : "";
+        return t ? (brand ? brand + " · " : "") + t : "";
+    }
 
     // Snapshot the authored section order once so "Everyone" restores it.
     // Not `:scope >`: the build can wrap the authored sections in an extra
@@ -1142,16 +1140,16 @@ window.__srEmitTrack = emitTrack;
             var match = Boolean(aud && (c.getAttribute("data-audience-card") || "").split(/\s+/).indexOf(aud) !== -1);
             c.classList.toggle("is-lens-match", match);
         });
-        if (isEn && homeContent) {
-            var nextSub = (aud && HERO_SUB_LENS[aud]) ? HERO_SUB_LENS[aud] : heroSubDefault;
+        if (homeContent) {
+            var nextSub = lensSub(aud) || heroSubDefault;
             if (heroSub && heroSubDefault) {
                 heroSub.textContent = nextSub;
             }
             if (defaultTitle) {
-                document.title = (aud && TITLE_LENS[aud]) ? TITLE_LENS[aud] : defaultTitle;
+                document.title = lensTitle(aud) || defaultTitle;
             }
             if (defaultDesc) {
-                var nextDesc = (aud && HERO_SUB_LENS[aud]) ? HERO_SUB_LENS[aud] : defaultDesc;
+                var nextDesc = lensSub(aud) || defaultDesc;
                 if (metaDesc) metaDesc.setAttribute("content", nextDesc);
                 if (ogDesc) ogDesc.setAttribute("content", nextDesc);
             }
@@ -1172,7 +1170,9 @@ window.__srEmitTrack = emitTrack;
         Array.prototype.forEach.call(
             document.querySelectorAll("details.mcp-lens-details"),
             function (el) {
-                el.open = !(aud === "boards" || aud === "regulators");
+                // data-closed-for lists the lenses that start it folded.
+                var closed = (el.getAttribute("data-closed-for") || "").split(/\s+/);
+                el.open = !(aud && closed.indexOf(aud) !== -1);
             }
         );
         if (status && opts.speak) {
@@ -1714,4 +1714,42 @@ document.addEventListener("click", function (event) {
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
+})();
+
+/*
+ * Current section in the header menu. A site whose build already marks
+ * the menu (aria-current in the header) is left alone; otherwise the
+ * page's own link gets aria-current="page" and its top-level section
+ * aria-current="true", matched on the page path and its breadcrumb trail.
+ */
+(function () {
+    var menu = document.querySelector(".ap-menu");
+    if (!menu || menu.querySelector("[aria-current]")) return;
+    function norm(href) {
+        try {
+            var p = new URL(href, window.location.href).pathname;
+            return p.replace(/index\.html$/, "").replace(/\/?$/, "/");
+        } catch (e) { return ""; }
+    }
+    var own = norm(window.location.href);
+    var trail = Array.prototype.map.call(
+        document.querySelectorAll("nav.crumbs li:not(:first-child) a"),
+        function (a) { return norm(a.href); }
+    );
+    function mark(a, state) {
+        a.setAttribute("aria-current", state);
+        a.classList.add("active");
+    }
+    Array.prototype.some.call(menu.children, function (li) {
+        var top = li.querySelector(":scope > a");
+        if (!top) return false;
+        var links = Array.prototype.slice.call(li.querySelectorAll("a"));
+        var hit = null;
+        links.some(function (a) { if (norm(a.href) === own) { hit = a; } return hit; });
+        var inTrail = links.some(function (a) { return trail.indexOf(norm(a.href)) !== -1; });
+        if (!hit && !inTrail) return false;
+        if (hit) mark(hit, "page");
+        if (hit !== top) mark(top, "true");
+        return true;
+    });
 })();
