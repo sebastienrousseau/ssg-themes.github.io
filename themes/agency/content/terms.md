@@ -1,9 +1,9 @@
 ---
-name: "Your Studio"
-short_name: "Your Studio"
-title: "Terms of Use | Using the Your Studio Website"
+name: "Hollin"
+short_name: "Hollin"
+title: "Terms of Use | Using the Hollin Website"
 description: "The terms that apply when you use this website: content ownership, links to other sites and the limits of our liability."
-author: "Your Studio"
+author: "Hollin"
 date: "2026-01-15"
 news_publication_date: "2026-01-15"
 layout: "page"
@@ -14,7 +14,7 @@ changefreq: "monthly"
 eyebrow: "Terms"
 headline: "The terms for using this website"
 lead: "What you need to know before using this website."
-brand_name: "Your Studio"
+brand_name: "Hollin"
 social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 social_image_width: "1200"
 social_image_height: "742"
@@ -25,7 +25,7 @@ form_origin: "https://example.com"
 org_type: "ProfessionalService"
 org_description: "A small independent studio: clear advice and careful work for growing businesses."
 copyright_year: "2026"
-copyright_holder: "Your Studio"
+copyright_holder: "Hollin"
 nav_1_label: "Home"
 nav_1_url: "/"
 nav_2_label: "About"
@@ -48,7 +48,7 @@ not agree, please do not use the website.
 
 ## Content
 
-The website and its original content remain the property of Your Studio
+The website and its original content remain the property of Hollin
 unless stated otherwise.
 
 ## Links to other sites
