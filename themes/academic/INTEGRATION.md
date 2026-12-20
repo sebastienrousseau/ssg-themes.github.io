@@ -140,3 +140,5 @@ The theme follows the gallery's rules. Where the reference site differs, the the
 - **Language menu.** One shared English and French switch, instead of a flag grid.
 - **Brand.** The theme mark and the brand name in the header.
 - **Third parties.** No third-party form host or player is built in. The form and CSP hosts come from keys.
+- **Accessibility gates.** Every tap target is at least 44px, including breadcrumbs, contents rows and tags. The dark submenu text meets 7:1, and the home intro is a labelled `<section>`, so the page has only one banner landmark.
+- **Photo crops.** The mobile cards in the latest carousel use 4:3 instead of the reference's portrait 140:193. No photo loses more than 30% of its frame.
