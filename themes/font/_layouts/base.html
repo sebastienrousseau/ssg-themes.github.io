@@ -126,7 +126,15 @@
     <script src="{{site_path}}theme-init.js"></script>
   </head>
 
-  <body>
+  <!-- Labels for the search button and dialog the generator injects in
+       English; main.js applies them, so a French page reads in French. -->
+  <body
+    data-label-search="{{label_search}}"
+    data-label-search-placeholder="{{label_search_placeholder}}"
+    data-label-search-close="{{label_search_close}}"
+    data-label-search-navigate="{{label_search_navigate}}"
+    data-label-search-open="{{label_search_open}}"
+  >
     <a class="skip-link" href="#main">{{label_skip}}</a>
 
     {{> header}}

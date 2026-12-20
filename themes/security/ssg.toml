@@ -19,3 +19,10 @@ enabled = true
 
 [edge_headers]
 targets = ["netlify", "cloudflare"]
+
+# English at /security/, French at /security/fr/; the generator pairs the
+# pages by translation_key and writes the hreflang alternates.
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"

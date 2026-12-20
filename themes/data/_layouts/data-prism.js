@@ -50,7 +50,7 @@
          cannot rule on for a symbol and reports as undecided). */
       var anchor = make("a", { "class": "heading-anchor", href: "#" + slug });
       anchor.appendChild(make("span", { "aria-hidden": "true" }, "#"));
-      anchor.appendChild(make("span", { "class": "visually-hidden" }, "Link to section: " + label));
+      anchor.appendChild(make("span", { "class": "visually-hidden" }, (document.body.getAttribute("data-label-anchor") || "Link to section: ") + label));
       h.appendChild(anchor);
       entries.push([slug, label]);
     });
@@ -62,9 +62,10 @@
       list.appendChild(item);
     });
     var inner = make("div", { "class": "toc-inner" });
-    inner.appendChild(make("h2", {}, "Contents"));
+    var tocLabel = document.body.getAttribute("data-label-toc") || "Contents";
+    inner.appendChild(make("h2", {}, tocLabel));
     inner.appendChild(list);
-    var nav = make("nav", { "class": "article-toc", "aria-label": "Contents", "data-local-nav": "" });
+    var nav = make("nav", { "class": "article-toc", "aria-label": tocLabel, "data-local-nav": "" });
     nav.appendChild(inner);
     article.insertBefore(nav, article.firstChild);
   }

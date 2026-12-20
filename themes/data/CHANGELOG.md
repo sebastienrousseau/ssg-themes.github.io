@@ -8,6 +8,7 @@
 
 ### Added
 
+- A French edition of every page under `/fr/`, with translated slugs, `en-GB`/`fr-FR`/`x-default` alternates and the shared language selector in the header. Every label in the layouts and every string in the sample workspace and playground apps now comes from front matter, with numbers and lists formatted for the page's language.
 - A site-tier theme for an in-browser app and validator on the PRISM
   design: a mega-menu shell, a product home page with a notice band, a
   three-column workspace, a tabbed playground, a notice page with a

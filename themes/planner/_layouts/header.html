@@ -2,7 +2,7 @@
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" href="{{site_path}}" rel="home"><span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 5H17.5A2.5 2.5 0 0 1 20 7.5V17.5A2.5 2.5 0 0 1 17.5 20H6.5A2.5 2.5 0 0 1 4 17.5V7.5A2.5 2.5 0 0 1 6.5 5Z"/><path d="M4 9.5H20"/><path d="M8.5 3.5V6.5M15.5 3.5V6.5"/><g fill="currentColor" stroke="none"><path d="M13.8 13H15.7A0.8 0.8 0 0 1 16.5 13.8V15.7A0.8 0.8 0 0 1 15.7 16.5H13.8A0.8 0.8 0 0 1 13 15.7V13.8A0.8 0.8 0 0 1 13.8 13Z"/></g></svg></span><span>{{brand_name}}</span></a>
-    <nav class="site-nav" aria-label="Primary">
+    <nav class="site-nav" aria-label="{{label_nav}}">
       <ul class="nav-menu">
         {{#if nav_1_label}}<li><a class="nav-link" href="{{nav_1_url}}">{{nav_1_label}}</a></li>{{/if}}
         {{#if nav_2_label}}<li><a class="nav-link" href="{{nav_2_url}}">{{nav_2_label}}</a></li>{{/if}}
@@ -10,6 +10,7 @@
       </ul>
       <!-- Search trigger slot: the generator puts its search button here. -->
       <span class="search-slot" data-ssg-search></span>
+      {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
       <!-- The gallery's three-state colour mode control (system, light,
            dark). The icon is swapped by CSS on [data-theme]; main.js
            cycles the state and updates the hidden label. -->
@@ -17,11 +18,11 @@
         class="theme-toggle"
         id="mode-toggle"
         type="button"
-        data-label-light="Light"
-        data-label-dark="Dark"
+        data-label-light="{{label_theme_light}}"
+        data-label-dark="{{label_theme_dark}}"
       >
-        <span class="visually-hidden">Colour theme:</span>
-        <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <span class="visually-hidden">{{label_theme}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
         <span class="theme-icon" aria-hidden="true">
           <svg class="icon-system" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
           <svg class="icon-light" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42"/></svg>

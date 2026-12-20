@@ -37,8 +37,12 @@
     <meta name="accessibility" content="ARIA, fullKeyboardControl, noFlashingHazard" />
 
     <link rel="canonical" href="{{permalink}}" />
-    <link rel="alternate" hreflang="{{language}}" href="{{permalink}}" />
-    <link rel="alternate" hreflang="x-default" href="{{permalink}}" />
+    <!-- The English and French editions of this page, from front matter
+         (`path_en`, `path_fr`): the pages have translated slugs, so the
+         generator cannot pair them by path. -->
+    <link rel="alternate" hreflang="en-GB" href="{{site_url}}{{path_en}}" />
+    <link rel="alternate" hreflang="fr-FR" href="{{site_url}}fr/{{path_fr}}" />
+    <link rel="alternate" hreflang="x-default" href="{{site_url}}{{path_en}}" />
     <link rel="alternate" type="application/rss+xml" title="{{brand_name}} RSS" href="/rss.xml" />
     <link rel="alternate" type="application/atom+xml" title="{{brand_name}} Atom" href="/atom.xml" />
     <link rel="alternate" type="application/feed+json" title="{{brand_name}} JSON Feed" href="/feed.json" />
@@ -104,8 +108,8 @@
     <script src="{{site_path}}theme-init.js"></script>
   </head>
 
-  <body class="fintech-theme" data-terminal-title="{{short_name}}">
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+  <body class="fintech-theme" data-terminal-title="{{short_name}}" data-label-toc="{{label_toc}}" data-label-anchor="{{label_anchor}}" data-label-search="{{label_search}}" data-label-search-placeholder="{{label_search_placeholder}}" data-label-search-keys="{{label_search_keys}}">
+    <a class="skip-link" href="#main-content">{{label_skip}}</a>
 
     {{> header}}
 

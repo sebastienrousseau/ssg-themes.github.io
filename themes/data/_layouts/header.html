@@ -5,25 +5,25 @@
      come from front matter (`panel1_*` to `panel4_*`, `cta_*`). -->
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="/" aria-label="{{brand_name}} home">
+    <a class="brand" href="/{{home_rel}}" aria-label="{{label_brand_home}}">
       <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 6.5C5.5 3.9 18.5 3.9 18.5 6.5V17.5C18.5 20.1 5.5 20.1 5.5 17.5Z"/><path d="M5.5 6.5C5.5 9.1 18.5 9.1 18.5 6.5"/><path d="M5.5 12C5.5 14.6 18.5 14.6 18.5 12"/></svg></span>
       <span class="brand-text">{{brand_name}}<span class="brand-dot" aria-hidden="true">.</span></span>
     </a>
 
-    <nav class="site-nav" aria-label="Primary navigation">
+    <nav class="site-nav" aria-label="{{label_nav}}">
       <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
-        <span class="visually-hidden">Menu</span>
+        <span class="visually-hidden">{{label_menu}}</span>
         <svg class="icon-open" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="3" y1="6" x2="21" y2="6" /><line x1="3" y1="12" x2="21" y2="12" /><line x1="3" y1="18" x2="21" y2="18" /></svg>
         <svg class="icon-close" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><line x1="5" y1="5" x2="19" y2="19" /><line x1="19" y1="5" x2="5" y2="19" /></svg>
       </button>
 
       <ul class="nav-menu" id="navMenu">
-        <li class="nav-item"><a class="nav-link" href="/solutions/" {{#if nav_solutions}}aria-current="page"{{/if}}>Solutions</a></li>
+        <li class="nav-item"><a class="nav-link" href="/{{home_rel}}{{slug_solutions}}/" {{#if nav_solutions}}aria-current="page"{{/if}}>{{label_nav_solutions}}</a></li>
 
         <li class="nav-item has-panel">
-          <a class="nav-link" href="/docs/" {{#if nav_docs}}aria-current="page"{{/if}}>Developers</a>
+          <a class="nav-link" href="/{{home_rel}}{{slug_docs}}/" {{#if nav_docs}}aria-current="page"{{/if}}>{{label_nav_dev}}</a>
           <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-developers">
-            <span class="visually-hidden">Developers menu</span>
+            <span class="visually-hidden">{{label_nav_dev_menu}}</span>
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" /></svg>
           </button>
           <div class="nav-panel" id="panel-developers" hidden>
@@ -36,14 +36,15 @@
           </div>
         </li>
 
-        <li class="nav-item"><a class="nav-link" href="/innovation/" {{#if nav_innovation}}aria-current="page"{{/if}}>Innovation</a></li>
-        <li class="nav-item"><a class="nav-link" href="/news/" {{#if nav_news}}aria-current="page"{{/if}}>News</a></li>
-        <li class="nav-item"><a class="nav-link" href="/about/" {{#if nav_about}}aria-current="page"{{/if}}>About us</a></li>
+        <li class="nav-item"><a class="nav-link" href="/{{home_rel}}{{slug_innovation}}/" {{#if nav_innovation}}aria-current="page"{{/if}}>{{label_nav_innovation}}</a></li>
+        <li class="nav-item"><a class="nav-link" href="/{{home_rel}}{{slug_news}}/" {{#if nav_news}}aria-current="page"{{/if}}>{{label_nav_news}}</a></li>
+        <li class="nav-item"><a class="nav-link" href="/{{home_rel}}{{slug_about}}/" {{#if nav_about}}aria-current="page"{{/if}}>{{label_nav_about}}</a></li>
       </ul>
 
       <div class="nav-actions">
         <span data-ssg-search></span>
-        <a class="btn btn-primary btn-cta" href="/workspace/" {{#if nav_workspace}}aria-current="page"{{/if}}>{{cta_label}}</a>
+        {{> partials/lang-switch}}
+        <a class="btn btn-primary btn-cta" href="/{{home_rel}}{{slug_workspace}}/" {{#if nav_workspace}}aria-current="page"{{/if}}>{{cta_label}}</a>
       </div>
     </nav>
   </div>

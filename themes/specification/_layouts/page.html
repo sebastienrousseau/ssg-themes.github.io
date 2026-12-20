@@ -4,9 +4,9 @@
 <article class="section page-shell">
   <div class="wrap page-grid">
     <header>
-      <nav class="breadcrumb" aria-label="Breadcrumb">
+      <nav class="breadcrumb" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}">
         <ol>
-          <li><a href="{{site_path}}">Home</a></li>
+          <li><a href="{{site_path}}{{#if home_rel}}{{home_rel}}{{/if}}">{{#if label_home}}{{label_home}}{{else}}Home{{/if}}</a></li>
           <li class="sep" aria-hidden="true">/</li>
           <li aria-current="page">{{headline}}</li>
         </ol>

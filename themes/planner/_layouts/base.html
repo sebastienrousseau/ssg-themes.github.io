@@ -54,8 +54,8 @@
     {{> partials/backdrop}}
     <script src="{{site_path}}theme-init.js"></script>
   </head>
-  <body{{#if banner}} class="has-backdrop"{{/if}}>
-    <a class="skip-link" href="#main">Skip to content</a>
+  <body{{#if banner}} class="has-backdrop"{{/if}} data-label-search="{{label_search}}" data-label-search-placeholder="{{label_search_placeholder}}" data-label-search-close="{{label_search_close}}" data-label-search-none="{{label_search_none}}" data-label-found-none="{{label_search_found_none}}" data-label-found-one="{{label_search_found_one}}" data-label-found-many="{{label_search_found_many}}" data-label-key-close="{{label_search_key_close}}" data-label-key-nav="{{label_search_key_nav}}" data-label-key-open="{{label_search_key_open}}" data-label-kbd-esc="{{label_search_kbd_esc}}" data-label-kbd-enter="{{label_search_kbd_enter}}">
+    <a class="skip-link" href="#main">{{label_skip}}</a>
 
     {{> header}}
 

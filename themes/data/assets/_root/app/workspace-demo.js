@@ -5,13 +5,78 @@
 // rules), a record type name (looked up in a tiny catalogue) and a number
 // with a Luhn check digit. Replace it with your own app: the layout loads
 // whatever scripts the page names in `app_script_1` to `app_script_5`.
+//
+// Every string a visitor meets comes from the data-t-* attributes on
+// #ws-strings, which the layout fills from the page's front matter, so the
+// same script serves each language. The English below is only a fallback.
 (function () {
   "use strict";
 
+  var STRINGS = document.getElementById("ws-strings");
+  var LANG = document.documentElement.lang || "en-GB";
+  var FALLBACK = {
+    ready: "Ready: running locally in this tab.",
+    intentRecord: "Read as a JSON record: checking it against its type's rules.",
+    intentType: "Read as a record type: looking it up.",
+    intentNumber: "Read as a reference number: checking its Luhn check digit.",
+    intentSearch: "Searching the record types.",
+    typeUnknown: "The record names no known type.",
+    typeFix: "Set type to one of %list%.",
+    fieldMissing: "A required field is missing.",
+    fieldFix: "Add %field% to the record.",
+    badJson: "This is not valid JSON: %error%",
+    findingsOne: "%n% finding",
+    findingsOther: "%n% findings",
+    pass: "The record passes every rule for its type.",
+    passNote: "Checked: the type is known and every required field is present.",
+    noType: "No record type is called %id%.",
+    required: " Required fields: %list%.",
+    luhnOk: "The check digit is correct.",
+    luhnBad: "The check digit is wrong: the number was mistyped.",
+    typesFound: "Record types: %list%.",
+    noHits: "Nothing matches. Try order, invoice or customer.",
+    srcRules: "Rules",
+    srcTypes: "%n% record types",
+    srcRulesNote: "Built into this page. Nothing is uploaded.",
+    srcInput: "Your input",
+    srcInputNote: "%n% characters, in this tab only",
+    download: "Download",
+    studioEmpty: "Run something and the outputs appear here.",
+    studioFindings: "Findings as JSON",
+    studioFindingsFile: "findings.json",
+    studioType: "Record type",
+    empty: "Paste a JSON record, or type a record type such as order.v2.",
+    orderName: "Order", orderNote: "A customer order with its lines.",
+    invoiceName: "Invoice", invoiceNote: "An invoice raised against an order.",
+    customerName: "Customer", customerNote: "A customer and how to reach them."
+  };
+
+  function t(key, vars) {
+    var name = "t" + key.charAt(0).toUpperCase() + key.slice(1);
+    var s = (STRINGS && STRINGS.dataset[name]) || FALLBACK[key] || "";
+    return s.replace(/%(\w+)%/g, function (m, k) {
+      return vars && k in vars ? vars[k] : m;
+    });
+  }
+
+  function num(n) {
+    try { return new Intl.NumberFormat(LANG).format(n); } catch (e) { return String(n); }
+  }
+
+  function list(items) {
+    try { return new Intl.ListFormat(LANG, { type: "conjunction" }).format(items); } catch (e) { return items.join(", "); }
+  }
+
+  function plural(n) {
+    var form = "other";
+    try { form = new Intl.PluralRules(LANG).select(n); } catch (e) { form = n === 1 ? "one" : "other"; }
+    return t(form === "one" ? "findingsOne" : "findingsOther", { n: num(n) });
+  }
+
   var CATALOGUE = {
-    "order.v2": { name: "Order", fields: ["id", "customer", "lines", "total"], note: "A customer order with its lines." },
-    "invoice.v1": { name: "Invoice", fields: ["id", "order", "amount", "due"], note: "An invoice raised against an order." },
-    "customer.v3": { name: "Customer", fields: ["id", "name", "email"], note: "A customer and how to reach them." }
+    "order.v2": { name: t("orderName"), fields: ["id", "customer", "lines", "total"], note: t("orderNote") },
+    "invoice.v1": { name: t("invoiceName"), fields: ["id", "order", "amount", "due"], note: t("invoiceNote") },
+    "customer.v3": { name: t("customerName"), fields: ["id", "name", "email"], note: t("customerNote") }
   };
   var lastResult = null;
 
@@ -44,21 +109,17 @@
   }
 
   function describe(intent) {
-    return {
-      record: "Read as a JSON record: checking it against its type's rules.",
-      type: "Read as a record type: looking it up.",
-      number: "Read as a reference number: checking its Luhn check digit.",
-      search: "Searching the record types."
-    }[intent.kind] || "";
+    var key = { record: "intentRecord", type: "intentType", number: "intentNumber", search: "intentSearch" }[intent.kind];
+    return key ? t(key) : "";
   }
 
   function recordFindings(doc) {
     var type = CATALOGUE[doc.type];
     if (!type) {
-      return [{ rule: "TYPE-001", message: "The record names no known type.", path: "$.type", fix: "Set type to one of " + Object.keys(CATALOGUE).join(", ") + "." }];
+      return [{ rule: "TYPE-001", message: t("typeUnknown"), path: "$.type", fix: t("typeFix", { list: Object.keys(CATALOGUE).join(", ") }) }];
     }
     return type.fields.filter(function (f) { return !(f in doc); }).map(function (f) {
-      return { rule: "FIELD-001", message: "A required field is missing.", path: "$." + f, fix: "Add " + f + " to the record." };
+      return { rule: "FIELD-001", message: t("fieldMissing"), path: "$." + f, fix: t("fieldFix", { field: f }) };
     });
   }
 
@@ -91,30 +152,30 @@
       doc = JSON.parse(intent.text);
     } catch (e) {
       lastResult = null;
-      return answer([verdict(false, "This is not valid JSON: " + e.message)]);
+      return answer([verdict(false, t("badJson", { error: e.message }))]);
     }
     var findings = recordFindings(doc);
     lastResult = { kind: "record", findings: findings };
     answer([
-      verdict(!findings.length, findings.length ? findings.length + " finding(s)" : "The record passes every rule for its type."),
-      findings.length ? findingList(findings) : el("p", "ws-note", "Checked: the type is known and every required field is present.")
+      verdict(!findings.length, findings.length ? plural(findings.length) : t("pass")),
+      findings.length ? findingList(findings) : el("p", "ws-note", t("passNote"))
     ]);
   }
 
   function handleType(intent) {
-    var t = CATALOGUE[intent.id];
-    if (!t) {
+    var type = CATALOGUE[intent.id];
+    if (!type) {
       lastResult = null;
-      return answer([verdict(false, "No record type is called " + intent.id + ".")]);
+      return answer([verdict(false, t("noType", { id: intent.id }))]);
     }
-    lastResult = { kind: "type", info: { id: intent.id, name: t.name, fields: t.fields } };
-    answer([verdict(true, t.name + " (" + intent.id + ")"), el("p", "ws-note", t.note + " Required fields: " + t.fields.join(", ") + ".")]);
+    lastResult = { kind: "type", info: { id: intent.id, name: type.name, fields: type.fields } };
+    answer([verdict(true, type.name + " (" + intent.id + ")"), el("p", "ws-note", type.note + t("required", { list: list(type.fields) }))]);
   }
 
   function handleNumber(intent) {
     var ok = luhn(intent.value);
     lastResult = null;
-    answer([verdict(ok, ok ? "The check digit is correct." : "The check digit is wrong: the number was mistyped.")]);
+    answer([verdict(ok, ok ? t("luhnOk") : t("luhnBad"))]);
   }
 
   function handleSearch(intent) {
@@ -122,21 +183,21 @@
       return id.indexOf(intent.query) !== -1 || CATALOGUE[id].name.toLowerCase().indexOf(intent.query) !== -1;
     });
     lastResult = null;
-    answer([hits.length ? el("p", "ws-note", "Record types: " + hits.join(", ") + ".") : el("p", "ws-note", "Nothing matches. Try order, invoice or customer.")]);
+    answer([hits.length ? el("p", "ws-note", t("typesFound", { list: list(hits) })) : el("p", "ws-note", t("noHits"))]);
   }
 
   function renderSources(intent) {
     var box = $("#ws-sources");
     box.innerHTML = "";
     var item = el("div", "ws-source");
-    item.appendChild(el("span", "ws-source-kind", "Rules"));
-    item.appendChild(el("span", "ws-source-name", Object.keys(CATALOGUE).length + " record types"));
-    item.appendChild(el("span", "ws-source-note", "Built into this page. Nothing is uploaded."));
+    item.appendChild(el("span", "ws-source-kind", t("srcRules")));
+    item.appendChild(el("span", "ws-source-name", t("srcTypes", { n: num(Object.keys(CATALOGUE).length) })));
+    item.appendChild(el("span", "ws-source-note", t("srcRulesNote")));
     box.appendChild(item);
     if (intent && intent.text) {
       var doc = el("div", "ws-source");
-      doc.appendChild(el("span", "ws-source-kind", "Your input"));
-      doc.appendChild(el("span", "ws-source-name", intent.text.length + " characters, in this tab only"));
+      doc.appendChild(el("span", "ws-source-kind", t("srcInput")));
+      doc.appendChild(el("span", "ws-source-name", t("srcInputNote", { n: num(intent.text.length) })));
       box.appendChild(doc);
     }
   }
@@ -146,7 +207,7 @@
     card.appendChild(el("span", "ws-offer-label", label));
     card.appendChild(el("span", "ws-offer-note", "JSON"));
     var row = el("div", "ws-offer-actions");
-    var dl = el("a", "ws-chip", "Download");
+    var dl = el("a", "ws-chip", t("download"));
     dl.href = URL.createObjectURL(new Blob([body], { type: "application/json" }));
     dl.download = name;
     row.appendChild(dl);
@@ -158,11 +219,11 @@
     var box = $("#ws-studio");
     box.innerHTML = "";
     if (!lastResult) {
-      box.appendChild(el("p", "ws-note", "Run something and the outputs appear here."));
+      box.appendChild(el("p", "ws-note", t("studioEmpty")));
     } else if (lastResult.kind === "record") {
-      box.appendChild(offerCard("Findings as JSON", "findings.json", JSON.stringify(lastResult.findings, null, 2)));
+      box.appendChild(offerCard(t("studioFindings"), t("studioFindingsFile"), JSON.stringify(lastResult.findings, null, 2)));
     } else {
-      box.appendChild(offerCard("Record type", lastResult.info.id + ".json", JSON.stringify(lastResult.info, null, 2)));
+      box.appendChild(offerCard(t("studioType"), lastResult.info.id + ".json", JSON.stringify(lastResult.info, null, 2)));
     }
   }
 
@@ -172,7 +233,7 @@
     var intent = classify($("#ws-input").value);
     $("#ws-intent").textContent = describe(intent);
     if (intent.kind === "empty") {
-      answer([el("p", "ws-note", "Paste a JSON record, or type a record type such as order.v2.")]);
+      answer([el("p", "ws-note", t("empty"))]);
       return;
     }
     HANDLERS[intent.kind](intent);
@@ -200,7 +261,7 @@
       });
     });
     var status = $("#ws-status");
-    status.textContent = "Ready: running locally in this tab.";
+    status.textContent = t("ready");
     status.className = "ws-status is-ready";
     renderSources(null);
     renderStudio();

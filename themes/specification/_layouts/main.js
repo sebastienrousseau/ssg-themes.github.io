@@ -122,14 +122,94 @@
       if (!el.hasAttribute('role')) el.setAttribute('role', 'region');
       if (!el.hasAttribute('aria-label')) {
         var caption = el.querySelector('caption');
-        el.setAttribute('aria-label', caption ? caption.textContent.trim() : 'Table');
+        el.setAttribute('aria-label', caption ? caption.textContent.trim() : (document.body.getAttribute('data-label-table') || 'Table'));
       }
+    });
+  }
+
+  /* 5. The generator's search dialog ships English chrome. Its labels and
+     status messages are relabelled from the page's front matter (the
+     data-label-search* attributes on <body>), so a French page reads French.
+     Only the generator's own English strings are rewritten. */
+  function labels() {
+    return document.body ? document.body.dataset : {};
+  }
+
+  function relabelControl(id, text) {
+    var el = document.getElementById(id);
+    if (!el || !text) return el;
+    el.setAttribute('aria-label', text);
+    return el;
+  }
+
+  function relabelSearchChrome(d) {
+    var btn = relabelControl('ssg-search-btn', d.labelSearch);
+    var span = btn ? btn.querySelector('span') : null;
+    if (span) span.textContent = d.labelSearch;
+    relabelControl('ssg-search-overlay', d.labelSearch);
+    var input = relabelControl('ssg-search-input', d.labelSearch);
+    if (input && d.labelSearchPlaceholder) input.setAttribute('placeholder', d.labelSearchPlaceholder);
+    var hints = [d.labelSearchClose, d.labelSearchNavigate, d.labelSearchOpen];
+    document.querySelectorAll('.ssg-search-footer > span').forEach(function (hint, i) {
+      var last = hint.lastChild;
+      if (hints[i] && last && last.nodeType === 3) last.nodeValue = ' ' + hints[i];
+    });
+    var keys = [d.labelKeyEscape, null, d.labelKeyEnter];
+    document.querySelectorAll('.ssg-search-footer > span > kbd:first-child').forEach(function (kbd, i) {
+      if (keys[i]) kbd.textContent = keys[i];
+    });
+  }
+
+  function localStatus(text, d) {
+    if (text === 'No results found') return d.labelSearchNone;
+    var m = /^(\d+) results? found$/.exec(text);
+    if (!m) return null;
+    var tpl = m[1] === '1' ? d.labelSearchCountOne : d.labelSearchCount;
+    return tpl ? tpl.replace('%n', m[1]) : null;
+  }
+
+  function relabelStatus(d) {
+    var status = document.getElementById('ssg-sr-status');
+    var next = status ? localStatus(status.textContent, d) : null;
+    if (next && next !== status.textContent) status.textContent = next;
+  }
+
+  /* The generator's own message does not interpolate the query, so the
+     query is read from the field instead. */
+  function relabelNoResults(d) {
+    var none = document.querySelector('#ssg-search-results .ssg-no-results');
+    var input = document.getElementById('ssg-search-input');
+    if (!none || !input || !d.labelSearchNoneFor) return;
+    if (!/^No results for /.test(none.textContent)) return;
+    var text = d.labelSearchNoneFor.replace('%q', input.value.trim());
+    if (text !== none.textContent) none.textContent = text;
+  }
+
+  function initSearchLabels() {
+    var d = labels();
+    if (!d.labelSearch) return;
+    relabelSearchChrome(d);
+    var box = document.getElementById('ssg-search-box');
+    if (!box || typeof MutationObserver !== 'function') return;
+    new MutationObserver(function () { relabelStatus(d); relabelNoResults(d); })
+      .observe(box, { childList: true, subtree: true, characterData: true });
+  }
+
+  /* The generator wraps Markdown tables in a scroll region named in
+     English; the page's front matter names it in the page's language. */
+  function relabelTableRegions() {
+    var text = labels().labelTableScroll;
+    if (!text) return;
+    document.querySelectorAll('.ssg-table-scroll[aria-label]').forEach(function (el) {
+      el.setAttribute('aria-label', text);
     });
   }
 
   function init() {
     placeSearch();
+    initSearchLabels();
     initScrollRegions();
+    relabelTableRegions();
     initThemeToggle();
     initNavigationDrawer();
   }
@@ -141,3 +221,69 @@
     init();
   }
 })();
+
+/* lang-switch:start
+   The language selector every theme shares. Source:
+   shared/lang-switch/lang-switch.js; `python3 scripts/lang_switch.py sync`
+   copies it here. The menu is a <details> that works without script; this
+   adds what a disclosure lacks: Escape closes it and returns focus to the
+   toggle, and a click or tap outside closes it. Each entry also takes the
+   page's own same-origin hreflang alternate, so a theme built without the
+   i18n plugin (which rewrites data-lang entries) still links to this page's
+   translation rather than the locale home. When the menu opens it is
+   nudged sideways, if need be, to stay inside the viewport: where the
+   toggle sits in a header row varies by theme and by width. */
+(function langSwitch() {
+  "use strict";
+  var boxes = Array.prototype.slice.call(document.querySelectorAll("details.ap-lang"));
+  if (!boxes.length) return;
+  var alternates = {};
+  document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(function (link) {
+    var code = (link.getAttribute("hreflang") || "").slice(0, 2).toLowerCase();
+    if (!code || code === "x-" || alternates[code]) return;
+    try {
+      var url = new URL(link.getAttribute("href"), window.location.href);
+      if (url.origin === window.location.origin) alternates[code] = url.pathname + url.search + url.hash;
+    } catch (err) { /* keep the entry's own link */ }
+  });
+  boxes.forEach(function (box) {
+    box.querySelectorAll(".ap-lang-item[data-lang]").forEach(function (item) {
+      var target = alternates[item.getAttribute("data-lang")];
+      if (target) item.setAttribute("href", target);
+    });
+  });
+  function keepInView(box) {
+    var menu = box.querySelector(".ap-lang-menu");
+    if (!menu) return;
+    menu.style.removeProperty("translate");
+    if (!box.open) return;
+    var rect = menu.getBoundingClientRect();
+    var edge = 8;
+    var shift = 0;
+    if (rect.left < edge) shift = edge - rect.left;
+    else if (rect.right > window.innerWidth - edge) shift = window.innerWidth - edge - rect.right;
+    if (shift) menu.style.setProperty("translate", Math.round(shift) + "px 0");
+  }
+  boxes.forEach(function (box) {
+    box.addEventListener("toggle", function () { keepInView(box); });
+  });
+  window.addEventListener("resize", function () { boxes.forEach(keepInView); });
+  document.addEventListener("click", function (event) {
+    boxes.forEach(function (box) {
+      if (box.open && !box.contains(event.target)) box.open = false;
+    });
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Escape") return;
+    boxes.forEach(function (box) {
+      if (!box.open) return;
+      var inside = box.contains(document.activeElement);
+      box.open = false;
+      if (inside) {
+        var toggle = box.querySelector("summary");
+        if (toggle) toggle.focus();
+      }
+    });
+  });
+})();
+/* lang-switch:end */

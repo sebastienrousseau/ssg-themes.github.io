@@ -33,6 +33,9 @@ Each page carries the site's brand keys. Leave a key empty and its element is le
 | `nav_1_label` ... `nav_5_label`, `nav_N_url`, `nav_cta_label`, `nav_cta_url` | Header links and the call to action |
 | `foot_a_title`, `foot_a_1_label` ... `foot_a_5_url` (and `foot_b_*`, `foot_c_*`) | Footer link columns |
 | `slug_made_with`, `label_made_with` | Path (after the site root) and text of the footer credit link; they default to `made-with-static-site-generator/` and "Made with Static Site Generator" |
+| `language`, `translation_key`, `lang_code`, `lang_change`, `label_langs`, `en_current`, `fr_current`, `home_rel` | Page language, the hreflang pair and the language selector; `home_rel` is the locale's home under the site root (`fr/` on French pages) |
+| `label_skip`, `label_menu`, `label_nav`, `label_theme`, `label_theme_system`, `label_theme_light`, `label_theme_dark`, `label_breadcrumb`, `label_home`, `label_table`, `label_table_scroll` | Interface text in the header, breadcrumb and table regions; English when absent |
+| `label_search`, `label_search_placeholder`, `label_search_close`, `label_search_navigate`, `label_search_open`, `label_search_none`, `label_search_none_for` (`%q`), `label_search_count_one`, `label_search_count` (`%n`), `label_key_escape`, `label_key_enter` | Relabel the generator's search button and dialog; left English when absent |
 | `tagline`, `org_type`, `org_name`, `org_url`, `copyright_year`, `licence_note` | Footer copy and the JSON-LD author |
 | `software_name`, `software_language`, `software_runtime`, `software_repo`, `software_version`, `software_licence` | The `SoftwareSourceCode` node |
 | `title`, `description`, `permalink`, `banner`, `eyebrow`, `headline`, `lead` | Per-page head and heading |
@@ -41,7 +44,7 @@ Internal links in the layouts use `{{site_path}}`, so the theme works at a host 
 
 ## Sample content
 
-`content/` documents a sample library called Specification (crate `yourlib`, at example.com): home, getting started, formats, reference, FAQ, contact, about, security, changelog, privacy, offline and 404. Page photographs are stock images on cloudcdn.pro; the sample has no logo.
+`content/` documents a sample library called Specification (crate `yourlib`, at example.com): home, getting started, formats, reference, FAQ, contact, about, security, changelog, privacy, offline and 404, in English (`content/`) and French (`content/fr/`, translated slugs such as `a-propos`, `premiers-pas`, `securite`). Page photographs are stock images on cloudcdn.pro; the sample has no logo.
 
 ## Accessibility
 

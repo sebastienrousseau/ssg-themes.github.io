@@ -10,6 +10,11 @@ content_dir = "themes/specification/content"
 template_dir = "themes/specification/_layouts"
 output_dir = "public/specification"
 
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
 [agents]
 agents_txt = true
 ai_plugin = true

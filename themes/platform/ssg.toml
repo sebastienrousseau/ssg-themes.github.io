@@ -11,6 +11,11 @@ content_dir = "themes/platform/content"
 template_dir = "themes/platform/_layouts"
 output_dir = "public/platform"
 
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
 [agents]
 agents_txt = true
 ai_plugin = true

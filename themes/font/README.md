@@ -44,13 +44,14 @@ Each page carries the site's brand keys. Leave a key empty and its element is le
 | `nav_1_label` ... `nav_4_label`, `nav_N_url`, `nav_N_lang`, `nav_N_dir`, `nav_N_current` | Header links |
 | `foot_a_title`, `foot_a_1_label` ... `foot_a_3_url` (and `foot_b_*`, `foot_c_*`), `foot_X_N_lang`, `foot_X_N_dir`, `foot_licence` | Footer link columns and copy |
 | `label_made_with`, `slug_made_with` | Footer credit link text and path; default to "Made with Static Site Generator" and `made-with-static-site-generator/` |
-| `language`, `dir`, `label_*` | Page language and direction, and every label the chrome prints, so a right-to-left page is labelled in its own language |
-| `family`, `sample`, `has_semibold`, `styles_title`, `cta_download`, `cta_download_href`, `cta_other`, `cta_other_href`, `cta_other_lang` | The specimen page |
+| `language`, `dir`, `label_*` | Page language and direction, and every label the chrome prints, including the style names (`label_w200` ... `label_w900i`) and the generator search labels (`label_search`, `label_search_placeholder`, `label_search_close`, `label_search_navigate`, `label_search_open`) |
+| `lang_code`, `lang_change`, `label_langs`, `en_current`, `fr_current`, `home_rel`, `translation_key` | The shared English / French selector, the home path of the page's language (`""` or `"fr/"`), and the key pairing a page with its translation |
+| `family`, `sample`, `sample_attrs`, `has_semibold`, `styles_title`, `cta_download`, `cta_download_href`, `cta_other`, `cta_other_href`, `cta_other_lang` | The specimen page; `sample_attrs` adds attributes to each sample, such as ` lang="he" dir="rtl"` for a second script |
 | `title`, `description`, `eyebrow`, `headline`, `lead`, `cta_home` | Per-page head and heading |
 
 ## Sample content
 
-`content/` is a generic typeface, "Font" at example.com: the Latin specimen, a Hebrew specimen (`language: "he"`, `dir: "rtl"`, no Semibold rows), a licence page and the 404. It has no logo and no font files; its Open Graph image is the theme screenshot (`banner_local`).
+`content/` is a generic typeface, "Font" at example.com, in English and, under `content/fr/`, French: the Latin specimen, a Hebrew specimen (its samples set right to left with `lang="he"`, no Semibold rows), a licence page, the credit page and the 404. The French pages use translated slugs (`hebreu`, `fait-avec-static-site-generator`) and a French pangram as the sample. It has no logo and no font files; its Open Graph image is the theme screenshot (`banner_local`).
 
 ## Accessibility
 

@@ -29,6 +29,33 @@ foot_1_label: "Archive"
 foot_1_url: "/archive/"
 foot_2_label: "About"
 foot_2_url: "/about/"
+label_skip: "Skip to content"
+label_nav: "Primary"
+label_footer_nav: "Footer"
+label_article_nav: "Article navigation"
+label_theme: "Colour theme:"
+label_theme_system: "System"
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+label_search: "Search"
+label_search_placeholder: "Search reflections..."
+label_search_close: "Close search"
+label_search_none: "No results for “%s”."
+label_search_found_none: "No results found"
+label_search_found_one: "1 result found"
+label_search_found_many: "%d results found"
+label_search_key_close: "close"
+label_search_key_nav: "navigate"
+label_search_key_open: "open"
+label_search_kbd_esc: "Esc"
+label_search_kbd_enter: "Enter"
+slug_made_with: "made-with-static-site-generator/"
+label_made_with: "Made with Static Site Generator"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 translation_key: "about"
 banner: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1200.webp"
 social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1200.webp"
@@ -44,7 +71,7 @@ This site is a theme demonstration, not a live daily publication. Its entries an
 
 ## What the theme includes
 
-The Planner theme provides a featured page, individual entries, a dated entry layout, an archive and an about page. The sample is in English. The entries and featured page are static. To publish a new reflection, update the content and rebuild the site.
+The Planner theme provides a featured page, individual entries, a dated entry layout, an archive and an about page. The sample is in English and French. The entries and featured page are static. To publish a new reflection, update the content and rebuild the site.
 
 ## Find your way around
 
