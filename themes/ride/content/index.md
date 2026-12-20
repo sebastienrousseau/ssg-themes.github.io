@@ -26,9 +26,11 @@ social_image_width: "1200"
 social_image_height: "675"
 social_image_alt: "Yellow wildflowers in soft green light"
 footer_note: "Sample content for a fictional cycling club. MIT licensed."
+arrow_target: "club-sections"
+arrow_label: "Go to training plans, routines and club pages"
 ---
 
-<section id="section" class="cards" aria-label="The club">
+<section id="club-sections" class="cards" aria-label="The club">
   <div class="card">
     <h2>Training Plans</h2>
     <p>Mix endurance rides, intervals and strength sessions to build on your strengths and work on your weaknesses.</p>
