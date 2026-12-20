@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
 repo_label: "Source code"
 nav_feature_1_title: "Capture"
@@ -71,8 +71,14 @@ footer_feature_4_label: "Reports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Dashboard"
 footer_doc_1_label: "Reference"
-footer_doc_2_label: "Providers"
+footer_doc_2_label: "Signal views"
 footer_tagline: "Sample content for the Spectrum theme."
+cta_label: "Install"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Sample content under the MIT licence."
 ---
 ## Next release
 
@@ -81,9 +87,13 @@ footer_tagline: "Sample content for the Spectrum theme."
 
 ## Version 2.0
 
+Released on 20 November 2026.
+
 - A choice of local, remote and hybrid engines.
 - One HTML report per recording.
 
 ## Version 1.0
+
+Released on 3 March 2026.
 
 - First release: record, transcribe and analyse.

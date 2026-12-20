@@ -128,5 +128,8 @@
     {{> footer}}
 
     <script src="{{site_path}}main.js" defer></script>
+    {{#if wave_scripts}}<script src="{{site_path}}sine-wave-generator.js" defer></script>{{/if}}
+    {{#if audio_sync}}<script src="{{site_path}}audio-sync.js" defer></script>{{/if}}
+    {{#if wave_scripts}}<script src="{{site_path}}audio-visuals.js" defer></script>{{/if}}
   </body>
 </html>

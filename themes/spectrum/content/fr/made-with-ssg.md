@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
 repo_label: "Code source"
 nav_feature_1_title: "Capture"
@@ -71,7 +71,7 @@ footer_feature_4_label: "Rapports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Tableau de bord"
 footer_doc_1_label: "Référence"
-footer_doc_2_label: "Moteurs"
+footer_doc_2_label: "Vues du signal"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
@@ -116,12 +116,29 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+cta_label: "Installer"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d'exemple sous licence MIT."
 ---
 ## Construit avec SSG
 
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
 générateur libre écrit en Rust, transforme le Markdown de ce site en HTML
 statique, en anglais et en français, avec des flux et un plan du site.
+
+## Des ondes et des spectres en direct
+
+Les ondes de la page d'accueil et du guide des vues du signal sont
+dessinées par
+[Sine Wave Generator](https://github.com/sebastienrousseau/sine-wave-generator),
+une bibliothèque libre de dessin sur canevas de Sebastien Rousseau
+(Apache-2.0 ou MIT). Le site sert sa propre copie, avec une empreinte
+d'intégrité, si bien qu'aucun script ne vient d'un autre hôte. Le spectre
+est mesuré dans le navigateur par une transformée de Fourier, et le
+microphone ne sert que lorsque vous appuyez sur son bouton.
 
 ## Un formulaire de contact sans code serveur
 

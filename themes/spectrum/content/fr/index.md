@@ -14,7 +14,7 @@ schema: "page"
 changefreq: "weekly"
 eyebrow: "Outil audio et signal"
 headline: "Transformez vos enregistrements en transcriptions, mesures et rapports"
-lead: "Spectrum est un produit d'exemple : un outil en ligne de commande qui enregistre ou lit votre audio, transcrit la parole, mesure le signal et rédige un rapport à partager."
+lead: "Un outil d'exemple en ligne de commande qui enregistre l'audio, transcrit la parole et mesure le signal sur votre propre machine."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
 repo_label: "Code source"
 nav_feature_1_title: "Capture"
@@ -71,7 +71,7 @@ footer_feature_4_label: "Rapports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Tableau de bord"
 footer_doc_1_label: "Référence"
-footer_doc_2_label: "Moteurs"
+footer_doc_2_label: "Vues du signal"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 mock_1_label: "Transcription"
 mock_1_value: "Texte"
@@ -166,7 +166,7 @@ stat_4_value: "3.10"
 stream_label: "Où l'obtenir"
 stream_1: "Source : example.com/source"
 stream_2: "Paquet : votre index de paquets"
-stream_3: "Notes de version : le journal des modifications"
+stream_3: "Version 2.0, publiée le 20 novembre 2026"
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
@@ -210,6 +210,29 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+cta_label: "Installer"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d'exemple sous licence MIT."
+hero_live: "true"
+wave_scripts: "true"
+audio_sync: "true"
+feature_visuals: "true"
+live_title: "Analyseur en direct : signal de démonstration à 120 BPM"
+live_caption: "Une suite d'accords avec grosse caisse et charleston, synthétisée dans votre navigateur et mesurée par une transformée de Fourier. Sine Wave Generator dessine les ondes. Essayez votre propre voix avec le microphone : le son reste dans cet onglet, rien n'est enregistré ni envoyé."
+feature_1_visual: "Forme d'onde en direct du signal de démonstration, dessinée par Sine Wave Generator."
+feature_3_visual: "Spectre en direct du signal de démonstration, des graves à gauche aux aigus à droite."
+label_pause: "Mettre l'animation en pause"
+label_play: "Lancer l'animation"
+label_waveform: "Forme d'onde"
+label_spectrum: "Spectre"
+label_mic_on: "Utiliser mon microphone"
+label_mic_off: "Couper le microphone"
+label_mic_listening: "Écoute dans cet onglet. Rien n'est enregistré ni envoyé."
+label_mic_denied: "Le microphone n'est pas disponible : le signal de démonstration continue."
+label_mic_stopped: "Microphone coupé. Retour au signal de démonstration."
 ---
 ## Qu'est-ce que ce site ?
 
@@ -220,9 +243,20 @@ définit les siens dans l'en-tête
 
 ## De quoi ai-je besoin ?
 
-L'outil d'exemple demande Python 3.10 ou plus récent et un microphone ou
-un fichier audio. Le [guide de démarrage](/fr/getting-started/) détaille
+macOS, Linux ou Windows avec Python 3.10 ou plus récent, et un microphone
+ou un fichier audio. Le [guide de démarrage](/fr/getting-started/) détaille
 l'installation.
+
+## Est-ce gratuit ?
+
+Oui. L'outil d'exemple est libre, sous licence MIT, et le moteur local ne
+demande ni compte ni clé.
+
+## Comment lire les vues en direct ?
+
+Le [guide des vues du signal](/fr/signal-views/) explique la forme d'onde
+et le spectre, chacun avec un exemple en direct que vous pouvez mettre en
+pause.
 
 ## Où vont mes données ?
 

@@ -123,6 +123,7 @@
           <span class="visually-hidden" id="mode-state" data-label-system="{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}">{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}</span>
           <span class="theme-icon" aria-hidden="true"></span>
         </button>
+        {{#if cta_label}}<a class="topbar-cta" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{cta_path}}">{{cta_label}}</a>{{/if}}
       </div>
     </div>
   </div>

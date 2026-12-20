@@ -14,7 +14,7 @@ schema: "page"
 changefreq: "weekly"
 eyebrow: "Audio and signal tool"
 headline: "Turn recordings into transcripts, measurements and reports"
-lead: "Spectrum is a sample product: a command-line tool that records or reads your audio, transcribes the speech, measures the signal and writes a report to share."
+lead: "A sample command-line tool that records audio, transcribes speech and measures the signal on your own machine."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
 repo_label: "Source code"
 nav_feature_1_title: "Capture"
@@ -71,7 +71,7 @@ footer_feature_4_label: "Reports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Dashboard"
 footer_doc_1_label: "Reference"
-footer_doc_2_label: "Providers"
+footer_doc_2_label: "Signal views"
 footer_tagline: "Sample content for the Spectrum theme."
 mock_1_label: "Speech to text"
 mock_1_value: "Transcript"
@@ -166,7 +166,21 @@ stat_4_value: "3.10"
 stream_label: "Where to get it"
 stream_1: "Source: example.com/source"
 stream_2: "Package: your package index"
-stream_3: "Release notes: the changelog page"
+stream_3: "Version 2.0, released 20 November 2026"
+cta_label: "Install"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Sample content under the MIT licence."
+hero_live: "true"
+wave_scripts: "true"
+audio_sync: "true"
+feature_visuals: "true"
+live_title: "Live analyser: demo signal at 120 BPM"
+live_caption: "A chord sequence with a kick and a hi-hat, synthesised in your browser and measured with a Fourier transform. Sine Wave Generator draws the waves. Try your own voice with the microphone: the sound stays in this tab and nothing is recorded or sent."
+feature_1_visual: "Live waveform of the demo signal, drawn by Sine Wave Generator."
+feature_3_visual: "Live spectrum of the demo signal, from bass on the left to treble on the right."
 ---
 ## What is this site?
 
@@ -176,9 +190,19 @@ real site sets its own in front matter.
 
 ## What do I need?
 
-The sample tool needs Python 3.10 or newer and a microphone or an audio
-file. The [getting started guide](/getting-started/) walks through the
-setup.
+macOS, Linux or Windows with Python 3.10 or newer, and a microphone or an
+audio file. The [getting started guide](/getting-started/) walks through
+the setup.
+
+## Is it free?
+
+Yes. The sample tool is open source under the MIT licence, and the local
+engine needs no account or key.
+
+## How do I read the live views?
+
+The [signal views guide](/signal-views/) explains the waveform and the
+spectrum, each with a live example you can pause.
 
 ## Where does my data go?
 

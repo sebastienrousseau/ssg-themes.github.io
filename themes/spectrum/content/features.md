@@ -46,7 +46,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
 repo_label: "Source code"
 nav_feature_1_title: "Capture"
@@ -72,8 +72,14 @@ footer_feature_4_label: "Reports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Dashboard"
 footer_doc_1_label: "Reference"
-footer_doc_2_label: "Providers"
+footer_doc_2_label: "Signal views"
 footer_tagline: "Sample content for the Spectrum theme."
+cta_label: "Install"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Sample content under the MIT licence."
 ---
 <h2 id="capture">Capture</h2>
 
@@ -90,7 +96,8 @@ you choose does the recognition.
 <h2 id="signal-analysis">Signal analysis</h2>
 
 `spectrum analyse` measures peak and average levels, loudness over time and
-a frequency spectrum. The measurements always run locally.
+a frequency spectrum. The measurements always run locally. The [signal views guide](/signal-views/) shows
+how to read each chart.
 
 <h2 id="reports">Reports</h2>
 

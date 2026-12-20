@@ -11,11 +11,45 @@
         <a class="btn btn-hero-secondary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/">{{#if label_see_features}}{{label_see_features}}{{else}}See what it does{{/if}}</a>
       </div>
     </div>
+{{#if hero_live}}
+    <!-- A live analyser: waves drawn by Sine Wave Generator, a spectrum
+         measured from the demo signal (audio-visuals.js). The SVGs are the
+         picture without script, and under reduced motion until Play. -->
+    <figure class="analyser" data-analyser data-bands="48" data-label-pause="{{#if label_pause}}{{label_pause}}{{else}}Pause animation{{/if}}" data-label-play="{{#if label_play}}{{label_play}}{{else}}Play animation{{/if}}">
+      <div class="analyser-window">
+        <div class="analyser-bar">
+          <span class="traffic" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span class="analyser-title">{{live_title}}</span>
+        </div>
+        <div class="analyser-lane">
+          <p class="lane-label">{{#if label_waveform}}{{label_waveform}}{{else}}Waveform{{/if}}</p>
+          <div class="lane-stage">
+            <svg class="lane-still" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="w1" d="M0 60.0 L10 61.9 L20 64.0 L30 66.3 L40 68.6 L50 71.1 L60 73.5 L70 76.0 L80 78.4 L90 80.7 L100 82.9 L110 84.8 L120 86.6 L130 88.0 L140 89.2 L150 90.0 L160 90.5 L170 90.6 L180 90.3 L190 89.6 L200 88.4 L210 86.9 L220 85.0 L230 82.8 L240 80.2 L250 77.3 L260 74.2 L270 70.8 L280 67.3 L290 63.7 L300 60.0 L310 56.3 L320 52.7 L330 49.2 L340 45.8 L350 42.7 L360 39.8 L370 37.2 L380 35.0 L390 33.1 L400 31.6 L410 30.4 L420 29.7 L430 29.4 L440 29.5 L450 30.0 L460 30.8 L470 32.0 L480 33.4 L490 35.2 L500 37.1 L510 39.3 L520 41.6 L530 44.0 L540 46.5 L550 48.9 L560 51.4 L570 53.7 L580 56.0 L590 58.1 L600 60.0"/><path class="w2" d="M0 72.7 L10 72.8 L20 72.7 L30 72.4 L40 71.8 L50 71.1 L60 70.1 L70 68.8 L80 67.4 L90 65.7 L100 63.9 L110 61.9 L120 59.7 L130 57.4 L140 55.0 L150 52.6 L160 50.2 L170 47.8 L180 45.5 L190 43.3 L200 41.2 L210 39.3 L220 37.6 L230 36.2 L240 35.1 L250 34.2 L260 33.6 L270 33.4 L280 33.5 L290 33.9 L300 34.7 L310 35.7 L320 37.1 L330 38.7 L340 40.6 L350 42.7 L360 45.0 L370 47.4 L380 49.9 L390 52.5 L400 55.2 L410 57.8 L420 60.4 L430 62.8 L440 65.2 L450 67.4 L460 69.4 L470 71.2 L480 72.7 L490 74.1 L500 75.1 L510 75.9 L520 76.4 L530 76.7 L540 76.7 L550 76.5 L560 76.1 L570 75.5 L580 74.7 L590 73.7 L600 72.7"/><path class="w3" d="M0 54.4 L10 53.3 L20 52.3 L30 51.3 L40 50.3 L50 49.3 L60 48.5 L70 47.8 L80 47.2 L90 46.7 L100 46.4 L110 46.3 L120 46.3 L130 46.6 L140 47.0 L150 47.6 L160 48.5 L170 49.5 L180 50.7 L190 52.0 L200 53.5 L210 55.1 L220 56.9 L230 58.7 L240 60.5 L250 62.4 L260 64.3 L270 66.1 L280 67.9 L290 69.6 L300 71.2 L310 72.6 L320 73.9 L330 75.0 L340 75.9 L350 76.6 L360 77.1 L370 77.4 L380 77.5 L390 77.3 L400 76.9 L410 76.3 L420 75.6 L430 74.7 L440 73.6 L450 72.4 L460 71.0 L470 69.6 L480 68.2 L490 66.7 L500 65.2 L510 63.7 L520 62.3 L530 60.9 L540 59.6 L550 58.5 L560 57.4 L570 56.4 L580 55.6 L590 54.9 L600 54.4"/></svg>
+            <canvas data-role="wave"></canvas>
+          </div>
+        </div>
+        <div class="analyser-lane">
+          <p class="lane-label">{{#if label_spectrum}}{{label_spectrum}}{{else}}Spectrum{{/if}}</p>
+          <div class="lane-stage lane-stage--bars">
+            <svg class="lane-still" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect x="1.0" y="59.1" width="9.5" height="60.9"/><rect x="13.5" y="48.4" width="9.5" height="71.6"/><rect x="26.0" y="48.4" width="9.5" height="71.6"/><rect x="38.5" y="48.4" width="9.5" height="71.6"/><rect x="51.0" y="48.4" width="9.5" height="71.6"/><rect x="63.5" y="57.5" width="9.5" height="62.5"/><rect x="76.0" y="57.5" width="9.5" height="62.5"/><rect x="88.5" y="99.4" width="9.5" height="20.6"/><rect x="101.0" y="117.7" width="9.5" height="2.3"/><rect x="113.5" y="117.7" width="9.5" height="2.3"/><rect x="126.0" y="118.0" width="9.5" height="2.0"/><rect x="138.5" y="118.0" width="9.5" height="2.0"/><rect x="151.0" y="118.0" width="9.5" height="2.0"/><rect x="163.5" y="85.3" width="9.5" height="34.7"/><rect x="176.0" y="33.7" width="9.5" height="86.3"/><rect x="188.5" y="22.0" width="9.5" height="98.0"/><rect x="201.0" y="22.0" width="9.5" height="98.0"/><rect x="213.5" y="22.6" width="9.5" height="97.4"/><rect x="226.0" y="22.6" width="9.5" height="97.4"/><rect x="238.5" y="22.0" width="9.5" height="98.0"/><rect x="251.0" y="78.2" width="9.5" height="41.8"/><rect x="263.5" y="32.2" width="9.5" height="87.8"/><rect x="276.0" y="38.9" width="9.5" height="81.1"/><rect x="288.5" y="34.1" width="9.5" height="85.9"/><rect x="301.0" y="34.5" width="9.5" height="85.5"/><rect x="313.5" y="27.1" width="9.5" height="92.9"/><rect x="326.0" y="94.2" width="9.5" height="25.8"/><rect x="338.5" y="38.2" width="9.5" height="81.8"/><rect x="351.0" y="55.7" width="9.5" height="64.3"/><rect x="363.5" y="38.8" width="9.5" height="81.2"/><rect x="376.0" y="104.0" width="9.5" height="16.0"/><rect x="388.5" y="102.6" width="9.5" height="17.4"/><rect x="401.0" y="105.3" width="9.5" height="14.7"/><rect x="413.5" y="98.3" width="9.5" height="21.7"/><rect x="426.0" y="91.5" width="9.5" height="28.5"/><rect x="438.5" y="89.7" width="9.5" height="30.3"/><rect x="451.0" y="88.9" width="9.5" height="31.1"/><rect x="463.5" y="86.7" width="9.5" height="33.3"/><rect x="476.0" y="86.4" width="9.5" height="33.6"/><rect x="488.5" y="89.2" width="9.5" height="30.8"/><rect x="501.0" y="83.1" width="9.5" height="36.9"/><rect x="513.5" y="82.3" width="9.5" height="37.7"/><rect x="526.0" y="85.3" width="9.5" height="34.7"/><rect x="538.5" y="82.1" width="9.5" height="37.9"/><rect x="551.0" y="86.3" width="9.5" height="33.7"/><rect x="563.5" y="86.1" width="9.5" height="33.9"/><rect x="576.0" y="77.4" width="9.5" height="42.6"/><rect x="588.5" y="78.7" width="9.5" height="41.3"/></svg>
+            <canvas data-role="bars"></canvas>
+          </div>
+          <ul class="lane-axis" aria-hidden="true"><li>50 Hz</li><li>200 Hz</li><li>1 kHz</li><li>5 kHz</li></ul>
+        </div>
+      </div>
+      <figcaption class="analyser-caption">{{live_caption}}</figcaption>
+      <div class="visual-controls" data-controls hidden>
+        <button class="btn btn-quiet" type="button" data-mic hidden data-label-on="{{#if label_mic_on}}{{label_mic_on}}{{else}}Use my microphone{{/if}}" data-label-off="{{#if label_mic_off}}{{label_mic_off}}{{else}}Stop the microphone{{/if}}" data-msg-listening="{{#if label_mic_listening}}{{label_mic_listening}}{{else}}Listening in this tab. Nothing is recorded or sent.{{/if}}" data-msg-denied="{{#if label_mic_denied}}{{label_mic_denied}}{{else}}The microphone is not available, so the demo signal keeps playing.{{/if}}" data-msg-stopped="{{#if label_mic_stopped}}{{label_mic_stopped}}{{else}}Microphone off. Back to the demo signal.{{/if}}"></button>
+        <p class="visual-status" data-status role="status"></p>
+      </div>
+    </figure>
+{{else}}
     <div class="theme-preview theme-preview--spectrum" aria-hidden="true">
       <p class="preview-label">{{mock_1_label}}</p>
       <div class="preview-wave"></div>
       <div class="preview-outputs"><span>{{mock_2_label}}</span><strong>{{mock_3_value}}</strong></div>
     </div>
+{{/if}}
   </div>
 </section>
 
@@ -39,11 +73,12 @@
       <h2 id="features-heading">{{feature_heading}}</h2>
       <p class="lead">{{#if label_cards_lead}}{{label_cards_lead}}{{else}}Each card opens its section on the features page.{{/if}}</p>
     </div>
-    <div class="grid grid-3">
+    <div class="grid grid-3{{#if feature_visuals}} grid-bento{{/if}}">
       <article class="card">
         <span class="icon-badge badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="4" /></svg></span>
         <h3>{{feature_1_title}}</h3>
         <p>{{feature_1_text}}</p>
+        {{#if feature_visuals}}<figure class="card-visual" data-wave data-sync="demo" data-amplitude="16" data-layers="3" data-label-pause="{{#if label_pause}}{{label_pause}}{{else}}Pause animation{{/if}}" data-label-play="{{#if label_play}}{{label_play}}{{else}}Play animation{{/if}}"><div class="lane-stage"><svg class="lane-still" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path class="w1" d="M0 60.0 L10 61.6 L20 63.3 L30 65.1 L40 67.1 L50 69.1 L60 71.1 L70 73.1 L80 75.1 L90 76.9 L100 78.7 L110 80.3 L120 81.7 L130 82.9 L140 83.9 L150 84.6 L160 85.0 L170 85.0 L180 84.8 L190 84.2 L200 83.3 L210 82.0 L220 80.5 L230 78.6 L240 76.5 L250 74.2 L260 71.6 L270 68.8 L280 66.0 L290 63.0 L300 60.0 L310 57.0 L320 54.0 L330 51.2 L340 48.4 L350 45.8 L360 43.5 L370 41.4 L380 39.5 L390 38.0 L400 36.7 L410 35.8 L420 35.2 L430 35.0 L440 35.0 L450 35.4 L460 36.1 L470 37.1 L480 38.3 L490 39.7 L500 41.3 L510 43.1 L520 44.9 L530 46.9 L540 48.9 L550 50.9 L560 52.9 L570 54.9 L580 56.7 L590 58.4 L600 60.0"/><path class="w2" d="M0 70.4 L10 70.4 L20 70.4 L30 70.1 L40 69.7 L50 69.1 L60 68.2 L70 67.2 L80 66.0 L90 64.7 L100 63.2 L110 61.5 L120 59.7 L130 57.9 L140 55.9 L150 54.0 L160 52.0 L170 50.0 L180 48.1 L190 46.3 L200 44.6 L210 43.1 L220 41.7 L230 40.5 L240 39.6 L250 38.9 L260 38.4 L270 38.2 L280 38.3 L290 38.7 L300 39.3 L310 40.2 L320 41.3 L330 42.6 L340 44.1 L350 45.8 L360 47.7 L370 49.7 L380 51.8 L390 53.9 L400 56.1 L410 58.2 L420 60.3 L430 62.3 L440 64.2 L450 66.0 L460 67.7 L470 69.1 L480 70.4 L490 71.5 L500 72.4 L510 73.0 L520 73.4 L530 73.7 L540 73.7 L550 73.5 L560 73.2 L570 72.7 L580 72.0 L590 71.2 L600 70.4"/><path class="w3" d="M0 55.4 L10 54.6 L20 53.7 L30 52.8 L40 52.0 L50 51.3 L60 50.6 L70 50.0 L80 49.5 L90 49.1 L100 48.9 L110 48.8 L120 48.8 L130 49.0 L140 49.4 L150 49.9 L160 50.6 L170 51.4 L180 52.4 L190 53.5 L200 54.7 L210 56.0 L220 57.4 L230 58.9 L240 60.4 L250 62.0 L260 63.5 L270 65.0 L280 66.5 L290 67.9 L300 69.2 L310 70.3 L320 71.4 L330 72.3 L340 73.0 L350 73.6 L360 74.0 L370 74.2 L380 74.3 L390 74.2 L400 73.8 L410 73.4 L420 72.8 L430 72.0 L440 71.1 L450 70.1 L460 69.0 L470 67.9 L480 66.7 L490 65.5 L500 64.3 L510 63.1 L520 61.9 L530 60.8 L540 59.7 L550 58.7 L560 57.9 L570 57.1 L580 56.4 L590 55.9 L600 55.4"/></svg><canvas data-role="wave"></canvas></div><figcaption class="visually-hidden">{{feature_1_visual}}</figcaption></figure>{{/if}}
         <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{feature_1_path}}">{{feature_1_link}}</a>
       </article>
       <article class="card">
@@ -56,6 +91,7 @@
         <span class="icon-badge badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" /></svg></span>
         <h3>{{feature_3_title}}</h3>
         <p>{{feature_3_text}}</p>
+        {{#if feature_visuals}}<figure class="card-visual" data-bars data-bands="24" data-label-pause="{{#if label_pause}}{{label_pause}}{{else}}Pause animation{{/if}}" data-label-play="{{#if label_play}}{{label_play}}{{else}}Play animation{{/if}}"><div class="lane-stage lane-stage--bars"><svg class="lane-still" viewBox="0 0 600 120" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect x="1.0" y="48.4" width="22.0" height="71.6"/><rect x="26.0" y="48.4" width="22.0" height="71.6"/><rect x="51.0" y="48.4" width="22.0" height="71.6"/><rect x="76.0" y="57.5" width="22.0" height="62.5"/><rect x="101.0" y="117.7" width="22.0" height="2.3"/><rect x="126.0" y="118.0" width="22.0" height="2.0"/><rect x="151.0" y="85.3" width="22.0" height="34.7"/><rect x="176.0" y="22.0" width="22.0" height="98.0"/><rect x="201.0" y="22.0" width="22.0" height="98.0"/><rect x="226.0" y="22.0" width="22.0" height="98.0"/><rect x="251.0" y="32.2" width="22.0" height="87.8"/><rect x="276.0" y="34.1" width="22.0" height="85.9"/><rect x="301.0" y="27.1" width="22.0" height="92.9"/><rect x="326.0" y="38.2" width="22.0" height="81.8"/><rect x="351.0" y="38.8" width="22.0" height="81.2"/><rect x="376.0" y="102.6" width="22.0" height="17.4"/><rect x="401.0" y="98.3" width="22.0" height="21.7"/><rect x="426.0" y="89.7" width="22.0" height="30.3"/><rect x="451.0" y="86.7" width="22.0" height="33.3"/><rect x="476.0" y="86.4" width="22.0" height="33.6"/><rect x="501.0" y="82.3" width="22.0" height="37.7"/><rect x="526.0" y="82.1" width="22.0" height="37.9"/><rect x="551.0" y="86.1" width="22.0" height="33.9"/><rect x="576.0" y="77.4" width="22.0" height="42.6"/></svg><canvas data-role="bars"></canvas></div><figcaption class="visually-hidden">{{feature_3_visual}}</figcaption></figure>{{/if}}
         <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{feature_3_path}}">{{feature_3_link}}</a>
       </article>
       <article class="card">
