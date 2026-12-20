@@ -52,7 +52,7 @@
   --fs-ui:      clamp(0.9375rem, 0.8958rem + 0.1852vw, 1.0625rem);  /* 15 -> 17 buttons, tabs */
   --fs-body:    clamp(1rem,      0.9583rem + 0.1852vw, 1.125rem);   /* 16 -> 18 */
   --fs-prose:   clamp(1.125rem,  1.0833rem + 0.1852vw, 1.25rem);    /* 18 -> 20 */
-  --fs-lead:    clamp(1.1875rem, 1.0833rem + 0.463vw,  1.5rem);     /* 19 -> 24 */
+  --fs-lead:    clamp(1.25rem,   1.0833rem + 0.463vw,  1.5rem);     /* 20 -> 24: a lead never drops below display size, so its 1.4 line height holds */
   --fs-h4:      clamp(1.125rem,  1.0625rem + 0.2778vw, 1.3125rem);  /* 18 -> 21 */
   --fs-h3:      clamp(1.25rem,   1.125rem + 0.5556vw, 1.625rem);    /* 20 -> 26 */
   --fs-h2-prose:clamp(1.5rem,    1.3333rem + 0.7407vw, 2rem);       /* 24 -> 32 */
@@ -118,13 +118,13 @@ h2, h3, h4, h5, h6 { font-family: var(--type-body); font-weight: 600; }
 }
 
 /* Parent-padded wraps: the section supplies --pad-x, the wrap caps width. */
-main.content > .wrap,
-main.content > .wrap.report-wrap:has(> .report-article),
+.content:is(main,div) > .wrap,
+.content:is(main,div) > .wrap.report-wrap:has(> .report-article),
 .ap-section .wrap,
 .feat .wrap,
-main.content > .wrap:has(.newsroom),
-main.content > .wrap:has(> .tag-landing-list),
-main.content > .wrap.report-wrap:has(> .tag-landing-list),
+.content:is(main,div) > .wrap:has(.newsroom),
+.content:is(main,div) > .wrap:has(> .tag-landing-list),
+.content:is(main,div) > .wrap.report-wrap:has(> .tag-landing-list),
 .newsroom,
 .feat-hero .wrap.feat-hero-grid,
 .read-as-inner,
@@ -166,7 +166,7 @@ details.about-identifiers,
 
 /* Keep the hub's audience control on the same full-width band and content
    frame as the homepage. Its terminal remains readable without scrolling. */
-main.content:has(> .iso20022-mcp-page) { padding-block-start: 0; }
+.content:is(main,div):has(> .iso20022-mcp-page) { padding-block-start: 0; }
 .iso20022-mcp-page > section[data-audience] { margin-block: 0; }
 .iso20022-mcp-page .read-as {
   max-inline-size: none;
@@ -314,7 +314,7 @@ main.content:has(> .iso20022-mcp-page) { padding-block-start: 0; }
 /* Editorial landing pages built on the generic shell (About) carry
    multi-column narrative grids: they take the content width, and only
    their running text is held to the reading measure. */
-main.content > .wrap:has(.narrative-section, .story-grid) { max-width: var(--max); }
+.content:is(main,div) > .wrap:has(.narrative-section, .story-grid) { max-width: var(--max); }
 .narrative-body { max-width: var(--measure); }
 
 /* Playlists: the stage holds full-bleed hero and genre bands, so the
@@ -322,11 +322,11 @@ main.content > .wrap:has(.narrative-section, .story-grid) { max-width: var(--max
    measure. Inside the measure, the bands' copy overflowed the wrap, and
    every line of text that crossed its edge sat on a different element
    stack, which axe cannot score. */
-main.content > .wrap:has(> .pl-stage) { max-width: calc(var(--max) + 2 * var(--pad-x)); padding-inline: 0; }
+.content:is(main,div) > .wrap:has(> .pl-stage) { max-width: calc(var(--max) + 2 * var(--pad-x)); padding-inline: 0; }
 
 /* Contact: form at the reading measure, "faster paths" aside beside it,
    both on the content grid so the form never squeezes below 40ch. */
-main.content > .wrap:has(> .contact-layout) { max-width: var(--max); }
+.content:is(main,div) > .wrap:has(> .contact-layout) { max-width: var(--max); }
 @media (min-width: 900px) {
   .contact-layout {
     grid-template-columns: minmax(0, var(--measure)) minmax(280px, 380px);
@@ -418,7 +418,7 @@ h2.setup-finale-headline {
 
 /* Headings inside long-form prose step down so the article keeps rhythm. */
 .report-article h2,
-main.content > .wrap > h2,
+.content:is(main,div) > .wrap > h2,
 .related-heading {
   font-size: var(--fs-h2-prose);
   line-height: 1.2;
@@ -434,7 +434,7 @@ main.content > .wrap > h2,
 .trust-page .tr-prev-body h3,
 .cs-card-title,
 h2.book-title,
-main.content > .wrap > h3,
+.content:is(main,div) > .wrap > h3,
 .cat-section-head h3.cat-headline,
 h3.setup-finale-headline,
 .area-card-headline {
@@ -478,8 +478,8 @@ h3.setup-finale-headline,
 /* Long-form reading text. */
 .report-article p,
 .report-article li,
-main.content > .wrap > p,
-main.content > .wrap > :is(ul, ol) > li,
+.content:is(main,div) > .wrap > p,
+.content:is(main,div) > .wrap > :is(ul, ol) > li,
 .narrative-body p {
   font-size: var(--fs-prose);
   line-height: var(--lh-prose);
@@ -1763,65 +1763,65 @@ html { container-type: inline-size; }
 }
 .pl-band-inner { max-width: var(--max); }
 .pl-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, 18.75rem), 1fr)); }
-main.content .tag-list {
+.content:is(main,div) .tag-list {
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr));
   padding: 0;
 }
-main.content > .wrap.report-wrap > section > h2 { font-size: var(--fs-h3); }
+.content:is(main,div) > .wrap.report-wrap > section > h2 { font-size: var(--fs-h3); }
 
 /* Every article section follows the same frame as the navigation. */
-main.content > .report-wrap > :is(.article-toc, .author-card, .article-sources, .article-sigstore, .cite-popover, .reuse, .post-pagination),
+.content:is(main,div) > .report-wrap > :is(.article-toc, .author-card, .article-sources, .article-sigstore, .cite-popover, .reuse, .post-pagination),
 .report-article > :is(.author-card, .article-sources, .article-sigstore, .cite-popover, .reuse, .post-pagination) {
   width: 100%;
   max-width: var(--max);
   margin-inline: 0;
 }
-main.content > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) > :is(p, h2, h3, h4, h5, h6, blockquote, ul, ol, hr, pre, figure, table),
-main.content > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) > .report-article > :is(p, h2, h3, h4, h5, h6, blockquote, ul, ol, hr, pre, figure, table) {
+.content:is(main,div) > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) > :is(p, h2, h3, h4, h5, h6, blockquote, ul, ol, hr, pre, figure, table),
+.content:is(main,div) > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) > .report-article > :is(p, h2, h3, h4, h5, h6, blockquote, ul, ol, hr, pre, figure, table) {
   width: 100%;
   max-width: var(--max);
   margin-inline: 0;
 }
-main.content > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) blockquote :is(p, ul, ol, li) {
+.content:is(main,div) > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) blockquote :is(p, ul, ol, li) {
   max-width: var(--max);
 }
-main.content .post-lead,
-main.content .post-lead :is(p, ul, ol, li) {
+.content:is(main,div) .post-lead,
+.content:is(main,div) .post-lead :is(p, ul, ol, li) {
   width: 100%;
   max-width: var(--max);
 }
 /* Long-form text stays aligned to the frame while retaining a readable measure. */
-main.content > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) > :is(p:not(:has(img, picture, video, iframe)), blockquote, ul, ol),
-main.content > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) > .report-article > :is(p:not(:has(img, picture, video, iframe)), blockquote, ul, ol),
-main.content .post-lead > :is(p, ul, ol) {
+.content:is(main,div) > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) > :is(p:not(:has(img, picture, video, iframe)), blockquote, ul, ol),
+.content:is(main,div) > .report-wrap:has(> :is(.article-toc, .report-article, .post-lead)) > .report-article > :is(p:not(:has(img, picture, video, iframe)), blockquote, ul, ol),
+.content:is(main,div) .post-lead > :is(p, ul, ol) {
   max-inline-size: var(--prose-measure);
   overflow-wrap: anywhere;
 }
-main.content .post-lead li { max-inline-size: 100%; }
+.content:is(main,div) .post-lead li { max-inline-size: 100%; }
 
 /* Article controls and panels share the same spacing rhythm as the frame. */
-main.content:has(.report-article) li { margin-block-end: var(--space-2); }
-main.content:has(.report-article) .heading-anchor { margin-inline-start: var(--space-2); }
-main.content:has(.report-article) :is(.share-rail, .action-rail) :is(a, button) {
+.content:is(main,div):has(.report-article) li { margin-block-end: var(--space-2); }
+.content:is(main,div):has(.report-article) .heading-anchor { margin-inline-start: var(--space-2); }
+.content:is(main,div):has(.report-article) :is(.share-rail, .action-rail) :is(a, button) {
   padding-inline: var(--space-5);
   gap: var(--space-2);
 }
-main.content:has(.report-article) .article-toc { padding: var(--space-4) var(--space-6); }
-main.content:has(.report-article) :is(.article-toc li, .post-lead li) { padding-block: var(--space-1); }
-main.content:has(.report-article) :is(.post-lead ul, .cluster-links-list) { margin-block-end: var(--space-5); }
-main.content:has(.report-article) :is(.author-card, .reuse) { padding: var(--space-6); gap: var(--space-5); }
-main.content:has(.report-article) .author-card-body { gap: var(--space-2); }
-main.content:has(.report-article) .post-reviewed { padding-inline: var(--space-4); }
-main.content:has(.report-article) .reuse { border-radius: var(--space-8); }
-main.content:has(.report-article) .reuse pre { padding: var(--space-5) var(--space-6); border-radius: var(--space-2); }
-main.content:has(.report-article) .reuse-meta { margin-block-end: var(--space-4); }
-main.content:has(.report-article) .reuse h2 { margin-block-end: var(--space-3); }
-main.content:has(.report-article) .copy-btn { padding-block: var(--space-3); gap: var(--space-2); }
-main.content:has(.report-article) .related-body { padding-block: var(--space-5); }
-main.content:has(.report-article) .related-body h3 { margin-block-end: var(--space-3); }
-main.content:has(.report-article) :is(.btn-primary, .btn-ghost) { padding: var(--space-3) var(--space-5); }
-main.content:has(.report-article) details > summary { padding: var(--space-4) var(--space-5); }
-main.content:has(.report-article) .byline-strap { margin-block-end: var(--space-4); }
+.content:is(main,div):has(.report-article) .article-toc { padding: var(--space-4) var(--space-6); }
+.content:is(main,div):has(.report-article) :is(.article-toc li, .post-lead li) { padding-block: var(--space-1); }
+.content:is(main,div):has(.report-article) :is(.post-lead ul, .cluster-links-list) { margin-block-end: var(--space-5); }
+.content:is(main,div):has(.report-article) :is(.author-card, .reuse) { padding: var(--space-6); gap: var(--space-5); }
+.content:is(main,div):has(.report-article) .author-card-body { gap: var(--space-2); }
+.content:is(main,div):has(.report-article) .post-reviewed { padding-inline: var(--space-4); }
+.content:is(main,div):has(.report-article) .reuse { border-radius: var(--space-8); }
+.content:is(main,div):has(.report-article) .reuse pre { padding: var(--space-5) var(--space-6); border-radius: var(--space-2); }
+.content:is(main,div):has(.report-article) .reuse-meta { margin-block-end: var(--space-4); }
+.content:is(main,div):has(.report-article) .reuse h2 { margin-block-end: var(--space-3); }
+.content:is(main,div):has(.report-article) .copy-btn { padding-block: var(--space-3); gap: var(--space-2); }
+.content:is(main,div):has(.report-article) .related-body { padding-block: var(--space-5); }
+.content:is(main,div):has(.report-article) .related-body h3 { margin-block-end: var(--space-3); }
+.content:is(main,div):has(.report-article) :is(.btn-primary, .btn-ghost) { padding: var(--space-3) var(--space-5); }
+.content:is(main,div):has(.report-article) details > summary { padding: var(--space-4) var(--space-5); }
+.content:is(main,div):has(.report-article) .byline-strap { margin-block-end: var(--space-4); }
 
 /* Homepage component spacing uses the same grid as the shared frame. */
 .profile-home-main .feat-hero .wrap.feat-hero-grid { gap: var(--space-8); }
@@ -1880,7 +1880,7 @@ main.content:has(.report-article) .byline-strap { margin-block-end: var(--space-
 .profile-home-story .ap-newsletter button { padding-inline: var(--space-5); }
 .insights-hub .ap-newsletter input { padding: var(--space-3) var(--space-4); }
 .insights-hub .ap-newsletter button { padding-inline: var(--space-5); }
-main.content > .report-wrap > :is(.share-rail--sticky, .action-rail--sticky) {
+.content:is(main,div) > .report-wrap > :is(.share-rail--sticky, .action-rail--sticky) {
   position: static;
   inset: auto;
   width: 100%;
@@ -1889,21 +1889,21 @@ main.content > .report-wrap > :is(.share-rail--sticky, .action-rail--sticky) {
   border: 0;
   background: transparent;
 }
-main.content > .report-wrap > :is(.share-rail--sticky, .action-rail--sticky) > ul {
+.content:is(main,div) > .report-wrap > :is(.share-rail--sticky, .action-rail--sticky) > ul {
   flex-direction: row;
   flex-wrap: wrap;
   justify-content: flex-start;
   margin: 0;
   padding: 0;
 }
-main.content > .report-wrap > .article-toc h2 { margin-block: 0 1rem; }
+.content:is(main,div) > .report-wrap > .article-toc h2 { margin-block: 0 1rem; }
 @media (width >= 48em) {
-  main.content > .report-wrap > .article-toc ol {
+  .content:is(main,div) > .report-wrap > .article-toc ol {
     max-width: var(--max);
     column-count: 2;
     column-gap: var(--pad-x);
   }
-  main.content > .report-wrap > .article-toc li { break-inside: avoid; }
+  .content:is(main,div) > .report-wrap > .article-toc li { break-inside: avoid; }
 }
 .ap-foot .wrap { max-width: var(--max); padding-inline: 0; }
 .crumbs, .article-banner { max-width: calc(var(--max) + 2 * var(--pad-x)); }
@@ -1935,8 +1935,8 @@ button { font-family: var(--type-body); font-size: var(--fs-body); font-weight: 
 .newsroom:has(> .topic-breadcrumb) .topic-pillar { padding-block: round(clamp(48px, 6vw, 80px), 4px); }
 
 /* Shared cards, controls and listing components use the same spacing tokens. */
-main .proof-rail .kpi-cell { gap: var(--space-2); }
-main .pill { padding: var(--space-3) var(--space-6); }
+main .proof-rail .kpi-cell:not(:where(.ap-page > :not(.content)) *) { gap: var(--space-2); }
+main .pill:not(:where(.ap-page > :not(.content)) *) { padding: var(--space-3) var(--space-6); }
 main .newsroom-card-body { gap: var(--space-2); padding-block: var(--space-6); }
 main .newsroom-card-body h3 { margin-block-end: var(--space-3); }
 main .newsroom-excerpt { margin-block-end: var(--space-5); }
@@ -2085,7 +2085,7 @@ main .changelog-entry { margin-block-end: var(--space-2); }
 main .changelog-month .changelog-list { margin-block-end: var(--space-5); }
 
 /* Common prose, code samples and cards. */
-main p { margin-block-end: var(--space-5); }
+main p:not(:where(.ap-page > :not(.content)) *) { margin-block-end: var(--space-5); }
 main pre.highlight { padding: var(--space-4); }
 main pre > code { margin: 0; padding: 0; }
 main .newsroom-card-body { padding-inline: var(--space-6); }
@@ -2138,8 +2138,8 @@ main .cs-stage-row > .cs-hub-metrics { margin-block: var(--space-5); }
 main .cs-hub-filter { padding-block: var(--space-7); }
 
 /* Remaining list and prose defaults. */
-main li { margin-block-end: var(--space-2); }
-main a { gap: var(--space-2); }
+main li:not(:where(.ap-page > :not(.content)) *) { margin-block-end: var(--space-2); }
+main a:not(:where(.ap-page > :not(.content)) *) { gap: var(--space-2); }
 main tr { margin-block-end: 0; }
 main .wrap > h3 { margin-block-end: var(--space-5); }
 main .wrap > ul, main .tag-list { margin-block-end: var(--space-5); }
@@ -2416,14 +2416,15 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
   table, figcaption, .deck, .narrative-body, .narrative-head, .contact-form-col,
   .brands, .proof-credibility, .story-head, .about-identifiers,
   .cat-section-head, .article-toc, .author-card, .article-sources,
-  .article-sigstore, .feat-card-body, .cite-popover, .reuse, .pull-quote) {
+  .article-sigstore, .feat-card-body, .cite-popover, .reuse, .pull-quote):not(:where(.ap-page > :not(.content)) *) {
   max-width: var(--max);
 }
 
 /* Site chrome (scripts/lib/_site_nav.py, written into every layout by
-   scripts/generators/sync_site_chrome.py). The announcement bar sits above
-   the sticky header and scrolls away; its text starts on the header's
-   content edge, as the footer's does. */
+   scripts/generators/sync_site_chrome.py). The announcement bar is
+   secondary: it follows <main> and opens the footer band, so the page's
+   h1 and lead come first; its text starts on the header's content edge,
+   as the footer's does. */
 .ap-announce {
   background: var(--bg-alt);
   border-bottom: 1px solid var(--border);
@@ -2492,3 +2493,17 @@ pre, code, kbd, samp, .artefact-code { font-family: var(--type-mono); }
 html[data-theme="dark"] .ap-feat-desc { color: #c8c8d0; }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .ap-feat-desc { color: #c8c8d0; } }
 .ap-nav .ap-search { min-width: 44px; }
+
+/* Readability floor. Every paragraph of body copy in <main> is at least
+   16px with a 1.5 line height (the gallery's content-first gate). The
+   small-text token resolves to 1rem inside a paragraph, so card excerpts,
+   notes and FAQ answers keep their own rules and still read at 16px; the
+   few notes set on the meta and UI sizes are raised by name. Eyebrows and
+   chips are not paragraphs of copy and keep their sizes. */
+#main p { --fs-small: 1rem; }
+#main :is(p.proof-note, p.newsroom-meta, p.read-as-summary, p.spk-stats-foot,
+  p.pl-hero-note, p.pl-desc, p.playlist-platforms-label) {
+  font-size: 1rem;
+}
+#main :is(p.book-actions, p.setup-finale-cta) { font-size: max(1rem, var(--fs-ui)); }
+

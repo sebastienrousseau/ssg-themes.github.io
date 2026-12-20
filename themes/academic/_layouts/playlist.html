@@ -73,7 +73,7 @@
       .pl-hero-copy{padding:clamp(22px,3vw,40px);border-radius:22px;background:var(--pl-night-2)}
       /* The design system lets this page's wrap span the page (the stage
          holds full-bleed bands); everything but the stage keeps the measure. */
-      main.content>.wrap:has(>.pl-stage)>:not(.pl-stage),
+      .content:is(main,div)>.wrap:has(>.pl-stage)>:not(.pl-stage),
       .pl-stage>:is(.pl-nav,.pl-faq,.pl-everywhere){
         inline-size:min(var(--measure), 100% - 2 * var(--gutter));margin-inline:auto}
       .pl-topper a.pl-jump{display:inline-flex;align-items:center;gap:11px;
@@ -261,6 +261,7 @@
         .playlist-platform:hover,.playlist-platform:focus-visible{transform:none}}
 {{/block}}
 {{#block "main"}}
+        <main id="main" class="ap-page">
         <section class="ap-hero pl-topper">
         <div class="pl-aurora" aria-hidden="true"><div class="pl-aurora-wrap"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
         <div class="pl-topper-panel">
@@ -270,12 +271,13 @@
         </div>
       </section>
 {{> partials/crumbs}}
-      <main id="main" class="content ap-section">
+      <div class="content ap-section">
         <div class="wrap">
           <div class="playlist-intro" data-reveal>{{!content}}</div>
           {{!playlist_collection}}
         </div>
-      </main>
+      </div>
+    </main>
 
 <!-- gen-layouts:footer-start -->
 {{/block}}

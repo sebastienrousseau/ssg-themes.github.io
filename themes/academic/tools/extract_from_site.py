@@ -313,6 +313,8 @@ def main(src: Path, dst: Path) -> None:
     for asset in ("main.js", "theme-init.js", "search.js", "search.css", "sw.js"):
         (layouts_dir / asset).write_bytes((src / asset).read_bytes())
     (layouts_dir / "skeletonic.min.css").write_bytes((src / "_skeletonic.min.css").read_bytes())
+    if (src / "hubs.css").is_file():  # shared hub styles, linked by articles and project
+        (layouts_dir / "hubs.css").write_bytes((src / "hubs.css").read_bytes())
     print(f"theme written to {dst}: {len(LAYOUTS)} layouts, shell {len(base):,} B, css {len(shell.css):,} B")
 
 

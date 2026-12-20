@@ -220,7 +220,7 @@
       .topic-lede{font-size:var(--fs-lead);line-height:var(--lh-lead);color:var(--ink-soft);max-width:var(--col-read);margin:8px auto 0}
       /* ---------- FT-tier editorial components. Pure additive classes:
          no global selector poisoning. Body type-scale tightening is
-         scoped to main.content so the homepage hero (which is NOT an
+         scoped to .content:is(main,div) so the homepage hero (which is NOT an
          article) keeps its current display sizing. h1 stays at hero
          scale on .ap-hero; WS2 wires the eyebrow/deck/byline-strap
          injectors that compose around it. ---------- */
@@ -388,7 +388,7 @@
          (where the card body is light cream, --paper switches to near-
          black, and a hardcoded rgba(255,255,255,…) border would vanish).
          Selectors are double-classed (`.tag-landing-card .card-share-rail`)
-         so they beat the page's `main.content a{color:var(--link-color)}`
+         so they beat the page's `.content:is(main,div) a{color:var(--link-color)}`
          (0,1,2) specificity, without this, the icons inherit the page
          link color (light grey in dark mode → invisible on cream cards).
          AAA-contrast: icon at full --paper on var(--ink-deep) clears 12:1
@@ -527,7 +527,7 @@
       /* Reset the article wrap padding so the page goes edge-to-edge.
          Critical: kill main's top padding/margin so the dark hero sits
          flush against the site header (no peeking black strip above). */
-      main.content:has(.case-study-wrap){padding:0;margin:0;background:var(--cs-paper,#fff)}
+      .content:is(main,div):has(.case-study-wrap){padding:0;margin:0;background:var(--cs-paper,#fff)}
       .case-study-wrap > section:first-child,.case-study-wrap .cs-hero{margin-block-start:0}
       /* STAGE — every section is one of these. FT pattern: generous
          vertical rhythm, contained 1100px row, calmer padding than the default. */
@@ -830,60 +830,60 @@
       @media (prefers-contrast:more){
         .case-study-wrap{--cs-ink-mute:#1f1f28;--cs-ink-soft:#0b0c12}
       }
-      /* Beat the site-wide `main.content a{color:var(--link-color)}` rule
+      /* Beat the site-wide `.content:is(main,div) a{color:var(--link-color)}` rule
          (specificity 0,1,1) which would otherwise paint every link inside
          the wrap with the global theme accent: breaking the local AAA
-         contrast we just set. We're already inside the main.content element
+         contrast we just set. We're already inside the .content:is(main,div) element
          so the high-specificity prefix wins everywhere.
 
          Pa11y AAA caught this as a 2.47:1 contrast failure on .cs-cta-btn.
          These overrides land the right colour for every link state, then
          the inherit baseline keeps body links matching their container. */
-      main.content .case-study-wrap a{color:inherit}
-      main.content .case-study-wrap .cs-cta-btn{color:var(--cs-paper)}
-      main.content .case-study-wrap .cs-cta-btn:hover{color:var(--cs-ink)}
-      main.content .case-study-wrap .cs-breadcrumb a{color:var(--cs-ink-mute)}
-      main.content .case-study-wrap .cs-breadcrumb a:hover{color:var(--cs-accent)}
-      main.content .case-study-wrap .cs-links-grid a{color:var(--cs-ink)}
-      main.content .case-study-wrap .cs-links-grid a:hover{color:var(--cs-accent)}
+      .content:is(main,div) .case-study-wrap a{color:inherit}
+      .content:is(main,div) .case-study-wrap .cs-cta-btn{color:var(--cs-paper)}
+      .content:is(main,div) .case-study-wrap .cs-cta-btn:hover{color:var(--cs-ink)}
+      .content:is(main,div) .case-study-wrap .cs-breadcrumb a{color:var(--cs-ink-mute)}
+      .content:is(main,div) .case-study-wrap .cs-breadcrumb a:hover{color:var(--cs-accent)}
+      .content:is(main,div) .case-study-wrap .cs-links-grid a{color:var(--cs-ink)}
+      .content:is(main,div) .case-study-wrap .cs-links-grid a:hover{color:var(--cs-accent)}
       /* Dark editorial cards: fixed navy panel that does NOT flip in
          dark mode. Without these high-specificity rules the cards
          inherit cs-ink/cs-paper which swap, leaving the excerpts
          rendering near-invisible. */
-      main.content .case-study-wrap .cs-grid > article{background:var(--cs-dark);color:var(--cs-dark-fg)}
-      main.content .case-study-wrap .cs-grid .cs-card-body{background:var(--cs-dark)}
-      main.content .case-study-wrap .cs-grid .cs-card-kicker{color:var(--cs-dark-fg-mute)}
-      main.content .case-study-wrap .cs-grid .cs-card-title,
-      main.content .case-study-wrap .cs-grid .cs-card-body h2{color:var(--cs-dark-fg)}
-      main.content .case-study-wrap .cs-grid .cs-card-title a,
-      main.content .case-study-wrap .cs-grid .cs-card-body h2 a{color:var(--cs-dark-fg)}
-      main.content .case-study-wrap .cs-grid .cs-card-excerpt{color:var(--cs-dark-fg-soft)}
-      main.content .case-study-wrap .cs-more-card-title a{color:var(--cs-ink)}
+      .content:is(main,div) .case-study-wrap .cs-grid > article{background:var(--cs-dark);color:var(--cs-dark-fg)}
+      .content:is(main,div) .case-study-wrap .cs-grid .cs-card-body{background:var(--cs-dark)}
+      .content:is(main,div) .case-study-wrap .cs-grid .cs-card-kicker{color:var(--cs-dark-fg-mute)}
+      .content:is(main,div) .case-study-wrap .cs-grid .cs-card-title,
+      .content:is(main,div) .case-study-wrap .cs-grid .cs-card-body h2{color:var(--cs-dark-fg)}
+      .content:is(main,div) .case-study-wrap .cs-grid .cs-card-title a,
+      .content:is(main,div) .case-study-wrap .cs-grid .cs-card-body h2 a{color:var(--cs-dark-fg)}
+      .content:is(main,div) .case-study-wrap .cs-grid .cs-card-excerpt{color:var(--cs-dark-fg-soft)}
+      .content:is(main,div) .case-study-wrap .cs-more-card-title a{color:var(--cs-ink)}
       /* Hero: over the dark photo overlay, every text + link is paper.
          Use .cs-hero a.cs-hero-cta (specificity 0,0,4,2) so it beats
          the .cs-hero a (0,0,3,2) rule for the CTA's inverted palette. */
-      main.content .case-study-wrap .cs-hero h1{color:#fff}
-      main.content .case-study-wrap .cs-hero a{color:#fff}
-      main.content .case-study-wrap .cs-hero .cs-hero-cta,
-      main.content .case-study-wrap .cs-hero a.cs-hero-cta{color:#000;background:#fff;border-color:#fff}
-      main.content .case-study-wrap .cs-hero .cs-hero-cta:hover,
-      main.content .case-study-wrap .cs-hero a.cs-hero-cta:hover{color:#fff;background:transparent;border-color:#fff}
+      .content:is(main,div) .case-study-wrap .cs-hero h1{color:#fff}
+      .content:is(main,div) .case-study-wrap .cs-hero a{color:#fff}
+      .content:is(main,div) .case-study-wrap .cs-hero .cs-hero-cta,
+      .content:is(main,div) .case-study-wrap .cs-hero a.cs-hero-cta{color:#000;background:#fff;border-color:#fff}
+      .content:is(main,div) .case-study-wrap .cs-hero .cs-hero-cta:hover,
+      .content:is(main,div) .case-study-wrap .cs-hero a.cs-hero-cta:hover{color:#fff;background:transparent;border-color:#fff}
       /* Article body type-scale: tighten in-body H2/H3/P/UL/OL only.
          h1 stays in .ap-hero at its current scale. */
-      main.content :is(h2){line-height:1.2;letter-spacing:-.01em;margin:calc(var(--leading-article) * 2em) 0 .5em;max-width:var(--measure-article)}
-      main.content :is(h3){line-height:1.3;margin:1.5em 0 .5em;max-width:var(--measure-article)}
-      main.content :is(p,li){line-height:var(--leading-article)}
+      .content:is(main,div) :is(h2){line-height:1.2;letter-spacing:-.01em;margin:calc(var(--leading-article) * 2em) 0 .5em;max-width:var(--measure-article)}
+      .content:is(main,div) :is(h3){line-height:1.3;margin:1.5em 0 .5em;max-width:var(--measure-article)}
+      .content:is(main,div) :is(p,li){line-height:var(--leading-article)}
       .report-article h2{font-size:var(--fs-h2-prose);line-height:1.2}
       .report-article h3{font-size:var(--fs-h4);line-height:var(--lh-card)}
       .report-article p,.report-article li{font-size:var(--fs-prose);line-height:var(--lh-prose)}
-      main.content p,main.content ul,main.content ol{max-width:var(--measure-article)}
+      .content:is(main,div) p,.content:is(main,div) ul,.content:is(main,div) ol{max-width:var(--measure-article)}
       @media (prefers-reduced-motion: reduce){.reading-progress{transition:none}}
       a{color:var(--accent);text-decoration:none;transition:opacity .2s ease}
       a:hover{text-decoration-thickness:2px}
       /* WCAG AAA 1.4.1: in-body prose links must be distinguishable without
          colour alone. Underline bare <a> inside main content; buttons/cards
          opt out via their own class-bearing selectors. */
-      main.content :is(p,li,blockquote,dd,dt,td,th) a:not([class]){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+      .content:is(main,div) :is(p,li,blockquote,dd,dt,td,th) a:not([class]){text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
 
       h1,h2,h3,h4,h5,h6{font-family:var(--type-display);font-weight:600;letter-spacing:-.015em;margin:0;color:inherit;text-wrap:balance}
       p,li{text-wrap:pretty}
@@ -897,7 +897,7 @@
         @page{size:A4;margin:18mm 16mm;@bottom-left{content:"";font-family:var(--type-body);font-size:9pt;color:#555}@bottom-right{content:counter(page) " / " counter(pages);font-family:var(--type-body);font-size:9pt;color:#555}}
         nav,header.ap-nav,.ap-nav,footer,.ap-search,.skip,.ap-progress,.reading-progress,.gh-stats-row,.setup-finale,.share-block,.share-rail,.share-rail--sticky,.share-rail--card,.action-rail,.action-rail--sticky,.related-section,.speculation-rules,.crumbs,.topic-breadcrumb,.glass-premium,.btn-sweep::after,.theme-toggle{display:none!important}
         html,body{background:#fff!important;color:#000!important;font-family:var(--type-body)!important;font-size:11pt;line-height:1.45}
-        main,main.content{max-width:none!important;padding:0!important;display:block!important}
+        main,.content:is(main,div){max-width:none!important;padding:0!important;display:block!important}
         .ap-hero,section.ap-hero{padding:0!important;background:transparent!important}
         .eyebrow{color:#000!important;font-family:var(--type-body)!important;font-size:9pt;letter-spacing:.12em;text-transform:uppercase;margin:0 0 6pt}
         .deck{color:#222!important;font-family:var(--type-body)!important;font-size:12pt;max-width:none}
@@ -921,21 +921,21 @@
         .reuse,.cite-popover{display:none!important}
         details[open] summary,details summary{display:none!important}
         details[open]>*:not(summary){display:block!important}
-        /* Reset the screen `main.content pre / code` background pill +
+        /* Reset the screen `.content:is(main,div) pre / code` background pill +
            border-radius so the print-mode <pre> doesn't render as a
            double-nested rounded blob. Specificity-matching the screen
-           rule (main.content pre) is the only reliable way; the bare
+           rule (.content:is(main,div) pre) is the only reliable way; the bare
            `pre { … }` rule below loses the cascade. Inline <code> in
            print uses no background or border: keeping the existing
            pill makes inline tokens look like clickable pills on
            paper, which is wrong. */
-        main.content pre,main.content pre>code,main.content code{
+        .content:is(main,div) pre,.content:is(main,div) pre>code,.content:is(main,div) code{
           background:transparent!important;
           border-radius:0!important;
           color:#000!important;
         }
-        main.content code{padding:0 2pt!important;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace!important;font-size:9pt!important}
-        main.content pre{
+        .content:is(main,div) code{padding:0 2pt!important;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace!important;font-size:9pt!important}
+        .content:is(main,div) pre{
           padding:6pt 0 6pt 10pt!important;
           border:0!important;
           border-inline-start:2pt solid #000!important;
@@ -952,13 +952,13 @@
            styling from any nested pre, and force the per-token
            rainbow `<span style="color:#…">`s to use the inherited
            black colour (illegible otherwise on a black-rule layout). */
-        main.content pre pre{
+        .content:is(main,div) pre pre{
           border:0!important;
           padding:0!important;
           margin:0!important;
           background:transparent!important;
         }
-        main.content pre span,main.content code span{
+        .content:is(main,div) pre span,.content:is(main,div) code span{
           color:#000!important;
           background:transparent!important;
         }
@@ -1198,7 +1198,7 @@
          Elements marked data-reveal start at 0 opacity + 12px translate
          and fade in when the IntersectionObserver in main.js adds
          .is-revealed. Reduced-motion users skip the animation. ---------- */
-      [data-reveal]{opacity:0;filter:blur(4px);transform:translateY(14px);transition:opacity .65s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),filter .65s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),transform .65s var(--ease-editorial,cubic-bezier(.2,.65,.3,1));will-change:opacity,filter,transform}
+      @media (scripting:enabled){[data-reveal]{opacity:0;filter:blur(4px);transform:translateY(14px);transition:opacity .65s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),filter .65s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),transform .65s var(--ease-editorial,cubic-bezier(.2,.65,.3,1));will-change:opacity,filter,transform}}
       [data-reveal].is-revealed{opacity:1;filter:none;transform:none;will-change:auto}
       @media (prefers-reduced-motion:reduce){[data-reveal]{opacity:1;filter:none;transform:none;transition:none}}
 
@@ -1417,31 +1417,31 @@
       .ap-cta-block .cta{display:inline-flex;gap:18px;flex-wrap:wrap;justify-content:center}
 
       /* ---------- Article / Markdown content readability ---------- */
-      main.content > .wrap{max-width:var(--col-read)}
-      main.content :is(p,li,blockquote,dd,dt){max-width:65ch}
+      .content:is(main,div) > .wrap{max-width:var(--col-read)}
+      .content:is(main,div) :is(p,li,blockquote,dd,dt){max-width:65ch}
       @media (prefers-reduced-motion:reduce){.newsroom-card:hover,.proj-card:hover,.feat-card:hover,.related-card:hover{transform:none!important}.newsroom-card:hover .newsroom-card-media img,.proj-card:hover .proj-card-media img,.feat-card:hover img{transform:none!important}.reveal{opacity:1!important;transform:none!important}}
-      main.content h2{margin-top:48px}
-      main.content h3{margin-top:36px}
-      main.content p{line-height:1.6;margin:0 0 1em;color:var(--ink-soft)}
-      main.content a{color:var(--link-color)}
-      main.content :is(p,figure) > img{border-radius:14px;margin:32px auto}
+      .content:is(main,div) h2{margin-top:48px}
+      .content:is(main,div) h3{margin-top:36px}
+      .content:is(main,div) p{line-height:1.6;margin:0 0 1em;color:var(--ink-soft)}
+      .content:is(main,div) a{color:var(--link-color)}
+      .content:is(main,div) :is(p,figure) > img{border-radius:14px;margin:32px auto}
       pre.mermaid{max-width:var(--max-wide);margin:32px auto;padding:24px;background:var(--card, #fafafc);border:1px solid var(--cl-grey-200, #e3e6ed);border-radius:14px;font-family:var(--type-mono);font-size:13px;line-height:1.5;overflow-x:auto;text-align:center}
       pre.mermaid svg{max-width:100%;height:auto;margin:0 auto;display:block}
-      main.content figure{margin:32px 0}
-      main.content blockquote{border-inline-start:4px solid var(--accent);margin:32px 0;padding-block:8px;padding-inline-start:20px;color:var(--ink-mute);font-style:italic}
-      main.content pre{background:var(--bg-alt);border-radius:12px;padding:18px 22px;overflow:auto;font-size:14px;line-height:1.5;margin:24px 0}
+      .content:is(main,div) figure{margin:32px 0}
+      .content:is(main,div) blockquote{border-inline-start:4px solid var(--accent);margin:32px 0;padding-block:8px;padding-inline-start:20px;color:var(--ink-mute);font-style:italic}
+      .content:is(main,div) pre{background:var(--bg-alt);border-radius:12px;padding:18px 22px;overflow:auto;font-size:14px;line-height:1.5;margin:24px 0}
       /* Code wraps instead of scrolling sideways: a scrolling block is a region a
          keyboard user cannot reach without a tab stop (axe scrollable-region-
          focusable), and wrapping also keeps 320 px reflow. Copying still yields
          the original lines. */
-      main.content pre,main.content pre>code{white-space:pre-wrap;overflow-wrap:anywhere}
-      main.content code{background:var(--bg-alt);padding:1px 6px;border-radius:6px;font-size:.92em}
-      main.content pre code{background:transparent;padding:0}
-      main.content ul,main.content ol{padding-inline-start:20px;margin:0 0 1em}
-      main.content li{margin-bottom:6px;line-height:1.5;color:var(--ink-soft)}
-      main.content > .wrap > h2{font-size:var(--fs-h2-prose);line-height:1.2}
-      main.content > .wrap > h3{font-size:var(--fs-h3)}
-      main.content > .wrap > p,main.content > .wrap > :is(ul, ol) > li{font-size:var(--fs-prose);line-height:var(--lh-prose)}
+      .content:is(main,div) pre,.content:is(main,div) pre>code{white-space:pre-wrap;overflow-wrap:anywhere}
+      .content:is(main,div) code{background:var(--bg-alt);padding:1px 6px;border-radius:6px;font-size:.92em}
+      .content:is(main,div) pre code{background:transparent;padding:0}
+      .content:is(main,div) ul,.content:is(main,div) ol{padding-inline-start:20px;margin:0 0 1em}
+      .content:is(main,div) li{margin-bottom:6px;line-height:1.5;color:var(--ink-soft)}
+      .content:is(main,div) > .wrap > h2{font-size:var(--fs-h2-prose);line-height:1.2}
+      .content:is(main,div) > .wrap > h3{font-size:var(--fs-h3)}
+      .content:is(main,div) > .wrap > p,.content:is(main,div) > .wrap > :is(ul, ol) > li{font-size:var(--fs-prose);line-height:var(--lh-prose)}
 
       /* ---------- Footer ---------- */
       .ap-foot{background:var(--bg-alt);color:var(--ink-mute);padding:32px var(--pad-x) 24px;font-size:12px;line-height:1.4}
@@ -1747,8 +1747,8 @@
       .story-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62),rgba(0,0,0,.66) 45%,rgba(0,0,0,.7));z-index:-1}
       @media (max-width:1023px){.story-hero{display:block;min-height:0}.story-hero-img{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:16/10;z-index:0}}
       .story-hero-inner{max-width:var(--col-mid);padding:clamp(2rem,6vw,4rem) 1.25rem;text-align:center;color:#fff}
-      .story-hero-inner h1{color:#fff;max-width:none;font-size:var(--fs-display);line-height:var(--lh-display);letter-spacing:-0.022em;margin:0 0 .26em;text-shadow:0 1px 30px rgba(0,0,0,.35);animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) both}
-      .story-hero-sub{color:var(--story-sub-ink);max-width:46ch;margin:0 auto;font-size:var(--fs-lead);line-height:1.4;text-shadow:0 1px 18px rgba(0,0,0,.4);animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) .1s both}
+      .story-hero-inner h1{color:#fff;max-width:none;font-size:var(--fs-display);line-height:var(--lh-display);letter-spacing:-0.022em;margin:0 0 .26em;text-shadow:0 1px 30px rgba(0,0,0,.35)}@media (scripting:enabled){.story-hero-inner h1{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) both}}
+      .story-hero-sub{color:var(--story-sub-ink);max-width:46ch;margin:0 auto;font-size:var(--fs-lead);line-height:1.4;text-shadow:0 1px 18px rgba(0,0,0,.4)}@media (scripting:enabled){.story-hero-sub{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) .1s both}}
       @keyframes story-zoom{from{opacity:.55}to{opacity:1}}
       /* home "what I build": JPM-style artefact-left + cards-right offer block */
       .offer-grid{display:grid;grid-template-columns:minmax(320px,42%) 1fr;align-items:stretch;max-width:var(--max-wide);margin-inline:auto;gap:clamp(24px,3vw,48px);text-align:start}
@@ -1790,9 +1790,9 @@
       .story-why-list li::before{content:"";position:absolute;inset-inline-start:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--accent)}
       /* smooth load-in for hero title, subtitle, and story banner (banner-led) */
       @keyframes ap-fade-up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-      .ap-hero h1{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) both}
-      .ap-hero .sub{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) .08s both}
-      .ap-hero .ap-hero-cta{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) .16s both}
+      @media (scripting:enabled){.ap-hero h1{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) both}}
+      @media (scripting:enabled){.ap-hero .sub{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) .08s both}}
+      @media (scripting:enabled){.ap-hero .ap-hero-cta{animation:ap-fade-up .7s cubic-bezier(.2,.6,.2,1) .16s both}}
       @media (prefers-reduced-motion:reduce){.ap-hero h1,.ap-hero .sub,.ap-hero .ap-hero-cta,.story-hero-img,.story-hero-inner h1,.story-hero-sub{animation:none}}
       /* projects: rotating hero title, leads the hero, pure CSS, CSP-safe (polish #2) */
       .setup-hero-eyebrow.rotating-title{display:flex;flex-direction:column;align-items:center;gap:2px;max-width:none !important;width:100%;margin:0 0 22px;font-size:var(--fs-h3);font-weight:600;letter-spacing:-.01em;color:var(--ink);text-transform:none}
@@ -1892,13 +1892,13 @@
       .newsroom-card-body .pill{font-size:var(--fs-ui);padding:10px 18px}
 
       /* Newsroom pages need the wide container, not the 760px reading column */
-      main.content > .wrap:has(.newsroom),main.content > .wrap:has(.tag-landing-list),
-      main.content > .wrap:has(> .narrative-section),main.content > .wrap:has(.pl-stage),
-      main.content > .wrap.contact-wrap{max-width:var(--max-wide)}
+      .content:is(main,div) > .wrap:has(.newsroom),.content:is(main,div) > .wrap:has(.tag-landing-list),
+      .content:is(main,div) > .wrap:has(> .narrative-section),.content:is(main,div) > .wrap:has(.pl-stage),
+      .content:is(main,div) > .wrap.contact-wrap{max-width:var(--max-wide)}
       /* Inside the padded main these already sit in the column: drop
          their own gutter so their content meets the nav edge. */
-      main.content :is(.proof-rail,.story-cta,.about-brand-rail,.narrative-section,.topic-breadcrumb,details.about-identifiers){padding-inline:0}
-      main.content > .wrap > .newsroom:first-child{margin-top:-16px}
+      .content:is(main,div) :is(.proof-rail,.story-cta,.about-brand-rail,.narrative-section,.topic-breadcrumb,details.about-identifiers){padding-inline:0}
+      .content:is(main,div) > .wrap > .newsroom:first-child{margin-top:-16px}
 
       /* ---------- Card-style feature sections (home page) ---------- */
       .feat{padding:clamp(64px,7vw,96px) var(--pad-x);text-align:center;position:relative;overflow:hidden;isolation:isolate}
@@ -2122,11 +2122,11 @@
          emitted by post_enrich.py as a Markdown blockquote. Visual hierarchy:
          block stands out at the top of every post for scanning and AI Overview
          citation. */
-      main.content blockquote{background:var(--bg-alt);border-inline-start:4px solid var(--accent);border-start-end-radius:12px;border-end-end-radius:12px;padding:20px 24px;margin:24px 0 32px;color:var(--ink)}
-      main.content blockquote p{margin:0 0 10px}
-      main.content blockquote ul{margin:8px 0 0;padding-inline-start:20px}
-      main.content blockquote li{margin:6px 0;color:var(--ink-soft)}
-      main.content blockquote li strong{color:var(--ink)}
+      .content:is(main,div) blockquote{background:var(--bg-alt);border-inline-start:4px solid var(--accent);border-start-end-radius:12px;border-end-end-radius:12px;padding:20px 24px;margin:24px 0 32px;color:var(--ink)}
+      .content:is(main,div) blockquote p{margin:0 0 10px}
+      .content:is(main,div) blockquote ul{margin:8px 0 0;padding-inline-start:20px}
+      .content:is(main,div) blockquote li{margin:6px 0;color:var(--ink-soft)}
+      .content:is(main,div) blockquote li strong{color:var(--ink)}
 
       .brands{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));align-items:center;justify-items:center;gap:16px;margin:36px auto 20px;padding:0;max-width:var(--col-mid);border:0}
       @media (max-width:900px){.brands{grid-template-columns:repeat(3,minmax(0,1fr))}}
@@ -2166,7 +2166,7 @@
       .cluster-links-list a:hover{color:var(--link-color-hover)}
 
 /* Keep display headings balanced as their container narrows. */
-main h1, .feat-hero h1 {
+main h1:not(:where(.ap-page > :not(.content)) *), .feat-hero h1 {
   text-wrap: balance;
   font-optical-sizing: auto;
 }

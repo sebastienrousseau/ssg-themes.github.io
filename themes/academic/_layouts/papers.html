@@ -3,13 +3,15 @@
       .crumbs a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
 {{/if}}{{/block}}
 {{#block "main"}}
-{{> partials/crumbs}}        <section class="ap-hero">
+{{> partials/crumbs}}        <main id="main" class="ap-page">
+        <section class="ap-hero">
       <h1>{{name}}</h1>
       <p class="sub">{{subtitle}}</p>
     </section>
 
-    <main id="main" class="content ap-section">
+    <div class="content ap-section">
       <div class="wrap">{{!content}}</div>
+    </div>
     </main>
 
 <!-- gen-layouts:footer-start -->

@@ -2,7 +2,7 @@
 
 This theme is the site tier of a personal profile site. A live site adopts it by copying files and setting front-matter keys. It does not fork the layouts. Every person-specific value comes from page front matter. Every `{{#if}}` block has a fallback, so a key the site leaves unset renders the built-in English text, or renders nothing.
 
-The steps below assume the site builds with ssg 0.0.67 or later (`{{#extends}}`, `{{#block}}` and `{{> partial}}`). An older build can use the flattened form; see [Flat layouts](#flat-layouts).
+The steps below assume the site builds with ssg 0.0.67 or later (`{{#extends}}`, `{{#block}}` and `{{> partial}}`). An older build can use the flattened form; see [Flat layouts](#6-flat-layouts).
 
 ## 1. Copy list
 
@@ -12,7 +12,7 @@ Copy these paths over the site's own. Keep them byte-identical to the theme.
 | --- | --- | --- |
 | `_layouts/*.html` | `_layouts/` | Shell (`base`, `header`, `footer`) and the twelve layouts |
 | `_layouts/partials/` | `_layouts/partials/` | `crumbs.html`, `lang-switch.html`, plus the `styles.html` and `ds.html` symlinks (copy them as symlinks, `cp -P`) |
-| `_layouts/styles.css`, `design-system.css`, `skeletonic.min.css` | `_layouts/` | Stylesheets. The generator moves them under `/_csp/` with Subresource Integrity |
+| `_layouts/styles.css`, `design-system.css`, `skeletonic.min.css`, `hubs.css` | `_layouts/` | Stylesheets. `styles.css` and `design-system.css` are inlined through the `partials/` symlinks and extracted to `/_csp/`; `skeletonic.min.css` and `hubs.css` are linked files. The generator fingerprints every one and adds Subresource Integrity. `hubs.css` holds the speaking, product-hub and trust rules, shared by the `articles` and `project` layouts so the browser caches one copy |
 | `_layouts/main.js`, `theme-init.js`, `search.js`, `search.css`, `sw.js` | `_layouts/` | Runtime |
 | `assets/_root/` | site root assets | `/_csp/web-vitals.js`, and `/api/clock/clock-{light,dark}.svg` for a static hero clock (skip these if the site serves a live `/api/clock`) |
 | `assets/marks/` | optional | Only when `icon_base` is empty. A site with its own icons on cloudcdn.pro sets `icon_base` and skips this |
@@ -26,7 +26,7 @@ Do not copy `content/`, `ssg.toml`, `theme.toml` or `theme.json`: these hold the
 - **Site-wide keys on every page.** The engine reads only a page's own front matter, so these must be on every page. A one-off script or the site's existing front-matter backfill can add them. See [Key map](#3-key-map).
 - **Images on cloudcdn.pro.** Portrait, banners, cards and social buttons. The CSP allows `https://cloudcdn.pro` in `img-src`, `connect-src` and `media-src`.
 - **Generated bodies.** The articles grid, product hubs and playlist board are page HTML that the site's generators already write. The layouts give these bodies the same classes the sample uses (`newsroom-card`, `proj-card`, `pl-*`).
-- **Post-build furniture**, if the site keeps it: crumbs, article meta, rails, table of contents and pagination. See [Post-build compatibility](#4-post-build-compatibility).
+- **Post-build furniture**, if the site keeps it: crumbs, article meta, rails, table of contents and pagination. See [Post-build compatibility](#5-post-build-compatibility).
 
 ## 3. Key map
 
@@ -37,7 +37,7 @@ The left column shows what the live site uses today. A blank cell means the valu
 | Live site | Theme key | Notes |
 | --- | --- | --- |
 | `seo_title` | `seo_title` | `<title>`. Unset falls back to `title` |
-| `name`, `subtitle`, `image` | same | Home sidebar card. `profile_name` overrides the sidebar heading when `name` is the brand (the sample sets `name: Academic`) |
+| `name`, `subtitle`, `image` | same | Home sidebar card. `profile_name` overrides the sidebar heading when `name` is the brand (the sample sets `name: Academic`). On every other layout `subtitle` is the opening paragraph under the h1: write it answer first, so the h1 and it stay within 50 words |
 | `author_location` | same | Home sidebar location line |
 | `portrait_small`, `portrait_large` | same | Sidebar portrait `srcset` (320w and 640w) and its preload. Unset means no `srcset` and no preload |
 | `cdn` + `short_name` (favicon) | `icon_base` | Set `icon_base` to `{{cdn}}/{{short_name}}`. Empty uses the theme mark |
@@ -45,7 +45,7 @@ The left column shows what the live site uses today. A blank cell means the valu
 | hard-coded site name | `brand_name` | Header wordmark, footer, schema |
 | hard-coded `https://…/` | `brand_url`, `brand_domain` | JSON-LD `@id` base, carbon check domain |
 | hard-coded product links | `product_slug`, `product_name`, `product_short_name`, `product_tagline` | Header "Open source" menu, footer column |
-| announcement line (from `sync_site_chrome.py`) | `announce_text`, `announce_url`, `announce_badge` | Unset hides the bar |
+| announcement line (from `sync_site_chrome.py`) | `announce_text`, `announce_url`, `announce_badge` | Unset hides the bar. The bar renders after `<main>`, at the top of the footer band, not above the header |
 | primary menu (from `sync_site_chrome.py`) | `nav_menu` (raw HTML) | Unset renders the built-in English menu |
 | footer columns (from `sync_site_chrome.py`) | `footer_cols` (raw HTML) | Unset renders the built-in English columns |
 | social row (from `sync_site_chrome.py`) | `social_1_url` to `social_4_url`, with `_label`, `_alt`, `_icon` | Official button assets on the CDN |
@@ -101,7 +101,25 @@ The body sections are page HTML. The sample home shows every class: `read-as`, `
 - **Read-as lens.** It runs on any page with a `.read-as` control and `section[data-audience]` blocks inside `.home-content` or `.product-hub-page`. The audiences are the buttons' `data-read` values, so a page names its own. Per-audience copy comes from attributes on `.read-as`: `data-summary-<aud>` (summary line), `data-sub-<aud>` (hero line and meta description) and `data-title-<aud>` (document title, after the brand). `details.mcp-lens-details` can list the lenses that fold it in `data-closed-for`. The reference site hard-coded boards, engineers and regulators with their copy. To keep that behaviour, move the copy into these attributes and add `data-closed-for="boards regulators"` to its lens details.
 - **Current section.** If the header has no `aria-current` link, the script marks the page's own menu link `aria-current="page"` and its top-level section `aria-current="true"`. It matches the page path and the breadcrumb trail. A build that already marks the menu, as the reference site's post-build does, is left alone.
 
-## 4. Post-build compatibility
+## 4. Page structure
+
+Every layout renders one `<main id="main">` that holds the page's h1 and its opening paragraph first, then the body:
+
+```html
+<main id="main" class="ap-page">
+  <section class="ap-hero"><h1>…</h1><p class="sub">subtitle</p></section>
+  <div class="content ap-section"><div class="wrap">…page body…</div></div>
+</main>
+```
+
+The home page keeps its own `main.prose`. The rules that used to read `main.content` now read `.content:is(main,div)`, with the same specificity, so they style the body wrapper the same way. Rules for `main p`, `main a`, `main li` and the column-width cap skip the hero (`:not(:where(.ap-page > :not(.content)) *)`), so the hero looks as it did outside `<main>`.
+
+- A post-build script that looks for `<main id="main" class="content` must look for `<div class="content ap-section">` (or `main > .content`) instead. `main.js` finds both.
+- Crumbs stay before `<main>`, except on `story` and `playlist`, where they sit between the hero and the body.
+- The hero fade-in and the `[data-reveal]` scroll reveal run only under `@media (scripting: enabled)`. With JavaScript off, the h1, its paragraph and every revealed block show at once.
+- Paragraphs of body copy in `<main>` are at least 16px with a 1.5 line height: `--fs-small` resolves to `1rem` inside a paragraph, and the lead size never drops below 20px.
+
+## 5. Post-build compatibility
 
 Every piece of article furniture sits behind an `{{#if}}`. A site whose post-build step still injects crumbs, meta, rails and pagination leaves those keys unset and gets the same page it gets today, with nothing duplicated. To move a piece into the layout, set its key and remove that step from the post-build script, one piece at a time.
 
@@ -110,7 +128,7 @@ Every piece of article furniture sits behind an `{{#if}}`. A site whose post-bui
 1. **Recommended.** Have the script write those keys into front matter instead of rewriting layouts, and point its `--check` test at the keys.
 2. Leave the keys unset and edit the built-in menu in `header.html`. This forks the theme, which this guide avoids.
 
-## 5. Flat layouts
+## 6. Flat layouts
 
 ```bash
 python3 themes/academic/tools/flatten.py themes/academic/_layouts /tmp/flat
@@ -118,7 +136,7 @@ python3 themes/academic/tools/flatten.py themes/academic/_layouts /tmp/flat
 
 This writes twelve standalone layouts with the header, footer and partials inlined. Use it to compare against a site's current flat `_layouts/` (`diff -r`), or to build with a version of ssg that predates `{{#extends}}`. `tools/extract_from_site.py` reverses it.
 
-## 6. Checklist
+## 7. Checklist
 
 - [ ] Copy the files in [Copy list](#1-copy-list). `diff -r` against the theme shows no changes.
 - [ ] Every page carries the site-wide keys. `grep -L brand_name` over the content returns nothing.
@@ -126,6 +144,8 @@ This writes twelve standalone layouts with the header, footer and partials inlin
 - [ ] `icon_base`, `cdn` and every image point at cloudcdn.pro.
 - [ ] `schema_graph` parses as JSON once `\u007b` and `\u007d` are decoded.
 - [ ] The post-build furniture is either injected or set by keys, never both. Each article has exactly one `nav.crumbs` and one `.article-meta`.
+- [ ] Every page has one `<main>` holding one `<h1>`, and the first paragraph after the h1 says what the page is. No post-build step inserts a block (announcement, sidebar, table of contents) before them. `scripts/readability.py` and `tests/aaa/content-first.mjs` in the theme gallery check both.
+- [ ] Post-build hooks that targeted `main.content` target `main > .content`.
 - [ ] `sync_site_chrome.py` writes keys, or is retired.
 - [ ] The build output contains no literal `{{`: `grep -rl '{{' public/` is empty.
 - [ ] CSP: the browser console shows no violations, and `form_origin` and `csp_*` list only the hosts in use.
@@ -140,5 +160,6 @@ The theme follows the gallery's rules. Where the reference site differs, the the
 - **Language menu.** One shared English and French switch, instead of a flag grid.
 - **Brand.** The theme mark and the brand name in the header.
 - **Third parties.** No third-party form host or player is built in. The form and CSP hosts come from keys.
+- **Content first.** The h1 and its opening paragraph are inside `<main>` and come before any secondary block; the announcement bar follows `<main>`; no copy waits for JavaScript to appear.
 - **Accessibility gates.** Every tap target is at least 44px, including breadcrumbs, contents rows and tags. The dark submenu text meets 7:1, and the home intro is a labelled `<section>`, so the page has only one banner landmark.
 - **Photo crops.** The mobile cards in the latest carousel use 4:3 instead of the reference's portrait 140:193. No photo loses more than 30% of its frame.

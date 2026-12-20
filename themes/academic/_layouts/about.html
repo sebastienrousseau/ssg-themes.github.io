@@ -5,13 +5,15 @@
       .about-brand-rail .brand-chip{display:inline-flex;align-items:center;padding:8px 16px;border:1px solid var(--rule);border-radius:999px;font-size:var(--fs-small);font-weight:600;line-height:1.3;color:var(--ink);background:var(--paper-card)}
 {{/block}}
 {{#block "main"}}
+        <main id="main" class="ap-page">
         <section class="ap-hero">
       <h1>{{name}}</h1>
       <p class="sub">{{subtitle}}</p>
     </section>
 
-    <main id="main" class="content ap-section">
+    <div class="content ap-section">
       <div class="wrap">{{!content}}</div>
+    </div>
     </main>
 
 <!-- gen-layouts:footer-start -->

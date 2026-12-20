@@ -173,13 +173,15 @@
       .speaking-page .spk-biocard p{padding-inline-end:0}
 {{/if}}{{/block}}
 {{#block "main"}}
-{{#if crumb_section_label}}{{> partials/crumbs}}{{/if}}{{#if page_no_hero}}{{else}}        <section class="ap-hero">
+{{#if crumb_section_label}}{{> partials/crumbs}}{{/if}}<main id="main" class="ap-page">
+        {{#if page_no_hero}}{{else}}        <section class="ap-hero">
       <h1>{{name}}</h1>
       <p class="sub">{{subtitle}}</p>
     </section>
 {{/if}}
-    <main id="main" class="content ap-section">
+    <div class="content ap-section">
       {{#if page_bare}}{{!content}}{{else}}<div class="wrap">{{!content}}</div>{{/if}}
+    </div>
     </main>
 
 <!-- gen-layouts:footer-start -->

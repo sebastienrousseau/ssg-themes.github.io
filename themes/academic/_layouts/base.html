@@ -83,13 +83,12 @@
 /* ds:start */
 {{> partials/ds}}/* ds:end */
     </style>
-    <style>:root{--accent-page:rgb({{theme-color}});--accent-page-rgb:{{theme-color}}}{{#if print_footer}}@media print{@page{@bottom-left{content:"{{print_footer}}"}}}{{/if}}</style>
+{{#block "stylesheets"}}{{/block}}    <style>:root{--accent-page:rgb({{theme-color}});--accent-page-rgb:{{theme-color}}}{{#if print_footer}}@media print{@page{@bottom-left{content:"{{print_footer}}"}}}{{/if}}</style>
   </head>
   <body itemscope itemtype="http://schema.org/WebPage">
     <a class="skip skip-link" href="#main">Skip to main content</a>
     <div class="ap-progress" aria-hidden="true"></div>
 
-    {{#if announce_text}}<aside class="ap-announce" aria-label="{{#if ui_announcement}}{{ui_announcement}}{{else}}Announcement{{/if}}"><div class="wrap"><a class="ap-announce-link" href="{{announce_url}}"><span class="ap-announce-badge">{{#if announce_badge}}{{announce_badge}}{{else}}New:{{/if}}</span> <span class="ap-announce-text">{{announce_text}}</span> <span aria-hidden="true">→</span></a></div></aside>{{/if}}
 {{> header}}{{#block "main"}}
     <!-- gen-layouts:hero-start -->
     <!-- The whole profile page is the main landmark, H1 first: the skip link,
@@ -163,7 +162,10 @@
     </button>
 
     <!-- gen-layouts:footer-start -->
-{{/block}}{{> footer}}{{#block "schema"}}
+{{/block}}    <!-- The announcement is secondary: it follows the page's own copy
+         (content first) and opens the footer band. -->
+    {{#if announce_text}}<aside class="ap-announce" aria-label="{{#if ui_announcement}}{{ui_announcement}}{{else}}Announcement{{/if}}"><div class="wrap"><a class="ap-announce-link" href="{{announce_url}}"><span class="ap-announce-badge">{{#if announce_badge}}{{announce_badge}}{{else}}New:{{/if}}</span> <span class="ap-announce-text">{{announce_text}}</span> <span aria-hidden="true">→</span></a></div></aside>{{/if}}
+{{> footer}}{{#block "schema"}}
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
 {{!schema_graph}}
