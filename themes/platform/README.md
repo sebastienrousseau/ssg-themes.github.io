@@ -29,6 +29,8 @@ Every page carries the same chrome keys, so the header and footer are identical 
 - **Style:** `theme_style` is `style-company` (deep blue) or `style-product` (amber on graphite).
 - **Header:** `brand_href`, `brand_label`, `brand_text`, `brand_logo`, `brand_logo_dark`, `brand_logo_width`, `brand_logo_height` (empty `brand_logo` shows the theme mark from `assets/marks/`; so do empty `footer_logo` and `hero_mark`, and empty `favicon_svg` makes it the favicon), and `nav_links` (raw HTML anchors).
 - **Footer:** `footer_brand`, `footer_logo`, `footer_logo_dark`, `footer_logo_class`, `footer_logo_width`, `footer_logo_height`, `footer_note`, `footer_links_title`, `footer_links`, `footer_project_title`, `footer_project_links` (raw HTML list items), `copyright_year`, `copyright_holder`, `copyright_url`, `footer_license`, and `footer_after_license` (raw HTML). `slug_made_with` and `label_made_with` set the path and text of the credit link, defaulting to `made-with-static-site-generator/` and "Made with Static Site Generator".
+- **Language:** `language` (`en-GB` or `fr-FR`), `translation_key` (the same on a page and its translation, for hreflang), and the selector keys `lang_code`, `lang_change`, `label_langs`, `en_current`, `fr_current`.
+- **Interface text:** `label_skip`, `label_menu`, `label_nav`, `label_theme`, `label_theme_light`, `label_theme_dark`, `label_theme_system`, `label_home_page` (404), and `label_search*` for the generator's search widget, which `main.js` relabels from them. The family table takes `family_*` keys and `family_rows` (raw HTML rows); the product layout takes `label_score_aria`, `label_grade`, `label_ledger_*` and the `label_*_region` names of its scrolling tables.
 - **Product page:** `software_*` keys add a SoftwareApplication to the JSON-LD; `faq_*_q` and `faq_*_a` add a FAQPage. `compare_table` and `context_table` are raw HTML tables.
 
 The sample pages under `content/` show every key in use.
@@ -40,5 +42,5 @@ A site that adopts Platform checks out this repository at a pinned commit and fa
 ## Known limits
 
 - **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/platform/` (`scripts/rebase_links.py`).
-- **English only.** The chrome text comes from front matter, but the sample content ships in English only.
+- **Two languages.** English at `/` and French at `/fr/` (`content/fr/`, translated slugs). The generator's search index is English only, so search on a French page returns English pages.
 - **Own origin only.** The CSP allows images from the site's own origin. A site that serves images from an image host adds that origin to `img-src` in its copy of `partials/csp.html`.

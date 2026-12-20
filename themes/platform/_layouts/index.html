@@ -12,7 +12,7 @@
 </section>
 
 <section class="readout-section" id="findings" aria-labelledby="readout-heading">
-  <div class="container readout-grid"><div class="instrument bento-cell"><p class="eyebrow">{{readout_kicker}}</p><p class="target">{{readout_target}}</p><h2 id="readout-heading">{{readout_verdict}}</h2><p>{{readout_note}}</p></div><div class="score bento-cell" role="img" aria-label="Score {{readout_score}} out of 100, grade {{readout_grade}}"><strong>{{readout_score}}</strong><span>/ 100</span><b>Grade {{readout_grade}}</b></div>
+  <div class="container readout-grid"><div class="instrument bento-cell"><p class="eyebrow">{{readout_kicker}}</p><p class="target">{{readout_target}}</p><h2 id="readout-heading">{{readout_verdict}}</h2><p>{{readout_note}}</p></div><div class="score bento-cell" role="img" aria-label="{{label_score_aria}}"><strong>{{readout_score}}</strong><span>/ 100</span><b>{{label_grade}} {{readout_grade}}</b></div>
   <dl class="metrics"><div><dt>{{metric_one_label}}</dt><dd>{{metric_one_value}}</dd></div><div><dt>{{metric_two_label}}</dt><dd>{{metric_two_value}}</dd></div><div><dt>{{metric_three_label}}</dt><dd>{{metric_three_value}}</dd></div></dl><p class="proof-note">{{proof_note}} {{readout_by}} {{readout_version}} {{readout_when}}</p></div>
 </section>
 
@@ -33,7 +33,7 @@
 
 <section class="section" id="compare" aria-labelledby="compare-heading">
   <div class="container split-heading"><div><p class="eyebrow">{{compare_eyebrow}}</p><h2 id="compare-heading">{{compare_title}}</h2></div><p class="lead">{{compare_lead}}</p></div>
-  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="Comparison table, scrollable horizontally" tabindex="0">
+  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="{{label_compare_region}}" tabindex="0">
     <!-- The comparison is content: a whole <table class="compare-table">
          from the front matter (compare_table). -->
     {{!compare_table}}
@@ -43,7 +43,7 @@
 
 <section class="section section-soft" id="ledger" aria-labelledby="ledger-heading">
   <div class="container split-heading"><div><p class="eyebrow">{{ledger_eyebrow}}</p><h2 id="ledger-heading">{{ledger_title}}</h2></div><p class="lead">{{ledger_lead}}</p></div>
-  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="Scoring ledger, scrollable horizontally" tabindex="0"><table><thead><tr><th scope="col">Category</th><th scope="col">Weight</th><th scope="col">Score</th><th scope="col">Deduction</th></tr></thead><tbody>
+  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="{{label_ledger_region}}" tabindex="0"><table><thead><tr><th scope="col">{{label_ledger_category}}</th><th scope="col">{{label_ledger_weight}}</th><th scope="col">{{label_ledger_score}}</th><th scope="col">{{label_ledger_deduction}}</th></tr></thead><tbody>
     <tr><th scope="row">{{ledger_1_area}}</th><td>{{ledger_1_weight}}</td><td><span class="status {{ledger_1_status}}">{{ledger_1_score}}</span></td><td>{{ledger_1_deduction}}</td></tr>
     <tr><th scope="row">{{ledger_2_area}}</th><td>{{ledger_2_weight}}</td><td><span class="status {{ledger_2_status}}">{{ledger_2_score}}</span></td><td>{{ledger_2_deduction}}</td></tr>
     <tr><th scope="row">{{ledger_3_area}}</th><td>{{ledger_3_weight}}</td><td><span class="status {{ledger_3_status}}">{{ledger_3_score}}</span></td><td>{{ledger_3_deduction}}</td></tr>
@@ -98,7 +98,7 @@
 
 <section class="section" id="context" aria-labelledby="context-heading">
   <div class="container split-heading"><div><p class="eyebrow">{{context_eyebrow}}</p><h2 id="context-heading">{{context_title}}</h2></div><p class="lead">{{context_lead}}</p></div>
-  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="Dates that matter, scrollable horizontally" tabindex="0">
+  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="{{label_context_region}}" tabindex="0">
     <!-- A whole <table> from the front matter (context_table). -->
     {{!context_table}}
   </div></div>

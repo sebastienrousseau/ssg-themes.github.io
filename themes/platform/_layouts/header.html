@@ -8,17 +8,20 @@
       {{#if brand_text}}<span>{{brand_text}}</span>{{/if}}
     </a>
     <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
-      <span>Menu</span>
+      <span>{{label_menu}}</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
     </button>
     <!-- The links, from the front matter (nav_links): a page that is part
          of a product carries that product's menu. -->
-    <nav class="site-nav" id="navMenu" aria-label="Primary">
+    <!-- The generator's search widget is labelled in English on every
+         locale; main.js relabels it from these front-matter strings. -->
+    <nav class="site-nav" id="navMenu" aria-label="{{label_nav}}" data-search="{{label_search}}" data-search-placeholder="{{label_search_placeholder}}" data-search-close="{{label_search_close}}" data-search-navigate="{{label_search_navigate}}" data-search-open="{{label_search_open}}" data-search-none="{{label_search_none}}" data-search-none-for="{{label_search_none_for}}" data-search-found-one="{{label_search_found_one}}" data-search-found-many="{{label_search_found_many}}" data-search-quote-open="{{label_search_quote_open}}" data-search-quote-close="{{label_search_quote_close}}" data-search-key-escape="{{label_search_key_escape}}" data-search-key-enter="{{label_search_key_enter}}">
       {{!nav_links}}
     </nav>
-    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
-      <span class="visually-hidden">Change colour theme</span>
-      <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+    {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+      <span class="visually-hidden">{{label_theme}}</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
       <span class="theme-icon" aria-hidden="true"></span>
     </button>
   </div>
