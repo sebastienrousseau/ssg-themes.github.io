@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Fonctionnalités | Enclave"
-description: "Ce que fait Enclave : encapsulation de clé ML-KEM, tests à réponse connue, arithmétique en temps constant, aucun code unsafe, traitement des secrets, WebAssembly et no_std."
+title: "Fonctionnalités ML-KEM et leurs contrôles | Enclave"
+description: "Ce que fait Enclave : encapsulation de clé ML-KEM, tests à réponse connue FIPS 203, arithmétique en temps constant, secrets effacés et no_std."
 keywords: "ML-KEM, FIPS 203, temps constant, no_std, WebAssembly"
 author: "SSG Theme Suite"
 date: "2026-12-08"

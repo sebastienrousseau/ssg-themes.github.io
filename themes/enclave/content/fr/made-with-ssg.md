@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Fait avec Static Site Generator | Enclave"
-description: "Enclave · Ce site est construit avec Static Site Generator (SSG) et déployé sous forme de fichiers statiques."
+title: "Comment ce site de cryptographie est construit | Enclave"
+description: "Le site d'Enclave est généré par Static Site Generator à partir de Markdown, avec une politique de sécurité stricte et Subresource Integrity partout."
 keywords: "static site generator, ssg, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Fait avec Static Site Generator"
-lead: "Comment ce site est construit et publié."
+headline: "La fabrication du site d'Enclave"
+lead: "Le site d'une bibliothèque de cryptographie ne doit charger aucun code dont il ne répond pas. Celui-ci est statique, épinglé et vérifié."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
@@ -61,17 +61,30 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Comment ce site est-il construit ?
+## Les outils
 
-Ce site est généré par
+Les pages sont des fichiers Markdown mis en forme par
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, avec le thème Enclave. Chaque
-modification est construite et déployée par l'intégration continue ; rien de
-ce qui est généré n'est versionné.
+générateur libre écrit en Rust, avec le thème Enclave. L'intégration
+continue génère et déploie chaque modification ; les fichiers produits ne
+sont pas gardés dans le dépôt.
 
-## Que vérifie la génération ?
+## Ce qui protège les pages
 
-Chaque génération vérifie le contraste des couleurs du thème, puis lance le
-contrôle qualité et l'audit du générateur : données structurées, liens,
-métadonnées, accessibilité, politique de sécurité du contenu et empreintes
-Subresource Integrity. Un échec bloque le déploiement.
+Chaque script et chaque feuille de style chargés portent une empreinte
+Subresource Integrity, et une politique de sécurité du contenu limite
+l'origine des ressources. La génération échoue si une empreinte ne
+correspond plus à son fichier.
+
+## Les autres contrôles
+
+La génération vérifie aussi le contraste des couleurs, les données
+structurées, les liens, les métadonnées et l'accessibilité avec le contrôle
+qualité et l'audit du générateur. Un contrôle en échec bloque le
+déploiement.
+
+## Réutiliser le thème
+
+Enclave fait partie de la
+[galerie de thèmes SSG](https://themes.static-site-generator.com/).
+Remplacez la bibliothèque d'exemple par la vôtre pour l'utiliser.

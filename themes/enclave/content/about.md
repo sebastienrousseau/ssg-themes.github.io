@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "About the project | Enclave"
-description: "Who maintains Enclave, the cryptography library, how it is versioned and where its source lives."
+title: "Who maintains the cryptography library | Enclave"
+description: "Who writes Enclave, the sample ML-KEM library for Rust, how its releases are versioned, and where its source and API reference are published."
 keywords: "about, cryptography library, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Enclave"
-lead: "An open-source cryptography library, written and maintained in the open."
+headline: "Who stands behind Enclave"
+lead: "A post-quantum cryptography library whose code, test vectors and review history are all public."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
@@ -61,23 +61,25 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Who builds Enclave?
+## The maintainers
 
-Enclave is written by the maintainers at Example Co and its
-contributors. Everyone who has sent a change is credited in the
-repository.
+Enclave is reviewed and released by the maintainers at Example Co, a
+fictional company standing in for a real team in this sample. Changes from
+outside contributors go through the same review, and every merged author is
+credited in the repository.
 
-## Project facts
+## What is public
 
-| | |
+| Item | Where |
 | :--- | :--- |
-| **Language** | Rust |
-| **Licence** | MIT |
-| **Source** | [The source repository](https://example.com/your-library/source/) |
-| **API reference** | [The API reference](https://example.com/your-library/api/) |
-| **Contact** | The [contact page](/contact/); security reports as the [security page](/security/) explains |
+| Source code (Rust, MIT licence) | [Enclave source repository](https://example.com/your-library/source/) |
+| Type and function documentation | [Enclave API reference](https://example.com/your-library/api/) |
+| Threat model and report address | The [security page](/security/) |
+| General questions | The [contact page](/contact/) |
 
-## How is it versioned?
+## Versions and key formats
 
-Enclave follows Semantic Versioning. Breaking changes are listed in the
-[changelog](/changelog/) and explained in the [migration guide](/migration/).
+Enclave uses Semantic Versioning. Key and ciphertext encodings follow FIPS
+203 and do not change between releases. Every change to the API is listed in
+the [changelog](/changelog/), and upgrade steps are in the
+[migration guide](/migration/).

@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Enclave : l'échange de clés post-quantique"
-description: "Enclave est un exemple de bibliothèque de cryptographie qui implémente l'encapsulation de clé ML-KEM (FIPS 203), pour std, no_std et WebAssembly."
+title: "Enclave | Thème pour bibliothèque de cryptographie"
+description: "Enclave est un thème SSG pour le site d'une bibliothèque de cryptographie, présenté avec un exemple en Rust qui implémente ML-KEM selon FIPS 203."
 keywords: "bibliothèque de cryptographie, ML-KEM, FIPS 203, cryptographie post-quantique, encapsulation de clé"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -161,7 +161,7 @@ stream_2: "your-library-wasm : liaisons WebAssembly"
 stream_3: "your-library-hybrid : échange de clés hybride"
 stream_4: "your-library-pkcs8 : fichiers de clés"
 ---
-## Qu'est-ce que Enclave ?
+## Qu'est-ce qu'Enclave ?
 
 Enclave est une bibliothèque Rust libre qui implémente **ML-KEM**, le
 mécanisme d'encapsulation de clé post-quantique normalisé par FIPS 203. Deux

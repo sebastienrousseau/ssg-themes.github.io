@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Démarrage | Enclave"
-description: "Ajoutez Enclave à un projet Rust et faites un premier échange de clés ML-KEM."
+title: "Un premier échange de clés ML-KEM en Rust | Enclave"
+description: "Ajoutez Enclave à un projet Rust, générez une paire de clés ML-KEM-768, encapsulez un secret et vérifiez que les deux parties ont les mêmes 32 octets."
 keywords: "démarrage, ML-KEM, rust, échange de clés"
 author: "SSG Theme Suite"
 date: "2026-12-08"

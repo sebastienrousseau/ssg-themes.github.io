@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Contributing to Enclave | Enclave"
-description: "How to propose a change to Enclave: the checks every pull request passes, commit conventions and the licence of contributions."
+title: "Contributing to a cryptography library | Enclave"
+description: "How to contribute to Enclave: why changes to arithmetic need discussion first, the known-answer and constant-time checks, commits and licence."
 keywords: "contribute, pull request, open source"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contributing"
-lead: "Issues, documentation fixes and code are all welcome."
+headline: "Contributing to Enclave"
+lead: "Documentation, tests and bindings are the easiest places to start. Changes to the arithmetic get the closest review."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
@@ -61,24 +61,26 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Before you start
+## Talk to us before touching the arithmetic
 
-Open an issue for anything larger than a small fix, so the change can be
-discussed before you spend time on it.
+Any change to polynomial arithmetic, sampling or decapsulation needs an
+issue first. Explain why it is needed and how it keeps every operation on
+secrets free of secret-dependent branches.
 
-## What every pull request passes
+## Checks every pull request passes
 
-1. The code is formatted and the linter reports nothing.
-2. Every test passes, including the documentation examples.
-3. New behaviour comes with a test that fails without it.
-4. Public items are documented.
+1. Formatting and the linter are clean.
+2. The FIPS 203 known-answer tests pass for all three parameter sets.
+3. The constant-time check in continuous integration passes.
+4. The crate still compiles with `#![forbid(unsafe_code)]`.
+5. New behaviour comes with a test, and public items with documentation.
 
-## Commit conventions
+## Commits
 
-Commits follow Conventional Commits (`feat:`, `fix:`, `docs:` and so on),
-with a subject in the imperative of 50 characters or fewer.
+Use Conventional Commits, for example `fix(kem): reject short ciphertexts`,
+with an imperative subject of 50 characters or fewer.
 
-## Licence of contributions
+## Licence
 
-Enclave is released under the MIT licence, and so is every
-contribution to it.
+Enclave is under the MIT licence, and contributions are accepted on the
+same terms.

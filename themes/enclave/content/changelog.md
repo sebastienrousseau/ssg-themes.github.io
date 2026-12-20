@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Changelog | Enclave"
-description: "What changed in each release of Enclave. Sample entries."
+title: "Release history of the cryptography library | Enclave"
+description: "Sample release notes for Enclave: WebAssembly bindings, ML-KEM-1024, redacted debug output for secret keys and the first stable ML-KEM release."
 keywords: "changelog, release notes"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Changelog"
-headline: "What changed"
-lead: "The notable changes in each release, newest first."
+headline: "Enclave release history"
+lead: "Every release, newest first, with any change that affects keys or secrets called out."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
@@ -61,17 +61,19 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-These entries are samples that show the format.
+These entries are sample content that demonstrates the format of a release
+history.
 
 ## Unreleased
 
-- Added: a bindings crate for WebAssembly.
+- Added: a bindings crate that exposes ML-KEM-768 to WebAssembly.
 
 ## 1.1.0
 
-- Added: ML-KEM-1024 behind the same KemCore trait.
+- Added: ML-KEM-1024, behind the same `KemCore` trait.
 - Changed: decapsulation keys print as `[REDACTED]` in debug output.
 
 ## 1.0.0
 
-- First stable release: ML-KEM-512 and ML-KEM-768, known-answer tests in CI.
+- First stable release: ML-KEM-512 and ML-KEM-768, with the FIPS 203
+  known-answer tests in continuous integration.

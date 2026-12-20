@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "À propos de Enclave | Enclave"
-description: "Qui maintient Enclave, la bibliothèque de cryptographie, comment elle est versionnée et où se trouve son code source."
+title: "Qui maintient la bibliothèque de cryptographie | Enclave"
+description: "Qui écrit Enclave, l'exemple de bibliothèque ML-KEM pour Rust, comment ses versions sont numérotées et où sont publiés son code et son API."
 keywords: "à propos, bibliothèque de cryptographie, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de Enclave"
-lead: "Une bibliothèque de cryptographie libre, écrite et maintenue au grand jour."
+headline: "Qui se tient derrière Enclave"
+lead: "Une bibliothèque de cryptographie post-quantique dont le code, les vecteurs de test et l'historique des relectures sont publics."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
@@ -61,24 +61,25 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Qui développe Enclave ?
+## Les mainteneurs
 
-Enclave est écrite par les mainteneurs d'Example Co et ses
-contributeurs. Toute personne ayant proposé une modification est créditée
-dans le dépôt.
+Enclave est relue et publiée par les mainteneurs d'Example Co, une
+entreprise fictive qui tient lieu d'équipe réelle dans cet exemple. Les
+modifications de contributeurs extérieurs passent par la même relecture, et
+chaque auteur intégré est crédité dans le dépôt.
 
-## Le projet en bref
+## Ce qui est public
 
-| | |
+| Élément | Où |
 | :--- | :--- |
-| **Langage** | Rust |
-| **Licence** | MIT |
-| **Code source** | [Le dépôt du code source](https://example.com/your-library/source/) |
-| **Référence de l'API** | [La référence de l'API](https://example.com/your-library/api/) |
-| **Contact** | La [page contact](/fr/contact/) ; les signalements de sécurité comme l'explique la [page sécurité](/fr/security/) |
+| Code source (Rust, licence MIT) | [Dépôt du code source d'Enclave](https://example.com/your-library/source/) |
+| Documentation des types et fonctions | [Référence de l'API d'Enclave](https://example.com/your-library/api/) |
+| Modèle de menace et adresse de signalement | La [page sécurité](/fr/security/) |
+| Questions générales | La [page contact](/fr/contact/) |
 
-## Comment est-elle versionnée ?
+## Versions et formats de clés
 
-Enclave suit le versionnage sémantique. Les changements incompatibles
-sont listés dans le [journal des modifications](/fr/changelog/) et expliqués
-dans le [guide de migration](/fr/migration/).
+Enclave suit le versionnage sémantique. Les encodages des clés et des
+chiffrés suivent FIPS 203 et ne changent pas d'une version à l'autre. Chaque
+changement d'API figure dans l'[historique des versions](/fr/changelog/), et
+les étapes de mise à jour dans le [guide de migration](/fr/migration/).

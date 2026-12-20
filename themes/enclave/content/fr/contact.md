@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Contacter les mainteneurs | Enclave"
-description: "Envoyez une question ou un avis sur Enclave. Les problèmes de sécurité se signalent en privé, comme l'explique la page sécurité."
+title: "Écrire aux mainteneurs de la bibliothèque | Enclave"
+description: "Comment contacter les mainteneurs d'Enclave : un ticket pour un défaut d'interopérabilité, un canal privé pour les failles, sinon le formulaire."
 keywords: "contact, assistance, avis"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Nous écrire"
-lead: "Pour les bogues et les demandes de fonctionnalités, le suivi des tickets joint les mainteneurs et aide la personne suivante qui se pose la même question."
+headline: "Contacter l'équipe d'Enclave"
+lead: "Une vulnérabilité supposée ne doit jamais aller dans un ticket public. Pour le reste, choisissez le canal ci-dessous."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
@@ -62,6 +62,12 @@ footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 form_action: "https://example.com/forms/contact"
 ---
-- **Bogues et demandes de fonctionnalités :** ouvrez un ticket dans le [dépôt du code source](https://example.com/your-library/source/).
-- **Problèmes de sécurité :** signalez-les en privé, comme l'explique la [page sécurité](/fr/security/). N'utilisez ni ce formulaire ni un ticket public.
-- **Tout le reste :** utilisez le formulaire ci-dessous, ou écrivez à hello@example.com.
+- **Une vulnérabilité supposée ou une fuite temporelle :** signalez-la en
+  privé, comme l'explique la [page sécurité](/fr/security/). N'utilisez ni
+  ce formulaire ni le suivi des tickets.
+- **Des clés ou des chiffrés qui ne fonctionnent pas avec une autre
+  implémentation de FIPS 203 :** ouvrez un ticket dans le
+  [dépôt du code source d'Enclave](https://example.com/your-library/source/),
+  avec le jeu de paramètres et le nom de l'autre implémentation.
+- **Tout le reste :** utilisez le formulaire ci-dessous, ou écrivez à
+  hello@example.com.

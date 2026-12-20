@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Questions fréquentes | Enclave"
-description: "Réponses sur Enclave : jeux de paramètres, FIPS 140-3, no_std, JavaScript et licence."
+title: "Questions sur l'échange de clés post-quantique | Enclave"
+description: "Réponses courtes sur Enclave : choix d'un jeu de paramètres ML-KEM, statut FIPS 140-3, builds no_std, usage depuis JavaScript et licence."
 keywords: "faq, ML-KEM, no_std, WebAssembly"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,7 +13,7 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions fréquentes"
+headline: "Questions sur Enclave"
 lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
 brand_name: "Enclave"
@@ -62,7 +62,7 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Qu'est-ce que Enclave ?
+## Qu'est-ce qu'Enclave ?
 
 Une bibliothèque Rust libre qui implémente ML-KEM, le mécanisme d'encapsulation de clé post-quantique normalisé par FIPS 203, avec les jeux de paramètres ML-KEM-512, ML-KEM-768 et ML-KEM-1024.
 
@@ -93,7 +93,7 @@ Rien. Enclave est un logiciel libre sous licence MIT.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que Enclave ?",
+      "name": "Qu'est-ce qu'Enclave ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Une bibliothèque Rust libre qui implémente ML-KEM, le mécanisme d'encapsulation de clé post-quantique normalisé par FIPS 203, avec les jeux de paramètres ML-KEM-512, ML-KEM-768 et ML-KEM-1024."

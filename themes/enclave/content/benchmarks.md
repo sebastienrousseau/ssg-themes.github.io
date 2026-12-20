@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Performance | Enclave"
-description: "How to measure Enclave's timings on your own hardware, and how the constant-time property is checked."
+title: "Timing ML-KEM and testing constant time | Enclave"
+description: "How to time Enclave's ML-KEM key generation, encapsulation and decapsulation on your own hardware, and how the constant-time test works."
 keywords: "benchmarks, performance, constant time"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performance"
-headline: "Measuring performance"
-lead: "Timings depend on the machine, so measure them on yours."
+headline: "Speed and timing leaks in Enclave"
+lead: "Two questions about time: how fast each operation runs on your machine, and whether its duration reveals anything secret."
 nav_docs: "true"
 brand_name: "Enclave"
 brand_id: "your-library"
@@ -62,20 +62,27 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## What is measured?
+## Which operations are timed?
 
-Key generation, encapsulation and decapsulation, for each parameter set.
+Key generation, encapsulation and decapsulation, for ML-KEM-512, ML-KEM-768
+and ML-KEM-1024.
 
-## How do I run the benchmarks?
+## Running the benchmarks
 
 ```sh
 cargo bench
 ```
 
-Results are written as a report you can open in a browser. Run them on an
-idle machine with frequency scaling turned off for stable numbers.
+The results are written as an HTML report. Turn off CPU frequency scaling
+and close other programs, or the variance will hide real differences.
 
-## Is constant time measured too?
+## Testing for timing leaks
 
-Yes. A statistical timing test compares decapsulation of valid and tampered
-ciphertexts and fails if the two distributions differ.
+A separate statistical test runs decapsulation on valid ciphertexts and on
+tampered ones, then compares the two timing distributions. If they differ,
+the test fails, because an attacker could tell the two cases apart.
+
+## Why no figures here?
+
+Speed depends on the processor and compiler. Publish the numbers from the
+hardware you deploy on, not from someone else's.

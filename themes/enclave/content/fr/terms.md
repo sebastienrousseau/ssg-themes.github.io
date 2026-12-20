@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Conditions d'utilisation | Enclave"
-description: "La licence qui s'applique à Enclave et au contenu de ce site."
+title: "Licence et conditions de la bibliothèque | Enclave"
+description: "Enclave, ainsi que les textes et le code de son site, sont sous licence MIT, sans garantie. Ce que cela implique pour une dépendance cryptographique."
 keywords: "conditions, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation"
-lead: "Des conditions simples : une licence libre pour le code, et pour ce site."
+headline: "Conditions et licence d'Enclave"
+lead: "Une licence libre, et une mention claire : le code est fourni sans garantie."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
@@ -61,16 +61,18 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Quelle licence s'applique à Enclave ?
+## La bibliothèque
 
-Enclave est un logiciel libre sous licence MIT. Elle est fournie en
-l'état, sans garantie d'aucune sorte.
+Enclave est un logiciel libre sous licence MIT. Vous pouvez l'utiliser dans
+tout projet, commercial ou non, en conservant la mention de licence. Elle
+est fournie sans garantie et sans validation FIPS 140-3 : évaluez-la au
+regard de vos propres exigences de conformité.
 
-## Quelle licence s'applique à ce site ?
+## Ce site
 
-Les textes et les exemples de code de ce site sont eux aussi sous licence
-MIT : vous pouvez les reprendre dans votre propre projet.
+Les textes et les exemples d'échange de clés de ce site sont eux aussi sous
+licence MIT et peuvent être copiés dans votre code.
 
-## Autre chose ?
+## Contact
 
-Les questions sur ces conditions sont à adresser à hello@example.com.
+Les questions sur ces conditions vont à hello@example.com.

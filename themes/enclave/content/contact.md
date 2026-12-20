@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Contact the maintainers | Enclave"
-description: "Send a question or feedback about Enclave. Security problems are reported privately, as the security page explains."
+title: "Ask the cryptography library maintainers | Enclave"
+description: "How to contact the Enclave maintainers: public issues for interoperability bugs, a private channel for vulnerabilities, a form for everything else."
 keywords: "contact, support, feedback"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Get in touch"
-lead: "For bugs and feature requests, the issue tracker reaches the maintainers and helps the next person with the same question."
+headline: "Contact the Enclave team"
+lead: "A suspected vulnerability must never go in a public issue. For everything else, choose the channel below."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
@@ -62,6 +62,11 @@ footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 form_action: "https://example.com/forms/contact"
 ---
-- **Bugs and feature requests:** open an issue in the [source repository](https://example.com/your-library/source/).
-- **Security problems:** report them privately, as the [security page](/security/) explains. Do not use this form or a public issue.
+- **A suspected vulnerability or timing leak:** report it privately, as the
+  [security page](/security/) explains. Do not use this form or the issue
+  tracker.
+- **Keys or ciphertexts that do not interoperate with another FIPS 203
+  implementation:** open an issue in the
+  [Enclave source repository](https://example.com/your-library/source/), with
+  the parameter set and the other implementation's name.
 - **Anything else:** use the form below, or write to hello@example.com.

@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Contribuer à Enclave | Enclave"
-description: "Comment proposer une modification à Enclave : les contrôles de chaque pull request, les conventions de commit et la licence des contributions."
+title: "Contribuer à une bibliothèque de cryptographie | Enclave"
+description: "Comment contribuer à Enclave : pourquoi discuter avant de toucher à l'arithmétique, les contrôles à réponse connue et de temps constant."
 keywords: "contribuer, pull request, logiciel libre"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer"
-lead: "Les tickets, les corrections de documentation et le code sont tous les bienvenus."
+headline: "Contribuer à Enclave"
+lead: "La documentation, les tests et les liaisons sont les points d'entrée les plus simples. L'arithmétique reçoit la relecture la plus stricte."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
@@ -61,24 +61,30 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Avant de commencer
+## Parlez-nous avant de toucher à l'arithmétique
 
-Ouvrez un ticket pour toute modification plus importante qu'une petite
-correction, afin d'en discuter avant d'y consacrer du temps.
+Toute modification de l'arithmétique des polynômes, de l'échantillonnage ou
+de la décapsulation demande d'abord un ticket. Expliquez pourquoi elle est
+nécessaire et comment elle garde les opérations sur les secrets sans
+branchement qui en dépende.
 
-## Ce que chaque pull request doit passer
+## Les contrôles de chaque pull request
 
-1. Le code est formaté et le linter ne signale rien.
-2. Tous les tests passent, y compris les exemples de la documentation.
-3. Un nouveau comportement s'accompagne d'un test qui échoue sans lui.
-4. Les éléments publics sont documentés.
+1. Le formatage et l'analyseur ne signalent rien.
+2. Les tests à réponse connue de FIPS 203 passent pour les trois jeux de
+   paramètres.
+3. Le contrôle de temps constant de l'intégration continue passe.
+4. La crate compile toujours avec `#![forbid(unsafe_code)]`.
+5. Un nouveau comportement vient avec un test, et les éléments publics avec
+   leur documentation.
 
-## Conventions de commit
+## Commits
 
-Les commits suivent les Conventional Commits (`feat:`, `fix:`, `docs:`,
-etc.), avec un sujet à l'impératif de 50 caractères au plus.
+Suivez les Conventional Commits, par exemple
+`fix(kem): reject short ciphertexts`, avec un sujet à l'impératif de
+50 caractères au plus.
 
-## Licence des contributions
+## Licence
 
-Enclave est publiée sous licence MIT, comme chaque contribution qui
-lui est faite.
+Enclave est sous licence MIT, et les contributions sont acceptées aux mêmes
+conditions.

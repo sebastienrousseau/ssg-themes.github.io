@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Performances | Enclave"
-description: "Comment mesurer les temps de Enclave sur votre matériel, et comment la propriété de temps constant est vérifiée."
+title: "Mesurer ML-KEM et tester le temps constant | Enclave"
+description: "Comment chronométrer la génération de clés, l'encapsulation et la décapsulation ML-KEM d'Enclave sur votre matériel, et le test de temps constant."
 keywords: "mesures de performance, performances, temps constant"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performances"
-headline: "Mesurer les performances"
-lead: "Les temps dépendent de la machine : mesurez-les sur la vôtre."
+headline: "Vitesse et fuites temporelles dans Enclave"
+lead: "Deux questions de temps : la vitesse de chaque opération sur votre machine, et ce que sa durée pourrait révéler."
 nav_docs: "true"
 brand_name: "Enclave"
 brand_id: "your-library"
@@ -62,22 +62,28 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Que mesure-t-on ?
+## Quelles opérations sont mesurées ?
 
-La génération de clés, l'encapsulation et la décapsulation, pour chaque jeu
-de paramètres.
+La génération de clés, l'encapsulation et la décapsulation, pour
+ML-KEM-512, ML-KEM-768 et ML-KEM-1024.
 
-## Comment lancer les mesures ?
+## Lancer les bancs d'essai
 
 ```sh
 cargo bench
 ```
 
-Les résultats sont écrits dans un rapport à ouvrir dans un navigateur.
-Lancez-les sur une machine au repos, sans variation de fréquence, pour des
-chiffres stables.
+Les résultats sont écrits dans un rapport HTML. Désactivez la variation de
+fréquence du processeur et fermez les autres programmes, sinon la variance
+masquera les vraies différences.
 
-## Le temps constant est-il mesuré aussi ?
+## Tester les fuites temporelles
 
-Oui. Un test statistique compare les temps de décapsulation de chiffrés
-valides et altérés, et échoue si les deux distributions diffèrent.
+Un test statistique distinct décapsule des chiffrés valides et des chiffrés
+altérés, puis compare les deux distributions de durées. Si elles diffèrent,
+le test échoue, car un attaquant pourrait distinguer les deux cas.
+
+## Pourquoi aucun chiffre ici ?
+
+La vitesse dépend du processeur et du compilateur. Publiez les chiffres du
+matériel sur lequel vous déployez, pas ceux d'un autre.

@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Journal des modifications | Enclave"
-description: "Ce qui a changé dans chaque version de Enclave. Exemples d'entrées."
+title: "Historique des versions de la bibliothèque | Enclave"
+description: "Exemples de notes de version d'Enclave : liaisons WebAssembly, ML-KEM-1024, sortie de débogage masquée pour les clés secrètes et première version."
 keywords: "journal des modifications, notes de version"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Journal des modifications"
-headline: "Ce qui a changé"
-lead: "Les changements notables de chaque version, de la plus récente à la plus ancienne."
+headline: "Historique des versions d'Enclave"
+lead: "Chaque version, de la plus récente à la plus ancienne, avec tout changement touchant les clés ou les secrets mis en avant."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
@@ -61,19 +61,20 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-Ces entrées sont des exemples qui montrent le format.
+Ces entrées sont des exemples qui montrent la forme d'un historique des
+versions.
 
 ## Non publié
 
-- Ajouté : une crate de liaisons pour WebAssembly.
+- Ajouté : une crate de liaisons qui expose ML-KEM-768 à WebAssembly.
 
 ## 1.1.0
 
-- Ajouté : ML-KEM-1024 derrière le même trait KemCore.
-- Modifié : les clés de décapsulation s'affichent comme `[REDACTED]` en
+- Ajouté : ML-KEM-1024, derrière le même trait `KemCore`.
+- Modifié : les clés de décapsulation s'affichent `[REDACTED]` dans la
   sortie de débogage.
 
 ## 1.0.0
 
-- Première version stable : ML-KEM-512 et ML-KEM-768, tests à réponse connue
-  en CI.
+- Première version stable : ML-KEM-512 et ML-KEM-768, avec les tests à
+  réponse connue de FIPS 203 dans l'intégration continue.

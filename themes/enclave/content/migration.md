@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Migration guide | Enclave"
-description: "How to upgrade between versions of Enclave."
+title: "Upgrading and switching ML-KEM libraries | Enclave"
+description: "What changes from Enclave 1.0 to 1.1, and how to move from another ML-KEM library while keeping keys and ciphertexts that follow FIPS 203."
 keywords: "migration, upgrade, breaking changes"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Upgrading Enclave"
-lead: "What changes between versions, and what to do about it."
+headline: "Upgrading to a new Enclave release"
+lead: "Key and ciphertext encodings stay fixed by FIPS 203, so upgrades change code, never stored keys."
 nav_migration: "true"
 brand_name: "Enclave"
 brand_id: "your-library"
@@ -64,16 +64,25 @@ footer_feature_6_label: "WebAssembly"
 ---
 ## From 1.0 to 1.1
 
-Nothing breaks. ML-KEM-1024 is new, and debug output of secret keys now
-reads `[REDACTED]`.
+No code changes are needed. ML-KEM-1024 is now available, and decapsulation
+keys print as `[REDACTED]` in debug output. If a test compared that output,
+update the test.
 
 ## From another ML-KEM library
 
-Keys and ciphertexts follow the FIPS 203 encodings, so they interoperate
-with any conforming implementation. Map the other library's key generation,
-encapsulation and decapsulation calls to `generate`, `encapsulate` and
-`decapsulate`.
+Keys and ciphertexts use the FIPS 203 encodings, so existing keys can be
+loaded as they are. Map the three calls:
 
-## Before you upgrade
+| Operation | Enclave |
+| :--- | :--- |
+| Key generation | `generate` |
+| Encapsulation | `encapsulate` |
+| Decapsulation | `decapsulate` |
 
-Read the [changelog](/changelog/) for the release you are moving to.
+Check that the other library's output matched the FIPS 203 test vectors
+before you rely on its stored keys.
+
+## Before each upgrade
+
+Read the [release history](/changelog/) for every version between yours
+and the new one.

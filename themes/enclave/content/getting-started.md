@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Getting started | Enclave"
-description: "Add Enclave to a Rust project and run a first ML-KEM key exchange."
+title: "Run a first ML-KEM key exchange in Rust | Enclave"
+description: "Add Enclave to a Rust project, generate an ML-KEM-768 key pair, encapsulate a secret and check that both sides hold the same 32 bytes."
 keywords: "getting started, ML-KEM, rust, key exchange"
 author: "SSG Theme Suite"
 date: "2026-12-08"

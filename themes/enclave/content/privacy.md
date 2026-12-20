@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Privacy | Enclave"
-description: "Enclave · What this site collects: the contact form, and the theme preference stored in your browser."
+title: "Privacy on the site and in your keys | Enclave"
+description: "What the Enclave website stores about you, what happens to a contact message, and why the library never sends keys or secrets anywhere."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "What this site collects"
-lead: "Very little, and nothing that identifies you unless you send a message."
+headline: "What Enclave sees, on the site and in your program"
+lead: "The site stores one preference. The library sees your keys only in memory, and wipes them when they are dropped."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
@@ -61,22 +61,23 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## What does the site itself store?
+## The website
 
-Only your choice of light, dark or system theme, saved in your browser's
-local storage so the next page uses it. The site sets no cookies and runs no
-analytics.
+Your light, dark or system theme choice is saved in your browser's local
+storage. No cookies are set, and no analytics run.
 
-## Who hosts it?
+## The host
 
-The site is served as static files by a hosting provider, which processes
-the technical data any web request carries, such as your IP address.
+A hosting provider serves the static files and processes request data such
+as your IP address.
 
-## What happens to a message I send?
+## A contact message
 
-The contact form posts your name, email address and message to the form
-service set by the site. They are used only to reply to you.
+Your name, email address and message go to the site's form service, and are
+used only to answer you.
 
-## Does Enclave send data anywhere?
+## The library
 
-No. Enclave runs inside your program and makes no network requests of its own.
+Enclave makes no network requests. Keys and shared secrets stay in your
+process: decapsulation keys and shared secrets are overwritten when dropped
+and print as `[REDACTED]`, so they do not end up in logs by accident.
