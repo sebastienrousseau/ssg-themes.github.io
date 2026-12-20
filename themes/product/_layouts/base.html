@@ -30,9 +30,9 @@
     <meta property="og:image:alt" content="{{title}}" />
     <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
     <link rel="canonical" href="{{permalink}}" />
-    <link rel="alternate" type="application/rss+xml" title="{{name}} — RSS" href="{{site_path}}rss.xml" />
-    <link rel="alternate" type="application/atom+xml" title="{{name}} — Atom" href="{{site_path}}atom.xml" />
-    <link rel="alternate" type="application/feed+json" title="{{name}} — JSON Feed" href="{{site_path}}feed.json" />
+    <link rel="alternate" type="application/rss+xml" title="{{name}} RSS feed" href="{{site_path}}rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{name}} Atom feed" href="{{site_path}}atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{name}} JSON feed" href="{{site_path}}feed.json" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
     <link rel="icon" href="{{site_path}}favicon.ico" sizes="any" />
     <meta name="color-scheme" content="light dark" />
@@ -41,7 +41,21 @@
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@graph": [
+        "@graph": [{{#if product_name}}
+          {
+            "@type": "Product",
+            "@id": "{{site_url}}#product",
+            "name": "{{product_name}}",
+            "description": "{{product_description}}",
+            "brand": { "@type": "Brand", "name": "{{name}}" },
+            "offers": {
+              "@type": "Offer",
+              "price": "{{product_price}}",
+              "priceCurrency": "{{product_currency}}",
+              "availability": "https://schema.org/PreOrder",
+              "url": "{{permalink}}"
+            }
+          },{{/if}}
           {
             "@type": "WebSite",
             "@id": "{{site_url}}#website",

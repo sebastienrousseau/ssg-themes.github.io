@@ -33,7 +33,7 @@
 
   if (mode && state) {
     var order = ['system', 'light', 'dark'];
-    var labels = { system: 'System', light: mode.dataset.labelLight, dark: mode.dataset.labelDark };
+    var labels = { system: state.getAttribute('data-label-system') || 'System', light: mode.dataset.labelLight, dark: mode.dataset.labelDark };
     function current() {
       var value = root.getAttribute('data-theme');
       return value === 'light' || value === 'dark' ? value : 'system';
@@ -52,6 +52,47 @@
     mode.addEventListener('click', function () {
       apply(order[(order.indexOf(current()) + 1) % order.length]);
     });
+  }
+
+  /*
+   * Highlights: as each caption reaches the middle of the viewport, name its
+   * part on the sticky stage so CSS can bring that part forward. Without
+   * script, or without IntersectionObserver, the whole bike stays lit and
+   * every caption is plain text, so nothing is lost.
+   */
+  var stage = document.getElementById('storyStage');
+  if (stage && 'IntersectionObserver' in window) {
+    var steps = document.querySelectorAll('.story-step[data-part]');
+    var storyObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) stage.setAttribute('data-part', entry.target.getAttribute('data-part'));
+      });
+    }, { rootMargin: '-45% 0px -45% 0px' });
+    steps.forEach(function (step) { storyObserver.observe(step); });
+  }
+
+  /*
+   * Finish picker: the colour change itself is CSS (`:has()` on the checked
+   * radio). Script only carries the choice to the buy page, which preselects
+   * it from `?finish=`.
+   */
+  var picker = document.querySelector('.finish-picker');
+  if (picker) {
+    picker.addEventListener('change', function (event) {
+      var value = event.target && event.target.value;
+      if (!value) return;
+      document.querySelectorAll('.hero a.button-primary, .closing a.button-primary').forEach(function (link) {
+        var url = new URL(link.href, location.href);
+        url.searchParams.set('finish', value);
+        link.href = url.pathname + url.search;
+      });
+    });
+  }
+  var buyForm = document.querySelector('.buy-form');
+  if (buyForm) {
+    var wanted = new URLSearchParams(location.search).get('finish');
+    var match = wanted && buyForm.querySelector('input[name="finish"][value="' + wanted.replace(/[^a-z]/g, '') + '"]');
+    if (match) match.checked = true;
   }
 
   /*

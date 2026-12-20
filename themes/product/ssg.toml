@@ -1,6 +1,6 @@
 site_name = "Tessaro"
-site_title = "Product: a theme for performance road bike launches"
-site_description = "A dark, kinetic cycling theme with oversized typography, riding photography and high-contrast performance data."
+site_title = "Product: a launch page theme for physical products"
+site_description = "A launch page theme for physical products, shown with a fictional road bike: highlights, specs as benefits, finishes, models, tech specs and pre-order."
 base_url = "https://example.com"
 language = "en-GB"
 

@@ -1,23 +1,28 @@
-<footer class="site-footer" id="contact">
-  <div class="container footer-grid">
-    <div>
-      <span class="brand footer-brand"><span class="brand-mark" aria-hidden="true">{{brand_mark}}</span><span>{{name}}</span></span>
-      <p>{{footer_note}}</p>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-note">{{footer_note}}</p>
+    <div class="footer-cols">
+      <div>
+        <h2>{{label_explore}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}">{{nav_home}}</a></li>
+          <li><a href="{{locale_path}}{{slug_specs}}/">{{nav_specs}}</a></li>
+          <li><a href="{{locale_path}}{{slug_compare}}/">{{nav_compare_long}}</a></li>
+          <li><a href="{{locale_path}}{{slug_buy}}/">{{nav_buy}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{label_help}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a></li>
+          <li><a href="{{locale_path}}{{slug_buy}}/#faq">{{nav_faq}}</a></li>
+          <li><a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>{{label_explore}}</h2>
-      <ul>
-        <li><a href="{{locale_path}}#services">{{nav_services}}</a></li>
-        <li><a href="{{locale_path}}#work">{{nav_work_long}}</a></li>
-        <li><a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a></li>
-        <li><a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>{{label_start}}</h2>
-      <p><a class="footer-action" href="mailto:hello@example.com">hello@example.com</a></p>
+    <div class="footer-legal">
       <p class="fine-print">© {{copyright_year}} {{name}}. {{label_demo_content}}</p>
-      <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+      <p class="fine-print footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}/{{else}}made-with-static-site-generator/{{/if}}">{{#if foot_made_with}}{{foot_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
     </div>
   </div>
 </footer>
