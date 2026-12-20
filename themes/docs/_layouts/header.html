@@ -3,33 +3,45 @@
     <a class="brand" href="{{locale_path}}">
       <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5H14.5A2 2 0 0 1 16.5 5.5V18.5A2 2 0 0 1 14.5 20.5H6.5A2 2 0 0 1 4.5 18.5V5.5A2 2 0 0 1 6.5 3.5Z"/><path d="M16.5 6H18.5C19.1 6 19.5 6.4 19.5 7V9.5C19.5 10.1 19.1 10.5 18.5 10.5H16.5"/><path d="M16.5 12.5H18.5C19.1 12.5 19.5 12.9 19.5 13.5V16C19.5 16.6 19.1 17 18.5 17H16.5"/><path d="M7.5 8H13.5M7.5 11.5H13.5M7.5 15H11"/></svg></span>
       <span class="brand-name">{{name}}</span>
-      <span class="brand-ver">{{version_label}}</span>
     </a>
-
-    <button
-      class="nav-btn"
-      type="button"
-      id="nav-toggle"
-      aria-expanded="false"
-      aria-controls="site-nav"
-    ><span class="nav-btn-icon" aria-hidden="true"></span><span class="nav-btn-label">{{label_menu}}</span></button>
+    <a class="brand-ver" href="{{locale_path}}{{slug_changes}}/" title="{{label_version}}"><span class="visually-hidden">{{label_version}}: </span>{{version_label}}</a>
 
     <nav class="site-nav" id="site-nav" aria-label="{{label_nav}}">
       <ul class="nav-list">
         <li><a href="{{locale_path}}{{slug_install}}/">{{nav_start}}</a></li>
         <li><a href="{{locale_path}}{{slug_config}}/">{{nav_guides}}</a></li>
-        <li><a href="{{locale_path}}{{slug_ref}}/">{{nav_ref}}</a></li>
+        <li><a href="{{locale_path}}{{slug_search}}/">{{nav_concepts}}</a></li>
+        <li><a href="{{locale_path}}{{slug_api}}/">{{nav_ref}}</a></li>
         <li><a href="{{locale_path}}{{slug_changes}}/">{{nav_changes}}</a></li>
       </ul>
     </nav>
 
+    <!-- The one search field on every page. The theme ships its own search,
+         so the marker below tells the generator not to inject its
+         ssg-search-widget as well: one field, one results panel. -->
+    <div class="find" role="search" id="find" data-find data-replaces="ssg-search-widget"
+      data-engine="{{base_path}}assets/docs-search.js"
+      data-index="{{base_path}}assets/search-{{language}}.json"
+      data-answer="{{find_answer}}" data-answer-note="{{find_answer_note}}"
+      data-sources="{{find_sources}}" data-none="{{find_none}}" data-no-answer="{{find_no_answer}}"
+      data-count="{{find_count}}" data-hint="{{find_hint}}" data-results="{{find_results}}"
+      data-loading="{{find_loading}}">
+      <label class="visually-hidden" for="find-q">{{label_search}}</label>
+      <svg class="find-icon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 10.5A5.5 5.5 0 1 0 16 10.5A5.5 5.5 0 1 0 5 10.5Z"/><path d="M14.6 14.6L19 19"/></svg>
+      <input id="find-q" type="search" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="find-panel"
+        placeholder="{{search_placeholder}}" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+      <kbd class="find-key" data-kbd aria-hidden="true">Ctrl K</kbd>
+      <div class="find-panel" id="find-panel" hidden></div>
+    </div>
+
     <div class="masthead-tools">
-      <!-- Search trigger slot. The generator replaces this element with
-           its search button; main.js then adopts the button into this row. -->
-      <span data-ssg-search></span>
+      <button class="icon-btn" type="button" id="find-toggle" aria-expanded="false" aria-controls="find">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 10.5A5.5 5.5 0 1 0 16 10.5A5.5 5.5 0 1 0 5 10.5Z"/><path d="M14.6 14.6L19 19"/></svg>
+        <span class="visually-hidden">{{label_search}}</span>
+      </button>
       <details class="ap-lang">
       <summary class="ap-lang-toggle" title="{{label_langs}}">
-      <span class="ap-lang-globe">🌐</span>
+      <svg class="ap-lang-globe" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.64 16.75C2.51 13.06 3.44 8.35 6.83 5.76C10.21 3.16 14.99 3.47 18.01 6.49C21.03 9.51 21.34 14.29 18.74 17.67C16.15 21.06 11.44 21.99 7.75 19.86L4 21Z"/><path d="M12 4C8.2 8 8.2 17 12 21C15.8 17 15.8 8 12 4Z"/><path d="M3.5 12.5L20.5 12.5"/></svg>
       <span class="ap-lang-current">{{lang_code}}</span>
       <span class="visually-hidden">, {{lang_change}}</span>
       </summary>
@@ -46,6 +58,10 @@
         <span class="visually-hidden">{{label_theme}}</span>
         <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
         <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+      <button class="icon-btn nav-btn" type="button" id="nav-toggle" aria-expanded="false" aria-controls="site-nav">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 6.5L19.5 6.5"/><path d="M4.5 12.5L19.5 12.5"/><path d="M4.5 17.5L19.5 17.5"/></svg>
+        <span class="visually-hidden">{{label_menu}}</span>
       </button>
     </div>
   </div>
