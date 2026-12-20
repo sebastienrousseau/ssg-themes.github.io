@@ -37,7 +37,9 @@ The layouts contain no site name, logo, link or label. Every page sets them
 in front matter, which a build script can write for every page from one data
 file. The contract is `content/content.schema.toml`; the main keys:
 
-- `site_name`, `home_path`, `logo_url`, `logo_alt`, `favicon_url`, `og_image`
+- `site_name`, `home_path`, `logo_url` (the organisation logo in JSON-LD),
+  `favicon_url` (an SVG icon; empty uses the theme mark), `og_image`; the
+  header draws the theme mark from `assets/marks/`
 - `nav_items` (the `<li>` items of the menu), `lang_items` (one
   `<a class="ap-lang-item" lang="...">` per language), `lang_code`
 - `cta_href`, `cta_label` (the header call to action)

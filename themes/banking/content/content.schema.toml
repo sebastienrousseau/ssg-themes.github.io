@@ -58,7 +58,7 @@ required = true
 [[schemas.fields]]
 name = "favicon_url"
 type = "string"
-required = true
+required = false
 
 [[schemas.fields]]
 name = "og_image"
