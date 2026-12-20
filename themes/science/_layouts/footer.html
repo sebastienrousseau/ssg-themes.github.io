@@ -1,7 +1,16 @@
 <footer class="site-footer">
   <div class="container">
     <div class="footer-cols">
-      <div>
+      {{#if nav_science}}<div>
+        <h2>{{#if label_research}}{{label_research}}{{else}}Research{{/if}}</h2>
+        <ul>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/">{{#if label_features}}{{label_features}}{{else}}Features{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}methods/">{{#if label_methods}}{{label_methods}}{{else}}Methods{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}examples/">{{#if label_examples}}{{label_examples}}{{else}}Examples{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}benchmarks/">{{#if label_benchmarks}}{{label_benchmarks}}{{else}}Benchmarks{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}cite/">{{#if label_cite}}{{label_cite}}{{else}}Cite{{/if}}</a></li>
+        </ul>
+      </div>{{else}}<div>
         <h2>{{#if label_features}}{{label_features}}{{else}}Features{{/if}}</h2>
         <ul>
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_1_anchor}}">{{footer_feature_1_label}}</a></li>
@@ -11,14 +20,14 @@
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_5_anchor}}">{{footer_feature_5_label}}</a></li>
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/#{{footer_feature_6_anchor}}">{{footer_feature_6_label}}</a></li>
         </ul>
-      </div>
+      </div>{{/if}}
       <div>
         <h2>{{#if label_docs}}{{label_docs}}{{else}}Docs{{/if}}</h2>
         <ul>
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{#if label_getting_started}}{{label_getting_started}}{{else}}Getting started{{/if}}</a></li>
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}documentation/">{{#if label_api_guide}}{{label_api_guide}}{{else}}API guide{{/if}}</a></li>
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}migration/">{{#if label_migration}}{{label_migration}}{{else}}Migration{{/if}}</a></li>
-          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}benchmarks/">{{#if label_performance}}{{label_performance}}{{else}}Performance{{/if}}</a></li>
+          {{#if nav_science}}{{else}}<li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}benchmarks/">{{#if label_performance}}{{label_performance}}{{else}}Performance{{/if}}</a></li>{{/if}}
           {{#if manual_url}}<li><a href="{{manual_url}}">{{manual_label}}</a></li>{{/if}}
           {{#if api_docs_url}}<li><a href="{{api_docs_url}}">{{api_docs_label}}</a></li>{{/if}}
         </ul>

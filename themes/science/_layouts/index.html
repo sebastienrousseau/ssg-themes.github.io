@@ -1,6 +1,43 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="science-intro" aria-labelledby="hero-heading">
+{{#if plot_svg}}<section class="sci-hero" aria-labelledby="hero-heading">
+  <div class="container sci-hero-grid">
+    <div class="sci-hero-copy">
+      <p class="sci-release">{{#if version_label}}<a class="sci-version" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}changelog/">{{version_label}}</a> {{/if}}<span>{{eyebrow}}</span></p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      {{#if install_tab_1_cmd}}<div class="sci-install" data-tabs>
+        <div class="sci-tablist" data-label="{{install_label}}">
+          {{#if install_tab_1_cmd}}<button class="sci-tab" type="button" id="install-tab-1" data-controls="install-panel-1">{{install_tab_1_label}}</button>{{/if}}
+          {{#if install_tab_2_cmd}}<button class="sci-tab" type="button" id="install-tab-2" data-controls="install-panel-2">{{install_tab_2_label}}</button>{{/if}}
+          {{#if install_tab_3_cmd}}<button class="sci-tab" type="button" id="install-tab-3" data-controls="install-panel-3">{{install_tab_3_label}}</button>{{/if}}
+        </div>
+        {{#if install_tab_1_cmd}}<div class="sci-tabpanel" id="install-panel-1">
+            <p class="sci-tabpanel-label">{{install_tab_1_label}}</p>
+            <div class="sci-command"><pre><code id="install-cmd-1">{{install_tab_1_cmd}}</code></pre><button class="sci-copy" type="button" data-copy="install-cmd-1" data-done="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}">{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}</button></div>
+          </div>{{/if}}
+        {{#if install_tab_2_cmd}}<div class="sci-tabpanel" id="install-panel-2">
+            <p class="sci-tabpanel-label">{{install_tab_2_label}}</p>
+            <div class="sci-command"><pre><code id="install-cmd-2">{{install_tab_2_cmd}}</code></pre><button class="sci-copy" type="button" data-copy="install-cmd-2" data-done="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}">{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}</button></div>
+          </div>{{/if}}
+        {{#if install_tab_3_cmd}}<div class="sci-tabpanel" id="install-panel-3">
+            <p class="sci-tabpanel-label">{{install_tab_3_label}}</p>
+            <div class="sci-command"><pre><code id="install-cmd-3">{{install_tab_3_cmd}}</code></pre><button class="sci-copy" type="button" data-copy="install-cmd-3" data-done="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}">{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}</button></div>
+          </div>{{/if}}
+      </div>{{/if}}
+      <div class="cta-row">
+        <a class="btn btn-primary" href="{{hero_locale}}getting-started/">{{#if hero_start}}{{hero_start}}{{else}}Get started{{/if}}</a>
+        <a class="btn btn-secondary" href="{{hero_locale}}{{#if hero_more_href}}{{hero_more_href}}{{else}}features/{{/if}}">{{#if hero_more}}{{hero_more}}{{else}}Explore features{{/if}}</a>
+      </div>
+    </div>
+    <figure class="sci-figure">
+      <!-- plot_svg is inline SVG markup, printed as is; its role="img"
+           takes its name from the caption below (id fig-hero-cap). -->
+      {{!plot_svg}}
+      <figcaption id="fig-hero-cap">{{plot_caption}}</figcaption>
+    </figure>
+  </div>
+</section>{{else}}<section class="science-intro" aria-labelledby="hero-heading">
   <div class="container science-layout">
     <div class="science-copy">
       <p class="eyebrow">{{eyebrow}}</p>
@@ -21,8 +58,193 @@
     </figure>{{/if}}
   </div>
 </section>
+{{/if}}
 
-<section class="section section-partners" aria-labelledby="targets-heading">
+{{#if cell_heading}}<section class="section sci-section" id="first-run" aria-labelledby="first-run-heading">
+  <div class="container sci-split">
+    <div class="sci-head">
+      <p class="sci-eyebrow">{{cell_eyebrow}}</p>
+      <h2 id="first-run-heading">{{cell_heading}}</h2>
+      <p class="lead">{{cell_lead}}</p>
+    </div>
+    <figure class="sci-notebook">
+      <figcaption class="sci-notebook-bar"><span class="sci-file">{{cell_file}}</span></figcaption>
+      <div class="sci-cell">
+        <p class="sci-prompt">{{cell_in_label}}</p>
+        <!-- cell_code_html is pre-highlighted HTML (syn-* spans), printed as is. -->
+        <pre class="sci-code"><code>{{!cell_code_html}}</code></pre>
+      </div>
+      <div class="sci-cell sci-cell-out">
+        <p class="sci-prompt">{{cell_out_label}}</p>
+        <pre class="sci-code"><samp>{{cell_output}}</samp></pre>
+      </div>
+    </figure>
+  </div>
+</section>{{/if}}
+
+{{#if methods_heading}}<section class="section sci-section sci-band" id="methods" aria-labelledby="methods-heading">
+  <div class="container stack">
+    <div class="sci-head">
+      <p class="sci-eyebrow">{{methods_eyebrow}}</p>
+      <h2 id="methods-heading">{{methods_heading}}</h2>
+      <p class="lead">{{methods_lead}}</p>
+    </div>
+    <!-- Up to six tiles; the first is drawn twice the size. method_N_math
+         is MathML, which browsers render without a script. -->
+    <ul class="sci-bento">
+      {{#if method_1_title}}<li class="sci-tile sci-tile-lead">
+        <div class="sci-eq">{{!method_1_math}}</div>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}methods/#{{method_1_anchor}}">{{method_1_title}}</a></h3>
+        <p>{{method_1_text}}</p>
+      </li>{{/if}}
+      {{#if method_2_title}}<li class="sci-tile">
+        <div class="sci-eq">{{!method_2_math}}</div>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}methods/#{{method_2_anchor}}">{{method_2_title}}</a></h3>
+        <p>{{method_2_text}}</p>
+      </li>{{/if}}
+      {{#if method_3_title}}<li class="sci-tile">
+        <div class="sci-eq">{{!method_3_math}}</div>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}methods/#{{method_3_anchor}}">{{method_3_title}}</a></h3>
+        <p>{{method_3_text}}</p>
+      </li>{{/if}}
+      {{#if method_4_title}}<li class="sci-tile">
+        <div class="sci-eq">{{!method_4_math}}</div>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}methods/#{{method_4_anchor}}">{{method_4_title}}</a></h3>
+        <p>{{method_4_text}}</p>
+      </li>{{/if}}
+      {{#if method_5_title}}<li class="sci-tile">
+        <div class="sci-eq">{{!method_5_math}}</div>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}methods/#{{method_5_anchor}}">{{method_5_title}}</a></h3>
+        <p>{{method_5_text}}</p>
+      </li>{{/if}}
+      {{#if method_6_title}}<li class="sci-tile">
+        <div class="sci-eq">{{!method_6_math}}</div>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}methods/#{{method_6_anchor}}">{{method_6_title}}</a></h3>
+        <p>{{method_6_text}}</p>
+      </li>{{/if}}
+    </ul>
+  </div>
+</section>{{/if}}
+
+{{#if bench_heading}}<section class="section sci-section" id="benchmarks" aria-labelledby="benchmarks-heading">
+  <div class="container sci-split">
+    <div class="sci-head">
+      <p class="sci-eyebrow">{{bench_eyebrow}}</p>
+      <h2 id="benchmarks-heading">{{bench_heading}}</h2>
+      <p class="lead">{{bench_lead}}</p>
+    </div>
+    <div class="stack">
+      <figure class="sci-bench">
+        <figcaption><span class="sci-tag">{{bench_sample_label}}</span> {{bench_caption}}</figcaption>
+        <table>
+          <thead><tr><th scope="col">{{bench_col_name}}</th><th scope="col">{{bench_col_value}}</th></tr></thead>
+          <tbody>
+          {{#if bench_1_name}}<tr>
+            <th scope="row">{{bench_1_name}}</th>
+            <td><span class="sci-num">{{bench_1_value}}</span><svg class="sci-bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="{{bench_1_bar}}" height="10" /></svg></td>
+          </tr>{{/if}}
+          {{#if bench_2_name}}<tr>
+            <th scope="row">{{bench_2_name}}</th>
+            <td><span class="sci-num">{{bench_2_value}}</span><svg class="sci-bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="{{bench_2_bar}}" height="10" /></svg></td>
+          </tr>{{/if}}
+          {{#if bench_3_name}}<tr>
+            <th scope="row">{{bench_3_name}}</th>
+            <td><span class="sci-num">{{bench_3_value}}</span><svg class="sci-bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="{{bench_3_bar}}" height="10" /></svg></td>
+          </tr>{{/if}}
+          {{#if bench_4_name}}<tr>
+            <th scope="row">{{bench_4_name}}</th>
+            <td><span class="sci-num">{{bench_4_value}}</span><svg class="sci-bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="{{bench_4_bar}}" height="10" /></svg></td>
+          </tr>{{/if}}
+          {{#if bench_5_name}}<tr>
+            <th scope="row">{{bench_5_name}}</th>
+            <td><span class="sci-num">{{bench_5_value}}</span><svg class="sci-bar" viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="{{bench_5_bar}}" height="10" /></svg></td>
+          </tr>{{/if}}
+          </tbody>
+        </table>
+      </figure>
+      <dl class="sci-facts sci-facts-compact">
+        {{#if bench_method_1_label}}<div><dt>{{bench_method_1_label}}</dt><dd>{{bench_method_1_value}}</dd></div>{{/if}}
+        {{#if bench_method_2_label}}<div><dt>{{bench_method_2_label}}</dt><dd>{{bench_method_2_value}}</dd></div>{{/if}}
+        {{#if bench_method_3_label}}<div><dt>{{bench_method_3_label}}</dt><dd>{{bench_method_3_value}}</dd></div>{{/if}}
+        {{#if bench_method_4_label}}<div><dt>{{bench_method_4_label}}</dt><dd>{{bench_method_4_value}}</dd></div>{{/if}}
+      </dl>
+      {{#if bench_link}}<p><a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}benchmarks/">{{bench_link}}</a></p>{{/if}}
+    </div>
+  </div>
+</section>{{/if}}
+
+{{#if repro_heading}}<section class="section sci-section sci-band" id="reproduce" aria-labelledby="reproduce-heading">
+  <div class="container stack">
+    <div class="sci-head">
+      <p class="sci-eyebrow">{{repro_eyebrow}}</p>
+      <h2 id="reproduce-heading">{{repro_heading}}</h2>
+      <p class="lead">{{repro_lead}}</p>
+    </div>
+    <dl class="sci-facts">
+      {{#if repro_1_label}}<div><dt>{{repro_1_label}}</dt><dd>{{repro_1_value}}</dd></div>{{/if}}
+      {{#if repro_2_label}}<div><dt>{{repro_2_label}}</dt><dd>{{repro_2_value}}</dd></div>{{/if}}
+      {{#if repro_3_label}}<div><dt>{{repro_3_label}}</dt><dd>{{repro_3_value}}</dd></div>{{/if}}
+      {{#if repro_4_label}}<div><dt>{{repro_4_label}}</dt><dd>{{repro_4_value}}</dd></div>{{/if}}
+      {{#if repro_5_label}}<div><dt>{{repro_5_label}}</dt><dd>{{repro_5_value}}</dd></div>{{/if}}
+      {{#if repro_6_label}}<div><dt>{{repro_6_label}}</dt><dd>{{repro_6_value}}</dd></div>{{/if}}
+    </dl>
+  </div>
+</section>{{/if}}
+
+{{#if examples_heading}}<section class="section sci-section" id="notebooks" aria-labelledby="notebooks-heading">
+  <div class="container stack">
+    <div class="sci-head">
+      <p class="sci-eyebrow">{{examples_eyebrow}}</p>
+      <h2 id="notebooks-heading">{{examples_heading}}</h2>
+      <p class="lead">{{examples_lead}}</p>
+    </div>
+    <ul class="sci-gallery">
+      {{#if example_1_title}}<li class="sci-card">
+        <svg class="sci-thumb" viewBox="0 0 160 100" aria-hidden="true" focusable="false"><rect class="sci-thumb-frame" x="0.5" y="0.5" width="159" height="99" rx="6"/><g class="sci-thumb-dots"><circle cx="80.0" cy="35.3" r="2.2"/><circle cx="44.0" cy="64.7" r="2.2"/><circle cx="116.0" cy="15.8" r="2.2"/><circle cx="26.0" cy="45.1" r="2.2"/><circle cx="98.0" cy="74.4" r="2.2"/><circle cx="62.0" cy="25.6" r="2.2"/><circle cx="134.0" cy="54.9" r="2.2"/><circle cx="17.0" cy="84.2" r="2.2"/><circle cx="89.0" cy="9.3" r="2.2"/><circle cx="53.0" cy="38.6" r="2.2"/><circle cx="125.0" cy="67.9" r="2.2"/><circle cx="35.0" cy="19.0" r="2.2"/><circle cx="107.0" cy="48.4" r="2.2"/><circle cx="71.0" cy="77.7" r="2.2"/><circle cx="143.0" cy="28.8" r="2.2"/><circle cx="12.5" cy="58.1" r="2.2"/><circle cx="84.5" cy="87.5" r="2.2"/><circle cx="48.5" cy="12.5" r="2.2"/><circle cx="120.5" cy="41.9" r="2.2"/><circle cx="30.5" cy="71.2" r="2.2"/><circle cx="102.5" cy="22.3" r="2.2"/><circle cx="66.5" cy="51.6" r="2.2"/><circle cx="138.5" cy="81.0" r="2.2"/><circle cx="21.5" cy="32.1" r="2.2"/><circle cx="93.5" cy="61.4" r="2.2"/><circle cx="57.5" cy="90.7" r="2.2"/><circle cx="129.5" cy="7.1" r="2.2"/><circle cx="39.5" cy="36.4" r="2.2"/><circle cx="111.5" cy="65.8" r="2.2"/><circle cx="75.5" cy="16.9" r="2.2"/><circle cx="147.5" cy="46.2" r="2.2"/><circle cx="10.2" cy="75.5" r="2.2"/><circle cx="82.2" cy="26.6" r="2.2"/><circle cx="46.2" cy="56.0" r="2.2"/><circle cx="118.2" cy="85.3" r="2.2"/><circle cx="28.2" cy="10.3" r="2.2"/><circle cx="100.2" cy="39.7" r="2.2"/><circle cx="64.2" cy="69.0" r="2.2"/><circle cx="136.2" cy="20.1" r="2.2"/><circle cx="19.2" cy="49.5" r="2.2"/><circle cx="91.2" cy="78.8" r="2.2"/><circle cx="55.2" cy="29.9" r="2.2"/><circle cx="127.2" cy="59.2" r="2.2"/><circle cx="37.2" cy="88.6" r="2.2"/><circle cx="109.2" cy="13.6" r="2.2"/><circle cx="73.2" cy="42.9" r="2.2"/><circle cx="145.2" cy="72.3" r="2.2"/><circle cx="14.8" cy="23.4" r="2.2"/><circle cx="86.8" cy="52.7" r="2.2"/><circle cx="50.8" cy="82.0" r="2.2"/><circle cx="122.8" cy="33.2" r="2.2"/><circle cx="32.8" cy="62.5" r="2.2"/><circle cx="104.8" cy="91.8" r="2.2"/><circle cx="68.8" cy="8.2" r="2.2"/><circle cx="140.8" cy="37.5" r="2.2"/><circle cx="23.8" cy="66.8" r="2.2"/><circle cx="95.8" cy="18.0" r="2.2"/><circle cx="59.8" cy="47.3" r="2.2"/><circle cx="131.8" cy="76.6" r="2.2"/><circle cx="41.8" cy="27.7" r="2.2"/><circle cx="113.8" cy="57.1" r="2.2"/><circle cx="77.8" cy="86.4" r="2.2"/><circle cx="149.8" cy="11.4" r="2.2"/><circle cx="9.1" cy="40.8" r="2.2"/></g></svg>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}examples/#{{example_1_anchor}}">{{example_1_title}}</a></h3>
+        <p>{{example_1_text}}</p>
+      </li>{{/if}}
+      {{#if example_2_title}}<li class="sci-card">
+        <svg class="sci-thumb" viewBox="0 0 160 100" aria-hidden="true" focusable="false"><rect class="sci-thumb-frame" x="0.5" y="0.5" width="159" height="99" rx="6"/><line class="sci-thumb-axis" x1="8" y1="21.6" x2="152" y2="21.6"/><polyline class="sci-thumb-line" points="8.0,21.6 9.8,23.3 11.6,20.0 13.4,21.5 15.2,23.4 17.0,29.3 18.8,30.6 20.6,23.6 22.4,21.0 24.2,14.4 26.0,12.9 27.8,10.4 29.6,9.2 31.4,19.7 33.2,14.3 35.0,11.1 36.8,8.0 38.6,18.7 40.4,29.6 42.2,35.2 44.0,38.2 45.8,36.3 47.6,36.5 49.4,33.3 51.2,37.3 53.0,35.4 54.8,32.9 56.6,37.0 58.4,26.2 60.2,22.7 62.0,15.2 63.8,19.1 65.6,23.8 67.4,25.9 69.2,26.6 71.0,22.6 72.8,21.0 74.6,23.9 76.4,29.9 78.2,33.2 80.0,25.5 81.8,30.6 83.6,29.0 85.4,26.3 87.2,35.7 89.0,35.4 90.8,27.2 92.6,39.9 94.4,41.9 96.2,42.6 98.0,47.7 99.8,44.6 101.6,45.0 103.4,54.2 105.2,49.0 107.0,44.8 108.8,38.8 110.6,29.7 112.4,27.5 114.2,26.7 116.0,34.9 117.8,31.0 119.6,34.9 121.4,37.7 123.2,45.7 125.0,51.8 126.8,55.1 128.6,47.0 130.4,59.8 132.2,69.0 134.0,67.5 135.8,58.4 137.6,54.7 139.4,66.7 141.2,82.6 143.0,80.3 144.8,84.9 146.6,92.0 148.4,85.8 150.2,78.9 152.0,77.9"/></svg>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}examples/#{{example_2_anchor}}">{{example_2_title}}</a></h3>
+        <p>{{example_2_text}}</p>
+      </li>{{/if}}
+      {{#if example_3_title}}<li class="sci-card">
+        <svg class="sci-thumb" viewBox="0 0 160 100" aria-hidden="true" focusable="false"><rect class="sci-thumb-frame" x="0.5" y="0.5" width="159" height="99" rx="6"/><g class="sci-thumb-bars"><rect x="10.0" y="12.0" width="9.8" height="80.0"/><rect x="21.8" y="36.9" width="9.8" height="55.1"/><rect x="33.6" y="57.5" width="9.8" height="34.5"/><rect x="45.4" y="68.9" width="9.8" height="23.1"/><rect x="57.2" y="76.6" width="9.8" height="15.4"/><rect x="69.0" y="81.8" width="9.8" height="10.2"/><rect x="80.8" y="85.5" width="9.8" height="6.5"/><rect x="92.6" y="87.3" width="9.8" height="4.7"/><rect x="104.4" y="88.8" width="9.8" height="3.2"/><rect x="116.2" y="90.2" width="9.8" height="1.8"/><rect x="128.0" y="90.6" width="9.8" height="1.4"/><rect x="139.8" y="90.3" width="9.8" height="1.7"/></g></svg>
+        <h3><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}examples/#{{example_3_anchor}}">{{example_3_title}}</a></h3>
+        <p>{{example_3_text}}</p>
+      </li>{{/if}}
+    </ul>
+  </div>
+</section>{{/if}}
+
+{{#if cite_heading}}<section class="section sci-section sci-band" id="cite" aria-labelledby="cite-heading">
+  <div class="container sci-split">
+    <div class="sci-head">
+      <p class="sci-eyebrow">{{cite_eyebrow}}</p>
+      <h2 id="cite-heading">{{cite_heading}}</h2>
+      <p class="lead">{{cite_lead}}</p>
+    </div>
+    <div class="stack">
+      <figure class="sci-bibtex">
+        <figcaption class="sci-notebook-bar"><span class="sci-file">{{cite_file}}</span><button class="sci-copy" type="button" data-copy="cite-bibtex" data-done="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}">{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}</button></figcaption>
+        <pre class="sci-code"><code id="cite-bibtex">{{cite_bibtex}}</code></pre>
+      </figure>
+      {{#if papers_heading}}<div class="sci-papers">
+        <h3>{{papers_heading}} <span class="sci-tag">{{papers_tag}}</span></h3>
+        <ol class="sci-refs">
+          {{#if paper_1}}<li>{{paper_1}}</li>{{/if}}
+          {{#if paper_2}}<li>{{paper_2}}</li>{{/if}}
+          {{#if paper_3}}<li>{{paper_3}}</li>{{/if}}
+        </ol>
+      </div>{{/if}}
+    </div>
+  </div>
+</section>{{/if}}
+
+<!-- The sections below are the original home page. Each prints only when
+     its heading key is set, so a site that sets them is unchanged. -->
+{{#if platform_1}}<section class="section section-partners" aria-labelledby="targets-heading">
   <div class="container">
     <h2 class="section-label" id="targets-heading">{{#if label_platforms}}{{label_platforms}}{{else}}Platforms and targets{{/if}}</h2>
     <ul class="partners">
@@ -34,8 +256,9 @@
     </ul>
   </div>
 </section>
+{{/if}}
 
-<section class="section" id="features" aria-labelledby="features-heading">
+{{#if features_heading}}<section class="section" id="features" aria-labelledby="features-heading">
   <div class="container stack">
     <div class="section-head">
       <p class="eyebrow">{{#if label_what_it_does}}{{label_what_it_does}}{{else}}What it does{{/if}}</p>
@@ -82,8 +305,9 @@
     </div>
   </div>
 </section>
+{{/if}}
 
-<section class="section section-soft" id="{{highlights_id}}" aria-labelledby="{{highlights_id}}-heading">
+{{#if highlights_heading}}<section class="section section-soft" id="{{highlights_id}}" aria-labelledby="{{highlights_id}}-heading">
   <div class="container stack">
     <div class="section-head">
       <p class="eyebrow">{{highlights_eyebrow}}</p>
@@ -112,8 +336,9 @@
     </div>
   </div>
 </section>
+{{/if}}
 
-<section class="section section-dark" id="developers" aria-labelledby="dev-heading">
+{{#if install_heading}}<section class="section section-dark" id="developers" aria-labelledby="dev-heading">
   <div class="container dev-grid">
     <div class="dev-copy stack">
       <p class="eyebrow eyebrow-clay">{{#if label_install}}{{label_install}}{{else}}Install{{/if}}</p>
@@ -138,8 +363,9 @@
     </figure>
   </div>
 </section>
+{{/if}}
 
-<section class="section" id="trust" aria-labelledby="trust-heading">
+{{#if trust_heading}}<section class="section" id="trust" aria-labelledby="trust-heading">
   <div class="container">
     <div class="card governance-card">
       <div class="stack">
@@ -172,8 +398,9 @@
     </div>
   </div>
 </section>
+{{/if}}
 
-<section class="section section-soft" id="scale" aria-labelledby="scale-heading">
+{{#if scale_heading}}<section class="section section-soft" id="scale" aria-labelledby="scale-heading">
   <div class="container stack">
     <div class="section-head section-head-centred">
       <p class="eyebrow">{{#if label_in_numbers}}{{label_in_numbers}}{{else}}In numbers{{/if}}</p>
@@ -215,8 +442,9 @@
     </ul>
   </div>
 </section>
+{{/if}}
 
-<section class="section">
+<section class="section sci-closing">
   <div class="container stack">
     <div class="prose">{{!content}}</div>
     <div class="cta-row">

@@ -1,8 +1,8 @@
 ---
-name: "Entropy"
-short_name: "Entropy"
-title: "Qui maintient la bibliothèque de hasard | Entropy"
-description: "Qui écrit Entropy, l'exemple de bibliothèque de nombres aléatoires pour Rust, ce que ses versions promettent sur les suites à graine fixe."
+name: "Varilo"
+short_name: "Varilo"
+title: "Qui maintient la bibliothèque de hasard | Varilo"
+description: "Qui écrit Varilo, l'exemple de bibliothèque de nombres aléatoires pour Rust, ce que ses versions promettent sur les suites à graine fixe."
 keywords: "à propos, bibliothèque de nombres aléatoires, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,11 +13,11 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "L'équipe et les engagements d'Entropy"
+headline: "L'équipe et les engagements de Varilo"
 lead: "Une bibliothèque de nombres aléatoires pour Rust, maintenue en public, avec une règle de version pensée pour les suites reproductibles."
-brand_name: "Entropy"
+brand_name: "Varilo"
 brand_id: "your-library"
-product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
 product_language: "Rust"
 product_license: "[\"https://opensource.org/licenses/MIT\"]"
@@ -30,8 +30,17 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Entropy est un logiciel libre sous licence MIT."
+licence_note: "Varilo est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
+nav_science: "true"
+version_label: "v1.1.0"
+label_methods: "Méthodes"
+label_examples: "Exemples"
+label_benchmarks: "Mesures"
+label_cite: "Citer"
+label_research: "Recherche"
+label_copy: "Copier"
+label_copied: "Copié"
 nav_feature_1_anchor: "un-generateur-par-defaut-rapide"
 nav_feature_1_title: "Un défaut rapide"
 nav_feature_1_desc: "Un petit état, amorcé par le système d'exploitation."
@@ -64,7 +73,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Entropy"
+label_home: "Accueil de Varilo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -107,25 +116,25 @@ label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
 label_platforms: "Plateformes et cibles"
 ---
-## Qui maintient Entropy ?
+## Qui maintient Varilo ?
 
 Les mainteneurs d'Example Co, une entreprise fictive qui tient lieu
-d'équipe réelle dans cet exemple, relisent et publient Entropy. Des
+d'équipe réelle dans cet exemple, relisent et publient Varilo. Des
 contributeurs extérieurs ajoutent des moteurs, des lois de probabilité et
 des corrections, et le dépôt les cite tous.
 
 ## Où trouver quoi ?
 
 - Le code, écrit en Rust et publié sous licence MIT, se trouve dans le
-  [dépôt du code source d'Entropy](https://example.com/your-library/source/).
+  [dépôt du code source de Varilo](https://example.com/your-library/source/).
 - Chaque type et chaque méthode publics sont décrits dans la
-  [référence de l'API d'Entropy](https://example.com/your-library/api/).
+  [référence de l'API de Varilo](https://example.com/your-library/api/).
 - Les questions passent par la [page contact](/fr/contact/) ; les faiblesses
   du moteur sûr, par la [page sécurité](/fr/security/).
 
 ## Que promet un numéro de version ?
 
-Entropy suit le versionnage sémantique, avec une règle de plus : tout
+Varilo suit le versionnage sémantique, avec une règle de plus : tout
 changement des nombres produits par une graine donnée figure dans
 l'[historique des versions](/fr/changelog/) et dans le
 [guide de migration](/fr/migration/), même si l'API ne change pas. Les

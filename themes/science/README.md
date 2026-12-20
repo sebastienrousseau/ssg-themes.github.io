@@ -1,6 +1,6 @@
 # Science
 
-A site-tier theme for an open-source random-number library: one base layout with a sticky top bar and mega-panel menus, a hero home page, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample content describes a fictional random-number library, also named Entropy, from a fictional publisher, Example Co; crate names and URLs use the placeholder `your-library`.
+A site-tier theme for a scientific or numerical software library. The home page opens on a captioned figure (an inline SVG plot) beside the install command, then numbered sections for a notebook-style first run, the methods set in MathML, a benchmark table that carries its method, reproducibility facts, worked examples and a BibTeX block to copy. Content pages, a contact form and a 404 share one layout with a translucent masthead on paper and ink tokens gated at WCAG AAA. The sample content describes a fictional random-sampling library, Varilo, from a fictional publisher, Example Co; crate names and URLs use the placeholder `your-library`, and every benchmark, citation and paper on the demo is labelled as sample data.
 
 - **Demo:** <https://themes.static-site-generator.com/science/>
 - **Licence:** MIT, sample content included
@@ -17,7 +17,7 @@ A site-tier theme for an open-source random-number library: one base layout with
 | `_layouts/styles.css`, `skeletonic.min.css` | Tokens and components; Skeletonic CSS |
 | `_layouts/main.js`, `theme-init.js` | Menu disclosure and the light, dark and system theme control |
 
-`content/` holds seventeen sample pages in English, each with a French translation. The documentation guide lives at `/documentation/`.
+`content/` holds twenty sample pages in English, each with a French translation, including `methods/` (MathML equations), `examples/` and `cite/`. The documentation guide lives at `/documentation/`.
 
 ## Branding a site
 
@@ -49,6 +49,24 @@ The layouts hold no site, product or person names. A site brands them with front
 Pages with `layout: contact` also set `form_action`, the URL the form posts to.
 
 The home page (`layout: index`) sets its own copy: `stage_1_*` to `stage_3_*` (the three decorative hero cards; `stage_2_note` is optional), `platform_1` to `platform_5`, `features_heading`, `feature_1_*` to `feature_6_*` (`_title`, `_text`, `_anchor`, `_link`), `highlights_id`, `highlights_eyebrow`, `highlights_heading`, `highlights_lead`, `highlight_1_*` to `highlight_3_*` (`_tag`, `_title`, `_text`, `_href`, `_link`), `install_heading`, `install_lead`, `install_label`, `install_1`, `install_2`, `code_html` (pre-highlighted HTML with `syn-*` spans), `trust_heading`, `trust_lead`, `trust_text`, `trust_cta`, `metric_1_*` to `metric_4_*` and `stat_1_*` to `stat_4_*` (`_label`, `_value`), `scale_heading`, `scale_lead`, `stream_label` and `stream_1` to `stream_12` (unset ones are skipped).
+
+### Research navigation and home sections
+
+Set `nav_science: "true"` on every page to switch the header to five links (Docs, Methods, Examples, Benchmarks, Cite), a source-code icon (`repo_url`, `repo_label`) and a Get started button carrying `version_label`, and to replace the footer's Features column with a Research column. The site then needs the pages `methods/`, `examples/`, `benchmarks/` and `cite/`; `nav_methods`, `nav_examples`, `nav_benchmarks` and `nav_cite` mark the current one. Without `nav_science` the header and footer print exactly as before.
+
+The home page prints each section below only when its first key is set, and prints the original sections (`platform_1`, `features_heading`, `highlights_heading`, `install_heading`, `trust_heading`, `scale_heading`) only when theirs are set, so a site can use either set or both.
+
+| Section | Keys |
+| --- | --- |
+| Hero figure (replaces the original hero when set) | `plot_svg` (inline SVG; give it `role="img"` and `aria-labelledby="fig-hero-cap"`), `plot_caption`, `version_label`, `hero_more_href`, `install_label`, `install_tab_1_*` to `install_tab_3_*` (`_label`, `_cmd`) |
+| First run | `cell_eyebrow`, `cell_heading`, `cell_lead`, `cell_file`, `cell_in_label`, `cell_out_label`, `cell_code_html` (pre-highlighted, `syn-*` spans), `cell_output` |
+| Methods | `methods_eyebrow`, `methods_heading`, `methods_lead`, `method_1_*` to `method_6_*` (`_title`, `_text`, `_anchor` on `methods/`, `_math` as MathML) |
+| Benchmarks | `bench_eyebrow`, `bench_heading`, `bench_lead`, `bench_sample_label`, `bench_caption`, `bench_col_name`, `bench_col_value`, `bench_1_*` to `bench_5_*` (`_name`, `_value`, `_bar` from 0 to 100), `bench_method_1_*` to `bench_method_4_*` (`_label`, `_value`), `bench_link` |
+| Reproducibility | `repro_eyebrow`, `repro_heading`, `repro_lead`, `repro_1_*` to `repro_6_*` (`_label`, `_value`) |
+| Examples | `examples_eyebrow`, `examples_heading`, `examples_lead`, `example_1_*` to `example_3_*` (`_title`, `_text`, `_anchor` on `examples/`) |
+| Cite | `cite_eyebrow`, `cite_heading`, `cite_lead`, `cite_file`, `cite_bibtex`, `papers_heading`, `papers_tag`, `paper_1` to `paper_3` |
+
+Front matter that holds `{`, `}` or `=` (BibTeX, code) must write them as `\u007b`, `\u007d` and `\u003d`: the generator reads a block containing a raw brace as TOML.
 
 Every value is printed unescaped, so write `&amp;` and `&lt;` where HTML needs them. The template engine sees only the page's own front matter, so the site-wide keys go in every page; a key left out prints as nothing, and the keys marked required are enforced by `content/content.schema.toml`.
 
@@ -107,6 +125,13 @@ French samples in `content/fr/` set every one).
 | `label_theme_light` | Light |
 | `label_theme_system` | System |
 | `label_what_it_does` | What it does |
+| `label_research` | Research |
+| `label_methods` | Methods |
+| `label_examples` | Examples |
+| `label_benchmarks` | Benchmarks |
+| `label_cite` | Cite |
+| `label_copy` | Copy |
+| `label_copied` | Copied |
 
 ## Known limits
 
