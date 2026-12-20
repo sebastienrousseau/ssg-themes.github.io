@@ -1,5 +1,5 @@
 ---
-name: "Hearth"
+name: "Larchwood"
 short_name: "HE"
 title: "About the theme | Ecommerce furniture catalogue theme"
 description: "What the Ecommerce furniture catalogue theme is for, how it pairs photographs with CSS-drawn icons, and why it puts sizes and care first."
@@ -17,16 +17,16 @@ form_origin: "https://example.com"
 theme_style: "style-ecommerce"
 theme_colour: "#7b3f00"
 brand_mark: "H"
-footer_note: "Useful furniture, honest materials and rooms made to be lived in. Hearth is a fictional maker."
+footer_note: "Useful furniture, honest materials and rooms made to be lived in. Larchwood is a fictional maker."
 cta_primary: "Ask about a piece"
-eyebrow: "About Hearth"
+eyebrow: "About the theme"
 headline: "Good furniture explains itself."
-lead: "Hearth pairs an airy catalogue with the practical information people need before a large purchase."
+lead: "The Ecommerce theme pairs an airy catalogue with the practical information people need before a large purchase."
 locale_path: "/ecommerce/"
 base_path: "/ecommerce/"
 en_current: ' aria-current="true"'
 fr_current: ""
-label_home: "Hearth home"
+label_home: "Larchwood home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -49,7 +49,7 @@ label_skip: "Skip to main content"
 translation_key: "about"
 ---
 
-## What Hearth is for
+## What the theme is for
 
 Ecommerce is a catalogue theme for furniture makers, upholsterers and interior
 studios. The home page opens on a room-scale photograph under the maker's
@@ -78,6 +78,6 @@ contrast gate.
 
 ## The sample brand
 
-Hearth, its pieces and the review on the home page are invented for this
+Larchwood, its pieces and the review on the home page are invented for this
 demonstration. Replace them with your own range and with reviews you have
 permission to publish.

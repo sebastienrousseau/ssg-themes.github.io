@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Privacy on the site and in your keys | Enclave"
-description: "What the Enclave website stores about you, what happens to a contact message, and why the library never sends keys or secrets anywhere."
+name: "Lattis"
+short_name: "Lattis"
+title: "Privacy on the site and in your keys | Lattis"
+description: "What the Lattis website stores about you, what happens to a contact message, and why the library never sends keys or secrets anywhere."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "What Enclave sees, on the site and in your program"
+headline: "What Lattis sees, on the site and in your program"
 lead: "The site stores one preference. The library sees your keys only in memory, and wipes them when they are dropped."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave is free software under the MIT licence."
+licence_note: "Lattis is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -78,6 +78,6 @@ used only to answer you.
 
 ## The library
 
-Enclave makes no network requests. Keys and shared secrets stay in your
+Lattis makes no network requests. Keys and shared secrets stay in your
 process: decapsulation keys and shared secrets are overwritten when dropped
 and print as `[REDACTED]`, so they do not end up in logs by accident.

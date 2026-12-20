@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Ask the cryptography library maintainers | Enclave"
-description: "How to contact the Enclave maintainers: public issues for interoperability bugs, a private channel for vulnerabilities, a form for everything else."
+name: "Lattis"
+short_name: "Lattis"
+title: "Ask the cryptography library maintainers | Lattis"
+description: "How to contact the Lattis maintainers: public issues for interoperability bugs, a private channel for vulnerabilities, a form for everything else."
 keywords: "contact, support, feedback"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Contact the Enclave team"
+headline: "Contact the Lattis team"
 lead: "A suspected vulnerability must never go in a public issue. For everything else, choose the channel below."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave is free software under the MIT licence."
+licence_note: "Lattis is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -67,6 +67,6 @@ form_action: "https://example.com/forms/contact"
   tracker.
 - **Keys or ciphertexts that do not interoperate with another FIPS 203
   implementation:** open an issue in the
-  [Enclave source repository](https://example.com/your-library/source/), with
+  [Lattis source repository](https://example.com/your-library/source/), with
   the parameter set and the other implementation's name.
 - **Anything else:** use the form below, or write to hello@example.com.

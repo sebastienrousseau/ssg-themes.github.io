@@ -1,7 +1,7 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Serveur MCP en lecture seule pour agents | Fleet"
+name: "Shoal"
+short_name: "Shoal"
+title: "Serveur MCP en lecture seule pour agents | Shoal"
 description: "Le serveur MCP de l'outil d'exemple : vos clones locaux, servis en lecture seule aux agents de code."
 keywords: "serveur mcp, agent de code, dépôts locaux, lecture seule"
 author: "SSG Theme Suite"
@@ -14,12 +14,12 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Serveur MCP"
 headline: "Votre espace de travail local, servi aux agents de code"
-lead: "fleet mcp donne à un agent tous les clones de la machine à chercher et lire, sans rien écrire sauf si vous l'autorisez."
-brand_name: "Fleet"
-brand_word: "Fleet"
+lead: "shoal mcp donne à un agent tous les clones de la machine à chercher et lire, sans rien écrire sauf si vous l'autorisez."
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Fleet"
+label_home: "Accueil de Shoal"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -139,7 +139,7 @@ label_in_numbers: "En chiffres"
 ## Le démarrer
 
 ```bash
-fleet mcp
+shoal mcp
 ```
 
 Indiquez cette commande à votre client MCP. Il parle MCP sur l'entrée et

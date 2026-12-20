@@ -1,9 +1,9 @@
 ---
-name: "Steward"
+name: "Fairholm"
 short_name: "ST"
-title: "À propos de Steward | Thème de conseil financier"
-description: "Les principes de gouvernance, de preuve et de responsabilité qui sous-tendent le thème de conseil financier Steward."
-keywords: "à propos de Steward, site de conseil financier, gestion de patrimoine"
+title: "À propos du thème Advisor | Conseil financier"
+description: "Les principes de gouvernance, de preuve et de responsabilité qui sous-tendent le thème de conseil financier Advisor."
+keywords: "à propos de Fairholm, site de conseil financier, gestion de patrimoine"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "page"
@@ -19,9 +19,9 @@ theme_colour: "#113e34"
 brand_mark: "S"
 footer_note: "Une gestion indépendante, pour des capitaux destinés à durer au-delà d'un cycle de marché."
 cta_primary: "Prendre rendez-vous"
-eyebrow: "À propos de Steward"
+eyebrow: "À propos de Fairholm"
 headline: "Expliquer avant de recommander."
-lead: "Steward donne à chaque recommandation son raisonnement, et rend le risque visible avant l'engagement."
+lead: "Fairholm donne à chaque recommandation son raisonnement, et rend le risque visible avant l'engagement."
 ui_who_we_help: "Qui nous accompagnons"
 ui_services: "Services"
 ui_approach: "Approche"
@@ -63,7 +63,7 @@ ste_explore_corporate_advisory: "Découvrir le conseil aux entreprises"
 ste_make_complex_capital_accountable: "Rendre des comptes sur des capitaux complexes."
 ste_align_portfolio_construction_risk: "Aligner construction de portefeuille, contrôles du risque et reporting aux parties prenantes sur un mandat explicite."
 ste_review_illustrative_evidence: "Consulter les preuves illustratives"
-ste_the_steward_doctrine: "La doctrine Steward"
+ste_the_steward_doctrine: "La doctrine Fairholm"
 ste_independent_stewardship_across_market: "Une gestion indépendante à travers les cycles de marché."
 ste_the_first_obligation_is: "« La première obligation n'est pas de prédire chaque marché. C'est de rendre explicable chaque décision qui engage. »"
 ste_core_disciplines: "Disciplines principales"
@@ -119,7 +119,7 @@ ste_cross_border_team_assembled: "Une équipe transfrontalière constituée auto
 ste_illustrative_profile_and_credentials: "Profil et références illustratifs pour ce thème de démonstration ; à remplacer avant la mise en ligne."
 ste_illustrative_client_perspective: "Point de vue client (exemple)"
 ste_a_clear_first_step: "Une première étape claire"
-ste_tell_us_what_you: "Dites-nous ce que vous avez à arbitrer. Nous vous dirons qui doit participer, quoi préparer et si Steward est le bon interlocuteur."
+ste_tell_us_what_you: "Dites-nous ce que vous avez à arbitrer. Nous vous dirons qui doit participer, quoi préparer et si Fairholm est le bon interlocuteur."
 ste_common_client_needs: "Besoins fréquents"
 ste_illustrative_firm_proof: "Éléments de preuve (exemple)"
 ui_services_2: "Services"
@@ -136,7 +136,7 @@ slug_about: "a-propos"
 
 ## Pensé pour une information qui engage
 
-Steward s'adresse aux organisations qui doivent faire valoir leur expertise
+Le thème Advisor s'adresse aux organisations qui doivent faire valoir leur expertise
 sans transformer la confiance en mise en scène. Sa hiérarchie associe des
 titres éditoriaux à empattements, des libellés opérationnels compacts, des
 blancs assumés et une grille stricte.

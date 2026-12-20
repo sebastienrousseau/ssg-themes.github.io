@@ -1,9 +1,9 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "Conditions d'utilisation de la démo | Keystone"
-description: "Les conditions du site d'exemple Keystone : des noms de paquet fictifs, des exemples d'API illustratifs et la licence MIT du thème et de ses textes."
-keywords: "conditions d'utilisation keystone, licence mit"
+name: "Voussoir"
+short_name: "Voussoir"
+title: "Conditions d'utilisation de la démo | Voussoir"
+description: "Les conditions du site d'exemple Voussoir : des noms de paquet fictifs, des exemples d'API illustratifs et la licence MIT du thème et de ses textes."
+keywords: "conditions d'utilisation voussoir, licence mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation de Keystone"
+headline: "Conditions d'utilisation de Voussoir"
 lead: "Les règles d'un site de démonstration pour une bibliothèque JavaScript qui n'est pas publiée."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -81,7 +81,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Keystone"
+label_home: "Accueil de Voussoir"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -118,7 +118,7 @@ label_in_numbers: "En chiffres"
 ---
 ## Périmètre
 
-Ces conditions couvrent le site d'exemple Keystone : des pages qui
+Ces conditions couvrent le site d'exemple Voussoir : des pages qui
 décrivent une bibliothèque JavaScript fictive. Le nom de paquet
 `your-library` et les commandes qui l'installent sont des exemples,
 sans paquet publié derrière.
@@ -137,5 +137,5 @@ de la licence avec votre copie.
 
 ## Les noms
 
-Keystone en tant que bibliothèque, et son éditeur Example Co, sont
+Voussoir en tant que bibliothèque, et son éditeur Example Co, sont
 inventés pour cette démonstration.

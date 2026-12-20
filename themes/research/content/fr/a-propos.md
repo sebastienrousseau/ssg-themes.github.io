@@ -1,9 +1,9 @@
 ---
-name: "Atlas"
+name: "Penwick"
 short_name: "AT"
-title: "Règles éditoriales et structure | Atlas"
-description: "La politique de correction et les règles de sourçage qu’Atlas fournit en modèle, et la façon dont ses gabarits et ses jetons sont construits."
-keywords: "atlas à propos, règles éditoriales, politique de correction"
+title: "Règles éditoriales et structure | Penwick"
+description: "La politique de correction et les règles de sourçage que le thème Research fournit en modèle, et la façon dont ses gabarits et ses jetons sont construits."
+keywords: "penwick à propos, règles éditoriales, politique de correction"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

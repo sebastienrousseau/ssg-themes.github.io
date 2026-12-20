@@ -1,6 +1,6 @@
 ---
-name: "Relay"
-short_name: "Relay"
+name: "Plumbline"
+short_name: "Plumbline"
 title: "App : thème pour une application de diagnostic MCP"
 description: "Un thème mesuré pour les outils de vérification : barème de sévérité, tableaux de preuves et en-tête de relevé qui affiche le verdict d'abord."
 keywords: "thème diagnostic, vérification, SSG"
@@ -62,7 +62,7 @@ locale_path: "/app/fr/"
 base_path: "/app/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil Relay"
+label_home: "Accueil Plumbline"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"

@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "How this cryptography site is built | Enclave"
-description: "The Enclave site is built by Static Site Generator from Markdown, with a strict content security policy and Subresource Integrity on every asset."
+name: "Lattis"
+short_name: "Lattis"
+title: "How this cryptography site is built | Lattis"
+description: "The Lattis site is built by Static Site Generator from Markdown, with a strict content security policy and Subresource Integrity on every asset."
 keywords: "static site generator, ssg, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "How the Enclave site is made"
+headline: "How the Lattis site is made"
 lead: "A cryptography library's site should not load code it cannot vouch for. This one is static, pinned and checked."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave is free software under the MIT licence."
+licence_note: "Lattis is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -83,6 +83,6 @@ blocks the deploy.
 
 ## Reusing the theme
 
-Enclave is part of the
+Lattis is part of the
 [SSG themes gallery](https://themes.static-site-generator.com/). Replace the
 sample library with your own to use it.

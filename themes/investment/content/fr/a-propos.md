@@ -1,7 +1,7 @@
 ---
-name: "Covenant"
+name: "Halverton"
 short_name: "CO"
-title: "À propos du thème | thème capital-investissement Covenant"
+title: "À propos du thème | thème capital-investissement Investment"
 description: "À quoi sert le thème Investment pour le capital-investissement, comment fonctionne sa grille noir, ivoire et rouge, et ses chiffres prudents."
 keywords: "thème Investment, site de fonds d'investissement, transparence"
 author: "SSG Theme Suite"
@@ -17,16 +17,16 @@ form_origin: "https://example.com"
 theme_style: "style-investment"
 theme_colour: "#090909"
 brand_mark: "C"
-footer_note: "Actionnariat patient, discipline opérationnelle et partenariat responsable. Covenant Capital est une société fictive ; rien ici n'est un conseil en investissement."
+footer_note: "Actionnariat patient, discipline opérationnelle et partenariat responsable. Halverton Capital est une société fictive ; rien ici n'est un conseil en investissement."
 cta_primary: "Parler à l'équipe"
-eyebrow: "À propos de Covenant"
+eyebrow: "À propos du thème"
 headline: "La rigueur comme parti pris graphique."
-lead: "Covenant traite l'information financière comme un objet éditorial : affirmée dans la forme, prudente dans le propos."
+lead: "Le thème Investment traite l'information financière comme un objet éditorial : affirmée dans la forme, prudente dans le propos."
 locale_path: "/investment/fr/"
 base_path: "/investment/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil Covenant"
+label_home: "Accueil Halverton"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"
@@ -49,7 +49,7 @@ label_skip: "Aller au contenu principal"
 translation_key: "about"
 ---
 
-## À quoi sert Covenant
+## À quoi sert ce thème
 
 Investment est un thème de site pour les sociétés de capital-investissement,
 d'infrastructure et de capital privé. La page d'accueil présente le profil de
@@ -81,6 +81,6 @@ construction.
 
 ## La société d'exemple
 
-Covenant Capital, son fonds, ses participations, ses chiffres et ses
+Halverton Capital, son fonds, ses participations, ses chiffres et ses
 citations sont inventés pour cette démonstration. Remplacez-les par vos
 propres informations validées avant de publier.

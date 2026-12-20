@@ -3,11 +3,11 @@
  */
 /* Browser demo: the engine.
  *
- * Loads a Python runtime (Pyodide, WebAssembly) and the remit library
+ * Loads a Python runtime (Pyodide, WebAssembly) and the virel library
  * itself from this origin, then runs the library's own validation,
  * scheme rules, XML generation and official-XSD gate on the records the
  * page hands over. Nothing here talks to any other host: every URL is a
- * same-origin path listed in /pyodide/remit-runtime.json.
+ * same-origin path listed in /pyodide/virel-runtime.json.
  *
  * Exports are environment-agnostic (browser or Node) so the same code is
  * exercised by tests/engine.integration.mjs against the vendored runtime.
@@ -24,15 +24,15 @@ export const PYODIDE_PACKAGES = [
 /** The Python side. One module, three entry points: warm, run, version. */
 export const BRIDGE = `
 import json
-import remit
+import virel
 import xmlschema
-from remit.templates import DEFAULT_TEMPLATE_REGISTRY
-from remit.validation.schema_validator import SchemaValidator
-from remit.validation.bic_validator import validate_bic
-from remit.validation.iban_validator import validate_iban
-from remit.validation.schemes import validate_scheme
-from remit.twins import to_iso_json
-from remit.xml.generate_xml import generate_xml_string, normalize_payment_records
+from virel.templates import DEFAULT_TEMPLATE_REGISTRY
+from virel.validation.schema_validator import SchemaValidator
+from virel.validation.bic_validator import validate_bic
+from virel.validation.iban_validator import validate_iban
+from virel.validation.schemes import validate_scheme
+from virel.twins import to_iso_json
+from virel.xml.generate_xml import generate_xml_string, normalize_payment_records
 
 _SCHEMAS = {}
 _VALIDATORS = {}
@@ -58,7 +58,7 @@ def warm(message_type):
     """Build the schema and the validator once, so the first run is fast."""
     _schema(message_type)
     _validator(message_type)
-    return remit.__version__
+    return virel.__version__
 
 
 def xsd_sha256(message_type):
@@ -155,7 +155,7 @@ def run(rows_json, message_type, scheme):
                 twin = to_iso_json(xml, message_type)
     return json.dumps({
         "findings": findings, "scheme": scheme_result, "xml": xml, "twin": twin,
-        "xsd_errors": xsd_errors, "records": len(rows), "version": remit.__version__,
+        "xsd_errors": xsd_errors, "records": len(rows), "version": virel.__version__,
     })
 `;
 
@@ -168,7 +168,7 @@ def run(rows_json, message_type, scheme):
 export async function loadEngine({ base, loadPyodide, fetchImpl, onProgress }) {
   const progress = onProgress || (() => {});
   const fetcher = fetchImpl || globalThis.fetch;
-  const manifest = await fetcher(`${base}/pyodide/remit-runtime.json`).then((r) => r.json());
+  const manifest = await fetcher(`${base}/pyodide/virel-runtime.json`).then((r) => r.json());
   const files = [...manifest.runtime, ...manifest.packages, ...manifest.wheels];
   const total = files.reduce((n, f) => n + f.bytes, 0);
   let done = 0;

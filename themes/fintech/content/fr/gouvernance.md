@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Gouvernance | Fintech, thème d'infrastructure financière"
 description: "Gestion éthique, responsabilité carbone et gouvernance vérifiable, présentées comme des engagements auditables."
-keywords: "prism, page gouvernance, exemple de page esg, thème ssg"
+keywords: "corvane, page gouvernance, exemple de page esg, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -120,6 +120,6 @@ contrôles qu'il passe sont listés dans le dépôt qui le publie.
 
 <h2 id="about-the-company">À propos de l'entreprise</h2>
 
-Prism est une entreprise fictive, créée pour donner un sujet à ce thème.
+Corvane est une entreprise fictive, créée pour donner un sujet à ce thème.
 Rien sur ces pages ne décrit un produit, un client, un chiffre ou une
 certification réels.

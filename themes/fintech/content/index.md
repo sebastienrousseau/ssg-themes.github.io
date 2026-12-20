@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Fintech: a marketing theme for financial infrastructure"
 description: "Present payment capabilities with a disclosure menu, product illustrations and separate paths for technical and commercial readers."
-keywords: "prism, ssg theme, fintech marketing theme, financial infrastructure, static site generator"
+keywords: "corvane, ssg theme, fintech marketing theme, financial infrastructure, static site generator"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -190,13 +190,13 @@ ui_footer_note: "A demonstration theme: the company, the products, the partners 
 
 ## What this theme is
 
-Prism is the marketing site of a fictional financial-infrastructure
+Corvane is the marketing site of a fictional financial-infrastructure
 company. The products, the partner names and the figures are illustrative:
 they exist to exercise the components, not to describe a real business.
 
 Enterprise fintech sites usually open with a dark masthead over a saturated
 mesh gradient, a sloped hero and a cluster of floating product mock-ups.
-Prism keeps all three, but the gradient sits behind the mock-ups only, never
+Corvane keeps all three, but the gradient sits behind the mock-ups only, never
 behind text, because a gradient cannot be contrast-checked. Every glyph on
 every page takes its colour from a token gated at 7:1.
 

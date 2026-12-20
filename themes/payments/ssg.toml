@@ -1,7 +1,7 @@
 # Payments: a site-tier theme for a payments and finance product, with
 # neutral sample pages. base_url is overridden by scripts/build.sh for
 # the gallery.
-site_name = "Remit"
+site_name = "Virel"
 site_title = "Payments: a theme for payment-file validation tools"
 site_description = "Sample site for a payments and finance product: product page, browser demo, comparison, evidence pages and a contact form."
 base_url = "https://example.com"

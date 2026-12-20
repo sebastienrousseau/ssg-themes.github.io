@@ -1,23 +1,23 @@
 ---
-name: "Almanac"
-short_name: "Almanac"
-keywords: "daily entries, almanac, archive, one a day"
-author: "Almanac"
+name: "Linnet"
+short_name: "Linnet"
+keywords: "daily entries, linnet, archive, one a day"
+author: "Linnet"
 language: "en-GB"
 schema: "page"
-title: "About Almanac | A Theme for Short Reflections"
+title: "About the Planner Theme | Short Reflections"
 description: "Explore how the Planner theme presents short reflections, organised archives and a focused reading experience for your own publication."
 layout: "page"
 date: "2026-01-12"
 news_publication_date: "2026-01-12"
 og_type: "website"
-brand_name: "Almanac"
+brand_name: "Linnet"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Almanac"
+copyright_holder: "Linnet"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -34,17 +34,17 @@ banner: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1200.we
 social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1200.webp"
 ---
 
-# About Almanac
+# About the Planner Theme
 
 Planner is a static site theme for short reflections, reading notes and daily journals. A spacious reading column gives each entry room to breathe. The archive groups related entries so readers can find them again. It is designed for writers who want a quiet home for short, connected pieces rather than a busy feed.
 
-## Make Almanac yours
+## Make the theme yours
 
 This site is a theme demonstration, not a live daily publication. Its entries and dates are examples. Replace them with your own writing, publication dates and attribution before publishing. You can also change the brand, navigation and photograph in each page’s front matter.
 
 ## What the theme includes
 
-Almanac provides a featured page, individual entries, a dated entry layout, an archive and an about page. The sample is in English. The entries and featured page are static. To publish a new reflection, update the content and rebuild the site.
+The Planner theme provides a featured page, individual entries, a dated entry layout, an archive and an about page. The sample is in English. The entries and featured page are static. To publish a new reflection, update the content and rebuild the site.
 
 ## Find your way around
 
