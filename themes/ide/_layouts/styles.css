@@ -240,13 +240,6 @@ main { flex: 1 0 auto; }
   flex-shrink: 0;
 }
 
-/* The logo is drawn in black; the dark palette is the default, so it is
-   inverted there and left alone wherever the light palette applies. */
-.brand-logo { filter: invert(1); }
-[data-theme="light"] .brand-logo { filter: none; }
-@media (prefers-color-scheme: light) {
-  :root:not([data-theme="dark"]) .brand-logo { filter: none; }
-}
 
 .nav-menu {
   display: flex;
@@ -1553,3 +1546,8 @@ main :is(.lead, .hero-lead) {
 main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-inline-size: 23ch;
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
