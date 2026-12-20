@@ -1,13 +1,19 @@
 {{#extends "base"}}
 {{#block "main"}}
-<article class="band">
-  <div class="lu-shell lu-shell-narrow">
-    <p class="eyebrow">{{eyebrow}}</p>
-    <h1 class="doc-h">{{headline}}</h1>
-    <p class="doc-lead">{{lead}}</p>
-    <p class="band-cta">
+<section class="hero hero-404" aria-labelledby="nf-h">
+  <div class="lu-wide hero-in">
+    <p class="eyebrow"><span class="pill">404</span> {{eyebrow}}</p>
+    <h1 id="nf-h" class="hero-h">{{headline}}</h1>
+    <p class="hero-lead">{{lead}}</p>
+    <button class="hero-search" type="button" data-search-open>
+      <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <span class="hero-search-text">{{search_placeholder}}</span>
+      <kbd class="hero-search-key" data-kbd>Ctrl K</kbd>
+    </button>
+    <p class="hero-actions">
       <a class="btn btn-primary" href="{{locale_path}}">{{cta_primary}}</a>
+      <a class="btn btn-quiet" href="{{locale_path}}{{slug_install}}/">{{cta_secondary}}</a>
     </p>
   </div>
-</article>
+</section>
 {{/block}}

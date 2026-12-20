@@ -1,52 +1,30 @@
 /* Progressive enhancement only. Without JavaScript the navigation is a
- * plain list and the colour scheme follows the system: nothing here is
- * required to read the documentation. */
+ * plain list, code tabs show every panel with its label, and the colour
+ * scheme follows the system: nothing here is required to read the docs. */
 (function () {
   "use strict";
 
   var root = document.documentElement;
+  var doc = document.getElementById("main") || document.body;
+  var labelCopy = doc.getAttribute("data-label-copy") || "Copy";
+  var labelCopied = doc.getAttribute("data-label-copied") || "Copied";
 
-  /* ---- measured layout chrome -------------------------------------------
-   * Two offsets cannot be known from the stylesheet. The masthead's height
-   * depends on how many rows it wraps to, which depends on the length of the
-   * translated labels; and the generator injects its search button after load
-   * as position:fixed, so its size is not ours to declare. Both were
-   * hardcoded in rem, and both were wrong: the masthead measured 69px at
-   * 1280 and 236px at 320 while headings assumed a fixed 5.5rem, so a
-   * contents link on a phone landed the heading underneath the header.
-   * Measuring them keeps 2.4.11 and 2.4.12 true at any width, in any
-   * language, without the theme needing to know either in advance. */
+  /* ---- measured masthead --------------------------------------------
+   * Its height depends on how the translated labels wrap, so it is
+   * measured rather than assumed, and scroll padding follows it. */
   function syncChrome() {
     var head = document.querySelector(".masthead");
     if (head) {
       var h = head.getBoundingClientRect().height;
       root.style.setProperty("--masthead-h", Math.ceil(h) + "px");
-      // A sticky bar taller than a quarter of the viewport takes more
-      // reading room than the convenience is worth. It becomes relative
-      // rather than static so it still positions the search button.
-      root.style.setProperty(
-        "--masthead-pos",
-        h > window.innerHeight * 0.25 ? "relative" : "sticky"
-      );
+      root.style.setProperty("--masthead-pos", h > window.innerHeight * 0.25 ? "relative" : "sticky");
     }
     var btn = document.getElementById("ssg-search-btn");
     var tools = document.querySelector(".masthead-tools");
-    if (btn && tools && btn.parentNode !== tools) {
-      // Adopting the button into the header takes it out of the fixed layer,
-      // so it can no longer sit on top of focused content, and frees the
-      // strip the header was reserving for it.
-      tools.appendChild(btn);
-      root.style.setProperty("--search-gutter", "0px");
-    }
+    if (btn && tools && btn.parentNode !== tools) tools.insertBefore(btn, tools.firstChild);
   }
-
   syncChrome();
   window.addEventListener("resize", syncChrome, { passive: true });
-  if (window.ResizeObserver && document.querySelector(".masthead")) {
-    new ResizeObserver(syncChrome).observe(document.querySelector(".masthead"));
-  }
-  // The search button is injected after load, so watch for it rather than
-  // assuming it is present when this runs.
   if (window.MutationObserver) {
     var mo = new MutationObserver(function () {
       if (document.getElementById("ssg-search-btn")) { syncChrome(); mo.disconnect(); }
@@ -55,22 +33,12 @@
     setTimeout(function () { mo.disconnect(); }, 10000);
   }
 
-  /* 2.4.12 for elements taller than the viewport.
-   *
-   * scroll-padding-top only applies when the browser decides to scroll at
-   * all. An element taller than the screen is always partly in view, so on
-   * focus the browser judges it visible and does not scroll - leaving its top
-   * edge, and the start of its focus ring, underneath the sticky masthead.
-   * The generator turns any wide table into a focusable scroll region, and
-   * the criteria tables on this theme's own accessibility page are exactly
-   * that shape, so this is reachable by the second tab on a real page.
-   *
-   * Nudging on focusin covers the case the CSS property cannot. */
+  /* 2.4.12 for elements taller than the viewport: the browser judges them
+   * visible and does not scroll, leaving their top under a sticky bar. */
   document.addEventListener("focusin", function (event) {
     var el = event.target;
-    if (!el || typeof el.getBoundingClientRect !== "function") return;
     var head = document.querySelector(".masthead");
-    if (!head) return;
+    if (!el || !head || typeof el.getBoundingClientRect !== "function") return;
     var pos = window.getComputedStyle(head).position;
     if (pos !== "sticky" && pos !== "fixed") return;
     var clear = head.getBoundingClientRect().bottom + 8;
@@ -78,6 +46,7 @@
     if (top < clear) window.scrollBy(0, top - clear);
   });
 
+  /* ---- mobile menu -------------------------------------------------- */
   var toggle = document.getElementById("nav-toggle");
   var nav = document.getElementById("site-nav");
   if (toggle && nav) {
@@ -87,24 +56,151 @@
     });
   }
 
+  /* ---- side navigation and contents fold on narrow screens --------- */
+  var folds = document.querySelectorAll("details.fold");
+  var narrow = window.matchMedia("(max-width: 56rem)");
+  var mid = window.matchMedia("(max-width: 75rem)");
+  function syncFolds() {
+    for (var i = 0; i < folds.length; i++) {
+      var q = folds[i].classList.contains("doc-toc") ? mid : narrow;
+      folds[i].open = !q.matches;
+    }
+  }
+  syncFolds();
+  if (narrow.addEventListener) {
+    narrow.addEventListener("change", syncFolds);
+    mid.addEventListener("change", syncFolds);
+  }
+
+  /* ---- search triggers ---------------------------------------------- */
+  var isMac = /Mac|iPhone|iPad/.test(navigator.platform || "");
+  var keys = document.querySelectorAll("[data-kbd]");
+  for (var k = 0; k < keys.length; k++) if (isMac) keys[k].textContent = "\u2318 K";
+  var openers = document.querySelectorAll("[data-search-open]");
+  for (var o = 0; o < openers.length; o++) {
+    openers[o].addEventListener("click", function () {
+      var b = document.getElementById("ssg-search-btn");
+      if (b) b.click();
+    });
+  }
+
+  /* ---- copy buttons ------------------------------------------------- */
+  var live = document.createElement("p");
+  live.className = "visually-hidden";
+  live.setAttribute("aria-live", "polite");
+  document.body.appendChild(live);
+
+  function copyButton(getText) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "copy-btn";
+    b.textContent = labelCopy;
+    b.addEventListener("click", function () {
+      if (!navigator.clipboard) return;
+      navigator.clipboard.writeText(getText().replace(/\s+$/, "")).then(function () {
+        b.textContent = labelCopied;
+        live.textContent = labelCopied;
+        setTimeout(function () { b.textContent = labelCopy; live.textContent = ""; }, 2000);
+      });
+    });
+    return b;
+  }
+
+  /* ---- code tabs: one tablist, panels hidden but for the selected --- */
+  var sets = document.querySelectorAll("[data-tabs]");
+  for (var s = 0; s < sets.length; s++) buildTabs(sets[s], s);
+
+  function buildTabs(set, n) {
+    var panels = set.querySelectorAll(".tab-panel");
+    var list = document.createElement("div");
+    list.className = "tab-list";
+    list.setAttribute("role", "tablist");
+    var tabs = [];
+    for (var i = 0; i < panels.length; i++) {
+      var label = panels[i].querySelector(".tab-label");
+      var t = document.createElement("button");
+      t.type = "button";
+      t.id = "tab-" + n + "-" + i;
+      t.setAttribute("role", "tab");
+      t.setAttribute("aria-controls", "panel-" + n + "-" + i);
+      t.textContent = label ? label.textContent : String(i + 1);
+      panels[i].id = "panel-" + n + "-" + i;
+      panels[i].setAttribute("role", "tabpanel");
+      panels[i].setAttribute("aria-labelledby", t.id);
+      list.appendChild(t);
+      tabs.push(t);
+    }
+    function select(idx, focus) {
+      for (var j = 0; j < tabs.length; j++) {
+        var on = j === idx;
+        tabs[j].setAttribute("aria-selected", on ? "true" : "false");
+        tabs[j].tabIndex = on ? 0 : -1;
+        panels[j].hidden = !on;
+      }
+      if (focus) tabs[idx].focus();
+    }
+    list.addEventListener("click", function (e) {
+      var i = tabs.indexOf(e.target);
+      if (i > -1) select(i, false);
+    });
+    list.addEventListener("keydown", function (e) {
+      var i = tabs.indexOf(document.activeElement);
+      if (i < 0) return;
+      if (e.key === "ArrowRight") select((i + 1) % tabs.length, true);
+      else if (e.key === "ArrowLeft") select((i - 1 + tabs.length) % tabs.length, true);
+      else return;
+      e.preventDefault();
+    });
+    list.appendChild(copyButton(function () {
+      for (var j = 0; j < panels.length; j++) if (!panels[j].hidden) return panels[j].querySelector("pre").textContent;
+      return "";
+    }));
+    set.insertBefore(list, set.firstChild);
+    set.classList.add("is-ready");
+    select(0, false);
+  }
+
+  /* Every other code block in an article gets a bar with its language
+   * and a copy button. */
+  var pres = document.querySelectorAll(".prose pre, .term pre");
+  for (var p = 0; p < pres.length; p++) {
+    var pre = pres[p];
+    if (pre.closest("[data-tabs]")) continue;
+    var bar;
+    if (pre.closest(".term")) {
+      bar = pre.parentNode.querySelector(".term-bar");
+    } else {
+      var wrap = document.createElement("div");
+      wrap.className = "code-wrap";
+      pre.parentNode.insertBefore(wrap, pre);
+      bar = document.createElement("div");
+      bar.className = "code-bar";
+      var code = pre.querySelector("code");
+      var lang = document.createElement("span");
+      lang.textContent = (code && code.getAttribute("data-lang")) || "";
+      bar.appendChild(lang);
+      wrap.appendChild(bar);
+      wrap.appendChild(pre);
+    }
+    if (bar) bar.appendChild(copyButton(function (el) {
+      return function () { return el.textContent; };
+    }(pre)));
+  }
+
+  /* ---- colour scheme: system, light, dark --------------------------- */
   var mode = document.getElementById("mode-toggle");
   var state = document.getElementById("mode-state");
   if (!mode || !state) return;
-
-  // The cycle includes "system" deliberately: a two-way switch gives no way
-  // back to following the operating system once it has been touched.
   var order = ["system", "light", "dark"];
   var labels = {
     system: state.textContent.trim(),
     light: mode.getAttribute("data-label-light") || "Light",
     dark: mode.getAttribute("data-label-dark") || "Dark"
   };
-
   function current() {
     var set = root.getAttribute("data-theme");
     return set === "light" || set === "dark" ? set : "system";
   }
-
   function apply(next) {
     if (next === "system") {
       root.removeAttribute("data-theme");
@@ -115,7 +211,6 @@
     }
     state.textContent = labels[next];
   }
-
   state.textContent = labels[current()];
   mode.addEventListener("click", function () {
     apply(order[(order.indexOf(current()) + 1) % order.length]);
