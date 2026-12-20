@@ -139,7 +139,7 @@ label_langs: "Langue"
 
 Le thème Advisor s'adresse aux organisations qui doivent faire valoir leur expertise
 sans transformer la confiance en mise en scène. Sa hiérarchie associe des
-titres éditoriaux à empattements, des libellés opérationnels compacts, des
+grands titres serrés dans la police système, des libellés opérationnels compacts, des
 blancs assumés et une grille stricte.
 
 ## L'accessibilité fait partie de la structure
