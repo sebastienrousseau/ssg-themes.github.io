@@ -92,7 +92,7 @@ date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "index"
 slug: "index"
-banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1200.webp"
 banner_alt: "Specification documentation"
 eyebrow: "Document metadata library"
 headline: "Metadata in, typed values out."
@@ -134,8 +134,8 @@ schema_type: "SoftwareSourceCode"
 <section class="analysis-stage" aria-labelledby="pipelines-heading">
 <div class="wrap image-shell">
 <picture>
-<source media="(max-width: 40rem)" srcset="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-320.webp 320w, https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-640.webp 640w, https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-1200.webp 1200w" sizes="100vw">
-<img src="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-1200.webp" srcset="https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-640.webp 640w, https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-1200.webp 1200w, https://cloudcdn.pro/stocks/images/getty-images-LaU3HadwEeE-unsplash-1920.webp 1920w" sizes="(max-width: 40rem) 100vw, 80rem" width="1200" height="675" alt="A desk with a laptop showing a content dashboard" loading="lazy" decoding="async">
+<source media="(max-width: 40rem)" srcset="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-320.webp 320w, https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp 640w, https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1200.webp 1200w" sizes="100vw">
+<img src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1200.webp" srcset="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp 640w, https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1200.webp 1200w, https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1920.webp 1920w" sizes="(max-width: 40rem) 100vw, 80rem" width="1200" height="675" alt="An open reference book of printed tables on a wooden desk" loading="lazy" decoding="async">
 </picture>
 <div class="consultation-card">
 <p class="lilac-label">Content pipelines</p>

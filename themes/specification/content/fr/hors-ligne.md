@@ -91,7 +91,7 @@ keywords: "métadonnées de document, en-tête de métadonnées, yaml, toml, jso
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "offline"
-banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1200.webp"
 banner_alt: "Documentation de Specification"
 eyebrow: "Hors ligne"
 headline: "Vous êtes hors ligne"

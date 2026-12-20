@@ -92,7 +92,7 @@ date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "getting-started"
-banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
+banner: "https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1200.webp"
 banner_alt: "Specification documentation"
 eyebrow: "Guide"
 headline: "Getting started with Specification"
@@ -172,8 +172,8 @@ Specification reads the metadata block at the top of a document. Follow this gui
 
 <div class="doc-visual-card">
 <picture>
-<source media="(max-width: 40rem)" srcset="https://cloudcdn.pro/stocks/images/quantum-computer-room-320.webp 320w, https://cloudcdn.pro/stocks/images/quantum-computer-room-640.webp 640w, https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp 1200w" sizes="100vw">
-<img src="https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp" srcset="https://cloudcdn.pro/stocks/images/quantum-computer-room-640.webp 640w, https://cloudcdn.pro/stocks/images/quantum-computer-room-1200.webp 1200w, https://cloudcdn.pro/stocks/images/quantum-computer-room-1920.webp 1920w" sizes="(max-width: 40rem) 100vw, 80rem" width="1200" height="675" alt="Rows of servers in a data centre" loading="lazy" decoding="async">
+<source media="(max-width: 40rem)" srcset="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-320.webp 320w, https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp 640w, https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-1200.webp 1200w" sizes="100vw">
+<img src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-1200.webp" srcset="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp 640w, https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-1200.webp 1200w, https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-1920.webp 1920w" sizes="(max-width: 40rem) 100vw, 80rem" width="1200" height="675" alt="A hand writing with a brush and black ink on white paper" loading="lazy" decoding="async">
 </picture>
 <div class="doc-visual-caption">Every parse runs in local memory, with no network access and no global state.</div>
 </div>
