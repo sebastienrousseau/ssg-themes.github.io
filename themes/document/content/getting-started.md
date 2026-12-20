@@ -1,7 +1,7 @@
 ---
-title: "Get started: Document"
-description: "Install Your Library, parse your first document and learn the default limits for untrusted input."
-keywords: "documentation, getting-started"
+title: "Install Document and make a first edit | Document"
+description: "Add the Document library or its command-line tool, parse a sample file, rename an element and write it back, then review the default input limits."
+keywords: "document library install, first edit, input limits"
 layout: "doc"
 language: "en"
 translation_key: "getting-started"
@@ -9,21 +9,21 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Documentation"
-headline: "Get started"
-lead: "Install the library, parse a document and query it in a few lines."
+headline: "Get started with Document"
+lead: "Install the library, parse a file, change one element and write it back."
 prev_href: "/"
 prev_label: "Home"
 next_href: "/formats/"
 next_label: "Formats"
 toc_1: "Install"
 toc_1_id: "install"
-toc_2: "Your first document"
+toc_2: "Your first edit"
 toc_2_id: "first"
 toc_3: "Limits"
 toc_3_id: "limits"
 name: "Document"
 short_name: "Document"
-author: "Your Team"
+author: "Document maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -37,20 +37,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Document documentation home page"
+og_image_alt: "Document theme home page with code tabs and a comparison table"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Document maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "A small library that reads, edits and writes structured documents, with a query language, a command-line tool and a browser build."
+software_name: "Document"
+software_description: "A fictional sample library that parses, edits and writes markup documents while keeping their formatting, with a query language, a command-line tool and a browser build."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Document CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -105,7 +105,7 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "A small library for structured documents, published under the MIT licence."
+footer_note: "Document is a fictional editing library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: " aria-current=\"page\""
 side_2_cur: ""
 side_3_cur: ""
@@ -113,31 +113,32 @@ side_3_cur: ""
 
 <h2 id="install">Install</h2>
 
-Add the library to your project:
+Add Document to a Rust project:
 
 ```toml
 [dependencies]
-yourlib = "1.0"
+document = "1.0"
 ```
 
-Or install the command-line tool:
+Or install the command-line tool to edit files from a terminal:
 
 ```bash
-cargo install yourlib-cli
+cargo install document-cli
 ```
 
-<h2 id="first">Your first document</h2>
+<h2 id="first">Your first edit</h2>
 
-Parse a string, query it and print the result:
+Parse a string, rename one element and write the result. Everything you did not touch, from attribute order to quoting, comes back as it went in:
 
 ```rust
-let doc = yourlib::parse("<note><to>Ada</to></note>")?;
-for node in doc.query("/note/to")? {
-    println!("{}", node.text());
-}
+let mut doc = document::parse("<note><to>Ada</to></note>")?;
+doc.rename("/note/to", "recipient")?;
+println!("{}", doc.write());
 ```
 
 <h2 id="limits">Limits</h2>
+
+The defaults are safe for untrusted input. Raise a limit only for files you produce yourself.
 
 | Limit | Default | What it protects |
 | :--- | :--- | :--- |

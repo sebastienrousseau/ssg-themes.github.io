@@ -48,7 +48,7 @@ ssg gives a layout no site-wide variables and no nested front matter, so each pa
 
 ## Sample content
 
-`content/` is a generic library, "Your Library" at example.com, in English and French: the home page, a getting-started page, a formats page, the playground, a licence page and the 404. It has no logo; its Open Graph image is the theme screenshot (`og_image_local`).
+`content/` documents Document, a fictional library that edits structured documents and writes them back with their formatting kept, at example.com, in English and French: the home page, a getting-started page, a formats page, the playground, a licence page and the 404. It has no logo; its Open Graph image is the theme screenshot (`og_image_local`).
 
 ## Accessibility
 
