@@ -8,6 +8,7 @@
 
 ### Added
 
+- A complete French site under `/fr/` with translated slugs, hreflang pairs (en-GB, fr, x-default), the shared language selector in the header, and every interface string (skip link, menu, mode control, breadcrumb, table regions, search dialog) read from front matter.
 - Metadata: a documentation site for a developer library, with a hero home page and code terminal, guide and reference pages, a filterable FAQ, a contact form, an offline page and a 404.
 - Anonymous layouts: the site name, logo, icons, navigation, footer links, copyright holder, CSP origins and software facts are front matter, and internal links use `{{site_path}}`.
 - Sample content for a generic library at example.com, MIT-licensed like the layouts.

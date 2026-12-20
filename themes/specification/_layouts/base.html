@@ -84,8 +84,8 @@
   }
   </script>
 </head>
-<body class="style-visage">
-  <a class="skip-link" href="#main">Skip to main content</a>
+<body class="style-visage" data-label-table="{{#if label_table}}{{label_table}}{{else}}Table{{/if}}" data-label-search="{{label_search}}" data-label-search-placeholder="{{label_search_placeholder}}" data-label-search-close="{{label_search_close}}" data-label-search-navigate="{{label_search_navigate}}" data-label-search-open="{{label_search_open}}" data-label-search-none="{{label_search_none}}" data-label-search-none-for="{{label_search_none_for}}" data-label-search-count-one="{{label_search_count_one}}" data-label-search-count="{{label_search_count}}" data-label-key-escape="{{label_key_escape}}" data-label-key-enter="{{label_key_enter}}" data-label-table-scroll="{{label_table_scroll}}">
+  <a class="skip-link" href="#main">{{#if label_skip}}{{label_skip}}{{else}}Skip to main content{{/if}}</a>
   {{> header}}
   <main id="main" class="style-visage">{{#block "main"}}{{/block}}</main>
   {{> footer}}

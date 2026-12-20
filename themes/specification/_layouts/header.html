@@ -1,17 +1,17 @@
 <!-- SPDX-License-Identifier: MIT -->
 <header class="site-header">
   <div class="wrap header-inner">
-    <a class="brand navbar-brand" href="{{site_path}}">
+    <a class="brand navbar-brand" href="{{site_path}}{{#if home_rel}}{{home_rel}}{{/if}}">
       {{#if logo}}<img src="{{logo}}" alt="" width="28" height="28" />{{else}}<span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.2 3.5H16.8A2.2 2.2 0 0 1 19 5.7V18.3A2.2 2.2 0 0 1 16.8 20.5H7.2A2.2 2.2 0 0 1 5 18.3V5.7A2.2 2.2 0 0 1 7.2 3.5Z"/><path d="M8.5 7.5L8.5 16.5L15.5 16.5Z"/><path d="M8.5 13.5H11.5"/></svg></span>{{/if}}
       <span>{{name}}</span>
     </a>
 
     <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
-      <span>Menu</span>
+      <span>{{#if label_menu}}{{label_menu}}{{else}}Menu{{/if}}</span>
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" /></svg>
     </button>
 
-    <nav class="site-nav navbar" id="navMenu" aria-label="Main">
+    <nav class="site-nav navbar" id="navMenu" aria-label="{{#if label_nav}}{{label_nav}}{{else}}Main{{/if}}">
       {{#if nav_1_label}}<a href="{{nav_1_url}}">{{nav_1_label}}</a>{{/if}}
       {{#if nav_2_label}}<a href="{{nav_2_url}}">{{nav_2_label}}</a>{{/if}}
       {{#if nav_3_label}}<a href="{{nav_3_url}}">{{nav_3_label}}</a>{{/if}}
@@ -21,9 +21,11 @@
       <span data-ssg-search></span>
     </nav>
 
-    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
-      <span class="visually-hidden">Colour theme:</span>
-      <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+    {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
+
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{#if label_theme_light}}{{label_theme_light}}{{else}}Light{{/if}}" data-label-dark="{{#if label_theme_dark}}{{label_theme_dark}}{{else}}Dark{{/if}}">
+      <span class="visually-hidden">{{#if label_theme}}{{label_theme}}{{else}}Colour theme:{{/if}}</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}">{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}</span>
       <span class="theme-icon" aria-hidden="true"></span>
     </button>
   </div>

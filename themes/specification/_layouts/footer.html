@@ -2,7 +2,7 @@
 <footer class="site-footer" id="contact">
   <div class="wrap footer-grid">
     <div>
-      <a class="brand footer-brand" href="{{site_path}}">
+      <a class="brand footer-brand" href="{{site_path}}{{#if home_rel}}{{home_rel}}{{/if}}">
         {{#if logo}}<img src="{{logo}}" alt="" width="28" height="28" />{{/if}}
         <span>{{name}}</span>
       </a>
