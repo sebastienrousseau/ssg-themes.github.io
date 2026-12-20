@@ -91,6 +91,50 @@ publish_missing_layout_assets() {
   done
 }
 
+# Pages renamed inside a theme, as old:new paths under public/. Their old
+# URLs were deployed, so each keeps a stub that sends readers on. Stablo's
+# posts had Quill's slugs until 2026-12-20.
+PAGE_REDIRECTS=(
+  stablo/posts/the-cost-of-a-sticky-header:stablo/posts/give-photographs-room
+  stablo/posts/writing-for-two-languages:stablo/posts/one-issue-two-languages
+  stablo/posts/measuring-instead-of-claiming:stablo/posts/plan-a-print-run-from-orders
+  stablo/fr/posts/le-cout-d-un-en-tete-fixe:stablo/fr/posts/donner-de-la-place-aux-photos
+  stablo/fr/posts/ecrire-pour-deux-langues:stablo/fr/posts/un-numero-en-deux-langues
+  stablo/fr/posts/mesurer-plutot-que-declarer:stablo/fr/posts/preparer-un-tirage
+)
+
+# A noindex stub at public/<old>/ that sends readers to public/<new>/.
+# It carries no stylesheet, so it needs nothing beyond the strict CSP
+emit_page_redirect() {
+  local old="$1" new="$2"
+  local url="${SHOWCASE_BASE_URL}/${new}/"
+  local lang="en-GB" text="This page has moved." link="Continue to the new page"
+  if [[ "${old}" == */fr/* ]]; then
+    lang="fr-FR" text="Cette page a changé d’adresse." link="Aller à la nouvelle page"
+  fi
+  mkdir -p "public/${old}"
+  cat > "public/${old}/index.html" <<HTML
+<!DOCTYPE html>
+<html lang="${lang}">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>${text}</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self';base-uri 'none';object-src 'none';script-src 'self';style-src 'self';img-src 'self' data:;font-src 'self';connect-src 'self';manifest-src 'self'" />
+    <link rel="canonical" href="${url}" />
+    <meta name="robots" content="noindex, follow" />
+    <meta http-equiv="refresh" content="0; url=${url}" />
+  </head>
+  <body>
+    <main>
+      <h1>${text}</h1>
+      <p><a href="${url}">${link}</a></p>
+    </main>
+  </body>
+</html>
+HTML
+}
+
 build_theme() {
   local theme="$1"
   local config="themes/${theme}/ssg.toml"
@@ -200,6 +244,15 @@ build_theme() {
   # the generator cannot be trusted to assign. Runs after every pass that
   # writes pages or canonicals.
   python3 scripts/sitemap.py "public/${theme}/sitemap.xml"
+
+  # Pages that moved inside a theme keep their old URL as a redirect stub,
+  # written after the sitemap step so the stubs (noindex) are never listed.
+  local pair
+  for pair in "${PAGE_REDIRECTS[@]}"; do
+    if [[ "${pair}" == "${theme}/"* ]]; then
+      emit_page_redirect "${pair%%:*}" "${pair#*:}"
+    fi
+  done
 }
 
 mkdir -p public
