@@ -6,7 +6,7 @@ layout: "page"
 changefreq: "weekly"
 headline: "Comment le site de Club est construit"
 subtitle: "À propos du site"
-lead: "Le site du club se construit comme une bonne séance d’entraînement : tout est préparé avant que quiconque arrive."
+lead: "Nous construisons le site du club comme une bonne séance d’entraînement : tout se prépare avant l’arrivée du groupe."
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
 crumb: "Fait avec Static Site Generator"
@@ -105,8 +105,10 @@ Le planning, les pages sports, les tarifs d’adhésion et les résultats
 de ce site sont des fichiers Markdown tenus par des bénévoles.
 [Static Site Generator](https://static-site-generator.com/) les transforme,
 avec les gabarits du thème Club, en pages HTML statiques avant leur
-mise en ligne. Quand un entraîneur déplace un cours ou qu’un encadrant change de point de rendez-vous,
-la page est reconstruite puis republiée : il n’y a aucune base de données du club à laquelle se connecter.
+mise en ligne.
+
+Un entraîneur déplace un cours ? Un encadrant change de point de rendez-vous ?
+Nous reconstruisons la page, puis nous la republions. Aucune base de données du club ne demande de connexion.
 
 Le générateur est libre et gratuit. Son code se trouve sur GitHub, dans le
 [dépôt Static Site
@@ -122,5 +124,5 @@ colonnes du pied de page.
 ## Un club d’exemple
 
 Club est fictif, tout comme ses séances, ses entraîneurs, ses résultats
-et ses partenaires. D’autres thèmes construits avec les mêmes outils sont réunis dans la
+et ses partenaires. Vous trouverez d’autres thèmes faits avec les mêmes outils dans la
 [galerie des thèmes SSG](https://themes.static-site-generator.com/).

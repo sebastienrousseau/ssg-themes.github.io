@@ -50,7 +50,7 @@ fr_current: ''
 ---
 ## Choose a plan
 
-Each plan uses the club sessions you already go to and adds one or two short sessions of your own, so it fits around work and family.
+Each plan uses the club sessions you already go to. It adds one or two short sessions of your own, so it fits around work and family.
 
 <ul class="bento bento-4">
 <li class="tile s-running"><span class="sport-tag">Running, 9 weeks</span><h3>First 5K</h3><p>Walk-and-run intervals three times a week, ending with the Saturday 5K.</p></li>

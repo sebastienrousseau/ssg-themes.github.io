@@ -132,4 +132,4 @@ Les adhérents commandent maillots de cyclisme, débardeurs de course et sweats 
 
 ## La vérification du vélo
 
-Avant chaque sortie : pneus gonflés et sans coupure, freins en état, blocages rapides et axes traversants serrés, et une chaîne assez propre pour passer les vitesses.
+Avant chaque sortie, vérifiez vos pneus : gonflés et sans coupure. Contrôlez aussi les freins, le serrage des blocages rapides et des axes, et la propreté de la chaîne.
