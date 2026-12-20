@@ -28,7 +28,7 @@ The home page follows the same order a newcomer needs: what the manual covers wi
 | --- | --- |
 | `_layouts/base.html` | The shell: head, CSP, Open Graph, icons, feeds, the optional Markdown alternate and `llms.txt` links, JSON-LD (`WebSite`, author, a page node typed by `schema_type` with an optional `dateModified`, and an optional `BreadcrumbList`), `{{> header}}`, main region, `{{> footer}}`, scripts |
 | `_layouts/header.html` | Top bar: brand, menu toggle, up to six section links and an optional primary action, an optional version menu, the search slot, an optional source-code link and the System / Light / Dark mode control |
-| `_layouts/footer.html` | Site name and note, up to three link columns of six links, the copyright line and the SSG and Skeletonic credit |
+| `_layouts/footer.html` | Site name and note, up to three link columns of six links, the copyright line and the "Made with Static Site Generator" link |
 | `_layouts/index.html` | Home page: hero with up to three calls to action, optional release facts, install one-liner and terminal session (or an illustration), optional Diátaxis tiles and popular tasks, up to nine area cards that may link, and the closing band with the page body |
 | `_layouts/doc.html` | Guide page: section sidebar, breadcrumb, eyebrow, headline, optional abstract, version badge and Markdown tools, body, optional See also, previous and next links, optional page footer, and an "On this page" list built from the headings |
 | `_layouts/page.html`, `404.html` | Prose page (changelog, privacy) and the not-found page |
@@ -45,6 +45,7 @@ Every page carries the site's brand keys; leave a key empty and its element is l
 | --- | --- |
 | `name`, `short_name`, `brand_label`, `logo`, `favicon`, `icon_apple`, `hreflang` | Brand in the header and footer, icons, the hreflang alternate |
 | `site_description`, `org_type`, `org_name`, `org_url`, `copyright_year`, `licence_note`, `footer_note` | JSON-LD `WebSite` and author, footer copy |
+| `slug_made_with`, `label_made_with` | Path (after the site root) and text of the footer credit link; they default to `made-with-static-site-generator/` and "Made with Static Site Generator" |
 | `img_origin` | The one extra origin the CSP allows for images (an image CDN) |
 | `og_image`, `og_image_width`, `og_image_height`, `og_image_alt` | Absolute Open Graph and Twitter image |
 | `nav_1_label` ... `nav_6_label`, `nav_N_url`, `nav_N_cur`, `nav_N_external` | Top-bar links; `nav_N_cur` is ` aria-current="true"` on the current section's link; `nav_N_external: true` marks an off-site link, which then carries `rel="noopener noreferrer"` |
