@@ -61,7 +61,7 @@ def parse_p3_tokens(css: str, selector: str) -> dict[str, tuple[float, ...]]:
     P3 tokens were added so wide-gamut displays get the chroma sRGB was
     clipping. They must be checked, not just declared: a colour the gate
     cannot parse is a colour outside the gate, and that is precisely how
-    voxt's seven contrast failures went unnoticed for as long as they
+    ide's seven contrast failures went unnoticed for as long as they
     did.
     """
     idx = css.find(selector)
@@ -136,19 +136,19 @@ PAIRS = [
 ]
 
 THEMES = (
-    "atlas", "cadence", "control-centre", "covenant", "hearth", "kairo",
-    "kinetic", "lucid", "prism", "relay", "passphrase", "stablo", "steward",
-    "fleet", "keystone", "spectrum", "enclave", "entropy", "remit", "ride",
-    "statement", "launch", "metadata", "orbit", "specimen", "studio",
-    "almanac", "keyless", "arena", "avela", "settlement", "workspace",
-    "waveform", "manual", "counsel", "lapis",
+    "research", "product", "dashboard", "investment", "ecommerce", "portfolio",
+    "saas", "docs", "fintech", "app", "generator", "blog", "advisor",
+    "cli", "library", "audio", "cryptography", "science", "payments", "cycling",
+    "accounting", "opensource", "specification", "platform", "font", "agency",
+    "planner", "security", "gym", "ai", "banking", "data",
+    "waveform", "manual", "consulting", "api",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
 # live site's token vocabulary (`--ink`, `--paper`, `--rule`), not the
 # gallery's pair list; its contrast is gated in its own repository by pa11y
-# WCAG2AAA over every built page. Not listed here, like Voxt below.
-# Voxt is dark-first and uses its own token vocabulary — `--fg` / `--bg-card`
+# WCAG2AAA over every built page. Not listed here, like IDE below.
+# IDE is dark-first and uses its own token vocabulary — `--fg` / `--bg-card`
 # / `--primary` / `--border` where the other eight use `--ink` / `--surface`
 # / `--accent` / `--line`. Because none of the names in PAIRS resolved, it was
 # simply left out of THEMES, and so its colours were never checked at all.
@@ -159,9 +159,9 @@ THEMES = (
 # against the light one, against a requirement of 3:1.
 #
 # A theme is not exempt from contrast because it names its tokens differently,
-# so voxt is checked here under its own vocabulary rather than rewritten to
+# so ide is checked here under its own vocabulary rather than rewritten to
 # match the others.
-VOXT_PAIRS = [
+IDE_PAIRS = [
     ("--fg", "--bg", AAA_TEXT, "body text on ground"),
     ("--fg", "--bg-card", AAA_TEXT, "body text on card"),
     ("--fg-muted", "--bg", AAA_TEXT, "secondary text on ground"),
@@ -179,7 +179,7 @@ VOXT_PAIRS = [
 
 # Dark-first: the unqualified `:root` block *is* the dark palette, and the
 # light one is the opt-in override. The other eight are the other way round.
-VOXT_MODES = (("dark", ":root"), ("light", '[data-theme="light"]'))
+IDE_MODES = (("dark", ":root"), ("light", '[data-theme="light"]'))
 
 # WCAG 1.4.11 Non-text Contrast has no AAA level — 3:1 is the whole
 # criterion. A theme that wants to be stricter than "meets AA" therefore has
@@ -187,17 +187,17 @@ VOXT_MODES = (("dark", ":root"), ("light", '[data-theme="light"]'))
 # the AA *text* threshold applied to borders and focus rings. It is the
 # strictest defensible bar for non-text, and opt-in because raising it for
 # every theme would fail four of them on a rule they never claimed.
-# Tokens a theme declares beyond the shared vocabulary. Prism's masthead,
+# Tokens a theme declares beyond the shared vocabulary. Fintech's masthead,
 # hero and developer panel are navy in both schemes and carry their own
 # `--hero-*` inks, and its code window has its own `--code-*` colours. A
 # colour the gate does not name is a colour outside the gate — the reason
-# voxt was checked under its own vocabulary rather than exempted — so these
+# ide was checked under its own vocabulary rather than exempted — so these
 # are held to the same thresholds as the shared pairs.
 EXTRA_PAIRS = {
-    # lapis: the home banner, page bands and install terminal are navy in
+    # api: the home banner, page bands and install terminal are navy in
     # both schemes, so their inks are held against --hero-bg and the
     # terminal's raised --hero-surface in every mode.
-    "lapis": [
+    "api": [
         ("--hero-ink", "--hero-bg", AAA_TEXT, "banner heading on navy"),
         ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "banner lead on navy"),
         ("--hero-accent", "--hero-bg", AAA_TEXT, "banner eyebrow and links on navy"),
@@ -210,11 +210,11 @@ EXTRA_PAIRS = {
         ("--hero-accent", "--hero-surface", AAA_TEXT, "selected terminal tab on raised navy"),
         ("--hero-line", "--hero-surface", UI_NONTEXT, "terminal border against raised navy"),
     ],
-    # Control Centre's severity palette. Each level has a solid colour for
+    # Dashboard's severity palette. Each level has a solid colour for
     # dots, ring arcs, flows and pill borders (non-text, 3:1 against every
     # surface it is drawn on) and a tint-and-ink pair for the pill label
     # (text, 7:1). The word is always printed beside the colour.
-    "control-centre": [
+    "dashboard": [
         ("--sev-critical-ink", "--sev-critical-soft", AAA_TEXT, "critical pill text on its tint"),
         ("--sev-critical-ink", "--surface", AAA_TEXT, "critical label on surface"),
         ("--sev-critical", "--surface", UI_NONTEXT, "critical dot, arc and flow against surface"),
@@ -244,14 +244,14 @@ EXTRA_PAIRS = {
         ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
         ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
     ],
-    # passphrase's badges and segment readout put accent text on the
+    # generator's badges and segment readout put accent text on the
     # accent tint, not the --on-accent-soft ink.
-    "passphrase": [
+    "generator": [
         ("--accent", "--accent-soft", AAA_TEXT, "accent text on accent tint"),
     ],
-    # Studio's hero band is deep navy in both schemes and carries its own
+    # Agency's hero band is deep navy in both schemes and carries its own
     # inks, eyebrow, outline-button border and a white primary button.
-    "studio": [
+    "agency": [
         ("--hero-ink", "--hero-bg", AAA_TEXT, "hero heading on navy"),
         ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "hero lead on navy"),
         ("--hero-accent", "--hero-bg", AAA_TEXT, "hero eyebrow on navy"),
@@ -262,9 +262,9 @@ EXTRA_PAIRS = {
         ("--accent-hover", "--bg", AAA_TEXT, "hovered link on ground"),
         ("--accent-ink", "--accent-hover", AAA_TEXT, "button label on hovered accent"),
     ],
-    # arena: the top bar, home hero, closing band and footer stay dark
+    # gym: the top bar, home hero, closing band and footer stay dark
     # in both modes and carry their own `--band-*` inks.
-    "arena": [
+    "gym": [
         ("--band-ink", "--band", AAA_TEXT, "band text on band"),
         ("--band-ink-soft", "--band", AAA_TEXT, "band secondary text on band"),
         ("--band-ink", "--band-raised", AAA_TEXT, "band text on raised band"),
@@ -301,7 +301,7 @@ EXTRA_PAIRS = {
         ("--error-ink", "--error-soft", AAA_TEXT, "demo error text on its tint"),
         ("--accent-ink", "--accent-hover", AAA_TEXT, "button label on hovered accent"),
     ],
-    "prism": [
+    "fintech": [
         ("--hero-ink", "--hero-bg", AAA_TEXT, "masthead text on navy"),
         ("--hero-ink-soft", "--hero-bg", AAA_TEXT, "masthead secondary text on navy"),
         ("--hero-ink", "--hero-surface", AAA_TEXT, "masthead text on raised navy"),
@@ -356,7 +356,7 @@ EXTRA_PAIRS = {
     ],
 }
 
-STRICT_NONTEXT = frozenset({"lucid", "stablo"})
+STRICT_NONTEXT = frozenset({"docs", "blog"})
 STRICT_NONTEXT_RATIO = 4.5
 MODES = (("light", ":root,"), ("dark", ':root[data-theme="dark"]'))
 
@@ -399,7 +399,7 @@ def main() -> int:
     # --- Gradient stops -------------------------------------------------
     # axe cannot compute contrast through a `background-image`: it reports
     # the element rather than a ratio, so a gradient is a hole in the one
-    # tool that would otherwise catch this. Kinetic's brand mark sat at
+    # tool that would otherwise catch this. SaaS's brand mark sat at
     # 3.68:1 against the cyan end of its wash — a WCAG AA failure — and
     # nothing flagged the number, only the fact that a number could not be
     # produced.
@@ -408,14 +408,14 @@ def main() -> int:
     # the colour laid over it, because the worst stop is the one that
     # decides whether the text is readable.
     GRADIENT_TEXT = {
-        "kinetic": [("--wash", "#ffffff", AAA_TEXT, "brand mark on wash")],
+        "saas": [("--wash", "#ffffff", AAA_TEXT, "brand mark on wash")],
     }
     # Text whose ground is a gradient *and* whose colour changes with the
     # scheme, so both have to be read out of the same block. These are the
     # elements hidden from axe in scripts/pa11y.sh, which cannot compute a
     # ratio through a background-image; this is the check that replaces it.
     GRADIENT_TEXT_MODAL = {
-        "kinetic": [
+        "saas": [
             ("--wash-soft", "--ink", AAA_TEXT, "hero heading on soft wash"),
             ("--wash-soft", "--ink-soft", AAA_TEXT, "hero lead on soft wash"),
         ],
@@ -473,7 +473,7 @@ def main() -> int:
     # construction, so they should pass wherever the sRGB value does —
     # "should" being exactly the kind of assumption this file exists to
     # stop anyone relying on.
-    for theme in THEMES + ("voxt",):
+    for theme in THEMES + ("ide",):
         css_path = root / "themes" / theme / "_layouts" / "styles.css"
         if not css_path.exists():
             continue
@@ -483,8 +483,8 @@ def main() -> int:
             failures.append(f"{theme}: no Display P3 block")
             continue
         p3_region = css[gamut:]
-        pairs = VOXT_PAIRS if theme == "voxt" else PAIRS
-        modes = VOXT_MODES if theme == "voxt" else MODES
+        pairs = IDE_PAIRS if theme == "ide" else PAIRS
+        modes = IDE_MODES if theme == "ide" else MODES
         for mode, selector in modes:
             srgb = parse_tokens(css, selector)
             wide = parse_p3_tokens(p3_region, selector)
@@ -503,20 +503,20 @@ def main() -> int:
                         f"= {got:.2f}:1, need {target}:1"
                     )
 
-    voxt_css = root / "themes" / "voxt" / "_layouts" / "styles.css"
-    if not voxt_css.exists():
-        failures.append("voxt: missing themes/voxt/_layouts/styles.css")
+    ide_css = root / "themes" / "ide" / "_layouts" / "styles.css"
+    if not ide_css.exists():
+        failures.append("ide: missing themes/ide/_layouts/styles.css")
     else:
-        css = voxt_css.read_text(encoding="utf-8")
-        for mode, selector in VOXT_MODES:
+        css = ide_css.read_text(encoding="utf-8")
+        for mode, selector in IDE_MODES:
             tokens = parse_tokens(css, selector)
             if not tokens:
-                failures.append(f"voxt/{mode}: no tokens found for `{selector}`")
+                failures.append(f"ide/{mode}: no tokens found for `{selector}`")
                 continue
-            for fg, bg, target, label in VOXT_PAIRS:
+            for fg, bg, target, label in IDE_PAIRS:
                 if fg not in tokens or bg not in tokens:
                     failures.append(
-                        f"voxt/{mode}: token {fg} or {bg} not declared "
+                        f"ide/{mode}: token {fg} or {bg} not declared "
                         f"(needed for '{label}')"
                     )
                     continue
@@ -524,7 +524,7 @@ def main() -> int:
                 checked += 1
                 if got + 1e-9 < target:
                     failures.append(
-                        f"voxt/{mode}: {label} — {tokens[fg]} on {tokens[bg]} "
+                        f"ide/{mode}: {label} — {tokens[fg]} on {tokens[bg]} "
                         f"= {got:.2f}:1, need {target}:1 ({fg} / {bg})"
                     )
 

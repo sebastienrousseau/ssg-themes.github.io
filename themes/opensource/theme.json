@@ -1,0 +1,20 @@
+{
+  "name": "opensource",
+  "title": "Opensource",
+  "display_name": "Opensource",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Developer-tool launch theme: the Velocity layout set with a terracotta accent, a product home page, documentation-style content pages and a contact form behind a sticky top bar.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/opensource/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Build validation CLI website",
+  "catalogue_description": "Theme for a developer tool launch: a terracotta accent, a product home page, documentation pages and a contact form behind a sticky top bar."
+}

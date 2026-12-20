@@ -33,12 +33,12 @@ def missing_skeletonic_errors(theme: str) -> list[str]:
 class RequiredFiles(unittest.TestCase):
     def test_archetype_without_core_fails(self) -> None:
         self.assertEqual(
-            missing_skeletonic_errors("atlas"), [f"atlas: missing {SKELETONIC}"]
+            missing_skeletonic_errors("research"), [f"research: missing {SKELETONIC}"]
         )
 
     def test_site_theme_without_core_fails(self) -> None:
         self.assertEqual(
-            missing_skeletonic_errors("entropy"), [f"entropy: missing {SKELETONIC}"]
+            missing_skeletonic_errors("science"), [f"science: missing {SKELETONIC}"]
         )
 
 
