@@ -1,7 +1,7 @@
 ---
-title: "Licence: Lapis"
-description: "Lapis is released under the MIT licence; this page says what that allows and how contributions are licensed."
-keywords: "licence, mit"
+title: "Lapis licence: layouts, artwork and sample copy | Lapis"
+description: "The MIT licence covers the Lapis layouts, its wave artwork and logo, and this sample copy. What you may do with them and what to replace first."
+keywords: "lapis licence, mit licence, theme artwork"
 layout: "page"
 language: "en"
 translation_key: "licence"
@@ -9,11 +9,11 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Legal"
-headline: "Licence"
-lead: "Free to use, change and share under the MIT licence."
+headline: "Lapis licence"
+lead: "Layouts, artwork and sample copy, all under the MIT licence."
 name: "Lapis"
 short_name: "Lapis"
-author: "Your Team"
+author: "Lapis maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -27,20 +27,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Lapis documentation home page"
+og_image_alt: "Lapis theme home page with its navy banner and blue wave artwork"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Lapis maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "A small library that reads, edits and writes structured documents, with a query language, a command-line tool and a browser build."
+software_name: "Lapis"
+software_description: "A fictional sample library that checks markup documents before they enter a pipeline and reports each fault with its line and column, from code, a terminal or the browser."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Lapis CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -97,14 +97,22 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "A small library for structured documents, published under the MIT licence."
+footer_note: "Lapis is a fictional checking library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: ""
 side_2_cur: ""
 side_3_cur: ""
 ---
 
-Your Library is released under the MIT licence. You may use, copy, modify and distribute it, in open or closed projects, as long as the copyright notice and the licence text travel with it.
+Lapis is released under the MIT licence: the layouts, the stylesheet, the wave artwork and logo in `assets/`, and this sample content. You may use, copy, change and redistribute them in any project, open or closed, provided the copyright notice and the licence text stay with the files.
+
+## Swap the sample brand
+
+On these pages Lapis is also the name of a fictional checking library, used to fill the home page, the quick start and the playground. Change the name, code and figures in front matter, and replace `assets/logo.svg` with your own mark, so readers never take the sample for a real package.
+
+## The footer credit
+
+The footer credits SSG and Skeletonic. The MIT licence asks for the notice to stay with the source files, not for a credit on your pages, so keeping that line is your choice.
 
 ## Contributions
 
-Contributions are accepted under the same licence. Open an issue first for a large change, so the design can be agreed before the work starts.
+Proposals for Lapis are accepted under the same licence. A change to the colour tokens should show the result in both light and dark mode, since both schemes are checked against WCAG AAA contrast on every build.

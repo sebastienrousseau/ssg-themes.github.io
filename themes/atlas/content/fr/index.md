@@ -1,8 +1,8 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Atlas — thème éditorial et pôle de connaissances pour SSG"
-description: "Un thème de publication au long cours pour Static Site Generator : une colonne de lecture en romain à empattements, une structure propice à la citation et un système de couleurs contrôlé au niveau AAA pour le texte."
+title: "Atlas | Thème de publication d’essais et de recherche"
+description: "Un thème pour les essais et la recherche au long cours avec SSG : colonne de lecture à empattements, structure propice à la citation, contrastes AAA."
 keywords: "atlas, thème éditorial, pôle de connaissances, thème ssg, publication au long cours"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -23,7 +23,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Pôle éditorial"
 headline: "Un thème pour les textes que l'on relit"
-lead: "Atlas est conçu pour les notes de recherche, les essais techniques et les pages de référence — le genre d'écrits que l'on découvre par un résultat de recherche, des années après leur publication."
+lead: "Atlas est conçu pour les notes de recherche, les essais techniques et les pages de référence : le genre d’écrits que l’on découvre par un résultat de recherche, des années après leur publication."
 translation_key: "home"
 slug_articles: "articles/"
 slug_papers: "publications/"
@@ -64,7 +64,7 @@ label_theme_dark: "Dark"
 La colonne de texte est composée dans un caractère à empattements sur une
 justification de 72 signes, avec un interlignage plus généreux que celui des
 autres thèmes de cette suite. La navigation, les boutons et les en-têtes de
-tableau restent en linéale : seule la prose porte les empattements — une
+tableau restent en linéale : seule la prose porte les empattements, une
 distinction qui compte dès qu'une page dépasse la hauteur d'un écran.
 
 Les angles sont presque vifs, les ombres discrètes, et il n'y a aucun dégradé

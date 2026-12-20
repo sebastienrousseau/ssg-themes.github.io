@@ -1,7 +1,7 @@
 ---
-title: "Lapis playground | Try a document query"
-description: "Use the Lapis playground to try a small document and inspect the query result in the browser."
-keywords: "documentation, playground"
+title: "Try the Lapis checker in your browser | Lapis"
+description: "Paste markup into the Lapis playground to see whether it is well-formed, which element is the root and how many elements it holds, checked in the page."
+keywords: "lapis playground, markup checker, browser"
 layout: "doc"
 language: "en"
 translation_key: "playground"
@@ -9,19 +9,19 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Interactive"
-headline: "Playground"
-lead: "Check a document in your browser, with nothing uploaded."
+headline: "Lapis playground"
+lead: "Paste a file and see what Lapis would report, without uploading it."
 prev_href: "/formats/"
 prev_label: "Formats"
 next_href: "/licence/"
 next_label: "Licence"
 toc_1: "Try it in your browser"
 toc_1_id: "try"
-toc_2: "Bring your own engine"
+toc_2: "Connect your own checker"
 toc_2_id: "engine"
 name: "Lapis"
 short_name: "Lapis"
-author: "Your Team"
+author: "Lapis maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -35,20 +35,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Lapis documentation home page"
+og_image_alt: "Lapis theme home page with its navy banner and blue wave artwork"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Lapis maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "A small library that reads, edits and writes structured documents, with a query language, a command-line tool and a browser build."
+software_name: "Lapis"
+software_description: "A fictional sample library that checks markup documents before they enter a pipeline and reports each fault with its line and column, from code, a terminal or the browser."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Lapis CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -105,13 +105,13 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "A small library for structured documents, published under the MIT licence."
+footer_note: "Lapis is a fictional checking library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: ""
 side_2_cur: ""
 side_3_cur: " aria-current=\"page\""
 ---
 
-Start with the sample and change one part of the query at a time. Compare the output after each change so you can see which field was selected.
+Start from the sample, then break it on purpose: delete a closing tag or repeat an attribute, and check again to see the fault and where it sits.
 
 <div class="playground-box" id="doc-playground">
 <div class="playground-header">
@@ -125,14 +125,14 @@ Start with the sample and change one part of the query at a time. Compare the ou
 <div class="demo-step">
 <div class="step-head">
 <span class="step-num" aria-hidden="true">1</span>
-<h3 class="step-title">Paste a document</h3>
+<h3 class="step-title">Paste the markup to check</h3>
 </div>
 <div class="playground-field">
-<label for="playground-xml">Document source</label>
-<textarea id="playground-xml" class="playground-textarea" spellcheck="false" rows="8">&lt;note&gt;
-  &lt;to&gt;Ada&lt;/to&gt;
-  &lt;body&gt;Hello&lt;/body&gt;
-&lt;/note&gt;</textarea>
+<label for="playground-xml">Markup to check</label>
+<textarea id="playground-xml" class="playground-textarea" spellcheck="false" rows="8">&lt;item&gt;
+  &lt;title&gt;Release 1.0&lt;/title&gt;
+  &lt;link&gt;https://example.com/&lt;/link&gt;
+&lt;/item&gt;</textarea>
 </div>
 <div class="demo-toolbar">
 <button type="button" id="btn-check" class="pill pill-primary">Check document</button>
@@ -143,7 +143,7 @@ Start with the sample and change one part of the query at a time. Compare the ou
 <div class="demo-step">
 <div class="step-head">
 <span class="step-num" aria-hidden="true">2</span>
-<h3 class="step-title">See the result</h3>
+<h3 class="step-title">Read the report</h3>
 </div>
 <div class="playground-stats" role="group" aria-label="Document statistics">
 <div class="stat-pill">
@@ -161,6 +161,6 @@ Start with the sample and change one part of the query at a time. Compare the ou
 
 <script type="module" src="/assets/playground.js"></script>
 
-<h2 id="engine">Bring your own engine</h2>
+<h2 id="engine">Connect your own checker</h2>
 
-This sample checks that a document is well-formed with a small scanner that reads it as text and never turns it into markup. A real site points the same markup at its own WebAssembly build, loaded only on this page so the rest of the site stays light.
+The checker on this page is a small scanner that reads the input as text and never turns it into markup, so nothing you paste can run. A site built on this theme swaps it for its own engine, such as a WebAssembly build of its library, loaded on this page alone so the rest of the site stays light.

@@ -1,7 +1,7 @@
 ---
-title: "Formats : Document"
-description: "Les formats de document et les encodages que Document lit et écrit."
-keywords: "documentation, formats"
+title: "Formats lus et écrits par Document | Document"
+description: "Les documents balisés, flux et dessins que Document analyse, la façon dont il conserve l’ordre des attributs et les guillemets, et les encodages acceptés."
+keywords: "formats document, écriture fidèle, encodages"
 layout: "doc"
 language: "fr"
 translation_key: "formats"
@@ -9,8 +9,8 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Référence"
-headline: "Formats"
-lead: "Ce que la bibliothèque lit, ce qu’elle écrit, et les encodages acceptés."
+headline: "Formats et encodages"
+lead: "Ce que Document lit, comment il réécrit vos modifications, et les encodages qu’il accepte."
 prev_href: "/fr/getting-started/"
 prev_label: "Premiers pas"
 next_href: "/fr/playground/"
@@ -23,7 +23,7 @@ toc_3: "Encodages"
 toc_3_id: "encodings"
 name: "Document"
 short_name: "Document"
-author: "Your Team"
+author: "Mainteneurs de Document"
 lang_code: "FR"
 lang_change: "Changer de langue"
 locale_path: "/fr/"
@@ -37,20 +37,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Page d’accueil de la documentation de Document"
+og_image_alt: "Page d’accueil du thème Document, avec ses onglets de code et son tableau comparatif"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Mainteneurs de Document"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "Une petite bibliothèque qui lit, modifie et écrit des documents structurés, avec un langage de requête, un outil en ligne de commande et une version pour le navigateur."
+software_name: "Document"
+software_description: "Une bibliothèque d’exemple fictive qui analyse, modifie et réécrit des documents balisés en conservant leur mise en forme, avec un langage de requête, un outil en ligne de commande et une version pour le navigateur."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Document CLI"
 app_path: "fr/getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -105,7 +105,7 @@ foot_3_label: "Bac à sable"
 foot_3_url: "/fr/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/fr/licence/"
-footer_note: "Une petite bibliothèque pour les documents structurés, publiée sous licence MIT."
+footer_note: "Document est une bibliothèque d’édition fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
 side_1_cur: ""
 side_2_cur: " aria-current=\"page\""
 side_3_cur: ""
@@ -114,13 +114,13 @@ side_3_cur: ""
 <h2 id="read">Formats lus</h2>
 
 - **Documents balisés** avec espaces de noms, commentaires et instructions de traitement.
-- **Flux** dans les deux formats de syndication courants.
-- **Dessins vectoriels**, lus comme des documents ordinaires.
+- **Flux** dans les deux formats de syndication courants, pour modifier une entrée sur place.
+- **Dessins vectoriels**, lus comme des documents ordinaires dont vous pouvez renommer ou supprimer les formes.
 
 <h2 id="write">Formats écrits</h2>
 
-L’écriture conserve l’ordre des attributs et le style de guillemets d’origine, et peut indenter le résultat.
+Le rédacteur conserve l’ordre des attributs, le style des guillemets et les commentaires : un écart ne montre que ce que vous avez changé. L’indentation automatique est facultative, car elle réécrit les espaces de tout le fichier.
 
 <h2 id="encodings">Encodages</h2>
 
-L’entrée est lue en UTF-8, ou en UTF-16 avec une marque d’ordre des octets. Les autres encodages sont refusés avec une erreur claire plutôt que devinés.
+L’entrée est lue en UTF-8, ou en UTF-16 avec une marque d’ordre des octets. Les autres encodages sont refusés avec un message clair plutôt que devinés, et la sortie garde l’encodage d’origine du fichier.

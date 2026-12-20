@@ -1,7 +1,7 @@
 ---
-title: "Licence : Document"
-description: "Document est publiée sous licence MIT ; cette page explique ce que cela permet et sous quelle licence sont acceptées les contributions."
-keywords: "licence, mit"
+title: "Licence et réutilisation du thème Document | Document"
+description: "Ce que la licence MIT vous permet de faire des gabarits et du contenu d’exemple du thème Document, et ce qu’il faut remplacer avant de publier."
+keywords: "licence thème document, licence mit, réutilisation"
 layout: "page"
 language: "fr"
 translation_key: "licence"
@@ -9,11 +9,11 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Mentions légales"
-headline: "Licence"
-lead: "Libre d’utilisation, de modification et de partage sous licence MIT."
+headline: "Licence et réutilisation"
+lead: "Les gabarits et ce contenu d’exemple sont à vous : utilisez-les, modifiez-les et partagez-les sous licence MIT."
 name: "Document"
 short_name: "Document"
-author: "Your Team"
+author: "Mainteneurs de Document"
 lang_code: "FR"
 lang_change: "Changer de langue"
 locale_path: "/fr/"
@@ -27,20 +27,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Page d’accueil de la documentation de Document"
+og_image_alt: "Page d’accueil du thème Document, avec ses onglets de code et son tableau comparatif"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Mainteneurs de Document"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "Une petite bibliothèque qui lit, modifie et écrit des documents structurés, avec un langage de requête, un outil en ligne de commande et une version pour le navigateur."
+software_name: "Document"
+software_description: "Une bibliothèque d’exemple fictive qui analyse, modifie et réécrit des documents balisés en conservant leur mise en forme, avec un langage de requête, un outil en ligne de commande et une version pour le navigateur."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Document CLI"
 app_path: "fr/getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -95,14 +95,22 @@ foot_3_label: "Bac à sable"
 foot_3_url: "/fr/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/fr/licence/"
-footer_note: "Une petite bibliothèque pour les documents structurés, publiée sous licence MIT."
+footer_note: "Document est une bibliothèque d’édition fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
 side_1_cur: ""
 side_2_cur: ""
 side_3_cur: ""
 ---
 
-Your Library est publiée sous licence MIT. Vous pouvez l’utiliser, la copier, la modifier et la distribuer, dans des projets ouverts ou fermés, tant que la mention de copyright et le texte de la licence l’accompagnent.
+Le thème Document, ses gabarits et ce contenu d’exemple sont publiés sous licence MIT. Vous pouvez les utiliser, les copier, les modifier et les redistribuer, dans des projets ouverts ou fermés, à condition que la mention de copyright et le texte de la licence accompagnent chaque copie.
+
+## Remplacez la bibliothèque d’exemple
+
+Ces pages décrivent Document, une bibliothèque d’édition fictive. Aucun paquet réel ne porte ce nom avec ce thème, et les limites, formats et chiffres présentés sont des exemples. Indiquez le nom, le code et les mesures de votre propre bibliothèque dans les métadonnées avant de publier.
+
+## Gardez les gabarits intacts
+
+Un site construit sur ce thème copie `_layouts/` tels quels et garde toutes ses chaînes de marque dans ses propres métadonnées. La mention de licence accompagne ces fichiers ; le contenu que vous rédigez peut porter la licence de votre choix.
 
 ## Contributions
 
-Les contributions sont acceptées sous la même licence. Ouvrez d’abord un ticket pour un changement important, afin de convenir de la conception avant le travail.
+Les modifications du thème sont acceptées sous la même licence MIT. Pour changer un gabarit, ouvrez d’abord un ticket afin de convenir des métadonnées qu’il lit avant de commencer le travail.

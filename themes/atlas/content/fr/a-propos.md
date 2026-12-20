@@ -1,8 +1,8 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "À propos — Atlas"
-description: "Règles éditoriales, politique de correction et fabrication du thème Atlas."
+title: "Règles éditoriales et structure | Atlas"
+description: "La politique de correction et les règles de sourçage qu’Atlas fournit en modèle, et la façon dont ses gabarits et ses jetons sont construits."
 keywords: "atlas à propos, règles éditoriales, politique de correction"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -71,7 +71,7 @@ l'en-tête et le pied de page sont des fragments. Le texte des pages est du
 Markdown injecté par `{{!content}}`.
 
 Les versions antérieures de ce thème incorporaient une feuille de styles de
-183 Ko dans chacun de ses huit gabarits — 1,9 Mo de CSS dupliqué qui avait
+183 Ko dans chacun de ses huit gabarits, soit 1,9 Mo au total de CSS dupliqué qui avait
 déjà divergé en cinq versions différentes. Il n'y a désormais qu'une seule
 feuille de styles.
 

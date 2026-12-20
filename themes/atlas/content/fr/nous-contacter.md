@@ -1,8 +1,8 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Nous contacter — Atlas"
-description: "Comment joindre la rédaction et signaler une correction."
+title: "Corrections et demandes à la rédaction | Atlas"
+description: "Écrivez à la rédaction d’Atlas pour signaler une correction ou poser une question, via un formulaire HTML simple, sans JavaScript ni script tiers."
 keywords: "atlas contact, corrections"
 author: "SSG Theme Suite"
 date: "2026-08-11"

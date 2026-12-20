@@ -1,10 +1,10 @@
 ---
-title: "About | Workspace"
-description: "Who builds the app, and why."
+title: "Who builds Workspace and why | Workspace"
+description: "Workspace began as a script that explained why a record was rejected, then grew a browser workspace for people who do not use a terminal."
 keywords: "about, team"
 layout: "page"
 eyebrow: "About us"
-headline: "Who builds it"
+headline: "Who builds Workspace"
 lead: "A small team that got tired of records being rejected without a reason."
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -60,13 +60,13 @@ footer5_links: "<li><a href=\"/rss.xml\">RSS</a></li><li><a href=\"/atom.xml\">A
 assurance1: "<strong>Your records never leave your machine.</strong> The app runs inside your tab, and there is no service behind it that could receive what you paste."
 assurance2: "<strong>Every finding cites its rule.</strong> Each answer names the rule and the field it came from, so it can be checked rather than taken on trust."
 assurance3: "<strong>Open source, permissively licensed.</strong> MIT, with no account, API key or licence server."
-footer_status: "Your app 1.0 · MIT"
+footer_status: "Workspace 1.0 · MIT"
 copyright_url: "https://example.com/"
 copyright_holder: "Example Co"
 legal_note: "Sample content under the MIT licence. <a href=\"/legal/\">Legal and privacy</a>."
 nav_about: "true"
 ---
 
-Your app is built by Example Co. It started as a script that explained why a
+Workspace, the sample app on this site, is built by Example Co, a fictional team. It started as a script that explained why a
 record had been rejected, and grew a browser workspace so that people who do
 not use a terminal could ask the same question.

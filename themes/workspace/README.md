@@ -33,7 +33,7 @@ page with a countdown, a contact form, long-form content pages and a
 | `_layouts/workspace.css`, `playground.css` | The two app frames, loaded only on the pages that set `nav_workspace` or `nav_playground` |
 | `_layouts/terminal.js` | Wraps `console` code blocks in terminal chrome titled with `short_name` |
 
-`content/` holds English sample pages for a fictional app ("Your app").
+`content/` holds English sample pages for a fictional app ("Workspace").
 `assets/_root/` holds the files the layouts load from the site root: the
 Inter and JetBrains Mono subsets (SIL Open Font License 1.1), a sample
 `security.txt`, and the sample app in `app/`. The only image, the social

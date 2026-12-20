@@ -1,8 +1,8 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Articles — Atlas"
-description: "Sample article index showing how Atlas presents a body of writing."
+title: "Sample articles on running a knowledge hub | Atlas"
+description: "Sample essays on structuring a knowledge hub, writing for citation and updating pages, showing how Atlas lays out an article index."
 keywords: "atlas articles, article index, editorial theme demo"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -62,7 +62,7 @@ the durable pages stable URLs, and let the dated ones link into them.
 
 A page that gets cited is one a reader can quote precisely. That means
 stable headings, a visible publication date paired with a machine-readable
-`<time>` element, and a correction note when something material changes —
+`<time>` element, and a correction note when something material changes,
 not a silent edit.
 
 Atlas's `article` layout emits both date forms and leaves room above the

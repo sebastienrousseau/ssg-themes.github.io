@@ -1,9 +1,9 @@
 # Lapis: documentation site for a library with a playground, in
 # Luminous Blue. The sample is anonymous; base_url is overridden by
 # scripts/build.sh for the gallery.
-site_name = "Your Library"
-site_title = "Your Library"
-site_description = "Your Library reads, edits and writes structured documents, with a query language, a command-line tool and a browser playground."
+site_name = "Lapis"
+site_title = "Lapis | API documentation and playground template for SSG"
+site_description = "Documentation theme in Luminous Blue for Lapis, a fictional library that checks markup documents and reports each fault with its line and column."
 base_url = "https://example.com"
 language = "en-GB"
 

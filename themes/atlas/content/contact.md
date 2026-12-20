@@ -1,8 +1,8 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Contact — Atlas"
-description: "Reach the Atlas editorial desk to submit a correction, propose a commissioned piece, or ask about republishing. Response times and postal address included."
+title: "Corrections and enquiries | Atlas"
+description: "Send the Atlas editorial desk a correction or an enquiry through a plain HTML form that needs no JavaScript and loads no third-party script."
 keywords: "atlas contact, corrections"
 author: "SSG Theme Suite"
 date: "2026-08-11"

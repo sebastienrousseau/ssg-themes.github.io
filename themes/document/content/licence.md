@@ -1,7 +1,7 @@
 ---
-title: "Licence: Document"
-description: "Document is released under the MIT licence; this page says what that allows and how contributions are licensed."
-keywords: "licence, mit"
+title: "Licence and reuse of the Document theme | Document"
+description: "What the MIT licence lets you do with the Document theme’s layouts and sample copy, and what to replace before you publish your own library’s docs."
+keywords: "document theme licence, mit licence, reuse"
 layout: "page"
 language: "en"
 translation_key: "licence"
@@ -9,11 +9,11 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Legal"
-headline: "Licence"
-lead: "Free to use, change and share under the MIT licence."
+headline: "Licence and reuse"
+lead: "The layouts and this sample copy are yours to use, change and share under the MIT licence."
 name: "Document"
 short_name: "Document"
-author: "Your Team"
+author: "Document maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -27,20 +27,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Document documentation home page"
+og_image_alt: "Document theme home page with code tabs and a comparison table"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Document maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "A small library that reads, edits and writes structured documents, with a query language, a command-line tool and a browser build."
+software_name: "Document"
+software_description: "A fictional sample library that parses, edits and writes markup documents while keeping their formatting, with a query language, a command-line tool and a browser build."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Document CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -95,14 +95,22 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "A small library for structured documents, published under the MIT licence."
+footer_note: "Document is a fictional editing library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: ""
 side_2_cur: ""
 side_3_cur: ""
 ---
 
-Your Library is released under the MIT licence. You may use, copy, modify and distribute it, in open or closed projects, as long as the copyright notice and the licence text travel with it.
+The Document theme, its layouts and this sample content are published under the MIT licence. You may use, copy, change and redistribute them in open or closed projects, provided the copyright notice and the licence text stay with every copy.
+
+## Replace the sample library
+
+These pages describe Document, a fictional editing library. No real package ships under that name with this theme, and the limits, formats and figures shown are examples. Put your own library’s name, code and measurements in front matter before you publish.
+
+## Keep the layouts unchanged
+
+A site built on this theme copies `_layouts/` as they are and keeps every brand string in its own front matter. The licence notice travels with those files; the content you write can carry any licence you choose.
 
 ## Contributions
 
-Contributions are accepted under the same licence. Open an issue first for a large change, so the design can be agreed before the work starts.
+Changes to the theme are accepted under the same MIT licence. For a change to a layout, open an issue first so the front matter it reads can be agreed before the work starts.

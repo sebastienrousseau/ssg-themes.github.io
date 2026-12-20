@@ -1,7 +1,7 @@
 ---
-title: "Premiers pas : Lapis"
-description: "Installez Lapis, analysez votre premier document et découvrez les limites par défaut pour les entrées non fiables."
-keywords: "documentation, getting-started"
+title: "Installer Lapis et contrôler un fichier | Lapis"
+description: "Ajoutez Lapis à un projet ou installez son outil en ligne de commande, contrôlez un fichier d’exemple, lisez le rapport et découvrez les limites par défaut."
+keywords: "installer lapis, contrôler un fichier, rapport d’erreurs"
 layout: "doc"
 language: "fr"
 translation_key: "getting-started"
@@ -9,21 +9,21 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Documentation"
-headline: "Premiers pas"
-lead: "Installez la bibliothèque, analysez un document et interrogez-le en quelques lignes."
+headline: "Démarrage rapide avec Lapis"
+lead: "Installez le contrôleur, lancez-le sur un fichier et lisez ce qu’il signale."
 prev_href: "/fr/"
 prev_label: "Accueil"
 next_href: "/fr/formats/"
 next_label: "Formats"
 toc_1: "Installation"
 toc_1_id: "install"
-toc_2: "Votre premier document"
+toc_2: "Contrôler un fichier"
 toc_2_id: "first"
 toc_3: "Limites"
 toc_3_id: "limits"
 name: "Lapis"
 short_name: "Lapis"
-author: "Your Team"
+author: "Mainteneurs de Lapis"
 lang_code: "FR"
 lang_change: "Changer de langue"
 locale_path: "/fr/"
@@ -37,20 +37,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Page d’accueil de la documentation de Lapis"
+og_image_alt: "Page d’accueil du thème Lapis, avec son bandeau bleu nuit et ses ondes bleues"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Mainteneurs de Lapis"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "Une petite bibliothèque qui lit, modifie et écrit des documents structurés, avec un langage de requête, un outil en ligne de commande et une version pour le navigateur."
+software_name: "Lapis"
+software_description: "Une bibliothèque d’exemple fictive qui contrôle les documents balisés avant leur entrée dans une chaîne de traitement et signale chaque erreur avec sa ligne et sa colonne, depuis le code, un terminal ou le navigateur."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Lapis CLI"
 app_path: "fr/getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -107,7 +107,7 @@ foot_3_label: "Bac à sable"
 foot_3_url: "/fr/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/fr/licence/"
-footer_note: "Une petite bibliothèque pour les documents structurés, publiée sous licence MIT."
+footer_note: "Lapis est une bibliothèque de contrôle fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
 side_1_cur: " aria-current=\"page\""
 side_2_cur: ""
 side_3_cur: ""
@@ -115,34 +115,38 @@ side_3_cur: ""
 
 <h2 id="install">Installation</h2>
 
-Ajoutez la bibliothèque à votre projet :
+Ajoutez Lapis à un projet Rust :
 
 ```toml
 [dependencies]
-yourlib = "1.0"
+lapis = "1.0"
 ```
 
-Ou installez l’outil en ligne de commande :
+Ou installez l’outil en ligne de commande pour contrôler des fichiers dans un terminal ou une tâche de CI :
 
 ```bash
-cargo install yourlib-cli
+cargo install lapis-cli
 ```
 
-<h2 id="first">Votre premier document</h2>
+<h2 id="first">Contrôler un fichier</h2>
 
-Analysez une chaîne, interrogez-la et affichez le résultat :
+Donnez à Lapis un document qui contient une erreur. Ici, l’élément `to` n’est jamais fermé :
 
 ```rust
-let doc = yourlib::parse("<note><to>Ada</to></note>")?;
-for node in doc.query("/note/to")? {
-    println!("{}", node.text());
+let report = lapis::check("<note><to>Ada</note>");
+for fault in report.faults() {
+    println!("{}", fault);
 }
 ```
 
+Chaque erreur s’affiche sous la forme `ligne:colonne code message` : la sortie désigne directement la balise fautive. Commencez par un fichier assez court pour être lu d’un coup d’œil, puis passez aux fichiers que votre chaîne reçoit vraiment.
+
 <h2 id="limits">Limites</h2>
+
+Les valeurs par défaut sont pensées pour des fichiers que vous n’avez pas écrits. Ne levez une limite que pour une entrée de confiance.
 
 | Limite | Par défaut | Ce qu’elle protège |
 | :--- | :--- | :--- |
-| Profondeur | 256 | La pile, contre les entrées très imbriquées |
-| Taille | 64 Mo | La mémoire, contre les fichiers trop gros |
+| Profondeur | 256 | La pile, contre les imbrications profondes |
+| Taille | 64 Mo | La mémoire, contre les fichiers démesurés |
 | Entités | Désactivées | La mémoire, contre l’expansion d’entités |

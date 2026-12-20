@@ -1,7 +1,7 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Publications — Atlas"
+title: "Textes au long cours et références | Atlas"
 description: "Index de démonstration pour les textes au long cours et les documents de référence."
 keywords: "atlas publications, index de recherche, écriture technique"
 author: "SSG Theme Suite"
@@ -73,7 +73,7 @@ texte a sa place ici et lui faut un sommaire.
 
 Les tableaux larges sont placés dans le `.table-wrap` du thème, qui leur donne
 leur propre conteneur de défilement : le corps de la page ne défile jamais
-horizontalement à 320 px — l'échec WCAG 1.4.10 le plus courant dans l'écriture
+horizontalement à 320 px, ce qui évite un échec WCAG 1.4.10 fréquent dans l'écriture
 technique.
 
 Les niveaux de titre progressent un à un. Sauter de `h2` à `h4` casse le plan

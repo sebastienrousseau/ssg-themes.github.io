@@ -1,7 +1,7 @@
 ---
-title: "Formats: Document"
-description: "The document formats and encodings Your Library reads and writes."
-keywords: "documentation, formats"
+title: "Formats Document reads and writes | Document"
+description: "Which markup documents, feeds and drawings Document parses, how its writer keeps attribute order and quoting, and which text encodings it accepts."
+keywords: "document formats, round-trip writer, text encodings"
 layout: "doc"
 language: "en"
 translation_key: "formats"
@@ -9,8 +9,8 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Reference"
-headline: "Formats"
-lead: "What the library reads, what it writes, and which encodings it accepts."
+headline: "Formats and encodings"
+lead: "What Document reads, how it writes your changes back, and which encodings it accepts."
 prev_href: "/getting-started/"
 prev_label: "Get started"
 next_href: "/playground/"
@@ -23,7 +23,7 @@ toc_3: "Encodings"
 toc_3_id: "encodings"
 name: "Document"
 short_name: "Document"
-author: "Your Team"
+author: "Document maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -37,20 +37,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Document documentation home page"
+og_image_alt: "Document theme home page with code tabs and a comparison table"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Document maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "A small library that reads, edits and writes structured documents, with a query language, a command-line tool and a browser build."
+software_name: "Document"
+software_description: "A fictional sample library that parses, edits and writes markup documents while keeping their formatting, with a query language, a command-line tool and a browser build."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Document CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -105,7 +105,7 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "A small library for structured documents, published under the MIT licence."
+footer_note: "Document is a fictional editing library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: ""
 side_2_cur: " aria-current=\"page\""
 side_3_cur: ""
@@ -114,13 +114,13 @@ side_3_cur: ""
 <h2 id="read">Formats it reads</h2>
 
 - **Markup documents** with namespaces, comments and processing instructions.
-- **Feeds** in the two common syndication formats.
-- **Vector drawings**, read as ordinary documents.
+- **Feeds** in the two common syndication formats, so you can edit an entry in place.
+- **Vector drawings**, read as ordinary documents whose shapes you can rename or remove.
 
 <h2 id="write">Formats it writes</h2>
 
-The writer keeps attribute order and the original quoting style, and can pretty-print with a chosen indent.
+The writer keeps attribute order, the original quoting style and comments, so a diff shows only what you changed. Pretty-printing with a chosen indent is opt-in, because it rewrites whitespace across the whole file.
 
 <h2 id="encodings">Encodings</h2>
 
-Input is read as UTF-8 or UTF-16 with a byte-order mark. Other encodings are rejected with a clear error rather than guessed.
+Input is read as UTF-8, or as UTF-16 with a byte-order mark. Other encodings are rejected with a clear error rather than guessed, and output keeps the encoding the file arrived in.

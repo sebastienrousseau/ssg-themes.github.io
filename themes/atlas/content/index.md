@@ -23,7 +23,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Editorial hub"
 headline: "A theme for writing meant to be read twice"
-lead: "Atlas is built for research notes, technical essays and reference pages — the kind of writing people arrive at from a search result years after publication."
+lead: "Atlas is built for research notes, technical essays and reference pages: the kind of writing people arrive at from a search result years after publication."
 translation_key: "home"
 slug_articles: "articles/"
 slug_papers: "papers/"
@@ -63,7 +63,7 @@ label_theme_dark: "Dark"
 
 The body column is set in a serif at a 72-character measure with looser
 leading than the other themes in this suite. Navigation, buttons and table
-headers stay on the interface face, so only the prose carries the serif —
+headers stay on the interface face, so only the prose carries the serif:
 a distinction that matters once a page runs past a screenful.
 
 Corners are nearly square, shadows are faint, and there is no accent

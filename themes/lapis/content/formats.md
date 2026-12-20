@@ -1,7 +1,7 @@
 ---
-title: "Lapis supported formats | Input and output reference"
-description: "Compare the input and output formats used in the Lapis documentation demo before you choose an integration."
-keywords: "documentation, formats"
+title: "Inputs Lapis checks and reports it writes | Lapis"
+description: "The markup documents, feeds and drawings Lapis checks, the report formats it writes for terminals, scripts and CI, and the encodings it accepts or refuses."
+keywords: "lapis inputs, report formats, encodings"
 layout: "doc"
 language: "en"
 translation_key: "formats"
@@ -9,21 +9,21 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Reference"
-headline: "Formats"
-lead: "What the library reads, what it writes, and which encodings it accepts."
+headline: "Inputs and reports"
+lead: "What Lapis checks, the report formats it can write, and which encodings it accepts."
 prev_href: "/getting-started/"
 prev_label: "Get started"
 next_href: "/playground/"
 next_label: "Playground"
-toc_1: "Formats it reads"
+toc_1: "Inputs it checks"
 toc_1_id: "read"
-toc_2: "Formats it writes"
+toc_2: "Reports it writes"
 toc_2_id: "write"
 toc_3: "Encodings"
 toc_3_id: "encodings"
 name: "Lapis"
 short_name: "Lapis"
-author: "Your Team"
+author: "Lapis maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -37,20 +37,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Lapis documentation home page"
+og_image_alt: "Lapis theme home page with its navy banner and blue wave artwork"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Lapis maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "A small library that reads, edits and writes structured documents, with a query language, a command-line tool and a browser build."
+software_name: "Lapis"
+software_description: "A fictional sample library that checks markup documents before they enter a pipeline and reports each fault with its line and column, from code, a terminal or the browser."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Lapis CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -107,24 +107,26 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "A small library for structured documents, published under the MIT licence."
+footer_note: "Lapis is a fictional checking library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: ""
 side_2_cur: " aria-current=\"page\""
 side_3_cur: ""
 ---
 
-Choose the format your downstream tools can read. If you change an existing integration, test a round trip on a small representative file before switching data sources.
+<h2 id="read">Inputs it checks</h2>
 
-<h2 id="read">Formats it reads</h2>
+- **Markup documents**, including namespaces, comments and processing instructions.
+- **Feeds** in the two common syndication formats, before a reader or aggregator sees them.
+- **Vector drawings**, checked like any other document before they are inlined in a page.
 
-- **Markup documents** with namespaces, comments and processing instructions.
-- **Feeds** in the two common syndication formats.
-- **Vector drawings**, read as ordinary documents.
+<h2 id="write">Reports it writes</h2>
 
-<h2 id="write">Formats it writes</h2>
+- **Plain text** for terminals: one fault per line, as `line:column code message`.
+- **JSON** for scripts that sort, count or filter faults.
+- **Annotations** that a CI service can show beside the failing line of a pull request.
 
-The writer keeps attribute order and the original quoting style, and can pretty-print with a chosen indent.
+Lapis never rewrites the file it checks. Pick the report your downstream tools can read, and test it on a small representative file before you switch a pipeline over.
 
 <h2 id="encodings">Encodings</h2>
 
-Input is read as UTF-8 or UTF-16 with a byte-order mark. Other encodings are rejected with a clear error rather than guessed.
+Input is read as UTF-8, or as UTF-16 with a byte-order mark. Any other declared encoding is reported as a fault with its own code instead of being guessed.

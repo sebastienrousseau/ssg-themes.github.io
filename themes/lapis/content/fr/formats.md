@@ -1,7 +1,7 @@
 ---
-title: "Formats : Lapis"
-description: "Les formats de document et les encodages que Lapis lit et écrit."
-keywords: "documentation, formats"
+title: "Entrées contrôlées et rapports de Lapis | Lapis"
+description: "Les documents balisés, flux et dessins que Lapis contrôle, ses formats de rapport pour le terminal, les scripts et la CI, et les encodages acceptés."
+keywords: "entrées lapis, formats de rapport, encodages"
 layout: "doc"
 language: "fr"
 translation_key: "formats"
@@ -9,21 +9,21 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Référence"
-headline: "Formats"
-lead: "Ce que la bibliothèque lit, ce qu’elle écrit, et les encodages acceptés."
+headline: "Entrées et rapports"
+lead: "Ce que Lapis contrôle, les formats de rapport qu’il sait produire et les encodages qu’il accepte."
 prev_href: "/fr/getting-started/"
 prev_label: "Premiers pas"
 next_href: "/fr/playground/"
 next_label: "Bac à sable"
-toc_1: "Formats lus"
+toc_1: "Entrées contrôlées"
 toc_1_id: "read"
-toc_2: "Formats écrits"
+toc_2: "Rapports produits"
 toc_2_id: "write"
 toc_3: "Encodages"
 toc_3_id: "encodings"
 name: "Lapis"
 short_name: "Lapis"
-author: "Your Team"
+author: "Mainteneurs de Lapis"
 lang_code: "FR"
 lang_change: "Changer de langue"
 locale_path: "/fr/"
@@ -37,20 +37,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Page d’accueil de la documentation de Lapis"
+og_image_alt: "Page d’accueil du thème Lapis, avec son bandeau bleu nuit et ses ondes bleues"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Mainteneurs de Lapis"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "Une petite bibliothèque qui lit, modifie et écrit des documents structurés, avec un langage de requête, un outil en ligne de commande et une version pour le navigateur."
+software_name: "Lapis"
+software_description: "Une bibliothèque d’exemple fictive qui contrôle les documents balisés avant leur entrée dans une chaîne de traitement et signale chaque erreur avec sa ligne et sa colonne, depuis le code, un terminal ou le navigateur."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Lapis CLI"
 app_path: "fr/getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -107,22 +107,26 @@ foot_3_label: "Bac à sable"
 foot_3_url: "/fr/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/fr/licence/"
-footer_note: "Une petite bibliothèque pour les documents structurés, publiée sous licence MIT."
+footer_note: "Lapis est une bibliothèque de contrôle fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
 side_1_cur: ""
 side_2_cur: " aria-current=\"page\""
 side_3_cur: ""
 ---
 
-<h2 id="read">Formats lus</h2>
+<h2 id="read">Entrées contrôlées</h2>
 
-- **Documents balisés** avec espaces de noms, commentaires et instructions de traitement.
-- **Flux** dans les deux formats de syndication courants.
-- **Dessins vectoriels**, lus comme des documents ordinaires.
+- **Documents balisés**, avec espaces de noms, commentaires et instructions de traitement.
+- **Flux** dans les deux formats de syndication courants, avant qu’un lecteur ou un agrégateur ne les reçoive.
+- **Dessins vectoriels**, contrôlés comme n’importe quel document avant d’être intégrés à une page.
 
-<h2 id="write">Formats écrits</h2>
+<h2 id="write">Rapports produits</h2>
 
-L’écriture conserve l’ordre des attributs et le style de guillemets d’origine, et peut indenter le résultat.
+- **Texte brut** pour le terminal : une erreur par ligne, sous la forme `ligne:colonne code message`.
+- **JSON** pour les scripts qui trient, comptent ou filtrent les erreurs.
+- **Annotations** qu’un service de CI affiche à côté de la ligne fautive d’une demande de fusion.
+
+Lapis ne réécrit jamais le fichier qu’il contrôle. Choisissez le rapport que vos outils savent lire, et testez-le sur un petit fichier représentatif avant de basculer une chaîne de traitement.
 
 <h2 id="encodings">Encodages</h2>
 
-L’entrée est lue en UTF-8, ou en UTF-16 avec une marque d’ordre des octets. Les autres encodages sont refusés avec une erreur claire plutôt que devinés.
+L’entrée est lue en UTF-8, ou en UTF-16 avec une marque d’ordre des octets. Tout autre encodage déclaré est signalé comme une erreur, avec son propre code, plutôt que deviné.

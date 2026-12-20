@@ -1,7 +1,7 @@
 ---
-title: "Bac à sable : Lapis"
-description: "Lapis · Collez un document et vérifiez-le dans votre navigateur : le bac à sable indique l’élément racine et compte les éléments, sans rien envoyer à un serveur."
-keywords: "documentation, playground"
+title: "Essayer le contrôle de Lapis dans le navigateur | Lapis"
+description: "Collez du balisage dans le bac à sable de Lapis pour savoir s’il est bien formé, quel est son élément racine et combien d’éléments il compte, dans la page."
+keywords: "bac à sable lapis, contrôle de balisage, navigateur"
 layout: "doc"
 language: "fr"
 translation_key: "playground"
@@ -9,19 +9,19 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Interactif"
-headline: "Bac à sable"
-lead: "Vérifiez un document dans votre navigateur, sans rien téléverser."
+headline: "Bac à sable de Lapis"
+lead: "Collez un fichier et voyez ce que Lapis signalerait, sans le téléverser."
 prev_href: "/fr/formats/"
 prev_label: "Formats"
 next_href: "/fr/licence/"
 next_label: "Licence"
 toc_1: "Essayez dans votre navigateur"
 toc_1_id: "try"
-toc_2: "Votre propre moteur"
+toc_2: "Brancher votre propre contrôleur"
 toc_2_id: "engine"
 name: "Lapis"
 short_name: "Lapis"
-author: "Your Team"
+author: "Mainteneurs de Lapis"
 lang_code: "FR"
 lang_change: "Changer de langue"
 locale_path: "/fr/"
@@ -35,20 +35,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Page d’accueil de la documentation de Lapis"
+og_image_alt: "Page d’accueil du thème Lapis, avec son bandeau bleu nuit et ses ondes bleues"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Mainteneurs de Lapis"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "Une petite bibliothèque qui lit, modifie et écrit des documents structurés, avec un langage de requête, un outil en ligne de commande et une version pour le navigateur."
+software_name: "Lapis"
+software_description: "Une bibliothèque d’exemple fictive qui contrôle les documents balisés avant leur entrée dans une chaîne de traitement et signale chaque erreur avec sa ligne et sa colonne, depuis le code, un terminal ou le navigateur."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Lapis CLI"
 app_path: "fr/getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -105,7 +105,7 @@ foot_3_label: "Bac à sable"
 foot_3_url: "/fr/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/fr/licence/"
-footer_note: "Une petite bibliothèque pour les documents structurés, publiée sous licence MIT."
+footer_note: "Lapis est une bibliothèque de contrôle fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
 side_1_cur: ""
 side_2_cur: ""
 side_3_cur: " aria-current=\"page\""
@@ -123,14 +123,14 @@ side_3_cur: " aria-current=\"page\""
 <div class="demo-step">
 <div class="step-head">
 <span class="step-num" aria-hidden="true">1</span>
-<h3 class="step-title">Collez un document</h3>
+<h3 class="step-title">Collez le balisage à contrôler</h3>
 </div>
 <div class="playground-field">
-<label for="playground-xml">Source du document</label>
-<textarea id="playground-xml" class="playground-textarea" spellcheck="false" rows="8">&lt;note&gt;
-  &lt;to&gt;Ada&lt;/to&gt;
-  &lt;body&gt;Bonjour&lt;/body&gt;
-&lt;/note&gt;</textarea>
+<label for="playground-xml">Balisage à contrôler</label>
+<textarea id="playground-xml" class="playground-textarea" spellcheck="false" rows="8">&lt;item&gt;
+  &lt;title&gt;Version 1.0&lt;/title&gt;
+  &lt;link&gt;https://example.com/&lt;/link&gt;
+&lt;/item&gt;</textarea>
 </div>
 <div class="demo-toolbar">
 <button type="button" id="btn-check" class="pill pill-primary">Vérifier le document</button>
@@ -141,7 +141,7 @@ side_3_cur: " aria-current=\"page\""
 <div class="demo-step">
 <div class="step-head">
 <span class="step-num" aria-hidden="true">2</span>
-<h3 class="step-title">Voir le résultat</h3>
+<h3 class="step-title">Lire le rapport</h3>
 </div>
 <div class="playground-stats" role="group" aria-label="Statistiques du document">
 <div class="stat-pill">
@@ -159,6 +159,8 @@ side_3_cur: " aria-current=\"page\""
 
 <script type="module" src="/assets/playground.js"></script>
 
-<h2 id="engine">Votre propre moteur</h2>
+<h2 id="engine">Brancher votre propre contrôleur</h2>
 
-Cet exemple vérifie qu’un document est bien formé avec un petit analyseur qui le lit comme du texte, sans jamais le transformer en balisage. Un vrai site branche le même balisage sur sa propre version WebAssembly, chargée sur cette seule page pour que le reste du site reste léger.
+Le contrôle de cette page repose sur un petit analyseur qui lit l’entrée comme du texte, sans jamais la transformer en balisage : rien de ce que vous collez ne peut s’exécuter. Un site construit sur ce thème le remplace par son propre moteur, par exemple une version WebAssembly de sa bibliothèque, chargée sur cette seule page pour que le reste du site reste léger.
+
+Partez de l’exemple, puis cassez-le exprès : supprimez une balise fermante ou répétez un attribut, et vérifiez de nouveau pour voir l’erreur et sa position.
