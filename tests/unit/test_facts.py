@@ -67,5 +67,17 @@ class ConfirmedA11yIssues(unittest.TestCase):
             self.assertEqual(facts.confirmed_issues(report), 1)
 
 
+class FrenchFacts(unittest.TestCase):
+    def test_french_figures_use_a_decimal_comma_and_ko(self) -> None:
+        self.assertEqual(facts.french({"heaviest": "12.4 KB", "a11y": "0"}),
+                         {"heaviest": "12,4\u00a0Ko", "a11y": "0"})
+
+    def test_fill_and_unfilled(self) -> None:
+        html = '<b data-fact="a11y">—</b><b data-fact="tokens">—</b>'
+        filled = facts.fill_facts(html, {"a11y": "0"})
+        self.assertIn('<b data-fact="a11y">0</b>', filled)
+        self.assertEqual(facts.unfilled(filled), ["tokens"])
+
+
 if __name__ == "__main__":
     unittest.main()

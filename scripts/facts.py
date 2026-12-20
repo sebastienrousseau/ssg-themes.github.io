@@ -47,6 +47,28 @@ def confirmed_issues(report: pathlib.Path) -> int:
     return total
 
 
+def fill_facts(html: str, facts: dict[str, str]) -> str:
+    """Write each figure into its `<b data-fact>` placeholder."""
+    for key, value in facts.items():
+        html = re.sub(
+            rf'(<b data-fact="{key}">)[^<]*(</b>)',
+            lambda mm, value=value: mm.group(1) + value + mm.group(2),
+            html,
+        )
+    return html
+
+
+def unfilled(html: str) -> list[str]:
+    """Return the placeholders still empty or holding a dash."""
+    return re.findall(r'<b data-fact="([a-z]+)">\s*(?:—|-)?\s*</b>', html)
+
+
+def french(facts: dict[str, str]) -> dict[str, str]:
+    """Return the figures in French notation: decimal comma, Ko for KB."""
+    return {key: re.sub(r"(\d)\.(\d)", r"\1,\2", value).replace(" KB", "\u00a0Ko")
+            for key, value in facts.items()}
+
+
 def run(script: str) -> str:
     out = subprocess.run(
         [sys.executable, f"scripts/{script}"],
@@ -138,13 +160,7 @@ def main() -> int:
                 return 1
         facts["a11y"] = str(total)
 
-    html = page.read_text(encoding="utf-8")
-    for key, value in facts.items():
-        html = re.sub(
-            rf'(<b data-fact="{key}">)[^<]*(</b>)',
-            lambda mm, value=value: mm.group(1) + value + mm.group(2),
-            html,
-        )
+    html = fill_facts(page.read_text(encoding="utf-8"), facts)
 
     try:
         rows = scorecards(root, sys.argv[1:] == ["all"])
@@ -162,16 +178,16 @@ def main() -> int:
 
     # An unfilled placeholder means a gate changed its wording and this stopped
     # reading it. Better to fail than to publish a dash under a promise.
-    left = re.findall(r'<b data-fact="([a-z]+)">\s*(?:—|-)?\s*</b>', html)
+    fr_page = root / "public" / "fr" / "index.html"
+    fr_html = fill_facts(fr_page.read_text(encoding="utf-8"), french(facts)) if fr_page.is_file() else ""
+    left = unfilled(html) + [f"{key} (fr)" for key in unfilled(fr_html)]
     if left:
         print(f"facts: no value for {', '.join(left)}", file=sys.stderr)
         return 1
 
-    html = stamp_filter_counts(html)
-    page.write_text(html, encoding="utf-8")
-    fr_page = root / "public" / "fr" / "index.html"
-    if fr_page.is_file():
-        fr_page.write_text(stamp_filter_counts(fr_page.read_text(encoding="utf-8")), encoding="utf-8")
+    page.write_text(stamp_filter_counts(html), encoding="utf-8")
+    if fr_html:
+        fr_page.write_text(stamp_filter_counts(fr_html), encoding="utf-8")
     print("facts: " + ", ".join(f"{k}={v}" for k, v in sorted(facts.items())))
     return 0
 
