@@ -131,7 +131,7 @@ const browser = await chromium.launch(HERMETIC);
 
   // Navigation disclosure: collapsed menu links must not be focusable, and
   // Escape must return focus to the control that opened it.
-  await page.goto(`${BASE}/apex/index.html`, { waitUntil: 'networkidle' });
+  await page.goto(`${BASE}/kinetic/index.html`, { waitUntil: 'networkidle' });
   const nav = await page.evaluate(() => {
     const btn = document.getElementById('navToggle');
     const menu = document.getElementById('navMenu');
@@ -143,16 +143,16 @@ const browser = await chromium.launch(HERMETIC);
     return { closed, open, total: links.length };
   });
   if (nav.closed !== 0) {
-    fail('keyboard', '/apex/index.html', 'nav-disclosure',
+    fail('keyboard', '/kinetic/index.html', 'nav-disclosure',
       `${nav.closed} menu link(s) focusable while collapsed`);
   }
   if (nav.open !== nav.total) {
-    fail('keyboard', '/apex/index.html', 'nav-disclosure',
+    fail('keyboard', '/kinetic/index.html', 'nav-disclosure',
       `only ${nav.open}/${nav.total} links reachable when expanded`);
   }
 
   // Search dialog: opening must move focus into it, Escape must close it.
-  await page.goto(`${BASE}/apex/index.html`, { waitUntil: 'networkidle' });
+  await page.goto(`${BASE}/kinetic/index.html`, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.getElementById('ssg-search-btn')?.click());
   await page.waitForTimeout(150);
   const dlg = await page.evaluate(() => {
@@ -162,15 +162,15 @@ const browser = await chromium.launch(HERMETIC);
       focusInside: overlay ? overlay.contains(document.activeElement) : false,
     };
   });
-  if (!dlg.open) fail('keyboard', '/apex/index.html', 'search-dialog', 'did not open on click');
-  else if (!dlg.focusInside) fail('keyboard', '/apex/index.html', 'search-dialog', 'focus stayed outside the open dialog');
+  if (!dlg.open) fail('keyboard', '/kinetic/index.html', 'search-dialog', 'did not open on click');
+  else if (!dlg.focusInside) fail('keyboard', '/kinetic/index.html', 'search-dialog', 'focus stayed outside the open dialog');
   await page.keyboard.press('Escape');
   await page.waitForTimeout(150);
   const closed = await page.evaluate(() => {
     const o = document.getElementById('ssg-search-overlay');
     return !o || getComputedStyle(o).display === 'none';
   });
-  if (!closed) fail('keyboard', '/apex/index.html', 'search-dialog', 'Escape did not close it');
+  if (!closed) fail('keyboard', '/kinetic/index.html', 'search-dialog', 'Escape did not close it');
 
   if (pages.includes('/almanac/index.html')) {
     await page.goto(`${BASE}/almanac/index.html`, { waitUntil: 'networkidle' });

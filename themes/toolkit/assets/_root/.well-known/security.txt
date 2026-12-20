@@ -1,5 +1,0 @@
-# RFC 9116 Coordinated Vulnerability Disclosure Metadata (sample values)
-Contact: mailto:security@example.com
-Expires: 2027-11-30T00:00:00.000Z
-Preferred-Languages: en, de, es, fr
-Canonical: https://example.com/.well-known/security.txt

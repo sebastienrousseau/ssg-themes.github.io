@@ -37,19 +37,12 @@ from pathlib import Path
 CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfolio", "Publication")
 
 THEMES = (
-    "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
-    "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
-    "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
-    "visage", "vista", "voxt", "profile", "fleet", "keystone",
-    "spectrum", "enclave", "journal", "entropy", "vault",
-    "remit", "ride", "statement", "launch", "digest",
-    "passkey", "toolkit",
-    "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "avela",
-    "settlement", "workspace", "waveform", "handbook",
-    "manual",
-    "counsel",
-    "lapis",
+    "atlas", "cadence", "control-centre", "covenant", "hearth", "kairo",
+    "kinetic", "lucid", "prism", "relay", "passphrase", "stablo", "steward",
+    "voxt", "profile", "fleet", "keystone", "spectrum", "enclave", "entropy",
+    "remit", "ride", "statement", "launch", "metadata", "orbit", "specimen",
+    "studio", "almanac", "keyless", "arena", "avela", "settlement",
+    "workspace", "waveform", "manual", "counsel", "lapis",
 )
 
 REQUIRED_FILES = (
@@ -120,15 +113,10 @@ FORBIDDEN = (
 # A site keeps its brand in its own config and front matter. The gallery's
 # own repository and the generator credit are the only owner URLs allowed.
 ANONYMOUS_THEMES = (
-    "spectrum", "fleet", "vault", "ride", "passphrase", "keystone",
-    "enclave", "remit", "journal", "profile", "entropy", "relay",
-    "statement", "launch", "digest", "passkey", "toolkit",
-    "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "avela",
-    "settlement", "workspace", "waveform", "handbook",
-    "manual",
-    "counsel",
-    "lapis",
+    "spectrum", "fleet", "ride", "passphrase", "keystone", "enclave", "remit",
+    "profile", "entropy", "relay", "statement", "launch", "metadata", "orbit",
+    "specimen", "studio", "almanac", "keyless", "arena", "avela", "settlement",
+    "workspace", "waveform", "manual", "counsel", "lapis",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",

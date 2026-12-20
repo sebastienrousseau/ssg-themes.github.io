@@ -70,14 +70,11 @@ overlay_text = [
     '.style-cadence:not(:has(.ride-poster)) .eyebrow',
     '.covenant-hero h1', '.covenant-case .red-label', '.covenant-case h2',
     '.covenant-case dt', '.covenant-case dd', '.fund-close .red-label',
-    '.fund-close h2', '.hearth-copy h1', '.stars', '.intent-hero h1',
-    '.editorial-grid h3', '.style-intent:not(:has(.intent-hero)) .eyebrow',
+    '.fund-close h2', '.hearth-copy h1', '.stars',
+    '.editorial-grid h3',
     '.poster-title span', '.poster-intro a span', '.poster-proof dt',
     '.project > span', '.project h3', '.project p', '.project b',
-    '.swatches a', '.noir-benefits b',
-    '.style-noir:not(:has(.noir-showcase)) .eyebrow', '.curio-hero h1',
-    '.ai-shop', '.social-proof', '.hero-note', '.hero-list', '.scroll-note',
-    '.curio-plan-grid .glow h3', '.signal-hero h1', '.integrations h2',
+    '.swatches a', '.hero-list', '.integrations h2',
     '.office-frame figcaption', '.adviser-portrait figcaption',
     '.service-list a span', '.domain-grid h3',
     # Same decorative-arrow pattern as '.poster-intro a span' above: a bare
@@ -132,10 +129,6 @@ overlay_text = [
     # video, which axe cannot see through (CI reported both as failing
     # contrast). tests/aaa/gradient.mjs measures them from pixels.
     '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
-    # syntax: the masthead copy sits on its dark gradient and the use-case
-    # captions on their photographs; tests/aaa/gradient.mjs measures them.
-    '.style-syntax .page-banner .eyebrow', '.style-syntax .page-banner h1', '.style-syntax .page-banner .lead', '.style-syntax .page-banner .btn',
-    '.style-syntax .hero-install code', '.style-syntax .hero-install .prompt', '.style-syntax .trust-strip li', '.style-syntax .usecase h3', '.style-syntax .usecase p',
 ]
 cfg.setdefault('defaults', {})['hideElements'] = ', '.join([
     '.brand-mark', '.hero h1', '.hero .lead', *overlay_text,

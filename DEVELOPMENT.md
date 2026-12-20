@@ -27,7 +27,7 @@ differs from the pin. Set `SSG=/path/to/ssg` to use another binary, and
 
 ```bash
 make build            # every theme and the showcase into public/
-make build-<theme>    # one theme, e.g. make build-quill
+make build-<theme>    # one theme, e.g. make build-stablo
 make preview          # serve public/ at http://127.0.0.1:8099/
 ```
 

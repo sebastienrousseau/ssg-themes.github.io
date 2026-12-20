@@ -3,7 +3,7 @@ name: "SSG Themes"
 short_name: "SSG"
 title: "Thèmes Static Site Generator | Démos et sources"
 description: "Comparez des thèmes de sites statiques pour la documentation, les portfolios et les publications. Ouvrez une démo, puis téléchargez la source."
-keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
+keywords: "ssg themes, static site generator, accessible themes, atlas, cadence, control-centre, covenant, hearth, passphrase, kairo, kinetic, lucid, relay, prism, stablo, steward, voxt, profile, fleet, keystone, spectrum, enclave, entropy, remit, ride, statement, launch, metadata, orbit, specimen, studio, almanac, keyless, arena, assistant, settlement, workspace, waveform, manual, counsel, lapis"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
@@ -56,26 +56,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
 
 <section class="section section-promo" aria-labelledby="themes-heading">
   <h2 id="themes-heading" class="visually-hidden">Choisir un thème</h2>
-    <article class="tile-wrapper" data-tile-id="apex">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Portfolio</p>
-          <h3>Apex</h3>
-          <p class="tile-subhead">Thème de portfolio pour consultants et conseillers : une hero menée par la photographie, une grille de chiffres tous sourcés et un formulaire de demande.</p>
-          <p class="tile-callout">7 gabarits · Conseils, dirigeants, consultants</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../apex/fr/" aria-label="Voir la démo : Apex">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/apex.zip" aria-label="Télécharger .zip : Apex" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/apex.tar.gz" aria-label="Télécharger .tar.gz : Apex" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../apex/images/card.webp" srcset="../apex/images/card.webp 640w, ../apex/images/tn.webp 900w, ../apex/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Apex." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="atlas">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -93,26 +73,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../atlas/images/card.webp" srcset="../atlas/images/card.webp 640w, ../atlas/images/tn.webp 900w, ../atlas/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Atlas." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="kaishi">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Kaishi</h3>
-          <p class="tile-subhead">Thème de départ pour un lancement de produit : en-tête translucide fixe, contrôles en pilule, cartes aux angles doux et quelques sections de lancement.</p>
-          <p class="tile-callout">6 gabarits · Nouveaux sites, starters, prototypes</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../kaishi/fr/" aria-label="Voir la démo : Kaishi">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/kaishi.zip" aria-label="Télécharger .zip : Kaishi" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/kaishi.tar.gz" aria-label="Télécharger .tar.gz : Kaishi" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../kaishi/images/card.webp" srcset="../kaishi/images/card.webp 640w, ../kaishi/images/tn.webp 900w, ../kaishi/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Kaishi." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -176,26 +136,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="quill">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Blog</p>
-          <h3>Quill</h3>
-          <p class="tile-subhead">Thème de blog typographique : grand logotype, images pleine largeur, en-têtes d’article sur deux colonnes et palette monochrome avec un accent rouille.</p>
-          <p class="tile-callout">4 gabarits · Blogs portés par l’écriture, essais, journaux de version</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../quill/fr/" aria-label="Voir la démo : Quill">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/quill.zip" aria-label="Télécharger .zip : Quill" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/quill.tar.gz" aria-label="Télécharger .tar.gz : Quill" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../quill/images/card.webp" srcset="../quill/images/card.webp 640w, ../quill/images/tn.webp 900w, ../quill/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Quill." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper" data-tile-id="stablo">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -213,26 +153,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../stablo/images/card.webp" srcset="../stablo/images/card.webp 640w, ../stablo/images/tn.webp 900w, ../stablo/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Stablo." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="vista">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Vista</h3>
-          <p class="tile-subhead">Thème de lancement matériel : scène sombre, rail de fonctionnalités à défilement magnétique, panneau de spécifications et appel final, sur anthracite et blanc.</p>
-          <p class="tile-callout">4 gabarits · Appareils, matériel, lancements de produit</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../vista/fr/" aria-label="Voir la démo : Vista">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/vista.zip" aria-label="Télécharger .zip : Vista" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/vista.tar.gz" aria-label="Télécharger .tar.gz : Vista" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../vista/images/card.webp" srcset="../vista/images/card.webp 640w, ../vista/images/tn.webp 900w, ../vista/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Vista." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -296,46 +216,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="visage">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Visage</h3>
-          <p class="tile-subhead">Thème de prise de rendez-vous : un parcours apaisé et guidé vers une consultation individuelle, avec de larges blancs et des explications claires.</p>
-          <p class="tile-callout">3 gabarits · Cliniques, praticiens, services de bien-être</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../visage/fr/" aria-label="Voir la démo : Visage">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/visage.zip" aria-label="Télécharger .zip : Visage" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/visage.tar.gz" aria-label="Télécharger .tar.gz : Visage" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../visage/images/card.webp" srcset="../visage/images/card.webp 640w, ../visage/images/tn.webp 900w, ../visage/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Visage." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="signal">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Signal</h3>
-          <p class="tile-subhead">Thème SaaS d’analyse des revenus : composition de tableau de bord lumineuse, sections de fonctionnalités et textes mesurés sur ce que fait l’IA.</p>
-          <p class="tile-callout">4 gabarits · SaaS, analytique, plateformes de revenus</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../signal/fr/" aria-label="Voir la démo : Signal">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/signal.zip" aria-label="Télécharger .zip : Signal" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/signal.tar.gz" aria-label="Télécharger .tar.gz : Signal" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../signal/images/card.webp" srcset="../signal/images/card.webp 640w, ../signal/images/tn.webp 900w, ../signal/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Signal." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper" data-tile-id="cadence">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -353,26 +233,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../cadence/images/card.webp" srcset="../cadence/images/card.webp 640w, ../cadence/images/tn.webp 900w, ../cadence/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Cadence." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="noir">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Noir</h3>
-          <p class="tile-subhead">Thème de boutique streetwear monochrome : silhouette produit sculpturale, collections de saison et textes de catalogue et de produit clairs.</p>
-          <p class="tile-callout">4 gabarits · Marques de mode, lookbooks, catalogues</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../noir/fr/" aria-label="Voir la démo : Noir">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/noir.zip" aria-label="Télécharger .zip : Noir" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/noir.tar.gz" aria-label="Télécharger .tar.gz : Noir" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../noir/images/card.webp" srcset="../noir/images/card.webp 640w, ../noir/images/tn.webp 900w, ../noir/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Noir." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -413,46 +273,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../hearth/images/card.webp" srcset="../hearth/images/card.webp 640w, ../hearth/images/tn.webp 900w, ../hearth/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Hearth." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="intent">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Portfolio</p>
-          <h3>Intent</h3>
-          <p class="tile-subhead">Thème de portfolio de design : typographie serif éditoriale, aplats monochromes avec une couleur de studio, études de cas structurées et page de contact.</p>
-          <p class="tile-callout">4 gabarits · Designers, illustrateurs, directions de création</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../intent/fr/" aria-label="Voir la démo : Intent">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/intent.zip" aria-label="Télécharger .zip : Intent" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/intent.tar.gz" aria-label="Télécharger .tar.gz : Intent" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../intent/images/card.webp" srcset="../intent/images/card.webp 640w, ../intent/images/tn.webp 900w, ../intent/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Intent." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="curio">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Curio</h3>
-          <p class="tile-subhead">Thème de boutique avec assistant d’achat : typographie surdimensionnée, collections choisies, cartes produit et explications claires sur les recommandations.</p>
-          <p class="tile-callout">4 gabarits · Comparateurs, places de marché, agents d’achat</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../curio/fr/" aria-label="Voir la démo : Curio">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/curio.zip" aria-label="Télécharger .zip : Curio" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/curio.tar.gz" aria-label="Télécharger .tar.gz : Curio" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../curio/images/card.webp" srcset="../curio/images/card.webp 640w, ../curio/images/tn.webp 900w, ../curio/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Curio." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -513,26 +333,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../control-centre/images/card.webp" srcset="../control-centre/images/card.webp 640w, ../control-centre/images/tn.webp 900w, ../control-centre/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Control Centre." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="cipher">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Outils pour développeurs</p>
-          <h3>Cipher</h3>
-          <p class="tile-subhead">Thème de générateur de phrases de passe : console de configuration en direct, liste Diceware hors ligne et mesure d’entropie claire pour chaque réglage.</p>
-          <p class="tile-callout">4 gabarits · Générateurs de mots de passe, utilitaires de sécurité, outils hors ligne</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../cipher/fr/" aria-label="Voir la démo : Cipher">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/cipher.zip" aria-label="Télécharger .zip : Cipher" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/cipher.tar.gz" aria-label="Télécharger .tar.gz : Cipher" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../cipher/images/card.webp" srcset="../cipher/images/card.webp 640w, ../cipher/images/tn.webp 900w, ../cipher/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Cipher." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -636,26 +436,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="journal">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Outils pour développeurs</p>
-          <h3>Journal</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque de journalisation structurée : page produit, guides sur les enregistrements, les destinations et le masquage, mesures et formulaire de contact.</p>
-          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../journal/fr/" aria-label="Voir la démo : Journal">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/journal.zip" aria-label="Télécharger .zip : Journal" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/journal.tar.gz" aria-label="Télécharger .tar.gz : Journal" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../journal/images/card.webp" srcset="../journal/images/card.webp 640w, ../journal/images/tn.webp 900w, ../journal/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Journal." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="entropy">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -673,26 +453,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../entropy/images/card.webp" srcset="../entropy/images/card.webp 640w, ../entropy/images/tn.webp 900w, ../entropy/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Entropy." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="vault">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Outils pour développeurs</p>
-          <h3>Vault</h3>
-          <p class="tile-subhead">Thème de boîte à outils cryptographique : méga-menu, page produit, livres blancs, tableaux comparatifs et pages de SDK pour six langages.</p>
-          <p class="tile-callout">3 gabarits · Page produit, livres blancs et comparatifs, menu déroulant</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../vault/" aria-label="Voir la démo (en anglais) : Vault" hreflang="en">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/vault.zip" aria-label="Télécharger .zip : Vault" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/vault.tar.gz" aria-label="Télécharger .tar.gz : Vault" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../vault/images/card.webp" srcset="../vault/images/card.webp 640w, ../vault/images/tn.webp 900w, ../vault/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Vault." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -776,66 +536,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="digest">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Outils pour développeurs</p>
-          <h3>Digest</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque de hachage de mots de passe : page produit, documentation sur l’installation et la vérification, et formulaire de contact.</p>
-          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../digest/" aria-label="Voir la démo (en anglais) : Digest" hreflang="en">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/digest.zip" aria-label="Télécharger .zip : Digest" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/digest.tar.gz" aria-label="Télécharger .tar.gz : Digest" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../digest/images/card.webp" srcset="../digest/images/card.webp 640w, ../digest/images/tn.webp 900w, ../digest/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Digest." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="passkey">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Passkey</h3>
-          <p class="tile-subhead">Thème multilingue d’application de mots de passe : hero avec image, menu des langues et pages de documentation en anglais, allemand, espagnol et français.</p>
-          <p class="tile-callout">3 gabarits · Page produit, pages de contenu, 404 en quatre langues</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../passkey/fr/" aria-label="Voir la démo : Passkey">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/passkey.zip" aria-label="Télécharger .zip : Passkey" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/passkey.tar.gz" aria-label="Télécharger .tar.gz : Passkey" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../passkey/images/card.webp" srcset="../passkey/images/card.webp 640w, ../passkey/images/tn.webp 900w, ../passkey/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Passkey." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="toolkit">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>Toolkit</h3>
-          <p class="tile-subhead">Thème de documentation pour une bibliothèque utilitaire en orange rouille : menu des langues, accueil et documentation en anglais, allemand, espagnol et français.</p>
-          <p class="tile-callout">3 gabarits · Page d’accueil, pages de documentation, 404 en quatre langues</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../toolkit/fr/" aria-label="Voir la démo : Toolkit">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/toolkit.zip" aria-label="Télécharger .zip : Toolkit" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/toolkit.tar.gz" aria-label="Télécharger .tar.gz : Toolkit" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../toolkit/images/card.webp" srcset="../toolkit/images/card.webp 640w, ../toolkit/images/tn.webp 900w, ../toolkit/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Toolkit." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="metadata">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -916,66 +616,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="syntax">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Developer Tools</p>
-          <h3>Syntax</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque d’analyse : accueil à bannière avec ligne d’installation, notes de version, sessions de terminal animées et bac à sable WebAssembly.</p>
-          <p class="tile-callout">4 gabarits · Page d’accueil, pages de contenu, bac à sable, 404</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../syntax/" aria-label="Voir la démo : Syntax">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/syntax.zip" aria-label="Télécharger .zip : Syntax" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/syntax.tar.gz" aria-label="Télécharger .tar.gz : Syntax" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../syntax/images/card.webp" srcset="../syntax/images/card.webp 640w, ../syntax/images/tn.webp 900w, ../syntax/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Syntax." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="pipeline">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>Pipeline</h3>
-          <p class="tile-subhead">Thème de documentation pour un moteur de publication : barre supérieure translucide avec recherche, terminal sur l’accueil, FAQ filtrable et jetons lilas.</p>
-          <p class="tile-callout">7 gabarits · Accueil, documentation, FAQ, contact, page hors ligne, 404</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../pipeline/" aria-label="Voir la démo : Pipeline">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/pipeline.zip" aria-label="Télécharger .zip : Pipeline" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/pipeline.tar.gz" aria-label="Télécharger .tar.gz : Pipeline" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../pipeline/images/card.webp" srcset="../pipeline/images/card.webp 640w, ../pipeline/images/tn.webp 900w, ../pipeline/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Pipeline." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="scaffold">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>Scaffold</h3>
-          <p class="tile-subhead">Thème de documentation pour un framework CSS en plusieurs langues : barre supérieure translucide, titres centrés sur une carte et écriture de droite à gauche.</p>
-          <p class="tile-callout">7 gabarits · Accueil, pages, contact, remerciements, hors ligne et 404 en anglais et en français</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../scaffold/fr/" aria-label="Voir la démo : Scaffold">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/scaffold.zip" aria-label="Télécharger .zip : Scaffold" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/scaffold.tar.gz" aria-label="Télécharger .tar.gz : Scaffold" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../scaffold/images/card.webp" srcset="../scaffold/images/card.webp 640w, ../scaffold/images/tn.webp 900w, ../scaffold/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Scaffold." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="almanac">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -993,26 +633,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../almanac/images/card.webp" srcset="../almanac/images/card.webp 640w, ../almanac/images/tn.webp 900w, ../almanac/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Almanac." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="document">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>Document</h3>
-          <p class="tile-subhead">Thème de documentation pour une bibliothèque de formats de document : onglets de code et tableau comparatif sur l’accueil, documentation avec barre latérale et bac à sable dans le navigateur.</p>
-          <p class="tile-callout">5 gabarits · Accueil, documentation, bac à sable, page de texte et 404, en anglais et en français</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../document/" aria-label="Voir la démo : Document">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/document.zip" aria-label="Télécharger .zip : Document" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/document.tar.gz" aria-label="Télécharger .tar.gz : Document" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../document/images/card.webp" srcset="../document/images/card.webp 640w, ../document/images/tn.webp 900w, ../document/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Document." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -1133,26 +753,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../waveform/images/card.webp" srcset="../waveform/images/card.webp 640w, ../waveform/images/tn.webp 900w, ../waveform/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Waveform." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="handbook">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>Handbook</h3>
-          <p class="tile-subhead">Thème de guide d’installation sur une page : bandeau avec deux appels à l’action, une colonne de lecture avec sommaire et des blocs de commandes qui passent à la ligne sur téléphone.</p>
-          <p class="tile-callout">3 gabarits · Guide, page d’annexe et 404</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../handbook/" aria-label="Voir la démo : Handbook">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/handbook.zip" aria-label="Télécharger .zip : Handbook" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/handbook.tar.gz" aria-label="Télécharger .tar.gz : Handbook" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../handbook/images/card.webp" srcset="../handbook/images/card.webp 640w, ../handbook/images/tn.webp 900w, ../handbook/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Handbook." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

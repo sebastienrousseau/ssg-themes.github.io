@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 
 import seo_head
 
-O = "https://themes.static-site-generator.com/apex"
+O = "https://themes.static-site-generator.com/atlas"
 HEAD = (
     '<head><meta name="description" content="Written by the author.">'
     f'<link rel="alternate" hreflang="en-GB" href="{O}/about/index.html" />'
@@ -65,7 +65,7 @@ class Prune(unittest.TestCase):
                 (root / name).write_text("x")
                 (root / "about" / name).write_text("x")
             (root / "feeds" / "rss.xml").write_text("x")
-            (root / "index.html").write_text('<link href="/apex/feeds/rss.xml">')
+            (root / "index.html").write_text('<link href="/atlas/feeds/rss.xml">')
             self.assertEqual(seo_head.prune(root), 2)
             self.assertTrue((root / "robots.txt").exists())
             self.assertTrue((root / "feeds" / "rss.xml").exists())
