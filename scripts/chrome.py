@@ -9,7 +9,7 @@ chrome change under them.
 Each of these shipped before this gate existed, and none was caught by the
 others, because every page was individually valid:
 
-  * Atlas's tag pages render through a separate MiniJinja base that the
+  * Research's tag pages render through a separate MiniJinja base that the
     Skeletonic v3 migration never touched: no Skeletonic stylesheet, no
     mode toggle, a different header and a credit-only footer.
   * French inner pages of nine themes kept the English header CTA.

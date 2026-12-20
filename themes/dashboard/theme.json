@@ -1,0 +1,25 @@
+{
+  "name": "dashboard",
+  "display_name": "Dashboard",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Developer Tools",
+  "description": "Operations and security dashboard theme: an app shell with sidebar navigation, a status ring with flows to the systems either side, KPI tiles, severity pills and evidence tables.",
+  "min_ssg_version": "0.0.67",
+  "homepage": "https://themes.static-site-generator.com/dashboard/",
+  "demosite": "https://themes.static-site-generator.com/dashboard/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "app-shell",
+    "status-ring",
+    "severity-pills",
+    "kpi-tiles",
+    "print-stylesheet"
+  ],
+  "use_case": "Control-plane operations dashboard",
+  "catalogue_description": "Operations dashboard theme: an app shell with sidebar navigation, a status ring, KPI tiles, severity pills and evidence tables."
+}
