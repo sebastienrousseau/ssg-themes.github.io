@@ -78,4 +78,145 @@
       searchObserver.observe(document.body, { childList: true, subtree: true });
     }
   }
+
+  /* Mark the current help page in the help sidebar. */
+  var here = location.pathname.replace(/index\.html$/, '');
+  document.querySelectorAll('.help-nav a').forEach(function (link) {
+    if (new URL(link.href).pathname === here) link.setAttribute('aria-current', 'page');
+  });
+
+  /*
+   * Collection: CSS does the filtering. The script only counts what is left
+   * visible, names the count in the results heading and shows the empty
+   * state when nothing matches.
+   */
+  var collection = document.querySelector('.collection');
+  var results = document.querySelector('[data-results]');
+  function countVisible() {
+    var cards = collection.querySelectorAll('.product-card');
+    var shown = 0;
+    cards.forEach(function (card) { if (card.offsetParent !== null) shown += 1; });
+    var label = shown === 1 ? results.dataset.labelOne : results.dataset.labelMany;
+    results.textContent = label.replace('{n}', String(shown));
+    collection.setAttribute('data-empty', String(shown === 0));
+  }
+  if (collection && results) {
+    var form = collection.querySelector('.facets');
+    var later = function () { window.requestAnimationFrame(countVisible); };
+    form.addEventListener('change', later);
+    form.addEventListener('reset', function () { window.setTimeout(countVisible, 0); });
+    window.addEventListener('hashchange', later);
+    countVisible();
+  }
+
+  /*
+   * Demo basket. Lines live in this browser's localStorage under one key per
+   * currency, so the English (GBP) and French (EUR) editions never mix. No
+   * data leaves the page and there is no checkout.
+   */
+  var basket = document.getElementById('basket');
+  if (!basket) return;
+  var lines = basket.querySelector('[data-basket-lines]');
+  var empty = basket.querySelector('[data-basket-empty]');
+  var foot = basket.querySelector('[data-basket-foot]');
+  var subtotal = basket.querySelector('[data-basket-subtotal]');
+  var status = basket.querySelector('[data-basket-status]');
+  var currency = basket.dataset.currency || 'GBP';
+  var key = 'larchwood-basket-' + currency;
+  var money = new Intl.NumberFormat(basket.dataset.locale || 'en-GB', { style: 'currency', currency: currency });
+
+  function read() {
+    try { return JSON.parse(localStorage.getItem(key)) || []; } catch (error) { return []; }
+  }
+  function save(items) {
+    try { localStorage.setItem(key, JSON.stringify(items)); } catch (error) { /* no-op */ }
+  }
+  function button(text, label, onClick, cls) {
+    var el = document.createElement('button');
+    el.type = 'button';
+    el.textContent = text;
+    el.setAttribute('aria-label', label);
+    if (cls) el.className = cls;
+    el.addEventListener('click', onClick);
+    return el;
+  }
+  function change(index, delta) {
+    var items = read();
+    items[index].qty = Math.max(0, Math.min(9, items[index].qty + delta));
+    if (items[index].qty === 0) items.splice(index, 1);
+    save(items);
+    render();
+  }
+  function lineItem(item, index) {
+    var li = document.createElement('li');
+    li.className = 'basket-line';
+    var img = document.createElement('img');
+    img.src = item.image; img.alt = ''; img.width = 72; img.height = 72;
+    var link = document.createElement('a');
+    link.href = item.href; link.textContent = item.name;
+    var variant = document.createElement('span');
+    variant.className = 'variant';
+    variant.textContent = item.option + ' · ' + money.format(item.price * item.qty);
+    var controls = document.createElement('span');
+    controls.className = 'line-controls';
+    var qty = document.createElement('output');
+    qty.textContent = String(item.qty);
+    controls.append(
+      button('−', basket.dataset.labelLess + ': ' + item.name, function () { change(index, -1); }),
+      qty,
+      button('+', basket.dataset.labelMore + ': ' + item.name, function () { change(index, 1); }),
+      button(basket.dataset.labelRemove, basket.dataset.labelRemove + ': ' + item.name, function () { change(index, -item.qty); }, 'remove')
+    );
+    li.append(img, link, variant, controls);
+    return li;
+  }
+  function render() {
+    var items = read();
+    var count = 0;
+    var total = 0;
+    lines.replaceChildren();
+    items.forEach(function (item, index) {
+      count += item.qty;
+      total += item.qty * item.price;
+      lines.append(lineItem(item, index));
+    });
+    empty.hidden = items.length > 0;
+    foot.hidden = items.length === 0;
+    subtotal.textContent = money.format(total);
+    var countText = count === 1 ? basket.dataset.labelCountOne : basket.dataset.labelCountMany.replace('{n}', String(count));
+    document.querySelectorAll('[data-basket-count]').forEach(function (el) { el.textContent = String(count); });
+    document.querySelectorAll('[data-basket-count-label]').forEach(function (el) { el.textContent = countText; });
+  }
+  function add(product, option, qty) {
+    var items = read();
+    var id = product.dataset.productId + '|' + option;
+    var found = items.filter(function (item) { return item.id === id; })[0];
+    if (found) found.qty = Math.min(9, found.qty + qty);
+    else items.push({
+      id: id,
+      name: product.dataset.productName,
+      option: option,
+      price: Number(product.dataset.productPrice),
+      image: product.dataset.productImage,
+      href: product.dataset.productHref,
+      qty: qty
+    });
+    save(items);
+    render();
+  }
+
+  var buyForm = document.querySelector('[data-buy-form]');
+  var product = document.querySelector('.product[data-product-id]');
+  if (buyForm && product) {
+    buyForm.addEventListener('submit', function (event) {
+      event.preventDefault();
+      var data = new FormData(buyForm);
+      var qty = Math.max(1, Math.min(9, parseInt(data.get('quantity'), 10) || 1));
+      add(product, String(data.get('option')), qty);
+      status.textContent = basket.dataset.labelAdded.replace('{name}', product.dataset.productName);
+      if (typeof basket.showPopover === 'function') basket.showPopover();
+    });
+  }
+  window.addEventListener('storage', function (event) { if (event.key === key) render(); });
+  render();
 })();

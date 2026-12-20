@@ -1,6 +1,6 @@
 site_name = "Larchwood"
-site_title = "Ecommerce: a furniture and interiors catalogue theme"
-site_description = "An airy furniture catalogue with room-scale photography, CSS-drawn room icons and material-led storytelling."
+site_title = "Ecommerce: a furniture and homeware shop theme for SSG"
+site_description = "A storefront theme for furniture and homeware: collection filters, product pages with sizes and care, a demo basket and clear delivery terms."
 base_url = "https://example.com"
 language = "en-GB"
 
