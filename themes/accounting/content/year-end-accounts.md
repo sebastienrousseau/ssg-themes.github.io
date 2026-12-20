@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
+translation_key: "year-end-accounts"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/year-end-accounts/"
@@ -56,6 +57,11 @@ faq_q3: "What happens if a company files its accounts late?"
 faq_a3: "Companies House charges an automatic late filing penalty, which grows the later the accounts are, and doubles if the company was also late the year before. Repeated late filing can lead to the company being struck off."
 faq_q4: "Can I change my company’s year end?"
 faq_a4: "Usually yes, by filing a change of accounting reference date at Companies House before the current filing deadline. A year end that matches your quiet season or the tax year can make the work easier; we can advise which suits you."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 Every limited company and LLP must prepare statutory accounts once a year
 and file them at Companies House, where anyone can read them. HMRC gets a

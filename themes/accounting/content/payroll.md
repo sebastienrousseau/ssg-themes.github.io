@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
+translation_key: "payroll"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/payroll/"
@@ -56,6 +57,11 @@ faq_q3: "When must PAYE be paid to HMRC?"
 faq_a3: "By the 22nd of the following tax month if you pay electronically, or the 19th by post. Small employers can sometimes pay quarterly; we tell you which applies."
 faq_q4: "Which employees must be enrolled in a workplace pension?"
 faq_a4: "Workers aged 22 or over and under State Pension age who earn above the earnings trigger, currently £10,000 a year, must be enrolled automatically. Others can ask to join."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 Running payroll means paying people the right amount, telling HMRC about
 it on or before every payday and keeping their pension contributions

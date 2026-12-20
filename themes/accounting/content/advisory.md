@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
+translation_key: "advisory"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/advisory/"
@@ -54,6 +55,11 @@ faq_q2: "Should I be a sole trader or a limited company?"
 faq_a2: "It depends on your profit, how much you draw, the risks of the work and how much administration you want. A limited company can lower the total tax on higher profits and limits personal liability, but costs more to run. We compare both with your figures."
 faq_q3: "What are management accounts?"
 faq_a3: "A short set of accounts prepared monthly or quarterly for the owners rather than for Companies House: profit and loss, balance sheet, cash and a comparison with budget. Lenders often ask for them too."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 Advice is only as good as the figures behind it. Because we keep your
 books every month, our advice starts from current numbers rather than

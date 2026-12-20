@@ -32,6 +32,8 @@
   function articleFurniture() {
     var article = document.querySelector("article.content-body");
     if (!article || article.querySelector(".heading-anchor")) return;
+    var contentsLabel = article.getAttribute("data-label-contents") || "Contents";
+    var anchorLabel = article.getAttribute("data-label-anchor") || "Link to section: ";
     var seen = {};
     var entries = [];
     article.querySelectorAll("h2").forEach(function (h) {
@@ -45,7 +47,7 @@
       seen[slug] = n + 1;
       if (n) slug += "-" + (n + 1);
       h.id = slug;
-      h.appendChild(make("a", { "class": "heading-anchor", href: "#" + slug, "aria-label": "Link to section: " + label }, "#"));
+      h.appendChild(make("a", { "class": "heading-anchor", href: "#" + slug, "aria-label": anchorLabel + label }, "#"));
       entries.push([slug, label]);
     });
     if (entries.length < 2) return;
@@ -56,9 +58,9 @@
       list.appendChild(item);
     });
     var inner = make("div", { "class": "toc-inner" });
-    inner.appendChild(make("h2", {}, "Contents"));
+    inner.appendChild(make("h2", {}, contentsLabel));
     inner.appendChild(list);
-    var nav = make("nav", { "class": "article-toc", "aria-label": "Contents", "data-local-nav": "" });
+    var nav = make("nav", { "class": "article-toc", "aria-label": contentsLabel, "data-local-nav": "" });
     nav.appendChild(inner);
     article.insertBefore(nav, article.firstChild);
   }

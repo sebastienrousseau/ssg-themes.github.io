@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
+translation_key: "privacy"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/privacy/"
@@ -43,6 +44,11 @@ copyright_url: "https://example.com/"
 copyright_holder: "Accounting (sample)"
 licence_note: "Sample content under the MIT licence."
 bookmark_key: "accounting:bookmarks"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## This website
 

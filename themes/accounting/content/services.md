@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
+translation_key: "services"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/services/"
@@ -45,6 +46,11 @@ licence_note: "Sample content under the MIT licence."
 bookmark_key: "accounting:bookmarks"
 cta_title: "Not sure which services you need?"
 cta_body: "Tell us what the business does and when its year ends. In a free 20-minute call we will list what is due and what we would take on."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 Every UK business has a short list of things it must file, and the list
 depends on how the business is set up. Start with the table below, then

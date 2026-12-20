@@ -5,7 +5,7 @@
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{site_origin}}/" },
+          { "@type": "ListItem", "position": 1, "name": "{{#if label_home}}{{label_home}}{{else}}Home{{/if}}", "item": "{{site_origin}}{{#if link_root}}{{link_root}}{{else}}/{{/if}}" },
           { "@type": "ListItem", "position": 2, "name": "{{headline}}", "item": "{{url}}" }
         ]
       }
@@ -46,20 +46,20 @@
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
 <section class="page-hero">
   <div class="container hero-copy">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <ol><li><a href="/">Home</a></li><li aria-current="page">{{headline}}</li></ol>
+    <nav class="breadcrumb" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}">
+      <ol><li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}">{{#if label_home}}{{label_home}}{{else}}Home{{/if}}</a></li><li aria-current="page">{{headline}}</li></ol>
     </nav>
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
     <h1>{{headline}}</h1>
     <p class="lead hero-lead">{{subtitle}}</p>
-    <div class="article-meta">Last reviewed <time datetime="{{last_reviewed}}">{{last_reviewed}}</time></div>
-    <button class="bookmark-button" id="bookmark-page" type="button" aria-pressed="false" data-bookmark-key="{{bookmark_key}}"><span>Save page</span></button>
+    <div class="article-meta">{{#if label_last_reviewed}}{{label_last_reviewed}}{{else}}Last reviewed{{/if}} <time datetime="{{last_reviewed}}">{{#if last_reviewed_text}}{{last_reviewed_text}}{{else}}{{last_reviewed}}{{/if}}</time></div>
+    <button class="bookmark-button" id="bookmark-page" type="button" aria-pressed="false" data-bookmark-key="{{bookmark_key}}"><span>{{#if label_save_page}}{{label_save_page}}{{else}}Save page{{/if}}</span></button>
   </div>
 </section>
 
 <section class="section">
   <div class="container">
-    <article class="prose content-body">
+    <article class="prose content-body" data-label-contents="{{#if label_contents}}{{label_contents}}{{else}}Contents{{/if}}" data-label-anchor="{{#if label_anchor}}{{label_anchor}}{{else}}Link to section: {{/if}}">
       {{!content}}
     </article>
   </div>
@@ -86,7 +86,7 @@
       <div class="briefing-body">
         <h2 id="next-step-heading">{{cta_title}}</h2>
         <p>{{cta_body}}</p>
-        <div class="cta-row"><a class="btn btn-primary" href="/contact/">Book a free call</a>{{#if cta_url}}<a class="text-link" href="{{cta_url}}">{{cta_link}}</a>{{else}}<a class="text-link" href="/pricing/">See sample prices</a>{{/if}}</div>
+        <div class="cta-row"><a class="btn btn-primary" href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_contact}}{{slug_contact}}{{else}}contact/{{/if}}">{{#if label_book_free_call}}{{label_book_free_call}}{{else}}Book a free call{{/if}}</a>{{#if cta_url}}<a class="text-link" href="{{cta_url}}">{{cta_link}}</a>{{else}}<a class="text-link" href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_pricing}}{{slug_pricing}}{{else}}pricing/{{/if}}">{{#if label_see_prices}}{{label_see_prices}}{{else}}See sample prices{{/if}}</a>{{/if}}</div>
       </div>
     </div>
   </div>

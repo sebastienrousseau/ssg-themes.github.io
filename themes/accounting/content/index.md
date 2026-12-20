@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "index"
 language: "en-GB"
+translation_key: "index"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/"
@@ -131,6 +132,11 @@ faq_q4: "Do I need an accountant if I am a sole trader?"
 faq_a4: "Not by law, but most sole traders find an accountant saves time and catches allowable expenses they would miss. If your income is near the Making Tax Digital for Income Tax thresholds, the quarterly updates are a common reason to get help."
 faq_q5: "Is Accounting a real firm?"
 faq_a5: "No. Accounting is a fictional practice used as sample content for this website theme. The prices, address, telephone number and dates are examples only and are not advice or an offer."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 Accounting is a sample accountancy practice for small businesses: sole
 traders, partnerships and limited companies with up to fifty staff. We

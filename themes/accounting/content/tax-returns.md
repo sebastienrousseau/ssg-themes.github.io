@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
+translation_key: "tax-returns"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/tax-returns/"
@@ -58,6 +59,11 @@ faq_q4: "What is Making Tax Digital for Income Tax?"
 faq_a4: "A change that requires sole traders and landlords above an income threshold to keep digital records and send HMRC a summary every quarter, plus a final declaration after the tax year. It started in April 2026 for qualifying income over £50,000 and is being extended to lower incomes."
 faq_q5: "What expenses can a sole trader claim?"
 faq_a5: "Costs incurred wholly and exclusively for the business, such as stock, business travel, phone and software, professional fees and a share of home running costs if you work from home. Personal spending and most entertaining cannot be claimed."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 We prepare and file the tax returns a small business and its owners owe:
 Self Assessment for individuals and the Company Tax Return for limited

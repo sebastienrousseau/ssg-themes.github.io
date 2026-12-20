@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
+translation_key: "pricing"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/pricing/"
@@ -54,6 +55,11 @@ faq_q2: "What changes the price of a package?"
 faq_a2: "Mainly the number of transactions each month, whether you are VAT-registered, how many people are on the payroll and how many directors need a Self Assessment return."
 faq_q3: "Can I leave at any time?"
 faq_a3: "In this sample, yes: the engagement can end with one month’s notice, and we pass the records to your new accountant."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 These are sample prices for the Accounting website theme, shown to give
 the page a realistic shape. They are not an offer, and the practice is

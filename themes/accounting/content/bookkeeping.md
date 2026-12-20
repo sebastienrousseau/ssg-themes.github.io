@@ -6,6 +6,7 @@ author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
+translation_key: "bookkeeping"
 hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/bookkeeping/"
@@ -56,6 +57,11 @@ faq_q3: "When does a business have to register for VAT?"
 faq_a3: "When its taxable turnover over the last 12 months passes the VAT registration threshold, or is expected to within the next 30 days. The threshold was set at £90,000 in April 2024; GOV.UK has the current figure."
 faq_q4: "Which bookkeeping software do you use?"
 faq_a4: "We work in the main cloud bookkeeping packages that support Making Tax Digital, and we can move you onto one if you keep your records in a spreadsheet today."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 Bookkeeping is the record of every sale, purchase and payment the
 business makes, checked against the bank. We do it every month, so your
