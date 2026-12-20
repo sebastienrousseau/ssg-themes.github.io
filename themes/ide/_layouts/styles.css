@@ -962,7 +962,9 @@ main { flex: 1 0 auto; }
 .crumbs a {
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   min-height: 2.75rem;
+  min-width: 2.75rem;
 }
 .page-lead { margin-bottom: 2.5rem; }
 .prose { color: var(--fg-muted); }
