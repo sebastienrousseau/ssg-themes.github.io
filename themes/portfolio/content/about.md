@@ -15,8 +15,8 @@ changefreq: "yearly"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-portfolio"
-theme_colour: "#0a0a0a"
-theme-color: "#0a0a0a"
+theme_colour: "#14110d"
+theme-color: "#14110d"
 footer_note: "Independent direction for identities, products and digital experiences."
 cta_primary: "Begin a project"
 eyebrow: "About the theme"
@@ -52,8 +52,9 @@ nav_contact: "Contact"
 
 ## A portfolio with range
 
-The Portfolio theme takes its cue from cinematic art-direction portfolios: giant type,
-cropped geometry and confident negative space. The composition is original, its photographs ship with the theme, and it
+The Portfolio theme takes its cue from printed art-direction monographs: large serif
+type, an ivory and antique-gold palette, and proportions drawn from the golden ratio, from
+the type scale to the 61.8 / 38.2 column split. Its photographs ship with the theme, and it
 calls no font service or tracking script.
 
 ## Drama without exclusion

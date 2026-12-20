@@ -15,7 +15,7 @@ changefreq: "yearly"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-portfolio"
-theme_colour: "#0a0a0a"
+theme_colour: "#14110d"
 footer_note: "Une direction indépendante pour les identités, les produits et les expériences numériques."
 cta_primary: "Parlez-moi du problème"
 eyebrow: "À propos du thème"
@@ -67,7 +67,7 @@ work_title: "Trois projets. Trois voix différentes."
 work_lead: "La grille est volontairement élastique : identités discrètes, lancements éclatants et récits produit ont chacun leur rythme."
 project_one_tag: "Identité"
 project_one_title: "Un programme artistique municipal à la voix plus forte"
-project_one_text: "Une identité modulaire faite de mouvement, de marge et d'un signal orange sans équivoque."
+project_one_text: "Une identité modulaire faite de mouvement, de marge et d'un signal doré sans équivoque."
 project_two_tag: "Produit numérique"
 project_two_title: "Une interface apaisée pour un flux créatif complexe"
 project_two_text: "Des outils denses organisés en un espace de travail direct plutôt qu'administratif."
@@ -167,9 +167,10 @@ label_made_with: "Fait avec Static Site Generator"
 
 ## Un portfolio qui a de l'amplitude
 
-Le thème Portfolio s'inspire des portfolios de direction artistique au cinéma : typographie
-géante, géométrie recadrée et vides assumés. La composition est originale, ses photographies sont livrées avec le thème,
-et elle n'appelle aucun service de polices ni script de suivi.
+Le thème Portfolio s'inspire des monographies imprimées de direction artistique : grands
+caractères à empattements, palette ivoire et or ancien, et proportions tirées du nombre d'or,
+de l'échelle typographique au partage des colonnes 61,8 / 38,2. Ses photographies sont
+livrées avec le thème, et il n'appelle aucun service de polices ni script de suivi.
 
 ## Du spectaculaire sans exclure personne
 

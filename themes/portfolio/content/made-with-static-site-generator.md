@@ -15,8 +15,8 @@ changefreq: "yearly"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-portfolio"
-theme_colour: "#0a0a0a"
-theme-color: "#0a0a0a"
+theme_colour: "#14110d"
+theme-color: "#14110d"
 footer_note: "Independent direction for identities, products and digital experiences."
 cta_primary: "Begin a project"
 eyebrow: "Credits"
@@ -60,7 +60,7 @@ its workshop is the [Static Site Generator source on GitHub](https://github.com/
 
 ## Structure: Skeletonic
 
-Behind the large type and the geometric compositions sits
+Behind the large serif type and the golden-ratio grid sits
 [Skeletonic](https://skeletonic.com/), a small CSS framework that handles spacing, the grid and
 the base type. The Portfolio theme draws its art direction over that frame,
 and its colour tokens pass WCAG AAA contrast checks in the gallery's build.
