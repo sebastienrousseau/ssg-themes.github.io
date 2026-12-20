@@ -95,7 +95,7 @@ t_built_with: "Built with"
 # End of theme chrome.
 ---
 
-AI gives your documentation a clear starting point: responsive layouts, search, a question-and-answer panel and light and dark themes. It is a documentation theme, not an AI assistant application.
+This guide gets AI running on your computer in a few minutes. AI is a docs theme with search, a question panel and light and dark modes. It is not an AI assistant app.
 
 ## Get the theme
 
@@ -103,7 +103,7 @@ Download the [AI ZIP archive](https://themes.static-site-generator.com/downloads
 
 ## Build a local copy
 
-You need Python 3, `unzip` and ssg 0.0.77. The sequence below was tested with the theme ZIP and ssg 0.0.77 on Linux. Start in an empty working directory and put the downloaded `ai.zip` there:
+You need Python 3, `unzip` and ssg 0.0.77. We tested these steps with the theme ZIP and ssg 0.0.77 on Linux. Start in an empty folder and put `ai.zip` in it:
 
 ```sh
 mkdir -p themes
@@ -113,19 +113,19 @@ cp -R themes/ai/assets/_root/. public/ai/
 python3 -m http.server 8000 --directory public/ai
 ```
 
-Open `http://localhost:8000/`. The build writes the home page to `public/ai/index.html`. The copy step publishes the logo and search indexes where the theme expects them. Stop the server with Ctrl+C.
+Open `http://localhost:8000/`. The build writes the home page to `public/ai/index.html`. The copy step puts the logo and search files where the theme looks for them. Stop the server with Ctrl+C.
 
-If `ssg` is not found, install the generator and check that it is on your PATH. If search has no results or the logo is missing, repeat the copy step after the build. The configuration’s `base_url` is a placeholder for your own domain: set it before publishing and verify the generated canonical URLs.
+If your shell cannot find `ssg`, install it and check your PATH. If search is empty or the logo is gone, run the copy step again after the build. The `base_url` setting holds a sample domain. Set your own before you publish, then check the canonical URLs.
 
 ## Explore the files
 
-The `_layouts/` directory holds the page layouts and styles. Write pages in `content/` and update the shared navigation and interface labels in `chrome/chrome.toml`. The theme README explains the available keys and generator configuration.
+The `_layouts/` folder holds the page layouts and styles. Write pages in `content/`. Change the shared menus and labels in `chrome/chrome.toml`. The theme README lists every key and setting.
 
 ## Make it your own
 
-1. Replace the AI branding, navigation and sample pages with your own product information.
-2. Set your site URL in the generator configuration and verify page titles and descriptions.
-3. Rebuild the search and question indexes after changing the content.
-4. Build and review your site at different screen sizes, then test navigation and links.
+1. Swap the AI brand, menus and sample pages for your own product.
+2. Set your site URL in the generator settings, then check page titles and descriptions.
+3. Rebuild the search and question files after you change a page.
+4. Build the site, check it at a few screen sizes, then test the menus and links.
 
-Continue with [configuration](/configuration/) for search, language and assistant options, or browse the [FAQ](/faq/).
+Next, read [configuration](/configuration/) to set up search, languages and the assistant, or see the [FAQ](/faq/).

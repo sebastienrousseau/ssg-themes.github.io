@@ -1,6 +1,6 @@
 ---
 title: "Fait avec Static Site Generator"
-description: "Comment la documentation d’exemple AI est construite : Static Site Generator produit ses guides et son index de recherche, Skeletonic son style de base."
+description: "La fabrication de la documentation d’exemple AI : Static Site Generator produit les guides et l’index de recherche, Skeletonic le style de base."
 keywords: "AI, générateur de site statique, Skeletonic, construction de la documentation"
 author: "SSG Theme Suite"
 date: "2026-12-20"
@@ -96,30 +96,30 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 # End of theme chrome.
 ---
-## Des réponses livrées sous forme de fichiers
+## Des guides et une recherche en simples fichiers
 
-Les guides d’AI, des premiers pas à la référence de configuration
-en passant par la FAQ, sont rédigés en Markdown. [Static Site
-Generator](https://static-site-generator.com/) les compile avec les
-gabarits du thème Assistant en HTML statique, en anglais comme en
-français, et un script fourni avec le thème écrit l’index JSON
-qu’interroge le champ de recherche. La recherche se fait donc dans
-votre navigateur, sur des fichiers publiés avec les pages ; seul le
-service d’assistant facultatif, lorsqu’un site en déclare un, envoie
-une question ailleurs.
+Les guides d’AI, des premiers pas à la FAQ, sont des fichiers Markdown.
+[Static Site Generator](https://static-site-generator.com/) les change
+en HTML statique avec les gabarits du thème Assistant, en anglais et en
+français.
+
+Un script fourni avec le thème écrit l’index JSON du champ de recherche.
+La recherche tourne donc dans votre navigateur, sur des fichiers publiés
+avec les pages. Seul l’assistant facultatif envoie une question ailleurs,
+et seulement si le site en déclare un.
 
 Le code du générateur est ouvert à tous dans le [dépôt Static Site
 Generator sur GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-## Une base commune pour la mise en page
+## Skeletonic, la base de la mise en page
 
-[Skeletonic](https://skeletonic.com/) est la feuille de style de
-fond : son échelle typographique, ses espacements et ses jetons de
-couleur donnent leur rythme à chaque page. Le thème habille par-dessus
-la barre latérale, la fenêtre de recherche et les blocs de code.
+[Skeletonic](https://skeletonic.com/) est la feuille de style de fond.
+Son échelle de texte, ses espacements et ses couleurs rythment chaque
+page. Le thème habille par-dessus la barre latérale, la fenêtre de
+recherche et les blocs de code.
 
-## Contenu d’exemple
+## Un contenu d’exemple
 
-AI est un nom de produit fictif qui sert à présenter le thème
-Assistant. La [galerie des thèmes SSG](https://themes.static-site-generator.com/)
-réunit les autres thèmes construits de la même manière.
+AI est un nom de produit inventé pour présenter le thème Assistant. La
+[galerie des thèmes SSG](https://themes.static-site-generator.com/)
+réunit les autres thèmes construits de la même façon.

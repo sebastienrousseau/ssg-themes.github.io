@@ -131,7 +131,7 @@
 /* -- Base --------------------------------------------------------- */
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: calc(var(--nav-h) + 16px); }
-body { margin: 0; font-family: var(--font-sans); font-size: 15.5px; line-height: 1.65; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-wrap: break-word; }
+body { margin: 0; font-family: var(--font-sans); font-size: 1rem; line-height: 1.65; color: var(--ink); background: var(--bg); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; overflow-wrap: break-word; }
 a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: from-font; }
 a:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
 img, svg, video { max-width: 100%; height: auto; }
@@ -279,12 +279,12 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
 .landing-feature { padding: 24px; border: 1px solid var(--line-soft); border-radius: 12px; background: var(--surface); }
 .landing-feature-icon { width: 40px; height: 40px; border-radius: 10px; background: var(--accent-soft); color: var(--on-accent-soft); display: grid; place-items: center; font-size: 20px; font-weight: 700; font-family: var(--font-sans); margin-bottom: 14px; }
 .landing-feature h3 { margin: 0 0 6px; font-family: var(--font-sans); font-size: 1.15rem; font-weight: 600; }
-.landing-feature p { margin: 0; font-size: 14.5px; color: var(--ink-soft); line-height: 1.55; }
+.landing-feature p { margin: 0; font-size: 1rem; color: var(--ink-soft); line-height: 1.55; }
 .landing-links { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: 14px; margin: 12px 0 40px; }
 .landing-link-card { display: block; padding: 22px 24px; border: 1px solid var(--line-soft); border-radius: 12px; background: var(--surface); color: var(--ink); text-decoration: none; }
 .landing-link-card:hover { border-color: var(--accent); color: var(--ink); text-decoration: none; }
 .landing-link-card h3 { margin: 0 0 6px; font-family: var(--font-sans); font-size: 1.05rem; font-weight: 600; color: var(--accent); }
-.landing-link-card p { margin: 0; font-size: 14px; color: var(--ink-soft); line-height: 1.5; }
+.landing-link-card p { margin: 0; font-size: 1rem; color: var(--ink-soft); line-height: 1.5; }
 .landing-cta-row { display: flex; gap: 12px; flex-wrap: wrap; margin: 28px 0 40px; }
 
 /* -- Content ------------------------------------------------------ */
@@ -417,7 +417,7 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
 .ra-ask-answer .ra-meta { margin-top: 8px; font-size: 12.5px; color: var(--ink-muted); }
 
 /* -- Terminal demo ------------------------------------------------ */
-.tui-demo { max-width: 820px; margin: 16px auto 32px; border-radius: 12px; overflow: hidden; box-shadow: 0 12px 40px rgb(0 0 0 / 25%); background: #0d1117; color: #e6edf3; font-family: var(--font-mono); font-size: 13px; line-height: 1.5; }
+.tui-demo { max-width: 820px; margin: 16px auto 32px; border-radius: 12px; overflow: hidden; box-shadow: 0 12px 40px rgb(0 0 0 / 25%); background: #0d1117; color: #e6edf3; font-family: var(--font-mono); font-size: 1rem; line-height: 1.5; }
 .tui-demo-titlebar { background: #161b22; padding: 8px 14px; display: flex; align-items: center; gap: 8px; border-bottom: 1px solid #30363d; }
 .tui-demo-dot { width: 10px; height: 10px; border-radius: 50%; }
 .tui-demo-dot.r { background: #ff5f56; }
@@ -437,7 +437,7 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
 .tui-demo kbd { color: #d5caff; background: #241b42; border-color: #a794ee; }
 .tui-prompt { color: #c8bcff; font-weight: 600; margin-right: 8px; }
 .tui-input-form { display: flex; align-items: center; padding: 4px 20px 8px; background: #0d1117; border-top: 1px solid #30363d; }
-.tui-input { flex: 1; min-width: 0; min-height: var(--target); background: none; border: none; color: #e6edf3; font-family: var(--font-mono); font-size: 13px; caret-color: #c8bcff; }
+.tui-input { flex: 1; min-width: 0; min-height: var(--target); background: none; border: none; color: #e6edf3; font-family: var(--font-mono); font-size: 1rem; caret-color: #c8bcff; }
 .tui-input::placeholder { color: #9ba3ad; opacity: 1; }
 .tui-input:focus-visible { outline: none; }
 .tui-send { flex: 0 0 auto; min-width: var(--target); min-height: var(--target); margin-left: 8px; padding: 0 12px; border: 1px solid #b7a5ff; border-radius: 6px; background: #0d1117; color: #d5caff; font: inherit; font-weight: 600; cursor: pointer; }

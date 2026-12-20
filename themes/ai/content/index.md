@@ -12,7 +12,7 @@ category: "welcome"
 alternate_home: "true"
 alternate_fr: "fr/"
 translation_key: "home"
-hero_lead: "Bring your documentation to life with searchable guides, a helpful FAQ and an optional connection to your own assistant service."
+hero_lead: "AI is a theme for product docs. Readers get guides they can search, a clear FAQ and, if you want it, a link to your own assistant."
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
@@ -110,14 +110,14 @@ badge_6: "Configuration guide"
 
 <section class="landing-features" aria-labelledby="features-heading">
 <h2 class="visually-hidden" id="features-heading">Features</h2>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Answers close at hand</h3><p>Readers can search your documentation and open relevant pages directly in their browser.</p></article>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>AI on your terms</h3><p>Use documentation search on its own, or connect your own assistant endpoint for generated answers.</p></article>
-<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Ready to make yours</h3><p>Adapt the guides, navigation and FAQ to explain your product in English or French.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="◐"></span><h3>Answers close at hand</h3><p>Readers search your docs and open the right page, all in their own browser.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="⚙"></span><h3>AI on your terms</h3><p>Use plain search on its own, or link your own assistant for written answers.</p></article>
+<article class="landing-feature"><span class="landing-feature-icon" aria-hidden="true" data-icon="✓"></span><h3>Ready to make yours</h3><p>Change the guides, menus and FAQ to fit your product, in English or French.</p></article>
 </section>
 
-## Explore the experience
+## Try the sample assistant
 
-Try the interactive illustration below. Its replies are prepared in advance and it does not connect to an AI model.
+Type a question in the demo below. Its replies are written in advance. It does not talk to an AI model.
 
 <figure class="tui-demo tui-interactive" aria-label="Interactive documentation example">
 <div class="tui-demo-titlebar"><span class="tui-demo-dot r"></span><span class="tui-demo-dot y"></span><span class="tui-demo-dot g"></span><span class="tui-demo-title">Documentation assistant · example</span></div>
@@ -132,16 +132,18 @@ Try the interactive illustration below. Its replies are prepared in advance and 
 </div>
 </figure>
 
-## Make the theme yours
+## Make the theme your own
 
-AI is a static documentation theme for teams that want readers to find answers quickly. It combines English and French guides, browser-based search and an optional assistant endpoint. Choose local-only search to avoid a model service, or connect your own server when generated answers are useful. The theme does not host a model or provide the server itself.
+AI helps readers find answers fast. It comes with guides in English and French, search that runs in the browser and an optional assistant.
+
+Pick search alone if you want no model at all. Link your own server when written answers help. The theme does not host a model or ship a server.
 
 <a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/ai.zip">Download AI · ZIP</a>
 
-## Where to next
+## Next steps: guides and answers
 
 <div class="landing-links">
-<a class="landing-link-card" href="/getting-started/"><h3>Getting started</h3><p>Download AI and prepare your documentation.</p></a>
-<a class="landing-link-card" href="/configuration/"><h3>Configuration</h3><p>Set up navigation, search and your optional assistant endpoint.</p></a>
+<a class="landing-link-card" href="/getting-started/"><h3>Getting started</h3><p>Download AI and set up your docs.</p></a>
+<a class="landing-link-card" href="/configuration/"><h3>Configuration</h3><p>Set up menus, search and your own assistant.</p></a>
 <a class="landing-link-card" href="/faq/"><h3>Questions and answers</h3><p>Find practical answers about the theme.</p></a>
 </div>

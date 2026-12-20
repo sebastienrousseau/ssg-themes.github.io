@@ -95,23 +95,23 @@ t_built_with: "Built with"
 # End of theme chrome.
 ---
 
-AI uses page front matter for branding, navigation, metadata and interface labels. The shared `chrome/chrome.toml` file keeps those values consistent across pages.
+Each page reads its brand, menus and labels from its front matter. One shared file, `chrome/chrome.toml`, keeps those values the same on every page.
 
 ## Update the shared navigation
 
-Edit `chrome/chrome.toml` and `chrome/sidebar.html` in your theme copy. Use the included `scripts/sync-chrome.py` script to apply shared values to the content pages. From the working directory used in [getting started](/getting-started/), apply the shared values with:
+Edit `chrome/chrome.toml` and `chrome/sidebar.html` in your copy of the theme. Then run `scripts/sync-chrome.py` to copy the shared values into each page. Run it from the folder you used in [getting started](/getting-started/):
 
 ```sh
 python3 themes/ai/scripts/sync-chrome.py --config themes/ai/chrome/chrome.toml --content themes/ai/content
 ```
 
-## Set page metadata
+## Set page titles and details
 
-Give each page a descriptive title and a useful description that reflects its content. Set your site URL in the generator configuration and check the generated canonical links before publishing. Update social images, author and organisation details for your own site.
+Give each page a clear title and a short description of what it holds. Set your site URL in the generator settings. Check the canonical links before you publish. Then put in your own social images, author and company name.
 
 ## Keep search current
 
-The search dialog reads a local JSON index. The question panel also uses optional question-and-answer pairs. After changing content, rebuild the indexes, build the site and copy the assets:
+The search box reads a JSON index that ships with the site. The question panel can also read a list of set answers. When you change a page, rebuild the indexes, build the site and copy the files:
 
 ```sh
 python3 themes/ai/scripts/build-search.py
@@ -119,27 +119,35 @@ ssg build -f themes/ai/ssg.toml
 cp -R themes/ai/assets/_root/. public/ai/
 ```
 
-See the [search setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/ai#ask-the-documentation) for paths and the index format.
+The [search setup notes](https://github.com/sebastienrousseau/ssg-themes.github.io/tree/main/themes/ai#ask-the-documentation) list the paths and the index format.
 
-## Connect an assistant endpoint
+## Connect your own assistant
 
-AI can use local documentation search without a model. To offer generated answers, configure `assistant_endpoint` as a same-origin URL. Your server must accept a JSON request such as `{"question":"How do I install it?"}` and return a JSON object such as `{"answer":"Follow the getting started guide."}`. The server is responsible for model integration and credentials. If the endpoint fails, the interface shows local documentation results instead.
+Search works with no model at all. For written answers, set `assistant_endpoint` to a URL on your own site. Your server takes a JSON request such as `{"question":"How do I install it?"}`. It sends back JSON such as `{"answer":"Follow the getting started guide."}`.
 
-Never put API keys in a browser or a page’s front matter. Explain how questions are processed in your site’s privacy notice.
+Your server talks to the model and holds the keys. If it fails, readers see search results instead.
+
+Never put API keys in the browser or in front matter. Say in your privacy notice how you handle the questions people ask.
 
 ## Test the endpoint locally
 
-The theme archive includes a local demonstration server. It returns a fixed test response and does not call an AI model. To try the complete request path:
+The theme download includes a small test server. It sends back a fixed reply and never calls an AI model. To try the full round trip:
 
 1. Add `assistant_endpoint = "/api/ask"` under `[all]` in `themes/ai/chrome/chrome.toml`.
 2. Run the navigation sync command above, then rebuild and copy the assets using the search commands above.
 3. From the same working directory, start `python3 themes/ai/examples/assistant_demo.py` and open `http://127.0.0.1:8000/?open=ask`.
 4. Ask a question. The panel should show a test response. Stop the server with Ctrl+C.
 
-The example listens only on your own computer and is for testing. To use a real model, implement the same contract on your own server, then add authentication, rate limiting, logging and privacy controls appropriate to your site. A static host cannot execute the server for you. If the server is unavailable, the panel falls back to local results after the request fails or times out. Remove `assistant_endpoint` and resynchronise to return to local-only mode.
+The test server runs only on your own computer. For a real model, build a server that takes and sends the same JSON. Add sign-in, rate limits, logs and privacy controls to suit your site.
+
+A static host cannot run that server for you. If the server is down, the panel shows search results once the request fails or times out. To go back to search alone, remove `assistant_endpoint` and run the sync again.
 
 ## Publish and verify
 
-Set `base_url` in `themes/ai/ssg.toml` to your actual HTTPS site root, rebuild, and upload the **contents** of `public/ai/` to your static host. Configure your host to serve the site from the root; if using a subpath, adjust the root-relative URLs and test them before launch. The local Python server is a preview tool, not a production host.
+Set `base_url` in `themes/ai/ssg.toml` to your real HTTPS address. Rebuild, then upload what is **inside** `public/ai/` to your static host.
 
-After publishing, open the homepage and each language, use Search docs, test the FAQ and follow the internal links. Inspect the canonical and language-alternate URLs in the page source. If using an endpoint, verify the response and fallback with your own server. Submit the production sitemap to your search tools only after the URLs are live.
+Serve the site from the root of the domain. On a subfolder, fix the links that start with `/` and test them first. The local Python server is for preview only.
+
+Once live, open the home page in each language. Try search, read the FAQ and follow the links.
+
+Check the canonical and language links in the page source. If you use an assistant, test its reply and the fallback. Send your sitemap to search tools only once the pages are live.
