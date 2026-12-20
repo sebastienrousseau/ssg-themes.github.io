@@ -55,7 +55,7 @@
         font-size:var(--fs-meta);font-weight:600;transition:color .18s ease,border-color .18s ease}
       .pl-chip:hover,.pl-chip:focus-visible{color:var(--pl-red);border-color:var(--pl-red)}
 
-        section.pl-topper{position:relative;margin-inline:calc(50% - 50vw)!important;width:100vw;
+        section.pl-topper{position:relative;margin-inline:0;width:100%;
         min-block-size:100svh;display:flex;flex-direction:column;
         align-items:center;justify-content:center;
         padding:clamp(88px,11vw,160px) var(--gutter) clamp(72px,9vw,120px)!important;
@@ -259,7 +259,7 @@
         .playlist-platform:hover,.playlist-platform:focus-visible{transform:none}}
 {{/block}}
 {{#block "main"}}
-        <section class="ap-hero pl-topper">
+{{> partials/crumbs}}        <section class="ap-hero pl-topper">
         <div class="pl-aurora" aria-hidden="true"><div class="pl-aurora-wrap"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
         <div class="pl-topper-panel">
         <h1>{{#if playlist_heading}}{{playlist_heading}}{{else}}Playlists{{/if}}</h1>

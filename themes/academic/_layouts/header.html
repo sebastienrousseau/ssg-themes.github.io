@@ -7,37 +7,48 @@
         </a>
         <nav aria-label="{{#if ui_primary_nav}}{{ui_primary_nav}}{{else}}Primary navigation{{/if}}">
           {{#if nav_menu}}{{nav_menu}}{{else}}<ul class="ap-menu">
+            <li class="has-sub"><a href="/topics/index.html">Topics</a>
+              <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-topics" aria-label="Toggle Topics submenu"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button>
+              <ul id="sub-topics" class="ap-sub">
+                <li><a href="/topics/index.html#writing">Writing in public</a></li>
+                <li><a href="/topics/index.html#methods">Research methods</a></li>
+                <li><a href="/topics/index.html#software">Research software</a></li>
+                <li><a href="/topics/index.html#standards">Standards &amp; specifications</a></li>
+                <li><a href="/topics/index.html#teaching">Teaching &amp; talks</a></li>
+                <li class="ap-sub-divider"><a href="/playlists/index.html">Playlists</a></li>
+                <li><a href="/topics/index.html">All topics</a></li>
+              </ul>
+            </li>
             <li class="has-sub"><a href="/library/index.html">Insights</a>
               <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Toggle Insights submenu"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button>
               <ul id="sub-insights" class="ap-sub">
                 <li><a href="/articles/index.html">Articles</a></li>
-                <li><a href="/research/index.html">Whitepapers &amp; Reports</a></li>
-                <li><a href="/case-studies/index.html">Real-World Case Studies</a></li>
-                <li><a href="/topics/index.html">Browse by Topic</a></li>
+                <li><a href="/research/index.html">Research</a></li>
+                <li><a href="/papers/index.html">Papers</a></li>
+                <li><a href="/case-studies/index.html">Case studies</a></li>
+                <li><a href="/speaking/index.html">Talks</a></li>
               </ul>
             </li>
             <li class="has-sub"><a href="/suite/index.html">Open source</a>
               <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Toggle Open source submenu"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button>
               <ul id="sub-open-source" class="ap-sub">
-                <li><a href="/{{product_slug}}/index.html">{{product_name}}</a></li>
-                <li><a href="/{{product_slug}}-docs/index.html">Documentation</a></li>
-                <li><a href="/{{product_slug}}-reference/index.html">API Reference</a></li>
-                <li><a href="/{{product_slug}}-recipes/index.html">Integration Recipes</a></li>
-                <li><a href="/projects/index.html">Open Source Projects</a></li>
-              </ul>
-            </li>
-            <li class="has-sub"><a href="/speaking/index.html">Speaking</a>
-              <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-speaking" aria-label="Toggle Speaking submenu"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button>
-              <ul id="sub-speaking" class="ap-sub">
-                <li><a href="/speaking/index.html">Public Speaking</a></li>
-                <li><a href="/playlists/index.html">Playlists</a></li>
+                <li class="ap-feat">
+                  <span class="ap-feat-badge">Featured</span>
+                  <a class="ap-feat-title" href="/{{product_slug}}/index.html">{{product_name}}</a>
+                  <span class="ap-feat-desc">{{#if product_tagline}}{{product_tagline}}{{else}}Small tools, documented so someone else can pick them up.{{/if}}</span>
+                  <span class="ap-feat-links"><a href="/{{product_slug}}-docs/index.html">Docs</a> <a href="/{{product_slug}}-reference/index.html">API</a></span>
+                </li>
+                <li><a href="/{{product_slug}}-recipes/index.html">Recipes</a></li>
+                <li><a href="/projects-featured/index.html">Featured project</a></li>
+                <li><a href="/trust/index.html">Trust</a></li>
+                <li><a href="/projects/index.html">All projects</a></li>
               </ul>
             </li>
             <li class="has-sub"><a href="/about/index.html">About</a>
               <button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Toggle About submenu"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button>
               <ul id="sub-about" class="ap-sub">
-                <li><a href="/about/index.html">Full profile</a></li>
-                <li><a href="/trust/index.html">Trust &amp; Compliance</a></li>
+                <li><a href="/about/index.html">Biography</a></li>
+                <li><a href="/editorial/index.html">Editorial policy</a></li>
                 <li><a href="/contact/index.html">Contact</a></li>
               </ul>
             </li>

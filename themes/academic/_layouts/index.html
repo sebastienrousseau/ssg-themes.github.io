@@ -1,14 +1,24 @@
 {{#extends "base"}}
 {{#block "main"}}
     <!-- gen-layouts:hero-start -->
-    <section class="feat feat-hero" aria-labelledby="hero-headline">
-      <div class="wrap feat-hero-grid">
-        <div class="feat-hero-copy">
-          <img class="hero-portrait" src="{{portrait_url}}" srcset="{{portrait_url}} 192w, {{portrait_url_large}} 288w" sizes="96px" alt="{{image_alt}}" width="96" height="96" loading="eager" fetchpriority="high" decoding="async" />
-          <p class="feat-credentials">{{!hero_credentials}}</p>
+    <!-- The whole profile page is the main landmark, H1 first: the skip link,
+         screen readers, search engines and Reader View all start at the
+         headline. The intro is a <header> inside .home-content, the subtree
+         Reader View extracts; the story wrappers use display: contents, so
+         the grid still places the intro beside the profile card.
+         "section-content" marks link-rich blocks as content for Reader View
+         (Readability weighs class names); it carries no styles. -->
+    <main id="main" class="prose profile-home-shell">
+      <div class="profile-home-main profile-home-story">
+        <div class="home-content">
+        <header class="home-intro feat feat-hero" aria-labelledby="hero-headline">
+      <div class="wrap feat-hero-grid section-content">
+        <div class="feat-hero-copy section-content">
+          {{#if hero_kicker}}<p class="profile-hero-kicker">{{hero_kicker}}</p>{{/if}}
           <h1 id="hero-headline" class="feat-headline center" itemprop="headline">{{hero_headline}}</h1>
-          <p class="feat-sub center">{{hero_sub}}</p>
-          <div class="feat-cta">
+          <p class="profile-intro-summary">{{hero_sub}}</p>
+          <p class="feat-credentials">{{!hero_credentials}}</p>
+          <div class="feat-cta profile-intro-actions">
             <a class="pill" href="{{#if hero_cta_url}}{{hero_cta_url}}{{else}}/articles/index.html{{/if}}">{{#if hero_cta_label}}{{hero_cta_label}}{{else}}Read latest research{{/if}}</a>
             <a class="pill ghost" href="{{#if contact_url}}{{contact_url}}{{else}}/contact/index.html{{/if}}">{{#if ui_get_in_touch}}{{ui_get_in_touch}}{{else}}Get in touch{{/if}}</a>
           </div>
@@ -24,21 +34,19 @@
           <p class="hero-clock-caption">{{hero_clock_caption}}</p>
         </div>
       </div>
-    </section>
-
-    <main id="main" class="prose">
-      <div class="home-content">{{!content}}</div>
-    </main>
+        </header>
+{{!content}}
+        </div>
 
     <aside class="feat dark feat-finale feat-with-bg" aria-labelledby="finale-headline">
-      <img class="feat-bg" src="{{promo_banner}}" alt="{{promo_banner_alt}}" loading="lazy" decoding="async" width="1600" height="600" />
+      <img class="feat-bg" src="{{promo_banner}}" alt="{{promo_banner_alt}}" loading="lazy" decoding="async" width="{{promo_banner_width}}" height="{{promo_banner_height}}" />
       <div class="wrap">
         <p class="feat-eyebrow">{{#if ui_get_in_touch}}{{ui_get_in_touch}}{{else}}Get in touch{{/if}}</p>
         <h2 id="finale-headline" class="feat-headline center">{{promo_banner_title}}</h2>
         <p class="feat-sub center">{{promo_banner_sub}}</p>
         <div class="feat-cta">
           <a class="pill" href="{{#if contact_url}}{{contact_url}}{{else}}/contact/index.html{{/if}}">{{#if ui_get_in_touch}}{{ui_get_in_touch}}{{else}}Get in touch{{/if}}</a>
-          <a class="feat-secondary-link" href="{{promo_secondary_url}}" target="_blank" rel="noopener noreferrer">{{promo_secondary_label}} ›</a>
+          <a class="feat-secondary-link" href="{{promo_secondary_url}}" target="_blank" rel="noopener noreferrer"><span class="link-label">{{promo_secondary_label}}</span> <span class="link-arrow" aria-hidden="true">›</span></a>
         </div>
         {{#if ai_summary_query}}<div class="finale-ai-verify">
           <p class="finale-ai-kicker">AI Due Diligence · ChatGPT · Claude · Perplexity</p>
@@ -50,6 +58,14 @@
         </div>{{/if}}
       </div>
     </aside>
+      </div>
+      <aside class="profile-home-sidebar" aria-label="Profile">
+        <img src="{{image}}" {{#if portrait_small}}srcset="{{portrait_small}} 320w, {{portrait_large}} 640w" sizes="(max-width: 60em) 80px, 256px"{{/if}} alt="{{image_alt}}" width="288" height="288" loading="eager" decoding="async" />
+        <h2>{{name}}</h2>
+        <p>{{subtitle}}</p>
+        <p class="profile-home-location">{{author_location}}</p>
+      </aside>
+    </main>
 
     <button type="button" class="ap-totop" aria-label="Back to top" hidden>
       <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 14L12 9.5L7.5 14"/></svg>

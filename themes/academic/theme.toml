@@ -4,7 +4,7 @@
 name = "Academic"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Personal profile theme: twelve editorial layouts for writing, research and talks, a 35-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD."
+description = "Personal profile theme: twelve editorial layouts for writing, research and talks, English and French editions, light and dark tokens, a hash-strict CSP and per-page JSON-LD."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/academic/"
 
@@ -46,7 +46,7 @@ allowed_origins = [
 ]
 
 tags = ["profile","personal","publication","research","i18n","dark-mode","json-ld","csp"]
-features = ["dark-mode","search","rss","json-ld","wcag-aaa","i18n-35","csp-hashes","sri","service-worker","contact-form"]
+features = ["dark-mode","search","rss","json-ld","wcag-aaa","i18n","csp-hashes","sri","service-worker","contact-form"]
 
 [[authors]]
 name = "SSG Theme Suite"

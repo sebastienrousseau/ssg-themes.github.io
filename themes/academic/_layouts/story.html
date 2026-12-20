@@ -101,7 +101,7 @@
       @media (max-width:720px){.docs-client-grid{grid-template-columns:1fr}}
 {{/block}}
 {{#block "main"}}
-        <section class="story-hero">
+{{> partials/crumbs}}        <section class="story-hero">
       <img class="story-hero-img" src="{{banner}}" alt="{{banner_alt}}" width="{{banner_width}}" height="{{banner_height}}" loading="eager" fetchpriority="high" decoding="async" />
       <div class="story-hero-inner">
         <h1>{{name}}</h1>

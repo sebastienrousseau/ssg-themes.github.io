@@ -33,7 +33,7 @@ A personal profile theme for one person's writing, research, talks and projects.
 | `thank-you` | After a form is sent | `/thanks/` |
 | `page`, `link` (and its `404` alias) | Prose pages and policies | `/editorial/`, `/privacy/`, `/404/` |
 
-The sample person, Nora Valcourt, is fictional. English and French are complete and paired by `translation_key`; each of the other 33 languages in the menu has a short landing page with one translated sentence (right-to-left for Arabic, Hebrew and Persian).
+The sample person, Nora Valcourt, is fictional. English and French are complete and paired page for page by `translation_key`; the language menu offers those two editions only.
 
 ## Branding a site
 
