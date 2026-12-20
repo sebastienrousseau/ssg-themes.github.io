@@ -3,29 +3,29 @@
   <div class="container">
     <div class="footer-cols">
       <div>
-        <h2>Services</h2>
+        <h2>{{#if label_services}}{{label_services}}{{else}}Services{{/if}}</h2>
         <ul>
-          <li><a href="/bookkeeping/">Bookkeeping and VAT</a></li>
-          <li><a href="/year-end-accounts/">Year-end accounts</a></li>
-          <li><a href="/tax-returns/">Tax returns</a></li>
-          <li><a href="/payroll/">Payroll</a></li>
-          <li><a href="/advisory/">Advisory</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_bookkeeping}}{{slug_bookkeeping}}{{else}}bookkeeping/{{/if}}">{{#if label_bookkeeping}}{{label_bookkeeping}}{{else}}Bookkeeping and VAT{{/if}}</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_year_end}}{{slug_year_end}}{{else}}year-end-accounts/{{/if}}">{{#if label_year_end}}{{label_year_end}}{{else}}Year-end accounts{{/if}}</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_tax_returns}}{{slug_tax_returns}}{{else}}tax-returns/{{/if}}">{{#if label_tax_returns}}{{label_tax_returns}}{{else}}Tax returns{{/if}}</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_payroll}}{{slug_payroll}}{{else}}payroll/{{/if}}">{{#if label_payroll}}{{label_payroll}}{{else}}Payroll{{/if}}</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_advisory}}{{slug_advisory}}{{else}}advisory/{{/if}}">{{#if label_advisory}}{{label_advisory}}{{else}}Advisory{{/if}}</a></li>
         </ul>
       </div>
       <div>
-        <h2>The practice</h2>
+        <h2>{{#if label_practice}}{{label_practice}}{{else}}The practice{{/if}}</h2>
         <ul>
-          <li><a href="/services/">All services</a></li>
-          <li><a href="/pricing/">Pricing</a></li>
-          <li><a href="/contact/">Contact</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_services}}{{slug_services}}{{else}}services/{{/if}}">{{#if label_all_services}}{{label_all_services}}{{else}}All services{{/if}}</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_pricing}}{{slug_pricing}}{{else}}pricing/{{/if}}">{{#if label_pricing}}{{label_pricing}}{{else}}Pricing{{/if}}</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_contact}}{{slug_contact}}{{else}}contact/{{/if}}">{{#if label_contact}}{{label_contact}}{{else}}Contact{{/if}}</a></li>
         </ul>
       </div>
       <div>
-        <h2>This site</h2>
+        <h2>{{#if label_this_site}}{{label_this_site}}{{else}}This site{{/if}}</h2>
         <ul>
-          <li><a href="/accessibility/">Accessibility</a></li>
-          <li><a href="/privacy/">Privacy</a></li>
-          <li><a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Sitemap</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_accessibility}}{{slug_accessibility}}{{else}}accessibility/{{/if}}">{{#if label_accessibility}}{{label_accessibility}}{{else}}Accessibility{{/if}}</a></li>
+          <li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_privacy}}{{slug_privacy}}{{else}}privacy/{{/if}}">{{#if label_privacy}}{{label_privacy}}{{else}}Privacy{{/if}}</a></li>
+          <li><a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">{{#if label_sitemap}}{{label_sitemap}}{{else}}Sitemap{{/if}}</a></li>
         </ul>
       </div>
     </div>
@@ -33,14 +33,14 @@
     <div class="footer-bottom">
       <p class="footer-status"><span class="status-dot" aria-hidden="true"></span>{{footer_status}}</p>
       <p class="footer-note">© {{copyright_year}} <a href="{{copyright_url}}" rel="external author">{{copyright_holder}}</a>. {{licence_note}}</p>
-      <p class="footer-credit"><a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+      <p class="footer-credit"><a class="made-with-ssg" href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
       <div class="footer-utilities">
-        <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
-          <span class="visually-hidden">Colour theme:</span>
-          <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+        <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{#if label_theme_light}}{{label_theme_light}}{{else}}Light{{/if}}" data-label-dark="{{#if label_theme_dark}}{{label_theme_dark}}{{else}}Dark{{/if}}">
+          <span class="visually-hidden">{{#if label_theme}}{{label_theme}}{{else}}Colour theme:{{/if}}</span>
+          <span class="visually-hidden" id="mode-state" data-label-system="{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}">{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}</span>
           <span class="theme-icon" aria-hidden="true"><svg class="theme-glyph glyph-system" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12C4.5 16.14 7.86 19.5 12 19.5C16.14 19.5 19.5 16.14 19.5 12C19.5 7.86 16.14 4.5 12 4.5C7.86 4.5 4.5 7.86 4.5 12Z"/><g fill="currentColor" stroke="none"><path d="M12 4.5C16.14 4.5 19.5 7.86 19.5 12C19.5 16.14 16.14 19.5 12 19.5Z"/></g></svg><svg class="theme-glyph glyph-light" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.9 12.5C8.9 14.49 10.51 16.1 12.5 16.1C14.49 16.1 16.1 14.49 16.1 12.5C16.1 10.51 14.49 8.9 12.5 8.9C10.51 8.9 8.9 10.51 8.9 12.5Z"/><path d="M12.5 4.3L12.5 6.1M12.5 18.9L12.5 20.7M4.3 12.5L6.1 12.5M18.9 12.5L20.7 12.5M6.7 6.7L8 8M17 17L18.3 18.3M18.3 6.7L17 8M8 17L6.7 18.3"/></svg><svg class="theme-glyph glyph-dark" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.99 5.2A7.6 7.6 0 1 0 18.78 13.31A6 6 0 0 1 10.99 5.2Z"/></svg></span>
         </button>
-        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Reduce motion</button>
+        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">{{#if label_reduce_motion}}{{label_reduce_motion}}{{else}}Reduce motion{{/if}}</button>
       </div>
     </div>
   </div>

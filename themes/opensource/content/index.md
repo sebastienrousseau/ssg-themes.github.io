@@ -199,6 +199,12 @@ compare_5_a: "Free"
 compare_5_b: "Free"
 compare_5_c: "Free"
 footer_tagline: "A free, open-source app and command line that builds, checks and signs releases. MIT licensed, and it will stay free."
+translation_key: "index"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="faq band" id="questions" aria-labelledby="questions-heading">

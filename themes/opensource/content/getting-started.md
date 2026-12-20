@@ -56,6 +56,12 @@ copyright_url: "https://example.com/"
 copyright_holder: "The Opensource maintainers"
 licence_note: "Opensource is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
+translation_key: "getting-started"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## Install Opensource
 

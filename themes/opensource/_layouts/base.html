@@ -113,7 +113,7 @@
             "@type": "BreadcrumbList",
             "@id": "{{permalink}}#breadcrumb",
             "itemListElement": [
-              { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{site_url}}" },
+              { "@type": "ListItem", "position": 1, "name": "{{#if label_home}}{{label_home}}{{else}}Home{{/if}}", "item": "{{site_url}}" },
               {{#if crumb_section_label}}{ "@type": "ListItem", "position": 2, "name": "{{crumb_section_label}}", "item": "{{site_url}}{{crumb_section_href}}" },{{/if}}
               { "@type": "ListItem", "position": {{#if crumb_section_label}}3{{else}}2{{/if}}, "name": "{{crumb_label}}", "item": "{{permalink}}" }
             ]
@@ -133,7 +133,7 @@
   </head>
 
   <body>
-    <a class="skip-link" href="#main">Skip to main content</a>
+    <a class="skip-link" href="#main">{{#if label_skip}}{{label_skip}}{{else}}Skip to main content{{/if}}</a>
 
     {{> header}}
 

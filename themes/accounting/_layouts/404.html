@@ -6,8 +6,8 @@
      exist. -->
 <section class="page-hero">
   <div class="container hero-copy">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <ol><li><a href="/">Home</a></li><li aria-current="page">{{headline}}</li></ol>
+    <nav class="breadcrumb" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}">
+      <ol><li><a href="{{#if link_root}}{{link_root}}{{else}}/{{/if}}">{{#if label_home}}{{label_home}}{{else}}Home{{/if}}</a></li><li aria-current="page">{{headline}}</li></ol>
     </nav>
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
     <h1>{{headline}}</h1>
