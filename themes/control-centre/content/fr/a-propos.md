@@ -57,8 +57,6 @@ current_about: "true"
 eyebrow: "À propos du thème"
 headline: "Un seul écran pour l’état d’un système."
 lead: "Control Centre est un thème en forme de tableau de bord pour les rapports d’état, de sécurité et d’exploitation publiés en pages statiques."
-label_credit: "Conçu à Londres. Construit avec"
-label_and: "et"
 ---
 ## À quoi il sert
 

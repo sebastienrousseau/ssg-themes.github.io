@@ -140,8 +140,6 @@ kpi_3_label: "Serveurs avec preuve"
 kpi_3_note: "Un serveur n’en a aucune"
 kpi_4_label: "Score moyen"
 kpi_4_note: "Sur 100, serveurs notés uniquement"
-label_credit: "Conçu à Londres. Construit avec"
-label_and: "et"
 ---
 <section class="cc-panel cc-span-7" id="findings" aria-labelledby="findings-heading">
 <div class="cc-panel-head"><h2 id="findings-heading">Constats</h2><p>4 ouverts, du plus récent au plus ancien</p></div>

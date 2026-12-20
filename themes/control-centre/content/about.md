@@ -57,8 +57,6 @@ current_about: "true"
 eyebrow: "About the theme"
 headline: "One screen for the state of a system."
 lead: "Control Centre is a dashboard-shaped theme for status, security and operations reports that publish as static pages."
-label_credit: "Made in London. Built with"
-label_and: "and"
 ---
 ## What it is for
 

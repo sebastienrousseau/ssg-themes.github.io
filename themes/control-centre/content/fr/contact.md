@@ -65,8 +65,6 @@ label_form_email: "Adresse e-mail"
 label_form_email_hint: "Utilisée uniquement pour répondre à ce signalement."
 label_form_message: "Qu’avez-vous constaté ?"
 label_form_send: "Envoyer le signalement"
-label_credit: "Conçu à Londres. Construit avec"
-label_and: "et"
 ---
 ## Avant d’écrire
 

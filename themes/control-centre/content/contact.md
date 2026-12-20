@@ -65,8 +65,6 @@ label_form_email: "Email address"
 label_form_email_hint: "Used only to reply to this report."
 label_form_message: "What did you see?"
 label_form_send: "Send report"
-label_credit: "Made in London. Built with"
-label_and: "and"
 ---
 ## Before you write
 
