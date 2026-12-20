@@ -106,17 +106,17 @@
 
 {{> partials/family}}
 
-<section class="section" id="faq" aria-labelledby="faq-heading">
-  <div class="container split-heading"><div><p class="eyebrow">{{faq_eyebrow}}</p><h2 id="faq-heading">{{faq_title}}</h2></div><p class="lead">{{faq_lead}}</p></div>
-  <div class="container faq">
-    <details><summary>{{faq_one_q}}</summary><p>{{faq_one_a}}</p></details>
-    <details><summary>{{faq_two_q}}</summary><p>{{faq_two_a}}</p></details>
-    <details><summary>{{faq_three_q}}</summary><p>{{faq_three_a}}</p></details>
-    <details><summary>{{faq_four_q}}</summary><p>{{faq_four_a}}</p></details>
-    <details><summary>{{faq_five_q}}</summary><p>{{faq_five_a}}</p></details>
-    <details><summary>{{faq_six_q}}</summary><p>{{faq_six_a}}</p></details>
-    <details><summary>{{faq_seven_q}}</summary><p>{{faq_seven_a}}</p></details>
-  </div>
+<section class="faq section" id="faq" aria-labelledby="faq-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{faq_eyebrow}}</p><h2 id="faq-heading" class="faq-title">{{faq_title}}</h2></div><p class="lead">{{faq_lead}}</p></div>
+  <div class="container"><div class="faq-list">
+    <details class="faq-item"><summary>{{faq_one_q}}</summary><div class="faq-answer"><p>{{faq_one_a}}</p></div></details>
+    <details class="faq-item"><summary>{{faq_two_q}}</summary><div class="faq-answer"><p>{{faq_two_a}}</p></div></details>
+    <details class="faq-item"><summary>{{faq_three_q}}</summary><div class="faq-answer"><p>{{faq_three_a}}</p></div></details>
+    <details class="faq-item"><summary>{{faq_four_q}}</summary><div class="faq-answer"><p>{{faq_four_a}}</p></div></details>
+    <details class="faq-item"><summary>{{faq_five_q}}</summary><div class="faq-answer"><p>{{faq_five_a}}</p></div></details>
+    <details class="faq-item"><summary>{{faq_six_q}}</summary><div class="faq-answer"><p>{{faq_six_a}}</p></div></details>
+    <details class="faq-item"><summary>{{faq_seven_q}}</summary><div class="faq-answer"><p>{{faq_seven_a}}</p></div></details>
+  </div></div>
 </section>
 
 <section class="section section-soft" id="install" aria-labelledby="install-heading">

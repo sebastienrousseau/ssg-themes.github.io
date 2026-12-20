@@ -203,19 +203,19 @@ crypto.getRandomValues(pick);
 </section>
 
 <!-- FAQ: native disclosure, so every answer opens without JavaScript. -->
-<section class="band band-soft" id="faq" aria-labelledby="faq-title">
+<section class="faq band band-soft" id="faq" aria-labelledby="faq-title">
   <div class="container narrow">
     <header class="band-head">
       <p class="eyebrow">{{t_faq_eyebrow}}</p>
-      <h2 id="faq-title">{{t_faq_h2}}</h2>
+      <h2 id="faq-title" class="faq-title">{{t_faq_h2}}</h2>
     </header>
-    <div class="faq">
-      <details><summary><span>{{t_q1}}</span><svg class="glyph faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 10L12 14.5L16.5 10"/></svg></summary><p>{{!t_a1}}</p></details>
-      <details><summary><span>{{t_q2}}</span><svg class="glyph faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 10L12 14.5L16.5 10"/></svg></summary><p>{{!t_a2}}</p></details>
-      <details><summary><span>{{t_q3}}</span><svg class="glyph faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 10L12 14.5L16.5 10"/></svg></summary><p>{{!t_a3}}</p></details>
-      <details><summary><span>{{t_q4}}</span><svg class="glyph faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 10L12 14.5L16.5 10"/></svg></summary><p>{{!t_a4}}</p></details>
-      <details><summary><span>{{t_q5}}</span><svg class="glyph faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 10L12 14.5L16.5 10"/></svg></summary><p>{{!t_a5}}</p></details>
-      <details><summary><span>{{t_q6}}</span><svg class="glyph faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.5 10L12 14.5L16.5 10"/></svg></summary><p>{{!t_a6}}</p></details>
+    <div class="faq-list">
+      <details class="faq-item"><summary>{{t_q1}}</summary><div class="faq-answer"><p>{{!t_a1}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q2}}</summary><div class="faq-answer"><p>{{!t_a2}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q3}}</summary><div class="faq-answer"><p>{{!t_a3}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q4}}</summary><div class="faq-answer"><p>{{!t_a4}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q5}}</summary><div class="faq-answer"><p>{{!t_a5}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q6}}</summary><div class="faq-answer"><p>{{!t_a6}}</p></div></details>
     </div>
   </div>
 </section>
