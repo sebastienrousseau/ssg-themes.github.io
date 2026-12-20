@@ -1,6 +1,6 @@
 # Specification
 
-A documentation site for a developer library. One base layout with a sticky top bar, a hero home page with a code terminal, documentation-style guide and reference pages, a filterable FAQ, a contact form, an offline page and a 404, on terracotta-on-parchment light and dark tokens gated at WCAG AAA.
+A documentation site for a developer library. One base layout with a sticky top bar, a hero home page with a code terminal, documentation-style guide and reference pages, a grouped FAQ, a contact form, an offline page and a 404, on terracotta-on-parchment light and dark tokens gated at WCAG AAA.
 
 - **Demo:** <https://themes.static-site-generator.com/specification/>
 - **Licence:** MIT, layouts and sample content alike

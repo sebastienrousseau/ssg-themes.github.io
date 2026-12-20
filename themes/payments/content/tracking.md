@@ -139,13 +139,13 @@ hero_cta2_label: "Talk to treasury"
 </figure>
 </div>
 </section>
-<section class="section" aria-labelledby="trk-faq">
+<section class="faq section" aria-labelledby="trk-faq">
 <div class="container">
-<div class="section-head"><p class="eyebrow">Questions</p><h2 id="trk-faq">Tracking, answered.</h2></div>
-<div class="faq">
-<details><summary>Do both banks need to be on the network?</summary><p>No. A payment is tracked as far as the last bank that reports. The timeline says plainly where reporting stops.</p></details>
-<details><summary>Can the beneficiary see the status?</summary><p>Yes, with the UETR. The sender can share it, and the receiving bank sees it in the credit notification.</p></details>
-<details><summary>Is the tracking data kept?</summary><p>Status history is kept for the period your agreement sets, then deleted. The privacy notice says what a live site keeps and for how long.</p></details>
+<div class="section-head"><p class="eyebrow">Questions</p><h2 id="trk-faq" class="faq-title">Tracking, answered.</h2></div>
+<div class="faq-list">
+<details class="faq-item"><summary>Do both banks need to be on the network?</summary><div class="faq-answer"><p>No. A payment is tracked as far as the last bank that reports. The timeline says plainly where reporting stops.</p></div></details>
+<details class="faq-item"><summary>Can the beneficiary see the status?</summary><div class="faq-answer"><p>Yes, with the UETR. The sender can share it, and the receiving bank sees it in the credit notification.</p></div></details>
+<details class="faq-item"><summary>Is the tracking data kept?</summary><div class="faq-answer"><p>Status history is kept for the period your agreement sets, then deleted. The privacy notice says what a live site keeps and for how long.</p></div></details>
 </div>
 </div>
 </section>

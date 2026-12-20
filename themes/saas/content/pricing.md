@@ -83,3 +83,14 @@ scrolling sideways.
 
 Nothing. They are placeholders sized to look plausible in a layout. Replace
 them with your own before deploying, along with the plan names.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Are these prices real?</summary><div class="faq-answer"><p>No. The plans and prices belong to a fictional product and only show the layout. Replace them, and the plan names, with your own.</p></div></details>
+    <details class="faq-item"><summary>What does the SaaS theme cost?</summary><div class="faq-answer"><p>Nothing. The theme is free and MIT-licensed.</p></div></details>
+    <details class="faq-item"><summary>Does the table work without JavaScript?</summary><div class="faq-answer"><p>Yes. It shows the full monthly table. A small script only adds the switch to annual rates.</p></div></details>
+    <details class="faq-item"><summary>Can I read the table on a phone?</summary><div class="faq-answer"><p>Yes. The table scrolls sideways inside its own box, which you can also reach and scroll with the keyboard.</p></div></details>
+    <details class="faq-item"><summary>What prints, and what do search engines see?</summary><div class="faq-answer"><p>The same complete monthly table, because it is ordinary page text.</p></div></details>
+  </div>
+</section>

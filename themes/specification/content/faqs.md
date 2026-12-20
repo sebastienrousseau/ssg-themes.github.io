@@ -65,135 +65,35 @@ banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 banner_alt: "Specification documentation"
 eyebrow: "Questions"
 headline: "Questions about Specification"
-lead: "Filter the questions by topic or keyword."
+lead: "Short answers on formats, security and everyday use."
 category: "Documentation"
 changefreq: "monthly"
 priority: "0.8"
 schema_type: "FAQPage"
 ---
 
-<div class="faq-container">
-<div class="faq-search-box">
-<span class="faq-search-icon" aria-hidden="true"></span>
-<input type="search" class="faq-search-input" id="faqSearchInput" placeholder="Filter questions by keyword" aria-label="Filter the questions" />
+<section class="faq" aria-labelledby="faq-formats">
+<h2 id="faq-formats" class="faq-title">Formats</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Which formats can it read?</summary><div class="faq-answer"><p>YAML between <code>---</code> fences, TOML between <code>+++</code> fences, and a leading JSON object.</p></div></details>
+<details class="faq-item"><summary>Does it handle byte-order marks and Windows line endings?</summary><div class="faq-answer"><p>Yes. A leading byte-order mark is skipped, and both <code>\n</code> and <code>\r\n</code> line endings are accepted.</p></div></details>
+<details class="faq-item"><summary>Does it copy the document body?</summary><div class="faq-answer"><p>No. The body is returned as a slice of your input.</p></div></details>
 </div>
+</section>
 
-<div class="faq-filter-pills" role="group" aria-label="Question categories">
-<button class="faq-pill active" data-filter="all" type="button" aria-pressed="true">All questions <span class="pill-count">8</span></button>
-<button class="faq-pill" data-filter="formats" type="button" aria-pressed="false">Formats <span class="pill-count">3</span></button>
-<button class="faq-pill" data-filter="security" type="button" aria-pressed="false">Security <span class="pill-count">2</span></button>
-<button class="faq-pill" data-filter="usage" type="button" aria-pressed="false">Usage <span class="pill-count">3</span></button>
+<section class="faq" aria-labelledby="faq-security">
+<h2 id="faq-security" class="faq-title">Security</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>How do I limit untrusted files?</summary><div class="faq-answer"><p>Pass options with a maximum depth and key count; a file over either limit returns an error.</p></div></details>
+<details class="faq-item"><summary>Are meta tags escaped?</summary><div class="faq-answer"><p>Yes. Every value is HTML-escaped before it is written into a tag.</p></div></details>
 </div>
+</section>
 
-<div class="faq-action-bar">
-<span class="faq-count-label" id="faqCountLabel" aria-live="polite">Showing 8 of 8 questions</span>
-<button type="button" class="faq-toggle-all-btn" id="faqToggleAllBtn" aria-expanded="false">
-<span class="btn-text">Expand all</span>
-<span class="chevron" aria-hidden="true"></span>
-</button>
+<section class="faq" aria-labelledby="faq-usage">
+<h2 id="faq-usage" class="faq-title">Usage</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>How do I add it to a project?</summary><div class="faq-answer"><p>Add the package with your package manager, then call <code>split</code> on a document.</p></div></details>
+<details class="faq-item"><summary>Is the command-line tool required?</summary><div class="faq-answer"><p>No. The default build is the library alone.</p></div></details>
+<details class="faq-item"><summary>Under what licence is it released?</summary><div class="faq-answer"><p>The MIT licence.</p></div></details>
 </div>
-
-<div class="faq-list" id="faqList">
-<details class="faq-card" data-category="formats">
-<summary class="faq-summary">
-<span class="faq-question-wrap">
-<span class="faq-category-badge">Formats</span>
-<span class="faq-question">Which formats can it read?</span>
-</span>
-<span class="faq-icon" aria-hidden="true"></span>
-</summary>
-<div class="faq-answer">
-<p>YAML between <code>---</code> fences, TOML between <code>+++</code> fences, and a leading JSON object.</p>
-</div>
-</details>
-<details class="faq-card" data-category="formats">
-<summary class="faq-summary">
-<span class="faq-question-wrap">
-<span class="faq-category-badge">Encoding</span>
-<span class="faq-question">Does it handle byte-order marks and Windows line endings?</span>
-</span>
-<span class="faq-icon" aria-hidden="true"></span>
-</summary>
-<div class="faq-answer">
-<p>Yes. A leading byte-order mark is skipped, and both <code>\n</code> and <code>\r\n</code> line endings are accepted.</p>
-</div>
-</details>
-<details class="faq-card" data-category="formats">
-<summary class="faq-summary">
-<span class="faq-question-wrap">
-<span class="faq-category-badge">Body</span>
-<span class="faq-question">Does it copy the document body?</span>
-</span>
-<span class="faq-icon" aria-hidden="true"></span>
-</summary>
-<div class="faq-answer">
-<p>No. The body is returned as a slice of your input.</p>
-</div>
-</details>
-<details class="faq-card" data-category="security">
-<summary class="faq-summary">
-<span class="faq-question-wrap">
-<span class="faq-category-badge">Limits</span>
-<span class="faq-question">How do I limit untrusted files?</span>
-</span>
-<span class="faq-icon" aria-hidden="true"></span>
-</summary>
-<div class="faq-answer">
-<p>Pass options with a maximum depth and key count; a file over either limit returns an error.</p>
-</div>
-</details>
-<details class="faq-card" data-category="security">
-<summary class="faq-summary">
-<span class="faq-question-wrap">
-<span class="faq-category-badge">Escaping</span>
-<span class="faq-question">Are meta tags escaped?</span>
-</span>
-<span class="faq-icon" aria-hidden="true"></span>
-</summary>
-<div class="faq-answer">
-<p>Yes. Every value is HTML-escaped before it is written into a tag.</p>
-</div>
-</details>
-<details class="faq-card" data-category="usage">
-<summary class="faq-summary">
-<span class="faq-question-wrap">
-<span class="faq-category-badge">Library</span>
-<span class="faq-question">How do I add it to a project?</span>
-</span>
-<span class="faq-icon" aria-hidden="true"></span>
-</summary>
-<div class="faq-answer">
-<p>Add the package with your package manager, then call <code>split</code> on a document.</p>
-</div>
-</details>
-<details class="faq-card" data-category="usage">
-<summary class="faq-summary">
-<span class="faq-question-wrap">
-<span class="faq-category-badge">Tool</span>
-<span class="faq-question">Is the command-line tool required?</span>
-</span>
-<span class="faq-icon" aria-hidden="true"></span>
-</summary>
-<div class="faq-answer">
-<p>No. The default build is the library alone.</p>
-</div>
-</details>
-<details class="faq-card" data-category="usage">
-<summary class="faq-summary">
-<span class="faq-question-wrap">
-<span class="faq-category-badge">Licence</span>
-<span class="faq-question">Under what licence is it released?</span>
-</span>
-<span class="faq-icon" aria-hidden="true"></span>
-</summary>
-<div class="faq-answer">
-<p>The MIT licence.</p>
-</div>
-</details>
-</div>
-
-<div class="faq-no-results" id="faqNoResults">
-<p>No questions match that filter.</p>
-<button type="button" class="faq-reset-btn" id="faqResetBtn">Show all questions</button>
-</div>
-</div>
+</section>

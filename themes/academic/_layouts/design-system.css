@@ -203,7 +203,6 @@ h2.feat-card-title,
 .speaking-page .spk-book-intro h2,
 .speaking-page .spk-wrap > h2,
 .trust-page .tr-wrap > h2,
-.qa-head h2.qa-headline,
 .offer-headline,
 .narrative-head,
 .story-title,
@@ -225,7 +224,6 @@ h2.setup-finale-headline {
 
 /* Headings inside long-form prose step down so the article keeps rhythm. */
 .report-article h2,
-.report-article h2.qa-headline,
 main.content > .wrap > h2,
 .related-heading {
   font-size: var(--fs-h2-prose);
@@ -261,8 +259,7 @@ h3.setup-finale-headline,
 .product-hub-page .mcp-client h3,
 .product-hub-page .mcp-prompt h3,
 .product-hub-page .mcp-advisory-copy h3,
-.story-card-title,
-summary.qa-q {
+.story-card-title {
   font-size: var(--fs-h4);
   line-height: var(--lh-card);
 }
@@ -302,8 +299,7 @@ main.content > .wrap > :is(ul, ol) > li,
 .speaking-page .spk-bio-body p,
 .speaking-page .spk-media p,
 .docs-client p,
-.area-card-text,
-.qa-a p {
+.area-card-text {
   font-size: var(--fs-body);
   line-height: var(--lh-body);
 }

@@ -97,5 +97,20 @@
 
 <section class="endorsement" aria-labelledby="endorsement-heading"><div class="wrap"><p class="kicker">{{ste_illustrative_client_perspective}}</p><blockquote id="endorsement-heading">“{{quote}}”</blockquote><p>{{quote_author}} · {{quote_role}}</p></div></section>
 
+{{#if faq_title}}
+<section class="faq advisor-faq" id="faq" aria-labelledby="faq-heading">
+  <div class="wrap">
+    <h2 id="faq-heading" class="faq-title">{{faq_title}}</h2>
+    <div class="faq-list">
+      {{#if faq_q1}}<details class="faq-item"><summary>{{faq_q1}}</summary><div class="faq-answer"><p>{{!faq_a1}}</p></div></details>{{/if}}
+      {{#if faq_q2}}<details class="faq-item"><summary>{{faq_q2}}</summary><div class="faq-answer"><p>{{!faq_a2}}</p></div></details>{{/if}}
+      {{#if faq_q3}}<details class="faq-item"><summary>{{faq_q3}}</summary><div class="faq-answer"><p>{{!faq_a3}}</p></div></details>{{/if}}
+      {{#if faq_q4}}<details class="faq-item"><summary>{{faq_q4}}</summary><div class="faq-answer"><p>{{!faq_a4}}</p></div></details>{{/if}}
+      {{#if faq_q5}}<details class="faq-item"><summary>{{faq_q5}}</summary><div class="faq-answer"><p>{{!faq_a5}}</p></div></details>{{/if}}
+    </div>
+  </div>
+</section>
+{{/if}}
+
 <section class="advisor-close" id="conversation" aria-labelledby="close-heading"><div class="wrap"><div><p class="kicker">{{ste_a_clear_first_step}}</p><h2 id="close-heading">{{ste_begin_with_a_30}}</h2><p>{{ste_tell_us_what_you}}</p></div><a class="paper-button" href="mailto:hello@example.com?subject=Introductory%20conversation">{{cta_primary}} <span aria-hidden="true">↗</span></a></div></section>
 {{/block}}

@@ -177,18 +177,10 @@ hero_catalog_label: "Browse all projects"
 </div>
 </section>
 
-<section class="qa" aria-labelledby="qa-heading">
-<header class="qa-head">
-<h2 id="qa-heading" class="qa-headline">Questions? <span class="qa-headline-soft">Answers.</span></h2>
-</header>
-<section class="qa-list">
-<details class="qa-item">
-<summary class="qa-q">What licence do these projects use?</summary>
-<section class="qa-a"><p>The sample projects are described as MIT licensed. Check the licence file of any real project you publish.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">How can I contribute?</summary>
-<section class="qa-a"><p>Open an issue or send a change with a short description. This sample page stands in for your own contribution guide.</p></section>
-</details>
-</section>
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>What licence do these projects use?</summary><div class="faq-answer"><p>The sample projects are described as MIT licensed. Check the licence file of any real project you publish.</p></div></details>
+<details class="faq-item"><summary>How can I contribute?</summary><div class="faq-answer"><p>Open an issue or send a change with a short description. This sample page stands in for your own contribution guide.</p></div></details>
+</div>
 </section>

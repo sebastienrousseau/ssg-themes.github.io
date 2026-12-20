@@ -184,17 +184,15 @@ hero_note: "Thirty minutes, free of charge. A written scoping note follows withi
     </dl>
   </div>
 </section>
-<section class="faq-section" aria-labelledby="faq-heading">
+<section class="faq faq-section" aria-labelledby="faq-heading">
   <div class="container">
-    <div class="apple-faq">
-      <h2 id="faq-heading">Questions? Answers.</h2>
-      <div class="faq-list">
-        <details><summary>How are fees set?</summary><p>Each engagement has a fixed fee, set in the scoping note before any work starts. If the scope changes, we agree a new note first.</p></details>
-        <details><summary>Will you sign a confidentiality agreement?</summary><p>Yes, before the scoping conversation goes into detail. Your documents stay on your systems wherever possible.</p></details>
-        <details><summary>Can you work on site?</summary><p>Most of the work is remote. Workshops and board sessions can be held on site in the UK and the EU.</p></details>
-        <details><summary>Do you work in French?</summary><p>Yes. Calls, documents and board sessions can be in English or French.</p></details>
-        <details><summary>How soon can you start?</summary><p>I take on two engagements at a time, so every scoping note states the earliest start date.</p></details>
-      </div>
+    <h2 id="faq-heading" class="faq-title section-title">Questions? Answers.</h2>
+    <div class="faq-list">
+      <details class="faq-item"><summary>How are fees set?</summary><div class="faq-answer"><p>Each engagement has a fixed fee, set in the scoping note before any work starts. If the scope changes, we agree a new note first.</p></div></details>
+      <details class="faq-item"><summary>Will you sign a confidentiality agreement?</summary><div class="faq-answer"><p>Yes, before the scoping conversation goes into detail. Your documents stay on your systems wherever possible.</p></div></details>
+      <details class="faq-item"><summary>Can you work on site?</summary><div class="faq-answer"><p>Most of the work is remote. Workshops and board sessions can be held on site in the UK and the EU.</p></div></details>
+      <details class="faq-item"><summary>Do you work in French?</summary><div class="faq-answer"><p>Yes. Calls, documents and board sessions can be in English or French.</p></div></details>
+      <details class="faq-item"><summary>How soon can you start?</summary><div class="faq-answer"><p>I take on two engagements at a time, so every scoping note states the earliest start date.</p></div></details>
     </div>
   </div>
 </section>

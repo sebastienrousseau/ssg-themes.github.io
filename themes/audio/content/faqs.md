@@ -81,18 +81,13 @@ copyright_holder: "Example Co"
 copyright_url: "https://example.com/"
 licence_note: "Sample content under the MIT licence."
 ---
-## Which audio formats does it read?
 
-WAV, FLAC, MP3 and Ogg. See [features](/features/).
-
-## Does it work offline?
-
-Yes, with the local engine. See [providers](/providers/).
-
-## Can I use it from a script?
-
-Yes: every command runs without prompts and exits non-zero on failure.
-
-## How much does it cost?
-
-This is sample copy; a real site states its own terms here.
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Using Audio</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Which audio formats does it read?</summary><div class="faq-answer"><p>WAV, FLAC, MP3 and Ogg. See <a href="/features/">features</a>.</p></div></details>
+<details class="faq-item"><summary>Does it work offline?</summary><div class="faq-answer"><p>Yes, with the local engine. See <a href="/providers/">providers</a>.</p></div></details>
+<details class="faq-item"><summary>Can I use it from a script?</summary><div class="faq-answer"><p>Yes: every command runs without prompts and exits non-zero on failure.</p></div></details>
+<details class="faq-item"><summary>How much does it cost?</summary><div class="faq-answer"><p>This is sample copy; a real site states its own terms here.</p></div></details>
+</div>
+</section>

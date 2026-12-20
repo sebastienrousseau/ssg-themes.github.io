@@ -111,33 +111,13 @@ faq_title: "Questions? Answers."
 form_action: "https://example.com/your-form-endpoint"
 ---
 
-<details>
-<summary>When will my bike arrive?</summary>
-
-Pre-orders placed now are scheduled for spring 2027. The workshop emails a delivery window once your bike is built. This is a sample answer.
-
-</details>
-<details>
-<summary>When am I charged?</summary>
-
-Not when you send this form. The workshop confirms your model, finish and size by email first, and payment is taken only when your bike is ready to ship.
-
-</details>
-<details>
-<summary>Can I change my size or finish?</summary>
-
-Yes, at any time before your bike is built. Reply to your confirmation email and the workshop updates the order.
-
-</details>
-<details>
-<summary>Which size should I choose?</summary>
-
-Start with the rider heights on the size step, then check stack and reach on the tech specs page. If you sit between two sizes, book the fitting that comes with every pre-order.
-
-</details>
-<details>
-<summary>Can I cancel my pre-order?</summary>
-
-Yes. Nothing has been charged, so cancelling is a reply to your confirmation email.
-
-</details>
+<section class="faq band band-read" id="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title section-title">Questions? Answers.</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>When will my bike arrive?</summary><div class="faq-answer"><p>Pre-orders placed now are scheduled for spring 2027. The workshop emails a delivery window once your bike is built. This is a sample answer.</p></div></details>
+<details class="faq-item"><summary>When am I charged?</summary><div class="faq-answer"><p>Not when you send this form. The workshop confirms your model, finish and size by email first, and payment is taken only when your bike is ready to ship.</p></div></details>
+<details class="faq-item"><summary>Can I change my size or finish?</summary><div class="faq-answer"><p>Yes, at any time before your bike is built. Reply to your confirmation email and the workshop updates the order.</p></div></details>
+<details class="faq-item"><summary>Which size should I choose?</summary><div class="faq-answer"><p>Start with the rider heights on the size step, then check stack and reach on the tech specs page. If you sit between two sizes, book the fitting that comes with every pre-order.</p></div></details>
+<details class="faq-item"><summary>Can I cancel my pre-order?</summary><div class="faq-answer"><p>Yes. Nothing has been charged, so cancelling is a reply to your confirmation email.</p></div></details>
+</div>
+</section>

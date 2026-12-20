@@ -149,10 +149,10 @@ md_url: "/docs/search.md"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/search.md"
 related_1_href: "/docs/changelog/"
 related_1_label: "Release notes"
-related_2_href: "/docs/installation/"
-related_2_label: "Install the theme"
-related_3_href: "/docs/made-with-static-site-generator/"
-related_3_label: "The toolchain under the Docs documentation"
+related_2_href: "/docs/made-with-static-site-generator/"
+related_2_label: "The toolchain under the Docs documentation"
+related_3_href: "/docs/installation/"
+related_3_label: "Install the theme"
 ---
 
 ## What search reads
@@ -191,20 +191,12 @@ Every documentation page has Copy page and View as Markdown, which serve a plain
 | `Enter` | Open the selected section |
 | `Esc` | Close the results, then leave the field |
 
-## Questions
-
-### Does search send my query anywhere?
-
-No. The index is a file on the same site, loaded the first time the search field is used, and matching runs in the browser.
-
-### Does Ask the docs use a language model?
-
-No. It selects and quotes sentences from the documentation and cites each one. It cannot invent a step that no page describes.
-
-### How large is the index?
-
-This demo's English index is about 65 KB, 21 KB compressed, and it loads only the first time the search field is used. The build script prints each index's size, so the cost stays visible as the documentation grows.
-
-### Does it work without JavaScript?
-
-The pages, navigation, contents list and code all work without scripts. Search and answers need JavaScript, so the search field is hidden when scripts are off.
+<section class="faq" aria-labelledby="questions">
+<h2 id="questions" class="faq-title">Questions</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Does search send my query anywhere?</summary><div class="faq-answer"><p>No. The index is a file on the same site, loaded the first time the search field is used, and matching runs in the browser.</p></div></details>
+<details class="faq-item"><summary>Does Ask the docs use a language model?</summary><div class="faq-answer"><p>No. It selects and quotes sentences from the documentation and cites each one. It cannot invent a step that no page describes.</p></div></details>
+<details class="faq-item"><summary>How large is the index?</summary><div class="faq-answer"><p>This demo's English index is about 65 KB, 21 KB compressed, and it loads only the first time the search field is used. The build script prints each index's size, so the cost stays visible as the documentation grows.</p></div></details>
+<details class="faq-item"><summary>Does it work without JavaScript?</summary><div class="faq-answer"><p>The pages, navigation, contents list and code all work without scripts. Search and answers need JavaScript, so the search field is hidden when scripts are off.</p></div></details>
+</div>
+</section>

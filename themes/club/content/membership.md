@@ -58,11 +58,12 @@ Juniors and students pay £8 a month. One-to-one boxing sessions cost £35 an ho
 <li><strong>Get your welcome message.</strong> It has the members' area login, the route files and the message channel.</li>
 </ol>
 
-## Questions
-
-<div class="faq">
-<details><summary>Do I need insurance?</summary><p>Membership of a national governing body for your sport can include third-party liability insurance. Check which cover your club arranges for each sport, and say so here.</p></details>
-<details><summary>Can I do more than one sport?</summary><p>Yes. One membership covers every session in every sport, so you can ride at the weekend and box in the week.</p></details>
-<details><summary>Is there a minimum age?</summary><p>Junior boxing is for ages 11 to 16. Younger riders and runners join through a family membership and train with a parent or a coach.</p></details>
-<details><summary>Can I pause my membership?</summary><p>Write to the membership secretary. An injury or a move away can pause your payments for up to three months.</p></details>
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Questions</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Do I need insurance?</summary><div class="faq-answer"><p>Membership of a national governing body for your sport can include third-party liability insurance. Check which cover your club arranges for each sport, and say so here.</p></div></details>
+<details class="faq-item"><summary>Can I do more than one sport?</summary><div class="faq-answer"><p>Yes. One membership covers every session in every sport, so you can ride at the weekend and box in the week.</p></div></details>
+<details class="faq-item"><summary>Is there a minimum age?</summary><div class="faq-answer"><p>Junior boxing is for ages 11 to 16. Younger riders and runners join through a family membership and train with a parent or a coach.</p></div></details>
+<details class="faq-item"><summary>Can I pause my membership?</summary><div class="faq-answer"><p>Write to the membership secretary. An injury or a move away can pause your payments for up to three months.</p></div></details>
 </div>
+</section>

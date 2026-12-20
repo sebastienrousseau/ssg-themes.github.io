@@ -161,18 +161,10 @@ site_software: "Static Site Generator, Rust"
 </div>
 </section>
 
-<section class="qa" aria-labelledby="qa-heading">
-<header class="qa-head">
-<h2 id="qa-heading" class="qa-headline">Questions? <span class="qa-headline-soft">Answers.</span></h2>
-</header>
-<section class="qa-list">
-<details class="qa-item">
-<summary class="qa-q">What kind of research is published here?</summary>
-<section class="qa-a"><p>Short reports and research notes on software, standards and technical writing. Every paper in this sample is fictional.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">May I cite these papers?</summary>
-<section class="qa-a"><p>Yes. Cite the author, the year, the title and the page address. The sample papers here are placeholders for your own.</p></section>
-</details>
-</section>
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>What kind of research is published here?</summary><div class="faq-answer"><p>Short reports and research notes on software, standards and technical writing. Every paper in this sample is fictional.</p></div></details>
+<details class="faq-item"><summary>May I cite these papers?</summary><div class="faq-answer"><p>Yes. Cite the author, the year, the title and the page address. The sample papers here are placeholders for your own.</p></div></details>
+</div>
 </section>

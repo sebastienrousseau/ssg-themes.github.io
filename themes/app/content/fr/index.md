@@ -266,16 +266,16 @@ label_made_with: "Fait avec Static Site Generator"
 </div>
 </section>
 
-<section id="faq" class="band" aria-labelledby="faq-heading">
+<section class="faq band" id="faq" aria-labelledby="faq-heading">
 <div class="wrap-read">
 <h2 id="faq-heading" class="faq-title">Des questions ? Des réponses.</h2>
-<div class="faq">
-<details><summary>Que se passe-t-il à la fin de l’essai ?</summary><p>App s’ouvre toujours, mais les outils s’arrêtent jusqu’à la saisie d’une clé de licence. Vos repères et réglages sont conservés : rien n’est à refaire.</p></details>
-<details><summary>Une licence pour mon Mac et mon PC ?</summary><p>Oui. Une licence couvre tous les ordinateurs que vous utilisez vous-même, sur l’un ou l’autre système. Une équipe achète une licence par personne.</p></details>
-<details><summary>Pourquoi macOS demande-t-il l’autorisation Enregistrement de l’écran ?</summary><p>macOS ne laisse une application lire les couleurs affichées qu’avec cette autorisation. App s’en sert pour mesurer et prélever des couleurs, sans jamais enregistrer ni envoyer votre écran. Windows ne la demande pas.</p></details>
-<details><summary>Fonctionne-t-il avec plusieurs écrans ?</summary><p>Oui. Chaque écran garde ses propres repères et sa propre échelle, et une mesure peut passer d’un écran à l’autre.</p></details>
-<details><summary>Combien coûtent les mises à jour après un an ?</summary><p>Le renouvellement coûte 15 € pour une nouvelle année de mises à jour. Sans renouvellement, votre version continue de fonctionner.</p></details>
-<details><summary>Puis-je être remboursé ?</summary><p>Oui, dans les 30 jours suivant l’achat, en répondant à votre reçu. Sans justification.</p></details>
+<div class="faq-list">
+<details class="faq-item"><summary>Que se passe-t-il à la fin de l’essai ?</summary><div class="faq-answer"><p>App s’ouvre toujours, mais les outils s’arrêtent jusqu’à la saisie d’une clé de licence. Vos repères et réglages sont conservés : rien n’est à refaire.</p></div></details>
+<details class="faq-item"><summary>Une licence pour mon Mac et mon PC ?</summary><div class="faq-answer"><p>Oui. Une licence couvre tous les ordinateurs que vous utilisez vous-même, sur l’un ou l’autre système. Une équipe achète une licence par personne.</p></div></details>
+<details class="faq-item"><summary>Pourquoi macOS demande-t-il l’autorisation Enregistrement de l’écran ?</summary><div class="faq-answer"><p>macOS ne laisse une application lire les couleurs affichées qu’avec cette autorisation. App s’en sert pour mesurer et prélever des couleurs, sans jamais enregistrer ni envoyer votre écran. Windows ne la demande pas.</p></div></details>
+<details class="faq-item"><summary>Fonctionne-t-il avec plusieurs écrans ?</summary><div class="faq-answer"><p>Oui. Chaque écran garde ses propres repères et sa propre échelle, et une mesure peut passer d’un écran à l’autre.</p></div></details>
+<details class="faq-item"><summary>Combien coûtent les mises à jour après un an ?</summary><div class="faq-answer"><p>Le renouvellement coûte 15 € pour une nouvelle année de mises à jour. Sans renouvellement, votre version continue de fonctionner.</p></div></details>
+<details class="faq-item"><summary>Puis-je être remboursé ?</summary><div class="faq-answer"><p>Oui, dans les 30 jours suivant l’achat, en répondant à votre reçu. Sans justification.</p></div></details>
 </div>
 </div>
 </section>
