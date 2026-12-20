@@ -1,6 +1,6 @@
 name = "Lucid"
 license = "MIT"
-licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
 description = "A documentation theme for SSG in the U.S. Web Design System documentation-page pattern: side navigation, in-page contents, and prev/next pagination. Every colour pair is verified at WCAG AAA in CI."
 homepage = "https://themes.static-site-generator.com/lucid/"
 demosite = "https://themes.static-site-generator.com/lucid/"

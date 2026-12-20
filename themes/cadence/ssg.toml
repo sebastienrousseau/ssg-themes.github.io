@@ -1,6 +1,6 @@
 site_name = "Cadence"
-site_title = "Cadence — performance cycling theme for SSG"
-site_description = "A dark, kinetic cycling theme with oversized typography, an original rider abstraction and high-contrast performance data."
+site_title = "Cadence: performance cycling theme for SSG"
+site_description = "A dark, kinetic cycling theme with oversized typography, riding photography and high-contrast performance data."
 base_url = "https://example.com"
 language = "en-GB"
 

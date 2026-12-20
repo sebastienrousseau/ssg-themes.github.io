@@ -69,7 +69,7 @@ No client-side framework, no web fonts, no third-party requests. The stylesheet 
 ## Build
 
 ```bash
-ssg --config themes/lucid/ssg.toml
+ssg build -f themes/lucid/ssg.toml
 ```
 
 Or, from this repository:

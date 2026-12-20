@@ -1,8 +1,10 @@
 # Intent
 
 Intent is an editorial design-portfolio theme for Static Site Generator. It
-translates monochrome studio publishing and expressive serif type into an
-original, image-free composition.
+sets a monochrome portrait under two studio ribbons, then a short bio, three
+design principles and a grid of selected projects in expressive serif type,
+in English and French. The designer and projects are fictional sample
+content.
 
 ![Intent screenshot](images/screenshot.png)
 

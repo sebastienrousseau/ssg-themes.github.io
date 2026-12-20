@@ -1,5 +1,5 @@
 ---
-title: "Scripts Overview | Your Guide"
+title: "Scripts overview: what each one does | Your Guide"
 description: "The scripts that automate each step of the guide, the order to run them in and the conventions they all follow."
 keywords: "scripts, automation, run order"
 layout: "doc"

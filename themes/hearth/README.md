@@ -1,8 +1,9 @@
 # Hearth
 
-Hearth is a considered furniture-catalogue theme for Static Site Generator. It
-translates airy product layouts and material-led storytelling into an original,
-image-free composition.
+Hearth is a considered furniture-catalogue theme for Static Site Generator.
+It pairs room-scale photography with CSS-drawn room icons and material
+swatches, a craft story and an owner's review, in English and French. The
+maker, pieces and review are fictional sample content.
 
 ![Hearth screenshot](images/screenshot.png)
 

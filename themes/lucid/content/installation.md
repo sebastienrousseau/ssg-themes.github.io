@@ -40,11 +40,11 @@ footer_note: "A documentation theme for Static Site Generator, published under M
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT or Apache-2.0."
 screenshot_alt: "The Lucid documentation theme, showing side navigation, a reading column and an in-page contents list."
 translation_key: "install"
-title: "Installation — Lucid"
-description: "Install the Lucid documentation theme for Static Site Generator and build the site in one command."
+title: "Installation guide | Lucid documentation theme"
+description: "Install the Lucid documentation theme for Static Site Generator: copy the directory, set three paths in ssg.toml and build with one command."
 keywords: "install lucid theme, ssg documentation theme setup"
 eyebrow: "Getting started"
-headline: "Installation"
+headline: "Install Lucid"
 lead: "Copy the theme into your site, point the generator at its configuration, and build. There is no package to install and no build step of its own."
 toc_1: "Requirements"
 toc_1_id: "requirements"
@@ -66,7 +66,7 @@ label_theme_dark: "Dark"
 
 ## Requirements
 
-Lucid needs the `ssg` binary, version 0.0.56 or newer, and nothing else. There is no Node toolchain, no bundler and no package manager step — the theme is Markdown, HTML templates and one stylesheet.
+Lucid needs the `ssg` binary, version 0.0.56 or newer, and nothing else. There is no Node toolchain, no bundler and no package manager step: the theme is Markdown, HTML templates and one stylesheet.
 
 Check what you have:
 
@@ -95,7 +95,7 @@ The theme brings its own `ssg.toml`. Point it at where your content and output s
 Run the generator against the theme's configuration:
 
 ```bash
-ssg --config themes/lucid/ssg.toml
+ssg build -f themes/lucid/ssg.toml
 ```
 
 The output is a complete static site: no runtime, no server requirements, and no JavaScript needed to read it. Continue to [Configuration](/lucid/configuration/) to set your own navigation labels and locales.

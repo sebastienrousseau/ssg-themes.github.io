@@ -13,7 +13,7 @@ language: "en-GB"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-eyebrow: "Your library"
+eyebrow: "Syntax"
 headline: "Fast, strict parsing. In every place you work."
 lead: "The parser under your services, your pipelines and your editor. Every official test case. Clear errors. One version across four tools."
 nav_home: "true"
@@ -38,7 +38,7 @@ owner: "Your name"
 owner_url: "https://example.com/"
 release: "v1.2.0"
 licence: "the MIT licence"
-legal_note: "Your library is an independent open-source project."
+legal_note: "Syntax is an independent open-source project."
 assurance_data_title: "Your data never leaves your machine."
 assurance_data: "The library, the command line and the editor tools run locally, and the playground runs inside your tab."
 assurance_input_title: "Built for untrusted input."
@@ -188,7 +188,7 @@ doc.set("version", "1.2.0")?;
 
 <section class="section" aria-labelledby="body-heading">
   <div class="container prose">
-    <h2 id="body-heading" class="visually-hidden">About Your library</h2>
+    <h2 id="body-heading" class="visually-hidden">About Syntax</h2>
 
 ## Why it exists
 
@@ -196,7 +196,7 @@ Configuration is code that nobody tests. It is read at start-up, trusted and
 acted on. When the parser gets it wrong, the failure looks like a business
 decision. So the parser has to be right, every time, everywhere.
 
-Your library starts from the specification, runs every official test case on
+Syntax starts from the specification, runs every official test case on
 every change and caps every limit a hostile document could exploit. Then it
 takes that one parser everywhere people meet the format: a service, a build
 pipeline, an editor and a browser tab.

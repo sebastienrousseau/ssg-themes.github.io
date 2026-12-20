@@ -1,8 +1,8 @@
 ---
 name: "Kaishi"
 short_name: "KA"
-title: "Features — Kaishi"
-description: "Everything included in the Kaishi theme, and the things it deliberately leaves out."
+title: "Features and omissions | Kaishi starter theme"
+description: "Everything included in the Kaishi starter theme, what comes from the generator rather than the theme, and what it deliberately leaves out."
 keywords: "kaishi features, ssg theme features"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -37,6 +37,15 @@ locale_path: "/kaishi/"
 base_path: "/kaishi/"
 en_current: ' aria-current="true"'
 fr_current: ""
+ui_skip: "Skip to main content"
+ui_menu: "Menu"
+ui_about: "About"
+ui_contact: "Contact"
+ui_product: "Product"
+ui_company: "Company"
+ui_feeds: "Feeds"
+ui_sitemap: "Sitemap"
+ui_licence: "Released under the MIT licence."
 translation_key: "features"
 slug_about: "about"
 slug_contact: "contact"
@@ -45,8 +54,8 @@ slug_features: "features"
 
 ## From the theme
 
-- Five page layouts sharing one `base.html` through template inheritance
-- Header, footer and navigation as partials — one file to edit, not five
+- Six page layouts sharing one `base.html` through template inheritance
+- Header, footer and navigation as partials: one file to edit, not six
 - A token-based colour system with light and dark palettes, both gated
 - A navigation disclosure that works with keyboard and pointer
 - A contact form that posts to an endpoint you configure

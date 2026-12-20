@@ -54,10 +54,15 @@ label_menu: "Menu"
 label_nav: "Navigation principale"
 label_mode: "Thème de couleur"
 label_top: "Retour en haut"
-title: "Scaffold : du CSS accessible en une feuille de style"
-description: "Your Framework est un petit framework CSS accessible : une feuille de style, des couches de cascade, des jetons clairs et sombres, la prise en charge de la droite vers la gauche et aucun JavaScript."
+title: "Scaffold | Thème de documentation de framework CSS pour SSG"
+description: "Un thème de documentation pour framework CSS : barre vitrée, carte de contenu unique, pages contact et hors ligne, AAA clair et sombre, toute langue."
 keywords: "framework css, css accessible, couches de cascade, mode sombre, jetons de design"
 layout: "index"
+label_credit: "Fait avec ❤️ à Londres. Construit avec"
+label_and: "et"
+label_light: "Clair"
+label_dark: "Sombre"
+label_system: "Système"
 translation_key: "index"
 slug: "index"
 eyebrow: "Framework CSS"
@@ -65,7 +70,7 @@ headline: "Du CSS accessible en une feuille de style"
 lead: "Des couches de cascade, des jetons clairs et sombres, des mises en page de droite à gauche et aucun JavaScript. Ajoutez un lien et écrivez votre HTML."
 ---
 
-Your Framework met en forme du HTML simple et sémantique. Ajoutez une feuille
+Scaffold met en forme du HTML simple et sémantique. Ajoutez une feuille
 de style à une page : titres, formulaires, tableaux et boutons sont prêts, en
 clair comme en sombre, dans toutes les langues.
 
@@ -87,4 +92,5 @@ clair comme en sombre, dans toutes les langues.
 ## Pensé pour toutes les langues
 
 Chaque libellé de ces pages vient du front matter : un site peut publier la
-même documentation dans autant de langues qu’il le souhaite.
+même documentation dans autant de langues qu’il le souhaite, y compris
+les écritures de droite à gauche.

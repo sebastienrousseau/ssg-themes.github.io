@@ -1,8 +1,8 @@
 ---
 name: "Kaishi"
 short_name: "KA"
-title: "Contact — Kaishi"
-description: "Get in touch about the Kaishi theme for SSG: ask a question, report an issue, or request a custom build. Includes response times and studio contact details."
+title: "Questions about Kaishi | Kaishi starter theme"
+description: "Ask whether the Kaishi starter theme suits your project, report a problem or request an adaptation, and see how its contact form is set up."
 keywords: "kaishi contact"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -38,15 +38,37 @@ locale_path: "/kaishi/"
 base_path: "/kaishi/"
 en_current: ' aria-current="true"'
 fr_current: ""
+ui_skip: "Skip to main content"
+ui_menu: "Menu"
+ui_about: "About"
+ui_contact: "Contact"
+ui_product: "Product"
+ui_company: "Company"
+ui_feeds: "Feeds"
+ui_sitemap: "Sitemap"
+ui_licence: "Released under the MIT licence."
+ui_form_name: "Your name"
+ui_form_email: "Email address"
+ui_form_hint: "Used only to reply to this enquiry."
+ui_form_message: "Message"
+ui_form_send: "Send enquiry"
 translation_key: "contact"
 slug_about: "about"
 slug_contact: "contact"
 slug_features: "features"
 ---
 
+## Before you write
+
+Say what you are building, who it is for and which other themes you have
+looked at. A question about a bug is quicker to answer with the page, the
+browser and what you expected to see.
+
+## Setting up the form
+
 Set `form_action` in `content/contact.md` to your own endpoint before
-deploying. Any service accepting a standard `POST` works — this form ships
-no JavaScript, so it degrades to a plain browser submission.
+deploying. Any service accepting a standard `POST` works. The form ships no
+JavaScript, so it degrades to a plain browser submission.
 
 Nothing you type here is stored by the theme, and no third-party script
 runs on this page.

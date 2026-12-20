@@ -1,8 +1,8 @@
 ---
 name: "Kaishi"
 short_name: "KA"
-title: "About — Kaishi"
-description: "How Kaishi is structured, what it targets, and how to customise it."
+title: "How Kaishi is built | Kaishi starter theme"
+description: "How the Kaishi starter theme is structured, the two files you will edit, how a colour change is verified and which browsers it supports."
 keywords: "kaishi about, theme architecture, customisation"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -37,6 +37,15 @@ locale_path: "/kaishi/"
 base_path: "/kaishi/"
 en_current: ' aria-current="true"'
 fr_current: ""
+ui_skip: "Skip to main content"
+ui_menu: "Menu"
+ui_about: "About"
+ui_contact: "Contact"
+ui_product: "Product"
+ui_company: "Company"
+ui_feeds: "Feeds"
+ui_sitemap: "Sitemap"
+ui_licence: "Released under the MIT licence."
 translation_key: "about"
 slug_about: "about"
 slug_contact: "contact"
@@ -48,12 +57,13 @@ slug_features: "features"
 ```
 themes/kaishi/
 ├── ssg.toml            site name, description, base URL
-├── content/            page copy as Markdown
+├── content/            page copy as Markdown, French in content/fr/
 └── _layouts/
     ├── base.html       document shell, declares the `main` block
     ├── header.html     navigation partial
     ├── footer.html     footer partial
-    ├── index.html      each page layout extends base
+    ├── index.html      home page; about, features, contact,
+    │                   page and 404 layouts extend base the same way
     └── styles.css      the entire design system
 ```
 
@@ -63,15 +73,15 @@ themes/kaishi/
 wrong is how a site ends up publishing an `llms.txt` that reads
 "MySsgSite" and JSON-LD pointing at `127.0.0.1`.
 
-`_layouts/styles.css` opens with a `@layer tokens` block holding every
-colour, type step and spacing value. Change `--accent` there and the whole
-theme follows.
+`_layouts/styles.css` declares its cascade layers first, then a
+`@layer tokens` block holding every colour, type step and spacing value.
+Change `--accent` there and the whole theme follows.
 
 ## Verifying a change
 
 Run `make check` from the repository root. It parses the token blocks and
-asserts every declared pair against its WCAG target — 7:1 for text, 3:1 for
-borders and the focus ring — in both light and dark. A failing token is a
+asserts every declared pair against its WCAG target, 7:1 for text and 3:1
+for borders and the focus ring, in both light and dark. A failing token is a
 failing build, not a warning.
 
 ## Browser targets

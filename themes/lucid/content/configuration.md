@@ -40,11 +40,11 @@ footer_note: "A documentation theme for Static Site Generator, published under M
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT or Apache-2.0."
 screenshot_alt: "The Lucid documentation theme, showing side navigation, a reading column and an in-page contents list."
 translation_key: "config"
-title: "Configuration — Lucid"
-description: "Configure navigation, locales and colour tokens in the Lucid documentation theme."
+title: "Configuration reference | Lucid documentation theme"
+description: "Configure the Lucid documentation theme: front-matter labels for every visible string, new languages by directory and AAA-checked colour tokens."
 keywords: "configure lucid theme, ssg i18n, documentation navigation"
 eyebrow: "Reference"
-headline: "Configuration"
+headline: "Configure Lucid"
 lead: "Every visible string in Lucid comes from front matter rather than from markup, which is what makes a new language a directory rather than a fork."
 toc_1: "Front matter"
 toc_1_id: "front-matter"
@@ -87,7 +87,7 @@ locales = ["en", "fr", "de"]
 url_prefix = "sub_path"
 ```
 
-Then add `content/de/` with one file per page. Every page carries a `translation_key`, and pages sharing a key are treated as translations of each other, which is how `hreflang` alternates are emitted. The repository's own validation fails the build if a key does not resolve in every declared locale — a half-translated site is a build error, not a surprise for a reader.
+Then add `content/de/` with one file per page. Every page carries a `translation_key`, and pages sharing a key are treated as translations of each other, which is how `hreflang` alternates are emitted. The repository's own validation fails the build if a key does not resolve in every declared locale: a half-translated site is a build error, not a surprise for a reader.
 
 The default locale is served from the root and every other locale from its own prefix, so `/`, `/fr/` and `/de/` are all real paths with real alternates.
 

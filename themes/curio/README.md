@@ -1,8 +1,10 @@
 # Curio
 
-Curio is an AI shopping-assistant theme for Static Site Generator. It
-translates oversized commerce type and modular recommendation cards into an
-original, transparent product experience.
+Curio is an AI shopping-assistant theme for Static Site Generator. It sets
+oversized commerce type, a sample question box, collection and product cards
+and three plans around one hero photograph, with room for the reasons behind
+every recommendation, in English and French. The service, products and
+prices are fictional sample content.
 
 ![Curio screenshot](images/screenshot.png)
 

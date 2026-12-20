@@ -3,7 +3,7 @@ name: "Syntax"
 short_name: "Syntax"
 theme_color: "#ffffff"
 title: "Migration guide: move to Syntax"
-description: "Move from another parser to Your library in one change, with the same functions and clear notes on what differs."
+description: "Move from another parser to Syntax in one change, with the same functions and clear notes on what differs."
 keywords: "parser library, playground, documentation"
 author: "Your name"
 date: "2026-12-01"
@@ -32,7 +32,7 @@ owner: "Your name"
 owner_url: "https://example.com/"
 release: "v1.2.0"
 licence: "the MIT licence"
-legal_note: "Your library is an independent open-source project."
+legal_note: "Syntax is an independent open-source project."
 assurance_data_title: "Your data never leaves your machine."
 assurance_data: "The library, the command line and the editor tools run locally, and the playground runs inside your tab."
 assurance_input_title: "Built for untrusted input."
@@ -42,7 +42,7 @@ assurance_licence: "MIT, with no account, API key or licence server."
 ---
 ## The change
 
-Replace the old dependency with Your library. The functions you call keep
+Replace the old dependency with Syntax. The functions you call keep
 their names and their arguments.
 
 ## What differs

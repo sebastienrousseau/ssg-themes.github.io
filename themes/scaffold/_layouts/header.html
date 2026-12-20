@@ -21,9 +21,9 @@
       <span data-ssg-search></span>
     </nav>
 
-    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{#if label_light}}{{label_light}}{{else}}Light{{/if}}" data-label-dark="{{#if label_dark}}{{label_dark}}{{else}}Dark{{/if}}">
       <span class="visually-hidden">{{#if label_mode}}{{label_mode}}{{else}}Colour theme{{/if}}:</span>
-      <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="{{#if label_system}}{{label_system}}{{else}}System{{/if}}">{{#if label_system}}{{label_system}}{{else}}System{{/if}}</span>
       <span class="theme-icon" aria-hidden="true"></span>
     </button>
   </div>

@@ -1,8 +1,9 @@
 ---
-title: "Contact — Covenant"
-description: "How to reach the Covenant team, what to include so the answer is useful, and how long a reply takes."
-keywords: "covenant contact, enquiries"
+title: "Speak with the team | Covenant private equity theme"
+description: "How to reach the Covenant Capital team about co-investment, reporting or a partnership, what to include and how long a reply takes."
+keywords: "Covenant contact, co-investment enquiry, investor reporting"
 layout: "contact"
+label_skip: "Skip to main content"
 translation_key: "contact"
 name: "Covenant"
 short_name: "CO"
@@ -18,7 +19,7 @@ form_origin: "https://example.com"
 theme_style: "style-covenant"
 theme_colour: "#090909"
 brand_mark: "C"
-footer_note: "Patient ownership, operational discipline and accountable partnership."
+footer_note: "Patient ownership, operational discipline and accountable partnership. Covenant Capital is a fictional firm; nothing here is investment advice."
 cta_primary: "Speak with the team"
 locale_path: "/covenant/"
 base_path: "/covenant/"
@@ -33,12 +34,12 @@ label_theme_light: "Light"
 label_theme_dark: "Dark"
 label_theme_system: "System"
 label_explore: "Explore"
-label_start: "Start a conversation"
+label_start: "Speak with the team"
 label_demo_content: "Demonstration content."
 label_made_with: "Made with SSG"
-nav_services: "Services"
-nav_work: "Work"
-nav_work_long: "Selected work"
+nav_services: "Strategies"
+nav_work: "Case study"
+nav_work_long: "Portfolio case study"
 nav_about: "About"
 nav_contact: "Contact"
 slug_about: "about"
@@ -54,12 +55,18 @@ label_form_message: "Message"
 label_form_send: "Send message"
 ---
 
-## How to reach us
+## How to reach the firm
 
-Write to [hello@example.com](mailto:hello@example.com) with the company or fund in the subject line. Reporting requests are answered within five working days.
+Write to [hello@example.com](mailto:hello@example.com) with the company or
+fund in the subject line. Reporting requests are answered within five working
+days.
 
 ## Before you write
 
-Co-investment enquiries need the mandate size and the sectors in scope. Reporting requests should name the period and the entity.
+Co-investment enquiries need the mandate size and the sectors in scope.
+Reporting requests should name the period and the entity. Management teams
+looking for a partner can send a two-page summary of the business.
 
-The form posts to `form_action` in this page's front matter. Replace it with your own endpoint, and set `form_origin` to that endpoint's origin, before you publish.
+The form posts to `form_action` in this page's front matter. Replace it with
+your own endpoint, and set `form_origin` to that endpoint's origin, before
+you publish.

@@ -1,8 +1,8 @@
 ---
 name: "Kaishi"
 short_name: "KA"
-title: "À propos — Kaishi"
-description: "Comment Kaishi est structuré, ce qu'il vise et comment le personnaliser."
+title: "Comment Kaishi est construit | thème Kaishi"
+description: "La structure du thème de départ Kaishi, les deux fichiers à modifier, la vérification d'un changement de couleur et les navigateurs visés."
 keywords: "kaishi about, theme architecture, customisation"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_about: "true"
 eyebrow: "À propos"
 headline: "Comment Kaishi est construit"
-lead: "L'architecture en bref, et le fichier que vous modifierez réellement."
+lead: "L'architecture en bref, et les deux fichiers que vous modifierez réellement."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -37,44 +37,56 @@ locale_path: "/kaishi/fr/"
 base_path: "/kaishi/"
 en_current: ""
 fr_current: ' aria-current="true"'
+ui_skip: "Aller au contenu principal"
+ui_menu: "Menu"
+ui_about: "À propos"
+ui_contact: "Contact"
+ui_product: "Produit"
+ui_company: "Le projet"
+ui_feeds: "Flux"
+ui_sitemap: "Plan du site"
+ui_licence: "Publié sous licence MIT."
 translation_key: "about"
 slug_about: "a-propos"
 slug_contact: "contact"
 slug_features: "fonctionnalites"
 ---
+
 ## Structure
 
 ```
 themes/kaishi/
-├── ssg.toml            site name, description, base URL
-├── content/            page copy as Markdown
+├── ssg.toml            nom du site, description, URL de base
+├── content/            textes des pages en Markdown, le français dans content/fr/
 └── _layouts/
-    ├── base.html       document shell, declares the `main` block
-    ├── header.html     navigation partial
-    ├── footer.html     footer partial
-    ├── index.html      each page layout extends base
-    └── styles.css      the entire design system
+    ├── base.html       coque du document, déclare le bloc `main`
+    ├── header.html     partiel de navigation
+    ├── footer.html     partiel de pied de page
+    ├── index.html      page d'accueil ; les gabarits about, features,
+    │                   contact, page et 404 étendent base de la même façon
+    └── styles.css      tout le système de design
 ```
 
-## The two files you will edit
+## Les deux fichiers que vous modifierez
 
-`ssg.toml` carries the site name, description and base URL. Getting this
-wrong is how a site ends up publishing an `llms.txt` that reads
-"MySsgSite" and JSON-LD pointing at `127.0.0.1`.
+`ssg.toml` porte le nom du site, sa description et son URL de base. C'est en
+le négligeant qu'un site finit par publier un `llms.txt` qui annonce
+« MySsgSite » et un JSON-LD qui pointe vers `127.0.0.1`.
 
-`_layouts/styles.css` opens with a `@layer tokens` block holding every
-colour, type step and spacing value. Change `--accent` there and the whole
-theme follows.
+`_layouts/styles.css` déclare d'abord ses couches de cascade, puis un bloc
+`@layer tokens` qui contient chaque couleur, chaque pas typographique et
+chaque espacement. Modifiez `--accent` à cet endroit et tout le thème suit.
 
-## Verifying a change
+## Vérifier une modification
 
-Run `make check` from the repository root. It parses the token blocks and
-asserts every declared pair against its WCAG target — 7:1 for text, 3:1 for
-borders and the focus ring — in both light and dark. A failing token is a
-failing build, not a warning.
+Lancez `make check` depuis la racine du dépôt. La commande lit les blocs de
+jetons et vérifie chaque paire déclarée par rapport à sa cible WCAG, 7:1 pour
+le texte et 3:1 pour les bordures et l'anneau de focus, en mode clair comme
+en mode sombre. Un jeton qui échoue fait échouer la construction : ce n'est
+pas un simple avertissement.
 
-## Browser targets
+## Navigateurs visés
 
-Cascade layers, container queries and `:focus-visible`: Chrome 111+,
-Firefox 128+, Safari 16.4+. Older browsers receive readable unstyled
-content rather than a broken layout.
+Couches de cascade, requêtes de conteneur et `:focus-visible` : Chrome 111+,
+Firefox 128+, Safari 16.4+. Les navigateurs plus anciens reçoivent un contenu
+lisible sans mise en forme plutôt qu'une mise en page cassée.

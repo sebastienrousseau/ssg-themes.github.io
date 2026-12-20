@@ -49,14 +49,14 @@ foot_c_1_label: "English"
 foot_c_1_url: "/"
 foot_c_2_label: "Français"
 foot_c_2_url: "/fr/"
-title: "Contact the Scaffold team"
-description: "Questions, bug reports and feature ideas for Your Framework: send a message with the form, and expect a reply within two working days."
+title: "Contact the team | Scaffold CSS framework"
+description: "Questions, bug reports and feature ideas for Scaffold: send a message with the form, and expect a reply within two working days."
 keywords: "contact, support, feedback"
 layout: "contact"
 translation_key: "contact"
 slug: "contact"
 eyebrow: "Contact"
-headline: "Get in touch"
+headline: "Write to the Scaffold team"
 lead: "Questions, bug reports and ideas are all welcome."
 form_action: "https://example.com/contact"
 form_heading: "Send a message"
@@ -70,3 +70,8 @@ form_submit_label: "Send message"
 
 Questions, bug reports and ideas are all welcome: use the form below.
 
+## What helps us answer
+
+For a bug, name the component, the browser and its version, and whether the
+page is in a right-to-left language. For an idea, describe the HTML you are
+writing and what you expected Scaffold to do with it.

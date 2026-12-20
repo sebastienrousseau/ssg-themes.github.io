@@ -1,5 +1,5 @@
 ---
-title: "Requirements | Your Guide"
+title: "Requirements before you start | Your Guide"
 description: "The hardware, the installation media and the backups you need before you start, and how to check each one in a few minutes."
 keywords: "requirements, hardware, backup"
 layout: "doc"

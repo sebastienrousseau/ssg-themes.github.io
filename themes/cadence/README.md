@@ -1,8 +1,9 @@
 # Cadence
 
-Cadence is a performance-cycling theme for Static Site Generator. It translates
-cinematic road energy and technical product storytelling into an original,
-image-free composition.
+Cadence is a performance-cycling theme for Static Site Generator. It pairs
+two riding photographs with a CSS glow, oversized type, a three-bike range
+with one key figure each and a fitting call, in English and French. The
+maker, bikes and figures are fictional sample content.
 
 ![Cadence screenshot](images/screenshot.png)
 

@@ -1,9 +1,9 @@
 ---
 name: "Hearth"
 short_name: "HE"
-title: "About — Hearth"
-description: "The material transparency and inclusive catalogue principles behind the Hearth furniture theme."
-keywords: "about Hearth theme, accessible furniture catalogue"
+title: "About the theme | Hearth furniture catalogue theme"
+description: "What the Hearth furniture catalogue theme is for, how it pairs photographs with CSS-drawn icons, and why it puts sizes and care first."
+keywords: "Hearth theme, furniture catalogue design, accessible shop"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "page"
@@ -17,11 +17,11 @@ form_origin: "https://example.com"
 theme_style: "style-hearth"
 theme_colour: "#7b3f00"
 brand_mark: "H"
-footer_note: "Useful furniture, honest materials and rooms made to be lived in."
-cta_primary: "Explore the collection"
+footer_note: "Useful furniture, honest materials and rooms made to be lived in. Hearth is a fictional maker."
+cta_primary: "Ask about a piece"
 eyebrow: "About Hearth"
 headline: "Good furniture explains itself."
-lead: "Hearth pairs an airy catalogue composition with the practical information people need before a large purchase."
+lead: "Hearth pairs an airy catalogue with the practical information people need before a large purchase."
 locale_path: "/hearth/"
 base_path: "/hearth/"
 en_current: ' aria-current="true"'
@@ -35,34 +35,49 @@ label_theme_light: "Light"
 label_theme_dark: "Dark"
 label_theme_system: "System"
 label_explore: "Explore"
-label_start: "Start a conversation"
+label_start: "Ask the workshop"
 label_demo_content: "Demonstration content."
 label_made_with: "Made with SSG"
-nav_services: "Services"
-nav_work: "Work"
-nav_work_long: "Selected work"
+nav_services: "Materials"
+nav_work: "Reviews"
+nav_work_long: "What owners say"
 nav_about: "About"
 nav_contact: "Contact"
 slug_about: "about"
 slug_contact: "contact"
+label_skip: "Skip to main content"
 translation_key: "about"
 ---
 
-## An image-free furniture study
+## What Hearth is for
 
-The upholstered form in the hero is drawn with CSS, inspired by the quiet scale
-of contemporary catalogue photography without reproducing a particular product.
-Real product imagery can be added with intrinsic dimensions and descriptive
-alternatives.
+Hearth is a catalogue theme for furniture makers, upholsterers and interior
+studios. The home page opens on a room-scale photograph under the maker's
+name, then offers five shop-by-room links, a craft story with a second
+photograph, three material cards and an owner's review.
 
-## Information before conversion
+## Photographs and drawn icons
 
-Dimensions, materials, access requirements, delivery, returns and care belong
-close to the product. The theme avoids hiding them behind interaction or making
-the purchase control the only obvious route.
+The two photographs are served in sizes from 320 to 1,200 pixels wide with
+their dimensions set, so the page holds still as they load. The room icons
+and material swatches are drawn in CSS, so a new range can be laid out before
+its photography is ready.
 
-## Comfortable at every viewport
+## Information before the basket
 
-Layouts collapse into a clear single reading order on small screens and remain
-bounded on wide displays. Text spacing, focus and contrast survive zoom and user
-preferences.
+Dimensions, materials, delivery, returns and care belong next to the piece.
+The theme never hides them behind hover or makes the buy button the only
+clear route on the page.
+
+## Comfortable at every size
+
+Layouts fold into one reading order on small screens and stay bounded on wide
+ones. Text spacing, focus and contrast survive 400% zoom and user
+preferences, and the colour pairs are checked at WCAG AAA by the gallery's
+contrast gate.
+
+## The sample brand
+
+Hearth, its pieces and the review on the home page are invented for this
+demonstration. Replace them with your own range and with reviews you have
+permission to publish.

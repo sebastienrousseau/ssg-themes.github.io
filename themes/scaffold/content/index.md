@@ -49,9 +49,9 @@ foot_c_1_label: "English"
 foot_c_1_url: "/"
 foot_c_2_label: "Français"
 foot_c_2_url: "/fr/"
-title: "Scaffold | Minimal CSS documentation starter template for SSG"
-description: "Start a documentation site with restrained typography, language navigation and a focused overview of an accessible CSS toolkit."
-keywords: "css framework, accessible css, cascade layers, dark mode, design tokens"
+title: "Scaffold | CSS framework documentation theme for SSG"
+description: "A documentation theme for a CSS framework: a glass top bar, one content card, contact and offline pages, light and dark AAA colour, any language."
+keywords: "CSS framework documentation theme, accessible CSS, SSG theme, multilingual docs"
 layout: "index"
 translation_key: "index"
 slug: "index"
@@ -60,7 +60,7 @@ headline: "Accessible CSS in one stylesheet"
 lead: "Cascade layers, light and dark tokens, right-to-left layouts and no JavaScript. Add one link and start writing HTML."
 ---
 
-Your Framework styles plain, semantic HTML. Add one stylesheet to a page and
+Scaffold styles plain, semantic HTML. Add one stylesheet to a page and
 headings, forms, tables and buttons look finished, in light and dark, in any
 language.
 

@@ -1,10 +1,10 @@
 ---
-title: "Changelog | Your Guide"
+title: "Changelog: guide and script changes | Your Guide"
 description: "Every change to the guide and its scripts, newest first, so you can see what moved since you last followed a page."
 keywords: "changelog, release notes"
 layout: "page"
 schema_type: "Article"
-headline: "Changelog"
+headline: "Guide changelog"
 date: "2026-12-08"
 language: "en-GB"
 locale: "en_GB"
