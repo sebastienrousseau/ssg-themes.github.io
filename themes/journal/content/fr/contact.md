@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Contacter les mainteneurs | Journal"
-description: "Envoyez une question ou un avis sur Journal. Les problèmes de sécurité se signalent en privé, comme l'explique la page sécurité."
+title: "Écrire aux mainteneurs de la bibliothèque | Journal"
+description: "Où envoyer une question sur Journal : un ticket pour les bogues et les destinations, une adresse privée pour les failles, le formulaire sinon."
 keywords: "contact, assistance, avis"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Nous écrire"
-lead: "Pour les bogues et les demandes de fonctionnalités, le suivi des tickets joint les mainteneurs et aide la personne suivante qui se pose la même question."
+headline: "Parler aux mainteneurs de Journal"
+lead: "Choisissez le canal adapté à votre message : il arrivera à la bonne personne et aidera le lecteur suivant."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
@@ -64,6 +64,12 @@ footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 form_action: "https://example.com/forms/contact"
 ---
-- **Bogues et demandes de fonctionnalités :** ouvrez un ticket dans le [dépôt du code source](https://example.com/your-library/source/).
-- **Problèmes de sécurité :** signalez-les en privé, comme l'explique la [page sécurité](/fr/security/). N'utilisez ni ce formulaire ni un ticket public.
-- **Tout le reste :** utilisez le formulaire ci-dessous, ou écrivez à hello@example.com.
+- **Un enregistrement a disparu, ou une destination se comporte mal :**
+  ouvrez un ticket dans le [dépôt du code source de Journal](https://example.com/your-library/source/),
+  en précisant le format et la destination utilisés.
+- **Une vulnérabilité, ou des données personnelles qui échappent au
+  masquage :** signalez-la en privé, comme l'explique la
+  [page sécurité](/fr/security/). N'utilisez ni ce formulaire ni un ticket
+  public.
+- **Tout le reste :** envoyez le formulaire ci-dessous, ou écrivez à
+  hello@example.com.

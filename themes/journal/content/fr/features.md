@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Fonctionnalités | Journal"
-description: "Ce que fait Journal : journalisation hors du fil appelant, formats structurés, journaux du système, masquage, export OpenTelemetry, serveur MCP et outils en ligne de commande."
+title: "Fonctionnalités de la bibliothèque | Journal"
+description: "Ce que fait Journal : journalisation hors du fil appelant, formats structurés, journaux du système, masquage, export OpenTelemetry et serveur MCP."
 keywords: "journalisation structurée, formats de sortie, masquage, opentelemetry, mcp"
 author: "SSG Theme Suite"
 date: "2026-12-08"

@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Changelog | Journal"
-description: "What changed in each release of Journal. Sample entries."
+title: "Release history of the logging library | Journal"
+description: "Sample release notes for Journal: the MCP server, OpenTelemetry export, redaction before every sink and the first stable ring-buffer engine."
 keywords: "changelog, release notes"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Changelog"
-headline: "What changed"
-lead: "The notable changes in each release, newest first."
+headline: "Journal release history"
+lead: "Notable changes to the library, newest release first."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
@@ -63,18 +63,20 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-These entries are samples that show the format.
+These entries are sample content that shows how a release history reads.
 
 ## Unreleased
 
-- Added: an MCP server for AI agents.
+- Added: an MCP server that lets AI agents tail, filter and search log
+  files.
 
 ## 1.1.0
 
 - Added: export to an OpenTelemetry Collector over OTLP/HTTP.
-- Changed: redaction runs before a record reaches any sink.
+- Changed: redaction now runs before a record reaches any sink, files
+  included.
 
 ## 1.0.0
 
 - First stable release: the ring-buffer engine, JSON and logfmt output, and
-  the system sinks.
+  the journald and unified-log sinks.

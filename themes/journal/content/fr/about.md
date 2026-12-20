@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "À propos de Journal | Journal"
-description: "Qui maintient Journal, la bibliothèque de journalisation, comment elle est versionnée et où se trouve son code source."
+title: "Qui maintient la bibliothèque | Journal"
+description: "Qui écrit Journal, l'exemple de bibliothèque de journalisation structurée, comment ses versions sont numérotées et où trouver son code source."
 keywords: "à propos, bibliothèque de journalisation, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de Journal"
-lead: "Une bibliothèque de journalisation libre, écrite et maintenue au grand jour."
+headline: "Qui développe Journal"
+lead: "Une bibliothèque de journalisation structurée pour Rust, développée en public par une petite équipe de mainteneurs."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
@@ -63,11 +63,11 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Qui développe Journal ?
+## Qui écrit Journal ?
 
-Journal est écrite par les mainteneurs d'Example Co et ses
-contributeurs. Toute personne ayant proposé une modification est créditée
-dans le dépôt.
+Journal est maintenue par l'équipe d'Example Co, une entreprise fictive
+créée pour cet exemple, avec des contributeurs extérieurs. L'historique du
+dépôt crédite chaque personne dont une modification a été intégrée.
 
 ## Le projet en bref
 
@@ -75,12 +75,15 @@ dans le dépôt.
 | :--- | :--- |
 | **Langage** | Rust |
 | **Licence** | MIT |
-| **Code source** | [Le dépôt du code source](https://example.com/your-library/source/) |
-| **Référence de l'API** | [La référence de l'API](https://example.com/your-library/api/) |
-| **Contact** | La [page contact](/fr/contact/) ; les signalements de sécurité comme l'explique la [page sécurité](/fr/security/) |
+| **Code source** | [Dépôt du code source de Journal](https://example.com/your-library/source/) |
+| **Référence de l'API** | [Référence de l'API de Journal](https://example.com/your-library/api/) |
+| **Questions** | La [page contact](/fr/contact/) |
+| **Vulnérabilités** | Signalées en privé, comme l'explique la [page sécurité](/fr/security/) |
 
-## Comment est-elle versionnée ?
+## Comment les versions sont-elles numérotées ?
 
-Journal suit le versionnage sémantique. Les changements incompatibles
-sont listés dans le [journal des modifications](/fr/changelog/) et expliqués
-dans le [guide de migration](/fr/migration/).
+Journal suit le versionnage sémantique. Une version mineure peut ajouter une
+destination, un format ou un type de champ ; seule une version majeure
+modifie l'API des enregistrements. Chaque version est décrite dans
+l'[historique des versions](/fr/changelog/), et ce qui demande un travail de
+votre part figure dans le [guide de migration](/fr/migration/).

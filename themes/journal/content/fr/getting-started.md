@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Démarrage | Journal"
-description: "Ajoutez Journal à un projet Rust et écrivez un premier enregistrement structuré."
+title: "Premiers pas avec les journaux structurés | Journal"
+description: "Ajoutez Journal à un projet Rust, écrivez un premier enregistrement structuré avec des champs typés et choisissez sa destination."
 keywords: "démarrage, journalisation structurée, rust"
 author: "SSG Theme Suite"
 date: "2026-12-08"

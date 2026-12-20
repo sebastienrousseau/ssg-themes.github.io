@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Migration guide | Journal"
-description: "How to move to Journal from another logging library, and between its versions."
+title: "Migrating from a logging facade | Journal"
+description: "How to move existing log calls to Journal through the facade bridge, how levels map, and what changes when you upgrade from 1.0 to 1.1."
 keywords: "migration, logging, upgrade"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Moving to Journal"
-lead: "Keep your existing calls, then move them over at your own pace."
+headline: "Moving your log calls to Journal"
+lead: "Keep the calls you already have, route them through Journal, and rewrite them at your own pace."
 nav_migration: "true"
 brand_name: "Journal"
 brand_id: "your-library"
@@ -64,25 +64,28 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## From a logging facade
+## Routing an existing facade
 
-Turn on the bridge feature and initialise Journal: calls made through
-the facade are forwarded as records, with their level and target.
+Turn on the bridge feature and initialise Journal at start-up. Calls made
+through the logging facade then arrive as Journal records, with their level
+and target kept as fields.
 
-## Level mapping
+## How do levels map?
 
-| Facade level | Journal |
+| Facade level | Journal level |
 | :--- | :--- |
 | `error` | `error` |
 | `warn` | `warn` |
 | `info` | `info` |
 | `debug`, `trace` | `debug`, `trace` |
 
-## From 1.0 to 1.1
+## Moving one module at a time
 
-Nothing breaks. Redaction now runs before every sink, so records written to
-files are scrubbed too.
+Rewrite the calls in one module to the record builder, so they can carry
+typed fields, and leave the rest on the bridge until you reach them.
 
-## Before you upgrade
+## Upgrading from 1.0 to 1.1
 
-Read the [changelog](/changelog/) for the release you are moving to.
+No code changes are needed. Redaction now runs before every sink, so log
+files on disk are scrubbed as well. Check the
+[release history](/changelog/) before each upgrade.

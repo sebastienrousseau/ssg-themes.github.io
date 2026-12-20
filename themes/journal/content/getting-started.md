@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Getting started | Journal"
-description: "Add Journal to a Rust project and write a first structured record."
+title: "Getting started with structured logs | Journal"
+description: "Add Journal to a Rust project, write a first structured record with typed fields and choose where it is written."
 keywords: "getting started, structured logging, rust"
 author: "SSG Theme Suite"
 date: "2026-12-08"

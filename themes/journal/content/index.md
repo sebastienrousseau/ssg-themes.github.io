@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Journal | Structured logging library website template for SSG"
-description: "Show log capture and integration details with developer examples, tests and notes on the platforms the library supports."
+title: "Journal | Structured logging library website theme"
+description: "Journal is an SSG theme for a logging library's website, shown with a sample Rust library that formats and writes records off the calling thread."
 keywords: "logging library, structured logging, json logs, opentelemetry, rust"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -167,7 +167,7 @@ a background thread formats it and writes it to the sink you chose.
 ## What else is in the box?
 
 Redaction of secrets and personal data, export to an OpenTelemetry
-Collector, an MCP server for AI agents and three command-line tools. The
+Collector, an MCP server for AI agents and two command-line tools. The
 [features page](/features/) covers each one.
 
 ## When is it the wrong choice?
