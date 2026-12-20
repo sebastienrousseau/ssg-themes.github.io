@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Quantum-safe payments: Example Vault white paper"
+title: "Quantum-safe payments | Example Vault"
 description: "Why payment systems that rely on long-lived keys should plan their post-quantum migration now."
 eyebrow: "White papers · Industry paper"
 headline: "Quantum-safe payments"
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <div class="whitepaper-doc-abstract">
 <h2>Abstract</h2>
-<p>Why payment systems that rely on long-lived keys should plan their post-quantum migration now. This is sample copy for the Vault theme; a real paper replaces it.</p>
+<p>Payment systems keep some keys for a decade or more: certificate authority roots, issuer keys and firmware-signing keys. A key that must still be trusted when a cryptographically relevant quantum computer exists has to be replaced before that day, not after. Sample paper for the Vault theme: the standards it cites are real, Example Vault is not.</p>
 </div>
 <div class="research-toc-box">
 <h2>Contents</h2>
@@ -50,20 +50,23 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <hr class="section-divider">
 <section id="context" class="research-section">
 <h2>1. Context</h2>
-<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+<p class="lead-text">Card, account and interbank systems rely on RSA and elliptic-curve signatures and key agreement, which Shor's algorithm breaks. Symmetric ciphers such as AES are only weakened, and AES-256 keeps an ample margin.</p>
+<p>Replacing a root key in a payment network takes years: new keys must reach terminals, cards, gateways and partners, often through certification cycles. That lead time, not the arrival date of a quantum computer, sets the deadline.</p>
 </section>
 <hr class="section-divider">
 <section id="approach" class="research-section">
 <h2>2. Approach</h2>
-<p>Describe the architecture or method, with its limits next to it.</p>
+<p>List every asymmetric key with its owner, algorithm and the date until which it must stay trusted. Keys whose trust period runs past the migration dates in the <a href="/whitepapers/migration-horizon/">migration horizon note</a> come first.</p>
+<p>For key establishment, adopt hybrid X25519 + ML-KEM so a flaw in either algorithm alone does not expose traffic. For signatures, plan ML-DSA (FIPS 204) alongside the classical algorithm until every verifier understands it.</p>
+<p>Limit: this paper does not cover card-scheme or regulator requirements, which each network publishes for itself.</p>
 </section>
 <hr class="section-divider">
 <section id="takeaways" class="research-section">
 <h2>3. Takeaways</h2>
 <ul>
-<li>Inventory first: know where cryptography is used.</li>
-<li>Prioritise data with a long confidentiality lifetime.</li>
-<li>Adopt hybrid key establishment before retiring classical paths.</li>
+<li>Rank keys by how long they must stay trusted, not by how many systems use them.</li>
+<li>Start with the keys that take longest to roll out, such as roots and firmware signing.</li>
+<li>Leave AES-256 in place; spend the effort on RSA and elliptic-curve keys.</li>
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Quantum-safe payments&rdquo;, Example Vault white papers, 2026.</p>

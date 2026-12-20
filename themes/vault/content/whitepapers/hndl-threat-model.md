@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Harvest now, decrypt later: Example Vault white paper"
+title: "Harvest now, decrypt later | Example Vault"
 description: "A threat model for recorded traffic and the hybrid key establishment that counters it."
 eyebrow: "White papers · Threat model"
 headline: "Harvest now, decrypt later"
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <div class="whitepaper-doc-abstract">
 <h2>Abstract</h2>
-<p>A threat model for recorded traffic and the hybrid key establishment that counters it. This is sample copy for the Vault theme; a real paper replaces it.</p>
+<p>An adversary can record encrypted traffic today and decrypt it once a quantum computer can break the key exchange. This threat model explains who is exposed and why hybrid key establishment is the counter. Sample paper for the Vault theme: the standards it cites are real, Example Vault is not.</p>
 </div>
 <div class="research-toc-box">
 <h2>Contents</h2>
@@ -50,20 +50,23 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <hr class="section-divider">
 <section id="context" class="research-section">
 <h2>1. Context</h2>
-<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+<p class="lead-text">The attack needs no access to your systems now: only a copy of the traffic. Data is exposed if its confidentiality must last longer than the time until such a computer exists, plus the time your migration takes.</p>
+<p>Health records, legal files and state secrets have long lifetimes. Session tokens that expire in minutes do not.</p>
 </section>
 <hr class="section-divider">
 <section id="approach" class="research-section">
 <h2>2. Approach</h2>
-<p>Describe the architecture or method, with its limits next to it.</p>
+<p>Classify data by how long it must stay confidential, then find where it crosses networks under RSA or elliptic-curve key exchange.</p>
+<p>Move those links to hybrid key establishment, X25519 combined with ML-KEM, which the service supports. Recorded traffic then stays protected unless both algorithms fall.</p>
+<p>Limit: hybrid key establishment protects confidentiality only. Signatures and authentication need their own migration, but recorded traffic does not make them urgent in the same way.</p>
 </section>
 <hr class="section-divider">
 <section id="takeaways" class="research-section">
 <h2>3. Takeaways</h2>
 <ul>
-<li>Inventory first: know where cryptography is used.</li>
-<li>Prioritise data with a long confidentiality lifetime.</li>
-<li>Adopt hybrid key establishment before retiring classical paths.</li>
+<li>Confidentiality lifetime decides priority.</li>
+<li>Key exchange comes before signatures for this threat.</li>
+<li>Hybrid keeps today's security while adding post-quantum protection.</li>
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Harvest now, decrypt later&rdquo;, Example Vault white papers, 2026.</p>

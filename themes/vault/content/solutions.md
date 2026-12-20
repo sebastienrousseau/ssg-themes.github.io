@@ -1,7 +1,7 @@
 ---
 layout: "page"
-title: "Solutions: Example Vault"
-description: "What each part of Example Vault does today, and what it does not."
+title: "Solutions and their stated limits | Example Vault"
+description: "What each of the six building blocks of Example Vault does today, from post-quantum algorithms to field encryption, and what it does not do."
 eyebrow: "For banks · Solutions"
 headline: "What it does today, and what it does not."
 lead: "Six building blocks, each with its limits stated next to it."

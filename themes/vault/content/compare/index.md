@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Compare options: Example Vault"
+title: "Compare self-hosting with the alternatives | Example Vault"
 description: "How a self-hosted cryptography service differs from hosted platforms, settlement networks and public ledgers."
 eyebrow: "Compare options"
 headline: "Self-hosted, or hosted?"
@@ -29,7 +29,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <!-- SPDX-License-Identifier: MIT -->
 
 <div class="card institutional-highlight-card">
-<p class="institutional-highlight-text"><strong>In short:</strong> Example Vault runs post-quantum key establishment, signatures and key management inside your own infrastructure. The alternatives below trade that control for an operated service.</p>
+<p class="institutional-highlight-text"><strong>In short:</strong> Example Vault runs post-quantum key establishment, signatures and key management inside your own infrastructure. The alternatives below solve related problems with different custody and operating models.</p>
 </div>
 <div class="table-responsive">
 <table class="comparison-table">
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <tbody>
 <tr><td class="col-highlight"><strong>Example Vault</strong></td><td class="col-highlight">Self-hosted</td><td class="col-highlight">Your own infrastructure</td></tr>
 <tr><td>Hosted custody platform</td><td>Provider-held keys</td><td>Usage or asset-based fees</td></tr>
-<tr><td>Settlement network</td><td>Operator-held collateral</td><td>Volume-based fees</td></tr>
+<tr><td>Settlement network</td><td>Operator and members each hold their own keys</td><td>Volume-based fees</td></tr>
 <tr><td>MPC wallet platform</td><td>Shares held by the platform and you</td><td>Subscription fees</td></tr>
 <tr><td>Public ledger</td><td>Self-held keys on a public network</td><td>Network fees</td></tr>
 </tbody>

@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "The post-quantum migration horizon: Example Vault white paper"
+title: "The post-quantum migration horizon | Example Vault"
 description: "Published migration timelines and how to sequence the work against them."
 eyebrow: "White papers · Strategy note"
 headline: "The post-quantum migration horizon"
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <div class="whitepaper-doc-abstract">
 <h2>Abstract</h2>
-<p>Published migration timelines and how to sequence the work against them. This is sample copy for the Vault theme; a real paper replaces it.</p>
+<p>Governments and standards bodies have published target dates for leaving quantum-vulnerable cryptography. This note collects the public ones and shows how to sequence work against them. Sample paper for the Vault theme: the standards it cites are real, Example Vault is not.</p>
 </div>
 <div class="research-toc-box">
 <h2>Contents</h2>
@@ -50,20 +50,23 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <hr class="section-divider">
 <section id="context" class="research-section">
 <h2>1. Context</h2>
-<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+<p class="lead-text">NIST published the first post-quantum standards in August 2024: FIPS 203 (ML-KEM), FIPS 204 (ML-DSA) and FIPS 205 (SLH-DSA).</p>
+<p>NIST's draft transition report, IR 8547, proposes deprecating quantum-vulnerable algorithms after 2030 and disallowing them after 2035. The UK National Cyber Security Centre suggests finishing discovery by 2028, priority migrations by 2031 and the whole migration by 2035. Check the current versions: drafts change.</p>
 </section>
 <hr class="section-divider">
 <section id="approach" class="research-section">
 <h2>2. Approach</h2>
-<p>Describe the architecture or method, with its limits next to it.</p>
+<p>Work backwards from 2035. A system that takes three years to migrate must start by 2032 at the latest, and earlier if it holds long-lived secrets.</p>
+<p>Sequence the work in three waves: inventory, then data with long confidentiality lifetimes and long-lived keys, then everything else.</p>
+<p>Limit: dates for your sector may be set by your own regulator, and can be earlier.</p>
 </section>
 <hr class="section-divider">
 <section id="takeaways" class="research-section">
 <h2>3. Takeaways</h2>
 <ul>
-<li>Inventory first: know where cryptography is used.</li>
-<li>Prioritise data with a long confidentiality lifetime.</li>
-<li>Adopt hybrid key establishment before retiring classical paths.</li>
+<li>Treat 2030 and 2035 as the outer bounds, not the plan.</li>
+<li>Finish the inventory first; every later wave depends on it.</li>
+<li>Re-check the published dates each year.</li>
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;The post-quantum migration horizon&rdquo;, Example Vault white papers, 2026.</p>

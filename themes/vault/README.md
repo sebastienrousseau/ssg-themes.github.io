@@ -20,7 +20,7 @@ A site-tier theme on the PRISM design for a self-hosted security service: a prod
 
 The theme has no `skeletonic.min.css`: PRISM is its own design system.
 
-`content/` holds thirty English sample pages for an imaginary product, "Example Vault": the home page, solutions, standards, research, news, about and contact, six SDK pages, five comparison pages and nine white-paper pages. The theme is English only.
+`content/` holds thirty English sample pages for an imaginary product, "Example Vault": the home page, solutions, standards, research, news, about and contact, the SDK index and six SDK pages, five comparison pages and nine white-paper pages. The theme is English only.
 
 `assets/_root/` holds the Inter and JetBrains Mono subsets (SIL Open Font License 1.1) and a sample `security.txt`.
 

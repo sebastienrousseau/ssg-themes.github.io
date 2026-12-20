@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Example Vault compared with a settlement network"
+title: "Self-hosted vs settlement network | Example Vault"
 description: "An architectural comparison between a self-hosted cryptography service and a settlement network."
 eyebrow: "Compare options"
 headline: "Self-hosted service vs. settlement network"
@@ -35,7 +35,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <table class="comparison-table">
 <thead><tr><th>Dimension</th><th class="col-highlight">Example Vault</th><th>Settlement network</th></tr></thead>
 <tbody>
-<tr><td><strong>Key custody</strong></td><td class="col-highlight">Self-hosted</td><td>Operator-held collateral</td></tr>
+<tr><td><strong>Key custody</strong></td><td class="col-highlight">Self-hosted</td><td>Operator and members each hold their own keys</td></tr>
 <tr><td><strong>Post-quantum algorithms</strong></td><td class="col-highlight"><span class="comp-badge-ok">ML-KEM and ML-DSA</span></td><td><span class="comp-badge-warn">Varies</span></td></tr>
 <tr><td><strong>Cost model</strong></td><td class="col-highlight">Your own infrastructure</td><td>Volume-based fees</td></tr>
 <tr><td><strong>Who operates it</strong></td><td class="col-highlight">Your team</td><td>The provider</td></tr>
@@ -44,7 +44,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <h2>When each fits</h2>
 <ul class="comparison-detail-list">
-<li><strong>Choose self-hosting</strong> when keys must stay in your network and you have the team to run it.</li>
-<li><strong>Choose a settlement network</strong> when an operated service matters more than holding the keys yourself.</li>
+<li><strong>Choose self-hosting</strong> to protect the messages and data around settlement: signing instructions and encrypting records inside your own network.</li>
+<li><strong>Choose a settlement network</strong> when you need to move value between members under a common rulebook, which no cryptography service provides.</li>
 </ul>
 <p>Back to <a href="/compare/">all comparisons</a>.</p>

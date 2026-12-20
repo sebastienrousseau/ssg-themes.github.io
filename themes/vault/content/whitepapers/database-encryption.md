@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Field-level database encryption: Example Vault white paper"
+title: "Field-level database encryption | Example Vault"
 description: "Encrypting chosen columns before they are written, and what that costs in queries."
 eyebrow: "White papers · Engineering guide"
 headline: "Field-level database encryption"
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <div class="whitepaper-doc-abstract">
 <h2>Abstract</h2>
-<p>Encrypting chosen columns before they are written, and what that costs in queries. This is sample copy for the Vault theme; a real paper replaces it.</p>
+<p>Field-level encryption protects chosen columns before the database ever sees them, so a leaked backup or a curious administrator reads only ciphertext. This guide covers how the sample ORM extensions do it and what you give up. Sample paper for the Vault theme: the standards it cites are real, Example Vault is not.</p>
 </div>
 <div class="research-toc-box">
 <h2>Contents</h2>
@@ -50,20 +50,23 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <hr class="section-divider">
 <section id="context" class="research-section">
 <h2>1. Context</h2>
-<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+<p class="lead-text">Disk and transparent database encryption protect against stolen drives, but the database still sees plaintext. Field-level encryption moves that boundary into the application.</p>
+<p>It fits a few high-value columns, such as account numbers or national identifiers, not whole schemas.</p>
 </section>
 <hr class="section-divider">
 <section id="approach" class="research-section">
 <h2>2. Approach</h2>
-<p>Describe the architecture or method, with its limits next to it.</p>
+<p>The ORM extension encrypts a marked field on write and decrypts it on read, using a data key that is itself wrapped by a key from the key-management interface. Rotating the wrapping key does not rewrite every row.</p>
+<p>Encryption is randomised, so the same value produces different ciphertexts. That is why encrypted fields cannot be searched, sorted or joined by value.</p>
+<p>Limit: if you need equality search, add a separate keyed index column, and accept that it reveals which rows share a value.</p>
 </section>
 <hr class="section-divider">
 <section id="takeaways" class="research-section">
 <h2>3. Takeaways</h2>
 <ul>
-<li>Inventory first: know where cryptography is used.</li>
-<li>Prioritise data with a long confidentiality lifetime.</li>
-<li>Adopt hybrid key establishment before retiring classical paths.</li>
+<li>Encrypt the few columns whose leak would cause real harm.</li>
+<li>Plan queries before encrypting: lookups by value stop working.</li>
+<li>Wrap data keys so that key rotation stays cheap.</li>
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Field-level database encryption&rdquo;, Example Vault white papers, 2026.</p>

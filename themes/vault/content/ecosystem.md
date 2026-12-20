@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Packages: Example Vault"
+title: "Packages: library, service and tools | Example Vault"
 description: "The packages of Example Vault: the core library, the service, the command line and the tools around them."
 eyebrow: "Developers · Packages"
 headline: "The packages"

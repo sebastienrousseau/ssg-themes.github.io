@@ -1,7 +1,7 @@
 ---
 layout: "page"
-title: "About: Example Vault"
-description: "Who maintains Example Vault and how the project is run."
+title: "About the project and its maintainers | Example Vault"
+description: "Who maintains Example Vault, the sample self-hosted cryptography service, how the project is run and why its scope is kept narrow."
 eyebrow: "About"
 headline: "A small project with a narrow goal."
 lead: "Example Vault is sample copy: a self-hosted cryptography service maintained in the open by a small team."
