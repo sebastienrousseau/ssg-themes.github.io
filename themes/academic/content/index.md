@@ -39,7 +39,7 @@ promo_banner_sub: "Write a short note with some context. Replies usually arrive 
 promo_secondary_label: "Newsletter"
 promo_banner_alt: "Repeating angled windows on a modern building."
 promo_secondary_url: "https://example.com/newsletter"
-ai_summary_query: ""
+ai_summary_query: 'Summarise+the+Academic+theme+at+themes.static-site-generator.com%2Facademic%2F'
 promo_banner: "https://cloudcdn.pro/stocks/images/chuttersnap-mf-o1E7omzk-1200.webp"
 promo_banner_height: "742"
 promo_banner_width: "1200"
@@ -67,8 +67,6 @@ brand_domain: "example.com"
 product_slug: "toolkit"
 product_name: "Example Toolkit"
 product_short_name: "Toolkit"
-portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
-portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
 me_url_1: "https://example.com/nora"
 me_url_2: ""
 me_url_3: ""
@@ -155,120 +153,22 @@ en_current: ' aria-current="true"'
 fr_current: ''
 announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
+portrait_small: 'https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp'
+portrait_large: 'https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp'
+profile_name: 'Nora Valcourt'
+hero_kicker: 'Nora Valcourt · Independent researcher'
 ---
 
-<section class="feat offer reveal" aria-labelledby="what-i-do">
-<div class="offer-grid">
-<figure class="offer-media">
-<img alt="Soft light across a quiet architectural space." src="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp" srcset="https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-640.webp 640w, https://cloudcdn.pro/stocks/images/toa-heftiba-sinca-940295-1200.webp 1200w" sizes="(min-width: 64em) min(37vw, 547px), 94vw" fetchpriority="high" decoding="async" width="1200" height="1942" />
-</figure>
-<div class="offer-panel">
-<p class="offer-eyebrow">What I work on</p>
-<h2 id="what-i-do" class="offer-headline">The work behind the talks</h2>
-<div class="offer-cards">
-<article class="offer-card">
-<svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 4.5L15.5 4.5L15.5 17.83C15.5 18.72 16.2 19.5 17 19.5L6.9 19.5C5.58 19.5 4.5 18.5 4.5 17.28Z"/><path d="M15.5 8.5L19.5 8.5L19.5 17.83C19.5 18.72 18.8 19.5 18 19.5L17 19.5"/><path d="M8.1 7.5L12.9 7.5C13.23 7.5 13.5 7.68 13.5 7.9L13.5 10.78C13.5 11.18 13.23 11.5 12.9 11.5L8.1 11.5C7.77 11.5 7.5 11.18 7.5 10.78L7.5 7.9C7.5 7.68 7.77 7.5 8.1 7.5Z"/><path d="M7.5 14.5L13.5 14.5"/><path d="M7.5 16.5L11.5 16.5"/></svg>
-<h3>Writing</h3>
-<p>Essays and notes on software, standards and the craft of explaining them.</p>
-<a class="offer-link" href="/articles/index.html">Read the articles <span aria-hidden="true">&rsaquo;</span></a>
-</article>
-<article class="offer-card">
-<svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5L4.5 20.5L20.5 20.5"/><path d="M8 16L11 12L14 14L19 8"/><g fill="currentColor" stroke="none"><path d="M9.8 12C9.8 12.66 10.34 13.2 11 13.2C11.66 13.2 12.2 12.66 12.2 12C12.2 11.34 11.66 10.8 11 10.8C10.34 10.8 9.8 11.34 9.8 12Z"/><path d="M12.8 14C12.8 14.66 13.34 15.2 14 15.2C14.66 15.2 15.2 14.66 15.2 14C15.2 13.34 14.66 12.8 14 12.8C13.34 12.8 12.8 13.34 12.8 14Z"/></g></svg>
-<h3>Research</h3>
-<p>Papers and reports, each with its sources and a summary you can read in a minute.</p>
-<a class="offer-link" href="/research/index.html">See the research <span aria-hidden="true">&rsaquo;</span></a>
-</article>
-<article class="offer-card">
-<svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7L5 12L9 17"/><path d="M16 7L20 12L16 17"/><path d="M12.5 6.5L12.5 17.5"/></svg>
-<h3>Projects</h3>
-<p>Small open-source tools, documented so that someone else can pick them up.</p>
-<a class="offer-link" href="/projects/index.html">Browse the projects <span aria-hidden="true">&rsaquo;</span></a>
-</article>
-</div>
-</div>
-</div>
-</section>
+<section class="read-as" role="complementary" data-announce="Now showing content for" aria-labelledby="read-as-label"><div class="read-as-inner"><div class="read-as-controls"><span class="read-as-label" id="read-as-label">Read as…</span><div class="read-as-group" role="group" aria-label="Choose your reading lens"><button type="button" class="read-as-btn" data-read="" aria-pressed="true">Everyone</button> <button type="button" class="read-as-btn" data-read="students" aria-pressed="false">Students</button> <button type="button" class="read-as-btn" data-read="researchers" aria-pressed="false">Researchers</button> <button type="button" class="read-as-btn" data-read="editors" aria-pressed="false">Editors</button></div></div><p class="read-as-summary" data-read-summary data-summary-default="Tailor the page order and highlights to what you came for." data-summary-students="Putting the talks, workshops and reading notes first." data-summary-researchers="Putting the papers, methods and research software first." data-summary-editors="Putting the sample figures, the editorial policy and the series first.">Tailor the page order and highlights to what you came for.</p></div><p class="visually-hidden" data-read-status role="status" aria-live="polite"></p></section>
 
-<section class="feat alt reveal" aria-labelledby="proof">
-<div class="wrap">
-<p class="feat-eyebrow">At a glance</p>
-<h2 id="proof" class="feat-headline center">What this sample site holds.</h2>
-<section class="proof-rail" aria-label="Sample figures">
-<div class="kpi-cell">
-  <span class="kpi-cell-value">1</span>
-  <span class="kpi-cell-label">Article</span>
-</div>
-<div class="kpi-cell">
-  <span class="kpi-cell-value">2</span>
-  <span class="kpi-cell-label">Papers</span>
-</div>
-<div class="kpi-cell">
-  <span class="kpi-cell-value">3</span>
-  <span class="kpi-cell-label">Talks and workshops</span>
-</div>
-<div class="kpi-cell">
-  <span class="kpi-cell-value">3</span>
-  <span class="kpi-cell-label">Case studies</span>
-</div>
-</section>
-</div>
-</section>
+<section class="feat reveal" aria-labelledby="paper" data-audience="researchers"><article class="feat-card"><div class="feat-card-visual"><img alt="A processor on a dark circuit board." src="https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash-1200.webp" srcset="https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash-320.webp 320w, https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash-640.webp 640w, https://cloudcdn.pro/stocks/images/a-chosen-soul-IQi4jAlVeOI-unsplash-1200.webp 1200w" sizes="100vw" loading="lazy" decoding="async" width="1920" height="1280" /><div class="feat-card-overlay"><div class="feat-card-overlay-content"><p class="feat-eyebrow">Sample working paper · March 2026 · May 2026</p><h2 id="paper" class="feat-card-title">Why a research note should carry its sources.</h2></div></div></div><div class="feat-card-body"><div class="feature-column"><p class="feature-kicker">Working paper · March 2026 · sample</p><h3 class="feature-heading">Notes that can be checked.</h3><p class="feature-copy">A short paper on dated, sourced notes: why a claim with its source attached survives review, and how the habit changes the way a project is written up.</p><p class="feature-action"><a class="pill" href="/research/index.html">Read the working paper</a></p></div><div class="feature-column"><p class="feature-kicker">Follow-up · May 2026 · sample</p><h3 class="feature-heading">From notes to a paper.</h3><p class="feature-copy">The follow-up traces one project from its first open draft to a reviewed paper, and lists what had to change along the way.</p><p class="feature-action"><a class="pill" href="/papers/index.html">Read the follow-up</a></p></div></div></article></section>
 
-<section class="feat reveal" aria-labelledby="featured">
-<article class="feat-card">
-<div class="feat-card-media">
-<img alt="A system of linear equations printed on a page." src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" loading="lazy" decoding="async" width="800" height="800" />
-</div>
-<div class="feat-card-body">
-<p class="feat-eyebrow">Featured</p>
-<h3 id="featured">Notes on writing in public: a year of open drafts, early readers and slower, better research.</h3>
-<p>Why a short, dated note with its sources often does more than a long essay. The sample article that exercises the report layout.</p>
-<p><a class="pill" href="/2026-05-11-notes-on-writing-in-public/index.html">Read the article</a></p>
-</div>
-</article>
-</section>
+<section class="feat offer reveal" aria-labelledby="what-i-build" data-audience="researchers students"><div class="offer-grid"><figure class="offer-media offer-artefact" aria-label="Example Toolkit commands and illustrative output"><div class="artefact-chrome" aria-hidden="true"><span class="artefact-dots"><i></i><i></i><i></i></span> <span class="artefact-title">toolkit · validate · cite</span> <span class="artefact-badge">EXAMPLE</span></div><pre class="artefact-code" tabindex="0" role="region" aria-label="Example commands and illustrative output for the fictional Example Toolkit"><code><span class="artefact-comment"># 1. Check a data file against its schema</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>toolkit validate survey.csv --schema survey.schema.json</span>&#10;<span class="artefact-ok">✓ 412 rows checked against 9 columns</span>&#10;<span class="artefact-ok">✓ No errors found</span>&#10;&#10;<span class="artefact-comment"># 2. Turn a reading list into citations</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>toolkit cite reading-list.bib --style apa</span>&#10;<span class="artefact-ok">✓ 18 references formatted</span>&#10;&#10;<span class="artefact-comment"># 3. Explain an error in plain language</span>&#10;<span class="artefact-cmd"><span class="artefact-prompt" aria-hidden="true">$ </span>toolkit explain E104</span>&#10;<span class="artefact-ok">✓ E104: one column holds dates in two formats</span></code></pre><figcaption class="artefact-foot"><span>CSV · JSON Schema</span> <span>BibTeX · CSL</span> <span>Plain-language errors</span></figcaption></figure><div class="offer-panel"><p class="offer-eyebrow">What I build</p><h2 id="what-i-build" class="offer-headline">Small tools for careful research.</h2><div class="offer-cards section-content"><article class="offer-card" data-audience-card="students editors"><svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4.5L13.5 4.5C14.6 4.5 15.5 5.4 15.5 6.5L15.5 10.79C15.5 11.73 14.6 12.5 13.5 12.5L8.93 12.5L5.5 15L5.5 12.5C4.4 12.5 3.5 11.73 3.5 10.79L3.5 6.5C3.5 5.4 4.4 4.5 5.5 4.5Z"/><path d="M17.64 9.5L18.5 9.5C19.6 9.5 20.5 10.27 20.5 11.21L20.5 15.5C20.5 16.6 19.6 17.5 18.5 17.5L18.5 20L15.93 17.5L11.5 17.5C10.4 17.5 9.5 16.6 9.5 15.5L9.5 15"/></svg><h3>Writing</h3><p>Essays and notes on research practice, standards and the craft of explaining them.</p><a class="offer-link" href="/articles/index.html"><span class="link-label">Read the articles</span> <span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></article><article class="offer-card" data-audience-card="researchers editors"><svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5L4.5 20.5L20.5 20.5"/><path d="M8 16L11 12L14 14L19 8"/><g fill="currentColor" stroke="none"><path d="M9.8 12C9.8 12.66 10.34 13.2 11 13.2C11.66 13.2 12.2 12.66 12.2 12C12.2 11.34 11.66 10.8 11 10.8C10.34 10.8 9.8 11.34 9.8 12Z"/><path d="M12.8 14C12.8 14.66 13.34 15.2 14 15.2C14.66 15.2 15.2 14.66 15.2 14C15.2 13.34 14.66 12.8 14 12.8C13.34 12.8 12.8 13.34 12.8 14Z"/></g></svg><h3>Research</h3><p>Papers and reports, each with its sources and a summary you can read in a minute.</p><a class="offer-link" href="/research/index.html"><span class="link-label">See the research</span> <span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></article><article class="offer-card" data-audience-card="researchers students"><svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7L5 12L9 17"/><path d="M16 7L20 12L16 17"/><path d="M12.5 6.5L12.5 17.5"/></svg><h3>Software</h3><p>Example Toolkit and other small open-source tools, documented so someone else can pick them up.</p><a class="offer-link" href="/projects/index.html"><span class="link-label">Browse the projects</span> <span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></article></div></div></div></section>
 
-<section class="feat reveal" aria-labelledby="latest">
-<div class="wrap">
-<p class="feat-eyebrow">Latest</p>
-<h2 id="latest" class="feat-headline center">From the desk.</h2>
-<div class="newsroom-grid feat-latest-grid">
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public: a year of open drafts, early readers and slower, better research" aria-label="Notes on writing in public: a year of open drafts, early readers and slower, better research">
-<img alt="Layered mountain ridges fading into haze." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-640.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Article</span>
-<h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public: a year of open drafts, early readers and slower, better research</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> A short note, dated and sourced, beats a long essay nobody finishes.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="/research/index.html" title="Writing down what a system does" aria-label="Writing down what a system does">
-<img alt="A building facade of blue glass windows." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Report</span>
-<h3><a href="/research/index.html">Writing down what a system does</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Describe behaviour so a reviewer can check the claim against the code.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="/speaking/index.html" title="Reading a standard without getting lost" aria-label="Reading a standard without getting lost">
-<img alt="A city grid seen from above at night." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Workshop</span>
-<h3><a href="/speaking/index.html">Reading a standard without getting lost</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> A half-day session that turns one specification into a testable checklist.</p>
-</div>
-</article>
-</div>
-<div class="feat-cta-row">
-<a class="pill ghost" href="/articles/index.html">See all articles</a>
-</div>
-</div>
-</section>
+<section class="feat alt reveal" aria-labelledby="proof" data-audience="editors"><div class="wrap section-content"><p class="feat-eyebrow">Sample figures</p><h2 id="proof" class="feat-headline center">By the numbers.</h2><section class="proof-rail" aria-label="This sample site by the numbers"><div class="kpi-cell"><span class="kpi-cell-value">1</span> <span class="kpi-cell-label">Sample article</span></div><div class="kpi-cell"><span class="kpi-cell-value">2</span> <span class="kpi-cell-label">Sample papers</span></div><div class="kpi-cell"><span class="kpi-cell-value">3</span> <span class="kpi-cell-label">Talks and workshops</span></div><div class="kpi-cell"><span class="kpi-cell-value">3</span> <span class="kpi-cell-label">Case studies</span></div></section><p class="proof-note">Counts of the sample pages in this theme. Replace them with your own figures.</p><p class="feat-eyebrow">Venues</p><h3 id="trusted" class="feat-headline center">Where the work appears.</h3><p class="feat-sub center">Writing, research and teaching, each kept in one place.</p><div class="brands" role="group" aria-label="Kinds of work on this site"><span class="brand-logo brand-word">Working papers</span> <span class="brand-logo brand-word">Conference talks</span> <span class="brand-logo brand-word">Workshops</span> <span class="brand-logo brand-word">Open source</span> <span class="brand-logo brand-word">Peer review</span> <span class="brand-logo brand-word">Reading groups</span></div><ul class="proof-credibility" aria-label="Policies and sample work"><li><a href="/research/index.html">Working papers (sample)</a></li><li><a href="/editorial/index.html">Editorial policy</a></li><li><a href="/toolkit/index.html">Example Toolkit</a></li><li><a href="/trust/index.html">Signed releases</a></li></ul></div></section>
+
+<section class="feat reveal" aria-labelledby="latest" data-audience="students researchers editors"><div class="wrap section-content"><p class="feat-eyebrow">Latest</p><h2 id="latest" class="feat-headline center">From the desk.</h2><div class="newsroom-grid feat-latest-grid section-content" tabindex="0" role="region" aria-labelledby="latest"><article class="newsroom-card"><a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" aria-label="Notes on writing in public: a year of open drafts"> <img alt="An open notebook with handwritten notes beside a pen." src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1200.webp" srcset="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-320.webp 320w, https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp 640w, https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Writing · Practice · Open drafts</span><h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public: a year of open drafts</a></h3><p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time></p><p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> A short note that carries its date and sources is easier to check and to update than a long essay.</p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/research/index.html" aria-label="Writing down what a system does"> <img alt="Rows of identical white windows on a modern facade." src="https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA-1200.webp" srcset="https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA-320.webp 320w, https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA-640.webp 640w, https://cloudcdn.pro/stocks/images/christoph-duschl-CE_TvPHF3lA-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Research · Methods · Reports</span><h3><a href="/research/index.html">Writing down what a system does</a></h3><p class="newsroom-meta"><time datetime="2026-04-20">20 April 2026</time></p><p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Describe behaviour so a reviewer can check the claim against the code.</p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/speaking/index.html" aria-label="Reading a standard without getting lost"> <img alt="A laptop on a white desk beside a small vase." src="https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387-1200.webp" srcset="https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387-320.webp 320w, https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387-640.webp 640w, https://cloudcdn.pro/stocks/images/anna-nekrashevich-8534387-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Talks · Workshops · Standards</span><h3><a href="/speaking/index.html">Reading a standard without getting lost</a></h3><p class="newsroom-meta"><time datetime="2026-03-14">14 March 2026</time></p><p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> A half-day workshop that turns one specification into a testable checklist.</p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/case-studies/index.html" aria-label="Three projects, start to finish"> <img alt="A white spiral of curved architectural forms seen from below." src="https://cloudcdn.pro/stocks/images/ethan-wu-1597623-1200.webp" srcset="https://cloudcdn.pro/stocks/images/ethan-wu-1597623-320.webp 320w, https://cloudcdn.pro/stocks/images/ethan-wu-1597623-640.webp 640w, https://cloudcdn.pro/stocks/images/ethan-wu-1597623-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Case studies · Projects</span><h3><a href="/case-studies/index.html">Three projects, start to finish</a></h3><p class="newsroom-meta"><time datetime="2026-02-02">2 February 2026</time></p><p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Each case study sets out the problem, the approach and what changed.</p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/toolkit-docs/index.html" aria-label="Getting started with Example Toolkit"> <img alt="A long white corridor under a curved ceiling." src="https://cloudcdn.pro/stocks/images/gdtography-911758-1200.webp" srcset="https://cloudcdn.pro/stocks/images/gdtography-911758-320.webp 320w, https://cloudcdn.pro/stocks/images/gdtography-911758-640.webp 640w, https://cloudcdn.pro/stocks/images/gdtography-911758-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Software · Documentation</span><h3><a href="/toolkit-docs/index.html">Getting started with Example Toolkit</a></h3><p class="newsroom-meta"><time datetime="2026-01-20">20 January 2026</time></p><p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> Install the toolkit, run a first check and read its plain-language output.</p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/projects-featured/index.html" aria-label="Featured project: a short case study"> <img alt="A corridor washed in violet and pink light." src="https://cloudcdn.pro/stocks/images/geoffroy-hauwen-qm7XtbkQqRg-1200.webp" srcset="https://cloudcdn.pro/stocks/images/geoffroy-hauwen-qm7XtbkQqRg-320.webp 320w, https://cloudcdn.pro/stocks/images/geoffroy-hauwen-qm7XtbkQqRg-640.webp 640w, https://cloudcdn.pro/stocks/images/geoffroy-hauwen-qm7XtbkQqRg-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Projects · Featured</span><h3><a href="/projects-featured/index.html">Featured project: a short case study</a></h3><p class="newsroom-meta"><time datetime="2026-01-15">15 January 2026</time></p><p class="newsroom-tldr"><span class="newsroom-tldr-label">TL;DR</span> One project, from first sketch to the version people use today.</p></div></article></div><div class="feat-cta-row"><a class="pill ghost" href="/articles/index.html">See all articles</a> <a class="feat-secondary-link" href="/topics/index.html"><span class="link-label">Browse the topics</span> <span class="link-arrow" aria-hidden="true">&rsaquo;</span></a></div></div></section>
+
+<section class="feat reveal" aria-labelledby="publications" data-audience="students researchers editors"><div class="wrap section-content"><p class="feat-eyebrow">Series</p><h2 id="publications" class="feat-headline center">Three series, one desk.</h2><p class="feat-sub center">Every piece here belongs to one of three series, each with its own pace and length.</p><div class="newsroom-grid feat-latest-grid section-content"><article class="newsroom-card"><a class="newsroom-card-media" href="/articles/index.html" aria-label="Field notes"> <img alt="A spiral staircase seen from above." src="https://cloudcdn.pro/stocks/images/axel-vandenhirtz-929282-1200.webp" srcset="https://cloudcdn.pro/stocks/images/axel-vandenhirtz-929282-320.webp 320w, https://cloudcdn.pro/stocks/images/axel-vandenhirtz-929282-640.webp 640w, https://cloudcdn.pro/stocks/images/axel-vandenhirtz-929282-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Sample series</span><h3><a href="/articles/index.html">Field notes</a></h3><p class="newsroom-meta">Short, dated notes · about one a month</p><p class="newsroom-excerpt">Notes on research practice and writing, each with its date and sources.</p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/research/index.html" aria-label="Working papers"> <img alt="A white lattice dome seen from directly below." src="https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o-1200.webp" srcset="https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o-320.webp 320w, https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o-640.webp 640w, https://cloudcdn.pro/stocks/images/luke-ellis-craven-yCsk1q2Eq0o-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Sample series</span><h3><a href="/research/index.html">Working papers</a></h3><p class="newsroom-meta">Longer papers · two a year</p><p class="newsroom-excerpt">Papers with methods, data and a one-minute summary at the top.</p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/speaking/index.html" aria-label="Talk notes"> <img alt="A grid of square windows on a pale facade." src="https://cloudcdn.pro/stocks/images/bogdan-karlenko-cNcX6PPjEm8-1200.webp" srcset="https://cloudcdn.pro/stocks/images/bogdan-karlenko-cNcX6PPjEm8-320.webp 320w, https://cloudcdn.pro/stocks/images/bogdan-karlenko-cNcX6PPjEm8-640.webp 640w, https://cloudcdn.pro/stocks/images/bogdan-karlenko-cNcX6PPjEm8-1200.webp 1200w" sizes="(max-width: 47.99em) 100vw, 33vw" loading="lazy" decoding="async" width="600" height="600" /> </a><div class="newsroom-card-body"><span class="newsroom-eyebrow">Sample series</span><h3><a href="/speaking/index.html">Talk notes</a></h3><p class="newsroom-meta">Slides and notes · after each talk</p><p class="newsroom-excerpt">The notes behind each talk and workshop, written up for people who missed it.</p></div></article></div></div></section>
+
+<section class="feat alt reveal newsletter-band" aria-labelledby="newsletter-h"><div class="wrap newsletter-band-inner"><p class="feat-eyebrow">Newsletter · Field notes</p><h2 id="newsletter-h" class="feat-headline center">Research, written down clearly.</h2><p class="feat-sub center">An occasional letter with new notes, papers and talks. No spam; unsubscribe in one click.</p><form class="ap-newsletter" action="https://example.com/newsletter" method="post" aria-label="Newsletter signup"><label for="home-newsletter-email" class="visually-hidden">Email address</label><div class="ap-newsletter-row"><input id="home-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="you@example.com" /> <input type="hidden" name="_subject" value="New newsletter subscriber" /> <input type="hidden" name="_resource" value="newsletter" /> <button type="submit">Subscribe</button></div></form></div></section>

@@ -2466,3 +2466,11 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
 .ap-foot .social svg { width: 18px; height: 18px; color: var(--ink-mute); }
 .ap-foot .social a:hover svg { color: var(--ink); }
 @media (width < 30em) { .ap-foot .cols { grid-template-columns: 1fr; } }
+
+/* Theme additions (theme only). A site with logo images
+   keeps <img class="brand-logo">; the sample names kinds of work instead,
+   as text tiles on the same light card in both schemes. */
+.brands .brand-word {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-size: var(--fs-small); font-weight: 600; line-height: 1.236; color: #1d1d1f;
+}

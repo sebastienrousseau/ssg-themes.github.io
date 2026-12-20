@@ -66,7 +66,7 @@
          Lighthouse-simulated Slow-4G has been pinning LCP at ~5.6s; the
          observed (real-network) LCP is 165 ms. This hint pulls the
          synthetic LCP in line with the observed value. -->
-    <link rel="preload" as="image" href="{{portrait_url}}" imagesrcset="{{portrait_url}} 192w, {{portrait_url_large}} 288w" imagesizes="96px" fetchpriority="high">
+    {{#if portrait_small}}<link rel="preload" as="image" href="{{portrait_small}}" imagesrcset="{{portrait_small}} 320w, {{portrait_large}} 640w" imagesizes="(max-width: 60em) 80px, 256px" fetchpriority="high">{{/if}}
     <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="#0b1118" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
@@ -140,7 +140,7 @@
           <a class="feat-secondary-link" href="{{promo_secondary_url}}" target="_blank" rel="noopener noreferrer"><span class="link-label">{{promo_secondary_label}}</span> <span class="link-arrow" aria-hidden="true">›</span></a>
         </div>
         {{#if ai_summary_query}}<div class="finale-ai-verify">
-          <p class="finale-ai-kicker">AI Due Diligence · ChatGPT · Claude · Perplexity</p>
+          <p class="finale-ai-kicker">{{#if ui_ai_kicker}}{{ui_ai_kicker}}{{else}}AI Due Diligence · ChatGPT · Claude · Perplexity{{/if}}</p>
           <div class="finale-ai-pills">
             <a class="finale-ai-pill" href="https://chatgpt.com/?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 11L9 14.25L5.5 17.5"/><path d="M11.5 17.5L15.5 17.5"/><g fill="currentColor" stroke="none"><path d="M17.6 9C17.6 9.5 18 9.9 18.5 9.9C19 9.9 19.4 9.5 19.4 9C19.4 8.5 19 8.1 18.5 8.1C18 8.1 17.6 8.5 17.6 9Z"/></g></svg><span>ChatGPT</span></a>
             <a class="finale-ai-pill" href="https://claude.ai/new?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 11L9 14.25L5.5 17.5"/><path d="M11.5 17.5L15.5 17.5"/><g fill="currentColor" stroke="none"><path d="M17.6 9C17.6 9.5 18 9.9 18.5 9.9C19 9.9 19.4 9.5 19.4 9C19.4 8.5 19 8.1 18.5 8.1C18 8.1 17.6 8.5 17.6 9Z"/></g></svg><span>Claude</span></a>
@@ -150,15 +150,15 @@
       </div>
     </aside>
       </div>
-      <aside class="profile-home-sidebar" aria-label="Profile">
+      <aside class="profile-home-sidebar" aria-label="{{#if ui_profile}}{{ui_profile}}{{else}}Profile{{/if}}">
         <img src="{{image}}" {{#if portrait_small}}srcset="{{portrait_small}} 320w, {{portrait_large}} 640w" sizes="(max-width: 60em) 80px, 256px"{{/if}} alt="{{image_alt}}" width="288" height="288" loading="eager" decoding="async" />
-        <h2>{{name}}</h2>
+        <h2>{{#if profile_name}}{{profile_name}}{{else}}{{name}}{{/if}}</h2>
         <p>{{subtitle}}</p>
         <p class="profile-home-location">{{author_location}}</p>
       </aside>
     </main>
 
-    <button type="button" class="ap-totop" aria-label="Back to top" hidden>
+    <button type="button" class="ap-totop" aria-label="{{#if ui_back_to_top}}{{ui_back_to_top}}{{else}}Back to top{{/if}}" hidden>
       <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 14L12 9.5L7.5 14"/></svg>
     </button>
 
