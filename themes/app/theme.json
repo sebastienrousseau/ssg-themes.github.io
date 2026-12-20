@@ -1,0 +1,26 @@
+{
+  "name": "app",
+  "display_name": "App",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Developer Tools",
+  "description": "MCP server and connector theme: a verdict-first readout, severity ledgers and request-level evidence for verification tools.",
+  "author": "SSG Theme Suite",
+  "origin": "https://example.com",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/app/",
+  "demosite": "https://themes.static-site-generator.com/app/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "severity-ledger",
+    "evidence-tables",
+    "print-stylesheet"
+  ],
+  "title": "App",
+  "use_case": "Local diagnostics tool website",
+  "catalogue_description": "Theme for an MCP server test tool: a verdict-first readout, a severity ledger, numbered request evidence and the phases behind the score."
+}

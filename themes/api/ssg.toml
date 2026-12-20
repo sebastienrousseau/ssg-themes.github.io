@@ -1,0 +1,27 @@
+# API: documentation site for a library with a playground, in
+# Luminous Blue. The sample is anonymous; base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Lapis"
+site_title = "API: a theme for API documentation with a playground"
+site_description = "Documentation theme in Luminous Blue for Lapis, a fictional library that checks markup documents and reports each fault with its line and column."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/api/content"
+template_dir = "themes/api/_layouts"
+output_dir = "public/api"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]
