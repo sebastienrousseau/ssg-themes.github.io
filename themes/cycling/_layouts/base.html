@@ -24,7 +24,7 @@
                font-src 'self';
                connect-src 'self';
                manifest-src 'self';
-               form-action 'self'"
+               form-action 'self'{{#if form_origin}} {{form_origin}}{{/if}}"
     />
 
     {{!primary}}
