@@ -46,7 +46,8 @@ reviewed_on_label: "8 décembre 2026"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Présentation"
-subtitle: "Un paragraphe sur ce que fait le produit et pour qui. Remplacez-le par le vôtre."
+subtitle: "Banking vérifie vos fichiers de paiement dans le navigateur, avant leur envoi. Il contrôle chaque ligne selon les règles publiées du schéma et écrit un message propre."
+heading: "Des fichiers de paiement vérifiés avant l’envoi"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 lang_change: "Changer de langue"
@@ -54,30 +55,30 @@ label_langs: "Langue"
 en_current: ''
 fr_current: ' aria-current="true"'
 ---
+## Ce que Banking vérifie
 
-# Des fichiers de paiement vérifiés avant l’envoi
-## Ce qu’il fait
+Banking lit un fichier de paiement et contrôle chaque ligne selon les règles
+publiées du schéma. Il écrit ensuite un message conforme. Votre fichier ne
+quitte jamais votre ordinateur.
 
-Votre produit lit les fichiers de paiement, vérifie chaque enregistrement selon
-les règles publiées du schéma et écrit un message conforme. Rien n’est envoyé.
+## Qui se sert de Banking
 
-## Pour qui
-
-Les équipes trésorerie et paiements qui préparent les fichiers, et les
-développeurs qui intègrent les contrôles à leurs propres systèmes.
+Les équipes trésorerie et paiements s’en servent pour préparer leurs
+fichiers. Les développeurs intègrent les mêmes contrôles à leurs systèmes.
 
 ```sh
 votreoutil verifier paiements.csv --schema exemple
 ```
 
-## Comment il est maintenu
+## Des règles toujours à jour
 
-Les règles sont versionnées et datées : un résultat se reproduit des mois plus
-tard. Les sources figurent sur chaque page de règle.
+Chaque règle porte une version et une date : vous pouvez refaire un contrôle
+des mois plus tard. Chaque page de règle cite ses sources.
 
 ## Confidentialité
 
-Les fichiers sont lus par votre navigateur et jamais envoyés. Le site ne dépose aucun cookie.
+Votre navigateur lit les fichiers, et nous ne les envoyons jamais. Le site ne
+dépose aucun cookie.
 
 ## Contact
 
@@ -85,4 +86,4 @@ Les fichiers sont lus par votre navigateur et jamais envoyés. Le site ne dépos
 
 ## Conditions
 
-Le contenu d’exemple de ce thème est publié sous licence MIT.
+Nous publions le contenu d’exemple de ce thème sous licence MIT.

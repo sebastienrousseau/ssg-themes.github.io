@@ -24,7 +24,7 @@ The sample content is in English and French. Pages pair across languages by
 | Layout | Use |
 |---|---|
 | `index` | Product home: hero, two calls to action, a terminal sample and four linked figures, then the page's Markdown |
-| `page` | Long-form page: breadcrumb, eyebrow, title, deck, review date and the article |
+| `page` | Long-form page: breadcrumb, eyebrow, the h1 (`heading`), the opening paragraph (`subtitle`), review date and the article; the Markdown starts at `##` |
 | `app` | In-browser tool: the page body is the whole tool; `page_scripts` loads its scripts |
 | `404` | Not-found page |
 
