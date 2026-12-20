@@ -133,10 +133,10 @@ Rides leave on the minute. Arrive ten minutes early so the ride leader can count
 
 ## Routes
 
-Every route is published as a GPX file in the members' area the week before the ride, with the café stop and any bail-out points marked. Ride leaders carry the route on a bike computer, so you never need to know the way.
+Each route goes up as a GPX file in the members' area the week before the ride. It marks the café stop and any short cuts home. Ride leaders carry the route on a bike computer, so you never need to know the way.
 
 ## When a ride is cancelled
 
-Rides are cancelled for ice, snow or a yellow wind warning. The ride leader posts the decision on the club's message channel by 07:00 on the day.
+We cancel rides for ice, snow or a yellow wind warning. The ride leader posts the decision on the club's message channel by 07:00 on the day.
 
 <p class="note">New to group riding? Read the <a href="/safety/">safety guide</a> and the <a href="/kit/">kit list</a>, then <a href="/contact/">book a taster ride</a>.</p>

@@ -131,12 +131,12 @@ After the opening frame, move closer. A doorway, a pair of hands at work, a sign
 
 ## Plan for the narrow layout
 
-Many readers will first see the story on a phone, where a landscape photograph becomes a strip a few centimetres tall. Crop a copy of each photo to preview it at that size. Check faces and details near the edges before passing the crop to the editor, and keep important text in the caption, where the reader can enlarge it, rather than inside the picture.
+Many readers will first see the story on a phone, where a landscape photograph becomes a strip a few centimetres tall. Crop a copy of each photo to preview it at that size. Check faces and details near the edges before you pass the crop to the editor. Keep important text in the caption, where the reader can enlarge it, not inside the picture.
 
 ## Write captions while reporting
 
-Record names, places and credits in the field, while the people are still in front of you. A useful caption does two jobs: it says what the picture adds to the story, and it names the photographer. Confirm permission and credit before an image is sent to print, because a correction in the next issue does not reach the readers of this one.
+Record names, places and credits in the field, while the people are still in front of you. A useful caption does two jobs: it says what the picture adds to the story, and it names the photographer. Confirm permission and credit before an image goes to print. A correction in the next issue never reaches the readers of this one.
 
 ## Give the picture space on the page
 
-Room is a layout decision as much as an editing one. Let the lead image run wider than the text column, leave a clear gap above and below it, and keep each caption next to the picture it describes. The reader should never have to guess which caption belongs to which photograph.
+Room is a layout decision as much as an editing one. Let the lead image run wider than the text column, with a clear gap above and below it. Keep each caption next to the picture it describes. The reader should never have to guess which caption belongs to which photograph.

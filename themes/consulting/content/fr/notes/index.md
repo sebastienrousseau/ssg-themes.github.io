@@ -1,8 +1,9 @@
 ---
 schema: "page"
-name: "Maren Hollowell"
+name: "Consulting"
+person_name: "Maren Hollowell"
 short_name: "MH"
-brand_label: "MAREN HOLLOWELL"
+brand_label: "Consulting"
 author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
@@ -13,7 +14,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Maren Hollowell, conseillère indépendante en contrôles financiers"
+og_image_alt: "Consulting, site d’exemple d’une conseillère indépendante en contrôles financiers"
 person_job_title: "Conseillère indépendante en contrôles financiers et risque de modèle"
 language: "fr-FR"
 locale_root: "fr/"
@@ -43,7 +44,7 @@ slug_accessibility: "accessibilite/"
 slug_privacy: "confidentialite/"
 slug_thanks: "merci/"
 footer_sitemap: "Plan du site"
-footer_licence: "Maren Hollowell est une conseillère fictive d’exemple. Contenu sous licence MIT."
+footer_licence: "Cabinet fictif d’exemple. Contenu sous licence MIT."
 label_theme: "Thème de couleur"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -51,7 +52,7 @@ label_theme_dark: "Sombre"
 label_by: "Par"
 label_print_digital: "Version numérique accessible"
 label_print_scan: "Scannez le code QR pour ouvrir la note canonique."
-title: "Notes de recherche sur la gouvernance | Maren Hollowell"
+title: "Notes de recherche sur la gouvernance | Consulting"
 description: "Notes de recherche et rapports de terrain sur la gouvernance de la finance autonome et la résilience, écrits pour les comités des risques et l’audit."
 layout: "articles"
 translation_key: "notes"
@@ -68,8 +69,8 @@ breadcrumb_name: "Notes"
 
 <div class="notes-grid">
   <article class="note">
-    <p class="note-meta">Maren Hollowell · <time datetime="2026-11-24">24 novembre 2026</time> · 6 min de lecture</p>
-    <h3><a href="note-exemple/">Contrôles prudentiels des flux financiers multi-agents</a></h3>
-    <p>Comment adapter les trois lignes de maîtrise lorsque la vitesse d'exécution dépasse la revue manuelle.</p>
+    <p class="note-meta">Maren Hollowell · <time datetime="2026-11-24">24 novembre 2026</time> · 1 min de lecture</p>
+    <h3><a href="note-exemple/">Superviser des agents IA dans les flux financiers</a></h3>
+    <p>Des limites fixes, un contrôle extérieur et une personne qui signe : ce qu’il faut aux agents IA près du bilan.</p>
   </article>
 </div>

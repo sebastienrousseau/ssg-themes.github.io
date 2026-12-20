@@ -136,8 +136,8 @@ fr_current: ' aria-current="true"'
 ---
 ## Signaler un bug ou demander une fonctionnalité
 
-Ouvrez un ticket dans le [suivi](https://example.com/opensource/source/issues/)
-avec les étapes pour reproduire le problème, ce que vous attendiez, ce qui
+Ouvrez un ticket dans le [suivi](https://example.com/opensource/source/issues/).
+Donnez les étapes pour reproduire le problème, ce que vous attendiez, ce qui
 s’est passé et la sortie de `opensource --version`. Signalez plutôt les
 failles de sécurité en privé, comme l’explique la
 [page Sécurité](/fr/securite/#signaler-une-vulnerabilite).
@@ -168,6 +168,6 @@ problématique à conduct@example.com ; les mainteneurs vous répondent en priv
 ## Soutenir le projet
 
 Le mécénat finance le temps de CI, l’infrastructure de signature des
-versions et les heures des mainteneurs. Les mécènes sont remerciés sur la
-page d’accueil et n’obtiennent aucune fonctionnalité réservée. Écrivez à
+versions et les heures des mainteneurs. La page d’accueil remercie chaque mécène,
+sans lui réserver aucune fonctionnalité. Écrivez à
 sponsor@example.com pour le mettre en place.

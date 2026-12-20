@@ -705,7 +705,7 @@ main > .stage:first-child {
 .release-card-text { display: grid; gap: 0.1rem; min-inline-size: 0; }
 .release-card .kicker { color: var(--stage-accent); }
 .release-card-title { font-size: var(--step-2); font-weight: 800; line-height: 1.1; text-transform: uppercase; letter-spacing: -0.011em; }
-.release-card-meta { font-size: var(--step--1); color: var(--stage-ink-soft); }
+.release-card-meta { font-size: var(--step-0); color: var(--stage-ink-soft); }
 
 @media (min-width: 60em) {
   .hero-grid {
@@ -896,7 +896,7 @@ main > .stage:first-child {
 .deck-time { font-family: var(--font-mono); font-size: var(--step--1); color: var(--ink-soft); }
 .wave { display: block; inline-size: 100%; block-size: 4.236rem; color: var(--line); }
 .wave .wave-played { color: var(--accent); }
-.player-note { font-size: var(--step--1); color: var(--ink-soft); }
+.player-note { font-size: var(--step-0); color: var(--ink-soft); }
 
 .eq { display: inline-flex; align-items: end; gap: 2px; block-size: 1rem; }
 .eq i { display: block; inline-size: 3px; block-size: 30%; background: currentColor; }
@@ -1059,7 +1059,7 @@ main > .stage:first-child {
 }
 .signup-form { display: flex; flex-wrap: wrap; align-items: end; gap: var(--space-2xs); max-inline-size: var(--measure); }
 .signup-form .field { flex: 1 1 14rem; }
-.signup-note { font-size: var(--step--1); color: var(--stage-ink-soft); }
+.signup-note { font-size: var(--step-0); color: var(--stage-ink-soft); }
 
 @media (min-width: 60em) {
   .signup-inner { grid-template-columns: 1.618fr 1fr; align-items: end; column-gap: var(--space-m); }
@@ -1110,7 +1110,7 @@ main > .stage:first-child {
   border-inline-start: 3px solid var(--accent);
   background: var(--surface-soft);
   color: var(--ink-muted);
-  font-size: var(--step--1);
+  font-size: var(--step-0);
 }
 
 /* ------------------------------------------------------------- footer */
@@ -1178,12 +1178,14 @@ footer a,
 @keyframes lift { from { transform: translateY(0.618rem); } to { transform: none; } }
 @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-38.2%); } }
 
+/* Entrance motion runs only once theme-init.js has removed `no-js`, so
+   the headline and lead are never held at opacity 0 without scripts. */
 @media (prefers-reduced-motion: no-preference) {
-  .hero-title,
-  .page-hero .display { animation: lift 0.618s var(--ease) both; }
-  .hero-media { animation: rise 0.382s 0.1s var(--ease) both; }
-  .hero-side { animation: rise 0.382s 0.15s var(--ease) both; }
-  .glow { animation: rise 1s var(--ease) both; }
+  :root:not(.no-js) .hero-title,
+  :root:not(.no-js) .page-hero .display { animation: lift 0.618s var(--ease) both; }
+  :root:not(.no-js) .hero-media { animation: rise 0.382s 0.1s var(--ease) both; }
+  :root:not(.no-js) .hero-side { animation: rise 0.382s 0.15s var(--ease) both; }
+  :root:not(.no-js) .glow { animation: rise 1s var(--ease) both; }
 
   @supports (animation-timeline: view()) {
     .ticker-track {
@@ -1191,7 +1193,7 @@ footer a,
       animation-timeline: view();
       animation-range: entry 0% exit 100%;
     }
-    .reveal {
+    :root:not(.no-js) .reveal {
       animation: rise linear both;
       animation-timeline: view();
       animation-range: entry 0% entry 40%;

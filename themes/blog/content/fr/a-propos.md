@@ -74,9 +74,10 @@ label_made_with: "Fait avec Static Site Generator"
 
 **Blog** est un magazine indépendant fictif, et ce site est la
 démonstration livrée avec le thème Blog. Il suit celles et ceux qui
-fabriquent un petit titre imprimé : combien d'exemplaires commander, comment
-donner de la place aux photos, comment publier un numéro en deux langues.
-Les articles et les deux autrices sont inventés : remplacez-les par les vôtres.
+fabriquent un petit titre imprimé : le tirage, la place des photos et la
+publication d'un numéro en deux langues.
+
+Nous avons inventé les articles et les deux autrices : remplacez-les par les vôtres.
 
 ## Par où commencer
 
@@ -86,9 +87,11 @@ découvrez [ses deux autrices](/blog/fr/auteurs/) ou lisez
 
 ## Comment le thème présente un article
 
-Le logotype occupe le centre de l'en-tête et ramène à l'accueil, avec les
-liens de rubriques à gauche et les réglages de langue, de recherche, de
-couleurs et d'abonnement à droite. L'accueil s'ouvre sur un article à la une
+Le logotype occupe le centre de l'en-tête et ramène à l'accueil. Les liens
+de rubriques se placent à gauche. Les réglages de langue, de recherche, de
+couleurs et d'abonnement se placent à droite.
+
+L'accueil s'ouvre sur un article à la une
 avec une grande photo, puis les derniers articles, puis les rubriques. Un
 article sans photo reçoit une carte typographique plutôt qu'un cadre vide.
 
@@ -101,17 +104,16 @@ d'abonnement et des liens vers les flux RSS et Atom.
 
 ## Pensé pour la lecture
 
-Le texte des articles est composé dans la police du système,
-à environ 19 pixels, sur une colonne de 60 à 75 caractères : un article se
-lit comme une page de magazine, sur téléphone comme sur ordinateur. Le thème
-ne charge ni police, ni script, ni image depuis un autre site. Les boutons de
-partage sont de simples liens : rien n'est envoyé à un réseau social tant que
-le lecteur n'en suit pas un.
+Les articles utilisent la police du système, à environ 19 pixels, sur une
+colonne de 60 à 75 caractères. Un article se lit comme une page de magazine,
+sur téléphone comme sur ordinateur. Le thème ne charge ni police, ni script,
+ni image depuis un autre site. Les boutons de partage sont de simples liens :
+aucun réseau social ne reçoit rien tant que vous n'en suivez pas un.
 
 ## Contrôlé à la construction
 
 Chaque couleur de texte atteint 7:1 sur son fond, en mode clair comme en
-mode sombre, et les bordures et anneaux de focus du thème sont tenus à
-4,5:1 au lieu du minimum de 3:1. Un test dans le navigateur mesure ensuite
+mode sombre. Les bordures et anneaux de focus atteignent 4,5:1, au-delà du
+minimum de 3:1. Un test dans le navigateur mesure ensuite
 les pages rendues : contraste, cibles de 44 pixels, adaptation dès 320 pixels
 et focus jamais masqué.

@@ -83,7 +83,7 @@ tour_cta: "Tour dates"
 <div class="split-main">
 <p class="eyebrow">From the booth</p>
 <h2 id="about-title">Made for the last hour</h2>
-<p>Audio started as a bedroom project with one synthesiser and a drum machine, and grew into a club act that plays both DJ sets and a live hybrid show. The music sits between deep house and techno: patient builds, heavy low end, and melodies that stay with a room after the lights come up.</p>
+<p>Audio started as a bedroom project with one synthesiser and a drum machine. It grew into a club act that plays both DJ sets and a live hybrid show. The music sits between deep house and techno: patient builds, heavy low end, and melodies that stay with a room after the lights come up.</p>
 <dl class="facts"><div><dt>Based in</dt><dd>London</dd></div><div><dt>Plays</dt><dd>DJ and live</dd></div><div><dt>Releases</dt><dd>Self-released</dd></div></dl>
 <div class="cta-row"><a class="btn btn-ghost" href="/about/">Read the biography <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
 </div>

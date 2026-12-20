@@ -69,8 +69,8 @@ opensource build
 ## Check
 
 **`opensource check` runs every check and writes nothing.** It reports each
-problem with its file and line number and exits non-zero when a finding
-reaches the level set in `fail_on`, so it can stop a CI job.
+problem with its file and line number. When a finding reaches the level set
+in `fail_on`, it exits non-zero, so it can stop a CI job.
 
 - **Configuration:** unknown keys and wrong types in `opensource.toml`.
 - **Links:** every internal link resolves to a built file.

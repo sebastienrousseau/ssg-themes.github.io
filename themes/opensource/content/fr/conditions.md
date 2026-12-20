@@ -14,7 +14,7 @@ layout: "page"
 changefreq: "yearly"
 eyebrow: "Conditions"
 headline: "Conditions du site et de l’outil Opensource"
-lead: "En bref et sans détour : le logiciel et ce site sont fournis en l’état."
+lead: "En bref et sans détour : nous offrons le logiciel et ce site tels quels."
 crumb_label: "Conditions"
 brand_name: "Opensource"
 nav_extra_label: "Versions"
@@ -142,12 +142,12 @@ garantie. Le texte complet se trouve dans le fichier `LICENSE` du dépôt source
 
 ## Quelle licence s’applique à ce site ?
 
-Le thème avec lequel ce site est construit est sous licence MIT, contenu
+Le thème de ce site relève lui aussi de la licence MIT, contenu
 d’exemple compris.
 
 ## Autre chose ?
 
-Les pages sont rédigées de bonne foi et peuvent avoir du retard sur la
-dernière version ; le [journal des modifications](/fr/journal-des-modifications/)
-fait foi pour ce qui a été publié. Signalez une erreur depuis la
+Nous rédigeons ces pages de bonne foi, mais elles peuvent avoir du retard
+sur la dernière version. Le [journal des modifications](/fr/journal-des-modifications/)
+fait foi pour ce qui est sorti. Signalez une erreur depuis la
 [page de contact](/fr/contact/).

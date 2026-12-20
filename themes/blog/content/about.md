@@ -48,7 +48,7 @@ description: "Meet the fictional Blog magazine and see how the theme presents a 
 keywords: "blog magazine theme, editorial blog, contributors"
 eyebrow: "The magazine"
 headline: "About the Blog sample magazine"
-lead: "A small independent title about how magazines are made, written to fill an editorial theme with real stories."
+lead: "Blog is a made-up magazine about how small magazines get made. It fills this editorial theme with real-length stories."
 layout: "page"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
@@ -73,9 +73,9 @@ newsletter_action: "https://example.com/subscribe"
 
 **Blog** is a fictional independent magazine, and this site is the demo
 that ships with the Blog theme. It follows the people who make a
-small print title: how many copies to order, how to give photographs room,
-and how to publish an issue in two languages. The stories and both
-contributors are invented; replace them with your own.
+small print title. They decide how many copies to order, how to give
+photographs room and how to publish in two languages. We invented the
+stories and both contributors, so replace them with your own.
 
 ## Where to start
 
@@ -85,9 +85,11 @@ Browse the [three topics the magazine covers](/blog/topics/), meet
 
 ## How the theme presents a story
 
-The wordmark sits in the middle of the header and leads home, with the
-section links on its left and the language, search, colour and subscribe
-controls on its right. The home page opens on one featured story with a
+The wordmark sits in the middle of the header and leads home. Section
+links sit on its left. Language, search, colour and subscribe controls sit
+on its right.
+
+The home page opens on one featured story with a
 large photograph, then the latest stories, then the topics. A story without
 a photograph gets a typographic card rather than an empty frame.
 
@@ -99,15 +101,14 @@ with a newsletter form and links to the RSS and Atom feeds.
 
 ## Built for reading
 
-Story text is set in the system typeface at about 19 pixels, in a
-column of 60 to 75 characters, so a story reads like a magazine page on a
-phone or a desktop. The theme loads no fonts, scripts or images from other
-sites. The share buttons are ordinary links: nothing is sent to a social
-network until a reader follows one.
+Stories use the system typeface at about 19 pixels, in a column of 60 to
+75 characters. A story reads like a magazine page on a phone or a desktop.
+The theme loads no fonts, scripts or images from other sites. The share
+buttons are ordinary links, so no social network hears from you until you
+follow one.
 
 ## Checked at build time
 
 Every text colour reaches 7:1 against its background in light and dark
-schemes, and the theme's borders and focus rings are held to 4.5:1 rather than
-the 3:1 minimum. A browser test then measures the rendered pages for
+schemes. Borders and focus rings reach 4.5:1, above the 3:1 minimum. A browser test then measures the rendered pages for
 contrast, 44 pixel targets, reflow from 320 pixels and unobscured focus.

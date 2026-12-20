@@ -23,7 +23,7 @@ form_origin: "https://example.com"
 nav_about: "true"
 eyebrow: "About"
 headline: "Standards and structure"
-lead: "What this theme assumes about how you publish, and how it is put together."
+lead: "This page sets out what the theme assumes about how you publish, and how we built it."
 translation_key: "about"
 slug_articles: "articles/"
 slug_papers: "papers/"
@@ -67,21 +67,21 @@ page layout opens with `{{#extends "base"}}` and fills that block; the
 header and footer are partials. Page copy is Markdown injected with
 `{{!content}}`.
 
-Earlier releases of this theme inlined a 183 KB stylesheet into each of
-eight layouts: 1.9 MB of duplicated CSS in total that had already drifted into five
+Earlier releases copied a 183 KB stylesheet into each of eight layouts.
+That made 1.9 MB of duplicate CSS, which had already drifted into five
 different versions. There is now one stylesheet.
 
 ## Verifying a change
 
-`make check` parses the token blocks in `_layouts/styles.css` and asserts
-every declared pair against its WCAG target in both light and dark: 7:1 for
+`make check` reads the colour tokens in `_layouts/styles.css`. It tests
+every declared pair against its WCAG target in light and dark: 7:1 for
 text, 3:1 for borders and the focus ring. A failing token fails the build.
 
 <section class="faq" aria-labelledby="faq-heading">
   <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
   <div class="faq-list">
     <details class="faq-item"><summary>Are these editorial standards binding?</summary><div class="faq-answer"><p>No. They are a template. Replace them with the standards your own publication follows.</p></div></details>
-    <details class="faq-item"><summary>How is a correction shown?</summary><div class="faq-answer"><p>A material error gets a dated note at the head of the page. A change that does not affect a conclusion is made silently.</p></div></details>
+    <details class="faq-item"><summary>How is a correction shown?</summary><div class="faq-answer"><p>A material error gets a dated note at the head of the page. A change that does not affect a conclusion gets no note.</p></div></details>
     <details class="faq-item"><summary>How many stylesheets does the theme load?</summary><div class="faq-answer"><p>One. Every layout shares the same stylesheet, so there is no copy to drift out of step.</p></div></details>
     <details class="faq-item"><summary>How is colour contrast checked?</summary><div class="faq-answer"><p>On every build, in light and dark modes: 7:1 for text, and 3:1 for borders and the focus ring. A failing colour fails the build.</p></div></details>
     <details class="faq-item"><summary>Where do the header and footer come from?</summary><div class="faq-answer"><p>From partials. Each layout extends the base document shell and fills its main block.</p></div></details>

@@ -6,7 +6,7 @@ layout: "page"
 changefreq: "weekly"
 headline: "Renforcement musculaire"
 subtitle: "Entraînement"
-lead: "Des séances courtes qui rendent cyclistes, coureurs et boxeurs plus forts et moins exposés aux blessures, pour chaque soir où vous avez une heure devant vous."
+lead: "Des séances courtes qui rendent cyclistes, coureurs et boxeurs plus forts et moins sujets aux blessures. Il suffit d’une heure libre dans la soirée."
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
 crumb: "Renforcement musculaire"
@@ -108,9 +108,9 @@ Chaque séance dure une heure au plus, à la maison ou dans la salle du club.
 
 - **Circuit gainage (tous sports) :** trois tours de planche, planche latérale, dead bug et pont fessier, 40 secondes d’effort et 20 secondes de repos.
 - **Jambes pour cyclistes et coureurs :** fentes bulgares, montées sur banc et extensions des mollets sur une jambe, trois séries de dix de chaque côté.
-- **Rounds de préparation physique boxe :** six rounds de trois minutes de corde à sauter, de sac et de burpees, avec une minute de repos entre les rounds.
+- **Rounds de préparation physique boxe :** six rounds de trois minutes de corde à sauter, de sac et de burpees. Une minute de repos entre chaque round.
 - **Mobilité :** vingt minutes d’étirements des hanches, des chevilles et du haut du dos, le lendemain d’une sortie longue.
 
 ## À la salle du club
 
-Les cours de préparation physique du lundi et du vendredi à 06:30 sont ouverts à tous les adhérents, quel que soit le sport pratiqué. Consultez le [planning](/fr/planning/) pour connaître l’entraîneur du jour.
+Tous les adhérents peuvent suivre les cours de préparation physique du lundi et du vendredi à 06:30, quel que soit leur sport. Consultez le [planning](/fr/planning/) pour connaître l’entraîneur du jour.

@@ -73,7 +73,7 @@ nav_press: "true"
 ---
 <h2 id="downloads">Photos et pochettes</h2>
 
-<p>Créditez les photos « Photo presse : Audio ». Les pochettes peuvent être recadrées au carré mais pas recolorées.</p>
+<p>Créditez les photos « Photo presse : Audio ». Vous pouvez recadrer les pochettes au carré, mais pas changer leurs couleurs.</p>
 
 <div class="block">
 <ul class="kit"><li><a href="/images/hero-1920.webp" download><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg><b>Photo presse, couloir de néons</b><span>WebP, 1920 × 1187</span></a></li><li><a href="/images/booth-1200.webp" download><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg><b>Photo presse, tourne-disque</b><span>WebP, 1200 × 742</span></a></li><li><a href="/images/night-signal-1200.webp" download><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg><b>Pochette, Night Signal</b><span>WebP, 1200 × 742</span></a></li></ul>
@@ -81,13 +81,13 @@ nav_press: "true"
 
 <h2 id="short-bio">Biographie courte</h2>
 
-<p>Audio est un producteur et DJ londonien entre deep house et techno. Depuis 2019, le projet a sorti en autoproduction deux EP, un single et l’album Spectrum Line, et se produit en longs DJ sets comme en live hybride de soixante-dix minutes. Le nouvel EP, Night Signal, est disponible.</p>
+<p>Audio est un producteur et DJ londonien entre deep house et techno. Depuis 2019, le projet a autoproduit deux EP, un single et l’album Spectrum Line. Il joue en longs DJ sets et en live hybride de soixante-dix minutes. Le nouvel EP, Night Signal, est disponible.</p>
 
 <h2 id="long-bio">Biographie longue</h2>
 
-<p>Audio a débuté en 2019 avec une règle simple : finir les morceaux. Le premier EP, Ember Coast, a été fait à la maison avec un synthétiseur et une boîte à rythmes, et son tempo lent et chaleureux est devenu un classique des sets d’ouverture. L’album Spectrum Line, en 2025, a été écrit pour être écouté dans l’ordre sur une longue nuit, du tempo d’ouverture au pic, puis la redescente.</p>
+<p>Audio a débuté en 2019 avec une règle simple : finir les morceaux. Audio a enregistré le premier EP, Ember Coast, à la maison, avec un synthétiseur et une boîte à rythmes. Son tempo lent et chaleureux est devenu un classique des sets d’ouverture. L’album Spectrum Line, sorti en 2025, s’écoute dans l’ordre sur une longue nuit : l’ouverture, le pic, puis la redescente.</p>
 
-<p>Sur scène, Audio joue des DJ sets de deux à quatre heures et un live hybride construit à partir des pistes des disques, d’un synthétiseur et d’une boîte à rythmes. Night Signal, sorti en novembre 2026, réunit quatre titres pour la dernière heure d’une nuit en club et porte la tournée de l’hiver 2027.</p>
+<p>Sur scène, Audio joue des DJ sets de deux à quatre heures. Le live hybride mêle les pistes des disques, un synthétiseur et une boîte à rythmes. Night Signal, sorti en novembre 2026, réunit quatre titres pour la dernière heure d’une nuit en club et porte la tournée de l’hiver 2027.</p>
 
 <h2 id="rider">Fiche technique</h2>
 

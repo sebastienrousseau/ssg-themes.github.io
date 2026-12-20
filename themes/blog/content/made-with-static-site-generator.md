@@ -75,16 +75,18 @@ newsletter_action: "https://example.com/subscribe"
 
 Contributors file their stories as Markdown with a few lines of front matter:
 headline, section, author, date. [Static Site Generator](https://static-site-generator.com/) reads the
-whole issue and prints it as finished HTML, along with the RSS and Atom feeds
-in the footer and the French edition of each page. Nothing is assembled when
-a reader arrives; the page they open is the page we printed. The generator's
+whole issue and prints it as finished HTML. It also makes the RSS and Atom
+feeds in the footer and the French edition of each page.
+
+Nothing gets
+assembled when a reader arrives: the page they open is the page we printed. The generator's
 source is public in the [Static Site Generator project on GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 ## The typesetting
 
 The long reading measure, the story grid and the contents box start from
 [Skeletonic](https://skeletonic.com/), a compact CSS framework. Blog adds its own palette
-and type scale on top, and the build checks every colour pair at WCAG AAA so
+and type scale on top. The build checks every colour pair at WCAG AAA, so
 features stay readable in light and dark modes.
 
 ## What readers do not get

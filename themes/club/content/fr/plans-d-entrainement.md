@@ -104,17 +104,17 @@ slug_cookies: "cookies/"
 ---
 ## Choisissez un plan
 
-Chaque plan s’appuie sur les séances du club auxquelles vous participez déjà et ajoute une ou deux courtes séances en autonomie, pour s’accorder avec le travail et la vie de famille.
+Chaque plan s’appuie sur les séances du club que vous suivez déjà. Il ajoute une ou deux courtes séances en autonomie, compatibles avec le travail et la vie de famille.
 
 <ul class="bento bento-4">
 <li class="tile s-running"><span class="sport-tag">Course à pied, 9 semaines</span><h3>Premier 5 km</h3><p>Alternance marche et course trois fois par semaine, jusqu’au 5 km du samedi.</p></li>
 <li class="tile s-running"><span class="sport-tag">Course à pied, 12 semaines</span><h3>Semi-marathon</h3><p>La sortie longue du dimanche, la piste du mardi et une sortie facile en autonomie.</p></li>
 <li class="tile s-cycling"><span class="sport-tag">Cyclisme, 8 semaines</span><h3>Monter d’un groupe</h3><p>Du travail au seuil et en tempo pour passer du groupe C au groupe B.</p></li>
-<li class="tile s-boxing"><span class="sport-tag">Boxe, 12 semaines</span><h3>Préparation au combat</h3><p>Pour un adhérent dont le combat est programmé, préparée avec Sam.</p></li>
+<li class="tile s-boxing"><span class="sport-tag">Boxe, 12 semaines</span><h3>Préparation au combat</h3><p>Pour un adhérent qui a une date de combat, avec Sam comme entraîneur.</p></li>
 </ul>
 
 ## Comment fonctionnent les plans
 
 Chaque semaine comprend une séance longue (la sortie du club à vélo ou la sortie longue), une séance plus intense et une séance facile. Les adhérents trouvent les plans semaine par semaine dans l’espace adhérents. Les [séances de renforcement musculaire](/fr/renforcement-musculaire/) complètent tous les plans.
 
-Consultez un médecin avant de commencer un nouveau plan d’entraînement si vous avez un problème de santé ou si vous n’avez pas fait de sport depuis un moment.
+Vous avez un problème de santé ou vous n’avez pas fait de sport depuis un moment ? Consultez un médecin avant de commencer un nouveau plan.

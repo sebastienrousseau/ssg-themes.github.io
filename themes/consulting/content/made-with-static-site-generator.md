@@ -1,8 +1,9 @@
 ---
 schema: "page"
-name: "Maren Hollowell"
+name: "Consulting"
+person_name: "Maren Hollowell"
 short_name: "MH"
-brand_label: "MAREN HOLLOWELL"
+brand_label: "Consulting"
 author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
@@ -13,7 +14,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Maren Hollowell, independent advisor on financial controls"
+og_image_alt: "Consulting, a sample site for an independent advisor on financial controls"
 person_job_title: "Independent advisor on financial controls and model risk"
 language: "en-GB"
 locale_root: ""
@@ -43,7 +44,7 @@ slug_accessibility: "accessibility/"
 slug_privacy: "privacy/"
 slug_thanks: "thanks/"
 footer_sitemap: "Sitemap"
-footer_licence: "Maren Hollowell is a fictional sample advisor. Content under the MIT licence."
+footer_licence: "A fictional sample practice. Content under the MIT licence."
 label_theme: "Colour theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -52,8 +53,8 @@ label_by: "By"
 label_print_digital: "Accessible digital version"
 label_print_scan: "Scan the QR code to open the canonical note."
 layout: "trust"
-title: "Made with Static Site Generator | Maren Hollowell"
-description: "How Maren Hollowell's sample advisory site is built: Static Site Generator compiles the services, method and notes pages, Skeletonic gives the base styles."
+title: "Made with Static Site Generator | Consulting"
+description: "How the Consulting sample site is built: Static Site Generator compiles the services, method and notes pages, Skeletonic gives the base styles."
 translation_key: "made-with-static-site-generator"
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
@@ -64,9 +65,9 @@ breadcrumb_name: "Made with Static Site Generator"
 ---
 
 <h2>Built before it is read</h2>
-<p>The services, the engagement method, the background page and the notes on this site begin as plain text files. <a href="https://static-site-generator.com/">Static Site Generator</a> compiles them with the Consulting theme's templates into static HTML in English and French, along with the RSS feed and the sitemap linked in the footer. No database sits behind the pages, so there is nothing to query and nothing to patch at request time.</p>
+<p>The services, the engagement method, the background page and the notes on this site begin as plain text files. <a href="https://static-site-generator.com/">Static Site Generator</a> turns them into static HTML in English and French, using the Consulting theme's templates. It also builds the RSS feed and the sitemap linked in the footer. No database sits behind the pages, so there is nothing to query and nothing to patch at request time.</p>
 <p>The generator is open source: its code and issue tracker are in the <a href="https://github.com/sebastienrousseau/static-site-generator">static-site-generator repository on GitHub</a>.</p>
 <h2>Styling with a known baseline</h2>
 <p><a href="https://skeletonic.com/">Skeletonic</a> provides the foundation stylesheet: type scale, spacing and colour tokens. The Consulting theme builds the editorial note layout, the print version of each note and the light and dark colour themes over it.</p>
 <h2>About this sample</h2>
-<p>Maren Hollowell is a fictional advisor created to show the theme. Other designs made the same way are in the <a href="https://themes.static-site-generator.com/">SSG themes gallery</a>.</p>
+<p>Consulting and its advisor, Maren Hollowell, are fictional. They exist to show the theme. Other designs made the same way are in the <a href="https://themes.static-site-generator.com/">SSG themes gallery</a>.</p>

@@ -1,8 +1,9 @@
 ---
 schema: "page"
-name: "Maren Hollowell"
+name: "Consulting"
+person_name: "Maren Hollowell"
 short_name: "MH"
-brand_label: "MAREN HOLLOWELL"
+brand_label: "Consulting"
 author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
@@ -13,7 +14,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Maren Hollowell, conseillère indépendante en contrôles financiers"
+og_image_alt: "Consulting, site d’exemple d’une conseillère indépendante en contrôles financiers"
 person_job_title: "Conseillère indépendante en contrôles financiers et risque de modèle"
 language: "fr-FR"
 locale_root: "fr/"
@@ -43,7 +44,7 @@ slug_accessibility: "accessibilite/"
 slug_privacy: "confidentialite/"
 slug_thanks: "merci/"
 footer_sitemap: "Plan du site"
-footer_licence: "Maren Hollowell est une conseillère fictive d’exemple. Contenu sous licence MIT."
+footer_licence: "Cabinet fictif d’exemple. Contenu sous licence MIT."
 label_theme: "Thème de couleur"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -52,8 +53,8 @@ label_by: "Par"
 label_print_digital: "Version numérique accessible"
 label_print_scan: "Scannez le code QR pour ouvrir la note canonique."
 layout: "trust"
-title: "Fait avec Static Site Generator | Maren Hollowell"
-description: "Comment est construit le site de conseil fictif de Maren Hollowell : Static Site Generator compile services, méthode et notes, Skeletonic pose le style de base."
+title: "Fait avec Static Site Generator | Consulting"
+description: "Comment est construit le site d’exemple Consulting : Static Site Generator compile services, méthode et notes, Skeletonic pose le style de base."
 translation_key: "made-with-static-site-generator"
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
@@ -66,9 +67,9 @@ breadcrumb_name: "Fait avec Static Site Generator"
 ---
 
 <h2>Construit avant d’être lu</h2>
-<p>Les services, la méthode de mission, la page de parcours et les notes de ce site sont d’abord de simples fichiers texte. <a href="https://static-site-generator.com/">Static Site Generator</a> les compile avec les gabarits du thème Consulting en HTML statique, en anglais et en français, et produit aussi le flux RSS et le plan du site cités en pied de page. Aucune base de données ne se cache derrière les pages : rien à interroger, rien à corriger au moment de la visite.</p>
+<p>Les services, la méthode de mission, la page de parcours et les notes de ce site sont d’abord de simples fichiers texte. <a href="https://static-site-generator.com/">Static Site Generator</a> les transforme en HTML statique, en anglais et en français, avec les gabarits du thème Consulting. Il produit aussi le flux RSS et le plan du site cités en pied de page. Aucune base de données ne se cache derrière les pages : rien à interroger, rien à corriger au moment de la visite.</p>
 <p>Le générateur est libre : son code et son suivi des tickets se trouvent dans le <a href="https://github.com/sebastienrousseau/static-site-generator">dépôt static-site-generator sur GitHub</a>.</p>
 <h2>Une mise en forme sur une base éprouvée</h2>
 <p><a href="https://skeletonic.com/">Skeletonic</a> fournit la feuille de style de fond : échelle typographique, espacements et jetons de couleur. Le thème Consulting y ajoute la mise en page éditoriale des notes, leur version imprimable et les modes de couleur clair et sombre.</p>
 <h2>À propos de cet exemple</h2>
-<p>Maren Hollowell est une conseillère fictive, inventée pour présenter le thème. D’autres modèles conçus de la même façon figurent dans la <a href="https://themes.static-site-generator.com/">galerie des thèmes SSG</a>.</p>
+<p>Consulting et sa conseillère, Maren Hollowell, sont fictifs. Ils servent à présenter le thème. D’autres modèles conçus de la même façon figurent dans la <a href="https://themes.static-site-generator.com/">galerie des thèmes SSG</a>.</p>

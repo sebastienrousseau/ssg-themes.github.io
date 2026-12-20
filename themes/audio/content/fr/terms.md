@@ -14,7 +14,7 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
 headline: "Conditions"
-lead: "Courtes, car le site ne vend rien : le thème est sous licence MIT et l’artiste est fictif."
+lead: "Des conditions courtes, car le site ne vend rien : le thème relève de la licence MIT et l’artiste est fictif."
 brand_name: "Audio"
 artist_genre: "Musique électronique"
 artist_description: "Audio est un projet électronique d’exemple : un producteur et DJ qui joue en club et en live hybride."
@@ -72,7 +72,7 @@ fr_current: ' aria-current="true"'
 ---
 ## Le thème
 
-Les gabarits, styles et scripts d’Audio sont publiés sous licence MIT. Vous pouvez les utiliser pour votre propre site musical, les modifier et publier le résultat.
+Les gabarits, styles et scripts d’Audio relèvent de la licence MIT. Vous pouvez les utiliser pour votre propre site musical, les modifier et publier le résultat.
 
 ## Photos
 

@@ -57,29 +57,28 @@ fr_current: ''
 
 ## What is it made from?
 
-Each page is a Markdown file with front matter, built by
-[Static Site Generator](https://static-site-generator.com/) (SSG) with an
-open-source project theme. The generator is itself an open-source Rust
-project; its issues and releases live in
-[its repository on GitHub](https://github.com/sebastienrousseau/static-site-generator). The social card image comes from
-cloudcdn.pro; everything else is served from the site's own origin.
+Each page is a Markdown file. [Static Site Generator](https://static-site-generator.com/)
+(SSG) turns it into HTML with this theme. The generator is an open-source
+Rust project too, with its issues and releases in
+[its repository on GitHub](https://github.com/sebastienrousseau/static-site-generator).
+
+The share card image comes from cloudcdn.pro. The site's own server sends
+everything else.
 
 ## Where does the styling come from?
 
-The install box, the badges, the docs section menu and the
-previous and next links are laid out with
-[Skeletonic](https://skeletonic.com/), a small CSS framework, under
-Opensource's own colours.
+[Skeletonic](https://skeletonic.com/), a small CSS framework, lays out the
+install box, the badges, the docs menu and the page links. Opensource adds
+its own colours.
 
 ## What runs before a deploy?
 
-CI builds every change, checks the theme's colour contrast, then runs the
-generator's quality gate and audit: structured data, links, metadata,
-accessibility, the content security policy and Subresource Integrity
-hashes. A failure stops the deployment, the same way `opensource check` stops
-a release.
+CI builds every change and checks the colour contrast. Then it runs the
+generator's quality checks on links, metadata, accessibility, security
+headers and file hashes. A failure stops the deploy, the same way
+`opensource check` stops a release.
 
 ## Can I use this theme?
 
-Yes. Opensource is a sample project; the theme it dresses is listed in
+Yes. Opensource is a sample project, and you can find its theme in
 [the SSG themes gallery](https://themes.static-site-generator.com/).

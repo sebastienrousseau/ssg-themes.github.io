@@ -36,7 +36,7 @@ fr_current: ''
 ---
 ## Contrast and colour
 
-Text meets the WCAG 2.2 AAA ratio of 7:1 in the light and the dark scheme, and borders and focus rings meet 3:1. The theme's tokens are checked by a script on every build, and a browser suite measures the colours actually painted. Status labels on tour dates are words, never colour alone.
+Text meets the WCAG 2.2 AAA ratio of 7:1 in the light and the dark scheme, and borders and focus rings meet 3:1. A script checks the theme's colours on every build, and a browser suite measures the colours it actually paints. Status labels on tour dates are words, never colour alone.
 
 ## Keyboard and menu
 
@@ -44,7 +44,7 @@ Every link and button is reachable with the keyboard and shows a visible focus r
 
 ## The sample player
 
-Each track has a Play button whose name includes the track title and whose pressed state is announced. The current track and time are announced politely. The previews are silent in this demo, and the deck says so.
+Each track has a Play button named after the track, and screen readers hear when it is pressed. They also hear the current track and time, without interruption. The previews are silent in this demo, and the deck says so.
 
 ## Motion
 

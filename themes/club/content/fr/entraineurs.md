@@ -102,7 +102,7 @@ slug_cookies: "cookies/"
 ## Les entraîneurs
 
 <ul class="people">
-<li class="person s-boxing"><span class="initials" aria-hidden="true">ST</span><h3>Sam Taylor</h3><span class="kicker">Entraîneur principal de boxe</span><p>Prépare la première séance de chaque nouveau boxeur, anime l’initiation et les douze semaines de préparation aux combats, et se tient dans le coin les soirs de combat.</p></li>
+<li class="person s-boxing"><span class="initials" aria-hidden="true">ST</span><h3>Sam Taylor</h3><span class="kicker">Entraîneur principal de boxe</span><p>Prépare la première séance de chaque nouveau boxeur et anime l’initiation. Mène les douze semaines de préparation aux combats et tient le coin les soirs de combat.</p></li>
 <li class="person s-boxing"><span class="initials" aria-hidden="true">JL</span><h3>Jordan Lee</h3><span class="kicker">Entraîneur de boxe</span><p>Enseigne la technique, la stratégie sur le ring et s’occupe des jeunes. Surveille chaque round de sparring.</p></li>
 <li class="person s-running"><span class="initials" aria-hidden="true">PS</span><h3>Priya Shah</h3><span class="kicker">Entraîneuse de course à pied</span><p>Anime le programme premier 5 km et les séances sur piste du mardi, et rédige les plans d’entraînement de course à pied.</p></li>
 <li class="person s-cycling"><span class="initials" aria-hidden="true">AM</span><h3>Alex Morgan</h3><span class="kicker">Capitaine de route</span><p>Prépare les parcours du week-end, publie le calendrier des sorties et forme les encadrants de sorties du club.</p></li>

@@ -108,11 +108,11 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-Donnez aux deux éditions un sommaire commun avant de commander les articles. Décidez quels entretiens seront traduits, lesquels seront écrits deux fois, et à quels endroits le lecteur pourra changer de langue. Prévoyez de la place pour des légendes et des titres plus longs avant la première épreuve de maquette, car une traduction tient rarement dans l’espace prévu pour l’original.
+Donnez aux deux éditions un sommaire commun avant de commander les articles. Choisissez les entretiens à traduire, ceux à écrire deux fois, et les endroits où le lecteur pourra changer de langue. Prévoyez de la place pour des légendes et des titres plus longs avant la première épreuve. Une traduction tient rarement dans l’espace de l’original.
 
 ## Valider le sommaire d’abord
 
-Un numéro bilingue, ce sont deux éditions qui partagent une structure, et non une édition et sa copie. Rédigez le chemin de fer une seule fois, avec pour chaque article une ligne qui précise qui l’écrit, qui le traduit et dans quelle langue il naît. Les deux rédactions valident le sommaire avant la moindre commande.
+Un numéro bilingue, ce sont deux éditions qui partagent une structure, et non une édition et sa copie. Rédigez le chemin de fer une seule fois. Pour chaque article, une ligne précise qui l’écrit, qui le traduit et dans quelle langue il naît. Les deux rédactions valident le sommaire avant la moindre commande.
 
 > Deux éditions qui partagent une structure, et non une édition et sa copie.
 
@@ -124,11 +124,11 @@ Remettez aux traducteurs un document par article, qui contient :
 2. un glossaire des noms, des lieux et des termes récurrents ;
 3. les légendes et les crédits des images.
 
-Indiquez que les titres et les chapeaux peuvent être réécrits, pour que chaque édition s’ouvre sur des mots adaptés à ses lecteurs. Un jeu de mots traduit au pied de la lettre n’aide personne.
+Autorisez la réécriture des titres et des chapeaux, pour que chaque édition s’ouvre sur des mots adaptés à ses lecteurs. Un jeu de mots traduit au pied de la lettre n’aide personne.
 
 ## Relier les pages sur le site
 
-En ligne, chaque article et sa traduction doivent pointer l’un vers l’autre, pour que le lecteur change de langue sans repartir de la couverture. Sur un site produit par un générateur de site statique, cela revient le plus souvent à donner aux deux fichiers la même clé dans leur en-tête. Cette démonstration relie ses pages ainsi :
+En ligne, chaque article et sa traduction doivent pointer l’un vers l’autre, pour que le lecteur change de langue sans repartir de la couverture. Avec un générateur de site statique, il suffit le plus souvent de donner aux deux fichiers la même clé dans leur en-tête. Cette démonstration relie ses pages ainsi :
 
 ```yaml
 # posts/one-issue-two-languages.md
@@ -140,8 +140,10 @@ translation_key: "post-3"
 language: "fr-FR"
 ```
 
-Le générateur relie alors les deux pages pour le lecteur et les déclare aux moteurs de recherche avec hreflang, si bien que chaque public trouve l’édition écrite pour lui.
+Le générateur relie alors les deux pages pour le lecteur. Il les déclare aussi aux moteurs de recherche avec hreflang : chaque public trouve ainsi l’édition écrite pour lui.
 
 ## Relire chaque édition comme un lecteur
 
-Avant la parution, lisez chaque édition à partir de sa propre couverture. Vérifiez que le sommaire, les articles et les légendes sont complets dans cette langue, que les liens de langue fonctionnent depuis un article comme depuis la couverture, et que les deux éditions affichent la même date de parution. Une légende manquante passe inaperçue quand on compare les deux versions côte à côte, et saute aux yeux quand on en lit une seule.
+Avant la parution, lisez chaque édition à partir de sa propre couverture. Le sommaire, les articles et les légendes sont-ils complets dans cette langue ? Testez les liens de langue depuis un article comme depuis la couverture. Les deux éditions doivent afficher la même date de parution.
+
+Une légende manquante passe inaperçue quand on compare les deux versions côte à côte, et saute aux yeux quand on en lit une seule.

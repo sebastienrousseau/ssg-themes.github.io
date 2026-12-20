@@ -116,4 +116,6 @@ slug_cookies: "cookies/"
 
 ## Changements et annulations
 
-Les sorties vélo sont annulées en cas de verglas, de neige ou d’alerte jaune au vent ; les sorties course passent sur les chemins éclairés par mauvais temps ; les cours de boxe ont lieu quel que soit le temps. Les changements sont publiés sur la messagerie du club avant 07:00 le jour même, et sur la [page des événements](/fr/actualites/) pour tout changement plus durable.
+Nous annulons les sorties vélo en cas de verglas, de neige ou d’alerte jaune au vent. Par mauvais temps, les sorties course passent sur les chemins éclairés. Les cours de boxe ont lieu quel que soit le temps.
+
+Nous annonçons les changements sur la messagerie du club avant 07:00 le jour même. Les changements plus durables figurent sur la [page des événements](/fr/actualites/).

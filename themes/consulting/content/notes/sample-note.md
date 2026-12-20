@@ -1,8 +1,9 @@
 ---
 schema: "page"
-name: "Maren Hollowell"
+name: "Consulting"
+person_name: "Maren Hollowell"
 short_name: "MH"
-brand_label: "MAREN HOLLOWELL"
+brand_label: "Consulting"
 author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
@@ -13,7 +14,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Maren Hollowell, independent advisor on financial controls"
+og_image_alt: "Consulting, a sample site for an independent advisor on financial controls"
 person_job_title: "Independent advisor on financial controls and model risk"
 language: "en-GB"
 locale_root: ""
@@ -43,7 +44,7 @@ slug_accessibility: "accessibility/"
 slug_privacy: "privacy/"
 slug_thanks: "thanks/"
 footer_sitemap: "Sitemap"
-footer_licence: "Maren Hollowell is a fictional sample advisor. Content under the MIT licence."
+footer_licence: "A fictional sample practice. Content under the MIT licence."
 label_theme: "Colour theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -51,27 +52,27 @@ label_theme_dark: "Dark"
 label_by: "By"
 label_print_digital: "Accessible digital version"
 label_print_scan: "Scan the QR code to open the canonical note."
-title: "Supervising multi-agent finance systems | Maren Hollowell"
+title: "Supervising multi-agent finance systems | Consulting"
 description: "A sample research note on supervisory controls for multi-agent valuation and reconciliation: bounded mandates, independent telemetry and named sign-off."
 layout: "article"
 translation_key: "note-sample"
 date: "2026-11-24"
 news_publication_date: "2026-11-24"
 date_human: "24 November 2026"
-reading_time: "6 min read"
+reading_time: "1 min read"
 is_article: "true"
 nav_notes: "true"
 pdf_stem: "sample-note"
 eyebrow: "Research Note"
-headline: "Supervisory Controls for Multi-Agent Financial Workflows"
-lead: "Why deterministic boundaries, independent telemetry, and explicit sign-off accountability matter more than prompt-level guardrails."
+headline: "How to supervise AI agents in finance work"
+lead: "AI agents that price or match trades need fixed limits, a watch they cannot switch off and a named person who signs. Rules in a prompt are not enough."
 ---
 
 <section class="essay-chapter" id="mandate">
-  <h2>1. Bounded Mandate Before Autonomy</h2>
-  <p>Every autonomous workflow operating near balance-sheet figures requires a pre-declared authority envelope: which ledgers it may read, which tolerances halt execution, and which named officer owns residual variance at close.</p>
+  <h2>1. Set the limits before the agent runs</h2>
+  <p>Before an AI agent works near the balance sheet, write down what it may do. List the ledgers it may read. Set the gaps in the figures that make it stop. Name the one person who owns any gap left at month end.</p>
 </section>
 <section class="essay-chapter" id="telemetry">
-  <h2>2. Independent Telemetry and Kill-Switches</h2>
-  <p>Control telemetry must sit outside the agent runtime so an anomalous cascade can be halted deterministically without relying on the model to police its own state.</p>
+  <h2>2. Watch the agent from outside, with an off switch</h2>
+  <p>Keep the checks outside the agent’s own software. Then a run that starts to go wrong stops the same way every time. You never rely on the model to police itself.</p>
 </section>

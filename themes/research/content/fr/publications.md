@@ -22,7 +22,7 @@ form_origin: "https://example.com"
 nav_papers: "true"
 eyebrow: "Publications"
 headline: "Textes au long cours et références"
-lead: "L'endroit où vivent les travaux trop longs pour un article. Des entrées de démonstration suivent."
+lead: "Les publications accueillent les travaux trop longs pour un article. Des entrées de démonstration suivent."
 translation_key: "papers"
 slug_articles: "articles/"
 slug_papers: "publications/"
@@ -56,9 +56,9 @@ Tout ce qu'un lecteur imprimerait, citerait, ou consulterait de nouveau avec
 une question précise : spécifications, notes de méthode, rapports de mesure,
 prises de position.
 
-Le critère distinctif n'est pas la longueur mais le retour. Si quelqu'un
-arrive en cherchant une section plutôt qu'en lisant du début à la fin, le
-texte a sa place ici et lui faut un sommaire.
+Le critère n'est pas la longueur mais le retour. Le lecteur vient-il
+chercher une section plutôt que tout lire ? Alors le texte a sa place ici,
+et il lui faut un sommaire.
 
 ## Conventions de référence
 
@@ -72,10 +72,10 @@ texte a sa place ici et lui faut un sommaire.
 
 ## Accessibilité des documents longs
 
-Les tableaux larges sont placés dans le `.table-wrap` du thème, qui leur donne
-leur propre conteneur de défilement : le corps de la page ne défile jamais
-horizontalement à 320 px, ce qui évite un échec WCAG 1.4.10 fréquent dans l'écriture
-technique.
+Les tableaux larges vont dans le `.table-wrap` du thème, qui leur donne
+leur propre zone de défilement. Le corps de la page ne défile jamais
+sur le côté à 320 px : vous évitez une erreur WCAG 1.4.10 fréquente dans
+l'écriture technique.
 
 Les niveaux de titre progressent un à un. Sauter de `h2` à `h4` casse le plan
 du document sur lequel s'appuient les utilisateurs de lecteurs d'écran.

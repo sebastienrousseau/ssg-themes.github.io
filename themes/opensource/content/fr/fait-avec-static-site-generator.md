@@ -135,30 +135,28 @@ fr_current: ' aria-current="true"'
 ---
 ## De quoi est-il fait ?
 
-Chaque page est un fichier Markdown avec un en-tête de métadonnées,
-construit par [Static Site Generator](https://static-site-generator.com/)
-(SSG) avec un thème de projet open source. Le générateur est lui-même un
-projet Rust open source ; ses tickets et ses versions se trouvent dans
+Chaque page est un fichier Markdown. [Static Site Generator](https://static-site-generator.com/)
+(SSG) le transforme en HTML avec ce thème. Le générateur est lui aussi un
+projet Rust open source. Ses tickets et ses versions se trouvent dans
 [son dépôt sur GitHub](https://github.com/sebastienrousseau/static-site-generator).
-L’image de la carte de partage vient de cloudcdn.pro ; tout le reste est
-servi par l’origine du site.
+
+L’image de la carte de partage vient de cloudcdn.pro. Le serveur du site
+envoie tout le reste.
 
 ## D’où vient la mise en forme ?
 
-L’encadré d’installation, les badges, le menu de la documentation et les
-liens précédent et suivant sont mis en page avec
-[Skeletonic](https://skeletonic.com/), un petit framework CSS, aux couleurs
-d’Opensource.
+[Skeletonic](https://skeletonic.com/), un petit framework CSS, met en page
+l’encadré d’installation, les badges, le menu et les liens de navigation.
+Opensource y ajoute ses couleurs.
 
 ## Que se passe-t-il avant un déploiement ?
 
-La CI construit chaque modification, contrôle les contrastes du thème, puis
-lance la barrière de qualité et l’audit du générateur : données structurées,
-liens, métadonnées, accessibilité, politique de sécurité du contenu et
-empreintes Subresource Integrity. Un échec arrête le déploiement, comme
-`opensource check` arrête une publication.
+La CI construit chaque modification et contrôle les contrastes. Elle lance
+ensuite les tests de qualité du générateur : liens, métadonnées,
+accessibilité, en-têtes de sécurité et empreintes des fichiers. Un échec
+arrête la mise en ligne, comme `opensource check` arrête une sortie.
 
 ## Puis-je utiliser ce thème ?
 
-Oui. Opensource est un projet d’exemple ; le thème qui l’habille figure dans
+Oui. Opensource est un projet d’exemple, et son thème figure dans
 [la galerie des thèmes SSG](https://themes.static-site-generator.com/).

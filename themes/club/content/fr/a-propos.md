@@ -6,7 +6,7 @@ layout: "page"
 changefreq: "weekly"
 headline: "Qui sommes-nous ?"
 subtitle: "À propos"
-lead: "Un club associatif de cyclisme, de course à pied et de boxe, pour des adhérents de tous âges et de tous niveaux, dans un club-house sur Mill Lane."
+lead: "Un club associatif de cyclisme, de course à pied et de boxe, ouvert à tous les âges et à tous les niveaux. Notre club-house se trouve sur Mill Lane."
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
 crumb: "À propos"
@@ -104,18 +104,18 @@ slug_cookies: "cookies/"
 ---
 ## Notre histoire
 
-Club est né comme un club de cyclisme sur route. Des adhérents qui couraient en semaine ont lancé une sortie course le jeudi, puis la section boxe s’est installée dans la salle du club-house quelques années plus tard. Aujourd’hui, une seule adhésion couvre les trois sports, et beaucoup d’adhérents en pratiquent plusieurs.
+Club est né comme un club de cyclisme sur route. Des adhérents qui couraient en semaine ont lancé une sortie course le jeudi. Quelques années plus tard, la section boxe a pris ses quartiers dans la salle du club-house. Aujourd’hui, une seule adhésion couvre les trois sports, et beaucoup d’adhérents en pratiquent plusieurs.
 
 ## Nos activités
 
 - **Cyclisme :** des sorties route le week-end en quatre groupes d’allure, et du fractionné en salle l’hiver. Voir [le cyclisme au club](/fr/cyclisme/).
-- **Course à pied :** un programme premier 5 km, une sortie club où personne n’est lâché, du fractionné sur piste et une sortie longue. Voir [la course à pied au club](/fr/course-a-pied/).
+- **Course à pied :** un programme premier 5 km, une sortie club qui attend tout le monde, du fractionné sur piste et une sortie longue. Voir [la course à pied au club](/fr/course-a-pied/).
 - **Boxe :** des cours encadrés, de l’initiation à la préparation aux combats, avec du sparring uniquement si vous le choisissez. Voir [la boxe au club](/fr/boxe/).
 - **Événements :** une course de côte, un 10 km du club, une journée portes ouvertes de boxe et une cyclosportive au printemps. Voir [les événements et résultats](/fr/actualites/).
 
 ## Le fonctionnement du club
 
-Le club est géré par des bénévoles. Un comité élu lors de l’assemblée générale s’occupe des adhésions, des séances, du bien-être des adhérents et des finances, et chaque adhérent dispose d’une voix.
+Des bénévoles font vivre le club. Un comité élu lors de l’assemblée générale s’occupe des adhésions, des séances, du bien-être des adhérents et des finances, et chaque adhérent dispose d’une voix.
 
 ## Venez essayer
 

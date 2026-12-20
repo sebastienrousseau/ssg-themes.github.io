@@ -1,8 +1,9 @@
 ---
 schema: "page"
-name: "Maren Hollowell"
+name: "Consulting"
+person_name: "Maren Hollowell"
 short_name: "MH"
-brand_label: "MAREN HOLLOWELL"
+brand_label: "Consulting"
 author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
@@ -13,7 +14,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Maren Hollowell, conseillère indépendante en contrôles financiers"
+og_image_alt: "Consulting, site d’exemple d’une conseillère indépendante en contrôles financiers"
 person_job_title: "Conseillère indépendante en contrôles financiers et risque de modèle"
 language: "fr-FR"
 locale_root: "fr/"
@@ -43,7 +44,7 @@ slug_accessibility: "accessibilite/"
 slug_privacy: "confidentialite/"
 slug_thanks: "merci/"
 footer_sitemap: "Plan du site"
-footer_licence: "Maren Hollowell est une conseillère fictive d’exemple. Contenu sous licence MIT."
+footer_licence: "Cabinet fictif d’exemple. Contenu sous licence MIT."
 label_theme: "Thème de couleur"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -175,7 +176,7 @@ hero_note: "Trente minutes, sans frais. Une note de cadrage écrite suit sous ci
     <div>
       <p class="section-eyebrow">À propos</p>
       <h2 id="about-heading" class="section-title">Une seule interlocutrice, du début à la fin.</h2>
-      <p>J’ai commencé au contrôle produit, à valider les valorisations de fin de mois, puis je me suis formée à l’histoire économique en étudiant comment les chambres de compensation ont gardé des registres fiables lors des vagues d’automatisation précédentes. Je travaille seule : la personne du premier appel est celle qui réalise la mission.</p>
+      <p>J’ai commencé au contrôle produit, à valider les valorisations de fin de mois. Je me suis ensuite formée à l’histoire économique. J’ai étudié comment les chambres de compensation ont gardé des registres fiables lors des vagues d’automatisation précédentes. Je travaille seule : la personne du premier appel est celle qui réalise la mission.</p>
       <p><a class="text-link" href="a-propos/">Lire le parcours complet <span aria-hidden="true">→</span></a></p>
     </div>
     <dl class="facts">

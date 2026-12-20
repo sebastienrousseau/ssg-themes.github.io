@@ -73,16 +73,16 @@ Pass every call down the line, front to back or back to front, so the whole grou
 </table>
 </div>
 
-Rule 66 of the Highway Code says riding two abreast can be safer in larger groups on narrow lanes, and asks riders to move into single file to let drivers overtake when it is safe to do so. The club rides that way. Hold your line, keep half a wheel to a wheel behind the rider in front, and never overlap wheels.
+Rule 66 of the Highway Code says riding two abreast can be safer for larger groups on narrow lanes. It also asks riders to move into single file to let drivers pass when it is safe. The club rides that way. Hold your line, keep half a wheel to a wheel behind the rider in front, and never overlap wheels.
 
 ## Running: after dark
 
-From October to March, wear something reflective and a light. Club runs stay on lit paths, the back marker stays with the last runner, and every loop comes back to the group before it moves on.
+From October to March, wear something reflective and a light. Club runs stay on lit paths, and the back marker stays with the last runner. Every loop comes back to the group before it moves on.
 
 ## Boxing: contact by choice
 
 - Sparring is optional, and a coach clears every member in writing before their first round.
-- A coach watches every round. Gloves, head guards and gum shields are checked first.
+- A coach watches every round. A coach checks gloves, head guards and gum shields first.
 - Juniors train with a parent's consent and two adults present at all times.
 
 ## Welfare

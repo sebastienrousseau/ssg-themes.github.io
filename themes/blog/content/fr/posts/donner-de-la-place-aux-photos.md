@@ -132,7 +132,7 @@ Après le plan d’ouverture, rapprochez-vous. Une porte, des mains au travail, 
 
 ## Penser d’abord à l’écran étroit
 
-Beaucoup de lecteurs découvriront le reportage sur un téléphone, où une photo à l’horizontale devient un bandeau de quelques centimètres. Recadrez une copie de chaque image pour la voir à cette taille. Vérifiez les visages et les détails près des bords avant de transmettre le recadrage à la rédaction, et placez les informations importantes dans la légende, que le lecteur peut agrandir, plutôt que dans l’image.
+Beaucoup de lecteurs découvriront le reportage sur un téléphone, où une photo à l’horizontale devient un bandeau de quelques centimètres. Recadrez une copie de chaque image pour la voir à cette taille. Vérifiez les visages et les détails près des bords avant de transmettre le recadrage à la rédaction. Placez les informations importantes dans la légende, que le lecteur peut agrandir, et non dans l’image.
 
 ## Rédiger les légendes pendant le reportage
 

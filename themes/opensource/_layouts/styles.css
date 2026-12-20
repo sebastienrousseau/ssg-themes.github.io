@@ -1978,6 +1978,13 @@
     .docs-nav {
       position: sticky;
       top: calc(var(--header-h) + var(--space-s));
+      grid-column: 1;
+      grid-row: 1;
+    }
+
+    .docs-article {
+      grid-column: 2;
+      grid-row: 1;
     }
   }
 
@@ -2347,8 +2354,10 @@
     }
 
     .nav-menu {
+      /* The header row carries the gutter as padding, so the panel spans
+         it edge to edge at 0 and pads its links back in by the gutter. */
       position: absolute;
-      inset-inline: calc(-1 * var(--gutter));
+      inset-inline: 0;
       top: 100%;
       display: none;
       flex-direction: column;

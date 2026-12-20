@@ -62,4 +62,4 @@ fr_current: ''
 
 ## Changes and cancellations
 
-Rides are cancelled for ice, snow or a yellow wind warning; runs move to the lit paths in bad weather; boxing classes run whatever the weather. Changes are posted on the club's message channel by 07:00 on the day, and on the [events page](/news/) for anything longer.
+We cancel rides for ice, snow or a yellow wind warning. In bad weather, runs move to the lit paths, and boxing classes go ahead whatever the weather. We post changes on the club's message channel by 07:00 on the day, and on the [events page](/news/) for anything longer.

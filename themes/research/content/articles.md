@@ -52,27 +52,27 @@ label_theme_dark: "Dark"
 ## Structuring a knowledge hub
 
 Most hubs begin as a blog and stay one, which is why so many of them are
-unusable after year two. A stream is ordered by when you wrote something;
-a hub is ordered by what a reader needs. Those two orders diverge quickly.
+unusable after year two. A stream follows the order you wrote in. A
+hub follows the order a reader needs. Those two orders diverge quickly.
 
-The practical fix is to separate durable pages from dated ones early, give
-the durable pages stable URLs, and let the dated ones link into them.
+The fix is to split lasting pages from dated ones early. Give the lasting
+pages stable URLs, and let the dated ones link to them.
 
 ## Writing for citation
 
-A page that gets cited is one a reader can quote precisely. That means
-stable headings, a visible publication date paired with a machine-readable
-`<time>` element, and a correction note when something material changes,
-not a silent edit.
+A page that gets cited is one a reader can quote precisely. It needs
+stable headings and a visible date, paired with a machine-readable
+`<time>` element. When something important changes, add a correction note
+instead of a silent edit.
 
 The Research theme's `article` layout emits both date forms and leaves room above the
 prose for a standfirst that states the claim.
 
 ## On updating rather than rewriting
 
-An update adds; a rewrite replaces. If a reader who bookmarked the page two
-years ago would be confused by what they now find, it was a rewrite, and it
-deserves a new URL and a pointer from the old one.
+An update adds; a rewrite replaces. Picture a reader who bookmarked the page two
+years ago. If what they find now would confuse them, it was a rewrite. A
+rewrite deserves a new URL, with a pointer from the old one.
 
 ## Adding your own
 

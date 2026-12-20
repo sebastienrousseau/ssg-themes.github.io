@@ -111,6 +111,6 @@ Les noms ci-dessus sont des exemples fictifs. Remplacez-les par les entreprises 
 
 ## Devenir partenaire
 
-Un partenariat finance la formation des entraîneurs et des encadrants, les trousses de secours, le matériel de boxe et les séances jeunes. En échange, les partenaires voient leur nom sur la tenue du club et sur cette page, et disposent d’un stand lors de la cyclosportive de printemps.
+Un partenariat finance la formation des entraîneurs et des encadrants, les trousses de secours, le matériel de boxe et les séances jeunes. En échange, leur nom figure sur la tenue du club et sur cette page. Ils disposent aussi d’un stand à la cyclosportive de printemps.
 
 Écrivez à [sponsors@example.com](mailto:sponsors@example.com) pour recevoir le dossier de partenariat.

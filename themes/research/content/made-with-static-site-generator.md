@@ -51,17 +51,17 @@ label_theme_dark: "Dark"
 
 ## Compilation
 
-Articles, papers and editorial pages are kept as Markdown with structured
-front matter: authors, dates, tags. [Static Site Generator](https://static-site-generator.com/) compiles
-the set into static HTML and derives the RSS, Atom and JSON feeds and the
-sitemap listed in the footer, so each citation points at a stable file. The
+We keep articles, papers and editorial pages as Markdown, with authors,
+dates and tags at the top of each file. [Static Site Generator](https://static-site-generator.com/)
+turns the set into static HTML. It also builds the RSS, Atom and JSON feeds
+and the sitemap in the footer, so each citation points at a stable file. The
 generator's code and history are open in its
 [GitHub repository, static-site-generator](https://github.com/sebastienrousseau/static-site-generator).
 
 ## Presentation
 
-The reading column in the system typeface, the citation card and the tag pages are styled
-with [Skeletonic](https://skeletonic.com/) underneath the Research theme's own rules. The
+[Skeletonic](https://skeletonic.com/) styles the reading column, the citation
+card and the tag pages, and the Research theme adds its own rules on top. The
 gallery's build tests the colour tokens at WCAG AAA in light and dark modes.
 
 ## Provenance of requests
@@ -69,5 +69,5 @@ gallery's build tests the colour tokens at WCAG AAA in light and dark modes.
 Reading an article makes no request to another host. There is no
 analytics script and no externally hosted font.
 
-Research is a fictional hub. The Research theme is catalogued with the others
+Research is a fictional hub. You can find the Research theme with the others
 in the [Static Site Generator theme gallery](https://themes.static-site-generator.com/).

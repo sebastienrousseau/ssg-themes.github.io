@@ -102,7 +102,7 @@ slug_cookies: "cookies/"
 ## À chaque séance
 
 <ul class="checks">
-<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span><strong>Un encadrant ou un entraîneur, et un serre-file.</strong> L’encadrant donne l’allure ; le serre-file ou un second entraîneur veille à ce que personne ne soit laissé de côté.</span></li>
+<li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span><strong>Un encadrant ou un entraîneur, et un serre-file.</strong> L’encadrant donne l’allure ; le serre-file ou un second entraîneur veille à ce que personne ne reste en arrière.</span></li>
 <li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span><strong>Un briefing au départ.</strong> Le parcours, le programme de la séance et les dangers connus de l’encadrant.</span></li>
 <li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span><strong>Une personne à prévenir pour chacun.</strong> Les adhérents tiennent la leur à jour ; les personnes à l’essai en donnent une au début.</span></li>
 <li><span class="glyph" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span><strong>Un secouriste.</strong> Chaque entraîneur et chaque encadrant détient un certificat de premiers secours à jour.</span></li>
@@ -127,7 +127,7 @@ Faites passer chaque annonce le long du groupe, de l’avant vers l’arrière o
 </table>
 </div>
 
-La règle 66 du code de la route britannique (Highway Code) indique que rouler à deux de front peut être plus sûr pour les groupes nombreux sur des routes étroites, et demande aux cyclistes de se mettre en file indienne pour laisser doubler les automobilistes quand c’est sans danger. Le club roule ainsi. Tenez votre ligne, restez à une demi-roue ou une roue du cycliste qui vous précède, et ne chevauchez jamais sa roue.
+Selon la règle 66 du code de la route britannique, rouler à deux de front est parfois plus sûr en grand groupe sur route étroite. Elle demande aussi de passer en file indienne pour laisser doubler les automobilistes quand c’est sans danger. Le club roule ainsi. Tenez votre ligne, restez à une demi-roue ou une roue du cycliste qui vous précède, et ne chevauchez jamais sa roue.
 
 ## Course à pied : à la nuit tombée
 
@@ -136,7 +136,7 @@ D’octobre à mars, portez un vêtement réfléchissant et une lampe. Les sorti
 ## Boxe : le contact par choix
 
 - Le sparring est facultatif, et un entraîneur valide chaque adhérent par écrit avant son premier round.
-- Un entraîneur surveille chaque round. Gants, casques et protège-dents sont contrôlés avant.
+- Un entraîneur surveille chaque round. L’entraîneur vérifie d’abord gants, casques et protège-dents.
 - Les jeunes s’entraînent avec l’accord d’un parent et en présence permanente de deux adultes.
 
 ## Bien-être

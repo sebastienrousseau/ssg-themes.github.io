@@ -6,7 +6,7 @@ layout: "page"
 changefreq: "yearly"
 headline: "How the Club website is built"
 subtitle: "About the site"
-lead: "The club website is built like a good training session: planned before anyone arrives."
+lead: "We build the club website like a good training session: everything is planned before anyone arrives."
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
 crumb: "Made with Static Site Generator"
@@ -51,8 +51,8 @@ The timetable, the sport pages, membership prices and results
 on this site are Markdown files kept by volunteers.
 [Static Site Generator](https://static-site-generator.com/) builds them,
 with the Club theme's templates, into static HTML pages before they
-go online. When a coach moves a class or a leader changes a meeting point, the page is
-rebuilt and published again; there is no club database to log into.
+go online. When a coach moves a class or a leader changes a meeting point, we rebuild the
+page and publish it again. There is no club database to log into.
 
 The generator is free and open source. Its code is on GitHub in the
 [Static Site Generator
@@ -68,5 +68,5 @@ footer columns over it.
 ## Sample club
 
 Club is fictional, and so are its sessions, coaches, results
-and sponsors. Other themes built on the same tools are collected in the
+and sponsors. You can find other themes made with the same tools in the
 [SSG themes gallery](https://themes.static-site-generator.com/).

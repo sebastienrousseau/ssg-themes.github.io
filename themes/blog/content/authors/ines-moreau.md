@@ -67,7 +67,7 @@ description: "Inès Moreau is a fictional editor for the Blog sample magazine, i
 keywords: "Inès Moreau, magazine editor"
 eyebrow: "Author"
 headline: "Inès Moreau"
-lead: "Inès edits the magazine’s bilingual issues, from the shared outline to the last caption check in both languages. She is a fictional contributor, written for this demo."
+lead: "Inès edits the issues that come out in two languages, from the shared plan to the last caption check. She is a made-up writer for this demo."
 layout: "list"
 list_type: "ProfilePage"
 parent_href: "/blog/authors/"
@@ -77,7 +77,7 @@ person_role: "Editor, bilingual issues"
 person_initials: "IM"
 ---
 
-Inès runs the issues that appear in English and French at once. She writes about the editorial process behind them: outlines, translation briefs and the final read in each language.
+Inès runs the issues that come out in English and French at once. She writes about the work behind them: the plan, the brief for each translator and the last read in each language.
 
 ## Stories by Inès Moreau
 
