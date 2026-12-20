@@ -16,7 +16,7 @@
 {% block content %}
 <article class="taxonomy-index taxonomy-index-{{ taxonomy_name }}">
   <header>
-    <h1>{{ taxonomy_title }}</h1>
+    <h1>{% if site.language and site.language[:2] == 'fr' %}Tous les tags d’Atlas{% else %}Every tag used in Atlas{% endif %}</h1>
     <p class="lede">
       {%- if site.language and site.language[:2] == 'fr' -%}
         Chaque sujet abordé dans ces pages, avec le nombre d’articles classés

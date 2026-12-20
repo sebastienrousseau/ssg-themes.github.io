@@ -1,8 +1,8 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "About — Atlas"
-description: "Editorial standards, corrections policy, and how the Atlas theme is built."
+title: "Editorial standards and structure | Atlas"
+description: "The corrections policy and sourcing rules Atlas ships as a template, and how its layouts and colour tokens are put together."
 keywords: "atlas about, editorial standards, corrections policy"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -68,7 +68,7 @@ header and footer are partials. Page copy is Markdown injected with
 `{{!content}}`.
 
 Earlier releases of this theme inlined a 183 KB stylesheet into each of
-eight layouts — 1.9 MB of duplicated CSS that had already drifted into five
+eight layouts: 1.9 MB of duplicated CSS in total that had already drifted into five
 different versions. There is now one stylesheet.
 
 ## Verifying a change

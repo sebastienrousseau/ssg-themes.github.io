@@ -4,9 +4,9 @@ Editorial and knowledge-hub theme for long-form writing. A serif reading column 
 
 ![Atlas screenshot](images/screenshot.png)
 
-- **Demo:** <https://ssg-themes.github.io/atlas/>
+- **Demo:** <https://themes.static-site-generator.com/atlas/>
 - **Licence:** MIT
-- **Requires:** ssg 0.0.50+ — translated slugs and the root-hosted default locale need it
+- **Requires:** ssg 0.0.50+: translated slugs and the root-hosted default locale need it
 
 ## Install
 
@@ -20,11 +20,11 @@ ssg build -f ssg.toml
 
 `ssg.toml` carries the site name, description, base URL and the
 content/template/output paths. **Change `base_url` and `site_url` before you
-deploy** — leaving the defaults is how a site ends up publishing an
+deploy**: leaving the defaults is how a site ends up publishing an
 `llms.txt` reading `MySsgSite` and JSON-LD pointing at `127.0.0.1`.
 
 Requires **ssg 0.0.50 or later**. Earlier versions do not resolve the layout
-named in front matter — every page renders through `page.html` — reject the
+named in front matter (every page renders through `page.html`), reject the
 `content/content.schema.toml` this theme ships, and drop the extracted
 stylesheet on any site published under a sub-path.
 
@@ -63,7 +63,7 @@ A missing or mistyped required field fails the build.
 | `nav_*` | Marks the current item with `aria-current="page"` |
 
 Page copy is the Markdown body, injected with `{{!content}}`. Note the
-`!` — it is the unescaped form. Plain `{{content}}` renders Markdown
+`!`: it is the unescaped form. Plain `{{content}}` renders Markdown
 output as visible escaped source.
 
 ## Customising
@@ -77,7 +77,7 @@ make check
 ```
 
 It parses the token blocks and asserts every declared pair against its WCAG
-target in **both** light and dark — 7:1 for text (1.4.6, AAA), 3:1 for
+target in **both** light and dark: 7:1 for text (1.4.6, AAA), 3:1 for
 borders and the focus ring (1.4.11). A failing token fails the build, so the
 accessibility claim stays true after you re-skin it.
 
@@ -91,7 +91,7 @@ state most visitors are in.
 
 These are not theme features; the theme links and skins them.
 
-- Search — injected as an accessible dialog with SRI on its script
+- Search, injected as an accessible dialog with SRI on its script
 - RSS, Atom, JSON Feed, `sitemap.xml`, `robots.txt`, web app manifest
 - CycloneDX SBOM, `llms.txt`, asset fingerprinting with integrity hashes
 

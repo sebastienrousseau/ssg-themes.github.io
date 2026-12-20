@@ -30,7 +30,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{{ page_title | default(taxonomy_title) }} — {{ site.title | default(site.name) }}</title>
+  <title>{{ page_title | default(taxonomy_title) }} — {{ site.name | default('Atlas') }} — {% if fr %}thème d’essais et de recherche{% else %}essay and research theme{% endif %}</title>
   <meta name="description" content="{{ page_description | default(site.description) }}">
   {% if site.base_url %}<link rel="canonical" href="{{ site.base_url | safe }}{{ page_url | default('/') | safe }}">{% endif %}
   <meta name="generator" content="ssg-taxonomy">

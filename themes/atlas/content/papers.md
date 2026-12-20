@@ -1,8 +1,8 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Papers — Atlas"
-description: "Sample long-form and reference index for research-style publishing."
+title: "Long-form papers and reference | Atlas"
+description: "How Atlas handles long-form and reference work: what belongs in the papers index, citation conventions and accessible wide tables."
 keywords: "atlas papers, research index, technical writing"
 author: "SSG Theme Suite"
 date: "2026-08-11"
@@ -71,8 +71,8 @@ here and needs a table of contents.
 ## Accessibility of long documents
 
 Wide tables sit inside the theme's `.table-wrap`, which gives them their
-own scroll container so the page body never scrolls sideways at 320 px —
-the most common WCAG 1.4.10 failure in technical writing.
+own scroll container so the page body never scrolls sideways at 320 px,
+avoiding a common WCAG 1.4.10 failure in technical writing.
 
 Headings step by exactly one level. Skipping from `h2` to `h4` breaks the
 document outline that screen-reader users navigate by.
