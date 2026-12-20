@@ -3,7 +3,7 @@
 
 name = "Syntax"
 license = "MIT"
-licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
 description = "A product-site theme for a parser library with an in-browser WebAssembly playground: a banner-led home page with an install line and a trust strip, docs-style content pages, release notes, terminal-style shell sessions that type themselves out, and a playground page that runs any engine module in the visitor's tab. AAA colour in light and dark, with a Display P3 accent."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/syntax/"

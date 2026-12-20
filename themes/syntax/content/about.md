@@ -3,7 +3,7 @@ name: "Syntax"
 short_name: "Syntax"
 theme_color: "#ffffff"
 title: "About: who builds Syntax and why"
-description: "Who builds Your library, how it is run and the rule that every tool ships together."
+description: "Who builds Syntax, how it is run and the rule that every tool ships together."
 keywords: "parser library, playground, documentation"
 author: "Your name"
 date: "2026-12-01"
@@ -14,7 +14,7 @@ schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
 eyebrow: "About"
-headline: "Who builds it"
+headline: "Who builds Syntax"
 lead: "A maintainer, contributors, and a rule that every tool ships together."
 nav_about: "true"
 logo: "/logo.svg"
@@ -33,7 +33,7 @@ owner: "Your name"
 owner_url: "https://example.com/"
 release: "v1.2.0"
 licence: "the MIT licence"
-legal_note: "Your library is an independent open-source project."
+legal_note: "Syntax is an independent open-source project."
 assurance_data_title: "Your data never leaves your machine."
 assurance_data: "The library, the command line and the editor tools run locally, and the playground runs inside your tab."
 assurance_input_title: "Built for untrusted input."
@@ -43,7 +43,7 @@ assurance_licence: "MIT, with no account, API key or licence server."
 ---
 ## The project
 
-Your library is an independent open-source project. It is built in the open,
+Syntax is an independent open-source project. It is built in the open,
 and every release is signed.
 
 ## How it is run

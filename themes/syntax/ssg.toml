@@ -1,7 +1,7 @@
 # Sample configuration for the Syntax theme. base_url is overridden by the
 # gallery build. Paths are relative to the directory ssg runs from.
-site_name = "Your library"
-site_title = "Your library: a fast, strict parser for your format"
+site_name = "Syntax"
+site_title = "Syntax: a fast, strict parser for your format"
 site_description = "A parser library for your format, with a command line, editor support and an in-browser playground."
 base_url = "https://example.com"
 language = "en-GB"
