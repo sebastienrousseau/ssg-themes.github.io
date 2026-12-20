@@ -60,7 +60,7 @@ its workshop is the [Static Site Generator source on GitHub](https://github.com/
 
 ## Structure: Skeletonic
 
-Behind the large serif type and the golden-ratio grid sits
+Behind the large display type and the golden-ratio grid sits
 [Skeletonic](https://skeletonic.com/), a small CSS framework that handles spacing, the grid and
 the base type. The Portfolio theme draws its art direction over that frame,
 and its colour tokens pass WCAG AAA contrast checks in the gallery's build.

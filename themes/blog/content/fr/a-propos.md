@@ -101,7 +101,7 @@ d'abonnement et des liens vers les flux RSS et Atom.
 
 ## Pensé pour la lecture
 
-Le texte des articles est composé dans la police à empattements du système,
+Le texte des articles est composé dans la police du système,
 à environ 19 pixels, sur une colonne de 60 à 75 caractères : un article se
 lit comme une page de magazine, sur téléphone comme sur ordinateur. Le thème
 ne charge ni police, ni script, ni image depuis un autre site. Les boutons de

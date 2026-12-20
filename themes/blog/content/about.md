@@ -99,7 +99,7 @@ with a newsletter form and links to the RSS and Atom feeds.
 
 ## Built for reading
 
-Story text is set in the system's serif typeface at about 19 pixels, in a
+Story text is set in the system typeface at about 19 pixels, in a
 column of 60 to 75 characters, so a story reads like a magazine page on a
 phone or a desktop. The theme loads no fonts, scripts or images from other
 sites. The share buttons are ordinary links: nothing is sent to a social

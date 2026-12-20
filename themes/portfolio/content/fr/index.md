@@ -2,7 +2,7 @@
 name: "Portfolio"
 short_name: "KA"
 title: "Portfolio : thème de portfolio de direction artistique"
-description: "Un portfolio de direction artistique : grande typographie à empattements, palette dorée, études de cas détaillées et une invitation claire à prendre contact."
+description: "Un portfolio de direction artistique : grande typographie de titrage, palette dorée, études de cas détaillées et une invitation claire à prendre contact."
 keywords: "portfolio créatif, direction artistique, portfolio de designer, thème SSG"
 author: "SSG Theme Suite"
 date: "2026-09-13"

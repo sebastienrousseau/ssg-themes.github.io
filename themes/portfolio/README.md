@@ -1,7 +1,7 @@
 # Portfolio
 
 Portfolio is an expressive creative-portfolio theme for Static Site Generator.
-It sets large serif type, an ivory, ink and antique-gold palette and
+It sets large display type, an ivory, ink and antique-gold palette and
 photo-led case studies on one golden-ratio system: the type scale, the
 spacing scale and the 38.2 / 61.8 column splits all derive from phi.
 

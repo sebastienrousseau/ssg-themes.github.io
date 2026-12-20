@@ -61,7 +61,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Research</h3>
-          <p class="tile-subhead">Thème d’essais et de recherche : une colonne de lecture en serif, des articles faciles à citer, des pages d’étiquettes et de la place pour des notes de recherche longues.</p>
+          <p class="tile-subhead">Thème d’essais et de recherche : une colonne de lecture sereine aux tons bleu nuit, des articles faciles à citer, des pages d’étiquettes et de la place pour des notes de recherche longues.</p>
           <p class="tile-callout">7 gabarits · Recherche, essais, référence</p>
         </div>
         <div class="tile-ctas">

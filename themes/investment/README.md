@@ -31,7 +31,7 @@ and the contact address before deployment.
 ## Design
 
 - Ivory paper, navy ink and brass rules (brass carries the actions in dark
-  mode), with serif headings and 17-pixel body text on a 1.618 line height
+  mode), with large headings and 17-pixel body text on a 1.618 line height
 - golden-ratio proportions: spacing `--space-3xs` to `--space-xl` (0.382 to
   6.854rem, 1rem times powers of phi), type steps of the body size times
   powers of sqrt(phi), a 41.5rem reading measure, a 67.15rem wide width

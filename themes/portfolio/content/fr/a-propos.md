@@ -168,7 +168,7 @@ label_langs: "Langue"
 ## Un portfolio qui a de l'amplitude
 
 Le thème Portfolio s'inspire des monographies imprimées de direction artistique : grands
-caractères à empattements, palette ivoire et or ancien, et proportions tirées du nombre d'or,
+caractères de titrage, palette ivoire et or ancien, et proportions tirées du nombre d'or,
 de l'échelle typographique au partage des colonnes 61,8 / 38,2. Ses photographies sont
 livrées avec le thème, et il n'appelle aucun service de polices ni script de suivi.
 

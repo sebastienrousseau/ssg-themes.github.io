@@ -75,7 +75,7 @@ index and the `llms.txt` file that tells AI assistants what the site holds.
 
 [Skeletonic](https://skeletonic.com/) provides the core stylesheet. It loads
 first, and the theme's own styles set the ivory, navy and brass palette,
-the serif headings and the layout of each section on top of it.
+the headings and the layout of each section on top of it.
 
 ## Checked on every build
 

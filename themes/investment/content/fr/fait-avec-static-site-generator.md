@@ -76,7 +76,7 @@ aux assistants d'IA ce que contient le site.
 
 [Skeletonic](https://skeletonic.com/) fournit la feuille de style de base.
 Elle se charge en premier, puis les styles propres au thème posent la palette
-ivoire, bleu marine et laiton, les titres à empattements et la mise en page de
+ivoire, bleu marine et laiton, les titres et la mise en page de
 chaque section.
 
 ## Vérifié à chaque construction

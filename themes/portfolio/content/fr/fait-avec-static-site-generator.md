@@ -176,7 +176,7 @@ générateur est un projet ouvert ; son atelier est le
 
 ## Structure : Skeletonic
 
-Derrière les grands caractères à empattements et la grille au nombre d'or se
+Derrière les grands caractères de titrage et la grille au nombre d'or se
 trouve [Skeletonic](https://skeletonic.com/), un petit cadre CSS qui gère les espacements, la
 grille et le texte de base. Le thème Portfolio pose sa direction artistique
 sur cette trame, et ses couleurs passent les contrôles de contraste WCAG AAA

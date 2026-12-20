@@ -52,7 +52,7 @@ label_langs: "Language"
 
 ## A portfolio with range
 
-The Portfolio theme takes its cue from printed art-direction monographs: large serif
+The Portfolio theme takes its cue from printed art-direction monographs: large display
 type, an ivory and antique-gold palette, and proportions drawn from the golden ratio, from
 the type scale to the 61.8 / 38.2 column split. Its photographs ship with the theme, and it
 calls no font service or tracking script.

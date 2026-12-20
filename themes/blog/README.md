@@ -2,7 +2,7 @@
 
 An airy editorial blog theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator).
 
-A centred wordmark between the section links and the reader controls, a featured story above a latest-story grid, topic and author pages, and long-form posts set in a serif reading column with a contents box, share links, an author note and related stories. A newsletter form and RSS and Atom links close every page.
+A centred wordmark between the section links and the reader controls, a featured story above a latest-story grid, topic and author pages, and long-form posts set in a comfortable reading column with a contents box, share links, an author note and related stories. A newsletter form and RSS and Atom links close every page.
 
 ![Blog screenshot](images/screenshot.png)
 

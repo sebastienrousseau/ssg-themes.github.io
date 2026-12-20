@@ -28,7 +28,7 @@ MONO_STACK = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 # once those branches have merged; nothing else may be added to it.
 FONT_PENDING = frozenset({
     "academic", "advisor", "audio",
-    "opensource", "payments", "research",
+    "opensource", "payments",
 })
 
 FONT_FILE_SUFFIXES = frozenset({".woff", ".woff2", ".ttf", ".otf", ".eot"})

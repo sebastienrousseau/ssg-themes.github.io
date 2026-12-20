@@ -61,7 +61,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Research</h3>
-          <p class="tile-subhead">Essay and research theme: a serif reading column, citation-friendly articles, tag pages and room for long-form research notes.</p>
+          <p class="tile-subhead">Essay and research theme: a calm blue-hour reading column, citation-friendly articles, tag pages and room for long-form research notes.</p>
           <p class="tile-callout">7 layouts · Research and essay publication</p>
         </div>
         <div class="tile-ctas">

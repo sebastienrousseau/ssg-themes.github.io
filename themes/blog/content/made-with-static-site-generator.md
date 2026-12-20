@@ -44,7 +44,7 @@ copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
 screenshot_alt: "The Blog home page: a featured story with a large photograph, a grid of the latest stories and topic tiles, under a centred wordmark."
 translation_key: "made-with-static-site-generator"
 title: "Made with Static Site Generator | Blog"
-description: "Blog’s colophon: Static Site Generator turns each story into a page and a feed entry, and Skeletonic sets the serif columns of the magazine."
+description: "Blog’s colophon: Static Site Generator turns each story into a page and a feed entry, and Skeletonic sets the reading columns of the magazine."
 keywords: "blog colophon, static site generator, skeletonic"
 eyebrow: "Colophon"
 headline: "How Blog goes to press"
@@ -82,7 +82,7 @@ source is public in the [Static Site Generator project on GitHub](https://github
 
 ## The typesetting
 
-The long serif measure, the story grid and the contents box start from
+The long reading measure, the story grid and the contents box start from
 [Skeletonic](https://skeletonic.com/), a compact CSS framework. Blog adds its own palette
 and type scale on top, and the build checks every colour pair at WCAG AAA so
 features stay readable in light and dark modes.
