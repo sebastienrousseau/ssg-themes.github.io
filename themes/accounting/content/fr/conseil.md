@@ -54,7 +54,7 @@ faq_a1: "Une estimation mois par mois de l’argent qui entrera sur le compte ba
 faq_q2: "Faut-il être sole trader ou créer une limited company ?"
 faq_a2: "Cela dépend de votre bénéfice, de ce que vous prélevez, des risques de l’activité et du temps que vous voulez consacrer à l’administratif. Une limited company peut réduire l’impôt total sur les bénéfices élevés et limite votre responsabilité personnelle, mais elle coûte plus cher à gérer. Nous comparons les deux avec vos chiffres."
 faq_q3: "Que sont les management accounts ?"
-faq_a3: "Des comptes de gestion courts, établis chaque mois ou chaque trimestre pour les dirigeants plutôt que pour Companies House : compte de résultat, bilan, trésorerie et comparaison avec le budget. Les banques les demandent souvent aussi."
+faq_a3: "Des comptes courts, établis chaque mois ou chaque trimestre pour les dirigeants et non pour Companies House. Ils montrent le compte de résultat, le bilan, la trésorerie et l’écart avec le budget. Les banques les demandent souvent aussi."
 last_reviewed_text: "20 décembre 2026"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -121,9 +121,7 @@ non des comptes de l’an dernier.
 
 ## Prévisions de trésorerie
 
-Nous établissons une prévision de trésorerie sur douze mois à partir de
-votre historique bancaire réel, de vos échéances de TVA et d’impôt et des
-projets dont vous nous parlez. Chaque mois, nous la comparons au réalisé
+Nous établissons une prévision de trésorerie sur douze mois. Elle part de votre historique bancaire réel, de vos échéances de TVA et d’impôt et des projets dont vous nous parlez. Chaque mois, nous la comparons au réalisé
 et la prolongeons d’un mois : un manque de trésorerie apparaît tant qu’il
 est encore temps d’agir.
 
@@ -137,26 +135,17 @@ page. Banques et investisseurs demandent souvent les deux.
 ## Rémunération du dirigeant : salaire et dividendes
 
 La plupart des sociétés dirigées par leur propriétaire versent au
-dirigeant un petit salaire via la [paie](/fr/paie/) et le reste de ses
-revenus sous forme de dividendes, imposés différemment. Nous fixons ce
-dosage chaque année fiscale pour qu’il soit fiscalement efficace et que la
-société garde de quoi payer son propre impôt sur les sociétés
-(Corporation Tax).
+dirigeant un petit salaire via la [paie](/fr/paie/). Le reste de ses revenus arrive en dividendes, que l’impôt traite autrement. Nous fixons ce dosage chaque année fiscale pour limiter l’impôt. La société garde ainsi de quoi payer son propre impôt sur les sociétés (Corporation Tax).
 
 ## Sole trader ou limited company
 
-Créer une société peut réduire l’impôt sur les bénéfices élevés et sépare
-les dettes de l’entreprise des vôtres, mais impose des
-[comptes annuels](/fr/comptes-annuels/), une paie et davantage de
-formalités. Nous comparons les deux structures avec vos chiffres et vous
+Créer une société peut réduire l’impôt sur les bénéfices élevés et sépare les dettes de l’entreprise des vôtres. En échange, il faut des [comptes annuels](/fr/comptes-annuels/), une paie et plus de formalités. Nous comparons les deux structures avec vos chiffres et vous
 indiquons le niveau de bénéfice à partir duquel le changement devient
 rentable.
 
 ## Financement
 
-Pour un prêt, un découvert ou un crédit-bail, nous préparons la prévision
-et les comptes de gestion qu’attend la banque, et nous les passons en
-revue avec vous avant le rendez-vous.
+Pour un prêt, un découvert ou un crédit-bail, nous préparons la prévision et les comptes de gestion qu’attend la banque. Nous les passons en revue avec vous avant le rendez-vous.
 
 ## Comment le conseil est facturé
 

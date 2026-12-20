@@ -106,8 +106,7 @@ label_contents: "Sommaire"
 label_anchor: "Lien vers la section : "
 label_about: "À propos d’Accounting"
 ---
-Toute entreprise britannique a une courte liste d’obligations déclaratives,
-qui dépend de sa forme juridique. Commencez par le tableau ci-dessous,
+Toute entreprise britannique a une courte liste de documents à déposer. Cette liste dépend de sa forme juridique. Commencez par le tableau ci-dessous,
 puis lisez la page de chaque service dont vous avez besoin.
 
 ## Ce que chaque type d’entreprise doit déposer
@@ -118,38 +117,23 @@ puis lisez la page de chaque service dont vous avez besoin.
 | Partnership | Suivi des recettes et des dépenses | Non publiés | Déclaration de la partnership et Self Assessment de chaque associé | Seulement si vous avez des salariés |
 | Limited company | Comptabilité complète de la société | Déposés à Companies House | Déclaration de Corporation Tax, et Self Assessment de chaque dirigeant si nécessaire | Oui, dès qu’une personne perçoit un salaire, dirigeants compris |
 
-Quelle que soit sa forme, une entreprise s’immatricule à la TVA
-britannique (VAT) dès que son chiffre d’affaires taxable dépasse le seuil
-d’immatriculation, puis dépose des déclarations de TVA, en général chaque
-trimestre.
+Quelle que soit sa forme, une entreprise doit s’inscrire à la TVA britannique (VAT) dès que ses ventes taxables dépassent un seuil. Elle dépose ensuite une déclaration de TVA, en général tous les trois mois.
 
 ## Nos services
 
-- [Tenue comptable et TVA](/fr/tenue-comptable/) : rapprochement bancaire
-  mensuel, justificatifs associés aux opérations et déclarations de TVA
-  déposées avec un logiciel Making Tax Digital.
-- [Comptes annuels](/fr/comptes-annuels/) : comptes statutaires des
-  limited companies et des LLP, et confirmation statement annuel.
+- [Tenue comptable et TVA](/fr/tenue-comptable/) : chaque mois, nous pointons la banque et les reçus, puis nous déposons la TVA avec un logiciel Making Tax Digital.
+- [Comptes annuels](/fr/comptes-annuels/) : les comptes que les limited companies et les LLP doivent déposer chaque année, avec le confirmation statement.
 - [Déclarations fiscales](/fr/declarations-fiscales/) : Self Assessment
   des particuliers et déclaration de Corporation Tax (CT600) des
   sociétés.
-- [Paie](/fr/paie/) : bulletins de paie, déclarations PAYE / RTI,
-  retraite d’entreprise et formulaires de fin d’année.
-- [Conseil](/fr/conseil/) : prévisions de trésorerie, budgets, comptes de
-  gestion et aide aux décisions comme le passage en société.
+- [Paie](/fr/paie/) : bulletins de paie, déclarations de paie à HMRC, retraite d’entreprise et formulaires de fin d’année.
+- [Conseil](/fr/conseil/) : prévisions de trésorerie, budgets, chiffres du mois pour les dirigeants et aide aux grands choix, comme le passage en société.
 
 ## Comment les services s’articulent
 
-Les services partagent une seule comptabilité. Comme nous rapprochons la
-banque chaque mois, les comptes annuels partent de chiffres déjà
-vérifiés, et la déclaration fiscale découle des comptes. C’est pourquoi
-nous les proposons en [formules à forfait mensuel](/fr/tarifs/) plutôt
+Les services partagent une seule comptabilité. Nous pointons la banque chaque mois, donc les comptes annuels partent de chiffres déjà vérifiés. La déclaration fiscale découle ensuite des comptes. Voilà pourquoi nous les proposons en [formules à forfait mensuel](/fr/tarifs/) plutôt
 qu’à la mission.
 
 ## Nos clients
 
-Sole traders, partnerships et limited companies réalisant jusqu’à environ
-2 millions de livres sterling de chiffre d’affaires, avec jusqu’à
-cinquante salariés. Nous ne réalisons pas d’audit légal et ne prenons pas
-en charge les associations caritatives (charities) ni les entreprises
-financières réglementées, qui exigent un reporting spécialisé.
+Nous travaillons avec des sole traders, des partnerships et des limited companies. Leur chiffre d’affaires va jusqu’à environ 2 millions de livres, avec jusqu’à cinquante salariés. Nous ne faisons pas d’audit légal. Nous ne prenons pas non plus les associations caritatives (charities) ni les entreprises financières réglementées, qui demandent des rapports spécialisés.

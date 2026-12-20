@@ -49,7 +49,7 @@ service_type: "Établissement des comptes statutaires"
 cta_title: "Déposez vos comptes à temps"
 cta_body: "Si une date de dépôt approche, dites-le-nous lors d’un appel gratuit. Nous vous dirons franchement si nous pouvons la tenir."
 faq_title: "Questions sur les comptes annuels"
-faq_q1: "Quand les comptes annuels doivent-ils être déposés ?"
+faq_q1: "Quand faut-il déposer les comptes annuels ?"
 faq_a1: "Une private limited company doit déposer ses comptes à Companies House dans les neuf mois suivant la clôture de son exercice. Les premiers comptes d’une société sont dus 21 mois après sa date d’immatriculation."
 faq_q2: "Un sole trader doit-il établir des comptes annuels ?"
 faq_a2: "Les sole traders ne publient pas de comptes, mais il leur faut un bénéfice pour leur déclaration Self Assessment. Nous établissons des comptes simples pour la déclaration et pour que vous puissiez présenter vos chiffres à une banque ou à un bailleur."
@@ -117,9 +117,7 @@ label_contents: "Sommaire"
 label_anchor: "Lien vers la section : "
 label_about: "À propos d’Accounting"
 ---
-Chaque limited company et chaque LLP doit établir des comptes statutaires
-une fois par an et les déposer à Companies House, le registre des
-sociétés britannique, où tout le monde peut les consulter. HMRC en reçoit
+Chaque limited company et chaque LLP doit établir ses comptes statutaires une fois par an. Elle les dépose à Companies House, le registre des sociétés britannique, où tout le monde peut les consulter. HMRC en reçoit
 aussi un exemplaire, avec la déclaration de Corporation Tax de la
 société.
 
@@ -155,10 +153,7 @@ encore moins.
 
 ## Le confirmation statement
 
-Indépendamment des comptes, une société confirme une fois par an que les
-informations détenues par Companies House sont exactes : dirigeants,
-actionnaires, personnes exerçant un contrôle significatif et siège
-social. Nous le déposons pour chaque société cliente, dans le cadre de la
+Une fois par an, en plus des comptes, une société confirme que Companies House détient les bonnes informations. Cela couvre ses dirigeants, ses actionnaires, les personnes qui la contrôlent (plus d’un quart du capital ou des votes) et son siège social. Nous le déposons pour chaque société cliente, dans le cadre de la
 formule.
 
 ## Services associés

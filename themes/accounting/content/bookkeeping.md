@@ -47,16 +47,16 @@ bookmark_key: "accounting:bookmarks"
 service_name: "Bookkeeping and VAT returns"
 service_type: "Bookkeeping"
 cta_title: "Hand over the books"
-cta_body: "Bookkeeping is part of every monthly package. Book a free call and we will look at how your records are kept today."
+cta_body: "Bookkeeping is part of every monthly package. Book a free call and we will look at how you keep your records today."
 faq_title: "Bookkeeping questions"
 faq_q1: "What is the difference between bookkeeping and accounting?"
 faq_a1: "Bookkeeping records each transaction and checks it against the bank. Accounting uses those records to prepare accounts, tax returns and reports. Good bookkeeping makes the accounting quicker and cheaper."
 faq_q2: "How often should a small business do its bookkeeping?"
-faq_a2: "At least monthly. Monthly reconciliation catches missing receipts and bank errors while they are easy to fix, and it is what VAT and Making Tax Digital for Income Tax quarterly updates need anyway."
+faq_a2: "At least monthly. Monthly reconciliation, matching the books to the bank, catches missing receipts and bank errors while they are easy to fix. VAT returns and Making Tax Digital quarterly updates need it anyway."
 faq_q3: "When does a business have to register for VAT?"
-faq_a3: "When its taxable turnover over the last 12 months passes the VAT registration threshold, or is expected to within the next 30 days. The threshold was set at £90,000 in April 2024; GOV.UK has the current figure."
+faq_a3: "When its taxable turnover over the last 12 months passes the VAT registration threshold. It must also register if you expect the next 30 days alone to pass it. The threshold rose to £90,000 in April 2024, and GOV.UK has the current figure."
 faq_q4: "Which bookkeeping software do you use?"
-faq_a4: "We work in the main cloud bookkeeping packages that support Making Tax Digital, and we can move you onto one if you keep your records in a spreadsheet today."
+faq_a4: "We work in the main cloud bookkeeping packages that support Making Tax Digital. If you keep your records in a spreadsheet today, we can move you onto one."
 lang_code: "EN"
 lang_change: "Change language"
 label_langs: "Language"
@@ -94,13 +94,11 @@ them with your own figures before you register.
 Sole traders and landlords with qualifying income over the thresholds
 must now send quarterly updates to HMRC from digital records. Monthly
 bookkeeping means those updates are ready when they are due. The
-[tax returns page](/tax-returns/) explains who is affected and when.
+[tax returns page](/tax-returns/) explains who this affects and when.
 
 ## What we need from you
 
-Access to your bank feeds, copies of sales invoices if you raise them
-outside the software, and a photo of each receipt, taken with the
-bookkeeping app when you pay. Everything else we chase.
+We need access to your bank feeds and copies of any sales invoices you raise outside the software. Take a photo of each receipt with the bookkeeping app when you pay. We chase everything else.
 
 ## Related services
 

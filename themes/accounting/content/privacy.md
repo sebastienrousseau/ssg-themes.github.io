@@ -53,32 +53,32 @@ fr_current: ''
 ## This website
 
 The site sets no cookies, runs no analytics and loads nothing from
-advertising or tracking services. Pages are plain files served as they
-are, with nothing recorded about you by the pages themselves.
+advertising or tracking services. The server sends each page as a plain
+file, and the pages record nothing about you.
 
-Two settings are kept in your own browser’s storage and never sent to
-us: the colour mode you choose in the footer, and the pages you mark with
-Save page. Clearing your browser’s site data removes both.
+Your own browser keeps two settings, and never sends them to us. One is
+the colour mode you choose in the footer. The other is the list of pages
+you mark with Save page. Clearing your browser’s site data removes both.
 
-The only image, the card shown when a page is shared on social media,
-is hosted on cloudcdn.pro. Your browser does not fetch it when you read
-a page; the service that shows the shared link does.
+The only image is the card shown when someone shares a page on social
+media, and cloudcdn.pro hosts it. Your browser does not fetch it when you
+read a page; the service that shows the shared link does.
 
 ## Client records (sample wording)
 
-A real practice would explain here, under UK GDPR, which records it
-keeps for clients, why, and for how long. As a sample: client
-bookkeeping and tax records are kept for the period the law requires,
-usually at least six years after the end of the tax year or accounting
-period they relate to, and are shared only with HMRC, Companies House,
-pension providers and others the client authorises.
+A real practice would explain here, under UK GDPR (the UK’s data
+protection law), which records it keeps for clients, why, and for how
+long. As a sample: we keep client bookkeeping and tax records for as long
+as the law requires. That is usually at least six years after the end of
+the tax year or accounting period they relate to. We share them only with
+HMRC, Companies House, pension providers and others the client authorises.
 
 ## Your rights
 
-Under UK data protection law you can ask what personal data an
-organisation holds about you, have it corrected, and in some cases have
-it deleted. Complaints can be made to the Information Commissioner’s
-Office.
+Under UK data protection law you can ask an organisation what personal
+data it holds about you. You can have it corrected, and in some cases
+deleted. You can complain to the Information Commissioner’s Office, the
+UK’s data protection regulator.
 
 ## Contact
 

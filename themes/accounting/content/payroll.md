@@ -50,13 +50,13 @@ cta_title: "Hiring your first employee?"
 cta_body: "We set up the PAYE scheme, the pension and the first payslip with you. Book a free call before the first payday."
 faq_title: "Payroll questions"
 faq_q1: "What does a payroll service do?"
-faq_a1: "It works out each employee’s pay, tax, National Insurance, pension contributions and other deductions, issues payslips, reports every payment to HMRC through Real Time Information and tells you what to pay HMRC and the pension provider."
+faq_a1: "It works out each employee’s pay, tax, National Insurance, pension contributions and other deductions, and issues payslips. It reports every payment to HMRC through Real Time Information (RTI). It also tells you what to pay HMRC and the pension provider."
 faq_q2: "Does a director-only company need a payroll?"
 faq_a2: "If the director takes a salary, yes. Many owner-managed companies pay a small salary through payroll and the rest as dividends; we set the salary level as part of our advice."
-faq_q3: "When must PAYE be paid to HMRC?"
+faq_q3: "When do I pay PAYE to HMRC?"
 faq_a3: "By the 22nd of the following tax month if you pay electronically, or the 19th by post. Small employers can sometimes pay quarterly; we tell you which applies."
-faq_q4: "Which employees must be enrolled in a workplace pension?"
-faq_a4: "Workers aged 22 or over and under State Pension age who earn above the earnings trigger, currently £10,000 a year, must be enrolled automatically. Others can ask to join."
+faq_q4: "Which employees must I enrol in a workplace pension?"
+faq_a4: "You must enrol workers automatically if they are 22 or over and under State Pension age. They must also earn above the earnings trigger, currently £10,000 a year. Others can ask to join."
 lang_code: "EN"
 lang_change: "Change language"
 label_langs: "Language"
@@ -72,18 +72,14 @@ going. We do all three for small employers and director-only companies.
 - Pay worked out each week or month, including tax, National Insurance,
   student loan and pension deductions.
 - Payslips sent to each employee by email or through a secure portal.
-- A Full Payment Submission to HMRC through Real Time Information on or
-  before each payday.
+- A Full Payment Submission to HMRC on or before each payday, through Real Time Information (HMRC's system for reporting pay as you run it).
 - A monthly note of what to pay HMRC and the pension provider, and when.
 - Starters and leavers handled, with P45s for leavers.
 - Statutory sick, maternity and paternity pay worked out when needed.
 
 ## Workplace pensions
 
-Every employer has duties under automatic enrolment. We assess each
-worker every pay period, enrol those who qualify, send contributions
-schedules to the pension provider and file the declaration of compliance
-with The Pensions Regulator.
+Every employer must put eligible staff into a workplace pension. The law calls this automatic enrolment. We check each worker every pay period and enrol those who qualify. We send the pension provider its schedule of payments, and file your declaration of compliance with The Pensions Regulator.
 
 ## Year-end payroll forms
 

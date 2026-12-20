@@ -47,7 +47,7 @@ bookmark_key: "accounting:bookmarks"
 hero_eyebrow: "Accountants for small businesses"
 hero_title: "Your books, kept."
 hero_title_muted: "Your deadlines, met."
-hero_lead: "Accounting looks after the bookkeeping, VAT, year-end accounts, tax returns and payroll of sole traders and small limited companies, for one fixed monthly fee agreed before we start."
+hero_lead: "Accounting keeps the books and handles VAT, year-end accounts, tax returns and payroll for sole traders and small limited companies. You pay one fixed monthly fee, agreed before we start."
 cta_label: "Book a free call"
 hero_link: "See sample prices"
 spec_line: "Bookkeeping · VAT · Year-end accounts · Tax returns · Payroll · Advisory"
@@ -118,14 +118,14 @@ step2_title: "A fixed quote in writing"
 step2_body: "One monthly fee covering every service you need, with an engagement letter that lists each one."
 step3_eyebrow: "Step 3"
 step3_title: "Your books, every month"
-step3_body: "Bank feeds connected, a monthly check-in and a filing diary, so every deadline is met with time to spare."
+step3_body: "We connect your bank feeds, check in monthly and keep a filing diary, so you meet every deadline with time to spare."
 steps_cta: "See what each package costs"
 about_link: "Compare our services"
 faq_title: "Questions small businesses ask"
 faq_q1: "What does an accountant do for a small business?"
-faq_a1: "An accountant keeps or checks the books, prepares the year-end accounts, files the tax returns the business and its owners owe, runs payroll and explains the numbers so you can plan. Most small businesses hand over the filing and keep the day-to-day sales and spending records themselves."
+faq_a1: "An accountant keeps or checks the books and prepares the year-end accounts. They file the tax returns the business and its owners owe, run payroll and explain the numbers so you can plan. Most small businesses hand over the filing and keep the day-to-day sales and spending records themselves."
 faq_q2: "How much does an accountant cost for a small business?"
-faq_a2: "Our sample packages start at £45 a month for a sole trader and £120 a month for a limited company without VAT or staff. The fee is fixed for the year and agreed before we start; the pricing page lists what each package includes."
+faq_a2: "Our sample packages start at £45 a month for a sole trader and £120 a month for a limited company without VAT or staff. We fix the fee for the year and agree it before we start. The pricing page lists what each package includes."
 faq_q3: "Can I switch accountant part-way through the year?"
 faq_a3: "Yes. With your permission we contact your current accountant for the records they hold, a step called professional clearance, and take over from the next deadline. Switching usually takes about two weeks."
 faq_q4: "Do I need an accountant if I am a sole trader?"
@@ -139,9 +139,7 @@ en_current: ' aria-current="true"'
 fr_current: ''
 ---
 Accounting is a sample accountancy practice for small businesses: sole
-traders, partnerships and limited companies with up to fifty staff. We
-keep the books every month rather than once a year, so the tax return is
-never a surprise and the figures you plan with are current.
+traders, partnerships and limited companies with up to fifty staff. We keep the books every month, not once a year. Your tax return is never a surprise, and the figures you plan with are current.
 
 Every client has one named accountant, one fixed monthly fee and one
 filing diary. This page is sample content for the Accounting website

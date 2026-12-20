@@ -47,34 +47,29 @@ bookmark_key: "accounting:bookmarks"
 service_name: "Tax return preparation"
 service_type: "Tax preparation"
 cta_title: "Let us file your next return"
-cta_body: "A Self Assessment return can be taken on its own or as part of a monthly package. Book a free call to find out which suits you."
+cta_body: "You can book a Self Assessment return on its own or as part of a monthly package. Book a free call to find out which suits you."
 faq_title: "Tax return questions"
 faq_q1: "When is the Self Assessment deadline?"
-faq_a1: "For a tax year ending on 5 April, a paper return is due by 31 October and an online return by 31 January the following year. Any tax owed is also due by 31 January, with payments on account due on 31 January and 31 July."
+faq_a1: "For a tax year ending on 5 April, a paper return is due by 31 October. An online return is due by 31 January the following year. Any tax owed is also due by 31 January. Payments on account, advance payments towards next year’s bill, fall due on 31 January and 31 July."
 faq_q2: "Who has to send a Self Assessment tax return?"
 faq_a2: "Among others: sole traders earning more than £1,000 from self-employment, partners, landlords with untaxed rental income, and company directors with income not taxed through PAYE. GOV.UK has a short checker if you are unsure."
 faq_q3: "When does a limited company pay Corporation Tax?"
 faq_a3: "Most small companies pay nine months and one day after the end of their accounting period, and file the Company Tax Return within twelve months. The return and the payment have different deadlines, so it is easy to miss one."
 faq_q4: "What is Making Tax Digital for Income Tax?"
-faq_a4: "A change that requires sole traders and landlords above an income threshold to keep digital records and send HMRC a summary every quarter, plus a final declaration after the tax year. It started in April 2026 for qualifying income over £50,000 and is being extended to lower incomes."
+faq_a4: "A change in the rules for sole traders and landlords above an income threshold. They must keep digital records and send HMRC a summary every quarter, plus a final declaration after the tax year. It started in April 2026 for qualifying income over £50,000, and lower thresholds follow in later years."
 faq_q5: "What expenses can a sole trader claim?"
-faq_a5: "Costs incurred wholly and exclusively for the business, such as stock, business travel, phone and software, professional fees and a share of home running costs if you work from home. Personal spending and most entertaining cannot be claimed."
+faq_a5: "Costs you pay wholly and only for the business. Examples are stock, business travel, phone and software, and professional fees. If you work from home, a share of the running costs counts too. You cannot claim personal spending or most entertaining."
 lang_code: "EN"
 lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
-We prepare and file the tax returns a small business and its owners owe:
-Self Assessment for individuals and the Company Tax Return for limited
-companies. Each one starts from books we have already reconciled, so the
-figures are right before the return is drafted.
+We prepare and file the tax returns a small business and its owners owe. That means Self Assessment for individuals and the Company Tax Return for limited companies. Each return starts from books we have already checked against the bank, so the figures are right before we draft it.
 
 ## Self Assessment for individuals
 
-Sole traders, partners, landlords and company directors with untaxed
-income file a Self Assessment return for each tax year, which runs from
-6 April to 5 April.
+Sole traders, partners, landlords and company directors with untaxed income file a Self Assessment return. They file one for each tax year, which runs from 6 April to 5 April.
 
 | Date | What is due |
 | --- | --- |
@@ -88,26 +83,24 @@ know what to set aside.
 
 ## Corporation Tax for limited companies
 
-A company pays Corporation Tax on its profits. Small profits are taxed at
-the small profits rate and larger profits at the main rate, with marginal
-relief in between. We prepare the Company Tax Return (CT600) and its tax
+A company pays Corporation Tax on its profits. Small profits pay the small profits rate and larger profits pay the main rate. Between the two, marginal relief tapers the rate up. We prepare the Company Tax Return (CT600) and its tax
 computation alongside the [year-end accounts](/year-end-accounts/), and
 tell you the amount months before it is due.
 
 ## Making Tax Digital for Income Tax
 
-Since April 2026, sole traders and landlords whose qualifying income is
-over £50,000 must keep digital records and send HMRC quarterly updates,
-then a final declaration after the year. Lower thresholds follow in later
+Since April 2026, sole traders and landlords with qualifying income over £50,000 must keep digital records. They send HMRC quarterly updates, then a final declaration after the year. Lower thresholds follow in later
 years. Our [monthly bookkeeping](/bookkeeping/) produces the quarterly
-updates, so nothing extra is needed from you. Check the current
+updates, so you need to do nothing extra.
+
+Check the current
 thresholds on [GOV.UK](https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax).
 
 ## Claiming what you are owed
 
 Most of the tax we save clients comes from expenses they had not
 claimed: use of home, mileage, equipment and pension contributions. We
-ask about each one every year rather than waiting to be told.
+ask about each one every year instead of waiting for you to raise it.
 
 ## Related services
 

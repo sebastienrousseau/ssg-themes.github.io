@@ -50,19 +50,14 @@ label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
-This statement covers the Accounting sample website. The site aims to
-meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AAA,
-and the theme it is built on is tested against that level before each
-release.
+This statement covers the Accounting sample website. The site aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AAA. We test the theme behind it against that level before each release.
 
 ## What is tested
 
 - **Contrast.** Text and its background meet the AAA ratio of 7:1 in
   both the light and the dark colour modes, measured on the rendered
   pages.
-- **Keyboard.** Every link, menu and button, including the Services
-  menu and the question lists, can be reached and used with a keyboard,
-  with a visible focus outline.
+- **Keyboard.** You can reach and use every link, menu and button with a keyboard, including the Services menu and the question lists. Each shows a visible focus outline.
 - **Reflow.** Pages reflow to a single column down to 320 pixels wide
   without horizontal scrolling, and tables scroll within their own box.
 - **Motion.** Animation stops when your device asks for reduced motion,
@@ -72,9 +67,7 @@ release.
 
 ## Plain language
 
-Tax rules are hard enough. We write each page in short sentences, explain
-terms such as payments on account the first time they appear, and put
-deadlines in tables rather than paragraphs.
+Tax rules are hard enough. We write each page in short sentences and explain terms such as payments on account the first time they appear. Deadlines go in tables, not paragraphs.
 
 ## Known limits
 

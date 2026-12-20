@@ -55,8 +55,7 @@ fr_current: ''
 Every page on this site, from the bookkeeping guide to the sample price
 list, starts as a Markdown file. [Static Site
 Generator](https://static-site-generator.com/) turns those files and the
-Accounting theme’s templates into plain HTML before anything is
-published, so a visit fetches finished pages and runs no server code.
+Accounting theme’s templates into plain HTML before anything goes online. A visit fetches finished pages and runs no server code.
 The generator is open source; its code lives in the [Static Site
 Generator repository on
 GitHub](https://github.com/sebastienrousseau/static-site-generator).
