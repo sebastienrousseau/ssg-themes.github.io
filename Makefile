@@ -41,7 +41,6 @@ help:
 	@echo "  make build-gym        Build the Gym theme"
 	@echo "  make build-ai         Build the AI theme"
 	@echo "  make build-data       Build the Data theme"
-	@echo "  make build-waveform   Build the Waveform theme"
 	@echo "  make build-manual     Build the Manual theme"
 	@echo "  make build-consulting Build the Consulting theme"
 	@echo "  make build-api        Build the API theme"
@@ -95,7 +94,7 @@ build-advisor:
 build-ide:
 	@bash scripts/build.sh ide
 
-.PHONY: build-academic build-cli build-library build-audio build-cryptography build-science build-payments build-cycling build-accounting build-opensource build-specification build-platform build-font build-agency build-planner build-security build-gym build-ai build-banking build-data build-waveform build-manual build-consulting build-api
+.PHONY: build-academic build-cli build-library build-audio build-cryptography build-science build-payments build-cycling build-accounting build-opensource build-specification build-platform build-font build-agency build-planner build-security build-gym build-ai build-banking build-data build-manual build-consulting build-api
 
 build-academic:
 	@bash scripts/build.sh academic
@@ -153,9 +152,6 @@ build-ai:
 
 build-data:
 	@bash scripts/build.sh data
-
-build-waveform:
-	@bash scripts/build.sh waveform
 
 build-manual:
 	@bash scripts/build.sh manual
