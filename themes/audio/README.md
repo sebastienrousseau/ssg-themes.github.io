@@ -1,6 +1,6 @@
 # Audio
 
-Product site theme for audio software: a command-line tool, a library or a desktop app that records, transcribes, measures or visualises audio. The home page opens on a live analyser (layered waves and a frequency spectrum, with an opt-in microphone source), the feature tiles and a Signal views guide carry smaller live visuals, and the rest is documentation-style pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample product, Audio, is fictional.
+Site theme for musicians: a DJ, a producer, a band or a small label. The home page opens on a dark stage with the act's name in heavy capitals, a photo and the latest release; then a band of tour cities, the release with a track-list player, the next live dates, the discography, a short biography, press and booking, and a newsletter sign-up. Inner pages cover the music, the tour, the biography, a press kit, booking, questions and the site's policies, in English and French, on light and dark tokens gated at WCAG AAA. The sample act, Audio, is fictional.
 
 - **Demo:** <https://themes.static-site-generator.com/audio/>
 - **Licence:** MIT, sample content included
@@ -11,152 +11,81 @@ Product site theme for audio software: a command-line tool, a library or a deskt
 
 | File | Role |
 | --- | --- |
-| `_layouts/base.html` | The shell: head, CSP, JSON-LD, `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Top bar with disclosure panels and the menu toggle; four-column footer |
-| `_layouts/index.html`, `page.html`, `contact.html`, `404.html` | The page layouts |
+| `_layouts/base.html` | The shell: head, CSP, JSON-LD (`WebSite`, `MusicGroup`, the publisher and `WebPage`), header, main, footer, scripts |
+| `_layouts/header.html` | The top bar: name, four links and a Booking button, the language selector, search and the colour-scheme control. Below 60em the links open as a sheet from a menu button; without JavaScript they show as a row under the name |
+| `_layouts/footer.html` | Three link columns, the act's name in display type, the legal line and the credit |
+| `_layouts/index.html` | The home hero (`eyebrow`, `headline`, `headline_role`, `lead`, `hero_alt`, `release_*`, `tour_cta`), then the page body |
+| `_layouts/page.html`, `contact.html`, `404.html` | A stage hero with the page body; the booking form; the not-found page |
 | `_layouts/styles.css`, `skeletonic.min.css` | Tokens and components; Skeletonic CSS |
-| `_layouts/main.js`, `theme-init.js` | Menu, panels and colour-scheme runtime |
-| `_layouts/audio-visuals.js` | The live visuals: wave regions, spectrum bars, the analyser and its microphone source |
-| `_layouts/wave-engine.js`, `audio-sync.js` | Vendored release builds of [Sine Wave Generator](https://github.com/sebastienrousseau/sine-wave-generator) (MIT) and its Web Audio analyser; provenance and licence in `LICENSES/wave-engine.txt` |
+| `_layouts/main.js`, `theme-init.js` | The menu, the colour-scheme control, the sample player and the language selector |
 
-`content/` holds seventeen sample pages in English, each with a French translation.
+## Design
+
+- **Type:** the Skeletonic system stack (SF Pro on Apple devices, each platform's own face elsewhere), no downloaded fonts. The stage look comes from weights of 800 to 900, capitals and tight tracking on display sizes.
+- **Proportion:** golden ratio throughout: spacing 0.382 to 6.854rem in powers of phi, type in steps of the square root of phi, a 41.5rem measure, a 67.15rem wide column shared by the bar, the content and the footer, and 61.8/38.2 splits.
+- **Colour:** the top bar, the heroes, the release band, the newsletter and the footer are a dark stage in both schemes, lit by a magenta to amber glow that never sits under text. The rest follows the light or dark scheme.
+- **Motion:** headings rise in once and the band of cities slides with the scroll; both stop under reduced motion.
+
+## Content blocks
+
+The page bodies are Markdown with HTML blocks that use the theme's classes:
+
+| Block | Markup |
+| --- | --- |
+| Release with player | `div.release` > `figure.release-art` + `div.release-body`, holding `div[data-player]` > `ol.tracks` > `li.track[data-length]` with `.track-title` and `.track-len` |
+| Tour dates | `ol.dates` > `li.date` with `time.date-day`, `.date-where` (`.date-city`, `.date-venue`) and `.date-act` (`.status`, a ticket link); `li.date-past` for played dates |
+| Discography | `ul.discs` > `li.disc` with an image, an `h3` link and a line of facts |
+| Biography split | `div.split` > `figure.split-media` + `div.split-main`, with `dl.facts` |
+| Press kit | `ul.kit` > `li` > `a[download]` with `b` and `span` |
+| Cards | `div.cards` > `article.card` |
+| Newsletter | `section.signup.stage` with `form.signup-form` |
+| FAQ | the gallery's shared `section.faq` |
+
+### The sample player
+
+`main.js` turns each `[data-player]` list into preview buttons (`aria-pressed`), a deck with the title, a waveform and a clock, and announces the track politely. The theme ships no audio, so the previews are silent and the deck says so; the labels come from `data-label-play`, `data-label-pause`, `data-label-preview`, `data-label-idle` and `data-label-silent`. A real site connects its own `<audio>` files to the same buttons. Without JavaScript the track list stays a readable list.
 
 ## Branding a site with front matter
 
-The layouts hold no site name, URL or product copy. The template engine
-only sees a page's own front matter, so every page sets the site-wide keys
-below (the samples show a complete set).
+The template engine only sees a page's own front matter, so every page sets the site-wide keys (the samples show a complete set).
 
 | Keys | Used for |
 | --- | --- |
-| `brand_name, brand_word` | Site name (feeds, logo alt text, JSON-LD) and the wordmark in the top bar |
-| `app_*` | The SoftwareApplication node of the JSON-LD: id, name, description, OS, language, licence URL(s) |
-| `repo_url, repo_label` | Source link in the footer, the home page and JSON-LD `codeRepository` |
-| `download_url` | JSON-LD `downloadUrl` |
-| `author_type, author_name, author_url, author_same_as` | The publisher node of the JSON-LD (`Person` or `Organization`) |
-| `form_origin` | Origin added to the CSP `form-action` (every page) |
-| `form_action` | Contact form endpoint (pages using `contact`) |
-| `nav_feature_N_{path,title,desc}, nav_doc_N_{path,title,desc}` | The header's Features and Docs panels; `path` is relative to the site root, e.g. `features/#capture` |
-| `footer_feature_N_{path,label}, footer_doc_N_{path,label}` | Footer Features and Docs columns |
-| `copyright_year, copyright_holder, copyright_url, licence_note` | Optional footer copyright line; omitted when `copyright_holder` is unset |
-| `footer_tagline` | Sentence before the SSG credit in the footer |
-
-The home page (`layout: "index"`) also sets its section copy: `mock_*`
-(the three decorative hero cards), `partners_heading` and `partner_N`,
-`feature_heading` and `feature_N_{title,text,link,path}`, `showcase_*`
-(the second card grid), `dev_*`, `code_filename` and `code_html` (raw
-HTML for the code window), `trust_*` and `metric_N_{label,value}`,
-`stats_*`, `stat_N_{label,value}`, `stream_label` and `stream_N`.
-
-## Live audio visuals
-
-All of these are opt-in from front matter. A page that sets none of them
-renders exactly as before, so an existing site changes only when it adds
-a key.
-
-| Key | Effect |
-| --- | --- |
-| `wave_scripts` | Loads `wave-engine.js` and `audio-visuals.js` (deferred, same origin, with SRI) |
-| `audio_sync` | Also loads `audio-sync.js`, which the microphone source needs |
-| `hero_live` | The home hero shows the live analyser instead of the static preview card; set `live_title` and `live_caption` with it |
-| `feature_visuals` | The features grid becomes a bento grid, with a live waveform in tile 1 and a spectrum in tile 3; set `feature_1_visual` and `feature_3_visual` (their hidden captions) |
-| `cta_label`, `cta_path` | A call to action at the end of the top bar (every page sets the same pair) |
-
-Any page can hold its own regions in Markdown, as `content/signal-views.md`
-does:
-
-```html
-<figure class="card-visual" data-wave data-amplitude="0.28" data-layers="3" data-speed="0.004">
-  <div class="lane-stage"><svg class="lane-still" viewBox="0 0 600 120" aria-hidden="true">...</svg><canvas data-role="wave"></canvas></div>
-  <figcaption class="visual-caption">Three channels drawn on one axis.</figcaption>
-</figure>
-```
-
-`data-wave` draws one to three layered waves (`data-amplitude` is a share
-of the stage height); `data-sync="demo"` lets the demo signal drive them
-through the library's `syncToAudio()`; `data-bars` with `data-bands` draws
-a spectrum. The demo signal is a chord sequence with a kick and a hi-hat,
-synthesised in the page and measured with a Fourier transform on every
-frame. The analyser's microphone button uses the library's `AudioSync`
-on request only: the sound is analysed in the tab and never recorded or
-sent, and the button hides itself where the browser has no microphone API.
-
-Every region follows the same rules: the inline SVG is the picture without
-JavaScript and under reduced motion until the visitor presses Play; every
-region gets a Pause button (WCAG 2.2.2); a region off screen stops drawing
-(IntersectionObserver); text never sits on a canvas.
+| `brand_name` | The act's name: top bar, footer, JSON-LD |
+| `artist_genre`, `artist_description` | The `MusicGroup` node of the JSON-LD |
+| `author_type, author_name, author_url, author_same_as` | The publisher node of the JSON-LD |
+| `form_origin`, `form_action` | Origin added to the CSP `form-action`; the booking form endpoint |
+| `cta_label` | The Booking button (default "Booking") |
+| `nav_music`, `nav_tour`, `nav_about`, `nav_press`, `nav_contact` | Marks the current page in the top bar |
+| `copyright_year, copyright_holder, copyright_url, licence_note` | Optional legal line; omitted when `copyright_holder` is unset |
+| `footer_tagline` | The sentence in the footer |
+| `logo_url` | An SVG logo in place of the theme mark, in the top bar and as the favicon |
 
 ## Translating the interface
 
-Every interface string in the layouts has an optional key. A page that
-leaves a key unset prints the English default below, so an English site
-sets none of them; a translated page sets them in its front matter (the
-French samples in `content/fr/` set every one).
+Every interface string has an optional key with an English default, so an English site sets none of them and a translated page sets them all (the French samples do). `link_prefix` (default `{{site_path}}`) is the prefix of page links; a French page sets `/fr/`.
 
 | Key | English default |
 | --- | --- |
-| `link_prefix` | `{{site_path}}`: the prefix of the header, footer and home page links to other pages. A translated page sets its locale's root (`/fr/`) so those links stay in its language; feeds, the sitemap and assets keep the site root. |
-| `label_about` | About |
-| `label_accessibility` | Accessibility |
-| `label_and` | and |
-| `label_built_with` | Built with |
-| `label_cards_lead` | Each card opens its section on the features page. |
-| `label_changelog` | Changelog |
-| `label_colophon` | Colophon |
-| `label_contact` | Contact |
-| `label_contributing` | Contributing |
-| `label_docs` | Docs |
-| `label_docs_menu` | Docs menu |
-| `label_faqs` | FAQ |
-| `label_features` | Features |
-| `label_features_menu` | Features menu |
-| `label_form_email` | Email |
-| `label_form_email_hint` | Used only to reply to you. |
-| `label_form_message` | Message |
-| `label_form_name` | Your name |
-| `label_form_send` | Send message |
-| `label_getting_started` | Getting started |
-| `label_home` | `{{brand_name}} home` |
-| `label_home_page` | Go to the home page |
-| `label_in_numbers` | In numbers |
-| `label_install` | Install |
-| `label_menu` | Menu |
-| `label_mic_denied` | The microphone is not available, so the demo signal keeps playing. |
-| `label_mic_listening` | Listening in this tab. Nothing is recorded or sent. |
-| `label_mic_off` | Stop the microphone |
-| `label_mic_on` | Use my microphone |
-| `label_mic_stopped` | Microphone off. Back to the demo signal. |
-| `label_nav` | Primary |
-| `label_privacy` | Privacy |
-| `label_project` | Project |
-| `label_pause` | Pause animation |
-| `label_play` | Play animation |
-| `label_providers` | Providers |
-| `label_read_guide` | Read the getting started guide |
-| `label_security` | Security |
-| `label_see_features` | See what it does |
-| `label_site` | Site |
-| `label_sitemap` | Sitemap |
-| `label_skip` | Skip to main content |
-| `label_spectrum` | Spectrum |
-| `label_start` | Get started |
-| `label_terms` | Terms |
-| `label_theme` | Theme |
-| `label_theme_dark` | Dark |
-| `label_theme_light` | Light |
-| `label_theme_system` | System |
-| `label_waveform` | Waveform |
-| `label_what_it_does` | What it does |
+| `label_skip`, `label_menu`, `label_nav` | Skip to main content, Menu, Primary |
+| `label_music`, `label_tour`, `label_about`, `label_press` | Music, Tour, About, Press |
+| `label_listen`, `label_artist`, `label_site` | Listen, Artist, Site |
+| `label_contact`, `label_faqs` | Contact and booking, FAQ |
+| `label_accessibility`, `label_privacy`, `label_terms`, `label_sitemap` | Accessibility, Privacy, Terms, Sitemap |
+| `label_theme`, `label_theme_light`, `label_theme_dark`, `label_theme_system` | Theme, Light, Dark, System |
+| `label_form_title`, `label_form_name`, `label_form_email`, `label_form_email_hint` | Send an enquiry, Your name, Email, Used only to reply to you. |
+| `label_form_topic`, `label_topic_booking`, `label_topic_press`, `label_topic_other` | About, Booking a show or DJ set, Press and interviews, Something else |
+| `label_form_event`, `label_form_message`, `label_form_send` | Date and city (optional), Message, Send enquiry |
+| `label_home_page` | Back to the home page |
+| `label_made_with`, `slug_made_with` | Made with Static Site Generator, `made-with-static-site-generator/` |
 
-## Fidelity gate
+## Upgrading from the software theme
 
-A site that builds from this theme copies `_layouts/` unchanged and can
-fail its CI when its copy differs. A layout change is made here first.
+Before 2026-12-20 this theme presented an audio software product. The layouts and keys changed completely: the software pages (features, getting started, documentation, providers, signal views, changelog, contributing, security) are gone and redirect in the gallery to the nearest artist page, and the vendored wave library is no longer shipped. A live site on the old layouts must move its content to the new keys and blocks before it syncs.
 
 ## Known limits
 
 - **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/audio/` (`scripts/rebase_links.py`).
-- **Logo.** The top bar and favicon show the theme mark from `assets/marks/`; set `logo_url` to an SVG to use the site's own logo in both instead.
-- **Fixed asset paths.** `og:image` points at `images/screenshot.png` under the site root.
-- **Generator-injected English.** The search panel the generator adds (its button, placeholder and key hints) and the label it gives scrollable tables are English on every page; the theme cannot translate them.
-- **Form endpoint from front matter.** The contact form posts to `form_action`; the CSP allows `form_origin`. The samples use example.com.
+- **Fixed asset paths.** `og:image` points at `images/screenshot.png` and the JSON-LD image at `images/hero-1200.webp` under the site root.
+- **Generator-injected English.** The search panel the generator adds is English on every page.
+- **Sample links.** Ticket, store and form links point at example.com.

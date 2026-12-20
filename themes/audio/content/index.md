@@ -1,216 +1,112 @@
 ---
 name: "Audio"
 short_name: "Audio"
-title: "Audio: a theme for audio analysis product websites"
-description: "Sample home page of the Audio theme: the product site of a command-line tool that records audio, transcribes speech and measures the signal."
-keywords: "audio tool, speech to text, signal analysis, spectrum, command-line tool"
+title: "Audio: a theme for DJ, producer and band websites"
+description: "Sample home page of the Audio theme for musicians: the latest release with a track list player, tour dates, a biography, a press kit and booking."
+keywords: "dj website theme, musician website, band website, tour dates, press kit"
 author: "SSG Theme Suite"
-date: "2026-12-08"
-news_publication_date: "2026-12-08"
+date: "2026-12-20"
+news_publication_date: "2026-12-20"
 layout: "index"
 language: "en-GB"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Audio and signal tool"
-headline: "Turn recordings into transcripts, measurements and reports"
-lead: "A sample command-line tool that records audio, transcribes speech and measures the signal on your own machine."
+eyebrow: "New EP out now"
+headline: "Audio"
+lead: "Club nights, festival stages and live hybrid sets, from London to Lisbon. The new EP is four tracks for the last hour."
 brand_name: "Audio"
-brand_word: "audio"
-app_id: "app"
-app_name: "Audio"
-app_os: "macOS, Linux, Windows"
-app_language: "Python"
-app_license_url: "https://opensource.org/licenses/MIT"
-app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
-repo_url: "https://example.com/source/"
-download_url: "https://example.com/download/"
+artist_genre: "Electronic"
+artist_description: "Audio is a sample electronic act, a producer and DJ who plays club nights and live hybrid sets."
 author_type: "Organization"
-author_name: "Example Co"
+author_name: "Audio"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 form_origin: "https://example.com"
-nav_feature_1_path: "features/#capture"
-nav_feature_2_path: "features/#transcription"
-nav_feature_3_path: "features/#signal-analysis"
-nav_feature_4_path: "features/#dashboard"
-nav_doc_1_path: "getting-started/"
-nav_doc_2_path: "documentation/"
-nav_doc_3_path: "providers/"
-nav_doc_4_path: "changelog/"
-footer_feature_1_path: "features/#capture"
-footer_feature_2_path: "features/#transcription"
-footer_feature_3_path: "features/#signal-analysis"
-footer_feature_4_path: "features/#reports"
-footer_feature_5_path: "features/#export"
-footer_feature_6_path: "features/#dashboard"
-footer_doc_1_path: "documentation/"
-footer_doc_2_path: "signal-views/"
-app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
-repo_label: "Source code"
-nav_feature_1_title: "Capture"
-nav_feature_1_desc: "Record from any input device."
-nav_feature_2_title: "Speech to text"
-nav_feature_2_desc: "Transcripts with timestamps."
-nav_feature_3_title: "Signal analysis"
-nav_feature_3_desc: "Levels, loudness and spectrum."
-nav_feature_4_title: "Dashboard"
-nav_feature_4_desc: "A local web UI and REST API."
-nav_doc_1_title: "Getting started"
-nav_doc_1_desc: "Install and analyse a first file."
-nav_doc_2_title: "Reference"
-nav_doc_2_desc: "Commands and configuration."
-nav_doc_3_title: "Providers"
-nav_doc_3_desc: "Local and remote processing engines."
-nav_doc_4_title: "Changelog"
-nav_doc_4_desc: "What changed recently."
-footer_feature_1_label: "Capture"
-footer_feature_2_label: "Speech to text"
-footer_feature_3_label: "Signal analysis"
-footer_feature_4_label: "Reports"
-footer_feature_5_label: "Export"
-footer_feature_6_label: "Dashboard"
-footer_doc_1_label: "Reference"
-footer_doc_2_label: "Signal views"
-footer_tagline: "Sample content for the Audio theme."
-mock_1_label: "Speech to text"
-mock_1_value: "Transcript"
-mock_1_code: "transcribe talk.wav"
-mock_1_tag: "local engine"
-mock_2_label: "Signal analysis"
-mock_2_value: "Loudness"
-mock_2_value_tag: "spectrum"
-mock_2_code: "analyse"
-mock_2_tag: "peaks"
-mock_3_label: "Report"
-mock_3_value: "Ready"
-mock_3_meta: "Saved to reports/talk.html"
-partners_heading: "Works with"
-partner_1: "WAV and FLAC"
-partner_2: "MP3 and Ogg"
-partner_3: "Any microphone"
-partner_4: "Remote engines"
-partner_5: "Local engines"
-feature_heading: "From a recording to a report"
-feature_1_title: "Capture"
-feature_1_text: "Record from the default input or any device you name, at the sample rate and length you choose."
-feature_1_link: "Capture settings"
-feature_1_path: "features/#capture"
-feature_2_title: "Speech to text"
-feature_2_text: "Turn speech into a transcript with timestamps, saved as text and JSON next to the audio."
-feature_2_link: "How transcription works"
-feature_2_path: "features/#transcription"
-feature_3_title: "Signal analysis"
-feature_3_text: "Peak and average levels, loudness over time and a frequency spectrum for every file."
-feature_3_link: "What is measured"
-feature_3_path: "features/#signal-analysis"
-feature_4_title: "Reports"
-feature_4_text: "One HTML report per recording, with the transcript, the charts and a short summary."
-feature_4_link: "Read a report"
-feature_4_path: "features/#reports"
-feature_5_title: "Export"
-feature_5_text: "Write results as CSV, JSON or subtitles, ready for a spreadsheet or a video editor."
-feature_5_link: "Export formats"
-feature_5_path: "features/#export"
-feature_6_title: "A local dashboard"
-feature_6_text: "A web UI and REST API on your own machine for recording, analysing and browsing reports."
-feature_6_link: "The dashboard"
-feature_6_path: "features/#dashboard"
-showcase_eyebrow: "Providers"
-showcase_heading: "Pick where the audio goes"
-showcase_lead: "Three ways to run the engine. One setting switches between them."
-showcase_1_tag: "local"
-showcase_1_title: "On your machine"
-showcase_1_text: "The default. Audio never leaves the computer, and no key is needed."
-showcase_1_link: "All providers"
-showcase_1_path: "providers/"
-showcase_2_tag: "remote"
-showcase_2_title: "A hosted service"
-showcase_2_text: "Send audio to a speech service of your choice with your own API key."
-showcase_2_link: "All providers"
-showcase_2_path: "providers/"
-showcase_3_tag: "hybrid"
-showcase_3_title: "Best of both"
-showcase_3_text: "Measure the signal locally and send only the speech you choose."
-showcase_3_link: "All providers"
-showcase_3_path: "providers/"
-dev_heading: "Run it from a clone"
-dev_lead: "Clone the repository, install the requirements and point the tool at an audio file. It needs Python 3.10 or newer."
-dev_pills_label: "Commands"
-dev_pill_1: "audio record"
-dev_pill_2: "audio analyse"
-code_filename: "terminal"
-code_html: "<span class=\"syn-function\">git</span> clone https://example.com/audio.git\n<span class=\"syn-keyword\">cd</span> audio\n<span class=\"syn-function\">pip</span> install -r requirements.txt\n\n<span class=\"syn-comment\"># Record ten seconds, then transcribe and analyse</span>\n<span class=\"syn-function\">audio</span> record --seconds 10 talk.wav\n<span class=\"syn-function\">audio</span> transcribe talk.wav\n<span class=\"syn-function\">audio</span> analyse talk.wav"
-trust_heading: "Your audio, your files"
-trust_lead: "The tool runs on your machine and sends audio only to the services you configure."
-trust_text: "Keys live in a local .env file. With the local engine nothing leaves the computer; with a remote engine only the audio you choose is sent. The security page lists every outbound call."
-trust_cta: "Read the security page"
-metric_1_label: "Default engine"
-metric_1_value: "Local"
-metric_2_label: "Keys stored"
-metric_2_value: "In a local .env file"
-metric_3_label: "Telemetry"
-metric_3_value: "None"
-metric_4_label: "Sample licence"
-metric_4_value: "MIT"
-stats_heading: "What the sample ships"
-stats_lead: "Example figures for a product page. Replace them with your own."
-stat_1_label: "Commands"
-stat_1_value: "6"
-stat_2_label: "Audio formats"
-stat_2_value: "4"
-stat_3_label: "Export formats"
-stat_3_value: "3"
-stat_4_label: "Minimum Python"
-stat_4_value: "3.10"
-stream_label: "Where to get it"
-stream_1: "Source: example.com/source"
-stream_2: "Package: your package index"
-stream_3: "Version 2.0, released 20 November 2026"
-cta_label: "Install"
-cta_path: "getting-started/"
+footer_tagline: "Audio is a sample act: the releases, dates, venues and contacts on this site show what the theme can hold, and none of them are real."
 copyright_year: "2026"
-copyright_holder: "Example Co"
+copyright_holder: "Audio"
 copyright_url: "https://example.com/"
 licence_note: "Sample content under the MIT licence."
-hero_live: "true"
-wave_scripts: "true"
-audio_sync: "true"
-feature_visuals: "true"
-live_title: "Live analyser: demo signal at 120 BPM"
-live_caption: "A chord sequence with a kick and a hi-hat, synthesised in your browser and measured with a Fourier transform. Sine Wave Generator, an open-source canvas library, draws the waves. Try your own voice with the microphone: the sound stays in this tab and nothing is recorded or sent."
-feature_1_visual: "Live waveform of the demo signal."
-feature_3_visual: "Live spectrum of the demo signal, from bass on the left to treble on the right."
 lang_code: "EN"
 lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+headline_role: "Producer and DJ"
+hero_alt: "A lone figure stands at the end of a corridor of red and pink neon light"
+release_kicker: "Latest release · EP"
+release_title: "Night Signal"
+release_alt: "Night Signal cover: violet and red strands of light in the dark"
+release_meta: "4 tracks · 17 min · out 21 Nov 2026"
+release_path: "music/#night-signal"
+release_cta: "Listen to Night Signal"
+tour_cta: "Tour dates"
 ---
-## What is this site?
+<div class="ticker" aria-hidden="true"><ul class="ticker-track"><li>London</li><li>Paris</li><li>Lisbon</li><li>Berlin</li><li>Lyon</li><li>Amsterdam</li><li>London</li><li>Paris</li><li>Lisbon</li><li>Berlin</li><li>Lyon</li><li>Amsterdam</li></ul></div>
 
-This is the sample content of the Audio theme, a product site for an
-audio and signal tool. Every name, figure and link on it is an example: a
-real site sets its own in front matter.
+<section class="section stage" aria-labelledby="night-signal-title">
+<div class="wrap">
+<div class="release" id="night-signal">
+<figure class="release-art"><img src="/images/night-signal-640.webp" srcset="/images/night-signal-640.webp 640w, /images/night-signal-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Night Signal cover: violet and red strands of light in the dark" loading="lazy" decoding="async"></figure>
+<div class="release-body">
+<p class="eyebrow">Latest release · EP</p>
+<h2 class="release-title" id="night-signal-title">Night Signal</h2>
+<p class="lead">Four tracks written for the last hour of a club night: slow to build, heavy in the low end and bright at the top.</p>
+<dl class="release-facts"><div><dt>Out</dt><dd>21 Nov 2026</dd></div><div><dt>Length</dt><dd>17 min</dd></div><div><dt>Format</dt><dd>Digital and 12-inch vinyl</dd></div></dl>
+<div class="player" data-player data-label-play="Play" data-label-pause="Pause" data-label-preview="Preview" data-label-idle="Choose a track to preview" data-label-silent="silent sample preview"><ol class="tracks"><li class="track" data-length="252"><span class="track-title">Night Signal</span><span class="track-len">4:12</span></li><li class="track" data-length="228"><span class="track-title">Low Orbit</span><span class="track-len">3:48</span></li><li class="track" data-length="306"><span class="track-title">Afterhours Choir</span><span class="track-len">5:06</span></li><li class="track" data-length="271"><span class="track-title">Red Room</span><span class="track-len">4:31</span></li></ol></div>
+<p class="player-note">Sample player: the previews are silent, because the theme ships no audio. A real site connects its own files to the same buttons.</p>
+<div class="cta-row"><a class="btn btn-ghost" href="https://example.com/store/night-signal/">Buy or stream<span class="visually-hidden"> Night Signal</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div>
+</div>
+</div>
+</div>
+<div class="glow" aria-hidden="true"></div>
+</section>
 
-## What do I need?
+<section class="section" aria-labelledby="tour-title">
+<div class="wrap">
+<div class="section-head section-head-row"><div><p class="eyebrow">On tour, winter 2027</p><h2 id="tour-title">Live dates</h2></div><a class="more" href="/tour/">All dates and past shows <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+<ol class="dates"><li class="date"><time class="date-day" datetime="2027-01-16"><b>16</b><span>Jan 2027</span></time><div class="date-where"><p class="date-city">London</p><p class="date-venue">Club night, late set</p></div><div class="date-act"><span class="status">On sale</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-01-16/">Tickets<span class="visually-hidden">, London, 16 January 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-01-30"><b>30</b><span>Jan 2027</span></time><div class="date-where"><p class="date-city">Paris</p><p class="date-venue">Warehouse stage, DJ set</p></div><div class="date-act"><span class="status">Few left</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-01-30/">Tickets<span class="visually-hidden">, Paris, 30 January 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-02-13"><b>13</b><span>Feb 2027</span></time><div class="date-where"><p class="date-city">Lisbon</p><p class="date-venue">Live hybrid set</p></div><div class="date-act"><span class="status">On sale</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-02-13/">Tickets<span class="visually-hidden">, Lisbon, 13 February 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-02-27"><b>27</b><span>Feb 2027</span></time><div class="date-where"><p class="date-city">Berlin</p><p class="date-venue">Club night, closing set</p></div><div class="date-act"><span class="status status-out">Sold out</span></div></li></ol>
+</div>
+</section>
 
-macOS, Linux or Windows with Python 3.10 or newer, and a microphone or an
-audio file. The [getting started guide](/getting-started/) walks through
-the setup.
+<section class="section" aria-labelledby="discs-title">
+<div class="wrap">
+<div class="section-head section-head-row"><div><p class="eyebrow">Discography</p><h2 id="discs-title">More releases</h2></div><a class="more" href="/music/">The full discography <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+<ul class="discs"><li class="disc"><img src="/images/gold-dust-640.webp" width="640" height="396" alt="Gold Dust cover: golden streaks of light falling through black" loading="lazy" decoding="async"><h3><a href="/music/#gold-dust">Gold Dust</a></h3><p>Single · 2026</p></li><li class="disc"><img src="/images/spectrum-line-640.webp" width="640" height="396" alt="Spectrum Line cover: bands of blue and amber light in a row" loading="lazy" decoding="async"><h3><a href="/music/#spectrum-line">Spectrum Line</a></h3><p>Album · 2025</p></li><li class="disc"><img src="/images/ember-coast-640.webp" width="640" height="396" alt="Ember Coast cover: a mountain against a red sky" loading="lazy" decoding="async"><h3><a href="/music/#ember-coast">Ember Coast</a></h3><p>EP · 2024</p></li></ul>
+</div>
+</section>
 
-## Is it free?
+<section class="section" aria-labelledby="about-title">
+<div class="wrap split">
+<figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="A portable record player, photographed in black and white" loading="lazy" decoding="async"></figure>
+<div class="split-main">
+<p class="eyebrow">From the booth</p>
+<h2 id="about-title">Made for the last hour</h2>
+<p>Audio started as a bedroom project with one synthesiser and a drum machine, and grew into a club act that plays both DJ sets and a live hybrid show. The music sits between deep house and techno: patient builds, heavy low end, and melodies that stay with a room after the lights come up.</p>
+<dl class="facts"><div><dt>Based in</dt><dd>London</dd></div><div><dt>Plays</dt><dd>DJ and live</dd></div><div><dt>Releases</dt><dd>Self-released</dd></div></dl>
+<div class="cta-row"><a class="btn btn-ghost" href="/about/">Read the biography <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+</div>
+</div>
+</section>
 
-Yes. The sample tool is open source under the MIT licence, and the local
-engine needs no account or key.
+<section class="section" aria-labelledby="work-title">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">Work with Audio</p><h2 id="work-title">Press and booking</h2></div>
+<div class="cards">
+<article class="card"><h3>Press kit</h3><p>Photos, cover art, a short and a long biography and the technical rider, ready to download and quote.</p><div class="cta-row"><a class="btn btn-primary" href="/press/">Open the press kit <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div></article>
+<article class="card"><h3>Booking</h3><p>Club nights, festivals and live hybrid sets. Send the date, the city and the size of the room, and the agent replies within a week.</p><div class="cta-row"><a class="btn btn-ghost" href="/contact/">Send a booking enquiry <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div></article>
+</div>
+</div>
+</section>
 
-## How do I read the live views?
-
-The [signal views guide](/signal-views/) explains the waveform and the
-spectrum, each with a live example you can pause.
-
-## Where does my data go?
-
-With the default local engine, nowhere: audio, transcripts and reports
-stay in local folders. The [security page](/security/) lists every
-outbound call a remote engine makes.
+<section class="signup stage" aria-labelledby="signup-title">
+<div class="wrap signup-inner">
+<div><p class="eyebrow">Newsletter</p><h2 id="signup-title">Hear it first</h2></div>
+<div>
+<form class="signup-form" action="https://example.com/forms/newsletter" method="post"><div class="field"><label for="nl-email">Email</label><input id="nl-email" name="email" type="email" autocomplete="email" required></div><button class="btn btn-primary" type="submit">Sign up <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6.5L18 6.5C19.38 6.5 20.5 7.57 20.5 8.9L20.5 16.1C20.5 17.43 19.38 18.5 18 18.5L6 18.5C4.62 18.5 3.5 17.43 3.5 16.1L3.5 8.9C3.5 7.57 4.62 6.5 6 6.5Z"/><path d="M4.2 7.65L12 13.22L19.8 7.65"/></svg></button></form>
+<p class="signup-note">One email per release or tour announcement, with a link to unsubscribe in each. On this sample site the form posts to a placeholder address.</p>
+</div>
+</div>
+<div class="glow" aria-hidden="true"></div>
+</section>

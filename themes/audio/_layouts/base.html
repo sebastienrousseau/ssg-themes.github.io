@@ -47,7 +47,7 @@
     {{#if logo_url}}<link rel="icon" href="{{logo_url}}" type="image/svg+xml" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/audio-favicon.svg" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#111111" />
+    <meta name="theme-color" content="#0c0a0b" />
 
     <!-- Native cross-document View Transitions. Browsers without support
          ignore the hint and perform an ordinary navigation. -->
@@ -68,20 +68,13 @@
             "publisher": { "@id": "{{site_url}}#author" }
           },
           {
-            "@type": "SoftwareApplication",
-            "@id": "{{site_url}}#{{app_id}}",
-            "name": "{{app_name}}",
-            "description": "{{app_description}}",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "{{app_os}}",
-            "programmingLanguage": "{{app_language}}",
-            "license": ["{{app_license_url}}", "{{app_license_url_alt}}"],
-            "codeRepository": "{{repo_url}}",
-            "downloadUrl": "{{download_url}}",
-            "softwareHelp": "{{site_url}}getting-started/",
-            "isAccessibleForFree": true,
-            "author": { "@id": "{{site_url}}#author" },
-            "url": "{{site_url}}"
+            "@type": "MusicGroup",
+            "@id": "{{site_url}}#artist",
+            "name": "{{brand_name}}",
+            "description": "{{#if artist_description}}{{artist_description}}{{else}}{{description}}{{/if}}",
+            "genre": "{{#if artist_genre}}{{artist_genre}}{{else}}Electronic{{/if}}",
+            "url": "{{site_url}}",
+            "image": "{{site_url}}images/hero-1200.webp"
           },
           {
             "@type": "{{author_type}}",
@@ -98,7 +91,7 @@
             "description": "{{description}}",
             "inLanguage": "{{language}}",
             "isPartOf": { "@id": "{{site_url}}#website" },
-            "about": { "@id": "{{site_url}}#{{app_id}}" },
+            "about": { "@id": "{{site_url}}#artist" },
             "author": { "@id": "{{site_url}}#author" },
             "datePublished": "{{date}}"
           }
@@ -128,8 +121,5 @@
     {{> footer}}
 
     <script src="{{site_path}}main.js" defer></script>
-    {{#if wave_scripts}}<script src="{{site_path}}wave-engine.js" defer></script>{{/if}}
-    {{#if audio_sync}}<script src="{{site_path}}audio-sync.js" defer></script>{{/if}}
-    {{#if wave_scripts}}<script src="{{site_path}}audio-visuals.js" defer></script>{{/if}}
   </body>
 </html>

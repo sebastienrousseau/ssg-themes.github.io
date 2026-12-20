@@ -96,7 +96,8 @@ publish_missing_layout_assets() {
 # posts had Quill's slugs until 2026-12-20. The made-with-ssg credit pages
 # took the slug sebastienrousseau.com uses on 2026-12-20. Accounting's
 # bank-statement parser pages became an accountancy practice's on
-# 2026-12-20. Pages of retired
+# 2026-12-20. Audio became a music artist theme on 2026-12-20; its
+# software pages point to the nearest artist page. Pages of retired
 # themes are listed in scripts/retired-pages.txt instead.
 PAGE_REDIRECTS=(
   consulting/projects:consulting/services
@@ -114,6 +115,22 @@ PAGE_REDIRECTS=(
   academic/fr/concu-avec-static-site-generator:academic/fr/fait-avec-static-site-generator
   audio/made-with-ssg:audio/made-with-static-site-generator
   audio/fr/made-with-ssg:audio/fr/fait-avec-static-site-generator
+  audio/features:audio/music
+  audio/signal-views:audio/music
+  audio/changelog:audio/music
+  audio/getting-started:audio/about
+  audio/providers:audio/about
+  audio/documentation:audio/press
+  audio/contribute:audio/contact
+  audio/security:audio/privacy
+  audio/fr/features:audio/fr/music
+  audio/fr/signal-views:audio/fr/music
+  audio/fr/changelog:audio/fr/music
+  audio/fr/getting-started:audio/fr/about
+  audio/fr/providers:audio/fr/about
+  audio/fr/documentation:audio/fr/press
+  audio/fr/contribute:audio/fr/contact
+  audio/fr/security:audio/fr/privacy
   cli/made-with-ssg:cli/made-with-static-site-generator
   cli/fr/made-with-ssg:cli/fr/fait-avec-static-site-generator
   science/made-with-ssg:science/made-with-static-site-generator

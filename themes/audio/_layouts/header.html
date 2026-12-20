@@ -1,132 +1,45 @@
-<header class="topbar">
-  <div class="topbar-inner">
-    <a class="topbar-brand" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}" rel="home">
-      {{#if logo_url}}<img class="brand-logo" src="{{logo_url}}" alt="{{#if label_home}}{{label_home}}{{else}}{{brand_name}} home{{/if}}" width="32" height="32" />
-      <span class="brand-word" aria-hidden="true">{{brand_word}}<span class="brand-dot">.</span></span>{{else}}<span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 13V12A7.5 7.5 0 0 1 19.5 12V13H17.5V12A5.5 5.5 0 0 0 6.5 12V13Z"/><path d="M5.6 13H6.4A1.6 1.6 0 0 1 8 14.6V18.4A1.6 1.6 0 0 1 6.4 20H5.6A1.6 1.6 0 0 1 4 18.4V14.6A1.6 1.6 0 0 1 5.6 13Z"/><path d="M17.6 13H18.4A1.6 1.6 0 0 1 20 14.6V18.4A1.6 1.6 0 0 1 18.4 20H17.6A1.6 1.6 0 0 1 16 18.4V14.6A1.6 1.6 0 0 1 17.6 13Z"/></svg></span>
-      <span class="brand-word">{{brand_word}}<span class="brand-dot">.</span></span>{{/if}}
+<header class="bar" id="top">
+  <div class="bar-inner wrap">
+    <a class="brand" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}" rel="home">
+      {{#if logo_url}}<img class="brand-logo" src="{{logo_url}}" alt="" width="28" height="28" />{{else}}<span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 13V12A7.5 7.5 0 0 1 19.5 12V13H17.5V12A5.5 5.5 0 0 0 6.5 12V13Z"/><path d="M5.6 13H6.4A1.6 1.6 0 0 1 8 14.6V18.4A1.6 1.6 0 0 1 6.4 20H5.6A1.6 1.6 0 0 1 4 18.4V14.6A1.6 1.6 0 0 1 5.6 13Z"/><path d="M17.6 13H18.4A1.6 1.6 0 0 1 20 14.6V18.4A1.6 1.6 0 0 1 18.4 20H17.6A1.6 1.6 0 0 1 16 18.4V14.6A1.6 1.6 0 0 1 17.6 13Z"/></svg></span>{{/if}}
+      <span class="brand-word">{{brand_name}}</span>
     </a>
 
-    <!-- Always present; skeletonic hides it from 64em up. -->
-    <button
-      class="topbar-toggle"
-      id="navToggle"
-      type="button"
-      aria-expanded="false"
-      aria-controls="navMenu"
-    >
+    <!-- Progressive menu. Without script the links below show as a row
+         under the brand and this button stays hidden (.no-js). With script,
+         below 60em it discloses the links as a panel under the bar. -->
+    <button class="bar-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="bar-toggle-open"><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L19.5 6.5"/><path d="M4.5 12.5L19.5 12.5"/><path d="M4.5 17.5L19.5 17.5"/></svg></span>
+      <span class="bar-toggle-close"><svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7L17 17"/><path d="M17 7L7 17"/></svg></span>
       <span class="visually-hidden">{{#if label_menu}}{{label_menu}}{{else}}Menu{{/if}}</span>
-      <span class="topbar-toggle-icon" aria-hidden="true"></span>
     </button>
 
-    <div class="topbar-panel" id="navMenu">
-      <nav class="topbar-nav" aria-label="{{#if label_nav}}{{label_nav}}{{else}}Primary{{/if}}">
-        <!--
-          Each item with a panel is two controls: the link navigates to the
-          page and works without JavaScript; the button beside it discloses
-          the panel and carries the expanded state.
-        -->
-        <ul class="topbar-links">
-          <li class="nav-item has-panel">
-            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}features/" {{#if nav_features}}aria-current="page"{{/if}}>{{#if label_features}}{{label_features}}{{else}}Features{{/if}}</a>
-            <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-features">
-              <span class="visually-hidden">{{#if label_features_menu}}{{label_features_menu}}{{else}}Features menu{{/if}}</span>
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" /></svg>
-            </button>
-            <div class="nav-panel" id="panel-features" hidden>
-              <ul class="panel-grid">
-                <li>
-                  <a class="panel-item" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{nav_feature_1_path}}">
-                    <span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3" /><path d="M5 10v1a7 7 0 0 0 14 0v-1" /><line x1="12" y1="18" x2="12" y2="22" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">{{nav_feature_1_title}}</span><span class="panel-desc">{{nav_feature_1_desc}}</span></span>
-                  </a>
-                </li>
-                <li>
-                  <a class="panel-item" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{nav_feature_2_path}}">
-                    <span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">{{nav_feature_2_title}}</span><span class="panel-desc">{{nav_feature_2_desc}}</span></span>
-                  </a>
-                </li>
-                <li>
-                  <a class="panel-item" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{nav_feature_3_path}}">
-                    <span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">{{nav_feature_3_title}}</span><span class="panel-desc">{{nav_feature_3_desc}}</span></span>
-                  </a>
-                </li>
-                <li>
-                  <a class="panel-item" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{nav_feature_4_path}}">
-                    <span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" /><rect x="14" y="3" width="7" height="7" /><rect x="3" y="14" width="7" height="7" /><rect x="14" y="14" width="7" height="7" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">{{nav_feature_4_title}}</span><span class="panel-desc">{{nav_feature_4_desc}}</span></span>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </li>
-          <li class="nav-item has-panel">
-            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/" {{#if nav_docs}}aria-current="page"{{/if}}>{{#if label_docs}}{{label_docs}}{{else}}Docs{{/if}}</a>
-            <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-docs">
-              <span class="visually-hidden">{{#if label_docs_menu}}{{label_docs_menu}}{{else}}Docs menu{{/if}}</span>
-              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 9l6 6 6-6" /></svg>
-            </button>
-            <div class="nav-panel" id="panel-docs" hidden>
-              <ul class="panel-grid">
-                <li>
-                  <a class="panel-item" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{nav_doc_1_path}}">
-                    <span class="panel-icon badge-green" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">{{nav_doc_1_title}}</span><span class="panel-desc">{{nav_doc_1_desc}}</span></span>
-                  </a>
-                </li>
-                <li>
-                  <a class="panel-item" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{nav_doc_2_path}}">
-                    <span class="panel-icon badge-blue" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" /><polyline points="14 2 14 8 20 8" /><line x1="16" y1="13" x2="8" y2="13" /><line x1="16" y1="17" x2="8" y2="17" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">{{nav_doc_2_title}}</span><span class="panel-desc">{{nav_doc_2_desc}}</span></span>
-                  </a>
-                </li>
-                <li>
-                  <a class="panel-item" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{nav_doc_3_path}}">
-                    <span class="panel-icon badge-clay" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">{{nav_doc_3_title}}</span><span class="panel-desc">{{nav_doc_3_desc}}</span></span>
-                  </a>
-                </li>
-                <li>
-                  <a class="panel-item" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{nav_doc_4_path}}">
-                    <span class="panel-icon badge-burgundy" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg></span>
-                    <span class="panel-text"><span class="panel-title">{{nav_doc_4_title}}</span><span class="panel-desc">{{nav_doc_4_desc}}</span></span>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </li>
-          <li>
-            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}providers/" {{#if nav_providers}}aria-current="page"{{/if}}>{{#if label_providers}}{{label_providers}}{{else}}Providers{{/if}}</a>
-          </li>
-          <li>
-            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}security/" {{#if nav_security}}aria-current="page"{{/if}}>{{#if label_security}}{{label_security}}{{else}}Security{{/if}}</a>
-          </li>
-          <li>
-            <a class="topbar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}faqs/" {{#if nav_faqs}}aria-current="page"{{/if}}>{{#if label_faqs}}{{label_faqs}}{{else}}FAQ{{/if}}</a>
-          </li>
-        </ul>
-      </nav>
+    <nav class="bar-nav" id="site-nav" aria-label="{{#if label_nav}}{{label_nav}}{{else}}Primary{{/if}}">
+      <ul class="bar-links">
+        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}music/" {{#if nav_music}}aria-current="page"{{/if}}>{{#if label_music}}{{label_music}}{{else}}Music{{/if}}</a></li>
+        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}tour/" {{#if nav_tour}}aria-current="page"{{/if}}>{{#if label_tour}}{{label_tour}}{{else}}Tour{{/if}}</a></li>
+        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}about/" {{#if nav_about}}aria-current="page"{{/if}}>{{#if label_about}}{{label_about}}{{else}}About{{/if}}</a></li>
+        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}press/" {{#if nav_press}}aria-current="page"{{/if}}>{{#if label_press}}{{label_press}}{{else}}Press{{/if}}</a></li>
+        <li class="bar-links-cta"><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}contact/" {{#if nav_contact}}aria-current="page"{{/if}}>{{#if cta_label}}{{cta_label}}{{else}}Booking{{/if}}</a></li>
+      </ul>
+    </nav>
 
-      <div class="topbar-actions">
-        {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
-        <!-- Search trigger slot: the generator puts its search button here. -->
-        <span data-ssg-search></span>
-
-        <!-- Icon swapped by CSS on [data-theme]; no scripted relabelling. -->
-        <button
-          class="theme-toggle"
-          id="mode-toggle"
-          type="button"
-          data-label-light="{{#if label_theme_light}}{{label_theme_light}}{{else}}Light{{/if}}"
-          data-label-dark="{{#if label_theme_dark}}{{label_theme_dark}}{{else}}Dark{{/if}}"
-        >
-          <span class="visually-hidden">{{#if label_theme}}{{label_theme}}{{else}}Theme{{/if}}</span>
-          <span class="visually-hidden" id="mode-state" data-label-system="{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}">{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}</span>
-          <span class="theme-icon" aria-hidden="true"></span>
-        </button>
-        {{#if cta_label}}<a class="topbar-cta" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{cta_path}}">{{cta_label}}</a>{{/if}}
-      </div>
+    <div class="bar-actions">
+      {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
+      <!-- Search trigger slot: the generator puts its search button here. -->
+      <span data-ssg-search></span>
+      <button
+        class="theme-toggle"
+        id="mode-toggle"
+        type="button"
+        data-label-light="{{#if label_theme_light}}{{label_theme_light}}{{else}}Light{{/if}}"
+        data-label-dark="{{#if label_theme_dark}}{{label_theme_dark}}{{else}}Dark{{/if}}"
+      >
+        <span class="visually-hidden">{{#if label_theme}}{{label_theme}}{{else}}Theme{{/if}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}">{{#if label_theme_system}}{{label_theme_system}}{{else}}System{{/if}}</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+      <a class="bar-cta" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}contact/">{{#if cta_label}}{{cta_label}}{{else}}Booking{{/if}}</a>
     </div>
   </div>
 </header>

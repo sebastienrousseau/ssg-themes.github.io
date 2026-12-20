@@ -1,40 +1,47 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="page-hero">
-  <div class="container hero-copy">
-    <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
-    <h1>{{headline}}</h1>
-    <p class="lead hero-lead">{{lead}}</p>
+<section class="page-hero stage" aria-labelledby="page-title">
+  <div class="wrap page-hero-inner">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1 id="page-title" class="display">{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
   </div>
-    <div class="hero-slope" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
 </section>
 
-<article class="section">
-  <div class="container narrow stack">
-    <div class="prose">{{!content}}</div>
+<article class="wrap page-body split">
+  <div class="split-main">{{!content}}</div>
 
-    <!--
-      Posts to the endpoint in front matter (form_action); base.html
-      allows its origin (form_origin) in the form-action policy.
-    -->
-    <form class="stack" action="{{form_action}}" method="post">
-      <div class="field">
-        <label for="cf-name">{{#if label_form_name}}{{label_form_name}}{{else}}Your name{{/if}}</label>
-        <input id="cf-name" name="name" type="text" autocomplete="name" required />
-      </div>
-      <div class="field">
-        <label for="cf-email">{{#if label_form_email}}{{label_form_email}}{{else}}Email{{/if}}</label>
-        <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-hint" />
-        <p class="hint" id="cf-email-hint">{{#if label_form_email_hint}}{{label_form_email_hint}}{{else}}Used only to reply to you.{{/if}}</p>
-      </div>
-      <div class="field">
-        <label for="cf-message">{{#if label_form_message}}{{label_form_message}}{{else}}Message{{/if}}</label>
-        <textarea id="cf-message" name="message" required></textarea>
-      </div>
-      <div class="cta-row">
-        <button class="btn btn-primary" type="submit">{{#if label_form_send}}{{label_form_send}}{{else}}Send message{{/if}}</button>
-      </div>
-    </form>
-  </div>
+  <!-- Posts to the endpoint in front matter (form_action); base.html
+       allows its origin (form_origin) in the form-action policy. -->
+  <form class="form card" action="{{form_action}}" method="post">
+    <h2 class="form-title">{{#if label_form_title}}{{label_form_title}}{{else}}Send an enquiry{{/if}}</h2>
+    <div class="field">
+      <label for="cf-name">{{#if label_form_name}}{{label_form_name}}{{else}}Your name{{/if}}</label>
+      <input id="cf-name" name="name" type="text" autocomplete="name" required />
+    </div>
+    <div class="field">
+      <label for="cf-email">{{#if label_form_email}}{{label_form_email}}{{else}}Email{{/if}}</label>
+      <input id="cf-email" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-hint" />
+      <p class="hint" id="cf-email-hint">{{#if label_form_email_hint}}{{label_form_email_hint}}{{else}}Used only to reply to you.{{/if}}</p>
+    </div>
+    <div class="field">
+      <label for="cf-topic">{{#if label_form_topic}}{{label_form_topic}}{{else}}About{{/if}}</label>
+      <select id="cf-topic" name="topic">
+        <option>{{#if label_topic_booking}}{{label_topic_booking}}{{else}}Booking a show or DJ set{{/if}}</option>
+        <option>{{#if label_topic_press}}{{label_topic_press}}{{else}}Press and interviews{{/if}}</option>
+        <option>{{#if label_topic_other}}{{label_topic_other}}{{else}}Something else{{/if}}</option>
+      </select>
+    </div>
+    <div class="field">
+      <label for="cf-event">{{#if label_form_event}}{{label_form_event}}{{else}}Date and city (optional){{/if}}</label>
+      <input id="cf-event" name="event" type="text" autocomplete="off" />
+    </div>
+    <div class="field">
+      <label for="cf-message">{{#if label_form_message}}{{label_form_message}}{{else}}Message{{/if}}</label>
+      <textarea id="cf-message" name="message" rows="6" required></textarea>
+    </div>
+    <button class="btn btn-primary" type="submit">{{#if label_form_send}}{{label_form_send}}{{else}}Send enquiry{{/if}}</button>
+  </form>
 </article>
 {{/block}}

@@ -66,7 +66,7 @@ class RetiredPages(unittest.TestCase):
         self.assertEqual(
             waveform_errors(skip="waveform/api"),
             [
-                "repo: retired path /waveform/api/ must redirect to /audio/documentation/"
+                "repo: retired path /waveform/api/ must redirect to /audio/music/"
             ],
         )
 
