@@ -88,11 +88,18 @@ The body sections are page HTML. The sample home shows every class: `read-as`, `
 
 ### Other layouts
 
-- `contact`: `form_action`, `contact_email`, `contact_message_placeholder`, `contact_kpi_N_value` and `contact_kpi_N_label` (N = 1 to 3), `contact_verified_url`, `contact_verified_label`, `contact_editorial_url`, `contact_editorial_label`, `brand_first_name`, `recaptcha`.
+- `contact`: `form_action`, `contact_email`, `contact_message_placeholder`, `contact_kpi_N_value` and `contact_kpi_N_label` (N = 1 to 3), `contact_verified_url`, `contact_verified_label`, `contact_editorial_url`, `contact_editorial_label`, `brand_first_name`, `recaptcha`. For another language: `contact_legend`, `contact_label_name`, `contact_label_email`, `contact_label_subject`, `contact_label_message`, `contact_submit`, `contact_aside_title`, `contact_aside_label`, `contact_promise_label`, `contact_eyebrow_direct`, `contact_eyebrow_verified`, `contact_eyebrow_editorial`, `contact_aside_note` (raw), `contact_subject_options` (raw `<option>` list) and `eyebrow`.
+- `articles`: `listing_eyebrow` and `listing_meta` (raw) switch the hero to the reference listing header (eyebrow, `name` as the heading, meta line). The filters and cards are page HTML.
 - `articles`, `papers`, `playlist` and `project`: `collection_about`. `papers` and `project` also take `faq_entities`.
 - `playlist`: `playlist_collection` (raw), `playlist_heading`, `playlist_jump_label`.
-- `project` rotating hero: `hero_title_lead`, `hero_title_word_1` to `hero_title_word_4`, `hero_title_label`, `hero_contact_url`, `hero_contact_label`, `hero_catalog_label`.
-- Crumbs, through `partials/crumbs.html`: `report`, `papers`, `project`, `articles`, `contact`, `playlist` and `story`.
+- `project`: `hub_class` renders the page as a product hub (crumbs, then `div.<hub_class>` around the content, no standard hero). The toolkit sample uses `speaking-page iso20022-mcp-page product-hub-page`, and trust uses `trust-page`. Without it, the rotating hero takes `hero_title_lead`, `hero_title_word_1` to `hero_title_word_4`, `hero_title_label`, `hero_contact_url`, `hero_contact_label` and `hero_catalog_label`.
+- `page`: `page_no_hero` (the content carries the heading), `page_bare` (no `.wrap`), `page_speaking` and `page_cs_hub` (page-scoped styles for the speaking and case-study hubs), and `tag_toggle_show` / `tag_toggle_hide` (tag-list toggle labels).
+- Crumbs, through `partials/crumbs.html`: `report`, `papers`, `project`, `articles`, `contact`, `playlist`, `story` and `page`.
+
+### Behaviour in `main.js`
+
+- **Read-as lens.** It runs on any page with a `.read-as` control and `section[data-audience]` blocks inside `.home-content` or `.product-hub-page`. The audiences are the buttons' `data-read` values, so a page names its own. Per-audience copy comes from attributes on `.read-as`: `data-summary-<aud>` (summary line), `data-sub-<aud>` (hero line and meta description) and `data-title-<aud>` (document title, after the brand). `details.mcp-lens-details` can list the lenses that fold it in `data-closed-for`. The reference site hard-coded boards, engineers and regulators with their copy. To keep that behaviour, move the copy into these attributes and add `data-closed-for="boards regulators"` to its lens details.
+- **Current section.** If the header has no `aria-current` link, the script marks the page's own menu link `aria-current="page"` and its top-level section `aria-current="true"`. It matches the page path and the breadcrumb trail. A build that already marks the menu, as the reference site's post-build does, is left alone.
 
 ## 4. Post-build compatibility
 
