@@ -708,7 +708,7 @@
     font-size: clamp(var(--step-4), 1.2rem + 4vw, 4.236rem);
     font-weight: 800;
     line-height: 1.04;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.022em;
   }
 
   .hero-club .subtitle {
@@ -1180,7 +1180,7 @@
   .sport h3 {
     font-size: var(--step-3);
     font-weight: 800;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.022em;
   }
 
   .sport-claim {
@@ -1459,7 +1459,7 @@
     color: var(--accent);
     font-size: var(--step-3);
     font-weight: 800;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.022em;
     line-height: 1;
   }
 
@@ -1611,7 +1611,7 @@
   .price {
     font-size: var(--step-4);
     font-weight: 800;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.022em;
     line-height: 1.1;
   }
 

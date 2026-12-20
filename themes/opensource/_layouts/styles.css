@@ -29,6 +29,18 @@
  * its own stylesheet without `!important`.
  */
 @layer reset, tokens, base, layout, components, utilities;
+/* Form controls and code do not take the page's type on their own:
+   Chromium sets <button> and <input> in its own face and <code> and <pre>
+   in bare `monospace`. Zero specificity, so every rule of the theme wins. */
+@layer reset {
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: inherit;
+}
+:where(code, kbd, samp, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+}
 
 @layer tokens {
   /* Light: the default, and what an unstamped viewer sees. */
@@ -798,7 +810,7 @@
     font-size: clamp(var(--step-4), 1.5rem + 4.2vw, var(--step-6));
     font-weight: 700;
     line-height: 1.05;
-    letter-spacing: -0.03em;
+    letter-spacing: -0.022em;
   }
 
   .os-hero-lead {
@@ -1648,7 +1660,7 @@
   .os-release h2 {
     color: var(--orange);
     font-size: clamp(var(--step-5), 2.4rem + 3vw, var(--step-6));
-    letter-spacing: -0.03em;
+    letter-spacing: -0.022em;
   }
 
   .os-release-meta p:last-child {
