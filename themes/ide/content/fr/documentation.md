@@ -1,22 +1,22 @@
 ---
 layout: "page"
-title: "Prise en main : installation, modèles, raccourcis | Voxt"
-description: "Installer Voxt, ouvrir un projet, faire une première modification avec l’agent, choisir un modèle par tâche et apprendre les raccourcis. Documentation d’exemple."
-keywords: "documentation voxt, installer un éditeur de code ia, raccourcis clavier"
+title: "Prise en main : installation, modèles, raccourcis | Ondine"
+description: "Installer Ondine, ouvrir un projet, faire une première modification avec l’agent, choisir un modèle par tâche et apprendre les raccourcis. Exemple fictif."
+keywords: "documentation ondine, installer un éditeur de code ia, raccourcis clavier"
 date: "2026-12-12"
 translation_key: "docs"
 breadcrumb_name: "Documentation"
-headline: "Bien démarrer avec Voxt"
+headline: "Bien démarrer avec Ondine"
 lead: "Installez l’éditeur, ouvrez un projet et faites votre première modification avec l’agent. Comptez une dizaine de minutes."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
-name: "Voxt"
+name: "Ondine"
 language: "fr-FR"
 app_version: "2.4.0"
 app_category: "Éditeur de code IA"
-app_summary: "Voxt est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
+app_summary: "Ondine est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
 price_currency: "EUR"
-logo_alt: "Logo de Voxt"
+logo_alt: "Logo de Ondine"
 lang_code: "FR"
 lang_change: "Changer de langue"
 label_theme: "Changer le thème de couleur"
@@ -27,9 +27,10 @@ locale_path: "/ide/fr/"
 base_path: "/ide/"
 en_current: ""
 fr_current: " aria-current=\"true\""
+locale_suffix: "fr/"
 slug_docs: "documentation"
 slug_changelog: "notes-de-version"
-label_home: "Accueil Voxt"
+label_home: "Accueil Ondine"
 label_menu: "Menu"
 label_menu_toggle: "Ouvrir ou fermer le menu de navigation"
 label_nav: "Navigation principale"
@@ -52,22 +53,20 @@ link_privacy: "Confidentialité"
 link_security: "Données et sécurité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Un éditeur de code IA pour macOS, Windows et Linux qui planifie, modifie et teste avec vous."
-footer_note: "Voxt est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
-label_built_with: "Construit avec"
-label_and: "et"
+footer_note: "Ondine est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
 ---
 
 <h2 id="install">Installation</h2>
 
-<p>Téléchargez la version de votre système depuis la <a href="../#download">section Téléchargement</a>, ou installez Voxt depuis un terminal :</p>
+<p>Téléchargez la version de votre système depuis la <a href="../#download">section Téléchargement</a>, ou installez Ondine depuis un terminal :</p>
 
-<pre><code>curl -fsSL https://example.com/voxt/install.sh | sh</code></pre>
+<pre><code>curl -fsSL https://example.com/ondine/install.sh | sh</code></pre>
 
-<p>Sous Windows, lancez <code>irm https://example.com/voxt/install.ps1 | iex</code> dans PowerShell. Voxt cherche les mises à jour au démarrage et les installe au redémarrage suivant.</p>
+<p>Sous Windows, lancez <code>irm https://example.com/ondine/install.ps1 | iex</code> dans PowerShell. Ondine cherche les mises à jour au démarrage et les installe au redémarrage suivant.</p>
 
 <h2 id="open">Ouvrir un projet</h2>
 
-<p>Choisissez <strong>Fichier › Ouvrir un dossier</strong>, ou lancez <code>voxt .</code> depuis un terminal dans le projet. Voxt indexe le dossier en arrière-plan ; la recherche et les complétions utilisent l’index dès qu’il est prêt.</p>
+<p>Choisissez <strong>Fichier › Ouvrir un dossier</strong>, ou lancez <code>ondine .</code> depuis un terminal dans le projet. Ondine indexe le dossier en arrière-plan ; la recherche et les complétions utilisent l’index dès qu’il est prêt.</p>
 
 <h2 id="first-change">Faire une première modification</h2>
 
@@ -83,13 +82,13 @@ label_and: "et"
 
 <p>Chaque tâche peut avoir son propre modèle. Les modèles locaux passent par Ollama ou tout serveur compatible OpenAI ; les modèles hébergés sont fournis avec Pro ou avec votre propre clé d’API. Réglez-les dans <strong>Réglages › Modèles</strong>, ou dans le fichier de réglages :</p>
 
-<pre><code># ~/.config/voxt/settings.toml
+<pre><code># ~/.config/ondine/settings.toml
 [models]
 plan   = "local:coder-14b"
 write  = "local:coder-7b"
 review = "hosted:default"</code></pre>
 
-<p>Un modèle local demande 16 Go de mémoire. Si une tâche n’a pas de modèle défini, Voxt utilise celui choisi pour l’écriture.</p>
+<p>Un modèle local demande 16 Go de mémoire. Si une tâche n’a pas de modèle défini, Ondine utilise celui choisi pour l’écriture.</p>
 
 <h2 id="shortcuts">Raccourcis clavier</h2>
 
@@ -108,7 +107,7 @@ review = "hosted:default"</code></pre>
 <h2 id="security">Données et sécurité</h2>
 
 <ul>
-<li>Les réglages, l’historique et l’index du projet restent dans <code>~/.config/voxt</code> et dans le dossier du projet.</li>
+<li>Les réglages, l’historique et l’index du projet restent dans <code>~/.config/ondine</code> et dans le dossier du projet.</li>
 <li>Avec un modèle hébergé, seuls les fichiers et les lignes utiles à l’étape en cours sont envoyés, directement au fournisseur.</li>
 <li>Les rapports d’usage sont désactivés par défaut. Activez-les dans <strong>Réglages › Confidentialité</strong>.</li>
 <li>Signalez une vulnérabilité à <a href="mailto:security@example.com">security@example.com</a>.</li>

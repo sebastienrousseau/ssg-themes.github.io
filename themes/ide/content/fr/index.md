@@ -7,9 +7,9 @@ date: "2026-12-12"
 news_publication_date: "2026-12-12"
 translation_key: "home"
 pill_tag: "Nouveau"
-pill_text: "Voxt 2.4 : des agents en parallèle dans des worktrees"
+pill_text: "Ondine 2.4 : des agents en parallèle dans des worktrees"
 headline: "L’éditeur qui montre son travail."
-lead: "Voxt est un éditeur de code IA qui planifie une modification, édite vos fichiers et lance vos tests, puis attend que vous validiez chaque ligne."
+lead: "Ondine est un éditeur de code IA qui planifie une modification, édite vos fichiers et lance vos tests, puis attend que vous validiez chaque ligne."
 cta_download_mac: "Télécharger pour Mac"
 hero_note: "Aussi pour Windows et Linux. Gratuit pour un usage personnel."
 ed_explorer: "Explorateur"
@@ -22,18 +22,18 @@ ed_step_1: "Lu checkout.ts et tax.ts"
 ed_step_2: "Arrondi déplacé dans lineTotal()"
 ed_step_3: "npm test lancé : 14 réussis"
 ed_reply: "Deux fichiers modifiés. Le total de la commande correspond désormais à la facture au centime près. Voir le diff ?"
-ed_input: "Demandez une modification à Voxt…"
+ed_input: "Demandez une modification à Ondine…"
 ed_tests: "✓ 14 tests réussis"
-ed_caption: "L’éditeur Voxt : une arborescence de fichiers, checkout.ts avec un diff en ligne qui déplace l’arrondi de la TVA dans une fonction lineTotal, et un volet d’agent qui liste les étapes suivies et une série de tests réussie."
+ed_caption: "L’éditeur Ondine : une arborescence de fichiers, checkout.ts avec un diff en ligne qui déplace l’arrondi de la TVA dans une fonction lineTotal, et un volet d’agent qui liste les étapes suivies et une série de tests réussie."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
-name: "Voxt"
+name: "Ondine"
 language: "fr-FR"
 app_version: "2.4.0"
 app_category: "Éditeur de code IA"
-app_summary: "Voxt est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
+app_summary: "Ondine est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
 price_currency: "EUR"
-logo_alt: "Logo de Voxt"
+logo_alt: "Logo de Ondine"
 lang_code: "FR"
 lang_change: "Changer de langue"
 label_theme: "Changer le thème de couleur"
@@ -44,9 +44,10 @@ locale_path: "/ide/fr/"
 base_path: "/ide/"
 en_current: ""
 fr_current: " aria-current=\"true\""
+locale_suffix: "fr/"
 slug_docs: "documentation"
 slug_changelog: "notes-de-version"
-label_home: "Accueil Voxt"
+label_home: "Accueil Ondine"
 label_menu: "Menu"
 label_menu_toggle: "Ouvrir ou fermer le menu de navigation"
 label_nav: "Navigation principale"
@@ -69,9 +70,7 @@ link_privacy: "Confidentialité"
 link_security: "Données et sécurité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Un éditeur de code IA pour macOS, Windows et Linux qui planifie, modifie et teste avec vous."
-footer_note: "Voxt est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
-label_built_with: "Construit avec"
-label_and: "et"
+footer_note: "Ondine est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
 ---
 
 <section id="product" class="band">
@@ -85,7 +84,7 @@ label_and: "et"
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
         <span class="job">Planifier</span>
         <h3>Validez le plan avant toute modification.</h3>
-        <p>Décrivez la modification en une phrase. Voxt lit le code nécessaire et répond par des étapes numérotées que vous pouvez corriger.</p>
+        <p>Décrivez la modification en une phrase. Ondine lit le code nécessaire et répond par des étapes numérotées que vous pouvez corriger.</p>
 <pre class="well"><code>1  Lire src/checkout.ts et src/tax.ts
 2  Déplacer l’arrondi dans lineTotal()
 3  Mettre à jour tests/checkout.test.ts
@@ -120,7 +119,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></span>
         <span class="job">Livrer</span>
         <h3>Commitez et ouvrez la pull request.</h3>
-        <p>Voxt rédige le message de commit à partir du diff et ouvre la pull request avec les résultats des tests.</p>
+        <p>Ondine rédige le message de commit à partir du diff et ouvre la pull request avec les résultats des tests.</p>
 <pre class="well"><code>$ git commit -m "TVA arrondie par ligne"
 <span class="ok">→ Pull request ouverte</span></code></pre>
       </div>
@@ -143,12 +142,12 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
       <div class="tile">
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/></svg></span>
         <h3>Vos clés, votre facture.</h3>
-        <p>Utilisez la clé d’API du fournisseur que vous payez déjà. Les requêtes vont de votre machine à la sienne, sans passer par Voxt.</p>
+        <p>Utilisez la clé d’API du fournisseur que vous payez déjà. Les requêtes vont de votre machine à la sienne, sans passer par Ondine.</p>
       </div>
       <div class="tile">
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>
         <h3>Rien de conservé, rien d’entraîné.</h3>
-        <p>Voxt ne stocke aucun code sur ses serveurs et n’entraîne aucun modèle avec. Les rapports d’usage restent désactivés tant que vous ne les activez pas.</p>
+        <p>Ondine ne stocke aucun code sur ses serveurs et n’entraîne aucun modèle avec. Les rapports d’usage restent désactivés tant que vous ne les activez pas.</p>
       </div>
     </div>
   </div>
@@ -207,7 +206,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
 <section id="download" class="band">
   <div class="wrap">
     <div class="band-head">
-      <h2>Téléchargez Voxt 2.4.</h2>
+      <h2>Téléchargez Ondine 2.4.</h2>
       <p>Des versions signées pour chaque système. Aucun compte requis.</p>
     </div>
     <div class="bento bento-3">
@@ -215,30 +214,30 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
         <h3>macOS</h3>
         <dl><dt>Puce</dt><dd>Apple silicon ou Intel</dd><dt>Requiert</dt><dd>macOS 13 Ventura ou ultérieur</dd><dt>Paquet</dt><dd>.dmg universel</dd></dl>
-        <a class="btn btn-primary" href="https://example.com/voxt/download/macos">Télécharger pour Mac</a>
+        <a class="btn btn-primary" href="https://example.com/ondine/download/macos">Télécharger pour Mac</a>
       </div>
       <div class="tile platform">
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5l8-1v8H3zM13 3.8 21 3v9h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-1z"/></svg></span>
         <h3>Windows</h3>
         <dl><dt>Puce</dt><dd>x64 ou Arm64</dd><dt>Requiert</dt><dd>Windows 10 (22H2) ou 11</dd><dt>Paquet</dt><dd>programme d’installation .exe</dd></dl>
-        <a class="btn btn-primary" href="https://example.com/voxt/download/windows">Télécharger pour Windows</a>
+        <a class="btn btn-primary" href="https://example.com/ondine/download/windows">Télécharger pour Windows</a>
       </div>
       <div class="tile platform">
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></svg></span>
         <h3>Linux</h3>
         <dl><dt>Puce</dt><dd>x86-64 ou Arm64</dd><dt>Requiert</dt><dd>glibc 2.31 ou ultérieure</dd><dt>Paquet</dt><dd>.deb, .rpm, AppImage</dd></dl>
-        <a class="btn btn-primary" href="https://example.com/voxt/download/linux">Télécharger pour Linux</a>
+        <a class="btn btn-primary" href="https://example.com/ondine/download/linux">Télécharger pour Linux</a>
       </div>
     </div>
     <div class="cmds" data-copy-label="Copier" data-copied-label="Copié">
       <h3>Ou installez depuis un terminal</h3>
       <div class="cmd" data-cmd="macOS et Linux">
         <p>macOS et Linux</p>
-<pre class="well"><code>curl -fsSL https://example.com/voxt/install.sh | sh</code></pre>
+<pre class="well"><code>curl -fsSL https://example.com/ondine/install.sh | sh</code></pre>
       </div>
       <div class="cmd" data-cmd="Windows PowerShell">
         <p>Windows PowerShell</p>
-<pre class="well"><code>irm https://example.com/voxt/install.ps1 | iex</code></pre>
+<pre class="well"><code>irm https://example.com/ondine/install.ps1 | iex</code></pre>
       </div>
       <p class="fine">Chaque système requiert 8 Go de mémoire, ou 16 Go pour les modèles locaux.</p>
     </div>
@@ -250,7 +249,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
     <div class="release">
       <div>
         <p class="eyebrow">Dernière version</p>
-        <p class="release-version">Voxt 2.4</p>
+        <p class="release-version">Ondine 2.4</p>
         <p><time datetime="2026-12-12">12 décembre 2026</time></p>
       </div>
       <div>
@@ -269,16 +268,16 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
     </div>
     <div class="faq">
     <details>
-      <summary>Voxt est-il gratuit ?</summary>
+      <summary>Ondine est-elle gratuite ?</summary>
       <p>L’éditeur, les modèles locaux et les fonctions Git sont gratuits pour un usage personnel, sans limite de durée. Pro ajoute les modèles hébergés et les agents en parallèle ; Équipe ajoute les règles partagées, l’authentification unique et un journal d’audit.</p>
     </details>
     <details>
       <summary>Peut-on essayer Pro ?</summary>
-      <p>Oui. Pro est gratuit pendant 14 jours, sans carte bancaire. À la fin de l’essai, Voxt repasse à la formule Gratuit sauf si vous vous abonnez.</p>
+      <p>Oui. Pro est gratuit pendant 14 jours, sans carte bancaire. À la fin de l’essai, Ondine repasse à la formule Gratuit sauf si vous vous abonnez.</p>
     </details>
     <details>
       <summary>Mon code quitte-t-il ma machine ?</summary>
-      <p>Pas avec un modèle local. Avec un modèle hébergé, Voxt n’envoie que les fichiers et les lignes dont l’agent a besoin pour l’étape en cours, directement au fournisseur choisi.</p>
+      <p>Pas avec un modèle local. Avec un modèle hébergé, Ondine n’envoie que les fichiers et les lignes dont l’agent a besoin pour l’étape en cours, directement au fournisseur choisi.</p>
     </details>
     <details>
       <summary>Quels modèles puis-je utiliser ?</summary>
@@ -286,7 +285,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
     </details>
     <details>
       <summary>Puis-je reprendre mes réglages VS Code ?</summary>
-      <p>Oui. Au premier lancement, Voxt propose d’importer vos raccourcis, votre thème de couleurs et vos réglages depuis VS Code. Les extensions ne sont pas importées.</p>
+      <p>Oui. Au premier lancement, Ondine propose d’importer vos raccourcis, votre thème de couleurs et vos réglages depuis VS Code. Les extensions ne sont pas importées.</p>
     </details>
     <details>
       <summary>De quoi ai-je besoin pour l’utiliser ?</summary>
@@ -299,7 +298,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
 <section class="band closing">
   <div class="wrap-read">
     <h2>Votre prochaine modification commence ici.</h2>
-    <p>Téléchargez Voxt et confiez-lui la première tâche de votre liste.</p>
+    <p>Téléchargez Ondine et confiez-lui la première tâche de votre liste.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="#download">Télécharger pour Mac</a>
       <a class="btn btn-secondary btn-lg" href="documentation/">Lire la documentation</a>

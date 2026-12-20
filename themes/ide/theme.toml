@@ -2,14 +2,14 @@
 name = "IDE"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Single-page product theme for a developer and AI tool: a hero with a four-pane terminal IDE preview, feature cards, a quick start, a comparison table, security cards and an FAQ, in English and French, with light and dark modes and no third-party requests."
+description = "Product site theme for an AI code editor or IDE: Product, Docs, Pricing and Changelog navigation with one Download action, an HTML editor product shot, workflow bands from plan to ship, models and privacy, pricing, downloads with requirements, a release band, an FAQ, and Docs and Changelog pages, in English and French with light and dark modes."
 homepage = "https://themes.static-site-generator.com/ide/"
 demosite = "https://themes.static-site-generator.com/ide/"
 
 min_version = "0.0.50"
 
-tags = ["landing-page", "one-page", "developer-tools", "ai", "product", "dark-mode"]
-features = ["dark-mode", "search", "rss", "json-ld", "wcag-aa", "no-build-step", "contact-form"]
+tags = ["landing-page", "developer-tools", "ai", "ide", "code-editor", "product", "pricing", "dark-mode"]
+features = ["dark-mode", "search", "rss", "json-ld", "wcag-aa", "no-build-step"]
 
 [[authors]]
 name = "SSG Theme Suite"

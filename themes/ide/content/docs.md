@@ -1,22 +1,22 @@
 ---
 layout: "page"
-title: "Get started: install, models and shortcuts | Voxt"
-description: "Install Voxt, open a project, make a first change with the agent, pick a model for each job and learn the shortcuts. Sample product documentation."
-keywords: "voxt docs, ai code editor setup, keyboard shortcuts"
+title: "Get started: install, models and shortcuts | Ondine"
+description: "Install Ondine, open a project, make a first change with the agent, pick a model for each job and learn the shortcuts. Sample product documentation."
+keywords: "ondine docs, ai code editor setup, keyboard shortcuts"
 date: "2026-12-12"
 translation_key: "docs"
 breadcrumb_name: "Docs"
-headline: "Get started with Voxt"
+headline: "Get started with Ondine"
 lead: "Install the editor, open a project and make your first change with the agent. It takes about ten minutes."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
-name: "Voxt"
+name: "Ondine"
 language: "en-GB"
 app_version: "2.4.0"
 app_category: "AI code editor"
-app_summary: "Voxt is a fictional AI code editor for macOS, Windows and Linux that plans, edits and tests code with you. Sample content for the IDE theme."
+app_summary: "Ondine is a fictional AI code editor for macOS, Windows and Linux that plans, edits and tests code with you. Sample content for the IDE theme."
 price_currency: "GBP"
-logo_alt: "Voxt logo"
+logo_alt: "Ondine logo"
 lang_code: "EN"
 lang_change: "Change language"
 label_theme: "Theme"
@@ -27,9 +27,10 @@ locale_path: "/ide/"
 base_path: "/ide/"
 en_current: " aria-current=\"true\""
 fr_current: ""
+locale_suffix: ""
 slug_docs: "docs"
 slug_changelog: "changelog"
-label_home: "Voxt home"
+label_home: "Ondine home"
 label_menu: "Menu"
 label_menu_toggle: "Toggle navigation menu"
 label_nav: "Main navigation"
@@ -52,22 +53,20 @@ link_privacy: "Privacy"
 link_security: "Data and security"
 link_licence: "Theme licence (MIT)"
 footer_desc: "An AI code editor for macOS, Windows and Linux that plans, edits and tests with you."
-footer_note: "Voxt is a fictional product shown by the IDE theme. Its prices, versions, downloads and policies are sample content."
-label_built_with: "Built with"
-label_and: "and"
+footer_note: "Ondine is a fictional product shown by the IDE theme. Its prices, versions, downloads and policies are sample content."
 ---
 
 <h2 id="install">Install</h2>
 
 <p>Download the build for your platform from the <a href="../#download">download section</a>, or install from a terminal:</p>
 
-<pre><code>curl -fsSL https://example.com/voxt/install.sh | sh</code></pre>
+<pre><code>curl -fsSL https://example.com/ondine/install.sh | sh</code></pre>
 
-<p>On Windows, run <code>irm https://example.com/voxt/install.ps1 | iex</code> in PowerShell. Voxt checks for updates at launch and installs them when you next restart it.</p>
+<p>On Windows, run <code>irm https://example.com/ondine/install.ps1 | iex</code> in PowerShell. Ondine checks for updates at launch and installs them when you next restart it.</p>
 
 <h2 id="open">Open a project</h2>
 
-<p>Choose <strong>File › Open Folder</strong>, or run <code>voxt .</code> from a terminal inside the project. Voxt indexes the folder in the background; search and completions use the index as soon as it is ready.</p>
+<p>Choose <strong>File › Open Folder</strong>, or run <code>ondine .</code> from a terminal inside the project. Ondine indexes the folder in the background; search and completions use the index as soon as it is ready.</p>
 
 <h2 id="first-change">Make your first change</h2>
 
@@ -83,13 +82,13 @@ label_and: "and"
 
 <p>Each job can use its own model. Local models run through Ollama or any OpenAI-compatible server; hosted models come with Pro or with your own API key. Set them in <strong>Settings › Models</strong>, or in the settings file:</p>
 
-<pre><code># ~/.config/voxt/settings.toml
+<pre><code># ~/.config/ondine/settings.toml
 [models]
 plan   = "local:coder-14b"
 write  = "local:coder-7b"
 review = "hosted:default"</code></pre>
 
-<p>A local model needs 16 GB of memory. If a job has no model set, Voxt uses the one chosen for writing.</p>
+<p>A local model needs 16 GB of memory. If a job has no model set, Ondine uses the one chosen for writing.</p>
 
 <h2 id="shortcuts">Keyboard shortcuts</h2>
 
@@ -108,7 +107,7 @@ review = "hosted:default"</code></pre>
 <h2 id="security">Data and security</h2>
 
 <ul>
-<li>Settings, history and the project index stay in <code>~/.config/voxt</code> and the project folder.</li>
+<li>Settings, history and the project index stay in <code>~/.config/ondine</code> and the project folder.</li>
 <li>With a hosted model, only the files and lines needed for the current step are sent, directly to the provider.</li>
 <li>Usage reports are off by default. Turn them on in <strong>Settings › Privacy</strong>.</li>
 <li>Report a vulnerability to <a href="mailto:security@example.com">security@example.com</a>.</li>
