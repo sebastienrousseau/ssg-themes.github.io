@@ -1,7 +1,7 @@
 name = "Passphrase"
 license = "MIT"
 licenselink = "https://opensource.org/license/mit"
-description = "Password-generator app theme: entropy estimators, offline Diceware tables and interactive configuration consoles."
+description = "Site theme for an open-source password generator: a live console with password, Diceware, long-key and honeyword modes, an entropy readout, a terminal demo and an FAQ, in English and French."
 homepage = "https://themes.static-site-generator.com/passphrase/"
 demosite = "https://themes.static-site-generator.com/passphrase/"
 tags = ["developer-tools", "security", "cryptography", "passwords", "accessible", "responsive"]

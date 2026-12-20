@@ -9,38 +9,38 @@
     </div>
     
     <div class="footer-col">
-      <p class="footer-col-title">Core Features</p>
+      <p class="footer-col-title">{{pp_foot_what_it_makes}}</p>
       <ul>
-        <li><a href="{{locale_path}}#tab-random">Random Passwords</a></li>
-        <li><a href="{{locale_path}}#tab-diceware">Diceware</a></li>
-        <li><a href="{{locale_path}}#tab-quantum">Quantum Resistance</a></li>
-        <li><a href="{{locale_path}}#tab-honeywords">Honeyword Decoys</a></li>
-        <li><a href="{{locale_path}}#searchSpaceShowcase">Shannon Entropy</a></li>
+        <li><a href="{{locale_path}}#tab-random">{{pp_foot_random_passwords}}</a></li>
+        <li><a href="{{locale_path}}#tab-diceware">{{pp_foot_diceware_passphrases}}</a></li>
+        <li><a href="{{locale_path}}#tab-quantum">{{pp_foot_long_keys}}</a></li>
+        <li><a href="{{locale_path}}#tab-honeywords">{{pp_foot_honeyword_decoys}}</a></li>
+        <li><a href="{{locale_path}}#searchSpaceShowcase">{{pp_foot_entropy_readout}}</a></li>
       </ul>
     </div>
     
     <div class="footer-col">
-      <p class="footer-col-title">Ecosystem</p>
+      <p class="footer-col-title">{{pp_foot_get_passphrase}}</p>
       <ul>
-        {{#if package_url}}<li><a href="{{package_url}}" target="_blank" rel="noopener noreferrer">Package</a></li>{{/if}}
-        {{#if repo_url}}<li><a href="{{repo_url}}" target="_blank" rel="noopener noreferrer">Source code</a></li>{{/if}}
-        {{#if releases_url}}<li><a href="{{releases_url}}" target="_blank" rel="noopener noreferrer">Releases</a></li>{{/if}}
-        <li><a href="{{site_path}}llms.txt">llms.txt (AI Specification)</a></li>
-        <li><a href="{{site_path}}agents.txt">agents.txt (AI Discovery)</a></li>
+        {{#if package_url}}<li><a href="{{package_url}}" target="_blank" rel="noopener noreferrer">{{pp_foot_package}}</a></li>{{/if}}
+        {{#if repo_url}}<li><a href="{{repo_url}}" target="_blank" rel="noopener noreferrer">{{pp_foot_source_code}}</a></li>{{/if}}
+        {{#if releases_url}}<li><a href="{{releases_url}}" target="_blank" rel="noopener noreferrer">{{pp_foot_releases}}</a></li>{{/if}}
+        <li><a href="{{site_path}}llms.txt">{{pp_foot_llms_txt_site_summary}}</a></li>
+        <li><a href="{{site_path}}agents.txt">{{pp_foot_agents_txt_notes_for}}</a></li>
       </ul>
     </div>
     
     <div class="footer-col">
-      <p class="footer-col-title">Security & Standards</p>
+      <p class="footer-col-title">{{pp_foot_security}}</p>
       <ul>
-        {{#if security_url}}<li><a href="{{security_url}}" target="_blank" rel="noopener noreferrer">Security Policy</a></li>{{/if}}
-        {{#if license_url}}<li><a href="{{license_url}}" target="_blank" rel="noopener noreferrer">Licence</a></li>{{/if}}
+        {{#if security_url}}<li><a href="{{security_url}}" target="_blank" rel="noopener noreferrer">{{pp_foot_security_policy}}</a></li>{{/if}}
+        {{#if license_url}}<li><a href="{{license_url}}" target="_blank" rel="noopener noreferrer">{{pp_foot_licence}}</a></li>{{/if}}
       </ul>
     </div>
   </div>
   
   <div class="container footer-bottom">
     <p class="fine-print">{{footer_note}}</p>
-    <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+    <p class="fine-print footer-credit">{{!pp_foot_made_in_london_built}}</p>
   </div>
 </footer>

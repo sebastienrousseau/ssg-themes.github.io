@@ -7,16 +7,16 @@
     </a>
     
     <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
-      <span>Menu</span>
+      <span>{{pp_nav_menu}}</span>
       <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
     
-    <nav class="site-nav" id="navMenu" aria-label="Main Navigation">
-      <a href="{{locale_path}}#generator">Console</a>
-      <a href="{{locale_path}}#manifesto">Philosophy</a>
-      <a href="{{locale_path}}#architecture">Architecture</a>
-      <a href="{{locale_path}}#cli">CLI</a>
-      <a href="{{locale_path}}#faq">FAQ</a>
+    <nav class="site-nav" id="navMenu" aria-label="{{pp_nav_main_navigation}}">
+      <a href="{{locale_path}}#generator">{{pp_nav_console}}</a>
+      <a href="{{locale_path}}#manifesto">{{pp_nav_why_bits}}</a>
+      <a href="{{locale_path}}#architecture">{{pp_nav_modes}}</a>
+      <a href="{{locale_path}}#cli">{{pp_nav_terminal}}</a>
+      <a href="{{locale_path}}#faq">{{pp_nav_faq}}</a>
     </nav>
     
     <div class="header-actions">
@@ -27,9 +27,9 @@
         <span>{{repo_label}}</span>
       </a>
       {{/if}}
-      <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
-        <span class="visually-hidden">Change color theme</span>
-        <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+      <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+        <span class="visually-hidden">{{pp_nav_change_colour_theme}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{pp_nav_system}}">{{pp_nav_system}}</span>
         <span class="theme-icon" aria-hidden="true"></span>
       </button>
     </div>
