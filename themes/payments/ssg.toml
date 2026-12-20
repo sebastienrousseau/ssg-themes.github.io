@@ -11,6 +11,15 @@ content_dir = "themes/payments/content"
 template_dir = "themes/payments/_layouts"
 output_dir = "public/payments"
 
+# Two editions: English at the root, French under /fr/ with translated
+# slugs. Every page carries a translation_key, and the generator emits the
+# hreflang alternates from it. The chrome's French strings live in
+# _layouts/partials/*-fr.html and in each French page's front matter.
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
 # The gallery publishes the generator's agent files for every demo
 # (scripts/audit.sh asserts them). A site built from this theme keeps
 # its own ssg.toml and decides which of them to publish.

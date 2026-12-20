@@ -290,6 +290,54 @@
   });
 })();
 
+/* The generator writes its search dialog and its scrolling-table label in
+   English. On a French page their fixed labels are translated here, and
+   the search's two live messages (no results, result count) are rewritten
+   as they appear. */
+(function generatorChromeInFrench() {
+  'use strict';
+  if ((document.documentElement.lang || '').slice(0, 2).toLowerCase() !== 'fr') return;
+  document.querySelectorAll('.ssg-table-scroll[aria-label="Table, scrollable horizontally"]').forEach(function (box) {
+    box.setAttribute('aria-label', 'Tableau, d\u00e9filement horizontal');
+  });
+  var widget = document.getElementById('ssg-search-widget');
+  if (!widget) return;
+  function attr(id, name, value) {
+    var el = document.getElementById(id);
+    if (el) el.setAttribute(name, value);
+  }
+  attr('ssg-search-btn', 'aria-label', 'Rechercher');
+  attr('ssg-search-overlay', 'aria-label', 'Rechercher');
+  attr('ssg-search-input', 'aria-label', 'Rechercher');
+  attr('ssg-search-input', 'placeholder', 'Rechercher sur le site\u2026');
+  var words = { close: 'fermer', navigate: 'naviguer', open: 'ouvrir' };
+  widget.querySelectorAll('.ssg-search-footer span').forEach(function (span) {
+    var last = span.lastChild;
+    var key = last && last.nodeType === 3 ? last.nodeValue.trim() : '';
+    if (words[key]) last.nodeValue = ' ' + words[key];
+  });
+  var results = document.getElementById('ssg-search-results');
+  var input = document.getElementById('ssg-search-input');
+  if (results && input) {
+    new MutationObserver(function () {
+      var none = results.querySelector('.ssg-no-results');
+      if (none && !none.hasAttribute('data-fr')) {
+        none.setAttribute('data-fr', '');
+        none.textContent = 'Aucun r\u00e9sultat pour \u00ab\u00a0' + input.value.trim() + '\u00a0\u00bb';
+      }
+    }).observe(results, { childList: true });
+  }
+  var status = document.getElementById('ssg-sr-status');
+  if (status) {
+    new MutationObserver(function () {
+      var text = status.textContent;
+      var count = /^(\d+) results? found$/.exec(text);
+      if (count) status.textContent = count[1] + (count[1] === '1' ? ' r\u00e9sultat' : ' r\u00e9sultats');
+      else if (text === 'No results found') status.textContent = 'Aucun r\u00e9sultat';
+    }).observe(status, { childList: true, characterData: true, subtree: true });
+  }
+})();
+
 /* lang-switch:start
    The language selector every theme shares. Source:
    shared/lang-switch/lang-switch.js; `python3 scripts/lang_switch.py sync`

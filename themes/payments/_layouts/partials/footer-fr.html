@@ -1,0 +1,87 @@
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- The French footer: footer.html with French strings and links.
+     Keep the two in step. -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="/fr/" aria-label="{{brand_name}}, accueil">
+          <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.4 5.5H18.6A2.4 2.4 0 0 1 21 7.9V16.1A2.4 2.4 0 0 1 18.6 18.5H5.4A2.4 2.4 0 0 1 3 16.1V7.9A2.4 2.4 0 0 1 5.4 5.5Z"/><path d="M3 9.5H21"/><path d="M6.5 15H10.5"/></svg></span>
+          <span class="brand-text">{{brand_name}}</span>
+        </a>
+        <p>Messagerie, suivi et prévalidation des paiements au format ISO 20022, pour les banques, les prestataires de paiement et les trésoreries d’entreprise.</p>
+        <a class="footer-status" href="/fr/reseau/#status"><span class="status-dot" aria-hidden="true"></span>État du service</a>
+        <a class="text-link" href="/fr/contact/">Trouver la bonne équipe <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
+      </div>
+      <div class="footer-cols">
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="/fr/solutions/">Toutes les solutions</a></li>
+          <li><a href="/fr/suivi-des-paiements/">Suivi des paiements</a></li>
+          <li><a href="/fr/pourquoi-pre-valider/">Prévalidation</a></li>
+          <li><a href="/fr/reseau/">Réseau et couverture</a></li>
+          <li><a href="/fr/chargeur-mt101/">Migration des MT101</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Normes</h2>
+        <ul>
+          <li><a href="/fr/normes/">ISO 20022</a></li>
+          <li><a href="/fr/pain-001/">Qu’est-ce que pain.001 ?</a></li>
+          <li><a href="/fr/specifications-des-messages/">Spécifications des messages</a></li>
+          <li><a href="/fr/feuille-de-route-iso20022/">Feuille de route de migration</a></li>
+          <li><a href="/fr/corpus-d-exemples/">Corpus d’exemples</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Développeurs</h2>
+        <ul>
+          <li><a href="/fr/developpeurs/">Espace développeurs</a></li>
+          <li><a href="/fr/documentation/">Référence de l’API et de la CLI</a></li>
+          <li><a href="/fr/installation/">Installation</a></li>
+          <li><a href="/fr/essayer/">Bac à sable</a></li>
+          <li><a href="/fr/serveur-mcp/">payments-mcp</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Confiance</h2>
+        <ul>
+          <li><a href="/fr/securite/">Sécurité</a></li>
+          <li><a href="/fr/pour-les-banques/">Éléments pour les banques</a></li>
+          <li><a href="/fr/boite-a-outils-conformite/">Boîte à outils conformité</a></li>
+          <li><a href="/fr/architecture-et-brevets/">Architecture</a></li>
+          <li><a href="/fr/accessibilite/">Accessibilité</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Entreprise</h2>
+        <ul>
+          <li><a href="/fr/a-propos/">À propos</a></li>
+          <li><a href="/fr/analyses/">Analyses</a></li>
+          <li><a href="/fr/gouvernance/">Gouvernance</a></li>
+          <li><a href="/fr/contact/">Contact</a></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        {{#if footer_note}}<p class="footer-note">{{!footer_note}}</p>{{/if}}
+        {{#if footer_independence}}<p class="footer-independence">{{footer_independence}}</p>{{/if}}
+        <p class="footer-links"><a href="/fr/confidentialite/">Confidentialité</a> · <a href="/fr/conditions/">Conditions d’utilisation</a> · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Plan du site</a>{{#if repo_url}} · <a href="{{repo_url}}" rel="noopener noreferrer">{{repo_label}}</a>{{/if}}</p>
+  <p class="footer-credit">{{#if footer_origin}}{{footer_origin}} {{/if}}<a class="made-with-ssg" href="/fr/fait-avec-static-site-generator/">Fait avec Static Site Generator</a></p>
+      </div>
+      <div class="footer-utilities">
+        {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
+        <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Clair" data-label-dark="Sombre">
+          <span class="visually-hidden">Thème de couleur :</span>
+          <span class="visually-hidden" id="mode-state" data-label-system="Système">Système</span>
+          <span class="theme-icon" aria-hidden="true"><span class="theme-glyph glyph-system"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12C4.5 16.14 7.86 19.5 12 19.5C16.14 19.5 19.5 16.14 19.5 12C19.5 7.86 16.14 4.5 12 4.5C7.86 4.5 4.5 7.86 4.5 12Z"/><g fill="currentColor" stroke="none"><path d="M12 4.5C16.14 4.5 19.5 7.86 19.5 12C19.5 16.14 16.14 19.5 12 19.5Z"/></g></svg></span><span class="theme-glyph glyph-light"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.9 12.5C8.9 14.49 10.51 16.1 12.5 16.1C14.49 16.1 16.1 14.49 16.1 12.5C16.1 10.51 14.49 8.9 12.5 8.9C10.51 8.9 8.9 10.51 8.9 12.5Z"/><path d="M12.5 4.3L12.5 6.1M12.5 18.9L12.5 20.7M4.3 12.5L6.1 12.5M18.9 12.5L20.7 12.5M6.7 6.7L8 8M17 17L18.3 18.3M18.3 6.7L17 8M8 17L6.7 18.3"/></svg></span><span class="theme-glyph glyph-dark"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.99 5.2A7.6 7.6 0 1 0 18.78 13.31A6 6 0 0 1 10.99 5.2Z"/></svg></span></span>
+        </button>
+        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Réduire les animations</button>
+      </div>
+    </div>
+  </div>
+</footer>

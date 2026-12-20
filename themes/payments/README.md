@@ -91,7 +91,7 @@ Contact (`layout: contact`): `form_action`, `form_subject`, `form_note` (HTML), 
 
 ## Sample content
 
-Payments is a sample brand. Every figure, corridor, cut-off, service status, event and payment on the demo is marked "Sample" where it appears; the photographs come from cloudcdn.pro stocks; the ISO 20022 message names, the status codes and the regulatory dates are real. `content/` also holds short sample pages for the French, German, Dutch, Spanish and Italian editions the language menu links to. `assets/_root/` holds the sandbox scripts, three sample CSV files and a sample `security.txt`.
+Payments is a sample brand. Every figure, corridor, cut-off, service status, event and payment on the demo is marked "Sample" where it appears; the photographs come from cloudcdn.pro stocks; the ISO 20022 message names, the status codes and the regulatory dates are real. The site ships in two languages: English at the root and a complete French edition under `content/fr/`, with translated slugs, each page paired with its English original by `translation_key` (the generator writes the hreflang alternates from it, and the footer's language menu switches between the two). The chrome's French strings live in `_layouts/partials/header-fr.html`, `footer-fr.html`, `contact-form-fr.html` and `try-tool-fr.html`, chosen by `lang_fr` in front matter, and the shorter labels (breadcrumb, review date, save button, skip link) in each French page's front matter; the sandbox's runtime messages come from the page's `#try-i18n` table. `assets/_root/` holds the sandbox scripts, three sample CSV files and a sample `security.txt`.
 
 ## Known limits
 

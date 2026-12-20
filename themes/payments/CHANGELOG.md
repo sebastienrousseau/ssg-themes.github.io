@@ -4,6 +4,8 @@
 
 ### Changed
 
+- Two languages, English and French. Every page has a French counterpart under `content/fr/` with a translated slug, French front matter, structured data and alt text, and the header, footer, contact form, sandbox and page scripts render in French on French pages. The German, Spanish, Italian and Dutch stub pages and the languages page are removed; their URLs redirect to the English home.
+- Form controls and the generator's search button take the system stack (`font-family: inherit`).
 - The owner's palette: `#1a1414` ink, `#8e1b1f` deep red, `#d7262e` signal red and `#f6ebdd` paper, in light and dark at WCAG 2.2 AAA, with Display P3 reds where the screen can show them.
 - Skeletonic's system font stack replaces Inter and JetBrains Mono; the font files, their preloads and `@font-face` rules are removed.
 - The information architecture of an institutional financial network: a utility bar for audiences and service status; full-width grouped panels; a statement hero on the ink with a photograph behind the tracker; a path per audience; service status and cut-offs; news beside events; heroes of section fronts and reading pages on the ink; a dense footer on the ink with a service-status link. Security moves from the main menu to the utility bar, the Developers panel and the footer.

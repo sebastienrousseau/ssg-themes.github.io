@@ -7,6 +7,7 @@ author: "SSG Theme Suite"
 language: "en-GB"
 locale: "en_GB"
 hreflang: "en"
+translation_key: "about"
 name: "Payments"
 short_name: "payments"
 keywords: "ISO 20022, payments infrastructure, payment tracking, sample"
@@ -90,12 +91,12 @@ fr_current: ''
 <div class="container">
 <div class="section-head">
 <p class="eyebrow">More about us</p>
-<h2 id="ab-more">Governance, access and languages.</h2>
+<h2 id="ab-more">Governance, access and security.</h2>
 </div>
 <ul class="cards">
 <li class="card"><h3><a href="/governance/">Governance</a></h3><p>How decisions are made and releases are cut.</p></li>
 <li class="card"><h3><a href="/accessibility/">Accessibility</a></h3><p>The standard this site meets, and how to report a barrier.</p></li>
-<li class="card"><h3><a href="/languages/">Languages</a></h3><p>Every edition of this site.</p></li>
+<li class="card"><h3><a href="/security/">Security</a></h3><p>How the service is protected, and the evidence behind it.</p></li>
 <li class="card"><h3><a href="/contact/">Contact</a></h3><p>One route per audience.</p></li>
 </ul>
 </div>

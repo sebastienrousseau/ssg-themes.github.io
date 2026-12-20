@@ -29,6 +29,12 @@
     return el;
   }
 
+  /* The two strings this script writes, per page language. */
+  var FR = (document.documentElement.lang || "").slice(0, 2).toLowerCase() === "fr";
+  var TEXT = FR
+    ? { anchor: "Lien vers la section\u00a0: ", contents: "Sommaire" }
+    : { anchor: "Link to section: ", contents: "Contents" };
+
   function articleFurniture() {
     var article = document.querySelector("article.content-body");
     if (!article || article.querySelector(".heading-anchor")) return;
@@ -45,7 +51,7 @@
       seen[slug] = n + 1;
       if (n) slug += "-" + (n + 1);
       h.id = slug;
-      h.appendChild(make("a", { "class": "heading-anchor", href: "#" + slug, "aria-label": "Link to section: " + label }, "#"));
+      h.appendChild(make("a", { "class": "heading-anchor", href: "#" + slug, "aria-label": TEXT.anchor + label }, "#"));
       entries.push([slug, label]);
     });
     if (entries.length < 2) return;
@@ -56,9 +62,9 @@
       list.appendChild(item);
     });
     var inner = make("div", { "class": "toc-inner" });
-    inner.appendChild(make("h2", {}, "Contents"));
+    inner.appendChild(make("h2", {}, TEXT.contents));
     inner.appendChild(list);
-    var nav = make("nav", { "class": "article-toc", "aria-label": "Contents", "data-local-nav": "" });
+    var nav = make("nav", { "class": "article-toc", "aria-label": TEXT.contents, "data-local-nav": "" });
     nav.appendChild(inner);
     article.insertBefore(nav, article.firstChild);
   }

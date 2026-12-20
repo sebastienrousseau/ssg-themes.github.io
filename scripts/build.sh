@@ -97,8 +97,10 @@ publish_missing_layout_assets() {
 # took the slug sebastienrousseau.com uses on 2026-12-20. Accounting's
 # bank-statement parser pages became an accountancy practice's on
 # 2026-12-20. Audio became a music artist theme on 2026-12-20; its
-# software pages point to the nearest artist page. Pages of retired
-# themes are listed in scripts/retired-pages.txt instead.
+# software pages point to the nearest artist page. Payments kept English
+# and French only on 2026-12-20; its German, Spanish, Italian and Dutch
+# stubs and its languages page send readers to the English home. Pages of
+# retired themes are listed in scripts/retired-pages.txt instead.
 PAGE_REDIRECTS=(
   consulting/projects:consulting/services
   consulting/historian:consulting/about
@@ -143,6 +145,11 @@ PAGE_REDIRECTS=(
   accounting/documentation:accounting/services
   accounting/ecosystem:accounting/services
   accounting/security:accounting/privacy
+  payments/de:payments
+  payments/es:payments
+  payments/it:payments
+  payments/nl:payments
+  payments/languages:payments
 )
 
 # A noindex stub at public/<old>/ that sends readers to public/<new>/,
