@@ -105,7 +105,7 @@ FOOTER_CREDIT_LINK_RE = re.compile(
 # and will add the credit link and page themselves. Empty this set as each
 # pass merges; it must end empty (AGENTS.md invariant 5).
 PENDING_CREDIT = frozenset({
-    "dashboard", "ecommerce", "investment", "product",
+    "dashboard", "ecommerce", "product",
 })
 
 # Hosts and vendor names that must never reappear in theme sources.

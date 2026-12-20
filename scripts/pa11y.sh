@@ -68,9 +68,7 @@ cfg['urls'] = sorted(urls)
 overlay_text = [
     '.ride-copy > p', '.machines h2', '.ride-close h2',
     '.style-product:not(:has(.ride-poster)) .eyebrow',
-    '.investment-hero h1', '.investment-case .red-label', '.investment-case h2',
-    '.investment-case dt', '.investment-case dd', '.fund-close .red-label',
-    '.fund-close h2', '.ecommerce-copy h1', '.stars',
+    '.ecommerce-copy h1', '.stars',
     '.editorial-grid h3',
     '.poster-title span', '.poster-intro a span', '.poster-proof dt',
     '.project > span', '.project h3', '.project p', '.project b',
