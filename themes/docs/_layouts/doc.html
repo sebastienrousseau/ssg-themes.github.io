@@ -1,30 +1,65 @@
 {{#extends "base"}}
 {{#block "main"}}
-<div class="lu-shell doc-shell">
-  <nav class="doc-side" aria-label="{{label_docs_nav}}">
-    <p class="side-h">{{label_docs}}</p>
-    <ul class="side-list">
-      <li><a href="{{locale_path}}{{slug_install}}/"{{!cur_install}}>{{nav_install}}</a></li>
-      <li><a href="{{locale_path}}{{slug_config}}/"{{!cur_config}}>{{nav_config}}</a></li>
-      <li><a href="{{locale_path}}{{slug_a11y}}/"{{!cur_a11y}}>{{nav_a11y}}</a></li>
-    </ul>
-  </nav>
+<div class="lu-wide doc-shell">
+  <!-- A disclosure, so the same single navigation landmark serves both
+       widths: open beside the article on wide screens (its summary is
+       hidden there), and folded above it on narrow ones, where main.js
+       closes it. Without scripts it stays open, which is still usable. -->
+  <details class="doc-side fold" open>
+    <summary class="fold-h">{{label_docs}}</summary>
+    <nav aria-label="{{label_docs_nav}}">
+      <p class="side-h">{{grp_start}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_install}}/"{{!cur_install}}>{{nav_install}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_guides}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_config}}/"{{!cur_config}}>{{nav_config}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_ref}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_ref}}/"{{!cur_ref}}>{{nav_fields}}</a></li>
+        <li><a href="{{locale_path}}{{slug_a11y}}/"{{!cur_a11y}}>{{nav_a11y}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_releases}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_changes}}/"{{!cur_changes}}>{{nav_changes}}</a></li>
+      </ul>
+    </nav>
+  </details>
 
   <article class="doc-main">
     <nav class="crumbs" aria-label="{{label_crumbs}}">
       <ol>
         <li><a href="{{locale_path}}">{{nav_home}}</a></li>
-        <li><span aria-current="page">{{headline}}</span></li>
+        <li><span aria-current="page">{{crumb}}</span></li>
       </ol>
     </nav>
 
-    <p class="eyebrow">{{eyebrow}}</p>
     <h1 class="doc-h">{{headline}}</h1>
     <p class="doc-lead">{{lead}}</p>
+    <p class="doc-meta">
+      <span class="pill">{{version_label}}</span>
+      <span>{{label_updated}} <time datetime="{{date}}">{{date_label}}</time></span>
+    </p>
+
+    <details class="doc-toc fold" open>
+      <summary class="fold-h">{{label_toc}}</summary>
+      <ul class="toc-list" aria-label="{{label_toc}}">
+        <li><a href="#{{toc_1_id}}">{{toc_1}}</a></li>
+        <li><a href="#{{toc_2_id}}">{{toc_2}}</a></li>
+        <li><a href="#{{toc_3_id}}">{{toc_3}}</a></li>
+      </ul>
+    </details>
 
     <div class="prose">
       {{!content}}
     </div>
+
+    <p class="doc-foot">
+      <a href="{{edit_href}}">{{label_edit}}</a>
+      <a href="{{issues_href}}">{{label_report}}</a>
+    </p>
 
     <nav class="pager" aria-label="{{label_pager}}">
       <a class="pager-link pager-prev" href="{{prev_href}}">
@@ -37,14 +72,5 @@
       </a>
     </nav>
   </article>
-
-  <aside class="doc-toc" aria-labelledby="toc-h">
-    <h2 class="side-h" id="toc-h">{{label_toc}}</h2>
-    <ul class="toc-list">
-      <li><a href="#{{toc_1_id}}">{{toc_1}}</a></li>
-      <li><a href="#{{toc_2_id}}">{{toc_2}}</a></li>
-      <li><a href="#{{toc_3_id}}">{{toc_3}}</a></li>
-    </ul>
-  </aside>
 </div>
 {{/block}}

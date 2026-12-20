@@ -1,10 +1,10 @@
 name = "Docs"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
-description = "A documentation theme for SSG in the U.S. Web Design System documentation-page pattern: side navigation, in-page contents, and prev/next pagination. Every colour pair is verified at WCAG AAA in CI."
+description = "Documentation portal theme: a search-first home with topic cards and popular tasks, grouped side navigation, an in-page contents column, version badge and updated date, code tabs with copy buttons, note and caution callouts, and a front-matter reference and changelog, in English and French on AAA-gated light and dark tokens."
 homepage = "https://themes.static-site-generator.com/docs/"
 demosite = "https://themes.static-site-generator.com/docs/"
-tags = ["documentation", "docs", "handbook", "accessible", "multilingual"]
+tags = ["documentation", "docs", "docs-portal", "accessible", "multilingual"]
 features = ["documentation", "multilingual", "dark-mode", "accessible", "no-js-required"]
 min_version = "0.0.56"
 
