@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "White papers: Example Vault"
+title: "White papers and engineering notes | Example Vault"
 description: "Threat models, migration planning and architecture notes from the Example Vault maintainers."
 eyebrow: "For banks · White papers"
 headline: "White papers"

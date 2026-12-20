@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Journal : une journalisation structurée hors du chemin critique"
-description: "Journal est un exemple de bibliothèque de journalisation structurée : un tampon circulaire côté appelant, le formatage en arrière-plan, de nombreux formats de sortie et les journaux natifs du système."
+title: "Journal | Thème pour bibliothèque de journalisation"
+description: "Journal est un thème SSG pour le site d'une bibliothèque de journalisation, présenté avec un exemple en Rust qui écrit hors du fil appelant."
 keywords: "bibliothèque de journalisation, journalisation structurée, journaux json, opentelemetry, rust"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -168,7 +168,7 @@ vers la destination choisie.
 ## Que contient-elle d'autre ?
 
 Le masquage des secrets et des données personnelles, l'export vers un
-collecteur OpenTelemetry, un serveur MCP pour les agents IA et trois outils
+collecteur OpenTelemetry, un serveur MCP pour les agents IA et deux outils
 en ligne de commande. La [page fonctionnalités](/fr/features/) les présente.
 
 ## Quand n'est-elle pas le bon choix ?

@@ -1,6 +1,6 @@
 ---
 layout: "index"
-title: "Vault | Cryptography toolkit website template for SSG"
+title: "Vault | Self-hosted security service website theme"
 description: "Present a self-hosted cryptography toolkit, with command and API examples that show how to start integrating it."
 eyebrow: "Self-hosted cryptography · Post-quantum algorithms"
 headline: "Cryptography you run yourself."

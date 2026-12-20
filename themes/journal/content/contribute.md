@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Contributing to Journal | Journal"
-description: "How to propose a change to Journal: the checks every pull request passes, commit conventions and the licence of contributions."
+title: "Contributing code, sinks and docs | Journal"
+description: "How to contribute to Journal: discussing a new sink or format first, the checks every pull request passes, commit style and the licence."
 keywords: "contribute, pull request, open source"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contributing"
-lead: "Issues, documentation fixes and code are all welcome."
+headline: "Help build Journal"
+lead: "Bug reports, new sinks, redaction patterns and documentation fixes are all welcome."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
@@ -63,24 +63,26 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## Before you start
+## Start with an issue
 
-Open an issue for anything larger than a small fix, so the change can be
-discussed before you spend time on it.
+For a new sink, output format or redaction pattern, open an issue first and
+describe the system you want to write to. The maintainers can then tell you
+whether it belongs in the library or in a separate crate.
 
-## What every pull request passes
+## Checks on every pull request
 
-1. The code is formatted and the linter reports nothing.
-2. Every test passes, including the documentation examples.
-3. New behaviour comes with a test that fails without it.
-4. Public items are documented.
+1. Code is formatted and the linter is clean.
+2. All tests pass, including the examples in the documentation.
+3. A change to the engine passes the concurrency model checker.
+4. New behaviour has a test that fails without the change.
+5. Every public item is documented.
 
-## Commit conventions
+## Commit messages
 
-Commits follow Conventional Commits (`feat:`, `fix:`, `docs:` and so on),
-with a subject in the imperative of 50 characters or fewer.
+Use Conventional Commits, such as `feat(sink): add syslog over TCP`, with an
+imperative subject of 50 characters or fewer.
 
-## Licence of contributions
+## Licence
 
-Journal is released under the MIT licence, and so is every
-contribution to it.
+Journal is under the MIT licence, and contributions are accepted under the
+same licence.

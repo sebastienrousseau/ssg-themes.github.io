@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Sécurité | Entropy"
-description: "Comment signaler une vulnérabilité dans Entropy, quel générateur utiliser pour les secrets et ce que la bibliothèque ne promet pas."
+title: "Génération sûre et signalement de failles | Entropy"
+description: "Quel générateur d'Entropy convient aux clés et aux jetons, ce que la bibliothèque ne promet pas sur le temps d'exécution, et le signalement privé."
 keywords: "sécurité, aléatoire cryptographiquement sûr, signalement de vulnérabilité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Sécurité"
-lead: "Quel générateur utiliser pour les secrets, ce qui est promis et comment signaler un problème."
+headline: "Utiliser Entropy pour des secrets"
+lead: "Les générateurs rapides sont prévisibles par conception. Voici lequel choisir pour les secrets, et comment signaler une faiblesse."
 nav_security: "true"
 brand_name: "Entropy"
 brand_id: "your-library"
@@ -62,24 +62,27 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Comment signaler une vulnérabilité ?
+## Quel générateur convient aux secrets ?
 
-Écrivez à security@example.com. N'ouvrez pas de ticket public. Vous recevrez
-un accusé de réception, et un correctif est publié avant que le problème ne
-soit rendu public.
+Uniquement `Random::new_secure()`, disponible avec l'option `crypto`. Il
+fait tourner ChaCha20 avec une graine fournie par le système. Xoshiro256++
+et PCG passent les tests statistiques, mais qui observe assez de leur sortie
+peut prédire la suite : ne les utilisez jamais pour des clés, des jetons ou
+des mots de passe.
 
-## Quel générateur utiliser pour les secrets ?
+## Ce qui n'est pas promis
 
-Uniquement `Random::new_secure()`, de l'option `crypto`. Les autres moteurs
-sont rapides et de bonne qualité statistique, mais prévisibles à partir de
-leurs sorties.
+Un temps d'exécution constant. Des méthodes comme l'échantillonnage par
+rejet prennent un nombre d'étapes variable : n'utilisez pas Entropy là où la
+durée pourrait trahir un secret.
 
-## Que ne promet-elle pas ?
+## Signaler une faiblesse
 
-Un fonctionnement en temps constant. N'utilisez pas la bibliothèque là où le
-temps d'exécution pourrait trahir un secret.
+Écrivez à security@example.com plutôt que d'ouvrir un ticket. Vous recevrez
+un accusé de réception, et le correctif sort avant que les détails ne
+soient publiés.
 
-## Comment vérifier une version ?
+## Vérifier un téléchargement
 
-Chaque version est signée et accompagnée d'une nomenclature logicielle.
-Vérifiez la signature avant de la déployer.
+Les versions sont signées et incluent une nomenclature logicielle. Vérifiez
+la signature avant de dépendre d'une nouvelle version.

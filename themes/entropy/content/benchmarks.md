@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Performance | Entropy"
-description: "How to time each backend of Entropy on your own hardware."
+title: "Timing each random-number backend | Entropy"
+description: "How to time Entropy's Xoshiro256++, PCG and ChaCha20 backends on your own hardware, and why statistical tests matter as much as speed."
 keywords: "benchmarks, performance, random number generator speed"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performance"
-headline: "Measuring performance"
-lead: "Timings depend on the machine, so measure them on yours."
+headline: "Timing Entropy's backends"
+lead: "Each backend trades speed, state size and security differently, so time them on the hardware you will ship to."
 nav_docs: "true"
 brand_name: "Entropy"
 brand_id: "your-library"
@@ -62,19 +62,27 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## What is measured?
+## What do the benchmarks draw?
 
-Drawing integers, floats and bytes with each backend.
+Integers in a range, floats in [0, 1) and blocks of random bytes, once for
+each backend: Xoshiro256++, PCG32, PCG64 and ChaCha20.
 
-## How do I run the benchmarks?
+## How do I run them?
 
 ```sh
 cargo bench --all-features
 ```
 
-Run them on an idle machine for stable numbers.
+`--all-features` builds the optional backends so they can be timed side by
+side. Keep the machine idle while they run.
 
-## What about statistical quality?
+## Is the fastest backend the best one?
 
-Speed is not everything. The test suite runs standard statistical batteries
-against every backend, and a backend that fails one is not shipped.
+Not on its own. The test suite feeds each backend's output to standard
+statistical test batteries, and a backend that fails one is not released.
+For secrets, only ChaCha20 is suitable, whatever its speed.
+
+## Where are the numbers?
+
+Not on this page. Results change with the processor and compiler, so the
+only meaningful figures are the ones from your own machine.

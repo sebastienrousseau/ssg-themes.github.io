@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Questions fréquentes | Entropy"
-description: "Réponses sur Entropy : sécurité, reproductibilité, no_std, moteurs et licence."
+title: "Questions sur le hasard en Rust | Entropy"
+description: "Réponses courtes sur Entropy : sécurité, mêmes nombres à chaque exécution, builds no_std, choix d'un moteur et licence."
 keywords: "faq, nombres aléatoires, reproductible, no_std"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,7 +13,7 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions fréquentes"
+headline: "Questions sur Entropy"
 lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
 nav_faqs: "true"
 brand_name: "Entropy"
@@ -62,7 +62,7 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Qu'est-ce que Entropy ?
+## Qu'est-ce qu'Entropy ?
 
 Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires.
 
@@ -93,7 +93,7 @@ Rien. Entropy est un logiciel libre sous licence MIT.
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Qu'est-ce que Entropy ?",
+      "name": "Qu'est-ce qu'Entropy ?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires."

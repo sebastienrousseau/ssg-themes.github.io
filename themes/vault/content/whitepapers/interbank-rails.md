@@ -1,7 +1,7 @@
 ---
 layout: "page"
-title: "Signatures on interbank messages: Example Vault white paper"
-description: "Where post-quantum signatures fit on ISO 20022 payment messages."
+title: "Signatures on interbank messages | Example Vault"
+description: "Where post-quantum signatures fit on ISO 20022 interbank payment messages, and what their size means for message formats."
 eyebrow: "White papers · Architecture note"
 headline: "Signatures on interbank messages"
 lead: "Where post-quantum signatures fit on ISO 20022 payment messages."
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <div class="whitepaper-doc-abstract">
 <h2>Abstract</h2>
-<p>Where post-quantum signatures fit on ISO 20022 payment messages. This is sample copy for the Vault theme; a real paper replaces it.</p>
+<p>ISO 20022 messages can carry a digital signature in their business application header. This note looks at what changes when that signature becomes post-quantum. Sample paper for the Vault theme: the standards it cites are real, Example Vault is not.</p>
 </div>
 <div class="research-toc-box">
 <h2>Contents</h2>
@@ -50,20 +50,23 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <hr class="section-divider">
 <section id="context" class="research-section">
 <h2>1. Context</h2>
-<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+<p class="lead-text">Interbank messages are signed so the receiver can prove who sent them. Signatures made today only need to resist forgery while they are checked and archived, so the pressure is lower than for confidentiality, but the infrastructure takes years to change.</p>
+<p>Post-quantum signatures are much larger: an ML-DSA-65 signature is 3,309 bytes, against 64 bytes for Ed25519.</p>
 </section>
 <hr class="section-divider">
 <section id="approach" class="research-section">
 <h2>2. Approach</h2>
-<p>Describe the architecture or method, with its limits next to it.</p>
+<p>Sign at the sending gateway and verify at the receiving one, so applications behind them do not change.</p>
+<p>During the transition, carry both a classical and an ML-DSA signature. Each receiver verifies every signature it understands and rejects the message if any of them fails, so an attacker cannot strip one away.</p>
+<p>Limit: check the message-size and field limits of every network and partner before turning this on. A larger signature can exceed them.</p>
 </section>
 <hr class="section-divider">
 <section id="takeaways" class="research-section">
 <h2>3. Takeaways</h2>
 <ul>
-<li>Inventory first: know where cryptography is used.</li>
-<li>Prioritise data with a long confidentiality lifetime.</li>
-<li>Adopt hybrid key establishment before retiring classical paths.</li>
+<li>Keep signing at the gateway, where it can change in one place.</li>
+<li>Measure message sizes with both signatures before agreeing a date with partners.</li>
+<li>Archive the public keys needed to verify old messages.</li>
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Signatures on interbank messages&rdquo;, Example Vault white papers, 2026.</p>

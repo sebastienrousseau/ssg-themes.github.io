@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Privacy | Journal"
-description: "Journal · What this site collects: the contact form, and the theme preference stored in your browser."
+title: "Privacy on this site and in the library | Journal"
+description: "What the Journal website stores about visitors, what happens to a contact message, and where the logging library itself sends records."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "What this site collects"
-lead: "Very little, and nothing that identifies you unless you send a message."
+headline: "What the Journal site and library collect"
+lead: "The site keeps almost nothing, and the library sends records only where you configure it to."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
@@ -63,22 +63,24 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## What does the site itself store?
+## What does this website store?
 
-Only your choice of light, dark or system theme, saved in your browser's
-local storage so the next page uses it. The site sets no cookies and runs no
-analytics.
+One setting: whether you chose the light, dark or system theme, kept in your
+browser's local storage. There are no cookies and no analytics.
 
-## Who hosts it?
+## What does the host see?
 
-The site is served as static files by a hosting provider, which processes
-the technical data any web request carries, such as your IP address.
+The pages are static files. The hosting provider handles the technical data
+that comes with every web request, such as your IP address.
 
-## What happens to a message I send?
+## What happens to a contact message?
 
-The contact form posts your name, email address and message to the form
-service set by the site. They are used only to reply to you.
+The form sends your name, email address and message to the form service the
+site uses. They are used to answer you and for nothing else.
 
-## Does Journal send data anywhere?
+## Where does the library send records?
 
-Only where you tell it to. The library writes to your system log or standard output, and the exporter sends records to the collector you configure. Nothing is sent to the maintainers.
+Only to the sinks you configure: the system log, standard output, a file, or
+the OpenTelemetry Collector you point the exporter at. Nothing goes to the
+maintainers. Records can hold personal data, so turn on redaction and
+protect log files like the data they describe.

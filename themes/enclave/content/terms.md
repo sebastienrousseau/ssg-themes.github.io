@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Terms of use | Enclave"
-description: "The licence that applies to Enclave and to the content of this site."
+title: "Licence and terms of the library and site | Enclave"
+description: "Enclave and the text and code on its website are under the MIT licence, without warranty. What that means for a cryptography dependency."
 keywords: "terms, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Terms of use"
-lead: "Plain terms: an open licence for the code, and for this site."
+headline: "Enclave terms and licence"
+lead: "An open licence, and a clear statement that the code comes without warranty."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
@@ -61,16 +61,18 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Which licence applies to Enclave?
+## The library
 
-Enclave is free software under the MIT licence. It is provided as is,
-without warranty of any kind.
+Enclave is free software under the MIT licence. You may use it in any
+project, commercial or not, as long as the licence notice is kept. It is
+provided without warranty and has no FIPS 140-3 validation, so assess it
+against your own compliance needs.
 
-## Which licence applies to this website?
+## This website
 
-The text and code samples on this site are under the MIT licence too, so you
-can copy them into your own project.
+The text and the key-exchange examples here are also under the MIT licence
+and may be copied into your code.
 
-## Anything else?
+## Contact
 
 Questions about these terms go to hello@example.com.

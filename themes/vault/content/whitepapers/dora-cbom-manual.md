@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Cryptographic inventories for operational resilience: Example Vault white paper"
+title: "Cryptographic inventories for resilience | Example Vault"
 description: "Using a cryptographic bill of materials as the evidence an operational-resilience review asks for."
 eyebrow: "White papers · Operations manual"
 headline: "Cryptographic inventories for operational resilience"
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <div class="whitepaper-doc-abstract">
 <h2>Abstract</h2>
-<p>Using a cryptographic bill of materials as the evidence an operational-resilience review asks for. This is sample copy for the Vault theme; a real paper replaces it.</p>
+<p>Operational-resilience reviews ask what cryptography an organisation relies on and how it would replace it. A cryptographic bill of materials (CBOM) answers both, from the source code up. Sample paper for the Vault theme: the standards it cites are real, Example Vault is not.</p>
 </div>
 <div class="research-toc-box">
 <h2>Contents</h2>
@@ -50,20 +50,23 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <hr class="section-divider">
 <section id="context" class="research-section">
 <h2>1. Context</h2>
-<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+<p class="lead-text">The EU Digital Operational Resilience Act applies to financial entities from January 2025, and its technical standards on ICT risk management ask for a policy on encryption and cryptographic controls, including key management.</p>
+<p>A policy is hard to evidence without an inventory: which algorithms, key sizes, libraries and certificates are in use, and where.</p>
 </section>
 <hr class="section-divider">
 <section id="approach" class="research-section">
 <h2>2. Approach</h2>
-<p>Describe the architecture or method, with its limits next to it.</p>
+<p>Generate a CBOM from each repository in continuous integration with the service's tooling, then merge the results per application.</p>
+<p>Record for each entry the algorithm, the key size, the owning team and whether it is quantum-vulnerable. Flag deprecated algorithms in editors with the language server, so new code does not add to the list.</p>
+<p>Limit: a CBOM is an inventory, not a compliance verdict. It shows what is used; your risk function still decides whether that is acceptable.</p>
 </section>
 <hr class="section-divider">
 <section id="takeaways" class="research-section">
 <h2>3. Takeaways</h2>
 <ul>
-<li>Inventory first: know where cryptography is used.</li>
-<li>Prioritise data with a long confidentiality lifetime.</li>
-<li>Adopt hybrid key establishment before retiring classical paths.</li>
+<li>Generate the inventory automatically, or it will be out of date by the next review.</li>
+<li>Tie each entry to an owner who can change it.</li>
+<li>Use the same inventory to plan the post-quantum migration.</li>
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Cryptographic inventories for operational resilience&rdquo;, Example Vault white papers, 2026.</p>

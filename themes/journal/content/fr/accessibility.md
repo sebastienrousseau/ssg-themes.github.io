@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Déclaration d'accessibilité | Journal"
-description: "Journal · Comment ce site est conçu et vérifié pour l'accessibilité, et comment signaler un obstacle."
+title: "Accessibilité du site de journalisation | Journal"
+description: "Comment le site de Journal est conçu et testé pour l'accessibilité, des tableaux de niveaux aux exemples de code, et comment signaler un obstacle."
 keywords: "accessibilité, wcag, déclaration d'accessibilité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité"
-lead: "Ce site vise le niveau AA des WCAG 2.2, et le niveau AAA pour le contraste."
+headline: "L'accessibilité du site de Journal"
+lead: "Le site vise le niveau AA des WCAG 2.2, avec un contraste de niveau AAA en mode clair comme en mode sombre."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
@@ -63,24 +63,32 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Comment le site est-il conçu pour l'accessibilité ?
+## Que fait le site pour ses lecteurs ?
 
-- Chaque page a un lien d'évitement, un seul repère principal et une
-  hiérarchie de titres logique.
-- Le menu et ses panneaux sont des boutons utilisables au clavier, et les
-  liens qu'ils contiennent fonctionnent sans JavaScript.
-- Les textes et les commandes respectent les rapports de contraste AAA en
-  mode clair comme en mode sombre.
-- Les cibles tactiles mesurent au moins 44 sur 44 pixels CSS.
-- La mise en page s'adapte jusqu'à 320 pixels CSS sans défilement
+- Les exemples de code, comme le premier enregistrement structuré de la
+  [page de démarrage](/fr/getting-started/), sont du texte que l'on peut
+  copier et agrandir, pas des images.
+- Les tableaux des niveaux et des options du [guide de l'API](/fr/guide/)
+  sont de vrais tableaux avec des cellules d'en-tête : un lecteur d'écran
+  annonce chaque colonne.
+- Un lien d'évitement mène directement au contenu, et chaque page a un seul
+  repère principal et des titres dans l'ordre.
+- Le menu s'ouvre au clavier, et chacun de ses liens fonctionne aussi sans
+  JavaScript.
+- Textes et commandes respectent les rapports de contraste AAA dans les deux
+  modes, et chaque cible tactile mesure au moins 44 sur 44 pixels CSS.
+- Les pages se réorganisent jusqu'à 320 pixels CSS de large sans défilement
   horizontal.
 
-## Comment est-ce vérifié ?
+## Comment est-ce testé ?
 
-Chaque génération lance des contrôles d'accessibilité automatiques sur
-toutes les pages, et l'audit du générateur signale tout problème trouvé.
+Chaque génération de la galerie de thèmes vérifie automatiquement, sur
+chaque page, le contraste, la taille des cibles, l'ordre des titres, les
+repères, la réorganisation et les noms accessibles. Un échec bloque la
+publication.
 
-## Comment signaler un obstacle ?
+## Un obstacle ?
 
-Utilisez la [page contact](/fr/contact/) ou écrivez à hello@example.com.
-Indiquez la page et ce qui vous a gêné ; vous recevrez une réponse.
+Prévenez les mainteneurs par la [page contact](/fr/contact/) ou à
+hello@example.com. Indiquez la page et ce qui vous a bloqué ; vous
+recevrez une réponse.

@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Privacy | Entropy"
-description: "Entropy · What this site collects: the contact form, and the theme preference stored in your browser."
+title: "Privacy for site visitors and library users | Entropy"
+description: "The Entropy website keeps only your theme choice, sends a contact message to its form service, and the library itself never uses the network."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "What this site collects"
-lead: "Very little, and nothing that identifies you unless you send a message."
+headline: "What Entropy collects, on this site and in your code"
+lead: "One browser setting on the site, a message only if you send one, and nothing at all from the library."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
@@ -61,22 +61,24 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## What does the site itself store?
+## In your browser
 
-Only your choice of light, dark or system theme, saved in your browser's
-local storage so the next page uses it. The site sets no cookies and runs no
+The site remembers whether you picked the light, dark or system theme, in
+local storage, so the next page matches. It sets no cookies and loads no
 analytics.
 
-## Who hosts it?
+## At the host
 
-The site is served as static files by a hosting provider, which processes
-the technical data any web request carries, such as your IP address.
+Static files are served by a hosting provider, which processes the technical
+details any request carries, such as your IP address.
 
-## What happens to a message I send?
+## When you write to us
 
-The contact form posts your name, email address and message to the form
-service set by the site. They are used only to reply to you.
+The contact form passes your name, email address and message to the site's
+form service, and the maintainers use them only to reply.
 
-## Does Entropy send data anywhere?
+## Inside your program
 
-No. Entropy runs inside your program and makes no network requests of its own.
+Entropy makes no network requests. When it seeds from the operating system
+it asks the local entropy source, and nothing it generates leaves your
+process unless your code sends it.

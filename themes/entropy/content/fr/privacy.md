@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Confidentialité | Entropy"
-description: "Entropy · Ce que ce site collecte : le formulaire de contact et la préférence de thème enregistrée dans votre navigateur."
+title: "Confidentialité du site et de la bibliothèque | Entropy"
+description: "Le site d'Entropy ne garde que votre choix de thème, transmet un message de contact à son service de formulaires, et la bibliothèque n'utilise jamais le réseau."
 keywords: "confidentialité, politique de confidentialité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Ce que ce site collecte"
-lead: "Très peu de choses, et rien qui vous identifie, sauf si vous envoyez un message."
+headline: "Ce qu'Entropy collecte, sur le site et dans votre code"
+lead: "Un réglage du navigateur sur le site, un message seulement si vous en envoyez un, et rien du tout côté bibliothèque."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
@@ -61,23 +61,25 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Que conserve le site lui-même ?
+## Dans votre navigateur
 
-Uniquement votre choix de thème clair, sombre ou système, enregistré dans le
-stockage local de votre navigateur pour que la page suivante l'utilise. Le
-site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience.
+Le site retient votre choix de thème clair, sombre ou système, dans le
+stockage local, pour que la page suivante s'y accorde. Il ne dépose aucun
+cookie et ne charge aucune mesure d'audience.
 
-## Qui l'héberge ?
+## Chez l'hébergeur
 
-Le site est servi sous forme de fichiers statiques par un hébergeur, qui
-traite les données techniques de toute requête web, comme votre adresse IP.
+Les fichiers statiques sont servis par un hébergeur, qui traite les données
+techniques de toute requête, comme votre adresse IP.
 
-## Que devient un message que j'envoie ?
+## Quand vous nous écrivez
 
-Le formulaire de contact transmet votre nom, votre adresse e-mail et votre
-message au service de formulaires choisi par le site. Ils servent uniquement
-à vous répondre.
+Le formulaire transmet votre nom, votre adresse e-mail et votre message au
+service de formulaires du site, et les mainteneurs ne s'en servent que pour
+répondre.
 
-## Entropy envoie-t-elle des données quelque part ?
+## Dans votre programme
 
-Non. Entropy s'exécute dans votre programme et n'effectue aucune requête réseau de son propre chef.
+Entropy ne fait aucune requête réseau. Quand elle prend sa graine auprès du
+système, elle interroge la source d'entropie locale, et rien de ce qu'elle
+produit ne quitte votre processus sans que votre code l'envoie.

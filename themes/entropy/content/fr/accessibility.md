@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Déclaration d'accessibilité | Entropy"
-description: "Entropy · Comment ce site est conçu et vérifié pour l'accessibilité, et comment signaler un obstacle."
+title: "Accessibilité du site de nombres aléatoires | Entropy"
+description: "Comment le site d'Entropy est conçu et testé pour l'accessibilité, des tableaux de moteurs au menu, et comment nous signaler un obstacle."
 keywords: "accessibilité, wcag, déclaration d'accessibilité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité"
-lead: "Ce site vise le niveau AA des WCAG 2.2, et le niveau AAA pour le contraste."
+headline: "Lire le site d'Entropy sans obstacle"
+lead: "Chaque page vise le niveau AA des WCAG 2.2, et les couleurs atteignent le contraste AAA en mode clair comme en mode sombre."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
@@ -61,24 +61,32 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Comment le site est-il conçu pour l'accessibilité ?
+## Ce qui est prévu
 
-- Chaque page a un lien d'évitement, un seul repère principal et une
-  hiérarchie de titres logique.
-- Le menu et ses panneaux sont des boutons utilisables au clavier, et les
-  liens qu'ils contiennent fonctionnent sans JavaScript.
-- Les textes et les commandes respectent les rapports de contraste AAA en
-  mode clair comme en mode sombre.
-- Les cibles tactiles mesurent au moins 44 sur 44 pixels CSS.
-- La mise en page s'adapte jusqu'à 320 pixels CSS sans défilement
-  horizontal.
+- La comparaison des moteurs de la [page fonctionnalités](/fr/features/) et
+  le tableau des constructeurs du [guide de l'API](/fr/documentation/)
+  utilisent des cellules d'en-tête : les aides techniques lisent chaque
+  valeur avec le nom de sa colonne.
+- L'exemple du lancer de dé de la [page de démarrage](/fr/getting-started/)
+  est du texte dans un bloc de code, que l'on peut sélectionner, copier et
+  agrandir.
+- Au clavier, le lien d'évitement mène droit au contenu, le menu s'ouvre
+  sans souris, et ses liens marchent même sans JavaScript.
+- Les titres suivent un ordre strict, dans un seul repère principal par
+  page.
+- Les couleurs respectent les rapports de contraste AAA dans les deux modes,
+  et les cibles tactiles mesurent au moins 44 sur 44 pixels CSS.
+- À 320 pixels CSS de large, le contenu passe sur une colonne sans
+  défilement horizontal.
 
-## Comment est-ce vérifié ?
+## Comment le savons-nous ?
 
-Chaque génération lance des contrôles d'accessibilité automatiques sur
-toutes les pages, et l'audit du générateur signale tout problème trouvé.
+La génération de la galerie de thèmes teste chaque page : contraste, taille
+des cibles, ordre des titres, repères, réorganisation et noms accessibles.
+Un seul échec fait échouer la génération.
 
-## Comment signaler un obstacle ?
+## Signalez-nous un obstacle
 
-Utilisez la [page contact](/fr/contact/) ou écrivez à hello@example.com.
-Indiquez la page et ce qui vous a gêné ; vous recevrez une réponse.
+Passez par la [page contact](/fr/contact/) ou écrivez à hello@example.com,
+avec l'adresse de la page et ce qui n'a pas fonctionné. Quelqu'un vous
+répondra.

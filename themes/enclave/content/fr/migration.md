@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Guide de migration | Enclave"
-description: "Comment passer d'une version de Enclave à une autre."
+title: "Mettre à jour ou changer de bibliothèque ML-KEM | Enclave"
+description: "Ce qui change d'Enclave 1.0 à 1.1, et comment quitter une autre bibliothèque ML-KEM en gardant des clés et des chiffrés conformes à FIPS 203."
 keywords: "migration, mise à jour, changements incompatibles"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Mettre à jour Enclave"
-lead: "Ce qui change d'une version à l'autre, et que faire."
+headline: "Passer à une nouvelle version d'Enclave"
+lead: "Les encodages des clés et des chiffrés sont fixés par FIPS 203 : une mise à jour change le code, jamais les clés stockées."
 nav_migration: "true"
 brand_name: "Enclave"
 brand_id: "your-library"
@@ -62,18 +62,28 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## De la 1.0 à la 1.1
+## De 1.0 à 1.1
 
-Rien ne casse. ML-KEM-1024 est nouveau, et la sortie de débogage des clés
-secrètes affiche désormais `[REDACTED]`.
+Aucune modification de code n'est nécessaire. ML-KEM-1024 est désormais
+disponible, et les clés de décapsulation s'affichent `[REDACTED]` dans la
+sortie de débogage. Si un test comparait cette sortie, mettez-le à jour.
 
 ## Depuis une autre bibliothèque ML-KEM
 
-Les clés et les chiffrés suivent les encodages de FIPS 203 : ils sont
-interopérables avec toute implémentation conforme. Faites correspondre les
-appels de génération, d'encapsulation et de décapsulation de l'autre
-bibliothèque à `generate`, `encapsulate` et `decapsulate`.
+Les clés et les chiffrés utilisent les encodages de FIPS 203 : les clés
+existantes se chargent telles quelles. Faites correspondre les trois
+appels :
 
-## Avant de mettre à jour
+| Opération | Enclave |
+| :--- | :--- |
+| Génération de clés | `generate` |
+| Encapsulation | `encapsulate` |
+| Décapsulation | `decapsulate` |
 
-Lisez le [journal des modifications](/fr/changelog/) de la version visée.
+Vérifiez que la sortie de l'autre bibliothèque respectait les vecteurs de
+test de FIPS 203 avant de vous fier à ses clés stockées.
+
+## Avant chaque mise à jour
+
+Lisez l'[historique des versions](/fr/changelog/) pour chaque version entre
+la vôtre et la nouvelle.

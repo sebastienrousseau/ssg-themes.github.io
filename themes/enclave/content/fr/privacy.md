@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Confidentialité | Enclave"
-description: "Enclave · Ce que ce site collecte : le formulaire de contact et la préférence de thème enregistrée dans votre navigateur."
+title: "Confidentialité du site et de vos clés | Enclave"
+description: "Ce que le site d'Enclave conserve sur vous, ce que devient un message de contact, et pourquoi la bibliothèque n'envoie jamais de clés ni de secrets."
 keywords: "confidentialité, politique de confidentialité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Ce que ce site collecte"
-lead: "Très peu de choses, et rien qui vous identifie, sauf si vous envoyez un message."
+headline: "Ce qu'Enclave voit, sur le site et dans votre programme"
+lead: "Le site garde une préférence. La bibliothèque ne voit vos clés qu'en mémoire, et les efface quand elles sont libérées."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
@@ -61,23 +61,24 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Que conserve le site lui-même ?
+## Le site
 
-Uniquement votre choix de thème clair, sombre ou système, enregistré dans le
-stockage local de votre navigateur pour que la page suivante l'utilise. Le
-site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience.
+Votre choix de thème clair, sombre ou système est gardé dans le stockage
+local de votre navigateur. Aucun cookie, aucune mesure d'audience.
 
-## Qui l'héberge ?
+## L'hébergeur
 
-Le site est servi sous forme de fichiers statiques par un hébergeur, qui
-traite les données techniques de toute requête web, comme votre adresse IP.
+Un hébergeur sert les fichiers statiques et traite les données de requête,
+comme votre adresse IP.
 
-## Que devient un message que j'envoie ?
+## Un message de contact
 
-Le formulaire de contact transmet votre nom, votre adresse e-mail et votre
-message au service de formulaires choisi par le site. Ils servent uniquement
-à vous répondre.
+Votre nom, votre adresse e-mail et votre message vont au service de
+formulaires du site, et ne servent qu'à vous répondre.
 
-## Enclave envoie-t-elle des données quelque part ?
+## La bibliothèque
 
-Non. Enclave s'exécute dans votre programme et n'effectue aucune requête réseau de son propre chef.
+Enclave ne fait aucune requête réseau. Les clés et les secrets partagés
+restent dans votre processus : les clés de décapsulation et les secrets
+partagés sont écrasés à leur libération et s'affichent `[REDACTED]`, pour ne
+pas finir par accident dans des journaux.

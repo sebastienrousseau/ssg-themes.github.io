@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Terms of use | Journal"
-description: "The licence that applies to Journal and to the content of this site."
+title: "Licence and terms of use | Journal"
+description: "Journal and the text and code samples on its website are under the MIT licence. What that allows, and who to ask about these terms."
 keywords: "terms, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Terms of use"
-lead: "Plain terms: an open licence for the code, and for this site."
+headline: "Journal terms and licence"
+lead: "One open licence covers the library, its examples and this website."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
@@ -63,16 +63,17 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## Which licence applies to Journal?
+## The library
 
-Journal is free software under the MIT licence. It is provided as is,
-without warranty of any kind.
+Journal is free software under the MIT licence. You may use, copy, modify
+and distribute it, including in commercial products, as long as the licence
+notice is kept. It comes with no warranty.
 
-## Which licence applies to this website?
+## The website
 
-The text and code samples on this site are under the MIT licence too, so you
-can copy them into your own project.
+The text and code samples on this site are under the MIT licence as well,
+so the logging examples can go straight into your own project.
 
-## Anything else?
+## Questions
 
-Questions about these terms go to hello@example.com.
+Write to hello@example.com about anything these terms do not answer.

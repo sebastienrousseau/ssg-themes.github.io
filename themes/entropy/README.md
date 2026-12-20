@@ -1,6 +1,6 @@
 # Entropy
 
-A site-tier theme for an open-source random-number library: one base layout with a sticky top bar and mega-panel menus, a hero home page, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample content is a placeholder library called "Your library".
+A site-tier theme for an open-source random-number library: one base layout with a sticky top bar and mega-panel menus, a hero home page, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample content describes a fictional random-number library, also named Entropy, from a fictional publisher, Example Co; crate names and URLs use the placeholder `your-library`.
 
 - **Demo:** <https://themes.static-site-generator.com/entropy/>
 - **Licence:** MIT, sample content included
@@ -55,4 +55,4 @@ Every value is printed unescaped, so write `&amp;` and `&lt;` where HTML needs t
 ## Known limits
 
 - **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/entropy/` (`scripts/rebase_links.py`).
-- **English chrome.** Structural labels in the header and footer (Features, Docs, Contact) are English in both locales; the product copy keys are set per locale.
+- **English chrome.** Structural labels in the header and footer (Features, Docs, Contact), the skip link and the contact form labels are English in both locales; the product copy keys are set per locale. The search panel the generator injects is English too.

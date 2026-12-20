@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Déclaration d'accessibilité | Enclave"
-description: "Enclave · Comment ce site est conçu et vérifié pour l'accessibilité, et comment signaler un obstacle."
+title: "Accessibilité du site de cryptographie | Enclave"
+description: "Comment le site d'Enclave est conçu et testé pour l'accessibilité, dont son tableau des paramètres et son exemple d'échange de clés."
 keywords: "accessibilité, wcag, déclaration d'accessibilité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité"
-lead: "Ce site vise le niveau AA des WCAG 2.2, et le niveau AAA pour le contraste."
+headline: "L'accessibilité sur le site d'Enclave"
+lead: "Une documentation de sécurité doit être lisible par tous ceux qui la déploient. Le site vise les WCAG 2.2 AA, avec un contraste AAA."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
@@ -61,24 +61,34 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Comment le site est-il conçu pour l'accessibilité ?
+## La présentation du contenu
 
-- Chaque page a un lien d'évitement, un seul repère principal et une
-  hiérarchie de titres logique.
-- Le menu et ses panneaux sont des boutons utilisables au clavier, et les
-  liens qu'ils contiennent fonctionnent sans JavaScript.
-- Les textes et les commandes respectent les rapports de contraste AAA en
-  mode clair comme en mode sombre.
-- Les cibles tactiles mesurent au moins 44 sur 44 pixels CSS.
-- La mise en page s'adapte jusqu'à 320 pixels CSS sans défilement
-  horizontal.
+- Le tableau des jeux de paramètres du [guide de l'API](/fr/guide/), avec
+  les tailles de clés et de chiffrés en octets, utilise des cellules
+  d'en-tête : chaque taille est annoncée avec son jeu de paramètres et sa
+  colonne.
+- L'exemple d'échange de clés de la [page de démarrage](/fr/getting-started/)
+  est du texte sélectionnable, pas une image : on peut le copier,
+  l'agrandir ou le faire lire à voix haute.
+- Le modèle de menace de la [page sécurité](/fr/security/) est rédigé en
+  listes simples sous des titres en forme de questions, dans un ordre de
+  titres strict.
 
-## Comment est-ce vérifié ?
+## Le comportement des pages
 
-Chaque génération lance des contrôles d'accessibilité automatiques sur
-toutes les pages, et l'audit du générateur signale tout problème trouvé.
+- Un lien d'évitement passe le menu, et le menu s'ouvre au clavier ; ses
+  liens fonctionnent sans JavaScript.
+- Textes et commandes atteignent les rapports de contraste AAA en mode clair
+  et sombre, et les cibles mesurent au moins 44 sur 44 pixels CSS.
+- Les pages se réorganisent à 320 pixels CSS sans défilement horizontal.
 
-## Comment signaler un obstacle ?
+## La vérification
 
-Utilisez la [page contact](/fr/contact/) ou écrivez à hello@example.com.
-Indiquez la page et ce qui vous a gêné ; vous recevrez une réponse.
+La génération de la galerie de thèmes contrôle sur chaque page le
+contraste, la taille des cibles, l'ordre des titres, les repères, la
+réorganisation et les noms accessibles, et s'arrête au moindre échec.
+
+## Signaler un obstacle
+
+Écrivez par la [page contact](/fr/contact/) ou à hello@example.com, en
+nommant la page et le problème. Vous recevrez une réponse.

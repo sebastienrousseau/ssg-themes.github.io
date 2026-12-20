@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Contact the maintainers | Journal"
-description: "Send a question or feedback about Journal. Security problems are reported privately, as the security page explains."
+title: "Ask the logging library maintainers | Journal"
+description: "Where to send a question about Journal: issues for bugs and sink requests, a private address for vulnerabilities, the form for the rest."
 keywords: "contact, support, feedback"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Get in touch"
-lead: "For bugs and feature requests, the issue tracker reaches the maintainers and helps the next person with the same question."
+headline: "Talk to the Journal maintainers"
+lead: "Pick the channel that fits your message, so it reaches the right person and helps the next reader."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
@@ -64,6 +64,10 @@ footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 form_action: "https://example.com/forms/contact"
 ---
-- **Bugs and feature requests:** open an issue in the [source repository](https://example.com/your-library/source/).
-- **Security problems:** report them privately, as the [security page](/security/) explains. Do not use this form or a public issue.
-- **Anything else:** use the form below, or write to hello@example.com.
+- **A record went missing, or a sink misbehaves:** open an issue in the
+  [Journal source repository](https://example.com/your-library/source/), with
+  the output format and sink you use.
+- **A vulnerability, or personal data leaking past redaction:** report it
+  privately, as the [security page](/security/) explains. Do not use this
+  form or a public issue.
+- **Everything else:** send the form below, or write to hello@example.com.

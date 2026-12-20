@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Example Vault compared with a public ledger"
+title: "Self-hosted vs public ledger | Example Vault"
 description: "An architectural comparison between a self-hosted cryptography service and a public ledger."
 eyebrow: "Compare options"
 headline: "Self-hosted service vs. public ledger"
@@ -38,13 +38,13 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <tr><td><strong>Key custody</strong></td><td class="col-highlight">Self-hosted</td><td>Self-held keys on a public network</td></tr>
 <tr><td><strong>Post-quantum algorithms</strong></td><td class="col-highlight"><span class="comp-badge-ok">ML-KEM and ML-DSA</span></td><td><span class="comp-badge-warn">Varies</span></td></tr>
 <tr><td><strong>Cost model</strong></td><td class="col-highlight">Your own infrastructure</td><td>Network fees</td></tr>
-<tr><td><strong>Who operates it</strong></td><td class="col-highlight">Your team</td><td>The provider</td></tr>
+<tr><td><strong>Who operates it</strong></td><td class="col-highlight">Your team</td><td>The network's validators</td></tr>
 </tbody>
 </table>
 </div>
 <h2>When each fits</h2>
 <ul class="comparison-detail-list">
-<li><strong>Choose self-hosting</strong> when keys must stay in your network and you have the team to run it.</li>
-<li><strong>Choose a public ledger</strong> when an operated service matters more than holding the keys yourself.</li>
+<li><strong>Choose self-hosting</strong> when the data is confidential, the parties already trust one another, and you need encryption and signatures rather than shared consensus.</li>
+<li><strong>Choose a public ledger</strong> when independent parties must agree on one shared record without trusting a single operator, and the data can be public.</li>
 </ul>
 <p>Back to <a href="/compare/">all comparisons</a>.</p>

@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Features | Journal"
-description: "What Journal does: off-thread logging, structured output formats, system sinks, redaction, OpenTelemetry export, an MCP server and command-line tools."
+title: "Features of the logging library | Journal"
+description: "What Journal does: off-thread logging, structured formats, system sinks, redaction, OpenTelemetry export, an MCP server and command-line tools."
 keywords: "structured logging, output formats, redaction, opentelemetry, mcp"
 author: "SSG Theme Suite"
 date: "2026-12-08"

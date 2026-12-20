@@ -1,9 +1,9 @@
 ---
 layout: "page"
-title: "News: Example Vault"
-description: "Releases and announcements from the Example Vault maintainers."
+title: "News and release notes | Example Vault"
+description: "Sample releases and announcements from the Example Vault maintainers: the 1.0.0 release, migration notes and new white papers."
 eyebrow: "Insights"
-headline: "News and releases"
+headline: "Example Vault news and releases"
 lead: "Release notes and announcements, newest first."
 author: "SSG Theme Suite"
 language: "en-GB"

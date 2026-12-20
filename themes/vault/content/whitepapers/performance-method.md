@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Measuring performance honestly: Example Vault white paper"
+title: "Measuring performance honestly | Example Vault"
 description: "How to benchmark the service on your own hardware, and why this site publishes no figures."
 eyebrow: "White papers · Method note"
 headline: "Measuring performance honestly"
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <div class="whitepaper-doc-abstract">
 <h2>Abstract</h2>
-<p>How to benchmark the service on your own hardware, and why this site publishes no figures. This is sample copy for the Vault theme; a real paper replaces it.</p>
+<p>This site publishes no throughput or latency figures for Example Vault. This note explains why, and how to measure the service yourself in a way you can trust. Sample paper for the Vault theme: the standards it cites are real, Example Vault is not.</p>
 </div>
 <div class="research-toc-box">
 <h2>Contents</h2>
@@ -50,20 +50,24 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <hr class="section-divider">
 <section id="context" class="research-section">
 <h2>1. Context</h2>
-<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+<p class="lead-text">Cryptographic performance depends on the processor, its instruction set, the compiler and the network between client and service. A figure from someone else's machine says little about yours.</p>
+<p>Vendor figures are also easy to bend: a warm cache, a tiny payload or the fastest parameter set can make any service look quick.</p>
 </section>
 <hr class="section-divider">
 <section id="approach" class="research-section">
 <h2>2. Approach</h2>
-<p>Describe the architecture or method, with its limits next to it.</p>
+<p>Run the service on the hardware you will deploy, and call it through the SDK your application uses, not a loopback benchmark.</p>
+<p>Warm up first, then record latency percentiles (median, 99th) rather than averages, for each operation and parameter set you plan to use.</p>
+<p>Publish the hardware, versions and settings with every result, so others can repeat it.</p>
+<p>Limit: a benchmark measures one workload. Re-measure when payloads, parameter sets or hardware change.</p>
 </section>
 <hr class="section-divider">
 <section id="takeaways" class="research-section">
 <h2>3. Takeaways</h2>
 <ul>
-<li>Inventory first: know where cryptography is used.</li>
-<li>Prioritise data with a long confidentiality lifetime.</li>
-<li>Adopt hybrid key establishment before retiring classical paths.</li>
+<li>Only trust figures measured on your own hardware.</li>
+<li>Report percentiles, not averages.</li>
+<li>Record the environment with every number.</li>
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Measuring performance honestly&rdquo;, Example Vault white papers, 2026.</p>

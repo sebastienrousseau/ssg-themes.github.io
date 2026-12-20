@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Performances | Entropy"
-description: "Comment chronométrer chaque moteur de Entropy sur votre matériel."
+title: "Chronométrer chaque moteur aléatoire | Entropy"
+description: "Comment chronométrer les moteurs Xoshiro256++, PCG et ChaCha20 d'Entropy sur votre matériel, et pourquoi les tests statistiques comptent autant."
 keywords: "mesures de performance, performances, vitesse du générateur"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performances"
-headline: "Mesurer les performances"
-lead: "Les temps dépendent de la machine : mesurez-les sur la vôtre."
+headline: "Chronométrer les moteurs d'Entropy"
+lead: "Chaque moteur arbitre autrement entre vitesse, taille d'état et sécurité : mesurez-les sur le matériel visé."
 nav_docs: "true"
 brand_name: "Entropy"
 brand_id: "your-library"
@@ -62,20 +62,29 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Que mesure-t-on ?
+## Que tirent les bancs d'essai ?
 
-Le tirage d'entiers, de flottants et d'octets avec chaque moteur.
+Des entiers dans un intervalle, des flottants dans [0, 1) et des blocs
+d'octets aléatoires, pour chaque moteur : Xoshiro256++, PCG32, PCG64 et
+ChaCha20.
 
-## Comment lancer les mesures ?
+## Comment les lancer ?
 
 ```sh
 cargo bench --all-features
 ```
 
-Lancez-les sur une machine au repos pour des chiffres stables.
+`--all-features` compile les moteurs optionnels pour les comparer côte à
+côte. Laissez la machine au repos pendant la mesure.
 
-## Et la qualité statistique ?
+## Le moteur le plus rapide est-il le meilleur ?
 
-La vitesse ne fait pas tout. La suite de tests soumet chaque moteur à des
-batteries statistiques standard, et un moteur qui en échoue une n'est pas
-publié.
+Pas à lui seul. La suite de tests soumet la sortie de chaque moteur à des
+batteries de tests statistiques reconnues, et un moteur qui en échoue une
+n'est pas publié. Pour les secrets, seul ChaCha20 convient, quelle que soit
+sa vitesse.
+
+## Où sont les chiffres ?
+
+Pas sur cette page. Les résultats varient avec le processeur et le
+compilateur : seuls ceux de votre machine ont un sens.

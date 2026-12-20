@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Conditions d'utilisation | Entropy"
-description: "La licence qui s'applique à Entropy et au contenu de ce site."
+title: "Licence et conditions de la bibliothèque | Entropy"
+description: "Entropy et son site de documentation sont sous licence MIT. Ce que vous pouvez faire du code, des exemples et des textes, et à qui écrire."
 keywords: "conditions, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation"
-lead: "Des conditions simples : une licence libre pour le code, et pour ce site."
+headline: "Licence et conditions d'Entropy"
+lead: "La licence MIT s'applique à la bibliothèque, aux exemples de lancer de dé et aux textes de ce site."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
@@ -61,16 +61,18 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Quelle licence s'applique à Entropy ?
+## Utiliser la bibliothèque
 
-Entropy est un logiciel libre sous licence MIT. Elle est fournie en
-l'état, sans garantie d'aucune sorte.
+Entropy est un logiciel libre sous licence MIT : utilisez-la, modifiez-la
+et livrez-la dans des produits ouverts ou fermés, en conservant la mention
+de copyright et de licence. Elle est fournie sans garantie, y compris sur la
+qualité statistique d'un moteur.
 
-## Quelle licence s'applique à ce site ?
+## Réutiliser ce site
 
-Les textes et les exemples de code de ce site sont eux aussi sous licence
-MIT : vous pouvez les reprendre dans votre propre projet.
+Les exemples de code et les textes de ces pages sont eux aussi sous licence
+MIT. Copiez les exemples tels quels dans votre projet.
 
-## Autre chose ?
+## Questions sur ces conditions
 
-Les questions sur ces conditions sont à adresser à hello@example.com.
+Écrivez à hello@example.com.

@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "About the project | Journal"
-description: "Who maintains Journal, the logging library, how it is versioned and where its source lives."
+title: "Who maintains the logging library | Journal"
+description: "Who writes Journal, the sample structured logging library, how its releases are numbered and where its source and API reference live."
 keywords: "about, logging library, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Journal"
-lead: "An open-source logging library, written and maintained in the open."
+headline: "Who makes Journal"
+lead: "A structured logging library for Rust, developed in public by a small team of maintainers."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "A sample structured logging library: records are handed to a background thread through a ring buffer and written in the format you choose."
@@ -63,11 +63,11 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## Who builds Journal?
+## Who writes Journal?
 
-Journal is written by the maintainers at Example Co and its
-contributors. Everyone who has sent a change is credited in the
-repository.
+Journal is maintained by the team at Example Co, a fictional company used
+for this sample, together with outside contributors. The repository history
+credits every person whose change was merged.
 
 ## Project facts
 
@@ -75,11 +75,14 @@ repository.
 | :--- | :--- |
 | **Language** | Rust |
 | **Licence** | MIT |
-| **Source** | [The source repository](https://example.com/your-library/source/) |
-| **API reference** | [The API reference](https://example.com/your-library/api/) |
-| **Contact** | The [contact page](/contact/); security reports as the [security page](/security/) explains |
+| **Source** | [Journal source repository](https://example.com/your-library/source/) |
+| **API reference** | [Journal API reference](https://example.com/your-library/api/) |
+| **Questions** | The [contact page](/contact/) |
+| **Vulnerabilities** | Reported privately, as the [security page](/security/) explains |
 
-## How is it versioned?
+## How are releases numbered?
 
-Journal follows Semantic Versioning. Breaking changes are listed in the
-[changelog](/changelog/) and explained in the [migration guide](/migration/).
+Journal uses Semantic Versioning. A minor release can add a sink, a format
+or a field type; only a major release changes the record API. Each release
+is described in the [changelog](/changelog/), and anything that needs work
+on your side is covered in the [migration guide](/migration/).

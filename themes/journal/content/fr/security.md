@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Sécurité | Journal"
-description: "Comment signaler une vulnérabilité dans Journal, ce qui est vérifié et comment vérifier une version."
+title: "Sécurité et signalement de failles | Journal"
+description: "Comment signaler en privé une faille de Journal, comment le moteur et les analyseurs sont testés, et comment garder vos journaux sans données personnelles."
 keywords: "sécurité, signalement de vulnérabilité, fuzzing, versions signées"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Sécurité"
-lead: "Ce qui est vérifié, ce qui ne l'est pas, et comment signaler un problème."
+headline: "Protéger Journal et vos journaux"
+lead: "Comment signaler un problème, comment la bibliothèque est testée, et ce qui reste à votre charge."
 nav_security: "true"
 brand_name: "Journal"
 brand_id: "your-library"
@@ -64,25 +64,27 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Comment signaler une vulnérabilité ?
+## Signaler une vulnérabilité
 
-Écrivez à security@example.com. N'ouvrez pas de ticket public. Vous recevrez
-un accusé de réception, et un correctif est publié avant que le problème ne
-soit rendu public.
+Écrivez à security@example.com, pas dans le suivi public des tickets. Vous
+recevrez un accusé de réception, et une version corrigée est publiée avant
+que le problème ne soit rendu public.
 
-## Qu'est-ce qui est vérifié ?
+## Comment la bibliothèque est-elle testée ?
 
-- Le moteur passe un vérificateur de modèles de concurrence.
-- Chaque entrée analysée par la bibliothèque est soumise au fuzzing.
-- Le code unsafe est refusé dans tout l'espace de travail.
+- Le moteur à tampon circulaire passe un vérificateur de modèle de
+  concurrence.
+- Chaque analyseur, y compris les lecteurs de fichiers journaux des outils
+  en ligne de commande, est soumis au fuzzing.
+- Le code unsafe est interdit dans tout l'espace de travail.
 
-## À quoi faire attention ?
+## Ce qui reste à votre charge
 
-Les journaux contiennent souvent des données personnelles. Activez le
-masquage, et protégez les fichiers journaux comme les données qu'ils
-décrivent.
+Les journaux accumulent vite des données personnelles. Activez le masquage,
+ajoutez des motifs pour vos propres identifiants, et protégez les fichiers
+journaux comme les données qu'ils décrivent.
 
-## Comment vérifier une version ?
+## Vérifier une version
 
-Chaque version est signée et accompagnée d'une nomenclature logicielle.
-Vérifiez la signature avant de la déployer.
+Chaque version est signée et livrée avec une nomenclature logicielle.
+Vérifiez la signature avant de déployer.

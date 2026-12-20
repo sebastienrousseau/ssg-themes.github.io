@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Contributing to Entropy | Entropy"
-description: "How to propose a change to Entropy: the checks every pull request passes, commit conventions and the licence of contributions."
+title: "Contributing backends and distributions | Entropy"
+description: "How to contribute to Entropy: proposing a backend or distribution, the statistical and reproducibility checks, commit style and the licence."
 keywords: "contribute, pull request, open source"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contributing"
-lead: "Issues, documentation fixes and code are all welcome."
+headline: "Add to Entropy"
+lead: "New distributions, backends, documentation and bug fixes are welcome, with a few checks that keep sequences stable."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
@@ -61,24 +61,26 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## Before you start
+## Propose it first
 
-Open an issue for anything larger than a small fix, so the change can be
-discussed before you spend time on it.
+A new backend or distribution needs an issue before any code. Say which
+paper or reference implementation it follows, so reviewers can compare the
+output.
 
-## What every pull request passes
+## What a pull request must pass
 
-1. The code is formatted and the linter reports nothing.
-2. Every test passes, including the documentation examples.
-3. New behaviour comes with a test that fails without it.
-4. Public items are documented.
+1. Formatting and the linter report nothing.
+2. Unit tests and documentation examples pass.
+3. A new backend passes the statistical test batteries.
+4. Known-seed tests show that existing seeded sequences are unchanged, or
+   the change is marked as breaking.
+5. Public items carry documentation.
 
-## Commit conventions
+## Commit style
 
-Commits follow Conventional Commits (`feat:`, `fix:`, `docs:` and so on),
-with a subject in the imperative of 50 characters or fewer.
+Conventional Commits, such as `feat(dist): add a gamma distribution`, with
+an imperative subject of at most 50 characters.
 
-## Licence of contributions
+## Licence
 
-Entropy is released under the MIT licence, and so is every
-contribution to it.
+Everything in Entropy, contributions included, is under the MIT licence.

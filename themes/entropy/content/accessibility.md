@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Accessibility statement | Entropy"
-description: "Entropy · How this site is built and checked for accessibility, and how to report a barrier."
+title: "Accessibility of the random-number site | Entropy"
+description: "How the Entropy site is built and tested for accessibility, from its backend and constructor tables to the menu, and how to tell us about a barrier."
 keywords: "accessibility, wcag, accessibility statement"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Accessibility statement"
-lead: "This site aims to meet WCAG 2.2 at level AA, and AAA for contrast."
+headline: "Reading the Entropy site without barriers"
+lead: "Every page aims at WCAG 2.2 level AA, and the colours reach AAA contrast in light and dark mode alike."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
@@ -61,21 +61,28 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## How is the site built for accessibility?
+## What is built in?
 
-- Every page has a skip link, one main landmark and a logical heading order.
-- The menu and its panels are buttons that work from the keyboard, and the
-  links behind them work without JavaScript.
-- Text and controls meet the AAA contrast ratios in light and dark mode.
-- Touch targets are at least 44 by 44 CSS pixels.
-- The layout reflows down to 320 CSS pixels without horizontal scrolling.
+- The backend comparison on the [features page](/features/) and the
+  constructor table in the [API guide](/documentation/) use table header
+  cells, so assistive technology reads each value with its column name.
+- The dice-roll example on the [getting-started page](/getting-started/) is
+  plain text in a code block that you can select, copy and zoom.
+- Keyboard users can jump straight to the content with the skip link, open
+  the menu without a mouse, and follow its links even when JavaScript is off.
+- Headings follow a strict order inside one main landmark per page.
+- Colours pass AAA contrast ratios in both modes, and tap targets measure at
+  least 44 by 44 CSS pixels.
+- At 320 CSS pixels wide, the content reflows into one column with no
+  horizontal scrolling.
 
-## How is it checked?
+## How do we know?
 
-Each build runs automated accessibility checks on every page, and the
-generator's own audit reports any issue it finds.
+The theme gallery's build tests each page for contrast, target size, heading
+order, landmarks, reflow and accessible names. The build fails if any test
+fails.
 
-## How do I report a barrier?
+## Tell us about a barrier
 
-Use the [contact page](/contact/) or write to hello@example.com. Say which
-page and what got in the way; you will get a reply.
+Use the [contact page](/contact/) or email hello@example.com with the page
+address and what went wrong. Someone will reply.

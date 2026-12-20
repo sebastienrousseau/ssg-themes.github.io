@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Contact the maintainers | Entropy"
-description: "Send a question or feedback about Entropy. Security problems are reported privately, as the security page explains."
+title: "Ask the random-number library maintainers | Entropy"
+description: "How to reach the Entropy maintainers: an issue for wrong or biased output, a private address for weaknesses in the secure backend, a form for the rest."
 keywords: "contact, support, feedback"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Get in touch"
-lead: "For bugs and feature requests, the issue tracker reaches the maintainers and helps the next person with the same question."
+headline: "Reach the Entropy maintainers"
+lead: "A public issue helps the next person with the same question; a weakness in the secure generator needs a private report."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
@@ -62,6 +62,11 @@ footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 form_action: "https://example.com/forms/contact"
 ---
-- **Bugs and feature requests:** open an issue in the [source repository](https://example.com/your-library/source/).
-- **Security problems:** report them privately, as the [security page](/security/) explains. Do not use this form or a public issue.
-- **Anything else:** use the form below, or write to hello@example.com.
+- **Output looks biased, or a seed gives different numbers on another
+  platform:** open an issue in the
+  [Entropy source repository](https://example.com/your-library/source/) with
+  the seed, the backend and both platforms.
+- **The secure backend could be predicted:** report it privately, as the
+  [security page](/security/) explains. Do not use this form or a public
+  issue.
+- **Anything else:** use the form below, or email hello@example.com.

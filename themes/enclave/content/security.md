@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Security | Enclave"
-description: "How to report a vulnerability in Enclave, what it defends against and how releases are verified."
+title: "Threat model and vulnerability reports | Enclave"
+description: "What Enclave defends against, from timing side channels to chosen-ciphertext attacks, what it does not, and how to report a vulnerability."
 keywords: "security, vulnerability report, threat model, constant time"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Security"
-headline: "Security model"
-lead: "What the library defends against, what it does not, and how to report a problem."
+headline: "The Enclave security model"
+lead: "A precise list of what the library defends against and what it leaves to you, plus how to report a problem."
 nav_security: "true"
 brand_name: "Enclave"
 brand_id: "your-library"
@@ -62,23 +62,25 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## How do I report a vulnerability?
-
-Write to security@example.com. Do not open a public issue. You will get an
-acknowledgement, and a fix is released before the problem is made public.
-
-## What does it defend against?
+## In scope
 
 - Timing side channels in key generation, encapsulation and decapsulation.
-- Chosen-ciphertext attacks, through implicit rejection.
-- Secrets lingering in memory after use.
+- Chosen-ciphertext attacks, handled by implicit rejection.
+- Secrets left in memory after use.
 
-## What does it not defend against?
+## Out of scope
 
-Power analysis, fault injection and other physical attacks, and a
-compromised random-number generator.
+- Power analysis, fault injection and other physical attacks.
+- A compromised or weak random-number generator passed in by the caller.
+- FIPS 140-3 validation, which applies to a whole module, not a library.
 
-## How do I verify a release?
+## Reporting a vulnerability
 
-Every release is signed, and ships with a bill of materials. Check the
-signature before you deploy it.
+Email security@example.com and do not open a public issue. You will receive
+an acknowledgement, and a fixed release is published before the problem is
+disclosed.
+
+## Verifying a release
+
+Every release is signed and ships with a software bill of materials. Verify
+the signature before you deploy it.

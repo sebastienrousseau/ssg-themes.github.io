@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Contribuer à Journal | Journal"
-description: "Comment proposer une modification à Journal : les contrôles de chaque pull request, les conventions de commit et la licence des contributions."
+title: "Contribuer du code et de la documentation | Journal"
+description: "Comment contribuer à Journal : discuter d'abord d'une destination ou d'un format, les contrôles de chaque pull request, le style et la licence."
 keywords: "contribuer, pull request, logiciel libre"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer"
-lead: "Les tickets, les corrections de documentation et le code sont tous les bienvenus."
+headline: "Participer à Journal"
+lead: "Signalements de bogues, nouvelles destinations, motifs de masquage et corrections de documentation sont les bienvenus."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
@@ -63,24 +63,28 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Avant de commencer
+## Commencez par un ticket
 
-Ouvrez un ticket pour toute modification plus importante qu'une petite
-correction, afin d'en discuter avant d'y consacrer du temps.
+Pour une nouvelle destination, un format de sortie ou un motif de masquage,
+ouvrez d'abord un ticket qui décrit le système visé. Les mainteneurs vous
+diront s'il a sa place dans la bibliothèque ou dans une crate séparée.
 
-## Ce que chaque pull request doit passer
+## Les contrôles de chaque pull request
 
-1. Le code est formaté et le linter ne signale rien.
+1. Le code est formaté et l'analyseur ne signale rien.
 2. Tous les tests passent, y compris les exemples de la documentation.
-3. Un nouveau comportement s'accompagne d'un test qui échoue sans lui.
-4. Les éléments publics sont documentés.
+3. Toute modification du moteur passe le vérificateur de modèle de
+   concurrence.
+4. Un nouveau comportement est accompagné d'un test qui échoue sans lui.
+5. Chaque élément public est documenté.
 
-## Conventions de commit
+## Messages de commit
 
-Les commits suivent les Conventional Commits (`feat:`, `fix:`, `docs:`,
-etc.), avec un sujet à l'impératif de 50 caractères au plus.
+Suivez les Conventional Commits, par exemple
+`feat(sink): add syslog over TCP`, avec un sujet à l'impératif de
+50 caractères au plus.
 
-## Licence des contributions
+## Licence
 
-Journal est publiée sous licence MIT, comme chaque contribution qui
-lui est faite.
+Journal est sous licence MIT, et les contributions sont acceptées sous la
+même licence.

@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Fait avec Static Site Generator | Journal"
-description: "Journal · Ce site est construit avec Static Site Generator (SSG) et déployé sous forme de fichiers statiques."
+title: "Comment ce site est construit avec SSG | Journal"
+description: "Le site de Journal est généré par Static Site Generator à partir de Markdown, vérifié à chaque génération et publié en fichiers statiques."
 keywords: "static site generator, ssg, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Fait avec Static Site Generator"
-lead: "Comment ce site est construit et publié."
+headline: "Comment le site de Journal est construit"
+lead: "Du Markdown dans un dépôt, un générateur de sites statiques et des contrôles avant toute publication."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
@@ -63,17 +63,23 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Comment ce site est-il construit ?
+## Quels outils le construisent ?
 
-Ce site est généré par
+Les pages sont écrites en Markdown et générées par
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, avec le thème Journal. Chaque
-modification est construite et déployée par l'intégration continue ; rien de
-ce qui est généré n'est versionné.
+générateur libre écrit en Rust, avec le thème Journal. L'intégration
+continue génère et déploie chaque modification ; les fichiers produits ne
+sont jamais versionnés.
 
-## Que vérifie la génération ?
+## Que vérifie-t-on avant de publier ?
 
-Chaque génération vérifie le contraste des couleurs du thème, puis lance le
+La génération contrôle le contraste des couleurs du thème, puis lance le
 contrôle qualité et l'audit du générateur : données structurées, liens,
 métadonnées, accessibilité, politique de sécurité du contenu et empreintes
-Subresource Integrity. Un échec bloque le déploiement.
+Subresource Integrity. Si un contrôle échoue, rien n'est déployé.
+
+## Puis-je utiliser ce thème pour ma bibliothèque ?
+
+Oui. Journal fait partie de la
+[galerie de thèmes SSG](https://themes.static-site-generator.com/) ;
+remplacez la marque et les pages d'exemple par les vôtres.

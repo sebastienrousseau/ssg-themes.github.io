@@ -1,7 +1,7 @@
 ---
 layout: "page"
-title: "Contact: Example Vault"
-description: "How to reach the maintainers of Example Vault."
+title: "Contact the maintainers | Example Vault"
+description: "How to reach the Example Vault maintainers: separate channels for questions, bug reports and private security reports."
 eyebrow: "Contact"
 headline: "Talk to the maintainers."
 lead: "Questions, bug reports and security reports each have their own channel."

@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Performance | Journal"
-description: "How to measure what a log call costs on the calling thread, on your own hardware."
+title: "Measuring the cost of a log call | Journal"
+description: "How to measure the time a Journal log call takes on the calling thread, for kept and filtered records, and how often the ring buffer fills."
 keywords: "benchmarks, performance, logging latency"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performance"
-headline: "Measuring performance"
-lead: "What matters is the time the caller spends, so that is what the benchmarks measure."
+headline: "What a log call costs the caller"
+lead: "The caller only pays for the level check and one copy into the ring buffer, so that is what the benchmarks time."
 nav_docs: "true"
 brand_name: "Journal"
 brand_id: "your-library"
@@ -64,20 +64,30 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## What is measured?
+## Which timings matter?
 
-The time from the log call to its return on the calling thread, for a record
-that passes the level filter and one that does not.
+The time between the log call and its return on the calling thread. The
+benchmarks time two cases: a record below the level threshold, which is
+dropped after one comparison, and a record that is kept and copied into the
+ring buffer. Formatting and I/O happen on the background thread and are
+timed separately.
 
-## How do I run the benchmarks?
+## How do I run them?
 
 ```sh
 cargo bench
 ```
 
-Run them on an idle machine for stable numbers.
+Close other programs first, so the background thread is not competing for
+a core, and run each benchmark more than once.
 
-## What about many threads?
+## What happens under load?
 
-A second benchmark fires records from several threads at once, and reports
-how often the ring buffer was full.
+A second benchmark logs from several threads at the same time and counts how
+often the ring buffer was full. If that count is not zero on your hardware,
+raise the buffer size or lower the volume of `debug` records.
+
+## Why are no figures published here?
+
+Timings depend on the processor, the operating system and the sink. Measure
+on the machine that will run your program.

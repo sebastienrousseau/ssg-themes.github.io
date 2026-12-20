@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Sécurité | Enclave"
-description: "Comment signaler une vulnérabilité dans Enclave, contre quoi elle protège et comment vérifier une version."
+title: "Modèle de menace et signalement de failles | Enclave"
+description: "Ce contre quoi Enclave protège, des canaux auxiliaires temporels aux attaques à chiffrés choisis, ce qu'elle ne couvre pas, et le signalement."
 keywords: "sécurité, signalement de vulnérabilité, modèle de menace, temps constant"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Sécurité"
-headline: "Modèle de sécurité"
-lead: "Ce contre quoi la bibliothèque protège, ce contre quoi elle ne protège pas, et comment signaler un problème."
+headline: "Le modèle de sécurité d'Enclave"
+lead: "La liste précise de ce que la bibliothèque protège et de ce qu'elle vous laisse, et comment signaler un problème."
 nav_security: "true"
 brand_name: "Enclave"
 brand_id: "your-library"
@@ -62,25 +62,28 @@ footer_feature_5_label: "Secrets effacés"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## Comment signaler une vulnérabilité ?
-
-Écrivez à security@example.com. N'ouvrez pas de ticket public. Vous recevrez
-un accusé de réception, et un correctif est publié avant que le problème ne
-soit rendu public.
-
-## Contre quoi protège-t-elle ?
+## Couvert
 
 - Les canaux auxiliaires temporels de la génération de clés, de
   l'encapsulation et de la décapsulation.
-- Les attaques à chiffrés choisis, grâce au rejet implicite.
-- Les secrets qui resteraient en mémoire après usage.
+- Les attaques à chiffrés choisis, traitées par rejet implicite.
+- Les secrets laissés en mémoire après usage.
 
-## Contre quoi ne protège-t-elle pas ?
+## Non couvert
 
-L'analyse de consommation, l'injection de fautes et les autres attaques
-physiques, ainsi qu'un générateur aléatoire compromis.
+- L'analyse de consommation, l'injection de fautes et les autres attaques
+  physiques.
+- Un générateur aléatoire compromis ou faible fourni par l'appelant.
+- La validation FIPS 140-3, qui porte sur un module entier et non sur une
+  bibliothèque.
 
-## Comment vérifier une version ?
+## Signaler une vulnérabilité
 
-Chaque version est signée et accompagnée d'une nomenclature logicielle.
+Écrivez à security@example.com et n'ouvrez pas de ticket public. Vous
+recevrez un accusé de réception, et une version corrigée est publiée avant
+que le problème ne soit rendu public.
+
+## Vérifier une version
+
+Chaque version est signée et livrée avec une nomenclature logicielle.
 Vérifiez la signature avant de la déployer.

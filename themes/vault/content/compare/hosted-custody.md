@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Example Vault compared with a hosted custody platform"
+title: "Self-hosted vs hosted custody platform | Example Vault"
 description: "An architectural comparison between a self-hosted cryptography service and a hosted custody platform."
 eyebrow: "Compare options"
 headline: "Self-hosted service vs. hosted custody platform"
@@ -44,7 +44,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <h2>When each fits</h2>
 <ul class="comparison-detail-list">
-<li><strong>Choose self-hosting</strong> when keys must stay in your network and you have the team to run it.</li>
-<li><strong>Choose a hosted custody platform</strong> when an operated service matters more than holding the keys yourself.</li>
+<li><strong>Choose self-hosting</strong> when no outside party may hold or use your keys, and you can run the service yourself.</li>
+<li><strong>Choose a hosted custody platform</strong> when you would rather contract out key storage, insurance and operations than staff them.</li>
 </ul>
 <p>Back to <a href="/compare/">all comparisons</a>.</p>

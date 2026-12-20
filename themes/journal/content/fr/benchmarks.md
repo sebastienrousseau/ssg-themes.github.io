@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Performances | Journal"
-description: "Comment mesurer ce que coûte un appel de journalisation à l'appelant, sur votre matériel."
+title: "Mesurer le coût d'un appel de journalisation | Journal"
+description: "Comment mesurer le temps qu'un appel de Journal prend au fil appelant, pour un enregistrement gardé ou filtré, et la saturation du tampon."
 keywords: "mesures de performance, performances, latence de journalisation"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "benchmarks"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Performances"
-headline: "Mesurer les performances"
-lead: "Ce qui compte, c'est le temps passé par l'appelant : c'est ce que mesurent les tests."
+headline: "Ce qu'un appel coûte à l'appelant"
+lead: "L'appelant ne paie que le test du niveau et une copie dans le tampon circulaire : c'est ce que mesurent les bancs d'essai."
 nav_docs: "true"
 brand_name: "Journal"
 brand_id: "your-library"
@@ -64,20 +64,31 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Que mesure-t-on ?
+## Quelles durées comptent ?
 
-Le temps entre l'appel et son retour sur le fil appelant, pour un
-enregistrement qui passe le filtre de niveau et pour un qui ne le passe pas.
+Le temps entre l'appel et son retour sur le fil appelant. Les bancs d'essai
+mesurent deux cas : un enregistrement sous le seuil de niveau, écarté après
+une seule comparaison, et un enregistrement gardé puis copié dans le tampon
+circulaire. Le formatage et les écritures ont lieu sur le fil
+d'arrière-plan et sont mesurés à part.
 
-## Comment lancer les mesures ?
+## Comment les lancer ?
 
 ```sh
 cargo bench
 ```
 
-Lancez-les sur une machine au repos pour des chiffres stables.
+Fermez d'abord les autres programmes, pour que le fil d'arrière-plan ne
+dispute pas un cœur, et lancez chaque mesure plusieurs fois.
 
-## Et avec plusieurs fils ?
+## Que se passe-t-il sous charge ?
 
-Un second test émet des enregistrements depuis plusieurs fils à la fois, et
-indique combien de fois le tampon était plein.
+Un second banc d'essai journalise depuis plusieurs fils à la fois et compte
+les fois où le tampon était plein. Si ce nombre n'est pas nul sur votre
+matériel, agrandissez le tampon ou réduisez le volume d'enregistrements
+`debug`.
+
+## Pourquoi aucun chiffre n'est-il publié ici ?
+
+Les durées dépendent du processeur, du système et de la destination.
+Mesurez sur la machine qui fera tourner votre programme.

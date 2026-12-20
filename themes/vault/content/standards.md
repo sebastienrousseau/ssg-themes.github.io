@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Standards: Example Vault"
+title: "Cryptographic standards coverage | Example Vault"
 description: "Which cryptographic standards Example Vault follows, and which it does not claim."
 eyebrow: "For banks · Standards"
 headline: "Standards coverage"

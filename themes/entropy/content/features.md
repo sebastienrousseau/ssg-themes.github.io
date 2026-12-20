@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Features | Entropy"
-description: "What Entropy does: a fast default generator, several backends, reproducible sequences, distributions, quasi-random sequences, no_std and WebAssembly."
+title: "Generators, backends and distributions | Entropy"
+description: "What Entropy does: a fast default generator, PCG and ChaCha20 backends, seeded sequences, distributions, quasi-random sequences and no_std builds."
 keywords: "random number generator, backends, distributions, quasi-random, no_std"
 author: "SSG Theme Suite"
 date: "2026-12-08"

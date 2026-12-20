@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Conditions d'utilisation | Journal"
-description: "La licence qui s'applique à Journal et au contenu de ce site."
+title: "Licence et conditions d'utilisation | Journal"
+description: "Journal, ainsi que les textes et exemples de code de son site, sont sous licence MIT. Ce que cela permet, et à qui poser vos questions."
 keywords: "conditions, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation"
-lead: "Des conditions simples : une licence libre pour le code, et pour ce site."
+headline: "Conditions et licence de Journal"
+lead: "Une seule licence libre couvre la bibliothèque, ses exemples et ce site."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
@@ -63,16 +63,18 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Quelle licence s'applique à Journal ?
+## La bibliothèque
 
-Journal est un logiciel libre sous licence MIT. Elle est fournie en
-l'état, sans garantie d'aucune sorte.
+Journal est un logiciel libre sous licence MIT. Vous pouvez l'utiliser, la
+copier, la modifier et la distribuer, y compris dans un produit commercial,
+à condition de conserver la mention de licence. Elle est fournie sans
+garantie.
 
-## Quelle licence s'applique à ce site ?
+## Le site
 
-Les textes et les exemples de code de ce site sont eux aussi sous licence
-MIT : vous pouvez les reprendre dans votre propre projet.
+Les textes et exemples de code de ce site sont eux aussi sous licence MIT :
+les exemples de journalisation peuvent aller tels quels dans votre projet.
 
-## Autre chose ?
+## Questions
 
-Les questions sur ces conditions sont à adresser à hello@example.com.
+Écrivez à hello@example.com pour tout ce que ces conditions ne règlent pas.

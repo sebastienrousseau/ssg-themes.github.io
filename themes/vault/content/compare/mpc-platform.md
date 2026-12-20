@@ -1,9 +1,9 @@
 ---
 layout: "page"
-title: "Example Vault compared with a mpc wallet platform"
-description: "An architectural comparison between a self-hosted cryptography service and a mpc wallet platform."
+title: "Self-hosted vs MPC wallet platform | Example Vault"
+description: "An architectural comparison between a self-hosted cryptography service and an MPC wallet platform."
 eyebrow: "Compare options"
-headline: "Self-hosted service vs. mpc wallet platform"
+headline: "Self-hosted service vs. MPC wallet platform"
 lead: "Where each fits, and what self-hosting shifts onto your team."
 author: "SSG Theme Suite"
 language: "en-GB"
@@ -44,7 +44,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <h2>When each fits</h2>
 <ul class="comparison-detail-list">
-<li><strong>Choose self-hosting</strong> when keys must stay in your network and you have the team to run it.</li>
-<li><strong>Choose a mpc wallet platform</strong> when an operated service matters more than holding the keys yourself.</li>
+<li><strong>Choose self-hosting</strong> when you need encryption and post-quantum signatures under your own operation, not only shared signing.</li>
+<li><strong>Choose an MPC wallet platform</strong> when you want no single party, the provider included, to hold a whole signing key, and accept depending on its service.</li>
 </ul>
 <p>Back to <a href="/compare/">all comparisons</a>.</p>

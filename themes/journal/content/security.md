@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Security | Journal"
-description: "How to report a vulnerability in Journal, what is checked and how releases are verified."
+title: "Security and vulnerability reports | Journal"
+description: "How to report a vulnerability in Journal privately, how the engine and parsers are tested, and how to keep personal data out of your logs."
 keywords: "security, vulnerability report, fuzzing, signed releases"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Security"
-headline: "Security"
-lead: "What is checked, what is not, and how to report a problem."
+headline: "Keeping Journal and your logs safe"
+lead: "How to report a problem, how the library is tested, and what you still need to do with your own logs."
 nav_security: "true"
 brand_name: "Journal"
 brand_id: "your-library"
@@ -64,23 +64,26 @@ footer_feature_5_label: "OpenTelemetry export"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "MCP server"
 ---
-## How do I report a vulnerability?
+## Reporting a vulnerability
 
-Write to security@example.com. Do not open a public issue. You will get an
-acknowledgement, and a fix is released before the problem is made public.
+Write to security@example.com, not to the public issue tracker. You will get
+an acknowledgement, and a fixed release is published before the problem is
+disclosed.
 
-## What is checked?
+## How is the library tested?
 
-- The engine runs under a concurrency model checker.
-- Every input the library parses is fuzzed.
+- The ring-buffer engine runs under a concurrency model checker.
+- Every parser, including the log-file readers behind the command-line
+  tools, is fuzzed.
 - Unsafe code is denied across the workspace.
 
-## What should I watch for?
+## What is left to you?
 
-Logs often hold personal data. Turn on redaction, and keep log files under
-the same access controls as the data they describe.
+Logs collect personal data easily. Turn on redaction, add patterns for your
+own identifiers, and give log files the same access controls as the data
+they describe.
 
-## How do I verify a release?
+## Checking a release
 
-Every release is signed, and ships with a bill of materials. Check the
-signature before you deploy it.
+Each release is signed and comes with a software bill of materials. Verify
+the signature before you deploy.

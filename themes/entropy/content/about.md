@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "About the project | Entropy"
-description: "Who maintains Entropy, the random-number library, how it is versioned and where its source lives."
+title: "Who maintains the random-number library | Entropy"
+description: "Who writes Entropy, the sample random-number library for Rust, how its versions treat seeded sequences and where to find its source."
 keywords: "about, random-number library, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Entropy"
-lead: "An open-source random-number library, written and maintained in the open."
+headline: "The people and promises behind Entropy"
+lead: "A random-number library for Rust, maintained in the open, with a versioning rule written around reproducible sequences."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
@@ -61,23 +61,25 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## Who builds Entropy?
+## Who maintains Entropy?
 
-Entropy is written by the maintainers at Example Co and its
-contributors. Everyone who has sent a change is credited in the
-repository.
+The maintainers at Example Co, a fictional company that stands in for a
+real team in this sample, review and release Entropy. Outside contributors
+add backends, distributions and fixes, and the repository lists each of
+them.
 
-## Project facts
+## Where can I find things?
 
-| | |
-| :--- | :--- |
-| **Language** | Rust |
-| **Licence** | MIT |
-| **Source** | [The source repository](https://example.com/your-library/source/) |
-| **API reference** | [The API reference](https://example.com/your-library/api/) |
-| **Contact** | The [contact page](/contact/); security reports as the [security page](/security/) explains |
+- The code, written in Rust and released under the MIT licence, is in the
+  [Entropy source repository](https://example.com/your-library/source/).
+- Every public type and method is described in the
+  [Entropy API reference](https://example.com/your-library/api/).
+- Questions go through the [contact page](/contact/); weaknesses in the
+  secure backend go through the [security page](/security/).
 
-## How is it versioned?
+## What does a version number promise?
 
-Entropy follows Semantic Versioning. Breaking changes are listed in the
-[changelog](/changelog/) and explained in the [migration guide](/migration/).
+Entropy follows Semantic Versioning, with one extra rule: any change to the
+numbers a seeded generator returns is listed in the [changelog](/changelog/)
+and explained in the [migration guide](/migration/), even when the API stays
+the same. Saved test expectations then never break without warning.

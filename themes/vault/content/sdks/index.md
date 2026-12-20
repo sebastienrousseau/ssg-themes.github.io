@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Language SDKs: Example Vault"
+title: "Language SDKs for the REST service | Example Vault"
 description: "Thin async-first clients for the Example Vault service in six languages."
 eyebrow: "Developers · Language SDKs"
 headline: "Language SDKs"

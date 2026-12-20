@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Terms of use | Entropy"
-description: "The licence that applies to Entropy and to the content of this site."
+title: "Licence and terms for the library and site | Entropy"
+description: "Entropy and its documentation site are under the MIT licence. What you may do with the code, the examples and the text, and where to ask."
 keywords: "terms, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Terms of use"
-lead: "Plain terms: an open licence for the code, and for this site."
+headline: "Entropy licence and terms"
+lead: "The MIT licence applies to the library, the dice-roll examples and the words on this site."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
@@ -61,16 +61,17 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## Which licence applies to Entropy?
+## Using the library
 
-Entropy is free software under the MIT licence. It is provided as is,
-without warranty of any kind.
+Entropy is free software under the MIT licence: use, change and ship it in
+open or closed products, keeping the copyright and licence notice. There is
+no warranty, including for the statistical quality of any backend.
 
-## Which licence applies to this website?
+## Reusing this site
 
-The text and code samples on this site are under the MIT licence too, so you
-can copy them into your own project.
+Code samples and text on these pages are under the MIT licence too. Copy the
+examples into your project as they are.
 
-## Anything else?
+## Questions about these terms
 
-Questions about these terms go to hello@example.com.
+Email hello@example.com.

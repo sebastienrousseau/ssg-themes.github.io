@@ -1,8 +1,8 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Accessibility statement | Enclave"
-description: "Enclave · How this site is built and checked for accessibility, and how to report a barrier."
+title: "Accessibility of the cryptography site | Enclave"
+description: "How the Enclave site is built and tested for accessibility, including its parameter-set table and key-exchange example, and how to report a barrier."
 keywords: "accessibility, wcag, accessibility statement"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Accessibility statement"
-lead: "This site aims to meet WCAG 2.2 at level AA, and AAA for contrast."
+headline: "Accessibility on the Enclave site"
+lead: "Security documentation has to be readable by everyone who deploys it. The site targets WCAG 2.2 AA, with AAA contrast."
 brand_name: "Enclave"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
@@ -61,21 +61,32 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
-## How is the site built for accessibility?
+## How the content is presented
 
-- Every page has a skip link, one main landmark and a logical heading order.
-- The menu and its panels are buttons that work from the keyboard, and the
-  links behind them work without JavaScript.
-- Text and controls meet the AAA contrast ratios in light and dark mode.
-- Touch targets are at least 44 by 44 CSS pixels.
-- The layout reflows down to 320 CSS pixels without horizontal scrolling.
+- The parameter-set table in the [API guide](/guide/), with key and
+  ciphertext sizes in bytes, is marked up with header cells, so each size is
+  announced with its parameter set and column.
+- The key-exchange example on the [getting-started page](/getting-started/)
+  is selectable text, not a picture, so it can be copied, enlarged or read
+  aloud.
+- The threat model on the [security page](/security/) is written as plain
+  lists under question headings, in a strict heading order.
 
-## How is it checked?
+## How the pages behave
 
-Each build runs automated accessibility checks on every page, and the
-generator's own audit reports any issue it finds.
+- A skip link bypasses the menu, and the menu itself opens from the
+  keyboard; its links work without JavaScript.
+- Text and controls reach the AAA contrast ratios in light and dark mode,
+  and targets are at least 44 by 44 CSS pixels.
+- Pages reflow at 320 CSS pixels without horizontal scrolling.
 
-## How do I report a barrier?
+## How it is verified
 
-Use the [contact page](/contact/) or write to hello@example.com. Say which
-page and what got in the way; you will get a reply.
+The theme gallery's build checks contrast, target size, heading order,
+landmarks, reflow and accessible names on every page, and stops if any
+check fails.
+
+## Reporting a barrier
+
+Write through the [contact page](/contact/) or to hello@example.com, naming
+the page and the problem. You will receive a reply.

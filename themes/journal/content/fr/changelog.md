@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Journal des modifications | Journal"
-description: "Ce qui a changé dans chaque version de Journal. Exemples d'entrées."
+title: "Historique des versions de la bibliothèque | Journal"
+description: "Exemples de notes de version de Journal : serveur MCP, export OpenTelemetry, masquage avant chaque destination et premier moteur stable."
 keywords: "journal des modifications, notes de version"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Journal des modifications"
-headline: "Ce qui a changé"
-lead: "Les changements notables de chaque version, de la plus récente à la plus ancienne."
+headline: "Historique des versions de Journal"
+lead: "Les changements notables de la bibliothèque, de la plus récente à la plus ancienne."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
@@ -63,19 +63,21 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-Ces entrées sont des exemples qui montrent le format.
+Ces entrées sont des exemples qui montrent la forme d'un historique des
+versions.
 
 ## Non publié
 
-- Ajouté : un serveur MCP pour les agents IA.
+- Ajouté : un serveur MCP qui permet aux agents IA de suivre, filtrer et
+  rechercher dans les fichiers journaux.
 
 ## 1.1.0
 
 - Ajouté : l'export vers un collecteur OpenTelemetry en OTLP/HTTP.
-- Modifié : le masquage a lieu avant qu'un enregistrement n'atteigne une
-  destination.
+- Modifié : le masquage s'applique avant qu'un enregistrement n'atteigne
+  une destination, fichiers compris.
 
 ## 1.0.0
 
 - Première version stable : le moteur à tampon circulaire, les sorties JSON
-  et logfmt, et les journaux du système.
+  et logfmt, et les destinations journald et journal unifié.

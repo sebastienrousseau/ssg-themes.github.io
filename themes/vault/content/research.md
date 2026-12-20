@@ -1,7 +1,7 @@
 ---
 layout: "page"
-title: "Research: Example Vault"
-description: "Threat models and migration planning notes behind Example Vault."
+title: "Research notes and threat models | Example Vault"
+description: "Short research notes behind Example Vault: the threats the service is designed against and how teams plan a post-quantum migration."
 eyebrow: "Research"
 headline: "Research notes"
 lead: "Short notes on the threats the service is designed against and how teams plan a migration."

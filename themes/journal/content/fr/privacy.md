@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Confidentialité | Journal"
-description: "Journal · Ce que ce site collecte : le formulaire de contact et la préférence de thème enregistrée dans votre navigateur."
+title: "Confidentialité du site et de la bibliothèque | Journal"
+description: "Ce que le site de Journal conserve sur ses visiteurs, ce que devient un message de contact et où la bibliothèque envoie ses enregistrements."
 keywords: "confidentialité, politique de confidentialité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Ce que ce site collecte"
-lead: "Très peu de choses, et rien qui vous identifie, sauf si vous envoyez un message."
+headline: "Ce que le site et la bibliothèque collectent"
+lead: "Le site ne garde presque rien, et la bibliothèque n'envoie ses enregistrements que là où vous le configurez."
 brand_name: "Journal"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de journalisation structurée : les enregistrements passent à un fil d'arrière-plan par un tampon circulaire et sont écrits dans le format choisi."
@@ -63,23 +63,28 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Que conserve le site lui-même ?
+## Que conserve ce site ?
 
-Uniquement votre choix de thème clair, sombre ou système, enregistré dans le
-stockage local de votre navigateur pour que la page suivante l'utilise. Le
-site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience.
+Un seul réglage : votre choix de thème clair, sombre ou système, gardé dans
+le stockage local de votre navigateur. Aucun cookie, aucune mesure
+d'audience.
 
-## Qui l'héberge ?
+## Que voit l'hébergeur ?
 
-Le site est servi sous forme de fichiers statiques par un hébergeur, qui
-traite les données techniques de toute requête web, comme votre adresse IP.
+Les pages sont des fichiers statiques. L'hébergeur traite les données
+techniques de toute requête web, comme votre adresse IP.
 
-## Que devient un message que j'envoie ?
+## Que devient un message de contact ?
 
-Le formulaire de contact transmet votre nom, votre adresse e-mail et votre
-message au service de formulaires choisi par le site. Ils servent uniquement
-à vous répondre.
+Le formulaire envoie votre nom, votre adresse e-mail et votre message au
+service de formulaires du site. Ils servent à vous répondre, et à rien
+d'autre.
 
-## Journal envoie-t-elle des données quelque part ?
+## Où la bibliothèque envoie-t-elle les enregistrements ?
 
-Uniquement là où vous le lui demandez. La bibliothèque écrit dans le journal du système ou sur la sortie standard, et l'exportateur envoie les enregistrements au collecteur que vous configurez. Rien n'est envoyé aux mainteneurs.
+Uniquement vers les destinations que vous configurez : le journal du
+système, la sortie standard, un fichier, ou le collecteur OpenTelemetry
+indiqué à l'exportateur. Rien ne part vers les mainteneurs. Les
+enregistrements peuvent contenir des données personnelles : activez le
+masquage et protégez les fichiers journaux comme les données qu'ils
+décrivent.

@@ -1,6 +1,6 @@
 ---
 layout: "page"
-title: "Sovereign cryptography as a service: Example Vault white paper"
+title: "Sovereign cryptography as a service | Example Vault"
 description: "Running the service inside a private network so key custody stays in-house."
 eyebrow: "White papers · Architecture blueprint"
 headline: "Sovereign cryptography as a service"
@@ -37,7 +37,7 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 </div>
 <div class="whitepaper-doc-abstract">
 <h2>Abstract</h2>
-<p>Running the service inside a private network so key custody stays in-house. This is sample copy for the Vault theme; a real paper replaces it.</p>
+<p>Some organisations cannot send key material or plaintext to a third-party service. This blueprint runs the Example Vault service inside a private network, so keys, logs and operators all stay under one organisation's control. Sample paper for the Vault theme: the standards it cites are real, Example Vault is not.</p>
 </div>
 <div class="research-toc-box">
 <h2>Contents</h2>
@@ -50,20 +50,24 @@ nav_developers_html: '<p class="panel-heading">Packages</p> <ul class="panel-gri
 <hr class="section-divider">
 <section id="context" class="research-section">
 <h2>1. Context</h2>
-<p class="lead-text">State the problem, who it affects and why it matters now.</p>
+<p class="lead-text">A hosted cryptography service is simple to adopt, but key custody then depends on the provider's staff, jurisdiction and availability. Regulated teams often need to show that no outside party can use their keys.</p>
+<p>Running the service yourself moves that control in-house, and with it the work: patching, backups, monitoring and access reviews.</p>
 </section>
 <hr class="section-divider">
 <section id="approach" class="research-section">
 <h2>2. Approach</h2>
-<p>Describe the architecture or method, with its limits next to it.</p>
+<p>Deploy the service on internal hosts with no outbound internet route. Applications reach it through the <a href="/sdks/">language SDKs</a> over mutually authenticated TLS.</p>
+<p>Keep keys behind the key-management interface, backed by your own key-management service or the local provider; the sample has no hardware security module integration.</p>
+<p>Send the service's audit log to your own log store, and review who holds API keys every quarter.</p>
+<p>Limit: availability is now your responsibility. Run at least two instances and test restoring keys from backup.</p>
 </section>
 <hr class="section-divider">
 <section id="takeaways" class="research-section">
 <h2>3. Takeaways</h2>
 <ul>
-<li>Inventory first: know where cryptography is used.</li>
-<li>Prioritise data with a long confidentiality lifetime.</li>
-<li>Adopt hybrid key establishment before retiring classical paths.</li>
+<li>Self-hosting trades a provider's operations for full key custody.</li>
+<li>Block outbound traffic from the service hosts, and prove it with a test.</li>
+<li>Treat the audit log and key backups as the most sensitive data you hold.</li>
 </ul>
 </section>
 <p class="whitepaper-citation">Cite as: The maintainers, &ldquo;Sovereign cryptography as a service&rdquo;, Example Vault white papers, 2026.</p>

@@ -1,8 +1,8 @@
 ---
 name: "Journal"
 short_name: "Journal"
-title: "Guide de migration | Journal"
-description: "Comment passer à Journal depuis une autre bibliothèque de journalisation, et d'une version à l'autre."
+title: "Migrer depuis une façade de journalisation | Journal"
+description: "Comment faire passer vos appels existants par Journal grâce au pont de façade, la correspondance des niveaux et la mise à jour de 1.0 vers 1.1."
 keywords: "migration, journalisation, mise à jour"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Passer à Journal"
-lead: "Gardez vos appels existants, puis migrez-les à votre rythme."
+headline: "Faire passer vos appels par Journal"
+lead: "Gardez vos appels actuels, faites-les passer par Journal, puis réécrivez-les à votre rythme."
 nav_migration: "true"
 brand_name: "Journal"
 brand_id: "your-library"
@@ -64,26 +64,30 @@ footer_feature_5_label: "Export OpenTelemetry"
 footer_feature_6_anchor: "logs-for-ai-agents-over-mcp"
 footer_feature_6_label: "Serveur MCP"
 ---
-## Depuis une façade de journalisation
+## Brancher une façade existante
 
-Activez l'option de passerelle et initialisez Journal : les appels
-faits avec la façade sont transmis comme enregistrements, avec leur niveau
-et leur cible.
+Activez l'option de pont et initialisez Journal au démarrage. Les appels
+faits par la façade de journalisation arrivent alors comme des
+enregistrements Journal, avec leur niveau et leur cible conservés en champs.
 
 ## Correspondance des niveaux
 
-| Niveau de la façade | Journal |
+| Niveau de la façade | Niveau de Journal |
 | :--- | :--- |
 | `error` | `error` |
 | `warn` | `warn` |
 | `info` | `info` |
 | `debug`, `trace` | `debug`, `trace` |
 
-## De la 1.0 à la 1.1
+## Un module à la fois
 
-Rien ne casse. Le masquage a désormais lieu avant chaque destination, si
-bien que les fichiers sont eux aussi nettoyés.
+Réécrivez les appels d'un module avec le constructeur d'enregistrements,
+pour qu'ils portent des champs typés, et laissez le reste sur le pont
+jusqu'à ce que vous y arriviez.
 
-## Avant de mettre à jour
+## De 1.0 à 1.1
 
-Lisez le [journal des modifications](/fr/changelog/) de la version visée.
+Aucune modification de code n'est nécessaire. Le masquage s'applique
+désormais avant chaque destination : les fichiers journaux sur disque sont
+nettoyés eux aussi. Consultez l'[historique des versions](/fr/changelog/)
+avant chaque mise à jour.
