@@ -1,238 +1,67 @@
 ---
 name: "Audio"
 short_name: "Audio"
-title: "Audio : thème pour un outil d’analyse audio"
-description: "Page d'accueil d'exemple du thème Audio : le site produit d'un outil en ligne de commande qui enregistre l'audio, transcrit la parole et mesure le signal."
-keywords: "outil audio, transcription, analyse du signal, spectre, outil en ligne de commande"
+title: "Audio : un thème pour sites de DJ, producteurs et groupes"
+description: "Accueil d’exemple du thème Audio pour musiciens : dernière sortie et son lecteur, dates de concerts, biographie, kit presse et réservations."
+keywords: "thème site dj, site musicien, site de groupe, dates de concerts, kit presse"
 author: "SSG Theme Suite"
-date: "2026-12-08"
-news_publication_date: "2026-12-08"
+date: "2026-12-20"
+news_publication_date: "2026-12-20"
 layout: "index"
 language: "fr-FR"
 translation_key: "index"
 schema: "page"
 changefreq: "weekly"
-eyebrow: "Outil audio et signal"
-headline: "Transformez vos enregistrements en transcriptions, mesures et rapports"
-lead: "Un outil d'exemple en ligne de commande qui enregistre l'audio, transcrit la parole et mesure le signal sur votre propre machine."
+eyebrow: "Nouvel EP disponible"
+headline: "Audio"
+lead: "Nuits en club, scènes de festival et lives hybrides, de Londres à Lisbonne. Le nouvel EP réunit quatre titres pour la dernière heure."
 brand_name: "Audio"
-brand_word: "audio"
-app_id: "app"
-app_name: "Audio"
-app_os: "macOS, Linux, Windows"
-app_language: "Python"
-app_license_url: "https://opensource.org/licenses/MIT"
-app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
-repo_url: "https://example.com/source/"
-download_url: "https://example.com/download/"
+artist_genre: "Musique électronique"
+artist_description: "Audio est un projet électronique d’exemple : un producteur et DJ qui joue en club et en live hybride."
 author_type: "Organization"
-author_name: "Example Co"
+author_name: "Audio"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 form_origin: "https://example.com"
-nav_feature_1_path: "features/#capture"
-nav_feature_2_path: "features/#transcription"
-nav_feature_3_path: "features/#signal-analysis"
-nav_feature_4_path: "features/#dashboard"
-nav_doc_1_path: "getting-started/"
-nav_doc_2_path: "documentation/"
-nav_doc_3_path: "providers/"
-nav_doc_4_path: "changelog/"
-footer_feature_1_path: "features/#capture"
-footer_feature_2_path: "features/#transcription"
-footer_feature_3_path: "features/#signal-analysis"
-footer_feature_4_path: "features/#reports"
-footer_feature_5_path: "features/#export"
-footer_feature_6_path: "features/#dashboard"
-footer_doc_1_path: "documentation/"
-footer_doc_2_path: "signal-views/"
-app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
-repo_label: "Code source"
-nav_feature_1_title: "Capture"
-nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
-nav_feature_2_title: "Transcription"
-nav_feature_2_desc: "Des transcriptions horodatées."
-nav_feature_3_title: "Analyse du signal"
-nav_feature_3_desc: "Niveaux, sonie et spectre."
-nav_feature_4_title: "Tableau de bord"
-nav_feature_4_desc: "Une interface web locale et une API REST."
-nav_doc_1_title: "Premiers pas"
-nav_doc_1_desc: "Installer et analyser un premier fichier."
-nav_doc_2_title: "Référence"
-nav_doc_2_desc: "Commandes et configuration."
-nav_doc_3_title: "Moteurs"
-nav_doc_3_desc: "Moteurs de traitement locaux et distants."
-nav_doc_4_title: "Journal des modifications"
-nav_doc_4_desc: "Les changements récents."
-footer_feature_1_label: "Capture"
-footer_feature_2_label: "Transcription"
-footer_feature_3_label: "Analyse du signal"
-footer_feature_4_label: "Rapports"
-footer_feature_5_label: "Export"
-footer_feature_6_label: "Tableau de bord"
-footer_doc_1_label: "Référence"
-footer_doc_2_label: "Vues du signal"
-footer_tagline: "Contenu d'exemple du thème Audio."
-mock_1_label: "Transcription"
-mock_1_value: "Texte"
-mock_1_code: "transcribe talk.wav"
-mock_1_tag: "moteur local"
-mock_2_label: "Analyse du signal"
-mock_2_value: "Sonie"
-mock_2_value_tag: "spectre"
-mock_2_code: "analyse"
-mock_2_tag: "crêtes"
-mock_3_label: "Rapport"
-mock_3_value: "Prêt"
-mock_3_meta: "Enregistré dans reports/talk.html"
-partners_heading: "Compatible avec"
-partner_1: "WAV et FLAC"
-partner_2: "MP3 et Ogg"
-partner_3: "Tout microphone"
-partner_4: "Moteurs distants"
-partner_5: "Moteurs locaux"
-feature_heading: "De l'enregistrement au rapport"
-feature_1_title: "Capture"
-feature_1_text: "Enregistrez depuis l'entrée par défaut ou le périphérique de votre choix, à la fréquence et à la durée voulues."
-feature_1_link: "Réglages de capture"
-feature_1_path: "features/#capture"
-feature_2_title: "Transcription"
-feature_2_text: "Transformez la parole en texte horodaté, enregistré en texte et en JSON à côté de l'audio."
-feature_2_link: "Fonctionnement de la transcription"
-feature_2_path: "features/#transcription"
-feature_3_title: "Analyse du signal"
-feature_3_text: "Niveaux de crête et moyens, sonie dans le temps et spectre de fréquences pour chaque fichier."
-feature_3_link: "Ce qui est mesuré"
-feature_3_path: "features/#signal-analysis"
-feature_4_title: "Rapports"
-feature_4_text: "Un rapport HTML par enregistrement, avec la transcription, les graphiques et un court résumé."
-feature_4_link: "Lire un rapport"
-feature_4_path: "features/#reports"
-feature_5_title: "Export"
-feature_5_text: "Écrivez les résultats en CSV, en JSON ou en sous-titres, prêts pour un tableur ou un logiciel de montage."
-feature_5_link: "Formats d'export"
-feature_5_path: "features/#export"
-feature_6_title: "Un tableau de bord local"
-feature_6_text: "Une interface web et une API REST sur votre machine pour enregistrer, analyser et parcourir les rapports."
-feature_6_link: "Le tableau de bord"
-feature_6_path: "features/#dashboard"
-showcase_eyebrow: "Moteurs"
-showcase_heading: "Choisissez où va l'audio"
-showcase_lead: "Trois façons de faire tourner le moteur. Un seul réglage passe de l'une à l'autre."
-showcase_1_tag: "local"
-showcase_1_title: "Sur votre machine"
-showcase_1_text: "Le choix par défaut. L'audio ne quitte jamais l'ordinateur et aucune clé n'est nécessaire."
-showcase_1_link: "Tous les moteurs"
-showcase_1_path: "providers/"
-showcase_2_tag: "distant"
-showcase_2_title: "Un service hébergé"
-showcase_2_text: "Envoyez l'audio au service de reconnaissance vocale de votre choix, avec votre propre clé."
-showcase_2_link: "Tous les moteurs"
-showcase_2_path: "providers/"
-showcase_3_tag: "hybride"
-showcase_3_title: "Le meilleur des deux"
-showcase_3_text: "Mesurez le signal en local et n'envoyez que la parole que vous choisissez."
-showcase_3_link: "Tous les moteurs"
-showcase_3_path: "providers/"
-dev_heading: "Lancez-le depuis un clone"
-dev_lead: "Clonez le dépôt, installez les dépendances et indiquez un fichier audio à l'outil. Il faut Python 3.10 ou plus récent."
-dev_pills_label: "Commandes"
-dev_pill_1: "audio record"
-dev_pill_2: "audio analyse"
-code_filename: "terminal"
-code_html: "<span class=\"syn-function\">git</span> clone https://example.com/audio.git\n<span class=\"syn-keyword\">cd</span> audio\n<span class=\"syn-function\">pip</span> install -r requirements.txt\n\n<span class=\"syn-comment\"># Enregistrer dix secondes, puis transcrire et analyser</span>\n<span class=\"syn-function\">audio</span> record --seconds 10 talk.wav\n<span class=\"syn-function\">audio</span> transcribe talk.wav\n<span class=\"syn-function\">audio</span> analyse talk.wav"
-trust_heading: "Votre audio, vos fichiers"
-trust_lead: "L'outil tourne sur votre machine et n'envoie l'audio qu'aux services que vous configurez."
-trust_text: "Les clés restent dans un fichier .env local. Avec le moteur local, rien ne quitte l'ordinateur ; avec un moteur distant, seul l'audio choisi est envoyé. La page sécurité liste chaque appel sortant."
-trust_cta: "Lire la page sécurité"
-metric_1_label: "Moteur par défaut"
-metric_1_value: "Local"
-metric_2_label: "Clés stockées"
-metric_2_value: "Dans un fichier .env local"
-metric_3_label: "Télémétrie"
-metric_3_value: "Aucune"
-metric_4_label: "Licence de l'exemple"
-metric_4_value: "MIT"
-stats_heading: "Ce que contient l'exemple"
-stats_lead: "Des chiffres d'exemple pour une page produit. Remplacez-les par les vôtres."
-stat_1_label: "Commandes"
-stat_1_value: "6"
-stat_2_label: "Formats audio"
-stat_2_value: "4"
-stat_3_label: "Formats d'export"
-stat_3_value: "3"
-stat_4_label: "Python minimum"
-stat_4_value: "3.10"
-stream_label: "Où l'obtenir"
-stream_1: "Source : example.com/source"
-stream_2: "Paquet : votre index de paquets"
-stream_3: "Version 2.0, publiée le 20 novembre 2026"
+footer_tagline: "Audio est un artiste d’exemple : les sorties, les dates, les salles et les contacts de ce site montrent ce que le thème peut accueillir, et aucun n’est réel."
+copyright_year: "2026"
+copyright_holder: "Audio"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d’exemple sous licence MIT."
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil d’Audio"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
-label_features: "Fonctionnalités"
-label_features_menu: "Menu Fonctionnalités"
-label_docs: "Documentation"
-label_docs_menu: "Menu Documentation"
-label_security: "Sécurité"
-label_faqs: "FAQ"
-label_providers: "Fournisseurs"
-label_project: "Projet"
-label_site: "Site"
-label_getting_started: "Premiers pas"
+label_music: "Musique"
+label_tour: "Concerts"
 label_about: "À propos"
-label_changelog: "Journal des modifications"
-label_contributing: "Contribuer"
-label_contact: "Contact"
+label_press: "Presse"
+cta_label: "Réserver"
+label_listen: "Écouter"
+label_artist: "Artiste"
+label_site: "Site"
+label_contact: "Contact et réservations"
+label_faqs: "FAQ"
 label_accessibility: "Accessibilité"
 label_privacy: "Confidentialité"
-label_terms: "Conditions d'utilisation"
-label_colophon: "Colophon"
+label_terms: "Conditions"
 label_sitemap: "Plan du site"
-label_built_with: "Réalisé avec"
-label_and: "et"
+label_home_page: "Retour à l’accueil"
+label_form_title: "Envoyer une demande"
 label_form_name: "Votre nom"
 label_form_email: "Adresse e-mail"
 label_form_email_hint: "Utilisée uniquement pour vous répondre."
+label_form_topic: "Objet"
+label_topic_booking: "Réserver un concert ou un DJ set"
+label_topic_press: "Presse et interviews"
+label_topic_other: "Autre demande"
+label_form_event: "Date et ville (facultatif)"
 label_form_message: "Votre message"
-label_form_send: "Envoyer le message"
-label_home_page: "Retour à l'accueil"
-label_start: "Démarrer"
-label_see_features: "Voir les fonctionnalités"
-label_what_it_does: "Ce qu'il fait"
-label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalités."
-label_install: "Installation"
-label_read_guide: "Lire le guide de démarrage"
-label_in_numbers: "En chiffres"
-cta_label: "Installer"
-cta_path: "getting-started/"
-copyright_year: "2026"
-copyright_holder: "Example Co"
-copyright_url: "https://example.com/"
-licence_note: "Contenu d'exemple sous licence MIT."
-hero_live: "true"
-wave_scripts: "true"
-audio_sync: "true"
-feature_visuals: "true"
-live_title: "Analyseur en direct : signal de démonstration à 120 BPM"
-live_caption: "Une suite d'accords avec grosse caisse et charleston, synthétisée dans votre navigateur et mesurée par une transformée de Fourier. Sine Wave Generator, une bibliothèque libre de dessin sur canevas, trace les ondes. Essayez votre propre voix avec le microphone : le son reste dans cet onglet, rien n'est enregistré ni envoyé."
-feature_1_visual: "Forme d'onde en direct du signal de démonstration."
-feature_3_visual: "Spectre en direct du signal de démonstration, des graves à gauche aux aigus à droite."
-label_pause: "Mettre l'animation en pause"
-label_play: "Lancer l'animation"
-label_waveform: "Forme d'onde"
-label_spectrum: "Spectre"
-label_mic_on: "Utiliser mon microphone"
-label_mic_off: "Couper le microphone"
-label_mic_listening: "Écoute dans cet onglet. Rien n'est enregistré ni envoyé."
-label_mic_denied: "Le microphone n'est pas disponible : le signal de démonstration continue."
-label_mic_stopped: "Microphone coupé. Retour au signal de démonstration."
+label_form_send: "Envoyer la demande"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 lang_code: "FR"
@@ -240,34 +69,80 @@ lang_change: "Changer de langue"
 label_langs: "Langue"
 en_current: ''
 fr_current: ' aria-current="true"'
+headline_role: "Producteur et DJ"
+hero_alt: "Une silhouette seule au bout d’un couloir de néons rouges et roses"
+release_kicker: "Dernière sortie · EP"
+release_title: "Night Signal"
+release_alt: "Pochette de Night Signal : des fils de lumière violets et rouges dans le noir"
+release_meta: "4 titres · 17 min · sorti le 21 nov. 2026"
+release_path: "music/#night-signal"
+release_cta: "Écouter Night Signal"
+tour_cta: "Dates de concerts"
 ---
-## Qu'est-ce que ce site ?
+<div class="ticker" aria-hidden="true"><ul class="ticker-track"><li>Londres</li><li>Paris</li><li>Lisbonne</li><li>Berlin</li><li>Lyon</li><li>Amsterdam</li><li>Londres</li><li>Paris</li><li>Lisbonne</li><li>Berlin</li><li>Lyon</li><li>Amsterdam</li></ul></div>
 
-Voici le contenu d'exemple du thème Audio, le site produit d'un outil
-audio et signal. Chaque nom, chiffre et lien est un exemple : un vrai site
-définit les siens dans l'en-tête
-(front matter) de ses pages.
+<section class="section stage" aria-labelledby="night-signal-title">
+<div class="wrap">
+<div class="release" id="night-signal">
+<figure class="release-art"><img src="/images/night-signal-640.webp" srcset="/images/night-signal-640.webp 640w, /images/night-signal-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette de Night Signal : des fils de lumière violets et rouges dans le noir" loading="lazy" decoding="async"></figure>
+<div class="release-body">
+<p class="eyebrow">Dernière sortie · EP</p>
+<h2 class="release-title" id="night-signal-title">Night Signal</h2>
+<p class="lead">Quatre titres écrits pour la dernière heure d’une nuit en club : lents à monter, lourds dans le grave et lumineux dans l’aigu.</p>
+<dl class="release-facts"><div><dt>Sortie</dt><dd>21 nov. 2026</dd></div><div><dt>Durée</dt><dd>17 min</dd></div><div><dt>Format</dt><dd>Numérique et vinyle 12 pouces</dd></div></dl>
+<div class="player" data-player data-label-play="Écouter" data-label-pause="Pause" data-label-preview="Aperçu" data-label-idle="Choisissez un titre à écouter" data-label-silent="aperçu muet d’exemple"><ol class="tracks"><li class="track" data-length="252"><span class="track-title">Night Signal</span><span class="track-len">4:12</span></li><li class="track" data-length="228"><span class="track-title">Low Orbit</span><span class="track-len">3:48</span></li><li class="track" data-length="306"><span class="track-title">Afterhours Choir</span><span class="track-len">5:06</span></li><li class="track" data-length="271"><span class="track-title">Red Room</span><span class="track-len">4:31</span></li></ol></div>
+<p class="player-note">Lecteur d’exemple : les aperçus sont muets, car le thème ne contient aucun son. Un vrai site branche ses propres fichiers sur ces mêmes boutons.</p>
+<div class="cta-row"><a class="btn btn-ghost" href="https://example.com/store/night-signal/">Acheter ou écouter<span class="visually-hidden"> Night Signal</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div>
+</div>
+</div>
+</div>
+<div class="glow" aria-hidden="true"></div>
+</section>
 
-## De quoi ai-je besoin ?
+<section class="section" aria-labelledby="tour-title">
+<div class="wrap">
+<div class="section-head section-head-row"><div><p class="eyebrow">En tournée, hiver 2027</p><h2 id="tour-title">Dates de concerts</h2></div><a class="more" href="/fr/tour/">Toutes les dates et les concerts passés <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+<ol class="dates"><li class="date"><time class="date-day" datetime="2027-01-16"><b>16</b><span>janv. 2027</span></time><div class="date-where"><p class="date-city">Londres</p><p class="date-venue">Nuit en club, set de fin de soirée</p></div><div class="date-act"><span class="status">En vente</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-01-16/">Billets<span class="visually-hidden">, Londres, 16 janvier 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-01-30"><b>30</b><span>janv. 2027</span></time><div class="date-where"><p class="date-city">Paris</p><p class="date-venue">Scène d’entrepôt, DJ set</p></div><div class="date-act"><span class="status">Dernières places</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-01-30/">Billets<span class="visually-hidden">, Paris, 30 janvier 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-02-13"><b>13</b><span>févr. 2027</span></time><div class="date-where"><p class="date-city">Lisbonne</p><p class="date-venue">Live hybride</p></div><div class="date-act"><span class="status">En vente</span><a class="btn btn-ghost" href="https://example.com/tickets/2027-02-13/">Billets<span class="visually-hidden">, Lisbonne, 13 février 2027</span> <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5L6.5 5.5C5.4 5.5 4.5 6.4 4.5 7.5L4.5 17.5C4.5 18.6 5.4 19.5 6.5 19.5L16.5 19.5C17.6 19.5 18.5 18.6 18.5 17.5L18.5 13.5"/><path d="M11.5 12.5L19.5 4.5"/><path d="M14.5 4.5L19.5 4.5L19.5 9.5"/></svg></a></div></li><li class="date"><time class="date-day" datetime="2027-02-27"><b>27</b><span>févr. 2027</span></time><div class="date-where"><p class="date-city">Berlin</p><p class="date-venue">Nuit en club, set de clôture</p></div><div class="date-act"><span class="status status-out">Complet</span></div></li></ol>
+</div>
+</section>
 
-macOS, Linux ou Windows avec Python 3.10 ou plus récent, et un microphone
-ou un fichier audio. Le [guide de démarrage](/fr/getting-started/) détaille
-l'installation.
+<section class="section" aria-labelledby="discs-title">
+<div class="wrap">
+<div class="section-head section-head-row"><div><p class="eyebrow">Discographie</p><h2 id="discs-title">Autres sorties</h2></div><a class="more" href="/fr/music/">Toute la discographie <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+<ul class="discs"><li class="disc"><img src="/images/gold-dust-640.webp" width="640" height="396" alt="Pochette de Gold Dust : des traînées dorées qui tombent dans le noir" loading="lazy" decoding="async"><h3><a href="/fr/music/#gold-dust">Gold Dust</a></h3><p>Single · 2026</p></li><li class="disc"><img src="/images/spectrum-line-640.webp" width="640" height="396" alt="Pochette de Spectrum Line : des bandes de lumière bleue et ambre alignées" loading="lazy" decoding="async"><h3><a href="/fr/music/#spectrum-line">Spectrum Line</a></h3><p>Album · 2025</p></li><li class="disc"><img src="/images/ember-coast-640.webp" width="640" height="396" alt="Pochette d’Ember Coast : une montagne sous un ciel rouge" loading="lazy" decoding="async"><h3><a href="/fr/music/#ember-coast">Ember Coast</a></h3><p>EP · 2024</p></li></ul>
+</div>
+</section>
 
-## Est-ce gratuit ?
+<section class="section" aria-labelledby="about-title">
+<div class="wrap split">
+<figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Un tourne-disque portable, photographié en noir et blanc" loading="lazy" decoding="async"></figure>
+<div class="split-main">
+<p class="eyebrow">Depuis la cabine</p>
+<h2 id="about-title">Fait pour la dernière heure</h2>
+<p>Audio a commencé dans une chambre avec un synthétiseur et une boîte à rythmes, puis est devenu un projet de club qui joue en DJ set comme en live hybride. La musique se situe entre deep house et techno : des montées patientes, un grave généreux et des mélodies qui restent dans la salle une fois les lumières rallumées.</p>
+<dl class="facts"><div><dt>Basé à</dt><dd>Londres</dd></div><div><dt>Formats</dt><dd>DJ et live</dd></div><div><dt>Sorties</dt><dd>Autoproduites</dd></div></dl>
+<div class="cta-row"><a class="btn btn-ghost" href="/fr/about/">Lire la biographie <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+</div>
+</div>
+</section>
 
-Oui. L'outil d'exemple est libre, sous licence MIT, et le moteur local ne
-demande ni compte ni clé.
+<section class="section" aria-labelledby="work-title">
+<div class="wrap">
+<div class="section-head"><p class="eyebrow">Travailler avec Audio</p><h2 id="work-title">Presse et réservations</h2></div>
+<div class="cards">
+<article class="card"><h3>Kit presse</h3><p>Photos, pochettes, une biographie courte et une longue, et la fiche technique, prêtes à télécharger et à citer.</p><div class="cta-row"><a class="btn btn-primary" href="/fr/press/">Ouvrir le kit presse <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div></article>
+<article class="card"><h3>Réservations</h3><p>Nuits en club, festivals et lives hybrides. Indiquez la date, la ville et la taille de la salle : l’agent répond sous une semaine.</p><div class="cta-row"><a class="btn btn-ghost" href="/fr/contact/">Envoyer une demande de date <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div></article>
+</div>
+</div>
+</section>
 
-## Comment lire les vues en direct ?
-
-Le [guide des vues du signal](/fr/signal-views/) explique la forme d'onde
-et le spectre, chacun avec un exemple en direct que vous pouvez mettre en
-pause.
-
-## Où vont mes données ?
-
-Avec le moteur local par défaut, nulle part : l'audio, les transcriptions
-et les rapports restent dans des dossiers locaux. La
-[page sécurité](/fr/security/) liste chaque appel sortant d'un moteur
-distant.
+<section class="signup stage" aria-labelledby="signup-title">
+<div class="wrap signup-inner">
+<div><p class="eyebrow">Lettre d’information</p><h2 id="signup-title">Écoutez en premier</h2></div>
+<div>
+<form class="signup-form" action="https://example.com/forms/newsletter" method="post"><div class="field"><label for="nl-email">Adresse e-mail</label><input id="nl-email" name="email" type="email" autocomplete="email" required></div><button class="btn btn-primary" type="submit">S’inscrire <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6.5L18 6.5C19.38 6.5 20.5 7.57 20.5 8.9L20.5 16.1C20.5 17.43 19.38 18.5 18 18.5L6 18.5C4.62 18.5 3.5 17.43 3.5 16.1L3.5 8.9C3.5 7.57 4.62 6.5 6 6.5Z"/><path d="M4.2 7.65L12 13.22L19.8 7.65"/></svg></button></form>
+<p class="signup-note">Un e-mail par sortie ou annonce de tournée, avec un lien de désinscription dans chacun. Sur ce site d’exemple, le formulaire envoie vers une adresse fictive.</p>
+</div>
+</div>
+<div class="glow" aria-hidden="true"></div>
+</section>

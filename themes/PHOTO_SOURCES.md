@@ -25,6 +25,12 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | Advisor | `advisor/images/office-{320,640}.webp`, `advisor/images/office.webp` | `https://cloudcdn.pro/stocks/images/modern-corporate-office-with-technological-displays-{320,640,1200}.webp` |
 | Advisor | `advisor/images/decision-{320,640}.webp`, `advisor/images/decision.webp` | `https://cloudcdn.pro/stocks/images/corporate-finance-{320,640,1200}.webp` |
 | Advisor | `advisor/images/adviser-{320,640}.webp`, `advisor/images/adviser.webp` | `https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-{320,640,1200}.webp` |
+| Audio | `audio/images/hero-{640,1200,1920}.webp` (hero and press photo: a figure in a corridor of red and pink neon) | `https://cloudcdn.pro/stocks/images/tony-reid-PGdMhonLLZk-{640,1200,1920}.webp` |
+| Audio | `audio/images/night-signal-{640,1200}.webp` (sample cover art: strands of violet and red light) | `https://cloudcdn.pro/stocks/images/jeferson-tomaz-buRbhjYpyoI-{640,1200}.webp` |
+| Audio | `audio/images/gold-dust-640.webp` (sample cover art: golden light streaks) | `https://cloudcdn.pro/stocks/images/rene-bohmer-YeUVDKZWSZ4-640.webp` |
+| Audio | `audio/images/spectrum-line-640.webp` (sample cover art: bands of blue and amber light) | `https://cloudcdn.pro/stocks/images/universtock-m20uj5FM9vo-unsplash-640.webp` |
+| Audio | `audio/images/ember-coast-640.webp` (sample cover art: a mountain under a red sky) | `https://cloudcdn.pro/stocks/images/marek-piwnicki-mFoT7h7nUjg-640.webp` |
+| Audio | `audio/images/booth-{640,1200}.webp` (biography photo: a portable record player in black and white) | `https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-{640,1200}.webp` |
 | Velocity | `velocity/images/horizon-{320,640}.webp`, `velocity/images/horizon.webp` | `https://cloudcdn.pro/stocks/images/alessio-soggetti-C4HO6MzEWrU-{320,640,1200}.webp` |
 
 Dashboard is an all-vector operations dashboard theme (SVG status ring, flow diagrams and KPI tiles) and ships no raster photography.

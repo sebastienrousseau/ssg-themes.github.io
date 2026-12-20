@@ -4,7 +4,7 @@
 name = "Audio"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Audio software theme: a home page with a live waveform and spectrum analyser, live visuals in a bento grid and a Signal views guide, documentation-style pages and a contact form, reduced-motion safe, AAA-gated tokens, English and French."
+description = "Music artist theme for DJs, producers, bands and labels: a dark stage home with the latest release, a track-list player, tour dates, discography, biography, press kit, booking form and newsletter, reduced-motion safe, AAA-gated tokens, English and French."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/audio/"
 
@@ -13,7 +13,7 @@ demosite = "https://themes.static-site-generator.com/audio/"
 min_version = "0.0.50"
 
 # A site-tier theme: a live site can build from these layouts unchanged,
-# setting its own brand, links and form endpoint in front matter
+# setting its own name, links and form endpoint in front matter
 # (see README.md).
 tier = "site"
 origin = "https://example.com"
@@ -23,8 +23,8 @@ allowed_origins = [
   "example.com",  # sample host for links, JSON-LD and the contact form
 ]
 
-tags = ["product","developer-tools","cli","audio","waveform","spectrum","dark-mode","json-ld"]
-features = ["dark-mode","json-ld","wcag-aaa","contact-form","live-demos","reduced-motion"]
+tags = ["music","musician","dj","band","tour-dates","press-kit","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","contact-form","newsletter","sample-player","reduced-motion"]
 
 [[authors]]
 name = "SSG Theme Suite"

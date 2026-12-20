@@ -1,82 +1,31 @@
 ---
 name: "Audio"
 short_name: "Audio"
-title: "About the audio tool and its maintainers | Audio"
-description: "Who maintains Audio, the sample tool that records, transcribes and analyses audio, how releases are announced and where to ask a question."
-keywords: "about audio, audio tool maintainers, releases"
+title: "About: the producer and DJ | Audio"
+description: "Who Audio is: a London producer and DJ between deep house and techno, how the live hybrid show works and how the records are made."
+keywords: "biography, producer, dj, live hybrid set"
 author: "SSG Theme Suite"
-date: "2026-12-08"
-news_publication_date: "2026-12-08"
+date: "2026-12-20"
+news_publication_date: "2026-12-20"
 layout: "page"
 language: "en-GB"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "About"
-headline: "About Audio"
-lead: "The team behind the sample audio tool, how releases are announced and where to ask."
+eyebrow: "Biography"
+headline: "About"
+lead: "A producer and DJ from London, making long, patient club music since 2019."
 brand_name: "Audio"
-brand_word: "audio"
-app_id: "app"
-app_name: "Audio"
-app_os: "macOS, Linux, Windows"
-app_language: "Python"
-app_license_url: "https://opensource.org/licenses/MIT"
-app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
-repo_url: "https://example.com/source/"
-download_url: "https://example.com/download/"
+artist_genre: "Electronic"
+artist_description: "Audio is a sample electronic act, a producer and DJ who plays club nights and live hybrid sets."
 author_type: "Organization"
-author_name: "Example Co"
+author_name: "Audio"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 form_origin: "https://example.com"
-nav_feature_1_path: "features/#capture"
-nav_feature_2_path: "features/#transcription"
-nav_feature_3_path: "features/#signal-analysis"
-nav_feature_4_path: "features/#dashboard"
-nav_doc_1_path: "getting-started/"
-nav_doc_2_path: "documentation/"
-nav_doc_3_path: "providers/"
-nav_doc_4_path: "changelog/"
-footer_feature_1_path: "features/#capture"
-footer_feature_2_path: "features/#transcription"
-footer_feature_3_path: "features/#signal-analysis"
-footer_feature_4_path: "features/#reports"
-footer_feature_5_path: "features/#export"
-footer_feature_6_path: "features/#dashboard"
-footer_doc_1_path: "documentation/"
-footer_doc_2_path: "signal-views/"
-app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
-repo_label: "Source code"
-nav_feature_1_title: "Capture"
-nav_feature_1_desc: "Record from any input device."
-nav_feature_2_title: "Speech to text"
-nav_feature_2_desc: "Transcripts with timestamps."
-nav_feature_3_title: "Signal analysis"
-nav_feature_3_desc: "Levels, loudness and spectrum."
-nav_feature_4_title: "Dashboard"
-nav_feature_4_desc: "A local web UI and REST API."
-nav_doc_1_title: "Getting started"
-nav_doc_1_desc: "Install and analyse a first file."
-nav_doc_2_title: "Reference"
-nav_doc_2_desc: "Commands and configuration."
-nav_doc_3_title: "Providers"
-nav_doc_3_desc: "Local and remote processing engines."
-nav_doc_4_title: "Changelog"
-nav_doc_4_desc: "What changed recently."
-footer_feature_1_label: "Capture"
-footer_feature_2_label: "Speech to text"
-footer_feature_3_label: "Signal analysis"
-footer_feature_4_label: "Reports"
-footer_feature_5_label: "Export"
-footer_feature_6_label: "Dashboard"
-footer_doc_1_label: "Reference"
-footer_doc_2_label: "Signal views"
-footer_tagline: "Sample content for the Audio theme."
-cta_label: "Install"
-cta_path: "getting-started/"
+footer_tagline: "Audio is a sample act: the releases, dates, venues and contacts on this site show what the theme can hold, and none of them are real."
 copyright_year: "2026"
-copyright_holder: "Example Co"
+copyright_holder: "Audio"
 copyright_url: "https://example.com/"
 licence_note: "Sample content under the MIT licence."
 lang_code: "EN"
@@ -84,19 +33,28 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+nav_about: "true"
 ---
-## Who makes Audio?
+<div class="block split">
+<figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="A portable record player, photographed in black and white" loading="lazy" decoding="async"></figure>
+<div class="split-main">
+<h2 id="story">The story so far</h2>
+<p>Audio began in 2019 as a way to finish tracks instead of collecting loops. The first EP, Ember Coast, was made at home on one synthesiser and a drum machine, and its slow tempo found its way into warm-up sets across the city.</p>
+<p>The album Spectrum Line followed in 2025, written to be played in order on a long night. Night Signal, the new EP, goes the other way: four tracks for the last hour, when the room is smaller and louder.</p>
+<dl class="facts"><div><dt>Based in</dt><dd>London</dd></div><div><dt>Since</dt><dd>2019</dd></div><div><dt>Sets</dt><dd>DJ and live</dd></div></dl>
+</div>
+</div>
 
-Example Co, a fictional maintainer used for this demo. A real site built
-from the Audio theme names the people who review changes and answer
-questions about recording and transcription.
+<h2 id="sound">The sound</h2>
 
-## How are releases announced?
+<p>Somewhere between deep house and techno, at 120 to 128 beats per minute. The drums stay simple so the bass and the chords can move; most tracks run past five minutes because they are built to be mixed.</p>
 
-Every release appears in the [changelog](/changelog/) with what changed
-and what to check before you upgrade, such as a new default engine or a
-renamed setting in `.env`.
+<h2 id="live">DJ sets and the live show</h2>
 
-## Where can I ask?
+<p>The DJ sets run from two to four hours and mix Audio’s own records with music by other producers. The live hybrid show is seventy minutes: stems from the records played from a laptop, with a synthesiser and a drum machine on stage so no two nights sound the same.</p>
 
-Use the [contact form](/contact/), or email hello@example.com.
+<h2 id="label">Releasing the music</h2>
+
+<p>Every record so far is self-released, on digital stores and in small vinyl runs. Promoters, journalists and radio can find photos, cover art and the rider in the <a href="/press/">press kit</a>.</p>
+
+<p class="sample-note">Audio is a sample act written for this theme. The biography shows the shape a real one can take: where the act comes from, what it sounds like and how it plays live.</p>

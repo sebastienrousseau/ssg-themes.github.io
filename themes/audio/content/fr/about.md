@@ -1,127 +1,67 @@
 ---
 name: "Audio"
 short_name: "Audio"
-title: "À propos de l'outil audio et de l'équipe | Audio"
-description: "Qui maintient Audio, l'outil d'exemple qui enregistre, transcrit et analyse l'audio, comment les versions sont annoncées et où poser une question."
-keywords: "à propos de audio, mainteneurs, versions"
+title: "À propos du producteur et DJ | Audio"
+description: "Qui est Audio : un producteur et DJ londonien entre deep house et techno, le fonctionnement du live hybride et la fabrique des disques."
+keywords: "biographie, producteur, dj, live hybride"
 author: "SSG Theme Suite"
-date: "2026-12-08"
-news_publication_date: "2026-12-08"
+date: "2026-12-20"
+news_publication_date: "2026-12-20"
 layout: "page"
 language: "fr-FR"
 translation_key: "about"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "À propos"
-headline: "À propos d’Audio"
-lead: "L'équipe derrière l'outil audio d'exemple, l'annonce des versions et l'adresse où poser vos questions."
+eyebrow: "Biographie"
+headline: "À propos"
+lead: "Un producteur et DJ londonien qui fait une musique de club longue et patiente depuis 2019."
 brand_name: "Audio"
-brand_word: "audio"
-app_id: "app"
-app_name: "Audio"
-app_os: "macOS, Linux, Windows"
-app_language: "Python"
-app_license_url: "https://opensource.org/licenses/MIT"
-app_license_url_alt: "https://www.apache.org/licenses/LICENSE-2.0"
-repo_url: "https://example.com/source/"
-download_url: "https://example.com/download/"
+artist_genre: "Musique électronique"
+artist_description: "Audio est un projet électronique d’exemple : un producteur et DJ qui joue en club et en live hybride."
 author_type: "Organization"
-author_name: "Example Co"
+author_name: "Audio"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 form_origin: "https://example.com"
-nav_feature_1_path: "features/#capture"
-nav_feature_2_path: "features/#transcription"
-nav_feature_3_path: "features/#signal-analysis"
-nav_feature_4_path: "features/#dashboard"
-nav_doc_1_path: "getting-started/"
-nav_doc_2_path: "documentation/"
-nav_doc_3_path: "providers/"
-nav_doc_4_path: "changelog/"
-footer_feature_1_path: "features/#capture"
-footer_feature_2_path: "features/#transcription"
-footer_feature_3_path: "features/#signal-analysis"
-footer_feature_4_path: "features/#reports"
-footer_feature_5_path: "features/#export"
-footer_feature_6_path: "features/#dashboard"
-footer_doc_1_path: "documentation/"
-footer_doc_2_path: "signal-views/"
-app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
-repo_label: "Code source"
-nav_feature_1_title: "Capture"
-nav_feature_1_desc: "Enregistrez depuis n'importe quelle entrée."
-nav_feature_2_title: "Transcription"
-nav_feature_2_desc: "Des transcriptions horodatées."
-nav_feature_3_title: "Analyse du signal"
-nav_feature_3_desc: "Niveaux, sonie et spectre."
-nav_feature_4_title: "Tableau de bord"
-nav_feature_4_desc: "Une interface web locale et une API REST."
-nav_doc_1_title: "Premiers pas"
-nav_doc_1_desc: "Installer et analyser un premier fichier."
-nav_doc_2_title: "Référence"
-nav_doc_2_desc: "Commandes et configuration."
-nav_doc_3_title: "Moteurs"
-nav_doc_3_desc: "Moteurs de traitement locaux et distants."
-nav_doc_4_title: "Journal des modifications"
-nav_doc_4_desc: "Les changements récents."
-footer_feature_1_label: "Capture"
-footer_feature_2_label: "Transcription"
-footer_feature_3_label: "Analyse du signal"
-footer_feature_4_label: "Rapports"
-footer_feature_5_label: "Export"
-footer_feature_6_label: "Tableau de bord"
-footer_doc_1_label: "Référence"
-footer_doc_2_label: "Vues du signal"
-footer_tagline: "Contenu d'exemple du thème Audio."
+footer_tagline: "Audio est un artiste d’exemple : les sorties, les dates, les salles et les contacts de ce site montrent ce que le thème peut accueillir, et aucun n’est réel."
+copyright_year: "2026"
+copyright_holder: "Audio"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d’exemple sous licence MIT."
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil d’Audio"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
-label_features: "Fonctionnalités"
-label_features_menu: "Menu Fonctionnalités"
-label_docs: "Documentation"
-label_docs_menu: "Menu Documentation"
-label_security: "Sécurité"
-label_faqs: "FAQ"
-label_providers: "Fournisseurs"
-label_project: "Projet"
-label_site: "Site"
-label_getting_started: "Premiers pas"
+label_music: "Musique"
+label_tour: "Concerts"
 label_about: "À propos"
-label_changelog: "Journal des modifications"
-label_contributing: "Contribuer"
-label_contact: "Contact"
+label_press: "Presse"
+cta_label: "Réserver"
+label_listen: "Écouter"
+label_artist: "Artiste"
+label_site: "Site"
+label_contact: "Contact et réservations"
+label_faqs: "FAQ"
 label_accessibility: "Accessibilité"
 label_privacy: "Confidentialité"
-label_terms: "Conditions d'utilisation"
-label_colophon: "Colophon"
+label_terms: "Conditions"
 label_sitemap: "Plan du site"
-label_built_with: "Réalisé avec"
-label_and: "et"
+label_home_page: "Retour à l’accueil"
+label_form_title: "Envoyer une demande"
 label_form_name: "Votre nom"
 label_form_email: "Adresse e-mail"
 label_form_email_hint: "Utilisée uniquement pour vous répondre."
+label_form_topic: "Objet"
+label_topic_booking: "Réserver un concert ou un DJ set"
+label_topic_press: "Presse et interviews"
+label_topic_other: "Autre demande"
+label_form_event: "Date et ville (facultatif)"
 label_form_message: "Votre message"
-label_form_send: "Envoyer le message"
-label_home_page: "Retour à l'accueil"
-label_start: "Démarrer"
-label_see_features: "Voir les fonctionnalités"
-label_what_it_does: "Ce qu'il fait"
-label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalités."
-label_install: "Installation"
-label_read_guide: "Lire le guide de démarrage"
-label_in_numbers: "En chiffres"
-cta_label: "Installer"
-cta_path: "getting-started/"
-copyright_year: "2026"
-copyright_holder: "Example Co"
-copyright_url: "https://example.com/"
-licence_note: "Contenu d'exemple sous licence MIT."
+label_form_send: "Envoyer la demande"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 lang_code: "FR"
@@ -129,22 +69,28 @@ lang_change: "Changer de langue"
 label_langs: "Langue"
 en_current: ''
 fr_current: ' aria-current="true"'
+nav_about: "true"
 ---
-## Qui fait Audio ?
+<div class="block split">
+<figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Un tourne-disque portable, photographié en noir et blanc" loading="lazy" decoding="async"></figure>
+<div class="split-main">
+<h2 id="story">L’histoire jusqu’ici</h2>
+<p>Audio est né en 2019 pour finir des morceaux plutôt que d’accumuler des boucles. Le premier EP, Ember Coast, a été fait à la maison avec un synthétiseur et une boîte à rythmes, et son tempo lent s’est fait une place dans les sets d’ouverture de la ville.</p>
+<p>L’album Spectrum Line a suivi en 2025, écrit pour être joué dans l’ordre sur une longue nuit. Night Signal, le nouvel EP, prend l’autre direction : quatre titres pour la dernière heure, quand la salle est plus petite et plus bruyante.</p>
+<dl class="facts"><div><dt>Basé à</dt><dd>Londres</dd></div><div><dt>Depuis</dt><dd>2019</dd></div><div><dt>Sets</dt><dd>DJ et live</dd></div></dl>
+</div>
+</div>
 
-Example Co, un mainteneur fictif utilisé pour cette démonstration. Un vrai
-site construit avec le thème Audio nomme les personnes qui relisent
-les changements et répondent aux questions sur l'enregistrement et la
-transcription.
+<h2 id="sound">Le son</h2>
 
-## Comment les versions sont-elles annoncées ?
+<p>Quelque part entre deep house et techno, entre 120 et 128 battements par minute. Les rythmiques restent simples pour laisser bouger la basse et les accords ; la plupart des titres dépassent cinq minutes, car ils sont faits pour être mixés.</p>
 
-Chaque version figure dans le
-[journal des modifications](/fr/changelog/), avec ce qui a changé et ce
-qu'il faut vérifier avant de mettre à jour, comme un nouveau moteur par
-défaut ou un réglage renommé dans `.env`.
+<h2 id="live">DJ sets et live</h2>
 
-## Où poser une question ?
+<p>Les DJ sets durent de deux à quatre heures et mêlent les disques d’Audio à ceux d’autres producteurs. Le live hybride dure soixante-dix minutes : les pistes des disques jouées depuis un ordinateur, avec un synthétiseur et une boîte à rythmes sur scène, pour que deux soirs ne sonnent jamais pareil.</p>
 
-Passez par le [formulaire de contact](/fr/contact/) ou écrivez à
-hello@example.com.
+<h2 id="label">Sortir la musique</h2>
+
+<p>Tous les disques sont autoproduits à ce jour, sur les plateformes numériques et en petits tirages vinyle. Organisateurs, journalistes et radios trouveront photos, pochettes et fiche technique dans le <a href="/fr/press/">kit presse</a>.</p>
+
+<p class="sample-note">Audio est un artiste d’exemple écrit pour ce thème. Cette biographie montre la forme qu’une vraie peut prendre : d’où vient le projet, ce qu’il joue et comment il se produit sur scène.</p>

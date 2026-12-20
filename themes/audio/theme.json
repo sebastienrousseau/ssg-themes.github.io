@@ -6,7 +6,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Audio and signal tool theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, AAA-gated tokens, English and French.",
+  "description": "Music artist theme: a dark stage home with the latest release and a sample player, tour dates, biography, press kit, booking and newsletter, AAA-gated tokens, English and French.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -15,6 +15,6 @@
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "use_case": "Audio analysis product site",
-  "catalogue_description": "Theme for an audio analysis tool: a product home page and guides from recording to transcript and signal report, in English and French."
+  "use_case": "Musician, DJ, band or label site",
+  "catalogue_description": "Theme for a DJ, producer, band or label: latest release with a track-list player, tour dates, press kit and booking, in English and French."
 }

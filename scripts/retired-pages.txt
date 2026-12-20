@@ -10,10 +10,11 @@
 # Read by build.sh and by scripts/validate.py, which checks every stub
 # resolves and that a retired slug serves nothing else.
 #
-# Waveform, retired on 2026-12-20: its demos moved to Audio.
-waveform/examples audio/signal-views
-waveform/getting-started audio/getting-started
-waveform/api audio/documentation
+# Waveform, retired on 2026-12-20: its demos moved to Audio, which later
+# became a music artist theme, so they now land on its music page.
+waveform/examples audio/music
+waveform/getting-started audio/music
+waveform/api audio/music
 #
 # Cryptography, Agency, Gym, Fintech, Manual, API and Library, retired
 # later on 2026-12-20, and the old slugs renamed to them.

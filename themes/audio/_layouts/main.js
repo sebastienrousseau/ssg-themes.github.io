@@ -1,10 +1,8 @@
 /*!
- * Prism behaviour: a navigation disclosure, a mega-menu of disclosure
- * panels, and a theme toggle.
- *
- * Every control is present and usable in the markup before this file
- * runs; this only upgrades them. The top-level menu items are links, so
- * the site navigates without any of it.
+ * Audio theme runtime: the menu, the colour-scheme control and the sample
+ * player. Same origin, no dependencies, and every part is an enhancement:
+ * without script the links show as a row, the scheme follows the system
+ * and the track lists stay plain lists.
  */
 (function () {
   'use strict';
@@ -17,271 +15,253 @@
     }
   }
 
-  ready(function () {
-    var root = document.documentElement;
-    var wide = window.matchMedia('(min-width: 64em)');
-    var hoverable = window.matchMedia('(hover: hover)');
+  /* The generator's search button lands at the end of <body> on older
+     versions; move it into the slot in the bar. */
+  function placeSearch() {
+    var slot = document.querySelector('[data-ssg-search]');
+    var button = document.getElementById('ssg-search-btn');
+    if (slot && button) slot.replaceWith(button);
+  }
 
-    /* ssg 0.0.62 replaces the slot in-place. The published 0.0.56 search
-       plugin appends its trigger at the end of <body> instead. Normalise the
-       older output before interaction so the same header geometry is used by
-       both generator versions. */
-    var searchSlot = document.querySelector('[data-ssg-search]');
-    var searchButton = document.getElementById('ssg-search-btn');
-    if (searchSlot && searchButton) {
-      searchSlot.replaceWith(searchButton);
+  /* ---------------------------------------------------------------- menu */
+  function menu() {
+    var toggle = document.getElementById('navToggle');
+    var nav = document.getElementById('site-nav');
+    if (!toggle || !nav) return;
+    var wide = window.matchMedia('(min-width: 60em)');
+
+    function set(open) {
+      toggle.setAttribute('aria-expanded', String(open));
+      nav.setAttribute('data-open', String(open));
     }
+    set(false);
 
-    /* ---------------- navigation disclosure ---------------- */
-    var navToggle = document.getElementById('navToggle');
-    var navMenu = document.getElementById('navMenu');
-
-    var setNav = function (open) {
-      if (!navToggle || !navMenu) {
-        return;
+    toggle.addEventListener('click', function () {
+      var open = toggle.getAttribute('aria-expanded') !== 'true';
+      set(open);
+      if (open) {
+        var first = nav.querySelector('a');
+        if (first) first.focus();
       }
-      navToggle.setAttribute('aria-expanded', String(open));
-      navMenu.setAttribute('data-open', String(open));
-    };
-
-    if (navToggle && navMenu) {
-      setNav(false);
-
-      navToggle.addEventListener('click', function () {
-        setNav(navToggle.getAttribute('aria-expanded') !== 'true');
-      });
-
-      /* Escape closes the menu and returns focus to the control that
-         opened it, so keyboard users are never stranded inside it. */
-      navMenu.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && !event.defaultPrevented) {
-          setNav(false);
-          navToggle.focus();
-        }
-      });
-    }
-
-    /* ---------------- mega-menu panels ---------------- */
-    /* Each `.has-panel` item holds a link, a disclosure button and a panel.
-       The button owns the state; the panel is `hidden` until opened, so
-       its links are neither visible nor focusable while it is closed. */
-    var items = Array.prototype.slice.call(
-      document.querySelectorAll('.nav-item.has-panel')
-    );
-    var openItem = null;
-
-    var partsOf = function (item) {
-      return {
-        button: item.querySelector('.nav-disclosure'),
-        panel: item.querySelector('.nav-panel')
-      };
-    };
-
-    var closePanel = function (item, restoreFocus) {
-      var p = partsOf(item);
-      if (!p.button || !p.panel) {
-        return;
-      }
-      p.button.setAttribute('aria-expanded', 'false');
-      p.panel.hidden = true;
-      p.panel.style.left = '';
-      item.classList.remove('is-open');
-      if (openItem === item) {
-        openItem = null;
-      }
-      if (restoreFocus) {
-        p.button.focus();
-      }
-    };
-
-    var closeAll = function () {
-      items.forEach(function (item) {
-        closePanel(item, false);
-      });
-    };
-
-    var openPanel = function (item) {
-      var p = partsOf(item);
-      if (!p.button || !p.panel) {
-        return;
-      }
-      items.forEach(function (other) {
-        if (other !== item) {
-          closePanel(other, false);
-        }
-      });
-      p.button.setAttribute('aria-expanded', 'true');
-      p.panel.hidden = false;
-      item.classList.add('is-open');
-      openItem = item;
-
-      /* On the wide layout the panel is positioned under its item. An item
-         near the right edge would push it off-screen, so it is measured and
-         pulled back inside the viewport. Set through the CSSOM, which the
-         page's `style-src 'self'` policy permits; an inline attribute would
-         not be. */
-      if (wide.matches) {
-        p.panel.style.left = '';
-        var rect = p.panel.getBoundingClientRect();
-        var margin = 16;
-        var overflow = rect.right - (window.innerWidth - margin);
-        if (overflow > 0) {
-          p.panel.style.left = String(-Math.ceil(overflow)) + 'px';
-        }
-      }
-    };
-
-    items.forEach(function (item) {
-      var p = partsOf(item);
-      if (!p.button || !p.panel) {
-        return;
-      }
-      var hoverTimer = null;
-      /* A panel the pointer opened is "pinned" by a click on its button
-         rather than closed by it: the visitor's intent was to keep what
-         hover had already shown, not to dismiss it. */
-      var openedByHover = false;
-
-      closePanel(item, false);
-
-      p.button.addEventListener('click', function () {
-        if (p.button.getAttribute('aria-expanded') === 'true') {
-          if (openedByHover) {
-            openedByHover = false;
-            return;
-          }
-          closePanel(item, false);
-        } else {
-          openedByHover = false;
-          openPanel(item);
-        }
-      });
-
-      /* Escape closes only this panel and hands focus back to its button;
-         the outer drawer's own Escape handler is not triggered as well. */
-      item.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape' && p.button.getAttribute('aria-expanded') === 'true') {
-          event.preventDefault();
-          event.stopPropagation();
-          closePanel(item, true);
-        }
-      });
-
-      /* Tabbing out of the item closes its panel, so focus never lands on
-         a control that is visually behind the next item's panel. */
-      item.addEventListener('focusout', function (event) {
-        if (!item.contains(event.relatedTarget)) {
-          closePanel(item, false);
-        }
-      });
-
-      /* Pointer users get the panel on hover as well. Only where hover is
-         a real capability and only on the wide layout: on touch, "hover"
-         is the first tap, and the drawer already exposes every panel. The
-         close is delayed so crossing the gap between button and panel does
-         not dismiss it (WCAG 1.4.13 hoverable). */
-      item.addEventListener('mouseenter', function () {
-        if (!(wide.matches && hoverable.matches)) {
-          return;
-        }
-        window.clearTimeout(hoverTimer);
-        if (p.button.getAttribute('aria-expanded') !== 'true') {
-          openedByHover = true;
-          openPanel(item);
-        }
-      });
-      item.addEventListener('mouseleave', function () {
-        if (!(wide.matches && hoverable.matches)) {
-          return;
-        }
-        hoverTimer = window.setTimeout(function () {
-          openedByHover = false;
-          closePanel(item, false);
-        }, 200);
-      });
     });
 
+    /* Escape closes the sheet and hands focus back to the button. */
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+        set(false);
+        toggle.focus();
+      }
+    });
+
+    /* Tabbing past the last link, or clicking outside, closes it. */
+    nav.addEventListener('focusout', function (event) {
+      if (wide.matches) return;
+      var next = event.relatedTarget;
+      if (next && !nav.contains(next) && next !== toggle) set(false);
+    });
     document.addEventListener('click', function (event) {
-      if (openItem && !openItem.contains(event.target)) {
-        closeAll();
-      }
-      if (
-        navToggle && navMenu &&
-        navToggle.getAttribute('aria-expanded') === 'true' &&
-        !navMenu.contains(event.target) &&
-        !navToggle.contains(event.target)
-      ) {
-        setNav(false);
-      }
+      if (toggle.getAttribute('aria-expanded') !== 'true') return;
+      if (!nav.contains(event.target) && !toggle.contains(event.target)) set(false);
     });
 
-    /* Re-opening the desktop layout must not leave the drawer or a panel
-       in the state the small-screen rules depend on. */
-    var syncWidth = function () {
-      setNav(false);
-      closeAll();
-    };
     if (typeof wide.addEventListener === 'function') {
-      wide.addEventListener('change', syncWidth);
+      wide.addEventListener('change', function () { set(false); });
     }
+  }
 
-    /* ---------------- theme mode (system / light / dark) ---------------- */
-    /* Three states, not two. A two-way switch gives no way back to following
-       the operating system once it has been touched: the first click stamps
-       `data-theme` and nothing ever removes it. "system" is therefore part of
-       the cycle, represented by the *absence* of the attribute and of the
-       stored value -- exactly what theme-init.js already expects. */
+  /* --------------------------------------- colour scheme: system/light/dark */
+  function scheme() {
+    var root = document.documentElement;
     var mode = document.getElementById('mode-toggle');
-    var modeState = document.getElementById('mode-state');
-
-    if (mode && modeState) {
-      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
-      var order = ['system', 'light', 'dark'];
-      var labels = {
-        system: modeState.textContent.trim(),
-        light: mode.getAttribute('data-label-light') || 'Light',
-        dark: mode.getAttribute('data-label-dark') || 'Dark'
-      };
-
-      var current = function () {
-        var set = root.getAttribute('data-theme');
-        return set === 'light' || set === 'dark' ? set : 'system';
-      };
-
-      var apply = function (next) {
-        if (next === 'system') {
-          root.removeAttribute('data-theme');
-          try {
-            localStorage.removeItem('theme');
-          } catch (e) {
-            /* Storage unavailable: the choice applies for this page only. */
-          }
-        } else {
-          root.setAttribute('data-theme', next);
-          try {
-            localStorage.setItem('theme', next);
-          } catch (e) {
-            /* Storage unavailable: the choice applies for this page only. */
-          }
-        }
-        modeState.textContent = labels[next];
-      };
-
-      modeState.textContent = labels[current()];
-
-      mode.addEventListener('click', function () {
-        apply(order[(order.indexOf(current()) + 1) % order.length]);
-      });
-
-      /* While the visitor is following the OS, reflect its changes. */
-      if (typeof prefersDark.addEventListener === 'function') {
-        prefersDark.addEventListener('change', function () {
-          if (!root.hasAttribute('data-theme')) {
-            modeState.textContent = labels.system;
-          }
-        });
-      }
+    var state = document.getElementById('mode-state');
+    if (!mode || !state) return;
+    var order = ['system', 'light', 'dark'];
+    var labels = {
+      system: state.getAttribute('data-label-system') || state.textContent.trim(),
+      light: mode.getAttribute('data-label-light') || 'Light',
+      dark: mode.getAttribute('data-label-dark') || 'Dark'
+    };
+    function current() {
+      var set = root.getAttribute('data-theme');
+      return set === 'light' || set === 'dark' ? set : 'system';
     }
+    function apply(next) {
+      try {
+        if (next === 'system') localStorage.removeItem('theme');
+        else localStorage.setItem('theme', next);
+      } catch (e) { /* storage blocked: this page only */ }
+      if (next === 'system') root.removeAttribute('data-theme');
+      else root.setAttribute('data-theme', next);
+      state.textContent = labels[next];
+    }
+    state.textContent = labels[current()];
+    mode.addEventListener('click', function () {
+      apply(order[(order.indexOf(current()) + 1) % order.length]);
+    });
+  }
+
+  /* --------------------------------------------------------- sample player */
+  /* Each [data-player] holds an ordered list of .track items with a
+     data-length in seconds. Script adds a preview button per track and a
+     deck with the title, a waveform and the time. The previews are silent:
+     the theme ships no audio, and the deck says so. A real site wires its
+     own <audio> source into the same buttons. */
+  var SVG = 'http://www.w3.org/2000/svg';
+
+  function waveform(bars) {
+    var svg = document.createElementNS(SVG, 'svg');
+    svg.setAttribute('class', 'wave');
+    svg.setAttribute('viewBox', '0 0 ' + bars * 4 + ' 40');
+    svg.setAttribute('preserveAspectRatio', 'none');
+    svg.setAttribute('aria-hidden', 'true');
+    svg.setAttribute('focusable', 'false');
+    var base = document.createElementNS(SVG, 'g');
+    var played = document.createElementNS(SVG, 'g');
+    played.setAttribute('class', 'wave-played');
+    var clip = document.createElementNS(SVG, 'clipPath');
+    var id = 'wave-clip-' + Math.random().toString(36).slice(2, 8);
+    clip.setAttribute('id', id);
+    var clipRect = document.createElementNS(SVG, 'rect');
+    clipRect.setAttribute('x', '0');
+    clipRect.setAttribute('y', '0');
+    clipRect.setAttribute('height', '40');
+    clipRect.setAttribute('width', '0');
+    clip.appendChild(clipRect);
+    played.setAttribute('clip-path', 'url(#' + id + ')');
+    for (var i = 0; i < bars; i++) {
+      /* A fixed, musical-looking envelope: no randomness, so every visit
+         draws the same shape. */
+      var h = 6 + Math.round(30 * Math.abs(Math.sin(i * 0.37) * Math.cos(i * 0.11 + 0.6)));
+      [base, played].forEach(function (group) {
+        var r = document.createElementNS(SVG, 'rect');
+        r.setAttribute('x', String(i * 4));
+        r.setAttribute('y', String((40 - h) / 2));
+        r.setAttribute('width', '2.4');
+        r.setAttribute('height', String(h));
+        r.setAttribute('rx', '1.2');
+        r.setAttribute('fill', 'currentColor');
+        group.appendChild(r);
+      });
+    }
+    svg.appendChild(clip);
+    svg.appendChild(base);
+    svg.appendChild(played);
+    return { svg: svg, clip: clipRect, width: bars * 4 };
+  }
+
+  function clock(s) {
+    s = Math.max(0, Math.round(s));
+    return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0');
+  }
+
+  function player(box) {
+    var tracks = Array.prototype.slice.call(box.querySelectorAll('.track[data-length]'));
+    if (!tracks.length) return;
+    var text = {
+      play: box.getAttribute('data-label-play') || 'Play',
+      pause: box.getAttribute('data-label-pause') || 'Pause',
+      preview: box.getAttribute('data-label-preview') || 'Preview',
+      idle: box.getAttribute('data-label-idle') || 'Choose a track',
+      silent: box.getAttribute('data-label-silent') || 'Silent sample preview'
+    };
+    box.classList.add('has-player');
+
+    var deck = document.createElement('div');
+    deck.className = 'deck';
+    var row = document.createElement('div');
+    row.className = 'deck-row';
+    var now = document.createElement('p');
+    now.className = 'deck-now';
+    now.setAttribute('aria-live', 'polite');
+    now.textContent = text.idle;
+    var time = document.createElement('p');
+    time.className = 'deck-time';
+    time.textContent = '0:00';
+    row.appendChild(now);
+    row.appendChild(time);
+    var wave = waveform(96);
+    deck.appendChild(row);
+    deck.appendChild(wave.svg);
+    box.appendChild(deck);
+
+    var active = null;
+    var position = 0;
+    var timer = null;
+
+    function length(track) { return Number(track.getAttribute('data-length')) || 0; }
+    function title(track) {
+      var t = track.querySelector('.track-title');
+      return t ? t.firstChild.textContent.trim() : '';
+    }
+    function draw() {
+      if (!active) return;
+      var total = length(active);
+      wave.clip.setAttribute('width', String(total ? (position / total) * wave.width : 0));
+      time.textContent = clock(position) + ' / ' + clock(total);
+    }
+    function stop() {
+      window.clearInterval(timer);
+      timer = null;
+      if (!active) return;
+      var b = active.querySelector('.track-play');
+      b.setAttribute('aria-pressed', 'false');
+      b.firstChild.textContent = text.play;
+      active.classList.remove('is-playing');
+    }
+    function start(track) {
+      if (active !== track) {
+        stop();
+        active = track;
+        position = 0;
+      }
+      var b = track.querySelector('.track-play');
+      b.setAttribute('aria-pressed', 'true');
+      b.firstChild.textContent = text.pause;
+      track.classList.add('is-playing');
+      now.textContent = title(track) + ' · ' + text.silent;
+      draw();
+      timer = window.setInterval(function () {
+        position += 1;
+        if (position >= length(track)) {
+          position = length(track);
+          draw();
+          stop();
+          var next = tracks[tracks.indexOf(track) + 1];
+          if (next) start(next);
+          return;
+        }
+        draw();
+      }, 1000);
+    }
+
+    tracks.forEach(function (track) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'track-play';
+      b.setAttribute('aria-pressed', 'false');
+      b.appendChild(document.createTextNode(text.play));
+      var name = document.createElement('span');
+      name.className = 'visually-hidden';
+      name.textContent = ' ' + text.preview + ': ' + title(track);
+      b.appendChild(name);
+      var eq = document.createElement('span');
+      eq.className = 'eq';
+      eq.setAttribute('aria-hidden', 'true');
+      eq.innerHTML = '<i></i><i></i><i></i>';
+      track.insertBefore(eq, track.querySelector('.track-len'));
+      track.appendChild(b);
+      b.addEventListener('click', function () {
+        if (active === track && timer) stop();
+        else start(track);
+      });
+    });
+  }
+
+  ready(function () {
+    placeSearch();
+    menu();
+    scheme();
+    Array.prototype.forEach.call(document.querySelectorAll('[data-player]'), player);
   });
 })();
 
