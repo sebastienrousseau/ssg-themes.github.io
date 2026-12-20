@@ -1,44 +1,95 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="section" aria-labelledby="hero-heading">
+<section class="hero" aria-labelledby="hero-heading">
   <div class="container hero-grid">
-    <div class="prose stack">
+    <div class="hero-copy">
       <p class="eyebrow">{{eyebrow}}</p>
       <h1 id="hero-heading">{{headline}}</h1>
       <p class="lead">{{lead}}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="{{locale_path}}{{slug_articles}}">{{hero_cta_primary}}<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
+        <a class="btn btn-secondary" href="{{locale_path}}{{slug_papers}}">{{hero_cta_secondary}}</a>
+      </div>
+      <p class="hero-note">{{hero_note}}</p>
     </div>
-    <figure class="hero-image">
-      <img src="{{site_path}}images/research-640.webp" srcset="{{site_path}}images/research-320.webp 320w, {{site_path}}images/research-480.webp 480w, {{site_path}}images/research-640.webp 640w, {{site_path}}images/research-768.webp 768w, {{site_path}}images/research-960.webp 960w, {{site_path}}images/research.webp 1200w" sizes="(max-width: 48rem) 100vw, 58vw" width="1200" height="742" alt="{{research_alt}}" fetchpriority="high">
+
+    <!-- The hero visual is the theme's own citation card, not a photograph:
+         a claim, its source line and the checks a citable page passes. -->
+    <figure class="evidence" aria-labelledby="evidence-caption">
+      <div class="evidence-card">
+        <div class="evidence-head">
+          <span class="badge-amber">{{ev_badge}}</span>
+          <span>{{ev_kind}}</span>
+        </div>
+        <p class="evidence-title">{{ev_title}}</p>
+        <p class="evidence-meta">{{ev_meta}}</p>
+        <blockquote class="evidence-quote"><p>{{ev_quote}}</p></blockquote>
+        <ul class="evidence-checks">
+          <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4.5L16 4.5C17.93 4.5 19.5 6.07 19.5 8L19.5 16C19.5 17.93 17.93 19.5 16 19.5L8 19.5C6.07 19.5 4.5 17.93 4.5 16L4.5 8C4.5 6.07 6.07 4.5 8 4.5Z"/><path d="M8.5 12.2L11 14.7L15.5 9.6"/></svg>{{ev_check_1}}</li>
+          <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4.5L16 4.5C17.93 4.5 19.5 6.07 19.5 8L19.5 16C19.5 17.93 17.93 19.5 16 19.5L8 19.5C6.07 19.5 4.5 17.93 4.5 16L4.5 8C4.5 6.07 6.07 4.5 8 4.5Z"/><path d="M8.5 12.2L11 14.7L15.5 9.6"/></svg>{{ev_check_2}}</li>
+          <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4.5L16 4.5C17.93 4.5 19.5 6.07 19.5 8L19.5 16C19.5 17.93 17.93 19.5 16 19.5L8 19.5C6.07 19.5 4.5 17.93 4.5 16L4.5 8C4.5 6.07 6.07 4.5 8 4.5Z"/><path d="M8.5 12.2L11 14.7L15.5 9.6"/></svg>{{ev_check_3}}</li>
+          <li><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4.5L16 4.5C17.93 4.5 19.5 6.07 19.5 8L19.5 16C19.5 17.93 17.93 19.5 16 19.5L8 19.5C6.07 19.5 4.5 17.93 4.5 16L4.5 8C4.5 6.07 6.07 4.5 8 4.5Z"/><path d="M8.5 12.2L11 14.7L15.5 9.6"/></svg>{{ev_check_4}}</li>
+        </ul>
+      </div>
+      <figcaption id="evidence-caption">{{ev_caption}}</figcaption>
     </figure>
   </div>
 </section>
 
-<section class="section section-soft" aria-labelledby="latest-heading">
-  <div class="container stack">
-    <h2 id="latest-heading">{{label_recent}}</h2>
-    <div class="grid grid-wide">
-      <article class="card">
-        <p class="eyebrow">{{card_one_eyebrow}}</p>
+<section class="section" aria-labelledby="latest-heading">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">{{recent_eyebrow}}</p>
+        <h2 id="latest-heading">{{label_recent}}</h2>
+      </div>
+      <a class="text-link" href="{{locale_path}}{{slug_articles}}">{{label_all_articles}}<svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
+    </div>
+    <ol class="ref-list">
+      <li class="ref">
+        <span class="ref-num" aria-hidden="true">01</span>
+        <p class="ref-kind">{{card_one_eyebrow}}</p>
         <h3><a href="{{locale_path}}{{slug_articles}}">{{card_one_title}}</a></h3>
         <p>{{card_one_blurb}}</p>
-      </article>
-      <article class="card">
-        <p class="eyebrow">{{card_two_eyebrow}}</p>
+      </li>
+      <li class="ref">
+        <span class="ref-num" aria-hidden="true">02</span>
+        <p class="ref-kind">{{card_two_eyebrow}}</p>
         <h3><a href="{{locale_path}}{{slug_papers}}">{{card_two_title}}</a></h3>
         <p>{{card_two_blurb}}</p>
-      </article>
-      <article class="card">
-        <p class="eyebrow">{{card_three_eyebrow}}</p>
+      </li>
+      <li class="ref">
+        <span class="ref-num" aria-hidden="true">03</span>
+        <p class="ref-kind">{{card_three_eyebrow}}</p>
         <h3><a href="{{locale_path}}{{slug_about}}">{{card_three_title}}</a></h3>
         <p>{{card_three_blurb}}</p>
-      </article>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-soft" aria-label="{{notes_eyebrow}}">
+  <div class="container split">
+    <div class="notes-label">
+      <p class="eyebrow">{{notes_eyebrow}}</p>
+      <p>{{notes_lead}}</p>
+    </div>
+    <div class="prose">
+      {{!content}}
     </div>
   </div>
 </section>
 
-<section class="section">
-  <div class="container prose">
-    {{!content}}
+<section class="section" aria-labelledby="close-heading">
+  <div class="container">
+    <div class="band">
+      <h2 id="close-heading">{{close_title}}</h2>
+      <p>{{close_lead}}</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="{{locale_path}}{{slug_about}}">{{close_cta_primary}}</a>
+        <a class="btn btn-secondary" href="{{locale_path}}{{slug_contact}}">{{close_cta_secondary}}</a>
+      </div>
+    </div>
   </div>
 </section>
 {{/block}}

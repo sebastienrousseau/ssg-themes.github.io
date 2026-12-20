@@ -1,6 +1,6 @@
 # Research
 
-Editorial and knowledge-hub theme for long-form writing. A serif reading column at a 72-character measure, citation-friendly structure, and no third-party requests.
+Editorial and knowledge-hub theme for long-form writing. A reading column of about 70 characters in the system typeface, a blue-hour palette (navy, blue, pale sky and an amber accent), citation-friendly structure, and no third-party requests.
 
 ![Research screenshot](images/screenshot.png)
 

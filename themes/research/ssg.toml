@@ -15,7 +15,7 @@
 
 site_name = "Research"
 site_title = "Research: a theme for research and essay publications"
-site_description = "A long-form publishing theme for Static Site Generator: a serif reading column, citation-friendly structure, and a colour system gated at AAA for text."
+site_description = "A long-form publishing theme for Static Site Generator: a blue-hour reading column in the system typeface, citation-friendly structure, and a colour system gated at AAA for text."
 base_url = "https://example.com"
 language = "en-GB"
 
