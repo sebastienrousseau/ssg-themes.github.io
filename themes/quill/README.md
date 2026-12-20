@@ -1,8 +1,8 @@
 # Quill
 
-An typographic blog theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator).
+A typographic blog theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator).
 
-A large tight-tracked wordmark, full-bleed hero images, two-column post headers, and a deliberately monochrome palette where hierarchy is carried by size and space rather than hue.
+A large tight-tracked wordmark, full-bleed hero images, two-column post headers, and a monochrome palette with one rust accent for links, so hierarchy is carried by size and space rather than hue.
 
 ![Quill screenshot](images/screenshot.png)
 
@@ -16,13 +16,13 @@ A large tight-tracked wordmark, full-bleed hero images, two-column post headers,
 | Content | A post index, three posts, an archive and an about page |
 | Locales | English and French, with a `translation_key` on every page |
 | Colour schemes | System, light and dark, chosen by the reader |
-| JavaScript | Progressive enhancement only — nothing here is needed to read the blog |
+| JavaScript | Progressive enhancement only: nothing here is needed to read the blog |
 
 ## Accessibility
 
 Every colour pair is verified at **WCAG AAA** before the site builds: 7:1 for
 text in both schemes. Borders and focus rings are held to **4.5:1**, which is
-stricter than the 3:1 that 1.4.11 asks — that criterion has no AAA level, so
+stricter than the 3:1 that 1.4.11 asks. That criterion has no AAA level, so
 the AA *text* threshold is the strictest defensible bar.
 
 The built pages are then measured in a real browser, because a token can pass
@@ -44,7 +44,7 @@ ssg build -f themes/quill/ssg.toml
 ```
 
 Then copy `_layouts/styles.css`, `_layouts/main.js` and
-`_layouts/theme-init.js` alongside the output — `ssg` renders templates but
+`_layouts/theme-init.js` alongside the output: `ssg` renders templates but
 does not copy the assets that sit beside them.
 
 ## Security

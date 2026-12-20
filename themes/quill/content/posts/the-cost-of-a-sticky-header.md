@@ -42,19 +42,19 @@ nf_eyebrow: "404"
 nf_h: "That page is not here"
 nf_lead: "The link may be old, or the post may have been renamed. The archive lists everything that exists."
 nf_cta: "Back to the blog"
-footer_note: "A blog theme for Static Site Generator, published under MIT."
+footer_note: "A typographic blog theme for Static Site Generator, published under MIT. Ada Whitfield is a fictional sample author."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
+screenshot_alt: "The Quill home page: a large wordmark, a full-bleed photograph and a two-column header for the featured essay."
 translation_key: "post-2"
-title: "The real cost of a sticky header — Quill"
-description: "It looks like a small convenience until you measure it on a phone."
-keywords: "blog, design"
+title: "The real cost of a sticky header | Quill"
+description: "A sticky header looks like a small convenience until you measure it on a phone, where it can fill a quarter of the screen and hide focus."
+keywords: "sticky header, scroll-padding, mobile layout"
 post_title: "The real cost of a sticky header"
 post_cat: "Design"
 post_author: "Ada Whitfield"
 post_date: "12 August 2026"
 post_iso: "2026-08-12"
-post_read: "5 min read"
+post_read: "2 min read"
 prev_href: "/quill/posts/measuring-instead-of-claiming/"
 prev_label: "Measuring instead of claiming"
 next_href: "/quill/posts/writing-for-two-languages/"
@@ -86,7 +86,7 @@ up.
 
 Sticky headers also break two accessibility criteria in a way that is not a
 matter of preference. An anchor link scrolls its target to the top of the
-viewport — which is underneath the header. So does moving focus.
+viewport, which is underneath the header. So does moving focus.
 
 The fix is to tell the browser where the top really is:
 

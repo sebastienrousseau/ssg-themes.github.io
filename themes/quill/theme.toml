@@ -1,7 +1,7 @@
 name = "Quill"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "A typographic blog theme for SSG: a large tight-tracked wordmark, full-bleed hero images, two-column post headers and a deliberately monochrome palette. Every colour pair is verified at WCAG AAA in CI."
+description = "A typographic blog theme for SSG: a large tight-tracked wordmark, full-bleed hero images, two-column post headers and a monochrome palette with one rust accent for links. Every colour pair is verified at WCAG AAA in CI."
 homepage = "https://themes.static-site-generator.com/quill/"
 demosite = "https://themes.static-site-generator.com/quill/"
 tags = ["blog", "typography", "minimal", "accessible", "multilingual"]
