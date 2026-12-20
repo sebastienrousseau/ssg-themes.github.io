@@ -1,4 +1,16 @@
 {{#extends "base"}}
+{{#block "styles"}}      /* Rail icons are beonux line glyphs: stroked, never filled. */
+      .action-rail svg.bx,.share-rail svg.bx{fill:none;stroke:currentColor;width:18px;height:18px}
+      .action-rail span{white-space:nowrap}
+      /* 44px targets (WCAG 2.5.5) for the article furniture's links. */
+      .crumbs a{min-width:44px;justify-content:center}
+      .related-media img,.author-card img,.ap-hero .article-author img{object-fit:cover}
+      .ap-hero .article-tag,.ap-hero .article-author,.byline-strap a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+      /* Page styles sit in the legacy layer; the design system pads these
+         rows unlayered, so only !important brings 44px links back to 44px rows. */
+      .article-toc ol>li{padding-block:0!important;margin-block:0!important}
+      .article-toc li>a,.cluster-links-list a,.article-sources-list a,.report-article .ref-list a{display:inline-flex;align-items:center;min-height:44px}
+{{/block}}
 {{#block "main"}}
 {{> partials/crumbs}}        <section class="ap-hero">
       {{#if eyebrow}}<p class="eyebrow">{{eyebrow}}</p>{{/if}}<h1>{{title}}</h1>

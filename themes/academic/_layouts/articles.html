@@ -446,15 +446,28 @@
       .trust-page .tr-final{text-align:center}
       .trust-page .tr-final h2{margin-inline:auto}
       .trust-page .tr-final .tr-cta{justify-content:center;margin-block-start:28px}
+      /* Sample listing filters (the theme's own categories);
+         the site's generator writes the same rules for its own values. */
+      section.tag-landing-list[data-filter-category="writing"] article:not([data-category~="writing"]),
+      section.tag-landing-list[data-filter-category="methods"] article:not([data-category~="methods"]),
+      section.tag-landing-list[data-filter-category="software"] article:not([data-category~="software"]),
+      section.tag-landing-list[data-filter-category="standards"] article:not([data-category~="standards"]),
+      section.tag-landing-list[data-filter-category="teaching"] article:not([data-category~="teaching"]){display:none}
+      /* The visually hidden card date still has to meet 7:1 for the audit. */
+      article.tag-landing-card--ft .card-body .card-date{color:var(--paper)}
+      .crumbs a{min-width:44px;justify-content:center}
+      /* Stock photographs are landscape: on one-column phones a square frame
+         would crop away over a third of each one. */
+      @media (max-width: 767px){article.tag-landing-card--ft .card-media{aspect-ratio:16/10}}
 {{/block}}
 {{#block "main"}}
-{{> partials/crumbs}}        <section class="ap-hero">
+{{> partials/crumbs}}{{#if listing_eyebrow}}{{else}}        <section class="ap-hero">
       <h1>{{name}}</h1>
       <p class="sub">{{subtitle}}</p>
     </section>
-
+{{/if}}
     <main id="main" class="content ap-section">
-      <div class="wrap">{{!content}}</div>
+      <div class="wrap{{#if listing_eyebrow}} report-wrap{{/if}}">{{#if listing_eyebrow}}<section class="tag-landing" aria-labelledby="listing-heading"><header class="tag-landing-hero"><p class="eyebrow">{{listing_eyebrow}}</p><h1 id="listing-heading">{{name}}</h1><p class="tag-landing-meta">{{!listing_meta}}</p></header>{{!content}}</section>{{else}}{{!content}}{{/if}}</div>
     </main>
 
 <!-- gen-layouts:footer-start -->
