@@ -43,7 +43,7 @@
     <link rel="alternate" type="application/atom+xml" title="{{brand_name}} Atom" href="/atom.xml" />
     <link rel="alternate" type="application/feed+json" title="{{brand_name}} JSON Feed" href="/feed.json" />
     <link rel="manifest" href="/manifest.json" />
-    {{#if icon_url}}<link rel="icon" type="image/svg+xml" href="{{icon_url}}" sizes="any" />{{/if}}
+    {{#if icon_url}}<link rel="icon" type="image/svg+xml" href="{{icon_url}}" sizes="any" />{{else}}<link rel="icon" type="image/svg+xml" href="/assets/marks/data-favicon.svg" />{{/if}}
     {{#if touch_icon_url}}<link rel="apple-touch-icon" href="{{touch_icon_url}}" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
