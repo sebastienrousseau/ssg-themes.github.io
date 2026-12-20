@@ -109,6 +109,6 @@ sans demi-gras.
 
 <p class="lead" lang="he" dir="rtl">עמוד זה מציג את הגופן מימין לשמאל. כל משקל וסגנון מופיע בשורה משלו, כך שאפשר להשוות ביניהם במבט אחד.</p>
 
-Ne liez la feuille de style hébraïque que sur les pages qui composent du
-texte en hébreu, et balisez ce texte avec `lang="he"` et `dir="rtl"`
-pour que le navigateur en assure la mise en forme et l’ordre corrects.
+Ne liez la feuille de style hébraïque que sur les pages en hébreu.
+Balisez ce texte avec `lang="he"` et `dir="rtl"` : le navigateur saura
+alors former les lettres et les ranger dans le bon ordre.

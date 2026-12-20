@@ -108,6 +108,6 @@ weights, each upright and italic, and no Semibold.
 
 <p class="lead" lang="he" dir="rtl">עמוד זה מציג את הגופן מימין לשמאל. כל משקל וסגנון מופיע בשורה משלו, כך שאפשר להשוות ביניהם במבט אחד.</p>
 
-Link the Hebrew stylesheet only on the pages that set Hebrew text, and
-mark that text with `lang="he"` and `dir="rtl"` so browsers shape and
-order it correctly.
+Link the Hebrew stylesheet only on pages that set Hebrew text. Mark that
+text with `lang="he"` and `dir="rtl"`, so browsers shape and order it
+correctly.

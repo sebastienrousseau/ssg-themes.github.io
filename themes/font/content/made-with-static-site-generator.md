@@ -21,7 +21,7 @@ description: "How the Font specimen site is built: Static Site Generator renders
 keywords: "type specimen site, static site generator, Skeletonic"
 eyebrow: "Colophon"
 headline: "Set in the typeface, built with Static Site Generator"
-lead: "A specimen site should show the letters, not the machinery. Here is the machinery, briefly."
+lead: "Static Site Generator builds these specimen pages ahead of time, on a Skeletonic base. A specimen site should show the letters, so here is the machinery in brief."
 brand_lead: "Your"
 brand_tail: "Typeface"
 org_name: "Your Foundry"
@@ -90,30 +90,29 @@ label_w700i: "Bold Italic 700"
 label_w900: "Extra Bold 900"
 label_w900i: "Extra Bold Italic 900"
 ---
+## Specimens built ahead of time
 
-## Specimens rendered in advance
-
-The Latin specimen, the Hebrew page read right to left and the licence
-notes are Markdown files with front matter.
+The Latin specimen, the right-to-left Hebrew page and the licence notes
+are Markdown files with front matter.
 [Static Site Generator](https://static-site-generator.com/) sets them
-into static HTML with the Font theme's layouts, keeping each page's
-language and text direction in its markup, and writes the sitemap and
-llms.txt listed in the footer.
+into static HTML with the Font theme's layouts.
 
-You can read how the generator works, or report a problem with it, in
-the [Static Site Generator source on
+It keeps each page's language and text direction in the markup. It also
+writes the sitemap and the llms.txt file listed in the footer.
+
+To learn how the generator works, or to report a problem, see the
+[Static Site Generator source on
 GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-## Spacing under the glyphs
+## Skeletonic spacing under the glyphs
 
 [Skeletonic](https://skeletonic.com/) supplies the base stylesheet:
-spacing, a type scale and colour tokens. The Font theme declares the
-web fonts and lays out the specimen and the list of styles over that base,
-so the letters stay the centre of every page.
+spacing, a type scale and colour tokens. The Font theme adds the font
+declarations, the specimen layout and the list of styles on top. The
+letters stay at the centre of every page.
 
 ## Placeholder names
 
-Font and Your Foundry are placeholders for your own type
-family and studio. The [SSG themes
-gallery](https://themes.static-site-generator.com/) shows the other
-designs made with the same generator.
+Font and Your Foundry are placeholders for your own type family and
+studio. The [SSG themes gallery](https://themes.static-site-generator.com/)
+shows the other designs made with the same generator.

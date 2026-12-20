@@ -21,7 +21,7 @@ description: "Comment le site de spécimens Font est construit : Static Site Ge
 keywords: "site de spécimens typographiques, static site generator, skeletonic, colophon"
 eyebrow: "Colophon"
 headline: "Composé dans la fonte, construit avec Static Site Generator"
-lead: "Un site de spécimens doit montrer les lettres, pas la machinerie. La voici, en quelques mots."
+lead: "Static Site Generator prépare ces pages de spécimens à l’avance, sur une base Skeletonic. Un tel site doit montrer les lettres : voici la machinerie, en bref."
 brand_lead: "Votre"
 brand_tail: "Police"
 org_name: "Votre fonderie"
@@ -90,31 +90,30 @@ label_w700i: "Gras italique 700"
 label_w900: "Extra-gras 900"
 label_w900i: "Extra-gras italique 900"
 ---
+## Des spécimens préparés à l’avance
 
-## Des spécimens générés à l’avance
+Le spécimen latin, la page hébraïque lue de droite à gauche et les notes
+de licence sont des fichiers Markdown avec un en-tête de métadonnées.
+[Static Site Generator](https://static-site-generator.com/) les compose en
+HTML statique avec les gabarits du thème Font.
 
-Le spécimen latin, la page hébraïque composée de droite à gauche et les
-notes de licence sont des fichiers Markdown avec leur en-tête de
-métadonnées. [Static Site Generator](https://static-site-generator.com/)
-les compose en HTML statique avec les gabarits du thème Font, conserve
-dans le balisage la langue et le sens d’écriture de chaque passage, et
-génère le plan du site et le fichier llms.txt cités en pied de page.
+Il garde dans le balisage la langue et le sens d’écriture de chaque page.
+Il produit aussi le plan du site et le fichier llms.txt du pied de page.
 
-Pour comprendre le fonctionnement du générateur, ou signaler un
-problème, consultez [le code source de Static Site Generator sur
+Pour comprendre le générateur ou signaler un problème, consultez [le code
+source de Static Site Generator sur
 GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-## De l’espace autour des glyphes
+## Skeletonic, l’espace autour des glyphes
 
-[Skeletonic](https://skeletonic.com/) fournit la feuille de style de
-base : espacements, échelle typographique et jetons de couleur. Le
-thème Font y ajoute la déclaration des polices web, la mise en page du
-spécimen et la liste des styles, pour que les lettres restent au centre
-de chaque page.
+[Skeletonic](https://skeletonic.com/) fournit la feuille de style de base :
+espacements, échelle de texte et jetons de couleur. Le thème Font y ajoute
+la déclaration des polices, la mise en page du spécimen et la liste des
+styles. Les lettres restent au centre de chaque page.
 
 ## Des noms fictifs
 
-Font et Votre fonderie sont des noms d’exemple, à remplacer par ceux de
+Font et Votre fonderie sont des noms d’exemple. Remplacez-les par ceux de
 votre famille de caractères et de votre fonderie. La [galerie de thèmes
-SSG](https://themes.static-site-generator.com/) présente les autres
-modèles conçus avec le même générateur.
+SSG](https://themes.static-site-generator.com/) présente les autres modèles
+faits avec le même générateur.
