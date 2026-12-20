@@ -31,7 +31,7 @@ import { PAGES } from './pages.mjs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8732';
 export const FONT_PENDING = new Set([
-  'academic', 'payments', 'club', 'opensource', 'accounting',
+  'academic', 'club', 'opensource', 'accounting',
 ]);
 
 const SYSTEM = '-apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif';

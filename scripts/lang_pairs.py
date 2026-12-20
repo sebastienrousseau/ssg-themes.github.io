@@ -24,7 +24,7 @@ LOCALES = ("en", "fr")
 # Themes another stream is translating or trimming right now. The lead
 # empties this set after merging those branches; nothing may be added.
 LANG_PENDING = frozenset({
-    "academic", "payments", "club", "opensource", "accounting",
+    "academic", "club", "opensource", "accounting",
 })
 
 # Directory names that are language codes: BCP 47 primary tags, optionally
