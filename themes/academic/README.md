@@ -47,7 +47,7 @@ Every page:
 | `brand_url` | `@id` base of the Person and WebSite nodes, breadcrumb home (with trailing slash) | `https://example.com/` |
 | `brand_domain` | The domain the footer's carbon check looks up | `example.com` |
 | `product_slug`, `product_name`, `product_short_name` | The product links in the header (`/<slug>/`, `/<slug>-docs/`, `/<slug>-reference/`, `/<slug>-recipes/`) and footer | `toolkit`, `Example Toolkit`, `Toolkit` |
-| `icon_base` | Favicon at `<icon_base>/favicon.ico`, touch icon at `<icon_base>/v1/icons/<apple_touch_icon_sizes>.png` | `https://cloudcdn.pro/static-site-generator` |
+| `icon_base` | Favicon at `<icon_base>/favicon.ico`, touch icon at `<icon_base>/v1/icons/<apple_touch_icon_sizes>.png`; empty uses the theme mark in `assets/marks/` | empty |
 | `portrait_url`, `portrait_url_large` | Hero portrait (192w and 288w candidates) and its preload | stock photo, 320 and 640 px |
 | `me_url_1` to `me_url_3` | `<link rel="me">` identities; empty skips | `https://example.com/nora` |
 | `sample_query_1` to `sample_query_4` | `asi:sampleQuery` hints for search; empty skips | two topics |
