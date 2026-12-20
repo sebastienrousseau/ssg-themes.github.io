@@ -3,7 +3,7 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Édition en japonais du profil | Nora Valcourt"
+title: "Édition en japonais du profil | Academic"
 name: "Édition en japonais"
 subtitle: "L'édition en japonais de ce profil d'exemple."
 description: "Une courte page d'accueil pour l'édition en japonais. Un site y place ses pages dans cette langue."
@@ -33,20 +33,20 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/ja/rss.xml"
 item_guid: "https://example.com/fr/ja/rss.xml"
 item_link: "https://example.com/fr/ja/rss.xml"
-item_title: "Édition en japonais du profil | Nora Valcourt"
+item_title: "Édition en japonais du profil | Academic"
 item_description: "Une courte page d'accueil pour l'édition en japonais. Un site y place ses pages dans cette langue."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Édition en japonais"
-twitter_title: "Édition en japonais du profil | Nora Valcourt"
+twitter_title: "Édition en japonais du profil | Academic"
 twitter_description: "Une courte page d'accueil pour l'édition en japonais. Un site y place ses pages dans cette langue."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/ja/"
 author_website: "https://example.com/fr/ja/"
 site_last_updated: "2026-05-11"
-brand_name: "Nora Valcourt"
+brand_name: "Academic"
 brand_first_name: "Nora"
 brand_url: "https://example.com/"
 brand_domain: "example.com"
@@ -92,11 +92,11 @@ newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les
 newsletter_placeholder: "vous@example.com"
 footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
 signatures_url: "/trust/index.html"
-schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Nora Valcourt est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Academic.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Nora Valcourt\",\n      \"description\": \"Écrits, recherches, conférences et projets de Nora Valcourt, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Nora Valcourt est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Academic.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Academic\",\n      \"description\": \"Écrits, recherches, conférences et projets de Nora Valcourt, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Academic\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
 author: "hello@example.com (Nora Valcourt)"
 cdn: "https://cloudcdn.pro"
 cname: ""
-copyright: "© 2026 Nora Valcourt. Contenu d'exemple sous licence MIT."
+copyright: "© 2026 Academic. Contenu d'exemple sous licence MIT."
 charset: "UTF-8"
 changefreq: "monthly"
 format-detection: "telephone=no"
@@ -141,6 +141,27 @@ lang_change: "Changer de langue"
 label_langs: "Langue"
 en_current: ''
 fr_current: ' aria-current="true"'
+home_url: '/fr/index.html'
+ui_primary_nav: 'Navigation principale'
+nav_menu: '<ul class="ap-menu"><li class="has-sub"><a href="/fr/bibliotheque/index.html">Analyses</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Afficher le sous-menu Analyses"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-insights" class="ap-sub"><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Publications et rapports</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/sujets/index.html">Parcourir par sujet</a></li></ul></li><li class="has-sub"><a href="/fr/suite/index.html">Logiciel libre</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Afficher le sous-menu Logiciel libre"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-open-source" class="ap-sub"><li><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></li><li><a href="/fr/boite-a-outils-docs/index.html">Documentation</a></li><li><a href="/fr/boite-a-outils-reference/index.html">Référence de l’API</a></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes d’intégration</a></li><li><a href="/fr/projets/index.html">Projets libres</a></li></ul></li><li class="has-sub"><a href="/fr/speaking/index.html">Conférences</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-speaking" aria-label="Afficher le sous-menu Conférences"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-speaking" class="ap-sub"><li><a href="/fr/speaking/index.html">Prises de parole</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></li><li class="has-sub"><a href="/fr/a-propos/index.html">À propos</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Afficher le sous-menu À propos"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-about" class="ap-sub"><li><a href="/fr/a-propos/index.html">Profil complet</a></li><li><a href="/fr/trust/index.html">Confiance et conformité</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></li></ul>'
+ui_theme_light: 'Thème clair'
+ui_theme_dark: 'Thème sombre'
+ui_theme_system: 'Système'
+ui_colour_scheme: 'Jeu de couleurs'
+ui_search: 'Rechercher'
+contact_url: '/fr/contact/index.html'
+ui_get_in_touch: 'Écrire'
+ui_toggle_nav: 'Afficher la navigation'
+ui_newsletter: 'Inscription à la lettre'
+ui_subscribe: 'S’abonner'
+ui_social_links: 'Réseaux sociaux'
+footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
+footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
+ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
+ui_signatures: 'Vérifier les signatures'
+footer_cols: '<div class="cols"><div><h2 class="ap-foot-title">Academic</h2><ul><li><a href="/fr/a-propos/index.html">À propos</a></li><li><a href="/fr/contact/index.html">Contact</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li></ul></div><div><h2 class="ap-foot-title">Écrits</h2><ul><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/sujets/index.html">Sujets</a></li><li><a href="/fr/etiquettes/index.html">Étiquettes</a></li><li><a href="/rss.xml">RSS</a></li></ul></div><div><h2 class="ap-foot-title">Travaux</h2><ul><li><a href="/fr/projets/index.html">Projets</a></li><li><a href="/fr/boite-a-outils/index.html">Toolkit</a></li><li><a href="/fr/trust/index.html">Confiance</a></li></ul></div><div><h2 class="ap-foot-title">Ailleurs</h2><ul><li><a href="https://example.com/social" target="_blank" rel="noopener noreferrer">Réseaux sociaux</a></li><li><a href="https://example.com/network" target="_blank" rel="noopener noreferrer">Réseau</a></li><li><a href="https://example.com/blog" target="_blank" rel="noopener noreferrer">Blog</a></li><li><a href="https://example.com/video" target="_blank" rel="noopener noreferrer">Vidéo</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></div></div>'
 ---
 
 ## 日本語

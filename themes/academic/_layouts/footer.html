@@ -1,6 +1,6 @@
     <footer class="ap-foot">
       <div class="wrap">
-        <div class="cols">
+{{#if footer_cols}}{{footer_cols}}{{else}}        <div class="cols">
           <div>
             <h2 class="ap-foot-title">{{brand_name}}</h2>
             <ul>
@@ -38,32 +38,32 @@
             </ul>
           </div>
         </div>
-{{#block "newsletter"}}        <form class="ap-newsletter" action="{{newsletter_action}}" method="post" aria-label="Newsletter signup">
+{{/if}}{{#block "newsletter"}}        <form class="ap-newsletter" action="{{newsletter_action}}" method="post" aria-label="{{#if ui_newsletter}}{{ui_newsletter}}{{else}}Newsletter signup{{/if}}">
           <label for="ap-newsletter-email" class="ap-newsletter-label">{{newsletter_label}}</label>
           <div class="ap-newsletter-row">
             <input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="{{newsletter_placeholder}}" />
             <input type="hidden" name="_subject" value="New newsletter subscriber" />
             <input type="hidden" name="_resource" value="newsletter" />
-            <button type="submit">Subscribe</button>
+            <button type="submit">{{#if ui_subscribe}}{{ui_subscribe}}{{else}}Subscribe{{/if}}</button>
           </div>
         </form>
 {{/block}}        <div class="legal">
           <span>{{copyright}}</span>
-          <nav class="social" aria-label="Social links">
+          <nav class="social" aria-label="{{#if ui_social_links}}{{ui_social_links}}{{else}}Social links{{/if}}">
             <a href="{{social_1_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_1_label}}"><img src="{{cdn}}/common/images/buttons/{{social_1_icon}}" alt="{{brand_name}} on {{social_1_alt}}" width="18" height="18" /></a>
             <a href="{{social_2_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_2_label}}"><img src="{{cdn}}/common/images/buttons/{{social_2_icon}}" alt="{{brand_name}} on {{social_2_alt}}" width="18" height="18" /></a>
             <a href="{{social_3_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_3_label}}"><img src="{{cdn}}/common/images/buttons/{{social_3_icon}}" alt="{{brand_name}} on {{social_3_alt}}" width="18" height="18" /></a>
             <a href="{{social_4_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_4_label}}"><img src="{{cdn}}/common/images/buttons/{{social_4_icon}}" alt="{{brand_name}} on {{social_4_alt}}" width="18" height="18" /></a>
           </nav>
-          <p class="ap-foot-disclosure">{{footer_disclosure}} <a href="/editorial/index.html#conflicts">Disclosure policy</a></p>
+          <p class="ap-foot-disclosure">{{footer_disclosure}} {{#if footer_disclosure_link}}{{footer_disclosure_link}}{{else}}<a href="/editorial/index.html#conflicts">Disclosure policy</a>{{/if}}</p>
           <p>
-            <a href="/editorial/index.html">Editorial policy</a> ·
+            {{#if footer_legal_links}}{{footer_legal_links}}{{else}}<a href="/editorial/index.html">Editorial policy</a> ·
             <a href="/accessibility/index.html">Accessibility</a> ·
             <a href="/privacy/index.html">Privacy</a> ·
-            <a href="/terms/index.html">Terms</a> ·
+            <a href="/terms/index.html">Terms</a> ·{{/if}}
             <a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a> ·
-            <a href="https://www.thegreenwebfoundation.org/green-web-check/?url={{brand_domain}}" target="_blank" rel="noopener noreferrer" title="Hosted on 100% renewable energy (Cloudflare), estimated with the Sustainable Web Design v4 model">Carbon: ~0.04 g/visit · green-hosted</a> ·
-            <a href="{{signatures_url}}" target="_blank" rel="noopener noreferrer" title="Every dated article is signed with Sigstore. Verify the bytes match what was published">Verify signatures</a>
+            <a href="https://www.thegreenwebfoundation.org/green-web-check/?url={{brand_domain}}" target="_blank" rel="noopener noreferrer" title="{{#if ui_carbon_title}}{{ui_carbon_title}}{{else}}Hosted on 100% renewable energy (Cloudflare), estimated with the Sustainable Web Design v4 model{{/if}}">{{#if ui_carbon}}{{ui_carbon}}{{else}}Carbon: ~0.04 g/visit · green-hosted{{/if}}</a> ·
+            <a href="{{signatures_url}}" target="_blank" rel="noopener noreferrer" title="{{#if ui_signatures_title}}{{ui_signatures_title}}{{else}}Every dated article is signed with Sigstore. Verify the bytes match what was published{{/if}}">{{#if ui_signatures}}{{ui_signatures}}{{else}}Verify signatures{{/if}}</a>
           </p>
         </div>
       </div>

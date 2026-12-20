@@ -3,7 +3,7 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Topics: writing, research and projects | Nora Valcourt"
+title: "Topics: writing, research and projects | Academic"
 name: "Topics: everything by subject"
 subtitle: "Everything, grouped by subject."
 description: "Nora Valcourt's work grouped by subject: notes and essays on writing, reports and papers, and tools with their documentation."
@@ -33,20 +33,20 @@ banner_height: "1187"
 atom_link: "https://example.com/topics/rss.xml"
 item_guid: "https://example.com/topics/rss.xml"
 item_link: "https://example.com/topics/rss.xml"
-item_title: "Topics: writing, research and projects | Nora Valcourt"
+item_title: "Topics: writing, research and projects | Academic"
 item_description: "Nora Valcourt's work grouped by subject: notes and essays on writing, reports and papers, and tools with their documentation."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Topics"
-twitter_title: "Topics: writing, research and projects | Nora Valcourt"
+twitter_title: "Topics: writing, research and projects | Academic"
 twitter_description: "Nora Valcourt's work grouped by subject: notes and essays on writing, reports and papers, and tools with their documentation."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
 twitter_url: "https://example.com/topics/"
 author_website: "https://example.com/topics/"
 site_last_updated: "2026-05-11"
-brand_name: "Nora Valcourt"
+brand_name: "Academic"
 brand_first_name: "Nora"
 brand_url: "https://example.com/"
 brand_domain: "example.com"
@@ -92,11 +92,11 @@ newsletter_label: "Occasional notes on writing, research and talks. No spam; uns
 newsletter_placeholder: "you@example.com"
 footer_disclosure: "Personal site. Views are my own."
 signatures_url: "/trust/index.html"
-schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Nora Valcourt is a fictional independent researcher and writer. This profile is sample content for the Academic theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Nora Valcourt\",\n      \"description\": \"Writing, research, talks and projects by Nora Valcourt, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Nora Valcourt is a fictional independent researcher and writer. This profile is sample content for the Academic theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Academic\",\n      \"description\": \"Writing, research, talks and projects by Nora Valcourt, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Academic\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
 author: "hello@example.com (Nora Valcourt)"
 cdn: "https://cloudcdn.pro"
 cname: ""
-copyright: "© 2026 Nora Valcourt. Sample content under the MIT licence."
+copyright: "© 2026 Academic. Sample content under the MIT licence."
 charset: "UTF-8"
 changefreq: "monthly"
 format-detection: "telephone=no"
@@ -140,9 +140,22 @@ label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
+Readers often arrive with a question rather than a title. The subjects below group every piece on the site, so you can follow one thread from a short note to a full paper.
 
-## Topics
+## Writing in public
 
-- **Writing:** notes, essays and editing. See [Articles](/articles/index.html).
-- **Research:** reports and papers. See [Research](/research/index.html).
-- **Projects:** tools and their documentation. See [Projects](/projects/index.html).
+How to publish work in progress: dated notes, early readers and corrections made in the open. Start with [Notes on writing in public](/2026-05-11-notes-on-writing-in-public/index.html), then the [editorial standards](/editorial/index.html) that govern every article.
+
+## Documenting software behaviour
+
+Describing what a system does so that the description can be checked. The sample report in [Research](/research/index.html) and the [Example Toolkit documentation](/toolkit-docs/index.html) show the method on a real-looking tool.
+
+## Reading and applying standards
+
+Turning a specification into something a team can test against. See the second case study in [Case studies](/case-studies/index.html) and the workshop described on [Speaking](/speaking/index.html).
+
+## Research software
+
+Small tools written for research and documented for their next maintainer. Browse the [projects catalogue](/projects/index.html) and the [open-source hub](/suite/index.html).
+
+Looking for one word rather than a subject? The [tags](/tags/index.html) page lists the vocabulary each article is filed under.

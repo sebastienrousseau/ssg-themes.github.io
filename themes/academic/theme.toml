@@ -32,8 +32,8 @@ origin = "https://example.com"
 budget_kb = 96
 # Lighthouse transfer budget for the demo home page, every request counted,
 # held on both the mobile and the desktop profile (the archetype budget is
-# 50 KB). Most of it is the self-hosted webfonts, the stylesheet and the
-# home page's photographs, served from the image CDN.
+# 50 KB). Most of it is the stylesheet and the home page's photographs,
+# served from the image CDN; the theme downloads no fonts.
 transfer_budget_kb = 1024
 # Hosts the theme itself names, which the gallery's no-third-party scan
 # rejects for an archetype. A site adds its own hosts to the CSP through
