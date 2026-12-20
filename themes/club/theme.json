@@ -6,7 +6,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Sports club theme for cycling, running, boxing and more: a club bar, a full-height session video that stays still for reduced motion or data saving, a session calendar with routes and levels, membership tiers, safety and kit pages, news and results, sponsors and a contact form.",
+  "description": "Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, free taster booking, membership, events and results, coaches and volunteers, safety, kit and the clubhouse, behind a full-height session video that stays still for reduced motion or data saving.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Sports club website",
-  "catalogue_description": "Sports club theme for cycling, running, boxing and more: session calendar, membership tiers, safety and kit pages, results and a full-height video."
+  "catalogue_description": "Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, taster booking, membership, results and coaches."
 }

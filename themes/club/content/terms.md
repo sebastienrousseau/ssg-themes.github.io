@@ -1,7 +1,7 @@
 ---
 title: "Terms and conditions of the club website | Club"
 description: "Sample terms of service for a club website: accounts, content, links to other sites, liability and changes to these terms."
-keywords: "cycling club, terms and conditions"
+keywords: "sports club, terms and conditions"
 layout: "page"
 changefreq: "yearly"
 headline: "Terms and Conditions"
@@ -17,27 +17,28 @@ language: "en-GB"
 schema: "page"
 brand_name: "Club"
 brand_alt_name: "Club"
-brand_slogan: "Ride further, together"
+brand_slogan: "Train together, any sport, any level"
+sport: "Cycling, running and boxing"
 social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
 social_image_width: "1200"
-social_image_height: "675"
+social_image_height: "676"
 social_image_alt: "A road cyclist pedalling along a forest road"
-footer_note: "Sample content for a fictional cycling club: the rides, prices, results and sponsors on this site are examples. MIT licensed."
+footer_note: "Sample content for a fictional sports club: the sessions, prices, results, coaches and sponsors on this site are examples. MIT licensed."
 footer_columns: "true"
-nav_1_label: "Rides"
-nav_1_url: "/rides/"
-nav_2_label: "Membership"
-nav_2_url: "/membership/"
-nav_3_label: "Safety"
-nav_3_url: "/safety/"
-nav_4_label: "News"
-nav_4_url: "/news/"
-nav_5_label: "Contact"
-nav_5_url: "/contact/"
-nav_cta_label: "Join the club"
-nav_cta_url: "/membership/"
+footer_sports: "true"
+nav_1_label: "Cycling"
+nav_1_url: "/cycling/"
+nav_2_label: "Running"
+nav_2_url: "/running/"
+nav_3_label: "Boxing"
+nav_3_url: "/boxing/"
+nav_4_label: "Timetable"
+nav_4_url: "/timetable/"
+nav_5_label: "Membership"
+nav_5_url: "/membership/"
+nav_cta_label: "Book a free taster"
+nav_cta_url: "/contact/"
 ---
-
 These sample terms show how a policy page looks in this theme. Replace them with terms that fit your club.
 
 ## Accounts
@@ -54,7 +55,7 @@ This site may link to sites the club does not control. The club is not responsib
 
 ## Limitation of Liability
 
-Club rides and workouts are taken at your own risk. Check with a doctor before starting a new training plan.
+Club sessions in every sport are taken at your own risk. Check with a doctor before starting a new sport or training plan.
 
 ## Changes
 

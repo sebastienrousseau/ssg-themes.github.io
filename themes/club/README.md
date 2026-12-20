@@ -1,13 +1,13 @@
 # Club
 
-A site-tier theme for sports clubs (cycling, running, boxing and more): a club bar with five section links and a "Join the club" action, a full-height ride video on the home page, a ride calendar with routes and pace grades, membership tiers, safety and kit pages, news and results, sponsors and a contact page, on light and dark tokens gated at WCAG AAA.
+A site-tier theme for multi-sport clubs (cycling, running, boxing and room for more): a club bar with five section links, one "Book a free taster" action and a three-colour sport ribbon, a full-height session video on the home page, sport pages, a combined weekly timetable, membership, events and results, coaches and volunteers, safety and beginners, kit and the clubhouse, on cobalt-and-flame light and dark tokens gated at WCAG AAA. Spacing, type and layout follow the golden ratio.
 
 - **Demo:** <https://themes.static-site-generator.com/club/>
 - **Licence:** MIT, sample content included
 - **Requires:** ssg 0.0.50+
 - **Tier:** site theme. A live site builds from these layouts and keeps its own brand in its own config and front matter, never in the theme.
 
-The demo club, Club, is fictional: its rides, prices, results and sponsors are examples.
+The demo club, Club, is fictional: its sessions, prices, results, coaches and sponsors are examples.
 
 ## Layouts
 
@@ -21,7 +21,7 @@ The demo club, Club, is fictional: its rides, prices, results and sponsors are e
 | `_layouts/styles.css` | Design tokens and components |
 | `_layouts/main.js`, `theme-init.js` | Mode control and the background video |
 
-`content/` holds fourteen sample pages and a 404 in English: home, rides, membership, safety, kit, news, sponsors, contact, about, training plans, workout routines and three policy pages.
+`content/` holds twenty sample pages and a 404 in English: home, cycling, running, boxing, timetable, membership, safety and beginners, kit, events and results, coaches and volunteers, visit, contact (taster booking), about, sponsors, training plans, strength and conditioning, the credit page and three policy pages. The old `/rides/` page is now `/cycling/`, with a redirect.
 
 ## Branding a site with front matter
 
@@ -31,6 +31,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | --- | --- | --- |
 | `brand_name` | `og:site_name`, JSON-LD names, the bar and crest labels | yes |
 | `brand_alt_name`, `brand_slogan` | JSON-LD `alternateName` and `slogan` | no |
+| `sport` | JSON-LD `sport` of the `SportsOrganization`; `Cycling` when unset | no |
 | `founding_date`, `founding_location` | JSON-LD `foundingDate` and `foundingLocation` | no |
 | `same_as` | One profile URL for JSON-LD `sameAs` | no |
 | `logo_path` | JSON-LD `logo`, a path below the site URL | no |
@@ -40,7 +41,8 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `social_image`, `social_image_width`, `social_image_height`, `social_image_alt` | Open Graph and Twitter card image (absolute URL) | no |
 | `footer_note` | Footer line (raw HTML) | no |
 | `nav_1_label`/`nav_1_url` to `nav_5_label`/`nav_5_url`, `nav_cta_label`/`nav_cta_url` | The club bar. Without `nav_1_label` the earlier corner controls and centred crest render | no |
-| `footer_columns` | Link columns for the theme's page set (`/rides/`, `/membership/`, `/safety/`, `/kit/`, `/news/`, `/sponsors/`, `/contact/`, `/about/`, `/training-plans/`, `/workout-routines/` and the policy pages) | no |
+| `footer_columns` | Link columns for the earlier cycling page set (`/rides/`, `/membership/`, `/safety/`, `/kit/`, `/news/`, `/sponsors/`, `/contact/`, `/about/`, `/training-plans/`, `/workout-routines/` and the policy pages) | no |
+| `footer_sports` | Multi-sport link columns instead (`/cycling/`, `/running/`, `/boxing/`, `/timetable/`, `/coaches/`, `/visit/` and the club and policy pages); wins over `footer_columns` | no |
 | `crumb` | The page's name in the `BreadcrumbList` | no |
 | `form_origin` | An extra `form-action` origin in the CSP, for the contact form's service | no |
 | `video` | Shows the pause control | home only |
@@ -50,6 +52,10 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `arrow_target`, `arrow_label` | Hero arrow: the id it scrolls to and its accessible name; left out when `arrow_target` is unset | home only |
 | `banner_url`, `banner_alt` | Banner as a CDN path stem; the layout adds `-640`, `-1200` and `-1920.webp` | no |
 | `banner` | The earlier banner stem under `assets/images/backgrounds/`; used when `banner_url` is unset | no |
+
+## Page components
+
+The sample pages build their sections from classes in `styles.css`, so a club site can reuse them in its own Markdown: `.sports` and `.sport` (sport cards; `.s-cycling`, `.s-running`, `.s-boxing` set the sport colour), `.week` and `.session` (the seven-day grid), `.calendar.timetable` (the detailed table with a day row per `tbody`), `.split` (61.8/38.2 photo and copy), `.rounds` (numbered first-session steps), `.people` and `.person` (coaches), `.place` and `.hours` (the clubhouse), `.facts` (a sport page's key figures), `.tier` (membership), `.news-list` and `.closing`. A sport's colour is always printed beside its name, never alone. Icons are inlined beonux glyphs.
 
 ## The background video
 

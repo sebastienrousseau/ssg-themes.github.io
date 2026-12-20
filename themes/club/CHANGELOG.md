@@ -2,6 +2,14 @@
 
 ## [1.0.0] - Unreleased
 
+### Changed (club design pass)
+
+- Multi-sport sample: cycling, running and boxing pages, a combined weekly timetable, coaches and volunteers, a visit page and a taster booking form; the retired Gym theme's timetable, classes and beginners content now live here. `/rides/` moved to `/cycling/` with a redirect.
+- One primary action, "Book a free taster", in the bar, the hero, the featured membership and the closing call.
+- New palette: club cobalt on white and on night-track navy, a flame call to action, and a colour per sport (teal, flame, violet) shown beside the sport's name, gated at AAA.
+- Golden-ratio tokens for spacing, type, the reading measure (41.5rem) and the wide column (67.15rem).
+- New optional keys, each with the earlier output as fallback: `sport` (JSON-LD, `Cycling` when unset) and `footer_sports` (multi-sport footer columns).
+
 ### Changed (gallery reshape)
 
 - Renamed from Cycling to Club: one sports club theme for cycling, running, boxing and other sports. The old /cycling/ paths redirect here. The sample content is still a cycling club until the club design pass.

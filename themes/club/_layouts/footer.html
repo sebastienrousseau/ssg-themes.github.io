@@ -1,5 +1,54 @@
 <footer class="site-footer">
   <div class="container">
+    {{#if footer_sports}}
+    <!-- Multi-sport link columns (`footer_sports`): the sport pages, the
+         combined timetable and the club pages. A site that sets this key
+         publishes these addresses; `footer_columns` alone keeps the
+         earlier cycling set below. -->
+    <div class="footer-columns">
+      <nav aria-labelledby="footer-sports">
+        <h2 id="footer-sports">Sports</h2>
+        <ul>
+          <li><a href="{{site_path}}cycling/">Cycling</a></li>
+          <li><a href="{{site_path}}running/">Running</a></li>
+          <li><a href="{{site_path}}boxing/">Boxing</a></li>
+          <li><a href="{{site_path}}timetable/">Weekly timetable</a></li>
+          <li><a href="{{site_path}}training-plans/">Training plans</a></li>
+          <li><a href="{{site_path}}workout-routines/">Strength and conditioning</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-club">
+        <h2 id="footer-club">Club</h2>
+        <ul>
+          <li><a href="{{site_path}}membership/">Membership and prices</a></li>
+          <li><a href="{{site_path}}coaches/">Coaches and volunteers</a></li>
+          <li><a href="{{site_path}}news/">Events and results</a></li>
+          <li><a href="{{site_path}}about/">About the club</a></li>
+          <li><a href="{{site_path}}sponsors/">Sponsors</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-help">
+        <h2 id="footer-help">Help</h2>
+        <ul>
+          <li><a href="{{site_path}}safety/">Safety and beginners</a></li>
+          <li><a href="{{site_path}}kit/">What to bring</a></li>
+          <li><a href="{{site_path}}visit/">Find the clubhouse</a></li>
+          <li><a href="{{site_path}}contact/">Book a taster or ask</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-legal">
+        <h2 id="footer-legal">Legal</h2>
+        <ul>
+          <li><a href="{{site_path}}terms/">Terms and Conditions</a></li>
+          <li><a href="{{site_path}}privacy/">Privacy Policy and Disclaimer</a></li>
+          <li><a href="{{site_path}}cookies/">Cookie Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+    {{#if footer_note}}
+    <p class="footer-note">{{!footer_note}}</p>
+    {{/if}}
+    {{else}}
     {{#if footer_columns}}
     <!-- Link columns for the theme's page set (`footer_columns`): a site
          that turns them on publishes these addresses. Without the key the
@@ -53,6 +102,7 @@
         <li><a href="{{site_path}}cookies/">Cookie Policy</a></li>
       </ul>
     </nav>
+    {{/if}}
     {{/if}}
     <p class="footer-credit"><a class="made-with-ssg" href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
   </div>

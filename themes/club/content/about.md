@@ -1,18 +1,18 @@
 ---
 title: "About the club and how it is run | Club"
-description: "A friendly cycling club, open to everyone who wants to stay active, keep fit and enjoy riding with others."
-keywords: "cycling club, bike club, cycling group, group rides"
+description: "A volunteer-run sports club for cycling, running and boxing, open to every age and ability, with one membership and an elected committee."
+keywords: "about the club, multi-sport club, volunteer-run club"
 layout: "page"
 changefreq: "monthly"
-headline: "About Us"
-subtitle: "About the club"
-lead: "A volunteer-run road club for riders of every age and ability, out on the lanes every weekend of the year."
-article: "true"
-banner_alt: "A group of cyclists riding into the evening sun"
-date: "2026-01-05"
-news_publication_date: "2026-01-05"
+headline: "About the club"
+subtitle: "About"
+lead: "A volunteer-run club for cycling, running and boxing, for members of every age and ability, in a clubhouse on Mill Lane."
+date: "2026-12-20"
+news_publication_date: "2026-12-20"
 crumb: "About"
+article: "true"
 banner_url: "https://cloudcdn.pro/stocks/images/cycling-peloton"
+banner_alt: "A group of club cyclists riding into the evening sun"
 name: "Club"
 short_name: "Club"
 author: "SSG Theme Suite"
@@ -20,41 +20,43 @@ language: "en-GB"
 schema: "page"
 brand_name: "Club"
 brand_alt_name: "Club"
-brand_slogan: "Ride further, together"
+brand_slogan: "Train together, any sport, any level"
+sport: "Cycling, running and boxing"
 social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
 social_image_width: "1200"
-social_image_height: "675"
+social_image_height: "676"
 social_image_alt: "A road cyclist pedalling along a forest road"
-footer_note: "Sample content for a fictional cycling club: the rides, prices, results and sponsors on this site are examples. MIT licensed."
+footer_note: "Sample content for a fictional sports club: the sessions, prices, results, coaches and sponsors on this site are examples. MIT licensed."
 footer_columns: "true"
-nav_1_label: "Rides"
-nav_1_url: "/rides/"
-nav_2_label: "Membership"
-nav_2_url: "/membership/"
-nav_3_label: "Safety"
-nav_3_url: "/safety/"
-nav_4_label: "News"
-nav_4_url: "/news/"
-nav_5_label: "Contact"
-nav_5_url: "/contact/"
-nav_cta_label: "Join the club"
-nav_cta_url: "/membership/"
+footer_sports: "true"
+nav_1_label: "Cycling"
+nav_1_url: "/cycling/"
+nav_2_label: "Running"
+nav_2_url: "/running/"
+nav_3_label: "Boxing"
+nav_3_url: "/boxing/"
+nav_4_label: "Timetable"
+nav_4_url: "/timetable/"
+nav_5_label: "Membership"
+nav_5_url: "/membership/"
+nav_cta_label: "Book a free taster"
+nav_cta_url: "/contact/"
 ---
-
 ## Who we are
 
-Club is a road club for riders of every age and ability. Some members race; most ride for fitness, friendship and a good café stop.
+Club started as a road cycling club. Members who ran in the week started a Thursday club run, and the boxing section moved into the clubhouse gym a few years later. Today one membership covers all three, and plenty of members do more than one.
 
-## What we ride
+## What we do
 
-- **Weekend road rides** in four pace grades, from a social spin to a brisk hill loop. The [ride calendar](/rides/) lists every one.
-- **Wednesday evenings**: a road ride with lights in summer, and indoor intervals in the club room in winter.
-- **Club events**: a hill climb in October, a summer audax and a trip away each spring.
+- **Cycling:** weekend road rides in four pace grades, and indoor intervals in winter. See [cycling at the club](/cycling/).
+- **Running:** a first 5K course, a no-drop club run, track intervals and a long run. See [running at the club](/running/).
+- **Boxing:** coached classes from Foundations to fight camp, with sparring only by choice. See [boxing at the club](/boxing/).
+- **Events:** a hill climb, a club 10K, a boxing open day and a spring sportive. See [events and results](/news/).
 
 ## How the club is run
 
-The club is run by volunteers. A committee elected at the annual meeting looks after membership, rides, welfare and money, and every member has a vote.
+The club is run by volunteers. A committee elected at the annual meeting looks after membership, sessions, welfare and money, and every member has a vote.
 
-## Come and ride
+## Come and try
 
-Your first three rides are free. Read about [membership](/membership/), or write to [hello@example.com](mailto:hello@example.com) with any question.
+Your first three sessions are free, in any sport. [Book a taster](/contact/), or write to [hello@example.com](mailto:hello@example.com) with any question.

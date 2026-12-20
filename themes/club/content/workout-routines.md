@@ -1,18 +1,18 @@
 ---
-title: "Cycling Workout Routines | Club"
-description: "Cycling workout routines for different fitness levels, ready to use indoors or outdoors whenever you like."
-keywords: "cycling club, workout routines, indoor cycling, interval training"
+title: "Strength and conditioning sessions | Club"
+description: "Short strength, conditioning and mobility sessions that suit cyclists, runners and boxers, at home or in the club gym, in an hour or less."
+keywords: "strength and conditioning, mobility, home workout, circuit training"
 layout: "page"
 changefreq: "monthly"
-headline: "Workout Routines"
+headline: "Strength and conditioning"
 subtitle: "Training"
-lead: "Short sessions for the turbo trainer or the road, ready for any evening you have an hour."
+lead: "Short sessions that make riders, runners and boxers stronger and harder to injure, ready for any evening you have an hour."
+date: "2026-12-20"
+news_publication_date: "2026-12-20"
+crumb: "Strength and conditioning"
 article: "true"
-banner_alt: "A cyclist riding along a road in the countryside"
-date: "2026-01-05"
-news_publication_date: "2026-01-05"
-crumb: "Workout routines"
 banner_url: "https://cloudcdn.pro/stocks/images/cycling-countryside"
+banner_alt: "A cyclist riding along a road in the countryside"
 name: "Club"
 short_name: "Club"
 author: "SSG Theme Suite"
@@ -20,35 +20,37 @@ language: "en-GB"
 schema: "page"
 brand_name: "Club"
 brand_alt_name: "Club"
-brand_slogan: "Ride further, together"
+brand_slogan: "Train together, any sport, any level"
+sport: "Cycling, running and boxing"
 social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
 social_image_width: "1200"
-social_image_height: "675"
+social_image_height: "676"
 social_image_alt: "A road cyclist pedalling along a forest road"
-footer_note: "Sample content for a fictional cycling club: the rides, prices, results and sponsors on this site are examples. MIT licensed."
+footer_note: "Sample content for a fictional sports club: the sessions, prices, results, coaches and sponsors on this site are examples. MIT licensed."
 footer_columns: "true"
-nav_1_label: "Rides"
-nav_1_url: "/rides/"
-nav_2_label: "Membership"
-nav_2_url: "/membership/"
-nav_3_label: "Safety"
-nav_3_url: "/safety/"
-nav_4_label: "News"
-nav_4_url: "/news/"
-nav_5_label: "Contact"
-nav_5_url: "/contact/"
-nav_cta_label: "Join the club"
-nav_cta_url: "/membership/"
+footer_sports: "true"
+nav_1_label: "Cycling"
+nav_1_url: "/cycling/"
+nav_2_label: "Running"
+nav_2_url: "/running/"
+nav_3_label: "Boxing"
+nav_3_url: "/boxing/"
+nav_4_label: "Timetable"
+nav_4_url: "/timetable/"
+nav_5_label: "Membership"
+nav_5_url: "/membership/"
+nav_cta_label: "Book a free taster"
+nav_cta_url: "/contact/"
 ---
 ## Sessions
 
-Each session takes an hour or less, on a turbo trainer or a quiet road.
+Each session takes an hour or less, at home or in the club gym.
 
-- **Recovery spin:** 30 minutes at an easy, conversational pace, the day after a hard ride.
-- **Sweet spot:** after a 10-minute warm-up, three 10-minute blocks just below threshold, with 5 minutes easy between them.
-- **Sprints:** eight 20-second all-out efforts with 4 minutes of easy spinning after each one.
-- **Cadence drills:** five 2-minute blocks at a high cadence in a light gear, to smooth out your pedal stroke.
+- **Core circuit (all sports):** three rounds of plank, side plank, dead bug and glute bridge, 40 seconds on and 20 seconds off.
+- **Legs for riders and runners:** split squats, step-ups and single-leg calf raises, three sets of ten on each side.
+- **Boxing conditioning rounds:** six three-minute rounds of skipping, bag work and burpees, with a minute's rest between rounds.
+- **Mobility:** twenty minutes of hip, ankle and upper-back stretches, the day after a long ride or run.
 
-## Indoors on Wednesdays
+## In the club gym
 
-From November to March the club runs these sessions in the club room on Wednesday evenings. Bring your bike; the club has six turbo trainers to share. Check the [ride calendar](/rides/) for dates.
+The early conditioning classes on Monday and Friday at 06:30 are open to every member, whichever sport you came for. Check the [timetable](/timetable/) for the coach on the day.

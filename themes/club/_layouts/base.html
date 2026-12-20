@@ -78,7 +78,7 @@
             "name": "{{brand_name}}",{{#if brand_alt_name}}
             "alternateName": "{{brand_alt_name}}",{{/if}}{{#if brand_slogan}}
             "slogan": "{{brand_slogan}}",{{/if}}
-            "sport": "Cycling",{{#if founding_date}}
+            "sport": "{{#if sport}}{{sport}}{{else}}Cycling{{/if}}",{{#if founding_date}}
             "foundingDate": "{{founding_date}}",{{/if}}{{#if founding_location}}
             "foundingLocation": { "@type": "Place", "name": "{{founding_location}}" },{{/if}}
             "url": "{{site_url}}"{{#if logo_path}},
