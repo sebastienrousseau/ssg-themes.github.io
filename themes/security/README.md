@@ -44,7 +44,7 @@ Keys ending in `_html` are printed unescaped, so they may hold inline markup suc
 
 ## Sample content
 
-`content/` describes a sample tool called Keyless (at example.com): the home page, a guide page and the 404. Its mark is `assets/_root/brand/mark.svg`, and its Open Graph image is the theme screenshot (`banner_local`).
+`content/` describes a sample tool called Bascule (at example.com): the home page, a guide page and the 404. Its mark is `assets/_root/brand/mark.svg`, and its Open Graph image is the theme screenshot (`banner_local`).
 
 ## Accessibility
 

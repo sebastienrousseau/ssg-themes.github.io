@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Développeurs | Fintech, thème d'infrastructure financière"
 description: "Spécifications OpenAPI, SDK typés et bac à sable local : ce dont une équipe a besoin pour intégrer la plateforme."
-keywords: "prism, page développeurs, exemple de documentation d'api, bloc de code"
+keywords: "corvane, page développeurs, exemple de documentation d'api, bloc de code"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -109,14 +109,14 @@ générées à partir de la même spécification et livrées avec leurs types.
 Voici un règlement passé avec le client TypeScript :
 
 ```ts
-import { PrismClient } from "@prism/sdk";
+import { CorvaneClient } from "@corvane/sdk";
 
-const prism = new PrismClient({
-  apiKey: process.env.PRISM_SECRET_KEY,
+const corvane = new CorvaneClient({
+  apiKey: process.env.CORVANE_SECRET_KEY,
   environment: "sandbox",
 });
 
-const reglement = await prism.treasury.settlements.create({
+const reglement = await corvane.treasury.settlements.create({
   sourceAccount: "acct_prime_9421",
   destinationAccount: "acct_meridian_0814",
   amount: { value: 45_000_000, currency: "EUR" },

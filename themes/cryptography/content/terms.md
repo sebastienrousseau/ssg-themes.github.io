@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Licence and terms of the library and site | Enclave"
-description: "Enclave and the text and code on its website are under the MIT licence, without warranty. What that means for a cryptography dependency."
+name: "Lattis"
+short_name: "Lattis"
+title: "Licence and terms of the library and site | Lattis"
+description: "Lattis and the text and code on its website are under the MIT licence, without warranty. What that means for a cryptography dependency."
 keywords: "terms, licence, mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Enclave terms and licence"
+headline: "Lattis terms and licence"
 lead: "An open licence, and a clear statement that the code comes without warranty."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave is free software under the MIT licence."
+licence_note: "Lattis is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -63,7 +63,7 @@ footer_feature_6_label: "WebAssembly"
 ---
 ## The library
 
-Enclave is free software under the MIT licence. You may use it in any
+Lattis is free software under the MIT licence. You may use it in any
 project, commercial or not, as long as the licence notice is kept. It is
 provided without warranty and has no FIPS 140-3 validation, so assess it
 against your own compliance needs.

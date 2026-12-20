@@ -1,5 +1,5 @@
 ---
-name: "Cadence"
+name: "Tessaro"
 short_name: "CA"
 title: "About the theme | Product cycling theme"
 description: "What the Product cycling launch theme is for, how it handles riding photography and specifications, and how it stays usable on any device."
@@ -17,16 +17,16 @@ form_origin: "https://example.com"
 theme_style: "style-product"
 theme_colour: "#101214"
 brand_mark: "C"
-footer_note: "Road, endurance and gravel bikes for long days in the saddle. Cadence is a fictional maker."
+footer_note: "Road, endurance and gravel bikes for long days in the saddle. Tessaro is a fictional maker."
 cta_primary: "Ask about a fitting"
-eyebrow: "About Cadence"
+eyebrow: "About the theme"
 headline: "Energy with evidence."
-lead: "Cadence borrows the scale and heat of a race poster while keeping product figures direct and checkable."
+lead: "The Product theme borrows the scale and heat of a race poster while keeping product figures direct and checkable."
 locale_path: "/product/"
 base_path: "/product/"
 en_current: ' aria-current="true"'
 fr_current: ""
-label_home: "Cadence home"
+label_home: "Tessaro home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -49,7 +49,7 @@ label_skip: "Skip to main content"
 translation_key: "about"
 ---
 
-## What Cadence is for
+## What the theme is for
 
 Product is a launch theme for bicycle makers, frame builders and cycling
 brands. The home page opens on a full-bleed riding photograph, then shows a
@@ -77,6 +77,6 @@ are checked at WCAG AAA by the gallery's contrast gate.
 
 ## The sample brand
 
-Cadence, its three bikes and their figures are invented for this
+Tessaro, its three bikes and their figures are invented for this
 demonstration. Replace them with your own range and measured specifications
 before you publish.

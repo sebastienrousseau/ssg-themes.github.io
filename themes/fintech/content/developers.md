@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Developers | Fintech financial infrastructure theme"
-description: "API reference, typed SDKs, signed webhooks and a local sandbox for a fictional payments platform, in Prism’s prose and code-block styles."
-keywords: "prism developers page, api documentation example, ssg theme code block"
+description: "API reference, typed SDKs, signed webhooks and a local sandbox for a fictional payments platform, in the Fintech theme’s prose and code-block styles."
+keywords: "corvane developers page, api documentation example, ssg theme code block"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -109,14 +109,14 @@ the same specification and each shipped with its types. A settlement in the
 TypeScript client looks like this:
 
 ```ts
-import { PrismClient } from "@prism/sdk";
+import { CorvaneClient } from "@corvane/sdk";
 
-const prism = new PrismClient({
-  apiKey: process.env.PRISM_SECRET_KEY,
+const corvane = new CorvaneClient({
+  apiKey: process.env.CORVANE_SECRET_KEY,
   environment: "sandbox",
 });
 
-const settlement = await prism.treasury.settlements.create({
+const settlement = await corvane.treasury.settlements.create({
   sourceAccount: "acct_prime_9421",
   destinationAccount: "acct_meridian_0814",
   amount: { value: 45_000_000, currency: "EUR" },

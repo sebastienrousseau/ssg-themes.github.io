@@ -1,9 +1,9 @@
 ---
-name: "Atlas"
+name: "Penwick"
 short_name: "AT"
-title: "Textes au long cours et références | Atlas"
+title: "Textes au long cours et références | Penwick"
 description: "Index de démonstration pour les textes au long cours et les documents de référence."
-keywords: "atlas publications, index de recherche, écriture technique"
+keywords: "penwick publications, index de recherche, écriture technique"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

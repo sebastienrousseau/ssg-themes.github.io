@@ -3,10 +3,10 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Articles : essais et notes récents | Alex Morgan"
-name: "Articles d'Alex Morgan"
+title: "Articles : essais et notes récents | Nora Valcourt"
+name: "Articles de Nora Valcourt"
 subtitle: "Essais et notes, les plus récents d'abord."
-description: "Les essais et notes d'Alex Morgan sur l'écriture du logiciel et des normes, du plus récent au plus ancien : un article à la une et ses archives."
+description: "Les essais et notes de Nora Valcourt sur l'écriture du logiciel et des normes, du plus récent au plus ancien : un article à la une et ses archives."
 layout: "articles"
 permalink: "https://example.com/fr/articles/"
 url: "https://example.com/academic/fr/articles/"
@@ -34,21 +34,21 @@ collection_about: "Écrits sur le logiciel, les normes et la recherche"
 atom_link: "https://example.com/fr/articles/rss.xml"
 item_guid: "https://example.com/fr/articles/rss.xml"
 item_link: "https://example.com/fr/articles/rss.xml"
-item_title: "Articles : essais et notes récents | Alex Morgan"
-item_description: "Les essais et notes d'Alex Morgan sur l'écriture du logiciel et des normes, du plus récent au plus ancien : un article à la une et ses archives."
+item_title: "Articles : essais et notes récents | Nora Valcourt"
+item_description: "Les essais et notes de Nora Valcourt sur l'écriture du logiciel et des normes, du plus récent au plus ancien : un article à la une et ses archives."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Articles"
-twitter_title: "Articles : essais et notes récents | Alex Morgan"
-twitter_description: "Les essais et notes d'Alex Morgan sur l'écriture du logiciel et des normes, du plus récent au plus ancien : un article à la une et ses archives."
+twitter_title: "Articles : essais et notes récents | Nora Valcourt"
+twitter_description: "Les essais et notes de Nora Valcourt sur l'écriture du logiciel et des normes, du plus récent au plus ancien : un article à la une et ses archives."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/articles/"
 author_website: "https://example.com/fr/articles/"
 site_last_updated: "2026-05-11"
-brand_name: "Alex Morgan"
-brand_first_name: "Alex"
+brand_name: "Nora Valcourt"
+brand_first_name: "Nora"
 brand_url: "https://example.com/"
 brand_domain: "example.com"
 product_slug: "toolkit"
@@ -57,7 +57,7 @@ product_short_name: "Toolkit"
 icon_base: "https://cloudcdn.pro/static-site-generator"
 portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
 portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
-me_url_1: "https://example.com/alex"
+me_url_1: "https://example.com/nora"
 me_url_2: ""
 me_url_3: ""
 sample_query_1: "Écrire en public"
@@ -94,11 +94,11 @@ newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les
 newsletter_placeholder: "vous@example.com"
 footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
 signatures_url: "/trust/index.html"
-schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Alex Morgan est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Academic.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Écrits, recherches, conférences et projets d'Alex Morgan, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
-author: "hello@example.com (Alex Morgan)"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Nora Valcourt est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Academic.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Nora Valcourt\",\n      \"description\": \"Écrits, recherches, conférences et projets de Nora Valcourt, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Nora Valcourt)"
 cdn: "https://cloudcdn.pro"
 cname: ""
-copyright: "© 2026 Alex Morgan. Contenu d'exemple sous licence MIT."
+copyright: "© 2026 Nora Valcourt. Contenu d'exemple sous licence MIT."
 charset: "UTF-8"
 changefreq: "monthly"
 format-detection: "telephone=no"
@@ -112,12 +112,12 @@ rating: "general"
 referrer: "no-referrer"
 revisit-after: "30 days"
 robots: "index, follow"
-short_name: "Profile"
+short_name: "Valcourt"
 theme-color: "0, 67, 165"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG)"
-managing_editor: "hello@example.com (Alex Morgan)"
+managing_editor: "hello@example.com (Nora Valcourt)"
 webmaster: "hello@example.com"
 ttl: "60"
 apple_mobile_web_app_orientations: "portrait"
@@ -149,7 +149,7 @@ site_software: "Static Site Generator, Rust"
 <div class="newsroom-featured-body">
 <span class="newsroom-eyebrow">Writing · Practice</span>
 <h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure">Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Alex Morgan</p>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Nora Valcourt</p>
 <p>Pourquoi une note courte, datée et sourcée apporte souvent plus qu'un long essai.</p>
 <p><a class="pill ghost" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure">Lire l'article</a></p>
 </div>
@@ -166,7 +166,7 @@ site_software: "Static Site Generator, Rust"
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Recherche · Publications</span>
 <h3><a href="/fr/recherche/index.html" title="Recherche">Recherche</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Alex Morgan</p>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Nora Valcourt</p>
 <p class="newsroom-excerpt">Articles et rapports, avec un résumé en langage clair pour chacun.</p>
 </div>
 </article>
@@ -178,7 +178,7 @@ site_software: "Static Site Generator, Rust"
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Conférences · Événements</span>
 <h3><a href="/fr/speaking/index.html" title="Conférences">Conférences</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Alex Morgan</p>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Nora Valcourt</p>
 <p class="newsroom-excerpt">Sujets et formats, avec diapositives et notes après chaque événement.</p>
 </div>
 </article>
@@ -190,7 +190,7 @@ site_software: "Static Site Generator, Rust"
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Projets · Logiciel libre</span>
 <h3><a href="/fr/projets/index.html" title="Projets">Projets</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Alex Morgan</p>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> · Nora Valcourt</p>
 <p class="newsroom-excerpt">De petits outils libres, documentés pour que d'autres les reprennent.</p>
 </div>
 </article>

@@ -1,11 +1,11 @@
 {#
-  MiniJinja base for Atlas's generated taxonomy pages.
+  MiniJinja base for Penwick's generated taxonomy pages.
 
   Taxonomy pages are produced by the generator, not by the content
   pipeline, so they render through MiniJinja while every authored page
   renders through StaticWeaver. Without this file they fell back to the
   generator's built-in template: no theme stylesheet, no navigation, no
-  footer. A visitor following a tag link left Atlas and landed on
+  footer. A visitor following a tag link left Penwick and landed on
   something that looked like a different site.
 
   The markup below mirrors base.html, header.html and footer.html. Those
@@ -30,7 +30,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>{{ page_title | default(taxonomy_title) }} — {{ site.name | default('Atlas') }} — {% if fr %}thème d’essais et de recherche{% else %}essay and research theme{% endif %}</title>
+  <title>{{ page_title | default(taxonomy_title) }} — {{ site.name | default('Penwick') }} — {% if fr %}thème d’essais et de recherche{% else %}essay and research theme{% endif %}</title>
   <meta name="description" content="{{ page_description | default(site.description) }}">
   {% if site.base_url %}<link rel="canonical" href="{{ site.base_url | safe }}{{ page_url | default('/') | safe }}">{% endif %}
   <meta name="generator" content="ssg-taxonomy">
@@ -63,7 +63,7 @@
     <div class="container header-inner">
       <a class="brand" href="{{ url_prefix | safe }}/">
         <span class="brand-mark" aria-hidden="true">AT</span>
-        <span class="brand-text">{{ site.name | default('Atlas') }}</span>
+        <span class="brand-text">{{ site.name | default('Penwick') }}</span>
       </a>
 
       <nav class="site-nav" aria-label="Primary">
@@ -207,10 +207,10 @@
 
       <div class="footer-legal">
         {% if fr %}
-        <span>&copy; 2026 {{ site.name | default('Atlas') }}. Publié sous licence MIT.</span>
+        <span>&copy; 2026 {{ site.name | default('Penwick') }}. Publié sous licence MIT.</span>
         <span>Réalisé avec Static Site Generator (SSG). Conformité WCAG 2.2 AA vérifiée en intégration continue.</span>
         {% else %}
-        <span>&copy; 2026 {{ site.name | default('Atlas') }}. Released under the MIT licence.</span>
+        <span>&copy; 2026 {{ site.name | default('Penwick') }}. Released under the MIT licence.</span>
         <span>Built with Static Site Generator (SSG). WCAG 2.2 AA verified in CI.</span>
         {% endif %}
         <span class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</span>

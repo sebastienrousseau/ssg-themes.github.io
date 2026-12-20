@@ -1,7 +1,7 @@
 ---
-title: "Install Lapis and check a first file | Lapis"
-description: "Add Lapis to a project or install its command-line tool, check a sample file, read the fault report and review the default limits for untrusted input."
-keywords: "lapis install, check a file, fault report"
+title: "Install Smalt and check a first file | Smalt"
+description: "Add Smalt to a project or install its command-line tool, check a sample file, read the fault report and review the default limits for untrusted input."
+keywords: "smalt install, check a file, fault report"
 layout: "doc"
 language: "en"
 translation_key: "getting-started"
@@ -9,7 +9,7 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Documentation"
-headline: "Lapis quick start"
+headline: "Smalt quick start"
 lead: "Install the checker, run it on one file and read what it reports."
 prev_href: "/"
 prev_label: "Home"
@@ -21,9 +21,9 @@ toc_2: "Check a file"
 toc_2_id: "first"
 toc_3: "Limits"
 toc_3_id: "limits"
-name: "Lapis"
-short_name: "Lapis"
-author: "Lapis maintainers"
+name: "Smalt"
+short_name: "Smalt"
+author: "Smalt maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -39,18 +39,18 @@ og_image_height: ""
 og_image_local: "images/screenshot.png"
 og_image_alt: "API theme home page with its navy banner and blue wave artwork"
 org_type: "Organization"
-org_name: "Lapis maintainers"
+org_name: "Smalt maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Lapis"
+software_name: "Smalt"
 software_description: "A fictional sample library that checks markup documents before they enter a pipeline and reports each fault with its line and column, from code, a terminal or the browser."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Lapis CLI"
+app_name: "Smalt CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -107,7 +107,7 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "Lapis is a fictional checking library that demonstrates this theme. The sample content is published under the MIT licence."
+footer_note: "Smalt is a fictional checking library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: " aria-current=\"page\""
 side_2_cur: ""
 side_3_cur: ""
@@ -115,25 +115,25 @@ side_3_cur: ""
 
 <h2 id="install">Install</h2>
 
-Add Lapis to a Rust project:
+Add Smalt to a Rust project:
 
 ```toml
 [dependencies]
-lapis = "1.0"
+smalt = "1.0"
 ```
 
 Or install the command-line tool to check files in a terminal or a CI job:
 
 ```bash
-cargo install lapis-cli
+cargo install smalt-cli
 ```
 
 <h2 id="first">Check a file</h2>
 
-Give Lapis a document with one mistake in it. Here the `to` element is never closed:
+Give Smalt a document with one mistake in it. Here the `to` element is never closed:
 
 ```rust
-let report = lapis::check("<note><to>Ada</note>");
+let report = smalt::check("<note><to>Ada</note>");
 for fault in report.faults() {
     println!("{}", fault);
 }

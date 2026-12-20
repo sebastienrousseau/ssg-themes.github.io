@@ -1,7 +1,7 @@
 ---
-name: "Passphrase"
-title: "À propos de Passphrase | Tirer et compter sans biais"
-description: "Ce que génère Passphrase, comment il tire chaque caractère ou mot sans biais, comment il compte l’entropie et ce qu’il ne fait volontairement pas."
+name: "Dicewright"
+title: "À propos de Dicewright | Tirer et compter sans biais"
+description: "Ce que génère Dicewright, comment il tire chaque caractère ou mot sans biais, comment il compte l’entropie et ce qu’il ne fait volontairement pas."
 author: "SSG Theme Suite"
 date: "2026-10-10"
 layout: "page"
@@ -16,14 +16,14 @@ theme_colour: "#055e43"
 brand_mark: "P"
 footer_note: "Projet d’exemple du thème Generator. Chaque secret est généré sur votre propre appareil."
 cta_primary: "Ouvrir la console"
-eyebrow: "À propos de Passphrase"
+eyebrow: "À propos de Dicewright"
 headline: "Tirer équitablement, compter honnêtement."
-lead: "Passphrase est un générateur open source d’exemple, pour qui veut savoir comment un secret a été fabriqué avant de lui faire confiance."
+lead: "Dicewright est un générateur open source d’exemple, pour qui veut savoir comment un secret a été fabriqué avant de lui faire confiance."
 locale_path: "/generator/fr/"
 base_path: "/generator/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil Passphrase"
+label_home: "Accueil Dicewright"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"
@@ -43,7 +43,7 @@ nav_about: "À propos"
 nav_contact: "Contact"
 slug_about: "a-propos"
 slug_contact: "contact"
-brand_name: "Passphrase"
+brand_name: "Dicewright"
 brand_badge: "Démo"
 repo_label: "Source"
 repo_url: "https://example.com/source"
@@ -70,7 +70,7 @@ pp_foot_diceware_passphrases: "Phrases de passe Diceware"
 pp_foot_long_keys: "Clés longues"
 pp_foot_honeyword_decoys: "Leurres honeywords"
 pp_foot_entropy_readout: "Calcul d’entropie"
-pp_foot_get_passphrase: "Obtenir Passphrase"
+pp_foot_get_passphrase: "Obtenir Dicewright"
 pp_foot_package: "Paquet"
 pp_foot_source_code: "Code source"
 pp_foot_releases: "Versions"
@@ -80,10 +80,10 @@ pp_foot_security: "Sécurité"
 pp_foot_security_policy: "Politique de sécurité"
 pp_foot_licence: "Licence"
 label_skip: "Aller au contenu principal"
-keywords: "à propos de Passphrase, générateur de mots de passe, Diceware, échantillonnage avec rejet, entropie"
+keywords: "à propos de Dicewright, générateur de mots de passe, Diceware, échantillonnage avec rejet, entropie"
 ---
 
-Passphrase produit quatre sortes de secrets : des mots de passe aléatoires, des
+Dicewright produit quatre sortes de secrets : des mots de passe aléatoires, des
 phrases de passe Diceware, des clés longues et des jeux de leurres honeywords.
 Il existe en console web et en outil en ligne de commande, qui partagent une
 seule liste de mots et une seule règle de calcul.
@@ -103,7 +103,7 @@ clavier, et 12,9 bits par mot dans la liste Diceware de 7 776 mots. La console
 affiche ce chiffre pour chaque réglage. Il décrit la méthode : il ne s’applique
 plus dès qu’un résultat est retouché à la main.
 
-## Ce que Passphrase ne fait pas
+## Ce que Dicewright ne fait pas
 
 Il ne conserve, ne synchronise et ne remplit rien automatiquement, et il ne
 dérive ni n’étire de clés. Les jeux de honeywords ne servent que si votre propre

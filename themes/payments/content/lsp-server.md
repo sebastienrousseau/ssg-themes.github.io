@@ -1,5 +1,5 @@
 ---
-title: "remit-lsp: live diagnostics in your editor"
+title: "virel-lsp: live diagnostics in your editor"
 description: "Sample product page for a language server that checks payment data while it is being edited."
 layout: "page"
 date: "2026-01-15T08:00:00+00:00"
@@ -7,8 +7,8 @@ author: "SSG Theme Suite"
 language: "en-GB"
 locale: "en_GB"
 hreflang: "en"
-name: "Remit"
-short_name: "remit"
+name: "Virel"
+short_name: "virel"
 keywords: "ISO 20022, pain.001, payment initiation, sample"
 url: "https://example.com/payments/lsp-server/"
 permalink: "https://example.com/lsp-server/"
@@ -22,7 +22,7 @@ image_alt: "Abstract blue layers, the sample artwork of the Payments theme."
 twitter_card: "summary_large_image"
 twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
 twitter_image_alt: "Abstract blue layers, the sample artwork of the Payments theme."
-twitter_title: "remit-lsp: live diagnostics in your editor"
+twitter_title: "virel-lsp: live diagnostics in your editor"
 twitter_description: "Sample product page for a language server that checks payment data while it is being edited."
 twitter_url: "https://example.com/lsp-server/"
 changefreq: "weekly"
@@ -33,7 +33,7 @@ type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
 webmaster: "hello@example.com"
-item_title: "remit-lsp: live diagnostics in your editor"
+item_title: "virel-lsp: live diagnostics in your editor"
 item_description: "Sample product page for a language server that checks payment data while it is being edited."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
@@ -43,16 +43,16 @@ subtitle: "Diagnostics and payment-rule feedback while a person is still editing
 excerpt: "Sample product page for a language server that checks payment data while it is being edited."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
-brand_name: "Remit"
+brand_name: "Virel"
 brand_url: "https://example.com/"
 og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
 og_image_width: "1200"
 og_image_height: "742"
-storage_prefix: "remit"
+storage_prefix: "virel"
 form_origin: "https://example.com"
-mcp_name: "remit-mcp"
+mcp_name: "virel-mcp"
 mcp_url: "/mcp-server/"
-lsp_name: "remit-lsp"
+lsp_name: "virel-lsp"
 lsp_url: "/lsp-server/"
 mt101_url: "/loader-mt101/"
 xlsx_url: "/loader-xlsx/"
@@ -61,7 +61,7 @@ footer_note: "Example Co. Sample content under the MIT licence: replace it with 
 
 ## What it does
 
-`remit-lsp` speaks the Language Server Protocol. Open a CSV or a pain.001 document in any editor with LSP support and findings appear as you type.
+`virel-lsp` speaks the Language Server Protocol. Open a CSV or a pain.001 document in any editor with LSP support and findings appear as you type.
 
 ## Features
 
@@ -71,4 +71,4 @@ footer_note: "Example Co. Sample content under the MIT licence: replace it with 
 
 ## Setup
 
-Install the package, then point your editor's LSP client at the `remit-lsp` command.
+Install the package, then point your editor's LSP client at the `virel-lsp` command.

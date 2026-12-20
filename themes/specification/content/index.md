@@ -1,6 +1,6 @@
 ---
-name: "Metadata"
-short_name: "Metadata"
+name: "Frontis"
+short_name: "Frontis"
 author: "Your Name"
 language: "en-GB"
 locale: "en_GB"
@@ -62,7 +62,7 @@ news_publication_date: "2026-12-08"
 layout: "index"
 slug: "index"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Metadata documentation"
+banner_alt: "Frontis documentation"
 eyebrow: "Document metadata library"
 headline: "Metadata in, typed values out."
 lead: "Read YAML, TOML and JSON headers in one pass, with limits for untrusted files."
@@ -76,7 +76,7 @@ schema_type: "SoftwareSourceCode"
 <div class="wrap">
 <p class="lilac-label">Document metadata library · v1.0 · Open source</p>
 <h1 id="hero-heading">Metadata in, <em>typed values out.</em></h1>
-<p>Metadata reads the YAML, TOML or JSON block at the top of a document, checks it against the limits you set, and hands back typed values and the untouched body. It ships as a library and a small command-line tool.</p>
+<p>Frontis reads the YAML, TOML or JSON block at the top of a document, checks it against the limits you set, and hands back typed values and the untouched body. It ships as a library and a small command-line tool.</p>
 <div class="actions">
 <a class="primary" href="/getting-started/">Install the library</a>
 <a href="/formats/">See the formats</a>
@@ -210,7 +210,7 @@ schema_type: "SoftwareSourceCode"
 </div>
 <div>
 <p>Install the library in a minute on Linux, macOS or Windows.</p>
-<a class="primary" href="/getting-started/">Install Metadata</a>
+<a class="primary" href="/getting-started/">Install Frontis</a>
 </div>
 </div>
 </section>

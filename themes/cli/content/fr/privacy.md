@@ -1,9 +1,9 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Confidentialité : ni cookie, ni mesure d'audience | Fleet"
-description: "Ce que collecte le site Fleet : ni cookie ni mesure d'audience, un choix de couleurs gardé par votre navigateur, et vos messages si vous en envoyez."
-keywords: "confidentialité fleet, sans cookie, sans mesure d'audience"
+name: "Shoal"
+short_name: "Shoal"
+title: "Confidentialité : ni cookie, ni mesure d'audience | Shoal"
+description: "Ce que collecte le site Shoal : ni cookie ni mesure d'audience, un choix de couleurs gardé par votre navigateur, et vos messages si vous en envoyez."
+keywords: "confidentialité shoal, sans cookie, sans mesure d'audience"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Avis de confidentialité de Fleet"
-lead: "Le site Fleet ne dépose aucun cookie, ne mesure pas l'audience et ne charge rien depuis d'autres hôtes."
-brand_name: "Fleet"
-brand_word: "Fleet"
+headline: "Avis de confidentialité de Shoal"
+lead: "Le site Shoal ne dépose aucun cookie, ne mesure pas l'audience et ne charge rien depuis d'autres hôtes."
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Fleet"
+label_home: "Accueil de Shoal"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -151,11 +151,11 @@ Il reste sur votre appareil ; revenez à System pour l'effacer.
 ## Les messages que vous envoyez
 
 Le [formulaire de contact](/fr/contact/) demande votre nom, votre adresse
-e-mail et un message. Ils parviennent aux mainteneurs de Fleet et ne
+e-mail et un message. Ils parviennent aux mainteneurs de Shoal et ne
 servent qu'à vous répondre.
 
 ## L'outil lui-même
 
-Fleet tourne sur votre machine avec vos propres jetons d'hébergeur Git,
+Shoal tourne sur votre machine avec vos propres jetons d'hébergeur Git,
 que ce site ne voit jamais. La [page sécurité](/fr/security/) explique
 comment l'outil les tient hors des lignes de commande.

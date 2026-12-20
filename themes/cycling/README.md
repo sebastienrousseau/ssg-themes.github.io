@@ -1,62 +1,70 @@
 # Cycling
 
-A site-tier theme for a cycling and training club: a home page with a full-height ride video behind the club crest or a text wordmark and card links to the club's pages, a content page with a banner photograph, and a not-found page, on light and dark tokens gated at WCAG AAA.
+A site-tier theme for cycling clubs: a club bar with five section links and a "Join the club" action, a full-height ride video on the home page, a ride calendar with routes and pace grades, membership tiers, safety and kit pages, news and results, sponsors and a contact page, on light and dark tokens gated at WCAG AAA.
 
 - **Demo:** <https://themes.static-site-generator.com/cycling/>
 - **Licence:** MIT, sample content included
 - **Requires:** ssg 0.0.50+
 - **Tier:** site theme. A live site builds from these layouts and keeps its own brand in its own config and front matter, never in the theme.
 
+The demo club, Vellane Cycling Club, is fictional: its rides, prices, results and sponsors are examples.
+
 ## Layouts
 
 | File | Role |
 | --- | --- |
-| `_layouts/base.html` | The shell: head, CSP, social tags, hreflang, JSON-LD (`SportsOrganization`, `WebSite`, `WebPage`, and `Article` on pages that set `article`), `{{> header}}`, main region, `{{> footer}}` |
-| `_layouts/header.html`, `footer.html` | Corner controls (search slot, video pause, mode); footer with an optional note, policy links and the SSG credit |
-| `_layouts/index.html` | Home: video hero, crest or wordmark, headline, then the page body (the sample puts its cards there) |
-| `_layouts/page.html`, `404.html` | Content page with an optional banner, and the not-found page |
+| `_layouts/base.html` | The shell: head, CSP, social tags, hreflang, JSON-LD (`SportsOrganization`, `WebSite`, `WebPage`, `Article` on pages that set `article`, `BreadcrumbList` on pages that set `crumb`), `{{> header}}`, main region, `{{> footer}}` |
+| `_layouts/header.html` | The club bar (roundel, five links, call to action, search slot, mode control) when `nav_1_label` is set; otherwise the earlier corner controls |
+| `_layouts/footer.html` | Link columns when `footer_columns` is set; otherwise the policy line. Both keep the optional note and the SSG credit |
+| `_layouts/index.html` | Home: video hero with eyebrow, headline, lead, two calls to action, the scroll arrow and the pause button; then the page body |
+| `_layouts/page.html`, `404.html` | Content page with an optional 3:1 banner, and the not-found page |
 | `_layouts/styles.css` | Design tokens and components |
 | `_layouts/main.js`, `theme-init.js` | Mode control and the background video |
 
-`content/` holds seven sample pages and a 404 in English. `assets/_root/` holds the arrow, the banner photographs and the sample video with its poster, published at the root.
+`content/` holds fourteen sample pages and a 404 in English: home, rides, membership, safety, kit, news, sponsors, contact, about, training plans, workout routines and three policy pages.
 
 ## Branding a site with front matter
 
-The layouts read the page's own front matter only, so a site sets these keys on every page (the home page also sets the video keys):
+The layouts read the page's own front matter only, so a site sets these keys on every page (the home page also sets the hero keys):
 
 | Key | Used for | Required |
 | --- | --- | --- |
-| `brand_name` | `og:site_name`, JSON-LD names, the crest link label and caption | yes |
+| `brand_name` | `og:site_name`, JSON-LD names, the bar and crest labels | yes |
 | `brand_alt_name`, `brand_slogan` | JSON-LD `alternateName` and `slogan` | no |
 | `founding_date`, `founding_location` | JSON-LD `foundingDate` and `foundingLocation` | no |
 | `same_as` | One profile URL for JSON-LD `sameAs` | no |
 | `logo_path` | JSON-LD `logo`, a path below the site URL | no |
 | `touch_icon_path` | `apple-touch-icon`, a path below the site root | no |
-| `logo_on_light`, `logo_on_dark`, `logo_width`, `logo_height` | Crest images below the site root; the home hero uses `logo_on_dark` | no |
-| `brand_mark` | Text wordmark shown in the crest link when there is no crest image | no |
+| `logo_on_light`, `logo_on_dark`, `logo_width`, `logo_height` | Crest images for the earlier centred masthead | no |
+| `brand_mark` | Text wordmark: the roundel in the club bar, or the crest when there is no crest image | no |
 | `social_image`, `social_image_width`, `social_image_height`, `social_image_alt` | Open Graph and Twitter card image (absolute URL) | no |
-| `footer_note` | Footer line before the policy links (raw HTML) | no |
-| `video`, `video_src`, `video_poster` | Home video: `video` shows the pause control; the other two are paths below the site root | home only |
-| `arrow_target`, `arrow_label` | Home hero arrow: the id of the element it scrolls to, and its accessible name; the arrow is left out when `arrow_target` is unset | home only |
-
-The sample sets `brand_mark` instead of crest images, and points `social_image` at a stock photograph on cloudcdn.pro.
+| `footer_note` | Footer line (raw HTML) | no |
+| `nav_1_label`/`nav_1_url` to `nav_5_label`/`nav_5_url`, `nav_cta_label`/`nav_cta_url` | The club bar. Without `nav_1_label` the earlier corner controls and centred crest render | no |
+| `footer_columns` | Link columns for the theme's page set (`/rides/`, `/membership/`, `/safety/`, `/kit/`, `/news/`, `/sponsors/`, `/contact/`, `/about/`, `/training-plans/`, `/workout-routines/` and the policy pages) | no |
+| `crumb` | The page's name in the `BreadcrumbList` | no |
+| `form_origin` | An extra `form-action` origin in the CSP, for the contact form's service | no |
+| `video` | Shows the pause control | home only |
+| `video_webm`, `video_mp4`, `video_poster_url` | Home video as full URLs (AV1 WebM, H.264 MP4, poster) | home only |
+| `video_src`, `video_poster` | The earlier single MP4 and poster, as paths below the site root; used when `video_mp4` is unset | home only |
+| `hero_cta_label`/`hero_cta_url`, `hero_cta2_label`/`hero_cta2_url` | The hero's primary and secondary buttons (club bar on) | home only |
+| `arrow_target`, `arrow_label` | Hero arrow: the id it scrolls to and its accessible name; left out when `arrow_target` is unset | home only |
+| `banner_url`, `banner_alt` | Banner as a CDN path stem; the layout adds `-640`, `-1200` and `-1920.webp` | no |
+| `banner` | The earlier banner stem under `assets/images/backgrounds/`; used when `banner_url` is unset | no |
 
 ## The background video
 
-The sample video is one 960x540 H.264 file of 604 KiB with no audio, and the home page first shows its poster, a 35 KB WebP:
+The sample video is a 13.7 second loop with no audio, served from cloudcdn.pro in two encodings at 1920x1080: AV1 in WebM (2.4 MiB, about 1.4 Mbit/s) and H.264 High in MP4 (3.3 MiB, about 2 Mbit/s) for browsers without AV1. The poster is a 1920x1080 WebP of the first frame (91 KiB).
 
-- `main.js` plays the video after the `load` event, and never when the visitor asks for reduced motion or the browser sends Save-Data.
-- Once it plays, a 44px pause button appears beside the mode control (WCAG 2.2.2).
-- It is dimmed to 34 percent brightness, so white text keeps at least 7:1 on every frame.
+- The video is cover-scaled to the viewport, so it needs at least as many pixels as the screen is tall in device pixels. The earlier 960x540 file at 0.36 Mbit/s was stretched two to five times on most screens, which is why it looked soft.
+- `main.js` plays it after the `load` event, and never when the visitor asks for reduced motion or reduced data, or the browser sends Save-Data: those visitors see the poster only. It pauses when reduced motion is switched on mid-visit, and while the hero is off screen.
+- Once it plays, a 44px pause button appears on the video (WCAG 2.2.2).
+- In the club hero the video is dimmed to 72 percent and a scrim adds 56 percent black under the text, so white text keeps at least 7.9:1 on any frame. The earlier hero dims the whole frame to 34 percent.
 
-The CSP allows media from the site's own host only, so `video_src` and `video_poster` are same-origin paths.
-
-## Banner photographs
-
-Pages set `banner` (a file stem under `assets/images/backgrounds/`) and `banner_alt`; the layout loads the 800 and 1600 pixel WebP files by `srcset`.
+The CSP allows images and media from the site's own host and from cloudcdn.pro.
 
 ## Known limits
 
 - **Root-only.** Links and assets use `{{site_path}}`; the gallery build serves them under `/cycling/`.
 - **English only.**
-- **Search.** The generator adds its search button to the slot in the corner controls.
+- **Search.** The generator adds its search button to the slot in the club bar or corner controls.
+- **Edge headers.** The CSP the generator writes to `_headers` for Netlify or Cloudflare has no `media-src`, so a site deployed with those headers must add `media-src 'self' https://cloudcdn.pro` for a CDN video.

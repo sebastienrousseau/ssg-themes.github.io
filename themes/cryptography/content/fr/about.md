@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Qui maintient la bibliothèque de cryptographie | Enclave"
-description: "Qui écrit Enclave, l'exemple de bibliothèque ML-KEM pour Rust, comment ses versions sont numérotées et où sont publiés son code et son API."
+name: "Lattis"
+short_name: "Lattis"
+title: "Qui maintient la bibliothèque de cryptographie | Lattis"
+description: "Qui écrit Lattis, l'exemple de bibliothèque ML-KEM pour Rust, comment ses versions sont numérotées et où sont publiés son code et son API."
 keywords: "à propos, bibliothèque de cryptographie, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "Qui se tient derrière Enclave"
+headline: "Qui se tient derrière Lattis"
 lead: "Une bibliothèque de cryptographie post-quantique dont le code, les vecteurs de test et l'historique des relectures sont publics."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave est un logiciel libre sous licence MIT."
+licence_note: "Lattis est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "encapsulation-de-cle-ml-kem"
 nav_feature_1_title: "ML-KEM"
@@ -64,7 +64,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Enclave"
+label_home: "Accueil de Lattis"
 label_theme: "Thème de couleur :"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -109,11 +109,11 @@ label_what_it_does: "Ce qu'il fait"
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_code_example: "Exemple : un secret partagé en dix lignes de Rust"
-label_in_detail: "Enclave en détail"
+label_in_detail: "Lattis en détail"
 ---
 ## Les mainteneurs
 
-Enclave est relue et publiée par les mainteneurs d'Example Co, une
+Lattis est relue et publiée par les mainteneurs d'Example Co, une
 entreprise fictive qui tient lieu d'équipe réelle dans cet exemple. Les
 modifications de contributeurs extérieurs passent par la même relecture, et
 chaque auteur intégré est crédité dans le dépôt.
@@ -122,14 +122,14 @@ chaque auteur intégré est crédité dans le dépôt.
 
 | Élément | Où |
 | :--- | :--- |
-| Code source (Rust, licence MIT) | [Dépôt du code source d'Enclave](https://example.com/your-library/source/) |
-| Documentation des types et fonctions | [Référence de l'API d'Enclave](https://example.com/your-library/api/) |
+| Code source (Rust, licence MIT) | [Dépôt du code source de Lattis](https://example.com/your-library/source/) |
+| Documentation des types et fonctions | [Référence de l'API de Lattis](https://example.com/your-library/api/) |
 | Modèle de menace et adresse de signalement | La [page sécurité](/fr/security/) |
 | Questions générales | La [page contact](/fr/contact/) |
 
 ## Versions et formats de clés
 
-Enclave suit le versionnage sémantique. Les encodages des clés et des
+Lattis suit le versionnage sémantique. Les encodages des clés et des
 chiffrés suivent FIPS 203 et ne changent pas d'une version à l'autre. Chaque
 changement d'API figure dans l'[historique des versions](/fr/changelog/), et
 les étapes de mise à jour dans le [guide de migration](/fr/migration/).

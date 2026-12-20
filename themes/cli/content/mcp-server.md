@@ -1,7 +1,7 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "MCP server for coding agents, read-only | Fleet"
+name: "Shoal"
+short_name: "Shoal"
+title: "MCP server for coding agents, read-only | Shoal"
 description: "The sample tool's MCP server: your local clones, served read-only to coding agents."
 keywords: "mcp server, coding agent, local repositories, read-only"
 author: "SSG Theme Suite"
@@ -14,12 +14,12 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "MCP server"
 headline: "Your local workspace, served to coding agents"
-lead: "fleet mcp gives an agent every clone on the machine to search and read, without writing anything unless you allow it."
-brand_name: "Fleet"
-brand_word: "Fleet"
+lead: "shoal mcp gives an agent every clone on the machine to search and read, without writing anything unless you allow it."
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ footer_tagline: "Sample content for the CLI theme."
 ## Start it
 
 ```bash
-fleet mcp
+shoal mcp
 ```
 
 Point your MCP client at that command. It speaks MCP over standard input
