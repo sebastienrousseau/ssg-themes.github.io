@@ -1,16 +1,17 @@
-<header class="masthead">
+<header class="site-header masthead">
   <div class="wrap masthead-in">
     <nav class="site-nav nav-left" id="site-nav" aria-label="{{label_nav}}">
       <ul class="nav-list">
-        <li><a href="{{locale_path}}"{{!cur_home}}>{{nav_home}}</a></li>
+        <li><a href="{{locale_path}}{{slug_topics}}/"{{!cur_topics}}>{{nav_topics}}</a></li>
+        <li><a href="{{locale_path}}{{slug_authors}}/"{{!cur_authors}}>{{nav_authors}}</a></li>
         <li><a href="{{locale_path}}{{slug_archive}}/"{{!cur_archive}}>{{nav_archive}}</a></li>
         <li><a href="{{locale_path}}{{slug_about}}/"{{!cur_about}}>{{nav_about}}</a></li>
       </ul>
     </nav>
 
-    <span class="brand">
+    <a class="brand" href="{{locale_path}}"{{!cur_home}}>
       <span class="brand-name">{{name}}</span>
-    </span>
+    </a>
 
     <div class="masthead-tools">
       <button
@@ -44,6 +45,7 @@
         <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
         <span class="theme-icon" aria-hidden="true"></span>
       </button>
+      <a class="btn btn-primary btn-subscribe" href="#subscribe">{{label_subscribe}}</a>
     </div>
   </div>
 </header>

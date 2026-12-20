@@ -33,9 +33,6 @@ label_theme_system: "Système"
 label_light: "Clair"
 label_dark: "Sombre"
 label_crumbs: "Fil d'Ariane"
-label_pager: "Article"
-label_prev: "Précédent"
-label_next: "Suivant"
 label_footer_nav: "Pied de page"
 label_sections: "Sections"
 nf_eyebrow: "404"
@@ -52,13 +49,45 @@ keywords: "archives stablo, articles de magazine"
 eyebrow: "Archives"
 headline: "Tous les articles du magazine"
 lead: "Tous les articles parus, du plus récent au plus ancien, avec leur rubrique et leur auteur."
-layout: "page"
-label_theme_light: "Light"
-label_theme_dark: "Dark"
+layout: "list"
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
+nav_topics: "Rubriques"
+slug_topics: "rubriques"
+cur_topics: ""
+nav_authors: "Auteurs"
+slug_authors: "auteurs"
+cur_authors: ""
+label_subscribe: "S’abonner"
+label_follow: "Suivre"
+label_rss: "Flux RSS"
+label_atom: "Flux Atom"
+label_by_email: "Lettre d’information"
+nl_h: "Les nouveaux articles par e-mail"
+nl_lead: "Recevez chaque nouvel article dans votre boîte de réception le jour de sa parution."
+nl_label: "Adresse e-mail"
+nl_button: "S’abonner"
+nl_note: "Formulaire de démonstration : il n’envoie rien tant que l’adresse de votre prestataire n’est pas indiquée dans newsletter_action."
+newsletter_action: "https://example.com/subscribe"
+list_type: "CollectionPage"
 ---
 
-| Article | Rubrique | Auteur | Date |
-| --- | --- | --- | --- |
-| [Préparer un tirage à partir des commandes](/stablo/fr/posts/preparer-un-tirage/) | Édition | Nora Lindqvist | 21 août 2026 |
-| [Donner de la place aux photos d’un magazine](/stablo/fr/posts/donner-de-la-place-aux-photos/) | Photographie | Nora Lindqvist | 12 août 2026 |
-| [Publier un numéro dans deux langues](/stablo/fr/posts/un-numero-en-deux-langues/) | Rédaction | Inès Moreau | 3 août 2026 |
+## Août 2026
+
+### [Préparer un tirage à partir des commandes](/stablo/fr/posts/preparer-un-tirage/)
+
+Édition · Nora Lindqvist · 21 août 2026 · 2 min de lecture
+
+Calculez le premier tirage d’un magazine à partir des précommandes, des exemplaires réservés et des frais réels.
+
+### [Donner de la place aux photos d’un magazine](/stablo/fr/posts/donner-de-la-place-aux-photos/)
+
+Photographie · Nora Lindqvist · 12 août 2026 · 2 min de lecture
+
+Préparez le cadrage, la légende et le crédit des images d’un reportage pour le papier et le téléphone.
+
+### [Publier un numéro dans deux langues](/stablo/fr/posts/un-numero-en-deux-langues/)
+
+Rédaction · Inès Moreau · 3 août 2026 · 2 min de lecture
+
+Organisez la traduction, les légendes et la relecture d’un numéro de magazine bilingue.
