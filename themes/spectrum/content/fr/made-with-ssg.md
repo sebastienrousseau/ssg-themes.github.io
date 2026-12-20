@@ -2,8 +2,8 @@
 name: "Spectrum"
 short_name: "Spectrum"
 title: "Réalisé avec Static Site Generator | Spectrum"
-description: "Ce site est construit avec Static Site Generator (SSG) et le thème Spectrum."
-keywords: "static site generator, ssg rust, thème spectrum"
+description: "Comment le site Spectrum est construit : Static Site Generator, un formulaire de contact sans code serveur, et les contrôles de chaque construction."
+keywords: "static site generator, thème spectrum, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Réalisé avec Static Site Generator"
-lead: "Comment ce site est construit."
+headline: "Comment le site Spectrum est construit"
+lead: "Des pages Markdown, les gabarits Spectrum et un générateur en Rust."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,15 +74,20 @@ footer_doc_1_label: "Référence"
 footer_doc_2_label: "Moteurs"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Comment ce site est-il construit ?
+## Construit avec SSG
 
-Ce site est généré par
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, avec le thème Spectrum.
+générateur libre écrit en Rust, transforme le Markdown de ce site en HTML
+statique, en anglais et en français, avec des flux et un plan du site.
 
-## Que vérifie la construction ?
+## Un formulaire de contact sans code serveur
 
-Chaque construction vérifie le contraste des couleurs du thème, puis lance
-le contrôle qualité et l'audit du générateur : données structurées, liens,
-métadonnées, accessibilité, politique de sécurité du contenu et
-empreintes Subresource Integrity.
+La page de contact est du HTML simple. Son formulaire envoie vers une
+adresse définie dans l'en-tête de la page, et la politique de sécurité du
+contenu autorise cette seule origine pour l'envoi de formulaires.
+
+## Les contrôles avant publication
+
+Le thème n'est publié que si ses pages passent le contraste AAA en clair
+et en sombre, la vérification des liens, celle des données structurées et
+un budget de poids de page.

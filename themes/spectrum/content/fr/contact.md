@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Contact | Spectrum"
-description: "Envoyez une question ou un avis sur l'outil audio d'exemple."
-keywords: "contact, assistance, avis"
+title: "Écrire à l'équipe de l'outil audio | Spectrum"
+description: "Posez à l'équipe Spectrum une question sur l'enregistrement, les moteurs ou les rapports, ou signalez un bogue. La sécurité passe par une adresse privée."
+keywords: "contacter spectrum, assistance outil audio, rapport de bogue"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Prendre contact"
-lead: "Questions, avis et rapports de bogue sont les bienvenus."
+headline: "Écrire à l'équipe Spectrum"
+lead: "Une question sur l'enregistrement, les moteurs ou les rapports, ou quelque chose qui ne marche pas."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -75,9 +75,12 @@ footer_doc_2_label: "Moteurs"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 form_action: "https://example.com/contact"
 ---
-- **Bogues et demandes de fonctionnalités :** utilisez le formulaire
-  ci-dessous, ou le suivi des tickets lié depuis le
+- **Bogues :** indiquez la commande en échec, le `ENGINE` choisi et le
+  format audio. Ne collez jamais de clé d'API et n'envoyez pas
+  d'enregistrement.
+- **Demandes de fonctionnalité :** utilisez le formulaire ci-dessous ou
+  le suivi des tickets lié depuis le
   [code source](https://example.com/source/).
 - **Problèmes de sécurité :** écrivez à security@example.com, comme
-  l'explique la [page sécurité](/security/). N'utilisez pas ce formulaire.
-- **Pour tout le reste :** utilisez le formulaire ci-dessous.
+  l'explique la
+  [page sécurité](/fr/security/#comment-signaler-une-vulnerabilite).

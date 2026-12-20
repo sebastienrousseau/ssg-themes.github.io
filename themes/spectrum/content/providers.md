@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Providers | Spectrum"
+title: "Speech engines: local, remote and hybrid | Spectrum"
 description: "The processing engines the sample tool can use: local, remote and hybrid."
 keywords: "speech engine, local transcription, remote speech service"
 author: "SSG Theme Suite"

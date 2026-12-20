@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Features | Spectrum"
+title: "Features: capture, transcription, analysis | Spectrum"
 description: "What the sample tool does: capture, speech to text, signal analysis, reports, export and a local dashboard."
 keywords: "audio capture, transcription, loudness, spectrum, audio report, export"
 author: "SSG Theme Suite"

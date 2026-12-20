@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Accessibility | Spectrum"
-description: "Spectrum · The accessibility target of this site and how to report a barrier."
-keywords: "accessibility statement, wcag"
+title: "Accessibility statement for the audio site | Spectrum"
+description: "How the Spectrum site meets WCAG AAA contrast in light and dark, needs no sound to use, and how to report a barrier on a page or in the form."
+keywords: "spectrum accessibility, wcag aaa, accessible contact form"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Accessibility statement"
-lead: "What this site aims for, and how to tell us when it falls short."
+headline: "Spectrum accessibility statement"
+lead: "How this audio tool's site works for people who browse by keyboard, screen reader or zoom."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,17 +74,27 @@ footer_doc_1_label: "Reference"
 footer_doc_2_label: "Providers"
 footer_tagline: "Sample content for the Spectrum theme."
 ---
-## Target
+## Contrast
 
-This site aims to meet WCAG 2.2 at level AA, with text contrast at level
-AAA, in light and dark modes.
+Every text and control colour on the Spectrum site passes WCAG 2.2 level
+AAA contrast, in the light scheme and in the dark one. The theme's checks
+measure the painted colours in a browser, so a change that drops a ratio
+fails the build.
 
-## What we do
+## A site about sound that does not need it
 
-The theme keeps a skip link, visible focus, 44px touch targets and a menu
-that works without JavaScript.
+No page plays audio or video. Commands, settings and engine choices are
+text and tables that a screen reader reads in order, and every page
+reflows to one column on a narrow screen or at high zoom.
 
-## Report a barrier
+## The contact form
 
-Use the [contact page](/contact/) and say which page and what got in the
-way.
+Each field has a visible label, the email field says what the address is
+used for, and the browser flags an empty required field before anything
+is sent.
+
+## Tell us about a barrier
+
+Write through the [contact form](/contact/) with the page address and
+what stopped you. If the form itself is the barrier, email
+hello@example.com.

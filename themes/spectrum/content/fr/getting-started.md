@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Premiers pas | Spectrum"
+title: "Premiers pas : installer, enregistrer, analyser | Spectrum"
 description: "Installez l'outil d'exemple, enregistrez un premier extrait et lisez son rapport."
 keywords: "installer outil audio, première transcription, premiers pas"
 author: "SSG Theme Suite"
@@ -97,4 +97,4 @@ spectrum analyse talk.wav --report
 ```
 
 Le rapport s'ouvre depuis `reports/talk.html`. La
-[référence](/documentation/) liste chaque commande et option.
+[référence](/fr/documentation/) liste chaque commande et option.

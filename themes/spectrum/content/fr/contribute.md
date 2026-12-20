@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Contribuer | Spectrum"
-description: "Comment contribuer du code, de la documentation ou des traductions au projet d'exemple."
-keywords: "contribuer, pull request, environnement de développement"
+title: "Contribuer au code, aux docs et aux traductions | Spectrum"
+description: "Comment préparer Spectrum avec Python, tester avec vos propres extraits, ajouter un moteur vocal et proposer une demande de fusion ciblée."
+keywords: "contribuer à spectrum, python, moteur vocal"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Aidez à améliorer le projet"
-lead: "Les changements courts et ciblés sont les plus faciles à relire."
+headline: "Contribuer à Spectrum"
+lead: "Le code, la documentation et les traductions passent tous par la même relecture."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,17 +74,25 @@ footer_doc_1_label: "Référence"
 footer_doc_2_label: "Moteurs"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Préparer l'environnement
+## Avant votre premier changement
 
-Clonez le dépôt, installez les dépendances de développement et lancez les
-tests avant de modifier quoi que ce soit.
+Clonez les sources, créez un environnement virtuel avec Python 3.10 ou
+plus récent, installez les dépendances de développement et lancez les
+tests. Testez avec de courts extraits que vous avez enregistrés
+vous-même ; ne versionnez jamais la voix de quelqu'un d'autre.
 
-## Proposer un changement
+## Ajouter un moteur
 
-Limitez chaque changement à un seul objectif, ajoutez un test quand le
-comportement change, et décrivez le quoi et le pourquoi dans la demande de
-fusion.
+Un nouveau [moteur](/fr/providers/) garde l'audio sur la machine tant que
+la personne ne l'a pas choisi, et lit sa clé dans `.env` et nulle part
+ailleurs.
 
-## Signaler un problème de sécurité
+## Les demandes de fusion
 
-Pas en public : voir la [page sécurité](/security/#how-do-i-report-a-vulnerability).
+Limitez chaque demande à un seul objet, ajoutez un test quand le
+comportement change et expliquez ce qui a changé et pourquoi.
+
+## Les problèmes de sécurité
+
+Signalez-les en privé, comme l'explique la
+[page sécurité](/fr/security/#comment-signaler-une-vulnerabilite).

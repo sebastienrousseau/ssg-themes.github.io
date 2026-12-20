@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Terms | Spectrum"
-description: "Spectrum · Terms of use for this site and the sample content."
-keywords: "terms of use"
+title: "Terms of use for the audio tool demo | Spectrum"
+description: "The terms of the Spectrum sample site: illustrative commands and engines, no audio processed by the site, and the MIT licence for the theme."
+keywords: "spectrum terms of use, mit licence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Terms of use"
-lead: "Plain terms for a sample site."
+headline: "Spectrum terms of use"
+lead: "What you can expect from a demo site for an audio tool, and what you may reuse."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,12 +74,25 @@ footer_doc_1_label: "Reference"
 footer_doc_2_label: "Providers"
 footer_tagline: "Sample content for the Spectrum theme."
 ---
-## This site
+## What these pages are
 
-The content is provided as is, for information. A real site replaces this
-page with its own terms.
+The Spectrum pages describe a sample audio and signal tool. Its commands,
+settings, engines and figures illustrate a product page; none of them is
+a working download, and the repository on example.com is a placeholder.
 
-## The sample content
+## Recordings and engines
 
-The text and layouts of the Spectrum theme are available under the MIT
-licence.
+Nothing on this site records, uploads or processes audio. The remote
+engines on the providers page are a category, not a named service, so no
+third-party terms apply to a visit.
+
+## Licence of the theme
+
+The Spectrum layouts, styles and sample copy are released under the MIT
+licence. Reuse them for your own audio product and keep the licence
+notice with the files.
+
+## Fictional names
+
+Spectrum as a product, and its publisher Example Co, are invented for
+this demo.

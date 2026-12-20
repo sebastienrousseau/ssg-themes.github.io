@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Accessibilité | Spectrum"
-description: "Spectrum · L'objectif d'accessibilité de ce site et comment signaler un obstacle."
-keywords: "déclaration d'accessibilité, wcag"
+title: "Déclaration d'accessibilité du site audio | Spectrum"
+description: "Comment le site Spectrum atteint le contraste WCAG AAA en clair et en sombre, s'utilise sans le son, et comment signaler un obstacle."
+keywords: "accessibilité spectrum, wcag aaa, formulaire accessible"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité"
-lead: "Ce que vise ce site, et comment nous dire quand il n'y parvient pas."
+headline: "Déclaration d'accessibilité de Spectrum"
+lead: "Comment le site de cet outil audio fonctionne pour les personnes qui naviguent au clavier, au lecteur d'écran ou avec un zoom."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,17 +74,28 @@ footer_doc_1_label: "Référence"
 footer_doc_2_label: "Moteurs"
 footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
-## Objectif
+## Le contraste
 
-Ce site vise le niveau AA des WCAG 2.2, avec un contraste du texte de
-niveau AAA, en mode clair comme en mode sombre.
+Chaque couleur de texte et de commande du site Spectrum atteint le
+contraste WCAG 2.2 de niveau AAA, en mode clair comme en mode sombre. Les
+contrôles du thème mesurent les couleurs affichées dans un navigateur :
+un changement qui fait chuter un ratio bloque la construction.
 
-## Ce que nous faisons
+## Un site sur le son qui n'en a pas besoin
 
-Le thème garde un lien d'évitement, un focus visible, des cibles tactiles
-de 44 px et un menu qui fonctionne sans JavaScript.
+Aucune page ne joue d'audio ni de vidéo. Les commandes, les réglages et
+le choix des moteurs sont du texte et des tableaux qu'un lecteur d'écran
+lit dans l'ordre, et chaque page passe sur une seule colonne sur un écran
+étroit ou avec un fort zoom.
+
+## Le formulaire de contact
+
+Chaque champ porte une étiquette visible, le champ e-mail indique à quoi
+sert l'adresse, et le navigateur signale un champ obligatoire vide avant
+tout envoi.
 
 ## Signaler un obstacle
 
-Utilisez la [page contact](/contact/) en indiquant la page et ce qui vous
-a gêné.
+Écrivez par le [formulaire de contact](/fr/contact/) en indiquant
+l'adresse de la page et ce qui vous a bloqué. Si le formulaire est
+lui-même l'obstacle, écrivez à hello@example.com.

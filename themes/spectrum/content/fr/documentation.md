@@ -1,8 +1,8 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Référence | Spectrum"
-description: "Chaque commande et réglage de l'outil d'exemple."
+title: "Référence des commandes et des réglages | Spectrum"
+description: "Chaque commande de Spectrum, de record et transcribe à report, export et serve, et les réglages .env qui choisissent le moteur et le dossier de sortie."
 keywords: "commandes outil audio, configuration, référence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -92,6 +92,6 @@ Les réglages viennent d'un fichier `.env` dans le dossier de travail :
 
 | Réglage | Défaut | Sens |
 | :--- | :--- | :--- |
-| `ENGINE` | `local` | Le [moteur](/providers/) qui transcrit |
+| `ENGINE` | `local` | Le [moteur](/fr/providers/) qui transcrit |
 | `ENGINE_KEY` | aucune | Clé d'API d'un moteur distant |
 | `OUTPUT_DIR` | `reports` | Où les résultats sont écrits |

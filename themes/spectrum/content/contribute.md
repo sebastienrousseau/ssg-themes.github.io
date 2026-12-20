@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Contributing | Spectrum"
-description: "How to contribute code, documentation or translations to the sample project."
-keywords: "contribute, pull request, development setup"
+title: "Contributing code, docs and translations | Spectrum"
+description: "How to set up Spectrum with Python, test with your own short clips, add a speech engine and send a focused pull request to the sample project."
+keywords: "contribute to spectrum, python, speech engine"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Help improve the project"
-lead: "Small, focused changes are the easiest to review."
+headline: "Contribute to Spectrum"
+lead: "Code, documentation and translations all go through the same review."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -74,16 +74,23 @@ footer_doc_1_label: "Reference"
 footer_doc_2_label: "Providers"
 footer_tagline: "Sample content for the Spectrum theme."
 ---
-## Set up
+## Before your first change
 
-Clone the repository, install the development requirements and run the
-tests before you change anything.
+Clone the source, create a virtual environment with Python 3.10 or newer,
+install the development requirements and run the tests. Test with short
+clips you recorded yourself; never commit someone else's voice.
 
-## Make a change
+## Adding an engine
 
-Keep each change to one purpose, add a test when behaviour changes, and
-describe what and why in the pull request.
+A new [provider](/providers/) keeps audio on the machine until the user
+selects it, and reads its key from `.env` and nowhere else.
 
-## Report a security problem
+## Pull requests
 
-Not in public: see the [security page](/security/#how-do-i-report-a-vulnerability).
+Keep each pull request to one purpose, add a test when behaviour changes
+and say what changed and why.
+
+## Security problems
+
+Report them in private, as the
+[security page](/security/#how-do-i-report-a-vulnerability) explains.

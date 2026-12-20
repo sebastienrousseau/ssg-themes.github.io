@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Questions fréquentes | Spectrum"
+title: "Questions fréquentes sur l'outil audio | Spectrum"
 description: "Des réponses courtes sur l'outil audio d'exemple : formats, moteurs, confidentialité et coût."
 keywords: "faq outil audio, formats pris en charge, transcription hors ligne"
 author: "SSG Theme Suite"
@@ -13,7 +13,7 @@ translation_key: "faqs"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
-headline: "Questions fréquentes"
+headline: "Questions sur Spectrum"
 lead: "Les réponses courtes d'abord ; chacune renvoie à la page détaillée."
 nav_faqs: "true"
 brand_name: "Spectrum"
@@ -77,11 +77,11 @@ footer_tagline: "Contenu d'exemple du thème Spectrum."
 ---
 ## Quels formats audio lit-il ?
 
-WAV, FLAC, MP3 et Ogg. Voir les [fonctionnalités](/features/).
+WAV, FLAC, MP3 et Ogg. Voir les [fonctionnalités](/fr/features/).
 
 ## Fonctionne-t-il hors ligne ?
 
-Oui, avec le moteur local. Voir les [moteurs](/providers/).
+Oui, avec le moteur local. Voir les [moteurs](/fr/providers/).
 
 ## Puis-je l'utiliser depuis un script ?
 

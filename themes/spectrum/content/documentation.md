@@ -1,8 +1,8 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Reference | Spectrum"
-description: "Every command and configuration setting of the sample tool."
+title: "Commands and configuration reference | Spectrum"
+description: "Every Spectrum command, from record and transcribe to report, export and serve, and the .env settings that choose the engine and output folder."
 keywords: "audio tool commands, configuration, reference"
 author: "SSG Theme Suite"
 date: "2026-12-08"

@@ -1,9 +1,9 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Contact | Spectrum"
-description: "Send a question or feedback about the sample audio tool."
-keywords: "contact, support, feedback"
+title: "Contact the team behind the audio tool | Spectrum"
+description: "Ask the Spectrum team about recording, transcription engines or reports, or report a bug. Security problems go to a private address."
+keywords: "contact spectrum, audio tool support, bug report"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Get in touch"
-lead: "Questions, feedback and bug reports are all welcome."
+headline: "Contact the Spectrum team"
+lead: "Ask about recording, engines or reports, or tell us what broke."
 brand_name: "Spectrum"
 brand_word: "spectrum"
 app_id: "app"
@@ -75,8 +75,9 @@ footer_doc_2_label: "Providers"
 footer_tagline: "Sample content for the Spectrum theme."
 form_action: "https://example.com/contact"
 ---
-- **Bugs and feature requests:** use the form below, or the issue tracker
-  linked from the [source code](https://example.com/source/).
+- **Bugs:** name the command that failed, the `ENGINE` you set and the
+  audio format. Never paste an API key, and do not send recordings.
+- **Feature requests:** use the form below, or the issue tracker linked
+  from the [source code](https://example.com/source/).
 - **Security problems:** email security@example.com, as the
-  [security page](/security/) explains. Do not use this form.
-- **Anything else:** use the form below.
+  [security page](/security/#how-do-i-report-a-vulnerability) explains.
