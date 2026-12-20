@@ -1,6 +1,6 @@
 ---
 name: "Relay"
-title: "À propos : Relay"
+title: "À propos de Relay | Thème de rapport de diagnostic"
 description: "Les principes de mesure locale et de traçabilité des preuves qui sous-tendent le thème de diagnostic Relay."
 author: "SSG Theme Suite"
 date: "2026-09-16"
@@ -44,7 +44,10 @@ slug_about: "a-propos"
 slug_contact: "contact"
 contact_email: "hello@example.com"
 translation_key: "about"
-keywords: "à propos Relay, design outil de diagnostic"
+keywords: "à propos de Relay, rapport de diagnostic, serveur MCP"
+label_skip: "Aller au contenu principal"
+label_credit: "Conçu à Londres. Construit avec"
+label_and: "et"
 ---
 
 ## Une mesure qui se vérifie
@@ -52,3 +55,9 @@ keywords: "à propos Relay, design outil de diagnostic"
 Chaque chiffre affiché renvoie à la requête qui l'a produit. Le barème, les
 phases et les preuves occupent la même page, pour qu'un lecteur puisse remonter
 d'un verdict jusqu'aux octets échangés.
+
+## Des données à remplacer
+
+Les chiffres de la démonstration sont illustratifs et signalés comme tels.
+Remplacez-les par les mesures produites par votre propre outil de
+vérification, et indiquez la méthode qui les a obtenues.

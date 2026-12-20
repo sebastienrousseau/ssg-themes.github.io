@@ -1,5 +1,5 @@
 ---
-title: "Contact : Relay"
+title: "Contacter Relay | Questions sur un rapport de diagnostic"
 description: "Comment joindre l'équipe Relay au sujet d'un serveur ou d'un connecteur, ce qu'il faut joindre et les délais de réponse."
 keywords: "contact Relay, demandes"
 layout: "contact"
@@ -51,6 +51,9 @@ label_form_email: "Adresse e-mail"
 label_form_email_hint: "Utilisée uniquement pour répondre à ce message."
 label_form_message: "Message"
 label_form_send: "Envoyer le message"
+label_skip: "Aller au contenu principal"
+label_credit: "Conçu à Londres. Construit avec"
+label_and: "et"
 ---
 
 ## Nous écrire
