@@ -828,3 +828,44 @@ a:where(.vendor-name, .evidence-link) {
   .contact-form .g-recaptcha { transform: scale(0.88); transform-origin: 0 0; }
 }
 .contact-form-note { margin-block-start: 1.25rem; color: var(--ink-muted); font-size: var(--step--1); }
+
+/* The practice home page's sample diary: the code window's frame holding
+   a list of filing dates instead of commands. Same tokens as the code
+   window, so its text pairs keep the window's contrast. */
+.diary { margin: 0; padding: 0; list-style: none; }
+.diary-row {
+  display: grid;
+  grid-template-columns: 7.5rem minmax(0, 1fr);
+  gap: 0.25rem 1rem;
+  padding: 1rem 1.1rem;
+  border-block-end: 1px solid var(--edge);
+}
+.diary-row:last-child { border-block-end: 0; }
+.diary-when { grid-row: span 2; color: var(--code-plain); font-weight: 600; font-variant-numeric: tabular-nums; }
+.diary-what { color: var(--code-plain); font-weight: 500; }
+.diary-note { color: var(--code-comment); font-size: var(--step--1); }
+@media (max-width: 30rem) {
+  .diary-row { grid-template-columns: minmax(0, 1fr); }
+  .diary-when { grid-row: auto; }
+}
+
+/* Six services read as two rows of three, never four and two. */
+.service-tiles { grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); }
+@media (min-width: 64rem) { .service-tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+/* beonux glyphs are drawn at a 1.5 stroke; keep it in the header. */
+.panel-icon svg { width: 20px; height: 20px; }
+.panel-icon svg,
+.nav-toggle svg,
+.nav-disclosure svg,
+.theme-toggle svg { stroke-width: 1.5; }
+
+/* Contact details on the contact page: a definition list of channels. */
+.content-body .contact-list { display: grid; gap: 1rem; margin: 1.618rem 0 2.618rem; padding: 0; }
+.content-body .contact-list div { display: grid; gap: 0.25rem; padding-block-end: 1rem; border-block-end: 1px solid var(--line-soft); }
+.content-body .contact-list dt { font-weight: 600; color: var(--ink); }
+.content-body .contact-list dd { margin: 0; color: var(--ink-soft); }
+.content-body .contact-list a { display: inline-flex; align-items: center; min-block-size: 2.75rem; }
+
+/* A call to action under a tile grid keeps clear of the last row. */
+.tiles + .cta-row { margin-block-start: 2.618rem; }

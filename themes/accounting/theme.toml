@@ -4,7 +4,7 @@
 name = "Accounting"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Bank-statement parser theme on the PRISM design: mega-menu navigation, a product home page and long-form content pages."
+description = "Accountancy practice theme on the PRISM design: a services mega-menu, a home page with a filing diary, service pages with FAQs, pricing and contact."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/accounting/"
 
@@ -19,12 +19,12 @@ origin = "https://example.com"
 budget_kb = 160
 transfer_budget_kb = 1024
 allowed_origins = [
-  "example.com",              # sample origin in JSON-LD, links and samples
+  "example.com",              # sample origin and email in JSON-LD, links and samples
   "cloudcdn.pro",             # every image (the social card)
 ]
 
-tags = ["product","developer-tools","finance","dark-mode","json-ld"]
-features = ["dark-mode","json-ld","wcag-aaa","mega-menu"]
+tags = ["accounting","small-business","finance","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","mega-menu","faq"]
 
 [[authors]]
 name = "SSG Theme Suite"

@@ -1,9 +1,9 @@
 ---
-title: "Privacy: no cookies, no analytics | Accounting"
-description: "This site sets no cookies, runs no analytics and has no forms. What your browser keeps locally, and what the library does with your statements."
-keywords: "privacy, no cookies, no analytics"
+title: "Privacy notice: website and client records | Accounting"
+description: "What the Accounting sample site stores (nothing about you on our side), what a real practice would explain about client records, and your rights."
+keywords: "privacy notice, accountant privacy, client records, UK GDPR, no cookies"
 author: "SSG Theme Suite"
-date: "2026-12-08"
+date: "2026-12-20"
 layout: "page"
 language: "en-GB"
 hreflang: "en"
@@ -14,54 +14,68 @@ name: "Accounting"
 short_name: "Accounting"
 schema: "page"
 changefreq: "monthly"
-news_publication_date: "2026-12-08"
+news_publication_date: "2026-12-20"
 eyebrow: "Privacy"
-headline: "Privacy: no cookies, no analytics, no forms"
-subtitle: "What the site keeps in your browser, and what the library does with your statements."
-last_reviewed: "2026-12-08"
+headline: "Privacy notice"
+subtitle: "This website collects nothing about you. Here is what it stores on your own device, and what a practice would say about client records."
+last_reviewed: "2026-12-20"
 banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
-item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
-last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
+item_pub_date: "Sun, 20 Dec 2026 08:00:00 +0000"
+last_build_date: "Sun, 20 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
 brand_name: "Accounting"
 site_origin: "https://example.com"
 social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
-publisher_type: "Organization"
-publisher_name: "Example Co"
-publisher_url: "https://example.com/"
-app_id: "app"
-app_description: "A sample library, CLI and REST API that read ISO 20022 camt.052, camt.053 and camt.054 bank statements, find entries by return reason code and generate reversing entries validated against the ISO 20022 XSD."
-app_language: "Python"
-app_license: '["https://opensource.org/licenses/MIT"]'
-repo_url: "https://example.com/source"
-repo_label: "Source"
-package_url: "https://example.com/packages/yourlib/"
-package_label: "Package index"
-footer_status: "Open source · MIT"
+business_type: "AccountingService"
+business_description: "A fictional accountancy practice for small businesses, used as sample content: bookkeeping, VAT, year-end accounts, tax returns, payroll and advisory on fixed monthly fees."
+business_email: "hello@example.com"
+business_phone: "+44 20 7946 0321"
+business_street: "Sample House, 1 Example Street"
+business_locality: "Anytown"
+business_country: "GB"
+business_area: "United Kingdom"
+business_hours: "Mo-Fr 09:00-17:30"
+price_range: "££"
+footer_status: "Sample practice · not a real firm"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "Example Co"
+copyright_holder: "Accounting (sample)"
 licence_note: "Sample content under the MIT licence."
-bookmark_key: "statement:bookmarks"
+bookmark_key: "accounting:bookmarks"
 ---
-## The website
+## This website
 
-This is a static site. It sets no cookies, runs no analytics or tracking
-scripts and has no forms. Your hosting provider processes the request your
-browser makes, including its IP address, to deliver the page. Images load
-from an image CDN.
+The site sets no cookies, runs no analytics and loads nothing from
+advertising or tracking services. Pages are plain files served as they
+are, with nothing recorded about you by the pages themselves.
 
-Three controls remember your choice in your browser's local storage: the
-colour mode, the reduced-motion switch and the "Save page" bookmarks. The
-values stay on your device and are never sent to the site; clearing the
-site's data in your browser removes them.
+Two settings are kept in your own browser’s storage and never sent to
+us: the colour mode you choose in the footer, and the pages you mark with
+Save page. Clearing your browser’s site data removes both.
 
-## The library
+The only image, the card shown when a page is shared on social media,
+is hosted on cloudcdn.pro. Your browser does not fetch it when you read
+a page; the service that shows the shared link does.
 
-Accounting runs where you install it. Parsing, filtering, validation and
-reversal happen in your process, against schemas bundled with the
-package; the library sends your statements nowhere.
+## Client records (sample wording)
 
-Questions about privacy go to
-[hello@example.com](mailto:hello@example.com).
+A real practice would explain here, under UK GDPR, which records it
+keeps for clients, why, and for how long. As a sample: client
+bookkeeping and tax records are kept for the period the law requires,
+usually at least six years after the end of the tax year or accounting
+period they relate to, and are shared only with HMRC, Companies House,
+pension providers and others the client authorises.
+
+## Your rights
+
+Under UK data protection law you can ask what personal data an
+organisation holds about you, have it corrected, and in some cases have
+it deleted. Complaints can be made to the Information Commissioner’s
+Office.
+
+## Contact
+
+Questions about this notice: [hello@example.com](mailto:hello@example.com),
+a sample address. The [contact page](/contact/) lists the other sample
+details.

@@ -94,7 +94,9 @@ publish_missing_layout_assets() {
 # Pages renamed inside a theme, as old:new paths under public/. Their old
 # URLs were deployed, so each keeps a stub that sends readers on. Blog's
 # posts had Quill's slugs until 2026-12-20. The made-with-ssg credit pages
-# took the slug sebastienrousseau.com uses on 2026-12-20. Pages of retired
+# took the slug sebastienrousseau.com uses on 2026-12-20. Accounting's
+# bank-statement parser pages became an accountancy practice's on
+# 2026-12-20. Pages of retired
 # themes are listed in scripts/retired-pages.txt instead.
 PAGE_REDIRECTS=(
   consulting/projects:consulting/services
@@ -118,6 +120,12 @@ PAGE_REDIRECTS=(
   science/fr/made-with-ssg:science/fr/fait-avec-static-site-generator
   opensource/made-with-ssg:opensource/made-with-static-site-generator
   club/rides:club/cycling
+  accounting/features:accounting/services
+  accounting/getting-started:accounting/contact
+  accounting/camt-053:accounting/bookkeeping
+  accounting/documentation:accounting/services
+  accounting/ecosystem:accounting/services
+  accounting/security:accounting/privacy
 )
 
 # A noindex stub at public/<old>/ that sends readers to public/<new>/,

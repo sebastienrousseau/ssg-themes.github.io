@@ -1,9 +1,9 @@
 ---
-title: "Accessibility statement | Accounting"
-description: "How this site is built to be accessible: semantic markup, keyboard navigation, light and dark modes, and an automated audit on every build."
-keywords: "accessibility, WCAG, keyboard navigation, dark mode"
+title: "Accessibility statement for this website | Accounting"
+description: "How the Accounting sample site meets WCAG 2.2 AAA: contrast checked in light and dark modes, keyboard access, reduced motion and how to report a problem."
+keywords: "accessibility statement, WCAG 2.2 AAA, keyboard access, reduced motion"
 author: "SSG Theme Suite"
-date: "2026-12-08"
+date: "2026-12-20"
 layout: "page"
 language: "en-GB"
 hreflang: "en"
@@ -14,54 +14,69 @@ name: "Accounting"
 short_name: "Accounting"
 schema: "page"
 changefreq: "monthly"
-news_publication_date: "2026-12-08"
+news_publication_date: "2026-12-20"
 eyebrow: "Accessibility"
-headline: "Accessibility of the Accounting website"
-subtitle: "What the site does for accessibility, and how to report a problem."
-last_reviewed: "2026-12-08"
+headline: "Accessibility statement for the Accounting site"
+subtitle: "Tax and payroll information should be readable by everyone. Here is what this site does about it."
+last_reviewed: "2026-12-20"
 banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
-item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
-last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
+item_pub_date: "Sun, 20 Dec 2026 08:00:00 +0000"
+last_build_date: "Sun, 20 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
 brand_name: "Accounting"
 site_origin: "https://example.com"
 social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
-publisher_type: "Organization"
-publisher_name: "Example Co"
-publisher_url: "https://example.com/"
-app_id: "app"
-app_description: "A sample library, CLI and REST API that read ISO 20022 camt.052, camt.053 and camt.054 bank statements, find entries by return reason code and generate reversing entries validated against the ISO 20022 XSD."
-app_language: "Python"
-app_license: '["https://opensource.org/licenses/MIT"]'
-repo_url: "https://example.com/source"
-repo_label: "Source"
-package_url: "https://example.com/packages/yourlib/"
-package_label: "Package index"
-footer_status: "Open source · MIT"
+business_type: "AccountingService"
+business_description: "A fictional accountancy practice for small businesses, used as sample content: bookkeeping, VAT, year-end accounts, tax returns, payroll and advisory on fixed monthly fees."
+business_email: "hello@example.com"
+business_phone: "+44 20 7946 0321"
+business_street: "Sample House, 1 Example Street"
+business_locality: "Anytown"
+business_country: "GB"
+business_area: "United Kingdom"
+business_hours: "Mo-Fr 09:00-17:30"
+price_range: "££"
+footer_status: "Sample practice · not a real firm"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "Example Co"
+copyright_holder: "Accounting (sample)"
 licence_note: "Sample content under the MIT licence."
-bookmark_key: "statement:bookmarks"
+bookmark_key: "accounting:bookmarks"
 ---
-## What the site does
+This statement covers the Accounting sample website. The site aims to
+meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AAA,
+and the theme it is built on is tested against that level before each
+release.
 
-This site uses semantic HTML with one heading per page and landmarks for
-the header, navigation, main content and footer. A skip link leads to the
-main content, the menu works from the keyboard, and the colour theme
-follows the system setting, with a control to choose light or dark and
-another to reduce motion.
+## What is tested
 
-## How it is checked
+- **Contrast.** Text and its background meet the AAA ratio of 7:1 in
+  both the light and the dark colour modes, measured on the rendered
+  pages.
+- **Keyboard.** Every link, menu and button, including the Services
+  menu and the question lists, can be reached and used with a keyboard,
+  with a visible focus outline.
+- **Reflow.** Pages reflow to a single column down to 320 pixels wide
+  without horizontal scrolling, and tables scroll within their own box.
+- **Motion.** Animation stops when your device asks for reduced motion,
+  and the Reduce motion switch in the footer stops it on any device.
+- **Structure.** Each page has one main heading, headings in order and
+  landmarks for the header, navigation, main content and footer.
 
-Every build runs the `ssg audit` gates, which include accessibility
-checks, and the build fails on a finding. Text in the light and dark
-colour modes, the camt.053 tables and code samples included, is checked
-against the WCAG AAA contrast ratio.
+## Plain language
 
-## Reporting a problem
+Tax rules are hard enough. We write each page in short sentences, explain
+terms such as payments on account the first time they appear, and put
+deadlines in tables rather than paragraphs.
 
-If something on the site does not work for you, write to
-[hello@example.com](mailto:hello@example.com) and say which page and what
-happened.
+## Known limits
+
+Tables of deadlines are wide on small screens and scroll sideways inside
+their frame. If anything else gets in your way, please tell us.
+
+## Report a problem
+
+Email [hello@example.com](mailto:hello@example.com) (a sample address)
+with the page address and what went wrong. See also how this site
+handles your data on the [privacy page](/privacy/).
