@@ -87,3 +87,14 @@ of an investment can fall as well as rise.
 
 Have this page reviewed by your compliance and legal advisers before you
 publish.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Is Investment a real firm?</summary><div class="faq-answer"><p>No. It is a fictional firm made to show the Investment theme. It manages no fund and offers no product or service.</p></div></details>
+    <details class="faq-item"><summary>Is this an offer or a recommendation?</summary><div class="faq-answer"><p>No. Nothing on these pages invites you to buy or sell a security or a fund interest, and nothing here is investment, legal, tax or accounting advice.</p></div></details>
+    <details class="faq-item"><summary>Are the figures and companies real?</summary><div class="faq-answer"><p>No. They are illustrative only. Read any return figure together with the risk warnings, and remember that the value of an investment can fall as well as rise.</p></div></details>
+    <details class="faq-item"><summary>Who is a real site of this kind for?</summary><div class="faq-answer"><p>The firm states it here, for example professional investors only, together with the regulator that authorises it and its reference number.</p></div></details>
+    <details class="faq-item"><summary>Where would complaints and privacy notices go?</summary><div class="faq-answer"><p>A real firm links its complaints procedure, privacy notice and cookie notice from this page. The sample firm has none.</p></div></details>
+  </div>
+</section>

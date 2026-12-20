@@ -86,3 +86,14 @@ elle-même défile de côté.
 Rien. Ce sont des valeurs de remplissage, dimensionnées pour paraître
 plausibles dans la mise en page. Remplacez-les par les vôtres avant la mise
 en ligne, ainsi que les noms des offres.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions ? Réponses.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Ces prix sont-ils réels ?</summary><div class="faq-answer"><p>Non. Les offres et les prix appartiennent à un produit fictif et ne servent qu'à montrer la mise en page. Remplacez-les, avec les noms des offres, par les vôtres.</p></div></details>
+    <details class="faq-item"><summary>Combien coûte le thème SaaS ?</summary><div class="faq-answer"><p>Rien. Le thème est gratuit et sous licence MIT.</p></div></details>
+    <details class="faq-item"><summary>Faut-il JavaScript pour lire le tableau ?</summary><div class="faq-answer"><p>Non. Le tableau mensuel complet s'affiche sans lui. Un petit script ajoute seulement le choix des tarifs annuels.</p></div></details>
+    <details class="faq-item"><summary>Puis-je lire le tableau sur un téléphone ?</summary><div class="faq-answer"><p>Oui. Le tableau défile de côté dans son propre cadre, que vous pouvez aussi atteindre et faire défiler au clavier.</p></div></details>
+    <details class="faq-item"><summary>Qu'est-ce qui s'imprime, et que voient les moteurs de recherche ?</summary><div class="faq-answer"><p>Le même tableau mensuel complet, puisqu'il s'agit de texte ordinaire de la page.</p></div></details>
+  </div>
+</section>

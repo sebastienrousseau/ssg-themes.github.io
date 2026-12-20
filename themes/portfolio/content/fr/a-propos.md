@@ -184,3 +184,14 @@ d'assistance, tandis que la hiérarchie de l'information reste complète en HTML
 Remplacez les projets fictifs par vos propres réalisations, conservez un ordre
 de titres cohérent et donnez à chaque image un texte alternatif informatif
 lorsque vous ajoutez des visuels.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions ? Réponses.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Les projets sont-ils réels ?</summary><div class="faq-answer"><p>Non. Ce sont des exemples fictifs. Remplacez-les par vos propres réalisations avant de publier.</p></div></details>
+    <details class="faq-item"><summary>Faut-il un service de polices ou de suivi externe ?</summary><div class="faq-answer"><p>Non. Le thème n'appelle aucun service de polices ni aucun script de suivi.</p></div></details>
+    <details class="faq-item"><summary>Le texte repose-t-il parfois sur les dégradés ?</summary><div class="faq-answer"><p>Non. Le texte repose toujours sur une surface pleine, et garde donc son contraste en mode clair comme en mode sombre.</p></div></details>
+    <details class="faq-item"><summary>D'où viennent les proportions ?</summary><div class="faq-answer"><p>Du nombre d'or, de l'échelle typographique jusqu'au partage des colonnes 61,8 / 38,2.</p></div></details>
+    <details class="faq-item"><summary>Que faut-il ajouter à chaque nouvelle image ?</summary><div class="faq-answer"><p>Un texte alternatif informatif, et un ordre de titres qui garde son sens quand les images ne se chargent pas.</p></div></details>
+  </div>
+</section>
