@@ -14,21 +14,22 @@
           <div class="guide-block">
             <h2>Informations importantes</h2>
             <ul class="info-list">
-              <li><strong>Rien n’est envoyé.</strong> Votre fichier est lu par votre propre navigateur et ne quitte jamais votre poste : rien n’est conservé ni transmis. Vous pouvez utiliser des données réelles, même si des données de test masquées restent une bonne pratique.</li>
-              <li><strong>Outil de test uniquement.</strong> Aucun fichier n’est transmis pour traitement et aucune action effectuée ici ne peut déclencher de paiement.</li>
-              <li><strong>Colonnes attendues :</strong> <code>payment_id</code>, <code>payment_amount</code>, <code>currency</code>, nom / IBAN / BIC du débiteur et du créancier, <code>requested_execution_date</code>. Les séparateurs virgule, point-virgule et tabulation sont détectés automatiquement. Téléchargez un exemple ci-dessous pour vous en servir de modèle.</li>
+              <li><strong>Aucun envoi.</strong> Votre propre navigateur lit le fichier, qui ne quitte jamais votre poste. Nous n’en gardons ni n’en transmettons rien. Vous pouvez utiliser des données réelles, même si des données de test masquées restent une bonne pratique.</li>
+              <li><strong>Outil de test uniquement.</strong> Nous ne transmettons aucun fichier pour traitement, et rien de ce que vous faites ici ne peut déclencher un paiement.</li>
+              <li><strong>Colonnes attendues :</strong> <code>payment_id</code>, <code>payment_amount</code>, <code>currency</code>, nom / IBAN / BIC du débiteur et du créancier, <code>requested_execution_date</code>. L’outil reconnaît seul les séparateurs virgule, point-virgule et tabulation. Téléchargez un exemple ci-dessous pour vous en servir de modèle.</li>
               <li><strong>Gratuit.</strong> Cet outil, comme l’<a href="/fr/installation/">ensemble de la chaîne d’outils</a> qui l’accompagne, est gratuit et open source.</li>
             </ul>
           </div>
           <div class="guide-block">
             <h2>Vérifiez par vous-même</h2>
-            <p class="verify-lede">« Rien n’est envoyé » : une affirmation que vous pouvez vérifier en deux minutes :</p>
+            <p class="verify-lede">Vous pouvez vérifier que rien ne quitte votre poste. Il suffit de deux minutes :</p>
             <ol class="verify-steps">
               <li>Ouvrez les outils de développement&nbsp;&rarr;&nbsp;Réseau, puis utilisez la démo. {{network_note}}</li>
               <li>Lancez une fois le contrôle XSD, puis passez les outils de développement en mode <em>Hors connexion</em> (ou coupez le Wi-Fi). Toute la démo, contrôle par le schéma officiel compris, continue de fonctionner : un service worker met tout en cache après la première utilisation.</li>
               {{#if source_url}}<li><a href="{{source_url}}" rel="external">Cette page est elle aussi open source</a> : la logique de la démo tient dans un seul module sans dépendance, lisible en entier.</li>{{/if}}
             </ol>
-            <p class="verify-lede">La mesure d’audience et le décompte des événements n’utilisent ni cookie, ni identifiant, ni aucune donnée de votre fichier, et Do Not Track ou Global Privacy Control désactive le décompte des événements. Aucun service de remontée d’erreurs, aucune police tierce. Si votre navigateur bloque une ressource au titre de la politique de sécurité du site, il le signale à ce site, qui ne conserve que la règle, l’origine bloquée, le chemin de la page et le pays, jamais vos données.</p>
+            <p class="verify-lede">La mesure d’audience et le décompte des événements n’utilisent ni cookie, ni identifiant, ni donnée de votre fichier. Do Not Track et Global Privacy Control, deux réglages de confidentialité du navigateur, coupent le décompte des événements. Aucun service de remontée d’erreurs, aucune police tierce.</p>
+            <p class="verify-lede">Si votre navigateur bloque une ressource au nom de la politique de sécurité du site, il le signale à ce site. Le site ne garde que la règle, l’adresse bloquée, le chemin de la page et le pays, jamais vos données.</p>
           </div>
         </aside>
 
@@ -139,12 +140,7 @@
           <section class="demo-panel" aria-labelledby="xsd-heading">
             <div class="step-head"><span class="step-num" aria-hidden="true">3</span><h2 id="xsd-heading">Vérifiez avec le XSD officiel ISO 20022</h2></div>
             <p class="fineprint fineprint-tight">
-              Les étapes 1 et 2 ont déjà exécuté la bibliothèque {{package_name}} elle-même : validation des
-              enregistrements, règles du schéma choisies, génération du XML et contrôle par le schéma officiel
-              <code class="tt-mono">pain.001.001.09</code>, le tout dans un environnement Python compilé en
-              WebAssembly et servi par ce site. Ce bouton relance le contrôle sur le XML affiché ci-dessus,
-              pour que vous puissiez modifier le document et le contrôler à nouveau. L’environnement
-              (environ 28&nbsp;Mo) est téléchargé une seule fois, lors de la première validation, puis reste en cache.
+              Les étapes 1 et 2 ont déjà exécuté la bibliothèque {{package_name}} elle-même, dans un environnement Python en WebAssembly, un format que votre navigateur exécute directement. Elle a vérifié chaque ligne, appliqué les règles du schéma choisi, produit le XML et contrôlé le résultat avec le schéma officiel <code class="tt-mono">pain.001.001.09</code>. Ce bouton relance le contrôle sur le XML ci-dessus : vous pouvez modifier le document et le vérifier de nouveau. Votre navigateur télécharge l’environnement (environ 28&nbsp;Mo) une seule fois, à la première validation, puis le garde en cache.
             </p>
             <div class="demo-actions">
               <button type="button" id="xsd-btn" class="pill pill-primary" data-event="sandbox_xsd_run" disabled title="Générez d’abord le XML à l’étape 2">Relancer le contrôle XSD officiel&nbsp;&rsaquo;</button>
@@ -161,13 +157,13 @@
 
       <div class="container">
         <p class="fineprint" id="demo-fineprint">
-          Tout ce qui se passe sur cette page s’exécute dans votre navigateur. Rien n’est envoyé, conservé ni transmis.
-          La page exécute la bibliothèque {{package_name}} elle-même, le paquet que vous installez avec <code class="tt-inherit">pip</code>,
-          dans un environnement Python compilé en WebAssembly : validation des enregistrements, contrôles IBAN et BIC, règles
-          du schéma choisi, génération du XML avec recalcul des totaux de contrôle <code class="tt-inherit">NbOfTxs</code>/<code class="tt-inherit">CtrlSum</code>
-          et contrôle XSD officiel. La CLI y ajoute le volume et les formats d’entrée : fichiers de toute taille,
-          Excel, SQLite, JSON, Parquet et SWIFT MT101, et toutes les versions de messages.
-          <a href="/fr/installation/">Installez la CLI</a> pour disposer de la chaîne complète.
+          Tout ce qui se passe sur cette page s’exécute dans votre navigateur, sans rien envoyer, garder ni transmettre. La page exécute la bibliothèque {{package_name}} elle-même, le paquet que vous installez avec <code class="tt-inherit">pip</code>, dans un environnement Python compilé en WebAssembly.
+        </p>
+        <p class="fineprint">
+          Elle vérifie chaque ligne, puis chaque IBAN et chaque BIC, les codes du compte et de la banque. Elle applique les règles du schéma choisi et produit le XML en recalculant les totaux de contrôle <code class="tt-inherit">NbOfTxs</code>/<code class="tt-inherit">CtrlSum</code>. Elle passe enfin le contrôle XSD officiel, le schéma qui définit un fichier valide.
+        </p>
+        <p class="fineprint">
+          L’outil en ligne de commande (CLI) ajoute le volume et d’autres formats : Excel, SQLite, JSON, Parquet et SWIFT MT101. Il accepte aussi les fichiers de toute taille et toutes les versions de messages. <a href="/fr/installation/">Installez la CLI</a> pour disposer de la chaîne complète.
         </p>
       </div>
 

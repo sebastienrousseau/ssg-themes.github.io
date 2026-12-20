@@ -75,9 +75,9 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 
 ## Une seule compilation, aucun serveur à qui faire confiance
 
-Les pages de Payments, de la présentation du message pain.001 aux tableaux comparatifs et à la feuille de route ISO 20022, sont générées à l’avance par [Static Site Generator](https://static-site-generator.com/). Le résultat est un dossier de fichiers HTML, CSS et JavaScript que n’importe quel hébergeur statique peut servir.
+Les pages de Payments sortent à l’avance de [Static Site Generator](https://static-site-generator.com/). Le résultat est un dossier de fichiers HTML, CSS et JavaScript que n’importe quel hébergeur statique peut servir.
 
-C’est essentiel pour un réseau de paiement : la démonstration de la [page « Essayer »](/fr/essayer/) contrôle un fichier à l’aide d’un script fourni par ce site. Le fichier est donc lu sur votre appareil et n’est jamais téléversé.
+C’est essentiel pour un réseau de paiement : la démonstration de la [page « Essayer »](/fr/essayer/) contrôle un fichier à l’aide d’un script fourni par ce site. Votre appareil lit donc le fichier, sans jamais le téléverser.
 
 ## Mise en forme
 
@@ -85,4 +85,4 @@ L’apparence repose sur [Skeletonic](https://skeletonic.com/), une base CSS com
 
 ## Pour aller plus loin
 
-Consultez le code source du générateur et ses notes de version sur [GitHub, dans le dépôt static-site-generator](https://github.com/sebastienrousseau/static-site-generator), ou comparez ce design aux autres mises en page de la [galerie de thèmes Static Site Generator](https://themes.static-site-generator.com/).
+Consultez le code source du générateur et ses notes de version sur [GitHub, dans le dépôt static-site-generator](https://github.com/sebastienrousseau/static-site-generator). Vous pouvez aussi comparer ce design aux autres mises en page de la [galerie de thèmes Static Site Generator](https://themes.static-site-generator.com/).

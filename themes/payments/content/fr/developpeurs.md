@@ -95,7 +95,7 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <div class="stack-l">
 <p class="eyebrow">Outils</p>
 <h2 id="dev-code">Contrôlez avant d’envoyer.</h2>
-<p>La bibliothèque de validation est open source. Elle lit les formats CSV, Excel, JSON, Parquet et MT101, produit un <code>pain.001</code> et le contrôle au regard du schéma XSD officiel et des règles du schéma de paiement de votre choix.</p>
+<p>La bibliothèque de validation est open source. Elle lit les formats CSV, Excel, JSON, Parquet et MT101, et produit un <code>pain.001</code>. Elle le contrôle ensuite avec le schéma XSD officiel et les règles du schéma de paiement de votre choix.</p>
 <div class="cta-row"><a class="btn btn-primary" href="/fr/installation/">Installer les outils</a><a class="btn btn-secondary" href="/fr/essayer/">Essayer dans le navigateur</a></div>
 </div>
 <figure class="code-window" data-copy-group>

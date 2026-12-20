@@ -40,7 +40,7 @@ item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Contact"
-subtitle: "Banks, treasuries, developers, press and security researchers each have their own route."
+subtitle: "Banks, finance teams, developers, the press and security researchers each have their own way to reach us."
 excerpt: "Reach the right Payments team first time: partnerships for banks, treasury support, developer help, press, and private routes for security reports."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
@@ -75,11 +75,11 @@ fr_current: ''
 <p>Each route goes to the team that answers it. Sample addresses on example.com stand in for a live site's own.</p>
 </div>
 <ul class="cards">
-<li class="audience" id="banks"><h3>Banks and payment providers</h3><p>Participation, sponsor banks, corridors and pricing.</p><a class="text-link" href="mailto:partners@example.com">partners@example.com</a></li>
-<li class="audience" id="treasury"><h3>Corporate treasuries</h3><p>Payment files, ERP connections and reconciliation.</p><a class="text-link" href="mailto:treasury@example.com">treasury@example.com</a></li>
-<li class="audience" id="developers"><h3>Developers</h3><p>API, sandbox and toolkit questions, answered by engineers.</p><a class="text-link" href="mailto:developers@example.com">developers@example.com</a></li>
-<li class="audience" id="press"><h3>Press and researchers</h3><p>Interviews, data requests and speaking invitations.</p><a class="text-link" href="mailto:press@example.com">press@example.com</a></li>
-<li class="audience" id="security"><h3>Security researchers</h3><p>Report a vulnerability privately, never through the form.</p><a class="text-link" href="/security.txt">security.txt</a></li>
+<li class="audience" id="banks"><h3>Banks and payment providers</h3><p>Joining the network, sponsor banks, the routes between countries and prices.</p><a class="text-link" href="mailto:partners@example.com">partners@example.com</a></li>
+<li class="audience" id="treasury"><h3>Corporate treasuries</h3><p>Payment files, links to your finance software and matching payments to your books.</p><a class="text-link" href="mailto:treasury@example.com">treasury@example.com</a></li>
+<li class="audience" id="developers"><h3>Developers</h3><p>Engineers answer your questions on the API, the test sandbox and the toolkit.</p><a class="text-link" href="mailto:developers@example.com">developers@example.com</a></li>
+<li class="audience" id="press"><h3>Press and researchers</h3><p>Interviews, requests for data and invitations to speak.</p><a class="text-link" href="mailto:press@example.com">press@example.com</a></li>
+<li class="audience" id="security"><h3>Security researchers</h3><p>Tell us about a security flaw in private, never through the form.</p><a class="text-link" href="/security.txt">security.txt</a></li>
 </ul>
 </div>
 </section>

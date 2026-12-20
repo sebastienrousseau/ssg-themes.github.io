@@ -40,7 +40,7 @@ item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Browser sandbox"
-subtitle: "Drop in a CSV, load a sample, or paste records. The file is read on your device and never uploaded."
+subtitle: "Drop in a CSV, load a sample, or paste records. Your device reads the file and never uploads it."
 excerpt: "Turn CSV payment data into pain.001 XML and check it against the official ISO 20022 schema and scheme rules, in the browser."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
@@ -69,4 +69,4 @@ fr_current: ''
 
 The browser demo runs the same checks as the command-line tool on one file at a time. The full pipeline adds larger files, more input formats and every message edition.
 
-On this theme demo the validator itself does not run: it needs a WebAssembly runtime and a library bundle that a site ships beside its pages. The page and its layout render so you can see the design.
+On this theme demo the validator itself does not run. It needs a WebAssembly runtime and a library bundle that a live site ships beside its pages. The page and its layout render so you can see the design.

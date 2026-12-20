@@ -40,7 +40,7 @@ item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Bac à sable dans le navigateur"
-subtitle: "Déposez un CSV, chargez un exemple ou collez des enregistrements. Le fichier est lu sur votre appareil et n’est jamais envoyé."
+subtitle: "Déposez un CSV, chargez un exemple ou collez des enregistrements. Votre appareil lit le fichier, sans jamais l’envoyer."
 excerpt: "Transformez des données de paiement CSV en XML pain.001 et contrôlez-les avec le schéma ISO 20022 officiel et les règles du schéma, dans le navigateur."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
@@ -80,7 +80,7 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 
 La démo dans le navigateur exécute les mêmes contrôles que l’outil en ligne de commande, sur un fichier à la fois. La chaîne complète y ajoute des fichiers plus volumineux, davantage de formats d’entrée et toutes les versions de messages.
 
-Sur cette démo du thème, le validateur lui-même ne s’exécute pas : il lui faut un environnement WebAssembly et une bibliothèque qu’un site publie à côté de ses pages. La page et sa mise en page s’affichent pour que vous puissiez juger du design.
+Sur cette démo du thème, le validateur lui-même ne s’exécute pas. Il lui faut un environnement WebAssembly et une bibliothèque qu’un vrai site publie à côté de ses pages. La page et sa mise en page s’affichent pour que vous puissiez juger du design.
 
 <script type="application/json" id="try-i18n">
 {

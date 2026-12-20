@@ -40,7 +40,7 @@ item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Contact"
-subtitle: "Banques, trésoreries, développeurs, presse et chercheurs en sécurité disposent chacun de leur propre canal."
+subtitle: "Banques, services financiers, développeurs, presse et chercheurs en sécurité : chacun a sa façon de nous joindre."
 excerpt: "Joignez directement la bonne équipe Payments : partenariats bancaires, trésorerie, développeurs, presse et canal privé pour les failles de sécurité."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
@@ -86,11 +86,11 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <p>Chaque canal aboutit à l’équipe qui y répond. Les adresses fictives en example.com tiennent lieu de celles d’un site réel.</p>
 </div>
 <ul class="cards">
-<li class="audience" id="banks"><h3>Banques et prestataires de services de paiement</h3><p>Adhésion, banques sponsors, corridors et tarification.</p><a class="text-link" href="mailto:partners@example.com">partners@example.com</a></li>
-<li class="audience" id="treasury"><h3>Trésoreries d’entreprise</h3><p>Fichiers de paiement, connexions ERP et rapprochement bancaire.</p><a class="text-link" href="mailto:treasury@example.com">treasury@example.com</a></li>
-<li class="audience" id="developers"><h3>Développeurs</h3><p>Questions sur l’API, le bac à sable et la boîte à outils, traitées par des ingénieurs.</p><a class="text-link" href="mailto:developers@example.com">developers@example.com</a></li>
-<li class="audience" id="press"><h3>Presse et chercheurs</h3><p>Interviews, demandes de données et invitations à intervenir.</p><a class="text-link" href="mailto:press@example.com">press@example.com</a></li>
-<li class="audience" id="security"><h3>Chercheurs en sécurité</h3><p>Signalez une vulnérabilité en privé, jamais par le formulaire.</p><a class="text-link" href="/security.txt">security.txt</a></li>
+<li class="audience" id="banks"><h3>Banques et prestataires de services de paiement</h3><p>Rejoindre le réseau, banques sponsors, routes entre pays et prix.</p><a class="text-link" href="mailto:partners@example.com">partners@example.com</a></li>
+<li class="audience" id="treasury"><h3>Trésoreries d’entreprise</h3><p>Fichiers de paiement, lien avec votre logiciel de gestion et pointage des paiements dans vos comptes.</p><a class="text-link" href="mailto:treasury@example.com">treasury@example.com</a></li>
+<li class="audience" id="developers"><h3>Développeurs</h3><p>Des ingénieurs répondent à vos questions sur l’API, le bac à sable de test et la boîte à outils.</p><a class="text-link" href="mailto:developers@example.com">developers@example.com</a></li>
+<li class="audience" id="press"><h3>Presse et chercheurs</h3><p>Interviews, demandes de chiffres et invitations à parler.</p><a class="text-link" href="mailto:press@example.com">press@example.com</a></li>
+<li class="audience" id="security"><h3>Chercheurs en sécurité</h3><p>Signalez une faille en privé, jamais par le formulaire.</p><a class="text-link" href="/security.txt">security.txt</a></li>
 </ul>
 </div>
 </section>

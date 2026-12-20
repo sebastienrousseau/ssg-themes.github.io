@@ -40,7 +40,7 @@ item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Accessibilité"
-subtitle: "Le niveau visé par ce site, la façon dont il est vérifié et comment signaler un obstacle."
+subtitle: "Le niveau que vise ce site, la façon dont nous le vérifions et comment signaler un obstacle."
 excerpt: "Comment le site d’exemple Payments respecte le contraste WCAG 2.2 AAA, des cibles tactiles de 44 pixels et l’accès clavier, et comment signaler un obstacle."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
@@ -75,11 +75,11 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 
 ## Objectif
 
-Le thème vise le niveau AAA des WCAG 2.2 pour le contraste des couleurs, avec des cibles tactiles de 44 pixels et un accès complet au clavier.
+Le thème vise le niveau AAA des WCAG 2.2 pour le contraste des couleurs. Les cibles tactiles mesurent 44 pixels et tout s’utilise au clavier.
 
 ## Méthode de vérification
 
-Les jetons de contraste et le contraste effectivement rendu sont vérifiés automatiquement à chaque modification, en mode clair comme en mode sombre.
+À chaque modification, un contrôle automatique vérifie les couleurs prévues et le contraste réellement affiché, en mode clair comme en mode sombre.
 
 ## Signaler un obstacle
 

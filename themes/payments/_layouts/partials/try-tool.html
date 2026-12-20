@@ -14,21 +14,22 @@
           <div class="guide-block">
             <h2>Important information</h2>
             <ul class="info-list">
-              <li><strong>Nothing is uploaded.</strong> Your file is read by your own browser and never leaves your machine: nothing in it is stored or sent anywhere. Safe for real data, though masked test data is always good practice.</li>
-              <li><strong>Testing tool only.</strong> Files are never submitted for processing and no payments can result from anything you do here.</li>
-              <li><strong>Expected columns:</strong> <code>payment_id</code>, <code>payment_amount</code>, <code>currency</code>, debtor and creditor name / IBAN / BIC, <code>requested_execution_date</code>. Comma, semicolon, and tab delimiters are auto-detected. Download a sample below to use as a template for your own export.</li>
+              <li><strong>Nothing is uploaded.</strong> Your own browser reads your file, and it never leaves your machine. We store and send nothing from it. Safe for real data, though masked test data is always good practice.</li>
+              <li><strong>Testing tool only.</strong> We never submit files for processing, and nothing you do here can make a payment.</li>
+              <li><strong>Expected columns:</strong> <code>payment_id</code>, <code>payment_amount</code>, <code>currency</code>, debtor and creditor name / IBAN / BIC, <code>requested_execution_date</code>. The tool spots comma, semicolon and tab separators by itself. Download a sample below to use as a template for your own export.</li>
               <li><strong>No charges.</strong> This tool, and the <a href="/installation/">full toolchain</a> behind it, are free and open source.</li>
             </ul>
           </div>
           <div class="guide-block">
             <h2>Verify it yourself</h2>
-            <p class="verify-lede">"Nothing is uploaded" is a claim you can falsify in two minutes:</p>
+            <p class="verify-lede">You can test our claim that nothing leaves your machine. It takes two minutes:</p>
             <ol class="verify-steps">
               <li>Open DevTools&nbsp;&rarr;&nbsp;Network, then use the demo. {{network_note}}</li>
               <li>Run the XSD gate once, then switch DevTools to <em>Offline</em> (or turn off Wi-Fi). The whole demo, including the official schema gate, still works: a service worker caches everything after first use.</li>
               {{#if source_url}}<li><a href="{{source_url}}" rel="external">This page is open source too</a>: the demo logic is one dependency-free module you can read in full.</li>{{/if}}
             </ol>
-            <p class="verify-lede">The page view and the event counts carry no cookie, no identifier and nothing from your file, and Do Not Track or Global Privacy Control stops the event counts. There is no error-reporting service and no third-party font. If your browser blocks something under the site's security policy, it tells this site, which keeps only the rule, the blocked origin, the page path and the country, never your data.</p>
+            <p class="verify-lede">The page view and the event counts carry no cookie, no ID and nothing from your file. Do Not Track and Global Privacy Control, two privacy settings in your browser, stop the event counts. There is no error-reporting service and no third-party font.</p>
+            <p class="verify-lede">If your browser blocks something under the site's security policy, it tells this site. The site keeps only the rule, the blocked address, the page path and the country, never your data.</p>
           </div>
         </aside>
 
@@ -139,12 +140,7 @@
           <section class="demo-panel" aria-labelledby="xsd-heading">
             <div class="step-head"><span class="step-num" aria-hidden="true">3</span><h2 id="xsd-heading">Prove it against the official ISO 20022 XSD</h2></div>
             <p class="fineprint fineprint-tight">
-              Steps 1–2 already ran the {{package_name}} library itself: its record validation, the scheme
-              rulebook you chose, XML generation, and the official <code class="tt-mono">pain.001.001.09</code>
-              schema gate on the result, all inside a Python runtime compiled to WebAssembly and served
-              from this site. This button re-runs the schema gate on the XML shown above, so you can
-              edit the document and check it again. The runtime (about 28&nbsp;MB) downloads once, the
-              first time you validate, and stays cached.
+              Steps 1–2 already ran the {{package_name}} library itself, in a Python runtime served as WebAssembly, a format your browser runs directly. It checked each record, applied the scheme rulebook you chose, built the XML and tested it against the official <code class="tt-mono">pain.001.001.09</code> schema. This button runs the schema check again on the XML above, so you can edit the file and recheck it. The runtime (about 28&nbsp;MB) downloads once, the first time you validate, and stays cached.
             </p>
             <div class="demo-actions">
               <button type="button" id="xsd-btn" class="pill pill-primary" data-event="sandbox_xsd_run" disabled title="Generate XML in step 2 first">Re-run the official XSD gate&nbsp;&rsaquo;</button>
@@ -161,13 +157,13 @@
 
       <div class="container">
         <p class="fineprint" id="demo-fineprint">
-          Everything on this page runs in your browser. Nothing is uploaded, stored, or sent anywhere.
-          It runs the {{package_name}} library itself, the same package you install with <code class="tt-inherit">pip</code>,
-          inside a Python runtime compiled to WebAssembly: record validation, IBAN and BIC checks, the scheme
-          rulebook you choose, XML generation with recomputed <code class="tt-inherit">NbOfTxs</code>/<code class="tt-inherit">CtrlSum</code>
-          control totals, and the official XSD gate. What the CLI adds is scale and inputs: files of any size,
-          Excel, SQLite, JSON, Parquet and SWIFT MT101, and every message edition.
-          <a href="/installation/">Install the CLI</a> for the complete pipeline.
+          Everything on this page runs in your browser, and it uploads, stores and sends nothing. It runs the {{package_name}} library itself, the same package you install with <code class="tt-inherit">pip</code>, in a Python runtime compiled to WebAssembly.
+        </p>
+        <p class="fineprint">
+          It checks each record and each IBAN and BIC, the account and bank codes. It applies the scheme rulebook you choose and builds the XML with fresh <code class="tt-inherit">NbOfTxs</code>/<code class="tt-inherit">CtrlSum</code> control totals. Then it runs the official XSD check, the schema that defines a valid file.
+        </p>
+        <p class="fineprint">
+          The command-line tool (CLI) adds scale and more inputs: files of any size, Excel, SQLite, JSON, Parquet and SWIFT MT101, and every message edition. <a href="/installation/">Install the CLI</a> for the complete pipeline.
         </p>
       </div>
 

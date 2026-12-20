@@ -64,19 +64,19 @@ fr_current: ''
 
 ## The message in one paragraph
 
-`pain.001` (CustomerCreditTransferInitiation) is the ISO 20022 message a company sends to its bank to request one or more credit transfers. The bank checks it, then turns each instruction into interbank messages such as `pacs.008`.
+`pain.001` (CustomerCreditTransferInitiation) is the message a company sends its bank to ask for one or more payments. It belongs to ISO 20022, the global standard for payment messages. The bank checks the file, then turns each payment into a message between banks, such as `pacs.008`.
 
-## Structure
+## The three levels of a pain.001 file
 
-A document has three levels:
+A pain.001 file has three levels:
 
-1. **Group header** (`GrpHdr`): the message identifier, creation time, number of transactions and control sum.
-2. **Payment information** (`PmtInf`): the debtor, the debtor's account and agent, the requested execution date and the payment method.
-3. **Credit transfer transaction** (`CdtTrfTxInf`): one per payment, with the amount, the creditor and the remittance information.
+1. **Group header** (`GrpHdr`): the file's ID, when it was made, how many payments it holds and their total.
+2. **Payment information** (`PmtInf`): who pays, from which account and bank, on what date and by what method.
+3. **Credit transfer transaction** (`CdtTrfTxInf`): one per payment, with the amount, who gets paid and a note on what the money is for.
 
-## Editions
+## Which pain.001 version your bank accepts
 
-The message has several published editions. Banks state which ones they accept in their implementation guides, and newer editions add structured addresses and richer party identification.
+The message has several published versions. Each bank's guide says which ones it accepts. Newer versions add structured addresses and clearer ways to name each party.
 
 ## A minimal example
 

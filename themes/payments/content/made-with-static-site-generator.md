@@ -64,9 +64,9 @@ fr_current: ''
 
 ## One build, no servers to trust
 
-Payments's pages, from the pain.001 explainer to the comparison tables and the ISO 20022 roadmap, are generated ahead of time by [Static Site Generator](https://static-site-generator.com/). The result is a folder of HTML, CSS and JavaScript that any static host can serve.
+[Static Site Generator](https://static-site-generator.com/) builds the Payments pages ahead of time, from the pain.001 explainer to the comparison tables and the ISO 20022 roadmap. The result is a folder of HTML, CSS and JavaScript that any static host can serve.
 
-That matters for a payments network: the browser demo on the [try page](/try/) checks a file with a script shipped by this site, so the file is read on your device and never uploaded.
+That matters for a payments network. The browser demo on the [try page](/try/) checks a file with a script that this site ships. Your device reads the file, and nothing uploads it.
 
 ## Styling
 
@@ -74,4 +74,4 @@ The look starts from [Skeletonic](https://skeletonic.com/), a compact CSS founda
 
 ## Where to go next
 
-Read the generator's source code and release notes on [GitHub, under static-site-generator](https://github.com/sebastienrousseau/static-site-generator), or compare this design with the other layouts in the [Static Site Generator theme gallery](https://themes.static-site-generator.com/).
+Read the generator's source code and release notes on [GitHub, under static-site-generator](https://github.com/sebastienrousseau/static-site-generator). Or compare this design with the other layouts in the [Static Site Generator theme gallery](https://themes.static-site-generator.com/).
