@@ -3827,3 +3827,8 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   .cryptography-layout { grid-template-columns: minmax(0, 1fr) minmax(0, calc((100% - var(--cryptography-space)) / var(--gr))); }
   .cryptography-art { aspect-ratio: 1; }
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }

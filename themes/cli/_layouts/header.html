@@ -1,8 +1,9 @@
 <header class="topbar{{#if nav_install_label}} sh-bar{{/if}}">
   <div class="topbar-inner">
     <a class="topbar-brand" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}" rel="home">
-      <img class="brand-logo" src="{{site_path}}logo.svg" alt="{{#if label_home}}{{label_home}}{{else}}{{brand_name}} home{{/if}}" width="32" height="32" />
-      <span class="brand-word" aria-hidden="true">{{brand_word}}<span class="brand-dot">.</span></span>
+      {{#if logo_url}}<img class="brand-logo" src="{{logo_url}}" alt="{{#if label_home}}{{label_home}}{{else}}{{brand_name}} home{{/if}}" width="32" height="32" />
+      <span class="brand-word" aria-hidden="true">{{brand_word}}<span class="brand-dot">.</span></span>{{else}}<span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8L10.5 12L5.5 16"/><path d="M12.5 16H18.5"/></svg></span>
+      <span class="brand-word">{{brand_word}}<span class="brand-dot">.</span></span>{{/if}}
     </a>
 
     <!-- Always present; skeletonic hides it from 64em up. -->

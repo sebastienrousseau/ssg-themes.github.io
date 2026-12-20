@@ -38,8 +38,8 @@ and the contact address before deployment.
   override
 - cards that rise into view with a transform-only, scroll-linked animation,
   switched off by `prefers-reduced-motion`
-- the brand mark (`brand_mark`) is the logo hook: replace it with your own
-  mark
+- the theme mark (`assets/marks/`, inlined in the header and footer) is
+  the logo hook: replace it with your own mark
 
 ## Accessibility and resilience
 

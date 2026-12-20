@@ -36,7 +36,7 @@
     <meta name="accessibility" content="ARIA, fullKeyboardControl, noFlashingHazard" />
 
     <link rel="canonical" href="{{permalink}}" />
-    <link rel="icon" href="{{favicon_url}}" sizes="{{favicon_sizes}}" />
+    {{#if favicon_url}}<link rel="icon" type="image/svg+xml" href="{{favicon_url}}" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/banking-favicon.svg" />{{/if}}
     {{#if touch_icon}}<link rel="apple-touch-icon" sizes="180x180" href="{{touch_icon}}" />{{/if}}
     <link rel="manifest" href="{{site_path}}manifest.json" />
     <link rel="alternate" type="application/rss+xml" title="{{site_name}} RSS" href="{{site_path}}rss.xml" />

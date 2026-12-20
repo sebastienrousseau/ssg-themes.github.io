@@ -36,7 +36,7 @@
     <link rel="alternate" type="application/feed+json" title="{{brand_name}} JSON Feed" href="/feed.json" />
     <link rel="manifest" href="/manifest.json" />
     {{#if brand_icon}}<link rel="icon" type="image/svg+xml" href="{{brand_icon}}" sizes="any" />
-    <link rel="apple-touch-icon" href="{{brand_icon}}" />{{/if}}
+    <link rel="apple-touch-icon" href="{{brand_icon}}" />{{else}}<link rel="icon" type="image/svg+xml" href="/assets/marks/payments-favicon.svg" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />

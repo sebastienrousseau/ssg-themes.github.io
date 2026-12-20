@@ -57,7 +57,7 @@
     <link rel="alternate" type="application/feed+json" title="{{brand_name}} - JSON Feed" href="{{site_path}}feed.json" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
     {{#if logo_url}}<link rel="icon" href="{{logo_url}}" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="{{logo_url}}" />{{else}}<link rel="icon" href="{{site_path}}favicon.ico" sizes="any" />{{/if}}
+    <link rel="apple-touch-icon" href="{{logo_url}}" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/cryptography-favicon.svg" />{{/if}}
     {{#if photo}}<link rel="preload" as="image" type="image/avif" imagesrcset="{{photo}}-wide-768.avif 768w, {{photo}}-wide-1280.avif 1280w, {{photo}}-wide-1920.avif 1920w" imagesizes="(min-width: 90rem) 1440px, 100vw" fetchpriority="high" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />

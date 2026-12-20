@@ -38,7 +38,7 @@
   <meta property="og:url" content="{{permalink}}" />
   <link rel="alternate" hreflang="{{language}}" href="{{permalink}}" />
   <link rel="alternate" hreflang="x-default" href="{{permalink}}" />{{/block}}
-  {{#if favicon}}<link rel="icon" type="image/svg+xml" href="{{favicon}}" />{{/if}}
+  {{#if favicon}}<link rel="icon" type="image/svg+xml" href="{{favicon}}" />{{else}}<link rel="icon" type="image/svg+xml" href="/assets/marks/gym-favicon.svg" />{{/if}}
   {{#if icon_32}}<link rel="icon" type="image/png" href="{{icon_32}}" sizes="32x32" />{{/if}}
   {{#if icon_16}}<link rel="icon" type="image/png" href="{{icon_16}}" sizes="16x16" />{{/if}}
   {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" sizes="180x180" />{{/if}}

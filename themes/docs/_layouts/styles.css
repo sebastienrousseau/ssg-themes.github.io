@@ -199,7 +199,7 @@ a:hover { color: var(--accent-hover); }
   font-weight: 600;
   font-size: 1.0625rem;
 }
-.brand-mark { display: block; color: var(--accent); flex: none; }
+.theme-mark { color: var(--accent); }
 .brand-ver {
   font-size: 0.75rem;
   font-weight: 600;

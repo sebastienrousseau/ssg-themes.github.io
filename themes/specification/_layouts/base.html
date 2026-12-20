@@ -31,7 +31,7 @@
 
   {{#block "hreflang"}}{{/block}}
   <link rel="canonical" href="{{permalink}}" />
-  {{#if logo}}<link rel="icon" type="image/svg+xml" href="{{logo}}" />{{/if}}
+  {{#if logo}}<link rel="icon" type="image/svg+xml" href="{{logo}}" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/specification-favicon.svg" />{{/if}}
   {{#if icon_png}}<link rel="icon" type="image/png" href="{{icon_png}}" sizes="192x192" />{{/if}}
   {{#if icon_apple}}<link rel="apple-touch-icon" href="{{icon_apple}}" sizes="180x180" />{{/if}}
   <link rel="manifest" href="{{site_path}}manifest.json" />

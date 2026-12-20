@@ -20,7 +20,7 @@
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="{{theme_color_light}}" media="(prefers-color-scheme: light)" />
     <meta name="theme-color" content="{{theme_color_dark}}" media="(prefers-color-scheme: dark)" />
-    {{#if icon_ico}}<link rel="icon" type="image/x-icon" href="{{icon_ico}}" />{{/if}}
+    {{#if icon_ico}}<link rel="icon" type="image/x-icon" href="{{icon_ico}}" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/planner-favicon.svg" />{{/if}}
     {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" />{{/if}}
     <link rel="manifest" href="{{site_path}}manifest.json" />
     <!-- Authored structured data: the site and this page. -->

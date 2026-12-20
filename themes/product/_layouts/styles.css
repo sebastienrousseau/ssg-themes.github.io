@@ -713,3 +713,9 @@ main:has(> .footnotes:last-child) { padding-bottom: 2.5rem; }
   background: currentColor;
   mask-image: radial-gradient(circle at 70% 25%, transparent 47%, #000 50%);
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
+.brand .theme-mark { margin-inline-end: 0.5rem; }
