@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "license": "MIT",
   "category": "Marketing",
-  "description": "Performance cycling theme with cinematic type, riding photography and technical detail.",
+  "description": "Physical product launch theme: a product hero with two actions, sticky scroll highlights, specs turned into benefits, a finish picker, a compare table, tech specs and a pre-order page.",
   "min_ssg_version": "0.0.56",
   "homepage": "https://themes.static-site-generator.com/product/",
   "demosite": "https://themes.static-site-generator.com/product/",
@@ -14,8 +14,10 @@
     "wcag-aaa-tokens",
     "structured-data",
     "agent-discovery",
-    "responsive-navigation"
+    "responsive-navigation",
+    "scroll-highlights",
+    "finish-picker"
   ],
-  "use_case": "Road cycling product launch",
-  "catalogue_description": "Performance cycling theme: cinematic type, riding photography, bike ranges and technical detail on what sets each model apart."
+  "use_case": "Physical product launch page",
+  "catalogue_description": "Product launch theme for things you can hold: highlights that walk through the product, a bento of specs as benefits, finishes, a model comparison, tech specs and a pre-order form."
 }

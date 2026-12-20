@@ -1,8 +1,25 @@
 {{#extends "base"}}
 {{#block "main"}}
-<article class="section page-shell">
-  <div class="container page-grid">
-    <header><p class="eyebrow">{{eyebrow}}</p><h1>{{headline}}</h1><p class="lead">{{lead}}</p></header>
+<div class="band page-top">
+  <nav class="crumbs" aria-label="{{label_crumbs}}"><ol><li><a href="{{locale_path}}">{{label_home_short}}</a></li><li><a href="{{permalink}}" aria-current="page">{{crumb_name}}</a></li></ol></nav>
+</div>
+<article class="band help-page">
+  <header class="page-head">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+  </header>
+  <div class="help-grid">
+    <nav class="help-nav" aria-label="{{label_footer_help}}">
+      <ul>
+        <li><a href="{{locale_path}}{{slug_delivery}}/">{{nav_delivery}}</a></li>
+        <li><a href="{{locale_path}}{{slug_returns}}/">{{nav_returns}}</a></li>
+        <li><a href="{{locale_path}}{{slug_warranty}}/">{{nav_warranty}}</a></li>
+        <li><a href="{{locale_path}}{{slug_size}}/">{{nav_size}}</a></li>
+        <li><a href="{{locale_path}}{{slug_care}}/">{{nav_care}}</a></li>
+        <li><a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a></li>
+      </ul>
+    </nav>
     <div class="prose">{{!content}}</div>
   </div>
 </article>

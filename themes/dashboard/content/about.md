@@ -1,81 +1,126 @@
 ---
 name: "Belvedere"
 author: "SSG Theme Suite"
-language: "en-GB"
-lang_code: "EN"
-lang_change: "Change language"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-dashboard"
 theme_colour: "#3b2fb8"
-brand_mark: "CC"
-brand_tagline: "MCP estate"
-footer_note: "Demonstration dashboard for Example Co., a fictional company. Every name, host and figure is invented."
-locale_path: "/dashboard/"
 base_path: "/dashboard/"
+date: "2026-10-14"
+language: "en-GB"
+lang_code: "EN"
+lang_change: "Change language"
+brand_tagline: "MCP estate · sample"
+footer_note: "Belvedere is a fictional company. Every name, host and figure on these pages is sample data."
+locale_path: "/dashboard/"
 en_current: ' aria-current="true"'
 fr_current: ""
 label_skip: "Skip to main content"
-label_home: "Belvedere home"
+label_home: "Belvedere overview"
 label_menu: "Menu"
-label_nav: "Dashboard"
+label_nav: "Workspace"
 label_langs: "Language"
 label_theme: "Change colour theme"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 label_theme_system: "System"
-label_search: "Search this site"
-search_placeholder: "Search servers, findings…"
-label_explore: "Explore"
-label_start: "Report an issue"
-label_demo_content: "Demonstration content."
-label_made_with: "Made with SSG"
-crumb_root: "Example Co. · MCP estate"
-nav_group_estate: "Estate"
-nav_group_site: "Site"
+label_search: "Search this workspace"
+search_placeholder: "Search findings, servers…"
+label_sample: "Sample data"
+label_account: "Account"
+account_name: "Sample operator"
+account_email: "operator@example.com"
+label_demo_content: "Sample data throughout."
+label_footer_nav: "Workspace pages"
+label_breadcrumb: "Breadcrumb"
+slug_made_with: "made-with-static-site-generator"
+foot_made_with: "Made with Static Site Generator"
+crumb_root: "Belvedere · MCP estate"
+nav_group_monitor: "Monitor"
+nav_group_configure: "Configure"
+nav_group_help: "Help"
 nav_overview: "Overview"
 nav_findings: "Findings"
-nav_findings_count: "4"
-nav_servers: "MCP servers"
-nav_servers_count: "4"
-nav_mitigation: "Mitigation"
-nav_about: "About"
-nav_contact: "Contact"
-snapshot_title: "Offline snapshot"
-snapshot_time: "2026-10-14 09:00 UTC"
-snapshot_note: "Read-only view of captured configuration. Nothing here is live."
+nav_findings_count: "7"
+nav_findings_count_label: "7 open"
+nav_servers: "Servers"
+nav_servers_count: "5"
+nav_servers_count_label: "5 servers"
+nav_settings: "Settings"
+nav_about: "About this theme"
+nav_contact: "Report an issue"
+slug_findings: "findings"
+slug_servers: "servers"
+slug_settings: "settings"
 slug_about: "about"
 slug_contact: "contact"
-title: "About the Dashboard theme | Operations consoles"
-description: "What the Dashboard theme is for, how its status ring and severity palette work, and how to replace the demonstration data."
-date: "2026-10-14"
+snapshot_title: "Offline snapshot"
+snapshot_time: "14 Oct 2026, 09:00 UTC"
+snapshot_note: "A read-only capture. Nothing on these pages is live."
+label_shortcuts: "Keyboard shortcuts"
+keys_title: "Keyboard shortcuts"
+keys_close: "Close"
+keys_search: "Open search"
+keys_focus: "Search from anywhere"
+keys_go: "Go to Overview, Findings, Servers or Settings"
+keys_rows: "Move between table rows"
+keys_open: "Open the focused row"
+keys_escape: "Close a drawer or dialog"
+keys_help: "Show this list"
+keys_toggle: "Single-key shortcuts"
+keys_toggle_hint: "Turn off if they clash with your screen reader or speech input."
+drawer_close: "Close details"
+title: "About the Dashboard theme and its panels | Belvedere"
+description: "What the Dashboard theme is for, the pages and panels it ships, how sample data gets in, and the keyboard and accessibility rules it keeps."
+keywords: "dashboard theme, admin template, static dashboard, SSG theme"
 layout: "page"
 translation_key: "about"
 current_about: "true"
-eyebrow: "About the theme"
-headline: "One screen for the state of a system."
-lead: "Dashboard is a dashboard-shaped theme for status, security and operations reports that publish as static pages."
+crumb: "About this theme"
+headline: "About the Dashboard theme"
+lead: "An admin and operations dashboard you publish as static pages: the shell of an app, the data of a report."
 ---
 ## What it is for
 
-The Dashboard theme lays out a report the way an operations console does: a sidebar of places to go, a top bar with search and the colour mode, and a main column that starts with the one thing that needs attention. Below that sit a status ring with the systems on either side, a row of key figures, and panels for findings, steps and tables.
+Dashboard lays out a status, security or operations report the way a product console does. A sidebar groups the pages into Monitor, Configure and Help. A top bar holds search, the sample-data badge, language, colour mode and the account menu. Every page then opens with its title, one line on what it answers, and the panels in order of urgency.
 
-The demonstration is the MCP estate of Example Co., a fictional company: three agents, four servers on example domains, and invented findings. Replace it with your own data.
+The demonstration is the MCP estate of Belvedere, a fictional company: three agents, five servers on example domains, eight findings and two weeks of invented traffic. Every figure is sample data. Replace it with your own before you publish.
+
+## The pages
+
+- **Overview.** A critical alert, four key figures with sparklines, a status ring joined by flows to the agents and servers, two charts, the open findings, recent activity and calls by server.
+- **Findings.** One table you can sort by any column and filter by text or severity, an empty state when nothing matches, and a drawer with each finding's steps.
+- **Servers.** A sortable server table and 30 days of nightly checks per server, with an inline error state for the server whose evidence has stopped.
+- **Settings.** Grouped form rows, switches, an access-token table and a danger zone.
 
 ## How the data gets in
 
-Everything on the overview comes from the page's front matter or its Markdown body, so an English and a French page are the same layout with different text.
+There is no database and no client-side fetch. Each page is built once from its own file.
 
-- The ring, the lists either side and the key figures are front-matter fields such as `server_1_name`, `server_1_sev` and `kpi_1_value`.
-- Each arc of the ring is a share of a 100-unit circle: `ring_1_dash` is its length and `ring_1_offset` where it starts.
-- Findings, steps and tables are Markdown in the page body, with `<span class="pill sev-high">` for a severity pill.
+- The overview's ring, lists and key figures are front-matter fields such as `server_1_name`, `server_1_sev` and `kpi_1_value`. A sparkline is an SVG path in `kpi_1_line` and `kpi_1_area`, drawn on a 100 by 32 grid.
+- Charts, tables and drawers are HTML in the Markdown body. A table marked `data-cc-sortable` gets sort buttons; a `data-value` on a cell sets its sort key; a link marked `data-cc-drawer` opens the matching `article` in the drawer.
+- Every chart carries a text description, and the calls chart a data table behind a disclosure.
 
-## The severity palette
+## Panel states
 
-Five levels, `critical`, `high`, `medium`, `low` and `ok`, each with a solid colour for dots, arcs and flows and a tint-and-ink pair for pills. Every text pair clears 7:1 in light and dark, and every solid colour clears 3:1 against the surfaces it sits on; `scripts/contrast.py` checks both on every commit. Severity is always written as a word as well, so colour is never the only signal.
+A panel can be loading, empty or in error. The theme draws all three the same way in both colour modes, with a title that says what happened and, where there is one, a single next step.
+
+<div class="cc-states">
+<figure class="cc-state-demo"><div class="cc-state cc-state-loading" aria-busy="true"><p class="cc-state-title">Loading servers</p><span class="visually-hidden">Loading sample data.</span><span class="cc-skel" aria-hidden="true"></span><span class="cc-skel" aria-hidden="true"></span><span class="cc-skel cc-skel-short" aria-hidden="true"></span></div><figcaption>Loading</figcaption></figure>
+<figure class="cc-state-demo"><div class="cc-state cc-state-empty"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16v12H4zM4 7l3-3h10l3 3M9 12h6"/></svg><p class="cc-state-title">No evidence uploaded yet</p><p>Upload a capture from any server to score it.</p><a class="button button-secondary" href="../servers/">Open the servers page</a></div><figcaption>Empty</figcaption></figure>
+<figure class="cc-state-demo"><div class="cc-state cc-state-error"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v4M12 17v.5"/></svg><p class="cc-state-title">Could not read the snapshot</p><p>The file is missing or damaged. Rebuild the site from a fresh capture.</p><a class="button button-secondary" href="../contact/">Report the problem</a></div><figcaption>Error</figcaption></figure>
+</div>
+
+## Keyboard
+
+Press <kbd>?</kbd> on any page for the list. <kbd>/</kbd> searches, <kbd>G</kbd> then <kbd>O</kbd>, <kbd>F</kbd>, <kbd>S</kbd> or <kbd>T</kbd> moves between pages, <kbd>J</kbd> and <kbd>K</kbd> move between table rows, and <kbd>Esc</kbd> closes the drawer. Single-key shortcuts can be turned off in that same list, and the choice is kept in your browser.
+
+## Colour and contrast
+
+Five severity levels, `critical`, `high`, `medium`, `low` and `ok`, each with a solid colour for dots, arcs and bars and a tint-and-ink pair for pills. Every text pair clears 7:1 in light and dark, and every solid colour clears 3:1 against the surfaces it sits on; `scripts/contrast.py` checks both on every commit. Severity is always written as a word as well, so colour is never the only signal.
 
 ## What it does not do
 
-It is a static page. Nothing on it updates by itself: rebuild the site when the data changes.
+It is a static site. Nothing updates by itself, the settings form posts nowhere until you give it an endpoint, and sorting and filtering need JavaScript: without it the tables stay readable in their written order.

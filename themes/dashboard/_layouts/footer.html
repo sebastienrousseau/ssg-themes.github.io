@@ -1,23 +1,12 @@
-<footer class="site-footer cc-foot" id="contact">
+<footer class="site-footer cc-foot">
   <div class="footer-grid">
-    <div>
-      <span class="brand footer-brand"><span class="brand-mark" aria-hidden="true">{{brand_mark}}</span><span>{{name}}</span></span>
-      <p>{{footer_note}}</p>
-    </div>
-    <div>
-      <h2>{{label_explore}}</h2>
-      <ul>
-        <li><a href="{{locale_path}}#findings">{{nav_findings}}</a></li>
-        <li><a href="{{locale_path}}#servers">{{nav_servers}}</a></li>
-        <li><a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a></li>
-        <li><a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>{{label_start}}</h2>
-      <p><a class="footer-action" href="mailto:security@example.com">security@example.com</a></p>
-      <p class="fine-print">© {{copyright_year}} {{name}}. {{label_demo_content}}</p>
-      <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
-    </div>
+    <p class="cc-foot-note"><span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.3 12.5H7.9A0.8 0.8 0 0 1 8.7 13.3V17.7A0.8 0.8 0 0 1 7.9 18.5H6.3A0.8 0.8 0 0 1 5.5 17.7V13.3A0.8 0.8 0 0 1 6.3 12.5Z"/><path d="M11.2 8.5H12.8A0.8 0.8 0 0 1 13.6 9.3V17.7A0.8 0.8 0 0 1 12.8 18.5H11.2A0.8 0.8 0 0 1 10.4 17.7V9.3A0.8 0.8 0 0 1 11.2 8.5Z"/><path d="M16.1 5H17.7A0.8 0.8 0 0 1 18.5 5.8V17.7A0.8 0.8 0 0 1 17.7 18.5H16.1A0.8 0.8 0 0 1 15.3 17.7V5.8A0.8 0.8 0 0 1 16.1 5Z"/><path d="M4 20H20"/></svg></span><span>{{footer_note}}</span></p>
+    <ul class="cc-foot-links" aria-label="{{label_footer_nav}}">
+      <li><a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a></li>
+      <li><a href="{{locale_path}}{{slug_settings}}/">{{nav_settings}}</a></li>
+      <li><a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a></li>
+    </ul>
+    <p class="fine-print">© {{copyright_year}} {{name}}. {{label_demo_content}}</p>
+    <p class="fine-print footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}/{{else}}made-with-static-site-generator/{{/if}}">{{#if foot_made_with}}{{foot_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
   </div>
 </footer>

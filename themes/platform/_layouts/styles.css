@@ -1068,3 +1068,13 @@ main :is(.lead, .hero-lead) {
 main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-inline-size: 29ch;
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 1.65rem; height: 1.65rem; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
+.footer-brand .theme-mark { width: 2rem; height: 2rem; }
+.hero-mark .theme-mark { width: 100%; max-width: 22rem; height: auto; aspect-ratio: 1; }
+@media (max-width: 760px) {
+.hero-mark .theme-mark { max-width: 9rem; }
+}

@@ -1,11 +1,17 @@
 # Investment
 
-Investment is a private-capital theme for Static Site Generator. It sets a
-strict black, ivory and red grid around a firm profile, three strategies, a
-portfolio case study with one photograph and a call for professional
-investors, in English and French. The firm, fund and figures are fictional
-sample content, each labelled as a sample, and nothing in the theme is
-investment advice.
+Investment is a private equity firm theme for Static Site Generator, in
+English and French. Its home page follows the order a founder or an
+investor reads a firm in: a hero with two routes (founders, investors) and an
+investment criteria sheet, the firm in four figures, a four-step approach,
+sectors, a portfolio grid of sample companies with one case study, the team,
+insights, responsible investment and a closing contact section. The footer
+carries a sample legal notice, and an Important information page shows where
+a real firm states its regulatory status and risk warnings.
+
+The sample firm, Halverton Capital, is fictional, and so are its companies,
+people, figures and articles. Each is labelled as a sample, and nothing in
+the theme is investment advice.
 
 ![Investment screenshot](images/screenshot.png)
 
@@ -21,6 +27,19 @@ The committed `skeletonic.min.css` is the published Skeletonic Stylus v3.0.0
 core. It loads before the hand-authored `styles.css`, so the theme's cascade
 layers override the framework. Change `base_url`, the demonstration content
 and the contact address before deployment.
+
+## Design
+
+- Ivory paper, near-black ink and one oxblood accent, with serif headings at
+  56, 40 and 32 pixels and 17-pixel body text
+- 1,068-pixel bands, 734-pixel reading columns and a 20-pixel grid gap
+- a header that is opaque by default and translucent only inside
+  `@supports (backdrop-filter)`, with a `prefers-reduced-transparency`
+  override
+- cards that rise into view with a transform-only, scroll-linked animation,
+  switched off by `prefers-reduced-motion`
+- the theme mark (`assets/marks/`, inlined in the header and footer) is
+  the logo hook: replace it with your own mark
 
 ## Accessibility and resilience
 

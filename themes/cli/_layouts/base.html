@@ -44,7 +44,7 @@
     <link rel="alternate" type="application/atom+xml" title="{{brand_name}} - Atom" href="{{site_path}}atom.xml" />
     <link rel="alternate" type="application/feed+json" title="{{brand_name}} - JSON Feed" href="{{site_path}}feed.json" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
-    <link rel="icon" href="{{site_path}}logo.svg" type="image/svg+xml" />
+    {{#if logo_url}}<link rel="icon" href="{{logo_url}}" type="image/svg+xml" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/cli-favicon.svg" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#111113" />
@@ -81,6 +81,7 @@
             "downloadUrl": "{{download_url}}",
             "softwareHelp": "{{docs_url}}",
             "isAccessibleForFree": true,
+            {{#if app_price_currency}}"offers": { "@type": "Offer", "price": "0", "priceCurrency": "{{app_price_currency}}" },{{/if}}
             "author": { "@id": "{{site_url}}#author" },
             "url": "{{site_url}}"
           },
@@ -102,7 +103,16 @@
             "about": { "@id": "{{site_url}}#{{app_id}}" },
             "author": { "@id": "{{site_url}}#author" },
             "datePublished": "{{date}}"
-          }
+          }{{#if crumb_label}},
+          {
+            "@type": "BreadcrumbList",
+            "@id": "{{permalink}}#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "{{#if label_crumb_home}}{{label_crumb_home}}{{else}}Home{{/if}}", "item": "{{site_url}}{{crumb_locale}}" },
+              { "@type": "ListItem", "position": 2, "name": "{{#if label_docs}}{{label_docs}}{{else}}Docs{{/if}}", "item": "{{site_url}}{{crumb_locale}}getting-started/" },
+              { "@type": "ListItem", "position": 3, "name": "{{crumb_label}}", "item": "{{permalink}}" }
+            ]
+          }{{/if}}
         ]
       }
     </script>

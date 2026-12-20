@@ -1,81 +1,126 @@
 ---
 name: "Belvedere"
 author: "SSG Theme Suite"
-language: "fr-FR"
-lang_code: "FR"
-lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-dashboard"
 theme_colour: "#3b2fb8"
-brand_mark: "CC"
-brand_tagline: "Parc MCP"
-footer_note: "Tableau de bord de démonstration pour Example Co., une entreprise fictive. Noms, hôtes et chiffres sont inventés."
-locale_path: "/dashboard/fr/"
 base_path: "/dashboard/"
+date: "2026-10-14"
+language: "fr-FR"
+lang_code: "FR"
+lang_change: "Changer de langue"
+brand_tagline: "Parc MCP · exemple"
+footer_note: "Belvedere est une entreprise fictive. Noms, hôtes et chiffres de ces pages sont des données d’exemple."
+locale_path: "/dashboard/fr/"
 en_current: ""
 fr_current: ' aria-current="true"'
 label_skip: "Aller au contenu principal"
-label_home: "Accueil de Belvedere"
+label_home: "Vue d’ensemble de Belvedere"
 label_menu: "Menu"
-label_nav: "Tableau de bord"
+label_nav: "Espace de travail"
 label_langs: "Langue"
 label_theme: "Changer le thème de couleur"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
-label_search: "Rechercher sur ce site"
-search_placeholder: "Serveurs, constats…"
-label_explore: "Explorer"
-label_start: "Signaler un problème"
-label_demo_content: "Contenu de démonstration."
-label_made_with: "Fait avec SSG"
-crumb_root: "Example Co. · parc MCP"
-nav_group_estate: "Parc"
-nav_group_site: "Site"
+label_search: "Rechercher dans l’espace"
+search_placeholder: "Constats, serveurs…"
+label_sample: "Données d’exemple"
+label_account: "Compte"
+account_name: "Opérateur d’exemple"
+account_email: "operateur@example.com"
+label_demo_content: "Données d’exemple partout."
+label_footer_nav: "Pages de l’espace"
+label_breadcrumb: "Fil d’Ariane"
+slug_made_with: "fait-avec-static-site-generator"
+foot_made_with: "Fait avec Static Site Generator"
+crumb_root: "Belvedere · parc MCP"
+nav_group_monitor: "Surveiller"
+nav_group_configure: "Configurer"
+nav_group_help: "Aide"
 nav_overview: "Vue d’ensemble"
 nav_findings: "Constats"
-nav_findings_count: "4"
-nav_servers: "Serveurs MCP"
-nav_servers_count: "4"
-nav_mitigation: "Remédiation"
-nav_about: "À propos"
-nav_contact: "Contact"
-snapshot_title: "Instantané hors ligne"
-snapshot_time: "2026-10-14 09:00 UTC"
-snapshot_note: "Vue en lecture seule d’une configuration capturée. Rien n’est en direct."
+nav_findings_count: "7"
+nav_findings_count_label: "7 ouverts"
+nav_servers: "Serveurs"
+nav_servers_count: "5"
+nav_servers_count_label: "5 serveurs"
+nav_settings: "Paramètres"
+nav_about: "À propos du thème"
+nav_contact: "Signaler un problème"
+slug_findings: "constats"
+slug_servers: "serveurs"
+slug_settings: "parametres"
 slug_about: "a-propos"
 slug_contact: "contact"
-title: "À propos du thème Dashboard | Tableau de bord"
-description: "À quoi sert le thème Dashboard, comment fonctionnent son anneau d’état et sa palette de sévérité, et comment remplacer les données de démonstration."
-date: "2026-10-14"
+snapshot_title: "Instantané hors ligne"
+snapshot_time: "14 oct. 2026, 09:00 UTC"
+snapshot_note: "Une capture en lecture seule. Rien n’est en direct sur ces pages."
+label_shortcuts: "Raccourcis clavier"
+keys_title: "Raccourcis clavier"
+keys_close: "Fermer"
+keys_search: "Ouvrir la recherche"
+keys_focus: "Rechercher depuis n’importe où"
+keys_go: "Aller à Vue d’ensemble, Constats, Serveurs ou Paramètres"
+keys_rows: "Passer d’une ligne de tableau à l’autre"
+keys_open: "Ouvrir la ligne active"
+keys_escape: "Fermer un volet ou une boîte de dialogue"
+keys_help: "Afficher cette liste"
+keys_toggle: "Raccourcis à une touche"
+keys_toggle_hint: "Désactivez-les s’ils gênent votre lecteur d’écran ou la saisie vocale."
+drawer_close: "Fermer le détail"
+title: "À propos du thème Dashboard et de ses panneaux | Belvedere"
+description: "À quoi sert le thème Dashboard, ses pages et panneaux, l’origine des données d’exemple, et les règles de clavier et d’accessibilité qu’il respecte."
+keywords: "thème tableau de bord, modèle d’administration, tableau de bord statique, thème SSG"
 layout: "page"
 translation_key: "about"
 current_about: "true"
-eyebrow: "À propos du thème"
-headline: "Un seul écran pour l’état d’un système."
-lead: "Dashboard est un thème en forme de tableau de bord pour les rapports d’état, de sécurité et d’exploitation publiés en pages statiques."
+crumb: "À propos du thème"
+headline: "À propos du thème Dashboard"
+lead: "Un tableau de bord d’administration et d’exploitation publié en pages statiques : l’allure d’une application, les données d’un rapport."
 ---
 ## À quoi il sert
 
-Le thème Dashboard présente un rapport comme une console d’exploitation : une barre latérale de destinations, une barre supérieure avec la recherche et le mode de couleur, et une colonne principale qui commence par ce qui demande de l’attention. Viennent ensuite un anneau d’état entouré des systèmes concernés, une rangée de chiffres clés, et des panneaux pour les constats, les étapes et les tableaux.
+Dashboard présente un rapport d’état, de sécurité ou d’exploitation comme le fait la console d’un produit. Une barre latérale range les pages en trois groupes : Surveiller, Configurer et Aide. Une barre supérieure réunit la recherche, le badge des données d’exemple, la langue, le mode de couleur et le menu du compte. Chaque page s’ouvre ensuite sur son titre, une ligne sur la question à laquelle elle répond, puis les panneaux par ordre d’urgence.
 
-La démonstration est le parc MCP d’Example Co., une entreprise fictive : trois agents, quatre serveurs sur des domaines d’exemple et des constats inventés. Remplacez-la par vos propres données.
+La démonstration est le parc MCP de Belvedere, une entreprise fictive : trois agents, cinq serveurs sur des domaines d’exemple, huit constats et deux semaines de trafic inventé. Tous les chiffres sont des données d’exemple. Remplacez-les par les vôtres avant de publier.
+
+## Les pages
+
+- **Vue d’ensemble.** Une alerte critique, quatre chiffres clés avec leur courbe, un anneau d’état relié aux agents et aux serveurs, deux graphiques, les constats ouverts, l’activité récente et les appels par serveur.
+- **Constats.** Un tableau triable sur chaque colonne et filtrable par texte ou par sévérité, un état vide quand rien ne correspond, et un volet avec les étapes de chaque constat.
+- **Serveurs.** Un tableau triable des serveurs et 30 jours de contrôles nocturnes par serveur, avec un état d’erreur pour le serveur dont la preuve s’est arrêtée.
+- **Paramètres.** Des rangées de formulaire groupées, des interrupteurs, un tableau de jetons d’accès et une zone sensible.
 
 ## D’où viennent les données
 
-Tout ce qui figure sur la vue d’ensemble provient de l’en-tête de la page ou de son corps Markdown : une page anglaise et une page française partagent la même mise en page avec un texte différent.
+Pas de base de données ni de chargement côté navigateur : chaque page est construite une fois à partir de son propre fichier.
 
-- L’anneau, les listes de part et d’autre et les chiffres clés sont des champs d’en-tête comme `server_1_name`, `server_1_sev` et `kpi_1_value`.
-- Chaque arc de l’anneau est une part d’un cercle de 100 unités : `ring_1_dash` est sa longueur et `ring_1_offset` son point de départ.
-- Les constats, les étapes et les tableaux sont du Markdown dans le corps de la page, avec `<span class="pill sev-high">` pour une pastille de sévérité.
+- L’anneau, les listes et les chiffres clés de la vue d’ensemble sont des champs d’en-tête comme `server_1_name`, `server_1_sev` et `kpi_1_value`. Une courbe est un tracé SVG dans `kpi_1_line` et `kpi_1_area`, dessiné sur une grille de 100 sur 32.
+- Les graphiques, les tableaux et les volets sont du HTML dans le corps Markdown. Un tableau marqué `data-cc-sortable` reçoit des boutons de tri ; un `data-value` sur une cellule fixe sa clé de tri ; un lien marqué `data-cc-drawer` ouvre l’`article` correspondant dans le volet.
+- Chaque graphique porte une description textuelle, et celui des appels un tableau de données derrière un bouton d’affichage.
 
-## La palette de sévérité
+## États des panneaux
 
-Cinq niveaux, `critical`, `high`, `medium`, `low` et `ok`, chacun avec une couleur pleine pour les points, les arcs et les flux, et un couple teinte et encre pour les pastilles. Chaque couple de texte dépasse 7:1 en clair comme en sombre, et chaque couleur pleine dépasse 3:1 sur les surfaces qui la portent ; `scripts/contrast.py` vérifie les deux à chaque commit. La sévérité est toujours écrite en toutes lettres : la couleur n’est jamais le seul signal.
+Un panneau peut être en chargement, vide ou en erreur. Le thème dessine les trois de la même façon dans les deux modes de couleur, avec un titre qui dit ce qui se passe et, quand elle existe, une seule action suivante.
+
+<div class="cc-states">
+<figure class="cc-state-demo"><div class="cc-state cc-state-loading" aria-busy="true"><p class="cc-state-title">Chargement des serveurs</p><span class="visually-hidden">Chargement des données d’exemple.</span><span class="cc-skel" aria-hidden="true"></span><span class="cc-skel" aria-hidden="true"></span><span class="cc-skel cc-skel-short" aria-hidden="true"></span></div><figcaption>Chargement</figcaption></figure>
+<figure class="cc-state-demo"><div class="cc-state cc-state-empty"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16v12H4zM4 7l3-3h10l3 3M9 12h6"/></svg><p class="cc-state-title">Aucune preuve déposée</p><p>Déposez une capture de n’importe quel serveur pour le noter.</p><a class="button button-secondary" href="../serveurs/">Ouvrir la page des serveurs</a></div><figcaption>Vide</figcaption></figure>
+<figure class="cc-state-demo"><div class="cc-state cc-state-error"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 2 20h20zM12 10v4M12 17v.5"/></svg><p class="cc-state-title">Lecture de l’instantané impossible</p><p>Le fichier manque ou est abîmé. Reconstruisez le site à partir d’une nouvelle capture.</p><a class="button button-secondary" href="../contact/">Signaler le problème</a></div><figcaption>Erreur</figcaption></figure>
+</div>
+
+## Clavier
+
+Appuyez sur <kbd>?</kbd> sur n’importe quelle page pour voir la liste. <kbd>/</kbd> lance la recherche, <kbd>G</kbd> puis <kbd>O</kbd>, <kbd>F</kbd>, <kbd>S</kbd> ou <kbd>T</kbd> change de page, <kbd>J</kbd> et <kbd>K</kbd> passent d’une ligne de tableau à l’autre, et <kbd>Échap</kbd> ferme le volet. Les raccourcis à une touche se désactivent dans cette même liste, et le choix reste dans votre navigateur.
+
+## Couleur et contraste
+
+Cinq niveaux de sévérité, `critical`, `high`, `medium`, `low` et `ok`, chacun avec une couleur pleine pour les points, les arcs et les barres, et un couple teinte et encre pour les pastilles. Chaque couple de texte dépasse 7:1 en clair comme en sombre, et chaque couleur pleine dépasse 3:1 sur les surfaces qui la portent ; `scripts/contrast.py` vérifie les deux à chaque commit. La sévérité est toujours écrite en toutes lettres : la couleur n’est jamais le seul signal.
 
 ## Ce qu’il ne fait pas
 
-C’est une page statique. Rien ne s’y met à jour tout seul : reconstruisez le site quand les données changent.
+C’est un site statique. Rien ne se met à jour tout seul, le formulaire des paramètres n’envoie rien tant que vous ne lui donnez pas de point d’accès, et le tri comme le filtrage demandent JavaScript : sans lui, les tableaux restent lisibles dans leur ordre d’écriture.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Verify that every theme uses raster imagery from the local CloudCDN repo.
+"""Verify that every theme uses raster imagery and its mark from the local CloudCDN repo.
 
 Registry screenshots and thumbnails are excluded: they are generated from the
 local theme builds and are not source photography. Set CLOUDCDN_ROOT to use a
@@ -38,6 +38,15 @@ REFERENCE_EXTENSIONS = {".css", ".html", ".js", ".json", ".md", ".styl", ".toml"
 # raster photography. IDE and App draw their product shots in HTML and CSS;
 # Generator's only visuals are its live tool, a code panel and dice.
 VECTOR_ONLY_THEMES = {"dashboard", "consulting", "ide", "app", "generator"}
+
+# Every theme's header mark and favicon are its beonux mark, whose masters
+# live on CloudCDN under clients/beonux-icons/v1/ssg-themes/. A theme ships
+# byte-identical copies in assets/marks/ and inlines the symbolic drawing,
+# minus its <title>, in its header. Themes still being wired by their own
+# design pass are listed here; the set must end empty.
+MARKS_DIR = Path("assets") / "marks"
+MARKS_PENDING: frozenset[str] = frozenset({"api"})
+TITLE_RE = re.compile(rb"<title>[^<]*</title>")
 
 
 def has_client_logo_master(theme: str, stem: str) -> bool:
@@ -79,11 +88,72 @@ def is_referenced(asset: Path, theme_root: Path) -> bool:
     return False
 
 
+def inline_mark(symbolic: bytes) -> bytes:
+    """Return the header copy of a symbolic mark: the file without its title."""
+    return TITLE_RE.sub(b"", symbolic, count=1).strip()
+
+
+def layout_bytes(theme_root: Path) -> list[bytes]:
+    layouts = theme_root / "_layouts"
+    if not layouts.is_dir():
+        return []
+    return [path.read_bytes() for path in sorted(layouts.rglob("*.html"))]
+
+
+def check_theme_mark(theme_root: Path) -> list[str]:
+    """Return why a theme's favicon or header does not use its mark."""
+    name = theme_root.name
+    marks = theme_root / MARKS_DIR
+    favicon = marks / f"{name}-favicon.svg"
+    symbolic = marks / f"{name}-symbolic.svg"
+    missing = [path.name for path in (favicon, symbolic) if not path.is_file()]
+    if missing:
+        return [f"{name}: missing {', '.join(missing)} in {MARKS_DIR}"]
+    layouts = layout_bytes(theme_root)
+    errors = []
+    if not any(favicon.name.encode() in text for text in layouts):
+        errors.append(f"{name}: no layout links {favicon.name} as the favicon")
+    if not any(inline_mark(symbolic.read_bytes()) in text for text in layouts):
+        errors.append(f"{name}: no layout inlines {symbolic.name} as the header mark")
+    return errors
+
+
+def check_marks(themes: Path, cdn: Path,
+                pending: frozenset[str] = MARKS_PENDING) -> list[str]:
+    """Return every theme-mark fault: copies off CloudCDN, or marks unwired."""
+    cdn_svgs = {digest(path) for path in cdn.rglob("*.svg") if path.is_file()}
+    errors: list[str] = []
+    for theme_root in sorted(path for path in themes.iterdir() if path.is_dir()):
+        marks = theme_root / MARKS_DIR
+        copies = sorted(marks.glob("*.svg")) if marks.is_dir() else []
+        errors.extend(
+            f"{theme_root.name}: {MARKS_DIR / copy.name} does not match a CloudCDN master"
+            for copy in copies
+            if digest(copy) not in cdn_svgs
+        )
+        faults = check_theme_mark(theme_root)
+        if theme_root.name not in pending:
+            errors.extend(faults)
+        elif not faults:
+            errors.append(f"{theme_root.name}: wired, remove it from MARKS_PENDING")
+    return errors
+
+
 def main() -> int:
     if not CDN.is_dir():
         print(f"error: CloudCDN checkout not found: {CDN}", file=sys.stderr)
         print("set CLOUDCDN_ROOT to its local path", file=sys.stderr)
         return 2
+
+    mark_errors = check_marks(THEMES, CDN)
+    for error in mark_errors:
+        print(f"THEME MARK  {error}")
+    if mark_errors:
+        print(
+            f"cloudcdn-images: FAIL — {len(mark_errors)} theme mark fault(s)",
+            file=sys.stderr,
+        )
+        return 1
 
     cdn_hashes: dict[str, Path] = {}
     for source in rasters(CDN):

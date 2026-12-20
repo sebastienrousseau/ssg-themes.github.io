@@ -292,7 +292,7 @@ a:hover { color: var(--accent-hover); }
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0.5rem 1rem;
+  gap: 0.5rem;
   min-height: 4.6rem;
   padding-block: 0.4rem;
 }
@@ -374,7 +374,7 @@ a:hover { color: var(--accent-hover); }
 
 .style-gym .nav-cta:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--accent-ink); text-decoration: none; }
 
-.header-actions { display: flex; align-items: center; gap: 0.4rem; }
+.header-actions { display: flex; align-items: center; gap: 0.5rem; }
 
 .nav-toggle, .theme-toggle {
   display: inline-flex;
@@ -423,6 +423,35 @@ a:hover { color: var(--accent-hover); }
 }
 
 #ssg-search-btn:hover { border-color: var(--accent); color: var(--accent); }
+
+/* One control family in the header: search, mode and menu are 44px tall,
+   4px corners, icons centred, 8px apart, tops aligned. The docked search
+   trigger drops the generator's floating styles and its visible label;
+   main.js gives it the name "Search Ctrl K" (or Cmd K). */
+.site-header #ssg-search-btn {
+  position: static;
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  box-sizing: border-box;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-height: 2.75rem;
+  padding: 0;
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.site-header #ssg-search-btn svg { flex: none; width: 1.125rem; height: 1.125rem; }
+.site-header #ssg-search-btn span, .site-header #ssg-search-btn kbd { display: none; }
+.site-header #ssg-search-btn:hover { box-shadow: none; }
+.site-header .nav-toggle, .site-header #mode-toggle.theme-toggle { box-sizing: border-box; height: 2.75rem; }
+
+/* Holds the trigger's place until main.js docks it, so the row does not
+   shift when it arrives. */
+.header-actions [data-ssg-search]:empty { display: inline-block; width: 2.75rem; height: 2.75rem; }
 
 /* The generator ships the badge as "K"; main.js rewrites it to "Ctrl K" or
    "⌘K" after first paint. In the header row a wider badge pushed the nav
@@ -927,7 +956,9 @@ html.no-js .nav-toggle { display: none; }
 /* ---------- content pages ---------- */
 
 .page-shell { padding-block: clamp(2.5rem, 5vw, 4.5rem) clamp(3.5rem, 7vw, 6rem); }
-.page-grid { max-width: 68rem; margin-inline: auto; }
+/* The content column shares the header's edges (.wrap); the 72ch cap
+   on running text below keeps the reading measure. */
+.page-grid { max-width: none; margin-inline: auto; }
 .page-header { margin-bottom: 2rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--line-soft); }
 .page-header h1 { margin-bottom: 0.75rem; font-size: clamp(2rem, 4.2vw, 3.4rem); text-transform: uppercase; }
 .lead { max-width: 66ch; margin: 0; color: var(--ink-soft); font-size: clamp(1.08rem, 1.4vw, 1.22rem); }
@@ -1074,6 +1105,245 @@ html.no-js .nav-toggle { display: none; }
 .fine-print { font-size: 0.86rem; }
 .site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; padding: 0; margin: 0; white-space: nowrap; }
 
+/* ---------- home: this week ---------- */
+
+.gym-week, .gym-bento, .gym-plans, .gym-visit {
+  padding-block: clamp(3.5rem, 7vw, 6rem);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.gym-week, .gym-plans { background: var(--bg); }
+.gym-bento, .gym-visit { background: var(--surface); }
+
+.section-link { max-width: none; margin: 1.75rem 0 0; color: var(--ink-soft); }
+.section-link a { display: inline-flex; align-items: center; min-height: 2.75rem; font-weight: 800; text-underline-offset: 0.2em; }
+
+.week-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.week-grid > li {
+  padding: 1.1rem 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-top: 3px solid var(--mark);
+  border-radius: 6px;
+}
+
+.week-grid > li:nth-child(even) { border-top-color: var(--mark-alt); }
+
+.week-grid h3 {
+  margin: 0 0 0.85rem;
+  font-size: 0.95rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.week-grid ul { display: grid; gap: 0.9rem; margin: 0; padding: 0; list-style: none; }
+.session { display: grid; gap: 0.15rem; }
+.session time { color: var(--ink); font-size: 1.05rem; font-weight: 900; font-variant-numeric: tabular-nums; }
+.session span { color: var(--ink-soft); font-size: 0.92rem; font-weight: 600; line-height: 1.35; }
+
+.style-gym .session .level {
+  justify-self: start;
+  margin-top: 0.2rem;
+  padding: 0.1rem 0.45rem;
+  background: var(--accent-soft);
+  border-radius: 3px;
+  color: var(--on-accent-soft);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* ---------- home: classes bento ---------- */
+
+.bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+
+.bento > article {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.5rem;
+  background: var(--bg);
+  border: 1px solid var(--line-soft);
+  border-radius: 6px;
+}
+
+.bento h3 { margin: 0; font-size: 1.2rem; text-transform: uppercase; }
+.bento p { margin: 0; color: var(--ink-soft); font-size: 0.96rem; }
+/* In a tall tile the icon stays at the top and the words sit at the foot. */
+.bento > article:not(.tile-lead) > h3 { margin-top: auto; }
+
+.tile-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.bento > .tile-lead { grid-column: span 2; grid-row: span 2; gap: 0; padding: 0; overflow: hidden; border-top: 3px solid var(--mark); }
+.tile-lead img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; background: var(--band); }
+.tile-body { display: grid; gap: 0.6rem; padding: clamp(1.5rem, 3vw, 2.25rem); }
+.tile-body .tier { color: var(--accent); font-size: 0.78rem; font-weight: 900; letter-spacing: 0.12em; text-transform: uppercase; }
+.bento .tile-lead h3 { font-size: clamp(1.5rem, 2.6vw, 2.1rem); }
+.bento .tile-lead p:not(.tier) { font-size: 1.05rem; }
+
+/* ---------- home: first session safety ---------- */
+
+.safety-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin: 2rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.safety-list li {
+  padding: 1.1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-left: 4px solid var(--mark);
+  border-radius: 6px;
+  color: var(--ink);
+  font-weight: 700;
+}
+
+/* ---------- membership plans (home and the membership page) ---------- */
+
+.plan-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+
+.plan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: clamp(1.5rem, 2.5vw, 2rem);
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-top: 3px solid var(--mark-alt);
+  border-radius: 6px;
+}
+
+.plan.plan-featured { border: 2px solid var(--mark); border-top-width: 3px; }
+
+.style-gym .plan h3, .style-gym .plan .plan-name {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.style-gym .plan-tag {
+  position: absolute;
+  top: clamp(1.5rem, 2.5vw, 2rem);
+  right: clamp(1.5rem, 2.5vw, 2rem);
+  margin: 0;
+  padding: 0.15rem 0.55rem;
+  background: var(--accent-soft);
+  border-radius: 3px;
+  color: var(--on-accent-soft);
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.style-gym .plan-price { margin: 0.9rem 0 0.4rem; color: var(--ink-soft); font-weight: 700; }
+.plan-price b { color: var(--ink); font-size: clamp(2.2rem, 4vw, 2.8rem); font-weight: 900; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.style-gym .plan-text { margin: 0; color: var(--ink-soft); }
+
+.style-gym .plan ul {
+  margin: 1.1rem 0 0;
+  padding: 1rem 0 0 1.15rem;
+  border-top: 1px solid var(--line-soft);
+  color: var(--ink);
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.style-gym .plan li + li { margin-top: 0.45rem; }
+/* Room for the tag in the corner, so it never sits over the name. */
+.style-gym .plan-featured :is(h3, .plan-name) { max-width: calc(100% - 7.5rem); }
+.prose .plan-grid { margin: 0 0 1rem; }
+
+/* ---------- home: visit ---------- */
+
+.visit-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; }
+
+.visit-card {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  background: var(--bg);
+  border: 1px solid var(--line-soft);
+  border-top: 3px solid var(--mark);
+  border-radius: 6px;
+}
+
+.visit-card + .visit-card { border-top-color: var(--mark-alt); }
+.visit-card h3 { margin: 0 0 1rem; font-size: 1.2rem; text-transform: uppercase; }
+.visit-card address { color: var(--ink); font-size: 1.1rem; font-style: normal; font-weight: 700; line-height: 1.5; }
+.visit-call { margin: 1rem 0 0; }
+
+.visit-call a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  font-weight: 800;
+  text-underline-offset: 0.2em;
+}
+
+.hours { display: grid; grid-template-columns: auto 1fr; gap: 0.7rem 1.5rem; margin: 0; }
+.hours dt { color: var(--ink); font-weight: 800; }
+.hours dd { margin: 0; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+
+/* The hero photograph is a portrait neon sign, framed 4:5 on the sign:
+   the composition gate wants at least 70% of each axis kept. */
+.hero-media.hero-portrait img { aspect-ratio: 4 / 5; object-position: 50% 30%; }
+
+/* Tiles settle into place as they scroll in. Transform only, so contrast
+   and layout never change; off when the visitor asks for less motion. */
+@keyframes gym-rise {
+  from { transform: translateY(1.25rem); }
+  to { transform: none; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .week-grid > li, .bento > article, .plan-grid > .plan, .process-grid article {
+      animation: gym-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+}
+
+@media (max-width: 75rem) {
+  .week-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+
+@media (max-width: 62rem) {
+  .bento, .plan-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento > .tile-lead { grid-row: auto; }
+  .plan-grid > .plan:last-child { grid-column: span 2; }
+}
+
+@media (max-width: 40rem) {
+  .week-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+  .bento, .plan-grid, .visit-grid, .safety-list { grid-template-columns: minmax(0, 1fr); }
+  .bento > .tile-lead, .plan-grid > .plan:last-child { grid-column: auto; }
+  .hours { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; }
+  .hours dd + dt { margin-top: 0.6rem; }
+}
+
 /* ---------- narrow screens ---------- */
 
 @media (max-width: 62rem) {
@@ -1119,3 +1389,8 @@ main :is(.lead, .hero-lead) {
 main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-inline-size: 23ch;
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 32px; height: 32px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }

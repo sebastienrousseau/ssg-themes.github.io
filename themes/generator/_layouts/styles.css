@@ -347,8 +347,7 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
 }
 .brand:hover { color: var(--ink); }
 .site-header .brand { flex: none; white-space: nowrap; }
-.brand-logo { color: var(--accent); flex: none; }
-.brand-pips { fill: var(--accent-ink); }
+.theme-mark { color: var(--accent); }
 .brand-badge {
   padding: 0.125rem 0.5rem;
   border-radius: 980px;

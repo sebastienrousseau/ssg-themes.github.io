@@ -39,7 +39,7 @@ ssg 0.0.77 gives layouts no site-wide variables and no nested front matter, so e
 
 | Keys | Used for |
 | --- | --- |
-| `brand_mark`, `brand_strong`, `brand_rest`, `home_url`, `name`, `title_suffix` | Brand in the top bar, `og:site_name`, the title suffix |
+| `brand_logo` (an image shown instead of the theme mark), `brand_strong`, `brand_rest`, `home_url`, `name`, `title_suffix` | Brand in the top bar, `og:site_name`, the title suffix |
 | `favicon_ico`, `favicon_svg`, `apple_touch_icon`, `og_image`, `theme_color`, `fonts_css` | Icons, card image, theme colour, an optional font stylesheet |
 | `img_origin`, `media_origin` | Extra origins the CSP allows for images and media |
 | `top_1_label` ... `top_3_url` | Top bar links |

@@ -1,0 +1,41 @@
+{{#extends "base"}}{{#block "main"}}
+<div class="band page-top">
+  <nav class="crumbs" aria-label="{{label_crumbs}}"><ol><li><a href="{{locale_path}}">{{label_home_short}}</a></li><li><a href="{{locale_path}}{{slug_shop}}/" aria-current="page">{{crumb_name}}</a></li></ol></nav>
+  <div class="page-head">
+    <h1>{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+  </div>
+</div>
+<section class="collection band" id="collection" aria-labelledby="results-heading">
+  <span class="filter-target" id="seating"></span><span class="filter-target" id="desks"></span><span class="filter-target" id="lighting"></span><span class="filter-target" id="decor"></span>
+  <nav class="chips" aria-label="{{label_categories}}">
+    <a class="chip chip-all" href="#collection">{{label_all}}</a>
+    <a class="chip chip-seating" href="#seating">{{cat_seating}}</a>
+    <a class="chip chip-desks" href="#desks">{{cat_desks}}</a>
+    <a class="chip chip-lighting" href="#lighting">{{cat_lighting}}</a>
+    <a class="chip chip-decor" href="#decor">{{cat_decor}}</a>
+  </nav>
+  <form class="facets" aria-labelledby="facets-heading">
+    <h2 class="visually-hidden" id="facets-heading">{{label_filters}}</h2>
+    <fieldset>
+      <legend>{{label_material}}</legend>
+      <label><input type="radio" name="material" id="m-all" value="all" checked> {{label_any}}</label>
+      <label><input type="radio" name="material" id="m-wood" value="wood"> {{mat_wood}}</label>
+      <label><input type="radio" name="material" id="m-metal" value="metal"> {{mat_metal}}</label>
+      <label><input type="radio" name="material" id="m-ceramic" value="ceramic"> {{mat_ceramic}}</label>
+      <label><input type="radio" name="material" id="m-fabric" value="fabric"> {{mat_fabric}}</label>
+    </fieldset>
+    <fieldset>
+      <legend>{{label_price}}</legend>
+      <label><input type="radio" name="price" id="p-all" value="all" checked> {{label_any}}</label>
+      <label><input type="radio" name="price" id="p-low" value="low"> {{price_low}}</label>
+      <label><input type="radio" name="price" id="p-mid" value="mid"> {{price_mid}}</label>
+      <label><input type="radio" name="price" id="p-high" value="high"> {{price_high}}</label>
+    </fieldset>
+    <button class="button button-quiet facets-reset" type="reset">{{label_reset}}</button>
+  </form>
+  <h2 class="results" id="results-heading" data-results data-label-one="{{label_results_one}}" data-label-many="{{label_results_many}}">{{label_results_all}}</h2>
+  <div class="prose shop-grid">{{!content}}</div>
+  <p class="no-results">{{label_no_results}}</p>
+</section>
+{{/block}}

@@ -54,8 +54,8 @@
 {{#if me_url_1}}    <link rel="me" href="{{me_url_1}}" />
 {{/if}}{{#if me_url_2}}    <link rel="me" href="{{me_url_2}}" />
 {{/if}}{{#if me_url_3}}    <link rel="me" href="{{me_url_3}}" />
-{{/if}}    <link rel="icon" type="image/x-icon" href="{{icon_base}}/favicon.ico" sizes="16x16 32x32" />
-    <link rel="apple-touch-icon" href="{{icon_base}}/v1/icons/{{apple_touch_icon_sizes}}.png" sizes="{{apple_touch_icon_sizes}}" />
+{{/if}}    {{#if icon_base}}<link rel="icon" type="image/x-icon" href="{{icon_base}}/favicon.ico" sizes="16x16 32x32" />
+    <link rel="apple-touch-icon" href="{{icon_base}}/v1/icons/{{apple_touch_icon_sizes}}.png" sizes="{{apple_touch_icon_sizes}}" />{{else}}<link rel="icon" type="image/svg+xml" href="/assets/marks/academic-favicon.svg" />{{/if}}
     <link rel="manifest" href="/manifest.json" />
     <link rel="alternate" type="application/rss+xml" href="/rss.xml" />
     <link rel="alternate" type="application/feed+json" href="/feed.json" title="JSON Feed" />

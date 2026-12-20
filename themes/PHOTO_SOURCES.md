@@ -5,11 +5,15 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | Theme | Local theme asset | CloudCDN source |
 | --- | --- | --- |
 | Research | `research/images/research-{320,640}.webp`, `research/images/research.webp` | `https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-{320,640,1200}.webp` |
-| Product | `product/images/rider.webp` | `https://cloudcdn.pro/stocks/images/isaac-quesada-0-idx4o9_2o-1200.webp` |
 | Product | `product/images/motion-{320,640,1200}.webp`, `product/images/motion.webp` | `https://cloudcdn.pro/stocks/images/osman-rana-G7VN8NadjO0-{320,640,1200}.webp` |
 | Investment | `investment/images/architecture.webp` | `https://cloudcdn.pro/stocks/images/tadas-petrokas-ITqpES3TycI-unsplash-1200.webp` |
-| Ecommerce | `ecommerce/images/sofa.webp` | `https://cloudcdn.pro/stocks/images/sinclair-creates-xKi8yLviaSw-1200.webp` |
-| Ecommerce | `ecommerce/images/craft-{320,640,1200}.webp`, `ecommerce/images/craft.webp` | `https://cloudcdn.pro/stocks/images/ylanite-koppens-1445419-{320,640,1200}.webp` |
+| Investment | `investment/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` (page ground, CSS) | `https://cloudcdn.pro/stocks/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` |
+| Ecommerce | `ecommerce/images/chair-{320,640}.webp`, `ecommerce/images/chair.webp`, `ecommerce/images/chair-1920.webp` | `https://cloudcdn.pro/stocks/images/sinclair-creates-xKi8yLviaSw-{320,640,1200,1920}.webp` |
+| Ecommerce | `ecommerce/images/desk-{320,640}.webp`, `ecommerce/images/desk.webp` | `https://cloudcdn.pro/stocks/images/karolina-grabowska-8092366-{320,640,1200}.webp` |
+| Ecommerce | `ecommerce/images/floor-lamp-{320,640}.webp`, `ecommerce/images/floor-lamp.webp` | `https://cloudcdn.pro/stocks/images/david-van-dijk-3LTht2nxd34-{320,640,1200}.webp` |
+| Ecommerce | `ecommerce/images/pendant-{320,640}.webp`, `ecommerce/images/pendant.webp` | `https://cloudcdn.pro/stocks/images/pierre-chatel-innocenti-pxoZSTdAzeU-{320,640,1200}.webp` |
+| Ecommerce | `ecommerce/images/vases-{320,640}.webp`, `ecommerce/images/vases.webp` | `https://cloudcdn.pro/stocks/images/maarten-deckers-0-frPETzEVs-{320,640,1200}.webp` |
+| Ecommerce | `ecommerce/images/planters-{320,640}.webp`, `ecommerce/images/planters.webp` | `https://cloudcdn.pro/stocks/images/ylanite-koppens-1445419-{320,640,1200}.webp` |
 | Portfolio | `portfolio/images/portrait-{320,640}.webp`, `portfolio/images/portrait.webp` | `https://cloudcdn.pro/stocks/images/sound-on-3394650-{320,640,1200}.webp` |
 | Portfolio | `portfolio/images/hero-{320,640}.webp`, `portfolio/images/hero.webp` | `https://cloudcdn.pro/stocks/images/simone-hutsch-IylbHVX6MmQ-{320,640,1200}.webp` |
 | SaaS | `saas/images/momentum-{320,640}.webp`, `saas/images/momentum.webp` | `https://cloudcdn.pro/stocks/images/tom-parkes-Ns-BIiW_cNU-{320,640,1200}.webp` |
@@ -20,7 +24,6 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | Advisor | `advisor/images/decision-{320,640}.webp`, `advisor/images/decision.webp` | `https://cloudcdn.pro/stocks/images/corporate-finance-{320,640,1200}.webp` |
 | Advisor | `advisor/images/adviser-{320,640}.webp`, `advisor/images/adviser.webp` | `https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-{320,640,1200}.webp` |
 | Velocity | `velocity/images/horizon-{320,640}.webp`, `velocity/images/horizon.webp` | `https://cloudcdn.pro/stocks/images/alessio-soggetti-C4HO6MzEWrU-{320,640,1200}.webp` |
-| Sebastienrousseau | `sebastienrousseau/assets/_root/_csp/logo-{akqa,barclays,hsbc,paypal,shazam,virgin}.webp` | `https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/{akqa,barclays,hsbc,paypal,shazam,virgin}.webp` |
 
 Dashboard is an all-vector operations dashboard theme (SVG status ring, flow diagrams and KPI tiles) and ships no raster photography.
 

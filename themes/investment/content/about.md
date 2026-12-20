@@ -1,83 +1,111 @@
 ---
-name: "Halverton"
-short_name: "CO"
 title: "About the theme | Investment private equity theme"
-description: "What the Investment private equity theme is for, how its black, ivory and red grid works, and how it keeps performance figures honest."
-keywords: "Investment theme, investment firm website, disclosure design"
-author: "SSG Theme Suite"
-date: "2026-09-13"
+description: "What the Investment theme is for, how its home page is ordered for founders and investors, and how it keeps sample figures honest."
+keywords: "Investment theme, private equity website, disclosure design"
+date: "2026-12-20"
 layout: "page"
-language: "en-GB"
-lang_code: "EN"
-lang_change: "Change language"
-schema: "page"
 changefreq: "yearly"
+translation_key: "about"
+eyebrow: "About the theme"
+headline: "A firm website that earns trust."
+lead: "Investment is a theme for private equity and private capital firms that want to explain how they invest, plainly and with evidence."
+name: "Halverton Capital"
+short_name: "HC"
+author: "SSG Theme Suite"
+schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-investment"
-theme_colour: "#090909"
-brand_mark: "C"
-footer_note: "Patient ownership, operational discipline and accountable partnership. Halverton Capital is a fictional firm; nothing here is investment advice."
-cta_primary: "Speak with the team"
-eyebrow: "About the theme"
-headline: "Conviction deserves context."
-lead: "The Investment theme brings a disciplined editorial system to investment stories, operating capabilities and disclosures."
-locale_path: "/investment/"
+theme_colour: "#141414"
 base_path: "/investment/"
+label_menu: "Menu"
+language: "en-GB"
+lang_code: "EN"
+lang_change: "Change language"
+locale_path: "/investment/"
 en_current: ' aria-current="true"'
 fr_current: ""
-label_home: "Halverton home"
-label_menu: "Menu"
+footer_note: "Patient capital for mid-market companies in the UK and France. A fictional sample firm for the Investment theme."
+cta_primary: "Get in touch"
+label_home: "Halverton Capital home"
 label_nav: "Primary"
 label_langs: "Language"
 label_theme: "Change colour theme"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 label_theme_system: "System"
-label_explore: "Explore"
-label_start: "Speak with the team"
+label_skip: "Skip to main content"
+label_firm: "Firm"
+label_read: "Read"
+label_start: "Contact"
 label_demo_content: "Demonstration content."
-label_made_with: "Made with SSG"
-nav_services: "Strategies"
-nav_work: "Case study"
-nav_work_long: "Portfolio case study"
-nav_about: "About"
+label_legal_heading: "Important information (sample)"
+legal_notice: "Halverton Capital is a fictional firm created to demonstrate this theme. It is not authorised or regulated by any authority, manages no fund and offers no product or service. Nothing on this site is an offer, a solicitation, or investment, legal or tax advice. All figures, companies and people are illustrative, and past performance is not a guide to future returns."
+nav_approach: "Approach"
+nav_sectors: "Sectors"
+nav_portfolio: "Portfolio"
+nav_team: "Team"
+nav_insights: "Insights"
+nav_responsible: "Sustainability"
+nav_responsible_long: "Responsible investment"
+nav_about: "About the theme"
 nav_contact: "Contact"
+nav_legal: "Important information"
 slug_about: "about"
 slug_contact: "contact"
-label_skip: "Skip to main content"
-translation_key: "about"
+slug_legal: "important-information"
+slug_made_with: "made-with-static-site-generator"
+foot_made_with: "Made with Static Site Generator"
 ---
-
 ## What the theme is for
 
-Investment is a website theme for private equity, infrastructure and other
-private capital firms. The home page sets out the firm's profile and four key
-figures, three strategies, a record of capital deployed, a portfolio case
-study, quotes from portfolio leaders and a call for professional investors.
+Investment is a website theme for private equity, growth and other private
+capital firms. Its home page follows the order a founder or an investor
+reads a firm in: what the firm looks for, how it works, the sectors it knows,
+the companies it has backed, the people involved, what it publishes, how it
+approaches responsible investment, and how to get in touch.
 
-## A decisive visual language
+## Two audiences, two routes
 
-Black, warm white and red form a strict grid drawn from institutional
-editorial design. The geometric shapes are drawn in CSS and are purely
-decorative; the one photograph, in the case study, is served in sizes from
-320 to 1,200 pixels wide and cropped for small screens.
+The hero carries two actions and no more. Founders and management teams go
+to the contact page; investors and consultants go to the investor relations
+section. The closing section repeats both, so neither audience has to scroll
+back to the top.
 
-## Responsible performance communication
+## The criteria sheet
 
-A real firm should separate realised proceeds from unrealised value, name the
-reporting period, explain how each figure was calculated and put risk next to
-return. Every figure in the demonstration is labelled as a sample, and the
-theme does not provide investment or legal advice.
+Instead of an abstract picture, the hero shows the firm's investment
+criteria as a short table: company value, equity per investment, ownership,
+regions and typical hold. It is the one-page summary advisers ask for first,
+and it is real text that search engines and screen readers can read.
+
+## Figures that stay honest
+
+Every number in the demonstration carries a sample label, and the case study
+says that its gross multiple is before fees, costs and carried interest. A
+real firm should name the reporting period and the method behind each
+figure, separate realised from unrealised value, and put risk next to
+return. The footer holds a sample notice where your own regulatory status
+and risk warnings belong.
+
+## Design
+
+Ivory paper, near-black ink and one oxblood accent; serif headings at three
+sizes; a 1,068-pixel content width and a 20-pixel grid gap. The header is
+opaque by default and translucent only where the browser supports it and the
+reader has not asked for less transparency. Cards rise slightly as they come
+into view, using transform only, and stay still when reduced motion is set.
+The one photograph, in the case study, is served in widths from 320 to 1,200
+pixels with a separate crop for small screens.
 
 ## Accessible by design
 
-The palette meets WCAG AAA text contrast in both schemes. Keyboard focus,
-target size, heading order and responsive reflow are checked by the gallery's
-gates on every build.
+Text meets WCAG AAA contrast in light and dark modes. Keyboard focus,
+44-pixel targets, heading order and reflow down to 320 pixels are checked by
+the gallery's gates on every build.
 
 ## The sample firm
 
-Halverton Capital, its fund, its portfolio companies, figures and quotes are
-invented for this demonstration. Replace them with your own approved
-disclosures before you publish.
+Halverton Capital, its portfolio companies, people, figures and articles are
+invented for this demonstration. Replace them with your own approved content
+before you publish.

@@ -240,10 +240,6 @@ kbd {
   text-decoration: none;
 }
 .brand:hover { color: var(--ink); }
-.brand-mark { width: 28px; height: 28px; }
-.brand-mark rect { fill: var(--accent); }
-.brand-mark path { fill: none; stroke: var(--accent-ink); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
-.brand-mark path + path { fill: var(--accent-ink); }
 .site-nav { display: flex; align-items: center; gap: 0.25rem; }
 .site-nav a {
   display: inline-flex;
@@ -925,3 +921,8 @@ html { scroll-padding-block-start: 5rem; }
 .contact-form textarea { min-height: 9rem; resize: vertical; }
 .contact-form .field-hint { margin: 0; color: var(--ink-muted); font-size: 14px; }
 .contact-form .btn { justify-self: start; }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }

@@ -277,7 +277,6 @@
   .style-advisor .site-header .site-nav .nav-cta { border-radius: 0; background: var(--st-brand); color: var(--st-on-brand); }
   .style-advisor .site-header .site-nav .nav-cta:hover { background: var(--st-brand-deep); color: var(--st-on-brand); }
   .style-advisor .search-slot { display: inline-flex; flex: 0 0 8.5166rem; min-width: 8.5166rem; min-height: 2.75rem; }
-  .style-advisor .brand-mark { background: var(--st-brand); color: var(--st-on-brand); }
   .style-advisor .kicker { color: var(--st-link); font-size: .8rem; line-height: 1.35; }
   .style-advisor .skip-link { background: var(--st-ink); color: var(--st-paper); }
 
@@ -540,7 +539,6 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .header-inner { display: flex; align-items: center; min-height: 5rem; gap: 1rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.65rem; min-height: 2.75rem; color: var(--ink); font-size: 1.12rem; font-weight: 850; letter-spacing: -0.025em; text-decoration: none; }
 .brand:hover { color: var(--ink); }
-.brand-mark { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 0.85rem; }
 .site-nav { display: flex; align-items: center; gap: 0.2rem; margin-inline-start: auto; }
 .site-nav a, .mode-toggle, .nav-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding-inline: 0.75rem; border: 0; background: transparent; color: var(--ink-soft); font-size: var(--step--1); font-weight: 740; text-decoration: none; cursor: pointer; }
 .site-nav a:hover, .mode-toggle:hover, .nav-toggle:hover { color: var(--ink); background: var(--surface-soft); }
@@ -648,7 +646,7 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 }
 
 @media (forced-colors: active) {
-.brand-mark, .button, .tag, .art-card, .hero-art, .feature-art, .work-visual { border: 2px solid CanvasText; }
+.button, .tag, .art-card, .hero-art, .feature-art, .work-visual { border: 2px solid CanvasText; }
 .art-halo, .art-object, .art-line, .feature-shape, .work-visual span { forced-color-adjust: none; background: CanvasText; }
 }
 
@@ -932,3 +930,8 @@ main :is(.lead, .hero-lead) {
 main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-inline-size: 23ch;
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 2rem; height: 2rem; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }

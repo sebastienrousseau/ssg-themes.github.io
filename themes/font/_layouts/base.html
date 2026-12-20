@@ -52,7 +52,7 @@
 
     <link rel="alternate" type="application/rss+xml" title="{{name}} - RSS" href="{{site_path}}rss.xml" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
-    {{#if logo}}<link rel="icon" href="{{logo}}" type="{{logo_type}}" />{{/if}}
+    {{#if logo}}<link rel="icon" href="{{logo}}" type="{{logo_type}}" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/font-favicon.svg" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#0f172a" />

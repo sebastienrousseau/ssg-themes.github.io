@@ -42,15 +42,15 @@
     --ink-soft: #3f3f46;
     --ink-muted: #52525b;
 
-    --accent: #9f1239;
-    --accent-hover: #881337;
+    --accent: #1b4332;
+    --accent-hover: #0f2a1f;
     --accent-ink: #ffffff;
-    --accent-soft: #ffe4e6;
-    --on-accent-soft: #881337;
+    --accent-soft: #e6f2ec;
+    --on-accent-soft: #1b4332;
 
     --line: #71717a;
     --line-soft: #e4e4e7;
-    --focus: #be123c;
+    --focus: #2d6a4f;
 
     /* Semantic tints: a text token on a soft ground, each pair gated. */
     --green-text: #1b4332;
@@ -124,15 +124,15 @@
       --ink-soft: #d4d4d8;
       --ink-muted: #b4b4bc;
 
-      --accent: #fda4af;
-      --accent-hover: #fecdd3;
-      --accent-ink: #18181b;
-      --accent-soft: #4c0519;
-      --on-accent-soft: #ffe4e6;
+      --accent: #a7dcc1;
+      --accent-hover: #c9ecd9;
+      --accent-ink: #0c0c0e;
+      --accent-soft: #173628;
+      --on-accent-soft: #e6f2ec;
 
       --line: #71717a;
       --line-soft: #27272a;
-      --focus: #fb7185;
+      --focus: #6cc39a;
 
       --green-text: #a7dcc1;
       --green-soft: #173628;
@@ -202,15 +202,15 @@
     --ink-soft: #d4d4d8;
     --ink-muted: #b4b4bc;
 
-    --accent: #fda4af;
-    --accent-hover: #fecdd3;
-    --accent-ink: #18181b;
-    --accent-soft: #4c0519;
-    --on-accent-soft: #ffe4e6;
+    --accent: #a7dcc1;
+    --accent-hover: #c9ecd9;
+    --accent-ink: #0c0c0e;
+    --accent-soft: #173628;
+    --on-accent-soft: #e6f2ec;
 
     --line: #71717a;
     --line-soft: #27272a;
-    --focus: #fb7185;
+    --focus: #6cc39a;
 
     --green-text: #a7dcc1;
     --green-soft: #173628;
@@ -270,12 +270,12 @@
 
   :root {
     /* A fluid scale, so 200% zoom and 320px both stay on the ramp. */
-    --step--1: clamp(0.86rem, 0.83rem + 0.16vw, 0.95rem);
-    --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.13rem);
-    --step-1: clamp(1.2rem, 1.12rem + 0.4vw, 1.45rem);
-    --step-2: clamp(1.5rem, 1.34rem + 0.8vw, 2rem);
-    --step-3: clamp(1.9rem, 1.6rem + 1.5vw, 2.9rem);
-    --step-4: clamp(2.3rem, 1.8rem + 2.6vw, 4rem);
+    --step--1: 0.875rem;
+    --step-0: 1.0625rem;
+    --step-1: 1.3125rem;
+    --step-2: clamp(1.5rem, 1.3rem + 0.8vw, 2rem);
+    --step-3: clamp(2rem, 1.7rem + 1.2vw, 2.5rem);
+    --step-4: clamp(2rem, 1.5rem + 2vw, 3rem);
 
     --measure: 68ch;
     --radius: 12px;
@@ -376,21 +376,22 @@
     color: var(--ink);
     font-family: var(--font-sans);
     font-size: var(--step-0);
-    line-height: 1.65;
+    line-height: 1.53;
+    letter-spacing: -0.01em;
   }
 
   h1,
   h2,
   h3 {
-    line-height: 1.12;
+    line-height: 1.1;
     text-wrap: balance;
-    letter-spacing: -0.025em;
-    font-weight: 800;
+    letter-spacing: -0.003em;
+    font-weight: 600;
   }
 
   h1 {
     font-size: var(--step-4);
-    letter-spacing: -0.035em;
+    line-height: 1.083;
   }
 
   h2 {
@@ -399,7 +400,7 @@
 
   h3 {
     font-size: var(--step-1);
-    letter-spacing: -0.015em;
+    letter-spacing: 0.011em;
   }
 
   p {
@@ -578,7 +579,7 @@
   }
 
   .brand-dot {
-    color: var(--hero-gold);
+    color: var(--code-number);
   }
 
   /* The mega-menu: an item with a panel holds its link, a disclosure
@@ -1682,31 +1683,31 @@
 /* ---------------------------------------------------------------------
    Wide colour (Display P3).
 
-   Only the chromatic tokens are restated, and only where the display can
-   show more. Each keeps its luminance and gains about a fifth more
-   chroma, so contrast is unchanged: scripts/contrast.py in ssg-themes
-   checks these values against the same thresholds as the sRGB ones.
+   Only the green accent and focus ring are restated, and only where the
+   display can show more. Each keeps its luminance exactly and gains a
+   fifth more chroma, so contrast is unchanged: scripts/contrast.py in
+   ssg-themes checks these values against the same thresholds as sRGB.
    --------------------------------------------------------------------- */
 @media (color-gamut: p3) {
   :root,
   :root[data-theme="light"] {
-    --accent: color(display-p3 0.6074 0.0573 0.2095);
-    --accent-hover: color(display-p3 0.5194 0.0649 0.2072);
-    --focus: color(display-p3 0.7261 0.0519 0.2122);
+    --accent: color(display-p3 0.1222 0.2639 0.1931);
+    --accent-hover: color(display-p3 0.0696 0.1654 0.1198);
+    --focus: color(display-p3 0.2020 0.4174 0.3048);
   }
 
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --accent: color(display-p3 0.9765 0.6412 0.6798);
-      --accent-hover: color(display-p3 0.9864 0.8030 0.8245);
-      --focus: color(display-p3 0.9636 0.4391 0.5089);
+      --accent: color(display-p3 0.6707 0.8646 0.7524);
+      --accent-hover: color(display-p3 0.7979 0.9268 0.8479);
+      --focus: color(display-p3 0.4555 0.7674 0.5965);
     }
   }
 
   :root[data-theme="dark"] {
-    --accent: color(display-p3 0.9765 0.6412 0.6798);
-    --accent-hover: color(display-p3 0.9864 0.8030 0.8245);
-    --focus: color(display-p3 0.9636 0.4391 0.5089);
+    --accent: color(display-p3 0.6707 0.8646 0.7524);
+    --accent-hover: color(display-p3 0.7979 0.9268 0.8479);
+    --focus: color(display-p3 0.4555 0.7674 0.5965);
   }
 }
 
@@ -2324,7 +2325,7 @@ main h1 {
 }
 
 main h1:lang(en, fr) {
-  letter-spacing: -.026em;
+  letter-spacing: -.003em;
 }
 
 main :is(.lead, .hero-lead) {
@@ -2427,3 +2428,263 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   .cli-repositories li code { grid-row: auto; grid-column: auto; }
   .cli-repositories span { grid-row: auto; grid-column: auto; text-align: end; }
 }
+
+/* =====================================================================
+   Command-line home, header and docs (opt-in: install_command,
+   nav_install_label, docs_nav). Apple-scale values: 17px body, 600-weight
+   display sizes at 32/40/48px, 1068px bands and 734px reading width, a
+   20px grid gap, 28px tiles on surface contrast instead of shadows.
+   ===================================================================== */
+.sh-wrap { width: min(100% - 2.5rem, 66.75rem); margin-inline: auto; }
+.sh-narrow { max-inline-size: 45.875rem; }
+.sh-band { padding-block: clamp(3.5rem, 2.5rem + 4vw, 6.5rem); }
+.sh-band-soft { background: var(--bg-soft); }
+.sh-head { max-inline-size: 45.875rem; margin-block-end: 2.5rem; }
+.sh-head h2, .sh-split h2, .sh-band h2, .sh-docs-article h1 { margin: 0; }
+.sh-band h2 { font-size: clamp(2rem, 1.6rem + 1.6vw, 2.5rem); line-height: 1.1; }
+.sh-sub { margin: .75rem 0 0; color: var(--ink-soft); font-size: 1.3125rem; line-height: 1.38; letter-spacing: .011em; }
+.sh-verb { margin: 0; color: var(--green-text); font-size: .875rem; font-weight: 600; letter-spacing: -.016em; }
+
+/* Buttons: two styles, one size (HIG: style, not size, marks the choice). */
+.sh-ctas { margin-block-start: 1.75rem; }
+.sh-btn-primary, .sh-btn-secondary { min-height: 2.75rem; padding: .7rem 1.4rem; font-weight: 600; font-size: 1.0625rem; letter-spacing: -.01em; }
+.sh-btn-primary, .sh-btn-primary:hover { background: var(--green-text); border-color: var(--green-text); color: var(--bg); }
+.sh-btn-primary:hover { background: var(--ink); border-color: var(--ink); }
+.sh-btn-secondary { background: transparent; border-color: var(--line); color: var(--ink); }
+.sh-btn-secondary:hover { background: var(--surface); color: var(--ink); }
+
+/* ---- hero ---- */
+.sh-hero {
+  padding-block: clamp(2.5rem, 1.5rem + 4vw, 5.5rem);
+  background: color-mix(in srgb, var(--bg) 92%, var(--green) 8%);
+}
+.sh-hero-grid { display: grid; gap: 2.5rem; align-items: center; }
+.sh-hero-copy { min-inline-size: 0; }
+.sh-hero h1 { margin: 1rem 0 0; font-size: clamp(2.5rem, 1.9rem + 2.4vw, 3rem); line-height: 1.083; max-inline-size: 18ch; }
+.sh-lead { margin: 1rem 0 0; max-inline-size: 34ch; color: var(--ink-soft); font-size: 1.3125rem; line-height: 1.38; letter-spacing: .011em; }
+.sh-news a {
+  display: inline-flex; align-items: center; gap: .6rem; min-height: 2.75rem;
+  padding: .35rem 1rem .35rem .4rem; border: 1px solid var(--line-soft); border-radius: 999px;
+  background: var(--surface); color: var(--ink); font-size: .875rem; text-decoration: none;
+}
+.sh-news a:hover { border-color: var(--line); color: var(--ink); }
+.sh-news-tag { padding: .2rem .6rem; border-radius: 999px; background: var(--green-soft); color: var(--green-text); font-family: var(--font-mono); font-weight: 600; }
+.sh-facts { margin: 1.25rem 0 0; color: var(--ink-soft); font-size: .875rem; }
+
+/* Install box: every method stacked without scripting; tabs with it. */
+.sh-install { margin-block-start: 1.75rem; max-inline-size: 34rem; }
+.sh-tabs { display: flex; flex-wrap: wrap; gap: 0 .125rem; margin-block-end: .5rem; }
+.sh-tabs[hidden] { display: none; }
+.sh-tab {
+  min-height: 2.75rem; padding: .45rem .8rem; border: 1px solid transparent; border-radius: 999px;
+  background: transparent; color: var(--ink-soft); font-size: .875rem; font-weight: 600; cursor: pointer;
+}
+.sh-tab:hover { color: var(--ink); }
+.sh-tab[aria-selected="true"] { border-color: var(--line); background: var(--surface); color: var(--ink); }
+.sh-panel + .sh-panel { margin-block-start: .75rem; }
+.is-tabbed .sh-panel + .sh-panel { margin-block-start: 0; }
+.sh-panel-name { margin: 0 0 .35rem; color: var(--ink-soft); font-size: .875rem; font-weight: 600; }
+.is-tabbed .sh-panel-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.sh-cmd {
+  display: flex; align-items: center; gap: .5rem; min-inline-size: 0;
+  padding: .4rem .4rem .4rem 1rem; border-radius: 14px;
+  background: var(--code-bg); color: var(--code-plain);
+  border: 1px solid color-mix(in srgb, var(--code-plain) 18%, transparent);
+}
+.sh-cmd code { flex: 1 1 auto; min-inline-size: 0; margin: 0; padding: .45rem 0; background: none; color: inherit; font-size: .875rem; line-height: 1.5; overflow-wrap: anywhere; }
+.sh-prompt { color: var(--code-number); user-select: none; }
+.sh-copy {
+  flex: none; min-width: 2.75rem; min-height: 2.75rem; padding: .4rem .9rem;
+  border: 1px solid var(--hero-line); border-radius: 10px; background: transparent;
+  color: var(--code-plain); font-size: .875rem; font-weight: 600; cursor: pointer;
+}
+.sh-copy:hover { background: var(--hero-surface); }
+.sh-copy[hidden] { display: none; }
+.sh-copy:focus-visible, .sh-cmd :focus-visible { outline-color: var(--code-number); }
+
+/* ---- terminal ---- */
+.sh-term { margin: 0; min-inline-size: 0; border-radius: 18px; background: var(--code-bg); color: var(--code-plain); overflow: hidden; border: 1px solid color-mix(in srgb, var(--code-plain) 18%, transparent); }
+.sh-term-bar { display: flex; align-items: center; gap: .75rem; padding: .7rem 1rem; border-block-end: 1px solid var(--hero-surface); }
+.sh-dots { display: inline-flex; gap: .4rem; }
+.sh-dots span { width: .7rem; height: .7rem; border-radius: 50%; background: var(--hero-line); }
+.sh-term-title { color: var(--code-comment); font-family: var(--font-mono); font-size: .8125rem; }
+pre.sh-term-body { margin: 0; padding: 1.1rem 1.25rem; border: 0; border-radius: 0; background: none; color: inherit; font-size: .8125rem; line-height: 1.6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.sh-term-body code, .sh-tree code, .sh-cmdline code { margin: 0; }
+.sh-term-body code { background: none; color: inherit; padding: 0; font-size: inherit; }
+.sh-term-caption { padding: .7rem 1.25rem .9rem; border-block-start: 1px solid var(--hero-surface); color: var(--code-comment); font-size: .8125rem; }
+.t-p { color: var(--code-number); }
+.t-ok { color: var(--code-number); }
+.t-dim { color: var(--code-comment); }
+.t-warn { color: var(--code-function); }
+.t-key { color: var(--code-string); }
+
+/* ---- bento ---- */
+.sh-bento { display: grid; gap: 20px; margin: 0; padding: 0; list-style: none; }
+.sh-tile {
+  display: flex; flex-direction: column; gap: .6rem; min-inline-size: 0;
+  padding: 1.75rem; border-radius: 28px; background: var(--bg-soft); border: 1px solid var(--line-soft);
+}
+.sh-tile h3 { margin: 0; font-size: 1.3125rem; line-height: 1.19; letter-spacing: .011em; }
+.sh-tile p { margin: 0; color: var(--ink-soft); }
+.sh-tile .sh-verb { color: var(--green-text); }
+.sh-tile-icon { display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 12px; background: var(--green-soft); color: var(--green-text); }
+.sh-tile-icon svg { width: 1.375rem; height: 1.375rem; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.sh-cmdline code { display: inline-block; padding: .3rem .6rem; border-radius: 8px; background: var(--surface); border: 1px solid var(--line-soft); color: var(--ink); font-size: .875rem; overflow-wrap: anywhere; }
+pre.sh-tree { margin: .25rem 0 0; padding: 1rem 1.1rem; border: 0; border-radius: 14px; background: var(--code-bg); color: var(--code-plain); font-size: .8125rem; line-height: 1.6; }
+.sh-tree code { background: none; color: inherit; padding: 0; font-size: inherit; }
+.sh-tile-link { display: inline-flex; align-items: center; min-height: 2.75rem; margin-block-start: auto; font-weight: 600; color: var(--accent); align-self: flex-start; }
+.sh-tile-link::after { content: "\203A"; margin-inline-start: .3em; }
+
+/* ---- safety split ---- */
+.sh-split { display: grid; gap: 2.5rem; align-items: center; }
+.sh-checks { display: grid; gap: .75rem; margin: 1.5rem 0; padding: 0; list-style: none; }
+.sh-checks li { position: relative; padding-inline-start: 1.75rem; }
+.sh-checks li::before { content: ""; position: absolute; inset-inline-start: .2rem; top: .45em; width: .7rem; height: .4rem; border-inline-start: 2px solid var(--green-text); border-block-end: 2px solid var(--green-text); transform: rotate(-45deg); }
+
+/* ---- release ---- */
+.sh-release { display: grid; gap: 1.5rem; padding: clamp(1.75rem, 1rem + 3vw, 3rem); border-radius: 28px; background: var(--bg-soft); border: 1px solid var(--line-soft); }
+.sh-release h2 { font-family: var(--font-mono); font-size: clamp(2rem, 1.6rem + 1.6vw, 2.5rem); letter-spacing: -.02em; }
+.sh-release-meta p { margin: .35rem 0 0; color: var(--ink-soft); }
+.sh-release-notes ul { margin: 0 0 1rem; padding-inline-start: 1.2rem; display: grid; gap: .5rem; }
+
+/* ---- docs entry ---- */
+.sh-docs { display: grid; gap: 20px; margin: 0; padding: 0; list-style: none; }
+.sh-doc {
+  display: flex; flex-direction: column; gap: .4rem; block-size: 100%; padding: 1.5rem;
+  border-radius: 28px; background: var(--surface); border: 1px solid var(--line-soft); color: var(--ink); text-decoration: none;
+}
+.sh-doc:hover { border-color: var(--line); color: var(--ink); }
+.sh-doc-title { font-size: 1.3125rem; font-weight: 600; letter-spacing: .011em; }
+.sh-doc-title::after { content: " \203A"; color: var(--accent); }
+.sh-doc-text { color: var(--ink-soft); }
+
+/* ---- requirements ---- */
+.sh-specs { display: grid; gap: 0 20px; margin: 0; }
+.sh-specs > div { display: grid; gap: .25rem; padding-block: 1.1rem; border-block-start: 1px solid var(--line-soft); }
+.sh-specs dt { color: var(--ink-muted); font-size: .875rem; font-weight: 600; }
+.sh-specs dd { margin: 0; color: var(--ink); }
+
+/* ---- questions and closing ---- */
+.sh-faq { margin-block-start: 1.5rem; max-inline-size: none; }
+.sh-faq h3 { margin-block-start: 1.75rem; font-size: 1.3125rem; }
+.sh-faq h3:first-child { margin-block-start: 0; }
+.sh-closing { text-align: center; }
+.sh-closing .sh-narrow { margin-inline: auto; }
+.sh-closing .sh-sub { margin-inline: auto; }
+.sh-cmd-closing { max-inline-size: 34rem; margin: 2rem auto 0; text-align: start; }
+.sh-closing .sh-ctas { justify-content: center; }
+
+/* ---- docs pages ---- */
+.sh-docs-shell { padding-block: clamp(2rem, 1.5rem + 2vw, 3.5rem) clamp(3rem, 2rem + 4vw, 5rem); }
+.sh-docs-layout { display: grid; gap: 2rem; }
+.sh-docs-nav { padding: 1.25rem; border-radius: 20px; background: var(--bg-soft); border: 1px solid var(--line-soft); font-size: .9375rem; }
+.sh-docs-nav ul { margin: 0 0 .75rem; padding: 0; list-style: none; }
+.sh-docs-nav a { display: flex; align-items: center; min-height: 2.75rem; padding-inline: .75rem; border-radius: 10px; color: var(--ink-soft); text-decoration: none; }
+.sh-docs-nav a:hover { color: var(--ink); background: var(--surface); }
+.sh-docs-nav a[aria-current="page"] { background: var(--surface); color: var(--ink); font-weight: 600; box-shadow: inset 3px 0 0 var(--green-text); }
+.sh-docs-group { margin: .5rem 0 .25rem; padding-inline: .75rem; color: var(--ink-muted); font-size: .8125rem; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; }
+.sh-docs-article { min-inline-size: 0; max-inline-size: 45.875rem; }
+.sh-docs-article h1 { font-size: clamp(2rem, 1.6rem + 1.6vw, 2.5rem); line-height: 1.1; }
+.sh-docs-eyebrow { margin: 1.25rem 0 .5rem; color: var(--green-text); }
+.sh-docs-prose { margin-block-start: 2rem; max-inline-size: none; }
+.sh-docs-prose h2 { font-size: 1.75rem; margin-block-start: 2.25rem; }
+.sh-crumbs ol { display: flex; flex-wrap: wrap; gap: .25rem .5rem; margin: 0; padding: 0; list-style: none; font-size: .875rem; color: var(--ink-muted); }
+.sh-crumbs li + li::before { content: "/"; margin-inline-end: .5rem; color: var(--ink-muted); }
+.sh-crumbs a { display: inline-flex; align-items: center; justify-content: center; min-height: 2.75rem; min-width: 2.75rem; color: var(--ink-soft); }
+.sh-crumbs span[aria-current] { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.sh-docs-meta { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; align-items: center; margin: 2.5rem 0 0; padding-block-start: 1rem; border-block-start: 1px solid var(--line-soft); color: var(--ink-muted); font-size: .875rem; }
+.sh-docs-meta a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+.sh-pager { display: grid; gap: 20px; margin-block-start: 1.5rem; }
+.sh-pager-link { display: flex; flex-direction: column; gap: .2rem; padding: 1rem 1.25rem; border-radius: 20px; border: 1px solid var(--line-soft); background: var(--surface); color: var(--ink); text-decoration: none; }
+.sh-pager-link:hover { border-color: var(--line); color: var(--ink); }
+.sh-pager-next { text-align: end; }
+.sh-pager-dir { color: var(--ink-muted); font-size: .875rem; }
+.sh-pager-title { color: var(--accent); font-weight: 600; }
+
+/* Header, bands and footer share one 1068px column edge. */
+.sh-bar { --topbar-max-width: 69.25rem; --topbar-gutter: 1.25rem; }
+.sh-bar ~ main ~ .site-footer .container { width: min(100% - 2.5rem, 66.75rem); }
+
+/* Footer columns read as plain link lists. */
+.sh-bar ~ main ~ .site-footer ul { padding: 0; list-style: none; }
+.sh-bar ~ main ~ .site-footer li + li { margin-block-start: .35rem; }
+
+/* ---- header: four labels, a source link and Install ---- */
+.sh-bar .topbar-actions { --topbar-lang-width: 2.75rem; --topbar-cta-track: auto; column-gap: .5rem; }
+.sh-source {
+  display: inline-grid; place-items: center; width: 2.75rem; height: 2.75rem; border-radius: 50%;
+  border: 1px solid var(--hero-line); color: var(--hero-ink);
+}
+.sh-source svg { width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.sh-source:hover { color: var(--hero-ink); background: var(--hero-surface); }
+.sh-bar .sh-install-cta { --topbar-cta-bg: var(--hero-ink); --topbar-cta-fg: #10201b; border-radius: 999px; font-family: var(--font-mono); font-size: .875rem; }
+.sh-bar .sh-install-cta:hover { --topbar-cta-bg: #d8f3e4; }
+
+@media (max-width: 63.999em) {
+  .sh-bar .topbar-actions { grid-auto-flow: row; grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: .75rem; }
+  .sh-bar .sh-source { width: 100%; border-radius: var(--topbar-radius, 10px); }
+  .sh-bar .sh-install-cta { grid-column: 1 / -1; justify-content: center; }
+}
+
+/* Between the wide breakpoint and 80rem the row is tight, longest in
+   French: drop the decorative slash and close the gaps so the last link
+   never runs under the search button. */
+@media (min-width: 64em) and (max-width: 80em) {
+  .topbar-inner { column-gap: .75rem; }
+  .topbar-links { gap: .5rem; }
+  .topbar-links::before { content: none; }
+}
+
+/* Translucent masthead: opaque by default; blurred where supported; and
+   opaque again for a reduced-transparency preference (not Baseline, so an
+   override rather than the default). 90% keeps the links above 7:1 even
+   over a white page. */
+@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .topbar { background: rgb(16 32 27 / 90%); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .topbar { background: var(--topbar-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
+}
+
+@media (min-width: 48rem) {
+  .sh-bento { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .sh-tile { grid-column: span 3; }
+  .sh-tile-wide { grid-column: span 6; }
+  .sh-docs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sh-specs { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sh-release { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); align-items: start; }
+  .sh-pager { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sh-pager-next { grid-column: 2; }
+}
+@media (min-width: 64rem) {
+  .sh-hero-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); gap: 3.5rem; }
+  .sh-bento { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .sh-tile { grid-column: span 2; }
+  .sh-tile-wide { grid-column: span 4; }
+  .sh-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 3.5rem; }
+  .sh-docs { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .sh-specs { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .sh-docs-layout { grid-template-columns: 15rem minmax(0, 1fr); gap: 3.5rem; align-items: start; }
+  .sh-docs-nav { position: sticky; top: 5.5rem; }
+}
+
+/* Scroll-driven reveal: transform only, so contrast and layout never
+   depend on scroll position; off for reduced motion and where scroll
+   timelines are unsupported. No information is carried by the motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal { animation: sh-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+  }
+}
+@keyframes sh-rise { from { transform: translateY(1.5rem); } to { transform: none; } }
+
+/* Print: the docs menu and the copy and tab controls are screen-only. */
+@media print {
+  .sh-docs-nav, .sh-copy, .sh-tabs { display: none !important; }
+  .sh-docs-layout { display: block; }
+}
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 32px; height: 32px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }

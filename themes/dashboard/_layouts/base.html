@@ -34,7 +34,7 @@
     <link rel="alternate" type="application/atom+xml" title="{{name}} - Atom" href="{{site_path}}atom.xml" />
     <link rel="alternate" type="application/feed+json" title="{{name}} - JSON Feed" href="{{site_path}}feed.json" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
-    <link rel="icon" href="{{site_path}}favicon.ico" sizes="any" />
+    <link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/dashboard-favicon.svg" />
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="{{theme_colour}}" />
     <meta name="view-transition" content="same-origin" />
@@ -58,7 +58,16 @@
             "description": "{{description}}",
             "inLanguage": "{{language}}",
             "isPartOf": { "@id": "{{site_url}}#website" },
-            "datePublished": "{{date}}"
+            "datePublished": "{{date}}",
+            "breadcrumb": { "@id": "{{permalink}}#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "{{permalink}}#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "{{name}}", "item": "{{site_url}}" },
+              { "@type": "ListItem", "position": 2, "name": "{{crumb}}", "item": "{{permalink}}" }
+            ]
           }
         ]
       }
@@ -79,6 +88,33 @@
       <main id="main" class="cc-main">{{#block "main"}}{{/block}}</main>
       {{> footer}}
     </div>
+    <!-- Two dialogs that main.js fills and opens: the detail drawer, which
+         receives a copy of the article a row links to, and the shortcut
+         list. Without JavaScript neither opens and every link still jumps
+         to its article on the page. -->
+    <dialog class="cc-drawer" id="cc-drawer" aria-labelledby="cc-drawer-title">
+      <div class="cc-drawer-bar">
+        <p class="cc-drawer-title" id="cc-drawer-title">{{nav_findings}}</p>
+        <button class="cc-icon-btn" type="button" data-cc-close aria-label="{{drawer_close}}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
+      </div>
+      <div class="cc-drawer-body"></div>
+    </dialog>
+    <dialog class="cc-keys" id="cc-keys" aria-labelledby="cc-keys-title">
+      <div class="cc-drawer-bar">
+        <p class="cc-drawer-title" id="cc-keys-title">{{keys_title}}</p>
+        <button class="cc-icon-btn" type="button" data-cc-close aria-label="{{keys_close}}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
+      </div>
+      <dl class="cc-keys-list">
+        <div><dt><kbd>⌘</kbd> <kbd>K</kbd></dt><dd>{{keys_search}}</dd></div>
+        <div><dt><kbd>/</kbd></dt><dd>{{keys_focus}}</dd></div>
+        <div><dt><kbd>G</kbd> <kbd>O</kbd> <kbd>F</kbd> <kbd>S</kbd> <kbd>T</kbd></dt><dd>{{keys_go}}</dd></div>
+        <div><dt><kbd>J</kbd> <kbd>K</kbd></dt><dd>{{keys_rows}}</dd></div>
+        <div><dt><kbd>↵</kbd></dt><dd>{{keys_open}}</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>{{keys_escape}}</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>{{keys_help}}</dd></div>
+      </dl>
+      <label class="cc-switch" for="cc-keys-single"><span class="cc-switch-text"><b>{{keys_toggle}}</b><span>{{keys_toggle_hint}}</span></span><input class="cc-switch-input" type="checkbox" role="switch" id="cc-keys-single" checked /><span class="cc-switch-track" aria-hidden="true"></span></label>
+    </dialog>
     <script src="{{site_path}}main.js" defer></script>
   </body>
 </html>

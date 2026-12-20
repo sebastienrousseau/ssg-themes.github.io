@@ -99,6 +99,12 @@ publish_missing_layout_assets() {
 # public/waveform/ by the time these stubs are written. The made-with-ssg
 # credit pages took the slug sebastienrousseau.com uses on 2026-12-20.
 PAGE_REDIRECTS=(
+  consulting/projects:consulting/services
+  consulting/historian:consulting/about
+  consulting/studio:consulting/about
+  consulting/fr/projets:consulting/fr/services
+  consulting/fr/historienne:consulting/fr/a-propos
+  consulting/fr/atelier:consulting/fr/a-propos
   blog/posts/the-cost-of-a-sticky-header:blog/posts/give-photographs-room
   manual/guide/introduction:manual/start
   manual/guide/requirements:manual/start/install

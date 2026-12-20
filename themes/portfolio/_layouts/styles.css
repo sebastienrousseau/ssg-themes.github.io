@@ -198,7 +198,6 @@ html { overflow-x:clip; }
 .style-portfolio .site-header { position:absolute; inset:calc(clamp(.5rem,4vw,4rem) + 1rem) 0 auto; z-index:20; border:0; background:transparent; backdrop-filter:none; }
 .style-portfolio .header-inner { position:relative; align-items:flex-start; min-height:0; }
 .style-portfolio .brand,.style-portfolio .site-nav a,.style-portfolio .mode-toggle { color:#fff; }
-.style-portfolio .brand-mark { display:none; }
 .style-portfolio .brand { font-size:1.3rem; }
 .style-portfolio .site-nav { position:absolute; inset:0 0 auto auto; align-items:stretch; flex-direction:column; gap:0; width:10rem; margin:0; }
 .style-portfolio .site-nav a { justify-content:flex-start; min-height:2.75rem; padding:.25rem .5rem; }
@@ -311,7 +310,6 @@ html { overflow-x:clip; }
 .style-portfolio .site-header { position:absolute; inset:calc(clamp(.5rem,4vw,4rem) + 1rem) 0 auto; z-index:20; border:0; background:transparent; backdrop-filter:none; }
 .style-portfolio .header-inner { position:relative; align-items:flex-start; min-height:0; }
 .style-portfolio .brand,.style-portfolio .site-nav a,.style-portfolio .mode-toggle { color:var(--ka-chrome-ink); }
-.style-portfolio .brand-mark { display:none; }
 .style-portfolio .brand { min-width:2.75rem; min-height:2.75rem; padding-inline:.65rem; background:var(--ka-chrome); font-size:1rem; }
 .style-portfolio .site-nav { position:absolute; inset:0 0 auto auto; align-items:stretch; flex-direction:column; gap:0; width:10.5rem; margin:0; padding:.45rem; background:var(--ka-chrome); }
 .style-portfolio .site-nav a { justify-content:flex-start; min-height:2.75rem; padding:.25rem .65rem; color:var(--ka-chrome-ink); font-size:.88rem; }
@@ -571,7 +569,6 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .header-inner { display: flex; align-items: center; min-height: 5rem; gap: 1rem; }
 .brand { display: inline-flex; align-items: center; gap: 0.65rem; min-height: 2.75rem; color: var(--ink); font-size: 1.12rem; font-weight: 850; letter-spacing: -0.025em; text-decoration: none; }
 .brand:hover { color: var(--ink); }
-.brand-mark { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent); color: var(--accent-ink); font-size: 0.85rem; }
 .site-nav { display: flex; align-items: center; gap: 0.2rem; margin-inline-start: auto; }
 .site-nav a, .mode-toggle, .nav-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding-inline: 0.75rem; border: 0; background: transparent; color: var(--ink-soft); font-size: var(--step--1); font-weight: 740; text-decoration: none; cursor: pointer; }
 .site-nav a:hover, .mode-toggle:hover, .nav-toggle:hover { color: var(--ink); background: var(--surface-soft); }
@@ -758,7 +755,7 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 }
 
 @media (forced-colors: active) {
-.brand-mark, .button, .tag, .art-card, .hero-art, .feature-art, .work-visual { border: 2px solid CanvasText; }
+.button, .tag, .art-card, .hero-art, .feature-art, .work-visual { border: 2px solid CanvasText; }
 .art-halo, .art-object, .art-line, .feature-shape, .work-visual span { forced-color-adjust: none; background: CanvasText; }
 }
 
@@ -1185,3 +1182,8 @@ main :is(.lead, .hero-lead) {
 main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-inline-size: 22ch;
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 2rem; height: 2rem; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }

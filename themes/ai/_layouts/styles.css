@@ -138,8 +138,6 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
 .topnav-inner { display: flex; align-items: center; gap: 12px; min-height: var(--nav-h); padding: 0 24px; max-width: 1440px; margin: 0 auto; }
 .brand { display: inline-flex; align-items: center; gap: 10px; min-height: var(--target); color: var(--ink); font-weight: 650; letter-spacing: -0.01em; text-decoration: none; flex: 0 1 auto; min-width: 0; }
 .brand:hover { color: var(--ink); text-decoration: none; }
-.brand-mark { flex: 0 0 28px; width: 28px; height: 28px; border-radius: 50%; background: #000000; color: #ffffff; display: grid; place-items: center; font-size: 14px; font-weight: 700; }
-.brand-mark span { display: inline-block; transform: translateY(-1px); }
 .brand-logo { display: block; flex: 0 0 32px; inline-size: 32px; block-size: 32px; }
 .brand-name { color: var(--ink); font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .brand-name b { color: var(--accent); }
@@ -577,3 +575,8 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   padding: var(--ai-gap);
   border-radius: var(--ai-step);
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }

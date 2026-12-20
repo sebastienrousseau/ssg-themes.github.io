@@ -1,85 +1,127 @@
 ---
-name: "Larchwood"
-short_name: "HE"
-title: "À propos du thème | thème de catalogue Ecommerce"
-description: "À quoi sert le thème Ecommerce de catalogue de mobilier, comment il associe photos et icônes en CSS, et pourquoi il place tailles et entretien en tête."
-keywords: "thème Ecommerce, catalogue de mobilier, boutique accessible"
-author: "SSG Theme Suite"
-date: "2026-09-13"
 layout: "page"
+date: "2026-12-20"
+changefreq: "yearly"
+translation_key: "about"
+name: "Larchwood"
+author: "SSG Theme Suite"
 language: "fr-FR"
 lang_code: "FR"
 lang_change: "Changer de langue"
 schema: "page"
-changefreq: "yearly"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-ecommerce"
-theme_colour: "#7b3f00"
-brand_mark: "H"
-footer_note: "Du mobilier utile, des matériaux honnêtes et des pièces faites pour être vécues. Larchwood est un fabricant fictif."
-cta_primary: "Poser une question"
-eyebrow: "À propos du thème"
-headline: "La matière avant l'effet."
-lead: "Le thème Ecommerce donne aux dimensions, à l'origine et à l'entretien la même place qu'aux images."
+theme_colour: "#24432f"
+currency: "EUR"
+footer_note: "Larchwood est une boutique fictive de mobilier et d’objets pour la maison. Ses pièces, prix, stocks et conditions sont des exemples, et rien n’est à vendre sur ce site."
 locale_path: "/ecommerce/fr/"
 base_path: "/ecommerce/"
 en_current: ""
-fr_current: ' aria-current="true"'
+fr_current: " aria-current=\"true\""
 label_home: "Accueil Larchwood"
+label_home_short: "Accueil"
 label_menu: "Menu"
-label_nav: "Principale"
+label_nav: "Acheter par catégorie"
 label_langs: "Langue"
 label_theme: "Changer le thème de couleur"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
-label_explore: "Explorer"
-label_start: "Écrire à l'atelier"
-label_demo_content: "Contenu de démonstration."
-label_made_with: "Réalisé avec SSG"
-nav_services: "Matériaux"
-nav_work: "Avis"
-nav_work_long: "Ce qu'en disent les clients"
-nav_about: "À propos"
-nav_contact: "Contact"
-slug_about: "a-propos"
-slug_contact: "contact"
 label_skip: "Aller au contenu principal"
-translation_key: "about"
+label_crumbs: "Fil d’Ariane"
+label_demo_content: "Contenu de démonstration."
+nav_shop: "Tout voir"
+nav_shop_long: "Toutes les pièces"
+cat_seating: "Assises"
+cat_desks: "Bureaux"
+cat_lighting: "Luminaires"
+cat_decor: "Décoration"
+label_footer_shop: "Boutique"
+label_footer_help: "Aide"
+label_footer_theme: "Ce thème"
+nav_delivery: "Livraison"
+nav_returns: "Retours"
+nav_warranty: "Garantie"
+nav_size: "Guide des dimensions"
+nav_care: "Matières et entretien"
+nav_contact: "Contact"
+nav_about: "À propos du thème"
+slug_shop: "boutique"
+slug_delivery: "livraison"
+slug_returns: "retours"
+slug_warranty: "garantie"
+slug_size: "guide-des-dimensions"
+slug_care: "matieres-et-entretien"
+slug_contact: "contact"
+slug_about: "a-propos"
+slug_made_with: "fait-avec-static-site-generator"
+foot_made_with: "Fait avec Static Site Generator"
+label_basket_button: "Panier"
+label_basket_none: "vide"
+label_basket_title: "Votre panier"
+label_basket_close: "Fermer le panier"
+label_basket_demo: "Boutique d’exemple : rien n’est vendu, débité ni expédié. Le panier reste dans ce navigateur."
+label_basket_empty: "Votre panier est vide."
+label_basket_subtotal: "Sous-total"
+label_basket_note: "TVA comprise. La livraison se calcule selon le code postal au paiement, et cette démo n’a pas de paiement."
+label_basket_continue: "Continuer mes achats"
+label_basket_delivery: "Frais de livraison"
+label_basket_remove: "Retirer"
+label_basket_less: "Un de moins"
+label_basket_more: "Un de plus"
+label_basket_count_one: "1 article"
+label_basket_count_many: "{n} articles"
+label_basket_added: "Ajouté au panier : {name}."
+title: "À propos du thème de boutique Ecommerce | Larchwood"
+description: "Ce que contient le thème Ecommerce, comment ses filtres et son panier de démo fonctionnent sans serveur, et comment remplacer la boutique Larchwood."
+eyebrow: "À propos du thème"
+headline: "À propos de ce thème"
+lead: "Ecommerce est un thème de boutique pour les petites enseignes de mobilier et d’objets. Larchwood en est l’exemple fictif."
+crumb_name: "À propos de ce thème"
+crumb_home_rel: "fr/"
 ---
 
-## À quoi sert ce thème
+## Ce qu’il contient
 
-Ecommerce est un thème de catalogue pour les fabricants de meubles, les
-tapissiers et les ateliers d'intérieur. La page d'accueil s'ouvre sur une
-photographie de pièce sous le nom de l'atelier, puis propose cinq accès par
-pièce, un récit d'atelier avec une seconde photographie, trois cartes de
-matériaux et un avis client.
+Une page d’accueil, une collection filtrable, six fiches produit, un panier
+de démonstration, un guide des dimensions, un guide des matières et de
+l’entretien, ainsi que des pages livraison, retours, garantie et contact,
+en français et en anglais.
 
-## Des photographies et des icônes dessinées
+## Des filtres sans serveur
 
-Les deux photographies sont servies en largeurs de 320 à 1 200 pixels avec
-leurs dimensions déclarées : la page ne bouge pas pendant leur chargement.
-Les icônes de pièces et les échantillons de matériaux sont dessinés en CSS,
-si bien qu'une nouvelle gamme peut être mise en page avant ses photographies.
+Les filtres de la collection sont de simples liens et boutons radio. Les
+liens de catégorie utilisent le fragment d’adresse : le lien Assises de
+l’en-tête ouvre la collection déjà filtrée ; matière et prix passent par
+des boutons radio. Le filtrage lui-même est en CSS et fonctionne donc sans
+JavaScript. Avec JavaScript, un court script ajoute le décompte en direct
+des pièces correspondantes.
 
-## L'information avant le panier
+## Un panier qui ne vend rien
 
-Dimensions, matériaux, livraison, retours et entretien ont leur place à côté
-du meuble. Le thème ne les cache jamais derrière un survol et ne fait jamais
-du bouton d'achat le seul chemin évident.
+Le panier est une fenêtre contextuelle qui garde ses lignes dans le
+stockage local du navigateur. Il n’envoie aucune donnée, et il rappelle à
+chaque ouverture que la boutique est un exemple. Branchez votre propre
+paiement avant de prendre de vraies commandes.
 
-## Confortable à toutes les tailles
+## Données structurées
 
-Les mises en page se replient en un seul ordre de lecture sur petit écran et
-restent contenues sur grand écran. L'espacement du texte, le focus et le
-contraste résistent à un zoom de 400 % et aux préférences de chacun, et les
-paires de couleurs sont vérifiées au niveau WCAG AAA par le contrôle de
-contraste de la galerie.
+Chaque fiche décrit sa pièce comme un `Product` schema.org avec une
+`Offer`, des informations de livraison et une politique de retour, aux prix
+d’exemple. Pas d’`aggregateRating` : les avis d’exemple sont présentés
+comme inventés et ne sont pas balisés comme des avis.
 
-## La marque d'exemple
+## Des pages rapides
 
-Larchwood, ses meubles et l'avis de la page d'accueil sont inventés pour cette
-démonstration. Remplacez-les par votre propre gamme et par des avis que vous
-avez le droit de publier.
+Les photos existent en trois largeurs, dimensions déclarées, pour que la
+page ne bouge pas pendant le chargement. Les photos d’accueil et de fiche
+se chargent d’abord ; les autres attendent d’approcher de l’écran.
+
+## L’adapter
+
+Remplacez les pièces de `content/fr/boutique/`, les cartes de
+`content/fr/boutique.md` et les champs de l’accueil, puis réécrivez les
+pages livraison, retours et garantie avec vos conditions. Les paires de
+couleurs sont vérifiées au niveau WCAG AAA par le contrôle de contraste de
+la galerie.

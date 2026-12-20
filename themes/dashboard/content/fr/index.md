@@ -1,70 +1,98 @@
 ---
 name: "Belvedere"
 author: "SSG Theme Suite"
-language: "fr-FR"
-lang_code: "FR"
-lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-dashboard"
 theme_colour: "#3b2fb8"
-brand_mark: "CC"
-brand_tagline: "Parc MCP"
-footer_note: "Tableau de bord de démonstration pour Example Co., une entreprise fictive. Noms, hôtes et chiffres sont inventés."
-locale_path: "/dashboard/fr/"
 base_path: "/dashboard/"
+date: "2026-10-14"
+language: "fr-FR"
+lang_code: "FR"
+lang_change: "Changer de langue"
+brand_tagline: "Parc MCP · exemple"
+footer_note: "Belvedere est une entreprise fictive. Noms, hôtes et chiffres de ces pages sont des données d’exemple."
+locale_path: "/dashboard/fr/"
 en_current: ""
 fr_current: ' aria-current="true"'
 label_skip: "Aller au contenu principal"
-label_home: "Accueil de Belvedere"
+label_home: "Vue d’ensemble de Belvedere"
 label_menu: "Menu"
-label_nav: "Tableau de bord"
+label_nav: "Espace de travail"
 label_langs: "Langue"
 label_theme: "Changer le thème de couleur"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
-label_search: "Rechercher sur ce site"
-search_placeholder: "Serveurs, constats…"
-label_explore: "Explorer"
-label_start: "Signaler un problème"
-label_demo_content: "Contenu de démonstration."
-label_made_with: "Fait avec SSG"
-crumb_root: "Example Co. · parc MCP"
-nav_group_estate: "Parc"
-nav_group_site: "Site"
+label_search: "Rechercher dans l’espace"
+search_placeholder: "Constats, serveurs…"
+label_sample: "Données d’exemple"
+label_account: "Compte"
+account_name: "Opérateur d’exemple"
+account_email: "operateur@example.com"
+label_demo_content: "Données d’exemple partout."
+label_footer_nav: "Pages de l’espace"
+label_breadcrumb: "Fil d’Ariane"
+slug_made_with: "fait-avec-static-site-generator"
+foot_made_with: "Fait avec Static Site Generator"
+crumb_root: "Belvedere · parc MCP"
+nav_group_monitor: "Surveiller"
+nav_group_configure: "Configurer"
+nav_group_help: "Aide"
 nav_overview: "Vue d’ensemble"
 nav_findings: "Constats"
-nav_findings_count: "4"
-nav_servers: "Serveurs MCP"
-nav_servers_count: "4"
-nav_mitigation: "Remédiation"
-nav_about: "À propos"
-nav_contact: "Contact"
-snapshot_title: "Instantané hors ligne"
-snapshot_time: "2026-10-14 09:00 UTC"
-snapshot_note: "Vue en lecture seule d’une configuration capturée. Rien n’est en direct."
+nav_findings_count: "7"
+nav_findings_count_label: "7 ouverts"
+nav_servers: "Serveurs"
+nav_servers_count: "5"
+nav_servers_count_label: "5 serveurs"
+nav_settings: "Paramètres"
+nav_about: "À propos du thème"
+nav_contact: "Signaler un problème"
+slug_findings: "constats"
+slug_servers: "serveurs"
+slug_settings: "parametres"
 slug_about: "a-propos"
 slug_contact: "contact"
-ring_value: "4"
+snapshot_title: "Instantané hors ligne"
+snapshot_time: "14 oct. 2026, 09:00 UTC"
+snapshot_note: "Une capture en lecture seule. Rien n’est en direct sur ces pages."
+label_shortcuts: "Raccourcis clavier"
+keys_title: "Raccourcis clavier"
+keys_close: "Fermer"
+keys_search: "Ouvrir la recherche"
+keys_focus: "Rechercher depuis n’importe où"
+keys_go: "Aller à Vue d’ensemble, Constats, Serveurs ou Paramètres"
+keys_rows: "Passer d’une ligne de tableau à l’autre"
+keys_open: "Ouvrir la ligne active"
+keys_escape: "Fermer un volet ou une boîte de dialogue"
+keys_help: "Afficher cette liste"
+keys_toggle: "Raccourcis à une touche"
+keys_toggle_hint: "Désactivez-les s’ils gênent votre lecteur d’écran ou la saisie vocale."
+drawer_close: "Fermer le détail"
+ring_value: "5"
 ring_1_sev: "critical"
 ring_1_count: "1"
-ring_1_dash: "21"
-ring_1_offset: "2"
+ring_1_dash: "18"
+ring_1_offset: "1"
 ring_2_sev: "high"
 ring_2_count: "1"
-ring_2_dash: "21"
-ring_2_offset: "27"
+ring_2_dash: "18"
+ring_2_offset: "21"
 ring_3_sev: "medium"
 ring_3_count: "1"
-ring_3_dash: "21"
-ring_3_offset: "52"
-ring_4_sev: "ok"
+ring_3_dash: "18"
+ring_3_offset: "41"
+ring_4_sev: "low"
 ring_4_count: "1"
-ring_4_dash: "21"
-ring_4_offset: "77"
+ring_4_dash: "18"
+ring_4_offset: "61"
+ring_5_sev: "ok"
+ring_5_count: "1"
+ring_5_dash: "18"
+ring_5_offset: "81"
 client_1_mark: "DA"
 client_1_name: "desk-agent"
 client_1_sev: "critical"
@@ -73,7 +101,7 @@ client_2_name: "ops-agent"
 client_2_sev: "high"
 client_3_mark: "IA"
 client_3_name: "ide-agent"
-client_3_sev: "ok"
+client_3_sev: "low"
 server_1_mark: "CR"
 server_1_name: "crm.example.com"
 server_1_sev: "critical"
@@ -86,95 +114,118 @@ server_3_mark: "ML"
 server_3_name: "mail.example.org"
 server_3_sev: "medium"
 server_3_score: "78"
-server_4_mark: "FS"
-server_4_name: "files.example.com"
-server_4_sev: "ok"
-server_4_score: "95"
-kpi_1_sev: "critical"
-kpi_1_value: "1"
-kpi_2_sev: "high"
-kpi_2_value: "6"
-kpi_3_sev: "low"
-kpi_3_value: "3/4"
-kpi_4_sev: "ok"
-kpi_4_value: "69"
-title: "Dashboard : tableau de bord d’exploitation MCP"
-description: "Le parc MCP d’une entreprise fictive en tableau de bord : anneau d’état, flux des agents vers les serveurs, indicateurs et pastilles de sévérité."
-keywords: "thème tableau de bord, sécurité, exploitation, MCP, thème SSG"
-date: "2026-10-14"
+server_4_mark: "WK"
+server_4_name: "wiki.example.net"
+server_4_sev: "low"
+server_4_score: "88"
+server_5_mark: "FS"
+server_5_name: "files.example.com"
+server_5_sev: "ok"
+server_5_score: "95"
+kpi_1_sev: "ok"
+kpi_1_value: "25 388"
+kpi_1_line: "M0.0 13.64 L7.69 11.99 L15.38 26.23 L23.08 28.0 L30.77 11.08 L38.46 10.33 L46.15 9.31 L53.85 7.9 L61.54 8.62 L69.23 24.66 L76.92 25.74 L84.62 6.36 L92.31 4.9 L100.0 4.0"
+kpi_1_area: "M0.0 13.64 L7.69 11.99 L15.38 26.23 L23.08 28.0 L30.77 11.08 L38.46 10.33 L46.15 9.31 L53.85 7.9 L61.54 8.62 L69.23 24.66 L76.92 25.74 L84.62 6.36 L92.31 4.9 L100.0 4.0 L100.0 32 L0 32 Z"
+kpi_2_sev: "medium"
+kpi_2_value: "238"
+kpi_2_line: "M0.0 23.5 L7.69 25.0 L15.38 27.5 L23.08 28.0 L30.77 22.0 L38.46 24.0 L46.15 24.5 L53.85 22.5 L61.54 23.0 L69.23 26.5 L76.92 27.0 L84.62 10.5 L92.31 6.0 L100.0 4.0"
+kpi_2_area: "M0.0 23.5 L7.69 25.0 L15.38 27.5 L23.08 28.0 L30.77 22.0 L38.46 24.0 L46.15 24.5 L53.85 22.5 L61.54 23.0 L69.23 26.5 L76.92 27.0 L84.62 10.5 L92.31 6.0 L100.0 4.0 L100.0 32 L0 32 Z"
+kpi_3_sev: "critical"
+kpi_3_value: "7"
+kpi_3_line: "M0.0 28.0 L7.69 28.0 L15.38 28.0 L23.08 20.0 L30.77 20.0 L38.46 20.0 L46.15 20.0 L53.85 12.0 L61.54 12.0 L69.23 12.0 L76.92 12.0 L84.62 4.0 L92.31 4.0 L100.0 4.0"
+kpi_3_area: "M0.0 28.0 L7.69 28.0 L15.38 28.0 L23.08 20.0 L30.77 20.0 L38.46 20.0 L46.15 20.0 L53.85 12.0 L61.54 12.0 L69.23 12.0 L76.92 12.0 L84.62 4.0 L92.31 4.0 L100.0 4.0 L100.0 32 L0 32 Z"
+kpi_4_sev: "high"
+kpi_4_value: "73"
+kpi_4_line: "M0.0 4.0 L7.69 4.0 L15.38 12.0 L23.08 12.0 L30.77 12.0 L38.46 20.0 L46.15 20.0 L53.85 20.0 L61.54 20.0 L69.23 28.0 L76.92 28.0 L84.62 28.0 L92.31 28.0 L100.0 28.0"
+kpi_4_area: "M0.0 4.0 L7.69 4.0 L15.38 12.0 L23.08 12.0 L30.77 12.0 L38.46 20.0 L46.15 20.0 L53.85 20.0 L61.54 20.0 L69.23 28.0 L76.92 28.0 L84.62 28.0 L92.31 28.0 L100.0 28.0 L100.0 32 L0 32 Z"
+title: "Dashboard : thème de tableau de bord d’administration"
+description: "Un thème de tableau de bord pour SSG : barre latérale, indicateurs avec courbes, graphiques SVG, anneau d’état et tableaux triables, en données d’exemple."
+keywords: "thème tableau de bord, tableau de bord d’administration, supervision, thème SSG"
 layout: "index"
 translation_key: "home"
 current_home: "true"
-eyebrow: "Vue d’ensemble"
-headline: "Centre de contrôle MCP"
-lead: "Quels agents atteignent quels serveurs, ce qui a échoué et quoi corriger en premier, sur un seul écran."
-note_label: "Partageable"
-note_text: "Les hôtes sont des domaines d’exemple et chaque chiffre est une donnée de démonstration."
-alert_kicker: "Constat critique :"
-alert_title: "crm.example.com accepte des appels d’outils non authentifiés."
-alert_text: "desk-agent est configuré pour l’atteindre. La preuve date de 3 jours ; elle expire après 30."
-alert_cta_primary: "Ouvrir le plan de remédiation"
-alert_cta_secondary: "Voir tous les constats"
+crumb: "Vue d’ensemble"
+headline: "Vue d’ensemble"
+lead: "Quels agents atteignent quels serveurs, ce qui a échoué et quoi corriger d’abord."
+range_label: "Du 1er au 14 octobre 2026"
+alert_kicker: "Critique"
+alert_title: "crm.example.com accepte des appels d’outils sans jeton."
+alert_text: "desk-agent l’atteint par trois chemins d’outils. Détecté par le contrôle nocturne il y a 3 jours."
+alert_cta_primary: "Ouvrir le constat F-108"
+alert_cta_primary_href: "constats/#f-108"
+alert_cta_secondary: "Tous les constats"
+alert_cta_secondary_href: "constats/"
+kpi_title: "Chiffres clés, du 1er au 14 octobre"
+kpi_1_label: "Appels d’outils"
+kpi_1_delta: "+6 %"
+kpi_1_note: "sur les 14 jours précédents"
+kpi_2_label: "Appels refusés"
+kpi_2_delta: "+141 %"
+kpi_2_note: "après la règle du 12 oct."
+kpi_3_label: "Constats ouverts"
+kpi_3_delta: "+3"
+kpi_3_note: "1 critique, 2 élevés"
+kpi_4_label: "Score moyen des serveurs"
+kpi_4_delta: "−3"
+kpi_4_note: "sur 100"
 map_title: "Agents, serveurs et leur état"
-clients_title: "Agents configurés"
-servers_title: "Serveurs MCP"
+map_sub: "Chaque ligne relie un agent à un serveur qu’il est configuré pour atteindre."
+clients_title: "Agents"
+servers_title: "Serveurs"
 client_1_meta: "3 chemins d’outils"
 client_2_meta: "4 chemins d’outils"
 client_3_meta: "2 chemins d’outils"
 server_1_meta: "1 constat critique"
-server_2_meta: "Outils trop privilégiés"
+server_2_meta: "2 constats élevés"
 server_3_meta: "Preuve périmée"
-server_4_meta: "Aucun contrôle en échec"
-ring_caption: "serveurs dans le parc"
-ring_legend: "Serveurs par état :"
+server_4_meta: "2 constats faibles"
+server_5_meta: "Aucun constat ouvert"
+label_score: "Score"
+ring_caption: "serveurs"
+ring_legend: "Serveurs selon leur pire constat ouvert :"
 ring_1_label: "critique"
 ring_2_label: "élevé"
 ring_3_label: "moyen"
-ring_4_label: "conforme"
-kpi_title: "Chiffres clés"
-kpi_1_label: "Constats critiques"
-kpi_1_note: "À corriger avant la prochaine version"
-kpi_2_label: "Outils en écriture"
-kpi_2_note: "Non déclarés en lecture seule"
-kpi_3_label: "Serveurs avec preuve"
-kpi_3_note: "Un serveur n’en a aucune"
-kpi_4_label: "Score moyen"
-kpi_4_note: "Sur 100, serveurs notés uniquement"
+ring_4_label: "faible"
+ring_5_label: "conforme"
 ---
-<section class="cc-panel cc-span-7" id="findings" aria-labelledby="findings-heading">
-<div class="cc-panel-head"><h2 id="findings-heading">Constats</h2><p>4 ouverts, du plus récent au plus ancien</p></div>
-<div class="cc-table" role="region" aria-labelledby="findings-heading" tabindex="0">
-
-| Constat | Chemin | Sévérité | Âge |
-| --- | --- | --- | --- |
-| Appels d’outils non authentifiés acceptés | desk-agent → crm.example.com | <span class="pill sev-critical">Critique</span> | 3 jours |
-| Outil de suppression non déclaré destructif | ops-agent → tickets.example.net | <span class="pill sev-high">Élevée</span> | 9 jours |
-| Preuve de plus de 30 jours | desk-agent → mail.example.org | <span class="pill sev-medium">Moyenne</span> | 41 jours |
-| Descriptions d’outils absentes | ide-agent → files.example.com | <span class="pill sev-low">Faible</span> | 12 jours |
-
+<section class="cc-panel cc-span-8" aria-labelledby="calls-heading">
+<header class="cc-panel-head"><h2 id="calls-heading">Appels d’outils par jour</h2><p>Chaque appel d’un agent à un serveur, du 1er au 14 octobre.</p></header>
+<p class="cc-big"><strong>25 388</strong> <span>appels en 14 jours</span></p>
+<figure class="cc-chart" data-cc-chart>
+<div class="cc-plot">
+<ul class="cc-axis-y" aria-hidden="true"><li>3 k</li><li>2 k</li><li>1 k</li><li>0</li></ul>
+<svg class="cc-svg" viewBox="0 0 600 200" preserveAspectRatio="none" role="img" aria-label="Appels d’outils par jour. Graphique en aires. Entre 1 090 et 2 310 appels par jour, au plus bas le week-end, avec un pic de 2 310 le 14 octobre." focusable="false"><line class="cc-grid-line" x1="0" x2="600" y1="0" y2="0" vector-effect="non-scaling-stroke"/><line class="cc-grid-line" x1="0" x2="600" y1="66.67" y2="66.67" vector-effect="non-scaling-stroke"/><line class="cc-grid-line" x1="0" x2="600" y1="133.33" y2="133.33" vector-effect="non-scaling-stroke"/><line class="cc-grid-line" x1="0" x2="600" y1="200" y2="200" vector-effect="non-scaling-stroke"/><path class="cc-area" d="M0.0 78.67 L46.15 73.07 L92.31 121.33 L138.46 127.33 L184.62 70.0 L230.77 67.47 L276.92 64.0 L323.08 59.2 L369.23 61.67 L415.38 116.0 L461.54 119.67 L507.69 54.0 L553.85 49.07 L600.0 46.0 L600.0 200 L0 200 Z"/><path class="cc-line" d="M0.0 78.67 L46.15 73.07 L92.31 121.33 L138.46 127.33 L184.62 70.0 L230.77 67.47 L276.92 64.0 L323.08 59.2 L369.23 61.67 L415.38 116.0 L461.54 119.67 L507.69 54.0 L553.85 49.07 L600.0 46.0" vector-effect="non-scaling-stroke"/></svg>
 </div>
+<ul class="cc-axis-x" aria-hidden="true"><li>1 oct.</li><li>7 oct.</li><li>14 oct.</li></ul>
+<details class="cc-data"><summary>Afficher les données</summary><div class="cc-table" role="region" aria-labelledby="calls-heading" tabindex="0"><table><thead><tr><th scope="col">Jour</th><th scope="col">Appels d’outils</th><th scope="col">Refusés</th></tr></thead><tbody><tr><th scope="row">1 oct.</th><td>1 820</td><td>12</td></tr><tr><th scope="row">2 oct.</th><td>1 904</td><td>9</td></tr><tr><th scope="row">3 oct.</th><td>1 180</td><td>4</td></tr><tr><th scope="row">4 oct.</th><td>1 090</td><td>3</td></tr><tr><th scope="row">5 oct.</th><td>1 950</td><td>15</td></tr><tr><th scope="row">6 oct.</th><td>1 988</td><td>11</td></tr><tr><th scope="row">7 oct.</th><td>2 040</td><td>10</td></tr><tr><th scope="row">8 oct.</th><td>2 112</td><td>14</td></tr><tr><th scope="row">9 oct.</th><td>2 075</td><td>13</td></tr><tr><th scope="row">10 oct.</th><td>1 260</td><td>6</td></tr><tr><th scope="row">11 oct.</th><td>1 205</td><td>5</td></tr><tr><th scope="row">12 oct.</th><td>2 190</td><td>38</td></tr><tr><th scope="row">13 oct.</th><td>2 264</td><td>47</td></tr><tr><th scope="row">14 oct.</th><td>2 310</td><td>51</td></tr></tbody></table></div></details>
+</figure>
 </section>
 
-<section class="cc-panel cc-span-5" id="mitigation" aria-labelledby="mitigation-heading">
-<div class="cc-panel-head"><h2 id="mitigation-heading">Plan de remédiation</h2><p>4 étapes</p></div>
-<ol class="cc-steps">
-<li><strong>Examiner la preuve</strong> Ouvrez le journal des requêtes de crm.example.com et confirmez l’appel réussi sans jeton.</li>
-<li><strong>Exiger l’authentification</strong> Activez la vérification des jetons pour chaque outil, ou retirez le serveur de desk-agent en attendant.</li>
-<li><strong>Vérifier la correction</strong> Relancez le même contrôle et joignez la nouvelle preuve au constat.</li>
-<li><strong>Clore et consigner</strong> Marquez le constat comme résolu et exportez le rapport pour le journal des changements.</li>
-</ol>
+<section class="cc-panel cc-span-4" aria-labelledby="denied-heading">
+<header class="cc-panel-head"><h2 id="denied-heading">Appels refusés</h2><p>Appels bloqués par la politique, par jour.</p></header>
+<p class="cc-big"><strong>238</strong> <span>en 14 jours</span></p>
+<figure class="cc-chart">
+<div class="cc-plot">
+<ul class="cc-axis-y" aria-hidden="true"><li>60</li><li>40</li><li>20</li><li>0</li></ul>
+<svg class="cc-svg" viewBox="0 0 280 200" preserveAspectRatio="none" role="img" aria-label="Appels refusés. Diagramme en barres. Entre 3 et 15 par jour jusqu’au 12 octobre, puis 38, 47 et 51 après la règle d’approbation sur delete_ticket." focusable="false"><line class="cc-grid-line" x1="0" x2="280" y1="0" y2="0" vector-effect="non-scaling-stroke"/><line class="cc-grid-line" x1="0" x2="280" y1="66.67" y2="66.67" vector-effect="non-scaling-stroke"/><line class="cc-grid-line" x1="0" x2="280" y1="133.33" y2="133.33" vector-effect="non-scaling-stroke"/><line class="cc-grid-line" x1="0" x2="280" y1="200" y2="200" vector-effect="non-scaling-stroke"/><rect class="cc-bar" x="0.0" y="160.0" width="12" height="40.0"/><rect class="cc-bar" x="20.62" y="170.0" width="12" height="30.0"/><rect class="cc-bar" x="41.23" y="186.67" width="12" height="13.33"/><rect class="cc-bar" x="61.85" y="190.0" width="12" height="10.0"/><rect class="cc-bar" x="82.46" y="150.0" width="12" height="50.0"/><rect class="cc-bar" x="103.08" y="163.33" width="12" height="36.67"/><rect class="cc-bar" x="123.69" y="166.67" width="12" height="33.33"/><rect class="cc-bar" x="144.31" y="153.33" width="12" height="46.67"/><rect class="cc-bar" x="164.92" y="156.67" width="12" height="43.33"/><rect class="cc-bar" x="185.54" y="180.0" width="12" height="20.0"/><rect class="cc-bar" x="206.15" y="183.33" width="12" height="16.67"/><rect class="cc-bar cc-bar-hot" x="226.77" y="73.33" width="12" height="126.67"/><rect class="cc-bar cc-bar-hot" x="247.38" y="43.33" width="12" height="156.67"/><rect class="cc-bar cc-bar-hot" x="268.0" y="30.0" width="12" height="170.0"/></svg>
+</div>
+<ul class="cc-axis-x" aria-hidden="true"><li>1 oct.</li><li>14 oct.</li></ul>
+<figcaption class="cc-chart-note">La hausse depuis le 12 octobre vient de la nouvelle règle d’approbation sur delete_ticket : elle fait son travail.</figcaption>
+</figure>
 </section>
 
-<section class="cc-panel cc-span-12" id="servers" aria-labelledby="servers-heading">
-<div class="cc-panel-head"><h2 id="servers-heading">Serveurs MCP</h2><p>4 configurés, notés à partir des preuves fournies</p></div>
-<div class="cc-table" role="region" aria-labelledby="servers-heading" tabindex="0">
+<section class="cc-panel cc-span-12" aria-labelledby="top-heading">
+<header class="cc-panel-head"><h2 id="top-heading">Constats ouverts</h2><p>Les plus graves d’abord.</p><a class="cc-head-link" href="constats/">Les 7 constats ouverts</a></header>
+<div class="cc-table" role="region" aria-labelledby="top-heading" tabindex="0"><table class="cc-grid"><thead><tr><th scope="col">ID</th><th scope="col">Constat</th><th scope="col">Chemin</th><th scope="col">Sévérité</th><th scope="col" class="cc-num">Âge</th></tr></thead><tbody><tr data-sev="critical" data-status="open"><td><a class="cc-row-link" href="constats/#f-108">F-108</a></td><td>Appels d’outils acceptés sans authentification</td><td class="cc-mono">desk-agent → crm.example.com</td><td data-value="5"><span class="pill sev-critical">Critique</span></td><td data-value="3" class="cc-num">3 jours</td></tr><tr data-sev="high" data-status="open"><td><a class="cc-row-link" href="constats/#f-107">F-107</a></td><td>Outil de suppression non déclaré destructif</td><td class="cc-mono">ops-agent → tickets.example.net</td><td data-value="4"><span class="pill sev-high">Élevée</span></td><td data-value="9" class="cc-num">9 jours</td></tr><tr data-sev="high" data-status="open"><td><a class="cc-row-link" href="constats/#f-106">F-106</a></td><td>Portée du jeton plus large que nécessaire</td><td class="cc-mono">ops-agent → tickets.example.net</td><td data-value="4"><span class="pill sev-high">Élevée</span></td><td data-value="11" class="cc-num">11 jours</td></tr><tr data-sev="medium" data-status="open"><td><a class="cc-row-link" href="constats/#f-105">F-105</a></td><td>Preuves de plus de 30 jours</td><td class="cc-mono">desk-agent → mail.example.org</td><td data-value="3"><span class="pill sev-medium">Moyenne</span></td><td data-value="41" class="cc-num">41 jours</td></tr></tbody></table></div>
+</section>
 
-| Serveur | Atteint par | Outils | Preuve | État | Score |
-| --- | --- | --- | --- | --- | --- |
-| crm.example.com | desk-agent | 7 | 3 jours | <span class="pill sev-critical">Critique</span> | 41 |
-| tickets.example.net | ops-agent | 9 | 9 jours | <span class="pill sev-high">Élevée</span> | 63 |
-| mail.example.org | desk-agent, ops-agent | 5 | 41 jours | <span class="pill sev-medium">Périmée</span> | 78 |
-| files.example.com | ide-agent | 4 | 2 jours | <span class="pill sev-ok">Conforme</span> | 95 |
+<section class="cc-panel cc-span-7" aria-labelledby="activity-heading">
+<header class="cc-panel-head"><h2 id="activity-heading">Activité récente</h2><p>Les cinq derniers événements, du plus récent au plus ancien.</p></header>
+<ol class="cc-feed"><li class="sev-ok"><span class="cc-dot" aria-hidden="true"></span><p>Preuve déposée pour files.example.com</p><time datetime="2026-10-14T08:52Z">14 oct., 08:52</time></li><li class="sev-critical"><span class="cc-dot" aria-hidden="true"></span><p>Le score de crm.example.com passe de 58 à 41</p><time datetime="2026-10-13T17:20Z">13 oct., 17:20</time></li><li class="sev-low"><span class="cc-dot" aria-hidden="true"></span><p>Règle d’approbation ajoutée à delete_ticket</p><time datetime="2026-10-12T10:05Z">12 oct., 10:05</time></li><li class="sev-critical"><span class="cc-dot" aria-hidden="true"></span><p>F-108 ouvert par le contrôle nocturne</p><time datetime="2026-10-11T09:14Z">11 oct., 09:14</time></li><li class="sev-ok"><span class="cc-dot" aria-hidden="true"></span><p>F-101 résolu : certificat renouvelé</p><time datetime="2026-10-10T16:40Z">10 oct., 16:40</time></li></ol>
+</section>
 
-</div>
+<section class="cc-panel cc-span-5" aria-labelledby="share-heading">
+<header class="cc-panel-head"><h2 id="share-heading">Appels par serveur</h2><p>Part du total sur 14 jours.</p></header>
+<ol class="cc-barlist"><li><span class="cc-barlist-name">crm.example.com</span><span class="cc-barlist-value">7 870</span><svg class="cc-barlist-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="cc-barlist-track" width="100" height="8"/><rect class="cc-barlist-fill" width="100.0" height="8"/></svg></li><li><span class="cc-barlist-name">tickets.example.net</span><span class="cc-barlist-value">6 855</span><svg class="cc-barlist-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="cc-barlist-track" width="100" height="8"/><rect class="cc-barlist-fill" width="87.1" height="8"/></svg></li><li><span class="cc-barlist-name">mail.example.org</span><span class="cc-barlist-value">4 570</span><svg class="cc-barlist-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="cc-barlist-track" width="100" height="8"/><rect class="cc-barlist-fill" width="58.1" height="8"/></svg></li><li><span class="cc-barlist-name">wiki.example.net</span><span class="cc-barlist-value">3 554</span><svg class="cc-barlist-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="cc-barlist-track" width="100" height="8"/><rect class="cc-barlist-fill" width="45.2" height="8"/></svg></li><li><span class="cc-barlist-name">files.example.com</span><span class="cc-barlist-value">2 539</span><svg class="cc-barlist-bar" viewBox="0 0 100 8" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect class="cc-barlist-track" width="100" height="8"/><rect class="cc-barlist-fill" width="32.3" height="8"/></svg></li></ol>
 </section>

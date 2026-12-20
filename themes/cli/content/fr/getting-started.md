@@ -114,7 +114,7 @@ label_project: "Projet"
 label_site: "Site"
 label_getting_started: "Premiers pas"
 label_about: "À propos"
-label_changelog: "Journal des modifications"
+label_changelog: "Nouveautés"
 label_contributing: "Contribuer"
 label_contact: "Contact"
 label_accessibility: "Accessibilité"
@@ -138,11 +138,61 @@ label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+nav_install_label: "Installer v2.4.0"
+nav_install_href: "getting-started/#install"
+app_price_currency: "GBP"
+label_product: "Produit"
+label_community: "Communauté"
+label_legal: "Juridique"
+label_licence: "Licence"
+label_copy: "Copier"
+label_copied: "Copié"
+label_docs_title: "Documentation"
+label_group_start: "Bien démarrer"
+label_group_guides: "Guides"
+label_group_concepts: "Concepts"
+label_group_reference: "Référence"
+label_breadcrumb: "Fil d'Ariane"
+label_crumb_home: "Accueil"
+label_updated: "Dernière mise à jour"
+label_edit: "Modifier cette page"
+label_report: "Signaler un problème sur cette page"
+label_pager: "Pages précédente et suivante"
+label_prev: "Précédent"
+label_next: "Suivant"
+docs_nav: "true"
+cur_start: "true"
+crumb_label: "Premiers pas"
+edit_url: "https://example.com/source/edit/main/docs/fr/getting-started.md"
+issue_url: "https://example.com/source/issues/new"
+crumb_locale: "fr/"
+next_href: "examples/"
+next_label: "Exemples"
 ---
-## 1. Installer
+<h2 id="requirements">Prérequis</h2>
+
+macOS 13 ou plus récent, Linux (glibc ou musl) ou Windows 10 ou plus
+récent, sur x86-64 ou arm64. Shoal demande Git 2.30 ou plus récent et un
+jeton pour chaque hébergeur Git d'où vous clonez.
+
+<h2 id="install">1. Installer</h2>
+
+macOS et Linux :
 
 ```bash
 curl -fsSL https://example.com/install.sh | sh
+```
+
+Windows (PowerShell) :
+
+```powershell
+irm https://example.com/install.ps1 | iex
+```
+
+Homebrew :
+
+```bash
+brew install example/tap/shoal
 ```
 
 ## 2. S'authentifier
