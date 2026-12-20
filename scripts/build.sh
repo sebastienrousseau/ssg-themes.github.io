@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(research product dashboard investment ecommerce portfolio saas docs app generator blog advisor ide academic cli audio science payments cycling accounting opensource specification platform font planner security ai banking data consulting)
+THEMES=(research product dashboard investment ecommerce portfolio saas docs app generator blog advisor ide academic cli audio science payments club accounting opensource specification platform font planner security ai banking data consulting)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:
@@ -452,6 +452,7 @@ emit_retired_redirect() {
 # search for (fleet became cli, stablo became blog, and so on). Those old
 # slugs were deployed too, so they join the list, with :fr when the theme
 # has a French edition whose root also keeps a stub.
+# Cycling became Club the same day, one sports club theme for every sport.
 # Keep in step with LEGACY_PATHS in scripts/validate.py.
 LEGACY_RENAMES=(
   assistant:ai
@@ -483,7 +484,7 @@ LEGACY_RENAMES=(
   profile:academic:fr
   relay:app:fr
   remit:payments:fr
-  ride:cycling
+  ride:club
   settlement:banking:fr
   specimen:font
   spectrum:audio:fr
@@ -492,6 +493,7 @@ LEGACY_RENAMES=(
   steward:advisor:fr
   voxt:ide:fr
   workspace:data
+  cycling:club
 )
 
 

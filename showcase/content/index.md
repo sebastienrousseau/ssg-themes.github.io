@@ -3,7 +3,7 @@ name: "SSG Themes"
 short_name: "SSG"
 title: "Static Site Generator Themes | Live Demos and Downloads"
 description: "Compare static site themes for documentation, portfolios, publications and product sites. Open a live demo, see how the layout works and download its source."
-keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, blog, advisor, ide, academic, cli, audio, science, payments, cycling, accounting, opensource, specification, platform, font, planner, security, ai, banking, data, consulting"
+keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, blog, advisor, ide, academic, cli, audio, science, payments, club, accounting, opensource, specification, platform, font, planner, security, ai, banking, data, consulting"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
@@ -416,23 +416,23 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="cycling">
+    <article class="tile-wrapper theme-dark" data-tile-id="club">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
-          <h3>Cycling</h3>
-          <p class="tile-subhead">Cycling club theme: a full-height ride video behind the club crest that stops for reduced motion, cards for plans and routines, and policy pages.</p>
-          <p class="tile-callout">3 layouts · Cycling club website</p>
+          <h3>Club</h3>
+          <p class="tile-subhead">Sports club theme for cycling, running, boxing and more: a full-height video behind the club crest that stops for reduced motion, and pages for plans and routines.</p>
+          <p class="tile-callout">3 layouts · Sports club website</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="cycling/" aria-label="View demo: Cycling">View demo</a>
-          <a class="button button-secondary" href="downloads/cycling.zip" aria-label="Download .zip: Cycling" download>.zip</a>
-          <a class="button button-secondary" href="downloads/cycling.tar.gz" aria-label="Download .tar.gz: Cycling" download>.tar.gz</a>
+          <a class="button" href="club/" aria-label="View demo: Club">View demo</a>
+          <a class="button button-secondary" href="downloads/club.zip" aria-label="Download .zip: Club" download>.zip</a>
+          <a class="button button-secondary" href="downloads/club.tar.gz" aria-label="Download .tar.gz: Club" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="cycling/images/card.webp" srcset="cycling/images/card.webp 640w, cycling/images/tn.webp 900w, cycling/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Cycling theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="club/images/card.webp" srcset="club/images/card.webp 640w, club/images/tn.webp 900w, club/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Club theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

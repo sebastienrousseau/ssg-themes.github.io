@@ -32,7 +32,7 @@ vista saas fr
 waveform audio
 cryptography security fr
 agency consulting
-gym cycling
+gym club
 fintech payments fr
 manual docs
 api docs fr
@@ -46,4 +46,4 @@ keystone docs fr
 lapis docs fr
 prism payments fr
 studio consulting
-arena cycling
+arena club

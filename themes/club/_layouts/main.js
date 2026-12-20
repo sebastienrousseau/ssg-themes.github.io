@@ -1,5 +1,5 @@
 /*!
- * Cycling runtime: the three-state colour mode control and the home
+ * Club runtime: the three-state colour mode control and the home
  * page background video. No dependencies; loaded with `defer`.
  */
 (function () {

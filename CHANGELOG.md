@@ -72,11 +72,14 @@ step by 0.0.1 per release. The full notes for each release live in
   pages redirect to Audio's matching pages.
 
 - Retire seven more themes, leaving thirty in the gallery: Cryptography
-  (to Security), Agency (to Consulting), Gym (to the sports club theme),
+  (to Security), Agency (to Consulting), Gym (to Club),
   Fintech (to Payments), and Manual, API and Library (to Docs, the one
   documentation theme). Their old paths, French roots, deep pages and the
   older slugs renamed to them (KyberLib, Keystone, Lapis and the rest)
   redirect to the closest kept page.
+
+- Rename Cycling to Club, one sports club theme for cycling, running,
+  boxing and other sports. /cycling/ and its pages redirect to Club.
 
 ### Fixed
 

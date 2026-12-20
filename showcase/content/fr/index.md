@@ -3,7 +3,7 @@ name: "SSG Themes"
 short_name: "SSG"
 title: "Thèmes Static Site Generator | Démos et sources"
 description: "Comparez des thèmes de sites statiques pour la documentation, les portfolios et les publications. Ouvrez une démo, puis téléchargez la source."
-keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, blog, advisor, ide, academic, cli, audio, science, payments, cycling, accounting, opensource, specification, platform, font, planner, security, ai, banking, data, consulting"
+keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, blog, advisor, ide, academic, cli, audio, science, payments, club, accounting, opensource, specification, platform, font, planner, security, ai, banking, data, consulting"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
@@ -416,23 +416,23 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="cycling">
+    <article class="tile-wrapper theme-dark" data-tile-id="club">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
-          <h3>Cycling</h3>
-          <p class="tile-subhead">Thème de club cycliste : vidéo plein écran derrière l’écusson, arrêtée si le mouvement réduit est demandé, cartes de plans et de séances, et pages de politique.</p>
+          <h3>Club</h3>
+          <p class="tile-subhead">Thème de club sportif, du cyclisme à la course et à la boxe : vidéo plein écran derrière l’écusson, arrêtée si le mouvement réduit est demandé, et pages de plans et de séances.</p>
           <p class="tile-callout">3 gabarits · Accueil vidéo, page de contenu avec bandeau, page introuvable</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../cycling/" aria-label="Voir la démo (en anglais) : Cycling" hreflang="en">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/cycling.zip" aria-label="Télécharger .zip : Cycling" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/cycling.tar.gz" aria-label="Télécharger .tar.gz : Cycling" download>.tar.gz</a>
+          <a class="button" href="../club/" aria-label="Voir la démo (en anglais) : Club" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/club.zip" aria-label="Télécharger .zip : Club" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/club.tar.gz" aria-label="Télécharger .tar.gz : Club" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="../cycling/images/card.webp" srcset="../cycling/images/card.webp 640w, ../cycling/images/tn.webp 900w, ../cycling/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Cycling." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="../club/images/card.webp" srcset="../club/images/card.webp 640w, ../club/images/tn.webp 900w, ../club/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Club." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

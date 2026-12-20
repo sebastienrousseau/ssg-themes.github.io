@@ -1,8 +1,8 @@
-# Cycling
+# Club
 
-A site-tier theme for cycling clubs: a club bar with five section links and a "Join the club" action, a full-height ride video on the home page, a ride calendar with routes and pace grades, membership tiers, safety and kit pages, news and results, sponsors and a contact page, on light and dark tokens gated at WCAG AAA.
+A site-tier theme for sports clubs (cycling, running, boxing and more): a club bar with five section links and a "Join the club" action, a full-height ride video on the home page, a ride calendar with routes and pace grades, membership tiers, safety and kit pages, news and results, sponsors and a contact page, on light and dark tokens gated at WCAG AAA.
 
-- **Demo:** <https://themes.static-site-generator.com/cycling/>
+- **Demo:** <https://themes.static-site-generator.com/club/>
 - **Licence:** MIT, sample content included
 - **Requires:** ssg 0.0.50+
 - **Tier:** site theme. A live site builds from these layouts and keeps its own brand in its own config and front matter, never in the theme.
@@ -64,7 +64,7 @@ The CSP allows images and media from the site's own host and from cloudcdn.pro.
 
 ## Known limits
 
-- **Root-only.** Links and assets use `{{site_path}}`; the gallery build serves them under `/cycling/`.
+- **Root-only.** Links and assets use `{{site_path}}`; the gallery build serves them under `/club/`.
 - **English only.**
 - **Search.** The generator adds its search button to the slot in the club bar or corner controls.
 - **Edge headers.** The CSP the generator writes to `_headers` for Netlify or Cloudflare has no `media-src`, so a site deployed with those headers must add `media-src 'self' https://cloudcdn.pro` for a CDN video.

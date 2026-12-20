@@ -39,7 +39,7 @@ CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfoli
 THEMES = (
     "research", "product", "dashboard", "investment", "ecommerce",
     "portfolio", "saas", "docs", "app", "generator", "blog", "advisor",
-    "ide", "academic", "cli", "audio", "science", "payments", "cycling",
+    "ide", "academic", "cli", "audio", "science", "payments", "club",
     "accounting", "opensource", "specification", "platform", "font",
     "planner", "security", "ai", "banking", "data", "consulting",
 )
@@ -131,7 +131,7 @@ FORBIDDEN = (
 # A site keeps its brand in its own config and front matter. The gallery's
 # own repository and the generator credit are the only owner URLs allowed.
 ANONYMOUS_THEMES = (
-    "audio", "cli", "cycling", "generator", "payments", "academic",
+    "audio", "cli", "club", "generator", "payments", "academic",
     "science", "app", "accounting", "opensource", "specification",
     "platform", "font", "planner", "security", "ai", "banking", "data",
     "consulting",
@@ -355,7 +355,7 @@ LEGACY_PATHS = {
     "profile": "academic",
     "relay": "app",
     "remit": "payments",
-    "ride": "cycling",
+    "ride": "club",
     "settlement": "banking",
     "specimen": "font",
     "spectrum": "audio",
@@ -364,6 +364,7 @@ LEGACY_PATHS = {
     "steward": "advisor",
     "voxt": "ide",
     "workspace": "data",
+    "cycling": "club",
 }
 # Renamed themes whose French root (/<slug>/fr/) also keeps a stub.
 LEGACY_WITH_FR = frozenset({

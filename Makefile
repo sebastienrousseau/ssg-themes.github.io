@@ -26,7 +26,7 @@ help:
 	@echo "  make build-audio      Build the Audio theme"
 	@echo "  make build-science    Build the Science theme"
 	@echo "  make build-payments   Build the Payments theme"
-	@echo "  make build-cycling    Build the Cycling theme"
+	@echo "  make build-club       Build the Club theme"
 	@echo "  make build-accounting Build the Accounting theme"
 	@echo "  make build-opensource Build the Opensource theme"
 	@echo "  make build-specification Build the Specification theme"
@@ -84,7 +84,7 @@ build-advisor:
 build-ide:
 	@bash scripts/build.sh ide
 
-.PHONY: build-academic build-cli build-audio build-science build-payments build-cycling build-accounting build-opensource build-specification build-platform build-font build-planner build-security build-ai build-banking build-data build-consulting
+.PHONY: build-academic build-cli build-audio build-science build-payments build-club build-accounting build-opensource build-specification build-platform build-font build-planner build-security build-ai build-banking build-data build-consulting
 
 build-academic:
 	@bash scripts/build.sh academic
@@ -101,8 +101,8 @@ build-science:
 build-payments:
 	@bash scripts/build.sh payments
 
-build-cycling:
-	@bash scripts/build.sh cycling
+build-club:
+	@bash scripts/build.sh club
 
 build-accounting:
 	@bash scripts/build.sh accounting

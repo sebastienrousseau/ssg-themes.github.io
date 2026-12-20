@@ -22,10 +22,10 @@ below for the record; each old path redirects to the closest kept theme.
 | blog | Pending |
 | cipher | Retired on 2026-12-20; /cipher/ redirects to generator |
 | cli | Pending |
+| club | Pending (renamed from cycling on 2026-12-20; /cycling/ redirects here) |
 | consulting | Pending |
 | cryptography | Retired on 2026-12-20; /cryptography/ redirects to security |
 | curio | Retired on 2026-12-20; /curio/ redirects to ecommerce |
-| cycling | Pending |
 | dashboard | Pending |
 | data | Pending |
 | digest | Retired on 2026-12-20; /digest/ redirects to security |
@@ -35,7 +35,7 @@ below for the record; each old path redirects to the closest kept theme.
 | fintech | Retired on 2026-12-20; /fintech/ redirects to payments |
 | font | Pending |
 | generator | Pending |
-| gym | Retired on 2026-12-20; /gym/ redirects to cycling |
+| gym | Retired on 2026-12-20; /gym/ redirects to club |
 | handbook | Retired on 2026-12-20; /handbook/ redirects to docs |
 | ide | Pending |
 | intent | Retired on 2026-12-20; /intent/ redirects to portfolio |

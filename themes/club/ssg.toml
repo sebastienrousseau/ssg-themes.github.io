@@ -1,4 +1,4 @@
-# Cycling: a site-tier theme for a cycling and training club, with sample
+# Club: a site-tier theme for a sports club, with sample
 # pages. base_url is overridden by scripts/build.sh for the gallery.
 site_name = "Vellane Cycling Club"
 site_title = "Vellane Cycling Club: Ride further, together"
@@ -6,9 +6,9 @@ site_description = "Vellane Cycling Club offers structured training and friendly
 base_url = "https://example.com"
 language = "en-GB"
 
-content_dir = "themes/cycling/content"
-template_dir = "themes/cycling/_layouts"
-output_dir = "public/cycling"
+content_dir = "themes/club/content"
+template_dir = "themes/club/_layouts"
+output_dir = "public/club"
 
 [agents]
 agents_txt = true

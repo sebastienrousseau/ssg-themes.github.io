@@ -2,6 +2,10 @@
 
 ## [1.0.0] - Unreleased
 
+### Changed (gallery reshape)
+
+- Renamed from Cycling to Club: one sports club theme for cycling, running, boxing and other sports. The old /cycling/ paths redirect here. The sample content is still a cycling club until the club design pass.
+
 ### Changed (design pass)
 
 - A club bar with five section links and a "Join the club" action, and link columns in the footer, each behind its own front-matter key.

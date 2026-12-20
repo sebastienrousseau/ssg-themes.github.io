@@ -121,7 +121,7 @@ overlay_text = [
     # the clock's own SVG text only. The note above it sits over the glow
     # and is measured from pixels by tests/aaa/gradient.mjs.
     '.contact-clock',
-    # cycling: the crest caption, the text wordmark (brand_mark) and the
+    # club: the crest caption, the text wordmark (brand_mark) and the
     # subtitle sit on the dimmed hero
     # video, which axe cannot see through (CI reported both as failing
     # contrast). tests/aaa/gradient.mjs measures them from pixels.

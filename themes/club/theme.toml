@@ -1,12 +1,12 @@
 # Theme manifest. `theme.toml` is the format theme registries read;
 # `theme.json` mirrors it for tooling that expects JSON.
 
-name = "Cycling"
+name = "Club"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Cycling club theme: a club bar, a full-height ride video that stays still for reduced motion or data saving, a ride calendar with routes and pace grades, membership tiers, safety and kit pages, news and results, sponsors and a contact form."
+description = "Sports club theme for cycling, running, boxing and more: a club bar, a full-height session video that stays still for reduced motion or data saving, a session calendar with routes and levels, membership tiers, safety and kit pages, news and results, sponsors and a contact form."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
-demosite = "https://themes.static-site-generator.com/cycling/"
+demosite = "https://themes.static-site-generator.com/club/"
 
 # The site builds with the latest ssg; the layouts need nothing newer
 # than the gallery's floor.
@@ -23,7 +23,7 @@ allowed_origins = [
   "cloudcdn.pro",  # sample video, poster, banners and social card
 ]
 
-tags = ["club","sport","cycling","events","membership","video","dark-mode","json-ld"]
+tags = ["club","sport","cycling","running","boxing","events","membership","video","dark-mode","json-ld"]
 features = ["dark-mode","json-ld","wcag-aaa","background-video"]
 
 [[authors]]

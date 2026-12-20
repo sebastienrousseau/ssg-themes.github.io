@@ -138,7 +138,7 @@ PAIRS = [
 THEMES = (
     "research", "product", "dashboard", "investment", "ecommerce",
     "portfolio", "saas", "docs", "app", "generator", "blog", "advisor",
-    "cli", "audio", "science", "payments", "cycling", "accounting",
+    "cli", "audio", "science", "payments", "club", "accounting",
     "opensource", "specification", "platform", "font", "planner",
     "security", "ai", "banking", "data", "consulting",
 )
