@@ -51,22 +51,21 @@ ui_footer_note: "Thème de démonstration : l'appareil, ses caractéristiques et
 
 ## Silicium
 
-Deux processeurs. L'un fait tourner le système ; le second ne fait que
-traiter les capteurs, et c'est pourquoi l'image atteint les écrans avant
-que l'oreille interne ne perçoive le moindre retard.
+Deux processeurs : l'un pour le système, l'autre pour les caméras et les
+capteurs, afin que l'image suive chaque mouvement de tête.
 
 | Composant | Valeur |
 | --- | --- |
-| Latence capteur-photon | 12 ms |
-| Caméras et capteurs | 17 |
-| Microphones | 6 |
+| Latence capteur-photon | 9 ms |
+| Caméras et capteurs | 14 |
+| Microphones | 4 |
 | Fréquence soutenue | 90 à 100 Hz |
 
 ## Optique
 
 | Composant | Valeur |
 | --- | --- |
-| Pixels, deux écrans | 23 millions |
+| Pixels, deux écrans | 19 millions |
 | Taille d'écran | 27,5 mm de diagonale |
 | Couleur | Gamut étendu, 92 % DCI-P3 |
 

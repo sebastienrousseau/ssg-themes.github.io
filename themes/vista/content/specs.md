@@ -51,22 +51,21 @@ ui_footer_note: "A demonstration theme: the device, its specifications and the f
 
 ## Silicon
 
-Two processors. One runs the system; the second does nothing but process
-the sensor array, which is why the picture reaches the panels before the
-inner ear registers a delay.
+Two processors: one for the system, one for the camera and sensor array,
+so the picture keeps pace with every head movement.
 
 | Component | Figure |
 | --- | --- |
-| Sensor-to-photon latency | 12 ms |
-| Cameras and sensors | 17 |
-| Microphones | 6 |
+| Sensor-to-photon latency | 9 ms |
+| Cameras and sensors | 14 |
+| Microphones | 4 |
 | Sustained refresh | 90 to 100 Hz |
 
 ## Optics
 
 | Component | Figure |
 | --- | --- |
-| Pixels, both panels | 23 million |
+| Pixels, both panels | 19 million |
 | Panel size | 27.5 mm diagonal |
 | Colour | Wide gamut, 92% DCI-P3 |
 

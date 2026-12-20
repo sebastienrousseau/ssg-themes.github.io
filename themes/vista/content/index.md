@@ -60,7 +60,7 @@ vis_eye_data_never_leaves: "Eye data never leaves the device and is never handed
 vis_passthrough_that_convinces: "Passthrough that convinces"
 vis_cameras_rebuild_the_room: "Cameras rebuild the room with low enough latency that reaching for a cup is not a calculation."
 vis_two_chips_one_of: "Two chips, one of them doing nothing but listening"
-vis_one_runs_the_system: "One runs the system. The second does nothing but process twelve cameras, five sensors and six microphones, so the picture is on the panels before your inner ear notices the delay."
+vis_one_runs_the_system: "One runs the system. The second does nothing but handle the ten cameras and four microphones, keeping the picture in step with your head as you move."
 vis_sensor_to_photon_latency: "Sensor-to-photon latency"
 vis_cameras_and_sensors: "Cameras and sensors"
 vis_pixels_across_both_panels: "Pixels across both panels"

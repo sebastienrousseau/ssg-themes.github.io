@@ -60,7 +60,7 @@ vis_eye_data_never_leaves: "Les données oculaires ne quittent jamais l'appareil
 vis_passthrough_that_convinces: "Une transparence convaincante"
 vis_cameras_rebuild_the_room: "Les caméras reconstruisent la pièce avec une latence assez faible pour que saisir une tasse ne soit pas un calcul."
 vis_two_chips_one_of: "Deux puces, dont une qui ne fait qu'écouter"
-vis_one_runs_the_system: "L'une fait tourner le système. La seconde ne fait que traiter douze caméras, cinq capteurs et six microphones : l'image est sur les dalles avant que votre oreille interne ne perçoive le délai."
+vis_one_runs_the_system: "L'une fait tourner le système. La seconde ne fait que gérer les dix caméras et les quatre microphones, pour que l'image suive chaque mouvement de tête."
 vis_sensor_to_photon_latency: "Latence du capteur au photon"
 vis_cameras_and_sensors: "Caméras et capteurs"
 vis_pixels_across_both_panels: "Pixels sur les deux dalles"
