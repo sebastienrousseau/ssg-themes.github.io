@@ -4,7 +4,7 @@
 
 ## Prérequis
 
-Le thème a besoin du binaire `ssg`, version 0.0.56 ou plus récente, et de rien d'autre : ni chaîne d'outils Node, ni bundler, ni gestionnaire de paquets. Il se compose de Markdown, de gabarits HTML, d'une feuille de style et de deux petits scripts.
+Le thème n'a besoin que du binaire `ssg`, version 0.0.56 ou plus récente. Ni chaîne d'outils Node, ni bundler, ni gestionnaire de paquets. Il se compose de Markdown, de gabarits HTML, d'une feuille de style et de deux petits scripts.
 
 ```bash
 ssg --version
@@ -42,7 +42,7 @@ La recherche et « Demander à la documentation » lisent un index statique que 
 python3 themes/docs/tools/build_search.py
 ```
 
-Le script demande Python 3.11 ou plus récent, avec sa seule bibliothèque standard. Il écrit un index par langue, une copie Markdown de chaque page, `llms.txt`, `llms-full.txt` et les liens vers les pages connexes en bas de chaque page.
+Le script demande Python 3.11 ou plus récent, avec sa seule bibliothèque standard. Il écrit un index par langue, une copie Markdown de chaque page, `llms.txt` et `llms-full.txt`. Il ajoute aussi les liens vers les pages connexes en bas de chaque page.
 
 ## Construire le site
 
@@ -52,6 +52,6 @@ Lancez le générateur avec la configuration du thème :
 ssg build -f themes/docs/ssg.toml
 ```
 
-**Remarque:** Le résultat est un site statique sans code serveur. La lecture se passe de JavaScript ; les scripts ajoutent la recherche, les réponses, les onglets de code, les boutons de copie et le choix du thème de couleur.
+**Remarque:** Le résultat est un site statique sans code serveur. La lecture se passe de JavaScript. Les scripts ajoutent la recherche, les réponses, les onglets de code, les boutons de copie et le choix du mode de couleur.
 
-Poursuivez avec le [démarrage rapide de l'API](/docs/fr/demarrage-rapide/) pour voir comment se lit la première requête d'un produit dans ce thème, ou [configurez le thème](/docs/fr/configuration/) pour définir vos propres libellés et langues.
+Ensuite, le [démarrage rapide de l'API](/docs/fr/demarrage-rapide/) montre comment se lit la première requête d'un produit dans ce thème. Pour vos propres libellés et langues, [configurez le thème](/docs/fr/configuration/).

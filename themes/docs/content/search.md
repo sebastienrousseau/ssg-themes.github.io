@@ -134,13 +134,13 @@ toc_5_id: "keyboard"
 toc_6: "Questions"
 toc_6_id: "questions"
 faq_1_q: "Does search send my query anywhere?"
-faq_1_a: "No. The index is a file on the same site, loaded the first time the search field is used, and matching runs in the browser."
+faq_1_a: "No. The index is a file on the same site. The browser loads it the first time you use the search field and runs the matching itself."
 faq_2_q: "Does Ask the docs use a language model?"
 faq_2_a: "No. It selects and quotes sentences from the documentation and cites each one. It cannot invent a step that no page describes."
 faq_3_q: "How large is the index?"
-faq_3_a: "This demo's English index is about 65 KB, 21 KB compressed, and it loads only the first time the search field is used. The build script prints each index's size, so the cost stays visible as the documentation grows."
+faq_3_a: "This demo's English index is about 65 KB, or 21 KB compressed. It loads only the first time you use the search field. The build script prints each index's size, so you see the cost as the documentation grows."
 faq_4_q: "Does it work without JavaScript?"
-faq_4_a: "The pages, navigation, contents list and code all work without scripts. Search and answers need JavaScript, so the search field is hidden when scripts are off."
+faq_4_a: "The pages, navigation, contents list and code all work without scripts. Search and answers need JavaScript, so the theme hides the search field when scripts are off."
 prev_href: "/docs/apps/"
 prev_label: "Desktop and command line"
 next_href: "/docs/accessibility/"
@@ -149,38 +149,62 @@ md_url: "/docs/search.md"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/search.md"
 related_1_href: "/docs/changelog/"
 related_1_label: "Release notes"
-related_2_href: "/docs/made-with-static-site-generator/"
-related_2_label: "The toolchain under the Docs documentation"
-related_3_href: "/docs/installation/"
-related_3_label: "Install the theme"
+related_2_href: "/docs/installation/"
+related_2_label: "Install the theme"
+related_3_href: "/docs/made-with-static-site-generator/"
+related_3_label: "The toolchain under the Docs documentation"
 ---
 
 ## What search reads
 
-Search covers every heading section of every page in the reader's language. The theme's build script splits each page at its `##` and `###` headings, so a result opens the section that answers the question, not only the page that holds it. The index is a static JSON file served with the site; no query leaves the browser.
+Search covers every heading section of every page in the reader's language.
+The theme's build script splits each page at its `##` and `###` headings. A
+result then opens the section that answers the question, not just the page
+that holds it. The index is a static JSON file served with the site, and no
+query leaves the browser.
 
 ## How results are ranked
 
-Each section is scored with BM25, the ranking function most search engines start from, with matches in a page title or section heading counting more than matches in body text. Before scoring, the query goes through four steps:
+Search scores each section with BM25, the ranking method most search
+engines start from. A match in a page title or a section heading counts for
+more than one in body text. Before scoring, the query goes through four
+steps:
 
-1. **Words are reduced to stems**, so "authenticating", "authenticated" and "authentication" meet.
-2. **Common words are dropped**, so "how do I" does not swamp the words that matter.
-3. **Synonyms are added** from a short developer vocabulary, so a question about tokens also finds the page about keys, and one about setup finds the installation guide.
-4. **Related words are added** from word vectors the build script learns from your own pages: words that keep appearing in the same sections end up close, and each word's nearest neighbours join the query at a lower weight.
+1. **Stems:** search cuts words down to their stem, so "authenticating",
+   "authenticated" and "authentication" meet.
+2. **Common words:** it drops words like "how do I", so they do not drown
+   out the words that matter.
+3. **Synonyms:** it adds words from a short developer vocabulary. A
+   question about tokens also finds the page about keys, and one about setup
+   finds the install guide.
+4. **Related words:** the build script learns word vectors from your own
+   pages. Words that often share a section end up close together. Each
+   word's nearest neighbours join the query, at a lower weight.
 
-A misspelt word that matches nothing is matched to the closest word in the index by shared letter triples, so a word typed with one letter missing or swapped still finds the page that spells it correctly.
+A misspelt word may match nothing. Search then picks the closest word in
+the index by the letter triples they share. A word with one letter missing
+or swapped still finds the page that spells it right.
 
 ## How Ask the docs answers
 
-Type a question, or choose Ask the docs, and the panel composes an answer from the docs themselves. It takes the best-ranked sections, picks the sentences that share the most meaning with the question, and prints them with a numbered link to each source section.
+Type a question, or choose Ask the docs, and the panel builds an answer from
+the docs themselves. It takes the best sections and picks the sentences
+closest in meaning to the question. It prints them with a numbered link to
+each source section.
 
 <div class="callout callout-note" role="note">
-<p><strong class="callout-h">Note</strong> Answers are extracted, not generated. No language model runs and nothing is sent to a server, so an answer can only say what a page already says. When no section matches well enough, the panel says so and lists the closest pages instead.</p>
+<p><strong class="callout-h">Note</strong> The panel quotes answers; it does not write them. No language model runs and nothing goes to a server, so an answer can only say what a page already says. When no section matches well enough, the panel says so and lists the closest pages instead.</p>
 </div>
 
 ## Agents and copy as Markdown
 
-Every documentation page has Copy page and View as Markdown, which serve a plain Markdown copy of the page written by the same build script. The site root carries `llms.txt`, a short index of every page following the llms.txt proposal, and `llms-full.txt` with every page in reading order, so an assistant can read the whole documentation in one request.
+Every documentation page has Copy page and View as Markdown. Both serve a
+plain Markdown copy of the page, written by the same build script.
+
+The site
+root holds `llms.txt`, a short index of every page that follows the
+llms.txt proposal. It also holds `llms-full.txt`, with every page in reading
+order. An assistant can read the whole documentation in one request.
 
 ## Keyboard
 
@@ -194,9 +218,9 @@ Every documentation page has Copy page and View as Markdown, which serve a plain
 <section class="faq" aria-labelledby="questions">
 <h2 id="questions" class="faq-title">Questions</h2>
 <div class="faq-list">
-<details class="faq-item"><summary>Does search send my query anywhere?</summary><div class="faq-answer"><p>No. The index is a file on the same site, loaded the first time the search field is used, and matching runs in the browser.</p></div></details>
+<details class="faq-item"><summary>Does search send my query anywhere?</summary><div class="faq-answer"><p>No. The index is a file on the same site. The browser loads it the first time you use the search field and runs the matching itself.</p></div></details>
 <details class="faq-item"><summary>Does Ask the docs use a language model?</summary><div class="faq-answer"><p>No. It selects and quotes sentences from the documentation and cites each one. It cannot invent a step that no page describes.</p></div></details>
-<details class="faq-item"><summary>How large is the index?</summary><div class="faq-answer"><p>This demo's English index is about 65 KB, 21 KB compressed, and it loads only the first time the search field is used. The build script prints each index's size, so the cost stays visible as the documentation grows.</p></div></details>
-<details class="faq-item"><summary>Does it work without JavaScript?</summary><div class="faq-answer"><p>The pages, navigation, contents list and code all work without scripts. Search and answers need JavaScript, so the search field is hidden when scripts are off.</p></div></details>
+<details class="faq-item"><summary>How large is the index?</summary><div class="faq-answer"><p>This demo's English index is about 65 KB, or 21 KB compressed. It loads only the first time you use the search field. The build script prints each index's size, so you see the cost as the documentation grows.</p></div></details>
+<details class="faq-item"><summary>Does it work without JavaScript?</summary><div class="faq-answer"><p>The pages, navigation, contents list and code all work without scripts. Search and answers need JavaScript, so the theme hides the search field when scripts are off.</p></div></details>
 </div>
 </section>

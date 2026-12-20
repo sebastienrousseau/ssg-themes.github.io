@@ -18,7 +18,7 @@ Docs is the sample brand of an SSG documentation theme. The pages under API refe
 ## Concepts
 
 - [How search and answers work](search.md): Search reads questions in plain words and ranks heading sections in the browser. Ask the docs answers by quoting those sections, each with its source.
-- [Accessibility statement](accessibility.md): The theme meets every WCAG 2.2 AAA criterion a theme can determine on its own. Each claim below is enforced by a gate in the repository that builds it, and where a criterion depends on your words, this page says so instead of claiming it.
+- [Accessibility statement](accessibility.md): The theme meets every WCAG 2.2 AAA criterion a theme can decide on its own. A gate in the repository checks each claim below. Where a criterion depends on your words, this page says so.
 
 ## Reference
 

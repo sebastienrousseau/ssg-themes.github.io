@@ -34,7 +34,7 @@ curl -fsSL https://example.com/docs-cli/install.sh | sh
 
 ## Lire hors ligne
 
-L'application de bureau garde une copie de votre documentation sur le disque et la parcourt avec le même index que le site : la recherche et les réponses fonctionnent dans un train.
+L'application de bureau garde une copie de votre documentation sur le disque. Elle la parcourt avec le même index que le site : la recherche et les réponses marchent même dans un train.
 
 ```bash
 docs sync          # télécharger les dernières pages
@@ -51,4 +51,4 @@ docs ask "comment renouveler une clé"
 
 ## Dépannage
 
-Si `docs sync` signale `401`, la clé enregistrée a été révoquée : lancez `docs login` pour en enregistrer une nouvelle. Si la recherche ne trouve rien après une mise à jour, lancez `docs sync --reindex` pour reconstruire l'index local.
+Si `docs sync` signale `401`, quelqu'un a révoqué la clé enregistrée : lancez `docs login` pour en enregistrer une nouvelle. Si la recherche ne trouve rien après une mise à jour, lancez `docs sync --reindex` pour reconstruire l'index local.

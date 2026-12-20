@@ -54,4 +54,4 @@ ssg build -f themes/docs/ssg.toml
 
 **Note:** The output is a static site with no server code. Reading it needs no JavaScript; scripts add search, answers, code tabs, copy buttons and the colour-scheme control.
 
-Continue to the [API quickstart](/docs/quickstart/) to see how a product's first request reads in this theme, or to [Configure the theme](/docs/configuration/) to set your own labels and languages.
+Next, the [API quickstart](/docs/quickstart/) shows how a product's first request reads in this theme. To set your own labels and languages, go to [Configure the theme](/docs/configuration/).

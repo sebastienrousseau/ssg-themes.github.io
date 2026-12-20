@@ -34,7 +34,7 @@ curl -fsSL https://example.com/docs-cli/install.sh | sh
 
 ## Read offline
 
-The desktop app keeps a copy of your documentation on disk and searches it with the same index as the website, so search and answers work on a train.
+The desktop app keeps a copy of your documentation on disk. It searches it with the same index as the website, so search and answers work on a train.
 
 ```bash
 docs sync          # download the latest pages
@@ -51,4 +51,4 @@ docs ask "how do I rotate a key"
 
 ## Troubleshooting
 
-If `docs sync` reports `401`, the stored key was revoked: run `docs login` to store a new one. If search finds nothing after an update, run `docs sync --reindex` to rebuild the local index.
+If `docs sync` reports `401`, someone revoked the stored key: run `docs login` to store a new one. If search finds nothing after an update, run `docs sync --reindex` to rebuild the local index.

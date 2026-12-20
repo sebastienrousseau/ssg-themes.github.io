@@ -137,17 +137,17 @@ next_href: "/docs/authentication/"
 next_label: "Authenticate requests"
 md_url: "/docs/configuration.md"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/configuration.md"
-related_1_href: "/docs/reference/"
-related_1_label: "Front-matter keys"
-related_2_href: "/docs/changelog/"
-related_2_label: "Release notes"
+related_1_href: "/docs/changelog/"
+related_1_label: "Release notes"
+related_2_href: "/docs/reference/"
+related_2_label: "Front-matter keys"
 related_3_href: "/docs/accessibility/"
 related_3_label: "Accessibility"
 ---
 
 ## Front matter
 
-No layout holds a hard-coded sentence. Navigation labels, button text, breadcrumb names, the search prompts and even the word "Copy" on code blocks are front-matter keys, so translating the theme never means editing HTML.
+No layout holds a hard-coded sentence. Navigation labels, button text, breadcrumb names and search prompts are all front-matter keys. So is the word "Copy" on code blocks. Translating the theme never means editing HTML.
 
 ```yaml
 nav_start: "Get started"
@@ -156,12 +156,12 @@ search_placeholder: "Search or ask a question"
 ```
 
 <div class="callout callout-caution" role="note">
-<p><strong class="callout-h">Caution</strong> A key every page needs is marked required in <code>content/content.schema.toml</code>, and <code>ssg</code> names it if it is missing. Any other key a page omits renders empty rather than falling back to English, so check new pages against the <a href="/docs/reference/">front-matter reference</a>.</p>
+<p><strong class="callout-h">Caution</strong> <code>content/content.schema.toml</code> marks each key every page needs as required, and <code>ssg</code> names it if it is missing. Any other key a page leaves out renders empty; it does not fall back to English. Check new pages against the <a href="/docs/reference/">front-matter reference</a>.</p>
 </div>
 
 ## Side navigation
 
-The side navigation follows the Diataxis split: Get started, Guides, Concepts, then the reference areas for the API, the SDKs and libraries, and the apps. Each link has a `cur_` key; the page it names sets that key to ` aria-current="page"`, which both highlights the link and tells screen readers where they are.
+The side navigation follows the Diataxis split: Get started, Guides, Concepts, then the reference areas for the API, the SDKs and libraries, and the apps. Each link has a `cur_` key. The page it names sets that key to ` aria-current="page"`. That highlights the link and tells screen readers where they are.
 
 ## Adding a language
 
@@ -174,11 +174,11 @@ locales = ["en", "fr", "de"]
 url_prefix = "sub_path"
 ```
 
-Then add `content/de/` with one file per page. Pages sharing a `translation_key` are translations of each other, which is how `hreflang` alternates are emitted. Search builds one index per language, so a German reader searches German pages.
+Then add `content/de/` with one file per page. Pages that share a `translation_key` are translations of each other; the build uses that key to write the `hreflang` links. Search builds one index per language, so a German reader searches German pages.
 
 ## Colour tokens
 
-Colour is declared once, as custom properties, and used nowhere else:
+The theme declares each colour once, as a custom property, and uses it nowhere else:
 
 ```css
 --ink: #1d1d1f;      /* body text       */
@@ -187,8 +187,10 @@ Colour is declared once, as custom properties, and used nowhere else:
 --surface: #f5f5f7;  /* tiles and code  */
 ```
 
-Every pair is checked in CI, so a token that fails contrast fails the build. See [Accessibility](/docs/accessibility/) for the thresholds.
+CI checks every pair, so a token that fails contrast fails the build. See [Accessibility](/docs/accessibility/) for the thresholds.
 
 ## Proportions
 
-Spacing, type and widths all derive from the golden ratio, 1.618. Spacing steps are 0.382, 0.618, 1, 1.618, 2.618, 4.236 and 6.854 rem; type steps multiply by the square root of 1.618; the page width is the reading measure times 1.618. Change `--measure` and the rest of the layout follows.
+Spacing, type and widths all derive from the golden ratio, 1.618.
+
+Spacing steps are 0.382, 0.618, 1, 1.618, 2.618, 4.236 and 6.854 rem. Type steps multiply by the square root of 1.618. The page width is the reading measure times 1.618. Change `--measure` and the rest of the layout follows.

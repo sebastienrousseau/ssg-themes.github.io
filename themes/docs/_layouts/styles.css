@@ -383,7 +383,7 @@ a:hover { color: var(--accent-hover); }
 }
 .find-sources { margin-top: var(--space-2xs); padding-inline-start: var(--space-m); font-size: var(--step--1); }
 .find-sources a { display: inline-flex; align-items: center; min-height: 44px; }
-.find-answer-note { margin-top: var(--space-3xs); font-size: var(--step--1); color: var(--ink-muted); }
+.find-answer-note { margin-top: var(--space-3xs); font-size: 1rem; color: var(--ink-muted); }
 
 /* ---------- buttons and small parts ---------- */
 .btn {
@@ -491,7 +491,7 @@ kbd {
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2xs) var(--space-m); margin-top: var(--space-m); }
 .hero .hero-actions { justify-content: center; }
 .hero-term { max-width: var(--measure); margin-top: var(--space-xl); text-align: start; }
-.hero-meta { margin-top: var(--space-s); font-size: var(--step--1); color: var(--ink-muted); }
+.hero-meta { margin-top: var(--space-s); font-size: 1rem; color: var(--ink-muted); }
 
 .band { padding: var(--space-xl) 0; }
 .band-soft { background: var(--surface); }
@@ -696,7 +696,12 @@ kbd {
   overflow-y: auto;
   padding: var(--space-m) var(--space-s) var(--space-l) 0;
   border-inline-end: 1px solid var(--hair);
+  /* Second in the DOM, first on screen: the article leads for readers
+   * and assistive technology, the navigator keeps the left column. */
+  grid-column: 1;
+  grid-row: 1;
 }
+.doc-shell > .doc-main { grid-column: 2; grid-row: 1; }
 .fold-h { display: none; }
 .side-h {
   margin: var(--space-m) 0 var(--space-3xs);
@@ -892,7 +897,7 @@ kbd {
 .related a { display: flex; align-items: center; min-height: 3.236rem; font-weight: 500; text-decoration: none; }
 .related a:hover { text-decoration: underline; }
 
-.doc-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-m); margin-top: var(--space-l); font-size: var(--step--1); color: var(--ink-muted); }
+.doc-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-m); margin-top: var(--space-l); font-size: 1rem; color: var(--ink-muted); }
 .doc-foot a { display: inline-flex; align-items: center; min-height: 44px; }
 
 .pager { display: grid; gap: var(--space-s); margin-top: var(--space-s); grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -987,6 +992,7 @@ kbd {
 }
 @media (max-width: 56rem) {
   .doc-shell { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .doc-shell > .doc-side, .doc-shell > .doc-main { grid-column: 1; grid-row: auto; }
   .doc-side { position: static; max-height: none; margin-top: var(--space-s); padding: var(--space-3xs) 0; border: 0; border-radius: var(--space-s); background: var(--surface); }
   .doc-side .fold-h { display: flex; align-items: center; min-height: 44px; padding: 0 var(--space-s); font-weight: 600; cursor: pointer; }
   .doc-side nav { padding: 0 var(--space-3xs) var(--space-2xs); }

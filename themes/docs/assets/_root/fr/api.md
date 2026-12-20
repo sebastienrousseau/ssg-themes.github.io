@@ -2,7 +2,7 @@
 
 > Cinq points de terminaison pour les pages et la recherche, chacun avec ses paramètres à côté de la requête et de la réponse.
 
-**Produit fictif:** L'API Docs est fictive et aucune requête de cette page n'atteint un vrai service. La mise en page est celle que reçoit votre propre référence : les paramètres de chaque point de terminaison à côté de sa requête et de sa réponse.
+**Produit fictif:** L'API Docs est fictive et aucune requête de cette page n'atteint un vrai service. Votre propre référence reçoit la même mise en page : les paramètres de chaque point de terminaison à côté de sa requête et de sa réponse.
 
 Tous les points de terminaison se trouvent sous `https://api.example.com/v1`, reçoivent et renvoient du JSON, et demandent une [clé bearer](/docs/fr/authentification/).
 
@@ -110,7 +110,7 @@ curl -X PUT https://api.example.com/v1/pages/demarrage-rapide \
 
 DELETE `/v1/pages/{slug}`
 
-Supprime la page dans toutes les langues. L'opération est irréversible ; le slug peut être réutilisé aussitôt.
+Supprime la page dans toutes les langues. L'opération est définitive ; vous pouvez réutiliser le slug aussitôt.
 
 ### Paramètres
 

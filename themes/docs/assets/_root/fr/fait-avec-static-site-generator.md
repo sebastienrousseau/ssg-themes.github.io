@@ -25,8 +25,7 @@ toucher à la base.
 
 Aucun code serveur. La recherche, « Demander à la documentation », les
 boutons de copie et les onglets de code sont de petits scripts servis
-depuis la même origine ; l'index de recherche est un fichier statique que
-le script du thème écrit à côté des pages. Les pages restent lisibles sans
+depuis la même origine. L'index de recherche est un fichier statique que le script du thème écrit à côté des pages. Les pages restent lisibles sans
 JavaScript.
 
 Docs est un produit d’exemple. Comparez d’autres mises en page dans la
