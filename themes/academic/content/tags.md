@@ -134,6 +134,11 @@ thanks: "Thanks for reading!"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <img alt="A building facade of blue glass windows." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-1200.webp" width="1200" height="742" class="img-fluid clearfix" loading="lazy" decoding="async" />

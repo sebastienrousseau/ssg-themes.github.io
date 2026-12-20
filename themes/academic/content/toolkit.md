@@ -145,6 +145,11 @@ hero_title_label: "Tools that validate, convert and explain your files, then rep
 hero_contact_url: "/contact/index.html"
 hero_contact_label: "Get in touch"
 hero_catalog_label: "Browse the tools"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## What it does

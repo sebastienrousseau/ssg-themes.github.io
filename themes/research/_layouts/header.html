@@ -50,19 +50,7 @@
            the search button (see SEARCH_SLOT_ATTR in src/plugins/search.rs);
            with no slot the button is position:fixed in the viewport corner
            and cannot align with this header. -->
-      <details class="ap-lang">
-      <summary class="ap-lang-toggle" title="{{label_langs}}">
-      <span class="ap-lang-globe">🌐</span>
-      <span class="ap-lang-current">{{lang_code}}</span>
-      <span class="visually-hidden">, {{lang_change}}</span>
-      </summary>
-      <div class="ap-lang-menu">
-      <div class="ap-lang-menu-grid">
-      <a class="ap-lang-item" href="{{base_path}}?lang=en" hreflang="en" lang="en"{{!en_current}}>English</a>
-      <a class="ap-lang-item" href="{{base_path}}fr/?lang=fr" hreflang="fr" lang="fr"{{!fr_current}}>Français</a>
-      </div>
-      </div>
-      </details>
+      {{> partials/lang-switch}}
       <span data-ssg-search></span>
       <button
         class="theme-toggle"

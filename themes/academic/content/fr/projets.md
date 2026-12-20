@@ -147,6 +147,11 @@ hero_contact_label: "Prendre contact"
 hero_catalog_label: "Parcourir les projets"
 slug_made_with: "fr/fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 
 <section class="newsroom" aria-labelledby="catalog">

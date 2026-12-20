@@ -36,7 +36,6 @@ ui_json_feed: "JSON Feed"
 ui_built_with: "Construit avec"
 ui_static_site_generator: "Static Site Generator"
 ui_made_with_ssg: "Réalisé avec SSG"
-ui_language: "Langue"
 locale_path: "/saas/fr/"
 base_path: "/saas/"
 en_current: ""
@@ -58,6 +57,7 @@ ui_form_message: "Comment votre équipe travaille aujourd'hui"
 ui_form_submit: "Envoyer à l'équipe SaaS"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+label_langs: "Langue"
 ---
 
 ## Trois informations utiles

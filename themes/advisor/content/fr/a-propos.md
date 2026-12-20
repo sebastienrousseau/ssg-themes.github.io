@@ -30,7 +30,6 @@ ui_selected_work: "Travaux choisis"
 ui_start_a_conversation: "Engager la conversation"
 ui_hello_example_com: "hello@example.com"
 ui_made_with_ssg: "Réalisé avec SSG"
-ui_language: "Langue"
 locale_path: "/advisor/fr/"
 base_path: "/advisor/"
 en_current: ""
@@ -133,6 +132,7 @@ nav_about: "À propos"
 slug_about: "a-propos"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+label_langs: "Langue"
 ---
 
 ## Pensé pour une information qui engage

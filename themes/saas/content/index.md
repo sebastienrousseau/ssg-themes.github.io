@@ -38,7 +38,6 @@ ui_json_feed: "JSON Feed"
 ui_built_with: "Built with"
 ui_static_site_generator: "Static Site Generator"
 ui_made_with_ssg: "Made with SSG"
-ui_language: "Language"
 locale_path: "/saas/"
 base_path: "/saas/"
 en_current: ' aria-current="true"'
@@ -108,6 +107,7 @@ kin_tab_build: "Build"
 kin_tab_review: "Review"
 kin_tab_report: "Report"
 kin_product: "Product"
+label_langs: "Language"
 ---
 
 ## What this theme is

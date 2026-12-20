@@ -78,7 +78,6 @@ ui_selected_work: "Selected work"
 ui_start_a_conversation: "Start a conversation"
 ui_hello_example_com: "hello@example.com"
 ui_made_with_ssg: "Made with SSG"
-ui_language: "Language"
 locale_path: "/advisor/"
 base_path: "/advisor/"
 en_current: ' aria-current="true"'
@@ -193,4 +192,5 @@ nav_about: "About"
 slug_about: "about"
 ste_markets: "Markets"
 ste_govern: "Govern"
+label_langs: "Language"
 ---

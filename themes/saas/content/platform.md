@@ -35,7 +35,6 @@ ui_json_feed: "JSON Feed"
 ui_built_with: "Built with"
 ui_static_site_generator: "Static Site Generator"
 ui_made_with_ssg: "Made with SSG"
-ui_language: "Language"
 locale_path: "/saas/"
 base_path: "/saas/"
 en_current: ' aria-current="true"'
@@ -50,6 +49,7 @@ ui_sitemap: "Sitemap"
 ui_feeds: "Feeds"
 ui_pricing: "Pricing"
 ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
+label_langs: "Language"
 ---
 
 ## Plan

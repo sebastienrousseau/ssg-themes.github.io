@@ -19,19 +19,7 @@
       <a class="nav-cta" href="{{locale_path}}#download">{{cta_download}}</a>
     </nav>
     <div class="header-actions">
-      <details class="ap-lang">
-      <summary class="ap-lang-toggle" title="{{label_langs}}">
-      <span class="ap-lang-globe">🌐</span>
-      <span class="ap-lang-current">{{lang_code}}</span>
-      <span class="visually-hidden">, {{lang_change}}</span>
-      </summary>
-      <div class="ap-lang-menu">
-      <div class="ap-lang-menu-grid">
-      <a class="ap-lang-item" href="{{base_path}}?lang=en" hreflang="en" lang="en"{{!en_current}}>English</a>
-      <a class="ap-lang-item" href="{{base_path}}fr/?lang=fr" hreflang="fr" lang="fr"{{!fr_current}}>Français</a>
-      </div>
-      </div>
-      </details>
+      {{> partials/lang-switch}}
       <!-- Search trigger slot: the generator swaps its search button in here. -->
       <span data-ssg-search></span>
       <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">

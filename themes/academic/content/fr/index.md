@@ -150,6 +150,11 @@ site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
 slug_made_with: "fr/fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 
 <section class="feat offer reveal" aria-labelledby="what-i-do">

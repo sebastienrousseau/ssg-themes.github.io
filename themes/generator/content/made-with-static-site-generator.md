@@ -16,10 +16,6 @@ theme_colour: "#fbfbfd"
 footer_note: "Generator is a fictional sample brand for the Generator theme. Every result on this page is generated on your own device."
 locale_path: "/generator/"
 base_path: "/generator/"
-alt_locale_path: "/generator/fr/"
-alt_lang: "fr"
-alt_lang_code: "FR"
-alt_lang_name: "Français"
 label_skip: "Skip to main content"
 label_theme: "Change colour theme"
 label_theme_light: "Light"
@@ -63,6 +59,10 @@ translation_key: "made-with"
 eyebrow: "Made with Static Site Generator"
 headline: "A generator built by a generator."
 lead: "This sample tool is a handful of static files: no server works out your passphrase, and none could."
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 Generator is built with [Static Site Generator](https://static-site-generator.com/), an open-source

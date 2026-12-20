@@ -80,6 +80,11 @@ copyright_holder: "Example Co"
 copyright_url: "https://example.com/"
 licence_note: "Sample content under the MIT licence."
 wave_scripts: "true"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 ## The waveform view

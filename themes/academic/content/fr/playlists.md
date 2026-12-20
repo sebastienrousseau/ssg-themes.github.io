@@ -140,6 +140,11 @@ playlist_heading: "Listes de lecture"
 playlist_jump_label: "Écouter la dernière liste"
 slug_made_with: "fr/fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 
 Quatre playlists d'exemple pour les heures qui ont besoin d'une bande-son : travail de fond, longues lectures et dernières relectures.

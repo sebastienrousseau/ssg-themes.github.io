@@ -14,6 +14,8 @@ import re
 import sys
 from pathlib import Path
 
+import lang_switch
+
 REPO = Path(__file__).resolve().parents[1]
 THEMES = REPO / "themes"
 DEFAULT_CDN = REPO.parents[1] / "JavaScript" / "cloudcdn.pro"
@@ -47,6 +49,18 @@ VECTOR_ONLY_THEMES = {"dashboard", "consulting", "ide", "app", "generator"}
 MARKS_DIR = Path("assets") / "marks"
 MARKS_PENDING: frozenset[str] = frozenset()
 TITLE_RE = re.compile(rb"<title>[^<]*</title>")
+
+# The language selector every bilingual theme shares (scripts/lang_switch.py)
+# inlines the beonux `language` glyph and the round beonux flags in
+# `_layouts/partials/lang-switch.html`, so no image request leaves the
+# theme's origin. Each inlined copy must equal its master under
+# clients/beonux-icons/v1/ (glyphs/, flags/) after the same normalisation
+# as the header mark: the file minus its <title>. A flag whose master is
+# not on CloudCDN yet is listed here and passes until the release lands;
+# once it is published the check fails until it is removed from the set.
+# The set must end empty.
+FLAGS_PENDING: frozenset[str] = frozenset()
+BEONUX = Path("clients") / "beonux-icons" / "v1"
 
 
 def has_client_logo_master(theme: str, stem: str) -> bool:
@@ -139,6 +153,36 @@ def check_marks(themes: Path, cdn: Path,
     return errors
 
 
+def check_lang_svgs(themes: Path, cdn: Path,
+                    pending: frozenset[str] = FLAGS_PENDING,
+                    source: str | None = None) -> list[str]:
+    """Return every inlined selector SVG that does not match its CloudCDN master."""
+    source = lang_switch.template() if source is None else source
+    errors: list[str] = []
+    published: set[str] = set()
+    for theme_root in sorted(path for path in themes.iterdir() if path.is_dir()):
+        partial = theme_root / lang_switch.PARTIAL
+        if not partial.is_file():
+            continue
+        svgs = lang_switch.slot_svgs(partial.read_text(encoding="utf-8"), source)
+        for slot, svg in svgs.items():
+            rel = Path(lang_switch.SLOTS[slot])
+            master = cdn / BEONUX / rel
+            code = rel.stem if rel.parts[0] == "flags" else None
+            if not master.is_file():
+                if code not in pending:
+                    errors.append(f"{theme_root.name}: no CloudCDN master for {rel}")
+                continue
+            if code in pending:
+                published.add(code)
+            if svg.encode("utf-8") != inline_mark(master.read_bytes()):
+                errors.append(f"{theme_root.name}: inlined {rel} does not match its "
+                              "CloudCDN master (re-run scripts/lang_switch.py sync)")
+    errors.extend(f"flags/{code}.svg is on CloudCDN, remove {code!r} from FLAGS_PENDING"
+                  for code in sorted(published))
+    return errors
+
+
 def main() -> int:
     if not CDN.is_dir():
         print(f"error: CloudCDN checkout not found: {CDN}", file=sys.stderr)
@@ -151,6 +195,16 @@ def main() -> int:
     if mark_errors:
         print(
             f"cloudcdn-images: FAIL — {len(mark_errors)} theme mark fault(s)",
+            file=sys.stderr,
+        )
+        return 1
+
+    svg_errors = check_lang_svgs(THEMES, CDN)
+    for error in svg_errors:
+        print(f"LANG SVG  {error}")
+    if svg_errors:
+        print(
+            f"cloudcdn-images: FAIL — {len(svg_errors)} language-selector SVG fault(s)",
             file=sys.stderr,
         )
         return 1

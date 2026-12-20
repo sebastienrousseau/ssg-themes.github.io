@@ -145,6 +145,11 @@ hero_title_label: "Open source for writers, researchers, reviewers and teams."
 hero_contact_url: "/contact/index.html"
 hero_contact_label: "Get in touch"
 hero_catalog_label: "Browse all projects"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 
 <section class="newsroom" aria-labelledby="catalog">

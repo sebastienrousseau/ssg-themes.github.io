@@ -124,6 +124,11 @@ copyright_url: "https://example.com/"
 licence_note: "Contenu d'exemple sous licence MIT."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 ## Avant votre premier changement
 

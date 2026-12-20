@@ -419,101 +419,6 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
   :root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
   :root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
 
-  /* Language switcher — sits beside the theme toggle in the header */
-  .lang-switch {
-    position: relative;
-    display: inline-flex;
-    align-items: center;
-    margin-inline-start: .15rem;
-  }
-  .lang-switch-trigger {
-    display: inline-flex;
-    align-items: center;
-    gap: .3rem;
-    appearance: none;
-    border: none;
-    background: transparent;
-    color: var(--ink);
-    cursor: pointer;
-    padding: .35rem .6rem;
-    min-height: 36px;
-    border-radius: 999px;
-    font-family: var(--font-text);
-    font-size: .8rem;
-    font-weight: 600;
-    letter-spacing: .03em;
-    text-transform: uppercase;
-    transition: background-color .2s var(--ease-out), color .15s var(--ease-out);
-  }
-  .lang-switch-trigger:hover { background: var(--surface-soft); }
-  .lang-switch-trigger svg {
-    inline-size: 16px;
-    block-size: 16px;
-    display: block;
-  }
-  .lang-switch-trigger .lang-chevron {
-    inline-size: 12px;
-    block-size: 12px;
-    transition: transform .2s var(--ease-out);
-  }
-  .lang-switch-trigger[aria-expanded="true"] .lang-chevron { transform: rotate(180deg); }
-  .lang-switch-menu {
-    position: absolute;
-    inset-block-start: calc(100% + 6px);
-    inset-inline-end: 0;
-    min-inline-size: 180px;
-    margin: 0;
-    padding: .35rem;
-    list-style: none;
-    background: var(--surface);
-    border: 1px solid var(--line-soft);
-    border-radius: var(--radius);
-    box-shadow: var(--shadow-md);
-    z-index: 60;
-    transform-origin: top right;
-    opacity: 0;
-    visibility: hidden;
-    transform: translateY(-6px);
-    pointer-events: none;
-    transition: opacity .18s var(--ease-out), transform .18s var(--ease-out), visibility .18s;
-  }
-  .lang-switch[data-open="true"] .lang-switch-menu {
-    opacity: 1;
-    visibility: visible;
-    transform: none;
-    pointer-events: auto;
-  }
-  .lang-switch-menu a {
-    display: flex;
-    align-items: center;
-    gap: .65rem;
-    min-block-size: 46px;
-    padding: .55rem .75rem;
-    border-radius: 10px;
-    color: var(--ink-soft);
-    text-decoration: none;
-    font-size: .9rem;
-    font-weight: 500;
-  }
-  .lang-switch-menu a:hover { background: var(--surface-soft); color: var(--ink); text-decoration: none; }
-  .lang-switch-menu a[aria-current="true"] {
-    color: var(--ink);
-    background: var(--accent-soft);
-  }
-  .lang-switch-menu .lang-code {
-    font-size: .75rem;
-    font-weight: 700;
-    letter-spacing: .06em;
-    text-transform: uppercase;
-    color: var(--ink-muted);
-    min-inline-size: 22px;
-  }
-  .lang-switch-menu a[aria-current="true"] .lang-code { color: var(--ink); }
-  .lang-switch-menu .lang-name { flex: 1; }
-  @media (max-width: 768px) {
-    .lang-switch-trigger .lang-globe { display: none; }
-  }
-
   /* ============================================================
      Hero
      ============================================================ */
@@ -1069,8 +974,6 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
   @media (max-width: 900px) {
     .nav-toggle { display: inline-block; order: 3; }
     .theme-toggle { order: 1; }
-    .lang-switch { order: 2; }
-    .lang-switch-trigger { padding-inline: .5rem; }
     .nav-menu {
       position: absolute;
       inset-block-start: calc(100% + 1px);
@@ -1868,7 +1771,6 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     #ssg-search-modal,
     #ssg-search-widget,
     .ssg-return-nav,
-    .lang-switch,
     .article-actions,
     .article-toc,
     .report-nav,
@@ -2531,8 +2433,6 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     .nav-link,
     .nav-toggle,
     .theme-toggle,
-    .lang-switch-trigger,
-    .lang-switch-menu a,
     #ssg-search-btn,
     .btn-primary,
     .btn-secondary,
@@ -2714,7 +2614,6 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   }
 
   .nav-link { min-height: 44px; }
-  .lang-switch-trigger { white-space: nowrap; min-height: 44px; }
   .nav-cta-item { margin-inline-start: .35rem; }
   .nav-link.nav-cta,
   .nav-link.nav-cta[aria-current] {
@@ -3159,3 +3058,145 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
    currentColor so it follows the light and dark modes. */
 .theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
 .theme-mark svg { display: block; width: 100%; height: 100%; }
+
+/* Language selector colours, from this theme's own tokens. The rules
+   are the shared block below (shared/lang-switch/lang-switch.css). */
+.ap-lang { --ap-lang-surface: var(--surface); --ap-lang-ink: var(--ink); --ap-lang-focus: var(--focus); }
+
+/* lang-switch:start
+   The language selector every theme shares. Source:
+   shared/lang-switch/lang-switch.css; `python3 scripts/lang_switch.py sync`
+   copies it here and validate.py fails if the copy drifts. Edit the source,
+   never this block.
+
+   A <details> disclosure: the themes enforce `script-src 'self'` and the
+   semantics gate renders every page with JavaScript blocked, so the menu
+   has to open without script. main.js only adds Escape and outside-click.
+   Colours come from three custom properties the theme sets on `.ap-lang`
+   outside this block (--ap-lang-surface, --ap-lang-ink, --ap-lang-focus),
+   so each theme keeps its own palette and the toggle inherits the header's
+   text colour. The menu is frosted glass where the browser supports it and
+   the reader has not asked for less transparency; otherwise it is opaque. */
+.ap-lang { position: relative; display: inline-flex; flex: none; }
+.ap-lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding-block: 0;
+  padding-inline: .875rem;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+/* Both spellings: Safari still ships the WebKit pseudo-element. */
+.ap-lang-toggle::-webkit-details-marker { display: none; }
+.ap-lang-toggle::marker { content: ""; }
+.ap-lang-toggle:hover,
+.ap-lang[open] > .ap-lang-toggle {
+  border-color: currentColor;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}
+.ap-lang-toggle:focus-visible {
+  outline: 2px solid var(--ap-lang-focus, currentColor);
+  outline-offset: 2px;
+}
+.ap-lang-globe { display: inline-flex; flex: none; inline-size: 1.125rem; block-size: 1.125rem; }
+.ap-lang-globe svg,
+.ap-lang-flag svg { display: block; inline-size: 100%; block-size: 100%; }
+.ap-lang-current { font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+/* A closed <details> hides its children through a UA rule that an
+   absolutely positioned box escapes, so the closed menu is hidden here. */
+.ap-lang:not([open]) .ap-lang-menu { display: none; }
+.ap-lang-menu {
+  position: absolute;
+  inset-block-start: calc(100% + .375rem);
+  inset-inline-end: 0;
+  z-index: 1002;
+  inline-size: max-content;
+  min-inline-size: 13rem;
+  max-inline-size: calc(100vw - 2rem);
+  padding: .375rem;
+  border: 1px solid color-mix(in srgb, var(--ap-lang-ink, CanvasText) 16%, transparent);
+  border-radius: .75rem;
+  background: color-mix(in srgb, var(--ap-lang-surface, Canvas) 88%, transparent);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 10px 30px rgb(0 0 0 / .16);
+  color: var(--ap-lang-ink, CanvasText);
+  text-align: start;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .ap-lang-menu { background: var(--ap-lang-surface, Canvas); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .ap-lang-menu {
+    background: var(--ap-lang-surface, Canvas);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+.ap-lang-list { display: grid; gap: .125rem; margin: 0; padding: 0; list-style: none; }
+.ap-lang-list > li { margin: 0; padding: 0; }
+.ap-lang-list > li::before { content: none; }
+.ap-lang-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-block-size: 44px;
+  padding-block: 0;
+  padding-inline: .75rem;
+  border-radius: .5rem;
+  color: inherit;
+  font-size: .9375rem;
+  font-weight: 400;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.ap-lang-item:hover { background: color-mix(in srgb, currentColor 8%, transparent); color: inherit; }
+.ap-lang-item:focus-visible {
+  outline: 2px solid var(--ap-lang-focus, currentColor);
+  outline-offset: -2px;
+}
+.ap-lang-item[aria-current] { font-weight: 700; }
+.ap-lang-item[aria-current] .ap-lang-name {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .3em;
+}
+/* The flag is a secondary cue after the label and never larger than it:
+   one em square, the circle drawn on the 24-unit icon grid. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+@media (max-width: 30rem) {
+  .ap-lang-toggle { padding-inline: .625rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-lang-toggle { transition: none; }
+}
+@media (forced-colors: active) {
+  .ap-lang-toggle,
+  .ap-lang-menu { border-color: CanvasText; }
+  .ap-lang-menu { background: Canvas; color: CanvasText; box-shadow: none; }
+  .ap-lang-item { color: LinkText; }
+  .ap-lang-item:hover,
+  .ap-lang-item:focus-visible { outline: 2px solid Highlight; outline-offset: -2px; }
+  .ap-lang-item[aria-current] { color: CanvasText; }
+  .ap-lang-flag { forced-color-adjust: none; }
+}
+@media print {
+  .ap-lang { display: none; }
+}
+/* lang-switch:end */

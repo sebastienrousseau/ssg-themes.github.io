@@ -17,10 +17,6 @@ theme_colour: "#fbfbfd"
 footer_note: "Generator est une marque fictive, exemple du thème Generator. Chaque résultat de cette page est généré sur votre propre appareil."
 locale_path: "/generator/fr/"
 base_path: "/generator/"
-alt_locale_path: "/generator/"
-alt_lang: "en"
-alt_lang_code: "EN"
-alt_lang_name: "English"
 label_skip: "Aller au contenu principal"
 label_theme: "Changer le thème de couleur"
 label_theme_light: "Clair"
@@ -176,6 +172,10 @@ t_close_h2: "Besoin d’une autre ?"
 t_close_lead: "Chaque appui sur Générer est un nouveau tirage, sans lien avec le précédent."
 t_close_cta: "Générer une phrase de passe"
 t_close_source: "Lire le code source"
+lang_change: "Changer de langue"
+label_langs: "Langue"
+en_current: ''
+fr_current: ' aria-current="true"'
 ---
 
 Generator est un site d’exemple fictif du thème Generator : un générateur de

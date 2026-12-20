@@ -33,7 +33,7 @@ The layouts read each page's own front matter, so every visible string, the gene
 | --- | --- |
 | `brand_name`, `brand_badge` | Header and footer brand, optional badge |
 | `nav_*`, `foot_*`, `label_theme*`, `label_skip` | Header, footer and control labels (same on every page of a locale) |
-| `alt_locale_path`, `alt_lang`, `alt_lang_code`, `alt_lang_name` | The header's link to the other language |
+| `lang_code`, `lang_change`, `label_langs`, `en_current`, `fr_current` | The header's language selector (`_layouts/partials/lang-switch.html`, shared by every theme): the current code, its labels, and `' aria-current="true"'` on the page's own language |
 | `repo_url`, `releases_url`, `security_url`, `license_url` | Optional project links; unset links are left out |
 | `t_*` (home page) | Tool labels, section copy and FAQ |
 | `t_js_*` (home page) | Strings `main.js` writes: units, strength labels, announcements, decimal and grouping marks |
