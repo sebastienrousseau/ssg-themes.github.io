@@ -627,7 +627,6 @@
 
   .card p {
     color: var(--ink-muted);
-    font-size: var(--step--1);
   }
 
   .card-icon {

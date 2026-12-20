@@ -67,7 +67,7 @@ kin_support_named: "Named contact"
 label_langs: "Language"
 ---
 
-## How this page works
+## Pricing table: how it works
 
 The table above is an **island**: static HTML that a small module enhances
 once it scrolls into view. Without JavaScript you get the complete monthly
@@ -75,11 +75,11 @@ table, which is also what a crawler indexes and what prints. The module
 creates the billing-period control itself, so the page never shows a
 control that cannot work.
 
-The table sits in its own horizontal scroll container, focusable from the
-keyboard, so the columns stay reachable at 320px without the page itself
-scrolling sideways.
+The table scrolls sideways inside its own box, and you can reach that box
+with the keyboard. Every column stays in reach at 320px, while the page
+itself never scrolls sideways.
 
-## What the figures mean
+## Sample figures: replace them
 
 Nothing. They are placeholders sized to look plausible in a layout. Replace
 them with your own before deploying, along with the plan names.

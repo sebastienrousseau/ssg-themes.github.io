@@ -69,7 +69,7 @@ label_made_with: "Fait avec Static Site Generator"
 label_langs: "Langue"
 ---
 
-## Comment fonctionne cette page
+## Le tableau des tarifs : son fonctionnement
 
 Le tableau ci-dessus est un **îlot** : du HTML statique qu'un petit module
 enrichit lorsqu'il entre dans la fenêtre. Sans JavaScript, vous obtenez le
@@ -77,11 +77,11 @@ tableau mensuel complet, qui est aussi ce qu'indexent les robots et ce qui
 s'imprime. Le module crée lui-même la commande de période de facturation :
 la page n'affiche donc jamais une commande incapable de fonctionner.
 
-Le tableau occupe son propre conteneur à défilement horizontal, accessible
-au clavier : les colonnes restent atteignables à 320 px sans que la page
-elle-même défile de côté.
+Le tableau défile de côté dans son propre cadre, que vous atteignez aussi
+au clavier. Chaque colonne reste à portée à 320 px, et la page elle-même
+ne défile jamais de côté.
 
-## Ce que signifient les chiffres
+## Des chiffres d’exemple à remplacer
 
 Rien. Ce sont des valeurs de remplissage, dimensionnées pour paraître
 plausibles dans la mise en page. Remplacez-les par les vôtres avant la mise
