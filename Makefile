@@ -3,66 +3,46 @@
 # impossible to run locally while CI passed. Override with `make PYTHON=...`.
 PYTHON ?= python3
 
-.PHONY: help check-chrome check-aaa check-pa11y check-lighthouse check-audit check-responsive check-links check-schema check-cloudcdn check-wordlist build build-apex build-atlas build-kinetic build-lucid build-quill build-stablo build-voxt check check-contrast check-weight check-structure clean preview
+.PHONY: help check-chrome check-aaa check-pa11y check-lighthouse check-audit check-responsive check-links check-schema check-cloudcdn check-wordlist build build-atlas build-kinetic build-lucid build-stablo build-voxt check check-contrast check-weight check-structure clean preview
 
 help:
 	@echo "SSG theme showcase"
 	@echo ""
 	@echo "  make build            Build all themes into public/"
-	@echo "  make build-apex       Build the Apex theme"
 	@echo "  make build-atlas      Build the Atlas theme"
 	@echo "  make build-cadence    Build the Cadence theme"
-	@echo "  make build-cipher     Build the Cipher theme"
 	@echo "  make build-control-centre  Build the Control Centre theme"
 	@echo "  make build-covenant   Build the Covenant theme"
 	@echo "  make build-hearth     Build the Hearth theme"
-	@echo "  make build-intent     Build the Intent theme"
 	@echo "  make build-kairo      Build the Kairo theme"
-	@echo "  make build-kaishi     Build the Kaishi theme"
 	@echo "  make build-kinetic    Build the Kinetic theme"
 	@echo "  make build-lucid      Build the Lucid theme"
 	@echo "  make build-passphrase  Build the Passphrase theme"
-	@echo "  make build-noir       Build the Noir theme"
 	@echo "  make build-relay      Build the Relay theme"
 	@echo "  make build-prism      Build the Prism theme"
-	@echo "  make build-quill      Build the Quill theme"
-	@echo "  make build-curio      Build the Curio theme"
-	@echo "  make build-signal     Build the Signal theme"
 	@echo "  make build-stablo     Build the Stablo theme"
 	@echo "  make build-steward    Build the Steward theme"
 	@echo "  make   Build the Velocity theme"
-	@echo "  make build-visage     Build the Visage theme"
-	@echo "  make build-vista      Build the Vista theme"
 	@echo "  make build-profile    Build the Profile theme"
 	@echo "  make build-fleet      Build the Fleet theme"
 	@echo "  make build-keystone   Build the Keystone theme"
 	@echo "  make build-spectrum   Build the Spectrum theme"
 	@echo "  make build-enclave    Build the Enclave theme"
-	@echo "  make build-journal    Build the Journal theme"
 	@echo "  make build-entropy    Build the Entropy theme"
-	@echo "  make build-vault      Build the Vault theme"
 	@echo "  make build-remit      Build the Remit theme"
 	@echo "  make build-ride       Build the Ride theme"
 	@echo "  make build-statement  Build the Statement theme"
 	@echo "  make build-launch     Build the Launch theme"
-	@echo "  make build-digest     Build the Digest theme"
-	@echo "  make build-passkey    Build the Passkey theme"
-	@echo "  make build-toolkit    Build the Toolkit theme"
 	@echo "  make build-metadata   Build the Metadata theme"
 	@echo "  make build-orbit      Build the Orbit theme"
 	@echo "  make build-specimen   Build the Specimen theme"
 	@echo "  make build-studio     Build the Studio theme"
-	@echo "  make build-syntax     Build the Syntax theme"
-	@echo "  make build-pipeline   Build the Pipeline theme"
-	@echo "  make build-scaffold   Build the Scaffold theme"
 	@echo "  make build-almanac    Build the Almanac theme"
-	@echo "  make build-document   Build the Document theme"
 	@echo "  make build-keyless    Build the Keyless theme"
 	@echo "  make build-arena      Build the Arena theme"
 	@echo "  make build-avela  Build the Assistant theme"
 	@echo "  make build-workspace  Build the Workspace theme"
 	@echo "  make build-waveform   Build the Waveform theme"
-	@echo "  make build-handbook   Build the Handbook theme"
 	@echo "  make build-manual     Build the Manual theme"
 	@echo "  make build-counsel    Build the Counsel theme"
 	@echo "  make build-lapis      Build the Lapis theme"
@@ -76,27 +56,18 @@ help:
 build:
 	@bash scripts/build.sh all
 
-build-quill:
-	@bash scripts/build.sh quill
-
 build-stablo:
 	@bash scripts/build.sh stablo
-
-build-apex:
-	@bash scripts/build.sh apex
 
 build-atlas:
 	@bash scripts/build.sh atlas
 
-.PHONY: build-kaishi build-prism
+.PHONY: build-prism
 
-.PHONY: build-cadence build-cipher build-control-centre build-covenant build-hearth build-intent build-kairo build-noir build-curio build-relay build-passphrase build-signal build-steward build-visage
+.PHONY: build-cadence build-control-centre build-covenant build-hearth build-kairo build-relay build-passphrase build-steward
 
 build-cadence:
 	@bash scripts/build.sh cadence
-
-build-cipher:
-	@bash scripts/build.sh cipher
 
 build-control-centre:
 	@bash scripts/build.sh control-centre
@@ -107,14 +78,8 @@ build-covenant:
 build-hearth:
 	@bash scripts/build.sh hearth
 
-build-intent:
-	@bash scripts/build.sh intent
-
 build-kairo:
 	@bash scripts/build.sh kairo
-
-build-kaishi:
-	@bash scripts/build.sh kaishi
 
 build-kinetic:
 	@bash scripts/build.sh kinetic
@@ -122,31 +87,16 @@ build-kinetic:
 build-lucid:
 	@bash scripts/build.sh lucid
 
-build-noir:
-	@bash scripts/build.sh noir
-
 build-prism:
 	@bash scripts/build.sh prism
-
-build-curio:
-	@bash scripts/build.sh curio
-
-build-signal:
-	@bash scripts/build.sh signal
 
 build-steward:
 	@bash scripts/build.sh steward
 
-build-visage:
-	@bash scripts/build.sh visage
-
 build-voxt:
 	@bash scripts/build.sh voxt
 
-.PHONY: build-vista build-profile build-fleet build-keystone build-spectrum build-enclave build-journal build-entropy build-vault build-remit build-ride build-statement build-launch build-digest build-passkey build-toolkit build-metadata build-orbit build-specimen build-studio build-syntax build-pipeline build-scaffold build-almanac build-document build-keyless build-arena build-avela build-settlement build-workspace build-waveform build-handbook build-manual build-counsel build-lapis
-
-build-vista:
-	@bash scripts/build.sh vista
+.PHONY: build-profile build-fleet build-keystone build-spectrum build-enclave build-entropy build-remit build-ride build-statement build-launch build-metadata build-orbit build-specimen build-studio build-almanac build-keyless build-arena build-avela build-settlement build-workspace build-waveform build-manual build-counsel build-lapis
 
 build-profile:
 	@bash scripts/build.sh profile
@@ -163,14 +113,8 @@ build-spectrum:
 build-enclave:
 	@bash scripts/build.sh enclave
 
-build-journal:
-	@bash scripts/build.sh journal
-
 build-entropy:
 	@bash scripts/build.sh entropy
-
-build-vault:
-	@bash scripts/build.sh vault
 
 build-remit:
 	@bash scripts/build.sh remit
@@ -184,15 +128,6 @@ build-statement:
 build-launch:
 	@bash scripts/build.sh launch
 
-build-digest:
-	@bash scripts/build.sh digest
-
-build-passkey:
-	@bash scripts/build.sh passkey
-
-build-toolkit:
-	@bash scripts/build.sh toolkit
-
 build-metadata:
 	@bash scripts/build.sh metadata
 
@@ -205,20 +140,8 @@ build-specimen:
 build-studio:
 	@bash scripts/build.sh studio
 
-build-syntax:
-	@bash scripts/build.sh syntax
-
-build-pipeline:
-	@bash scripts/build.sh pipeline
-
-build-scaffold:
-	@bash scripts/build.sh scaffold
-
 build-almanac:
 	@bash scripts/build.sh almanac
-
-build-document:
-	@bash scripts/build.sh document
 
 build-keyless:
 	@bash scripts/build.sh keyless
@@ -234,9 +157,6 @@ build-workspace:
 
 build-waveform:
 	@bash scripts/build.sh waveform
-
-build-handbook:
-	@bash scripts/build.sh handbook
 
 build-manual:
 	@bash scripts/build.sh manual
@@ -288,7 +208,7 @@ check-schema:
 
 # Titles, descriptions, headings, canonical and hreflang, social tags,
 # sitemap coverage and duplicate text across the whole domain. Give
-# THEMES="apex atlas" to report only those themes' pages.
+# THEMES="atlas kinetic" to report only those themes' pages.
 .PHONY: check-seo
 check-seo:
 	@$(PYTHON) scripts/seo_audit.py public $(THEMES)

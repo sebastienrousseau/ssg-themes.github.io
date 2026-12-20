@@ -1,6 +1,6 @@
 # Lapis
 
-A documentation site for a library with a playground, in Luminous Blue. It keeps the Document theme's template contract (the same front matter keys, layouts and playground) and gives it a different face: a top bar with centred links and a call-to-action pill, a navy home banner with wave artwork beside the copy, code tabs drawn as a terminal window, feature cards and large facts, and a navy page band over every prose and documentation page. Light and dark tokens are gated at WCAG AAA.
+A documentation site for a library with a playground, in Luminous Blue. It keeps the template contract of the retired Document theme (the same front matter keys, layouts and playground) and gives it a different face: a top bar with centred links and a call-to-action pill, a navy home banner with wave artwork beside the copy, code tabs drawn as a terminal window, feature cards and large facts, and a navy page band over every prose and documentation page. Light and dark tokens are gated at WCAG AAA.
 
 The palette starts from Luminous Blue, the WGSN x Coloro Colour of the Year 2027 (Coloro 125-28-38). WGSN publishes the Coloro code, not an sRGB value; read as CIE LCh (lightness 28, chroma 38, hue 125 x 2.25 = 281.25 degrees) it is `#13427c`, the light-scheme accent. The dark scheme lifts the same hue to `#93b6ff` so links clear 7:1 on the navy ground.
 

@@ -136,19 +136,12 @@ PAIRS = [
 ]
 
 THEMES = (
-    "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
-    "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
-    "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
-    "visage", "vista", "fleet", "keystone",
-    "spectrum", "enclave", "journal", "entropy", "vault",
-    "remit", "ride", "statement", "launch", "digest",
-    "passkey", "toolkit",
-    "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "avela",
-    "settlement", "workspace", "waveform", "handbook",
-    "manual",
-    "counsel",
-    "lapis",
+    "atlas", "cadence", "control-centre", "covenant", "hearth", "kairo",
+    "kinetic", "lucid", "prism", "relay", "passphrase", "stablo", "steward",
+    "fleet", "keystone", "spectrum", "enclave", "entropy", "remit", "ride",
+    "statement", "launch", "metadata", "orbit", "specimen", "studio",
+    "almanac", "keyless", "arena", "avela", "settlement", "workspace",
+    "waveform", "manual", "counsel", "lapis",
 )
 
 # Sebastienrousseau is a site theme (theme.toml `tier = "site"`) with the
@@ -251,12 +244,9 @@ EXTRA_PAIRS = {
         ("--ink-soft", "--surface-soft", AAA_TEXT, "secondary text on soft surface"),
         ("--line", "--surface-soft", UI_NONTEXT, "control border against soft surface"),
     ],
-    # passphrase's and cipher's badges and segment readout put accent text
-    # on the accent tint, not the --on-accent-soft ink.
+    # passphrase's badges and segment readout put accent text on the
+    # accent tint, not the --on-accent-soft ink.
     "passphrase": [
-        ("--accent", "--accent-soft", AAA_TEXT, "accent text on accent tint"),
-    ],
-    "cipher": [
         ("--accent", "--accent-soft", AAA_TEXT, "accent text on accent tint"),
     ],
     # Studio's hero band is deep navy in both schemes and carries its own
@@ -366,7 +356,7 @@ EXTRA_PAIRS = {
     ],
 }
 
-STRICT_NONTEXT = frozenset({"lucid", "quill", "stablo"})
+STRICT_NONTEXT = frozenset({"lucid", "stablo"})
 STRICT_NONTEXT_RATIO = 4.5
 MODES = (("light", ":root,"), ("dark", ':root[data-theme="dark"]'))
 

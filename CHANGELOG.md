@@ -61,6 +61,14 @@ step by 0.0.1 per release. The full notes for each release live in
   them keeps the previous plain links. The keys are listed in
   `themes/enclave/README.md`.
 
+### Removed
+
+- Retire 20 themes from the gallery: Apex, Cipher, Curio, Digest,
+  Document, Handbook, Intent, Journal, Kaishi, Noir, Passkey, Pipeline,
+  Quill, Scaffold, Signal, Syntax, Toolkit, Vault, Visage and Vista.
+  Each old path, and its French root, redirects to the closest kept
+  theme; their download archives are no longer published.
+
 ### Fixed
 
 - Enclave: the menu collapses into the drawer below 75rem instead of

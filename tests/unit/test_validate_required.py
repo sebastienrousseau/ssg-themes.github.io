@@ -33,7 +33,7 @@ def missing_skeletonic_errors(theme: str) -> list[str]:
 class RequiredFiles(unittest.TestCase):
     def test_archetype_without_core_fails(self) -> None:
         self.assertEqual(
-            missing_skeletonic_errors("apex"), [f"apex: missing {SKELETONIC}"]
+            missing_skeletonic_errors("atlas"), [f"atlas: missing {SKELETONIC}"]
         )
 
     def test_site_theme_without_core_fails(self) -> None:

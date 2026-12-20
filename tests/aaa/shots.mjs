@@ -7,7 +7,7 @@ import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8733';
-const THEMES = (process.env.SHOT_THEMES || 'stablo,quill').split(',');
+const THEMES = (process.env.SHOT_THEMES || 'stablo,lucid').split(',');
 const SIZES = [
   { file: 'screenshot.png', width: 1500, height: 1000 },
   { file: 'tn.png', width: 900, height: 600 },
