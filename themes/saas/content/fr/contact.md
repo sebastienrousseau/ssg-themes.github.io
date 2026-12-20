@@ -56,6 +56,8 @@ ui_form_email: "E-mail professionnel"
 ui_form_email_hint: "Utilisé uniquement pour vous répondre au sujet de votre espace."
 ui_form_message: "Comment votre équipe travaille aujourd'hui"
 ui_form_submit: "Envoyer à l'équipe Joinery"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Trois informations utiles

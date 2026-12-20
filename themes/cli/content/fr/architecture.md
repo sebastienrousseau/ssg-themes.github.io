@@ -136,6 +136,8 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 1. **Lister.** Demander à l'API de chaque hébergeur les dépôts du compte.
 2. **Planifier.** Comparer chacun au clone local et à son dernier push

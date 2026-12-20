@@ -93,5 +93,7 @@ form_linkedin: "Profil professionnel"
 form_fallback: "Vous préférez l'e-mail ?"
 form_reveal: "Afficher l'e-mail"
 form_reveal_aria: "Afficher l'adresse e-mail"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 

@@ -50,6 +50,8 @@ reviewed_on: "2026-12-08"
 reviewed_on_label: "8 décembre 2026"
 schema: "page"
 changefreq: "monthly"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <div class="page-header">

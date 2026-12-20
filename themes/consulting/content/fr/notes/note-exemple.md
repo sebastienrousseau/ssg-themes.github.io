@@ -64,6 +64,8 @@ pdf_stem: "sample-note"
 eyebrow: "Note de recherche"
 headline: "Contrôles prudentiels des flux financiers multi-agents"
 lead: "Pourquoi les limites déterministes, la télémétrie indépendante et la responsabilité nominative priment sur les garde-fous déclaratifs."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <section class="essay-chapter" id="mandat">

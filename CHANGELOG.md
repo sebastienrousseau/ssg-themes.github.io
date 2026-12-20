@@ -63,11 +63,13 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Removed
 
-- Retire 20 themes from the gallery: Apex, Cipher, Curio, Digest,
+- Retire 21 themes from the gallery: Apex, Cipher, Curio, Digest,
   Document, Handbook, Intent, Journal, Kaishi, Noir, Passkey, Pipeline,
-  Quill, Scaffold, Signal, Syntax, Toolkit, Vault, Visage and Vista.
-  Each old path, and its French root, redirects to the closest kept
-  theme; their download archives are no longer published.
+  Quill, Scaffold, Signal, Syntax, Toolkit, Vault, Visage, Vista and
+  Waveform. Each old path, and its French root, redirects to the closest
+  kept theme; their download archives are no longer published. Waveform's
+  demos now live in Audio, and its examples, getting started and API
+  pages redirect to Audio's matching pages.
 
 ### Fixed
 

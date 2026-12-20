@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "license": "MIT",
   "category": "Developer Tools",
-  "description": "Site theme for an open-source password generator: a live console with password, Diceware, long-key and honeyword modes, an entropy readout, a terminal demo and an FAQ.",
+  "description": "Theme for a single-purpose online generator tool: a working passphrase and password generator above the fold, strength in bits, a dice method, privacy notes, preset uses and an FAQ.",
   "author": "SSG Theme Suite",
   "origin": "https://example.com",
   "min_ssg_version": "0.0.56",
@@ -12,15 +12,15 @@
   "demosite": "https://themes.static-site-generator.com/generator/",
   "screenshot": "images/screenshot.png",
   "features": [
+    "working-tool-hero",
+    "no-js-fallback",
     "dark-mode",
     "wcag-aaa-tokens",
     "structured-data",
     "agent-discovery",
-    "science-calculator",
-    "interactive-generator",
     "print-stylesheet"
   ],
   "title": "Generator",
-  "use_case": "Passphrase utility product site",
-  "catalogue_description": "Theme for an open-source password generator: a live console with Diceware and honeyword modes, an entropy readout, a terminal demo and an FAQ."
+  "use_case": "Single-purpose online generator tool",
+  "catalogue_description": "Theme for a single-purpose generator tool: the working passphrase and password generator is the hero, followed by the method, privacy notes, preset uses and an FAQ."
 }

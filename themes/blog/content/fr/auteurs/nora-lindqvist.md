@@ -8,7 +8,6 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
@@ -75,6 +74,8 @@ parent_label: "Auteurs"
 person_name: "Nora Lindqvist"
 person_role: "Autrice, édition et photographie"
 person_initials: "NL"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Nora suit deux sujets : l’argent et la logistique d’un numéro imprimé, et les photos qu’il contient. Ses articles sont des listes de contrôle pratiques, tirées des habitudes de la petite édition plutôt que de l’actualité.

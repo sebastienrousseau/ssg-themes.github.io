@@ -4,7 +4,7 @@ Scope: the theme manifests under `themes/`. This is a review queue, not a claim 
 
 The version field in each theme manifest is `0.0.1`; this does not create or change release tags.
 
-Twenty themes were retired from the gallery on 2026-12-20. Their rows stay
+Twenty-one themes were retired from the gallery on 2026-12-20. Their rows stay
 below for the record; each old path redirects to the closest kept theme.
 
 | Theme | Review status |
@@ -66,4 +66,4 @@ below for the record; each old path redirects to the closest kept theme.
 | vault | Retired on 2026-12-20; /vault/ redirects to cryptography |
 | visage | Retired on 2026-12-20; /visage/ redirects to agency |
 | vista | Retired on 2026-12-20; /vista/ redirects to saas |
-| waveform | Pending |
+| waveform | Retired on 2026-12-20; /waveform/ redirects to audio |

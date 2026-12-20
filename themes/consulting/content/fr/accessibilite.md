@@ -59,6 +59,8 @@ news_publication_date: "2026-11-24"
 eyebrow: "Accessibilité"
 headline: "Conçu selon la norme WCAG 2.2 AAA."
 lead: "Chaque page garantit un contraste minimal de 7:1 en mode clair et sombre, des cibles de 44x44 pixels CSS et une navigation complète au clavier."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <h2>Niveau de conformité</h2>

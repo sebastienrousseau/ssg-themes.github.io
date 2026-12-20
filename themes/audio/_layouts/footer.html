@@ -38,7 +38,7 @@
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}accessibility/">{{#if label_accessibility}}{{label_accessibility}}{{else}}Accessibility{{/if}}</a></li>
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}privacy/">{{#if label_privacy}}{{label_privacy}}{{else}}Privacy{{/if}}</a></li>
           <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}terms/">{{#if label_terms}}{{label_terms}}{{else}}Terms{{/if}}</a></li>
-          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}made-with-ssg/">{{#if label_colophon}}{{label_colophon}}{{else}}Colophon{{/if}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_colophon}}{{label_colophon}}{{else}}Colophon{{/if}}</a></li>
           <li><a href="{{site_path}}rss.xml">RSS</a></li>
           <li><a href="{{site_path}}sitemap.xml">{{#if label_sitemap}}{{label_sitemap}}{{else}}Sitemap{{/if}}</a></li>
         </ul>
@@ -52,7 +52,7 @@
         {{licence_note}}
       </p>
       {{/if}}
-      <p class="footer-credit">{{footer_tagline}} {{#if label_built_with}}{{label_built_with}}{{else}}Built with{{/if}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> {{#if label_and}}{{label_and}}{{else}}and{{/if}} <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+      <p class="footer-credit">{{footer_tagline}} <a class="made-with-ssg" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
     </div>
   </div>
 </footer>

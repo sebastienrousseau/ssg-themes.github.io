@@ -35,7 +35,7 @@ supply the actual date of each page’s significant changes.
 | File | Role |
 | --- | --- |
 | `_layouts/base.html` | The shell: head, CSP (one image host from front matter), Open Graph, icons, JSON-LD (`WebSite`, `WebPage`), `{{> header}}`, main region, `{{> footer}}` |
-| `_layouts/header.html`, `footer.html` | Top bar with the brand, up to three links, the search slot and the mode control; footer with the copyright line, up to three links and the SSG credit |
+| `_layouts/header.html`, `footer.html` | Top bar with the brand, up to three links, the search slot and the mode control; footer with the copyright line, up to three links and the "Made with Static Site Generator" link |
 | `_layouts/partials/csp.html`, `partials/backdrop.html` | The Content-Security-Policy, and the one rule that sets a page's photograph |
 | `_layouts/index.html`, `quote.html` | Today's entry and a dated or canonical entry page, with a separate photograph and reading column |
 | `_layouts/page.html`, `404.html` | Prose page (the archive and about pages) and the not-found page |
@@ -76,6 +76,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `collection_label`, `collection_title`, `collection_description`, `collection_1_title` ... `collection_3_url` | Optional homepage collection cards | no |
 | `nav_1_label` ... `nav_3_label`, `nav_N_url` | Top bar links | no |
 | `foot_1_label` ... `foot_3_label`, `foot_N_url` | Footer links | no |
+| `slug_made_with`, `label_made_with` | Path and text of the footer credit link; default `made-with-static-site-generator/` and "Made with Static Site Generator" | no |
 
 ## Colour modes
 

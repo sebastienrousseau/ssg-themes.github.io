@@ -61,7 +61,7 @@
             <a href="/accessibility/index.html">Accessibility</a> ·
             <a href="/privacy/index.html">Privacy</a> ·
             <a href="/terms/index.html">Terms</a> ·
-            <a class="made-with-ssg" href="/made-with-static-site-generator/index.html">Made with Static Site Generator</a> ·
+            <a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a> ·
             <a href="https://www.thegreenwebfoundation.org/green-web-check/?url={{brand_domain}}" target="_blank" rel="noopener noreferrer" title="Hosted on 100% renewable energy (Cloudflare), estimated with the Sustainable Web Design v4 model">Carbon: ~0.04 g/visit · green-hosted</a> ·
             <a href="{{signatures_url}}" target="_blank" rel="noopener noreferrer" title="Every dated article is signed with Sigstore. Verify the bytes match what was published">Verify signatures</a>
           </p>

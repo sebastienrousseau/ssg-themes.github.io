@@ -60,6 +60,8 @@ nav_projects: "true"
 eyebrow: "Travaux choisis"
 headline: "Des programmes conçus pour l'auditabilité."
 lead: "Architectures de référence et cadres de gouvernance pour les institutions financières réglementées."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <section class="project-detail" aria-labelledby="proj-1-fr">

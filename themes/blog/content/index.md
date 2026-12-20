@@ -10,7 +10,7 @@ lang_change: "Change language"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Made with SSG"
+label_made_with: "Made with Static Site Generator"
 locale_path: "/blog/"
 base_path: "/blog/"
 en_current: ' aria-current="true"'

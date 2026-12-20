@@ -90,6 +90,8 @@ next_label: "Configuration"
 layout: "doc"
 crumb: "Installation"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/fr/installation.md"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Prérequis

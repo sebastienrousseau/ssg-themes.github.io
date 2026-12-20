@@ -12,7 +12,7 @@ A site-tier theme for a payments and finance product, built on the Fintech theme
 | File | Role |
 | --- | --- |
 | `_layouts/base.html` | The shell: head, CSP, JSON-LD, `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Top bar with the Developers and For banks panels; footer with the language menu and the mode control |
+| `_layouts/header.html`, `footer.html` | Top bar with the Developers and For banks panels; footer with the "Made with Static Site Generator" link, the language menu and the mode control |
 | `_layouts/index.html`, `page.html`, `404.html` | The home page, the content page and the not-found page |
 | `_layouts/try.html` | The browser demo: guidance rail, file input, findings table and XML output |
 | `_layouts/comparison.html` | A comparison hero with a summary card; the comparison sections are the page body |
@@ -42,6 +42,7 @@ Every page:
 | `mcp_name`, `mcp_url`, `lsp_name`, `lsp_url`, `mt101_url`, `xlsx_url` | Product names and links in the Developers panel and the footer |
 | `repo_url`, `repo_label` | Optional source-code link in the footer |
 | `footer_note` (HTML), `footer_independence`, `footer_origin` | Optional footer lines |
+| `slug_made_with`, `label_made_with` | Path (after the site root) and text of the footer credit link; they default to `made-with-static-site-generator/` and "Made with Static Site Generator" |
 
 Home page (`layout: index`): `ribbon_html`, `ribbon_expires`, `hero_picture`, `tile_picture_1` to `tile_picture_3`, `feature_picture`, `briefing_picture` (each a whole `<picture>` element), `install_command`, `cli_name`, `package_name`, `module_name`, `mt101_package`, `xlsx_package`, `specimen_bic`, `proof_strip`, `proof_grid`, `sdk_tile`, `spec_strip` (HTML).
 

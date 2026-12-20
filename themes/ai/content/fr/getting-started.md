@@ -91,6 +91,8 @@ t_copied: "Copié"
 t_copied_status: "Code copié dans le presse-papiers"
 t_install: "Installer l’application de documentation"
 t_built_with: "Construit avec"
+slug_made_with: "fr/fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 # End of theme chrome.
 ---
 

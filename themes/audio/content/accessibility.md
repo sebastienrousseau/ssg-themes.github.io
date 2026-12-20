@@ -1,9 +1,9 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Accessibility statement for the audio site | Spectrum"
-description: "How the Spectrum site meets WCAG AAA contrast in light and dark, needs no sound to use, and how to report a barrier on a page or in the form."
-keywords: "spectrum accessibility, wcag aaa, accessible contact form"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Accessibility statement for the audio site | Ondalo"
+description: "How the Ondalo site meets WCAG AAA contrast in light and dark, needs no sound to use, and how to report a barrier on a page or in the form."
+keywords: "ondalo accessibility, wcag aaa, accessible contact form"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Spectrum accessibility statement"
+headline: "Ondalo accessibility statement"
 lead: "How this audio tool's site works for people who browse by keyboard, screen reader or zoom."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
 repo_label: "Source code"
 nav_feature_1_title: "Capture"
@@ -71,12 +71,18 @@ footer_feature_4_label: "Reports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Dashboard"
 footer_doc_1_label: "Reference"
-footer_doc_2_label: "Providers"
+footer_doc_2_label: "Signal views"
 footer_tagline: "Sample content for the Audio theme."
+cta_label: "Install"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Sample content under the MIT licence."
 ---
 ## Contrast
 
-Every text and control colour on the Spectrum site passes WCAG 2.2 level
+Every text and control colour on the Ondalo site passes WCAG 2.2 level
 AAA contrast, in the light scheme and in the dark one. The theme's checks
 measure the painted colours in a browser, so a change that drops a ratio
 fails the build.
@@ -86,6 +92,12 @@ fails the build.
 No page plays audio or video. Commands, settings and engine choices are
 text and tables that a screen reader reads in order, and every page
 reflows to one column on a narrow screen or at high zoom.
+
+The moving waves and spectrum are decoration with a caption: nothing on
+them is needed to use the site. Each has a Pause button, stays still
+when your system asks for reduced motion until you press Play, and stops
+drawing when scrolled out of sight. Without JavaScript a still picture
+takes its place.
 
 ## The contact form
 
