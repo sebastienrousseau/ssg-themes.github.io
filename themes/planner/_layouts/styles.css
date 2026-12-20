@@ -840,9 +840,13 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   width: 100%;
   padding: clamp(1rem, 3.2vw, 3.5rem) clamp(1rem, 3.2vw, 3.5rem) clamp(4rem, 8vw, 7rem);
 }
+/* The photograph is held to about a third of the viewport's height, at its own
+   golden ratio and never cropped further: on a 1440x900 laptop the full
+   width made it 640px tall and pushed the h1 below the fold. Narrow
+   screens are limited by their width first, so they do not change. */
 .article-media {
   width: 100%;
-  max-width: calc(40rem * var(--planner-phi));
+  max-width: min(calc(40rem * var(--planner-phi)), calc(32svh * var(--planner-phi)));
   aspect-ratio: 1.618 / 1;
   margin-inline: auto;
   border-radius: clamp(1.25rem, 2.5vw, 2rem);
@@ -855,6 +859,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-width: 48rem;
   margin: 0 auto;
   padding: clamp(3rem, 6vw, 6rem) clamp(.25rem, 2vw, 1.5rem);
+  padding-block-start: clamp(2rem, 3vw, 2.618rem);
   border-radius: 0;
   background: var(--bg);
 }
