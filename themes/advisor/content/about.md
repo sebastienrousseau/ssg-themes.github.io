@@ -21,7 +21,7 @@ footer_note: "Independent stewardship for capital intended to last beyond a mark
 cta_primary: "Book a conversation"
 eyebrow: "About Advisor"
 headline: "Clarity is a form of stewardship."
-lead: "This theme turns dense institutional material into a calm, navigable and accountable digital experience."
+lead: "Advisor is a theme for financial advice firms. It turns dense material into calm, clear pages that a client can follow and check."
 ui_who_we_help: "Who we help"
 ui_services: "Services"
 ui_approach: "Approach"
@@ -49,21 +49,21 @@ slug_about: "about"
 label_langs: "Language"
 ---
 
-## Designed for consequential information
+## Design for serious decisions
 
-The Advisor theme is built for organisations that need to communicate expertise without
-turning trust into theatre. Its hierarchy pairs large, tightly tracked display type in the
-system face with compact operational labels, deliberate whitespace and a strict grid.
+Advisor is for firms that must show their expertise without putting on a
+show. Large, tight headlines in the system font sit beside small, practical
+labels. Generous white space and a strict grid keep each page calm.
 
-## Accessibility is structural
+## Accessibility built into the layout
 
-Every interactive target is at least 44 pixels in both dimensions. Content
-reflows without horizontal scrolling at 320 pixels wide. Light and dark
-schemes, reduced motion, print and reading without JavaScript are treated as
-presentations in their own right.
+Every button and link you can tap is at least 44 pixels each way. Pages fit
+a screen 320 pixels wide without sideways scrolling. Light and dark modes,
+reduced motion, print and reading without JavaScript each get their own
+careful design.
 
-## Make the claims your own
+## Your own facts and figures
 
-The names, figures and testimonials in the demonstration are fictional.
-Replace them with evidence your organisation can publish, and keep each
-qualification next to the figure it explains.
+The names, figures and quotes in this sample are fictional. Replace them
+with facts your firm can publish, and keep each caveat next to the figure it
+explains.

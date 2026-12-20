@@ -21,7 +21,7 @@ footer_note: "Independent stewardship for capital intended to last beyond a mark
 cta_primary: "Book a conversation"
 eyebrow: "Colophon"
 headline: "Plain pages, carefully composed."
-lead: "How this sample advisory site is built, and which open tools it relies on."
+lead: "How this sample advisory site comes together, and the open tools it uses."
 ui_who_we_help: "Who we help"
 ui_services: "Services"
 ui_approach: "Approach"
@@ -51,11 +51,11 @@ label_langs: "Language"
 
 ## Prepared in advance
 
-An advisory firm is judged on preparation, and so is this site. [Static Site Generator](https://static-site-generator.com/) assembles the Advisor pages from Markdown and the Advisor theme's templates before publication, in English and in French. Visitors receive finished HTML; nothing is generated on request.
+Clients judge an advisory firm on its preparation, and this site works the same way. [Static Site Generator](https://static-site-generator.com/) builds the Advisor pages from Markdown files and the Advisor theme's templates before they go online, in English and French. Visitors receive finished HTML, so the server builds nothing on request.
 
-## The underlying stylesheet
+## The base stylesheet
 
-The tightly tracked display type, compact labels and strict grid belong to the Advisor theme. They are built on [Skeletonic](https://skeletonic.com/), which provides the base CSS.
+The tight headlines, compact labels and strict grid belong to the Advisor theme. [Skeletonic](https://skeletonic.com/) provides the base CSS underneath them.
 
 ## Further reading
 

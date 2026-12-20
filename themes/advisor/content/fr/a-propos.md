@@ -20,7 +20,7 @@ footer_note: "Une gestion indépendante, pour des capitaux destinés à durer au
 cta_primary: "Prendre rendez-vous"
 eyebrow: "À propos d’Advisor"
 headline: "Expliquer avant de recommander."
-lead: "Advisor donne à chaque recommandation son raisonnement, et rend le risque visible avant l'engagement."
+lead: "Advisor est un thème pour les cabinets de conseil financier. Il transforme une matière dense en pages calmes et claires, qu'un client peut suivre et vérifier."
 ui_who_we_help: "Qui nous accompagnons"
 ui_services: "Services"
 ui_approach: "Approche"
@@ -135,22 +135,22 @@ label_made_with: "Fait avec Static Site Generator"
 label_langs: "Langue"
 ---
 
-## Pensé pour une information qui engage
+## Une mise en page pour les décisions sérieuses
 
-Le thème Advisor s'adresse aux organisations qui doivent faire valoir leur expertise
-sans transformer la confiance en mise en scène. Sa hiérarchie associe des
-grands titres serrés dans la police système, des libellés opérationnels compacts, des
-blancs assumés et une grille stricte.
+Advisor s'adresse aux cabinets qui doivent montrer leur expertise sans en
+faire un spectacle. De grands titres serrés, dans la police du système,
+côtoient de petits libellés pratiques. Des blancs généreux et une grille
+stricte gardent chaque page calme.
 
-## L'accessibilité fait partie de la structure
+## L'accessibilité intégrée à la mise en page
 
-Chaque cible interactive mesure au moins 44 pixels dans les deux dimensions.
-Le contenu se réorganise sans défilement horizontal dès 320 pixels de large.
-Les modes clair et sombre, le mouvement réduit, l'impression et la lecture sans
-JavaScript sont traités comme des présentations à part entière.
+Chaque bouton et chaque lien mesure au moins 44 pixels de côté. Les pages
+tiennent sur un écran de 320 pixels de large sans défilement horizontal. Les
+modes clair et sombre, le mouvement réduit, l'impression et la lecture sans
+JavaScript ont chacun leur propre présentation soignée.
 
-## Des affirmations à vous approprier
+## Vos propres faits et chiffres
 
-Les noms, les chiffres et les témoignages de la démonstration sont fictifs.
-Remplacez-les par des éléments que votre organisation peut publier, et placez
-chaque réserve au plus près du chiffre qu'elle nuance.
+Les noms, les chiffres et les témoignages de cet exemple sont fictifs.
+Remplacez-les par des faits que votre cabinet peut publier, et gardez chaque
+réserve près du chiffre qu'elle nuance.
