@@ -18,7 +18,7 @@ A documentation theme for a utility library: one base layout with a sticky top b
 | `_layouts/styles.css`, `skeletonic.min.css` | Tokens and components (Passkey's, with rust-orange accent tokens); Skeletonic CSS |
 | `_layouts/main.js`, `theme-init.js` | Menu, language menu and mode control; the pre-paint theme script |
 
-`content/` holds a sample library ("Your Library"): home, functions, QR codes and about in English, German (`de/`), Spanish (`es/`) and French (`fr/`), and the 404 page. `assets/_root/` holds a sample `.well-known/security.txt` and a `service-worker.js` that retires a worker an earlier build of a site may have registered.
+`content/` holds a sample library ("Toolkit", with placeholder package names such as `your-library`): home, functions, QR codes and about in English, German (`de/`), Spanish (`es/`) and French (`fr/`), and the 404 page. `assets/_root/` holds a sample `.well-known/security.txt` and a `service-worker.js` that retires a worker an earlier build of a site may have registered.
 
 ## Branding a site with front matter
 

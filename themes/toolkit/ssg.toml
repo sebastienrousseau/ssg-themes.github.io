@@ -1,8 +1,8 @@
 # Sample configuration of the Toolkit theme. base_url is overridden by
 # scripts/build.sh for the gallery.
-site_name = "Your Library"
-site_title = "Your Library: small utility functions"
-site_description = "Your Library is a utility library of small, well-tested functions for dates, hashing, logging, QR codes and random numbers."
+site_name = "Toolkit"
+site_title = "Toolkit: small utility functions"
+site_description = "Toolkit is a utility library of small, well-tested functions for dates, hashing, logging, QR codes and random numbers."
 base_url = "https://example.com"
 language = "en-GB"
 
