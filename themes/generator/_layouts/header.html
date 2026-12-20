@@ -1,35 +1,31 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="{{locale_path}}">
-      <svg class="brand-logo" viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" focusable="false"><path fill="currentColor" d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1zm2 0h6V7a3 3 0 0 0-6 0zm3 4a1.5 1.5 0 0 0-.75 2.8V19h1.5v-2.2A1.5 1.5 0 0 0 12 14z"/></svg>
+      <svg class="brand-logo" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="2.5" y="2.5" width="19" height="19" rx="5" fill="currentColor"/><g class="brand-pips"><circle cx="8" cy="8" r="1.7"/><circle cx="16" cy="8" r="1.7"/><circle cx="12" cy="12" r="1.7"/><circle cx="8" cy="16" r="1.7"/><circle cx="16" cy="16" r="1.7"/></g></svg>
       <span class="brand-name">{{brand_name}}</span>
       {{#if brand_badge}}<span class="brand-badge">{{brand_badge}}</span>{{/if}}
     </a>
-    
+
     <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
-      <span>{{pp_nav_menu}}</span>
+      <span>{{nav_menu}}</span>
       <svg viewBox="0 0 24 24" aria-hidden="true" width="20" height="20"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
     </button>
-    
-    <nav class="site-nav" id="navMenu" aria-label="{{pp_nav_main_navigation}}">
-      <a href="{{locale_path}}#generator">{{pp_nav_console}}</a>
-      <a href="{{locale_path}}#manifesto">{{pp_nav_why_bits}}</a>
-      <a href="{{locale_path}}#architecture">{{pp_nav_modes}}</a>
-      <a href="{{locale_path}}#cli">{{pp_nav_terminal}}</a>
-      <a href="{{locale_path}}#faq">{{pp_nav_faq}}</a>
+
+    <nav class="site-nav" id="navMenu" aria-label="{{nav_label}}">
+      <a href="{{locale_path}}#generator">{{nav_generator}}</a>
+      <a href="{{locale_path}}#method">{{nav_method}}</a>
+      <a href="{{locale_path}}#privacy">{{nav_privacy}}</a>
+      <a href="{{locale_path}}#uses">{{nav_uses}}</a>
+      <a href="{{locale_path}}#faq">{{nav_faq}}</a>
     </nav>
-    
+
     <div class="header-actions">
       <span data-ssg-search></span>
-      {{#if repo_url}}
-      <a href="{{repo_url}}" class="btn-header-cli" target="_blank" rel="noopener noreferrer">
-        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
-        <span>{{repo_label}}</span>
-      </a>
-      {{/if}}
+      <a class="lang-link" href="{{alt_locale_path}}" hreflang="{{alt_lang}}" lang="{{alt_lang}}"><span aria-hidden="true">{{alt_lang_code}}</span><span class="visually-hidden">{{alt_lang_name}}</span></a>
+      <a class="nav-cta" href="{{locale_path}}#generator">{{nav_cta}}</a>
       <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
-        <span class="visually-hidden">{{pp_nav_change_colour_theme}}</span>
-        <span class="visually-hidden" id="mode-state" data-label-system="{{pp_nav_system}}">{{pp_nav_system}}</span>
+        <span class="visually-hidden">{{label_theme}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
         <span class="theme-icon" aria-hidden="true"></span>
       </button>
     </div>
