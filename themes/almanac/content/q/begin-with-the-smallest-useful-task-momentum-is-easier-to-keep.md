@@ -34,7 +34,7 @@ social_image: "https://cloudcdn.pro/stocks/images/benjamin-davies-mqN-EV9rNlY-12
 banner: "https://cloudcdn.pro/stocks/images/benjamin-davies-mqN-EV9rNlY-1200.webp"
 ---
 
-> # Begin with the smallest useful task. Momentum is easier to keep than to find.
+> # Begin with one small task. Momentum is easier to keep than to find.
 >
 > Almanac
 
