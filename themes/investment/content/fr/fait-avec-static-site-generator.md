@@ -57,34 +57,32 @@ slug_legal: "mentions-legales"
 slug_made_with: "fait-avec-static-site-generator"
 foot_made_with: "Fait avec Static Site Generator"
 ---
+
 ## Construit avec Static Site Generator
 
 [Static Site Generator](https://static-site-generator.com/) transforme les
 pages Markdown et les métadonnées de ce thème en HTML statique. Chaque page
-de la démonstration Investment, de la fiche de critères aux mentions
-légales, est un fichier que le serveur transmet tel quel : aucune base de
-données ni aucun code applicatif ne s'exécute quand un fondateur ou un
+de la démonstration est un fichier que le serveur transmet tel quel. Aucune
+base de données ni aucun code applicatif ne tourne quand un fondateur ou un
 investisseur l'ouvre. Le projet est libre et publié sur
 [GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 Le générateur produit aussi ce dont un site de fonds a besoin autour de ses
-pages : les versions anglaise et française reliées entre elles, les plans du
-site, les flux, un index de recherche et le fichier `llms.txt` qui indique
-aux assistants d'IA ce que contient le site.
+pages. Il relie les versions anglaise et française et crée les plans du
+site, les flux et un index de recherche. Il écrit enfin le fichier
+`llms.txt`, qui indique aux assistants d'IA ce que contient le site.
 
 ## Mis en forme avec Skeletonic
 
 [Skeletonic](https://skeletonic.com/) fournit la feuille de style de base.
-Elle se charge en premier, puis les styles propres au thème posent la palette
-ivoire, bleu marine et laiton, les titres et la mise en page de
-chaque section.
+Elle se charge en premier. Les styles du thème posent ensuite la palette
+ivoire, bleu marine et laiton, les titres et la mise en page de chaque
+section.
 
 ## Vérifié à chaque construction
 
-Chaque page charge ses scripts et ses styles depuis sa propre origine, sans
-aucune requête vers un tiers, et les contrôles de la galerie mesurent le
-contraste de texte AAA, les cibles de 44 pixels et la recomposition en modes
-clair et sombre avant de valider une construction.
+Chaque page charge ses scripts et ses styles depuis son propre site, sans
+aucune requête vers un tiers. Avant de valider une construction, les contrôles de la galerie mesurent le contraste AAA du texte et les cibles de 44 pixels. Ils testent aussi la recomposition en modes clair et sombre.
 
 ## D'autres thèmes
 

@@ -63,21 +63,23 @@ slug_legal: "mentions-legales"
 slug_made_with: "fait-avec-static-site-generator"
 foot_made_with: "Fait avec Static Site Generator"
 ---
+
 ## Fondateurs et équipes dirigeantes
 
-Envoyez une présentation de deux pages : l'activité, l'équipe dirigeante, le
-chiffre d'affaires et le résultat des trois dernières années, et ce que vous
-feriez avec un nouvel actionnaire. Un associé lit chaque présentation et
-répond sous dix jours ouvrés.
+Envoyez une présentation de deux pages. Décrivez l'activité et l'équipe
+dirigeante. Donnez le chiffre d'affaires et le résultat des trois dernières
+années, et ce que vous feriez avec un nouvel actionnaire. Un associé lit
+chaque présentation et répond sous dix jours ouvrés.
 
 ## Investisseurs et consultants
 
-Les informations sur les fonds sont réservées aux investisseurs
-professionnels. Écrivez à [hello@example.com](mailto:hello@example.com) en
-précisant votre organisation, votre mandat et la période concernée.
+Seuls les investisseurs professionnels ont accès aux informations sur les
+fonds. Écrivez à [hello@example.com](mailto:hello@example.com) en indiquant
+votre organisation, votre mandat (le cadre dans lequel vous investissez) et
+la période concernée.
 
 ## Pour les propriétaires du site
 
-Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de
-cette page. Remplacez-la par votre propre point de réception, et indiquez son
-origine dans `form_origin`, avant de publier.
+Le formulaire envoie ses données à l'adresse `form_action` indiquée dans
+l'en-tête de cette page. Avant de publier, remplacez-la par votre propre
+point de réception et indiquez son origine dans `form_origin`.

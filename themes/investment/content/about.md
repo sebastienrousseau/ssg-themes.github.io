@@ -57,59 +57,62 @@ slug_legal: "important-information"
 slug_made_with: "made-with-static-site-generator"
 foot_made_with: "Made with Static Site Generator"
 ---
+
 ## What the theme is for
 
 Investment is a website theme for private equity, growth and other private
-capital firms. Its home page follows the order a founder or an investor
-reads a firm in: what the firm looks for, how it works, the sectors it knows,
-the companies it has backed, the people involved, what it publishes, how it
-approaches responsible investment, and how to get in touch.
+capital firms. These firms buy stakes in companies that are not listed on a
+stock market. The home page follows the order in which a founder or an
+investor gets to know a firm.
+
+It shows what the firm looks for and how it works. Then come the sectors it
+knows, the companies it has backed and its people. It ends with its articles,
+its approach to responsible investment and how to get in touch.
 
 ## Two audiences, two routes
 
 The hero carries two actions and no more. Founders and management teams go
-to the contact page; investors and consultants go to the investor relations
+to the contact page. Investors and consultants go to the investor relations
 section. The closing section repeats both, so neither audience has to scroll
 back to the top.
 
 ## The criteria sheet
 
-Straight after the headline figures, the page shows the firm's investment
-criteria as a short table: company value, equity per investment, ownership,
-regions and typical hold. It is the one-page summary advisers ask for first,
-and it is real text that search engines and screen readers can read.
+Straight after the headline figures, a short table lists the firm's
+investment criteria. It gives company value, equity per investment,
+ownership, regions and typical holding period. Advisers ask for this summary
+first. It is real text, so search engines and screen readers can read it.
 
 ## Figures that stay honest
 
-Every number in the demonstration carries a sample label, and the case study
-says that its gross multiple is before fees, costs and carried interest. A
-real firm should name the reporting period and the method behind each
-figure, separate realised from unrealised value, and put risk next to
-return. The footer holds a sample notice where your own regulatory status
-and risk warnings belong.
+Every number in the demo carries a sample label. The case study says that
+its gross multiple comes before fees, costs and carried interest, the
+managers' share of the profit.
+
+A real firm should name the period and the method behind each figure. It
+should keep realised value (cash already returned) apart from unrealised
+value (an estimate), and put risk next to return. The footer holds a sample
+notice for your own regulatory status and risk warnings.
 
 ## Design
 
-Ivory paper, navy ink and brass rules, the palette of a bound annual report.
-Every proportion comes from the golden ratio: spacing steps of 1rem times
-powers of 1.618, type steps of the 17-pixel body times powers of its square
-root, a phi line height, and a content width of the reading measure times
-1.618, split 61.8 to 38.2 where the page has two columns. The header is
-opaque by default and translucent only where the browser supports it and the
-reader has not asked for less transparency. Cards rise slightly as they come
-into view, using transform only, and stay still when reduced motion is set.
-The hero photograph of the Charging Bull is served in widths from 640 to
-1,920 pixels, and the case study photograph from 320 to 1,200 pixels with a
-separate crop for small screens.
+Ivory paper, navy ink and brass rules give the look of a bound annual
+report. Every proportion comes from the golden ratio of 1.618. Spacing and
+type steps grow by that ratio, and two-column pages split 61.8 to 38.2.
+
+The header is solid by default. It turns translucent only where the browser
+supports it and the reader has not asked for less transparency. Cards rise
+slightly as they come into view and stay still when reduced motion is on.
+Each photograph comes in several widths, with a separate crop for small
+screens.
 
 ## Accessible by design
 
-Text meets WCAG AAA contrast in light and dark modes. Keyboard focus,
-44-pixel targets, heading order and reflow down to 320 pixels are checked by
-the gallery's gates on every build.
+Text meets WCAG AAA contrast in light and dark modes. The gallery's gates
+check keyboard focus, 44-pixel targets, heading order and reflow down to 320
+pixels on every build.
 
 ## The sample firm
 
-Investment, its portfolio companies, people, figures and articles are
-invented for this demonstration. Replace them with your own approved content
-before you publish.
+Investment, its companies, people, figures and articles are invented for
+this demo. Replace them with your own approved content before you publish.

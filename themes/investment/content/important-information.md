@@ -59,22 +59,22 @@ foot_made_with: "Made with Static Site Generator"
 ---
 ## About this website
 
-Investment is a fictional firm created to demonstrate the Investment
-theme. It is not authorised or regulated by any authority, manages no fund
-and offers no product or service.
+Investment is a fictional firm made up to show the Investment theme. No
+authority authorises or regulates it. It manages no fund and offers no
+product or service.
 
 ## No offer and no advice
 
-Nothing on this website is an offer to buy or sell any security or interest
-in a fund, or a solicitation of such an offer. Nothing here is investment,
-legal, tax or accounting advice.
+Nothing on this website is an offer to buy or sell shares, bonds or a
+stake in a fund. Nor does it ask you to make such an offer. Nothing here is
+investment, legal, tax or accounting advice.
 
 ## Figures, companies and people
 
-All figures, portfolio companies, people, quotes and articles are
-illustrative. Gross multiples are shown before fees, costs and carried
-interest. Past performance is not a guide to future returns, and the value
-of an investment can fall as well as rise.
+All figures, companies, people, quotes and articles are samples. Gross
+multiples come before fees, costs and carried interest, the managers' share
+of the profit. Past results are no guide to future returns. The value of an
+investment can fall as well as rise.
 
 ## What a real firm should publish here
 
@@ -85,15 +85,15 @@ of an investment can fall as well as rise.
 - links to its privacy notice, cookie notice, complaints procedure and any
   sustainability disclosures it is required to make.
 
-Have this page reviewed by your compliance and legal advisers before you
+Ask your compliance and legal advisers to review this page before you
 publish.
 
 <section class="faq" aria-labelledby="faq-heading">
   <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
   <div class="faq-list">
     <details class="faq-item"><summary>Is Investment a real firm?</summary><div class="faq-answer"><p>No. It is a fictional firm made to show the Investment theme. It manages no fund and offers no product or service.</p></div></details>
-    <details class="faq-item"><summary>Is this an offer or a recommendation?</summary><div class="faq-answer"><p>No. Nothing on these pages invites you to buy or sell a security or a fund interest, and nothing here is investment, legal, tax or accounting advice.</p></div></details>
-    <details class="faq-item"><summary>Are the figures and companies real?</summary><div class="faq-answer"><p>No. They are illustrative only. Read any return figure together with the risk warnings, and remember that the value of an investment can fall as well as rise.</p></div></details>
+    <details class="faq-item"><summary>Is this an offer or a recommendation?</summary><div class="faq-answer"><p>No. Nothing on these pages invites you to buy or sell shares or a stake in a fund. Nothing here is investment, legal, tax or accounting advice.</p></div></details>
+    <details class="faq-item"><summary>Are the figures and companies real?</summary><div class="faq-answer"><p>No. They are samples only. Read any return figure with the risk warnings, and remember that the value of an investment can fall as well as rise.</p></div></details>
     <details class="faq-item"><summary>Who is a real site of this kind for?</summary><div class="faq-answer"><p>The firm states it here, for example professional investors only, together with the regulator that authorises it and its reference number.</p></div></details>
     <details class="faq-item"><summary>Where would complaints and privacy notices go?</summary><div class="faq-answer"><p>A real firm links its complaints procedure, privacy notice and cookie notice from this page. The sample firm has none.</p></div></details>
   </div>
