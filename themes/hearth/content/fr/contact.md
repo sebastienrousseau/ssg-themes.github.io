@@ -1,8 +1,9 @@
 ---
-title: "Contact — Hearth"
-description: "Comment joindre l'équipe Hearth pour une question de dimensions, de matériaux ou de livraison, et les délais de réponse."
-keywords: "contact Hearth, demandes"
+title: "Poser une question | thème de catalogue Hearth"
+description: "Comment joindre l'atelier Hearth au sujet d'un meuble, d'une livraison ou d'échantillons de tissu, et sous quel délai il répond."
+keywords: "contact Hearth, question sur un meuble, échantillons de tissu"
 layout: "contact"
+label_skip: "Aller au contenu principal"
 translation_key: "contact"
 name: "Hearth"
 short_name: "HE"
@@ -18,8 +19,8 @@ form_origin: "https://example.com"
 theme_style: "style-hearth"
 theme_colour: "#7b3f00"
 brand_mark: "H"
-footer_note: "Du mobilier utile, des matériaux honnêtes et des pièces faites pour être vécues."
-cta_primary: "Découvrir la collection"
+footer_note: "Du mobilier utile, des matériaux honnêtes et des pièces faites pour être vécues. Hearth est un fabricant fictif."
+cta_primary: "Poser une question"
 locale_path: "/hearth/fr/"
 base_path: "/hearth/"
 en_current: ""
@@ -33,19 +34,19 @@ label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
 label_explore: "Explorer"
-label_start: "Engager la conversation"
+label_start: "Écrire à l'atelier"
 label_demo_content: "Contenu de démonstration."
 label_made_with: "Réalisé avec SSG"
-nav_services: "Pièces et usages"
-nav_work: "Collections"
-nav_work_long: "Collections choisies"
+nav_services: "Matériaux"
+nav_work: "Avis"
+nav_work_long: "Ce qu'en disent les clients"
 nav_about: "À propos"
 nav_contact: "Contact"
 slug_about: "a-propos"
 slug_contact: "contact"
 eyebrow: "Contact"
-headline: "Préparer votre séjour."
-lead: "Les questions sur les pièces, les longs séjours et l'accessibilité arrivent à la même équipe."
+headline: "Demandez à l'atelier."
+lead: "Les questions de taille, de matériaux, de livraison et d'échantillons arrivent aux personnes qui fabriquent les meubles."
 form_action: "https://example.com/your-form-endpoint"
 label_form_name: "Votre nom"
 label_form_email: "Adresse e-mail"
@@ -54,14 +55,18 @@ label_form_message: "Message"
 label_form_send: "Envoyer le message"
 ---
 
-## Nous écrire
+## Écrire à l'atelier
 
-Écrivez à [hello@example.com](mailto:hello@example.com) en précisant vos dates
-et le nombre de personnes. Les réponses partent le jour ouvré même.
+Écrivez à [hello@example.com](mailto:hello@example.com) en nommant le meuble
+et la pièce à laquelle il est destiné. Les réponses partent sous deux jours
+ouvrés.
 
 ## Ce qu'il faut préciser
 
-Les besoins d'accessibilité s'organisent mieux avec du délai : signalez-les tôt.
-Les tarifs longue durée dépendent de la saison et de la durée de réservation.
+Une question de livraison se traite plus vite avec votre code postal et les
+portes ou escaliers étroits sur le passage. Pour des échantillons de tissu,
+indiquez jusqu'à trois coloris et l'adresse d'envoi.
 
-Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de cette page. Remplacez-la par votre propre point de réception, et indiquez son origine dans `form_origin`, avant de publier.
+Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de
+cette page. Remplacez-la par votre propre point de réception, et indiquez son
+origine dans `form_origin`, avant de publier.
