@@ -104,9 +104,7 @@ FOOTER_CREDIT_LINK_RE = re.compile(
 # TEMPORARY: themes whose design passes are still open on other branches
 # and will add the credit link and page themselves. Empty this set as each
 # pass merges; it must end empty (AGENTS.md invariant 5).
-PENDING_CREDIT = frozenset({
-    "ecommerce",
-})
+PENDING_CREDIT: frozenset[str] = frozenset()
 
 # Hosts and vendor names that must never reappear in theme sources.
 FORBIDDEN = (
