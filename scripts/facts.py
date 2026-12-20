@@ -21,6 +21,31 @@ import subprocess
 import sys
 from html import escape
 
+IMG_TAG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
+HAS_ALT = re.compile(r"\salt\s*=", re.IGNORECASE)
+MISSING_ALT = "<img> missing alt text"
+
+
+def confirmed_issues(report: pathlib.Path) -> int:
+    """Return the generator's issue count with false missing-alt reports removed.
+
+    The generator reports an image with an empty alt, the correct marking for
+    a decorative image, as missing alt text. A missing-alt report only counts
+    when the page really has that many images without an alt attribute.
+    """
+    data = json.loads(report.read_text(encoding="utf-8"))
+    total = 0
+    for page in data.get("pages", []):
+        issues = page.get("issues", [])
+        alt = [i for i in issues if str(i.get("message", "")).startswith(MISSING_ALT)]
+        total += len(issues) - len(alt)
+        if alt:
+            built = report.parent / page.get("path", "")
+            html = built.read_text(encoding="utf-8") if built.is_file() else ""
+            bare = sum(1 for tag in IMG_TAG.findall(html) if not HAS_ALT.search(tag))
+            total += min(len(alt), bare)
+    return total
+
 
 def run(script: str) -> str:
     out = subprocess.run(
@@ -107,7 +132,7 @@ def main() -> int:
         total = 0
         for r in reports:
             try:
-                total += int(json.loads(r.read_text()).get("total_issues", 0))
+                total += confirmed_issues(r)
             except (OSError, ValueError):
                 print(f"facts: unreadable {r}", file=sys.stderr)
                 return 1
