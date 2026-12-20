@@ -1,9 +1,9 @@
 ---
 name: "Launch"
 short_name: "Launch"
-title: "Colophon | Launch"
-description: "How this site is built and published."
-keywords: "colophon"
+title: "Colophon: how the Launch site is built | Launch"
+description: "How the Launch site is built and published: Markdown pages, the Launch theme for SSG, and the checks CI runs before each deploy."
+keywords: "launch colophon, static site"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -12,8 +12,8 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "How this site is made"
-lead: "How this site is built and published."
+headline: "How the Launch site is built"
+lead: "Plain Markdown in, a checked static site out."
 brand_mark: "L"
 brand_name: "Launch"
 nav_extra_label: "Changelog"
@@ -23,15 +23,15 @@ og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Your tool"
+app_name: "Launch"
 app_description: "A command-line developer tool that builds a project and checks the result before it ships."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
-repo_url: "https://example.com/your-tool/source/"
+repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
-package_url: "https://example.com/your-tool/download/"
-package_label: "Download your-tool"
-api_url: "https://example.com/your-tool/api/"
+package_url: "https://example.com/launch/download/"
+package_label: "Download Launch"
+api_url: "https://example.com/launch/api/"
 author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
@@ -51,17 +51,21 @@ foot_feature_6_label: "Platforms"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your tool is free software under the MIT licence."
+licence_note: "Launch is free software under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
-## How is this site built?
 
-This site is generated from Markdown with the Launch theme. Each change is built and checked by CI before it is
-published. Images come from cloudcdn.pro.
+## What is it made from?
 
-## What does the build check?
+Each page is a Markdown file with front matter, built by
+[SSG](https://static-site-generator.com/) with the Launch theme. The social
+card image comes from cloudcdn.pro; everything else is served from the
+site's own origin.
 
-Every build checks the colour contrast of the theme, then runs the
+## What runs before a deploy?
+
+CI builds every change, checks the theme's colour contrast, then runs the
 generator's quality gate and audit: structured data, links, metadata,
 accessibility, the content security policy and Subresource Integrity
-hashes. A failure stops the deployment.
+hashes. A failure stops the deployment, the same way `launch check` stops
+a release.

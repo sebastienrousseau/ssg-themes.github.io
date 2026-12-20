@@ -2,7 +2,7 @@
 name: "Launch"
 short_name: "Launch"
 title: "Security and release verification | Launch"
-description: "How to check a release of Your tool before you run it, and how to report a vulnerability."
+description: "How to check a Launch release with its checksum and signature before you run it, and how to report a vulnerability privately."
 keywords: "security, verify release, signature, report vulnerability"
 author: "SSG Theme Suite"
 date: "2026-10-26"
@@ -24,15 +24,15 @@ og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Your tool"
+app_name: "Launch"
 app_description: "A command-line developer tool that builds a project and checks the result before it ships."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
-repo_url: "https://example.com/your-tool/source/"
+repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
-package_url: "https://example.com/your-tool/download/"
-package_label: "Download your-tool"
-api_url: "https://example.com/your-tool/api/"
+package_url: "https://example.com/launch/download/"
+package_label: "Download Launch"
+api_url: "https://example.com/launch/api/"
 author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
@@ -52,7 +52,7 @@ foot_feature_6_label: "Platforms"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your tool is free software under the MIT licence."
+licence_note: "Launch is free software under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## How do I check a download?
@@ -61,11 +61,11 @@ Each package in a release has two companions: a `.sha256` file and an
 OpenPGP `.asc` signature.
 
 ```bash
-sha256sum -c your-tool-linux-x86_64.tar.gz.sha256
+sha256sum -c launch-linux-x86_64.tar.gz.sha256
 
 gpg --import KEYS.asc
-gpg --verify your-tool-linux-x86_64.tar.gz.asc \
-             your-tool-linux-x86_64.tar.gz
+gpg --verify launch-linux-x86_64.tar.gz.asc \
+             launch-linux-x86_64.tar.gz
 ```
 
 ## Which versions get security fixes?

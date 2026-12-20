@@ -1,8 +1,8 @@
 ---
 name: "Launch"
 short_name: "Launch"
-title: "Features | Launch"
-description: "What Your tool does: fast builds, checks before you ship, plain configuration, signed releases, plugins and every major platform."
+title: "Features: builds, checks and signed releases | Launch"
+description: "What Launch does: incremental builds, checks before you ship, one plain configuration file, signed releases, plugins and every major platform."
 keywords: "features, builds, checks, plugins"
 author: "SSG Theme Suite"
 date: "2026-10-26"
@@ -12,7 +12,7 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Features"
-headline: "What your-tool does, and where it stops"
+headline: "What Launch does, and where it stops"
 lead: "Each section says what the feature is and how to use it."
 nav_features: "true"
 brand_mark: "L"
@@ -24,15 +24,15 @@ og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Your tool"
+app_name: "Launch"
 app_description: "A command-line developer tool that builds a project and checks the result before it ships."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
-repo_url: "https://example.com/your-tool/source/"
+repo_url: "https://example.com/launch/source/"
 repo_label: "Source code"
-package_url: "https://example.com/your-tool/download/"
-package_label: "Download your-tool"
-api_url: "https://example.com/your-tool/api/"
+package_url: "https://example.com/launch/download/"
+package_label: "Download Launch"
+api_url: "https://example.com/launch/api/"
 author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
@@ -52,22 +52,22 @@ foot_feature_6_label: "Platforms"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
 copyright_holder: "The maintainers"
-licence_note: "Your tool is free software under the MIT licence."
+licence_note: "Launch is free software under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Fast builds
 
-**`your-tool build` rebuilds only what a change affects**, and prints a
+**`launch build` rebuilds only what a change affects**, and prints a
 summary of what it wrote.
 
 ## Checks before you ship
 
-**`your-tool check` runs every check and writes nothing.** It reports each
+**`launch check` runs every check and writes nothing.** It reports each
 problem with a file and a line number, and exits non-zero when a finding
 reaches the configured level, so it can stop a CI job.
 
 ```bash
-your-tool check --json
+launch check --json
 ```
 
 ## Plain configuration
