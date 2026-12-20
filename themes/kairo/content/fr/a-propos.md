@@ -1,9 +1,9 @@
 ---
 name: "Kairo"
 short_name: "KA"
-title: "À propos — Kairo"
+title: "À propos de Kairo | Thème de portfolio créatif"
 description: "La méthode de direction créative et les principes de lisibilité qui sous-tendent le thème portfolio Kairo."
-keywords: "about Kairo theme, creative portfolio design"
+keywords: "à propos de Kairo, portfolio créatif, direction artistique"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "page"
@@ -151,21 +151,36 @@ kai_07_next_project: "07 / Prochain projet"
 kai_have_a_useful_problem: "Un problème intéressant ?"
 kai_tell_me_about_it: "Parlez-m'en"
 kai_brand_digital_creative_direction: "Marque · Numérique · Direction créative"
+label_skip: "Aller au contenu principal"
+label_credit: "Conçu à Londres. Construit avec"
+label_and: "et"
+label_demo_content: "Contenu de démonstration."
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
+label_theme_system: "Système"
+label_menu: "Menu"
+label_explore: "Explorer"
+nav_about: "À propos"
+slug_about: "a-propos"
+nav_process: "Processus"
+nav_contact: "Contact"
 ---
 
-## A portfolio with range
+## Un portfolio qui a de l'amplitude
 
-Kairo takes its cue from cinematic art-direction portfolios: giant type,
-cropped geometry and confident negative space. The composition is original and
-uses no external photography, font service or tracking script.
+Kairo s'inspire des portfolios de direction artistique au cinéma : typographie
+géante, géométrie recadrée et vides assumés. La composition est originale, ses photographies sont livrées avec le thème,
+et elle n'appelle aucun service de polices ni script de suivi.
 
-## Drama without exclusion
+## Du spectaculaire sans exclure personne
 
-Text always sits on a solid surface, never directly over decorative gradients.
-The visual layer is hidden from assistive technology, while the information
-hierarchy remains complete in HTML, print, forced colours and without CSS.
+Le texte repose toujours sur une surface pleine, jamais directement sur les
+dégradés décoratifs. La couche visuelle est masquée aux technologies
+d'assistance, tandis que la hiérarchie de l'information reste complète en HTML,
+à l'impression, en couleurs forcées et sans CSS.
 
-## Built to be changed
+## Conçu pour être modifié
 
-Replace the fictional projects with your own work, preserve meaningful heading
-order, and give every image an informative alternative when you add media.
+Remplacez les projets fictifs par vos propres réalisations, conservez un ordre
+de titres cohérent et donnez à chaque image un texte alternatif informatif
+lorsque vous ajoutez des visuels.
