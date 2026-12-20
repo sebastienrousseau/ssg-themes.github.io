@@ -1,8 +1,8 @@
 ---
 name: "Vista"
 short_name: "VS"
-title: "Features — Vista"
-description: "Displays, input, audio, environments and privacy for a fictional spatial device, as a worked example of Vista's prose layout."
+title: "Features | Vista spatial computing theme"
+description: "Displays, input, spatial audio, environments and privacy for a fictional headset, set in Vista's prose layout as a worked example."
 keywords: "vista features page, product feature page example"
 author: "SSG Theme Suite"
 date: "2026-09-16"
@@ -41,26 +41,31 @@ translation_key: "features"
 slug_contact: "contact"
 slug_features: "features"
 slug_specs: "specs"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_company: "Company"
+ui_product: "Product"
+ui_feeds: "Feeds"
+ui_footer_note: "A demonstration theme: the device, its specifications and the figures on these pages are illustrative and describe no real product."
 ---
 
-## An display for every task
+## A display for every task
 
-Two panels the size of a postage stamp carry more pixels each than a 4K
-television. The practical consequence is not the number: it is that text
-renders as text at arm's length, so a document is readable rather than
-merely present.
+Each eye gets its own dense micro-display. What matters is not the pixel
+count but its consequence: text renders as text at arm's length, so a
+document is readable rather than merely present.
 
 ## Input without hardware
 
 Look at a control and pinch. There is no wand to lose and no glove to
-charge, and the gesture is small enough to use with your hands in your lap
-rather than held in front of you.
+charge, and the gesture is small enough to make with your hands resting in
+your lap.
 
 ## Sound that stays put
 
 Audio is placed in the room rather than in your ears. A window you moved to
-the left still sounds as though it is to your left, which is what stops a
-long session becoming tiring.
+the left still sounds as though it is on your left, which is what keeps a
+long session from becoming tiring.
 
 ## Environments on demand
 
@@ -75,6 +80,6 @@ considered three others first.
 
 ## Passthrough that convinces
 
-Cameras rebuild the room with low enough latency that reaching for a cup is
-not a calculation. Below about twenty milliseconds the hand stops
+Cameras rebuild the room with low enough latency that reaching for a cup
+takes no thought. When the delay is short enough, the hand stops
 hesitating.

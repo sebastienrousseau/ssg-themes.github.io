@@ -1,9 +1,9 @@
 ---
 name: "Vista"
 short_name: "VS"
-title: "Fonctionnalités — Vista"
-description: "Les fonctionnalités que Vista met en scène, décrites par l'usage plutôt que par la fiche technique."
-keywords: "vista features page, product feature page example"
+title: "Fonctionnalités | Vista, thème d'informatique spatiale"
+description: "Affichage, commande sans manette, son spatial, environnements et confidentialité d'un casque fictif, mis en page par le thème Vista."
+keywords: "vista, page fonctionnalités, exemple de page produit, informatique spatiale"
 author: "SSG Theme Suite"
 date: "2026-09-16"
 news_publication_date: "2026-09-16"
@@ -41,39 +41,47 @@ translation_key: "features"
 slug_contact: "contact"
 slug_features: "fonctionnalites"
 slug_specs: "specifications"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_product: "Produit"
+ui_feeds: "Flux"
+ui_footer_note: "Thème de démonstration : l'appareil, ses caractéristiques et les chiffres de ces pages sont fictifs et ne décrivent aucun produit réel."
 ---
-## An display for every task
 
-Two panels the size of a postage stamp carry more pixels each than a 4K
-television. The practical consequence is not the number: it is that text
-renders as text at arm's length, so a document is readable rather than
-merely present.
+## Un affichage pour chaque tâche
 
-## Input without hardware
+Chaque œil dispose de son propre micro-écran à forte densité. Ce qui compte
+n'est pas le nombre de pixels mais sa conséquence : à bout de bras, le texte
+s'affiche comme du texte, et un document se lit au lieu d'être simplement
+là.
 
-Look at a control and pinch. There is no wand to lose and no glove to
-charge, and the gesture is small enough to use with your hands in your lap
-rather than held in front of you.
+## Une commande sans accessoire
 
-## Sound that stays put
+Regardez une commande et pincez les doigts. Pas de manette à égarer, pas de
+gant à recharger, et un geste assez discret pour être fait les mains posées
+sur les genoux.
 
-Audio is placed in the room rather than in your ears. A window you moved to
-the left still sounds as though it is to your left, which is what stops a
-long session becoming tiring.
+## Un son qui reste en place
 
-## Environments on demand
+Le son est placé dans la pièce et non dans vos oreilles. Une fenêtre
+déplacée vers la gauche semble toujours venir de votre gauche : c'est ce
+qui évite qu'une longue session devienne fatigante.
 
-Replace the room with a landscape when you need to concentrate, and dial it
-back when somebody walks in. The dial is continuous rather than a switch.
+## Des environnements à la demande
 
-## Privacy at the sensor
+Remplacez la pièce par un paysage quand vous devez vous concentrer, puis
+atténuez-le quand quelqu'un entre. Le réglage est progressif, pas un simple
+interrupteur.
 
-Where you looked is computed on the device and never handed to an
-application. An app learns that you pressed a control, not that you
-considered three others first.
+## La confidentialité dès le capteur
 
-## Passthrough that convinces
+L'endroit que vous regardez est calculé sur l'appareil et jamais transmis à
+une application. Une application apprend que vous avez appuyé sur une
+commande, pas que vous en avez envisagé trois autres avant.
 
-Cameras rebuild the room with low enough latency that reaching for a cup is
-not a calculation. Below about twenty milliseconds the hand stops
-hesitating.
+## Une vision de la pièce qui convainc
+
+Les caméras reconstruisent la pièce avec une latence assez faible pour que
+saisir une tasse ne demande aucune réflexion. Quand le délai est assez
+court, la main cesse d'hésiter.

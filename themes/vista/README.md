@@ -6,13 +6,15 @@ category usually carries.
 
 ![Vista screenshot](images/screenshot.png)
 
-- **Four pages** — home, features, specifications, contact, plus a 404.
+Live demo: <https://themes.static-site-generator.com/vista/>
+
+- **Four pages:** home, features, specifications, contact, plus a 404.
 - **No build step.** No `package.json`, no bundler. Hand-authored CSS using
   cascade layers and custom properties.
 - **No third-party requests.** No fonts, analytics or CDNs. Everything is
   same-origin, enforced by a strict content security policy.
 - **AAA colour.** Every token pair is checked by `scripts/contrast.py` at
-  7:1 for text and 3:1 for non-text, in light and dark — including the
+  7:1 for text and 3:1 for non-text, in light and dark, including the
   dark stage and the silicon band, which carry their own tokens.
 
 ## Requirements
@@ -45,7 +47,7 @@ only the buttons stop working, and they are not the only way in.
 
 ## Design
 
-Charcoal `#1d1d1f` on near-white, and a true black canvas in dark mode —
+Charcoal `#1d1d1f` on near-white, and a true black canvas in dark mode:
 softer than pure black on white, which is what makes it read as considered
 rather than harsh. The type scale steps by roughly 1.618 at each level, and
 the spacing scale uses the same ratio: 24, 40, 64, 104.

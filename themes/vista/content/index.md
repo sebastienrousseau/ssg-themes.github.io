@@ -1,7 +1,7 @@
 ---
 name: "Vista"
 short_name: "VS"
-title: "Vista | Hardware product launch template for SSG"
+title: "Vista | Spatial computing product theme for SSG"
 description: "Present a device with an immersive stage, an interactive feature gallery and a dedicated section for hardware capabilities."
 keywords: "vista, ssg theme, product marketing theme, spatial computing, static site generator"
 author: "SSG Theme Suite"
@@ -23,7 +23,7 @@ headline: "The screen was never the point"
 lead: "Vista is the product page for a device that does not exist: a full-bleed stage, a feature rail you scroll rather than one that scrolls itself, and a silicon panel that states its numbers plainly."
 cta_primary: "See the features"
 cta_secondary: "Read the specifications"
-close_heading: "Ask us anything about it"
+close_heading: "See it before you build on it"
 close_lead: "The device is fictional. The page architecture, the colour system and the gates behind them are not."
 label_theme: "Theme"
 label_theme_system: "System"
@@ -47,8 +47,8 @@ vis_a_closer_look: "A closer look"
 vis_built_around_what_you: "Built around what you actually do"
 vis_show_previous_features: "Show previous features"
 vis_show_more_features: "Show more features"
-vis_an_display_for_every: "An display for every task"
-vis_two_panels_the_size: "Two panels the size of a postage stamp carry more pixels each than a 4K television, so text stays text at any distance."
+vis_an_display_for_every: "A display for every task"
+vis_two_panels_the_size: "Two dense micro-displays, one per eye, so text stays sharp enough to read at any distance."
 vis_input_without_hardware: "Input without hardware"
 vis_look_at_a_control: "Look at a control and pinch. No wand, no glove, nothing to charge on a second cable overnight."
 vis_sound_that_stays_put: "Sound that stays put"
@@ -70,23 +70,32 @@ translation_key: "home"
 slug_contact: "contact"
 slug_features: "features"
 slug_specs: "specs"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_company: "Company"
+ui_product: "Product"
+ui_feeds: "Feeds"
+ui_footer_note: "A demonstration theme: the device, its specifications and the figures on these pages are illustrative and describe no real product."
+vis_silicon: "Silicon"
+close_cta: "Book a demonstration"
 ---
 
 ## What this theme is
 
-Vista is the front page of a spatial-computing product that does not exist.
-The specifications, the latencies and the pixel counts are illustrative:
-they are here to exercise the components, not to describe a real device.
+Vista is the launch page of a spatial-computing headset that does not
+exist. The specifications, the latencies and the pixel counts are
+illustrative: they are here to exercise the components, not to describe a
+real device.
 
-The category it belongs to — flagship hardware marketing — conventionally
-opens with a full-bleed photograph and lays the headline across it. Vista
-puts the headline above the photograph instead. Text on a photograph cannot
-be contrast-checked, and a landscape whose brightness varies across its own
-width is the worst possible ground for it.
+Flagship hardware pages usually open with a full-bleed photograph and lay
+the headline across it. Vista puts the headline above the photograph
+instead. Text on a photograph cannot be contrast-checked, and a landscape
+whose brightness varies across its own width is the worst possible ground
+for it.
 
 ## What is different about it
 
-The feature rail scrolls, it does not play. Anything that moves for longer
+The feature rail scrolls; it does not play. Anything that moves for longer
 than five seconds needs a way to stop it under WCAG 2.2.2, and a list of
 six features has no reason to move on its own. It is an ordinary scroll
 region with a name and a tab stop, so a trackpad, a drag, the arrow keys
