@@ -2605,3 +2605,8 @@ main h3 { font-weight: 600; }
   from { transform: translateY(1.5rem); }
   to { transform: none; }
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 32px; height: 32px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }

@@ -156,6 +156,7 @@ fail its CI when its copy differs. A layout change is made here first.
 ## Known limits
 
 - **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/audio/` (`scripts/rebase_links.py`).
-- **Fixed asset paths.** The top bar and favicon load `logo.svg` from the site root (the theme ships a neutral mark in `assets/_root/logo.svg`), and `og:image` points at `images/screenshot.png` under the site root.
+- **Logo.** The top bar and favicon show the theme mark from `assets/marks/`; set `logo_url` to an SVG to use the site's own logo in both instead.
+- **Fixed asset paths.** `og:image` points at `images/screenshot.png` under the site root.
 - **Generator-injected English.** The search panel the generator adds (its button, placeholder and key hints) and the label it gives scrollable tables are English on every page; the theme cannot translate them.
 - **Form endpoint from front matter.** The contact form posts to `form_action`; the CSP allows `form_origin`. The samples use example.com.
