@@ -9,31 +9,32 @@
       <p class="lead hero-lead">{{lead}}</p>
       <div class="cta-row">
         {{#if cta_download}}<a class="btn btn-primary" href="{{cta_download_href}}">{{cta_download}}</a>{{/if}}
-        {{#if cta_other}}<a class="btn btn-hero-secondary" href="{{cta_other_href}}" hreflang="{{cta_other_lang}}" lang="{{cta_other_lang}}">{{cta_other}}</a>{{/if}}
+        {{#if cta_other}}<a class="btn btn-hero-secondary" href="{{cta_other_href}}"{{#if cta_other_lang}} hreflang="{{cta_other_lang}}" lang="{{cta_other_lang}}"{{/if}}>{{cta_other}}</a>{{/if}}
       </div>
     </div>
   </div>
   <div class="hero-slope" aria-hidden="true"></div>
 </section>
 
-<!-- One row per weight and style the family ships; the sample text
-     comes from the page. -->
+<!-- One row per weight and style the family ships; the sample text,
+     the style names and, for another script, the sample's lang and dir
+     (`sample_attrs`) come from the page. -->
 <section class="section" aria-labelledby="styles-heading">
   <div class="container stack">
     <h2 id="styles-heading">{{styles_title}}</h2>
     <ul class="font-list">
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Light 200</p><p class="font-sample w-200">{{sample}}</p></li>
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Light Italic 200</p><p class="font-sample w-200 is-italic">{{sample}}</p></li>
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Regular 400</p><p class="font-sample w-400">{{sample}}</p></li>
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Italic 400</p><p class="font-sample w-400 is-italic">{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w200}}</p><p class="font-sample w-200"{{!sample_attrs}}>{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w200i}}</p><p class="font-sample w-200 is-italic"{{!sample_attrs}}>{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w400}}</p><p class="font-sample w-400"{{!sample_attrs}}>{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w400i}}</p><p class="font-sample w-400 is-italic"{{!sample_attrs}}>{{sample}}</p></li>
       {{#if has_semibold}}
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Semibold 500</p><p class="font-sample w-500">{{sample}}</p></li>
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Semibold Italic 500</p><p class="font-sample w-500 is-italic">{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w500}}</p><p class="font-sample w-500"{{!sample_attrs}}>{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w500i}}</p><p class="font-sample w-500 is-italic"{{!sample_attrs}}>{{sample}}</p></li>
       {{/if}}
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Bold 700</p><p class="font-sample w-700">{{sample}}</p></li>
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Bold Italic 700</p><p class="font-sample w-700 is-italic">{{sample}}</p></li>
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Extra Bold 900</p><p class="font-sample w-900">{{sample}}</p></li>
-      <li class="specimen"><p class="font-label" dir="ltr">{{family}} Extra Bold Italic 900</p><p class="font-sample w-900 is-italic">{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w700}}</p><p class="font-sample w-700"{{!sample_attrs}}>{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w700i}}</p><p class="font-sample w-700 is-italic"{{!sample_attrs}}>{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w900}}</p><p class="font-sample w-900"{{!sample_attrs}}>{{sample}}</p></li>
+      <li class="specimen"><p class="font-label" dir="ltr">{{family}} {{label_w900i}}</p><p class="font-sample w-900 is-italic"{{!sample_attrs}}>{{sample}}</p></li>
     </ul>
   </div>
 </section>
