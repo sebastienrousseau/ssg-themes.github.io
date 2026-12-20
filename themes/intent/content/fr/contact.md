@@ -1,8 +1,9 @@
 ---
-title: "Contact — Intent"
-description: "Comment engager un projet avec Intent, ce qu'il faut préciser dans un brief et les délais de réponse."
-keywords: "contact Intent, demandes projet"
+title: "Lancer un projet | thème de portfolio Intent"
+description: "Comment confier un projet à l'atelier du portfolio Intent : ce qu'il faut dire du projet, du calendrier et du budget, et le délai de réponse."
+keywords: "contact Intent, brief de design, commander un projet"
 layout: "contact"
+label_skip: "Aller au contenu principal"
 translation_key: "contact"
 name: "Intent"
 short_name: "IN"
@@ -18,7 +19,7 @@ form_origin: "https://example.com"
 theme_style: "style-intent"
 theme_colour: "#111111"
 brand_mark: "I"
-footer_note: "Identité, interface et direction éditoriale conçues avec intention."
+footer_note: "Identité, interface et édition conçues avec intention. Monica Santucci est une designer fictive."
 cta_primary: "Parler d'un projet"
 locale_path: "/intent/fr/"
 base_path: "/intent/"
@@ -33,7 +34,7 @@ label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
 label_explore: "Explorer"
-label_start: "Engager la conversation"
+label_start: "Lancer un projet"
 label_demo_content: "Contenu de démonstration."
 label_made_with: "Réalisé avec SSG"
 nav_services: "Pratique"
@@ -44,8 +45,8 @@ nav_contact: "Contact"
 slug_about: "a-propos"
 slug_contact: "contact"
 eyebrow: "Contact"
-headline: "Parler à l'équipe produit."
-lead: "Les questions sur la feuille de route, les tarifs et l'intégration arrivent aux personnes qui construisent le produit."
+headline: "Dites-moi ce que vous voulez créer."
+lead: "Les demandes d'identité, d'interface et d'édition arrivent directement à la designer, sans file d'attente."
 form_action: "https://example.com/your-form-endpoint"
 label_form_name: "Votre nom"
 label_form_email: "Adresse e-mail"
@@ -54,14 +55,18 @@ label_form_message: "Message"
 label_form_send: "Envoyer le message"
 ---
 
-## Nous écrire
+## Écrire à l'atelier
 
-Écrivez à [hello@example.com](mailto:hello@example.com) en décrivant ce que vous
-cherchez à construire. Les réponses partent sous deux jours ouvrés.
+Écrivez à [hello@example.com](mailto:hello@example.com) en quelques lignes :
+ce que vous voulez créer et pour quand. Les réponses partent sous deux jours
+ouvrés.
 
-## Ce qu'il faut joindre
+## Ce qui fait un bon brief
 
-Une question d'intégration demande les systèmes à relier et le volume attendu.
-Une question de tarif demande le nombre de postes.
+Dites pour qui est le travail, ce qu'il doit changer et ce qui existe déjà :
+un logo, un site, une charte. Une fourchette de budget aide à savoir s'il
+s'agit d'une identité, d'une campagne ou d'une collaboration plus longue.
 
-Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de cette page. Remplacez-la par votre propre point de réception, et indiquez son origine dans `form_origin`, avant de publier.
+Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de
+cette page. Remplacez-la par votre propre point de réception, et indiquez son
+origine dans `form_origin`, avant de publier.
