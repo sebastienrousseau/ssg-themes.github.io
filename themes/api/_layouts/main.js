@@ -183,6 +183,50 @@
 
   initTabs();
 
+  /* ---- Copy code -----------------------------------------------------------
+   * Two opt-in hooks, so a page that sets neither key gets no new controls:
+   * the home console's [data-copy-panel] button copies whichever request
+   * tab is showing, and a .prose[data-copy-label] gives each code block a
+   * labelled copy button above it. The text is read with textContent, so
+   * nothing is parsed as markup, and the button says what happened in its
+   * own label, which is also its accessible name. */
+  function flash(btn, done) {
+    var original = btn.textContent;
+    btn.textContent = done;
+    setTimeout(function () { btn.textContent = original; }, 2000);
+  }
+
+  function copyText(text, btn, done) {
+    if (!navigator.clipboard || !navigator.clipboard.writeText) return;
+    navigator.clipboard.writeText(text).then(function () { flash(btn, done); });
+  }
+
+  document.querySelectorAll("[data-copy-panel]").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var box = btn.closest(".console");
+      var code = box && box.querySelector(".tab-panel:not([hidden]) code");
+      if (code) copyText(code.textContent, btn, btn.getAttribute("data-label-copied") || "Copied");
+    });
+  });
+
+  document.querySelectorAll(".prose[data-copy-label]").forEach(function (prose) {
+    var label = prose.getAttribute("data-copy-label");
+    var done = prose.getAttribute("data-copied-label") || "Copied";
+    prose.querySelectorAll("pre").forEach(function (pre) {
+      var code = pre.querySelector("code");
+      if (!code || pre.closest(".playground-box")) return;
+      var bar = document.createElement("div");
+      bar.className = "code-bar";
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "code-copy";
+      btn.textContent = label;
+      btn.addEventListener("click", function () { copyText(code.textContent, btn, done); });
+      bar.appendChild(btn);
+      pre.parentNode.insertBefore(bar, pre);
+    });
+  });
+
   /* ---- Copy page as Markdown for AI agent discoverability ---- */
   var copyMdBtn = document.getElementById("btn-copy-page-md");
   if (copyMdBtn) {
@@ -191,9 +235,12 @@
       var title = document.querySelector(".doc-h");
       var lead = document.querySelector(".doc-lead");
       if (!prose) return;
+      // The copy-code buttons are controls, not content: drop their labels.
+      var copyLabel = prose.getAttribute("data-copy-label");
+      var copyLabels = copyLabel ? new RegExp("^" + copyLabel.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\n", "gm") : /$^/;
       var text = "# " + (title ? title.textContent.trim() : "") + "\n\n" +
                  (lead ? "> " + lead.textContent.trim() + "\n\n" : "") +
-                 prose.innerText;
+                 prose.innerText.replace(copyLabels, "");
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(function () {
           var original = copyMdBtn.innerHTML;

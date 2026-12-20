@@ -14,10 +14,11 @@
 
     <nav class="site-nav" id="site-nav" aria-label="{{label_nav}}">
       <ul class="nav-list">
-        {{#if nav_1_label}}<li><a href="{{nav_1_url}}">{{nav_1_label}}</a></li>{{/if}}
-        {{#if nav_2_label}}<li><a href="{{nav_2_url}}">{{nav_2_label}}</a></li>{{/if}}
-        {{#if nav_3_label}}<li><a href="{{nav_3_url}}">{{nav_3_label}}</a></li>{{/if}}
-        {{#if nav_4_label}}<li><a href="{{nav_4_url}}">{{nav_4_label}}</a></li>{{/if}}
+        {{#if nav_1_label}}<li><a href="{{nav_1_url}}"{{#if nav_1_cur}}{{!nav_1_cur}}{{/if}}>{{nav_1_label}}</a></li>{{/if}}
+        {{#if nav_2_label}}<li><a href="{{nav_2_url}}"{{#if nav_2_cur}}{{!nav_2_cur}}{{/if}}>{{nav_2_label}}</a></li>{{/if}}
+        {{#if nav_3_label}}<li><a href="{{nav_3_url}}"{{#if nav_3_cur}}{{!nav_3_cur}}{{/if}}>{{nav_3_label}}</a></li>{{/if}}
+        {{#if nav_4_label}}<li><a href="{{nav_4_url}}"{{#if nav_4_cur}}{{!nav_4_cur}}{{/if}}>{{nav_4_label}}</a></li>{{/if}}
+        {{#if nav_5_label}}<li><a href="{{nav_5_url}}"{{#if nav_5_cur}}{{!nav_5_cur}}{{/if}}>{{nav_5_label}}</a></li>{{/if}}
         {{#if nav_cta_label}}<li><a class="nav-cta" href="{{nav_cta_url}}">{{nav_cta_label}}</a></li>{{/if}}
       </ul>
     </nav>
