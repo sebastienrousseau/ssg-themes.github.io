@@ -1,8 +1,9 @@
 ---
-title: "Contact — Noir"
-description: "Comment joindre le studio Noir pour une question de taille, de matière ou de distribution, et les délais de réponse."
-keywords: "contact Noir, demandes"
+title: "Écrire au studio | thème streetwear Noir"
+description: "Comment joindre le studio Noir pour une question de taille, de matière, de point de vente ou de gros, et sous quel délai il répond."
+keywords: "contact Noir, question de taille, demande de gros"
 layout: "contact"
+label_skip: "Aller au contenu principal"
 translation_key: "contact"
 name: "Noir"
 short_name: "NO"
@@ -18,8 +19,8 @@ form_origin: "https://example.com"
 theme_style: "style-noir"
 theme_colour: "#090a0b"
 brand_mark: "N"
-footer_note: "Un vestiaire sans saison, une construction précise et un catalogue plus calme."
-cta_primary: "Voir la collection"
+footer_note: "Un vestiaire sans saison, une construction précise et un catalogue plus calme. Noir est une marque fictive."
+cta_primary: "Écrire au studio"
 locale_path: "/noir/fr/"
 base_path: "/noir/"
 en_current: ""
@@ -33,12 +34,12 @@ label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
 label_explore: "Explorer"
-label_start: "Engager la conversation"
+label_start: "Parler au studio"
 label_demo_content: "Contenu de démonstration."
 label_made_with: "Réalisé avec SSG"
-nav_services: "Principes de collection"
-nav_work: "Vestiaire"
-nav_work_long: "Pièces choisies"
+nav_services: "Note de terrain"
+nav_work: "Prochaine sortie"
+nav_work_long: "La prochaine sortie"
 nav_about: "À propos"
 nav_contact: "Contact"
 slug_about: "a-propos"
@@ -54,14 +55,17 @@ label_form_message: "Message"
 label_form_send: "Envoyer le message"
 ---
 
-## Nous écrire
+## Écrire au studio
 
-Écrivez à [hello@example.com](mailto:hello@example.com) en nommant la pièce et la
-saison. Les réponses partent sous deux jours ouvrés.
+Écrivez à [hello@example.com](mailto:hello@example.com) en nommant la pièce et
+la sortie. Les réponses partent sous deux jours ouvrés.
 
 ## Ce qu'il faut joindre
 
 Une question de taille se traite plus vite avec votre taille habituelle et la
-coupe que vous préférez. Une demande de gros doit préciser le territoire.
+coupe que vous préférez. Une demande de gros doit préciser le territoire et la
+liste actuelle des points de vente.
 
-Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de cette page. Remplacez-la par votre propre point de réception, et indiquez son origine dans `form_origin`, avant de publier.
+Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de
+cette page. Remplacez-la par votre propre point de réception, et indiquez son
+origine dans `form_origin`, avant de publier.

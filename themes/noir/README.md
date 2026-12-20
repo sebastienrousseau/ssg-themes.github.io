@@ -1,8 +1,10 @@
 # Noir
 
 Noir is a monochrome streetwear-commerce theme for Static Site Generator. It
-translates sculptural product staging and hard editorial rules into an
-original, image-free catalogue.
+pairs one sculptural hero photograph with CSS-drawn garment shapes, a
+three-piece drop grid with prices and a field note on how the pieces are
+made, in English and French. The label, pieces and prices are fictional
+sample content.
 
 ![Noir screenshot](images/screenshot.png)
 
