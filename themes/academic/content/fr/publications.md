@@ -3,11 +3,15 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Les publications ont rejoint Recherche | Academic"
-name: "Les publications ont rejoint Recherche"
-subtitle: "Cette page a été déplacée."
-description: "Les publications, livres blancs et notes de recherche de Nora Valcourt sont désormais réunis sur la page Recherche, chacun avec un court résumé."
+title: "Publications : rapports et notes de recherche | Academic"
+name: "Publications"
+subtitle: "Rapports et notes de recherche, chacun avec un résumé en langage clair."
+description: "Toutes les publications, rapports et notes de recherche de Nora Valcourt dans une seule liste, chacun avec un résumé clair et ses sources."
 layout: "page"
+crumb_label: "Publications"
+crumb_url: "/fr/publications/index.html"
+crumb_section_url: "/fr/bibliotheque/index.html"
+crumb_section_label: "Analyses"
 permalink: "https://example.com/fr/publications/"
 url: "https://example.com/academic/fr/publications/"
 id: "https://example.com/fr/publications/"
@@ -33,14 +37,14 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/publications/rss.xml"
 item_guid: "https://example.com/fr/publications/rss.xml"
 item_link: "https://example.com/fr/publications/rss.xml"
-item_title: "Les publications ont rejoint Recherche | Academic"
-item_description: "Les publications, livres blancs et notes de recherche de Nora Valcourt sont désormais réunis sur la page Recherche, chacun avec un court résumé."
+item_title: "Publications : rapports et notes de recherche | Academic"
+item_description: "Toutes les publications, rapports et notes de recherche de Nora Valcourt dans une seule liste, chacun avec un résumé clair et ses sources."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Publications"
-twitter_title: "Les publications ont rejoint Recherche | Academic"
-twitter_description: "Les publications, livres blancs et notes de recherche de Nora Valcourt sont désormais réunis sur la page Recherche, chacun avec un court résumé."
+twitter_title: "Publications : rapports et notes de recherche | Academic"
+twitter_description: "Toutes les publications, rapports et notes de recherche de Nora Valcourt dans une seule liste, chacun avec un résumé clair et ses sources."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/publications/"
@@ -174,10 +178,49 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
-<section class="ap-section page-moved">
-
-<p>Les articles, livres blancs et notes de recherche se trouvent désormais ensemble dans <a href="/fr/recherche/index.html">Recherche</a>.</p>
-
-<p class="link-row"><a href="/fr/recherche/index.html">Aller à Recherche &#8250;</a></p>
-
+<section class="newsroom papers">
+<p class="cat-lede">Toutes les publications, rapports et notes de recherche dans une seule liste, de la plus récente à la plus ancienne. Chacune a un résumé en langage clair et ses sources. Les quatre sont des exemples fictifs du thème Academic.</p>
+<div class="books-shelf">
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">RAPPORT D’EXEMPLE · LOGICIELS DE RECHERCHE</p>
+<h2 class="book-title"><a href="/fr/recherche/index.html">Écrire ce que fait un système : documenter le comportement des logiciels de recherche</a></h2>
+<p class="book-meta"><time datetime="2026-03-02">Mars 2026</time> &middot; Éditeur d’exemple</p>
+<p class="book-meta book-meta-faint">Anglais · PDF · 24 pages · Fichier d’exemple</p>
+<p class="book-excerpt">Quoi écrire sur le comportement d’un outil, où le conserver et comment un relecteur confronte chaque affirmation au code.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/fr/recherche/index.html">Lire le résumé</a> <a class="pill ghost no-chev" href="/fr/etudes-de-cas/index.html">Voir l’étude de cas</a></p>
+</div>
+</article>
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">NOTE D’EXEMPLE · NORMES OUVERTES</p>
+<h2 class="book-title"><a href="/fr/sujets/index.html#standards">Lire une norme sans s’y perdre : la méthode de la liste de contrôle</a></h2>
+<p class="book-meta"><time datetime="2026-01-19">Janvier 2026</time> &middot; Autoédité</p>
+<p class="book-meta book-meta-faint">Français · HTML · 12 minutes · Lecture libre</p>
+<p class="book-excerpt">Transformer une spécification en liste de contrôle testable par une équipe, avec un exemple conforme et un exemple non conforme par exigence.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/fr/sujets/index.html#standards">Lire la note</a> <a class="pill ghost no-chev" href="/fr/speaking/index.html">L’atelier</a></p>
+</div>
+</article>
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">NOTE D’EXEMPLE · MÉTHODES DE RECHERCHE</p>
+<h2 class="book-title"><a href="/fr/sujets/index.html#methods">Petites notes, longues archives : la note datée comme méthode de recherche</a></h2>
+<p class="book-meta"><time datetime="2025-11-10">Novembre 2025</time> &middot; Autoédité</p>
+<p class="book-meta book-meta-faint">Français · HTML · 9 minutes · Lecture libre</p>
+<p class="book-excerpt">Comment de courtes notes datées et sourcées forment des archives qu’un groupe peut encore consulter des années plus tard.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/fr/sujets/index.html#methods">Lire la note</a> <a class="pill ghost no-chev" href="/fr/sujets/index.html#methods">Méthodes de recherche</a></p>
+</div>
+</article>
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">RAPPORT D’EXEMPLE · ENSEIGNEMENT</p>
+<h2 class="book-title"><a href="/fr/sujets/index.html#teaching">Enseigner l’analyse reproductible en un semestre</a></h2>
+<p class="book-meta"><time datetime="2025-06-30">Juin 2025</time> &middot; Presses universitaires d’exemple</p>
+<p class="book-meta book-meta-faint">Français · PDF · 18 pages · Fichier d’exemple</p>
+<p class="book-excerpt">Dix semaines de travaux pratiques, du premier commit à un rapport entièrement réexécutable, avec trois exercices notés.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/fr/sujets/index.html#teaching">Lire le résumé</a> <a class="pill ghost no-chev" href="/fr/sujets/index.html#teaching">Enseignement et conférences</a></p>
+</div>
+</article>
+</div>
+<p class="link-row"><a href="/fr/recherche/index.html">Les notes de recherche récentes sur la page Recherche ›</a></p>
 </section>

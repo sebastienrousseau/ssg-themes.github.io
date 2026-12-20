@@ -4,8 +4,8 @@
 # figure here is fictional; replace them with your own.
 
 title: "Insights: articles, research, case studies | Academic"
-name: "Library: everything written"
-subtitle: "Everything written, in one library."
+name: "Insights"
+subtitle: "Articles, research, case studies and talks: everything written, published and presented, in one place."
 description: "Everything Nora Valcourt has written, in one library: articles, research papers, case studies and a topic index, each one click away."
 layout: "page"
 permalink: "https://example.com/library/"
@@ -142,58 +142,36 @@ fr_current: ''
 announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
 ---
-The library gathers everything written on this site in one place. Start with the kind of reading you need: a short article, a full paper, a worked example, or a subject index.
 
-<section class="newsroom library-hub">
-<header class="newsroom-section-head"><p class="newsroom-kicker">LIBRARY</p><h2>Start here</h2></header>
+<section class="newsroom insights-hub">
+<header class="newsroom-section-head"><p class="newsroom-kicker">INSIGHTS</p><h2>Everything written, published and presented.</h2></header>
+<p class="cat-lede">Insights gathers the writing and the evidence behind this site in one place: dated articles, papers and research notes, case studies and talks. Start with the kind of reading you need. Every item here is sample content for the Academic theme.</p>
+<div class="books-shelf">
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">FEATURED &middot; SAMPLE REPORT</p>
+<h2 class="book-title"><a href="/research/index.html" title="All research">Writing Down What a System Does: Behavioural Documentation for Research Software</a></h2>
+<p class="book-meta">A short report for research software engineers and their reviewers.</p>
+<p class="book-meta book-meta-faint">English &middot; PDF &middot; 24 pages &middot; Sample file</p>
+<p class="book-excerpt">What to write down about a tool's behaviour, where to keep it and how a reviewer checks each claim against the code.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/research/index.html">Read the summary</a> <a class="pill ghost no-chev" href="/papers/index.html">All papers</a></p>
+</div>
+</article>
+</div>
 <div class="newsroom-grid newsroom-grid-tight">
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Writing</span>
-<h3><a href="/articles/index.html">Articles</a></h3>
-<p class="newsroom-excerpt">Dated essays and notes on software, standards and explaining technical work, newest first.</p>
+<article class="newsroom-card" id="articles"><div class="newsroom-card-body"><span class="newsroom-eyebrow">WRITING</span><h3><a href="/articles/index.html">Articles</a></h3><p class="newsroom-excerpt">Dated essays and notes on research software, open standards and technical writing, newest first.</p></div></article>
+<article class="newsroom-card" id="research"><div class="newsroom-card-body"><span class="newsroom-eyebrow">PAPERS AND NOTES</span><h3><a href="/research/index.html">Research</a></h3><p class="newsroom-excerpt">Short reports and research notes, each with its sources and a plain-language summary.</p></div></article>
+<article class="newsroom-card" id="case-studies"><div class="newsroom-card-body"><span class="newsroom-eyebrow">EVIDENCE</span><h3><a href="/case-studies/index.html">Case studies</a></h3><p class="newsroom-excerpt">Three projects told in the same shape: the problem, the approach and what changed.</p></div></article>
+<article class="newsroom-card" id="talks"><div class="newsroom-card-body"><span class="newsroom-eyebrow">SPEAKING</span><h3><a href="/speaking/index.html">Talks</a></h3><p class="newsroom-excerpt">Talks, workshops and guest lectures, with abstracts, formats and booking details.</p></div></article>
 </div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Research</span>
-<h3><a href="/research/index.html">Papers and reports</a></h3>
-<p class="newsroom-excerpt">Longer pieces with their sources, each with a plain-language summary you can read in a minute.</p>
+<header class="newsroom-section-head" id="browse"><p class="newsroom-kicker">BROWSE</p><h2>Two ways into the archive.</h2></header>
+<div class="newsroom-grid newsroom-grid-tight">
+<article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">FIVE SUBJECTS</span><h3><a href="/topics/index.html">Topics</a></h3><p class="newsroom-excerpt">Writing in public, research methods, research software, standards and teaching, each with its best starting points.</p></div></article>
+<article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">A FIXED VOCABULARY</span><h3><a href="/tags/index.html">Tags</a></h3><p class="newsroom-excerpt">The small set of tags every article is filed under, so a tag always means the same thing.</p></div></article>
 </div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Proof</span>
-<h3><a href="/case-studies/index.html">Case studies</a></h3>
-<p class="newsroom-excerpt">Three projects told in the same shape: the problem, the approach and what changed.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Index</span>
-<h3><a href="/topics/index.html">Topics</a></h3>
-<p class="newsroom-excerpt">Every piece grouped by subject, for readers who arrive with a question rather than a title.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Vocabulary</span>
-<h3><a href="/tags/index.html">Tags</a></h3>
-<p class="newsroom-excerpt">The short list of tags each article is filed under, and what each one covers.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Talks</span>
-<h3><a href="/speaking/index.html">Speaking</a></h3>
-<p class="newsroom-excerpt">Talk abstracts, formats and the notes published after each event.</p>
-</div>
-</article>
+<header class="newsroom-section-head" id="newest"><p class="newsroom-kicker">NEWEST FIRST</p><h2>Latest on the site.</h2></header>
+<div class="newsroom-grid newsroom-grid-tight">
+<article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">ARTICLE · 11 MAY 2026</span><h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public</a></h3><p class="newsroom-excerpt">A year of open drafts: what changed when every note was dated and public.</p></div></article>
+<article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">SAMPLE NOTE · JANUARY 2026</span><h3><a href="/topics/index.html#standards">Reading a standard without getting lost</a></h3><p class="newsroom-excerpt">A checklist method with one passing and one failing example per requirement.</p></div></article>
 </div>
 </section>
-
-## Newest first
-
-- [Notes on writing in public: a year of open drafts](/2026-05-11-notes-on-writing-in-public/index.html), 11 May 2026.
-- [Writing down what a system does](/research/index.html), a sample report.
-- [Small notes, long records](/research/index.html), a sample research note.

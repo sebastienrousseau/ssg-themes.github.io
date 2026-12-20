@@ -3,10 +3,10 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "À propos de Nora Valcourt : recherche, écrits, conférences"
-name: "À propos de Nora Valcourt"
-subtitle: "Chercheuse, autrice et conférencière à ses heures."
-description: "La personne fictive derrière ce profil : les sujets de Nora Valcourt, sa manière d'écrire et où trouver ses publications, conférences et projets."
+title: "À propos de Nora Valcourt : recherche, écrits, conférences"
+name: "Nora Valcourt, chercheuse indépendante"
+subtitle: "Chercheuse indépendante en logiciels de recherche, normes ouvertes et rédaction technique."
+description: "La personne fictive derrière ce profil : les sujets de Nora Valcourt, sa manière d'écrire et où trouver ses publications, conférences et projets."
 layout: "about"
 permalink: "https://example.com/fr/a-propos/"
 url: "https://example.com/academic/fr/a-propos/"
@@ -33,14 +33,14 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/a-propos/rss.xml"
 item_guid: "https://example.com/fr/a-propos/rss.xml"
 item_link: "https://example.com/fr/a-propos/rss.xml"
-item_title: "À propos de Nora Valcourt : recherche, écrits, conférences"
-item_description: "La personne fictive derrière ce profil : les sujets de Nora Valcourt, sa manière d'écrire et où trouver ses publications, conférences et projets."
+item_title: "À propos de Nora Valcourt : recherche, écrits, conférences"
+item_description: "La personne fictive derrière ce profil : les sujets de Nora Valcourt, sa manière d'écrire et où trouver ses publications, conférences et projets."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "À propos de Nora Valcourt"
-twitter_title: "À propos de Nora Valcourt : recherche, écrits, conférences"
-twitter_description: "La personne fictive derrière ce profil : les sujets de Nora Valcourt, sa manière d'écrire et où trouver ses publications, conférences et projets."
+twitter_title: "À propos de Nora Valcourt : recherche, écrits, conférences"
+twitter_description: "La personne fictive derrière ce profil : les sujets de Nora Valcourt, sa manière d'écrire et où trouver ses publications, conférences et projets."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/a-propos/"
@@ -175,25 +175,61 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 ---
 
 <section class="proof-rail" aria-label="En bref" data-reveal>
-  <div class="kpi-cell"><span class="kpi-cell-value">10</span><span class="kpi-cell-label">Années d'écriture</span></div>
-  <div class="kpi-cell"><span class="kpi-cell-value">12</span><span class="kpi-cell-label">Conférences données</span></div>
-  <div class="kpi-cell"><span class="kpi-cell-value">6</span><span class="kpi-cell-label">Publications</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">12+</span><span class="kpi-cell-label">Années de recherche et d’écriture (exemple)</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">48</span><span class="kpi-cell-label">Notes de recherche datées (exemple)</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">6</span><span class="kpi-cell-label">Publications et rapports (exemple)</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">14</span><span class="kpi-cell-label">Conférences et ateliers (exemple)</span></div>
 </section>
 
 <section class="narrative-section" aria-labelledby="about-work" data-reveal>
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">Le travail</p>
-      <h2 id="about-work" class="narrative-head">Du logiciel qui doit être juste, expliqué simplement.</h2>
+      <h2 id="about-work" class="narrative-head">Des logiciels qui doivent être justes, expliqués simplement.</h2>
       <div class="narrative-body">
-        <p>Nora Valcourt est une chercheuse indépendante fictive. Cette page illustre la mise en page about : une section de récit, un portrait, une deuxième section et une grille de liens.</p>
-        <p>Remplacez ce texte par votre propre histoire : ce sur quoi vous travaillez, pour qui, et pourquoi c'est important.</p>
+        <p>Nora Valcourt est une chercheuse indépendante fictive, créée pour présenter ce thème. Son travail se situe entre logiciels de recherche, normes ouvertes et rédaction technique : décrire ce que fait réellement un système, pour qu’un relecteur puisse vérifier l’affirmation.</p>
+        <p>Elle rédige des notes de recherche datées, publie de courts rapports avec leurs sources et apprend à de petits groupes à lire une spécification sans s’y perdre. Remplacez ce texte par votre propre parcours : sur quoi vous travaillez, pour qui et pourquoi c’est important.</p>
       </div>
-      <a class="pill" href="/fr/articles/index.html">Lire les articles ›</a>
+      <a class="pill" href="/fr/etudes-de-cas/index.html">Voir les études de cas ›</a>
     </div>
     <figure class="narrative-visual">
-      <img src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp" alt="Photographie abstraite au format portrait utilisée comme portrait d'exemple." width="480" height="480" loading="eager" fetchpriority="high" decoding="async" />
+      <img src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-640.webp" alt="Portrait d’exemple : une chercheuse souriante devant un tableau couvert de notes." width="480" height="480" loading="eager" fetchpriority="high" decoding="async" />
     </figure>
+  </div>
+</section>
+
+<section class="story-cta" aria-labelledby="about-career" data-reveal>
+  <header class="story-head">
+    <p class="story-eyebrow">Parcours</p>
+    <h2 id="about-career" class="story-title">Douze ans entre le laboratoire, la bibliothèque et la salle de cours.</h2>
+    <p>Toutes les organisations ci-dessous sont fictives. Les cartes montrent comment présenter des fonctions, des dates et une ligne de résultat pour chacune.</p>
+  </header>
+  <div class="story-grid">
+    <article class="story-card"><span class="story-card-eyebrow">Valcourt Research · depuis 2021</span><h3 class="story-card-title">Chercheuse indépendante</h3><p class="story-card-body">Dirige une activité individuelle : notes de recherche, courts rapports et relectures de documentation pour des équipes de recherche.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Northfield University Press · 2018–2021</span><h3 class="story-card-title">Éditrice technique</h3><p class="story-card-body">A édité des chapitres de méthodes et des annexes logicielles pour que chaque affirmation renvoie à une source ou à un test.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Open Data Standards Group · 2016–2018</span><h3 class="story-card-title">Éditrice de groupe de travail</h3><p class="story-card-body">A tenu les comptes rendus, la liste des tickets et le guide de lecture d’une spécification de données d’exemple.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Harbour Lab · 2014–2016</span><h3 class="story-card-title">Ingénieure en logiciels de recherche</h3><p class="story-card-body">A écrit et documenté les outils d’analyse de trois études d’exemple.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Riverside College · 2012–2014</span><h3 class="story-card-title">Assistante d’enseignement</h3><p class="story-card-body">A animé les travaux pratiques hebdomadaires d’analyse reproductible en deuxième année.</p></article>
+  </div>
+  <p class="career-earlier">Auparavant : assistante de bibliothèque et rédactrice bénévole de documentation pour de petits projets libres (exemple).</p>
+</section>
+
+<section class="narrative-section alt" aria-labelledby="about-credentials" data-reveal>
+  <div class="narrative-wrap">
+    <div>
+      <p class="narrative-eyebrow">Références</p>
+      <h2 id="about-credentials" class="narrative-head">Formation, langues et adhésions.</h2>
+      <dl class="author-ids">
+        <dt>Formation</dt>
+        <dd>Master en sciences de l’information (exemple)<br />Licence de mathématiques (exemple)</dd>
+        <dt>Langues</dt>
+        <dd>Anglais (langue maternelle)<br />Français (courant, usage professionnel)</dd>
+        <dt>Adhésions</dt>
+        <dd>Membre d’une société de rédaction technique (exemple)<br />Contributrice d’un groupe de normes de données ouvertes (exemple)</dd>
+        <dt>Formations suivies</dt>
+        <dd>Gestion des données de recherche (cours d’exemple)<br />Documentation accessible (cours d’exemple)</dd>
+      </dl>
+    </div>
   </div>
 </section>
 
@@ -201,26 +237,81 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">La recherche</p>
-      <h2 id="about-research" class="narrative-head">Chaque article est daté, sourcé et relu.</h2>
+      <h2 id="about-research" class="narrative-head">Chaque note datée, sourcée et relue.</h2>
       <div class="narrative-body">
-        <p>Les notes de recherche indiquent leurs sources et une date de dernière relecture, pour que chacun sache si elles sont à jour.</p>
+        <p>Les notes de recherche indiquent leurs sources et une date de dernière relecture, pour que le lecteur sache si elles sont à jour. Les rapports plus longs rassemblent ces notes en un seul argument, avec un résumé en langage clair en tête.</p>
       </div>
       <a class="pill" href="/fr/recherche/index.html">Parcourir la recherche ›</a>
     </div>
     <figure class="narrative-visual">
-      <img src="https://cloudcdn.pro/stocks/images/maxim-hopman-fiXLQXAhCfk-640.webp" alt="Motif lumineux abstrait." width="480" height="480" loading="lazy" decoding="async" />
+      <img src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" alt="Équations manuscrites sur une feuille de papier." width="480" height="480" loading="lazy" decoding="async" />
     </figure>
   </div>
 </section>
 
-<section class="story-cta" aria-labelledby="about-onward" data-reveal>
-  <header class="story-head">
-    <p class="story-eyebrow">Ailleurs</p>
-    <h2 id="about-onward" class="story-title">Trois points de départ.</h2>
-  </header>
-  <div class="story-grid">
-    <a class="story-card" href="/fr/articles/index.html"><span class="story-card-eyebrow">Écriture</span><h3 class="story-card-title">Articles</h3><p class="story-card-body">Essais et notes, les plus récents d'abord.</p><span class="story-card-link">Ouvrir</span></a>
-    <a class="story-card" href="/fr/speaking/index.html"><span class="story-card-eyebrow">Conférences</span><h3 class="story-card-title">Interventions</h3><p class="story-card-body">Sujets, formats et événements passés.</p><span class="story-card-link">Ouvrir</span></a>
-    <a class="story-card" href="/fr/contact/index.html"><span class="story-card-eyebrow">Contact</span><h3 class="story-card-title">Prendre contact</h3><p class="story-card-body">Une courte note avec un peu de contexte aide.</p><span class="story-card-link">Ouvrir</span></a>
+<section class="narrative-section" aria-labelledby="about-output" data-reveal>
+  <div class="narrative-wrap">
+    <div>
+      <p class="narrative-eyebrow">Les réalisations</p>
+      <h2 id="about-output" class="narrative-head">De petits outils, documentés pour leur prochain mainteneur.</h2>
+      <div class="narrative-body">
+        <p>Les logiciels de ce site sont écrits pour la recherche et documentés pour qu’une autre personne puisse les lancer dès son premier jour : une page de démarrage, une référence générée depuis le code et quelques recettes commentées.</p>
+      </div>
+      <a class="pill" href="/fr/projets/index.html">Voir les projets ›</a>
+    </div>
+    <figure class="narrative-visual">
+      <img src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" alt="Code source sur un éditeur à fond sombre." width="480" height="480" loading="lazy" decoding="async" />
+    </figure>
   </div>
 </section>
+
+<section class="about-brand-rail" aria-label="Organisations d’exemple avec lesquelles Nora a travaillé" data-reveal>
+  <p class="about-brand-rail-label">A travaillé avec (exemple)</p>
+  <div class="brands">
+    <span class="brand-chip">Northfield University Press</span>
+    <span class="brand-chip">Open Data Standards Group</span>
+    <span class="brand-chip">Harbour Lab</span>
+    <span class="brand-chip">Riverside College</span>
+  </div>
+</section>
+
+<section class="narrative-section alt" aria-labelledby="about-speaking" data-reveal>
+  <div class="narrative-wrap">
+    <div>
+      <p class="narrative-eyebrow">Conférences et événements</p>
+      <h2 id="about-speaking" class="narrative-head">Conférences, ateliers et cours invités.</h2>
+      <div class="narrative-body">
+        <p>De courtes conférences sur la documentation du comportement des logiciels, des ateliers d’une demi-journée sur la lecture des normes et des cours invités à l’université. Chaque résumé et chaque format figurent sur la page des conférences.</p>
+      </div>
+      <a class="pill" href="/fr/speaking/index.html">Voir les conférences ›</a>
+    </div>
+    <figure class="narrative-visual">
+      <img src="https://cloudcdn.pro/stocks/images/nicolas-lysandrou-kDRYBXWFRTI-640.webp" alt="Visiteurs dans un hall lumineux sous une verrière." width="480" height="480" loading="lazy" decoding="async" />
+    </figure>
+  </div>
+</section>
+
+<section class="story-cta" aria-labelledby="about-next" data-reveal>
+  <header class="story-head">
+    <p class="story-eyebrow">Et ensuite</p>
+    <h2 id="about-next" class="story-title">Trois points de départ.</h2>
+  </header>
+  <div class="story-grid">
+    <a class="story-card" href="/fr/bibliotheque/index.html"><span class="story-card-eyebrow">Lire</span><h3 class="story-card-title">Analyses</h3><p class="story-card-body">Articles, publications, études de cas et conférences au même endroit.</p><span class="story-card-link">Parcourir</span></a>
+    <a class="story-card" href="/fr/sujets/index.html"><span class="story-card-eyebrow">Explorer</span><h3 class="story-card-title">Sujets</h3><p class="story-card-body">Cinq thèmes, de l’écriture en public à l’enseignement.</p><span class="story-card-link">Explorer</span></a>
+    <a class="story-card" href="/fr/contact/index.html"><span class="story-card-eyebrow">Contact</span><h3 class="story-card-title">Écrivez-nous</h3><p class="story-card-body">Recherche, relecture ou conférence : un court message avec un peu de contexte suffit.</p><span class="story-card-link">Commencer</span></a>
+  </div>
+</section>
+
+<details class="about-identifiers">
+  <summary>Identifiants et réutilisation</summary>
+  <dl class="author-ids">
+    <dt>ORCID iD</dt>
+    <dd>0000-0000-0000-0000 (exemple)</dd>
+    <dt>Projets</dt>
+    <dd><a href="/fr/projets/index.html">Tous les projets du site</a></dd>
+    <dt>Charte éditoriale</dt>
+    <dd><a href="/fr/editorial/index.html">Comment les articles sont sourcés et relus</a></dd>
+  </dl>
+  <p>Les identifiants ci-dessus sont des exemples. Remplacez-les par votre ORCID iD, votre hébergeur de code et vos profils, et précisez sous quelle licence vos textes peuvent être réutilisés.</p>
+</details>

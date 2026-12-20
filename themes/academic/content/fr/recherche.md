@@ -3,11 +3,15 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Recherche : publications et rapports | Academic"
-name: "Recherche : publications et rapports"
+title: "Recherche : publications et rapports | Academic"
+name: "Recherche : publications et rapports"
 subtitle: "Publications et rapports, chacun avec un court résumé."
 description: "Les publications et rapports de Nora Valcourt sur la documentation du logiciel et des normes, chacun résumé, avec des réponses sur la manière de les citer."
 layout: "papers"
+crumb_label: "Recherche"
+crumb_url: "/fr/recherche/index.html"
+crumb_section_url: "/fr/bibliotheque/index.html"
+crumb_section_label: "Analyses"
 permalink: "https://example.com/fr/recherche/"
 url: "https://example.com/academic/fr/recherche/"
 id: "https://example.com/fr/recherche/"
@@ -35,13 +39,13 @@ faq_entities: "[\u007b\"@type\":\"Question\",\"name\":\"Quel type de recherche e
 atom_link: "https://example.com/fr/recherche/rss.xml"
 item_guid: "https://example.com/fr/recherche/rss.xml"
 item_link: "https://example.com/fr/recherche/rss.xml"
-item_title: "Recherche : publications et rapports | Academic"
+item_title: "Recherche : publications et rapports | Academic"
 item_description: "Les publications et rapports de Nora Valcourt sur la documentation du logiciel et des normes, chacun résumé, avec des réponses sur la manière de les citer."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Recherche"
-twitter_title: "Recherche : publications et rapports | Academic"
+twitter_title: "Recherche : publications et rapports | Academic"
 twitter_description: "Les publications et rapports de Nora Valcourt sur la documentation du logiciel et des normes, chacun résumé, avec des réponses sur la manière de les citer."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
@@ -180,20 +184,80 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="books-shelf">
 <article class="book book-no-cover">
 <div class="book-body">
-<p class="book-eyebrow">PUBLICATION D'EXEMPLE · RAPPORT</p>
-<h2 class="book-title"><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Mettre par écrit ce que fait un système">Mettre par écrit ce que fait un système</a></h2>
-<p class="book-meta"><time datetime="2026-01-01">2026</time> &middot; Éditeur d'exemple</p>
-<p class="book-excerpt">Un court rapport sur la documentation du comportement d'un logiciel, pour que d'autres puissent le vérifier.</p>
-<p class="book-actions"><a class="pill primary no-chev" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Lire le résumé</a></p>
+<p class="book-eyebrow">RAPPORT D’EXEMPLE · LOGICIELS DE RECHERCHE</p>
+<h2 class="book-title"><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Écrire ce que fait un système">Écrire ce que fait un système : documenter le comportement des logiciels de recherche</a></h2>
+<p class="book-meta"><time datetime="2026-03-02">Mars 2026</time> &middot; Éditeur d’exemple</p>
+<p class="book-meta book-meta-faint">Anglais · PDF · 24 pages · Fichier d’exemple</p>
+<p class="book-excerpt">Un court rapport sur la documentation du comportement d’un logiciel, pour que d’autres puissent le vérifier : quoi écrire, où le conserver et comment un relecteur confronte chaque affirmation au code.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Lire le résumé</a> <a class="pill ghost no-chev" href="/fr/publications/index.html">Toutes les publications</a></p>
 </div>
 </article>
 <article class="book book-no-cover">
 <div class="book-body">
-<p class="book-eyebrow">PUBLICATION D'EXEMPLE · NOTE</p>
-<h2 class="book-title"><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" title="Petites notes, longues archives">Petites notes, longues archives</a></h2>
-<p class="book-meta"><time datetime="2026-02-01">2026</time> &middot; Autoédition</p>
-<p class="book-excerpt">Une note de recherche sur la façon dont des notes datées et sourcées forment des archives utiles.</p>
-<p class="book-actions"><a class="pill primary no-chev" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Lire le résumé</a></p>
+<p class="book-eyebrow">NOTE D’EXEMPLE · NORMES OUVERTES</p>
+<h2 class="book-title"><a href="/fr/sujets/index.html#standards" title="Lire une norme sans s’y perdre">Lire une norme sans s’y perdre : la méthode de la liste de contrôle</a></h2>
+<p class="book-meta"><time datetime="2026-01-19">Janvier 2026</time> &middot; Autoédité</p>
+<p class="book-meta book-meta-faint">Français · HTML · 12 minutes · Lecture libre</p>
+<p class="book-excerpt">Une note de recherche pour transformer une spécification en liste de contrôle testable par une équipe, avec un exemple conforme et un exemple non conforme pour chaque exigence.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/fr/sujets/index.html#standards">Lire la note</a> <a class="pill ghost no-chev" href="/fr/etudes-de-cas/index.html">Voir la méthode appliquée</a></p>
+</div>
+</article>
+</div>
+
+<header class="newsroom-section-head"><p class="newsroom-kicker">NOTES DE RECHERCHE</p><h2>Recherches et analyses récentes</h2></header>
+<div class="newsroom-grid newsroom-grid-tight">
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" tabindex="-1" aria-label="Notes sur l’écriture en public"><img alt="" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">NOTE DE RECHERCHE · ÉCRITURE</span>
+<h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l’écriture en public</a></h3>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Pourquoi une note datée et sourcée, écrite le jour même, survit à l’essai soigné qui ne paraît jamais.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/sujets/index.html#methods" tabindex="-1" aria-label="Une note par expérience"><img alt="" src="https://cloudcdn.pro/stocks/images/ryan-kim-qYbMxJaMIhY-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">NOTE DE RECHERCHE · MÉTHODES</span>
+<h3><a href="/fr/sujets/index.html#methods">Une note par expérience</a></h3>
+<p class="newsroom-meta"><time datetime="2026-04-07">7 avril 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Une méthode d’exemple pour les cahiers de laboratoire : une entrée datée, un jeu d’étiquettes fixe et un lien hebdomadaire vers les données.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/sujets/index.html#software" tabindex="-1" aria-label="Une référence générée depuis le code"><img alt="" src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">NOTE DE RECHERCHE · LOGICIELS</span>
+<h3><a href="/fr/sujets/index.html#software">Une référence générée depuis le code</a></h3>
+<p class="newsroom-meta"><time datetime="2026-03-16">16 mars 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Générer les pages de référence à partir des commentaires du code, et les trois pages qu’il faut encore écrire à la main.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/sujets/index.html#standards" tabindex="-1" aria-label="Dates, heures et fuseaux dans les fichiers de données"><img alt="" src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">NOTE DE RECHERCHE · NORMES</span>
+<h3><a href="/fr/sujets/index.html#standards">Dates, heures et fuseaux dans les fichiers de données</a></h3>
+<p class="newsroom-meta"><time datetime="2026-02-23">23 février 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Une lecture d’exemple d’une norme de dates et d’heures, avec les cinq erreurs les plus fréquentes dans les jeux de données partagés.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/sujets/index.html#teaching" tabindex="-1" aria-label="Enseigner l’analyse reproductible en un semestre"><img alt="" src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">NOTE DE RECHERCHE · ENSEIGNEMENT</span>
+<h3><a href="/fr/sujets/index.html#teaching">Enseigner l’analyse reproductible en un semestre</a></h3>
+<p class="newsroom-meta"><time datetime="2026-02-02">2 février 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Ce qu’un cours de travaux pratiques de dix semaines peut couvrir, et la seule habitude que les étudiants gardent ensuite.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/fr/sujets/index.html#writing" tabindex="-1" aria-label="Corriger au grand jour"><img alt="" src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">NOTE DE RECHERCHE · ÉCRITURE</span>
+<h3><a href="/fr/sujets/index.html#writing">Corriger au grand jour</a></h3>
+<p class="newsroom-meta"><time datetime="2026-01-12">12 janvier 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Comment corriger une note publiée pour que les lecteurs voient ce qui a changé, quand et pourquoi.</p>
 </div>
 </article>
 </div>

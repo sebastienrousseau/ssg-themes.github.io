@@ -1,4 +1,7 @@
 {{#extends "base"}}
+{{#block "styles"}}{{#if crumb_section_label}}      .crumbs li{min-height:44px}
+      .crumbs a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+{{/if}}{{/block}}
 {{#block "main"}}
 {{> partials/crumbs}}        <section class="ap-hero">
       <h1>{{name}}</h1>

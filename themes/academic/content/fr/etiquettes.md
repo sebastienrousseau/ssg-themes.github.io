@@ -3,11 +3,17 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Étiquettes : le vocabulaire des articles | Academic"
-name: "Étiquettes des articles"
-subtitle: "Un petit vocabulaire choisi."
-description: "La courte liste d'étiquettes sous laquelle chaque article du site de Nora Valcourt est classé : écriture, recherche, projets et conférences."
+title: "Étiquettes : le vocabulaire des articles | Academic"
+name: "Étiquettes"
+subtitle: "Le vocabulaire fixe sous lequel chaque article est classé."
+description: "La courte liste d'étiquettes sous laquelle chaque article du site de Nora Valcourt est classé : écriture, recherche, projets et conférences."
 layout: "page"
+tag_toggle_hide: "masquer"
+tag_toggle_show: "voir"
+crumb_label: "Étiquettes"
+crumb_url: "/fr/etiquettes/index.html"
+crumb_section_url: "/fr/sujets/index.html"
+crumb_section_label: "Sujets"
 permalink: "https://example.com/fr/etiquettes/"
 url: "https://example.com/academic/fr/etiquettes/"
 id: "https://example.com/fr/etiquettes/"
@@ -33,14 +39,14 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/etiquettes/rss.xml"
 item_guid: "https://example.com/fr/etiquettes/rss.xml"
 item_link: "https://example.com/fr/etiquettes/rss.xml"
-item_title: "Étiquettes : le vocabulaire des articles | Academic"
-item_description: "La courte liste d'étiquettes sous laquelle chaque article du site de Nora Valcourt est classé : écriture, recherche, projets et conférences."
+item_title: "Étiquettes : le vocabulaire des articles | Academic"
+item_description: "La courte liste d'étiquettes sous laquelle chaque article du site de Nora Valcourt est classé : écriture, recherche, projets et conférences."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Étiquettes"
-twitter_title: "Étiquettes : le vocabulaire des articles | Academic"
-twitter_description: "La courte liste d'étiquettes sous laquelle chaque article du site de Nora Valcourt est classé : écriture, recherche, projets et conférences."
+twitter_title: "Étiquettes : le vocabulaire des articles | Academic"
+twitter_description: "La courte liste d'étiquettes sous laquelle chaque article du site de Nora Valcourt est classé : écriture, recherche, projets et conférences."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/etiquettes/"
@@ -173,24 +179,31 @@ ui_topics: 'Sujets'
 rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
-<img alt="Une façade de fenêtres en verre bleu." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-1200.webp" width="1200" height="742" class="img-fluid clearfix" loading="lazy" decoding="async" />
 
-Chaque article est classé sous un petit vocabulaire fixe, si bien qu’une étiquette garde toujours le même sens. Un site construit avec ce thème peut aussi générer cette page à partir de sa propre taxonomie.
-
-## écriture
-
-Essais, notes et conseils de relecture. Classé ici : [Notes sur l’écriture en public](/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html).
-
-## recherche
-
-Publications, rapports et les notes qui les précèdent. Voir [Recherche](/fr/recherche/index.html).
-
-## projets
-
-Les outils, leur documentation et les études de cas qui en parlent. Voir [Projets](/fr/projets/index.html) et [Études de cas](/fr/etudes-de-cas/index.html).
-
-## conférences
-
-Résumés, diapositives et notes d’événements. Voir [Conférences](/fr/speaking/index.html).
-
-Une nouvelle étiquette n’apparaît que lorsqu’au moins trois textes en ont besoin ; d’ici là, la page des [sujets](/fr/sujets/index.html) assure le regroupement.
+<img alt="Façade d’immeuble aux fenêtres de verre bleu." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-1200.webp" width="1200" height="742" class="img-fluid clearfix" loading="lazy" decoding="async" />
+<p class="deck">Chaque article est classé sous un petit vocabulaire fixe, pour qu’une étiquette ait toujours le même sens. Parcourez par groupe, par étiquette à la une, ou ouvrez une étiquette pour voir ce qu’elle contient. Un site bâti sur ce thème peut générer cette page depuis sa propre taxonomie.</p>
+<nav aria-label="Groupes d’étiquettes" class="tag-pillar-grid">
+<a href="#pillar-writing" class="tag-pillar-card"><p class="eyebrow">Écriture</p><p class="tag-pillar-count"><strong>1 étiquette</strong> · 3 contenus</p><p>Essais, notes, conseils de rédaction et la charte qui les encadre.</p></a>
+<a href="#pillar-research" class="tag-pillar-card"><p class="eyebrow">Recherche</p><p class="tag-pillar-count"><strong>1 étiquette</strong> · 3 contenus</p><p>Publications, rapports et les notes datées qui les fondent.</p></a>
+<a href="#pillar-projects" class="tag-pillar-card"><p class="eyebrow">Projets</p><p class="tag-pillar-count"><strong>1 étiquette</strong> · 3 contenus</p><p>Les outils, leur documentation et les études de cas qui les racontent.</p></a>
+<a href="#pillar-talks" class="tag-pillar-card"><p class="eyebrow">Conférences</p><p class="tag-pillar-count"><strong>1 étiquette</strong> · 2 contenus</p><p>Résumés, diapositives et notes des événements.</p></a>
+</nav>
+<section aria-labelledby="featured-heading" class="tag-featured"><h2 id="featured-heading">Étiquettes à la une</h2><nav class="tag-featured-grid" aria-label="Liste des étiquettes à la une">
+<a href="#tag-writing" class="tag-featured-card"><strong>écriture</strong><span class="meta">3 contenus</span></a>
+<a href="#tag-research" class="tag-featured-card"><strong>recherche</strong><span class="meta">3 contenus</span></a>
+<a href="#tag-projects" class="tag-featured-card"><strong>projets</strong><span class="meta">3 contenus</span></a>
+<a href="#tag-talks" class="tag-featured-card"><strong>conférences</strong><span class="meta">2 contenus</span></a>
+</nav></section>
+<section id="pillar-writing" class="tag-pillar-section"><h2>Écriture</h2><p class="deck">Essais, notes, conseils de rédaction et la charte qui les encadre.</p><ul class="tag-list">
+<li id="tag-writing"><strong>écriture</strong> <span class="meta">3 contenus</span><p>Essais, notes et conseils de rédaction.</p><details class="tag-posts"><summary>3 contenus</summary><ul><li><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l’écriture en public</a> <time datetime="2026-05-11">2026-05-11</time></li><li><a href="/fr/editorial/index.html">Charte éditoriale</a> <time datetime="2026-01-15">2026-01-15</time></li><li><a href="/fr/articles/index.html">Tous les articles</a> <time datetime="2026-05-11">2026-05-11</time></li></ul></details></li>
+</ul></section>
+<section id="pillar-research" class="tag-pillar-section"><h2>Recherche</h2><p class="deck">Publications, rapports et les notes datées qui les fondent.</p><ul class="tag-list">
+<li id="tag-research"><strong>recherche</strong> <span class="meta">3 contenus</span><p>Publications, rapports et notes de recherche.</p><details class="tag-posts"><summary>3 contenus</summary><ul><li><a href="/fr/recherche/index.html">Recherche : publications et notes</a> <time datetime="2026-03-02">2026-03-02</time></li><li><a href="/fr/publications/index.html">Toutes les publications</a> <time datetime="2026-03-02">2026-03-02</time></li><li><a href="/fr/sujets/index.html#methods">Méthodes de recherche</a> <time datetime="2026-04-07">2026-04-07</time></li></ul></details></li>
+</ul></section>
+<section id="pillar-projects" class="tag-pillar-section"><h2>Projets</h2><p class="deck">Les outils, leur documentation et les études de cas qui les racontent.</p><ul class="tag-list">
+<li id="tag-projects"><strong>projets</strong> <span class="meta">3 contenus</span><p>Logiciels de recherche et leur documentation.</p><details class="tag-posts"><summary>3 contenus</summary><ul><li><a href="/fr/projets/index.html">Projets</a> <time datetime="2026-02-01">2026-02-01</time></li><li><a href="/fr/projets-a-la-une/index.html">Projet à la une</a> <time datetime="2026-02-01">2026-02-01</time></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a> <time datetime="2026-02-01">2026-02-01</time></li></ul></details></li>
+</ul></section>
+<section id="pillar-talks" class="tag-pillar-section"><h2>Conférences</h2><p class="deck">Résumés, diapositives et notes des événements.</p><ul class="tag-list">
+<li id="tag-talks"><strong>conférences</strong> <span class="meta">2 contenus</span><p>Conférences, ateliers et cours invités.</p><details class="tag-posts"><summary>2 contenus</summary><ul><li><a href="/fr/speaking/index.html">Conférences</a> <time datetime="2026-01-20">2026-01-20</time></li><li><a href="/fr/sujets/index.html#teaching">Enseignement et conférences</a> <time datetime="2026-01-20">2026-01-20</time></li></ul></details></li>
+</ul></section>
+<p>Une nouvelle étiquette n’est ajoutée que lorsque trois contenus au moins en ont besoin ; d’ici là, la page des <a href="/fr/sujets/index.html">sujets</a> se charge du regroupement.</p>

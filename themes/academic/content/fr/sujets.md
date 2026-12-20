@@ -3,11 +3,12 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Sujets : écriture, recherche et projets | Academic"
-name: "Sujets : tout, par thème"
+title: "Sujets : de l’écriture à l’enseignement | Academic"
+name: "Sujets : tout, par thème"
 subtitle: "Tout, regroupé par sujet."
-description: "Le travail de Nora Valcourt regroupé par sujet : notes et essais sur l'écriture, rapports et publications, outils et leur documentation."
+description: "Le travail de Nora Valcourt en cinq thèmes : écrire en public, méthodes de recherche, logiciels de recherche, normes et enseignement."
 layout: "page"
+page_no_hero: "true"
 permalink: "https://example.com/fr/sujets/"
 url: "https://example.com/academic/fr/sujets/"
 id: "https://example.com/fr/sujets/"
@@ -33,14 +34,14 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/sujets/rss.xml"
 item_guid: "https://example.com/fr/sujets/rss.xml"
 item_link: "https://example.com/fr/sujets/rss.xml"
-item_title: "Sujets : écriture, recherche et projets | Academic"
-item_description: "Le travail de Nora Valcourt regroupé par sujet : notes et essais sur l'écriture, rapports et publications, outils et leur documentation."
+item_title: "Sujets : de l’écriture à l’enseignement | Academic"
+item_description: "Le travail de Nora Valcourt en cinq thèmes : écrire en public, méthodes de recherche, logiciels de recherche, normes et enseignement."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Sujets"
-twitter_title: "Sujets : écriture, recherche et projets | Academic"
-twitter_description: "Le travail de Nora Valcourt regroupé par sujet : notes et essais sur l'écriture, rapports et publications, outils et leur documentation."
+twitter_title: "Sujets : de l’écriture à l’enseignement | Academic"
+twitter_description: "Le travail de Nora Valcourt en cinq thèmes : écrire en public, méthodes de recherche, logiciels de recherche, normes et enseignement."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/sujets/"
@@ -173,22 +174,58 @@ ui_topics: 'Sujets'
 rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
-On arrive souvent avec une question plutôt qu’avec un titre. Les sujets ci-dessous regroupent chaque texte du site, pour suivre un même fil d’une note courte jusqu’à une publication complète.
 
-## Écrire en public
+<section class="newsroom topic-hub">
+<nav aria-label="Fil d’Ariane" class="topic-breadcrumb"><a href="/fr/index.html">Accueil</a> &middot; <span aria-current="page">Sujets</span></nav>
+<header class="newsroom-section-head topic-hub-head" data-reveal>
+<p class="newsroom-kicker">THÈMES</p>
+<h1>Sujets</h1>
+<p class="topic-lede">Les lecteurs arrivent souvent avec une question plutôt qu’avec un titre. Les cinq thèmes ci-dessous regroupent tous les contenus du site, pour suivre un fil d’une courte note à une publication complète.</p>
+<p class="topic-glossary">Vous cherchez un mot plutôt qu’un thème ? La <a href="/fr/etiquettes/index.html">page des étiquettes</a> présente le vocabulaire fixe sous lequel chaque article est classé.</p>
+<nav class="topic-chips" aria-label="Aller à un thème"><a class="topic-chip" href="#writing">Écrire en public</a><a class="topic-chip" href="#methods">Méthodes de recherche</a><a class="topic-chip" href="#software">Logiciels de recherche</a><a class="topic-chip" href="#standards">Normes et spécifications</a><a class="topic-chip" href="#teaching">Enseignement et conférences</a></nav>
+</header>
 
-Publier un travail en cours : notes datées, premiers lecteurs et corrections faites au grand jour. Commencez par les [Notes sur l’écriture en public](/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html), puis les [principes éditoriaux](/fr/editorial/index.html) qui encadrent chaque article.
+<section class="proof-rail topic-proof" aria-label="Les sujets en bref"><div class="kpi-cell"><span class="kpi-cell-value">5</span><span class="kpi-cell-label">Thèmes</span></div><div class="kpi-cell"><span class="kpi-cell-value">12</span><span class="kpi-cell-label">Points de départ</span></div><div class="kpi-cell"><span class="kpi-cell-value">4</span><span class="kpi-cell-label">Étiquettes</span></div></section>
 
-## Documenter le comportement d’un logiciel
+<section class="topic-pillar" id="writing" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">THÈME</p><h2>Écrire en public</h2><p class="topic-pillar-lede">Publier un travail en cours : notes datées, premiers lecteurs et corrections faites au grand jour.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" tabindex="-1" aria-label="Notes sur l’écriture en public"><img src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">ÉCRITURE · ARTICLE</span><h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l’écriture en public</a></h3><p class="newsroom-excerpt">Une année de brouillons ouverts, et ce qui a changé quand chaque note a porté une date.</p><p class="newsroom-meta">Commencer ici</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/editorial/index.html" tabindex="-1" aria-label="Charte éditoriale"><img src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">ÉCRITURE · CHARTE</span><h3><a href="/fr/editorial/index.html">Charte éditoriale</a></h3><p class="newsroom-excerpt">Comment chaque article est sourcé, daté, relu et corrigé.</p><p class="newsroom-meta">Charte</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/articles/index.html" tabindex="-1" aria-label="Tous les articles"><img src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">ÉCRITURE · ARCHIVES</span><h3><a href="/fr/articles/index.html">Tous les articles</a></h3><p class="newsroom-excerpt">Tous les essais et notes du site, du plus récent au plus ancien.</p><p class="newsroom-meta">Archives</p></div></article>
+</div>
+</section>
 
-Décrire ce que fait un système de façon vérifiable. Le rapport d’exemple de la page [Recherche](/fr/recherche/index.html) et la [documentation d’Example Toolkit](/fr/boite-a-outils-docs/index.html) appliquent la méthode à un outil plausible.
+<section class="topic-pillar" id="methods" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">THÈME</p><h2>Méthodes de recherche</h2><p class="topic-pillar-lede">Notes de laboratoire datées, étiquettes fixes et revue hebdomadaire qui relie chaque résultat à ses données.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/recherche/index.html" tabindex="-1" aria-label="Notes de recherche"><img src="https://cloudcdn.pro/stocks/images/ryan-kim-qYbMxJaMIhY-unsplash-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">MÉTHODES · NOTES</span><h3><a href="/fr/recherche/index.html">Notes de recherche</a></h3><p class="newsroom-excerpt">De courtes notes datées avec leurs sources, matière première de chaque rapport.</p><p class="newsroom-meta">6 notes d’exemple</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/etudes-de-cas/index.html" tabindex="-1" aria-label="Un cahier de laboratoire introuvable"><img src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">MÉTHODES · ÉTUDE DE CAS</span><h3><a href="/fr/etudes-de-cas/index.html">Un cahier de laboratoire introuvable</a></h3><p class="newsroom-excerpt">Comment un groupe a relié chaque figure d’un article à son expérience.</p><p class="newsroom-meta">Étude de cas</p></div></article>
+</div>
+</section>
 
-## Lire et appliquer une norme
+<section class="topic-pillar" id="software" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">THÈME</p><h2>Logiciels de recherche</h2><p class="topic-pillar-lede">De petits outils écrits pour la recherche et documentés pour leur prochain mainteneur.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/projets/index.html" tabindex="-1" aria-label="Projets"><img src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">LOGICIELS · CATALOGUE</span><h3><a href="/fr/projets/index.html">Projets</a></h3><p class="newsroom-excerpt">Chaque outil, avec son état, sa licence et sa documentation.</p><p class="newsroom-meta">Catalogue</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/boite-a-outils-docs/index.html" tabindex="-1" aria-label="Documentation d’Example Toolkit"><img src="https://cloudcdn.pro/stocks/images/rawpixel-com-369782-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">LOGICIELS · DOCUMENTATION</span><h3><a href="/fr/boite-a-outils-docs/index.html">Documentation d’Example Toolkit</a></h3><p class="newsroom-excerpt">La méthode de documentation appliquée à un outil réaliste.</p><p class="newsroom-meta">Documentation</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/suite/index.html" tabindex="-1" aria-label="Logiciel libre"><img src="https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">LOGICIELS · LIBRE</span><h3><a href="/fr/suite/index.html">Logiciel libre</a></h3><p class="newsroom-excerpt">La suite libre derrière les outils, au même endroit.</p><p class="newsroom-meta">Logiciel libre</p></div></article>
+</div>
+</section>
 
-Transformer une spécification en un document qu’une équipe peut tester. Voir la deuxième étude dans [Études de cas](/fr/etudes-de-cas/index.html) et l’atelier décrit sur la page [Conférences](/fr/speaking/index.html).
+<section class="topic-pillar" id="standards" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">THÈME</p><h2>Normes et spécifications</h2><p class="topic-pillar-lede">Transformer une spécification en un référentiel qu’une équipe peut tester.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/recherche/index.html" tabindex="-1" aria-label="Lire une norme sans s’y perdre"><img src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">NORMES · NOTE</span><h3><a href="/fr/recherche/index.html">Lire une norme sans s’y perdre</a></h3><p class="newsroom-excerpt">La méthode de la liste de contrôle, avec un exemple conforme et un exemple non conforme par exigence.</p><p class="newsroom-meta">Note de recherche</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/etudes-de-cas/index.html" tabindex="-1" aria-label="Une norme lue de trois façons"><img src="https://cloudcdn.pro/stocks/images/research-paper-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">NORMES · ÉTUDE DE CAS</span><h3><a href="/fr/etudes-de-cas/index.html">Une norme lue de trois façons</a></h3><p class="newsroom-excerpt">Comment trois équipes ont transformé leurs désaccords en cas de test communs.</p><p class="newsroom-meta">Étude de cas</p></div></article>
+</div>
+</section>
 
-## Logiciels de recherche
-
-De petits outils écrits pour la recherche et documentés pour la personne qui les reprendra. Parcourez le [catalogue des projets](/fr/projets/index.html) et le [portail du logiciel libre](/fr/suite/index.html).
-
-Vous cherchez un mot plutôt qu’un sujet ? La page des [étiquettes](/fr/etiquettes/index.html) donne le vocabulaire sous lequel chaque article est classé.
+<section class="topic-pillar" id="teaching" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">THÈME</p><h2>Enseignement et conférences</h2><p class="topic-pillar-lede">Conférences, ateliers et cours invités, et les notes publiées après chacun.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/speaking/index.html" tabindex="-1" aria-label="Conférences"><img src="https://cloudcdn.pro/stocks/images/nicolas-lysandrou-kDRYBXWFRTI-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">ENSEIGNEMENT · CONFÉRENCES</span><h3><a href="/fr/speaking/index.html">Conférences</a></h3><p class="newsroom-excerpt">Résumés, formats et réservation d’une intervention.</p><p class="newsroom-meta">4 conférences d’exemple</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/fr/playlists/index.html" tabindex="-1" aria-label="Playlists"><img src="https://cloudcdn.pro/stocks/images/sarah-dorweiler-x2Tmfd1-SgA-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">CONCENTRATION · PLAYLISTS</span><h3><a href="/fr/playlists/index.html">Playlists</a></h3><p class="newsroom-excerpt">De la musique pour préparer un cours, corriger des copies ou lire longuement.</p><p class="newsroom-meta">4 playlists d’exemple</p></div></article>
+</div>
+</section>
+</section>

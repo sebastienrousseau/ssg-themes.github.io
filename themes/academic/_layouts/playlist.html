@@ -1,5 +1,7 @@
 {{#extends "base"}}
-{{#block "styles"}}      .playlist-intro{max-width:var(--col-read);margin:0 auto 32px;text-align:center;font-size:var(--fs-body);line-height:1.5;color:var(--ink-mute)}
+{{#block "styles"}}{{#if crumb_section_label}}      .crumbs li{min-height:44px}
+      .crumbs a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;min-width:44px}
+{{/if}}      .playlist-intro{max-width:var(--col-read);margin:0 auto 32px;text-align:center;font-size:var(--fs-body);line-height:1.5;color:var(--ink-mute)}
       .playlist-intro p{margin:0}
       .spotify-frame{border-radius:12px;border:0;display:block;width:100%}
       /* Playlist board: full-bleed genre bands, cover-led cards and a
@@ -259,7 +261,7 @@
         .playlist-platform:hover,.playlist-platform:focus-visible{transform:none}}
 {{/block}}
 {{#block "main"}}
-{{> partials/crumbs}}        <section class="ap-hero pl-topper">
+        <section class="ap-hero pl-topper">
         <div class="pl-aurora" aria-hidden="true"><div class="pl-aurora-wrap"><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div></div>
         <div class="pl-topper-panel">
         <h1>{{#if playlist_heading}}{{playlist_heading}}{{else}}Playlists{{/if}}</h1>
@@ -267,7 +269,7 @@
         <a class="pl-jump" href="#latest">{{#if playlist_jump_label}}{{playlist_jump_label}}{{else}}Hear the latest playlist{{/if}}</a>
         </div>
       </section>
-
+{{> partials/crumbs}}
       <main id="main" class="content ap-section">
         <div class="wrap">
           <div class="playlist-intro" data-reveal>{{!content}}</div>

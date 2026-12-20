@@ -5,9 +5,13 @@
 
 title: "Listes de lecture pour se concentrer | Academic"
 name: "Playlists"
-subtitle: "De la musique pour travailler concentré."
-description: "La musique sur laquelle écrit Nora Valcourt : une liste à la une, des ambiances et des réponses aux questions. Les lecteurs se chargent à la demande."
+subtitle: "Ambient, piano, lo-fi et jazz feutré : quatre playlists d’exemple pour le travail de fond, les longues lectures et les relectures tardives."
+description: "La musique sur laquelle écrit Nora Valcourt : une liste à la une, des ambiances et des réponses aux questions. Les lecteurs se chargent à la demande."
 layout: "playlist"
+crumb_label: "Playlists"
+crumb_url: "/fr/playlists/index.html"
+crumb_section_url: "/fr/sujets/index.html"
+crumb_section_label: "Sujets"
 permalink: "https://example.com/fr/playlists/"
 url: "https://example.com/academic/fr/playlists/"
 id: "https://example.com/fr/playlists/"
@@ -36,13 +40,13 @@ atom_link: "https://example.com/fr/playlists/rss.xml"
 item_guid: "https://example.com/fr/playlists/rss.xml"
 item_link: "https://example.com/fr/playlists/rss.xml"
 item_title: "Listes de lecture pour se concentrer | Academic"
-item_description: "La musique sur laquelle écrit Nora Valcourt : une liste à la une, des ambiances et des réponses aux questions. Les lecteurs se chargent à la demande."
+item_description: "La musique sur laquelle écrit Nora Valcourt : une liste à la une, des ambiances et des réponses aux questions. Les lecteurs se chargent à la demande."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Playlists"
 twitter_title: "Listes de lecture pour se concentrer | Academic"
-twitter_description: "La musique sur laquelle écrit Nora Valcourt : une liste à la une, des ambiances et des réponses aux questions. Les lecteurs se chargent à la demande."
+twitter_description: "La musique sur laquelle écrit Nora Valcourt : une liste à la une, des ambiances et des réponses aux questions. Les lecteurs se chargent à la demande."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/playlists/"
@@ -178,6 +182,8 @@ rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
 
-Quatre playlists d'exemple pour les heures qui ont besoin d'une bande-son : travail de fond, longues lectures et dernières relectures.
+<p>Quatre playlists d’exemple et environ 120 titres, pensées pour les heures qui ont besoin d’une bande-son : travail de fond, longues lectures et relectures tardives.</p>
 
-Les pochettes et les liens de cette page sont des exemples. Remplacez-les par vos propres playlists.
+<p>Ambient et piano quand le travail demande de la patience. Lo-fi et jazz feutré quand il demande de l’élan. Chaque pochette et chaque lien de cette page remplacent vos propres playlists.</p>
+
+<p>Les lecteurs ne se chargent qu’à votre demande : rien n’est récupéré auprès d’un service de musique avant que vous appuyiez sur lecture.</p>

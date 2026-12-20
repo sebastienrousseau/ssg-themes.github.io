@@ -4,10 +4,14 @@
 # figure here is fictional; replace them with your own.
 
 title: "Tags: the vocabulary of every article | Academic"
-name: "Article tags"
-subtitle: "A small, curated vocabulary."
+name: "Tags"
+subtitle: "The fixed vocabulary every article is filed under."
 description: "The short, curated list of tags every article on Nora Valcourt's site is filed under: writing, research, projects and talks."
 layout: "page"
+crumb_label: "Tags"
+crumb_url: "/tags/index.html"
+crumb_section_url: "/topics/index.html"
+crumb_section_label: "Topics"
 permalink: "https://example.com/tags/"
 url: "https://example.com/academic/tags/"
 id: "https://example.com/tags/"
@@ -142,24 +146,31 @@ fr_current: ''
 announce_text: 'Read the Example Toolkit guide'
 announce_url: '/toolkit-docs/index.html'
 ---
+
 <img alt="A building facade of blue glass windows." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-1200.webp" width="1200" height="742" class="img-fluid clearfix" loading="lazy" decoding="async" />
-
-Every article is filed under a small, fixed vocabulary, so a tag always means the same thing. A site built from this theme can generate this page from its own taxonomy instead.
-
-## writing
-
-Essays, notes and editing advice. Filed here: [Notes on writing in public](/2026-05-11-notes-on-writing-in-public/index.html).
-
-## research
-
-Papers, reports and the notes behind them. See [Research](/research/index.html).
-
-## projects
-
-Tools, their documentation and the case studies about them. See [Projects](/projects/index.html) and [Case studies](/case-studies/index.html).
-
-## talks
-
-Abstracts, slides and notes from events. See [Speaking](/speaking/index.html).
-
-A new tag is added only when at least three pieces need it; until then, the [topics](/topics/index.html) page does the grouping.
+<p class="deck">Every article is filed under a small, fixed vocabulary, so a tag always means the same thing. Browse by subject group, by featured tag, or open a tag to see what is filed under it. A site built from this theme can generate this page from its own taxonomy.</p>
+<nav aria-label="Tag groups" class="tag-pillar-grid">
+<a href="#pillar-writing" class="tag-pillar-card"><p class="eyebrow">Writing</p><p class="tag-pillar-count"><strong>1 tag</strong> · 3 items</p><p>Essays, notes, editing advice and the policy behind them.</p></a>
+<a href="#pillar-research" class="tag-pillar-card"><p class="eyebrow">Research</p><p class="tag-pillar-count"><strong>1 tag</strong> · 3 items</p><p>Papers, reports and the dated notes behind them.</p></a>
+<a href="#pillar-projects" class="tag-pillar-card"><p class="eyebrow">Projects</p><p class="tag-pillar-count"><strong>1 tag</strong> · 3 items</p><p>Tools, their documentation and the case studies about them.</p></a>
+<a href="#pillar-talks" class="tag-pillar-card"><p class="eyebrow">Talks</p><p class="tag-pillar-count"><strong>1 tag</strong> · 2 items</p><p>Abstracts, slides and notes from events.</p></a>
+</nav>
+<section aria-labelledby="featured-heading" class="tag-featured"><h2 id="featured-heading">Featured tags</h2><nav class="tag-featured-grid" aria-label="Featured tags list">
+<a href="#tag-writing" class="tag-featured-card"><strong>writing</strong><span class="meta">3 items</span></a>
+<a href="#tag-research" class="tag-featured-card"><strong>research</strong><span class="meta">3 items</span></a>
+<a href="#tag-projects" class="tag-featured-card"><strong>projects</strong><span class="meta">3 items</span></a>
+<a href="#tag-talks" class="tag-featured-card"><strong>talks</strong><span class="meta">2 items</span></a>
+</nav></section>
+<section id="pillar-writing" class="tag-pillar-section"><h2>Writing</h2><p class="deck">Essays, notes, editing advice and the policy behind them.</p><ul class="tag-list">
+<li id="tag-writing"><strong>writing</strong> <span class="meta">3 items</span><p>Essays, notes and editing advice.</p><details class="tag-posts"><summary>3 items</summary><ul><li><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public</a> <time datetime="2026-05-11">2026-05-11</time></li><li><a href="/editorial/index.html">Editorial standards</a> <time datetime="2026-01-15">2026-01-15</time></li><li><a href="/articles/index.html">All articles</a> <time datetime="2026-05-11">2026-05-11</time></li></ul></details></li>
+</ul></section>
+<section id="pillar-research" class="tag-pillar-section"><h2>Research</h2><p class="deck">Papers, reports and the dated notes behind them.</p><ul class="tag-list">
+<li id="tag-research"><strong>research</strong> <span class="meta">3 items</span><p>Papers, reports and research notes.</p><details class="tag-posts"><summary>3 items</summary><ul><li><a href="/research/index.html">Research: papers and notes</a> <time datetime="2026-03-02">2026-03-02</time></li><li><a href="/papers/index.html">All papers</a> <time datetime="2026-03-02">2026-03-02</time></li><li><a href="/topics/index.html#methods">Research methods</a> <time datetime="2026-04-07">2026-04-07</time></li></ul></details></li>
+</ul></section>
+<section id="pillar-projects" class="tag-pillar-section"><h2>Projects</h2><p class="deck">Tools, their documentation and the case studies about them.</p><ul class="tag-list">
+<li id="tag-projects"><strong>projects</strong> <span class="meta">3 items</span><p>Research software and its documentation.</p><details class="tag-posts"><summary>3 items</summary><ul><li><a href="/projects/index.html">Projects</a> <time datetime="2026-02-01">2026-02-01</time></li><li><a href="/projects-featured/index.html">Featured project</a> <time datetime="2026-02-01">2026-02-01</time></li><li><a href="/case-studies/index.html">Case studies</a> <time datetime="2026-02-01">2026-02-01</time></li></ul></details></li>
+</ul></section>
+<section id="pillar-talks" class="tag-pillar-section"><h2>Talks</h2><p class="deck">Abstracts, slides and notes from events.</p><ul class="tag-list">
+<li id="tag-talks"><strong>talks</strong> <span class="meta">2 items</span><p>Talks, workshops and guest lectures.</p><details class="tag-posts"><summary>2 items</summary><ul><li><a href="/speaking/index.html">Speaking</a> <time datetime="2026-01-20">2026-01-20</time></li><li><a href="/topics/index.html#teaching">Teaching and talks</a> <time datetime="2026-01-20">2026-01-20</time></li></ul></details></li>
+</ul></section>
+<p>A new tag is added only when at least three pieces need it; until then, the <a href="/topics/index.html">topics</a> page does the grouping.</p>

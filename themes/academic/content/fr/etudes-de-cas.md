@@ -3,11 +3,14 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Études de cas : problème, approche, résultat | Academic"
-name: "Études de cas : problème, approche, résultat"
+title: "Études de cas : problème, approche, résultat | Academic"
+name: "Études de cas : problème, approche, résultat"
 subtitle: "Des projets racontés en peu de mots."
-description: "Les projets de Nora Valcourt racontés en courtes études de cas, toujours sur le même modèle : le problème, ce qui a été construit et ce qui a changé."
+description: "Les projets de Nora Valcourt racontés en courtes études de cas, toujours sur le même modèle : le problème, ce qui a été construit et ce qui a changé."
 layout: "page"
+page_cs_hub: "true"
+page_bare: "true"
+page_no_hero: "true"
 permalink: "https://example.com/fr/etudes-de-cas/"
 url: "https://example.com/academic/fr/etudes-de-cas/"
 id: "https://example.com/fr/etudes-de-cas/"
@@ -33,14 +36,14 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/etudes-de-cas/rss.xml"
 item_guid: "https://example.com/fr/etudes-de-cas/rss.xml"
 item_link: "https://example.com/fr/etudes-de-cas/rss.xml"
-item_title: "Études de cas : problème, approche, résultat | Academic"
-item_description: "Les projets de Nora Valcourt racontés en courtes études de cas, toujours sur le même modèle : le problème, ce qui a été construit et ce qui a changé."
+item_title: "Études de cas : problème, approche, résultat | Academic"
+item_description: "Les projets de Nora Valcourt racontés en courtes études de cas, toujours sur le même modèle : le problème, ce qui a été construit et ce qui a changé."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Études de cas"
-twitter_title: "Études de cas : problème, approche, résultat | Academic"
-twitter_description: "Les projets de Nora Valcourt racontés en courtes études de cas, toujours sur le même modèle : le problème, ce qui a été construit et ce qui a changé."
+twitter_title: "Études de cas : problème, approche, résultat | Academic"
+twitter_description: "Les projets de Nora Valcourt racontés en courtes études de cas, toujours sur le même modèle : le problème, ce qui a été construit et ce qui a changé."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/etudes-de-cas/"
@@ -173,32 +176,41 @@ ui_topics: 'Sujets'
 rss_url: '/fr/rss.xml'
 product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
-## Comment chaque étude de cas est écrite
 
-Chaque étude de cas de ce site suit les trois mêmes parties, pour qu’on puisse les comparer d’un coup d’œil : le problème tel que les personnes concernées le décrivaient, l’approche retenue, et ce qui a changé ensuite. Les trois ci-dessous sont des exemples fictifs du thème Academic.
+<div class="case-study-wrap">
+<section class="cs-stage cs-hero cs-hub-hero" data-stage><figure class="cs-hero-media" aria-hidden="true"><img alt="" src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-1920.webp" loading="eager" fetchpriority="high" decoding="async" width="1600" height="900" /></figure><div class="cs-stage-row"><div class="cs-hero-text"><nav class="cs-breadcrumb" aria-label="Fil d’Ariane"><a href="/fr/index.html">Accueil</a><span aria-hidden="true"> › </span><a href="/fr/bibliotheque/index.html">Analyses</a><span aria-hidden="true"> › </span><a href="/fr/etudes-de-cas/index.html" aria-current="page">Études de cas</a></nav><p class="cs-kicker">ÉTUDES DE CAS</p><h1>Études de cas de recherche : problème, approche, résultat</h1><p class="cs-deck">Trois projets fictifs racontés de la même façon, pour les comparer d’un coup d’œil : le problème tel que les personnes concernées l’ont décrit, l’approche retenue et ce qui a changé ensuite.</p><a class="cs-hero-cta" href="#hub-grid">Lire les études de cas</a></div></div></section>
 
-### Un cahier de laboratoire introuvable
+<section class="cs-stage cs-hub-metrics-bar" data-stage aria-label="En chiffres"><div class="cs-stage-row"><dl class="cs-hub-metrics"><div class="cs-hub-metric"><dt>Études de cas</dt><dd>3</dd></div><div class="cs-hub-metric"><dt>Domaines</dt><dd>3</dd></div><div class="cs-hub-metric"><dt>Structure</dt><dd>1</dd></div><div class="cs-hub-metric"><dt>Fictives, pour la démonstration</dt><dd>100 %</dd></div></dl></div></section>
 
-**Problème.** Un petit groupe de recherche gardait cinq ans de notes dans des documents partagés, sans date ni étiquette, et ne retrouvait plus l’expérience derrière une figure publiée.
+<section class="cs-stage cs-grid-stage" data-stage id="hub-grid"><div class="cs-stage-row"><section class="cs-grid" aria-label="Études de cas">
+<article data-category="methods"><a class="cs-card-media" href="#case-notebook" tabindex="-1" aria-label="Un cahier de laboratoire introuvable"><img alt="" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="800" height="500" /></a><div class="cs-card-body"><p class="cs-card-kicker">MÉTHODES · CAHIERS DE LABORATOIRE</p><h2 class="cs-card-title"><a href="#case-notebook">Un cahier de laboratoire introuvable</a></h2><p class="cs-card-excerpt">Cinq ans de notes non datées, et une figure publiée que personne ne pouvait relier à son expérience.</p></div></article>
+<article data-category="standards"><a class="cs-card-media" href="#case-standard" tabindex="-1" aria-label="Une norme lue de trois façons"><img alt="" src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" loading="lazy" decoding="async" width="800" height="500" /></a><div class="cs-card-body"><p class="cs-card-kicker">NORMES · ÉCHANGE DE DONNÉES</p><h2 class="cs-card-title"><a href="#case-standard">Une norme lue de trois façons</a></h2><p class="cs-card-excerpt">Trois équipes, une norme de données et trois sens pour le même champ obligatoire.</p></div></article>
+<article data-category="software"><a class="cs-card-media" href="#case-tool" tabindex="-1" aria-label="Un outil documenté pour son prochain mainteneur"><img alt="" src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" loading="lazy" decoding="async" width="800" height="500" /></a><div class="cs-card-body"><p class="cs-card-kicker">LOGICIELS · DOCUMENTATION</p><h2 class="cs-card-title"><a href="#case-tool">Un outil documenté pour son prochain mainteneur</a></h2><p class="cs-card-excerpt">Un outil de thèse avec un seul utilisateur capable de le comprendre : son auteur.</p></div></article>
+</section></div></section>
 
-**Approche.** Une note datée par expérience, un jeu fixe d’étiquettes et une revue hebdomadaire pour relier chaque note à ses données.
+<section class="cs-stage cs-body-stage" data-stage aria-label="Les études de cas en détail"><div class="cs-stage-row"><div class="cs-body-main">
+<section id="case-notebook" aria-labelledby="case-notebook-h">
+<p class="cs-card-kicker">ÉTUDE DE CAS 01 · MÉTHODES</p>
+<h2 id="case-notebook-h" class="cs-stage-headline"><span aria-hidden="true">01 · </span>Un cahier de laboratoire introuvable</h2>
+<h3>Problème</h3><p>Un petit groupe de recherche conservait cinq ans de notes dans des documents partagés, sans dates ni étiquettes, et ne retrouvait pas l’expérience derrière une figure publiée.</p>
+<h3>Approche</h3><p>Une note datée par expérience, un jeu d’étiquettes fixe et une revue hebdomadaire pour relier chaque note à ses données.</p>
+<h3>Résultat</h3><p>Avant la soumission de son article suivant, le groupe a pu relier chaque figure à une note et à un jeu de données.</p>
+</section>
+<section id="case-standard" aria-labelledby="case-standard-h">
+<p class="cs-card-kicker">ÉTUDE DE CAS 02 · NORMES</p>
+<h2 id="case-standard-h" class="cs-stage-headline"><span aria-hidden="true">02 · </span>Une norme lue de trois façons</h2>
+<h3>Problème</h3><p>Trois équipes qui mettaient en œuvre la même norme de données ne s’accordaient pas sur le sens d’un champ obligatoire.</p>
+<h3>Approche</h3><p>Un guide de lecture d’une page citant chaque exigence, avec un exemple conforme et un exemple non conforme.</p>
+<h3>Résultat</h3><p>Les désaccords sont devenus des cas de test, validés par les trois équipes en une seule réunion.</p>
+</section>
+<section id="case-tool" aria-labelledby="case-tool-h">
+<p class="cs-card-kicker">ÉTUDE DE CAS 03 · LOGICIELS</p>
+<h2 id="case-tool-h" class="cs-stage-headline"><span aria-hidden="true">03 · </span>Un outil documenté pour son prochain mainteneur</h2>
+<h3>Problème</h3><p>Un outil en ligne de commande écrit pour une thèse n’avait qu’un utilisateur capable de le comprendre : son auteur.</p>
+<h3>Approche</h3><p>Une page de démarrage, une référence générée depuis le code et trois recettes pour les tâches courantes. Le <a href="/fr/projets-a-la-une/index.html">projet à la une</a> présente le détail.</p>
+<h3>Résultat</h3><p>Une deuxième chercheuse a lancé l’outil seule en moins d’une journée.</p>
+</section>
+</div></div></section>
 
-**Résultat.** Avant la soumission de son article suivant, le groupe pouvait rattacher chaque figure à une note et à un jeu de données.
-
-### Une norme lue de trois façons
-
-**Problème.** Trois équipes qui appliquaient la même norme de données ne s’accordaient pas sur le sens d’un champ obligatoire.
-
-**Approche.** Un guide de lecture d’une page, citant chaque exigence avec un exemple conforme et un exemple non conforme.
-
-**Résultat.** Les désaccords sont devenus des cas de test, que les équipes ont validés en une seule réunion.
-
-### Un outil documenté pour la personne qui le reprendra
-
-**Problème.** Un outil en ligne de commande écrit pour une thèse n’avait qu’une utilisatrice qui le comprenait : son autrice.
-
-**Approche.** Une page de démarrage, une référence générée depuis le code et trois recettes pour les tâches courantes. Le [projet à la une](/fr/projets-a-la-une/index.html) en donne le récit complet.
-
-**Résultat.** Un second chercheur a utilisé l’outil seul en une journée.
-
-À lire aussi : les [publications](/fr/recherche/index.html) dont ces projets sont issus, et le [catalogue des projets](/fr/projets/index.html).
+<section class="cs-stage cs-cta" data-stage><div class="cs-stage-row"><p class="cs-stage-no">ENSUITE</p><h2>Vous voulez ce type de dossier pour votre projet ?</h2><p>Relectures de documentation, guides de lecture de normes et méthodes de prise de notes pour les équipes de recherche.</p><a class="cs-cta-btn" href="/fr/contact/index.html">Écrivez-nous</a></div></section>
+</div>
