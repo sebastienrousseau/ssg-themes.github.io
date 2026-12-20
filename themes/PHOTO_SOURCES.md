@@ -4,7 +4,7 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 
 | Theme | Local theme asset | CloudCDN source |
 | --- | --- | --- |
-| Research | `research/images/research-{320,640}.webp`, `research/images/research.webp` | `https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-{320,640,1200}.webp` |
+| Research | `research/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` (hero and page-head ground, CSS) | `https://cloudcdn.pro/stocks/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` |
 | Product | `product/images/motion-{320,640,1200}.webp`, `product/images/motion.webp` | `https://cloudcdn.pro/stocks/images/osman-rana-G7VN8NadjO0-{320,640,1200}.webp` |
 | Investment | `investment/images/architecture.webp` | `https://cloudcdn.pro/stocks/images/tadas-petrokas-ITqpES3TycI-unsplash-1200.webp` |
 | Investment | `investment/images/usa-2661656-{640,1200,1920}.webp` (hero: Charging Bull, Bowling Green, New York; credited in cloudcdn.pro `clients/pain001/v1/images/CREDITS.md` to a Pexels contributor, https://www.pexels.com/photo/2661656/, Pexels License) | `https://cloudcdn.pro/stocks/images/usa-2661656-{640,1200,1920}.webp` |

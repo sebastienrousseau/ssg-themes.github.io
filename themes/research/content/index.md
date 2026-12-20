@@ -2,14 +2,13 @@
 name: "Research"
 short_name: "AT"
 title: "Research: a theme for research and essay publications"
-description: "Publish long-form work in a serif reading column, with visible recent writing and room for research notes and reference material."
+description: "A research and essay theme in a calm blue-hour palette: citation cards, a reading column, dated corrections and recent writing up front."
 keywords: "research, editorial theme, knowledge hub, ssg theme, long-form publishing"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"
 layout: "index"
 language: "en-GB"
-research_alt: "Market data traced as a rising green line on an analyst's screen"
 lang_code: "EN"
 lang_change: "Change language"
 base_path: "/research/"
@@ -22,8 +21,8 @@ label_made_with: "Made with Static Site Generator"
 form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Editorial hub"
-headline: "A theme for writing meant to be read twice"
-lead: "The Research theme is built for research notes, technical essays and reference pages: the kind of writing people arrive at from a search result years after publication."
+headline: "Writing meant to be cited, and read twice"
+lead: "Research is a theme for research notes, technical essays and reference pages: the kind of writing people reach from a search result years after it was published."
 translation_key: "home"
 slug_articles: "articles/"
 slug_papers: "papers/"
@@ -44,6 +43,27 @@ footer_sitemap: "Sitemap"
 footer_licence: "Released under the MIT licence."
 footer_colophon: "Built with Static Site Generator (SSG). WCAG 2.2 AA verified in CI."
 label_recent: "Recent writing"
+hero_cta_primary: "Read the articles"
+hero_cta_secondary: "Browse the papers"
+hero_note: "Research is a fictional hub; every entry on this demo is sample content."
+ev_badge: "Sample citation"
+ev_kind: "Method note"
+ev_title: "Structuring a knowledge hub"
+ev_meta: "Research editorial team · 11 August 2026"
+ev_quote: "A stream is ordered by when you wrote something; a hub is ordered by what a reader needs."
+ev_check_1: "Stable heading and URL"
+ev_check_2: "Machine-readable date"
+ev_check_3: "Dated correction note"
+ev_check_4: "Sources linked inline"
+ev_caption: "How a Research page presents a claim: the quote, its source line and the checks that make it safe to cite."
+recent_eyebrow: "Index"
+label_all_articles: "All articles"
+notes_eyebrow: "About the theme"
+notes_lead: "Design notes on the reading column, the page structure and what Research leaves out on purpose."
+close_title: "Build a hub people can cite"
+close_lead: "Start from the editorial standards, then tell us what you are publishing. Both pages are sample content you can replace."
+close_cta_primary: "Read the standards"
+close_cta_secondary: "Contact the editors"
 card_one_eyebrow: "Method"
 card_one_title: "Structuring a knowledge hub"
 card_one_blurb: "Why a hub needs a spine of durable pages before it needs a feed, and how to tell the two apart."
@@ -61,13 +81,14 @@ label_theme_dark: "Dark"
 
 ## What makes it a reading theme
 
-The body column is set in a serif at a 72-character measure with looser
-leading than the other themes in this suite. Navigation, buttons and table
-headers stay on the interface face, so only the prose carries the serif:
-a distinction that matters once a page runs past a screenful.
+The body column holds a 41.5rem measure, about 70 characters, at a
+line-height of 1.618. Text is set in the system interface face: San
+Francisco on Apple devices, Segoe UI on Windows, Roboto on Android. Nothing
+is downloaded, so the first paint is the final one.
 
-Corners are nearly square, shadows are faint, and there is no accent
-gradient anywhere. The design gets out of the way.
+The palette is a blue hour: navy ink on a pale sky in light mode, pale ink
+on deep navy in dark mode, with one amber lamp kept for the citation badge.
+Every text colour clears WCAG AAA at 7:1, and the build checks it.
 
 ## Structure over feed
 
@@ -81,6 +102,6 @@ get one without you maintaining a second thing.
 
 ## What it is not
 
-The Research theme ships no comment system, no newsletter capture, no share buttons and
-no reading-progress bar. Each of those is a third-party request, a consent
-obligation, or both. Add them deliberately if you need them.
+The Research theme ships no comment system, no newsletter capture, no share
+buttons and no reading-progress bar. Each of those is a third-party request,
+a consent obligation, or both. Add them deliberately if you need them.

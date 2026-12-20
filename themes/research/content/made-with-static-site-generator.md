@@ -2,7 +2,7 @@
 name: "Research"
 short_name: "AT"
 title: "Made with Static Site Generator | Research"
-description: "Research’s method note on its own publishing: Static Site Generator compiles articles, papers and three feeds; Skeletonic sets the serif column."
+description: "Research’s method note on its own publishing: Static Site Generator compiles articles, papers and three feeds; Skeletonic sets the blue-hour column."
 keywords: "research publishing method, static site generator, skeletonic"
 author: "SSG Theme Suite"
 date: "2026-12-20"
@@ -60,7 +60,7 @@ generator's code and history are open in its
 
 ## Presentation
 
-The serif reading column, the citation blocks and the tag pages are styled
+The reading column in the system typeface, the citation card and the tag pages are styled
 with [Skeletonic](https://skeletonic.com/) underneath the Research theme's own rules. The
 gallery's build tests the colour tokens at WCAG AAA in light and dark modes.
 

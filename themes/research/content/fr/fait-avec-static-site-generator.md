@@ -42,10 +42,10 @@ footer_built: "Réalisé avec"
 footer_sitemap: "Plan du site"
 footer_licence: "Publié sous licence MIT."
 footer_colophon: "Réalisé avec Static Site Generator (SSG). Conformité WCAG 2.2 AA vérifiée en intégration continue."
-label_theme: "Theme"
-label_theme_system: "System"
-label_theme_light: "Light"
-label_theme_dark: "Dark"
+label_theme: "Thème"
+label_theme_system: "Système"
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
@@ -62,7 +62,7 @@ l’historique du générateur sont ouverts dans son
 
 ## Présentation
 
-La colonne de lecture en romain, les blocs de citation et les pages de
+La colonne de lecture dans la police du système, la fiche de citation et les pages de
 mots-clés sont mis en forme avec [Skeletonic](https://skeletonic.com/) sous les règles propres
 au thème Research. La construction de la galerie teste les couleurs au
 niveau WCAG AAA en mode clair et en mode sombre.
