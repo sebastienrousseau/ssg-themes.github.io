@@ -70,13 +70,13 @@ fr_current: ''
 ---
 ## What is built in?
 
-- The backend comparison on the [features page](/features/) and the
-  constructor table in the [API guide](/documentation/) use table header
-  cells, so assistive technology reads each value with its column name.
+- The backend table on the [features page](/features/) and the
+  constructor table in the [API guide](/documentation/) use header cells.
+  A screen reader reads each value with its column name.
 - The dice-roll example on the [getting-started page](/getting-started/) is
   plain text in a code block that you can select, copy and zoom.
-- Keyboard users can jump straight to the content with the skip link, open
-  the menu without a mouse, and follow its links even when JavaScript is off.
+- Keyboard users can jump straight to the content with the skip link. They
+  can open the menu without a mouse and follow its links with JavaScript off.
 - Headings follow a strict order inside one main landmark per page.
 - Colours pass AAA contrast ratios in both modes, and tap targets measure at
   least 44 by 44 CSS pixels.

@@ -141,16 +141,16 @@ côte. Laissez la machine au repos pendant la mesure.
 
 ## Le moteur le plus rapide est-il le meilleur ?
 
-Pas à lui seul. La suite de tests soumet la sortie de chaque moteur à des
-batteries de tests statistiques reconnues, et un moteur qui en échoue une
-n'est pas publié. Pour les secrets, seul ChaCha20 convient, quelle que soit
+Pas à lui seul. La suite de tests passe la sortie de chaque moteur aux
+batteries de tests statistiques reconnues. Un moteur qui en rate une ne sort
+pas. Pour les secrets, seul ChaCha20 convient, quelle que soit
 sa vitesse.
 
 ## Comment présenter les chiffres ?
 
 Sous forme de tableau, avec la méthode à côté. Les chiffres ci-dessous sont
-des données d'exemple qui montrent le format ; ce ne sont pas des mesures,
-et seuls ceux de votre machine ont un sens.
+des données d'exemple qui montrent le format. Ce ne sont pas des mesures :
+seuls ceux de votre machine ont un sens.
 
 | Générateur | Temps pour tirer 10⁸ doubles (ms, exemple) |
 | :--- | ---: |

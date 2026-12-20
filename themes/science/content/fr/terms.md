@@ -125,10 +125,10 @@ fr_current: ' aria-current="true"'
 ---
 ## Utiliser la bibliothèque
 
-Science est un logiciel libre sous licence MIT : utilisez-la, modifiez-la
-et livrez-la dans des produits ouverts ou fermés, en conservant la mention
-de copyright et de licence. Elle est fournie sans garantie, y compris sur la
-qualité statistique d'un moteur.
+Science est un logiciel libre sous licence MIT. Utilisez-la, modifiez-la
+et livrez-la dans des produits ouverts ou fermés. Gardez simplement la
+mention de copyright et de licence. Nous ne donnons aucune garantie, pas
+même sur la qualité statistique d'un moteur.
 
 ## Réutiliser ce site
 

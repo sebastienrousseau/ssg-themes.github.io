@@ -131,17 +131,17 @@ cookie et ne charge aucune mesure d'audience.
 
 ## Chez l'hébergeur
 
-Les fichiers statiques sont servis par un hébergeur, qui traite les données
-techniques de toute requête, comme votre adresse IP.
+Un hébergeur sert les fichiers du site. Il traite les données techniques de
+chaque requête, comme votre adresse IP.
 
 ## Quand vous nous écrivez
 
 Le formulaire transmet votre nom, votre adresse e-mail et votre message au
-service de formulaires du site, et les mainteneurs ne s'en servent que pour
-répondre.
+service de formulaires du site. Les mainteneurs ne s'en servent que pour
+vous répondre.
 
 ## Dans votre programme
 
-Science ne fait aucune requête réseau. Quand elle prend sa graine auprès du
-système, elle interroge la source d'entropie locale, et rien de ce qu'elle
-produit ne quitte votre processus sans que votre code l'envoie.
+Science ne fait aucune requête réseau. Pour sa graine, elle interroge la
+source d'entropie locale du système. Rien de ce qu'elle produit ne quitte
+votre processus, sauf si votre code l'envoie.

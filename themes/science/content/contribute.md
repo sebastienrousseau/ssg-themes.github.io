@@ -70,24 +70,24 @@ fr_current: ''
 ---
 ## Propose it first
 
-A new backend or distribution needs an issue before any code. Say which
-paper or reference implementation it follows, so reviewers can compare the
-output.
+Open an issue before you write code for a new backend or distribution. Name
+the paper or the reference code it follows. Reviewers can then check your
+output against it.
 
 ## What a pull request must pass
 
-1. Formatting and the linter report nothing.
-2. Unit tests and documentation examples pass.
-3. A new backend passes the statistical test batteries.
-4. Known-seed tests show that existing seeded sequences are unchanged, or
-   the change is marked as breaking.
-5. Public items carry documentation.
+1. The formatter and the linter find nothing.
+2. Unit tests and the code samples in the docs pass.
+3. A new backend passes the standard batteries of statistical tests.
+4. Fixed-seed tests show that old seeded runs give the same numbers. If they
+   do not, mark the change as breaking.
+5. Every public item has a doc comment.
 
-## Commit style
+## How to write a commit
 
-Conventional Commits, such as `feat(dist): add a gamma distribution`, with
-an imperative subject of at most 50 characters.
+Use Conventional Commits, such as `feat(dist): add a gamma distribution`.
+Keep the subject short, at most 50 characters, and write it as a command.
 
 ## Licence
 
-Everything in Science, contributions included, is under the MIT licence.
+All of Science is under the MIT licence, and so is every contribution.

@@ -126,10 +126,10 @@ fr_current: ' aria-current="true"'
 ---
 - **Une sortie semble biaisée, ou une graine donne d'autres nombres sur une
   autre plateforme :** ouvrez un ticket dans le
-  [dépôt du code source de Science](https://example.com/your-library/source/)
-  avec la graine, le moteur et les deux plateformes.
-- **Le moteur sûr pourrait être prédit :** signalez-le en privé, comme
-  l'explique la [page sécurité](/fr/security/). N'utilisez ni ce formulaire
-  ni un ticket public.
+  [dépôt du code source de Science](https://example.com/your-library/source/).
+  Donnez la graine, le moteur et les deux plateformes.
+- **Quelqu'un pourrait prédire le moteur sûr :** prévenez-nous en privé,
+  comme l'explique la [page sécurité](/fr/security/). N'utilisez ni ce
+  formulaire ni un ticket public.
 - **Tout le reste :** utilisez le formulaire ci-dessous, ou écrivez à
   hello@example.com.

@@ -95,10 +95,9 @@ fn main() {
 ```
 
 With 65,536 points the Halton estimate is 3.14166, an error of 7 × 10⁻⁵.
-Across 20 seeds, the random estimate missed by 0.004 on average. These
-figures were computed for this page with a short Python script; the Halton
-value is the same in any correct implementation, because the sequence has
-no seed.
+Across 20 seeds, the random estimate missed by 0.004 on average. We worked out
+these figures for this page with a short Python script. Any correct Halton
+code gives the same value, because the sequence has no seed.
 
 <h2 id="random-walk">Simulate a random walk</h2>
 
@@ -123,8 +122,8 @@ fn main() {
 
 The gaps between events of a Poisson process with rate λ are exponential
 with mean 1/λ. Draw them by inversion, as in equation (5) on the
-[methods page](/methods/#distributions), add them up, and compare a
-histogram of the gaps with the exponential density.
+[methods page](/methods/#distributions), and add them up. Then compare a
+histogram of the gaps with the exponential curve.
 
 ```rust
 use your_library::{Random, dist::Exponential};

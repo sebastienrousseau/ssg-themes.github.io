@@ -69,11 +69,11 @@ label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
-- **Output looks biased, or a seed gives different numbers on another
+- **Output looks biased, or a seed gives other numbers on another
   platform:** open an issue in the
-  [Science source repository](https://example.com/your-library/source/) with
-  the seed, the backend and both platforms.
-- **The secure backend could be predicted:** report it privately, as the
+  [Science source repository](https://example.com/your-library/source/).
+  Give the seed, the backend and both platforms.
+- **Someone could predict the secure backend:** tell us in private, as the
   [security page](/security/) explains. Do not use this form or a public
-  issue.
+  issue for that.
 - **Anything else:** use the form below, or email hello@example.com.
