@@ -1,7 +1,7 @@
 ---
-name: "Passphrase"
-title: "About Passphrase | How the generator picks and counts"
-description: "What Passphrase generates, how it picks each character or word without bias, how it counts entropy, and what it deliberately does not do."
+name: "Dicewright"
+title: "About Dicewright | How the generator picks and counts"
+description: "What Dicewright generates, how it picks each character or word without bias, how it counts entropy, and what it deliberately does not do."
 author: "SSG Theme Suite"
 date: "2026-10-10"
 layout: "page"
@@ -16,14 +16,14 @@ theme_colour: "#055e43"
 brand_mark: "P"
 footer_note: "Sample project for the Generator theme. Every secret is generated on your own device."
 cta_primary: "Open the console"
-eyebrow: "About Passphrase"
+eyebrow: "About Dicewright"
 headline: "Pick fairly, count honestly."
-lead: "Passphrase is a sample open-source generator for people who want to see how a secret was made before they trust it."
+lead: "Dicewright is a sample open-source generator for people who want to see how a secret was made before they trust it."
 locale_path: "/generator/"
 base_path: "/generator/"
 en_current: ' aria-current="true"'
 fr_current: ""
-label_home: "Passphrase home"
+label_home: "Dicewright home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -43,7 +43,7 @@ nav_about: "About"
 nav_contact: "Contact"
 slug_about: "about"
 slug_contact: "contact"
-brand_name: "Passphrase"
+brand_name: "Dicewright"
 brand_badge: "Demo"
 repo_label: "Source"
 repo_url: "https://example.com/source"
@@ -70,7 +70,7 @@ pp_foot_diceware_passphrases: "Diceware passphrases"
 pp_foot_long_keys: "Long keys"
 pp_foot_honeyword_decoys: "Honeyword decoys"
 pp_foot_entropy_readout: "Entropy readout"
-pp_foot_get_passphrase: "Get Passphrase"
+pp_foot_get_passphrase: "Get Dicewright"
 pp_foot_package: "Package"
 pp_foot_source_code: "Source code"
 pp_foot_releases: "Releases"
@@ -80,10 +80,10 @@ pp_foot_security: "Security"
 pp_foot_security_policy: "Security policy"
 pp_foot_licence: "Licence"
 label_skip: "Skip to main content"
-keywords: "about Passphrase, password generator, Diceware, rejection sampling, entropy"
+keywords: "about Dicewright, password generator, Diceware, rejection sampling, entropy"
 ---
 
-Passphrase makes four kinds of secret: random passwords, Diceware passphrases,
+Dicewright makes four kinds of secret: random passwords, Diceware passphrases,
 long keys and honeyword decoy sets. It runs as a web console and as a
 command-line tool, and both share one word list and one counting rule.
 
@@ -102,7 +102,7 @@ word from the 7,776-word Diceware list. The console shows that figure for every
 setting. It describes the method, so it stops applying once a result is edited
 by hand.
 
-## What Passphrase does not do
+## What Dicewright does not do
 
 It does not store, sync or autofill anything, and it does not stretch or derive
 keys. Honeyword sets only help if your own login service is built to detect a
