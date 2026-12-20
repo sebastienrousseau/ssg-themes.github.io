@@ -1,22 +1,17 @@
 ---
-form_origin: "https://example.com"
-author: "SSG Theme Suite"
 language: "en"
 lang_code: "EN"
 lang_change: "Change language"
-schema: "page"
-changefreq: "weekly"
-copyright_year: "2026"
 locale_path: "/docs/"
 base_path: "/docs/"
 home_rel: ""
 en_current: " aria-current=\"true\""
 fr_current: ""
-slug_install: "installation"
-slug_config: "configuration"
-slug_ref: "reference"
-slug_a11y: "accessibility"
-slug_changes: "changelog"
+name: "Docs"
+short_name: "Docs"
+version_label: "v0.1.0"
+author: "SSG Theme Suite"
+label_version: "Release notes for version 0.1.0"
 label_skip: "Skip to main content"
 label_menu: "Menu"
 label_nav: "Main"
@@ -38,83 +33,136 @@ label_updated: "Updated"
 label_edit: "Edit this page on GitHub"
 label_report: "Report a problem"
 label_licence: "Licence"
+label_security: "Security"
 label_copy: "Copy"
 label_copied: "Copied"
+label_copy_page: "Copy page"
+label_copy_page_title: "Copy this page as Markdown"
+label_view_md: "View as Markdown"
+label_related: "Related pages"
+label_ask: "Ask the docs"
+label_search: "Search the documentation"
+search_placeholder: "Search or ask"
+find_results: "Sections"
+find_answer: "Answer from the docs"
+find_answer_note: "Quoted from these pages, not generated. Nothing leaves your browser."
+find_sources: "Sources"
+find_none: "No section matches. Try fewer or different words."
+find_no_answer: "The docs do not answer this directly. The closest sections are below."
+find_count: "{n} sections found"
+find_hint: "Enter to open, Esc to close"
+find_loading: "Loading the index"
 nav_home: "Home"
 nav_start: "Get started"
 nav_guides: "Guides"
+nav_concepts: "Concepts"
 nav_ref: "Reference"
 nav_changes: "Changelog"
-nav_install: "Installation"
-nav_config: "Configuration"
-nav_fields: "Front-matter keys"
-nav_a11y: "Accessibility"
 grp_start: "Get started"
 grp_guides: "Guides"
+grp_concepts: "Concepts"
+grp_api: "API reference"
+grp_sdks: "SDKs and libraries"
+grp_apps: "Apps"
 grp_ref: "Reference"
-grp_releases: "Releases"
-name: "Docs"
-short_name: "Docs"
-version_label: "v0.1.0"
-footer_note: "Docs is a fictional sample brand. These pages document the Docs theme for Static Site Generator."
+grp_changes: "Changelog"
+side_install: "Install the theme"
+side_quickstart: "API quickstart"
+side_config: "Configure the theme"
+side_auth: "Authenticate requests"
+side_search: "Search and answers"
+side_a11y: "Accessibility"
+side_api: "Endpoints"
+side_sdks: "JavaScript and Python"
+side_apps: "Desktop and command line"
+side_ref: "Front-matter keys"
+side_changes: "Release notes"
+footer_note: "Docs is the sample brand of this theme. The API, libraries and apps it documents are fictional; the theme pages describe the real theme."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT or Apache-2.0."
-screenshot_alt: "The Docs portal theme, branded with the fictional Docs: a search-first home page with topic cards, and documentation pages with side navigation and an in-page contents list."
+screenshot_alt: "The Docs theme: a navy home banner with a request console, entry cards for each kind of documentation, and pages with side navigation, contents and search."
 issues_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/issues"
 licence_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
 security_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/SECURITY.md"
-label_security: "Security"
-search_placeholder: "Search the documentation"
 date: "2026-12-20"
 date_label: "20 December 2026"
-title: "Changelog | Docs theme for SSG"
-description: "Release notes for the Docs documentation theme: what each version added, changed and fixed, in Keep a Changelog format."
-keywords: "docs theme changelog, release notes, documentation theme versions"
+label_made_with: "Made with Static Site Generator"
+slug_made_with: "made-with-static-site-generator/"
+sample_badge: "Sample product"
+slug_install: "installation"
+slug_quickstart: "quickstart"
+slug_config: "configuration"
+slug_auth: "authentication"
+slug_search: "search"
+slug_a11y: "accessibility"
+slug_api: "api"
+slug_sdks: "sdks"
+slug_apps: "apps"
+slug_ref: "reference"
+slug_changes: "changelog"
+cur_install: ""
+cur_quickstart: ""
+cur_config: ""
+cur_auth: ""
+cur_search: ""
+cur_a11y: ""
+cur_api: ""
+cur_sdks: ""
+cur_apps: ""
+cur_ref: ""
+cur_changes: " aria-current=\"page\""
+title: "Release notes: what changed | Docs theme"
+description: "Release notes for the Docs theme in Keep a Changelog format: semantic search, Ask the docs, API and SDK layouts, and the golden-ratio redesign."
+keywords: "docs theme changelog, release notes"
+schema: "page"
+changefreq: "weekly"
+layout: "doc"
 translation_key: "changelog"
 headline: "What changed, version by version"
-lead: "Every notable change to the theme, newest first. The format follows Keep a Changelog, and the theme's own CHANGELOG.md holds the same entries."
+lead: "Each release of the theme, newest first, grouped into Added, Changed, Fixed and Removed."
+crumb: "Release notes"
+group_label: "Changelog"
 toc_1: "Unreleased"
 toc_1_id: "unreleased"
 toc_2: "Version 0.1.0"
 toc_2_id: "version-0-1-0"
 toc_3: "About this format"
 toc_3_id: "about-this-format"
-cur_install: ""
-cur_config: ""
-cur_ref: ""
-cur_a11y: ""
-cur_changes: " aria-current=\"page\""
-prev_href: "/docs/accessibility/"
-prev_label: "Accessibility"
-next_href: "/docs/"
-next_label: "Home"
-layout: "doc"
-crumb: "Changelog"
+prev_href: "/docs/reference/"
+prev_label: "Front-matter keys"
+md_url: "/docs/changelog.md"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/changelog.md"
+related_1_href: "/docs/search/"
+related_1_label: "Search and answers"
+related_2_href: "/docs/configuration/"
+related_2_label: "Configure the theme"
+related_3_href: "/docs/reference/"
+related_3_label: "Front-matter keys"
 ---
 
 ## Unreleased
 
-### Changed
-
-- The home page is a documentation portal: a search field first, then topic cards, popular tasks, a live code demo and a closing call to action.
-- Documentation pages group the side navigation into Get started, Guides, Reference and Releases, and show a version badge and an Updated date under the title.
-- The palette moves to an indigo accent. Every pair is still checked at WCAG AAA in both schemes.
-
 ### Added
 
-- A front-matter reference page and this changelog page, in English and French.
-- Code tabs per platform, a copy button on every code block, and note and caution callouts.
-- Edit this page and Report a problem links at the end of each documentation page.
+- Search with natural-language matching: sections ranked with BM25, stems, synonyms, word vectors learned from your pages at build time, and typo tolerance. It is the site's only search field.
+- Ask the docs: answers quoted from the best-matching sections, each sentence cited, with no language model and no network request.
+- Copy page and View as Markdown on every documentation page, with `llms.txt` and `llms-full.txt` at the site root.
+- Related pages at the foot of each page, chosen by the build script from shared vocabulary.
+- API reference, SDK and app documentation layouts: endpoints with method badges and parameters beside their request and response, code tabs per language, and sample-content callouts.
+- `FAQPage` data for question sections, `TechArticle` on every documentation page, `SoftwareApplication` on the home page.
+
+### Changed
+
+- The side navigation follows Diataxis: Get started, Guides, Concepts, API reference, SDKs and libraries, Apps, Reference and Changelog.
+- Spacing, type and widths derive from the golden ratio; the header, page and footer share one width.
+- The palette moves to violet and navy. Every pair is still checked at WCAG AAA in both schemes.
 
 ### Fixed
 
-- The terminal title bar on the home page stopped halfway across its window.
-- Code colours followed the operating system rather than the theme's own light and dark control.
-- Narrow table columns split words in the middle, such as "Criterio" and "n".
+- Choosing Search the documentation on the home page opened a second search bar instead of searching. There is now one search field, in the header, on every page.
 
 ### Removed
 
-- The stock photograph on the home page, in favour of the theme's own interface.
+- The generator's own search widget, replaced by the theme's search.
 
 ## Version 0.1.0
 

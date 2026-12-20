@@ -1,29 +1,46 @@
 {{#extends "base"}}
 {{#block "main"}}
 <div class="lu-wide doc-shell">
-  <!-- A disclosure, so the same single navigation landmark serves both
-       widths: open beside the article on wide screens (its summary is
-       hidden there), and folded above it on narrow ones, where main.js
-       closes it. Without scripts it stays open, which is still usable. -->
+  <!-- One navigation landmark for both widths: open beside the article on
+       wide screens, folded above it on narrow ones (main.js closes it).
+       Without scripts it stays open, which is still usable. -->
   <details class="doc-side fold" open>
     <summary class="fold-h">{{label_docs}}</summary>
     <nav aria-label="{{label_docs_nav}}">
       <p class="side-h">{{grp_start}}</p>
       <ul class="side-list">
-        <li><a href="{{locale_path}}{{slug_install}}/"{{!cur_install}}>{{nav_install}}</a></li>
+        <li><a href="{{locale_path}}{{slug_install}}/"{{!cur_install}}>{{side_install}}</a></li>
+        <li><a href="{{locale_path}}{{slug_quickstart}}/"{{!cur_quickstart}}>{{side_quickstart}}</a></li>
       </ul>
       <p class="side-h">{{grp_guides}}</p>
       <ul class="side-list">
-        <li><a href="{{locale_path}}{{slug_config}}/"{{!cur_config}}>{{nav_config}}</a></li>
+        <li><a href="{{locale_path}}{{slug_config}}/"{{!cur_config}}>{{side_config}}</a></li>
+        <li><a href="{{locale_path}}{{slug_auth}}/"{{!cur_auth}}>{{side_auth}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_concepts}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_search}}/"{{!cur_search}}>{{side_search}}</a></li>
+        <li><a href="{{locale_path}}{{slug_a11y}}/"{{!cur_a11y}}>{{side_a11y}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_api}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_api}}/"{{!cur_api}}>{{side_api}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_sdks}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_sdks}}/"{{!cur_sdks}}>{{side_sdks}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_apps}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_apps}}/"{{!cur_apps}}>{{side_apps}}</a></li>
       </ul>
       <p class="side-h">{{grp_ref}}</p>
       <ul class="side-list">
-        <li><a href="{{locale_path}}{{slug_ref}}/"{{!cur_ref}}>{{nav_fields}}</a></li>
-        <li><a href="{{locale_path}}{{slug_a11y}}/"{{!cur_a11y}}>{{nav_a11y}}</a></li>
+        <li><a href="{{locale_path}}{{slug_ref}}/"{{!cur_ref}}>{{side_ref}}</a></li>
       </ul>
-      <p class="side-h">{{grp_releases}}</p>
+      <p class="side-h">{{grp_changes}}</p>
       <ul class="side-list">
-        <li><a href="{{locale_path}}{{slug_changes}}/"{{!cur_changes}}>{{nav_changes}}</a></li>
+        <li><a href="{{locale_path}}{{slug_changes}}/"{{!cur_changes}}>{{side_changes}}</a></li>
       </ul>
     </nav>
   </details>
@@ -32,23 +49,38 @@
     <nav class="crumbs" aria-label="{{label_crumbs}}">
       <ol>
         <li><a href="{{locale_path}}">{{nav_home}}</a></li>
+        {{#if crumb_parent}}<li><a href="{{crumb_parent_href}}">{{crumb_parent}}</a></li>{{/if}}
         <li><span aria-current="page">{{crumb}}</span></li>
       </ol>
     </nav>
 
     <h1 class="doc-h">{{headline}}</h1>
     <p class="doc-lead">{{lead}}</p>
-    <p class="doc-meta">
-      <span class="pill">{{version_label}}</span>
-      <span>{{label_updated}} <time datetime="{{date}}">{{date_label}}</time></span>
-    </p>
+    <div class="doc-meta">
+      <p class="doc-facts">
+        {{#if page_badge}}<span class="pill pill-sample">{{page_badge}}</span>{{/if}}
+        <a class="pill" href="{{locale_path}}{{slug_changes}}/">{{version_label}}</a>
+        <span>{{label_updated}} <time datetime="{{date}}">{{date_label}}</time></span>
+      </p>
+      <p class="doc-actions">
+        <button class="chip" type="button" data-copy-md="{{md_url}}" title="{{label_copy_page_title}}">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.5 8.5L17.5 8.5C18.6 8.5 19.5 9.4 19.5 10.5L19.5 18.5C19.5 19.6 18.6 20.5 17.5 20.5L10.5 20.5C9.4 20.5 8.5 19.6 8.5 18.5L8.5 10.5C8.5 9.4 9.4 8.5 10.5 8.5Z"/><path d="M15.5 8.5L15.5 5.5C15.5 4.4 14.6 3.5 13.5 3.5L6.5 3.5C5.4 3.5 4.5 4.4 4.5 5.5L4.5 13.5C4.5 14.6 5.4 15.5 6.5 15.5L8.5 15.5"/></svg>{{label_copy_page}}</button>
+        <a class="chip" href="{{md_url}}" type="text/markdown">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.44 20.5L5.62 20.5C4.45 20.5 3.5 19.67 3.5 18.65L3.5 5.72C3.5 4.49 4.45 3.5 5.62 3.5L12.5 3.5L16.5 8.5L16.5 12"/><path d="M12.5 3.5L12.5 8.5L16.5 8.5"/><path d="M14.28 20.04L20.5 14.5"/><path d="M20.5 17.77L20.5 14.5L16.46 14.5"/></svg>{{label_view_md}}</a>
+        <button class="chip" type="button" data-ask="">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.5 4.5L13.5 4.5C14.6 4.5 15.5 5.4 15.5 6.5L15.5 10.79C15.5 11.73 14.6 12.5 13.5 12.5L8.93 12.5L5.5 15L5.5 12.5C4.4 12.5 3.5 11.73 3.5 10.79L3.5 6.5C3.5 5.4 4.4 4.5 5.5 4.5Z"/><path d="M17.64 9.5L18.5 9.5C19.6 9.5 20.5 10.27 20.5 11.21L20.5 15.5C20.5 16.6 19.6 17.5 18.5 17.5L18.5 20L15.93 17.5L11.5 17.5C10.4 17.5 9.5 16.6 9.5 15.5L9.5 15"/></svg>{{label_ask}}</button>
+      </p>
+    </div>
 
     <details class="doc-toc fold" open>
       <summary class="fold-h">{{label_toc}}</summary>
       <ul class="toc-list" aria-label="{{label_toc}}">
-        <li><a href="#{{toc_1_id}}">{{toc_1}}</a></li>
-        <li><a href="#{{toc_2_id}}">{{toc_2}}</a></li>
-        <li><a href="#{{toc_3_id}}">{{toc_3}}</a></li>
+        {{#if toc_1}}<li><a href="#{{toc_1_id}}">{{toc_1}}</a></li>{{/if}}
+        {{#if toc_2}}<li><a href="#{{toc_2_id}}">{{toc_2}}</a></li>{{/if}}
+        {{#if toc_3}}<li><a href="#{{toc_3_id}}">{{toc_3}}</a></li>{{/if}}
+        {{#if toc_4}}<li><a href="#{{toc_4_id}}">{{toc_4}}</a></li>{{/if}}
+        {{#if toc_5}}<li><a href="#{{toc_5_id}}">{{toc_5}}</a></li>{{/if}}
+        {{#if toc_6}}<li><a href="#{{toc_6_id}}">{{toc_6}}</a></li>{{/if}}
       </ul>
     </details>
 
@@ -56,20 +88,30 @@
       {{!content}}
     </div>
 
+    {{#if related_1_href}}<nav class="related" aria-labelledby="related-h">
+      <p class="related-h" id="related-h">{{label_related}}</p>
+      <ul>
+        <li><a href="{{related_1_href}}">{{related_1_label}}</a></li>
+        {{#if related_2_href}}<li><a href="{{related_2_href}}">{{related_2_label}}</a></li>{{/if}}
+        {{#if related_3_href}}<li><a href="{{related_3_href}}">{{related_3_label}}</a></li>{{/if}}
+      </ul>
+    </nav>{{/if}}
+
     <p class="doc-foot">
       <a href="{{edit_href}}">{{label_edit}}</a>
       <a href="{{issues_href}}">{{label_report}}</a>
+      <span>{{label_updated}} <time datetime="{{date}}">{{date_label}}</time></span>
     </p>
 
     <nav class="pager" aria-label="{{label_pager}}">
-      <a class="pager-link pager-prev" href="{{prev_href}}">
+      <a class="pager-link pager-prev" href="{{prev_href}}" rel="prev">
         <span class="pager-dir">{{label_prev}}</span>
         <span class="pager-name">{{prev_label}}</span>
       </a>
-      <a class="pager-link pager-next" href="{{next_href}}">
+      {{#if next_href}}<a class="pager-link pager-next" href="{{next_href}}" rel="next">
         <span class="pager-dir">{{label_next}}</span>
         <span class="pager-name">{{next_label}}</span>
-      </a>
+      </a>{{/if}}
     </nav>
   </article>
 </div>

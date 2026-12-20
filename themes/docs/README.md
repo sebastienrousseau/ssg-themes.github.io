@@ -1,34 +1,59 @@
 # Docs
 
-A documentation portal theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator): a search-first home page that sends readers to the right topic, and documentation pages built for reading, scanning and copying code.
+One documentation theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator) that covers an API reference, SDK and library guides and app manuals, with semantic search and cited answers built in. Nothing runs on a server and nothing leaves the reader's browser.
 
-Live demo: <https://themes.static-site-generator.com/docs/>. The demo carries the fictional sample brand **Docs**; its pages document the theme itself.
+Live demo: <https://themes.static-site-generator.com/docs/>. The API, libraries and apps in the demo belong to the fictional sample brand **Docs** and are labelled as such; the guide and concept pages document the theme itself.
 
 ![Docs screenshot](images/screenshot.png)
 
 ## What it is for
 
-Product and project documentation: install guides, configuration guides, reference pages and release notes, in more than one language. Docs is the gallery's one documentation theme: the portal a product's guides, reference pages and release notes live in.
+Developer documentation organised the Diataxis way: Get started, Guides, Concepts, API reference, SDKs and libraries, Apps and Changelog, in more than one language.
+
+## Search and answers
+
+| Part | What it does |
+| --- | --- |
+| Index | `tools/build_search.py` splits every page at its `##` and `###` headings and writes `assets/search-<locale>.json`. It loads only when the search field is first used. |
+| Ranking | BM25 over sections, with heading and title words weighted up, a stemmer, stop words, a developer synonym list, prefix matching as you type and typo repair by letter trigrams |
+| Word vectors | Related words learned from your own pages at build time (PPMI co-occurrence), added to the query at a low weight |
+| Ask the docs | Picks the sentences from the top sections that best match the question and shows them with numbered links to each source. Extractive only: no language model, no network. When the docs do not answer, it says so. |
+| Keyboard | `/` or `Ctrl K` (`⌘ K`) focuses search; arrow keys move through results; `Enter` opens; `Esc` closes |
+
+There is exactly one search field, in the masthead. The theme marks it with `data-replaces="ssg-search-widget"`, so SSG does not inject its own search button and dialog as well.
+
+Run `python3 tools/build_search.py` after changing content, and `--check` in CI to fail a build whose index is stale.
+
+## For assistants and agents
+
+- **Copy page** and **View as Markdown** on every documentation page; each page has a `.md` copy beside it and a `rel="alternate" type="text/markdown"` link.
+- `llms.txt` lists every page with a one-line summary; `llms-full.txt` holds every page in reading order.
+- JSON-LD: `TechArticle` and `BreadcrumbList` on every documentation page, `FAQPage` where a page has a Questions section, `SoftwareApplication` on the home page.
+- Related pages, computed from the text at build time.
 
 ## Home page
 
 | Section | Purpose |
 | --- | --- |
-| Hero | One headline, one sentence, a large search field (`Ctrl K` or `⌘ K`), and two calls to action |
-| Browse by topic | A bento of five topic cards; Get started takes a double tile with the real install command |
+| Hero | Headline, one sentence, two calls to action and a request console with cURL, JavaScript and Python tabs and the JSON response |
+| Start where your question is | A bento of six cards, one per kind of page; Get started holds the real install command |
+| Ask the docs | What search does, with a worked answer quoted from the pages |
 | Popular tasks | Four links straight to the sections most readers want |
-| Code demo | Platform tabs with a copy button and a note callout, the components your pages use |
-| Closing | Repeats the primary action beside Report a problem |
+| Closing | Get started beside Report a problem |
 
 ## Documentation pages
 
 | Region | Purpose |
 | --- | --- |
-| Side navigation | Grouped into Get started, Guides, Reference and Releases; the current page carries `aria-current` |
-| Title block | Breadcrumb, heading, one-sentence abstract, version badge and Updated date |
-| On this page | The page's sections, in a right-hand column on wide screens and a fold on narrow ones |
-| Body | Code blocks with a language bar and copy button, code tabs, note and caution callouts, tables |
-| Page foot | Edit this page, Report a problem, and named previous and next links |
+| Side navigation | Grouped by kind of page; the current page carries `aria-current` |
+| Title block | Breadcrumb, heading, one-sentence abstract, sample badge where relevant, version and Updated date, Copy page, View as Markdown and Ask the docs |
+| On this page | The page's sections with scrollspy, in a right-hand column on wide screens and a fold on narrow ones |
+| API reference | Each endpoint's description and parameters beside its request and response, split 38.2 / 61.8, with copy on every block |
+| Page foot | Related pages, Edit this page, Report a problem, and named previous and next links |
+
+## Proportion
+
+Every length comes from phi = 1.618: spacing is 1rem times a power of phi (`--space-3xs` 0.382rem to `--space-2xl` 6.854rem), type steps are powers of its square root (0.786rem to 3.33rem), line height is 1.618, the page width is the 41.5rem reading measure times phi, and two-column splits are 61.8 / 38.2.
 
 Tabs and callouts are plain HTML inside Markdown:
 
