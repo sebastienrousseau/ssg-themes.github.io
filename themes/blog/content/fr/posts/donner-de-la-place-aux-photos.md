@@ -8,7 +8,6 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
@@ -110,6 +109,8 @@ r2_author: "Inès Moreau"
 r2_date: "3 août 2026"
 r2_iso: "2026-08-03"
 r2_excerpt: "Organisez la traduction, les légendes et la relecture d’un numéro de magazine bilingue."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Pour mettre en page un reportage, commencez par la photo qui situe le lieu. Faites-la suivre d’images plus serrées, qui montrent des détails que le lecteur aurait pu manquer dans le premier plan. Gardez une séquence assez courte pour que chaque image apporte une information.

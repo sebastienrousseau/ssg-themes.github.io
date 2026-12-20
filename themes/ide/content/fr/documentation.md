@@ -54,6 +54,8 @@ link_security: "Données et sécurité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Un éditeur de code IA pour macOS, Windows et Linux qui planifie, modifie et teste avec vous."
 footer_note: "Ondine est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <h2 id="install">Installation</h2>

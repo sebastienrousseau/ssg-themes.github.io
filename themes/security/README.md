@@ -15,7 +15,7 @@ The layouts are anonymous: they print no site, product or person. Every brand st
 | --- | --- |
 | `_layouts/base.html` | The shell: head, CSP (images from `img_origin`), Open Graph image, JSON-LD (`WebSite`, the author, `SoftwareApplication`, `WebPage`), `{{> header}}`, main region, `{{> footer}}`, scripts |
 | `_layouts/header.html` | Fixed top bar: brand word, the search slot, the System / Light / Dark mode control and an optional source-code link |
-| `_layouts/footer.html` | Copyright line with an optional licence link, and the generator credit with a sitemap link |
+| `_layouts/footer.html` | Copyright line with an optional licence link, and the "Made with Static Site Generator" link with a sitemap link |
 | `_layouts/index.html` | The home page: hero, three feature cards, three deep-dive cards, up to six FAQ items, and a download section whose copy is the page body |
 | `_layouts/page.html`, `404.html` | A prose page and the 404 |
 | `_layouts/styles.css` | Gallery token vocabulary (`--bg`, `--surface`, `--ink`, `--accent`, `--line`, ...) in light, dark and a Display P3 block, then components; system fonts only |
@@ -30,7 +30,8 @@ Each page carries the site's brand keys; ssg gives layouts no site-wide globals,
 | `name`, `brand_name`, `brand_dot`, `label_home` | Site name in the head and feeds; the brand word and its accent-coloured suffix |
 | `logo`, `logo_type`, `touch_icon`, `banner`, `banner_local`, `banner_alt`, `img_origin` | Icon, touch icon, Open Graph image as an absolute URL or a path on the site, and the extra image host the CSP allows |
 | `repo_url`, `repo_label` | The source-code link in the top bar and `codeRepository` |
-| `org_type`, `org_name`, `org_url`, `copyright_years`, `licence_lead`, `licence_label`, `licence_url`, `foot_built` | The author node, the copyright line and the licence sentence |
+| `org_type`, `org_name`, `org_url`, `copyright_years`, `licence_lead`, `licence_label`, `licence_url` | The author node, the copyright line and the licence sentence |
+| `slug_made_with`, `label_made_with` | Path (after the site root) and text of the footer credit link; they default to `made-with-static-site-generator/` and "Made with Static Site Generator" |
 | `app_name`, `app_description`, `app_category`, `app_os`, `app_license` | The `SoftwareApplication` node |
 | `label_skip`, `label_nav`, `label_theme`, `label_theme_light`, `label_theme_dark`, `label_theme_system`, `label_sitemap` | Every label the chrome prints |
 | `hero_mark`, `hero_mark_alt`, `hero_kicker`, `hero_lead`, `cta_primary`, `cta_primary_href`, `cta_secondary` | The home hero. The mark should be a single dark colour: it is inverted in dark mode |

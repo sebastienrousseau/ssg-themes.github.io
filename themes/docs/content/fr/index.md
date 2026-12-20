@@ -120,4 +120,6 @@ help_lead: "Partez du guide d'installation, ou dites-nous ce qui manque à la do
 cta_final: "Démarrer"
 cta_report: "Signaler un problème"
 crumb: ""
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---

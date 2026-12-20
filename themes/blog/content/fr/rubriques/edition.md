@@ -8,7 +8,6 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
@@ -72,6 +71,8 @@ layout: "list"
 list_type: "CollectionPage"
 parent_href: "/blog/fr/rubriques/"
 parent_label: "Rubriques"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Combien d’exemplaires imprimer, qui les paie et où ils partent. Ces articles traitent des chiffres d’un numéro, de la première précommande au dernier carton de retours.

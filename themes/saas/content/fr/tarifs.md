@@ -65,6 +65,8 @@ kin_per_user_month: "/utilisateur/mois"
 kin_support_email: "E-mail, sous 2 jours ouvrés"
 kin_unlimited: "Illimité"
 kin_support_named: "Interlocuteur dédié"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Comment fonctionne cette page

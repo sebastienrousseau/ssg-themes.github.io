@@ -59,6 +59,8 @@ link_privacy: "Confidentialité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Une règle d’écran pour Mac et Windows : tailles, espacements et contrastes, mesurés là où ils s’affichent."
 footer_note: "Plumbline est une application fictive présentée par le thème App. Ses prix, versions, téléchargements et règles sont du contenu d’exemple."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Pourquoi il existe

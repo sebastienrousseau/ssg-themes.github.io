@@ -18,7 +18,7 @@
         {{!footer_project_links}}
       </ul>
       <p class="fine-print">© {{copyright_year}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>. {{footer_license}}{{!footer_after_license}}</p>
-      <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+      <p class="fine-print footer-credit"><a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
     </div>
   </div>
 </footer>

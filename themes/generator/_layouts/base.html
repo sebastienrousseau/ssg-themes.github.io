@@ -57,7 +57,20 @@
             "inLanguage": "{{language}}",
             "isPartOf": { "@id": "{{site_url}}#website" },
             "datePublished": "{{date}}"
-          }
+          }{{#if app_name}},
+          {
+            "@type": "WebApplication",
+            "@id": "{{permalink}}#app",
+            "name": "{{app_name}}",
+            "url": "{{permalink}}",
+            "description": "{{app_description}}",
+            "applicationCategory": "SecurityApplication",
+            "operatingSystem": "Any; runs in a web browser",
+            "browserRequirements": "Requires JavaScript",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "GBP" },
+            "inLanguage": "{{language}}"
+          }{{/if}}
         ]
       }
     </script>

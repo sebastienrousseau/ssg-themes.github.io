@@ -8,7 +8,6 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
@@ -70,6 +69,8 @@ headline: "Parcourir le magazine par rubrique"
 lead: "Chaque article appartient à une rubrique. Choisissez l’étape de la fabrication d’un magazine qui vous intéresse."
 layout: "list"
 list_type: "CollectionPage"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## [Édition](/blog/fr/rubriques/edition/)

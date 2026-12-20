@@ -78,14 +78,35 @@ FOOTER_CREDIT_LINK_RULE = (
     ".site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; "
     "padding: 0; margin: 0; white-space: nowrap; }"
 )
-# The SSG link carries `made-with-ssg` because SSG's own quality gate looks
-# for that class in every footer; without it each theme page fails pillar 6
-# ("Footer missing 'Made with SSG' link") in the generator's audit report.
-FOOTER_CREDIT_MARKUP = (
+# The gallery's own footer keeps this linked credit. The SSG link carries
+# `made-with-ssg` because SSG's own quality gate looks for that class in
+# every footer; without it each page fails pillar 6 ("Footer missing 'Made
+# with SSG' link") in the generator's audit report.
+SHOWCASE_CREDIT_MARKUP = (
     'Made with ❤️ in London. Built with '
     '<a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and '
     '<a href="https://skeletonic.com/">Skeletonic CSS</a>.'
 )
+# Every theme credits the generator the way sebastienrousseau.com does: one
+# "Made with Static Site Generator" link in the footer's legal line, to a
+# page on the site itself that presents Static Site Generator and
+# Skeletonic. Site-tier footers render the label and path from front-matter
+# keys with this text as the fallback, so a live site that sets no key still
+# shows it. The link keeps `made-with-ssg` for SSG's pillar 6 (see above).
+FOOTER_CREDIT_LABEL = "Made with Static Site Generator"
+FOOTER_CREDIT_PATH = "made-with-static-site-generator/"
+FOOTER_CREDIT_PAGE = "content/made-with-static-site-generator.md"
+FOOTER_CREDIT_PAGE_FR = "content/fr/fait-avec-static-site-generator.md"
+FOOTER_CREDIT_RETIRED = "Made with ❤️ in London"
+FOOTER_CREDIT_LINK_RE = re.compile(
+    r'<a\b([^>]*\bclass="made-with-ssg"[^>]*)>(.*?)</a>', re.DOTALL
+)
+# TEMPORARY: themes whose design passes are still open on other branches
+# and will add the credit link and page themselves. Empty this set as each
+# pass merges; it must end empty (AGENTS.md invariant 5).
+PENDING_CREDIT = frozenset({
+    "dashboard", "ecommerce", "investment", "product",
+})
 
 # Hosts and vendor names that must never reappear in theme sources.
 FORBIDDEN = (
@@ -605,6 +626,43 @@ def check_head_comments(theme: Path, name: str) -> list[str]:
     return errors
 
 
+def check_footer_credit(theme: Path, name: str) -> list[str]:
+    """Fails when a theme lacks the "Made with Static Site Generator" link
+    in its footer or the page it points to (and its French twin)."""
+    errors: list[str] = []
+    footer = theme / "_layouts" / "footer.html"
+    text = footer.read_text(encoding="utf-8") if footer.is_file() else ""
+    links = FOOTER_CREDIT_LINK_RE.findall(text)
+    if len(links) != 1:
+        errors.append(
+            f"{name}: footer.html must hold exactly one made-with-ssg link, "
+            f"found {len(links)}"
+        )
+    for attrs, label in links:
+        href = re.search(r'\bhref="([^"]*)"', attrs)
+        if href is None or FOOTER_CREDIT_PATH not in href.group(1):
+            errors.append(
+                f"{name}: footer credit must link to the theme's own "
+                f"{FOOTER_CREDIT_PATH} page"
+            )
+        if FOOTER_CREDIT_LABEL not in label:
+            errors.append(
+                f"{name}: footer credit must read {FOOTER_CREDIT_LABEL!r} "
+                "(as the fallback when a label key drives it)"
+            )
+    if FOOTER_CREDIT_RETIRED in text:
+        errors.append(f"{name}: footer.html keeps the retired London credit")
+    pages = [FOOTER_CREDIT_PAGE]
+    if (theme / "content" / "fr").is_dir():
+        pages.append(FOOTER_CREDIT_PAGE_FR)
+    errors.extend(
+        f"{name}: missing {page}, the page the footer credit links to"
+        for page in pages
+        if not (theme / page).is_file()
+    )
+    return errors
+
+
 def check_theme(root: Path, name: str) -> list[str]:
     errors: list[str] = []
     theme = root / "themes" / name
@@ -721,7 +779,6 @@ def check_theme(root: Path, name: str) -> list[str]:
 
     # --- the control the stylesheet reveals must exist ---
     header = theme / "_layouts" / "header.html"
-    footer = theme / "_layouts" / "footer.html"
     css = theme / "_layouts" / "styles.css"
     site_manifest = site_theme_manifest(theme)
     if site_manifest:
@@ -781,13 +838,8 @@ def check_theme(root: Path, name: str) -> list[str]:
                 "credit as inline sentence text exactly once"
             )
 
-    if footer.is_file() and not site_manifest:
-        footer_text = footer.read_text(encoding="utf-8")
-        if footer_text.count(FOOTER_CREDIT_MARKUP) != 1:
-            errors.append(
-                f"{name}: footer.html must contain the exact linked SSG and "
-                "Skeletonic CSS credit once"
-            )
+    if name not in PENDING_CREDIT:
+        errors.extend(check_footer_credit(theme, name))
 
     errors.extend(check_translations(theme, name))
     if name in ANONYMOUS_THEMES:
@@ -1016,7 +1068,7 @@ def check_registration(root: Path) -> list[str]:
     showcase_footer = showcase_layout / "footer.html"
     if showcase_footer.is_file():
         footer_text = showcase_footer.read_text(encoding="utf-8")
-        if footer_text.count(FOOTER_CREDIT_MARKUP) != 1:
+        if footer_text.count(SHOWCASE_CREDIT_MARKUP) != 1:
             errors.append(
                 "showcase/layout/footer.html must contain the exact linked "
                 "SSG and Skeletonic CSS credit once"

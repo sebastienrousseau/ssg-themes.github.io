@@ -1,109 +1,94 @@
 ---
 name: "Dicewright"
-title: "About Dicewright | How the generator picks and counts"
-description: "What Dicewright generates, how it picks each character or word without bias, how it counts entropy, and what it deliberately does not do."
+title: "About Dicewright | How the generator picks words"
+description: "How Dicewright picks each word and character without bias, how it counts strength in bits, and what this sample generator deliberately leaves out."
+keywords: "about Dicewright, passphrase generator, Diceware, rejection sampling, entropy"
 author: "SSG Theme Suite"
 date: "2026-10-10"
 layout: "page"
 language: "en-GB"
 lang_code: "EN"
-lang_change: "Change language"
 schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-generator"
-theme_colour: "#055e43"
-brand_mark: "P"
-footer_note: "Sample project for the Generator theme. Every secret is generated on your own device."
-cta_primary: "Open the console"
-eyebrow: "About Dicewright"
-headline: "Pick fairly, count honestly."
-lead: "Dicewright is a sample open-source generator for people who want to see how a secret was made before they trust it."
+theme_colour: "#07523d"
+brand_mark: "D"
+footer_note: "Dicewright is a fictional sample brand for the Generator theme. Every result on this page is generated on your own device."
 locale_path: "/generator/"
 base_path: "/generator/"
-en_current: ' aria-current="true"'
-fr_current: ""
-label_home: "Dicewright home"
-label_menu: "Menu"
-label_nav: "Primary"
-label_langs: "Language"
+alt_locale_path: "/generator/fr/"
+alt_lang: "fr"
+alt_lang_code: "FR"
+alt_lang_name: "Français"
+label_skip: "Skip to main content"
 label_theme: "Change colour theme"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 label_theme_system: "System"
-label_explore: "Explore"
-label_start: "Report a security issue"
-label_demo_content: "Demonstration content."
-label_made_with: "Made with SSG"
+nav_menu: "Menu"
+nav_label: "Main navigation"
 nav_generator: "Generator"
-nav_diceware: "Diceware"
-nav_entropy: "Entropy"
-nav_audit: "Audit"
+nav_method: "How it works"
+nav_privacy: "Privacy"
+nav_uses: "Uses"
+nav_faq: "FAQ"
+nav_cta: "Generate"
 nav_about: "About"
 nav_contact: "Contact"
 slug_about: "about"
 slug_contact: "contact"
+slug_made_with: "made-with-static-site-generator"
+foot_made_with: "Made with Static Site Generator"
 brand_name: "Dicewright"
-brand_badge: "Demo"
-repo_label: "Source"
+brand_badge: "Sample"
 repo_url: "https://example.com/source"
-package_url: "https://example.com/package"
 releases_url: "https://example.com/releases"
-docs_url: "https://example.com/docs"
 security_url: "https://example.com/security"
 license_url: "https://example.com/licence"
-cli_command: "passphrase"
-footer_tagline: "Open-source password, passphrase and key generator for developers and security engineers, in the browser and the terminal."
+footer_tagline: "A free passphrase and password generator that runs in your browser and keeps nothing."
+foot_tool: "Generator"
+foot_generator: "Make a passphrase"
+foot_method: "How it works"
+foot_dice: "Roll one with dice"
+foot_privacy: "Privacy"
+foot_project: "Project"
+foot_source: "Source code"
+foot_releases: "Releases"
+foot_llms: "llms.txt"
+foot_legal: "Legal"
+foot_security: "Security policy"
+foot_licence: "Licence"
+foot_wordlist: "EFF word list (CC BY 3.0 US)"
 translation_key: "about"
-pp_nav_main_navigation: "Main navigation"
-pp_nav_menu: "Menu"
-pp_nav_console: "Console"
-pp_nav_why_bits: "Why bits"
-pp_nav_modes: "Modes"
-pp_nav_terminal: "Terminal"
-pp_nav_faq: "FAQ"
-pp_nav_change_colour_theme: "Change colour theme"
-pp_nav_system: "System"
-pp_foot_what_it_makes: "What it makes"
-pp_foot_random_passwords: "Random passwords"
-pp_foot_diceware_passphrases: "Diceware passphrases"
-pp_foot_long_keys: "Long keys"
-pp_foot_honeyword_decoys: "Honeyword decoys"
-pp_foot_entropy_readout: "Entropy readout"
-pp_foot_get_passphrase: "Get Dicewright"
-pp_foot_package: "Package"
-pp_foot_source_code: "Source code"
-pp_foot_releases: "Releases"
-pp_foot_llms_txt_site_summary: "llms.txt (site summary for language models)"
-pp_foot_agents_txt_notes_for: "agents.txt (notes for automated agents)"
-pp_foot_security: "Security"
-pp_foot_security_policy: "Security policy"
-pp_foot_licence: "Licence"
-label_skip: "Skip to main content"
-keywords: "about Dicewright, password generator, Diceware, rejection sampling, entropy"
+eyebrow: "About Dicewright"
+headline: "Pick fairly, count honestly."
+lead: "Dicewright is a fictional sample generator for people who want to see how a secret was made before they trust it."
 ---
 
-Dicewright makes four kinds of secret: random passwords, Diceware passphrases,
-long keys and honeyword decoy sets. It runs as a web console and as a
-command-line tool, and both share one word list and one counting rule.
+Dicewright makes two things: passphrases of random words and random
+passwords. Both run entirely in the page, with no account and no server.
 
-## How a secret is picked
+## How each pick is made
 
-Each character or word comes from `window.crypto.getRandomValues` in the
-browser, or the operating system source in the command-line tool. Rejection
-sampling discards any random value that would favour part of the set, so every
-character or word has exactly the same chance.
+Every word or character comes from `window.crypto.getRandomValues`. A random
+number that would favour one part of the list is discarded and drawn again, so
+every word in the 7,776-word list and every character in the chosen set is
+exactly as likely as any other.
 
 ## How strength is counted
 
-For a uniform pick, entropy is the number of picks times the bits per pick:
-about 6.6 bits per character from the 94-symbol keyboard set, and 12.9 bits per
-word from the 7,776-word Diceware list. The console shows that figure for every
-setting. It describes the method, so it stops applying once a result is edited
-by hand.
+For a fair pick, strength in bits is the number of picks times log₂ of the
+number of choices: 12.9 bits per word, and between 3.3 and 6.5 bits per
+character depending on the sets you tick. The figure describes the method, so
+it stops being exact once a result is edited by hand.
 
-## What Dicewright does not do
+## What Dicewright leaves out
 
-It does not store, sync or autofill anything, and it does not stretch or derive
-keys. Honeyword sets only help if your own login service is built to detect a
-decoy being tried.
+It does not store, sync or fill in passwords, and it does not stretch or derive
+keys. Put the result in the password manager you already use.
+
+## The word list
+
+Passphrases use the EFF large word list, published by the Electronic Frontier
+Foundation under CC BY 3.0 US.

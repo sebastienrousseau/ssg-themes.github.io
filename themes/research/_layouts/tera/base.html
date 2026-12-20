@@ -213,7 +213,7 @@
         <span>&copy; 2026 {{ site.name | default('Penwick') }}. Released under the MIT licence.</span>
         <span>Built with Static Site Generator (SSG). WCAG 2.2 AA verified in CI.</span>
         {% endif %}
-        <span class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</span>
+        <span class="footer-credit"><a class="made-with-ssg" href="{{ url_prefix | safe }}/{% if fr %}fait-avec-static-site-generator/{% else %}made-with-static-site-generator/{% endif %}">{% if fr %}Fait avec Static Site Generator{% else %}Made with Static Site Generator{% endif %}</a></span>
       </div>
     </div>
   </footer>

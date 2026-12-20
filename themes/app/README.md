@@ -12,7 +12,7 @@ The sample brand, Plumbline, is a fictional screen ruler. Its prices, versions, 
 | --- | --- |
 | `_layouts/base.html` | Shell: head, CSP, social tags, JSON-LD, header, main, footer |
 | `_layouts/header.html` | Brand mark and name; Features, Pricing, Release notes and Support; language menu, search, mode control and the Download action |
-| `_layouts/footer.html` | Brand and version, Product, Support and Company columns, fiction note, SSG and Skeletonic credit |
+| `_layouts/footer.html` | Brand and version, Product, Support and Company columns, fiction note, "Made with Static Site Generator" link |
 | `_layouts/index.html` | Release pill, headline, two download buttons and the app window drawn in HTML and CSS; the sections below come from the page body |
 | `_layouts/page.html`, `contact.html`, `404.html` | Reading page (release notes, about, privacy), support page with form, not-found page |
 | `_layouts/styles.css`, `skeletonic.min.css` | Theme tokens and components over the Skeletonic core |
