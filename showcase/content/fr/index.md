@@ -10,7 +10,7 @@ layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
 headline: "À chaque projet, sa mise en page."
-lead: "Un guide technique ne se lit pas comme un magazine ou une page de lancement. Explorez les démonstrations, choisissez un thème adapté à votre projet et téléchargez les sources."
+lead: "Des thèmes gratuits pour Static Site Generator, chacun pensé pour un type de site. Ouvrez une démo, voyez ses résultats et téléchargez les sources."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -37,10 +37,10 @@ en_current: ""
 fr_current: ' aria-current="true"'
 translation_key: "home"
 locale_path: "/fr/"
-stat_tokens: "paires de jetons de couleur au contraste AAA, en clair et en sombre"
-stat_a11y: "problèmes d’accessibilité sur l’ensemble des pages de thème"
-stat_weight: "page la plus lourde, gzippée, CSS et JS compris"
-stat_thirdparty: "requêtes tierces, sur chaque page"
+stat_tokens: "paires de couleurs au contraste AAA, en clair et en sombre"
+stat_a11y: "problèmes d’accessibilité sur toutes les pages de thème"
+stat_weight: "page la plus lourde, compressée, CSS et JS compris"
+stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
 ---
 
 <div class="sc-filter-bar" role="group" aria-label="Filtrer les thèmes par catégorie">
@@ -141,7 +141,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>IDE</h3>
-          <p class="tile-subhead">Thème pour un éditeur de code IA&nbsp;: capture produit de l’éditeur, bandes de workflow de la planification à la livraison, tarifs, téléchargements, notes de version, documentation et journal des modifications.</p>
+          <p class="tile-subhead">Un site pour un éditeur de code avec IA. L’éditeur en tête, puis les étapes du plan à la livraison, les tarifs, les téléchargements, les nouveautés et la documentation.</p>
           <p class="tile-callout">3 gabarits · Site d’un éditeur de code ou d’un IDE avec IA</p>
         </div>
         <div class="tile-ctas">
@@ -181,7 +181,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Portfolio</h3>
-          <p class="tile-subhead">Thème de portfolio de direction artistique&nbsp;: palette ivoire et or ancien, proportions du nombre d’or, études de cas et commandes portées par la photographie.</p>
+          <p class="tile-subhead">Un portfolio pour la direction artistique. Palette ivoire et or ancien, proportions du nombre d’or et études de cas portées par la photo.</p>
           <p class="tile-callout">3 gabarits · Portfolio de direction artistique</p>
         </div>
         <div class="tile-ctas">
@@ -201,7 +201,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Product</h3>
-          <p class="tile-subhead">Thème de lancement pour un produit que l’on tient en main&nbsp;: points forts qui présentent le produit, caractéristiques traduites en bénéfices, finitions, comparatif des modèles, fiche technique et formulaire de précommande.</p>
+          <p class="tile-subhead">Une page de lancement pour un objet que l’on tient en main. Points forts, caractéristiques en bénéfices, finitions, comparatif, fiche technique et précommande.</p>
           <p class="tile-callout">6 gabarits · Page de lancement d’un produit physique</p>
         </div>
         <div class="tile-ctas">
@@ -481,7 +481,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Specification</h3>
-          <p class="tile-subhead">Thème de documentation pour une bibliothèque d’analyse&nbsp;: accueil avec terminal de code, pages de guide et de référence, FAQ par thèmes, formulaire de contact et page hors ligne.</p>
+          <p class="tile-subhead">Une documentation pour une bibliothèque d’analyse. Terminal de code en tête, guides et référence, FAQ par thèmes, formulaire de contact et page hors ligne.</p>
           <p class="tile-callout">6 gabarits · Documentation d’un analyseur de métadonnées</p>
         </div>
         <div class="tile-ctas">
@@ -501,7 +501,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Platform</h3>
-          <p class="tile-subhead">Thème d’entreprise et de famille de produits&nbsp;: cartes de produits et tableau de la famille sur l’accueil, longue page produit avec score, et documentation.</p>
+          <p class="tile-subhead">Un site pour une entreprise et sa famille de produits. Cartes et tableau des produits sur l’accueil, longue page produit avec score, et documentation.</p>
           <p class="tile-callout">4 gabarits · Site d’une plateforme pour développeurs</p>
         </div>
         <div class="tile-ctas">

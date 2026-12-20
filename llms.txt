@@ -13,10 +13,10 @@
 - [SaaS](https://themes.static-site-generator.com/saas/): SaaS marketing theme: a hero, a tabbed platform tour, a feature grid and a pricing table with a monthly and annual toggle.
 - [Docs](https://themes.static-site-generator.com/docs/): Documentation theme: API reference, SDK guides and app manuals with built-in semantic search, cited answers, Markdown copies and llms.txt.
 - [Blog](https://themes.static-site-generator.com/blog/): Editorial blog theme: a featured story, topic and author pages, long-form posts with a contents box, related stories and a newsletter form.
-- [IDE](https://themes.static-site-generator.com/ide/): Theme for an AI code editor: an editor product shot, workflow bands from plan to ship, pricing, downloads, release notes, docs and a changelog.
+- [IDE](https://themes.static-site-generator.com/ide/): A site for an AI code editor. It shows the editor, then the steps from plan to ship, prices, downloads, release notes, docs and a changelog.
 - [Advisor](https://themes.static-site-generator.com/advisor/): Financial advisory theme: a statement hero beside a menu of client situations, planning services, client questions and a clear route to an enquiry.
-- [Portfolio](https://themes.static-site-generator.com/portfolio/): Creative direction portfolio theme: an ivory and antique-gold palette, golden-ratio proportions and photo-led case studies and commissions.
-- [Product](https://themes.static-site-generator.com/product/): Product launch theme for things you can hold: highlights that walk through the product, a bento of specs as benefits, finishes, a model comparison, tech specs and a pre-order form.
+- [Portfolio](https://themes.static-site-generator.com/portfolio/): A portfolio for a creative director. It uses ivory and antique gold, golden-ratio proportions and case studies led by photos.
+- [Product](https://themes.static-site-generator.com/product/): A launch page for things you can hold. It walks through the product and turns specs into benefits, then shows finishes, models, tech specs and a pre-order form.
 - [Investment](https://themes.static-site-generator.com/investment/): Private equity firm theme: an investment criteria sheet, a sample portfolio grid, team, insights and responsible investment, with every figure labelled.
 - [Ecommerce](https://themes.static-site-generator.com/ecommerce/): Storefront theme for furniture and homeware: collection filters, product pages with dimensions and care, a demo basket and clear delivery terms.
 - [App](https://themes.static-site-generator.com/app/): Theme for a Mac and Windows app: the app’s own window as the hero, one feature per section, a price card, downloads with requirements, release notes and an FAQ.
@@ -30,8 +30,8 @@
 - [Club](https://themes.static-site-generator.com/club/): Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, taster booking, membership, results and coaches.
 - [Accounting](https://themes.static-site-generator.com/accounting/): Theme for a small accountancy practice: a services mega-menu, a home page with a sample filing diary, service pages with FAQs, pricing and contact.
 - [Opensource](https://themes.static-site-generator.com/opensource/): Theme for an open-source project: a download hero with the app on screen, features in alternating bands, editions compared, downloads, release, contributors and sponsors.
-- [Specification](https://themes.static-site-generator.com/specification/): Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a grouped FAQ, a contact form and an offline page.
-- [Platform](https://themes.static-site-generator.com/platform/): Company and product-family theme: product cards and a family table on the home page, a long product page with a scored readout, and docs.
+- [Specification](https://themes.static-site-generator.com/specification/): Docs for a parsing library. A code terminal leads, then guide and reference pages, grouped answers, a contact form and an offline page.
+- [Platform](https://themes.static-site-generator.com/platform/): A site for a company with a family of products. The home page has product cards and a family table, then a long product page with a score, and docs.
 - [Font](https://themes.static-site-generator.com/font/): Typeface specimen theme: a navy hero, one row per weight and style, a right-to-left page for a second script and a prose page.
 - [Planner](https://themes.static-site-generator.com/planner/): Journal theme for short daily reflections: a featured entry with landscape photography, a page for each date and an archive grouped by topic.
 - [Security](https://themes.static-site-generator.com/security/): Product theme for a passwordless security tool: a hero with the mark, bento feature cards, deep-dive articles, an FAQ and a download call to action.

@@ -10,7 +10,7 @@ layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
 headline: "Good design starts with a purpose."
-lead: "A technical reference needs a different layout from a magazine or a product launch. Explore live demos, find a theme that fits the work, and download the source."
+lead: "Free themes for Static Site Generator, each built for one kind of site. Open a live demo, check how it scores and download the source."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -37,10 +37,10 @@ en_current: ' aria-current="true"'
 fr_current: ""
 translation_key: "home"
 locale_path: "/"
-stat_tokens: "colour token pairs passing AAA contrast, light and dark"
-stat_a11y: "accessibility issues across all theme pages"
-stat_weight: "heaviest page, gzipped, including CSS and JS"
-stat_thirdparty: "third-party requests, on every page"
+stat_tokens: "colour pairs that pass AAA contrast, light and dark"
+stat_a11y: "accessibility issues across every theme page"
+stat_weight: "heaviest page, gzipped, with its CSS and JS"
+stat_thirdparty: "requests to other sites, on any page"
 ---
 
 <div class="sc-filter-bar" role="group" aria-label="Filter themes by category">
@@ -141,7 +141,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>IDE</h3>
-          <p class="tile-subhead">Theme for an AI code editor: an editor product shot, workflow bands from plan to ship, pricing, downloads, release notes, docs and a changelog.</p>
+          <p class="tile-subhead">A site for an AI code editor. It shows the editor, then the steps from plan to ship, prices, downloads, release notes, docs and a changelog.</p>
           <p class="tile-callout">3 layouts · AI code editor or IDE website</p>
         </div>
         <div class="tile-ctas">
@@ -181,7 +181,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Portfolio</h3>
-          <p class="tile-subhead">Creative direction portfolio theme: an ivory and antique-gold palette, golden-ratio proportions and photo-led case studies and commissions.</p>
+          <p class="tile-subhead">A portfolio for a creative director. It uses ivory and antique gold, golden-ratio proportions and case studies led by photos.</p>
           <p class="tile-callout">3 layouts · Creative direction portfolio</p>
         </div>
         <div class="tile-ctas">
@@ -201,7 +201,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Product</h3>
-          <p class="tile-subhead">Product launch theme for things you can hold: highlights that walk through the product, a bento of specs as benefits, finishes, a model comparison, tech specs and a pre-order form.</p>
+          <p class="tile-subhead">A launch page for things you can hold. It walks through the product and turns specs into benefits, then shows finishes, models, tech specs and a pre-order form.</p>
           <p class="tile-callout">6 layouts · Physical product launch page</p>
         </div>
         <div class="tile-ctas">
@@ -481,7 +481,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Specification</h3>
-          <p class="tile-subhead">Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a grouped FAQ, a contact form and an offline page.</p>
+          <p class="tile-subhead">Docs for a parsing library. A code terminal leads, then guide and reference pages, grouped answers, a contact form and an offline page.</p>
           <p class="tile-callout">6 layouts · Metadata parser documentation</p>
         </div>
         <div class="tile-ctas">
@@ -501,7 +501,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Platform</h3>
-          <p class="tile-subhead">Company and product-family theme: product cards and a family table on the home page, a long product page with a scored readout, and docs.</p>
+          <p class="tile-subhead">A site for a company with a family of products. The home page has product cards and a family table, then a long product page with a score, and docs.</p>
           <p class="tile-callout">4 layouts · Developer platform evidence site</p>
         </div>
         <div class="tile-ctas">
@@ -661,7 +661,7 @@ stat_thirdparty: "third-party requests, on every page"
 <section class="section sc-gates" aria-labelledby="scorecards-heading">
   <div class="container stack">
     <h2 id="scorecards-heading">Theme scorecards</h2>
-    <p>See how each theme scored across the ten quality checks built into Static Site Generator. Open a report for the results by category.</p>
+    <p>Each theme runs through the ten quality checks built into Static Site Generator. Open a report to see its results by category.</p>
     <details>
       <summary>Compare the theme scorecards</summary>
       <div class="scroll" role="region" aria-label="Theme quality scores" tabindex="0">
