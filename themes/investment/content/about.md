@@ -1,5 +1,5 @@
 ---
-name: "Thornfield"
+name: "Halverton"
 short_name: "CO"
 title: "About the theme | Investment private equity theme"
 description: "What the Investment private equity theme is for, how its black, ivory and red grid works, and how it keeps performance figures honest."
@@ -17,7 +17,7 @@ form_origin: "https://example.com"
 theme_style: "style-investment"
 theme_colour: "#090909"
 brand_mark: "C"
-footer_note: "Patient ownership, operational discipline and accountable partnership. Thornfield Capital is a fictional firm; nothing here is investment advice."
+footer_note: "Patient ownership, operational discipline and accountable partnership. Halverton Capital is a fictional firm; nothing here is investment advice."
 cta_primary: "Speak with the team"
 eyebrow: "About the theme"
 headline: "Conviction deserves context."
@@ -26,7 +26,7 @@ locale_path: "/investment/"
 base_path: "/investment/"
 en_current: ' aria-current="true"'
 fr_current: ""
-label_home: "Thornfield home"
+label_home: "Halverton home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -78,6 +78,6 @@ gates on every build.
 
 ## The sample firm
 
-Thornfield Capital, its fund, its portfolio companies, figures and quotes are
+Halverton Capital, its fund, its portfolio companies, figures and quotes are
 invented for this demonstration. Replace them with your own approved
 disclosures before you publish.

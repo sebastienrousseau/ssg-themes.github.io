@@ -1,5 +1,5 @@
 ---
-name: "Thornfield"
+name: "Halverton"
 short_name: "CO"
 title: "À propos du thème | thème capital-investissement Investment"
 description: "À quoi sert le thème Investment pour le capital-investissement, comment fonctionne sa grille noir, ivoire et rouge, et ses chiffres prudents."
@@ -17,7 +17,7 @@ form_origin: "https://example.com"
 theme_style: "style-investment"
 theme_colour: "#090909"
 brand_mark: "C"
-footer_note: "Actionnariat patient, discipline opérationnelle et partenariat responsable. Thornfield Capital est une société fictive ; rien ici n'est un conseil en investissement."
+footer_note: "Actionnariat patient, discipline opérationnelle et partenariat responsable. Halverton Capital est une société fictive ; rien ici n'est un conseil en investissement."
 cta_primary: "Parler à l'équipe"
 eyebrow: "À propos du thème"
 headline: "La rigueur comme parti pris graphique."
@@ -26,7 +26,7 @@ locale_path: "/investment/fr/"
 base_path: "/investment/"
 en_current: ""
 fr_current: ' aria-current="true"'
-label_home: "Accueil Thornfield"
+label_home: "Accueil Halverton"
 label_menu: "Menu"
 label_nav: "Principale"
 label_langs: "Langue"
@@ -81,6 +81,6 @@ construction.
 
 ## La société d'exemple
 
-Thornfield Capital, son fonds, ses participations, ses chiffres et ses
+Halverton Capital, son fonds, ses participations, ses chiffres et ses
 citations sont inventés pour cette démonstration. Remplacez-les par vos
 propres informations validées avant de publier.
