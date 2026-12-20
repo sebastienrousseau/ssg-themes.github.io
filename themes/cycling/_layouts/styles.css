@@ -1578,6 +1578,21 @@ main :is(.lead, .hero-lead) {
   text-wrap: pretty;
 }
 
+/* A live club site's roundel (brand_mark): the wordmark set in a ring,
+   like a jersey badge. The gallery sample shows the theme mark instead. */
+.roundel {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 2px solid currentcolor;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
 /* Theme mark: the beonux mark inlined in the brand link, drawn in
    currentColor so it follows the light and dark modes. */
 .theme-mark { display: inline-flex; flex: none; width: 2.75rem; height: 2.75rem; }

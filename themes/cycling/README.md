@@ -36,7 +36,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `logo_path` | JSON-LD `logo`, a path below the site URL | no |
 | `touch_icon_path` | `apple-touch-icon`, a path below the site root | no |
 | `logo_on_light`, `logo_on_dark`, `logo_width`, `logo_height` | Crest images for the earlier centred masthead | no |
-| `brand_mark` | Text wordmark: the crest when there is no crest image (the club bar shows the theme mark) | no |
+| `brand_mark` | Text wordmark: the crest when there is no crest image, and the club-bar roundel; when unset the club bar shows the theme mark | no |
 | `social_image`, `social_image_width`, `social_image_height`, `social_image_alt` | Open Graph and Twitter card image (absolute URL) | no |
 | `footer_note` | Footer line (raw HTML) | no |
 | `nav_1_label`/`nav_1_url` to `nav_5_label`/`nav_5_url`, `nav_cta_label`/`nav_cta_url` | The club bar. Without `nav_1_label` the earlier corner controls and centred crest render | no |
