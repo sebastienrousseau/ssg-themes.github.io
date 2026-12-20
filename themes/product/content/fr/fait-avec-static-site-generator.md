@@ -57,8 +57,8 @@ cur_specs: ""
 cur_compare: ""
 cur_support: ""
 cur_buy: ""
-eyebrow: "Colophon"
-headline: "Fait avec Static Site Generator"
+eyebrow: "Fait avec Static Site Generator"
+headline: "Comment la démo Tessaro est construite"
 lead: "La démo Tessaro est un ensemble de pages statiques : pas de serveur, pas de pistage, rien de chargé depuis un autre site."
 ---
 
