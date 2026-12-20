@@ -12,6 +12,12 @@ content_dir = "themes/ai/content"
 template_dir = "themes/ai/_layouts"
 output_dir = "public/ai"
 
+# English at the root, French under /fr/: the two languages the suite ships.
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
 [agents]
 agents_txt = true
 ai_plugin = true
