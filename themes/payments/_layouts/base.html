@@ -79,15 +79,15 @@
   </head>
 
   <body class="payments-theme"{{#if storage_prefix}} data-storage-prefix="{{storage_prefix}}"{{/if}}>
-    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <a class="skip-link" href="#main-content">{{#if label_skip}}{{label_skip}}{{else}}Skip to main content{{/if}}</a>
 
-    {{> header}}
+    {{#if lang_fr}}{{> partials/header-fr}}{{else}}{{> header}}{{/if}}
 
     <main id="main-content">
       {{#block "main"}}{{/block}}
     </main>
 
-    {{> footer}}
+    {{#if lang_fr}}{{> partials/footer-fr}}{{else}}{{> footer}}{{/if}}
 
     <script src="{{site_path}}main.js" defer></script>
     <script src="{{site_path}}payments-prism.js" defer></script>

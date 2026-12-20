@@ -740,7 +740,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .milestone { display: grid; gap: var(--space-3xs); align-content: start; padding: var(--space-m); background: var(--surface); border: 1px solid var(--line-soft); border-block-start: 0.25rem solid var(--line); border-radius: var(--radius-m); }
 .milestone.is-past { border-block-start-color: var(--ok); }
 .milestone.is-next { border-block-start-color: var(--accent); }
-.milestone-date { color: var(--ink-muted); font-size: var(--fs--1); font-weight: 600; display: flex; gap: var(--space-2xs); align-items: center; }
+.milestone-date { color: var(--ink-muted); font-size: var(--fs--1); font-weight: 600; display: flex; flex-wrap: wrap; gap: var(--space-2xs); align-items: center; }
 .milestone h3 { font-size: var(--fs-0); }
 .milestone p { color: var(--ink-soft); font-size: var(--fs--1); }
 
@@ -813,7 +813,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .region { display: grid; gap: var(--space-2xs); align-content: start; padding: var(--space-m); background: var(--surface); border: 1px solid var(--line-soft); border-radius: var(--radius-l); }
 .region-head { display: flex; align-items: center; gap: var(--space-2xs); }
 .region-head h3 { font-size: var(--fs-1); }
-.region dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-3xs) var(--space-s); margin: 0; font-size: var(--fs--1); }
+.region dl { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--space-3xs) var(--space-s); margin: 0; font-size: var(--fs--1); }
 .region dt { color: var(--ink-muted); }
 .region dd { margin: 0; color: var(--ink); font-variant-numeric: tabular-nums; text-align: end; white-space: nowrap; }
 
@@ -903,6 +903,14 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .content-body pre code { color: inherit; }
 .content-body :not(pre) > code { padding: 0 var(--space-3xs); background: var(--surface-soft); border-radius: var(--radius-s); color: var(--ink); overflow-wrap: anywhere; }
 .content-body table { display: block; overflow-x: auto; border: 1px solid var(--line-soft); border-radius: var(--radius-m); background: var(--surface); }
+/* Inside the generator's focusable scroll region the region scrolls, not
+   the table, so keyboard users can reach what overflows. */
+.content-body .ssg-table-scroll { overflow-x: auto; max-width: 100%; }
+.content-body .ssg-table-scroll > table { display: table; overflow: visible; width: 100%; }
+/* Skeletonic lets a cell break anywhere, which shrinks a column of labels
+   to one letter per line; whole words wrap instead, and the region
+   scrolls when they do not fit. */
+.content-body :is(td, th) { overflow-wrap: break-word; }
 .content-body > .table-responsive { max-width: none; }
 .heading-anchor { margin-inline-start: var(--space-2xs); color: var(--ink-muted); font-weight: 400; text-decoration: none; opacity: 1; }
 .heading-anchor:hover { color: var(--accent); }
@@ -1318,6 +1326,13 @@ select, input, textarea, .pill-select { max-width: 100%; }
   }
 }
 /* End FAQ. */
+
+/* Form controls do not inherit the page's family by default, and the
+   generator's search button and field set their own: every one takes the
+   system stack, so a label never falls back to the browser's Arial. */
+.payments-theme :is(button, input, select, textarea),
+.payments-theme #ssg-search-widget :is(#ssg-search-btn, #ssg-search-input),
+.payments-theme :is(#ssg-search-btn, #ssg-search-input) { font-family: inherit; }
 
 /* In the footer the menu opens upwards, from the toggle's start edge. */
 .footer-utilities .ap-lang-menu { inset-block-start: auto; inset-block-end: calc(100% + var(--space-3xs)); inset-inline-start: 0; inset-inline-end: auto; }
