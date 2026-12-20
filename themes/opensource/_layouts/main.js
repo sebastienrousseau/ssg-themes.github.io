@@ -71,6 +71,25 @@
       }
     }
 
+    /* ---------------- copy buttons ---------------- */
+    /* The buttons ship `hidden`: a button that cannot copy is never shown.
+       They appear only where the Clipboard API exists. */
+    if (navigator.clipboard) {
+      Array.prototype.forEach.call(document.querySelectorAll('.copy-btn[data-copy]'), function (btn) {
+        var code = document.getElementById(btn.getAttribute('data-copy'));
+        if (!code) return;
+        var label = btn.firstChild ? btn.firstChild.nodeValue : '';
+        var done = btn.getAttribute('data-copied') || label;
+        btn.hidden = false;
+        btn.addEventListener('click', function () {
+          navigator.clipboard.writeText(code.textContent.trim()).then(function () {
+            btn.firstChild.nodeValue = done;
+            window.setTimeout(function () { btn.firstChild.nodeValue = label; }, 2000);
+          }, function () {});
+        });
+      });
+    }
+
     /* ---------------- theme mode (system / light / dark) ---------------- */
     /* Three states, not two. A two-way switch gives no way back to following
        the operating system once it has been touched: the first click stamps

@@ -6,7 +6,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Open-source project theme: a home page with a one-line install and copy button, version and licence badges, three jobs, a real config and terminal example, platforms, the latest release, docs, community and sponsors; documentation pages with a section menu, breadcrumbs and previous/next links.",
+  "description": "Open-source project theme: a charcoal download hero with the app on screen and a one-line install, project facts, three steps told in alternating bands, editions compared, downloads per platform, the latest release, docs, community, sponsors and FAQ; documentation pages with a section menu, breadcrumbs and previous/next links.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Open-source project website",
-  "catalogue_description": "Theme for an open-source project: a one-line install with a copy button, version and licence, three jobs, platforms, releases, docs, contributors and sponsors."
+  "catalogue_description": "Theme for an open-source project: a download hero with the app on screen, features in alternating bands, editions compared, downloads, release, contributors and sponsors."
 }
