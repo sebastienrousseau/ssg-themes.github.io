@@ -76,9 +76,9 @@ label_basket_added: "Ajouté au panier : {name}."
 title: "Fait avec Static Site Generator | Larchwood"
 description: "Comment est construite la boutique d’exemple Larchwood : Static Site Generator produit fiches et données structurées, Skeletonic habille la vitrine."
 eyebrow: "Colophon"
-headline: "Fait avec Static Site Generator"
+headline: "Comment cette boutique d’exemple est construite"
 lead: "Cette boutique d’exemple est du HTML statique, produit par Static Site Generator et mis en forme avec Skeletonic."
-crumb_name: "Fait avec Static Site Generator"
+crumb_name: "Comment cette boutique d’exemple est construite"
 crumb_home_rel: "fr/"
 ---
 

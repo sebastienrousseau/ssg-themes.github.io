@@ -76,9 +76,9 @@ label_basket_added: "Added to your basket: {name}."
 title: "Made with Static Site Generator | Larchwood"
 description: "How the Larchwood sample shop is built: Static Site Generator writes its product pages and structured data, and Skeletonic styles the storefront."
 eyebrow: "Colophon"
-headline: "Made with Static Site Generator"
+headline: "How this sample shop is built"
 lead: "This sample shop is plain static HTML, written by Static Site Generator and styled with Skeletonic."
-crumb_name: "Made with Static Site Generator"
+crumb_name: "How this sample shop is built"
 crumb_home_rel: ""
 ---
 
