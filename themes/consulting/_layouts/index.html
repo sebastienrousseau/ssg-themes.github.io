@@ -12,9 +12,10 @@
       <h1 id="hero-heading">{{headline}}</h1>
       <p class="hero-lead">{{lead}}</p>
       <div class="hero-actions">
-        <a class="btn-primary" href="{{locale_path}}{{slug_projects}}">{{cta_primary}}</a>
-        <a class="btn-secondary" href="{{locale_path}}{{slug_notes}}">{{cta_secondary}}</a>
+        <a class="btn-primary" href="{{locale_path}}{{#if cta_primary_slug}}{{cta_primary_slug}}{{else}}{{slug_projects}}{{/if}}">{{cta_primary}}</a>
+        <a class="btn-secondary" href="{{locale_path}}{{#if cta_secondary_slug}}{{cta_secondary_slug}}{{else}}{{slug_notes}}{{/if}}">{{cta_secondary}}</a>
       </div>
+      {{#if hero_note}}<p class="hero-note">{{hero_note}}</p>{{/if}}
     </div>
   </div>
 </section>

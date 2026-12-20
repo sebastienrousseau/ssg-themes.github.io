@@ -1,6 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Advisory portrait illustration">
-  <rect width="512" height="512" rx="36" fill="#e8f1fd"/>
-  <circle cx="256" cy="196" r="84" fill="#00458f" opacity="0.16"/>
-  <circle cx="256" cy="196" r="64" fill="#00458f"/>
-  <path d="M128 430c18-74 68-114 128-114s110 40 128 114" fill="#1d1d1f"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Illustrated portrait of a fictional advisor">
+  <rect width="512" height="512" fill="#e8f1fd"/>
+  <circle cx="256" cy="512" r="236" fill="#cfe1f7"/>
+  <path d="M168 214c-6-78 38-128 92-128 58 0 98 46 90 128-3 38-12 70-24 92H190c-12-22-20-54-22-92Z" fill="#2b2320"/>
+  <path d="M232 290h48v44c0 14-11 24-24 24s-24-10-24-24Z" fill="#c99a7d"/>
+  <ellipse cx="256" cy="214" rx="66" ry="82" fill="#e2b896"/>
+  <path d="M188 196c4-58 34-86 72-86 42 0 70 30 68 74-34-6-66-24-84-52-10 30-30 52-56 64Z" fill="#2b2320"/>
+  <path d="M96 512c6-92 58-150 128-166l32 52 32-52c70 16 122 74 128 166Z" fill="#14325c"/>
+  <path d="M224 346l32 52 32-52-14-6-18 30-18-30Z" fill="#fbfbfd"/>
+  <path d="M190 360l34 56-12 96h-24ZM322 360l-34 56 12 96h24Z" fill="#0d2443"/>
+  <circle cx="346" cy="430" r="7" fill="#5cb8ff"/>
 </svg>

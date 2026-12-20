@@ -600,7 +600,7 @@
   var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (!reduceMotion && "IntersectionObserver" in window) {
     var targets = document.querySelectorAll(
-      ".card, .note, .agent-card, .timeline > li, .project-detail-inner, .feature-grid > *, .studio-split > *"
+      ".card, .note, .agent-card, .timeline > li, .project-detail-inner, .feature-grid > *, .studio-split > *, .audience-item, .offer, .proof-tile, .step, .scope-col"
     );
     targets.forEach(function (el) { el.classList.add("reveal"); });
     var io = new IntersectionObserver(function (entries) {
