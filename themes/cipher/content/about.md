@@ -1,6 +1,6 @@
 ---
 name: "Cipher"
-title: "About us | Cipher"
+title: "About Cipher | The team behind the offline generator"
 description: "Who makes Cipher, why the team built an offline passphrase generator, and how the app counts entropy without promising more than the maths can give."
 keywords: "about Cipher, offline passphrase generator, Diceware word list, entropy"
 author: "Cipher"

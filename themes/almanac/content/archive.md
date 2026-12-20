@@ -34,7 +34,7 @@ banner: "https://cloudcdn.pro/stocks/images/alessio-soggetti-C4HO6MzEWrU-1200.we
 social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-C4HO6MzEWrU-1200.webp"
 ---
 
-# Archive
+# The Almanac Archive
 
 Explore six short reflections for different moments in the day, plus a dated journal entry. Each one pairs a practical exercise with a question you can answer in your own time.
 

@@ -1,6 +1,6 @@
 # Passphrase
 
-A gallery theme for a password-generator app: a working in-browser generator (random passwords, Diceware passphrases, a key-derivation mode and honeyword decoys), a live entropy and search-space readout, an architecture section, a command-line panel and a FAQ, in English and French.
+A gallery theme for an open-source password-generator tool: a working in-browser generator (random passwords, Diceware passphrases, long keys and honeyword decoys), a live entropy and search-space readout, a section on each mode, a command-line panel and an FAQ, in English and French.
 
 ![Passphrase screenshot](images/screenshot.png)
 
@@ -22,7 +22,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 
 | Key | Used for |
 | --- | --- |
-| `brand_name` | Header and footer brand, and the product name in the home page copy |
+| `brand_name` | Header and footer brand |
 | `brand_badge` | Optional badge beside the brand name (for example a release label) |
 | `repo_url`, `repo_label` | Optional source link in the header, footer and closing section |
 | `package_url`, `releases_url`, `docs_url` | Optional package, releases and documentation links |
@@ -32,6 +32,8 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `form_action`, `form_origin` | Contact form endpoint and the origin the CSP allows for it |
 
 Links whose key is unset are left out. The sample points every link at example.com.
+
+Every visible string in the header, footer and home page comes from front matter too: `pp_nav_*` and `pp_foot_*` keys on every page, and `pp_*` keys on the home page, so each language edition carries its own words. The generator's live readout (strength labels and explainers written by `main.js`) is still English only.
 
 ## Diceware wordlist
 

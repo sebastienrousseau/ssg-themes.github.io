@@ -55,14 +55,14 @@ foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
 title: "API and command-line reference for Metadata"
-description: "The functions Your Library exposes, what each returns, and the options of the command-line tool, with short examples for every call."
+description: "The functions Metadata exposes, what each returns, and the options of the command-line tool, with short examples for every call."
 keywords: "document metadata, front matter parser, yaml, toml, json, library, cli"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "reference"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Your Library documentation"
+banner_alt: "Metadata documentation"
 eyebrow: "Reference"
 headline: "API and CLI reference"
 lead: "Every public function and command-line option."
@@ -96,7 +96,7 @@ The library exposes a few small functions, each returning a result rather than p
 <span class="terminal-dot dot-red"></span>
 <span class="terminal-dot dot-yellow"></span>
 <span class="terminal-dot dot-green"></span>
-<span class="terminal-title">shell — yourlib --help</span>
+<span class="terminal-title">shell: yourlib --help</span>
 </div>
 <div class="terminal-body">
 <div class="t-line"><span class="t-prompt">$</span>yourlib read &lt;file&gt; [--format json|yaml|toml] [--output &lt;path&gt;]</div>

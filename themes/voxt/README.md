@@ -1,4 +1,4 @@
-# Voxt — SSG Theme
+# Voxt: an SSG theme
 
 Voxt is a modern, single-page developer and AI showcase theme for Static Site Generator (SSG).
 

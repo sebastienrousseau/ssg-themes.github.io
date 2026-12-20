@@ -1,6 +1,6 @@
 ---
 name: "Cipher"
-title: "Contact | Cipher"
+title: "Contact Cipher | Licences, support and flaw reports"
 description: "Write to the Cipher team about team licences, the command-line tool, or a flaw you found in how the app picks or counts words and characters."
 keywords: "Cipher contact, team licence, report a flaw"
 author: "Cipher"

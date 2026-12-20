@@ -1,9 +1,9 @@
 ---
 name: "Steward"
 short_name: "ST"
-title: "À propos — Steward"
+title: "À propos de Steward | Thème de conseil financier"
 description: "Les principes de gouvernance, de preuve et de responsabilité qui sous-tendent le thème de conseil financier Steward."
-keywords: "about Steward theme, financial advisory design"
+keywords: "à propos de Steward, site de conseil financier, gestion de patrimoine"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "page"
@@ -123,23 +123,33 @@ ste_tell_us_what_you: "Dites-nous ce que vous avez à arbitrer. Nous vous dirons
 ste_common_client_needs: "Besoins fréquents"
 ste_illustrative_firm_proof: "Éléments de preuve (exemple)"
 ui_services_2: "Services"
+label_skip: "Aller au contenu principal"
+label_demo_content: "Contenu de démonstration."
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
+label_theme_system: "Système"
+label_menu: "Menu"
+label_explore: "Explorer"
+nav_about: "À propos"
+slug_about: "a-propos"
 ---
 
-## Designed for consequential information
+## Pensé pour une information qui engage
 
-Steward is built for organisations that need to communicate expertise without
-turning trust into theatre. Its hierarchy pairs editorial serif display type
-with compact operational labels, deliberate whitespace and a strict grid.
+Steward s'adresse aux organisations qui doivent faire valoir leur expertise
+sans transformer la confiance en mise en scène. Sa hiérarchie associe des
+titres éditoriaux à empattements, des libellés opérationnels compacts, des
+blancs assumés et une grille stricte.
 
-## Accessibility is structural
+## L'accessibilité fait partie de la structure
 
-Every interactive target is at least 44 pixels in both dimensions. Content
-reflows without horizontal scrolling at 320 pixels and at 400% zoom. Light,
-dark, forced-colour, reduced-motion, print, no-JavaScript and no-CSS modes are
-all treated as first-class presentations.
+Chaque cible interactive mesure au moins 44 pixels dans les deux dimensions.
+Le contenu se réorganise sans défilement horizontal dès 320 pixels de large.
+Les modes clair et sombre, le mouvement réduit, l'impression et la lecture sans
+JavaScript sont traités comme des présentations à part entière.
 
-## Make the claims your own
+## Des affirmations à vous approprier
 
-The names, results and testimonials in the demonstration are fictional. Replace
-them with evidence your organisation can publish, and keep qualifications close
-to the figures they explain.
+Les noms, les chiffres et les témoignages de la démonstration sont fictifs.
+Remplacez-les par des éléments que votre organisation peut publier, et placez
+chaque réserve au plus près du chiffre qu'elle nuance.

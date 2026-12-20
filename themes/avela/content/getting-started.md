@@ -1,5 +1,5 @@
 ---
-title: "Get Started with the Avela Documentation Theme"
+title: "Get Started: Download and Set Up the Docs"
 description: "Download Avela, explore its layouts and content, and prepare your documentation site with searchable guides and your own brand."
 keywords: "Avela, documentation theme, installation, static site generator"
 author: "SSG Theme Suite"

@@ -1,7 +1,7 @@
 ---
 name: "Kairo"
 short_name: "KA"
-title: "About — Kairo"
+title: "About Kairo | Art-direction portfolio theme"
 description: "The concept, responsive system and inclusive design principles behind the Kairo creative portfolio theme."
 keywords: "about Kairo theme, creative portfolio design"
 author: "SSG Theme Suite"
@@ -38,13 +38,24 @@ base_path: "/kairo/"
 en_current: ' aria-current="true"'
 fr_current: ""
 translation_key: "about"
+label_skip: "Skip to main content"
+label_demo_content: "Demonstration content."
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+label_theme_system: "System"
+label_menu: "Menu"
+label_explore: "Explore"
+nav_about: "About"
+slug_about: "about"
+nav_process: "Process"
+nav_contact: "Contact"
 ---
 
 ## A portfolio with range
 
 Kairo takes its cue from cinematic art-direction portfolios: giant type,
-cropped geometry and confident negative space. The composition is original and
-uses no external photography, font service or tracking script.
+cropped geometry and confident negative space. The composition is original, its photographs ship with the theme, and it
+calls no font service or tracking script.
 
 ## Drama without exclusion
 

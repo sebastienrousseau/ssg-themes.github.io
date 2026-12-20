@@ -1,6 +1,6 @@
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="{{site_path}}">
+    <a class="brand" href="{{locale_path}}">
       <span class="brand-mark" aria-hidden="true">{{brand_mark}}</span>
       <span>{{name}}</span>
     </a>
@@ -9,11 +9,11 @@
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
     </button>
     <nav class="site-nav" id="navMenu" aria-label="{{label_nav}}">
-      <a href="{{site_path}}#services">{{nav_services}}</a>
-      <a href="{{site_path}}#process">{{nav_how}}</a>
-      <a href="{{site_path}}#specialists">{{nav_specialists}}</a>
-      <a href="{{site_path}}#faq">{{nav_faqs}}</a>
-      <a href="{{site_path}}about/">{{nav_about}}</a>
+      <a href="{{locale_path}}#services">{{nav_services}}</a>
+      <a href="{{locale_path}}#process">{{nav_how}}</a>
+      <a href="{{locale_path}}#specialists">{{nav_specialists}}</a>
+      <a href="{{locale_path}}#faq">{{nav_faqs}}</a>
+      <a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a>
       <a class="nav-cta" href="{{locale_path}}#contact">{{cta_primary}}</a>
     </nav>
     <details class="ap-lang">
@@ -29,9 +29,9 @@
     </div>
     </div>
     </details>
-    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
       <span class="visually-hidden">{{label_theme}}</span>
-      <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
         <span class="theme-icon" aria-hidden="true"></span>
     </button>
   </div>

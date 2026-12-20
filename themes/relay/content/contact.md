@@ -1,5 +1,5 @@
 ---
-title: "Contact: Relay"
+title: "Contact Relay | Questions about a diagnostic report"
 description: "How to reach the Relay team, what to include so the answer is useful, and how long a reply takes."
 keywords: "Relay contact, enquiries"
 layout: "contact"
@@ -35,9 +35,9 @@ label_explore: "Explore"
 label_start: "Start a conversation"
 label_demo_content: "Demonstration content."
 label_made_with: "Made with SSG"
-nav_services: "Services"
-nav_work: "Work"
-nav_work_long: "Selected work"
+nav_services: "Method"
+nav_work: "Report"
+nav_work_long: "Sample report"
 nav_about: "About"
 nav_contact: "Contact"
 slug_about: "about"
@@ -51,6 +51,7 @@ label_form_email: "Email address"
 label_form_email_hint: "Used only to reply to this message."
 label_form_message: "Message"
 label_form_send: "Send message"
+label_skip: "Skip to main content"
 ---
 
 ## How to reach us

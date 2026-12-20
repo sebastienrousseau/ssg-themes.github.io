@@ -55,16 +55,16 @@ foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
 title: "Supported formats: YAML, TOML and JSON metadata headers"
-description: "The three metadata formats Your Library reads, how each is detected from its fence, and how to choose one for your documents and pipeline."
+description: "The three metadata formats Metadata reads, how each is detected from its fence, and how to choose one for your documents and pipeline."
 keywords: "document metadata, front matter parser, yaml, toml, json, library, cli"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "formats"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Your Library documentation"
+banner_alt: "Metadata documentation"
 eyebrow: "Formats"
-headline: "Supported formats"
+headline: "Formats Metadata reads"
 lead: "YAML, TOML and JSON, each detected from its fence."
 category: "Documentation"
 changefreq: "monthly"
@@ -72,7 +72,7 @@ priority: "0.8"
 schema_type: "WebPage"
 ---
 
-Your Library reads three header formats. Each is detected from its fence, and all three parse into the same value model.
+Metadata reads three header formats. Each is detected from its fence, and all three parse into the same value model.
 
 ## YAML
 

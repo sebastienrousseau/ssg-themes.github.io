@@ -1,7 +1,7 @@
 ---
 name: "Your Company"
 short_name: "Your Company"
-title: "The report format, version 1"
+title: "Your report format: version 1, field by field"
 description: "The open format every report is written in, with its schema and an offline verifier."
 keywords: "company, products, open source, documentation"
 author: "Your Company"

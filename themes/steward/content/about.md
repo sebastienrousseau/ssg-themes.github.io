@@ -1,7 +1,7 @@
 ---
 name: "Steward"
 short_name: "ST"
-title: "About — Steward"
+title: "About Steward | Institutional financial advisory theme"
 description: "The principles, governance and accessibility foundations behind the Steward institutional-finance theme."
 keywords: "about Steward theme, financial advisory design"
 author: "SSG Theme Suite"
@@ -39,6 +39,15 @@ base_path: "/steward/"
 en_current: ' aria-current="true"'
 fr_current: ""
 translation_key: "about"
+label_skip: "Skip to main content"
+label_demo_content: "Demonstration content."
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+label_theme_system: "System"
+label_menu: "Menu"
+label_explore: "Explore"
+nav_about: "About"
+slug_about: "about"
 ---
 
 ## Designed for consequential information
@@ -50,12 +59,12 @@ with compact operational labels, deliberate whitespace and a strict grid.
 ## Accessibility is structural
 
 Every interactive target is at least 44 pixels in both dimensions. Content
-reflows without horizontal scrolling at 320 pixels and at 400% zoom. Light,
-dark, forced-colour, reduced-motion, print, no-JavaScript and no-CSS modes are
-all treated as first-class presentations.
+reflows without horizontal scrolling at 320 pixels wide. Light and dark
+schemes, reduced motion, print and reading without JavaScript are treated as
+presentations in their own right.
 
 ## Make the claims your own
 
-The names, results and testimonials in the demonstration are fictional. Replace
-them with evidence your organisation can publish, and keep qualifications close
-to the figures they explain.
+The names, figures and testimonials in the demonstration are fictional.
+Replace them with evidence your organisation can publish, and keep each
+qualification next to the figure it explains.

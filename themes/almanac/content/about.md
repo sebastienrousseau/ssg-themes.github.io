@@ -34,7 +34,7 @@ banner: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1200.we
 social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-gdE-5Oui1Y0-1200.webp"
 ---
 
-# About
+# About Almanac
 
 Almanac is a static site theme for short reflections, reading notes and daily journals. A spacious reading column gives each entry room to breathe. The archive groups related entries so readers can find them again. It is designed for writers who want a quiet home for short, connected pieces rather than a busy feed.
 

@@ -57,6 +57,6 @@ banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 
 12 January 2026
 
-> ## Begin with the smallest useful task. Momentum is easier to keep than to find.
+> ## Begin with one small task. Momentum is easier to keep than to find.
 >
 > Almanac

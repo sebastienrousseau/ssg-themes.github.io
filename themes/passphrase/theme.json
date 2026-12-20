@@ -4,7 +4,7 @@
   "version": "0.0.1",
   "license": "MIT",
   "category": "Developer Tools",
-  "description": "Password-generator app theme: entropy estimators, offline Diceware tables and interactive configuration consoles.",
+  "description": "Site theme for an open-source password generator: a live console with password, Diceware, long-key and honeyword modes, an entropy readout, a terminal demo and an FAQ.",
   "author": "SSG Theme Suite",
   "origin": "https://example.com",
   "min_ssg_version": "0.0.56",

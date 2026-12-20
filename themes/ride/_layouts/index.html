@@ -24,9 +24,11 @@
   <h1 id="hero-title">{{headline}}</h1>
   <p class="subtitle"><em>{{subtitle}}</em></p>
   <p class="lead">{{lead}}</p>
-  <a class="arrow-link" href="#section" aria-label="Learn more">
+  {{#if arrow_target}}
+  <a class="arrow-link" href="#{{arrow_target}}" aria-label="{{arrow_label}}">
     <img src="{{site_path}}assets/images/arrow.svg" width="60" height="33" alt="" aria-hidden="true" />
   </a>
+  {{/if}}
 </section>
 
 <div class="container">

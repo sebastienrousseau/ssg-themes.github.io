@@ -55,14 +55,14 @@ foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
 title: "Security notes: limits and testing for untrusted files"
-description: "How Your Library keeps reading untrusted files safe: default limits on depth, keys and size, the tests it runs, and how to report a problem."
+description: "How Metadata keeps reading untrusted files safe: default limits on depth, keys and size, the tests it runs, and how to report a problem."
 keywords: "document metadata, front matter parser, yaml, toml, json, library, cli"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "security"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Your Library documentation"
+banner_alt: "Metadata documentation"
 eyebrow: "Security"
 headline: "Security notes"
 lead: "Bounded work and continuous testing on every parser."
@@ -72,7 +72,7 @@ priority: "0.7"
 schema_type: "WebPage"
 ---
 
-Your Library is written to read files you did not write. This page lists what it does to keep that safe.
+Metadata is written to read files you did not write. This page lists what it does to keep that safe.
 
 ## Bounded work
 

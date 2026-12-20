@@ -37,6 +37,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `social_image`, `social_image_width`, `social_image_height`, `social_image_alt` | Open Graph and Twitter card image (absolute URL) | no |
 | `footer_note` | Footer line before the policy links (raw HTML) | no |
 | `video`, `video_src`, `video_poster` | Home video: `video` shows the pause control; the other two are paths below the site root | home only |
+| `arrow_target`, `arrow_label` | Home hero arrow: the id of the element it scrolls to, and its accessible name; the arrow is left out when `arrow_target` is unset | home only |
 
 The sample sets `brand_mark` instead of crest images, and points `social_image` at a stock photograph on cloudcdn.pro.
 

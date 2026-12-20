@@ -1,13 +1,13 @@
 ---
 form_origin: "https://example.com"
 layout: index
-title: "Voxt | AI development environment website template for SSG"
+title: "Voxt | Disposable AI dev environment template for SSG"
 description: "Introduce a disposable developer environment with a terminal preview and a quick start for engineers and AI tool builders."
 eyebrow: "Dev Tools & AI Showcase"
 author: "SSG Theme Suite"
 name: Voxt
-headline: Portable, Disposable AI Developer Environments
-lead: Ultra-performant dev containers featuring a 4-pane TMUX IDE, stdio Model Context Protocol (MCP) AI agents, git worktree pairing, and sub-500ms startup times.
+headline: "Portable, disposable AI developer environments"
+lead: "Dev containers with a four-pane TMUX IDE, stdio Model Context Protocol (MCP) agents, paired Git worktrees and dotfiles baked in at build time."
 language: en-GB
 logo_alt: "Voxt container environment logo"
 light_trace_alt: "Circular blue and magenta light trails drawn against a black field"
@@ -43,6 +43,17 @@ nav_security: "Security"
 nav_faq: "FAQ"
 cta_primary: "Get Started"
 translation_key: "home"
+label_skip: "Skip to main content"
+footer_desc: "Portable, disposable AI developer environments from the Hyperbox suite."
+footer_copy: "Dual-licensed under Apache 2.0 and MIT."
+pill_tag: "New"
+pill_text: "v0.0.4 release · TMUX IDE · MCP agent · worktrees"
+cta_quickstart: "Quick start"
+cta_github: "Star on GitHub"
+label_ide_preview: "Preview of the four-pane TMUX IDE"
+label_editor: "Neovim code editor"
+label_terminal: "Integrated terminal"
+label_agent: "AI agent panel"
 ---
 
 <section id="overview" class="section">
@@ -187,7 +198,7 @@ make mosh</code></pre>
       </div>
       <div class="card">
         <h3>Hermetic CI & SAST</h3>
-        <p>100% unit tested with Bats, ShellCheck linting, Hadolint OCI auditing, and Trivy CVE vulnerability scans.</p>
+        <p>Unit tests with Bats, ShellCheck linting, Hadolint OCI auditing, and Trivy CVE vulnerability scans.</p>
       </div>
     </div>
   </div>
@@ -198,8 +209,8 @@ make mosh</code></pre>
     <h2 class="section-title text-center">Frequently Asked Questions</h2>
     <div class="faq-stack">
       <div class="card">
-        <h3>What is the startup overhead?</h3>
-        <p>Under 500 milliseconds. All dotfiles and plugins are pre-baked at image build time, ensuring immediate zero-network launch.</p>
+        <h3>How quickly does a container start?</h3>
+        <p>Quickly: dotfiles and plugins are baked into the image at build time, so a launch fetches nothing from the network.</p>
       </div>
       <div class="card">
         <h3>Can I customize the dotfiles?</h3>

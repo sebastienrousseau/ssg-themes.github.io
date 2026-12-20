@@ -1,7 +1,7 @@
 ---
-title: "How Keyless works: the guide"
-description: "How Your Tool signs a command with your security key, how the server verifies it, and which algorithms protect each step."
-keywords: "Your Tool guide, security model, passkey, hardware key, verifier"
+title: "How Keyless works: approving a command, step by step"
+description: "How Keyless signs a command with your security key, how the server verifies it, and which algorithms protect each step."
+keywords: "Keyless guide, security model, passkey, hardware key, verifier"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
@@ -11,7 +11,7 @@ schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
 eyebrow: "Guide"
-headline: "How it works"
+headline: "How Keyless approves a command"
 subtitle: "From the key on your desk to the command on the server, step by step."
 last_reviewed: "2026-12-08"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
@@ -22,7 +22,7 @@ short_name: "Keyless"
 author: "Your Company"
 brand_name: "Keyless"
 brand_dot: "."
-label_home: "yourtool home page"
+label_home: "Keyless home page"
 label_skip: "Skip to content"
 label_theme: "Colour theme:"
 label_theme_light: "Light"
@@ -30,23 +30,23 @@ label_theme_dark: "Dark"
 label_theme_system: "System"
 label_sitemap: "Sitemap"
 repo_url: "https://example.com/your-tool/source/"
-repo_label: "Your Tool source code"
+repo_label: "Keyless source code"
 logo: "/brand/mark.svg"
 logo_type: "image/svg+xml"
 touch_icon: ""
 img_origin: ""
 banner: ""
 banner_local: "images/screenshot.png"
-banner_alt: "Your Tool home page"
+banner_alt: "Keyless home page"
 org_type: "Organization"
 org_name: "Your Company"
 org_url: "https://example.com/"
 copyright_years: "2026"
-licence_lead: "Your Tool is licensed under the"
+licence_lead: "Keyless is licensed under the"
 licence_label: "MIT License"
 licence_url: "https://example.com/your-tool/licence/"
 foot_built: "Built with the"
-app_name: "Your Tool"
+app_name: "Keyless"
 app_description: "A command-line tool that runs a remote command only after a fresh approval from a hardware security key."
 app_category: "SecurityApplication"
 app_os: "macOS, Linux, Windows"
@@ -55,12 +55,12 @@ label_nav: "Main navigation"
 ---
 ## The life of a command
 
-You type a command on your laptop. Your Tool asks the server for a one-time
+You type a command on your laptop. Keyless asks the server for a one-time
 challenge, your security key signs it after you touch it, and the signed
 request travels to the server over SSH.
 
 ```sh
-yourtool my-server "uptime"
+keyless my-server "uptime"
 ```
 
 ## The security model

@@ -1,7 +1,7 @@
 ---
 name: "Visage"
 short_name: "VI"
-title: "About — Visage"
+title: "About Visage | Consent-led aesthetic clinic theme"
 description: "The consent-led content model and inclusive foundations behind the Visage aesthetic health theme."
 keywords: "about Visage theme, inclusive health design"
 author: "SSG Theme Suite"
@@ -42,21 +42,29 @@ nav_specialists: "Specialists"
 nav_faqs: "FAQs"
 nav_about: "About"
 translation_key: "about"
+label_skip: "Skip to main content"
+label_demo_content: "Demonstration content."
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+label_theme_system: "System"
+slug_about: "about"
 ---
 
 ## A careful tone
 
-Visage avoids before-and-after pressure, countdowns and claims of perfection.
-Its language is deliberately neutral and its lavender accent is decoration,
-never the only way information is communicated.
+Visage avoids before-and-after pressure, countdowns and promises of perfection.
+Its language stays neutral, and its lavender accent is decoration: colour is
+never the only way a page carries information.
 
 ## Health content needs review
 
-The theme is a design demonstration, not clinical or legal guidance. Any real
-deployment should be reviewed by qualified practitioners and adapted to the
-advertising, privacy and consent requirements of its jurisdiction.
+The theme is a design demonstration, not clinical or legal guidance. The
+practitioners named on the home page are illustrative. A real clinic should
+have every page reviewed by qualified practitioners and adapted to the
+advertising, privacy and consent rules of its jurisdiction.
 
 ## Inclusive by default
 
-The reading measure, high-contrast palettes, keyboard behaviour and responsive
-grid are tested across light, dark, forced-colour and reduced-motion settings.
+The reading measure, the contrast of both colour schemes, keyboard focus and
+the responsive grid are checked by the gallery's automated gates in light and
+dark modes and at narrow and wide screen sizes.

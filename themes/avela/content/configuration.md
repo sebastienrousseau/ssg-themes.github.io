@@ -1,5 +1,5 @@
 ---
-title: "Configure the Avela Documentation Theme"
+title: "Configure Navigation, Search and the Assistant"
 description: "Configure Avela navigation, page metadata, local documentation search and an optional assistant endpoint for your static site."
 keywords: "Avela configuration, documentation search, metadata, assistant endpoint"
 author: "SSG Theme Suite"

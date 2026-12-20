@@ -1,6 +1,6 @@
 ---
 name: "Cipher"
-title: "À propos | Cipher"
+title: "À propos de Cipher | L’équipe du générateur hors ligne"
 description: "Qui fabrique Cipher, pourquoi l’équipe a conçu un générateur hors ligne, et comment l’application compte l’entropie sans promettre plus que le calcul."
 keywords: "à propos de Cipher, générateur hors ligne, liste Diceware, entropie"
 author: "Cipher"
