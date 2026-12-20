@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
-<!-- The shared PRISM shell. `no-js` is removed before first paint. -->
+<!-- The Payments shell. `no-js` is removed before first paint. -->
 <html lang="{{language}}" class="no-js">
   <head>
     <meta charset="utf-8" />
@@ -40,7 +40,7 @@
 
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0b0d14" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0d1526" media="(prefers-color-scheme: dark)" />
     <meta name="view-transition" content="same-origin" />
 
     <script type="application/ld+json">
@@ -69,24 +69,17 @@
       }
     </script>
 
-    <!-- PRISM, followed only by the site component extensions. Skeletonic
-         CSS was retired in v0.0.6: it sat under PRISM with a second
-         container, spacing scale and set of element margins. Both
-         stylesheets and the PRISM scripts live in _layouts/, so ssg
-         fingerprints them and adds integrity hashes. -->
-    <!-- The interface face is needed for the first text painted, so it is
-         fetched in parallel with the stylesheet rather than after it. Only the
-         latin subset is preloaded; latin-ext is fetched on demand. -->
-    <link rel="preconnect" href="https://cloudcdn.pro" crossorigin />
+    <!-- Skeletonic Core first, then the theme. Both live in _layouts/, so
+         ssg fingerprints them and adds integrity hashes. The latin Inter
+         subset is preloaded because the first text painted needs it. -->
     <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
     <link rel="stylesheet" href="{{site_path}}styles.css" />
-    <link rel="stylesheet" href="{{site_path}}payments-prism.css" />
     <script src="{{site_path}}theme-init.js"></script>
     {{#block "head"}}{{/block}}
   </head>
 
-  <body class="fintech-theme"{{#if storage_prefix}} data-storage-prefix="{{storage_prefix}}"{{/if}}>
+  <body class="payments-theme"{{#if storage_prefix}} data-storage-prefix="{{storage_prefix}}"{{/if}}>
     <a class="skip-link" href="#main-content">Skip to main content</a>
 
     {{> header}}

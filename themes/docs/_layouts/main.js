@@ -1,6 +1,7 @@
 /* Progressive enhancement only. Without JavaScript the navigation is a
- * plain list, code tabs show every panel with its label, and the colour
- * scheme follows the system: nothing here is required to read the docs. */
+ * plain list, code tabs show every panel with its label, the colour scheme
+ * follows the system and the search field is hidden: nothing here is
+ * required to read the docs. */
 (function () {
   "use strict";
 
@@ -9,36 +10,22 @@
   var labelCopy = doc.getAttribute("data-label-copy") || "Copy";
   var labelCopied = doc.getAttribute("data-label-copied") || "Copied";
 
-  /* ---- measured masthead --------------------------------------------
-   * Its height depends on how the translated labels wrap, so it is
-   * measured rather than assumed, and scroll padding follows it. */
+  /* ---- measured masthead: scroll padding follows its real height ---- */
+  var head = document.querySelector(".masthead");
   function syncChrome() {
-    var head = document.querySelector(".masthead");
-    if (head) {
-      var h = head.getBoundingClientRect().height;
-      root.style.setProperty("--masthead-h", Math.ceil(h) + "px");
-      root.style.setProperty("--masthead-pos", h > window.innerHeight * 0.25 ? "relative" : "sticky");
-    }
-    var btn = document.getElementById("ssg-search-btn");
-    var tools = document.querySelector(".masthead-tools");
-    if (btn && tools && btn.parentNode !== tools) tools.insertBefore(btn, tools.firstChild);
+    if (!head) return;
+    var h = head.getBoundingClientRect().height;
+    root.style.setProperty("--masthead-h", Math.ceil(h) + "px");
+    root.style.setProperty("--masthead-pos", h > window.innerHeight * 0.25 ? "relative" : "sticky");
   }
   syncChrome();
   window.addEventListener("resize", syncChrome, { passive: true });
-  if (window.MutationObserver) {
-    var mo = new MutationObserver(function () {
-      if (document.getElementById("ssg-search-btn")) { syncChrome(); mo.disconnect(); }
-    });
-    mo.observe(document.body, { childList: true, subtree: true });
-    setTimeout(function () { mo.disconnect(); }, 10000);
-  }
 
-  /* 2.4.12 for elements taller than the viewport: the browser judges them
-   * visible and does not scroll, leaving their top under a sticky bar. */
+  /* 2.4.12: an element taller than the viewport is judged visible and not
+   * scrolled, leaving its top under the sticky bar. */
   document.addEventListener("focusin", function (event) {
     var el = event.target;
-    var head = document.querySelector(".masthead");
-    if (!el || !head || typeof el.getBoundingClientRect !== "function") return;
+    if (!el || !head || typeof el.getBoundingClientRect !== "function" || head.contains(el)) return;
     var pos = window.getComputedStyle(head).position;
     if (pos !== "sticky" && pos !== "fixed") return;
     var clear = head.getBoundingClientRect().bottom + 8;
@@ -46,20 +33,26 @@
     if (top < clear) window.scrollBy(0, top - clear);
   });
 
-  /* ---- mobile menu -------------------------------------------------- */
-  var toggle = document.getElementById("nav-toggle");
-  var nav = document.getElementById("site-nav");
-  if (toggle && nav) {
-    toggle.addEventListener("click", function () {
-      var open = nav.classList.toggle("is-open");
-      toggle.setAttribute("aria-expanded", open ? "true" : "false");
+  /* ---- disclosures: mobile menu and mobile search row ---- */
+  function disclosure(btn, target, cls, after) {
+    if (!btn || !target) return;
+    btn.addEventListener("click", function () {
+      var on = target.classList.toggle(cls);
+      btn.setAttribute("aria-expanded", on ? "true" : "false");
+      syncChrome();
+      if (after) after(on);
     });
   }
+  var find = document.querySelector("[data-find]");
+  var findInput = find && find.querySelector("input");
+  var findToggle = document.getElementById("find-toggle");
+  disclosure(document.getElementById("nav-toggle"), document.getElementById("site-nav"), "is-open");
+  disclosure(findToggle, find, "is-shown", function (on) { if (on && findInput) findInput.focus(); });
 
-  /* ---- side navigation and contents fold on narrow screens --------- */
+  /* ---- side navigation and contents fold on narrow screens ---- */
   var folds = document.querySelectorAll("details.fold");
   var narrow = window.matchMedia("(max-width: 56rem)");
-  var mid = window.matchMedia("(max-width: 75rem)");
+  var mid = window.matchMedia("(max-width: 80rem)");
   function syncFolds() {
     for (var i = 0; i < folds.length; i++) {
       var q = folds[i].classList.contains("doc-toc") ? mid : narrow;
@@ -72,24 +65,57 @@
     mid.addEventListener("change", syncFolds);
   }
 
-  /* ---- search triggers ---------------------------------------------- */
-  var isMac = /Mac|iPhone|iPad/.test(navigator.platform || "");
-  var keys = document.querySelectorAll("[data-kbd]");
-  for (var k = 0; k < keys.length; k++) if (isMac) keys[k].textContent = "\u2318 K";
-  var openers = document.querySelectorAll("[data-search-open]");
-  for (var o = 0; o < openers.length; o++) {
-    openers[o].addEventListener("click", function () {
-      var b = document.getElementById("ssg-search-btn");
-      if (b) b.click();
+  /* ---- search: one field, loaded on first use ---- */
+  var engine = null;
+  var waiting = [];
+  function loadEngine(then) {
+    if (window.DocsFind) { if (then) then(); return; }
+    if (then) waiting.push(then);
+    if (engine) return;
+    engine = document.createElement("script");
+    engine.src = find.getAttribute("data-engine");
+    engine.onload = function () { while (waiting.length) waiting.shift()(); };
+    document.head.appendChild(engine);
+  }
+  function openFind() {
+    if (!find) return;
+    if (findToggle && window.getComputedStyle(findToggle).display !== "none" && !find.classList.contains("is-shown")) {
+      findToggle.click();
+    }
+    findInput.focus();
+  }
+  if (find && findInput) {
+    findInput.addEventListener("focus", function () { loadEngine(); }, { once: true });
+    var isMac = /Mac|iPhone|iPad/.test(navigator.platform || "");
+    var keys = document.querySelectorAll("[data-kbd]");
+    for (var k = 0; k < keys.length; k++) if (isMac) keys[k].textContent = "\u2318 K";
+    document.addEventListener("keydown", function (e) {
+      var t = e.target, typing = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+      if ((e.key === "k" || e.key === "K") && (e.metaKey || e.ctrlKey)) { e.preventDefault(); openFind(); }
+      else if (e.key === "/" && !typing && !e.metaKey && !e.ctrlKey && !e.altKey) { e.preventDefault(); openFind(); }
     });
+    var askers = document.querySelectorAll("[data-ask]");
+    for (var a = 0; a < askers.length; a++) {
+      askers[a].addEventListener("click", function () {
+        var q = this.getAttribute("data-ask");
+        openFind();
+        loadEngine(function () { window.DocsFind.ask(q); });
+      });
+    }
   }
 
-  /* ---- copy buttons ------------------------------------------------- */
+  /* ---- copy buttons ---- */
   var live = document.createElement("p");
   live.className = "visually-hidden";
   live.setAttribute("aria-live", "polite");
   document.body.appendChild(live);
 
+  function confirm(b, label) {
+    var was = b.textContent;
+    b.textContent = labelCopied;
+    live.textContent = labelCopied;
+    setTimeout(function () { b.textContent = label || was; live.textContent = ""; }, 2000);
+  }
   function copyButton(getText) {
     var b = document.createElement("button");
     b.type = "button";
@@ -97,16 +123,25 @@
     b.textContent = labelCopy;
     b.addEventListener("click", function () {
       if (!navigator.clipboard) return;
-      navigator.clipboard.writeText(getText().replace(/\s+$/, "")).then(function () {
-        b.textContent = labelCopied;
-        live.textContent = labelCopied;
-        setTimeout(function () { b.textContent = labelCopy; live.textContent = ""; }, 2000);
-      });
+      navigator.clipboard.writeText(getText().replace(/\s+$/, "")).then(function () { confirm(b, labelCopy); });
     });
     return b;
   }
 
-  /* ---- code tabs: one tablist, panels hidden but for the selected --- */
+  /* Copy page: the Markdown copy the build script wrote beside the page. */
+  var pageCopy = document.querySelector("[data-copy-md]");
+  if (pageCopy) {
+    pageCopy.addEventListener("click", function () {
+      var label = pageCopy.textContent;
+      fetch(pageCopy.getAttribute("data-copy-md"), { credentials: "same-origin" })
+        .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.text(); })
+        .then(function (md) { return navigator.clipboard.writeText(md); })
+        .then(function () { confirm(pageCopy, label); })
+        .catch(function () { window.location.href = pageCopy.getAttribute("data-copy-md"); });
+    });
+  }
+
+  /* ---- code tabs: one tablist, panels hidden but for the selected ---- */
   var sets = document.querySelectorAll("[data-tabs]");
   for (var s = 0; s < sets.length; s++) buildTabs(sets[s], s);
 
@@ -165,16 +200,13 @@
     select(0, false);
   }
 
-  /* Every other code block in an article gets a bar with its language
-   * and a copy button. */
-  var pres = document.querySelectorAll(".prose pre, .term pre");
+  /* Every other code block gets a bar with its language and a copy button. */
+  var pres = document.querySelectorAll(".prose pre, .term pre, .console-res pre");
   for (var p = 0; p < pres.length; p++) {
     var pre = pres[p];
     if (pre.closest("[data-tabs]")) continue;
-    var bar;
-    if (pre.closest(".term")) {
-      bar = pre.parentNode.querySelector(".term-bar");
-    } else {
+    var bar = pre.parentNode.querySelector(".term-bar");
+    if (!bar) {
       var wrap = document.createElement("div");
       wrap.className = "code-wrap";
       pre.parentNode.insertBefore(wrap, pre);
@@ -187,12 +219,31 @@
       wrap.appendChild(bar);
       wrap.appendChild(pre);
     }
-    if (bar) bar.appendChild(copyButton(function (el) {
+    bar.appendChild(copyButton(function (el) {
       return function () { return el.textContent; };
     }(pre)));
   }
 
-  /* ---- colour scheme: system, light, dark --------------------------- */
+  /* ---- contents: mark the section being read ---- */
+  var tocLinks = document.querySelectorAll(".toc-list a");
+  if (tocLinks.length && "IntersectionObserver" in window) {
+    var byId = {};
+    for (var l = 0; l < tocLinks.length; l++) byId[tocLinks[l].getAttribute("href").slice(1)] = tocLinks[l];
+    var spy = new IntersectionObserver(function (entries) {
+      for (var e = 0; e < entries.length; e++) {
+        if (!entries[e].isIntersecting) continue;
+        for (var id in byId) byId[id].removeAttribute("aria-current");
+        var hit = byId[entries[e].target.id];
+        if (hit) hit.setAttribute("aria-current", "location");
+      }
+    }, { rootMargin: "0px 0px -70% 0px" });
+    for (var hid in byId) {
+      var target = document.getElementById(hid);
+      if (target) spy.observe(target);
+    }
+  }
+
+  /* ---- colour scheme: system, light, dark ---- */
   var mode = document.getElementById("mode-toggle");
   var state = document.getElementById("mode-state");
   if (!mode || !state) return;

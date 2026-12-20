@@ -1,7 +1,7 @@
 name = "Docs"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
-description = "Documentation portal theme: a search-first home with topic cards and popular tasks, grouped side navigation, an in-page contents column, version badge and updated date, code tabs with copy buttons, note and caution callouts, and a front-matter reference and changelog, in English and French on AAA-gated light and dark tokens."
+description = "Documentation theme for API reference, SDK and library guides and app manuals: built-in semantic search ranked with BM25, stems, synonyms and word vectors learned at build time, an extractive Ask the docs panel with cited sources, copy page as Markdown, llms.txt and llms-full.txt, a two-column API reference with request console, Diataxis navigation, breadcrumbs, contents and previous and next links, in English and French on AAA-gated light and dark tokens."
 homepage = "https://themes.static-site-generator.com/docs/"
 demosite = "https://themes.static-site-generator.com/docs/"
 tags = ["documentation", "docs", "docs-portal", "accessible", "multilingual"]

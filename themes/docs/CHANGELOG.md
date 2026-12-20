@@ -8,17 +8,26 @@ All notable changes to the Docs theme are documented here. The format follows
 
 ### Changed
 
-- The home page is a documentation portal: a search field first, then topic
-  cards, popular tasks, a live code demo and a closing call to action.
-- Documentation pages group the side navigation into Get started, Guides,
-  Reference and Releases, and show a version badge and an Updated date.
-- The palette moves to an indigo accent; every pair is still checked at
-  WCAG AAA in both schemes. The demo's sample brand is now the fictional
-  Tarnel.
+- Docs is now the gallery's one documentation theme and absorbs Manual, API
+  and Library: Diataxis navigation (Get started, Guides, Concepts, API
+  reference, SDKs and libraries, Apps, Changelog), the API theme's
+  two-column reference and request console, and the Library palette.
+- One search field in the masthead. Clicking search no longer opens a
+  second bar: SSG's own search button and dialog are no longer injected.
+- Spacing, type and widths come from the golden ratio.
 
 ### Added
 
-- A front-matter reference page and a changelog page, in English and French.
+- Semantic search built at compile time: BM25 over heading sections,
+  stems, synonyms, prefix and typo matching, and word vectors learned from
+  the pages. Static JSON, no third-party service.
+- Ask the docs: extractive answers quoted from the pages, each sentence
+  linked to its source.
+- Copy page as Markdown, a `.md` copy of every page, `llms.txt` and
+  `llms-full.txt`, related pages, and FAQPage, TechArticle and
+  SoftwareApplication structured data.
+- Pages: quickstart, authentication, API reference, SDKs and libraries,
+  and apps, in English and French.
 - Code tabs per platform, a copy button on every code block, and note and
   caution callouts.
 - Edit this page and Report a problem links on each documentation page.
@@ -34,6 +43,8 @@ All notable changes to the Docs theme are documented here. The format follows
 ### Removed
 
 - The stock photograph on the home page.
+- The indigo palette and the Tarnel sample brand, replaced by the Library
+  palette and the Docs sample brand.
 
 ## [0.1.0]: 2026-08-30
 
