@@ -64,29 +64,18 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## What is Science?
 
-A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences.
-
-## Is it cryptographically secure?
-
-The default generator is not. Turn on the crypto feature and use Random::new_secure() for secrets.
-
-## Can I get the same numbers on every run?
-
-Yes. Seed the generator yourself with from_u64_seed and the sequence is the same on every run and platform.
-
-## Does it work without the standard library?
-
-Yes. With default features off, the core builds for embedded targets and wasm32 without an allocator.
-
-## Which backend should I use?
-
-The default for simulations, games and tests; PCG when memory is tight; ChaCha20 for anything secret.
-
-## What does it cost, and under which licence?
-
-Nothing. Science is free software under the MIT licence.
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Using Science</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>What is Science?</summary><div class="faq-answer"><p>A free, open-source random-number library for Rust with a fast default generator, optional backends, distributions and quasi-random sequences.</p></div></details>
+<details class="faq-item"><summary>Is it cryptographically secure?</summary><div class="faq-answer"><p>The default generator is not. Turn on the crypto feature and use Random::new_secure() for secrets.</p></div></details>
+<details class="faq-item"><summary>Can I get the same numbers on every run?</summary><div class="faq-answer"><p>Yes. Seed the generator yourself with from_u64_seed and the sequence is the same on every run and platform.</p></div></details>
+<details class="faq-item"><summary>Does it work without the standard library?</summary><div class="faq-answer"><p>Yes. With default features off, the core builds for embedded targets and wasm32 without an allocator.</p></div></details>
+<details class="faq-item"><summary>Which backend should I use?</summary><div class="faq-answer"><p>The default for simulations, games and tests; PCG when memory is tight; ChaCha20 for anything secret.</p></div></details>
+<details class="faq-item"><summary>What does it cost, and under which licence?</summary><div class="faq-answer"><p>Nothing. Science is free software under the MIT licence.</p></div></details>
+</div>
+</section>
 
 <script type="application/ld+json">
 {

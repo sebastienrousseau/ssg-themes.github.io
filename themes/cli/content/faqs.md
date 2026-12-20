@@ -96,21 +96,16 @@ nav_install_label: "Install v2.4.0"
 nav_install_href: "getting-started/#install"
 app_price_currency: "GBP"
 ---
-## What is this tool?
 
-A sample command-line tool and MCP server that clones your repositories from several Git hosts into one organised local layout and keeps them in sync.
-
-## Which Git hosts does it work with?
-
-Any host with an API for listing repositories, plus plain SSH and HTTPS remotes. Repositories cloned by hand still work with the index and the MCP server.
-
-## Does it delete repositories?
-
-Not during a normal run. The explicit prune command removes only clones with no unpublished work, after you confirm.
-
-## Can I run it from a scheduler?
-
-Yes. It runs without prompts, so a scheduled run never hangs waiting for input.
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Using the tool</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>What is this tool?</summary><div class="faq-answer"><p>A sample command-line tool and MCP server that clones your repositories from several Git hosts into one organised local layout and keeps them in sync.</p></div></details>
+<details class="faq-item"><summary>Which Git hosts does it work with?</summary><div class="faq-answer"><p>Any host with an API for listing repositories, plus plain SSH and HTTPS remotes. Repositories cloned by hand still work with the index and the MCP server.</p></div></details>
+<details class="faq-item"><summary>Does it delete repositories?</summary><div class="faq-answer"><p>Not during a normal run. The explicit prune command removes only clones with no unpublished work, after you confirm.</p></div></details>
+<details class="faq-item"><summary>Can I run it from a scheduler?</summary><div class="faq-answer"><p>Yes. It runs without prompts, so a scheduled run never hangs waiting for input.</p></div></details>
+</div>
+</section>
 
 <script type="application/ld+json">
 {

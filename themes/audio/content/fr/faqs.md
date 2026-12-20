@@ -126,20 +126,13 @@ licence_note: "Contenu d'exemple sous licence MIT."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
-## Quels formats audio lit-il ?
 
-WAV, FLAC, MP3 et Ogg. Voir les [fonctionnalités](/fr/features/).
-
-## Fonctionne-t-il hors ligne ?
-
-Oui, avec le moteur local. Voir les [moteurs](/fr/providers/).
-
-## Puis-je l'utiliser depuis un script ?
-
-Oui : chaque commande tourne sans invite et sort avec un code non nul en
-cas d'échec.
-
-## Combien coûte-t-il ?
-
-Ceci est un texte d'exemple ; un vrai site indique ici ses propres
-conditions.
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Utiliser Audio</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Quels formats audio lit-il ?</summary><div class="faq-answer"><p>WAV, FLAC, MP3 et Ogg. Voir les <a href="/fr/features/">fonctionnalités</a>.</p></div></details>
+<details class="faq-item"><summary>Fonctionne-t-il hors ligne ?</summary><div class="faq-answer"><p>Oui, avec le moteur local. Voir les <a href="/fr/providers/">moteurs</a>.</p></div></details>
+<details class="faq-item"><summary>Puis-je l'utiliser depuis un script ?</summary><div class="faq-answer"><p>Oui : chaque commande tourne sans invite et sort avec un code non nul en cas d'échec.</p></div></details>
+<details class="faq-item"><summary>Combien coûte-t-il ?</summary><div class="faq-answer"><p>Ceci est un texte d'exemple ; un vrai site indique ici ses propres conditions.</p></div></details>
+</div>
+</section>

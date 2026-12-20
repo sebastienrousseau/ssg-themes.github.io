@@ -200,27 +200,18 @@ req_5_label: "Licence"
 req_5_value: "MIT: free and open source"
 req_6_label: "Price"
 req_6_value: "Free, with no account to create"
-faq_heading: "Questions? Answers."
 closing_heading: "Install CLI in one line."
 closing_lead: "Then run cli plan to see what it would do before it touches the disk."
 ---
 
-### What is this site?
-
-The sample content of the CLI theme: a product site for a command-line
-tool that manages many repositories. Every name, figure and link on it is
-an example, and a real site sets its own in front matter.
-
-### What do I need?
-
-Git and a token for each Git host you clone from. The
-[getting started guide](/getting-started/) walks through the setup.
-
-### Does it cost anything?
-
-No. The sample tool is free and open source under the MIT licence.
-
-### Will it delete anything?
-
-Not without asking, and never work that exists only on your disk. See the
-[security model](/security/).
+<section class="faq sh-band sh-band-soft" id="questions" aria-labelledby="questions-heading">
+<div class="sh-wrap">
+<h2 id="questions-heading" class="faq-title">Questions? Answers.</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>What is this site?</summary><div class="faq-answer"><p>The sample content of the CLI theme: a product site for a command-line tool that manages many repositories. Every name, figure and link on it is an example, and a real site sets its own in front matter.</p></div></details>
+<details class="faq-item"><summary>What do I need?</summary><div class="faq-answer"><p>Git and a token for each Git host you clone from. The <a href="/getting-started/">getting started guide</a> walks through the setup.</p></div></details>
+<details class="faq-item"><summary>Does it cost anything?</summary><div class="faq-answer"><p>No. The sample tool is free and open source under the MIT licence.</p></div></details>
+<details class="faq-item"><summary>Will it delete anything?</summary><div class="faq-answer"><p>Not without asking, and never work that exists only on your disk. See the <a href="/security/">security model</a>.</p></div></details>
+</div>
+</div>
+</section>

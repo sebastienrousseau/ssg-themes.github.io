@@ -161,21 +161,16 @@ label_pager: "Pages précédente et suivante"
 label_prev: "Précédent"
 label_next: "Suivant"
 ---
-## Qu'est-ce que cet outil ?
 
-Un outil d'exemple en ligne de commande et un serveur MCP qui clonent vos dépôts depuis plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour.
-
-## Avec quels hébergeurs Git fonctionne-t-il ?
-
-Tout hébergeur qui expose une API pour lister les dépôts, plus les dépôts distants SSH et HTTPS. Les dépôts clonés à la main fonctionnent aussi avec l'index et le serveur MCP.
-
-## Supprime-t-il des dépôts ?
-
-Pas lors d'une exécution normale. La commande explicite de nettoyage ne retire que les clones sans travail non publié, après confirmation.
-
-## Puis-je le lancer depuis un planificateur ?
-
-Oui. Il tourne sans invite : une exécution planifiée ne bloque jamais en attendant une saisie.
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Utiliser l’outil</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Qu'est-ce que cet outil ?</summary><div class="faq-answer"><p>Un outil d'exemple en ligne de commande et un serveur MCP qui clonent vos dépôts depuis plusieurs hébergeurs Git dans une arborescence locale ordonnée et les gardent à jour.</p></div></details>
+<details class="faq-item"><summary>Avec quels hébergeurs Git fonctionne-t-il ?</summary><div class="faq-answer"><p>Tout hébergeur qui expose une API pour lister les dépôts, plus les dépôts distants SSH et HTTPS. Les dépôts clonés à la main fonctionnent aussi avec l'index et le serveur MCP.</p></div></details>
+<details class="faq-item"><summary>Supprime-t-il des dépôts ?</summary><div class="faq-answer"><p>Pas lors d'une exécution normale. La commande explicite de nettoyage ne retire que les clones sans travail non publié, après confirmation.</p></div></details>
+<details class="faq-item"><summary>Puis-je le lancer depuis un planificateur ?</summary><div class="faq-answer"><p>Oui. Il tourne sans invite : une exécution planifiée ne bloque jamais en attendant une saisie.</p></div></details>
+</div>
+</section>
 
 <script type="application/ld+json">
 {

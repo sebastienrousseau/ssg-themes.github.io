@@ -259,28 +259,18 @@ req_5_label: "Licence"
 req_5_value: "MIT : libre et open source"
 req_6_label: "Prix"
 req_6_value: "Gratuit, sans compte à créer"
-faq_heading: "Des questions ? Des réponses."
 closing_heading: "Installez CLI en une ligne."
 closing_lead: "Lancez ensuite cli plan pour voir ce qu’il ferait avant de toucher au disque."
 ---
 
-### Qu’est-ce que ce site ?
-
-Le contenu d’exemple du thème CLI : le site produit d’un outil en ligne
-de commande qui gère de nombreux dépôts. Chaque nom, chiffre et lien est
-un exemple, et un vrai site définit les siens dans l’en-tête (front
-matter) de ses pages.
-
-### De quoi ai-je besoin ?
-
-De Git et d’un jeton pour chaque hébergeur Git d’où vous clonez. Le
-[guide de démarrage](/fr/getting-started/) détaille l’installation.
-
-### Est-ce payant ?
-
-Non. L’outil d’exemple est libre et open source, sous licence MIT.
-
-### Va-t-il supprimer quelque chose ?
-
-Pas sans demander, et jamais du travail qui n’existe que sur votre
-disque. Voir le [modèle de sécurité](/fr/security/).
+<section class="faq sh-band sh-band-soft" id="questions" aria-labelledby="questions-heading">
+<div class="sh-wrap">
+<h2 id="questions-heading" class="faq-title">Des questions ? Des réponses.</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Qu’est-ce que ce site ?</summary><div class="faq-answer"><p>Le contenu d’exemple du thème CLI : le site produit d’un outil en ligne de commande qui gère de nombreux dépôts. Chaque nom, chiffre et lien est un exemple, et un vrai site définit les siens dans l’en-tête (front matter) de ses pages.</p></div></details>
+<details class="faq-item"><summary>De quoi ai-je besoin ?</summary><div class="faq-answer"><p>De Git et d’un jeton pour chaque hébergeur Git d’où vous clonez. Le <a href="/fr/getting-started/">guide de démarrage</a> détaille l’installation.</p></div></details>
+<details class="faq-item"><summary>Est-ce payant ?</summary><div class="faq-answer"><p>Non. L’outil d’exemple est libre et open source, sous licence MIT.</p></div></details>
+<details class="faq-item"><summary>Va-t-il supprimer quelque chose ?</summary><div class="faq-answer"><p>Pas sans demander, et jamais du travail qui n’existe que sur votre disque. Voir le <a href="/fr/security/">modèle de sécurité</a>.</p></div></details>
+</div>
+</div>
+</section>
