@@ -28,7 +28,7 @@ twitter_url: "https://example.com/"
 changefreq: "weekly"
 charset: "utf-8"
 robots: "index, follow"
-theme_color: "#0d1526"
+theme_color: "#1a1414"
 type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
@@ -60,18 +60,20 @@ en_current: ' aria-current="true"'
 fr_current: ''
 ---
 
-<section class="hero" aria-labelledby="hero-heading">
-<div class="container split">
+<section class="hero band" aria-labelledby="hero-heading">
+<div class="container split split-centre">
 <div class="hero-copy">
 <p class="eyebrow">Payments infrastructure on ISO 20022</p>
 <h1 id="hero-heading">Every payment, tracked end to end.</h1>
 <p class="lead">Payments connects banks, payment providers and corporate treasuries to send, track and reconcile cross-border payments, with every status in view from instruction to credit.</p>
 <div class="cta-row">
 <a class="btn btn-primary" href="/contact/">Talk to our team</a>
-<a class="btn btn-secondary" href="/developers/">Explore the API</a>
+<a class="btn btn-secondary" href="/solutions/">See our solutions</a>
 </div>
 <p class="hero-note">Sample site. The brand, the figures and the payment shown are illustrations: <a href="/about/">read what is real</a>.</p>
 </div>
+<div class="hero-media">
+<img class="hero-photo" src="https://cloudcdn.pro/stocks/images/alex-ware-oeQQUHbApeE-640.webp" srcset="https://cloudcdn.pro/stocks/images/alex-ware-oeQQUHbApeE-640.webp 640w, https://cloudcdn.pro/stocks/images/alex-ware-oeQQUHbApeE-1200.webp 1200w" sizes="(min-width: 56rem) 46vw, 100vw" width="640" height="1036" alt="" loading="lazy" decoding="async" />
 <figure class="tracker" aria-labelledby="tracker-caption">
 <div class="tracker-head">
 <p class="tracker-title" id="tracker-caption"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C12 20.5 18.5 14.6 18.5 9.5A6.5 6.5 0 0 0 5.5 9.5C5.5 14.6 12 20.5 12 20.5Z"/><path d="M9.75 9.5A2.25 2.25 0 1 0 14.25 9.5A2.25 2.25 0 1 0 9.75 9.5Z"/></svg> Payment tracker</p>
@@ -90,6 +92,22 @@ fr_current: ''
 </ol>
 <figcaption class="tracker-foot"><span>End to end <strong>4 min 12 s</strong></span><span class="badge badge-ok">Credited</span></figcaption>
 </figure>
+</div>
+</div>
+</section>
+<section class="section" aria-labelledby="paths-heading">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Who we serve</p>
+<h2 id="paths-heading">One network, four ways in.</h2>
+<p>Pick the path that fits your institution. Each one leads to the messages, evidence and team that matter to you.</p>
+</div>
+<ul class="paths">
+<li class="path" data-reveal><img src="https://cloudcdn.pro/stocks/images/planet-volumes-MT5g52DsGf4-unsplash-640.webp" width="640" height="445" alt="The lit arched doorway of a stone bank building at dusk." loading="lazy" decoding="async" /><div class="path-body"><h3><a href="/for-banks/">Banks</a></h3><p>Join as a participant, clear on ISO 20022 and hand your risk team the evidence pack on day one.</p><span class="path-go" aria-hidden="true">Evidence for banks <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></span></div></li>
+<li class="path" data-reveal><img src="https://cloudcdn.pro/stocks/images/osman-rana-G7VN8NadjO0-640.webp" width="640" height="396" alt="Light trails curving through a dark road at night." loading="lazy" decoding="async" /><div class="path-body"><h3><a href="/network/#net-connect">Payment providers</a></h3><p>Reach four regions through one connection, with cut-offs and fees stated before you send.</p><span class="path-go" aria-hidden="true">Ways to connect <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></span></div></li>
+<li class="path" data-reveal><img src="https://cloudcdn.pro/stocks/images/laureen-missaire-DBbuhMbAIsQ-640.webp" width="640" height="396" alt="Office workers crossing a business district square lined with street clocks." loading="lazy" decoding="async" /><div class="path-body"><h3><a href="/solutions/#validation">Corporate treasuries</a></h3><p>Send payment files from your ERP and catch a rejection before the file leaves the building.</p><span class="path-go" aria-hidden="true">Pre-validation <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></span></div></li>
+<li class="path" data-reveal><img src="https://cloudcdn.pro/stocks/images/miguel-sousa-ejIF-pJhYkM-640.webp" width="640" height="396" alt="Escalators rising under the glass canopy of an underground station." loading="lazy" decoding="async" /><div class="path-body"><h3><a href="/standards/">Market infrastructures</a></h3><p>Run your scheme on the same standard, with message editions and migration dates in one place.</p><span class="path-go" aria-hidden="true">Standards overview <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></span></div></li>
+</ul>
 </div>
 </section>
 <section class="section section-soft" aria-labelledby="proof-heading">
@@ -174,6 +192,37 @@ fr_current: ''
 <p class="fine">Dates as published by the schemes; the <a href="/iso20022-roadmap/">roadmap</a> links each one to its source.</p>
 </div>
 </section>
+<section class="section section-soft" id="status" aria-labelledby="status-heading">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Service</p>
+<h2 id="status-heading">Open for business, in plain view.</h2>
+<p>Service status and today's cut-offs sit on the home page, because a treasury plans its day around them.</p>
+</div>
+<div class="split">
+<div class="status-board">
+<div class="status-head"><h3>Service status</h3><span class="badge badge-warn">Sample status</span></div>
+<ul class="status-list">
+<li><span class="status-name">Payment messaging</span><span class="status-state"><span class="status-dot" aria-hidden="true"></span>Operational</span></li>
+<li><span class="status-name">Tracking and status API</span><span class="status-state"><span class="status-dot" aria-hidden="true"></span>Operational</span></li>
+<li><span class="status-name">Instant rails</span><span class="status-state"><span class="status-dot" aria-hidden="true"></span>Operational</span></li>
+<li><span class="status-name">Developer sandbox</span><span class="status-state is-planned"><span class="status-dot" aria-hidden="true"></span>Maintenance Sunday 02:00 to 04:00 UTC</span></li>
+</ul>
+<a class="text-link" href="/network/#status">Status history and notices <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
+</div>
+<div class="status-board">
+<div class="status-head"><h3>Same-day cut-offs</h3><span class="badge badge-warn">Sample times</span></div>
+<ul class="cutoffs">
+<li><span>Europe</span><strong>16:00 CET</strong></li>
+<li><span>Americas</span><strong>17:00 ET</strong></li>
+<li><span>Asia Pacific</span><strong>15:00 SGT</strong></li>
+<li><span>Middle East and Africa</span><strong>14:00 GST</strong></li>
+</ul>
+<a class="text-link" href="/network/">Currencies by region <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
+</div>
+</div>
+</div>
+</section>
 <section class="section band" aria-labelledby="dev-heading">
 <div class="container split split-flip split-centre">
 <div class="stack-l">
@@ -185,7 +234,7 @@ fr_current: ''
 <li><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg><span>Webhooks for every status, signed and replayable</span></li>
 <li><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg><span>An open-source toolkit to check files before you send them</span></li>
 </ul>
-<div class="cta-row"><a class="btn btn-primary" href="/developers/">Start building</a><a class="btn btn-secondary" href="/documentation/">Read the reference</a></div>
+<div class="cta-row"><a class="btn btn-primary" href="/developers/">Start building</a><a class="btn btn-secondary" href="/documentation/">API reference</a></div>
 </div>
 <figure class="code-window" data-tabs-group>
 <div class="code-bar">
@@ -229,22 +278,6 @@ curl https://api.example.com/v1/payments \
 </figure>
 </div>
 </section>
-<section class="section" aria-labelledby="reach-heading">
-<div class="container">
-<div class="section-head">
-<p class="eyebrow">Network</p>
-<h2 id="reach-heading">Local reach, in every region.</h2>
-<p>Each region lists its currencies and its same-day cut-off, so a treasury knows what lands today.</p>
-</div>
-<ul class="reach">
-<li class="region" data-reveal><div class="region-head"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C12 20.5 18.5 14.6 18.5 9.5A6.5 6.5 0 0 0 5.5 9.5C5.5 14.6 12 20.5 12 20.5Z"/><path d="M9.75 9.5A2.25 2.25 0 1 0 14.25 9.5A2.25 2.25 0 1 0 9.75 9.5Z"/></svg></span><h3>Europe</h3></div><ul class="chip-list" aria-label="Currencies"><li class="chip">EUR</li><li class="chip">GBP</li><li class="chip">CHF</li><li class="chip">SEK</li><li class="chip">PLN</li></ul><dl><dt>Same-day cut-off</dt><dd>16:00 CET</dd><dt>Instant rail</dt><dd>Available</dd></dl></li>
-<li class="region" data-reveal><div class="region-head"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C12 20.5 18.5 14.6 18.5 9.5A6.5 6.5 0 0 0 5.5 9.5C5.5 14.6 12 20.5 12 20.5Z"/><path d="M9.75 9.5A2.25 2.25 0 1 0 14.25 9.5A2.25 2.25 0 1 0 9.75 9.5Z"/></svg></span><h3>Americas</h3></div><ul class="chip-list" aria-label="Currencies"><li class="chip">USD</li><li class="chip">CAD</li><li class="chip">MXN</li><li class="chip">BRL</li></ul><dl><dt>Same-day cut-off</dt><dd>17:00 ET</dd><dt>Instant rail</dt><dd>USD, CAD</dd></dl></li>
-<li class="region" data-reveal><div class="region-head"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C12 20.5 18.5 14.6 18.5 9.5A6.5 6.5 0 0 0 5.5 9.5C5.5 14.6 12 20.5 12 20.5Z"/><path d="M9.75 9.5A2.25 2.25 0 1 0 14.25 9.5A2.25 2.25 0 1 0 9.75 9.5Z"/></svg></span><h3>Asia Pacific</h3></div><ul class="chip-list" aria-label="Currencies"><li class="chip">JPY</li><li class="chip">SGD</li><li class="chip">AUD</li><li class="chip">HKD</li></ul><dl><dt>Same-day cut-off</dt><dd>15:00 SGT</dd><dt>Instant rail</dt><dd>SGD, AUD</dd></dl></li>
-<li class="region" data-reveal><div class="region-head"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C12 20.5 18.5 14.6 18.5 9.5A6.5 6.5 0 0 0 5.5 9.5C5.5 14.6 12 20.5 12 20.5Z"/><path d="M9.75 9.5A2.25 2.25 0 1 0 14.25 9.5A2.25 2.25 0 1 0 9.75 9.5Z"/></svg></span><h3>Middle East and Africa</h3></div><ul class="chip-list" aria-label="Currencies"><li class="chip">AED</li><li class="chip">SAR</li><li class="chip">ZAR</li><li class="chip">KES</li></ul><dl><dt>Same-day cut-off</dt><dd>14:00 GST</dd><dt>Instant rail</dt><dd>On request</dd></dl></li>
-</ul>
-<div class="sample-note"><span class="badge badge-warn">Sample coverage</span><p>Regions, currencies and cut-offs are illustrations. <a href="/network/">See the network page</a> for how a live site states them.</p></div>
-</div>
-</section>
 <section class="section section-soft" aria-labelledby="security-heading">
 <div class="container">
 <div class="section-head">
@@ -264,28 +297,27 @@ curl https://api.example.com/v1/payments \
 <section class="section" aria-labelledby="insights-heading">
 <div class="container">
 <div class="section-head">
-<p class="eyebrow">Insights</p>
-<h2 id="insights-heading">What changes next, and what to do about it.</h2>
+<p class="eyebrow">News and events</p>
+<h2 id="insights-heading">What changes next, and where to talk it through.</h2>
 </div>
-<ul class="cards cards-lead">
-<li class="card card-feature"><p class="card-meta"><span>Briefing</span><time datetime="2026-01-15">15 Jan 2026</time></p><h3><a href="/2026-iso20022-migration-trends/">Data quality is the next deadline</a></h3><p>Structured addresses, party identifiers and purpose codes: the three checks to run before the next scheme date.</p></li>
+<div class="split">
+<div class="news-stack">
+<ul class="news-grid">
+<li class="card card-image"><div class="card-media"><img src="https://cloudcdn.pro/stocks/images/parrish-freeman-7cWE5Mwg65Q-unsplash-640.webp" width="640" height="427" alt="A dark glass tower seen from its foot, its ribs converging on a grey sky." loading="lazy" decoding="async" /></div><p class="card-meta"><span>Briefing</span><time datetime="2026-01-15">15 Jan 2026</time></p><h3><a href="/2026-iso20022-migration-trends/">Data quality is the next deadline</a></h3><p>Structured addresses, party identifiers and purpose codes: the three checks to run before the next scheme date.</p></li>
 <li class="card"><p class="card-meta"><span>Roadmap</span><time datetime="2026-01-15">15 Jan 2026</time></p><h3><a href="/iso20022-roadmap/">The ISO 20022 roadmap, by phase</a></h3><p>Every migration milestone, with its source.</p></li>
 <li class="card"><p class="card-meta"><span>Brief</span><time datetime="2026-01-15">15 Jan 2026</time></p><h3><a href="/executive-brief/">The business case on one page</a></h3><p>For the committee that signs off a change.</p></li>
 </ul>
+<a class="text-link" href="/insights/">All insights <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
 </div>
-</section>
-<section class="section section-soft" aria-labelledby="contact-heading">
-<div class="container">
-<div class="section-head">
-<p class="eyebrow">Contact</p>
-<h2 id="contact-heading">The right team, the first time.</h2>
+<div class="stack">
+<ol class="events" aria-label="Upcoming events">
+<li class="event"><time class="event-date" datetime="2027-01-28"><span class="event-day">28</span><span class="event-month">Jan 2027</span></time><div class="event-body"><p class="card-meta"><span>Online clinic</span></p><h3><a href="/insights/#events">Data quality clinic</a></h3><p>Bring a rejected file; leave with the fix.</p></div></li>
+<li class="event"><time class="event-date" datetime="2027-03-16"><span class="event-day">16</span><span class="event-month">Mar 2027</span></time><div class="event-body"><p class="card-meta"><span>London</span></p><h3><a href="/insights/#events">Payments operations forum</a></h3><p>Operations leads compare cut-offs, returns and tracking.</p></div></li>
+<li class="event"><time class="event-date" datetime="2027-04-22"><span class="event-day">22</span><span class="event-month">Apr 2027</span></time><div class="event-body"><p class="card-meta"><span>Singapore</span></p><h3><a href="/insights/#events">Treasury roundtable</a></h3><p>Corporate treasurers on instant rails across Asia.</p></div></li>
+</ol>
+<p class="fine">Sample events: the names, dates and places are illustrations.</p>
 </div>
-<ul class="cards cards-4">
-<li class="audience"><h3>Banks and payment providers</h3><p>Connect as a participant, or reach the network through a sponsor bank.</p><a class="text-link" href="/contact/#banks">Talk to partnerships <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></li>
-<li class="audience"><h3>Corporate treasuries</h3><p>Send payment files straight from your ERP, checked before they leave.</p><a class="text-link" href="/contact/#treasury">Talk to treasury <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></li>
-<li class="audience"><h3>Developers</h3><p>Questions on the API, the sandbox or the open-source toolkit.</p><a class="text-link" href="/contact/#developers">Ask an engineer <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></li>
-<li class="audience"><h3>Press and researchers</h3><p>Interviews, data requests and speaking invitations.</p><a class="text-link" href="/contact/#press">Contact press <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></li>
-</ul>
+</div>
 </div>
 </section>
 <section class="section band" aria-labelledby="closing-heading">

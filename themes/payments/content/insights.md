@@ -28,7 +28,7 @@ twitter_url: "https://example.com/insights/"
 changefreq: "weekly"
 charset: "utf-8"
 robots: "index, follow"
-theme_color: "#0d1526"
+theme_color: "#1a1414"
 type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
@@ -87,7 +87,24 @@ fr_current: ''
 </ul>
 </div>
 </section>
-<section class="section" aria-labelledby="ins-feed">
+<section class="section" id="events" aria-labelledby="ins-events">
+<div class="container split">
+<div class="section-head">
+<p class="eyebrow">Events</p>
+<h2 id="ins-events">Meet the teams behind the network.</h2>
+<p>Clinics, forums and roundtables where operations, treasury and engineering teams compare notes. A live site links each event to its registration page.</p>
+</div>
+<div class="stack">
+<ol class="events" aria-label="Upcoming events">
+<li class="event"><time class="event-date" datetime="2027-01-28"><span class="event-day">28</span><span class="event-month">Jan 2027</span></time><div class="event-body"><p class="card-meta"><span>Online clinic, 60 minutes</span></p><h3><a href="/contact/#treasury">Data quality clinic: register</a></h3><p>Send us a rejected file in advance; we fix it live, field by field.</p></div></li>
+<li class="event"><time class="event-date" datetime="2027-03-16"><span class="event-day">16</span><span class="event-month">Mar 2027</span></time><div class="event-body"><p class="card-meta"><span>London, half day</span></p><h3><a href="/contact/#banks">Operations forum: request a seat</a></h3><p>Cut-offs, returns and tracking, with operations leads from member banks.</p></div></li>
+<li class="event"><time class="event-date" datetime="2027-04-22"><span class="event-day">22</span><span class="event-month">Apr 2027</span></time><div class="event-body"><p class="card-meta"><span>Singapore, evening</span></p><h3><a href="/contact/#treasury">Treasury roundtable: join the list</a></h3><p>How corporate treasuries use instant rails across the region.</p></div></li>
+</ol>
+<p class="fine">Sample events: the names, dates and places are illustrations.</p>
+</div>
+</div>
+</section>
+<section class="section section-soft" aria-labelledby="ins-feed">
 <div class="container split">
 <div class="stack">
 <p class="eyebrow">Follow</p>

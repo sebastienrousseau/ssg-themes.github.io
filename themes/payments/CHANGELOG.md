@@ -4,6 +4,9 @@
 
 ### Changed
 
+- The owner's palette: `#1a1414` ink, `#8e1b1f` deep red, `#d7262e` signal red and `#f6ebdd` paper, in light and dark at WCAG 2.2 AAA, with Display P3 reds where the screen can show them.
+- Skeletonic's system font stack replaces Inter and JetBrains Mono; the font files, their preloads and `@font-face` rules are removed.
+- The information architecture of an institutional financial network: a utility bar for audiences and service status; full-width grouped panels; a statement hero on the ink with a photograph behind the tracker; a path per audience; service status and cut-offs; news beside events; heroes of section fronts and reading pages on the ink; a dense footer on the ink with a service-status link. Security moves from the main menu to the utility bar, the Developers panel and the footer.
 - Redesigned as a payments-infrastructure site: Solutions, Network, Standards, Developers, Security, Insights and About; a payment tracker drawn in HTML as the hero; sample-labelled figures; the ISO 20022 message flow and regulatory timeline; a developer band with a request and response; regional reach with currencies and cut-offs; security evidence; insights; and a contact route per audience. New `hub` layout for section fronts; the comparison and evidence layouts are retired (their pages use `page` and `hub`).
 - One proportion, phi, for spacing, type, widths and splits; the PRISM stylesheet and `payments-prism.css` are replaced by one `styles.css`.
 - Icons are beonux web glyphs.

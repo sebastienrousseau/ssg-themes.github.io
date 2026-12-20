@@ -4,7 +4,7 @@
 name = "Payments"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Payments-infrastructure site theme: a payment-tracking hero, solutions bento, ISO 20022 message flow and timeline, developer API band, regional reach, security evidence, insights and per-audience contact."
+description = "Payments-infrastructure site theme in the shape of an institutional financial network: audience paths, a grouped mega-menu, a payment-tracking hero, ISO 20022 standards, service status, a developer API band, security evidence, news and events."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/payments/"
 
