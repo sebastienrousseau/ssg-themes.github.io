@@ -1,8 +1,8 @@
 ---
-name: "Dicewright"
-title: "About Dicewright | How the generator picks words"
-description: "How Dicewright picks each word and character without bias, how it counts strength in bits, and what this sample generator deliberately leaves out."
-keywords: "about Dicewright, passphrase generator, Diceware, rejection sampling, entropy"
+name: "Generator"
+title: "About Generator | How the generator picks words"
+description: "How Generator picks each word and character without bias, how it counts strength in bits, and what this sample generator deliberately leaves out."
+keywords: "about Generator, passphrase generator, Diceware, rejection sampling, entropy"
 author: "SSG Theme Suite"
 date: "2026-10-10"
 layout: "page"
@@ -13,8 +13,8 @@ copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-generator"
 theme_colour: "#07523d"
-brand_mark: "D"
-footer_note: "Dicewright is a fictional sample brand for the Generator theme. Every result on this page is generated on your own device."
+brand_mark: "G"
+footer_note: "Generator is a fictional sample brand for the Generator theme. Every result on this page is generated on your own device."
 locale_path: "/generator/"
 base_path: "/generator/"
 alt_locale_path: "/generator/fr/"
@@ -40,7 +40,7 @@ slug_about: "about"
 slug_contact: "contact"
 slug_made_with: "made-with-static-site-generator"
 foot_made_with: "Made with Static Site Generator"
-brand_name: "Dicewright"
+brand_name: "Generator"
 brand_badge: "Sample"
 repo_url: "https://example.com/source"
 releases_url: "https://example.com/releases"
@@ -61,12 +61,12 @@ foot_security: "Security policy"
 foot_licence: "Licence"
 foot_wordlist: "EFF word list (CC BY 3.0 US)"
 translation_key: "about"
-eyebrow: "About Dicewright"
+eyebrow: "About Generator"
 headline: "Pick fairly, count honestly."
-lead: "Dicewright is a fictional sample generator for people who want to see how a secret was made before they trust it."
+lead: "Generator is a fictional sample generator for people who want to see how a secret was made before they trust it."
 ---
 
-Dicewright makes two things: passphrases of random words and random
+Generator makes two things: passphrases of random words and random
 passwords. Both run entirely in the page, with no account and no server.
 
 ## How each pick is made
@@ -83,7 +83,7 @@ number of choices: 12.9 bits per word, and between 3.3 and 6.5 bits per
 character depending on the sets you tick. The figure describes the method, so
 it stops being exact once a result is edited by hand.
 
-## What Dicewright leaves out
+## What Generator leaves out
 
 It does not store, sync or fill in passwords, and it does not stretch or derive
 keys. Put the result in the password manager you already use.

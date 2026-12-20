@@ -2,7 +2,7 @@
 
 A theme for the website of a desktop app for Mac and Windows, in the manner of Apple's own app pages: one claim per section, the app's real window as the picture, and the facts a buyer needs (price, platforms, requirements, release notes, answers) before the closing download. English and French, light and dark.
 
-The sample brand, Plumbline, is a fictional screen ruler. Its prices, versions, download links and package names are sample content.
+The sample brand, App, is a fictional screen ruler. Its prices, versions, download links and package names are sample content.
 
 ![App screenshot](images/screenshot.png)
 

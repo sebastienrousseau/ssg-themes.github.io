@@ -1,8 +1,8 @@
 ---
-name: "Fairholm"
+name: "Advisor"
 short_name: "ST"
-title: "Fait avec Static Site Generator | Fairholm"
-description: "Les pages de conseil de Fairholm sont produites par Static Site Generator et mises en forme avec Skeletonic, typographie éditoriale comprise."
+title: "Fait avec Static Site Generator | Advisor"
+description: "Les pages de conseil d’Advisor sont produites par Static Site Generator et mises en forme avec Skeletonic, typographie éditoriale comprise."
 keywords: "générateur de site statique, Skeletonic, site de conseil financier"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -52,7 +52,7 @@ label_made_with: "Fait avec Static Site Generator"
 
 ## Préparé à l'avance
 
-Un cabinet de conseil se juge à sa préparation ; ce site aussi. [Static Site Generator](https://static-site-generator.com/) assemble les pages de Fairholm à partir de fichiers Markdown et des gabarits du thème Advisor avant leur mise en ligne, en français comme en anglais. Le visiteur reçoit du HTML déjà prêt : rien n'est calculé au moment de la demande.
+Un cabinet de conseil se juge à sa préparation ; ce site aussi. [Static Site Generator](https://static-site-generator.com/) assemble les pages d’Advisor à partir de fichiers Markdown et des gabarits du thème Advisor avant leur mise en ligne, en français comme en anglais. Le visiteur reçoit du HTML déjà prêt : rien n'est calculé au moment de la demande.
 
 ## La feuille de style de base
 

@@ -1,5 +1,5 @@
 ---
-name: "Plumbline"
+name: "App"
 title: "App : un thème pour sites d’applications de bureau"
 description: "Site d’exemple d’une application Mac et Windows : fenêtre en direct, fonctions nommées par tâche, tarif, téléchargements, notes de version et FAQ."
 keywords: "thème site application de bureau, page de téléchargement d’application, Mac et Windows"
@@ -10,15 +10,15 @@ language: "fr-FR"
 schema: "page"
 changefreq: "weekly"
 translation_key: "home"
-eyebrow: "Plumbline pour Mac et Windows"
+eyebrow: "App pour Mac et Windows"
 headline: "Chaque pixel, d’aplomb."
-lead: "Plumbline est une règle d’écran pour Mac et Windows. Pointez n’importe quel élément à l’écran pour lire sa taille, ses espacements et son contraste de couleur."
+lead: "App est une règle d’écran pour Mac et Windows. Pointez n’importe quel élément à l’écran pour lire sa taille, ses espacements et son contraste de couleur."
 pill_tag: "Nouveau"
-pill_text: "Plumbline 3.2 : le contraste dans l’inspecteur"
+pill_text: "App 3.2 : le contraste dans l’inspecteur"
 cta_mac: "Télécharger pour Mac"
 cta_windows: "Télécharger pour Windows"
-dl_mac_url: "https://example.com/plumbline/download/mac"
-dl_windows_url: "https://example.com/plumbline/download/windows"
+dl_mac_url: "https://example.com/app/download/mac"
+dl_windows_url: "https://example.com/app/download/windows"
 hero_note: "Gratuit pendant 14 jours, puis 29 € une seule fois. Aucun compte requis."
 shot_title: "Carte panier · Revue de maquette"
 tool_measure: "Mesure"
@@ -40,12 +40,12 @@ ins_copy: "Copier en CSS"
 status_hint: "Maintenez ⌥ pour mesurer jusqu’au bord le plus proche"
 status_units: "Unité : px"
 status_display: "Écran Retina intégré"
-shot_caption: "La fenêtre de Plumbline sur une carte produit en cours de revue : l’outil Mesure a sélectionné le bouton Ajouter au panier, de 296 sur 48 pixels, à 24 pixels sous le texte et à 16 pixels du bord de la carte. L’inspecteur affiche sa couleur de fond, son texte blanc et un rapport de contraste de 9,09 pour 1, conforme au niveau WCAG AAA."
+shot_caption: "La fenêtre d’App sur une carte produit en cours de revue : l’outil Mesure a sélectionné le bouton Ajouter au panier, de 296 sur 48 pixels, à 24 pixels sous le texte et à 16 pixels du bord de la carte. L’inspecteur affiche sa couleur de fond, son texte blanc et un rapport de contraste de 9,09 pour 1, conforme au niveau WCAG AAA."
 app_version: "3.2.0"
 app_os: "macOS 13 ou version ultérieure, Windows 10 ou 11"
 app_price: "29"
 price_currency: "EUR"
-app_summary: "Plumbline est une règle d’écran fictive pour macOS et Windows qui mesure tailles, espacements et contrastes de couleur. Contenu d’exemple du thème App."
+app_summary: "App est une règle d’écran fictive pour macOS et Windows qui mesure tailles, espacements et contrastes de couleur. Contenu d’exemple du thème App."
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-app"
@@ -57,7 +57,7 @@ en_current: ""
 fr_current: ' aria-current="true"'
 lang_code: "FR"
 lang_change: "Changer de langue"
-label_home: "Accueil Plumbline"
+label_home: "Accueil App"
 label_menu: "Menu"
 label_nav: "Navigation principale"
 label_langs: "Langue"
@@ -79,14 +79,14 @@ slug_about: "a-propos"
 label_col_product: "Produit"
 label_col_support: "Assistance"
 label_col_legal: "Société"
-link_about: "À propos de Plumbline"
+link_about: "À propos d’App"
 link_contact: "Aide et contact"
 link_faq: "Questions et réponses"
 link_requirements: "Configuration requise"
 link_privacy: "Confidentialité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Une règle d’écran pour Mac et Windows : tailles, espacements et contrastes, mesurés là où ils s’affichent."
-footer_note: "Plumbline est une application fictive présentée par le thème App. Ses prix, versions, téléchargements et règles sont du contenu d’exemple."
+footer_note: "App est une application fictive présentée par le thème App. Ses prix, versions, téléchargements et règles sont du contenu d’exemple."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
@@ -103,7 +103,7 @@ label_made_with: "Fait avec Static Site Generator"
 <div class="feature-copy">
 <p class="job">Mesurer</p>
 <h2 id="f-measure">Pointez. Lisez la distance.</h2>
-<p>Survolez un élément dans n’importe quelle application : Plumbline trace sa largeur, sa hauteur et l’espace qui le sépare de ses voisins. Maintenez Option sur Mac, ou Alt sous Windows, pour mesurer jusqu’au bord le plus proche.</p>
+<p>Survolez un élément dans n’importe quelle application : App trace sa largeur, sa hauteur et l’espace qui le sépare de ses voisins. Maintenez Option sur Mac, ou Alt sous Windows, pour mesurer jusqu’au bord le plus proche.</p>
 </div>
 <div class="panel" aria-hidden="true">
 <div class="p-measure">
@@ -121,7 +121,7 @@ label_made_with: "Fait avec Static Site Generator"
 <div class="feature-copy">
 <p class="job">Aligner</p>
 <h2 id="f-align">Des repères qui restent où vous les posez.</h2>
-<p>Tirez un repère depuis le bord de l’écran : il reste au-dessus de toutes les fenêtres, sur chaque Space ou bureau virtuel. Plumbline vous signale quand un bord ou un axe central le rejoint.</p>
+<p>Tirez un repère depuis le bord de l’écran : il reste au-dessus de toutes les fenêtres, sur chaque Space ou bureau virtuel. App vous signale quand un bord ou un axe central le rejoint.</p>
 </div>
 <div class="panel" aria-hidden="true">
 <div class="p-align">
@@ -140,7 +140,7 @@ label_made_with: "Fait avec Static Site Generator"
 <div class="feature-copy">
 <p class="job">Vérifier les couleurs</p>
 <h2 id="f-colour">Deux couleurs. Un verdict.</h2>
-<p>Cliquez sur le texte, puis sur le fond derrière lui. Plumbline donne le rapport de contraste et indique s’il satisfait WCAG AA et AAA : un commentaire de revue peut citer un chiffre plutôt qu’un avis.</p>
+<p>Cliquez sur le texte, puis sur le fond derrière lui. App donne le rapport de contraste et indique s’il satisfait WCAG AA et AAA : un commentaire de revue peut citer un chiffre plutôt qu’un avis.</p>
 </div>
 <div class="panel" aria-hidden="true">
 <div class="p-colour">
@@ -194,7 +194,7 @@ label_made_with: "Fait avec Static Site Generator"
 <section id="privacy" class="band band-quiet" aria-labelledby="privacy-heading">
 <div class="wrap band-head">
 <h2 id="privacy-heading">Ce qui est à l’écran reste à l’écran.</h2>
-<p>Plumbline lit les pixels sur votre ordinateur et n’en envoie aucun. Pas de compte à créer, pas de mesure d’audience à refuser. <a href="/app/fr/confidentialite/">Lire la politique de confidentialité</a></p>
+<p>App lit les pixels sur votre ordinateur et n’en envoie aucun. Pas de compte à créer, pas de mesure d’audience à refuser. <a href="/app/fr/confidentialite/">Lire la politique de confidentialité</a></p>
 </div>
 </section>
 
@@ -206,7 +206,7 @@ label_made_with: "Fait avec Static Site Generator"
 </div>
 <div class="price-card">
 <div class="price-main">
-<h3>Licence Plumbline</h3>
+<h3>Licence App</h3>
 <p class="price">29 € <small>paiement unique</small></p>
 <p>Gardez la version achetée aussi longtemps que vous le voulez. Renouvelez les mises à jour pour 15 € par an, ou pas.</p>
 </div>
@@ -217,7 +217,7 @@ label_made_with: "Fait avec Static Site Generator"
 <li>Une assistance par e-mail, assurée par l’équipe qui le développe</li>
 </ul>
 <div class="price-actions">
-<a class="btn btn-primary" href="https://example.com/plumbline/buy">Acheter Plumbline</a>
+<a class="btn btn-primary" href="https://example.com/app/buy">Acheter App</a>
 <a class="btn btn-secondary" href="#download">Commencer l’essai gratuit</a>
 </div>
 </div>
@@ -228,7 +228,7 @@ label_made_with: "Fait avec Static Site Generator"
 <section id="download" class="band" aria-labelledby="download-heading">
 <div class="wrap">
 <div class="band-head">
-<h2 id="download-heading">Téléchargez Plumbline 3.2.</h2>
+<h2 id="download-heading">Téléchargez App 3.2.</h2>
 <p>Des versions signées pour les deux systèmes. L’essai commence à la première ouverture.</p>
 </div>
 <div id="requirements" class="platforms">
@@ -236,15 +236,15 @@ label_made_with: "Fait avec Static Site Generator"
 <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
 <h3>Mac</h3>
 <dl><dt>Système</dt><dd>macOS 13 Ventura ou ultérieur</dd><dt>Puce</dt><dd>Apple silicon ou Intel</dd><dt>Paquet</dt><dd>.dmg universel, 18 Mo</dd></dl>
-<a class="btn btn-primary" href="https://example.com/plumbline/download/mac">Télécharger pour Mac</a>
-<div class="cmd" data-copy-label="Copier" data-copied-label="Copié"><pre tabindex="0"><code>brew install --cask plumbline</code></pre></div>
+<a class="btn btn-primary" href="https://example.com/app/download/mac">Télécharger pour Mac</a>
+<div class="cmd" data-copy-label="Copier" data-copied-label="Copié"><pre tabindex="0"><code>brew install --cask app</code></pre></div>
 </div>
 <div class="platform">
 <svg class="tile-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l8-1v8H3zM13 3.8 21 3v9h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-1z"/></svg>
 <h3>Windows</h3>
 <dl><dt>Système</dt><dd>Windows 10 (22H2) ou Windows 11</dd><dt>Processeur</dt><dd>x64 ou Arm64</dd><dt>Paquet</dt><dd>Installateur .msix, 22 Mo</dd></dl>
-<a class="btn btn-primary" href="https://example.com/plumbline/download/windows">Télécharger pour Windows</a>
-<div class="cmd" data-copy-label="Copier" data-copied-label="Copié"><pre tabindex="0"><code>winget install Plumbline.Plumbline</code></pre></div>
+<a class="btn btn-primary" href="https://example.com/app/download/windows">Télécharger pour Windows</a>
+<div class="cmd" data-copy-label="Copier" data-copied-label="Copié"><pre tabindex="0"><code>winget install App.App</code></pre></div>
 </div>
 </div>
 <p class="fine">Téléchargements et noms de paquets d’exemple pour une application fictive.</p>
@@ -255,7 +255,7 @@ label_made_with: "Fait avec Static Site Generator"
 <div class="wrap">
 <div class="release">
 <p class="release-meta"><span class="version-tag">3.2.0</span> <time datetime="2026-11-24">24 novembre 2026</time></p>
-<h2 id="release-heading">Nouveautés de Plumbline 3.2</h2>
+<h2 id="release-heading">Nouveautés d’App 3.2</h2>
 <ul class="ticks">
 <li>L’inspecteur affiche le rapport de contraste entre le texte sélectionné et son fond.</li>
 <li>Les repères vous suivent d’un Space à l’autre sur Mac et d’un bureau virtuel à l’autre sous Windows.</li>
@@ -270,9 +270,9 @@ label_made_with: "Fait avec Static Site Generator"
 <div class="wrap-read">
 <h2 id="faq-heading" class="faq-title">Des questions ? Des réponses.</h2>
 <div class="faq">
-<details><summary>Que se passe-t-il à la fin de l’essai ?</summary><p>Plumbline s’ouvre toujours, mais les outils s’arrêtent jusqu’à la saisie d’une clé de licence. Vos repères et réglages sont conservés : rien n’est à refaire.</p></details>
+<details><summary>Que se passe-t-il à la fin de l’essai ?</summary><p>App s’ouvre toujours, mais les outils s’arrêtent jusqu’à la saisie d’une clé de licence. Vos repères et réglages sont conservés : rien n’est à refaire.</p></details>
 <details><summary>Une licence pour mon Mac et mon PC ?</summary><p>Oui. Une licence couvre tous les ordinateurs que vous utilisez vous-même, sur l’un ou l’autre système. Une équipe achète une licence par personne.</p></details>
-<details><summary>Pourquoi macOS demande-t-il l’autorisation Enregistrement de l’écran ?</summary><p>macOS ne laisse une application lire les couleurs affichées qu’avec cette autorisation. Plumbline s’en sert pour mesurer et prélever des couleurs, sans jamais enregistrer ni envoyer votre écran. Windows ne la demande pas.</p></details>
+<details><summary>Pourquoi macOS demande-t-il l’autorisation Enregistrement de l’écran ?</summary><p>macOS ne laisse une application lire les couleurs affichées qu’avec cette autorisation. App s’en sert pour mesurer et prélever des couleurs, sans jamais enregistrer ni envoyer votre écran. Windows ne la demande pas.</p></details>
 <details><summary>Fonctionne-t-il avec plusieurs écrans ?</summary><p>Oui. Chaque écran garde ses propres repères et sa propre échelle, et une mesure peut passer d’un écran à l’autre.</p></details>
 <details><summary>Combien coûtent les mises à jour après un an ?</summary><p>Le renouvellement coûte 15 € pour une nouvelle année de mises à jour. Sans renouvellement, votre version continue de fonctionner.</p></details>
 <details><summary>Puis-je être remboursé ?</summary><p>Oui, dans les 30 jours suivant l’achat, en répondant à votre reçu. Sans justification.</p></details>
@@ -283,10 +283,10 @@ label_made_with: "Fait avec Static Site Generator"
 <section class="band band-close" aria-labelledby="close-heading">
 <div class="wrap band-head">
 <h2 id="close-heading">Mesurez deux fois. Livrez une fois.</h2>
-<p>Plumbline 3.2 pour Mac et Windows. Gratuit pendant 14 jours.</p>
+<p>App 3.2 pour Mac et Windows. Gratuit pendant 14 jours.</p>
 <div class="cta-row">
-<a class="btn btn-primary btn-lg" href="https://example.com/plumbline/download/mac">Télécharger pour Mac</a>
-<a class="btn btn-secondary btn-lg" href="https://example.com/plumbline/download/windows">Télécharger pour Windows</a>
+<a class="btn btn-primary btn-lg" href="https://example.com/app/download/mac">Télécharger pour Mac</a>
+<a class="btn btn-secondary btn-lg" href="https://example.com/app/download/windows">Télécharger pour Windows</a>
 </div>
 </div>
 </section>

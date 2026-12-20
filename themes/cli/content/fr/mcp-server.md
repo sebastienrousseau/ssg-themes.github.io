@@ -1,7 +1,7 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Serveur MCP en lecture seule pour agents | Shoal"
+name: "CLI"
+short_name: "CLI"
+title: "Serveur MCP en lecture seule pour agents | CLI"
 description: "Le serveur MCP de l'outil d'exemple : vos clones locaux, servis en lecture seule aux agents de code."
 keywords: "serveur mcp, agent de code, dépôts locaux, lecture seule"
 author: "SSG Theme Suite"
@@ -14,12 +14,12 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Serveur MCP"
 headline: "Votre espace de travail local, servi aux agents de code"
-lead: "shoal mcp donne à un agent tous les clones de la machine à chercher et lire, sans rien écrire sauf si vous l'autorisez."
-brand_name: "Shoal"
-brand_word: "Shoal"
+lead: "cli mcp donne à un agent tous les clones de la machine à chercher et lire, sans rien écrire sauf si vous l'autorisez."
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Shoal"
+label_home: "Accueil de CLI"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -173,7 +173,7 @@ next_label: "Nouveautés"
 ## Le démarrer
 
 ```bash
-shoal mcp
+cli mcp
 ```
 
 Indiquez cette commande à votre client MCP. Il parle MCP sur l'entrée et

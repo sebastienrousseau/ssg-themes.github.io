@@ -1,7 +1,7 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Premiers pas : installer, authentifier, cloner | Shoal"
+name: "CLI"
+short_name: "CLI"
+title: "Premiers pas : installer, authentifier, cloner | CLI"
 description: "Installez l'outil d'exemple, donnez-lui un jeton et clonez un premier compte."
 keywords: "installation, premier clone, premiers pas"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Premiers pas"
 headline: "De l'installation à un espace ordonné"
 lead: "Trois étapes : installer, s'authentifier, cloner."
 nav_docs: "true"
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -96,7 +96,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Shoal"
+label_home: "Accueil de CLI"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -172,7 +172,7 @@ next_label: "Exemples"
 <h2 id="requirements">Prérequis</h2>
 
 macOS 13 ou plus récent, Linux (glibc ou musl) ou Windows 10 ou plus
-récent, sur x86-64 ou arm64. Shoal demande Git 2.30 ou plus récent et un
+récent, sur x86-64 ou arm64. CLI demande Git 2.30 ou plus récent et un
 jeton pour chaque hébergeur Git d'où vous clonez.
 
 <h2 id="install">1. Installer</h2>
@@ -192,20 +192,20 @@ irm https://example.com/install.ps1 | iex
 Homebrew :
 
 ```bash
-brew install example/tap/shoal
+brew install example/tap/cli
 ```
 
 ## 2. S'authentifier
 
 ```bash
-export SHOAL_TOKEN=your-token
+export CLI_TOKEN=your-token
 ```
 
 ## 3. Cloner
 
 ```bash
-shoal plan your-account
-shoal clone your-account
+cli plan your-account
+cli clone your-account
 ```
 
 `plan` montre ce qui se passerait sans toucher au disque. Les

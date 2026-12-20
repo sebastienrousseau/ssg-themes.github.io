@@ -1,6 +1,6 @@
 # Science
 
-A site-tier theme for a scientific or numerical software library. The home page opens on a captioned figure (an inline SVG plot) beside the install command, then numbered sections for a notebook-style first run, the methods set in MathML, a benchmark table that carries its method, reproducibility facts, worked examples and a BibTeX block to copy. Content pages, a contact form and a 404 share one layout with a translucent masthead on paper and ink tokens gated at WCAG AAA. The sample content describes a fictional random-sampling library, Varilo, from a fictional publisher, Example Co; crate names and URLs use the placeholder `your-library`, and every benchmark, citation and paper on the demo is labelled as sample data.
+A site-tier theme for a scientific or numerical software library. The home page opens on a captioned figure (an inline SVG plot) beside the install command, then numbered sections for a notebook-style first run, the methods set in MathML, a benchmark table that carries its method, reproducibility facts, worked examples and a BibTeX block to copy. Content pages, a contact form and a 404 share one layout with a translucent masthead on paper and ink tokens gated at WCAG AAA. The sample content describes a fictional random-sampling library, Science, from a fictional publisher, Example Co; crate names and URLs use the placeholder `your-library`, and every benchmark, citation and paper on the demo is labelled as sample data.
 
 - **Demo:** <https://themes.static-site-generator.com/science/>
 - **Licence:** MIT, sample content included

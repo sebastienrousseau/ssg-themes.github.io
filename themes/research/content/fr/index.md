@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
 title: "Research : thème de publication d’essais et de recherche"
 description: "Un thème pour les essais et la recherche au long cours avec SSG : colonne de lecture à empattements, structure propice à la citation, contrastes AAA."
-keywords: "penwick, thème éditorial, pôle de connaissances, thème ssg, publication au long cours"
+keywords: "research, thème éditorial, pôle de connaissances, thème ssg, publication au long cours"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

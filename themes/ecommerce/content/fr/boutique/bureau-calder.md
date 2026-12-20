@@ -3,7 +3,7 @@ layout: "product"
 date: "2026-12-20"
 changefreq: "monthly"
 translation_key: "product-calder"
-name: "Larchwood"
+name: "Ecommerce"
 author: "SSG Theme Suite"
 language: "fr-FR"
 lang_code: "FR"
@@ -14,12 +14,12 @@ form_origin: "https://example.com"
 theme_style: "style-ecommerce"
 theme_colour: "#24432f"
 currency: "EUR"
-footer_note: "Larchwood est une boutique fictive de mobilier et d’objets pour la maison. Ses pièces, prix, stocks et conditions sont des exemples, et rien n’est à vendre sur ce site."
+footer_note: "Ecommerce est une boutique fictive de mobilier et d’objets pour la maison. Ses pièces, prix, stocks et conditions sont des exemples, et rien n’est à vendre sur ce site."
 locale_path: "/ecommerce/fr/"
 base_path: "/ecommerce/"
 en_current: ""
 fr_current: " aria-current=\"true\""
-label_home: "Accueil Larchwood"
+label_home: "Accueil Ecommerce"
 label_home_short: "Accueil"
 label_menu: "Menu"
 label_nav: "Acheter par catégorie"
@@ -95,7 +95,7 @@ label_weight: "Poids"
 label_tolerance: "Les cotes peuvent varier d’un centimètre d’une pièce à l’autre."
 label_size_link: "Vérifier que ça passe"
 label_back_shop: "Retour à toutes les pièces"
-title: "Bureau Calder en chêne massif, deux tiroirs | Larchwood"
+title: "Bureau Calder en chêne massif, deux tiroirs | Ecommerce"
 description: "Un bureau compact en chêne massif, deux tiroirs à fermeture douce et poignées en laiton. Dimensions, finitions, montage et livraison."
 keywords: "Bureau Calder, bureaux, chêne massif et laiton"
 eyebrow: "Bureaux"
@@ -164,7 +164,7 @@ chaudes, quelle que soit la finition.
 
 ## Avis d’exemple
 
-<p class="sample-note">Cet avis est inventé pour montrer la mise en page. Larchwood est fictive.</p>
+<p class="sample-note">Cet avis est inventé pour montrer la mise en page. Ecommerce est fictive.</p>
 <ul class="reviews">
 <li><p class="review-rating">Noté 5 sur 5</p><blockquote><p>« Il tient dans notre alcôve de 115 cm avec de la marge, et les tiroirs se ferment sans claquer. »</p></blockquote><p class="review-by">Avis d’exemple, Lille</p></li>
 </ul>

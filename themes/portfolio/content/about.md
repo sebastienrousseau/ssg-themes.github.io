@@ -1,5 +1,5 @@
 ---
-name: "Ferrant"
+name: "Portfolio"
 short_name: "KA"
 title: "About the Portfolio theme | Art-direction portfolios"
 description: "The concept, responsive system and inclusive design principles behind the Portfolio creative portfolio theme."

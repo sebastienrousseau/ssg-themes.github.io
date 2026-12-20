@@ -1,6 +1,6 @@
 # Generator
 
-A gallery theme for a single-purpose online generator tool. The tool is the hero: a working passphrase and password generator sits above the fold and produces a result the moment the page loads, with no account. Below it the page explains the method, the privacy model, preset uses and common questions, in English and French. The sample brand, Dicewright, is fictional.
+A gallery theme for a single-purpose online generator tool. The tool is the hero: a working passphrase and password generator sits above the fold and produces a result the moment the page loads, with no account. Below it the page explains the method, the privacy model, preset uses and common questions, in English and French. The sample brand, Generator, is fictional.
 
 ![Generator screenshot](images/screenshot.png)
 

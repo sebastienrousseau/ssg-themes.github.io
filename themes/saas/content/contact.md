@@ -1,9 +1,9 @@
 ---
-name: "Joinery"
+name: "SaaS"
 short_name: "KN"
 title: "Talk to us | SaaS work platform theme"
-description: "Tell a fictional work-platform team how yours plans and ships today. Joinery's contact page shows a plain form that works without scripts."
-keywords: "joinery contact, workspace setup, team onboarding"
+description: "Tell a fictional work-platform team how yours plans and ships today. SaaS's contact page shows a plain form that works without scripts."
+keywords: "saas contact, workspace setup, team onboarding"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -55,7 +55,7 @@ ui_form_name: "Your name"
 ui_form_email: "Work email"
 ui_form_email_hint: "Used only to reply about your workspace."
 ui_form_message: "How your team works today"
-ui_form_submit: "Send to the Joinery team"
+ui_form_submit: "Send to the SaaS team"
 ---
 
 ## Three things that help
@@ -67,7 +67,7 @@ ui_form_submit: "Send to the Joinery team"
 3. **The plan you are weighing.** Free, Team or Scale, so the reply can be
    specific about limits.
 
-Joinery is a fictional product, so this form reaches nobody until you
+SaaS is a fictional product, so this form reaches nobody until you
 connect it.
 
 ## Pointing the form at your inbox

@@ -1,7 +1,7 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Fonctionnalités : arborescence, synchro, exec | Shoal"
+name: "CLI"
+short_name: "CLI"
+title: "Fonctionnalités : arborescence, synchro, exec | CLI"
 description: "Ce que fait l'outil d'exemple : une arborescence ordonnée, une synchronisation intelligente, le mode exec, la réplication et la recherche de symboles."
 keywords: "arborescence git ordonnée, synchronisation intelligente, git exec sur tous les dépôts, réplication, recherche de symboles"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Fonctionnalités"
 headline: "Cinq choses que l'outil fait pour vos dépôts"
 lead: "Chaque section explique la fonctionnalité, la commande qui la lance et ses limites. Le serveur MCP a sa propre page."
 nav_features: "true"
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -96,7 +96,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Shoal"
+label_home: "Accueil de CLI"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -163,26 +163,26 @@ label_next: "Suivant"
 ---
 <h2 id="organised-layout">Arborescence ordonnée</h2>
 
-`shoal clone` place chaque dépôt sous `Public/`, `Private/` ou `Forks/`,
+`cli clone` place chaque dépôt sous `Public/`, `Private/` ou `Forks/`,
 puis sous son langage principal : un dépôt est toujours au même chemin.
 
 <h2 id="smart-syncing">Synchronisation intelligente</h2>
 
 Un petit fichier dans chaque clone garde le dernier push signalé par
-l'hébergeur. Quand rien de nouveau n'a été poussé, `shoal sync` évite le
+l'hébergeur. Quand rien de nouveau n'a été poussé, `cli sync` évite le
 pull.
 
 <h2 id="exec-mode">Mode exec</h2>
 
-`shoal exec -- git status` lance une commande dans chaque clone, en
+`cli exec -- git status` lance une commande dans chaque clone, en
 parallèle, filtrés avec `--lang` ou `--visibility`.
 
 <h2 id="mirroring">Réplication</h2>
 
-`shoal mirror` pousse l'arborescence vers un autre hébergeur Git, en
+`cli mirror` pousse l'arborescence vers un autre hébergeur Git, en
 gardant la visibilité de chaque dépôt. Il ne force jamais une branche.
 
 <h2 id="symbol-lookup">Recherche de symboles inter-dépôts</h2>
 
-`shoal find` cherche dans un index local des déclarations de tous les
+`cli find` cherche dans un index local des déclarations de tous les
 clones, et le même index sert le [serveur MCP](/fr/mcp-server/).

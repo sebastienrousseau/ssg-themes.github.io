@@ -1,8 +1,8 @@
 ---
-name: "Fairholm"
+name: "Advisor"
 short_name: "ST"
-title: "Made with Static Site Generator | Fairholm"
-description: "Fairholm's advisory pages are rendered by Static Site Generator and composed on Skeletonic, with editorial type and a disciplined grid."
+title: "Made with Static Site Generator | Advisor"
+description: "Advisor's advisory pages are rendered by Static Site Generator and composed on Skeletonic, with editorial type and a disciplined grid."
 keywords: "static site generator, Skeletonic, financial advisory website"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -51,7 +51,7 @@ slug_about: "about"
 
 ## Prepared in advance
 
-An advisory firm is judged on preparation, and so is this site. [Static Site Generator](https://static-site-generator.com/) assembles the Fairholm pages from Markdown and the Advisor theme's templates before publication, in English and in French. Visitors receive finished HTML; nothing is generated on request.
+An advisory firm is judged on preparation, and so is this site. [Static Site Generator](https://static-site-generator.com/) assembles the Advisor pages from Markdown and the Advisor theme's templates before publication, in English and in French. Visitors receive finished HTML; nothing is generated on request.
 
 ## The underlying stylesheet
 

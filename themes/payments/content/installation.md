@@ -1,5 +1,5 @@
 ---
-title: "Install Virel: Python, CLI and containers"
+title: "Install Payments: Python, CLI and containers"
 description: "Sample installation guide: install the package, run it in a container, and verify an offline install."
 layout: "page"
 date: "2026-01-15T08:00:00+00:00"
@@ -7,8 +7,8 @@ author: "SSG Theme Suite"
 language: "en-GB"
 locale: "en_GB"
 hreflang: "en"
-name: "Virel"
-short_name: "virel"
+name: "Payments"
+short_name: "payments"
 keywords: "ISO 20022, pain.001, payment initiation, sample"
 url: "https://example.com/payments/installation/"
 permalink: "https://example.com/installation/"
@@ -22,7 +22,7 @@ image_alt: "Abstract blue layers, the sample artwork of the Payments theme."
 twitter_card: "summary_large_image"
 twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
 twitter_image_alt: "Abstract blue layers, the sample artwork of the Payments theme."
-twitter_title: "Install Virel: Python, CLI and containers"
+twitter_title: "Install Payments: Python, CLI and containers"
 twitter_description: "Sample installation guide: install the package, run it in a container, and verify an offline install."
 twitter_url: "https://example.com/installation/"
 changefreq: "weekly"
@@ -33,7 +33,7 @@ type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
 webmaster: "hello@example.com"
-item_title: "Install Virel: Python, CLI and containers"
+item_title: "Install Payments: Python, CLI and containers"
 item_description: "Sample installation guide: install the package, run it in a container, and verify an offline install."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
@@ -43,16 +43,16 @@ subtitle: "Three ways to install the sample product, and how to check the result
 excerpt: "Sample installation guide: install the package, run it in a container, and verify an offline install."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
-brand_name: "Virel"
+brand_name: "Payments"
 brand_url: "https://example.com/"
 og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
 og_image_width: "1200"
 og_image_height: "742"
-storage_prefix: "virel"
+storage_prefix: "payments"
 form_origin: "https://example.com"
-mcp_name: "virel-mcp"
+mcp_name: "payments-mcp"
 mcp_url: "/mcp-server/"
-lsp_name: "virel-lsp"
+lsp_name: "payments-lsp"
 lsp_url: "/lsp-server/"
 mt101_url: "/loader-mt101/"
 xlsx_url: "/loader-xlsx/"
@@ -66,14 +66,14 @@ A supported Python runtime and about 50 MB of disk. No network access is needed 
 ## Install the package
 
 ```sh
-python -m pip install virel
-virel --version
+python -m pip install payments
+payments --version
 ```
 
 ## Run it in a container
 
 ```sh
-docker run --rm -v "$PWD:/data" example/virel validate -d /data/payments.csv
+docker run --rm -v "$PWD:/data" example/payments validate -d /data/payments.csv
 ```
 
 ## Offline installs

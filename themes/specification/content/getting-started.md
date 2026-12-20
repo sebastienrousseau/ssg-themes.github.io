@@ -1,6 +1,6 @@
 ---
-name: "Frontis"
-short_name: "Frontis"
+name: "Specification"
+short_name: "Specification"
 author: "Your Name"
 language: "en-GB"
 locale: "en_GB"
@@ -54,17 +54,17 @@ foot_c_2_label: "RSS feed"
 foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
-title: "Getting started with Frontis: install and first steps"
-description: "Install Frontis, read your first document, set limits for untrusted files and try the command-line tool, step by step with examples."
+title: "Getting started with Specification: install and first steps"
+description: "Install Specification, read your first document, set limits for untrusted files and try the command-line tool, step by step with examples."
 keywords: "document metadata, front matter parser, yaml, toml, json, library, cli"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "getting-started"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Frontis documentation"
+banner_alt: "Specification documentation"
 eyebrow: "Guide"
-headline: "Getting started with Frontis"
+headline: "Getting started with Specification"
 lead: "Install the library, read a document and set limits in a few minutes."
 category: "Documentation"
 changefreq: "monthly"
@@ -72,7 +72,7 @@ priority: "0.9"
 schema_type: "WebPage"
 ---
 
-Frontis reads the metadata block at the top of a document. Follow this guide to add it to a project, try the command-line tool, and set limits for files you do not control.
+Specification reads the metadata block at the top of a document. Follow this guide to add it to a project, try the command-line tool, and set limits for files you do not control.
 
 <div class="install-grid">
 <div class="install-card">

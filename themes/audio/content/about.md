@@ -1,9 +1,9 @@
 ---
-name: "Ondalo"
-short_name: "Ondalo"
-title: "About the audio tool and its maintainers | Ondalo"
-description: "Who maintains Ondalo, the sample tool that records, transcribes and analyses audio, how releases are announced and where to ask a question."
-keywords: "about ondalo, audio tool maintainers, releases"
+name: "Audio"
+short_name: "Audio"
+title: "About the audio tool and its maintainers | Audio"
+description: "Who maintains Audio, the sample tool that records, transcribes and analyses audio, how releases are announced and where to ask a question."
+keywords: "about audio, audio tool maintainers, releases"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Ondalo"
+headline: "About Audio"
 lead: "The team behind the sample audio tool, how releases are announced and where to ask."
-brand_name: "Ondalo"
-brand_word: "ondalo"
+brand_name: "Audio"
+brand_word: "audio"
 app_id: "app"
-app_name: "Ondalo"
+app_name: "Audio"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -80,7 +80,7 @@ copyright_holder: "Example Co"
 copyright_url: "https://example.com/"
 licence_note: "Sample content under the MIT licence."
 ---
-## Who makes Ondalo?
+## Who makes Audio?
 
 Example Co, a fictional maintainer used for this demo. A real site built
 from the Audio theme names the people who review changes and answer

@@ -1,4 +1,4 @@
-site_name = "Ondine"
+site_name = "IDE"
 site_title = "IDE: a theme for AI code editor websites"
 site_description = "A product site theme for an AI code editor or IDE, with docs, changelog, pricing and download pages, for Static Site Generator."
 base_url = "https://example.com"

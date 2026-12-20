@@ -3,7 +3,7 @@ layout: "product"
 date: "2026-12-20"
 changefreq: "monthly"
 translation_key: "product-fenwick"
-name: "Larchwood"
+name: "Ecommerce"
 author: "SSG Theme Suite"
 language: "en-GB"
 lang_code: "EN"
@@ -14,12 +14,12 @@ form_origin: "https://example.com"
 theme_style: "style-ecommerce"
 theme_colour: "#24432f"
 currency: "GBP"
-footer_note: "Larchwood is a fictional furniture and homeware shop. Its pieces, prices, stock and policies are samples, and nothing on this site is for sale."
+footer_note: "Ecommerce is a fictional furniture and homeware shop. Its pieces, prices, stock and policies are samples, and nothing on this site is for sale."
 locale_path: "/ecommerce/"
 base_path: "/ecommerce/"
 en_current: " aria-current=\"true\""
 fr_current: ""
-label_home: "Larchwood home"
+label_home: "Ecommerce home"
 label_home_short: "Home"
 label_menu: "Menu"
 label_nav: "Shop by category"
@@ -95,7 +95,7 @@ label_weight: "Weight"
 label_tolerance: "Sizes can vary by up to 1 cm from piece to piece."
 label_size_link: "Check it will fit"
 label_back_shop: "Back to all pieces"
-title: "Fenwick lounge chair in wool on a swivel base | Larchwood"
+title: "Fenwick lounge chair in wool on a swivel base | Ecommerce"
 description: "A deep wool lounge chair on a quiet swivel base, made to order in four to six weeks. Sizes, fabrics, care and delivery for this sample piece."
 keywords: "Fenwick lounge chair, seating, wool and steel"
 eyebrow: "Seating"
@@ -157,7 +157,7 @@ out of strong, direct sun, which fades every natural fibre in time.
 
 ## Sample reviews
 
-<p class="sample-note">These reviews are invented to show the layout. Larchwood is fictional, and so are its customers.</p>
+<p class="sample-note">These reviews are invented to show the layout. Ecommerce is fictional, and so are its customers.</p>
 <ul class="reviews">
 <li><p class="review-rating">Rated 5 out of 5</p><blockquote><p>“Deep enough to sit sideways in, and the swivel is silent. The oat wool is warmer in colour than my screen showed.”</p></blockquote><p class="review-by">Sample reviewer, Leeds</p></li>
 <li><p class="review-rating">Rated 4 out of 5</p><blockquote><p>“Six weeks felt long, but the delivery team carried it upstairs and took every scrap of packaging away.”</p></blockquote><p class="review-by">Sample reviewer, Bristol</p></li>

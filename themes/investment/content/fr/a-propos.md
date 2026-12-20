@@ -9,7 +9,7 @@ translation_key: "about"
 eyebrow: "À propos du thème"
 headline: "Un site de fonds qui inspire confiance."
 lead: "Investment est un thème pour les sociétés de capital-investissement qui veulent expliquer leur façon d'investir, simplement et preuves à l'appui."
-name: "Halverton Capital"
+name: "Investment"
 short_name: "HC"
 author: "SSG Theme Suite"
 schema: "page"
@@ -27,7 +27,7 @@ en_current: ""
 fr_current: ' aria-current="true"'
 footer_note: "Un capital patient pour les entreprises de taille intermédiaire au Royaume-Uni et en France. Une société fictive qui sert d'exemple au thème Investment."
 cta_primary: "Nous contacter"
-label_home: "Accueil Halverton Capital"
+label_home: "Accueil Investment"
 label_nav: "Principale"
 label_langs: "Langue"
 label_theme: "Changer le thème de couleur"
@@ -40,7 +40,7 @@ label_read: "À lire"
 label_start: "Contact"
 label_demo_content: "Contenu de démonstration."
 label_legal_heading: "Mentions légales (exemple)"
-legal_notice: "Halverton Capital est une société fictive créée pour présenter ce thème. Elle n'est agréée ni réglementée par aucune autorité, ne gère aucun fonds et ne propose aucun produit ni service. Rien sur ce site ne constitue une offre, une sollicitation ni un conseil en investissement, juridique ou fiscal. Les chiffres, les entreprises et les personnes sont fictifs, et les performances passées ne préjugent pas des performances futures."
+legal_notice: "Investment est une société fictive créée pour présenter ce thème. Elle n'est agréée ni réglementée par aucune autorité, ne gère aucun fonds et ne propose aucun produit ni service. Rien sur ce site ne constitue une offre, une sollicitation ni un conseil en investissement, juridique ou fiscal. Les chiffres, les entreprises et les personnes sont fictifs, et les performances passées ne préjugent pas des performances futures."
 nav_approach: "Approche"
 nav_sectors: "Secteurs"
 nav_portfolio: "Portefeuille"
@@ -111,6 +111,6 @@ galerie à chaque construction.
 
 ## La société d'exemple
 
-Halverton Capital, ses participations, ses associés, ses chiffres et ses
+Investment, ses participations, ses associés, ses chiffres et ses
 articles sont inventés pour cette démonstration. Remplacez-les par vos
 propres contenus validés avant de publier.

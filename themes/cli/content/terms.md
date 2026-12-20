@@ -1,9 +1,9 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Terms of use for the sample site | Shoal"
-description: "The terms of the Shoal sample site: pages provided as is, a fictional product and publisher, and the MIT licence for the theme's text."
-keywords: "shoal terms of use, mit licence"
+name: "CLI"
+short_name: "CLI"
+title: "Terms of use for the sample site | CLI"
+description: "The terms of the CLI sample site: pages provided as is, a fictional product and publisher, and the MIT licence for the theme's text."
+keywords: "cli terms of use, mit licence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Shoal terms of use"
+headline: "CLI terms of use"
 lead: "Short terms for a demo of a repository tool that does not exist."
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -97,13 +97,13 @@ app_price_currency: "GBP"
 ---
 ## Using this site
 
-These pages describe Shoal, a sample command-line tool. They are provided
+These pages describe CLI, a sample command-line tool. They are provided
 as is, for information. The install script, account names and Git hosts
 on them are placeholders on example.com, not software you can download.
 
 ## Fictional names
 
-The Shoal product and its publisher, Example Co, are invented for this
+The CLI product and its publisher, Example Co, are invented for this
 demo. A real site built from the theme replaces both in its front matter.
 
 ## Reusing the theme

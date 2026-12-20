@@ -1,9 +1,9 @@
 ---
-name: "Joinery"
+name: "SaaS"
 short_name: "KN"
-title: "Made with Static Site Generator | Joinery"
-description: "Joinery’s marketing pages ship as static files: Static Site Generator builds the tour and pricing, Skeletonic lays out the feature grid and cards."
-keywords: "joinery site stack, static site generator, skeletonic"
+title: "Made with Static Site Generator | SaaS"
+description: "SaaS’s marketing pages ship as static files: Static Site Generator builds the tour and pricing, Skeletonic lays out the feature grid and cards."
+keywords: "saas site stack, static site generator, skeletonic"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 news_publication_date: "2026-08-15"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_platform: "true"
 eyebrow: "Site stack"
 headline: "The stack behind this site"
-lead: "Joinery the product has many moving parts. Its website has very few."
+lead: "SaaS the product has many moving parts. Its website has very few."
 label_theme: "Theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -63,7 +63,7 @@ with its code in the [static-site-generator repository on GitHub](https://github
 ## Components
 
 Buttons, cards, the tabbed tour and the pricing grid start from
-[Skeletonic](https://skeletonic.com/); the SaaS theme layers Joinery's colours over it. The
+[Skeletonic](https://skeletonic.com/); the SaaS theme layers its own colours over it. The
 pricing page adds a single small island, the control that switches the
 table to annual billing; the table itself works without it.
 
@@ -73,5 +73,5 @@ The gallery's build holds the theme's colour pairs to WCAG AAA contrast and
 fails on any request to a third-party host, so there are no trackers on
 these pages.
 
-Joinery is a sample brand. Find related designs in the
+SaaS is a sample brand. Find related designs in the
 [Static Site Generator themes gallery](https://themes.static-site-generator.com/).

@@ -7,9 +7,9 @@ date: "2026-12-12"
 news_publication_date: "2026-12-12"
 translation_key: "home"
 pill_tag: "New"
-pill_text: "Ondine 2.4: agents in parallel worktrees"
+pill_text: "IDE 2.4: agents in parallel worktrees"
 headline: "The editor that shows its work."
-lead: "Ondine is an AI code editor that plans a change, edits your files and runs your tests, then waits for you to approve every line."
+lead: "IDE is an AI code editor that plans a change, edits your files and runs your tests, then waits for you to approve every line."
 cta_download_mac: "Download for Mac"
 hero_note: "Also for Windows and Linux. Free for personal use."
 ed_explorer: "Explorer"
@@ -22,16 +22,16 @@ ed_step_1: "Read checkout.ts and tax.ts"
 ed_step_2: "Moved rounding into lineTotal()"
 ed_step_3: "Ran npm test: 14 passed"
 ed_reply: "Two files changed. Order totals now match the invoice to the penny. Review the diff?"
-ed_input: "Ask Ondine to change something…"
+ed_input: "Ask IDE to change something…"
 ed_tests: "✓ 14 tests passed"
-ed_caption: "The Ondine editor: a file tree, checkout.ts with an inline diff that moves tax rounding into a lineTotal function, and an agent panel listing the steps it took and a passing test run."
+ed_caption: "The IDE editor: a file tree, checkout.ts with an inline diff that moves tax rounding into a lineTotal function, and an agent panel listing the steps it took and a passing test run."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
-name: "Ondine"
+name: "IDE"
 language: "en-GB"
 app_version: "2.4.0"
 app_category: "AI code editor"
-app_summary: "Ondine is a fictional AI code editor for macOS, Windows and Linux that plans, edits and tests code with you. Sample content for the IDE theme."
+app_summary: "IDE is a fictional AI code editor for macOS, Windows and Linux that plans, edits and tests code with you. Sample content for the IDE theme."
 price_currency: "GBP"
 lang_code: "EN"
 lang_change: "Change language"
@@ -46,7 +46,7 @@ fr_current: ""
 locale_suffix: ""
 slug_docs: "docs"
 slug_changelog: "changelog"
-label_home: "Ondine home"
+label_home: "IDE home"
 label_menu: "Menu"
 label_menu_toggle: "Toggle navigation menu"
 label_nav: "Main navigation"
@@ -69,7 +69,7 @@ link_privacy: "Privacy"
 link_security: "Data and security"
 link_licence: "Theme licence (MIT)"
 footer_desc: "An AI code editor for macOS, Windows and Linux that plans, edits and tests with you."
-footer_note: "Ondine is a fictional product shown by the IDE theme. Its prices, versions, downloads and policies are sample content."
+footer_note: "IDE is a fictional product shown by the IDE theme. Its prices, versions, downloads and policies are sample content."
 ---
 
 <section id="product" class="band">
@@ -83,7 +83,7 @@ footer_note: "Ondine is a fictional product shown by the IDE theme. Its prices, 
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4 6h.01M4 12h.01M4 18h.01"/></svg></span>
         <span class="job">Plan</span>
         <h3>Agree the plan before a line changes.</h3>
-        <p>Describe the change in a sentence. Ondine reads the code it needs and replies with numbered steps you can edit.</p>
+        <p>Describe the change in a sentence. IDE reads the code it needs and replies with numbered steps you can edit.</p>
 <pre class="well"><code>1  Read src/checkout.ts and src/tax.ts
 2  Move rounding into lineTotal()
 3  Update tests/checkout.test.ts
@@ -118,7 +118,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 3 10 14M21 3l-7 18-4-7-7-4z"/></svg></span>
         <span class="job">Ship</span>
         <h3>Commit and open the pull request.</h3>
-        <p>Ondine drafts the commit message from the diff and opens the pull request with the test run attached.</p>
+        <p>IDE drafts the commit message from the diff and opens the pull request with the test run attached.</p>
 <pre class="well"><code>$ git commit -m "Round tax per line"
 <span class="ok">→ Pull request opened</span></code></pre>
       </div>
@@ -141,12 +141,12 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
       <div class="tile">
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="m11 12 9-9M17 6l3 3"/></svg></span>
         <h3>Your keys, your bill.</h3>
-        <p>Bring an API key from the provider you already pay. Requests go from your machine to theirs, not through Ondine.</p>
+        <p>Bring an API key from the provider you already pay. Requests go from your machine to theirs, not through IDE.</p>
       </div>
       <div class="tile">
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6z"/></svg></span>
         <h3>Nothing kept, nothing trained.</h3>
-        <p>Ondine stores no code on its servers and trains no model on it. Usage reports stay off until you turn them on.</p>
+        <p>IDE stores no code on its servers and trains no model on it. Usage reports stay off until you turn them on.</p>
       </div>
     </div>
   </div>
@@ -205,7 +205,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
 <section id="download" class="band">
   <div class="wrap">
     <div class="band-head">
-      <h2>Download Ondine 2.4.</h2>
+      <h2>Download IDE 2.4.</h2>
       <p>Signed builds for every desktop. No account needed.</p>
     </div>
     <div class="bento bento-3">
@@ -213,30 +213,30 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></span>
         <h3>macOS</h3>
         <dl><dt>Chip</dt><dd>Apple silicon or Intel</dd><dt>Requires</dt><dd>macOS 13 Ventura or later</dd><dt>Package</dt><dd>.dmg, universal</dd></dl>
-        <a class="btn btn-primary" href="https://example.com/ondine/download/macos">Download for Mac</a>
+        <a class="btn btn-primary" href="https://example.com/ide/download/macos">Download for Mac</a>
       </div>
       <div class="tile platform">
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 5l8-1v8H3zM13 3.8 21 3v9h-8zM3 13h8v7l-8-1zM13 13h8v8l-8-1z"/></svg></span>
         <h3>Windows</h3>
         <dl><dt>Chip</dt><dd>x64 or Arm64</dd><dt>Requires</dt><dd>Windows 10 (22H2) or 11</dd><dt>Package</dt><dd>.exe installer</dd></dl>
-        <a class="btn btn-primary" href="https://example.com/ondine/download/windows">Download for Windows</a>
+        <a class="btn btn-primary" href="https://example.com/ide/download/windows">Download for Windows</a>
       </div>
       <div class="tile platform">
         <span class="tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17l6-6-6-6M12 19h8"/></svg></span>
         <h3>Linux</h3>
         <dl><dt>Chip</dt><dd>x86-64 or Arm64</dd><dt>Requires</dt><dd>glibc 2.31 or later</dd><dt>Package</dt><dd>.deb, .rpm, AppImage</dd></dl>
-        <a class="btn btn-primary" href="https://example.com/ondine/download/linux">Download for Linux</a>
+        <a class="btn btn-primary" href="https://example.com/ide/download/linux">Download for Linux</a>
       </div>
     </div>
     <div class="cmds" data-copy-label="Copy" data-copied-label="Copied">
       <h3>Or install from a terminal</h3>
       <div class="cmd" data-cmd="macOS and Linux">
         <p>macOS and Linux</p>
-<pre class="well"><code>curl -fsSL https://example.com/ondine/install.sh | sh</code></pre>
+<pre class="well"><code>curl -fsSL https://example.com/ide/install.sh | sh</code></pre>
       </div>
       <div class="cmd" data-cmd="Windows PowerShell">
         <p>Windows PowerShell</p>
-<pre class="well"><code>irm https://example.com/ondine/install.ps1 | iex</code></pre>
+<pre class="well"><code>irm https://example.com/ide/install.ps1 | iex</code></pre>
       </div>
       <p class="fine">Every platform needs 8 GB of memory, or 16 GB to run local models.</p>
     </div>
@@ -248,7 +248,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
     <div class="release">
       <div>
         <p class="eyebrow">Latest release</p>
-        <p class="release-version">Ondine 2.4</p>
+        <p class="release-version">IDE 2.4</p>
         <p><time datetime="2026-12-12">12 December 2026</time></p>
       </div>
       <div>
@@ -267,16 +267,16 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
     </div>
     <div class="faq">
     <details>
-      <summary>Is Ondine free?</summary>
+      <summary>Is IDE free?</summary>
       <p>The editor, local models and Git features are free for personal use, with no time limit. Pro adds hosted models and parallel agents; Team adds shared rules, single sign-on and an audit log.</p>
     </details>
     <details>
       <summary>Is there a trial of Pro?</summary>
-      <p>Yes. Pro is free for 14 days with no card. When the trial ends, Ondine moves back to the Free plan unless you subscribe.</p>
+      <p>Yes. Pro is free for 14 days with no card. When the trial ends, IDE moves back to the Free plan unless you subscribe.</p>
     </details>
     <details>
       <summary>Does my code leave my machine?</summary>
-      <p>Not with a local model. With a hosted model, Ondine sends only the files and lines the agent needs for the current step, straight to the provider you chose.</p>
+      <p>Not with a local model. With a hosted model, IDE sends only the files and lines the agent needs for the current step, straight to the provider you chose.</p>
     </details>
     <details>
       <summary>Which models can I use?</summary>
@@ -284,7 +284,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
     </details>
     <details>
       <summary>Can I bring my VS Code settings?</summary>
-      <p>Yes. On first launch Ondine offers to import your keybindings, colour theme and settings from VS Code. Extensions are not imported.</p>
+      <p>Yes. On first launch IDE offers to import your keybindings, colour theme and settings from VS Code. Extensions are not imported.</p>
     </details>
     <details>
       <summary>What do I need to run it?</summary>
@@ -297,7 +297,7 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
 <section class="band closing">
   <div class="wrap-read">
     <h2>Your next change starts here.</h2>
-    <p>Download Ondine and hand it the first task on your list.</p>
+    <p>Download IDE and hand it the first task on your list.</p>
     <div class="cta-row">
       <a class="btn btn-primary btn-lg" href="#download">Download for Mac</a>
       <a class="btn btn-secondary btn-lg" href="docs/">Read the docs</a>

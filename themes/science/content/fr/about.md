@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Qui maintient la bibliothèque de hasard | Varilo"
-description: "Qui écrit Varilo, l'exemple de bibliothèque de nombres aléatoires pour Rust, ce que ses versions promettent sur les suites à graine fixe."
+name: "Science"
+short_name: "Science"
+title: "Qui maintient la bibliothèque de hasard | Science"
+description: "Qui écrit Science, l'exemple de bibliothèque de nombres aléatoires pour Rust, ce que ses versions promettent sur les suites à graine fixe."
 keywords: "à propos, bibliothèque de nombres aléatoires, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "L'équipe et les engagements de Varilo"
+headline: "L'équipe et les engagements de Science"
 lead: "Une bibliothèque de nombres aléatoires pour Rust, maintenue en public, avec une règle de version pensée pour les suites reproductibles."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -73,7 +73,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -118,25 +118,25 @@ label_platforms: "Plateformes et cibles"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
-## Qui maintient Varilo ?
+## Qui maintient Science ?
 
 Les mainteneurs d'Example Co, une entreprise fictive qui tient lieu
-d'équipe réelle dans cet exemple, relisent et publient Varilo. Des
+d'équipe réelle dans cet exemple, relisent et publient Science. Des
 contributeurs extérieurs ajoutent des moteurs, des lois de probabilité et
 des corrections, et le dépôt les cite tous.
 
 ## Où trouver quoi ?
 
 - Le code, écrit en Rust et publié sous licence MIT, se trouve dans le
-  [dépôt du code source de Varilo](https://example.com/your-library/source/).
+  [dépôt du code source de Science](https://example.com/your-library/source/).
 - Chaque type et chaque méthode publics sont décrits dans la
-  [référence de l'API de Varilo](https://example.com/your-library/api/).
+  [référence de l'API de Science](https://example.com/your-library/api/).
 - Les questions passent par la [page contact](/fr/contact/) ; les faiblesses
   du moteur sûr, par la [page sécurité](/fr/security/).
 
 ## Que promet un numéro de version ?
 
-Varilo suit le versionnage sémantique, avec une règle de plus : tout
+Science suit le versionnage sémantique, avec une règle de plus : tout
 changement des nombres produits par une graine donnée figure dans
 l'[historique des versions](/fr/changelog/) et dans le
 [guide de migration](/fr/migration/), même si l'API ne change pas. Les

@@ -1,9 +1,9 @@
 ---
-name: "Joinery"
+name: "SaaS"
 short_name: "KN"
 title: "Solutions | SaaS, thème de plateforme de travail"
 description: "Des points d'entrée par équipe pour une plateforme de travail fictive, du produit au marketing, aux opérations et à l'ingénierie."
-keywords: "joinery, solutions par équipe, modèles d'équipe, thème ssg"
+keywords: "saas, solutions par équipe, modèles d'équipe, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"

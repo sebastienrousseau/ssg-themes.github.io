@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Citer Varilo et refaire un résultat | Varilo"
-description: "Comment citer Varilo dans un article avec BibTeX ou CITATION.cff, que noter pour que d'autres refassent vos calculs, et des exemples de travaux."
+name: "Science"
+short_name: "Science"
+title: "Citer Science et refaire un résultat | Science"
+description: "Comment citer Science dans un article avec BibTeX ou CITATION.cff, que noter pour que d'autres refassent vos calculs, et des exemples de travaux."
 keywords: "citer un logiciel, bibtex, citation.cff, reproductibilité, logiciel de recherche"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "cite"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Citer"
-headline: "Citer Varilo et rendre vos résultats reproductibles"
+headline: "Citer Science et rendre vos résultats reproductibles"
 lead: "Citer la version exacte utilisée crédite les mainteneurs et indique à vos lecteurs quels nombres attendre."
 nav_cite: "true"
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -74,7 +74,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -125,9 +125,9 @@ label_made_with: "Fait avec Static Site Generator"
 Citez la version utilisée. Cette entrée BibTeX correspond à la 1.1.0 :
 
 ```bibtex
-@software{varilo_1_1_0,
+@software{science_1_1_0,
   author  = {Example Co and contributors},
-  title   = {Varilo: random sampling for scientific Rust},
+  title   = {Science: random sampling for scientific Rust},
   version = {1.1.0},
   year    = {2026},
   url     = {https://example.com/your-library/source/}
@@ -142,7 +142,7 @@ Citation File Format proposent alors la référence directement.
 ```text
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Varilo: random sampling for scientific Rust"
+title: "Science: random sampling for scientific Rust"
 version: 1.1.0
 authors:
   - name: "Example Co and contributors"
@@ -152,7 +152,7 @@ license: MIT
 
 ## Que noter pour qu'un résultat soit reproductible ?
 
-- La version de Varilo, figée dans `Cargo.lock`.
+- La version de Science, figée dans `Cargo.lock`.
 - Chaque graine passée à `Random::from_u64_seed`.
 - Les options de compilation de `Cargo.toml`, car certaines changent le
   moteur utilisé.

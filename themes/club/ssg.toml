@@ -1,8 +1,8 @@
 # Club: a site-tier theme for a sports club, with sample
 # pages. base_url is overridden by scripts/build.sh for the gallery.
-site_name = "Vellane Cycling Club"
-site_title = "Vellane Cycling Club: Ride further, together"
-site_description = "Vellane Cycling Club offers structured training and friendly group rides for cyclists of every level."
+site_name = "Club"
+site_title = "Club: Ride further, together"
+site_description = "Club offers structured training and friendly group rides for cyclists of every level."
 base_url = "https://example.com"
 language = "en-GB"
 

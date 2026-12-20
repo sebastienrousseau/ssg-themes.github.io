@@ -1,6 +1,6 @@
 ---
-title: "Made with Static Site Generator | Tallis"
-description: "How the Tallis statement-library sample is built: Static Site Generator compiles its camt.053 guides to HTML and Skeletonic sets the base styles."
+title: "Made with Static Site Generator | Accounting"
+description: "How the Accounting statement-library sample is built: Static Site Generator compiles its camt.053 guides to HTML and Skeletonic sets the base styles."
 keywords: "static site generator, Skeletonic, how this site is built"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -10,20 +10,20 @@ hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/made-with-static-site-generator/"
 permalink: "https://example.com/made-with-static-site-generator/"
-name: "Tallis"
-short_name: "Tallis"
+name: "Accounting"
+short_name: "Accounting"
 schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
 eyebrow: "Colophon"
-headline: "How the Tallis site is put together"
+headline: "How the Accounting site is put together"
 subtitle: "The generator behind the pages, and the stylesheet under the theme."
 last_reviewed: "2026-12-08"
 banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
-brand_name: "Tallis"
+brand_name: "Accounting"
 site_origin: "https://example.com"
 social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
@@ -67,7 +67,7 @@ samples and the reduced-motion switch in the footer.
 ## What that means for readers
 
 The site sets no cookies and runs no analytics, as the
-[privacy page](/privacy/) explains. Tallis itself is a fictional sample
+[privacy page](/privacy/) explains. Accounting itself is a fictional sample
 library; the pages show how a finance tool's documentation could look.
 
 Browse the other designs in the [SSG themes

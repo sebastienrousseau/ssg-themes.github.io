@@ -13,7 +13,7 @@ locale_path: "/blog/"
 base_path: "/blog/"
 en_current: ' aria-current="true"'
 fr_current: ""
-name: "Margelle"
+name: "Blog"
 short_name: "MG"
 tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
@@ -41,13 +41,13 @@ nf_lead: "The link may be old, or the post may have been renamed. The archive li
 nf_cta: "Back to the blog"
 footer_note: "An editorial magazine theme for Static Site Generator, published under MIT. The stories and contributors are fictional samples."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The Margelle home page: a featured story with a large photograph, a grid of the latest stories and topic tiles, under a centred wordmark."
+screenshot_alt: "The Blog home page: a featured story with a large photograph, a grid of the latest stories and topic tiles, under a centred wordmark."
 translation_key: "about"
-title: "About the magazine and its contributors | Margelle"
-description: "Meet the fictional Margelle magazine and see how the theme presents a story: featured cards, topics, author pages, a contents box and a newsletter form."
+title: "About the magazine and its contributors | Blog"
+description: "Meet the fictional Blog magazine and see how the theme presents a story: featured cards, topics, author pages, a contents box and a newsletter form."
 keywords: "blog magazine theme, editorial blog, contributors"
 eyebrow: "The magazine"
-headline: "About the Margelle sample magazine"
+headline: "About the Blog sample magazine"
 lead: "A small independent title about how magazines are made, written to fill an editorial theme with real stories."
 layout: "page"
 label_theme_light: "Light"
@@ -71,7 +71,7 @@ nl_note: "Demo form: it sends nothing until you set your email provider’s addr
 newsletter_action: "https://example.com/subscribe"
 ---
 
-**Margelle** is a fictional independent magazine, and this site is the demo
+**Blog** is a fictional independent magazine, and this site is the demo
 that ships with the Blog theme. It follows the people who make a
 small print title: how many copies to order, how to give photographs room,
 and how to publish an issue in two languages. The stories and both

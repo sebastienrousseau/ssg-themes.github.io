@@ -1,23 +1,23 @@
 ---
-name: "Linnet"
-short_name: "Linnet"
-keywords: "daily entries, linnet, archive, one a day"
-author: "Linnet"
+name: "Planner"
+short_name: "Planner"
+keywords: "daily entries, planner, archive, one a day"
+author: "Planner"
 language: "en-GB"
 schema: "page"
-title: "Make a Clear Plan for Today | Linnet"
-description: "A sample Linnet reflection on choosing one clear plan for today and making a task easier to begin."
+title: "Make a Clear Plan for Today | Planner"
+description: "A sample Planner reflection on choosing one clear plan for today and making a task easier to begin."
 layout: "quote"
 date: "2026-01-13"
 news_publication_date: "2026-01-13"
 og_type: "article"
-brand_name: "Linnet"
+brand_name: "Planner"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Linnet"
+copyright_holder: "Planner"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -36,7 +36,7 @@ banner: "https://cloudcdn.pro/stocks/images/federico-respini-sYffw0LNr7s-1200.we
 
 > # A clear plan for one day beats a vague plan for a year.
 >
-> Linnet
+> Planner
 
 ## Give the day a shape
 

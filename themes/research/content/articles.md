@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Sample articles on running a knowledge hub | Penwick"
+title: "Sample articles on running a knowledge hub | Research"
 description: "Sample essays on structuring a knowledge hub, writing for citation and updating pages, showing how the Research theme lays out an article index."
-keywords: "penwick articles, article index, editorial theme demo"
+keywords: "research articles, article index, editorial theme demo"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

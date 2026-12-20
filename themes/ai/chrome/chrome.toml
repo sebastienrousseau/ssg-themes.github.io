@@ -7,9 +7,9 @@ locales = ["fr"]
 
 [all]
 brand_logo = ""
-brand_strong = "Sylvane"
+brand_strong = "AI"
 brand_rest = ""
-title_suffix = " · Sylvane"
+title_suffix = " · AI"
 theme_color = "#343bb4"
 fonts_css = ""
 img_origin = ""

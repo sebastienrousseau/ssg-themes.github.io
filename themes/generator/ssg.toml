@@ -1,4 +1,4 @@
-site_name = "Dicewright"
+site_name = "Generator"
 site_title = "Generator: a theme for passphrase generator tools"
 site_description = "A passphrase and password generator that works on arrival, runs in the browser and keeps nothing."
 base_url = "https://example.com"

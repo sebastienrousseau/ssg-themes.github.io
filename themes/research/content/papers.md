@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Long-form papers and reference | Penwick"
+title: "Long-form papers and reference | Research"
 description: "How the Research theme handles long-form and reference work: what belongs in the papers index, citation conventions and accessible wide tables."
-keywords: "penwick papers, research index, technical writing"
+keywords: "research papers, research index, technical writing"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

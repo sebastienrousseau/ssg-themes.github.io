@@ -1,23 +1,23 @@
 ---
-name: "Linnet"
-short_name: "Linnet"
-keywords: "daily entries, linnet, archive, one a day"
-author: "Linnet"
+name: "Planner"
+short_name: "Planner"
+keywords: "daily entries, planner, archive, one a day"
+author: "Planner"
 language: "en-GB"
 schema: "page"
-title: "Reflection Archive | Linnet Theme"
-description: "Browse six sample reflections for morning, practice and evening, plus a dated journal entry in the Linnet archive."
+title: "Reflection Archive | Planner Theme"
+description: "Browse six sample reflections for morning, practice and evening, plus a dated journal entry in the Planner archive."
 layout: "page"
 date: "2026-01-17"
 news_publication_date: "2026-01-17"
 og_type: "website"
-brand_name: "Linnet"
+brand_name: "Planner"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Linnet"
+copyright_holder: "Planner"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -34,7 +34,7 @@ banner: "https://cloudcdn.pro/stocks/images/alessio-soggetti-C4HO6MzEWrU-1200.we
 social_image: "https://cloudcdn.pro/stocks/images/alessio-soggetti-C4HO6MzEWrU-1200.webp"
 ---
 
-# The Linnet Archive
+# The Planner Archive
 
 Explore six short reflections for different moments in the day, plus a dated journal entry. Each one pairs a practical exercise with a question you can answer in your own time.
 

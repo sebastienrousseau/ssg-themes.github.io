@@ -1,13 +1,13 @@
 ---
 title: "FAQ : installation, recherche et intégration IA"
-description: "Réponses sur le téléchargement et la configuration de Sylvane, la recherche documentaire, les langues et l’intégration IA facultative."
+description: "Réponses sur le téléchargement et la configuration d’AI, la recherche documentaire, les langues et l’intégration IA facultative."
 keywords: "FAQ AI, thème documentation, recherche, installation, intégration IA"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "fr"
 locale: "fr_FR"
-name: "Sylvane"
+name: "AI"
 category: "aide et assistance"
 alternate_en: "faq/"
 alternate_fr: "fr/faq/"
@@ -15,9 +15,9 @@ translation_key: "faq"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -99,11 +99,11 @@ Des réponses sur le téléchargement, la configuration et la publication du th�
 
 ## Premiers pas
 
-<details class="faq-item"><summary><span>Qu’est-ce que Sylvane ?</span></summary><div class="faq-answer"><p>Sylvane est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.</p></div></details>
+<details class="faq-item"><summary><span>Qu’est-ce qu’AI ?</span></summary><div class="faq-answer"><p>AI est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.</p></div></details>
 
-<details class="faq-item"><summary><span>Où télécharger Sylvane ?</span></summary><div class="faq-answer"><p>Les archives ZIP et tar.gz sont accessibles depuis les <a href="/fr/getting-started/">premiers pas</a>.</p></div></details>
+<details class="faq-item"><summary><span>Où télécharger AI ?</span></summary><div class="faq-answer"><p>Les archives ZIP et tar.gz sont accessibles depuis les <a href="/fr/getting-started/">premiers pas</a>.</p></div></details>
 
-<details class="faq-item"><summary><span>Sylvane comprend-il une application d’assistant IA ?</span></summary><div class="faq-answer"><p>Non. Le thème fournit l’interface documentaire. Vous pouvez connecter votre propre serveur pour générer des réponses.</p></div></details>
+<details class="faq-item"><summary><span>AI comprend-il une application d’assistant IA ?</span></summary><div class="faq-answer"><p>Non. Le thème fournit l’interface documentaire. Vous pouvez connecter votre propre serveur pour générer des réponses.</p></div></details>
 
 <details class="faq-item"><summary><span>Comment modifier l’identité et la navigation ?</span></summary><div class="faq-answer"><p>Modifiez la configuration partagée et la barre latérale, puis synchronisez-les avec les pages.</p></div></details>
 

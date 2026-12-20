@@ -1,8 +1,8 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Made with Static Site Generator | Shoal"
-description: "Shoal's command reference and guides are compiled by Static Site Generator and set in Skeletonic, with the brand held in front matter, not layouts."
+name: "CLI"
+short_name: "CLI"
+title: "Made with Static Site Generator | CLI"
+description: "CLI's command reference and guides are compiled by Static Site Generator and set in Skeletonic, with the brand held in front matter, not layouts."
 keywords: "static site generator, skeletonic, cli theme, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "How the Shoal site is built"
+headline: "How the CLI site is built"
 lead: "Static pages generated in Rust, with the brand kept in front matter."
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -98,7 +98,7 @@ app_price_currency: "GBP"
 
 ## The generator
 
-Shoal's command reference, guides and changelog start as Markdown.
+CLI's command reference, guides and changelog start as Markdown.
 [Static Site Generator](https://static-site-generator.com/) (SSG), an
 open-source generator written in Rust, renders them with the CLI theme's
 layouts into static HTML, with a sitemap and RSS feed beside them. Its
@@ -112,7 +112,7 @@ loads before its own stylesheet, in light and dark.
 
 ## Where the brand lives
 
-The layouts hold no product name. Shoal's name, links, menu panels and
+The layouts hold no product name. CLI's name, links, menu panels and
 footer columns come from each page's front matter, so the same layouts
 can carry another command-line tool's brand unchanged.
 
@@ -120,6 +120,6 @@ can carry another command-line tool's brand unchanged.
 
 Before the theme is published, its build measures colour contrast in both
 schemes, follows every link, validates the structured data and confirms
-that no page loads anything from another host. Shoal is sample content;
+that no page loads anything from another host. CLI is sample content;
 the theme itself is one of many in
 [the SSG themes gallery](https://themes.static-site-generator.com/).

@@ -1,7 +1,7 @@
 ---
-name: "Ondalo"
-short_name: "Ondalo"
-title: "Features: capture, transcription, analysis | Ondalo"
+name: "Audio"
+short_name: "Audio"
+title: "Features: capture, transcription, analysis | Audio"
 description: "What the sample tool does: capture, speech to text, signal analysis, reports, export and a local dashboard."
 keywords: "audio capture, transcription, loudness, spectrum, audio report, export"
 author: "SSG Theme Suite"
@@ -16,10 +16,10 @@ eyebrow: "Features"
 headline: "What the tool does, and where it stops"
 lead: "Each section says what the feature is, the command that runs it and its limits."
 nav_features: "true"
-brand_name: "Ondalo"
-brand_word: "ondalo"
+brand_name: "Audio"
+brand_word: "audio"
 app_id: "app"
-app_name: "Ondalo"
+app_name: "Audio"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -83,19 +83,19 @@ licence_note: "Sample content under the MIT licence."
 ---
 <h2 id="capture">Capture</h2>
 
-`ondalo record` records from the default input, or from the device you
+`audio record` records from the default input, or from the device you
 name with `--device`. The length, sample rate and channel count are
 options; a settings file can hold your defaults.
 
 <h2 id="transcription">Speech to text</h2>
 
-`ondalo transcribe` turns speech into text with timestamps and writes a
+`audio transcribe` turns speech into text with timestamps and writes a
 `.txt` and a `.json` file next to the audio. The [provider](/providers/)
 you choose does the recognition.
 
 <h2 id="signal-analysis">Signal analysis</h2>
 
-`ondalo analyse` measures peak and average levels, loudness over time and
+`audio analyse` measures peak and average levels, loudness over time and
 a frequency spectrum. The measurements always run locally. The [signal views guide](/signal-views/) shows
 how to read each chart.
 
@@ -110,5 +110,5 @@ and a short summary, in a single file you can share.
 
 <h2 id="dashboard">Dashboard</h2>
 
-`ondalo serve` starts a local web UI and REST API for recording,
+`audio serve` starts a local web UI and REST API for recording,
 analysing and browsing reports. It listens on localhost only.

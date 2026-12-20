@@ -1,7 +1,7 @@
 ---
-name: "Ondalo"
-short_name: "Ondalo"
-title: "Premiers pas : installer, enregistrer, analyser | Ondalo"
+name: "Audio"
+short_name: "Audio"
+title: "Premiers pas : installer, enregistrer, analyser | Audio"
 description: "Installez l'outil d'exemple, enregistrez un premier extrait et lisez son rapport."
 keywords: "installer outil audio, première transcription, premiers pas"
 author: "SSG Theme Suite"
@@ -16,10 +16,10 @@ eyebrow: "Premiers pas"
 headline: "De l'installation au premier rapport"
 lead: "Trois étapes : installer, enregistrer, analyser."
 nav_docs: "true"
-brand_name: "Ondalo"
-brand_word: "ondalo"
+brand_name: "Audio"
+brand_word: "audio"
 app_id: "app"
-app_name: "Ondalo"
+app_name: "Audio"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -78,7 +78,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Ondalo"
+label_home: "Accueil d’Audio"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -130,21 +130,21 @@ label_made_with: "Fait avec Static Site Generator"
 
 ```bash
 git clone https://example.com/audio.git
-cd ondalo
+cd audio
 pip install -r requirements.txt
 ```
 
 ## 2. Enregistrer
 
 ```bash
-ondalo record --seconds 10 talk.wav
+audio record --seconds 10 talk.wav
 ```
 
 ## 3. Analyser
 
 ```bash
-ondalo transcribe talk.wav
-ondalo analyse talk.wav --report
+audio transcribe talk.wav
+audio analyse talk.wav --report
 ```
 
 Le rapport s'ouvre depuis `reports/talk.html`. La

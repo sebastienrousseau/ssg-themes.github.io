@@ -1,11 +1,11 @@
 ---
-title: "Fait avec Static Site Generator | Clearwell"
-description: "Comment l’exemple Clearwell est construit : Static Site Generator produit ses pages de référence, Skeletonic met en forme le méga-menu et la lecture."
+title: "Fait avec Static Site Generator | Banking"
+description: "Comment l’exemple Banking est construit : Static Site Generator produit ses pages de référence, Skeletonic met en forme le méga-menu et la lecture."
 layout: "page"
 language: "fr-FR"
 lang_code: "FR"
-site_name: "Clearwell"
-label_home: "Accueil de Clearwell"
+site_name: "Banking"
+label_home: "Accueil de Banking"
 label_nav: "Navigation principale"
 label_menu: "Menu"
 label_theme: "Jeu de couleurs"
@@ -53,11 +53,11 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-# Les outils derrière Clearwell
+# Les outils derrière Banking
 
 ## Des pages compilées à l’avance
 
-Chaque page de Clearwell, de l’accueil du produit au vérificateur de fichiers
+Chaque page de Banking, de l’accueil du produit au vérificateur de fichiers
 de paiement, est du HTML simple écrit une seule fois au moment de la
 construction par [Static Site Generator](https://static-site-generator.com/). Il lit le Markdown et
 l’en-tête de chaque page, applique les gabarits du thème Banking et produit
@@ -70,7 +70,7 @@ du générateur est libre : il se trouve dans le
 Le méga-menu, le menu des langues, la longue colonne de référence et l’outil
 dans le navigateur partagent une même feuille de style de base :
 [Skeletonic](https://skeletonic.com/). Les règles propres au thème s’y ajoutent pour la palette
-Clearwell, et ses couples de couleurs clairs et sombres sont contrôlés au
+Banking, et ses couples de couleurs clairs et sombres sont contrôlés au
 niveau de contraste WCAG AAA lors de la construction de la galerie.
 
 ## Rien n’est envoyé ailleurs
@@ -79,5 +79,5 @@ Aucune mesure d’audience, police ou script ne vient d’un autre domaine. La
 page « Essayer en direct » vérifie un fichier d’exemple dans votre navigateur
 sans rien téléverser.
 
-Clearwell est une marque fictive. Le thème Banking fait partie de la
+Banking est une marque fictive. Le thème Banking fait partie de la
 [galerie de thèmes pour Static Site Generator](https://themes.static-site-generator.com/).

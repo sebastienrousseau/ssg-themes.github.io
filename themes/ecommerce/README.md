@@ -6,7 +6,7 @@ category, material and price filters, six product pages, a demo basket, a
 size guide, a materials and care guide, and delivery, returns, warranty and
 contact pages, in English and French.
 
-The sample shop, Larchwood, is fictional. Its pieces, prices, stock,
+The sample shop, Ecommerce, is fictional. Its pieces, prices, stock,
 policies and reviews are invented to show the layout, and nothing is for
 sale.
 

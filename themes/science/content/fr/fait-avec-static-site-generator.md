@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Fait avec Static Site Generator | Varilo"
-description: "La figure, les méthodes en MathML et le bloc BibTeX de Varilo sont produits par Static Site Generator et composés sur Skeletonic."
+name: "Science"
+short_name: "Science"
+title: "Fait avec Static Site Generator | Science"
+description: "La figure, les méthodes en MathML et le bloc BibTeX de Science sont produits par Static Site Generator et composés sur Skeletonic."
 keywords: "static site generator, skeletonic, bibliothèque scientifique, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Les coulisses du site de Varilo"
+headline: "Les coulisses du site de Science"
 lead: "Des pages en Markdown, un générateur, et un contrôle automatique entre chaque modification et le site en ligne."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -73,7 +73,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -144,7 +144,7 @@ liens, les métadonnées, l'accessibilité, la politique de sécurité du
 contenu et les empreintes Subresource Integrity. Un seul échec laisse
 l'ancien site en ligne.
 
-## Réutiliser Varilo
+## Réutiliser Science
 
 Le thème est libre : retrouvez-le dans la
 [galerie de thèmes SSG](https://themes.static-site-generator.com/) et

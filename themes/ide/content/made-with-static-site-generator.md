@@ -1,20 +1,20 @@
 ---
 layout: "page"
-title: "Made with Static Site Generator | Ondine"
-description: "The Ondine editor’s website is a static build: Static Site Generator compiles the download, pricing and changelog pages, styled with Skeletonic."
-keywords: "ondine website colophon, static site generator, skeletonic"
+title: "Made with Static Site Generator | IDE"
+description: "The IDE editor’s website is a static build: Static Site Generator compiles the download, pricing and changelog pages, styled with Skeletonic."
+keywords: "ide website colophon, static site generator, skeletonic"
 date: "2026-12-20"
 translation_key: "made-with-static-site-generator"
 breadcrumb_name: "Made with Static Site Generator"
-headline: "How the Ondine website is compiled"
-lead: "Ondine writes code. Its website is compiled, too."
+headline: "How the IDE website is compiled"
+lead: "IDE writes code. Its website is compiled, too."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
-name: "Ondine"
+name: "IDE"
 language: "en-GB"
 app_version: "2.4.0"
 app_category: "AI code editor"
-app_summary: "Ondine is a fictional AI code editor for macOS, Windows and Linux that plans, edits and tests code with you. Sample content for the IDE theme."
+app_summary: "IDE is a fictional AI code editor for macOS, Windows and Linux that plans, edits and tests code with you. Sample content for the IDE theme."
 price_currency: "GBP"
 lang_code: "EN"
 lang_change: "Change language"
@@ -29,7 +29,7 @@ fr_current: ""
 locale_suffix: ""
 slug_docs: "docs"
 slug_changelog: "changelog"
-label_home: "Ondine home"
+label_home: "IDE home"
 label_menu: "Menu"
 label_menu_toggle: "Toggle navigation menu"
 label_nav: "Main navigation"
@@ -52,7 +52,7 @@ link_privacy: "Privacy"
 link_security: "Data and security"
 link_licence: "Theme licence (MIT)"
 footer_desc: "An AI code editor for macOS, Windows and Linux that plans, edits and tests with you."
-footer_note: "Ondine is a fictional product shown by the IDE theme. Its prices, versions, downloads and policies are sample content."
+footer_note: "IDE is a fictional product shown by the IDE theme. Its prices, versions, downloads and policies are sample content."
 ---
 
 ## Compile step
@@ -68,7 +68,7 @@ the build again. Its source code is open in the
 
 The editor product shot, the workflow bands, the pricing table and the
 download cards rest on [Skeletonic](https://skeletonic.com/). The IDE theme's own stylesheet
-adds the Ondine colours and the light and dark modes, with every colour
+adds the IDE colours and the light and dark modes, with every colour
 pair held to WCAG AAA by the gallery's checks.
 
 ## Privacy of the site itself
@@ -76,5 +76,5 @@ pair held to WCAG AAA by the gallery's checks.
 Like the editor's local models, the website keeps to itself: no analytics and
 no assets fetched from other hosts.
 
-Ondine is a sample product. The IDE theme is one entry in the
+IDE is a sample product. The IDE theme is one entry in the
 [gallery of Static Site Generator themes](https://themes.static-site-generator.com/).

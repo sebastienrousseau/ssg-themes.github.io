@@ -1,5 +1,5 @@
 ---
-title: "About the Vellane Cycling Club"
+title: "About the club and how it is run | Club"
 description: "A friendly cycling club, open to everyone who wants to stay active, keep fit and enjoy riding with others."
 keywords: "cycling club, bike club, cycling group, group rides"
 layout: "page"
@@ -13,13 +13,13 @@ date: "2026-01-05"
 news_publication_date: "2026-01-05"
 crumb: "About"
 banner_url: "https://cloudcdn.pro/stocks/images/cycling-peloton"
-name: "Vellane Cycling Club"
-short_name: "Vellane CC"
+name: "Club"
+short_name: "Club"
 author: "SSG Theme Suite"
 language: "en-GB"
 schema: "page"
-brand_name: "Vellane Cycling Club"
-brand_alt_name: "Vellane CC"
+brand_name: "Club"
+brand_alt_name: "Club"
 brand_slogan: "Ride further, together"
 social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
 social_image_width: "1200"
@@ -43,7 +43,7 @@ nav_cta_url: "/membership/"
 
 ## Who we are
 
-Vellane Cycling Club is a road club for riders of every age and ability. Some members race; most ride for fitness, friendship and a good café stop.
+Club is a road club for riders of every age and ability. Some members race; most ride for fitness, friendship and a good café stop.
 
 ## What we ride
 

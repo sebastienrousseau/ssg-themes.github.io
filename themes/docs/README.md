@@ -2,7 +2,7 @@
 
 A documentation portal theme for [Static Site Generator](https://github.com/sebastienrousseau/static-site-generator): a search-first home page that sends readers to the right topic, and documentation pages built for reading, scanning and copying code.
 
-Live demo: <https://themes.static-site-generator.com/docs/>. The demo carries the fictional sample brand **Tarnel**; its pages document the theme itself.
+Live demo: <https://themes.static-site-generator.com/docs/>. The demo carries the fictional sample brand **Docs**; its pages document the theme itself.
 
 ![Docs screenshot](images/screenshot.png)
 

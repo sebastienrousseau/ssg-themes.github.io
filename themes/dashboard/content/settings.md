@@ -1,5 +1,5 @@
 ---
-name: "Belvedere"
+name: "Dashboard"
 author: "SSG Theme Suite"
 schema: "page"
 changefreq: "weekly"
@@ -13,12 +13,12 @@ language: "en-GB"
 lang_code: "EN"
 lang_change: "Change language"
 brand_tagline: "MCP estate · sample"
-footer_note: "Belvedere is a fictional company. Every name, host and figure on these pages is sample data."
+footer_note: "Dashboard is a fictional company. Every name, host and figure on these pages is sample data."
 locale_path: "/dashboard/"
 en_current: ' aria-current="true"'
 fr_current: ""
 label_skip: "Skip to main content"
-label_home: "Belvedere overview"
+label_home: "Dashboard overview"
 label_menu: "Menu"
 label_nav: "Workspace"
 label_langs: "Language"
@@ -37,7 +37,7 @@ label_footer_nav: "Workspace pages"
 label_breadcrumb: "Breadcrumb"
 slug_made_with: "made-with-static-site-generator"
 foot_made_with: "Made with Static Site Generator"
-crumb_root: "Belvedere · MCP estate"
+crumb_root: "Dashboard · MCP estate"
 nav_group_monitor: "Monitor"
 nav_group_configure: "Configure"
 nav_group_help: "Help"
@@ -72,8 +72,8 @@ keys_help: "Show this list"
 keys_toggle: "Single-key shortcuts"
 keys_toggle_hint: "Turn off if they clash with your screen reader or speech input."
 drawer_close: "Close details"
-title: "Workspace settings and access tokens | Belvedere"
-description: "A sample settings page for the Belvedere workspace: grouped form rows, notification switches, an access token table and a danger zone."
+title: "Workspace settings and access tokens | Dashboard"
+description: "A sample settings page for the Dashboard workspace: grouped form rows, notification switches, an access token table and a danger zone."
 keywords: "dashboard settings page, settings form, access tokens, admin theme"
 crumb: "Settings"
 headline: "Settings"
@@ -87,7 +87,7 @@ current_settings: "true"
 <form class="cc-settings-form" action="https://example.com/your-form-endpoint" method="post">
 <section class="cc-group" id="general" aria-labelledby="general-h"><h2 id="general-h">General</h2><p class="cc-group-note">How this workspace names itself and shows time.</p>
 <div class="cc-rows">
-<div class="cc-row"><label for="s-name">Workspace name</label><input id="s-name" name="workspace" type="text" value="Belvedere" autocomplete="organization"/></div>
+<div class="cc-row"><label for="s-name">Workspace name</label><input id="s-name" name="workspace" type="text" value="Dashboard" autocomplete="organization"/></div>
 <div class="cc-row"><label for="s-tz">Time zone</label><select id="s-tz" name="timezone"><option selected>UTC</option><option>Europe/London</option><option>Europe/Paris</option><option>America/New_York</option></select></div>
 <div class="cc-row"><label for="s-range">Default date range</label><select id="s-range" name="range"><option>Last 7 days</option><option selected>Last 14 days</option><option>Last 30 days</option></select></div>
 </div></section>

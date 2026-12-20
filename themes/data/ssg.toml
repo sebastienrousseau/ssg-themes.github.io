@@ -1,7 +1,7 @@
 # Data: a site-tier theme for an in-browser app and validator.
 # base_url is overridden by scripts/build.sh for the gallery.
-site_name = "Carnet"
-site_title = "Carnet | Check structured records in your browser"
+site_name = "Data"
+site_title = "Data | Check structured records in your browser"
 site_description = "A sample in-browser validator: paste a record, see which rule failed, in which field, and what to change. Nothing is uploaded."
 base_url = "https://example.com"
 language = "en-GB"

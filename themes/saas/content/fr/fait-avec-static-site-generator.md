@@ -1,9 +1,9 @@
 ---
-name: "Joinery"
+name: "SaaS"
 short_name: "KN"
-title: "Fait avec Static Site Generator | Joinery"
-description: "Les pages marketing de Joinery sont des fichiers statiques : Static Site Generator bâtit visite et tarifs, Skeletonic agence la grille et les cartes."
-keywords: "pile technique joinery, static site generator, skeletonic"
+title: "Fait avec Static Site Generator | SaaS"
+description: "Les pages marketing de SaaS sont des fichiers statiques : Static Site Generator bâtit visite et tarifs, Skeletonic agence la grille et les cartes."
+keywords: "pile technique saas, static site generator, skeletonic"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 news_publication_date: "2026-08-15"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_platform: "true"
 eyebrow: "Pile technique"
 headline: "La pile derrière ce site"
-lead: "Le produit Joinery compte beaucoup de pièces mobiles. Son site, très peu."
+lead: "Le produit SaaS compte beaucoup de pièces mobiles. Son site, très peu."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -66,7 +66,7 @@ libre, et son code se trouve dans le
 ## Composants
 
 Boutons, cartes, visite à onglets et grille tarifaire partent de
-[Skeletonic](https://skeletonic.com/) ; le thème SaaS y superpose les couleurs de Joinery. La
+[Skeletonic](https://skeletonic.com/) ; le thème SaaS y superpose les couleurs de SaaS. La
 page des tarifs ajoute un seul petit îlot, la commande qui passe la grille
 en facturation annuelle ; la grille fonctionne sans lui.
 
@@ -76,5 +76,5 @@ La construction de la galerie tient les couples de couleurs du thème au
 niveau de contraste WCAG AAA et échoue à la moindre requête vers un domaine tiers :
 ces pages n’embarquent donc aucun traceur.
 
-Joinery est une marque d’exemple. Retrouvez des modèles voisins dans la
+SaaS est une marque d’exemple. Retrouvez des modèles voisins dans la
 [galerie de thèmes Static Site Generator](https://themes.static-site-generator.com/).

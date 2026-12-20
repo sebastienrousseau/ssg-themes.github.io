@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Changer de bibliothèque aléatoire en Rust | Varilo"
-description: "Comment les appels courants d'autres bibliothèques aléatoires se traduisent dans Varilo, pourquoi les suites à graine changent, et le passage à 1.1."
+name: "Science"
+short_name: "Science"
+title: "Changer de bibliothèque aléatoire en Rust | Science"
+description: "Comment les appels courants d'autres bibliothèques aléatoires se traduisent dans Science, pourquoi les suites à graine changent, et le passage à 1.1."
 keywords: "migration, nombres aléatoires, mise à jour"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Passer à Varilo"
+headline: "Passer à Science"
 lead: "La plupart des appels ont un équivalent direct ; les nombres produits par une graine, non : prévoyez de régénérer les valeurs attendues."
 nav_migration: "true"
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo est un logiciel libre sous licence MIT."
+licence_note: "Science est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -74,7 +74,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Varilo"
+label_home: "Accueil de Science"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -121,7 +121,7 @@ label_made_with: "Fait avec Static Site Generator"
 ---
 ## Appels équivalents
 
-| Dans une autre bibliothèque | Dans Varilo |
+| Dans une autre bibliothèque | Dans Science |
 | :--- | :--- |
 | Un générateur propre au fil | `Random::new()` |
 | Un générateur à graine fixe | `Random::from_u64_seed(seed)` |

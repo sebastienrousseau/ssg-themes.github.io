@@ -13,7 +13,7 @@
 # root in this monorepo. In your own project they are usually
 # `content`, `_layouts` and `public`.
 
-site_name = "Joinery"
+site_name = "SaaS"
 site_title = "SaaS: a marketing theme for work platform software"
 site_description = "A multi-product SaaS marketing theme for Static Site Generator: hero, tabbed platform tour, feature grid and pricing table, with AAA-gated colour and no third-party requests."
 base_url = "https://example.com"

@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Articles de démonstration sur les pôles de savoir | Penwick"
+title: "Articles de démonstration sur les pôles de savoir | Research"
 description: "Des essais de démonstration sur la structure d’un pôle de connaissances, l’écriture pour la citation et la mise à jour des pages."
-keywords: "penwick articles, index d'articles, démonstration de thème éditorial"
+keywords: "research articles, index d'articles, démonstration de thème éditorial"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

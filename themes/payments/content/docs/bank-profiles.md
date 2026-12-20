@@ -7,8 +7,8 @@ author: "SSG Theme Suite"
 language: "en-GB"
 locale: "en_GB"
 hreflang: "en"
-name: "Virel"
-short_name: "virel"
+name: "Payments"
+short_name: "payments"
 keywords: "ISO 20022, pain.001, payment initiation, sample"
 url: "https://example.com/payments/docs/bank-profiles/"
 permalink: "https://example.com/docs/bank-profiles/"
@@ -43,16 +43,16 @@ subtitle: "Turn your bank's usage guideline into a validated profile, in-house."
 excerpt: "Sample guide: turn a bank's implementation guide into a private validation profile without it leaving your network."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
-brand_name: "Virel"
+brand_name: "Payments"
 brand_url: "https://example.com/"
 og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
 og_image_width: "1200"
 og_image_height: "742"
-storage_prefix: "virel"
+storage_prefix: "payments"
 form_origin: "https://example.com"
-mcp_name: "virel-mcp"
+mcp_name: "payments-mcp"
 mcp_url: "/mcp-server/"
-lsp_name: "virel-lsp"
+lsp_name: "payments-lsp"
 lsp_url: "/lsp-server/"
 mt101_url: "/loader-mt101/"
 xlsx_url: "/loader-xlsx/"
@@ -68,7 +68,7 @@ Each bank publishes an implementation guide that narrows the ISO 20022 schema: r
 1. Collect Bank A's implementation guide for the message edition you send.
 2. List each rule as a field path, a condition and a message.
 3. Save the rules as a profile file in your own repository.
-4. Run `virel validate --profile bank-a.toml` on a known-good file, then on a known-bad one.
+4. Run `payments validate --profile bank-a.toml` on a known-good file, then on a known-bad one.
 
 ## Keep it private
 

@@ -1,8 +1,8 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Fait avec Static Site Generator | Shoal"
-description: "La référence des commandes et les guides de Shoal sont compilés par Static Site Generator et mis en forme par Skeletonic, la marque restant dans l'en-tête."
+name: "CLI"
+short_name: "CLI"
+title: "Fait avec Static Site Generator | CLI"
+description: "La référence des commandes et les guides de CLI sont compilés par Static Site Generator et mis en forme par Skeletonic, la marque restant dans l'en-tête."
 keywords: "static site generator, skeletonic, thème cli, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Comment le site Shoal est construit"
+headline: "Comment le site CLI est construit"
 lead: "Des pages statiques générées en Rust, avec la marque rangée dans l'en-tête des pages."
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Shoal"
+label_home: "Accueil de CLI"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -164,7 +164,7 @@ label_next: "Suivant"
 ## Le générateur
 
 La référence des commandes, les guides et le journal des modifications de
-Shoal sont écrits en Markdown.
+CLI sont écrits en Markdown.
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
 générateur libre écrit en Rust, les met en forme avec les gabarits du
 thème CLI en HTML statique, accompagné d'un plan du site et d'un flux RSS.
@@ -180,7 +180,7 @@ sombre.
 
 ## Où se trouve la marque
 
-Les gabarits ne contiennent aucun nom de produit. Le nom de Shoal, ses
+Les gabarits ne contiennent aucun nom de produit. Le nom de CLI, ses
 liens, ses panneaux de menu et les colonnes du pied de page viennent de
 l'en-tête de chaque page : les mêmes gabarits peuvent porter tels quels la
 marque d'un autre outil en ligne de commande.
@@ -190,5 +190,5 @@ marque d'un autre outil en ligne de commande.
 Avant la publication du thème, sa construction mesure le contraste dans
 les deux modes, suit chaque lien, valide les données structurées et
 vérifie qu'aucune page ne charge quoi que ce soit depuis un autre hôte.
-Shoal est un contenu d'exemple ; le thème lui-même figure parmi d'autres
+CLI est un contenu d'exemple ; le thème lui-même figure parmi d'autres
 dans [la galerie de thèmes SSG](https://themes.static-site-generator.com/).

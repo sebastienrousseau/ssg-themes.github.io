@@ -1,9 +1,9 @@
 ---
-name: "Penwick"
+name: "Research"
 short_name: "AT"
-title: "Made with Static Site Generator | Penwick"
-description: "Penwick’s method note on its own publishing: Static Site Generator compiles articles, papers and three feeds; Skeletonic sets the serif column."
-keywords: "penwick publishing method, static site generator, skeletonic"
+title: "Made with Static Site Generator | Research"
+description: "Research’s method note on its own publishing: Static Site Generator compiles articles, papers and three feeds; Skeletonic sets the serif column."
+keywords: "research publishing method, static site generator, skeletonic"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 news_publication_date: "2026-08-11"
@@ -69,5 +69,5 @@ gallery's build tests the colour tokens at WCAG AAA in light and dark modes.
 Reading an article makes no request to another host. There is no
 analytics script and no externally hosted font.
 
-Penwick is a fictional hub. The Research theme is catalogued with the others
+Research is a fictional hub. The Research theme is catalogued with the others
 in the [Static Site Generator theme gallery](https://themes.static-site-generator.com/).

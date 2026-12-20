@@ -1,6 +1,6 @@
 ---
 title: "Important information | Investment private equity theme"
-description: "The sample legal notice for Halverton Capital, a fictional firm: no offer, no advice, illustrative figures, and what a real firm should add."
+description: "The sample legal notice for Investment, a fictional firm: no offer, no advice, illustrative figures, and what a real firm should add."
 keywords: "private equity legal notice, important information, risk warning"
 date: "2026-12-20"
 layout: "page"
@@ -8,8 +8,8 @@ changefreq: "yearly"
 translation_key: "legal"
 eyebrow: "Important information"
 headline: "Read this before you rely on anything here."
-lead: "A sample legal notice. Halverton Capital does not exist, and this page shows where a real firm states its status, its limits and its risks."
-name: "Halverton Capital"
+lead: "A sample legal notice. Investment does not exist, and this page shows where a real firm states its status, its limits and its risks."
+name: "Investment"
 short_name: "HC"
 author: "SSG Theme Suite"
 schema: "page"
@@ -27,7 +27,7 @@ en_current: ' aria-current="true"'
 fr_current: ""
 footer_note: "Patient capital for mid-market companies in the UK and France. A fictional sample firm for the Investment theme."
 cta_primary: "Get in touch"
-label_home: "Halverton Capital home"
+label_home: "Investment home"
 label_nav: "Primary"
 label_langs: "Language"
 label_theme: "Change colour theme"
@@ -40,7 +40,7 @@ label_read: "Read"
 label_start: "Contact"
 label_demo_content: "Demonstration content."
 label_legal_heading: "Important information (sample)"
-legal_notice: "Halverton Capital is a fictional firm created to demonstrate this theme. It is not authorised or regulated by any authority, manages no fund and offers no product or service. Nothing on this site is an offer, a solicitation, or investment, legal or tax advice. All figures, companies and people are illustrative, and past performance is not a guide to future returns."
+legal_notice: "Investment is a fictional firm created to demonstrate this theme. It is not authorised or regulated by any authority, manages no fund and offers no product or service. Nothing on this site is an offer, a solicitation, or investment, legal or tax advice. All figures, companies and people are illustrative, and past performance is not a guide to future returns."
 nav_approach: "Approach"
 nav_sectors: "Sectors"
 nav_portfolio: "Portfolio"
@@ -59,7 +59,7 @@ foot_made_with: "Made with Static Site Generator"
 ---
 ## About this website
 
-Halverton Capital is a fictional firm created to demonstrate the Investment
+Investment is a fictional firm created to demonstrate the Investment
 theme. It is not authorised or regulated by any authority, manages no fund
 and offers no product or service.
 

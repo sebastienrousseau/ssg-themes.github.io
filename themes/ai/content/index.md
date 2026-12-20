@@ -1,13 +1,13 @@
 ---
 title: "AI: a documentation theme for AI products, with search"
-description: "Sylvane is a versatile environment for learning and answers, with searchable documentation, responsive guides and an optional AI endpoint."
+description: "AI is a versatile environment for learning and answers, with searchable documentation, responsive guides and an optional AI endpoint."
 keywords: "AI, AI documentation theme, documentation search, static site generator"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "index"
 language: "en-GB"
 locale: "en_GB"
-name: "Sylvane"
+name: "AI"
 category: "welcome"
 alternate_home: "true"
 alternate_fr: "fr/"
@@ -16,9 +16,9 @@ hero_lead: "Bring your documentation to life with searchable guides, a helpful F
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -123,8 +123,8 @@ Try the interactive illustration below. Its replies are prepared in advance and 
 <form class="tui-input-form" id="tuiForm" autocomplete="off" data-thinking="thinking…"><span class="tui-prompt" aria-hidden="true">you ›</span><label class="visually-hidden" for="tuiInput">Type a message to the demonstration</label><input id="tuiInput" type="text" class="tui-input" placeholder="Try: how does search work?" autocomplete="off" spellcheck="false"><button type="submit" class="tui-send">Send</button></form>
 <div class="tui-replies" hidden>
 <div data-reply data-match="^(help|\?)$"><strong>assistant ›</strong> Try asking about <code>search</code>, <code>theme</code> or <code>getting started</code>.</div>
-<div data-reply data-match="search|index"><strong>assistant ›</strong> Sylvane searches an index in your browser. Learn how to update it in <a href="/configuration/">configuration</a>.</div>
-<div data-reply data-match="theme|dark|light"><strong>assistant ›</strong> Sylvane includes light and dark modes, plus a system setting.</div>
+<div data-reply data-match="search|index"><strong>assistant ›</strong> AI searches an index in your browser. Learn how to update it in <a href="/configuration/">configuration</a>.</div>
+<div data-reply data-match="theme|dark|light"><strong>assistant ›</strong> AI includes light and dark modes, plus a system setting.</div>
 <div data-reply data-match="start|install|download"><strong>assistant ›</strong> Find the theme archives and setup steps in <a href="/getting-started/">getting started</a>.</div>
 <div data-reply><strong>assistant ›</strong> This illustration has a few prepared replies. Use Search docs to find more information.</div>
 </div>
@@ -132,14 +132,14 @@ Try the interactive illustration below. Its replies are prepared in advance and 
 
 ## Make the theme yours
 
-Sylvane is a static documentation theme for teams that want readers to find answers quickly. It combines English and French guides, browser-based search and an optional assistant endpoint. Choose local-only search to avoid a model service, or connect your own server when generated answers are useful. The theme does not host a model or provide the server itself.
+AI is a static documentation theme for teams that want readers to find answers quickly. It combines English and French guides, browser-based search and an optional assistant endpoint. Choose local-only search to avoid a model service, or connect your own server when generated answers are useful. The theme does not host a model or provide the server itself.
 
-<a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/ai.zip">Download Sylvane · ZIP</a>
+<a class="btn btn-primary" href="https://themes.static-site-generator.com/downloads/ai.zip">Download AI · ZIP</a>
 
 ## Where to next
 
 <div class="landing-links">
-<a class="landing-link-card" href="/getting-started/"><h3>Getting started</h3><p>Download Sylvane and prepare your documentation.</p></a>
+<a class="landing-link-card" href="/getting-started/"><h3>Getting started</h3><p>Download AI and prepare your documentation.</p></a>
 <a class="landing-link-card" href="/configuration/"><h3>Configuration</h3><p>Set up navigation, search and your optional assistant endpoint.</p></a>
 <a class="landing-link-card" href="/faq/"><h3>Questions and answers</h3><p>Find practical answers about the theme.</p></a>
 </div>

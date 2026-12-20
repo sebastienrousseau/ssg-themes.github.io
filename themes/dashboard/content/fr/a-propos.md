@@ -1,5 +1,5 @@
 ---
-name: "Belvedere"
+name: "Dashboard"
 author: "SSG Theme Suite"
 schema: "page"
 changefreq: "weekly"
@@ -13,12 +13,12 @@ language: "fr-FR"
 lang_code: "FR"
 lang_change: "Changer de langue"
 brand_tagline: "Parc MCP · exemple"
-footer_note: "Belvedere est une entreprise fictive. Noms, hôtes et chiffres de ces pages sont des données d’exemple."
+footer_note: "Dashboard est une entreprise fictive. Noms, hôtes et chiffres de ces pages sont des données d’exemple."
 locale_path: "/dashboard/fr/"
 en_current: ""
 fr_current: ' aria-current="true"'
 label_skip: "Aller au contenu principal"
-label_home: "Vue d’ensemble de Belvedere"
+label_home: "Vue d’ensemble de Dashboard"
 label_menu: "Menu"
 label_nav: "Espace de travail"
 label_langs: "Langue"
@@ -37,7 +37,7 @@ label_footer_nav: "Pages de l’espace"
 label_breadcrumb: "Fil d’Ariane"
 slug_made_with: "fait-avec-static-site-generator"
 foot_made_with: "Fait avec Static Site Generator"
-crumb_root: "Belvedere · parc MCP"
+crumb_root: "Dashboard · parc MCP"
 nav_group_monitor: "Surveiller"
 nav_group_configure: "Configurer"
 nav_group_help: "Aide"
@@ -72,7 +72,7 @@ keys_help: "Afficher cette liste"
 keys_toggle: "Raccourcis à une touche"
 keys_toggle_hint: "Désactivez-les s’ils gênent votre lecteur d’écran ou la saisie vocale."
 drawer_close: "Fermer le détail"
-title: "À propos du thème Dashboard et de ses panneaux | Belvedere"
+title: "À propos du thème Dashboard et de ses panneaux | Dashboard"
 description: "À quoi sert le thème Dashboard, ses pages et panneaux, l’origine des données d’exemple, et les règles de clavier et d’accessibilité qu’il respecte."
 keywords: "thème tableau de bord, modèle d’administration, tableau de bord statique, thème SSG"
 layout: "page"
@@ -86,7 +86,7 @@ lead: "Un tableau de bord d’administration et d’exploitation publié en page
 
 Dashboard présente un rapport d’état, de sécurité ou d’exploitation comme le fait la console d’un produit. Une barre latérale range les pages en trois groupes : Surveiller, Configurer et Aide. Une barre supérieure réunit la recherche, le badge des données d’exemple, la langue, le mode de couleur et le menu du compte. Chaque page s’ouvre ensuite sur son titre, une ligne sur la question à laquelle elle répond, puis les panneaux par ordre d’urgence.
 
-La démonstration est le parc MCP de Belvedere, une entreprise fictive : trois agents, cinq serveurs sur des domaines d’exemple, huit constats et deux semaines de trafic inventé. Tous les chiffres sont des données d’exemple. Remplacez-les par les vôtres avant de publier.
+La démonstration est le parc MCP de Dashboard, une entreprise fictive : trois agents, cinq serveurs sur des domaines d’exemple, huit constats et deux semaines de trafic inventé. Tous les chiffres sont des données d’exemple. Remplacez-les par les vôtres avant de publier.
 
 ## Les pages
 

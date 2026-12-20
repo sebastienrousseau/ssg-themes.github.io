@@ -1,9 +1,9 @@
 ---
-name: "Ferrant"
+name: "Portfolio"
 short_name: "KA"
-title: "Made with Static Site Generator | Ferrant"
-description: "Credits for the Ferrant portfolio: Static Site Generator renders its case studies as static pages, Skeletonic gives the oversized type its grid."
-keywords: "ferrant credits, static site generator, skeletonic"
+title: "Made with Static Site Generator | Portfolio"
+description: "Credits for the Portfolio studio site: Static Site Generator renders its case studies as static pages, Skeletonic gives the oversized type its grid."
+keywords: "portfolio credits, static site generator, skeletonic"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
@@ -69,5 +69,5 @@ and its colour tokens pass WCAG AAA contrast checks in the gallery's build.
 
 The pages call no other host for fonts, analytics or embeds.
 
-Ferrant is an invented studio. See its siblings in the
+Portfolio is an invented studio. See its siblings in the
 [collection of SSG themes](https://themes.static-site-generator.com/).

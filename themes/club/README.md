@@ -7,7 +7,7 @@ A site-tier theme for sports clubs (cycling, running, boxing and more): a club b
 - **Requires:** ssg 0.0.50+
 - **Tier:** site theme. A live site builds from these layouts and keeps its own brand in its own config and front matter, never in the theme.
 
-The demo club, Vellane Cycling Club, is fictional: its rides, prices, results and sponsors are examples.
+The demo club, Club, is fictional: its rides, prices, results and sponsors are examples.
 
 ## Layouts
 

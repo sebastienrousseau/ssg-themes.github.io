@@ -1,9 +1,9 @@
 ---
-name: "Ondalo"
-short_name: "Ondalo"
-title: "Accessibility statement for the audio site | Ondalo"
-description: "How the Ondalo site meets WCAG AAA contrast in light and dark, needs no sound to use, and how to report a barrier on a page or in the form."
-keywords: "ondalo accessibility, wcag aaa, accessible contact form"
+name: "Audio"
+short_name: "Audio"
+title: "Accessibility statement for the audio site | Audio"
+description: "How the Audio site meets WCAG AAA contrast in light and dark, needs no sound to use, and how to report a barrier on a page or in the form."
+keywords: "audio accessibility, wcag aaa, accessible contact form"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Ondalo accessibility statement"
+headline: "Audio accessibility statement"
 lead: "How this audio tool's site works for people who browse by keyboard, screen reader or zoom."
-brand_name: "Ondalo"
-brand_word: "ondalo"
+brand_name: "Audio"
+brand_word: "audio"
 app_id: "app"
-app_name: "Ondalo"
+app_name: "Audio"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -82,7 +82,7 @@ licence_note: "Sample content under the MIT licence."
 ---
 ## Contrast
 
-Every text and control colour on the Ondalo site passes WCAG 2.2 level
+Every text and control colour on the Audio site passes WCAG 2.2 level
 AAA contrast, in the light scheme and in the dark one. The theme's checks
 measure the painted colours in a browser, so a change that drops a ratio
 fails the build.

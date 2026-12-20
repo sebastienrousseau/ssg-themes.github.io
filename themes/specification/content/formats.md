@@ -1,6 +1,6 @@
 ---
-name: "Frontis"
-short_name: "Frontis"
+name: "Specification"
+short_name: "Specification"
 author: "Your Name"
 language: "en-GB"
 locale: "en_GB"
@@ -55,16 +55,16 @@ foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
 title: "Supported formats: YAML, TOML and JSON metadata headers"
-description: "The three metadata formats Frontis reads, how each is detected from its fence, and how to choose one for your documents and pipeline."
+description: "The three metadata formats Specification reads, how each is detected from its fence, and how to choose one for your documents and pipeline."
 keywords: "document metadata, front matter parser, yaml, toml, json, library, cli"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "formats"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Frontis documentation"
+banner_alt: "Specification documentation"
 eyebrow: "Formats"
-headline: "Formats Frontis reads"
+headline: "Formats Specification reads"
 lead: "YAML, TOML and JSON, each detected from its fence."
 category: "Documentation"
 changefreq: "monthly"
@@ -72,7 +72,7 @@ priority: "0.8"
 schema_type: "WebPage"
 ---
 
-Frontis reads three header formats. Each is detected from its fence, and all three parse into the same value model.
+Specification reads three header formats. Each is detected from its fence, and all three parse into the same value model.
 
 ## YAML
 

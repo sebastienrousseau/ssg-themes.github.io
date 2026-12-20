@@ -1,13 +1,13 @@
 ---
-title: "Made with Static Site Generator | Sylvane"
-description: "How the Sylvane docs sample is built: Static Site Generator writes its guides and offline search index, Skeletonic lays down the base styles."
-keywords: "Sylvane, static site generator, Skeletonic, how the docs are built"
+title: "How these docs are built with Static Site Generator"
+description: "How the AI docs sample is built: Static Site Generator writes its guides and offline search index, Skeletonic lays down the base styles."
+keywords: "AI, static site generator, Skeletonic, how the docs are built"
 author: "SSG Theme Suite"
 date: "2026-12-20"
 layout: "page"
 language: "en-GB"
 locale: "en_GB"
-name: "Sylvane"
+name: "AI"
 category: "about"
 alternate_en: "made-with-static-site-generator/"
 alternate_fr: "fr/fait-avec-static-site-generator/"
@@ -15,9 +15,9 @@ translation_key: "made-with-static-site-generator"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_logo: ""
-brand_strong: "Sylvane"
+brand_strong: "AI"
 brand_rest: ""
-title_suffix: " · Sylvane"
+title_suffix: " · AI"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -94,7 +94,7 @@ t_built_with: "Built with"
 ---
 ## Answers served as files
 
-Sylvane's guides, from getting started to the configuration reference
+AI's guides, from getting started to the configuration reference
 and the FAQ, are Markdown files. [Static Site
 Generator](https://static-site-generator.com/) compiles them with the
 Assistant theme's templates into static HTML, in English and in French,
@@ -115,6 +115,6 @@ top of it.
 
 ## Sample content
 
-Sylvane is a fictional product name used to demonstrate the Assistant
+AI is a fictional product name used to demonstrate the Assistant
 theme. The [SSG themes gallery](https://themes.static-site-generator.com/)
 lists the other themes built the same way.

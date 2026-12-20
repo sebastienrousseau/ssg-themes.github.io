@@ -1,23 +1,23 @@
 ---
-name: "Linnet"
-short_name: "Linnet"
-keywords: "daily entries, linnet, archive, one a day"
-author: "Linnet"
+name: "Planner"
+short_name: "Planner"
+keywords: "daily entries, planner, archive, one a day"
+author: "Planner"
 language: "en-GB"
 schema: "page"
 title: "Planner: a theme for daily reflections and archives"
-description: "Explore short reflections and practical prompts for a clearer morning, steady practice and a quieter evening in the Linnet sample archive."
+description: "Explore short reflections and practical prompts for a clearer morning, steady practice and a quieter evening in the Planner sample archive."
 layout: "index"
 date: "2026-01-12"
 news_publication_date: "2026-01-12"
 og_type: "website"
-brand_name: "Linnet"
+brand_name: "Planner"
 img_origin: "https://cloudcdn.pro"
 theme-color: "#fbfaf7"
 theme_color_light: "#fbfaf7"
 theme_color_dark: "#0d0d0f"
 copyright_year: "2026"
-copyright_holder: "Linnet"
+copyright_holder: "Planner"
 home_label: "Back to the featured entry"
 nav_1_label: "Featured"
 nav_1_url: "/"
@@ -59,4 +59,4 @@ banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp"
 
 > ## Begin with one small task. Momentum is easier to keep than to find.
 >
-> Linnet
+> Planner

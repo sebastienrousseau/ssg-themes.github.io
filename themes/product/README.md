@@ -3,7 +3,7 @@
 Product is a launch page theme for a physical product, built for Static
 Site Generator and laid out the way hardware makers present a new device:
 the product, its name and two actions first, then one claim per section.
-The demonstration launches the Tessaro Aero R1, a fictional road bike, in
+The demonstration launches the Product Aero R1, a fictional road bike, in
 English and French. The maker, models, prices, dates and specifications
 are sample content.
 

@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Privacy for site visitors and library users | Varilo"
-description: "The Varilo website keeps only your theme choice, sends a contact message to its form service, and the library itself never uses the network."
+name: "Science"
+short_name: "Science"
+title: "Privacy for site visitors and library users | Science"
+description: "The Science website keeps only your theme choice, sends a contact message to its form service, and the library itself never uses the network."
 keywords: "privacy, privacy policy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "What Varilo collects, on this site and in your code"
+headline: "What Science collects, on this site and in your code"
 lead: "One browser setting on the site, a message only if you send one, and nothing at all from the library."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo is free software under the MIT licence."
+licence_note: "Science is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -81,6 +81,6 @@ form service, and the maintainers use them only to reply.
 
 ## Inside your program
 
-Varilo makes no network requests. When it seeds from the operating system
+Science makes no network requests. When it seeds from the operating system
 it asks the local entropy source, and nothing it generates leaves your
 process unless your code sends it.

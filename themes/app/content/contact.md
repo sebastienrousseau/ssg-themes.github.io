@@ -1,15 +1,15 @@
 ---
-name: "Plumbline"
-title: "Plumbline support and contact | App theme"
-description: "Get help with Plumbline on Mac or Windows: what to check first, what to include in a message, and how soon the team replies to support requests."
-keywords: "app support, help, contact, Plumbline"
+name: "App"
+title: "App support and contact | App theme"
+description: "Get help with App on Mac or Windows: what to check first, what to include in a message, and how soon the team replies to support requests."
+keywords: "app support, help, contact, App"
 layout: "contact"
 date: "2026-12-20"
 translation_key: "support"
 breadcrumb_name: "Support"
 eyebrow: "Support"
 headline: "Help from the people who make it."
-lead: "Write to us about a bug, a licence or an idea. A person who works on Plumbline reads every message."
+lead: "Write to us about a bug, a licence or an idea. A person who works on App reads every message."
 form_action: "https://example.com/your-form-endpoint"
 label_form_name: "Your name"
 label_form_email: "Email address"
@@ -27,7 +27,7 @@ app_version: "3.2.0"
 app_os: "macOS 13 or later, Windows 10 or 11"
 app_price: "24"
 price_currency: "GBP"
-app_summary: "Plumbline is a fictional screen ruler for macOS and Windows that measures sizes, spacing and colour contrast. Sample content for the App theme."
+app_summary: "App is a fictional screen ruler for macOS and Windows that measures sizes, spacing and colour contrast. Sample content for the App theme."
 locale_path: "/app/"
 base_path: "/app/"
 locale_suffix: ""
@@ -35,7 +35,7 @@ en_current: " aria-current=\"true\""
 fr_current: ""
 lang_code: "EN"
 lang_change: "Change language"
-label_home: "Plumbline home"
+label_home: "App home"
 label_menu: "Menu"
 label_nav: "Main navigation"
 label_langs: "Language"
@@ -57,24 +57,24 @@ slug_about: "about"
 label_col_product: "Product"
 label_col_support: "Support"
 label_col_legal: "Company"
-link_about: "About Plumbline"
+link_about: "About App"
 link_contact: "Help and contact"
 link_faq: "Questions and answers"
 link_requirements: "System requirements"
 link_privacy: "Privacy"
 link_licence: "Theme licence (MIT)"
 footer_desc: "A screen ruler for Mac and Windows: sizes, spacing and contrast, measured where they appear."
-footer_note: "Plumbline is a fictional app shown by the App theme. Its prices, versions, downloads and policies are sample content."
+footer_note: "App is a fictional app shown by the App theme. Its prices, versions, downloads and policies are sample content."
 ---
 
 ## Before you write
 
-- Check you have the latest version: open Plumbline, then **Check for Updates** in its menu.
+- Check you have the latest version: open App, then **Check for Updates** in its menu.
 - The [questions and answers](/app/#faq) cover trials, licences and the macOS Screen Recording permission.
 - The [release notes](/app/release-notes/) list every fix by version.
 
 ## What to include
 
-Your Plumbline version, your system (for example macOS 15.2 or Windows 11 24H2), and the steps that lead to the problem. A capture with the measurements on often says more than a paragraph.
+Your App version, your system (for example macOS 15.2 or Windows 11 24H2), and the steps that lead to the problem. A capture with the measurements on often says more than a paragraph.
 
 We reply within two working days, in English or French.

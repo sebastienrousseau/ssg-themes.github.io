@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Contributing backends and distributions | Varilo"
-description: "How to contribute to Varilo: proposing a backend or distribution, the statistical and reproducibility checks, commit style and the licence."
+name: "Science"
+short_name: "Science"
+title: "Contributing backends and distributions | Science"
+description: "How to contribute to Science: proposing a backend or distribution, the statistical and reproducibility checks, commit style and the licence."
 keywords: "contribute, pull request, open source"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Add to Varilo"
+headline: "Add to Science"
 lead: "New distributions, backends, documentation and bug fixes are welcome, with a few checks that keep sequences stable."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo is free software under the MIT licence."
+licence_note: "Science is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -85,4 +85,4 @@ an imperative subject of at most 50 characters.
 
 ## Licence
 
-Everything in Varilo, contributions included, is under the MIT licence.
+Everything in Science, contributions included, is under the MIT licence.

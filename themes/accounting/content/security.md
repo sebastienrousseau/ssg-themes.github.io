@@ -1,6 +1,6 @@
 ---
-title: "Security: untrusted XML and signed releases | Tallis"
-description: "How Your library handles untrusted bank XML, how its releases are built, and how to report a vulnerability in it."
+title: "Security: untrusted XML and signed releases | Accounting"
+description: "How Accounting handles untrusted bank XML, how its releases are built, and how to report a vulnerability in it."
 keywords: "security, untrusted XML, XXE, signed releases, SBOM, vulnerability report"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -10,8 +10,8 @@ hreflang: "en"
 locale: "en_GB"
 url: "https://example.com/accounting/security/"
 permalink: "https://example.com/security/"
-name: "Tallis"
-short_name: "Tallis"
+name: "Accounting"
+short_name: "Accounting"
 schema: "page"
 changefreq: "monthly"
 news_publication_date: "2026-12-08"
@@ -23,7 +23,7 @@ banner_alt: "Printed charts, a pen and a tablet on a meeting-room table"
 item_pub_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 last_build_date: "Tue, 08 Dec 2026 08:00:00 +0000"
 robots: "index, follow"
-brand_name: "Tallis"
+brand_name: "Accounting"
 site_origin: "https://example.com"
 social_image: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
 social_image_alt: "Printed charts, a pen and a tablet on a meeting-room table"
@@ -47,7 +47,7 @@ bookmark_key: "statement:bookmarks"
 ---
 ## Untrusted input
 
-Your library is the entry point for untrusted XML from banks. Parsing
+Accounting is the entry point for untrusted XML from banks. Parsing
 neutralises XXE and billion-laughs attacks. A pre-flight guard enforces a
 byte cap and refuses inline DOCTYPE and ENTITY declarations, the REST API
 caps request bodies, and output paths are traversal-checked.

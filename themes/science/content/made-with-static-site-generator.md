@@ -1,8 +1,8 @@
 ---
-name: "Varilo"
-short_name: "Varilo"
-title: "Made with Static Site Generator | Varilo"
-description: "Varilo's plotted figure, MathML methods and BibTeX block are rendered by Static Site Generator and typeset on Skeletonic, checked before each deploy."
+name: "Science"
+short_name: "Science"
+title: "Made with Static Site Generator | Science"
+description: "Science's plotted figure, MathML methods and BibTeX block are rendered by Static Site Generator and typeset on Skeletonic, checked before each deploy."
 keywords: "static site generator, skeletonic, scientific library, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Behind the Varilo website"
+headline: "Behind the Science website"
 lead: "Plain Markdown pages, one generator, and an automated gate between a change and the live site."
-brand_name: "Varilo"
+brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Varilo is free software under the MIT licence."
+licence_note: "Science is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_science: "true"
 version_label: "v1.1.0"
@@ -86,7 +86,7 @@ quality gate and audit look at structured data, links, page metadata,
 accessibility, the content security policy and Subresource Integrity
 hashes. A single failure keeps the old site online.
 
-## Using Varilo for another project
+## Using Science for another project
 
 The theme is free to reuse: find it in the
 [SSG themes gallery](https://themes.static-site-generator.com/) and swap the

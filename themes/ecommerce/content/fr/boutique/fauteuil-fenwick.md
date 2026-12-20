@@ -3,7 +3,7 @@ layout: "product"
 date: "2026-12-20"
 changefreq: "monthly"
 translation_key: "product-fenwick"
-name: "Larchwood"
+name: "Ecommerce"
 author: "SSG Theme Suite"
 language: "fr-FR"
 lang_code: "FR"
@@ -14,12 +14,12 @@ form_origin: "https://example.com"
 theme_style: "style-ecommerce"
 theme_colour: "#24432f"
 currency: "EUR"
-footer_note: "Larchwood est une boutique fictive de mobilier et d’objets pour la maison. Ses pièces, prix, stocks et conditions sont des exemples, et rien n’est à vendre sur ce site."
+footer_note: "Ecommerce est une boutique fictive de mobilier et d’objets pour la maison. Ses pièces, prix, stocks et conditions sont des exemples, et rien n’est à vendre sur ce site."
 locale_path: "/ecommerce/fr/"
 base_path: "/ecommerce/"
 en_current: ""
 fr_current: " aria-current=\"true\""
-label_home: "Accueil Larchwood"
+label_home: "Accueil Ecommerce"
 label_home_short: "Accueil"
 label_menu: "Menu"
 label_nav: "Acheter par catégorie"
@@ -95,7 +95,7 @@ label_weight: "Poids"
 label_tolerance: "Les cotes peuvent varier d’un centimètre d’une pièce à l’autre."
 label_size_link: "Vérifier que ça passe"
 label_back_shop: "Retour à toutes les pièces"
-title: "Fauteuil Fenwick en laine, piètement pivotant | Larchwood"
+title: "Fauteuil Fenwick en laine, piètement pivotant | Ecommerce"
 description: "Un fauteuil enveloppant en laine sur piètement pivotant, fabriqué sur commande en quatre à six semaines. Dimensions, tissus, entretien et livraison."
 keywords: "Fauteuil Fenwick, assises, laine et acier"
 eyebrow: "Assises"
@@ -159,7 +159,7 @@ par pâlir à la lumière directe.
 
 ## Avis d’exemple
 
-<p class="sample-note">Ces avis sont inventés pour montrer la mise en page. Larchwood est fictive, ses clients aussi.</p>
+<p class="sample-note">Ces avis sont inventés pour montrer la mise en page. Ecommerce est fictive, ses clients aussi.</p>
 <ul class="reviews">
 <li><p class="review-rating">Noté 5 sur 5</p><blockquote><p>« Assez profond pour s’y asseoir de travers, et le pivot ne fait aucun bruit. La laine avoine est plus chaude que sur mon écran. »</p></blockquote><p class="review-by">Avis d’exemple, Lyon</p></li>
 <li><p class="review-rating">Noté 4 sur 5</p><blockquote><p>« Six semaines, c’est long, mais les livreurs l’ont monté à l’étage et ont repris tous les emballages. »</p></blockquote><p class="review-by">Avis d’exemple, Nantes</p></li>

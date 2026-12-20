@@ -13,7 +13,7 @@ locale_path: "/blog/"
 base_path: "/blog/"
 en_current: ' aria-current="true"'
 fr_current: ""
-name: "Margelle"
+name: "Blog"
 short_name: "MG"
 tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
@@ -41,13 +41,13 @@ nf_lead: "The link may be old, or the post may have been renamed. The archive li
 nf_cta: "Back to the blog"
 footer_note: "An editorial magazine theme for Static Site Generator, published under MIT. The stories and contributors are fictional samples."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The Margelle home page: a featured story with a large photograph, a grid of the latest stories and topic tiles, under a centred wordmark."
+screenshot_alt: "The Blog home page: a featured story with a large photograph, a grid of the latest stories and topic tiles, under a centred wordmark."
 translation_key: "made-with-static-site-generator"
-title: "Made with Static Site Generator | Margelle"
-description: "Margelle’s colophon: Static Site Generator turns each story into a page and a feed entry, and Skeletonic sets the serif columns of the magazine."
-keywords: "margelle colophon, static site generator, skeletonic"
+title: "Made with Static Site Generator | Blog"
+description: "Blog’s colophon: Static Site Generator turns each story into a page and a feed entry, and Skeletonic sets the serif columns of the magazine."
+keywords: "blog colophon, static site generator, skeletonic"
 eyebrow: "Colophon"
-headline: "How Margelle goes to press"
+headline: "How Blog goes to press"
 lead: "A magazine needs a printer. Ours is a static site generator, and the typesetting comes from a small stylesheet."
 layout: "page"
 label_theme_light: "Light"
@@ -83,7 +83,7 @@ source is public in the [Static Site Generator project on GitHub](https://github
 ## The typesetting
 
 The long serif measure, the story grid and the contents box start from
-[Skeletonic](https://skeletonic.com/), a compact CSS framework. Margelle adds its own palette
+[Skeletonic](https://skeletonic.com/), a compact CSS framework. Blog adds its own palette
 and type scale on top, and the build checks every colour pair at WCAG AAA so
 features stay readable in light and dark modes.
 
@@ -93,5 +93,5 @@ No tracking pixels, no third-party fonts, no comment widget from another
 host. The newsletter form is a demonstration and sends nothing until a site
 sets its own address.
 
-Margelle and its contributors are fictional. More layouts like this one wait
+Blog and its contributors are fictional. More layouts like this one wait
 in the [Static Site Generator theme gallery](https://themes.static-site-generator.com/).

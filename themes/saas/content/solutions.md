@@ -1,9 +1,9 @@
 ---
-name: "Joinery"
+name: "SaaS"
 short_name: "KN"
 title: "Solutions by team | SaaS work platform theme"
 description: "Team-shaped entry points for a fictional work platform, from product and marketing to operations and engineering, in the SaaS theme's card layout."
-keywords: "joinery solutions page, use case example"
+keywords: "saas solutions page, use case example"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"

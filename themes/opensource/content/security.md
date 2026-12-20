@@ -1,8 +1,8 @@
 ---
-name: "Tamberly"
-short_name: "Tamberly"
-title: "Verifying releases and reporting flaws | Tamberly"
-description: "How to check a Tamberly package with its SHA-256 sum and OpenPGP signature before you run it, which versions get fixes, and how to report a flaw."
+name: "Open Source"
+short_name: "Open Source"
+title: "Verifying releases and reporting flaws | Open Source"
+description: "How to check an Open Source package with its SHA-256 sum and OpenPGP signature before you run it, which versions get fixes, and how to report a flaw."
 keywords: "verify download, checksum, signature, security policy"
 author: "SSG Theme Suite"
 date: "2026-10-26"
@@ -24,19 +24,19 @@ crumb_section_href: "getting-started/"
 issue_url: "https://example.com/opensource/source/issues/new"
 pager: "true"
 edit_url: "https://example.com/opensource/source/edit/main/docs/security.md"
-brand_mark: "T"
-brand_name: "Tamberly"
+brand_mark: "O"
+brand_name: "Open Source"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
 nav_install_label: "Install v2.1.0"
-nav_install_href: "getting-started/#install-tamberly"
-nav_repo_label: "Tamberly on GitHub"
+nav_install_href: "getting-started/#install-opensource"
+nav_repo_label: "Open Source on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Tamberly"
+app_name: "Open Source"
 app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
@@ -46,15 +46,15 @@ repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
 package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The Tamberly maintainers"
+author_name: "The Open Source maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
 licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The Tamberly maintainers"
-licence_note: "Tamberly is a fictional sample project, free and open source under the MIT licence."
+copyright_holder: "The Open Source maintainers"
+licence_note: "Open Source is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Check a download
@@ -63,11 +63,11 @@ Each package in a release has two companions: a `.sha256` file and an
 OpenPGP `.asc` signature. Check both before you unpack it:
 
 ```bash
-sha256sum -c tamberly-linux-x86_64.tar.gz.sha256
+sha256sum -c opensource-linux-x86_64.tar.gz.sha256
 
 gpg --import KEYS.asc
-gpg --verify tamberly-linux-x86_64.tar.gz.asc \
-             tamberly-linux-x86_64.tar.gz
+gpg --verify opensource-linux-x86_64.tar.gz.asc \
+             opensource-linux-x86_64.tar.gz
 ```
 
 The signing keys are in `KEYS.asc` at the root of the source repository.

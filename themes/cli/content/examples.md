@@ -1,8 +1,8 @@
 ---
-name: "Shoal"
-short_name: "Shoal"
-title: "Example commands to copy and adapt | Shoal"
-description: "Shoal commands you can copy: clone one language only, check every clone for uncommitted work and mirror to a second host as a dry run."
+name: "CLI"
+short_name: "CLI"
+title: "Example commands to copy and adapt | CLI"
+description: "CLI commands you can copy: clone one language only, check every clone for uncommitted work and mirror to a second host as a dry run."
 keywords: "examples, commands"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -16,11 +16,11 @@ eyebrow: "Examples"
 headline: "Commands you can copy"
 lead: "Swap in your own account names."
 nav_docs: "true"
-brand_name: "Shoal"
-brand_word: "Shoal"
+brand_name: "CLI"
+brand_word: "CLI"
 app_id: "app"
-app_name: "shoal"
-app_alternate_name: "Shoal"
+app_name: "cli"
+app_alternate_name: "CLI"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -108,17 +108,17 @@ next_label: "Performance"
 ## Clone only one language
 
 ```bash
-shoal clone your-account --lang go
+cli clone your-account --lang go
 ```
 
 ## Check every clone for uncommitted work
 
 ```bash
-shoal exec -- git status --short
+cli exec -- git status --short
 ```
 
 ## Mirror to a second host, as a dry run
 
 ```bash
-shoal mirror backup-host --dry-run
+cli mirror backup-host --dry-run
 ```

@@ -1,20 +1,20 @@
 ---
 layout: "page"
-title: "Fait avec Static Site Generator | Ondine"
-description: "Le site de l’éditeur Ondine est un rendu statique : Static Site Generator compile téléchargements, tarifs et notes de version, mis en forme par Skeletonic."
-keywords: "colophon site ondine, static site generator, skeletonic"
+title: "Fait avec Static Site Generator | IDE"
+description: "Le site de l’éditeur IDE est un rendu statique : Static Site Generator compile téléchargements, tarifs et notes de version, mis en forme par Skeletonic."
+keywords: "colophon site ide, static site generator, skeletonic"
 date: "2026-12-20"
 translation_key: "made-with-static-site-generator"
 breadcrumb_name: "Fait avec Static Site Generator"
-headline: "Comment le site d’Ondine est compilé"
-lead: "Ondine écrit du code. Son site, lui aussi, est compilé."
+headline: "Comment le site d’IDE est compilé"
+lead: "IDE écrit du code. Son site, lui aussi, est compilé."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
-name: "Ondine"
+name: "IDE"
 language: "fr-FR"
 app_version: "2.4.0"
 app_category: "Éditeur de code IA"
-app_summary: "Ondine est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
+app_summary: "IDE est un éditeur de code IA fictif pour macOS, Windows et Linux qui planifie, modifie et teste le code avec vous. Contenu d’exemple du thème IDE."
 price_currency: "EUR"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -29,7 +29,7 @@ fr_current: " aria-current=\"true\""
 locale_suffix: "fr/"
 slug_docs: "documentation"
 slug_changelog: "notes-de-version"
-label_home: "Accueil Ondine"
+label_home: "Accueil IDE"
 label_menu: "Menu"
 label_menu_toggle: "Ouvrir ou fermer le menu de navigation"
 label_nav: "Navigation principale"
@@ -52,7 +52,7 @@ link_privacy: "Confidentialité"
 link_security: "Données et sécurité"
 link_licence: "Licence du thème (MIT)"
 footer_desc: "Un éditeur de code IA pour macOS, Windows et Linux qui planifie, modifie et teste avec vous."
-footer_note: "Ondine est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
+footer_note: "IDE est un produit fictif présenté par le thème IDE. Ses tarifs, versions, téléchargements et politiques sont du contenu d’exemple."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
@@ -70,7 +70,7 @@ ouvert dans le [dépôt static-site-generator](https://github.com/sebastienrouss
 
 La capture de l’éditeur, les bandes de flux de travail, la grille tarifaire
 et les cartes de téléchargement reposent sur [Skeletonic](https://skeletonic.com/). La feuille
-de style du thème IDE ajoute les couleurs d’Ondine et les modes clair et
+de style du thème IDE ajoute les couleurs d’IDE et les modes clair et
 sombre, chaque couple de couleurs étant tenu au niveau WCAG AAA par les
 contrôles de la galerie.
 
@@ -79,5 +79,5 @@ contrôles de la galerie.
 Comme les modèles locaux de l’éditeur, le site reste chez lui : aucune mesure
 d’audience et aucune ressource chargée depuis un autre domaine.
 
-Ondine est un produit d’exemple. Le thème IDE est une entrée de la
+IDE est un produit d’exemple. Le thème IDE est une entrée de la
 [galerie de thèmes pour Static Site Generator](https://themes.static-site-generator.com/).

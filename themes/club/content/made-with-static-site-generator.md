@@ -1,22 +1,22 @@
 ---
-title: "Made with Static Site Generator | Vellane CC"
-description: "How the Vellane Cycling Club sample is built: Static Site Generator turns ride calendars into HTML pages, Skeletonic gives them a shared base style."
+title: "Made with Static Site Generator | Club"
+description: "How the Club sample is built: Static Site Generator turns ride calendars into HTML pages, Skeletonic gives them a shared base style."
 keywords: "cycling club website, static site generator, Skeletonic"
 layout: "page"
 changefreq: "yearly"
-headline: "How the Vellane CC website is built"
+headline: "How the Club website is built"
 subtitle: "About the site"
 lead: "The club website is built like a good group ride: planned before anyone sets off."
 date: "2026-12-20"
 news_publication_date: "2026-12-20"
 crumb: "Made with Static Site Generator"
-name: "Vellane Cycling Club"
-short_name: "Vellane CC"
+name: "Club"
+short_name: "Club"
 author: "SSG Theme Suite"
 language: "en-GB"
 schema: "page"
-brand_name: "Vellane Cycling Club"
-brand_alt_name: "Vellane CC"
+brand_name: "Club"
+brand_alt_name: "Club"
 brand_slogan: "Ride further, together"
 social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
 social_image_width: "1200"
@@ -60,6 +60,6 @@ it.
 
 ## Sample club
 
-Vellane Cycling Club is fictional, and so are its rides, results and
+Club is fictional, and so are its rides, results and
 sponsors. Other themes built on the same tools are collected in the
 [SSG themes gallery](https://themes.static-site-generator.com/).
