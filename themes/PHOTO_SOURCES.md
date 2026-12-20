@@ -5,7 +5,6 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | Theme | Local theme asset | CloudCDN source |
 | --- | --- | --- |
 | Research | `research/images/research-{320,640}.webp`, `research/images/research.webp` | `https://cloudcdn.pro/stocks/images/markus-winkler-IrRbSND5EUc-unsplash-{320,640,1200}.webp` |
-| Product | `product/images/rider.webp` | `https://cloudcdn.pro/stocks/images/isaac-quesada-0-idx4o9_2o-1200.webp` |
 | Product | `product/images/motion-{320,640,1200}.webp`, `product/images/motion.webp` | `https://cloudcdn.pro/stocks/images/osman-rana-G7VN8NadjO0-{320,640,1200}.webp` |
 | Investment | `investment/images/architecture.webp` | `https://cloudcdn.pro/stocks/images/tadas-petrokas-ITqpES3TycI-unsplash-1200.webp` |
 | Ecommerce | `ecommerce/images/sofa.webp` | `https://cloudcdn.pro/stocks/images/sinclair-creates-xKi8yLviaSw-1200.webp` |
