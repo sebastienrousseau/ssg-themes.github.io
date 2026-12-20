@@ -6,7 +6,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form.",
+  "description": "Payments-infrastructure site theme: a payment-tracking hero, solutions bento, ISO 20022 message flow and timeline, developer API band, regional reach, security evidence, insights and per-audience contact.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -15,6 +15,6 @@
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "use_case": "Payment-file validation website",
-  "catalogue_description": "Payments product theme: mega-menu navigation, a pain.001 browser demo, comparison and evidence pages and a contact form."
+  "use_case": "Payments-infrastructure website",
+  "catalogue_description": "Payments infrastructure theme: payment-tracking hero, ISO 20022 standards, developer API, global reach, security evidence and insights."
 }

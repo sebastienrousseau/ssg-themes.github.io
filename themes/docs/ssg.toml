@@ -1,6 +1,6 @@
 site_name = "Docs"
-site_title = "Docs: documentation portal theme for SSG"
-site_description = "A documentation portal theme for SSG: a search-first home, topic cards, side navigation, in-page contents, code tabs with copy and callouts."
+site_title = "Docs: API, SDK and app documentation template"
+site_description = "A documentation theme for SSG: API reference, SDK guides and app manuals with built-in semantic search and answers cited from your pages."
 base_url = "https://example.com"
 language = "en-GB"
 
