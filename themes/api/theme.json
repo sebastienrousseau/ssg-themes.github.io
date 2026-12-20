@@ -6,7 +6,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Documentation theme for a library with a playground, in Luminous Blue: a sticky top bar with centred links, a call-to-action pill and a language menu, a navy home banner with wave artwork, terminal-style code tabs, feature cards and a comparison table, navy page bands over docs pages with a sidebar, breadcrumbs, contents and pager, an in-browser playground page and a 404, on AAA-gated light and dark tokens. Every brand string comes from front matter.",
+  "description": "Developer site for an HTTP API, in Luminous Blue: a translucent top bar with Diataxis links and a call-to-action pill, a navy home banner with a first request in cURL and an SDK beside its JSON response, a quickstart in three steps, a bento of production features, an endpoint list with method badges, errors and rate limits, a release and status band, and docs pages with a sidebar, breadcrumbs, a version badge, copyable code, a two-column endpoint reference, page dates and edit links, on AAA-gated light and dark tokens. Every brand string comes from front matter.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -15,6 +15,6 @@
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "use_case": "API documentation and playground",
-  "catalogue_description": "Documentation theme in Luminous Blue: a navy home banner with wave artwork, terminal-style code tabs, sidebar docs and an in-browser playground."
+  "use_case": "API product site and reference",
+  "catalogue_description": "API developer site in Luminous Blue: a first request in the hero, quickstart, endpoint reference with parameters and responses, errors, changelog and status."
 }

@@ -5,12 +5,14 @@
     <nav class="crumbs" aria-label="{{label_crumbs}}">
       <ol>
         <li><a href="{{locale_path}}">{{nav_home}}</a></li>
+        {{#if crumb_parent_label}}<li><a href="{{crumb_parent_url}}">{{crumb_parent_label}}</a></li>{{/if}}
         <li><span aria-current="page">{{headline}}</span></li>
       </ol>
     </nav>
     <p class="eyebrow">{{eyebrow}}</p>
     <h1 class="doc-h">{{headline}}</h1>
     <p class="doc-lead">{{lead}}</p>
+    {{#if doc_badge}}<p class="doc-badge"><span class="doc-badge-k">{{doc_badge_label}}</span> <span class="doc-badge-v">{{doc_badge}}</span></p>{{/if}}
   </div>
 </div>
 <div class="lu-shell doc-shell">
@@ -47,9 +49,15 @@
       {{#if llms_url}}<a class="doc-agent-link" href="{{llms_url}}" title="{{label_llms_title}}">llms.txt</a>{{/if}}
     </div>{{/if}}
 
-    <div class="prose">
+    <div class="prose"{{#if label_copy_code}} data-copy-label="{{label_copy_code}}" data-copied-label="{{label_copied}}"{{/if}}>
       {{!content}}
     </div>
+
+    {{#if label_updated}}<div class="doc-meta">
+      <p class="doc-updated">{{label_updated}} <time datetime="{{date}}">{{date}}</time></p>
+      {{#if edit_url}}<a class="doc-meta-link" href="{{edit_url}}">{{label_edit}}</a>{{/if}}
+      {{#if report_url}}<a class="doc-meta-link" href="{{report_url}}">{{label_report}}</a>{{/if}}
+    </div>{{/if}}
 
     <nav class="pager" aria-label="{{label_pager}}">
       {{#if prev_href}}<a class="pager-link pager-prev" href="{{prev_href}}">
@@ -70,6 +78,10 @@
       {{#if toc_2}}<li><a href="#{{toc_2_id}}">{{toc_2}}</a></li>{{/if}}
       {{#if toc_3}}<li><a href="#{{toc_3_id}}">{{toc_3}}</a></li>{{/if}}
       {{#if toc_4}}<li><a href="#{{toc_4_id}}">{{toc_4}}</a></li>{{/if}}
+      {{#if toc_5}}<li><a href="#{{toc_5_id}}">{{toc_5}}</a></li>{{/if}}
+      {{#if toc_6}}<li><a href="#{{toc_6_id}}">{{toc_6}}</a></li>{{/if}}
+      {{#if toc_7}}<li><a href="#{{toc_7_id}}">{{toc_7}}</a></li>{{/if}}
+      {{#if toc_8}}<li><a href="#{{toc_8_id}}">{{toc_8}}</a></li>{{/if}}
     </ul>
   </aside>{{/if}}
 </div>

@@ -4,7 +4,7 @@
 name = "API"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Documentation theme for a library with a playground, in Luminous Blue: a sticky top bar with centred links, a call-to-action pill and a language menu, a navy home banner with wave artwork, terminal-style code tabs, feature cards and a comparison table, navy page bands over docs pages with a sidebar, breadcrumbs, contents and pager, an in-browser playground page and a 404, on AAA-gated light and dark tokens. Every brand string comes from front matter."
+description = "Developer site for an HTTP API, in Luminous Blue: a translucent top bar with Diataxis links and a call-to-action pill, a navy home banner with a first request in cURL and an SDK beside its JSON response, a quickstart in three steps, a bento of production features, an endpoint list with method badges, errors and rate limits, a release and status band, and docs pages with a sidebar, breadcrumbs, a version badge, copyable code, a two-column endpoint reference, page dates and edit links, on AAA-gated light and dark tokens. Every brand string comes from front matter."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/api/"
 
@@ -23,7 +23,7 @@ allowed_origins = [
   "example.com",    # canonical host and sample links
 ]
 
-tags = ["documentation","library","developer-tools","playground","webassembly","dark-mode","json-ld","i18n"]
+tags = ["documentation","api-reference","developer-tools","rest-api","playground","dark-mode","json-ld","i18n"]
 features = ["dark-mode","json-ld","wcag-aaa","playground","i18n","search"]
 
 [[authors]]

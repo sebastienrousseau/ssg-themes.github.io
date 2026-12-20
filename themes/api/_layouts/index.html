@@ -5,14 +5,62 @@
   <div class="lu-shell hero-in">
     <p class="eyebrow"><span class="eyebrow-tag">{{hero_tag}}</span> {{hero_tagline}}</p>
     {{#if version_banner_text}}<div class="version-banner" role="status"><span class="version-banner-dot" aria-hidden="true"></span> {{version_banner_text}}</div>{{/if}}
+    {{#if hero_news}}<p class="hero-news-wrap"><a class="hero-news" href="{{hero_news_url}}"><span class="version-banner-dot" aria-hidden="true"></span> {{hero_news}}</a></p>{{/if}}
     <h1 id="hero-h" class="hero-h">{{headline}}</h1>
     <p class="hero-lead">{{lead}}</p>
     <p class="hero-actions">
       <a class="btn btn-primary" href="{{cta_primary_url}}">{{cta_primary}}</a>
       {{#if cta_secondary}}<a class="btn btn-quiet" href="{{cta_secondary_url}}">{{cta_secondary}}</a>{{/if}}
     </p>
+    {{#if req_tab_1}}<div class="console" role="group" aria-label="{{req_label}}">
+      <div class="console-bar">
+        <div class="tab-list" role="tablist" aria-label="{{req_label}}">
+          <button class="tab-btn" type="button" role="tab" id="req-tab-1" aria-selected="true" aria-controls="req-panel-1">{{req_tab_1}}</button>
+          {{#if req_tab_2}}<button class="tab-btn" type="button" role="tab" id="req-tab-2" aria-selected="false" tabindex="-1" aria-controls="req-panel-2">{{req_tab_2}}</button>{{/if}}
+          {{#if req_tab_3}}<button class="tab-btn" type="button" role="tab" id="req-tab-3" aria-selected="false" tabindex="-1" aria-controls="req-panel-3">{{req_tab_3}}</button>{{/if}}
+        </div>
+        {{#if req_copy}}<button class="console-copy" type="button" data-copy-panel data-label-copied="{{req_copied}}">{{req_copy}}</button>{{/if}}
+      </div>
+      <div class="tab-panel is-active" id="req-panel-1" role="tabpanel" tabindex="0" aria-labelledby="req-tab-1">
+        <pre class="console-code"><code>{{req_code_1}}</code></pre>
+      </div>
+      {{#if req_tab_2}}<div class="tab-panel" id="req-panel-2" role="tabpanel" tabindex="0" aria-labelledby="req-tab-2" hidden>
+        <pre class="console-code"><code>{{req_code_2}}</code></pre>
+      </div>{{/if}}
+      {{#if req_tab_3}}<div class="tab-panel" id="req-panel-3" role="tabpanel" tabindex="0" aria-labelledby="req-tab-3" hidden>
+        <pre class="console-code"><code>{{req_code_3}}</code></pre>
+      </div>{{/if}}
+      {{#if res_code}}<div class="console-res">
+        <p class="console-res-h"><span class="console-status">{{res_status}}</span> {{res_label}}</p>
+        <pre class="console-code" tabindex="0"><code>{{res_code}}</code></pre>
+      </div>{{/if}}
+    </div>{{/if}}
   </div>
 </section>
+
+{{#if steps_h}}<section class="band" aria-labelledby="steps-h">
+  <div class="lu-shell">
+    <h2 id="steps-h" class="band-h">{{steps_h}}</h2>
+    <p class="band-lead">{{steps_lead}}</p>
+    <ol class="steps">
+      {{#if s1_h}}<li class="step">
+        <h3 class="step-h">{{s1_h}}</h3>
+        <p>{{s1_body}}</p>
+        {{#if s1_code}}<pre class="step-code"><code>{{s1_code}}</code></pre>{{/if}}
+      </li>{{/if}}
+      {{#if s2_h}}<li class="step">
+        <h3 class="step-h">{{s2_h}}</h3>
+        <p>{{s2_body}}</p>
+        {{#if s2_code}}<pre class="step-code"><code>{{s2_code}}</code></pre>{{/if}}
+      </li>{{/if}}
+      {{#if s3_h}}<li class="step">
+        <h3 class="step-h">{{s3_h}}</h3>
+        <p>{{s3_body}}</p>
+        {{#if s3_code}}<pre class="step-code"><code>{{s3_code}}</code></pre>{{/if}}
+      </li>{{/if}}
+    </ol>
+  </div>
+</section>{{/if}}
 
 {{#if start_h}}<section class="band" aria-labelledby="start-h">
   <div class="lu-shell">
@@ -50,22 +98,42 @@
     <p class="band-lead">{{features_lead}}</p>
     <ul class="cards">
       {{#if f1_h}}<li class="card">
+        {{#if f1_tag}}<code class="card-tag">{{f1_tag}}</code>{{/if}}
         <h3 class="card-h">{{f1_h}}</h3>
         <p>{{f1_body}}</p>
       </li>{{/if}}
       {{#if f2_h}}<li class="card">
+        {{#if f2_tag}}<code class="card-tag">{{f2_tag}}</code>{{/if}}
         <h3 class="card-h">{{f2_h}}</h3>
         <p>{{f2_body}}</p>
       </li>{{/if}}
       {{#if f3_h}}<li class="card">
+        {{#if f3_tag}}<code class="card-tag">{{f3_tag}}</code>{{/if}}
         <h3 class="card-h">{{f3_h}}</h3>
         <p>{{f3_body}}</p>
       </li>{{/if}}
       {{#if f4_h}}<li class="card">
+        {{#if f4_tag}}<code class="card-tag">{{f4_tag}}</code>{{/if}}
         <h3 class="card-h">{{f4_h}}</h3>
         <p>{{f4_body}}</p>
       </li>{{/if}}
     </ul>
+  </div>
+</section>{{/if}}
+
+{{#if ref_h}}<section class="band" aria-labelledby="ref-h">
+  <div class="lu-shell">
+    <h2 id="ref-h" class="band-h">{{ref_h}}</h2>
+    <p class="band-lead">{{ref_lead}}</p>
+    <ul class="endpoints">
+      {{#if ep_1_path}}<li><a class="endpoint-row" href="{{ep_1_url}}"><span class="method method-{{ep_1_kind}}">{{ep_1_method}}</span> <code class="endpoint-path">{{ep_1_path}}</code> <span class="endpoint-desc">{{ep_1_desc}}</span></a></li>{{/if}}
+      {{#if ep_2_path}}<li><a class="endpoint-row" href="{{ep_2_url}}"><span class="method method-{{ep_2_kind}}">{{ep_2_method}}</span> <code class="endpoint-path">{{ep_2_path}}</code> <span class="endpoint-desc">{{ep_2_desc}}</span></a></li>{{/if}}
+      {{#if ep_3_path}}<li><a class="endpoint-row" href="{{ep_3_url}}"><span class="method method-{{ep_3_kind}}">{{ep_3_method}}</span> <code class="endpoint-path">{{ep_3_path}}</code> <span class="endpoint-desc">{{ep_3_desc}}</span></a></li>{{/if}}
+      {{#if ep_4_path}}<li><a class="endpoint-row" href="{{ep_4_url}}"><span class="method method-{{ep_4_kind}}">{{ep_4_method}}</span> <code class="endpoint-path">{{ep_4_path}}</code> <span class="endpoint-desc">{{ep_4_desc}}</span></a></li>{{/if}}
+      {{#if ep_5_path}}<li><a class="endpoint-row" href="{{ep_5_url}}"><span class="method method-{{ep_5_kind}}">{{ep_5_method}}</span> <code class="endpoint-path">{{ep_5_path}}</code> <span class="endpoint-desc">{{ep_5_desc}}</span></a></li>{{/if}}
+      {{#if ep_6_path}}<li><a class="endpoint-row" href="{{ep_6_url}}"><span class="method method-{{ep_6_kind}}">{{ep_6_method}}</span> <code class="endpoint-path">{{ep_6_path}}</code> <span class="endpoint-desc">{{ep_6_desc}}</span></a></li>{{/if}}
+    </ul>
+    {{#if ref_more}}<p class="band-more"><a href="{{ref_more_url}}">{{ref_more}}</a></p>{{/if}}
   </div>
 </section>{{/if}}
 
@@ -174,10 +242,36 @@
         <p>{{l3_body}}</p>
       </div>{{/if}}
     </div>
+    {{#if limits_more}}<p class="band-more"><a href="{{limits_more_url}}">{{limits_more}}</a></p>{{/if}}
   </div>
 </section>{{/if}}
 
-<section class="band" aria-labelledby="proof-h">
+{{#if rel_h}}<section class="band" aria-labelledby="rel-h">
+  <div class="lu-shell">
+    <h2 id="rel-h" class="band-h">{{rel_h}}</h2>
+    <p class="band-lead">{{rel_lead}}</p>
+    <div class="release-grid">
+      <article class="tile tile-release">
+        <p class="tile-kicker">{{rel_kicker}}</p>
+        <h3 class="tile-h"><span class="release-version">{{rel_version}}</span> <time class="release-date" datetime="{{rel_date}}">{{rel_date_label}}</time></h3>
+        <ul class="release-list">
+          {{#if rel_1}}<li>{{rel_1}}</li>{{/if}}
+          {{#if rel_2}}<li>{{rel_2}}</li>{{/if}}
+          {{#if rel_3}}<li>{{rel_3}}</li>{{/if}}
+        </ul>
+        <p class="tile-link"><a href="{{rel_url}}">{{rel_link}}</a></p>
+      </article>
+      {{#if status_h}}<article class="tile tile-status">
+        <p class="tile-kicker">{{status_kicker}}</p>
+        <h3 class="tile-h"><span class="status-dot" aria-hidden="true"></span> {{status_h}}</h3>
+        <p>{{status_body}}</p>
+        <p class="tile-link"><a href="{{status_url}}">{{status_link}}</a></p>
+      </article>{{/if}}
+    </div>
+  </div>
+</section>{{/if}}
+
+{{#if proof_h}}<section class="band" aria-labelledby="proof-h">
   <div class="lu-shell">
     <h2 id="proof-h" class="band-h">{{proof_h}}</h2>
     <p class="band-lead">{{proof_lead}}</p>
@@ -203,5 +297,14 @@
       <a class="btn btn-primary" href="{{cta_final_url}}">{{cta_final}}</a>
     </p>
   </div>
-</section>
+</section>{{else}}{{#if close_h}}<section class="band band-soft band-close" aria-labelledby="close-h">
+  <div class="lu-shell">
+    <h2 id="close-h" class="band-h">{{close_h}}</h2>
+    <p class="band-lead">{{close_lead}}</p>
+    <p class="band-cta">
+      <a class="btn btn-primary" href="{{cta_final_url}}">{{cta_final}}</a>
+      {{#if cta_final_2}}<a class="btn btn-quiet" href="{{cta_final_2_url}}">{{cta_final_2}}</a>{{/if}}
+    </p>
+  </div>
+</section>{{/if}}{{/if}}
 {{/block}}

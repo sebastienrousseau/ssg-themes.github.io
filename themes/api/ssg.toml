@@ -1,9 +1,9 @@
-# API: documentation site for a library with a playground, in
+# API: developer site for an HTTP API, with a reference and a playground, in
 # Luminous Blue. The sample is anonymous; base_url is overridden by
 # scripts/build.sh for the gallery.
 site_name = "Smalt"
 site_title = "API: a theme for API documentation with a playground"
-site_description = "Documentation theme in Luminous Blue for Smalt, a fictional library that checks markup documents and reports each fault with its line and column."
+site_description = "Developer site theme in Luminous Blue for Smalt, a fictional HTTP API that checks markup documents and returns each fault with its line, column and code."
 base_url = "https://example.com"
 language = "en-GB"
 

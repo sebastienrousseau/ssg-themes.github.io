@@ -1,26 +1,33 @@
 ---
-title: "Installer Smalt et contrôler un fichier | Smalt"
-description: "Ajoutez Smalt à un projet ou installez son outil en ligne de commande, contrôlez un fichier d’exemple, lisez le rapport et découvrez les limites par défaut."
-keywords: "installer smalt, contrôler un fichier, rapport d’erreurs"
+title: "Démarrage rapide : un premier appel à l’API | Smalt"
+description: "Créez une clé de test, installez le SDK Python ou utilisez cURL, envoyez un premier document à l’API Smalt et lisez les erreurs qu’elle renvoie."
+keywords: "démarrage smalt, clé d’api, première requête, sdk python"
 layout: "doc"
 language: "fr"
 translation_key: "getting-started"
-date: "2026-12-08"
+date: "2026-12-20"
 schema: "page"
 changefreq: "monthly"
-eyebrow: "Documentation"
-headline: "Démarrage rapide avec Smalt"
-lead: "Installez le contrôleur, lancez-le sur un fichier et lisez ce qu’il signale."
+eyebrow: "Premiers pas"
+headline: "Démarrage rapide"
+lead: "Créez une clé, envoyez un document et lisez le rapport. Comptez cinq minutes."
 prev_href: "/fr/"
 prev_label: "Accueil"
-next_href: "/fr/formats/"
-next_label: "Formats"
-toc_1: "Installation"
-toc_1_id: "install"
-toc_2: "Contrôler un fichier"
-toc_2_id: "first"
-toc_3: "Limites"
-toc_3_id: "limits"
+next_href: "/fr/guides/"
+next_label: "Guides"
+toc_1: "Créer une clé"
+toc_1_id: "key"
+toc_2: "Installer le SDK"
+toc_2_id: "install"
+toc_3: "Envoyer un contrôle"
+toc_3_id: "first"
+toc_4: "Lire la réponse"
+toc_4_id: "response"
+toc_5: "Et ensuite"
+toc_5_id: "next"
+crumb_ld: "true"
+crumb_home_path: "fr/"
+edit_url: "https://example.com/source/edit/main/docs/fr/getting-started.md"
 name: "Smalt"
 short_name: "Smalt"
 author: "Mainteneurs de Smalt"
@@ -32,27 +39,27 @@ copyright_year: "2026"
 img_origin: ""
 form_origin: ""
 favicon: ""
-logo: "/assets/logo.svg"
+logo: ""
 og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Page d’accueil du thème API, avec son bandeau bleu nuit et ses ondes bleues"
+og_image_alt: "Accueil du thème API : un bandeau bleu nuit avec une première requête cURL et sa réponse JSON"
 org_type: "Organization"
 org_name: "Mainteneurs de Smalt"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Smalt"
-software_description: "Une bibliothèque d’exemple fictive qui contrôle les documents balisés avant leur entrée dans une chaîne de traitement et signale chaque erreur avec sa ligne et sa colonne, depuis le code, un terminal ou le navigateur."
-software_language: "Rust"
-software_platforms: "Linux, macOS, Windows, WebAssembly"
+software_name: "SDK Python de Smalt"
+software_description: "La bibliothèque cliente de Smalt, une API HTTP d’exemple fictive qui contrôle les documents balisés et renvoie chaque erreur avec sa ligne, sa colonne et un code stable."
+software_language: "Python"
+software_platforms: "Python 3.10+"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
-software_version: "1.0.0"
-app_name: "Smalt CLI"
-app_path: "fr/getting-started/"
-app_os: "Linux, macOS, Windows"
+software_version: "1.4.0"
+app_name: ""
+app_path: ""
+app_os: ""
 lang_1_label: "English"
 lang_1_code: "en"
 lang_1_url: "/"
@@ -80,75 +87,152 @@ label_toc: "Sur cette page"
 label_copy_md: "Copier en Markdown"
 label_copy_md_title: "Copier cette page en Markdown"
 label_copied: "Copié"
+label_copy_code: "Copier"
+label_updated: "Dernière mise à jour :"
+label_edit: "Modifier cette page"
+label_report: "Signaler un problème"
+report_url: "https://example.com/source/issues/new"
+doc_badge_label: "Version de l’API"
+doc_badge: "2026-11-01"
 label_llms_title: "Index de la documentation pour les agents IA"
 llms_url: "/llms.txt"
 nav_home: "Accueil"
 nav_1_label: "Premiers pas"
 nav_1_url: "/fr/getting-started/"
-nav_2_label: "Bac à sable"
-nav_2_url: "/fr/playground/"
-nav_3_label: "Formats"
+nav_1_cur: " aria-current=\"page\""
+nav_2_label: "Guides"
+nav_2_url: "/fr/guides/"
+nav_2_cur: ""
+nav_3_label: "Concepts"
 nav_3_url: "/fr/formats/"
-nav_4_label: ""
-nav_4_url: ""
-nav_cta_label: "Code source"
-nav_cta_url: "https://example.com/source/"
-side_1_label: "Premiers pas"
+nav_3_cur: ""
+nav_4_label: "Référence"
+nav_4_url: "/fr/reference/"
+nav_4_cur: ""
+nav_5_label: "Nouveautés"
+nav_5_url: "/fr/changelog/"
+nav_5_cur: ""
+nav_cta_label: "Obtenir une clé"
+nav_cta_url: "/fr/getting-started/#key"
+side_1_label: "Démarrage rapide"
 side_1_url: "/fr/getting-started/"
-side_2_label: "Formats"
-side_2_url: "/fr/formats/"
-side_3_label: "Bac à sable"
-side_3_url: "/fr/playground/"
-foot_1_label: "Premiers pas"
-foot_1_url: "/fr/getting-started/"
-foot_2_label: "Formats"
-foot_2_url: "/fr/formats/"
-foot_3_label: "Bac à sable"
-foot_3_url: "/fr/playground/"
-foot_4_label: "Licence"
-foot_4_url: "/fr/licence/"
-footer_note: "Smalt est une bibliothèque de contrôle fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
 side_1_cur: " aria-current=\"page\""
+side_2_label: "Guides"
+side_2_url: "/fr/guides/"
 side_2_cur: ""
+side_3_label: "Authentification"
+side_3_url: "/fr/authentication/"
 side_3_cur: ""
+side_4_label: "Erreurs et limites de débit"
+side_4_url: "/fr/errors/"
+side_4_cur: ""
+side_5_label: "Bac à sable"
+side_5_url: "/fr/playground/"
+side_5_cur: ""
+side_6_label: "Concepts"
+side_6_url: "/fr/formats/"
+side_6_cur: ""
+side_7_label: "Référence de l’API"
+side_7_url: "/fr/reference/"
+side_7_cur: ""
+side_8_label: "Nouveautés"
+side_8_url: "/fr/changelog/"
+side_8_cur: ""
+side_9_label: "État du service"
+side_9_url: "/fr/status/"
+side_9_cur: ""
+foot_1_label: "Démarrage rapide"
+foot_1_url: "/fr/getting-started/"
+foot_2_label: "Guides"
+foot_2_url: "/fr/guides/"
+foot_3_label: "Concepts"
+foot_3_url: "/fr/formats/"
+foot_4_label: "Référence de l’API"
+foot_4_url: "/fr/reference/"
+foot_5_label: "Nouveautés"
+foot_5_url: "/fr/changelog/"
+fc2_h: "Ressources"
+fc2_1_label: "État du service"
+fc2_1_url: "/fr/status/"
+fc2_2_label: "Bac à sable"
+fc2_2_url: "/fr/playground/"
+fc2_3_label: "Erreurs et limites"
+fc2_3_url: "/fr/errors/"
+fc3_h: "Mentions légales"
+fc3_1_label: "Licence"
+fc3_1_url: "/fr/licence/"
+fc3_2_label: "Politique de sécurité"
+fc3_2_url: "/.well-known/security.txt"
+footer_note: "Smalt est une API HTTP fictive qui sert à présenter ce thème : aucune requête de ces pages n’atteint un vrai service. Le contenu d’exemple est publié sous licence MIT."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-<h2 id="install">Installation</h2>
+<h2 id="key">Créer une clé</h2>
 
-Ajoutez Smalt à un projet Rust :
-
-```toml
-[dependencies]
-smalt = "1.0"
-```
-
-Ou installez l’outil en ligne de commande pour contrôler des fichiers dans un terminal ou une tâche de CI :
+Ouvrez **Clés d’API** dans votre compte Smalt et créez une clé de test. Les clés de test commencent par `smalt_test_`, effectuent exactement les mêmes contrôles qu’une clé de production et ne sont jamais facturées. Rangez la clé dans une variable d’environnement plutôt que dans le code :
 
 ```bash
-cargo install smalt-cli
+export SMALT_API_KEY="smalt_test_your_key_here"
 ```
 
-<h2 id="first">Contrôler un fichier</h2>
+Cette clé est fictive : Smalt est une API d’exemple et aucune clé de ce site ne fonctionne ailleurs.
 
-Donnez à Smalt un document qui contient une erreur. Ici, l’élément `to` n’est jamais fermé :
+<h2 id="install">Installer le SDK</h2>
 
-```rust
-let report = smalt::check("<note><to>Ada</note>");
-for fault in report.faults() {
-    println!("{}", fault);
+Le SDK Python couvre chaque point d’accès et lit `SMALT_API_KEY` à votre place. Il demande Python 3.10 ou plus récent.
+
+```bash
+pip install smalt
+```
+
+Vous pouvez vous en passer : chaque point d’accès parle HTTPS avec des corps JSON, donc cURL ou n’importe quel client HTTP fait l’affaire.
+
+<h2 id="first">Envoyer un contrôle</h2>
+
+Envoyez un document qui contient une faute. Ici, `<to>` n’est jamais fermé :
+
+```bash
+curl https://api.example.com/v1/checks \
+  -H "Authorization: Bearer $SMALT_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{"document": "<note><to>Ada</note>"}'
+```
+
+La même requête avec le SDK :
+
+```python
+import smalt
+
+client = smalt.Client()
+check = client.checks.create(document="<note><to>Ada</note>")
+print(check.ok)
+```
+
+<h2 id="response">Lire la réponse</h2>
+
+Un contrôle qui s’exécute renvoie `200 OK`, même si le document est cassé. Le champ `ok` dit s’il est bien formé, et `faults` explique pourquoi il ne l’est pas :
+
+```json
+{
+  "id": "chk_7Qm2vX",
+  "object": "check",
+  "ok": false,
+  "faults": [
+    {
+      "code": "mismatch",
+      "line": 1,
+      "column": 14,
+      "message": "</note> ne ferme pas <to>"
+    }
+  ]
 }
 ```
 
-Chaque erreur s’affiche sous la forme `ligne:colonne code message` : la sortie désigne directement la balise fautive. Commencez par un fichier assez court pour être lu d’un coup d’œil, puis passez aux fichiers que votre chaîne reçoit vraiment.
+L’erreur se trouve en colonne 14, là où `</note>` arrive alors que `<to>` est encore ouvert. Collez le même document dans le [bac à sable](/fr/playground/) pour voir le même code et la même position sans envoyer de requête.
 
-<h2 id="limits">Limites</h2>
+<h2 id="next">Et ensuite</h2>
 
-Les valeurs par défaut sont pensées pour des fichiers que vous n’avez pas écrits. Ne levez une limite que pour une entrée de confiance.
-
-| Limite | Par défaut | Ce qu’elle protège |
-| :--- | :--- | :--- |
-| Profondeur | 256 | La pile, contre les imbrications profondes |
-| Taille | 64 Mo | La mémoire, contre les fichiers démesurés |
-| Entités | Désactivées | La mémoire, contre l’expansion d’entités |
+- [Authentifiez-vous](/fr/authentication/) avec une clé de production et renouvelez-la sans risque.
+- [Gérez les erreurs et les limites de débit](/fr/errors/) avant d’envoyer du vrai trafic.
+- Parcourez chaque point d’accès dans la [référence de l’API](/fr/reference/).
