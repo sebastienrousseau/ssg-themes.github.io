@@ -1,5 +1,6 @@
 /*!
- * Prism — financial-infrastructure marketing theme for Static Site Generator (SSG).
+ * Scientific-library theme for Static Site Generator (SSG): paper, ink and
+ * one teal accent, serif display type, figures and MathML.
  *
  * Token contract
  * --------------
@@ -29,30 +30,27 @@
 @layer reset, tokens, base, layout, components, utilities;
 
 @layer tokens {
-  /* Light — the default, and what an unstamped `prefers-color-scheme:
-     light` viewer sees. */
+  /* Light: paper and ink, the default, and what an unstamped
+     `prefers-color-scheme: light` viewer sees. One accent, a deep teal;
+     the plot colours are gated as non-text marks (3:1) and the syntax
+     colours as text (7:1) on the notebook surface. */
   :root,
   :root[data-theme="light"] {
-    --bg: #fafafa;
-    --bg-soft: #f4f4f5;
-    --surface: #ffffff;
-    --surface-soft: #f4f4f5;
-
-    --ink: #141416;
-    --ink-soft: #3f3f46;
-    --ink-muted: #52525b;
-
-    --accent: #9b1c26;
-    --accent-hover: #7f1620;
+    --bg: #f7f5ef;
+    --bg-soft: #efebe1;
+    --surface: #fffdf8;
+    --surface-soft: #f1ede3;
+    --ink: #16191d;
+    --ink-soft: #33383f;
+    --ink-muted: #434950;
+    --accent: #0a5560;
+    --accent-hover: #073f47;
     --accent-ink: #ffffff;
-    --accent-soft: #fde8ea;
-    --on-accent-soft: #7f1620;
-
-    --line: #71717a;
-    --line-soft: #e4e4e7;
-    --focus: #c62834;
-
-    /* Semantic tints: a text token on a soft ground, each pair gated. */
+    --accent-soft: #d9ecea;
+    --on-accent-soft: #073f47;
+    --line: #6f747a;
+    --line-soft: #dcd6c8;
+    --focus: #0a7380;
     --green-text: #1b4332;
     --green-soft: #e6f2ec;
     --green: #2d6a4f;
@@ -62,8 +60,19 @@
     --gold-soft: #f7f0e1;
     --burgundy-text: #6b1d2f;
     --burgundy-soft: #f8ecef;
-
-    /* The dark surfaces, the same in both schemes. */
+    --plot-bar: #2f7d8c;
+    --plot-curve: #4a1675;
+    --plot-grid: #e3ddd0;
+    --plot-ink: #434950;
+    --syn-keyword: #8a1f5c;
+    --syn-function: #0a5560;
+    --syn-string: #6e4300;
+    --syn-number: #1a5629;
+    --syn-comment: #4a4f56;
+    --topbar-solid: #f7f5ef;
+    --topbar-ink: #16191d;
+    --topbar-ink-soft: #33383f;
+    --topbar-rule: #dcd6c8;
     --hero-bg: #0c1a22;
     --hero-surface: #14232c;
     --hero-ink: #ffffff;
@@ -73,12 +82,6 @@
     --hero-clay: #c7f3ff;
     --hero-gold: #c7f3ff;
     --hero-stage: rgb(31 31 35 / 55%);
-
-    /* Icon-badge gradient stops. Tokens rather than literals inside the
-       component rule, so `scripts/contrast.py` can hold the white glyph
-       they carry to WCAG 1.4.11 (3:1) against the *lightest* stop — the
-       one that decides whether the icon is visible. Two of these were
-       hand-picked at 2.5:1 before the gate covered them. */
     --badge-ink: #ffffff;
     --badge-blue-from: #9b1c26;
     --badge-blue-to: #b8232f;
@@ -92,8 +95,6 @@
     --badge-burgundy-to: #8d2840;
     --badge-navy-from: #0c1a22;
     --badge-navy-to: #0b5e75;
-
-    /* Code window. */
     --code-bg: #0c0c0e;
     --code-bar: #18181b;
     --code-plain: #f4f4f5;
@@ -103,37 +104,31 @@
     --code-comment: #b4b4bc;
     --code-property: #c7f3ff;
     --code-number: #86efac;
-
-    --shadow-sm: 0 1px 3px rgb(20 20 22 / 8%);
-    --shadow-md: 0 12px 32px -12px rgb(20 20 22 / 22%);
-    --shadow-lg: 0 30px 60px -24px rgb(20 20 22 / 35%);
-
+    --shadow-sm: 0 1px 2px rgb(22 25 29 / 6%);
+    --shadow-md: 0 1px 2px rgb(22 25 29 / 6%);
+    --shadow-lg: 0 1px 2px rgb(22 25 29 / 6%);
     color-scheme: light;
   }
 
-  /* Dark — redefine tokens only. Guarded so an explicit light choice
-     still wins on a dark OS. */
+  /* Dark: a blackboard slate. Tokens only. Guarded so an explicit light
+     choice still wins on a dark OS. */
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --bg: #0c0c0e;
-      --bg-soft: #111113;
-      --surface: #18181b;
-      --surface-soft: #202024;
-
-      --ink: #fafafa;
-      --ink-soft: #d4d4d8;
-      --ink-muted: #b4b4bc;
-
-      --accent: #7fe3ff;
-      --accent-hover: #b8efff;
-      --accent-ink: #141416;
-      --accent-soft: #0a3340;
-      --on-accent-soft: #d6f7ff;
-
-      --line: #71717a;
-      --line-soft: #27272a;
-      --focus: #00cfff;
-
+      --bg: #0e1316;
+      --bg-soft: #12191d;
+      --surface: #162026;
+      --surface-soft: #1c272e;
+      --ink: #eef1ec;
+      --ink-soft: #d2d9d4;
+      --ink-muted: #b9c3be;
+      --accent: #86d7cc;
+      --accent-hover: #b0e7df;
+      --accent-ink: #0e1316;
+      --accent-soft: #123a3a;
+      --on-accent-soft: #c9f2ec;
+      --line: #7f8c92;
+      --line-soft: #2a363c;
+      --focus: #86d7cc;
       --green-text: #a7dcc1;
       --green-soft: #173628;
       --green: #6cc39a;
@@ -143,7 +138,19 @@
       --gold-soft: #3a2f14;
       --burgundy-text: #f0a9b8;
       --burgundy-soft: #3d1a23;
-
+      --plot-bar: #4fb3a6;
+      --plot-curve: #f2d750;
+      --plot-grid: #24313a;
+      --plot-ink: #b9c3be;
+      --syn-keyword: #f2a7cf;
+      --syn-function: #86d7cc;
+      --syn-string: #f0c98a;
+      --syn-number: #a6e3a1;
+      --syn-comment: #b0bab5;
+      --topbar-solid: #0e1316;
+      --topbar-ink: #eef1ec;
+      --topbar-ink-soft: #d2d9d4;
+      --topbar-rule: #2a363c;
       --hero-bg: #0c1a22;
       --hero-surface: #14232c;
       --hero-ink: #ffffff;
@@ -153,12 +160,6 @@
       --hero-clay: #c7f3ff;
       --hero-gold: #c7f3ff;
       --hero-stage: rgb(31 31 35 / 55%);
-
-      /* Icon-badge gradient stops. Tokens rather than literals inside the
-         component rule, so `scripts/contrast.py` can hold the white glyph
-         they carry to WCAG 1.4.11 (3:1) against the *lightest* stop — the
-         one that decides whether the icon is visible. Two of these were
-         hand-picked at 2.5:1 before the gate covered them. */
       --badge-ink: #ffffff;
       --badge-blue-from: #9b1c26;
       --badge-blue-to: #b8232f;
@@ -172,7 +173,6 @@
       --badge-burgundy-to: #8d2840;
       --badge-navy-from: #0c1a22;
       --badge-navy-to: #0b5e75;
-
       --code-bg: #0c0c0e;
       --code-bar: #18181b;
       --code-plain: #f4f4f5;
@@ -182,36 +182,30 @@
       --code-comment: #b4b4bc;
       --code-property: #c7f3ff;
       --code-number: #86efac;
-
-      --shadow-sm: 0 1px 3px rgb(0 0 0 / 55%);
-      --shadow-md: 0 12px 32px -12px rgb(0 0 0 / 70%);
-      --shadow-lg: 0 30px 60px -24px rgb(0 0 0 / 80%);
-
+      --shadow-sm: none;
+      --shadow-md: none;
+      --shadow-lg: none;
       color-scheme: dark;
     }
   }
 
   /* The toggle wins in both directions. */
   :root[data-theme="dark"] {
-    --bg: #0c0c0e;
-    --bg-soft: #111113;
-    --surface: #18181b;
-    --surface-soft: #202024;
-
-    --ink: #fafafa;
-    --ink-soft: #d4d4d8;
-    --ink-muted: #b4b4bc;
-
-    --accent: #7fe3ff;
-    --accent-hover: #b8efff;
-    --accent-ink: #141416;
-    --accent-soft: #0a3340;
-    --on-accent-soft: #d6f7ff;
-
-    --line: #71717a;
-    --line-soft: #27272a;
-    --focus: #00cfff;
-
+    --bg: #0e1316;
+    --bg-soft: #12191d;
+    --surface: #162026;
+    --surface-soft: #1c272e;
+    --ink: #eef1ec;
+    --ink-soft: #d2d9d4;
+    --ink-muted: #b9c3be;
+    --accent: #86d7cc;
+    --accent-hover: #b0e7df;
+    --accent-ink: #0e1316;
+    --accent-soft: #123a3a;
+    --on-accent-soft: #c9f2ec;
+    --line: #7f8c92;
+    --line-soft: #2a363c;
+    --focus: #86d7cc;
     --green-text: #a7dcc1;
     --green-soft: #173628;
     --green: #6cc39a;
@@ -221,7 +215,19 @@
     --gold-soft: #3a2f14;
     --burgundy-text: #f0a9b8;
     --burgundy-soft: #3d1a23;
-
+    --plot-bar: #4fb3a6;
+    --plot-curve: #f2d750;
+    --plot-grid: #24313a;
+    --plot-ink: #b9c3be;
+    --syn-keyword: #f2a7cf;
+    --syn-function: #86d7cc;
+    --syn-string: #f0c98a;
+    --syn-number: #a6e3a1;
+    --syn-comment: #b0bab5;
+    --topbar-solid: #0e1316;
+    --topbar-ink: #eef1ec;
+    --topbar-ink-soft: #d2d9d4;
+    --topbar-rule: #2a363c;
     --hero-bg: #0c1a22;
     --hero-surface: #14232c;
     --hero-ink: #ffffff;
@@ -231,12 +237,6 @@
     --hero-clay: #c7f3ff;
     --hero-gold: #c7f3ff;
     --hero-stage: rgb(31 31 35 / 55%);
-
-    /* Icon-badge gradient stops. Tokens rather than literals inside the
-       component rule, so `scripts/contrast.py` can hold the white glyph
-       they carry to WCAG 1.4.11 (3:1) against the *lightest* stop — the
-       one that decides whether the icon is visible. Two of these were
-       hand-picked at 2.5:1 before the gate covered them. */
     --badge-ink: #ffffff;
     --badge-blue-from: #9b1c26;
     --badge-blue-to: #b8232f;
@@ -250,7 +250,6 @@
     --badge-burgundy-to: #8d2840;
     --badge-navy-from: #0c1a22;
     --badge-navy-to: #0b5e75;
-
     --code-bg: #0c0c0e;
     --code-bar: #18181b;
     --code-plain: #f4f4f5;
@@ -260,50 +259,58 @@
     --code-comment: #b4b4bc;
     --code-property: #c7f3ff;
     --code-number: #86efac;
-
-    --shadow-sm: 0 1px 3px rgb(0 0 0 / 55%);
-    --shadow-md: 0 12px 32px -12px rgb(0 0 0 / 70%);
-    --shadow-lg: 0 30px 60px -24px rgb(0 0 0 / 80%);
-
+    --shadow-sm: none;
+    --shadow-md: none;
+    --shadow-lg: none;
     color-scheme: dark;
   }
 
   :root {
-    /* A fluid scale, so 200% zoom and 320px both stay on the ramp. */
-    --step--1: clamp(0.86rem, 0.83rem + 0.16vw, 0.95rem);
-    --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.13rem);
-    --step-1: clamp(1.2rem, 1.12rem + 0.4vw, 1.45rem);
-    --step-2: clamp(1.5rem, 1.34rem + 0.8vw, 2rem);
-    --step-3: clamp(1.9rem, 1.6rem + 1.5vw, 2.9rem);
-    --step-4: clamp(2.3rem, 1.8rem + 2.6vw, 4rem);
+    /* A fluid scale, so 200% zoom and 320px both stay on the ramp. Display
+       sizes land on 32, 40 and 48px at desktop widths; body is 17px. */
+    --step--1: clamp(0.875rem, 0.85rem + 0.1vw, 0.9375rem);
+    --step-0: clamp(1rem, 0.97rem + 0.15vw, 1.0625rem);
+    --step-1: clamp(1.1875rem, 1.12rem + 0.3vw, 1.3125rem);
+    --step-2: clamp(1.5rem, 1.34rem + 0.6vw, 2rem);
+    --step-3: clamp(1.75rem, 1.45rem + 1.2vw, 2.5rem);
+    --step-4: clamp(2.125rem, 1.6rem + 2.2vw, 3rem);
 
-    --measure: 68ch;
+    --measure: 45.875rem;
     --radius: 12px;
-    --radius-lg: 18px;
-    --gap: clamp(1rem, 0.8rem + 1vw, 1.75rem);
-    --section-y: clamp(3rem, 2rem + 5vw, 6.5rem);
+    --radius-lg: 20px;
+    --gap: 20px;
+    --section-y: clamp(3.5rem, 2.5rem + 5vw, 7rem);
 
-    /* skeletonic's topbar: the navy masthead, in both schemes. */
-    --topbar-height: 4.25rem;
-    --topbar-max-width: 78rem;
+    /* skeletonic's topbar: the page's own paper, with a hairline rule. */
+    --topbar-height: 4rem;
+    --topbar-max-width: 66.75rem;
     --topbar-gutter: 1rem;
-    --topbar-bg: #211932;
-    --topbar-fg: var(--hero-ink);
-    --topbar-line: var(--hero-line);
-    --topbar-muted: var(--hero-ink-soft);
-    --topbar-link-color: var(--hero-ink-soft);
-    --topbar-link-hover: var(--hero-ink);
-    --topbar-brand-weight: 800;
+    --topbar-bg: var(--topbar-solid);
+    --topbar-fg: var(--topbar-ink);
+    --topbar-line: var(--topbar-rule);
+    --topbar-muted: var(--topbar-ink-soft);
+    --topbar-link-color: var(--topbar-ink-soft);
+    --topbar-link-hover: var(--topbar-ink);
+    --topbar-brand-weight: 600;
     --topbar-font: var(--font-sans);
-    --topbar-font-size: var(--step--1);
-    --topbar-font-weight: 600;
-    --topbar-radius: 10px;
-    --topbar-control-bg: var(--hero-surface);
-    --topbar-control-fg: var(--hero-ink);
-    --topbar-control-border: var(--hero-line);
+    --topbar-font-size: 0.9375rem;
+    --topbar-font-weight: 500;
+    --topbar-radius: 980px;
+    --topbar-control-bg: var(--surface);
+    --topbar-control-fg: var(--ink);
+    --topbar-control-border: var(--line);
+    --topbar-cta-bg: var(--accent);
+    --topbar-cta-fg: var(--accent-ink);
 
     --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
       "Helvetica Neue", Arial, sans-serif;
+    /* Book faces shipped with the operating system: Iowan Old Style and
+       Palatino on Apple systems, Palatino Linotype on Windows, P052 and
+       URW Palladio on Linux. No web font is downloaded. */
+    --font-serif: "Iowan Old Style", "Palatino Linotype", Palatino, P052,
+      "URW Palladio L", "Book Antiqua", Georgia, serif;
+    --font-math: "STIX Two Math", "Cambria Math", "Latin Modern Math", math,
+      var(--font-serif);
     --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
       "Liberation Mono", monospace;
   }
@@ -1690,32 +1697,33 @@
 /* ---------------------------------------------------------------------
    Wide colour (Display P3).
 
-   Only the chromatic tokens are restated, and only where the display can
-   show more. Each keeps its luminance and gains more chroma: a fifth in
-   light mode, about a tenth in dark mode, where a fifth would leave the
-   P3 gamut. Contrast is unchanged: scripts/contrast.py in ssg-themes
-   checks these values against the same thresholds as the sRGB ones.
+   Only the teal accent is restated, and only where the display can show
+   more. Each value keeps the luminance of its sRGB token exactly (the
+   chroma is scaled in linear light around that luminance) and gains a
+   fifth more chroma in light mode and a tenth in dark mode, so contrast
+   is unchanged; scripts/contrast.py checks these values against the same
+   thresholds as the sRGB ones.
    --------------------------------------------------------------------- */
 @media (color-gamut: p3) {
   :root,
   :root[data-theme="light"] {
-    --accent: color(display-p3 0.5927 0.1040 0.1179);
-    --accent-hover: color(display-p3 0.4854 0.0814 0.1027);
-    --focus: color(display-p3 0.7575 0.1498 0.1657);
+    --accent: color(display-p3 0.0826 0.3331 0.3825);
+    --accent-hover: color(display-p3 0.0568 0.2469 0.2830);
+    --focus: color(display-p3 0.1106 0.4507 0.5096);
   }
 
   @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-      --accent: color(display-p3 0.5647 0.8845 0.9987);
-      --accent-hover: color(display-p3 0.7519 0.9337 0.9992);
-      --focus: color(display-p3 0.3017 0.8041 0.9978);
+      --accent: color(display-p3 0.5752 0.8397 0.8009);
+      --accent-hover: color(display-p3 0.7201 0.9033 0.8752);
+      --focus: color(display-p3 0.5752 0.8397 0.8009);
     }
   }
 
   :root[data-theme="dark"] {
-    --accent: color(display-p3 0.5647 0.8845 0.9987);
-    --accent-hover: color(display-p3 0.7519 0.9337 0.9992);
-    --focus: color(display-p3 0.3017 0.8041 0.9978);
+    --accent: color(display-p3 0.5752 0.8397 0.8009);
+    --accent-hover: color(display-p3 0.7201 0.9033 0.8752);
+    --focus: color(display-p3 0.5752 0.8397 0.8009);
   }
 }
 
@@ -2333,7 +2341,7 @@ main h1 {
 }
 
 main h1:lang(en, fr) {
-  letter-spacing: -.026em;
+  letter-spacing: -.012em;
 }
 
 main :is(.lead, .hero-lead) {
@@ -2418,3 +2426,888 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .entropy-bars i:nth-child(4n+2) { block-size: 55%; }
 .entropy-bars i:nth-child(5n+3) { block-size: 93%; }
 .entropy-bars i:nth-child(7) { block-size: 62%; }
+
+/* =====================================================================
+   Science: the research-library design.
+
+   Paper and ink, one teal accent, serif display type, and the parts a
+   scientific library is judged by: a figure with a caption, notebook
+   cells, MathML, a sample-labelled benchmark table, reproducibility
+   facts and a citation block. The home page prints the new markup only
+   when its keys are set; the type, masthead, page header and card
+   restyle below apply to every page.
+   ===================================================================== */
+@layer base {
+  body {
+    font-size: var(--step-0);
+    line-height: 1.6;
+    letter-spacing: -0.011em;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-serif);
+    font-weight: 600;
+    letter-spacing: -0.005em;
+    line-height: 1.1;
+  }
+
+  h3 {
+    line-height: 1.25;
+  }
+
+  math {
+    font-family: var(--font-math);
+  }
+
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+
+  th {
+    font-weight: 600;
+  }
+}
+
+@layer layout {
+  /* 1068px bands and a 734px reading measure. */
+  .container {
+    width: min(100% - 2rem, 66.75rem);
+  }
+}
+
+@layer utilities {
+  .narrow {
+    width: min(100% - 2rem, 45.875rem);
+  }
+}
+
+@layer components {
+  /* ---- masthead: the page's own paper, translucent where supported ---- */
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .topbar {
+      --topbar-bg: color-mix(in srgb, var(--topbar-solid) 90%, transparent);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+    }
+  }
+
+  /* Not Baseline, so the opaque bar stays the default and this only
+     removes the blur for those who asked. */
+  @media (prefers-reduced-transparency: reduce) {
+    .topbar {
+      --topbar-bg: var(--topbar-solid);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+
+  .brand-word {
+    font-family: var(--font-serif);
+    font-size: 1.375rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .brand-dot {
+    color: var(--accent);
+  }
+
+  .topbar-actions:has(.topbar-cta) {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+  }
+
+  .topbar-icon {
+    display: inline-grid;
+    place-items: center;
+    inline-size: 2.75rem;
+    block-size: 2.75rem;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--surface);
+    color: var(--ink);
+  }
+
+  .topbar-icon svg {
+    inline-size: 1.125rem;
+    block-size: 1.125rem;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .topbar-icon:hover {
+    color: var(--accent);
+  }
+
+  .topbar .topbar-cta {
+    gap: 0.5rem;
+  }
+
+  .topbar-version {
+    padding-inline-start: 0.5rem;
+    border-inline-start: 1px solid currentColor;
+    font-family: var(--font-mono);
+    font-size: 0.8125rem;
+    font-weight: 500;
+  }
+
+  @media (max-width: 63.999em) {
+    .topbar-actions:has(.topbar-cta) {
+      flex-wrap: wrap;
+    }
+
+    .topbar-actions:has(.topbar-cta) > .topbar-cta {
+      flex: 1 1 100%;
+      justify-content: center;
+    }
+  }
+
+  /* ---- page header: a title block on paper, closed by a rule ---- */
+  .page-hero {
+    background: var(--bg);
+    color: var(--ink);
+    padding-block: clamp(3rem, 2rem + 4vw, 5.5rem) clamp(2rem, 1.5rem + 2vw, 3rem);
+    border-block-end: 1px solid var(--line-soft);
+  }
+
+  .page-hero .hero-slope {
+    display: none;
+  }
+
+  .page-hero .hero-copy h1 {
+    color: var(--ink);
+    font-size: var(--step-4);
+    max-inline-size: 20ch;
+  }
+
+  .page-hero .eyebrow-hero {
+    color: var(--accent);
+  }
+
+  .page-hero .hero-lead {
+    color: var(--ink-soft);
+    max-width: 52ch;
+  }
+
+  .page-hero :focus-visible {
+    outline-color: var(--focus);
+  }
+
+  /* ---- shared restyle: flat surfaces, sentence-case labels ---- */
+  .eyebrow {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-transform: none;
+  }
+
+  .card {
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-lg);
+    box-shadow: none;
+  }
+
+  .btn {
+    border-radius: 980px;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  .footer-cols h2 {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+  }
+
+  /* Equations in prose: display maths, numbered at the right. */
+  .sci-equation {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem 1.25rem;
+    border-inline-start: 3px solid var(--accent);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    background: var(--surface);
+  }
+
+  .sci-equation math {
+    font-size: 1.25rem;
+  }
+
+  .sci-eqno {
+    color: var(--ink-muted);
+    font-family: var(--font-serif);
+  }
+
+  /* ---- home: hero with Figure 1 ---- */
+  main {
+    counter-reset: sci;
+  }
+
+  .sci-hero {
+    padding-block: clamp(2.5rem, 1.5rem + 4vw, 5rem) clamp(3rem, 2rem + 4vw, 5.5rem);
+    border-block-end: 1px solid var(--line-soft);
+  }
+
+  .sci-hero-grid {
+    display: grid;
+    gap: clamp(2rem, 1rem + 3vw, 3.5rem);
+    align-items: center;
+  }
+
+  @media (min-width: 60rem) {
+    .sci-hero-grid {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    }
+  }
+
+  .sci-hero-copy {
+    display: grid;
+    gap: 1.25rem;
+    min-width: 0;
+  }
+
+  .sci-hero-copy h1 {
+    font-size: var(--step-4);
+    line-height: 1.08;
+    max-inline-size: 18ch;
+    overflow-wrap: anywhere;
+  }
+
+  .sci-hero-copy .lead {
+    max-width: 40ch;
+  }
+
+  .sci-release {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.25rem 0.75rem;
+    color: var(--ink-muted);
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  .sci-version {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding-inline: 0.875rem;
+    border: 1px solid var(--line);
+    border-radius: 980px;
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    text-decoration: none;
+  }
+
+  .sci-version:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  /* Install: tabs over one command and its copy button. */
+  .sci-install {
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius);
+    background: var(--surface);
+    min-width: 0;
+  }
+
+  .sci-tablist {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    padding-inline: 0.5rem;
+    border-block-end: 1px solid var(--line-soft);
+  }
+
+  html.no-js .sci-tablist {
+    display: none;
+  }
+
+  .sci-tab {
+    min-height: 2.75rem;
+    padding: 0.5rem 0.75rem;
+    border: 0;
+    border-block-end: 2px solid transparent;
+    background: none;
+    color: var(--ink-muted);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .sci-tab[aria-selected="true"] {
+    border-block-end-color: var(--accent);
+    color: var(--ink);
+  }
+
+  .sci-tab:hover {
+    color: var(--ink);
+  }
+
+  .sci-tabpanel {
+    padding: 0.5rem 0.5rem 0.5rem 1rem;
+  }
+
+  .sci-tabpanel-label {
+    display: none;
+  }
+
+  html.no-js .sci-tabpanel-label {
+    display: block;
+    padding-block-start: 0.5rem;
+    color: var(--ink-muted);
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+
+  .sci-command {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .sci-command pre {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--ink);
+    font-size: 0.9375rem;
+  }
+
+  .sci-command pre::before {
+    content: "$ " / "";
+    color: var(--ink-muted);
+  }
+
+  .sci-copy {
+    flex: none;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--line);
+    border-radius: 980px;
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .sci-copy:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  html.no-js .sci-copy {
+    display: none;
+  }
+
+  /* Figure 1: an SVG plot drawn from the page's own front matter. */
+  .sci-figure {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0;
+    padding: clamp(1rem, 0.75rem + 1vw, 1.5rem);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    min-width: 0;
+  }
+
+  .sci-figure figcaption,
+  .sci-bench figcaption {
+    color: var(--ink-soft);
+    font-family: var(--font-serif);
+    font-size: 0.9375rem;
+    line-height: 1.5;
+  }
+
+  .plot {
+    inline-size: 100%;
+    block-size: auto;
+  }
+
+  .plot-grid {
+    stroke: var(--plot-grid);
+    stroke-width: 1;
+  }
+
+  .plot-axis {
+    stroke: var(--line);
+    stroke-width: 1.25;
+  }
+
+  .plot-bar {
+    fill: var(--plot-bar);
+  }
+
+  .plot-curve {
+    fill: none;
+    stroke: var(--plot-curve);
+    stroke-width: 2.5;
+    stroke-linejoin: round;
+  }
+
+  .plot-tick,
+  .plot-label {
+    fill: var(--plot-ink);
+    font-family: var(--font-sans);
+    font-size: 15px;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .plot-label {
+    font-family: var(--font-serif);
+    font-style: italic;
+  }
+
+  /* ---- home: numbered sections ---- */
+  .sci-section {
+    counter-increment: sci;
+  }
+
+  .sci-band {
+    background: var(--bg-soft);
+    border-block: 1px solid var(--line-soft);
+  }
+
+  .sci-head {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 45.875rem;
+    align-content: start;
+  }
+
+  .sci-head h2 {
+    font-size: var(--step-3);
+  }
+
+  .sci-eyebrow {
+    color: var(--accent);
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  .sci-eyebrow::before {
+    content: "§" counter(sci) "\2003" / "";
+    color: var(--ink-muted);
+    font-family: var(--font-serif);
+    font-weight: 400;
+  }
+
+  .sci-split {
+    display: grid;
+    gap: clamp(1.5rem, 1rem + 2vw, 3rem);
+  }
+
+  @media (min-width: 60rem) {
+    .sci-split {
+      grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+      align-items: start;
+    }
+
+    .sci-split > .sci-head {
+      position: sticky;
+      top: 6rem;
+    }
+  }
+
+  /* Notebook cells: In and Out, on the page's surface. */
+  .sci-notebook,
+  .sci-bibtex {
+    margin: 0;
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    overflow: hidden;
+    min-width: 0;
+  }
+
+  .sci-notebook-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    min-height: 3.25rem;
+    padding: 0.25rem 0.5rem 0.25rem 1.25rem;
+    border-block-end: 1px solid var(--line-soft);
+  }
+
+  .sci-file {
+    color: var(--ink-muted);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+  }
+
+  .sci-cell {
+    display: grid;
+    gap: 0.25rem 1rem;
+    padding: 1rem 1.25rem;
+  }
+
+  @media (min-width: 40rem) {
+    .sci-cell {
+      grid-template-columns: 4.5rem minmax(0, 1fr);
+    }
+  }
+
+  .sci-cell-out {
+    border-block-start: 1px dashed var(--line);
+    background: var(--surface-soft);
+  }
+
+  .sci-prompt {
+    color: var(--ink-muted);
+    font-family: var(--font-mono);
+    font-size: 0.875rem;
+    line-height: 1.7;
+  }
+
+  .sci-code {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    background: none;
+    color: var(--ink);
+    font-size: 0.9375rem;
+    line-height: 1.7;
+  }
+
+  .sci-bibtex .sci-code {
+    padding: 1rem 1.25rem;
+  }
+
+  .sci-code .syn-keyword { color: var(--syn-keyword); }
+  .sci-code .syn-function { color: var(--syn-function); }
+  .sci-code .syn-string { color: var(--syn-string); }
+  .sci-code .syn-number { color: var(--syn-number); }
+  .sci-code .syn-comment { color: var(--syn-comment); }
+
+  /* Methods: a bento of up to six tiles; the first carries twice the weight. */
+  .sci-bento {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  @media (min-width: 40rem) {
+    .sci-bento {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .sci-tile-lead {
+      grid-column: 1 / -1;
+    }
+  }
+
+  @media (min-width: 60rem) {
+    .sci-bento {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .sci-tile-lead {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+  }
+
+  .sci-tile {
+    display: grid;
+    gap: 0.75rem;
+    align-content: start;
+    padding: clamp(1.25rem, 1rem + 1vw, 1.75rem);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    min-width: 0;
+  }
+
+  .sci-tile p {
+    color: var(--ink-soft);
+  }
+
+  .sci-tile h3 {
+    font-size: var(--step-1);
+  }
+
+  .sci-tile h3 a,
+  .sci-card h3 a {
+    color: var(--ink);
+    text-decoration-color: var(--line);
+    text-decoration-thickness: 1px;
+  }
+
+  .sci-tile h3 a:hover,
+  .sci-card h3 a:hover {
+    color: var(--accent);
+    text-decoration-color: currentColor;
+  }
+
+  .sci-eq {
+    display: flex;
+    align-items: center;
+    min-height: 3.5rem;
+    color: var(--ink);
+    font-size: 1.25rem;
+  }
+
+  .sci-tile-lead .sci-eq {
+    min-height: 8rem;
+    font-size: clamp(1.375rem, 1rem + 1.6vw, 2.25rem);
+  }
+
+  .sci-tile-lead h3 {
+    font-size: var(--step-2);
+  }
+
+  /* Benchmarks: the table is the data; each bar repeats its number. */
+  .sci-bench {
+    margin: 0;
+    padding: clamp(1rem, 0.75rem + 1vw, 1.5rem);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    min-width: 0;
+  }
+
+  .sci-bench figcaption {
+    margin-block-end: 0.75rem;
+  }
+
+  .sci-bench th,
+  .sci-bench td {
+    padding-inline: 0;
+    vertical-align: middle;
+  }
+
+  .sci-bench thead th {
+    color: var(--ink-muted);
+    font-family: var(--font-sans);
+    font-size: 0.875rem;
+  }
+
+  .sci-bench tbody th {
+    padding-inline-end: 1rem;
+    white-space: nowrap;
+  }
+
+  .sci-bench td {
+    display: grid;
+    grid-template-columns: 3.5rem minmax(0, 1fr);
+    align-items: center;
+    gap: 0.75rem;
+  }
+
+  .sci-num {
+    font-family: var(--font-mono);
+    font-size: 0.9375rem;
+    text-align: end;
+  }
+
+  .sci-bar {
+    inline-size: 100%;
+    block-size: 0.75rem;
+  }
+
+  .sci-bar rect {
+    fill: var(--plot-bar);
+  }
+
+  .sci-tag {
+    display: inline-block;
+    padding: 0.125rem 0.5rem;
+    border-radius: 6px;
+    background: var(--gold-soft);
+    color: var(--gold-text);
+    font-family: var(--font-sans);
+    font-size: 0.8125rem;
+    font-style: normal;
+    font-weight: 600;
+    vertical-align: 0.15em;
+  }
+
+  /* Facts: reproducibility and benchmark method, as a definition list. */
+  .sci-facts {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  }
+
+  .sci-facts > div {
+    display: grid;
+    gap: 0.25rem;
+    align-content: start;
+    padding-block-start: 0.875rem;
+    border-block-start: 2px solid var(--accent);
+  }
+
+  .sci-facts dt {
+    color: var(--ink-muted);
+    font-size: 0.9375rem;
+    font-weight: 600;
+  }
+
+  .sci-facts dd {
+    color: var(--ink);
+    font-family: var(--font-serif);
+    font-size: var(--step-1);
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+  }
+
+  .sci-facts-compact {
+    gap: 1rem 20px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  }
+
+  .sci-facts-compact > div {
+    border-block-start: 1px solid var(--line);
+  }
+
+  .sci-facts-compact dd {
+    font-family: var(--font-sans);
+    font-size: 0.9375rem;
+  }
+
+  /* Examples: notebook cards with a drawn thumbnail. */
+  .sci-gallery {
+    display: grid;
+    gap: 20px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  }
+
+  .sci-card {
+    display: grid;
+    gap: 0.75rem;
+    align-content: start;
+    padding: 1rem 1rem 1.5rem;
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+  }
+
+  .sci-card h3,
+  .sci-card p {
+    padding-inline: 0.5rem;
+  }
+
+  .sci-card h3 {
+    font-size: var(--step-1);
+  }
+
+  .sci-card p {
+    color: var(--ink-soft);
+  }
+
+  .sci-thumb {
+    inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 16 / 10;
+  }
+
+  .sci-thumb-frame {
+    fill: var(--surface-soft);
+    stroke: var(--line-soft);
+  }
+
+  .sci-thumb-dots circle,
+  .sci-thumb-bars rect {
+    fill: var(--plot-bar);
+  }
+
+  .sci-thumb-line {
+    fill: none;
+    stroke: var(--plot-curve);
+    stroke-width: 1.75;
+    stroke-linejoin: round;
+  }
+
+  .sci-thumb-axis {
+    stroke: var(--line);
+    stroke-dasharray: 3 3;
+  }
+
+  /* Cite: BibTeX with a copy button, and the work that uses the library. */
+  .sci-papers {
+    display: grid;
+    gap: 0.75rem;
+  }
+
+  .sci-papers h3 {
+    font-size: var(--step-1);
+  }
+
+  .sci-refs {
+    display: grid;
+    gap: 0.75rem;
+    padding-inline-start: 1.5rem;
+    color: var(--ink-soft);
+    font-family: var(--font-serif);
+  }
+
+  .sci-closing .prose h2 {
+    font-size: var(--step-2);
+  }
+}
+
+/* Motion: the histogram rises once on load, and section content settles
+   into place as it scrolls in. Transform only, so nothing moves the
+   layout and no colour changes while it plays. Off for anyone who asked
+   for reduced motion; the still figure carries all the information. */
+@media (prefers-reduced-motion: no-preference) {
+  .plot-bars rect {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: sci-rise 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  }
+
+  .plot-bars rect:nth-child(1) { animation-delay: 0ms; }
+  .plot-bars rect:nth-child(2) { animation-delay: 45ms; }
+  .plot-bars rect:nth-child(3) { animation-delay: 90ms; }
+  .plot-bars rect:nth-child(4) { animation-delay: 135ms; }
+  .plot-bars rect:nth-child(5) { animation-delay: 180ms; }
+  .plot-bars rect:nth-child(6) { animation-delay: 225ms; }
+  .plot-bars rect:nth-child(7) { animation-delay: 270ms; }
+  .plot-bars rect:nth-child(8) { animation-delay: 315ms; }
+  .plot-bars rect:nth-child(9) { animation-delay: 360ms; }
+  .plot-bars rect:nth-child(10) { animation-delay: 405ms; }
+  .plot-bars rect:nth-child(11) { animation-delay: 450ms; }
+  .plot-bars rect:nth-child(12) { animation-delay: 495ms; }
+  .plot-bars rect:nth-child(13) { animation-delay: 540ms; }
+  .plot-bars rect:nth-child(14) { animation-delay: 585ms; }
+  .plot-bars rect:nth-child(15) { animation-delay: 630ms; }
+  .plot-bars rect:nth-child(16) { animation-delay: 675ms; }
+
+  @supports (animation-timeline: view()) {
+    .sci-section :is(.sci-tile, .sci-card, .sci-notebook, .sci-bench, .sci-bibtex) {
+      animation: sci-settle linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+
+@keyframes sci-rise {
+  from { transform: scaleY(0); }
+  to { transform: scaleY(1); }
+}
+
+@keyframes sci-settle {
+  from { transform: translateY(1.5rem); }
+  to { transform: none; }
+}
