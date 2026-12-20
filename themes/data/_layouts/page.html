@@ -5,13 +5,13 @@
      headline and lead. -->
 <section class="page-hero" aria-labelledby="page-heading">
   <div class="container hero-copy">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <ol><li><a href="/">Home</a></li><li aria-current="page">{{headline}}</li></ol>
+    <nav class="breadcrumb" aria-label="{{label_crumbs}}">
+      <ol><li><a href="/{{home_rel}}">{{label_crumb_home}}</a></li><li aria-current="page">{{headline}}</li></ol>
     </nav>
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
     <h1 id="page-heading">{{headline}}</h1>
     <p class="lead hero-lead">{{lead}}</p>
-    <button class="bookmark-button" id="bookmark-page" type="button" aria-pressed="false" data-bookmark-key="{{bookmark_key}}"><span>Save page</span></button>
+    <button class="bookmark-button" id="bookmark-page" type="button" aria-pressed="false" data-bookmark-key="{{bookmark_key}}"><span>{{label_save}}</span></button>
   </div>
 </section>
 

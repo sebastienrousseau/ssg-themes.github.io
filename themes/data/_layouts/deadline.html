@@ -3,8 +3,8 @@
 <!-- SPDX-License-Identifier: MIT -->
 <section class="page-hero" aria-labelledby="deadline-heading">
   <div class="container hero-copy">
-    <nav class="breadcrumb" aria-label="Breadcrumb">
-      <ol><li><a href="/">Home</a></li><li aria-current="page">{{headline}}</li></ol>
+    <nav class="breadcrumb" aria-label="{{label_crumbs}}">
+      <ol><li><a href="/{{home_rel}}">{{label_crumb_home}}</a></li><li aria-current="page">{{headline}}</li></ol>
     </nav>
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
     <h1 id="deadline-heading">{{headline}}</h1>
@@ -16,7 +16,7 @@
      banner it made this one page taller than every other, which is exactly the
      inconsistency a set of mastheads exists to avoid. Out here it also gets to
      be the first thing on the page rather than a card in a corner of a photo. -->
-<section class="section countdown-band" aria-label="Time remaining">
+<section class="section countdown-band" aria-label="{{label_time_left}}">
   <div class="container">
     <!-- Static, from front matter (`countdown_value`, `countdown_label`):
          a date or a state such as "Deferred". Keep it short enough to set

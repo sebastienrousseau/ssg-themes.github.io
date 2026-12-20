@@ -33,7 +33,8 @@ page with a countdown, a contact form, long-form content pages and a
 | `_layouts/workspace.css`, `playground.css` | The two app frames, loaded only on the pages that set `nav_workspace` or `nav_playground` |
 | `_layouts/terminal.js` | Wraps `console` code blocks in terminal chrome titled with `short_name` |
 
-`content/` holds English sample pages for a fictional app ("Data").
+`content/` holds English sample pages for a fictional app ("Data"), and
+`content/fr/` their French editions with translated slugs.
 `assets/_root/` holds the files the layouts load from the site root: a sample
 `security.txt`, and the sample app in `app/`. The only image, the social
 card, loads from cloudcdn.pro.
@@ -55,6 +56,20 @@ The workspace app owns `#ws-input`, `#ws-go`, `#ws-intent`,
 `#gen-type`, `#gen-preset`, `#gen-amount`, `#gen-go`, `#gen-out`,
 `#codes-q`, `#codes-go`, `#codes-out` and `#stats-out`.
 
+## Two languages
+
+English is served at the root and French under `/fr/` (`[i18n]` in
+`ssg.toml`). Each page names its counterpart in `path_en` and `path_fr`
+(the layout writes the `en-GB`, `fr-FR` and `x-default` alternates from
+them, as the slugs differ) and shares a `translation_key` with it. Every
+string the layouts show comes from front matter: `label_*`, `lang_*`,
+`en_current`, `fr_current`, `home_rel` ("" or "fr/") and the `slug_*`
+keys that build the header, footer and breadcrumb links. The sample apps
+read their strings from `data-t-*` attributes the layouts fill from
+`ws_t_*` and `pg_t_*`, and format numbers and lists with `Intl` in the
+page's language. Write French no-break spaces in front matter as `&#160;`
+and `&#8239;`: the generator turns the raw characters into plain spaces.
+
 ## Branding a site
 
 The layouts carry no names, domains or links of their own. The template
@@ -75,7 +90,7 @@ script):
 | `footer1_title`, `footer1_links` (to `footer5_*`) | The footer columns; `*_links` is raw `<li>` HTML |
 | `assurance1` to `assurance3` | The footer assurance lines (raw HTML) |
 | `footer_status`, `copyright_year`, `copyright_url`, `copyright_holder`, `legal_note` | The footer status, copyright and legal lines; `legal_note` is raw HTML |
-| `form_origin` | The contact form's return address, `<form_origin>/thanks/` |
+| `form_origin` | The contact form's return address, `<form_origin>/<home_rel><slug_thanks>/` |
 | `bookmark_key` | The `localStorage` key of the "Save page" button |
 
 Page keys: every page sets `eyebrow`, `headline` and `lead`, and may set

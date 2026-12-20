@@ -17,8 +17,31 @@
 
 <!-- Scoped: the app brings its own .panel, .row and .field, and every one of
      those names means something else in the design system. -->
-<div class="playground">
-<nav class="tabs" aria-label="Tools" id="tools">
+<!-- The app's own strings, in the page's language: the sample script
+     reads every data-t-* attribute here (`pg_t_*` in front matter). A code
+     is "name|description"; %n%, %c%, %k% and %v% are filled in. -->
+<div class="playground" id="pg-strings"
+     data-t-ready="{{pg_t_ready}}"
+     data-t-generated="{{pg_t_generated}}"
+     data-t-id-prefix="{{pg_t_id_prefix}}"
+     data-t-matching="{{pg_t_matching}}"
+     data-t-th-code="{{pg_t_th_code}}"
+     data-t-th-name="{{pg_t_th_name}}"
+     data-t-th-category="{{pg_t_th_category}}"
+     data-t-th-description="{{pg_t_th_description}}"
+     data-t-no-match="{{pg_t_no_match}}"
+     data-t-stats="{{pg_t_stats}}"
+     data-t-stat-item="{{pg_t_stat_item}}"
+     data-t-cat-success="{{pg_t_cat_success}}"
+     data-t-cat-rejected="{{pg_t_cat_rejected}}"
+     data-t-cat-pending="{{pg_t_cat_pending}}"
+     data-t-ok01="{{pg_t_ok01}}"
+     data-t-ok02="{{pg_t_ok02}}"
+     data-t-rj01="{{pg_t_rj01}}"
+     data-t-rj02="{{pg_t_rj02}}"
+     data-t-rj03="{{pg_t_rj03}}"
+     data-t-pd01="{{pg_t_pd01}}">
+<nav class="tabs" aria-label="{{pg_tools_label}}" id="tools">
   <div class="wrap">
     <div class="tablist" role="tablist">
       <button role="tab" type="button" id="tab-generate" aria-controls="panel-generate" aria-selected="true" data-panel="generate">{{pg_tab1}}</button>
@@ -47,7 +70,7 @@
         <label for="gen-amount">{{pg_amount_label}}</label>
         <input type="text" id="gen-amount" value="{{pg_amount_value}}" size="10">
       </div>
-      <button class="act" id="gen-go">Generate</button>
+      <button class="act" id="gen-go" type="button">{{pg_generate}}</button>
     </div>
     <div class="out" id="gen-out"></div>
   </section>
@@ -61,7 +84,7 @@
         <label for="codes-q">{{pg_codes_label}}</label>
         <input type="text" id="codes-q" value="{{pg_codes_value}}" placeholder="{{pg_codes_placeholder}}">
       </div>
-      <button class="act" id="codes-go">Look up</button>
+      <button class="act" id="codes-go" type="button">{{pg_lookup}}</button>
     </div>
     <div class="out" id="codes-out"></div>
   </section>
