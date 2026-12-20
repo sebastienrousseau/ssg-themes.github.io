@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Security | Fleet"
+title: "Security model and vulnerability reports | Fleet"
 description: "The sample tool's security model: no deletion of unpublished work, tokens kept out of command lines, and how to report a vulnerability."
 keywords: "security model, tokens, report a vulnerability"
 author: "SSG Theme Suite"

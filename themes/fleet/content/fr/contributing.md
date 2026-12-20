@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Contribuer | Fleet"
-description: "Comment contribuer au projet d'exemple."
-keywords: "contribuer, pull request, environnement de développement"
+title: "Contribuer au code et à la documentation | Fleet"
+description: "Comment préparer les sources de Fleet, limiter un changement à un seul objet, ouvrir une demande de fusion et signaler en privé un problème de sécurité."
+keywords: "contribuer à fleet, demande de fusion, outils go"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contributing"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Aidez à améliorer le projet"
-lead: "Les changements courts et ciblés sont les plus faciles à relire."
+headline: "Contribuer à Fleet"
+lead: "Les corrections de la synchronisation, de la réplication et de la référence des commandes sont toutes bienvenues."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -94,15 +94,17 @@ footer_tagline: "Contenu d'exemple du thème Fleet."
 ---
 ## Préparer l'environnement
 
-Clonez le dépôt, installez la chaîne d'outils et lancez les tests avant de
-modifier quoi que ce soit.
+Clonez les sources, installez les outils Go et lancez les tests avant
+votre premier changement. Essayez `clone` et `mirror` sur un compte de
+test qui contient quelques dépôts, jamais sur votre compte principal.
 
-## Proposer un changement
+## Soigner un changement
 
-Limitez chaque changement à un seul objectif, ajoutez un test quand le
-comportement change, et décrivez le quoi et le pourquoi dans la demande de
-fusion.
+Limitez chaque demande de fusion à un seul objet et ajoutez un test quand
+le comportement change. Si vous ajoutez ou renommez une option, mettez à
+jour la [référence des commandes](/fr/documentation/) dans la même
+demande.
 
 ## Signaler un problème de sécurité
 
-Pas en public : voir la [page sécurité](/security/).
+Jamais dans un ticket public : voir la [page sécurité](/fr/security/).

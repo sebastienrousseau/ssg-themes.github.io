@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Contact | Fleet"
-description: "Send a question or feedback about the sample repository tool."
-keywords: "contact, support, feedback"
+title: "Contact the team behind the sample tool | Fleet"
+description: "Send the Fleet team a question, a bug report or a feature request about the sample repository tool. Security problems go by email."
+keywords: "contact fleet, bug report, feature request"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Get in touch"
-lead: "Questions, feedback and bug reports are all welcome."
+headline: "Contact the Fleet team"
+lead: "Questions about syncing, mirroring or the MCP server go straight to the maintainers."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -93,7 +93,9 @@ footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the Fleet theme."
 form_action: "https://example.com/contact"
 ---
-- **Bugs and feature requests:** use the form below.
+- **Bug reports:** give the exact command you ran, its exit code and the
+  Git host involved.
+- **Feature requests:** describe the job you want the tool to do, not
+  only the flag you would add.
 - **Security problems:** email security@example.com, as the
   [security page](/security/) explains. Do not use this form.
-- **Anything else:** use the form below.

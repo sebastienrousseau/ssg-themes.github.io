@@ -1,8 +1,8 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Fonctionnement | Fleet"
-description: "Ce qui se passe lors d'une exécution de l'outil d'exemple, étape par étape."
+title: "Le déroulé d'une synchronisation, étape par étape | Fleet"
+description: "Les cinq étapes d'une exécution de Fleet, de la liste des dépôts sur chaque hébergeur Git au code de sortie, et comment --dry-run les montre d'abord."
 keywords: "architecture, fonctionnement, pool de travailleurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"

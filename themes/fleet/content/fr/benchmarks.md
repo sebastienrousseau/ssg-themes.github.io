@@ -1,8 +1,8 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Performances | Fleet"
-description: "Comment mesurer l'outil d'exemple sur votre propre espace de travail."
+title: "Mesurer une synchronisation sur votre poste | Fleet"
+description: "Comment chronométrer une synchronisation, une recherche de symbole et un premier clonage avec Fleet, et quoi publier à côté de chaque chiffre."
 keywords: "performances, méthode de mesure"
 author: "SSG Theme Suite"
 date: "2026-12-08"

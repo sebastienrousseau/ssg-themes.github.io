@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Use cases | Fleet"
+title: "Use cases for managing many repositories | Fleet"
 description: "Four jobs the sample tool does well, and the jobs it is the wrong tool for."
 keywords: "manage many repositories, coding agent workspace, git host migration, scheduled git sync"
 author: "SSG Theme Suite"

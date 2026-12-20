@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Getting started | Fleet"
+title: "Getting started: install, authenticate, clone | Fleet"
 description: "Install the sample tool, give it a token and clone your first account."
 keywords: "install, first clone, getting started"
 author: "SSG Theme Suite"

@@ -1,8 +1,8 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Fonctionnalités | Fleet"
-description: "Ce que fait l'outil d'exemple : une arborescence ordonnée, une synchronisation intelligente, le mode exec, la réplication et la recherche de symboles inter-dépôts."
+title: "Fonctionnalités : arborescence, synchro, exec | Fleet"
+description: "Ce que fait l'outil d'exemple : une arborescence ordonnée, une synchronisation intelligente, le mode exec, la réplication et la recherche de symboles."
 keywords: "arborescence git ordonnée, synchronisation intelligente, git exec sur tous les dépôts, réplication, recherche de symboles"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -117,4 +117,4 @@ gardant la visibilité de chaque dépôt. Il ne force jamais une branche.
 <h2 id="symbol-lookup">Recherche de symboles inter-dépôts</h2>
 
 `fleet find` cherche dans un index local des déclarations de tous les
-clones, et le même index sert le [serveur MCP](/mcp-server/).
+clones, et le même index sert le [serveur MCP](/fr/mcp-server/).

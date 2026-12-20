@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Compare | Fleet"
+title: "Compared with repo runners and monorepo tools | Fleet"
 description: "How the sample tool compares with other kinds of multi-repository tools."
 keywords: "compare multi-repository tools"
 author: "SSG Theme Suite"

@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Comparer | Fleet"
+title: "Comparé aux lanceurs multi-dépôts et monorepos | Fleet"
 description: "Comment l'outil d'exemple se compare à d'autres types d'outils multi-dépôts."
 keywords: "comparer les outils multi-dépôts"
 author: "SSG Theme Suite"

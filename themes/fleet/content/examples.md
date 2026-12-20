@@ -1,8 +1,8 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Examples | Fleet"
-description: "Commands you can copy for the sample tool."
+title: "Example commands to copy and adapt | Fleet"
+description: "Fleet commands you can copy: clone one language only, check every clone for uncommitted work and mirror to a second host as a dry run."
 keywords: "examples, commands"
 author: "SSG Theme Suite"
 date: "2026-12-08"

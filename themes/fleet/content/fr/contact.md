@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Contact | Fleet"
-description: "Envoyez une question ou un avis sur l'outil de dépôts d'exemple."
-keywords: "contact, assistance, avis"
+title: "Écrire à l'équipe de l'outil d'exemple | Fleet"
+description: "Envoyez à l'équipe Fleet une question, un rapport de bogue ou une demande de fonctionnalité. Les problèmes de sécurité passent par e-mail."
+keywords: "contacter fleet, rapport de bogue, demande de fonctionnalité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contact"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contact"
-headline: "Prendre contact"
-lead: "Questions, avis et rapports de bogue sont les bienvenus."
+headline: "Écrire à l'équipe Fleet"
+lead: "Les questions sur la synchronisation, la réplication ou le serveur MCP vont directement aux mainteneurs."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -93,8 +93,10 @@ footer_doc_4_label: "Performances"
 footer_tagline: "Contenu d'exemple du thème Fleet."
 form_action: "https://example.com/contact"
 ---
-- **Bogues et demandes de fonctionnalités :** utilisez le formulaire
-  ci-dessous.
+- **Rapports de bogue :** donnez la commande exacte, son code de sortie et
+  l'hébergeur Git concerné.
+- **Demandes de fonctionnalité :** décrivez la tâche que l'outil devrait
+  accomplir, pas seulement l'option que vous ajouteriez.
 - **Problèmes de sécurité :** écrivez à security@example.com, comme
-  l'explique la [page sécurité](/security/). N'utilisez pas ce formulaire.
-- **Pour tout le reste :** utilisez le formulaire ci-dessous.
+  l'explique la [page sécurité](/fr/security/). N'utilisez pas ce
+  formulaire.

@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Terms | Fleet"
-description: "Fleet · Terms of use for this site and the sample content."
-keywords: "terms of use"
+title: "Terms of use for the sample site | Fleet"
+description: "The terms of the Fleet sample site: pages provided as is, a fictional product and publisher, and the MIT licence for the theme's text."
+keywords: "fleet terms of use, mit licence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Terms of use"
-lead: "Plain terms for a sample site."
+headline: "Fleet terms of use"
+lead: "Short terms for a demo of a repository tool that does not exist."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,12 +92,19 @@ footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the Fleet theme."
 ---
-## This site
+## Using this site
 
-The content is provided as is, for information. A real site replaces this
-page with its own terms.
+These pages describe Fleet, a sample command-line tool. They are provided
+as is, for information. The install script, account names and Git hosts
+on them are placeholders on example.com, not software you can download.
 
-## The sample content
+## Fictional names
 
-The text and layouts of the Fleet theme are available under the MIT
-licence.
+The Fleet product and its publisher, Example Co, are invented for this
+demo. A real site built from the theme replaces both in its front matter.
+
+## Reusing the theme
+
+The Fleet theme's layouts and sample text are available under the MIT
+licence: copy, change and ship them on your own site, and keep the
+licence notice with the files.

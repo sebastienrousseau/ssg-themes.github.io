@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Premiers pas | Fleet"
+title: "Premiers pas : installer, authentifier, cloner | Fleet"
 description: "Installez l'outil d'exemple, donnez-lui un jeton et clonez un premier compte."
 keywords: "installation, premier clone, premiers pas"
 author: "SSG Theme Suite"
@@ -113,4 +113,4 @@ fleet clone your-account
 ```
 
 `plan` montre ce qui se passerait sans toucher au disque. Les
-[exemples](/examples/) vont plus loin.
+[exemples](/fr/examples/) vont plus loin.

@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Cas d'usage | Fleet"
+title: "Cas d'usage pour gérer de nombreux dépôts | Fleet"
 description: "Quatre tâches que l'outil d'exemple fait bien, et celles pour lesquelles il n'est pas fait."
 keywords: "gérer de nombreux dépôts, espace de travail pour agent, changer d'hébergeur git, synchronisation git planifiée"
 author: "SSG Theme Suite"
@@ -100,12 +100,12 @@ et laisse le reste tranquille.
 
 <h2 id="coding-agents">Votre agent a besoin de tout l'espace de travail</h2>
 
-Le [serveur MCP](/mcp-server/) permet à un agent de chercher dans tous les
+Le [serveur MCP](/fr/mcp-server/) permet à un agent de chercher dans tous les
 clones avant d'ouvrir un fichier.
 
 <h2 id="moving-hosts">Vous changez d'hébergeur Git</h2>
 
-Clonez depuis un hébergeur et [répliquez](/features/#mirroring) vers un
+Clonez depuis un hébergeur et [répliquez](/fr/features/#mirroring) vers un
 autre, avec un essai à blanc d'abord.
 
 <h2 id="unattended-syncs">Votre synchronisation tourne pendant la nuit</h2>

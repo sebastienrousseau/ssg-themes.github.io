@@ -1,9 +1,9 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Accessibility | Fleet"
-description: "Fleet · The accessibility target of this site and how to report a barrier."
-keywords: "accessibility statement, wcag"
+title: "Accessibility statement and AAA contrast | Fleet"
+description: "How the Fleet site meets WCAG AAA contrast in light and dark modes, works from the keyboard, and how to report a barrier on any page."
+keywords: "fleet accessibility, wcag aaa, keyboard navigation"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Accessibility statement"
-lead: "What this site aims for, and how to tell us when it falls short."
+headline: "Fleet accessibility statement"
+lead: "What the site does for keyboard, screen reader and zoom users, and how to tell us when it fails."
 brand_name: "Fleet"
 brand_word: "Fleet"
 app_id: "app"
@@ -92,17 +92,29 @@ footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the Fleet theme."
 ---
-## Target
+## Contrast in both colour schemes
 
-This site aims to meet WCAG 2.2 at level AA, with text contrast at level
-AAA, in light and dark modes.
+Text and controls on every page of this site pass WCAG 2.2 level AAA
+contrast, in the light scheme and in the dark one. The Fleet theme's own
+checks measure the painted colours in a browser, so a colour change that
+breaks a ratio fails the theme's build instead of reaching you.
 
-## What we do
+## Moving around with a keyboard
 
-The theme keeps a skip link, visible focus, 44px touch targets and a menu
-that works without JavaScript.
+The first Tab stop is a skip link to the main content. Features, Use cases
+and Docs in the top bar are each two controls: a link that opens the page
+and works without JavaScript, and a button that reveals a panel of
+shortcuts. Every control shows a visible focus ring and is at least 44 by
+44 pixels.
+
+## Commands and tables
+
+The command reference is an HTML table with header cells, and every
+example is selectable text in a code block, never a picture of a
+terminal. Pages reflow to one column on a narrow screen or at high zoom.
 
 ## Report a barrier
 
-Use the [contact page](/contact/) and say which page and what got in the
-way.
+If something on this site stops you, use the [contact page](/contact/).
+Name the page, what you were trying to do and the browser or assistive
+technology you use.

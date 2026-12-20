@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Features | Fleet"
+title: "Features: layout, sync, exec and mirroring | Fleet"
 description: "What the sample tool does: an organised layout, smart syncing, exec mode, mirroring and cross-repository symbol lookup."
 keywords: "organised git layout, smart sync, git exec across repositories, mirroring, symbol lookup"
 author: "SSG Theme Suite"
