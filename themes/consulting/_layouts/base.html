@@ -70,7 +70,7 @@
           {
             "@type": "Person",
             "@id": "{{site_url}}#person",
-            "name": "{{name}}",
+            "name": "{{#if person_name}}{{person_name}}{{else}}{{name}}{{/if}}",
             {{#if person_gender}}"gender": "{{person_gender}}",{{/if}}
             {{#if person_job_title}}"jobTitle": "{{person_job_title}}",{{/if}}
             {{#if social_url}}"sameAs": ["{{social_url}}"],{{/if}}

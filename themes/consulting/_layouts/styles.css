@@ -287,10 +287,12 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     font-family: var(--font-display);
   }
   .brand:hover { color: var(--ink); text-decoration: none; }
+  /* The wordmark is the theme name in title case, so it takes display
+     tracking rather than the spaced capitals of a personal monogram. */
   .brand-text {
-    font-weight: 600;
-    letter-spacing: .04em;
-    font-size: .95rem;
+    font-weight: 700;
+    letter-spacing: -0.011em;
+    font-size: 1.0625rem;
   }
 
   /* Nav: links + theme toggle live side by side; mobile collapses links to a drawer */
@@ -448,7 +450,7 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
   .rich-text p {
     color: var(--ink-soft);
     font-size: clamp(1.1rem, 1.6vw, 1.32rem);
-    line-height: 1.45;
+    line-height: 1.5;
   }
   .hero-subhead {
     max-width: 620px;
@@ -1046,7 +1048,7 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     gap: .8rem;
     align-items: center;
     color: var(--ink-muted);
-    font-size: .85rem;
+    font-size: 1rem;
   }
   .essay-meta .dot {
     inline-size: 3px;
@@ -1087,7 +1089,7 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     max-inline-size: var(--article-column);
     color: var(--ink);
     font-size: clamp(1.12rem, 1.7vw, 1.34rem);
-    line-height: 1.28;
+    line-height: 1.5;
     letter-spacing: -.025em;
     margin-inline: 0;
   }
@@ -1098,7 +1100,7 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     gap: .55rem .85rem;
     margin-block-start: 1.35rem;
     color: var(--ink-muted);
-    font-size: .86rem;
+    font-size: 1rem;
     font-weight: 600;
   }
   .article-actions {
@@ -1198,6 +1200,15 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
 
   .essay-body { padding-block: clamp(1rem, 3vw, 2rem) clamp(4rem, 10vw, 7rem); }
   .essay-body .container { max-inline-size: calc(var(--article-column) + (var(--pad) * 2)); }
+  /* Trust pages mark their running text as prose: links inside it are
+     words in a sentence, and paragraphs keep WCAG 1.4.8 spacing of 1.5x
+     the line height between them. */
+  .essay-body .prose > :is(p, ul, ol, pre, table, blockquote) + p:not([class]) {
+    margin-block-start: 1.5lh;
+  }
+  .essay-body .prose > :is(h2, h3):not(:first-child) {
+    margin-block-start: 4rem;
+  }
 
   .essay-chapter {
     padding-block: clamp(2rem, 5vw, 3.75rem);
@@ -1336,12 +1347,16 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
       transform: translate3d(0, 0, 0);
     }
   }
-  .essay-hero .essay-eyebrow,
-  .essay-hero .essay-title,
-  .essay-hero .essay-dek,
-  .essay-hero .essay-meta,
-  .essay-hero .article-actions,
-  .report-figure {
+  /* The entrance runs only once theme-init.js has removed `no-js`, so the
+     title and dek are never held at opacity 0 without scripts. */
+  :root:not(.no-js) :is(
+    .essay-hero .essay-eyebrow,
+    .essay-hero .essay-title,
+    .essay-hero .essay-dek,
+    .essay-hero .essay-meta,
+    .essay-hero .article-actions,
+    .report-figure
+  ) {
     animation: newsroom-fade-up .7s var(--ease-out) both;
   }
   .essay-hero .essay-title { animation-delay: .05s; }
@@ -2456,7 +2471,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
     margin-block: 1.1rem 1.6rem;
     color: var(--ink-soft);
     font-size: clamp(1.0625rem, 1.5vw, 1.3125rem);
-    line-height: 1.45;
+    line-height: 1.5;
   }
   .hero-actions {
     display: flex;
@@ -2467,7 +2482,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
     max-width: 36rem;
     margin-block-start: 1rem;
     color: var(--ink-muted);
-    font-size: .9375rem;
+    font-size: 1rem;
   }
 
   /* Shared section scaffolding */
@@ -2490,7 +2505,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   .principles { background: var(--surface-soft); }
   .section-head { max-width: var(--measure); margin-block-end: clamp(1.75rem, 4vw, 2.75rem); }
   .section-head .section-title { margin-block-end: .6rem; }
-  .section-lead { margin: 0; color: var(--ink-soft); font-size: 1.1875rem; line-height: 1.45; }
+  .section-lead { margin: 0; color: var(--ink-soft); font-size: 1.1875rem; line-height: 1.5; }
   .section-more { margin-block: 1.5rem 0; }
   .text-link { min-height: 44px; }
 
@@ -2683,7 +2698,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
     max-width: var(--measure);
     margin-block: 1.75rem 0;
     color: var(--ink-muted);
-    font-size: .9375rem;
+    font-size: 1rem;
   }
 
   /* Process: four numbered steps */

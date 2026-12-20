@@ -1,8 +1,9 @@
 ---
 schema: "page"
-name: "Maren Hollowell"
+name: "Consulting"
+person_name: "Maren Hollowell"
 short_name: "MH"
-brand_label: "MAREN HOLLOWELL"
+brand_label: "Consulting"
 author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
@@ -13,7 +14,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Maren Hollowell, independent advisor on financial controls"
+og_image_alt: "Consulting, a sample site for an independent advisor on financial controls"
 person_job_title: "Independent advisor on financial controls and model risk"
 language: "en-GB"
 locale_root: ""
@@ -43,7 +44,7 @@ slug_accessibility: "accessibility/"
 slug_privacy: "privacy/"
 slug_thanks: "thanks/"
 footer_sitemap: "Sitemap"
-footer_licence: "Maren Hollowell is a fictional sample advisor. Content under the MIT licence."
+footer_licence: "A fictional sample practice. Content under the MIT licence."
 label_theme: "Colour theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -51,7 +52,7 @@ label_theme_dark: "Dark"
 label_by: "By"
 label_print_digital: "Accessible digital version"
 label_print_scan: "Scan the QR code to open the canonical note."
-title: "How an engagement works | Maren Hollowell"
+title: "How an engagement works | Consulting"
 description: "From a free 30-minute call to a written scoping note, weekly check-ins and a handover you keep: how each engagement with Maren Hollowell runs."
 layout: "page"
 translation_key: "approach"
@@ -69,7 +70,7 @@ lead: "You always know what happens next, what it costs and what you will hold a
     <h2 id="steps-heading" class="section-title">The four steps</h2>
     <ol class="steps">
       <li class="step"><span class="step-num" aria-hidden="true">1</span><h3>Introductory call</h3><p>Thirty minutes to understand the decision you face. Free, with no obligation.</p><p>Tell me what is about to change, who has to approve it and by when. If I am not the right person, I say so on the call and, where I can, suggest who might be.</p><p class="step-meta">30 minutes, free</p></li>
-      <li class="step"><span class="step-num" aria-hidden="true">2</span><h3>Scoping note</h3><p>A written note with the scope, the timetable and a fixed fee. You decide with everything in front of you.</p><p>The note lists what is in scope and what is not, the people I need to speak to, the documents you will receive and the start date. It is yours to keep whether or not you go ahead.</p><p class="step-meta">Within 5 working days</p></li>
+      <li class="step"><span class="step-num" aria-hidden="true">2</span><h3>Scoping note</h3><p>A written note with the scope, the timetable and a fixed fee. You decide with everything in front of you.</p><p>The note lists what is in scope and what is not, and the people I need to meet. It also names the documents you will receive and the start date. It is yours to keep whether or not you go ahead.</p><p class="step-meta">Within 5 working days</p></li>
       <li class="step"><span class="step-num" aria-hidden="true">3</span><h3>The work</h3><p>Weekly check-ins and drafts shared as they form, so nothing arrives as a surprise at the end.</p><p>I work from your documents and your systems wherever possible, and keep a running list of open questions that you can see at any time.</p><p class="step-meta">Half a day to 6 weeks</p></li>
       <li class="step"><span class="step-num" aria-hidden="true">4</span><h3>Handover</h3><p>A closing session with your team. The documents are yours, and I answer questions for 30 days after.</p><p>We walk through every document with the people who will own it. For 30 days after, questions by email are part of the fee.</p><p class="step-meta">30 days of follow-up</p></li>
     </ol>

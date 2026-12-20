@@ -1,8 +1,9 @@
 ---
 schema: "page"
-name: "Maren Hollowell"
+name: "Consulting"
+person_name: "Maren Hollowell"
 short_name: "MH"
-brand_label: "MAREN HOLLOWELL"
+brand_label: "Consulting"
 author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
@@ -13,7 +14,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Maren Hollowell, conseillère indépendante en contrôles financiers"
+og_image_alt: "Consulting, site d’exemple d’une conseillère indépendante en contrôles financiers"
 person_job_title: "Conseillère indépendante en contrôles financiers et risque de modèle"
 language: "fr-FR"
 locale_root: "fr/"
@@ -43,7 +44,7 @@ slug_accessibility: "accessibilite/"
 slug_privacy: "confidentialite/"
 slug_thanks: "merci/"
 footer_sitemap: "Plan du site"
-footer_licence: "Maren Hollowell est une conseillère fictive d’exemple. Contenu sous licence MIT."
+footer_licence: "Cabinet fictif d’exemple. Contenu sous licence MIT."
 label_theme: "Thème de couleur"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -51,29 +52,29 @@ label_theme_dark: "Sombre"
 label_by: "Par"
 label_print_digital: "Version numérique accessible"
 label_print_scan: "Scannez le code QR pour ouvrir la note canonique."
-title: "Contrôles prudentiels multi-agents | Maren Hollowell"
+title: "Contrôles prudentiels multi-agents | Consulting"
 description: "Une note de recherche d’exemple sur les contrôles prudentiels des flux multi-agents : mandat borné, télémétrie indépendante et validation nominative."
 layout: "article"
 translation_key: "note-sample"
 date: "2026-11-24"
 news_publication_date: "2026-11-24"
 date_human: "24 novembre 2026"
-reading_time: "6 min de lecture"
+reading_time: "1 min de lecture"
 is_article: "true"
 nav_notes: "true"
 pdf_stem: "sample-note"
 eyebrow: "Note de recherche"
-headline: "Contrôles prudentiels des flux financiers multi-agents"
-lead: "Pourquoi les limites déterministes, la télémétrie indépendante et la responsabilité nominative priment sur les garde-fous déclaratifs."
+headline: "Superviser des agents IA dans les flux financiers"
+lead: "Un agent IA qui valorise des opérations a besoin de limites fixes, d’un contrôle qu’il ne peut pas couper et d’une personne qui signe. Les consignes seules ne suffisent pas."
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
 <section class="essay-chapter" id="mandat">
-  <h2>1. Un mandat borné avant toute autonomie</h2>
-  <p>Tout flux autonome proche des états financiers exige un périmètre d'autorité déclaré à l'avance : sources autorisées, seuils d'arrêt automatique et responsable identifié des écarts résiduels.</p>
+  <h2>1. Fixer les limites avant le lancement</h2>
+  <p>Avant qu’un agent IA travaille près du bilan, écrivez ce qu’il a le droit de faire. Listez les comptes qu’il peut lire. Fixez les écarts qui l’arrêtent. Nommez la personne qui répond de tout écart restant en fin de mois.</p>
 </section>
 <section class="essay-chapter" id="telemetrie">
-  <h2>2. Télémétrie indépendante et coupe-circuits</h2>
-  <p>La télémétrie de contrôle doit demeurer extérieure au moteur d'exécution afin d'interrompre de façon déterministe toute dérive en cascade.</p>
+  <h2>2. Surveiller l’agent de l’extérieur, avec un bouton d’arrêt</h2>
+  <p>Placez les contrôles hors du logiciel de l’agent. Une dérive s’arrête alors toujours de la même façon. Vous ne comptez jamais sur le modèle pour se surveiller lui-même.</p>
 </section>

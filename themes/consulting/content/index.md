@@ -1,8 +1,9 @@
 ---
 schema: "page"
-name: "Maren Hollowell"
+name: "Consulting"
+person_name: "Maren Hollowell"
 short_name: "MH"
-brand_label: "MAREN HOLLOWELL"
+brand_label: "Consulting"
 author: "Maren Hollowell"
 copyright_year: "2026"
 base_path: "/"
@@ -13,7 +14,7 @@ hero_image: "hero.svg"
 studio_image: "studio.svg"
 og_image: "card.svg"
 og_image_type: "image/svg+xml"
-og_image_alt: "Maren Hollowell, independent advisor on financial controls"
+og_image_alt: "Consulting, a sample site for an independent advisor on financial controls"
 person_job_title: "Independent advisor on financial controls and model risk"
 language: "en-GB"
 locale_root: ""
@@ -43,7 +44,7 @@ slug_accessibility: "accessibility/"
 slug_privacy: "privacy/"
 slug_thanks: "thanks/"
 footer_sitemap: "Sitemap"
-footer_licence: "Maren Hollowell is a fictional sample advisor. Content under the MIT licence."
+footer_licence: "A fictional sample practice. Content under the MIT licence."
 label_theme: "Colour theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -88,7 +89,7 @@ hero_note: "Thirty minutes, free of charge. A written scoping note follows withi
     <div class="section-head">
       <p class="section-eyebrow">Services</p>
       <h2 id="services-heading" class="section-title">Three engagements, each with a fixed scope.</h2>
-      <p class="section-lead">Each one states what is included, how long it takes and what you keep at the end.</p>
+      <p class="section-lead">Each one sets out what is included, how long it takes and what you keep at the end.</p>
     </div>
     <div class="offer-grid">
       <article class="offer offer-lead" aria-labelledby="offer-sprint">
@@ -173,7 +174,7 @@ hero_note: "Thirty minutes, free of charge. A written scoping note follows withi
     <div>
       <p class="section-eyebrow">About</p>
       <h2 id="about-heading" class="section-title">One advisor, start to finish.</h2>
-      <p>I began in product control, signing off valuations at month end, and later trained as an economic historian, studying how clearing houses kept their ledgers honest through earlier waves of automation. I work alone: the person on the introductory call is the person who does the work.</p>
+      <p>I began in product control, signing off valuations at month end. Later I trained as an economic historian and studied how clearing houses kept their ledgers honest through earlier waves of automation. I work alone: the person on the introductory call is the person who does the work.</p>
       <p><a class="text-link" href="about/">Read the full background <span aria-hidden="true">→</span></a></p>
     </div>
     <dl class="facts">
@@ -190,7 +191,7 @@ hero_note: "Thirty minutes, free of charge. A written scoping note follows withi
     <div class="faq-list">
       <details class="faq-item"><summary>How are fees set?</summary><div class="faq-answer"><p>Each engagement has a fixed fee, set in the scoping note before any work starts. If the scope changes, we agree a new note first.</p></div></details>
       <details class="faq-item"><summary>Will you sign a confidentiality agreement?</summary><div class="faq-answer"><p>Yes, before the scoping conversation goes into detail. Your documents stay on your systems wherever possible.</p></div></details>
-      <details class="faq-item"><summary>Can you work on site?</summary><div class="faq-answer"><p>Most of the work is remote. Workshops and board sessions can be held on site in the UK and the EU.</p></div></details>
+      <details class="faq-item"><summary>Can you work on site?</summary><div class="faq-answer"><p>Most of the work is remote. I can run workshops and board sessions on site in the UK and the EU.</p></div></details>
       <details class="faq-item"><summary>Do you work in French?</summary><div class="faq-answer"><p>Yes. Calls, documents and board sessions can be in English or French.</p></div></details>
       <details class="faq-item"><summary>How soon can you start?</summary><div class="faq-answer"><p>I take on two engagements at a time, so every scoping note states the earliest start date.</p></div></details>
     </div>
