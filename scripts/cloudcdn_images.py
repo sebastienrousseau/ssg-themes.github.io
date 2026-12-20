@@ -45,7 +45,7 @@ VECTOR_ONLY_THEMES = {"dashboard", "consulting", "ide", "app", "generator"}
 # minus its <title>, in its header. Themes still being wired by their own
 # design pass are listed here; the set must end empty.
 MARKS_DIR = Path("assets") / "marks"
-MARKS_PENDING: frozenset[str] = frozenset({"api"})
+MARKS_PENDING: frozenset[str] = frozenset()
 TITLE_RE = re.compile(rb"<title>[^<]*</title>")
 
 
