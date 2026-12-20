@@ -1,13 +1,13 @@
 ---
 title: "Configurer navigation, recherche et assistant"
-description: "Configurez la navigation, les métadonnées, la recherche locale et un service d’assistant facultatif pour votre site Avela."
-keywords: "configuration Avela, recherche documentaire, métadonnées, service assistant"
+description: "Configurez la navigation, les métadonnées, la recherche locale et un service d’assistant facultatif pour votre site Sylvane."
+keywords: "configuration Sylvane, recherche documentaire, métadonnées, service assistant"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "fr"
 locale: "fr_FR"
-name: "Avela"
+name: "Sylvane"
 category: "référence"
 alternate_en: "configuration/"
 alternate_fr: "fr/configuration/"
@@ -15,10 +15,10 @@ translation_key: "configuration"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_mark: "A"
-brand_logo: "/avela-mark.svg"
-brand_strong: "Avela"
+brand_logo: "/sylvane-mark.svg"
+brand_strong: "Sylvane"
 brand_rest: ""
-title_suffix: " · Avela"
+title_suffix: " · Sylvane"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -94,7 +94,7 @@ t_built_with: "Construit avec"
 # End of theme chrome.
 ---
 
-Avela utilise les métadonnées de chaque page pour l’identité, la navigation et les libellés. Le fichier `chrome/chrome.toml` permet de conserver des valeurs communes.
+Sylvane utilise les métadonnées de chaque page pour l’identité, la navigation et les libellés. Le fichier `chrome/chrome.toml` permet de conserver des valeurs communes.
 
 ## Modifier la navigation
 
@@ -120,7 +120,7 @@ cp -R themes/ai/assets/_root/. public/ai/
 
 ## Connecter un service d’assistant
 
-La recherche fonctionne sans modèle. Pour générer des réponses, configurez `assistant_endpoint` avec une URL de même origine. Votre serveur reçoit un objet JSON comme `{"question":"Comment installer le thème ?"}` et renvoie une réponse comme `{"answer":"Consultez les premiers pas."}`. En cas d’échec, Avela affiche les résultats de la recherche locale.
+La recherche fonctionne sans modèle. Pour générer des réponses, configurez `assistant_endpoint` avec une URL de même origine. Votre serveur reçoit un objet JSON comme `{"question":"Comment installer le thème ?"}` et renvoie une réponse comme `{"answer":"Consultez les premiers pas."}`. En cas d’échec, Sylvane affiche les résultats de la recherche locale.
 
 Conservez les clés API sur le serveur et expliquez le traitement des questions dans votre politique de confidentialité.
 

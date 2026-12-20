@@ -1,9 +1,9 @@
 ---
-name: "Atlas"
+name: "Penwick"
 short_name: "AT"
-title: "Editorial standards and structure | Atlas"
+title: "Editorial standards and structure | Penwick"
 description: "The corrections policy and sourcing rules Research ships as a template, and how its layouts and colour tokens are put together."
-keywords: "atlas about, editorial standards, corrections policy"
+keywords: "penwick about, editorial standards, corrections policy"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"

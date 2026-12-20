@@ -1,9 +1,9 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "Accessibilité de la documentation | Keystone"
-description: "Comment la documentation Keystone atteint le contraste WCAG AAA en clair et en sombre, garde ses exemples de code lisibles et reçoit vos signalements."
-keywords: "accessibilité keystone, wcag aaa, documentation accessible"
+name: "Voussoir"
+short_name: "Voussoir"
+title: "Accessibilité de la documentation | Voussoir"
+description: "Comment la documentation Voussoir atteint le contraste WCAG AAA en clair et en sombre, garde ses exemples de code lisibles et reçoit vos signalements."
+keywords: "accessibilité voussoir, wcag aaa, documentation accessible"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibilité"
-headline: "Déclaration d'accessibilité de Keystone"
+headline: "Déclaration d'accessibilité de Voussoir"
 lead: "Ce que la documentation de la bibliothèque garantit à ses lecteurs, du contraste aux exemples de code."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -81,7 +81,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Keystone"
+label_home: "Accueil de Voussoir"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -118,7 +118,7 @@ label_in_numbers: "En chiffres"
 ---
 ## Le contraste dans les deux modes
 
-Le texte, les liens et le code du site Keystone atteignent le contraste
+Le texte, les liens et le code du site Voussoir atteignent le contraste
 WCAG 2.2 de niveau AAA, en mode clair comme en mode sombre. Un contrôle
 mesure les couleurs affichées dans un navigateur à chaque construction du
 thème.

@@ -1,7 +1,7 @@
 ---
-name: "Steward"
+name: "Fairholm"
 short_name: "ST"
-title: "About Steward | Institutional financial advisory theme"
+title: "About the Advisor theme | Institutional financial advice"
 description: "The principles, governance and accessibility foundations behind the Advisor institutional-finance theme."
 keywords: "about Advisor theme, financial advisory design"
 author: "SSG Theme Suite"
@@ -20,7 +20,7 @@ theme-color: "#113e34"
 brand_mark: "S"
 footer_note: "Independent stewardship for capital intended to last beyond a market cycle."
 cta_primary: "Book a conversation"
-eyebrow: "About Steward"
+eyebrow: "About Fairholm"
 headline: "Clarity is a form of stewardship."
 lead: "This theme turns dense institutional material into a calm, navigable and accountable digital experience."
 ui_who_we_help: "Who we help"
@@ -52,7 +52,7 @@ slug_about: "about"
 
 ## Designed for consequential information
 
-Steward is built for organisations that need to communicate expertise without
+The Advisor theme is built for organisations that need to communicate expertise without
 turning trust into theatre. Its hierarchy pairs editorial serif display type
 with compact operational labels, deliberate whitespace and a strict grid.
 

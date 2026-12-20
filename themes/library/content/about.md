@@ -1,9 +1,9 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "About the library and its maintainers | Keystone"
-description: "Who maintains Keystone, the sample JavaScript library, how its versions follow semantic versioning and how to reach the maintainers."
-keywords: "about keystone, semantic versioning, maintainers"
+name: "Voussoir"
+short_name: "Voussoir"
+title: "About the library and its maintainers | Voussoir"
+description: "Who maintains Voussoir, the sample JavaScript library, how its versions follow semantic versioning and how to reach the maintainers."
+keywords: "about voussoir, semantic versioning, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Keystone"
+headline: "About Voussoir"
 lead: "Who maintains the sample library, how versions are numbered and how to get in touch."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -85,7 +85,7 @@ from the Library theme names its maintainers here.
 
 ## How are versions numbered?
 
-Keystone follows semantic versioning: a major release may break your
+Voussoir follows semantic versioning: a major release may break your
 code, a minor release adds exports and a patch release fixes bugs. Each
 major release comes with a [migration guide](/migration/), and the
 [changelog](/changelog/) lists every release.

@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Who maintains the cryptography library | Enclave"
-description: "Who writes Enclave, the sample ML-KEM library for Rust, how its releases are versioned, and where its source and API reference are published."
+name: "Lattis"
+short_name: "Lattis"
+title: "Who maintains the cryptography library | Lattis"
+description: "Who writes Lattis, the sample ML-KEM library for Rust, how its releases are versioned, and where its source and API reference are published."
 keywords: "about, cryptography library, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "Who stands behind Enclave"
+headline: "Who stands behind Lattis"
 lead: "A post-quantum cryptography library whose code, test vectors and review history are all public."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave is free software under the MIT licence."
+licence_note: "Lattis is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -63,7 +63,7 @@ footer_feature_6_label: "WebAssembly"
 ---
 ## The maintainers
 
-Enclave is reviewed and released by the maintainers at Example Co, a
+Lattis is reviewed and released by the maintainers at Example Co, a
 fictional company standing in for a real team in this sample. Changes from
 outside contributors go through the same review, and every merged author is
 credited in the repository.
@@ -72,14 +72,14 @@ credited in the repository.
 
 | Item | Where |
 | :--- | :--- |
-| Source code (Rust, MIT licence) | [Enclave source repository](https://example.com/your-library/source/) |
-| Type and function documentation | [Enclave API reference](https://example.com/your-library/api/) |
+| Source code (Rust, MIT licence) | [Lattis source repository](https://example.com/your-library/source/) |
+| Type and function documentation | [Lattis API reference](https://example.com/your-library/api/) |
 | Threat model and report address | The [security page](/security/) |
 | General questions | The [contact page](/contact/) |
 
 ## Versions and key formats
 
-Enclave uses Semantic Versioning. Key and ciphertext encodings follow FIPS
+Lattis uses Semantic Versioning. Key and ciphertext encodings follow FIPS
 203 and do not change between releases. Every change to the API is listed in
 the [changelog](/changelog/), and upgrade steps are in the
 [migration guide](/migration/).

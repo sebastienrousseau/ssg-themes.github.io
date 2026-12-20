@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Governance | Fintech financial infrastructure theme"
-description: "Security attestations, sustainability accounting and accessibility conformance for a fictional platform, in Prism’s prose layout."
-keywords: "prism governance page, esg page example, ssg theme"
+description: "Security attestations, sustainability accounting and accessibility conformance for a fictional platform, in the Fintech theme’s prose layout."
+keywords: "corvane governance page, esg page example, ssg theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -118,6 +118,6 @@ ships from.
 
 ## About the Company
 
-Prism is a fictional company that exists to give this theme something to
+Corvane is a fictional company that exists to give this theme something to
 be about. Nothing on these pages describes a real product, customer,
 figure or attestation.

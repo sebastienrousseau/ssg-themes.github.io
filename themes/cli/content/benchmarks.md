@@ -1,8 +1,8 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "How to benchmark a sync on your workspace | Fleet"
-description: "How to time a Fleet sync, a symbol lookup and a first clone on your own workspace, and what to publish alongside each figure."
+name: "Shoal"
+short_name: "Shoal"
+title: "How to benchmark a sync on your workspace | Shoal"
+description: "How to time a Shoal sync, a symbol lookup and a first clone on your own workspace, and what to publish alongside each figure."
 keywords: "performance, benchmark method"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -15,11 +15,11 @@ changefreq: "monthly"
 eyebrow: "Performance"
 headline: "How to measure it on your workspace"
 lead: "This sample page publishes no figures; it shows how a real site can present its own."
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -96,9 +96,9 @@ footer_tagline: "Sample content for the CLI theme."
 
 | Measurement | How |
 | :--- | :--- |
-| Full sync, nothing changed | `time fleet sync` twice in a row |
-| Symbol lookup | `time fleet find YourType` |
-| First clone | `time fleet clone your-account` on an empty folder |
+| Full sync, nothing changed | `time shoal sync` twice in a row |
+| Symbol lookup | `time shoal find YourType` |
+| First clone | `time shoal clone your-account` on an empty folder |
 
 ## Publish the method with the number
 

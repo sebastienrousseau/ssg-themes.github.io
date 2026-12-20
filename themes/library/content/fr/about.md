@@ -1,9 +1,9 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "À propos de la bibliothèque et de l'équipe | Keystone"
-description: "Qui maintient Keystone, la bibliothèque JavaScript d'exemple, comment ses versions suivent la gestion sémantique et comment joindre l'équipe."
-keywords: "à propos de keystone, gestion sémantique de version, mainteneurs"
+name: "Voussoir"
+short_name: "Voussoir"
+title: "À propos de la bibliothèque et de l'équipe | Voussoir"
+description: "Qui maintient Voussoir, la bibliothèque JavaScript d'exemple, comment ses versions suivent la gestion sémantique et comment joindre l'équipe."
+keywords: "à propos de voussoir, gestion sémantique de version, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de Keystone"
+headline: "À propos de Voussoir"
 lead: "Qui maintient la bibliothèque d'exemple, comment les versions sont numérotées et comment prendre contact."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -81,7 +81,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Keystone"
+label_home: "Accueil de Voussoir"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -123,7 +123,7 @@ site construit avec le thème Library nomme ici ses mainteneurs.
 
 ## Comment les versions sont-elles numérotées ?
 
-Keystone suit la gestion sémantique de version : une version majeure peut
+Voussoir suit la gestion sémantique de version : une version majeure peut
 casser votre code, une mineure ajoute des exports et un correctif répare
 des bogues. Chaque version majeure s'accompagne d'un
 [guide de migration](/fr/migration/), et le

@@ -1,7 +1,7 @@
 # Accounting
 
-A product-site theme for a bank-statement parser library, on the PRISM
-design: a mega-menu top bar with a Developers panel, a product home page
+A product-site theme for a bank-statement parser library, on the Fintech
+theme's design: a mega-menu top bar with a Developers panel, a product home page
 (hero with an install command, a terminal window of CLI commands,
 capability tiles, the package suite and an about briefing), long-form
 content pages and a 404, on light and dark tokens gated at WCAG AAA.
@@ -21,8 +21,8 @@ content pages and a 404, on light and dark tokens gated at WCAG AAA.
 | `_layouts/index.html` | The product home page |
 | `_layouts/page.html` | A content page with a review date and a "Save page" bookmark button |
 | `_layouts/404.html` | The not-found page |
-| `_layouts/styles.css`, `main.js`, `theme-init.js` | PRISM's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
-| `_layouts/accounting-prism.css`, `accounting-prism.js` | The product-site components layered on PRISM (copy buttons, tables, bookmarks) |
+| `_layouts/styles.css`, `main.js`, `theme-init.js` | The Fintech theme's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
+| `_layouts/accounting-prism.css`, `accounting-prism.js` | The product-site components layered on the Fintech design (copy buttons, tables, bookmarks) |
 
 `content/` holds English sample pages for a fictional library ("Your
 library", CLI `yourlib`). `assets/_root/` holds the files the layouts load

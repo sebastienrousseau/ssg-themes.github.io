@@ -1,9 +1,9 @@
 ---
-name: "Atlas"
+name: "Penwick"
 short_name: "AT"
 title: "Research: a theme for research and essay publications"
 description: "Publish long-form work in a serif reading column, with visible recent writing and room for research notes and reference material."
-keywords: "atlas, editorial theme, knowledge hub, ssg theme, long-form publishing"
+keywords: "penwick, editorial theme, knowledge hub, ssg theme, long-form publishing"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 news_publication_date: "2026-08-11"
@@ -23,7 +23,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Editorial hub"
 headline: "A theme for writing meant to be read twice"
-lead: "Atlas is built for research notes, technical essays and reference pages: the kind of writing people arrive at from a search result years after publication."
+lead: "The Research theme is built for research notes, technical essays and reference pages: the kind of writing people arrive at from a search result years after publication."
 translation_key: "home"
 slug_articles: "articles/"
 slug_papers: "papers/"
@@ -71,7 +71,7 @@ gradient anywhere. The design gets out of the way.
 
 ## Structure over feed
 
-A knowledge hub needs durable pages more than it needs a stream. Atlas
+A knowledge hub needs durable pages more than it needs a stream. Penwick
 gives you an articles index, a papers index and an about page carrying
 editorial standards, all built from Markdown you control.
 
@@ -81,6 +81,6 @@ get one without you maintaining a second thing.
 
 ## What it is not
 
-Atlas ships no comment system, no newsletter capture, no share buttons and
+The Research theme ships no comment system, no newsletter capture, no share buttons and
 no reading-progress bar. Each of those is a third-party request, a consent
 obligation, or both. Add them deliberately if you need them.

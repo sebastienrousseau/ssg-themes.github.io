@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Contact | Fintech, thème d'infrastructure financière"
-description: "Page de contact de Prism, plateforme de paiements fictive : ce qu'une demande de trésorerie ou d'intégration doit préciser, et où part le formulaire."
-keywords: "prism contact, demande de trésorerie, intégration de paiements"
+description: "Page de contact de Corvane, plateforme de paiements fictive : ce qu'une demande de trésorerie ou d'intégration doit préciser, et où part le formulaire."
+keywords: "corvane contact, demande de trésorerie, intégration de paiements"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -19,7 +19,7 @@ form_action: "https://example.com/enquiries"
 nav_contact: "true"
 eyebrow: "Conseil"
 headline: "Préparer une intégration de trésorerie ou de paiements"
-lead: "Indiquez à l'équipe Prism les flux que vous voulez faire évoluer et qui les valide. Le formulaire est envoyé à l'adresse indiquée dans les métadonnées de cette page."
+lead: "Indiquez à l'équipe Corvane les flux que vous voulez faire évoluer et qui les valide. Le formulaire est envoyé à l'adresse indiquée dans les métadonnées de cette page."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -110,7 +110,7 @@ ui_form_submit: "Envoyer la demande"
 - **Qui valide.** Trésorerie, conformité ou ingénierie, pour que les bonnes
   personnes participent au premier échange.
 
-Prism est une entreprise fictive : personne ne répondra à ce formulaire
+Corvane est une entreprise fictive : personne ne répondra à ce formulaire
 tant que vous ne l'aurez pas relié à votre propre service.
 
 ## Brancher le formulaire
