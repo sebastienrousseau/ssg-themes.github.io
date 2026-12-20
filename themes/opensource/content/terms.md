@@ -13,7 +13,7 @@ schema: "page"
 changefreq: "yearly"
 eyebrow: "Terms"
 headline: "Terms for the Opensource site and tool"
-lead: "Short and plain: the software and this site are offered as they are."
+lead: "Short and plain: we offer the software and this site as they are."
 crumb_label: "Terms"
 brand_name: "Opensource"
 nav_extra_label: "Changelog"
@@ -63,11 +63,11 @@ text is in the `LICENSE` file of the source repository.
 
 ## Which licence applies to this website?
 
-The theme this site is built with is MIT licensed, its sample content
+The theme behind this site uses the MIT licence too, sample content
 included.
 
 ## Anything else?
 
-The pages here are written in good faith and may lag behind the latest
-release; the [changelog](/changelog/) is the record of what shipped.
+We write these pages in good faith, but they may lag behind the latest
+release. The [changelog](/changelog/) records what shipped.
 Report a mistake through the [contact page](/contact/).

@@ -58,7 +58,7 @@ import readability_text as rt
 READABILITY_PENDING = frozenset({
     "(gallery)", "academic", "accounting", "advisor", "ai", "app", "audio", "banking",
     "blog", "cli", "consulting", "dashboard", "data", "docs", "ecommerce",
-    "font", "generator", "ide", "investment", "opensource", "payments", "planner",
+    "font", "generator", "ide", "investment", "payments", "planner",
     "platform", "portfolio", "product", "research", "saas", "science", "security",
     "specification",
 })

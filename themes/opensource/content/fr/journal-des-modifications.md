@@ -14,7 +14,7 @@ layout: "page"
 changefreq: "weekly"
 eyebrow: "Journal des modifications"
 headline: "Les versions d’Opensource"
-lead: "La plus récente en premier. Les numéros suivent le versionnage sémantique."
+lead: "Ce qui a changé dans chaque version, la plus récente en haut. Les numéros suivent la règle SemVer."
 nav_extra_current: "true"
 crumb_label: "Journal des modifications"
 brand_name: "Opensource"
@@ -136,27 +136,27 @@ fr_current: ' aria-current="true"'
 ---
 ## Non publié
 
-- **Ajout :** une option `--since` pour `opensource check`, qui ne vérifie que
-  les fichiers modifiés depuis une référence Git.
+- **Ajout :** une option `--since` pour `opensource check`. Elle ne teste que
+  les fichiers changés depuis un point donné de Git.
 
 ## 2.1.0, 26 octobre 2026
 
 - **Ajout :** `opensource check --json` produit des résultats lisibles par une machine.
-- **Modification :** le script d’installation vérifie la signature avant de décompresser.
-- **Correction :** la construction ne s’arrête plus sur un dossier vide.
+- **Changé :** le script d’installation teste la signature avant d’ouvrir l’archive.
+- **Corrigé :** un dossier vide ne bloque plus la construction.
 
 ## 2.0.0, 2 juin 2026
 
-- **Modification :** des sous-commandes comme `opensource build` et
+- **Changé :** des sous-commandes comme `opensource build` et
   `opensource check` remplacent les options de la version 1. Les anciennes
-  options fonctionnent encore, avec un avertissement ; le
-  [guide de migration](/fr/migration/) donne la correspondance de chacune.
-- **Modification :** le dossier de sortie par défaut est désormais `dist/`.
-- **Ajout :** les extensions s’exécutent dans l’ordre de la configuration.
-- **Ajout :** l’application de bureau, une fenêtre sur les mêmes étapes de
-  construction, de vérification et de publication, dans le paquet de chaque plateforme.
+  options marchent encore, avec un avertissement. Le
+  [guide de migration](/fr/migration/) donne leur équivalent.
+- **Changé :** le dossier de sortie par défaut devient `dist/`.
+- **Ajout :** les extensions tournent dans l’ordre du fichier de réglages.
+- **Ajout :** l’application de bureau, une fenêtre sur les mêmes étapes que
+  la ligne de commande, dans le paquet de chaque système.
 
 ## 1.0.0, 14 novembre 2025
 
-- **Ajout :** la première version stable. À partir d’ici, la ligne de
-  commande et le fichier de configuration suivent le versionnage sémantique.
+- **Ajout :** la première version stable. Dès lors, la ligne de
+  commande et le fichier de réglages suivent la règle SemVer.

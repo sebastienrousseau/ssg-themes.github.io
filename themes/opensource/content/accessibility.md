@@ -56,18 +56,18 @@ fr_current: ''
 ---
 ## What does the site do?
 
-- Text colour pairs, the terracotta accent on links and buttons included,
-  are checked at a contrast ratio of at least 7:1, and borders and focus
-  rings at 3:1, in light and dark mode. The build stops if one falls short.
+- Every text colour pair meets a contrast ratio of at least 7:1 in light and
+  dark mode, the terracotta links and buttons included. Borders and focus
+  rings meet 3:1. The build stops if one falls short.
 - Commands and terminal output are text, never screenshots, so a screen
   reader can read them and you can select them. The Copy buttons announce
-  when a command is on the clipboard, and are hidden when scripting is off.
+  when a command is on the clipboard. They stay out of sight when scripting is off.
 - Reference tables, such as the [command reference](/documentation/),
   have header rows.
 - The header menu works without JavaScript. On small screens it is a
   disclosure button that announces its expanded state, and Escape closes it.
-- Motion is limited to a short slide as tiles scroll into view, and it is
-  off when your system asks for reduced motion.
+- The only motion is a short slide as tiles scroll into view. It stops
+  when your system asks for reduced motion.
 - Every page has a skip link, one level-one heading and a language
   attribute, and the header offers light, dark and system themes.
 

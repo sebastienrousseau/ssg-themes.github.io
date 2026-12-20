@@ -14,7 +14,7 @@ layout: "page"
 changefreq: "yearly"
 eyebrow: "À propos"
 headline: "Qui fait Opensource"
-lead: "Opensource est un projet open source fictif, utilisé ici comme contenu d’exemple pour ce thème."
+lead: "Opensource est un projet open source inventé pour ce thème. Voici qui le fait vivre, comment l’équipe décide et comment elle numérote les versions."
 crumb_label: "À propos"
 brand_name: "Opensource"
 nav_extra_label: "Versions"
@@ -148,15 +148,15 @@ fr_current: ' aria-current="true"'
 ## Qui le maintient ?
 
 Un petit groupe de mainteneurs relit les modifications et publie les
-versions. Toute personne dont plusieurs pull requests ont été fusionnées
-peut être invitée à le rejoindre.
+versions. Ils peuvent inviter toute personne qui a déjà vu plusieurs de ses
+pull requests acceptées.
 
 ## Comment les décisions sont-elles prises ?
 
 Une proposition commence par un ticket. Une petite modification demande
-l’accord d’un mainteneur ; une modification de la ligne de commande ou du
-fichier de configuration en demande deux, et figure dans le
-[journal des modifications](/fr/journal-des-modifications/) avant sa publication.
+l’accord d’un mainteneur. Un changement de la ligne de commande ou du
+fichier de configuration en demande deux. Il entre dans le
+[journal des modifications](/fr/journal-des-modifications/) avant sa sortie.
 
 ## Comment les versions sont-elles numérotées ?
 

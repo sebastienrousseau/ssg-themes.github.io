@@ -14,7 +14,7 @@ layout: "page"
 changefreq: "monthly"
 eyebrow: "Guide"
 headline: "Vérifiez ce que vous installez"
-lead: "Chaque paquet peut être contrôlé avant de s’exécuter, et les signalements de sécurité vont aux mainteneurs, en privé."
+lead: "Vous pouvez contrôler chaque paquet avant de le lancer. Les failles de sécurité se signalent aux mainteneurs, en privé."
 nav_security: "true"
 crumb_label: "Vérifier les versions"
 prev_href: "migration/"
@@ -145,7 +145,7 @@ fr_current: ' aria-current="true"'
 ---
 ## Vérifier un téléchargement
 
-Chaque paquet d’une version est accompagné de deux fichiers : un fichier
+Chaque paquet d’une version arrive avec deux fichiers : un fichier
 `.sha256` et une signature OpenPGP `.asc`. Contrôlez les deux avant de le
 décompresser :
 

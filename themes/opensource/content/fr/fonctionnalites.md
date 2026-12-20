@@ -148,9 +148,9 @@ opensource build
 ## Vérifier
 
 **`opensource check` lance toutes les vérifications et n’écrit rien.** Il
-signale chaque problème avec son fichier et son numéro de ligne, et renvoie
-un code non nul quand un constat atteint le niveau fixé par `fail_on` : il
-peut donc arrêter une tâche de CI.
+signale chaque problème avec son fichier et son numéro de ligne. Si un
+constat atteint le niveau fixé par `fail_on`, il renvoie un code non nul et
+peut arrêter une tâche de CI.
 
 - **Configuration :** clés inconnues et types incorrects dans `opensource.toml`.
 - **Liens :** chaque lien interne mène à un fichier construit.
@@ -180,9 +180,11 @@ et arm64. Rien d’autre à installer au préalable.
 
 ## Trois éditions
 
-L’**application de bureau** affiche dans une fenêtre les résultats de
-construction, de vérification et de publication de chaque projet, et ouvre
-le fichier et la ligne derrière chaque problème. La **ligne de commande** est
+L’**application de bureau** montre dans une fenêtre ce que donnent la
+construction, les tests et la mise en ligne de chaque projet. Elle ouvre
+le fichier et la ligne de chaque problème.
+
+La **ligne de commande** est
 le même moteur, en un seul binaire pour les terminaux et les scripts.
 L’**image de CI** est un conteneur léger avec la ligne de commande et ses
 outils de signature. Les trois lisent le même `opensource.toml`, lancent les

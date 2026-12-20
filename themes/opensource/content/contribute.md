@@ -64,8 +64,8 @@ as the [security page](/security/#report-a-vulnerability) explains.
 
 ## Good first issues
 
-Issues labelled *good first issue* are small, well described and have a
-maintainer ready to help. Comment on one to claim it.
+Issues with the *good first issue* label are small and clear, and a
+maintainer is ready to help. Comment on one to claim it.
 
 ## Send a change
 
@@ -87,6 +87,6 @@ conduct@example.com; the maintainers reply privately.
 
 ## Sponsor the project
 
-Sponsorship pays for CI time, the release signing infrastructure and
-maintainer hours. Sponsors are thanked on the home page and get no
-features that other users lack. Write to sponsor@example.com to set it up.
+Sponsors pay for CI time, the keys that sign each release and
+maintainer hours. The home page thanks each sponsor, and sponsors get no
+extra features. Write to sponsor@example.com to set it up.

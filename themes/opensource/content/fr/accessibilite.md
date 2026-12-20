@@ -135,22 +135,22 @@ fr_current: ' aria-current="true"'
 ---
 ## Que fait le site ?
 
-- Les paires de couleurs du texte, y compris l’accent terre cuite des liens
-  et des boutons, sont contrôlées à un rapport de contraste d’au moins 7:1,
-  et les bordures et anneaux de focus à 3:1, en mode clair comme en mode
-  sombre. La construction s’arrête si l’un d’eux est insuffisant.
+- Chaque paire de couleurs du texte atteint un contraste d’au moins 7:1, en
+  mode clair comme en mode sombre. Cela vaut aussi pour les liens et boutons
+  terre cuite. Les bordures et anneaux de focus atteignent 3:1. La
+  construction s’arrête si l’un d’eux ne suffit pas.
 - Les commandes et les sorties du terminal sont du texte, jamais des
   captures d’écran : un lecteur d’écran peut les lire et vous pouvez les
   sélectionner. Les boutons Copier indiquent quand une commande est dans le
-  presse-papiers, et sont masqués quand les scripts sont désactivés.
+  presse-papiers. Ils disparaissent quand les scripts sont coupés.
 - Les tableaux de référence, comme la
   [référence des commandes](/fr/documentation/), ont des lignes d’en-tête.
 - Le menu de l’en-tête fonctionne sans JavaScript. Sur petit écran, c’est
   un bouton de dévoilement qui annonce son état, et la touche Échap le ferme.
-- Les animations se limitent à un court glissement des tuiles qui entrent
-  à l’écran, et disparaissent quand votre système demande moins de mouvement.
+- Seul un court glissement anime les tuiles qui entrent à l’écran. Il
+  disparaît quand votre système demande moins de mouvement.
 - Chaque page a un lien d’évitement, un seul titre de niveau un et un
-  attribut de langue, et l’en-tête propose les thèmes clair, sombre et système.
+  attribut de langue. L’en-tête propose les thèmes clair, sombre et système.
 
 ## Comment est-ce vérifié ?
 
@@ -160,5 +160,5 @@ générateur de site, qui comprend ses vérifications WCAG.
 ## Comment signaler un obstacle ?
 
 Utilisez le [formulaire de contact](/fr/contact/). Indiquez la page et ce que
-vous cherchiez à faire, par exemple copier une commande ou lire un tableau,
-pour que les mainteneurs puissent reproduire le problème.
+vous cherchiez à faire, par exemple copier une commande ou lire un tableau.
+Les mainteneurs pourront ainsi reproduire le problème.

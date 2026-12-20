@@ -13,7 +13,7 @@ schema: "page"
 changefreq: "yearly"
 eyebrow: "About"
 headline: "Who makes Opensource"
-lead: "Opensource is a fictional open-source project, used here as sample content for this theme."
+lead: "Opensource is a made-up open-source project. This page shows who runs it, how they decide and how they number releases."
 crumb_label: "About"
 brand_name: "Opensource"
 nav_extra_label: "Changelog"
@@ -68,14 +68,14 @@ fr_current: ''
 
 ## Who maintains it?
 
-A small group of maintainers reviews changes and cuts releases. Anyone who
-has had several pull requests merged can be invited to join them.
+A small group of maintainers reviews changes and cuts releases. They may
+invite anyone who has had several pull requests merged to join them.
 
 ## How are decisions made?
 
-Proposals start as an issue. Small changes need one maintainer's approval;
-changes to the command line or the configuration file need two, and are
-listed in the [changelog](/changelog/) before they ship.
+Proposals start as an issue. Small changes need one maintainer's approval.
+Changes to the command line or the config file need two, and the
+[changelog](/changelog/) lists them before they ship.
 
 ## How is it versioned?
 
