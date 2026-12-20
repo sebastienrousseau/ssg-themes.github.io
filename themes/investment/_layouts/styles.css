@@ -97,6 +97,9 @@
 :root,
 :root[data-theme="light"] {
   --bg: #f6f3ec;
+  --fold-s: url("images/beonux-fold-light-640.webp");
+  --fold-m: url("images/beonux-fold-light-1200.webp");
+  --fold-l: url("images/beonux-fold-light-1920.webp");
   --bg-soft: #ece7dc;
   --surface: #fffdf8;
   --surface-soft: #f1ece2;
@@ -124,6 +127,9 @@
 
 :root[data-theme="dark"] {
   --bg: #0d0c0b;
+  --fold-s: url("images/beonux-fold-dark-640.webp");
+  --fold-m: url("images/beonux-fold-dark-1200.webp");
+  --fold-l: url("images/beonux-fold-dark-1920.webp");
   --bg-soft: #161412;
   --surface: #1a1816;
   --surface-soft: #24211e;
@@ -152,6 +158,9 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0d0c0b;
+    --fold-s: url("images/beonux-fold-dark-640.webp");
+    --fold-m: url("images/beonux-fold-dark-1200.webp");
+    --fold-l: url("images/beonux-fold-dark-1920.webp");
     --bg-soft: #161412;
     --surface: #1a1816;
     --surface-soft: #24211e;
@@ -750,3 +759,14 @@ html { scroll-padding-block-start: 5.5rem; }
   .site-header .header-cta { display: none; }
   .site-header .nav-cta-menu { display: inline-flex; margin-block-start: 0.5rem; }
 }
+
+/* ---------- page ground: the beonux Fold wallpaper ----------
+   A fixed layer under every band, at a strength low enough that the page
+   ground still reads as --bg: the opaque bands (soft, scene, cards,
+   footer) cover it, and it only shows faintly through the plain ones.
+   The rung follows the viewport so a phone fetches the 640px file, and
+   only the active scheme's file is requested. */
+body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--fold-s) center / cover no-repeat; opacity: var(--fold-strength, 0.07); }
+@media (min-width: 40.0625rem) { body::before { background-image: var(--fold-m); } }
+@media (min-width: 75.0625rem) { body::before { background-image: var(--fold-l); } }
+@media (prefers-reduced-transparency: reduce), (forced-colors: active), print { body::before { display: none; } }

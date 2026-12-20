@@ -8,6 +8,7 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | Product | `product/images/rider.webp` | `https://cloudcdn.pro/stocks/images/isaac-quesada-0-idx4o9_2o-1200.webp` |
 | Product | `product/images/motion-{320,640,1200}.webp`, `product/images/motion.webp` | `https://cloudcdn.pro/stocks/images/osman-rana-G7VN8NadjO0-{320,640,1200}.webp` |
 | Investment | `investment/images/architecture.webp` | `https://cloudcdn.pro/stocks/images/tadas-petrokas-ITqpES3TycI-unsplash-1200.webp` |
+| Investment | `investment/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` (page ground, CSS) | `https://cloudcdn.pro/stocks/images/beonux-fold-{light,dark}-{640,1200,1920}.webp` |
 | Ecommerce | `ecommerce/images/sofa.webp` | `https://cloudcdn.pro/stocks/images/sinclair-creates-xKi8yLviaSw-1200.webp` |
 | Ecommerce | `ecommerce/images/craft-{320,640,1200}.webp`, `ecommerce/images/craft.webp` | `https://cloudcdn.pro/stocks/images/ylanite-koppens-1445419-{320,640,1200}.webp` |
 | Portfolio | `portfolio/images/portrait-{320,640}.webp`, `portfolio/images/portrait.webp` | `https://cloudcdn.pro/stocks/images/sound-on-3394650-{320,640,1200}.webp` |
