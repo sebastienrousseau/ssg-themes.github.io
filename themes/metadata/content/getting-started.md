@@ -130,7 +130,7 @@ Metadata reads the metadata block at the top of a document. Follow this guide to
 <span class="terminal-dot dot-red"></span>
 <span class="terminal-dot dot-yellow"></span>
 <span class="terminal-dot dot-green"></span>
-<span class="terminal-title">shell — yourlib</span>
+<span class="terminal-title">shell: yourlib</span>
 </div>
 <div class="terminal-body">
 <div class="t-line"><span class="t-prompt">$</span>yourlib read post.md --format json</div>

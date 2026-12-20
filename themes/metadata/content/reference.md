@@ -96,7 +96,7 @@ The library exposes a few small functions, each returning a result rather than p
 <span class="terminal-dot dot-red"></span>
 <span class="terminal-dot dot-yellow"></span>
 <span class="terminal-dot dot-green"></span>
-<span class="terminal-title">shell — yourlib --help</span>
+<span class="terminal-title">shell: yourlib --help</span>
 </div>
 <div class="terminal-body">
 <div class="t-line"><span class="t-prompt">$</span>yourlib read &lt;file&gt; [--format json|yaml|toml] [--output &lt;path&gt;]</div>
