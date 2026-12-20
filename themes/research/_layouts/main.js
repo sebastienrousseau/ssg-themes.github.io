@@ -129,54 +129,5 @@
       }
     }
 
-
-    /* ---------------- copy buttons ---------------- */
-    /* Each button names, in data-copy, the id of the code element it
-       copies. Without scripting the buttons stay hidden (html.no-js) and
-       the command remains selectable text. The visible label changes to
-       data-copied for two seconds; the button keeps its accessible name
-       and a polite live region announces the result. */
-    var copyButtons = document.querySelectorAll('[data-copy]');
-    if (copyButtons.length) {
-      var status = document.createElement('p');
-      status.className = 'visually-hidden';
-      status.setAttribute('role', 'status');
-      document.body.appendChild(status);
-
-      Array.prototype.forEach.call(copyButtons, function (button) {
-        var source = document.getElementById(button.getAttribute('data-copy'));
-        if (!source) return;
-        var label = button.firstChild;
-        var original = label.nodeValue;
-        var done = button.getAttribute('data-copied') || 'Copied';
-
-        var selectSource = function () {
-          var range = document.createRange();
-          range.selectNodeContents(source);
-          var selection = window.getSelection();
-          selection.removeAllRanges();
-          selection.addRange(range);
-        };
-
-        button.addEventListener('click', function () {
-          var text = source.textContent;
-          var confirm = function () {
-            label.nodeValue = done;
-            status.textContent = done;
-            window.setTimeout(function () {
-              label.nodeValue = original;
-              status.textContent = '';
-            }, 2000);
-          };
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            navigator.clipboard.writeText(text).then(confirm, selectSource);
-          } else {
-            /* No clipboard API (an insecure origin, an older browser):
-               select the command so the keyboard shortcut copies it. */
-            selectSource();
-          }
-        });
-      });
-    }
   });
 })();
