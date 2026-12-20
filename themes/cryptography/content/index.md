@@ -1,6 +1,6 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
+name: "Lattis"
+short_name: "Lattis"
 title: "Cryptography: a theme for crypto library websites"
 description: "Cryptography is an SSG theme for a cryptography library's website, shown with a sample Rust library implementing ML-KEM key encapsulation from FIPS 203."
 keywords: "cryptography library, ML-KEM, FIPS 203, post-quantum cryptography, key encapsulation"
@@ -21,7 +21,7 @@ hero_copy_label: "Copy the install command"
 eyebrow: "Post-quantum cryptography"
 headline: "Establish a shared secret."
 lead: "Use ML-KEM, the key-encapsulation mechanism defined in FIPS 203, through a small, typed Rust API."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "A sample post-quantum cryptography library implementing ML-KEM (FIPS 203) key encapsulation."
 product_os: "Linux, macOS, Windows"
@@ -36,7 +36,7 @@ api_docs_label: "API reference"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave is free software under the MIT licence."
+licence_note: "Lattis is free software under the MIT licence."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "ml-kem-key-encapsulation"
 nav_feature_1_title: "ML-KEM"
@@ -129,12 +129,12 @@ highlight_3_link: "Compare the parameter sets"
 highlight_3_text: "Public key 1,568, secret key 3,168, ciphertext 1,568. The highest security level."
 install_heading: "A shared secret in ten lines of Rust"
 install_lead: "Add the library, generate a key pair, encapsulate against the public key and decapsulate with the secret key."
-install_label: "Ways to add Enclave"
+install_label: "Ways to add Lattis"
 install_1: "cargo add your-library"
 install_2: "cargo add your-library-wasm"
 code_html: "<span class\u003d\"syn-keyword\">use</span> your_library::\u007bKemCore, MlKem768\u007d;\n\n<span class\u003d\"syn-keyword\">fn</span> <span class\u003d\"syn-function\">main</span>() -&gt; Result&lt;(), your_library::Error&gt; \u007b\n    <span class\u003d\"syn-keyword\">let mut</span> rng \u003d your_library::<span class\u003d\"syn-function\">os_rng</span>();\n    <span class\u003d\"syn-comment\">// Receiver: a key pair</span>\n    <span class\u003d\"syn-keyword\">let</span> (dk, ek) \u003d MlKem768::<span class\u003d\"syn-function\">generate</span>(&amp;<span class\u003d\"syn-keyword\">mut</span> rng)?;\n    <span class\u003d\"syn-comment\">// Sender: a ciphertext and its shared secret</span>\n    <span class\u003d\"syn-keyword\">let</span> (ct, ss_sender) \u003d ek.<span class\u003d\"syn-function\">encapsulate</span>(&amp;<span class\u003d\"syn-keyword\">mut</span> rng)?;\n    <span class\u003d\"syn-comment\">// Receiver: the same shared secret</span>\n    <span class\u003d\"syn-keyword\">let</span> ss_receiver \u003d dk.<span class\u003d\"syn-function\">decapsulate</span>(&amp;ct);\n    <span class\u003d\"syn-function\">assert_eq!</span>(ss_sender, ss_receiver);\n    Ok(())\n\u007d"
 trust_heading: "Built to be checked, not taken on trust"
-trust_lead: "Enclave publishes its threat model, its constant-time claims function by function, and the checks behind them."
+trust_lead: "Lattis publishes its threat model, its constant-time claims function by function, and the checks behind them."
 trust_text: "Read the security page before you depend on it: it says what has been checked, and what has not."
 trust_cta: "Read the security model"
 metric_1_label: "Known-answer tests"
@@ -161,9 +161,9 @@ stream_2: "your-library-wasm: WebAssembly bindings"
 stream_3: "your-library-hybrid: hybrid key exchange"
 stream_4: "your-library-pkcs8: key files"
 ---
-## What is Enclave?
+## What is Lattis?
 
-Enclave is a free, open-source Rust library that implements **ML-KEM**,
+Lattis is a free, open-source Rust library that implements **ML-KEM**,
 the post-quantum key-encapsulation mechanism standardised in FIPS 203. Two
 parties use it to agree on a 32-byte shared secret: the receiver generates a
 key pair, the sender encapsulates a secret against the public key, and the
@@ -177,5 +177,5 @@ the cases where a different library fits better.
 
 ## Who makes it?
 
-Enclave is written by the maintainers at Example Co and its
+Lattis is written by the maintainers at Example Co and its
 contributors. Read more on the [about page](/about/).
