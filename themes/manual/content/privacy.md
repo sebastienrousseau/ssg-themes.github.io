@@ -4,7 +4,7 @@ description: "This site sets no cookies, runs no analytics and collects no perso
 keywords: "privacy policy"
 layout: "page"
 schema_type: "WebPage"
-headline: "Privacy on this site"
+headline: "What this guide stores, and what it does not"
 date: "2026-12-08"
 language: "en-GB"
 locale: "en_GB"
