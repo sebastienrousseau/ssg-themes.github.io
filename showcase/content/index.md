@@ -439,10 +439,10 @@ stat_thirdparty: "third-party requests, on every page"
     <article class="tile-wrapper theme-dark" data-tile-id="accounting">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
-          <p class="eyebrow">Developer Tools</p>
+          <p class="eyebrow">Marketing</p>
           <h3>Accounting</h3>
-          <p class="tile-subhead">Theme for a bank-statement parser: mega-menu navigation, a camt.053 home page with a CLI sample, feature tiles and reference pages.</p>
-          <p class="tile-callout">3 layouts · Bank statement processing website</p>
+          <p class="tile-subhead">Theme for a small accountancy practice: a services mega-menu, a home page with a sample filing diary, service pages with FAQs, pricing and contact.</p>
+          <p class="tile-callout">3 layouts · Small-business accountancy practice website</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="accounting/" aria-label="View demo: Accounting">View demo</a>

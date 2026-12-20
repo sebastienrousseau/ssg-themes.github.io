@@ -439,10 +439,10 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
     <article class="tile-wrapper theme-dark" data-tile-id="accounting">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
-          <p class="eyebrow">Outils pour développeurs</p>
+          <p class="eyebrow">Marketing</p>
           <h3>Accounting</h3>
-          <p class="tile-subhead">Thème pour un analyseur de relevés bancaires : méga-menu, accueil camt.053 avec exemple en ligne de commande, tuiles de fonctionnalités et pages de référence.</p>
-          <p class="tile-callout">3 gabarits · Page produit, pages de contenu, 404</p>
+          <p class="tile-subhead">Thème pour un petit cabinet comptable : méga-menu des services, accueil avec un agenda fiscal d’exemple, pages de services avec FAQ, tarifs et contact.</p>
+          <p class="tile-callout">3 gabarits · Site d’un cabinet comptable pour petites entreprises</p>
         </div>
         <div class="tile-ctas">
           <a class="button" href="../accounting/" aria-label="Voir la démo (en anglais) : Accounting" hreflang="en">Voir la démo</a>
