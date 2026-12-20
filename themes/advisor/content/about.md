@@ -52,8 +52,8 @@ label_langs: "Language"
 ## Designed for consequential information
 
 The Advisor theme is built for organisations that need to communicate expertise without
-turning trust into theatre. Its hierarchy pairs editorial serif display type
-with compact operational labels, deliberate whitespace and a strict grid.
+turning trust into theatre. Its hierarchy pairs large, tightly tracked display type in the
+system face with compact operational labels, deliberate whitespace and a strict grid.
 
 ## Accessibility is structural
 

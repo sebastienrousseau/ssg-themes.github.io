@@ -7,6 +7,26 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- The site name, header brand, home heading, page titles and `WebSite`
+  structured data read "Academic", the theme's own name; Nora Valcourt
+  stays the fictional person the profile is about.
+- Type uses Skeletonic's system stacks (SF Pro on Apple devices, the
+  platform interface face elsewhere) for text, display and code. The
+  self-hosted Inter, Newsreader, JetBrains Mono and Noto files,
+  `fonts.css`, the webfont warm-up in `main.js` and `theme-init.js`,
+  and `tools/limit_font_axes.py` are removed. A live site that synced
+  these layouts no longer requests `/fonts/fonts.css`.
+- The header and footer take optional translated labels, links and
+  menu HTML (`nav_menu`, `footer_cols`, `ui_*` and friends, listed in the
+  README). French pages set them, so their menu, footer and controls are
+  French and link to French pages; unset, the English output is unchanged.
+- The colour-scheme control, menu button, submenu chevrons, search,
+  back-to-top and "ask an assistant" icons are beonux glyphs, replacing
+  emoji and hand-drawn paths.
+- The Speaking, Case studies, Library, Topics, Tags and open-source hub
+  sample pages, English and French, carry full sample content in place
+  of one-paragraph stubs, and the home page's "From the desk" cards point
+  at an article, a report and a workshop rather than at section pages.
 - The `project` and `playlist` heroes take their heading, accessible
   name and call-to-action labels from optional front-matter keys, so a
   French or product page no longer repeats the built-in English heading.

@@ -56,7 +56,7 @@ Un cabinet de conseil se juge à sa préparation ; ce site aussi. [Static Site G
 
 ## La feuille de style de base
 
-Les titres à empattements, les libellés compacts et la grille stricte appartiennent au thème Advisor. Ils reposent sur [Skeletonic](https://skeletonic.com/), qui fournit le socle CSS.
+Les grands titres à l’approche serrée, les libellés compacts et la grille stricte appartiennent au thème Advisor. Ils reposent sur [Skeletonic](https://skeletonic.com/), qui fournit le socle CSS.
 
 ## Pour aller plus loin
 

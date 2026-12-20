@@ -4,7 +4,7 @@
 # figure here is fictional; replace them with your own.
 
 title: "Academic : thème de profil pour chercheurs et auteurs"
-name: "Nora Valcourt"
+name: "Academic"
 subtitle: "Chercheuse et autrice indépendante. Le logiciel, les normes et l'art de les expliquer."
 description: "Academic est un thème de site personnel pour chercheurs et auteurs : articles, publications, conférences et projets réunis, avec une autrice fictive."
 layout: "index"
@@ -26,13 +26,15 @@ image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp
 image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 image_width: "1200"
 image_height: "960"
-banner: "https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-1920.webp"
-banner_alt: "Photographie abstraite d'exemple."
+banner: "https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-1920.webp"
+banner_alt: "Un système d’équations linéaires imprimé sur une page."
 banner_width: "1920"
-banner_height: "1187"
+banner_height: "1188"
 hero_credentials: "<a href=\"/fr/a-propos/index.html\">Chercheuse et autrice indépendante</a> · <a href=\"/fr/recherche/index.html\">Autrice de publications d'exemple</a> · Intervenante lors d'<a href=\"/fr/speaking/index.html\">événements communautaires</a>"
-hero_headline: "Écrits, recherches et conférences de Nora Valcourt"
-hero_sub: "Écrits, recherches, conférences et projets d'une seule personne, au même endroit."
+hero_cta_url: '/fr/articles/index.html'
+hero_cta_label: 'Lire les dernières recherches'
+hero_headline: 'Academic<span class="visually-hidden">, édition française</span>'
+hero_sub: "Publications, articles, conférences et logiciels de recherche de Nora Valcourt, chercheuse indépendante fictive, au même endroit."
 hero_clock_caption: "Heure locale · Horloge d'exemple"
 promo_banner_title: "Une question sur une conférence, une publication ou un projet ?"
 promo_banner_sub: "Écrivez une courte note avec un peu de contexte. La réponse arrive en général sous quelques jours ouvrés."
@@ -52,7 +54,7 @@ item_description: "Academic est un thème de site personnel pour chercheurs et a
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
-apple-mobile-web-app-title: "Nora Valcourt : écrits, recherches et conférences"
+apple-mobile-web-app-title: "Academic"
 twitter_title: "Academic | Thème de profil pour chercheurs et auteurs"
 twitter_description: "Academic est un thème de site personnel pour chercheurs et auteurs : articles, publications, conférences et projets réunis, avec une autrice fictive."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
@@ -60,7 +62,7 @@ twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bl
 twitter_url: "https://example.com/fr/"
 author_website: "https://example.com/fr/"
 site_last_updated: "2026-05-11"
-brand_name: "Nora Valcourt"
+brand_name: "Academic"
 brand_first_name: "Nora"
 brand_url: "https://example.com/"
 brand_domain: "example.com"
@@ -106,11 +108,11 @@ newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les
 newsletter_placeholder: "vous@example.com"
 footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
 signatures_url: "/trust/index.html"
-schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Nora Valcourt est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Academic.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Nora Valcourt\",\n      \"description\": \"Écrits, recherches, conférences et projets de Nora Valcourt, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Nora Valcourt est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Academic.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Academic\",\n      \"description\": \"Écrits, recherches, conférences et projets de Nora Valcourt, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Academic\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
 author: "hello@example.com (Nora Valcourt)"
 cdn: "https://cloudcdn.pro"
 cname: ""
-copyright: "© 2026 Nora Valcourt. Contenu d'exemple sous licence MIT."
+copyright: "© 2026 Academic. Contenu d'exemple sous licence MIT."
 charset: "UTF-8"
 changefreq: "monthly"
 format-detection: "telephone=no"
@@ -155,6 +157,27 @@ lang_change: "Changer de langue"
 label_langs: "Langue"
 en_current: ''
 fr_current: ' aria-current="true"'
+home_url: '/fr/index.html'
+ui_primary_nav: 'Navigation principale'
+nav_menu: '<ul class="ap-menu"><li class="has-sub"><a href="/fr/bibliotheque/index.html">Analyses</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Afficher le sous-menu Analyses"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-insights" class="ap-sub"><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Publications et rapports</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/sujets/index.html">Parcourir par sujet</a></li></ul></li><li class="has-sub"><a href="/fr/suite/index.html">Logiciel libre</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Afficher le sous-menu Logiciel libre"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-open-source" class="ap-sub"><li><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></li><li><a href="/fr/boite-a-outils-docs/index.html">Documentation</a></li><li><a href="/fr/boite-a-outils-reference/index.html">Référence de l’API</a></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes d’intégration</a></li><li><a href="/fr/projets/index.html">Projets libres</a></li></ul></li><li class="has-sub"><a href="/fr/speaking/index.html">Conférences</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-speaking" aria-label="Afficher le sous-menu Conférences"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-speaking" class="ap-sub"><li><a href="/fr/speaking/index.html">Prises de parole</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></li><li class="has-sub"><a href="/fr/a-propos/index.html">À propos</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Afficher le sous-menu À propos"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-about" class="ap-sub"><li><a href="/fr/a-propos/index.html">Profil complet</a></li><li><a href="/fr/trust/index.html">Confiance et conformité</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></li></ul>'
+ui_theme_light: 'Thème clair'
+ui_theme_dark: 'Thème sombre'
+ui_theme_system: 'Système'
+ui_colour_scheme: 'Jeu de couleurs'
+ui_search: 'Rechercher'
+contact_url: '/fr/contact/index.html'
+ui_get_in_touch: 'Écrire'
+ui_toggle_nav: 'Afficher la navigation'
+ui_newsletter: 'Inscription à la lettre'
+ui_subscribe: 'S’abonner'
+ui_social_links: 'Réseaux sociaux'
+footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
+footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
+ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
+ui_signatures: 'Vérifier les signatures'
+footer_cols: '<div class="cols"><div><h2 class="ap-foot-title">Academic</h2><ul><li><a href="/fr/a-propos/index.html">À propos</a></li><li><a href="/fr/contact/index.html">Contact</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li></ul></div><div><h2 class="ap-foot-title">Écrits</h2><ul><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/sujets/index.html">Sujets</a></li><li><a href="/fr/etiquettes/index.html">Étiquettes</a></li><li><a href="/rss.xml">RSS</a></li></ul></div><div><h2 class="ap-foot-title">Travaux</h2><ul><li><a href="/fr/projets/index.html">Projets</a></li><li><a href="/fr/boite-a-outils/index.html">Toolkit</a></li><li><a href="/fr/trust/index.html">Confiance</a></li></ul></div><div><h2 class="ap-foot-title">Ailleurs</h2><ul><li><a href="https://example.com/social" target="_blank" rel="noopener noreferrer">Réseaux sociaux</a></li><li><a href="https://example.com/network" target="_blank" rel="noopener noreferrer">Réseau</a></li><li><a href="https://example.com/blog" target="_blank" rel="noopener noreferrer">Blog</a></li><li><a href="https://example.com/video" target="_blank" rel="noopener noreferrer">Vidéo</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></div></div>'
 ---
 
 <section class="feat offer reveal" aria-labelledby="what-i-do">
@@ -167,19 +190,19 @@ fr_current: ' aria-current="true"'
 <h2 id="what-i-do" class="offer-headline">Écrits, recherches et conférences, au même endroit.</h2>
 <div class="offer-cards">
 <article class="offer-card">
-<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 4.5L15.5 4.5L15.5 17.83C15.5 18.72 16.2 19.5 17 19.5L6.9 19.5C5.58 19.5 4.5 18.5 4.5 17.28Z"/><path d="M15.5 8.5L19.5 8.5L19.5 17.83C19.5 18.72 18.8 19.5 18 19.5L17 19.5"/><path d="M8.1 7.5L12.9 7.5C13.23 7.5 13.5 7.68 13.5 7.9L13.5 10.78C13.5 11.18 13.23 11.5 12.9 11.5L8.1 11.5C7.77 11.5 7.5 11.18 7.5 10.78L7.5 7.9C7.5 7.68 7.77 7.5 8.1 7.5Z"/><path d="M7.5 14.5L13.5 14.5"/><path d="M7.5 16.5L11.5 16.5"/></svg>
 <h3>Écriture</h3>
 <p>Essais et notes sur le logiciel, les normes et l'art de les expliquer.</p>
 <a class="offer-link" href="/fr/articles/index.html">Lire les articles <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card">
-<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5L4.5 20.5L20.5 20.5"/><path d="M8 16L11 12L14 14L19 8"/><g fill="currentColor" stroke="none"><path d="M9.8 12C9.8 12.66 10.34 13.2 11 13.2C11.66 13.2 12.2 12.66 12.2 12C12.2 11.34 11.66 10.8 11 10.8C10.34 10.8 9.8 11.34 9.8 12Z"/><path d="M12.8 14C12.8 14.66 13.34 15.2 14 15.2C14.66 15.2 15.2 14.66 15.2 14C15.2 13.34 14.66 12.8 14 12.8C13.34 12.8 12.8 13.34 12.8 14Z"/></g></svg>
 <h3>Recherche</h3>
 <p>Articles et rapports, chacun avec ses sources et un résumé lisible en une minute.</p>
 <a class="offer-link" href="/fr/recherche/index.html">Voir la recherche <span aria-hidden="true">&rsaquo;</span></a>
 </article>
 <article class="offer-card">
-<svg class="offer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 15l9-9 3 3-9 9H6z"/></svg>
+<svg class="offer-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7L5 12L9 17"/><path d="M16 7L20 12L16 17"/><path d="M12.5 6.5L12.5 17.5"/></svg>
 <h3>Projets</h3>
 <p>De petits outils libres, documentés pour que d'autres puissent les reprendre.</p>
 <a class="offer-link" href="/fr/projets/index.html">Parcourir les projets <span aria-hidden="true">&rsaquo;</span></a>
@@ -204,11 +227,11 @@ fr_current: ' aria-current="true"'
 </div>
 <div class="kpi-cell">
   <span class="kpi-cell-value">3</span>
-  <span class="kpi-cell-label">Formats d'intervention</span>
+  <span class="kpi-cell-label">Conférences et ateliers</span>
 </div>
 <div class="kpi-cell">
-  <span class="kpi-cell-value">2</span>
-  <span class="kpi-cell-label">Projets</span>
+  <span class="kpi-cell-value">3</span>
+  <span class="kpi-cell-label">Études de cas</span>
 </div>
 </section>
 </div>
@@ -217,7 +240,7 @@ fr_current: ' aria-current="true"'
 <section class="feat reveal" aria-labelledby="featured">
 <article class="feat-card">
 <div class="feat-card-media">
-<img alt="Un ordinateur portable sur une table en bois." src="https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-640.webp" loading="lazy" decoding="async" width="800" height="800" />
+<img alt="Un système d’équations linéaires imprimé sur une page." src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" loading="lazy" decoding="async" width="800" height="800" />
 </div>
 <div class="feat-card-body">
 <p class="feat-eyebrow">À la une</p>
@@ -238,32 +261,32 @@ fr_current: ' aria-current="true"'
 <img alt="Des crêtes montagneuses qui s'estompent dans la brume." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-640.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Récents</span>
+<span class="newsroom-eyebrow">Article</span>
 <h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l'écriture en public : une année de brouillons ouverts, de premiers lecteurs et d'une recherche plus lente et meilleure</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
 <p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Une note courte, datée et sourcée vaut mieux qu'un long essai que personne ne termine.</p>
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/recherche/index.html" title="Recherche" aria-label="Recherche">
+<a class="newsroom-card-media" href="/fr/recherche/index.html" title="Décrire ce que fait un système" aria-label="Décrire ce que fait un système">
 <img alt="Une façade de fenêtres en verre bleu." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Récents</span>
-<h3><a href="/fr/recherche/index.html">Recherche</a></h3>
+<span class="newsroom-eyebrow">Rapport</span>
+<h3><a href="/fr/recherche/index.html">Décrire ce que fait un système</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Articles et rapports, avec un résumé en langage clair pour chacun.</p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Décrire un comportement pour qu’une relectrice puisse le confronter au code.</p>
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/speaking/index.html" title="Conférences" aria-label="Conférences">
+<a class="newsroom-card-media" href="/fr/speaking/index.html" title="Lire une norme sans s’y perdre" aria-label="Lire une norme sans s’y perdre">
 <img alt="Une ville vue d'en haut, de nuit." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="600" />
 </a>
 <div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Récents</span>
-<h3><a href="/fr/speaking/index.html">Conférences</a></h3>
+<span class="newsroom-eyebrow">Atelier</span>
+<h3><a href="/fr/speaking/index.html">Lire une norme sans s’y perdre</a></h3>
 <p class="newsroom-meta"><time datetime="2026-05-11">11 mai 2026</time></p>
-<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Sujets et formats de conférence, avec diapositives et notes après chaque événement.</p>
+<p class="newsroom-tldr"><span class="newsroom-tldr-label">En bref</span> Une demi-journée pour transformer une spécification en liste de contrôle vérifiable.</p>
 </div>
 </article>
 </div>

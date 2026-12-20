@@ -22,9 +22,9 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | SaaS | `saas/images/momentum-{320,640}.webp`, `saas/images/momentum.webp` | `https://cloudcdn.pro/stocks/images/tom-parkes-Ns-BIiW_cNU-{320,640,1200}.webp` |
 | Blog | `blog/images/city-{320,640}.webp`, `blog/images/city.webp` | `https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-{320,640,1200}.webp` |
 | Blog | `blog/images/architecture-{320,640}.webp`, `blog/images/architecture.webp` | `https://cloudcdn.pro/stocks/images/alan-w-ScSbXg86z2U-unsplash-{320,640,1200}.webp` |
-| Advisor | `advisor/images/office-{320,640}.webp`, `advisor/images/office.webp` | `https://cloudcdn.pro/stocks/images/modern-corporate-office-with-technological-displays-{320,640,1200}.webp` |
-| Advisor | `advisor/images/decision-{320,640}.webp`, `advisor/images/decision.webp` | `https://cloudcdn.pro/stocks/images/corporate-finance-{320,640,1200}.webp` |
-| Advisor | `advisor/images/adviser-{320,640}.webp`, `advisor/images/adviser.webp` | `https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-{320,640,1200}.webp` |
+| Advisor | `advisor/images/office-{320,480,640,768,960}.webp`, `advisor/images/office.webp` | `https://cloudcdn.pro/stocks/images/alesia-kazantceva-VWcPlbHglYc-{320,640,1200}.webp` |
+| Advisor | `advisor/images/decision-{320,480,640,768,960}.webp`, `advisor/images/decision.webp` | `https://cloudcdn.pro/stocks/images/rawpixel-com-369782-{320,640,1200}.webp` |
+| Advisor | `advisor/images/adviser-{320,480,640,768,960}.webp`, `advisor/images/adviser.webp` (toned in CSS: monochrome with a forest-green colour layer) | `https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-{320,640,1200}.webp` |
 | Audio | `audio/images/hero-{640,1200,1920}.webp` (hero and press photo: a figure in a corridor of red and pink neon) | `https://cloudcdn.pro/stocks/images/tony-reid-PGdMhonLLZk-{640,1200,1920}.webp` |
 | Audio | `audio/images/night-signal-{640,1200}.webp` (sample cover art: strands of violet and red light) | `https://cloudcdn.pro/stocks/images/jeferson-tomaz-buRbhjYpyoI-{640,1200}.webp` |
 | Audio | `audio/images/gold-dust-640.webp` (sample cover art: golden light streaks) | `https://cloudcdn.pro/stocks/images/rene-bohmer-YeUVDKZWSZ4-640.webp` |

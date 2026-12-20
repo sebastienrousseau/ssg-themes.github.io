@@ -10,7 +10,7 @@
 # matter, never in the theme (see the README's front-matter section).
 
 site_name = "Academic"
-site_title = "Nora Valcourt: writing, research and talks"
+site_title = "Academic: writing, research and talks"
 site_description = "A sample personal profile site: writing, research, talks and projects by one person, in English and French with landing pages for 33 more languages."
 base_url = "https://example.com"
 language = "en-GB"

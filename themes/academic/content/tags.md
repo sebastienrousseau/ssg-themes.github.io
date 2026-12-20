@@ -3,7 +3,7 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Tags: the vocabulary of every article | Nora Valcourt"
+title: "Tags: the vocabulary of every article | Academic"
 name: "Article tags"
 subtitle: "A small, curated vocabulary."
 description: "The short, curated list of tags every article on Nora Valcourt's site is filed under: writing, research, projects and talks."
@@ -33,20 +33,20 @@ banner_height: "1187"
 atom_link: "https://example.com/tags/rss.xml"
 item_guid: "https://example.com/tags/rss.xml"
 item_link: "https://example.com/tags/rss.xml"
-item_title: "Tags: the vocabulary of every article | Nora Valcourt"
+item_title: "Tags: the vocabulary of every article | Academic"
 item_description: "The short, curated list of tags every article on Nora Valcourt's site is filed under: writing, research, projects and talks."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Tags"
-twitter_title: "Tags: the vocabulary of every article | Nora Valcourt"
+twitter_title: "Tags: the vocabulary of every article | Academic"
 twitter_description: "The short, curated list of tags every article on Nora Valcourt's site is filed under: writing, research, projects and talks."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
 twitter_url: "https://example.com/tags/"
 author_website: "https://example.com/tags/"
 site_last_updated: "2026-05-11"
-brand_name: "Nora Valcourt"
+brand_name: "Academic"
 brand_first_name: "Nora"
 brand_url: "https://example.com/"
 brand_domain: "example.com"
@@ -92,11 +92,11 @@ newsletter_label: "Occasional notes on writing, research and talks. No spam; uns
 newsletter_placeholder: "you@example.com"
 footer_disclosure: "Personal site. Views are my own."
 signatures_url: "/trust/index.html"
-schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Nora Valcourt is a fictional independent researcher and writer. This profile is sample content for the Academic theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Nora Valcourt\",\n      \"description\": \"Writing, research, talks and projects by Nora Valcourt, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Nora Valcourt is a fictional independent researcher and writer. This profile is sample content for the Academic theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Academic\",\n      \"description\": \"Writing, research, talks and projects by Nora Valcourt, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Academic\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
 author: "hello@example.com (Nora Valcourt)"
 cdn: "https://cloudcdn.pro"
 cname: ""
-copyright: "© 2026 Nora Valcourt. Sample content under the MIT licence."
+copyright: "© 2026 Academic. Sample content under the MIT licence."
 charset: "UTF-8"
 changefreq: "monthly"
 format-detection: "telephone=no"
@@ -140,7 +140,24 @@ label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
-
 <img alt="A building facade of blue glass windows." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-1200.webp" width="1200" height="742" class="img-fluid clearfix" loading="lazy" decoding="async" />
 
-Every article is filed under a short list of tags: writing, research, projects and talks. A site can generate this page from its taxonomy.
+Every article is filed under a small, fixed vocabulary, so a tag always means the same thing. A site built from this theme can generate this page from its own taxonomy instead.
+
+## writing
+
+Essays, notes and editing advice. Filed here: [Notes on writing in public](/2026-05-11-notes-on-writing-in-public/index.html).
+
+## research
+
+Papers, reports and the notes behind them. See [Research](/research/index.html).
+
+## projects
+
+Tools, their documentation and the case studies about them. See [Projects](/projects/index.html) and [Case studies](/case-studies/index.html).
+
+## talks
+
+Abstracts, slides and notes from events. See [Speaking](/speaking/index.html).
+
+A new tag is added only when at least three pieces need it; until then, the [topics](/topics/index.html) page does the grouping.

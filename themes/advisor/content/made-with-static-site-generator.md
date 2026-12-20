@@ -55,7 +55,7 @@ An advisory firm is judged on preparation, and so is this site. [Static Site Gen
 
 ## The underlying stylesheet
 
-The serif display type, compact labels and strict grid belong to the Advisor theme. They are built on [Skeletonic](https://skeletonic.com/), which provides the base CSS.
+The tightly tracked display type, compact labels and strict grid belong to the Advisor theme. They are built on [Skeletonic](https://skeletonic.com/), which provides the base CSS.
 
 ## Further reading
 

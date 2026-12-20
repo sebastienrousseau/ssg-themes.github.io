@@ -3,8 +3,8 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Open source: projects and documentation | Nora Valcourt"
-name: "Open-source work by Nora Valcourt"
+title: "Open source: projects and documentation | Academic"
+name: "Research software and open source"
 subtitle: "Projects and their documentation."
 description: "Nora Valcourt's open-source hub: the Example Toolkit with its documentation, API reference and recipes, and the catalogue of every project."
 layout: "page"
@@ -33,20 +33,20 @@ banner_height: "1187"
 atom_link: "https://example.com/suite/rss.xml"
 item_guid: "https://example.com/suite/rss.xml"
 item_link: "https://example.com/suite/rss.xml"
-item_title: "Open source: projects and documentation | Nora Valcourt"
+item_title: "Open source: projects and documentation | Academic"
 item_description: "Nora Valcourt's open-source hub: the Example Toolkit with its documentation, API reference and recipes, and the catalogue of every project."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Open source"
-twitter_title: "Open source: projects and documentation | Nora Valcourt"
+twitter_title: "Open source: projects and documentation | Academic"
 twitter_description: "Nora Valcourt's open-source hub: the Example Toolkit with its documentation, API reference and recipes, and the catalogue of every project."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
 twitter_url: "https://example.com/suite/"
 author_website: "https://example.com/suite/"
 site_last_updated: "2026-05-11"
-brand_name: "Nora Valcourt"
+brand_name: "Academic"
 brand_first_name: "Nora"
 brand_url: "https://example.com/"
 brand_domain: "example.com"
@@ -92,11 +92,11 @@ newsletter_label: "Occasional notes on writing, research and talks. No spam; uns
 newsletter_placeholder: "you@example.com"
 footer_disclosure: "Personal site. Views are my own."
 signatures_url: "/trust/index.html"
-schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Nora Valcourt is a fictional independent researcher and writer. This profile is sample content for the Academic theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Nora Valcourt\",\n      \"description\": \"Writing, research, talks and projects by Nora Valcourt, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Nora Valcourt is a fictional independent researcher and writer. This profile is sample content for the Academic theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Academic\",\n      \"description\": \"Writing, research, talks and projects by Nora Valcourt, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Academic\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
 author: "hello@example.com (Nora Valcourt)"
 cdn: "https://cloudcdn.pro"
 cname: ""
-copyright: "© 2026 Nora Valcourt. Sample content under the MIT licence."
+copyright: "© 2026 Academic. Sample content under the MIT licence."
 charset: "UTF-8"
 changefreq: "monthly"
 format-detection: "telephone=no"
@@ -140,44 +140,54 @@ label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
+Research software is part of the research. Each tool here comes with the pages a newcomer needs: what it does, how to start, every command, and worked recipes. The Example Toolkit is a fictional sample that shows the full set.
 
 <section class="newsroom suite-hub">
-<header class="newsroom-section-head"><p class="newsroom-kicker">HUB</p><h2>Open-source work</h2></header>
+<header class="newsroom-section-head"><p class="newsroom-kicker">HUB</p><h2>Research software</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">
 <article class="newsroom-card">
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Toolkit</span>
 <h3><a href="/toolkit/index.html">Example Toolkit</a></h3>
-<p class="newsroom-excerpt">The sample product and its pages.</p>
+<p class="newsroom-excerpt">A sample command-line tool that validates, converts and reports on research data files.</p>
 </div>
 </article>
 <article class="newsroom-card">
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Docs</span>
 <h3><a href="/toolkit-docs/index.html">Documentation</a></h3>
-<p class="newsroom-excerpt">Getting started.</p>
+<p class="newsroom-excerpt">Install it and run a first check in three steps.</p>
 </div>
 </article>
 <article class="newsroom-card">
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Reference</span>
-<h3><a href="/toolkit-reference/index.html">API reference</a></h3>
-<p class="newsroom-excerpt">Every command.</p>
+<h3><a href="/toolkit-reference/index.html">Command reference</a></h3>
+<p class="newsroom-excerpt">Every command and option, with what it returns.</p>
 </div>
 </article>
 <article class="newsroom-card">
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Recipes</span>
 <h3><a href="/toolkit-recipes/index.html">Recipes</a></h3>
-<p class="newsroom-excerpt">Short examples.</p>
+<p class="newsroom-excerpt">Short worked examples for the tasks people ask about most.</p>
 </div>
 </article>
 <article class="newsroom-card">
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">Catalogue</span>
 <h3><a href="/projects/index.html">All projects</a></h3>
-<p class="newsroom-excerpt">Every project in one place.</p>
+<p class="newsroom-excerpt">Every open-source project on the site, one page each.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">Case study</span>
+<h3><a href="/projects-featured/index.html">Featured project</a></h3>
+<p class="newsroom-excerpt">How one thesis tool was documented for its next maintainer.</p>
 </div>
 </article>
 </div>
 </section>
+
+Every project is released under an open licence stated on its page. Questions or patches are welcome through the [contact page](/contact/index.html).

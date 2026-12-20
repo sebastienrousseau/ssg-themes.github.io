@@ -43,7 +43,7 @@ Every page:
 
 | Key | What it sets | Sample |
 | --- | --- | --- |
-| `brand_name` | Header wordmark, footer title, social link labels, article blog name | `Nora Valcourt` |
+| `brand_name` | Header wordmark, footer title, social link labels, article blog name | `Academic` |
 | `brand_url` | `@id` base of the Person and WebSite nodes, breadcrumb home (with trailing slash) | `https://example.com/` |
 | `brand_domain` | The domain the footer's carbon check looks up | `example.com` |
 | `product_slug`, `product_name`, `product_short_name` | The product links in the header (`/<slug>/`, `/<slug>-docs/`, `/<slug>-reference/`, `/<slug>-recipes/`) and footer | `toolkit`, `Example Toolkit`, `Toolkit` |
@@ -57,7 +57,9 @@ Every page:
 | `newsletter_action`, `newsletter_label`, `newsletter_placeholder` | Footer newsletter form | `https://example.com/newsletter` |
 | `footer_disclosure` | The disclosure sentence before the "Disclosure policy" link | `Personal site. Views are my own.` |
 | `signatures_url` | The footer's "Verify signatures" link | `/trust/index.html` |
-| `copyright` | Footer copyright line | `© 2026 Nora Valcourt. Sample content under the MIT licence.` |
+| `copyright` | Footer copyright line | `© 2026 Academic. Sample content under the MIT licence.` |
+| `home_url`, `contact_url`, `hero_cta_url`, `hero_cta_label`, `nav_menu`, `footer_cols`, `footer_legal_links`, `footer_disclosure_link` | Optional. A second-language edition's home and contact links, and its own HTML for the primary menu, the footer columns and the legal links; unset, the built-in English menu and footer render | the French sample sets them |
+| `ui_primary_nav`, `ui_colour_scheme`, `ui_theme_light`, `ui_theme_dark`, `ui_theme_system`, `ui_search`, `ui_get_in_touch`, `ui_toggle_nav`, `ui_newsletter`, `ui_subscribe`, `ui_social_links`, `ui_carbon`, `ui_carbon_title`, `ui_signatures`, `ui_signatures_title` | Optional. Translated labels for the header and footer controls; unset, the English label renders | French labels on French pages |
 | `schema_graph` | The site-wide JSON-LD graph (Person, WebSite, ...), raw. The generator's front-matter sniffer treats any literal `{` as non-YAML, so write it as a double-quoted YAML string with every `{` as `\u007b` and every `}` as `\u007d` | Person, WebSite, ProfilePage |
 
 Pages using the `index` layout: `hero_credentials` (raw HTML), `hero_headline`, `hero_sub`, `hero_clock_caption`, `promo_banner`, `promo_banner_alt`, `promo_banner_title`, `promo_banner_sub`, `promo_secondary_url`, `promo_secondary_label`, and `ai_summary_query` (URL-encoded prompt for the "ask an AI assistant" links; empty hides that block).
@@ -82,7 +84,7 @@ A site can also flatten the theme into twelve standalone layouts and compile tho
 python3 themes/academic/tools/flatten.py themes/academic/_layouts /tmp/flat
 ```
 
-`tools/extract_from_site.py` imports flat layouts back into this shape, so `extract` then `flatten` round-trips. `tools/limit_font_axes.py` trims the self-hosted variable fonts to the weights `fonts.css` declares.
+`tools/extract_from_site.py` imports flat layouts back into this shape, so `extract` then `flatten` round-trips.
 
 ## Known limits
 
@@ -97,4 +99,4 @@ Inline scripts are allowed by SHA-256 hash only. The generator extracts inline s
 
 ## Licence
 
-MIT, as the rest of this repository, sample content included. The bundled font files under `assets/_root/fonts/` (Inter, Newsreader, JetBrains Mono, Noto Sans Tamil, Noto Sans Telugu) are distributed under the SIL Open Font License 1.1; `fonts.css` itself is MIT.
+MIT, as the rest of this repository, sample content included. The theme ships no font files: it uses Skeletonic's system font stack, so Apple devices render SF Pro and every other platform its own interface face.
