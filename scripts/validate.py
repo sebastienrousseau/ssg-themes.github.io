@@ -296,7 +296,8 @@ def tracked_junk(root: Path) -> list[str]:
 # The brand-named themes were renamed on 2026-12-08; the slugs below had
 # been deployed from main. A rename whose theme was later retired points
 # straight at that theme's closest kept theme. Keep in step with
-# LEGACY_RENAMES in build.sh.
+# LEGACY_RENAMES in build.sh. The themes were renamed again on 2026-12-20,
+# each to the one-word keyword it is searched for; those slugs follow.
 LEGACY_PATHS = {
     "assistant": "ai",
     "audioanalyser": "audio",
@@ -310,7 +311,50 @@ LEGACY_PATHS = {
     "rustlogs": "library",
     "sebastienrousseau": "academic",
     "vrdlib": "science",
+    "almanac": "planner",
+    "arena": "gym",
+    "atlas": "research",
+    "avela": "ai",
+    "cadence": "product",
+    "control-centre": "dashboard",
+    "counsel": "consulting",
+    "covenant": "investment",
+    "enclave": "cryptography",
+    "entropy": "science",
+    "fleet": "cli",
+    "hearth": "ecommerce",
+    "kairo": "portfolio",
+    "keyless": "security",
+    "keystone": "library",
+    "kinetic": "saas",
+    "lapis": "api",
+    "launch": "opensource",
+    "lucid": "docs",
+    "metadata": "specification",
+    "orbit": "platform",
+    "passphrase": "generator",
+    "prism": "fintech",
+    "profile": "academic",
+    "relay": "app",
+    "remit": "payments",
+    "ride": "cycling",
+    "settlement": "banking",
+    "specimen": "font",
+    "spectrum": "audio",
+    "stablo": "blog",
+    "statement": "accounting",
+    "steward": "advisor",
+    "studio": "agency",
+    "voxt": "ide",
+    "workspace": "data",
 }
+# Renamed themes whose French root (/<slug>/fr/) also keeps a stub.
+LEGACY_WITH_FR = frozenset({
+    "atlas", "avela", "cadence", "control-centre", "counsel", "covenant",
+    "enclave", "entropy", "fleet", "hearth", "kairo", "keystone", "kinetic",
+    "lapis", "lucid", "passphrase", "prism", "profile", "relay", "remit",
+    "settlement", "spectrum", "stablo", "steward", "voxt",
+})
 
 # Retired themes and the closest kept theme their paths redirect to.
 # Velocity was retired on 2026-12-08, the rest on 2026-12-20. Keep in step
@@ -379,20 +423,30 @@ def check_legacy_redirects(root: Path) -> list[str]:
 
     errors: list[str] = []
     for legacy, target in sorted(LEGACY_PATHS.items()):
-        page = public / legacy / "index.html"
-        if not page.is_file():
-            errors.append(
+        stubs = [(legacy, target)]
+        if legacy in LEGACY_WITH_FR:
+            stubs.append((f"{legacy}/fr", f"{target}/fr"))
+        for old, new in stubs:
+            errors.extend(legacy_stub_errors(public, old, new))
+    return errors
+
+
+def legacy_stub_errors(public: Path, legacy: str, target: str) -> list[str]:
+    """Faults of one renamed theme's redirect stub at /<legacy>/."""
+    page = public / legacy / "index.html"
+    if not page.is_file():
+        return [
+            (
                 f"repo: legacy path /{legacy}/ no longer resolves — it is "
                 f"live today and must redirect to /{target}/"
             )
-            continue
-        html = page.read_text(encoding="utf-8", errors="replace")
-        if f"/{target}/" not in html:
-            errors.append(
-                f"repo: /{legacy}/ exists but does not point at /{target}/"
-            )
-        if "canonical" not in html:
-            errors.append(f"repo: /{legacy}/ redirect has no canonical link")
+        ]
+    html = page.read_text(encoding="utf-8", errors="replace")
+    errors = []
+    if f"/{target}/" not in html:
+        errors.append(f"repo: /{legacy}/ exists but does not point at /{target}/")
+    if "canonical" not in html:
+        errors.append(f"repo: /{legacy}/ redirect has no canonical link")
     return errors
 
 

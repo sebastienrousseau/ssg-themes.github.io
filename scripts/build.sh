@@ -339,10 +339,14 @@ HTML
 
 # A renamed theme: its old slug now lives at the target.
 emit_legacy_redirect() {
-  local legacy="$1" target="$2"
+  local legacy="$1" target="$2" fr="${3:-}"
   emit_theme_stub "${legacy}" "${target}/" en-GB "This theme has moved" \
     "Continue to <strong>${target}</strong>." "Continue to ${target}" \
     "The ${legacy} theme is available at ${target}. This page redirects to its new home."
+  [[ "${fr}" == "fr" ]] || return 0
+  emit_theme_stub "${legacy}/fr" "${target}/fr/" fr-FR "Ce thème a changé d’adresse" \
+    "Continuer vers <strong>${target}</strong>." "Continuer vers ${target}" \
+    "Le thème ${legacy} se trouve désormais à l’adresse ${target}. Cette page y renvoie."
 }
 
 # A retired theme: nothing of it is published any more (no pages, no
@@ -376,6 +380,10 @@ emit_retired_redirect() {
 # hshlib, password-generator, minifunctions) have nothing to keep. A rename
 # whose theme was later retired points straight at the retired theme's
 # closest kept theme, never through a second stub.
+# The themes were renamed again on 2026-12-20, each to the one word people
+# search for (fleet became cli, stablo became blog, and so on). Those old
+# slugs were deployed too, so they join the list, with :fr when the theme
+# has a French edition whose root also keeps a stub.
 # Keep in step with LEGACY_PATHS in scripts/validate.py.
 LEGACY_RENAMES=(
   assistant:ai
@@ -390,6 +398,42 @@ LEGACY_RENAMES=(
   rustlogs:library
   sebastienrousseau:academic
   vrdlib:science
+  almanac:planner
+  arena:gym
+  atlas:research:fr
+  avela:ai:fr
+  cadence:product:fr
+  control-centre:dashboard:fr
+  counsel:consulting:fr
+  covenant:investment:fr
+  enclave:cryptography:fr
+  entropy:science:fr
+  fleet:cli:fr
+  hearth:ecommerce:fr
+  kairo:portfolio:fr
+  keyless:security
+  keystone:library:fr
+  kinetic:saas:fr
+  lapis:api:fr
+  launch:opensource
+  lucid:docs:fr
+  metadata:specification
+  orbit:platform
+  passphrase:generator:fr
+  prism:fintech:fr
+  profile:academic:fr
+  relay:app:fr
+  remit:payments:fr
+  ride:cycling
+  settlement:banking:fr
+  specimen:font
+  spectrum:audio:fr
+  stablo:blog:fr
+  statement:accounting
+  steward:advisor:fr
+  studio:agency
+  voxt:ide:fr
+  workspace:data
 )
 
 # Retired themes as slug:closest-kept-theme, with :fr when the theme had a
@@ -424,10 +468,9 @@ if [[ "${TARGET}" == "all" ]]; then
     IFS=: read -r slug target fr <<< "${entry}"
     emit_retired_redirect "${slug}" "${target}" "${fr}"
   done
-  for pair in "${LEGACY_RENAMES[@]}"; do
-    legacy="${pair%%:*}"
-    target="${pair#*:}"
-    emit_legacy_redirect "${legacy}" "${target}"
+  for entry in "${LEGACY_RENAMES[@]}"; do
+    IFS=: read -r legacy target fr <<< "${entry}"
+    emit_legacy_redirect "${legacy}" "${target}" "${fr}"
     for ext in zip tar.gz; do
       if [[ -f "public/downloads/${target}.${ext}" ]]; then
         cp -f "public/downloads/${target}.${ext}" "public/downloads/${legacy}.${ext}"
