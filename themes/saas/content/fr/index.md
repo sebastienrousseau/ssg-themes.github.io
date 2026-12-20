@@ -1,9 +1,9 @@
 ---
-name: "Kinetic"
+name: "Joinery"
 short_name: "KN"
 title: "SaaS : thème marketing de plateforme de travail"
 description: "Thème marketing pour un SaaS multiproduit : visite de plateforme à onglets, grille de fonctionnalités et tableau tarifaire, utilisables sans JavaScript."
-keywords: "kinetic, thème ssg, thème marketing saas, plateforme de travail, générateur de site statique"
+keywords: "joinery, thème ssg, thème marketing saas, plateforme de travail, générateur de site statique"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -96,12 +96,12 @@ kin_product: "Produit"
 
 ## Ce qu'est ce thème
 
-Kinetic est le site marketing d'une plateforme de travail fictive. Le
+Joinery est le site marketing d'une plateforme de travail fictive. Le
 produit, les clients et les chiffres sont illustratifs : ils servent à
 faire travailler les composants, non à décrire une entreprise réelle.
 
 Les sites SaaS multiproduits recourent d'ordinaire aux dégradés saturés et
-aux très grands corps de texte. Kinetic garde les deux, mais cantonne les
+aux très grands corps de texte. Joinery garde les deux, mais cantonne les
 dégradés à la décoration. Rien de lisible n'est jamais posé dessus, car un
 dégradé ne se prête à aucun contrôle de contraste, et chaque couleur
 porteuse de sens vient d'un jeton validé au niveau AAA.
