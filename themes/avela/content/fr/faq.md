@@ -1,5 +1,5 @@
 ---
-title: "FAQ Avela : installation, recherche et intégration IA"
+title: "FAQ : installation, recherche et intégration IA"
 description: "Réponses sur le téléchargement et la configuration d’Avela, la recherche documentaire, les langues et l’intégration IA facultative."
 keywords: "FAQ Avela, thème documentation, recherche, installation, intégration IA"
 author: "SSG Theme Suite"

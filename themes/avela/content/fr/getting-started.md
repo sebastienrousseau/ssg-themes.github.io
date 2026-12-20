@@ -1,5 +1,5 @@
 ---
-title: "Premiers pas avec le thème de documentation Avela"
+title: "Premiers pas : installer la documentation"
 description: "Téléchargez Avela, découvrez ses mises en page et préparez un site de documentation avec recherche et identité personnalisée."
 keywords: "Avela, thème documentation, installation, générateur de site statique"
 author: "SSG Theme Suite"

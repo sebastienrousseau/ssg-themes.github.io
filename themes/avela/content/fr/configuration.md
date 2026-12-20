@@ -1,5 +1,5 @@
 ---
-title: "Configurer le thème de documentation Avela"
+title: "Configurer navigation, recherche et assistant"
 description: "Configurez la navigation, les métadonnées, la recherche locale et un service d’assistant facultatif pour votre site Avela."
 keywords: "configuration Avela, recherche documentaire, métadonnées, service assistant"
 author: "SSG Theme Suite"

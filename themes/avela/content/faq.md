@@ -1,5 +1,5 @@
 ---
-title: "Avela FAQ: Search, Setup and AI Integration"
+title: "FAQ: Search, Setup and AI Integration"
 description: "Find answers about downloading and configuring Avela, updating documentation search, language support and optional AI integration."
 keywords: "Avela FAQ, documentation theme, search, setup, AI integration"
 author: "SSG Theme Suite"
