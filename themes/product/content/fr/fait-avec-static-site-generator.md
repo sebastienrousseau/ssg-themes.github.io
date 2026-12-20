@@ -59,21 +59,34 @@ cur_support: ""
 cur_buy: ""
 eyebrow: "Fait avec Static Site Generator"
 headline: "Comment la démo Product est construite"
-lead: "La démo Product est un ensemble de pages statiques : pas de serveur, pas de pistage, rien de chargé depuis un autre site."
+lead: "La démo Product est un ensemble de pages statiques. Voici comment elles sont faites : pas de serveur, pas de pistage, rien de chargé depuis un autre site."
 ---
 
 ## Des pages simples
 
-Chaque page de cette démonstration, de la présentation de l’Aero R1 au formulaire de précommande, est écrite en Markdown avec un en-tête de métadonnées, puis transformée en HTML statique par [Static Site Generator](https://static-site-generator.com/), un générateur libre écrit en Rust ([code source sur GitHub](https://github.com/sebastienrousseau/static-site-generator)). Aucun code serveur ni base de données derrière la page d’achat : le formulaire envoie simplement vers l’adresse que vous configurez.
+Chaque page de cette démo part d’un fichier Markdown, de la présentation de l’Aero R1 au formulaire de précommande. [Static Site Generator](https://static-site-generator.com/) en tire du HTML statique. C’est un générateur libre écrit en Rust ([code source sur GitHub](https://github.com/sebastienrousseau/static-site-generator)).
+
+Ni code serveur ni base de données derrière la page d’achat. Le formulaire envoie simplement vers l’adresse que vous choisissez.
 
 ## Ce qu’ajoute le générateur
 
-La même construction associe chaque page anglaise à sa traduction française et écrit les liens de langue entre elles, ajoute les données structurées qui décrivent le vélo d’exemple et son prix d’exemple, produit les plans de site et les flux, et construit l’index derrière le bouton de recherche de l’en-tête. Elle place aussi scripts et styles dans des fichiers à empreinte, pour que les pages fonctionnent sous une politique de sécurité du contenu stricte.
+La même construction ne se contente pas d’écrire les pages :
+
+- elle relie chaque page anglaise à sa jumelle française ;
+- elle ajoute les données structurées du vélo d’exemple et de son prix ;
+- elle produit les plans de site et les flux ;
+- elle construit l’index du bouton de recherche de l’en-tête.
+
+Elle range aussi scripts et styles dans des fichiers à part. Les pages tournent ainsi sous une politique de sécurité du contenu stricte : le navigateur refuse tout code venu d’ailleurs.
 
 ## Mis en forme avec Skeletonic
 
-La mise en page part de [Skeletonic](https://skeletonic.com/), un petit framework CSS chargé avant la feuille de style du thème. Le thème ajoute ensuite le bandeau produit, les points forts qui restent à l’écran, la grille de caractéristiques, les pastilles de finition et la page d’achat dans ses propres couches de cascade, pour l’emporter sur le framework là où les deux se recoupent.
+La mise en page part de [Skeletonic](https://skeletonic.com/), un petit framework CSS. La feuille de style du thème se charge juste après.
+
+Le thème ajoute ensuite le bandeau produit, les points forts fixes à l’écran, la grille de caractéristiques, les pastilles de finition et la page d’achat. Là où les deux se recoupent, le thème l’emporte.
 
 ## Vérifié avant publication
 
-Les contrôles de la galerie imposent à ces pages le contraste WCAG AAA et des cibles de 44 pixels, les testent en petite largeur et dans les deux thèmes de couleur, et font échouer la construction si une page appelle un tiers. Découvrez les autres thèmes dans la [galerie de thèmes SSG](https://themes.static-site-generator.com/).
+Les contrôles de la galerie imposent à ces pages le contraste WCAG AAA et des cibles de 44 pixels. Ils testent chaque page en petite largeur, en mode clair et en mode sombre. La construction échoue si une page appelle un site tiers.
+
+Découvrez les autres thèmes dans la [galerie de thèmes SSG](https://themes.static-site-generator.com/).

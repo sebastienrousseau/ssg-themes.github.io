@@ -59,21 +59,34 @@ cur_support: ""
 cur_buy: ""
 eyebrow: "Made with Static Site Generator"
 headline: "How the Product demo is built"
-lead: "The Product demo is a set of static pages: no server, no tracking, nothing loaded from another site."
+lead: "The Product demo is a set of static pages. This page shows how they are made: no server, no tracking and nothing loaded from another site."
 ---
 
 ## Built as plain pages
 
-Every page of this demo, from the Aero R1 overview to the pre-order form, is written in Markdown with front matter and turned into static HTML by [Static Site Generator](https://static-site-generator.com/), an open-source generator written in Rust ([source on GitHub](https://github.com/sebastienrousseau/static-site-generator)). There is no server code and no database behind the buy page: the form simply posts to the endpoint you configure.
+Every page of this demo starts as a Markdown file, from the Aero R1 overview to the pre-order form. [Static Site Generator](https://static-site-generator.com/) turns those files into static HTML. It is an open-source generator written in Rust ([source on GitHub](https://github.com/sebastienrousseau/static-site-generator)).
+
+No server code or database sits behind the buy page. The form simply posts to the address you set.
 
 ## What the generator adds
 
-The same build pairs each English page with its French translation and writes the language links between them, adds the structured data that describes the sample bike and its sample price, produces the sitemaps and feeds, and builds the search index behind the header's search button. It also moves scripts and styles into fingerprinted files so the pages can run under a strict content security policy.
+The same build does more than write pages:
+
+- it pairs each English page with its French twin and links the two;
+- it adds structured data for the sample bike and its sample price;
+- it writes the sitemaps and feeds;
+- it builds the index behind the search button in the header.
+
+It also moves scripts and styles into their own files. That lets the pages run under a strict content security policy, a browser rule that blocks code from unknown places.
 
 ## Styled with Skeletonic
 
-The layout starts from [Skeletonic](https://skeletonic.com/), a small CSS framework loaded before this theme's own stylesheet. The theme then adds the product hero, the sticky highlights, the bento of specifications, the finish swatches and the buy page in its own cascade layers, so it overrides the framework wherever the two overlap.
+The layout starts from [Skeletonic](https://skeletonic.com/), a small CSS framework. The theme's own stylesheet loads after it.
+
+The theme then adds the product hero, the sticky highlights, the grid of specs, the finish swatches and the buy page. Where the two overlap, the theme wins.
 
 ## Checked before it ships
 
-The gallery's gates hold these pages to WCAG AAA colour contrast and 44-pixel targets, test them at narrow widths and in both colour schemes, and fail the build if a page makes a third-party request. Browse the other themes in the [SSG themes gallery](https://themes.static-site-generator.com/).
+The gallery's checks hold these pages to WCAG AAA colour contrast and 44-pixel targets. They test each page at narrow widths and in light and dark modes. The build fails if a page calls another site.
+
+Browse the other themes in the [SSG themes gallery](https://themes.static-site-generator.com/).

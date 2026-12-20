@@ -59,33 +59,48 @@ cur_support: ""
 cur_buy: ""
 eyebrow: "About this theme"
 headline: "A launch page for things you can hold."
-lead: "Product is a theme for makers launching a physical product, whether a bike, a speaker, a camera or a kettle. Product is the sample."
+lead: "Product is a theme for makers who launch a physical product: a bike, a speaker, a camera or a kettle. This page explains how its pages work. The brand is a sample."
 ---
 
 ## What the pages do
 
-The home page follows the order in which buyers ask their questions: what is it, what is new, what do the numbers mean, how does it look in my colour, which model suits me and how long will it last. Tech specs, a compare table and a buy page with answers to common questions are one click away in the header.
+The home page answers a buyer's questions in the order they ask them:
+
+- What is it, and what is new?
+- What do the numbers mean?
+- How does it look in my colour?
+- Which model suits me, and how long will it last?
+
+Tech specs, a compare table and a buy page with common answers sit one click away in the header.
 
 ## One claim per section
 
-Each section makes one point, with a short headline and one supporting line. Specifications sit beside what they change for the rider, so a figure is never left on its own.
+Each section makes one point, with a short headline and one supporting line. Each spec sits beside what it changes for the rider, so a figure never stands alone.
 
 ## Motion you can switch off
 
-In the highlights the bike stays in place while the captions scroll past, and the part each caption describes is brought forward. Captions fade and rise using opacity and transform only. When reduced motion is requested nothing animates, and without JavaScript the whole bike stays lit and every caption reads as plain text.
+In the highlights, the bike stays in place while the captions scroll past. Each caption brings forward the part it describes. Captions fade and rise using only opacity and transform.
+
+If you ask for reduced motion, nothing animates. Without JavaScript, the whole bike stays lit and every caption reads as plain text.
 
 ## A finish picker without script
 
-The colour swatches are ordinary radio buttons. CSS repaints the drawing with `:has()`, and every swatch is named, so colour is never the only cue. The buy page uses the same pattern for model, finish and size, and its form posts to the endpoint set in the page's front matter.
+The colour swatches are ordinary radio buttons. CSS repaints the drawing with `:has()`. Every swatch has a name, so colour is never the only cue.
+
+The buy page uses the same pattern for model, finish and size. Its form posts to the address set in the page's front matter.
 
 ## Drawings and photographs
 
-The bike is one SVG drawing reused across the pages, so each picture costs a few kilobytes and stays sharp at any size. Swap it for your own product renders or photographs. The night-road photograph is served in three widths with its dimensions set, so the page does not shift as it loads.
+The bike is one SVG drawing that every page reuses. Each picture costs a few kilobytes and stays sharp at any size. Swap it for your own renders or photographs.
+
+The night-road photograph comes in three widths with its size set, so the page does not jump as it loads.
 
 ## Accessible and quick
 
-Text and controls meet the WCAG AAA contrast targets that the gallery's gates check, controls are at least 44 by 44 pixels, and the pages make no third-party requests. The header turns translucent only where the browser supports it, and stays solid for readers who ask for reduced transparency.
+Text and controls meet the WCAG AAA contrast targets that the gallery checks. Controls are at least 44 by 44 pixels. The pages make no requests to other sites.
+
+The header turns translucent only where the browser supports it. It stays solid for readers who ask for less transparency.
 
 ## The sample brand
 
-Product, its three bikes and their prices, dates and figures are invented. Replace them, and the commitments in the sustainability section, with facts your company can stand behind.
+Product, its three bikes, their prices, dates and figures are all invented. Replace them with facts your company can stand behind, and do the same for the promises in the sustainability section.
