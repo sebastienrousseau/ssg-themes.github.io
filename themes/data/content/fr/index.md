@@ -5,7 +5,7 @@ keywords: "validateur d'enregistrements, validation dans le navigateur, enregist
 layout: "index"
 eyebrow: "Enregistrements structurés · vérifiés dans votre onglet"
 headline: "Sachez d'avance si vos données seront acceptées"
-lead: "Collez-en un. Voyez quelle règle a échoué, dans quel champ, et quoi corriger. Rien n'est envoyé."
+lead: "Collez-en un. Voyez quelle règle a échoué, dans quel champ, et quoi corriger. Rien ne quitte votre onglet."
 author: "SSG Theme Suite"
 date: "2026-12-08"
 language: "fr-FR"
@@ -119,7 +119,7 @@ hero_link_label: "Documentation développeurs"
 spec_line: "Espace de travail dans le navigateur · CLI · CI · MIT"
 notice_eyebrow: "Changement de règle · dès le trimestre prochain"
 notice_title: "Sans champ de contact, un enregistrement sera refusé"
-notice_lead: "Dès le trimestre prochain, les systèmes destinataires exigent un champ de contact sur chaque fiche client. Une fiche qui n'en a pas est rejetée, pas réparée&#160;: mieux vaut vérifier dès aujourd'hui les enregistrements que vous envoyez."
+notice_lead: "Dès le trimestre prochain, les systèmes destinataires exigent un champ de contact sur chaque fiche client. Ils refuseront toute fiche sans ce champ, sans la réparer. Vérifiez dès aujourd'hui les enregistrements que vous envoyez."
 notice_cta_url: "/fr/espace-de-travail/"
 notice_cta_label: "Vérifier un enregistrement selon la nouvelle règle"
 aud_eyebrow: "Pour qui"
@@ -127,7 +127,7 @@ aud_title: "Quel que soit votre côté du problème"
 aud_lead: "Les mêmes règles répondent aux quatre profils, et donnent les mêmes raisons quel que soit le chemin emprunté."
 aud1_eyebrow: "Opérations"
 aud1_title: "Exploitation"
-aud1_body: "Comprenez pourquoi un enregistrement a été rejeté et quoi changer, en des termes que vous pouvez transmettre à l'équipe qui en a la charge."
+aud1_body: "Comprenez pourquoi le système a refusé une fiche et quoi changer. Vous pouvez transmettre ces mots tels quels à l'équipe concernée."
 aud1_url: "/fr/espace-de-travail/"
 aud1_link: "Vérifier un enregistrement"
 aud2_eyebrow: "Ingénierie"
@@ -176,6 +176,6 @@ vérifie, puis liste chaque anomalie avec sa règle et son chemin.
 
 ## Puis branchez-le sur votre chaîne de traitement
 
-Les mêmes règles tournent en ligne de commande et dans la CI : ce que vous
-voyez dans le navigateur, votre chaîne de traitement le signalera aussi. La
+Les mêmes règles tournent en ligne de commande et dans la CI. Ce que vous
+voyez dans le navigateur, votre chaîne le signalera aussi. La
 [documentation](/fr/documentation/) détaille chaque commande.

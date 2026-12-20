@@ -43,7 +43,7 @@
 
 .ws-status {
   font-family: var(--font-mono);
-  font-size: 0.82rem;
+  font-size: 1rem;
   color: var(--ink-muted);
 }
 .ws-status.is-ready { color: var(--good); }
@@ -194,7 +194,7 @@
 .ws-offer-note { font-size: 0.8rem; color: var(--ink-muted); }
 .ws-offer-actions { display: flex; gap: 0.45rem; margin-top: 0.35rem; }
 
-.ws-note { font-size: 0.84rem; color: var(--ink-muted); margin: 0.75rem 0 0; }
+.ws-note { font-size: 1rem; color: var(--ink-muted); margin: 0.75rem 0 0; }
 
 .sr {
   position: absolute;

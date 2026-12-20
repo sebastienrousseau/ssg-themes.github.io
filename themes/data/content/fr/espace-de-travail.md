@@ -3,7 +3,7 @@ title: "Espace de travail : vérifier un enregistrement | Data"
 description: "Vérifiez un enregistrement JSON, consultez un type ou contrôlez un numéro de référence. Chaque anomalie cite sa règle et son chemin, dans votre navigateur."
 keywords: "validateur d'enregistrements, vérification JSON, chiffre de contrôle de Luhn, types d'enregistrement"
 layout: "workspace"
-eyebrow: "Un seul champ · rien n'est envoyé"
+eyebrow: "Un seul champ · rien ne sort de l'onglet"
 headline: "Collez-le. L'espace de travail devine de quoi il s'agit."
 lead: "Un enregistrement, un type d'enregistrement ou un numéro de référence&#160;: un seul champ, et l'application décide quoi en faire. Chaque anomalie nomme la règle dont elle vient et le champ qu'elle concerne."
 author: "SSG Theme Suite"
@@ -83,7 +83,7 @@ ws_t_types_found: "Types d'enregistrement&#160;: %list%."
 ws_t_no_hits: "Aucun résultat. Essayez commande, facture ou client."
 ws_t_src_rules: "Règles"
 ws_t_src_types: "%n% types d'enregistrement"
-ws_t_src_rules_note: "Intégrées à cette page. Rien n'est envoyé."
+ws_t_src_rules_note: "Dans cette page. Rien ne sort."
 ws_t_src_input: "Votre saisie"
 ws_t_src_input_note: "%n% caractères, dans cet onglet uniquement"
 ws_t_download: "Télécharger"
@@ -154,8 +154,8 @@ copyright_url: "https://example.com/"
 copyright_holder: "Example Co"
 legal_note: "Contenu d'exemple sous licence MIT. <a href=\"/fr/mentions-legales/\">Mentions légales et confidentialité</a>."
 nav_workspace: "true"
-ws_status: "L'application démarre dès que la page est chargée."
-ws_sources_note: "Les règles sont intégrées à cette page. Votre saisie est lue dans cet onglet et n'est jamais envoyée."
+ws_status: "L'application démarre dès la fin du chargement."
+ws_sources_note: "Les règles vivent dans cette page. Seul cet onglet lit votre saisie, et rien n'en sort."
 ws_input_label: "Un enregistrement, un type d'enregistrement ou un numéro de référence"
 ws_placeholder: "Collez un enregistrement JSON, ou saisissez order.v2, ou un numéro de référence."
 ws_ex1_value: "order.v2"
@@ -164,7 +164,7 @@ ws_ex2_value: "&#123;&quot;type&quot;: &quot;order.v2&quot;, &quot;id&quot;: &qu
 ws_ex2_label: "Vérifier un enregistrement"
 ws_ex3_value: "7992 7398 713"
 ws_ex3_label: "Vérifier un numéro de référence"
-ws_answer_note: "Les réponses s'affichent ici. Chaque anomalie nomme la règle dont elle vient et son chemin dans l'enregistrement&#160;: vous pouvez la vérifier au lieu de la croire sur parole."
+ws_answer_note: "Les réponses s'affichent ici. Chaque anomalie nomme sa règle et son chemin dans l'enregistrement&#160;: vous pouvez la vérifier vous-même."
 about_heading: "À propos de l'espace de travail"
 app_script_1: "/app/workspace-demo.js"
 ---
@@ -172,8 +172,8 @@ app_script_1: "/app/workspace-demo.js"
 ## Ce que vous pouvez coller
 
 - Un **enregistrement JSON** avec un champ `type`, par exemple une commande.
-  L'espace de travail vérifie que le type est connu et que chaque champ exigé
-  par le type est présent.
+  L'espace de travail vérifie qu'il connaît ce type et que la fiche porte
+  chaque champ que le type demande.
 - Un **type d'enregistrement** comme `order.v2`. L'espace de travail en
   liste les champs.
 - Un **numéro de référence**. L'espace de travail vérifie son chiffre de
