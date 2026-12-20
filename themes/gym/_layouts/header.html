@@ -19,7 +19,7 @@
     <a class="brand" href="/" rel="home">
       <!-- The mark carries the name for assistive technology, so the
            visible name beside it is not read twice. -->
-      {{#if logo}}<img class="brand-mark" src="{{logo}}" alt="{{name}}" width="38" height="38" />{{/if}}
+      {{#if logo}}<img class="brand-mark" src="{{logo}}" alt="{{name}}" width="38" height="38" />{{else}}<span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.9 6H7.6A1.4 1.4 0 0 1 9 7.4V16.6A1.4 1.4 0 0 1 7.6 18H6.9A1.4 1.4 0 0 1 5.5 16.6V7.4A1.4 1.4 0 0 1 6.9 6Z"/><path d="M16.4 6H17.1A1.4 1.4 0 0 1 18.5 7.4V16.6A1.4 1.4 0 0 1 17.1 18H16.4A1.4 1.4 0 0 1 15 16.6V7.4A1.4 1.4 0 0 1 16.4 6Z"/><path d="M9 12H15"/><path d="M3.5 9.5V14.5M20.5 9.5V14.5"/></svg></span>{{/if}}
       <span class="brand-text">
         <strong {{#if logo}}aria-hidden="true"{{/if}}>{{name}}</strong>
         {{#if tagline}}<small>{{tagline}}</small>{{/if}}
