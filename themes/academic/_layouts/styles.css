@@ -938,12 +938,12 @@
           border-radius:0!important;
           color:#000!important;
         }
-        main.content code{padding:0 2pt!important;font-family:"Courier New",Courier,monospace!important;font-size:9pt!important}
+        main.content code{padding:0 2pt!important;font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace!important;font-size:9pt!important}
         main.content pre{
           padding:6pt 0 6pt 10pt!important;
           border:0!important;
           border-inline-start:2pt solid #000!important;
-          font-family:"Courier New",Courier,monospace!important;
+          font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace!important;
           font-size:9pt!important;
           line-height:1.45!important;
           white-space:pre-wrap;

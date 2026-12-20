@@ -1,6 +1,6 @@
 # Academic
 
-A personal profile theme for one person's writing, research, talks and projects. Twelve editorial layouts share one shell with a hash-strict Content Security Policy, per-page JSON-LD graphs, a light and dark token system, a service worker, an on-site search runtime and a language menu for 35 locales.
+A personal profile theme for one person's writing, research, talks and projects. Twelve editorial layouts share one shell with a hash-strict Content Security Policy, per-page JSON-LD graphs, a light and dark token system, a service worker, an on-site search runtime and an English and French language menu.
 
 - **Demo:** <https://themes.static-site-generator.com/academic/>
 - **Licence:** MIT, sample content included

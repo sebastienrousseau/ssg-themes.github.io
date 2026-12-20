@@ -161,7 +161,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Advisor</h3>
-          <p class="tile-subhead">Thème de conseil financier : typographie serif éditoriale, grilles rigoureuses, questions des clients, services de planification et prise de contact.</p>
+          <p class="tile-subhead">Thème de conseil financier : typographie éditoriale en police système, grilles rigoureuses, questions des clients, services de planification et prise de contact.</p>
           <p class="tile-callout">3 gabarits · Conseils, family offices, institutions</p>
         </div>
         <div class="tile-ctas">
@@ -321,7 +321,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Academic</h3>
-          <p class="tile-subhead">Thème de site personnel pour chercheurs et auteurs : douze gabarits pour les articles, les publications et les interventions, et un menu de 35 langues.</p>
+          <p class="tile-subhead">Thème de site personnel pour chercheurs et auteurs : douze gabarits pour les articles, les publications et les interventions, en anglais et en français.</p>
           <p class="tile-callout">12 gabarits · Publication de recherche, articles longs, 34 langues</p>
         </div>
         <div class="tile-ctas">

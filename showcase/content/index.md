@@ -161,7 +161,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Advisor</h3>
-          <p class="tile-subhead">Financial advisory theme: editorial serif typography, disciplined grids, client questions, planning services and an enquiry route.</p>
+          <p class="tile-subhead">Financial advisory theme: system-font editorial typography, disciplined grids, client questions, planning services and an enquiry route.</p>
           <p class="tile-callout">3 layouts · Financial planning practice website</p>
         </div>
         <div class="tile-ctas">
@@ -321,7 +321,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Academic</h3>
-          <p class="tile-subhead">Personal site theme for researchers and writers: twelve layouts for articles, papers and talks, and a language menu with 35 locales.</p>
+          <p class="tile-subhead">Personal site theme for researchers and writers: twelve layouts for articles, papers and talks, in English and French.</p>
           <p class="tile-callout">12 layouts · Researcher and author profile</p>
         </div>
         <div class="tile-ctas">

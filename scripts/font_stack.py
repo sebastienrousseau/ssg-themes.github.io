@@ -26,9 +26,7 @@ MONO_STACK = "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
 
 # Themes another stream is converting right now. The lead empties this set
 # once those branches have merged; nothing else may be added to it.
-FONT_PENDING = frozenset({
-    "academic", "advisor",
-})
+FONT_PENDING = frozenset()
 
 FONT_FILE_SUFFIXES = frozenset({".woff", ".woff2", ".ttf", ".otf", ".eot"})
 CORE_CSS = "skeletonic.min.css"
