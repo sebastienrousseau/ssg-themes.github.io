@@ -1,8 +1,9 @@
 ---
-title: "Contact — Curio"
-description: "Comment joindre l'équipe Curio au sujet d'un produit, d'une source ou d'un classement, et les délais de réponse."
-keywords: "contact Curio, demandes"
+title: "Contacter l'équipe | thème d'assistant d'achat Curio"
+description: "Comment joindre l'équipe Curio au sujet d'un classement, d'un prix ou d'un produit, et sous quel délai elle répond."
+keywords: "contact Curio, question de classement, correction de prix"
 layout: "contact"
+label_skip: "Aller au contenu principal"
 translation_key: "contact"
 name: "Curio"
 short_name: "CU"
@@ -18,8 +19,8 @@ form_origin: "https://example.com"
 theme_style: "style-curio"
 theme_colour: "#54249d"
 brand_mark: "C"
-footer_note: "Une découverte produit plus intelligente, avec les raisons laissées visibles."
-cta_primary: "Commencer l'exploration"
+footer_note: "Une découverte produit qui garde ses raisons visibles. Curio est un service fictif."
+cta_primary: "Poser une question"
 locale_path: "/curio/fr/"
 base_path: "/curio/"
 en_current: ""
@@ -33,19 +34,19 @@ label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
 label_explore: "Explorer"
-label_start: "Engager la conversation"
+label_start: "Écrire à l'équipe Curio"
 label_demo_content: "Contenu de démonstration."
 label_made_with: "Réalisé avec SSG"
-nav_services: "Outils d'achat"
-nav_work: "Cas d'usage"
-nav_work_long: "Cas d'usage choisis"
+nav_services: "Collections"
+nav_work: "Formules"
+nav_work_long: "Formules et tarifs"
 nav_about: "À propos"
 nav_contact: "Contact"
 slug_about: "a-propos"
 slug_contact: "contact"
 eyebrow: "Contact"
-headline: "Une question sur une fiche ?"
-lead: "Les questions de disponibilité, de provenance et de livraison arrivent à l'équipe qui tient le catalogue."
+headline: "Contester une recommandation."
+lead: "Les questions sur un classement, un prix ou une source arrivent aux personnes qui maintiennent l'assistant."
 form_action: "https://example.com/your-form-endpoint"
 label_form_name: "Votre nom"
 label_form_email: "Adresse e-mail"
@@ -56,12 +57,16 @@ label_form_send: "Envoyer le message"
 
 ## Nous écrire
 
-Écrivez à [hello@example.com](mailto:hello@example.com) en indiquant la référence
-de la fiche concernée. Les réponses partent sous deux jours ouvrés.
+Écrivez à [hello@example.com](mailto:hello@example.com) en indiquant le
+produit et la question posée à Curio. Les réponses partent sous deux jours
+ouvrés.
 
 ## Ce qu'il faut joindre
 
-Une question de classement se traite plus vite avec la requête utilisée et la
-date de consultation. Pour une correction de données, indiquez la source exacte.
+Une question de classement se traite plus vite avec la question exacte et la
+date du résultat. Une correction de prix doit préciser la boutique et le prix
+relevé.
 
-Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de cette page. Remplacez-la par votre propre point de réception, et indiquez son origine dans `form_origin`, avant de publier.
+Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de
+cette page. Remplacez-la par votre propre point de réception, et indiquez son
+origine dans `form_origin`, avant de publier.
