@@ -42,7 +42,7 @@
 
     <link rel="canonical" href="{{permalink}}" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
-    {{#if logo}}<link rel="icon" type="{{logo_type}}" href="{{logo}}" sizes="any" />{{/if}}
+    {{#if logo}}<link rel="icon" type="{{logo_type}}" href="{{logo}}" sizes="any" />{{else}}<link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/security-favicon.svg" />{{/if}}
     {{#if touch_icon}}<link rel="apple-touch-icon" href="{{touch_icon}}" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
