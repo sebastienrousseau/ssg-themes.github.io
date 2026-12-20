@@ -24,7 +24,6 @@ Every source photograph used by the themes is copied byte-for-byte from the loca
 | Advisor | `advisor/images/decision-{320,640}.webp`, `advisor/images/decision.webp` | `https://cloudcdn.pro/stocks/images/corporate-finance-{320,640,1200}.webp` |
 | Advisor | `advisor/images/adviser-{320,640}.webp`, `advisor/images/adviser.webp` | `https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-{320,640,1200}.webp` |
 | Velocity | `velocity/images/horizon-{320,640}.webp`, `velocity/images/horizon.webp` | `https://cloudcdn.pro/stocks/images/alessio-soggetti-C4HO6MzEWrU-{320,640,1200}.webp` |
-| IDE | `ide/images/light-trace-{320,640}.webp`, `ide/images/light-trace.webp` | `https://cloudcdn.pro/stocks/images/daniele-franchi-Vl6YuVBLEys-{320,640,1200}.webp` |
 | Sebastienrousseau | `sebastienrousseau/assets/_root/_csp/logo-{akqa,barclays,hsbc,paypal,shazam,virgin}.webp` | `https://cloudcdn.pro/clients/sebastienrousseau/v1/logos/{akqa,barclays,hsbc,paypal,shazam,virgin}.webp` |
 
 Dashboard is an all-vector operations dashboard theme (SVG status ring, flow diagrams and KPI tiles) and ships no raster photography.

@@ -95,4 +95,30 @@
       }
     }
   });
+
+  /* Copy buttons for install commands. Built here rather than written in
+     the page so a reader without JavaScript never meets a dead control.
+     Labels come from the list's data attributes, so each language keeps
+     its own wording. */
+  document.querySelectorAll("[data-copy-label]").forEach(function (list) {
+    var label = list.getAttribute("data-copy-label");
+    var done = list.getAttribute("data-copied-label") || label;
+    list.querySelectorAll("pre > code").forEach(function (code) {
+      if (!navigator.clipboard) return;
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "copy-btn";
+      btn.textContent = label;
+      var row = code.parentNode.parentNode;
+      var what = row.getAttribute("data-cmd");
+      if (what) btn.setAttribute("aria-label", label + ": " + what);
+      btn.addEventListener("click", function () {
+        navigator.clipboard.writeText(code.textContent.trim()).then(function () {
+          btn.textContent = done;
+          setTimeout(function () { btn.textContent = label; }, 2000);
+        }, function () {});
+      });
+      row.appendChild(btn);
+    });
+  });
 })();
