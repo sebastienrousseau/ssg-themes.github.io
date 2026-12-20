@@ -40,8 +40,8 @@
   {{#if alternate_en}}<link rel="alternate" hreflang="en-GB" href="{{site_url}}{{alternate_en}}" />{{else}}{{#if alternate_home}}<link rel="alternate" hreflang="en-GB" href="{{site_url}}" />{{/if}}{{/if}}
   {{#if alternate_fr}}<link rel="alternate" hreflang="fr" href="{{site_url}}{{alternate_fr}}" />{{/if}}
   {{#if alternate_en}}<link rel="alternate" hreflang="x-default" href="{{site_url}}{{alternate_en}}" />{{else}}{{#if alternate_home}}<link rel="alternate" hreflang="x-default" href="{{site_url}}" />{{/if}}{{/if}}
-  {{#if favicon_ico}}<link rel="icon" href="{{favicon_ico}}" sizes="any" />{{/if}}
-  {{#if favicon_svg}}<link rel="icon" href="{{favicon_svg}}" type="image/svg+xml" />{{/if}}
+  {{#if favicon_svg}}<link rel="icon" href="{{favicon_svg}}" type="image/svg+xml" />{{else}}<link rel="icon" type="image/svg+xml" href="/assets/marks/ai-favicon.svg" />{{/if}}
+  {{#if favicon_ico}}<link rel="icon" href="{{favicon_ico}}" sizes="32x32" />{{/if}}
   {{#if apple_touch_icon}}<link rel="apple-touch-icon" href="{{apple_touch_icon}}" />{{/if}}
   <link rel="manifest" href="/manifest.json" />
   <link rel="alternate" type="application/rss+xml" title="{{name}}" href="/rss.xml" />
