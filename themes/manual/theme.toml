@@ -4,7 +4,7 @@
 name = "Manual"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
-description = "Multi-page technical guide: a sticky top bar with section links, a hero home page with feature cards, guide pages with a grouped sidebar, breadcrumbs, an in-page contents list and a pager, tip, warning and danger callouts, prose pages and a 404, on AAA-gated green light and dark tokens with a Display P3 accent. Every brand string comes from front matter."
+description = "Software manual theme: tutorials, how-to guides, concepts and reference in one grouped sidebar, a version menu, search, copy buttons on code, View as Markdown and Copy page, an llms.txt, last-updated, edit and report links, arrow-key paging and print styles, on AAA-gated green light and dark tokens with a Display P3 accent. Every brand string comes from front matter."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/manual/"
 
@@ -23,7 +23,7 @@ allowed_origins = [
   "example.com",    # canonical host and sample links
 ]
 
-tags = ["documentation","guide","manual","tutorial","developer-tools","dark-mode","json-ld","search"]
+tags = ["documentation","manual","user-guide","diataxis","cli","developer-tools","dark-mode","json-ld","search","llms-txt"]
 features = ["dark-mode","json-ld","wcag-aaa","sidebar","search"]
 
 [[authors]]
