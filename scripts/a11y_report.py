@@ -11,8 +11,8 @@ import json
 import pathlib
 import sys
 
-# Derived from themes/ rather than named literally. Kinetic shipped
-# and deployed while this list still read apex/atlas/velocity, so
+# Derived from themes/ rather than named literally. SaaS shipped
+# and deployed while this list still read apex/research/velocity, so
 # its report was generated and never once asserted on.
 themes = sorted(p.name for p in pathlib.Path("themes").iterdir() if p.is_dir())
 if not themes:

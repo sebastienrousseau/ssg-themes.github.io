@@ -1,0 +1,17 @@
+{
+  "name": "fintech",
+  "title": "Fintech",
+  "category": "Marketing",
+  "version": "0.0.1",
+  "description": "Financial-infrastructure marketing theme: navy masthead with disclosure menus, sloped hero with product mock-ups, product and solution grids, a developer code panel and a governance metrics card, AAA-gated tokens.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/fintech/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Payments infrastructure marketing site",
+  "catalogue_description": "Payments infrastructure marketing theme: a navy masthead with disclosure menus, a sloped hero with product mock-ups and a developer code panel."
+}

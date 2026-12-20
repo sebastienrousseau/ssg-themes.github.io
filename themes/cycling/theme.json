@@ -1,0 +1,20 @@
+{
+  "name": "cycling",
+  "title": "Cycling",
+  "display_name": "Cycling",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Sports-club theme for cycling and training: a full-height ride video behind the club crest or wordmark that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/cycling/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Cycling club website",
+  "catalogue_description": "Cycling club theme: a full-height ride video behind the club crest that stops for reduced motion, cards for plans and routines, and policy pages."
+}
