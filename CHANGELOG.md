@@ -71,6 +71,13 @@ step by 0.0.1 per release. The full notes for each release live in
   demos now live in Audio, and its examples, getting started and API
   pages redirect to Audio's matching pages.
 
+- Retire seven more themes, leaving thirty in the gallery: Cryptography
+  (to Security), Agency (to Consulting), Gym (to the sports club theme),
+  Fintech (to Payments), and Manual, API and Library (to Docs, the one
+  documentation theme). Their old paths, French roots, deep pages and the
+  older slugs renamed to them (KyberLib, Keystone, Lapis and the rest)
+  redirect to the closest kept page.
+
 ### Fixed
 
 - Enclave: the menu collapses into the drawer below 75rem instead of

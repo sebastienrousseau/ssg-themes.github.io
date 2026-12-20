@@ -1,6 +1,6 @@
 # Payments
 
-A site-tier theme for a payments and finance product, built on the Fintech theme's design: a mega-menu top bar, a product home page, an in-browser demo layout, a comparison layout, a bank-evidence layout, a contact form, long-form content pages and a 404, on light and dark tokens gated at WCAG AAA.
+A site-tier theme for a payments and finance product, built on the PRISM design: a mega-menu top bar, a product home page, an in-browser demo layout, a comparison layout, a bank-evidence layout, a contact form, long-form content pages and a 404, on light and dark tokens gated at WCAG AAA.
 
 - **Demo:** <https://themes.static-site-generator.com/payments/>
 - **Licence:** MIT, sample content included
@@ -18,8 +18,8 @@ A site-tier theme for a payments and finance product, built on the Fintech theme
 | `_layouts/comparison.html` | A comparison hero with a summary card; the comparison sections are the page body |
 | `_layouts/for-banks.html` | The evidence page: verification steps, evidence grid and review table |
 | `_layouts/contact.html` | The contact form |
-| `_layouts/styles.css`, `main.js`, `theme-init.js` | The Fintech theme's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
-| `_layouts/payments-prism.css`, `payments-prism.js` | Additions on top of the Fintech design: the Contents rail, the matrix, the demo and the form |
+| `_layouts/styles.css`, `main.js`, `theme-init.js` | The PRISM design's stylesheet and scripts; the `@font-face` URLs are relative to the stylesheet |
+| `_layouts/payments-prism.css`, `payments-prism.js` | Additions on top of the PRISM design: the Contents rail, the matrix, the demo and the form |
 
 `content/` holds neutral sample pages for every link the header and footer carry, including short sample pages for the French, German, Dutch, Spanish and Italian editions the language menu links to. `assets/_root/` holds the Inter and JetBrains Mono subsets (SIL Open Font License 1.1), the demo scripts, three sample CSV files and a sample `security.txt`. Photographs are served from cloudcdn.pro.
 

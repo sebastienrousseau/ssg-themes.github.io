@@ -8,7 +8,7 @@ Live demo: <https://themes.static-site-generator.com/docs/>. The demo carries th
 
 ## What it is for
 
-Product and project documentation: install guides, configuration guides, reference pages and release notes, in more than one language. Where the [Manual](../manual/) theme is a step-by-step user manual, Docs is the portal a product's documentation lives in.
+Product and project documentation: install guides, configuration guides, reference pages and release notes, in more than one language. Docs is the gallery's one documentation theme: the portal a product's guides, reference pages and release notes live in.
 
 ## Home page
 

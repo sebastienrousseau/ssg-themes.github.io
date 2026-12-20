@@ -3,7 +3,7 @@ name: "SSG Themes"
 short_name: "SSG"
 title: "Static Site Generator Themes | Live Demos and Downloads"
 description: "Compare static site themes for documentation, portfolios, publications and product sites. Open a live demo, see how the layout works and download its source."
-keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, fintech, blog, advisor, ide, academic, cli, library, audio, cryptography, science, payments, cycling, accounting, opensource, specification, platform, font, agency, planner, security, gym, ai, banking, data, manual, consulting, api"
+keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, blog, advisor, ide, academic, cli, audio, science, payments, cycling, accounting, opensource, specification, platform, font, planner, security, ai, banking, data, consulting"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
@@ -113,26 +113,6 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="docs/images/card.webp" srcset="docs/images/card.webp 640w, docs/images/tn.webp 900w, docs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Docs documentation theme." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="fintech">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Fintech</h3>
-          <p class="tile-subhead">Payments infrastructure marketing theme: a navy masthead with disclosure menus, a sloped hero with product mock-ups and a developer code panel.</p>
-          <p class="tile-callout">4 layouts · Payments infrastructure marketing site</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="fintech/" aria-label="View demo: Fintech">View demo</a>
-          <a class="button button-secondary" href="downloads/fintech.zip" aria-label="Download .zip: Fintech" download>.zip</a>
-          <a class="button button-secondary" href="downloads/fintech.tar.gz" aria-label="Download .tar.gz: Fintech" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="fintech/images/card.webp" srcset="fintech/images/card.webp 640w, fintech/images/tn.webp 900w, fintech/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Fintech theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -376,26 +356,6 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="library">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Developer Tools</p>
-          <h3>Library</h3>
-          <p class="tile-subhead">Theme for a JavaScript library: a product home page with install snippets, an API reference and guides, in English and French.</p>
-          <p class="tile-callout">3 layouts · JavaScript library product site</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="library/" aria-label="View demo: Library">View demo</a>
-          <a class="button button-secondary" href="downloads/library.zip" aria-label="Download .zip: Library" download>.zip</a>
-          <a class="button button-secondary" href="downloads/library.tar.gz" aria-label="Download .tar.gz: Library" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="library/images/card.webp" srcset="library/images/card.webp 640w, library/images/tn.webp 900w, library/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Library theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="audio">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -413,26 +373,6 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="audio/images/card.webp" srcset="audio/images/card.webp 640w, audio/images/tn.webp 900w, audio/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Audio theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="cryptography">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Developer Tools</p>
-          <h3>Cryptography</h3>
-          <p class="tile-subhead">Theme for a cryptography library: a code-first home page, an API example and documentation on security levels and migration.</p>
-          <p class="tile-callout">4 layouts · Cryptography library product site</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="cryptography/" aria-label="View demo: Cryptography">View demo</a>
-          <a class="button button-secondary" href="downloads/cryptography.zip" aria-label="Download .zip: Cryptography" download>.zip</a>
-          <a class="button button-secondary" href="downloads/cryptography.tar.gz" aria-label="Download .tar.gz: Cryptography" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="cryptography/images/card.webp" srcset="cryptography/images/card.webp 640w, cryptography/images/tn.webp 900w, cryptography/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Cryptography theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -596,26 +536,6 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="agency">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Agency</h3>
-          <p class="tile-subhead">Small studio or agency theme: a three-state colour mode, a deep navy hero with two calls to action, warm paper prose pages and a contact form.</p>
-          <p class="tile-callout">5 layouts · Professional services studio website</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="agency/" aria-label="View demo: Agency">View demo</a>
-          <a class="button button-secondary" href="downloads/agency.zip" aria-label="Download .zip: Agency" download>.zip</a>
-          <a class="button button-secondary" href="downloads/agency.tar.gz" aria-label="Download .tar.gz: Agency" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="agency/images/card.webp" srcset="agency/images/card.webp 640w, agency/images/tn.webp 900w, agency/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Agency theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper theme-dark" data-tile-id="planner">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -653,26 +573,6 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="security/images/card.webp" srcset="security/images/card.webp 640w, security/images/tn.webp 900w, security/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Security theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="gym">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Marketing</p>
-          <h3>Gym</h3>
-          <p class="tile-subhead">Theme for a sports or fitness club: a split photo hero, programme cards, a four-phase training plan, coach profiles and an enquiry page.</p>
-          <p class="tile-callout">5 layouts · Boxing and fitness gym</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="gym/" aria-label="View demo: Gym">View demo</a>
-          <a class="button button-secondary" href="downloads/gym.zip" aria-label="Download .zip: Gym" download>.zip</a>
-          <a class="button button-secondary" href="downloads/gym.tar.gz" aria-label="Download .tar.gz: Gym" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="gym/images/card.webp" srcset="gym/images/card.webp 640w, gym/images/tn.webp 900w, gym/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Gym theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -736,26 +636,6 @@ stat_thirdparty: "third-party requests, on every page"
         </picture>
       </div>
     </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="manual">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>Manual</h3>
-          <p class="tile-subhead">Multi-page setup guide theme: a grouped sidebar, breadcrumbs, in-page contents, a pager and tip, warning and danger callouts.</p>
-          <p class="tile-callout">5 layouts · Linux laptop setup guide</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="manual/" aria-label="View demo: Manual">View demo</a>
-          <a class="button button-secondary" href="downloads/manual.zip" aria-label="Download .zip: Manual" download>.zip</a>
-          <a class="button button-secondary" href="downloads/manual.tar.gz" aria-label="Download .tar.gz: Manual" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="manual/images/card.webp" srcset="manual/images/card.webp 640w, manual/images/tn.webp 900w, manual/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Manual theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
     <article class="tile-wrapper" data-tile-id="consulting">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
@@ -773,26 +653,6 @@ stat_thirdparty: "third-party requests, on every page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="consulting/images/card.webp" srcset="consulting/images/card.webp 640w, consulting/images/tn.webp 900w, consulting/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the Consulting theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper" data-tile-id="api">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Documentation</p>
-          <h3>API</h3>
-          <p class="tile-subhead">Documentation theme in Luminous Blue: a navy home banner with wave artwork, terminal-style code tabs, sidebar docs and an in-browser playground.</p>
-          <p class="tile-callout">7 layouts · API documentation and playground</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="api/" aria-label="View demo: API">View demo</a>
-          <a class="button button-secondary" href="downloads/api.zip" aria-label="Download .zip: API" download>.zip</a>
-          <a class="button button-secondary" href="downloads/api.tar.gz" aria-label="Download .tar.gz: API" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="api/images/card.webp" srcset="api/images/card.webp 640w, api/images/tn.webp 900w, api/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Preview of the API theme home page." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

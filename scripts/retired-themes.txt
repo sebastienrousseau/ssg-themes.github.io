@@ -1,0 +1,49 @@
+# Retired themes, as "<slug> <closest kept theme> [fr]" with fr when the
+# theme had a French edition whose root keeps a stub too. Their paths were
+# deployed, so each keeps a noindex stub (scripts/build.sh) naming the
+# closest kept theme; nothing else of a retired theme is published.
+# Velocity was retired on 2026-12-08, the next 21 on 2026-12-20.
+# Cryptography, Agency, Gym, Fintech, Manual, API and Library were retired
+# later that day (Docs became the one documentation theme), and the old
+# slugs renamed to them (kyberlib, keystone, lapis and so on) went with
+# them, straight to the closest kept theme. Deep pages are listed in
+# scripts/retired-pages.txt. Read by build.sh and scripts/validate.py.
+velocity saas
+apex consulting fr
+cipher generator fr
+curio ecommerce fr
+digest security
+document docs fr
+handbook docs
+intent portfolio fr
+journal docs fr
+kaishi saas fr
+noir ecommerce fr
+passkey generator fr
+pipeline docs
+quill blog fr
+scaffold docs fr
+signal saas fr
+syntax docs
+toolkit docs fr
+vault security
+visage consulting fr
+vista saas fr
+waveform audio
+cryptography security fr
+agency consulting
+gym cycling
+fintech payments fr
+manual docs
+api docs fr
+library docs fr
+crypto-service security
+kyberlib security
+enclave security fr
+jspassgen-site docs
+rustlogs docs
+keystone docs fr
+lapis docs fr
+prism payments fr
+studio consulting
+arena cycling

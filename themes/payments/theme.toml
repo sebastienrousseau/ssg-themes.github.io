@@ -4,7 +4,7 @@
 name = "Payments"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Payments and finance product theme on the Fintech theme's design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form."
+description = "Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/payments/"
 

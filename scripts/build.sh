@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(research product dashboard investment ecommerce portfolio saas docs fintech app generator blog advisor ide academic cli library audio cryptography science payments cycling accounting opensource specification platform font agency planner security gym ai banking data manual consulting api)
+THEMES=(research product dashboard investment ecommerce portfolio saas docs app generator blog advisor ide academic cli audio science payments cycling accounting opensource specification platform font planner security ai banking data consulting)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:
@@ -93,11 +93,9 @@ publish_missing_layout_assets() {
 
 # Pages renamed inside a theme, as old:new paths under public/. Their old
 # URLs were deployed, so each keeps a stub that sends readers on. Blog's
-# posts had Quill's slugs, and Manual's guide a laptop-setup layout, until
-# 2026-12-20. Waveform's pages, retired the same day, go to the Audio pages
-# that took over their content; emit_retired_redirect has already cleared
-# public/waveform/ by the time these stubs are written. The made-with-ssg
-# credit pages took the slug sebastienrousseau.com uses on 2026-12-20.
+# posts had Quill's slugs until 2026-12-20. The made-with-ssg credit pages
+# took the slug sebastienrousseau.com uses on 2026-12-20. Pages of retired
+# themes are listed in scripts/retired-pages.txt instead.
 PAGE_REDIRECTS=(
   consulting/projects:consulting/services
   consulting/historian:consulting/about
@@ -106,31 +104,16 @@ PAGE_REDIRECTS=(
   consulting/fr/historienne:consulting/fr/a-propos
   consulting/fr/atelier:consulting/fr/a-propos
   blog/posts/the-cost-of-a-sticky-header:blog/posts/give-photographs-room
-  manual/guide/introduction:manual/start
-  manual/guide/requirements:manual/start/install
-  manual/guide/prepare:manual/start/install
-  manual/guide/install:manual/start/install
-  manual/guide/configure:manual/guides
-  manual/guide/troubleshooting:manual/guides/troubleshoot
-  manual/scripts/overview:manual/reference
-  manual/scripts/setup:manual/reference/commands
   blog/posts/writing-for-two-languages:blog/posts/one-issue-two-languages
   blog/posts/measuring-instead-of-claiming:blog/posts/plan-a-print-run-from-orders
   blog/fr/posts/le-cout-d-un-en-tete-fixe:blog/fr/posts/donner-de-la-place-aux-photos
   blog/fr/posts/ecrire-pour-deux-langues:blog/fr/posts/un-numero-en-deux-langues
   blog/fr/posts/mesurer-plutot-que-declarer:blog/fr/posts/preparer-un-tirage
-  waveform/examples:audio/signal-views
-  waveform/getting-started:audio/getting-started
-  waveform/api:audio/documentation
   academic/fr/concu-avec-static-site-generator:academic/fr/fait-avec-static-site-generator
   audio/made-with-ssg:audio/made-with-static-site-generator
   audio/fr/made-with-ssg:audio/fr/fait-avec-static-site-generator
   cli/made-with-ssg:cli/made-with-static-site-generator
   cli/fr/made-with-ssg:cli/fr/fait-avec-static-site-generator
-  cryptography/made-with-ssg:cryptography/made-with-static-site-generator
-  cryptography/fr/made-with-ssg:cryptography/fr/fait-avec-static-site-generator
-  library/made-with-ssg:library/made-with-static-site-generator
-  library/fr/made-with-ssg:library/fr/fait-avec-static-site-generator
   science/made-with-ssg:science/made-with-static-site-generator
   science/fr/made-with-ssg:science/fr/fait-avec-static-site-generator
   opensource/made-with-ssg:opensource/made-with-static-site-generator
@@ -142,12 +125,8 @@ PAGE_REDIRECTS=(
 # another theme says so rather than claiming the same theme.
 emit_page_redirect() {
   local old="$1" new="$2"
-  local from="${old%%/*}" to="${new%%/*}"
-  if [[ "${from}" != "${to}" ]]; then
-    emit_theme_stub "${old}" "${new}/" en-GB "This page has moved" \
-      "The ${from} theme was retired. This page now lives in the <strong>${to}</strong> theme." \
-      "Continue to the ${to} page" \
-      "The ${from} theme was retired. This page redirects to the matching page of the ${to} theme."
+  if [[ "${old%%/*}" != "${new%%/*}" ]]; then
+    emit_retired_page_redirect "${old}" "${new}"
   elif [[ "${old}" == */fr/* ]]; then
     emit_theme_stub "${old}" "${new}/" fr-FR "Cette page a changé d’adresse" \
       "Elle se trouve désormais à une nouvelle adresse." "Aller à la nouvelle page" \
@@ -156,6 +135,29 @@ emit_page_redirect() {
     emit_theme_stub "${old}" "${new}/" en-GB "This page has moved" \
       "It now lives at a new address." "Continue to the new page" \
       "This page has moved. It redirects to its new address in the same theme."
+  fi
+}
+
+# A page of a retired theme, sent to the matching page of the closest kept
+# theme, or to that theme's home (a <new> with no slash) when it has none.
+# A French page gets a French stub.
+emit_retired_page_redirect() {
+  local old="$1" new="$2"
+  local from="${old%%/*}" to="${new%%/*}"
+  local en="This page now lives in the <strong>${to}</strong> theme."
+  local fr="Cette page se trouve désormais dans le thème <strong>${to}</strong>."
+  if [[ "${new}" != */* ]]; then
+    en="The closest theme is <strong>${to}</strong>."
+    fr="Le thème le plus proche est <strong>${to}</strong>."
+  fi
+  if [[ "${old}" == */fr/* ]]; then
+    emit_theme_stub "${old}" "${new}/" fr-FR "Cette page a changé d’adresse" \
+      "Le thème ${from} a été retiré. ${fr}" "Continuer vers ${to}" \
+      "Le thème ${from} a été retiré de la galerie. Cette page renvoie vers le thème ${to}."
+  else
+    emit_theme_stub "${old}" "${new}/" en-GB "This page has moved" \
+      "The ${from} theme was retired. ${en}" "Continue to ${to}" \
+      "The ${from} theme was retired. This page redirects to the closest page of the ${to} theme."
   fi
 }
 
@@ -291,9 +293,9 @@ fi
 # The themes were renamed (portfolio -> apex, and the brand-named themes
 # below) and the old build mirrored the output into both. Those paths are
 # live and may have inbound links, so dropping the mirror without a
-# redirect would turn working URLs into 404s. Twenty-one themes were
-# retired on 2026-12-20; their paths were deployed too, so each keeps a stub that
-# says so and names the closest kept theme.
+# redirect would turn working URLs into 404s. Twenty-eight themes were
+# retired on 2026-12-20; their paths were deployed too, so each keeps a stub
+# that says so and names the closest kept theme.
 #
 # GitHub Pages serves no redirect rules, so this is the static equivalent:
 # a canonical pointing at the new home for crawlers, a meta refresh for
@@ -444,8 +446,8 @@ emit_retired_redirect() {
 # published download URLs keep serving the renamed theme's archives. The
 # slugs that never reached main (eaglerex, camt053, static-site-generator,
 # hshlib, password-generator, minifunctions) have nothing to keep. A rename
-# whose theme was later retired points straight at the retired theme's
-# closest kept theme, never through a second stub.
+# whose theme was later retired is listed in scripts/retired-themes.txt
+# instead, pointing at the closest kept theme, never through a second stub.
 # The themes were renamed again on 2026-12-20, each to the one word people
 # search for (fleet became cli, stablo became blog, and so on). Those old
 # slugs were deployed too, so they join the list, with :fr when the theme
@@ -455,38 +457,29 @@ LEGACY_RENAMES=(
   assistant:ai
   audioanalyser:audio
   corrallib:cli
-  crypto-service:cryptography
-  jspassgen-site:library
   jspassgen:generator
-  kyberlib:cryptography
   pain001:payments
   passmcp:app
-  rustlogs:library
   sebastienrousseau:academic
   vrdlib:science
   almanac:planner
-  arena:gym
   atlas:research:fr
   avela:ai:fr
   cadence:product:fr
   control-centre:dashboard:fr
   counsel:consulting:fr
   covenant:investment:fr
-  enclave:cryptography:fr
   entropy:science:fr
   fleet:cli:fr
   hearth:ecommerce:fr
   kairo:portfolio:fr
   keyless:security
-  keystone:library:fr
   kinetic:saas:fr
-  lapis:api:fr
   launch:opensource
   lucid:docs:fr
   metadata:specification
   orbit:platform
   passphrase:generator:fr
-  prism:fintech:fr
   profile:academic:fr
   relay:app:fr
   remit:payments:fr
@@ -497,44 +490,22 @@ LEGACY_RENAMES=(
   stablo:blog:fr
   statement:accounting
   steward:advisor:fr
-  studio:agency
   voxt:ide:fr
   workspace:data
 )
 
-# Retired themes as slug:closest-kept-theme, with :fr when the theme had a
-# French edition. Velocity was retired on 2026-12-08, the rest on
-# 2026-12-20. Keep in step with RETIRED_PATHS in scripts/validate.py.
-RETIRED_THEMES=(
-  velocity:saas
-  apex:consulting:fr
-  cipher:generator:fr
-  curio:ecommerce:fr
-  digest:cryptography
-  document:docs:fr
-  handbook:manual
-  intent:portfolio:fr
-  journal:library:fr
-  kaishi:saas:fr
-  noir:ecommerce:fr
-  passkey:generator:fr
-  pipeline:docs
-  quill:blog:fr
-  scaffold:docs:fr
-  signal:saas:fr
-  syntax:library
-  toolkit:library:fr
-  vault:cryptography
-  visage:agency:fr
-  vista:saas:fr
-  waveform:audio
-)
 
 if [[ "${TARGET}" == "all" ]]; then
-  for entry in "${RETIRED_THEMES[@]}"; do
-    IFS=: read -r slug target fr <<< "${entry}"
+  # Retired themes (see the list's header), then their deep pages, written
+  # once every retired slug has been cleared.
+  while read -r slug target fr; do
+    [[ -z "${slug}" || "${slug}" == \#* ]] && continue
     emit_retired_redirect "${slug}" "${target}" "${fr}"
-  done
+  done < scripts/retired-themes.txt
+  while read -r old new; do
+    [[ -z "${old}" || "${old}" == \#* ]] && continue
+    emit_page_redirect "${old}" "${new}"
+  done < scripts/retired-pages.txt
   for entry in "${LEGACY_RENAMES[@]}"; do
     IFS=: read -r legacy target fr <<< "${entry}"
     emit_legacy_redirect "${legacy}" "${target}" "${fr}"
