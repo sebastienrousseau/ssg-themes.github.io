@@ -42,40 +42,54 @@ nf_eyebrow: "404"
 nf_h: "That page is not here"
 nf_lead: "The link may be old, or the post may have been renamed. The archive lists everything that exists."
 nf_cta: "Back to the blog"
-footer_note: "A blog theme for Static Site Generator, published under MIT."
+footer_note: "An editorial magazine theme for Static Site Generator, published under MIT. The stories and contributors are fictional samples."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The blog home page: featured posts with category labels, author bylines and dates."
+screenshot_alt: "The Stablo home page: a centred wordmark between the page links and the reader controls, and large story cards with section labels, bylines and dates."
 translation_key: "about"
-title: "About — Stablo"
-description: "Stablo · About this demonstration site and what the theme verifies."
-keywords: "about, colophon"
-eyebrow: "About"
-headline: "About"
-lead: "A demonstration site for the theme, and a note on what is actually verified."
+title: "About the magazine and its contributors | Stablo"
+description: "Meet the fictional Stablo magazine, its three sections and two contributors, and see how the theme lays out cards, sections and bylines."
+keywords: "stablo magazine theme, editorial blog, contributors"
+eyebrow: "The magazine"
+headline: "About the Stablo sample magazine"
+lead: "A small independent title about how magazines are made, written to fill an editorial theme with real stories."
 layout: "page"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-This is a demonstration site for the **Stablo** theme. The posts are
-real prose rather than filler, because a theme that has only been tested
-against *lorem ipsum* has not been tested against the thing it is for.
+**Stablo** is a fictional independent magazine, and this site is the demo
+that ships with the theme of the same name. It follows the people who make a
+small print title: how many copies to order, how to give photographs room,
+and how to publish an issue in two languages.
 
-## What the theme provides
+## Sections
 
-- A post index, an archive, and an about page
-- English and French, with a `translation_key` on every page and `hreflang`
-  alternates emitted from it
-- A colour scheme the reader chooses: system, light or dark
-- No client-side framework, and nothing that requires JavaScript to read
+Every story carries one section label, shown above its title on the cover
+and on the story page.
 
-## What is verified
+| Section | What it covers |
+| --- | --- |
+| Publishing | Print runs, preorders, budgets and distribution |
+| Photography | Picture selection, cropping, captions and credits |
+| Editing | Commissioning, translation and proofreading |
 
-Every colour pair is checked at WCAG AAA — 7:1 for text — in both schemes
-before the site builds. Borders and focus rings are held to 4.5:1, which is
-stricter than the 3:1 that criterion asks, because it has no AAA level.
+## Contributors
 
-Beyond the tokens, the built pages are measured in a real browser: the
-computed colour of every text run against the background it is actually
-painted on, every target at 44 by 44 pixels, no horizontal overflow at any
-width, and no focus ring that another element covers.
+Nora Lindqvist writes on publishing and photography. Inès Moreau edits the
+bilingual issues. Both are invented for the demo; replace them with your own
+bylines in each post's front matter.
+
+## How the theme presents a story
+
+The wordmark sits in the middle of the header, with the page links on its
+left and the language and colour controls on its right. The two lead stories open in large cards with a photograph; the next
+ones follow in a smaller grid. Each card links its section label to the
+archive and gives the author and the date. Story pages add breadcrumbs, a
+reading time and links to the previous and next story.
+
+## Checked at build time
+
+Every text colour reaches 7:1 against its background in light and dark
+schemes, and Stablo's borders and focus rings are held to 4.5:1 rather than
+the 3:1 minimum. A browser test then measures the rendered pages for
+contrast, 44 pixel targets, reflow from 320 pixels and unobscured focus.

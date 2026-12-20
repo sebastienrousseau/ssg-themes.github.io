@@ -42,42 +42,56 @@ nf_eyebrow: "404"
 nf_h: "Cette page n'est pas ici"
 nf_lead: "Le lien est peut-être ancien, ou l'article a été renommé. Les archives listent tout ce qui existe."
 nf_cta: "Retour au blog"
-footer_note: "Un thème de blog pour Static Site Generator, publié sous licence MIT."
+footer_note: "Un thème de magazine éditorial pour Static Site Generator, publié sous licence MIT. Les articles et leurs auteurs sont des exemples fictifs."
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
-screenshot_alt: "La page d'accueil du blog : articles en vedette avec catégories, auteurs et dates."
+screenshot_alt: "La page d'accueil de Stablo : un logotype centré entre les liens de pages et les réglages, et de grandes cartes d'articles avec rubrique, signature et date."
 translation_key: "about"
-title: "À propos — Stablo"
-description: "Stablo · À propos de ce site de démonstration et de ce que le thème vérifie."
-keywords: "about, colophon"
-eyebrow: "À propos"
-headline: "À propos"
-lead: "Un site de démonstration pour le thème, et une note sur ce qui est réellement vérifié."
+title: "Le magazine et ses collaborateurs | Stablo"
+description: "Découvrez Stablo, magazine fictif, ses trois rubriques et ses deux auteurs, et la façon dont le thème présente cartes, rubriques et signatures."
+keywords: "thème magazine stablo, blog éditorial, auteurs"
+eyebrow: "Le magazine"
+headline: "À propos du magazine d'exemple Stablo"
+lead: "Un petit titre indépendant consacré à la fabrication des magazines, écrit pour remplir un thème éditorial de vrais articles."
 layout: "page"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-Ceci est un site de démonstration pour le thème **Stablo**. Les
-articles sont de vrais textes plutôt que du remplissage : un thème testé
-uniquement contre du *lorem ipsum* n'a pas été testé contre ce à quoi il
-sert.
+**Stablo** est un magazine indépendant fictif, et ce site est la
+démonstration livrée avec le thème du même nom. Il suit celles et ceux qui
+fabriquent un petit titre imprimé : combien d'exemplaires commander, comment
+donner de la place aux photos, comment publier un numéro en deux langues.
 
-## Ce que le thème fournit
+## Rubriques
 
-- Un index d'articles, des archives et une page à propos
-- L'anglais et le français, avec un `translation_key` sur chaque page et les
-  alternatives `hreflang` qui en découlent
-- Un thème de couleurs choisi par le lecteur : système, clair ou sombre
-- Aucun cadriciel côté client, et rien qui exige JavaScript pour lire
+Chaque article porte une rubrique, affichée au-dessus de son titre en une et
+sur la page de l'article.
 
-## Ce qui est vérifié
+| Rubrique | Ce qu'elle couvre |
+| --- | --- |
+| Édition | Tirages, précommandes, budget et diffusion |
+| Photographie | Choix des images, cadrage, légendes et crédits |
+| Rédaction | Commandes de textes, traduction et relecture |
 
-Chaque paire de couleurs est contrôlée au niveau WCAG AAA — 7:1 pour le texte
-— dans les deux thèmes avant la construction du site. Les bordures et les
-anneaux de focus sont tenus à 4,5:1, plus strict que le 3:1 demandé, ce
-critère n'ayant pas de niveau AAA.
+## Auteurs
 
-Au-delà des jetons, les pages construites sont mesurées dans un vrai
-navigateur : la couleur calculée de chaque passage de texte face au fond sur
-lequel il est réellement peint, chaque cible à 44 sur 44 pixels, aucun
-débordement horizontal à quelque largeur que ce soit.
+Nora Lindqvist écrit sur l'édition et la photographie. Inès Moreau dirige
+les numéros bilingues. Toutes deux sont inventées pour la démonstration :
+remplacez-les par vos propres signatures dans l'en-tête de chaque article.
+
+## Comment le thème présente un article
+
+Le logotype occupe le centre de l'en-tête, avec les liens de pages à
+gauche et les réglages de langue et de couleurs à droite. Les deux articles principaux s'ouvrent sur de grandes cartes
+illustrées ; les suivants viennent dans une grille plus petite. Chaque carte
+relie sa rubrique aux archives et indique l'auteur et la date. Les pages
+d'article ajoutent un fil d'Ariane, un temps de lecture et des liens vers
+l'article précédent et le suivant.
+
+## Contrôlé à la construction
+
+Chaque couleur de texte atteint 7:1 sur son fond, en mode clair comme en
+mode sombre, et les bordures et anneaux de focus de Stablo sont tenus à
+4,5:1 au lieu du minimum de 3:1. Un test dans le navigateur mesure ensuite
+les pages rendues : contraste, cibles de 44 pixels, adaptation dès 320 pixels
+et focus jamais masqué.

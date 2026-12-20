@@ -42,23 +42,23 @@ nf_eyebrow: "404"
 nf_h: "Cette page n'est pas ici"
 nf_lead: "Le lien est peut-être ancien, ou l'article a été renommé. Les archives listent tout ce qui existe."
 nf_cta: "Retour au blog"
-footer_note: "Un thème de blog pour Static Site Generator, publié sous licence MIT."
+footer_note: "Un thème de magazine éditorial pour Static Site Generator, publié sous licence MIT. Les articles et leurs auteurs sont des exemples fictifs."
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
-screenshot_alt: "La page d'accueil du blog : articles en vedette avec catégories, auteurs et dates."
+screenshot_alt: "La page d'accueil de Stablo : un logotype centré entre les liens de pages et les réglages, et de grandes cartes d'articles avec rubrique, signature et date."
 translation_key: "archive"
-title: "Stablo | Archives du magazine indépendant"
+title: "Archives des articles par rubrique | Stablo"
 description: "Parcourez les articles sur l’édition, la photographie de reportage et la publication bilingue."
-keywords: "archive, blog"
+keywords: "archives stablo, articles de magazine"
 eyebrow: "Archives"
-headline: "Archives"
-lead: "Tous les articles publiés ici, du plus récent au plus ancien."
+headline: "Tous les articles du magazine"
+lead: "Tous les articles parus, du plus récent au plus ancien, avec leur rubrique et leur auteur."
 layout: "page"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
 ---
 
-| Article | Catégorie | Auteur | Date |
+| Article | Rubrique | Auteur | Date |
 | --- | --- | --- | --- |
-| [Préparer un tirage à partir des commandes](/stablo/fr/posts/mesurer-plutot-que-declarer/) | Édition | Ada Whitfield | 21 août 2026 |
-| [Donner de la place aux photos d’un magazine](/stablo/fr/posts/le-cout-d-un-en-tete-fixe/) | Photographie | Ada Whitfield | 12 août 2026 |
-| [Publier un numéro dans deux langues](/stablo/fr/posts/ecrire-pour-deux-langues/) | Rédaction | Inès Moreau | 3 août 2026 |
+| [Préparer un tirage à partir des commandes](/stablo/fr/posts/preparer-un-tirage/) | Édition | Nora Lindqvist | 21 août 2026 |
+| [Donner de la place aux photos d’un magazine](/stablo/fr/posts/donner-de-la-place-aux-photos/) | Photographie | Nora Lindqvist | 12 août 2026 |
+| [Publier un numéro dans deux langues](/stablo/fr/posts/un-numero-en-deux-langues/) | Rédaction | Inès Moreau | 3 août 2026 |
