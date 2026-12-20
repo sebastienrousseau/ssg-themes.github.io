@@ -1,9 +1,9 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "Contributing to the library: setup and rules | Keystone"
-description: "How to set up Keystone with npm ci, keep code, types and docs in step in one pull request, and why a new runtime dependency is not accepted."
-keywords: "contribute to keystone, npm, typescript declarations"
+name: "Voussoir"
+short_name: "Voussoir"
+title: "Contributing to the library: setup and rules | Voussoir"
+description: "How to set up Voussoir with npm ci, keep code, types and docs in step in one pull request, and why a new runtime dependency is not accepted."
+keywords: "contribute to voussoir, npm, typescript declarations"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contributing"
-headline: "Contribute to Keystone"
+headline: "Contribute to Voussoir"
 lead: "Small pull requests with a test and matching types are the quickest to review."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -91,7 +91,7 @@ also needs a section in the [migration guide](/migration/).
 
 ## No new dependencies
 
-Keystone installs nothing else, so a pull request that adds a runtime
+Voussoir installs nothing else, so a pull request that adds a runtime
 dependency is declined.
 
 ## Security problems

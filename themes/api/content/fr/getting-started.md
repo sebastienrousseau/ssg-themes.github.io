@@ -1,7 +1,7 @@
 ---
-title: "Installer Lapis et contrôler un fichier | Lapis"
-description: "Ajoutez Lapis à un projet ou installez son outil en ligne de commande, contrôlez un fichier d’exemple, lisez le rapport et découvrez les limites par défaut."
-keywords: "installer lapis, contrôler un fichier, rapport d’erreurs"
+title: "Installer Smalt et contrôler un fichier | Smalt"
+description: "Ajoutez Smalt à un projet ou installez son outil en ligne de commande, contrôlez un fichier d’exemple, lisez le rapport et découvrez les limites par défaut."
+keywords: "installer smalt, contrôler un fichier, rapport d’erreurs"
 layout: "doc"
 language: "fr"
 translation_key: "getting-started"
@@ -9,7 +9,7 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Documentation"
-headline: "Démarrage rapide avec Lapis"
+headline: "Démarrage rapide avec Smalt"
 lead: "Installez le contrôleur, lancez-le sur un fichier et lisez ce qu’il signale."
 prev_href: "/fr/"
 prev_label: "Accueil"
@@ -21,9 +21,9 @@ toc_2: "Contrôler un fichier"
 toc_2_id: "first"
 toc_3: "Limites"
 toc_3_id: "limits"
-name: "Lapis"
-short_name: "Lapis"
-author: "Mainteneurs de Lapis"
+name: "Smalt"
+short_name: "Smalt"
+author: "Mainteneurs de Smalt"
 lang_code: "FR"
 lang_change: "Changer de langue"
 locale_path: "/fr/"
@@ -39,18 +39,18 @@ og_image_height: ""
 og_image_local: "images/screenshot.png"
 og_image_alt: "Page d’accueil du thème API, avec son bandeau bleu nuit et ses ondes bleues"
 org_type: "Organization"
-org_name: "Mainteneurs de Lapis"
+org_name: "Mainteneurs de Smalt"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Lapis"
+software_name: "Smalt"
 software_description: "Une bibliothèque d’exemple fictive qui contrôle les documents balisés avant leur entrée dans une chaîne de traitement et signale chaque erreur avec sa ligne et sa colonne, depuis le code, un terminal ou le navigateur."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Lapis CLI"
+app_name: "Smalt CLI"
 app_path: "fr/getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -107,7 +107,7 @@ foot_3_label: "Bac à sable"
 foot_3_url: "/fr/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/fr/licence/"
-footer_note: "Lapis est une bibliothèque de contrôle fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
+footer_note: "Smalt est une bibliothèque de contrôle fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
 side_1_cur: " aria-current=\"page\""
 side_2_cur: ""
 side_3_cur: ""
@@ -115,25 +115,25 @@ side_3_cur: ""
 
 <h2 id="install">Installation</h2>
 
-Ajoutez Lapis à un projet Rust :
+Ajoutez Smalt à un projet Rust :
 
 ```toml
 [dependencies]
-lapis = "1.0"
+smalt = "1.0"
 ```
 
 Ou installez l’outil en ligne de commande pour contrôler des fichiers dans un terminal ou une tâche de CI :
 
 ```bash
-cargo install lapis-cli
+cargo install smalt-cli
 ```
 
 <h2 id="first">Contrôler un fichier</h2>
 
-Donnez à Lapis un document qui contient une erreur. Ici, l’élément `to` n’est jamais fermé :
+Donnez à Smalt un document qui contient une erreur. Ici, l’élément `to` n’est jamais fermé :
 
 ```rust
-let report = lapis::check("<note><to>Ada</note>");
+let report = smalt::check("<note><to>Ada</note>");
 for fault in report.faults() {
     println!("{}", fault);
 }

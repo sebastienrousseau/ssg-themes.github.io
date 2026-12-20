@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Confidentialité du site et de vos clés | Enclave"
-description: "Ce que le site d'Enclave conserve sur vous, ce que devient un message de contact, et pourquoi la bibliothèque n'envoie jamais de clés ni de secrets."
+name: "Lattis"
+short_name: "Lattis"
+title: "Confidentialité du site et de vos clés | Lattis"
+description: "Ce que le site de Lattis conserve sur vous, ce que devient un message de contact, et pourquoi la bibliothèque n'envoie jamais de clés ni de secrets."
 keywords: "confidentialité, politique de confidentialité"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,9 +13,9 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Ce qu'Enclave voit, sur le site et dans votre programme"
+headline: "Ce que Lattis voit, sur le site et dans votre programme"
 lead: "Le site garde une préférence. La bibliothèque ne voit vos clés qu'en mémoire, et les efface quand elles sont libérées."
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -30,7 +30,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave est un logiciel libre sous licence MIT."
+licence_note: "Lattis est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "encapsulation-de-cle-ml-kem"
 nav_feature_1_title: "ML-KEM"
@@ -64,7 +64,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Enclave"
+label_home: "Accueil de Lattis"
 label_theme: "Thème de couleur :"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -109,7 +109,7 @@ label_what_it_does: "Ce qu'il fait"
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_code_example: "Exemple : un secret partagé en dix lignes de Rust"
-label_in_detail: "Enclave en détail"
+label_in_detail: "Lattis en détail"
 ---
 ## Le site
 
@@ -128,7 +128,7 @@ formulaires du site, et ne servent qu'à vous répondre.
 
 ## La bibliothèque
 
-Enclave ne fait aucune requête réseau. Les clés et les secrets partagés
+Lattis ne fait aucune requête réseau. Les clés et les secrets partagés
 restent dans votre processus : les clés de décapsulation et les secrets
 partagés sont écrasés à leur libération et s'affichent `[REDACTED]`, pour ne
 pas finir par accident dans des journaux.

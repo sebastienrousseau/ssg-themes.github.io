@@ -1,7 +1,7 @@
 ---
-name: "Kairo"
+name: "Ferrant"
 short_name: "KA"
-title: "About Kairo | Art-direction portfolio theme"
+title: "About the Portfolio theme | Art-direction portfolios"
 description: "The concept, responsive system and inclusive design principles behind the Portfolio creative portfolio theme."
 keywords: "about Portfolio theme, creative portfolio design"
 author: "SSG Theme Suite"
@@ -20,9 +20,9 @@ theme-color: "#0a0a0a"
 brand_mark: "K"
 footer_note: "Independent direction for identities, products and digital experiences."
 cta_primary: "Begin a project"
-eyebrow: "About Kairo"
+eyebrow: "About the theme"
 headline: "Expression with a job to do."
-lead: "Kairo balances portfolio-scale drama with the discipline required for readable, resilient pages."
+lead: "The Portfolio theme balances portfolio-scale drama with the discipline required for readable, resilient pages."
 ui_projects: "Projects"
 ui_services: "Services"
 ui_primary: "Primary"
@@ -53,7 +53,7 @@ nav_contact: "Contact"
 
 ## A portfolio with range
 
-Kairo takes its cue from cinematic art-direction portfolios: giant type,
+The Portfolio theme takes its cue from cinematic art-direction portfolios: giant type,
 cropped geometry and confident negative space. The composition is original, its photographs ship with the theme, and it
 calls no font service or tracking script.
 

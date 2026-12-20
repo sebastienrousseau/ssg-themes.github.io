@@ -4,7 +4,7 @@
 # figure here is fictional; replace them with your own.
 
 title: "Notes sur l'écriture en public : un an de brouillons"
-name: "Alex Morgan"
+name: "Nora Valcourt"
 subtitle: "Pourquoi une note courte, datée et sourcée apporte souvent plus qu'un long essai."
 description: "Pourquoi une note courte, datée et sourcée apporte souvent plus qu'un long essai : un an de brouillons ouverts et de premiers lecteurs."
 layout: "report"
@@ -49,8 +49,8 @@ twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bl
 twitter_url: "https://example.com/fr/2026-05-11-notes-sur-l-ecriture-en-public/"
 author_website: "https://example.com/fr/2026-05-11-notes-sur-l-ecriture-en-public/"
 site_last_updated: "2026-05-11"
-brand_name: "Alex Morgan"
-brand_first_name: "Alex"
+brand_name: "Nora Valcourt"
+brand_first_name: "Nora"
 brand_url: "https://example.com/"
 brand_domain: "example.com"
 product_slug: "toolkit"
@@ -59,7 +59,7 @@ product_short_name: "Toolkit"
 icon_base: "https://cloudcdn.pro/static-site-generator"
 portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
 portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
-me_url_1: "https://example.com/alex"
+me_url_1: "https://example.com/nora"
 me_url_2: ""
 me_url_3: ""
 sample_query_1: "Écrire en public"
@@ -96,11 +96,11 @@ newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les
 newsletter_placeholder: "vous@example.com"
 footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
 signatures_url: "/trust/index.html"
-schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Alex Morgan est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Academic.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/alex\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Alex Morgan\",\n      \"description\": \"Écrits, recherches, conférences et projets d'Alex Morgan, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Alex Morgan\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
-author: "hello@example.com (Alex Morgan)"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Chercheuse et autrice indépendante\",\n      \"description\": \"Nora Valcourt est une chercheuse et autrice indépendante fictive. Ce profil est un contenu d'exemple pour le thème Academic.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Nora Valcourt\",\n      \"description\": \"Écrits, recherches, conférences et projets de Nora Valcourt, un profil d'exemple.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"fr-FR\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"fr-FR\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Nora Valcourt)"
 cdn: "https://cloudcdn.pro"
 cname: ""
-copyright: "© 2026 Alex Morgan. Contenu d'exemple sous licence MIT."
+copyright: "© 2026 Nora Valcourt. Contenu d'exemple sous licence MIT."
 charset: "UTF-8"
 changefreq: "monthly"
 format-detection: "telephone=no"
@@ -114,12 +114,12 @@ rating: "general"
 referrer: "no-referrer"
 revisit-after: "30 days"
 robots: "index, follow"
-short_name: "Profile"
+short_name: "Valcourt"
 theme-color: "0, 67, 165"
 viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
 docs: "https://validator.w3.org/feed/docs/rss2.html"
 generator: "Static Site Generator (SSG)"
-managing_editor: "hello@example.com (Alex Morgan)"
+managing_editor: "hello@example.com (Nora Valcourt)"
 webmaster: "hello@example.com"
 ttl: "60"
 apple_mobile_web_app_orientations: "portrait"
@@ -156,7 +156,7 @@ Une note qui répond à une seule question, porte une date et cite ses sources e
 
 Publier par petits morceaux construit un fonds au fil du temps. Les archives deviennent le long essai, écrit une note à la fois.
 
-<aside class="author-card" aria-label="À propos de l'autrice"><img alt="Portrait d'exemple" src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/fr/a-propos/index.html">Alex Morgan</a></strong><span class="author-card-bio">Une chercheuse et autrice indépendante fictive, autrice d'exemple de ce thème.</span><span class="author-credentials">Vingt ans de recherche, d’écriture et de prise de parole en public. <a href="/fr/a-propos/index.html">Profil complet</a> &middot; <a href="/fr/contact/index.html">Contact</a></span></span></aside>
+<aside class="author-card" aria-label="À propos de l'autrice"><img alt="Portrait d'exemple" src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp" width="64" height="64" loading="lazy" decoding="async" /><span class="author-card-body"><strong class="author-card-name"><a href="/fr/a-propos/index.html">Nora Valcourt</a></strong><span class="author-card-bio">Une chercheuse et autrice indépendante fictive, autrice d'exemple de ce thème.</span><span class="author-credentials">Vingt ans de recherche, d’écriture et de prise de parole en public. <a href="/fr/a-propos/index.html">Profil complet</a> &middot; <a href="/fr/contact/index.html">Contact</a></span></span></aside>
 <p class="post-reviewed">Dernière relecture le <time datetime="2026-05-11">2026-05-11</time>.</p>
 <aside class="related-posts" aria-labelledby="related-heading">
 <h2 id="related-heading" class="related-heading">À lire aussi</h2>

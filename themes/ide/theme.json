@@ -3,7 +3,7 @@
   "title": "IDE",
   "category": "Marketing",
   "version": "0.0.1",
-  "description": "Developer tools and AI environment showcase theme: high-contrast terminal IDE dock preview, AAA colour tokens, zero third-party requests.",
+  "description": "AI code editor and IDE product site theme: HTML editor product shot, workflow bands, pricing, downloads with requirements, release band, FAQ, docs and changelog pages.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -12,7 +12,7 @@
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "use_case": "AI development environment website",
-  "catalogue_description": "Single-page developer tool theme: a four-pane terminal IDE preview, feature cards, a quick start, a comparison table and an FAQ.",
+  "use_case": "AI code editor or IDE website",
+  "catalogue_description": "AI code editor site: an editor product shot, Plan to Ship workflow bands, pricing, downloads, a release band, FAQ, docs and changelog.",
   "display_name": "IDE"
 }

@@ -1,5 +1,5 @@
 ---
-name: "Control Centre"
+name: "Belvedere"
 author: "SSG Theme Suite"
 language: "fr-FR"
 lang_code: "FR"
@@ -18,7 +18,7 @@ base_path: "/dashboard/"
 en_current: ""
 fr_current: ' aria-current="true"'
 label_skip: "Aller au contenu principal"
-label_home: "Accueil de Control Centre"
+label_home: "Accueil de Belvedere"
 label_menu: "Menu"
 label_nav: "Tableau de bord"
 label_langs: "Langue"

@@ -1,8 +1,8 @@
 ---
-name: "Enclave"
-short_name: "Enclave"
-title: "Mettre à jour ou changer de bibliothèque ML-KEM | Enclave"
-description: "Ce qui change d'Enclave 1.0 à 1.1, et comment quitter une autre bibliothèque ML-KEM en gardant des clés et des chiffrés conformes à FIPS 203."
+name: "Lattis"
+short_name: "Lattis"
+title: "Mettre à jour ou changer de bibliothèque ML-KEM | Lattis"
+description: "Ce qui change de Lattis 1.0 à 1.1, et comment quitter une autre bibliothèque ML-KEM en gardant des clés et des chiffrés conformes à FIPS 203."
 keywords: "migration, mise à jour, changements incompatibles"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,10 +13,10 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Passer à une nouvelle version d'Enclave"
+headline: "Passer à une nouvelle version de Lattis"
 lead: "Les encodages des clés et des chiffrés sont fixés par FIPS 203 : une mise à jour change le code, jamais les clés stockées."
 nav_migration: "true"
-brand_name: "Enclave"
+brand_name: "Lattis"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de cryptographie post-quantique qui implémente l'encapsulation de clé ML-KEM (FIPS 203)."
 product_os: "Linux, macOS, Windows"
@@ -31,7 +31,7 @@ api_docs_label: "Référence de l'API"
 author_type: "Organization"
 author_name: "Example Co"
 author_url: "https://example.com/"
-licence_note: "Enclave est un logiciel libre sous licence MIT."
+licence_note: "Lattis est un logiciel libre sous licence MIT."
 form_origin: "https://example.com"
 nav_feature_1_anchor: "encapsulation-de-cle-ml-kem"
 nav_feature_1_title: "ML-KEM"
@@ -65,7 +65,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Enclave"
+label_home: "Accueil de Lattis"
 label_theme: "Thème de couleur :"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -110,7 +110,7 @@ label_what_it_does: "Ce qu'il fait"
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_code_example: "Exemple : un secret partagé en dix lignes de Rust"
-label_in_detail: "Enclave en détail"
+label_in_detail: "Lattis en détail"
 ---
 ## De 1.0 à 1.1
 
@@ -124,7 +124,7 @@ Les clés et les chiffrés utilisent les encodages de FIPS 203 : les clés
 existantes se chargent telles quelles. Faites correspondre les trois
 appels :
 
-| Opération | Enclave |
+| Opération | Lattis |
 | :--- | :--- |
 | Génération de clés | `generate` |
 | Encapsulation | `encapsulate` |

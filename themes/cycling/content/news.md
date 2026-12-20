@@ -1,0 +1,46 @@
+---
+title: "Club news and race results | Vellane Cycling Club"
+description: "Timetable changes, annual meeting decisions, hill climb results and kit orders from the club, newest first."
+keywords: "cycling club news, hill climb results, club announcements"
+layout: "page"
+changefreq: "weekly"
+headline: "News and results"
+subtitle: "News"
+lead: "What is changing at the club, and how members got on at club events. All items on this page are samples."
+crumb: "News"
+date: "2026-12-20"
+news_publication_date: "2026-12-20"
+name: "Vellane Cycling Club"
+short_name: "Vellane CC"
+author: "SSG Theme Suite"
+language: "en-GB"
+schema: "page"
+brand_name: "Vellane Cycling Club"
+brand_alt_name: "Vellane CC"
+brand_slogan: "Ride further, together"
+brand_mark: "VCC"
+social_image: "https://cloudcdn.pro/stocks/images/cycling-road-1200.webp"
+social_image_width: "1200"
+social_image_height: "675"
+social_image_alt: "A road cyclist pedalling along a forest road"
+footer_note: "Sample content for a fictional cycling club: the rides, prices, results and sponsors on this site are examples. MIT licensed."
+footer_columns: "true"
+nav_1_label: "Rides"
+nav_1_url: "/rides/"
+nav_2_label: "Membership"
+nav_2_url: "/membership/"
+nav_3_label: "Safety"
+nav_3_url: "/safety/"
+nav_4_label: "News"
+nav_4_url: "/news/"
+nav_5_label: "Contact"
+nav_5_url: "/contact/"
+nav_cta_label: "Join the club"
+nav_cta_url: "/membership/"
+---
+<ul class="news-list">
+<li><time datetime="2026-12-12">12 December 2026</time><h2>Winter timetable starts in January</h2><p>From 2 January, Saturday rides start at 08:30 until the clocks change in March. The Wednesday evening ride moves indoors to the club room for interval sessions on turbo trainers.</p></li>
+<li><time datetime="2026-11-20">20 November 2026</time><h2>Annual meeting: new ride leaders</h2><p>Members voted in three new ride leaders for the easy and social grades, and agreed to keep the yearly fee the same for 2027.</p></li>
+<li><time datetime="2026-10-18">18 October 2026</time><h2>Club hill climb results</h2><p>Eighteen riders took on the 1.9 km of Beacon Lane. The fastest three times:</p><div class="table-scroll" role="region" aria-labelledby="hc-caption" tabindex="0"><table class="calendar compact"><caption id="hc-caption">Beacon Lane hill climb, sample results</caption><thead><tr><th scope="col">Place</th><th scope="col">Rider</th><th scope="col">Time</th></tr></thead><tbody><tr><th scope="row">1</th><td>Sample Rider A</td><td class="num">5:42</td></tr><tr><th scope="row">2</th><td>Sample Rider B</td><td class="num">5:58</td></tr><tr><th scope="row">3</th><td>Sample Rider C</td><td class="num">6:11</td></tr></tbody></table></div></li>
+<li><time datetime="2026-09-05">5 September 2026</time><h2>Autumn kit order is open</h2><p>Jerseys and gilets can be ordered until 30 September; the kit page has the sizing details.</p></li>
+</ul>

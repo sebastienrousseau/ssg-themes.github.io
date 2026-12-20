@@ -1,7 +1,7 @@
 ---
-title: "Licence de Lapis : gabarits, illustrations, exemples | Lapis"
-description: "La licence MIT couvre les gabarits de Lapis, ses ondes et son logo, ainsi que ce contenu d’exemple. Ce que vous pouvez en faire et quoi remplacer d’abord."
-keywords: "licence lapis, licence mit, illustrations du thème"
+title: "Licence de Smalt : gabarits, illustrations, exemples | Smalt"
+description: "La licence MIT couvre les gabarits de Smalt, ses ondes et son logo, ainsi que ce contenu d’exemple. Ce que vous pouvez en faire et quoi remplacer d’abord."
+keywords: "licence smalt, licence mit, illustrations du thème"
 layout: "page"
 language: "fr"
 translation_key: "licence"
@@ -9,11 +9,11 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Mentions légales"
-headline: "Licence de Lapis"
+headline: "Licence de Smalt"
 lead: "Gabarits, illustrations et contenu d’exemple, le tout sous licence MIT."
-name: "Lapis"
-short_name: "Lapis"
-author: "Mainteneurs de Lapis"
+name: "Smalt"
+short_name: "Smalt"
+author: "Mainteneurs de Smalt"
 lang_code: "FR"
 lang_change: "Changer de langue"
 locale_path: "/fr/"
@@ -29,18 +29,18 @@ og_image_height: ""
 og_image_local: "images/screenshot.png"
 og_image_alt: "Page d’accueil du thème API, avec son bandeau bleu nuit et ses ondes bleues"
 org_type: "Organization"
-org_name: "Mainteneurs de Lapis"
+org_name: "Mainteneurs de Smalt"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Lapis"
+software_name: "Smalt"
 software_description: "Une bibliothèque d’exemple fictive qui contrôle les documents balisés avant leur entrée dans une chaîne de traitement et signale chaque erreur avec sa ligne et sa colonne, depuis le code, un terminal ou le navigateur."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Lapis CLI"
+app_name: "Smalt CLI"
 app_path: "fr/getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -97,17 +97,17 @@ foot_3_label: "Bac à sable"
 foot_3_url: "/fr/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/fr/licence/"
-footer_note: "Lapis est une bibliothèque de contrôle fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
+footer_note: "Smalt est une bibliothèque de contrôle fictive qui sert à présenter ce thème. Le contenu d’exemple est publié sous licence MIT."
 side_1_cur: ""
 side_2_cur: ""
 side_3_cur: ""
 ---
 
-Lapis est publié sous licence MIT : les gabarits, la feuille de styles, les ondes et le logo de `assets/`, et ce contenu d’exemple. Vous pouvez les utiliser, les copier, les modifier et les redistribuer dans tout projet, ouvert ou fermé, à condition que la mention de copyright et le texte de la licence accompagnent les fichiers.
+Smalt est publié sous licence MIT : les gabarits, la feuille de styles, les ondes et le logo de `assets/`, et ce contenu d’exemple. Vous pouvez les utiliser, les copier, les modifier et les redistribuer dans tout projet, ouvert ou fermé, à condition que la mention de copyright et le texte de la licence accompagnent les fichiers.
 
 ## Remplacez la marque d’exemple
 
-Sur ces pages, Lapis est aussi le nom d’une bibliothèque de contrôle fictive, qui remplit l’accueil, le démarrage rapide et le bac à sable. Changez le nom, le code et les chiffres dans les métadonnées, et remplacez `assets/logo.svg` par votre propre logo, pour que personne ne prenne l’exemple pour un vrai paquet.
+Sur ces pages, Smalt est aussi le nom d’une bibliothèque de contrôle fictive, qui remplit l’accueil, le démarrage rapide et le bac à sable. Changez le nom, le code et les chiffres dans les métadonnées, et remplacez `assets/logo.svg` par votre propre logo, pour que personne ne prenne l’exemple pour un vrai paquet.
 
 ## La mention en pied de page
 
@@ -115,4 +115,4 @@ Le pied de page crédite SSG et Skeletonic. La licence MIT demande que la mentio
 
 ## Contributions
 
-Les propositions pour Lapis sont acceptées sous la même licence. Une modification des jetons de couleur doit montrer le résultat en mode clair et en mode sombre, car les deux sont contrôlés au contraste WCAG AAA à chaque compilation.
+Les propositions pour Smalt sont acceptées sous la même licence. Une modification des jetons de couleur doit montrer le résultat en mode clair et en mode sombre, car les deux sont contrôlés au contraste WCAG AAA à chaque compilation.

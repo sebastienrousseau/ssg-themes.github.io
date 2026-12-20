@@ -1,13 +1,13 @@
 ---
 title: "FAQ: Search, Setup and AI Integration"
-description: "Find answers about downloading and configuring Avela, updating documentation search, language support and optional AI integration."
+description: "Find answers about downloading and configuring Sylvane, updating documentation search, language support and optional AI integration."
 keywords: "AI FAQ, documentation theme, search, setup, AI integration"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 layout: "page"
 language: "en-GB"
 locale: "en_GB"
-name: "Avela"
+name: "Sylvane"
 category: "Help and support"
 alternate_en: "faq/"
 alternate_fr: "fr/faq/"
@@ -15,10 +15,10 @@ translation_key: "faq"
 
 # Theme chrome: written by scripts/sync-chrome.py from chrome/chrome.toml; edit there.
 brand_mark: "A"
-brand_logo: "/avela-mark.svg"
-brand_strong: "Avela"
+brand_logo: "/sylvane-mark.svg"
+brand_strong: "Sylvane"
 brand_rest: ""
-title_suffix: " · Avela"
+title_suffix: " · Sylvane"
 theme_color: "#343bb4"
 fonts_css: ""
 img_origin: ""
@@ -98,11 +98,11 @@ Answers about downloading, configuring and publishing the AI documentation theme
 
 ## Getting started
 
-<details class="faq-item"><summary><span>What is Avela?</span></summary><div class="faq-answer"><p>Avela is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.</p></div></details>
+<details class="faq-item"><summary><span>What is Sylvane?</span></summary><div class="faq-answer"><p>Sylvane is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.</p></div></details>
 
-<details class="faq-item"><summary><span>Where can I download Avela?</span></summary><div class="faq-answer"><p>Download the ZIP or tar.gz archive from <a href="/getting-started/">getting started</a>, or browse the theme source.</p></div></details>
+<details class="faq-item"><summary><span>Where can I download Sylvane?</span></summary><div class="faq-answer"><p>Download the ZIP or tar.gz archive from <a href="/getting-started/">getting started</a>, or browse the theme source.</p></div></details>
 
-<details class="faq-item"><summary><span>Does Avela include an AI assistant application?</span></summary><div class="faq-answer"><p>No. Avela provides the documentation interface. You can connect your own server if you want generated answers.</p></div></details>
+<details class="faq-item"><summary><span>Does Sylvane include an AI assistant application?</span></summary><div class="faq-answer"><p>No. Sylvane provides the documentation interface. You can connect your own server if you want generated answers.</p></div></details>
 
 <details class="faq-item"><summary><span>How do I change the brand and navigation?</span></summary><div class="faq-answer"><p>Edit the shared chrome configuration and sidebar, then sync those values into your content pages. The <a href="/configuration/">configuration guide</a> explains where to start.</p></div></details>
 
@@ -124,4 +124,4 @@ Answers about downloading, configuring and publishing the AI documentation theme
 
 <details class="faq-item"><summary><span>Which languages are included?</span></summary><div class="faq-answer"><p>The theme includes English and French pages and interface labels. You can adapt the content and navigation for your own languages.</p></div></details>
 
-<details class="faq-item"><summary><span>Does Avela support dark mode?</span></summary><div class="faq-answer"><p>Yes. Readers can choose light or dark mode, or follow their device setting.</p></div></details>
+<details class="faq-item"><summary><span>Does Sylvane support dark mode?</span></summary><div class="faq-answer"><p>Yes. Readers can choose light or dark mode, or follow their device setting.</p></div></details>

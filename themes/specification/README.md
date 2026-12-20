@@ -40,7 +40,7 @@ Internal links in the layouts use `{{site_path}}`, so the theme works at a host 
 
 ## Sample content
 
-`content/` documents a sample library called Metadata (crate `yourlib`, at example.com): home, getting started, formats, reference, FAQ, contact, about, security, changelog, privacy, offline and 404. Page photographs are stock images on cloudcdn.pro; the sample has no logo.
+`content/` documents a sample library called Frontis (crate `yourlib`, at example.com): home, getting started, formats, reference, FAQ, contact, about, security, changelog, privacy, offline and 404. Page photographs are stock images on cloudcdn.pro; the sample has no logo.
 
 ## Accessibility
 

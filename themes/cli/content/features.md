@@ -1,7 +1,7 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Features: layout, sync, exec and mirroring | Fleet"
+name: "Shoal"
+short_name: "Shoal"
+title: "Features: layout, sync, exec and mirroring | Shoal"
 description: "What the sample tool does: an organised layout, smart syncing, exec mode, mirroring and cross-repository symbol lookup."
 keywords: "organised git layout, smart sync, git exec across repositories, mirroring, symbol lookup"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Features"
 headline: "Five things the tool does for your repositories"
 lead: "Each section says what the feature does, the command that runs it and its limits. The MCP server has its own page."
 nav_features: "true"
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,25 +95,25 @@ footer_tagline: "Sample content for the CLI theme."
 ---
 <h2 id="organised-layout">Organised layout</h2>
 
-`fleet clone` puts each repository under `Public/`, `Private/` or `Forks/`,
+`shoal clone` puts each repository under `Public/`, `Private/` or `Forks/`,
 then under its main language, so a repository is always at the same path.
 
 <h2 id="smart-syncing">Smart syncing</h2>
 
 A small file in each clone records the last push the host reported. When
-nothing new was pushed, `fleet sync` skips the pull.
+nothing new was pushed, `shoal sync` skips the pull.
 
 <h2 id="exec-mode">Exec mode</h2>
 
-`fleet exec -- git status` runs one command in every clone, in parallel,
+`shoal exec -- git status` runs one command in every clone, in parallel,
 filtered with `--lang` or `--visibility`.
 
 <h2 id="mirroring">Mirroring</h2>
 
-`fleet mirror` pushes the organised tree to another Git host, keeping each
+`shoal mirror` pushes the organised tree to another Git host, keeping each
 repository's visibility. It never force-pushes a branch.
 
 <h2 id="symbol-lookup">Cross-repository symbol lookup</h2>
 
-`fleet find` searches a local index of declarations across every clone,
+`shoal find` searches a local index of declarations across every clone,
 and the same index backs the [MCP server](/mcp-server/).
