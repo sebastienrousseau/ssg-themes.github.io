@@ -2,6 +2,8 @@
 
 Product site theme for a command-line tool that manages many repositories: cloning, syncing, running commands across them and serving them to coding agents. One base layout with a sticky top bar, a hero home page, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA.
 
+The look is terminal-native: a cyan accent, Bubble Tea violets and pink for highlights, green, amber and red for status, and terminal panes drawn like a TUI (rounded border, title chip, coloured status words), dark in both colour schemes. Spacing, type and layout proportions come from the golden ratio (`--phi`, `--space-*`, `--step-*`, `--measure`, `--wide`).
+
 - **Demo:** <https://themes.static-site-generator.com/cli/>
 - **Licence:** MIT, sample content included
 - **Requires:** ssg 0.0.50+
@@ -55,7 +57,8 @@ sets none of them renders exactly as before.
 | Key | Effect |
 | --- | --- |
 | `nav_install_label`, `nav_install_href` | Header with four labels (Features, Docs, Changelog, FAQ), a source link (`repo_url`) and one Install action, e.g. `"Install v2.4.0"` and `"getting-started/#install"`. Also switches the footer to Product, Docs, Community and Legal (the Licence link is `app_license_url`). Set on every page. |
-| `install_command` | Home page (`layout: "index"`): release pill, headline, tabbed install one-liners with copy buttons, a terminal showing real command output, five jobs as a bento grid, the safety model as `prune` output, the latest release, four docs entry points, requirements, questions and a closing install line. Keys: `release_*`, `install_*`, `install_2_*`, `install_3_*`, `install_cta`, `docs_cta`, `hero_facts`, `term_*`, `jobs_*`, `job_N_{verb,title,text,code,path,link}`, `job_1_out`, `job_2_out`, `safe_*`, `docs_heading`, `docs_lead`, `doc_N_{kind,title,text,path}`, `req_*`, `faq_heading`, `closing_*`. `term_html`, `safe_term_html` and `job_N_out` are raw HTML (spans `t-p`, `t-ok`, `t-dim`, `t-key`, `t-warn`). |
+| `install_command` | Home page (`layout: "index"`): release pill, headline, tabbed install one-liners with copy buttons, a terminal showing real command output, five jobs as a bento grid, the safety model as `prune` output, the latest release, four docs entry points, requirements, questions and a closing install line. Keys: `release_*`, `install_*`, `install_2_*`, `install_3_*`, `install_cta`, `docs_cta`, `hero_facts`, `term_*`, `jobs_*`, `job_N_{verb,title,text,code,path,link}`, `job_1_out`, `job_2_out`, `safe_*`, `docs_heading`, `docs_lead`, `doc_N_{kind,title,text,path}`, `req_*`, `faq_heading`, `closing_*`. `term_html`, `safe_term_html` and `job_N_out` are raw HTML (spans `t-p`, `t-ok`, `t-dim`, `t-key`, `t-warn`, `t-err`, `t-title`, `t-sel`). |
+| `proof_heading` | Optional proof band after the jobs: `proof_heading`, `proof_lead`, `proof_1` to `proof_6` (organisation names) and an optional `proof_badge` label. Without `proof_heading` the band is not rendered. The gallery fills it with placeholder names under a "Sample" badge; a real site lists organisations that agreed to be named. |
 | `docs_nav` | Documentation page (`layout: "page"`): a section menu in four groups, breadcrumbs with `BreadcrumbList` JSON-LD (`crumb_label`; translated pages set `crumb_locale`, e.g. `"fr/"`), a last-updated line, `edit_url` and `issue_url` links and `prev_*` / `next_*` links. `cur_start`, `cur_examples`, `cur_benchmarks`, `cur_architecture`, `cur_security`, `cur_reference`, `cur_mcp` or `cur_changelog` marks the current entry. |
 | `app_price_currency` | Adds a free `Offer` to the SoftwareApplication JSON-LD. |
 
