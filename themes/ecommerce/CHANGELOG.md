@@ -1,5 +1,14 @@
 # Changelog
 
+## Unreleased
+
+- Rebuilt as a storefront: filtered collection, six product pages, a demo
+  basket, size guide, materials and care, delivery, returns and warranty.
+- Product pages emit `Product`, `Offer`, shipping, return policy and
+  breadcrumb structured data with sample prices.
+- Replaced the unlabelled owner review with clearly labelled sample reviews.
+- New photographs, copied byte for byte from the CloudCDN stock library.
+
 ## 1.0.0 — 2026-09-13
 
 - Initial Hearth theme.

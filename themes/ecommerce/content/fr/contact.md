@@ -1,72 +1,108 @@
 ---
-title: "Poser une question | thème de catalogue Ecommerce"
-description: "Comment joindre l'atelier Larchwood au sujet d'un meuble, d'une livraison ou d'échantillons de tissu, et sous quel délai il répond."
-keywords: "contact Larchwood, question sur un meuble, échantillons de tissu"
 layout: "contact"
-label_skip: "Aller au contenu principal"
+date: "2026-12-20"
+changefreq: "yearly"
 translation_key: "contact"
 name: "Larchwood"
-short_name: "HE"
 author: "SSG Theme Suite"
-date: "2026-09-13"
 language: "fr-FR"
 lang_code: "FR"
 lang_change: "Changer de langue"
 schema: "page"
-changefreq: "yearly"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-ecommerce"
-theme_colour: "#7b3f00"
-brand_mark: "H"
-footer_note: "Du mobilier utile, des matériaux honnêtes et des pièces faites pour être vécues. Larchwood est un fabricant fictif."
-cta_primary: "Poser une question"
+theme_colour: "#24432f"
+currency: "EUR"
+footer_note: "Larchwood est une boutique fictive de mobilier et d’objets pour la maison. Ses pièces, prix, stocks et conditions sont des exemples, et rien n’est à vendre sur ce site."
 locale_path: "/ecommerce/fr/"
 base_path: "/ecommerce/"
 en_current: ""
-fr_current: ' aria-current="true"'
+fr_current: " aria-current=\"true\""
 label_home: "Accueil Larchwood"
+label_home_short: "Accueil"
 label_menu: "Menu"
-label_nav: "Principale"
+label_nav: "Acheter par catégorie"
 label_langs: "Langue"
 label_theme: "Changer le thème de couleur"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 label_theme_system: "Système"
-label_explore: "Explorer"
-label_start: "Écrire à l'atelier"
+label_skip: "Aller au contenu principal"
+label_crumbs: "Fil d’Ariane"
 label_demo_content: "Contenu de démonstration."
-label_made_with: "Réalisé avec SSG"
-nav_services: "Matériaux"
-nav_work: "Avis"
-nav_work_long: "Ce qu'en disent les clients"
-nav_about: "À propos"
+nav_shop: "Tout voir"
+nav_shop_long: "Toutes les pièces"
+cat_seating: "Assises"
+cat_desks: "Bureaux"
+cat_lighting: "Luminaires"
+cat_decor: "Décoration"
+label_footer_shop: "Boutique"
+label_footer_help: "Aide"
+label_footer_theme: "Ce thème"
+nav_delivery: "Livraison"
+nav_returns: "Retours"
+nav_warranty: "Garantie"
+nav_size: "Guide des dimensions"
+nav_care: "Matières et entretien"
 nav_contact: "Contact"
-slug_about: "a-propos"
+nav_about: "À propos du thème"
+slug_shop: "boutique"
+slug_delivery: "livraison"
+slug_returns: "retours"
+slug_warranty: "garantie"
+slug_size: "guide-des-dimensions"
+slug_care: "matieres-et-entretien"
 slug_contact: "contact"
+slug_about: "a-propos"
+slug_made_with: "fait-avec-static-site-generator"
+foot_made_with: "Fait avec Static Site Generator"
+label_basket_button: "Panier"
+label_basket_none: "vide"
+label_basket_title: "Votre panier"
+label_basket_close: "Fermer le panier"
+label_basket_demo: "Boutique d’exemple : rien n’est vendu, débité ni expédié. Le panier reste dans ce navigateur."
+label_basket_empty: "Votre panier est vide."
+label_basket_subtotal: "Sous-total"
+label_basket_note: "TVA comprise. La livraison se calcule selon le code postal au paiement, et cette démo n’a pas de paiement."
+label_basket_continue: "Continuer mes achats"
+label_basket_delivery: "Frais de livraison"
+label_basket_remove: "Retirer"
+label_basket_less: "Un de moins"
+label_basket_more: "Un de plus"
+label_basket_count_one: "1 article"
+label_basket_count_many: "{n} articles"
+label_basket_added: "Ajouté au panier : {name}."
+title: "Contacter Larchwood et demander des échantillons | Larchwood"
+description: "Une question sur une pièce, jusqu’à trois échantillons de tissu, une livraison ou un retour : ce qu’il faut indiquer et quand attendre la réponse."
 eyebrow: "Contact"
-headline: "Demandez à l'atelier."
-lead: "Les questions de taille, de matériaux, de livraison et d'échantillons arrivent aux personnes qui fabriquent les meubles."
-form_action: "https://example.com/your-form-endpoint"
+headline: "Une question sur une pièce ?"
+lead: "Une pièce, des échantillons, une livraison ou un retour : écrivez-nous, une personne vous répond sous deux jours ouvrés."
+crumb_name: "Contact"
+form_action: "https://example.com/forms/larchwood"
 label_form_name: "Votre nom"
-label_form_email: "Adresse e-mail"
-label_form_email_hint: "Utilisée uniquement pour répondre à ce message."
-label_form_message: "Message"
+label_form_email: "Adresse électronique"
+label_form_email_hint: "Elle sert uniquement à vous répondre."
+label_form_topic: "De quoi s’agit-il ?"
+label_topic_piece: "Une pièce de la collection"
+label_topic_samples: "Des échantillons de tissu"
+label_topic_delivery: "Une livraison"
+label_topic_return: "Un retour ou une garantie"
+label_form_message: "Votre message"
 label_form_send: "Envoyer le message"
+crumb_home_rel: "fr/"
 ---
 
-## Écrire à l'atelier
+## Ce qui nous aide à répondre
 
-Écrivez à [hello@example.com](mailto:hello@example.com) en nommant le meuble
-et la pièce à laquelle il est destiné. Les réponses partent sous deux jours
-ouvrés.
+- **Une pièce :** son nom, et la pièce ou l’espace auquel elle est destinée.
+- **Des échantillons :** trois coloris au plus et l’adresse d’envoi.
+- **Une livraison :** votre code postal, et les portes, escaliers ou ascenseurs étroits.
+- **Un retour ou une garantie :** le numéro de commande et, pour un défaut, deux photos.
 
-## Ce qu'il faut préciser
+## Nous écrire autrement
 
-Une question de livraison se traite plus vite avec votre code postal et les
-portes ou escaliers étroits sur le passage. Pour des échantillons de tissu,
-indiquez jusqu'à trois coloris et l'adresse d'envoi.
+Par courriel à [hello@example.com](mailto:hello@example.com). Réponse du
+lundi au vendredi, sous deux jours ouvrés.
 
-Le formulaire est envoyé à l'adresse `form_action` indiquée dans l'en-tête de
-cette page. Remplacez-la par votre propre point de réception, et indiquez son
-origine dans `form_origin`, avant de publier.
+<p class="sample-note">Larchwood est fictive. Le formulaire envoie vers l’adresse du champ <code>form_action</code> de cette page ; renseignez-le, ainsi que <code>form_origin</code>, avec votre propre service avant de publier.</p>

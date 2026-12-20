@@ -1,11 +1,35 @@
 # Ecommerce
 
-Ecommerce is a considered furniture-catalogue theme for Static Site Generator.
-It pairs room-scale photography with CSS-drawn room icons and material
-swatches, a craft story and an owner's review, in English and French. The
-maker, pieces and review are fictional sample content.
+Ecommerce is a storefront theme for small furniture and homeware shops,
+built for Static Site Generator. It ships a home page, a collection with
+category, material and price filters, six product pages, a demo basket, a
+size guide, a materials and care guide, and delivery, returns, warranty and
+contact pages, in English and French.
+
+The sample shop, Larchwood, is fictional. Its pieces, prices, stock,
+policies and reviews are invented to show the layout, and nothing is for
+sale.
 
 ![Ecommerce screenshot](images/screenshot.png)
+
+## What each page does
+
+- **Collection** (`content/shop.md`): product cards in the page body. Category
+  links use the address fragment (`shop/#lighting`); material and price are
+  radio buttons. CSS does the filtering, so it works without JavaScript; the
+  script only adds a live count and an empty state.
+- **Product** (`content/shop/*.md`, layout `product`): photograph, a drawn
+  dimension plate and finish swatches; price, options, quantity and the
+  basket button; delivery, returns and warranty in one line each; a
+  dimension table and the Markdown body for materials, care and any
+  clearly labelled sample reviews.
+- **Basket**: a `popover` drawer that opens without JavaScript and, with it,
+  keeps lines in `localStorage`, one key per currency. It sends nothing and
+  has no checkout; connect your own before taking orders.
+- **Structured data**: product pages emit schema.org `Product` with an
+  `Offer`, `OfferShippingDetails`, `MerchantReturnPolicy` and a
+  `BreadcrumbList`, from front matter. There is no `aggregateRating`: do not
+  add one unless the ratings are real and shown on the page.
 
 ## Build
 

@@ -4,8 +4,8 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{{title}}</title>
-    <!-- Strict same-origin policy; see the Security section of the README. `form_origin`
-         must name your form endpoint or the browser blocks the POST. -->
+    <!-- Strict same-origin policy; see the Security section of the README. The form_origin
+         value must name your form endpoint or the browser blocks the POST. -->
     <meta
       http-equiv="Content-Security-Policy"
       content="default-src 'self';
@@ -24,15 +24,23 @@
     {{!twitter}}
     {{!apple}}
     {{!microsoft}}
+    {{#if og_image}}
+    <meta property="og:image" content="{{site_url}}images/{{og_image}}.webp" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="742" />
+    <meta property="og:image:alt" content="{{og_image_alt}}" />
+    <meta name="twitter:image" content="{{site_url}}images/{{og_image}}.webp" />
+    {{else}}
     <meta property="og:image" content="{{site_url}}images/screenshot.png" />
     <meta property="og:image:width" content="1500" />
     <meta property="og:image:height" content="1000" />
     <meta property="og:image:alt" content="{{title}}" />
     <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
+    {{/if}}
     <link rel="canonical" href="{{permalink}}" />
-    <link rel="alternate" type="application/rss+xml" title="{{name}} — RSS" href="{{site_path}}rss.xml" />
-    <link rel="alternate" type="application/atom+xml" title="{{name}} — Atom" href="{{site_path}}atom.xml" />
-    <link rel="alternate" type="application/feed+json" title="{{name}} — JSON Feed" href="{{site_path}}feed.json" />
+    <link rel="alternate" type="application/rss+xml" title="{{name}} RSS" href="{{site_path}}rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{name}} Atom" href="{{site_path}}atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{name}} JSON Feed" href="{{site_path}}feed.json" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
     <link rel="icon" href="{{site_path}}favicon.ico" sizes="any" />
     <meta name="color-scheme" content="light dark" />
@@ -58,8 +66,57 @@
             "description": "{{description}}",
             "inLanguage": "{{language}}",
             "isPartOf": { "@id": "{{site_url}}#website" },
-            "datePublished": "{{date}}"
-          }
+            "datePublished": "{{date}}"{{#if crumb_name}},
+            "breadcrumb": { "@id": "{{permalink}}#breadcrumb" }{{/if}}{{#if product_sku}},
+            "mainEntity": { "@id": "{{permalink}}#product" }{{/if}}
+          }{{#if crumb_name}},
+          {
+            "@type": "BreadcrumbList",
+            "@id": "{{permalink}}#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "{{label_home_short}}", "item": "{{site_url}}{{crumb_home_rel}}" },{{#if crumb_parent_name}}
+              { "@type": "ListItem", "position": 2, "name": "{{crumb_parent_name}}", "item": "{{site_url}}{{crumb_parent_rel}}" },
+              { "@type": "ListItem", "position": 3, "name": "{{crumb_name}}", "item": "{{permalink}}" }{{else}}
+              { "@type": "ListItem", "position": 2, "name": "{{crumb_name}}", "item": "{{permalink}}" }{{/if}}
+            ]
+          }{{/if}}{{#if product_sku}},
+          {
+            "@type": "Product",
+            "@id": "{{permalink}}#product",
+            "name": "{{product_name}}",
+            "description": "{{description}}",
+            "image": ["{{site_url}}images/{{product_image}}.webp"],
+            "sku": "{{product_sku}}",
+            "category": "{{product_category}}",
+            "material": "{{product_material}}",
+            "brand": { "@type": "Brand", "name": "{{name}}" },
+            "offers": {
+              "@type": "Offer",
+              "url": "{{permalink}}",
+              "price": "{{product_price}}",
+              "priceCurrency": "{{currency}}",
+              "availability": "https://schema.org/{{product_availability}}",
+              "itemCondition": "https://schema.org/NewCondition",
+              "shippingDetails": {
+                "@type": "OfferShippingDetails",
+                "shippingRate": { "@type": "MonetaryAmount", "value": "{{ship_rate}}", "currency": "{{currency}}" },
+                "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "{{ship_country}}" },
+                "deliveryTime": {
+                  "@type": "ShippingDeliveryTime",
+                  "handlingTime": { "@type": "QuantitativeValue", "minValue": {{ship_handling_min}}, "maxValue": {{ship_handling_max}}, "unitCode": "DAY" },
+                  "transitTime": { "@type": "QuantitativeValue", "minValue": {{ship_transit_min}}, "maxValue": {{ship_transit_max}}, "unitCode": "DAY" }
+                }
+              },
+              "hasMerchantReturnPolicy": {
+                "@type": "MerchantReturnPolicy",
+                "applicableCountry": "{{ship_country}}",
+                "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+                "merchantReturnDays": 30,
+                "returnMethod": "https://schema.org/ReturnByMail",
+                "returnFees": "https://schema.org/FreeReturn"
+              }
+            }
+          }{{/if}}
         ]
       }
     </script>
@@ -74,6 +131,21 @@
     {{> header}}
     <main id="main">{{#block "main"}}{{/block}}</main>
     {{> footer}}
+    <div class="basket" id="basket" popover role="dialog" aria-labelledby="basket-title" data-currency="{{currency}}" data-locale="{{language}}" data-label-remove="{{label_basket_remove}}" data-label-less="{{label_basket_less}}" data-label-more="{{label_basket_more}}" data-label-count-one="{{label_basket_count_one}}" data-label-count-many="{{label_basket_count_many}}" data-label-added="{{label_basket_added}}">
+      <div class="basket-head">
+        <h2 id="basket-title">{{label_basket_title}}</h2>
+        <button class="basket-close" type="button" popovertarget="basket" popovertargetaction="hide"><span class="visually-hidden">{{label_basket_close}}</span><span aria-hidden="true">×</span></button>
+      </div>
+      <p class="basket-demo">{{label_basket_demo}}</p>
+      <p class="basket-empty" data-basket-empty>{{label_basket_empty}}</p>
+      <ul class="basket-lines" data-basket-lines></ul>
+      <div class="basket-foot" data-basket-foot hidden>
+        <p class="basket-subtotal"><span>{{label_basket_subtotal}}</span> <strong data-basket-subtotal></strong></p>
+        <p class="basket-note">{{label_basket_note}}</p>
+      </div>
+      <p class="basket-actions"><a class="button button-primary" href="{{locale_path}}{{slug_shop}}/">{{label_basket_continue}}</a> <a class="button button-quiet" href="{{locale_path}}{{slug_delivery}}/">{{label_basket_delivery}}</a></p>
+      <p class="visually-hidden" data-basket-status role="status"></p>
+    </div>
     <script src="{{site_path}}main.js" defer></script>
   </body>
 </html>
