@@ -64,7 +64,7 @@ requests.
 | [CLI](themes/cli/) | Developer Tools | Command-line tool theme for managing many repositories: a product home page and documentation-style content pages behind a sticky top bar, English and French. |
 | [Audio](themes/audio/) | Developer Tools | Audio and signal tool theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, AAA-gated tokens, English and French. |
 | [Science](themes/science/) | Developer Tools | Random-number library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French. |
-| [Payments](themes/payments/) | Developer Tools | Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form. |
+| [Payments](themes/payments/) | Developer Tools | Payments network theme on the PRISM design: audience utility bar, full-width mega-menus, payment tracking, service status, ISO 20022 standards, news and events. |
 | [Club](themes/club/) | Marketing | Sports club theme for cycling, running, boxing and more: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages. |
 | [Accounting](themes/accounting/) | Marketing | Small accountancy practice theme on the PRISM design: a services mega-menu, service pages with FAQs, pricing and contact. |
 | [Opensource](themes/opensource/) | Developer Tools | Open-source project theme: a download hero with the app on screen, features in alternating bands, editions compared, release, contributors and sponsors. |

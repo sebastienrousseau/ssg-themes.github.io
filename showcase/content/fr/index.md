@@ -401,7 +401,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Payments</h3>
-          <p class="tile-subhead">Thème produit pour les paiements : méga-menu, démo pain.001 dans le navigateur, pages de comparatif et de preuves, et formulaire de contact.</p>
+          <p class="tile-subhead">Thème de réseau de paiement : barre des publics, méga-menus pleine largeur, suivi des paiements en accueil, état du service et heures limites, normes ISO 20022, actualités et événements.</p>
           <p class="tile-callout">7 gabarits · Page produit, démo dans le navigateur, comparatif, dossier pour les banques, formulaire de contact</p>
         </div>
         <div class="tile-ctas">

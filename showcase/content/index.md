@@ -401,7 +401,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Developer Tools</p>
           <h3>Payments</h3>
-          <p class="tile-subhead">Payments product theme: mega-menu navigation, a pain.001 browser demo, comparison and evidence pages and a contact form.</p>
+          <p class="tile-subhead">Payments network theme: an audience utility bar, full-width mega-menus, a payment-tracking hero, service status and cut-offs, ISO 20022 standards, news and events.</p>
           <p class="tile-callout">7 layouts · Payment-file validation website</p>
         </div>
         <div class="tile-ctas">
