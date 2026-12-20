@@ -1,5 +1,5 @@
 /*!
- * Apex behaviour: a navigation disclosure and a theme toggle.
+ * Theme behaviour: a navigation disclosure and a theme toggle.
  *
  * Both controls are present and usable in the markup before this file
  * runs; this only upgrades them.

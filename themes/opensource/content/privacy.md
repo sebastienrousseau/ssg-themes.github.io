@@ -1,8 +1,8 @@
 ---
-name: "Launch"
-short_name: "Launch"
-title: "Privacy: what the Launch site collects | Launch"
-description: "What happens to your data on the Launch site and in the tool: the host, the contact form, the saved theme choice and the install script."
+name: "Corvane"
+short_name: "Corvane"
+title: "Privacy: what the Corvane site collects | Corvane"
+description: "What happens to your data on the Corvane site and in the tool: the host, the contact form, the saved theme choice and the install script."
 keywords: "privacy, cookies, data"
 author: "SSG Theme Suite"
 date: "2026-10-26"
@@ -12,22 +12,22 @@ language: "en-GB"
 schema: "page"
 changefreq: "yearly"
 eyebrow: "Privacy"
-headline: "Privacy on the Launch site"
+headline: "Privacy on the Corvane site"
 lead: "Very little is collected, and nothing that identifies you unless you send a message."
 crumb_label: "Privacy"
-brand_mark: "L"
-brand_name: "Launch"
+brand_mark: "C"
+brand_name: "Corvane"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
 nav_install_label: "Install v2.1.0"
-nav_install_href: "getting-started/#install-launch"
-nav_repo_label: "Launch on GitHub"
+nav_install_href: "getting-started/#install-corvane"
+nav_repo_label: "Corvane on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Launch"
+app_name: "Corvane"
 app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
@@ -37,15 +37,15 @@ repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
 package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The Launch maintainers"
+author_name: "The Corvane maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
 licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The Launch maintainers"
-licence_note: "Launch is a fictional sample project, free and open source under the MIT licence."
+copyright_holder: "The Corvane maintainers"
+licence_note: "Corvane is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## What does the site itself store?
@@ -65,7 +65,7 @@ which receives the same technical data when your browser fetches them.
 The contact form delivers your name, email address and message to the
 maintainers, who use them only to reply to you.
 
-## Does Launch send data anywhere?
+## Does Corvane send data anywhere?
 
 No. The tool makes no network requests of its own. The install script
 downloads the package and its signature from example.com, and nothing else.

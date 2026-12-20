@@ -25,9 +25,9 @@
       <p class="lead">{{lead}}</p>
       {{!content}}
       <div class="docs-meta">
-        <p>Last updated <time datetime="{{date}}">{{date}}</time></p>
-        {{#if edit_url}}<p><a href="{{edit_url}}">Edit this page</a></p>{{/if}}
-        {{#if issue_url}}<p><a href="{{issue_url}}">Report a problem with this page</a></p>{{/if}}
+        <span>Last updated <time datetime="{{date}}">{{date}}</time></span>
+        {{#if edit_url}}<a href="{{edit_url}}">Edit this page</a>{{/if}}
+        {{#if issue_url}}<a href="{{issue_url}}">Report a problem with this page</a>{{/if}}
       </div>
       {{#if pager}}<nav class="pager" aria-label="Previous and next pages">
         {{#if prev_href}}<a class="pager-link" href="{{site_path}}{{prev_href}}" rel="prev"><span class="pager-dir">Previous</span> <span class="pager-title">{{prev_label}}</span></a>{{/if}}

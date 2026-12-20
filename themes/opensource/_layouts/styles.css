@@ -1014,6 +1014,8 @@
    --------------------------------------------------------------------- */
 @media print {
   .site-header,
+  .docs-nav,
+  .copy-btn,
   #ssg-search-widget,
   .theme-toggle,
   .nav-toggle,

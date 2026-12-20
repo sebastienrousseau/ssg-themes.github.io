@@ -1,8 +1,8 @@
 ---
-name: "Launch"
-short_name: "Launch"
-title: "Verifying releases and reporting flaws | Launch"
-description: "How to check a Launch package with its SHA-256 sum and OpenPGP signature before you run it, which versions get fixes, and how to report a flaw."
+name: "Corvane"
+short_name: "Corvane"
+title: "Verifying releases and reporting flaws | Corvane"
+description: "How to check a Corvane package with its SHA-256 sum and OpenPGP signature before you run it, which versions get fixes, and how to report a flaw."
 keywords: "verify download, checksum, signature, security policy"
 author: "SSG Theme Suite"
 date: "2026-10-26"
@@ -24,19 +24,19 @@ crumb_section_href: "getting-started/"
 issue_url: "https://example.com/opensource/source/issues/new"
 pager: "true"
 edit_url: "https://example.com/opensource/source/edit/main/docs/security.md"
-brand_mark: "L"
-brand_name: "Launch"
+brand_mark: "C"
+brand_name: "Corvane"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
 nav_install_label: "Install v2.1.0"
-nav_install_href: "getting-started/#install-launch"
-nav_repo_label: "Launch on GitHub"
+nav_install_href: "getting-started/#install-corvane"
+nav_repo_label: "Corvane on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Launch"
+app_name: "Corvane"
 app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
@@ -46,15 +46,15 @@ repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
 package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The Launch maintainers"
+author_name: "The Corvane maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
 licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The Launch maintainers"
-licence_note: "Launch is a fictional sample project, free and open source under the MIT licence."
+copyright_holder: "The Corvane maintainers"
+licence_note: "Corvane is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Check a download
@@ -63,11 +63,11 @@ Each package in a release has two companions: a `.sha256` file and an
 OpenPGP `.asc` signature. Check both before you unpack it:
 
 ```bash
-sha256sum -c launch-linux-x86_64.tar.gz.sha256
+sha256sum -c corvane-linux-x86_64.tar.gz.sha256
 
 gpg --import KEYS.asc
-gpg --verify launch-linux-x86_64.tar.gz.asc \
-             launch-linux-x86_64.tar.gz
+gpg --verify corvane-linux-x86_64.tar.gz.asc \
+             corvane-linux-x86_64.tar.gz
 ```
 
 The signing keys are in `KEYS.asc` at the root of the source repository.

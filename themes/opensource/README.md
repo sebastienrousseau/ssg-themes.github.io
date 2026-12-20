@@ -1,6 +1,6 @@
 # Opensource
 
-A launch site theme for a developer tool: the Velocity layout set with a terracotta accent. One base layout with a sticky top bar and the generator's search slot, a home page with a command sample, figures, feature and command cards and a release-verification section, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample product is a neutral command-line tool called Launch (`launch`), a fictional sample shared with the theme's name.
+A theme for an open-source project's website, on the Velocity layouts with a terracotta accent. The home page leads with a one-line install and a copy button, version and licence badges and two actions, then the project's three jobs, a real configuration file and terminal output, platforms, the latest release, documentation entry points, contributors and sponsors, questions and a closing install line. Documentation pages get a section menu, breadcrumbs, a last-updated line with edit and report links, and previous/next links. Light and dark tokens are gated at WCAG AAA. The sample project is a fictional command-line tool called Corvane (`corvane`); its contributors and sponsors are labelled as fictional on the page.
 
 - **Demo:** <https://themes.static-site-generator.com/opensource/>
 - **Licence:** MIT, sample content included (Velocity, from this repository, is MIT too)
@@ -12,10 +12,10 @@ A launch site theme for a developer tool: the Velocity layout set with a terraco
 | File | Role |
 | --- | --- |
 | `_layouts/base.html` | The shell: head, CSP, Open Graph image, feeds, JSON-LD, `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Top bar with the brand, menu toggle, search slot and mode control; footer with feature, docs, project and site links, the copyright line and the generator credit |
-| `_layouts/index.html`, `page.html`, `contact.html`, `404.html` | The four page layouts |
+| `_layouts/header.html`, `footer.html` | Top bar with the brand, five links, search slot, mode control, a source-code icon and an Install action; footer with Product, Docs, Community and Governance columns, the copyright line and the generator credit |
+| `_layouts/index.html`, `page.html`, `contact.html`, `404.html` | The four page layouts; `page.html` adds the documentation menu and pager when a page sets `docs_nav` |
 | `_layouts/styles.css`, `skeletonic.min.css` | Velocity's tokens and components with the terracotta accent; Skeletonic CSS |
-| `_layouts/main.js`, `theme-init.js` | Runtime |
+| `_layouts/main.js`, `theme-init.js` | Runtime: menu, mode control and the Copy buttons (hidden without JavaScript) |
 
 `content/` holds sixteen English sample pages and a 404. The theme is single-locale.
 
@@ -34,10 +34,24 @@ The layouts hold no site name, logo, URL or copyright holder. The template engin
 | `repo_url`, `repo_label`, `package_url`, `package_label`, `api_url` | Source, package and API reference links, in the footer, the home page and JSON-LD |
 | `author_name`, `author_url`, `author_same_as` | The Person JSON-LD node |
 | `migration_label` | The footer link to `migration/` |
-| `foot_feature_1_anchor` to `foot_feature_6_anchor`, `foot_feature_1_label` to `foot_feature_6_label` | The footer's six links into `features/` |
+| `foot_feature_1_anchor` to `foot_feature_6_anchor`, `foot_feature_1_label` to `foot_feature_6_label` | The earlier footer's six links into `features/` (only without `licence_href`) |
 | `copyright_year`, `copyright_url`, `copyright_holder`, `licence_note` | The footer's legal line |
 
-The contact page also sets `form_action`, the URL the form posts to. The home page sets its own copy: `hero_code_caption`, `hero_code`, `numbers_title`, `numbers_lead`, `metric_1_value` to `metric_4_title`, `features_eyebrow`, `features_title`, `features_lead`, `feature_1_title` to `feature_6_link` (each with `_title`, `_text`, `_href`, `_link`), `commands_eyebrow`, `commands_title`, `commands_lead`, `command_1_badge` to `command_3_link` (each with `_badge`, `_title`, `_text`, `_href`, `_link`), `trust_eyebrow`, `trust_title`, `trust_lead`, `trust_text` and `trust_1_value` to `trust_4_title`. The `_href` values are paths relative to the site root, such as `features/#plugins`.
+The contact page also sets `form_action`, the URL the form posts to. Without `install_command`, the home page renders the earlier product layout, which reads `hero_code_caption`, `hero_code`, `numbers_title`, `numbers_lead`, `metric_1_value` to `metric_4_title`, `features_eyebrow`, `features_title`, `features_lead`, `feature_1_title` to `feature_6_link` (each with `_title`, `_text`, `_href`, `_link`), `commands_eyebrow`, `commands_title`, `commands_lead`, `command_1_badge` to `command_3_link` (each with `_badge`, `_title`, `_text`, `_href`, `_link`), `trust_eyebrow`, `trust_title`, `trust_lead`, `trust_text` and `trust_1_value` to `trust_4_title`. The `_href` values are paths relative to the site root, such as `features/#plugins`.
+
+## Open-source layout keys
+
+Each part of the open-source layout is switched on by a key, and a site
+that does not set it keeps the earlier markup unchanged:
+
+| Key | Switches on |
+| --- | --- |
+| `nav_install_label`, `nav_install_href`, `nav_repo_label` | The five-link header with the source-code icon and the Install action. `nav_community` and `nav_extra_current` mark the current page |
+| `licence_href` | The Product, Docs, Community and Governance footer |
+| `install_command` | The open-source home page. It also reads `release_version`, `release_date`, `release_date_label`, `licence_name`, `hero_badge_3_key` to `hero_badge_4_value`, `install_caption`, `install_more_label`, `install_more_href`, `repo_cta_label`, `demo_command`, `demo_output`, `demo_caption`, `jobs_title`, `jobs_lead`, `job_1_verb` to `job_3_link` (each with `_verb`, `_title`, `_text`, `_code`, `_href`, `_link`), `example_title`, `example_lead`, `example_file`, `example_code`, `example_run_caption`, `example_run`, `platforms_title`, `platforms_lead`, `platform_1_name` to `platform_3_install`, `platforms_note`, `release_1` to `release_3`, `docs_title`, `docs_lead`, `doc_1_kind` to `doc_4_href`, `community_title`, `community_lead`, `community_1_label` to `community_3_href`, `contributors_title`, `contributor_1` to `contributor_6`, `contributors_note`, `sponsors_title`, `sponsors_lead`, `sponsor_1` to `sponsor_4`, `sponsors_note`, `sponsor_label`, `sponsor_href`, `questions_title`, `closing_title` and `closing_lead` |
+| `docs_nav` | The documentation layout on a `page` page; with `pager`, `prev_href`, `prev_label`, `next_href`, `next_label`, `edit_url` and `issue_url` |
+| `crumb_label` (with optional `crumb_section_label`, `crumb_section_href`) | Visible breadcrumbs and a BreadcrumbList JSON-LD node |
+| `app_price_currency` | An `offers` node with price 0 on the SoftwareApplication JSON-LD |
 
 ## Images
 

@@ -1,9 +1,9 @@
 ---
-name: "Launch"
-short_name: "Launch"
-title: "Command reference for launch | Launch"
-description: "Reference for the launch command line: every subcommand, global option, exit code and setting in the launch.toml configuration file."
-keywords: "command reference, options, exit codes, launch.toml"
+name: "Corvane"
+short_name: "Corvane"
+title: "Command reference for corvane | Corvane"
+description: "Reference for the corvane command line: every subcommand, global option, exit code and setting in the corvane.toml configuration file."
+keywords: "command reference, options, exit codes, corvane.toml"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -12,8 +12,8 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Reference"
-headline: "The launch command line"
-lead: "Every subcommand and option, as launch --help prints them."
+headline: "The corvane command line"
+lead: "Every subcommand and option, as corvane --help prints them."
 nav_reference: "true"
 crumb_label: "Command reference"
 prev_href: "getting-started/"
@@ -26,19 +26,19 @@ crumb_section_href: "getting-started/"
 issue_url: "https://example.com/opensource/source/issues/new"
 pager: "true"
 edit_url: "https://example.com/opensource/source/edit/main/docs/documentation.md"
-brand_mark: "L"
-brand_name: "Launch"
+brand_mark: "C"
+brand_name: "Corvane"
 nav_extra_label: "Changelog"
 nav_extra_url: "/changelog/"
 nav_install_label: "Install v2.1.0"
-nav_install_href: "getting-started/#install-launch"
-nav_repo_label: "Launch on GitHub"
+nav_install_href: "getting-started/#install-corvane"
+nav_repo_label: "Corvane on GitHub"
 og_image: "https://cloudcdn.pro/stocks/images/digital-nodes-1200.webp"
 og_image_width: "1200"
 og_image_height: "672"
 form_origin: "https://example.com"
 app_id: "app"
-app_name: "Launch"
+app_name: "Corvane"
 app_description: "A free, open-source command-line tool that builds a project, checks the result and signs every release."
 app_os: "Linux, macOS, Windows"
 app_language: "Rust"
@@ -48,31 +48,31 @@ repo_label: "Source code"
 package_url: "https://example.com/opensource/download/"
 package_label: "Downloads"
 api_url: "https://example.com/opensource/api/"
-author_name: "The Launch maintainers"
+author_name: "The Corvane maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 migration_label: "Migration guide"
 licence_href: "terms/#the-mit-licence"
 copyright_year: "2026"
 copyright_url: "https://example.com/"
-copyright_holder: "The Launch maintainers"
-licence_note: "Launch is a fictional sample project, free and open source under the MIT licence."
+copyright_holder: "The Corvane maintainers"
+licence_note: "Corvane is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
 ## Subcommands
 
 | Command | What it does |
 | :--- | :--- |
-| `launch init <DIR>` | Set up a new project in a directory |
-| `launch build` | Build the project into the output directory |
-| `launch check` | Run every check without writing output |
-| `launch release` | Build release packages with sums and signatures |
+| `corvane init <DIR>` | Set up a new project in a directory |
+| `corvane build` | Build the project into the output directory |
+| `corvane check` | Run every check without writing output |
+| `corvane release` | Build release packages with sums and signatures |
 
 ## Global options
 
 | Option | Meaning |
 | :--- | :--- |
-| `-c, --config <FILE>` | Configuration file, `launch.toml` by default |
+| `-c, --config <FILE>` | Configuration file, `corvane.toml` by default |
 | `-o, --output <DIR>` | Output directory |
 | `-j, --jobs <N>` | Number of threads |
 | `-q, --quiet` / `--verbose` | Less or more output |
@@ -101,7 +101,7 @@ images_need_alt = true
 | Key | Default | Meaning |
 | :--- | :--- | :--- |
 | `name` | directory name | Project name used in package names |
-| `output_dir` | `dist` | Where `launch build` writes |
+| `output_dir` | `dist` | Where `corvane build` writes |
 | `check.fail_on` | `error` | Lowest level that fails: `warning` or `error` |
 | `check.links` | `true` | Check internal links |
 | `check.images_need_alt` | `true` | Require a text alternative on images |
