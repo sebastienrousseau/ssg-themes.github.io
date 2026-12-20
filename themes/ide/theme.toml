@@ -2,7 +2,7 @@
 name = "IDE"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Product site theme for an AI code editor or IDE: Product, Docs, Pricing and Changelog navigation with one Download action, an HTML editor product shot, workflow bands from plan to ship, models and privacy, pricing, downloads with requirements, a release band, an FAQ, and Docs and Changelog pages, in English and French with light and dark modes."
+description = "AI code editor and IDE product site theme: HTML editor product shot, workflow bands, pricing, downloads with requirements, release band, FAQ, docs and changelog pages."
 homepage = "https://themes.static-site-generator.com/ide/"
 demosite = "https://themes.static-site-generator.com/ide/"
 

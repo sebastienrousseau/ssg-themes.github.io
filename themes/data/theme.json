@@ -16,5 +16,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Contact-data validation website",
-  "catalogue_description": "In-browser validator theme: a three-column workspace with one paste field, a tabbed playground, a product home page and a contact form."
+  "use_case_fr": "Site d’un outil de validation de données de contact",
+  "catalogue_description": "In-browser validator theme: a three-column workspace with one paste field, a tabbed playground, a product home page and a contact form.",
+  "catalogue_description_fr": "Thème de validateur dans le navigateur : espace de travail en trois colonnes avec un seul champ de collage, bac à sable à onglets, page produit et formulaire de contact."
 }

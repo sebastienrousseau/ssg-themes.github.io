@@ -16,5 +16,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Metadata parser documentation",
-  "catalogue_description": "Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a grouped FAQ, a contact form and an offline page."
+  "use_case_fr": "Documentation d’un analyseur de métadonnées",
+  "catalogue_description": "Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a grouped FAQ, a contact form and an offline page.",
+  "catalogue_description_fr": "Thème de documentation pour une bibliothèque d’analyse : accueil avec terminal de code, pages de guide et de référence, FAQ par thèmes, formulaire de contact et page hors ligne."
 }

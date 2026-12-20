@@ -16,5 +16,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Scientific or numerical library website",
-  "catalogue_description": "Theme for a scientific or numerical library: a plotted hero figure, maths set in MathML, benchmarks shown with their method, reproducibility facts and a citation to copy."
+  "use_case_fr": "Site d’une bibliothèque scientifique ou numérique",
+  "catalogue_description": "Theme for a scientific or numerical library: a plotted hero figure, maths set in MathML, benchmarks shown with their method, reproducibility facts and a citation to copy.",
+  "catalogue_description_fr": "Thème pour une bibliothèque scientifique ou numérique : figure tracée en accueil, mathématiques en MathML, bancs d’essai accompagnés de leur méthode, informations de reproductibilité et citation à copier."
 }

@@ -61,13 +61,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Research</h3>
-          <p class="tile-subhead">Thème d’essais et de recherche : une colonne de lecture sereine aux tons bleu nuit, des articles faciles à citer, des pages d’étiquettes et de la place pour des notes de recherche longues.</p>
-          <p class="tile-callout">7 gabarits · Recherche, essais, référence</p>
+          <p class="tile-subhead">Thème d’essais et de recherche aux tons de l’heure bleue&nbsp;: une colonne de lecture sereine, des fiches de citation, des corrections datées, des pages d’étiquettes et de la place pour des notes de recherche longues.</p>
+          <p class="tile-callout">8 gabarits · Publication de recherche et d’essais</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../research/fr/" aria-label="Voir la démo : Research">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/research.zip" aria-label="Télécharger .zip : Research" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/research.tar.gz" aria-label="Télécharger .tar.gz : Research" download>.tar.gz</a>
+          <a class="button" href="../research/fr/" aria-label="Voir la démo&nbsp;: Research">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/research.zip" aria-label="Télécharger .zip&nbsp;: Research" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/research.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Research" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -81,13 +81,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>SaaS</h3>
-          <p class="tile-subhead">Thème marketing SaaS : hero, visite de la plateforme par onglets, grille de fonctionnalités et tableau tarifaire avec bascule mensuelle et annuelle.</p>
-          <p class="tile-callout">5 gabarits · SaaS multi-produits, sites de lancement</p>
+          <p class="tile-subhead">Thème marketing SaaS&nbsp;: accueil, visite de la plateforme par onglets, grille de fonctionnalités et tableau tarifaire avec bascule mensuelle et annuelle.</p>
+          <p class="tile-callout">5 gabarits · Site marketing d’un espace de travail SaaS</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../saas/fr/" aria-label="Voir la démo : SaaS">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/saas.zip" aria-label="Télécharger .zip : SaaS" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/saas.tar.gz" aria-label="Télécharger .tar.gz : SaaS" download>.tar.gz</a>
+          <a class="button" href="../saas/fr/" aria-label="Voir la démo&nbsp;: SaaS">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/saas.zip" aria-label="Télécharger .zip&nbsp;: SaaS" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/saas.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: SaaS" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -101,18 +101,18 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Docs</h3>
-          <p class="tile-subhead">Thème de documentation sur le modèle de page du U.S. Web Design System : navigation latérale, sommaire en page, fil d’Ariane et liens précédent et suivant.</p>
-          <p class="tile-callout">4 gabarits · Documentation logicielle, manuels, références</p>
+          <p class="tile-subhead">Thème de documentation&nbsp;: référence d’API, guides de SDK et manuels d’application avec recherche sémantique intégrée, réponses sourcées, copies en Markdown et llms.txt.</p>
+          <p class="tile-callout">4 gabarits · Documentation d’API, de bibliothèques et d’applications avec recherche intégrée</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../docs/fr/" aria-label="Voir la démo : Docs">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/docs.zip" aria-label="Télécharger .zip : Docs" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/docs.tar.gz" aria-label="Télécharger .tar.gz : Docs" download>.tar.gz</a>
+          <a class="button" href="../docs/fr/" aria-label="Voir la démo&nbsp;: Docs">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/docs.zip" aria-label="Télécharger .zip&nbsp;: Docs" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/docs.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Docs" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
         <picture class="static">
-          <img src="../docs/images/card.webp" srcset="../docs/images/card.webp 640w, ../docs/images/tn.webp 900w, ../docs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu du thème de documentation Docs." width="1500" height="1000" loading="lazy" decoding="async" />
+          <img src="../docs/images/card.webp" srcset="../docs/images/card.webp 640w, ../docs/images/tn.webp 900w, ../docs/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Docs." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>
@@ -121,13 +121,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Blog</p>
           <h3>Blog</h3>
-          <p class="tile-subhead">Thème de magazine éditorial : logotype centré entre les liens et les réglages, grandes cartes à la une, étiquettes de catégorie et signatures.</p>
-          <p class="tile-callout">4 gabarits · Blogs éditoriaux, magazines, écriture personnelle</p>
+          <p class="tile-subhead">Thème de blog éditorial&nbsp;: un article à la une, des pages par rubrique et par auteur, des articles longs avec sommaire, des articles liés et un formulaire d’inscription à la lettre d’information.</p>
+          <p class="tile-callout">5 gabarits · Magazine éditorial et blog</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../blog/fr/" aria-label="Voir la démo : Blog">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/blog.zip" aria-label="Télécharger .zip : Blog" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/blog.tar.gz" aria-label="Télécharger .tar.gz : Blog" download>.tar.gz</a>
+          <a class="button" href="../blog/fr/" aria-label="Voir la démo&nbsp;: Blog">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/blog.zip" aria-label="Télécharger .zip&nbsp;: Blog" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/blog.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Blog" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -141,13 +141,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>IDE</h3>
-          <p class="tile-subhead">Thème d’une page pour un outil de développement : aperçu d’IDE en terminal à quatre panneaux, cartes de fonctionnalités, démarrage rapide, comparatif et FAQ.</p>
-          <p class="tile-callout">3 gabarits · Outils pour développeurs, vitrine CLI &amp; IA, page unique</p>
+          <p class="tile-subhead">Thème pour un éditeur de code IA&nbsp;: capture produit de l’éditeur, bandes de workflow de la planification à la livraison, tarifs, téléchargements, notes de version, documentation et journal des modifications.</p>
+          <p class="tile-callout">3 gabarits · Site d’un éditeur de code ou d’un IDE avec IA</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../ide/fr/" aria-label="Voir la démo : IDE">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/ide.zip" aria-label="Télécharger .zip : IDE" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/ide.tar.gz" aria-label="Télécharger .tar.gz : IDE" download>.tar.gz</a>
+          <a class="button" href="../ide/fr/" aria-label="Voir la démo&nbsp;: IDE">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/ide.zip" aria-label="Télécharger .zip&nbsp;: IDE" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/ide.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: IDE" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -161,13 +161,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Advisor</h3>
-          <p class="tile-subhead">Thème de conseil financier : typographie éditoriale en police système, grilles rigoureuses, questions des clients, services de planification et prise de contact.</p>
-          <p class="tile-callout">3 gabarits · Conseils, family offices, institutions</p>
+          <p class="tile-subhead">Thème de conseil financier&nbsp;: une accroche forte à côté d’un menu de situations clients, des services de planification, les questions des clients et une prise de contact claire.</p>
+          <p class="tile-callout">3 gabarits · Site d’un cabinet de conseil en gestion de patrimoine</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../advisor/fr/" aria-label="Voir la démo : Advisor">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/advisor.zip" aria-label="Télécharger .zip : Advisor" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/advisor.tar.gz" aria-label="Télécharger .tar.gz : Advisor" download>.tar.gz</a>
+          <a class="button" href="../advisor/fr/" aria-label="Voir la démo&nbsp;: Advisor">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/advisor.zip" aria-label="Télécharger .zip&nbsp;: Advisor" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/advisor.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Advisor" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -181,13 +181,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Portfolio</h3>
-          <p class="tile-subhead">Thème de portfolio de direction artistique : typographie surdimensionnée, géométrie originale et place pour des études de cas complètes et des commandes.</p>
-          <p class="tile-callout">3 gabarits · Designers, studios, directions artistiques</p>
+          <p class="tile-subhead">Thème de portfolio de direction artistique&nbsp;: palette ivoire et or ancien, proportions du nombre d’or, études de cas et commandes portées par la photographie.</p>
+          <p class="tile-callout">3 gabarits · Portfolio de direction artistique</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../portfolio/fr/" aria-label="Voir la démo : Portfolio">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/portfolio.zip" aria-label="Télécharger .zip : Portfolio" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/portfolio.tar.gz" aria-label="Télécharger .tar.gz : Portfolio" download>.tar.gz</a>
+          <a class="button" href="../portfolio/fr/" aria-label="Voir la démo&nbsp;: Portfolio">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/portfolio.zip" aria-label="Télécharger .zip&nbsp;: Portfolio" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/portfolio.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Portfolio" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -201,13 +201,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Product</h3>
-          <p class="tile-subhead">Thème de cyclisme de performance : typographie cinématographique, photographies de route, gammes de vélos et détails techniques propres à chaque modèle.</p>
-          <p class="tile-callout">4 gabarits · Fabricants de vélos, équipes, marques d’endurance</p>
+          <p class="tile-subhead">Thème de lancement pour un produit que l’on tient en main&nbsp;: points forts qui présentent le produit, caractéristiques traduites en bénéfices, finitions, comparatif des modèles, fiche technique et formulaire de précommande.</p>
+          <p class="tile-callout">6 gabarits · Page de lancement d’un produit physique</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../product/fr/" aria-label="Voir la démo : Product">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/product.zip" aria-label="Télécharger .zip : Product" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/product.tar.gz" aria-label="Télécharger .tar.gz : Product" download>.tar.gz</a>
+          <a class="button" href="../product/fr/" aria-label="Voir la démo&nbsp;: Product">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/product.zip" aria-label="Télécharger .zip&nbsp;: Product" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/product.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Product" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -221,13 +221,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Investment</h3>
-          <p class="tile-subhead">Thème de société de capital privé : géométrie noire, ivoire et rouge, catalogue de services et récits de portefeuille aux chiffres clairement signalés.</p>
-          <p class="tile-callout">4 gabarits · Sociétés d’investissement, groupes de portefeuille, institutions</p>
+          <p class="tile-subhead">Thème de société de capital-investissement&nbsp;: fiche des critères d’investissement, grille de portefeuille d’exemple, équipe, analyses et investissement responsable, chaque chiffre étant signalé comme exemple.</p>
+          <p class="tile-callout">4 gabarits · Site d’une société de capital-investissement</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../investment/fr/" aria-label="Voir la démo : Investment">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/investment.zip" aria-label="Télécharger .zip : Investment" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/investment.tar.gz" aria-label="Télécharger .tar.gz : Investment" download>.tar.gz</a>
+          <a class="button" href="../investment/fr/" aria-label="Voir la démo&nbsp;: Investment">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/investment.zip" aria-label="Télécharger .zip&nbsp;: Investment" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/investment.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Investment" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -241,13 +241,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Ecommerce</h3>
-          <p class="tile-subhead">Thème de catalogue de mobilier : photographies à l’échelle de la pièce, collections par pièce et conseils pratiques sur les matières, le confort et l’entretien.</p>
-          <p class="tile-callout">4 gabarits · Fabricants de mobilier, intérieurs, studios produit</p>
+          <p class="tile-subhead">Thème de boutique de mobilier et de décoration&nbsp;: filtres de collection, fiches produit avec dimensions et entretien, panier de démonstration et conditions de livraison claires.</p>
+          <p class="tile-callout">6 gabarits · Boutique de mobilier et de décoration</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../ecommerce/fr/" aria-label="Voir la démo : Ecommerce">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/ecommerce.zip" aria-label="Télécharger .zip : Ecommerce" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/ecommerce.tar.gz" aria-label="Télécharger .tar.gz : Ecommerce" download>.tar.gz</a>
+          <a class="button" href="../ecommerce/fr/" aria-label="Voir la démo&nbsp;: Ecommerce">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/ecommerce.zip" aria-label="Télécharger .zip&nbsp;: Ecommerce" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/ecommerce.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Ecommerce" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -261,13 +261,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>App</h3>
-          <p class="tile-subhead">Thème pour un outil de test de serveurs MCP : verdict d’abord, registre de sévérité, preuves numérotées par requête et phases du score.</p>
-          <p class="tile-callout">4 gabarits · Scanners, outils de protocole, rapports d’ingénierie</p>
+          <p class="tile-subhead">Thème pour une application Mac et Windows&nbsp;: la fenêtre de l’application en accueil, une fonctionnalité par section, une carte tarifaire, des téléchargements avec la configuration requise, les notes de version et une FAQ.</p>
+          <p class="tile-callout">4 gabarits · Site de téléchargement d’une application de bureau</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../app/fr/" aria-label="Voir la démo : App">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/app.zip" aria-label="Télécharger .zip : App" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/app.tar.gz" aria-label="Télécharger .tar.gz : App" download>.tar.gz</a>
+          <a class="button" href="../app/fr/" aria-label="Voir la démo&nbsp;: App">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/app.zip" aria-label="Télécharger .zip&nbsp;: App" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/app.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: App" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -281,13 +281,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Generator</h3>
-          <p class="tile-subhead">Thème pour un générateur de mots de passe libre : console en direct avec modes Diceware et honeywords, mesure d’entropie, démo de terminal et FAQ.</p>
-          <p class="tile-callout">4 gabarits · Utilitaires de mots de passe, outils de sécurité, rapports d'audit</p>
+          <p class="tile-subhead">Thème pour un outil générateur à usage unique&nbsp;: le générateur de phrases de passe et de mots de passe est l’accueil, suivi de la méthode, des notes de confidentialité, d’usages prédéfinis et d’une FAQ.</p>
+          <p class="tile-callout">4 gabarits · Outil générateur en ligne à usage unique</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../generator/fr/" aria-label="Voir la démo : Generator">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/generator.zip" aria-label="Télécharger .zip : Generator" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/generator.tar.gz" aria-label="Télécharger .tar.gz : Generator" download>.tar.gz</a>
+          <a class="button" href="../generator/fr/" aria-label="Voir la démo&nbsp;: Generator">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/generator.zip" aria-label="Télécharger .zip&nbsp;: Generator" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/generator.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Generator" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -301,13 +301,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Dashboard</h3>
-          <p class="tile-subhead">Thème de tableau de bord d’exploitation : application avec barre latérale, anneau d’état, indicateurs clés, pastilles de sévérité et tableaux de preuves.</p>
-          <p class="tile-callout">4 gabarits · Posture de sécurité, pages d’état, rapports d’exploitation</p>
+          <p class="tile-subhead">Thème de tableau de bord d’administration&nbsp;: application avec barre latérale, indicateurs clés, graphiques SVG, tableaux triables, panneau de détail et page de réglages.</p>
+          <p class="tile-callout">5 gabarits · Tableau de bord d’administration et d’exploitation</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../dashboard/fr/" aria-label="Voir la démo : Dashboard">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/dashboard.zip" aria-label="Télécharger .zip : Dashboard" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/dashboard.tar.gz" aria-label="Télécharger .tar.gz : Dashboard" download>.tar.gz</a>
+          <a class="button" href="../dashboard/fr/" aria-label="Voir la démo&nbsp;: Dashboard">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/dashboard.zip" aria-label="Télécharger .zip&nbsp;: Dashboard" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/dashboard.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Dashboard" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -321,13 +321,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Academic</h3>
-          <p class="tile-subhead">Thème de site personnel pour chercheurs et auteurs : douze gabarits pour les articles, les publications et les interventions, en anglais et en français.</p>
-          <p class="tile-callout">12 gabarits · Publication de recherche, articles longs, 34 langues</p>
+          <p class="tile-subhead">Thème de site personnel pour chercheurs et auteurs&nbsp;: articles, publications, interventions, projets et playlists au même endroit, en anglais et en français.</p>
+          <p class="tile-callout">13 gabarits · Profil de chercheur ou d’auteur</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../academic/fr/" aria-label="Voir la démo : Academic">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/academic.zip" aria-label="Télécharger .zip : Academic" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/academic.tar.gz" aria-label="Télécharger .tar.gz : Academic" download>.tar.gz</a>
+          <a class="button" href="../academic/fr/" aria-label="Voir la démo&nbsp;: Academic">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/academic.zip" aria-label="Télécharger .zip&nbsp;: Academic" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/academic.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Academic" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -341,13 +341,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>CLI</h3>
-          <p class="tile-subhead">Thème pour un outil en ligne de commande qui gère de nombreux dépôts Git : page produit, guides d’installation et d’usage, en anglais et en français.</p>
-          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+          <p class="tile-subhead">Thème pour un outil en ligne de commande qui gère de nombreux dépôts Git&nbsp;: page produit, guides d’installation et d’usage, en anglais et en français.</p>
+          <p class="tile-callout">4 gabarits · Site d’un outil en ligne de commande pour dépôts Git</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../cli/fr/" aria-label="Voir la démo : CLI">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/cli.zip" aria-label="Télécharger .zip : CLI" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/cli.tar.gz" aria-label="Télécharger .tar.gz : CLI" download>.tar.gz</a>
+          <a class="button" href="../cli/fr/" aria-label="Voir la démo&nbsp;: CLI">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/cli.zip" aria-label="Télécharger .zip&nbsp;: CLI" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/cli.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: CLI" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -361,13 +361,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Audio</h3>
-          <p class="tile-subhead">Thème pour un DJ, un producteur, un groupe ou un label : dernière sortie avec lecteur de titres, dates de tournée, dossier de presse et réservation, en anglais et en français.</p>
-          <p class="tile-callout">4 gabarits · Site d’artiste musical ou de DJ</p>
+          <p class="tile-subhead">Thème pour un DJ, un producteur, un groupe ou un label&nbsp;: dernière sortie avec lecteur de titres, dates de tournée, dossier de presse et réservation, en anglais et en français.</p>
+          <p class="tile-callout">4 gabarits · Site de musicien, de DJ, de groupe ou de label</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../audio/fr/" aria-label="Voir la démo : Audio">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/audio.zip" aria-label="Télécharger .zip : Audio" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/audio.tar.gz" aria-label="Télécharger .tar.gz : Audio" download>.tar.gz</a>
+          <a class="button" href="../audio/fr/" aria-label="Voir la démo&nbsp;: Audio">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/audio.zip" aria-label="Télécharger .zip&nbsp;: Audio" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/audio.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Audio" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -381,13 +381,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Science</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque de nombres aléatoires : accueil produit avec exemple de code, documentation sur les graines et les sources, et formulaire de contact.</p>
-          <p class="tile-callout">4 gabarits · Page produit, pages de documentation, formulaire de contact</p>
+          <p class="tile-subhead">Thème pour une bibliothèque scientifique ou numérique&nbsp;: figure tracée en accueil, mathématiques en MathML, bancs d’essai accompagnés de leur méthode, informations de reproductibilité et citation à copier.</p>
+          <p class="tile-callout">4 gabarits · Site d’une bibliothèque scientifique ou numérique</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../science/fr/" aria-label="Voir la démo : Science">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/science.zip" aria-label="Télécharger .zip : Science" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/science.tar.gz" aria-label="Télécharger .tar.gz : Science" download>.tar.gz</a>
+          <a class="button" href="../science/fr/" aria-label="Voir la démo&nbsp;: Science">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/science.zip" aria-label="Télécharger .zip&nbsp;: Science" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/science.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Science" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -401,13 +401,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Payments</h3>
-          <p class="tile-subhead">Thème de réseau de paiement : barre des publics, méga-menus pleine largeur, suivi des paiements en accueil, état du service et heures limites, normes ISO 20022, actualités et événements.</p>
-          <p class="tile-callout">7 gabarits · Page produit, démo dans le navigateur, comparatif, dossier pour les banques, formulaire de contact</p>
+          <p class="tile-subhead">Thème d’infrastructure de paiement&nbsp;: suivi des paiements en accueil, normes ISO 20022, API pour les développeurs, couverture mondiale, preuves de sécurité et analyses.</p>
+          <p class="tile-callout">6 gabarits · Site d’une infrastructure de paiement</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../payments/" aria-label="Voir la démo (en anglais) : Payments" hreflang="en">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/payments.zip" aria-label="Télécharger .zip : Payments" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/payments.tar.gz" aria-label="Télécharger .tar.gz : Payments" download>.tar.gz</a>
+          <a class="button" href="../payments/" aria-label="Voir la démo&nbsp;: Payments" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/payments.zip" aria-label="Télécharger .zip&nbsp;: Payments" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/payments.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Payments" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -421,13 +421,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Club</h3>
-          <p class="tile-subhead">Thème de club sportif, du cyclisme à la course et à la boxe : vidéo plein écran derrière l’écusson, arrêtée si le mouvement réduit est demandé, et pages de plans et de séances.</p>
-          <p class="tile-callout">3 gabarits · Accueil vidéo, page de contenu avec bandeau, page introuvable</p>
+          <p class="tile-subhead">Thème de club multisport, du cyclisme à la course et à la boxe&nbsp;: pages par sport, planning hebdomadaire commun, séance d’essai, adhésion, résultats et entraîneurs.</p>
+          <p class="tile-callout">3 gabarits · Site de club sportif</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../club/" aria-label="Voir la démo (en anglais) : Club" hreflang="en">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/club.zip" aria-label="Télécharger .zip : Club" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/club.tar.gz" aria-label="Télécharger .tar.gz : Club" download>.tar.gz</a>
+          <a class="button" href="../club/" aria-label="Voir la démo&nbsp;: Club" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/club.zip" aria-label="Télécharger .zip&nbsp;: Club" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/club.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Club" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -441,13 +441,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Accounting</h3>
-          <p class="tile-subhead">Thème pour un petit cabinet comptable : méga-menu des services, accueil avec un agenda fiscal d’exemple, pages de services avec FAQ, tarifs et contact.</p>
+          <p class="tile-subhead">Thème pour un petit cabinet comptable&nbsp;: méga-menu des services, accueil avec un agenda fiscal d’exemple, pages de services avec FAQ, tarifs et contact.</p>
           <p class="tile-callout">3 gabarits · Site d’un cabinet comptable pour petites entreprises</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../accounting/" aria-label="Voir la démo (en anglais) : Accounting" hreflang="en">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/accounting.zip" aria-label="Télécharger .zip : Accounting" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/accounting.tar.gz" aria-label="Télécharger .tar.gz : Accounting" download>.tar.gz</a>
+          <a class="button" href="../accounting/" aria-label="Voir la démo&nbsp;: Accounting" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/accounting.zip" aria-label="Télécharger .zip&nbsp;: Accounting" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/accounting.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Accounting" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -461,13 +461,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Opensource</h3>
-          <p class="tile-subhead">Thème pour un projet open source : accueil centré sur le téléchargement avec l’application à l’écran, fonctionnalités en bandes alternées, éditions comparées, téléchargements, version, contributeurs et mécènes.</p>
-          <p class="tile-callout">4 gabarits · Site d’un projet open source, bureau et ligne de commande</p>
+          <p class="tile-subhead">Thème pour un projet open source&nbsp;: accueil centré sur le téléchargement avec l’application à l’écran, fonctionnalités en bandes alternées, éditions comparées, téléchargements, version, contributeurs et mécènes.</p>
+          <p class="tile-callout">4 gabarits · Site d’un projet open source</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../opensource/" aria-label="Voir la démo (en anglais) : Opensource" hreflang="en">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/opensource.zip" aria-label="Télécharger .zip : Opensource" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/opensource.tar.gz" aria-label="Télécharger .tar.gz : Opensource" download>.tar.gz</a>
+          <a class="button" href="../opensource/" aria-label="Voir la démo&nbsp;: Opensource" hreflang="en">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/opensource.zip" aria-label="Télécharger .zip&nbsp;: Opensource" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/opensource.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Opensource" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -481,13 +481,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>Specification</h3>
-          <p class="tile-subhead">Thème de documentation pour une bibliothèque d’analyse : en-tête avec terminal de code, pages de guide et de référence, FAQ par thèmes, formulaire de contact et page hors ligne.</p>
-          <p class="tile-callout">6 gabarits · Accueil, documentation, FAQ, contact, hors ligne et 404</p>
+          <p class="tile-subhead">Thème de documentation pour une bibliothèque d’analyse&nbsp;: accueil avec terminal de code, pages de guide et de référence, FAQ par thèmes, formulaire de contact et page hors ligne.</p>
+          <p class="tile-callout">6 gabarits · Documentation d’un analyseur de métadonnées</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../specification/" aria-label="Voir la démo : Specification">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/specification.zip" aria-label="Télécharger .zip : Specification" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/specification.tar.gz" aria-label="Télécharger .tar.gz : Specification" download>.tar.gz</a>
+          <a class="button" href="../specification/" aria-label="Voir la démo&nbsp;: Specification">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/specification.zip" aria-label="Télécharger .zip&nbsp;: Specification" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/specification.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Specification" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -501,13 +501,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Platform</h3>
-          <p class="tile-subhead">Thème d’entreprise et de famille de produits : cartes de produits et tableau de la famille, longue page produit avec score, et documentation.</p>
-          <p class="tile-callout">4 gabarits · Accueil de l’entreprise, page produit, pages de documentation, 404</p>
+          <p class="tile-subhead">Thème d’entreprise et de famille de produits&nbsp;: cartes de produits et tableau de la famille sur l’accueil, longue page produit avec score, et documentation.</p>
+          <p class="tile-callout">4 gabarits · Site d’une plateforme pour développeurs</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../platform/" aria-label="Voir la démo : Platform">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/platform.zip" aria-label="Télécharger .zip : Platform" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/platform.tar.gz" aria-label="Télécharger .tar.gz : Platform" download>.tar.gz</a>
+          <a class="button" href="../platform/" aria-label="Voir la démo&nbsp;: Platform">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/platform.zip" aria-label="Télécharger .zip&nbsp;: Platform" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/platform.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Platform" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -521,13 +521,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Marketing</p>
           <h3>Font</h3>
-          <p class="tile-subhead">Thème de spécimen typographique : bandeau bleu marine, une ligne par graisse et par style, une page de droite à gauche pour une seconde écriture et une page de texte.</p>
-          <p class="tile-callout">3 gabarits · Spécimen, page de texte et 404, de gauche à droite et de droite à gauche</p>
+          <p class="tile-subhead">Thème de spécimen typographique&nbsp;: bandeau bleu marine, une ligne par graisse et par style, une page de droite à gauche pour une seconde écriture et une page de texte.</p>
+          <p class="tile-callout">3 gabarits · Site de spécimen typographique</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../font/" aria-label="Voir la démo : Font">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/font.zip" aria-label="Télécharger .zip : Font" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/font.tar.gz" aria-label="Télécharger .tar.gz : Font" download>.tar.gz</a>
+          <a class="button" href="../font/" aria-label="Voir la démo&nbsp;: Font">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/font.zip" aria-label="Télécharger .zip&nbsp;: Font" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/font.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Font" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -541,13 +541,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Publication</p>
           <h3>Planner</h3>
-          <p class="tile-subhead">Thème de journal pour de courtes réflexions quotidiennes : une entrée à la une avec photographie de paysage, une page par date et des archives classées par thème.</p>
-          <p class="tile-callout">4 gabarits · Entrée du jour, page d’entrée, page de texte, 404</p>
+          <p class="tile-subhead">Thème de journal pour de courtes réflexions quotidiennes&nbsp;: une entrée à la une avec photographie de paysage, une page par date et des archives classées par thème.</p>
+          <p class="tile-callout">4 gabarits · Journal personnel d’organisation</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../planner/" aria-label="Voir la démo : Planner">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/planner.zip" aria-label="Télécharger .zip : Planner" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/planner.tar.gz" aria-label="Télécharger .tar.gz : Planner" download>.tar.gz</a>
+          <a class="button" href="../planner/" aria-label="Voir la démo&nbsp;: Planner">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/planner.zip" aria-label="Télécharger .zip&nbsp;: Planner" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/planner.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Planner" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -561,13 +561,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Security</h3>
-          <p class="tile-subhead">Thème produit pour un outil de sécurité sans mot de passe : hero avec le logo, cartes de fonctionnalités, articles de fond, FAQ et appel au téléchargement.</p>
-          <p class="tile-callout">3 gabarits · Accueil du produit, page de guide, 404</p>
+          <p class="tile-subhead">Thème produit pour un outil de sécurité sans mot de passe&nbsp;: accueil avec le logo, cartes de fonctionnalités, articles de fond, FAQ et appel au téléchargement.</p>
+          <p class="tile-callout">3 gabarits · Site d’un outil d’approbation des commandes</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../security/" aria-label="Voir la démo : Security">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/security.zip" aria-label="Télécharger .zip : Security" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/security.tar.gz" aria-label="Télécharger .tar.gz : Security" download>.tar.gz</a>
+          <a class="button" href="../security/" aria-label="Voir la démo&nbsp;: Security">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/security.zip" aria-label="Télécharger .zip&nbsp;: Security" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/security.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Security" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -581,13 +581,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Documentation</p>
           <h3>AI</h3>
-          <p class="tile-subhead">Thème de documentation pour un assistant IA : barre latérale repliable, démo de terminal sur l’accueil et dialogue de recherche et de questions hors ligne.</p>
-          <p class="tile-callout">3 gabarits · Page d’accueil, pages de documentation et 404, en anglais et en français</p>
+          <p class="tile-subhead">Thème de documentation pour un assistant IA&nbsp;: barre latérale repliable, démo de terminal sur l’accueil et dialogue de recherche et de questions hors ligne.</p>
+          <p class="tile-callout">3 gabarits · Documentation d’un assistant IA</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../ai/fr/" aria-label="Voir la démo : AI">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/ai.zip" aria-label="Télécharger .zip : AI" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/ai.tar.gz" aria-label="Télécharger .tar.gz : AI" download>.tar.gz</a>
+          <a class="button" href="../ai/fr/" aria-label="Voir la démo&nbsp;: AI">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/ai.zip" aria-label="Télécharger .zip&nbsp;: AI" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/ai.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: AI" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -599,15 +599,15 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
     <article class="tile-wrapper theme-dark" data-tile-id="banking">
       <div class="tile-content">
         <div class="tile-copy-wrapper">
-          <p class="eyebrow">Developer Tools</p>
+          <p class="eyebrow">Outils pour développeurs</p>
           <h3>Banking</h3>
-          <p class="tile-subhead">Thème bilingue pour les outils de fichiers de paiement : méga-menu avec menu des langues, terminal avec chiffres clés, pages de référence et gabarit d’application.</p>
-          <p class="tile-callout">4 gabarits · Accueil produit, pages de référence, application, 404 en deux langues</p>
+          <p class="tile-subhead">Thème bilingue pour les outils de fichiers de paiement&nbsp;: méga-menu avec choix de la langue, accueil qui commence par ce qui sera rejeté, pages de référence et gabarit d’application.</p>
+          <p class="tile-callout">4 gabarits · Site d’un outil de validation de fichiers de compensation</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../banking/fr/" aria-label="Voir la démo : Banking">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/banking.zip" aria-label="Télécharger .zip : Banking" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/banking.tar.gz" aria-label="Télécharger .tar.gz : Banking" download>.tar.gz</a>
+          <a class="button" href="../banking/fr/" aria-label="Voir la démo&nbsp;: Banking">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/banking.zip" aria-label="Télécharger .zip&nbsp;: Banking" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/banking.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Banking" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -621,13 +621,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Outils pour développeurs</p>
           <h3>Data</h3>
-          <p class="tile-subhead">Thème de validateur dans le navigateur : espace de travail en trois colonnes avec un seul champ de collage, bac à sable à onglets, page produit et formulaire de contact.</p>
-          <p class="tile-callout">8 gabarits · Accueil, espace de travail, bac à sable, page d’annonce, contact, pages de contenu, 404</p>
+          <p class="tile-subhead">Thème de validateur dans le navigateur&nbsp;: espace de travail en trois colonnes avec un seul champ de collage, bac à sable à onglets, page produit et formulaire de contact.</p>
+          <p class="tile-callout">7 gabarits · Site d’un outil de validation de données de contact</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../data/" aria-label="Voir la démo : Data">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/data.zip" aria-label="Télécharger .zip : Data" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/data.tar.gz" aria-label="Télécharger .tar.gz : Data" download>.tar.gz</a>
+          <a class="button" href="../data/" aria-label="Voir la démo&nbsp;: Data">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/data.zip" aria-label="Télécharger .zip&nbsp;: Data" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/data.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Data" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -641,13 +641,13 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Consulting</h3>
-          <p class="tile-subhead">Thème de cabinet de conseil : accueil avec portrait, bandes alternées de pratiques et de parcours, notes de recherche longues et formulaire de contact par étapes.</p>
-          <p class="tile-callout">10 gabarits · Conseil, recherche, atelier et conférences, en anglais et en français</p>
+          <p class="tile-subhead">Thème pour consultant indépendant&nbsp;: une accroche qui nomme le public et le résultat, des prestations au périmètre fixe, des preuves tirées d’un livrable d’exemple, une méthode en quatre étapes et une seule prise de rendez-vous.</p>
+          <p class="tile-callout">10 gabarits · Consultant indépendant ou cabinet de conseil</p>
         </div>
         <div class="tile-ctas">
-          <a class="button" href="../consulting/" aria-label="Voir la démo : Consulting">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/consulting.zip" aria-label="Télécharger .zip : Consulting" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/consulting.tar.gz" aria-label="Télécharger .tar.gz : Consulting" download>.tar.gz</a>
+          <a class="button" href="../consulting/" aria-label="Voir la démo&nbsp;: Consulting">Voir la démo</a>
+          <a class="button button-secondary" href="../downloads/consulting.zip" aria-label="Télécharger .zip&nbsp;: Consulting" download>.zip</a>
+          <a class="button button-secondary" href="../downloads/consulting.tar.gz" aria-label="Télécharger .tar.gz&nbsp;: Consulting" download>.tar.gz</a>
         </div>
       </div>
       <div class="tile-image-wrapper">
@@ -670,7 +670,7 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
           <tbody>
             <tr>
               <th scope="row">Contraste</th>
-              <td>Paires de jetons de texte à 7:1 (WCAG 1.4.6, AAA) ; bordures et anneau de focus à 3:1 (1.4.11), en clair comme en sombre</td>
+              <td>Paires de jetons de texte à 7:1 (WCAG 1.4.6, AAA)&nbsp;; bordures et anneau de focus à 3:1 (1.4.11), en clair comme en sombre</td>
             </tr>
             <tr>
               <th scope="row">Structure</th>
@@ -678,11 +678,11 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
             </tr>
             <tr>
               <th scope="row">Poids de page</th>
-              <td>Chaque page sous 20 Ko gzippés, CSS et JS compris ; chaque thème sous 50 Kio transférés, images comprises ; aucune sous-ressource tierce</td>
+              <td>Chaque page sous 20 Ko gzippés, CSS et JS compris&nbsp;; chaque thème sous 50 Kio transférés, images comprises&nbsp;; aucune sous-ressource tierce</td>
             </tr>
             <tr>
               <th scope="row">Accessibilité</th>
-              <td>Le rapport du générateur ne relève aucun problème ; axe-core valide<code>wcag22aa</code>et<code>wcag2aaa</code> ; pa11y valide<code>WCAG2AAA</code>dans ses deux moteurs ; et le texte posé sur un dégradé ou une photographie est mesuré à partir des pixels rendus</td>
+              <td>Le rapport du générateur ne relève aucun problème&nbsp;; axe-core valide <code>wcag22aa</code> et <code>wcag2aaa</code>&nbsp;; pa11y valide <code>WCAG2AAA</code> dans ses deux moteurs&nbsp;; et le texte posé sur un dégradé ou une photographie est mesuré à partir des pixels rendus</td>
             </tr>
             <tr>
               <th scope="row">Audit du générateur</th>

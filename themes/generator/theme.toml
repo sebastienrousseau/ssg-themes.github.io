@@ -1,7 +1,7 @@
 name = "Generator"
 license = "MIT"
 licenselink = "https://opensource.org/license/mit"
-description = "Theme for a single-purpose online generator tool: the working passphrase and password generator is the hero, with plain strength in bits, a dice method, privacy notes, preset uses and an FAQ, in English and French."
+description = "Theme for a single-purpose online generator tool: a working passphrase and password generator above the fold, strength in bits, a dice method, privacy notes, preset uses and an FAQ."
 homepage = "https://themes.static-site-generator.com/generator/"
 demosite = "https://themes.static-site-generator.com/generator/"
 tags = ["tool", "generator", "passwords", "security", "privacy", "accessible", "responsive"]

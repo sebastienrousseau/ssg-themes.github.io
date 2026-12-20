@@ -4,7 +4,7 @@
 name = "Banking"
 license = "MIT"
 licenselink = "https://opensource.org/license/mit"
-description = "Multilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout."
+description = "Bilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout, in English and French."
 homepage = "https://themes.static-site-generator.com/banking/"
 demosite = "https://themes.static-site-generator.com/banking/"
 tags = ["product", "finance", "payments", "multilingual", "documentation", "accessible", "responsive"]

@@ -22,5 +22,7 @@
   ],
   "title": "Generator",
   "use_case": "Single-purpose online generator tool",
-  "catalogue_description": "Theme for a single-purpose generator tool: the working passphrase and password generator is the hero, followed by the method, privacy notes, preset uses and an FAQ."
+  "use_case_fr": "Outil générateur en ligne à usage unique",
+  "catalogue_description": "Theme for a single-purpose generator tool: the working passphrase and password generator is the hero, followed by the method, privacy notes, preset uses and an FAQ.",
+  "catalogue_description_fr": "Thème pour un outil générateur à usage unique : le générateur de phrases de passe et de mots de passe est l’accueil, suivi de la méthode, des notes de confidentialité, d’usages prédéfinis et d’une FAQ."
 }

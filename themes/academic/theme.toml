@@ -4,7 +4,7 @@
 name = "Academic"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Personal profile theme: twelve editorial layouts for writing, research and talks, a 35-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD."
+description = "Personal profile theme: editorial layouts for writing, research, talks and projects, an English and French shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/academic/"
 

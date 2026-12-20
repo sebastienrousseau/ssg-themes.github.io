@@ -16,5 +16,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Small-business accountancy practice website",
-  "catalogue_description": "Theme for a small accountancy practice: a services mega-menu, a home page with a sample filing diary, service pages with FAQs, pricing and contact."
+  "use_case_fr": "Site d’un cabinet comptable pour petites entreprises",
+  "catalogue_description": "Theme for a small accountancy practice: a services mega-menu, a home page with a sample filing diary, service pages with FAQs, pricing and contact.",
+  "catalogue_description_fr": "Thème pour un petit cabinet comptable : méga-menu des services, accueil avec un agenda fiscal d’exemple, pages de services avec FAQ, tarifs et contact."
 }

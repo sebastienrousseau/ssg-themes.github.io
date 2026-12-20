@@ -39,6 +39,8 @@ import tomllib
 from pathlib import Path
 
 import font_stack
+import gallery_cards
+import lang_pairs
 import lang_switch
 
 CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfolio", "Publication")
@@ -1144,13 +1146,19 @@ def main() -> int:
         all_errors.extend(check_head_comments(root / "themes" / name, name))
 
     all_errors.extend(check_registration(root))
+    # Every card, README row, llms.txt entry and theme.toml from theme.json.
+    all_errors.extend(gallery_cards.check(root))
     all_errors.extend(tracked_junk(root))
     all_errors.extend(check_legacy_redirects(root))
     all_errors.extend(check_retired_redirects(root))
     # Every bilingual theme carries the shared language selector unchanged.
     all_errors.extend(lang_switch.check(root / "themes"))
+    # English and French only, page for page (LANG_PENDING aside).
+    all_errors.extend(lang_pairs.check(root / "themes", THEMES))
     # One type family everywhere: the Skeletonic system and mono stacks.
     all_errors.extend(font_stack.check(root / "themes", THEMES))
+    # The gallery itself, which links to every demo, in the same family.
+    all_errors.extend(font_stack.check_theme(root / "showcase", "showcase"))
 
     if all_errors:
         print(f"validate: {len(all_errors)} failure(s)\n")

@@ -13,6 +13,8 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "SaaS workspace marketing site",
+  "use_case_fr": "Site marketing d’un espace de travail SaaS",
   "catalogue_description": "SaaS marketing theme: a hero, a tabbed platform tour, a feature grid and a pricing table with a monthly and annual toggle.",
+  "catalogue_description_fr": "Thème marketing SaaS : accueil, visite de la plateforme par onglets, grille de fonctionnalités et tableau tarifaire avec bascule mensuelle et annuelle.",
   "display_name": "SaaS"
 }

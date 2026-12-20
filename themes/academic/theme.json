@@ -5,7 +5,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Personal profile theme: twelve editorial layouts for writing, research and talks, a 35-locale shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD.",
+  "description": "Personal profile theme: editorial layouts for writing, research, talks and projects, an English and French shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -16,5 +16,7 @@
   "thumbnail": "images/tn.png",
   "display_name": "Academic",
   "use_case": "Researcher and author profile",
-  "catalogue_description": "Personal site theme for researchers and writers: twelve layouts for articles, papers and talks, in English and French."
+  "use_case_fr": "Profil de chercheur ou d’auteur",
+  "catalogue_description": "Personal site theme for researchers and writers: articles, papers, talks, projects and playlists in one place, in English and French.",
+  "catalogue_description_fr": "Thème de site personnel pour chercheurs et auteurs : articles, publications, interventions, projets et playlists au même endroit, en anglais et en français."
 }

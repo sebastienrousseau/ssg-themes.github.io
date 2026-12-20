@@ -4,7 +4,7 @@
 name = "Audio"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Music artist theme for DJs, producers, bands and labels: a dark stage home with the latest release, a track-list player, tour dates, discography, biography, press kit, booking form and newsletter, reduced-motion safe, AAA-gated tokens, English and French."
+description = "Music artist theme: a dark stage home with the latest release and a sample player, tour dates, biography, press kit, booking and newsletter, AAA-gated tokens, English and French."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/audio/"
 

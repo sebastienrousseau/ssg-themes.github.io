@@ -13,5 +13,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Research and essay publication",
-  "catalogue_description": "Essay and research theme: a reading column in the system typeface, citation-friendly articles, tag pages and room for long-form research notes."
+  "use_case_fr": "Publication de recherche et d’essais",
+  "catalogue_description": "Essay and research theme in a blue-hour palette: a calm reading column, citation cards, dated corrections, tag pages and room for long-form research notes.",
+  "catalogue_description_fr": "Thème d’essais et de recherche aux tons de l’heure bleue : une colonne de lecture sereine, des fiches de citation, des corrections datées, des pages d’étiquettes et de la place pour des notes de recherche longues."
 }

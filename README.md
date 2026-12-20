@@ -42,42 +42,45 @@
 
 ## Themes
 
-Thirty themes ship in this repository. Every one is held to the same
-gates: WCAG AAA colour, a page-weight budget, and no third-party
-requests.
+Thirty themes ship in this repository, all set in the Skeletonic system
+type stack (SF Pro on Apple devices, the platform's own UI face elsewhere,
+nothing downloaded). Every one is held to the same gates: WCAG AAA colour,
+a page-weight budget, and no third-party requests. The descriptions below,
+the gallery cards and `llms.txt` are generated from each theme's
+`theme.json` (`python3 scripts/gallery_cards.py sync`).
 
 | Theme | Category | Description |
 | --- | --- | --- |
-| [Research](themes/research/) | Publication | Editorial and knowledge-hub theme: calm reading column, citation-friendly structure, AAA-gated tokens. |
-| [Product](themes/product/) | Marketing | Performance-cycling theme: cinematic dark stage, rider abstraction and evidence-led specifications. |
-| [Dashboard](themes/dashboard/) | Developer Tools | Operations and security dashboard theme: sidebar app shell, a status ring joined by flows to the systems either side, KPI tiles, severity pills and evidence tables. |
-| [Investment](themes/investment/) | Marketing | Private-capital theme: black, ivory and red geometry with rigorous portfolio narratives. |
-| [Ecommerce](themes/ecommerce/) | Marketing | Furniture-catalogue theme: airy product staging, warm materials and practical ownership content. |
-| [Portfolio](themes/portfolio/) | Portfolio | Creative-direction portfolio: cinematic type, energetic orange geometry and substantial case studies. |
-| [SaaS](themes/saas/) | Marketing | Work-platform marketing theme: hero, tabbed platform tour, feature grid and island-enhanced pricing, AAA-gated tokens. |
-| [Docs](themes/docs/) | Documentation | Documentation theme in the U.S. Web Design System documentation-page pattern: side navigation, in-page contents, prev/next pagination, AAA-gated tokens, multilingual. |
-| [App](themes/app/) | Developer Tools | MCP server and connector theme: a verdict-first readout, severity ledgers and request-level evidence for verification tools. |
-| [Generator](themes/generator/) | Developer Tools | Password-generator app theme: entropy estimators, offline Diceware tables and interactive configuration consoles. |
-| [Blog](themes/blog/) | Blog | Editorial blog theme: centred wordmark, large featured cards, category labels and author bylines. AAA-gated tokens, English and French. |
-| [Advisor](themes/advisor/) | Marketing | Institutional-finance theme: editorial system type, a ledger grid and trust-led service narratives. |
-| [IDE](themes/ide/) | Marketing | Developer tools and AI environment showcase theme: high-contrast terminal IDE dock preview, AAA colour tokens, zero third-party requests. |
-| [CLI](themes/cli/) | Developer Tools | Command-line tool theme for managing many repositories: a product home page and documentation-style content pages behind a sticky top bar, English and French. |
-| [Audio](themes/audio/) | Portfolio | Music artist theme for a DJ, producer, band or label: release player, tour dates, press kit and booking, AAA-gated tokens, English and French. |
-| [Science](themes/science/) | Developer Tools | Random-number library theme: a product home page, documentation-style content pages and a contact form behind a sticky top bar, English and French. |
-| [Payments](themes/payments/) | Developer Tools | Payments network theme on the PRISM design: audience utility bar, full-width mega-menus, payment tracking, service status, ISO 20022 standards, news and events. |
-| [Club](themes/club/) | Marketing | Sports club theme for cycling, running, boxing and more: a full-height ride video behind the club crest that loads after the page and stops for reduced motion, card links to training plans and workout routines, and plain policy pages. |
-| [Accounting](themes/accounting/) | Marketing | Small accountancy practice theme on the PRISM design: a services mega-menu, service pages with FAQs, pricing and contact. |
-| [Opensource](themes/opensource/) | Developer Tools | Open-source project theme: a download hero with the app on screen, features in alternating bands, editions compared, release, contributors and sponsors. |
-| [Specification](themes/specification/) | Documentation | Documentation site for a developer library: a sticky top bar, a hero home page with a code terminal, docs-style guide and reference pages, a grouped FAQ, a contact form, an offline page and a 404. Anonymous: every brand string, link and icon comes from front matter. English. |
-| [Platform](themes/platform/) | Developer Tools | A company home with a family of products: a hero with the company mark, product cards and a family table, a long product page with a scored readout, comparison and FAQ, and documentation pages, on one strict Content-Security-Policy. Anonymous: every name, logo and link comes from front matter. English only. |
-| [Font](themes/font/) | Marketing | Typeface specimen theme: a navy hero, one row per weight and style of the family, a right-to-left page for a second script, a prose page and a 404, on AAA-gated blue light and dark tokens. Every name, link and font stylesheet comes from front matter, and the sample ships no font files. |
-| [Planner](themes/planner/) | Publication | Daily-content archive theme: one entry a day set large on an opaque paper card over a full-screen photograph, a dated page for every day, an archive grouped by theme and quiet prose pages, on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, icon, link and photograph comes from front matter. English only. |
-| [Security](themes/security/) | Developer Tools | A product site for a passwordless security tool: a fixed top bar, a hero with the mark and the brand word, bento feature cards, linked deep-dive cards, an FAQ of disclosure items, a download call to action, a guide page and a 404, with one bright accent on AAA-gated light, dark and Display P3 tokens. Anonymous: every name, mark and link comes from front matter. English only. |
-| [AI](themes/ai/) | Documentation | Documentation theme for an AI assistant product in many locales: a top bar with search, version and language menus, a collapsible section sidebar, docs pages with a table of contents, a landing page with an interactive terminal demo, and an offline search and ask dialog. Every brand string and interface label comes from front matter. |
-| [Data](themes/data/) | Developer Tools | In-browser app and validator theme on the PRISM design: a three-column workspace (sources, one input, exports), a tabbed playground, a product home page with a notice band, a notice page with a countdown, a contact form and long-form content pages, at AAA colour in light and dark. Anonymous: the brand, navigation panel, footer, form host and the app's own scripts come from front matter, and the sample ships a small MIT demo app. |
-| [Academic](themes/academic/) | Publication | Personal profile theme: twelve editorial layouts for writing, research and talks, an English and French shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD. |
-| [Banking](themes/banking/) | Developer Tools | Multilingual product theme for payments and finance tools: a mega menu with a language menu, a terminal hero with proof figures, long-form reference pages and an in-browser app layout, in English and French. Every brand string comes from front matter. |
-| [Consulting](themes/consulting/) | Portfolio | Executive advisory and research portfolio theme: translucent sticky top bar, split portrait hero, full-bleed practice and timeline sections, long-form research notes with share and print-QR chrome, and a progressive contact intake form, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter. |
+| [Research](themes/research/) | Publication | Essay and research theme in a blue-hour palette: a calm reading column, citation cards, dated corrections, tag pages and room for long-form research notes. |
+| [Product](themes/product/) | Marketing | Product launch theme for things you can hold: highlights that walk through the product, a bento of specs as benefits, finishes, a model comparison, tech specs and a pre-order form. |
+| [Dashboard](themes/dashboard/) | Developer Tools | Admin dashboard theme: a sidebar app shell, KPI tiles, SVG charts, sortable tables, a detail drawer and a settings page. |
+| [Investment](themes/investment/) | Marketing | Private equity firm theme: an investment criteria sheet, a sample portfolio grid, team, insights and responsible investment, with every figure labelled. |
+| [Ecommerce](themes/ecommerce/) | Marketing | Storefront theme for furniture and homeware: collection filters, product pages with dimensions and care, a demo basket and clear delivery terms. |
+| [Portfolio](themes/portfolio/) | Portfolio | Creative direction portfolio theme: an ivory and antique-gold palette, golden-ratio proportions and photo-led case studies and commissions. |
+| [SaaS](themes/saas/) | Marketing | SaaS marketing theme: a hero, a tabbed platform tour, a feature grid and a pricing table with a monthly and annual toggle. |
+| [Docs](themes/docs/) | Documentation | Documentation theme: API reference, SDK guides and app manuals with built-in semantic search, cited answers, Markdown copies and llms.txt. |
+| [App](themes/app/) | Developer Tools | Theme for a Mac and Windows app: the app’s own window as the hero, one feature per section, a price card, downloads with requirements, release notes and an FAQ. |
+| [Generator](themes/generator/) | Developer Tools | Theme for a single-purpose generator tool: the working passphrase and password generator is the hero, followed by the method, privacy notes, preset uses and an FAQ. |
+| [Blog](themes/blog/) | Blog | Editorial blog theme: a featured story, topic and author pages, long-form posts with a contents box, related stories and a newsletter form. |
+| [Advisor](themes/advisor/) | Marketing | Financial advisory theme: a statement hero beside a menu of client situations, planning services, client questions and a clear route to an enquiry. |
+| [IDE](themes/ide/) | Marketing | Theme for an AI code editor: an editor product shot, workflow bands from plan to ship, pricing, downloads, release notes, docs and a changelog. |
+| [CLI](themes/cli/) | Developer Tools | Theme for a command-line tool that manages many Git repositories: a product home page with install and workflow guides, in English and French. |
+| [Audio](themes/audio/) | Portfolio | Theme for a DJ, producer, band or label: latest release with a track-list player, tour dates, press kit and booking, in English and French. |
+| [Science](themes/science/) | Developer Tools | Theme for a scientific or numerical library: a plotted hero figure, maths set in MathML, benchmarks shown with their method, reproducibility facts and a citation to copy. |
+| [Payments](themes/payments/) | Developer Tools | Payments infrastructure theme: payment-tracking hero, ISO 20022 standards, developer API, global reach, security evidence and insights. |
+| [Club](themes/club/) | Marketing | Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, taster booking, membership, results and coaches. |
+| [Accounting](themes/accounting/) | Marketing | Theme for a small accountancy practice: a services mega-menu, a home page with a sample filing diary, service pages with FAQs, pricing and contact. |
+| [Opensource](themes/opensource/) | Developer Tools | Theme for an open-source project: a download hero with the app on screen, features in alternating bands, editions compared, downloads, release, contributors and sponsors. |
+| [Specification](themes/specification/) | Documentation | Documentation theme for a parsing library: a code-terminal hero, guide and reference pages, a grouped FAQ, a contact form and an offline page. |
+| [Platform](themes/platform/) | Developer Tools | Company and product-family theme: product cards and a family table on the home page, a long product page with a scored readout, and docs. |
+| [Font](themes/font/) | Marketing | Typeface specimen theme: a navy hero, one row per weight and style, a right-to-left page for a second script and a prose page. |
+| [Planner](themes/planner/) | Publication | Journal theme for short daily reflections: a featured entry with landscape photography, a page for each date and an archive grouped by topic. |
+| [Security](themes/security/) | Developer Tools | Product theme for a passwordless security tool: a hero with the mark, bento feature cards, deep-dive articles, an FAQ and a download call to action. |
+| [AI](themes/ai/) | Documentation | Documentation theme for an AI assistant: a collapsible section sidebar, a terminal demo on the landing page and an offline search and ask dialog. |
+| [Data](themes/data/) | Developer Tools | In-browser validator theme: a three-column workspace with one paste field, a tabbed playground, a product home page and a contact form. |
+| [Academic](themes/academic/) | Publication | Personal site theme for researchers and writers: articles, papers, talks, projects and playlists in one place, in English and French. |
+| [Banking](themes/banking/) | Developer Tools | Bilingual theme for payment-file tools: a mega-menu with a language menu, a home page that leads with what gets rejected, reference pages and an app layout. |
+| [Consulting](themes/consulting/) | Portfolio | Independent consultant theme: a hero that names the audience and the outcome, fixed-scope services, proof from a sample deliverable, a four-step process and one booking path. |
 
 Each links to its own README for installation and layout details.
 

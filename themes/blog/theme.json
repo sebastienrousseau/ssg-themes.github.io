@@ -13,5 +13,7 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Editorial magazine and blog",
-  "catalogue_description": "Editorial blog theme: a featured story, topic and author pages, long-form posts with a contents box, related stories and a newsletter form."
+  "use_case_fr": "Magazine éditorial et blog",
+  "catalogue_description": "Editorial blog theme: a featured story, topic and author pages, long-form posts with a contents box, related stories and a newsletter form.",
+  "catalogue_description_fr": "Thème de blog éditorial : un article à la une, des pages par rubrique et par auteur, des articles longs avec sommaire, des articles liés et un formulaire d’inscription à la lettre d’information."
 }
