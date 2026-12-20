@@ -3,51 +3,50 @@
 # impossible to run locally while CI passed. Override with `make PYTHON=...`.
 PYTHON ?= python3
 
-.PHONY: help check-chrome check-aaa check-pa11y check-lighthouse check-audit check-responsive check-links check-schema check-cloudcdn check-wordlist build build-atlas build-kinetic build-lucid build-stablo build-voxt check check-contrast check-weight check-structure clean preview
+.PHONY: help check-chrome check-aaa check-pa11y check-lighthouse check-audit check-responsive check-links check-schema check-cloudcdn check-wordlist build build-research build-saas build-docs build-blog build-ide check check-contrast check-weight check-structure clean preview
 
 help:
 	@echo "SSG theme showcase"
 	@echo ""
 	@echo "  make build            Build all themes into public/"
-	@echo "  make build-atlas      Build the Atlas theme"
-	@echo "  make build-cadence    Build the Cadence theme"
-	@echo "  make build-control-centre  Build the Control Centre theme"
-	@echo "  make build-covenant   Build the Covenant theme"
-	@echo "  make build-hearth     Build the Hearth theme"
-	@echo "  make build-kairo      Build the Kairo theme"
-	@echo "  make build-kinetic    Build the Kinetic theme"
-	@echo "  make build-lucid      Build the Lucid theme"
-	@echo "  make build-passphrase  Build the Passphrase theme"
-	@echo "  make build-relay      Build the Relay theme"
-	@echo "  make build-prism      Build the Prism theme"
-	@echo "  make build-stablo     Build the Stablo theme"
-	@echo "  make build-steward    Build the Steward theme"
-	@echo "  make   Build the Velocity theme"
-	@echo "  make build-profile    Build the Profile theme"
-	@echo "  make build-fleet      Build the Fleet theme"
-	@echo "  make build-keystone   Build the Keystone theme"
-	@echo "  make build-spectrum   Build the Spectrum theme"
-	@echo "  make build-enclave    Build the Enclave theme"
-	@echo "  make build-entropy    Build the Entropy theme"
-	@echo "  make build-remit      Build the Remit theme"
-	@echo "  make build-ride       Build the Ride theme"
-	@echo "  make build-statement  Build the Statement theme"
-	@echo "  make build-launch     Build the Launch theme"
-	@echo "  make build-metadata   Build the Metadata theme"
-	@echo "  make build-orbit      Build the Orbit theme"
-	@echo "  make build-specimen   Build the Specimen theme"
-	@echo "  make build-studio     Build the Studio theme"
-	@echo "  make build-almanac    Build the Almanac theme"
-	@echo "  make build-keyless    Build the Keyless theme"
-	@echo "  make build-arena      Build the Arena theme"
-	@echo "  make build-avela  Build the Assistant theme"
-	@echo "  make build-workspace  Build the Workspace theme"
+	@echo "  make build-research   Build the Research theme"
+	@echo "  make build-product    Build the Product theme"
+	@echo "  make build-dashboard  Build the Dashboard theme"
+	@echo "  make build-investment Build the Investment theme"
+	@echo "  make build-ecommerce  Build the Ecommerce theme"
+	@echo "  make build-portfolio  Build the Portfolio theme"
+	@echo "  make build-saas       Build the SaaS theme"
+	@echo "  make build-docs       Build the Docs theme"
+	@echo "  make build-generator  Build the Generator theme"
+	@echo "  make build-app        Build the App theme"
+	@echo "  make build-fintech    Build the Fintech theme"
+	@echo "  make build-blog       Build the Blog theme"
+	@echo "  make build-advisor    Build the Advisor theme"
+	@echo "  make build-academic   Build the Academic theme"
+	@echo "  make build-cli        Build the CLI theme"
+	@echo "  make build-library    Build the Library theme"
+	@echo "  make build-audio      Build the Audio theme"
+	@echo "  make build-cryptography Build the Cryptography theme"
+	@echo "  make build-science    Build the Science theme"
+	@echo "  make build-payments   Build the Payments theme"
+	@echo "  make build-cycling    Build the Cycling theme"
+	@echo "  make build-accounting Build the Accounting theme"
+	@echo "  make build-opensource Build the Opensource theme"
+	@echo "  make build-specification Build the Specification theme"
+	@echo "  make build-platform   Build the Platform theme"
+	@echo "  make build-font       Build the Font theme"
+	@echo "  make build-agency     Build the Agency theme"
+	@echo "  make build-planner    Build the Planner theme"
+	@echo "  make build-security   Build the Security theme"
+	@echo "  make build-gym        Build the Gym theme"
+	@echo "  make build-ai         Build the AI theme"
+	@echo "  make build-data       Build the Data theme"
 	@echo "  make build-waveform   Build the Waveform theme"
 	@echo "  make build-manual     Build the Manual theme"
-	@echo "  make build-counsel    Build the Counsel theme"
-	@echo "  make build-lapis      Build the Lapis theme"
-	@echo "  make build-voxt       Build the Voxt theme"
-	@echo "  make build-settlement Build the Settlement theme"
+	@echo "  make build-consulting Build the Consulting theme"
+	@echo "  make build-api        Build the API theme"
+	@echo "  make build-ide        Build the IDE theme"
+	@echo "  make build-banking    Build the Banking theme"
 	@echo "  make check            Run every gate (structure, contrast, weight, audit, responsive, aaa)"
 	@echo "  make check-cloudcdn   Verify local theme rasters against the CloudCDN checkout"
 	@echo "  make clean            Remove build output"
@@ -56,104 +55,104 @@ help:
 build:
 	@bash scripts/build.sh all
 
-build-stablo:
-	@bash scripts/build.sh stablo
+build-blog:
+	@bash scripts/build.sh blog
 
-build-atlas:
-	@bash scripts/build.sh atlas
+build-research:
+	@bash scripts/build.sh research
 
-.PHONY: build-prism
+.PHONY: build-fintech
 
-.PHONY: build-cadence build-control-centre build-covenant build-hearth build-kairo build-relay build-passphrase build-steward
+.PHONY: build-product build-dashboard build-investment build-ecommerce build-portfolio build-app build-generator build-advisor
 
-build-cadence:
-	@bash scripts/build.sh cadence
+build-product:
+	@bash scripts/build.sh product
 
-build-control-centre:
-	@bash scripts/build.sh control-centre
+build-dashboard:
+	@bash scripts/build.sh dashboard
 
-build-covenant:
-	@bash scripts/build.sh covenant
+build-investment:
+	@bash scripts/build.sh investment
 
-build-hearth:
-	@bash scripts/build.sh hearth
+build-ecommerce:
+	@bash scripts/build.sh ecommerce
 
-build-kairo:
-	@bash scripts/build.sh kairo
+build-portfolio:
+	@bash scripts/build.sh portfolio
 
-build-kinetic:
-	@bash scripts/build.sh kinetic
+build-saas:
+	@bash scripts/build.sh saas
 
-build-lucid:
-	@bash scripts/build.sh lucid
+build-docs:
+	@bash scripts/build.sh docs
 
-build-prism:
-	@bash scripts/build.sh prism
+build-fintech:
+	@bash scripts/build.sh fintech
 
-build-steward:
-	@bash scripts/build.sh steward
+build-advisor:
+	@bash scripts/build.sh advisor
 
-build-voxt:
-	@bash scripts/build.sh voxt
+build-ide:
+	@bash scripts/build.sh ide
 
-.PHONY: build-profile build-fleet build-keystone build-spectrum build-enclave build-entropy build-remit build-ride build-statement build-launch build-metadata build-orbit build-specimen build-studio build-almanac build-keyless build-arena build-avela build-settlement build-workspace build-waveform build-manual build-counsel build-lapis
+.PHONY: build-academic build-cli build-library build-audio build-cryptography build-science build-payments build-cycling build-accounting build-opensource build-specification build-platform build-font build-agency build-planner build-security build-gym build-ai build-banking build-data build-waveform build-manual build-consulting build-api
 
-build-profile:
-	@bash scripts/build.sh profile
+build-academic:
+	@bash scripts/build.sh academic
 
-build-fleet:
-	@bash scripts/build.sh fleet
+build-cli:
+	@bash scripts/build.sh cli
 
-build-keystone:
-	@bash scripts/build.sh keystone
+build-library:
+	@bash scripts/build.sh library
 
-build-spectrum:
-	@bash scripts/build.sh spectrum
+build-audio:
+	@bash scripts/build.sh audio
 
-build-enclave:
-	@bash scripts/build.sh enclave
+build-cryptography:
+	@bash scripts/build.sh cryptography
 
-build-entropy:
-	@bash scripts/build.sh entropy
+build-science:
+	@bash scripts/build.sh science
 
-build-remit:
-	@bash scripts/build.sh remit
+build-payments:
+	@bash scripts/build.sh payments
 
-build-ride:
-	@bash scripts/build.sh ride
+build-cycling:
+	@bash scripts/build.sh cycling
 
-build-statement:
-	@bash scripts/build.sh statement
+build-accounting:
+	@bash scripts/build.sh accounting
 
-build-launch:
-	@bash scripts/build.sh launch
+build-opensource:
+	@bash scripts/build.sh opensource
 
-build-metadata:
-	@bash scripts/build.sh metadata
+build-specification:
+	@bash scripts/build.sh specification
 
-build-orbit:
-	@bash scripts/build.sh orbit
+build-platform:
+	@bash scripts/build.sh platform
 
-build-specimen:
-	@bash scripts/build.sh specimen
+build-font:
+	@bash scripts/build.sh font
 
-build-studio:
-	@bash scripts/build.sh studio
+build-agency:
+	@bash scripts/build.sh agency
 
-build-almanac:
-	@bash scripts/build.sh almanac
+build-planner:
+	@bash scripts/build.sh planner
 
-build-keyless:
-	@bash scripts/build.sh keyless
+build-security:
+	@bash scripts/build.sh security
 
-build-arena:
-	@bash scripts/build.sh arena
+build-gym:
+	@bash scripts/build.sh gym
 
-build-avela:
-	@bash scripts/build.sh avela
+build-ai:
+	@bash scripts/build.sh ai
 
-build-workspace:
-	@bash scripts/build.sh workspace
+build-data:
+	@bash scripts/build.sh data
 
 build-waveform:
 	@bash scripts/build.sh waveform
@@ -161,20 +160,20 @@ build-waveform:
 build-manual:
 	@bash scripts/build.sh manual
 
-build-counsel:
-	@bash scripts/build.sh counsel
+build-consulting:
+	@bash scripts/build.sh consulting
 
-build-lapis:
-	@bash scripts/build.sh lapis
+build-api:
+	@bash scripts/build.sh api
 
-build-relay:
-	@bash scripts/build.sh relay
+build-app:
+	@bash scripts/build.sh app
 
-build-passphrase:
-	@bash scripts/build.sh passphrase
+build-generator:
+	@bash scripts/build.sh generator
 
-build-settlement:
-	@bash scripts/build.sh settlement
+build-banking:
+	@bash scripts/build.sh banking
 
 # `check-weight` needs a build to inspect, so it depends on one. The other
 # two gates read source and run standalone.
@@ -208,7 +207,7 @@ check-schema:
 
 # Titles, descriptions, headings, canonical and hreflang, social tags,
 # sitemap coverage and duplicate text across the whole domain. Give
-# THEMES="atlas kinetic" to report only those themes' pages.
+# THEMES="research saas" to report only those themes' pages.
 .PHONY: check-seo
 check-seo:
 	@$(PYTHON) scripts/seo_audit.py public $(THEMES)

@@ -1,0 +1,21 @@
+{
+  "name": "ecommerce",
+  "display_name": "Ecommerce",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Marketing",
+  "description": "Considered furniture-catalogue theme with room-scale photography and material-led storytelling.",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/ecommerce/",
+  "demosite": "https://themes.static-site-generator.com/ecommerce/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Furniture and interiors storefront",
+  "catalogue_description": "Furniture catalogue theme: room-scale photography, collections by room and practical copy on materials, comfort and care."
+}

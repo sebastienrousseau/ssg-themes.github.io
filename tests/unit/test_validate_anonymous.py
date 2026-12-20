@@ -20,12 +20,12 @@ import validate
 def anonymous_errors(files: dict[str, str]) -> list[str]:
     """check_anonymous errors for a theme holding exactly `files`."""
     with tempfile.TemporaryDirectory() as tmp:
-        theme = Path(tmp) / "enclave"
+        theme = Path(tmp) / "cryptography"
         for rel, text in files.items():
             path = theme / rel
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_text(text, encoding="utf-8")
-        return validate.check_anonymous(theme, "enclave")
+        return validate.check_anonymous(theme, "cryptography")
 
 
 class AnonymousThemeTest(unittest.TestCase):

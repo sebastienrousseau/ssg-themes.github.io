@@ -112,7 +112,7 @@ def enrich(path: Path, csp: str | None = None) -> bool:
     canonical = canonical.group(1) if canonical else ""
     title = re.search(r"<title>(.*?)</title>", markup, re.DOTALL)
     title = html.unescape(title.group(1)).strip() if title else ""
-    # "Tags: method — Atlas — …" → term "method", site "Atlas".
+    # "Tags: method — Research — …" → term "method", site "Research".
     # The first segment carries the taxonomy label ("Tags", "Categories");
     # a snippet reads better naming the term alone, so it is split off and
     # kept separately for the prose.
@@ -217,7 +217,7 @@ def enrich(path: Path, csp: str | None = None) -> bool:
                  + "</script> ")
         markup = markup.replace("</head>", block + "</head>", 1)
 
-    # The theme root is the first path segment: /atlas/tags/ -> /atlas/.
+    # The theme root is the first path segment: /research/tags/ -> /research/.
     root_seg = path.as_posix().split("public/", 1)[-1].split("/", 1)[0]
     if 'class="lang-switcher"' in markup:
         markup = shared_switcher(markup, lang, f"/{root_seg}/")

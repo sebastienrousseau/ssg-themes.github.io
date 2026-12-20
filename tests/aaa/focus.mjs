@@ -37,7 +37,7 @@ for (const vp of VIEWPORTS) {
     await page.waitForTimeout(250);           // let the injected search button land
     // Focus can start a smooth scroll. Measuring mid-animation reports an
     // element as outside the viewport while the browser is still bringing it
-    // in - which is how voxt's 5464px home page produced 167 failures for a
+    // in - which is how ide's 5464px home page produced 167 failures for a
     // page that behaves correctly. 2.4.11/2.4.12 are about what covers the
     // focused element once it is there, not how it travelled, so scrolling is
     // made instant where the theme honours prefers-reduced-motion (emulated on

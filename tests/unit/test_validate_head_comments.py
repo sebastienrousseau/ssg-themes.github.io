@@ -23,12 +23,12 @@ import validate
 def head_comment_errors(layout: str, partials: dict[str, str] | None = None) -> list[str]:
     """check_head_comments errors for a theme whose base layout is `layout`."""
     with tempfile.TemporaryDirectory() as tmp:
-        theme = Path(tmp) / "statement"
+        theme = Path(tmp) / "accounting"
         (theme / "_layouts" / "partials").mkdir(parents=True)
         (theme / "_layouts" / "base.html").write_text(layout, encoding="utf-8")
         for name, text in (partials or {}).items():
             (theme / "_layouts" / "partials" / f"{name}.html").write_text(text, encoding="utf-8")
-        return validate.check_head_comments(theme, "statement")
+        return validate.check_head_comments(theme, "accounting")
 
 
 def page(head_comment: str, body_comment: str = "") -> str:
@@ -43,7 +43,7 @@ class HeadComments(unittest.TestCase):
     def test_apostrophe_in_head_comment_fails(self) -> None:
         errors = head_comment_errors(page("the theme's component extensions"))
         self.assertEqual(len(errors), 1)
-        self.assertIn("statement", errors[0])
+        self.assertIn("accounting", errors[0])
         self.assertIn("base.html:1", errors[0])
 
     def test_double_quote_in_head_comment_fails(self) -> None:
