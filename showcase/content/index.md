@@ -181,7 +181,7 @@ stat_thirdparty: "third-party requests, on every page"
         <div class="tile-copy-wrapper">
           <p class="eyebrow">Portfolio</p>
           <h3>Portfolio</h3>
-          <p class="tile-subhead">Creative direction portfolio theme: oversized type, original geometric art direction and room for full case studies and commissions.</p>
+          <p class="tile-subhead">Creative direction portfolio theme: gilded editorial palette, golden-ratio proportions and room for full case studies and commissions.</p>
           <p class="tile-callout">3 layouts · Creative direction portfolio</p>
         </div>
         <div class="tile-ctas">
