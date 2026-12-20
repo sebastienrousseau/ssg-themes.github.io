@@ -1,25 +1,75 @@
 {{#extends "base"}}
 {{#block "main"}}
 <!-- SPDX-License-Identifier: MIT -->
-<!-- The home page: a hero with up to three calls to action and an optional
-     illustration, up to nine feature cards and an optional banner. Every
-     string and image is the page's front matter. -->
+<!-- The home page, in the order a reader of a manual needs it: a hero that
+     says what the manual covers, with up to three calls to action, release
+     facts (meta_*), an install one-liner (install_cmd) and either a real
+     terminal session (term_N) or an illustration; then the four kinds of
+     documentation (path_N_*), popular tasks (task_N_*), up to nine area cards
+     that may link (fN_url) and the closing band. Every optional part is left
+     out when its key is empty. Every string and image is front matter. -->
 <section class="hero" aria-labelledby="hero-h">
   <div class="lu-shell hero-in hero-grid">
     <div class="hero-copy">
       <h1 id="hero-h" class="hero-h">{{hero_name}} <span class="hero-h-text">{{hero_text}}</span></h1>
       <p class="hero-lead">{{tagline}}</p>
+      {{#if meta_version}}<dl class="hero-facts">
+        <div><dt>{{meta_version_label}}</dt><dd>{{meta_version}}</dd></div>
+        {{#if meta_requires}}<div><dt>{{meta_requires_label}}</dt><dd>{{meta_requires}}</dd></div>{{/if}}
+        {{#if meta_updated}}<div><dt>{{meta_updated_label}}</dt><dd><time datetime="{{meta_updated_iso}}">{{meta_updated}}</time></dd></div>{{/if}}
+      </dl>{{/if}}
       <p class="hero-actions">
         {{#if cta_1_label}}<a class="btn btn-primary" href="{{cta_1_url}}">{{cta_1_label}}</a>{{/if}}
         {{#if cta_2_label}}<a class="btn btn-quiet" href="{{cta_2_url}}">{{cta_2_label}}</a>{{/if}}
         {{#if cta_3_label}}<a class="btn btn-quiet" href="{{cta_3_url}}">{{cta_3_label}}</a>{{/if}}
       </p>
+      {{#if install_cmd}}<div class="install" data-copy-code>
+        <p class="install-label" id="install-h">{{install_label}}</p>
+        <pre class="install-cmd" aria-labelledby="install-h"><code>{{install_cmd}}</code></pre>
+      </div>{{/if}}
     </div>
-    {{#if hero_image}}<figure class="hero-figure">
+    {{#if term_1}}<figure class="term">
+      <figcaption class="term-bar"><span class="term-dots" aria-hidden="true"></span>{{term_title}}</figcaption>
+      <pre class="term-body"><code>{{#if term_1_in}}<span class="term-in">{{term_1}}</span>{{else}}{{term_1}}{{/if}}{{#if term_2}}
+{{#if term_2_in}}<span class="term-in">{{term_2}}</span>{{else}}{{term_2}}{{/if}}{{/if}}{{#if term_3}}
+{{#if term_3_in}}<span class="term-in">{{term_3}}</span>{{else}}{{term_3}}{{/if}}{{/if}}{{#if term_4}}
+{{#if term_4_in}}<span class="term-in">{{term_4}}</span>{{else}}{{term_4}}{{/if}}{{/if}}{{#if term_5}}
+{{#if term_5_in}}<span class="term-in">{{term_5}}</span>{{else}}{{term_5}}{{/if}}{{/if}}{{#if term_6}}
+{{#if term_6_in}}<span class="term-in">{{term_6}}</span>{{else}}{{term_6}}{{/if}}{{/if}}{{#if term_7}}
+{{#if term_7_in}}<span class="term-in">{{term_7}}</span>{{else}}{{term_7}}{{/if}}{{/if}}{{#if term_8}}
+{{#if term_8_in}}<span class="term-in">{{term_8}}</span>{{else}}{{term_8}}{{/if}}{{/if}}</code></pre>
+    </figure>{{else}}{{#if hero_image}}<figure class="hero-figure">
       <img src="{{hero_image}}" width="{{hero_image_width}}" height="{{hero_image_height}}" alt="{{hero_image_alt}}" fetchpriority="high" />
-    </figure>{{/if}}
+    </figure>{{/if}}{{/if}}
   </div>
 </section>
+
+{{#if path_1_title}}<section class="band band-paths" aria-labelledby="paths-h">
+  <div class="lu-shell">
+    <h2 id="paths-h" class="band-h">{{paths_h}}</h2>
+    {{#if paths_lead}}<p class="band-lead">{{paths_lead}}</p>{{/if}}
+    <ul class="paths">
+      <li class="path path-1"><a class="path-link" href="{{path_1_url}}"><span class="path-kind">{{path_1_kind}}</span><span class="path-h">{{path_1_title}}</span><span class="path-d">{{path_1_details}}</span></a></li>
+      {{#if path_2_title}}<li class="path"><a class="path-link" href="{{path_2_url}}"><span class="path-kind">{{path_2_kind}}</span><span class="path-h">{{path_2_title}}</span><span class="path-d">{{path_2_details}}</span></a></li>{{/if}}
+      {{#if path_3_title}}<li class="path"><a class="path-link" href="{{path_3_url}}"><span class="path-kind">{{path_3_kind}}</span><span class="path-h">{{path_3_title}}</span><span class="path-d">{{path_3_details}}</span></a></li>{{/if}}
+      {{#if path_4_title}}<li class="path"><a class="path-link" href="{{path_4_url}}"><span class="path-kind">{{path_4_kind}}</span><span class="path-h">{{path_4_title}}</span><span class="path-d">{{path_4_details}}</span></a></li>{{/if}}
+    </ul>
+  </div>
+</section>{{/if}}
+
+{{#if task_1_label}}<section class="band" aria-labelledby="tasks-h">
+  <div class="lu-shell">
+    <h2 id="tasks-h" class="band-h">{{tasks_h}}</h2>
+    <ul class="tasks">
+      <li><a href="{{task_1_url}}">{{task_1_label}}</a></li>
+      {{#if task_2_label}}<li><a href="{{task_2_url}}">{{task_2_label}}</a></li>{{/if}}
+      {{#if task_3_label}}<li><a href="{{task_3_url}}">{{task_3_label}}</a></li>{{/if}}
+      {{#if task_4_label}}<li><a href="{{task_4_url}}">{{task_4_label}}</a></li>{{/if}}
+      {{#if task_5_label}}<li><a href="{{task_5_url}}">{{task_5_label}}</a></li>{{/if}}
+      {{#if task_6_label}}<li><a href="{{task_6_url}}">{{task_6_label}}</a></li>{{/if}}
+    </ul>
+  </div>
+</section>{{/if}}
 
 <section class="band band-soft" aria-labelledby="feat-h">
   <div class="lu-shell">
@@ -27,47 +77,47 @@
     <ul class="cards">
       {{#if f1_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f1_icon}}</p>
-        <h3 class="card-h">{{f1_title}}</h3>
+        <h3 class="card-h">{{#if f1_url}}<a href="{{f1_url}}">{{f1_title}}</a>{{else}}{{f1_title}}{{/if}}</h3>
         <p>{{f1_details}}</p>
       </li>{{/if}}
       {{#if f2_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f2_icon}}</p>
-        <h3 class="card-h">{{f2_title}}</h3>
+        <h3 class="card-h">{{#if f2_url}}<a href="{{f2_url}}">{{f2_title}}</a>{{else}}{{f2_title}}{{/if}}</h3>
         <p>{{f2_details}}</p>
       </li>{{/if}}
       {{#if f3_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f3_icon}}</p>
-        <h3 class="card-h">{{f3_title}}</h3>
+        <h3 class="card-h">{{#if f3_url}}<a href="{{f3_url}}">{{f3_title}}</a>{{else}}{{f3_title}}{{/if}}</h3>
         <p>{{f3_details}}</p>
       </li>{{/if}}
       {{#if f4_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f4_icon}}</p>
-        <h3 class="card-h">{{f4_title}}</h3>
+        <h3 class="card-h">{{#if f4_url}}<a href="{{f4_url}}">{{f4_title}}</a>{{else}}{{f4_title}}{{/if}}</h3>
         <p>{{f4_details}}</p>
       </li>{{/if}}
       {{#if f5_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f5_icon}}</p>
-        <h3 class="card-h">{{f5_title}}</h3>
+        <h3 class="card-h">{{#if f5_url}}<a href="{{f5_url}}">{{f5_title}}</a>{{else}}{{f5_title}}{{/if}}</h3>
         <p>{{f5_details}}</p>
       </li>{{/if}}
       {{#if f6_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f6_icon}}</p>
-        <h3 class="card-h">{{f6_title}}</h3>
+        <h3 class="card-h">{{#if f6_url}}<a href="{{f6_url}}">{{f6_title}}</a>{{else}}{{f6_title}}{{/if}}</h3>
         <p>{{f6_details}}</p>
       </li>{{/if}}
       {{#if f7_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f7_icon}}</p>
-        <h3 class="card-h">{{f7_title}}</h3>
+        <h3 class="card-h">{{#if f7_url}}<a href="{{f7_url}}">{{f7_title}}</a>{{else}}{{f7_title}}{{/if}}</h3>
         <p>{{f7_details}}</p>
       </li>{{/if}}
       {{#if f8_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f8_icon}}</p>
-        <h3 class="card-h">{{f8_title}}</h3>
+        <h3 class="card-h">{{#if f8_url}}<a href="{{f8_url}}">{{f8_title}}</a>{{else}}{{f8_title}}{{/if}}</h3>
         <p>{{f8_details}}</p>
       </li>{{/if}}
       {{#if f9_title}}<li class="card">
         <p class="card-icon" aria-hidden="true">{{f9_icon}}</p>
-        <h3 class="card-h">{{f9_title}}</h3>
+        <h3 class="card-h">{{#if f9_url}}<a href="{{f9_url}}">{{f9_title}}</a>{{else}}{{f9_title}}{{/if}}</h3>
         <p>{{f9_details}}</p>
       </li>{{/if}}
     </ul>

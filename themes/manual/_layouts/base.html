@@ -42,6 +42,10 @@
     <link rel="alternate" type="application/atom+xml" title="{{name}} Atom" href="{{site_path}}atom.xml" />
     <link rel="alternate" type="application/feed+json" title="{{name}} JSON Feed" href="{{site_path}}feed.json" />
     <link rel="manifest" href="{{site_path}}manifest.json" />
+    <!-- An optional Markdown copy of the page and the site index for
+         language models, both optional: see README.md. -->
+    {{#if markdown_url}}<link rel="alternate" type="text/markdown" href="{{markdown_url}}" />{{/if}}
+    {{#if llms_url}}<link rel="describedby" type="text/plain" href="{{llms_url}}" />{{/if}}
     {{#if favicon}}<link rel="icon" type="image/svg+xml" href="{{favicon}}" sizes="any" />{{/if}}
     {{#if icon_apple}}<link rel="apple-touch-icon" href="{{icon_apple}}" />{{/if}}
 
@@ -80,8 +84,19 @@
             "inLanguage": "{{language}}",
             "isPartOf": { "@id": "{{site_url}}#website" },
             "author": { "@id": "{{site_url}}#author" },
-            "datePublished": "{{date}}"
-          }
+            "datePublished": "{{date}}"{{#if updated_iso}},
+            "dateModified": "{{updated_iso}}"{{/if}}
+          }{{#if crumb_ld}},
+          {
+            "@type": "BreadcrumbList",
+            "@id": "{{permalink}}#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{site_url}}" },{{#if section_path}}
+              { "@type": "ListItem", "position": 2, "name": "{{section}}", "item": "{{site_url}}{{section_path}}" },
+              { "@type": "ListItem", "position": 3, "name": "{{headline}}", "item": "{{permalink}}" }{{else}}
+              { "@type": "ListItem", "position": 2, "name": "{{headline}}", "item": "{{permalink}}" }{{/if}}
+            ]
+          }{{/if}}
         ]
       }
     </script>
