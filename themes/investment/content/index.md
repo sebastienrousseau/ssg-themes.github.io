@@ -207,5 +207,5 @@ slug_about: "about"
 slug_contact: "contact"
 slug_legal: "important-information"
 slug_made_with: "made-with-static-site-generator"
-label_made_with: "Made with Static Site Generator"
+foot_made_with: "Made with Static Site Generator"
 ---

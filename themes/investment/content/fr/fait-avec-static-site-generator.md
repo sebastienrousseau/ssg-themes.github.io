@@ -56,7 +56,7 @@ slug_about: "a-propos"
 slug_contact: "contact"
 slug_legal: "mentions-legales"
 slug_made_with: "fait-avec-static-site-generator"
-label_made_with: "Fait avec Static Site Generator"
+foot_made_with: "Fait avec Static Site Generator"
 ---
 ## Construit avec Static Site Generator
 

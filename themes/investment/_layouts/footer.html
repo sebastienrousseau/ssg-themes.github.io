@@ -34,7 +34,7 @@
     <div class="footer-legal">
       <h2>{{label_legal_heading}}</h2>
       <p>{{legal_notice}}</p>
-      <p class="fine-print footer-credit">© {{copyright_year}} {{name}}. {{label_demo_content}} <a class="made-with-ssg" href="{{locale_path}}{{slug_made_with}}/">{{label_made_with}}</a></p>
+      <p class="fine-print footer-credit">© {{copyright_year}} {{name}}. {{label_demo_content}} <a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}/{{else}}made-with-static-site-generator/{{/if}}">{{#if foot_made_with}}{{foot_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
     </div>
   </div>
 </footer>
