@@ -16,7 +16,7 @@ schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-investment"
-theme_colour: "#141414"
+theme_colour: "#0c2343"
 base_path: "/investment/"
 label_menu: "Menu"
 language: "en-GB"
@@ -74,7 +74,7 @@ index and the `llms.txt` file that tells AI assistants what the site holds.
 ## Styled with Skeletonic
 
 [Skeletonic](https://skeletonic.com/) provides the core stylesheet. It loads
-first, and the theme's own styles set the ivory, black and oxblood palette,
+first, and the theme's own styles set the ivory, navy and brass palette,
 the serif headings and the layout of each section on top of it.
 
 ## Checked on every build

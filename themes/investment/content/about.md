@@ -16,7 +16,7 @@ schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-investment"
-theme_colour: "#141414"
+theme_colour: "#0c2343"
 base_path: "/investment/"
 label_menu: "Menu"
 language: "en-GB"
@@ -74,7 +74,7 @@ back to the top.
 
 ## The criteria sheet
 
-Instead of an abstract picture, the hero shows the firm's investment
+Straight after the headline figures, the page shows the firm's investment
 criteria as a short table: company value, equity per investment, ownership,
 regions and typical hold. It is the one-page summary advisers ask for first,
 and it is real text that search engines and screen readers can read.
@@ -90,13 +90,17 @@ and risk warnings belong.
 
 ## Design
 
-Ivory paper, near-black ink and one oxblood accent; serif headings at three
-sizes; a 1,068-pixel content width and a 20-pixel grid gap. The header is
+Ivory paper, navy ink and brass rules, the palette of a bound annual report.
+Every proportion comes from the golden ratio: spacing steps of 1rem times
+powers of 1.618, type steps of the 17-pixel body times powers of its square
+root, a phi line height, and a content width of the reading measure times
+1.618, split 61.8 to 38.2 where the page has two columns. The header is
 opaque by default and translucent only where the browser supports it and the
 reader has not asked for less transparency. Cards rise slightly as they come
 into view, using transform only, and stay still when reduced motion is set.
-The one photograph, in the case study, is served in widths from 320 to 1,200
-pixels with a separate crop for small screens.
+The hero photograph of the Charging Bull is served in widths from 640 to
+1,920 pixels, and the case study photograph from 320 to 1,200 pixels with a
+separate crop for small screens.
 
 ## Accessible by design
 

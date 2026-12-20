@@ -16,7 +16,7 @@ schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-investment"
-theme_colour: "#141414"
+theme_colour: "#0c2343"
 base_path: "/investment/"
 label_menu: "Menu"
 language: "fr-FR"
@@ -76,7 +76,7 @@ aux assistants d'IA ce que contient le site.
 
 [Skeletonic](https://skeletonic.com/) fournit la feuille de style de base.
 Elle se charge en premier, puis les styles propres au thème posent la palette
-ivoire, noire et bordeaux, les titres à empattements et la mise en page de
+ivoire, bleu marine et laiton, les titres à empattements et la mise en page de
 chaque section.
 
 ## Vérifié à chaque construction

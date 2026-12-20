@@ -16,7 +16,7 @@ schema: "page"
 copyright_year: "2026"
 form_origin: "https://example.com"
 theme_style: "style-investment"
-theme_colour: "#141414"
+theme_colour: "#0c2343"
 base_path: "/investment/"
 label_menu: "Menu"
 language: "fr-FR"
@@ -75,7 +75,7 @@ reprend les deux, pour que personne n'ait à remonter en haut de la page.
 
 ## La fiche de critères
 
-Plutôt qu'une image abstraite, l'en-tête présente les critères
+Juste après les chiffres clés, la page présente les critères
 d'investissement sous forme de tableau court : valeur d'entreprise, fonds
 propres investis, type de participation, régions et durée de détention.
 C'est la synthèse que les conseils demandent en premier, et un vrai texte que
@@ -92,15 +92,20 @@ d'exemple, à remplacer par votre statut réglementaire et vos avertissements.
 
 ## Conception
 
-Papier ivoire, encre presque noire et une seule couleur d'accent bordeaux ;
-des titres à empattements en trois tailles ; une largeur de contenu de
-1 068 pixels et une gouttière de 20 pixels. L'en-tête est opaque par défaut
+Papier ivoire, encre bleu marine et filets laiton, la palette d'un rapport
+annuel relié. Toutes les proportions viennent du nombre d'or : des
+espacements de 1 rem multiplié par les puissances de 1,618, des tailles de
+texte égales au corps de 17 pixels multiplié par les puissances de sa racine
+carrée, un interlignage de 1,618, et une largeur de contenu égale à la mesure
+de lecture multipliée par 1,618, partagée à 61,8 et 38,2 % quand la page a
+deux colonnes. L'en-tête est opaque par défaut
 et translucide seulement quand le navigateur le permet et que le lecteur n'a
 pas demandé moins de transparence. Les cartes montent légèrement à leur
 apparition, par simple transformation, et restent immobiles quand la
-réduction des animations est activée. La seule photographie, dans l'étude de
-cas, est servie en largeurs de 320 à 1 200 pixels, avec un recadrage dédié
-aux petits écrans.
+réduction des animations est activée. La photographie du Charging Bull, en
+tête de page, est servie en largeurs de 640 à 1 920 pixels, et celle de
+l'étude de cas de 320 à 1 200 pixels, avec un recadrage dédié aux petits
+écrans.
 
 ## Accessible par conception
 

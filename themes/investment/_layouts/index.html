@@ -11,17 +11,10 @@
         <a class="hv-btn hv-btn-quiet" href="{{locale_path}}#contact">{{hero_cta_investors}}</a>
       </div>
     </div>
-    <aside class="hv-sheet" aria-labelledby="sheet-heading">
-      <div class="hv-sheet-head"><h2 id="sheet-heading">{{sheet_title}}</h2><span class="hv-tag">{{label_sample}}</span></div>
-      <dl>
-        <div><dt>{{sh1_label}}</dt><dd>{{sh1_value}}</dd></div>
-        <div><dt>{{sh2_label}}</dt><dd>{{sh2_value}}</dd></div>
-        <div><dt>{{sh3_label}}</dt><dd>{{sh3_value}}</dd></div>
-        <div><dt>{{sh4_label}}</dt><dd>{{sh4_value}}</dd></div>
-        <div><dt>{{sh5_label}}</dt><dd>{{sh5_value}}</dd></div>
-      </dl>
-      <p class="hv-note">{{sheet_note}}</p>
-    </aside>
+    <figure class="hv-photo">
+      <picture><img src="{{site_path}}images/usa-2661656-1200.webp" srcset="{{site_path}}images/usa-2661656-640.webp 640w, {{site_path}}images/usa-2661656-1200.webp 1200w, {{site_path}}images/usa-2661656-1920.webp 1920w" sizes="(max-width: 48rem) 100vw, 42rem" width="1200" height="742" alt="{{hero_photo_alt}}" fetchpriority="high"></picture>
+      <figcaption>{{hero_photo_caption}}</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -35,6 +28,23 @@
       <div><dt>{{f4_label}}</dt><dd>{{f4_value}}</dd></div>
     </dl>
     <p class="hv-note">{{figures_note}}</p>
+  </div>
+</section>
+
+<section class="hv-band hv-criteria" id="criteria" aria-labelledby="criteria-heading">
+  <div class="hv-wrap hv-split">
+    <header class="hv-head"><p class="hv-eyebrow">{{criteria_kicker}}</p><h2 id="criteria-heading">{{sheet_title}}</h2><p class="hv-lead">{{criteria_lead}}</p></header>
+    <div class="hv-sheet">
+      <div class="hv-sheet-head"><span class="hv-tag">{{label_sample}}</span></div>
+      <dl>
+        <div><dt>{{sh1_label}}</dt><dd>{{sh1_value}}</dd></div>
+        <div><dt>{{sh2_label}}</dt><dd>{{sh2_value}}</dd></div>
+        <div><dt>{{sh3_label}}</dt><dd>{{sh3_value}}</dd></div>
+        <div><dt>{{sh4_label}}</dt><dd>{{sh4_value}}</dd></div>
+        <div><dt>{{sh5_label}}</dt><dd>{{sh5_value}}</dd></div>
+      </dl>
+      <p class="hv-note">{{sheet_note}}</p>
+    </div>
   </div>
 </section>
 
@@ -74,7 +84,7 @@
       <li class="hv-company hv-reveal"><div class="hv-company-top"><span class="hv-tag">{{label_sample_company}}</span><span class="hv-sector">{{co6_sector}}</span></div><h3>{{co6_name}}</h3><p>{{co6_text}}</p><dl><div><dt>{{label_invested}}</dt><dd>{{co6_year}}</dd></div><div><dt>{{label_status}}</dt><dd>{{co6_status}}</dd></div></dl></li>
     </ul>
     <article class="hv-case" aria-labelledby="case-heading">
-      <picture><source media="(max-width: 64rem)" srcset="{{site_path}}images/architecture-m320.webp 320w, {{site_path}}images/architecture-m480.webp 480w, {{site_path}}images/architecture-m640.webp 640w, {{site_path}}images/architecture-m768.webp 768w" sizes="100vw"><img src="{{site_path}}images/architecture-640.webp" srcset="{{site_path}}images/architecture-320.webp 320w, {{site_path}}images/architecture-480.webp 480w, {{site_path}}images/architecture-640.webp 640w, {{site_path}}images/architecture-768.webp 768w, {{site_path}}images/architecture-960.webp 960w, {{site_path}}images/architecture.webp 1200w" sizes="(max-width: 64rem) 100vw, 534px" width="1200" height="1500" alt="{{architecture_alt}}" loading="lazy"></picture>
+      <picture><source media="(max-width: 64rem)" srcset="{{site_path}}images/architecture-m320.webp 320w, {{site_path}}images/architecture-m480.webp 480w, {{site_path}}images/architecture-m640.webp 640w, {{site_path}}images/architecture-m768.webp 768w" sizes="100vw"><img src="{{site_path}}images/architecture-640.webp" srcset="{{site_path}}images/architecture-320.webp 320w, {{site_path}}images/architecture-480.webp 480w, {{site_path}}images/architecture-640.webp 640w, {{site_path}}images/architecture-768.webp 768w, {{site_path}}images/architecture-960.webp 960w, {{site_path}}images/architecture.webp 1200w" sizes="(max-width: 64rem) 100vw, 410px" width="1200" height="1500" alt="{{architecture_alt}}" loading="lazy"></picture>
       <div class="hv-case-body">
         <span class="hv-tag">{{case_kicker}}</span>
         <h3 id="case-heading">{{case_title}}</h3>
