@@ -162,8 +162,6 @@ kai_brand_digital_creative_direction: "Marque · Numérique · Direction créati
 kai_london_worldwide_2: "Londres · International"
 translation_key: "home"
 label_skip: "Aller au contenu principal"
-label_credit: "Conçu à Londres. Construit avec"
-label_and: "et"
 label_demo_content: "Contenu de démonstration."
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"

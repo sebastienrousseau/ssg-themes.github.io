@@ -39,8 +39,6 @@ en_current: ' aria-current="true"'
 fr_current: ""
 translation_key: "about"
 label_skip: "Skip to main content"
-label_credit: "Made in London. Built with"
-label_and: "and"
 label_demo_content: "Demonstration content."
 label_theme_light: "Light"
 label_theme_dark: "Dark"
