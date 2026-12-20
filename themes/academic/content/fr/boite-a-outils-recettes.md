@@ -3,10 +3,10 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Recettes d'Example Toolkit : exemples courts | Academic"
-name: "Example Toolkit : recettes"
+title: "Recettes d'Example Toolkit : exemples courts | Academic"
+name: "Example Toolkit : recettes"
 subtitle: "De courts exemples à copier."
-description: "De courtes recettes à copier pour Example Toolkit : vérifier un dossier avant une version, convertir un lot, expliquer les erreurs du dernier passage."
+description: "De courtes recettes à copier pour Example Toolkit : vérifier un dossier avant une version, convertir un lot, expliquer les erreurs du dernier passage."
 layout: "story"
 permalink: "https://example.com/fr/boite-a-outils-recettes/"
 url: "https://example.com/academic/fr/boite-a-outils-recettes/"
@@ -33,14 +33,14 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/boite-a-outils-recettes/rss.xml"
 item_guid: "https://example.com/fr/boite-a-outils-recettes/rss.xml"
 item_link: "https://example.com/fr/boite-a-outils-recettes/rss.xml"
-item_title: "Recettes d'Example Toolkit : exemples courts | Academic"
-item_description: "De courtes recettes à copier pour Example Toolkit : vérifier un dossier avant une version, convertir un lot, expliquer les erreurs du dernier passage."
+item_title: "Recettes d'Example Toolkit : exemples courts | Academic"
+item_description: "De courtes recettes à copier pour Example Toolkit : vérifier un dossier avant une version, convertir un lot, expliquer les erreurs du dernier passage."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
-apple-mobile-web-app-title: "Example Toolkit : recettes"
-twitter_title: "Recettes d'Example Toolkit : exemples courts | Academic"
-twitter_description: "De courtes recettes à copier pour Example Toolkit : vérifier un dossier avant une version, convertir un lot, expliquer les erreurs du dernier passage."
+apple-mobile-web-app-title: "Example Toolkit : recettes"
+twitter_title: "Recettes d'Example Toolkit : exemples courts | Academic"
+twitter_description: "De courtes recettes à copier pour Example Toolkit : vérifier un dossier avant une version, convertir un lot, expliquer les erreurs du dernier passage."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/boite-a-outils-recettes/"
@@ -130,7 +130,7 @@ twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
 author_location: "Remote"
-thanks: "Thanks for reading!"
+thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
@@ -157,7 +157,7 @@ ui_subscribe: 'S’abonner'
 ui_social_links: 'Réseaux sociaux'
 footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
 footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
-ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
 ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
 ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
 ui_signatures: 'Vérifier les signatures'

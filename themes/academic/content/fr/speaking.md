@@ -137,7 +137,7 @@ twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
 author_location: "Remote"
-thanks: "Thanks for reading!"
+thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
@@ -164,7 +164,7 @@ ui_subscribe: 'S’abonner'
 ui_social_links: 'Réseaux sociaux'
 footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
 footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
-ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
 ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
 ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
 ui_signatures: 'Vérifier les signatures'
@@ -186,8 +186,8 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <span class="spk-eyebrow">Conférences · Ateliers · Cours invités</span>
 <h1>Logiciels de recherche et normes ouvertes, expliqués simplement.</h1>
 <p class="spk-lede">Nora Valcourt est une chercheuse indépendante fictive. Ses conférences montrent aux chercheurs, ingénieurs et étudiants comment décrire ce que fait un système, lire une norme sans s’y perdre et tenir un registre que d’autres peuvent vérifier.</p>
-<div class="spk-cta-row"><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594;</span></a><a href="#spk-keynotes" class="spk-btn spk-btn-ghost">Découvrir les conférences</a></div>
-<p class="spk-press-nudge">Vous écrivez sur les logiciels de recherche ? <a href="#spk-media" class="spk-textlink">Demander un éclairage <span aria-hidden="true">&#8594;</span></a></p>
+<div class="spk-cta-row"><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594 ;</span></a><a href="#spk-keynotes" class="spk-btn spk-btn-ghost">Découvrir les conférences</a></div>
+<p class="spk-press-nudge">Vous écrivez sur les logiciels de recherche ? <a href="#spk-media" class="spk-textlink">Demander un éclairage <span aria-hidden="true">&#8594 ;</span></a></p>
 <p class="spk-microproof"><strong>12+</strong> années de recherche et d’écriture · <strong>14</strong> conférences et ateliers · <strong>Français</strong> et anglais (chiffres d’exemple)</p>
 </div>
 <div class="spk-hero-photo"><img src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-1200.webp" class="spk-photo-left" alt="Portrait d’exemple : une chercheuse souriante devant un tableau couvert de notes." width="440" height="550" fetchpriority="high" decoding="async" /></div>
@@ -209,7 +209,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <article class="spk-talk"><div class="spk-flag">Disponible</div><h3>Lire une norme sans s’y perdre</h3><p class="spk-desc">Un atelier d’une demi-journée qui traduit une spécification, comme <span class="spk-mono">ISO 8601</span>, en liste de contrôle avec un exemple conforme et un exemple non conforme par exigence.</p><p class="spk-outcome"><b>Vous repartez avec :</b> une liste de contrôle testée pour la norme que votre équipe utilise le plus.</p><div class="spk-talk-foot"><div class="spk-audience">Pour : équipes de données et contributeurs aux normes</div></div></article>
 <article class="spk-talk"><div class="spk-flag">Disponible</div><h3>Petites notes, longues archives</h3><p class="spk-desc">Pourquoi une note datée et sourcée survit à l’essai qui ne paraît jamais, et comment tenir un <span class="spk-mono">CHANGELOG</span> de vos propres recherches.</p><p class="spk-outcome"><b>Vous repartez avec :</b> une routine hebdomadaire de prise de notes et un vocabulaire d’étiquettes.</p><div class="spk-talk-foot"><div class="spk-audience">Pour : doctorants et jeunes chercheurs</div></div></article>
 <article class="spk-talk"><div class="spk-flag spk-flag-new">Nouveau en 2026</div><h3>Enseigner l’analyse reproductible en un semestre</h3><p class="spk-desc">Un cours invité sur ce que dix semaines de travaux pratiques peuvent couvrir, des bases de <span class="spk-mono">git</span> à un rapport entièrement réexécutable.</p><p class="spk-outcome"><b>Vous repartez avec :</b> un programme d’exemple et trois exercices notés.</p><div class="spk-talk-foot"><div class="spk-audience">Pour : enseignants et responsables de cours</div></div></article>
-<article class="spk-talk spk-talk-cta"><h3>Besoin d’une conférence adaptée à votre domaine ?</h3><p class="spk-desc">Chaque conférence peut être adaptée à votre discipline, à vos outils et au temps dont vous disposez.</p><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Discuter d’une conférence sur mesure <span class="spk-arw" aria-hidden="true">&#8594;</span></a></article>
+<article class="spk-talk spk-talk-cta"><h3>Besoin d’une conférence adaptée à votre domaine ?</h3><p class="spk-desc">Chaque conférence peut être adaptée à votre discipline, à vos outils et au temps dont vous disposez.</p><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Discuter d’une conférence sur mesure <span class="spk-arw" aria-hidden="true">&#8594 ;</span></a></article>
 </div></div></section>
 
 <section id="spk-work"><div class="spk-wrap"><div class="spk-head spk-center"><span class="spk-eyebrow">Pour les organisateurs</span><h2>La façon de travailler de Nora.</h2></div>
@@ -247,9 +247,9 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 </div></div></section>
 
 <section id="spk-book"><div class="spk-wrap"><div class="spk-booking-grid">
-<div class="spk-book-intro"><span class="spk-eyebrow">Réserver une conférence</span><h2>Accueillez-la dans votre salle.</h2><p class="spk-lede">Parlez à Nora de votre événement : le public, la date et ce que les participants devront savoir faire ensuite.</p><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594;</span></a></div>
+<div class="spk-book-intro"><span class="spk-eyebrow">Réserver une conférence</span><h2>Accueillez-la dans votre salle.</h2><p class="spk-lede">Parlez à Nora de votre événement : le public, la date et ce que les participants devront savoir faire ensuite.</p><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594 ;</span></a></div>
 <aside class="spk-book-aside"><span class="spk-eyebrow">En bref</span><h3>En direct, sans agence intermédiaire.</h3><p>Vous échangez avec l’intervenante, ce qui rend questions et changements rapides.</p><span class="spk-avail"><span class="spk-dot spk-dot-static"></span>Réservations ouvertes (exemple)</span><ul class="spk-aside-list"><li><span>Délai de réponse</span><b>2 jours ouvrés</b></li><li><span>Formats</span><b>Conférence · Atelier · Cours</b></li><li><span>Langues</span><b>Français · Anglais</b></li><li><span>Modalités</span><b>Présentiel · À distance</b></li></ul></aside>
 </div></div></section>
 
-<section class="spk-band spk-finalcta"><div class="spk-wrap"><h2>Prête quand votre public l’est.</h2><p class="spk-lede">Conférences, ateliers et cours invités sur les logiciels de recherche, les normes ouvertes et la rédaction technique.</p><div class="spk-cta-row"><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594;</span></a><a href="#spk-media" class="spk-btn spk-btn-ghost">Demander un éclairage</a></div></div></section>
+<section class="spk-band spk-finalcta"><div class="spk-wrap"><h2>Prête quand votre public l’est.</h2><p class="spk-lede">Conférences, ateliers et cours invités sur les logiciels de recherche, les normes ouvertes et la rédaction technique.</p><div class="spk-cta-row"><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594 ;</span></a><a href="#spk-media" class="spk-btn spk-btn-ghost">Demander un éclairage</a></div></div></section>
 </div>

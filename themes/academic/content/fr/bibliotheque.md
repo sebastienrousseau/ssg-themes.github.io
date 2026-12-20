@@ -130,7 +130,7 @@ twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
 author_location: "Remote"
-thanks: "Thanks for reading!"
+thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
@@ -157,7 +157,7 @@ ui_subscribe: 'S’abonner'
 ui_social_links: 'Réseaux sociaux'
 footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
 footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
-ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
 ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
 ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
 ui_signatures: 'Vérifier les signatures'
@@ -180,10 +180,10 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <div class="books-shelf">
 <article class="book book-no-cover">
 <div class="book-body">
-<p class="book-eyebrow">À LA UNE &middot; RAPPORT D’EXEMPLE</p>
+<p class="book-eyebrow">À LA UNE &middot ; RAPPORT D’EXEMPLE</p>
 <h2 class="book-title"><a href="/fr/recherche/index.html" title="Toute la recherche">Écrire ce que fait un système : documenter le comportement des logiciels de recherche</a></h2>
 <p class="book-meta">Un court rapport pour les ingénieurs en logiciels de recherche et leurs relecteurs.</p>
-<p class="book-meta book-meta-faint">Anglais &middot; PDF &middot; 24 pages &middot; Fichier d’exemple</p>
+<p class="book-meta book-meta-faint">Anglais &middot ; PDF &middot ; 24 pages &middot ; Fichier d’exemple</p>
 <p class="book-excerpt">Quoi écrire sur le comportement d’un outil, où le conserver et comment un relecteur confronte chaque affirmation au code.</p>
 <p class="book-actions"><a class="pill primary no-chev" href="/fr/recherche/index.html">Lire le résumé</a> <a class="pill ghost no-chev" href="/fr/publications/index.html">Toutes les publications</a></p>
 </div>

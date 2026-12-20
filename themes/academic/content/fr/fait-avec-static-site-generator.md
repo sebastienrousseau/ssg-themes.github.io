@@ -6,7 +6,7 @@
 title: "Fait avec Static Site Generator | Academic"
 name: "Construit avec Static Site Generator et Academic"
 subtitle: "Comment ce site est construit."
-description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
+description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
 layout: "link"
 permalink: "https://example.com/fr/fait-avec-static-site-generator/"
 url: "https://example.com/academic/fr/fait-avec-static-site-generator/"
@@ -34,13 +34,13 @@ atom_link: "https://example.com/fr/fait-avec-static-site-generator/rss.xml"
 item_guid: "https://example.com/fr/fait-avec-static-site-generator/rss.xml"
 item_link: "https://example.com/fr/fait-avec-static-site-generator/rss.xml"
 item_title: "Fait avec Static Site Generator | Academic"
-item_description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
+item_description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Fait avec Static Site Generator"
 twitter_title: "Fait avec Static Site Generator | Academic"
-twitter_description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
+twitter_description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/fait-avec-static-site-generator/"
@@ -130,7 +130,7 @@ twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
 author_location: "Remote"
-thanks: "Thanks for reading!"
+thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
@@ -157,7 +157,7 @@ ui_subscribe: 'S’abonner'
 ui_social_links: 'Réseaux sociaux'
 footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
 footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
-ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
 ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
 ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
 ui_signatures: 'Vérifier les signatures'
@@ -179,15 +179,15 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 
 ## Comment ce site est construit
 
-Les essais, articles, conférences et listes de lecture sont écrits en Markdown avec un en-tête. [Static Site Generator](https://static-site-generator.com/), écrit en Rust, les compile avec le thème Academic en HTML, CSS et un peu de JavaScript, puis rédige les flux, le plan du site et le JSON-LD qui décrit chaque page. Le générateur est libre : son code est sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).
+Les essais, articles, conférences et listes de lecture sont écrits en Markdown avec un en-tête. [Static Site Generator](https://static-site-generator.com/), écrit en Rust, les compile avec le thème Academic en HTML, CSS et un peu de JavaScript, puis rédige les flux, le plan du site et le JSON-LD qui décrit chaque page. Le générateur est libre : son code est sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 ## La couche de style
 
-[Skeletonic](https://skeletonic.com/) est chargé en premier et fournit la remise à zéro, la grille et l'échelle typographique ; la feuille de style Academic y ajoute l'allure éditoriale et les variables des modes clair et sombre.
+[Skeletonic](https://skeletonic.com/) est chargé en premier et fournit la remise à zéro, la grille et l'échelle typographique ; la feuille de style Academic y ajoute l'allure éditoriale et les variables des modes clair et sombre.
 
 ## Ce que reçoit le navigateur
 
-Les gabarits ne contiennent aucune balise de mesure d'audience. Une politique de sécurité du contenu stricte limite les scripts, les cadres et les connexions à ce site et aux quelques origines qu'un site déclare dans son en-tête ; le bloc JSON-LD est prévu pour n'être autorisé que par son empreinte.
+Les gabarits ne contiennent aucune balise de mesure d'audience. Une politique de sécurité du contenu stricte limite les scripts, les cadres et les connexions à ce site et aux quelques origines qu'un site déclare dans son en-tête ; le bloc JSON-LD est prévu pour n'être autorisé que par son empreinte.
 
 ## Reprendre le thème
 

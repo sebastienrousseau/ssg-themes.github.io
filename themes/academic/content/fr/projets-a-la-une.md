@@ -3,10 +3,10 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Projet à la une : une courte étude de cas | Academic"
-name: "Projet à la une : une courte étude de cas"
+title: "Projet à la une : une courte étude de cas | Academic"
+name: "Projet à la une : une courte étude de cas"
 subtitle: "Un projet, raconté comme une courte étude de cas."
-description: "Un projet de Nora Valcourt raconté en peu de mots : une équipe incapable de distinguer les fichiers valides, un petit vérificateur, et le résultat."
+description: "Un projet de Nora Valcourt raconté en peu de mots : une équipe incapable de distinguer les fichiers valides, un petit vérificateur, et le résultat."
 layout: "story"
 permalink: "https://example.com/fr/projets-a-la-une/"
 url: "https://example.com/academic/fr/projets-a-la-une/"
@@ -33,14 +33,14 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/projets-a-la-une/rss.xml"
 item_guid: "https://example.com/fr/projets-a-la-une/rss.xml"
 item_link: "https://example.com/fr/projets-a-la-une/rss.xml"
-item_title: "Projet à la une : une courte étude de cas | Academic"
-item_description: "Un projet de Nora Valcourt raconté en peu de mots : une équipe incapable de distinguer les fichiers valides, un petit vérificateur, et le résultat."
+item_title: "Projet à la une : une courte étude de cas | Academic"
+item_description: "Un projet de Nora Valcourt raconté en peu de mots : une équipe incapable de distinguer les fichiers valides, un petit vérificateur, et le résultat."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Projet à la une"
-twitter_title: "Projet à la une : une courte étude de cas | Academic"
-twitter_description: "Un projet de Nora Valcourt raconté en peu de mots : une équipe incapable de distinguer les fichiers valides, un petit vérificateur, et le résultat."
+twitter_title: "Projet à la une : une courte étude de cas | Academic"
+twitter_description: "Un projet de Nora Valcourt raconté en peu de mots : une équipe incapable de distinguer les fichiers valides, un petit vérificateur, et le résultat."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/projets-a-la-une/"
@@ -130,7 +130,7 @@ twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
 author_location: "Remote"
-thanks: "Thanks for reading!"
+thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
@@ -157,7 +157,7 @@ ui_subscribe: 'S’abonner'
 ui_social_links: 'Réseaux sociaux'
 footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
 footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
-ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
 ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
 ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
 ui_signatures: 'Vérifier les signatures'
