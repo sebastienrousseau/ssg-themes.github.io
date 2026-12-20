@@ -1,7 +1,7 @@
 ---
 name: "Your Studio"
 short_name: "Your Studio"
-title: "Privacy Policy | Your Studio"
+title: "Privacy Policy | How Your Studio Handles Your Data"
 description: "How this website handles your data: no cookies and no analytics, the hosting provider, and the contact form, which sends your message to us."
 author: "Your Studio"
 date: "2026-01-15"
