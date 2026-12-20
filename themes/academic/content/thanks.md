@@ -4,7 +4,7 @@
 # figure here is fictional; replace them with your own.
 
 title: "Thank you: your message is on its way | Academic"
-name: 'Nora Valcourt'
+name: 'Thank you from Nora Valcourt'
 subtitle: 'Thank you for getting in touch!'
 description: "Shown after the contact form is sent: a reply usually follows within a few working days, with three places to read in the meantime."
 layout: "thank-you"

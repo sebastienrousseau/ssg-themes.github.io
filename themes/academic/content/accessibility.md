@@ -4,7 +4,7 @@
 # figure here is fictional; replace them with your own.
 
 title: "Accessibility statement | Academic"
-name: 'Accessibility statement'
+name: 'Accessibility on this site'
 subtitle: 'Dedicated to a site that everyone can read and use.'
 description: "How Nora Valcourt's sample site works for every reader: WCAG 2.2 AA with AAA text contrast, a skip link, keyboard menus and 44-pixel targets."
 layout: "link"

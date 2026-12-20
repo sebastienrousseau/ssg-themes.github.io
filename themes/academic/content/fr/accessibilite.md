@@ -4,7 +4,7 @@
 # figure here is fictional; replace them with your own.
 
 title: "Déclaration d'accessibilité | Academic"
-name: 'Déclaration d''accessibilité'
+name: 'L’accessibilité de ce site'
 subtitle: 'Pour un site que chacun peut lire et utiliser.'
 description: "Comment le site d'exemple de Nora Valcourt sert chaque lecteur : WCAG 2.2 AA, contraste AAA du texte, lien d'évitement, menus au clavier, cibles de 44 px."
 layout: "link"
