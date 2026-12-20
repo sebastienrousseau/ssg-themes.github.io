@@ -1,5 +1,209 @@
 {{#extends "base"}}
 {{#block "main"}}
+{{#if install_command}}
+<!--
+  Command-line tool home. Rendered when the page sets install_command; a
+  site that does not set it keeps the earlier product home in the else
+  branch, unchanged. Order follows developer CLI sites: the install line
+  and a real run first, then the five jobs in workflow order, the safety
+  model shown as output, the latest release, the docs, requirements,
+  questions and a closing install line.
+-->
+<section class="sh-hero" aria-labelledby="hero-heading">
+  <div class="sh-wrap sh-hero-grid">
+    <div class="sh-hero-copy">
+      <p class="sh-news"><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}changelog/"><span class="sh-news-tag">{{release_version}}</span> <span>{{release_note}}</span></a></p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="sh-lead">{{lead}}</p>
+      <div class="sh-install" data-tabs>
+        <div class="sh-tabs" role="tablist" aria-label="{{install_label}}" hidden>
+          <button class="sh-tab" type="button" role="tab" id="install-tab-1" aria-controls="install-1" aria-selected="true">{{install_1_label}}</button>
+          <button class="sh-tab" type="button" role="tab" id="install-tab-2" aria-controls="install-2" aria-selected="false" tabindex="-1">{{install_2_label}}</button>
+          <button class="sh-tab" type="button" role="tab" id="install-tab-3" aria-controls="install-3" aria-selected="false" tabindex="-1">{{install_3_label}}</button>
+        </div>
+        <div class="sh-panel" id="install-1" role="tabpanel" aria-labelledby="install-tab-1">
+          <p class="sh-panel-name">{{install_1_label}}</p>
+          <div class="sh-cmd">
+            <code id="install-cmd-1"><span class="sh-prompt" aria-hidden="true">$ </span>{{install_command}}</code>
+            <button class="sh-copy" type="button" data-copy="install-cmd-1" data-copied="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}" hidden>{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}<span class="visually-hidden">: {{install_1_label}}</span></button>
+          </div>
+        </div>
+        <div class="sh-panel" id="install-2" role="tabpanel" aria-labelledby="install-tab-2">
+          <p class="sh-panel-name">{{install_2_label}}</p>
+          <div class="sh-cmd">
+            <code id="install-cmd-2"><span class="sh-prompt" aria-hidden="true">$ </span>{{install_2_command}}</code>
+            <button class="sh-copy" type="button" data-copy="install-cmd-2" data-copied="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}" hidden>{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}<span class="visually-hidden">: {{install_2_label}}</span></button>
+          </div>
+        </div>
+        <div class="sh-panel" id="install-3" role="tabpanel" aria-labelledby="install-tab-3">
+          <p class="sh-panel-name">{{install_3_label}}</p>
+          <div class="sh-cmd">
+            <code id="install-cmd-3"><span class="sh-prompt" aria-hidden="true">$ </span>{{install_3_command}}</code>
+            <button class="sh-copy" type="button" data-copy="install-cmd-3" data-copied="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}" hidden>{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}<span class="visually-hidden">: {{install_3_label}}</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="cta-row sh-ctas">
+        <a class="btn sh-btn-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{install_cta}}</a>
+        <a class="btn sh-btn-secondary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}documentation/">{{docs_cta}}</a>
+      </div>
+      <p class="sh-facts">{{hero_facts}}</p>
+    </div>
+    <figure class="sh-term sh-term-hero">
+      <div class="sh-term-bar"><span class="sh-dots" aria-hidden="true"><span></span><span></span><span></span></span><span class="sh-term-title">{{term_title}}</span></div>
+      <pre class="sh-term-body"><code>{{!term_html}}</code></pre>
+      <figcaption class="sh-term-caption">{{term_caption}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sh-band" id="jobs" aria-labelledby="jobs-heading">
+  <div class="sh-wrap">
+    <header class="sh-head">
+      <h2 id="jobs-heading">{{jobs_heading}}</h2>
+      <p class="sh-sub">{{jobs_lead}}</p>
+    </header>
+    <ol class="sh-bento" role="list">
+      <li class="sh-tile sh-tile-wide reveal">
+        <span class="sh-tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M12 3v12" /><polyline points="7 10 12 15 17 10" /><path d="M5 21h14" /></svg></span>
+        <p class="sh-verb">{{job_1_verb}}</p>
+        <h3>{{job_1_title}}</h3>
+        <p>{{job_1_text}}</p>
+        <p class="sh-cmdline"><code>{{job_1_code}}</code></p>
+        <pre class="sh-tree"><code>{{!job_1_out}}</code></pre>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_1_path}}">{{job_1_link}}</a>
+      </li>
+      <li class="sh-tile  reveal">
+        <span class="sh-tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polyline points="23 4 23 10 17 10" /><polyline points="1 20 1 14 7 14" /><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15" /></svg></span>
+        <p class="sh-verb">{{job_2_verb}}</p>
+        <h3>{{job_2_title}}</h3>
+        <p>{{job_2_text}}</p>
+        <p class="sh-cmdline"><code>{{job_2_code}}</code></p>
+        <pre class="sh-tree"><code>{{!job_2_out}}</code></pre>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_2_path}}">{{job_2_link}}</a>
+      </li>
+      <li class="sh-tile  reveal">
+        <span class="sh-tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><polyline points="4 17 10 11 4 5" /><line x1="12" y1="19" x2="20" y2="19" /></svg></span>
+        <p class="sh-verb">{{job_3_verb}}</p>
+        <h3>{{job_3_title}}</h3>
+        <p>{{job_3_text}}</p>
+        <p class="sh-cmdline"><code>{{job_3_code}}</code></p>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_3_path}}">{{job_3_link}}</a>
+      </li>
+      <li class="sh-tile  reveal">
+        <span class="sh-tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="18" cy="5" r="3" /><circle cx="6" cy="12" r="3" /><circle cx="18" cy="19" r="3" /><line x1="8.59" y1="13.51" x2="15.42" y2="17.49" /><line x1="15.41" y1="6.51" x2="8.59" y2="10.49" /></svg></span>
+        <p class="sh-verb">{{job_4_verb}}</p>
+        <h3>{{job_4_title}}</h3>
+        <p>{{job_4_text}}</p>
+        <p class="sh-cmdline"><code>{{job_4_code}}</code></p>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_4_path}}">{{job_4_link}}</a>
+      </li>
+      <li class="sh-tile  reveal">
+        <span class="sh-tile-icon" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="4" y="4" width="16" height="16" rx="2" /><rect x="9" y="9" width="6" height="6" /><line x1="9" y1="1" x2="9" y2="4" /><line x1="15" y1="1" x2="15" y2="4" /><line x1="9" y1="20" x2="9" y2="23" /><line x1="15" y1="20" x2="15" y2="23" /></svg></span>
+        <p class="sh-verb">{{job_5_verb}}</p>
+        <h3>{{job_5_title}}</h3>
+        <p>{{job_5_text}}</p>
+        <p class="sh-cmdline"><code>{{job_5_code}}</code></p>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_5_path}}">{{job_5_link}}</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="sh-band sh-band-soft" id="safety" aria-labelledby="safety-heading">
+  <div class="sh-wrap sh-split">
+    <div class="sh-split-copy reveal">
+      <h2 id="safety-heading">{{safe_heading}}</h2>
+      <p class="sh-sub">{{safe_lead}}</p>
+      <ul class="sh-checks" role="list">
+        <li>{{safe_1}}</li>
+        <li>{{safe_2}}</li>
+        <li>{{safe_3}}</li>
+      </ul>
+      <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}security/">{{safe_link}}</a>
+    </div>
+    <figure class="sh-term reveal">
+      <div class="sh-term-bar"><span class="sh-dots" aria-hidden="true"><span></span><span></span><span></span></span><span class="sh-term-title">{{term_title}}</span></div>
+      <pre class="sh-term-body"><code>{{!safe_term_html}}</code></pre>
+      <figcaption class="sh-term-caption">{{safe_term_caption}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sh-band" id="release" aria-labelledby="release-heading">
+  <div class="sh-wrap">
+    <div class="sh-release reveal">
+      <div class="sh-release-meta">
+        <p class="sh-verb">{{release_label}}</p>
+        <h2 id="release-heading">{{release_version}}</h2>
+        <p><time datetime="{{release_date}}">{{release_date_label}}</time></p>
+      </div>
+      <div class="sh-release-notes">
+        <ul>
+          <li>{{release_1}}</li>
+          <li>{{release_2}}</li>
+          <li>{{release_3}}</li>
+        </ul>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}changelog/">{{release_link}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sh-band sh-band-soft" id="docs" aria-labelledby="docs-heading">
+  <div class="sh-wrap">
+    <header class="sh-head">
+      <h2 id="docs-heading">{{docs_heading}}</h2>
+      <p class="sh-sub">{{docs_lead}}</p>
+    </header>
+    <ul class="sh-docs" role="list">
+      <li><a class="sh-doc reveal" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{doc_1_path}}"><span class="sh-verb">{{doc_1_kind}}</span><span class="sh-doc-title">{{doc_1_title}}</span><span class="sh-doc-text">{{doc_1_text}}</span></a></li>
+      <li><a class="sh-doc reveal" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{doc_2_path}}"><span class="sh-verb">{{doc_2_kind}}</span><span class="sh-doc-title">{{doc_2_title}}</span><span class="sh-doc-text">{{doc_2_text}}</span></a></li>
+      <li><a class="sh-doc reveal" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{doc_3_path}}"><span class="sh-verb">{{doc_3_kind}}</span><span class="sh-doc-title">{{doc_3_title}}</span><span class="sh-doc-text">{{doc_3_text}}</span></a></li>
+      <li><a class="sh-doc reveal" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{doc_4_path}}"><span class="sh-verb">{{doc_4_kind}}</span><span class="sh-doc-title">{{doc_4_title}}</span><span class="sh-doc-text">{{doc_4_text}}</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sh-band" id="requirements" aria-labelledby="requirements-heading">
+  <div class="sh-wrap">
+    <header class="sh-head">
+      <h2 id="requirements-heading">{{req_heading}}</h2>
+      <p class="sh-sub">{{req_lead}}</p>
+    </header>
+    <dl class="sh-specs">
+      <div><dt>{{req_1_label}}</dt><dd>{{req_1_value}}</dd></div>
+      <div><dt>{{req_2_label}}</dt><dd>{{req_2_value}}</dd></div>
+      <div><dt>{{req_3_label}}</dt><dd>{{req_3_value}}</dd></div>
+      <div><dt>{{req_4_label}}</dt><dd>{{req_4_value}}</dd></div>
+      <div><dt>{{req_5_label}}</dt><dd>{{req_5_value}}</dd></div>
+      <div><dt>{{req_6_label}}</dt><dd>{{req_6_value}}</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sh-band sh-band-soft" id="questions" aria-labelledby="questions-heading">
+  <div class="sh-wrap sh-narrow">
+    <h2 id="questions-heading">{{faq_heading}}</h2>
+    <div class="prose sh-faq">{{!content}}</div>
+  </div>
+</section>
+
+<section class="sh-band sh-closing" aria-labelledby="closing-heading">
+  <div class="sh-wrap sh-narrow">
+    <h2 id="closing-heading">{{closing_heading}}</h2>
+    <p class="sh-sub">{{closing_lead}}</p>
+    <div class="sh-cmd sh-cmd-closing">
+      <code id="install-cmd-closing"><span class="sh-prompt" aria-hidden="true">$ </span>{{install_command}}</code>
+      <button class="sh-copy" type="button" data-copy="install-cmd-closing" data-copied="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}" hidden>{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}<span class="visually-hidden">: {{install_1_label}}</span></button>
+    </div>
+    <div class="cta-row sh-ctas">
+      <a class="btn sh-btn-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{install_cta}}</a>
+      <a class="btn sh-btn-secondary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}documentation/">{{docs_cta}}</a>
+    </div>
+  </div>
+</section>
+{{else}}
 <section class="cli-intro" aria-labelledby="hero-heading">
   <div class="container cli-layout">
     <div class="cli-copy">
@@ -230,4 +434,5 @@
     </div>
   </div>
 </section>
+{{/if}}
 {{/block}}

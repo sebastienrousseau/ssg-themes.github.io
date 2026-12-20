@@ -92,6 +92,9 @@ footer_doc_2_label: "Examples"
 footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the CLI theme."
+nav_install_label: "Install v2.4.0"
+nav_install_href: "getting-started/#install"
+app_price_currency: "GBP"
 ---
 <h2 id="many-repositories">You own hundreds of repositories</h2>
 

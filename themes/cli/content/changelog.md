@@ -2,7 +2,7 @@
 name: "Shoal"
 short_name: "Shoal"
 title: "Release notes for the repository tool | Shoal"
-description: "What changed in each release of Shoal, the sample repository tool, newest first: the MCP server, smart syncing and the first release."
+description: "What changed in each release of Shoal, the sample repository tool, newest first: v2.4.0 language support, the MCP server and the first release."
 keywords: "changelog, release notes"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,7 +13,7 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Changelog"
-headline: "Shoal release notes"
+headline: "Shoal changelog"
 lead: "Sample release notes, newest first."
 brand_name: "Shoal"
 brand_word: "Shoal"
@@ -91,17 +91,49 @@ footer_doc_2_label: "Examples"
 footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the CLI theme."
+nav_install_label: "Install v2.4.0"
+nav_install_href: "getting-started/#install"
+app_price_currency: "GBP"
+docs_nav: "true"
+cur_changelog: "true"
+crumb_label: "Changelog"
+edit_url: "https://example.com/source/edit/main/docs/changelog.md"
+issue_url: "https://example.com/source/issues/new"
+prev_href: "mcp-server/"
+prev_label: "MCP server"
 ---
-## Next release
+Sample release notes in the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
+format: newest first, with dates in ISO 8601.
 
-- `find` indexes two more languages.
-- `mirror` keeps repository descriptions.
+## Unreleased
 
-## Version 2.0
+### Added
+
+- `plan` prints the total size of the clones it would fetch.
+
+## [2.4.0] - 2026-12-08
+
+### Added
+
+- `find` indexes Rust and Python declarations.
+
+### Changed
+
+- `mirror` copies each repository's description.
+
+### Fixed
+
+- `sync` stops waiting for a host that has not answered within 30 seconds.
+
+## [2.0.0] - 2026-06-02
+
+### Added
 
 - The MCP server, read-only by default.
-- Smart syncing skips unchanged clones.
+- Smart syncing skips clones with nothing new pushed.
 
-## Version 1.0
+## [1.0.0] - 2025-11-10
 
-- First release: clone, sync and exec.
+### Added
+
+- First release: `clone`, `sync` and `exec`.

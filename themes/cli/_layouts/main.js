@@ -284,3 +284,100 @@
     }
   });
 })();
+
+/*
+ * Install tabs and copy buttons on the command-line home.
+ *
+ * Without scripting every install method is shown, one after another, and
+ * the copy buttons stay hidden: a button that cannot copy is never shown.
+ * With scripting the methods become an ARIA tab set (arrow keys, Home and
+ * End move between tabs) and each command gains a working copy button.
+ */
+(function () {
+  'use strict';
+
+  function ready(fn) {
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', fn, { once: true });
+    } else {
+      fn();
+    }
+  }
+
+  function setupTabs(box) {
+    var list = box.querySelector('[role="tablist"]');
+    if (!list) {
+      return;
+    }
+    var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
+    var select = function (tab, focus) {
+      tabs.forEach(function (other) {
+        var on = other === tab;
+        var panel = document.getElementById(other.getAttribute('aria-controls'));
+        other.setAttribute('aria-selected', String(on));
+        other.tabIndex = on ? 0 : -1;
+        if (panel) {
+          panel.hidden = !on;
+        }
+      });
+      if (focus) {
+        tab.focus();
+      }
+    };
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener('click', function () {
+        select(tab, false);
+      });
+      tab.addEventListener('keydown', function (event) {
+        var next = null;
+        if (event.key === 'ArrowRight') {
+          next = tabs[(i + 1) % tabs.length];
+        } else if (event.key === 'ArrowLeft') {
+          next = tabs[(i - 1 + tabs.length) % tabs.length];
+        } else if (event.key === 'Home') {
+          next = tabs[0];
+        } else if (event.key === 'End') {
+          next = tabs[tabs.length - 1];
+        }
+        if (next) {
+          event.preventDefault();
+          select(next, true);
+        }
+      });
+    });
+    list.hidden = false;
+    box.classList.add('is-tabbed');
+    select(tabs[0], false);
+  }
+
+  function commandText(code) {
+    var copy = code.cloneNode(true);
+    Array.prototype.forEach.call(copy.querySelectorAll('.sh-prompt'), function (el) {
+      el.remove();
+    });
+    return copy.textContent.trim();
+  }
+
+  function setupCopy(btn) {
+    var code = document.getElementById(btn.getAttribute('data-copy'));
+    if (!code || !navigator.clipboard) {
+      return;
+    }
+    var label = btn.firstChild ? btn.firstChild.nodeValue : '';
+    var done = btn.getAttribute('data-copied') || label;
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      navigator.clipboard.writeText(commandText(code)).then(function () {
+        btn.firstChild.nodeValue = done;
+        window.setTimeout(function () {
+          btn.firstChild.nodeValue = label;
+        }, 2000);
+      }, function () {});
+    });
+  }
+
+  ready(function () {
+    Array.prototype.forEach.call(document.querySelectorAll('[data-tabs]'), setupTabs);
+    Array.prototype.forEach.call(document.querySelectorAll('.sh-copy[data-copy]'), setupCopy);
+  });
+})();

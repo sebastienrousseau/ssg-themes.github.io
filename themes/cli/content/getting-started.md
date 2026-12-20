@@ -92,11 +92,41 @@ footer_doc_2_label: "Examples"
 footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the CLI theme."
+nav_install_label: "Install v2.4.0"
+nav_install_href: "getting-started/#install"
+app_price_currency: "GBP"
+docs_nav: "true"
+cur_start: "true"
+crumb_label: "Getting started"
+edit_url: "https://example.com/source/edit/main/docs/getting-started.md"
+issue_url: "https://example.com/source/issues/new"
+next_href: "examples/"
+next_label: "Examples"
 ---
-## 1. Install
+<h2 id="requirements">Requirements</h2>
+
+macOS 13 or later, Linux (glibc or musl) or Windows 10 or later, on x86-64
+or arm64. Shoal needs Git 2.30 or later and a token for each Git host you
+clone from.
+
+<h2 id="install">1. Install</h2>
+
+macOS and Linux:
 
 ```bash
 curl -fsSL https://example.com/install.sh | sh
+```
+
+Windows (PowerShell):
+
+```powershell
+irm https://example.com/install.ps1 | iex
+```
+
+Homebrew:
+
+```bash
+brew install example/tap/shoal
 ```
 
 ## 2. Authenticate

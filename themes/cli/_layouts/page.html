@@ -1,5 +1,55 @@
 {{#extends "base"}}
 {{#block "main"}}
+{{#if docs_nav}}
+<!--
+  Documentation page, when the page sets docs_nav: a section menu in
+  four groups (get started, guides, concepts, reference), breadcrumbs,
+  the article, a maintenance line and previous/next links. Other pages
+  keep the single-column article in the else branch.
+-->
+<div class="sh-docs-shell">
+  <div class="sh-wrap sh-docs-layout">
+    <nav class="sh-docs-nav" aria-label="{{#if label_docs_title}}{{label_docs_title}}{{else}}Documentation{{/if}}">
+        <p class="sh-docs-group">{{#if label_group_start}}{{label_group_start}}{{else}}Get started{{/if}}</p>
+        <ul>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/" {{#if cur_start}}aria-current="page"{{/if}}>{{#if label_getting_started}}{{label_getting_started}}{{else}}Getting started{{/if}}</a></li>
+        </ul>
+        <p class="sh-docs-group">{{#if label_group_guides}}{{label_group_guides}}{{else}}Guides{{/if}}</p>
+        <ul>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{footer_doc_2_path}}" {{#if cur_examples}}aria-current="page"{{/if}}>{{footer_doc_2_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{footer_doc_4_path}}" {{#if cur_benchmarks}}aria-current="page"{{/if}}>{{footer_doc_4_label}}</a></li>
+        </ul>
+        <p class="sh-docs-group">{{#if label_group_concepts}}{{label_group_concepts}}{{else}}Concepts{{/if}}</p>
+        <ul>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{footer_doc_3_path}}" {{#if cur_architecture}}aria-current="page"{{/if}}>{{footer_doc_3_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}security/" {{#if cur_security}}aria-current="page"{{/if}}>{{#if label_security}}{{label_security}}{{else}}Security{{/if}}</a></li>
+        </ul>
+        <p class="sh-docs-group">{{#if label_group_reference}}{{label_group_reference}}{{else}}Reference{{/if}}</p>
+        <ul>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{footer_doc_1_path}}" {{#if cur_reference}}aria-current="page"{{/if}}>{{footer_doc_1_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{footer_feature_5_path}}" {{#if cur_mcp}}aria-current="page"{{/if}}>{{footer_feature_5_label}}</a></li>
+          <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}changelog/" {{#if cur_changelog}}aria-current="page"{{/if}}>{{#if label_changelog}}{{label_changelog}}{{else}}Changelog{{/if}}</a></li>
+        </ul>
+    </nav>
+    <article class="sh-docs-article">
+      <nav class="sh-crumbs" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}"><ol><li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}">{{#if label_crumb_home}}{{label_crumb_home}}{{else}}Home{{/if}}</a></li><li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{#if label_docs}}{{label_docs}}{{else}}Docs{{/if}}</a></li><li><span aria-current="page">{{crumb_label}}</span></li></ol></nav>
+      <p class="eyebrow sh-docs-eyebrow">{{eyebrow}}</p>
+      <h1>{{headline}}</h1>
+      <p class="sh-sub">{{lead}}</p>
+      <div class="prose sh-docs-prose">{{!content}}</div>
+      <p class="sh-docs-meta">
+        <span>{{#if label_updated}}{{label_updated}}{{else}}Last updated{{/if}} <time datetime="{{date}}">{{date}}</time></span>
+        {{#if edit_url}}<a href="{{edit_url}}">{{#if label_edit}}{{label_edit}}{{else}}Edit this page{{/if}}</a>{{/if}}
+        {{#if issue_url}}<a href="{{issue_url}}">{{#if label_report}}{{label_report}}{{else}}Report a problem with this page{{/if}}</a>{{/if}}
+      </p>
+      <nav class="sh-pager" aria-label="{{#if label_pager}}{{label_pager}}{{else}}Previous and next pages{{/if}}">
+        {{#if prev_href}}<a class="sh-pager-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{prev_href}}" rel="prev"><span class="sh-pager-dir">{{#if label_prev}}{{label_prev}}{{else}}Previous{{/if}}</span> <span class="sh-pager-title">{{prev_label}}</span></a>{{/if}}
+        {{#if next_href}}<a class="sh-pager-link sh-pager-next" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{next_href}}" rel="next"><span class="sh-pager-dir">{{#if label_next}}{{label_next}}{{else}}Next{{/if}}</span> <span class="sh-pager-title">{{next_label}}</span></a>{{/if}}
+      </nav>
+    </article>
+  </div>
+</div>
+{{else}}
 <section class="page-hero">
   <div class="container hero-copy">
     <p class="eyebrow eyebrow-hero">{{eyebrow}}</p>
@@ -14,4 +64,5 @@
     {{!content}}
   </div>
 </article>
+{{/if}}
 {{/block}}
