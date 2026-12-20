@@ -2,14 +2,14 @@
 name: "Ondalo"
 short_name: "Ondalo"
 title: "Made with Static Site Generator | Ondalo"
-description: "How the Ondalo site is built: Static Site Generator, a contact form that needs no server code, and the gates every build of the theme passes."
-keywords: "static site generator, audio theme, colophon"
+description: "Ondalo's waveform pages, guides and contact form are built by Static Site Generator and styled with Skeletonic, with every script served locally."
+keywords: "static site generator, skeletonic, audio theme, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
-translation_key: "made-with-ssg"
+translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
@@ -80,11 +80,19 @@ copyright_holder: "Example Co"
 copyright_url: "https://example.com/"
 licence_note: "Sample content under the MIT licence."
 ---
+
 ## Built with SSG
 
 [Static Site Generator](https://static-site-generator.com/) (SSG), an
 open-source generator written in Rust, turns this site's Markdown into
-static HTML in English and French, with feeds and a sitemap.
+static HTML in English and French, with feeds and a sitemap. You can read
+its source in [the generator's GitHub repository](https://github.com/sebastienrousseau/static-site-generator).
+
+## Styled with Skeletonic
+
+The bento grid, the documentation pages and the contact form share
+[Skeletonic](https://skeletonic.com/), a compact CSS framework, under the
+Audio theme's own colours and type.
 
 ## Live waves and spectra
 
@@ -106,3 +114,5 @@ form submissions and no other.
 
 The theme is published only when its pages pass AAA contrast in light and
 dark, a link check, a structured data check and a page weight budget.
+Find it alongside the others in
+[the SSG themes gallery](https://themes.static-site-generator.com/).

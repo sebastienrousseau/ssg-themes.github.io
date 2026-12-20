@@ -1,15 +1,15 @@
 ---
 name: "Lattis"
 short_name: "Lattis"
-title: "How this cryptography site is built | Lattis"
-description: "The Lattis site is built by Static Site Generator from Markdown, with a strict content security policy and Subresource Integrity on every asset."
-keywords: "static site generator, ssg, colophon"
+title: "Made with Static Site Generator | Lattis"
+description: "Lattis's docs and contact form are rendered by Static Site Generator and styled with Skeletonic, under a strict CSP with Subresource Integrity on each asset."
+keywords: "static site generator, skeletonic, subresource integrity, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
-translation_key: "made-with-ssg"
+translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
@@ -61,13 +61,22 @@ footer_feature_5_label: "Secrets wiped on drop"
 footer_feature_6_anchor: "webassembly-and-no-std"
 footer_feature_6_label: "WebAssembly"
 ---
+
 ## The tooling
 
 Pages are Markdown files rendered by
 [Static Site Generator](https://static-site-generator.com/) (SSG), an
-open-source generator written in Rust, using the Cryptography theme.
+open-source generator written in Rust, using the Cryptography theme. Its
+source and releases are on
+[GitHub](https://github.com/sebastienrousseau/static-site-generator).
 Continuous integration builds and deploys each change; built files are not
 kept in the repository.
+
+## The styling
+
+Under the theme's own palette, the grid, buttons and form controls come
+from [Skeletonic](https://skeletonic.com/), a CSS framework served from
+this site like every other file.
 
 ## What protects the pages
 

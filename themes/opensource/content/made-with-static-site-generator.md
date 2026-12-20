@@ -1,9 +1,9 @@
 ---
 name: "Tamberly"
 short_name: "Tamberly"
-title: "Colophon: how the Tamberly site is built | Tamberly"
-description: "How the Tamberly site is built and published: Markdown pages, an open-source project theme for SSG, and the checks CI runs before each deploy."
-keywords: "colophon, static site, SSG"
+title: "Made with Static Site Generator | Tamberly"
+description: "Tamberly's install line, release notes and docs pages are built by Static Site Generator and styled with Skeletonic, then checked in CI before deploy."
+keywords: "static site generator, skeletonic, colophon"
 author: "SSG Theme Suite"
 date: "2026-10-26"
 news_publication_date: "2026-10-26"
@@ -48,12 +48,22 @@ copyright_holder: "The Tamberly maintainers"
 licence_note: "Tamberly is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
+
 ## What is it made from?
 
 Each page is a Markdown file with front matter, built by
-[SSG](https://static-site-generator.com/) with an open-source project
-theme. The social card image comes from cloudcdn.pro; everything else is
-served from the site's own origin.
+[Static Site Generator](https://static-site-generator.com/) (SSG) with an
+open-source project theme. The generator is itself an open-source Rust
+project; its issues and releases live in
+[its repository on GitHub](https://github.com/sebastienrousseau/static-site-generator). The social card image comes from
+cloudcdn.pro; everything else is served from the site's own origin.
+
+## Where does the styling come from?
+
+The install box, the badges, the docs section menu and the
+previous and next links are laid out with
+[Skeletonic](https://skeletonic.com/), a small CSS framework, under
+Tamberly's own colours.
 
 ## What runs before a deploy?
 
@@ -62,3 +72,8 @@ generator's quality gate and audit: structured data, links, metadata,
 accessibility, the content security policy and Subresource Integrity
 hashes. A failure stops the deployment, the same way `tamberly check` stops
 a release.
+
+## Can I use this theme?
+
+Yes. Tamberly is a sample project; the theme it dresses is listed in
+[the SSG themes gallery](https://themes.static-site-generator.com/).

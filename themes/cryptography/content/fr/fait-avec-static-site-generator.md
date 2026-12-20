@@ -1,15 +1,15 @@
 ---
 name: "Lattis"
 short_name: "Lattis"
-title: "Comment ce site de cryptographie est construit | Lattis"
-description: "Le site de Lattis est généré par Static Site Generator à partir de Markdown, avec une politique de sécurité stricte et Subresource Integrity partout."
-keywords: "static site generator, ssg, colophon"
+title: "Fait avec Static Site Generator | Lattis"
+description: "La documentation et le formulaire de Lattis sont générés par Static Site Generator et stylés avec Skeletonic, sous une CSP stricte et Subresource Integrity."
+keywords: "static site generator, skeletonic, subresource integrity, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
-translation_key: "made-with-ssg"
+translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
@@ -110,14 +110,24 @@ label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_code_example: "Exemple : un secret partagé en dix lignes de Rust"
 label_in_detail: "Lattis en détail"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
+
 ## Les outils
 
 Les pages sont des fichiers Markdown mis en forme par
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, avec le thème Cryptography. L'intégration
-continue génère et déploie chaque modification ; les fichiers produits ne
-sont pas gardés dans le dépôt.
+générateur libre écrit en Rust, avec le thème Cryptography. Ses sources et
+ses versions sont publiées sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).
+L'intégration continue génère et déploie chaque modification ; les
+fichiers produits ne sont pas gardés dans le dépôt.
+
+## La mise en forme
+
+Sous la palette propre au thème, la grille, les boutons et les champs de
+formulaire viennent de [Skeletonic](https://skeletonic.com/), un cadriciel
+CSS servi par ce site comme tous les autres fichiers.
 
 ## Ce qui protège les pages
 

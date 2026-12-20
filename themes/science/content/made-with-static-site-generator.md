@@ -1,15 +1,15 @@
 ---
 name: "Varilo"
 short_name: "Varilo"
-title: "How this random-number site is built | Varilo"
-description: "The Varilo website is Markdown turned into static pages by Static Site Generator, with contrast, link and metadata checks before each deploy."
-keywords: "static site generator, ssg, colophon"
+title: "Made with Static Site Generator | Varilo"
+description: "Varilo's plotted figure, MathML methods and BibTeX block are rendered by Static Site Generator and typeset on Skeletonic, checked before each deploy."
+keywords: "static site generator, skeletonic, scientific library, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
-translation_key: "made-with-ssg"
+translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
@@ -63,12 +63,21 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
+
 ## From Markdown to pages
 
 Each page starts as a Markdown file. [Static Site Generator](https://static-site-generator.com/)
 (SSG), a free generator written in Rust, renders it with the Science theme.
 A continuous-integration job builds and publishes the result, and the
-output folder is never committed to the repository.
+output folder is never committed to the repository. The generator's own
+code is in [its GitHub repository](https://github.com/sebastienrousseau/static-site-generator).
+
+## Figures, maths and layout
+
+The methods use MathML, which browsers render natively, and the home
+figure and notebook cells are plain HTML and SVG. The grid and type scale
+underneath come from [Skeletonic](https://skeletonic.com/), a lean CSS
+framework that the Science theme extends.
 
 ## The gate before publishing
 

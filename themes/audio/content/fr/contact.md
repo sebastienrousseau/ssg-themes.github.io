@@ -123,6 +123,8 @@ copyright_year: "2026"
 copyright_holder: "Example Co"
 copyright_url: "https://example.com/"
 licence_note: "Contenu d'exemple sous licence MIT."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 - **Bogues :** indiquez la commande en échec, le `ENGINE` choisi et le
   format audio. Ne collez jamais de clé d'API et n'envoyez pas

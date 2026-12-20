@@ -1,15 +1,15 @@
 ---
 name: "Ondalo"
 short_name: "Ondalo"
-title: "Réalisé avec Static Site Generator | Ondalo"
-description: "Comment le site Ondalo est construit : Static Site Generator, un formulaire de contact sans code serveur, et les contrôles de chaque construction."
-keywords: "static site generator, thème audio, colophon"
+title: "Fait avec Static Site Generator | Ondalo"
+description: "Les pages d'ondes, les guides et le formulaire d'Ondalo sont construits par Static Site Generator et stylés avec Skeletonic, scripts servis sur place."
+keywords: "static site generator, skeletonic, thème audio, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
-translation_key: "made-with-ssg"
+translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
@@ -122,12 +122,23 @@ copyright_year: "2026"
 copyright_holder: "Example Co"
 copyright_url: "https://example.com/"
 licence_note: "Contenu d'exemple sous licence MIT."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
+
 ## Construit avec SSG
 
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
 générateur libre écrit en Rust, transforme le Markdown de ce site en HTML
-statique, en anglais et en français, avec des flux et un plan du site.
+statique, en anglais et en français, avec des flux et un plan du site. Son
+code source est consultable dans
+[le dépôt GitHub du générateur](https://github.com/sebastienrousseau/static-site-generator).
+
+## Mis en forme avec Skeletonic
+
+La grille en mosaïque, les pages de documentation et le formulaire de
+contact partagent [Skeletonic](https://skeletonic.com/), un cadriciel CSS
+compact, sous les couleurs et la typographie propres au thème Audio.
 
 ## Des ondes et des spectres en direct
 
@@ -149,4 +160,5 @@ contenu autorise cette seule origine pour l'envoi de formulaires.
 
 Le thème n'est publié que si ses pages passent le contraste AAA en clair
 et en sombre, la vérification des liens, celle des données structurées et
-un budget de poids de page.
+un budget de poids de page. Retrouvez-le parmi les autres dans
+[la galerie de thèmes SSG](https://themes.static-site-generator.com/).

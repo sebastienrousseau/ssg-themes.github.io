@@ -1,15 +1,15 @@
 ---
 name: "Shoal"
 short_name: "Shoal"
-title: "Réalisé avec Static Site Generator | Shoal"
-description: "Comment le site Shoal est construit : Static Site Generator, des gabarits sans marque, et les contrôles lancés à chaque construction du thème."
-keywords: "static site generator, thème cli, colophon"
+title: "Fait avec Static Site Generator | Shoal"
+description: "La référence des commandes et les guides de Shoal sont compilés par Static Site Generator et mis en forme par Skeletonic, la marque restant dans l'en-tête."
+keywords: "static site generator, skeletonic, thème cli, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
-translation_key: "made-with-ssg"
+translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
@@ -135,13 +135,26 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
+
 ## Le générateur
 
-Ce site est généré par
+La référence des commandes, les guides et le journal des modifications de
+Shoal sont écrits en Markdown.
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, à partir de pages Markdown et des
-gabarits du thème CLI.
+générateur libre écrit en Rust, les met en forme avec les gabarits du
+thème CLI en HTML statique, accompagné d'un plan du site et d'un flux RSS.
+Son code se trouve dans
+[le dépôt de Static Site Generator](https://github.com/sebastienrousseau/static-site-generator).
+
+## La feuille de style de base
+
+La barre supérieure fixe, les panneaux de menu et les blocs de code
+reposent sur [Skeletonic](https://skeletonic.com/), un petit cadriciel CSS
+que le thème charge avant sa propre feuille de style, en clair comme en
+sombre.
 
 ## Où se trouve la marque
 
@@ -155,3 +168,5 @@ marque d'un autre outil en ligne de commande.
 Avant la publication du thème, sa construction mesure le contraste dans
 les deux modes, suit chaque lien, valide les données structurées et
 vérifie qu'aucune page ne charge quoi que ce soit depuis un autre hôte.
+Shoal est un contenu d'exemple ; le thème lui-même figure parmi d'autres
+dans [la galerie de thèmes SSG](https://themes.static-site-generator.com/).
