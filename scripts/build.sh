@@ -386,6 +386,16 @@ emit_deep_redirects() {
     fi
     emit_page_redirect "${legacy}/${rel}" "${target}/${rel}"
   done < <(find "public/${target}" -name index.html -not -path '*/_csp/*' | sort)
+
+  # Pages that moved inside the renamed theme (PAGE_REDIRECTS) were live
+  # under the old slug too, so the old slug sends them to their new page.
+  local pair
+  for pair in "${PAGE_REDIRECTS[@]}"; do
+    if [[ "${pair}" == "${target}/"* ]]; then
+      rel="${pair%%:*}"
+      emit_page_redirect "${legacy}/${rel#"${target}/"}" "${pair#*:}"
+    fi
+  done
 }
 
 emit_legacy_redirect() {
