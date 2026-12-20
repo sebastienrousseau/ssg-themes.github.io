@@ -51,7 +51,7 @@
     <meta name="twitter:image" content="{{site_url}}{{og_image_local}}" />{{/if}}
 
     <link rel="canonical" href="{{permalink}}" />
-    {{#if favicon}}<link rel="icon" href="{{favicon}}" sizes="any" />{{/if}}
+    {{#if favicon}}<link rel="icon" href="{{favicon}}" sizes="any" />{{else}}<link rel="icon" type="image/svg+xml" href="/assets/marks/api-favicon.svg" />{{/if}}
     {{#if logo}}<link rel="icon" href="{{logo}}" type="image/svg+xml" />{{/if}}
     <meta name="color-scheme" content="light dark" />
     <meta name="theme-color" content="#ffffff" />

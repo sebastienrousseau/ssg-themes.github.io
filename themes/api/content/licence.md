@@ -22,7 +22,7 @@ copyright_year: "2026"
 img_origin: ""
 form_origin: ""
 favicon: ""
-logo: "/assets/logo.svg"
+logo: ""
 og_image: ""
 og_image_width: ""
 og_image_height: ""
@@ -149,11 +149,11 @@ fc3_2_url: "/.well-known/security.txt"
 footer_note: "Smalt is a fictional HTTP API that demonstrates this theme: no request on these pages reaches a real service. The sample content is published under the MIT licence."
 ---
 
-Smalt is released under the MIT licence: the layouts, the stylesheet, the logo in `assets/`, and this sample content. You may use, copy, change and redistribute them in any project, open or closed, provided the copyright notice and the licence text stay with the files.
+Smalt is released under the MIT licence: the layouts, the stylesheet, the theme mark in `assets/marks/`, and this sample content. You may use, copy, change and redistribute them in any project, open or closed, provided the copyright notice and the licence text stay with the files.
 
 ## Swap the sample brand
 
-On these pages Smalt is also the name of a fictional HTTP API, used to fill the home page, the quickstart, the reference and the playground. Change the name, the endpoints, the keys and the sample figures in front matter, and replace `assets/logo.svg` with your own mark, so readers never take the sample for a real service.
+On these pages Smalt is also the name of a fictional HTTP API, used to fill the home page, the quickstart, the reference and the playground. Change the name, the endpoints, the keys and the sample figures in front matter, and set `logo` to your own mark (the header otherwise shows the API theme’s mark), so readers never take the sample for a real service.
 
 ## The footer credit
 

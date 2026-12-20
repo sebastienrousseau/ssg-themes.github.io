@@ -22,7 +22,7 @@ copyright_year: "2026"
 img_origin: ""
 form_origin: ""
 favicon: ""
-logo: "/assets/logo.svg"
+logo: ""
 og_image: ""
 og_image_width: ""
 og_image_height: ""
@@ -151,11 +151,11 @@ slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
 
-Smalt est publié sous licence MIT : les gabarits, la feuille de styles, le logo de `assets/`, et ce contenu d’exemple. Vous pouvez les utiliser, les copier, les modifier et les redistribuer dans tout projet, ouvert ou fermé, à condition que la mention de copyright et le texte de la licence accompagnent les fichiers.
+Smalt est publié sous licence MIT : les gabarits, la feuille de styles, la marque du thème dans `assets/marks/`, et ce contenu d’exemple. Vous pouvez les utiliser, les copier, les modifier et les redistribuer dans tout projet, ouvert ou fermé, à condition que la mention de copyright et le texte de la licence accompagnent les fichiers.
 
 ## Remplacez la marque d’exemple
 
-Sur ces pages, Smalt est aussi le nom d’une API HTTP fictive, qui remplit l’accueil, le démarrage rapide, la référence et le bac à sable. Changez le nom, les points d’accès, les clés et les chiffres d’exemple dans les métadonnées, et remplacez `assets/logo.svg` par votre propre logo, pour que personne ne prenne l’exemple pour un vrai service.
+Sur ces pages, Smalt est aussi le nom d’une API HTTP fictive, qui remplit l’accueil, le démarrage rapide, la référence et le bac à sable. Changez le nom, les points d’accès, les clés et les chiffres d’exemple dans les métadonnées, et renseignez `logo` avec votre propre logo (sinon l’en-tête affiche la marque du thème API), pour que personne ne prenne l’exemple pour un vrai service.
 
 ## La mention en pied de page
 

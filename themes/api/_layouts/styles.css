@@ -275,6 +275,10 @@ a:hover { color: var(--accent-hover); }
   min-height: 44px;
 }
 .brand-mark { display: block; width: 2rem; height: 2rem; border-radius: 0.45rem; flex: none; }
+/* The theme's beonux mark, drawn inline when the site sets no logo: its
+ * strokes are currentColor, so it follows the brand link in both modes. */
+.theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
 /* The links sit in the middle of the bar, between the brand and the
  * tools, and read as words rather than tabs: colour and an underline
  * mark the current page, not a filled box. */
