@@ -10,6 +10,11 @@ content_dir = "themes/opensource/content"
 template_dir = "themes/opensource/_layouts"
 output_dir = "public/opensource"
 
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
 [agents]
 agents_txt = true
 ai_plugin = true
