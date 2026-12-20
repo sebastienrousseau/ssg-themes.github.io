@@ -11,7 +11,7 @@ specific regressions that shipped in 1.0.0:
   * the navigation disclosure button that the stylesheet reveals exists
   * every heading level has the same proportional bottom rhythm
   * every footer carries the required linked SSG and Skeletonic credit
-  * every theme uses Voxt's canonical system/light/dark mode control
+  * every theme uses IDE's canonical system/light/dark mode control
   * no third-party host, tracker or CDN reference anywhere in the sources
   * no leftover personal identifiers from the 1.0.0 Atlas snapshot
   * no site, product or person name in a theme renamed to be anonymous
@@ -37,12 +37,12 @@ from pathlib import Path
 CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfolio", "Publication")
 
 THEMES = (
-    "atlas", "cadence", "control-centre", "covenant", "hearth", "kairo",
-    "kinetic", "lucid", "prism", "relay", "passphrase", "stablo", "steward",
-    "voxt", "profile", "fleet", "keystone", "spectrum", "enclave", "entropy",
-    "remit", "ride", "statement", "launch", "metadata", "orbit", "specimen",
-    "studio", "almanac", "keyless", "arena", "avela", "settlement",
-    "workspace", "waveform", "manual", "counsel", "lapis",
+    "research", "product", "dashboard", "investment", "ecommerce", "portfolio",
+    "saas", "docs", "fintech", "app", "generator", "blog", "advisor",
+    "ide", "academic", "cli", "library", "audio", "cryptography", "science",
+    "payments", "cycling", "accounting", "opensource", "specification", "platform", "font",
+    "agency", "planner", "security", "gym", "ai", "banking",
+    "data", "waveform", "manual", "consulting", "api",
 )
 
 REQUIRED_FILES = (
@@ -113,10 +113,10 @@ FORBIDDEN = (
 # A site keeps its brand in its own config and front matter. The gallery's
 # own repository and the generator credit are the only owner URLs allowed.
 ANONYMOUS_THEMES = (
-    "spectrum", "fleet", "ride", "passphrase", "keystone", "enclave", "remit",
-    "profile", "entropy", "relay", "statement", "launch", "metadata", "orbit",
-    "specimen", "studio", "almanac", "keyless", "arena", "avela", "settlement",
-    "workspace", "waveform", "manual", "counsel", "lapis",
+    "audio", "cli", "cycling", "generator", "library", "cryptography", "payments",
+    "academic", "science", "app", "accounting", "opensource", "specification", "platform",
+    "font", "agency", "planner", "security", "gym", "ai", "banking",
+    "data", "waveform", "manual", "consulting", "api",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -298,19 +298,18 @@ def tracked_junk(root: Path) -> list[str]:
 # straight at that theme's closest kept theme. Keep in step with
 # LEGACY_RENAMES in build.sh.
 LEGACY_PATHS = {
-    "assistant": "avela",
-    "portfolio": "counsel",
-    "audioanalyser": "spectrum",
-    "corrallib": "fleet",
-    "crypto-service": "enclave",
-    "jspassgen-site": "keystone",
-    "jspassgen": "passphrase",
-    "kyberlib": "enclave",
-    "pain001": "remit",
-    "passmcp": "relay",
-    "rustlogs": "keystone",
-    "sebastienrousseau": "profile",
-    "vrdlib": "entropy",
+    "assistant": "ai",
+    "audioanalyser": "audio",
+    "corrallib": "cli",
+    "crypto-service": "cryptography",
+    "jspassgen-site": "library",
+    "jspassgen": "generator",
+    "kyberlib": "cryptography",
+    "pain001": "payments",
+    "passmcp": "app",
+    "rustlogs": "library",
+    "sebastienrousseau": "academic",
+    "vrdlib": "science",
 }
 
 # Retired themes and the closest kept theme their paths redirect to.
@@ -318,27 +317,27 @@ LEGACY_PATHS = {
 # with RETIRED_THEMES in build.sh, as are the ones whose French root
 # (/<slug>/fr/) also keeps a stub.
 RETIRED_PATHS = {
-    "velocity": "kinetic",
-    "apex": "counsel",
-    "cipher": "passphrase",
-    "curio": "hearth",
-    "digest": "enclave",
-    "document": "lucid",
+    "velocity": "saas",
+    "apex": "consulting",
+    "cipher": "generator",
+    "curio": "ecommerce",
+    "digest": "cryptography",
+    "document": "docs",
     "handbook": "manual",
-    "intent": "kairo",
-    "journal": "keystone",
-    "kaishi": "kinetic",
-    "noir": "hearth",
-    "passkey": "passphrase",
-    "pipeline": "lucid",
-    "quill": "stablo",
-    "scaffold": "lucid",
-    "signal": "kinetic",
-    "syntax": "keystone",
-    "toolkit": "keystone",
-    "vault": "enclave",
-    "visage": "studio",
-    "vista": "kinetic",
+    "intent": "portfolio",
+    "journal": "library",
+    "kaishi": "saas",
+    "noir": "ecommerce",
+    "passkey": "generator",
+    "pipeline": "docs",
+    "quill": "blog",
+    "scaffold": "docs",
+    "signal": "saas",
+    "syntax": "library",
+    "toolkit": "library",
+    "vault": "cryptography",
+    "visage": "agency",
+    "vista": "saas",
 }
 RETIRED_WITH_FR = frozenset({
     "apex", "cipher", "curio", "document", "intent", "journal", "kaishi",
@@ -352,7 +351,7 @@ def site_theme_manifest(theme: Path) -> dict:
 
     A site theme is one live site's own theme published here. It keeps the
     structural contract (shell + partials + extends, required files, schema,
-    translations) but not the gallery's shared chrome: the Voxt mode control,
+    translations) but not the gallery's shared chrome: the IDE mode control,
     the heading rhythm rule and the SSG credit are one implementation the
     archetypes share, and a site theme ships its own. The hosts it may name
     as first party are declared under `allowed_origins`; everything else
@@ -666,14 +665,14 @@ def check_theme(root: Path, name: str) -> list[str]:
         ):
             if header_text.count(fragment) != 1:
                 errors.append(
-                    f"{name}: header.html must contain Voxt mode-control "
+                    f"{name}: header.html must contain IDE mode-control "
                     f"fragment {fragment!r} exactly once"
                 )
         for legacy in ('class="mode-toggle"', 'class="mode-btn"', 'icon-light', 'icon-dark'):
             if legacy in header_text:
                 errors.append(
                     f"{name}: header.html retains legacy mode-control "
-                    f"markup {legacy!r} instead of Voxt's control"
+                    f"markup {legacy!r} instead of IDE's control"
                 )
         for fragment in (
             "#mode-toggle.theme-toggle {",
@@ -683,7 +682,7 @@ def check_theme(root: Path, name: str) -> list[str]:
         ):
             if fragment not in css_text:
                 errors.append(
-                    f"{name}: styles.css must contain Voxt mode-control "
+                    f"{name}: styles.css must contain IDE mode-control "
                     f"rule {fragment!r}"
                 )
         if css_text.count(HEADING_RHYTHM_RULE) != 1:
@@ -733,8 +732,8 @@ def check_registration(root: Path) -> list[str]:
 
     Adding a theme means touching several files, and the two that describe it
     to people — the showcase index and the README — are the two nothing
-    validated. Lucid was built, gated, packaged, deployed and served at
-    /lucid/ while the showcase homepage listed five themes and did not
+    validated. Docs was built, gated, packaged, deployed and served at
+    /docs/ while the showcase homepage listed five themes and did not
     mention it, so the only way in was a URL you already knew.
 
     THEMES is checked against the directory listing as well, so a theme
@@ -757,7 +756,7 @@ def check_registration(root: Path) -> list[str]:
     # A query string on an asset href defeats the generator's fingerprint
     # rewrite: `styles.css?v=0.0.4` is not rewritten to
     # `styles.<hash>.css`, and the unfingerprinted name is never emitted, so
-    # the reference 404s silently. Voxt shipped exactly this on all three of
+    # the reference 404s silently. IDE shipped exactly this on all three of
     # its assets -- no stylesheet and no JavaScript at all -- and it was
     # invisible because a missing stylesheet still renders a readable page.
     for theme_dir in sorted(d for d in (root / "themes").iterdir() if d.is_dir()):

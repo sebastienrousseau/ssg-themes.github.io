@@ -313,7 +313,7 @@
   /* 1.4.8 Visual Presentation (AAA): paragraph spacing at least 1.5x line
      spacing. The `> * + *` rule above cannot deliver it - ssg wraps rendered
      Markdown in its own element, so that selector matches the wrapper and
-     every paragraph inside it stays at 0. Lucid hit this first; these are the
+     every paragraph inside it stays at 0. Docs hit this first; these are the
      same themes' version of it, found when the browser gate was widened from
      three themes to nine. `lh` states the requirement exactly; the em value is
      the fallback and clears 1.5x line-height for this theme's own metrics. */
@@ -1066,7 +1066,7 @@
  *
  * Footer and navigation links are lists of controls, not running text, so
  * 2.5.5's "inline" exception does not cover them; a 17px-tall footer link is
- * a real failure. The rules below are the same treatment Lucid has always
+ * a real failure. The rules below are the same treatment Docs has always
  * used, applied here after the browser gate was widened from three themes to
  * all nine and found these. */
 footer a,
@@ -1098,8 +1098,8 @@ footer a,
 }
 
 /* WCAG 2.4.11/2.4.12 Focus Not Obscured. The header is sticky, so scrolling to
-   a focused control - or to a fragment - can park it underneath. Lucid, Quill
-   and Stablo have always set this; the browser gate only covered those three,
+   a focused control - or to a fragment - can park it underneath. Docs, Quill
+   and Blog have always set this; the browser gate only covered those three,
    so the other six never showed the symptom. 5.5rem clears this header at its
    tallest (69px, measured across the widths the reflow gate uses). */
 html {
@@ -1134,15 +1134,15 @@ html {
 
 /* Bilingual safety net.
    A heading that cannot break pushes its grid past the viewport as soon as
-   the translation is longer than the English — which is how Kairo and
-   Steward failed 1.4.4 and 1.4.10 once French pages existed. `break-word`
+   the translation is longer than the English — which is how Portfolio and
+   Advisor failed 1.4.4 and 1.4.10 once French pages existed. `break-word`
    only acts when a word genuinely does not fit, so it changes nothing for
    copy that already fits. */
 h1, h2, h3, h4, p, li, dd, dt, figcaption { overflow-wrap: break-word; }
 
 /* A grid or flex item's automatic minimum size is its min-content width, so
    one long word can push its track wider than the viewport however narrow
-   the column is meant to be. Prism's French home page overflowed by three
+   the column is meant to be. Fintech's French home page overflowed by three
    pixels at 320px on CI and not at all locally: the same markup, different
    font metrics, a min-content floor that landed either side of the track on
    each platform. `min-width: 0` removes the floor so the track honours the
@@ -1269,7 +1269,7 @@ html { scroll-padding-block-start: 5.5rem; }
 :where(h1, h2, h3, h4, h5, h6) { padding-block-end: 0.35em; }
 .site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; padding: 0; margin: 0; white-space: nowrap; }
 
-/* Voxt is the canonical three-state mode control for every theme. */
+/* IDE is the canonical three-state mode control for every theme. */
 #mode-toggle.theme-toggle {
   appearance: none;
   width: 44px;

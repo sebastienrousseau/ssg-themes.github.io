@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(atlas cadence control-centre covenant hearth kairo kinetic lucid prism relay passphrase stablo steward voxt profile fleet keystone spectrum enclave entropy remit ride statement launch metadata orbit specimen studio almanac keyless arena avela settlement workspace waveform manual counsel lapis)
+THEMES=(research product dashboard investment ecommerce portfolio saas docs fintech app generator blog advisor ide academic cli library audio cryptography science payments cycling accounting opensource specification platform font agency planner security gym ai banking data waveform manual consulting api)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:
@@ -92,15 +92,15 @@ publish_missing_layout_assets() {
 }
 
 # Pages renamed inside a theme, as old:new paths under public/. Their old
-# URLs were deployed, so each keeps a stub that sends readers on. Stablo's
+# URLs were deployed, so each keeps a stub that sends readers on. Blog's
 # posts had Quill's slugs until 2026-12-20.
 PAGE_REDIRECTS=(
-  stablo/posts/the-cost-of-a-sticky-header:stablo/posts/give-photographs-room
-  stablo/posts/writing-for-two-languages:stablo/posts/one-issue-two-languages
-  stablo/posts/measuring-instead-of-claiming:stablo/posts/plan-a-print-run-from-orders
-  stablo/fr/posts/le-cout-d-un-en-tete-fixe:stablo/fr/posts/donner-de-la-place-aux-photos
-  stablo/fr/posts/ecrire-pour-deux-langues:stablo/fr/posts/un-numero-en-deux-langues
-  stablo/fr/posts/mesurer-plutot-que-declarer:stablo/fr/posts/preparer-un-tirage
+  blog/posts/the-cost-of-a-sticky-header:blog/posts/give-photographs-room
+  blog/posts/writing-for-two-languages:blog/posts/one-issue-two-languages
+  blog/posts/measuring-instead-of-claiming:blog/posts/plan-a-print-run-from-orders
+  blog/fr/posts/le-cout-d-un-en-tete-fixe:blog/fr/posts/donner-de-la-place-aux-photos
+  blog/fr/posts/ecrire-pour-deux-langues:blog/fr/posts/un-numero-en-deux-langues
+  blog/fr/posts/mesurer-plutot-que-declarer:blog/fr/posts/preparer-un-tirage
 )
 
 # A noindex stub at public/<old>/ that sends readers to public/<new>/,
@@ -200,7 +200,7 @@ build_theme() {
   fi
   # Files a theme's templates load from a fixed root path rather than from
   # `assets/`: `assets/_root/` is published onto the theme root as-is. The
-  # profile playlist layout, for one, loads a store badge from
+  # academic playlist layout, for one, loads a store badge from
   # `/_csp/`, where its site's build places it beside the fingerprinted
   # assets, so a copy of the theme must serve the same path.
   if [[ -d "themes/${theme}/assets/_root" ]]; then
@@ -378,45 +378,45 @@ emit_retired_redirect() {
 # closest kept theme, never through a second stub.
 # Keep in step with LEGACY_PATHS in scripts/validate.py.
 LEGACY_RENAMES=(
-  assistant:avela
-  audioanalyser:spectrum
-  corrallib:fleet
-  crypto-service:enclave
-  jspassgen-site:keystone
-  jspassgen:passphrase
-  kyberlib:enclave
-  pain001:remit
-  passmcp:relay
-  rustlogs:keystone
-  sebastienrousseau:profile
-  vrdlib:entropy
+  assistant:ai
+  audioanalyser:audio
+  corrallib:cli
+  crypto-service:cryptography
+  jspassgen-site:library
+  jspassgen:generator
+  kyberlib:cryptography
+  pain001:payments
+  passmcp:app
+  rustlogs:library
+  sebastienrousseau:academic
+  vrdlib:science
 )
 
 # Retired themes as slug:closest-kept-theme, with :fr when the theme had a
 # French edition. Velocity was retired on 2026-12-08, the rest on
 # 2026-12-20. Keep in step with RETIRED_PATHS in scripts/validate.py.
 RETIRED_THEMES=(
-  velocity:kinetic
-  apex:counsel:fr
-  cipher:passphrase:fr
-  curio:hearth:fr
-  digest:enclave
-  document:lucid:fr
+  velocity:saas
+  apex:consulting:fr
+  cipher:generator:fr
+  curio:ecommerce:fr
+  digest:cryptography
+  document:docs:fr
   handbook:manual
-  intent:kairo:fr
-  journal:keystone:fr
-  kaishi:kinetic:fr
-  noir:hearth:fr
-  passkey:passphrase:fr
-  pipeline:lucid
-  quill:stablo:fr
-  scaffold:lucid:fr
-  signal:kinetic:fr
-  syntax:keystone
-  toolkit:keystone:fr
-  vault:enclave
-  visage:studio:fr
-  vista:kinetic:fr
+  intent:portfolio:fr
+  journal:library:fr
+  kaishi:saas:fr
+  noir:ecommerce:fr
+  passkey:generator:fr
+  pipeline:docs
+  quill:blog:fr
+  scaffold:docs:fr
+  signal:saas:fr
+  syntax:library
+  toolkit:library:fr
+  vault:cryptography
+  visage:agency:fr
+  vista:saas:fr
 )
 
 if [[ "${TARGET}" == "all" ]]; then
@@ -424,7 +424,6 @@ if [[ "${TARGET}" == "all" ]]; then
     IFS=: read -r slug target fr <<< "${entry}"
     emit_retired_redirect "${slug}" "${target}" "${fr}"
   done
-  emit_legacy_redirect portfolio counsel
   for pair in "${LEGACY_RENAMES[@]}"; do
     legacy="${pair%%:*}"
     target="${pair#*:}"
@@ -579,8 +578,8 @@ fi
 # ssg emits the highlighter stylesheet per theme under a content hash, but
 # the pages it generates link to /highlight.css at the site root. Without
 # this every page carrying a code block loads an unstyled one — which was
-# true of the live lucid pages, and went unseen because the showcase did not
-# link to lucid, so the crawler never reached them.
+# true of the live docs pages, and went unseen because the showcase did not
+# link to docs, so the crawler never reached them.
 hl="$(find public -maxdepth 2 -name 'highlight.*.css' -print -quit)"
 if [[ -n "${hl}" ]]; then
   cp -f "${hl}" "public/highlight.css"
