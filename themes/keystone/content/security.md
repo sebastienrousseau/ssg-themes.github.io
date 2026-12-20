@@ -1,7 +1,7 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Security | Keystone"
+title: "Security: scope, limits and reporting | Keystone"
 description: "What the sample library does and does not protect against, and how to report a vulnerability."
 keywords: "security, supply chain, report a vulnerability"
 author: "SSG Theme Suite"

@@ -2,8 +2,8 @@
 name: "Keystone"
 short_name: "Keystone"
 title: "Réalisé avec Static Site Generator | Keystone"
-description: "Ce site est construit avec Static Site Generator (SSG) et le thème Keystone."
-keywords: "static site generator, ssg rust, thème keystone"
+description: "Comment le site Keystone est construit : Static Site Generator, ni code serveur ni formulaire, et les contrôles de chaque construction du thème."
+keywords: "static site generator, thème keystone, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Réalisé avec Static Site Generator"
-lead: "Comment ce site est construit."
+headline: "Comment le site Keystone est construit"
+lead: "Pourquoi la documentation d'une bibliothèque peut tenir dans quelques fichiers statiques."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -78,15 +78,20 @@ footer_doc_1_label: "Référence de l'API"
 footer_doc_2_label: "Migration"
 footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## Comment ce site est-il construit ?
+## Le générateur
 
-Ce site est généré par
+Les pages Keystone sont écrites en Markdown et construites par
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, avec le thème Keystone.
+générateur libre écrit en Rust, en HTML statique qui décrit la
+bibliothèque en JSON-LD sur chaque page.
 
-## Que vérifie la construction ?
+## Rien à faire tourner sur un serveur
 
-Chaque construction vérifie le contraste des couleurs du thème, puis lance
-le contrôle qualité et l'audit du générateur : données structurées, liens,
-métadonnées, accessibilité, politique de sécurité du contenu et
-empreintes Subresource Integrity.
+Le site n'a ni formulaire, ni base de données, ni code serveur : n'importe
+quel hébergement statique peut le servir.
+
+## Les contrôles de chaque construction
+
+Le contraste est mesuré au niveau WCAG AAA dans les deux modes, les liens
+sont suivis, les données structurées sont validées et chaque page tient
+dans un budget de poids.

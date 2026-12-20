@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Conditions | Keystone"
-description: "Keystone · Conditions d'utilisation de ce site et du contenu d'exemple."
-keywords: "conditions d'utilisation"
+title: "Conditions d'utilisation de la démo | Keystone"
+description: "Les conditions du site d'exemple Keystone : des noms de paquet fictifs, des exemples d'API illustratifs et la licence MIT du thème et de ses textes."
+keywords: "conditions d'utilisation keystone, licence mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation"
-lead: "Des conditions simples pour un site d'exemple."
+headline: "Conditions d'utilisation de Keystone"
+lead: "Les règles d'un site de démonstration pour une bibliothèque JavaScript qui n'est pas publiée."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -78,12 +78,26 @@ footer_doc_1_label: "Référence de l'API"
 footer_doc_2_label: "Migration"
 footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## Ce site
+## Périmètre
 
-Le contenu est fourni tel quel, à titre d'information. Un vrai site
-remplace cette page par ses propres conditions.
+Ces conditions couvrent le site d'exemple Keystone : des pages qui
+décrivent une bibliothèque JavaScript fictive. Le nom de paquet
+`your-library` et les commandes qui l'installent sont des exemples,
+sans paquet publié derrière.
 
-## Le contenu d'exemple
+## Le code de ces pages
 
-Les textes et les gabarits du thème Keystone sont disponibles sous licence
-MIT.
+Les instructions d'import et les tableaux de l'API sont des
+illustrations. Servez-vous-en comme modèle pour votre propre
+documentation, pas comme d'une API qui fonctionne.
+
+## Licence
+
+Le thème Keystone, ses gabarits et ces textes d'exemple sont sous licence
+MIT. Réutilisez-les pour le site de votre bibliothèque en gardant le texte
+de la licence avec votre copie.
+
+## Les noms
+
+Keystone en tant que bibliothèque, et son éditeur Example Co, sont
+inventés pour cette démonstration.

@@ -1,7 +1,7 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Sécurité | Keystone"
+title: "Sécurité : périmètre, limites et signalement | Keystone"
 description: "Ce que la bibliothèque d'exemple protège ou non, et comment signaler une vulnérabilité."
 keywords: "sécurité, chaîne d'approvisionnement, signaler une vulnérabilité"
 author: "SSG Theme Suite"

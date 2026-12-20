@@ -1,7 +1,7 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Keystone : un thème de site produit pour une bibliothèque JavaScript"
+title: "Keystone : un thème pour une bibliothèque JavaScript"
 description: "Page d'accueil d'exemple du thème Keystone : le site produit d'une bibliothèque JavaScript avec modules ES, types TypeScript et aucune dépendance."
 keywords: "bibliothèque javascript, modules es, typescript, node.js, thème de site produit"
 author: "SSG Theme Suite"
@@ -176,14 +176,15 @@ stream_3: "Types : inclus"
 
 Voici le contenu d'exemple du thème Keystone, le site produit d'une
 bibliothèque JavaScript. Chaque nom, chiffre et lien est un exemple : un
-vrai site définit les siens dans son front matter.
+vrai site définit les siens dans l'en-tête
+(front matter) de ses pages.
 
 ## De quoi ai-je besoin ?
 
 Node.js 22 ou plus récent, ou un navigateur récent. Le
-[guide de démarrage](/getting-started/) montre le premier appel.
+[guide de démarrage](/fr/getting-started/) montre le premier appel.
 
 ## Puis-je l'ajouter à mon projet sans risque ?
 
 Elle n'a aucune dépendance d'exécution ni script d'installation. La
-[page sécurité](/security/) donne le détail.
+[page sécurité](/fr/security/) donne le détail.

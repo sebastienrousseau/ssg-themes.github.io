@@ -1,8 +1,8 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Journal des modifications | Keystone"
-description: "Ce qui a changé à chaque version de la bibliothèque d'exemple."
+title: "Notes de version de la bibliothèque | Keystone"
+description: "Ce qui a changé à chaque version de Keystone, la bibliothèque JavaScript d'exemple, de la plus récente à la première : validate(), exports nommés."
 keywords: "journal des modifications, notes de version"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,7 +13,7 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Journal des modifications"
-headline: "Ce qui a changé"
+headline: "Notes de version de Keystone"
 lead: "Des notes de version d'exemple, de la plus récente à la plus ancienne."
 brand_name: "Keystone"
 brand_word: "keystone"
@@ -84,7 +84,7 @@ footer_tagline: "Contenu d'exemple du thème Keystone."
 
 ## Version 2.0
 
-- Exports nommés uniquement ; voir le [guide de migration](/migration/).
+- Exports nommés uniquement ; voir le [guide de migration](/fr/migration/).
 - Des promesses au lieu des callbacks.
 
 ## Version 1.0

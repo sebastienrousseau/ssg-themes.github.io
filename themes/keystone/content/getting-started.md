@@ -1,8 +1,8 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Getting started | Keystone"
-description: "Install the sample library and make a first call."
+title: "Getting started: install and first call | Keystone"
+description: "Install the sample Keystone library from npm, import parse and format, and make a first call in Node.js or in the browser."
 keywords: "install, first call, getting started"
 author: "SSG Theme Suite"
 date: "2026-12-08"

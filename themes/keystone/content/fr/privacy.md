@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Confidentialité | Keystone"
-description: "Ce que ce site collecte : aucun cookie, aucune mesure d'audience et aucune requête tierce."
-keywords: "politique de confidentialité, cookies, mesure d'audience"
+title: "Confidentialité du site de documentation | Keystone"
+description: "Ce que collecte la documentation Keystone : ni cookie, ni formulaire, ni mesure d'audience, un choix de couleurs local et une bibliothèque sans réseau."
+keywords: "confidentialité keystone, sans cookie, sans pistage"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Avis de confidentialité"
-lead: "Ce site ne dépose aucun cookie et ne mesure pas l'audience."
+headline: "Avis de confidentialité de Keystone"
+lead: "Lire la documentation Keystone ne laisse rien dans votre navigateur, sauf un choix de couleurs facultatif."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -78,11 +78,26 @@ footer_doc_1_label: "Référence de l'API"
 footer_doc_2_label: "Migration"
 footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
-## Ce que ce site collecte
+## Les requêtes d'une page
 
-Rien de lui-même : aucun cookie, aucune mesure d'audience et aucune
-requête tierce.
+Chaque page charge son HTML, ses styles et ses scripts depuis ce site. Ni
+police, ni mesure d'audience, ni pixel de suivi venant d'autres hôtes, et
+aucun cookie.
 
-## La bibliothèque
+## Le stockage local
 
-La bibliothèque d'exemple tourne dans votre processus et ne fait aucun appel réseau. Voir la [sécurité](/security/).
+Choisir le mode clair ou sombre avec le bouton Theme enregistre ce choix
+sous `theme` dans le stockage local. De retour sur System, l'entrée est
+supprimée.
+
+## Aucun formulaire
+
+Ce site n'a aucun formulaire et ne demande aucune donnée personnelle.
+Pour joindre les mainteneurs, utilisez les
+[coordonnées](/fr/about/#how-do-i-get-in-touch) de la page à propos.
+
+## La bibliothèque dans votre code
+
+La bibliothèque d'exemple tourne dans votre propre processus et ne fait
+aucun appel réseau : elle ne collecte rien sur vos utilisateurs. Voir la
+[sécurité](/fr/security/).

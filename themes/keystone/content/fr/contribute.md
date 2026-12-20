@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Contribuer | Keystone"
-description: "Comment contribuer à la bibliothèque d'exemple."
-keywords: "contribuer, pull request, environnement de développement"
+title: "Contribuer à la bibliothèque : règles et outils | Keystone"
+description: "Comment préparer Keystone avec npm ci, faire évoluer code, types et documentation ensemble, et pourquoi aucune dépendance d'exécution n'est acceptée."
+keywords: "contribuer à keystone, npm, déclarations typescript"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Aidez à améliorer la bibliothèque"
-lead: "Les changements courts et ciblés sont les plus faciles à relire."
+headline: "Contribuer à Keystone"
+lead: "Les petites demandes de fusion, avec un test et des types à jour, sont les plus rapides à relire."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -80,15 +80,22 @@ footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
 ## Préparer l'environnement
 
-Clonez le dépôt, lancez `npm ci` et `npm test` avant de modifier quoi que
-ce soit.
+Clonez le dépôt, lancez `npm ci`, puis `npm test`. Les tests demandent
+Node.js 22 ou plus récent.
 
-## Proposer un changement
+## Modifier l'API
 
-Limitez chaque changement à un seul objectif, ajoutez un test quand le
-comportement change, et décrivez le quoi et le pourquoi dans la demande de
-fusion.
+Un changement d'export met à jour trois choses à la fois : le code,
+`index.d.ts` et la [référence de l'API](/fr/documentation/). Un
+changement incompatible demande aussi une section dans le
+[guide de migration](/fr/migration/).
 
-## Signaler un problème de sécurité
+## Aucune nouvelle dépendance
 
-Pas en public : voir la [page sécurité](/security/).
+Keystone n'installe rien d'autre : une demande de fusion qui ajoute une
+dépendance d'exécution est refusée.
+
+## Les problèmes de sécurité
+
+Ne les signalez pas dans un ticket public : voir la
+[page sécurité](/fr/security/).

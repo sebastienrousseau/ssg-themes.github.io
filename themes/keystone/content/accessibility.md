@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Accessibility | Keystone"
-description: "Keystone · The accessibility target of this site and how to report a barrier."
-keywords: "accessibility statement, wcag"
+title: "Accessibility of the library documentation | Keystone"
+description: "How the Keystone docs meet WCAG AAA contrast in light and dark, keep code samples readable by screen readers, and how to report a barrier."
+keywords: "keystone accessibility, wcag aaa, accessible documentation"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Accessibility statement"
-lead: "What this site aims for, and how to tell us when it falls short."
+headline: "Keystone accessibility statement"
+lead: "What a reader of the library's docs can rely on, from contrast to code samples."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -78,17 +78,25 @@ footer_doc_1_label: "API reference"
 footer_doc_2_label: "Migration"
 footer_tagline: "Sample content for the Keystone theme."
 ---
-## Target
+## Contrast in both schemes
 
-This site aims to meet WCAG 2.2 at level AA, with text contrast at level
-AAA, in light and dark modes.
+Text, links and code on the Keystone site meet WCAG 2.2 level AAA
+contrast in the light and the dark scheme. A gate measures the painted
+colours in a browser every time the theme is built.
 
-## What we do
+## Code samples and tables
 
-The theme keeps a skip link, visible focus, 44px touch targets and a menu
-that works without JavaScript.
+Install commands and import statements are plain text in code blocks:
+a screen reader reads them, and you can select and copy them. The API
+reference is an HTML table with column headers.
+
+## Navigation
+
+A skip link comes first. Features and Docs in the top bar open their page
+as ordinary links, without JavaScript; the arrow button beside each one
+reveals a panel of shortcuts. Every target is at least 44 pixels square.
 
 ## Report a barrier
 
-Use the [contact details](/about/#how-do-i-get-in-touch) and say which page and what got in the
-way.
+Use the [contact details](/about/#how-do-i-get-in-touch) on the about
+page, and say which page and what you were doing when it got in the way.

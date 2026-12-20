@@ -1,8 +1,8 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Premiers pas | Keystone"
-description: "Installez la bibliothèque d'exemple et faites un premier appel."
+title: "Premiers pas : installer et premier appel | Keystone"
+description: "Installez la bibliothèque d'exemple Keystone depuis npm, importez parse et format, puis faites un premier appel dans Node.js ou le navigateur."
 keywords: "installation, premier appel, premiers pas"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -94,4 +94,4 @@ const value = parse('2026-12-08');
 console.log(format(value));
 ```
 
-La [référence de l'API](/documentation/) liste chaque export et option.
+La [référence de l'API](/fr/documentation/) liste chaque export et option.

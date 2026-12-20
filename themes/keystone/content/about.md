@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "About | Keystone"
-description: "About the sample JavaScript library and the Keystone theme."
-keywords: "about, javascript library, keystone theme"
+title: "About the library and its maintainers | Keystone"
+description: "Who maintains Keystone, the sample JavaScript library, how its versions follow semantic versioning and how to reach the maintainers."
+keywords: "about keystone, semantic versioning, maintainers"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About this project"
-lead: "Who maintains it, how it is versioned and how to get in touch."
+headline: "About Keystone"
+lead: "Who maintains the sample library, how versions are numbered and how to get in touch."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -80,18 +80,20 @@ footer_tagline: "Sample content for the Keystone theme."
 ---
 ## Who maintains it?
 
-The maintainers at Example Co. This is sample copy: a real site names its
-own team here.
+Example Co, a fictional publisher used for this demo. A real site built
+from the Keystone theme names its maintainers here.
 
-## How is it versioned?
+## How are versions numbered?
 
-Releases follow semantic versioning. Read the [changelog](/changelog/)
-before you upgrade.
+Keystone follows semantic versioning: a major release may break your
+code, a minor release adds exports and a patch release fixes bugs. Each
+major release comes with a [migration guide](/migration/), and the
+[changelog](/changelog/) lists every release.
 
 <h2 id="how-do-i-get-in-touch">How do I get in touch?</h2>
 
-- **Bugs and feature requests:** use the issue tracker linked from the
-  [source code](https://example.com/source/).
+- **Bugs and feature requests:** open an issue in the tracker linked from
+  the [source code](https://example.com/source/).
 - **Security problems:** email security@example.com, as the
   [security page](/security/) explains.
 - **Anything else:** email hello@example.com.

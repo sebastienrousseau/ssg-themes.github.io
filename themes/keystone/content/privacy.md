@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Privacy | Keystone"
-description: "What this site collects: no cookies, no analytics and no third-party requests."
-keywords: "privacy policy, cookies, analytics"
+title: "Privacy notice for the documentation site | Keystone"
+description: "What the Keystone docs collect: no cookies, forms or analytics, a colour choice kept in your browser, and a library that makes no network calls."
+keywords: "keystone privacy, no cookies, no tracking"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "Privacy notice"
-lead: "This site sets no cookies and runs no analytics."
+headline: "Keystone privacy notice"
+lead: "Reading the Keystone docs leaves nothing in your browser except an optional colour choice."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -78,10 +78,24 @@ footer_doc_1_label: "API reference"
 footer_doc_2_label: "Migration"
 footer_tagline: "Sample content for the Keystone theme."
 ---
-## What this site collects
+## Requests a page makes
 
-Nothing by itself: no cookies, no analytics and no third-party requests.
+Each page loads its HTML, styles and scripts from this site. There are no
+fonts, analytics or tracking pixels from other hosts, and no cookies.
 
-## The library
+## Local storage
 
-The sample library runs in your own process and makes no network calls. See [security](/security/).
+Choosing light or dark with the Theme button stores that choice under
+`theme` in local storage. Back on System, the entry is removed.
+
+## No forms
+
+This site has no form and asks for no personal data. To reach the
+maintainers, use the [contact details](/about/#how-do-i-get-in-touch) on
+the about page.
+
+## The library in your code
+
+The sample library runs inside your own process and makes no network
+calls, so it collects nothing from your users. See
+[security](/security/).

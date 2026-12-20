@@ -1,9 +1,9 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "À propos | Keystone"
-description: "À propos de la bibliothèque JavaScript d'exemple et du thème Keystone."
-keywords: "à propos, bibliothèque javascript, thème keystone"
+title: "À propos de la bibliothèque et de l'équipe | Keystone"
+description: "Qui maintient Keystone, la bibliothèque JavaScript d'exemple, comment ses versions suivent la gestion sémantique et comment joindre l'équipe."
+keywords: "à propos de keystone, gestion sémantique de version, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de ce projet"
-lead: "Qui la maintient, comment elle est versionnée et comment prendre contact."
+headline: "À propos de Keystone"
+lead: "Qui maintient la bibliothèque d'exemple, comment les versions sont numérotées et comment prendre contact."
 brand_name: "Keystone"
 brand_word: "keystone"
 app_id: "app"
@@ -80,18 +80,21 @@ footer_tagline: "Contenu d'exemple du thème Keystone."
 ---
 ## Qui la maintient ?
 
-Les mainteneurs d'Example Co. Ceci est un texte d'exemple : un vrai site
-nomme ici sa propre équipe.
+Example Co, un éditeur fictif utilisé pour cette démonstration. Un vrai
+site construit avec le thème Keystone nomme ici ses mainteneurs.
 
-## Comment est-elle versionnée ?
+## Comment les versions sont-elles numérotées ?
 
-Les versions suivent le versionnage sémantique. Lisez le
-[journal des modifications](/changelog/) avant de mettre à jour.
+Keystone suit la gestion sémantique de version : une version majeure peut
+casser votre code, une mineure ajoute des exports et un correctif répare
+des bogues. Chaque version majeure s'accompagne d'un
+[guide de migration](/fr/migration/), et le
+[journal des modifications](/fr/changelog/) liste toutes les versions.
 
 <h2 id="how-do-i-get-in-touch">Comment prendre contact ?</h2>
 
-- **Bogues et demandes de fonctionnalités :** utilisez le suivi des
-  tickets lié depuis le [code source](https://example.com/source/).
+- **Bogues et demandes de fonctionnalité :** ouvrez un ticket dans le
+  suivi lié depuis le [code source](https://example.com/source/).
 - **Problèmes de sécurité :** écrivez à security@example.com, comme
-  l'explique la [page sécurité](/security/).
-- **Pour tout le reste :** écrivez à hello@example.com.
+  l'explique la [page sécurité](/fr/security/).
+- **Tout le reste :** écrivez à hello@example.com.
