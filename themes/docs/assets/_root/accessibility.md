@@ -1,17 +1,18 @@
 # Accessibility statement
 
-> The theme meets every WCAG 2.2 AAA criterion a theme can determine on its own. Each claim below is enforced by a gate in the repository that builds it, and where a criterion depends on your words, this page says so instead of claiming it.
+> The theme meets every WCAG 2.2 AAA criterion a theme can decide on its own. A gate in the repository checks each claim below. Where a criterion depends on your words, this page says so.
 
 ## Conformance
 
-The theme targets **WCAG 2.2 level AAA**. Every AAA success criterion that a theme
-can determine is met and gated.
+The theme targets **WCAG 2.2 level AAA**. It meets every AAA success
+criterion that a theme can decide, and a gate checks each one.
 
-Several criteria a documentation theme must satisfy, among them reflow, text
-spacing, focus visibility and language of parts, **have no AAA level defined**.
-AA, or A, *is* the top of the scale for those. They are listed separately below
-so that a level marked "AA" is not mistaken for a gap, and where exceeding the
-required threshold was possible, the theme exceeds it.
+Some criteria have **no AAA level at all**. Reflow, text spacing, focus
+visibility and language of parts are among them. For those, AA or A is the
+top of the scale.
+
+The second table lists them on their own, so "AA" does
+not read as a gap. Where the theme could beat the threshold, it does.
 
 ### Met at AAA
 
@@ -44,51 +45,54 @@ required threshold was possible, the theme exceeds it.
 | 2.4.1 Bypass Blocks | A | A skip link, and landmarks on every region |
 | 3.1.2 Language of Parts | AA | Each language link carries its own `lang` and `hreflang` |
 
-The search field is a combobox: results are announced as a count, the selected result is exposed with `aria-activedescendant`, and answers carry their sources as ordinary links.
+The search field is a combobox. Screen readers hear the number of
+results, `aria-activedescendant` marks the selected one, and each answer
+cites its sources as plain links.
 
-The current page in a navigation list is marked with `aria-current`, not colour
-alone, which is 1.4.1 Use of Colour.
+The current page in a navigation list carries `aria-current`, so colour is
+never the only signal (1.4.1 Use of Colour).
 
 ## How it is measured
 
-Contrast is not eyeballed, and neither is anything else here. Two checks run
-against the built site, in both colour schemes:
+Nobody judges contrast by eye here, or anything else. Two checks run on the
+built site, in both colour schemes:
 
 - `make check-contrast` checks every token pair, light and dark.
 - `make check-aaa` checks rendered contrast, target size, reflow and focus in a real browser.
 
-`check-contrast` parses the stylesheet and computes the ratio for every pair
-the theme renders. `check-aaa` goes further, because a token can pass in
-isolation and still be painted on a ground it was never paired with: it reads
-the *computed* colour of every text run as the browser drew it, measures every
-target, resizes every page across a range of viewports asserting nothing scrolls
-sideways, and tabs through every page at several widths hit-testing each focus ring.
+`check-contrast` reads the stylesheet and works out the ratio for every
+pair the theme draws. `check-aaa` goes further. A token can pass on its own
+and still land on a background it was never paired with. So the check reads
+the colour of each run of text as the browser drew it.
 
-Focus is checked by paint order rather than by overlapping rectangles, because
-the two disagree: the skip link deliberately overlaps the masthead and is
-perfectly visible on top of it. Only asking the browser what it would hand a
-click at a given point tells you which is which.
+It also measures every target and resizes every page across many screen
+widths, to prove nothing scrolls sideways. Then it tabs through every page
+at several widths and tests each focus ring.
 
-Any failure returns a non-zero exit code and names the page, the viewport, the
-element and the measurement it missed.
+The focus test asks the browser what sits on top at each point, rather than
+comparing boxes. The two methods disagree: the skip link overlaps the
+masthead on purpose and stays in full view on top of it. Only the browser
+can tell which element a click would reach.
+
+Any failure stops the build. The message names the page, the screen width,
+the element and the measure it missed.
 
 ## What the theme cannot decide
 
-A theme can guarantee presentation. It cannot guarantee the things WCAG asks of
-the words inside it, and claiming otherwise would be the kind of assertion this
+A theme can promise how a page looks. It cannot promise what WCAG asks of
+the words inside it. Claiming that would be the kind of empty promise this
 page exists to avoid.
 
 - **3.1.5 Reading Level (AAA)** depends on your prose, not the template.
-- **2.4.9 Link Purpose, Link Only (AAA)** depends on your link text. The theme names
-  the destination in its own navigation ("Configuration" rather than "read
-  more"), but your content is yours.
-- **3.1.3 Unusual Words** and **3.1.4 Abbreviations (AAA)** ask for glossaries
-  and expansions that only an author can supply.
-- **1.2.x Media alternatives** apply only if you add audio or video; the theme
-  ships none.
+- **2.4.9 Link Purpose, Link Only (AAA)** depends on your link text. The
+  theme's own menus name the page ("Configuration", not "read more"). Your
+  content is yours.
+- **3.1.3 Unusual Words** and **3.1.4 Abbreviations (AAA)** ask for
+  glossaries and expansions. Only an author can write those.
+- **1.2.x Media alternatives** apply only if you add audio or video. The
+  theme ships none.
 - **Image alternative text** is yours to write. The theme's own logo is
-  decorative and hidden from assistive technology, because the brand name
-  follows it as text.
+  decorative and hidden from screen readers, because the brand name follows
+  it as text.
 
-If a criterion is not listed anywhere on this page, treat it as unverified
-rather than met.
+If this page does not list a criterion, treat it as unchecked, not as met.

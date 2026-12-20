@@ -67,7 +67,7 @@ Découvrez six courtes réflexions pour différents moments de la journée, ains
 
 ## Trouver un point de départ
 
-Choisissez Matin quand vous cherchez par où commencer, Pratique quand vous voulez renouer avec une habitude, ou Soir quand vous êtes prêt à faire une pause. Lisez dans l’ordre qui vous convient. Si une question vous semble utile, notez une réponse et revenez-y quand vous en avez besoin.
+Choisissez Matin pour savoir par où commencer. Prenez Pratique pour renouer avec une habitude, ou Soir quand vous êtes prêt à faire une pause. Lisez dans l’ordre qui vous convient. Si une question vous semble utile, notez une réponse et revenez-y quand vous en avez besoin.
 
 ## Matin
 

@@ -129,24 +129,26 @@ fr_current: ' aria-current="true"'
 Chaque page part d'un fichier Markdown.
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
 générateur libre écrit en Rust, le met en forme avec le thème Science. Une
-tâche d'intégration continue génère et publie le résultat, et le dossier de
-sortie n'est jamais versionné. Le code du générateur se trouve dans
+tâche d'intégration continue génère et publie le résultat. Le dossier de
+sortie ne va jamais dans le dépôt.
+
+Le code du générateur se trouve dans
 [son dépôt GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 ## Figures, mathématiques et mise en page
 
-Les méthodes sont écrites en MathML, que les navigateurs affichent sans
-greffon, et la figure d'accueil comme les cellules de carnet sont du HTML
-et du SVG simples. La grille et l'échelle typographique viennent de
+Les méthodes utilisent MathML, que les navigateurs affichent sans greffon.
+La figure d'accueil et les cellules de carnet sont du HTML et du SVG
+simples. La grille et l'échelle typographique viennent de
 [Skeletonic](https://skeletonic.com/), un cadriciel CSS léger que le thème
 Science prolonge.
 
 ## Le contrôle avant publication
 
-On vérifie d'abord le contraste des couleurs du thème. Puis le contrôle
-qualité et l'audit du générateur examinent les données structurées, les
-liens, les métadonnées, l'accessibilité, la politique de sécurité du
-contenu et les empreintes Subresource Integrity. Un seul échec laisse
+Un script vérifie d'abord le contraste des couleurs du thème. Puis les
+contrôles du générateur passent en revue les liens, les métadonnées, les
+données structurées et l'accessibilité. Ils vérifient aussi la politique
+de sécurité et les empreintes des fichiers. Un seul échec laisse
 l'ancien site en ligne.
 
 ## Réutiliser Science

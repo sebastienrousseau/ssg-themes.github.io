@@ -151,9 +151,9 @@ fn main() {
 
 Avec 65 536 points, l'estimation de Halton vaut 3,14166, soit une erreur de
 7 × 10⁻⁵. Sur 20 graines, l'estimation aléatoire s'écartait en moyenne de
-0,004. Ces chiffres ont été calculés pour cette page avec un court script
-Python ; la valeur de Halton est la même dans toute implémentation correcte,
-car la suite n'a pas de graine.
+0,004. Nous avons obtenu ces chiffres pour cette page avec un court script
+Python. Tout code de Halton correct donne la même valeur, car la suite n'a
+pas de graine.
 
 <h2 id="marche-aleatoire">Simuler une marche aléatoire</h2>
 
@@ -180,8 +180,8 @@ fn main() {
 Les intervalles entre les événements d'un processus de Poisson d'intensité λ
 suivent une loi exponentielle de moyenne 1/λ. Tirez-les par inversion, comme
 dans l'équation (5) de la [page des méthodes](/fr/methods/#lois-de-probabilite),
-additionnez-les, puis comparez l'histogramme des intervalles à la densité
-exponentielle.
+puis additionnez-les. Comparez ensuite l'histogramme des intervalles à la
+courbe exponentielle.
 
 ```rust
 use your_library::{Random, dist::Exponential};

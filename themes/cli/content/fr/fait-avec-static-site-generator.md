@@ -169,31 +169,33 @@ fr_current: ' aria-current="true"'
 ## Le générateur
 
 La référence des commandes, les guides et le journal des modifications de
-CLI sont écrits en Markdown.
-[Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, les met en forme avec les gabarits du
-thème CLI en HTML statique, accompagné d'un plan du site et d'un flux RSS.
+CLI partent de fichiers Markdown.
+[Static Site Generator](https://static-site-generator.com/) (SSG) les
+transforme en HTML statique avec les gabarits du thème CLI. SSG est un
+générateur libre écrit en Rust. Il produit aussi un plan du site et un
+flux RSS.
+
 Son code se trouve dans
 [le dépôt de Static Site Generator](https://github.com/sebastienrousseau/static-site-generator).
 
 ## La feuille de style de base
 
 La barre supérieure fixe, les panneaux de menu et les blocs de code
-reposent sur [Skeletonic](https://skeletonic.com/), un petit cadriciel CSS
-que le thème charge avant sa propre feuille de style, en clair comme en
-sombre.
+reposent sur [Skeletonic](https://skeletonic.com/). C'est un petit
+cadriciel CSS que le thème charge avant ses propres styles, en clair
+comme en sombre.
 
 ## Où se trouve la marque
 
 Les gabarits ne contiennent aucun nom de produit. Le nom de CLI, ses
 liens, ses panneaux de menu et les colonnes du pied de page viennent de
-l'en-tête de chaque page : les mêmes gabarits peuvent porter tels quels la
-marque d'un autre outil en ligne de commande.
+l'en-tête de chaque page. Les mêmes gabarits peuvent donc porter la
+marque d'un autre outil en ligne de commande, sans retouche.
 
 ## Ce que vérifie chaque construction
 
-Avant la publication du thème, sa construction mesure le contraste dans
-les deux modes, suit chaque lien, valide les données structurées et
-vérifie qu'aucune page ne charge quoi que ce soit depuis un autre hôte.
-CLI est un contenu d'exemple ; le thème lui-même figure parmi d'autres
-dans [la galerie de thèmes SSG](https://themes.static-site-generator.com/).
+Avant chaque publication, la construction mesure le contraste dans les
+deux modes et suit chaque lien. Elle valide les données structurées et
+vérifie qu'aucune page ne charge rien depuis un autre hôte. CLI est un
+contenu d'exemple. Le thème lui-même figure parmi d'autres dans
+[la galerie de thèmes SSG](https://themes.static-site-generator.com/).

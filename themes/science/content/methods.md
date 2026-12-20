@@ -91,7 +91,7 @@ not divide 2⁶⁴. Science rejects any draw at or above the largest multiple of
 <h2 id="floating-point-numbers">Floating-point numbers</h2>
 
 A double has 53 bits of precision. Science keeps the top 53 bits of a draw
-and scales them, so the result lies in [0, 1) on an even grid of step 2⁻⁵³:
+and scales them. The result lies in [0, 1), on an even grid of step 2⁻⁵³:
 
 <div class="sci-equation"><math display="block"><mi>u</mi><mo>=</mo><mo>⌊</mo><mi>x</mi><mo>/</mo><msup><mn>2</mn><mn>11</mn></msup><mo>⌋</mo><mo>·</mo><msup><mn>2</mn><mrow><mo>−</mo><mn>53</mn></mrow></msup></math><span class="sci-eqno">(3)</span></div>
 

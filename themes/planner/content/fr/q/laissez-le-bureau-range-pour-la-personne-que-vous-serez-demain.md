@@ -65,9 +65,11 @@ translation_key: "q-5"
 >
 > Planner
 
+Prenez cinq minutes avant de partir pour préparer demain. Cette entrée dit quoi ranger, quoi laisser sorti et quoi noter.
+
 ## Préparer la relève en douceur
 
-Avant de terminer, dégagez assez de place pour le travail que vous voulez commencer ensuite. Rangez ce dont vous n’avez plus besoin, laissez le carnet ou le document utile à portée de main, et notez tout ce qui risquerait sinon de vous trotter dans la tête.
+Avant de terminer, dégagez assez de place pour le travail que vous voulez commencer ensuite. Rangez ce dont vous n’avez plus besoin. Laissez le carnet ou le document utile à portée de main. Notez enfin tout ce qui risquerait de vous trotter dans la tête.
 
 Un bureau rangé n’est pas un test de discipline. Même lors d’une journée chargée, poser un seul objet là où vous le retrouverez demain est déjà une bonne passation.
 

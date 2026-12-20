@@ -104,21 +104,21 @@ fr_current: ''
 
 Text and controls on every page of this site pass WCAG 2.2 level AAA
 contrast, in the light scheme and in the dark one. The CLI theme's own
-checks measure the painted colours in a browser, so a colour change that
-breaks a ratio fails the theme's build instead of reaching you.
+checks measure the painted colours in a browser. A colour change that
+breaks a ratio stops the build, so it never reaches you.
 
 ## Moving around with a keyboard
 
 The first Tab stop is a skip link to the main content. Features, Use cases
-and Docs in the top bar are each two controls: a link that opens the page
-and works without JavaScript, and a button that reveals a panel of
-shortcuts. Every control shows a visible focus ring and is at least 44 by
-44 pixels.
+and Docs in the top bar are each two controls. The link opens the page and
+works without JavaScript. The button opens a panel of shortcuts.
+
+Every control shows a clear focus ring and is at least 44 by 44 pixels.
 
 ## Commands and tables
 
-The command reference is an HTML table with header cells, and every
-example is selectable text in a code block, never a picture of a
+The command reference is an HTML table with header cells. Every example
+is text in a code block that you can select, never a picture of a
 terminal. Pages reflow to one column on a narrow screen or at high zoom.
 
 ## Report a barrier

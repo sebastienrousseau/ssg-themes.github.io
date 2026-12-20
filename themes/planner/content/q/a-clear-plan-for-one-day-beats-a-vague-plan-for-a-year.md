@@ -65,6 +65,8 @@ banner: "https://cloudcdn.pro/stocks/images/federico-respini-sYffw0LNr7s-1200.we
 >
 > Planner
 
+Plan one day well instead of a whole year vaguely. This entry shows how to pick one outcome for today and name the next step.
+
 ## Give the day a shape
 
 A useful plan names an outcome and leaves room for the unexpected. Choose one thing that would make today feel purposeful. Then name the next action in words you can carry out. “Send the draft” is easier to start than “move the project forward.”

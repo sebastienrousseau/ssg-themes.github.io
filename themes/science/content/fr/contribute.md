@@ -14,7 +14,7 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
 headline: "Enrichir Science"
-lead: "Nouvelles lois, nouveaux moteurs, documentation et corrections sont bienvenus, avec quelques contrôles qui gardent les suites stables."
+lead: "Nous accueillons volontiers lois, moteurs, documentation et corrections. Quelques contrôles gardent les suites stables."
 brand_name: "Science"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque d'échantillonnage aléatoire pour le calcul scientifique en Rust : générateurs à graine, lois de probabilité, suites quasi aléatoires et un moteur sûr en option."
@@ -125,24 +125,25 @@ fr_current: ' aria-current="true"'
 ---
 ## Proposez d'abord
 
-Un nouveau moteur ou une nouvelle loi demande un ticket avant tout code.
-Indiquez l'article ou l'implémentation de référence suivie, pour que la
-relecture puisse comparer les sorties.
+Ouvrez un ticket avant d'écrire le code d'un nouveau moteur ou d'une
+nouvelle loi. Citez l'article ou le code de référence suivi. La relecture
+pourra alors comparer vos sorties aux siennes.
 
 ## Ce qu'une pull request doit passer
 
-1. Le formatage et l'analyseur ne signalent rien.
+1. Le formateur et l'analyseur ne signalent rien.
 2. Les tests unitaires et les exemples de la documentation passent.
-3. Un nouveau moteur passe les batteries de tests statistiques.
-4. Des tests à graine connue montrent que les suites existantes sont
-   inchangées, ou le changement est marqué comme incompatible.
-5. Les éléments publics sont documentés.
+3. Un nouveau moteur passe les batteries de tests statistiques usuelles.
+4. Des tests à graine fixe montrent que les anciennes suites donnent les
+   mêmes nombres. Sinon, marquez le changement comme incompatible.
+5. Chaque élément public a son commentaire de documentation.
 
-## Style des commits
+## Écrire un commit
 
-Conventional Commits, par exemple `feat(dist): add a gamma distribution`,
-avec un sujet à l'impératif de 50 caractères au plus.
+Suivez Conventional Commits, par exemple
+`feat(dist): add a gamma distribution`. Gardez un sujet court, de
+50 caractères au plus, écrit à l'impératif.
 
 ## Licence
 
-Tout Science, contributions comprises, est sous licence MIT.
+Tout Science relève de la licence MIT, et chaque contribution aussi.

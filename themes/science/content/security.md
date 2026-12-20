@@ -71,10 +71,12 @@ fr_current: ''
 ---
 ## Which generator is safe for secrets?
 
-Only `Random::new_secure()`, available with the `crypto` feature. It runs
-ChaCha20 seeded from the operating system. Xoshiro256++ and PCG pass
-statistical tests, but anyone who sees enough of their output can predict
-the rest, so never use them for keys, tokens or passwords.
+Only `Random::new_secure()`, which comes with the `crypto` feature. It runs
+ChaCha20, seeded from the operating system.
+
+Xoshiro256++ and PCG pass
+statistical tests. Yet anyone who sees enough of their output can predict
+the rest. Never use them for keys, tokens or passwords.
 
 ## What is not promised?
 
@@ -83,10 +85,11 @@ number of steps, so do not use Science where timing could reveal a secret.
 
 ## Reporting a weakness
 
-Email security@example.com rather than opening an issue. You will get an
-acknowledgement, and the fix ships before details are made public.
+Email security@example.com rather than opening an issue. We reply to
+say we have it. The fix ships before anyone makes the details public.
 
 ## Verifying a download
 
-Releases are signed and include a software bill of materials. Check the
-signature before you depend on a new version.
+Each release carries a signature and a list of everything inside it (a
+software bill of materials). Check the signature before you rely on a new
+version.

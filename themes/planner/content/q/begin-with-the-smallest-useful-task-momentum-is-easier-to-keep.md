@@ -65,6 +65,8 @@ banner: "https://cloudcdn.pro/stocks/images/benjamin-davies-mqN-EV9rNlY-1200.web
 >
 > Planner
 
+Stuck on a big task? Start with one that takes ten minutes. This entry shows how to find that first step and keep going.
+
 ## Find a beginning
 
 When a task feels too large, look for a first action that takes ten minutes or less. Open the document and write a heading. Put the ingredients on the counter. Send the message that makes the next decision possible.

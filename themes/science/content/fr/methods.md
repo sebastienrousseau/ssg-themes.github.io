@@ -148,7 +148,7 @@ plus grand multiple de *n*, si bien que chaque valeur de [0, *n*) est
 <h2 id="nombres-flottants">Les nombres flottants</h2>
 
 Un double offre 53 bits de précision. Science garde les 53 bits de poids fort
-d'un tirage et les met à l'échelle : le résultat tombe dans [0, 1) sur une
+d'un tirage et les met à l'échelle. Le résultat tombe dans [0, 1), sur une
 grille régulière de pas 2⁻⁵³ :
 
 <div class="sci-equation"><math display="block"><mi>u</mi><mo>=</mo><mo>⌊</mo><mi>x</mi><mo>/</mo><msup><mn>2</mn><mn>11</mn></msup><mo>⌋</mo><mo>·</mo><msup><mn>2</mn><mrow><mo>−</mo><mn>53</mn></mrow></msup></math><span class="sci-eqno">(3)</span></div>

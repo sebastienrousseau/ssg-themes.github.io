@@ -196,6 +196,5 @@ la sortie standard.
 
 ## Ce qu'il ne fera pas
 
-Il ne fait aucun appel réseau dans son mode par défaut en lecture seule,
-et son outil de suppression refuse tout clone contenant du travail non
-publié.
+Par défaut, il reste en lecture seule et ne fait aucun appel réseau. Son
+outil de suppression refuse tout clone qui contient du travail non publié.

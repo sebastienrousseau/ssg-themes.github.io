@@ -72,8 +72,8 @@ fr_current: ''
 ## A fast default generator
 
 `Random::new()` seeds a Xoshiro256++ generator, 32 bytes of state, from the
-operating system. Bounded integers use rejection sampling, so they are
-unbiased, and floats use every bit of the mantissa.
+operating system. Bounded integers use rejection sampling, which keeps
+them fair. Floats use every bit of the mantissa.
 
 ## Choosing a backend
 
@@ -85,7 +85,7 @@ unbiased, and floats use every bit of the mantissa.
 
 ## Distributions
 
-Uniform, normal, exponential and Poisson distributions are built in. The
+Science ships uniform, normal, exponential and Poisson distributions. The
 `Distribution` trait lets you add your own.
 
 ## Reproducible sequences

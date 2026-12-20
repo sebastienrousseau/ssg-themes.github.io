@@ -65,6 +65,8 @@ translation_key: "q-4"
 >
 > Planner
 
+Une habitude du soir : noter un moment qui vous a aidé aujourd’hui. Cette entrée montre comment le repérer et garder la note simple.
+
 ## Remarquer le détail
 
 En fin de journée, choisissez un moment qui vous a aidé. Ce peut être une conversation qui a éclairci les choses, une tâche terminée ou une pause que vous vous êtes accordée. Notez ce qui s’est passé, sans chercher la réponse la plus impressionnante.
@@ -77,7 +79,7 @@ Certains jours, le détail utile sera tout petit. Vous pouvez aussi reconnaître
 2. Décrivez un détail : qui était là, ce qui a changé ou ce que vous avez remarqué.
 3. Si cela vous aide, notez quelque chose que vous pourriez refaire.
 
-Une note utile peut être aussi simple que « J’ai demandé de l’aide avant la réunion, et l’explication m’a fait gagner du temps. » En dehors du travail, ce pourrait être « J’ai remarqué la lumière sur le chemin du retour et j’ai pris un itinéraire plus lent. »
+Une note utile peut rester toute simple. Par exemple : « J’ai demandé de l’aide avant la réunion. L’explication m’a fait gagner du temps. » Hors du travail : « J’ai vu la belle lumière du soir, alors j’ai pris le chemin le plus long. »
 
 ## Une question à garder
 

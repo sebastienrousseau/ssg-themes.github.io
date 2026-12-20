@@ -183,9 +183,9 @@ travail non validé, non poussé ou mis de côté.
 
 ## Les jetons restent cachés
 
-Les jetons sont lus dans l'environnement et passés à Git par un assistant
-d'identification, jamais sur une ligne de commande ni dans un fichier de
-configuration Git.
+CLI lit les jetons dans l'environnement. Un assistant d'identification les
+passe ensuite à Git. Ils n'apparaissent jamais sur une ligne de commande
+ni dans un fichier de configuration Git.
 
 ## Comment signaler une vulnérabilité ?
 

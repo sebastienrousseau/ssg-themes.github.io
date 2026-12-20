@@ -102,17 +102,16 @@ fr_current: ''
 ---
 ## Using this site
 
-These pages describe CLI, a sample command-line tool. They are provided
-as is, for information. The install script, account names and Git hosts
+These pages describe CLI, a sample command-line tool. We offer them as
+they are, for information only. The install script, account names and Git hosts
 on them are placeholders on example.com, not software you can download.
 
 ## Fictional names
 
-The CLI product and its publisher, Example Co, are invented for this
-demo. A real site built from the theme replaces both in its front matter.
+We made up the CLI product and its publisher, Example Co, for this demo. A real site built from the theme replaces both in its front matter.
 
 ## Reusing the theme
 
-The CLI theme's layouts and sample text are available under the MIT
-licence: copy, change and ship them on your own site, and keep the
-licence notice with the files.
+The CLI theme's layouts and sample text come under the MIT licence. Copy,
+change and ship them on your own site. Keep the licence notice with the
+files.

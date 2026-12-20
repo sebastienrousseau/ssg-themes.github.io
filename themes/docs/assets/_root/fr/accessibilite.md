@@ -1,17 +1,18 @@
 # Déclaration d'accessibilité
 
-> Le thème respecte tous les critères AAA des WCAG 2.2 qu'un thème peut déterminer lui-même. Chaque affirmation ci-dessous est vérifiée par un contrôle automatisé du dépôt, et lorsqu'un critère dépend de vos mots, cette page le dit au lieu de le revendiquer.
+> Le thème respecte chaque critère AAA des WCAG 2.2 qu'un thème peut trancher seul. Un contrôle du dépôt vérifie chaque affirmation ci-dessous. Si un critère dépend de vos mots, la page le dit.
 
 ## Conformité
 
-Le thème vise le **niveau AAA des WCAG 2.2**. Tous les critères AAA qu'un thème
-peut déterminer sont respectés et contrôlés automatiquement.
+Le thème vise le **niveau AAA des WCAG 2.2**. Il respecte chaque critère AAA
+qu'un thème peut trancher, et un contrôle automatique vérifie chacun.
 
-Plusieurs critères qu'un thème de documentation doit satisfaire, dont la
-redistribution, l'espacement du texte, la visibilité du focus et la langue des
-parties, **n'ont pas de niveau AAA**. AA, ou A, *est* le sommet de l'échelle pour ceux-là. Ils sont donc
-listés à part, afin qu'un niveau « AA » ne soit pas pris pour une lacune, et
-lorsqu'il était possible de dépasser le seuil exigé, le thème le dépasse.
+Certains critères **n'ont pas de niveau AAA du tout**. La redistribution,
+l'espacement du texte, la visibilité du focus et la langue des parties en
+font partie. Pour eux, AA ou A *est* le sommet de l'échelle.
+
+Le second tableau les range à part, pour qu'un « AA » ne passe pas pour une
+lacune. Là où le thème pouvait dépasser le seuil, il le dépasse.
 
 ### Respectés au niveau AAA
 
@@ -44,52 +45,57 @@ lorsqu'il était possible de dépasser le seuil exigé, le thème le dépasse.
 | 2.4.1 Contournement de blocs | A | Un lien d'évitement, et des repères sur chaque région |
 | 3.1.2 Langue d'une partie | AA | Chaque lien de langue porte ses propres `lang` et `hreflang` |
 
-Le champ de recherche est une liste déroulante combinée : le nombre de résultats est annoncé, le résultat choisi est exposé par `aria-activedescendant`, et les réponses portent leurs sources sous forme de liens ordinaires.
+Le champ de recherche est une liste déroulante combinée. Les lecteurs
+d'écran entendent le nombre de résultats, `aria-activedescendant` signale le
+résultat choisi, et chaque réponse cite ses sources par de simples liens.
 
-L'élément courant d'une navigation est signalé par `aria-current`, et non par la
-seule couleur, ce qui satisfait 1.4.1 Utilisation de la couleur.
+Dans une navigation, `aria-current` signale la page en cours : la couleur
+n'est jamais le seul repère (1.4.1 Utilisation de la couleur).
 
 ## Comment c'est mesuré
 
-Le contraste n'est pas jugé à l'œil, et rien d'autre ici non plus. Deux
-vérifications s'exécutent sur le site construit, dans les deux thèmes :
+Personne ne juge ici le contraste à l'œil, ni rien d'autre. Deux
+vérifications tournent sur le site construit, dans les deux modes :
 
 - `make check-contrast` vérifie chaque paire de jetons, en clair et en sombre.
 - `make check-aaa` vérifie le contraste rendu, les cibles, la redistribution et le focus dans un vrai navigateur.
 
-`check-contrast` analyse la feuille de style et calcule le rapport de chaque
-paire rendue. `check-aaa` va plus loin, car un jeton peut réussir isolément puis
-être peint sur un fond avec lequel il n'a jamais été associé : elle lit la
-couleur *calculée* de chaque passage de texte tel que le navigateur l'a dessiné,
-mesure chaque cible, redimensionne chaque page sur une série de fenêtres en vérifiant
-l'absence de défilement latéral, et parcourt chaque page au clavier sur
-plusieurs largeurs en testant chaque anneau de focus.
+`check-contrast` lit la feuille de style et calcule le rapport de chaque
+paire que le thème affiche. `check-aaa` va plus loin. Un jeton peut réussir
+seul, puis tomber sur un fond auquel personne ne l'a associé. La
+vérification lit donc la couleur de chaque passage de texte, telle que le
+navigateur l'a dessinée.
 
-Le focus est vérifié par ordre de peinture plutôt que par chevauchement de
-rectangles, car les deux se contredisent : le lien d'évitement chevauche
-volontairement l'en-tête tout en restant parfaitement visible au-dessus. Seule
-la question « que recevrait un clic à cet endroit ? » permet de trancher.
+Elle mesure aussi chaque cible et redimensionne chaque page sur de
+nombreuses largeurs, pour prouver que rien ne défile de côté. Puis elle
+parcourt chaque page au clavier, sur plusieurs largeurs, et teste chaque
+anneau de focus.
 
-Tout échec renvoie un code de sortie non nul en nommant la page, la fenêtre,
+Le test du focus demande au navigateur ce qui se trouve au-dessus en chaque
+point, au lieu de comparer des rectangles. Les deux méthodes se contredisent
+: le lien d'évitement chevauche l'en-tête exprès, et reste bien visible
+par-dessus. Seul le navigateur sait quel élément recevrait un clic.
+
+Tout échec arrête la construction. Le message nomme la page, la largeur,
 l'élément et la mesure manquée.
 
 ## Ce que le thème ne peut pas décider
 
-Un thème peut garantir la présentation. Il ne peut pas garantir ce que les WCAG
-demandent aux mots qu'il contient, et prétendre le contraire serait exactement
-le genre d'affirmation que cette page cherche à éviter.
+Un thème peut garantir la présentation. Il ne peut pas garantir ce que les
+WCAG demandent aux mots qu'il contient. Le prétendre serait justement le
+genre de promesse creuse que cette page veut éviter.
 
 - **3.1.5 Niveau de lecture (AAA)** dépend de votre prose, pas du gabarit.
-- **2.4.9 Fonction du lien (lien seul, AAA)** dépend de vos intitulés. Le thème
-  nomme la destination dans sa propre navigation (« Configuration » plutôt que
-  « en savoir plus »), mais votre contenu vous appartient.
+- **2.4.9 Fonction du lien (lien seul, AAA)** dépend de vos intitulés. Les
+  menus du thème nomment la page (« Configuration », pas « en savoir
+  plus »). Votre contenu vous appartient.
 - **3.1.3 Mots inhabituels** et **3.1.4 Abréviations (AAA)** demandent des
-  glossaires et des développements que seul un auteur peut fournir.
+  glossaires et des développements. Seul un auteur peut les écrire.
 - **1.2.x Alternatives aux médias** ne s'appliquent que si vous ajoutez de
-  l'audio ou de la vidéo ; le thème n'en livre aucun.
+  l'audio ou de la vidéo. Le thème n'en livre aucun.
 - **Le texte alternatif des images** vous revient. Le logo du thème est
-  décoratif et masqué aux technologies d'assistance, car le nom de la marque
-  le suit en texte.
+  décoratif et caché aux lecteurs d'écran, car le nom de la marque le suit
+  en texte.
 
-Si un critère n'apparaît nulle part sur cette page, considérez-le comme non
-vérifié plutôt que comme respecté.
+Si cette page ne cite pas un critère, tenez-le pour non vérifié, pas pour
+respecté.

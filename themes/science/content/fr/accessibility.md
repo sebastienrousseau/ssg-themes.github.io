@@ -125,10 +125,10 @@ fr_current: ' aria-current="true"'
 ---
 ## Ce qui est prévu
 
-- La comparaison des moteurs de la [page fonctionnalités](/fr/features/) et
-  le tableau des constructeurs du [guide de l'API](/fr/documentation/)
-  utilisent des cellules d'en-tête : les aides techniques lisent chaque
-  valeur avec le nom de sa colonne.
+- Le tableau des moteurs de la [page fonctionnalités](/fr/features/) et
+  celui des constructeurs du [guide de l'API](/fr/documentation/) ont des
+  cellules d'en-tête. Un lecteur d'écran lit chaque valeur avec le nom de
+  sa colonne.
 - L'exemple du lancer de dé de la [page de démarrage](/fr/getting-started/)
   est du texte dans un bloc de code, que l'on peut sélectionner, copier et
   agrandir.

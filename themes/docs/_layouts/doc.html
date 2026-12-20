@@ -1,38 +1,6 @@
 {{#extends "base"}}
 {{#block "main"}}
 <div class="lu-wide doc-shell">
-  <!-- One navigation landmark for both widths: open beside the article on
-       wide screens, folded above it on narrow ones (main.js closes it).
-       Without scripts it stays open, which is still usable. -->
-  <details class="doc-side fold" open>
-    <summary class="fold-h">{{label_docs}}</summary>
-    <nav aria-label="{{label_docs_nav}}">
-      <p class="side-h">{{grp_start}}</p>
-      <ul class="side-list">
-        <li><a href="{{locale_path}}{{slug_install}}/"{{!cur_install}}>{{side_install}}</a></li>
-        <li><a href="{{locale_path}}{{slug_quickstart}}/"{{!cur_quickstart}}>{{side_quickstart}}</a></li>
-      </ul>
-      <p class="side-h">{{grp_guides}}</p>
-      <ul class="side-list">
-        <li><a href="{{locale_path}}{{slug_config}}/"{{!cur_config}}>{{side_config}}</a></li>
-        <li><a href="{{locale_path}}{{slug_auth}}/"{{!cur_auth}}>{{side_auth}}</a></li>
-        <li><a href="{{locale_path}}{{slug_apps}}/"{{!cur_apps}}>{{side_apps}}</a></li>
-      </ul>
-      <p class="side-h">{{grp_concepts}}</p>
-      <ul class="side-list">
-        <li><a href="{{locale_path}}{{slug_search}}/"{{!cur_search}}>{{side_search}}</a></li>
-        <li><a href="{{locale_path}}{{slug_a11y}}/"{{!cur_a11y}}>{{side_a11y}}</a></li>
-      </ul>
-      <p class="side-h">{{grp_ref}}</p>
-      <ul class="side-list">
-        <li><a href="{{locale_path}}{{slug_api}}/"{{!cur_api}}>{{side_api}}</a></li>
-        <li><a href="{{locale_path}}{{slug_sdks}}/"{{!cur_sdks}}>{{side_sdks}}</a></li>
-        <li><a href="{{locale_path}}{{slug_ref}}/"{{!cur_ref}}>{{side_ref}}</a></li>
-        <li><a href="{{locale_path}}{{slug_changes}}/"{{!cur_changes}}>{{side_changes}}</a></li>
-      </ul>
-    </nav>
-  </details>
-
   <article class="doc-main">
     <p class="doc-kind">{{group_label}}</p>
     <h1 class="doc-h">{{headline}}</h1>
@@ -88,5 +56,39 @@
       </a>{{/if}}
     </nav>
   </article>
+
+  <!-- One navigation landmark for both widths. It follows the article in
+       the DOM so the h1 and lead come first: the grid places it in the
+       left column on wide screens; on narrow ones it is folded below the
+       article (main.js closes it). Without scripts it stays open, which is
+       still usable. -->
+  <details class="doc-side fold" open>
+    <summary class="fold-h">{{label_docs}}</summary>
+    <nav aria-label="{{label_docs_nav}}">
+      <p class="side-h">{{grp_start}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_install}}/"{{!cur_install}}>{{side_install}}</a></li>
+        <li><a href="{{locale_path}}{{slug_quickstart}}/"{{!cur_quickstart}}>{{side_quickstart}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_guides}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_config}}/"{{!cur_config}}>{{side_config}}</a></li>
+        <li><a href="{{locale_path}}{{slug_auth}}/"{{!cur_auth}}>{{side_auth}}</a></li>
+        <li><a href="{{locale_path}}{{slug_apps}}/"{{!cur_apps}}>{{side_apps}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_concepts}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_search}}/"{{!cur_search}}>{{side_search}}</a></li>
+        <li><a href="{{locale_path}}{{slug_a11y}}/"{{!cur_a11y}}>{{side_a11y}}</a></li>
+      </ul>
+      <p class="side-h">{{grp_ref}}</p>
+      <ul class="side-list">
+        <li><a href="{{locale_path}}{{slug_api}}/"{{!cur_api}}>{{side_api}}</a></li>
+        <li><a href="{{locale_path}}{{slug_sdks}}/"{{!cur_sdks}}>{{side_sdks}}</a></li>
+        <li><a href="{{locale_path}}{{slug_ref}}/"{{!cur_ref}}>{{side_ref}}</a></li>
+        <li><a href="{{locale_path}}{{slug_changes}}/"{{!cur_changes}}>{{side_changes}}</a></li>
+      </ul>
+    </nav>
+  </details>
 </div>
 {{/block}}

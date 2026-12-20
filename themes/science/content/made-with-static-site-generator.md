@@ -86,10 +86,10 @@ framework that the Science theme extends.
 
 ## The gate before publishing
 
-First the theme's colour contrast is checked. Then the generator's own
-quality gate and audit look at structured data, links, page metadata,
-accessibility, the content security policy and Subresource Integrity
-hashes. A single failure keeps the old site online.
+A script first checks the theme's colour contrast. Then the generator's
+own checks look at links, page tags, structured data and access for all.
+They also check the security policy and the file hashes. One failure keeps
+the old site online.
 
 ## Using Science for another project
 

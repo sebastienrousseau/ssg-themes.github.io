@@ -80,15 +80,15 @@ fr_current: ''
 
 ## Why do my seeded tests fail?
 
-Two libraries given the same seed produce different sequences, because their
-algorithms differ. Regenerate any expected values your tests store, then
-commit them with the switch.
+Two libraries give different numbers from the same seed, because their
+methods differ. Rebuild the expected values your tests store. Then commit
+them with the switch.
 
 ## Upgrading from 1.0 to 1.1
 
-Bounded integers are now unbiased, so `rng.int` returns different values for
-a given seed than in 1.0. Other methods are unchanged. Refresh snapshot tests
-that depend on bounded integers.
+Bounded integers are now fair, so `rng.int` gives new values for a seed
+that worked in 1.0. Every other method gives the same numbers as before.
+Refresh the snapshot tests that use bounded integers.
 
 ## Every upgrade
 

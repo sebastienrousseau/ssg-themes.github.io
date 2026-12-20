@@ -146,7 +146,7 @@ related_3_label: "Clés de front matter"
 ---
 
 <div class="callout callout-sample" role="note">
-<p><strong class="callout-h">Produit fictif</strong> L'API Docs est fictive et aucune requête de cette page n'atteint un vrai service. La mise en page est celle que reçoit votre propre référence : les paramètres de chaque point de terminaison à côté de sa requête et de sa réponse.</p>
+<p><strong class="callout-h">Produit fictif</strong> L'API Docs est fictive et aucune requête de cette page n'atteint un vrai service. Votre propre référence reçoit la même mise en page : les paramètres de chaque point de terminaison à côté de sa requête et de sa réponse.</p>
 </div>
 
 Tous les points de terminaison se trouvent sous `https://api.example.com/v1`, reçoivent et renvoient du JSON, et demandent une [clé bearer](/docs/fr/authentification/).
@@ -290,7 +290,7 @@ curl -X PUT https://api.example.com/v1/pages/demarrage-rapide \
 
 <p class="endpoint-line"><span class="method method-delete">DELETE</span> <code>/v1/pages/{slug}</code></p>
 
-Supprime la page dans toutes les langues. L'opération est irréversible ; le slug peut être réutilisé aussitôt.
+Supprime la page dans toutes les langues. L'opération est définitive ; vous pouvez réutiliser le slug aussitôt.
 
 <h3 id="supprimer-une-page-parametres">Paramètres</h3>
 <dl class="params">

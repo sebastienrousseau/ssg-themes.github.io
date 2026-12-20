@@ -65,6 +65,8 @@ translation_key: "q-1"
 >
 > Planner
 
+Mieux vaut bien planifier un jour que vaguement une année. Cette entrée montre comment choisir un résultat pour aujourd’hui et nommer la prochaine étape.
+
 ## Donner forme à la journée
 
 Un plan utile nomme un résultat et laisse de la place à l’imprévu. Choisissez une chose qui donnerait du sens à votre journée, puis formulez la prochaine action avec des mots que vous pouvez mettre en pratique. « Envoyer le brouillon » se commence plus facilement que « faire avancer le projet ».

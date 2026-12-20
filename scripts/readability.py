@@ -56,9 +56,8 @@ import readability_text as rt
 # (tests/unit/test_readability.py), and tests/aaa/content-first.mjs holds
 # the same set as CONTENT_PENDING.
 READABILITY_PENDING = frozenset({
-    "(gallery)", "accounting", "advisor", "audio", "blog", "cli", "club",
-    "consulting", "docs", "ecommerce", "investment", "opensource", "payments", "planner",
-    "research", "science", "security",
+    "(gallery)", "accounting", "advisor", "audio", "blog", "club", "consulting",
+    "ecommerce", "investment", "opensource", "payments", "research",
 })
 
 GALLERY = {"/": "(gallery)", "/fr/": "(gallery)", "/404.html": "(gallery)", "/fr/404.html": "(gallery)"}

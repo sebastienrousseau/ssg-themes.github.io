@@ -126,11 +126,12 @@ fr_current: ' aria-current="true"'
 ---
 ## Quel générateur convient aux secrets ?
 
-Uniquement `Random::new_secure()`, disponible avec l'option `crypto`. Il
-fait tourner ChaCha20 avec une graine fournie par le système. Xoshiro256++
-et PCG passent les tests statistiques, mais qui observe assez de leur sortie
-peut prédire la suite : ne les utilisez jamais pour des clés, des jetons ou
-des mots de passe.
+Uniquement `Random::new_secure()`, livré avec l'option `crypto`. Il fait
+tourner ChaCha20, avec une graine fournie par le système.
+
+Xoshiro256++ et PCG passent les tests statistiques. Pourtant, qui observe
+assez de leur sortie peut prédire la suite. Ne les utilisez jamais pour des
+clés, des jetons ou des mots de passe.
 
 ## Ce qui n'est pas promis
 
@@ -140,11 +141,12 @@ durée pourrait trahir un secret.
 
 ## Signaler une faiblesse
 
-Écrivez à security@example.com plutôt que d'ouvrir un ticket. Vous recevrez
-un accusé de réception, et le correctif sort avant que les détails ne
-soient publiés.
+Écrivez à security@example.com plutôt que d'ouvrir un ticket. Nous vous
+répondons pour confirmer la réception. Le correctif sort avant que
+quiconque ne rende les détails publics.
 
 ## Vérifier un téléchargement
 
-Les versions sont signées et incluent une nomenclature logicielle. Vérifiez
-la signature avant de dépendre d'une nouvelle version.
+Chaque version porte une signature et la liste de ce qu'elle contient (une
+nomenclature logicielle). Vérifiez la signature avant de vous fier à une
+nouvelle version.

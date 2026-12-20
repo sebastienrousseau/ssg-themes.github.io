@@ -14,7 +14,7 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
 headline: "The people and promises behind Science"
-lead: "A random-number library for Rust, maintained in the open, with a versioning rule written around reproducible sequences."
+lead: "Science is a random-number library for Rust, built in the open. Its version rule protects the numbers your seeds give."
 brand_name: "Science"
 brand_id: "your-library"
 product_description: "A sample library for random sampling in scientific Rust: seeded generators, probability distributions and quasi-random sequences, plus an optional secure backend."
@@ -70,23 +70,23 @@ fr_current: ''
 ---
 ## Who maintains Science?
 
-The maintainers at Example Co, a fictional company that stands in for a
-real team in this sample, review and release Science. Outside contributors
-add backends, distributions and fixes, and the repository lists each of
-them.
+A small team at Example Co reviews and releases Science. Example Co is a
+made-up company that stands in for a real team in this sample. Outside
+contributors add backends, distributions and fixes. The repository names
+each of them.
 
-## Where can I find things?
+## Where to find the code and the reference
 
-- The code, written in Rust and released under the MIT licence, is in the
+- The Rust code, under the MIT licence, lives in the
   [Science source repository](https://example.com/your-library/source/).
-- Every public type and method is described in the
-  [Science API reference](https://example.com/your-library/api/).
-- Questions go through the [contact page](/contact/); weaknesses in the
-  secure backend go through the [security page](/security/).
+- The [Science API reference](https://example.com/your-library/api/) covers
+  every public type and method.
+- Send questions through the [contact page](/contact/). Report a weakness in
+  the secure backend through the [security page](/security/).
 
-## What does a version number promise?
+## What a version number promises
 
-Science follows Semantic Versioning, with one extra rule: any change to the
-numbers a seeded generator returns is listed in the [changelog](/changelog/)
-and explained in the [migration guide](/migration/), even when the API stays
-the same. Saved test expectations then never break without warning.
+Science follows Semantic Versioning, plus one rule of its own. If the
+numbers from a seeded generator change, the [changelog](/changelog/) says
+so. The [migration guide](/migration/) then shows what to update, even when
+the API stays the same. Your saved test results never break without warning.

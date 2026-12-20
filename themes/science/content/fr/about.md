@@ -125,24 +125,23 @@ fr_current: ' aria-current="true"'
 ---
 ## Qui maintient Science ?
 
-Les mainteneurs d'Example Co, une entreprise fictive qui tient lieu
-d'équipe réelle dans cet exemple, relisent et publient Science. Des
+Une petite équipe d'Example Co relit et publie Science. Example Co est une
+entreprise fictive : elle tient lieu d'équipe réelle dans cet exemple. Des
 contributeurs extérieurs ajoutent des moteurs, des lois de probabilité et
-des corrections, et le dépôt les cite tous.
+des corrections. Le dépôt les cite tous.
 
-## Où trouver quoi ?
+## Où trouver le code et la référence
 
-- Le code, écrit en Rust et publié sous licence MIT, se trouve dans le
+- Le code Rust, sous licence MIT, se trouve dans le
   [dépôt du code source de Science](https://example.com/your-library/source/).
-- Chaque type et chaque méthode publics sont décrits dans la
-  [référence de l'API de Science](https://example.com/your-library/api/).
-- Les questions passent par la [page contact](/fr/contact/) ; les faiblesses
-  du moteur sûr, par la [page sécurité](/fr/security/).
+- La [référence de l'API de Science](https://example.com/your-library/api/)
+  décrit chaque type et chaque méthode publics.
+- Posez vos questions sur la [page contact](/fr/contact/). Signalez une
+  faiblesse du moteur sûr par la [page sécurité](/fr/security/).
 
-## Que promet un numéro de version ?
+## Ce que promet un numéro de version
 
-Science suit le versionnage sémantique, avec une règle de plus : tout
-changement des nombres produits par une graine donnée figure dans
-l'[historique des versions](/fr/changelog/) et dans le
-[guide de migration](/fr/migration/), même si l'API ne change pas. Les
-valeurs attendues de vos tests ne cassent jamais sans prévenir.
+Science suit le versionnage sémantique, plus une règle à elle. Si les
+nombres d'une graine donnée changent, l'[historique des versions](/fr/changelog/)
+le dit. Le [guide de migration](/fr/migration/) indique alors quoi mettre à
+jour, même si l'API ne bouge pas. Vos tests ne cassent jamais sans prévenir.

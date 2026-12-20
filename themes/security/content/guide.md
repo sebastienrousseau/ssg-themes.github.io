@@ -72,9 +72,7 @@ search_count: "{n} results found"
 ---
 ## The life of a command
 
-You type a command on your laptop. Security asks the server for a one-time
-challenge, your security key signs it after you touch it, and the signed
-request travels to the server over SSH.
+You type a command on your laptop. Security asks the server for a one-time challenge. Your security key signs it when you touch the key. The signed request then travels to the server over SSH.
 
 ```sh
 security my-server "uptime"
@@ -88,6 +86,5 @@ challenge it has seen before and refuses a request signed for another site.
 
 ## Algorithms
 
-Signatures use the algorithms your security key supports. Requests are
-encrypted before they leave your laptop. Read the release notes for what is
+Signatures use the algorithms your security key supports. Security encrypts each request before it leaves your laptop. Read the release notes for what is
 post-quantum today and what is not.

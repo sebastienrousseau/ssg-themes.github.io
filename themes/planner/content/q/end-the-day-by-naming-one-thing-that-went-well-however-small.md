@@ -65,9 +65,11 @@ banner: "https://cloudcdn.pro/stocks/images/benjamin-voros-phIFdC6lA4Ea-1200.web
 >
 > Planner
 
+A short evening habit: write down one moment that helped today. This entry shows how to notice it and keep the note simple.
+
 ## Notice the detail
 
-At the end of the day, choose one moment that helped. It might be a clarifying conversation, a finished task or a pause you gave yourself. Write down what happened rather than searching for the most impressive answer.
+Before you close the day, choose one moment that helped. It might be a clarifying conversation, a finished task or a pause you gave yourself. Write down what happened rather than searching for the most impressive answer.
 
 Some days the useful detail will be very small. You can acknowledge what was difficult too. This is an invitation to notice, not a requirement to feel positive.
 

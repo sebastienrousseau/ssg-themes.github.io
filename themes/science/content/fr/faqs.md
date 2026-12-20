@@ -14,7 +14,7 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "FAQ"
 headline: "Questions sur Science"
-lead: "Les réponses courtes d'abord ; les autres pages donnent le détail."
+lead: "Des réponses courtes sur la sécurité, les tirages reproductibles, no_std, le choix du moteur et la licence. Les autres pages donnent le détail."
 nav_faqs: "true"
 brand_name: "Science"
 brand_id: "your-library"
@@ -128,7 +128,7 @@ fr_current: ' aria-current="true"'
 <section class="faq" aria-labelledby="faq-heading">
 <h2 id="faq-heading" class="faq-title">Utiliser Science</h2>
 <div class="faq-list">
-<details class="faq-item"><summary>Qu'est-ce que Science ?</summary><div class="faq-answer"><p>Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires.</p></div></details>
+<details class="faq-item"><summary>Qu'est-ce que Science ?</summary><div class="faq-answer"><p>Une bibliothèque libre de nombres aléatoires pour Rust. Elle offre un générateur rapide par défaut, des moteurs en option, des lois de probabilité et des suites quasi aléatoires.</p></div></details>
 <details class="faq-item"><summary>Est-elle cryptographiquement sûre ?</summary><div class="faq-answer"><p>Le générateur par défaut ne l'est pas. Activez l'option crypto et utilisez Random::new_secure() pour les secrets.</p></div></details>
 <details class="faq-item"><summary>Puis-je obtenir les mêmes nombres à chaque exécution ?</summary><div class="faq-answer"><p>Oui. Amorcez vous-même le générateur avec from_u64_seed : la suite est la même à chaque exécution et sur chaque plateforme.</p></div></details>
 <details class="faq-item"><summary>Fonctionne-t-elle sans la bibliothèque standard ?</summary><div class="faq-answer"><p>Oui. Sans les fonctionnalités par défaut, le cœur se compile pour les cibles embarquées et wasm32 sans allocateur.</p></div></details>
@@ -147,7 +147,7 @@ fr_current: ' aria-current="true"'
       "name": "Qu'est-ce que Science ?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires."
+        "text": "Une bibliothèque libre de nombres aléatoires pour Rust. Elle offre un générateur rapide par défaut, des moteurs en option, des lois de probabilité et des suites quasi aléatoires."
       }
     },
     {

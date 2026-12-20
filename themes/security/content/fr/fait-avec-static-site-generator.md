@@ -75,10 +75,8 @@ search_count: "{n} résultats trouvés"
 
 Security vous demande de faire confiance à une clé matérielle, pas à un
 serveur. Son site suit la même idée.
-[Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, construit chaque page (l'accroche, les
-cartes de fonctionnalités, la FAQ et le guide) sous forme de fichiers,
-avant toute publication. Aucun serveur d'application, aucun script tiers
+
+[Static Site Generator](https://static-site-generator.com/) (SSG), un générateur libre écrit en Rust, construit chaque page en fichiers avant toute publication. Cela vaut pour l'accroche, les cartes de fonctionnalités, la FAQ et le guide. Aucun serveur d'application, aucun script tiers
 sur aucune page.
 
 ## Ce qui lui donne sa forme
@@ -89,10 +87,7 @@ sont propres au thème Security. Ils reposent sur les styles de base de
 
 ## Où se trouve la marque
 
-Les gabarits ne contiennent aucun nom de produit. Le nom de Security, ses
-liens et ses textes, en anglais comme en français, viennent de l'en-tête
-de chaque page : les mêmes gabarits peuvent porter la marque d'un autre
-outil de sécurité.
+Les gabarits ne contiennent aucun nom de produit. Le nom de Security, ses liens et ses textes, en anglais comme en français, viennent de l'en-tête de chaque page. Les mêmes gabarits peuvent donc porter la marque d'un autre outil de sécurité.
 
 ## Vérifiez par vous-même
 

@@ -137,8 +137,8 @@ related_1_href: "/docs/search/"
 related_1_label: "Search and answers"
 related_2_href: "/docs/configuration/"
 related_2_label: "Configure the theme"
-related_3_href: "/docs/reference/"
-related_3_label: "Front-matter keys"
+related_3_href: "/docs/accessibility/"
+related_3_label: "Accessibility"
 ---
 
 ## Unreleased
@@ -155,8 +155,8 @@ related_3_label: "Front-matter keys"
 ### Changed
 
 - The side navigation follows Diataxis in four groups: Get started, Guides, Concepts and Reference.
-- A calmer layout: a white home page with topic tiles, a topic navigator beside one reading column, and code listings that follow the light or dark scheme.
-- Text uses the platform's own interface face and code its monospace face, so no font is downloaded.
+- A calmer layout. The home page is white with topic tiles, a topic navigator sits beside one reading column, and code follows the light or dark scheme.
+- Text uses the platform's own interface face and code its monospace face, so the site downloads no font.
 - Spacing, type and widths derive from the golden ratio; the header, page and footer share one width.
 - The palette is neutral grey with one violet accent. Every pair is still checked at WCAG AAA in both schemes.
 
@@ -178,4 +178,4 @@ Released on 30 August 2026.
 
 ## About this format
 
-Entries are grouped as Added, Changed, Fixed and Removed, following [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). Unreleased collects changes merged since the last version.
+Entries fall under Added, Changed, Fixed and Removed, following [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). Unreleased collects changes merged since the last version.

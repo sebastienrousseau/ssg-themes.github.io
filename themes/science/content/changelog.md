@@ -68,8 +68,7 @@ label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
-These entries are sample content that shows the format of a release
-history.
+These entries are sample content. They show how a release history reads.
 
 ## Unreleased
 
@@ -77,12 +76,12 @@ history.
 
 ## 1.1.0 - 2026-11-30
 
-- Added: Sobol sequences behind the `quasirandom` feature.
-- Added: a ChaCha20 backend behind the `crypto` feature.
-- Changed: bounded integers use rejection sampling, so they are unbiased.
-  Seeded sequences of bounded integers differ from 1.0.
+- Added: Sobol sequences, behind the `quasirandom` feature.
+- Added: a ChaCha20 backend, behind the `crypto` feature.
+- Changed: bounded integers now use rejection sampling, which makes them
+  fair. Seeded runs of bounded integers give new numbers from this release.
 
 ## 1.0.0 - 2026-06-15
 
-- First stable release: the Xoshiro256++ default generator, uniform and
-  normal distributions, and `no_std` builds.
+- First stable release. It has the Xoshiro256++ default generator, uniform
+  and normal draws, and `no_std` builds.

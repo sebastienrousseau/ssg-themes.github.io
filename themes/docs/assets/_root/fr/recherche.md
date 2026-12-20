@@ -4,28 +4,56 @@
 
 ## Ce que lit la recherche
 
-La recherche couvre chaque section titrée de chaque page dans la langue du lecteur. Le script de construction du thème découpe chaque page à ses titres `##` et `###` : un résultat ouvre la section qui répond à la question, pas seulement la page qui la contient. L'index est un fichier JSON statique servi avec le site ; aucune requête ne quitte le navigateur.
+La recherche couvre chaque section titrée de chaque page, dans la langue du
+lecteur. Le script de construction du thème découpe chaque page à ses titres
+`##` et `###`. Un résultat ouvre ainsi la section qui répond à la question,
+pas seulement la page qui la contient. L'index est un fichier JSON statique
+servi avec le site, et aucune requête ne quitte le navigateur.
 
 ## Comment les résultats sont classés
 
-Chaque section reçoit un score BM25, la fonction de classement dont partent la plupart des moteurs de recherche ; une correspondance dans un titre de page ou de section compte davantage qu'une correspondance dans le texte. Avant le calcul, la requête passe par quatre étapes :
+Chaque section reçoit un score BM25, la méthode de classement de départ de
+la plupart des moteurs de recherche. Un mot trouvé dans un titre de page ou
+de section pèse plus qu'un mot trouvé dans le texte. Avant le calcul, la
+requête passe par quatre étapes :
 
-1. **Les mots sont ramenés à leur racine**, si bien que « authentifier », « authentifiée » et « authentification » se rejoignent.
-2. **Les mots courants sont écartés**, pour que « comment est-ce que je » n'écrase pas les mots qui comptent.
-3. **Des synonymes sont ajoutés** à partir d'un court vocabulaire de développeur : une question sur les jetons trouve aussi la page sur les clés, et une question sur la mise en place trouve le guide d'installation.
-4. **Des mots proches sont ajoutés** à partir de vecteurs de mots que le script apprend sur vos propres pages : les mots qui reviennent dans les mêmes sections finissent voisins, et les plus proches voisins de chaque mot rejoignent la requête avec un poids moindre.
+1. **Racines :** la recherche ramène chaque mot à sa racine. « authentifier »,
+   « authentifiée » et « authentification » se rejoignent.
+2. **Mots courants :** elle écarte des mots comme « comment est-ce que je »,
+   pour qu'ils n'écrasent pas ceux qui comptent.
+3. **Synonymes :** elle ajoute des mots tirés d'un court vocabulaire de
+   développeur. Une question sur les jetons trouve aussi la page sur les
+   clés. Une question sur la mise en place trouve le guide d'installation.
+4. **Mots proches :** le script apprend des vecteurs de mots sur vos propres
+   pages. Les mots qui partagent souvent une section deviennent voisins. Les
+   plus proches voisins de chaque mot rejoignent la requête, avec un poids
+   moindre.
 
-Un mot mal orthographié qui ne correspond à rien est rapproché du mot le plus proche de l'index par triplets de lettres communs : un mot tapé avec une lettre en moins ou inversée trouve toujours la page qui l'écrit correctement.
+Un mot mal orthographié peut ne rien trouver. La recherche choisit alors le
+mot de l'index le plus proche, d'après les triplets de lettres qu'ils
+partagent. Un mot avec une lettre en moins ou inversée trouve donc la page
+qui l'écrit bien.
 
 ## Comment répond « Demander à la documentation »
 
-Tapez une question, ou choisissez « Demander à la documentation », et le panneau compose une réponse à partir de la documentation elle-même. Il prend les sections les mieux classées, choisit les phrases qui partagent le plus de sens avec la question et les affiche avec un lien numéroté vers chaque section source.
+Tapez une question, ou choisissez « Demander à la documentation ». Le
+panneau construit alors une réponse à partir de la documentation elle-même.
+Il prend les meilleures sections et choisit les phrases les plus proches de
+la question par le sens. Il les affiche avec un lien numéroté vers chaque
+section source.
 
-**Remarque:** Les réponses sont extraites, pas générées. Aucun modèle de langage ne tourne et rien n'est envoyé à un serveur : une réponse ne peut dire que ce qu'une page dit déjà. Quand aucune section ne correspond assez bien, le panneau le signale et liste les pages les plus proches.
+**Remarque:** Le panneau cite les réponses ; il ne les rédige pas. Aucun modèle de langage ne tourne et rien ne part vers un serveur : une réponse ne peut dire que ce qu'une page dit déjà. Quand aucune section ne correspond assez bien, le panneau le dit et liste les pages les plus proches.
 
 ## Agents et copie en Markdown
 
-Chaque page de documentation propose « Copier la page » et « Voir en Markdown », qui servent une copie Markdown simple de la page, écrite par le même script. La racine du site porte `llms.txt`, un court index de toutes les pages selon la proposition llms.txt, et `llms-full.txt` avec toutes les pages dans l'ordre de lecture, pour qu'un assistant lise toute la documentation en une requête.
+Chaque page de documentation propose « Copier la page » et « Voir en
+Markdown ». Les deux servent une copie Markdown simple de la page, écrite
+par le même script.
+
+La racine du site porte `llms.txt`, un court index de toutes les pages
+selon la proposition llms.txt. Elle porte aussi `llms-full.txt`, avec toutes
+les pages dans l'ordre de lecture. Un assistant peut ainsi lire toute la
+documentation en une seule requête.
 
 ## Clavier
 
@@ -40,7 +68,7 @@ Chaque page de documentation propose « Copier la page » et « Voir en Markdown
 
 ### La recherche envoie-t-elle ma requête quelque part ?
 
-Non. L'index est un fichier du même site, chargé à la première utilisation du champ de recherche, et la correspondance s'effectue dans le navigateur.
+Non. L'index est un fichier du même site. Le navigateur le charge la première fois que vous utilisez le champ de recherche, puis fait lui-même la correspondance.
 
 ### « Demander à la documentation » utilise-t-il un modèle de langage ?
 
@@ -52,4 +80,4 @@ L'index français de cette démonstration pèse environ 75 Ko, 23 Ko compressé,
 
 ### Cela fonctionne-t-il sans JavaScript ?
 
-Les pages, la navigation, le sommaire et le code fonctionnent sans scripts. La recherche et les réponses demandent JavaScript : le champ de recherche est masqué quand les scripts sont désactivés.
+Les pages, la navigation, le sommaire et le code fonctionnent sans scripts. La recherche et les réponses demandent JavaScript : le thème masque donc le champ de recherche quand les scripts sont coupés.

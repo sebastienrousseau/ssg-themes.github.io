@@ -151,8 +151,8 @@ the base.
 ## Runtime
 
 There is no server code. Search, Ask the docs, copy buttons and code
-tabs are small scripts served from the same origin; the search index is a
-static file the theme's build script writes next to the pages. The pages
+tabs are small scripts served from the same origin. The search index is a
+static file that the theme's build script writes next to the pages. The pages
 read correctly with scripts switched off.
 
 Docs is a sample product. Compare other layouts in the

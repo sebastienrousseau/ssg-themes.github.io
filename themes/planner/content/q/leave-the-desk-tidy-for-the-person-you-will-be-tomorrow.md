@@ -65,9 +65,11 @@ banner: "https://cloudcdn.pro/stocks/images/daniel-leone-v7daTKlZzaw-1200.webp"
 >
 > Planner
 
+Spend five minutes before you stop to set up tomorrow. This entry shows what to clear, what to leave out and what to write down.
+
 ## Make a gentle handover
 
-Before you finish, clear enough space for the work you want to begin next. Put away what you no longer need, leave the relevant notebook or document within reach, and write down anything that would otherwise stay on your mind.
+Before you finish, clear enough space for the work you want to begin next. Put away what you no longer need. Leave the notebook or document you will need within reach. Then write down anything that would otherwise stay on your mind.
 
 A tidy desk is not a test of discipline. Even on a crowded day, placing one item where you can find it tomorrow is a useful handover.
 

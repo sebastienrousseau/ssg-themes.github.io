@@ -168,14 +168,14 @@ fr_current: ' aria-current="true"'
 ## Ce qu'envoie une visite
 
 Votre navigateur demande à l'hôte du site la page, ses styles et ses
-scripts. Rien n'est demandé à un autre domaine et aucun cookie n'est
-déposé.
+scripts. Le site ne demande rien à un autre domaine et ne dépose aucun
+cookie.
 
 ## Ce que garde votre navigateur
 
-Si vous choisissez le mode clair ou sombre avec le bouton Theme, ce choix
-est enregistré dans le stockage local du navigateur sous la clé `theme`.
-Il reste sur votre appareil ; revenez à System pour l'effacer.
+Vous pouvez choisir le mode clair ou sombre avec le bouton Theme. Votre
+navigateur garde alors ce choix dans son stockage local, sous la clé
+`theme`. Il reste sur votre appareil. Revenez à System pour l'effacer.
 
 ## Les messages que vous envoyez
 
