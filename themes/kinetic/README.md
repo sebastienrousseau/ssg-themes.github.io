@@ -6,7 +6,9 @@ that category usually carries.
 
 ![Kinetic screenshot](images/screenshot.png)
 
-- **Five pages** — home, platform, solutions, pricing, contact, plus a 404.
+Live demo: <https://themes.static-site-generator.com/kinetic/>
+
+- **Five pages:** home, platform, solutions, pricing, contact, plus a 404.
 - **No build step.** No `package.json`, no bundler. Hand-authored CSS using
   cascade layers and custom properties.
 - **No third-party requests.** No fonts, analytics or CDNs. Everything is

@@ -1,7 +1,7 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Kinetic | SaaS workspace marketing site template for SSG"
+title: "Kinetic | Work platform marketing theme for SSG"
 description: "Show a product tour, features and pricing with a tabbed interface and sections for a team evaluating a shared workspace."
 keywords: "kinetic, ssg theme, saas marketing theme, work platform, static site generator"
 author: "SSG Theme Suite"
@@ -19,7 +19,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Work platform"
 headline: "Everything the team is doing, in one place"
-lead: "Kinetic is a marketing theme for a multi-product SaaS: a hero, a tabbed platform tour, a feature grid and a pricing table — all of it static, all of it usable without JavaScript."
+lead: "Kinetic is a marketing theme for a multi-product SaaS: a hero, a tabbed platform tour, a feature grid and a pricing table. All of it is static, and all of it works without JavaScript."
 cta_primary: "Talk to us"
 cta_secondary: "Tour the platform"
 label_theme: "Theme"
@@ -97,29 +97,41 @@ slug_contact: "contact"
 slug_platform: "platform"
 slug_pricing: "pricing"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_feeds: "Feeds"
+ui_pricing: "Pricing"
+ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
+kin_tabs_label: "Platform surfaces"
+kin_tab_plan: "Plan"
+kin_tab_build: "Build"
+kin_tab_review: "Review"
+kin_tab_report: "Report"
+kin_product: "Product"
 ---
 
 ## What this theme is
 
-Kinetic is the marketing front of a fictional work platform. The product,
+Kinetic is the marketing site of a fictional work platform. The product,
 the customers and the figures are illustrative: they exist to exercise the
 components, not to describe a real company.
 
-The category it belongs to — multi-product SaaS marketing — usually reaches
-for saturated gradients and large type. Kinetic keeps both, but confines the
-gradients to decoration. Nothing legible is ever placed on one, because a
-gradient cannot be contrast-checked, and every colour that carries meaning
-comes from a token gated at AAA.
+Multi-product SaaS sites usually reach for saturated gradients and very
+large type. Kinetic keeps both, but confines the gradients to decoration.
+Nothing legible is ever placed on one, because a gradient cannot be
+contrast-checked, and every colour that carries meaning comes from a token
+gated at AAA.
 
 ## What is different about it
 
-Two components here are progressive enhancements rather than components that
-require JavaScript. The platform tour is four ordinary sections that a small
-module turns into a tab strip; the pricing table is a complete monthly table
-that a module teaches to show annual rates. In both cases the version
-without scripting is the whole answer, not a fallback.
+Two components here are progressive enhancements rather than features that
+require JavaScript. The platform tour is four ordinary sections that a
+small island turns into a tab strip once it scrolls into view; the pricing
+table is a complete monthly table that another island teaches to show
+annual rates. In both cases the version without scripting is the whole
+answer, not a fallback.
 
-That constraint is also why the tab markup carries no `role="tab"` in the
-HTML. ARIA tab roles promise arrow-key navigation that only the script can
-deliver — announcing it statically and then not honouring it is worse than
-a plain stack of sections.
+That constraint is also why the tour carries no `role="tab"` in its HTML.
+ARIA tab roles promise arrow-key navigation that only the script can
+deliver, and announcing it statically without honouring it would be worse
+than a plain stack of sections.

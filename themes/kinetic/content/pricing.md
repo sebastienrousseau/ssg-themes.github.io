@@ -1,8 +1,8 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Pricing — Kinetic"
-description: "A worked example of a pricing page built with Kinetic’s island-enhanced comparison table."
+title: "Pricing | Kinetic work platform theme"
+description: "A sample pricing page for a fictional work platform, built on Kinetic's comparison table and its island that switches to annual rates."
 keywords: "kinetic pricing page, pricing table example"
 author: "SSG Theme Suite"
 date: "2026-08-15"
@@ -45,14 +45,34 @@ slug_contact: "contact"
 slug_platform: "platform"
 slug_pricing: "pricing"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_feeds: "Feeds"
+ui_pricing: "Pricing"
+ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
+kin_pricing_saving: "Annual billing saves about 17%."
+kin_pricing_region: "Plan comparison, scrollable horizontally"
+kin_pricing_caption: "Plan comparison. Prices are per user per month; use the billing period control to switch between monthly and annual rates."
+kin_col_plan: "Plan"
+kin_col_price: "Price"
+kin_col_workspaces: "Workspaces"
+kin_col_members: "Members"
+kin_col_support: "Support"
+kin_plan_free: "Free"
+kin_plan_free_price: "Free"
+kin_support_community: "Community"
+kin_per_user_month: "/user/month"
+kin_support_email: "Email, 2 working days"
+kin_unlimited: "Unlimited"
+kin_support_named: "Named contact"
 ---
 
 ## How this page works
 
 The table above is an **island**: static HTML that a small module enhances
 once it scrolls into view. Without JavaScript you get the complete monthly
-table — which is also what a crawler indexes and what prints. The
-billing-period control is created by the module, so the page never shows a
+table, which is also what a crawler indexes and what prints. The module
+creates the billing-period control itself, so the page never shows a
 control that cannot work.
 
 The table sits in its own horizontal scroll container, focusable from the

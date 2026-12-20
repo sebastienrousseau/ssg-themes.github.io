@@ -1,8 +1,8 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Solutions — Kinetic"
-description: "A worked example of a solutions page: team-shaped entry points built from Kinetic’s card grid."
+title: "Solutions by team | Kinetic work platform theme"
+description: "Team-shaped entry points for a fictional work platform, from product and marketing to operations and engineering, in Kinetic's card layout."
 keywords: "kinetic solutions page, use case example"
 author: "SSG Theme Suite"
 date: "2026-08-15"
@@ -45,6 +45,11 @@ slug_contact: "contact"
 slug_platform: "platform"
 slug_pricing: "pricing"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_feeds: "Feeds"
+ui_pricing: "Pricing"
+ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
 ---
 
 ## Product teams

@@ -59,28 +59,28 @@
       a time; it never renders a control it cannot wire up, so nothing here
       is broken when the bundle fails to arrive.
     -->
-    <ssg-island component="feature-tabs" hydrate="visible" props='{"label":"Platform surfaces"}'>
+    <ssg-island component="feature-tabs" hydrate="visible" props='{"label":"{{kin_tabs_label}}"}'>
       <div data-tabs>
-        <section class="tab-panel" id="panel-plan" data-tab-title="Plan">
-          <h3>Plan</h3>
+        <section class="tab-panel" id="panel-plan" data-tab-title="{{kin_tab_plan}}">
+          <h3>{{kin_tab_plan}}</h3>
           <p>
             {{kin_break_an_objective_into}}
           </p>
         </section>
-        <section class="tab-panel" id="panel-build" data-tab-title="Build">
-          <h3>Build</h3>
+        <section class="tab-panel" id="panel-build" data-tab-title="{{kin_tab_build}}">
+          <h3>{{kin_tab_build}}</h3>
           <p>
             {{kin_boards_lists_and_a}}
           </p>
         </section>
-        <section class="tab-panel" id="panel-review" data-tab-title="Review">
-          <h3>Review</h3>
+        <section class="tab-panel" id="panel-review" data-tab-title="{{kin_tab_review}}">
+          <h3>{{kin_tab_review}}</h3>
           <p>
             {{kin_comments_resolve_against_a}}
           </p>
         </section>
-        <section class="tab-panel" id="panel-report" data-tab-title="Report">
-          <h3>Report</h3>
+        <section class="tab-panel" id="panel-report" data-tab-title="{{kin_tab_report}}">
+          <h3>{{kin_tab_report}}</h3>
           <p>
             {{kin_dashboards_read_from_the}}
           </p>
@@ -157,7 +157,7 @@
     <h2>{{kin_built_for_the_way}}</h2>
     <div class="grid grid-3">
       <article class="card">
-        <h3>Product</h3>
+        <h3>{{kin_product}}</h3>
         <p>{{kin_roadmaps_that_survive_contact}}</p>
       </article>
       <article class="card">

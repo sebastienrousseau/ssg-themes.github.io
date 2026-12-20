@@ -1,9 +1,9 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Contact — Kinetic"
-description: "Kinetic · A worked example of a contact page with a real form endpoint and a same-origin content security policy."
-keywords: "kinetic contact page, contact form example"
+title: "Talk to us | Kinetic work platform theme"
+description: "Tell a fictional work-platform team how yours plans and ships today. Kinetic's contact page shows a plain form that works without scripts."
+keywords: "kinetic contact, workspace setup, team onboarding"
 author: "SSG Theme Suite"
 date: "2026-08-15"
 news_publication_date: "2026-08-15"
@@ -17,9 +17,9 @@ copyright_year: "2026"
 form_origin: "https://example.com"
 form_action: "https://example.com/enquiries"
 nav_contact: "true"
-eyebrow: "Contact"
-headline: "Tell us what you are trying to build"
-lead: "The form below posts to the endpoint named in this page’s front matter. Point it at your own before deploying."
+eyebrow: "Talk to us"
+headline: "Tell us how your team works today"
+lead: "A short description is enough for a first reply: the team, the tools it uses now, and what keeps slipping. The form posts to the endpoint named in this page’s front matter."
 label_theme: "Theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -46,16 +46,34 @@ slug_contact: "contact"
 slug_platform: "platform"
 slug_pricing: "pricing"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_feeds: "Feeds"
+ui_pricing: "Pricing"
+ui_footer_note: "A demonstration theme: the product, the customers and the figures on these pages are illustrative and describe no real company."
+ui_form_name: "Your name"
+ui_form_email: "Work email"
+ui_form_email_hint: "Used only to reply about your workspace."
+ui_form_message: "How your team works today"
+ui_form_submit: "Send to the Kinetic team"
 ---
 
-## Before you deploy this page
+## Three things that help
 
-Two fields need changing, and the page does not work until they are:
+1. **Team size and shape.** One team of eight works differently from four
+   squads sharing a backlog.
+2. **What you use now.** Spreadsheets, a ticket tracker, a wiki: the import
+   path depends on it.
+3. **The plan you are weighing.** Free, Team or Scale, so the reply can be
+   specific about limits.
 
-`form_action` is where the submission goes. Until you set it, the form
-posts to a placeholder that will not accept it.
+Kinetic is a fictional product, so this form reaches nobody until you
+connect it.
 
-`form_origin` must name the same endpoint, because the page ships a strict
-`form-action` content security policy. If the two disagree the browser
-blocks the POST — deliberately, and silently as far as the visitor is
-concerned, so check both together.
+## Pointing the form at your inbox
+
+The form is plain HTML with no script, and it sends to whatever
+`form_action` names in this page's front matter, an `example.com` address
+by default. The page's content security policy restricts form submissions
+to this site plus the single origin held in `form_origin`; keep that field
+in step with `form_action`, or submissions will be blocked by the browser.
