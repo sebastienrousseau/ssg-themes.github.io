@@ -1,7 +1,7 @@
 ---
-title: "Lapis quick start | Install and try a query"
-description: "Start the Lapis documentation demo with a small input and see the result in the playground."
-keywords: "documentation, getting-started"
+title: "Install Lapis and check a first file | Lapis"
+description: "Add Lapis to a project or install its command-line tool, check a sample file, read the fault report and review the default limits for untrusted input."
+keywords: "lapis install, check a file, fault report"
 layout: "doc"
 language: "en"
 translation_key: "getting-started"
@@ -9,21 +9,21 @@ date: "2026-12-08"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Documentation"
-headline: "Get started"
-lead: "Install the library, parse a document and query it in a few lines."
+headline: "Lapis quick start"
+lead: "Install the checker, run it on one file and read what it reports."
 prev_href: "/"
 prev_label: "Home"
 next_href: "/formats/"
 next_label: "Formats"
 toc_1: "Install"
 toc_1_id: "install"
-toc_2: "Your first document"
+toc_2: "Check a file"
 toc_2_id: "first"
 toc_3: "Limits"
 toc_3_id: "limits"
 name: "Lapis"
 short_name: "Lapis"
-author: "Your Team"
+author: "Lapis maintainers"
 lang_code: "EN"
 lang_change: "Change language"
 locale_path: "/"
@@ -37,20 +37,20 @@ og_image: ""
 og_image_width: ""
 og_image_height: ""
 og_image_local: "images/screenshot.png"
-og_image_alt: "Lapis documentation home page"
+og_image_alt: "Lapis theme home page with its navy banner and blue wave artwork"
 org_type: "Organization"
-org_name: "Your Team"
+org_name: "Lapis maintainers"
 org_url: "https://example.com/"
 org_same_as_1: "https://example.com/source/"
 org_same_as_2: ""
-software_name: "Your Library"
-software_description: "A small library that reads, edits and writes structured documents, with a query language, a command-line tool and a browser build."
+software_name: "Lapis"
+software_description: "A fictional sample library that checks markup documents before they enter a pipeline and reports each fault with its line and column, from code, a terminal or the browser."
 software_language: "Rust"
 software_platforms: "Linux, macOS, Windows, WebAssembly"
 software_repo: "https://example.com/source/"
 software_licence_url: "https://opensource.org/licenses/MIT"
 software_version: "1.0.0"
-app_name: "Your Library CLI"
+app_name: "Lapis CLI"
 app_path: "getting-started/"
 app_os: "Linux, macOS, Windows"
 lang_1_label: "English"
@@ -107,41 +107,43 @@ foot_3_label: "Playground"
 foot_3_url: "/playground/"
 foot_4_label: "Licence"
 foot_4_url: "/licence/"
-footer_note: "A small library for structured documents, published under the MIT licence."
+footer_note: "Lapis is a fictional checking library that demonstrates this theme. The sample content is published under the MIT licence."
 side_1_cur: " aria-current=\"page\""
 side_2_cur: ""
 side_3_cur: ""
 ---
 
-Use a small input you can read in one glance. This makes it easier to check whether the query selected the intended field. Compare the format reference before using data from a different tool.
-
 <h2 id="install">Install</h2>
 
-Add the library to your project:
+Add Lapis to a Rust project:
 
 ```toml
 [dependencies]
-yourlib = "1.0"
+lapis = "1.0"
 ```
 
-Or install the command-line tool:
+Or install the command-line tool to check files in a terminal or a CI job:
 
 ```bash
-cargo install yourlib-cli
+cargo install lapis-cli
 ```
 
-<h2 id="first">Your first document</h2>
+<h2 id="first">Check a file</h2>
 
-Parse a string, query it and print the result:
+Give Lapis a document with one mistake in it. Here the `to` element is never closed:
 
 ```rust
-let doc = yourlib::parse("<note><to>Ada</to></note>")?;
-for node in doc.query("/note/to")? {
-    println!("{}", node.text());
+let report = lapis::check("<note><to>Ada</note>");
+for fault in report.faults() {
+    println!("{}", fault);
 }
 ```
 
+Each fault prints as `line:column code message`, so the output points straight at the broken tag. Start with a file short enough to read at a glance, then move on to the files your pipeline really receives.
+
 <h2 id="limits">Limits</h2>
+
+The defaults are tuned for files you did not write. Lift a limit only for input you trust.
 
 | Limit | Default | What it protects |
 | :--- | :--- | :--- |
