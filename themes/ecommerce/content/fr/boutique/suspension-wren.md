@@ -86,7 +86,7 @@ label_fact_warranty: "Garantie :"
 label_fact_delivery_link: "Détails de livraison"
 label_fact_returns_link: "Comment retourner"
 label_fact_warranty_link: "Conditions de garantie"
-label_sample_listing: "Fiche d’exemple : cette pièce, son prix et son stock sont inventés pour la démo."
+label_sample_listing: "Fiche d’exemple : nous avons inventé cette pièce, son prix et son stock pour la démo."
 label_dimensions: "Dimensions"
 label_width: "Largeur"
 label_depth: "Profondeur"
@@ -145,15 +145,12 @@ ship_transit_max: "5"
 
 ## Matières
 
-L’abat-jour est repoussé dans un seul disque d’aluminium et thermolaqué
-dedans comme dehors ; sa face intérieure blanche diffuse la lumière. Il
+Nous repoussons l’abat-jour dans un seul disque d’aluminium, thermolaqué dedans comme dehors. Sa face intérieure blanche diffuse la lumière. Il
 pend à 2 m de câble textile tressé, que l’on raccourcit à la rosace.
 
 ## Pose
 
-Confiez la pose à un électricien qualifié. Au-dessus d’une table, placez le
-bord de l’abat-jour de 75 à 85 cm au-dessus du plateau : la lumière tombe
-sur la table sans éblouir les convives. Douille E27, 60 W au plus,
+Confiez la pose à un électricien qualifié. Au-dessus d’une table, placez le bord de l’abat-jour de 75 à 85 cm au-dessus du plateau. La lumière tombe alors sur la table sans éblouir les convives. Douille E27, 60 W au plus,
 ampoule non fournie.
 
 ## Entretien

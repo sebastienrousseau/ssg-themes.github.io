@@ -77,7 +77,7 @@ title: "Ten-year furniture warranty explained | Ecommerce"
 description: "What the Ecommerce sample warranty covers: ten years on frames, joints and bases, two on finishes and electrics, and how to make a claim."
 eyebrow: "Help"
 headline: "Warranty"
-lead: "Frames, joints and bases are covered for ten years. Finishes, fabrics and electrics are covered for two."
+lead: "The warranty covers frames, joints and bases for ten years. It covers finishes, fabrics and electrics for two."
 crumb_name: "Warranty"
 crumb_home_rel: ""
 ---
@@ -97,7 +97,7 @@ or give it away.
 ## What is not covered
 
 Normal wear, fading in direct sun, marks from heat or spills, damage from
-moving the piece, and repairs made by someone else. Bulbs are not covered.
+moving the piece, and repairs made by someone else. It does not cover bulbs.
 
 ## Making a claim
 

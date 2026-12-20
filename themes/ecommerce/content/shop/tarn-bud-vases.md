@@ -86,7 +86,7 @@ label_fact_warranty: "Warranty:"
 label_fact_delivery_link: "Delivery details"
 label_fact_returns_link: "How returns work"
 label_fact_warranty_link: "Warranty terms"
-label_sample_listing: "Sample listing: this piece, its price and its stock are invented for the demo."
+label_sample_listing: "Sample listing: we invented this piece, its price and its stock for the demo."
 label_dimensions: "Dimensions"
 label_width: "Width"
 label_depth: "Depth"
@@ -145,9 +145,7 @@ ship_transit_max: "4"
 
 ## Materials
 
-The vases are slip cast in porcelain and glazed inside so they hold water;
-the outside is left satin. The tray is cut from one piece of oak and
-finished with a food-safe oil.
+We slip cast the vases in porcelain and glaze them inside so they hold water. The outside stays satin. We cut the tray from one piece of oak and finish it with a food-safe oil.
 
 ## Care
 

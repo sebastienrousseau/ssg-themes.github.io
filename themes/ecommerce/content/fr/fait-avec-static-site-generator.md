@@ -85,22 +85,19 @@ crumb_home_rel: "fr/"
 ## Produit par Static Site Generator
 
 [Static Site Generator](https://static-site-generator.com/) transforme le
-Markdown et les en-têtes de ce thème en pages : la collection, les six
-fiches produit avec leurs données `Product` et `Offer`, les pages d’aide,
-les deux éditions linguistiques, les plans du site et l’index de recherche.
+Markdown et les en-têtes de ce thème en pages. Il produit la collection et les six fiches produit avec leurs données `Product` et `Offer`. Il construit aussi les pages d’aide, les deux éditions linguistiques, les plans du site et l’index de recherche.
+
 Aucun serveur ni base de données derrière la boutique. Le code source est
 sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 ## Mis en forme avec Skeletonic
 
 [Skeletonic](https://skeletonic.com/) fournit la couche de base du thème.
-La feuille de style de la boutique y ajoute la grille en mosaïque, les
-filtres de collection qui fonctionnent sans JavaScript, le tiroir du panier
-et les palettes claire et sombre.
+La feuille de style de la boutique y ajoute la grille en mosaïque et le tiroir du panier. Elle apporte aussi les filtres de collection sans JavaScript et les palettes claire et sombre.
 
 ## Pour le visiteur
 
-- Aucun traceur, rien n’est chargé depuis un autre site.
+- Aucun traceur, et rien ne vient d’un autre site.
 - Une politique de sécurité du contenu stricte sur chaque page.
 - Contrastes, poids des pages et mise en page vérifiés par les contrôles de
   la galerie avant chaque version.

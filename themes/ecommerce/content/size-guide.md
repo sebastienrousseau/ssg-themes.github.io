@@ -88,7 +88,7 @@ Measure every door, hallway, stair and turn between the kerb and the room,
 at the narrowest point of each. Write the smallest figure down.
 
 1. A piece fits through a door when its **depth** or its **height** is
-   smaller than the door's width; it is carried on its side or tipped.
+   smaller than the door's width. You carry it through on its side or tipped.
 2. For a chair with arms, use the **diagonal depth**: from the top of the
    back to the front of the arm. Allow 2 cm for hands either side.
 3. On stairs, check the height under any beam or landing, not only the

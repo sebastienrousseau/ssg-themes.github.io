@@ -84,9 +84,7 @@ crumb_home_rel: ""
 
 ## What it includes
 
-A home page, a filtered collection, six product pages, a demo basket, a size
-guide, a materials and care guide, and delivery, returns, warranty and
-contact pages, in English and French.
+The theme has a home page, a collection you can filter, six product pages and a demo basket. Help pages cover sizes, materials and care, delivery, returns, warranty and contact. Every page comes in English and French.
 
 ## Filters without a server
 
@@ -106,8 +104,7 @@ shop is a sample. Connect your own checkout before you take real orders.
 
 Each product page describes its piece as a schema.org `Product` with an
 `Offer`, shipping details and a return policy, using the sample prices.
-There is no `aggregateRating`: the sample reviews are labelled as invented
-and are not marked up as reviews.
+There is no `aggregateRating`, the star score search engines read. The sample reviews say they are invented, and their markup does not claim to be reviews.
 
 ## Fast pages
 
@@ -117,7 +114,4 @@ wait until they are near the screen.
 
 ## Make it yours
 
-Replace the pieces in `content/shop/`, the cards in `content/shop.md` and the
-home page fields, then rewrite the delivery, returns and warranty pages with
-your own terms. The colour pairs are checked at WCAG AAA by the gallery's
-contrast gate.
+Replace the pieces in `content/shop/`, the cards in `content/shop.md` and the home page fields. Then rewrite the delivery, returns and warranty pages with your own terms. The gallery's contrast gate checks the colour pairs at WCAG AAA.

@@ -77,7 +77,7 @@ title: "Returns within 30 days, collected free | Ecommerce"
 description: "How to return furniture, lighting and decor within 30 days: free collection for furniture, prepaid labels for parcels and refund timings."
 eyebrow: "Help"
 headline: "Returns"
-lead: "You have 30 days from delivery to decide. Furniture is collected free; parcels go back on a prepaid label."
+lead: "You have 30 days from delivery to decide. We collect furniture free; parcels go back on a prepaid label."
 crumb_name: "Returns"
 crumb_home_rel: ""
 ---
@@ -90,24 +90,20 @@ do not need to give a reason.
 
 ## Furniture
 
-We book a collection day with you, as we did for delivery. Keep the piece
-clean and unmarked; the original packaging is not needed, since the team
-brings its own covers.
+We book a collection day with you, as we did for delivery. Keep the piece clean and unmarked. You do not need the original packaging, since the team brings its own covers.
 
 ## Parcels
 
 We email a prepaid label. Pack the item well, drop it at any listed
-drop-off point and keep the receipt. Pendant lights must be unfitted.
+drop-off point and keep the receipt. Please take down pendant lights first.
 
 ## Refunds
 
-Refunds go back to the card you paid with within 14 days of the piece
-reaching us, delivery charge included when you return the whole order.
+We refund the card you paid with within 14 days of the piece reaching us. If you return the whole order, the refund includes delivery.
 
 ## Faulty or damaged
 
 If something arrives damaged, tell us within 48 hours with a photograph
-and we replace it or refund it, whichever you prefer. Faults that appear
-later are covered by the [warranty](/ecommerce/warranty/).
+and we replace it or refund it, whichever you prefer. Faults that appear later fall under the [warranty](/ecommerce/warranty/).
 
-<p class="sample-note">Sample policy for the fictional Ecommerce shop. Your statutory rights are not affected; check the law where you sell before you publish your own.</p>
+<p class="sample-note">Sample policy for the fictional Ecommerce shop. This does not affect your statutory rights. Check the law where you sell before you publish your own.</p>

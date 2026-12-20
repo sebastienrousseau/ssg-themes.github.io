@@ -77,7 +77,7 @@ title: "Retours sous 30 jours, enlèvement gratuit | Ecommerce"
 description: "Retourner un meuble, un luminaire ou un objet sous 30 jours : enlèvement gratuit des meubles, étiquette prépayée pour les colis, délais de remboursement."
 eyebrow: "Aide"
 headline: "Retours"
-lead: "Vous avez 30 jours après la livraison pour décider. Les meubles sont repris gratuitement, les colis repartent avec une étiquette prépayée."
+lead: "Vous avez 30 jours après la livraison pour décider. Nous reprenons les meubles gratuitement, les colis repartent avec une étiquette prépayée."
 crumb_name: "Retours"
 crumb_home_rel: "fr/"
 ---
@@ -86,7 +86,7 @@ crumb_home_rel: "fr/"
 
 Écrivez-nous depuis la [page contact](/ecommerce/fr/contact/) dans les
 30 jours qui suivent la livraison, avec le numéro de commande et les pièces
-concernées. Aucun motif n’est demandé.
+concernées. Nous ne demandons aucun motif.
 
 ## Meubles
 
@@ -97,8 +97,7 @@ nécessaire, l’équipe apporte ses housses.
 ## Colis
 
 Nous vous envoyons une étiquette prépayée par courriel. Emballez bien
-l’objet, déposez-le en point relais et gardez le reçu. Une suspension doit
-être démontée.
+l’objet, déposez-le en point relais et gardez le reçu. Démontez d’abord une suspension.
 
 ## Remboursement
 
