@@ -58,11 +58,13 @@
     }
     var btn = document.getElementById("ssg-search-btn");
     var tools = document.querySelector(".masthead-tools");
-    if (btn && tools && btn.parentNode !== tools) {
+    if (btn && tools) {
       // Adopting the button into the header takes it out of the fixed layer,
       // so it can no longer sit on top of focused content, and frees the
-      // strip the header was reserving for it.
-      tools.appendChild(btn);
+      // strip the header was reserving for it. The gutter is released
+      // whoever moved the button: the build may already have placed it in
+      // the tool row, which left the strip reserved beside an empty edge.
+      if (!tools.contains(btn)) tools.appendChild(btn);
       root.style.setProperty("--search-gutter", "0px");
     }
   }
