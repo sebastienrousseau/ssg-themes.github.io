@@ -105,6 +105,21 @@ FOOTER_CREDIT_LINK_RE = re.compile(
 # pass merges; it must end empty (AGENTS.md invariant 5).
 PENDING_CREDIT: frozenset[str] = frozenset()
 
+# The shared FAQ component (owner request, 2026-12-20): every theme ships a
+# question list with one markup contract and one stylesheet block, copied
+# from scripts/faq-block.css with only the five --faq-* token values
+# changed to the theme's own colours.
+FAQ_BLOCK_FILE = Path(__file__).resolve().parent / "faq-block.css"
+FAQ_BLOCK_START = "/* ==========================================================================\n   FAQ: the gallery"
+FAQ_BLOCK_END = "/* End FAQ. */"
+FAQ_TOKEN_RE = re.compile(r"(  --faq-(?:ink|soft|line|accent|focus): )[^;\n]+;")
+FAQ_SECTION_RE = re.compile(r'<section class="faq[ "][^>]*>.*?</section>', re.DOTALL)
+FAQ_ITEM_RE = re.compile(r'<details class="faq-item"[^>]*>(.*?)</details>', re.DOTALL)
+# TEMPORARY: docs and payments are being redesigned on other branches and
+# adopt the shared FAQ when those passes merge. Empty this set as each one
+# lands; it must end empty (AGENTS.md invariant 5).
+FAQ_PENDING: frozenset[str] = frozenset({"docs", "payments"})
+
 # Hosts and vendor names that must never reappear in theme sources.
 FORBIDDEN = (
     "cdn.jsdelivr.net",
@@ -637,6 +652,62 @@ def check_footer_credit(theme: Path, name: str) -> list[str]:
     return errors
 
 
+def faq_block(css: str) -> list[str]:
+    """Every copy of the shared FAQ block in `css`, token values blanked."""
+    blocks = []
+    start = css.find(FAQ_BLOCK_START)
+    while start != -1:
+        end = css.find(FAQ_BLOCK_END, start)
+        if end == -1:
+            break
+        blocks.append(FAQ_TOKEN_RE.sub(r"\1@;", css[start:end]))
+        start = css.find(FAQ_BLOCK_START, end)
+    return blocks
+
+
+def faq_section_errors(where: str, section: str) -> list[str]:
+    """Markup-contract failures for one <section class="faq"> block."""
+    errors: list[str] = []
+    opening = section[: section.index(">") + 1]
+    if "aria-labelledby=" not in opening:
+        errors.append(f"{where}: FAQ section needs aria-labelledby on its heading")
+    if 'class="faq-list"' not in section:
+        errors.append(f"{where}: FAQ section needs a .faq-list")
+    tags = re.findall(r"<details\b[^>]*>", section)
+    if not tags or any('class="faq-item"' not in tag for tag in tags):
+        errors.append(f'{where}: every FAQ <details> must be class="faq-item"')
+    for body in FAQ_ITEM_RE.findall(section):
+        if not body.lstrip().startswith("<summary") or 'class="faq-answer"' not in body:
+            errors.append(f"{where}: a .faq-item needs <summary> first, then a .faq-answer")
+    return errors
+
+
+def check_faq(theme: Path, name: str, template: str) -> list[str]:
+    """The theme ships the shared FAQ: markup contract and CSS block."""
+    errors: list[str] = []
+    found = 0
+    sources = sorted(theme.glob("content/**/*.md")) + sorted(theme.glob("_layouts/**/*.html"))
+    for path in sources:
+        text = path.read_text(encoding="utf-8").replace('\\"', '"')
+        for section in FAQ_SECTION_RE.findall(text):
+            found += 1
+            where = f"{name}: {path.relative_to(theme).as_posix()}"
+            errors.extend(faq_section_errors(where, section))
+    if not found:
+        if name not in FAQ_PENDING:
+            errors.append(f'{name}: no <section class="faq"> (the shared FAQ)')
+        return errors
+    css_path = theme / "_layouts" / "styles.css"
+    css = css_path.read_text(encoding="utf-8") if css_path.is_file() else ""
+    wanted = faq_block(template)
+    if faq_block(css) != wanted:
+        errors.append(
+            f"{name}: styles.css must hold scripts/faq-block.css exactly once, "
+            "changing only the --faq-* token values"
+        )
+    return errors
+
+
 def check_theme(root: Path, name: str) -> list[str]:
     errors: list[str] = []
     theme = root / "themes" / name
@@ -816,6 +887,7 @@ def check_theme(root: Path, name: str) -> list[str]:
         errors.extend(check_footer_credit(theme, name))
 
     errors.extend(check_translations(theme, name))
+    errors.extend(check_faq(theme, name, FAQ_BLOCK_FILE.read_text(encoding="utf-8")))
     if name in ANONYMOUS_THEMES:
         errors.extend(check_anonymous(theme, name))
 

@@ -186,17 +186,15 @@ hero_note: "Trente minutes, sans frais. Une note de cadrage écrite suit sous ci
     </dl>
   </div>
 </section>
-<section class="faq-section" aria-labelledby="faq-heading">
+<section class="faq faq-section" aria-labelledby="faq-heading">
   <div class="container">
-    <div class="apple-faq">
-      <h2 id="faq-heading">Questions ? Réponses.</h2>
-      <div class="faq-list">
-        <details><summary>Comment les honoraires sont-ils fixés ?</summary><p>Chaque mission a un forfait, fixé dans la note de cadrage avant tout travail. Si le périmètre change, nous convenons d’abord d’une nouvelle note.</p></details>
-        <details><summary>Signez-vous un accord de confidentialité ?</summary><p>Oui, avant que l’échange de cadrage n’entre dans le détail. Vos documents restent sur vos systèmes autant que possible.</p></details>
-        <details><summary>Pouvez-vous intervenir sur place ?</summary><p>L’essentiel du travail se fait à distance. Ateliers et séances du conseil peuvent avoir lieu sur place au Royaume-Uni et dans l’UE.</p></details>
-        <details><summary>Travaillez-vous en français ?</summary><p>Oui. Appels, documents et séances du conseil peuvent se tenir en français ou en anglais.</p></details>
-        <details><summary>Quand pouvez-vous commencer ?</summary><p>Je mène deux missions à la fois : chaque note de cadrage indique donc la date de démarrage la plus proche.</p></details>
-      </div>
+    <h2 id="faq-heading" class="faq-title section-title">Questions ? Réponses.</h2>
+    <div class="faq-list">
+      <details class="faq-item"><summary>Comment les honoraires sont-ils fixés ?</summary><div class="faq-answer"><p>Chaque mission a un forfait, fixé dans la note de cadrage avant tout travail. Si le périmètre change, nous convenons d’abord d’une nouvelle note.</p></div></details>
+      <details class="faq-item"><summary>Signez-vous un accord de confidentialité ?</summary><div class="faq-answer"><p>Oui, avant que l’échange de cadrage n’entre dans le détail. Vos documents restent sur vos systèmes autant que possible.</p></div></details>
+      <details class="faq-item"><summary>Pouvez-vous intervenir sur place ?</summary><div class="faq-answer"><p>L’essentiel du travail se fait à distance. Ateliers et séances du conseil peuvent avoir lieu sur place au Royaume-Uni et dans l’UE.</p></div></details>
+      <details class="faq-item"><summary>Travaillez-vous en français ?</summary><div class="faq-answer"><p>Oui. Appels, documents et séances du conseil peuvent se tenir en français ou en anglais.</p></div></details>
+      <details class="faq-item"><summary>Quand pouvez-vous commencer ?</summary><div class="faq-answer"><p>Je mène deux missions à la fois : chaque note de cadrage indique donc la date de démarrage la plus proche.</p></div></details>
     </div>
   </div>
 </section>
