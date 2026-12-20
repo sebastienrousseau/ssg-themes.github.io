@@ -23,9 +23,7 @@ from pathlib import Path
 LOCALES = ("en", "fr")
 # Themes another stream is translating or trimming right now. The lead
 # empties this set after merging those branches; nothing may be added.
-LANG_PENDING = frozenset({
-    "academic",
-})
+LANG_PENDING: frozenset[str] = frozenset()
 
 # Directory names that are language codes: BCP 47 primary tags, optionally
 # with a region or script, as the themes used them (de, pt-br, zh-hans).
