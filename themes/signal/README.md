@@ -1,8 +1,10 @@
 # Signal
 
 Signal is a revenue-intelligence SaaS theme for Static Site Generator. It
-translates luminous dashboards and modular product storytelling into an
-original, explainable composition.
+pairs a hero photograph with a sample dashboard drawn in HTML and CSS,
+capability cards, an integrations map and two plans, in English and French.
+The product, figures and prices are fictional sample content, and every
+figure on the home page is labelled as a sample.
 
 ![Signal screenshot](images/screenshot.png)
 
