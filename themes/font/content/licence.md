@@ -90,3 +90,14 @@ available under the MIT licence.
 
 A typeface name can be a trademark of its owner. Using the fonts does
 not grant any right to the name.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Can I share the font files?</summary><div class="faq-answer"><p>Yes, as they are. Keep the copyright and licence notices embedded in each file, and include the licence text that came with them.</p></div></details>
+    <details class="faq-item"><summary>Which licence covers the stylesheets?</summary><div class="faq-answer"><p>The MIT licence, which also covers the code of this site. The font files keep their own licence.</p></div></details>
+    <details class="faq-item"><summary>Does a page download every weight?</summary><div class="faq-answer"><p>No. Each stylesheet declares one face per weight and style, so a browser fetches only the faces a page uses.</p></div></details>
+    <details class="faq-item"><summary>How do I add the Hebrew faces?</summary><div class="faq-answer"><p>Link the Hebrew stylesheet as well, and only on the pages that set Hebrew text.</p></div></details>
+    <details class="faq-item"><summary>Can I use the typeface name for my product?</summary><div class="faq-answer"><p>Not on the strength of the font licence. A typeface name can be a trademark of its owner, and using the fonts grants no right to it.</p></div></details>
+  </div>
+</section>

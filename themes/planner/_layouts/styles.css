@@ -870,3 +870,151 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 .theme-mark { display: inline-flex; flex: none; width: 24px; height: 24px; }
 .theme-mark svg { display: block; width: 100%; height: 100%; }
 .brand .theme-mark { margin-inline-end: 0.5rem; }
+
+
+/* The about page's FAQ heading sits a step above its questions, in the
+   serif voice of the page title, with a 4.236rem break from the prose. */
+.prose .faq {
+  margin-block-start: 4.236rem;
+}
+.prose .faq .faq-title {
+  font-size: 2.058rem;
+  line-height: 1.236;
+}
+/* ==========================================================================
+   FAQ: the gallery's shared question list (same markup in every theme).
+   section.faq > .faq-title + .faq-list > details.faq-item > summary
+   + .faq-answer. Hairline rules between items, no cards; a plus drawn
+   with two CSS bars whose upright turns flat to make a minus when the
+   item opens. Native <details>, so it works without script. The theme
+   maps its own tokens onto the five --faq-* properties below; spacing
+   and type come from the phi scale (0.382, 0.618, 1, 1.618, 2.618 rem;
+   question at step 1, 1.272rem; answer at body size, line-height phi).
+   ========================================================================== */
+.faq {
+  --faq-ink: var(--ink);
+  --faq-soft: var(--ink-soft);
+  --faq-line: var(--line);
+  --faq-accent: var(--accent);
+  --faq-focus: var(--focus);
+}
+.faq .faq-title {
+  margin-block: 0 1.618rem;
+}
+.faq-list {
+  margin: 0;
+  padding: 0;
+  border-block-start: 1px solid var(--faq-line);
+}
+.faq-item {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-block-end: 1px solid var(--faq-line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.faq-item > summary {
+  position: relative;
+  display: block;
+  min-block-size: 2.75rem;
+  margin: 0;
+  padding-block: 1rem;
+  padding-inline: 0 2.618rem;
+  list-style: none;
+  cursor: pointer;
+  color: var(--faq-ink);
+  font-size: 1.272rem;
+  font-weight: 600;
+  line-height: 1.236;
+  letter-spacing: normal;
+  text-wrap: balance;
+}
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item > summary::marker {
+  content: "";
+}
+.faq-item > summary::before,
+.faq-item > summary::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 0.382rem;
+  inline-size: 1rem;
+  block-size: 0;
+  margin-block-start: -1px;
+  border-block-start: 2px solid currentColor;
+  transition: transform 0.25s ease;
+}
+.faq-item > summary::before {
+  transform: rotate(90deg);
+}
+.faq-item[open] > summary::before {
+  transform: rotate(180deg);
+}
+.faq-item[open] > summary::after {
+  transform: rotate(180deg);
+}
+.faq-item > summary:hover {
+  color: var(--faq-accent);
+}
+.faq-item > summary:focus-visible {
+  outline: 2px solid var(--faq-focus);
+  outline-offset: 2px;
+}
+@media (min-width: 48rem) {
+  .faq-item > summary {
+    padding-block: 1.618rem;
+  }
+}
+.faq-answer {
+  max-inline-size: 41.5rem;
+  padding-block: 0 1.618rem;
+  padding-inline: 0 2.618rem;
+  color: var(--faq-soft);
+  font-size: 1rem;
+  line-height: 1.618;
+}
+.faq-answer > * {
+  margin-block: 0 0.618rem;
+}
+.faq-answer > :last-child {
+  margin-block-end: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    transition: none;
+  }
+}
+@media (forced-colors: active) {
+  .faq-list,
+  .faq-item {
+    border-color: CanvasText;
+  }
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    border-color: CanvasText;
+  }
+  .faq-item > summary:focus-visible {
+    outline-color: Highlight;
+  }
+}
+@media print {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    display: none;
+  }
+  .faq-item::details-content {
+    content-visibility: visible;
+    block-size: auto;
+  }
+  .faq-item > summary,
+  .faq-answer {
+    padding-inline-end: 0;
+  }
+}
+/* End FAQ. */

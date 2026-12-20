@@ -82,3 +82,14 @@ feuille de styles.
 chaque paire déclarée par rapport à sa cible WCAG, en thème clair comme en
 thème sombre : 7:1 pour le texte, 3:1 pour les bordures et l'anneau de focus.
 Un jeton non conforme fait échouer la compilation.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions ? Réponses.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Ces règles éditoriales sont-elles imposées ?</summary><div class="faq-answer"><p>Non. Ce sont un modèle. Remplacez-les par les règles que suit votre propre publication.</p></div></details>
+    <details class="faq-item"><summary>Comment une correction est-elle signalée ?</summary><div class="faq-answer"><p>Une erreur importante reçoit une note datée en tête de page. Une modification sans effet sur une conclusion se fait sans note.</p></div></details>
+    <details class="faq-item"><summary>Combien de feuilles de styles le thème charge-t-il ?</summary><div class="faq-answer"><p>Une seule. Tous les gabarits partagent la même feuille, si bien qu'aucune copie ne peut diverger.</p></div></details>
+    <details class="faq-item"><summary>Comment le contraste des couleurs est-il vérifié ?</summary><div class="faq-answer"><p>À chaque compilation, en thème clair comme en thème sombre : 7:1 pour le texte, 3:1 pour les bordures et l'anneau de focus. Une couleur non conforme fait échouer la compilation.</p></div></details>
+    <details class="faq-item"><summary>D'où viennent l'en-tête et le pied de page ?</summary><div class="faq-answer"><p>De gabarits partiels. Chaque gabarit étend la structure de base du document et remplit son bloc principal.</p></div></details>
+  </div>
+</section>

@@ -67,3 +67,14 @@ hierarchy remains complete in HTML, print, forced colours and without CSS.
 
 Replace the fictional projects with your own work, preserve meaningful heading
 order, and give every image an informative alternative when you add media.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Are the projects real?</summary><div class="faq-answer"><p>No. They are fictional samples. Replace them with your own work before you publish.</p></div></details>
+    <details class="faq-item"><summary>Does the theme load fonts or trackers from elsewhere?</summary><div class="faq-answer"><p>No. It calls no font service and no tracking script.</p></div></details>
+    <details class="faq-item"><summary>Does text ever sit on the decorative gradients?</summary><div class="faq-answer"><p>No. Text always sits on a solid surface, so it keeps its contrast in light and dark modes.</p></div></details>
+    <details class="faq-item"><summary>Where do the proportions come from?</summary><div class="faq-answer"><p>From the golden ratio, from the type scale to the 61.8 to 38.2 column split.</p></div></details>
+    <details class="faq-item"><summary>What should I add with each new image?</summary><div class="faq-answer"><p>An informative text alternative, and a heading order that still makes sense when the images do not load.</p></div></details>
+  </div>
+</section>

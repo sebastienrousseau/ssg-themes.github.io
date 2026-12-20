@@ -89,3 +89,14 @@ futures, et la valeur d'un investissement peut baisser comme monter.
 
 Faites relire cette page par vos conseils juridiques et votre conformité
 avant de publier.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions ? Réponses.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Investment est-elle une vraie société ?</summary><div class="faq-answer"><p>Non. C'est une société fictive, créée pour présenter le thème Investment. Elle ne gère aucun fonds et ne propose aucun produit ni service.</p></div></details>
+    <details class="faq-item"><summary>S'agit-il d'une offre ou d'une recommandation ?</summary><div class="faq-answer"><p>Non. Rien sur ces pages ne vous invite à acheter ou à vendre un titre ou une part de fonds, et rien ici ne constitue un conseil en investissement, juridique, fiscal ou comptable.</p></div></details>
+    <details class="faq-item"><summary>Les chiffres et les sociétés sont-ils réels ?</summary><div class="faq-answer"><p>Non. Ils sont donnés à titre d'illustration. Lisez tout chiffre de rendement avec les avertissements sur les risques : la valeur d'un investissement peut baisser comme monter.</p></div></details>
+    <details class="faq-item"><summary>À qui s'adresse un vrai site de ce type ?</summary><div class="faq-answer"><p>La société l'indique ici, par exemple aux seuls investisseurs professionnels, avec l'autorité qui l'agrée et son numéro d'agrément.</p></div></details>
+    <details class="faq-item"><summary>Où placer les réclamations et la confidentialité ?</summary><div class="faq-answer"><p>Une vraie société relie depuis cette page sa procédure de réclamation, sa politique de confidentialité et sa politique de cookies. La société fictive n'en a pas.</p></div></details>
+  </div>
+</section>

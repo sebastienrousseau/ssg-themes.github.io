@@ -76,3 +76,14 @@ different versions. There is now one stylesheet.
 `make check` parses the token blocks in `_layouts/styles.css` and asserts
 every declared pair against its WCAG target in both light and dark: 7:1 for
 text, 3:1 for borders and the focus ring. A failing token fails the build.
+
+<section class="faq" aria-labelledby="faq-heading">
+  <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
+  <div class="faq-list">
+    <details class="faq-item"><summary>Are these editorial standards binding?</summary><div class="faq-answer"><p>No. They are a template. Replace them with the standards your own publication follows.</p></div></details>
+    <details class="faq-item"><summary>How is a correction shown?</summary><div class="faq-answer"><p>A material error gets a dated note at the head of the page. A change that does not affect a conclusion is made silently.</p></div></details>
+    <details class="faq-item"><summary>How many stylesheets does the theme load?</summary><div class="faq-answer"><p>One. Every layout shares the same stylesheet, so there is no copy to drift out of step.</p></div></details>
+    <details class="faq-item"><summary>How is colour contrast checked?</summary><div class="faq-answer"><p>On every build, in light and dark modes: 7:1 for text, and 3:1 for borders and the focus ring. A failing colour fails the build.</p></div></details>
+    <details class="faq-item"><summary>Where do the header and footer come from?</summary><div class="faq-answer"><p>From partials. Each layout extends the base document shell and fills its main block.</p></div></details>
+  </div>
+</section>
