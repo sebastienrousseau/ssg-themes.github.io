@@ -1,9 +1,9 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Solutions — Prism"
+title: "Solutions | Prism, thème d'infrastructure financière"
 description: "Les mêmes modules Prism, configurés pour quatre secteurs aux exigences différentes."
-keywords: "prism solutions page, fintech solutions example, ssg theme"
+keywords: "prism, page solutions, exemple de solutions fintech, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_solutions: "true"
 eyebrow: "Solutions"
 headline: "Conçu pour des exigences complexes"
-lead: "Les six mêmes modules, configurés pour quatre secteurs."
+lead: "Des écosystèmes logiciels multilocataires à la conservation de patrimoine privé, les six mêmes modules se configurent différemment pour chaque secteur. Les quatre configurations ci-dessous sont des exemples."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -76,7 +76,7 @@ ui_governance_2: "Gouvernance"
 ui_security: "Sécurité"
 ui_accessibility: "Accessibilité"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systèmes opérationnels — 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
+ui_systems_operational_99_999: "Systèmes opérationnels : 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
 ui_made_with_ssg: "Réalisé avec SSG"
 ui_language: "Langue"
 locale_path: "/prism/fr/"
@@ -89,31 +89,36 @@ slug_developers: "developpeurs"
 slug_governance: "gouvernance"
 slug_products: "produits"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_footer_note: "Thème de démonstration : l'entreprise, les produits, les partenaires et les chiffres de ces pages sont fictifs et ne décrivent aucune activité réelle."
 ---
-## Multi-Tenant Software Platforms
 
-Native payments, merchant accounts and embedded banking inside a software
-product, with instant onboarding and a fee structure the platform sets
-itself. The platform's customers never leave its interface, and the
-platform never touches a card number.
+<h2 id="multi-tenant-software-platforms">Plateformes logicielles multilocataires</h2>
 
-## Sustainable Asset Management
+Paiements natifs, comptes marchands et services bancaires intégrés au cœur
+d'un logiciel, avec une ouverture de compte rapide et une grille de frais
+que la plateforme fixe elle-même. Ses clients ne quittent jamais son
+interface, et la plateforme ne manipule jamais un numéro de carte.
 
-Carbon-audited settlement rails and automated governance reporting, tracked
-against the general ledger rather than in a spreadsheet beside it. An
-impact figure is derived from the postings it describes, so it is as
-current as the ledger is.
+<h2 id="sustainable-asset-management">Gestion d'actifs durable</h2>
 
-## Institutional Wealth Custody
+Des rails de règlement audités carbone et un reporting de gouvernance,
+suivis dans le grand livre plutôt que dans un tableur posé à côté. Un
+indicateur d'impact découle des écritures qu'il décrit : il est aussi à
+jour que le registre.
 
-Digital custody for private banks, family offices and endowments:
-multi-signatory authorisation, hardware-isolated key material and
-line-level audit controls. Every action names who approved it and under
-which mandate.
+<h2 id="institutional-wealth-custody">Conservation patrimoniale institutionnelle</h2>
 
-## Global Direct-to-Consumer Commerce
+Une conservation numérique pour banques privées, family offices et
+fondations : autorisation à plusieurs signataires, clés isolées dans du
+matériel dédié et contrôles d'audit ligne par ligne. Chaque action indique
+qui l'a approuvée et en vertu de quel mandat.
 
-Localised checkout in 140 markets, with native currencies, dynamic tax
-calculation and local payment methods. Cross-border abandonment falls when
-a customer pays the way they already pay, in the currency they already
-think in.
+<h2 id="global-direct-to-consumer-commerce">Commerce direct mondial</h2>
+
+Un paiement localisé dans la devise du client, une taxe calculée par
+marché et les moyens de paiement locaux. Un client va plus volontiers au
+bout de son achat lorsqu'il paie comme il en a l'habitude, dans la monnaie
+dans laquelle il raisonne.

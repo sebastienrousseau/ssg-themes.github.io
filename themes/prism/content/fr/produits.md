@@ -1,9 +1,9 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Produits — Prism"
+title: "Produits | Prism, thème d'infrastructure financière"
 description: "Les six modules de la plateforme Prism, décrits par ce qu'ils garantissent plutôt que par leur vocabulaire commercial."
-keywords: "prism products page, fintech product page example, ssg theme"
+keywords: "prism, page produits, exemple de page produit fintech, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_products: "true"
 eyebrow: "Produits"
 headline: "Une suite unifiée de produits financiers"
-lead: "Chaque module fonctionne seul ou avec les autres."
+lead: "Chaque module fonctionne seul ou avec les autres. Chaque section ci-dessous est la cible d'un lien du menu, des cartes de l'accueil et du pied de page."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -76,7 +76,7 @@ ui_governance_2: "Gouvernance"
 ui_security: "Sécurité"
 ui_accessibility: "Accessibilité"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systèmes opérationnels — 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
+ui_systems_operational_99_999: "Systèmes opérationnels : 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
 ui_made_with_ssg: "Réalisé avec SSG"
 ui_language: "Langue"
 locale_path: "/prism/fr/"
@@ -89,43 +89,54 @@ slug_developers: "developpeurs"
 slug_governance: "gouvernance"
 slug_products: "produits"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_footer_note: "Thème de démonstration : l'entreprise, les produits, les partenaires et les chiffres de ces pages sont fictifs et ne décrivent aucune activité réelle."
 ---
-## Core Ledger Engine
 
-An immutable double-entry ledger that records millions of daily asset
-movements with a cryptographic audit trail. Every posting is balanced at
-write time, so reconciliation is a read rather than a nightly job, and a
-balance is never a fortnight behind the entries that produced it.
+<h2 id="core-ledger-engine">Moteur de registre central</h2>
 
-## Global Treasury
+Un registre en partie double, immuable, qui enregistre chaque mouvement
+d'actif avec une piste d'audit cryptographique. Chaque écriture est
+équilibrée au moment où elle est passée : le rapprochement devient une
+simple lecture et non un traitement nocturne, et un solde n'a jamais deux
+semaines de retard sur les écritures qui le composent.
 
-Multi-currency reserve balances across 140 jurisdictions, with automated FX
-hedging and inter-entity rebalancing. Liquidity moves to where it is needed
-before the cut-off, not after the shortfall shows up in a report.
+<h2 id="global-treasury">Trésorerie mondiale</h2>
 
-## Subscription Billing
+Des réserves multidevises réparties sur de nombreuses juridictions, avec
+couverture de change automatisée et rééquilibrage entre entités. La
+liquidité rejoint l'endroit où elle sera nécessaire avant l'heure limite,
+et non après qu'un rapport a révélé le manque.
 
-Recurring billing for seat-based tiers, consumption meters and hybrid
-contracts, with automated tax remittance and dunning that retries on a
-schedule you can read. An invoice is generated from the same records the
-usage was metered against, so the two cannot disagree.
+<h2 id="subscription-billing">Facturation par abonnement</h2>
 
-## Marketplace Settlements
+La facturation récurrente des offres par siège, des compteurs de
+consommation et des contrats hybrides, avec reversement des taxes et
+relances selon un calendrier lisible. Chaque facture est tirée des mêmes
+enregistrements que la consommation mesurée : les deux ne peuvent pas se
+contredire.
 
-Payouts to tens of thousands of vendors and service providers, with
-programmable split fees and local bank rails in each market. A platform
-fee, a tax withholding and a vendor share are one instruction, settled
-atomically or not at all.
+<h2 id="marketplace-settlements">Règlements de place de marché</h2>
 
-## Risk & Heuristic Guard
+Des versements vers de vastes réseaux de vendeurs, avec répartition
+programmable des frais et rails bancaires locaux sur chaque marché. Une
+commission de plateforme, une retenue fiscale et la part du vendeur forment
+une seule instruction, réglée en une fois ou pas du tout.
 
-Adaptive models score each transaction in under twenty milliseconds, with
-every decision explained in terms an operations team can act on. A block is
-a sentence, not a score.
+<h2 id="risk-and-heuristic-guard">Risque et garde heuristique</h2>
 
-## Static Frontend Architecture
+Des modèles adaptatifs notent chaque transaction avant son règlement, et
+chaque décision s'explique en des termes qu'une équipe d'exploitation peut
+appliquer. Un blocage se lit comme une phrase, pas comme un score.
 
-Deterministic static delivery for the customer-facing surfaces: no layout
-shift, subresource integrity on every asset, and a content security policy
-that admits nothing from another origin. It is the architecture this theme
-is built with, which is why the claim can be checked rather than asserted.
+<h2 id="static-frontend-architecture">Architecture front-end statique</h2>
+
+Une diffusion statique pour les interfaces destinées aux clients : des
+images aux dimensions intrinsèques, l'intégrité des sous-ressources sur les
+scripts et une politique de sécurité du contenu qui n'admet rien d'une autre
+origine. C'est l'architecture sur laquelle repose ce thème : l'affirmation
+se vérifie au lieu de se proclamer.
+
+Les six modules sont un contenu d'exemple pour une entreprise fictive.

@@ -1,9 +1,9 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Gouvernance — Prism"
+title: "Gouvernance | Prism, thème d'infrastructure financière"
 description: "Gestion éthique, responsabilité carbone et gouvernance vérifiable, présentées comme des engagements auditables."
-keywords: "prism governance page, esg page example, ssg theme"
+keywords: "prism, page gouvernance, exemple de page esg, thème ssg"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -18,7 +18,7 @@ form_origin: "https://example.com"
 nav_governance: "true"
 eyebrow: "Gouvernance"
 headline: "Une infrastructure éthique"
-lead: "La confiance moderne exige une gouvernance vérifiable, pas seulement des capacités."
+lead: "La confiance exige plus que des capacités : une gestion vérifiable, une comptabilité carbone sur chaque transaction et une accessibilité mesurée plutôt que proclamée."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -76,7 +76,7 @@ ui_governance_2: "Gouvernance"
 ui_security: "Sécurité"
 ui_accessibility: "Accessibilité"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systèmes opérationnels — 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
+ui_systems_operational_99_999: "Systèmes opérationnels : 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
 ui_made_with_ssg: "Réalisé avec SSG"
 ui_language: "Langue"
 locale_path: "/prism/fr/"
@@ -89,30 +89,37 @@ slug_developers: "developpeurs"
 slug_governance: "gouvernance"
 slug_products: "produits"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_footer_note: "Thème de démonstration : l'entreprise, les produits, les partenaires et les chiffres de ces pages sont fictifs et ne décrivent aucune activité réelle."
 ---
-## Security & Encryption
 
-Key material is generated and held in hardware security modules, data is
-encrypted at rest and in transit, and every administrative action is
-recorded against a named person and a mandate. The controls are attested
-annually under SOC 2 Type II and ISO 27001; the attestation letters are
-available to customers under NDA.
+<h2 id="security-and-encryption">Sécurité et chiffrement</h2>
 
-## Sustainability Accounting
+Dans cet exemple, les clés sont générées et conservées dans des modules
+matériels de sécurité, les données sont chiffrées au repos comme en
+transit, et chaque action d'administration est rattachée à une personne
+nommée et à un mandat. Une entreprise réelle listerait ici ses
+certifications indépendantes, avec leur périmètre et leur date ; celle-ci,
+fictive, n'en a aucune.
 
-Every transaction can carry a carbon-offset posting alongside its financial
-one, derived from the same ledger entry. Sustainability figures are
-therefore reconciled the way money is, and are exactly as current.
+<h2 id="sustainability-accounting">Comptabilité de la durabilité</h2>
 
-## Accessibility Conformance
+Chaque transaction peut porter une écriture de compensation carbone à côté
+de son écriture financière, tirée de la même ligne du registre. Les
+indicateurs de durabilité se rapprochent donc comme l'argent, et sont
+exactement aussi à jour.
 
-The customer-facing surfaces target WCAG 2.2 at level AAA for colour
-contrast, target size and focus visibility, and the claim is checked by
-automated gates on every change. This theme is one of those surfaces: the
-gates it passes are listed in the repository it ships from.
+<h2 id="accessibility-conformance">Conformité en accessibilité</h2>
 
-## About the Company
+Le thème de ces pages est contrôlé au niveau WCAG AAA pour le contraste des
+couleurs à chaque modification : chaque paire de texte doit atteindre 7:1,
+chaque bordure et chaque anneau de focus 3:1, en clair comme en sombre. Les
+contrôles qu'il passe sont listés dans le dépôt qui le publie.
 
-Prism is a fictional company that exists to give this theme something to
-be about. Nothing on these pages describes a real product, customer,
-figure or attestation.
+<h2 id="about-the-company">À propos de l'entreprise</h2>
+
+Prism est une entreprise fictive, créée pour donner un sujet à ce thème.
+Rien sur ces pages ne décrit un produit, un client, un chiffre ou une
+certification réels.

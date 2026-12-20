@@ -1,9 +1,9 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Contact — Prism"
-description: "Comment joindre l'équipe Prism au sujet d'une intégration, d'une présentation ou d'une question de conformité."
-keywords: "prism contact page, contact form example"
+title: "Contact | Prism, thème d'infrastructure financière"
+description: "Page de contact de Prism, plateforme de paiements fictive : ce qu'une demande de trésorerie ou d'intégration doit préciser, et où part le formulaire."
+keywords: "prism contact, demande de trésorerie, intégration de paiements"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -17,9 +17,9 @@ copyright_year: "2026"
 form_origin: "https://example.com"
 form_action: "https://example.com/enquiries"
 nav_contact: "true"
-eyebrow: "Contact"
-headline: "Demander une présentation"
-lead: "Dites-nous ce que vous construisez et qui doit participer à la discussion."
+eyebrow: "Conseil"
+headline: "Préparer une intégration de trésorerie ou de paiements"
+lead: "Indiquez à l'équipe Prism les flux que vous voulez faire évoluer et qui les valide. Le formulaire est envoyé à l'adresse indiquée dans les métadonnées de cette page."
 label_theme: "Thème"
 label_theme_system: "Système"
 label_theme_light: "Clair"
@@ -77,7 +77,7 @@ ui_governance_2: "Gouvernance"
 ui_security: "Sécurité"
 ui_accessibility: "Accessibilité"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systèmes opérationnels — 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
+ui_systems_operational_99_999: "Systèmes opérationnels : 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
 ui_made_with_ssg: "Réalisé avec SSG"
 ui_language: "Langue"
 locale_path: "/prism/fr/"
@@ -90,15 +90,36 @@ slug_developers: "developpeurs"
 slug_governance: "gouvernance"
 slug_products: "produits"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_footer_note: "Thème de démonstration : l'entreprise, les produits, les partenaires et les chiffres de ces pages sont fictifs et ne décrivent aucune activité réelle."
+ui_form_name: "Votre nom"
+ui_form_email: "Adresse e-mail professionnelle"
+ui_form_email_hint: "Utilisée uniquement pour répondre à cette demande."
+ui_form_message: "Les flux concernés et les pays visés"
+ui_form_submit: "Envoyer la demande"
 ---
-## Before you deploy this page
 
-Two fields need changing, and the page does not work until they are:
+## Ce qu'une demande utile précise
 
-`form_action` is where the submission goes. Until you set it, the form
-posts to a placeholder that will not accept it.
+- **Les flux concernés.** Encaissements, versements, opérations de change,
+  ou le registre seul.
+- **Les devises et les juridictions.** Elles déterminent les rails et les
+  obligations de déclaration applicables.
+- **Qui valide.** Trésorerie, conformité ou ingénierie, pour que les bonnes
+  personnes participent au premier échange.
 
-`form_origin` must name the same endpoint, because the page ships a strict
-`form-action` content security policy. If the two disagree the browser
-blocks the POST — deliberately, and silently as far as the visitor is
-concerned, so check both together.
+Prism est une entreprise fictive : personne ne répondra à ce formulaire
+tant que vous ne l'aurez pas relié à votre propre service.
+
+## Brancher le formulaire
+
+Le champ `form_action` des métadonnées de cette page désigne l'adresse à
+laquelle le formulaire est envoyé. Il pointe au départ vers une adresse
+`example.com` de démonstration.
+
+La politique de sécurité du contenu du thème n'autorise l'envoi de
+formulaires que vers ce site et vers l'origine indiquée dans `form_origin`.
+Mettez `form_origin` à jour avec l'origine de votre service chaque fois que
+vous changez `form_action`, sinon le navigateur refusera l'envoi.

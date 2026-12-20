@@ -1,8 +1,8 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Solutions — Prism"
-description: "Four sector configurations of a fictional platform — software, sustainable finance, private wealth and cross-border commerce — in Prism’s prose layout."
+title: "Solutions | Prism financial infrastructure theme"
+description: "Four sector configurations of a fictional payments platform: software platforms, sustainable finance, private wealth and cross-border commerce."
 keywords: "prism solutions page, fintech solutions example, ssg theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -76,7 +76,7 @@ ui_governance_2: "Governance"
 ui_security: "Security"
 ui_accessibility: "Accessibility"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systems operational — 99.999% availability, trailing year. Illustrative."
+ui_systems_operational_99_999: "Systems operational: 99.999% availability, trailing year. Illustrative."
 ui_made_with_ssg: "Made with SSG"
 ui_language: "Language"
 locale_path: "/prism/"
@@ -89,21 +89,25 @@ slug_developers: "developers"
 slug_governance: "governance"
 slug_products: "products"
 slug_solutions: "solutions"
+ui_skip_link: "Skip to main content"
+ui_sitemap: "Sitemap"
+ui_company: "Company"
+ui_footer_note: "A demonstration theme: the company, the products, the partners and the figures on these pages are illustrative and describe no real business."
 ---
 
 ## Multi-Tenant Software Platforms
 
 Native payments, merchant accounts and embedded banking inside a software
-product, with instant onboarding and a fee structure the platform sets
-itself. The platform's customers never leave its interface, and the
-platform never touches a card number.
+product, with fast onboarding and a fee structure the platform sets itself.
+The platform's customers never leave its interface, and the platform never
+touches a card number.
 
 ## Sustainable Asset Management
 
-Carbon-audited settlement rails and automated governance reporting, tracked
-against the general ledger rather than in a spreadsheet beside it. An
-impact figure is derived from the postings it describes, so it is as
-current as the ledger is.
+Carbon-audited settlement rails and governance reporting, tracked against
+the general ledger rather than in a spreadsheet beside it. An impact figure
+is derived from the postings it describes, so it is as current as the
+ledger is.
 
 ## Institutional Wealth Custody
 
@@ -114,7 +118,6 @@ which mandate.
 
 ## Global Direct-to-Consumer Commerce
 
-Localised checkout in 140 markets, with native currencies, dynamic tax
-calculation and local payment methods. Cross-border abandonment falls when
-a customer pays the way they already pay, in the currency they already
-think in.
+Localised checkout with native currencies, tax calculated per market and
+local payment methods. Customers are likelier to finish paying when they
+can pay the way they already do, in the currency they already think in.

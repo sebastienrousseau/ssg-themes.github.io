@@ -1,9 +1,9 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Prism — thème marketing d'infrastructure financière pour SSG"
-description: "Un thème marketing d'infrastructure financière : bandeau bleu marine à menus déroulants, en-tête incliné, grilles produit et panneau de code développeur, validé WCAG AAA."
-keywords: "prism, ssg theme, fintech marketing theme, financial infrastructure, static site generator"
+title: "Prism | Thème marketing d'infrastructure financière"
+description: "Thème marketing pour une plateforme de paiements fictive : menus déroulants, en-tête incliné, grilles produit et panneau de code, couleurs validées AAA."
+keywords: "prism, thème ssg, thème marketing fintech, infrastructure financière, générateur de site statique"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -79,7 +79,7 @@ ui_governance_2: "Gouvernance"
 ui_security: "Sécurité"
 ui_accessibility: "Accessibilité"
 ui_static_site_generator: "Static Site Generator"
-ui_systems_operational_99_999: "Systèmes opérationnels — 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
+ui_systems_operational_99_999: "Systèmes opérationnels : 99,999 % de disponibilité sur douze mois. Chiffre illustratif."
 ui_made_with_ssg: "Réalisé avec SSG"
 ui_language: "Langue"
 locale_path: "/prism/fr/"
@@ -94,7 +94,7 @@ pri_18_4_esg: "+18,4 % ESG"
 pri_disbursement_approved: "Versement approuvé"
 pri_450_000_eur: "450 000 EUR"
 pri_recipient_meridian_capital_trust: "Bénéficiaire : Meridian Capital Trust"
-pri_trusted_by_financial_institutions: "La confiance d'institutions financières et de plateformes numériques — exemple"
+pri_trusted_by_financial_institutions: "La confiance d'institutions financières et de plateformes numériques (noms fictifs)"
 pri_aura_capital: "Aura Capital"
 pri_nexus_global: "Nexus Global"
 pri_vertex_pay: "Vertex Pay"
@@ -182,30 +182,36 @@ slug_developers: "developpeurs"
 slug_governance: "gouvernance"
 slug_products: "produits"
 slug_solutions: "solutions"
+ui_skip_link: "Aller au contenu principal"
+ui_sitemap: "Plan du site"
+ui_company: "Entreprise"
+ui_footer_note: "Thème de démonstration : l'entreprise, les produits, les partenaires et les chiffres de ces pages sont fictifs et ne décrivent aucune activité réelle."
 ---
-## What this theme is
 
-Prism is the marketing front of a fictional financial-infrastructure
-company. The products, the partners and the figures are illustrative: they
-exist to exercise the components, not to describe a real business.
+## Ce qu'est ce thème
 
-The category it belongs to — enterprise fintech — conventionally opens with
-a dark masthead over a saturated mesh gradient, a sloped hero and a
-composition of floating product mock-ups. Prism keeps all three, but the
-gradient sits behind the mock-ups only, never behind text, because a
-gradient cannot be contrast-checked. Every glyph on every page takes its
-colour from a token gated at 7:1.
+Prism est le site marketing d'une entreprise fictive d'infrastructure
+financière. Les produits, les noms de partenaires et les chiffres sont
+illustratifs : ils servent à faire travailler les composants, pas à décrire
+une activité réelle.
 
-## What is different about it
+Les sites de fintech pour grands comptes s'ouvrent d'ordinaire sur un
+bandeau sombre posé sur un dégradé saturé, un en-tête incliné et un
+assemblage de maquettes produit flottantes. Prism garde les trois, mais le
+dégradé reste derrière les maquettes et jamais derrière du texte, car un
+dégradé ne se prête à aucun contrôle de contraste. Chaque caractère de
+chaque page tire sa couleur d'un jeton vérifié à 7:1.
 
-The mega-menu is two controls per item rather than one. "Products" is a
-link to the products page, which works without JavaScript and is what a
-crawler follows; the chevron beside it is a button with `aria-expanded`
-that opens the panel. Hover opens it too, for pointer users, but nothing
-depends on hover.
+## Ce qui le distingue
 
-The settlement stream at the foot of the home page was an auto-scrolling
-marquee in the template this theme grew from. It is a static, wrapping list
-here: a strip that scrolls forever needs a pause control under WCAG 2.2.2,
-and its `max-content` track was wider than every viewport the reflow gate
-measures.
+Chaque menu du bandeau repose sur deux commandes au lieu d'une.
+« Produits » est un lien vers la page produits, qui fonctionne sans
+JavaScript et que suivent les robots d'indexation ; le chevron voisin est un
+bouton doté d'`aria-expanded` qui ouvre le panneau. Le survol l'ouvre aussi
+sur les appareils qui le permettent, mais rien n'en dépend.
+
+Le flux de règlements en pied de page d'accueil était, dans le gabarit
+d'origine, un bandeau défilant sans fin. Ici, c'est une liste statique qui
+passe à la ligne : un bandeau qui défile en continu exige un bouton de
+pause selon le critère WCAG 2.2.2, et sa piste en `max-content` dépassait
+la largeur de chaque fenêtre mesurée par le contrôle de redistribution.
