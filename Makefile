@@ -286,6 +286,13 @@ check-links:
 check-schema:
 	@$(PYTHON) scripts/structured_data.py public
 
+# Titles, descriptions, headings, canonical and hreflang, social tags,
+# sitemap coverage and duplicate text across the whole domain. Give
+# THEMES="apex atlas" to report only those themes' pages.
+.PHONY: check-seo
+check-seo:
+	@$(PYTHON) scripts/seo_audit.py public $(THEMES)
+
 # This is intentionally separate from `check`: CI does not clone the sibling
 # CloudCDN repository. Override its location with CLOUDCDN_ROOT when needed.
 check-cloudcdn:
