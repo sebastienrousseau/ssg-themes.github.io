@@ -792,6 +792,10 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .steps h3 { font-size: var(--fs-0); }
 .steps p { color: var(--ink-soft); font-size: var(--fs--1); }
 
+/* ---------- FAQ: the shared block sits below; the section head already
+   carries the gap above the list, so the title adds none. ---------- */
+.faq .section-head .faq-title { margin-block-end: 0; }
+
 /* ---------- closing call ---------- */
 .closing { display: grid; gap: var(--space-m); justify-items: center; text-align: center; }
 .closing h2 { font-size: var(--fs-4); max-width: 20ch; }
