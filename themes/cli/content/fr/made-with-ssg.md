@@ -1,8 +1,8 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Réalisé avec Static Site Generator | Fleet"
-description: "Comment le site Fleet est construit : Static Site Generator, des gabarits sans marque, et les contrôles lancés à chaque construction du thème."
+name: "Shoal"
+short_name: "Shoal"
+title: "Réalisé avec Static Site Generator | Shoal"
+description: "Comment le site Shoal est construit : Static Site Generator, des gabarits sans marque, et les contrôles lancés à chaque construction du thème."
 keywords: "static site generator, thème cli, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Comment le site Fleet est construit"
+headline: "Comment le site Shoal est construit"
 lead: "Des pages statiques générées en Rust, avec la marque rangée dans l'en-tête des pages."
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -95,7 +95,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Fleet"
+label_home: "Accueil de Shoal"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -145,7 +145,7 @@ gabarits du thème CLI.
 
 ## Où se trouve la marque
 
-Les gabarits ne contiennent aucun nom de produit. Le nom de Fleet, ses
+Les gabarits ne contiennent aucun nom de produit. Le nom de Shoal, ses
 liens, ses panneaux de menu et les colonnes du pied de page viennent de
 l'en-tête de chaque page : les mêmes gabarits peuvent porter tels quels la
 marque d'un autre outil en ligne de commande.

@@ -1,9 +1,9 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "About the project and its maintainers | Fleet"
-description: "Who maintains Fleet, the sample command-line tool for many Git repositories, how its releases are numbered and where to ask a question."
-keywords: "about fleet, maintainers, release numbering"
+name: "Shoal"
+short_name: "Shoal"
+title: "About the project and its maintainers | Shoal"
+description: "Who maintains Shoal, the sample command-line tool for many Git repositories, how its releases are numbered and where to ask a question."
+keywords: "about shoal, maintainers, release numbering"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,13 +13,13 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "About"
-headline: "About Fleet"
+headline: "About Shoal"
 lead: "Who looks after the sample tool, how releases are numbered and where to ask."
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -92,7 +92,7 @@ footer_doc_3_label: "How it works"
 footer_doc_4_label: "Performance"
 footer_tagline: "Sample content for the CLI theme."
 ---
-## Who maintains Fleet?
+## Who maintains Shoal?
 
 Example Co, a fictional maintainer invented for this demo. A real site
 built from the CLI theme names the people who review pull requests and

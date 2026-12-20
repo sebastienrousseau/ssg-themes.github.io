@@ -1,7 +1,7 @@
 ---
-name: "Fleet"
-short_name: "Fleet"
-title: "Premiers pas : installer, authentifier, cloner | Fleet"
+name: "Shoal"
+short_name: "Shoal"
+title: "Premiers pas : installer, authentifier, cloner | Shoal"
 description: "Installez l'outil d'exemple, donnez-lui un jeton et clonez un premier compte."
 keywords: "installation, premier clone, premiers pas"
 author: "SSG Theme Suite"
@@ -16,11 +16,11 @@ eyebrow: "Premiers pas"
 headline: "De l'installation à un espace ordonné"
 lead: "Trois étapes : installer, s'authentifier, cloner."
 nav_docs: "true"
-brand_name: "Fleet"
-brand_word: "Fleet"
+brand_name: "Shoal"
+brand_word: "Shoal"
 app_id: "app"
-app_name: "fleet"
-app_alternate_name: "Fleet"
+app_name: "shoal"
+app_alternate_name: "Shoal"
 app_os: "macOS, Linux, Windows"
 app_language: "Go"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -96,7 +96,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Fleet"
+label_home: "Accueil de Shoal"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -146,14 +146,14 @@ curl -fsSL https://example.com/install.sh | sh
 ## 2. S'authentifier
 
 ```bash
-export FLEET_TOKEN=your-token
+export SHOAL_TOKEN=your-token
 ```
 
 ## 3. Cloner
 
 ```bash
-fleet plan your-account
-fleet clone your-account
+shoal plan your-account
+shoal clone your-account
 ```
 
 `plan` montre ce qui se passerait sans toucher au disque. Les
