@@ -38,8 +38,8 @@
     {{/if}}
     {{#if video}}
     <!-- Shown by main.js once the background video plays (WCAG 2.2.2). -->
-    <button class="round-control" id="video-toggle" type="button" aria-pressed="false" hidden>
-      <span class="visually-hidden">Pause the background video</span>
+    <button class="round-control" id="video-toggle" type="button" aria-pressed="false" data-label-play="{{#if label_video_play}}{{label_video_play}}{{else}}Play the background video{{/if}}" data-label-pause="{{#if label_video_pause}}{{label_video_pause}}{{else}}Pause the background video{{/if}}" hidden>
+      <span class="visually-hidden">{{#if label_video_pause}}{{label_video_pause}}{{else}}Pause the background video{{/if}}</span>
       <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 4h4v16H6zM14 4h4v16h-4z" /></svg>
       <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4l13 8-13 8z" /></svg>
     </button>
@@ -47,7 +47,7 @@
   </div>
   {{else}}
   <figure class="brand">
-    <a href="{{site_path}}" rel="home" aria-label="{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home">
+    <a href="{{locale_path}}" rel="home" aria-label="{{#if label_home_aria}}{{label_home_aria}}{{else}}{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home{{/if}}">
       {{#if logo_on_dark}}
       <img src="{{site_path}}{{logo_on_dark}}" alt="" aria-hidden="true" width="{{logo_width}}" height="{{logo_height}}" />
       {{/if}}

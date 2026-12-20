@@ -39,6 +39,12 @@ nav_5_label: "Membership"
 nav_5_url: "/membership/"
 nav_cta_label: "Book a free taster"
 nav_cta_url: "/contact/"
+translation_key: "contact"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 <form class="contact-form" action="https://example.com/contact" method="post">
 <div class="field"><label for="cf-name">Your name</label><input id="cf-name" name="name" type="text" autocomplete="name" required></div>

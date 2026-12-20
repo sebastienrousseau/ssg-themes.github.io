@@ -10,6 +10,11 @@ content_dir = "themes/club/content"
 template_dir = "themes/club/_layouts"
 output_dir = "public/club"
 
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
 [agents]
 agents_txt = true
 ai_plugin = true

@@ -11,7 +11,7 @@
 {{else}}
 <div class="container masthead">
   <figure class="brand">
-    <a href="{{site_path}}" rel="home" aria-label="{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home">
+    <a href="{{locale_path}}" rel="home" aria-label="{{#if label_home_aria}}{{label_home_aria}}{{else}}{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home{{/if}}">
       {{#if logo_on_light}}
       <img class="logo-on-light" src="{{site_path}}{{logo_on_light}}" alt="" aria-hidden="true" width="{{logo_width}}" height="{{logo_height}}" />
       {{/if}}

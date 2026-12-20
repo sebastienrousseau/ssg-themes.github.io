@@ -38,6 +38,12 @@ nav_5_label: "Membership"
 nav_5_url: "/membership/"
 nav_cta_label: "Book a free taster"
 nav_cta_url: "/contact/"
+translation_key: "cookies"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
 ---
 ## What are cookies?
 
