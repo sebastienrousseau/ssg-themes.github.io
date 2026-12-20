@@ -262,36 +262,18 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
   </div>
 </section>
 
-<section id="faq" class="band">
+<section class="faq band" id="faq" aria-labelledby="faq-heading">
   <div class="wrap">
     <div class="band-head">
-      <h2>Questions et réponses</h2>
+      <h2 id="faq-heading" class="faq-title">Questions et réponses</h2>
     </div>
-    <div class="faq">
-    <details>
-      <summary>IDE est-elle gratuite ?</summary>
-      <p>L’éditeur, les modèles locaux et les fonctions Git sont gratuits pour un usage personnel, sans limite de durée. Pro ajoute les modèles hébergés et les agents en parallèle ; Équipe ajoute les règles partagées, l’authentification unique et un journal d’audit.</p>
-    </details>
-    <details>
-      <summary>Peut-on essayer Pro ?</summary>
-      <p>Oui. Pro est gratuit pendant 14 jours, sans carte bancaire. À la fin de l’essai, IDE repasse à la formule Gratuit sauf si vous vous abonnez.</p>
-    </details>
-    <details>
-      <summary>Mon code quitte-t-il ma machine ?</summary>
-      <p>Pas avec un modèle local. Avec un modèle hébergé, IDE n’envoie que les fichiers et les lignes dont l’agent a besoin pour l’étape en cours, directement au fournisseur choisi.</p>
-    </details>
-    <details>
-      <summary>Quels modèles puis-je utiliser ?</summary>
-      <p>Tout modèle servi par Ollama ou par un point d’accès compatible OpenAI, ainsi que les modèles hébergés inclus dans Pro. Vous pouvez choisir un modèle différent pour planifier, écrire et relire.</p>
-    </details>
-    <details>
-      <summary>Puis-je reprendre mes réglages VS Code ?</summary>
-      <p>Oui. Au premier lancement, IDE propose d’importer vos raccourcis, votre thème de couleurs et vos réglages depuis VS Code. Les extensions ne sont pas importées.</p>
-    </details>
-    <details>
-      <summary>De quoi ai-je besoin pour l’utiliser ?</summary>
-      <p>macOS 13 ou ultérieur, Windows 10 (22H2) ou ultérieur, ou Linux avec glibc 2.31 ou ultérieure, et 8 Go de mémoire. Les modèles locaux demandent 16 Go.</p>
-    </details>
+    <div class="faq-list">
+    <details class="faq-item"><summary>IDE est-elle gratuite ?</summary><div class="faq-answer"><p>L’éditeur, les modèles locaux et les fonctions Git sont gratuits pour un usage personnel, sans limite de durée. Pro ajoute les modèles hébergés et les agents en parallèle ; Équipe ajoute les règles partagées, l’authentification unique et un journal d’audit.</p></div></details>
+    <details class="faq-item"><summary>Peut-on essayer Pro ?</summary><div class="faq-answer"><p>Oui. Pro est gratuit pendant 14 jours, sans carte bancaire. À la fin de l’essai, IDE repasse à la formule Gratuit sauf si vous vous abonnez.</p></div></details>
+    <details class="faq-item"><summary>Mon code quitte-t-il ma machine ?</summary><div class="faq-answer"><p>Pas avec un modèle local. Avec un modèle hébergé, IDE n’envoie que les fichiers et les lignes dont l’agent a besoin pour l’étape en cours, directement au fournisseur choisi.</p></div></details>
+    <details class="faq-item"><summary>Quels modèles puis-je utiliser ?</summary><div class="faq-answer"><p>Tout modèle servi par Ollama ou par un point d’accès compatible OpenAI, ainsi que les modèles hébergés inclus dans Pro. Vous pouvez choisir un modèle différent pour planifier, écrire et relire.</p></div></details>
+    <details class="faq-item"><summary>Puis-je reprendre mes réglages VS Code ?</summary><div class="faq-answer"><p>Oui. Au premier lancement, IDE propose d’importer vos raccourcis, votre thème de couleurs et vos réglages depuis VS Code. Les extensions ne sont pas importées.</p></div></details>
+    <details class="faq-item"><summary>De quoi ai-je besoin pour l’utiliser ?</summary><div class="faq-answer"><p>macOS 13 ou ultérieur, Windows 10 (22H2) ou ultérieur, ou Linux avec glibc 2.31 ou ultérieure, et 8 Go de mémoire. Les modèles locaux demandent 16 Go.</p></div></details>
     </div>
   </div>
 </section>

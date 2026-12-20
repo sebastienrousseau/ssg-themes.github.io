@@ -264,16 +264,16 @@ footer_note: "App is a fictional app shown by the App theme. Its prices, version
 </div>
 </section>
 
-<section id="faq" class="band" aria-labelledby="faq-heading">
+<section class="faq band" id="faq" aria-labelledby="faq-heading">
 <div class="wrap-read">
 <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
-<div class="faq">
-<details><summary>What happens when the trial ends?</summary><p>App keeps opening, but the tools stop until you enter a licence key. Your guides and settings are kept, so nothing has to be set up again.</p></details>
-<details><summary>Can I use one licence on my Mac and my PC?</summary><p>Yes. A licence covers every computer you use yourself, on either system. Teams buy one licence per person.</p></details>
-<details><summary>Why does macOS ask for Screen Recording permission?</summary><p>macOS only lets an app read the colours on screen with that permission. App uses it to measure and to pick colours, and never records or uploads your screen. Windows does not ask.</p></details>
-<details><summary>Does it work with several displays?</summary><p>Yes. Each display keeps its own guides and scale, and a measurement can cross from one display to the next.</p></details>
-<details><summary>What do updates cost after the first year?</summary><p>Renewal is £12 for another year of updates. If you do not renew, the version you have keeps working.</p></details>
-<details><summary>Can I get a refund?</summary><p>Yes, within 30 days of buying, by replying to your receipt. No questions asked.</p></details>
+<div class="faq-list">
+<details class="faq-item"><summary>What happens when the trial ends?</summary><div class="faq-answer"><p>App keeps opening, but the tools stop until you enter a licence key. Your guides and settings are kept, so nothing has to be set up again.</p></div></details>
+<details class="faq-item"><summary>Can I use one licence on my Mac and my PC?</summary><div class="faq-answer"><p>Yes. A licence covers every computer you use yourself, on either system. Teams buy one licence per person.</p></div></details>
+<details class="faq-item"><summary>Why does macOS ask for Screen Recording permission?</summary><div class="faq-answer"><p>macOS only lets an app read the colours on screen with that permission. App uses it to measure and to pick colours, and never records or uploads your screen. Windows does not ask.</p></div></details>
+<details class="faq-item"><summary>Does it work with several displays?</summary><div class="faq-answer"><p>Yes. Each display keeps its own guides and scale, and a measurement can cross from one display to the next.</p></div></details>
+<details class="faq-item"><summary>What do updates cost after the first year?</summary><div class="faq-answer"><p>Renewal is £12 for another year of updates. If you do not renew, the version you have keeps working.</p></div></details>
+<details class="faq-item"><summary>Can I get a refund?</summary><div class="faq-answer"><p>Yes, within 30 days of buying, by replying to your receipt. No questions asked.</p></div></details>
 </div>
 </div>
 </section>

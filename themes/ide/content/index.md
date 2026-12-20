@@ -260,36 +260,18 @@ src/tax.ts       <span class="add">+1</span> <span class="del">−1</span></code
   </div>
 </section>
 
-<section id="faq" class="band">
+<section class="faq band" id="faq" aria-labelledby="faq-heading">
   <div class="wrap">
     <div class="band-head">
-      <h2>Questions? Answers.</h2>
+      <h2 id="faq-heading" class="faq-title">Questions? Answers.</h2>
     </div>
-    <div class="faq">
-    <details>
-      <summary>Is IDE free?</summary>
-      <p>The editor, local models and Git features are free for personal use, with no time limit. Pro adds hosted models and parallel agents; Team adds shared rules, single sign-on and an audit log.</p>
-    </details>
-    <details>
-      <summary>Is there a trial of Pro?</summary>
-      <p>Yes. Pro is free for 14 days with no card. When the trial ends, IDE moves back to the Free plan unless you subscribe.</p>
-    </details>
-    <details>
-      <summary>Does my code leave my machine?</summary>
-      <p>Not with a local model. With a hosted model, IDE sends only the files and lines the agent needs for the current step, straight to the provider you chose.</p>
-    </details>
-    <details>
-      <summary>Which models can I use?</summary>
-      <p>Any model served through Ollama or an OpenAI-compatible endpoint, plus the hosted models included with Pro. You can set a different model for planning, writing and review.</p>
-    </details>
-    <details>
-      <summary>Can I bring my VS Code settings?</summary>
-      <p>Yes. On first launch IDE offers to import your keybindings, colour theme and settings from VS Code. Extensions are not imported.</p>
-    </details>
-    <details>
-      <summary>What do I need to run it?</summary>
-      <p>macOS 13 or later, Windows 10 (22H2) or later, or Linux with glibc 2.31 or later, and 8 GB of memory. Local models need 16 GB.</p>
-    </details>
+    <div class="faq-list">
+    <details class="faq-item"><summary>Is IDE free?</summary><div class="faq-answer"><p>The editor, local models and Git features are free for personal use, with no time limit. Pro adds hosted models and parallel agents; Team adds shared rules, single sign-on and an audit log.</p></div></details>
+    <details class="faq-item"><summary>Is there a trial of Pro?</summary><div class="faq-answer"><p>Yes. Pro is free for 14 days with no card. When the trial ends, IDE moves back to the Free plan unless you subscribe.</p></div></details>
+    <details class="faq-item"><summary>Does my code leave my machine?</summary><div class="faq-answer"><p>Not with a local model. With a hosted model, IDE sends only the files and lines the agent needs for the current step, straight to the provider you chose.</p></div></details>
+    <details class="faq-item"><summary>Which models can I use?</summary><div class="faq-answer"><p>Any model served through Ollama or an OpenAI-compatible endpoint, plus the hosted models included with Pro. You can set a different model for planning, writing and review.</p></div></details>
+    <details class="faq-item"><summary>Can I bring my VS Code settings?</summary><div class="faq-answer"><p>Yes. On first launch IDE offers to import your keybindings, colour theme and settings from VS Code. Extensions are not imported.</p></div></details>
+    <details class="faq-item"><summary>What do I need to run it?</summary><div class="faq-answer"><p>macOS 13 or later, Windows 10 (22H2) or later, or Linux with glibc 2.31 or later, and 8 GB of memory. Local models need 16 GB.</p></div></details>
     </div>
   </div>
 </section>

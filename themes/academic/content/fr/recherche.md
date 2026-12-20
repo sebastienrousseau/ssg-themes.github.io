@@ -163,18 +163,10 @@ label_made_with: "Fait avec Static Site Generator"
 </div>
 </section>
 
-<section class="qa" aria-labelledby="qa-heading">
-<header class="qa-head">
-<h2 id="qa-heading" class="qa-headline">Des questions ? <span class="qa-headline-soft">Des réponses.</span></h2>
-</header>
-<section class="qa-list">
-<details class="qa-item">
-<summary class="qa-q">Quel type de recherche est publié ici ?</summary>
-<section class="qa-a"><p>De courts rapports et des notes de recherche sur le logiciel, les normes et la rédaction technique. Toutes les publications de cet exemple sont fictives.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">Puis-je citer ces publications ?</summary>
-<section class="qa-a"><p>Oui. Citez l'autrice, l'année, le titre et l'adresse de la page. Les publications d'exemple remplacent les vôtres.</p></section>
-</details>
-</section>
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Des questions ? Des réponses.</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Quel type de recherche est publié ici ?</summary><div class="faq-answer"><p>De courts rapports et des notes de recherche sur le logiciel, les normes et la rédaction technique. Toutes les publications de cet exemple sont fictives.</p></div></details>
+<details class="faq-item"><summary>Puis-je citer ces publications ?</summary><div class="faq-answer"><p>Oui. Citez l'autrice, l'année, le titre et l'adresse de la page. Les publications d'exemple remplacent les vôtres.</p></div></details>
+</div>
 </section>

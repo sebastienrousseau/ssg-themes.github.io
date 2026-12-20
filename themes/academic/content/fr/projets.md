@@ -179,18 +179,10 @@ label_made_with: "Fait avec Static Site Generator"
 </div>
 </section>
 
-<section class="qa" aria-labelledby="qa-heading">
-<header class="qa-head">
-<h2 id="qa-heading" class="qa-headline">Des questions ? <span class="qa-headline-soft">Des réponses.</span></h2>
-</header>
-<section class="qa-list">
-<details class="qa-item">
-<summary class="qa-q">Sous quelle licence sont ces projets ?</summary>
-<section class="qa-a"><p>Les projets d'exemple sont présentés sous licence MIT. Vérifiez le fichier de licence de tout projet réel que vous publiez.</p></section>
-</details>
-<details class="qa-item">
-<summary class="qa-q">Comment contribuer ?</summary>
-<section class="qa-a"><p>Ouvrez un ticket ou proposez une modification avec une courte description. Cette page d'exemple remplace votre propre guide de contribution.</p></section>
-</details>
-</section>
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Des questions ? Des réponses.</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Sous quelle licence sont ces projets ?</summary><div class="faq-answer"><p>Les projets d'exemple sont présentés sous licence MIT. Vérifiez le fichier de licence de tout projet réel que vous publiez.</p></div></details>
+<details class="faq-item"><summary>Comment contribuer ?</summary><div class="faq-answer"><p>Ouvrez un ticket ou proposez une modification avec une courte description. Cette page d'exemple remplace votre propre guide de contribution.</p></div></details>
+</div>
 </section>
