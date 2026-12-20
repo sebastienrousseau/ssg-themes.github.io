@@ -54,28 +54,28 @@ label_made_with: "Fait avec Static Site Generator"
 
 La plupart des pôles commencent comme des blogues et le restent, ce qui
 explique pourquoi tant d'entre eux deviennent inutilisables passé la deuxième
-année. Un flux est ordonné par la date d'écriture; un pôle est ordonné par
-ce dont le lecteur a besoin. Ces deux ordres divergent vite.
+année. Un flux suit l'ordre d'écriture. Un pôle suit
+l'ordre dont le lecteur a besoin. Ces deux ordres divergent vite.
 
-Le remède pratique consiste à séparer tôt les pages durables des pages datées,
-à donner aux premières des adresses stables, et à laisser les secondes y
+Le remède consiste à séparer tôt les pages durables des pages datées.
+Donnez aux premières des adresses stables, et laissez les secondes y
 renvoyer.
 
 ## Écrire pour être cité
 
-Une page que l'on cite est une page que l'on peut citer avec précision. Cela
-suppose des intertitres stables, une date de publication visible doublée d'un
-élément `<time>` lisible par machine, et une note de correction lorsque
-quelque chose de substantiel change, plutôt qu'une retouche silencieuse.
+Une page que l'on cite est une page que l'on peut citer avec précision. Il lui faut
+des intertitres stables et une date visible, doublée d'un élément `<time>`
+lisible par machine. Quand un point important change, ajoutez une note de
+correction plutôt qu'une retouche discrète.
 
-Le gabarit `article` du thème Research produit les deux formes de date et ménage, au
-dessus de la prose, la place d'un chapeau énonçant la thèse.
+Le gabarit `article` du thème Research produit les deux formes de date. Il
+garde aussi, au-dessus du texte, la place d'un chapeau qui énonce la thèse.
 
 ## Mettre à jour plutôt que réécrire
 
-Une mise à jour ajoute; une réécriture remplace. Si un lecteur qui avait mis
-la page en signet il y a deux ans était dérouté par ce qu'il y trouve
-aujourd'hui, c'était une réécriture : elle mérite une nouvelle adresse et un
+Une mise à jour ajoute ; une réécriture remplace. Pensez au lecteur qui a mis
+la page en favori il y a deux ans. Si ce qu'il trouve aujourd'hui le
+dérouterait, c'était une réécriture. Elle mérite une nouvelle adresse et un
 renvoi depuis l'ancienne.
 
 ## Ajouter les vôtres

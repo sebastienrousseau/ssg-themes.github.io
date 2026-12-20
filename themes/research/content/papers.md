@@ -23,7 +23,7 @@ form_origin: "https://example.com"
 nav_papers: "true"
 eyebrow: "Papers"
 headline: "Long-form and reference"
-lead: "Where work too long for an article lives. Sample entries follow."
+lead: "Papers hold work too long for an article. Sample entries follow."
 translation_key: "papers"
 slug_articles: "articles/"
 slug_papers: "papers/"
@@ -51,12 +51,12 @@ label_theme_dark: "Dark"
 
 ## What belongs here
 
-Anything a reader would print, cite, or return to with a specific question:
-specifications, methodology write-ups, benchmark reports, position papers.
+Put here anything a reader would print, cite or come back to with a
+question: specs, method notes, test reports and position papers.
 
-The distinguishing test is not length but re-entry. If someone will arrive
-looking for one section rather than reading start to finish, it belongs
-here and needs a table of contents.
+The test is not length but return visits. If people will come for one
+section rather than read from start to end, the work belongs here. It
+also needs a table of contents.
 
 ## Reference formatting
 
@@ -71,8 +71,8 @@ here and needs a table of contents.
 ## Accessibility of long documents
 
 Wide tables sit inside the theme's `.table-wrap`, which gives them their
-own scroll container so the page body never scrolls sideways at 320 px,
-avoiding a common WCAG 1.4.10 failure in technical writing.
+own scroll box. The page body never scrolls sideways at 320 px, so you
+avoid a common WCAG 1.4.10 fault in technical writing.
 
-Headings step by exactly one level. Skipping from `h2` to `h4` breaks the
-document outline that screen-reader users navigate by.
+Headings step down one level at a time. A jump from `h2` to `h4` breaks the
+outline that screen reader users rely on.

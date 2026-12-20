@@ -59,7 +59,7 @@ READABILITY_PENDING = frozenset({
     "(gallery)", "academic", "accounting", "advisor", "ai", "app", "banking",
     "cli", "consulting", "dashboard", "data", "docs", "ecommerce",
     "font", "generator", "ide", "investment", "payments", "planner",
-    "platform", "portfolio", "product", "research", "saas", "science", "security",
+    "platform", "portfolio", "product", "saas", "science", "security",
     "specification",
 })
 

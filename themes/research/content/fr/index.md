@@ -21,7 +21,7 @@ form_origin: "https://example.com"
 nav_home: "true"
 eyebrow: "Pôle éditorial"
 headline: "Des textes faits pour être cités, et relus"
-lead: "Research est un thème pour les notes de recherche, les essais techniques et les pages de référence : le genre d’écrits que l’on découvre par un moteur de recherche, des années après leur publication."
+lead: "Research est un thème pour les notes de recherche, les essais techniques et les pages de référence. Il convient aux textes que l’on trouve encore par un moteur de recherche, des années plus tard."
 translation_key: "home"
 slug_articles: "articles/"
 slug_papers: "publications/"
@@ -49,7 +49,7 @@ ev_badge: "Citation d’exemple"
 ev_kind: "Note de méthode"
 ev_title: "Structurer un pôle de connaissances"
 ev_meta: "Équipe éditoriale de Research · 11 août 2026"
-ev_quote: "Un flux est ordonné selon la date d’écriture ; un pôle, selon ce dont le lecteur a besoin."
+ev_quote: "Un flux suit l’ordre d’écriture. Un pôle suit l’ordre dont le lecteur a besoin."
 ev_check_1: "Titre et adresse stables"
 ev_check_2: "Date lisible par les machines"
 ev_check_3: "Note de correction datée"
@@ -83,26 +83,26 @@ label_made_with: "Fait avec Static Site Generator"
 ## Ce qui en fait un thème de lecture
 
 La colonne de texte garde une justification de 41,5 rem, soit environ
-70 signes, avec un interlignage de 1,618. Le texte est composé dans la
-police d’interface du système : San Francisco sur les appareils Apple,
-Segoe UI sous Windows, Roboto sous Android. Rien n’est téléchargé : le
-premier affichage est le bon.
+70 signes, avec un interlignage de 1,618. Le texte utilise la
+police d’interface du système : San Francisco sur les appareils Apple,
+Segoe UI sous Windows, Roboto sous Android. La page ne télécharge aucune
+police : le premier affichage est le bon.
 
-La palette est celle de l’heure bleue : encre marine sur ciel pâle en mode
-clair, encre pâle sur marine profond en mode sombre, avec une seule lampe
-ambrée réservée au badge de citation. Chaque couleur de texte atteint le
+La palette est celle de l’heure bleue : encre marine sur ciel pâle en mode
+clair, encre pâle sur marine profond en mode sombre. Une seule lampe
+ambrée signale le badge de citation. Chaque couleur de texte atteint le
 niveau WCAG AAA de 7:1, et la construction le vérifie.
 
 ## La structure plutôt que le flux
 
 Un pôle de connaissances a davantage besoin de pages durables que d’un flux.
 Le thème Research vous donne un index d’articles, un index de publications
-et une page « À propos » portant vos règles éditoriales, tous construits à
-partir de fichiers Markdown que vous maîtrisez.
+et une page « À propos » pour vos règles éditoriales. Tout part de fichiers
+Markdown que vous maîtrisez.
 
-Les flux RSS, Atom et JSON sont produits par le générateur à partir du même
-contenu et déclarés dans l’en-tête du document : les lecteurs qui veulent un
-flux en obtiennent un sans que vous ayez à entretenir une seconde source.
+Le générateur produit les flux RSS, Atom et JSON à partir du même contenu,
+et les déclare dans l’en-tête de la page. Les lecteurs qui veulent un flux
+en ont un, sans seconde source à entretenir.
 
 ## Ce qu’il n’est pas
 

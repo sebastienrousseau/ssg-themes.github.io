@@ -22,7 +22,7 @@ form_origin: "https://example.com"
 nav_about: "true"
 eyebrow: "À propos"
 headline: "Exigences et structure"
-lead: "Ce que ce thème présume de votre façon de publier, et comment il est fabriqué."
+lead: "Cette page dit ce que le thème suppose de votre façon de publier, et comment nous l’avons fabriqué."
 translation_key: "about"
 slug_articles: "articles/"
 slug_papers: "publications/"
@@ -61,8 +61,8 @@ confiance sur rien.
   tête de page.
 - **Mises à jour.** Les modifications mineures sont silencieuses; tout ce qui
   change une conclusion fait l'objet d'une note.
-- **Déclaration d'intérêts.** Les relations commerciales pertinentes pour un
-  texte y sont mentionnées.
+- **Déclaration d'intérêts.** Chaque texte mentionne les relations
+  commerciales qui le concernent.
 
 ## Comment le thème est construit
 
@@ -71,16 +71,16 @@ gabarit de page s'ouvre par `{{#extends "base"}}` et remplit ce bloc;
 l'en-tête et le pied de page sont des fragments. Le texte des pages est du
 Markdown injecté par `{{!content}}`.
 
-Les versions antérieures de ce thème incorporaient une feuille de styles de
-183 Ko dans chacun de ses huit gabarits, soit 1,9 Mo au total de CSS dupliqué qui avait
-déjà divergé en cinq versions différentes. Il n'y a désormais qu'une seule
+Les versions antérieures copiaient une feuille de styles de 183 Ko dans
+chacun des huit gabarits. Cela faisait 1,9 Mo de CSS en double, déjà
+divisé en cinq versions différentes. Il n'y a désormais qu'une seule
 feuille de styles.
 
 ## Vérifier une modification
 
-`make check` analyse les blocs de jetons de `_layouts/styles.css` et contrôle
-chaque paire déclarée par rapport à sa cible WCAG, en thème clair comme en
-thème sombre : 7:1 pour le texte, 3:1 pour les bordures et l'anneau de focus.
+`make check` lit les couleurs déclarées dans `_layouts/styles.css`. Il
+compare chaque paire à sa cible WCAG, en clair comme en sombre. La cible
+est de 7:1 pour le texte, et de 3:1 pour les bordures et le focus.
 Un jeton non conforme fait échouer la compilation.
 
 <section class="faq" aria-labelledby="faq-heading">

@@ -52,19 +52,21 @@ label_made_with: "Fait avec Static Site Generator"
 
 ## Compilation
 
-Articles, publications et pages éditoriales sont conservés en Markdown avec
-un en-tête structuré : auteurs, dates, mots-clés.
-[Static Site Generator](https://static-site-generator.com/) compile l’ensemble en HTML statique et en tire
-les flux RSS, Atom et JSON ainsi que le plan du site cités en pied de page,
-de sorte que chaque citation renvoie à un fichier stable. Le code et
-l’historique du générateur sont ouverts dans son
+Nous gardons articles, publications et pages éditoriales en Markdown, avec
+auteurs, dates et mots-clés en tête de chaque fichier.
+[Static Site Generator](https://static-site-generator.com/) compile l’ensemble en HTML statique. Il produit
+aussi les flux RSS, Atom et JSON et le plan du site. Chaque citation
+renvoie ainsi à un fichier stable.
+
+Le code et
+l’historique du générateur se trouvent dans son
 [dépôt GitHub, static-site-generator](https://github.com/sebastienrousseau/static-site-generator).
 
 ## Présentation
 
-La colonne de lecture dans la police du système, la fiche de citation et les pages de
-mots-clés sont mis en forme avec [Skeletonic](https://skeletonic.com/) sous les règles propres
-au thème Research. La construction de la galerie teste les couleurs au
+[Skeletonic](https://skeletonic.com/) met en forme la colonne de lecture, la
+fiche de citation et les pages de mots-clés. Le thème Research y ajoute ses
+propres règles. La construction de la galerie teste les couleurs au
 niveau WCAG AAA en mode clair et en mode sombre.
 
 ## Provenance des requêtes
