@@ -1,8 +1,8 @@
 ---
 name: "SSG Themes"
 short_name: "SSG"
-title: "Thèmes pour Static Site Generator | Démonstrations et téléchargements"
-description: "Explorez des thèmes de sites statiques pour la documentation, les portfolios, les publications et les sites produits. Consultez les démonstrations et téléchargez les sources."
+title: "Thèmes Static Site Generator | Démos et sources"
+description: "Comparez des thèmes de sites statiques pour la documentation, les portfolios et les publications. Ouvrez une démo, puis téléchargez la source."
 keywords: "ssg themes, static site generator, accessible themes, apex, atlas, cadence, cipher, control-centre, covenant, hearth, intent, passphrase, kairo, kaishi, kinetic, lucid, noir, relay, prism, quill, curio, signal, stablo, steward, visage, vista, voxt, profile, fleet, keystone, spectrum, enclave, journal, entropy, vault, remit, ride, statement, launch, digest, passkey, toolkit, metadata, orbit, specimen, studio, syntax, pipeline, scaffold, almanac, document, keyless, arena, assistant, settlement, workspace, waveform, handbook, manual, counsel, lapis"
 author: "SSG Theme Suite"
 date: "2026-09-13"
