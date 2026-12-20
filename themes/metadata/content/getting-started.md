@@ -55,16 +55,16 @@ foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
 title: "Getting started with Metadata: install and first steps"
-description: "Install Your Library, read your first document, set limits for untrusted files and try the command-line tool, step by step with examples."
+description: "Install Metadata, read your first document, set limits for untrusted files and try the command-line tool, step by step with examples."
 keywords: "document metadata, front matter parser, yaml, toml, json, library, cli"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "getting-started"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Your Library documentation"
+banner_alt: "Metadata documentation"
 eyebrow: "Guide"
-headline: "Getting started"
+headline: "Getting started with Metadata"
 lead: "Install the library, read a document and set limits in a few minutes."
 category: "Documentation"
 changefreq: "monthly"
@@ -72,7 +72,7 @@ priority: "0.9"
 schema_type: "WebPage"
 ---
 
-Your Library reads the metadata block at the top of a document. Follow this guide to add it to a project, try the command-line tool, and set limits for files you do not control.
+Metadata reads the metadata block at the top of a document. Follow this guide to add it to a project, try the command-line tool, and set limits for files you do not control.
 
 <div class="install-grid">
 <div class="install-card">
@@ -95,7 +95,7 @@ Your Library reads the metadata block at the top of a document. Follow this guid
 <span class="terminal-dot dot-red"></span>
 <span class="terminal-dot dot-yellow"></span>
 <span class="terminal-dot dot-green"></span>
-<span class="terminal-title">example — read a document</span>
+<span class="terminal-title">example: read a document</span>
 </div>
 <div class="terminal-body">
 <div class="t-line"><span class="t-key">let</span> doc = <span class="t-val">&quot;---\ntitle: Hello\n---\n# Body&quot;</span>;</div>
@@ -113,7 +113,7 @@ Your Library reads the metadata block at the top of a document. Follow this guid
 <span class="terminal-dot dot-red"></span>
 <span class="terminal-dot dot-yellow"></span>
 <span class="terminal-dot dot-green"></span>
-<span class="terminal-title">example — parse with limits</span>
+<span class="terminal-title">example: parse with limits</span>
 </div>
 <div class="terminal-body">
 <div class="t-line"><span class="t-key">let</span> options = Options { max_depth: <span class="t-val">8</span>, max_keys: <span class="t-val">64</span> };</div>

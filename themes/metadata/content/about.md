@@ -54,17 +54,17 @@ foot_c_2_label: "RSS feed"
 foot_c_2_url: "/rss.xml"
 foot_c_3_label: "Sitemap"
 foot_c_3_url: "/sitemap.xml"
-title: "About Metadata: what it is for and how it is maintained"
-description: "Why Your Library exists, the kinds of projects it is built for, and how releases are tested and versioned before they reach you."
+title: "About Metadata: why the library exists and who it is for"
+description: "Why Metadata exists, the kinds of projects it is built for, and how releases are tested and versioned before they reach you."
 keywords: "document metadata, front matter parser, yaml, toml, json, library, cli"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 slug: "about"
 banner: "https://cloudcdn.pro/stocks/images/corporate-finance-1200.webp"
-banner_alt: "Your Library documentation"
+banner_alt: "Metadata documentation"
 eyebrow: "About"
-headline: "About the project"
+headline: "About Metadata"
 lead: "One job, done carefully: read a document's metadata."
 category: "Documentation"
 changefreq: "monthly"
@@ -72,7 +72,7 @@ priority: "0.6"
 schema_type: "WebPage"
 ---
 
-Your Library started as a few lines of code copied between projects. It is now a small, tested library with one job: read the metadata at the top of a document and return it as typed values.
+Metadata started as a few lines of code copied between projects. It is now a small, tested library with one job: read the metadata at the top of a document and return it as typed values.
 
 ## What it is for
 
