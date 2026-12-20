@@ -6,7 +6,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "A site theme for a sports or fitness training club: a split hero with a photograph, a credentials strip, programme cards, a four-phase training plan, coach profiles, questions and a closing call to action, then content and enquiry pages. AAA colour in light and dark, with a Display P3 accent.",
+  "description": "A site theme for a boxing gym or sports club: a top bar with the address and direct telephone lines, a split hero with one free-trial action, a seven-day timetable, a bento of classes, the first session and safety rules, coaches, sample membership prices, opening hours, questions and a closing call to action, then content and booking pages. Dark bands and heavy uppercase type, AAA colour in light and dark, with a Display P3 accent.",
   "author": "SSG Themes",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -16,5 +16,5 @@
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
   "use_case": "Boxing and fitness gym",
-  "catalogue_description": "Theme for a sports or fitness club: a split photo hero, programme cards, a four-phase training plan, coach profiles and an enquiry page."
+  "catalogue_description": "Theme for a boxing gym or sports club: a free-trial hero, a seven-day timetable, classes, coaches, sample prices and opening hours."
 }

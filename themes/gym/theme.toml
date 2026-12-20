@@ -4,7 +4,7 @@
 name = "Gym"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "A site theme for a sports or fitness training club: a top bar with the address and direct telephone lines, a split hero with a photograph, a credentials strip, programme cards, a four-phase training plan, coach profiles, questions and a closing call to action, then content and enquiry pages. Dark bands and heavy uppercase type, AAA colour in light and dark, with a Display P3 accent."
+description = "A site theme for a boxing gym or sports club: a top bar with the address and direct telephone lines, a split hero with one free-trial action, a seven-day timetable, a bento of classes, the first session and safety rules, coaches, sample membership prices, opening hours, questions and a closing call to action, then content and booking pages. Dark bands and heavy uppercase type, AAA colour in light and dark, with a Display P3 accent."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/gym/"
 
