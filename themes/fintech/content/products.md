@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Products | Fintech financial infrastructure theme"
-description: "The six modules of a fictional payments platform: ledger, treasury, billing, settlements, risk and static delivery, set in Prism’s page layout."
-keywords: "prism products page, fintech product page example, ssg theme"
+description: "The six modules of a fictional payments platform: ledger, treasury, billing, settlements, risk and static delivery, set in the Fintech theme’s page layout."
+keywords: "corvane products page, fintech product page example, ssg theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"

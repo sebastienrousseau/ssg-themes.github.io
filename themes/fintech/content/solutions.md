@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Solutions | Fintech financial infrastructure theme"
 description: "Four sector configurations of a fictional payments platform: software platforms, sustainable finance, private wealth and cross-border commerce."
-keywords: "prism solutions page, fintech solutions example, ssg theme"
+keywords: "corvane solutions page, fintech solutions example, ssg theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"

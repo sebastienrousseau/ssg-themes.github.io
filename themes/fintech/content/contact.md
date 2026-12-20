@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Contact | Fintech financial infrastructure theme"
-description: "Contact page for Prism, a fictional payments platform: what a treasury or integration enquiry should include, and where the form posts."
-keywords: "prism contact, treasury enquiry, payments integration"
+description: "Contact page for Corvane, a fictional payments platform: what a treasury or integration enquiry should include, and where the form posts."
+keywords: "corvane contact, treasury enquiry, payments integration"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -19,7 +19,7 @@ form_action: "https://example.com/enquiries"
 nav_contact: "true"
 eyebrow: "Advisory"
 headline: "Plan a treasury or payments integration"
-lead: "Tell the Prism team which money movements you want to change and who signs them off. The form posts to the endpoint named in this page’s front matter."
+lead: "Tell the Corvane team which money movements you want to change and who signs them off. The form posts to the endpoint named in this page’s front matter."
 label_theme: "Theme"
 label_theme_system: "System"
 label_theme_light: "Light"
@@ -110,7 +110,7 @@ ui_form_submit: "Send enquiry"
 - **Who approves.** Treasury, compliance or engineering, so the right
   people are on the first call.
 
-Prism is a fictional company: nobody will answer this form until you
+Corvane is a fictional company: nobody will answer this form until you
 connect it to your own service.
 
 ## Connecting the form

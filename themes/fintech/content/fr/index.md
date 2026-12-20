@@ -1,9 +1,9 @@
 ---
-name: "Prism"
+name: "Corvane"
 short_name: "PR"
 title: "Fintech : thème marketing d’infrastructure financière"
 description: "Thème marketing pour une plateforme de paiements fictive : menus déroulants, en-tête incliné, grilles produit et panneau de code, couleurs validées AAA."
-keywords: "prism, thème ssg, thème marketing fintech, infrastructure financière, générateur de site statique"
+keywords: "corvane, thème ssg, thème marketing fintech, infrastructure financière, générateur de site statique"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -190,14 +190,14 @@ ui_footer_note: "Thème de démonstration : l'entreprise, les produits, les part
 
 ## Ce qu'est ce thème
 
-Prism est le site marketing d'une entreprise fictive d'infrastructure
+Corvane est le site marketing d'une entreprise fictive d'infrastructure
 financière. Les produits, les noms de partenaires et les chiffres sont
 illustratifs : ils servent à faire travailler les composants, pas à décrire
 une activité réelle.
 
 Les sites de fintech pour grands comptes s'ouvrent d'ordinaire sur un
 bandeau sombre posé sur un dégradé saturé, un en-tête incliné et un
-assemblage de maquettes produit flottantes. Prism garde les trois, mais le
+assemblage de maquettes produit flottantes. Corvane garde les trois, mais le
 dégradé reste derrière les maquettes et jamais derrière du texte, car un
 dégradé ne se prête à aucun contrôle de contraste. Chaque caractère de
 chaque page tire sa couleur d'un jeton vérifié à 7:1.
