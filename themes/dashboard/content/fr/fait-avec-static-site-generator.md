@@ -79,7 +79,7 @@ keywords: "générateur de site statique, skeletonic, tableau de bord statique"
 layout: "page"
 translation_key: "made-with-ssg"
 crumb: "Fait avec Static Site Generator"
-headline: "Fait avec Static Site Generator"
+headline: "Comment ce tableau de bord est construit"
 lead: "Un tableau de bord sans serveur : chaque page a été écrite sur disque une fois, avant que vous ne l’ouvriez."
 ---
 ## Construit par Static Site Generator

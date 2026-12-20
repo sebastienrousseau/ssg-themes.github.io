@@ -79,7 +79,7 @@ keywords: "static site generator, skeletonic, static dashboard"
 layout: "page"
 translation_key: "made-with-ssg"
 crumb: "Made with Static Site Generator"
-headline: "Made with Static Site Generator"
+headline: "How this dashboard is built"
 lead: "A dashboard that needs no server: every page here was written to disk once, before you opened it."
 ---
 ## Built by Static Site Generator
