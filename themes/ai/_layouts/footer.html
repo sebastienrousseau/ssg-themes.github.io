@@ -10,5 +10,5 @@
   </ul>{{/if}}
   <p class="footer-copy">{{copyright}}</p>
   {{#if footer_note}}<p class="carbon-badge"><span class="carbon-dot" aria-hidden="true"></span> {{!footer_note}}</p>{{/if}}
-  <p class="footer-credit">{{t_built_with}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a>.</p>
+  <p class="footer-credit"><a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
 </footer>

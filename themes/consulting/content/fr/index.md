@@ -63,6 +63,8 @@ lead: "Accompagner les conseils d'administration et les équipes de contrôle pr
 portrait_alt: "Portrait illustré de Maren Hollowell"
 cta_primary: "Voir les projets"
 cta_secondary: "Lire les notes"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <section class="trusted" aria-label="Domaines">

@@ -99,6 +99,8 @@ ui_form_email: "Adresse e-mail professionnelle"
 ui_form_email_hint: "Utilisée uniquement pour répondre à cette demande."
 ui_form_message: "Les flux concernés et les pays visés"
 ui_form_submit: "Envoyer la demande"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Ce qu'une demande utile précise

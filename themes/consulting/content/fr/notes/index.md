@@ -60,6 +60,8 @@ nav_notes: "true"
 eyebrow: "Notes et rapports"
 headline: "Notes de terrain sur la gouvernance et le contrôle."
 lead: "Analyses approfondies conçues pour les comités des risques, l'audit interne et la lecture hors ligne."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <div class="notes-grid">

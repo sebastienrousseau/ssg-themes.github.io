@@ -193,4 +193,6 @@ nav_about: "À propos"
 slug_about: "a-propos"
 ste_markets: "Marchés"
 ste_govern: "Piloter"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---

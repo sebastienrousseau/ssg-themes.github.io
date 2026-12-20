@@ -59,6 +59,8 @@ news_publication_date: "2026-11-24"
 eyebrow: "Confidentialité"
 headline: "Aucun cookie publicitaire. Préférences locales uniquement."
 lead: "Le choix du mode d'affichage est conservé localement dans votre navigateur ; aucun script tiers de pistage n'est chargé."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <h2>Minimisation des données</h2>

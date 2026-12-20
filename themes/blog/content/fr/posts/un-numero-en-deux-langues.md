@@ -8,7 +8,6 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
@@ -105,6 +104,8 @@ r2_author: "Nora Lindqvist"
 r2_date: "12 août 2026"
 r2_iso: "2026-08-12"
 r2_excerpt: "Préparez le cadrage, la légende et le crédit des images d’un reportage pour le papier et le téléphone."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Donnez aux deux éditions un sommaire commun avant de commander les articles. Décidez quels entretiens seront traduits, lesquels seront écrits deux fois, et à quels endroits le lecteur pourra changer de langue. Prévoyez de la place pour des légendes et des titres plus longs avant la première épreuve de maquette, car une traduction tient rarement dans l’espace prévu pour l’original.

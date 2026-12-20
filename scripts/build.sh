@@ -96,7 +96,8 @@ publish_missing_layout_assets() {
 # posts had Quill's slugs, and Manual's guide a laptop-setup layout, until
 # 2026-12-20. Waveform's pages, retired the same day, go to the Audio pages
 # that took over their content; emit_retired_redirect has already cleared
-# public/waveform/ by the time these stubs are written.
+# public/waveform/ by the time these stubs are written. The made-with-ssg
+# credit pages took the slug sebastienrousseau.com uses on 2026-12-20.
 PAGE_REDIRECTS=(
   blog/posts/the-cost-of-a-sticky-header:blog/posts/give-photographs-room
   manual/guide/introduction:manual/start
@@ -115,6 +116,18 @@ PAGE_REDIRECTS=(
   waveform/examples:audio/signal-views
   waveform/getting-started:audio/getting-started
   waveform/api:audio/documentation
+  academic/fr/concu-avec-static-site-generator:academic/fr/fait-avec-static-site-generator
+  audio/made-with-ssg:audio/made-with-static-site-generator
+  audio/fr/made-with-ssg:audio/fr/fait-avec-static-site-generator
+  cli/made-with-ssg:cli/made-with-static-site-generator
+  cli/fr/made-with-ssg:cli/fr/fait-avec-static-site-generator
+  cryptography/made-with-ssg:cryptography/made-with-static-site-generator
+  cryptography/fr/made-with-ssg:cryptography/fr/fait-avec-static-site-generator
+  library/made-with-ssg:library/made-with-static-site-generator
+  library/fr/made-with-ssg:library/fr/fait-avec-static-site-generator
+  science/made-with-ssg:science/made-with-static-site-generator
+  science/fr/made-with-ssg:science/fr/fait-avec-static-site-generator
+  opensource/made-with-ssg:opensource/made-with-static-site-generator
 )
 
 # A noindex stub at public/<old>/ that sends readers to public/<new>/,

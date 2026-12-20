@@ -90,6 +90,8 @@ next_label: "Clés de front matter"
 layout: "doc"
 crumb: "Configuration"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/fr/configuration.md"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Front matter

@@ -1,15 +1,15 @@
 ---
 name: "Voussoir"
 short_name: "Voussoir"
-title: "Réalisé avec Static Site Generator | Voussoir"
-description: "Comment le site Voussoir est construit : Static Site Generator, ni code serveur ni formulaire, et les contrôles de chaque construction du thème."
-keywords: "static site generator, thème library, colophon"
+title: "Fait avec Static Site Generator | Voussoir"
+description: "La référence de l'API et le guide de migration de Voussoir sont générés par Static Site Generator et mis en page avec Skeletonic, sans code serveur."
+keywords: "static site generator, skeletonic, thème library, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 language: "fr-FR"
-translation_key: "made-with-ssg"
+translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
@@ -115,13 +115,24 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
+
 ## Le générateur
 
 Les pages Voussoir sont écrites en Markdown et construites par
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
 générateur libre écrit en Rust, en HTML statique qui décrit la
-bibliothèque en JSON-LD sur chaque page.
+bibliothèque en JSON-LD sur chaque page. Le générateur est développé
+publiquement sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).
+
+## Le cadriciel CSS
+
+Les cartes de fonctionnalités, le bloc d'installation et les tableaux de
+l'API de Voussoir sont mis en page avec
+[Skeletonic](https://skeletonic.com/), que le thème Library complète de
+ses propres variables pour les deux modes de couleur.
 
 ## Rien à faire tourner sur un serveur
 
@@ -132,4 +143,6 @@ quel hébergement statique peut le servir.
 
 Le contraste est mesuré au niveau WCAG AAA dans les deux modes, les liens
 sont suivis, les données structurées sont validées et chaque page tient
-dans un budget de poids.
+dans un budget de poids. Voussoir est un paquet fictif ; pour reprendre
+ces gabarits dans un vrai projet, partez de
+[la galerie de thèmes SSG](https://themes.static-site-generator.com/).

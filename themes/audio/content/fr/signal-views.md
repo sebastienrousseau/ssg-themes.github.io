@@ -123,6 +123,8 @@ copyright_holder: "Example Co"
 copyright_url: "https://example.com/"
 licence_note: "Contenu d'exemple sous licence MIT."
 wave_scripts: "true"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## La forme d'onde

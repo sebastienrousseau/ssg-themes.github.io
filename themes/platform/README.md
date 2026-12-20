@@ -12,7 +12,7 @@ A theme for a company with a family of products: a company home page, a long pag
 | File | Role |
 | --- | --- |
 | `_layouts/base.html` | The one shell: head, CSP, JSON-LD, `{{> header}}`, main region, `{{> footer}}`, scripts |
-| `_layouts/header.html`, `footer.html` | Brand, menu toggle, primary navigation and mode control; footer with the brand, two link lists, copyright and SSG credit |
+| `_layouts/header.html`, `footer.html` | Brand, menu toggle, primary navigation and mode control; footer with the brand, two link lists, copyright and the "Made with Static Site Generator" link |
 | `_layouts/company.html` | Company home: hero with the company mark, product cards, the family table, principles and trust |
 | `_layouts/index.html` | Product page: hero, scored readout, comparison, scoring ledger, evidence, method, integrations, graph, trust, dates, FAQ, install |
 | `_layouts/page.html`, `404.html` | Documentation pages and the not-found page |
@@ -28,7 +28,7 @@ Every page carries the same chrome keys, so the header and footer are identical 
 - **Head:** `title`, `description`, `og_locale`, `og_image`, `og_image_width`, `og_image_height`, `favicon_ico`, `favicon_svg`, `apple_touch_icon`, `theme-color`, and `go_import` when a page answers `go get`.
 - **Style:** `theme_style` is `style-company` (deep blue) or `style-product` (amber on graphite).
 - **Header:** `brand_href`, `brand_label`, `brand_text`, `brand_logo`, `brand_logo_dark`, `brand_logo_width`, `brand_logo_height`, and `nav_links` (raw HTML anchors).
-- **Footer:** `footer_brand`, `footer_logo`, `footer_logo_dark`, `footer_logo_class`, `footer_logo_width`, `footer_logo_height`, `footer_note`, `footer_links_title`, `footer_links`, `footer_project_title`, `footer_project_links` (raw HTML list items), `copyright_year`, `copyright_holder`, `copyright_url`, `footer_license`, and `footer_after_license` (raw HTML).
+- **Footer:** `footer_brand`, `footer_logo`, `footer_logo_dark`, `footer_logo_class`, `footer_logo_width`, `footer_logo_height`, `footer_note`, `footer_links_title`, `footer_links`, `footer_project_title`, `footer_project_links` (raw HTML list items), `copyright_year`, `copyright_holder`, `copyright_url`, `footer_license`, and `footer_after_license` (raw HTML). `slug_made_with` and `label_made_with` set the path and text of the credit link, defaulting to `made-with-static-site-generator/` and "Made with Static Site Generator".
 - **Product page:** `software_*` keys add a SoftwareApplication to the JSON-LD; `faq_*_q` and `faq_*_a` add a FAQPage. `compare_table` and `context_table` are raw HTML tables.
 
 The sample pages under `content/` show every key in use.

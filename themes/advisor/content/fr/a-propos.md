@@ -132,6 +132,8 @@ label_menu: "Menu"
 label_explore: "Explorer"
 nav_about: "À propos"
 slug_about: "a-propos"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Pensé pour une information qui engage

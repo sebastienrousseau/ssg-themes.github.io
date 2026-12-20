@@ -40,7 +40,7 @@
           <li><a href="{{site_path}}security/">Security</a></li>
           <li><a href="{{site_path}}privacy/">Privacy</a></li>
           <li><a href="{{site_path}}accessibility/">Accessibility</a></li>
-          <li><a href="{{site_path}}made-with-ssg/">Colophon</a></li>
+          <li><a href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">Colophon</a></li>
           <li><a href="{{site_path}}sitemap.xml">Sitemap</a></li>
         </ul>
       </div>
@@ -87,7 +87,7 @@
           <li><a href="{{site_path}}accessibility/">Accessibility</a></li>
           <li><a href="{{site_path}}privacy/">Privacy</a></li>
           <li><a href="{{site_path}}terms/">Terms</a></li>
-          <li><a href="{{site_path}}made-with-ssg/">Colophon</a></li>
+          <li><a href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">Colophon</a></li>
           <li><a href="{{site_path}}rss.xml">RSS</a></li>
           <li><a href="{{site_path}}sitemap.xml">Sitemap</a></li>
         </ul>
@@ -98,7 +98,7 @@
 
     <div class="footer-legal">
       <span>© {{copyright_year}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>. {{licence_note}}</span>
-      <span class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</span>
+      <span class="footer-credit"><a class="made-with-ssg" href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></span>
     </div>
   </div>
 </footer>

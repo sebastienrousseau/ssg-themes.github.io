@@ -3,21 +3,21 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Conçu avec Static Site Generator | Nora Valcourt"
+title: "Fait avec Static Site Generator | Nora Valcourt"
 name: "Construit avec Static Site Generator et Academic"
 subtitle: "Comment ce site est construit."
-description: "Comment le site d'exemple de Nora Valcourt est construit : des pages Markdown compilées par Static Site Generator et le thème Academic en HTML simple."
+description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
 layout: "link"
-permalink: "https://example.com/fr/concu-avec-static-site-generator/"
-url: "https://example.com/academic/fr/concu-avec-static-site-generator/"
-id: "https://example.com/fr/concu-avec-static-site-generator/"
+permalink: "https://example.com/fr/fait-avec-static-site-generator/"
+url: "https://example.com/academic/fr/fait-avec-static-site-generator/"
+id: "https://example.com/fr/fait-avec-static-site-generator/"
 date: "Jan 15, 2026"
 last_reviewed: "2026-05-11"
 language: "fr-FR"
 locale: "fr_FR"
 hreflang: "fr"
 translation_key: "made-with-static-site-generator"
-keywords: "générateur de site statique, Rust"
+keywords: "générateur de site statique, skeletonic, Rust"
 tags: "générateur de site statique, Rust"
 category: "Écriture"
 type: "website"
@@ -30,21 +30,21 @@ banner: "https://cloudcdn.pro/stocks/images/maxim-hopman-fiXLQXAhCfk-1920.webp"
 banner_alt: "Photographie abstraite d'exemple."
 banner_width: "1920"
 banner_height: "1187"
-atom_link: "https://example.com/fr/concu-avec-static-site-generator/rss.xml"
-item_guid: "https://example.com/fr/concu-avec-static-site-generator/rss.xml"
-item_link: "https://example.com/fr/concu-avec-static-site-generator/rss.xml"
-item_title: "Conçu avec Static Site Generator | Nora Valcourt"
-item_description: "Comment le site d'exemple de Nora Valcourt est construit : des pages Markdown compilées par Static Site Generator et le thème Academic en HTML simple."
+atom_link: "https://example.com/fr/fait-avec-static-site-generator/rss.xml"
+item_guid: "https://example.com/fr/fait-avec-static-site-generator/rss.xml"
+item_link: "https://example.com/fr/fait-avec-static-site-generator/rss.xml"
+item_title: "Fait avec Static Site Generator | Nora Valcourt"
+item_description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
-apple-mobile-web-app-title: "Conçu avec Static Site Generator"
-twitter_title: "Conçu avec Static Site Generator | Nora Valcourt"
-twitter_description: "Comment le site d'exemple de Nora Valcourt est construit : des pages Markdown compilées par Static Site Generator et le thème Academic en HTML simple."
+apple-mobile-web-app-title: "Fait avec Static Site Generator"
+twitter_title: "Fait avec Static Site Generator | Nora Valcourt"
+twitter_description: "Le site d'exemple de Nora Valcourt : essais, articles et conférences compilés par Static Site Generator, mis en forme avec Skeletonic, sous une CSP stricte."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
-twitter_url: "https://example.com/fr/concu-avec-static-site-generator/"
-author_website: "https://example.com/fr/concu-avec-static-site-generator/"
+twitter_url: "https://example.com/fr/fait-avec-static-site-generator/"
+author_website: "https://example.com/fr/fait-avec-static-site-generator/"
 site_last_updated: "2026-05-11"
 brand_name: "Nora Valcourt"
 brand_first_name: "Nora"
@@ -135,8 +135,22 @@ thanks: "Thanks for reading!"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
+slug_made_with: "fr/fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Comment ce site est construit
 
-Les pages sont écrites en Markdown avec un en-tête. [Static Site Generator](https://static-site-generator.com/), écrit en Rust, les compile avec le thème Academic en HTML, CSS et un peu de JavaScript.
+Les essais, articles, conférences et listes de lecture sont écrits en Markdown avec un en-tête. [Static Site Generator](https://static-site-generator.com/), écrit en Rust, les compile avec le thème Academic en HTML, CSS et un peu de JavaScript, puis rédige les flux, le plan du site et le JSON-LD qui décrit chaque page. Le générateur est libre : son code est sur [GitHub](https://github.com/sebastienrousseau/static-site-generator).
+
+## La couche de style
+
+[Skeletonic](https://skeletonic.com/) est chargé en premier et fournit la remise à zéro, la grille et l'échelle typographique ; la feuille de style Academic y ajoute l'allure éditoriale et les variables des modes clair et sombre.
+
+## Ce que reçoit le navigateur
+
+Les gabarits ne contiennent aucune balise de mesure d'audience. Une politique de sécurité du contenu stricte limite les scripts, les cadres et les connexions à ce site et aux quelques origines qu'un site déclare dans son en-tête ; le bloc JSON-LD est prévu pour n'être autorisé que par son empreinte.
+
+## Reprendre le thème
+
+Nora Valcourt est un profil fictif. Le thème de cette page est libre de réutilisation depuis [la galerie de thèmes SSG](https://themes.static-site-generator.com/).

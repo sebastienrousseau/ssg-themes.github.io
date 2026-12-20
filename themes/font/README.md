@@ -42,7 +42,8 @@ Each page carries the site's brand keys. Leave a key empty and its element is le
 | `typeface_name`, `typeface_description`, `typeface_designer`, `typeface_designer_2` | The `CreativeWork` node |
 | `org_type`, `org_name`, `org_url`, `org_same_as`, `copyright_years` | The author node and the copyright line |
 | `nav_1_label` ... `nav_4_label`, `nav_N_url`, `nav_N_lang`, `nav_N_dir`, `nav_N_current` | Header links |
-| `foot_a_title`, `foot_a_1_label` ... `foot_a_3_url` (and `foot_b_*`, `foot_c_*`), `foot_X_N_lang`, `foot_X_N_dir`, `foot_licence`, `foot_built` | Footer link columns and copy |
+| `foot_a_title`, `foot_a_1_label` ... `foot_a_3_url` (and `foot_b_*`, `foot_c_*`), `foot_X_N_lang`, `foot_X_N_dir`, `foot_licence` | Footer link columns and copy |
+| `label_made_with`, `slug_made_with` | Footer credit link text and path; default to "Made with Static Site Generator" and `made-with-static-site-generator/` |
 | `language`, `dir`, `label_*` | Page language and direction, and every label the chrome prints, so a right-to-left page is labelled in its own language |
 | `family`, `sample`, `has_semibold`, `styles_title`, `cta_download`, `cta_download_href`, `cta_other`, `cta_other_href`, `cta_other_lang` | The specimen page |
 | `title`, `description`, `eyebrow`, `headline`, `lead`, `cta_home` | Per-page head and heading |

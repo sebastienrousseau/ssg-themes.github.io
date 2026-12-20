@@ -92,6 +92,8 @@ kin_tab_build: "Construire"
 kin_tab_review: "Relire"
 kin_tab_report: "Mesurer"
 kin_product: "Produit"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Ce qu'est ce thème

@@ -146,6 +146,8 @@ hero_title_label: "Des outils qui valident, convertissent et expliquent vos fich
 hero_contact_url: "/fr/contact/index.html"
 hero_contact_label: "Prendre contact"
 hero_catalog_label: "Parcourir les outils"
+slug_made_with: "fr/fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Ce qu'elle fait

@@ -33,6 +33,6 @@
   </div>
   <div class="wrap footer-base">
     <p class="fine-print">© {{copyright_year}} {{name}}. {{label_demo_content}}</p>
-    <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+    <p class="fine-print footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
   </div>
 </footer>

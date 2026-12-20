@@ -17,7 +17,6 @@ fr_current: ' aria-current="true"'
 schema: "page"
 changefreq: "yearly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 form_origin: "https://example.com"
 nav_contact: "true"
 form_action: "https://example.com/your-form-endpoint"
@@ -52,6 +51,8 @@ label_theme: "Theme"
 label_theme_system: "System"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Renseignez `form_action` dans `content/fr/nous-contacter.md` avec votre propre

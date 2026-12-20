@@ -2,14 +2,14 @@
 name: "Voussoir"
 short_name: "Voussoir"
 title: "Made with Static Site Generator | Voussoir"
-description: "How the Voussoir site is built: Static Site Generator, no server code or forms, and the checks every build of the theme runs."
-keywords: "static site generator, library theme, colophon"
+description: "Voussoir's API reference and migration guide are built by Static Site Generator and laid out with Skeletonic: no server code, no forms, JSON-LD on each page."
+keywords: "static site generator, skeletonic, library theme, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
 layout: "page"
 language: "en-GB"
-translation_key: "made-with-ssg"
+translation_key: "made-with-static-site-generator"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
@@ -78,12 +78,20 @@ footer_doc_1_label: "API reference"
 footer_doc_2_label: "Migration"
 footer_tagline: "Sample content for the Library theme."
 ---
+
 ## The generator
 
 The Voussoir pages are Markdown, built by
 [Static Site Generator](https://static-site-generator.com/) (SSG), an
 open-source generator written in Rust, into static HTML that describes
-the library in JSON-LD on every page.
+the library in JSON-LD on every page. The generator is developed in the
+open on [GitHub](https://github.com/sebastienrousseau/static-site-generator).
+
+## The CSS framework
+
+Voussoir's feature cards, install block and API tables are laid out with
+[Skeletonic](https://skeletonic.com/), which the Library theme extends
+with its own tokens for both colour schemes.
 
 ## Nothing to run on a server
 
@@ -94,4 +102,6 @@ can serve it.
 
 Colour contrast is measured at WCAG AAA in both schemes, links are
 followed, the structured data is validated and every page is held to a
-weight budget.
+weight budget. Voussoir is a fictional package; to take the layouts for
+a real one, start from
+[the SSG themes gallery](https://themes.static-site-generator.com/).
