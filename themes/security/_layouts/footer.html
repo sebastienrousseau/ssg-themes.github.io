@@ -2,6 +2,6 @@
 <footer class="site-footer">
   <div class="container">
     <p>© {{copyright_years}} {{#if org_url}}<a href="{{org_url}}" rel="author">{{org_name}}</a>{{/if}}.{{#if licence_url}} {{licence_lead}} <a href="{{licence_url}}" rel="noopener noreferrer">{{licence_label}}</a>.{{/if}}</p>
-    <p class="footer-credit"><a class="made-with-ssg" href="{{site_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a>. <a href="{{site_path}}sitemap.xml">{{label_sitemap}}</a></p>
+    <p class="footer-credit"><a class="made-with-ssg" href="{{site_path}}{{home_rel}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a>. <a href="{{site_path}}sitemap.xml">{{label_sitemap}}</a></p>
   </div>
 </footer>

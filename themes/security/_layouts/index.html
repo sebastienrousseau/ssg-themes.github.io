@@ -1,16 +1,19 @@
 {{#extends "base"}}
 {{#block "main"}}
 <!-- SPDX-License-Identifier: MIT -->
-<!-- The home page: a hero with the mark and the brand word, three bento
+<!-- The home page: a hero whose one heading joins the mark, the brand
+     word and the kicker (so each language has its own h1), three bento
      feature cards, three linked deep-dive cards, an FAQ of <details>
      items and a download call to action. Every string is front matter;
      values ending in _html may hold inline markup such as <code>. -->
 <header class="container hero">
-  <h1 class="hero-logo">
+  <h1 class="hero-title">
+    <span class="hero-logo">
     {{#if hero_mark}}<img class="hero-mark" src="{{hero_mark}}" alt="{{hero_mark_alt}}" aria-hidden="true" width="120" height="120" />{{else}}<span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L18.5 6.2V11.6C18.5 15.7 15.7 19 12 20.5C8.3 19 5.5 15.7 5.5 11.6V6.2Z"/><path d="M9.2 12.2L11.2 14.2L15.2 9.8"/></svg></span>{{/if}}
     <span class="hero-word">{{brand_name}}{{#if brand_dot}}<span class="dot" aria-hidden="true">{{brand_dot}}</span>{{/if}}</span>
+    </span>
+    <span class="hero-kicker">{{hero_kicker}}</span>
   </h1>
-  <h2 class="hero-kicker">{{hero_kicker}}</h2>
   <p class="hero-lead">{{hero_lead}}</p>
   <div class="cta-row">
     <a href="{{cta_primary_href}}" class="btn btn-primary">{{cta_primary}}</a>

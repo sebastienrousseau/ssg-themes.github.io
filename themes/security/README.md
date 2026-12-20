@@ -34,6 +34,8 @@ Each page carries the site's brand keys; ssg gives layouts no site-wide globals,
 | `slug_made_with`, `label_made_with` | Path (after the site root) and text of the footer credit link; they default to `made-with-static-site-generator/` and "Made with Static Site Generator" |
 | `app_name`, `app_description`, `app_category`, `app_os`, `app_license` | The `SoftwareApplication` node |
 | `label_skip`, `label_nav`, `label_theme`, `label_theme_light`, `label_theme_dark`, `label_theme_system`, `label_sitemap` | Every label the chrome prints |
+| `label_search`, `search_placeholder`, `search_close`, `search_navigate`, `search_open`, `search_none`, `search_none_for` (`{q}` = the query), `search_count_one`, `search_count` (`{n}` = the count) | The generator search widget's labels and result messages, applied by `main.js` in the page language |
+| `translation_key`, `home_rel`, `lang_code`, `lang_change`, `label_langs`, `en_current`, `fr_current` | Pairs an English page with its French one (`content/fr/`, under `/fr/`); `home_rel` is `""` in English and `"fr/"` in French and prefixes the home and credit links; the rest drive the shared language selector |
 | `hero_mark`, `hero_mark_alt`, `hero_kicker`, `hero_lead`, `cta_primary`, `cta_primary_href`, `cta_secondary` | The home hero. The mark should be a single dark colour: it is inverted in dark mode |
 | `features_title`, `feature_N_title`, `feature_N_html` (N = 1 to 3) | Feature cards |
 | `dives_title`, `dive_N_tag`, `dive_N_title`, `dive_N_href`, `dive_N_html` | Deep-dive cards |
