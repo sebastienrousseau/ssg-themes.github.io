@@ -294,22 +294,57 @@ def tracked_junk(root: Path) -> list[str]:
 # guards against, and it is invisible without a check because the build
 # succeeds either way.
 # The brand-named themes were renamed on 2026-12-08; the slugs below had
-# been deployed from main. Keep in step with LEGACY_RENAMES in build.sh.
+# been deployed from main. A rename whose theme was later retired points
+# straight at that theme's closest kept theme. Keep in step with
+# LEGACY_RENAMES in build.sh.
 LEGACY_PATHS = {
     "assistant": "avela",
-    "portfolio": "apex",
+    "portfolio": "counsel",
     "audioanalyser": "spectrum",
     "corrallib": "fleet",
-    "crypto-service": "vault",
+    "crypto-service": "enclave",
     "jspassgen-site": "keystone",
     "jspassgen": "passphrase",
     "kyberlib": "enclave",
     "pain001": "remit",
     "passmcp": "relay",
-    "rustlogs": "journal",
+    "rustlogs": "keystone",
     "sebastienrousseau": "profile",
     "vrdlib": "entropy",
 }
+
+# Retired themes and the closest kept theme their paths redirect to.
+# Velocity was retired on 2026-12-08, the rest on 2026-12-20. Keep in step
+# with RETIRED_THEMES in build.sh, as are the ones whose French root
+# (/<slug>/fr/) also keeps a stub.
+RETIRED_PATHS = {
+    "velocity": "kinetic",
+    "apex": "counsel",
+    "cipher": "passphrase",
+    "curio": "hearth",
+    "digest": "enclave",
+    "document": "lucid",
+    "handbook": "manual",
+    "intent": "kairo",
+    "journal": "keystone",
+    "kaishi": "kinetic",
+    "noir": "hearth",
+    "passkey": "passphrase",
+    "pipeline": "lucid",
+    "quill": "stablo",
+    "scaffold": "lucid",
+    "signal": "kinetic",
+    "syntax": "keystone",
+    "toolkit": "keystone",
+    "vault": "enclave",
+    "visage": "studio",
+    "vista": "kinetic",
+}
+RETIRED_WITH_FR = frozenset({
+    "apex", "cipher", "curio", "document", "intent", "journal", "kaishi",
+    "noir", "passkey", "quill", "scaffold", "signal", "toolkit", "visage",
+    "vista",
+})
 
 
 def site_theme_manifest(theme: Path) -> dict:
@@ -359,6 +394,48 @@ def check_legacy_redirects(root: Path) -> list[str]:
             )
         if "canonical" not in html:
             errors.append(f"repo: /{legacy}/ redirect has no canonical link")
+    return errors
+
+
+def retired_stub_errors(public: Path, page: Path, target: str) -> list[str]:
+    """Faults of one retired theme's redirect stub at `page`."""
+    rel = "/" + page.parent.relative_to(public).as_posix() + "/"
+    if not page.is_file():
+        return [f"repo: retired path {rel} must redirect to /{target}/"]
+    html = page.read_text(encoding="utf-8", errors="replace")
+    errors = []
+    if f"/{target}/" not in html:
+        errors.append(f"repo: {rel} exists but does not point at /{target}/")
+    if 'rel="canonical"' not in html or "noindex" not in html:
+        errors.append(f"repo: {rel} redirect needs a canonical and noindex")
+    return errors
+
+
+def check_retired_redirects(root: Path) -> list[str]:
+    """Fails when a retired theme's path stops resolving, or still serves
+    anything other than its redirect stubs.
+
+    Only meaningful after a build; skipped when `public/` is absent.
+    """
+    public = root / "public"
+    if not public.is_dir():
+        return []
+
+    errors: list[str] = []
+    for slug, target in sorted(RETIRED_PATHS.items()):
+        if (root / "themes" / slug).exists():
+            errors.append(f"repo: themes/{slug} is retired but still on disk")
+        stubs = {public / slug / "index.html"}
+        if slug in RETIRED_WITH_FR:
+            stubs.add(public / slug / "fr" / "index.html")
+        for page in sorted(stubs):
+            errors.extend(retired_stub_errors(public, page, target))
+        for page in sorted((public / slug).rglob("*.html")):
+            if page not in stubs:
+                errors.append(
+                    f"repo: {page.relative_to(public)} is a page of the "
+                    f"retired {slug} theme; only its redirect stubs may stay"
+                )
     return errors
 
 
@@ -886,6 +963,7 @@ def main() -> int:
     all_errors.extend(check_registration(root))
     all_errors.extend(tracked_junk(root))
     all_errors.extend(check_legacy_redirects(root))
+    all_errors.extend(check_retired_redirects(root))
 
     if all_errors:
         print(f"validate: {len(all_errors)} failure(s)\n")

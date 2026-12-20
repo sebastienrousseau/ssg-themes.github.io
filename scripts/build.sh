@@ -276,26 +276,22 @@ fi
 # The themes were renamed (portfolio -> apex, and the brand-named themes
 # below) and the old build mirrored the output into both. Those paths are
 # live and may have inbound links, so dropping the mirror without a
-# redirect would turn working URLs into 404s.
-#
-# Kaishi is retained as an independent theme. It is a theme in
-# its own right again, so /kaishi/ now serves that theme and the redirect is
-# deliberately gone — the path resolves, just to different content.
+# redirect would turn working URLs into 404s. Twenty themes were retired
+# on 2026-12-20; their paths were deployed too, so each keeps a stub that
+# says so and names the closest kept theme.
 #
 # GitHub Pages serves no redirect rules, so this is the static equivalent:
 # a canonical pointing at the new home for crawlers, a meta refresh for
 # browsers, and a visible link for anyone with JavaScript and refresh
-# disabled. Deliberately not a copy of the site — two live copies of the
+# disabled. Deliberately not a copy of the site: two live copies of the
 # same content is what the canonical is there to prevent.
-emit_legacy_redirect() {
-  local legacy="$1" target="$2"
-  mkdir -p "public/${legacy}"
 
-  # An external stylesheet rather than an inline <style>: an inline block
-  # would force `style-src 'unsafe-inline'` on this page alone, and one page
-  # with a looser policy than the other 103 is exactly the drift the audit
-  # reports. Same-origin, so `style-src 'self'` covers it.
-  cat > "public/${legacy}/redirect.css" <<'CSS'
+# An external stylesheet rather than an inline <style>: an inline block
+# would force `style-src 'unsafe-inline'` on the stub alone, and one page
+# with a looser policy than the others is exactly the drift the audit
+# reports. Same-origin, so `style-src 'self'` covers it.
+write_redirect_css() {
+  cat > "$1/redirect.css" <<'CSS'
 body {
   margin: 4rem auto;
   max-width: 40rem;
@@ -313,52 +309,88 @@ a { color: #00458f; }
   a { color: #4db0ff; }
 }
 CSS
+}
 
-  cat > "public/${legacy}/index.html" <<HTML
+# A noindex stub at public/<dir>/ sending readers to public/<dest>, where
+# <dest> ends in a slash. The remaining arguments are the page's language,
+# its heading, its message (HTML), its link text and its description.
+emit_theme_stub() {
+  local dir="$1" dest="$2" lang="$3" heading="$4" message="$5" link="$6"
+  local description="$7"
+  local url="${SHOWCASE_BASE_URL}/${dest}"
+  local target="${dest%%/*}"
+  mkdir -p "public/${dir}"
+  write_redirect_css "public/${dir}"
+
+  # The CSP is the one every theme page carries, so the site serves exactly
+  # one policy, which is what the audit checks. No backticks in this
+  # heredoc: it is unquoted so that the names interpolate, which means a
+  # backtick would run a command and paste its output into the page.
+  # Social metadata describes the destination, not this stub: anything
+  # that unfurls this URL should show the theme it redirects to.
+  cat > "public/${dir}/index.html" <<HTML
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="${lang}">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Moved to ${target} — SSG Themes</title>
-    <meta name="description" content="The ${legacy} theme is available at ${target}. This page redirects to its new home." />
-
-    <!-- The same policy every theme page carries. This stub used to relax
-         style-src to 'unsafe-inline' for the one inline style block it
-         held; those rules are an external stylesheet now, so nothing here
-         needs the exception. Keeping the policy identical to the themes' also means
-         the site serves exactly one CSP, which is what the audit checks.
-         (No backticks in this heredoc: it is unquoted so that the theme
-         names interpolate, which means a backtick would run a command and
-         paste its output into the page. That happened.) -->
+    <title>${heading} | SSG Themes</title>
+    <meta name="description" content="${description}" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self';base-uri 'none';object-src 'none';script-src 'self';style-src 'self';img-src 'self' data:;font-src 'self';connect-src 'self';manifest-src 'self';form-action 'self' https://example.com" />
-
-    <link rel="canonical" href="${SHOWCASE_BASE_URL}/${target}/" />
+    <link rel="canonical" href="${url}" />
     <meta name="robots" content="noindex, follow" />
-
-    <!-- Social metadata describes the destination, not this stub: anything
-         that unfurls this URL should show the theme it redirects to. -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="${target} — SSG Themes" />
-    <meta property="og:description" content="The ${legacy} theme is available at ${target}." />
-    <meta property="og:url" content="${SHOWCASE_BASE_URL}/${target}/" />
+    <meta property="og:title" content="${target} | SSG Themes" />
+    <meta property="og:description" content="${description}" />
+    <meta property="og:url" content="${url}" />
     <meta property="og:image" content="${SHOWCASE_BASE_URL}/${target}/images/screenshot.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="${target} — SSG Themes" />
+    <meta name="twitter:title" content="${target} | SSG Themes" />
     <meta name="twitter:image" content="${SHOWCASE_BASE_URL}/${target}/images/screenshot.png" />
-    <meta http-equiv="refresh" content="0; url=${SHOWCASE_BASE_URL}/${target}/" />
+    <meta http-equiv="refresh" content="0; url=${url}" />
     <link rel="stylesheet" href="redirect.css" />
   </head>
   <body>
     <main>
-      <h1>This theme has moved</h1>
-      <p>Continue to <strong>${target}</strong>.</p>
-      <p><a href="${SHOWCASE_BASE_URL}/${target}/">Continue to ${target}</a></p>
+      <h1>${heading}</h1>
+      <p>${message}</p>
+      <p><a href="${url}">${link}</a></p>
     </main>
   </body>
 </html>
 HTML
-  echo "==> redirect ${legacy}/ -> ${target}/"
+  echo "==> redirect ${dir}/ -> ${dest}"
+}
+
+# A renamed theme: its old slug now lives at the target.
+emit_legacy_redirect() {
+  local legacy="$1" target="$2"
+  emit_theme_stub "${legacy}" "${target}/" en-GB "This theme has moved" \
+    "Continue to <strong>${target}</strong>." "Continue to ${target}" \
+    "The ${legacy} theme is available at ${target}. This page redirects to its new home."
+}
+
+# A retired theme: nothing of it is published any more (no pages, no
+# download archives), only a stub naming the closest kept theme. With
+# "fr", its French root gets a French stub too, sent to the target's
+# French root when the target has one.
+emit_retired_redirect() {
+  local slug="$1" target="$2" fr="${3:-}"
+  local fr_dest="${target}/"
+  rm -rf "public/${slug}"
+  rm -f "public/downloads/${slug}.zip" "public/downloads/${slug}.tar.gz"
+  emit_theme_stub "${slug}" "${target}/" en-GB "The ${slug} theme was retired" \
+    "The ${slug} theme was retired. The closest theme is <strong>${target}</strong>." \
+    "Continue to ${target}" \
+    "The ${slug} theme was retired from the gallery. The closest theme is ${target}, and this page redirects to it."
+  [[ "${fr}" == "fr" ]] || return 0
+  if [[ -f "themes/${target}/content/fr/index.md" ]]; then
+    fr_dest="${target}/fr/"
+  fi
+  emit_theme_stub "${slug}/fr" "${fr_dest}" fr-FR "Le thème ${slug} a été retiré" \
+    "Le thème ${slug} a été retiré. Le thème le plus proche est <strong>${target}</strong>." \
+    "Continuer vers ${target}" \
+    "Le thème ${slug} a été retiré de la galerie. Le thème le plus proche est ${target}, et cette page y renvoie."
 }
 
 # The brand-named themes became anonymous on 2026-12-08 (theme names
@@ -366,28 +398,58 @@ HTML
 # old slugs were deployed from main, so each keeps a redirect stub, and its
 # published download URLs keep serving the renamed theme's archives. The
 # slugs that never reached main (eaglerex, camt053, static-site-generator,
-# hshlib, password-generator, minifunctions) have nothing to keep.
+# hshlib, password-generator, minifunctions) have nothing to keep. A rename
+# whose theme was later retired points straight at the retired theme's
+# closest kept theme, never through a second stub.
 # Keep in step with LEGACY_PATHS in scripts/validate.py.
 LEGACY_RENAMES=(
   assistant:avela
   audioanalyser:spectrum
   corrallib:fleet
-  crypto-service:vault
+  crypto-service:enclave
   jspassgen-site:keystone
   jspassgen:passphrase
   kyberlib:enclave
   pain001:remit
   passmcp:relay
-  rustlogs:journal
+  rustlogs:keystone
   sebastienrousseau:profile
   vrdlib:entropy
 )
 
+# Retired themes as slug:closest-kept-theme, with :fr when the theme had a
+# French edition. Velocity was retired on 2026-12-08, the rest on
+# 2026-12-20. Keep in step with RETIRED_PATHS in scripts/validate.py.
+RETIRED_THEMES=(
+  velocity:kinetic
+  apex:counsel:fr
+  cipher:passphrase:fr
+  curio:hearth:fr
+  digest:enclave
+  document:lucid:fr
+  handbook:manual
+  intent:kairo:fr
+  journal:keystone:fr
+  kaishi:kinetic:fr
+  noir:hearth:fr
+  passkey:passphrase:fr
+  pipeline:lucid
+  quill:stablo:fr
+  scaffold:lucid:fr
+  signal:kinetic:fr
+  syntax:keystone
+  toolkit:keystone:fr
+  vault:enclave
+  visage:studio:fr
+  vista:kinetic:fr
+)
+
 if [[ "${TARGET}" == "all" ]]; then
-  rm -rf public/velocity
-  rm -f public/downloads/velocity.zip public/downloads/velocity.tar.gz
-  emit_legacy_redirect velocity kaishi
-  emit_legacy_redirect portfolio apex
+  for entry in "${RETIRED_THEMES[@]}"; do
+    IFS=: read -r slug target fr <<< "${entry}"
+    emit_retired_redirect "${slug}" "${target}" "${fr}"
+  done
+  emit_legacy_redirect portfolio counsel
   for pair in "${LEGACY_RENAMES[@]}"; do
     legacy="${pair%%:*}"
     target="${pair#*:}"
