@@ -17,6 +17,13 @@ import {
 } from "./try-demo.js";
 import { loadEngine, runEngine, MESSAGE_TYPE } from "./try-engine.js";
 
+/* ==== Site root ====
+ * The page may be served from a sub-path (a theme gallery serves it under
+ * /payments/), so every same-origin URL is resolved from this module's own
+ * address (<root>/js/try-page.js) rather than from "/". On a site at the
+ * domain root BASE is "", exactly as before. */
+const BASE = new URL("../", import.meta.url).pathname.replace(/\/$/, "");
+
 /* ==== Runtime i18n ====
  * Locale demo pages carry a non-executable JSON table keyed by the
  * English template; English pages have none and fall through. */
@@ -236,12 +243,12 @@ function ensureEngine() {
     await new Promise((resolve, reject) => {
       if (window.loadPyodide) { resolve(); return; }
       const s = document.createElement("script");
-      s.src = "/pyodide/pyodide.js";
+      s.src = `${BASE}/pyodide/pyodide.js`;
       s.onload = resolve;
-      s.onerror = () => reject(new Error("runtime script failed to load"));
+      s.onerror = () => reject(Object.assign(new Error("runtime not installed"), { missing: true }));
       document.head.appendChild(s);
     });
-    const engine = await loadEngine({ base: "", loadPyodide: window.loadPyodide, onProgress: reportProgress });
+    const engine = await loadEngine({ base: BASE, loadPyodide: window.loadPyodide, onProgress: reportProgress });
     state.engine = "ready";
     state.version = engine.version;
     setRunProgress(null);
@@ -253,6 +260,16 @@ function ensureEngine() {
   })();
   engineReady.catch(() => { engineReady = null; state.engine = "failed"; setRunProgress(null); });
   return engineReady;
+}
+
+/* A site that ships no runtime (the theme gallery's demo, for one) gets a
+   plain statement instead of a connection error it cannot fix: the file
+   was read and parsed here, and only the library's verdict is missing. */
+function engineFailure(err) {
+  if (err && err.missing) {
+    return t("The records were read on this device, but this site does not ship the validator runtime, so no verdict can be given here. Install the library to run the same checks locally.");
+  }
+  return t("✗ Engine failed to load: {error}. Check your connection and try again.", { error: err.message });
 }
 
 /* Warm the runtime the moment intent is clear: data has been loaded. */
@@ -315,7 +332,7 @@ async function runValidation() {
   } catch (err) {
     state.phase = "loaded";
     els.status.className = "status fail";
-    els.status.textContent = t("✗ Engine failed to load: {error}. Check your connection and try again.", { error: err.message });
+    els.status.textContent = engineFailure(err);
     render();
     return;
   }
@@ -415,8 +432,12 @@ function linkedSample() {
 }
 
 async function loadCorpusSamples() {
+  // A site with an example corpus names its manifest in front matter
+  // (`corpus_manifest`); without one only the built-in samples show.
+  const manifest = document.querySelector("[data-corpus-manifest]")?.dataset.corpusManifest;
+  if (!manifest) return;
   try {
-    const data = await fetch("/corpus/try-samples.json").then((r) => (r.ok ? r.json() : null));
+    const data = await fetch(`${BASE}/${manifest.replace(/^\//, "")}`).then((r) => (r.ok ? r.json() : null));
     if (!data || !Array.isArray(data.samples) || !data.samples.length) return;
     const group = document.createElement("optgroup");
     group.label = t("From the example corpus ({n} scenarios)", { n: data.samples.length });
@@ -589,7 +610,7 @@ els.xsdBtn.addEventListener("click", async () => {
     updateLayerSummary(state.findings);
   } catch (err) {
     els.xsdStatus.className = "status fail";
-    els.xsdStatus.textContent = t("✗ Engine failed to load: {error}. Check your connection and try again.", { error: err.message });
+    els.xsdStatus.textContent = engineFailure(err);
   }
   render();
 });
@@ -616,8 +637,7 @@ els.editorBlock.addEventListener("input", prefetchEngine, { once: true });
 document.querySelectorAll(".content-note pre").forEach((pre) => {
   const btn = document.createElement("button");
   btn.type = "button";
-  btn.className = "pill pill-ghost";
-  btn.style.marginTop = "0.5rem";
+  btn.className = "pill pill-ghost pill-copy";
   btn.textContent = t("Copy command");
   btn.addEventListener("click", () => {
     navigator.clipboard.writeText(pre.textContent.trim()).then(() => {
@@ -630,8 +650,11 @@ document.querySelectorAll(".content-note pre").forEach((pre) => {
 
 /* ==== Offline support (see the "Verify it yourself" panel) ==== */
 
-if ("serviceWorker" in navigator) {
-  navigator.serviceWorker.register("/sw.js").catch(() => {});
+// A site that ships an offline worker names it in front matter
+// (`service_worker`); the theme ships none, so nothing is requested.
+const SW = document.querySelector("[data-service-worker]")?.dataset.serviceWorker;
+if (SW && "serviceWorker" in navigator) {
+  navigator.serviceWorker.register(`${BASE}/${SW.replace(/^\//, "")}`).catch(() => {});
 }
 
 /* The first validation fills the result tables, all below the fold. It

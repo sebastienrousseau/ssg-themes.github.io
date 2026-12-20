@@ -1,0 +1,94 @@
+---
+title: "Insights: ISO 20022 briefings | Payments"
+description: "Briefings, roadmaps and analysis from the Payments sample network: data-quality deadlines, the ISO 20022 roadmap and a one-page business case."
+layout: "hub"
+date: "2026-01-15T08:00:00+00:00"
+author: "SSG Theme Suite"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+name: "Payments"
+short_name: "payments"
+keywords: "ISO 20022, payments infrastructure, payment tracking, sample"
+url: "https://example.com/payments/insights/"
+permalink: "https://example.com/insights/"
+id: "https://example.com/insights/"
+banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+banner_alt: "Abstract blue layers, the sample social card of the Payments theme."
+banner_width: "1200"
+banner_height: "742"
+image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+image_alt: "Abstract blue layers, the sample social card of the Payments theme."
+twitter_card: "summary_large_image"
+twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+twitter_image_alt: "Abstract blue layers, the sample social card of the Payments theme."
+twitter_title: "Insights: ISO 20022 briefings | Payments"
+twitter_description: "Briefings, roadmaps and analysis from the Payments sample network: data-quality deadlines, the ISO 20022 roadmap and a one-page business case."
+twitter_url: "https://example.com/insights/"
+changefreq: "weekly"
+charset: "utf-8"
+robots: "index, follow"
+theme_color: "#0d1526"
+type: "website"
+category: "Technology"
+managing_editor: "hello@example.com (SSG Theme Suite)"
+webmaster: "hello@example.com"
+item_title: "Insights: ISO 20022 briefings | Payments"
+item_description: "Briefings, roadmaps and analysis from the Payments sample network: data-quality deadlines, the ISO 20022 roadmap and a one-page business case."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+eyebrow: "Insights"
+subtitle: "Briefings for payments, treasury and risk teams, each with its sources."
+excerpt: "Briefings, roadmaps and analysis from the Payments sample network: data-quality deadlines, the ISO 20022 roadmap and a one-page business case."
+last_reviewed: "2026-01-15"
+news_publication_date: "2026-01-15"
+brand_name: "Payments"
+brand_url: "https://example.com/"
+og_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
+og_image_width: "1200"
+og_image_height: "742"
+storage_prefix: "payments"
+form_origin: "https://example.com"
+footer_note: "Payments is a sample brand. Sample content under the MIT licence: replace it with your own."
+headline: "What changes next."
+crumb: "Insights"
+---
+
+<section class="section" aria-labelledby="ins-latest">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Latest</p>
+<h2 id="ins-latest">Briefings for the people who sign off.</h2>
+</div>
+<ul class="cards cards-lead">
+<li class="card card-feature"><p class="card-meta"><span>Briefing</span><time datetime="2026-01-15">15 Jan 2026</time></p><h3><a href="/2026-iso20022-migration-trends/">Data quality is the next deadline</a></h3><p>The format migration is done. Structured addresses, party identifiers and purpose codes are what decide straight-through processing now.</p></li>
+<li class="card"><p class="card-meta"><span>Roadmap</span><time datetime="2026-01-15">15 Jan 2026</time></p><h3><a href="/iso20022-roadmap/">ISO 20022 roadmap, by phase</a></h3><p>Initiation, status, then statements: the order the messages move in.</p></li>
+<li class="card"><p class="card-meta"><span>Brief</span><time datetime="2026-01-15">15 Jan 2026</time></p><h3><a href="/executive-brief/">The business case on one page</a></h3><p>Fewer rejected files, fewer manual fixes, a clear audit trail.</p></li>
+</ul>
+</div>
+</section>
+<section class="section section-soft" aria-labelledby="ins-guides">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Guides and analysis</p>
+<h2 id="ins-guides">Go deeper.</h2>
+</div>
+<ul class="cards">
+<li class="card"><p class="card-meta"><span>Analysis</span></p><h3><a href="/competitors-comparison/">How the options compare</a></h3><p>Open-source libraries and commercial platforms, with the trade-offs stated.</p></li>
+<li class="card"><p class="card-meta"><span>Guide</span></p><h3><a href="/docs/bank-profiles/">Build a private bank profile</a></h3><p>Encode a bank's usage guideline without it leaving your network.</p></li>
+<li class="card"><p class="card-meta"><span>Explainer</span></p><h3><a href="/pain-001/">What is pain.001?</a></h3><p>The initiation message, level by level.</p></li>
+<li class="card"><p class="card-meta"><span>Positioning</span></p><h3><a href="/why/">Why pre-validate</a></h3><p>What a rejected file costs, and how to avoid it.</p></li>
+</ul>
+</div>
+</section>
+<section class="section" aria-labelledby="ins-feed">
+<div class="container split">
+<div class="stack">
+<p class="eyebrow">Follow</p>
+<h2 id="ins-feed">New briefings, in your reader.</h2>
+<p>Every briefing is published in the site's feeds. No account and no tracking.</p>
+</div>
+<div class="cta-row"><a class="btn btn-secondary" href="/rss.xml">RSS feed</a><a class="btn btn-secondary" href="/atom.xml">Atom feed</a></div>
+</div>
+</section>

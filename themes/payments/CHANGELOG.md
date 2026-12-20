@@ -2,6 +2,16 @@
 
 ## [1.0.0] - Unreleased
 
+### Changed
+
+- Redesigned as a payments-infrastructure site: Solutions, Network, Standards, Developers, Security, Insights and About; a payment tracker drawn in HTML as the hero; sample-labelled figures; the ISO 20022 message flow and regulatory timeline; a developer band with a request and response; regional reach with currencies and cut-offs; security evidence; insights; and a contact route per audience. New `hub` layout for section fronts; the comparison and evidence layouts are retired (their pages use `page` and `hub`).
+- One proportion, phi, for spacing, type, widths and splits; the PRISM stylesheet and `payments-prism.css` are replaced by one `styles.css`.
+- Icons are beonux web glyphs.
+
+### Fixed
+
+- The sandbox scripts resolve the runtime, samples and service worker from their own address, so the page works under a sub-path; they say plainly when a site ships no runtime instead of reporting a connection error, and request a service worker or corpus manifest only when the page names one.
+
 ### Added
 
 - A site-tier payments product theme on PRISM: home, content, browser demo, comparison, evidence, contact and not-found layouts, with neutral sample pages for every page the header and footer link to.

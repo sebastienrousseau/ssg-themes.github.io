@@ -4,7 +4,7 @@
 name = "Payments"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Payments and finance product theme on the PRISM design: mega-menu navigation, a browser demo layout, comparison and evidence pages and a contact form."
+description = "Payments-infrastructure site theme: a payment-tracking hero, solutions bento, ISO 20022 message flow and timeline, developer API band, regional reach, security evidence, insights and per-audience contact."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/payments/"
 
@@ -21,11 +21,11 @@ budget_kb = 160
 transfer_budget_kb = 1024
 allowed_origins = [
   "example.com",   # sample links, form endpoint and canonical URLs
-  "cloudcdn.pro",  # sample photographs and the social card
+  "cloudcdn.pro",  # the social card
 ]
 
-tags = ["product","developer-tools","finance","payments","dark-mode","json-ld"]
-features = ["dark-mode","json-ld","wcag-aaa","mega-menu","contact-form"]
+tags = ["payments","finance","fintech","iso-20022","enterprise","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","mega-menu","contact-form","search"]
 
 [[authors]]
 name = "SSG Theme Suite"

@@ -1,9 +1,9 @@
-# Payments: a site-tier theme for a payments and finance product, with
+# Payments: a site-tier theme for a payments-infrastructure site, with
 # neutral sample pages. base_url is overridden by scripts/build.sh for
 # the gallery.
 site_name = "Payments"
-site_title = "Payments: a theme for payment-file validation tools"
-site_description = "Sample site for a payments and finance product: product page, browser demo, comparison, evidence pages and a contact form."
+site_title = "Payments: payments-infrastructure website theme"
+site_description = "Sample site for a payments network: tracking, ISO 20022 standards, developer API, regional reach, security evidence, insights and contact."
 base_url = "https://example.com"
 language = "en-GB"
 

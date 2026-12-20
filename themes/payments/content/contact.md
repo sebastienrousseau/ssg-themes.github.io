@@ -1,6 +1,6 @@
 ---
-title: "Contact the Payments maintainers and security team"
-description: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
+title: "Contact Payments: banks, treasury, press"
+description: "Reach the right Payments team first time: partnerships for banks, treasury support, developer help, press, and private routes for security reports."
 layout: "contact"
 date: "2026-01-15T08:00:00+00:00"
 author: "SSG Theme Suite"
@@ -9,38 +9,38 @@ locale: "en_GB"
 hreflang: "en"
 name: "Payments"
 short_name: "payments"
-keywords: "ISO 20022, pain.001, payment initiation, sample"
+keywords: "ISO 20022, payments infrastructure, payment tracking, sample"
 url: "https://example.com/payments/contact/"
 permalink: "https://example.com/contact/"
 id: "https://example.com/contact/"
 banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
-banner_alt: "Abstract blue layers, the sample artwork of the Payments theme."
+banner_alt: "Abstract blue layers, the sample social card of the Payments theme."
 banner_width: "1200"
 banner_height: "742"
 image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
-image_alt: "Abstract blue layers, the sample artwork of the Payments theme."
+image_alt: "Abstract blue layers, the sample social card of the Payments theme."
 twitter_card: "summary_large_image"
 twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
-twitter_image_alt: "Abstract blue layers, the sample artwork of the Payments theme."
-twitter_title: "Contact"
-twitter_description: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
+twitter_image_alt: "Abstract blue layers, the sample social card of the Payments theme."
+twitter_title: "Contact Payments: banks, treasury, press"
+twitter_description: "Reach the right Payments team first time: partnerships for banks, treasury support, developer help, press, and private routes for security reports."
 twitter_url: "https://example.com/contact/"
 changefreq: "weekly"
 charset: "utf-8"
 robots: "index, follow"
-theme_color: "#0b0e14"
+theme_color: "#0d1526"
 type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
 webmaster: "hello@example.com"
-item_title: "Contact"
-item_description: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
+item_title: "Contact Payments: banks, treasury, press"
+item_description: "Reach the right Payments team first time: partnerships for banks, treasury support, developer help, press, and private routes for security reports."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 eyebrow: "Contact"
-subtitle: "Bugs to the issue tracker, vulnerabilities to private reporting, everything else to a person."
-excerpt: "Sample contact page: where to report bugs, disclose security issues privately and reach the maintainers."
+subtitle: "Banks, treasuries, developers, press and security researchers each have their own route."
+excerpt: "Reach the right Payments team first time: partnerships for banks, treasury support, developer help, press, and private routes for security reports."
 last_reviewed: "2026-01-15"
 news_publication_date: "2026-01-15"
 brand_name: "Payments"
@@ -50,17 +50,30 @@ og_image_width: "1200"
 og_image_height: "742"
 storage_prefix: "payments"
 form_origin: "https://example.com"
-mcp_name: "payments-mcp"
-mcp_url: "/mcp-server/"
-lsp_name: "payments-lsp"
-lsp_url: "/lsp-server/"
-mt101_url: "/loader-mt101/"
-xlsx_url: "/loader-xlsx/"
-footer_note: "Example Co. Sample content under the MIT licence: replace it with your own."
-security_url: "mailto:security@example.com"
+footer_note: "Payments is a sample brand. Sample content under the MIT licence: replace it with your own."
+headline: "Talk to the right team."
+crumb: "Contact"
+parent_url: "/about/"
+parent_label: "About"
 form_action: "https://example.com/your-form-endpoint"
 form_subject: "Website contact"
 form_note: "Your name, email address and message are used only to reply to you. Without JavaScript, email <a href=\"mailto:hello@example.com\">hello@example.com</a>. The <a href=\"/privacy/\">privacy page</a> has the details."
+security_url: "mailto:security@example.com"
 ---
 
-Write to [hello@example.com](mailto:hello@example.com), or use the form below. Security issues go to the address in [security.txt](/.well-known/security.txt).
+<section class="section" aria-labelledby="ct-routes">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Choose your route</p>
+<h2 id="ct-routes">Who would you like to reach?</h2>
+<p>Each route goes to the team that answers it. Sample addresses on example.com stand in for a live site's own.</p>
+</div>
+<ul class="cards">
+<li class="audience" id="banks"><h3>Banks and payment providers</h3><p>Participation, sponsor banks, corridors and pricing.</p><a class="text-link" href="mailto:partners@example.com">partners@example.com</a></li>
+<li class="audience" id="treasury"><h3>Corporate treasuries</h3><p>Payment files, ERP connections and reconciliation.</p><a class="text-link" href="mailto:treasury@example.com">treasury@example.com</a></li>
+<li class="audience" id="developers"><h3>Developers</h3><p>API, sandbox and toolkit questions, answered by engineers.</p><a class="text-link" href="mailto:developers@example.com">developers@example.com</a></li>
+<li class="audience" id="press"><h3>Press and researchers</h3><p>Interviews, data requests and speaking invitations.</p><a class="text-link" href="mailto:press@example.com">press@example.com</a></li>
+<li class="audience" id="security"><h3>Security researchers</h3><p>Report a vulnerability privately, never through the form.</p><a class="text-link" href="/security.txt">security.txt</a></li>
+</ul>
+</div>
+</section>

@@ -9,26 +9,26 @@ locale: "en_GB"
 hreflang: "en"
 name: "Payments"
 short_name: "payments"
-keywords: "es, ISO 20022, sample"
+keywords: "ISO 20022, payments infrastructure, payment tracking, sample"
 url: "https://example.com/payments/es/"
 permalink: "https://example.com/es/"
 id: "https://example.com/es/"
 banner: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
-banner_alt: "Abstract blue layers, the sample artwork of the Payments theme."
+banner_alt: "Abstract blue layers, the sample social card of the Payments theme."
 banner_width: "1200"
 banner_height: "742"
 image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
-image_alt: "Abstract blue layers, the sample artwork of the Payments theme."
+image_alt: "Abstract blue layers, the sample social card of the Payments theme."
 twitter_card: "summary_large_image"
 twitter_image: "https://cloudcdn.pro/stocks/images/clark-van-der-beken-xApC8DIiD54-1200.webp"
-twitter_image_alt: "Abstract blue layers, the sample artwork of the Payments theme."
+twitter_image_alt: "Abstract blue layers, the sample social card of the Payments theme."
 twitter_title: "Spanish edition of the Payments sample site"
 twitter_description: "Sample landing page for the Spanish edition of a Payments site: English page chrome around a short body written in Spanish."
 twitter_url: "https://example.com/es/"
 changefreq: "weekly"
 charset: "utf-8"
 robots: "index, follow"
-theme_color: "#0b0e14"
+theme_color: "#0d1526"
 type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
@@ -50,13 +50,10 @@ og_image_width: "1200"
 og_image_height: "742"
 storage_prefix: "payments"
 form_origin: "https://example.com"
-mcp_name: "payments-mcp"
-mcp_url: "/mcp-server/"
-lsp_name: "payments-lsp"
-lsp_url: "/lsp-server/"
-mt101_url: "/loader-mt101/"
-xlsx_url: "/loader-xlsx/"
-footer_note: "Example Co. Sample content under the MIT licence: replace it with your own."
+footer_note: "Payments is a sample brand. Sample content under the MIT licence: replace it with your own."
+crumb: "Spanish edition"
+parent_url: "/languages/"
+parent_label: "Languages"
 ---
 
 <div lang="es">
@@ -67,6 +64,7 @@ Esta página es un ejemplo de la portada de una edición traducida. Un sitio que
 
 Sustituya este texto por su propio contenido en español, o quite el enlace del selector de idioma si su sitio se publica en un solo idioma.
 
-[Volver al inicio](/) · [Todos los idiomas](/languages/)
+- [Volver al inicio](/)
+- [Todos los idiomas](/languages/)
 
 </div>

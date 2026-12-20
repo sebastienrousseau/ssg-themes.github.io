@@ -134,7 +134,7 @@
        overflow become focusable regions, named after their section so
        every landmark is distinct. */
     var tableNames = {};
-    document.querySelectorAll(".table-responsive").forEach(function (box) {
+    document.querySelectorAll(".table-responsive, .content-body pre").forEach(function (box) {
       if (box.hasAttribute("tabindex") || box.querySelector("[tabindex], .ssg-table-scroll") ||
           (box.parentElement && box.parentElement.closest('[role="region"], .ssg-table-scroll'))) return;
       if (box.scrollWidth <= box.clientWidth + 1) return;
