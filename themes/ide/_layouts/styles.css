@@ -450,7 +450,7 @@ main { flex: 1 0 auto; }
 .band-head p,
 .page-lead,
 .closing p {
-  font-size: clamp(1.1875rem, 1.1rem + 0.4vw, 1.3125rem);
+  font-size: clamp(1.25rem, 1.1rem + 0.4vw, 1.3125rem);
   line-height: 1.381;
   letter-spacing: 0.011em;
   color: var(--fg-muted);
@@ -513,7 +513,8 @@ main { flex: 1 0 auto; }
 }
 .hero-note {
   margin: 1rem auto 0;
-  font-size: 0.875rem;
+  font-size: 1rem;
+  line-height: 1.5;
   letter-spacing: -0.016em;
   color: var(--fg-subtle);
 }
@@ -839,7 +840,8 @@ main { flex: 1 0 auto; }
 .fine {
   margin: 1.5rem auto 0;
   text-align: center;
-  font-size: 0.875rem;
+  font-size: 1rem;
+  line-height: 1.5;
   color: var(--fg-subtle);
 }
 

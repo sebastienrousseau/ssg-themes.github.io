@@ -7,7 +7,7 @@ date: "2026-12-20"
 translation_key: "made-with-static-site-generator"
 breadcrumb_name: "Made with Static Site Generator"
 headline: "How the IDE website is compiled"
-lead: "IDE writes code. Its website is compiled, too."
+lead: "IDE writes code, and its website is compiled too. Static Site Generator builds every page, and Skeletonic styles them."
 form_origin: "https://example.com"
 author: "SSG Theme Suite"
 name: "IDE"
@@ -55,26 +55,28 @@ footer_desc: "An AI code editor for macOS, Windows and Linux that plans, edits a
 footer_note: "IDE is a fictional product shown by the IDE theme. Its prices, versions, downloads and policies are sample content."
 ---
 
-## Compile step
+## Compile step: Markdown in, HTML out
 
-Think of the site as a project with one build target. Markdown sources for
-the product page, the docs and the changelog go in;
-[Static Site Generator](https://static-site-generator.com/) emits static HTML for English and French, a
-sitemap and an RSS feed. Release notes ship by committing a file and running
-the build again. Its source code is open in the
+Think of the site as a project with one build target. The product page, the
+docs and the changelog start as Markdown files.
+[Static Site Generator](https://static-site-generator.com/) turns them into
+static HTML in English and French. It also writes a sitemap and an RSS feed.
+
+To ship release notes, you commit a file and run the build again. The
+generator's code is open in the
 [static-site-generator repo](https://github.com/sebastienrousseau/static-site-generator).
 
-## Styles
+## Styles from Skeletonic
 
-The editor product shot, the workflow bands, the pricing table and the
-download cards rest on [Skeletonic](https://skeletonic.com/). The IDE theme's own stylesheet
-adds the IDE colours and the light and dark modes, with every colour
-pair held to WCAG AAA by the gallery's checks.
+The editor shot, the workflow bands, the pricing table and the download cards
+rest on [Skeletonic](https://skeletonic.com/). The IDE theme adds its own
+colours and the light and dark modes. The gallery's checks hold every colour
+pair to WCAG AAA, the strictest contrast level.
 
 ## Privacy of the site itself
 
-Like the editor's local models, the website keeps to itself: no analytics and
-no assets fetched from other hosts.
+Like the editor's local models, the website keeps to itself. It runs no
+analytics and loads nothing from other hosts.
 
 IDE is a sample product. The IDE theme is one entry in the
 [gallery of Static Site Generator themes](https://themes.static-site-generator.com/).
