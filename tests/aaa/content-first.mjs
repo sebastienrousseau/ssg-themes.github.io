@@ -52,7 +52,6 @@ export const CONTENT_PENDING = new Set([
   'blog', 'cli', 'club', 'consulting', 'dashboard', 'data', 'docs', 'ecommerce',
   'font', 'generator', 'investment', 'opensource', 'payments', 'planner',
   'research', 'saas', 'science', 'security',
-  'specification',
 ]);
 const VIEWPORTS = [
   { name: '390', width: 390, height: 844, fold: true },

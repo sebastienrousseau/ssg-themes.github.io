@@ -96,21 +96,21 @@ banner: "https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-12
 banner_alt: "Specification documentation"
 eyebrow: "About"
 headline: "About Specification"
-lead: "One job, done carefully: read a document's metadata."
+lead: "Specification does one job with care: it reads the metadata at the top of a document."
 category: "Documentation"
 changefreq: "monthly"
 priority: "0.6"
 schema_type: "WebPage"
 ---
 
-Specification started as a few lines of code copied between projects. It is now a small, tested library with one job: read the metadata at the top of a document and return it as typed values.
+Specification began as a few lines of code copied between projects. It is now a small, tested library. It reads the metadata at the top of a document and returns it as typed values.
 
 ## What it is for
 
 - Static site generators that read page settings from each file.
 - Documentation tools that index titles, tags and dates.
-- Content pipelines that check files before they are published.
+- Content pipelines that check files before they go live.
 
 ## How it is maintained
 
-Every change runs the full test suite, the fuzzers and a dependency audit. Releases follow semantic versioning, and the changelog lists every change that affects you.
+Every change runs the full test suite, the fuzzers and a check of every dependency. Releases follow semantic versioning: the version number tells you when an update may break your code. The changelog lists every change that affects you.

@@ -96,23 +96,25 @@ banner: "https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-12
 banner_alt: "Specification documentation"
 eyebrow: "Colophon"
 headline: "How the Specification docs are made"
-lead: "A documentation site generated ahead of time, page by page."
+lead: "Static Site Generator builds this documentation site ahead of time, page by page. Here is how."
 category: "Documentation"
 changefreq: "monthly"
 priority: "0.3"
 schema_type: "WebPage"
 ---
 
-Specification reads front matter for a living, so its own documentation is fitting proof: each guide and reference page is Markdown with a front-matter block, compiled into HTML by [Static Site Generator](https://static-site-generator.com/).
+Specification reads front matter for a living, so its own docs make a fitting proof. Each guide and reference page is Markdown with a front-matter block on top. [Static Site Generator](https://static-site-generator.com/) compiles each one into HTML.
 
 ## What the build produces
 
-The getting-started guide, the supported formats, the API and CLI reference, the FAQ with its filter and the offline page are all written out as static files. The FAQ filter is a short script that works on the page already in your browser.
+The build writes every page out as a static file. That covers the getting-started guide, the supported formats, the API and CLI reference, the FAQ and the offline page.
 
-## Styles
+The FAQ filter is a short script. It works on the page already in your browser.
 
-Spacing, type and the light and dark tokens of the Specification theme extend [Skeletonic](https://skeletonic.com/), a lean CSS base.
+## Styles from Skeletonic
+
+The Specification theme sets its spacing, type and light and dark colours on top of [Skeletonic](https://skeletonic.com/), a lean CSS base.
 
 ## Learn more
 
-See how the generator itself is written in [its GitHub repository](https://github.com/sebastienrousseau/static-site-generator), or open the [Static Site Generator themes gallery](https://themes.static-site-generator.com/) to find a layout for your own project.
+Read the generator's code in [its GitHub repository](https://github.com/sebastienrousseau/static-site-generator). To find a layout for your own project, open the [Static Site Generator themes gallery](https://themes.static-site-generator.com/).

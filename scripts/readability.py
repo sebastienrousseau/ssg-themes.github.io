@@ -60,7 +60,6 @@ READABILITY_PENDING = frozenset({
     "blog", "cli", "club", "consulting", "dashboard", "data", "docs", "ecommerce",
     "font", "generator", "investment", "opensource", "payments", "planner",
     "research", "saas", "science", "security",
-    "specification",
 })
 
 GALLERY = {"/": "(gallery)", "/fr/": "(gallery)", "/404.html": "(gallery)", "/fr/404.html": "(gallery)"}

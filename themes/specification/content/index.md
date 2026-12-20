@@ -107,7 +107,7 @@ schema_type: "SoftwareSourceCode"
 <div class="wrap">
 <p class="lilac-label">Document metadata library · v1.0 · Open source</p>
 <h1 id="hero-heading">Metadata in, <em>typed values out.</em></h1>
-<p>Specification reads the YAML, TOML or JSON block at the top of a document, checks it against the limits you set, and hands back typed values and the untouched body. It ships as a library and a small command-line tool.</p>
+<p>Specification reads the YAML, TOML or JSON block at the top of a document. It checks that block against the limits you set, then hands back typed values and the untouched body. It ships as a library and a small command-line tool.</p>
 <div class="actions">
 <a class="primary" href="/getting-started/">Install the library</a>
 <a href="/formats/">See the formats</a>
@@ -124,7 +124,7 @@ schema_type: "SoftwareSourceCode"
 <div class="wrap">
 <ul>
 <li><b>3 formats</b><span>YAML (<code>---</code>), TOML (<code>+++</code>) and JSON (<code>{ }</code>), detected from the fence.</span></li>
-<li><b>Zero-copy body</b><span>The document body is returned as a slice of your input, never copied.</span></li>
+<li><b>Zero-copy body</b><span>You get the document body as a slice of your input, never a copy.</span></li>
 <li><b>Full test coverage</b><span>Unit, property and fuzz tests run on every change.</span></li>
 <li><b>Input limits</b><span>Cap nesting depth and key count before a hostile file costs you memory.</span></li>
 </ul>
@@ -224,8 +224,8 @@ schema_type: "SoftwareSourceCode"
 <h2 id="faq-heading" class="faq-title">Frequently asked questions</h2>
 <div class="faq-list">
 <details class="faq-item"><summary>Which formats can it read?</summary><div class="faq-answer"><p>YAML between <code>---</code> fences, TOML between <code>+++</code> fences, and a leading JSON object. All three parse into the same value model.</p></div></details>
-<details class="faq-item"><summary>Does it copy the document body?</summary><div class="faq-answer"><p>No. The body is returned as a slice of your input. Only the header is parsed into owned values.</p></div></details>
-<details class="faq-item"><summary>How do I limit untrusted files?</summary><div class="faq-answer"><p>Pass options with a maximum depth and key count. A file over either limit returns an error before it is fully parsed.</p></div></details>
+<details class="faq-item"><summary>Does it copy the document body?</summary><div class="faq-answer"><p>No. You get the body as a slice of your input. Specification only turns the header into owned values.</p></div></details>
+<details class="faq-item"><summary>How do I limit untrusted files?</summary><div class="faq-answer"><p>Pass options with a maximum depth and key count. A file over either limit returns an error before the parser reads it all.</p></div></details>
 <details class="faq-item"><summary>Is the command-line tool required?</summary><div class="faq-answer"><p>No. The default build is the library alone; the tool is an optional extra.</p></div></details>
 </div>
 </div>
