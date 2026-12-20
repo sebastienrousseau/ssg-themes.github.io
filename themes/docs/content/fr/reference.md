@@ -90,6 +90,8 @@ next_label: "Accessibilité"
 layout: "doc"
 crumb: "Clés de front matter"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/fr/reference.md"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 ## Clés communes à toutes les pages

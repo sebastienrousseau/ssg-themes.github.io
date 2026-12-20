@@ -3,7 +3,7 @@ name: "SSG Themes"
 short_name: "SSG"
 title: "Thèmes Static Site Generator | Démos et sources"
 description: "Comparez des thèmes de sites statiques pour la documentation, les portfolios et les publications. Ouvrez une démo, puis téléchargez la source."
-keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, fintech, blog, advisor, ide, academic, cli, library, audio, cryptography, science, payments, cycling, accounting, opensource, specification, platform, font, agency, planner, security, gym, ai, banking, data, waveform, manual, consulting, api"
+keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, fintech, blog, advisor, ide, academic, cli, library, audio, cryptography, science, payments, cycling, accounting, opensource, specification, platform, font, agency, planner, security, gym, ai, banking, data, manual, consulting, api"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 layout: "index"
@@ -733,26 +733,6 @@ stat_thirdparty: "requêtes tierces, sur chaque page"
       <div class="tile-image-wrapper">
         <picture class="static">
           <img src="../data/images/card.webp" srcset="../data/images/card.webp 640w, ../data/images/tn.webp 900w, ../data/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Data." width="1500" height="1000" loading="lazy" decoding="async" />
-        </picture>
-      </div>
-    </article>
-    <article class="tile-wrapper theme-dark" data-tile-id="waveform">
-      <div class="tile-content">
-        <div class="tile-copy-wrapper">
-          <p class="eyebrow">Developer Tools</p>
-          <h3>Waveform</h3>
-          <p class="tile-subhead">Thème pour une bibliothèque d’animation sur canvas : démos en direct à côté de textes courts, galerie d’exemples avec boutons pause, et pages de guide et d’API.</p>
-          <p class="tile-callout">4 gabarits · Accueil, page large, page de guide, 404</p>
-        </div>
-        <div class="tile-ctas">
-          <a class="button" href="../waveform/" aria-label="Voir la démo : Waveform">Voir la démo</a>
-          <a class="button button-secondary" href="../downloads/waveform.zip" aria-label="Télécharger .zip : Waveform" download>.zip</a>
-          <a class="button button-secondary" href="../downloads/waveform.tar.gz" aria-label="Télécharger .tar.gz : Waveform" download>.tar.gz</a>
-        </div>
-      </div>
-      <div class="tile-image-wrapper">
-        <picture class="static">
-          <img src="../waveform/images/card.webp" srcset="../waveform/images/card.webp 640w, ../waveform/images/tn.webp 900w, ../waveform/images/screenshot.webp 1500w" sizes="(max-width: 48rem) 360px, 600px" alt="Aperçu de la page d’accueil du thème Waveform." width="1500" height="1000" loading="lazy" decoding="async" />
         </picture>
       </div>
     </article>

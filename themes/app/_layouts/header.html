@@ -1,37 +1,45 @@
 <header class="site-header">
-  <div class="container header-inner">
-    <a class="brand" href="{{locale_path}}">
-      <span class="brand-mark" aria-hidden="true">{{brand_mark}}</span>
-      <span>{{name}}</span>
+  <div class="wrap header-inner">
+    <a class="brand" href="{{locale_path}}" aria-label="{{label_home}}">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect width="32" height="32" rx="8" /><path d="M16 5v9" /><path d="M11 14h10l-5 13z" /></svg>
+      <span class="brand-text">{{name}}</span>
     </a>
     <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
-      <span>{{label_menu}}</span>
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+      <span class="visually-hidden">{{label_menu}}</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h16M4 16h16" /></svg>
     </button>
+    <!-- Four labels in the order a visitor decides on a desktop app: what
+         it does, what it costs, how actively it ships, where to get help.
+         The one action, Download, sits on the right. -->
     <nav class="site-nav" id="navMenu" aria-label="{{label_nav}}">
-      <a href="{{locale_path}}#services">{{nav_services}}</a>
-      <a href="{{locale_path}}#work">{{nav_work}}</a>
-      <a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a>
-      <a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a>
-      <a class="nav-cta" href="{{locale_path}}#contact">{{cta_primary}}</a>
+      <a href="{{locale_path}}#features">{{nav_features}}</a>
+      <a href="{{locale_path}}#pricing">{{nav_pricing}}</a>
+      <a href="{{locale_path}}{{slug_notes}}/">{{nav_notes}}</a>
+      <a href="{{locale_path}}{{slug_support}}/">{{nav_support}}</a>
+      <a class="nav-cta" href="{{locale_path}}#download">{{cta_download}}</a>
     </nav>
-    <details class="ap-lang">
-    <summary class="ap-lang-toggle" title="{{label_langs}}">
-    <span class="ap-lang-globe">🌐</span>
-    <span class="ap-lang-current">{{lang_code}}</span>
-    <span class="visually-hidden">, {{lang_change}}</span>
-    </summary>
-    <div class="ap-lang-menu">
-    <div class="ap-lang-menu-grid">
-    <a class="ap-lang-item" href="{{base_path}}?lang=en" hreflang="en" lang="en"{{!en_current}}>English</a>
-    <a class="ap-lang-item" href="{{base_path}}fr/?lang=fr" hreflang="fr" lang="fr"{{!fr_current}}>Français</a>
-    </div>
-    </div>
-    </details>
-    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
-      <span class="visually-hidden">{{label_theme}}</span>
-      <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+    <div class="header-actions">
+      <details class="ap-lang">
+      <summary class="ap-lang-toggle" title="{{label_langs}}">
+      <span class="ap-lang-globe">🌐</span>
+      <span class="ap-lang-current">{{lang_code}}</span>
+      <span class="visually-hidden">, {{lang_change}}</span>
+      </summary>
+      <div class="ap-lang-menu">
+      <div class="ap-lang-menu-grid">
+      <a class="ap-lang-item" href="{{base_path}}?lang=en" hreflang="en" lang="en"{{!en_current}}>English</a>
+      <a class="ap-lang-item" href="{{base_path}}fr/?lang=fr" hreflang="fr" lang="fr"{{!fr_current}}>Français</a>
+      </div>
+      </div>
+      </details>
+      <!-- Search trigger slot: the generator swaps its search button in here. -->
+      <span data-ssg-search></span>
+      <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+        <span class="visually-hidden">{{label_theme}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
         <span class="theme-icon" aria-hidden="true"></span>
-    </button>
+      </button>
+      <a class="btn btn-primary btn-sm header-cta" href="{{locale_path}}#download">{{cta_download}}</a>
+    </div>
   </div>
 </header>

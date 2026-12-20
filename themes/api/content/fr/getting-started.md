@@ -111,6 +111,8 @@ footer_note: "Smalt est une bibliothèque de contrôle fictive qui sert à prés
 side_1_cur: " aria-current=\"page\""
 side_2_cur: ""
 side_3_cur: ""
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <h2 id="install">Installation</h2>

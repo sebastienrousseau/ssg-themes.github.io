@@ -8,7 +8,6 @@ lang_change: "Changer de langue"
 schema: "page"
 changefreq: "weekly"
 copyright_year: "2026"
-label_made_with: "Réalisé avec SSG"
 locale_path: "/blog/fr/"
 base_path: "/blog/"
 en_current: ""
@@ -110,6 +109,8 @@ r2_author: "Inès Moreau"
 r2_date: "3 août 2026"
 r2_iso: "2026-08-03"
 r2_excerpt: "Organisez la traduction, les légendes et la relecture d’un numéro de magazine bilingue."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Prenons un premier numéro avec 80 précommandes. La tentation est d’arrondir à un chiffre rassurant et d’espérer vendre le reste au lancement. Mieux vaut partir des commandes que vous pouvez déjà nommer, puis d’une courte liste de lieux qui ont accepté de diffuser le numéro.

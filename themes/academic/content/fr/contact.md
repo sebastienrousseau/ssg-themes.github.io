@@ -149,6 +149,8 @@ thanks: "Thanks for reading!"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
+slug_made_with: "fr/fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Les questions sur une conférence, une publication ou un projet sont les bienvenues. Une courte note avec un peu de contexte (qui vous êtes et ce que vous cherchez à faire) permet une réponse plus utile. Vos coordonnées servent uniquement à répondre à votre message.

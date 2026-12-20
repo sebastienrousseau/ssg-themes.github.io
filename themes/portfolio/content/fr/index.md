@@ -175,4 +175,6 @@ nav_contact: "Contact"
 kai_digital: "Numérique"
 kai_role: "Rôle"
 kai_outcome: "Résultat"
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---

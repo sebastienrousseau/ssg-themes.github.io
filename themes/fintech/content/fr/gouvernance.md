@@ -93,6 +93,8 @@ ui_skip_link: "Aller au contenu principal"
 ui_sitemap: "Plan du site"
 ui_company: "Entreprise"
 ui_footer_note: "Thème de démonstration : l'entreprise, les produits, les partenaires et les chiffres de ces pages sont fictifs et ne décrivent aucune activité réelle."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <h2 id="security-and-encryption">Sécurité et chiffrement</h2>

@@ -59,6 +59,8 @@ news_publication_date: "2026-11-24"
 eyebrow: "Merci"
 headline: "Votre message a bien été transmis."
 lead: "Merci pour votre prise de contact. Une réponse directe suivra par courriel."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 <p><a class="btn-secondary" href="/consulting/fr/">Retour à l’accueil</a></p>

@@ -9,6 +9,6 @@
         {{#if foot_3_label}}<li><a href="{{foot_3_url}}">{{foot_3_label}}</a></li>{{/if}}
       </ul>
     </nav>
-    <p class="footer-credit">Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a></p>
+    <p class="footer-credit"><a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
   </div>
 </footer>

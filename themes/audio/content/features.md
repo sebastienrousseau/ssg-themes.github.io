@@ -1,7 +1,7 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Features: capture, transcription, analysis | Spectrum"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Features: capture, transcription, analysis | Ondalo"
 description: "What the sample tool does: capture, speech to text, signal analysis, reports, export and a local dashboard."
 keywords: "audio capture, transcription, loudness, spectrum, audio report, export"
 author: "SSG Theme Suite"
@@ -16,10 +16,10 @@ eyebrow: "Features"
 headline: "What the tool does, and where it stops"
 lead: "Each section says what the feature is, the command that runs it and its limits."
 nav_features: "true"
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -46,7 +46,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "A command-line tool and local dashboard that records audio, turns speech into text and measures the signal."
 repo_label: "Source code"
 nav_feature_1_title: "Capture"
@@ -72,25 +72,32 @@ footer_feature_4_label: "Reports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Dashboard"
 footer_doc_1_label: "Reference"
-footer_doc_2_label: "Providers"
+footer_doc_2_label: "Signal views"
 footer_tagline: "Sample content for the Audio theme."
+cta_label: "Install"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Sample content under the MIT licence."
 ---
 <h2 id="capture">Capture</h2>
 
-`spectrum record` records from the default input, or from the device you
+`ondalo record` records from the default input, or from the device you
 name with `--device`. The length, sample rate and channel count are
 options; a settings file can hold your defaults.
 
 <h2 id="transcription">Speech to text</h2>
 
-`spectrum transcribe` turns speech into text with timestamps and writes a
+`ondalo transcribe` turns speech into text with timestamps and writes a
 `.txt` and a `.json` file next to the audio. The [provider](/providers/)
 you choose does the recognition.
 
 <h2 id="signal-analysis">Signal analysis</h2>
 
-`spectrum analyse` measures peak and average levels, loudness over time and
-a frequency spectrum. The measurements always run locally.
+`ondalo analyse` measures peak and average levels, loudness over time and
+a frequency spectrum. The measurements always run locally. The [signal views guide](/signal-views/) shows
+how to read each chart.
 
 <h2 id="reports">Reports</h2>
 
@@ -103,5 +110,5 @@ and a short summary, in a single file you can share.
 
 <h2 id="dashboard">Dashboard</h2>
 
-`spectrum serve` starts a local web UI and REST API for recording,
+`ondalo serve` starts a local web UI and REST API for recording,
 analysing and browsing reports. It listens on localhost only.

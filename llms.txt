@@ -1,6 +1,6 @@
 # SSG Themes
 
-> Thirty-eight production themes for Static Site Generator (SSG), spanning
+> Thirty-seven production themes for Static Site Generator (SSG), spanning
 > publishing, portfolios, finance, commerce, health, sport and SaaS. Each has
 > its own design system and layout set, built on a shared template
 > architecture, with every accessibility and performance claim enforced by

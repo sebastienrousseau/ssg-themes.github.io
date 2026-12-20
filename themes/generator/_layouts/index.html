@@ -1,500 +1,236 @@
 {{#extends "base"}}{{#block "main"}}
-<div id="liveAnnouncement" class="sr-only" aria-live="polite" aria-atomic="true"></div>
-<!-- CHAPTER 01: HERO / THE FIRST IMPRESSION -->
-<section class="hero-section" id="hero">
-  <div class="container hero-container">
-    <div class="hero-eyebrow">
-      <span class="eyebrow-dot"></span>
-      <span class="eyebrow-text">{{pp_diceware_web_crypto_api}}</span>
-    </div>
-    
-    <h1 class="hero-headline">{{!pp_generate_the_secret_then}}</h1>
-    
-    <p class="hero-lead">
-      {{pp_generate_passwords_diceware_passphrases}}
-    </p>
+<div id="liveAnnouncement" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
 
-    <div class="hero-actions">
-      <a href="#generator" class="btn-primary">
-        <span>{{pp_open_the_console}}</span>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-      </a>
-      <a href="#manifesto" class="btn-secondary">
-        <span>{{pp_why_bits_not_rules}}</span>
-      </a>
-    </div>
-  </div>
-  
-  <!-- CHAPTER 02: THE HARDWARE-GRADE SECURE CONSOLE -->
-  <div class="container showcase-container" id="generator">
-    <h2 class="sr-only">{{pp_passphrase_generator_console}}</h2>
-    <div class="console-wrapper">
-      <div class="console-chrome">
-        <div class="chrome-status">
-          <span class="status-indicator"></span>
-          <span class="status-text">{{pp_runs_in_this_browser}}</span>
-        </div>
-        <div class="chrome-badge">{{pp_web_crypto_random_source}}</div>
-      </div>
-
-      <div class="generator-tabs" role="tablist" aria-label="{{pp_generator_modes}}">
-        <button class="tab-btn active" role="tab" aria-selected="true" data-mode="random" id="tab-random">
-          {{pp_password}}
-        </button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-mode="diceware" id="tab-diceware">
-          {{pp_passphrase_diceware}}
-        </button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-mode="quantum" id="tab-quantum">
-          {{pp_long_key}}
-        </button>
-        <button class="tab-btn" role="tab" aria-selected="false" data-mode="honeywords" id="tab-honeywords">
-          {{pp_honeywords_decoys}}
-        </button>
-      </div>
-      
-      <div class="password-display-box" role="region" aria-label="{{pp_generated_password}}">
-        <div class="password-output" id="passwordOutput" aria-live="polite">{{pp_generating}}</div>
-        <div class="password-actions">
-          <button class="btn-icon" id="btnRefresh" type="button" aria-label="{{pp_generate_new_password}}" title="{{pp_generate_a_new_one}}">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M23 4v6h-6M1 20v-6h6"/><path d="M3.51 9a9 9 0 0114.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0020.49 15"/></svg>
-          </button>
-          <button class="btn-copy-main" id="btnCopy" type="button" aria-label="{{pp_copy_generated_password_to}}">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
-            <span>{{pp_copy}}</span>
-          </button>
-        </div>
-      </div>
-      
-      <div class="strength-bar-container">
-        <div class="strength-bar-track">
-          <div class="strength-bar-fill strength-quantum" id="strengthFill"></div>
-        </div>
-        <div class="strength-label text-quantum" id="strengthLabel">{{pp_very_strong}}</div>
-      </div>
-      
-      <!-- SIGNATURE VISUAL MOMENT: COMBINATORIAL SEARCH SPACE & ATTACK RESISTANCE -->
-      <div class="search-space-showcase" id="searchSpaceShowcase" aria-live="polite">
-        <div class="search-space-header">
-          <div class="search-space-title">
-            <span class="pulse-ring" aria-hidden="true"></span>
-            <span>{{pp_search_space}}</span>
-          </div>
-          <div class="search-space-equation" id="searchSpaceEquation">{{!pp_94_24_2_2}}</div>
-        </div>
-        <div class="search-space-visual">
-          <div class="scale-track" role="group" aria-label="{{pp_entropy_milestones_by_length}}">
-            <div class="scale-segment is-active" data-level="1" id="seg1">{{!pp_8_chars_seconds}}</div>
-            <div class="scale-segment is-active" data-level="2" id="seg2">{{!pp_12_chars_centuries}}</div>
-            <div class="scale-segment is-active" data-level="3" id="seg3">{{!pp_16_chars_out_of}}</div>
-            <div class="scale-segment is-active" data-level="4" id="seg4">{{!pp_24_chars_ample}}</div>
-            <div class="scale-segment" data-level="5" id="seg5">{{!pp_32_chars_long_key}}</div>
-          </div>
-        </div>
-        <div class="search-space-explainer" id="searchSpaceExplainer">{{!pp_at_24_characters_from}}</div>
-      </div>
-      
-      <dl class="crypto-metrics-grid">
-        <div class="metric-card">
-          <dt>{{pp_entropy}}</dt>
-          <dd id="valEntropy">{{!pp_157_bits}}</dd>
-        </div>
-        <div class="metric-card">
-          <dt>{{pp_drawn_from}}</dt>
-          <dd id="valPool">{{pp_94_chars}}</dd>
-        </div>
-        <div class="metric-card">
-          <dt>{{pp_offline_guessing}}</dt>
-          <dd id="valCrackTime">{{pp_centuries}}</dd>
-        </div>
-        <div class="metric-card">
-          <dt>{{pp_where_it_runs}}</dt>
-          <dd id="valNist">{{pp_this_device}}</dd>
-        </div>
-      </dl>
-      
-      <div class="controls-grid">
-        <div class="controls-col">
-          <div class="slider-group">
-            <div class="slider-header">
-              <label for="lengthSlider" id="sliderLabel">{{pp_length_in_characters}}</label>
-              <span class="slider-val" id="lengthVal">24</span>
-            </div>
-            <input type="range" id="lengthSlider" min="8" max="128" value="24" aria-label="{{pp_password_length}}" />
-          </div>
-        </div>
-        
-        <div class="controls-col">
-          <div class="checkbox-group">
-            <label class="checkbox-item" for="chkUpper">
-              <input type="checkbox" id="chkUpper" checked aria-label="{{pp_uppercase_letters_a_z}}" />
-              <span>{{pp_uppercase_letters_a_z_2}}</span>
-            </label>
-            <label class="checkbox-item" for="chkLower">
-              <input type="checkbox" id="chkLower" checked aria-label="{{pp_lowercase_letters_a_z}}" />
-              <span>{{pp_lowercase_letters_a_z_2}}</span>
-            </label>
-            <label class="checkbox-item" for="chkNumbers">
-              <input type="checkbox" id="chkNumbers" checked aria-label="{{pp_digits_0_9}}" />
-              <span>{{pp_digits_0_9_2}}</span>
-            </label>
-            <label class="checkbox-item" for="chkSymbols">
-              <input type="checkbox" id="chkSymbols" checked aria-label="{{pp_symbols}}" />
-              <span>{{pp_symbols_2}}</span>
-            </label>
-            <label class="checkbox-item" for="chkAmbiguous">
-              <input type="checkbox" id="chkAmbiguous" checked aria-label="{{pp_leave_out_look_alike}}" />
-              <span>{{pp_leave_out_look_alike_2}}</span>
-            </label>
-          </div>
-        </div>
-      </div>
-      
-      <div class="honeywords-preview is-hidden" id="honeywordsBox">
-        <div class="honeywords-header">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-          <h3 class="honeywords-title">{{!pp_honeyword_decoy_set_juels}}</h3>
-        </div>
-        <p class="honeywords-intro">
-          {{pp_keep_one_entry_as}}
-        </p>
-        <div class="honeywords-list" id="honeywordsList"></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CHAPTER 03: THE EDITORIAL MANIFESTO -->
-<section class="manifesto-section" id="manifesto">
-  <div class="container narrow">
-    <div class="section-label">{{pp_why_bits}}</div>
-    <h2 class="manifesto-heading">{{!pp_composition_rules_count_symbols}}</h2>
-    <div class="manifesto-body">
-      <p class="manifesto-lead">
-        {{pp_rules_such_as_one}}
-      </p>
-      <p>
-        {{pp_passphrase_picks_every_character}}
-      </p>
-    </div>
+<!-- The tool is the hero: it works the moment the page loads, above the
+     fold, with no account. Everything below explains it. -->
+<section class="tool-section" id="generator" aria-labelledby="tool-title">
+  <div class="container tool-intro">
+    <h1 id="tool-title" class="tool-title">{{t_h1}}</h1>
+    <p class="tool-sub">{{t_sub}}</p>
   </div>
 
-  <div class="container manifesto-media">
-    <figure class="manifesto-figure">
-      <picture>
-        <source media="(min-width: 36rem)" srcset="{{site_path}}images/pierre-chatel-innocenti-N5RN0JE5kaY-640.avif" type="image/avif" width="640" height="396" />
-        <source srcset="{{site_path}}images/pierre-chatel-innocenti-N5RN0JE5kaY-320.avif" type="image/avif" width="320" height="198" />
-        <source media="(min-width: 36rem)" srcset="{{site_path}}images/pierre-chatel-innocenti-N5RN0JE5kaY-640.webp" type="image/webp" width="640" height="396" />
-        <source srcset="{{site_path}}images/pierre-chatel-innocenti-N5RN0JE5kaY-320.webp" type="image/webp" width="320" height="198" />
-        <img src="{{site_path}}images/pierre-chatel-innocenti-N5RN0JE5kaY-640.webp" alt="{{pp_architectural_facade_with_a}}" width="640" height="396" loading="lazy" decoding="async" class="manifesto-img" />
-      </picture>
-    </figure>
-    <!-- Wide screens get a drawn panel instead of the photograph: it costs
-         no request, and the page stays inside its transfer budget. -->
-    <div class="manifesto-panel" aria-hidden="true"></div>
-  </div>
-</section>
-
-<!-- CHAPTER 04: ARCHITECTURE & SIGNATURE CHAPTERS -->
-<section class="chapters-section" id="architecture">
   <div class="container">
-    <div class="chapters-header">
-      <div class="chapters-header-left">
-        <div class="section-label">{{pp_what_it_makes}}</div>
-        <h2 class="section-title text-left">{{pp_four_kinds_of_secret}}</h2>
+    <div class="tool" id="tool"
+      data-word-one="{{t_js_word}}" data-word-many="{{t_js_words}}"
+      data-char-many="{{t_js_chars}}" data-bits="{{t_js_bits}}"
+      data-possible="{{t_js_possible}}" data-from="{{t_js_from}}"
+      data-copied="{{t_js_copied}}" data-copy-failed="{{t_js_copy_failed}}"
+      data-new-phrase="{{t_js_new_phrase}}" data-new-password="{{t_js_new_password}}"
+      data-weak="{{t_js_weak}}" data-fair="{{t_js_fair}}" data-strong="{{t_js_strong}}" data-very-strong="{{t_js_very_strong}}"
+      data-preset-applied="{{t_js_preset_applied}}" data-decimal="{{t_js_decimal}}" data-group="{{t_js_group}}">
+
+      <div class="tool-main">
+        <fieldset class="segmented" id="modeSwitch">
+          <legend class="visually-hidden">{{t_mode_legend}}</legend>
+          <label class="segment"><input type="radio" name="mode" value="phrase" checked /><span>{{t_mode_phrase}}</span></label>
+          <label class="segment"><input type="radio" name="mode" value="password" /><span>{{t_mode_password}}</span></label>
+        </fieldset>
+
+        <div class="result" role="group" aria-labelledby="resultLabel">
+          <p class="visually-hidden" id="resultLabel">{{t_result_label}}</p>
+          <output class="result-value" id="result" aria-labelledby="resultLabel"><span class="result-fallback">{{t_nojs_result}}</span></output>
+        </div>
+
+        <div class="tool-actions">
+          <button class="btn btn-primary" id="btnGenerate" type="button">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M20 12a8 8 0 1 1-2.34-5.66M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>{{t_generate}}</span>
+          </button>
+          <button class="btn btn-secondary" id="btnCopy" type="button" aria-describedby="resultLabel">
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><rect x="9" y="9" width="11" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M5 15V6a2 2 0 0 1 2-2h8" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+            <span class="copy-label">{{t_copy}}</span>
+          </button>
+        </div>
+
+        <div class="strength" id="strength">
+          <div class="strength-track" aria-hidden="true"><span class="strength-fill" id="strengthFill"></span></div>
+          <p class="strength-text"><strong id="strengthLabel">{{t_strength_default}}</strong> <span id="strengthDetail">{{t_strength_detail_default}}</span></p>
+        </div>
+
+        <p class="nojs-note">{{t_nojs_note}} <a href="#dice">{{t_nojs_link}}</a></p>
       </div>
-      <div class="chapters-header-right">
-        <p class="section-lead">
-          {{pp_long_keys_for_machines}}
-        </p>
+
+      <div class="tool-options">
+        <fieldset class="options" id="phraseOptions">
+          <legend class="options-title">{{t_phrase_options}}</legend>
+          <div class="range-field">
+            <div class="range-head">
+              <label for="wordCount">{{t_word_count}}</label>
+              <output for="wordCount" id="wordCountOut">6</output>
+            </div>
+            <input type="range" id="wordCount" min="3" max="12" value="6" />
+          </div>
+          <div class="select-field">
+            <label for="separator">{{t_separator}}</label>
+            <select id="separator">
+              <option value="-">{{t_sep_hyphen}}</option>
+              <option value=" ">{{t_sep_space}}</option>
+              <option value=".">{{t_sep_dot}}</option>
+              <option value="_">{{t_sep_underscore}}</option>
+            </select>
+          </div>
+          <label class="check"><input type="checkbox" id="capitalise" /><span>{{t_capitalise}}</span></label>
+          <p class="options-note">{{t_phrase_note}}</p>
+        </fieldset>
+
+        <fieldset class="options" id="passwordOptions" hidden>
+          <legend class="options-title">{{t_password_options}}</legend>
+          <div class="range-field">
+            <div class="range-head">
+              <label for="charCount">{{t_length}}</label>
+              <output for="charCount" id="charCountOut">20</output>
+            </div>
+            <input type="range" id="charCount" min="8" max="128" value="20" />
+          </div>
+          <label class="check"><input type="checkbox" id="useUpper" checked /><span>{{t_upper}}</span></label>
+          <label class="check"><input type="checkbox" id="useLower" checked /><span>{{t_lower}}</span></label>
+          <label class="check"><input type="checkbox" id="useDigits" checked /><span>{{t_digits}}</span></label>
+          <label class="check"><input type="checkbox" id="useSymbols" checked /><span>{{t_symbols}}</span></label>
+          <label class="check"><input type="checkbox" id="noLookalikes" /><span>{{t_lookalikes}}</span></label>
+        </fieldset>
       </div>
     </div>
 
-    <div class="bento-grid">
-      <!-- Dominant Feature 01: Post-Quantum KDF -->
-      <article class="bento-card bento-hero">
-        <div class="bento-content">
-          <span class="chapter-num">{{pp_01_long_keys}}</span>
-          <h3 class="bento-title">{{pp_keys_that_no_one}}</h3>
-          <p class="bento-text">
-            {{pp_api_tokens_wi_fi}}
-          </p>
-          <ul class="chapter-specs">
-            <li>{{pp_32_to_128_characters}}</li>
-            <li>{{pp_bits_shown_before_you}}</li>
-            <li>{{pp_nothing_stored_close_the}}</li>
-          </ul>
+    <ul class="trust-row">
+      <li>{{t_trust_local}}</li>
+      <li>{{t_trust_nothing_sent}}</li>
+      <li>{{t_trust_no_account}}</li>
+    </ul>
+  </div>
+</section>
+
+<!-- How it works: the method, one claim per tile, each backed by the
+     real code, sum or dice table it describes. -->
+<section class="band" id="method" aria-labelledby="method-title">
+  <div class="container">
+    <header class="band-head">
+      <p class="eyebrow">{{t_method_eyebrow}}</p>
+      <h2 id="method-title">{{t_method_h2}}</h2>
+      <p class="band-lead">{{t_method_lead}}</p>
+    </header>
+
+    <div class="bento">
+      <article class="tile tile-wide reveal">
+        <div class="tile-copy">
+          <h3>{{t_m1_h3}}</h3>
+          <p>{{!t_m1_p}}</p>
         </div>
-        <div class="bento-visual">
-          <div class="schematic-panel">
-            <div class="schematic-badge">{{pp_how_a_key_is}}</div>
-            <div class="pipeline-flow">
-              <div class="pipeline-node">
-                <span class="node-icon">⚡</span>
-                <span class="node-title">{{pp_random_source}}</span>
-                <span class="node-sub">{{pp_web_crypto_api}}</span>
-              </div>
-              <div class="pipeline-arrow" aria-hidden="true"></div>
-              <div class="pipeline-node highlight">
-                <span class="node-icon">🛡️</span>
-                <span class="node-title">{{pp_uniform_pick}}</span>
-                <span class="node-sub">{{pp_rejection_sampling}}</span>
-              </div>
-              <div class="pipeline-arrow" aria-hidden="true"></div>
-              <div class="pipeline-node">
-                <span class="node-icon">🔑</span>
-                <span class="node-title">{{pp_entropy_count}}</span>
-                <span class="node-sub">{{pp_bits_shown}}</span>
-              </div>
-            </div>
-            <div class="schematic-meta">
-              <span>{{pp_pool_90_symbols}}</span>
-              <span>·</span>
-              <span>{{pp_about_6_5_bits}}</span>
-            </div>
-          </div>
-        </div>
+        <figure class="code-figure"><pre class="code-panel"><code><span class="c-k">const</span> pick = <span class="c-k">new</span> Uint32Array(<span class="c-n">1</span>);
+crypto.getRandomValues(pick);
+<span class="c-c">// {{t_m1_code_comment}}</span></code></pre><figcaption>{{t_m1_code_label}}</figcaption></figure>
       </article>
 
-      <!-- Paired Bento Row: Features 02 & 03 -->
-      <div class="bento-pair">
-        <!-- Feature 02: Diceware -->
-        <article class="bento-card bento-sub">
-          <div class="bento-sub-visual">
-            <div class="lexicon-display" role="group" aria-label="{{pp_sample_five_word_diceware}}">
-              <span class="lex-tag">{{pp_7_776_word_list}}</span>
-              <div class="lex-words">
-                <span class="lex-w">{{pp_correct}}</span>
-                <span class="lex-sep">·</span>
-                <span class="lex-w">{{pp_horse}}</span>
-                <span class="lex-sep">·</span>
-                <span class="lex-w">{{pp_battery}}</span>
-                <span class="lex-sep">·</span>
-                <span class="lex-w">{{pp_staple}}</span>
-                <span class="lex-sep">·</span>
-                <span class="lex-w">{{pp_quantum}}</span>
-              </div>
-              <div class="lex-entropy">
-                <span>{{pp_12_92_bits_word}}</span>
-                <span class="lex-total">{{pp_64_6_bits_for}}</span>
-              </div>
-            </div>
-          </div>
-          <div class="bento-sub-content">
-            <span class="chapter-num">{{pp_02_passphrases}}</span>
-            <h3 class="bento-sub-title">{{pp_easy_to_remember_hard}}</h3>
-            <p class="bento-sub-text">
-              {{pp_each_word_is_drawn}}
-            </p>
-            <ul class="chapter-specs compact">
-              <li>{{pp_12_92_bits_per}}</li>
-              <li>{{pp_words_chosen_by_the}}</li>
-            </ul>
-          </div>
-        </article>
+      <article class="tile reveal">
+        <h3>{{t_m2_h3}}</h3>
+        <p>{{t_m2_p}}</p>
+      </article>
 
-        <!-- Feature 03: Honeywords -->
-        <article class="bento-card bento-sub">
-          <div class="bento-sub-visual">
-            <div class="canary-display" role="group" aria-label="{{pp_example_honeyword_set_one}}">
-              <span class="canary-tag">{{pp_honeywords}}</span>
-              <div class="canary-list">
-                <div class="canary-row decoy">
-                  <span class="canary-dot"></span>
-                  <span class="canary-text">{{pp_k9_vm8_wp2_zq5}}</span>
-                  <span class="canary-badge">{{pp_decoy}}</span>
-                </div>
-                <div class="canary-row real">
-                  <span class="canary-dot real"></span>
-                  <span class="canary-text">{{pp_xp4_tl7_wn2_yq9}}</span>
-                  <span class="canary-badge real">{{pp_real_entry}}</span>
-                </div>
-                <div class="canary-row decoy">
-                  <span class="canary-dot"></span>
-                  <span class="canary-text">{{pp_m3_qr8_vt1_bf6}}</span>
-                  <span class="canary-badge">{{pp_decoy_2}}</span>
-                </div>
-              </div>
-              <div class="canary-meta">
-                <span>{{pp_for_login_systems}}</span>
-                <span class="canary-status">{{pp_1_real_k_1}}</span>
-              </div>
-            </div>
+      <article class="tile reveal">
+        <h3>{{t_m3_h3}}</h3>
+        <p>{{t_m3_p}}</p>
+        <p class="formula">{{!t_m3_formula}}</p>
+      </article>
+
+      <article class="tile tile-wide reveal" id="dice">
+        <div class="tile-copy">
+          <h3>{{t_m4_h3}}</h3>
+          <p>{{!t_m4_p}}</p>
+        </div>
+        <figure class="dice-panel">
+          <div class="dice-row" aria-hidden="true">
+            <span class="die">5</span><span class="die">2</span><span class="die">3</span><span class="die">1</span><span class="die">4</span>
           </div>
-          <div class="bento-sub-content">
-            <span class="chapter-num">{{pp_03_decoy_sets}}</span>
-            <h3 class="bento-sub-title">{{pp_decoys_for_the_systems}}</h3>
-            <p class="bento-sub-text">
-              {{pp_for_people_who_run}}
-            </p>
-            <ul class="chapter-specs compact">
-              <li>{{pp_decoys_match_the_real}}</li>
-              <li>{{pp_alerting_is_your_system}}</li>
-            </ul>
-          </div>
-        </article>
-      </div>
+          <figcaption>{{!t_m4_caption}}</figcaption>
+        </figure>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- CHAPTER 05: CINEMATIC CONTRAST MOMENT (DARK IMMERSIVE SHOWCASE) -->
-<section class="cinematic-section" id="cli">
+<!-- Privacy: what happens to a secret, said plainly. -->
+<section class="band band-soft" id="privacy" aria-labelledby="privacy-title">
+  <div class="container privacy-grid">
+    <header class="band-head band-head-left">
+      <p class="eyebrow">{{t_privacy_eyebrow}}</p>
+      <h2 id="privacy-title">{{t_privacy_h2}}</h2>
+      <p class="band-lead">{{t_privacy_lead}}</p>
+    </header>
+    <ul class="privacy-list">
+      <li class="reveal"><h3>{{t_p1_h3}}</h3><p>{{t_p1_p}}</p></li>
+      <li class="reveal"><h3>{{t_p2_h3}}</h3><p>{{t_p2_p}}</p></li>
+      <li class="reveal"><h3>{{t_p3_h3}}</h3><p>{{t_p3_p}}</p></li>
+      <li class="reveal"><h3>{{t_p4_h3}}</h3><p>{{t_p4_p}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Related uses: presets that set the generator for a job. -->
+<section class="band" id="uses" aria-labelledby="uses-title">
   <div class="container">
-    <div class="cinematic-wrapper">
-      <div class="cinematic-backdrop" aria-hidden="true">
-        <picture>
-          <source media="(min-width: 48rem)" srcset="{{site_path}}images/pawel-czerwinski-7LoWpCOAn6k-1200.webp" type="image/webp" width="1200" height="742" />
-          <source srcset="{{site_path}}images/pawel-czerwinski-7LoWpCOAn6k-640.webp" type="image/webp" width="640" height="396" />
-          <img src="{{site_path}}images/pawel-czerwinski-7LoWpCOAn6k-1200.webp" alt="{{pp_cyan_and_cobalt_glass}}" width="1200" height="742" loading="lazy" decoding="async" class="cinematic-backdrop-img" />
-        </picture>
-      </div>
-      <div class="cinematic-inner">
-        <div class="cinematic-badge">{{pp_passphrase_in_the_terminal}}</div>
-        <h2 class="cinematic-heading">{{!pp_one_command_no_network}}</h2>
-        <p class="cinematic-lead">
-          {{pp_the_command_line_tool}}
-        </p>
-
-        <div class="cinematic-terminal">
-          <div class="terminal-bar">
-            <div class="terminal-dots">
-              <span></span><span></span><span></span>
-            </div>
-            <div class="terminal-label">{{pp_passphrase_runs_offline}}</div>
-            <button type="button" class="btn-terminal-copy" id="btnCopyCli" data-copy="{{cli_command}} --length 32 --symbols">
-              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
-              <span>{{pp_copy_command}}</span>
-            </button>
-          </div>
-          <div class="terminal-screen">
-            <pre><code><span class="t-comment">{{pp_a_32_character_password}}</span>
-<span class="t-prompt">$</span> {{cli_command}} --length 32 --symbols
-
-<span class="t-success">{{pp_password_ready}}</span>
-<span class="t-highlight">{{pp_k9_vm8_wp2_zq5_2}}</span>
-
-<span class="t-meta">{{pp_entropy_209_7_bits}}</span>
-
-<span class="t-comment">{{pp_five_words_from_the}}</span>
-<span class="t-prompt">$</span> {{cli_command}} --diceware --words 5 --separator "-"
-<span class="t-success">{{pp_passphrase_ready_64_6}}</span>
-<span class="t-highlight">{{pp_correct_horse_battery_staple}}</span></code></pre>
-          </div>
-        </div>
-
-        <div class="cinematic-actions">
-          {{#if package_url}}
-          <a href="{{package_url}}" class="btn-cinematic-primary" target="_blank" rel="noopener noreferrer">
-            <span>{{pp_get_the_package}}</span>
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-          </a>
-          {{/if}}
-          {{#if docs_url}}
-          <a href="{{docs_url}}" class="btn-cinematic-secondary" target="_blank" rel="noopener noreferrer">
-            <span>{{pp_documentation}}</span>
-          </a>
-          {{/if}}
-        </div>
-      </div>
+    <header class="band-head">
+      <p class="eyebrow">{{t_uses_eyebrow}}</p>
+      <h2 id="uses-title">{{t_uses_h2}}</h2>
+      <p class="band-lead">{{t_uses_lead}}</p>
+    </header>
+    <div class="uses-grid">
+      <article class="use reveal">
+        <svg class="use-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="4" y="10" width="16" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+        <h3>{{t_u1_h3}}</h3>
+        <p>{{t_u1_p}}</p>
+        <p class="use-spec">{{t_u1_spec}}</p>
+        <button class="btn btn-ghost preset" type="button" data-mode="phrase" data-words="6" data-sep="-" data-cap="false">{{t_use_preset}}<span class="visually-hidden">: {{t_u1_h3}}</span></button>
+      </article>
+      <article class="use reveal">
+        <svg class="use-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8 21h8M12 17v4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        <h3>{{t_u2_h3}}</h3>
+        <p>{{t_u2_p}}</p>
+        <p class="use-spec">{{t_u2_spec}}</p>
+        <button class="btn btn-ghost preset" type="button" data-mode="phrase" data-words="5" data-sep=" " data-cap="false">{{t_use_preset}}<span class="visually-hidden">: {{t_u2_h3}}</span></button>
+      </article>
+      <article class="use reveal">
+        <svg class="use-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="M2.5 9a14 14 0 0 1 19 0M5.5 12.5a9.5 9.5 0 0 1 13 0M8.5 16a5 5 0 0 1 7 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="19.5" r="1.3" fill="currentColor"/></svg>
+        <h3>{{t_u3_h3}}</h3>
+        <p>{{t_u3_p}}</p>
+        <p class="use-spec">{{t_u3_spec}}</p>
+        <button class="btn btn-ghost preset" type="button" data-mode="phrase" data-words="5" data-sep="-" data-cap="true">{{t_use_preset}}<span class="visually-hidden">: {{t_u3_h3}}</span></button>
+      </article>
+      <article class="use reveal">
+        <svg class="use-icon" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M13.5 5l-3 14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>{{t_u4_h3}}</h3>
+        <p>{{t_u4_p}}</p>
+        <p class="use-spec">{{t_u4_spec}}</p>
+        <button class="btn btn-ghost preset" type="button" data-mode="password" data-length="32" data-upper="true" data-lower="true" data-digits="true" data-symbols="false">{{t_use_preset}}<span class="visually-hidden">: {{t_u4_h3}}</span></button>
+      </article>
     </div>
   </div>
 </section>
 
-<!-- CHAPTER 07: TECHNICAL QUESTIONS & ANSWERS -->
-<section class="faq-section" id="faq">
+<!-- FAQ: native disclosure, so every answer opens without JavaScript. -->
+<section class="band band-soft" id="faq" aria-labelledby="faq-title">
   <div class="container narrow">
-    <div class="section-label">{{pp_questions}}</div>
-    <h2 class="section-title">{{pp_frequently_asked_questions}}</h2>
-    <p class="section-subtitle">
-      {{pp_where_the_randomness_comes}}
-    </p>
-
-    <div class="faq-accordion">
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>{{pp_how_does_passphrase_differ}}</span>
-          <span class="faq-indicator" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-answer">
-          <p>
-            {{pp_passphrase_makes_secrets_it}}
-          </p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>{{pp_how_does_passphrase_relate}}</span>
-          <span class="faq-indicator" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-answer">
-          <p>{{!pp_nist_sp_800_63b}}</p>
-        </div>
-      </div>
-
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>{{pp_is_anything_i_generate}}</span>
-          <span class="faq-indicator" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-answer">
-          <p>{{!pp_no_the_console_draws}}</p>
-        </div>
-      </div>
-      
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>{{pp_should_i_pick_words}}</span>
-          <span class="faq-indicator" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-answer">
-          <p>
-            {{pp_pick_words_for_anything}}
-          </p>
-        </div>
-      </div>
-      
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>{{pp_how_do_honeywords_help}}</span>
-          <span class="faq-indicator" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-answer">
-          <p>{{!pp_described_by_juels_and}}</p>
-        </div>
-      </div>
-      
-      <div class="faq-item">
-        <button class="faq-question" type="button" aria-expanded="false">
-          <span>{{pp_what_does_the_entropy}}</span>
-          <span class="faq-indicator" aria-hidden="true">+</span>
-        </button>
-        <div class="faq-answer">
-          <p>{{!pp_a_meter_that_only}}</p>
-        </div>
-      </div>
+    <header class="band-head">
+      <p class="eyebrow">{{t_faq_eyebrow}}</p>
+      <h2 id="faq-title">{{t_faq_h2}}</h2>
+    </header>
+    <div class="faq">
+      <details><summary>{{t_q1}}</summary><p>{{!t_a1}}</p></details>
+      <details><summary>{{t_q2}}</summary><p>{{!t_a2}}</p></details>
+      <details><summary>{{t_q3}}</summary><p>{{!t_a3}}</p></details>
+      <details><summary>{{t_q4}}</summary><p>{{!t_a4}}</p></details>
+      <details><summary>{{t_q5}}</summary><p>{{!t_a5}}</p></details>
+      <details><summary>{{t_q6}}</summary><p>{{!t_a6}}</p></details>
     </div>
   </div>
 </section>
 
-<!-- CHAPTER 08: FINAL CLOSING CALL TO ACTION -->
-<section class="closing-section">
-  <div class="container narrow text-center">
-    <div class="section-label">{{pp_open_source}}</div>
-    <h2 class="closing-heading">{{!pp_do_not_take_the}}</h2>
-    <p class="closing-lead">
-      {{pp_passphrase_publishes_its_source}}
-    </p>
+<!-- Closing: repeat the one primary action. -->
+<section class="band closing" aria-labelledby="closing-title">
+  <div class="container narrow">
+    <h2 id="closing-title">{{t_close_h2}}</h2>
+    <p class="band-lead">{{t_close_lead}}</p>
     <div class="closing-actions">
-      {{#if repo_url}}
-      <a href="{{repo_url}}" class="btn-primary" target="_blank" rel="noopener noreferrer">
-        <span>{{pp_read_the_source}}</span>
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-      </a>
-      {{/if}}
-      <a href="#hero" class="btn-secondary">
-        <span>{{pp_back_to_top}}</span>
-      </a>
+      <a class="btn btn-primary" href="#generator">{{t_close_cta}}</a>
+      {{#if repo_url}}<a class="btn btn-secondary" href="{{repo_url}}" rel="noopener noreferrer">{{t_close_source}}</a>{{/if}}
     </div>
   </div>
 </section>

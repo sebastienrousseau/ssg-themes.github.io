@@ -6,7 +6,7 @@
 title: "Made with Static Site Generator | Nora Valcourt"
 name: "Built with Static Site Generator and Academic"
 subtitle: "How this site is built."
-description: "How Nora Valcourt's sample site is built: Markdown pages with front matter, compiled by Static Site Generator and the Academic theme into plain HTML."
+description: "Nora Valcourt's sample site: essays, papers and talks compiled by Static Site Generator, styled with Skeletonic, served under a strict CSP."
 layout: "link"
 permalink: "https://example.com/made-with-static-site-generator/"
 url: "https://example.com/academic/made-with-static-site-generator/"
@@ -17,7 +17,7 @@ language: "en-GB"
 locale: "en_GB"
 hreflang: "en"
 translation_key: "made-with-static-site-generator"
-keywords: "static site generator, Rust"
+keywords: "static site generator, skeletonic, Rust"
 tags: "static site generator, Rust"
 category: "Writing"
 type: "website"
@@ -34,13 +34,13 @@ atom_link: "https://example.com/made-with-static-site-generator/rss.xml"
 item_guid: "https://example.com/made-with-static-site-generator/rss.xml"
 item_link: "https://example.com/made-with-static-site-generator/rss.xml"
 item_title: "Made with Static Site Generator | Nora Valcourt"
-item_description: "How Nora Valcourt's sample site is built: Markdown pages with front matter, compiled by Static Site Generator and the Academic theme into plain HTML."
+item_description: "Nora Valcourt's sample site: essays, papers and talks compiled by Static Site Generator, styled with Skeletonic, served under a strict CSP."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Made with Static Site Generator"
 twitter_title: "Made with Static Site Generator | Nora Valcourt"
-twitter_description: "How Nora Valcourt's sample site is built: Markdown pages with front matter, compiled by Static Site Generator and the Academic theme into plain HTML."
+twitter_description: "Nora Valcourt's sample site: essays, papers and talks compiled by Static Site Generator, styled with Skeletonic, served under a strict CSP."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
 twitter_url: "https://example.com/made-with-static-site-generator/"
@@ -139,4 +139,16 @@ site_software: "Static Site Generator, Rust"
 
 ## How this site is built
 
-The pages are Markdown with front matter. [Static Site Generator](https://static-site-generator.com/), written in Rust, compiles them with the Academic theme into plain HTML, CSS and a little JavaScript.
+The essays, papers, talks and reading lists are Markdown with front matter. [Static Site Generator](https://static-site-generator.com/), written in Rust, compiles them with the Academic theme into plain HTML, CSS and a little JavaScript, then writes the feeds, the sitemap and the JSON-LD that describes each page. The generator is open source: read it on [GitHub](https://github.com/sebastienrousseau/static-site-generator).
+
+## The styling layer
+
+[Skeletonic](https://skeletonic.com/) loads first and supplies the reset, grid and type scale; the Academic stylesheet layers the editorial look and the light and dark tokens on top.
+
+## What the browser receives
+
+The layouts carry no analytics tag. A strict content security policy in the head limits scripts, frames and connections to this site and the few origins a site names in its front matter, and the JSON-LD block is meant to be allowed by its hash alone.
+
+## Borrow the theme
+
+Nora Valcourt is a fictional profile. The theme behind this page is free to reuse from [the SSG themes gallery](https://themes.static-site-generator.com/).

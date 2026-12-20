@@ -1,8 +1,8 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Notes de version de l'outil audio | Spectrum"
-description: "Ce qui a changé à chaque version de Spectrum, l'outil audio d'exemple, de la plus récente à la première : moteurs, rapports HTML et sous-titres."
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Notes de version de l'outil audio | Ondalo"
+description: "Ce qui a changé à chaque version de Ondalo, l'outil audio d'exemple, de la plus récente à la première : moteurs, rapports HTML et sous-titres."
 keywords: "journal des modifications, notes de version"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Journal des modifications"
-headline: "Notes de version de Spectrum"
+headline: "Notes de version de Ondalo"
 lead: "Des notes de version d'exemple, de la plus récente à la plus ancienne."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -45,7 +45,7 @@ footer_feature_4_path: "features/#reports"
 footer_feature_5_path: "features/#export"
 footer_feature_6_path: "features/#dashboard"
 footer_doc_1_path: "documentation/"
-footer_doc_2_path: "providers/"
+footer_doc_2_path: "signal-views/"
 app_description: "Un outil en ligne de commande et un tableau de bord local qui enregistrent l'audio, transcrivent la parole et mesurent le signal."
 repo_label: "Code source"
 nav_feature_1_title: "Capture"
@@ -71,13 +71,13 @@ footer_feature_4_label: "Rapports"
 footer_feature_5_label: "Export"
 footer_feature_6_label: "Tableau de bord"
 footer_doc_1_label: "Référence"
-footer_doc_2_label: "Moteurs"
+footer_doc_2_label: "Vues du signal"
 footer_tagline: "Contenu d'exemple du thème Audio."
 link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -116,6 +116,14 @@ label_cards_lead: "Chaque carte ouvre sa section sur la page des fonctionnalité
 label_install: "Installation"
 label_read_guide: "Lire le guide de démarrage"
 label_in_numbers: "En chiffres"
+cta_label: "Installer"
+cta_path: "getting-started/"
+copyright_year: "2026"
+copyright_holder: "Example Co"
+copyright_url: "https://example.com/"
+licence_note: "Contenu d'exemple sous licence MIT."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 ## Prochaine version
 
@@ -124,9 +132,13 @@ label_in_numbers: "En chiffres"
 
 ## Version 2.0
 
+Publiée le 20 novembre 2026.
+
 - Le choix entre moteurs local, distant et hybride.
 - Un rapport HTML par enregistrement.
 
 ## Version 1.0
+
+Publiée le 3 mars 2026.
 
 - Première version : enregistrer, transcrire et analyser.

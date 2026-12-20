@@ -2380,3 +2380,228 @@ main :is(.lead, .hero-lead) {
 main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   max-inline-size: 29ch;
 }
+
+/* ---- Audio: Apple-grade rhythm and the live visuals ----
+   Unlayered, so it settles the overlaps above. Bands run at 1068px and
+   reading at 734px; display type is 600 weight with tracking near zero;
+   body copy is 17px with slight negative tracking. */
+:root {
+  --step-0: 1.0625rem;
+  --measure: 45.875rem;
+  --tile-radius: 28px;
+  --bento-gap: 20px;
+}
+body { letter-spacing: -0.01em; }
+.container { width: min(100% - 2rem, 66.75rem); }
+main :is(h1, h2):not(.section-label) { font-weight: 600; letter-spacing: -0.005em; }
+main h1 { font-size: clamp(2rem, 1.4rem + 3vw, 3rem); line-height: 1.083; }
+main h2:not(.section-label) { font-size: clamp(2rem, 1.6rem + 1.6vw, 2.5rem); line-height: 1.1; }
+main h3 { font-weight: 600; }
+
+/* The masthead: opaque by default; translucent only where the browser can
+   blur what passes beneath it, at an opacity that keeps its links above
+   7:1 over the lightest page. Solid again for reduced transparency. */
+@supports ((backdrop-filter: blur(20px)) or (-webkit-backdrop-filter: blur(20px))) {
+  .topbar {
+    --topbar-bg: rgb(17 17 17 / 88%);
+    -webkit-backdrop-filter: saturate(180%) blur(20px);
+    backdrop-filter: saturate(180%) blur(20px);
+  }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .topbar {
+    --topbar-bg: var(--hero-bg);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+.topbar-actions:has(.topbar-cta) {
+  --topbar-cta-track: auto;
+  --topbar-cta-bg: var(--hero-accent);
+  --topbar-cta-fg: var(--hero-bg);
+  column-gap: 0.5rem;
+}
+.topbar-cta:hover { --topbar-cta-bg: var(--hero-ink); }
+/* The call to action gets its own track, clear of the mode control's
+   focus ring (3px outline, 2px offset). */
+@media (min-width: 64em) {
+  .topbar-actions:has(> .topbar-cta) {
+    grid-template-columns: auto auto auto;
+    column-gap: 0.75rem;
+  }
+}
+
+/* Every live visual sits on the dark stage of an audio app, in both
+   colour schemes, and takes its inks from the hero tokens. */
+.analyser,
+.card-visual {
+  --wave-1: var(--hero-accent);
+  --wave-2: var(--hero-clay);
+  --wave-3: var(--code-number);
+  --wave-4: var(--code-string);
+  margin: 0;
+  min-width: 0;
+}
+.hero--spectrum .analyser {
+  display: grid;
+  gap: 1rem;
+  inline-size: 100%;
+  max-inline-size: 66.75rem;
+  text-align: start;
+}
+.analyser-window {
+  overflow: hidden;
+  border: 1px solid var(--hero-line);
+  border-radius: var(--tile-radius);
+  background: var(--code-bg);
+}
+.analyser-bar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-block-end: 1px solid var(--hero-line);
+  background: var(--code-bar);
+  color: var(--code-comment);
+  font-family: var(--font-mono);
+  font-size: 0.875rem;
+}
+.analyser-title { margin-inline: auto; }
+.analyser-lane {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.5rem;
+  padding: 1rem 1.5rem 1.25rem;
+}
+.analyser-lane + .analyser-lane { border-block-start: 1px solid var(--hero-line); }
+.lane-label {
+  margin: 0;
+  max-width: none;
+  color: var(--hero-ink-soft);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: -0.016em;
+}
+.lane-stage {
+  position: relative;
+  inline-size: 100%;
+  block-size: clamp(5rem, 16vw, 13rem);
+}
+.card-visual .lane-stage { block-size: clamp(4.5rem, 10vw, 8rem); }
+.lane-stage > svg,
+.lane-stage > canvas {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+}
+.lane-stage > canvas { opacity: 0; pointer-events: none; }
+.is-live .lane-stage > canvas { opacity: 1; }
+.is-live .lane-still { visibility: hidden; }
+.lane-still path { fill: none; stroke-width: 2; vector-effect: non-scaling-stroke; }
+.lane-still .w1 { stroke: var(--wave-1); }
+.lane-still .w2 { stroke: var(--wave-2); }
+.lane-still .w3 { stroke: var(--wave-3); }
+.lane-still rect { fill: var(--wave-1); }
+.lane-axis {
+  position: relative;
+  block-size: 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--hero-ink-soft);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+}
+.lane-axis li { position: absolute; inset-block-start: 0; white-space: nowrap; }
+.lane-axis li:nth-child(1) { inset-inline-start: 0; }
+.lane-axis li:nth-child(2) { inset-inline-start: 30.4%; transform: translateX(-50%); }
+.lane-axis li:nth-child(3) { inset-inline-start: 60.8%; transform: translateX(-50%); }
+.lane-axis li:nth-child(4) { inset-inline-end: 0; }
+.analyser-caption {
+  max-inline-size: 46rem;
+  margin-inline: auto;
+  color: var(--hero-ink-soft);
+  font-size: 0.875rem;
+  text-align: center;
+}
+.visual-controls:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+}
+.analyser [hidden],
+.card-visual [hidden] { display: none; }
+.btn-quiet {
+  border-color: var(--hero-line);
+  background: transparent;
+  color: var(--hero-ink);
+}
+.btn-quiet:hover {
+  border-color: var(--hero-ink-soft);
+  background: var(--hero-surface);
+  color: var(--hero-ink);
+}
+.analyser :focus-visible,
+.card-visual :focus-visible { outline-color: var(--hero-accent); }
+.visual-status {
+  flex-basis: 100%;
+  min-block-size: 1.5em;
+  margin: 0;
+  max-width: none;
+  color: var(--hero-ink-soft);
+  font-size: 0.875rem;
+  text-align: center;
+}
+.card-visual {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.75rem;
+  inline-size: 100%;
+  margin-block: 1rem;
+  padding: 1rem;
+  border-radius: 20px;
+  background: var(--code-bg);
+  color: var(--hero-ink-soft);
+}
+.visual-caption {
+  margin: 0;
+  max-width: none;
+  color: var(--hero-ink-soft);
+  font-size: 0.875rem;
+}
+.card-visual .visual-controls { justify-content: flex-start; }
+
+/* Bento: weight by importance, a 20px gap, one tile radius, and quiet
+   surface contrast in place of shadows. */
+.grid-bento { gap: var(--bento-gap); }
+.grid-bento > .card {
+  border-radius: var(--tile-radius);
+  box-shadow: none;
+  background: var(--surface-soft);
+  border-color: transparent;
+}
+@media (min-width: 64rem) {
+  .grid-bento { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .grid-bento > :first-child { grid-column: span 2; }
+  .grid-bento > :last-child { grid-column: 1 / -1; }
+}
+
+/* One purposeful reveal: tiles rise into place as they scroll in. Only
+   transform moves, so text is never painted at partial opacity, and the
+   whole effect is off for reduced motion. */
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .grid-bento > .card {
+      animation: tile-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 60%;
+    }
+  }
+}
+@keyframes tile-rise {
+  from { transform: translateY(1.5rem); }
+  to { transform: none; }
+}

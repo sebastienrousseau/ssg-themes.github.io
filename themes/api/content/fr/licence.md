@@ -101,6 +101,8 @@ footer_note: "Smalt est une bibliothèque de contrôle fictive qui sert à prés
 side_1_cur: ""
 side_2_cur: ""
 side_3_cur: ""
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
 ---
 
 Smalt est publié sous licence MIT : les gabarits, la feuille de styles, les ondes et le logo de `assets/`, et ce contenu d’exemple. Vous pouvez les utiliser, les copier, les modifier et les redistribuer dans tout projet, ouvert ou fermé, à condition que la mention de copyright et le texte de la licence accompagnent les fichiers.
@@ -111,7 +113,7 @@ Sur ces pages, Smalt est aussi le nom d’une bibliothèque de contrôle fictive
 
 ## La mention en pied de page
 
-Le pied de page crédite SSG et Skeletonic. La licence MIT demande que la mention accompagne les fichiers sources, pas qu’un crédit figure sur vos pages : garder cette ligne relève de votre choix.
+Le pied de page renvoie vers une page qui crédite SSG et Skeletonic. La licence MIT demande que la mention accompagne les fichiers sources, pas qu’un crédit figure sur vos pages : garder cette ligne relève de votre choix.
 
 ## Contributions
 
