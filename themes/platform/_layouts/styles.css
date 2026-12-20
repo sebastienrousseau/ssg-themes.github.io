@@ -212,7 +212,7 @@ button { font: inherit; }
 .eyebrow { color: var(--accent); font-size: var(--step--1); font-weight: 800; letter-spacing: 0.13em; text-transform: uppercase; }
 .hero-copy { position: relative; z-index: 2; display: grid; gap: 1.35rem; }
 .actions { display: flex; flex-wrap: wrap; gap: 0.75rem; padding-block-start: 0.55rem; }
-.proof-note { align-self: center; color: var(--ink-soft); font-size: var(--step--1); }
+.proof-note { align-self: center; color: var(--ink-soft); font-size: var(--step-0); }
 blockquote p { max-width: 31ch; font: 600 var(--step-2)/1.25 var(--font-sans); }
 figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .page-grid { display: grid; grid-template-columns: minmax(16rem, 0.65fr) minmax(0, 1fr); gap: clamp(3rem, 8vw, 9rem); align-items: start; }
@@ -400,7 +400,7 @@ a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
  */
 .style-product .container { width: min(calc(100% - 3rem), 76rem); margin-inline: auto; }
 .style-product .eyebrow { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-muted); font-weight: 700; }
-.style-product .lead { max-width: 60ch; color: var(--ink-soft); font-size: 1.05rem; }
+.style-product .lead { max-width: 60ch; color: var(--ink-soft); font-size: 1.125rem; line-height: 1.5; }
 /* Hero */
 .product-hero { padding-block: clamp(2.5rem, 6vw, 5rem) clamp(2rem, 4vw, 3.5rem); }
 /* The measure here is doing more work than the font size. At 16ch the
@@ -451,9 +451,9 @@ a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
  * leaves the block on the container's left edge. */
 .readout-grid { display: grid; grid-template-columns: minmax(0, 34rem) auto; justify-content: start; gap: 1.5rem 2.5rem; align-items: start; }
 .instrument { display: flex; flex-direction: column; gap: 0.45rem; }
-.instrument .target { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.86rem; overflow-wrap: anywhere; }
+.instrument .target { margin: 0; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 1rem; overflow-wrap: anywhere; }
 .instrument h2 { margin: 0.2rem 0 0; font-size: clamp(1.5rem, 3vw, 2.2rem); letter-spacing: -0.025em; }
-.instrument p:last-child { margin: 0; color: var(--ink-muted); font-size: 0.86rem; }
+.instrument p:last-child { margin: 0; color: var(--ink-muted); font-size: 1rem; }
 .score { display: flex; align-items: baseline; gap: 0.4rem; padding: 0.9rem 1.2rem; border: 1px solid var(--line-soft); border-radius: 0.7rem; background: var(--surface); font-variant-numeric: tabular-nums; }
 .score strong { font-size: 2.6rem; line-height: 1; letter-spacing: -0.022em; }
 .score span { color: var(--ink-muted); font-size: 0.82rem; }
@@ -463,7 +463,7 @@ a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
 .metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 1.5rem 2.5rem; margin: 1.8rem 0 0.7rem; max-width: 52rem; }
 .metrics dt { color: var(--ink-muted); font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 700; }
 .metrics dd { margin: 0.3rem 0 0; font-size: 2rem; font-weight: 800; letter-spacing: -0.03em; }
-.proof-note { margin: 0; color: var(--ink-muted); font-size: 0.82rem; }
+.proof-note { margin: 0; color: var(--ink-muted); font-size: 1rem; }
 /* Sections */
 .section { padding-block: clamp(2.5rem, 5vw, 4rem); }
 .section-soft { background: var(--bg-soft); border-block: 1px solid var(--line-soft); }
@@ -478,7 +478,7 @@ a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
 .cards article { padding: 1.2rem; border: 1px solid var(--line-soft); border-radius: 0.7rem; background: var(--surface); }
 .cards article > span { display: block; font-variant-numeric: tabular-nums; font-size: 0.78rem; font-weight: 800; letter-spacing: 0.1em; color: var(--accent); }
 .cards h3 { margin: 0.4rem 0 0.4rem; font-size: 1.05rem; }
-.cards p { margin: 0; color: var(--ink-soft); font-size: 0.94rem; }
+.cards p { margin: 0; color: var(--ink-soft); font-size: 1rem; }
 /* Ledger */
 /* ── Comparison, FAQ and footnotes ───────────────────────────────────────
  * A comparison table is a claim about other people's products, so it reads
@@ -491,7 +491,7 @@ a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
 .compare-table td.yes { color: var(--st-pass); font-weight: 600; }
 .compare-table td.no { color: var(--st-fail); }
 .compare-table tbody tr:hover { background: var(--surface-soft); }
-.footnote { font-size: 0.82rem; color: var(--ink-muted); max-width: 60ch; margin-block-start: 1rem; }
+.footnote { font-size: 1rem; color: var(--ink-muted); max-width: 60ch; margin-block-start: 1rem; }
 /* Answers collapsed by default: six open answers is a wall, and the
  * questions are the part a reader scans. */
 .table-scroll { overflow-x: auto; border: 1px solid var(--line-soft); border-radius: 0.6rem; background: var(--surface); }

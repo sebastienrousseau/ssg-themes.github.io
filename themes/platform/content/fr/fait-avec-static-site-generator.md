@@ -12,7 +12,7 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
 headline: "Comment le site Platform est construit"
-lead: "L’accueil, chaque page produit et la référence du format sortent d’une seule construction statique."
+lead: "L’accueil, chaque page produit et la référence du format sortent d’une seule construction statique. Voici comment."
 og_locale: "fr_FR"
 og_image: "https://example.com/images/card.png"
 og_image_width: "1200"
@@ -78,12 +78,14 @@ label_search_key_enter: "Entrée"
 
 ## De l’en-tête des pages au HTML
 
-Chaque nom, logo et lien de ce site se trouve dans l’en-tête de chaque
-page. [Static Site Generator](https://static-site-generator.com/) (SSG),
-un générateur libre écrit en Rust, l’assemble avec les gabarits du thème
-Platform au moment de la construction : les cartes produits, le tableau de
-la famille et le relevé de score vous parviennent en HTML prêt à l’emploi,
-sous une seule politique de sécurité du contenu, stricte.
+Chaque nom, logo et lien de ce site se trouve dans l’en-tête de sa page.
+[Static Site Generator](https://static-site-generator.com/) (SSG) est un
+générateur libre écrit en Rust. Il assemble ces en-têtes avec les gabarits du
+thème Platform au moment de la construction.
+
+Les cartes produits, le tableau de la famille et le relevé de score vous
+parviennent en HTML prêt à l’emploi. Une seule politique de sécurité du
+contenu, stricte, couvre toutes les pages.
 
 ## La feuille de style de base
 
@@ -93,7 +95,7 @@ et les marques claire et sombre.
 
 ## Le code source
 
-Static Site Generator est un logiciel libre : parcourez
+Static Site Generator est un logiciel libre : parcourez
 [son dépôt sur GitHub](https://github.com/sebastienrousseau/static-site-generator).
-Platform est un contenu d’exemple ; le thème lui-même figure parmi d’autres
-dans [la galerie de thèmes SSG](https://themes.static-site-generator.com/).
+Platform est un contenu d’exemple. Le thème figure parmi d’autres dans
+[la galerie de thèmes SSG](https://themes.static-site-generator.com/).

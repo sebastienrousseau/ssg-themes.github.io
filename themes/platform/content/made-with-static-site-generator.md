@@ -12,7 +12,7 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
 headline: "Built with Static Site Generator"
-lead: "The company home, each product page and the format reference come out of one static build."
+lead: "The company home, each product page and the format reference all come from one static build. This page shows how."
 og_locale: "en_GB"
 og_image: "https://example.com/images/card.png"
 og_image_width: "1200"
@@ -78,12 +78,22 @@ label_search_key_enter: "Enter"
 
 ## From front matter to pages
 
-Every name, logo and link on this site lives in front matter. [Static Site Generator](https://static-site-generator.com/) combines it with the Platform theme's layouts at build time, so the product cards, the family table and the scored readout reach you as ready-made HTML under one strict Content-Security-Policy.
+Every name, logo and link on this site lives in front matter, the settings
+block at the top of each page.
+[Static Site Generator](https://static-site-generator.com/) combines it with
+the Platform theme's layouts at build time.
+
+The product cards, the family table and the scored readout reach you as
+ready-made HTML. One strict Content-Security-Policy covers every page.
 
 ## Skeletonic underneath
 
-[Skeletonic](https://skeletonic.com/) provides the base CSS. The theme adds the company palette, the product grid and the light and dark marks on top.
+[Skeletonic](https://skeletonic.com/) provides the base CSS. The theme adds
+the company palette, the product grid and the light and dark marks on top.
 
 ## The source
 
-Static Site Generator is open source: browse [its repository on GitHub](https://github.com/sebastienrousseau/static-site-generator). This layout is one entry in the [SSG themes catalogue](https://themes.static-site-generator.com/).
+Static Site Generator is open source: browse
+[its repository on GitHub](https://github.com/sebastienrousseau/static-site-generator).
+This layout is one entry in the
+[SSG themes catalogue](https://themes.static-site-generator.com/).
