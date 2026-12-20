@@ -1,9 +1,9 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "Accessibility of the library documentation | Keystone"
-description: "How the Keystone docs meet WCAG AAA contrast in light and dark, keep code samples readable by screen readers, and how to report a barrier."
-keywords: "keystone accessibility, wcag aaa, accessible documentation"
+name: "Voussoir"
+short_name: "Voussoir"
+title: "Accessibility of the library documentation | Voussoir"
+description: "How the Voussoir docs meet WCAG AAA contrast in light and dark, keep code samples readable by screen readers, and how to report a barrier."
+keywords: "voussoir accessibility, wcag aaa, accessible documentation"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Keystone accessibility statement"
+headline: "Voussoir accessibility statement"
 lead: "What a reader of the library's docs can rely on, from contrast to code samples."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -80,7 +80,7 @@ footer_tagline: "Sample content for the Library theme."
 ---
 ## Contrast in both schemes
 
-Text, links and code on the Keystone site meet WCAG 2.2 level AAA
+Text, links and code on the Voussoir site meet WCAG 2.2 level AAA
 contrast in the light and the dark scheme. A gate measures the painted
 colours in a browser every time the theme is built.
 

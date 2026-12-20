@@ -1,9 +1,9 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "Terms of use for the library demo | Keystone"
-description: "The terms of the Keystone sample site: placeholder package names, illustrative API samples, and the MIT licence for the theme and its copy."
-keywords: "keystone terms of use, mit licence"
+name: "Voussoir"
+short_name: "Voussoir"
+title: "Terms of use for the library demo | Voussoir"
+description: "The terms of the Voussoir sample site: placeholder package names, illustrative API samples, and the MIT licence for the theme and its copy."
+keywords: "voussoir terms of use, mit licence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Keystone terms of use"
+headline: "Voussoir terms of use"
 lead: "The rules for a demo site about a JavaScript library that is not published."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -80,7 +80,7 @@ footer_tagline: "Sample content for the Library theme."
 ---
 ## Scope
 
-These terms cover the Keystone sample site: pages that describe a
+These terms cover the Voussoir sample site: pages that describe a
 fictional JavaScript library. The package name `your-library` and the
 commands that install it are placeholders, with no published package
 behind them.
@@ -98,5 +98,5 @@ your copy.
 
 ## Names
 
-Keystone as a library, and its publisher Example Co, are invented for
+Voussoir as a library, and its publisher Example Co, are invented for
 this demo.

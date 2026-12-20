@@ -1,8 +1,8 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "Réalisé avec Static Site Generator | Keystone"
-description: "Comment le site Keystone est construit : Static Site Generator, ni code serveur ni formulaire, et les contrôles de chaque construction du thème."
+name: "Voussoir"
+short_name: "Voussoir"
+title: "Réalisé avec Static Site Generator | Voussoir"
+description: "Comment le site Voussoir est construit : Static Site Generator, ni code serveur ni formulaire, et les contrôles de chaque construction du thème."
 keywords: "static site generator, thème library, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Comment le site Keystone est construit"
+headline: "Comment le site Voussoir est construit"
 lead: "Pourquoi la documentation d'une bibliothèque peut tenir dans quelques fichiers statiques."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -81,7 +81,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Keystone"
+label_home: "Accueil de Voussoir"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -118,7 +118,7 @@ label_in_numbers: "En chiffres"
 ---
 ## Le générateur
 
-Les pages Keystone sont écrites en Markdown et construites par
+Les pages Voussoir sont écrites en Markdown et construites par
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
 générateur libre écrit en Rust, en HTML statique qui décrit la
 bibliothèque en JSON-LD sur chaque page.

@@ -1,9 +1,9 @@
 ---
-name: "Keystone"
-short_name: "Keystone"
-title: "Contribuer à la bibliothèque : règles et outils | Keystone"
-description: "Comment préparer Keystone avec npm ci, faire évoluer code, types et documentation ensemble, et pourquoi aucune dépendance d'exécution n'est acceptée."
-keywords: "contribuer à keystone, npm, déclarations typescript"
+name: "Voussoir"
+short_name: "Voussoir"
+title: "Contribuer à la bibliothèque : règles et outils | Voussoir"
+description: "Comment préparer Voussoir avec npm ci, faire évoluer code, types et documentation ensemble, et pourquoi aucune dépendance d'exécution n'est acceptée."
+keywords: "contribuer à voussoir, npm, déclarations typescript"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer à Keystone"
+headline: "Contribuer à Voussoir"
 lead: "Les petites demandes de fusion, avec un test et des types à jour, sont les plus rapides à relire."
-brand_name: "Keystone"
-brand_word: "keystone"
+brand_name: "Voussoir"
+brand_word: "voussoir"
 app_id: "app"
-app_name: "Keystone"
+app_name: "Voussoir"
 app_os: "Node.js 22 or newer, modern browsers"
 app_language: "JavaScript"
 app_version: "1.0.0"
@@ -81,7 +81,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Keystone"
+label_home: "Accueil de Voussoir"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -130,7 +130,7 @@ changement incompatible demande aussi une section dans le
 
 ## Aucune nouvelle dépendance
 
-Keystone n'installe rien d'autre : une demande de fusion qui ajoute une
+Voussoir n'installe rien d'autre : une demande de fusion qui ajoute une
 dépendance d'exécution est refusée.
 
 ## Les problèmes de sécurité
