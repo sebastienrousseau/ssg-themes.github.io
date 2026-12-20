@@ -40,11 +40,11 @@ footer_note: "Un thème de documentation pour Static Site Generator, publié sou
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT ou Apache-2.0."
 screenshot_alt: "Le thème de documentation Lucid : navigation latérale, colonne de lecture et sommaire de la page."
 translation_key: "a11y"
-title: "Accessibilité — Lucid"
+title: "Déclaration d'accessibilité | thème de documentation Lucid"
 description: "Ce que Lucid garantit, comment chaque garantie est mesurée, et quels critères WCAG AAA un thème ne peut pas décider seul."
 keywords: "thème wcag aaa, documentation accessible, contraste amélioré"
 eyebrow: "Référence"
-headline: "Accessibilité"
+headline: "L'accessibilité dans Lucid"
 lead: "Lucid respecte tous les critères AAA des WCAG 2.2 qu'un thème peut déterminer lui-même. Chaque affirmation ci-dessous est vérifiée par un contrôle automatisé du dépôt, et lorsqu'un critère dépend de vos mots plutôt que du gabarit, cette page le dit au lieu de le revendiquer."
 toc_1: "Conformité"
 toc_1_id: "conformite"
@@ -60,8 +60,8 @@ prev_label: "Configuration"
 next_href: "/lucid/fr/"
 next_label: "Accueil"
 layout: "doc"
-label_theme_light: "Light"
-label_theme_dark: "Dark"
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
 ---
 
 ## Conformité
@@ -69,9 +69,9 @@ label_theme_dark: "Dark"
 Lucid vise le **niveau AAA des WCAG 2.2**. Tous les critères AAA qu'un thème
 peut déterminer sont respectés et contrôlés automatiquement.
 
-Sept des critères qu'un thème de documentation doit satisfaire — redistribution,
-espacement du texte, visibilité du focus, langue des parties — **n'ont pas de
-niveau AAA**. AA, ou A, *est* le sommet de l'échelle pour ceux-là. Ils sont donc
+Plusieurs critères qu'un thème de documentation doit satisfaire, dont la
+redistribution, l'espacement du texte, la visibilité du focus et la langue des
+parties, **n'ont pas de niveau AAA**. AA, ou A, *est* le sommet de l'échelle pour ceux-là. Ils sont donc
 listés à part, afin qu'un niveau « AA » ne soit pas pris pour une lacune, et
 lorsqu'il était possible de dépasser le seuil exigé, Lucid le dépasse.
 
@@ -88,7 +88,7 @@ lorsqu'il était possible de dépasser le seuil exigé, Lucid le dépasse.
 | 2.3.3 Animation à l'interaction | Toute animation est désactivée sous `prefers-reduced-motion` |
 | 2.4.8 Localisation | Fil d'Ariane sur chaque page, et `aria-current` sur l'élément courant |
 | 2.4.10 En-têtes de section | Chaque section est introduite par un vrai titre, dans l'ordre, sans niveau sauté |
-| 2.4.12 Focus non masqué (amélioré) | Aucune partie d'un anneau de focus n'est jamais couverte — vérifié sur 1 066 arrêts de tabulation |
+| 2.4.12 Focus non masqué (amélioré) | Aucune partie d'un anneau de focus n'est couverte, vérifié à chaque arrêt de tabulation atteint par le contrôle |
 | 2.4.13 Apparence du focus | Anneau de 3 px décalé de 2 px, au-dessus de 4,5:1 face au composant et à son fond |
 | 2.5.5 Taille de la cible (amélioré) | Chaque lien, bouton et contrôle mesure au moins 44 sur 44 pixels |
 | 2.5.6 Mécanismes de saisie simultanés | Clavier, pointeur et tactile fonctionnent ensemble; aucun n'est désactivé |
@@ -124,9 +124,9 @@ make check-aaa        # contraste rendu, cibles, redistribution, focus
 paire rendue. `check-aaa` va plus loin, car un jeton peut réussir isolément puis
 être peint sur un fond avec lequel il n'a jamais été associé : elle lit la
 couleur *calculée* de chaque passage de texte tel que le navigateur l'a dessiné,
-mesure chaque cible, redimensionne 8 pages sur 11 fenêtres en vérifiant
-l'absence de défilement latéral, et parcourt chaque page au clavier sur 7
-largeurs en testant chaque anneau de focus.
+mesure chaque cible, redimensionne chaque page sur une série de fenêtres en vérifiant
+l'absence de défilement latéral, et parcourt chaque page au clavier sur
+plusieurs largeurs en testant chaque anneau de focus.
 
 Le focus est vérifié par ordre de peinture plutôt que par chevauchement de
 rectangles, car les deux se contredisent : le lien d'évitement chevauche
@@ -144,8 +144,8 @@ le genre d'affirmation que cette page cherche à éviter.
 
 - **3.1.5 Niveau de lecture (AAA)** dépend de votre prose, pas du gabarit.
 - **2.4.9 Fonction du lien (lien seul, AAA)** dépend de vos intitulés. Lucid
-  nomme la destination dans sa propre navigation — « Configuration » plutôt que
-  « en savoir plus » — mais votre contenu vous appartient.
+  nomme la destination dans sa propre navigation (« Configuration » plutôt que
+  « en savoir plus »), mais votre contenu vous appartient.
 - **3.1.3 Mots inhabituels** et **3.1.4 Abréviations (AAA)** demandent des
   glossaires et des développements que seul un auteur peut fournir.
 - **1.2.x Alternatives aux médias** ne s'appliquent que si vous ajoutez de

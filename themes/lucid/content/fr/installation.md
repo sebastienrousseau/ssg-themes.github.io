@@ -40,11 +40,11 @@ footer_note: "Un thème de documentation pour Static Site Generator, publié sou
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT ou Apache-2.0."
 screenshot_alt: "Le thème de documentation Lucid : navigation latérale, colonne de lecture et sommaire de la page."
 translation_key: "install"
-title: "Installation — Lucid"
-description: "Installez le thème de documentation Lucid pour Static Site Generator et construisez le site en une commande."
+title: "Guide d'installation | thème de documentation Lucid"
+description: "Installez le thème de documentation Lucid pour Static Site Generator : copiez le dossier, réglez trois chemins et construisez en une commande."
 keywords: "installer thème lucid, configuration thème documentation ssg"
 eyebrow: "Démarrage"
-headline: "Installation"
+headline: "Installer Lucid"
 lead: "Copiez le thème dans votre site, indiquez sa configuration au générateur, puis construisez. Aucun paquet à installer, aucune étape de compilation propre au thème."
 toc_1: "Prérequis"
 toc_1_id: "prerequis"
@@ -60,8 +60,8 @@ prev_label: "Accueil"
 next_href: "/lucid/fr/configuration/"
 next_label: "Configuration"
 layout: "doc"
-label_theme_light: "Light"
-label_theme_dark: "Dark"
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
 ---
 
 ## Prérequis
@@ -91,7 +91,7 @@ Le thème apporte son propre `ssg.toml`. Trois clés suffisent à l'adapter :
 ## Construire le site
 
 ```bash
-ssg --config themes/lucid/ssg.toml
+ssg build -f themes/lucid/ssg.toml
 ```
 
 Le résultat est un site statique complet : aucun runtime, aucune exigence de serveur, et aucun JavaScript nécessaire à la lecture. Poursuivez avec [Configuration](/lucid/fr/configuration/).
