@@ -13,8 +13,8 @@ locale_path: "/blog/"
 base_path: "/blog/"
 en_current: ' aria-current="true"'
 fr_current: ""
-name: "Stablo"
-short_name: "ST"
+name: "Margelle"
+short_name: "MG"
 tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
 slug_about: "about"
@@ -33,9 +33,6 @@ label_theme_system: "System"
 label_light: "Light"
 label_dark: "Dark"
 label_crumbs: "Breadcrumb"
-label_pager: "Post"
-label_prev: "Previous"
-label_next: "Next"
 label_footer_nav: "Footer"
 label_sections: "Sections"
 nf_eyebrow: "404"
@@ -44,52 +41,73 @@ nf_lead: "The link may be old, or the post may have been renamed. The archive li
 nf_cta: "Back to the blog"
 footer_note: "An editorial magazine theme for Static Site Generator, published under MIT. The stories and contributors are fictional samples."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The Stablo home page: a centred wordmark between the page links and the reader controls, and large story cards with section labels, bylines and dates."
+screenshot_alt: "The Margelle home page: a featured story with a large photograph, a grid of the latest stories and topic tiles, under a centred wordmark."
 translation_key: "about"
-title: "About the magazine and its contributors | Stablo"
-description: "Meet the fictional Stablo magazine, its three sections and two contributors, and see how the theme lays out cards, sections and bylines."
+title: "About the magazine and its contributors | Margelle"
+description: "Meet the fictional Margelle magazine and see how the theme presents a story: featured cards, topics, author pages, a contents box and a newsletter form."
 keywords: "blog magazine theme, editorial blog, contributors"
 eyebrow: "The magazine"
-headline: "About the Stablo sample magazine"
+headline: "About the Margelle sample magazine"
 lead: "A small independent title about how magazines are made, written to fill an editorial theme with real stories."
 layout: "page"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
+nav_topics: "Topics"
+slug_topics: "topics"
+cur_topics: ""
+nav_authors: "Authors"
+slug_authors: "authors"
+cur_authors: ""
+label_subscribe: "Subscribe"
+label_follow: "Follow"
+label_rss: "RSS feed"
+label_atom: "Atom feed"
+label_by_email: "Email newsletter"
+nl_h: "New stories by email"
+nl_lead: "Get each new story in your inbox on the day it is published."
+nl_label: "Email address"
+nl_button: "Subscribe"
+nl_note: "Demo form: it sends nothing until you set your email provider’s address in newsletter_action."
+newsletter_action: "https://example.com/subscribe"
 ---
 
-**Stablo** is a fictional independent magazine, and this site is the demo
-that ships with the theme of the same name. It follows the people who make a
+**Margelle** is a fictional independent magazine, and this site is the demo
+that ships with the Blog theme. It follows the people who make a
 small print title: how many copies to order, how to give photographs room,
-and how to publish an issue in two languages.
+and how to publish an issue in two languages. The stories and both
+contributors are invented; replace them with your own.
 
-## Sections
+## Where to start
 
-Every story carries one section label, shown above its title on the cover
-and on the story page.
-
-| Section | What it covers |
-| --- | --- |
-| Publishing | Print runs, preorders, budgets and distribution |
-| Photography | Picture selection, cropping, captions and credits |
-| Editing | Commissioning, translation and proofreading |
-
-## Contributors
-
-Nora Lindqvist writes on publishing and photography. Inès Moreau edits the
-bilingual issues. Both are invented for the demo; replace them with your own
-bylines in each post's front matter.
+Browse the [three topics the magazine covers](/blog/topics/), meet
+[its two contributors](/blog/authors/), or read
+[every story in date order](/blog/archive/).
 
 ## How the theme presents a story
 
-The wordmark sits in the middle of the header, with the page links on its
-left and the language and colour controls on its right. The two lead stories open in large cards with a photograph; the next
-ones follow in a smaller grid. Each card links its section label to the
-archive and gives the author and the date. Story pages add breadcrumbs, a
-reading time and links to the previous and next story.
+The wordmark sits in the middle of the header and leads home, with the
+section links on its left and the language, search, colour and subscribe
+controls on its right. The home page opens on one featured story with a
+large photograph, then the latest stories, then the topics. A story without
+a photograph gets a typographic card rather than an empty frame.
+
+Story pages give the topic, a standfirst, the author and the reading time
+before the first paragraph. Each story lists its sections in an "On this
+page" box, which stays beside the text on wide screens. It ends with share
+links, a short author note and two more stories to read. Every page closes
+with a newsletter form and links to the RSS and Atom feeds.
+
+## Built for reading
+
+Story text is set in the system's serif typeface at about 19 pixels, in a
+column of 60 to 75 characters, so a story reads like a magazine page on a
+phone or a desktop. The theme loads no fonts, scripts or images from other
+sites. The share buttons are ordinary links: nothing is sent to a social
+network until a reader follows one.
 
 ## Checked at build time
 
 Every text colour reaches 7:1 against its background in light and dark
-schemes, and Stablo's borders and focus rings are held to 4.5:1 rather than
+schemes, and the theme's borders and focus rings are held to 4.5:1 rather than
 the 3:1 minimum. A browser test then measures the rendered pages for
 contrast, 44 pixel targets, reflow from 320 pixels and unobscured focus.

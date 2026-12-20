@@ -1,51 +1,96 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="wrap feature" aria-labelledby="feature-h">
-  <header class="magazine-intro">
-    <h1 id="feature-h">{{headline}}</h1>
+<div class="wrap home">
+  <div class="home-intro">
+    <h1 class="home-h">{{headline}}</h1>
     {{#if lead}}<p class="lead">{{lead}}</p>{{/if}}
-  </header>
-  <ul class="card-grid card-grid-2">
-    <li class="card card-lg">
-      <span class="card-media">
-        <img src="{{site_path}}images/city-640.webp" srcset="{{site_path}}images/city-320.webp 320w, {{site_path}}images/city-480.webp 480w, {{site_path}}images/city-640.webp 640w, {{site_path}}images/city-768.webp 768w, {{site_path}}images/city-960.webp 960w, {{site_path}}images/city.webp 1200w" sizes="(max-width: 45rem) 88vw, 40rem" width="1200" height="742" alt="{{city_alt}}" fetchpriority="high">
-      </span>
-      <p class="card-cat"><a href="{{locale_path}}{{slug_archive}}/">{{p1_cat}}</a></p>
-      <h2 class="card-h"><a href="{{p1_href}}">{{p1_title}}</a></h2>
-      <p class="card-meta">
-        <span class="card-author">{{p1_author}}</span>
-        <span class="card-sep" aria-hidden="true">&#183;</span>
-        <time datetime="{{p1_iso}}">{{p1_date}}</time>
-      </p>
-    </li>
-    <li class="card card-lg">
-      <span class="card-media">
-        <img src="{{site_path}}images/architecture-640.webp" srcset="{{site_path}}images/architecture-320.webp 320w, {{site_path}}images/architecture-480.webp 480w, {{site_path}}images/architecture-640.webp 640w, {{site_path}}images/architecture-768.webp 768w, {{site_path}}images/architecture-960.webp 960w, {{site_path}}images/architecture.webp 1200w" sizes="(max-width: 45rem) 88vw, 40rem" width="1200" height="801" alt="{{architecture_alt}}" loading="lazy" decoding="async">
-      </span>
-      <p class="card-cat"><a href="{{locale_path}}{{slug_archive}}/">{{p2_cat}}</a></p>
-      <h2 class="card-h"><a href="{{p2_href}}">{{p2_title}}</a></h2>
-      <p class="card-meta">
-        <span class="card-author">{{p2_author}}</span>
-        <span class="card-sep" aria-hidden="true">&#183;</span>
-        <time datetime="{{p2_iso}}">{{p2_date}}</time>
-      </p>
-    </li>
-  </ul>
-</section>
+  </div>
 
-<section class="wrap more" aria-labelledby="more-h">
-  <h2 id="more-h" class="section-h">{{more_h}}</h2>
-  <ul class="card-grid card-grid-3">
-    <li class="card">
-      <p class="card-cat"><a href="{{locale_path}}{{slug_archive}}/">{{p3_cat}}</a></p>
-      <h3 class="card-h card-h-sm"><a href="{{p3_href}}">{{p3_title}}</a></h3>
-      <p class="card-meta">
-        <span class="card-author">{{p3_author}}</span>
-        <span class="card-sep" aria-hidden="true">&#183;</span>
-        <time datetime="{{p3_iso}}">{{p3_date}}</time>
-      </p>
-    </li>
-  </ul>
-  <p class="more-cta"><a class="btn btn-secondary" href="{{locale_path}}{{slug_archive}}/">{{more_cta}}</a></p>
-</section>
+  <!-- The featured story. Its photograph is the largest element above the
+       fold on every viewport, so it alone is fetched eagerly at high
+       priority; every other image on the page waits for the scroll. -->
+  <section class="featured" aria-labelledby="featured-h">
+    <h2 class="kicker" id="featured-h">{{label_featured}}</h2>
+    <article class="feature-card">
+      <div class="feature-media">
+        <img src="{{site_path}}images/city-960.webp" srcset="{{site_path}}images/city-480.webp 480w, {{site_path}}images/city-640.webp 640w, {{site_path}}images/city-768.webp 768w, {{site_path}}images/city-960.webp 960w, {{site_path}}images/city.webp 1200w" sizes="(min-width: 64rem) 40rem, (min-width: 48rem) 58vw, calc(100vw - 2.5rem)" width="1200" height="742" alt="{{city_alt}}" fetchpriority="high" decoding="async">
+      </div>
+      <div class="feature-copy">
+        <p class="story-cat"><a href="{{p1_cat_href}}">{{p1_cat}}</a></p>
+        <h3 class="feature-h"><a class="story-link" href="{{p1_href}}">{{p1_title}}</a></h3>
+        <p class="feature-excerpt">{{p1_excerpt}}</p>
+        <div class="byline">
+          <span class="avatar" aria-hidden="true">{{p1_initials}}</span>
+          <p class="byline-text">
+            <a class="byline-name" href="{{p1_author_href}}">{{p1_author}}</a>
+            <span class="byline-meta"><time datetime="{{p1_iso}}">{{p1_date}}</time><span class="sep" aria-hidden="true">&#183;</span>{{p1_read}}</span>
+          </p>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="latest" aria-labelledby="latest-h">
+    <div class="section-head">
+      <h2 class="section-h" id="latest-h">{{latest_h}}</h2>
+      <a class="section-more" href="{{locale_path}}{{slug_archive}}/">{{more_cta}}</a>
+    </div>
+    <ul class="story-grid">
+      <li class="story-card reveal">
+        <div class="story-media">
+          <img src="{{site_path}}images/architecture-640.webp" srcset="{{site_path}}images/architecture-320.webp 320w, {{site_path}}images/architecture-480.webp 480w, {{site_path}}images/architecture-640.webp 640w, {{site_path}}images/architecture-768.webp 768w, {{site_path}}images/architecture-960.webp 960w" sizes="(min-width: 64rem) 33rem, (min-width: 48rem) 48vw, calc(100vw - 2.5rem)" width="1200" height="801" alt="{{architecture_alt}}" loading="lazy" decoding="async">
+        </div>
+        <p class="story-cat"><a href="{{p2_cat_href}}">{{p2_cat}}</a></p>
+        <h3 class="story-h"><a class="story-link" href="{{p2_href}}">{{p2_title}}</a></h3>
+        <p class="story-excerpt">{{p2_excerpt}}</p>
+        <div class="byline byline-sm">
+          <span class="avatar" aria-hidden="true">{{p2_initials}}</span>
+          <p class="byline-text">
+            <a class="byline-name" href="{{p2_author_href}}">{{p2_author}}</a>
+            <span class="byline-meta"><time datetime="{{p2_iso}}">{{p2_date}}</time><span class="sep" aria-hidden="true">&#183;</span>{{p2_read}}</span>
+          </p>
+        </div>
+      </li>
+      <!-- A story without a photograph is a typographic card, not a grey
+           placeholder: its opening line stands in for the picture. -->
+      <li class="story-card story-card-text reveal">
+        <p class="story-cat"><a href="{{p3_cat_href}}">{{p3_cat}}</a></p>
+        <h3 class="story-h"><a class="story-link" href="{{p3_href}}">{{p3_title}}</a></h3>
+        <p class="story-quote">{{p3_quote}}</p>
+        <p class="story-excerpt">{{p3_excerpt}}</p>
+        <div class="byline byline-sm">
+          <span class="avatar" aria-hidden="true">{{p3_initials}}</span>
+          <p class="byline-text">
+            <a class="byline-name" href="{{p3_author_href}}">{{p3_author}}</a>
+            <span class="byline-meta"><time datetime="{{p3_iso}}">{{p3_date}}</time><span class="sep" aria-hidden="true">&#183;</span>{{p3_read}}</span>
+          </p>
+        </div>
+      </li>
+    </ul>
+  </section>
+
+  <section class="topics" aria-labelledby="topics-h">
+    <div class="section-head">
+      <h2 class="section-h" id="topics-h">{{topics_h}}</h2>
+      <a class="section-more" href="{{locale_path}}{{slug_topics}}/">{{topics_cta}}</a>
+    </div>
+    <ul class="topic-grid">
+      <li class="topic-tile reveal">
+        <h3 class="topic-h"><a class="story-link" href="{{t1_href}}">{{t1_name}}</a></h3>
+        <p class="topic-desc">{{t1_desc}}</p>
+        <p class="topic-count">{{t1_count}}</p>
+      </li>
+      <li class="topic-tile reveal">
+        <h3 class="topic-h"><a class="story-link" href="{{t2_href}}">{{t2_name}}</a></h3>
+        <p class="topic-desc">{{t2_desc}}</p>
+        <p class="topic-count">{{t2_count}}</p>
+      </li>
+      <li class="topic-tile reveal">
+        <h3 class="topic-h"><a class="story-link" href="{{t3_href}}">{{t3_name}}</a></h3>
+        <p class="topic-desc">{{t3_desc}}</p>
+        <p class="topic-count">{{t3_count}}</p>
+      </li>
+    </ul>
+  </section>
+</div>
 {{/block}}

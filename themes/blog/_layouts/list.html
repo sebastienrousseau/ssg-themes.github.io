@@ -1,0 +1,40 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- Topic and author pages. The stories are listed in the page body, so a
+     site adds a story to a topic by adding one entry to that page. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "{{list_type}}",
+  "@id": "{{permalink}}#list",
+  "url": "{{permalink}}",
+  "name": "{{headline}}",
+  "description": "{{description}}",
+  "inLanguage": "{{language}}",
+  "isPartOf": { "@id": "{{site_url}}#blog" }{{#if person_name}},
+  "mainEntity": { "@type": "Person", "name": "{{person_name}}", "jobTitle": "{{person_role}}", "url": "{{permalink}}" }{{/if}}
+}
+</script>
+<section class="wrap listing">
+  <header class="listing-head">
+    <nav class="crumbs" aria-label="{{label_crumbs}}">
+      <ol>
+        <li><a href="{{locale_path}}">{{nav_home}}</a></li>
+        {{#if parent_href}}<li><a href="{{parent_href}}">{{parent_label}}</a></li>{{/if}}
+        <li><span aria-current="page">{{headline}}</span></li>
+      </ol>
+    </nav>
+    <div class="listing-intro">
+      {{#if person_initials}}<span class="avatar avatar-xl" aria-hidden="true">{{person_initials}}</span>{{/if}}
+      <div>
+        <p class="kicker">{{eyebrow}}</p>
+        <h1 class="page-h">{{headline}}</h1>
+        <p class="page-lead">{{lead}}</p>
+      </div>
+    </div>
+  </header>
+  <div class="story-list">
+    {{!content}}
+  </div>
+</section>
+{{/block}}

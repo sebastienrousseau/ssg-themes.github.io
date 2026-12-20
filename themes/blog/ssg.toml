@@ -1,6 +1,6 @@
-site_name = "Stablo"
+site_name = "Margelle"
 site_title = "Blog: an editorial magazine and blog theme for SSG"
-site_description = "An airy editorial blog theme for SSG: a centred wordmark between the page links and the reader controls, large featured cards, category labels and author bylines. Every colour pair is verified at WCAG AAA in CI."
+site_description = "An editorial blog theme for SSG: a featured story, a latest-story grid, topic and author pages, a contents box, share links, related stories and a newsletter form, with serif long-form typography. Every colour pair is verified at WCAG AAA in CI."
 base_url = "https://example.com"
 language = "en-GB"
 

@@ -13,8 +13,8 @@ locale_path: "/blog/"
 base_path: "/blog/"
 en_current: ' aria-current="true"'
 fr_current: ""
-name: "Stablo"
-short_name: "ST"
+name: "Margelle"
+short_name: "MG"
 tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
 slug_about: "about"
@@ -33,9 +33,6 @@ label_theme_system: "System"
 label_light: "Light"
 label_dark: "Dark"
 label_crumbs: "Breadcrumb"
-label_pager: "Post"
-label_prev: "Previous"
-label_next: "Next"
 label_footer_nav: "Footer"
 label_sections: "Sections"
 nf_eyebrow: "404"
@@ -44,21 +41,53 @@ nf_lead: "The link may be old, or the post may have been renamed. The archive li
 nf_cta: "Back to the blog"
 footer_note: "An editorial magazine theme for Static Site Generator, published under MIT. The stories and contributors are fictional samples."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The Stablo home page: a centred wordmark between the page links and the reader controls, and large story cards with section labels, bylines and dates."
+screenshot_alt: "The Margelle home page: a featured story with a large photograph, a grid of the latest stories and topic tiles, under a centred wordmark."
 translation_key: "archive"
-title: "Story archive by section and date | Stablo"
-description: "Browse Stablo’s sample magazine archive for articles on publishing, editorial photography and bilingual production."
-keywords: "stablo archive, magazine stories"
+title: "Story archive by section and date | Margelle"
+description: "Browse Margelle’s sample magazine archive for articles on publishing, editorial photography and bilingual production."
+keywords: "margelle archive, magazine stories"
 eyebrow: "Archive"
 headline: "All stories from the magazine"
 lead: "Every story so far, newest first, with its section and author."
-layout: "page"
+layout: "list"
 label_theme_light: "Light"
 label_theme_dark: "Dark"
+nav_topics: "Topics"
+slug_topics: "topics"
+cur_topics: ""
+nav_authors: "Authors"
+slug_authors: "authors"
+cur_authors: ""
+label_subscribe: "Subscribe"
+label_follow: "Follow"
+label_rss: "RSS feed"
+label_atom: "Atom feed"
+label_by_email: "Email newsletter"
+nl_h: "New stories by email"
+nl_lead: "Get each new story in your inbox on the day it is published."
+nl_label: "Email address"
+nl_button: "Subscribe"
+nl_note: "Demo form: it sends nothing until you set your email provider’s address in newsletter_action."
+newsletter_action: "https://example.com/subscribe"
+list_type: "CollectionPage"
 ---
 
-| Story | Section | Author | Date |
-| --- | --- | --- | --- |
-| [Plan a print run with real orders](/blog/posts/plan-a-print-run-from-orders/) | Publishing | Nora Lindqvist | 21 August 2026 |
-| [Give a magazine’s photographs room](/blog/posts/give-photographs-room/) | Photography | Nora Lindqvist | 12 August 2026 |
-| [Publish one issue in two languages](/blog/posts/one-issue-two-languages/) | Editing | Inès Moreau | 3 August 2026 |
+## August 2026
+
+### [Plan a print run with real orders](/blog/posts/plan-a-print-run-from-orders/)
+
+Publishing · Nora Lindqvist · 21 August 2026 · 2 min read
+
+Use preorders, shop orders and full quotes to choose a print run that fits a small magazine’s real readers.
+
+### [Give a magazine’s photographs room](/blog/posts/give-photographs-room/)
+
+Photography · Nora Lindqvist · 12 August 2026 · 2 min read
+
+Use image selection, captions and cropping to tell an editorial story in print or on a narrow screen.
+
+### [Publish one issue in two languages](/blog/posts/one-issue-two-languages/)
+
+Editing · Inès Moreau · 3 August 2026 · 2 min read
+
+Set up translation, captions and editorial review before publishing a bilingual magazine issue.
