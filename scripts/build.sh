@@ -93,9 +93,18 @@ publish_missing_layout_assets() {
 
 # Pages renamed inside a theme, as old:new paths under public/. Their old
 # URLs were deployed, so each keeps a stub that sends readers on. Blog's
-# posts had Quill's slugs until 2026-12-20.
+# posts had Quill's slugs, and Manual's guide a laptop-setup layout, until
+# 2026-12-20.
 PAGE_REDIRECTS=(
   blog/posts/the-cost-of-a-sticky-header:blog/posts/give-photographs-room
+  manual/guide/introduction:manual/start
+  manual/guide/requirements:manual/start/install
+  manual/guide/prepare:manual/start/install
+  manual/guide/install:manual/start/install
+  manual/guide/configure:manual/guides
+  manual/guide/troubleshooting:manual/guides/troubleshoot
+  manual/scripts/overview:manual/reference
+  manual/scripts/setup:manual/reference/commands
   blog/posts/writing-for-two-languages:blog/posts/one-issue-two-languages
   blog/posts/measuring-instead-of-claiming:blog/posts/plan-a-print-run-from-orders
   blog/fr/posts/le-cout-d-un-en-tete-fixe:blog/fr/posts/donner-de-la-place-aux-photos
