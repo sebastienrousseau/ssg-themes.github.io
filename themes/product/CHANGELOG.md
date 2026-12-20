@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.1.0 - 2026-12-20
+
+- Reworked as a physical product launch theme: product hero with two
+  actions, sticky scroll highlights, specs as benefits in a bento grid,
+  finish picker, model line-up, sustainability and footnotes.
+- Added tech specs, compare and pre-order pages in English and French.
+- Replaced the wall-mounted bicycle photograph with an SVG drawing of the
+  sample bike that the finish picker recolours.
+
 ## 1.0.0 — 2026-09-13
 
 - Initial Cadence theme.

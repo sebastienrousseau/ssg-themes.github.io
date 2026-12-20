@@ -1,11 +1,51 @@
 # Product
 
-Product is a performance-cycling theme for Static Site Generator. It pairs
-two riding photographs with a CSS glow, oversized type, a three-bike range
-with one key figure each and a fitting call, in English and French. The
-maker, bikes and figures are fictional sample content.
+Product is a launch page theme for a physical product, built for Static
+Site Generator and laid out the way hardware makers present a new device:
+the product, its name and two actions first, then one claim per section.
+The demonstration launches the Tessaro Aero R1, a fictional road bike, in
+English and French. The maker, models, prices, dates and specifications
+are sample content.
 
 ![Product screenshot](images/screenshot.png)
+
+## Pages
+
+- **Overview**: a hero with the product drawing, tagline, Pre-order and
+  Explore actions and a sample price; highlights where the drawing stays in
+  place while captions scroll past and bring each part forward; a bento of
+  specifications written as benefits; a finish picker; a night-road
+  photograph; the three-model line-up; sustainability commitments; a
+  closing call; footnotes that label the sample figures.
+- **Tech specs** (`specs.md`): label and value rows written in Markdown,
+  with a sizes and geometry table and an In the box list.
+- **Compare** (`compare.md`): the three models side by side, as a Markdown
+  table under drawings in each model's finish.
+- **Pre-order** (`buy.md`): model, finish and size choices, contact
+  fields, a total for the chosen model and a Questions? Answers. list.
+- **Support** (`contact.md`) and **About this theme** (`about.md`).
+
+## How the interactive parts degrade
+
+- The finish picker and the buy page choices are radio buttons. CSS
+  repaints the drawing with `:has()`; every swatch carries its name, so
+  colour is never the only cue. With no script the picker still works.
+- The highlights captions rise and fade with a CSS scroll-driven animation
+  (transform and opacity only) where the browser supports it and the
+  reader has not asked for reduced motion. A small script brings forward
+  the part each caption describes; without it the whole drawing stays lit.
+- The header is opaque by default and turns translucent only inside
+  `@supports (backdrop-filter)`, and turns solid again under
+  `prefers-reduced-transparency`.
+
+## Replacing the product
+
+The bike is one SVG symbol in `_layouts/partials/bike.html`, drawn once per
+page and reused with `<use>`. Its parts are grouped as `bk-frame`,
+`bk-cockpit`, `bk-wheels` and `bk-drive`, which the highlights steps name
+in `data-part`. Replace the symbol with your own product drawing, or swap
+the `<svg>` elements in the layouts for product photographs. Finish
+colours are the `--fin-*` custom properties in `styles.css`.
 
 ## Build
 

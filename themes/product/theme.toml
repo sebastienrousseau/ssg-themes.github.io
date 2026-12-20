@@ -1,11 +1,11 @@
 name = "Product"
 license = "MIT"
 licenselink = "https://opensource.org/license/mit"
-description = "Performance cycling theme with cinematic type, riding photography and technical detail."
+description = "Physical product launch theme: a product hero with two actions, sticky scroll highlights, specs turned into benefits, a finish picker, a compare table, tech specs and a pre-order page."
 homepage = "https://themes.static-site-generator.com/product/"
 demosite = "https://themes.static-site-generator.com/product/"
-tags = ["marketing", "cycling", "sports", "accessible", "responsive"]
-features = ["dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "responsive navigation"]
+tags = ["marketing", "product-launch", "hardware", "accessible", "responsive"]
+features = ["dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "responsive navigation", "scroll highlights with reduced-motion fallback", "finish picker without script"]
 min_version = "0.0.56"
 
 [author]
