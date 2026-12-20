@@ -1,5 +1,14 @@
 {{#extends "base"}}
 {{#block "main"}}
+{{#if nav_1_label}}
+<!-- With the club bar on (`nav_1_label`), the bar carries the crest, so
+     the masthead is the page's own eyebrow, title and lead. -->
+<div class="container masthead masthead-club">
+  <p class="eyebrow">{{subtitle}}</p>
+  <h1>{{headline}}</h1>
+  <p class="lead">{{lead}}</p>
+</div>
+{{else}}
 <div class="container masthead">
   <figure class="brand">
     <a href="{{site_path}}" rel="home" aria-label="{{#if brand_mark}}{{brand_mark}}, {{/if}}{{brand_name}} home">
@@ -19,10 +28,17 @@
   <p class="subtitle"><em>{{subtitle}}</em></p>
   <p class="lead">{{lead}}</p>
 </div>
+{{/if}}
 
 <article class="container prose">
+  {{#if banner_url}}
+  <!-- `banner_url` is a CDN path stem; the layout adds the -640, -1200
+       and -1920 WebP widths. Photographs are 3:1. -->
+  <img class="banner" src="{{banner_url}}-1200.webp" srcset="{{banner_url}}-640.webp 640w, {{banner_url}}-1200.webp 1200w, {{banner_url}}-1920.webp 1920w" sizes="(min-width: 68rem) 1068px, calc(100vw - 2.5rem)" width="1920" height="640" alt="{{banner_alt}}" fetchpriority="high" decoding="async" />
+  {{else}}
   {{#if banner}}
   <img class="banner" src="{{site_path}}assets/images/backgrounds/{{banner}}-1600.webp" srcset="{{site_path}}assets/images/backgrounds/{{banner}}-800.webp 800w, {{site_path}}assets/images/backgrounds/{{banner}}-1600.webp 1600w" sizes="(min-width: 79.2rem) 76rem, 96vw" width="1600" height="533" alt="{{banner_alt}}" fetchpriority="high" decoding="async" />
+  {{/if}}
   {{/if}}
   {{!content}}
 </article>

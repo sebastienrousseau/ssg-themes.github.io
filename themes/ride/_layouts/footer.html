@@ -1,5 +1,48 @@
 <footer class="site-footer">
   <div class="container">
+    {{#if footer_columns}}
+    <!-- Link columns for the theme's page set (`footer_columns`): a site
+         that turns them on publishes these addresses. Without the key the
+         footer is the policy line below, as before. -->
+    <div class="footer-columns">
+      <nav aria-labelledby="footer-ride">
+        <h2 id="footer-ride">Ride</h2>
+        <ul>
+          <li><a href="{{site_path}}rides/">Ride calendar</a></li>
+          <li><a href="{{site_path}}training-plans/">Training plans</a></li>
+          <li><a href="{{site_path}}workout-routines/">Workout routines</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-club">
+        <h2 id="footer-club">Club</h2>
+        <ul>
+          <li><a href="{{site_path}}membership/">Membership</a></li>
+          <li><a href="{{site_path}}about/">About the club</a></li>
+          <li><a href="{{site_path}}news/">News and results</a></li>
+          <li><a href="{{site_path}}sponsors/">Sponsors</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-help">
+        <h2 id="footer-help">Help</h2>
+        <ul>
+          <li><a href="{{site_path}}safety/">Safety on club rides</a></li>
+          <li><a href="{{site_path}}kit/">Kit list</a></li>
+          <li><a href="{{site_path}}contact/">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-legal">
+        <h2 id="footer-legal">Legal</h2>
+        <ul>
+          <li><a href="{{site_path}}terms/">Terms and Conditions</a></li>
+          <li><a href="{{site_path}}privacy/">Privacy Policy and Disclaimer</a></li>
+          <li><a href="{{site_path}}cookies/">Cookie Policy</a></li>
+        </ul>
+      </nav>
+    </div>
+    {{#if footer_note}}
+    <p class="footer-note">{{!footer_note}}</p>
+    {{/if}}
+    {{else}}
     {{#if footer_note}}
     <p class="footer-note">{{!footer_note}}</p>
     {{/if}}
@@ -10,6 +53,7 @@
         <li><a href="{{site_path}}cookies/">Cookie Policy</a></li>
       </ul>
     </nav>
+    {{/if}}
     <p class="footer-credit">Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a>.</p>
   </div>
 </footer>
