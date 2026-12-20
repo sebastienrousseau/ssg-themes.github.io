@@ -1,5 +1,5 @@
 ---
-name: "Covenant"
+name: "Thornfield"
 short_name: "CO"
 title: "About the theme | Investment private equity theme"
 description: "What the Investment private equity theme is for, how its black, ivory and red grid works, and how it keeps performance figures honest."
@@ -17,16 +17,16 @@ form_origin: "https://example.com"
 theme_style: "style-investment"
 theme_colour: "#090909"
 brand_mark: "C"
-footer_note: "Patient ownership, operational discipline and accountable partnership. Covenant Capital is a fictional firm; nothing here is investment advice."
+footer_note: "Patient ownership, operational discipline and accountable partnership. Thornfield Capital is a fictional firm; nothing here is investment advice."
 cta_primary: "Speak with the team"
-eyebrow: "About Covenant"
+eyebrow: "About the theme"
 headline: "Conviction deserves context."
-lead: "Covenant brings a disciplined editorial system to investment stories, operating capabilities and disclosures."
+lead: "The Investment theme brings a disciplined editorial system to investment stories, operating capabilities and disclosures."
 locale_path: "/investment/"
 base_path: "/investment/"
 en_current: ' aria-current="true"'
 fr_current: ""
-label_home: "Covenant home"
+label_home: "Thornfield home"
 label_menu: "Menu"
 label_nav: "Primary"
 label_langs: "Language"
@@ -49,7 +49,7 @@ label_skip: "Skip to main content"
 translation_key: "about"
 ---
 
-## What Covenant is for
+## What the theme is for
 
 Investment is a website theme for private equity, infrastructure and other
 private capital firms. The home page sets out the firm's profile and four key
@@ -78,6 +78,6 @@ gates on every build.
 
 ## The sample firm
 
-Covenant Capital, its fund, its portfolio companies, figures and quotes are
+Thornfield Capital, its fund, its portfolio companies, figures and quotes are
 invented for this demonstration. Replace them with your own approved
 disclosures before you publish.
