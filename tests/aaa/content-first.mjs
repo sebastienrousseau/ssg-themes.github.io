@@ -17,7 +17,8 @@
 //               (opacity, visibility) and are not covered: elementFromPoint
 //               at each one's centre lands on it
 //   type        paragraphs of body copy in <main> (8+ words) are at least
-//               16px with a line height of at least 1.5
+//               16px with a line height of at least 1.5 (1.3 for
+//               display-size leads of 20px and up)
 //   overlay     no fixed or sticky element larger than 25% of the viewport
 //               sits over the copy column (a popup, a consent wall, a tall
 //               sticky band)
@@ -147,9 +148,12 @@ function checkType({ h, main }) {
     const size = parseFloat(cs.fontSize);
     const ratio = (cs.lineHeight === 'normal' ? size * 1.2 : parseFloat(cs.lineHeight)) / size;
     const key = `${h.describe(p)} ${size}px/${ratio.toFixed(2)}`;
-    if ((size >= 15.95 && ratio >= 1.495) || seen.has(key) || seen.size >= 3) continue;
+    // Body copy needs 1.5; display-size leads (20px and up) read best a
+    // little tighter, so they need 1.3. Nothing below 16px passes.
+    const minRatio = size >= 19.95 ? 1.295 : 1.495;
+    if ((size >= 15.95 && ratio >= minRatio) || seen.has(key) || seen.size >= 3) continue;
     seen.add(key);
-    out.push(['type', `${key} (min 16px/1.5)`]);
+    out.push(['type', `${key} (min 16px/1.5, or 1.3 at 20px and up)`]);
   }
   return out;
 }
