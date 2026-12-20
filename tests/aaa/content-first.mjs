@@ -51,7 +51,7 @@ export const CONTENT_PENDING = new Set([
   '(gallery)', 'academic', 'accounting', 'advisor', 'ai', 'app', 'audio', 'banking',
   'blog', 'club', 'consulting', 'dashboard', 'data', 'ecommerce',
   'font', 'generator', 'ide', 'investment', 'opensource', 'payments',
-  'platform', 'portfolio', 'product', 'research', 'saas', 'security',
+  'platform', 'portfolio', 'product', 'research', 'saas',
   'specification',
 ]);
 const VIEWPORTS = [

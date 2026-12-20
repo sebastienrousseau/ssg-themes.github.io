@@ -72,9 +72,7 @@ search_count: "{n} résultats trouvés"
 ---
 ## La vie d'une commande
 
-Vous tapez une commande sur votre ordinateur. Security demande au serveur
-un défi à usage unique, votre clé de sécurité le signe dès que vous la
-touchez, et la requête signée part vers le serveur par SSH.
+Vous tapez une commande sur votre ordinateur. Security demande au serveur un défi à usage unique. Votre clé de sécurité le signe dès que vous la touchez. La requête signée part ensuite vers le serveur par SSH.
 
 ```sh
 security mon-serveur "uptime"
@@ -83,13 +81,10 @@ security mon-serveur "uptime"
 ## Le modèle de sécurité
 
 Le serveur confie chaque session à un vérificateur avant toute exécution.
-Le vérificateur contrôle la signature au regard des clés qu'il connaît,
-refuse un défi qu'il a déjà vu et refuse une requête signée pour un autre
-site.
+Le vérificateur compare la signature aux clés qu'il connaît. Il refuse un défi déjà vu, et toute requête signée pour un autre site.
 
 ## Algorithmes
 
 Les signatures reposent sur les algorithmes que prend en charge votre clé
-de sécurité. Les requêtes sont chiffrées avant de quitter votre
-ordinateur. Les notes de version indiquent ce qui est post-quantique
+de sécurité. Security chiffre chaque requête avant qu'elle ne quitte votre ordinateur. Les notes de version indiquent ce qui est post-quantique
 aujourd'hui et ce qui ne l'est pas encore.
