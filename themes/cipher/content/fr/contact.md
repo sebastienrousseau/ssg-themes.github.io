@@ -1,6 +1,6 @@
 ---
 name: "Cipher"
-title: "Contact | Cipher"
+title: "Contacter Cipher | Licences, aide et signalements"
 description: "Écrivez à l’équipe Cipher au sujet des licences d’équipe, de l’outil en ligne de commande ou d’un défaut constaté dans le tirage ou le calcul."
 keywords: "contact Cipher, licence d’équipe, signaler un défaut"
 author: "Cipher"
