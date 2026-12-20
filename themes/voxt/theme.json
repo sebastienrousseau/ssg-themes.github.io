@@ -7,7 +7,7 @@
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
-  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "homepage": "https://themes.static-site-generator.com/voxt/",
   "demosite": "https://themes.static-site-generator.com/voxt/",
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",

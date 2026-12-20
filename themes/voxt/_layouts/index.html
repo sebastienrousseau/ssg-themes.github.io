@@ -3,14 +3,14 @@
 <section id="hero" class="hero-section">
   <div class="container hero-container text-center">
     <div class="pill-badge">
-      <span class="pill-tag">NEW</span>
-      <span class="pill-text">v0.0.4 Unified Release · TMUX IDE · MCP Agent · Worktrees</span>
+      <span class="pill-tag">{{pill_tag}}</span>
+      <span class="pill-text">{{pill_text}}</span>
     </div>
     <h1 class="hero-title">{{headline}}</h1>
     <p class="hero-lead">{{lead}}</p>
     <div class="hero-cta-group">
-      <a class="btn btn-primary btn-lg" href="#quickstart">Quick Start</a>
-      <a class="btn btn-secondary btn-lg" href="https://github.com/sebastienrousseau/{{name}}" target="_blank" rel="noopener">Star on GitHub</a>
+      <a class="btn btn-primary btn-lg" href="#quickstart">{{cta_quickstart}}</a>
+      <a class="btn btn-secondary btn-lg" href="https://github.com/sebastienrousseau/{{name}}" target="_blank" rel="noopener">{{cta_github}}</a>
     </div>
 
     <figure class="hero-photo">
@@ -18,7 +18,7 @@
     </figure>
 
     <!-- Authentic 4-Pane TMUX IDE Terminal Grid -->
-    <figure id="ai-ide" class="terminal-preview-card" aria-label="4-Pane TMUX IDE Grid Preview">
+    <figure id="ai-ide" class="terminal-preview-card" aria-label="{{label_ide_preview}}">
       <figcaption class="terminal-header">
         <div class="window-dots">
           <span class="dot dot-red" aria-hidden="true"></span>
@@ -62,7 +62,7 @@
               <span class="pane-title">2: Neovim (LSP)</span>
               <span class="pane-file">src/lib.rs</span>
             </div>
-            <div class="pane-content editor-content" tabindex="0" role="region" aria-label="Neovim Code Editor">
+            <div class="pane-content editor-content" tabindex="0" role="region" aria-label="{{label_editor}}">
               <pre class="editor-code font-mono"><code><span class="code-comment">// src/lib.rs · Rust 1.85 Edition 2024 · Async Streams</span>
 <span class="code-kw">pub async fn</span> <span class="code-fn">process_stream</span>&lt;S&gt;(<span class="code-kw">mut</span> stream: S) -&gt; <span class="code-type">Result</span>&lt;<span class="code-type">Metrics</span>, <span class="code-type">Error</span>&gt;
 <span class="code-kw">where</span>
@@ -83,7 +83,7 @@
               <span class="pane-title">3: Shell / Tests</span>
               <span class="pane-badge">idle</span>
             </div>
-            <div class="pane-content terminal-content font-mono" tabindex="0" role="region" aria-label="Integrated Terminal">
+            <div class="pane-content terminal-content font-mono" tabindex="0" role="region" aria-label="{{label_terminal}}">
 <div class="cli-line"><span class="mcp-tl-ps">$ </span>cargo test --all-targets &amp;&amp; cargo clippy -- -D warnings</div>
 <div class="cli-out">   Compiling rustdev v0.0.4 (/work) · 12 tests passed</div>
 <div class="cli-out cli-ok">test result: ok. 12 passed; 0 failed; 0 warnings</div>
@@ -97,7 +97,7 @@
             <span class="pane-title">4: Claude Code</span>
             <span class="pane-badge ai-badge">MCP Agent</span>
           </div>
-          <div class="pane-content ai-content font-mono" tabindex="0" role="region" aria-label="AI Agent Panel">
+          <div class="pane-content ai-content font-mono" tabindex="0" role="region" aria-label="{{label_agent}}">
 <div class="ai-prompt"><span class="ai-sym">&gt;</span> Claude Code (MCP)</div>
 <div class="ai-tool">⏺ Tool: rust-analyzer.diagnostics()</div>
 <div class="ai-res">✓ Send + Sync thread bounds verified</div>

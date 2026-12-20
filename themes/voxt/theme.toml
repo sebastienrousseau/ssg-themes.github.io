@@ -2,8 +2,8 @@
 name = "Voxt"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Modern single-page developer and product showcase theme: dark/light mode tokens, hero preview dock, feature grids, and zero third-party scripts."
-homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+description = "Single-page product theme for a developer and AI tool: a hero with a four-pane terminal IDE preview, feature cards, a quick start, a comparison table, security cards and an FAQ, in English and French, with light and dark modes and no third-party requests."
+homepage = "https://themes.static-site-generator.com/voxt/"
 demosite = "https://themes.static-site-generator.com/voxt/"
 
 min_version = "0.0.50"
@@ -13,4 +13,4 @@ features = ["dark-mode", "search", "rss", "json-ld", "wcag-aa", "no-build-step",
 
 [[authors]]
 name = "SSG Theme Suite"
-homepage = "https://github.com/sebastienrousseau"
+homepage = "https://themes.static-site-generator.com/voxt/"

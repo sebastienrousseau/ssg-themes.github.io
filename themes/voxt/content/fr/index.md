@@ -1,13 +1,13 @@
 ---
 form_origin: "https://example.com"
 layout: index
-title: "Voxt — vitrine une page pour développeurs et IA"
-description: "Environnements de développement IA portables et jetables : IDE TMUX à quatre volets, agents MCP et démarrage en moins de 500 ms."
+title: "Voxt | Environnements de dev IA jetables pour SSG"
+description: "Environnements de développement IA portables et jetables : IDE TMUX à quatre volets, agents MCP et worktrees Git appariés."
 eyebrow: "Outils de développement et IA"
 author: "SSG Theme Suite"
 name: Voxt
 headline: "Des environnements de développement IA portables et jetables"
-lead: "Des conteneurs de développement ultra-performants : IDE TMUX à quatre volets, agents Model Context Protocol (MCP) en stdio, appariement des worktrees Git et démarrage en moins de 500 ms."
+lead: "Des conteneurs de développement avec un IDE TMUX à quatre volets, des agents Model Context Protocol (MCP) en stdio, des worktrees Git appariés et des dotfiles intégrés dès la construction de l’image."
 language: "fr-FR"
 logo_alt: "Logo de l'environnement de conteneurs Voxt"
 light_trace_alt: "Traînées lumineuses circulaires bleues et magenta tracées sur un fond noir"
@@ -43,6 +43,19 @@ nav_security: "Sécurité"
 nav_faq: "FAQ"
 cta_primary: "Commencer"
 translation_key: "home"
+label_skip: "Aller au contenu principal"
+footer_desc: "Des environnements de développement IA portables et jetables, issus de la suite Hyperbox."
+footer_copy: "Double licence Apache 2.0 et MIT."
+footer_credit: "Conçu à Londres. Construit avec"
+label_and: "et"
+pill_tag: "Nouveau"
+pill_text: "Version 0.0.4 · IDE TMUX · agent MCP · worktrees"
+cta_quickstart: "Démarrage rapide"
+cta_github: "Suivre sur GitHub"
+label_ide_preview: "Aperçu de l’IDE TMUX à quatre volets"
+label_editor: "Éditeur de code Neovim"
+label_terminal: "Terminal intégré"
+label_agent: "Volet de l’agent IA"
 ---
 
 <section id="overview" class="section">
@@ -187,7 +200,7 @@ make mosh</code></pre>
       </div>
       <div class="card">
         <h3>Intégration continue hermétique et analyse statique</h3>
-        <p>Couverture unitaire complète avec Bats, analyse ShellCheck, audit OCI Hadolint et détection de vulnérabilités Trivy.</p>
+        <p>Tests unitaires avec Bats, analyse ShellCheck, audit OCI Hadolint et détection de vulnérabilités Trivy.</p>
       </div>
     </div>
   </div>
@@ -198,8 +211,8 @@ make mosh</code></pre>
     <h2 class="section-title text-center">Questions fréquentes</h2>
     <div class="faq-stack">
       <div class="card">
-        <h3>Quel est le temps de démarrage ?</h3>
-        <p>Moins de 500 millisecondes. Les dotfiles et les greffons sont intégrés à la construction de l’image, ce qui garantit un lancement immédiat sans réseau.</p>
+        <h3>En combien de temps un conteneur démarre-t-il ?</h3>
+        <p>Rapidement : les dotfiles et les greffons sont intégrés à l’image dès sa construction, si bien qu’un lancement ne télécharge rien sur le réseau.</p>
       </div>
       <div class="card">
         <h3>Puis-je personnaliser les dotfiles ?</h3>
