@@ -36,10 +36,10 @@ Ajoutez ensuite `content/de/` avec un fichier par page. Les pages qui partagent 
 La couleur est déclarée une seule fois, en propriétés personnalisées, et nulle part ailleurs :
 
 ```css
---ink: #0f172a;      /* texte courant   */
---ink-soft: #334155; /* texte secondaire */
---accent: #5b1f99;   /* liens, boutons  */
---band: #0f172a;     /* bandeaux marine */
+--ink: #1d1d1f;      /* texte courant    */
+--ink-soft: #3a3a3c; /* texte secondaire */
+--accent: #4a2fbd;   /* liens, boutons   */
+--surface: #f5f5f7;  /* tuiles et code   */
 ```
 
 Chaque paire est vérifiée en intégration continue : un jeton qui échoue au contraste fait échouer la construction. Les seuils sont détaillés dans [Accessibilité](/docs/fr/accessibilite/).

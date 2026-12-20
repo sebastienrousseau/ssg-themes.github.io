@@ -1,39 +1,19 @@
 {{#extends "base"}}
 {{#block "main"}}
-<section class="band-hero" aria-labelledby="hero-h">
-  <div class="lu-wide hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow"><a class="pill pill-band" href="{{locale_path}}{{slug_changes}}/">{{version_label}}</a> {{eyebrow}}</p>
-      <h1 id="hero-h" class="hero-h">{{headline}}</h1>
-      <p class="hero-lead">{{lead}}</p>
-      <p class="hero-actions">
-        <a class="btn btn-primary" href="{{locale_path}}{{slug_install}}/">{{cta_primary}}</a>
-        <a class="btn btn-quiet" href="{{locale_path}}{{slug_api}}/">{{cta_secondary}}</a>
-      </p>
-      <p class="hero-meta">{{hero_meta}}</p>
-      <p class="hero-hint"><kbd>/</kbd> {{hero_hint}}</p>
+<section class="hero" aria-labelledby="hero-h">
+  <div class="lu-wide hero-in">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1 id="hero-h" class="hero-h">{{headline}}</h1>
+    <p class="hero-lead">{{lead}}</p>
+    <p class="hero-actions">
+      <a class="btn btn-primary" href="{{locale_path}}{{slug_install}}/">{{cta_primary}}</a>
+      <a class="more" href="{{locale_path}}{{slug_api}}/">{{cta_secondary}}</a>
+    </p>
+    <div class="term hero-term">
+      <p class="term-bar"><span class="term-title">{{term_title}}</span></p>
+      <pre class="term-body" tabindex="0" role="group" aria-label="{{term_title}}"><code>{{term_code}}</code></pre>
     </div>
-    <figure class="console" aria-label="{{con_label}}">
-      <figcaption class="console-cap"><span class="method method-get">GET</span> <code>/v1/search</code> <span class="pill pill-band">{{sample_badge}}</span></figcaption>
-      <div class="tabs console-tabs" data-tabs>
-        <div class="tab-panel">
-          <p class="tab-label">{{con_tab_1}}</p>
-          <pre class="code" tabindex="0" role="group" aria-label="{{con_tab_1}}"><code>{{con_code_1}}</code></pre>
-        </div>
-        <div class="tab-panel">
-          <p class="tab-label">{{con_tab_2}}</p>
-          <pre class="code" tabindex="0" role="group" aria-label="{{con_tab_2}}"><code>{{con_code_2}}</code></pre>
-        </div>
-        <div class="tab-panel">
-          <p class="tab-label">{{con_tab_3}}</p>
-          <pre class="code" tabindex="0" role="group" aria-label="{{con_tab_3}}"><code>{{con_code_3}}</code></pre>
-        </div>
-      </div>
-      <div class="console-res">
-        <p class="term-bar"><span class="term-title">{{con_res}}</span></p>
-        <pre class="code" tabindex="0" role="group" aria-label="{{con_res}}"><code>{{con_response}}</code></pre>
-      </div>
-    </figure>
+    <p class="hero-meta">{{hero_meta}}</p>
   </div>
 </section>
 
@@ -41,56 +21,46 @@
   <div class="lu-wide">
     <h2 id="topics-h" class="band-h">{{topics_h}}</h2>
     <p class="band-lead">{{topics_lead}}</p>
-    <ul class="bento">
-      <li class="topic topic-lead">
-        <a class="topic-link" href="{{locale_path}}{{slug_install}}/">
+    <ul class="topics">
+      <li>
+        <a class="topic" href="{{locale_path}}{{slug_install}}/">
           <span class="topic-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></span>
-          <span class="topic-kind">{{t1_kind}}</span>
-          <span class="topic-h">{{t1_h}}</span>
+          <span class="topic-h">{{t1_kind}}</span>
           <span class="topic-p">{{t1_body}}</span>
         </a>
-        <div class="term">
-          <p class="term-bar"><span class="term-title">{{term_title}}</span></p>
-          <pre class="term-body" tabindex="0" role="group" aria-label="{{term_title}}"><code>{{term_code}}</code></pre>
-        </div>
       </li>
-      <li class="topic">
-        <a class="topic-link" href="{{locale_path}}{{slug_config}}/">
+      <li>
+        <a class="topic" href="{{locale_path}}{{slug_config}}/">
           <span class="topic-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span>
-          <span class="topic-kind">{{t2_kind}}</span>
-          <span class="topic-h">{{t2_h}}</span>
+          <span class="topic-h">{{t2_kind}}</span>
           <span class="topic-p">{{t2_body}}</span>
         </a>
       </li>
-      <li class="topic">
-        <a class="topic-link" href="{{locale_path}}{{slug_search}}/">
+      <li>
+        <a class="topic" href="{{locale_path}}{{slug_search}}/">
           <span class="topic-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.5 6C5.5 7.1 6.4 8 7.5 8C8.6 8 9.5 7.1 9.5 6C9.5 4.9 8.6 4 7.5 4C6.4 4 5.5 4.9 5.5 6Z"/><path d="M5.5 18C5.5 19.1 6.4 20 7.5 20C8.6 20 9.5 19.1 9.5 18C9.5 16.9 8.6 16 7.5 16C6.4 16 5.5 16.9 5.5 18Z"/><path d="M15.5 7.5C15.5 8.6 16.4 9.5 17.5 9.5C18.6 9.5 19.5 8.6 19.5 7.5C19.5 6.4 18.6 5.5 17.5 5.5C16.4 5.5 15.5 6.4 15.5 7.5Z"/><path d="M7.5 8L7.5 16"/><path d="M17.5 9.5C17.5 13.5 7.5 12 7.5 16"/></svg></span>
-          <span class="topic-kind">{{t3_kind}}</span>
-          <span class="topic-h">{{t3_h}}</span>
+          <span class="topic-h">{{t3_kind}}</span>
           <span class="topic-p">{{t3_body}}</span>
         </a>
       </li>
-      <li class="topic">
-        <a class="topic-link" href="{{locale_path}}{{slug_api}}/">
+      <li>
+        <a class="topic" href="{{locale_path}}{{slug_api}}/">
           <span class="topic-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 6L3.8 12L9.5 18"/><path d="M14.5 6L20.2 12L14.5 18"/></svg></span>
-          <span class="topic-kind">{{t4_kind}}</span>
-          <span class="topic-h">{{t4_h}}</span>
+          <span class="topic-h">{{t4_kind}}</span>
           <span class="topic-p">{{t4_body}}</span>
         </a>
       </li>
-      <li class="topic">
-        <a class="topic-link" href="{{locale_path}}{{slug_sdks}}/">
+      <li>
+        <a class="topic" href="{{locale_path}}{{slug_sdks}}/">
           <span class="topic-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg></span>
-          <span class="topic-kind">{{t5_kind}}</span>
-          <span class="topic-h">{{t5_h}}</span>
+          <span class="topic-h">{{t5_kind}}</span>
           <span class="topic-p">{{t5_body}}</span>
         </a>
       </li>
-      <li class="topic">
-        <a class="topic-link" href="{{locale_path}}{{slug_apps}}/">
+      <li>
+        <a class="topic" href="{{locale_path}}{{slug_apps}}/">
           <span class="topic-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.5 8.5L10.5 12.5L5.5 16.5"/><path d="M12.5 16.5L18.5 16.5"/></svg></span>
-          <span class="topic-kind">{{t6_kind}}</span>
-          <span class="topic-h">{{t6_h}}</span>
+          <span class="topic-h">{{t6_kind}}</span>
           <span class="topic-p">{{t6_body}}</span>
         </a>
       </li>
@@ -110,7 +80,7 @@
       </ul>
       <p class="hero-actions">
         <button class="btn btn-primary" type="button" data-ask="{{ask_q}}">{{ask_cta}}</button>
-        <a class="btn btn-quiet" href="{{locale_path}}{{slug_search}}/">{{ask_more}}</a>
+        <a class="more" href="{{locale_path}}{{slug_search}}/">{{ask_more}}</a>
       </p>
     </div>
     <div class="answer-demo">
@@ -129,7 +99,7 @@
 </section>
 
 <section class="band" aria-labelledby="tasks-h">
-  <div class="lu-wide split">
+  <div class="lu-wide split split-tasks">
     <div class="split-copy">
       <h2 id="tasks-h" class="band-h">{{tasks_h}}</h2>
       <p class="band-lead">{{tasks_lead}}</p>
@@ -140,17 +110,6 @@
       <li><a href="{{locale_path}}{{task_3_href}}">{{task_3}}</a></li>
       <li><a href="{{locale_path}}{{task_4_href}}">{{task_4}}</a></li>
     </ul>
-  </div>
-</section>
-
-<section class="band band-close" aria-labelledby="help-h">
-  <div class="lu-wide close-in">
-    <h2 id="help-h" class="band-h">{{help_h}}</h2>
-    <p class="band-lead">{{help_lead}}</p>
-    <p class="hero-actions">
-      <a class="btn btn-primary" href="{{locale_path}}{{slug_install}}/">{{cta_final}}</a>
-      <a class="btn btn-quiet" href="{{issues_href}}">{{cta_report}}</a>
-    </p>
   </div>
 </section>
 {{/block}}

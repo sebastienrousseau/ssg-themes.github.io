@@ -79,7 +79,7 @@ side_ref: "Front-matter keys"
 side_changes: "Release notes"
 footer_note: "Docs is the sample brand of this theme. The API, libraries and apps it documents are fictional; the theme pages describe the real theme."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT or Apache-2.0."
-screenshot_alt: "The Docs theme: a navy home banner with a request console, entry cards for each kind of documentation, and pages with side navigation, contents and search."
+screenshot_alt: "The Docs theme: a calm white home page with an install command and topic tiles, and pages with a topic navigator, a reading column and On this page."
 issues_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/issues"
 licence_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
 security_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/SECURITY.md"
@@ -137,10 +137,10 @@ next_href: "/docs/authentication/"
 next_label: "Authenticate requests"
 md_url: "/docs/configuration.md"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/configuration.md"
-related_1_href: "/docs/changelog/"
-related_1_label: "Release notes"
-related_2_href: "/docs/reference/"
-related_2_label: "Front-matter keys"
+related_1_href: "/docs/reference/"
+related_1_label: "Front-matter keys"
+related_2_href: "/docs/changelog/"
+related_2_label: "Release notes"
 related_3_href: "/docs/accessibility/"
 related_3_label: "Accessibility"
 ---
@@ -181,10 +181,10 @@ Then add `content/de/` with one file per page. Pages sharing a `translation_key`
 Colour is declared once, as custom properties, and used nowhere else:
 
 ```css
---ink: #0f172a;      /* body text      */
---ink-soft: #334155; /* secondary text */
---accent: #5b1f99;   /* links, buttons */
---band: #0f172a;     /* navy bands     */
+--ink: #1d1d1f;      /* body text       */
+--ink-soft: #3a3a3c; /* secondary text  */
+--accent: #4a2fbd;   /* links, buttons  */
+--surface: #f5f5f7;  /* tiles and code  */
 ```
 
 Every pair is checked in CI, so a token that fails contrast fails the build. See [Accessibility](/docs/accessibility/) for the thresholds.

@@ -3,7 +3,7 @@
   "title": "Docs",
   "category": "Documentation",
   "version": "0.0.1",
-  "description": "Documentation theme for API reference, SDK and library guides and app manuals: built-in semantic search ranked with BM25, stems, synonyms and word vectors learned at build time, an extractive Ask the docs panel with cited sources, copy page as Markdown, llms.txt and llms-full.txt, a two-column API reference with request console, Diataxis navigation, breadcrumbs, contents and previous and next links, in English and French on AAA-gated light and dark tokens.",
+  "description": "Documentation theme for API reference, SDK and library guides and app manuals: built-in semantic search ranked with BM25, stems, synonyms and word vectors learned at build time, an extractive Ask the docs panel with cited sources, copy page as Markdown, llms.txt and llms-full.txt, a two-column API reference, a Diataxis topic navigator, On this page and previous and next links on a calm system-font layout, in English and French on AAA-gated light and dark tokens.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",

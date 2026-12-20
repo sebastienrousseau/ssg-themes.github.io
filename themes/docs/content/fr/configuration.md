@@ -79,7 +79,7 @@ side_ref: "Clés de front matter"
 side_changes: "Historique des versions"
 footer_note: "Docs est la marque d'exemple de ce thème. L'API, les bibliothèques et les applications documentées sont fictives ; les pages du thème décrivent le vrai thème."
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT ou Apache-2.0."
-screenshot_alt: "Le thème Docs : un bandeau d'accueil marine avec une console de requête, des cartes d'entrée pour chaque type de documentation, et des pages avec navigation latérale, sommaire et recherche."
+screenshot_alt: "Le thème Docs : une page d'accueil blanche et sereine avec une commande d'installation et des tuiles par sujet, et des pages avec un navigateur de sujets, une colonne de lecture et un sommaire."
 issues_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/issues"
 licence_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
 security_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/SECURITY.md"
@@ -181,10 +181,10 @@ Ajoutez ensuite `content/de/` avec un fichier par page. Les pages qui partagent 
 La couleur est déclarée une seule fois, en propriétés personnalisées, et nulle part ailleurs :
 
 ```css
---ink: #0f172a;      /* texte courant   */
---ink-soft: #334155; /* texte secondaire */
---accent: #5b1f99;   /* liens, boutons  */
---band: #0f172a;     /* bandeaux marine */
+--ink: #1d1d1f;      /* texte courant    */
+--ink-soft: #3a3a3c; /* texte secondaire */
+--accent: #4a2fbd;   /* liens, boutons   */
+--surface: #f5f5f7;  /* tuiles et code   */
 ```
 
 Chaque paire est vérifiée en intégration continue : un jeton qui échoue au contraste fait échouer la construction. Les seuils sont détaillés dans [Accessibilité](/docs/fr/accessibilite/).

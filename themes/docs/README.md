@@ -8,7 +8,7 @@ Live demo: <https://themes.static-site-generator.com/docs/>. The API, libraries 
 
 ## What it is for
 
-Developer documentation organised the Diataxis way: Get started, Guides, Concepts, API reference, SDKs and libraries, Apps and Changelog, in more than one language.
+Developer documentation organised the Diataxis way, in four navigator groups (Get started, Guides, Concepts and Reference), in more than one language. The look is a calm documentation browser: neutral greys and one violet accent, the platform's own interface face (SF Pro on Apple devices, Segoe UI, Roboto or the system face elsewhere, nothing downloaded), a topic navigator beside one reading column, and code listings that follow the light or dark scheme.
 
 ## Search and answers
 
@@ -35,21 +35,20 @@ Run `python3 tools/build_search.py` after changing content, and `--check` in CI 
 
 | Section | Purpose |
 | --- | --- |
-| Hero | Headline, one sentence, two calls to action and a request console with cURL, JavaScript and Python tabs and the JSON response |
-| Start where your question is | A bento of six cards, one per kind of page; Get started holds the real install command |
+| Hero | Headline, one sentence, one button and one text link, and the real three-line install command |
+| Start where your question is | Six quiet tiles, one per kind of page, each a title and one line |
 | Ask the docs | What search does, with a worked answer quoted from the pages |
 | Popular tasks | Four links straight to the sections most readers want |
-| Closing | Get started beside Report a problem |
 
 ## Documentation pages
 
 | Region | Purpose |
 | --- | --- |
-| Side navigation | Grouped by kind of page; the current page carries `aria-current` |
-| Title block | Breadcrumb, heading, one-sentence abstract, sample badge where relevant, version and Updated date, Copy page, View as Markdown and Ask the docs |
+| Topic navigator | Four Diataxis groups in a column with a hairline edge; the current page carries `aria-current` |
+| Title block | The page's group as an eyebrow, heading, one-sentence abstract, then Copy page, View as Markdown and Ask the docs as quiet text actions. Sample pages say so in a callout. |
 | On this page | The page's sections with scrollspy, in a right-hand column on wide screens and a fold on narrow ones |
 | API reference | Each endpoint's description and parameters beside its request and response, split 38.2 / 61.8, with copy on every block |
-| Page foot | Related pages, Edit this page, Report a problem, and named previous and next links |
+| Page foot | Related pages, Edit this page, Report a problem, the Updated date, and named previous and next links |
 
 ## Proportion
 

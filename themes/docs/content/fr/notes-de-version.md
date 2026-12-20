@@ -79,7 +79,7 @@ side_ref: "Clés de front matter"
 side_changes: "Historique des versions"
 footer_note: "Docs est la marque d'exemple de ce thème. L'API, les bibliothèques et les applications documentées sont fictives ; les pages du thème décrivent le vrai thème."
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT ou Apache-2.0."
-screenshot_alt: "Le thème Docs : un bandeau d'accueil marine avec une console de requête, des cartes d'entrée pour chaque type de documentation, et des pages avec navigation latérale, sommaire et recherche."
+screenshot_alt: "Le thème Docs : une page d'accueil blanche et sereine avec une commande d'installation et des tuiles par sujet, et des pages avec un navigateur de sujets, une colonne de lecture et un sommaire."
 issues_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/issues"
 licence_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
 security_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/SECURITY.md"
@@ -120,7 +120,7 @@ translation_key: "changelog"
 headline: "Ce qui a changé, version après version"
 lead: "Chaque version du thème, de la plus récente à la plus ancienne, en Ajouté, Modifié, Corrigé et Retiré."
 crumb: "Historique des versions"
-group_label: "Notes de version"
+group_label: "Référence"
 toc_1: "À paraître"
 toc_1_id: "a-paraitre"
 toc_2: "Version 0.1.0"
@@ -131,6 +131,8 @@ prev_href: "/docs/fr/reference/"
 prev_label: "Clés de front matter"
 md_url: "/docs/fr/notes-de-version.md"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/fr/notes-de-version.md"
+crumb_parent: "Référence"
+crumb_parent_href: "/docs/fr/api/"
 related_1_href: "/docs/fr/configuration/"
 related_1_label: "Configurer le thème"
 related_2_href: "/docs/fr/recherche/"
@@ -152,9 +154,11 @@ related_3_label: "Accessibilité"
 
 ### Modifié
 
-- La navigation latérale suit Diataxis : Démarrer, Guides, Concepts, Référence de l'API, SDK et bibliothèques, Applications, Référence et Notes de version.
+- La navigation latérale suit Diataxis en quatre groupes : Démarrer, Guides, Concepts et Référence.
+- Une mise en page plus sereine : une page d'accueil blanche avec des tuiles par sujet, un navigateur de sujets à côté d'une seule colonne de lecture, et des blocs de code qui suivent le thème clair ou sombre.
+- Le texte utilise la police d'interface du système et le code sa police à chasse fixe : aucune police n'est téléchargée.
 - Espacements, typographie et largeurs découlent du nombre d'or ; l'en-tête, la page et le pied de page partagent une même largeur.
-- La palette passe au violet et au bleu marine. Chaque paire reste vérifiée au niveau WCAG AAA dans les deux thèmes de couleur.
+- La palette est d'un gris neutre avec un seul accent violet. Chaque paire reste vérifiée au niveau WCAG AAA dans les deux thèmes de couleur.
 
 ### Corrigé
 

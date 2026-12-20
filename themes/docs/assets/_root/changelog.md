@@ -15,9 +15,11 @@
 
 ### Changed
 
-- The side navigation follows Diataxis: Get started, Guides, Concepts, API reference, SDKs and libraries, Apps, Reference and Changelog.
+- The side navigation follows Diataxis in four groups: Get started, Guides, Concepts and Reference.
+- A calmer layout: a white home page with topic tiles, a topic navigator beside one reading column, and code listings that follow the light or dark scheme.
+- Text uses the platform's own interface face and code its monospace face, so no font is downloaded.
 - Spacing, type and widths derive from the golden ratio; the header, page and footer share one width.
-- The palette moves to violet and navy. Every pair is still checked at WCAG AAA in both schemes.
+- The palette is neutral grey with one violet accent. Every pair is still checked at WCAG AAA in both schemes.
 
 ### Fixed
 

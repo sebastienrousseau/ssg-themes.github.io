@@ -15,9 +15,11 @@
 
 ### Modifié
 
-- La navigation latérale suit Diataxis : Démarrer, Guides, Concepts, Référence de l'API, SDK et bibliothèques, Applications, Référence et Notes de version.
+- La navigation latérale suit Diataxis en quatre groupes : Démarrer, Guides, Concepts et Référence.
+- Une mise en page plus sereine : une page d'accueil blanche avec des tuiles par sujet, un navigateur de sujets à côté d'une seule colonne de lecture, et des blocs de code qui suivent le thème clair ou sombre.
+- Le texte utilise la police d'interface du système et le code sa police à chasse fixe : aucune police n'est téléchargée.
 - Espacements, typographie et largeurs découlent du nombre d'or ; l'en-tête, la page et le pied de page partagent une même largeur.
-- La palette passe au violet et au bleu marine. Chaque paire reste vérifiée au niveau WCAG AAA dans les deux thèmes de couleur.
+- La palette est d'un gris neutre avec un seul accent violet. Chaque paire reste vérifiée au niveau WCAG AAA dans les deux thèmes de couleur.
 
 ### Corrigé
 
