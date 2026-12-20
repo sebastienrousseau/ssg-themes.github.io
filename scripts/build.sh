@@ -103,36 +103,20 @@ PAGE_REDIRECTS=(
   stablo/fr/posts/mesurer-plutot-que-declarer:stablo/fr/posts/preparer-un-tirage
 )
 
-# A noindex stub at public/<old>/ that sends readers to public/<new>/.
-# It carries no stylesheet, so it needs nothing beyond the strict CSP
+# A noindex stub at public/<old>/ that sends readers to public/<new>/,
+# built by emit_theme_stub so it carries the site's one CSP and the
+# destination's social metadata.
 emit_page_redirect() {
   local old="$1" new="$2"
-  local url="${SHOWCASE_BASE_URL}/${new}/"
-  local lang="en-GB" text="This page has moved." link="Continue to the new page"
   if [[ "${old}" == */fr/* ]]; then
-    lang="fr-FR" text="Cette page a changé d’adresse." link="Aller à la nouvelle page"
+    emit_theme_stub "${old}" "${new}/" fr-FR "Cette page a changé d’adresse" \
+      "Elle se trouve désormais à une nouvelle adresse." "Aller à la nouvelle page" \
+      "Cette page a changé d’adresse. Elle redirige vers sa nouvelle adresse dans le même thème."
+  else
+    emit_theme_stub "${old}" "${new}/" en-GB "This page has moved" \
+      "It now lives at a new address." "Continue to the new page" \
+      "This page has moved. It redirects to its new address in the same theme."
   fi
-  mkdir -p "public/${old}"
-  cat > "public/${old}/index.html" <<HTML
-<!DOCTYPE html>
-<html lang="${lang}">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>${text}</title>
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self';base-uri 'none';object-src 'none';script-src 'self';style-src 'self';img-src 'self' data:;font-src 'self';connect-src 'self';manifest-src 'self'" />
-    <link rel="canonical" href="${url}" />
-    <meta name="robots" content="noindex, follow" />
-    <meta http-equiv="refresh" content="0; url=${url}" />
-  </head>
-  <body>
-    <main>
-      <h1>${text}</h1>
-      <p><a href="${url}">${link}</a></p>
-    </main>
-  </body>
-</html>
-HTML
 }
 
 build_theme() {
@@ -244,15 +228,6 @@ build_theme() {
   # the generator cannot be trusted to assign. Runs after every pass that
   # writes pages or canonicals.
   python3 scripts/sitemap.py "public/${theme}/sitemap.xml"
-
-  # Pages that moved inside a theme keep their old URL as a redirect stub,
-  # written after the sitemap step so the stubs (noindex) are never listed.
-  local pair
-  for pair in "${PAGE_REDIRECTS[@]}"; do
-    if [[ "${pair}" == "${theme}/"* ]]; then
-      emit_page_redirect "${pair%%:*}" "${pair#*:}"
-    fi
-  done
 }
 
 mkdir -p public
@@ -570,7 +545,16 @@ EOF
   echo "==> robots.txt -> ${SHOWCASE_BASE_URL}/sitemap.xml"
 
 
-  if [[ "${TARGET}" == "all" ]]; then
+  # Pages that moved inside a theme keep their old URL as a redirect stub,
+# for every theme this run built. Written after the sitemap step, so the
+# noindex stubs are never listed.
+for pair in "${PAGE_REDIRECTS[@]}"; do
+  if [[ -d "public/${pair#*:}" ]]; then
+    emit_page_redirect "${pair%%:*}" "${pair#*:}"
+  fi
+done
+
+if [[ "${TARGET}" == "all" ]]; then
     # A sitemap index rather than a copy of one theme's sitemap: it points at
     # each theme's own, which the generator already writes and keeps current.
     {
