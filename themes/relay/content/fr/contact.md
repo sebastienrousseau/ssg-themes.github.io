@@ -52,8 +52,6 @@ label_form_email_hint: "Utilisée uniquement pour répondre à ce message."
 label_form_message: "Message"
 label_form_send: "Envoyer le message"
 label_skip: "Aller au contenu principal"
-label_credit: "Conçu à Londres. Construit avec"
-label_and: "et"
 ---
 
 ## Nous écrire

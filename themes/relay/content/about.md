@@ -45,8 +45,6 @@ slug_contact: "contact"
 contact_email: "hello@example.com"
 translation_key: "about"
 label_skip: "Skip to main content"
-label_credit: "Made in London. Built with"
-label_and: "and"
 ---
 
 Every result links back to a request, every deduction is named, and every

@@ -52,8 +52,6 @@ label_form_email_hint: "Used only to reply to this message."
 label_form_message: "Message"
 label_form_send: "Send message"
 label_skip: "Skip to main content"
-label_credit: "Made in London. Built with"
-label_and: "and"
 ---
 
 ## How to reach us

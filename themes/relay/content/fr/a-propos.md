@@ -46,8 +46,6 @@ contact_email: "hello@example.com"
 translation_key: "about"
 keywords: "à propos de Relay, rapport de diagnostic, serveur MCP"
 label_skip: "Aller au contenu principal"
-label_credit: "Conçu à Londres. Construit avec"
-label_and: "et"
 ---
 
 ## Une mesure qui se vérifie
