@@ -1,8 +1,8 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Made with Static Site Generator | Spectrum"
-description: "How the Spectrum site is built: Static Site Generator, a contact form that needs no server code, and the gates every build of the theme passes."
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Made with Static Site Generator | Ondalo"
+description: "How the Ondalo site is built: Static Site Generator, a contact form that needs no server code, and the gates every build of the theme passes."
 keywords: "static site generator, audio theme, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "How the Spectrum site is built"
-lead: "Markdown pages, the Spectrum layouts and one Rust generator."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+headline: "How the Ondalo site is built"
+lead: "Markdown pages, the Audio layouts and one Rust generator."
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -88,11 +88,11 @@ static HTML in English and French, with feeds and a sitemap.
 
 ## Live waves and spectra
 
-The waves on the home page and the signal views guide are drawn by
-[Sine Wave Generator](https://github.com/sebastienrousseau/sine-wave-generator),
-an open-source canvas library by Sebastien Rousseau (Apache-2.0 or MIT).
-The site serves its own copy, with a subresource integrity hash, so no
-script comes from another host. The spectrum is measured in the browser
+The waves on the home page and the signal views guide are drawn by an
+open-source canvas wave library, used under the MIT licence; its notice
+ships with the theme. The site serves its own unmodified copy of the
+release build, with a subresource integrity hash, so no script comes from
+another host. The spectrum is measured in the browser
 with a Fourier transform, and the microphone is only used when you press
 its button.
 

@@ -1,9 +1,9 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Accessibility statement for the audio site | Spectrum"
-description: "How the Spectrum site meets WCAG AAA contrast in light and dark, needs no sound to use, and how to report a barrier on a page or in the form."
-keywords: "spectrum accessibility, wcag aaa, accessible contact form"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Accessibility statement for the audio site | Ondalo"
+description: "How the Ondalo site meets WCAG AAA contrast in light and dark, needs no sound to use, and how to report a barrier on a page or in the form."
+keywords: "ondalo accessibility, wcag aaa, accessible contact form"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "accessibility"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Spectrum accessibility statement"
+headline: "Ondalo accessibility statement"
 lead: "How this audio tool's site works for people who browse by keyboard, screen reader or zoom."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -82,7 +82,7 @@ licence_note: "Sample content under the MIT licence."
 ---
 ## Contrast
 
-Every text and control colour on the Spectrum site passes WCAG 2.2 level
+Every text and control colour on the Ondalo site passes WCAG 2.2 level
 AAA contrast, in the light scheme and in the dark one. The theme's checks
 measure the painted colours in a browser, so a change that drops a ratio
 fails the build.
@@ -92,6 +92,12 @@ fails the build.
 No page plays audio or video. Commands, settings and engine choices are
 text and tables that a screen reader reads in order, and every page
 reflows to one column on a narrow screen or at high zoom.
+
+The moving waves and spectrum are decoration with a caption: nothing on
+them is needed to use the site. Each has a Pause button, stays still
+when your system asks for reduced motion until you press Play, and stops
+drawing when scrolled out of sight. Without JavaScript a still picture
+takes its place.
 
 ## The contact form
 

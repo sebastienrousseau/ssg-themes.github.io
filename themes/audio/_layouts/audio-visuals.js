@@ -1,8 +1,7 @@
 /*!
- * Spectrum audio visuals: live waveforms drawn by Sine Wave Generator
- * (https://github.com/sebastienrousseau/sine-wave-generator, vendored as
- * sine-wave-generator.js) and a frequency spectrum measured from a real
- * signal with a Fourier transform.
+ * Audio visuals: live waveforms drawn by the vendored wave renderer
+ * (wave-engine.js; see LICENSES/wave-engine.txt) and a frequency
+ * spectrum measured from a real signal with a Fourier transform.
  *
  * Regions, all opt-in from markup:
  *   figure[data-wave]      layered waves; data-sync="demo" lets the demo
@@ -80,9 +79,9 @@
       for (var h = 1; h <= 3; h++) s += (0.22 / h) * Math.sin(TAU * chord[c] * h * t);
     }
     var kick = t % BEAT;
-    s += 0.9 * Math.exp(-kick * 14) * Math.sin(TAU * (48 + 70 * Math.exp(-kick * 30)) * kick);
+    s += 0.6 * Math.exp(-kick * 14) * Math.sin(TAU * (48 + 70 * Math.exp(-kick * 30)) * kick);
     var hat = (t + BEAT / 2) % BEAT;
-    return s + 0.5 * Math.exp(-hat * 45) * noise;
+    return s + (0.02 + 0.3 * Math.exp(-hat * 20)) * noise;
   }
 
   function DemoSignal() {
@@ -111,7 +110,7 @@
     fft(this.re, this.im);
     for (var k = 0; k < N / 2; k++) {
       var mag = (Math.sqrt(this.re[k] * this.re[k] + this.im[k] * this.im[k]) * 4) / N;
-      this.levels[k] = clamp((20 * Math.log10(mag + 1e-6) + 72) / 72);
+      this.levels[k] = clamp((20 * Math.log10(mag + 1e-6) + 60) / 57);
     }
     var beatIndex = Math.floor(t0 / BEAT);
     this.metrics = bandMetrics(this.levels, this.binHz, beatIndex !== this.beatIndex);
@@ -167,21 +166,25 @@
     });
   }
 
+  /* data-amplitude is a share of the stage height, so a wave fits the
+     same way on a phone and a wide screen; scale() re-applies it. */
   function makeGenerator(canvas, figure, palette) {
     var layers = Math.max(1, Math.min(3, parseInt(figure.getAttribute('data-layers'), 10) || 3));
-    var amp = parseFloat(figure.getAttribute('data-amplitude')) || 22;
     var speed = parseFloat(figure.getAttribute('data-speed')) || 0.004;
     var waves = [];
     for (var i = 0; i < layers; i++) {
-      waves.push({
-        amplitude: amp * (1 - i * 0.24),
-        speed: speed * (1 + i * 0.45),
-        phase: i * 1.9,
-        segmentLength: 6,
-        strokeStyle: palette[i]
-      });
+      waves.push({ amplitude: 1, speed: speed * (1 + i * 0.45), phase: i * 1.9, segmentLength: 6, strokeStyle: palette[i] });
     }
     return new window.SineWaveGenerator({ el: canvas, waves: waves, maxPixelRatio: 2, respectReducedMotion: false });
+  }
+
+  function scale(r) {
+    if (!r.generator) return;
+    var share = parseFloat(r.figure.getAttribute('data-amplitude')) || 0.16;
+    var height = r.generator.el.getBoundingClientRect().height || 100;
+    if (r.synced) r.generator.unsyncAudio();
+    r.generator.waves.forEach(function (wave, i) { wave.amplitude = share * height * (1 - i * 0.24); });
+    if (r.synced) r.generator.syncToAudio(proxyFor(r));
   }
 
   function Bars(canvas, count, palette) {
@@ -308,9 +311,8 @@
     var barCanvas = figure.querySelector('canvas[data-role="bars"]');
     if (waveCanvas) r.generator = makeGenerator(waveCanvas, figure, palette);
     if (barCanvas) r.bars = new Bars(barCanvas, parseInt(figure.getAttribute('data-bands'), 10) || 32, palette);
-    if (r.generator && (barCanvas || figure.getAttribute('data-sync') === 'demo')) {
-      r.generator.syncToAudio(proxyFor(r));
-    }
+    r.synced = Boolean(r.generator && (barCanvas || figure.getAttribute('data-sync') === 'demo'));
+    scale(r);
     r.labels = { pause: label(figure, 'pause', 'Pause animation'), play: label(figure, 'play', 'Play animation') };
     r.toggle = makeToggle(r);
     setupMic(r);
@@ -386,6 +388,7 @@
   function refit() {
     regions.forEach(function (r) {
       if (r.bars) r.bars.fit();
+      scale(r);
     });
   }
 

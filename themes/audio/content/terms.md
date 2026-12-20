@@ -1,9 +1,9 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Terms of use for the audio tool demo | Spectrum"
-description: "The terms of the Spectrum sample site: illustrative commands and engines, no audio processed by the site, and the MIT licence for the theme."
-keywords: "spectrum terms of use, mit licence"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Terms of use for the audio tool demo | Ondalo"
+description: "The terms of the Ondalo sample site: illustrative commands and engines, no audio processed by the site, and the MIT licence for the theme."
+keywords: "ondalo terms of use, mit licence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Terms"
-headline: "Spectrum terms of use"
+headline: "Ondalo terms of use"
 lead: "What you can expect from a demo site for an audio tool, and what you may reuse."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -82,7 +82,7 @@ licence_note: "Sample content under the MIT licence."
 ---
 ## What these pages are
 
-The Spectrum pages describe a sample audio and signal tool. Its commands,
+The Ondalo pages describe a sample audio and signal tool. Its commands,
 settings, engines and figures illustrate a product page; none of them is
 a working download, and the repository on example.com is a placeholder.
 
@@ -94,11 +94,11 @@ third-party terms apply to a visit.
 
 ## Licence of the theme
 
-The Spectrum layouts, styles and sample copy are released under the MIT
+The Ondalo layouts, styles and sample copy are released under the MIT
 licence. Reuse them for your own audio product and keep the licence
 notice with the files.
 
 ## Fictional names
 
-Spectrum as a product, and its publisher Example Co, are invented for
+Ondalo as a product, and its publisher Example Co, are invented for
 this demo.

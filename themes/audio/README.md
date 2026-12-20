@@ -1,6 +1,6 @@
 # Audio
 
-Product site theme for an audio and signal tool: a command-line tool, a library or a desktop app that records, transcribes or measures audio. One base layout with a sticky top bar, a hero home page, documentation-style content pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA.
+Product site theme for audio software: a command-line tool, a library or a desktop app that records, transcribes, measures or visualises audio. The home page opens on a live analyser (layered waves and a frequency spectrum, with an opt-in microphone source), the feature tiles and a Signal views guide carry smaller live visuals, and the rest is documentation-style pages, a contact form and a 404, on light and dark tokens gated at WCAG AAA. The sample product, Ondalo, is fictional.
 
 - **Demo:** <https://themes.static-site-generator.com/audio/>
 - **Licence:** MIT, sample content included
@@ -16,8 +16,10 @@ Product site theme for an audio and signal tool: a command-line tool, a library 
 | `_layouts/index.html`, `page.html`, `contact.html`, `404.html` | The page layouts |
 | `_layouts/styles.css`, `skeletonic.min.css` | Tokens and components; Skeletonic CSS |
 | `_layouts/main.js`, `theme-init.js` | Menu, panels and colour-scheme runtime |
+| `_layouts/audio-visuals.js` | The live visuals: wave regions, spectrum bars, the analyser and its microphone source |
+| `_layouts/wave-engine.js`, `audio-sync.js` | Vendored release builds of an MIT canvas wave library and its Web Audio analyser; provenance and licence in `LICENSES/wave-engine.txt` |
 
-`content/` holds sixteen sample pages in English, each with a French translation.
+`content/` holds seventeen sample pages in English, each with a French translation.
 
 ## Branding a site with front matter
 
@@ -45,6 +47,44 @@ The home page (`layout: "index"`) also sets its section copy: `mock_*`
 (the second card grid), `dev_*`, `code_filename` and `code_html` (raw
 HTML for the code window), `trust_*` and `metric_N_{label,value}`,
 `stats_*`, `stat_N_{label,value}`, `stream_label` and `stream_N`.
+
+## Live audio visuals
+
+All of these are opt-in from front matter. A page that sets none of them
+renders exactly as before, so an existing site changes only when it adds
+a key.
+
+| Key | Effect |
+| --- | --- |
+| `wave_scripts` | Loads `wave-engine.js` and `audio-visuals.js` (deferred, same origin, with SRI) |
+| `audio_sync` | Also loads `audio-sync.js`, which the microphone source needs |
+| `hero_live` | The home hero shows the live analyser instead of the static preview card; set `live_title` and `live_caption` with it |
+| `feature_visuals` | The features grid becomes a bento grid, with a live waveform in tile 1 and a spectrum in tile 3; set `feature_1_visual` and `feature_3_visual` (their hidden captions) |
+| `cta_label`, `cta_path` | A call to action at the end of the top bar (every page sets the same pair) |
+
+Any page can hold its own regions in Markdown, as `content/signal-views.md`
+does:
+
+```html
+<figure class="card-visual" data-wave data-amplitude="0.28" data-layers="3" data-speed="0.004">
+  <div class="lane-stage"><svg class="lane-still" viewBox="0 0 600 120" aria-hidden="true">...</svg><canvas data-role="wave"></canvas></div>
+  <figcaption class="visual-caption">Three channels drawn on one axis.</figcaption>
+</figure>
+```
+
+`data-wave` draws one to three layered waves (`data-amplitude` is a share
+of the stage height); `data-sync="demo"` lets the demo signal drive them
+through the library's `syncToAudio()`; `data-bars` with `data-bands` draws
+a spectrum. The demo signal is a chord sequence with a kick and a hi-hat,
+synthesised in the page and measured with a Fourier transform on every
+frame. The analyser's microphone button uses the library's `AudioSync`
+on request only: the sound is analysed in the tab and never recorded or
+sent, and the button hides itself where the browser has no microphone API.
+
+Every region follows the same rules: the inline SVG is the picture without
+JavaScript and under reduced motion until the visitor presses Play; every
+region gets a Pause button (WCAG 2.2.2); a region off screen stops drawing
+(IntersectionObserver); text never sits on a canvas.
 
 ## Translating the interface
 
@@ -81,9 +121,16 @@ French samples in `content/fr/` set every one).
 | `label_in_numbers` | In numbers |
 | `label_install` | Install |
 | `label_menu` | Menu |
+| `label_mic_denied` | The microphone is not available, so the demo signal keeps playing. |
+| `label_mic_listening` | Listening in this tab. Nothing is recorded or sent. |
+| `label_mic_off` | Stop the microphone |
+| `label_mic_on` | Use my microphone |
+| `label_mic_stopped` | Microphone off. Back to the demo signal. |
 | `label_nav` | Primary |
 | `label_privacy` | Privacy |
 | `label_project` | Project |
+| `label_pause` | Pause animation |
+| `label_play` | Play animation |
 | `label_providers` | Providers |
 | `label_read_guide` | Read the getting started guide |
 | `label_security` | Security |
@@ -91,12 +138,14 @@ French samples in `content/fr/` set every one).
 | `label_site` | Site |
 | `label_sitemap` | Sitemap |
 | `label_skip` | Skip to main content |
+| `label_spectrum` | Spectrum |
 | `label_start` | Get started |
 | `label_terms` | Terms |
 | `label_theme` | Theme |
 | `label_theme_dark` | Dark |
 | `label_theme_light` | Light |
 | `label_theme_system` | System |
+| `label_waveform` | Waveform |
 | `label_what_it_does` | What it does |
 
 ## Fidelity gate

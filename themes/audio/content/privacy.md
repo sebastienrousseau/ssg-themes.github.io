@@ -1,9 +1,9 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Privacy notice: your audio stays yours | Spectrum"
-description: "What the Spectrum site collects: no cookies, analytics or players, a colour choice in your browser, and contact messages you choose to send."
-keywords: "spectrum privacy, no cookies, audio privacy"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Privacy notice: your audio stays yours | Ondalo"
+description: "What the Ondalo site collects: no cookies, analytics or players, a colour choice in your browser, and contact messages you choose to send."
+keywords: "ondalo privacy, no cookies, audio privacy"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Privacy"
-headline: "Spectrum privacy notice"
-lead: "The Spectrum site never hears your audio: no cookies, no analytics, no third-party requests."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+headline: "Ondalo privacy notice"
+lead: "The Ondalo site never hears your audio: no cookies, no analytics, no third-party requests."
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -90,9 +90,16 @@ no cookies, no analytics tags and no embedded players.
 The Theme button remembers light or dark in your browser's local storage
 and nowhere else. Leave it on System and nothing is stored.
 
+## The live analyser
+
+The home page can show your own voice as a spectrum. The browser asks
+your permission first, and only when you press Use my microphone. The
+sound is measured in the tab and is not recorded, stored or sent;
+pressing the button again, or leaving the page, turns the microphone off.
+
 ## The contact form
 
-Your name, email address and message reach Spectrum's maintainers and
+Your name, email address and message reach Ondalo's maintainers and
 are used to reply. The form takes text only, so no recording can be
 attached.
 

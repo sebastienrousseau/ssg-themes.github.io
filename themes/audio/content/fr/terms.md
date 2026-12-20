@@ -1,9 +1,9 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Conditions d'utilisation de la démo audio | Spectrum"
-description: "Les conditions du site d'exemple Spectrum : des commandes et moteurs illustratifs, aucun audio traité par le site, et la licence MIT du thème."
-keywords: "conditions d'utilisation spectrum, licence mit"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Conditions d'utilisation de la démo audio | Ondalo"
+description: "Les conditions du site d'exemple Ondalo : des commandes et moteurs illustratifs, aucun audio traité par le site, et la licence MIT du thème."
+keywords: "conditions d'utilisation ondalo, licence mit"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "terms"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Conditions"
-headline: "Conditions d'utilisation de Spectrum"
+headline: "Conditions d'utilisation de Ondalo"
 lead: "Ce que vous pouvez attendre du site de démonstration d'un outil audio, et ce que vous pouvez réutiliser."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -77,7 +77,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -125,7 +125,7 @@ licence_note: "Contenu d'exemple sous licence MIT."
 ---
 ## Ce que sont ces pages
 
-Les pages Spectrum décrivent un outil audio et signal d'exemple. Ses
+Les pages Ondalo décrivent un outil audio et signal d'exemple. Ses
 commandes, réglages, moteurs et chiffres illustrent une page produit ;
 aucun n'est un logiciel à télécharger, et le dépôt sur example.com est un
 exemple.
@@ -138,11 +138,11 @@ aucune condition d'un tiers ne s'applique à une visite.
 
 ## Licence du thème
 
-Les gabarits, les styles et les textes d'exemple de Spectrum sont publiés
+Les gabarits, les styles et les textes d'exemple de Ondalo sont publiés
 sous licence MIT. Réutilisez-les pour votre propre produit audio en
 gardant l'avis de licence avec les fichiers.
 
 ## Des noms fictifs
 
-Spectrum en tant que produit, et son éditeur Example Co, sont inventés
+Ondalo en tant que produit, et son éditeur Example Co, sont inventés
 pour cette démonstration.

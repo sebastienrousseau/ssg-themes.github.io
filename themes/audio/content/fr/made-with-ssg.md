@@ -1,8 +1,8 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Réalisé avec Static Site Generator | Spectrum"
-description: "Comment le site Spectrum est construit : Static Site Generator, un formulaire de contact sans code serveur, et les contrôles de chaque construction."
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Réalisé avec Static Site Generator | Ondalo"
+description: "Comment le site Ondalo est construit : Static Site Generator, un formulaire de contact sans code serveur, et les contrôles de chaque construction."
 keywords: "static site generator, thème audio, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Comment le site Spectrum est construit"
-lead: "Des pages Markdown, les gabarits Spectrum et un générateur en Rust."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+headline: "Comment le site Ondalo est construit"
+lead: "Des pages Markdown, les gabarits Audio et un générateur en Rust."
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -77,7 +77,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -132,10 +132,9 @@ statique, en anglais et en français, avec des flux et un plan du site.
 ## Des ondes et des spectres en direct
 
 Les ondes de la page d'accueil et du guide des vues du signal sont
-dessinées par
-[Sine Wave Generator](https://github.com/sebastienrousseau/sine-wave-generator),
-une bibliothèque libre de dessin sur canevas de Sebastien Rousseau
-(Apache-2.0 ou MIT). Le site sert sa propre copie, avec une empreinte
+dessinées par une bibliothèque libre d'ondes sur canevas, utilisée sous
+licence MIT ; sa notice est livrée avec le thème. Le site sert sa propre
+copie, non modifiée, de la version publiée, avec une empreinte
 d'intégrité, si bien qu'aucun script ne vient d'un autre hôte. Le spectre
 est mesuré dans le navigateur par une transformée de Fourier, et le
 microphone ne sert que lorsque vous appuyez sur son bouton.

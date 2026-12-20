@@ -1,7 +1,7 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Premiers pas : installer, enregistrer, analyser | Spectrum"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Premiers pas : installer, enregistrer, analyser | Ondalo"
 description: "Installez l'outil d'exemple, enregistrez un premier extrait et lisez son rapport."
 keywords: "installer outil audio, première transcription, premiers pas"
 author: "SSG Theme Suite"
@@ -16,10 +16,10 @@ eyebrow: "Premiers pas"
 headline: "De l'installation au premier rapport"
 lead: "Trois étapes : installer, enregistrer, analyser."
 nav_docs: "true"
-brand_name: "Spectrum"
-brand_word: "spectrum"
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -78,7 +78,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -128,21 +128,21 @@ licence_note: "Contenu d'exemple sous licence MIT."
 
 ```bash
 git clone https://example.com/audio.git
-cd spectrum
+cd ondalo
 pip install -r requirements.txt
 ```
 
 ## 2. Enregistrer
 
 ```bash
-spectrum record --seconds 10 talk.wav
+ondalo record --seconds 10 talk.wav
 ```
 
 ## 3. Analyser
 
 ```bash
-spectrum transcribe talk.wav
-spectrum analyse talk.wav --report
+ondalo transcribe talk.wav
+ondalo analyse talk.wav --report
 ```
 
 Le rapport s'ouvre depuis `reports/talk.html`. La

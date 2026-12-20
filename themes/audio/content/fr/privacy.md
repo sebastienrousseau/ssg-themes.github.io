@@ -1,9 +1,9 @@
 ---
-name: "Spectrum"
-short_name: "Spectrum"
-title: "Confidentialité : votre audio reste à vous | Spectrum"
-description: "Ce que collecte le site Spectrum : ni cookie, ni mesure d'audience, ni lecteur intégré, un choix de couleurs local, et les messages que vous envoyez."
-keywords: "confidentialité spectrum, sans cookie, audio privé"
+name: "Ondalo"
+short_name: "Ondalo"
+title: "Confidentialité : votre audio reste à vous | Ondalo"
+description: "Ce que collecte le site Ondalo : ni cookie, ni mesure d'audience, ni lecteur intégré, un choix de couleurs local, et les messages que vous envoyez."
+keywords: "confidentialité ondalo, sans cookie, audio privé"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -13,12 +13,12 @@ translation_key: "privacy"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Confidentialité"
-headline: "Avis de confidentialité de Spectrum"
-lead: "Le site Spectrum n'entend jamais votre audio : ni cookie, ni mesure d'audience, ni requête vers un tiers."
-brand_name: "Spectrum"
-brand_word: "spectrum"
+headline: "Avis de confidentialité de Ondalo"
+lead: "Le site Ondalo n'entend jamais votre audio : ni cookie, ni mesure d'audience, ni requête vers un tiers."
+brand_name: "Ondalo"
+brand_word: "ondalo"
 app_id: "app"
-app_name: "Spectrum"
+app_name: "Ondalo"
 app_os: "macOS, Linux, Windows"
 app_language: "Python"
 app_license_url: "https://opensource.org/licenses/MIT"
@@ -77,7 +77,7 @@ link_prefix: "/fr/"
 label_skip: "Aller au contenu principal"
 label_menu: "Menu"
 label_nav: "Navigation principale"
-label_home: "Accueil de Spectrum"
+label_home: "Accueil de Ondalo"
 label_theme: "Thème"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
@@ -134,10 +134,18 @@ Le bouton Theme retient le mode clair ou sombre dans le stockage local de
 votre navigateur, et nulle part ailleurs. Restez sur System et rien n'est
 enregistré.
 
+## L'analyseur en direct
+
+La page d'accueil peut afficher votre propre voix sous forme de spectre.
+Le navigateur vous demande d'abord l'autorisation, et seulement quand
+vous appuyez sur Utiliser mon microphone. Le son est mesuré dans l'onglet
+et n'est ni enregistré, ni conservé, ni envoyé ; appuyer de nouveau sur
+le bouton, ou quitter la page, coupe le microphone.
+
 ## Le formulaire de contact
 
 Votre nom, votre adresse e-mail et votre message parviennent aux
-mainteneurs de Spectrum et servent à vous répondre. Le formulaire
+mainteneurs de Ondalo et servent à vous répondre. Le formulaire
 n'accepte que du texte : impossible d'y joindre un enregistrement.
 
 ## L'audio dans l'outil
