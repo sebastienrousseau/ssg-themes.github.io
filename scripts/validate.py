@@ -382,6 +382,16 @@ RETIRED_PATHS = {
     "vault": "cryptography",
     "visage": "agency",
     "vista": "saas",
+    "waveform": "audio",
+}
+# Deep pages of a retired theme that moved into a kept theme, as
+# old path: new path under public/. Each keeps a stub of its own, the only
+# pages besides the root stubs a retired slug may hold. Keep in step with
+# the retired-theme entries of PAGE_REDIRECTS in build.sh.
+RETIRED_PAGES = {
+    "waveform/examples": "audio/signal-views",
+    "waveform/getting-started": "audio/getting-started",
+    "waveform/api": "audio/documentation",
 }
 RETIRED_WITH_FR = frozenset({
     "apex", "cipher", "curio", "document", "intent", "journal", "kaishi",
@@ -464,6 +474,14 @@ def retired_stub_errors(public: Path, page: Path, target: str) -> list[str]:
     return errors
 
 
+def retired_page_stubs(slug: str) -> dict[str, str]:
+    """The moved deep pages of retired theme `slug`, old path to new."""
+    return {
+        old: new for old, new in RETIRED_PAGES.items()
+        if old.split("/", 1)[0] == slug
+    }
+
+
 def check_retired_redirects(root: Path) -> list[str]:
     """Fails when a retired theme's path stops resolving, or still serves
     anything other than its redirect stubs.
@@ -483,6 +501,10 @@ def check_retired_redirects(root: Path) -> list[str]:
             stubs.add(public / slug / "fr" / "index.html")
         for page in sorted(stubs):
             errors.extend(retired_stub_errors(public, page, target))
+        moved = retired_page_stubs(slug)
+        for page, dest in sorted(moved.items()):
+            errors.extend(retired_stub_errors(public, public / page / "index.html", dest))
+        stubs |= {public / page / "index.html" for page in moved}
         for page in sorted((public / slug).rglob("*.html")):
             if page not in stubs:
                 errors.append(

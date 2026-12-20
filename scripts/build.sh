@@ -94,7 +94,9 @@ publish_missing_layout_assets() {
 # Pages renamed inside a theme, as old:new paths under public/. Their old
 # URLs were deployed, so each keeps a stub that sends readers on. Blog's
 # posts had Quill's slugs, and Manual's guide a laptop-setup layout, until
-# 2026-12-20.
+# 2026-12-20. Waveform's pages, retired the same day, go to the Audio pages
+# that took over their content; emit_retired_redirect has already cleared
+# public/waveform/ by the time these stubs are written.
 PAGE_REDIRECTS=(
   blog/posts/the-cost-of-a-sticky-header:blog/posts/give-photographs-room
   manual/guide/introduction:manual/start
@@ -110,14 +112,24 @@ PAGE_REDIRECTS=(
   blog/fr/posts/le-cout-d-un-en-tete-fixe:blog/fr/posts/donner-de-la-place-aux-photos
   blog/fr/posts/ecrire-pour-deux-langues:blog/fr/posts/un-numero-en-deux-langues
   blog/fr/posts/mesurer-plutot-que-declarer:blog/fr/posts/preparer-un-tirage
+  waveform/examples:audio/signal-views
+  waveform/getting-started:audio/getting-started
+  waveform/api:audio/documentation
 )
 
 # A noindex stub at public/<old>/ that sends readers to public/<new>/,
 # built by emit_theme_stub so it carries the site's one CSP and the
-# destination's social metadata.
+# destination's social metadata. A page of a retired theme that moved to
+# another theme says so rather than claiming the same theme.
 emit_page_redirect() {
   local old="$1" new="$2"
-  if [[ "${old}" == */fr/* ]]; then
+  local from="${old%%/*}" to="${new%%/*}"
+  if [[ "${from}" != "${to}" ]]; then
+    emit_theme_stub "${old}" "${new}/" en-GB "This page has moved" \
+      "The ${from} theme was retired. This page now lives in the <strong>${to}</strong> theme." \
+      "Continue to the ${to} page" \
+      "The ${from} theme was retired. This page redirects to the matching page of the ${to} theme."
+  elif [[ "${old}" == */fr/* ]]; then
     emit_theme_stub "${old}" "${new}/" fr-FR "Cette page a changé d’adresse" \
       "Elle se trouve désormais à une nouvelle adresse." "Aller à la nouvelle page" \
       "Cette page a changé d’adresse. Elle redirige vers sa nouvelle adresse dans le même thème."
@@ -260,8 +272,8 @@ fi
 # The themes were renamed (portfolio -> apex, and the brand-named themes
 # below) and the old build mirrored the output into both. Those paths are
 # live and may have inbound links, so dropping the mirror without a
-# redirect would turn working URLs into 404s. Twenty themes were retired
-# on 2026-12-20; their paths were deployed too, so each keeps a stub that
+# redirect would turn working URLs into 404s. Twenty-one themes were
+# retired on 2026-12-20; their paths were deployed too, so each keeps a stub that
 # says so and names the closest kept theme.
 #
 # GitHub Pages serves no redirect rules, so this is the static equivalent:
@@ -486,6 +498,7 @@ RETIRED_THEMES=(
   vault:cryptography
   visage:agency:fr
   vista:saas:fr
+  waveform:audio
 )
 
 if [[ "${TARGET}" == "all" ]]; then
