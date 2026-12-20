@@ -42,7 +42,7 @@ THEMES = (
     "ide", "academic", "cli", "library", "audio", "cryptography", "science",
     "payments", "cycling", "accounting", "opensource", "specification", "platform", "font",
     "agency", "planner", "security", "gym", "ai", "banking",
-    "data", "waveform", "manual", "consulting", "api",
+    "data", "manual", "consulting", "api",
 )
 
 REQUIRED_FILES = (
@@ -116,7 +116,7 @@ ANONYMOUS_THEMES = (
     "audio", "cli", "cycling", "generator", "library", "cryptography", "payments",
     "academic", "science", "app", "accounting", "opensource", "specification", "platform",
     "font", "agency", "planner", "security", "gym", "ai", "banking",
-    "data", "waveform", "manual", "consulting", "api",
+    "data", "manual", "consulting", "api",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",

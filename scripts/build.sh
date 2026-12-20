@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(research product dashboard investment ecommerce portfolio saas docs fintech app generator blog advisor ide academic cli library audio cryptography science payments cycling accounting opensource specification platform font agency planner security gym ai banking data waveform manual consulting api)
+THEMES=(research product dashboard investment ecommerce portfolio saas docs fintech app generator blog advisor ide academic cli library audio cryptography science payments cycling accounting opensource specification platform font agency planner security gym ai banking data manual consulting api)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:
