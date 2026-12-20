@@ -128,7 +128,9 @@
         var rect = p.panel.getBoundingClientRect();
         var margin = 16;
         var overflow = rect.right - (window.innerWidth - margin);
-        if (overflow > 0) {
+        /* A full-bleed panel spans the header already; only a narrower
+           one can stick out past the edge. */
+        if (overflow > 0 && rect.width < window.innerWidth - 2 * margin) {
           p.panel.style.left = String(-Math.ceil(overflow)) + 'px';
         }
       }

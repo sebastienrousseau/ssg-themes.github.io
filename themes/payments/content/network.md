@@ -28,7 +28,7 @@ twitter_url: "https://example.com/network/"
 changefreq: "weekly"
 charset: "utf-8"
 robots: "index, follow"
-theme_color: "#0d1526"
+theme_color: "#1a1414"
 type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
@@ -102,7 +102,37 @@ fr_current: ''
 </div>
 </div>
 </section>
-<section class="section" aria-labelledby="net-connect">
+<section class="section" id="status" aria-labelledby="net-status">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Service status</p>
+<h2 id="net-status">Every service, and the next planned change.</h2>
+<p>A live site feeds this board from its monitoring and keeps the notices for a year, so a reviewer can see how incidents were handled.</p>
+</div>
+<div class="split">
+<div class="status-board">
+<div class="status-head"><h3>Now</h3><span class="badge badge-warn">Sample status</span></div>
+<ul class="status-list">
+<li><span class="status-name">Payment messaging</span><span class="status-state"><span class="status-dot" aria-hidden="true"></span>Operational</span></li>
+<li><span class="status-name">Tracking and status API</span><span class="status-state"><span class="status-dot" aria-hidden="true"></span>Operational</span></li>
+<li><span class="status-name">Webhooks</span><span class="status-state"><span class="status-dot" aria-hidden="true"></span>Operational</span></li>
+<li><span class="status-name">Instant rails</span><span class="status-state"><span class="status-dot" aria-hidden="true"></span>Operational</span></li>
+<li><span class="status-name">Developer sandbox</span><span class="status-state is-planned"><span class="status-dot" aria-hidden="true"></span>Maintenance Sunday 02:00 to 04:00 UTC</span></li>
+</ul>
+</div>
+<div class="status-board">
+<div class="status-head"><h3>Notices</h3><span class="badge badge-warn">Sample notices</span></div>
+<ul class="cutoffs">
+<li><span>Sandbox certificate rotation</span><time datetime="2026-12-20">20 Dec 2026</time></li>
+<li><span>New SGD instant corridor</span><time datetime="2026-11-30">30 Nov 2026</time></li>
+<li><span>Webhook delays resolved in 18 minutes</span><time datetime="2026-10-14">14 Oct 2026</time></li>
+</ul>
+<a class="text-link" href="/contact/#developers">Report a problem <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-soft" aria-labelledby="net-connect">
 <div class="container">
 <div class="section-head">
 <p class="eyebrow">Connect</p>
@@ -115,7 +145,7 @@ fr_current: ''
 </ul>
 </div>
 </section>
-<section class="section section-soft" aria-labelledby="net-join">
+<section class="section" aria-labelledby="net-join">
 <div class="container">
 <div class="section-head">
 <p class="eyebrow">Join</p>

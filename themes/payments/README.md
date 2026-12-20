@@ -1,6 +1,6 @@
 # Payments
 
-A site-tier theme for a payments-infrastructure website: a network, a bank or a payment provider that moves money on ISO 20022. The home page leads with the product itself, a payment tracker drawn in HTML, then sample-labelled figures, a solutions bento, the message flow from `pain.001` to `camt.054`, the standards and regulatory timeline, a developer band with a real API request and response, regional reach with currencies and cut-offs, security evidence, insights and a contact route per audience. Light and dark tokens are gated at WCAG 2.2 AAA.
+A site-tier theme for a payments-infrastructure website: a network, a bank or a payment provider that moves money on ISO 20022. It follows the information architecture of an institutional financial network: a utility bar for audiences and service status, a grouped mega-menu, a statement hero on the ink with a payment tracker drawn in HTML, a path per audience, sample-labelled figures, a solutions bento, the message flow from `pain.001` to `camt.054`, the standards and regulatory timeline, service status and cut-offs, a developer band with a real API request and response, security evidence, news beside events, and a dense footer. Light and dark tokens are gated at WCAG 2.2 AAA.
 
 - **Demo:** <https://themes.static-site-generator.com/payments/>
 - **Licence:** MIT, sample content included
@@ -9,7 +9,11 @@ A site-tier theme for a payments-infrastructure website: a network, a bank or a 
 
 ## Information architecture
 
-Seven sections, the set an institutional payments site needs: **Solutions** (with a panel), **Network**, **Standards** (with a panel), **Developers** (with a panel), **Security**, **Insights** and **About**, then search and one call to action, "Talk to us". The footer repeats them in five columns (Solutions, Standards, Developers, Trust, Company) above the legal line, the language menu and the colour and motion controls.
+A utility bar on wide screens names the four audiences (banks, payment providers, corporate treasuries, market infrastructures) and links service status, security and contact. Below it, six sections: **Solutions**, **Standards** and **Developers**, each with a full-width panel (a grid of tasks, a short list and one featured link), **Network**, **Insights** and **About**, then search and one call to action, "Talk to us". The footer, on the ink in both schemes, repeats them in five columns (Solutions, Standards, Developers, Trust, Company) beside a service-status link, above the legal line, the language menu and the colour and motion controls.
+
+## Colour and type
+
+Four colours make the core: `#1a1414` ink, `#8e1b1f` deep red, `#d7262e` signal red and `#f6ebdd` paper. Light mode reads ink on paper; dark mode reads paper on ink. Links and buttons on paper use the deep red (7.67:1 on paper, white on it 9.03:1). Signal red never carries small text: it marks rules, dots and the header's top edge, and fills the calls to action on the ink, whose labels are large bold text (21.6px, 700), where AAA asks 4.5:1 and white on signal red gives 4.99:1. Text uses Skeletonic's system stack (`-apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif`; code `ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace`), so nothing is downloaded.
 
 ## Proportion
 
@@ -36,13 +40,16 @@ Body line height is 1.618, headings 1.1 to 1.236.
 | `_layouts/contact.html` | Routes per audience (page body), then the form and the security route |
 | `_layouts/try.html` | The browser sandbox: guidance rail, file input, findings table and XML output |
 | `_layouts/404.html` | The not-found page |
-| `_layouts/styles.css`, `main.js`, `payments-prism.js`, `theme-init.js` | The stylesheet (fonts relative to it) and the scripts: navigation panels and mode control; Contents rail, current-page marks and the motion control; theme before first paint |
+| `_layouts/styles.css`, `main.js`, `payments-prism.js`, `theme-init.js` | The stylesheet and the scripts: navigation panels and mode control; Contents rail, current-page marks and the motion control; theme before first paint |
 
 The home page and the section fronts are composed in their Markdown bodies from the stylesheet's components, so a site rewrites them without touching a layout:
 
 | Component | Markup |
 | --- | --- |
-| Hero with product visual | `section.hero > .split > .hero-copy` + `figure.tracker` (`.tracker-steps > .tracker-step`) |
+| Hero with product visual | `section.hero.band > .split > .hero-copy` + `.hero-media` (an optional `img.hero-photo`, then `figure.tracker` with `.tracker-steps > .tracker-step`) |
+| Audience paths | `ul.paths > li.path` (an image, then `.path-body` with a linked `h3`) |
+| Service status | `.status-board` with `ul.status-list` (`.status-state`, `.is-planned`) or `ul.cutoffs` |
+| News and events | `ul.news-grid > .card` (`.card-image` with `.card-media`) and `ol.events > li.event` (`time.event-date`) |
 | Figures | `dl.stats > .stat`, with a `.sample-note` while they are samples |
 | Bento | `ul.bento > li.tile` (`.tile-wide`, `.tile-feature`; `.bento-4` for four across) |
 | Message flow | `ol.flow > .flow-node` and `.flow-link` |
@@ -50,7 +57,7 @@ The home page and the section fronts are composed in their Markdown bodies from 
 | Code | `figure.code-window` with optional `[data-tabs]` request and response tabs and a copy button |
 | Reach | `ul.reach > li.region` with currency chips and a cut-off list |
 | Cards, routes, steps, FAQ | `ul.cards > .card`, `.audience`, `ol.steps`, `.faq details` |
-| Deep band | `section.band`, the same navy in both schemes, with `.closing` for the final call |
+| Deep band | `section.band`, on the ink in both schemes, with `.closing` for the final call |
 
 Icons are beonux web glyphs, inlined without their `<title>` and hidden from assistive technology.
 
@@ -84,7 +91,7 @@ Contact (`layout: contact`): `form_action`, `form_subject`, `form_note` (HTML), 
 
 ## Sample content
 
-Payments is a sample brand. Every figure, corridor, cut-off and payment on the demo is marked "Sample" where it appears; the ISO 20022 message names, the status codes and the regulatory dates are real. `content/` also holds short sample pages for the French, German, Dutch, Spanish and Italian editions the language menu links to. `assets/_root/` holds the Inter and JetBrains Mono subsets (SIL Open Font License 1.1), the sandbox scripts, three sample CSV files and a sample `security.txt`.
+Payments is a sample brand. Every figure, corridor, cut-off, service status, event and payment on the demo is marked "Sample" where it appears; the photographs come from cloudcdn.pro stocks; the ISO 20022 message names, the status codes and the regulatory dates are real. `content/` also holds short sample pages for the French, German, Dutch, Spanish and Italian editions the language menu links to. `assets/_root/` holds the sandbox scripts, three sample CSV files and a sample `security.txt`.
 
 ## Known limits
 

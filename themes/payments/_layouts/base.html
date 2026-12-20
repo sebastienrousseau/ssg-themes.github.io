@@ -39,8 +39,8 @@
     <link rel="apple-touch-icon" href="{{brand_icon}}" />{{else}}<link rel="icon" type="image/svg+xml" href="/assets/marks/payments-favicon.svg" />{{/if}}
 
     <meta name="color-scheme" content="light dark" />
-    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#0d1526" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#fcf7f0" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1a1414" media="(prefers-color-scheme: dark)" />
     <meta name="view-transition" content="same-origin" />
 
     <script type="application/ld+json">
@@ -70,9 +70,8 @@
     </script>
 
     <!-- Skeletonic Core first, then the theme. Both live in _layouts/, so
-         ssg fingerprints them and adds integrity hashes. The latin Inter
-         subset is preloaded because the first text painted needs it. -->
-    <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin />
+         ssg fingerprints them and adds integrity hashes. Text uses the
+         system stack, so nothing is downloaded before first paint. -->
     <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
     <link rel="stylesheet" href="{{site_path}}styles.css" />
     <script src="{{site_path}}theme-init.js"></script>
