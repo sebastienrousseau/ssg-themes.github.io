@@ -9,6 +9,7 @@
  * where there is none. */
 import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
+import { settle } from './settle.mjs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8733';
 const OUT = process.env.SHOT_OUT || 'showcase/images/screenshot.png';
@@ -18,9 +19,10 @@ const page = await browser.newPage({
   viewport: { width: 1500, height: 1000 },
   deviceScaleFactor: 1,
   colorScheme: 'light',
+  reducedMotion: 'reduce',
 });
 await page.goto(`${BASE}/`, { waitUntil: 'load' });
-await page.waitForTimeout(400);
+await settle(page);
 await page.screenshot({ path: OUT });
 await browser.close();
 console.log(`  ${OUT}  1500x1000`);
