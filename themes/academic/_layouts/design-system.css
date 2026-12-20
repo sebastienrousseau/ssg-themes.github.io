@@ -2422,7 +2422,7 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
 
 /* Site chrome (scripts/lib/_site_nav.py, written into every layout by
    scripts/generators/sync_site_chrome.py). The announcement bar is
-   secondary: it follows <main> and opens the footer band, so the page's
+   secondary: it follows the main landmark and opens the footer band, so the page's
    h1 and lead come first; its text starts on the header's content edge,
    as the footer's does. */
 .ap-announce {
@@ -2471,7 +2471,7 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
 @media (width < 30em) { .ap-foot .cols { grid-template-columns: 1fr; } }
 
 /* Theme additions (theme only). A site with logo images
-   keeps <img class="brand-logo">; the sample names kinds of work instead,
+   keeps an img.brand-logo; the sample names kinds of work instead,
    as text tiles on the same light card in both schemes. */
 .brands .brand-word {
   display: flex; align-items: center; justify-content: center; text-align: center;
@@ -2494,7 +2494,7 @@ html[data-theme="dark"] .ap-feat-desc { color: #c8c8d0; }
 @media (prefers-color-scheme: dark) { html:not([data-theme="light"]) .ap-feat-desc { color: #c8c8d0; } }
 .ap-nav .ap-search { min-width: 44px; }
 
-/* Readability floor. Every paragraph of body copy in <main> is at least
+/* Readability floor. Every paragraph of body copy in the main landmark is at least
    16px with a 1.5 line height (the gallery's content-first gate). The
    small-text token resolves to 1rem inside a paragraph, so card excerpts,
    notes and FAQ answers keep their own rules and still read at 16px; the

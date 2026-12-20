@@ -23,7 +23,7 @@
     </section>
 {{/if}}
     <div class="content ap-section">
-      <div class="wrap{{#if listing_eyebrow}} report-wrap{{/if}}">{{#if listing_eyebrow}}<section class="tag-landing" aria-labelledby="listing-heading"><header class="tag-landing-hero"><p class="eyebrow">{{listing_eyebrow}}</p><h1 id="listing-heading">{{name}}</h1><p class="tag-landing-meta">{{!listing_meta}}</p></header>{{!content}}</section>{{else}}{{!content}}{{/if}}</div>
+      <div class="wrap{{#if listing_eyebrow}} report-wrap{{/if}}">{{#if listing_eyebrow}}<section class="tag-landing" aria-labelledby="listing-heading"><header class="tag-landing-hero"><p class="eyebrow">{{listing_eyebrow}}</p><h1 id="listing-heading">{{name}}</h1>{{#if subtitle}}<p class="deck">{{subtitle}}</p>{{/if}}<p class="tag-landing-meta">{{!listing_meta}}</p></header>{{!content}}</section>{{else}}{{!content}}{{/if}}</div>
     </div>
     </main>
 

@@ -8,6 +8,10 @@
 {{/if}}{{#if page_cs_hub}}      .cs-breadcrumb a{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
       .cs-grid .cs-card-title a{display:block;min-height:44px}
       .cs-grid .cs-card-media{aspect-ratio:3/2;min-height:0;align-self:center}
+      /* The hero photo (3:2-ish) covers the hero box. However short the
+         copy, the box stays tall enough to show at least 70% of the
+         photo's height: a width-to-height ratio of 2.2 at most. */
+      .cs-hub-hero{min-height:max(min(66svh,520px),calc(100vw / 2.2))}
       @media (max-width:600px){.cs-hub-hero{display:block;min-height:0}.cs-hub-hero .cs-hero-media,.cs-hub-hero figure.cs-hero-media{position:relative;inset:auto;height:auto;aspect-ratio:16/10}}
 {{/if}}{{#if page_speaking}}      /* ============================================================
          Speaking page: FT/Bloomberg-style speaker template, adapted to
