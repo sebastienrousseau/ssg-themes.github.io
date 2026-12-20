@@ -1,8 +1,9 @@
 # Portfolio
 
 Portfolio is an expressive creative-portfolio theme for Static Site Generator.
-It translates cinematic type, energetic geometry and studio pacing into an
-original, image-free composition.
+It sets large serif type, an ivory, ink and antique-gold palette and
+photo-led case studies on one golden-ratio system: the type scale, the
+spacing scale and the 38.2 / 61.8 column splits all derive from phi.
 
 ![Portfolio screenshot](images/screenshot.png)
 
@@ -15,8 +16,8 @@ ssg build -f themes/portfolio/ssg.toml
 ```
 
 The committed `skeletonic.min.css` is the published Skeletonic Stylus v3.0.0
-core. It loads before the hand-authored `styles.css`, so the theme's cascade
-layers override the framework. Change `base_url`, the demonstration content
+core. It loads before the hand-authored `styles.css`, whose unlayered rules
+override the framework. Change `base_url`, the demonstration content
 and the contact address before deployment.
 
 ## Accessibility and resilience
