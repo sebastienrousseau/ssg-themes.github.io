@@ -132,8 +132,8 @@ statique, en anglais et en français, avec des flux et un plan du site.
 ## Des ondes et des spectres en direct
 
 Les ondes de la page d'accueil et du guide des vues du signal sont
-dessinées par une bibliothèque libre d'ondes sur canevas, utilisée sous
-licence MIT ; sa notice est livrée avec le thème. Le site sert sa propre
+dessinées par [Sine Wave Generator](https://github.com/sebastienrousseau/sine-wave-generator), une bibliothèque libre d'ondes
+sur canevas utilisée sous licence MIT ; sa notice est livrée avec le thème. Le site sert sa propre
 copie, non modifiée, de la version publiée, avec une empreinte
 d'intégrité, si bien qu'aucun script ne vient d'un autre hôte. Le spectre
 est mesuré dans le navigateur par une transformée de Fourier, et le

@@ -69,3 +69,32 @@ class AnonymousThemeTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+def credit_errors(theme_name: str, text: str) -> list[str]:
+    """check_anonymous errors for one content page in theme `theme_name`."""
+    with tempfile.TemporaryDirectory() as tmp:
+        theme = Path(tmp) / theme_name
+        page = theme / "content" / "colophon.md"
+        page.parent.mkdir(parents=True)
+        page.write_text(text, encoding="utf-8")
+        return validate.check_anonymous(theme, theme_name)
+
+
+class CreditExceptionTest(unittest.TestCase):
+    CREDIT = (
+        "Drawn by [Sine Wave Generator]"
+        "(https://github.com/sebastienrousseau/sine-wave-generator)."
+    )
+
+    def test_audio_may_credit_its_wave_library(self) -> None:
+        self.assertEqual(credit_errors("audio", self.CREDIT), [])
+
+    def test_other_themes_may_not(self) -> None:
+        errors = credit_errors("cli", self.CREDIT)
+        self.assertTrue(any("sine wave generator" in e for e in errors), errors)
+        self.assertTrue(any("rousseau" in e for e in errors), errors)
+
+    def test_audio_still_may_not_name_the_owner(self) -> None:
+        errors = credit_errors("audio", "Written by Sebastien Rousseau.")
+        self.assertEqual(len(errors), 2)

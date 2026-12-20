@@ -88,9 +88,9 @@ static HTML in English and French, with feeds and a sitemap.
 
 ## Live waves and spectra
 
-The waves on the home page and the signal views guide are drawn by an
-open-source canvas wave library, used under the MIT licence; its notice
-ships with the theme. The site serves its own unmodified copy of the
+The waves on the home page and the signal views guide are drawn by
+[Sine Wave Generator](https://github.com/sebastienrousseau/sine-wave-generator), an open-source canvas wave library used under
+the MIT licence; its notice ships with the theme. The site serves its own unmodified copy of the
 release build, with a subresource integrity hash, so no script comes from
 another host. The spectrum is measured in the browser
 with a Fourier transform, and the microphone is only used when you press

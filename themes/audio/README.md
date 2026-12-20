@@ -17,7 +17,7 @@ Product site theme for audio software: a command-line tool, a library or a deskt
 | `_layouts/styles.css`, `skeletonic.min.css` | Tokens and components; Skeletonic CSS |
 | `_layouts/main.js`, `theme-init.js` | Menu, panels and colour-scheme runtime |
 | `_layouts/audio-visuals.js` | The live visuals: wave regions, spectrum bars, the analyser and its microphone source |
-| `_layouts/wave-engine.js`, `audio-sync.js` | Vendored release builds of an MIT canvas wave library and its Web Audio analyser; provenance and licence in `LICENSES/wave-engine.txt` |
+| `_layouts/wave-engine.js`, `audio-sync.js` | Vendored release builds of [Sine Wave Generator](https://github.com/sebastienrousseau/sine-wave-generator) (MIT) and its Web Audio analyser; provenance and licence in `LICENSES/wave-engine.txt` |
 
 `content/` holds seventeen sample pages in English, each with a French translation.
 

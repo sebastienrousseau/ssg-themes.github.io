@@ -144,6 +144,15 @@ OWNER_URLS_ALLOWED = (
     "github.com/sebastienrousseau/ssg-themes.github.io",
     "github.com/sebastienrousseau/static-site-generator",
 )
+# Credits a theme may give by name, as theme -> allowed text. The audio
+# theme draws its waves with Sine Wave Generator and credits it, with a link,
+# on purpose (the owner's cross-marketing); every other theme stays anonymous.
+CREDITS_ALLOWED = {
+    "audio": (
+        "github.com/sebastienrousseau/sine-wave-generator",
+        "sine wave generator",
+    ),
+}
 
 # Screenshot sizes required by theme registries (Hugo's is the strictest).
 MIN_SCREENSHOT = (1500, 1000)
@@ -536,7 +545,7 @@ def check_anonymous(theme: Path, name: str) -> list[str]:
             text = path.read_text(encoding="utf-8").lower()
         except (OSError, UnicodeDecodeError):
             continue
-        for url in OWNER_URLS_ALLOWED:
+        for url in OWNER_URLS_ALLOWED + CREDITS_ALLOWED.get(name, ()):
             text = text.replace(url, "")
         errors.extend(
             f"{name}: {path.relative_to(theme)} names {brand!r}; "
