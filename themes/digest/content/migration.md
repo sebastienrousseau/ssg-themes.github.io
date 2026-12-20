@@ -1,7 +1,7 @@
 ---
 name: "Digest"
 short_name: "Digest"
-title: "Migration | Digest"
+title: "Migrating password hashes to Digest | Digest"
 description: "Move password storage to Digest from another hashing library, keeping existing hashes valid and upgrading them at sign-in."
 keywords: "migration, move password hashes, bcrypt, Argon2"
 author: "SSG Theme Suite"

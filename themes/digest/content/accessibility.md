@@ -1,9 +1,9 @@
 ---
 name: "Digest"
 short_name: "Digest"
-title: "Accessibility statement | Digest"
-description: "How this site is built to be accessible, how every build checks it against WCAG, and how to report a barrier you meet on the site."
-keywords: "accessibility, accessibility statement"
+title: "Accessibility of the Digest documentation | Digest"
+description: "How the Digest docs keep code samples, hash strings, tables and the mode control usable with assistive technology, and how to report a barrier."
+keywords: "digest accessibility, accessibility statement"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"
@@ -12,8 +12,8 @@ language: "en-GB"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Accessibility"
-headline: "Accessibility statement"
-lead: "This site aims to be usable by everyone, with any input device and any assistive technology."
+headline: "Reading the Digest docs with assistive technology"
+lead: "The guides, code samples and tables on this site should work with a keyboard, a screen reader or zoom."
 brand_badge: "1.0"
 cta_label: "Get the library"
 footer_note: "Password hashing that upgrades old hashes as users sign in."
@@ -50,21 +50,30 @@ author_name: "The maintainers"
 author_url: "https://example.com/"
 author_same_as: "https://example.com/about/"
 ---
-## How is the site built for accessibility?
 
+## What does the site do?
+
+- Code samples, including long PHC hash strings such as
+  `$argon2id$v=19$...`, are text in code blocks, so they can be read aloud,
+  zoomed and copied instead of retyped.
+- The API, algorithm and calibration tables have header rows, so each cell
+  is announced with its column.
 - Every text colour pair is checked at a contrast ratio of at least 7:1, and
   borders and focus rings at 3:1, in light and dark mode; the build fails if
   one falls short.
-- Navigation works without JavaScript; on small screens the menu is a
-  disclosure button with its expanded state announced, and Escape closes it.
-- Every page has a skip link, one level-one heading and a language attribute.
-- Light, dark and system themes are available from the header.
+- The light and dark control states its current mode in text for screen
+  readers. On small screens the menu is a disclosure button that announces
+  whether it is open, and Escape closes it.
+- Every page has a skip link, one level-one heading and a language
+  attribute.
 
 ## How is it checked?
 
-Every build runs the contrast check and the site generator's audit, which
-includes its WCAG checks.
+Each build runs the theme's contrast check and the site generator's audit,
+which includes its WCAG checks. A failure stops the deployment.
 
 ## How do I report a barrier?
 
-Use the [contact form](/contact/) and describe the page and the problem.
+Use the [contact form](/contact/). Tell us the page and, if a code sample
+was the problem, which one; security reports still go through the
+[security page](/security/).

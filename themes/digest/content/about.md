@@ -1,9 +1,9 @@
 ---
 name: "Digest"
 short_name: "Digest"
-title: "About the project | Digest"
+title: "About Digest, its packages and licence | Digest"
 description: "Who builds Digest, and the facts about the project: its packages, licence and where its source and security policy live."
-keywords: "about, password hashing library, licence"
+keywords: "digest, about, password hashing library, licence"
 author: "SSG Theme Suite"
 date: "2026-12-08"
 news_publication_date: "2026-12-08"

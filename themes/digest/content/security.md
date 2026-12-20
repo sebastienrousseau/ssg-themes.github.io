@@ -1,7 +1,7 @@
 ---
 name: "Digest"
 short_name: "Digest"
-title: "Security | Digest"
+title: "Security model and vulnerability reports | Digest"
 description: "How to report a vulnerability in Digest, what it defends against, what it leaves to you and how to verify a release."
 keywords: "security, vulnerability report, threat model"
 author: "SSG Theme Suite"
