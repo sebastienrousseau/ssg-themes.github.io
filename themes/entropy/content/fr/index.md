@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Entropy : des nombres aléatoires pour Rust"
-description: "Entropy est un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
+title: "Entropy | Thème pour bibliothèque de nombres aléatoires"
+description: "Entropy est un thème SSG pour le site d'une bibliothèque de nombres aléatoires, présenté avec un exemple en Rust : générateur rapide, graines, moteur sûr."
 keywords: "générateur de nombres aléatoires, rng, rust, lois de probabilité, quasi aléatoire"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -155,7 +155,7 @@ stat_3_label: "Suites quasi aléatoires"
 stat_3_value: "3"
 stat_4_label: "Options de compilation"
 stat_4_value: "7"
-stream_label: "Options de compilation de Entropy"
+stream_label: "Options de compilation d'Entropy"
 stream_1: "std (par défaut)"
 stream_2: "alloc"
 stream_3: "serde"
@@ -164,7 +164,7 @@ stream_5: "pcg"
 stream_6: "crypto"
 stream_7: "quasirandom"
 ---
-## Qu'est-ce que Entropy ?
+## Qu'est-ce qu'Entropy ?
 
 Entropy est une bibliothèque libre de nombres aléatoires pour Rust. Un
 seul type `Random` couvre les besoins courants : entiers dans un intervalle,

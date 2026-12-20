@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Contribuer à Entropy | Entropy"
-description: "Comment proposer une modification à Entropy : les contrôles de chaque pull request, les conventions de commit et la licence des contributions."
+title: "Contribuer des moteurs et des lois | Entropy"
+description: "Comment contribuer à Entropy : proposer un moteur ou une loi, les contrôles statistiques et de reproductibilité, le style des commits et la licence."
 keywords: "contribuer, pull request, logiciel libre"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "contribute"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Contribuer"
-headline: "Contribuer"
-lead: "Les tickets, les corrections de documentation et le code sont tous les bienvenus."
+headline: "Enrichir Entropy"
+lead: "Nouvelles lois, nouveaux moteurs, documentation et corrections sont bienvenus, avec quelques contrôles qui gardent les suites stables."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
@@ -61,24 +61,26 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Avant de commencer
+## Proposez d'abord
 
-Ouvrez un ticket pour toute modification plus importante qu'une petite
-correction, afin d'en discuter avant d'y consacrer du temps.
+Un nouveau moteur ou une nouvelle loi demande un ticket avant tout code.
+Indiquez l'article ou l'implémentation de référence suivie, pour que la
+relecture puisse comparer les sorties.
 
-## Ce que chaque pull request doit passer
+## Ce qu'une pull request doit passer
 
-1. Le code est formaté et le linter ne signale rien.
-2. Tous les tests passent, y compris les exemples de la documentation.
-3. Un nouveau comportement s'accompagne d'un test qui échoue sans lui.
-4. Les éléments publics sont documentés.
+1. Le formatage et l'analyseur ne signalent rien.
+2. Les tests unitaires et les exemples de la documentation passent.
+3. Un nouveau moteur passe les batteries de tests statistiques.
+4. Des tests à graine connue montrent que les suites existantes sont
+   inchangées, ou le changement est marqué comme incompatible.
+5. Les éléments publics sont documentés.
 
-## Conventions de commit
+## Style des commits
 
-Les commits suivent les Conventional Commits (`feat:`, `fix:`, `docs:`,
-etc.), avec un sujet à l'impératif de 50 caractères au plus.
+Conventional Commits, par exemple `feat(dist): add a gamma distribution`,
+avec un sujet à l'impératif de 50 caractères au plus.
 
-## Licence des contributions
+## Licence
 
-Entropy est publiée sous licence MIT, comme chaque contribution qui
-lui est faite.
+Tout Entropy, contributions comprises, est sous licence MIT.

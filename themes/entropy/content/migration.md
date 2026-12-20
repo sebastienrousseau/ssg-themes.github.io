@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Migration guide | Entropy"
-description: "How to move to Entropy from another random-number library, and between its versions."
+title: "Switching random-number libraries in Rust | Entropy"
+description: "How common calls from other random-number libraries map to Entropy, why seeded sequences change, and what to regenerate when moving to 1.1."
 keywords: "migration, random numbers, upgrade"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "migration"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
-headline: "Moving to Entropy"
-lead: "Most calls map one to one."
+headline: "Switching to Entropy"
+lead: "Most calls have a direct equivalent; the numbers a seed produces do not, so plan to refresh stored expectations."
 nav_migration: "true"
 brand_name: "Entropy"
 brand_id: "your-library"
@@ -62,23 +62,28 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## From another random-number library
+## Equivalent calls
 
-| Elsewhere | Entropy |
+| In another library | In Entropy |
 | :--- | :--- |
 | A thread-local generator | `Random::new()` |
-| A seeded generator | `Random::from_u64_seed(seed)` |
-| A value in a range | `rng.int(low, high)` |
+| A generator from a fixed seed | `Random::from_u64_seed(seed)` |
+| An integer in a range | `rng.int(low, high)` |
 | A float in [0, 1) | `rng.double()` |
 
-Sequences from different libraries differ even with the same seed, so
-regenerate any stored expected values.
+## Why do my seeded tests fail?
 
-## From 1.0 to 1.1
+Two libraries given the same seed produce different sequences, because their
+algorithms differ. Regenerate any expected values your tests store, then
+commit them with the switch.
 
-Bounded integers are now unbiased, which changes the sequence they return
-for a given seed. Regenerate snapshot tests after upgrading.
+## Upgrading from 1.0 to 1.1
 
-## Before you upgrade
+Bounded integers are now unbiased, so `rng.int` returns different values for
+a given seed than in 1.0. Other methods are unchanged. Refresh snapshot tests
+that depend on bounded integers.
 
-Read the [changelog](/changelog/) for the release you are moving to.
+## Every upgrade
+
+Look for "seeded output" in the [release history](/changelog/) before you
+move to a new version.

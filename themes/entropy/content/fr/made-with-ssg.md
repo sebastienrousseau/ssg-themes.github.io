@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Fait avec Static Site Generator | Entropy"
-description: "Entropy · Ce site est construit avec Static Site Generator (SSG) et déployé sous forme de fichiers statiques."
+title: "Comment ce site de hasard est construit | Entropy"
+description: "Le site d'Entropy est du Markdown transformé en pages statiques par Static Site Generator, avec contrôles de contraste, de liens et de métadonnées."
 keywords: "static site generator, ssg, colophon"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "made-with-ssg"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Colophon"
-headline: "Fait avec Static Site Generator"
-lead: "Comment ce site est construit et publié."
+headline: "Les coulisses du site d'Entropy"
+lead: "Des pages en Markdown, un générateur, et un contrôle automatique entre chaque modification et le site en ligne."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
@@ -61,17 +61,24 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Comment ce site est-il construit ?
+## Du Markdown aux pages
 
-Ce site est généré par
+Chaque page part d'un fichier Markdown.
 [Static Site Generator](https://static-site-generator.com/) (SSG), un
-générateur libre écrit en Rust, avec le thème Entropy. Chaque
-modification est construite et déployée par l'intégration continue ; rien de
-ce qui est généré n'est versionné.
+générateur libre écrit en Rust, le met en forme avec le thème Entropy. Une
+tâche d'intégration continue génère et publie le résultat, et le dossier de
+sortie n'est jamais versionné.
 
-## Que vérifie la génération ?
+## Le contrôle avant publication
 
-Chaque génération vérifie le contraste des couleurs du thème, puis lance le
-contrôle qualité et l'audit du générateur : données structurées, liens,
-métadonnées, accessibilité, politique de sécurité du contenu et empreintes
-Subresource Integrity. Un échec bloque le déploiement.
+On vérifie d'abord le contraste des couleurs du thème. Puis le contrôle
+qualité et l'audit du générateur examinent les données structurées, les
+liens, les métadonnées, l'accessibilité, la politique de sécurité du
+contenu et les empreintes Subresource Integrity. Un seul échec laisse
+l'ancien site en ligne.
+
+## Réutiliser Entropy
+
+Le thème est libre : retrouvez-le dans la
+[galerie de thèmes SSG](https://themes.static-site-generator.com/) et
+remplacez la bibliothèque d'exemple par la vôtre.

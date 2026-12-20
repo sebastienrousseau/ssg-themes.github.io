@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Démarrage | Entropy"
-description: "Ajoutez Entropy à un projet Rust et tirez un premier nombre aléatoire."
+title: "Tirer un premier nombre aléatoire en Rust | Entropy"
+description: "Ajoutez Entropy à un projet Rust, lancez un dé avec le générateur par défaut et fixez une graine pour retrouver la même suite à chaque exécution."
 keywords: "démarrage, nombres aléatoires, rust"
 author: "SSG Theme Suite"
 date: "2026-12-08"

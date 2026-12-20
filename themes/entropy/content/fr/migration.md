@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Guide de migration | Entropy"
-description: "Comment passer à Entropy depuis une autre bibliothèque de nombres aléatoires, et d'une version à l'autre."
+title: "Changer de bibliothèque aléatoire en Rust | Entropy"
+description: "Comment les appels courants d'autres bibliothèques aléatoires se traduisent dans Entropy, pourquoi les suites à graine changent, et le passage à 1.1."
 keywords: "migration, nombres aléatoires, mise à jour"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -14,7 +14,7 @@ schema: "page"
 changefreq: "monthly"
 eyebrow: "Migration"
 headline: "Passer à Entropy"
-lead: "La plupart des appels se transposent un pour un."
+lead: "La plupart des appels ont un équivalent direct ; les nombres produits par une graine, non : prévoyez de régénérer les valeurs attendues."
 nav_migration: "true"
 brand_name: "Entropy"
 brand_id: "your-library"
@@ -62,24 +62,28 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Depuis une autre bibliothèque de nombres aléatoires
+## Appels équivalents
 
-| Ailleurs | Entropy |
+| Dans une autre bibliothèque | Dans Entropy |
 | :--- | :--- |
 | Un générateur propre au fil | `Random::new()` |
-| Un générateur amorcé | `Random::from_u64_seed(seed)` |
-| Une valeur dans un intervalle | `rng.int(low, high)` |
+| Un générateur à graine fixe | `Random::from_u64_seed(seed)` |
+| Un entier dans un intervalle | `rng.int(low, high)` |
 | Un flottant dans [0, 1) | `rng.double()` |
 
-Les suites de bibliothèques différentes diffèrent même avec la même graine :
-régénérez les valeurs attendues que vous avez enregistrées.
+## Pourquoi mes tests à graine échouent-ils ?
 
-## De la 1.0 à la 1.1
+Deux bibliothèques qui reçoivent la même graine produisent des suites
+différentes, car leurs algorithmes diffèrent. Régénérez les valeurs
+attendues que vos tests conservent, et versionnez-les avec le changement.
 
-Les entiers bornés sont désormais sans biais, ce qui change la suite
-obtenue pour une graine donnée. Régénérez les tests d'instantanés après la
-mise à jour.
+## De 1.0 à 1.1
 
-## Avant de mettre à jour
+Les entiers bornés sont désormais sans biais : `rng.int` renvoie, pour une
+graine donnée, d'autres valeurs qu'en 1.0. Les autres méthodes ne changent
+pas. Rafraîchissez les tests d'instantanés qui dépendent d'entiers bornés.
 
-Lisez le [journal des modifications](/fr/changelog/) de la version visée.
+## À chaque mise à jour
+
+Cherchez « graine fixe » dans l'[historique des versions](/fr/changelog/)
+avant de passer à une nouvelle version.

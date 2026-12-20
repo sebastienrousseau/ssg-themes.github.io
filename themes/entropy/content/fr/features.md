@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Fonctionnalités | Entropy"
-description: "Ce que fait Entropy : un générateur par défaut rapide, plusieurs moteurs, des suites reproductibles, des lois de probabilité, des suites quasi aléatoires, no_std et WebAssembly."
+title: "Générateurs, moteurs et lois de probabilité | Entropy"
+description: "Ce que fait Entropy : un générateur rapide par défaut, les moteurs PCG et ChaCha20, des suites reproductibles, des lois et des builds no_std."
 keywords: "générateur de nombres aléatoires, moteurs, lois de probabilité, quasi aléatoire, no_std"
 author: "SSG Theme Suite"
 date: "2026-12-08"

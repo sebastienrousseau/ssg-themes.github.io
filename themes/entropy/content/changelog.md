@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Changelog | Entropy"
-description: "What changed in each release of Entropy. Sample entries."
+title: "Release history of the random-number library | Entropy"
+description: "Sample release notes for Entropy: Sobol sequences, the ChaCha20 backend, unbiased bounded integers and the first stable default generator."
 keywords: "changelog, release notes"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Changelog"
-headline: "What changed"
-lead: "The notable changes in each release, newest first."
+headline: "Entropy release history"
+lead: "What changed in each release, newest first, including any change to seeded output."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "A sample random-number library: a fast default generator, optional alternative and cryptographically secure backends, distributions and quasi-random sequences."
@@ -61,7 +61,8 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-These entries are samples that show the format.
+These entries are sample content that shows the format of a release
+history.
 
 ## Unreleased
 
@@ -71,8 +72,9 @@ These entries are samples that show the format.
 
 - Added: a ChaCha20 backend behind the `crypto` feature.
 - Changed: bounded integers use rejection sampling, so they are unbiased.
+  Seeded sequences of bounded integers differ from 1.0.
 
 ## 1.0.0
 
-- First stable release: the default generator, uniform and normal
-  distributions, and `no_std` builds.
+- First stable release: the Xoshiro256++ default generator, uniform and
+  normal distributions, and `no_std` builds.

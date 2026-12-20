@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Entropy | Random-number library website template for SSG"
-description: "Help developers choose a random source with platform coverage, implementation notes and examples for integrating the library."
+title: "Entropy | Random-number library website theme"
+description: "Entropy is an SSG theme for a random-number library's website, shown with a sample Rust library: a fast default generator, seeds and a secure backend."
 keywords: "random number generator, rng, rust, distributions, quasi-random"
 author: "SSG Theme Suite"
 date: "2026-12-08"

@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Security | Entropy"
-description: "How to report a vulnerability in Entropy, which generator to use for secrets and what the library does not promise."
+title: "Secure generation and vulnerability reports | Entropy"
+description: "Which Entropy generator is safe for keys and tokens, what the library does not promise about timing, and how to report a weakness privately."
 keywords: "security, cryptographically secure random, vulnerability report"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "security"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "Security"
-headline: "Security"
-lead: "Which generator to use for secrets, what is promised and how to report a problem."
+headline: "Using Entropy for secrets"
+lead: "Fast generators are predictable by design. Here is which one to use for secrets, and how to report a weakness."
 nav_security: "true"
 brand_name: "Entropy"
 brand_id: "your-library"
@@ -62,22 +62,24 @@ footer_feature_5_label: "Quasi-random sequences"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std and WebAssembly"
 ---
-## How do I report a vulnerability?
+## Which generator is safe for secrets?
 
-Write to security@example.com. Do not open a public issue. You will get an
-acknowledgement, and a fix is released before the problem is made public.
+Only `Random::new_secure()`, available with the `crypto` feature. It runs
+ChaCha20 seeded from the operating system. Xoshiro256++ and PCG pass
+statistical tests, but anyone who sees enough of their output can predict
+the rest, so never use them for keys, tokens or passwords.
 
-## Which generator can I use for secrets?
+## What is not promised?
 
-Only `Random::new_secure()`, from the `crypto` feature. The other backends
-are fast and statistically good, but predictable from their output.
+Constant-time operation. Methods such as rejection sampling take a variable
+number of steps, so do not use Entropy where timing could reveal a secret.
 
-## What does it not promise?
+## Reporting a weakness
 
-Constant-time operation. Do not use the library where timing could leak a
-secret.
+Email security@example.com rather than opening an issue. You will get an
+acknowledgement, and the fix ships before details are made public.
 
-## How do I verify a release?
+## Verifying a download
 
-Every release is signed, and ships with a bill of materials. Check the
-signature before you deploy it.
+Releases are signed and include a software bill of materials. Check the
+signature before you depend on a new version.

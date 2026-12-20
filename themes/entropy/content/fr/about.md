@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "À propos de Entropy | Entropy"
-description: "Qui maintient Entropy, la bibliothèque de nombres aléatoires, comment elle est versionnée et où se trouve son code source."
+title: "Qui maintient la bibliothèque de hasard | Entropy"
+description: "Qui écrit Entropy, l'exemple de bibliothèque de nombres aléatoires pour Rust, ce que ses versions promettent sur les suites à graine fixe."
 keywords: "à propos, bibliothèque de nombres aléatoires, mainteneurs"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "about"
 schema: "page"
 changefreq: "monthly"
 eyebrow: "À propos"
-headline: "À propos de Entropy"
-lead: "Une bibliothèque de nombres aléatoires libre, écrite et maintenue au grand jour."
+headline: "L'équipe et les engagements d'Entropy"
+lead: "Une bibliothèque de nombres aléatoires pour Rust, maintenue en public, avec une règle de version pensée pour les suites reproductibles."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
@@ -61,24 +61,26 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-## Qui développe Entropy ?
+## Qui maintient Entropy ?
 
-Entropy est écrite par les mainteneurs d'Example Co et ses
-contributeurs. Toute personne ayant proposé une modification est créditée
-dans le dépôt.
+Les mainteneurs d'Example Co, une entreprise fictive qui tient lieu
+d'équipe réelle dans cet exemple, relisent et publient Entropy. Des
+contributeurs extérieurs ajoutent des moteurs, des lois de probabilité et
+des corrections, et le dépôt les cite tous.
 
-## Le projet en bref
+## Où trouver quoi ?
 
-| | |
-| :--- | :--- |
-| **Langage** | Rust |
-| **Licence** | MIT |
-| **Code source** | [Le dépôt du code source](https://example.com/your-library/source/) |
-| **Référence de l'API** | [La référence de l'API](https://example.com/your-library/api/) |
-| **Contact** | La [page contact](/fr/contact/) ; les signalements de sécurité comme l'explique la [page sécurité](/fr/security/) |
+- Le code, écrit en Rust et publié sous licence MIT, se trouve dans le
+  [dépôt du code source d'Entropy](https://example.com/your-library/source/).
+- Chaque type et chaque méthode publics sont décrits dans la
+  [référence de l'API d'Entropy](https://example.com/your-library/api/).
+- Les questions passent par la [page contact](/fr/contact/) ; les faiblesses
+  du moteur sûr, par la [page sécurité](/fr/security/).
 
-## Comment est-elle versionnée ?
+## Que promet un numéro de version ?
 
-Entropy suit le versionnage sémantique. Les changements incompatibles
-sont listés dans le [journal des modifications](/fr/changelog/) et expliqués
-dans le [guide de migration](/fr/migration/).
+Entropy suit le versionnage sémantique, avec une règle de plus : tout
+changement des nombres produits par une graine donnée figure dans
+l'[historique des versions](/fr/changelog/) et dans le
+[guide de migration](/fr/migration/), même si l'API ne change pas. Les
+valeurs attendues de vos tests ne cassent jamais sans prévenir.

@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Getting started | Entropy"
-description: "Add Entropy to a Rust project and draw a first random number."
+title: "Draw your first random number in Rust | Entropy"
+description: "Add Entropy to a Rust project, roll a die with the default generator and fix a seed so every run returns the same sequence."
 keywords: "getting started, random numbers, rust"
 author: "SSG Theme Suite"
 date: "2026-12-08"

@@ -1,8 +1,8 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Journal des modifications | Entropy"
-description: "Ce qui a changé dans chaque version de Entropy. Exemples d'entrées."
+title: "Historique des versions de la bibliothèque | Entropy"
+description: "Exemples de notes de version d'Entropy : suites de Sobol, moteur ChaCha20, entiers bornés sans biais et premier générateur stable."
 keywords: "journal des modifications, notes de version"
 author: "SSG Theme Suite"
 date: "2026-12-08"
@@ -13,8 +13,8 @@ translation_key: "changelog"
 schema: "page"
 changefreq: "weekly"
 eyebrow: "Journal des modifications"
-headline: "Ce qui a changé"
-lead: "Les changements notables de chaque version, de la plus récente à la plus ancienne."
+headline: "Historique des versions d'Entropy"
+lead: "Ce qui a changé à chaque version, de la plus récente à la plus ancienne, y compris toute modification des suites à graine fixe."
 brand_name: "Entropy"
 brand_id: "your-library"
 product_description: "Un exemple de bibliothèque de nombres aléatoires : un générateur par défaut rapide, des moteurs optionnels dont un cryptographiquement sûr, des lois de probabilité et des suites quasi aléatoires."
@@ -61,19 +61,21 @@ footer_feature_5_label: "Suites quasi aléatoires"
 footer_feature_6_anchor: "no-std-and-webassembly"
 footer_feature_6_label: "no_std et WebAssembly"
 ---
-Ces entrées sont des exemples qui montrent le format.
+Ces entrées sont des exemples qui montrent la forme d'un historique des
+versions.
 
 ## Non publié
 
-- Ajouté : les suites de Sobol derrière l'option `quasirandom`.
+- Ajouté : les suites de Sobol, avec l'option `quasirandom`.
 
 ## 1.1.0
 
-- Ajouté : un moteur ChaCha20 derrière l'option `crypto`.
-- Modifié : les entiers bornés utilisent l'échantillonnage par rejet, et sont
-  donc sans biais.
+- Ajouté : un moteur ChaCha20, avec l'option `crypto`.
+- Modifié : les entiers bornés utilisent l'échantillonnage par rejet et
+  sont donc sans biais. Les suites d'entiers bornés à graine fixe diffèrent
+  de la version 1.0.
 
 ## 1.0.0
 
-- Première version stable : le générateur par défaut, les lois uniforme et
-  normale, et les compilations `no_std`.
+- Première version stable : le générateur par défaut Xoshiro256++, les lois
+  uniforme et normale, et les builds `no_std`.
