@@ -4,7 +4,12 @@
          Product, Docs, Community and Governance. Without it the earlier
          four columns render unchanged. -->
     {{#if licence_href}}
-    <div class="footer-cols">
+    <div class="footer-cols{{#if footer_tagline}} footer-cols-brand{{/if}}">
+      {{#if footer_tagline}}<div class="footer-brand">
+        <p class="footer-brand-name"><span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6A2 2 0 1 0 9 6A2 2 0 1 0 5 6Z"/><path d="M5 18A2 2 0 1 0 9 18A2 2 0 1 0 5 18Z"/><path d="M15 7.5A2 2 0 1 0 19 7.5A2 2 0 1 0 15 7.5Z"/><path d="M7 8V16"/><path d="M17 9.5C17 13.5 7 12 7 16"/></svg></span> <span>{{brand_name}}</span></p>
+        <p>{{footer_tagline}}</p>
+        <a class="btn btn-primary" href="{{site_path}}{{nav_install_href}}">{{nav_install_label}}</a>
+      </div>{{/if}}
       <div>
         <h2>Product</h2>
         <ul>

@@ -4,7 +4,7 @@
 name = "Opensource"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Open-source project theme: a home page with a one-line install and copy button, version and licence badges, three jobs, a real config and terminal example, platforms, the latest release, docs, community and sponsors; documentation pages with a section menu, breadcrumbs and previous/next links."
+description = "Open-source project theme: a charcoal download hero with the app on screen and a one-line install, project facts, three steps told in alternating bands, editions compared, downloads per platform, the latest release, docs, community, sponsors and FAQ; documentation pages with a section menu, breadcrumbs and previous/next links."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/opensource/"
 
