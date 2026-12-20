@@ -11,4 +11,18 @@
   </div>
 </div>
 <div class="cc-panel prose">{{!content}}</div>
+{{#if faq_title}}
+<section class="faq cc-panel cc-faq" id="faq" aria-labelledby="faq-heading">
+  <div class="cc-faq-inner">
+    <h2 id="faq-heading" class="faq-title">{{faq_title}}</h2>
+    <div class="faq-list">
+      {{#if faq_q1}}<details class="faq-item"><summary>{{faq_q1}}</summary><div class="faq-answer"><p>{{!faq_a1}}</p></div></details>{{/if}}
+      {{#if faq_q2}}<details class="faq-item"><summary>{{faq_q2}}</summary><div class="faq-answer"><p>{{!faq_a2}}</p></div></details>{{/if}}
+      {{#if faq_q3}}<details class="faq-item"><summary>{{faq_q3}}</summary><div class="faq-answer"><p>{{!faq_a3}}</p></div></details>{{/if}}
+      {{#if faq_q4}}<details class="faq-item"><summary>{{faq_q4}}</summary><div class="faq-answer"><p>{{!faq_a4}}</p></div></details>{{/if}}
+      {{#if faq_q5}}<details class="faq-item"><summary>{{faq_q5}}</summary><div class="faq-answer"><p>{{!faq_a5}}</p></div></details>{{/if}}
+    </div>
+  </div>
+</section>
+{{/if}}
 {{/block}}

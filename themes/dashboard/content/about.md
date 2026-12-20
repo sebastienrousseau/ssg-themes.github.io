@@ -81,6 +81,17 @@ current_about: "true"
 crumb: "About this theme"
 headline: "About the Dashboard theme"
 lead: "An admin and operations dashboard you publish as static pages: the shell of an app, the data of a report."
+faq_title: "Questions about Dashboard"
+faq_q1: "Is the data on these pages real?"
+faq_a1: "No. It is the MCP estate of a fictional company: three agents, five servers on example domains and two weeks of invented traffic. Replace it with your own before you publish."
+faq_q2: "Where does a page get its figures?"
+faq_a2: "From its own file at build time. Key figures and the status ring are front-matter fields; charts, tables and drawers are HTML in the Markdown body. There is no database and no client-side fetch."
+faq_q3: "Does the dashboard update by itself?"
+faq_a3: "No. It is a static site: rebuild it to show new figures. The settings form posts nowhere until you give it an endpoint."
+faq_q4: "Does it work without JavaScript?"
+faq_a4: "The pages, charts and tables do. Sorting, filtering and the drawer need JavaScript; without it the tables stay readable in their written order."
+faq_q5: "Can I use it from the keyboard?"
+faq_a5: "Yes. Press <kbd>?</kbd> on any page for the shortcuts: <kbd>/</kbd> searches, <kbd>G</kbd> then a letter moves between pages, and <kbd>Esc</kbd> closes the drawer."
 ---
 ## What it is for
 

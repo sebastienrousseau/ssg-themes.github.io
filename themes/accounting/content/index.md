@@ -102,6 +102,17 @@ suite3_body: "A Language Server Protocol server for reversing-entry data files."
 suite3_url: "https://example.com/source-lsp"
 suite3_link: "yourlib-lsp source"
 suite_cta: "Every package in the suite"
+faq_title: "Questions about Accounting"
+faq_q1: "Which bank messages does it read?"
+faq_a1: "ISO 20022 camt.053 statements, camt.052 intraday reports and camt.054 debit and credit notifications, each into the same typed, JSON-serialisable model."
+faq_q2: "Do I have to write Python to use it?"
+faq_a2: "No. The CLI and the REST API call the same <code>yourlib.services</code> facade as the Python library, and the CLI reads from stdin with <code>-i -</code>."
+faq_q3: "How do I know a reversing entry is valid?"
+faq_a3: "Every reversal is checked against the ISO 20022 schemas bundled with the package. A reversal that does not validate is never returned."
+faq_q4: "Is it safe to parse files from outside my company?"
+faq_a4: "XML is parsed with entity expansion off, a pre-flight guard caps the file size, and inline DOCTYPE and ENTITY declarations are refused."
+faq_q5: "What licence is it under?"
+faq_a5: "The sample library is open source under the MIT licence. This page is sample content for the Accounting theme."
 ---
 Accounting is a sample open-source Python library, CLI and REST API
 for ISO 20022 Bank-to-Customer cash management messages. It reads the
