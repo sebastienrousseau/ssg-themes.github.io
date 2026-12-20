@@ -1,7 +1,7 @@
 /**
  * SPDX-License-Identifier: MIT
- * Specification theme: colour mode, navigation drawer, search slot and the
- * filterable FAQ. No brand strings; nothing here fetches off-origin.
+ * Specification theme: colour mode, navigation drawer, search slot and
+ * scrollable table regions. No brand strings; nothing here fetches off-origin.
  */
 
 'use strict';
@@ -114,113 +114,7 @@
   }
   window.searchModal = searchModal;
 
-  /* 4. Interactive FAQ Controller */
-  function updateFaqCountLabel(countLabel, visibleCount, totalCount, query, currentCategory) {
-    if (!countLabel) return;
-    if (query) {
-      countLabel.textContent = 'Showing ' + visibleCount + ' of ' + totalCount + ' questions for "' + query + '"';
-    } else if (currentCategory !== 'all') {
-      var activePill = document.querySelector('.faq-pill.active');
-      var catName = activePill ? activePill.childNodes[0].textContent.trim() : currentCategory;
-      countLabel.textContent = 'Showing ' + visibleCount + ' of ' + totalCount + ' questions in ' + catName;
-    } else {
-      countLabel.textContent = 'Showing ' + visibleCount + ' of ' + totalCount + ' questions';
-    }
-  }
-
-  function filterFaqCards(faqCards, currentCategory, query) {
-    var visibleCount = 0;
-    faqCards.forEach(function (card) {
-      var cardCategory = card.getAttribute('data-category') || '';
-      var categoryMatch = (currentCategory === 'all') || (cardCategory === currentCategory);
-      var textContent = (card.textContent || '').toLowerCase();
-      var searchMatch = !query || textContent.indexOf(query) !== -1;
-
-      if (categoryMatch && searchMatch) {
-        card.style.display = '';
-        visibleCount++;
-      } else {
-        card.style.display = 'none';
-      }
-    });
-    return visibleCount;
-  }
-
-  function bindFaqToggleAll(toggleAllBtn, faqCards) {
-    if (!toggleAllBtn) return;
-    toggleAllBtn.addEventListener('click', function () {
-      var nextState = toggleAllBtn.getAttribute('aria-expanded') !== 'true';
-      toggleAllBtn.setAttribute('aria-expanded', String(nextState));
-      var btnText = toggleAllBtn.querySelector('.btn-text');
-      if (btnText) {
-        btnText.textContent = nextState ? 'Collapse all' : 'Expand all';
-      }
-      faqCards.forEach(function (card) {
-        if (card.style.display !== 'none') card.open = nextState;
-      });
-    });
-  }
-
-  function initFaqController() {
-    var faqCards = document.querySelectorAll('.faq-card');
-    if (!faqCards.length) return;
-
-    var searchInput = document.getElementById('faqSearchInput');
-    var filterPills = document.querySelectorAll('.faq-pill');
-    var countLabel = document.getElementById('faqCountLabel');
-    var toggleAllBtn = document.getElementById('faqToggleAllBtn');
-    var noResults = document.getElementById('faqNoResults');
-    var resetBtn = document.getElementById('faqResetBtn');
-    var state = { category: 'all', query: '' };
-
-    function applyFilters() {
-      var trimmed = state.query.trim();
-      var visible = filterFaqCards(faqCards, state.category, trimmed.toLowerCase());
-      updateFaqCountLabel(countLabel, visible, faqCards.length, trimmed, state.category);
-      if (noResults) noResults.classList.toggle('visible', visible === 0);
-      if (trimmed && visible > 0 && visible <= 3) {
-        faqCards.forEach(function (c) { if (c.style.display !== 'none') c.open = true; });
-      }
-    }
-
-    if (searchInput) {
-      searchInput.addEventListener('input', function (e) { state.query = e.target.value; applyFilters(); });
-      searchInput.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape') { searchInput.value = ''; state.query = ''; applyFilters(); }
-      });
-    }
-
-    filterPills.forEach(function (pill) {
-      pill.addEventListener('click', function () {
-        filterPills.forEach(function (p) {
-          p.classList.remove('active');
-          p.setAttribute('aria-pressed', 'false');
-        });
-        pill.classList.add('active');
-        pill.setAttribute('aria-pressed', 'true');
-        state.category = pill.getAttribute('data-filter') || 'all';
-        applyFilters();
-      });
-    });
-
-    bindFaqToggleAll(toggleAllBtn, faqCards);
-
-    if (resetBtn) {
-      resetBtn.addEventListener('click', function () {
-        if (searchInput) searchInput.value = '';
-        state.query = '';
-        state.category = 'all';
-        filterPills.forEach(function (p) {
-          var all = p.getAttribute('data-filter') === 'all';
-          p.classList.toggle('active', all);
-          p.setAttribute('aria-pressed', String(all));
-        });
-        applyFilters();
-      });
-    }
-  }
-
-  /* 5. Wide tables scroll inside their own region; make that region
+  /* 4. Wide tables scroll inside their own region; make that region
      reachable and named for keyboard and screen-reader users. */
   function initScrollRegions() {
     document.querySelectorAll('.table-responsive').forEach(function (el) {
@@ -238,7 +132,6 @@
     initScrollRegions();
     initThemeToggle();
     initNavigationDrawer();
-    initFaqController();
   }
 
   placeSearch();

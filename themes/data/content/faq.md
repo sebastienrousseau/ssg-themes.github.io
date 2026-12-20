@@ -67,14 +67,11 @@ legal_note: "Sample content under the MIT licence. <a href=\"/legal/\">Legal and
 nav_faq: "true"
 ---
 
-## Is anything uploaded?
-
-No. The app runs in your tab.
-
-## How are findings exported?
-
-The Studio column in the [workspace](/workspace/) offers them as JSON.
-
-## What does it cost?
-
-Nothing. It is open source under the MIT licence.
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Using Data</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Is anything uploaded?</summary><div class="faq-answer"><p>No. The app runs in your tab.</p></div></details>
+<details class="faq-item"><summary>How are findings exported?</summary><div class="faq-answer"><p>The Studio column in the <a href="/workspace/">workspace</a> offers them as JSON.</p></div></details>
+<details class="faq-item"><summary>What does it cost?</summary><div class="faq-answer"><p>Nothing. It is open source under the MIT licence.</p></div></details>
+</div>
+</section>

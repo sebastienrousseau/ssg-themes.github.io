@@ -119,29 +119,18 @@ label_platforms: "Plateformes et cibles"
 slug_made_with: "fait-avec-static-site-generator/"
 label_made_with: "Fait avec Static Site Generator"
 ---
-## Qu'est-ce que Science ?
 
-Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires.
-
-## Est-elle cryptographiquement sûre ?
-
-Le générateur par défaut ne l'est pas. Activez l'option crypto et utilisez Random::new_secure() pour les secrets.
-
-## Puis-je obtenir les mêmes nombres à chaque exécution ?
-
-Oui. Amorcez vous-même le générateur avec from_u64_seed : la suite est la même à chaque exécution et sur chaque plateforme.
-
-## Fonctionne-t-elle sans la bibliothèque standard ?
-
-Oui. Sans les fonctionnalités par défaut, le cœur se compile pour les cibles embarquées et wasm32 sans allocateur.
-
-## Quel moteur choisir ?
-
-Le moteur par défaut pour les simulations, les jeux et les tests ; PCG quand la mémoire est comptée ; ChaCha20 pour tout ce qui est secret.
-
-## Combien coûte-t-elle, et sous quelle licence ?
-
-Rien. Science est un logiciel libre sous licence MIT.
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Utiliser Science</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Qu'est-ce que Science ?</summary><div class="faq-answer"><p>Une bibliothèque libre de nombres aléatoires pour Rust, avec un générateur par défaut rapide, des moteurs optionnels, des lois de probabilité et des suites quasi aléatoires.</p></div></details>
+<details class="faq-item"><summary>Est-elle cryptographiquement sûre ?</summary><div class="faq-answer"><p>Le générateur par défaut ne l'est pas. Activez l'option crypto et utilisez Random::new_secure() pour les secrets.</p></div></details>
+<details class="faq-item"><summary>Puis-je obtenir les mêmes nombres à chaque exécution ?</summary><div class="faq-answer"><p>Oui. Amorcez vous-même le générateur avec from_u64_seed : la suite est la même à chaque exécution et sur chaque plateforme.</p></div></details>
+<details class="faq-item"><summary>Fonctionne-t-elle sans la bibliothèque standard ?</summary><div class="faq-answer"><p>Oui. Sans les fonctionnalités par défaut, le cœur se compile pour les cibles embarquées et wasm32 sans allocateur.</p></div></details>
+<details class="faq-item"><summary>Quel moteur choisir ?</summary><div class="faq-answer"><p>Le moteur par défaut pour les simulations, les jeux et les tests ; PCG quand la mémoire est comptée ; ChaCha20 pour tout ce qui est secret.</p></div></details>
+<details class="faq-item"><summary>Combien coûte-t-elle, et sous quelle licence ?</summary><div class="faq-answer"><p>Rien. Science est un logiciel libre sous licence MIT.</p></div></details>
+</div>
+</section>
 
 <script type="application/ld+json">
 {

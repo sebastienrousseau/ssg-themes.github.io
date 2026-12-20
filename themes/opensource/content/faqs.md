@@ -49,32 +49,15 @@ copyright_holder: "The Open Source maintainers"
 licence_note: "Open Source is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
-## What is Open Source?
 
-A free command-line tool that builds a project, checks the result and
-signs every release. See the [features](/features/).
-
-## How do I install it?
-
-With the one-line install script, or from a signed package. See
-[getting started](/getting-started/#install-opensource).
-
-## Does the old command line still work?
-
-Yes, with a warning, until version 3. See the
-[migration guide](/migration/).
-
-## Which platforms does it run on?
-
-Linux, macOS and Windows, on x86_64 and arm64. See
-[platforms](/features/#platforms).
-
-## How do I know a release is genuine?
-
-Check its SHA-256 sum and its OpenPGP signature; the
-[verification guide](/security/#check-a-download) shows the commands.
-
-## What licence is it under, and who pays for it?
-
-MIT, as the [terms](/terms/#the-mit-licence) say. Sponsors pay the running
-costs; see [sponsor the project](/contribute/#sponsor-the-project).
+<section class="faq" aria-labelledby="faq-heading">
+<h2 id="faq-heading" class="faq-title">Using Open Source</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>What is Open Source?</summary><div class="faq-answer"><p>A free command-line tool that builds a project, checks the result and signs every release. See the <a href="/features/">features</a>.</p></div></details>
+<details class="faq-item"><summary>How do I install it?</summary><div class="faq-answer"><p>With the one-line install script, or from a signed package. See <a href="/getting-started/#install-opensource">getting started</a>.</p></div></details>
+<details class="faq-item"><summary>Does the old command line still work?</summary><div class="faq-answer"><p>Yes, with a warning, until version 3. See the <a href="/migration/">migration guide</a>.</p></div></details>
+<details class="faq-item"><summary>Which platforms does it run on?</summary><div class="faq-answer"><p>Linux, macOS and Windows, on x86_64 and arm64. See <a href="/features/#platforms">platforms</a>.</p></div></details>
+<details class="faq-item"><summary>How do I know a release is genuine?</summary><div class="faq-answer"><p>Check its SHA-256 sum and its OpenPGP signature; the <a href="/security/#check-a-download">verification guide</a> shows the commands.</p></div></details>
+<details class="faq-item"><summary>What licence is it under, and who pays for it?</summary><div class="faq-answer"><p>MIT, as the <a href="/terms/#the-mit-licence">terms</a> say. Sponsors pay the running costs; see <a href="/contribute/#sponsor-the-project">sponsor the project</a>.</p></div></details>
+</div>
+</section>

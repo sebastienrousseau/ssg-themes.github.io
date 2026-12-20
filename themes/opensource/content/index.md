@@ -114,7 +114,6 @@ sponsor_4: "Tidewater Co-op"
 sponsors_note: "Sample sponsors: these organisations are fictional."
 sponsor_label: "Become a sponsor"
 sponsor_href: "contribute/#sponsor-the-project"
-questions_title: "Questions"
 closing_title: "Install Open Source in one line"
 closing_lead: "Free and open source under the MIT licence, on Linux, macOS and Windows."
 brand_mark: "O"
@@ -150,17 +149,14 @@ copyright_holder: "The Open Source maintainers"
 licence_note: "Open Source is a fictional sample project, free and open source under the MIT licence."
 app_license: '"https://opensource.org/licenses/MIT"'
 ---
-### Is Open Source free?
 
-Yes. Open Source is MIT licensed, and there is no paid edition. Sponsors fund
-the project's running costs; they do not get features others lack.
-
-### Does it replace my build tool?
-
-No. Open Source runs your existing build steps through its plugins, then checks
-the result and packages it. See [what Open Source does not do](/features/#what-opensource-does-not-do).
-
-### How do I know a download is genuine?
-
-Each package has a SHA-256 sum and an OpenPGP signature. The
-[verification guide](/security/#check-a-download) shows the two commands.
+<section class="faq band band-soft" id="questions" aria-labelledby="questions-heading">
+<div class="container">
+<h2 id="questions-heading" class="faq-title">Questions</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Is Open Source free?</summary><div class="faq-answer"><p>Yes. Open Source is MIT licensed, and there is no paid edition. Sponsors fund the project's running costs; they do not get features others lack.</p></div></details>
+<details class="faq-item"><summary>Does it replace my build tool?</summary><div class="faq-answer"><p>No. Open Source runs your existing build steps through its plugins, then checks the result and packages it. See <a href="/features/#what-opensource-does-not-do">what Open Source does not do</a>.</p></div></details>
+<details class="faq-item"><summary>How do I know a download is genuine?</summary><div class="faq-answer"><p>Each package has a SHA-256 sum and an OpenPGP signature. The <a href="/security/#check-a-download">verification guide</a> shows the two commands.</p></div></details>
+</div>
+</div>
+</section>

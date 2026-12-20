@@ -95,32 +95,32 @@ t_built_with: "Built with"
 
 Answers about downloading, configuring and publishing the AI documentation theme.
 
-## Getting started
+<section class="faq" aria-labelledby="getting-started">
+<h2 id="getting-started" class="faq-title">Getting started</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>What is AI?</summary><div class="faq-answer"><p>AI is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.</p></div></details>
+<details class="faq-item"><summary>Where can I download AI?</summary><div class="faq-answer"><p>Download the ZIP or tar.gz archive from <a href="/getting-started/">getting started</a>, or browse the theme source.</p></div></details>
+<details class="faq-item"><summary>Does AI include an AI assistant application?</summary><div class="faq-answer"><p>No. AI provides the documentation interface. You can connect your own server if you want generated answers.</p></div></details>
+<details class="faq-item"><summary>How do I change the brand and navigation?</summary><div class="faq-answer"><p>Edit the shared chrome configuration and sidebar, then sync those values into your content pages. The <a href="/configuration/">configuration guide</a> explains where to start.</p></div></details>
+</div>
+</section>
 
-<details class="faq-item"><summary><span>What is AI?</span></summary><div class="faq-answer"><p>AI is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.</p></div></details>
+<section class="faq" aria-labelledby="search-and-answers">
+<h2 id="search-and-answers" class="faq-title">Search and answers</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Can visitors search without an AI model?</summary><div class="faq-answer"><p>Yes. The search and question panel can use local documentation indexes in the browser without a model endpoint.</p></div></details>
+<details class="faq-item"><summary>How do I update the search index?</summary><div class="faq-answer"><p>Follow the <a href="/configuration/#keep-search-current">search update steps</a> after editing content, then publish the updated JSON files.</p></div></details>
+<details class="faq-item"><summary>Can I connect my own AI service?</summary><div class="faq-answer"><p>Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials. Follow the <a href="/configuration/#test-the-endpoint-locally">local endpoint test</a> to try the request path.</p></div></details>
+<details class="faq-item"><summary>What happens if the assistant endpoint is unavailable?</summary><div class="faq-answer"><p>The question panel explains that the service is unavailable and shows results from the local documentation index.</p></div></details>
+</div>
+</section>
 
-<details class="faq-item"><summary><span>Where can I download AI?</span></summary><div class="faq-answer"><p>Download the ZIP or tar.gz archive from <a href="/getting-started/">getting started</a>, or browse the theme source.</p></div></details>
-
-<details class="faq-item"><summary><span>Does AI include an AI assistant application?</span></summary><div class="faq-answer"><p>No. AI provides the documentation interface. You can connect your own server if you want generated answers.</p></div></details>
-
-<details class="faq-item"><summary><span>How do I change the brand and navigation?</span></summary><div class="faq-answer"><p>Edit the shared chrome configuration and sidebar, then sync those values into your content pages. The <a href="/configuration/">configuration guide</a> explains where to start.</p></div></details>
-
-## Search and answers
-
-<details class="faq-item"><summary><span>Can visitors search without an AI model?</span></summary><div class="faq-answer"><p>Yes. The search and question panel can use local documentation indexes in the browser without a model endpoint.</p></div></details>
-
-<details class="faq-item"><summary><span>How do I update the search index?</span></summary><div class="faq-answer"><p>Follow the <a href="/configuration/#keep-search-current">search update steps</a> after editing content, then publish the updated JSON files.</p></div></details>
-
-<details class="faq-item"><summary><span>Can I connect my own AI service?</span></summary><div class="faq-answer"><p>Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials. Follow the <a href="/configuration/#test-the-endpoint-locally">local endpoint test</a> to try the request path.</p></div></details>
-
-<details class="faq-item"><summary><span>What happens if the assistant endpoint is unavailable?</span></summary><div class="faq-answer"><p>The question panel explains that the service is unavailable and shows results from the local documentation index.</p></div></details>
-
-## Publishing and privacy
-
-<details class="faq-item"><summary><span>Are questions sent to a server?</span></summary><div class="faq-answer"><p>Without an assistant endpoint, the question matching and documentation search run in the browser. When an endpoint is configured, questions are sent to that endpoint.</p></div></details>
-
-<details class="faq-item"><summary><span>Where should I store model API keys?</span></summary><div class="faq-answer"><p>Keep credentials on your server. Do not place API keys in page content, front matter or browser code.</p></div></details>
-
-<details class="faq-item"><summary><span>Which languages are included?</span></summary><div class="faq-answer"><p>The theme includes English and French pages and interface labels. You can adapt the content and navigation for your own languages.</p></div></details>
-
-<details class="faq-item"><summary><span>Does AI support dark mode?</span></summary><div class="faq-answer"><p>Yes. Readers can choose light or dark mode, or follow their device setting.</p></div></details>
+<section class="faq" aria-labelledby="publishing-and-privacy">
+<h2 id="publishing-and-privacy" class="faq-title">Publishing and privacy</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Are questions sent to a server?</summary><div class="faq-answer"><p>Without an assistant endpoint, the question matching and documentation search run in the browser. When an endpoint is configured, questions are sent to that endpoint.</p></div></details>
+<details class="faq-item"><summary>Where should I store model API keys?</summary><div class="faq-answer"><p>Keep credentials on your server. Do not place API keys in page content, front matter or browser code.</p></div></details>
+<details class="faq-item"><summary>Which languages are included?</summary><div class="faq-answer"><p>The theme includes English and French pages and interface labels. You can adapt the content and navigation for your own languages.</p></div></details>
+<details class="faq-item"><summary>Does AI support dark mode?</summary><div class="faq-answer"><p>Yes. Readers can choose light or dark mode, or follow their device setting.</p></div></details>
+</div>
+</section>

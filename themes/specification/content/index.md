@@ -187,17 +187,15 @@ schema_type: "SoftwareSourceCode"
 </div>
 </section>
 
-<section class="visage-faq" aria-labelledby="faq-heading">
-<div class="wrap faq-layout">
-<header>
+<section class="faq visage-faq" aria-labelledby="faq-heading">
+<div class="wrap">
 <p class="lilac-label">Clear answers</p>
-<h2 id="faq-heading">Frequently asked questions</h2>
-</header>
-<div>
-<details><summary>Which formats can it read?</summary><p>YAML between <code>---</code> fences, TOML between <code>+++</code> fences, and a leading JSON object. All three parse into the same value model.</p></details>
-<details><summary>Does it copy the document body?</summary><p>No. The body is returned as a slice of your input. Only the header is parsed into owned values.</p></details>
-<details><summary>How do I limit untrusted files?</summary><p>Pass options with a maximum depth and key count. A file over either limit returns an error before it is fully parsed.</p></details>
-<details><summary>Is the command-line tool required?</summary><p>No. The default build is the library alone; the tool is an optional extra.</p></details>
+<h2 id="faq-heading" class="faq-title">Frequently asked questions</h2>
+<div class="faq-list">
+<details class="faq-item"><summary>Which formats can it read?</summary><div class="faq-answer"><p>YAML between <code>---</code> fences, TOML between <code>+++</code> fences, and a leading JSON object. All three parse into the same value model.</p></div></details>
+<details class="faq-item"><summary>Does it copy the document body?</summary><div class="faq-answer"><p>No. The body is returned as a slice of your input. Only the header is parsed into owned values.</p></div></details>
+<details class="faq-item"><summary>How do I limit untrusted files?</summary><div class="faq-answer"><p>Pass options with a maximum depth and key count. A file over either limit returns an error before it is fully parsed.</p></div></details>
+<details class="faq-item"><summary>Is the command-line tool required?</summary><div class="faq-answer"><p>No. The default build is the library alone; the tool is an optional extra.</p></div></details>
 </div>
 </div>
 </section>

@@ -339,12 +339,6 @@ body.style-visage {
 .privacy-panel a { display:inline-flex; align-items:center; min-height:2.75rem; color:#fff; font-weight:800; white-space:nowrap; }
 
 .visage-faq { padding:clamp(6rem,10vw,9rem) 0; background:var(--vi-surface); }
-.faq-layout { display:grid; grid-template-columns:minmax(16rem,.65fr) minmax(0,1fr); gap:3rem 7rem; }
-.faq-layout h2 { margin-top:.75rem; font-size:clamp(2.75rem,5vw,4.5rem); letter-spacing:-.055em; }
-.faq-layout details { border-top:1px solid var(--vi-line); }
-.faq-layout details:last-child { border-bottom:1px solid var(--vi-line); }
-.faq-layout summary { min-height:4.5rem; padding:1.3rem 2.25rem 1.3rem 0; font-size:1.1rem; font-weight:800; cursor:pointer; }
-.faq-layout details p { padding:0 2rem 1.5rem 0; color:var(--vi-muted); line-height:1.6; }
 
 .visage-closing { padding:clamp(6rem,10vw,9rem) 0; background:var(--vi-highlight); color:var(--vi-highlight-ink); }
 .visage-closing .wrap { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(17rem,.45fr); gap:3rem 7rem; align-items:end; }
@@ -374,7 +368,7 @@ body:not(:has(.visage-intro)) .lead { color:var(--vi-muted); }
   .visage-intro h1 { font-size:clamp(2.65rem,12vw,4rem); }
   .image-shell img { aspect-ratio:4/5; object-position:44% center; }
   .consultation-card { position:relative; right:auto; bottom:auto; width:100%; border-top:0; }
-  .section-heading,.specialist-layout>header,.faq-layout,.visage-closing .wrap { grid-template-columns:1fr; }
+  .section-heading,.specialist-layout>header,.visage-closing .wrap { grid-template-columns:1fr; }
   .three-cells,.process-grid,.specialist-grid { grid-template-columns:1fr; }
   .three-cells article { min-height:auto; border-right:0; border-bottom:1px solid var(--vi-line); }
   .three-cells article:last-child { border-bottom:0; }
@@ -488,6 +482,11 @@ body:not(:has(.visage-intro)) .lead { color:var(--vi-muted); }
   margin-bottom: 1.25rem;
   padding-bottom: 0.5rem;
   border-bottom: 1px solid var(--vi-line);
+}
+/* The FAQ list draws its own top rule, so its heading drops the h2 underline. */
+.style-visage .content-body .faq-title {
+  padding-bottom: 0;
+  border-bottom: 0;
 }
 
 .style-visage .content-body h3 {
@@ -657,500 +656,6 @@ body:not(:has(.visage-intro)) .lead { color:var(--vi-muted); }
   color: var(--vi-muted);
   font-style: italic;
   max-width: 100%;
-}
-
-/* ==========================================================================
-   Apple-Grade FAQ System Components
-   ========================================================================== */
-
-.faq-container {
-  width: 100%;
-  margin-top: 1.5rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
-}
-
-/* 1. Search Box */
-.faq-search-box {
-  position: relative;
-  display: flex;
-  align-items: center;
-  width: 100%;
-}
-
-.faq-search-icon {
-  position: absolute;
-  left: 1.25rem;
-  width: 1.25rem;
-  height: 1.25rem;
-  color: var(--vi-muted);
-  pointer-events: none;
-  transition: color 0.2s ease;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23808080' stroke-width='2.5'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-}
-
-.faq-search-input {
-  width: 100%;
-  height: 3.5rem;
-  padding: 0 1.25rem 0 3.25rem;
-  font-family: inherit;
-  font-size: 1.0625rem;
-  color: var(--vi-ink);
-  background: var(--vi-surface);
-  border: 1px solid var(--vi-line);
-  border-radius: 9999px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
-  outline: none;
-  -webkit-appearance: none;
-}
-
-.faq-search-input:focus {
-  border-color: var(--vi-accent);
-  box-shadow: 0 0 0 3px color-mix(in srgb, var(--vi-accent) 25%, transparent), 0 4px 16px rgba(0, 0, 0, 0.08);
-}
-
-.faq-search-box:focus-within .faq-search-icon {
-  color: var(--vi-accent);
-}
-
-.faq-search-input::placeholder {
-  color: var(--vi-muted);
-  opacity: 0.85;
-}
-
-/* 2. Filter Pills */
-.faq-filter-pills {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.625rem;
-  padding: 0.25rem 0;
-}
-
-.faq-pill {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 2.5rem;
-  padding: 0.45rem 1.15rem;
-  font-family: inherit;
-  font-size: 0.875rem;
-  font-weight: 600;
-  line-height: 1;
-  color: var(--vi-ink);
-  background: var(--vi-surface);
-  border: 1px solid var(--vi-line);
-  border-radius: 9999px;
-  cursor: pointer;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
-  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
-  text-decoration: none;
-}
-
-.faq-pill:hover {
-  background: var(--vi-soft);
-  border-color: var(--vi-accent);
-  color: var(--vi-ink);
-  transform: translateY(-1px);
-}
-
-.faq-pill.active {
-  background: var(--vi-accent);
-  border-color: var(--vi-accent);
-  color: #ffffff;
-  box-shadow: 0 2px 8px color-mix(in srgb, var(--vi-accent) 40%, transparent);
-}
-
-:root[data-theme="dark"] .faq-pill.active {
-  color: #1b0802;
-}
-
-.faq-pill .pill-count {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-width: 1.25rem;
-  height: 1.25rem;
-  padding: 0 0.4rem;
-  margin-left: 0.5rem;
-  font-size: 0.75rem;
-  font-weight: 700;
-  border-radius: 9999px;
-  background: color-mix(in srgb, currentColor 15%, transparent);
-  color: inherit;
-}
-
-/* 3. Action Bar */
-.faq-action-bar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding-bottom: 0.75rem;
-  border-bottom: 1px solid color-mix(in srgb, var(--vi-line) 40%, transparent);
-  font-size: 0.875rem;
-  color: var(--vi-muted);
-}
-
-.faq-count-label {
-  font-weight: 600;
-}
-
-.faq-toggle-all-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.4rem 0.75rem;
-  font-family: inherit;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: var(--vi-accent);
-  background: transparent;
-  border: 1px solid transparent;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: all 0.15s ease;
-}
-
-.faq-toggle-all-btn:hover {
-  background: var(--vi-soft);
-  color: var(--vi-accent-hover);
-}
-
-.faq-toggle-all-btn .chevron {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  border-right: 2px solid currentColor;
-  border-bottom: 2px solid currentColor;
-  transform: translateY(-2px) rotate(45deg);
-  transition: transform 0.2s ease;
-}
-
-.faq-toggle-all-btn[aria-expanded="true"] .chevron {
-  transform: translateY(2px) rotate(-135deg);
-}
-
-/* 4. FAQ Card List */
-.faq-list {
-  display: flex;
-  flex-direction: column;
-  gap: 1rem;
-}
-
-.faq-card {
-  border: 1px solid var(--vi-line);
-  border-radius: 14px;
-  background: var(--vi-surface);
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
-  overflow: hidden;
-}
-
-.faq-card:hover {
-  border-color: color-mix(in srgb, var(--vi-accent) 60%, var(--vi-line));
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
-}
-
-.faq-card[open] {
-  border-color: var(--vi-accent);
-  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
-}
-
-.faq-summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 1.35rem 1.6rem;
-  cursor: pointer;
-  user-select: none;
-  list-style: none;
-  gap: 1.25rem;
-}
-
-.faq-summary::-webkit-details-marker {
-  display: none;
-}
-
-.faq-question-wrap {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
-  align-items: flex-start;
-}
-
-.faq-category-badge {
-  display: inline-block;
-  font-size: 0.6875rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--vi-accent);
-  background: var(--vi-soft);
-  padding: 0.2rem 0.55rem;
-  border-radius: 4px;
-  line-height: 1.2;
-}
-
-.faq-question {
-  font-size: 1.15rem;
-  font-weight: 700;
-  line-height: 1.35;
-  color: var(--vi-ink);
-  letter-spacing: -0.015em;
-}
-
-.faq-icon {
-  flex-shrink: 0;
-  width: 2.25rem;
-  height: 2.25rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 50%;
-  background: var(--vi-soft);
-  color: var(--vi-accent);
-  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.2s ease, color 0.2s ease;
-}
-
-.faq-icon::after {
-  content: "";
-  display: block;
-  width: 8px;
-  height: 8px;
-  border-right: 2.5px solid currentColor;
-  border-bottom: 2.5px solid currentColor;
-  transform: translateY(-2px) rotate(45deg);
-  transition: transform 0.25s cubic-bezier(0.4, 0, 0.2, 1);
-}
-
-.faq-card[open] .faq-icon {
-  background: var(--vi-accent);
-  color: #ffffff;
-  transform: rotate(180deg);
-}
-
-:root[data-theme="dark"] .faq-card[open] .faq-icon {
-  color: #1b0802;
-}
-
-.faq-answer {
-  padding: 0 1.6rem 1.6rem 1.6rem;
-  color: var(--vi-ink);
-  font-size: 1.03125rem;
-  line-height: 1.7;
-  border-top: 1px solid color-mix(in srgb, var(--vi-line) 30%, transparent);
-  margin-top: 0.25rem;
-  padding-top: 1.25rem;
-}
-
-.faq-answer p {
-  margin: 0 0 1rem 0;
-  max-width: 100%;
-}
-
-.faq-answer p:last-child {
-  margin-bottom: 0;
-}
-
-.faq-answer ul,
-.faq-answer ol {
-  margin: 0.75rem 0 1rem 0;
-  padding-left: 1.5rem;
-  max-width: 100%;
-}
-
-.faq-answer li {
-  margin: 0.4rem 0;
-}
-
-.faq-answer pre,
-.faq-answer pre.highlight {
-  margin: 1rem 0;
-  max-width: 100%;
-}
-
-/* 5. Empty State */
-.faq-no-results {
-  display: none;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  padding: 4rem 2rem;
-  text-align: center;
-  background: var(--vi-surface);
-  border: 1px dashed var(--vi-line);
-  border-radius: 14px;
-}
-
-.faq-no-results.visible {
-  display: flex;
-}
-
-.faq-no-results svg,
-.faq-no-results-icon {
-  width: 3rem;
-  height: 3rem;
-  color: var(--vi-muted);
-  margin-bottom: 1rem;
-}
-
-.faq-no-results-icon {
-  margin-inline: auto;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23808080' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='8'/%3E%3Cline x1='21' y1='21' x2='16.65' y2='16.65'/%3E%3Cline x1='8' y1='11' x2='14' y2='11'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-}
-
-.faq-no-results h2,
-.faq-no-results h3 {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--vi-ink);
-  margin-bottom: 0.5rem;
-}
-
-.faq-no-results p {
-  color: var(--vi-muted);
-  font-size: 0.95rem;
-  margin-bottom: 1.25rem;
-}
-
-.faq-reset-btn {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.6rem 1.25rem;
-  font-size: 0.875rem;
-  font-weight: 600;
-  background: var(--vi-accent);
-  color: #ffffff;
-  border: none;
-  border-radius: 9999px;
-  cursor: pointer;
-  transition: background 0.15s ease;
-}
-
-:root[data-theme="dark"] .faq-reset-btn {
-  color: #1b0802;
-}
-
-.faq-reset-btn:hover {
-  background: var(--vi-accent-hover);
-}
-
-/* 6. Apple-Style Assistance Card */
-.faq-help-card {
-  margin-top: 3.5rem;
-  padding: 2.25rem;
-  background: color-mix(in srgb, var(--vi-accent) 4%, var(--vi-surface));
-  border: 1px solid color-mix(in srgb, var(--vi-accent) 25%, var(--vi-line));
-  border-radius: 16px;
-  display: flex;
-  gap: 1.75rem;
-  align-items: flex-start;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
-}
-
-@media (max-width: 48rem) {
-  .faq-help-card {
-    flex-direction: column;
-    padding: 1.75rem;
-    gap: 1.25rem;
-  }
-}
-
-.faq-help-icon {
-  flex-shrink: 0;
-  width: 3.5rem;
-  height: 3.5rem;
-  border-radius: 12px;
-  background: var(--vi-soft);
-  color: var(--vi-accent);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.faq-help-icon::after {
-  content: "";
-  display: block;
-  width: 2rem;
-  height: 2rem;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238f250c' stroke-width='2'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3'/%3E%3Cline x1='12' y1='17' x2='12.01' y2='17'/%3E%3C/svg%3E");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: contain;
-}
-
-.faq-help-content {
-  flex: 1;
-}
-
-.faq-help-content h2,
-.faq-help-content h3 {
-  font-size: 1.35rem;
-  font-weight: 750;
-  color: var(--vi-ink);
-  letter-spacing: -0.02em;
-  margin: 0 0 0.5rem 0;
-}
-
-.faq-help-content p {
-  color: var(--vi-muted);
-  font-size: 0.9875rem;
-  line-height: 1.65;
-  margin: 0 0 1.5rem 0;
-  max-width: 100%;
-}
-
-.faq-help-actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.85rem;
-}
-
-.faq-help-actions a {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  min-height: 2.625rem;
-  padding: 0.55rem 1.25rem;
-  border-radius: 9999px;
-  font-size: 0.875rem;
-  font-weight: 650;
-  text-decoration: none;
-  transition: all 0.15s ease;
-}
-
-.faq-help-actions a.primary {
-  background: var(--vi-accent);
-  color: #ffffff;
-  border: 1px solid var(--vi-accent);
-}
-
-:root[data-theme="dark"] .faq-help-actions a.primary {
-  color: #1b0802;
-}
-
-.faq-help-actions a.primary:hover {
-  background: var(--vi-accent-hover);
-  border-color: var(--vi-accent-hover);
-}
-
-.faq-help-actions a.secondary {
-  background: var(--vi-surface);
-  color: var(--vi-ink);
-  border: 1px solid var(--vi-line);
-}
-
-.faq-help-actions a.secondary:hover {
-  background: var(--vi-soft);
-  border-color: var(--vi-accent);
 }
 
 /* Visage Page Grid Header Breadcrumb */
@@ -2004,9 +1509,6 @@ html { scroll-padding-block-start: 5.5rem; }
 .style-visage .content-body pre.highlight code { min-width: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
 .style-visage .content-body :not(pre) > code { white-space: normal; overflow-wrap: anywhere; word-break: normal; }
 .terminal-title { overflow-wrap: anywhere; }
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) .faq-pill.active { color: #1b0802; }
-}
 /* The window bar over code blocks was a ::before overlay, which leaves
    axe unable to rule on the code's contrast; a top border draws the same
    bar without covering the text's ground. */
@@ -2014,13 +1516,8 @@ html { scroll-padding-block-start: 5.5rem; }
 .style-visage .content-body pre::after { content: none; }
 .style-visage .content-body pre,
 .style-visage .content-body pre.highlight { padding-top: 1.25rem; border-top: 0.75rem solid #383b4c !important; }
-/* 44px targets (WCAG 2.5.5) for the breadcrumb and the FAQ controls. */
+/* 44px targets (WCAG 2.5.5) for the breadcrumb. */
 .page-grid header .breadcrumb a { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; }
-.faq-pill,
-.faq-toggle-all-btn,
-.faq-reset-btn { min-height: 2.75rem; }
-/* The count chip reads on the pill's own ground, not on a tint of it. */
-.faq-pill .pill-count { background: transparent; border: 1px solid currentColor; }
 /* Button-styled links inside prose keep their button ink, not link colour. */
 .style-visage .content-body a.btn-primary-quantum { color: var(--vi-button-ink); text-decoration: none; }
 .style-visage .content-body a.btn-primary-quantum:hover { color: var(--vi-button-ink); }
@@ -2055,3 +1552,141 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
    currentColor so it follows the light and dark modes. */
 .theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
 .theme-mark svg { display: block; width: 100%; height: 100%; }
+
+/* ==========================================================================
+   FAQ: the gallery's shared question list (same markup in every theme).
+   section.faq > .faq-title + .faq-list > details.faq-item > summary
+   + .faq-answer. Hairline rules between items, no cards; a plus drawn
+   with two CSS bars whose upright turns flat to make a minus when the
+   item opens. Native <details>, so it works without script. The theme
+   maps its own tokens onto the five --faq-* properties below; spacing
+   and type come from the phi scale (0.382, 0.618, 1, 1.618, 2.618 rem;
+   question at step 1, 1.272rem; answer at body size, line-height phi).
+   ========================================================================== */
+.faq {
+  --faq-ink: var(--ink);
+  --faq-soft: var(--ink-soft);
+  --faq-line: var(--line);
+  --faq-accent: var(--accent);
+  --faq-focus: var(--focus);
+}
+.faq .faq-title {
+  margin-block: 0 1.618rem;
+}
+.faq-list {
+  margin: 0;
+  padding: 0;
+  border-block-start: 1px solid var(--faq-line);
+}
+.faq-item {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-block-end: 1px solid var(--faq-line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.faq-item > summary {
+  position: relative;
+  display: block;
+  min-block-size: 2.75rem;
+  margin: 0;
+  padding-block: 1rem;
+  padding-inline: 0 2.618rem;
+  list-style: none;
+  cursor: pointer;
+  color: var(--faq-ink);
+  font-size: 1.272rem;
+  font-weight: 600;
+  line-height: 1.236;
+  letter-spacing: normal;
+  text-wrap: balance;
+}
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item > summary::marker {
+  content: "";
+}
+.faq-item > summary::before,
+.faq-item > summary::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 0.382rem;
+  inline-size: 1rem;
+  block-size: 0;
+  margin-block-start: -1px;
+  border-block-start: 2px solid currentColor;
+  transition: transform 0.25s ease;
+}
+.faq-item > summary::before {
+  transform: rotate(90deg);
+}
+.faq-item[open] > summary::before {
+  transform: rotate(180deg);
+}
+.faq-item[open] > summary::after {
+  transform: rotate(180deg);
+}
+.faq-item > summary:hover {
+  color: var(--faq-accent);
+}
+.faq-item > summary:focus-visible {
+  outline: 2px solid var(--faq-focus);
+  outline-offset: 2px;
+}
+@media (min-width: 48rem) {
+  .faq-item > summary {
+    padding-block: 1.618rem;
+  }
+}
+.faq-answer {
+  max-inline-size: 41.5rem;
+  padding-block: 0 1.618rem;
+  padding-inline: 0 2.618rem;
+  color: var(--faq-soft);
+  font-size: 1rem;
+  line-height: 1.618;
+}
+.faq-answer > * {
+  margin-block: 0 0.618rem;
+}
+.faq-answer > :last-child {
+  margin-block-end: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    transition: none;
+  }
+}
+@media (forced-colors: active) {
+  .faq-list,
+  .faq-item {
+    border-color: CanvasText;
+  }
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    border-color: CanvasText;
+  }
+  .faq-item > summary:focus-visible {
+    outline-color: Highlight;
+  }
+}
+@media print {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    display: none;
+  }
+  .faq-item::details-content {
+    content-visibility: visible;
+    block-size: auto;
+  }
+  .faq-item > summary,
+  .faq-answer {
+    padding-inline-end: 0;
+  }
+}
+/* End FAQ. */
