@@ -505,15 +505,27 @@
     border-collapse: collapse;
   }
 
+  /* Skeletonic sets overflow-wrap: anywhere on every cell, which let a
+     narrow table squeeze itself by splitting words letter by letter
+     ("Th is to ol"). Cells keep whole words; a table wider than the
+     column scrolls inside the generator's focusable, labelled
+     .ssg-table-scroll region instead. */
   th,
   td {
     padding: var(--space-2xs) var(--space-xs);
     border-block-end: 1px solid var(--line-soft);
     text-align: start;
+    overflow-wrap: normal;
+    hyphens: manual;
   }
 
   th {
     font-weight: 700;
+  }
+
+  .ssg-table-scroll {
+    max-inline-size: 100%;
+    overflow-x: auto;
   }
 }
 
