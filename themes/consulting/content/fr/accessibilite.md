@@ -66,4 +66,4 @@ breadcrumb_name: "Accessibilité"
 ---
 
 <h2>Niveau de conformité</h2>
-<p>Ce site vise le niveau WCAG 2.2 AAA sur ordinateur et mobile, avec la police auto-hébergée Atkinson Hyperlegible et le respect de la réduction des animations.</p>
+<p>Ce site vise le niveau WCAG 2.2 AAA sur ordinateur et mobile, avec la police système de chaque appareil (rien à télécharger) et le respect de la réduction des animations.</p>

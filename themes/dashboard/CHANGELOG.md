@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
+
 - Rebuilt as an admin and operations dashboard: a sidebar grouped into
   Monitor, Configure and Help, a top bar with search, a sample-data badge
   and an account menu, and a breadcrumb and page head on every page.

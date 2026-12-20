@@ -64,4 +64,4 @@ breadcrumb_name: "Accessibility"
 ---
 
 <h2>Conformance Standard</h2>
-<p>This site targets WCAG 2.2 Level AAA across desktop and mobile viewports, with self-hosted Atkinson Hyperlegible typography and reduced-motion support.</p>
+<p>This site targets WCAG 2.2 Level AAA across desktop and mobile viewports, with the system typeface of each device (nothing downloaded) and reduced-motion support.</p>

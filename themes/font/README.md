@@ -23,13 +23,13 @@ The layouts are anonymous: they print no site, typeface or person. Every brand s
 
 ## The typeface on show
 
-The specimen rows, headings and labels use `--font-sans`, which starts with `var(--font-specimen, ui-sans-serif)`. A site names its family in one of its own stylesheets and links it from front matter, next to the stylesheets that hold its `@font-face` rules:
+Headings, labels and navigation use the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere), like every gallery theme. Only the specimen sample lines read `var(--font-specimen)`. A site names its family in one of its own stylesheets and links it from front matter, next to the stylesheets that hold its `@font-face` rules:
 
 ```css
 :root { --font-specimen: "Your Typeface", "Your Typeface Hebrew"; }
 ```
 
-List a script extension after the main family and a page in that script falls through to it for each character the main family lacks. The theme ships no font files: unset, the specimen renders in the system sans-serif, as the gallery demo does.
+List a script extension after the main family and a page in that script falls through to it for each character the main family lacks. The theme ships no font files: unset, the specimen renders in the system stack, as the gallery demo does.
 
 ## Front matter
 

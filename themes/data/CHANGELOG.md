@@ -2,6 +2,10 @@
 
 ## [1.0.0] - Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded. Inter and JetBrains Mono, their four WOFF2 files and the preload are gone.
+
 ### Added
 
 - A site-tier theme for an in-browser app and validator on the PRISM

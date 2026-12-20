@@ -2,6 +2,10 @@
 
 ## [1.0.0] - Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
+
 ### Added
 
 - The layouts of a live company site as an anonymous site-tier theme: a company home page, a product page and documentation pages on one shell, one header and one footer, with every name, logo and link taken from front matter.

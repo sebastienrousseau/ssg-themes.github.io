@@ -2,6 +2,10 @@
 
 ## [1.0.0] - Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded. The specimen sample lines still read `--font-specimen`, so a foundry can show its own face; the gallery leaves it unset.
+
 ### Added
 
 - Specimen: a typeface specimen site with a navy hero, one row per weight and style of the family (the Semibold rows behind `has_semibold`), a prose page and a 404, on blue light and dark tokens gated at WCAG AAA, with the Display P3 block restating the same colours.

@@ -285,13 +285,10 @@
     --topbar-control-fg: var(--hero-ink);
     --topbar-control-border: var(--hero-line);
 
-    /* --font-specimen names the typeface on show. A site sets it in its
-       own stylesheet (front matter font_css_N); unset, the page falls
-       back to the system sans-serif. */
-    --font-sans: var(--font-specimen, ui-sans-serif), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto,
-      "Helvetica Neue", Arial, sans-serif;
-    --font-mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas,
-      "Liberation Mono", monospace;
+    /* The Skeletonic system and mono stacks, as in every gallery theme.
+       The typeface on show is --font-specimen, read only by .font-sample. */
+    --font-sans: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   }
 }
 
@@ -376,7 +373,7 @@
 
   h1 {
     font-size: var(--step-4);
-    letter-spacing: -0.035em;
+    letter-spacing: -0.022em;
   }
 
   h2 {
@@ -563,7 +560,7 @@
 
   .brand-word {
     font-size: 1.5rem;
-    letter-spacing: -0.04em;
+    letter-spacing: -0.022em;
   }
 
   .brand-dot {
@@ -2107,10 +2104,12 @@ html { scroll-padding-block-start: 5.5rem; }
 /* ---------------------------------------------------------------------
    Type specimen.
 
-   One row per weight and style. The family comes from --font-sans, so
-   every page shows the typeface the site names in --font-specimen. List
-   a script extension after the main family and a page in that script
-   falls through to it for each character the main family lacks.
+   One row per weight and style. The interface (headings, labels,
+   navigation) is always the Skeletonic system stack. Only the sample
+   lines read --font-specimen, the typeface a site puts on show from its
+   own stylesheet; unset, as in the gallery, they render in the same
+   system stack. List a script extension after the main family and a page
+   in that script falls through to it for each character it lacks.
    --------------------------------------------------------------------- */
 @layer components {
   .font-display {
@@ -2139,6 +2138,7 @@ html { scroll-padding-block-start: 5.5rem; }
 
   .font-sample {
     margin: 0;
+    font-family: var(--font-specimen, -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif);
     color: var(--ink);
     font-size: var(--step-3);
     line-height: 1.25;
@@ -2446,7 +2446,7 @@ main h1 {
 }
 
 main h1:lang(en, fr) {
-  letter-spacing: -.032em;
+  letter-spacing: -0.022em;
 }
 
 main :is(.lead, .hero-lead) {

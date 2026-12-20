@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
+
 - Rebuilt as a storefront: filtered collection, six product pages, a demo
   basket, size guide, materials and care, delivery, returns and warranty.
 - Product pages emit `Product`, `Offer`, shipping, return policy and

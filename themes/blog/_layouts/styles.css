@@ -9,9 +9,8 @@
 
 :root,
 :root[data-theme="light"] {
-  --sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  --serif: ui-serif, Charter, "Bitstream Charter", "Sitka Text", Cambria, Georgia, serif;
-  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --sans: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --r: 12px;
   --gap: 1.5rem;
   --shell: calc(1068px + 2.5rem);
@@ -170,7 +169,7 @@ a:hover { color: var(--accent-hover); }
 .brand:hover { color: var(--accent-hover); }
 .brand-name {
   overflow-wrap: anywhere;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 1.75rem;
   font-style: italic;
   font-weight: 700;
@@ -297,7 +296,7 @@ a:hover { color: var(--accent-hover); }
 .avatar-xl { inline-size: 4.5rem; block-size: 4.5rem; font-size: 1.25rem; }
 
 .section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.5rem 1.5rem; margin-bottom: 1.5rem; }
-.section-h { font-family: var(--serif); font-size: 1.875rem; line-height: 1.15; letter-spacing: -0.005em; color: var(--ink); margin: 0; }
+.section-h { font-family: var(--sans); font-size: 1.875rem; line-height: 1.15; letter-spacing: -0.005em; color: var(--ink); margin: 0; }
 .section-more {
   display: inline-flex;
   align-items: center;
@@ -312,7 +311,7 @@ a:hover { color: var(--accent-hover); }
 .home-intro { max-width: 46rem; margin-bottom: 2.5rem; }
 .home-h {
   margin: 0;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: clamp(2rem, 1.4rem + 2.4vw, 2.8235rem);
   font-weight: 600;
   line-height: 1.083;
@@ -343,7 +342,7 @@ a:hover { color: var(--accent-hover); }
 .feature-copy { padding: 1rem 1.25rem 1rem 0.75rem; }
 .feature-h {
   margin: 0.25rem 0 0;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: clamp(1.75rem, 1.2rem + 1.6vw, 2.353rem);
   font-weight: 600;
   line-height: 1.125;
@@ -366,7 +365,7 @@ a:hover { color: var(--accent-hover); }
 .story-card .story-cat, .story-card .story-h, .story-card p, .story-card .byline { padding-inline: 0.25rem; }
 .story-h {
   margin: 0.15rem 0 0;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 1.5rem;
   font-weight: 600;
   line-height: 1.2;
@@ -378,7 +377,7 @@ a:hover { color: var(--accent-hover); }
   margin: 1.25rem 0 0;
   padding-left: 1rem;
   border-left: 3px solid var(--accent);
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 1.375rem;
   font-style: italic;
   line-height: 1.35;
@@ -394,7 +393,7 @@ a:hover { color: var(--accent-hover); }
   background: var(--surface);
   padding: 1.5rem 1.5rem 1.25rem;
 }
-.topic-h { margin: 0; font-family: var(--serif); font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
+.topic-h { margin: 0; font-family: var(--sans); font-size: 1.5rem; font-weight: 600; line-height: 1.2; }
 .topic-desc { margin-top: 0.5rem; color: var(--ink-soft); }
 .topic-count { margin-top: 1rem; font-size: 0.875rem; font-weight: 700; color: var(--ink-muted); }
 
@@ -423,14 +422,14 @@ a:hover { color: var(--accent-hover); }
 .post-head .story-cat { margin-top: 0.75rem; }
 .post-h {
   margin: 0.25rem 0 0;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: clamp(2.1rem, 1.5rem + 2.4vw, 2.8235rem);
   font-weight: 600;
   line-height: 1.083;
   letter-spacing: -0.003em;
   overflow-wrap: anywhere;
 }
-.post-dek { margin-top: 1rem; font-family: var(--serif); font-size: 1.3125rem; line-height: 1.45; color: var(--ink-soft); }
+.post-dek { margin-top: 1rem; font-family: var(--sans); font-size: 1.3125rem; line-height: 1.45; color: var(--ink-soft); }
 .post-head .byline { margin-top: 1.5rem; padding-bottom: 0.5rem; }
 
 .post-figure { max-width: calc(65rem + 2.5rem); margin: 2.5rem auto 0; }
@@ -515,7 +514,7 @@ a:hover { color: var(--accent-hover); }
   background: var(--surface);
   padding: 1.5rem;
 }
-.author-h { margin: 0.1rem 0 0; font-family: var(--serif); font-size: 1.5rem; font-weight: 600; }
+.author-h { margin: 0.1rem 0 0; font-family: var(--sans); font-size: 1.5rem; font-weight: 600; }
 .author-h a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink); text-decoration: none; }
 .author-h a:hover { color: var(--accent-hover); text-decoration: underline; }
 .author-role { margin-top: -0.25rem; font-weight: 600; color: var(--ink-soft); }
@@ -529,18 +528,16 @@ a:hover { color: var(--accent-hover); }
   min-width: 0;
 }
 .post .prose {
-  font-family: var(--serif);
+  font-family: var(--sans);
   /* About 19px with the 17px root: magazine body size, at 1.65 leading. */
   font-size: 1.125rem;
   line-height: 1.65;
 }
-/* The reading column: 33rem of 19px serif. With Liberation Serif, whose
- * Times metrics make it the narrowest common fallback, lines were measured
- * at about 70 characters on average; Georgia and Charter set wider, so
- * they hold fewer. Either way the measure stays near the 60 to 75 range. */
+/* The reading column: 33rem of 19px system sans, about 55 to 65
+ * characters a line, inside the 45 to 75 range for long reading. */
 .post { --read: 33rem; }
 .prose h2 {
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 1.625rem;
   font-weight: 600;
   line-height: 1.2;
@@ -570,7 +567,7 @@ a:hover { color: var(--accent-hover); }
   margin-inline: 0;
   padding: 0.25rem 0 0.25rem 1.25rem;
   border-left: 3px solid var(--accent);
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: 1.5rem;
   font-style: italic;
   line-height: 1.35;
@@ -630,7 +627,7 @@ a:hover { color: var(--accent-hover); }
 .page { padding-top: 2rem; padding-bottom: 4rem; }
 .page-h {
   margin: 0.35rem 0 0;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-size: clamp(2rem, 1.5rem + 2vw, 2.8235rem);
   font-weight: 600;
   line-height: 1.1;
@@ -647,7 +644,7 @@ a:hover { color: var(--accent-hover); }
 .story-list > * > p:first-child, .story-list > p:first-child { font-size: 1.125rem; }
 .story-list :is(h2, h3) {
   margin-top: 2.5rem;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-weight: 600;
   line-height: 1.2;
   color: var(--ink);
@@ -672,7 +669,7 @@ a:hover { color: var(--accent-hover); }
 
 /* ---------- 404 ---------- */
 .nf { padding: 5rem 1.25rem; text-align: center; }
-.nf-h { font-family: var(--serif); font-size: clamp(2rem, 6vw, 2.8235rem); font-weight: 600; line-height: 1.1; margin-top: 0.5rem; }
+.nf-h { font-family: var(--sans); font-size: clamp(2rem, 6vw, 2.8235rem); font-weight: 600; line-height: 1.1; margin-top: 0.5rem; }
 .nf-lead { margin: 1rem 0 2rem; color: var(--ink-soft); }
 
 .btn {
@@ -704,7 +701,7 @@ a:hover { color: var(--accent-hover); }
   padding-top: 3rem;
   padding-bottom: 3rem;
 }
-.newsletter-h { margin: 0; font-family: var(--serif); font-size: 1.875rem; font-weight: 600; line-height: 1.15; color: var(--ink); }
+.newsletter-h { margin: 0; font-family: var(--sans); font-size: 1.875rem; font-weight: 600; line-height: 1.15; color: var(--ink); }
 .newsletter-lead { margin-top: 0.5rem; color: var(--ink-soft); }
 .nl-label { display: block; font-weight: 700; color: var(--ink); margin-bottom: 0.4rem; }
 .nl-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
@@ -727,7 +724,7 @@ a:hover { color: var(--accent-hover); }
   display: inline-flex;
   align-items: center;
   min-height: 44px;
-  font-family: var(--serif);
+  font-family: var(--sans);
   font-style: italic;
   font-weight: 700;
   font-size: 1.375rem;

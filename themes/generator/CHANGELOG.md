@@ -2,6 +2,10 @@
 
 ## 1.0.0 - Unreleased
 
+### Changed
+
+- Type is the Skeletonic system stack (SF Pro on Apple devices, the platform UI face elsewhere) for text and display, and the system monospace for code; large display sizes track at about -0.022em. No font is downloaded.
+
 - Redesigned as a calm product page: neutral grey ground, one deep-blue accent, a system font stack and the generated result set large in monospace as the hero object, inside a softly shadowed card with a sliding segmented control, the strength bar and Generate and Copy beneath it, and the options behind a hairline with switch-style toggles.
 - Proportions from phi: spacing only from 1rem x phi^n, type steps from 1rem x sqrt(phi)^n, body line height 1.618, a 41.5rem measure, a 67.15rem wide column shared by header, content and footer, and 61.8/38.2 splits.
 - Icons are beonux glyphs inlined (copy, completed, lock, user, key, code, chevron-down, menu); the theme mark sits in an accent app-icon tile.
