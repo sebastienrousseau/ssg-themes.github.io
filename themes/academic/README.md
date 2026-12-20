@@ -33,7 +33,7 @@ A personal profile theme for one person's writing, research, talks and projects.
 | `thank-you` | After a form is sent | `/thanks/` |
 | `page`, `link` (and its `404` alias) | Prose pages and policies | `/editorial/`, `/privacy/`, `/404/` |
 
-The sample person, Alex Morgan, is fictional. English and French are complete and paired by `translation_key`; each of the other 33 languages in the menu has a short landing page with one translated sentence (right-to-left for Arabic, Hebrew and Persian).
+The sample person, Nora Valcourt, is fictional. English and French are complete and paired by `translation_key`; each of the other 33 languages in the menu has a short landing page with one translated sentence (right-to-left for Arabic, Hebrew and Persian).
 
 ## Branding a site
 
@@ -43,13 +43,13 @@ Every page:
 
 | Key | What it sets | Sample |
 | --- | --- | --- |
-| `brand_name` | Header wordmark, footer title, social link labels, article blog name | `Alex Morgan` |
+| `brand_name` | Header wordmark, footer title, social link labels, article blog name | `Nora Valcourt` |
 | `brand_url` | `@id` base of the Person and WebSite nodes, breadcrumb home (with trailing slash) | `https://example.com/` |
 | `brand_domain` | The domain the footer's carbon check looks up | `example.com` |
 | `product_slug`, `product_name`, `product_short_name` | The product links in the header (`/<slug>/`, `/<slug>-docs/`, `/<slug>-reference/`, `/<slug>-recipes/`) and footer | `toolkit`, `Example Toolkit`, `Toolkit` |
 | `icon_base` | Favicon at `<icon_base>/favicon.ico`, touch icon at `<icon_base>/v1/icons/<apple_touch_icon_sizes>.png` | `https://cloudcdn.pro/static-site-generator` |
 | `portrait_url`, `portrait_url_large` | Hero portrait (192w and 288w candidates) and its preload | stock photo, 320 and 640 px |
-| `me_url_1` to `me_url_3` | `<link rel="me">` identities; empty skips | `https://example.com/alex` |
+| `me_url_1` to `me_url_3` | `<link rel="me">` identities; empty skips | `https://example.com/nora` |
 | `sample_query_1` to `sample_query_4` | `asi:sampleQuery` hints for search; empty skips | two topics |
 | `print_footer` | Text in the bottom-left corner of printed pages; empty skips | `example.com` |
 | `form_origin`, `csp_script_src`, `csp_frame_src`, `csp_connect_src`, `csp_img_src`, `csp_style_src`, `csp_font_src`, `csp_media_src` | Extra hosts for each CSP directive, after `'self'` (and `https://cloudcdn.pro` in `img-src` and `connect-src`) | `https://example.com`, `https://cdn.jsdelivr.net`, rest empty |
@@ -57,7 +57,7 @@ Every page:
 | `newsletter_action`, `newsletter_label`, `newsletter_placeholder` | Footer newsletter form | `https://example.com/newsletter` |
 | `footer_disclosure` | The disclosure sentence before the "Disclosure policy" link | `Personal site. Views are my own.` |
 | `signatures_url` | The footer's "Verify signatures" link | `/trust/index.html` |
-| `copyright` | Footer copyright line | `© 2026 Alex Morgan. Sample content under the MIT licence.` |
+| `copyright` | Footer copyright line | `© 2026 Nora Valcourt. Sample content under the MIT licence.` |
 | `schema_graph` | The site-wide JSON-LD graph (Person, WebSite, ...), raw. The generator's front-matter sniffer treats any literal `{` as non-YAML, so write it as a double-quoted YAML string with every `{` as `\u007b` and every `}` as `\u007d` | Person, WebSite, ProfilePage |
 
 Pages using the `index` layout: `hero_credentials` (raw HTML), `hero_headline`, `hero_sub`, `hero_clock_caption`, `promo_banner`, `promo_banner_alt`, `promo_banner_title`, `promo_banner_sub`, `promo_secondary_url`, `promo_secondary_label`, and `ai_summary_query` (URL-encoded prompt for the "ask an AI assistant" links; empty hides that block).
