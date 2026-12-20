@@ -1,9 +1,9 @@
 ---
 name: "Visage"
 short_name: "VI"
-title: "À propos — Visage"
+title: "À propos de Visage | Thème pour clinique esthétique"
 description: "Les principes de consentement, de preuve et de respect de la vie privée qui sous-tendent le thème d'esthétique clinique Visage."
-keywords: "à propos Visage, design clinique"
+keywords: "à propos de Visage, site de clinique esthétique, consentement éclairé"
 author: "SSG Theme Suite"
 date: "2026-09-13"
 news_publication_date: "2026-09-13"
@@ -42,21 +42,32 @@ nav_specialists: "Praticiens"
 nav_faqs: "Questions"
 nav_about: "À propos"
 translation_key: "about"
+label_skip: "Aller au contenu principal"
+label_credit: "Conçu à Londres. Construit avec"
+label_and: "et"
+label_demo_content: "Contenu de démonstration."
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
+label_theme_system: "Système"
+slug_about: "a-propos"
 ---
 
-## A careful tone
+## Un ton mesuré
 
-Visage avoids before-and-after pressure, countdowns and claims of perfection.
-Its language is deliberately neutral and its lavender accent is decoration,
-never the only way information is communicated.
+Visage écarte les comparaisons avant-après, les comptes à rebours et les
+promesses de perfection. Son vocabulaire reste neutre, et son accent lavande
+reste décoratif : la couleur n'est jamais le seul moyen de transmettre une
+information.
 
-## Health content needs review
+## Un contenu de santé à faire relire
 
-The theme is a design demonstration, not clinical or legal guidance. Any real
-deployment should be reviewed by qualified practitioners and adapted to the
-advertising, privacy and consent requirements of its jurisdiction.
+Ce thème est une démonstration graphique, pas un avis médical ou juridique.
+Les praticiens présentés sur la page d'accueil sont fictifs. Une vraie clinique
+doit faire relire chaque page par des professionnels qualifiés et l'adapter aux
+règles de publicité, de confidentialité et de consentement de son pays.
 
-## Inclusive by default
+## Inclusif par défaut
 
-The reading measure, high-contrast palettes, keyboard behaviour and responsive
-grid are tested across light, dark, forced-colour and reduced-motion settings.
+La largeur de lecture, le contraste des deux palettes, le focus au clavier et
+la grille adaptative sont vérifiés par les contrôles automatisés de la galerie,
+en mode clair comme en mode sombre, sur petits et grands écrans.
