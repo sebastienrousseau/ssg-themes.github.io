@@ -1,5 +1,5 @@
 ---
-title: "Examples: live wave demos"
+title: "Examples: live Waveform canvas demos"
 description: "Live canvas demos grouped by use: slow backgrounds and quick interface accents, each with its own pause button."
 author: "Waveform"
 date: "2026-01-12"

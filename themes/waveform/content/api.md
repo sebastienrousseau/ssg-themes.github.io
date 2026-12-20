@@ -1,5 +1,5 @@
 ---
-title: "API reference: every function and option"
+title: "Waveform API reference: every function and option"
 description: "Every function and option the library exports, with defaults, examples and answers to common questions."
 author: "Waveform"
 date: "2026-01-12"
@@ -40,7 +40,7 @@ foot_3_url: "/api/"
 foot_4_label: "Source"
 foot_4_url: "https://example.com/your-library"
 ---
-<h1>API reference</h1>
+<h1>Waveform API reference</h1>
 <p class="lead">Every function and option the library exports, with its default value.</p>
 <h2 id="create">create(canvas, options)</h2>
 <p>Returns a generator bound to the canvas. It sizes the backing store to the canvas box and the screen's pixel ratio.</p>

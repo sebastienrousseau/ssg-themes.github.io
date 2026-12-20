@@ -1,6 +1,6 @@
 ---
-title: "Waveform | Interactive wave visualisation documentation template for SSG"
-description: "Show how individual waves combine, using an interactive playground and practical explanations for developers and learners."
+title: "Waveform | Canvas wave animation library template for SSG"
+description: "Present a canvas wave animation library with live demos, an examples gallery, a quick start and an API reference with option tables."
 author: "Waveform"
 date: "2026-01-12"
 layout: "index"

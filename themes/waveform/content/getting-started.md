@@ -1,5 +1,5 @@
 ---
-title: "Get started: your first wave"
+title: "Get started with Waveform: your first wave"
 description: "Install the library, size a canvas and draw your first animated wave, with the options each wave takes."
 author: "Waveform"
 date: "2026-01-12"
@@ -40,7 +40,7 @@ foot_3_url: "/api/"
 foot_4_label: "Source"
 foot_4_url: "https://example.com/your-library"
 ---
-<h1>Get started</h1>
+<h1>Get started with Waveform</h1>
 <p class="lead">Install the package, point it at a canvas and describe a wave. The whole setup fits on one screen.</p>
 <h2 id="install">Install</h2>
 <p>The library has no runtime dependencies. Add it with your package manager:</p>
