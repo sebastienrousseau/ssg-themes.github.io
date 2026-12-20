@@ -1,7 +1,7 @@
 ---
 name: "Relay"
 short_name: "Relay"
-title: "Relay | Modèle de site de diagnostic MCP pour SSG"
+title: "App : thème pour une application de diagnostic MCP"
 description: "Un thème mesuré pour les outils de vérification : barème de sévérité, tableaux de preuves et en-tête de relevé qui affiche le verdict d'abord."
 keywords: "thème diagnostic, vérification, SSG"
 author: "SSG Theme Suite"

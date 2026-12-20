@@ -1,7 +1,7 @@
 ---
 name: "Launch"
 short_name: "Launch"
-title: "Launch | Build validation CLI website template for SSG"
+title: "Opensource: a theme for open-source developer tools"
 description: "Introduce a developer tool through the checks it runs, examples of its output, and a short route from installation to first use."
 keywords: "developer tool, command line, build, checks, signed releases"
 author: "SSG Theme Suite"

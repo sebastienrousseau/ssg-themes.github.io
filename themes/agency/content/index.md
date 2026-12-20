@@ -1,7 +1,7 @@
 ---
 name: "Your Studio"
 short_name: "Your Studio"
-title: "Studio | Small Studio and Agency Website Template for SSG"
+title: "Agency: a theme for small studio and agency websites"
 description: "Describe a studio’s services, working process and fit for prospective clients with an approachable, structured landing page."
 author: "Your Studio"
 date: "2026-01-15"

@@ -1,5 +1,5 @@
 ---
-title: "Settlement | Thème produit pour fichiers de paiement"
+title: "Banking : thème pour outils de fichiers de paiement"
 description: "Banking, thème produit bilingue pour les outils de paiement : un accueil centré sur les rejets, des pages de référence et une mise en page d’application."
 layout: "index"
 language: "fr-FR"

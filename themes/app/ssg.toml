@@ -1,5 +1,5 @@
 site_name = "Relay"
-site_title = "Relay: MCP server and connector theme for SSG"
+site_title = "App: a theme for MCP diagnostics app websites"
 site_description = "A measured theme for verification tools: severity ledgers, evidence tables and a readout hero that puts the verdict first."
 base_url = "https://example.com"
 language = "en-GB"

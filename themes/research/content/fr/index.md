@@ -1,7 +1,7 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Atlas | Thème de publication d’essais et de recherche"
+title: "Research : thème de publication d’essais et de recherche"
 description: "Un thème pour les essais et la recherche au long cours avec SSG : colonne de lecture à empattements, structure propice à la citation, contrastes AAA."
 keywords: "atlas, thème éditorial, pôle de connaissances, thème ssg, publication au long cours"
 author: "SSG Theme Suite"

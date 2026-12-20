@@ -48,7 +48,7 @@ footer_note: "An editorial magazine theme for Static Site Generator, published u
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
 screenshot_alt: "The Stablo home page: a centred wordmark between the page links and the reader controls, and large story cards with section labels, bylines and dates."
 translation_key: "home"
-title: "Stablo | Editorial magazine and blog template for SSG"
+title: "Blog: an editorial magazine and blog theme for SSG"
 description: "Feature stories and explore topics with an image-led layout suited to a publication with multiple sections."
 keywords: "editorial magazine theme, ssg, multi-section blog"
 headline: "The work and places behind independent publishing"

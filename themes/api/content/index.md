@@ -1,5 +1,5 @@
 ---
-title: "Lapis | API documentation and playground template for SSG"
+title: "API: a theme for API documentation with a playground"
 description: "Teach a developer library through a reference sidebar, code examples and an in-browser playground on a blue documentation layout."
 keywords: "documentation theme, api reference, document checker, playground, luminous blue, ssg theme"
 layout: "index"

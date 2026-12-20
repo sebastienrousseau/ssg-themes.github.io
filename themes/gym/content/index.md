@@ -1,5 +1,5 @@
 ---
-title: "Arena | Boxing and fitness gym template for SSG"
+title: "Gym: a theme for boxing and fitness gym websites"
 description: "Present classes, coaches and entry points for new members with a cinematic hero and clear sections for training at different levels."
 keywords: "boxing club, fitness training, coached classes, fight camp"
 layout: "index"

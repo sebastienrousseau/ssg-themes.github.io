@@ -1,5 +1,5 @@
 ---
-title: "Remit | Payment-file validation website template for SSG"
+title: "Payments: a theme for payment-file validation tools"
 description: "Payments is a payments product theme for SSG: mega-menu navigation, a pain.001 browser demo, comparison and evidence pages and a contact form."
 layout: "index"
 date: "2026-01-15T08:00:00+00:00"

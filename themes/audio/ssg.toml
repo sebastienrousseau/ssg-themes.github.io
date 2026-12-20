@@ -1,7 +1,7 @@
 # Spectrum sample site. A real site sets its own name, title and
 # description here. base_url is overridden by scripts/build.sh for the gallery.
 site_name = "Spectrum"
-site_title = "Spectrum: an audio and signal tool theme"
+site_title = "Audio: a theme for audio analysis product websites"
 site_description = "Sample product site for an audio and signal tool: a command-line tool that records audio, transcribes speech and measures the signal."
 base_url = "https://example.com"
 language = "en-GB"

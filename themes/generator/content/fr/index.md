@@ -1,7 +1,7 @@
 ---
 name: "Passphrase"
 short_name: "Passphrase"
-title: "Passphrase | Site de générateur de mots de passe pour SSG"
+title: "Generator : thème pour générateur de mots de passe"
 description: "Présentez un générateur open source de mots de passe et de phrases Diceware : console en direct, calcul d’entropie, démo en terminal et réponses claires."
 keywords: "thème générateur de mots de passe, phrase de passe Diceware, entropie, outils de développement, thème SSG"
 author: "SSG Theme Suite"

@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Spectrum | Audio analysis product site template for SSG"
+title: "Audio: a theme for audio analysis product websites"
 description: "Sample home page of the Audio theme: the product site of a command-line tool that records audio, transcribes speech and measures the signal."
 keywords: "audio tool, speech to text, signal analysis, spectrum, command-line tool"
 author: "SSG Theme Suite"

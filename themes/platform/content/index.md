@@ -1,7 +1,7 @@
 ---
 name: "Your Company"
 short_name: "Your Company"
-title: "Orbit | Developer platform evidence site template for SSG"
+title: "Platform: a theme for developer platform websites"
 description: "Explain a suite of developer tools through product details, documentation and evidence readers can consult while evaluating it."
 keywords: "company, products, open source, documentation"
 author: "Your Company"

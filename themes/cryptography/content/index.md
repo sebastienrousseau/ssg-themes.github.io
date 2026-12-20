@@ -1,7 +1,7 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Enclave | Cryptography library website theme"
+title: "Cryptography: a theme for crypto library websites"
 description: "Cryptography is an SSG theme for a cryptography library's website, shown with a sample Rust library implementing ML-KEM key encapsulation from FIPS 203."
 keywords: "cryptography library, ML-KEM, FIPS 203, post-quantum cryptography, key encapsulation"
 author: "SSG Theme Suite"

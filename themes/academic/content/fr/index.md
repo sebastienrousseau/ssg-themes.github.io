@@ -3,7 +3,7 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Profile | Thème de profil pour chercheurs et auteurs"
+title: "Academic : thème de profil pour chercheurs et auteurs"
 name: "Alex Morgan"
 subtitle: "Chercheuse et autrice indépendante. Le logiciel, les normes et l'art de les expliquer."
 description: "Academic est un thème de site personnel pour chercheurs et auteurs : articles, publications, conférences et projets réunis, avec une autrice fictive."

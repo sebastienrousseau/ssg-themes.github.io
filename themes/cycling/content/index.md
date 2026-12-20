@@ -1,5 +1,5 @@
 ---
-title: "Ride | Cycling club website template for SSG"
+title: "Cycling: a theme for cycling club websites"
 description: "Present training plans, workout routines and club information with a structure that helps members find their next ride."
 keywords: "cycling club, cycling, training, workouts, group rides"
 layout: "index"

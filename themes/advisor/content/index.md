@@ -1,7 +1,7 @@
 ---
 name: "Steward"
 short_name: "ST"
-title: "Steward | Financial advisory practice template for SSG"
+title: "Advisor: a theme for financial advisory practices"
 description: "Introduce a financial practice through client questions, planning services and a clear route to enquire."
 keywords: "institutional finance theme, wealth management, financial advisory, SSG theme"
 author: "SSG Theme Suite"

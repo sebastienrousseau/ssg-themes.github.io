@@ -2,7 +2,7 @@
 form_origin: "https://example.com"
 name: "Lucid"
 short_name: "LU"
-title: "Lucid | Thème de documentation accessible pour SSG"
+title: "Docs : thème de documentation accessible pour SSG"
 description: "Un thème de documentation sur le modèle de l'U.S. Web Design System : navigation latérale, sommaire de page, pagination et couleurs WCAG AAA."
 keywords: "thème documentation, thème ssg, documentation accessible, wcag aaa, documentation multilingue"
 author: "SSG Theme Suite"

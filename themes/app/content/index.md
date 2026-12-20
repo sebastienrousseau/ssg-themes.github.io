@@ -1,7 +1,7 @@
 ---
 name: "Relay"
 short_name: "Relay"
-title: "Relay | MCP server diagnostics site template for SSG"
+title: "App: a theme for MCP diagnostics app websites"
 description: "Present a locally run MCP server test: a verdict-first readout, a severity ledger, numbered request evidence and the nine phases behind the score."
 keywords: "diagnostic theme, security scanner theme, developer tools theme, MCP server testing, SSG theme"
 author: "SSG Theme Suite"

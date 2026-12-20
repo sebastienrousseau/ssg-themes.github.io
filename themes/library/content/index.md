@@ -1,7 +1,7 @@
 ---
 name: "Keystone"
 short_name: "Keystone"
-title: "Keystone | JavaScript library product site template for SSG"
+title: "Library: a theme for JavaScript library websites"
 description: "Sample home page of the Library theme: the product site of a JavaScript library with ES modules, TypeScript types and no dependencies."
 keywords: "javascript library, es modules, typescript, node.js, product site theme"
 author: "SSG Theme Suite"

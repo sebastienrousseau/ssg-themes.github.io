@@ -1,7 +1,7 @@
 ---
 name: "Cadence"
 short_name: "CA"
-title: "Cadence | Performance road bike launch theme for SSG"
+title: "Product: a theme for performance road bike launches"
 description: "A cinematic launch theme for bicycle makers: a full-bleed riding photograph, a three-bike range with key specifications and a fitting call."
 keywords: "cycling theme, road bike launch, bicycle maker website, SSG theme"
 author: "SSG Theme Suite"

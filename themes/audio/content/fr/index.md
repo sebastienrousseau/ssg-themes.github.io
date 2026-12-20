@@ -1,7 +1,7 @@
 ---
 name: "Spectrum"
 short_name: "Spectrum"
-title: "Spectrum : un thème pour un outil audio et signal"
+title: "Audio : thème pour un outil d’analyse audio"
 description: "Page d'accueil d'exemple du thème Audio : le site produit d'un outil en ligne de commande qui enregistre l'audio, transcrit la parole et mesure le signal."
 keywords: "outil audio, transcription, analyse du signal, spectre, outil en ligne de commande"
 author: "SSG Theme Suite"

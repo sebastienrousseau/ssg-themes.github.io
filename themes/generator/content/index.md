@@ -1,7 +1,7 @@
 ---
 name: "Passphrase"
 short_name: "Passphrase"
-title: "Passphrase | Password generator CLI site template for SSG"
+title: "Generator: a theme for password generator websites"
 description: "Present an open-source password and Diceware passphrase generator: a live console with an entropy readout, a terminal demo and plain answers."
 keywords: "password generator theme, Diceware passphrase, entropy, developer tools, SSG theme"
 author: "SSG Theme Suite"

@@ -1,7 +1,7 @@
 ---
 name: "Steward"
 short_name: "ST"
-title: "Steward | Modèle de site de conseil financier pour SSG"
+title: "Advisor : thème pour cabinets de conseil financier"
 description: "Un thème de finance institutionnelle assuré : typographie éditoriale, grilles disciplinées et compositions architecturales originales."
 keywords: "conseil financier, gestion de patrimoine, conseil institutionnel, thème SSG"
 author: "SSG Theme Suite"

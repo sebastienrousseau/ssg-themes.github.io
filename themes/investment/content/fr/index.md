@@ -1,7 +1,7 @@
 ---
 name: "Covenant"
 short_name: "CO"
-title: "Covenant | Thème pour fonds de capital-investissement"
+title: "Investment : thème pour fonds de capital-investissement"
 description: "Un thème éditorial pour fonds de capital-investissement : géométrie noir, ivoire et rouge, stratégies, étude de cas et chiffres d'exemple signalés."
 keywords: "thème capital-investissement, site de fonds d'investissement, thème SSG"
 author: "SSG Theme Suite"

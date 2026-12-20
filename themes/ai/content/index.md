@@ -1,5 +1,5 @@
 ---
-title: "Avela | AI Documentation Theme with Search"
+title: "AI: a documentation theme for AI products, with search"
 description: "Avela is a versatile environment for learning and answers, with searchable documentation, responsive guides and an optional AI endpoint."
 keywords: "AI, AI documentation theme, documentation search, static site generator"
 author: "SSG Theme Suite"

@@ -48,7 +48,7 @@ footer_note: "Un thème de magazine éditorial pour Static Site Generator, publi
 copyright: "© 2026 SSG Theme Suite. Sous licence MIT."
 screenshot_alt: "La page d'accueil de Stablo : un logotype centré entre les liens de pages et les réglages, et de grandes cartes d'articles avec rubrique, signature et date."
 translation_key: "home"
-title: "Stablo | Thème SSG pour un magazine indépendant"
+title: "Blog : thème pour un magazine indépendant"
 description: "Présentez des reportages et des dossiers sur la fabrication d’un magazine, avec une mise en page qui met en valeur les images et les rubriques."
 keywords: "thème de magazine éditorial, ssg, blog à rubriques"
 headline: "Dans les coulisses d’un magazine indépendant"

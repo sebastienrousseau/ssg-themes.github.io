@@ -1,7 +1,7 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Kinetic | Thème marketing de plateforme de travail"
+title: "SaaS : thème marketing de plateforme de travail"
 description: "Thème marketing pour un SaaS multiproduit : visite de plateforme à onglets, grille de fonctionnalités et tableau tarifaire, utilisables sans JavaScript."
 keywords: "kinetic, thème ssg, thème marketing saas, plateforme de travail, générateur de site statique"
 author: "SSG Theme Suite"

@@ -1,5 +1,5 @@
 ---
-title: "Statement | Bank-statement parser theme for SSG"
+title: "Accounting: a theme for bank-statement parser sites"
 description: "Accounting is a product-site theme for a bank-statement parser: a camt.053 home page, a CLI terminal sample, feature tiles and reference pages."
 keywords: "bank statement parser, camt.053, camt.052, camt.054, ISO 20022, reversing entry, Python"
 author: "SSG Theme Suite"

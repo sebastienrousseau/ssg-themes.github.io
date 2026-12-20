@@ -3,7 +3,7 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Profile | Researcher and author profile template for SSG"
+title: "Academic: a theme for researcher and author profiles"
 name: "Alex Morgan"
 subtitle: "Independent researcher and writer. Software, standards and the craft of explaining them."
 description: "Academic is a personal site theme for researchers and writers: articles, papers, talks and projects in one place, shown with a fictional author."

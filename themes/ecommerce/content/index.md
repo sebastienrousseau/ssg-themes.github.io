@@ -1,7 +1,7 @@
 ---
 name: "Hearth"
 short_name: "HE"
-title: "Hearth | Furniture and interiors catalogue theme for SSG"
+title: "Ecommerce: a furniture and interiors catalogue theme"
 description: "A warm catalogue theme for furniture makers: a room-scale hero photograph, shop-by-room links, a craft story and the materials behind each piece."
 keywords: "furniture theme, interiors catalogue, furniture maker website, SSG theme"
 author: "SSG Theme Suite"

@@ -1,7 +1,7 @@
 ---
 name: "Hearth"
 short_name: "HE"
-title: "Hearth | Thème de catalogue de mobilier pour SSG"
+title: "Ecommerce : thème de catalogue de mobilier"
 description: "Un thème de catalogue chaleureux pour fabricants de meubles : grande photo de pièce, accès par pièce, récit d'atelier et matériaux de chaque meuble."
 keywords: "thème mobilier, catalogue d'intérieur, site de fabricant de meubles, thème SSG"
 author: "SSG Theme Suite"

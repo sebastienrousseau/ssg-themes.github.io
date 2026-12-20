@@ -1,7 +1,7 @@
 ---
 name: "Prism"
 short_name: "PR"
-title: "Prism | Thème marketing d'infrastructure financière"
+title: "Fintech : thème marketing d’infrastructure financière"
 description: "Thème marketing pour une plateforme de paiements fictive : menus déroulants, en-tête incliné, grilles produit et panneau de code, couleurs validées AAA."
 keywords: "prism, thème ssg, thème marketing fintech, infrastructure financière, générateur de site statique"
 author: "SSG Theme Suite"

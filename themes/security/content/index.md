@@ -1,5 +1,5 @@
 ---
-title: "Keyless | Command approval tool website template for SSG"
+title: "Security: a theme for security tool websites"
 description: "Explain an approval workflow around commands, with space for an example session, capabilities and deployment guidance."
 keywords: "passwordless, hardware security key, passkey, SSH, remote commands, zero trust"
 date: "2026-12-08"

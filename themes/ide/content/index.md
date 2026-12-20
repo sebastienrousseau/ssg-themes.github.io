@@ -1,7 +1,7 @@
 ---
 form_origin: "https://example.com"
 layout: index
-title: "Voxt | Disposable AI dev environment template for SSG"
+title: "IDE: a theme for AI developer environment websites"
 description: "Introduce a disposable developer environment with a terminal preview and a quick start for engineers and AI tool builders."
 eyebrow: "Dev Tools & AI Showcase"
 author: "SSG Theme Suite"

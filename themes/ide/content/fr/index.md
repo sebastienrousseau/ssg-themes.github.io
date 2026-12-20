@@ -1,7 +1,7 @@
 ---
 form_origin: "https://example.com"
 layout: index
-title: "Voxt | Environnements de dev IA jetables pour SSG"
+title: "IDE : thème pour environnements de développement IA"
 description: "Environnements de développement IA portables et jetables : IDE TMUX à quatre volets, agents MCP et worktrees Git appariés."
 eyebrow: "Outils de développement et IA"
 author: "SSG Theme Suite"

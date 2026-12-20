@@ -1,5 +1,5 @@
 site_name = "Lucid"
-site_title = "Lucid: documentation theme for SSG"
+site_title = "Docs: an accessible documentation theme for SSG"
 site_description = "A documentation theme in the U.S. Web Design System documentation-page pattern: side navigation, in-page contents, prev/next pagination, and colour verified at WCAG AAA."
 base_url = "https://example.com"
 language = "en-GB"

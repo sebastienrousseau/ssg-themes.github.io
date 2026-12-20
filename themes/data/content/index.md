@@ -1,5 +1,5 @@
 ---
-title: "Workspace | Contact-data validation website template for SSG"
+title: "Data: a theme for in-browser data validation tools"
 description: "Explain how to prepare contact records for acceptance, with field examples and guidance for teams importing contact data."
 keywords: "record validator, in-browser validator, JSON records, data quality, rule checks"
 layout: "index"

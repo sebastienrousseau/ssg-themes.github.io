@@ -1,7 +1,7 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Entropy | Thème pour bibliothèque de nombres aléatoires"
+title: "Science : thème pour bibliothèque de nombres aléatoires"
 description: "Science est un thème SSG pour le site d'une bibliothèque de nombres aléatoires, présenté avec un exemple en Rust : générateur rapide, graines, moteur sûr."
 keywords: "générateur de nombres aléatoires, rng, rust, lois de probabilité, quasi aléatoire"
 author: "SSG Theme Suite"

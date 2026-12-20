@@ -1,7 +1,7 @@
 ---
 name: "Atlas"
 short_name: "AT"
-title: "Atlas | Research and essay publication template for SSG"
+title: "Research: a theme for research and essay publications"
 description: "Publish long-form work in a serif reading column, with visible recent writing and room for research notes and reference material."
 keywords: "atlas, editorial theme, knowledge hub, ssg theme, long-form publishing"
 author: "SSG Theme Suite"

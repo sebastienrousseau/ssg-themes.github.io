@@ -1,7 +1,7 @@
 ---
 name: "Kairo"
 short_name: "KA"
-title: "Kairo | Portfolio de direction artistique pour SSG"
+title: "Portfolio : thème de portfolio de direction artistique"
 description: "Un portfolio de direction artistique : typographie surdimensionnée, géométrie affirmée, études de cas détaillées et une invitation claire à prendre contact."
 keywords: "portfolio créatif, direction artistique, portfolio de designer, thème SSG"
 author: "SSG Theme Suite"

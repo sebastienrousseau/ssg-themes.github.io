@@ -1,7 +1,7 @@
 ---
 name: "Entropy"
 short_name: "Entropy"
-title: "Entropy | Random-number library website theme"
+title: "Science: a theme for random-number library websites"
 description: "Science is an SSG theme for a random-number library's website, shown with a sample Rust library: a fast default generator, seeds and a secure backend."
 keywords: "random number generator, rng, rust, distributions, quasi-random"
 author: "SSG Theme Suite"

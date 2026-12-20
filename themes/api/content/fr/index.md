@@ -1,5 +1,5 @@
 ---
-title: "Lapis | Documentation d’API et bac à sable pour SSG"
+title: "API : thème de documentation d’API avec bac à sable"
 description: "Présentez une bibliothèque avec une barre latérale de référence, des exemples de code et un bac à sable intégré, sur une mise en page bleue."
 keywords: "thème de documentation, référence d’api, contrôle de documents, bac à sable, thème ssg"
 layout: "index"

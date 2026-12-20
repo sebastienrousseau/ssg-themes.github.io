@@ -1,7 +1,7 @@
 ---
 name: "Kinetic"
 short_name: "KN"
-title: "Kinetic | Work platform marketing theme for SSG"
+title: "SaaS: a marketing theme for work platform software"
 description: "Show a product tour, features and pricing with a tabbed interface and sections for a team evaluating a shared workspace."
 keywords: "kinetic, ssg theme, saas marketing theme, work platform, static site generator"
 author: "SSG Theme Suite"

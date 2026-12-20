@@ -1,7 +1,7 @@
 ---
 name: "Cadence"
 short_name: "CA"
-title: "Cadence | Thème de lancement de vélos de route pour SSG"
+title: "Product : thème de lancement de vélos de route"
 description: "Un thème de lancement cinématographique pour fabricants de vélos : photo pleine largeur, gamme de trois vélos avec leurs cotes et étude posturale."
 keywords: "thème cyclisme, lancement de vélo de route, site de fabricant de vélos, thème SSG"
 author: "SSG Theme Suite"

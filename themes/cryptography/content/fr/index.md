@@ -1,7 +1,7 @@
 ---
 name: "Enclave"
 short_name: "Enclave"
-title: "Enclave | Thème pour bibliothèque de cryptographie"
+title: "Cryptography : thème pour bibliothèque de cryptographie"
 description: "Cryptography est un thème SSG pour le site d'une bibliothèque de cryptographie, présenté avec un exemple en Rust qui implémente ML-KEM selon FIPS 203."
 keywords: "bibliothèque de cryptographie, ML-KEM, FIPS 203, cryptographie post-quantique, encapsulation de clé"
 author: "SSG Theme Suite"

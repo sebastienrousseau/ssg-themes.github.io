@@ -14,7 +14,7 @@
 # `content`, `_layouts` and `public`.
 
 site_name = "Kinetic"
-site_title = "Kinetic | work-platform marketing theme for SSG"
+site_title = "SaaS: a marketing theme for work platform software"
 site_description = "A multi-product SaaS marketing theme for Static Site Generator: hero, tabbed platform tour, feature grid and pricing table, with AAA-gated colour and no third-party requests."
 base_url = "https://example.com"
 language = "en-GB"

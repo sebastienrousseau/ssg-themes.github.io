@@ -1,7 +1,7 @@
 ---
 name: "Fleet"
 short_name: "Fleet"
-title: "Fleet : un thème pour un outil qui gère de nombreux dépôts"
+title: "CLI : thème pour un outil en ligne de commande"
 description: "Page d'accueil d'exemple du thème CLI : le site produit d'un outil en ligne de commande qui clone, synchronise et range de nombreux dépôts."
 keywords: "gestion de dépôts, cloner de nombreux dépôts, synchronisation git, serveur mcp, outil en ligne de commande"
 author: "SSG Theme Suite"

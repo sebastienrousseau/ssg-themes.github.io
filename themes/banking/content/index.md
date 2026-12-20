@@ -1,5 +1,5 @@
 ---
-title: "Settlement | Payment-file product theme for SSG"
+title: "Banking: a theme for clearing and payment-file tools"
 description: "Banking is a bilingual product theme for payment-file tools: a home page that leads with what gets rejected, reference pages and an app layout."
 layout: "index"
 language: "en-GB"

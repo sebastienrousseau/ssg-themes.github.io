@@ -1,7 +1,7 @@
 ---
 name: "Covenant"
 short_name: "CO"
-title: "Covenant | Private equity firm website theme for SSG"
+title: "Investment: a theme for private equity firm websites"
 description: "An editorial theme for private equity and investment firms: black, ivory and red geometry, strategy cards, a case study and labelled sample figures."
 keywords: "private equity theme, investment firm website, capital theme, SSG theme"
 author: "SSG Theme Suite"

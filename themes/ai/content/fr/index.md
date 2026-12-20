@@ -1,5 +1,5 @@
 ---
-title: "Avela | Thème de documentation IA avec recherche"
+title: "AI : thème de documentation IA avec recherche"
 description: "Créez une documentation claire avec Avela : guides adaptatifs, recherche locale, FAQ et connexion facultative à un service d’assistant."
 keywords: "AI, thème documentation IA, recherche documentaire, générateur de site statique"
 author: "SSG Theme Suite"
