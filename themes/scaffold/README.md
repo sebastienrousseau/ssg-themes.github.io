@@ -43,7 +43,7 @@ Each page carries the site's brand keys as flat keys. Leave a key empty and its 
 
 ## Sample content
 
-`content/` is a generic CSS framework, "Your Framework" at example.com, in English and French: home, getting started, components, contact, thanks, offline and 404. The sample loads no images and has no logo.
+`content/` is a sample CSS framework, "Scaffold" at example.com, with placeholder package names such as `your-framework`, in English and French: home, getting started, components, contact, thanks, offline and 404. The sample loads no images and has no logo.
 
 ## Accessibility
 

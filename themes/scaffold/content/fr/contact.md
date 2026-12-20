@@ -54,14 +54,19 @@ label_menu: "Menu"
 label_nav: "Navigation principale"
 label_mode: "Thème de couleur"
 label_top: "Retour en haut"
-title: "Contacter l’équipe de Scaffold"
-description: "Questions, signalements de bogues et idées pour Your Framework : envoyez un message avec le formulaire, réponse sous deux jours ouvrés."
+title: "Écrire à l’équipe | framework CSS Scaffold"
+description: "Questions, bogues et idées pour Scaffold : envoyez un message avec le formulaire, et recevez une réponse sous deux jours ouvrés."
 keywords: "contact, assistance, retours"
 layout: "contact"
+label_credit: "Fait avec ❤️ à Londres. Construit avec"
+label_and: "et"
+label_light: "Clair"
+label_dark: "Sombre"
+label_system: "Système"
 translation_key: "contact"
 slug: "contact"
 eyebrow: "Contact"
-headline: "Nous écrire"
+headline: "Écrire à l’équipe de Scaffold"
 lead: "Questions, bogues et idées sont les bienvenus."
 form_action: "https://example.com/contact"
 form_heading: "Envoyer un message"
@@ -75,3 +80,8 @@ form_submit_label: "Envoyer le message"
 
 Questions, bogues et idées sont les bienvenus : utilisez le formulaire ci-dessous.
 
+## Ce qui nous aide à répondre
+
+Pour un bogue, nommez le composant, le navigateur et sa version, et précisez
+si la page est dans une langue qui s’écrit de droite à gauche. Pour une idée,
+décrivez le HTML que vous écrivez et ce que vous attendiez de Scaffold.

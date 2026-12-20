@@ -52,6 +52,6 @@
   </div>
   <div class="wrap footer-base">
     <p class="fine-print">© {{copyright_year}} {{#if org_url}}<a href="{{org_url}}" rel="author">{{org_name}}</a>{{else}}{{org_name}}{{/if}}. {{licence_note}}</p>
-    <p class="fine-print footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
+    <p class="fine-print footer-credit">{{#if label_credit}}{{label_credit}}{{else}}Made with ❤️ in London. Built with{{/if}} <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> {{#if label_and}}{{label_and}}{{else}}and{{/if}} <a href="https://skeletonic.com/">Skeletonic CSS</a>.</p>
   </div>
 </footer>
