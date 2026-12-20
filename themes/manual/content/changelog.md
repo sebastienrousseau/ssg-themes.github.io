@@ -4,7 +4,7 @@ description: "What changed in each Sablo release, newest first, in Keep a Change
 keywords: "sablo changelog, release notes, versions"
 layout: "page"
 schema_type: "Article"
-headline: "Changelog"
+headline: "Sablo changelog"
 date: "2026-12-18"
 language: "en-GB"
 locale: "en_GB"
