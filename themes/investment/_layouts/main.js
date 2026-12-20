@@ -58,14 +58,23 @@
    * SSG adds its search widget after the theme script. Adopt the trigger into
    * the navigation row so it cannot cover adjacent controls or focused page
    * content. On compact layouts it becomes the final control in the disclosed
-   * mobile menu instead of floating above the document.
+   * mobile menu, before the contact action, instead of floating above the
+   * document.
    */
   if (menu && typeof MutationObserver === 'function') {
     var searchObserver;
+    var searchLabels = { fr: 'Rechercher' };
     function placeSearch() {
       var button = document.getElementById('ssg-search-btn');
       if (!button) return false;
-      if (button.parentNode !== menu) menu.appendChild(button);
+      if (button.parentNode !== menu) menu.insertBefore(button, menu.querySelector('.nav-cta-menu'));
+      // The generator labels its trigger in English on every locale.
+      var label = searchLabels[root.lang.slice(0, 2)];
+      var text = button.querySelector('span');
+      if (label) {
+        button.setAttribute('aria-label', label);
+        if (text) text.textContent = label;
+      }
       button.style.position = 'static';
       button.style.inset = 'auto';
       button.style.boxShadow = 'none';
