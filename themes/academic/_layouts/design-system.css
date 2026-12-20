@@ -2474,3 +2474,13 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
   display: flex; align-items: center; justify-content: center; text-align: center;
   font-size: var(--fs-small); font-weight: 600; line-height: 1.236; color: #1d1d1f;
 }
+
+/* One type system everywhere: form controls, preformatted code and the
+   generator's search widget take the Skeletonic stacks, not the user
+   agent's Arial or bare monospace. */
+input, button, select, textarea { font-family: inherit; }
+pre, code, kbd, samp, .artefact-code { font-family: var(--type-mono); }
+#ssg-search-widget #ssg-search-btn,
+#ssg-search-widget #ssg-search-box,
+#ssg-search-widget #ssg-search-input { font-family: var(--type-body); }
+#ssg-search-widget kbd { font-family: var(--type-mono); }
