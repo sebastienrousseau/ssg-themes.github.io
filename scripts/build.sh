@@ -338,6 +338,22 @@ HTML
 }
 
 # A renamed theme: its old slug now lives at the target.
+# Every deployed page under an old slug keeps working: each page the
+# renamed theme publishes gets a stub at the same path under the old slug.
+# The roots are left to emit_legacy_redirect, which words them for a theme.
+emit_deep_redirects() {
+  local legacy="$1" target="$2" page rel
+  while IFS= read -r page; do
+    rel="${page#"public/${target}/"}"
+    rel="${rel%index.html}"
+    rel="${rel%/}"
+    if [[ -z "${rel}" || "${rel}" == "fr" ]]; then
+      continue
+    fi
+    emit_page_redirect "${legacy}/${rel}" "${target}/${rel}"
+  done < <(find "public/${target}" -name index.html -not -path '*/_csp/*' | sort)
+}
+
 emit_legacy_redirect() {
   local legacy="$1" target="$2" fr="${3:-}"
   emit_theme_stub "${legacy}" "${target}/" en-GB "This theme has moved" \
@@ -471,6 +487,7 @@ if [[ "${TARGET}" == "all" ]]; then
   for entry in "${LEGACY_RENAMES[@]}"; do
     IFS=: read -r legacy target fr <<< "${entry}"
     emit_legacy_redirect "${legacy}" "${target}" "${fr}"
+    emit_deep_redirects "${legacy}" "${target}"
     for ext in zip tar.gz; do
       if [[ -f "public/downloads/${target}.${ext}" ]]; then
         cp -f "public/downloads/${target}.${ext}" "public/downloads/${legacy}.${ext}"
