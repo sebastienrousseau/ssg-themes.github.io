@@ -2683,3 +2683,8 @@ pre.sh-tree { margin: .25rem 0 0; padding: 1rem 1.1rem; border: 0; border-radius
   .sh-docs-nav, .sh-copy, .sh-tabs { display: none !important; }
   .sh-docs-layout { display: block; }
 }
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 32px; height: 32px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
