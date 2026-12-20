@@ -48,7 +48,10 @@ Every page:
 | `brand_domain` | The domain the footer's carbon check looks up | `example.com` |
 | `product_slug`, `product_name`, `product_short_name` | The product links in the header (`/<slug>/`, `/<slug>-docs/`, `/<slug>-reference/`, `/<slug>-recipes/`) and footer | `toolkit`, `Example Toolkit`, `Toolkit` |
 | `icon_base` | Favicon at `<icon_base>/favicon.ico`, touch icon at `<icon_base>/v1/icons/<apple_touch_icon_sizes>.png`; empty uses the theme mark in `assets/marks/` | empty |
-| `portrait_url`, `portrait_url_large` | Hero portrait (192w and 288w candidates) and its preload | stock photo, 320 and 640 px |
+| `portrait_small`, `portrait_large` | Home sidebar portrait (320w and 640w candidates) and its preload; unset uses `image` alone | stock photo, 320 and 640 px |
+| `seo_title` | The `<title>`; unset uses `title` | unset |
+| `announce_text`, `announce_url`, `announce_badge` | Announcement bar above the header; unset hides it | the Example Toolkit guide |
+| `rss_url` | Footer RSS link; unset uses `/rss.xml` | unset |
 | `me_url_1` to `me_url_3` | `<link rel="me">` identities; empty skips | `https://example.com/nora` |
 | `sample_query_1` to `sample_query_4` | `asi:sampleQuery` hints for search; empty skips | two topics |
 | `print_footer` | Text in the bottom-left corner of printed pages; empty skips | `example.com` |
@@ -59,16 +62,18 @@ Every page:
 | `signatures_url` | The footer's "Verify signatures" link | `/trust/index.html` |
 | `copyright` | Footer copyright line | `© 2026 Academic. Sample content under the MIT licence.` |
 | `home_url`, `contact_url`, `hero_cta_url`, `hero_cta_label`, `nav_menu`, `footer_cols`, `footer_legal_links`, `footer_disclosure_link` | Optional. A second-language edition's home and contact links, and its own HTML for the primary menu, the footer columns and the legal links; unset, the built-in English menu and footer render | the French sample sets them |
-| `ui_primary_nav`, `ui_colour_scheme`, `ui_theme_light`, `ui_theme_dark`, `ui_theme_system`, `ui_search`, `ui_get_in_touch`, `ui_toggle_nav`, `ui_newsletter`, `ui_subscribe`, `ui_social_links`, `ui_carbon`, `ui_carbon_title`, `ui_signatures`, `ui_signatures_title` | Optional. Translated labels for the header and footer controls; unset, the English label renders | French labels on French pages |
+| `ui_primary_nav`, `ui_colour_scheme`, `ui_theme_light`, `ui_theme_dark`, `ui_theme_system`, `ui_search`, `ui_get_in_touch`, `ui_toggle_nav`, `ui_newsletter`, `ui_subscribe`, `ui_social_links`, `ui_carbon`, `ui_carbon_title`, `ui_signatures`, `ui_signatures_title`, `ui_announcement`, `ui_rss`, `ui_breadcrumb`, `ui_home`, `ui_topics`, `ui_profile`, `ui_back_to_top`, `ui_ai_kicker` | Optional. Translated labels for the header and footer controls; unset, the English label renders | French labels on French pages |
 | `schema_graph` | The site-wide JSON-LD graph (Person, WebSite, ...), raw. The generator's front-matter sniffer treats any literal `{` as non-YAML, so write it as a double-quoted YAML string with every `{` as `\u007b` and every `}` as `\u007d` | Person, WebSite, ProfilePage |
 
-Pages using the `index` layout: `hero_credentials` (raw HTML), `hero_headline`, `hero_sub`, `hero_clock_caption`, `promo_banner`, `promo_banner_alt`, `promo_banner_title`, `promo_banner_sub`, `promo_secondary_url`, `promo_secondary_label`, and `ai_summary_query` (URL-encoded prompt for the "ask an AI assistant" links; empty hides that block).
+Pages using the `index` layout: `profile_name`, `author_location` (sidebar card), `hero_kicker`, `hero_credentials` (raw HTML), `hero_headline`, `hero_sub`, `hero_clock_caption`, `promo_banner`, `promo_banner_alt`, `promo_banner_title`, `promo_banner_sub`, `promo_secondary_url`, `promo_secondary_label`, and `ai_summary_query` (URL-encoded prompt for the "ask an AI assistant" links; empty hides that block).
 
 Pages using `contact`: `form_action`, `contact_email`, `contact_message_placeholder`, `contact_kpi_N_value` and `contact_kpi_N_label` (N = 1 to 3), `contact_verified_url`, `contact_verified_label`, `contact_editorial_url`, `contact_editorial_label`, `brand_first_name`, `recaptcha` (a placeholder key skips the widget).
 
 Pages using `articles`, `papers`, `playlist` or `project`: `collection_about`, the JSON-LD `about` text. Pages using `papers` or `project`: `faq_entities`, the JSON array of the FAQPage's questions (escaped as for `schema_graph`; empty leaves the FAQPage out). Pages using `playlist`: `playlist_collection`, the raw HTML of the board under the intro, and the optional `playlist_heading` and `playlist_jump_label` (unset, the hero reads "Playlists" and "Hear the latest playlist").
 
 Pages using `project` may set their own rotating hero: `hero_title_lead`, `hero_title_word_1` to `hero_title_word_4`, `hero_title_label` (the heading's accessible name), `hero_contact_url`, `hero_contact_label` and `hero_catalog_label`. When `hero_title_lead` is unset the layout renders its built-in English hero, so a site that sets none of these keys gets the same page as before. Keep the lead and the four words under 70 characters together: the first word is repeated to close the loop, and search engines read every word as the heading.
+
+Pages using `report` take the article furniture keys (`eyebrow`, `article_tags`, `author_*`, `published_iso`, `published_label`, `read_time`, `article_banner`, `report_rails`, `report_after`), and `report`, `papers`, `project`, `articles`, `contact`, `playlist` and `story` take the breadcrumb keys (`crumb_*`). [INTEGRATION.md](INTEGRATION.md) maps each key to the live site and lists what a site copies.
 
 The required keys every page carries are declared in `content/content.schema.toml`: `title`, `description`, `layout`, `permalink`, `date`, `language`, `image`, `translation_key`.
 
@@ -89,7 +94,7 @@ python3 themes/academic/tools/flatten.py themes/academic/_layouts /tmp/flat
 ## Known limits
 
 - **Root-only.** Links and asset paths are absolute (`/about/index.html`, `/main.js`) and the templates carry no `{{base_path}}`. The gallery build re-bases them onto `/academic/` after the fact (`scripts/rebase_links.py`, attribute values only, so inline-script hashes and `integrity` attributes stay valid). That pass does not reach the JavaScript: the search loader still addresses `/search-ui.json` at the host root, so a copy of the theme belongs at the root of its own host. The service worker precaches host-root paths, so `main.js` registers it only when it is itself served from the host root.
-- **Header chrome is English.** The navigation labels are fixed in `header.html`; the French sample pages share them.
+- **Built-in chrome is English.** Unset, the menu, footer columns and control labels render in English; the French sample pages set `nav_menu`, `footer_cols` and the `ui_*` labels.
 - **Tag pages.** The theme ships no `tera/` templates, and `ssg.toml` sets `no_taxonomy_pages = true` (the generator's per-term listings are standalone pages outside the shell); the sample ships its own tags landing.
 - **Manifest icon.** The sample's `icon` is a 192 px PNG; the generator declares the manifest icon as 512x512, so a site should point `icon` at a 512 px PNG.
 

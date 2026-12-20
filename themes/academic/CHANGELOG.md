@@ -7,6 +7,19 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- The layouts follow the reference profile site again: announcement
+  bar, the four-menu header and footer with an RSS link, the profile
+  home shell (sidebar card, kicker, credentials and actions), the
+  slate dark palette, breadcrumbs on section and article pages, and the
+  article furniture (eyebrow, deck, topic tags, byline, banner, rails).
+  Every new piece sits behind an optional key; `INTEGRATION.md` lists
+  the copy list, the key map and a checklist for a live site.
+- The home page mirrors the reference sections with fictional content:
+  read-as lens, featured working paper, an Example Toolkit terminal,
+  sample figures, latest cards, three series and the newsletter band.
+- `portrait_url` and `portrait_url_large` are replaced by
+  `portrait_small` and `portrait_large`.
+
 - The site name, header brand, home heading, page titles and `WebSite`
   structured data read "Academic", the theme's own name; Nora Valcourt
   stays the fictional person the profile is about.
@@ -41,9 +54,8 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   copy, contact-page copy, playlist board and site-wide JSON-LD graph
   all come from page front matter; the README lists every key.
 - The sample content is a fictional person, Alex Morgan, in short
-  English and French pages that exercise every layout, plus a landing
-  page with one translated sentence for each of the other 33 languages
-  in the menu. The sample content is MIT.
+  English and French pages that exercise every layout. The sample
+  content is MIT.
 - The hero portrait, client logos, store badge and favicon that shipped
   under `assets/` are gone; images come from the image CDN.
 - `main.js` reads the lens titles' name from the header wordmark, and
@@ -66,6 +78,12 @@ follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - The self-hosted variable fonts carry only the weights their
   `@font-face` rules declare; a first view renders in metric-matched
   system faces and later views use the webfonts from the start.
+
+### Removed
+
+- The 33 one-page language editions. The theme ships English and French
+  only, paired page for page; the old `/academic/<locale>/` and
+  `/academic/fr/<locale>/` URLs redirect to the English and French homes.
 
 ### Fixed
 
