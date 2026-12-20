@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Études de cas — Apex"
-description: "Des études de cas d'exemple montrant comment Apex présente un travail de conseil sans transformer la page en argumentaire."
-keywords: "apex case studies, portfolio examples, ssg theme demo"
+title: "Études de cas | Thème portfolio Apex"
+description: "Trois configurations d'exemple pour Apex : un cabinet de conseil indépendant, un profil de recherche et de conseil, et la page d'un administrateur."
+keywords: "exemples de portfolio de conseil, profil d'administrateur, études de cas apex"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "projects"
@@ -29,15 +29,15 @@ form_origin: "https://example.com"
 news_publication_date: "2026-08-11"
 nav_projects: "true"
 eyebrow: "Études de cas"
-headline: "Le travail, en contexte"
-lead: "Chaque cas associe la décision, la contrainte et le résultat, plutôt qu'une simple liste de logos."
+headline: "Trois façons d'utiliser Apex"
+lead: "Des contenus d'exemple qui montrent les formes que le thème sait accueillir. Remplacez-les par les vôtres."
 label_theme_system: "Système"
 label_theme_light: "Clair"
 label_theme_dark: "Sombre"
 ui_case_studies: "Études de cas"
 ui_frameworks: "Référentiels"
 ui_specifications: "Spécifications"
-ui_json_feed: "JSON Feed"
+ui_json_feed: "Flux JSON"
 ui_built_with: "Construit avec"
 ui_static_site_generator: "Static Site Generator"
 ui_built_with_2: "Construit avec"
@@ -49,41 +49,50 @@ base_path: "/apex/"
 en_current: ""
 fr_current: ' aria-current="true"'
 translation_key: "projects"
+ui_footer_work: "Travaux"
+ui_footer_theme: "Thème"
+ui_footer_feeds: "Flux"
+ui_footer_sitemap: "Plan du site"
+ui_footer_licence: "Publié sous licence MIT."
+label_skip: "Aller au contenu principal"
 ---
-## Independent consulting practice
 
-A five-page site: a home page that leads with outcomes, a case-study index,
-a frameworks page describing method, an about page carrying credentials,
-and a contact form posting to a form endpoint of your choosing.
+## Cabinet de conseil indépendant
 
-The metric cards on the home page are the natural place for the numbers a
-prospective client scans for — engagement length, team size, measurable
-result. Keep them to four; a fifth pushes the grid to a second row on
-laptop widths and dilutes the effect.
+Un site de cinq pages : un accueil qui met en avant les résultats, un
+index des études de cas, une page de référentiels qui décrit la méthode,
+une page à propos qui présente le parcours, et un formulaire de contact
+envoyé vers l'adresse de votre choix.
 
-## Research and advisory profile
+Les cartes chiffrées de l'accueil sont l'endroit naturel pour ce qu'un
+futur client cherche d'un coup d'œil : durée des missions, taille de
+l'équipe, résultat mesurable. Tenez-vous-en à quatre ; une cinquième fait
+passer la grille sur deux rangées sur un ordinateur portable et en dilue
+l'effet.
 
-Swap the case-study index for a publications list and point the RSS,
-Atom and JSON feeds in the footer at it. SSG generates all three from the
-same content, and the theme links them so readers and aggregators can find
-them without a plugin.
+## Profil de recherche et de conseil
 
-For long-form pages, the `.prose` container caps line length at 68
-characters, which is where sustained reading comfort sits for this type
-size.
+Remplacez l'index des études de cas par une liste de publications, et
+faites-y pointer les flux RSS, Atom et JSON du pied de page. SSG produit
+les trois à partir du même contenu, et le thème les relie pour que
+lecteurs et agrégateurs les trouvent sans extension.
 
-## Advisory board member
+Pour les pages longues, le conteneur `.prose` limite la longueur de ligne
+à 68 caractères, une mesure confortable pour une lecture suivie à cette
+taille de texte.
 
-The shortest useful configuration: home, about, contact. Delete the other
-Markdown files and remove their entries from `header.html` and
-`footer.html` — two edits, because the navigation is a partial rather than
-repeated markup.
+## Administrateur indépendant
 
-## Choosing between the three
+La configuration utile la plus courte : accueil, à propos et contact.
+Supprimez les autres fichiers Markdown et retirez leurs liens de
+`header.html` et `footer.html` : deux modifications seulement, puisque la
+navigation est un partiel et non un balisage répété.
 
-| Mission | Conseil | Recherche | Accompagnement |
+## Choisir entre les trois
+
+| Mission | Conseil | Recherche | Administration |
 | --- | --- | --- | --- |
 | Pages | 5 | 4 | 3 |
-| Feeds | Optional | Recommended | Not needed |
-| Contact form | Yes | Email link | Email link |
-| Best for | Client acquisition | Citation and reach | Credibility |
+| Flux | Facultatifs | Recommandés | Inutiles |
+| Contact | Formulaire | Lien courriel | Lien courriel |
+| Idéal pour | Gagner des clients | Citations et audience | Crédibilité |

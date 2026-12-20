@@ -15,20 +15,20 @@
     -->
     <form class="stack" action="{{form_action}}" method="post">
       <div class="field">
-        <label for="cf-name">Your name</label>
+        <label for="cf-name">{{cf_label_name}}</label>
         <input id="cf-name" name="name" type="text" autocomplete="name" required />
       </div>
       <div class="field">
-        <label for="cf-email">Email address</label>
+        <label for="cf-email">{{cf_label_email}}</label>
         <input id="cf-email" name="email" type="email" autocomplete="email" required />
-        <p class="hint" id="cf-email-hint">Used only to reply to this enquiry.</p>
+        <p class="hint" id="cf-email-hint">{{cf_hint_email}}</p>
       </div>
       <div class="field">
-        <label for="cf-message">Message</label>
+        <label for="cf-message">{{cf_label_message}}</label>
         <textarea id="cf-message" name="message" required></textarea>
       </div>
       <div class="cta-row">
-        <button class="btn btn-primary" type="submit">Send enquiry</button>
+        <button class="btn btn-primary" type="submit">{{cf_submit}}</button>
       </div>
     </form>
   </div>

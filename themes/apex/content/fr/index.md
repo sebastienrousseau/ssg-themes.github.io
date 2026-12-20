@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Apex — thème portfolio pour dirigeants, pour SSG"
-description: "Un thème de portfolio prêt pour la production : conformité WCAG 2.2 AA vérifiée en intégration continue, aucune requête tierce et un système de jetons que l'on peut redécliner sans toucher à une mise en page."
-keywords: "apex, ssg theme, static site generator, portfolio theme, accessible theme"
+title: "Apex | Thème portfolio de direction pour SSG"
+description: "Apex est un thème portfolio pour consultants, dirigeants et conseils : grande photo d'accueil, chiffres sourcés et formulaire de demande."
+keywords: "thème portfolio de direction, site de conseil, thème ssg, portfolio accessible"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "index"
@@ -38,7 +38,7 @@ label_theme_dark: "Sombre"
 ui_case_studies: "Études de cas"
 ui_frameworks: "Référentiels"
 ui_specifications: "Spécifications"
-ui_json_feed: "JSON Feed"
+ui_json_feed: "Flux JSON"
 ui_built_with: "Construit avec"
 ui_static_site_generator: "Static Site Generator"
 ui_built_with_2: "Construit avec"
@@ -58,45 +58,51 @@ ape_wcag_2_2_conformance: "Conformité WCAG 2.2"
 ape_verified_by_axe_core: "Vérifié par axe-core et"
 ape_third_party_requests: "Requêtes tierces"
 ape_no_cdn_no_webfont: "Aucun CDN, aucun hébergeur de polices, aucune mesure d'audience. Tout est servi depuis votre propre origine."
-ape_lt_7_nbsp_kb: "&lt;7&nbsp;Ko"
+ape_lt_7_nbsp_kb: "&lt;20&nbsp;Ko"
 ape_heaviest_page_compressed: "Page la plus lourde, compressée"
-ape_html_plus_the_fingerprinted: "Le HTML, plus le CSS et le JS empreintés qu'il référence. Plafonné à 20&nbsp;Ko par"
+ape_html_plus_the_fingerprinted: "Le HTML, plus le CSS et le JS empreintés qu'il référence, maintenus sous ce budget à chaque construction par"
 ape_cumulative_layout_shift: "Décalage cumulé de mise en page"
 ape_every_image_carries_intrinsic: "Chaque image porte ses dimensions intrinsèques ; aucune police web tardive ne recompose la page."
 ape_about_this_theme: "À propos de ce thème"
 translation_key: "home"
+ui_footer_work: "Travaux"
+ui_footer_theme: "Thème"
+ui_footer_feeds: "Flux"
+ui_footer_sitemap: "Plan du site"
+ui_footer_licence: "Publié sous licence MIT."
+ape_tokens_aaa: "Les jetons de couleur atteignent en plus le niveau AAA de 7:1 pour le texte."
+label_skip: "Aller au contenu principal"
 ---
 
 ## Ce que vous obtenez
 
-Apex propose cinq types de pages — accueil, études de cas, référentiels, à
-propos et contact — qui partagent un même `base.html` par héritage de
+Apex propose cinq types de pages (accueil, études de cas, référentiels,
+à propos et contact) qui partagent un même `base.html` par héritage de
 gabarit. L'en-tête, le pied de page et la navigation vivent dans des
-partiels : changer une entrée de menu se fait sur une ligne, dans un seul
-fichier, plutôt que par un rechercher-remplacer sur toutes les mises en page.
+partiels : changer une entrée de menu se fait dans un seul fichier,
+plutôt que par un rechercher-remplacer dans toutes les mises en page.
 
 Le système de couleurs est défini une fois sous forme de propriétés
 personnalisées et revérifié à chaque commit par `scripts/contrast.py`. Les
-paires de texte franchissent le critère WCAG 1.4.6 à 7:1 — le seuil AAA — et
-les bordures comme l'anneau de focus franchissent 1.4.11 à 3:1. Changez un
-jeton et la porte de qualité vous dira si vous avez cassé quelque chose.
+paires de texte franchissent le critère WCAG 1.4.6 à 7:1, le seuil AAA, et
+les bordures comme l'anneau de focus franchissent 1.4.11 à 3:1. Modifiez
+un jeton et la vérification vous signale toute paire devenue insuffisante.
 
-## Ce qu'il ne fait délibérément pas
+## Ce qu'il laisse volontairement de côté
 
-Il n'y a ni CDN, ni hébergeur de polices, ni script de mesure d'audience, ni
-bandeau de consentement, parce qu'il n'y a rien à consentir. La pile
-typographique se résout sur des polices déjà présentes sur l'appareil : c'est
-pourquoi aucune recomposition n'intervient à l'arrivée d'une police web —
-aucune n'arrive.
+Il n'y a ni CDN, ni hébergeur de polices, ni script de mesure d'audience,
+ni bandeau de consentement, puisqu'il n'y a rien à consentir. La pile
+typographique s'appuie sur les polices déjà présentes sur l'appareil :
+aucune police web tardive ne vient recomposer la page.
 
-La recherche est fournie par SSG lui-même. Le générateur injecte un widget de
-recherche accessible, avec un rôle de dialogue correct, des annonces de
-résultats en région live et un hachage d'intégrité de sous-ressource sur son
-script ; le thème se contente de l'habiller à votre palette.
+La recherche est fournie par SSG. Le générateur place son bouton dans
+l'emplacement prévu de l'en-tête et affiche les résultats dans une boîte
+de dialogue dotée d'une région d'annonce polie ; le thème se contente de
+l'habiller aux couleurs de la palette.
 
-## Vous l'appropriez
+## Vous l'approprier
 
-Commencez par `_layouts/styles.css`. Le bloc `@layer tokens` en tête contient
-tout le système de design : changez `--accent`, lancez `make check`, et la
-porte de contraste confirme que la nouvelle valeur passe encore avant la mise
-en ligne.
+Commencez par `_layouts/styles.css`. Le bloc `@layer tokens`, en tête du
+fichier, regroupe les couleurs, l'échelle typographique et les
+espacements : changez `--accent`, lancez `make check`, et la vérification
+du contraste confirme que la nouvelle valeur passe avant la mise en ligne.

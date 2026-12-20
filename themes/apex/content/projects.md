@@ -1,9 +1,9 @@
 ---
 name: "Apex"
 short_name: "AX"
-title: "Case studies — Apex"
-description: "Three worked examples showing how Apex handles a consulting portfolio, a research practice and an advisory board profile."
-keywords: "apex case studies, portfolio examples, ssg theme demo"
+title: "Case studies | Apex executive portfolio theme"
+description: "Three sample configurations for Apex: an independent consulting practice, a research and advisory profile, and a single board member's page."
+keywords: "consulting portfolio examples, advisory profile, apex case studies"
 author: "SSG Theme Suite"
 date: "2026-08-11"
 layout: "projects"
@@ -49,35 +49,41 @@ base_path: "/apex/"
 en_current: ' aria-current="true"'
 fr_current: ""
 translation_key: "projects"
+ui_footer_work: "Work"
+ui_footer_theme: "Theme"
+ui_footer_feeds: "Feeds"
+ui_footer_sitemap: "Sitemap"
+ui_footer_licence: "Released under the MIT licence."
+label_skip: "Skip to main content"
 ---
 
 ## Independent consulting practice
 
-A five-page site: a home page that leads with outcomes, a case-study index,
-a frameworks page describing method, an about page carrying credentials,
-and a contact form posting to a form endpoint of your choosing.
+A five-page site: a home page that leads with outcomes, a case-study
+index, a frameworks page describing method, an about page carrying
+credentials, and a contact form posting to the endpoint you choose.
 
-The metric cards on the home page are the natural place for the numbers a
-prospective client scans for — engagement length, team size, measurable
+The metric cards on the home page are the natural place for the figures a
+prospective client scans for: engagement length, team size, measurable
 result. Keep them to four; a fifth pushes the grid to a second row on
 laptop widths and dilutes the effect.
 
 ## Research and advisory profile
 
-Swap the case-study index for a publications list and point the RSS,
-Atom and JSON feeds in the footer at it. SSG generates all three from the
-same content, and the theme links them so readers and aggregators can find
+Replace the case-study index with a list of publications and point the
+RSS, Atom and JSON feeds in the footer at it. SSG generates all three from
+the same content, and the theme links them so readers and aggregators find
 them without a plugin.
 
-For long-form pages, the `.prose` container caps line length at 68
-characters, which is where sustained reading comfort sits for this type
+For long-form pages, the `.prose` container caps the line length at
+68 characters, a comfortable measure for sustained reading at this type
 size.
 
 ## Advisory board member
 
-The shortest useful configuration: home, about, contact. Delete the other
-Markdown files and remove their entries from `header.html` and
-`footer.html` — two edits, because the navigation is a partial rather than
+The shortest useful configuration: home, about and contact. Delete the
+other Markdown files and remove their links from `header.html` and
+`footer.html`: two edits, because the navigation is a partial rather than
 repeated markup.
 
 ## Choosing between the three
@@ -86,5 +92,5 @@ repeated markup.
 | --- | --- | --- | --- |
 | Pages | 5 | 4 | 3 |
 | Feeds | Optional | Recommended | Not needed |
-| Contact form | Yes | Email link | Email link |
-| Best for | Client acquisition | Citation and reach | Credibility |
+| Contact | Form | Email link | Email link |
+| Best for | Winning clients | Citation and reach | Credibility |
