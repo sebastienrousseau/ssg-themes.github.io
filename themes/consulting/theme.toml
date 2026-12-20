@@ -4,13 +4,13 @@
 name = "Consulting"
 license = "MIT"
 licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
-description = "Executive advisory and research portfolio theme: translucent sticky masthead, split portrait hero, alternating full-bleed practice and timeline bands, long-form research notes with share and print-QR chrome, and a progressive contact intake form, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter."
+description = "Independent consultant theme: a translucent sticky masthead with one booking action, a hero that names the audience and the outcome, fixed-scope service tiles, a proof band drawn from a sample deliverable, a four-step engagement process, an about strip, FAQ and a booking intake form, plus long-form notes with share and print-QR chrome, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter."
 homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 demosite = "https://themes.static-site-generator.com/consulting/"
 
 min_version = "0.0.67"
 
-# Site-tier theme: the production layouts of a live executive advisory and
+# Site-tier theme: the production layouts of a live independent advisory and
 # research publication, kept anonymous so every brand string, link and asset
 # comes from front matter.
 tier = "site"

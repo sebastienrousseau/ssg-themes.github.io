@@ -15,7 +15,7 @@
         <li><a class="nav-link" href="{{locale_path}}{{slug_historian}}" {{#if nav_historian}}aria-current="page"{{/if}}>{{label_historian}}</a></li>
         <li><a class="nav-link" href="{{locale_path}}{{slug_studio}}" {{#if nav_studio}}aria-current="page"{{/if}}>{{label_studio}}</a></li>
         <li><a class="nav-link" href="{{locale_path}}{{slug_notes}}" {{#if nav_notes}}aria-current="page"{{/if}}>{{label_notes}}</a></li>
-        <li><a class="nav-link" href="{{locale_path}}{{slug_contact}}" {{#if nav_contact}}aria-current="page"{{/if}}>{{label_contact}}</a></li>
+        <li{{#if nav_cta_label}} class="nav-cta-item"{{/if}}><a class="nav-link{{#if nav_cta_label}} nav-cta{{/if}}" href="{{locale_path}}{{slug_contact}}" {{#if nav_contact}}aria-current="page"{{/if}}>{{#if nav_cta_label}}{{nav_cta_label}}{{else}}{{label_contact}}{{/if}}</a></li>
       </ul>
       <span data-ssg-search></span>
       <div class="lang-switch" data-lang-switch data-open="false">

@@ -6,7 +6,7 @@
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
-  "description": "Executive advisory and research portfolio theme: translucent sticky masthead, split portrait hero, alternating full-bleed practice and timeline bands, long-form research notes with share and print-QR chrome, and a progressive contact intake form, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter.",
+  "description": "Independent consultant theme: a translucent sticky masthead with one booking action, a hero that names the audience and the outcome, fixed-scope service tiles, a proof band drawn from a sample deliverable, a four-step engagement process, an about strip, FAQ and a booking intake form, plus long-form notes with share and print-QR chrome, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter.",
   "author": "SSG Theme Suite",
   "license": "MIT",
   "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
@@ -15,6 +15,6 @@
   "min_ssg_version": "0.0.67",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "use_case": "Risk and governance consultancy",
-  "catalogue_description": "Advisory practice theme: a split portrait hero, alternating practice and timeline bands, long-form research notes and a staged contact form."
+  "use_case": "Independent consultant or advisory practice",
+  "catalogue_description": "Independent consultant theme: an audience-and-outcome hero, fixed-scope services, honest proof, a four-step process and one booking path."
 }
