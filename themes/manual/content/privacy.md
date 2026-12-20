@@ -1,10 +1,10 @@
 ---
-title: "Privacy | Your Guide"
+title: "Privacy: no cookies, no analytics | Your Guide"
 description: "This site sets no cookies, runs no analytics and collects no personal data. The host keeps standard request logs for a short time."
 keywords: "privacy policy"
 layout: "page"
 schema_type: "WebPage"
-headline: "Privacy"
+headline: "Privacy on this site"
 date: "2026-12-08"
 language: "en-GB"
 locale: "en_GB"

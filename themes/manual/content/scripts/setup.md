@@ -1,5 +1,5 @@
 ---
-title: "01-setup.sh | Your Guide"
+title: "01-setup.sh: the first-boot script | Your Guide"
 description: "The first-boot setup script: what it installs, what it changes and how to check the result after it finishes."
 keywords: "setup script, first boot"
 layout: "doc"

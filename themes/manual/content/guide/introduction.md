@@ -1,5 +1,5 @@
 ---
-title: "Introduction | Your Guide"
+title: "Introduction to the laptop setup guide | Your Guide"
 description: "What this guide covers, who it is for and how the guide pages, the scripts and the checks at the end of each page fit together."
 keywords: "introduction, linux laptop guide"
 layout: "doc"

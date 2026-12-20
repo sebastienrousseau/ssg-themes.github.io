@@ -1,10 +1,10 @@
 ---
-title: "Troubleshooting | Your Guide"
+title: "Troubleshooting common problems | Your Guide"
 description: "Fixes for the problems people meet most often: no network after installing, a fan that stays slow and a boot menu that does not appear."
 keywords: "troubleshooting, network, fan, boot menu"
 layout: "doc"
 schema_type: "TechArticle"
-headline: "Troubleshooting"
+headline: "Troubleshooting the setup"
 eyebrow: "Reference"
 section: "Guide"
 section_href: "/guide/introduction/"
