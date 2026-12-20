@@ -26,6 +26,7 @@ label_theme_dark: "Sombre"
 label_made_with: "Réalisé avec SSG"
 copyright_year: "2026"
 form_origin: "https://example.com"
+alternates: true
 changefreq: "weekly"
 schema: "page"
 lang_code: "FR"
