@@ -79,7 +79,7 @@ side_ref: "Front-matter keys"
 side_changes: "Release notes"
 footer_note: "Docs is the sample brand of this theme. The API, libraries and apps it documents are fictional; the theme pages describe the real theme."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT or Apache-2.0."
-screenshot_alt: "The Docs theme: a navy home banner with a request console, entry cards for each kind of documentation, and pages with side navigation, contents and search."
+screenshot_alt: "The Docs theme: a calm white home page with an install command and topic tiles, and pages with a topic navigator, a reading column and On this page."
 issues_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/issues"
 licence_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE-MIT"
 security_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/SECURITY.md"
@@ -120,7 +120,7 @@ translation_key: "changelog"
 headline: "What changed, version by version"
 lead: "Each release of the theme, newest first, grouped into Added, Changed, Fixed and Removed."
 crumb: "Release notes"
-group_label: "Changelog"
+group_label: "Reference"
 toc_1: "Unreleased"
 toc_1_id: "unreleased"
 toc_2: "Version 0.1.0"
@@ -131,6 +131,8 @@ prev_href: "/docs/reference/"
 prev_label: "Front-matter keys"
 md_url: "/docs/changelog.md"
 edit_href: "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/themes/docs/content/changelog.md"
+crumb_parent: "Reference"
+crumb_parent_href: "/docs/api/"
 related_1_href: "/docs/search/"
 related_1_label: "Search and answers"
 related_2_href: "/docs/configuration/"
@@ -152,9 +154,11 @@ related_3_label: "Front-matter keys"
 
 ### Changed
 
-- The side navigation follows Diataxis: Get started, Guides, Concepts, API reference, SDKs and libraries, Apps, Reference and Changelog.
+- The side navigation follows Diataxis in four groups: Get started, Guides, Concepts and Reference.
+- A calmer layout: a white home page with topic tiles, a topic navigator beside one reading column, and code listings that follow the light or dark scheme.
+- Text uses the platform's own interface face and code its monospace face, so no font is downloaded.
 - Spacing, type and widths derive from the golden ratio; the header, page and footer share one width.
-- The palette moves to violet and navy. Every pair is still checked at WCAG AAA in both schemes.
+- The palette is neutral grey with one violet accent. Every pair is still checked at WCAG AAA in both schemes.
 
 ### Fixed
 

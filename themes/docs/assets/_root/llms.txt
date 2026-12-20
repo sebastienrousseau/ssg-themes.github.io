@@ -13,30 +13,18 @@ Docs is the sample brand of an SSG documentation theme. The pages under API refe
 
 - [Configure the theme](configuration.md): Labels, languages, colour and proportions are each set in one place, so a change never means editing a template.
 - [Authenticate requests](authentication.md): Send a bearer key with every request, keep test and live keys apart, and rotate keys without downtime.
+- [Desktop app and command line](apps.md): Read, search and ask your documentation offline, on macOS, Windows and Linux.
 
 ## Concepts
 
 - [How search and answers work](search.md): Search reads questions in plain words and ranks heading sections in the browser. Ask the docs answers by quoting those sections, each with its source.
 - [Accessibility statement](accessibility.md): The theme meets every WCAG 2.2 AAA criterion a theme can determine on its own. Each claim below is enforced by a gate in the repository that builds it, and where a criterion depends on your words, this page says so instead of claiming it.
 
-## API reference
-
-- [API reference](api.md): Five endpoints for pages and search, each with its parameters beside the request and the response.
-
-## SDKs and libraries
-
-- [SDKs and libraries](sdks.md): Typed clients for JavaScript and Python that wrap every endpoint, retry what is safe to retry and raise clear errors.
-
-## Apps
-
-- [Desktop app and command line](apps.md): Read, search and ask your documentation offline, on macOS, Windows and Linux.
-
 ## Reference
 
+- [API reference](api.md): Five endpoints for pages and search, each with its parameters beside the request and the response.
+- [SDKs and libraries](sdks.md): Typed clients for JavaScript and Python that wrap every endpoint, retry what is safe to retry and raise clear errors.
 - [Front-matter keys](reference.md): Every key the layouts read and the markup that becomes a component, so a new page can be checked against one list.
-
-## Changelog
-
 - [What changed, version by version](changelog.md): Each release of the theme, newest first, grouped into Added, Changed, Fixed and Removed.
 
 ## Pages

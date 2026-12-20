@@ -8,6 +8,17 @@ All notable changes to the Docs theme are documented here. The format follows
 
 ### Changed
 
+- A calmer documentation-browser layout: a white home page with six topic
+  tiles and the install command in place of the navy hero and request
+  console, a topic navigator in four Diataxis groups (Get started, Guides,
+  Concepts, Reference), the page group as an eyebrow above each title, Copy
+  page, View as Markdown and Ask the docs as quiet text actions, and code
+  listings that follow the light or dark scheme. The header version badge,
+  the per-page badges, the footer's duplicate documentation column and the
+  closing band are gone.
+- Text uses Skeletonic's system stack and code its monospace stack: no
+  font is downloaded.
+- Neutral grey palette with one violet accent, AAA in both schemes.
 - Docs is now the gallery's one documentation theme and absorbs Manual, API
   and Library: Diataxis navigation (Get started, Guides, Concepts, API
   reference, SDKs and libraries, Apps, Changelog), the API theme's

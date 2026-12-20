@@ -36,10 +36,10 @@ Then add `content/de/` with one file per page. Pages sharing a `translation_key`
 Colour is declared once, as custom properties, and used nowhere else:
 
 ```css
---ink: #0f172a;      /* body text      */
---ink-soft: #334155; /* secondary text */
---accent: #5b1f99;   /* links, buttons */
---band: #0f172a;     /* navy bands     */
+--ink: #1d1d1f;      /* body text       */
+--ink-soft: #3a3a3c; /* secondary text  */
+--accent: #4a2fbd;   /* links, buttons  */
+--surface: #f5f5f7;  /* tiles and code  */
 ```
 
 Every pair is checked in CI, so a token that fails contrast fails the build. See [Accessibility](/docs/accessibility/) for the thresholds.
