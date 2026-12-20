@@ -77,7 +77,7 @@ title: "Garantie de dix ans sur les structures | Ecommerce"
 description: "Ce que couvre la garantie d’exemple d’Ecommerce : dix ans sur structures, assemblages et piètements, deux ans sur finitions et électricité."
 eyebrow: "Aide"
 headline: "Garantie"
-lead: "Structures, assemblages et piètements sont garantis dix ans. Finitions, tissus et électricité, deux ans."
+lead: "La garantie couvre structures, assemblages et piètements dix ans. Finitions, tissus et électricité, deux ans."
 crumb_name: "Garantie"
 crumb_home_rel: "fr/"
 ---
@@ -96,9 +96,7 @@ vendez ou la donnez.
 
 ## Ce qui ne l’est pas
 
-L’usure normale, la décoloration au soleil, les marques de chaleur ou de
-liquide, les dégâts dus à un déménagement et les réparations faites par un
-tiers. Les ampoules ne sont pas couvertes.
+L’usure normale, la décoloration au soleil et les marques de chaleur ou de liquide. Les dégâts dus à un déménagement et les réparations faites par un tiers non plus. La garantie ne couvre pas les ampoules.
 
 ## Faire une demande
 

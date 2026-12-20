@@ -84,10 +84,7 @@ crumb_home_rel: "fr/"
 
 ## Meubles : livrés dans la pièce
 
-Fauteuils et bureaux sont fabriqués sur commande. Chaque fiche produit
-indique son délai ; quand la pièce est prête, nous vous appelons ou vous
-écrivons pour fixer un jour, puis confirmons un créneau de deux heures la
-veille.
+Nous fabriquons fauteuils et bureaux sur commande. Chaque fiche produit indique son délai. Quand la pièce est prête, nous vous appelons ou vous écrivons pour fixer un jour, puis confirmons un créneau de deux heures la veille.
 
 Deux livreurs la portent jusqu’à la pièce choisie, la déballent, fixent les
 pieds et repartent avec les emballages. La livraison coûte **59 €** par
@@ -97,7 +94,7 @@ commande en France métropolitaine.
 
 Lampes, vases et pots sont en stock : ils partent sous deux jours ouvrés,
 puis arrivent en trois à cinq jours ouvrés par transporteur, avec suivi.
-L’envoi coûte **6,90 €**, et il est offert dès 180 € d’achat.
+L’envoi coûte **6,90 €**, et nous l’offrons dès 180 € d’achat.
 
 ## Avant le jour J
 

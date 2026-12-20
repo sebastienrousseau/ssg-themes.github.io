@@ -97,7 +97,7 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <div class="section-head">
 <p class="eyebrow">Heures limites</p>
 <h2 id="net-cutoff">Ce qui arrive aujourd’hui, en toute clarté.</h2>
-<p>Envoyé avant l’heure limite, le paiement est crédité le jour ouvré même dans le pays de destination.</p>
+<p>Envoyé avant l’heure limite, le paiement arrive sur le compte le jour ouvré même, dans le pays de destination.</p>
 </div>
 <div class="table-responsive">
 <table class="data-table">
@@ -119,7 +119,7 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <div class="section-head">
 <p class="eyebrow">État du service</p>
 <h2 id="net-status">Chaque service, et la prochaine intervention prévue.</h2>
-<p>Un site réel alimente ce tableau à partir de sa supervision et conserve les avis pendant un an, afin qu’un auditeur puisse constater comment les incidents ont été traités.</p>
+<p>Un site réel alimente ce tableau depuis sa supervision et garde les avis pendant un an. Un auditeur peut ainsi voir comment l’équipe a traité chaque incident.</p>
 </div>
 <div class="split">
 <div class="status-board">

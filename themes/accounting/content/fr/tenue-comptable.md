@@ -47,16 +47,16 @@ bookmark_key: "accounting:bookmarks"
 service_name: "Tenue comptable et déclarations de TVA"
 service_type: "Tenue comptable"
 cta_title: "Confiez-nous votre comptabilité"
-cta_body: "La tenue comptable fait partie de chaque formule mensuelle. Réservez un appel gratuit : nous regarderons comment vos comptes sont tenus aujourd’hui."
+cta_body: "La tenue comptable fait partie de chaque formule mensuelle. Réservez un appel gratuit : nous regarderons comment vous tenez vos comptes aujourd’hui."
 faq_title: "Questions sur la tenue comptable"
 faq_q1: "Quelle différence entre tenue comptable et expertise comptable ?"
 faq_a1: "La tenue comptable enregistre chaque opération et la rapproche de la banque. L’expertise comptable s’appuie sur ces écritures pour établir les comptes, les déclarations fiscales et les rapports. Une bonne tenue rend l’expertise plus rapide et moins chère."
 faq_q2: "À quelle fréquence une petite entreprise doit-elle tenir sa comptabilité ?"
-faq_a2: "Au moins une fois par mois. Le rapprochement mensuel repère les justificatifs manquants et les erreurs bancaires tant qu’ils sont faciles à corriger, et c’est de toute façon ce qu’exigent la TVA et les déclarations trimestrielles de Making Tax Digital pour l’impôt sur le revenu."
+faq_a2: "Au moins une fois par mois. Le rapprochement mensuel, qui compare les comptes à la banque, repère les justificatifs manquants et les erreurs tant qu’ils sont faciles à corriger. La TVA et les déclarations trimestrielles de Making Tax Digital l’exigent de toute façon."
 faq_q3: "Quand une entreprise doit-elle s’immatriculer à la TVA britannique ?"
-faq_a3: "Lorsque son chiffre d’affaires taxable des 12 derniers mois dépasse le seuil d’immatriculation à la TVA, ou devrait le dépasser dans les 30 prochains jours. Le seuil a été fixé à 90 000 £ en avril 2024 ; GOV.UK indique le montant en vigueur."
+faq_a3: "Lorsque son chiffre d’affaires taxable des 12 derniers mois dépasse le seuil d’immatriculation à la TVA. Elle doit aussi s’inscrire si les ventes des 30 prochains jours, à elles seules, vont le dépasser. Le seuil est passé à 90 000 £ en avril 2024 ; GOV.UK indique le montant en vigueur."
 faq_q4: "Quel logiciel de comptabilité utilisez-vous ?"
-faq_a4: "Nous travaillons sur les principaux logiciels de comptabilité en ligne compatibles avec Making Tax Digital, et nous pouvons vous y faire passer si vous tenez aujourd’hui vos comptes sur un tableur."
+faq_a4: "Nous travaillons sur les principaux logiciels de comptabilité en ligne compatibles avec Making Tax Digital. Si vous tenez aujourd’hui vos comptes sur un tableur, nous pouvons vous y faire passer."
 last_reviewed_text: "20 décembre 2026"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -134,33 +134,23 @@ mois : vos chiffres n’ont jamais plus de quelques semaines.
 
 ## Déclarations de TVA via Making Tax Digital
 
-Toute entreprise immatriculée à la TVA britannique (VAT) doit tenir une
-comptabilité numérique et déposer ses déclarations de TVA avec un logiciel
-compatible Making Tax Digital. Nous préparons la déclaration à partir des
+Toute entreprise inscrite à la TVA britannique (VAT) doit tenir une comptabilité numérique. Elle dépose ses déclarations de TVA avec un logiciel compatible Making Tax Digital. Nous préparons la déclaration à partir des
 comptes rapprochés, vous l’envoyons pour validation et la transmettons dès
 votre accord. La plupart des entreprises déclarent chaque trimestre, et
 chaque déclaration et paiement est dû un mois et sept jours après la fin
 du trimestre.
 
-Nous vous aidons aussi à choisir un régime de TVA. Le Flat Rate Scheme
-(régime forfaitaire) et la comptabilité de trésorerie (cash accounting)
-conviennent à certaines petites entreprises et en pénalisent d’autres ;
-nous les comparons avec vos chiffres avant l’immatriculation.
+Nous vous aidons aussi à choisir un régime de TVA. Le Flat Rate Scheme (régime forfaitaire) et la comptabilité de trésorerie (cash accounting) aident certaines petites entreprises et en pénalisent d’autres. Nous les comparons avec vos chiffres avant l’inscription.
 
 ## Making Tax Digital pour l’impôt sur le revenu
 
-Les sole traders et les bailleurs dont les revenus concernés dépassent
-les seuils doivent désormais envoyer des déclarations trimestrielles à
-HMRC (l’administration fiscale britannique) à partir d’une comptabilité
-numérique. Avec une tenue mensuelle, ces déclarations sont prêtes à
+Les sole traders et les bailleurs au-dessus des seuils de revenus doivent désormais tenir une comptabilité numérique. Ils envoient chaque trimestre une déclaration à HMRC (l’administration fiscale britannique). Avec une tenue mensuelle, ces déclarations sont prêtes à
 l’échéance. La page des [déclarations fiscales](/fr/declarations-fiscales/)
-explique qui est concerné et à partir de quand.
+explique qui cela concerne et à partir de quand.
 
 ## Ce dont nous avons besoin de votre part
 
-L’accès à vos flux bancaires, une copie des factures de vente si vous les
-émettez hors du logiciel, et une photo de chaque reçu, prise avec
-l’application comptable au moment du paiement. Nous nous occupons de
+Il nous faut l’accès à vos flux bancaires et une copie des factures de vente que vous émettez hors du logiciel. Prenez aussi chaque reçu en photo avec l’application comptable au moment du paiement. Nous nous occupons de
 relancer pour tout le reste.
 
 ## Services associés

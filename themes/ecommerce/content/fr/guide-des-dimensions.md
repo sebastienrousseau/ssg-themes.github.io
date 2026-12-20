@@ -88,7 +88,7 @@ Mesurez chaque porte, couloir, escalier et virage entre la rue et la pièce,
 à leur point le plus étroit. Notez le plus petit chiffre.
 
 1. Un meuble passe une porte si sa **profondeur** ou sa **hauteur** est
-   inférieure à la largeur de la porte : on le porte sur le côté ou incliné.
+   inférieure à la largeur de la porte. On le passe alors sur le côté ou incliné.
 2. Pour un fauteuil à accoudoirs, prenez la **profondeur en diagonale** :
    du haut du dossier à l’avant de l’accoudoir. Prévoyez 2 cm de chaque
    côté pour les mains.

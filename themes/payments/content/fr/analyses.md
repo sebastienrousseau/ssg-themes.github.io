@@ -92,7 +92,7 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <h2 id="ins-guides">Pour aller plus loin.</h2>
 </div>
 <ul class="cards">
-<li class="card"><p class="card-meta"><span>Analyse</span></p><h3><a href="/fr/comparatif-des-solutions/">Comparatif des solutions</a></h3><p>Bibliothèques open source et plateformes commerciales, avec leurs compromis respectifs.</p></li>
+<li class="card"><p class="card-meta"><span>Comparatif</span></p><h3><a href="/fr/comparatif-des-solutions/">Comparatif des solutions</a></h3><p>Bibliothèques open source et plateformes commerciales, avec leurs compromis respectifs.</p></li>
 <li class="card"><p class="card-meta"><span>Guide</span></p><h3><a href="/fr/docs/profils-bancaires/">Créer un profil bancaire privé</a></h3><p>Transcrivez le guide d’implémentation d’une banque sans qu’il quitte votre réseau.</p></li>
 <li class="card"><p class="card-meta"><span>Décryptage</span></p><h3><a href="/fr/pain-001/">Qu’est-ce que pain.001 ?</a></h3><p>Le message d’initiation, niveau par niveau.</p></li>
 <li class="card"><p class="card-meta"><span>Positionnement</span></p><h3><a href="/fr/pourquoi-pre-valider/">Pourquoi prévalider</a></h3><p>Ce que coûte un fichier rejeté, et comment l’éviter.</p></li>

@@ -81,8 +81,8 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <div class="stack-l">
 <p class="eyebrow">ISO 20022</p>
 <h2 id="std-what">Un langage commun pour la monnaie.</h2>
-<p>La norme ISO 20022 est la norme internationale des messages financiers. Elle remplace les champs courts et figés des anciens messages MT par des données structurées : qui paie, qui est payé, où ils se trouvent, et pour quel motif.</p>
-<p>C’est cette structure qui permet de filtrer, d’acheminer et de rapprocher un paiement sans intervention humaine. Encore faut-il que les données soient correctement renseignées : c’est pourquoi la qualité des données est désormais le véritable chantier.</p>
+<p>La norme ISO 20022 est la norme internationale des messages financiers. Elle remplace les champs courts et figés des anciens messages MT par des données structurées. On sait qui paie, qui reçoit, où ils se trouvent et pour quel motif.</p>
+<p>C’est cette structure qui permet de filtrer, d’acheminer et de rapprocher un paiement sans intervention humaine. Encore faut-il remplir ces données correctement. Voilà pourquoi leur qualité est désormais le vrai chantier.</p>
 </div>
 <div class="table-responsive">
 <table class="data-table">

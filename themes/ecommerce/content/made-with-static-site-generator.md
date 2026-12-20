@@ -85,9 +85,8 @@ crumb_home_rel: ""
 ## Built by Static Site Generator
 
 [Static Site Generator](https://static-site-generator.com/) turns this
-theme's Markdown and front matter into the pages you are reading: the
-collection, the six product pages and their `Product` and `Offer` data,
-the help pages, both language editions, the sitemaps and the search index.
+theme's Markdown and front matter into the pages you are reading. That covers the collection and the six product pages with their `Product` and `Offer` data. It also builds the help pages, both language editions, the sitemaps and the search index.
+
 There is no server and no database behind the shop. The source is on
 [GitHub](https://github.com/sebastienrousseau/static-site-generator).
 

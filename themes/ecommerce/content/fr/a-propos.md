@@ -84,17 +84,13 @@ crumb_home_rel: "fr/"
 
 ## Ce qu’il contient
 
-Une page d’accueil, une collection filtrable, six fiches produit, un panier
-de démonstration, un guide des dimensions, un guide des matières et de
-l’entretien, ainsi que des pages livraison, retours, garantie et contact,
-en français et en anglais.
+Le thème compte une page d’accueil, une collection filtrable, six fiches produit et un panier de démonstration. Des pages d’aide couvrent les dimensions, les matières et l’entretien, la livraison, les retours, la garantie et le contact. Tout existe en français et en anglais.
 
 ## Des filtres sans serveur
 
-Les filtres de la collection sont de simples liens et boutons radio. Les
-liens de catégorie utilisent le fragment d’adresse : le lien Assises de
-l’en-tête ouvre la collection déjà filtrée ; matière et prix passent par
-des boutons radio. Le filtrage lui-même est en CSS et fonctionne donc sans
+Les filtres de la collection sont de simples liens et boutons radio. Les liens de catégorie utilisent le fragment d’adresse : le lien Assises de l’en-tête ouvre la collection déjà filtrée. Matière et prix passent par des boutons radio.
+
+Le filtrage lui-même est en CSS et fonctionne donc sans
 JavaScript. Avec JavaScript, un court script ajoute le décompte en direct
 des pièces correspondantes.
 
@@ -109,8 +105,7 @@ paiement avant de prendre de vraies commandes.
 
 Chaque fiche décrit sa pièce comme un `Product` schema.org avec une
 `Offer`, des informations de livraison et une politique de retour, aux prix
-d’exemple. Pas d’`aggregateRating` : les avis d’exemple sont présentés
-comme inventés et ne sont pas balisés comme des avis.
+d’exemple. Pas d’`aggregateRating`, la note en étoiles que lisent les moteurs de recherche. Les avis d’exemple se présentent comme inventés, et leur balisage ne prétend pas être un avis.
 
 ## Des pages rapides
 
@@ -122,6 +117,4 @@ se chargent d’abord ; les autres attendent d’approcher de l’écran.
 
 Remplacez les pièces de `content/fr/boutique/`, les cartes de
 `content/fr/boutique.md` et les champs de l’accueil, puis réécrivez les
-pages livraison, retours et garantie avec vos conditions. Les paires de
-couleurs sont vérifiées au niveau WCAG AAA par le contrôle de contraste de
-la galerie.
+pages livraison, retours et garantie avec vos conditions. Le contrôle de contraste de la galerie vérifie les paires de couleurs au niveau WCAG AAA.

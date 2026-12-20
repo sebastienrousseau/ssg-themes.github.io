@@ -63,21 +63,23 @@ slug_legal: "important-information"
 slug_made_with: "made-with-static-site-generator"
 foot_made_with: "Made with Static Site Generator"
 ---
+
 ## Founders and management teams
 
-Send a two-page summary of the business: what it does, who runs it, its
-revenue and profit for the last three years, and what you would do with a
-new shareholder. A partner reads every introduction and replies within ten
-working days.
+Send a two-page summary of your business. Say what it does and who runs it.
+Give its revenue and profit for the last three years, and what you would do
+with a new shareholder. A partner reads every introduction and replies
+within ten working days.
 
 ## Investors and consultants
 
-Fund information is for professional investors only. Write to
+Fund details are for professional investors only. Write to
 [hello@example.com](mailto:hello@example.com) with your organisation, your
-mandate and the period you would like to discuss.
+mandate (the brief you invest under) and the period you would like to
+discuss.
 
 ## For site owners
 
-The form posts to `form_action` in this page's front matter. Replace it with
-your own endpoint, and set `form_origin` to that endpoint's origin, before
-you publish.
+The form posts to `form_action` in this page's front matter. Before you
+publish, replace it with your own endpoint and set `form_origin` to that
+endpoint's origin.

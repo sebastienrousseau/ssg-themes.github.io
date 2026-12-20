@@ -50,11 +50,11 @@ cta_title: "Get your accounts filed on time"
 cta_body: "If a filing date is close, tell us in a free call. We will say plainly whether we can meet it."
 faq_title: "Year-end accounts questions"
 faq_q1: "When are year-end accounts due?"
-faq_a1: "A private limited company must file its accounts at Companies House within nine months of the end of its financial year. A company’s first accounts are due 21 months after the date it was incorporated."
+faq_a1: "A private limited company must file its accounts at Companies House within nine months of the end of its financial year. A company’s first accounts are due 21 months after its date of incorporation."
 faq_q2: "Do sole traders need year-end accounts?"
 faq_a2: "Sole traders do not file accounts publicly, but they still need a profit figure for their Self Assessment return. We prepare simple accounts for the tax return and so you can show a bank or landlord your figures."
 faq_q3: "What happens if a company files its accounts late?"
-faq_a3: "Companies House charges an automatic late filing penalty, which grows the later the accounts are, and doubles if the company was also late the year before. Repeated late filing can lead to the company being struck off."
+faq_a3: "Companies House charges an automatic late filing penalty. It grows the later the accounts are, and doubles if the company was also late the year before. If a company keeps filing late, Companies House can strike it off the register, which closes it."
 faq_q4: "Can I change my company’s year end?"
 faq_a4: "Usually yes, by filing a change of accounting reference date at Companies House before the current filing deadline. A year end that matches your quiet season or the tax year can make the work easier; we can advise which suits you."
 lang_code: "EN"
@@ -97,9 +97,7 @@ which shows how the year went. Micro-entities can file even less.
 
 ## The confirmation statement
 
-Separately from the accounts, a company confirms once a year that the
-details Companies House holds are right: officers, shareholders, people
-with significant control and the registered office. We file it for every
+Once a year, apart from the accounts, a company confirms that the details Companies House holds are right. These cover its officers, shareholders, people with significant control (those who own or control over a quarter of it) and its registered office. We file it for every
 company client as part of the package.
 
 ## Related services

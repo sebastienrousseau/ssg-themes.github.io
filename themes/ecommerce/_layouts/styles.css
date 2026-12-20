@@ -147,7 +147,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .skip-link:focus { translate: 0 1rem; }
 .price { color: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .eyebrow, .buy-cat, .card-cat, .tile-cat { color: var(--ink-muted); font-size: 0.875rem; font-weight: 600; letter-spacing: -0.016em; }
-.sample-note { margin-block: 0.5rem; padding: 0.9rem 1.1rem; border-radius: 12px; background: var(--accent-soft); color: var(--on-accent-soft); font-size: 0.9375rem; }
+.sample-note { margin-block: 0.5rem; padding: 0.9rem 1.1rem; border-radius: 12px; background: var(--accent-soft); color: var(--on-accent-soft); font-size: 1rem; }
 }
 
 @layer theme.components {
@@ -195,7 +195,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .crumbs a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; color: var(--ink-soft); }
 .crumbs a[aria-current] { color: var(--ink); text-decoration: none; }
 .page-head { display: grid; gap: 0.75rem; max-width: var(--read); padding-block: 1.5rem 2rem; }
-.lead, .hero-lead { color: var(--ink-soft); font-size: clamp(1.125rem, 1rem + 0.5vw, 1.3125rem); line-height: 1.38; letter-spacing: 0.011em; }
+.lead, .hero-lead { color: var(--ink-soft); font-size: clamp(1.125rem, 1rem + 0.5vw, 1.3125rem); line-height: 1.5; letter-spacing: 0.011em; }
 
 /* Home hero: one claim, one sub-claim, two actions, one photograph. */
 .hero { padding-block: clamp(2.5rem, 1.5rem + 4vw, 4.5rem) clamp(3rem, 2rem + 4vw, 5rem); }
@@ -212,7 +212,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 
 /* Section heads and bento */
 .section-head { display: grid; gap: 0.6rem; max-width: var(--read); margin-block-end: 2.25rem; }
-.section-head p { color: var(--ink-soft); font-size: 1.1875rem; line-height: 1.42; }
+.section-head p { color: var(--ink-soft); font-size: 1.1875rem; line-height: 1.5; }
 .section-link { margin-block-start: 2rem; }
 .collection-bento { background: var(--surface); }
 .bento { display: grid; gap: var(--gap); grid-template-columns: repeat(6, 1fr); }
@@ -307,7 +307,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .product-card:hover h3 a { text-decoration: underline; }
 .product-card h3 a:focus-visible { outline: none; }
 .product-card:has(h3 a:focus-visible) { outline: 3px solid var(--focus); outline-offset: 6px; border-radius: var(--card-radius); }
-.card-meta { color: var(--ink-muted); font-size: 0.9375rem; }
+.card-meta { color: var(--ink-muted); font-size: 1rem; }
 .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .card-swatches { display: inline-flex; gap: 0.3rem; }
 .card-swatches .swatch { width: 0.9rem; height: 0.9rem; }
@@ -338,10 +338,11 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .buy { grid-area: buy; display: grid; gap: 0.9rem; }
 
 .buy h1 { font-size: clamp(2rem, 1.6rem + 1.2vw, 2.5rem); line-height: 1.1; }
-.buy-summary { color: var(--ink-soft); font-size: 1.1875rem; line-height: 1.42; }
+.buy-summary { color: var(--ink-soft); font-size: 1.1875rem; line-height: 1.5; }
 .buy-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.25rem 0.75rem; }
 .buy-price .price { font-size: 1.5rem; }
-.buy-price-note, .buy-sample { color: var(--ink-muted); font-size: 0.875rem; }
+.buy-price-note { color: var(--ink-muted); font-size: 0.875rem; }
+.buy-sample { color: var(--ink-muted); font-size: 1rem; }
 .buy-form { display: grid; gap: 1.1rem; padding-block: 0.5rem; }
 .options { display: grid; gap: 0.5rem; margin: 0; padding: 0; border: 0; }
 .options legend { margin-block-end: 0.5rem; padding: 0; font-weight: 600; }
@@ -368,7 +369,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .spec th, .spec td, .prose th, .prose td { padding: 0.7rem 0; border-block-end: 1px solid var(--line-soft); text-align: start; vertical-align: top; }
 .spec th, .prose th { color: var(--ink-soft); font-weight: 400; }
 .spec td { text-align: end; font-weight: 600; }
-.spec-note { margin-block-start: 0.75rem; color: var(--ink-muted); font-size: 0.9375rem; }
+.spec-note { margin-block-start: 0.75rem; color: var(--ink-muted); font-size: 1rem; }
 .spec-note a { display: inline-flex; align-items: center; min-height: 44px; }
 .prose { display: grid; gap: 1rem; max-width: var(--read); }
 .prose h2 { margin-block-start: 1.5rem; }
@@ -487,6 +488,9 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
   .header-actions .basket-button > span:first-child { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
   .actions .button { width: 100%; }
   .dim-box { width: 56%; }
+  /* Keep the tall plate's proportions: 56% wide at 26:72 made the lamp's
+     plate three photos high and pushed the product name below the fold. */
+  .dim-tall { width: 22%; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition-duration: 0.01ms !important; }

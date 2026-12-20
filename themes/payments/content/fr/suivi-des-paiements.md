@@ -131,7 +131,7 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <ol class="steps">
 <li><h3>Dans le portail</h3><p>Recherchez par UETR, montant ou référence de bout en bout et consultez la chronologie ci-dessus.</p></li>
 <li><h3>Par webhook</h3><p>Recevez chaque statut sous forme d’événement signé dès qu’une banque le communique.</p></li>
-<li><h3>Dans vos relevés</h3><p>L’UETR est repris dans le <code>camt.053</code>, ce qui permet le rapprochement sur cette référence.</p></li>
+<li><h3>Dans vos relevés</h3><p>Le relevé <code>camt.053</code> reprend l’UETR, ce qui vous permet de pointer chaque paiement sur cette référence.</p></li>
 </ol>
 </div>
 </section>
@@ -140,7 +140,7 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <div class="stack-l">
 <p class="eyebrow">Pour les développeurs</p>
 <h2 id="trk-dev">Abonnez-vous une fois, suivez chaque étape.</h2>
-<p>Chaque événement porte l’UETR, le code de statut, la banque déclarante et les éventuels frais prélevés ; il est signé pour que vous puissiez vérifier qu’il provient du réseau.</p>
+<p>Chaque événement porte l’UETR, le code de statut, la banque qui le déclare et les frais éventuels. Le réseau le signe, pour que vous puissiez vérifier sa provenance.</p>
 <a class="btn btn-primary" href="/fr/developpeurs/">Espace développeurs</a>
 </div>
 <figure class="code-window">
@@ -160,9 +160,9 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <div class="container">
 <div class="section-head"><p class="eyebrow">Questions</p><h2 id="trk-faq" class="faq-title">Le suivi, en questions.</h2></div>
 <div class="faq-list">
-<details class="faq-item"><summary>Les deux banques doivent-elles être sur le réseau ?</summary><div class="faq-answer"><p>Non. Un paiement est suivi jusqu’à la dernière banque qui rend compte. La chronologie indique clairement où s’arrête le suivi.</p></div></details>
+<details class="faq-item"><summary>Les deux banques doivent-elles être sur le réseau ?</summary><div class="faq-answer"><p>Non. Nous suivons un paiement jusqu’à la dernière banque qui rend compte. La chronologie indique clairement où s’arrête le suivi.</p></div></details>
 <details class="faq-item"><summary>Le bénéficiaire peut-il voir le statut ?</summary><div class="faq-answer"><p>Oui, grâce à l’UETR. Le donneur d’ordre peut le lui communiquer, et la banque du bénéficiaire le voit dans l’avis de crédit.</p></div></details>
-<details class="faq-item"><summary>Les données de suivi sont-elles conservées ?</summary><div class="faq-answer"><p>L’historique des statuts est conservé pendant la durée fixée par votre contrat, puis supprimé. La politique de confidentialité précise ce qu’un site réel conserve et pendant combien de temps.</p></div></details>
+<details class="faq-item"><summary>Les données de suivi sont-elles conservées ?</summary><div class="faq-answer"><p>Nous gardons l’historique des statuts le temps prévu par votre contrat, puis nous l’effaçons. La politique de confidentialité précise ce qu’un site réel conserve et pendant combien de temps.</p></div></details>
 </div>
 </div>
 </section>

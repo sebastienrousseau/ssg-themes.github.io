@@ -52,9 +52,9 @@ label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
 ---
-Every UK business has a short list of things it must file, and the list
-depends on how the business is set up. Start with the table below, then
-read the page for each service you need.
+Every UK business has a short list of things it must file. What is on
+the list depends on how you set up the business. Start with the table
+below, then read the page for each service you need.
 
 ## What each type of business has to file
 
@@ -64,35 +64,35 @@ read the page for each service you need.
 | Partnership | Records of income and expenses | Not filed publicly | Partnership return and each partner’s Self Assessment | Only if you employ staff |
 | Limited company | Full company records | Filed at Companies House | Corporation Tax return, and each director’s Self Assessment where needed | Yes, if anyone is paid a salary, directors included |
 
-A business of any type registers for VAT once its taxable turnover passes
-the VAT registration threshold, and then files VAT returns, usually every
-quarter.
+Any business must register for VAT once its taxable sales pass the VAT
+registration threshold. From then on it sends a VAT return, usually every
+three months.
 
 ## Our services
 
-- [Bookkeeping and VAT](/bookkeeping/): monthly bank reconciliation,
-  receipts matched to transactions and VAT returns filed through Making
-  Tax Digital software.
-- [Year-end accounts](/year-end-accounts/): statutory accounts for
-  limited companies and LLPs, and the annual confirmation statement.
-- [Tax returns](/tax-returns/): Self Assessment for individuals and the
+- [Bookkeeping and VAT](/bookkeeping/): we match your bank and your
+  receipts each month, and send VAT returns through Making Tax Digital
+  software.
+- [Year-end accounts](/year-end-accounts/): the yearly accounts that
+  limited companies and LLPs must file, plus the confirmation statement.
+- [Tax returns](/tax-returns/): Self Assessment for people, and the
   Corporation Tax return (CT600) for companies.
-- [Payroll](/payroll/): payslips, Real Time Information submissions,
-  workplace pensions and the year-end forms.
-- [Advisory](/advisory/): cash-flow forecasts, budgets, management
-  accounts and help with decisions such as incorporating.
+- [Payroll](/payroll/): payslips, pay reports to HMRC, workplace pensions
+  and the forms due at the end of the tax year.
+- [Advisory](/advisory/): cash-flow forecasts, budgets, monthly figures
+  for owners, and help with big choices such as forming a company.
 
 ## How the services fit together
 
-The services share one set of books. Because we reconcile the bank every
-month, the year-end accounts start from figures that are already checked,
-and the tax return follows from the accounts. That is why we sell them as
-[packages with a fixed monthly fee](/pricing/) rather than one job at a
+The services share one set of books. We check the books against the bank
+every month, so the year-end accounts start from figures we have already
+checked. The tax return then follows from the accounts. That is why we sell
+them as [packages with a fixed monthly fee](/pricing/), not one job at a
 time.
 
 ## Who we work with
 
-Sole traders, partnerships and limited companies with turnover up to
-about £2 million and up to fifty staff. We do not audit, and we do not
-take on charities or regulated financial firms, which need specialist
-reporting.
+We work with sole traders, partnerships and limited companies with sales
+up to about £2 million and up to fifty staff. We do not audit. We do not
+take on charities or regulated financial firms either, as they need
+specialist reports.

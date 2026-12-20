@@ -57,31 +57,33 @@ slug_legal: "important-information"
 slug_made_with: "made-with-static-site-generator"
 foot_made_with: "Made with Static Site Generator"
 ---
+
 ## Built with Static Site Generator
 
 [Static Site Generator](https://static-site-generator.com/) turns this
 theme's Markdown pages and front matter into static HTML. Each page of the
-Investment demo, from the criteria sheet to the important information
-notice, is a file a server can hand over as it is: no database and no
+demo is a file that a server hands over as it is. No database and no
 application code run when a founder or an investor opens it. The project is
 open source on
 [GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
-The generator also writes what a firm's site needs around its pages: the
-English and French versions linked to each other, sitemaps, feeds, a search
-index and the `llms.txt` file that tells AI assistants what the site holds.
+The generator also writes what a firm's site needs around its pages. It
+links the English and French versions and builds sitemaps, feeds and a
+search index. It also writes the `llms.txt` file that tells AI assistants
+what the site holds.
 
 ## Styled with Skeletonic
 
 [Skeletonic](https://skeletonic.com/) provides the core stylesheet. It loads
-first, and the theme's own styles set the ivory, navy and brass palette,
-the headings and the layout of each section on top of it.
+first. The theme's own styles then set the ivory, navy and brass palette,
+the headings and the layout of each section.
 
 ## Checked on every build
 
-Every page loads its scripts and styles from its own origin and makes no
-third-party requests, and the gallery's gates measure AAA text contrast,
-44-pixel targets and reflow in light and dark modes before a build passes.
+Every page loads its scripts and styles from its own site and makes no
+requests to other servers. Before a build passes, the gallery's gates
+measure AAA text contrast, 44-pixel targets and reflow in light and dark
+modes.
 
 ## More themes
 

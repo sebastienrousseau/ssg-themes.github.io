@@ -86,7 +86,7 @@ label_fact_warranty: "Garantie :"
 label_fact_delivery_link: "Détails de livraison"
 label_fact_returns_link: "Comment retourner"
 label_fact_warranty_link: "Conditions de garantie"
-label_sample_listing: "Fiche d’exemple : cette pièce, son prix et son stock sont inventés pour la démo."
+label_sample_listing: "Fiche d’exemple : nous avons inventé cette pièce, son prix et son stock pour la démo."
 label_dimensions: "Dimensions"
 label_width: "Largeur"
 label_depth: "Profondeur"
@@ -146,14 +146,12 @@ ship_handling_max: "35"
 ## Matières
 
 Toutes les surfaces sont en chêne massif, jamais plaqué, assemblé à tenon et
-mortaise aux pieds. Les tiroirs glissent sur des coulisses à fermeture
-douce prévues pour un usage quotidien, et les poignées en laiton massif,
-non vernies, foncent avec le temps.
+mortaise aux pieds. Les tiroirs glissent sur des coulisses à fermeture douce, prévues pour un usage quotidien. Les poignées en laiton massif, non vernies, foncent avec le temps.
 
 ## Montage
 
 Le bureau arrive monté, pieds emballés à part. Chaque pied se fixe par deux
-boulons ; la clé Allen est rangée dans le tiroir. Comptez dix minutes.
+boulons ; la clé Allen vous attend dans le tiroir. Comptez dix minutes.
 
 ## Entretien
 
@@ -164,7 +162,7 @@ chaudes, quelle que soit la finition.
 
 ## Avis d’exemple
 
-<p class="sample-note">Cet avis est inventé pour montrer la mise en page. Ecommerce est fictive.</p>
+<p class="sample-note">Nous avons inventé cet avis pour montrer la mise en page. Ecommerce est fictive.</p>
 <ul class="reviews">
 <li><p class="review-rating">Noté 5 sur 5</p><blockquote><p>« Il tient dans notre alcôve de 115 cm avec de la marge, et les tiroirs se ferment sans claquer. »</p></blockquote><p class="review-by">Avis d’exemple, Lille</p></li>
 </ul>

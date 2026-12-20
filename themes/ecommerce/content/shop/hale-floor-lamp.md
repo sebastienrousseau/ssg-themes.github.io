@@ -86,7 +86,7 @@ label_fact_warranty: "Warranty:"
 label_fact_delivery_link: "Delivery details"
 label_fact_returns_link: "How returns work"
 label_fact_warranty_link: "Warranty terms"
-label_sample_listing: "Sample listing: this piece, its price and its stock are invented for the demo."
+label_sample_listing: "Sample listing: we invented this piece, its price and its stock for the demo."
 label_dimensions: "Dimensions"
 label_width: "Width"
 label_depth: "Depth"
@@ -145,9 +145,7 @@ ship_transit_max: "4"
 
 ## Materials
 
-The stem and shade are rolled steel with a matt powder coat; the round base
-is cast iron, heavy enough that the lamp stands firm with the shade tilted
-right out. A 2.5 m fabric cable ends in a UK plug with a foot switch half
+The stem and shade are rolled steel with a matt powder coat. The round base is cast iron, heavy enough to keep the lamp firm with the shade tilted right out. A 2.5 m fabric cable ends in a UK plug with a foot switch half
 way along.
 
 ## Bulb

@@ -86,7 +86,7 @@ label_fact_warranty: "Garantie :"
 label_fact_delivery_link: "Détails de livraison"
 label_fact_returns_link: "Comment retourner"
 label_fact_warranty_link: "Conditions de garantie"
-label_sample_listing: "Fiche d’exemple : cette pièce, son prix et son stock sont inventés pour la démo."
+label_sample_listing: "Fiche d’exemple : nous avons inventé cette pièce, son prix et son stock pour la démo."
 label_dimensions: "Dimensions"
 label_width: "Largeur"
 label_depth: "Profondeur"
@@ -145,8 +145,7 @@ ship_transit_max: "5"
 
 ## Matières
 
-Les vases sont coulés en porcelaine et émaillés à l’intérieur pour tenir
-l’eau ; l’extérieur reste satiné. Le plateau est taillé dans une seule
+Nous coulons les vases en porcelaine et les émaillons à l’intérieur pour qu’ils tiennent l’eau. L’extérieur reste satiné. Nous taillons le plateau dans une seule
 pièce de chêne, finie à l’huile alimentaire.
 
 ## Entretien

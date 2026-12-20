@@ -20,7 +20,7 @@ footer_note: "Une gestion indépendante, pour des capitaux destinés à durer au
 cta_primary: "Prendre rendez-vous"
 eyebrow: "Colophon"
 headline: "Des pages simples, composées avec soin."
-lead: "Comment ce site de conseil fictif est construit, et sur quels outils ouverts il s'appuie."
+lead: "Comment nous assemblons ce site de conseil fictif, et les outils ouverts qu'il utilise."
 ui_who_we_help: "Qui nous accompagnons"
 ui_services: "Services"
 ui_approach: "Approche"
@@ -52,12 +52,12 @@ label_langs: "Langue"
 
 ## Préparé à l'avance
 
-Un cabinet de conseil se juge à sa préparation ; ce site aussi. [Static Site Generator](https://static-site-generator.com/) assemble les pages d’Advisor à partir de fichiers Markdown et des gabarits du thème Advisor avant leur mise en ligne, en français comme en anglais. Le visiteur reçoit du HTML déjà prêt : rien n'est calculé au moment de la demande.
+Un client juge un cabinet de conseil à sa préparation, et ce site suit la même règle. [Static Site Generator](https://static-site-generator.com/) assemble les pages d’Advisor avant leur mise en ligne, en français et en anglais. Il part de fichiers Markdown et des gabarits du thème Advisor. Le visiteur reçoit du HTML déjà prêt : le serveur ne calcule rien à la demande.
 
 ## La feuille de style de base
 
-Les grands titres à l’approche serrée, les libellés compacts et la grille stricte appartiennent au thème Advisor. Ils reposent sur [Skeletonic](https://skeletonic.com/), qui fournit le socle CSS.
+Les grands titres serrés, les libellés compacts et la grille stricte appartiennent au thème Advisor. [Skeletonic](https://skeletonic.com/) fournit le socle CSS en dessous.
 
 ## Pour aller plus loin
 
-Le code et l'historique du générateur sont consultables dans le [projet Static Site Generator sur GitHub](https://github.com/sebastienrousseau/static-site-generator). D'autres thèmes sectoriels sont présentés dans la [galerie des thèmes pour SSG](https://themes.static-site-generator.com/).
+Le [projet Static Site Generator sur GitHub](https://github.com/sebastienrousseau/static-site-generator) publie le code et l'historique du générateur. La [galerie des thèmes pour SSG](https://themes.static-site-generator.com/) présente d'autres thèmes sectoriels.

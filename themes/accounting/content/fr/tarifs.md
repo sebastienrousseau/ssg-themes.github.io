@@ -50,9 +50,9 @@ cta_link: "Comparer nos services"
 cta_body: "Chaque devis commence par un appel gratuit de 20 minutes. Vous recevez l’honoraire mensuel par écrit, avec chaque service qu’il couvre."
 faq_title: "Questions sur les tarifs"
 faq_q1: "Pourquoi un forfait mensuel plutôt qu’une facturation à l’heure ?"
-faq_a1: "Pour que vous puissiez appeler avec une question sans vous soucier de la facture, et pour que le coût soit réparti sur l’année au lieu de tomber à la clôture."
+faq_a1: "Pour que vous puissiez appeler avec une question sans vous soucier de la facture. Le coût s’étale aussi sur l’année au lieu de tomber d’un coup à la clôture."
 faq_q2: "Qu’est-ce qui fait varier le prix d’une formule ?"
-faq_a2: "Surtout le nombre d’opérations par mois, l’immatriculation à la TVA, le nombre de personnes sur la paie et le nombre de dirigeants qui doivent déposer une déclaration Self Assessment."
+faq_a2: "Surtout le nombre d’opérations par mois et l’inscription à la TVA. Comptent aussi le nombre de personnes sur la paie et le nombre de dirigeants qui déposent une déclaration Self Assessment."
 faq_q3: "Puis-je partir à tout moment ?"
 faq_a3: "Dans cet exemple, oui : la mission peut prendre fin avec un mois de préavis, et nous transmettons les dossiers à votre nouvel expert-comptable."
 last_reviewed_text: "20 décembre 2026"
@@ -135,8 +135,7 @@ est fictif.
   </table>
 </div>
 
-Prix hors TVA. Chaque formule est fixée pour douze mois et revue une fois
-par an au regard du travail réellement effectué.
+Prix hors TVA. Nous fixons chaque formule pour douze mois, puis nous la revoyons une fois par an au regard du travail réellement effectué.
 
 ## Options
 
@@ -148,17 +147,15 @@ par an au regard du travail réellement effectué.
 | Prévision de trésorerie avec mises à jour mensuelles | 60 £ HT par mois |
 | Étude de passage en société | 300 £ HT, devis avant de commencer |
 
-## Comment un devis est établi
+## Comment nous établissons un devis
 
-Nous vous demandons combien d’opérations bancaires vous avez par mois en
-moyenne, si vous êtes immatriculé à la TVA, combien de personnes vous
-rémunérez et à quelle date vous clôturez. Le devis nomme chaque service
+Nous vous demandons combien d’opérations bancaires vous avez par mois en moyenne, et si vous avez un numéro de TVA. Nous demandons aussi combien de personnes vous rémunérez et à quelle date vous clôturez. Le devis nomme chaque service
 qu’il couvre : vous pouvez le comparer ligne par ligne avec ce que vous
 payez aujourd’hui.
 
 ## Les services couverts par chaque formule
 
-Chaque service des formules est décrit sur sa propre page :
+Chaque service des formules a sa propre page :
 [tenue comptable et TVA](/fr/tenue-comptable/),
 [comptes annuels](/fr/comptes-annuels/),
 [déclarations fiscales](/fr/declarations-fiscales/),

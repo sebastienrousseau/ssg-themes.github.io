@@ -111,34 +111,22 @@ et ne charge rien depuis des services publicitaires ou de pistage. Les
 pages sont de simples fichiers servis tels quels, et elles n’enregistrent
 rien à votre sujet.
 
-Deux réglages sont conservés dans le stockage de votre propre navigateur
-et ne nous sont jamais envoyés : le mode de couleur choisi dans le pied
-de page, et les pages marquées avec « Enregistrer la page ». Effacer les
+Votre navigateur garde deux réglages et ne nous les envoie jamais. Le premier est le mode de couleur choisi dans le pied de page. Le second est la liste des pages marquées avec « Enregistrer la page ». Effacer les
 données de site de votre navigateur supprime les deux.
 
-La seule image, la vignette affichée quand une page est partagée sur les
-réseaux sociaux, est hébergée sur cloudcdn.pro. Votre navigateur ne la
+La seule image est la vignette affichée quand quelqu’un partage une page sur les réseaux sociaux. Elle se trouve sur cloudcdn.pro. Votre navigateur ne la
 télécharge pas quand vous lisez une page ; c’est le service qui affiche
 le lien partagé qui le fait.
 
 ## Dossiers clients (texte d’exemple)
 
-Un vrai cabinet expliquerait ici, au titre du UK GDPR (le RGPD
-britannique), quels dossiers il conserve pour ses clients, pourquoi et
-pendant combien de temps. À titre d’exemple : les dossiers comptables et
-fiscaux des clients sont conservés pendant la durée exigée par la loi, en
-général au moins six ans après la fin de l’année fiscale ou de l’exercice
-concerné, et ne sont communiqués qu’à HMRC, à Companies House, aux
-organismes de retraite et aux autres destinataires autorisés par le
-client.
+Un vrai cabinet expliquerait ici, au titre du UK GDPR (le RGPD britannique), quels dossiers il garde pour ses clients. Il dirait aussi pourquoi et pendant combien de temps.
+
+À titre d’exemple : nous gardons les dossiers comptables et fiscaux des clients aussi longtemps que la loi l’exige. C’est en général au moins six ans après la fin de l’année fiscale ou de l’exercice concerné. Nous ne les communiquons qu’à HMRC, à Companies House, aux organismes de retraite et aux autres destinataires que le client autorise.
 
 ## Vos droits
 
-Le droit britannique de la protection des données vous permet de demander
-à un organisme quelles données personnelles il détient sur vous, de les
-faire corriger et, dans certains cas, de les faire supprimer. Les
-réclamations peuvent être adressées à l’Information Commissioner’s Office
-(ICO), l’autorité britannique de protection des données.
+Le droit britannique vous permet de demander à un organisme quelles données personnelles il détient sur vous. Vous pouvez les faire corriger et, dans certains cas, supprimer. Vous pouvez adresser une réclamation à l’Information Commissioner’s Office (ICO), l’autorité britannique de protection des données.
 
 ## Contact
 

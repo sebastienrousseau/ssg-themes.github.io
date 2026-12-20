@@ -84,14 +84,12 @@ crumb_home_rel: "fr/"
 
 ## Chêne massif huilé
 
-Essuyez avec un chiffon humide et séchez aussitôt. Une fois par an, ou dès
-que l’eau ne perle plus, appliquez une fine couche d’huile-cire dans le
-sens du fil et lustrez au bout de dix minutes. Les petites marques se
+Essuyez avec un chiffon humide et séchez aussitôt. Une fois par an, ou dès que l’eau ne perle plus, appliquez une fine couche d’huile-cire dans le sens du fil. Lustrez au bout de dix minutes. Les petites marques se
 poncent : c’est tout l’intérêt du bois massif.
 
 ## Chêne laqué
 
-Les finitions craie et ébène sont vernies. Un chiffon humide suffit ;
+Les finitions craie et ébène portent un vernis. Un chiffon humide suffit ;
 évitez cires et sprays au silicone, qui laissent un film.
 
 ## Garnissage en laine

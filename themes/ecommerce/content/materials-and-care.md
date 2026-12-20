@@ -84,13 +84,11 @@ crumb_home_rel: ""
 
 ## Solid oak, oiled
 
-Wipe with a damp cloth and dry at once. Once a year, or when water stops
-beading, rub in a thin coat of hardwax oil with the grain and buff it off
-after ten minutes. Light marks sand out; that is the point of solid timber.
+Wipe with a damp cloth and dry at once. Once a year, or when water stops beading, rub in a thin coat of hardwax oil with the grain. Buff it off after ten minutes. Light marks sand out; that is the point of solid timber.
 
 ## Lacquered oak
 
-The chalk and ebonised finishes are sealed. A damp cloth is all they need;
+The chalk and ebonised finishes have a sealed coat. A damp cloth is all they need;
 avoid polish and silicone sprays, which leave a film.
 
 ## Wool upholstery
@@ -106,8 +104,7 @@ solvent cleaners. Always switch lamps off and let them cool first.
 
 ## Porcelain and stoneware
 
-Glazed inside, so they hold water. Hand wash porcelain; stoneware takes a
-dishwasher once any cork feet are removed.
+Glazed inside, so they hold water. Hand wash porcelain. Stoneware can go in a dishwasher once you remove any cork feet.
 
 ## Fabric samples
 

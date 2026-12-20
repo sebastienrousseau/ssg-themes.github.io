@@ -50,15 +50,15 @@ cta_title: "Confiez-nous votre prochaine déclaration"
 cta_body: "Une déclaration Self Assessment peut être prise seule ou dans une formule mensuelle. Réservez un appel gratuit pour savoir ce qui vous convient."
 faq_title: "Questions sur les déclarations fiscales"
 faq_q1: "Quelle est la date limite de la déclaration Self Assessment ?"
-faq_a1: "Pour une année fiscale close le 5 avril, la déclaration papier est due au plus tard le 31 octobre et la déclaration en ligne le 31 janvier suivant. L’impôt dû se paie aussi au 31 janvier, avec des acomptes (payments on account) le 31 janvier et le 31 juillet."
+faq_a1: "Pour une année fiscale close le 5 avril, la déclaration papier est due au plus tard le 31 octobre. La déclaration en ligne est due le 31 janvier suivant. L’impôt dû se paie aussi au 31 janvier, avec des acomptes (payments on account) le 31 janvier et le 31 juillet."
 faq_q2: "Qui doit déposer une déclaration Self Assessment ?"
-faq_a2: "Entre autres : les sole traders gagnant plus de 1 000 £ d’une activité indépendante, les associés de partnerships, les bailleurs percevant des loyers non imposés à la source et les dirigeants de société ayant des revenus non soumis au PAYE. GOV.UK propose un court outil de vérification en cas de doute."
+faq_a2: "Entre autres, les sole traders qui gagnent plus de 1 000 £ d’une activité indépendante et les associés de partnerships. Les bailleurs aux loyers non imposés à la source et les dirigeants aux revenus hors PAYE déclarent aussi. GOV.UK propose un court outil de vérification en cas de doute."
 faq_q3: "Quand une limited company paie-t-elle l’impôt sur les sociétés ?"
-faq_a3: "La plupart des petites sociétés paient neuf mois et un jour après la fin de leur exercice, et déposent la déclaration (Company Tax Return) dans les douze mois. Déclaration et paiement ont des échéances différentes : il est facile d’en manquer une."
+faq_a3: "La plupart des petites sociétés paient neuf mois et un jour après la fin de leur exercice. Elles déposent la déclaration (Company Tax Return) dans les douze mois. Déclaration et paiement ont des échéances différentes : il est facile d’en manquer une."
 faq_q4: "Qu’est-ce que Making Tax Digital pour l’impôt sur le revenu ?"
-faq_a4: "Une réforme qui impose aux sole traders et aux bailleurs dépassant un seuil de revenus de tenir une comptabilité numérique et d’envoyer un récapitulatif trimestriel à HMRC, plus une déclaration finale après l’année fiscale. Elle s’applique depuis avril 2026 aux revenus concernés supérieurs à 50 000 £ et s’étend progressivement aux revenus plus bas."
+faq_a4: "Une réforme pour les sole traders et les bailleurs au-dessus d’un seuil de revenus. Ils doivent tenir une comptabilité numérique et envoyer un récapitulatif trimestriel à HMRC, plus une déclaration finale après l’année fiscale. Elle s’applique depuis avril 2026 aux revenus concernés supérieurs à 50 000 £ et s’étend progressivement aux revenus plus bas."
 faq_q5: "Quelles dépenses un sole trader peut-il déduire ?"
-faq_a5: "Les frais engagés entièrement et exclusivement pour l’activité : stock, déplacements professionnels, téléphone et logiciels, honoraires et une part des frais du logement si vous travaillez à domicile. Les dépenses personnelles et la plupart des frais de réception ne sont pas déductibles."
+faq_a5: "Les frais engagés entièrement et uniquement pour l’activité : stock, déplacements professionnels, téléphone et logiciels, honoraires. Si vous travaillez à domicile, une part des frais du logement compte aussi. Les dépenses personnelles et la plupart des frais de réception ne sont pas déductibles."
 last_reviewed_text: "20 décembre 2026"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -119,17 +119,12 @@ label_contents: "Sommaire"
 label_anchor: "Lien vers la section : "
 label_about: "À propos d’Accounting"
 ---
-Nous préparons et déposons les déclarations fiscales dues par une petite
-entreprise et ses dirigeants : la déclaration Self Assessment des
-particuliers et la déclaration d’impôt sur les sociétés (Company Tax
-Return) des limited companies. Chacune part d’une comptabilité déjà
+Nous préparons et déposons les déclarations fiscales d’une petite entreprise et de ses dirigeants. Pour les particuliers, c’est la déclaration Self Assessment. Pour les limited companies, c’est la déclaration d’impôt sur les sociétés (Company Tax Return). Chacune part d’une comptabilité déjà
 rapprochée : les chiffres sont justes avant même la rédaction.
 
 ## Self Assessment pour les particuliers
 
-Les sole traders, associés, bailleurs et dirigeants percevant des revenus
-non imposés à la source déposent une déclaration Self Assessment pour
-chaque année fiscale, qui court du 6 avril au 5 avril.
+Les sole traders, associés, bailleurs et dirigeants qui ont des revenus non imposés à la source déposent une déclaration Self Assessment. Ils en déposent une par année fiscale, du 6 avril au 5 avril.
 
 | Date | Ce qui est dû |
 | --- | --- |
@@ -144,31 +139,26 @@ vous savez ce qu’il faut mettre de côté.
 ## Corporation Tax pour les limited companies
 
 Une société paie l’impôt sur les sociétés (Corporation Tax) sur ses
-bénéfices. Les petits bénéfices sont imposés au taux réduit (small
-profits rate) et les plus importants au taux normal (main rate), avec un
-allègement dégressif (marginal relief) entre les deux. Nous préparons la
+bénéfices. Les petits bénéfices paient le taux réduit (small profits rate), les plus importants le taux normal (main rate). Entre les deux, un allègement dégressif (marginal relief) adoucit la hausse. Nous préparons la
 déclaration (CT600) et son calcul d’impôt en même temps que les
 [comptes annuels](/fr/comptes-annuels/), et vous communiquons le montant
 plusieurs mois avant l’échéance.
 
 ## Making Tax Digital pour l’impôt sur le revenu
 
-Depuis avril 2026, les sole traders et les bailleurs dont les revenus
-concernés dépassent 50 000 £ doivent tenir une comptabilité numérique et
-envoyer des déclarations trimestrielles à HMRC (l’administration fiscale
-britannique), puis une déclaration finale après l’année. Des seuils plus
+Depuis avril 2026, les sole traders et les bailleurs dont les revenus concernés dépassent 50 000 £ doivent tenir une comptabilité numérique. Ils envoient des déclarations trimestrielles à HMRC (l’administration fiscale britannique), puis une déclaration finale après l’année. Des seuils plus
 bas suivront les années suivantes. Notre
 [tenue comptable mensuelle](/fr/tenue-comptable/) produit les
-déclarations trimestrielles : rien de plus ne vous est demandé. Vérifiez
+déclarations trimestrielles : vous n’avez rien de plus à faire.
+
+Vérifiez
 les seuils en vigueur sur
 [GOV.UK](https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax)
 (en anglais).
 
 ## Récupérer ce qui vous revient
 
-L’essentiel de l’impôt que nous faisons économiser à nos clients vient de
-dépenses qu’ils n’avaient pas déduites : usage du domicile, indemnités
-kilométriques, équipement et cotisations retraite. Nous posons la
+Nos clients économisent surtout grâce à des dépenses qu’ils n’avaient pas déduites. Ce sont l’usage du domicile, les indemnités kilométriques, l’équipement et les cotisations retraite. Nous posons la
 question pour chacune, chaque année, sans attendre que vous y pensiez.
 
 ## Services associés

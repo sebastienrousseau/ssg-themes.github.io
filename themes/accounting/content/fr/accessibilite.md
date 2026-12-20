@@ -104,35 +104,25 @@ label_contents: "Sommaire"
 label_anchor: "Lien vers la section : "
 label_about: "À propos d’Accounting"
 ---
-Cette déclaration couvre le site d’exemple Accounting. Le site vise le
-niveau AAA des Règles pour l’accessibilité des contenus web (WCAG) 2.2,
-et le thème sur lequel il repose est testé à ce niveau avant chaque
-version.
+Cette déclaration couvre le site d’exemple Accounting. Le site vise le niveau AAA des Règles pour l’accessibilité des contenus web (WCAG) 2.2. Nous testons le thème qui le porte à ce niveau avant chaque version.
 
 ## Ce qui est testé
 
 - **Contraste.** Le texte et son arrière-plan respectent le rapport AAA
   de 7:1 en mode clair comme en mode sombre, mesuré sur les pages
   affichées.
-- **Clavier.** Chaque lien, menu et bouton, y compris le menu des
-  services et les listes de questions, s’atteint et s’utilise au clavier,
-  avec un contour de focus visible.
+- **Clavier.** Chaque lien, menu et bouton s’atteint et s’utilise au clavier, menu des services et listes de questions compris. Un contour de focus reste visible.
 - **Redimensionnement.** Les pages passent sur une seule colonne jusqu’à
   320 pixels de large sans défilement horizontal, et les tableaux
   défilent dans leur propre cadre.
 - **Animations.** Les animations s’arrêtent quand votre appareil demande
   moins de mouvement, et le bouton « Réduire les animations » du pied de
   page les arrête sur tout appareil.
-- **Structure.** Chaque page a un seul titre principal, des titres dans
-  l’ordre et des repères pour l’en-tête, la navigation, le contenu
-  principal et le pied de page.
+- **Structure.** Chaque page a un seul titre principal et des titres dans l’ordre. Des repères balisent l’en-tête, la navigation, le contenu principal et le pied de page.
 
 ## Un langage clair
 
-Les règles fiscales sont déjà assez complexes. Nous écrivons chaque page
-en phrases courtes, expliquons les termes comme les acomptes provisionnels
-(payments on account) dès leur première apparition et présentons les
-échéances en tableaux plutôt qu’en paragraphes.
+Les règles fiscales sont déjà assez complexes. Nous écrivons chaque page en phrases courtes. Nous expliquons les termes comme les acomptes provisionnels (payments on account) dès leur première apparition. Les échéances figurent en tableaux plutôt qu’en paragraphes.
 
 ## Limites connues
 

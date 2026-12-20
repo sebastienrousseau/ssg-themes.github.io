@@ -84,9 +84,7 @@ crumb_home_rel: ""
 
 ## Furniture: delivered to your room
 
-Chairs and desks are made to order. Each product page gives its lead time;
-when the piece is ready we call or email to book a day, and confirm a
-two-hour window the evening before.
+We make chairs and desks to order. Each product page gives its lead time. When the piece is ready, we call or email to book a day, then confirm a two-hour window the evening before.
 
 Two people carry it to the room you choose, unwrap it, fit any legs and
 take the packaging away. Delivery costs **£45** per order to mainland
@@ -106,7 +104,7 @@ delivery costs **£4.95**, and nothing on orders over £150.
 
 ## Outside mainland Great Britain
 
-Highlands, islands and Northern Ireland are quoted by postcode. Write to us
+For the Highlands, islands and Northern Ireland, we quote by postcode. Write to us
 from the [contact page](/ecommerce/contact/) with your postcode and the
 pieces you want.
 

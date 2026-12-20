@@ -47,14 +47,14 @@ bookmark_key: "accounting:bookmarks"
 service_name: "Business advisory"
 service_type: "Business advisory and forecasting"
 cta_title: "Bring us the decision"
-cta_body: "Hiring, a new lease, a loan or a change of structure: tell us what you are weighing up and we will model it with your own figures."
+cta_body: "Hiring, a new lease, a loan or a change of structure? Tell us what you are weighing up, and we will model it with your own figures."
 faq_title: "Advisory questions"
 faq_q1: "What is a cash-flow forecast?"
 faq_a1: "A month-by-month estimate of the money that will come in and go out of the bank, usually for the next twelve months. It shows when cash will be tight before it happens, which profit figures alone do not."
 faq_q2: "Should I be a sole trader or a limited company?"
 faq_a2: "It depends on your profit, how much you draw, the risks of the work and how much administration you want. A limited company can lower the total tax on higher profits and limits personal liability, but costs more to run. We compare both with your figures."
 faq_q3: "What are management accounts?"
-faq_a3: "A short set of accounts prepared monthly or quarterly for the owners rather than for Companies House: profit and loss, balance sheet, cash and a comparison with budget. Lenders often ask for them too."
+faq_a3: "A short set of accounts for the owners, not for Companies House, drawn up monthly or quarterly. It shows profit and loss, the balance sheet, cash and a comparison with budget. Lenders often ask for them too."
 lang_code: "EN"
 lang_change: "Change language"
 label_langs: "Language"
@@ -82,8 +82,7 @@ for both.
 ## Director’s pay: salary and dividends
 
 Most owner-managed companies pay their directors a small salary through
-[payroll](/payroll/) and the rest of their income as dividends, which are
-taxed differently. We set the mix each tax year so that it is
+[payroll](/payroll/) and the rest of their income as dividends. Tax treats the two differently. We set the mix each tax year so that it is
 tax-efficient and the company keeps enough to cover its own Corporation
 Tax.
 
@@ -97,12 +96,9 @@ level at which a change would pay off.
 
 ## Raising finance
 
-For a loan, overdraft or lease, we prepare the forecast and management
-accounts a lender asks for and go through them with you before the
-meeting.
+For a loan, overdraft or lease, we prepare the forecast and management accounts a lender asks for. We go through them with you before the meeting.
 
 ## How advice is charged
 
 Quarterly reviews are part of the larger [monthly packages](/pricing/).
-A one-off piece of work, such as an incorporation review, is quoted at a
-fixed fee before we start.
+For a one-off piece of work, such as an incorporation review, we quote a fixed fee before we start.

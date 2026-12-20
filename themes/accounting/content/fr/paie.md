@@ -50,13 +50,13 @@ cta_title: "Vous embauchez votre premier salarié ?"
 cta_body: "Nous créons avec vous le dossier employeur PAYE, la retraite d’entreprise et le premier bulletin. Réservez un appel gratuit avant la première paie."
 faq_title: "Questions sur la paie"
 faq_q1: "Que fait un service de paie ?"
-faq_a1: "Il calcule pour chaque salarié le salaire, l’impôt, les cotisations de National Insurance, les cotisations retraite et les autres retenues, émet les bulletins de paie, déclare chaque paiement à HMRC via le Real Time Information (RTI) et vous indique ce qu’il faut verser à HMRC et à l’organisme de retraite."
+faq_a1: "Il calcule pour chaque salarié le salaire, l’impôt, la National Insurance, les cotisations retraite et les autres retenues. Il émet les bulletins de paie et déclare chaque paiement à HMRC via le Real Time Information (RTI), le système de déclaration en temps réel. Il vous indique enfin ce qu’il faut verser à HMRC et à l’organisme de retraite."
 faq_q2: "Une société dont le seul salarié est le dirigeant a-t-elle besoin d’une paie ?"
-faq_a2: "Oui, si le dirigeant perçoit un salaire. Beaucoup de sociétés dirigées par leur propriétaire versent un petit salaire via la paie et le reste en dividendes ; nous fixons le niveau du salaire dans le cadre de nos conseils."
+faq_a2: "Oui, si le dirigeant perçoit un salaire. Beaucoup de sociétés dirigées par leur propriétaire versent un petit salaire via la paie et le reste en dividendes. Nous fixons le niveau du salaire dans le cadre de nos conseils."
 faq_q3: "Quand faut-il verser le PAYE à HMRC ?"
 faq_a3: "Au plus tard le 22 du mois fiscal suivant en cas de paiement électronique, ou le 19 par courrier. Les petits employeurs peuvent parfois payer chaque trimestre ; nous vous indiquons ce qui s’applique."
-faq_q4: "Quels salariés doivent être affiliés à une retraite d’entreprise ?"
-faq_a4: "Les salariés âgés de 22 ans ou plus, n’ayant pas atteint l’âge de la pension d’État et gagnant plus que le seuil de déclenchement, actuellement 10 000 £ par an, doivent être affiliés automatiquement. Les autres peuvent demander à l’être."
+faq_q4: "Quels salariés faut-il affilier à une retraite d’entreprise ?"
+faq_a4: "Vous devez affilier d’office les salariés de 22 ans ou plus qui n’ont pas atteint l’âge de la pension d’État. Ils doivent aussi gagner plus que le seuil de déclenchement, soit 10 000 £ par an aujourd’hui. Les autres peuvent demander leur affiliation."
 last_reviewed_text: "20 décembre 2026"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -117,9 +117,7 @@ label_contents: "Sommaire"
 label_anchor: "Lien vers la section : "
 label_about: "À propos d’Accounting"
 ---
-Gérer la paie, c’est verser le bon montant à chacun, le déclarer à HMRC
-(l’administration fiscale britannique) au plus tard le jour de paie et
-assurer le suivi des cotisations retraite. Nous faisons les trois pour
+Gérer la paie, c’est verser le bon montant à chacun et le déclarer à HMRC (l’administration fiscale britannique) au plus tard le jour de paie. C’est aussi suivre les cotisations retraite. Nous faisons les trois pour
 les petits employeurs et les sociétés dont le dirigeant est le seul
 salarié.
 
@@ -140,11 +138,7 @@ salarié.
 
 ## Retraite d’entreprise (workplace pension)
 
-Chaque employeur a des obligations au titre de l’affiliation automatique
-(auto-enrolment). Nous évaluons chaque salarié à chaque période de paie,
-affilions ceux qui remplissent les conditions, envoyons les échéanciers de
-cotisations à l’organisme de retraite et déposons la déclaration de
-conformité auprès du Pensions Regulator.
+Chaque employeur doit inscrire ses salariés éligibles à une retraite d’entreprise : c’est l’affiliation automatique (auto-enrolment). À chaque période de paie, nous vérifions chaque salarié et affilions ceux qui remplissent les conditions. Nous envoyons l’échéancier des cotisations à l’organisme de retraite et déposons la déclaration de conformité auprès du Pensions Regulator.
 
 ## Formulaires de paie de fin d’année
 
@@ -157,7 +151,5 @@ conformité auprès du Pensions Regulator.
 ## Services associés
 
 Les coûts de paie alimentent directement la
-[tenue comptable](/fr/tenue-comptable/) mensuelle. Pour les dirigeants,
-la paie est l’une des deux moitiés d’un plan salaire et dividendes que
-nous revoyons chaque année dans le cadre de notre
+[tenue comptable](/fr/tenue-comptable/) mensuelle. Pour les dirigeants, la paie forme une moitié d’un plan salaire et dividendes. Nous revoyons ce plan chaque année dans le cadre de notre
 [mission de conseil](/fr/conseil/).

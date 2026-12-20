@@ -109,8 +109,7 @@ label_about: "À propos d’Accounting"
 Chaque page de ce site, du guide de la tenue comptable à la grille de
 tarifs d’exemple, part d’un fichier Markdown. [Static Site
 Generator](https://static-site-generator.com/) transforme ces fichiers et
-les gabarits du thème Accounting en HTML simple avant toute publication :
-une visite récupère des pages déjà prêtes et n’exécute aucun code serveur.
+les gabarits du thème Accounting en HTML simple avant toute publication. Une visite récupère des pages déjà prêtes et n’exécute aucun code serveur.
 Le générateur est open source ; son code se trouve dans le [dépôt Static
 Site Generator sur
 GitHub](https://github.com/sebastienrousseau/static-site-generator).
@@ -119,9 +118,7 @@ GitHub](https://github.com/sebastienrousseau/static-site-generator).
 
 [Skeletonic](https://skeletonic.com/) fournit la couche de base :
 l’échelle typographique, les espacements, les couleurs et la pile de
-polices système que partagent toutes les pages. Le thème Accounting y
-ajoute ses propres styles pour les tableaux d’échéances, le calendrier
-d’exemple et le bouton de réduction des animations du pied de page.
+polices système que partagent toutes les pages. Le thème Accounting y ajoute ses propres styles. Ils servent aux tableaux d’échéances, au calendrier d’exemple et au bouton du pied de page qui réduit les animations.
 
 ## Ce que cela change pour vous
 

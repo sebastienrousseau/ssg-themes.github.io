@@ -50,9 +50,9 @@ cta_link: "Compare our services"
 cta_body: "Every quote starts with a free 20-minute call. You receive the monthly fee in writing, with each service it covers."
 faq_title: "Pricing questions"
 faq_q1: "Why charge a fixed monthly fee rather than by the hour?"
-faq_a1: "So you can call with a question without worrying about the bill, and so the cost is spread evenly across the year instead of landing at the year end."
+faq_a1: "So you can call with a question without worrying about the bill. It also spreads the cost evenly across the year, instead of one large bill at the year end."
 faq_q2: "What changes the price of a package?"
-faq_a2: "Mainly the number of transactions each month, whether you are VAT-registered, how many people are on the payroll and how many directors need a Self Assessment return."
+faq_a2: "Mainly the number of transactions each month and whether you are VAT-registered. The number of people on the payroll, and of directors who need a Self Assessment return, also count."
 faq_q3: "Can I leave at any time?"
 faq_a3: "In this sample, yes: the engagement can end with one month’s notice, and we pass the records to your new accountant."
 lang_code: "EN"
@@ -81,8 +81,7 @@ fictional.
   </table>
 </div>
 
-Prices exclude VAT. Each package is fixed for twelve months and reviewed
-once a year against the work it really took.
+Prices exclude VAT. We fix each package for twelve months, then review it once a year against the work it really took.
 
 ## Add-ons
 
@@ -94,15 +93,14 @@ once a year against the work it really took.
 | Cash-flow forecast with monthly updates | £60 a month |
 | Incorporation review | £300, quoted before we start |
 
-## How a quote is worked out
+## How we work out a quote
 
-We ask how many bank transactions you have in a typical month, whether
-you are VAT-registered, how many people you pay and when your year ends.
+We ask how many bank transactions you have in a typical month and whether you are VAT-registered. We also ask how many people you pay and when your year ends.
 The quote names each service it covers, so you can compare it line by
 line with what you pay today.
 
 ## Which services each package covers
 
-Each service in the packages is described on its own page: [bookkeeping and VAT](/bookkeeping/),
+Each service in the packages has its own page: [bookkeeping and VAT](/bookkeeping/),
 [year-end accounts](/year-end-accounts/), [tax returns](/tax-returns/),
 [payroll](/payroll/) and [advisory](/advisory/).

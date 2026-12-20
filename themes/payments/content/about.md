@@ -67,7 +67,7 @@ fr_current: ''
 <p class="eyebrow">What this is</p>
 <h2 id="ab-what">A sample network, honestly labelled.</h2>
 <p>Payments is the sample brand of a theme for payments-infrastructure websites. The organisation, its figures, its corridors and the payments shown are illustrations, written to show how such a site can explain itself clearly.</p>
-<p>What is real: the ISO 20022 message names and status codes, the regulatory dates on the <a href="/iso20022-roadmap/">roadmap</a>, and the browser sandbox's design. Everything marked "Sample" is there to be replaced.</p>
+<p>What is real: the ISO 20022 message names and status codes, the regulatory dates on the <a href="/iso20022-roadmap/">roadmap</a>, and the browser sandbox's design. Replace everything marked "Sample" with your own.</p>
 </div>
 <div class="stack">
 <div class="tile tile-feature"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><h3>Replace, do not pretend</h3><p>A live site swaps each sample figure for a sourced one, or removes it.</p></div>
@@ -94,9 +94,9 @@ fr_current: ''
 <h2 id="ab-more">Governance, access and security.</h2>
 </div>
 <ul class="cards">
-<li class="card"><h3><a href="/governance/">Governance</a></h3><p>How decisions are made and releases are cut.</p></li>
+<li class="card"><h3><a href="/governance/">Governance</a></h3><p>Who makes decisions, and how each release ships.</p></li>
 <li class="card"><h3><a href="/accessibility/">Accessibility</a></h3><p>The standard this site meets, and how to report a barrier.</p></li>
-<li class="card"><h3><a href="/security/">Security</a></h3><p>How the service is protected, and the evidence behind it.</p></li>
+<li class="card"><h3><a href="/security/">Security</a></h3><p>How we protect the service, and the evidence behind it.</p></li>
 <li class="card"><h3><a href="/contact/">Contact</a></h3><p>One route per audience.</p></li>
 </ul>
 </div>
