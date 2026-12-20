@@ -6,16 +6,13 @@
          Standards identifiers (ISO 20022, FIPS 203, ...) set in mono.
          ============================================================ */
       .speaking-page{--spk-band:var(--paper-card);--spk-line:var(--rule);--spk-line-strong:var(--border);--spk-blue:var(--link-color);--spk-green:#005f33;--spk-serif:var(--type-display);--spk-sans:var(--type-body);--spk-mono:var(--type-mono);font-family:var(--spk-sans);color:var(--ink);line-height:1.65}
-      /* Dark surfaces need a light green: #005f33 is 2.31:1 on --card #161617. */
+      /* Dark surfaces need a lighter green for readable contrast. */
       [data-theme="dark"] .speaking-page{--spk-green:#6fd49a}
       @media (prefers-color-scheme: dark){html:not([data-theme="light"]) .speaking-page{--spk-green:#6fd49a}}
-      /* The warm dark band (--paper-card #1c1a17) lifts luminance above the
-         black --bg the global dark --ink-faint (#a0a0a8, 9.6:1 on #000) was
-         tuned for: on the band it is only 6.69:1 — below AAA 7:1 (d556b3f1
-         fixed the light-theme pair only). #a8a8b0 is 7.35:1 on the band and
-         7.66:1 on --card; the light pair (7.68:1 on the band) is untouched. */
-      [data-theme="dark"] .speaking-page .spk-band{--ink-faint:#a8a8b0}
-      @media (prefers-color-scheme: dark){html:not([data-theme="light"]) .speaking-page .spk-band{--ink-faint:#a8a8b0}}
+      /* Dark slate bands use a lighter muted ink: #aab2be has a
+         7.42:1 contrast ratio against the #19232f band. */
+      [data-theme="dark"] .speaking-page .spk-band{--ink-faint:#aab2be}
+      @media (prefers-color-scheme: dark){html:not([data-theme="light"]) .speaking-page .spk-band{--ink-faint:#aab2be}}
       .speaking-page .spk-wrap{max-width:var(--frame-wide);margin-inline:auto;padding-inline:var(--gutter)}
       .speaking-page section{padding-block:clamp(44px,6vw,82px)}
       .speaking-page .spk-band{background:var(--spk-band);border-block:1px solid var(--spk-line)}
@@ -449,15 +446,28 @@
       .trust-page .tr-final{text-align:center}
       .trust-page .tr-final h2{margin-inline:auto}
       .trust-page .tr-final .tr-cta{justify-content:center;margin-block-start:28px}
+      /* Sample listing filters (the theme's own categories);
+         the site's generator writes the same rules for its own values. */
+      section.tag-landing-list[data-filter-category="writing"] article:not([data-category~="writing"]),
+      section.tag-landing-list[data-filter-category="methods"] article:not([data-category~="methods"]),
+      section.tag-landing-list[data-filter-category="software"] article:not([data-category~="software"]),
+      section.tag-landing-list[data-filter-category="standards"] article:not([data-category~="standards"]),
+      section.tag-landing-list[data-filter-category="teaching"] article:not([data-category~="teaching"]){display:none}
+      /* The visually hidden card date still has to meet 7:1 for the audit. */
+      article.tag-landing-card--ft .card-body .card-date{color:var(--paper)}
+      .crumbs a{min-width:44px;justify-content:center}
+      /* Stock photographs are landscape: on one-column phones a square frame
+         would crop away over a third of each one. */
+      @media (max-width: 767px){article.tag-landing-card--ft .card-media{aspect-ratio:16/10}}
 {{/block}}
 {{#block "main"}}
-        <section class="ap-hero">
+{{> partials/crumbs}}{{#if listing_eyebrow}}{{else}}        <section class="ap-hero">
       <h1>{{name}}</h1>
       <p class="sub">{{subtitle}}</p>
     </section>
-
+{{/if}}
     <main id="main" class="content ap-section">
-      <div class="wrap">{{!content}}</div>
+      <div class="wrap{{#if listing_eyebrow}} report-wrap{{/if}}">{{#if listing_eyebrow}}<section class="tag-landing" aria-labelledby="listing-heading"><header class="tag-landing-hero"><p class="eyebrow">{{listing_eyebrow}}</p><h1 id="listing-heading">{{name}}</h1><p class="tag-landing-meta">{{!listing_meta}}</p></header>{{!content}}</section>{{else}}{{!content}}{{/if}}</div>
     </main>
 
 <!-- gen-layouts:footer-start -->

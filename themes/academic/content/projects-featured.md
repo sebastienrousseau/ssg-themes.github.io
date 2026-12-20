@@ -139,29 +139,18 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
+crumb_section_label: 'Open source'
+crumb_section_url: '/suite/index.html'
+crumb_url: '/projects-featured/index.html'
+crumb_label: 'Featured project'
 ---
 
-<section class="story-intro">
-<p>A featured project page tells one story: the problem, what was built and what changed. This sample is fictional.</p>
-</section>
+<p class="story-intro">A fictional survey team shared data files that opened fine and were still wrong: dates in three formats, duplicate IDs and a shifted column. This sample case study shows how a small checker, run before every share, changed that.</p>
 
-<section class="newsroom" aria-labelledby="projects-featured-why">
-<header class="cat-section-head">
-<p class="cat-kicker">The project</p>
-<h2 id="projects-featured-why" class="cat-headline">Problem, approach, result.</h2>
-</header>
-<div class="story-why">
-<ul class="story-why-list">
-<li><strong>Problem:</strong> a team could not tell which files were valid.</li>
-<li><strong>Approach:</strong> a small checker with clear messages.</li>
-<li><strong>Result:</strong> fewer surprises at release time.</li>
-</ul>
-</div>
-</section>
+<section class="newsroom" id="tools"><header class="cat-section-head"><p class="cat-kicker">THE TOOLS</p><h2 class="cat-headline">One command for each step.</h2></header><div class="newsroom-grid cat-grid"><article class="newsroom-card"><a class="newsroom-card-media" href="/toolkit-reference/index.html#check" aria-label="extk check"><img alt="" src="https://cloudcdn.pro/stocks/images/simone-hutsch-IylbHVX6MmQ-640.webp" loading="lazy" decoding="async" width="640" height="495" /></a><div class="newsroom-card-body"><h3><a href="/toolkit-reference/index.html#check">extk check</a></h3><p class="newsroom-excerpt">Reads each export and lists every row that breaks the team’s schema.</p><p class="newsroom-more"><a href="/toolkit-reference/index.html#check" aria-label="Learn more: extk check">Learn more <span aria-hidden="true">›</span></a></p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/toolkit-reference/index.html#convert" aria-label="extk convert"><img alt="" src="https://cloudcdn.pro/stocks/images/david-pisnoy-0nZwyizy7I4-unsplash-640.webp" loading="lazy" decoding="async" width="640" height="480" /></a><div class="newsroom-card-body"><h3><a href="/toolkit-reference/index.html#convert">extk convert</a></h3><p class="newsroom-excerpt">Turns spreadsheets into plain CSV for the archive, with a check that nothing was lost.</p><p class="newsroom-more"><a href="/toolkit-reference/index.html#convert" aria-label="Learn more: extk convert">Learn more <span aria-hidden="true">›</span></a></p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/toolkit-reference/index.html#explain" aria-label="extk explain"><img alt="" src="https://cloudcdn.pro/stocks/images/chris-kursikowski-Js1SSug0Dpg-unsplash-640.webp" loading="lazy" decoding="async" width="640" height="480" /></a><div class="newsroom-card-body"><h3><a href="/toolkit-reference/index.html#explain">extk explain</a></h3><p class="newsroom-excerpt">Gives each error a plain explanation, so a new student can fix it alone.</p><p class="newsroom-more"><a href="/toolkit-reference/index.html#explain" aria-label="Learn more: extk explain">Learn more <span aria-hidden="true">›</span></a></p></div></article><article class="newsroom-card"><a class="newsroom-card-media" href="/toolkit-reference/index.html#report" aria-label="extk report"><img alt="" src="https://cloudcdn.pro/stocks/images/francais-a-londres-b07tX5xgZ5U-unsplash-640.webp" loading="lazy" decoding="async" width="640" height="480" /></a><div class="newsroom-card-body"><h3><a href="/toolkit-reference/index.html#report">extk report</a></h3><p class="newsroom-excerpt">Writes the report that now travels with every shared file.</p><p class="newsroom-more"><a href="/toolkit-reference/index.html#report" aria-label="Learn more: extk report">Learn more <span aria-hidden="true">›</span></a></p></div></article></div></section>
 
-<section class="setup-finale" aria-labelledby="projects-featured-next">
-<p class="setup-finale-eyebrow">More</p>
-<h2 id="projects-featured-next" class="setup-finale-headline">See every project.</h2>
-<p class="setup-finale-lede">The catalogue lists each project with a one-line summary.</p>
-<p class="setup-finale-cta"><a class="pill" href="/projects/index.html">Browse projects</a></p>
-</section>
+<section class="story-why"><h2>Why the team kept using it</h2><ul class="story-why-list"><li>Each check is one command, so it fits into the habit of saving a file.</li><li>The report travels with the data, so collaborators see what was checked without asking.</li><li>The rules are written down once, so a new student inherits them on their first day.</li></ul></section>
+
+<aside class="setup-finale" aria-label="Contact"><p class="setup-finale-eyebrow">CONTACT</p><h2 class="setup-finale-headline">Setting up checks for your team? Let us talk.</h2><p class="setup-finale-lede">Tell me what your files look like and I will suggest where to start. A sample offer for this demo page.</p><p class="setup-finale-cta"><a class="pill" href="/contact/index.html">Get in touch</a> <a class="pill ghost" href="/projects/index.html">All projects</a></p></aside>

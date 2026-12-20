@@ -6,8 +6,15 @@
 title: "Conférences, ateliers et tables rondes | Academic"
 name: "Conférences et ateliers"
 subtitle: "Sujets et formats d'intervention."
-description: "Les conférences et ateliers de Nora Valcourt sur l'écriture du logiciel et la documentation des normes, de l'intervention éclair à l'atelier d'une demi-journée."
+description: "Conférences, ateliers et cours invités de Nora Valcourt sur les logiciels de recherche, les normes ouvertes et la rédaction technique."
 layout: "page"
+crumb_label: "Conférences"
+crumb_url: "/fr/speaking/index.html"
+crumb_section_url: "/fr/bibliotheque/index.html"
+crumb_section_label: "Analyses"
+page_speaking: "true"
+page_bare: "true"
+page_no_hero: "true"
 permalink: "https://example.com/fr/speaking/"
 url: "https://example.com/academic/fr/speaking/"
 id: "https://example.com/fr/speaking/"
@@ -34,13 +41,13 @@ atom_link: "https://example.com/fr/speaking/rss.xml"
 item_guid: "https://example.com/fr/speaking/rss.xml"
 item_link: "https://example.com/fr/speaking/rss.xml"
 item_title: "Conférences, ateliers et tables rondes | Academic"
-item_description: "Les conférences et ateliers de Nora Valcourt sur l'écriture du logiciel et la documentation des normes, de l'intervention éclair à l'atelier d'une demi-journée."
+item_description: "Conférences, ateliers et cours invités de Nora Valcourt sur les logiciels de recherche, les normes ouvertes et la rédaction technique."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Conférences"
 twitter_title: "Conférences, ateliers et tables rondes | Academic"
-twitter_description: "Les conférences et ateliers de Nora Valcourt sur l'écriture du logiciel et la documentation des normes, de l'intervention éclair à l'atelier d'une demi-journée."
+twitter_description: "Conférences, ateliers et cours invités de Nora Valcourt sur les logiciels de recherche, les normes ouvertes et la rédaction technique."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/speaking/"
@@ -88,7 +95,7 @@ social_4_label: "Vidéo"
 social_4_alt: "Vidéo"
 social_4_icon: "youtube-black.svg"
 newsletter_action: "https://example.com/newsletter"
-newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
+newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
 newsletter_placeholder: "vous@example.com"
 footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
 signatures_url: "/trust/index.html"
@@ -130,7 +137,7 @@ twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
 author_location: "Remote"
-thanks: "Thanks for reading!"
+thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
@@ -143,7 +150,7 @@ en_current: ''
 fr_current: ' aria-current="true"'
 home_url: '/fr/index.html'
 ui_primary_nav: 'Navigation principale'
-nav_menu: '<ul class="ap-menu"><li class="has-sub"><a href="/fr/bibliotheque/index.html">Analyses</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Afficher le sous-menu Analyses"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-insights" class="ap-sub"><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Publications et rapports</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/sujets/index.html">Parcourir par sujet</a></li></ul></li><li class="has-sub"><a href="/fr/suite/index.html">Logiciel libre</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Afficher le sous-menu Logiciel libre"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-open-source" class="ap-sub"><li><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></li><li><a href="/fr/boite-a-outils-docs/index.html">Documentation</a></li><li><a href="/fr/boite-a-outils-reference/index.html">Référence de l’API</a></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes d’intégration</a></li><li><a href="/fr/projets/index.html">Projets libres</a></li></ul></li><li class="has-sub"><a href="/fr/speaking/index.html">Conférences</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-speaking" aria-label="Afficher le sous-menu Conférences"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-speaking" class="ap-sub"><li><a href="/fr/speaking/index.html">Prises de parole</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></li><li class="has-sub"><a href="/fr/a-propos/index.html">À propos</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Afficher le sous-menu À propos"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-about" class="ap-sub"><li><a href="/fr/a-propos/index.html">Profil complet</a></li><li><a href="/fr/trust/index.html">Confiance et conformité</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></li></ul>'
+nav_menu: '<ul class="ap-menu"><li class="has-sub"><a href="/fr/sujets/index.html">Sujets</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-topics" aria-label="Afficher le sous-menu Sujets"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-topics" class="ap-sub"><li><a href="/fr/sujets/index.html#writing">Écrire en public</a></li><li><a href="/fr/sujets/index.html#methods">Méthodes de recherche</a></li><li><a href="/fr/sujets/index.html#software">Logiciels de recherche</a></li><li><a href="/fr/sujets/index.html#standards">Normes et spécifications</a></li><li><a href="/fr/sujets/index.html#teaching">Enseignement et conférences</a></li><li class="ap-sub-divider"><a href="/fr/playlists/index.html">Playlists</a></li><li><a href="/fr/sujets/index.html">Tous les sujets</a></li></ul></li><li class="has-sub"><a href="/fr/bibliotheque/index.html">Analyses</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Afficher le sous-menu Analyses"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-insights" class="ap-sub"><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/publications/index.html">Publications</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li></ul></li><li class="has-sub"><a href="/fr/suite/index.html">Logiciel libre</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Afficher le sous-menu Logiciel libre"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-open-source" class="ap-sub"><li class="ap-feat"><span class="ap-feat-badge">À la une</span><a class="ap-feat-title" href="/fr/boite-a-outils/index.html">Example Toolkit</a><span class="ap-feat-desc">De petits outils, documentés pour que d’autres puissent les reprendre.</span><span class="ap-feat-links"><a href="/fr/boite-a-outils-docs/index.html">Docs</a> <a href="/fr/boite-a-outils-reference/index.html">API</a></span></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes</a></li><li><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></li><li><a href="/fr/trust/index.html">Confiance</a></li><li><a href="/fr/projets/index.html">Tous les projets</a></li></ul></li><li class="has-sub"><a href="/fr/a-propos/index.html">À propos</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Afficher le sous-menu À propos"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-about" class="ap-sub"><li><a href="/fr/a-propos/index.html">Biographie</a></li><li><a href="/fr/editorial/index.html">Charte éditoriale</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></li></ul>'
 ui_theme_light: 'Thème clair'
 ui_theme_dark: 'Thème sombre'
 ui_theme_system: 'Système'
@@ -157,39 +164,92 @@ ui_subscribe: 'S’abonner'
 ui_social_links: 'Réseaux sociaux'
 footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
 footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
-ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
-ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
 ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
 ui_signatures: 'Vérifier les signatures'
-footer_cols: '<div class="cols"><div><h2 class="ap-foot-title">Academic</h2><ul><li><a href="/fr/a-propos/index.html">À propos</a></li><li><a href="/fr/contact/index.html">Contact</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li></ul></div><div><h2 class="ap-foot-title">Écrits</h2><ul><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/sujets/index.html">Sujets</a></li><li><a href="/fr/etiquettes/index.html">Étiquettes</a></li><li><a href="/rss.xml">RSS</a></li></ul></div><div><h2 class="ap-foot-title">Travaux</h2><ul><li><a href="/fr/projets/index.html">Projets</a></li><li><a href="/fr/boite-a-outils/index.html">Toolkit</a></li><li><a href="/fr/trust/index.html">Confiance</a></li></ul></div><div><h2 class="ap-foot-title">Ailleurs</h2><ul><li><a href="https://example.com/social" target="_blank" rel="noopener noreferrer">Réseaux sociaux</a></li><li><a href="https://example.com/network" target="_blank" rel="noopener noreferrer">Réseau</a></li><li><a href="https://example.com/blog" target="_blank" rel="noopener noreferrer">Blog</a></li><li><a href="https://example.com/video" target="_blank" rel="noopener noreferrer">Vidéo</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></div></div>'
+footer_cols: '<div class="cols"><div><h2 class="ap-foot-title">Sujets</h2><ul><li><a href="/fr/sujets/index.html#writing">Écrire en public</a></li><li><a href="/fr/sujets/index.html#methods">Méthodes de recherche</a></li><li><a href="/fr/sujets/index.html#software">Logiciels de recherche</a></li><li><a href="/fr/sujets/index.html#standards">Normes et spécifications</a></li><li><a href="/fr/sujets/index.html#teaching">Enseignement et conférences</a></li><li><a href="/fr/playlists/index.html">Playlists</a></li><li><a href="/fr/sujets/index.html">Tous les sujets</a></li></ul></div><div><h2 class="ap-foot-title">Analyses</h2><ul><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/publications/index.html">Publications</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li><li><a href="/fr/etiquettes/index.html">Étiquettes</a></li></ul></div><div><h2 class="ap-foot-title">Logiciel libre</h2><ul><li><a href="/fr/boite-a-outils/index.html">Toolkit</a></li><li><a href="/fr/boite-a-outils-docs/index.html">Docs</a></li><li><a href="/fr/boite-a-outils-reference/index.html">API</a></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes</a></li><li><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></li><li><a href="/fr/trust/index.html">Confiance</a></li><li><a href="/fr/projets/index.html">Tous les projets</a></li></ul></div><div><h2 class="ap-foot-title">À propos</h2><ul><li><a href="/fr/a-propos/index.html">Biographie</a></li><li><a href="/fr/editorial/index.html">Charte éditoriale</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></div></div>'
+announce_badge: 'Nouveau :'
+announce_text: 'Lire le guide d’Example Toolkit'
+announce_url: '/fr/boite-a-outils-docs/index.html'
+ui_announcement: 'Annonce'
+ui_rss: 'Flux RSS'
+ui_breadcrumb: 'Fil d’Ariane'
+ui_home: 'Accueil'
+ui_topics: 'Sujets'
+rss_url: '/fr/rss.xml'
+product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
 ---
-## Interventions proposées
 
-Chaque intervention ci-dessous est un contenu d’exemple du thème Academic : les titres, résumés et formats montrent comment une chercheuse peut présenter ce dont elle parle. Remplacez-les par les vôtres.
+<div class="speaking-page">
+<section class="spk-hero" id="spk-top" aria-label="Présentation"><div class="spk-hero-grid"><div>
+<span class="spk-eyebrow">Conférences · Ateliers · Cours invités</span>
+<h1>Logiciels de recherche et normes ouvertes, expliqués simplement.</h1>
+<p class="spk-lede">Nora Valcourt est une chercheuse indépendante fictive. Ses conférences montrent aux chercheurs, ingénieurs et étudiants comment décrire ce que fait un système, lire une norme sans s’y perdre et tenir un registre que d’autres peuvent vérifier.</p>
+<div class="spk-cta-row"><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594 ;</span></a><a href="#spk-keynotes" class="spk-btn spk-btn-ghost">Découvrir les conférences</a></div>
+<p class="spk-press-nudge">Vous écrivez sur les logiciels de recherche ? <a href="#spk-media" class="spk-textlink">Demander un éclairage <span aria-hidden="true">&#8594 ;</span></a></p>
+<p class="spk-microproof"><strong>12+</strong> années de recherche et d’écriture · <strong>14</strong> conférences et ateliers · <strong>Français</strong> et anglais (chiffres d’exemple)</p>
+</div>
+<div class="spk-hero-photo"><img src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-1200.webp" class="spk-photo-left" alt="Portrait d’exemple : une chercheuse souriante devant un tableau couvert de notes." width="440" height="550" fetchpriority="high" decoding="async" /></div>
+</div></section>
 
-### Décrire ce que fait un système
+<div class="spk-wrap"><div class="spk-strip"><div class="spk-strip-label">Là où Nora a travaillé (exemple)</div><div class="spk-logos"><span>Northfield University Press</span><span>Open Data Standards Group</span><span>Harbour Lab</span><span>Riverside College</span></div></div></div>
 
-Une conférence de 30 minutes sur la documentation du comportement : comment écrire ce que fait réellement un logiciel, pour qu’une relectrice puisse confronter l’affirmation au code. Tirée du [rapport d’exemple](/fr/recherche/index.html) du même nom.
+<section class="spk-band"><div class="spk-wrap"><span class="spk-eyebrow">En chiffres (exemple)</span><div class="spk-stats"><div class="spk-stat"><div class="spk-num">12+</div><div class="spk-lbl">Années de recherche et d’écriture</div></div><div class="spk-stat"><div class="spk-num">48</div><div class="spk-lbl">Notes de recherche datées</div></div><div class="spk-stat"><div class="spk-num">14</div><div class="spk-lbl">Conférences et ateliers</div></div><div class="spk-stat"><div class="spk-num">6</div><div class="spk-lbl">Publications et rapports</div></div></div><p class="spk-stats-foot">Tous les chiffres de cette page sont des exemples du thème Academic. Remplacez-les par les vôtres.</p></div></section>
 
-### Petites notes, longues archives
+<section id="spk-paths"><div class="spk-wrap"><div class="spk-head spk-center"><span class="spk-eyebrow">Deux façons de travailler avec Nora</span><h2>Réservez une intervention, ou une source.</h2><p class="spk-lede">Les conférences et les cours ont besoin de quelqu’un qui explique clairement une méthode. Les auteurs et les rédactions ont besoin d’une source qui vérifie vite une affirmation technique.</p></div>
+<div class="spk-paths">
+<div class="spk-path"><span class="spk-eyebrow">Pour les organisateurs</span><h3>Intervenir à votre événement</h3><p>Conférences, ateliers et cours invités pour des équipes de recherche, des colloques et des cursus universitaires.</p><ul><li>Équipes de recherche et écoles doctorales</li><li>Colloques et réunions de normalisation</li><li>Adapté à votre discipline, avec des lectures préalables</li></ul><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir</a></div>
+<div class="spk-path"><span class="spk-eyebrow">Pour les auteurs et les rédactions</span><h3>Demander un éclairage</h3><p>Un éclairage en langage clair sur les logiciels de recherche, la documentation et les normes ouvertes.</p><ul><li>Réponse sous deux jours ouvrés</li><li>Citations courtes ou entretien approfondi</li><li>Sources et bibliographie sur demande</li></ul><a href="#spk-media" class="spk-btn spk-btn-ghost">Voir l’espace presse</a></div>
+</div></div></section>
 
-Une conférence de 20 minutes sur les notes de recherche datées. Pourquoi une entrée courte, sourcée et écrite le jour même survit à l’essai soigné qui ne paraît jamais.
+<section class="spk-band" id="spk-keynotes"><div class="spk-wrap"><div class="spk-head spk-center"><span class="spk-eyebrow">Conférences phares</span><h2>Des conférences pensées pour les chercheurs en activité.</h2><p class="spk-lede">Chaque conférence transforme un problème concret en une méthode applicable dès le lendemain.</p></div>
+<div class="spk-talks">
+<article class="spk-talk"><div class="spk-flag">Disponible</div><h3>Écrire ce que fait un système</h3><p class="spk-desc">Documenter le comportement des logiciels de recherche : décrire ce que fait le code pour qu’un relecteur confronte chaque affirmation à un <span class="spk-mono">test</span> ou à un <span class="spk-mono">commit</span>.</p><p class="spk-outcome"><b>Vous repartez avec :</b> un modèle d’une page pour documenter le comportement d’un outil.</p><div class="spk-talk-foot"><div class="spk-audience">Pour : ingénieurs en logiciels de recherche et leurs responsables</div></div></article>
+<article class="spk-talk"><div class="spk-flag">Disponible</div><h3>Lire une norme sans s’y perdre</h3><p class="spk-desc">Un atelier d’une demi-journée qui traduit une spécification, comme <span class="spk-mono">ISO 8601</span>, en liste de contrôle avec un exemple conforme et un exemple non conforme par exigence.</p><p class="spk-outcome"><b>Vous repartez avec :</b> une liste de contrôle testée pour la norme que votre équipe utilise le plus.</p><div class="spk-talk-foot"><div class="spk-audience">Pour : équipes de données et contributeurs aux normes</div></div></article>
+<article class="spk-talk"><div class="spk-flag">Disponible</div><h3>Petites notes, longues archives</h3><p class="spk-desc">Pourquoi une note datée et sourcée survit à l’essai qui ne paraît jamais, et comment tenir un <span class="spk-mono">CHANGELOG</span> de vos propres recherches.</p><p class="spk-outcome"><b>Vous repartez avec :</b> une routine hebdomadaire de prise de notes et un vocabulaire d’étiquettes.</p><div class="spk-talk-foot"><div class="spk-audience">Pour : doctorants et jeunes chercheurs</div></div></article>
+<article class="spk-talk"><div class="spk-flag spk-flag-new">Nouveau en 2026</div><h3>Enseigner l’analyse reproductible en un semestre</h3><p class="spk-desc">Un cours invité sur ce que dix semaines de travaux pratiques peuvent couvrir, des bases de <span class="spk-mono">git</span> à un rapport entièrement réexécutable.</p><p class="spk-outcome"><b>Vous repartez avec :</b> un programme d’exemple et trois exercices notés.</p><div class="spk-talk-foot"><div class="spk-audience">Pour : enseignants et responsables de cours</div></div></article>
+<article class="spk-talk spk-talk-cta"><h3>Besoin d’une conférence adaptée à votre domaine ?</h3><p class="spk-desc">Chaque conférence peut être adaptée à votre discipline, à vos outils et au temps dont vous disposez.</p><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Discuter d’une conférence sur mesure <span class="spk-arw" aria-hidden="true">&#8594 ;</span></a></article>
+</div></div></section>
 
-### Lire une norme sans s’y perdre
+<section id="spk-work"><div class="spk-wrap"><div class="spk-head spk-center"><span class="spk-eyebrow">Pour les organisateurs</span><h2>La façon de travailler de Nora.</h2></div>
+<div class="spk-formats">
+<div class="spk-format"><h3>Conférence</h3><div class="spk-dur">20 à 40 minutes</div><p>Un argument, une méthode et du temps pour les questions. Diapositives en HTML accessible et en PDF.</p></div>
+<div class="spk-format"><h3>Atelier</h3><div class="spk-dur">2 à 4 heures</div><p>Pratique, jusqu’à 20 personnes. Chacun repart avec ce qu’il a produit.</p></div>
+<div class="spk-format"><h3>Cours invité</h3><div class="spk-dur">Une séance</div><p>Pour un cursus universitaire, avec des lectures préalables et des notes publiées ensuite.</p></div>
+</div>
+<div class="spk-locs"><span class="spk-chip">En présentiel (ville d’exemple)</span><span class="spk-chip">À distance, partout</span><span class="spk-chip">Français et anglais</span></div>
+</div></section>
 
-Un atelier d’une demi-journée pour les équipes qui adoptent une norme du Web ou des données. Chaque participant transforme une spécification en liste de contrôle vérifiable, puis la compare à celles des autres.
+<section id="spk-media"><div class="spk-wrap"><div class="spk-media"><span class="spk-eyebrow">Presse et médias</span><h2>Une source qui vérifie l’affirmation.</h2>
+<div class="spk-media-grid">
+<div><span class="spk-avail"><span class="spk-dot"></span>Disponible pour un éclairage · fuseau d’exemple</span><p>Un éclairage en langage clair sur les logiciels de recherche, la documentation et les normes ouvertes, avec des sources citables.</p><div class="spk-spec">// réponses écrites sous deux jours ouvrés<br>// sources et bibliographie incluses<br>// citations relues avant publication</div><div class="spk-media-actions"><a href="/fr/contact/index.html" class="spk-btn spk-btn-onblue">Demander un éclairage</a></div></div>
+<div><ul class="spk-media-topics"><li><span class="spk-tag">Logiciels</span>Pourquoi le code de recherche a besoin d’un second mainteneur</li><li><span class="spk-tag">Normes</span>Ce que signifie être conforme à une norme de données</li><li><span class="spk-tag">Écriture</span>Notes datées, corrections et archives publiques</li><li><span class="spk-tag">Enseignement</span>L’analyse reproductible en cours</li></ul></div>
+</div></div></div></section>
 
-## Formats
+<section class="spk-band" id="spk-bio"><div class="spk-wrap"><div class="spk-head spk-center"><span class="spk-eyebrow">Biographie</span><h2>À propos de Nora.</h2></div>
+<div class="spk-bio-grid"><div class="spk-bio-photo"><img src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" class="spk-photo-wide" alt="Un carnet ouvert à côté d’un stylo, à la place d’un portrait." width="220" height="220" loading="lazy" decoding="async" /></div>
+<div class="spk-bio-body"><p>Nora Valcourt est une chercheuse indépendante fictive qui travaille à la croisée des logiciels de recherche, des normes ouvertes et de la rédaction technique. Elle rédige des notes de recherche datées, publie de courts rapports avec leurs sources et apprend à de petits groupes à lire une spécification.</p><p>Avant de s’installer à son compte, elle a été éditrice technique, éditrice de groupe de travail et ingénieure en logiciels de recherche (fonctions d’exemple). Elle intervient en français et en anglais.</p></div></div>
+</div></section>
 
-- **Conférence :** 20 à 40 minutes, questions comprises.
-- **Atelier :** deux à quatre heures, en pratique, jusqu’à 20 personnes.
-- **Table ronde :** animation ou participation.
-- **Cours invité :** une séance dans un cursus universitaire, avec des lectures données à l’avance.
+<section id="spk-readybio"><div class="spk-wrap"><div class="spk-head spk-center"><span class="spk-eyebrow">Pour les organisateurs et les présidents de séance</span><h2>Biographie prête à l’emploi.</h2><p class="spk-lede">À copier-coller, en trois longueurs.</p></div>
+<div class="spk-bios">
+<div class="spk-biocard"><div class="spk-len">Courte</div><button type="button" class="spk-copybtn copy-btn" data-copy="#spk-bio-1" aria-label="Copier la biographie courte">Copier</button><p id="spk-bio-1">Nora Valcourt est chercheuse indépendante en logiciels de recherche, normes ouvertes et rédaction technique.</p></div>
+<div class="spk-biocard"><div class="spk-len">Moyenne</div><button type="button" class="spk-copybtn copy-btn" data-copy="#spk-bio-2" aria-label="Copier la biographie moyenne">Copier</button><p id="spk-bio-2">Nora Valcourt est chercheuse indépendante en logiciels de recherche, normes ouvertes et rédaction technique. Elle publie des notes de recherche datées et de courts rapports, et anime des ateliers sur la lecture des normes.</p></div>
+<div class="spk-biocard"><div class="spk-len">Longue</div><button type="button" class="spk-copybtn copy-btn" data-copy="#spk-bio-3" aria-label="Copier la biographie longue">Copier</button><p id="spk-bio-3">Nora Valcourt est chercheuse indépendante en logiciels de recherche, normes ouvertes et rédaction technique. Elle publie des notes de recherche datées et de courts rapports avec leurs sources, et anime des ateliers sur la lecture des normes et la documentation des logiciels. Auparavant éditrice technique, éditrice de groupe de travail et ingénieure en logiciels de recherche, elle intervient en français et en anglais.</p></div>
+</div></div></section>
 
-## Ce que reçoivent les organisateurs
+<section class="spk-band" id="spk-faq"><div class="spk-wrap"><div class="spk-head spk-center"><span class="spk-eyebrow">Avant de demander</span><h2>La réservation, simplement.</h2></div>
+<div class="faq-list">
+<details class="faq-item"><summary>La conférence sera-t-elle adaptée à notre domaine ?</summary><div class="faq-answer"><p>Oui. Chaque conférence est adaptée à votre discipline, à vos outils et au temps dont vous disposez.</p></div></details>
+<details class="faq-item"><summary>Que reçoivent les organisateurs ?</summary><div class="faq-answer"><p>Les diapositives en HTML accessible et en PDF, une bibliographie et les notes de l’intervenante publiées sur ce site après l’événement.</p></div></details>
+<details class="faq-item"><summary>Quel délai prévoir ?</summary><div class="faq-answer"><p>À titre indicatif, quatre semaines pour une conférence et six pour un atelier. Indiquez la date, le public et le format via la page de contact.</p></div></details>
+</div></div></section>
 
-Les diapositives en HTML accessible et en PDF, une bibliographie, et les notes de l’intervenante publiées sur ce site après l’événement. Les enregistrements sont bienvenus lorsque le public y a consenti.
+<section id="spk-book"><div class="spk-wrap"><div class="spk-booking-grid">
+<div class="spk-book-intro"><span class="spk-eyebrow">Réserver une conférence</span><h2>Accueillez-la dans votre salle.</h2><p class="spk-lede">Parlez à Nora de votre événement : le public, la date et ce que les participants devront savoir faire ensuite.</p><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594 ;</span></a></div>
+<aside class="spk-book-aside"><span class="spk-eyebrow">En bref</span><h3>En direct, sans agence intermédiaire.</h3><p>Vous échangez avec l’intervenante, ce qui rend questions et changements rapides.</p><span class="spk-avail"><span class="spk-dot spk-dot-static"></span>Réservations ouvertes (exemple)</span><ul class="spk-aside-list"><li><span>Délai de réponse</span><b>2 jours ouvrés</b></li><li><span>Formats</span><b>Conférence · Atelier · Cours</b></li><li><span>Langues</span><b>Français · Anglais</b></li><li><span>Modalités</span><b>Présentiel · À distance</b></li></ul></aside>
+</div></div></section>
 
-## Invitations
-
-Indiquez la date, le public et le format envisagé depuis la [page de contact](/fr/contact/index.html). La réponse arrive en général sous quelques jours ouvrés.
+<section class="spk-band spk-finalcta"><div class="spk-wrap"><h2>Prête quand votre public l’est.</h2><p class="spk-lede">Conférences, ateliers et cours invités sur les logiciels de recherche, les normes ouvertes et la rédaction technique.</p><div class="spk-cta-row"><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true">&#8594 ;</span></a><a href="#spk-media" class="spk-btn spk-btn-ghost">Demander un éclairage</a></div></div></section>
+</div>

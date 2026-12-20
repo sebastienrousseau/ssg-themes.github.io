@@ -4,8 +4,8 @@
 # figure here is fictional; replace them with your own.
 
 title: "Terms of use for this sample site | Academic"
-name: "Terms of use for this site"
-subtitle: "The terms of use of this site."
+name: 'Terms of use'
+subtitle: 'The terms that apply when you use this site and its content.'
 description: "The terms for Nora Valcourt's sample site: its content is published under the MIT licence, and its articles are information, not advice."
 layout: "link"
 permalink: "https://example.com/terms/"
@@ -139,12 +139,42 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 
-## Use of this site
+## Agreeing to these terms
 
-The sample content of this theme is published under the MIT licence. Replace these terms with your own before you publish.
+By using this site you accept these terms. They cover the writing, papers, talk notes, playlists and code published here by Nora Valcourt, a fictional researcher whose profile shows what the Academic theme can do. A site built from the theme replaces these terms with its own.
 
-## No advice
+### Ownership and licence
 
-Articles are for information only.
+The sample content of this site is published under the MIT licence: you may copy, adapt and republish it, provided the licence notice travels with it. Names of third-party projects, standards and services belong to their owners and are used only to identify them.
+
+### Links to other sites
+
+Pages link to papers, standards and projects run by others. Those sites have their own terms and privacy practices, and a link is not an endorsement of everything they publish.
+
+### Information, not advice
+
+Articles and papers explain and argue; they are not professional, legal or financial advice. Check anything you plan to rely on against its primary source, which each page cites.
+
+### Limits of liability
+
+The site is offered as it is, without any promise that it will always be available or free of errors. As far as the law allows, the author is not liable for loss arising from its use.
+
+## Privacy
+
+How personal data is handled is set out in the [privacy notice](/privacy/index.html), which forms part of these terms.
+
+## Governing law
+
+These sample terms are written for illustration and name no jurisdiction. A site that adopts them states the law and courts that apply.
+
+## Changes
+
+The terms may change as the site does. The version on this page is the one in force, and changes are dated in the [editorial policy](/editorial/index.html)'s revision history.
+
+## Questions
+
+For any question about these terms, write through the [contact page](/contact/index.html).

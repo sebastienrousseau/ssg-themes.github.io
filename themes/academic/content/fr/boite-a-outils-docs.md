@@ -4,9 +4,9 @@
 # figure here is fictional; replace them with your own.
 
 title: "Documentation d'Example Toolkit | Academic"
-name: "Example Toolkit : premiers pas"
+name: "Example Toolkit : premiers pas"
 subtitle: "L'installer, la lancer, lire le résultat."
-description: "Installer Example Toolkit, lancer une première commande et lire son rapport : le guide de démarrage du produit d'exemple de Nora Valcourt."
+description: "Installer Example Toolkit, lancer une première commande et lire son rapport : le guide de démarrage du produit d'exemple de Nora Valcourt."
 layout: "story"
 permalink: "https://example.com/fr/boite-a-outils-docs/"
 url: "https://example.com/academic/fr/boite-a-outils-docs/"
@@ -34,13 +34,13 @@ atom_link: "https://example.com/fr/boite-a-outils-docs/rss.xml"
 item_guid: "https://example.com/fr/boite-a-outils-docs/rss.xml"
 item_link: "https://example.com/fr/boite-a-outils-docs/rss.xml"
 item_title: "Documentation d'Example Toolkit | Academic"
-item_description: "Installer Example Toolkit, lancer une première commande et lire son rapport : le guide de démarrage du produit d'exemple de Nora Valcourt."
+item_description: "Installer Example Toolkit, lancer une première commande et lire son rapport : le guide de démarrage du produit d'exemple de Nora Valcourt."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
-apple-mobile-web-app-title: "Example Toolkit : documentation"
+apple-mobile-web-app-title: "Example Toolkit : documentation"
 twitter_title: "Documentation d'Example Toolkit | Academic"
-twitter_description: "Installer Example Toolkit, lancer une première commande et lire son rapport : le guide de démarrage du produit d'exemple de Nora Valcourt."
+twitter_description: "Installer Example Toolkit, lancer une première commande et lire son rapport : le guide de démarrage du produit d'exemple de Nora Valcourt."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/boite-a-outils-docs/"
@@ -88,7 +88,7 @@ social_4_label: "Vidéo"
 social_4_alt: "Vidéo"
 social_4_icon: "youtube-black.svg"
 newsletter_action: "https://example.com/newsletter"
-newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
+newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
 newsletter_placeholder: "vous@example.com"
 footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
 signatures_url: "/trust/index.html"
@@ -130,7 +130,7 @@ twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
 author_location: "Remote"
-thanks: "Thanks for reading!"
+thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
@@ -143,7 +143,7 @@ en_current: ''
 fr_current: ' aria-current="true"'
 home_url: '/fr/index.html'
 ui_primary_nav: 'Navigation principale'
-nav_menu: '<ul class="ap-menu"><li class="has-sub"><a href="/fr/bibliotheque/index.html">Analyses</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Afficher le sous-menu Analyses"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-insights" class="ap-sub"><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Publications et rapports</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/sujets/index.html">Parcourir par sujet</a></li></ul></li><li class="has-sub"><a href="/fr/suite/index.html">Logiciel libre</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Afficher le sous-menu Logiciel libre"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-open-source" class="ap-sub"><li><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></li><li><a href="/fr/boite-a-outils-docs/index.html">Documentation</a></li><li><a href="/fr/boite-a-outils-reference/index.html">Référence de l’API</a></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes d’intégration</a></li><li><a href="/fr/projets/index.html">Projets libres</a></li></ul></li><li class="has-sub"><a href="/fr/speaking/index.html">Conférences</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-speaking" aria-label="Afficher le sous-menu Conférences"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-speaking" class="ap-sub"><li><a href="/fr/speaking/index.html">Prises de parole</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></li><li class="has-sub"><a href="/fr/a-propos/index.html">À propos</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Afficher le sous-menu À propos"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-about" class="ap-sub"><li><a href="/fr/a-propos/index.html">Profil complet</a></li><li><a href="/fr/trust/index.html">Confiance et conformité</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></li></ul>'
+nav_menu: '<ul class="ap-menu"><li class="has-sub"><a href="/fr/sujets/index.html">Sujets</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-topics" aria-label="Afficher le sous-menu Sujets"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-topics" class="ap-sub"><li><a href="/fr/sujets/index.html#writing">Écrire en public</a></li><li><a href="/fr/sujets/index.html#methods">Méthodes de recherche</a></li><li><a href="/fr/sujets/index.html#software">Logiciels de recherche</a></li><li><a href="/fr/sujets/index.html#standards">Normes et spécifications</a></li><li><a href="/fr/sujets/index.html#teaching">Enseignement et conférences</a></li><li class="ap-sub-divider"><a href="/fr/playlists/index.html">Playlists</a></li><li><a href="/fr/sujets/index.html">Tous les sujets</a></li></ul></li><li class="has-sub"><a href="/fr/bibliotheque/index.html">Analyses</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Afficher le sous-menu Analyses"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-insights" class="ap-sub"><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/publications/index.html">Publications</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li></ul></li><li class="has-sub"><a href="/fr/suite/index.html">Logiciel libre</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Afficher le sous-menu Logiciel libre"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-open-source" class="ap-sub"><li class="ap-feat"><span class="ap-feat-badge">À la une</span><a class="ap-feat-title" href="/fr/boite-a-outils/index.html">Example Toolkit</a><span class="ap-feat-desc">De petits outils, documentés pour que d’autres puissent les reprendre.</span><span class="ap-feat-links"><a href="/fr/boite-a-outils-docs/index.html">Docs</a> <a href="/fr/boite-a-outils-reference/index.html">API</a></span></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes</a></li><li><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></li><li><a href="/fr/trust/index.html">Confiance</a></li><li><a href="/fr/projets/index.html">Tous les projets</a></li></ul></li><li class="has-sub"><a href="/fr/a-propos/index.html">À propos</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Afficher le sous-menu À propos"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-about" class="ap-sub"><li><a href="/fr/a-propos/index.html">Biographie</a></li><li><a href="/fr/editorial/index.html">Charte éditoriale</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></li></ul>'
 ui_theme_light: 'Thème clair'
 ui_theme_dark: 'Thème sombre'
 ui_theme_system: 'Système'
@@ -157,34 +157,33 @@ ui_subscribe: 'S’abonner'
 ui_social_links: 'Réseaux sociaux'
 footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
 footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
-ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
-ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
 ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
 ui_signatures: 'Vérifier les signatures'
-footer_cols: '<div class="cols"><div><h2 class="ap-foot-title">Academic</h2><ul><li><a href="/fr/a-propos/index.html">À propos</a></li><li><a href="/fr/contact/index.html">Contact</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li></ul></div><div><h2 class="ap-foot-title">Écrits</h2><ul><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/sujets/index.html">Sujets</a></li><li><a href="/fr/etiquettes/index.html">Étiquettes</a></li><li><a href="/rss.xml">RSS</a></li></ul></div><div><h2 class="ap-foot-title">Travaux</h2><ul><li><a href="/fr/projets/index.html">Projets</a></li><li><a href="/fr/boite-a-outils/index.html">Toolkit</a></li><li><a href="/fr/trust/index.html">Confiance</a></li></ul></div><div><h2 class="ap-foot-title">Ailleurs</h2><ul><li><a href="https://example.com/social" target="_blank" rel="noopener noreferrer">Réseaux sociaux</a></li><li><a href="https://example.com/network" target="_blank" rel="noopener noreferrer">Réseau</a></li><li><a href="https://example.com/blog" target="_blank" rel="noopener noreferrer">Blog</a></li><li><a href="https://example.com/video" target="_blank" rel="noopener noreferrer">Vidéo</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></div></div>'
+footer_cols: '<div class="cols"><div><h2 class="ap-foot-title">Sujets</h2><ul><li><a href="/fr/sujets/index.html#writing">Écrire en public</a></li><li><a href="/fr/sujets/index.html#methods">Méthodes de recherche</a></li><li><a href="/fr/sujets/index.html#software">Logiciels de recherche</a></li><li><a href="/fr/sujets/index.html#standards">Normes et spécifications</a></li><li><a href="/fr/sujets/index.html#teaching">Enseignement et conférences</a></li><li><a href="/fr/playlists/index.html">Playlists</a></li><li><a href="/fr/sujets/index.html">Tous les sujets</a></li></ul></div><div><h2 class="ap-foot-title">Analyses</h2><ul><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/publications/index.html">Publications</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li><li><a href="/fr/etiquettes/index.html">Étiquettes</a></li></ul></div><div><h2 class="ap-foot-title">Logiciel libre</h2><ul><li><a href="/fr/boite-a-outils/index.html">Toolkit</a></li><li><a href="/fr/boite-a-outils-docs/index.html">Docs</a></li><li><a href="/fr/boite-a-outils-reference/index.html">API</a></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes</a></li><li><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></li><li><a href="/fr/trust/index.html">Confiance</a></li><li><a href="/fr/projets/index.html">Tous les projets</a></li></ul></div><div><h2 class="ap-foot-title">À propos</h2><ul><li><a href="/fr/a-propos/index.html">Biographie</a></li><li><a href="/fr/editorial/index.html">Charte éditoriale</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></div></div>'
+announce_badge: 'Nouveau :'
+announce_text: 'Lire le guide d’Example Toolkit'
+announce_url: '/fr/boite-a-outils-docs/index.html'
+ui_announcement: 'Annonce'
+ui_rss: 'Flux RSS'
+ui_breadcrumb: 'Fil d’Ariane'
+ui_home: 'Accueil'
+ui_topics: 'Sujets'
+rss_url: '/fr/rss.xml'
+product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
+crumb_section_label: 'Logiciel libre'
+crumb_section_url: '/fr/suite/index.html'
+crumb_url: '/fr/boite-a-outils-docs/index.html'
+crumb_label: 'Documentation'
+crumb_parent_label: 'Example Toolkit'
+crumb_parent_url: '/fr/boite-a-outils/index.html'
 ---
 
-<section class="story-intro">
-<p>Cette page d'exemple remplace le guide de démarrage d'un produit. Elle illustre la mise en page story avec une image d'en-tête, une introduction, une liste et un appel à l'action.</p>
-</section>
+<p class="story-intro">Example Toolkit est une suite fictive d’outils en ligne de commande qui vérifient vos fichiers de recherche avant leur partage. Ce guide vous mène de l’installation à un premier rapport en un quart d’heure environ. Tout le contenu est un exemple.</p>
 
-<section class="newsroom" aria-labelledby="toolkit-docs-why">
-<header class="cat-section-head">
-<p class="cat-kicker">Premiers pas</p>
-<h2 id="toolkit-docs-why" class="cat-headline">Trois étapes.</h2>
-</header>
-<div class="story-why">
-<ul class="story-why-list">
-<li>Installez la boîte à outils avec votre gestionnaire de paquets.</li>
-<li>Lancez la première commande sur un fichier d'exemple.</li>
-<li>Lisez le rapport affiché, puis corrigez ce qu'il signale.</li>
-</ul>
-</div>
-</section>
+<div class="docs-shell"><nav class="newsroom docs-rail" aria-label="Parcours du tutoriel"><ol class="tut-path"><li class="tut-path-item"><a href="#chapter-1"><span class="tut-path-chapter">Chapitre 1</span><span class="tut-path-title">Installer</span><span class="tut-path-sub">Ajoutez la suite à votre machine en une commande.</span><span class="tut-mins">Environ 5 minutes</span></a></li><li class="tut-path-item"><a href="#chapter-2"><span class="tut-path-chapter">Chapitre 2</span><span class="tut-path-title">Premier contrôle</span><span class="tut-path-sub">Lancez un contrôle sur un fichier d’exemple et lisez la synthèse.</span><span class="tut-mins">Environ 5 minutes</span></a></li><li class="tut-path-item"><a href="#chapter-3"><span class="tut-path-chapter">Chapitre 3</span><span class="tut-path-title">Rapports</span><span class="tut-path-sub">Lisez le rapport, corrigez ce qu’il signale et partagez les deux.</span><span class="tut-mins">Environ 5 minutes</span></a></li></ol></nav><div class="docs-flow"><div class="tut-chapter-head" id="chapter-1"><span class="tut-chapter-num" aria-hidden="true">1</span><p class="cat-kicker">CHAPITRE 1 · INSTALLER</p><h2 class="cat-headline">Installez la suite sur votre machine.</h2><p class="cat-lede">Une commande pour la plupart des systèmes. Choisissez celui que vous utilisez déjà ; chaque chemin mène aux mêmes quatre commandes.</p><span class="tut-mins">Environ 5 minutes</span></div><section class="newsroom docs-split" id="pipx"><div class="cat-section-head"><p class="cat-kicker">PIPX</p><h3 class="cat-headline">Une commande dans votre terminal.</h3><p class="cat-lede">pipx isole la suite dans son propre environnement, loin de vos projets.</p></div><div class="story-why"><ul class="story-why-list"><li><strong>1 · Vérifiez les prérequis.</strong> Python 3.10 ou plus récent et pipx (<code>python3 -m pip install --user pipx</code>).</li><li><strong>2 · Installez.</strong> Depuis n’importe quel dossier :</li></ul></div><div class="docs-code-col"><pre class="highlight language-bash"><code class="language-bash" data-lang="bash">pipx install example-toolkit</code></pre></div><div class="story-why"><ul class="story-why-list"><li><strong>3 · Vérifiez.</strong> <code>extk --version</code> affiche la version et <code>extk --help</code> liste les quatre commandes.</li></ul></div></section><section class="newsroom docs-cardlist" id="other"><div class="cat-section-head"><p class="cat-kicker">AUTRES SYSTÈMES</p><h3 class="cat-headline">Conteneurs, serveurs de laboratoire et le reste.</h3><p class="cat-lede">La suite est une simple commande, sans service à lancer.</p></div><div class="story-why"><ul class="story-why-list"><li><strong>Conteneur.</strong> Lancez <code>docker run --rm -v $PWD:/data example/toolkit check /data/fichier.csv</code> (un nom d’image d’exemple).</li><li><strong>Serveur partagé.</strong> Installez-la une fois par utilisateur avec pipx ; rien à configurer pour tout le système.</li><li><strong>Hors ligne.</strong> Une fois installée, la suite ne fait aucun appel réseau : elle fonctionne sur une machine isolée.</li></ul></div></section><div class="tut-chapter-head" id="chapter-2"><span class="tut-chapter-num" aria-hidden="true">2</span><p class="cat-kicker">CHAPITRE 2 · PREMIER CONTRÔLE</p><h2 class="cat-headline">Vérifiez votre premier fichier.</h2><p class="cat-lede">Une commande lit le fichier, le compare à un schéma et affiche ce qu’elle a trouvé.</p><span class="tut-mins">Environ 5 minutes</span></div><section class="newsroom docs-split" id="first-check"><div class="cat-section-head"><p class="cat-kicker">VÉRIFIER</p><h3 class="cat-headline">Indiquez-lui un fichier.</h3><p class="cat-lede">Sans schéma, la suite en déduit un à partir des cent premières lignes.</p></div><div class="story-why"><ul class="story-why-list"><li><strong>1 · Lancez le contrôle.</strong> Depuis le dossier qui contient vos données :</li></ul></div><div class="docs-code-col"><pre class="highlight language-bash"><code class="language-bash" data-lang="bash">extk check enquete.csv
+312 lignes lues · 2 problèmes trouvés
+rapport écrit dans enquete.report.md</code></pre></div><div class="story-why"><ul class="story-why-list"><li><strong>2 · Lisez la synthèse.</strong> Chaque problème indique sa ligne, sa colonne et un code d’erreur.</li><li><strong>3 · Demandez une explication.</strong> <code>extk explain E104</code> décrit l’erreur et la façon de la corriger.</li></ul></div></section><div class="tut-chapter-head" id="chapter-3"><span class="tut-chapter-num" aria-hidden="true">3</span><p class="cat-kicker">CHAPITRE 3 · RAPPORTS</p><h2 class="cat-headline">Remettez un rapport avec les données.</h2><p class="cat-lede">Le rapport est en Markdown : un encadrant le lit sans rien exécuter.</p><span class="tut-mins">Environ 5 minutes</span></div><section class="newsroom docs-cardlist docs-cards-3" id="report"><div class="cat-section-head"><p class="cat-kicker">LE RAPPORT</p><h3 class="cat-headline">Ce que contient le rapport.</h3></div><div class="story-why"><ul class="story-why-list"><li><strong>Synthèse.</strong> Lignes lues, problèmes trouvés et schéma utilisé.</li><li><strong>Problèmes.</strong> Une ligne par problème, avec sa ligne, sa colonne et son code.</li><li><strong>Provenance.</strong> La version de la suite et la date d’exécution, pour votre section méthodes.</li></ul></div></section></div></div>
 
-<section class="setup-finale" aria-labelledby="toolkit-docs-next">
-<p class="setup-finale-eyebrow">Ensuite</p>
-<h2 id="toolkit-docs-next" class="setup-finale-headline">Consulter chaque commande.</h2>
-<p class="setup-finale-lede">La référence liste chaque commande et ses options.</p>
-<p class="setup-finale-cta"><a class="pill" href="/fr/boite-a-outils-reference/index.html">Ouvrir la référence</a></p>
-</section>
+<section class="setup-finale" aria-labelledby="finale-heading"><p class="setup-finale-eyebrow">LOGICIEL LIBRE · MIT · PRODUIT D’EXEMPLE</p><h3 id="finale-heading" class="setup-finale-headline">Retour à la boîte à outils.</h3><p class="setup-finale-lede">Quatre commandes, un rapport, aucun envoi.</p><p class="setup-finale-cta"><a href="/fr/boite-a-outils/index.html">Découvrir la boîte à outils <span aria-hidden="true">›</span></a> · <a href="/fr/boite-a-outils-reference/index.html">Référence des commandes <span aria-hidden="true">›</span></a></p></section>

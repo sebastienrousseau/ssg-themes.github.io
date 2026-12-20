@@ -4,7 +4,7 @@
 # figure here is fictional; replace them with your own.
 
 title: "Articles: essays and notes, newest first | Academic"
-name: "Articles: essays and notes"
+name: 'Articles'
 subtitle: "Essays and notes, newest first."
 description: "Essays and notes by Nora Valcourt on writing about software and standards, newest first: one featured story above an archive grid of cards."
 layout: "articles"
@@ -140,64 +140,27 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
+listing_eyebrow: 'Feed'
+listing_meta: 'Page 1 of 1 · <span id="listing-count">6</span> visible'
+crumb_section_label: 'Insights'
+crumb_section_url: '/library/index.html'
+crumb_label: 'Articles'
+crumb_url: '/articles/index.html'
 ---
 
-<section class="newsroom">
+<div class="listing-filters" role="search" aria-label="Filter articles"><label>Category<select data-filter-target="category" name="category"><option value="">All categories</option><option value="writing">Writing in public</option><option value="standards">Standards & specifications</option><option value="software">Research software</option><option value="methods">Research methods</option><option value="teaching">Teaching & talks</option></select></label><label>Year<select data-filter-target="year" name="year"><option value="">All years</option><option value="2026">2026</option><option value="2025">2025</option></select></label></div>
 
-<header class="newsroom-section-head"><p class="newsroom-kicker">FEATURED</p><h2>Latest story</h2></header>
-
-<article class="newsroom-featured">
-<a class="newsroom-featured-media" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public: a year of open drafts, early readers and slower, better research" aria-label="Notes on writing in public: a year of open drafts, early readers and slower, better research">
-<img alt="Layered mountain ridges fading into haze." src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1200.webp" loading="eager" fetchpriority="high" decoding="async" width="800" height="800" />
-</a>
-<div class="newsroom-featured-body">
-<span class="newsroom-eyebrow">Writing · Practice</span>
-<h3><a href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public: a year of open drafts, early readers and slower, better research">Notes on writing in public: a year of open drafts, early readers and slower, better research</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time> · Nora Valcourt</p>
-<p>Why a short, dated note with its sources often does more than a long essay.</p>
-<p><a class="pill ghost" href="/2026-05-11-notes-on-writing-in-public/index.html" title="Notes on writing in public: a year of open drafts, early readers and slower, better research">Read the full story</a></p>
-</div>
-</article>
-
-<header class="newsroom-section-head"><p class="newsroom-kicker">ARCHIVE</p><h2>All articles</h2></header>
-
-<div class="newsroom-grid">
-
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="/research/index.html" title="Research" aria-label="Research">
-<img alt="Abstract sample photograph." src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Research · Papers</span>
-<h3><a href="/research/index.html" title="Research">Research</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time> · Nora Valcourt</p>
-<p class="newsroom-excerpt">Papers and reports, with a plain-language summary for each.</p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="/speaking/index.html" title="Speaking" aria-label="Speaking">
-<img alt="Abstract sample photograph." src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Talks · Events</span>
-<h3><a href="/speaking/index.html" title="Speaking">Speaking</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time> · Nora Valcourt</p>
-<p class="newsroom-excerpt">Talk topics and formats, with slides and notes after each event.</p>
-</div>
-</article>
-
-<article class="newsroom-card">
-<a class="newsroom-card-media" href="/projects/index.html" title="Projects" aria-label="Projects">
-<img alt="Abstract sample photograph." src="https://cloudcdn.pro/stocks/images/matheus-natan-3297593-640.webp" loading="lazy" decoding="async" width="600" height="600" />
-</a>
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Projects · Open source</span>
-<h3><a href="/projects/index.html" title="Projects">Projects</a></h3>
-<p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time> · Nora Valcourt</p>
-<p class="newsroom-excerpt">Small open-source tools, documented so others can pick them up.</p>
-</div>
-</article>
-
-</div>
+<section class="tag-landing-list" aria-label="Article cards">
+<article class="tag-landing-card tag-landing-card--ft" data-year="2026" data-category="writing"><a class="card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" tabindex="-1" aria-label="Notes on writing in public: a year of open drafts"><img src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-640.webp" alt="Layered mountain ridges fading into haze." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Writing in public</p><h2><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public: a year of open drafts</a></h2><time datetime="2026-05-11" class="card-date">2026-05-11</time><p class="card-excerpt">Why a short, dated note with its sources often does more than a long essay.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2026" data-category="standards methods"><a class="card-media" href="/2026-04-20-reading-a-standard-without-getting-lost/index.html" tabindex="-1" aria-label="Reading a standard without getting lost"><img src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" alt="A city grid seen from above at night." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Standards & specifications</p><h2><a href="/2026-04-20-reading-a-standard-without-getting-lost/index.html">Reading a standard without getting lost</a></h2><time datetime="2026-04-20" class="card-date">2026-04-20</time><p class="card-excerpt">A half-day method for turning one specification into a checklist you can test against.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2026" data-category="software"><a class="card-media" href="/2026-03-16-writing-down-what-a-system-does/index.html" tabindex="-1" aria-label="Writing down what a system really does"><img src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" alt="A building facade of blue glass windows." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Research software</p><h2><a href="/2026-03-16-writing-down-what-a-system-does/index.html">Writing down what a system really does</a></h2><time datetime="2026-03-16" class="card-date">2026-03-16</time><p class="card-excerpt">Describe behaviour so a reviewer can check the claim against the code.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2026" data-category="methods"><a class="card-media" href="/research/index.html" tabindex="-1" aria-label="Research: papers, preprints and working notes"><img src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-640.webp" alt="A quiet landscape at dusk." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Research</p><h2><a href="/research/index.html">Research: papers, preprints and working notes</a></h2><time datetime="2026-02-09" class="card-date">2026-02-09</time><p class="card-excerpt">Papers, preprints and working notes in progress, each with its data and code.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2025" data-category="teaching"><a class="card-media" href="/speaking/index.html" tabindex="-1" aria-label="Speaking: talks, panels and workshops"><img src="https://cloudcdn.pro/stocks/images/alan-w-ScSbXg86z2U-unsplash-640.webp" alt="An open landscape under a wide sky." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Talks</p><h2><a href="/speaking/index.html">Speaking: talks, panels and workshops</a></h2><time datetime="2025-11-17" class="card-date">2025-11-17</time><p class="card-excerpt">Talks, panels and workshops from the past year, with slides and recordings where they exist.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2025" data-category="software"><a class="card-media" href="/case-studies/index.html" tabindex="-1" aria-label="Case studies: projects from question to result"><img src="https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg-640.webp" alt="Abstract light trails on a dark background." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Case studies</p><h2><a href="/case-studies/index.html">Case studies: projects from question to result</a></h2><time datetime="2025-09-22" class="card-date">2025-09-22</time><p class="card-excerpt">Sample projects told from the first question to the published result.</p></div></article>
 </section>
+
+<p class="listing-empty" role="status">No articles match the current filters.</p>
+
+<nav class="page-nav" aria-label="Pagination"><span class="page-nav-pages"><span class="page-nav-num is-current" aria-current="page">1</span></span></nav>

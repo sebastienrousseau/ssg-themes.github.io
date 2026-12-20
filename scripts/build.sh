@@ -152,6 +152,18 @@ PAGE_REDIRECTS=(
   payments/languages:payments
 )
 
+# Academic offered landing pages in 33 more languages until 2026-12-20;
+# the gallery now ships English and French only, so each language's old
+# home (and its French-edition twin) sends readers to the edition home.
+for academic_locale in ar bn cs de el es fa fil ha he hi hu id it ja ko mr ms \
+  nl pl pt-br ro ru sv ta te th tr uk vi yo zh-hans zh-hant; do
+  PAGE_REDIRECTS+=(
+    "academic/${academic_locale}:academic"
+    "academic/fr/${academic_locale}:academic/fr"
+  )
+done
+unset academic_locale
+
 # A noindex stub at public/<old>/ that sends readers to public/<new>/,
 # built by emit_theme_stub so it carries the site's one CSP and the
 # destination's social metadata. A page of a retired theme that moved to

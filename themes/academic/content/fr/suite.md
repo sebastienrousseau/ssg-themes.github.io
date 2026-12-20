@@ -3,10 +3,10 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Logiciel libre : projets et documentation | Academic"
+title: "Logiciel libre : projets et documentation | Academic"
 name: "Logiciels de recherche et logiciel libre"
 subtitle: "Les projets et leur documentation."
-description: "Le portail libre de Nora Valcourt : Example Toolkit avec sa documentation, sa référence et ses recettes, puis le catalogue de tous les projets."
+description: "Le portail libre de Nora Valcourt : Example Toolkit avec sa documentation, sa référence et ses recettes, puis le catalogue de tous les projets."
 layout: "page"
 permalink: "https://example.com/fr/suite/"
 url: "https://example.com/academic/fr/suite/"
@@ -33,14 +33,14 @@ banner_height: "1187"
 atom_link: "https://example.com/fr/suite/rss.xml"
 item_guid: "https://example.com/fr/suite/rss.xml"
 item_link: "https://example.com/fr/suite/rss.xml"
-item_title: "Logiciel libre : projets et documentation | Academic"
-item_description: "Le portail libre de Nora Valcourt : Example Toolkit avec sa documentation, sa référence et ses recettes, puis le catalogue de tous les projets."
+item_title: "Logiciel libre : projets et documentation | Academic"
+item_description: "Le portail libre de Nora Valcourt : Example Toolkit avec sa documentation, sa référence et ses recettes, puis le catalogue de tous les projets."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Logiciel libre"
-twitter_title: "Logiciel libre : projets et documentation | Academic"
-twitter_description: "Le portail libre de Nora Valcourt : Example Toolkit avec sa documentation, sa référence et ses recettes, puis le catalogue de tous les projets."
+twitter_title: "Logiciel libre : projets et documentation | Academic"
+twitter_description: "Le portail libre de Nora Valcourt : Example Toolkit avec sa documentation, sa référence et ses recettes, puis le catalogue de tous les projets."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Photographie abstraite d'un immeuble de verre sur un ciel bleu."
 twitter_url: "https://example.com/fr/suite/"
@@ -88,7 +88,7 @@ social_4_label: "Vidéo"
 social_4_alt: "Vidéo"
 social_4_icon: "youtube-black.svg"
 newsletter_action: "https://example.com/newsletter"
-newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
+newsletter_label: "Des notes occasionnelles sur l'écriture, la recherche et les conférences. Pas de spam ; désinscription à tout moment."
 newsletter_placeholder: "vous@example.com"
 footer_disclosure: "Site personnel. Les opinions exprimées n'engagent que moi."
 signatures_url: "/trust/index.html"
@@ -130,7 +130,7 @@ twitter_creator: ""
 twitter_site: ""
 author_twitter: ""
 author_location: "Remote"
-thanks: "Thanks for reading!"
+thanks: "Merci de votre lecture !"
 site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
 site_components: "Static Site Generator, Academic theme"
 site_software: "Static Site Generator, Rust"
@@ -143,7 +143,7 @@ en_current: ''
 fr_current: ' aria-current="true"'
 home_url: '/fr/index.html'
 ui_primary_nav: 'Navigation principale'
-nav_menu: '<ul class="ap-menu"><li class="has-sub"><a href="/fr/bibliotheque/index.html">Analyses</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Afficher le sous-menu Analyses"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-insights" class="ap-sub"><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Publications et rapports</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/sujets/index.html">Parcourir par sujet</a></li></ul></li><li class="has-sub"><a href="/fr/suite/index.html">Logiciel libre</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Afficher le sous-menu Logiciel libre"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-open-source" class="ap-sub"><li><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></li><li><a href="/fr/boite-a-outils-docs/index.html">Documentation</a></li><li><a href="/fr/boite-a-outils-reference/index.html">Référence de l’API</a></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes d’intégration</a></li><li><a href="/fr/projets/index.html">Projets libres</a></li></ul></li><li class="has-sub"><a href="/fr/speaking/index.html">Conférences</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-speaking" aria-label="Afficher le sous-menu Conférences"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-speaking" class="ap-sub"><li><a href="/fr/speaking/index.html">Prises de parole</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></li><li class="has-sub"><a href="/fr/a-propos/index.html">À propos</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Afficher le sous-menu À propos"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-about" class="ap-sub"><li><a href="/fr/a-propos/index.html">Profil complet</a></li><li><a href="/fr/trust/index.html">Confiance et conformité</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></li></ul>'
+nav_menu: '<ul class="ap-menu"><li class="has-sub"><a href="/fr/sujets/index.html">Sujets</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-topics" aria-label="Afficher le sous-menu Sujets"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-topics" class="ap-sub"><li><a href="/fr/sujets/index.html#writing">Écrire en public</a></li><li><a href="/fr/sujets/index.html#methods">Méthodes de recherche</a></li><li><a href="/fr/sujets/index.html#software">Logiciels de recherche</a></li><li><a href="/fr/sujets/index.html#standards">Normes et spécifications</a></li><li><a href="/fr/sujets/index.html#teaching">Enseignement et conférences</a></li><li class="ap-sub-divider"><a href="/fr/playlists/index.html">Playlists</a></li><li><a href="/fr/sujets/index.html">Tous les sujets</a></li></ul></li><li class="has-sub"><a href="/fr/bibliotheque/index.html">Analyses</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-insights" aria-label="Afficher le sous-menu Analyses"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-insights" class="ap-sub"><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/publications/index.html">Publications</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li></ul></li><li class="has-sub"><a href="/fr/suite/index.html">Logiciel libre</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-open-source" aria-label="Afficher le sous-menu Logiciel libre"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-open-source" class="ap-sub"><li class="ap-feat"><span class="ap-feat-badge">À la une</span><a class="ap-feat-title" href="/fr/boite-a-outils/index.html">Example Toolkit</a><span class="ap-feat-desc">De petits outils, documentés pour que d’autres puissent les reprendre.</span><span class="ap-feat-links"><a href="/fr/boite-a-outils-docs/index.html">Docs</a> <a href="/fr/boite-a-outils-reference/index.html">API</a></span></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes</a></li><li><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></li><li><a href="/fr/trust/index.html">Confiance</a></li><li><a href="/fr/projets/index.html">Tous les projets</a></li></ul></li><li class="has-sub"><a href="/fr/a-propos/index.html">À propos</a><button type="button" class="ap-sub-toggle" aria-expanded="false" aria-controls="sub-about" aria-label="Afficher le sous-menu À propos"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg></button><ul id="sub-about" class="ap-sub"><li><a href="/fr/a-propos/index.html">Biographie</a></li><li><a href="/fr/editorial/index.html">Charte éditoriale</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></li></ul>'
 ui_theme_light: 'Thème clair'
 ui_theme_dark: 'Thème sombre'
 ui_theme_system: 'Système'
@@ -157,60 +157,24 @@ ui_subscribe: 'S’abonner'
 ui_social_links: 'Réseaux sociaux'
 footer_disclosure_link: '<a href="/fr/editorial/index.html#conflicts">Politique de transparence</a>'
 footer_legal_links: '<a href="/fr/editorial/index.html">Principes éditoriaux</a> · <a href="/fr/accessibilite/index.html">Accessibilité</a> · <a href="/fr/confidentialite/index.html">Confidentialité</a> · <a href="/fr/conditions/index.html">Conditions</a> ·'
-ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
-ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
+ui_carbon_title: 'Hébergé sur une énergie 100 % renouvelable (Cloudflare), estimation selon le modèle Sustainable Web Design v4'
+ui_carbon: 'Carbone : ~0,04 g/visite · hébergement vert'
 ui_signatures_title: 'Chaque article daté est signé avec Sigstore. Vérifiez que les octets correspondent à la publication'
 ui_signatures: 'Vérifier les signatures'
-footer_cols: '<div class="cols"><div><h2 class="ap-foot-title">Academic</h2><ul><li><a href="/fr/a-propos/index.html">À propos</a></li><li><a href="/fr/contact/index.html">Contact</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li></ul></div><div><h2 class="ap-foot-title">Écrits</h2><ul><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/sujets/index.html">Sujets</a></li><li><a href="/fr/etiquettes/index.html">Étiquettes</a></li><li><a href="/rss.xml">RSS</a></li></ul></div><div><h2 class="ap-foot-title">Travaux</h2><ul><li><a href="/fr/projets/index.html">Projets</a></li><li><a href="/fr/boite-a-outils/index.html">Toolkit</a></li><li><a href="/fr/trust/index.html">Confiance</a></li></ul></div><div><h2 class="ap-foot-title">Ailleurs</h2><ul><li><a href="https://example.com/social" target="_blank" rel="noopener noreferrer">Réseaux sociaux</a></li><li><a href="https://example.com/network" target="_blank" rel="noopener noreferrer">Réseau</a></li><li><a href="https://example.com/blog" target="_blank" rel="noopener noreferrer">Blog</a></li><li><a href="https://example.com/video" target="_blank" rel="noopener noreferrer">Vidéo</a></li><li><a href="/fr/playlists/index.html">Listes de lecture</a></li></ul></div></div>'
+footer_cols: '<div class="cols"><div><h2 class="ap-foot-title">Sujets</h2><ul><li><a href="/fr/sujets/index.html#writing">Écrire en public</a></li><li><a href="/fr/sujets/index.html#methods">Méthodes de recherche</a></li><li><a href="/fr/sujets/index.html#software">Logiciels de recherche</a></li><li><a href="/fr/sujets/index.html#standards">Normes et spécifications</a></li><li><a href="/fr/sujets/index.html#teaching">Enseignement et conférences</a></li><li><a href="/fr/playlists/index.html">Playlists</a></li><li><a href="/fr/sujets/index.html">Tous les sujets</a></li></ul></div><div><h2 class="ap-foot-title">Analyses</h2><ul><li><a href="/fr/articles/index.html">Articles</a></li><li><a href="/fr/recherche/index.html">Recherche</a></li><li><a href="/fr/publications/index.html">Publications</a></li><li><a href="/fr/etudes-de-cas/index.html">Études de cas</a></li><li><a href="/fr/speaking/index.html">Conférences</a></li><li><a href="/fr/etiquettes/index.html">Étiquettes</a></li></ul></div><div><h2 class="ap-foot-title">Logiciel libre</h2><ul><li><a href="/fr/boite-a-outils/index.html">Toolkit</a></li><li><a href="/fr/boite-a-outils-docs/index.html">Docs</a></li><li><a href="/fr/boite-a-outils-reference/index.html">API</a></li><li><a href="/fr/boite-a-outils-recettes/index.html">Recettes</a></li><li><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></li><li><a href="/fr/trust/index.html">Confiance</a></li><li><a href="/fr/projets/index.html">Tous les projets</a></li></ul></div><div><h2 class="ap-foot-title">À propos</h2><ul><li><a href="/fr/a-propos/index.html">Biographie</a></li><li><a href="/fr/editorial/index.html">Charte éditoriale</a></li><li><a href="/fr/contact/index.html">Contact</a></li></ul></div></div>'
+announce_badge: 'Nouveau :'
+announce_text: 'Lire le guide d’Example Toolkit'
+announce_url: '/fr/boite-a-outils-docs/index.html'
+ui_announcement: 'Annonce'
+ui_rss: 'Flux RSS'
+ui_breadcrumb: 'Fil d’Ariane'
+ui_home: 'Accueil'
+ui_topics: 'Sujets'
+rss_url: '/fr/rss.xml'
+product_tagline: 'De petits outils, documentés pour que d’autres puissent les reprendre.'
+crumb_section_label: 'Logiciel libre'
+crumb_section_url: '/fr/suite/index.html'
+crumb_url: '/fr/suite/index.html'
 ---
-Le logiciel de recherche fait partie de la recherche. Chaque outil présenté ici s’accompagne des pages dont une nouvelle venue a besoin : ce qu’il fait, comment démarrer, chaque commande et des recettes commentées. Example Toolkit est un exemple fictif qui montre l’ensemble.
 
-<section class="newsroom suite-hub">
-<header class="newsroom-section-head"><p class="newsroom-kicker">PORTAIL</p><h2>Logiciels de recherche</h2></header>
-<div class="newsroom-grid newsroom-grid-tight">
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Boîte à outils</span>
-<h3><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></h3>
-<p class="newsroom-excerpt">Un outil en ligne de commande d’exemple qui valide, convertit et décrit des fichiers de données de recherche.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Docs</span>
-<h3><a href="/fr/boite-a-outils-docs/index.html">Documentation</a></h3>
-<p class="newsroom-excerpt">L’installer et lancer une première vérification en trois étapes.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Référence</span>
-<h3><a href="/fr/boite-a-outils-reference/index.html">Référence des commandes</a></h3>
-<p class="newsroom-excerpt">Chaque commande et chaque option, avec ce qu’elle renvoie.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Recettes</span>
-<h3><a href="/fr/boite-a-outils-recettes/index.html">Recettes</a></h3>
-<p class="newsroom-excerpt">De courts exemples commentés pour les tâches les plus demandées.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Catalogue</span>
-<h3><a href="/fr/projets/index.html">Tous les projets</a></h3>
-<p class="newsroom-excerpt">Chaque projet libre du site, une page par projet.</p>
-</div>
-</article>
-<article class="newsroom-card">
-<div class="newsroom-card-body">
-<span class="newsroom-eyebrow">Étude de cas</span>
-<h3><a href="/fr/projets-a-la-une/index.html">Projet à la une</a></h3>
-<p class="newsroom-excerpt">Comment un outil de thèse a été documenté pour la personne qui le reprendra.</p>
-</div>
-</article>
-</div>
-</section>
-
-Chaque projet est publié sous une licence libre indiquée sur sa page. Questions et correctifs sont bienvenus depuis la [page de contact](/fr/contact/index.html).
+<section class="newsroom suite-hub"><header class="newsroom-section-head"><p class="newsroom-kicker">LA SUITE</p><h2>Des logiciels pour une recherche soignée.</h2></header><div class="books-shelf"><article class="book book-no-cover"><div class="book-body"><p class="book-eyebrow">PRODUIT PHARE · OUTILS EN LIGNE DE COMMANDE</p><h2 class="book-title"><a href="/fr/boite-a-outils/index.html">Example Toolkit</a></h2><p class="book-meta">Des contrôles pour chaque fichier de recherche, avant son partage.</p><p class="book-meta book-meta-faint">MIT &middot ; 4 commandes &middot ; Hors ligne &middot ; Produit d’exemple</p><p class="book-excerpt">Demandez un contrôle. Obtenez un rapport à archiver. Example Toolkit est une suite fictive d’outils en ligne de commande qui valident des fichiers au regard d’un schéma (<code>extk check</code>), changent de format sans perte (<code>extk convert</code>), expliquent les erreurs en clair (<code>extk explain</code>) et écrivent un rapport lisible par un encadrant (<code>extk report</code>).</p><p class="book-actions"><a class="pill primary no-chev" href="/fr/boite-a-outils/index.html">Découvrir la boîte à outils</a> <a class="pill ghost no-chev" href="/fr/boite-a-outils-docs/index.html">Documentation</a> <a class="pill ghost no-chev" href="/fr/boite-a-outils-reference/index.html">Référence</a> <a class="pill ghost no-chev" href="/fr/boite-a-outils-recettes/index.html">Recettes</a></p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">QUATRE COMMANDES · UN PARCOURS</p><h2>Chaque étape d’un contrôle, couverte.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">VÉRIFIER · EXPLIQUER</span><h3>Trouver et comprendre.</h3><p class="newsroom-excerpt"><code>extk check</code> liste chaque ligne qui enfreint le schéma ; <code>extk explain</code> dit pourquoi et comment corriger.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">CONVERTIR</span><h3>Changer de format sans risque.</h3><p class="newsroom-excerpt"><code>extk convert</code> écrit du CSV, du JSON ou du Parquet et compare lignes et sommes de contrôle avant de finir.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">RENDRE COMPTE</span><h3>Partager la preuve.</h3><p class="newsroom-excerpt"><code>extk report</code> écrit un rapport Markdown qui accompagne les données.</p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">POURQUOI ÇA MARCHE</p><h2>Pensée pour le laboratoire. Documentée pour la suite.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">LOCALE PAR CONCEPTION</span><h3>Vos données ne sortent pas.</h3><p class="newsroom-excerpt">Chaque commande tourne sur votre machine. Ni compte, ni envoi, ni clé.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">LES RÈGLES D’ABORD</span><h3>Écrites une fois.</h3><p class="newsroom-excerpt">Un schéma lisible par tous décide de ce qui est juste : le résultat ne dépend pas de la personne.</p></div></article><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">PROUVÉE EN PUBLIC</span><h3>Code ouvert, preuves ouvertes.</h3><p class="newsroom-excerpt">Sous licence MIT. Voir l’<a href="/fr/projets-a-la-une/index.html">étude de cas</a> et la <a href="/fr/trust/index.html">page confiance</a>.</p></div></article></div><header class="newsroom-section-head"><p class="newsroom-kicker">LA SUITE</p><h2>De la place pour la suite.</h2></header><div class="newsroom-grid newsroom-grid-tight"><article class="newsroom-card"><div class="newsroom-card-body"><span class="newsroom-eyebrow">AU LABORATOIRE</span><h3>D’autres outils arrivent.</h3><p class="newsroom-excerpt">La suite est conçue pour grandir. Suivez le <a href="/fr/projets/index.html">catalogue des projets</a> pour voir les ajouts.</p></div></article></div></section>

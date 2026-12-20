@@ -4,8 +4,8 @@
 # figure here is fictional; replace them with your own.
 
 title: "About Nora Valcourt: research, writing and talks"
-name: "About Nora Valcourt"
-subtitle: "Researcher, writer and occasional speaker."
+name: "Nora Valcourt"
+subtitle: "Independent researcher in research software, open standards and technical writing."
 description: "About the sample person behind this profile: what Nora Valcourt works on, how they write and where to find their papers, talks and projects."
 layout: "about"
 permalink: "https://example.com/about/"
@@ -139,12 +139,15 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 
 <section class="proof-rail" aria-label="At a glance" data-reveal>
-  <div class="kpi-cell"><span class="kpi-cell-value">10</span><span class="kpi-cell-label">Years writing</span></div>
-  <div class="kpi-cell"><span class="kpi-cell-value">12</span><span class="kpi-cell-label">Talks given</span></div>
-  <div class="kpi-cell"><span class="kpi-cell-value">6</span><span class="kpi-cell-label">Papers</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">12+</span><span class="kpi-cell-label">Years in research and writing (sample)</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">48</span><span class="kpi-cell-label">Dated research notes (sample)</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">6</span><span class="kpi-cell-label">Papers and reports (sample)</span></div>
+  <div class="kpi-cell"><span class="kpi-cell-value">14</span><span class="kpi-cell-label">Talks and workshops (sample)</span></div>
 </section>
 
 <section class="narrative-section" aria-labelledby="about-work" data-reveal>
@@ -153,14 +156,49 @@ fr_current: ''
       <p class="narrative-eyebrow">The work</p>
       <h2 id="about-work" class="narrative-head">Software that has to be correct, explained plainly.</h2>
       <div class="narrative-body">
-        <p>Nora Valcourt is a fictional independent researcher. This page shows the about layout: a narrative section, a portrait, a second section and an onward grid.</p>
-        <p>Replace this copy with your own story: what you work on, for whom, and why it matters.</p>
+        <p>Nora Valcourt is a fictional independent researcher, created to show this theme. Her work sits where research software, open standards and technical writing meet: describing what a system really does, so that a reviewer can check the claim.</p>
+        <p>She writes dated research notes, publishes short reports with their sources, and teaches small groups how to read a specification without getting lost. Replace this copy with your own story: what you work on, for whom, and why it matters.</p>
       </div>
-      <a class="pill" href="/articles/index.html">Read the articles ›</a>
+      <a class="pill" href="/case-studies/index.html">See the case studies ›</a>
     </div>
     <figure class="narrative-visual">
-      <img src="https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp" alt="Portrait-format abstract photograph used as a sample portrait." width="480" height="480" loading="eager" fetchpriority="high" decoding="async" />
+      <img src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-640.webp" alt="Sample portrait: a researcher smiling beside a whiteboard covered in notes." width="480" height="480" loading="eager" fetchpriority="high" decoding="async" />
     </figure>
+  </div>
+</section>
+
+<section class="story-cta" aria-labelledby="about-career" data-reveal>
+  <header class="story-head">
+    <p class="story-eyebrow">Career</p>
+    <h2 id="about-career" class="story-title">Twelve years between the lab, the library and the classroom.</h2>
+    <p>Every organisation below is fictional. The cards show how a researcher can list roles, dates and one line of outcome each.</p>
+  </header>
+  <div class="story-grid">
+    <article class="story-card"><span class="story-card-eyebrow">Valcourt Research · 2021–present</span><h3 class="story-card-title">Independent researcher</h3><p class="story-card-body">Runs a one-person practice: research notes, short reports and documentation reviews for research teams.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Northfield University Press · 2018–2021</span><h3 class="story-card-title">Technical editor</h3><p class="story-card-body">Edited methods chapters and software appendices so that each claim pointed to a source or a test.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Open Data Standards Group · 2016–2018</span><h3 class="story-card-title">Working group editor</h3><p class="story-card-body">Kept the minutes, the issue list and the reading guide for a sample data specification.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Harbour Lab · 2014–2016</span><h3 class="story-card-title">Research software engineer</h3><p class="story-card-body">Wrote and documented the analysis tools behind three sample studies.</p></article>
+    <article class="story-card"><span class="story-card-eyebrow">Riverside College · 2012–2014</span><h3 class="story-card-title">Teaching assistant</h3><p class="story-card-body">Ran the weekly lab on reproducible analysis for second-year students.</p></article>
+  </div>
+  <p class="career-earlier">Earlier: library assistant and volunteer documentation writer for small open-source projects (sample).</p>
+</section>
+
+<section class="narrative-section alt" aria-labelledby="about-credentials" data-reveal>
+  <div class="narrative-wrap">
+    <div>
+      <p class="narrative-eyebrow">Credentials</p>
+      <h2 id="about-credentials" class="narrative-head">Education, languages and memberships.</h2>
+      <dl class="author-ids">
+        <dt>Education</dt>
+        <dd>MSc, Information Science (sample)<br />BA, Mathematics (sample)</dd>
+        <dt>Languages</dt>
+        <dd>English (native)<br />French (professional working)</dd>
+        <dt>Memberships</dt>
+        <dd>Member, a technical writing society (sample)<br />Contributor, an open data standards group (sample)</dd>
+        <dt>Training</dt>
+        <dd>Research data management (sample course)<br />Accessible documentation (sample course)</dd>
+      </dl>
+    </div>
   </div>
 </section>
 
@@ -168,26 +206,81 @@ fr_current: ''
   <div class="narrative-wrap">
     <div>
       <p class="narrative-eyebrow">The research</p>
-      <h2 id="about-research" class="narrative-head">Every article dated, sourced and reviewed.</h2>
+      <h2 id="about-research" class="narrative-head">Every note dated, sourced and reviewed.</h2>
       <div class="narrative-body">
-        <p>Research notes carry their sources and a last-reviewed date, so a reader can tell how current each one is.</p>
+        <p>Research notes carry their sources and a last-reviewed date, so a reader can tell how current each one is. Longer reports collect those notes into one argument, with a plain-language summary at the top.</p>
       </div>
       <a class="pill" href="/research/index.html">Browse the research ›</a>
     </div>
     <figure class="narrative-visual">
-      <img src="https://cloudcdn.pro/stocks/images/maxim-hopman-fiXLQXAhCfk-640.webp" alt="Abstract light pattern." width="480" height="480" loading="lazy" decoding="async" />
+      <img src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" alt="Handwritten equations on a sheet of paper." width="480" height="480" loading="lazy" decoding="async" />
     </figure>
   </div>
 </section>
 
-<section class="story-cta" aria-labelledby="about-onward" data-reveal>
-  <header class="story-head">
-    <p class="story-eyebrow">Elsewhere</p>
-    <h2 id="about-onward" class="story-title">Three places to start.</h2>
-  </header>
-  <div class="story-grid">
-    <a class="story-card" href="/articles/index.html"><span class="story-card-eyebrow">Writing</span><h3 class="story-card-title">Articles</h3><p class="story-card-body">Essays and notes, newest first.</p><span class="story-card-link">Open</span></a>
-    <a class="story-card" href="/speaking/index.html"><span class="story-card-eyebrow">Talks</span><h3 class="story-card-title">Speaking</h3><p class="story-card-body">Topics, formats and past events.</p><span class="story-card-link">Open</span></a>
-    <a class="story-card" href="/contact/index.html"><span class="story-card-eyebrow">Contact</span><h3 class="story-card-title">Get in touch</h3><p class="story-card-body">A short note with some context helps.</p><span class="story-card-link">Open</span></a>
+<section class="narrative-section" aria-labelledby="about-output" data-reveal>
+  <div class="narrative-wrap">
+    <div>
+      <p class="narrative-eyebrow">The output</p>
+      <h2 id="about-output" class="narrative-head">Small tools, documented for their next maintainer.</h2>
+      <div class="narrative-body">
+        <p>The software on this site is written for research and documented so that someone else can run it on their first day: a getting-started page, a reference built from the code and a few worked recipes.</p>
+      </div>
+      <a class="pill" href="/projects/index.html">See the projects ›</a>
+    </div>
+    <figure class="narrative-visual">
+      <img src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" alt="Source code on a dark editor screen." width="480" height="480" loading="lazy" decoding="async" />
+    </figure>
   </div>
 </section>
+
+<section class="about-brand-rail" aria-label="Sample organisations Nora has worked with" data-reveal>
+  <p class="about-brand-rail-label">Worked with (sample)</p>
+  <div class="brands">
+    <span class="brand-chip">Northfield University Press</span>
+    <span class="brand-chip">Open Data Standards Group</span>
+    <span class="brand-chip">Harbour Lab</span>
+    <span class="brand-chip">Riverside College</span>
+  </div>
+</section>
+
+<section class="narrative-section alt" aria-labelledby="about-speaking" data-reveal>
+  <div class="narrative-wrap">
+    <div>
+      <p class="narrative-eyebrow">Speaking and events</p>
+      <h2 id="about-speaking" class="narrative-head">Talks, workshops and guest lectures.</h2>
+      <div class="narrative-body">
+        <p>Short talks on documenting software behaviour, half-day workshops on reading standards, and guest lectures for university courses. Every abstract and format is on the speaking page.</p>
+      </div>
+      <a class="pill" href="/speaking/index.html">See the talks ›</a>
+    </div>
+    <figure class="narrative-visual">
+      <img src="https://cloudcdn.pro/stocks/images/nicolas-lysandrou-kDRYBXWFRTI-640.webp" alt="Visitors in a bright hall under a glass roof." width="480" height="480" loading="lazy" decoding="async" />
+    </figure>
+  </div>
+</section>
+
+<section class="story-cta" aria-labelledby="about-next" data-reveal>
+  <header class="story-head">
+    <p class="story-eyebrow">Where to next</p>
+    <h2 id="about-next" class="story-title">Three places to start.</h2>
+  </header>
+  <div class="story-grid">
+    <a class="story-card" href="/library/index.html"><span class="story-card-eyebrow">Read</span><h3 class="story-card-title">Insights</h3><p class="story-card-body">Articles, papers, case studies and talks in one place.</p><span class="story-card-link">Browse</span></a>
+    <a class="story-card" href="/topics/index.html"><span class="story-card-eyebrow">Explore</span><h3 class="story-card-title">Topics</h3><p class="story-card-body">Five subjects, from writing in public to teaching.</p><span class="story-card-link">Explore</span></a>
+    <a class="story-card" href="/contact/index.html"><span class="story-card-eyebrow">Contact</span><h3 class="story-card-title">Get in touch</h3><p class="story-card-body">Research, reviews or a talk: a short note with some context helps.</p><span class="story-card-link">Start</span></a>
+  </div>
+</section>
+
+<details class="about-identifiers">
+  <summary>Identifiers and reuse</summary>
+  <dl class="author-ids">
+    <dt>ORCID iD</dt>
+    <dd>0000-0000-0000-0000 (placeholder)</dd>
+    <dt>Projects</dt>
+    <dd><a href="/projects/index.html">All projects on this site</a></dd>
+    <dt>Editorial policy</dt>
+    <dd><a href="/editorial/index.html">How articles are sourced and reviewed</a></dd>
+  </dl>
+  <p>The identifiers above are placeholders. Replace them with your own ORCID iD, code host and profiles, and say under which licence others may reuse your writing.</p>
+</details>

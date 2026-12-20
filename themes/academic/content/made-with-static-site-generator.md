@@ -139,7 +139,11 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
+
+<img alt="The Static Site Generator banner" src="https://cloudcdn.pro/clients/static-site-generator/v1/banners/banner-static-site-generator.svg" width="2128" height="628" class="w-50 p-3 me-3 float-end" decoding="async" fetchpriority="high" />
 
 ## How this site is built
 

@@ -3,11 +3,15 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Papers have moved to Research | Academic"
-name: "Papers have moved to Research"
-subtitle: "This page has moved."
-description: "Nora Valcourt's papers, white papers and research notes now live together on the Research page, each with a short summary."
+title: "Papers: reports and research notes | Academic"
+name: "Papers"
+subtitle: "Reports and research notes, each with a plain-language summary."
+description: "Every paper, report and research note by Nora Valcourt in one list, newest first, each with a plain-language summary and its sources."
 layout: "page"
+crumb_label: "Papers"
+crumb_url: "/papers/index.html"
+crumb_section_url: "/library/index.html"
+crumb_section_label: "Insights"
 permalink: "https://example.com/papers/"
 url: "https://example.com/academic/papers/"
 id: "https://example.com/papers/"
@@ -33,14 +37,14 @@ banner_height: "1187"
 atom_link: "https://example.com/papers/rss.xml"
 item_guid: "https://example.com/papers/rss.xml"
 item_link: "https://example.com/papers/rss.xml"
-item_title: "Papers have moved to Research | Academic"
-item_description: "Nora Valcourt's papers, white papers and research notes now live together on the Research page, each with a short summary."
+item_title: "Papers: reports and research notes | Academic"
+item_description: "Every paper, report and research note by Nora Valcourt in one list, newest first, each with a plain-language summary and its sources."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Papers"
-twitter_title: "Papers have moved to Research | Academic"
-twitter_description: "Nora Valcourt's papers, white papers and research notes now live together on the Research page, each with a short summary."
+twitter_title: "Papers: reports and research notes | Academic"
+twitter_description: "Every paper, report and research note by Nora Valcourt in one list, newest first, each with a plain-language summary and its sources."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
 twitter_url: "https://example.com/papers/"
@@ -139,12 +143,53 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 
-<section class="ap-section page-moved">
-
-<p>Papers, white papers and research notes now live together in <a href="/research/index.html">Research</a>.</p>
-
-<p class="link-row"><a href="/research/index.html">Go to Research &#8250;</a></p>
-
+<section class="newsroom papers">
+<p class="cat-lede">Every paper, report and research note in one list, newest first. Each one has a plain-language summary and its sources. All four are fictional samples for the Academic theme.</p>
+<div class="books-shelf">
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">SAMPLE REPORT · RESEARCH SOFTWARE</p>
+<h2 class="book-title"><a href="/research/index.html">Writing Down What a System Does: Behavioural Documentation for Research Software</a></h2>
+<p class="book-meta"><time datetime="2026-03-02">March 2026</time> &middot; Sample publisher</p>
+<p class="book-meta book-meta-faint">English · PDF · 24 pages · Sample file</p>
+<p class="book-excerpt">What to write down about a tool’s behaviour, where to keep it and how a reviewer checks each claim against the code.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/research/index.html">Read the summary</a> <a class="pill ghost no-chev" href="/case-studies/index.html">See the case study</a></p>
+</div>
+</article>
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">SAMPLE NOTE · OPEN STANDARDS</p>
+<h2 class="book-title"><a href="/topics/index.html#standards">Reading a Standard Without Getting Lost: A Checklist Method</a></h2>
+<p class="book-meta"><time datetime="2026-01-19">January 2026</time> &middot; Self-published</p>
+<p class="book-meta book-meta-faint">English · HTML · 12 minutes · Free to read</p>
+<p class="book-excerpt">Turning a specification into a checklist a team can test against, with one passing and one failing example per requirement.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/topics/index.html#standards">Read the note</a> <a class="pill ghost no-chev" href="/speaking/index.html">The workshop</a></p>
+</div>
+</article>
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">SAMPLE NOTE · RESEARCH METHODS</p>
+<h2 class="book-title"><a href="/topics/index.html#methods">Small Notes, Long Records: Dated Notes as a Research Method</a></h2>
+<p class="book-meta"><time datetime="2025-11-10">November 2025</time> &middot; Self-published</p>
+<p class="book-meta book-meta-faint">English · HTML · 9 minutes · Free to read</p>
+<p class="book-excerpt">How short, dated notes with their sources add up to a record that a group can search years later.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/topics/index.html#methods">Read the note</a> <a class="pill ghost no-chev" href="/topics/index.html#methods">Research methods</a></p>
+</div>
+</article>
+<article class="book book-no-cover">
+<div class="book-body">
+<p class="book-eyebrow">SAMPLE REPORT · TEACHING</p>
+<h2 class="book-title"><a href="/topics/index.html#teaching">Teaching Reproducible Analysis in One Term</a></h2>
+<p class="book-meta"><time datetime="2025-06-30">June 2025</time> &middot; Sample college press</p>
+<p class="book-meta book-meta-faint">English · PDF · 18 pages · Sample file</p>
+<p class="book-excerpt">A ten-week lab course from first commit to a fully rerunnable report, with three graded exercises.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/topics/index.html#teaching">Read the summary</a> <a class="pill ghost no-chev" href="/topics/index.html#teaching">Teaching and talks</a></p>
+</div>
+</article>
+</div>
+<p class="link-row"><a href="/research/index.html">Recent research notes on the Research page ›</a></p>
 </section>

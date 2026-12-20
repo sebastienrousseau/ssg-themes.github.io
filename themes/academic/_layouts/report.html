@@ -1,12 +1,25 @@
 {{#extends "base"}}
+{{#block "styles"}}      /* Rail icons are beonux line glyphs: stroked, never filled. */
+      .action-rail svg.bx,.share-rail svg.bx{fill:none;stroke:currentColor;width:18px;height:18px}
+      .action-rail span{white-space:nowrap}
+      /* 44px targets (WCAG 2.5.5) for the article furniture's links. */
+      .crumbs a{min-width:44px;justify-content:center}
+      .related-media img,.author-card img,.ap-hero .article-author img{object-fit:cover}
+      .ap-hero .article-tag,.ap-hero .article-author,.byline-strap a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+      /* Page styles sit in the legacy layer; the design system pads these
+         rows unlayered, so only !important brings 44px links back to 44px rows. */
+      .article-toc ol>li{padding-block:0!important;margin-block:0!important}
+      .article-toc li>a,.cluster-links-list a,.article-sources-list a,.report-article .ref-list a{display:inline-flex;align-items:center;min-height:44px}
+{{/block}}
 {{#block "main"}}
-        <section class="ap-hero">
-      <h1>{{title}}</h1>
-      <p class="sub">{{subtitle}}</p>
+{{> partials/crumbs}}        <section class="ap-hero">
+      {{#if eyebrow}}<p class="eyebrow">{{eyebrow}}</p>{{/if}}<h1>{{title}}</h1>
+      <p class="sub{{#if author_name}} deck{{/if}}">{{subtitle}}</p>
+      {{#if article_tags}}<nav class="article-tags" aria-label="{{#if ui_topics}}{{ui_topics}}{{else}}Topics{{/if}}">{{!article_tags}}</nav>{{/if}}{{#if author_name}}<div class="article-meta"><a href="{{#if author_url}}{{author_url}}{{else}}/about/index.html{{/if}}" class="article-author" rel="author"><img alt="{{author_image_alt}}" src="{{author_image}}" width="36" height="36" loading="lazy" decoding="async" /><span>{{author_name}}</span></a> <span aria-hidden="true">·</span> <time datetime="{{published_iso}}" class="meta-pub">{{published_label}}</time> <span aria-hidden="true">·</span> <span class="meta-read">{{read_time}}</span></div>{{/if}}
     </section>
-
+{{#if article_banner}}<figure class="article-banner"><img src="{{banner}}" alt="{{banner_alt}}" width="{{banner_width}}" height="{{banner_height}}" fetchpriority="high" decoding="async" /></figure>{{/if}}
     <main id="main" class="content ap-section">
-      <div class="wrap report-wrap"><article class="report-article">{{!content}}</article></div>
+      <div class="wrap report-wrap">{{!report_rails}}<article class="report-article">{{!content}}</article>{{!report_after}}</div>
     </main>
 
 <!-- gen-layouts:footer-start -->

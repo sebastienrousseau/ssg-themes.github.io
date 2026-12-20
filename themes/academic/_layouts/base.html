@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta itemprop="datePublished" content="{{item_pub_date}}" id="date" />
     <meta itemprop="dateModified" content="{{last_build_date}}" id="last-modified" />
-    <title>{{title}}</title>
+    <title>{{#if seo_title}}{{seo_title}}{{else}}{{title}}{{/if}}</title>
 
     {{primary}}
     {{opengraph}}
@@ -15,7 +15,7 @@
     <!-- Strict security headers. The headers below that can be set via
          <meta http-equiv> are emitted here; HSTS / COOP / COEP / CORP /
          X-Frame-Options must come from the CDN (Cloudflare Transform
-         Rules — see DEPLOY.md for the canonical configuration). -->
+         Rules: see DEPLOY.md for the canonical configuration). -->
     <meta http-equiv="Permissions-Policy" content="accelerometer=(), ambient-light-sensor=(), attribution-reporting=(), autoplay=(self), battery=(), browsing-topics=(), camera=(), display-capture=(), document-domain=(), encrypted-media=(), execution-while-not-rendered=(), execution-while-out-of-viewport=(), fullscreen=(self), geolocation=(), gyroscope=(), hid=(), identity-credentials-get=(), idle-detection=(), interest-cohort=(), join-ad-interest-group=(), keyboard-map=(), local-fonts=(), magnetometer=(), microphone=(), midi=(), otp-credentials=(), payment=(), picture-in-picture=(self), publickey-credentials-create=(), publickey-credentials-get=(), run-ad-auction=(), screen-wake-lock=(), serial=(), speaker-selection=(), sync-xhr=(), unload=(), usb=(), web-share=(), window-management=(), xr-spatial-tracking=()" />
     <meta http-equiv="X-Content-Type-Options" content="nosniff" />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -41,13 +41,13 @@
         img-src 'self' data: blob: https://cloudcdn.pro {{csp_img_src}};
         style-src 'self' {{csp_style_src}};
         font-src 'self' {{csp_font_src}};
-        media-src 'self' {{csp_media_src}};" />
+        media-src 'self' https://cloudcdn.pro {{csp_media_src}};" />
 
     {{microsoft}}
     {{twitter}}
 
     <!-- Banner image stays in frontmatter for og:image / Twitter Card use,
-         but no longer preloaded — report / page / link layouts never render
+         but no longer preloaded: report / page / link layouts never render
          it above the fold so the preload triggered a console warning on
          every dated article. -->
 {{#block "head_extra"}}{{/block}}    <link rel="canonical" href="{{url}}" />
@@ -66,9 +66,9 @@
          Lighthouse-simulated Slow-4G has been pinning LCP at ~5.6s; the
          observed (real-network) LCP is 165 ms. This hint pulls the
          synthetic LCP in line with the observed value. -->
-    <link rel="preload" as="image" href="{{portrait_url}}" imagesrcset="{{portrait_url}} 192w, {{portrait_url_large}} 288w" imagesizes="96px" fetchpriority="high">
+    {{#if portrait_small}}<link rel="preload" as="image" href="{{portrait_small}}" imagesrcset="{{portrait_small}} 320w, {{portrait_large}} 640w" imagesizes="(max-width: 60em) 80px, 256px" fetchpriority="high">{{/if}}
     <meta name="theme-color" content="#fbfbfd" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#0b1118" media="(prefers-color-scheme: dark)" />
     <meta name="color-scheme" content="light dark" />
 {{#if sample_query_1}}    <meta property="asi:sampleQuery" content="{{sample_query_1}}" />
 {{/if}}{{#if sample_query_2}}    <meta property="asi:sampleQuery" content="{{sample_query_2}}" />
@@ -89,16 +89,27 @@
     <a class="skip skip-link" href="#main">Skip to main content</a>
     <div class="ap-progress" aria-hidden="true"></div>
 
+    {{#if announce_text}}<aside class="ap-announce" aria-label="{{#if ui_announcement}}{{ui_announcement}}{{else}}Announcement{{/if}}"><div class="wrap"><a class="ap-announce-link" href="{{announce_url}}"><span class="ap-announce-badge">{{#if announce_badge}}{{announce_badge}}{{else}}New:{{/if}}</span> <span class="ap-announce-text">{{announce_text}}</span> <span aria-hidden="true">→</span></a></div></aside>{{/if}}
 {{> header}}{{#block "main"}}
     <!-- gen-layouts:hero-start -->
-    <section class="feat feat-hero" aria-labelledby="hero-headline">
-      <div class="wrap feat-hero-grid">
-        <div class="feat-hero-copy">
-          <img class="hero-portrait" src="{{portrait_url}}" srcset="{{portrait_url}} 192w, {{portrait_url_large}} 288w" sizes="96px" alt="{{image_alt}}" width="96" height="96" loading="eager" fetchpriority="high" decoding="async" />
-          <p class="feat-credentials">{{!hero_credentials}}</p>
+    <!-- The whole profile page is the main landmark, H1 first: the skip link,
+         screen readers, search engines and Reader View all start at the
+         headline. The intro is a <header> inside .home-content, the subtree
+         Reader View extracts; the story wrappers use display: contents, so
+         the grid still places the intro beside the profile card.
+         "section-content" marks link-rich blocks as content for Reader View
+         (Readability weighs class names); it carries no styles. -->
+    <main id="main" class="prose profile-home-shell">
+      <div class="profile-home-main profile-home-story">
+        <div class="home-content">
+        <section class="home-intro feat feat-hero" aria-labelledby="hero-headline">
+      <div class="wrap feat-hero-grid section-content">
+        <div class="feat-hero-copy section-content">
+          {{#if hero_kicker}}<p class="profile-hero-kicker">{{hero_kicker}}</p>{{/if}}
           <h1 id="hero-headline" class="feat-headline center" itemprop="headline">{{hero_headline}}</h1>
-          <p class="feat-sub center">{{hero_sub}}</p>
-          <div class="feat-cta">
+          <p class="profile-intro-summary">{{hero_sub}}</p>
+          <p class="feat-credentials">{{!hero_credentials}}</p>
+          <div class="feat-cta profile-intro-actions">
             <a class="pill" href="{{#if hero_cta_url}}{{hero_cta_url}}{{else}}/articles/index.html{{/if}}">{{#if hero_cta_label}}{{hero_cta_label}}{{else}}Read latest research{{/if}}</a>
             <a class="pill ghost" href="{{#if contact_url}}{{contact_url}}{{else}}/contact/index.html{{/if}}">{{#if ui_get_in_touch}}{{ui_get_in_touch}}{{else}}Get in touch{{/if}}</a>
           </div>
@@ -114,24 +125,22 @@
           <p class="hero-clock-caption">{{hero_clock_caption}}</p>
         </div>
       </div>
-    </section>
-
-    <main id="main" class="prose">
-      <div class="home-content">{{!content}}</div>
-    </main>
+        </section>
+{{!content}}
+        </div>
 
     <aside class="feat dark feat-finale feat-with-bg" aria-labelledby="finale-headline">
-      <img class="feat-bg" src="{{promo_banner}}" alt="{{promo_banner_alt}}" loading="lazy" decoding="async" width="1600" height="600" />
+      <img class="feat-bg" src="{{promo_banner}}" alt="{{promo_banner_alt}}" loading="lazy" decoding="async" width="{{promo_banner_width}}" height="{{promo_banner_height}}" />
       <div class="wrap">
         <p class="feat-eyebrow">{{#if ui_get_in_touch}}{{ui_get_in_touch}}{{else}}Get in touch{{/if}}</p>
         <h2 id="finale-headline" class="feat-headline center">{{promo_banner_title}}</h2>
         <p class="feat-sub center">{{promo_banner_sub}}</p>
         <div class="feat-cta">
           <a class="pill" href="{{#if contact_url}}{{contact_url}}{{else}}/contact/index.html{{/if}}">{{#if ui_get_in_touch}}{{ui_get_in_touch}}{{else}}Get in touch{{/if}}</a>
-          <a class="feat-secondary-link" href="{{promo_secondary_url}}" target="_blank" rel="noopener noreferrer">{{promo_secondary_label}} ›</a>
+          <a class="feat-secondary-link" href="{{promo_secondary_url}}" target="_blank" rel="noopener noreferrer"><span class="link-label">{{promo_secondary_label}}</span> <span class="link-arrow" aria-hidden="true">›</span></a>
         </div>
         {{#if ai_summary_query}}<div class="finale-ai-verify">
-          <p class="finale-ai-kicker">AI Due Diligence · ChatGPT · Claude · Perplexity</p>
+          <p class="finale-ai-kicker">{{#if ui_ai_kicker}}{{ui_ai_kicker}}{{else}}AI Due Diligence · ChatGPT · Claude · Perplexity{{/if}}</p>
           <div class="finale-ai-pills">
             <a class="finale-ai-pill" href="https://chatgpt.com/?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 11L9 14.25L5.5 17.5"/><path d="M11.5 17.5L15.5 17.5"/><g fill="currentColor" stroke="none"><path d="M17.6 9C17.6 9.5 18 9.9 18.5 9.9C19 9.9 19.4 9.5 19.4 9C19.4 8.5 19 8.1 18.5 8.1C18 8.1 17.6 8.5 17.6 9Z"/></g></svg><span>ChatGPT</span></a>
             <a class="finale-ai-pill" href="https://claude.ai/new?q={{ai_summary_query}}" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 11L9 14.25L5.5 17.5"/><path d="M11.5 17.5L15.5 17.5"/><g fill="currentColor" stroke="none"><path d="M17.6 9C17.6 9.5 18 9.9 18.5 9.9C19 9.9 19.4 9.5 19.4 9C19.4 8.5 19 8.1 18.5 8.1C18 8.1 17.6 8.5 17.6 9Z"/></g></svg><span>Claude</span></a>
@@ -140,8 +149,16 @@
         </div>{{/if}}
       </div>
     </aside>
+      </div>
+      <aside class="profile-home-sidebar" aria-label="{{#if ui_profile}}{{ui_profile}}{{else}}Profile{{/if}}">
+        <img src="{{image}}" {{#if portrait_small}}srcset="{{portrait_small}} 320w, {{portrait_large}} 640w" sizes="(max-width: 60em) 80px, 256px"{{/if}} alt="{{image_alt}}" width="288" height="288" loading="eager" decoding="async" />
+        <h2>{{#if profile_name}}{{profile_name}}{{else}}{{name}}{{/if}}</h2>
+        <p>{{subtitle}}</p>
+        <p class="profile-home-location">{{author_location}}</p>
+      </aside>
+    </main>
 
-    <button type="button" class="ap-totop" aria-label="Back to top" hidden>
+    <button type="button" class="ap-totop" aria-label="{{#if ui_back_to_top}}{{ui_back_to_top}}{{else}}Back to top{{/if}}" hidden>
       <svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16.5 14L12 9.5L7.5 14"/></svg>
     </button>
 

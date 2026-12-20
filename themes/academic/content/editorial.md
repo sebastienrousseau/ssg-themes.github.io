@@ -5,7 +5,7 @@
 
 title: "Editorial standards: sources, corrections | Academic"
 name: "Editorial standards"
-subtitle: "Sourcing, corrections and conflicts of interest."
+subtitle: 'Sourcing, corrections, writing tools and conflicts. In force on every article on this site.'
 description: "How Nora Valcourt's site handles sourcing, corrections and conflicts of interest: claims cite sources, and fixes carry a dated note."
 layout: "page"
 permalink: "https://example.com/editorial/"
@@ -139,16 +139,65 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
+
+## How this desk works
+
+This page is the working editorial policy for every essay, paper summary and talk note Nora Valcourt publishes here. It covers both editions, English and French, and stays in force until a dated revision below replaces it. Every article links back to it from its footer.
 
 ## Sourcing
 
-Claims point to their sources. Where a source is a person, they are named only with their consent.
+Each claim an argument rests on points to a source a reader can open. When several kinds of source exist, Nora prefers them in this order:
 
-<h2 id="corrections">Corrections</h2>
+1. **Primary research**: the peer-reviewed paper, the preprint with its version number, or the dataset itself.
+2. **Standards and specifications**: the published text of the standard, quoted by section, not a summary of it.
+3. **Official records**: minutes, filings and reports from the body that holds the record.
+4. **Interviews**: a person is named only with their consent, and the quote is read back to them before publication.
+5. **Secondary writing**: books, reviews and press coverage, cited as commentary and never as the only evidence.
 
-Mistakes are corrected in place, with a dated note at the end of the page.
+Every reference carries a stable link and the date it was checked. A link that has since broken is replaced by an archived copy rather than removed.
+
+<h2 id="corrections">Corrections policy</h2>
+
+A factual error is corrected as soon as it is confirmed, usually within two working days of the report.
+
+- The fix is made in place, and a dated correction note is added to the foot of the page.
+- A correction that changes a conclusion, a figure or a recommendation is also listed in the log below.
+- Spelling, formatting and broken-link repairs are fixed quietly and are not logged as corrections.
+
+To report an error, use the [contact page](/contact/index.html) and name the page and the sentence in question.
+
+### Corrections log
+
+Site-wide corrections, newest first. Corrections to a single article are also noted on that article.
+
+- **2026-05-11**: The sample article on writing in public gave a workshop length of three hours; the session runs for half a day. The figure is corrected on the page.
+- **2026-03-02**: A reading-list entry pointed to a retracted preprint. It now cites the published version and says why the link changed.
+
+## Use of writing tools
+
+Every essay is drafted and revised by the author. Spelling and grammar checkers are used on every page, and code examples are run before they are published. No paragraph is published that the author has not written or rewritten, and every citation is opened and read before it is cited.
 
 <h2 id="conflicts">Conflicts of interest</h2>
 
-This is a personal site. Views are the author's own, and any relevant interest is disclosed on the page it affects.
+This is a personal site. The views on it are the author's own and do not speak for any employer, funder or event organiser. When a page discusses a project, publisher or organisation the author has worked with or been paid by, the page says so in its first paragraph.
+
+## Who answers for what
+
+| Question | Who answers | Where |
+| --- | --- | --- |
+| A factual error | The author | [Contact page](/contact/index.html) |
+| Reuse of an article | The author | [Terms of use](/terms/index.html) |
+| Personal data | The author, as controller | [Privacy notice](/privacy/index.html) |
+| A barrier to access | The author | [Accessibility statement](/accessibility/index.html) |
+
+## Republishing an article
+
+Articles may be quoted at any length with a link to the original page. To republish one in full, write first: the answer is usually yes, with a credit line and the canonical link.
+
+## Revision history
+
+- **2026-05-11**: Writing-tools section and the table of responsibilities added.
+- **2026-01-15**: First version of this policy.

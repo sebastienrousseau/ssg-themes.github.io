@@ -3,11 +3,12 @@
 # Sample content for the Academic theme (MIT). Every name, address and
 # figure here is fictional; replace them with your own.
 
-title: "Topics: writing, research and projects | Academic"
+title: "Topics: five subjects, from writing to teaching | Academic"
 name: "Topics: everything by subject"
 subtitle: "Everything, grouped by subject."
-description: "Nora Valcourt's work grouped by subject: notes and essays on writing, reports and papers, and tools with their documentation."
+description: "Nora Valcourt's work grouped into five subjects: writing in public, research methods, research software, standards and teaching."
 layout: "page"
+page_no_hero: "true"
 permalink: "https://example.com/topics/"
 url: "https://example.com/academic/topics/"
 id: "https://example.com/topics/"
@@ -33,14 +34,14 @@ banner_height: "1187"
 atom_link: "https://example.com/topics/rss.xml"
 item_guid: "https://example.com/topics/rss.xml"
 item_link: "https://example.com/topics/rss.xml"
-item_title: "Topics: writing, research and projects | Academic"
-item_description: "Nora Valcourt's work grouped by subject: notes and essays on writing, reports and papers, and tools with their documentation."
+item_title: "Topics: five subjects, from writing to teaching | Academic"
+item_description: "Nora Valcourt's work grouped into five subjects: writing in public, research methods, research software, standards and teaching."
 item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
 apple-mobile-web-app-title: "Topics"
-twitter_title: "Topics: writing, research and projects | Academic"
-twitter_description: "Nora Valcourt's work grouped by subject: notes and essays on writing, reports and papers, and tools with their documentation."
+twitter_title: "Topics: five subjects, from writing to teaching | Academic"
+twitter_description: "Nora Valcourt's work grouped into five subjects: writing in public, research methods, research software, standards and teaching."
 twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
 twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
 twitter_url: "https://example.com/topics/"
@@ -139,23 +140,61 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
-Readers often arrive with a question rather than a title. The subjects below group every piece on the site, so you can follow one thread from a short note to a full paper.
 
-## Writing in public
+<section class="newsroom topic-hub">
+<nav aria-label="Breadcrumb" class="topic-breadcrumb"><a href="/index.html">Home</a> &middot; <span aria-current="page">Topics</span></nav>
+<header class="newsroom-section-head topic-hub-head" data-reveal>
+<p class="newsroom-kicker">SUBJECTS</p>
+<h1>Topics</h1>
+<p class="topic-lede">Readers often arrive with a question rather than a title. The five subjects below group every piece on the site, so you can follow one thread from a short note to a full paper.</p>
+<p class="topic-glossary">Looking for one word rather than a subject? The <a href="/tags/index.html">tags page</a> lists the fixed vocabulary each article is filed under.</p>
+<nav class="topic-chips" aria-label="Jump to a subject"><a class="topic-chip" href="#writing">Writing in public</a><a class="topic-chip" href="#methods">Research methods</a><a class="topic-chip" href="#software">Research software</a><a class="topic-chip" href="#standards">Standards and specifications</a><a class="topic-chip" href="#teaching">Teaching and talks</a></nav>
+</header>
 
-How to publish work in progress: dated notes, early readers and corrections made in the open. Start with [Notes on writing in public](/2026-05-11-notes-on-writing-in-public/index.html), then the [editorial standards](/editorial/index.html) that govern every article.
+<section class="proof-rail topic-proof" aria-label="Topics at a glance"><div class="kpi-cell"><span class="kpi-cell-value">5</span><span class="kpi-cell-label">Subjects</span></div><div class="kpi-cell"><span class="kpi-cell-value">12</span><span class="kpi-cell-label">Starting points</span></div><div class="kpi-cell"><span class="kpi-cell-value">4</span><span class="kpi-cell-label">Tags</span></div></section>
 
-## Documenting software behaviour
+<section class="topic-pillar" id="writing" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">SUBJECT</p><h2>Writing in public</h2><p class="topic-pillar-lede">How to publish work in progress: dated notes, early readers and corrections made in the open.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" tabindex="-1" aria-label="Notes on writing in public"><img src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">WRITING · ARTICLE</span><h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public</a></h3><p class="newsroom-excerpt">A year of open drafts, and what changed when every note carried a date.</p><p class="newsroom-meta">Start here</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/editorial/index.html" tabindex="-1" aria-label="Editorial standards"><img src="https://cloudcdn.pro/stocks/images/chris-brignola-X2CxUXFqKcM-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">WRITING · POLICY</span><h3><a href="/editorial/index.html">Editorial standards</a></h3><p class="newsroom-excerpt">How every article is sourced, dated, reviewed and corrected.</p><p class="newsroom-meta">Policy</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/articles/index.html" tabindex="-1" aria-label="All articles"><img src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">WRITING · ARCHIVE</span><h3><a href="/articles/index.html">All articles</a></h3><p class="newsroom-excerpt">Every essay and note on the site, newest first.</p><p class="newsroom-meta">Archive</p></div></article>
+</div>
+</section>
 
-Describing what a system does so that the description can be checked. The sample report in [Research](/research/index.html) and the [Example Toolkit documentation](/toolkit-docs/index.html) show the method on a real-looking tool.
+<section class="topic-pillar" id="methods" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">SUBJECT</p><h2>Research methods</h2><p class="topic-pillar-lede">Dated lab notes, fixed tags and the weekly review that links every result to its data.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/research/index.html" tabindex="-1" aria-label="Research notes"><img src="https://cloudcdn.pro/stocks/images/ryan-kim-qYbMxJaMIhY-unsplash-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">METHODS · NOTES</span><h3><a href="/research/index.html">Research notes</a></h3><p class="newsroom-excerpt">Short, dated notes with their sources, the raw material of every report.</p><p class="newsroom-meta">6 sample notes</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/case-studies/index.html" tabindex="-1" aria-label="A lab notebook nobody could search"><img src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">METHODS · CASE STUDY</span><h3><a href="/case-studies/index.html">A lab notebook nobody could search</a></h3><p class="newsroom-excerpt">How one group traced every figure in a paper back to its run.</p><p class="newsroom-meta">Case study</p></div></article>
+</div>
+</section>
 
-## Reading and applying standards
+<section class="topic-pillar" id="software" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">SUBJECT</p><h2>Research software</h2><p class="topic-pillar-lede">Small tools written for research and documented for their next maintainer.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/projects/index.html" tabindex="-1" aria-label="Projects"><img src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">SOFTWARE · CATALOGUE</span><h3><a href="/projects/index.html">Projects</a></h3><p class="newsroom-excerpt">Every tool, with its status, licence and documentation.</p><p class="newsroom-meta">Catalogue</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/toolkit-docs/index.html" tabindex="-1" aria-label="Example Toolkit documentation"><img src="https://cloudcdn.pro/stocks/images/rawpixel-com-369782-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">SOFTWARE · DOCS</span><h3><a href="/toolkit-docs/index.html">Example Toolkit documentation</a></h3><p class="newsroom-excerpt">The documentation method applied to a real-looking tool.</p><p class="newsroom-meta">Documentation</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/suite/index.html" tabindex="-1" aria-label="Open-source hub"><img src="https://cloudcdn.pro/stocks/images/alesia-kazantceva-XLm6-fPwK5Q-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">SOFTWARE · OPEN SOURCE</span><h3><a href="/suite/index.html">Open-source hub</a></h3><p class="newsroom-excerpt">The open-source suite behind the tools, in one place.</p><p class="newsroom-meta">Open source</p></div></article>
+</div>
+</section>
 
-Turning a specification into something a team can test against. See the second case study in [Case studies](/case-studies/index.html) and the workshop described on [Speaking](/speaking/index.html).
+<section class="topic-pillar" id="standards" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">SUBJECT</p><h2>Standards and specifications</h2><p class="topic-pillar-lede">Turning a specification into something a team can test against.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/research/index.html" tabindex="-1" aria-label="Reading a standard without getting lost"><img src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">STANDARDS · NOTE</span><h3><a href="/research/index.html">Reading a standard without getting lost</a></h3><p class="newsroom-excerpt">A checklist method with one passing and one failing example per requirement.</p><p class="newsroom-meta">Research note</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/case-studies/index.html" tabindex="-1" aria-label="A standard read three ways"><img src="https://cloudcdn.pro/stocks/images/research-paper-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">STANDARDS · CASE STUDY</span><h3><a href="/case-studies/index.html">A standard read three ways</a></h3><p class="newsroom-excerpt">How three teams turned their disagreements into shared test cases.</p><p class="newsroom-meta">Case study</p></div></article>
+</div>
+</section>
 
-## Research software
-
-Small tools written for research and documented for their next maintainer. Browse the [projects catalogue](/projects/index.html) and the [open-source hub](/suite/index.html).
-
-Looking for one word rather than a subject? The [tags](/tags/index.html) page lists the vocabulary each article is filed under.
+<section class="topic-pillar" id="teaching" data-reveal>
+<header class="topic-pillar-head"><p class="newsroom-kicker">SUBJECT</p><h2>Teaching and talks</h2><p class="topic-pillar-lede">Talks, workshops and guest lectures, and the notes published after each one.</p></header>
+<div class="newsroom-grid">
+<article class="newsroom-card"><a class="newsroom-card-media" href="/speaking/index.html" tabindex="-1" aria-label="Speaking"><img src="https://cloudcdn.pro/stocks/images/nicolas-lysandrou-kDRYBXWFRTI-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">TEACHING · TALKS</span><h3><a href="/speaking/index.html">Speaking</a></h3><p class="newsroom-excerpt">Talk abstracts, formats and how to book a session.</p><p class="newsroom-meta">4 sample talks</p></div></article>
+<article class="newsroom-card"><a class="newsroom-card-media" href="/playlists/index.html" tabindex="-1" aria-label="Playlists"><img src="https://cloudcdn.pro/stocks/images/sarah-dorweiler-x2Tmfd1-SgA-640.webp" alt="" loading="lazy" decoding="async" width="800" height="800" /></a><div class="newsroom-card-body"><span class="newsroom-eyebrow">FOCUS · PLAYLISTS</span><h3><a href="/playlists/index.html">Playlists</a></h3><p class="newsroom-excerpt">Music for preparing a lecture, marking or a long read.</p><p class="newsroom-meta">4 sample playlists</p></div></article>
+</div>
+</section>
+</section>

@@ -8,6 +8,10 @@ name: "Research: papers and reports"
 subtitle: "Papers and reports, each with a short summary."
 description: "Nora Valcourt's papers and reports on documenting software and standards, each with a short summary, plus answers on citing them."
 layout: "papers"
+crumb_label: "Research"
+crumb_url: "/research/index.html"
+crumb_section_url: "/library/index.html"
+crumb_section_label: "Insights"
 permalink: "https://example.com/research/"
 url: "https://example.com/academic/research/"
 id: "https://example.com/research/"
@@ -141,26 +145,88 @@ lang_change: "Change language"
 label_langs: "Language"
 en_current: ' aria-current="true"'
 fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
 ---
 
 <section class="newsroom papers">
 <div class="books-shelf">
 <article class="book book-no-cover">
 <div class="book-body">
-<p class="book-eyebrow">SAMPLE PAPER · REPORT</p>
-<h2 class="book-title"><a href="/2026-05-11-notes-on-writing-in-public/index.html" title="Writing Down What a System Does">Writing Down What a System Does</a></h2>
-<p class="book-meta"><time datetime="2026-01-01">2026</time> &middot; Sample publisher</p>
-<p class="book-excerpt">A short report on documenting software behaviour so that someone else can verify it.</p>
-<p class="book-actions"><a class="pill primary no-chev" href="/2026-05-11-notes-on-writing-in-public/index.html">Read the summary</a></p>
+<p class="book-eyebrow">SAMPLE REPORT · RESEARCH SOFTWARE</p>
+<h2 class="book-title"><a href="/2026-05-11-notes-on-writing-in-public/index.html" title="Writing Down What a System Does">Writing Down What a System Does: Behavioural Documentation for Research Software</a></h2>
+<p class="book-meta"><time datetime="2026-03-02">March 2026</time> &middot; Sample publisher</p>
+<p class="book-meta book-meta-faint">English · PDF · 24 pages · Sample file</p>
+<p class="book-excerpt">A short report on documenting software behaviour so that someone else can verify it: what to write down, where to keep it and how a reviewer checks each claim against the code.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/2026-05-11-notes-on-writing-in-public/index.html">Read the summary</a> <a class="pill ghost no-chev" href="/papers/index.html">All papers</a></p>
 </div>
 </article>
 <article class="book book-no-cover">
 <div class="book-body">
-<p class="book-eyebrow">SAMPLE PAPER · NOTE</p>
-<h2 class="book-title"><a href="/2026-05-11-notes-on-writing-in-public/index.html" title="Small Notes, Long Records">Small Notes, Long Records</a></h2>
-<p class="book-meta"><time datetime="2026-02-01">2026</time> &middot; Self-published</p>
-<p class="book-excerpt">A research note on how dated, sourced notes add up to a useful record over time.</p>
-<p class="book-actions"><a class="pill primary no-chev" href="/2026-05-11-notes-on-writing-in-public/index.html">Read the summary</a></p>
+<p class="book-eyebrow">SAMPLE NOTE · OPEN STANDARDS</p>
+<h2 class="book-title"><a href="/topics/index.html#standards" title="Reading a Standard Without Getting Lost">Reading a Standard Without Getting Lost: A Checklist Method</a></h2>
+<p class="book-meta"><time datetime="2026-01-19">January 2026</time> &middot; Self-published</p>
+<p class="book-meta book-meta-faint">English · HTML · 12 minutes · Free to read</p>
+<p class="book-excerpt">A research note on turning a specification into a checklist a team can test against, with one passing and one failing example for every requirement.</p>
+<p class="book-actions"><a class="pill primary no-chev" href="/topics/index.html#standards">Read the note</a> <a class="pill ghost no-chev" href="/case-studies/index.html">See it applied</a></p>
+</div>
+</article>
+</div>
+
+<header class="newsroom-section-head"><p class="newsroom-kicker">RESEARCH NOTES</p><h2>Recent research and analysis</h2></header>
+<div class="newsroom-grid newsroom-grid-tight">
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" tabindex="-1" aria-label="Notes on writing in public"><img alt="" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">RESEARCH NOTE · WRITING</span>
+<h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public</a></h3>
+<p class="newsroom-meta"><time datetime="2026-05-11">11 May 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Why a dated note with its sources, written on the day, outlasts the polished essay that never ships.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/topics/index.html#methods" tabindex="-1" aria-label="One note per experiment"><img alt="" src="https://cloudcdn.pro/stocks/images/ryan-kim-qYbMxJaMIhY-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">RESEARCH NOTE · METHODS</span>
+<h3><a href="/topics/index.html#methods">One note per experiment</a></h3>
+<p class="newsroom-meta"><time datetime="2026-04-07">7 April 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">A sample method for lab notebooks: one dated entry, a fixed set of tags and a weekly link to the data.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/topics/index.html#software" tabindex="-1" aria-label="A reference built from the code"><img alt="" src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">RESEARCH NOTE · SOFTWARE</span>
+<h3><a href="/topics/index.html#software">A reference built from the code</a></h3>
+<p class="newsroom-meta"><time datetime="2026-03-16">16 March 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">Generating reference pages from source comments, and the three pages that still have to be written by hand.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/topics/index.html#standards" tabindex="-1" aria-label="Dates, times and time zones in data files"><img alt="" src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">RESEARCH NOTE · STANDARDS</span>
+<h3><a href="/topics/index.html#standards">Dates, times and time zones in data files</a></h3>
+<p class="newsroom-meta"><time datetime="2026-02-23">23 February 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">A sample reading of a date and time standard, with the five mistakes that appear most often in shared datasets.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/topics/index.html#teaching" tabindex="-1" aria-label="Teaching reproducible analysis in one term"><img alt="" src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">RESEARCH NOTE · TEACHING</span>
+<h3><a href="/topics/index.html#teaching">Teaching reproducible analysis in one term</a></h3>
+<p class="newsroom-meta"><time datetime="2026-02-02">2 February 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">What a ten-week lab course can cover, and the one habit students keep after it ends.</p>
+</div>
+</article>
+<article class="newsroom-card">
+<a class="newsroom-card-media" href="/topics/index.html#writing" tabindex="-1" aria-label="Corrections made in the open"><img alt="" src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<div class="newsroom-card-body">
+<span class="newsroom-eyebrow">RESEARCH NOTE · WRITING</span>
+<h3><a href="/topics/index.html#writing">Corrections made in the open</a></h3>
+<p class="newsroom-meta"><time datetime="2026-01-12">12 January 2026</time> &middot; Nora Valcourt</p>
+<p class="newsroom-excerpt">How to correct a published note so that readers can see what changed, when and why.</p>
 </div>
 </article>
 </div>
