@@ -55,7 +55,7 @@ export const PAGES = (() => {
     throw new Error(`themes built but never visited by the gate: ${missing.join(', ')}`);
   }
   // Optional explicit filter for targeted local runs, as a comma list of
-  // page paths (AAA_FILTER=/,/fr/,/kinetic/). It narrows the set before the
+  // page paths (AAA_FILTER=/,/fr/,/saas/). It narrows the set before the
   // slice below, so batches still split the filtered pages rather than
   // each re-running all of them. It refuses to run in CI, and every entry
   // must name a discovered page: a typo would otherwise select nothing and

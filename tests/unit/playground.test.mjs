@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
-// The Lapis theme's sample playground checks XML with its own scanner,
+// The API theme's sample playground checks XML with its own scanner,
 // so user input is never parsed into a DOM. Run with `node --test`.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { checkXml } from "../../themes/lapis/assets/playground.js";
+import { checkXml } from "../../themes/api/assets/playground.js";
 
 const fails = (source, code, line, column) => {
   const result = checkXml(source);

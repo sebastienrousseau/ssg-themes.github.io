@@ -1,0 +1,13 @@
+name = "Ecommerce"
+license = "MIT"
+licenselink = "https://opensource.org/license/mit"
+description = "Considered furniture-catalogue theme with room-scale photography and material-led storytelling."
+homepage = "https://themes.static-site-generator.com/ecommerce/"
+demosite = "https://themes.static-site-generator.com/ecommerce/"
+tags = ["marketing", "furniture", "interiors", "accessible", "responsive"]
+features = ["dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "responsive navigation"]
+min_version = "0.0.56"
+
+[author]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

@@ -177,7 +177,7 @@ def audit(root):
         theme = u[len(ORIGIN) + 1:].split("/")[0]
         home = u.rstrip("/") == f"{ORIGIN}/{theme}".rstrip("/")
         # A French edition is more than a /fr/ home page: a theme with one
-        # stub page per language (remit) has no edition to point at.
+        # stub page per language (payments) has no edition to point at.
         fr = f"{ORIGIN}/{theme}/fr/".replace("//fr", "/fr")
         if home and not p.hreflang and sum(x.startswith(fr) for x in pages) > 1:
             add(("E", "hreflang-missing", ""))

@@ -1,0 +1,69 @@
+---
+name: "Kairo"
+short_name: "KA"
+title: "About Kairo | Art-direction portfolio theme"
+description: "The concept, responsive system and inclusive design principles behind the Portfolio creative portfolio theme."
+keywords: "about Portfolio theme, creative portfolio design"
+author: "SSG Theme Suite"
+date: "2026-09-13"
+layout: "page"
+language: "en-GB"
+lang_code: "EN"
+lang_change: "Change language"
+schema: "page"
+changefreq: "yearly"
+copyright_year: "2026"
+form_origin: "https://example.com"
+theme_style: "style-portfolio"
+theme_colour: "#0a0a0a"
+theme-color: "#0a0a0a"
+brand_mark: "K"
+footer_note: "Independent direction for identities, products and digital experiences."
+cta_primary: "Begin a project"
+eyebrow: "About Kairo"
+headline: "Expression with a job to do."
+lead: "Kairo balances portfolio-scale drama with the discipline required for readable, resilient pages."
+ui_projects: "Projects"
+ui_services: "Services"
+ui_primary: "Primary"
+ui_change_colour_theme_system: "Change colour theme: System"
+ui_services_2: "Services"
+ui_selected_work: "Selected work"
+ui_start_a_conversation: "Start a conversation"
+ui_hello_example_com: "hello@example.com"
+ui_made_with_ssg: "Made with SSG"
+ui_language: "Language"
+locale_path: "/portfolio/"
+base_path: "/portfolio/"
+en_current: ' aria-current="true"'
+fr_current: ""
+translation_key: "about"
+label_skip: "Skip to main content"
+label_demo_content: "Demonstration content."
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+label_theme_system: "System"
+label_menu: "Menu"
+label_explore: "Explore"
+nav_about: "About"
+slug_about: "about"
+nav_process: "Process"
+nav_contact: "Contact"
+---
+
+## A portfolio with range
+
+Kairo takes its cue from cinematic art-direction portfolios: giant type,
+cropped geometry and confident negative space. The composition is original, its photographs ship with the theme, and it
+calls no font service or tracking script.
+
+## Drama without exclusion
+
+Text always sits on a solid surface, never directly over decorative gradients.
+The visual layer is hidden from assistive technology, while the information
+hierarchy remains complete in HTML, print, forced colours and without CSS.
+
+## Built to be changed
+
+Replace the fictional projects with your own work, preserve meaningful heading
+order, and give every image an informative alternative when you add media.

@@ -1,0 +1,26 @@
+{
+  "name": "generator",
+  "display_name": "Generator",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Developer Tools",
+  "description": "Site theme for an open-source password generator: a live console with password, Diceware, long-key and honeyword modes, an entropy readout, a terminal demo and an FAQ.",
+  "author": "SSG Theme Suite",
+  "origin": "https://example.com",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/generator/",
+  "demosite": "https://themes.static-site-generator.com/generator/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "science-calculator",
+    "interactive-generator",
+    "print-stylesheet"
+  ],
+  "title": "Generator",
+  "use_case": "Passphrase utility product site",
+  "catalogue_description": "Theme for an open-source password generator: a live console with Diceware and honeyword modes, an entropy readout, a terminal demo and an FAQ."
+}

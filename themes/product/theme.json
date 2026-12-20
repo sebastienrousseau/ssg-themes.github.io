@@ -1,0 +1,21 @@
+{
+  "name": "product",
+  "display_name": "Product",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Marketing",
+  "description": "Performance cycling theme with cinematic type, riding photography and technical detail.",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/product/",
+  "demosite": "https://themes.static-site-generator.com/product/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Road cycling product launch",
+  "catalogue_description": "Performance cycling theme: cinematic type, riding photography, bike ranges and technical detail on what sets each model apart."
+}
