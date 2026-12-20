@@ -13,8 +13,8 @@ locale_path: "/blog/"
 base_path: "/blog/"
 en_current: ' aria-current="true"'
 fr_current: ""
-name: "Stablo"
-short_name: "ST"
+name: "Margelle"
+short_name: "MG"
 tagline: "Stories about making an independent magazine."
 slug_archive: "archive"
 slug_about: "about"
@@ -41,13 +41,13 @@ nf_lead: "The link may be old, or the post may have been renamed. The archive li
 nf_cta: "Back to the blog"
 footer_note: "An editorial magazine theme for Static Site Generator, published under MIT. The stories and contributors are fictional samples."
 copyright: "© 2026 SSG Theme Suite. Licensed under MIT."
-screenshot_alt: "The Stablo home page: a centred wordmark between the page links and the reader controls, and large story cards with section labels, bylines and dates."
+screenshot_alt: "The Margelle home page: a featured story with a large photograph, a grid of the latest stories and topic tiles, under a centred wordmark."
 translation_key: "about"
-title: "About the magazine and its contributors | Stablo"
-description: "Meet the fictional Stablo magazine and see how the theme presents a story: featured cards, topics, author pages, a contents box and a newsletter form."
+title: "About the magazine and its contributors | Margelle"
+description: "Meet the fictional Margelle magazine and see how the theme presents a story: featured cards, topics, author pages, a contents box and a newsletter form."
 keywords: "blog magazine theme, editorial blog, contributors"
 eyebrow: "The magazine"
-headline: "About the Stablo sample magazine"
+headline: "About the Margelle sample magazine"
 lead: "A small independent title about how magazines are made, written to fill an editorial theme with real stories."
 layout: "page"
 label_theme_light: "Light"
@@ -71,8 +71,8 @@ nl_note: "Demo form: it sends nothing until you set your email provider’s addr
 newsletter_action: "https://example.com/subscribe"
 ---
 
-**Stablo** is a fictional independent magazine, and this site is the demo
-that ships with the theme of the same name. It follows the people who make a
+**Margelle** is a fictional independent magazine, and this site is the demo
+that ships with the Blog theme. It follows the people who make a
 small print title: how many copies to order, how to give photographs room,
 and how to publish an issue in two languages. The stories and both
 contributors are invented; replace them with your own.
@@ -100,7 +100,7 @@ with a newsletter form and links to the RSS and Atom feeds.
 ## Built for reading
 
 Story text is set in the system's serif typeface at about 19 pixels, in a
-column of at most 68 characters, so a story reads like a magazine page on a
+column of 60 to 75 characters, so a story reads like a magazine page on a
 phone or a desktop. The theme loads no fonts, scripts or images from other
 sites. The share buttons are ordinary links: nothing is sent to a social
 network until a reader follows one.
@@ -108,6 +108,6 @@ network until a reader follows one.
 ## Checked at build time
 
 Every text colour reaches 7:1 against its background in light and dark
-schemes, and Stablo's borders and focus rings are held to 4.5:1 rather than
+schemes, and the theme's borders and focus rings are held to 4.5:1 rather than
 the 3:1 minimum. A browser test then measures the rendered pages for
 contrast, 44 pixel targets, reflow from 320 pixels and unobscured focus.
