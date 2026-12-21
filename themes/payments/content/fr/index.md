@@ -129,11 +129,11 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <h2 id="proof-heading">Conçu pour être vérifié, pas cru sur parole.</h2>
 <p>Quatre chiffres qu’un tel réseau publierait, chacun accompagné de la source à laquelle il devrait renvoyer.</p>
 </div>
-<dl class="stats">
-<div class="stat" data-reveal><dt>Pays accessibles par une seule connexion</dt><dd>64</dd></div>
-<div class="stat" data-reveal><dt>Devises réglées, chacune avec son heure limite publiée</dt><dd>38</dd></div>
-<div class="stat" data-reveal><dt>Délai médian de l’ordre au crédit en compte</dt><dd>4 <small>min</small></dd></div>
-<div class="stat" data-reveal><dt>Paiements dotés d’un historique complet des statuts</dt><dd>100<small> %</small></dd></div>
+<dl class="stats" data-reveal>
+<div class="stat"><dt>Pays accessibles par une seule connexion</dt><dd>64</dd></div>
+<div class="stat"><dt>Devises réglées, chacune avec son heure limite publiée</dt><dd>38</dd></div>
+<div class="stat"><dt>Délai médian de l’ordre au crédit en compte</dt><dd>4 <small>min</small></dd></div>
+<div class="stat"><dt>Paiements dotés d’un historique complet des statuts</dt><dd>100<small> %</small></dd></div>
 </dl>
 <div class="sample-note"><span class="badge badge-warn">Chiffres fictifs</span><p>Tous les chiffres de cette page sont des exemples fournis avec le thème. Un site réel remplace chacun d’eux par une donnée sourcée, avec un lien vers sa source.</p></div>
 </div>

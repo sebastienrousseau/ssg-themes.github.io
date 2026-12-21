@@ -353,16 +353,6 @@ code, kbd, pre { font-family: var(--font-mono); font-size: 0.9375em; }
   color: var(--stage-ink);
   border-block-end: 1px solid #2d2427;
 }
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .bar {
-    background: rgb(12 10 11 / 0.92);
-    -webkit-backdrop-filter: saturate(1.4) blur(18px);
-    backdrop-filter: saturate(1.4) blur(18px);
-  }
-}
-@media (prefers-reduced-transparency: reduce) {
-  .bar { background: var(--stage-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
 
 /* The first stage band slides up under the translucent bar, so the
    bar always sits on the dark stage, in both schemes. */
@@ -1183,13 +1173,15 @@ footer a,
 @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-38.2%); } }
 
 /* Entrance motion runs only once theme-init.js has removed `no-js`, so
-   the headline and lead are never held at opacity 0 without scripts. */
+   the headline and lead are never held at opacity 0 without scripts.
+   It fills backwards only: once it ends the blocks keep no animated
+   transform, so they stack and measure like the rest of the page. */
 @media (prefers-reduced-motion: no-preference) {
   :root:not(.no-js) .hero-title,
-  :root:not(.no-js) .page-hero .display { animation: lift 0.618s var(--ease) both; }
-  :root:not(.no-js) .hero-media { animation: rise 0.382s 0.1s var(--ease) both; }
-  :root:not(.no-js) .hero-side { animation: rise 0.382s 0.15s var(--ease) both; }
-  :root:not(.no-js) .glow { animation: rise 1s var(--ease) both; }
+  :root:not(.no-js) .page-hero .display { animation: lift 0.618s var(--ease) backwards; }
+  :root:not(.no-js) .hero-media { animation: rise 0.382s 0.1s var(--ease) backwards; }
+  :root:not(.no-js) .hero-side { animation: rise 0.382s 0.15s var(--ease) backwards; }
+  :root:not(.no-js) .glow { animation: rise 1s var(--ease) backwards; }
 
   @supports (animation-timeline: view()) {
     .ticker-track {

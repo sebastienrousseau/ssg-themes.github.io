@@ -87,7 +87,7 @@ label_made_with: "Fait avec Static Site Generator"
       <li class="audience-item"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><h3>Les registres avant l’automatisation</h3><p>Comment les chambres de compensation, les monnaies d’échange et les pistes d’audit fonctionnaient sur les grandes routes commerciales des XIXe et XXe siècles.</p></li>
       <li class="audience-item"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2M8.5 11l1.8 1.8 3.2-3.6"/></svg></span><h3>De petits outils pour tester les règles</h3><p>De petits outils de test qui rejouent des chocs de prix et de trésorerie passés, pour vérifier qu’une personne peut reprendre la main à temps.</p></li>
     </ul>
-    <p class="section-more"><a class="text-link" href="../notes/">Lire les notes publiées <span aria-hidden="true">→</span></a></p>
+    <p class="section-more"><a class="text-link" href="../notes/">Lire les notes publiées</a></p>
   </div>
 </section>
 <section class="content-section" aria-labelledby="sample-heading">

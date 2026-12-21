@@ -465,11 +465,13 @@ button { font: inherit; }
 .fine-print { font-size: var(--step--1); }
 .footer-legal .footer-credit a { color: var(--ink-soft); }
 
-/* ---------- scroll-linked rise: transform only, so contrast never dips ---------- */
+/* ---------- scroll-linked rise: transform only, so contrast never dips.
+   Fill forwards only: an item still below the fold keeps its own place,
+   so it is never drawn outside its list until it is scrolled to. ---------- */
 @keyframes hv-rise { from { transform: translateY(var(--space-s)); } to { transform: none; } }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    .hv-reveal { animation: hv-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+    .hv-reveal { animation: hv-rise linear forwards; animation-timeline: view(); animation-range: entry 0% entry 55%; }
   }
 }
 

@@ -164,7 +164,7 @@
     <!-- gen-layouts:footer-start -->
 {{/block}}    <!-- The announcement is secondary: it follows the page's own copy
          (content first) and opens the footer band. -->
-    {{#if announce_text}}<aside class="ap-announce" aria-label="{{#if ui_announcement}}{{ui_announcement}}{{else}}Announcement{{/if}}"><div class="wrap"><a class="ap-announce-link" href="{{announce_url}}"><span class="ap-announce-badge">{{#if announce_badge}}{{announce_badge}}{{else}}New:{{/if}}</span> <span class="ap-announce-text">{{announce_text}}</span> <span aria-hidden="true">→</span></a></div></aside>{{/if}}
+    {{#if announce_text}}<aside class="ap-announce" aria-label="{{#if ui_announcement}}{{ui_announcement}}{{else}}Announcement{{/if}}"><div class="wrap"><a class="ap-announce-link" href="{{announce_url}}"><span class="ap-announce-badge">{{#if announce_badge}}{{announce_badge}}{{else}}New:{{/if}}</span> <span class="ap-announce-text">{{announce_text}}</span></a></div></aside>{{/if}}
 {{> footer}}{{#block "schema"}}
     <!-- Schema.org structured data -->
     <script type="application/ld+json">

@@ -2374,16 +2374,6 @@ pre.sh-tree { margin: 0; padding: var(--space-xs) var(--space-s); border: 1px so
   .topbar-links::before { content: none; }
 }
 
-/* Translucent masthead: opaque by default; blurred where supported; and
-   opaque again for a reduced-transparency preference (not Baseline, so an
-   override rather than the default). 90% keeps the links above 7:1 even
-   over a white page. */
-@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .topbar { background: rgb(14 12 22 / 90%); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
-}
-@media (prefers-reduced-transparency: reduce) {
-  .topbar { background: var(--topbar-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
 
 @media (max-width: 29.999rem) {
   .sh-tab { padding-inline: var(--space-2xs); }

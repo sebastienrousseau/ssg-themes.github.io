@@ -245,7 +245,9 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .dim-plate { display: grid; gap: 1.25rem; margin: 0; padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: var(--tile-radius); background: var(--surface-soft); }
 .dim-plate figcaption { color: var(--ink-soft); font-size: 0.9375rem; }
 .dim-box { position: relative; width: min(52%, 16rem); aspect-ratio: 1; margin: 2.75rem auto 2.75rem 14%; border: 2px solid var(--ink); border-radius: 6px; background: var(--surface); }
-.dim-box::before { content: ""; position: absolute; inset: -2.2rem -2px auto 1.6rem; height: 2.2rem; border: 2px solid var(--ink); border-block-end: 0; border-radius: 6px 6px 0 0; transform: skewX(-36deg); transform-origin: bottom left; background: var(--bg-soft); }
+/* The lid is an in-flow block pulled above the box (its height and the
+   negative margin cancel), not a positioned layer near the labels. */
+.dim-box::before { content: ""; display: block; margin: -2.2rem -2px 0 1.6rem; height: 2.2rem; border: 2px solid var(--ink); border-block-end: 0; border-radius: 6px 6px 0 0; transform: skewX(-36deg); transform-origin: bottom left; background: var(--bg-soft); }
 .dim-box span { position: absolute; color: var(--ink); font-size: 0.9375rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .dim-tall { width: min(30%, 8rem); aspect-ratio: 26 / 72; margin-inline-start: 30%; }
 .dim-wide { aspect-ratio: 110 / 76; width: min(62%, 20rem); }

@@ -2439,7 +2439,12 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
   text-decoration: underline; text-underline-offset: 0.2em;
 }
 .ap-announce-badge { font-weight: 600; color: var(--link-color); }
-[dir="rtl"] .ap-announce-link span[aria-hidden="true"] { display: inline-block; transform: scaleX(-1); }
+/* The arrow is generated, with empty alternative text: a bare "→" in an
+   element is a run of non-text characters whose contrast axe cannot rule
+   on, and it is decoration either way. */
+.ap-announce-link::after { content: "\2192"; content: "\2192" / ""; }
+[dir="rtl"] .ap-announce-link::after { display: inline-block; transform: scaleX(-1); }
+.spk-arw::before { content: "\2192"; content: "\2192" / ""; }
 
 /* Dropdown extras: a rule before a group, and the Open source featured card. */
 .ap-menu .ap-sub .ap-sub-divider { border-top: 1px solid var(--border); margin-block-start: var(--space-1); padding-block-start: var(--space-1); }
@@ -2476,6 +2481,8 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
 .brands .brand-word {
   display: flex; align-items: center; justify-content: center; text-align: center;
   font-size: var(--fs-small); font-weight: 600; line-height: 1.236; color: #1d1d1f;
+  /* Text, not a logo: no greyscale filter or 92% opacity over its ink. */
+  opacity: 1; filter: none;
 }
 
 /* One type system everywhere: form controls, preformatted code and the

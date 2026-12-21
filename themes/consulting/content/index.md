@@ -115,7 +115,7 @@ hero_note: "Thirty minutes, free of charge. A written scoping note follows withi
         <ul class="offer-scope"><li>A pre-read written for non-specialists</li><li>A two-hour session with your board or committee</li><li>A question list to reuse at every review</li></ul>
       </article>
     </div>
-    <p class="section-more"><a class="text-link" href="services/">Compare scope, timing and fees <span aria-hidden="true">→</span></a></p>
+    <p class="section-more"><a class="text-link" href="services/">Compare scope, timing and fees</a></p>
   </div>
 </section>
 <section class="proof" aria-labelledby="proof-heading">
@@ -143,13 +143,13 @@ hero_note: "Thirty minutes, free of charge. A written scoping note follows withi
         <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6Z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg></span>
         <h3>Reasoning in public</h3>
         <p>Long-form notes set out how I think, so you can test it before you hire.</p>
-        <p><a class="text-link" href="notes/">Read the notes <span aria-hidden="true">→</span></a></p>
+        <p><a class="text-link" href="notes/">Read the notes</a></p>
       </article>
       <article class="proof-tile">
         <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg></span>
         <h3>The method, written down</h3>
         <p>Each step, its output and its timing fit on one page.</p>
-        <p><a class="text-link" href="approach/">See how engagements work <span aria-hidden="true">→</span></a></p>
+        <p><a class="text-link" href="approach/">See how engagements work</a></p>
       </article>
     </div>
     <p class="proof-note">Maren Hollowell is a fictional sample advisor, so this site shows no client names, logos or testimonials. A real practice adds its own, with permission.</p>
@@ -175,7 +175,7 @@ hero_note: "Thirty minutes, free of charge. A written scoping note follows withi
       <p class="section-eyebrow">About</p>
       <h2 id="about-heading" class="section-title">One advisor, start to finish.</h2>
       <p>I began in product control, signing off valuations at month end. Later I trained as an economic historian and studied how clearing houses kept their ledgers honest through earlier waves of automation. I work alone: the person on the introductory call is the person who does the work.</p>
-      <p><a class="text-link" href="about/">Read the full background <span aria-hidden="true">→</span></a></p>
+      <p><a class="text-link" href="about/">Read the full background</a></p>
     </div>
     <dl class="facts">
       <div><dt>Background</dt><dd>Product control, then economic history</dd></div>

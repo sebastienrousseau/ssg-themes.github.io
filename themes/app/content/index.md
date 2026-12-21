@@ -109,7 +109,7 @@ footer_note: "App is a fictional app shown by the App theme. Its prices, version
 <span class="pm-line"><span class="m-label">32</span></span>
 <span class="pm-box pm-wide">Display name</span>
 </div>
-<span class="panel-note"><kbd>M</kbd> Measure · <kbd>⌥</kbd> nearest edge</span>
+<span class="panel-note"><kbd>M</kbd> Measure · <kbd>⌥ Option</kbd> nearest edge</span>
 </div>
 </div>
 </section>
