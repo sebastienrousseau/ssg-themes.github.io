@@ -339,7 +339,9 @@ kbd { display: inline-grid; place-items: center; min-width: 1.5rem; margin: 0; p
 /* Panels */
 .cc-panel { display: grid; align-content: start; gap: 0.9rem; min-width: 0; padding: 1.1rem 1.25rem 1.25rem; border: 1px solid var(--line-soft); border-radius: var(--radius-xl); background: var(--surface); box-shadow: var(--shadow); }
 .cc-panel-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; }
-.cc-panel-head h2 { flex: 0 0 auto; font-size: var(--fs-lg); }
+/* The title may shrink and wrap: at 0 0 auto an English title longer than
+   a 320px panel ran past it. On a wide panel it still takes its full line. */
+.cc-panel-head h2 { flex: 0 1 auto; font-size: var(--fs-lg); }
 .cc-panel-head p { flex: 1 1 14rem; max-width: none; color: var(--ink-soft); font-size: var(--fs-md); }
 /* FAQ panel under the page text: the shared question list on the panel surface. */
 .cc-faq { padding: 1.618rem; }
@@ -490,7 +492,9 @@ th.cc-num .cc-sort { flex-direction: row-reverse; }
 .cc-state > svg { width: 2.5rem; height: 2.5rem; padding: 0.55rem; border-radius: 50%; background: var(--surface-soft); color: var(--ink-soft); }
 .cc-state p { color: var(--ink-soft); }
 .cc-state .cc-state-title { color: var(--ink); font-weight: 650; }
-.cc-state .button { margin-block-start: 0.4rem; }
+/* `.button` keeps to one line; in a narrow empty state a French label
+   ("Ouvrir la page des serveurs") widened the card past a 320px viewport. */
+.cc-state .button { margin-block-start: 0.4rem; max-inline-size: 100%; white-space: normal; text-align: center; }
 .cc-state-error { border-style: solid; border-color: var(--sev-critical); box-shadow: inset 4px 0 0 var(--sev-critical); }
 .cc-state-error > svg { background: var(--sev-critical-soft); color: var(--sev-critical-ink); }
 .cc-state-loading { justify-items: stretch; text-align: start; }

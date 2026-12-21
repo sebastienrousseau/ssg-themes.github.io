@@ -734,7 +734,11 @@ main > .stage:first-child {
   margin-block-end: var(--space-m);
 }
 .section-head h2 {
-  font-size: clamp(var(--step-4), 6vw, var(--step-6));
+  /* Below about 400px the floor follows the viewport: uppercase French
+     "RÉSERVATIONS" at the full --step-4 ran 34px past a 320px viewport on
+     CI's font metrics. `anywhere` breaks only a word that still cannot fit. */
+  font-size: clamp(min(var(--step-4), 10.5vw), 6vw, var(--step-6));
+  overflow-wrap: anywhere;
   font-weight: 800;
   line-height: 0.95;
   letter-spacing: -0.022em;

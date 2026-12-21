@@ -510,6 +510,18 @@
     .site-header .nav-link {
       padding-inline: var(--space-3xs);
     }
+
+    /* The French bar filled the container to within 14px, and on CI's
+       wider font metrics it ran 38px over and wrapped the controls to a
+       second row. Tighter gaps here and the selector's globe-only toggle
+       (below) leave it about 30px to spare on those metrics. */
+    .site-header .site-nav {
+      gap: var(--space-3xs);
+    }
+
+    .site-header .nav-menu {
+      margin-inline-start: var(--space-3xs);
+    }
   }
 
   .brand .theme-mark {
@@ -2791,8 +2803,11 @@ footer a,
 
 /* Phone header: the name, selector, search, theme and menu controls
    share one row. The selector shows its globe only (the code stays in
-   the accessible name), and below 25rem the name is read, not shown. */
-@media (max-width: 30rem) {
+   the accessible name), and below 25rem the name is read, not shown.
+   The full one-row bar from 75rem does the same: in French it fills its
+   container to the pixel on CI's font metrics even with tightened gaps,
+   and the code is the one label the bar can give up without losing it. */
+@media (max-width: 30rem), (min-width: 75rem) {
   .site-header .ap-lang-current {
     position: absolute;
     inline-size: 1px;
@@ -2800,6 +2815,15 @@ footer a,
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+}
+
+/* Globe only on the wide bar: a 44px circle like its neighbours. */
+@media (min-width: 75rem) {
+  .site-header .ap-lang-toggle {
+    inline-size: 44px;
+    justify-content: center;
+    padding-inline: 0;
   }
 }
 

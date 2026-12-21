@@ -1907,6 +1907,13 @@ h1, h2, h3, h4, p, li, dd, dt, figcaption { overflow-wrap: break-word; }
    column instead of the longest word. */
 .hero-copy, .hero-stage, .eyebrow-hero, .hero-lead, .cta-row { min-width: 0; }
 
+/* A call to action never wider than its row. `.btn` keeps to one line, so
+   "Télécharger les fontes hébraïques" ran 55px past a 320px viewport on
+   CI's font metrics. A button alone on its line now wraps its label; one
+   that fits keeps its single line, since a wrapping flex row places items
+   at their full width first. */
+.cta-row .btn { max-inline-size: 100%; white-space: normal; text-align: center; }
+
 /* `overflow-wrap: break-word` stops a long word painting outside its box but
    deliberately does not change the element's min-content size, so a grid
    track sized from that content is still as wide as the longest word —
