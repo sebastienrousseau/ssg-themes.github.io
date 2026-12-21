@@ -385,7 +385,9 @@ kbd { display: inline-grid; place-items: center; min-width: 1.5rem; margin: 0; p
 .cc-chart { display: grid; gap: 0.5rem; }
 .cc-plot { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr); }
 .cc-axis-y { display: flex; flex-direction: column; justify-content: space-between; height: 11rem; padding: 0; list-style: none; }
-.cc-axis-y li { display: flex; align-items: center; height: 0; color: var(--ink-soft); font-size: var(--fs-xs); font-variant-numeric: tabular-nums; }
+/* Each label is one line tall, pulled up by half a line, so its centre
+   sits on its grid line (a zero-height box gave axe nothing to measure). */
+.cc-axis-y li { display: flex; align-items: center; height: 1.25em; margin-block: -0.625em; line-height: 1.25; color: var(--ink-soft); font-size: var(--fs-xs); font-variant-numeric: tabular-nums; }
 .cc-svg { width: 100%; height: 11rem; overflow: visible; }
 .cc-grid-line { stroke: var(--line-soft); stroke-width: 1; }
 .cc-area { fill: var(--accent); fill-opacity: 0.12; }
@@ -429,9 +431,11 @@ kbd { display: inline-grid; place-items: center; min-width: 1.5rem; margin: 0; p
 .cc-list h3 { color: var(--ink-soft); font-size: var(--fs-xs); font-weight: 650; }
 .cc-list ul { display: grid; gap: 0.5rem; padding: 0; list-style: none; }
 .cc-node { position: relative; display: flex; align-items: center; gap: 0.65rem; min-height: 3.25rem; padding: 0.5rem 0.7rem; border: 1px solid var(--line-soft); border-radius: var(--radius-lg); background: var(--surface); }
-.cc-node::after { content: ""; position: absolute; top: 50%; width: 0.7rem; height: 0.7rem; margin-top: -0.35rem; border-radius: 50%; background: var(--sev); box-shadow: 0 0 0 3px var(--surface); }
-.cc-list-in .cc-node::after { inset-inline-end: -0.4rem; }
-.cc-list-out .cc-node::after { inset-inline-start: -0.4rem; }
+/* The connector dot is a real, aria-hidden element: as a positioned
+   ::after it left axe unable to read the score's ground. */
+.cc-node-dot { position: absolute; top: 50%; width: 0.7rem; height: 0.7rem; margin-top: -0.35rem; border-radius: 50%; background: var(--sev); box-shadow: 0 0 0 3px var(--surface); }
+.cc-list-in .cc-node-dot { inset-inline-end: -0.4rem; }
+.cc-list-out .cc-node-dot { inset-inline-start: -0.4rem; }
 .cc-node-icon { display: grid; place-items: center; flex: 0 0 auto; width: 2rem; height: 2rem; border-radius: var(--radius-md); background: var(--surface-soft); color: var(--ink-soft); font-size: var(--fs-xs); font-weight: 700; letter-spacing: 0; }
 .cc-node-text { display: grid; flex: 1 1 auto; min-width: 0; line-height: 1.3; font-size: var(--fs-sm); }
 .cc-node-text b { font-weight: 620; overflow-wrap: anywhere; }
@@ -457,11 +461,15 @@ kbd { display: inline-grid; place-items: center; min-width: 1.5rem; margin: 0; p
    region scrolls, rather than breaking mid-name. */
 .cc-table th, .cc-table td { padding: 0.35rem 0.85rem; border-block-end: 1px solid var(--line-soft); text-align: start; vertical-align: middle; overflow-wrap: normal; word-break: normal; }
 .cc-table td { height: 2.9rem; }
-.cc-table thead th { height: 2.75rem; background: var(--surface-soft); color: var(--ink-soft); font-size: var(--fs-xs); font-weight: 650; white-space: nowrap; }
+/* Header labels may wrap between words (never inside one), so a table
+   with longer French labels fits a wide screen instead of scrolling
+   its last column out of view. */
+.cc-table thead th { height: 2.75rem; background: var(--surface-soft); color: var(--ink-soft); font-size: var(--fs-xs); font-weight: 650; }
+.cc-table thead th, .cc-table thead th * { overflow-wrap: normal; word-break: normal; hyphens: manual; }
 .cc-table tbody tr:last-child > * { border-block-end: 0; }
 .cc-table tbody tr:hover > * { background: var(--surface-soft); }
 .cc-table tbody th { font-weight: 560; }
-.cc-table .pill, .cc-table .cc-num { white-space: nowrap; }
+.cc-table .pill, .cc-table td.cc-num { white-space: nowrap; }
 .cc-table .cc-num { text-align: end; font-variant-numeric: tabular-nums; }
 .cc-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: var(--fs-xs); letter-spacing: 0; white-space: nowrap; }
 .cc-row-link { display: inline-flex; align-items: center; min-height: 2.75rem; min-width: 2.75rem; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: var(--fs-xs); font-weight: 650; letter-spacing: 0; white-space: nowrap; }
@@ -639,7 +647,7 @@ th.cc-num .cc-sort { flex-direction: row-reverse; }
 .cc-board > .cc-span-4, .cc-board > .cc-span-5, .cc-board > .cc-span-7, .cc-board > .cc-span-8 { grid-column: 1 / -1; }
 .cc-map-grid { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
 .cc-ring { order: -1; justify-self: center; width: min(100%, 17rem); }
-.cc-flows, .cc-node::after { display: none; }
+.cc-flows, .cc-node-dot { display: none; }
 .cc-contact { grid-template-columns: minmax(0, 1fr); }
 .cc-settings { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 .cc-subnav { position: static; }
@@ -687,7 +695,7 @@ html { scroll-padding-top: 1rem; }
 .cc-panel, .cc-kpi, .cc-node, .pill, .cc-alert, .cc-chip, .cc-state, .cc-rows { border: 1px solid CanvasText; }
 .cc-ring-arc, .cc-flow, .cc-line, .cc-spark-line { stroke: CanvasText; }
 .cc-bar, .cc-tick, .cc-barlist-fill { fill: CanvasText; }
-.cc-dot, .cc-node::after, .pill::before { forced-color-adjust: none; background: CanvasText; }
+.cc-dot, .cc-node-dot, .pill::before { forced-color-adjust: none; background: CanvasText; }
 .cc-chip[aria-pressed="true"] { outline: 2px solid Highlight; }
 .cc-switch-track { forced-color-adjust: none; background: GrayText; }
 .cc-switch-input:checked + .cc-switch-track { background: Highlight; }
