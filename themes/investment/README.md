@@ -38,7 +38,7 @@ and the contact address before deployment.
   (measure times phi) shared by header, content and footer, and 61.8/38.2
   two-column splits
 - a hero photograph of the Charging Bull (a local copy of the shared stock
-  master), over a faint beonux Fold wallpaper page ground
+  master), over a faint beonux Fold page ground drawn in CSS
 - a header that is opaque by default and translucent only inside
   `@supports (backdrop-filter)`, with a `prefers-reduced-transparency`
   override
