@@ -658,7 +658,9 @@
   /* The beonux Fold wallpaper (CloudCDN stock, local byte-identical copy)
      as a faint texture over the sky gradient: amber and slate bands that
      echo the palette. Off for reduced transparency, forced colours and
-     print; text over it is measured by the gradient gate. */
+     print; text over it is measured by the gradient gate. The 1200px
+     rung serves up to 1600px: at this strength the stretch is invisible,
+     and the 1920px file alone is over half the home page's 50 KB budget. */
   .hero,
   .page-head {
     position: relative;
@@ -683,7 +685,7 @@
     }
   }
 
-  @media (min-width: 75.0625rem) {
+  @media (min-width: 100.0625rem) {
     .hero::before,
     .page-head::before {
       background-image: var(--fold-l);
