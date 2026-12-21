@@ -42,9 +42,11 @@ REFERENCE_EXTENSIONS = {".css", ".html", ".js", ".json", ".md", ".styl", ".toml"
 # raster photography. IDE and App draw their product shots in HTML and CSS;
 # Generator's only visuals are its live tool, a code panel and dice. AI,
 # Banking, Docs, Font, Science and Security draw every figure in SVG and CSS
-# since their wave-4 redesigns.
+# since their wave-4 redesigns. Research draws its Fold texture in CSS and
+# its hero visual is a citation card in HTML.
 VECTOR_ONLY_THEMES = {"dashboard", "consulting", "ide", "app", "generator",
-                      "ai", "banking", "docs", "font", "science", "security"}
+                      "ai", "banking", "docs", "font", "research", "science",
+                      "security"}
 
 # Every theme's header mark and favicon are its beonux mark, whose masters
 # live on CloudCDN under clients/beonux-icons/v1/ssg-themes/. A theme ships
