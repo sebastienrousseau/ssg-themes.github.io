@@ -206,6 +206,9 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .sample-pill { padding: 0.3rem 0.85rem; border-radius: 980px; background: var(--accent-soft); color: var(--on-accent-soft); font-size: 0.875rem; font-weight: 600; }
 .hero-media { position: relative; margin-block: clamp(2rem, 1rem + 3vw, 3.5rem) 0; overflow: hidden; border-radius: var(--tile-radius); background: var(--surface-soft); }
 .hero-media img { width: 100%; aspect-ratio: 1200 / 742; object-fit: cover; }
+/* From 48rem the hero is a wide crop of the same photograph: a shorter
+   band, about a third of the bytes of the full frame. */
+@media (min-width: 48.0625rem) { .hero-media img { aspect-ratio: 1200 / 500; } }
 .hero-media figcaption { position: absolute; inset: auto auto 1.25rem 1.25rem; }
 .hero-media figcaption a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; min-height: 44px; padding: 0.5rem 1rem; border-radius: 980px; background: var(--surface); color: var(--ink); font-size: 0.9375rem; text-decoration: none; }
 .style-ecommerce .hero-media figcaption a:hover { color: var(--ink); text-decoration: underline; }
@@ -215,19 +218,17 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .section-head p { color: var(--ink-soft); font-size: 1.1875rem; line-height: 1.5; }
 .section-link { margin-block-start: 2rem; }
 .collection-bento { background: var(--surface); }
-.bento { display: grid; gap: var(--gap); grid-template-columns: repeat(6, 1fr); }
-.tile { position: relative; display: grid; grid-template-rows: 1fr auto; overflow: hidden; border-radius: var(--tile-radius); background: var(--surface-soft); color: var(--ink); text-decoration: none; }
+/* Four equal product cards: small thumbnails keep the home page inside
+   its 50 KB transfer budget, and the full range is one click away. */
+.bento { display: grid; gap: var(--gap); grid-template-columns: repeat(4, 1fr); }
+.tile { position: relative; display: grid; grid-template-rows: auto 1fr; overflow: hidden; border-radius: var(--tile-radius); background: var(--surface-soft); color: var(--ink); text-decoration: none; }
 .style-ecommerce .tile:hover { color: var(--ink); }
-.tile img { width: 100%; height: 100%; aspect-ratio: 1200 / 742; object-fit: cover; transition: transform 0.6s ease; }
+.tile img { width: 100%; height: auto; aspect-ratio: 1200 / 742; object-fit: cover; transition: transform 0.6s ease; }
 .tile:hover img { transform: scale(1.02); }
-.tile-text { display: grid; gap: 0.15rem; padding: 1.1rem 1.4rem 1.4rem; }
-.tile-name { font-family: var(--font-display); font-size: 1.3125rem; font-weight: 600; letter-spacing: 0.011em; }
+.tile-text { display: grid; align-content: start; gap: 0.15rem; padding: 1.1rem 1.4rem 1.4rem; }
+.tile-name { font-family: var(--font-display); font-size: 1.1875rem; font-weight: 600; letter-spacing: 0.011em; }
 .tile:hover .tile-name { text-decoration: underline; text-underline-offset: 0.2em; }
 .tile-dims { color: var(--ink-muted); font-size: 0.9375rem; }
-.tile-hero { grid-column: span 4; grid-row: span 2; }
-.tile-hero .tile-name { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); }
-.bento > .tile:not(.tile-hero):not(.tile-wide) { grid-column: span 2; }
-.tile-wide { grid-column: span 3; }
 
 /* Service band */
 .service-grid, .swatch-grid { display: grid; gap: var(--gap); grid-template-columns: repeat(3, 1fr); margin: 0; padding: 0; list-style: none; }
@@ -471,8 +472,9 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
   .product-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 48rem) {
-  .bento { grid-template-columns: 1fr; }
-  .bento > .tile, .tile-hero, .tile-wide { grid-column: auto; grid-row: auto; }
+  .bento { grid-template-columns: repeat(2, 1fr); gap: calc(var(--gap) / 2) var(--gap); }
+  .tile-text { padding: 0.75rem 0.9rem 1rem; }
+  .tile-name { font-size: 1.0625rem; }
   .service-grid, .swatch-grid, .fit-grid { grid-template-columns: 1fr; }
   .hero-media figcaption { position: static; padding: 0.75rem 1rem; }
   .hero-media figcaption a { padding: 0; background: transparent; }
