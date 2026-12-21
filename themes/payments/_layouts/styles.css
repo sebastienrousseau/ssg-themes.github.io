@@ -595,8 +595,12 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
     position: absolute;
     inset-block: 0;
     inset-inline-end: 0;
+    /* Starts at the gap between the copy and the tracker, so no line of
+       the copy ever sits over the photograph, even where the mask has
+       faded it out (axe read the note's link as half over the image). */
+    --hero-c: min(100% - 2 * var(--gutter), var(--wide));
     z-index: -1;
-    width: 46%;
+    width: calc(100% - (100% - var(--hero-c)) / 2 - (var(--hero-c) - var(--space-l)) * 0.618034 - var(--space-l) / 2);
     height: 100%;
     object-fit: cover;
     -webkit-mask-image: linear-gradient(to right, transparent, #000 38.2%);
