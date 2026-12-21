@@ -72,8 +72,8 @@ footer_note: "IDE is a fictional product shown by the IDE theme. Its prices, ver
 <ol>
 <li>Press <kbd>⌘L</kbd> (<kbd>Ctrl+L</kbd> on Windows and Linux) to open the agent panel.</li>
 <li>Describe the change in one sentence, as you would to a colleague.</li>
-<li>Read the plan. Edit any step, then approve it with <kbd>⌘↵</kbd>.</li>
-<li>Review each diff. Accept a hunk with <kbd>⌘↵</kbd> or reject it with <kbd>⌘⌫</kbd>.</li>
+<li>Read the plan. Edit any step, then approve it with <kbd>⌘ Return</kbd>.</li>
+<li>Review each diff. Accept a hunk with <kbd>⌘ Return</kbd> or reject it with <kbd>⌘ Delete</kbd>.</li>
 <li>Ask the agent to run your tests, or run them yourself in the terminal.</li>
 </ol>
 
@@ -96,8 +96,8 @@ review = "hosted:default"</code></pre>
 <tbody>
 <tr><td>Open the agent panel</td><td><kbd>⌘L</kbd></td><td><kbd>Ctrl+L</kbd></td></tr>
 <tr><td>Accept a suggestion</td><td><kbd>Tab</kbd></td><td><kbd>Tab</kbd></td></tr>
-<tr><td>Accept a hunk</td><td><kbd>⌘↵</kbd></td><td><kbd>Ctrl+Enter</kbd></td></tr>
-<tr><td>Reject a hunk</td><td><kbd>⌘⌫</kbd></td><td><kbd>Ctrl+Backspace</kbd></td></tr>
+<tr><td>Accept a hunk</td><td><kbd>⌘ Return</kbd></td><td><kbd>Ctrl+Enter</kbd></td></tr>
+<tr><td>Reject a hunk</td><td><kbd>⌘ Delete</kbd></td><td><kbd>Ctrl+Backspace</kbd></td></tr>
 <tr><td>Open the terminal</td><td><kbd>⌃`</kbd></td><td><kbd>Ctrl+`</kbd></td></tr>
 <tr><td>Command palette</td><td><kbd>⇧⌘P</kbd></td><td><kbd>Ctrl+Shift+P</kbd></td></tr>
 </tbody>

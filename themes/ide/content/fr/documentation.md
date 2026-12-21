@@ -74,8 +74,8 @@ label_made_with: "Fait avec Static Site Generator"
 <ol>
 <li>Appuyez sur <kbd>⌘L</kbd> (<kbd>Ctrl+L</kbd> sous Windows et Linux) pour ouvrir le volet de l’agent.</li>
 <li>Décrivez la modification en une phrase, comme à un collègue.</li>
-<li>Lisez le plan. Corrigez une étape si besoin, puis validez avec <kbd>⌘↵</kbd>.</li>
-<li>Relisez chaque diff. Acceptez un bloc avec <kbd>⌘↵</kbd> ou refusez-le avec <kbd>⌘⌫</kbd>.</li>
+<li>Lisez le plan. Corrigez une étape si besoin, puis validez avec <kbd>⌘ Entrée</kbd>.</li>
+<li>Relisez chaque diff. Acceptez un bloc avec <kbd>⌘ Entrée</kbd> ou refusez-le avec <kbd>⌘ Effacer</kbd>.</li>
 <li>Demandez à l’agent de lancer vos tests, ou lancez-les vous-même dans le terminal.</li>
 </ol>
 
@@ -98,8 +98,8 @@ review = "hosted:default"</code></pre>
 <tbody>
 <tr><td>Ouvrir le volet de l’agent</td><td><kbd>⌘L</kbd></td><td><kbd>Ctrl+L</kbd></td></tr>
 <tr><td>Accepter une suggestion</td><td><kbd>Tab</kbd></td><td><kbd>Tab</kbd></td></tr>
-<tr><td>Accepter un bloc</td><td><kbd>⌘↵</kbd></td><td><kbd>Ctrl+Entrée</kbd></td></tr>
-<tr><td>Refuser un bloc</td><td><kbd>⌘⌫</kbd></td><td><kbd>Ctrl+Retour arrière</kbd></td></tr>
+<tr><td>Accepter un bloc</td><td><kbd>⌘ Entrée</kbd></td><td><kbd>Ctrl+Entrée</kbd></td></tr>
+<tr><td>Refuser un bloc</td><td><kbd>⌘ Effacer</kbd></td><td><kbd>Ctrl+Retour arrière</kbd></td></tr>
 <tr><td>Ouvrir le terminal</td><td><kbd>⌃`</kbd></td><td><kbd>Ctrl+`</kbd></td></tr>
 <tr><td>Palette de commandes</td><td><kbd>⇧⌘P</kbd></td><td><kbd>Ctrl+Maj+P</kbd></td></tr>
 </tbody>
