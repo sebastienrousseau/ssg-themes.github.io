@@ -2871,17 +2871,68 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
     stroke-linejoin: round;
   }
 
-  .plot-tick,
-  .plot-label {
-    fill: var(--plot-ink);
+  /* The plot's tick labels are HTML beside the SVG, not SVG text: axe
+     cannot measure text drawn inside an image, and these labels must
+     meet AAA contrast like any other. The SVG's viewBox is exactly the
+     plot area, so a label's place along an axis is its share of it. */
+  .plot-frame {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "y plot"
+      ". x"
+      ". name";
+    column-gap: 0.625rem;
+    color: var(--plot-ink);
     font-family: var(--font-sans);
-    font-size: 15px;
+    font-size: 1rem;
     font-variant-numeric: tabular-nums;
+    line-height: 1.25;
   }
 
-  .plot-label {
-    font-family: var(--font-sans);
+  .plot-frame .plot {
+    grid-area: plot;
+    overflow: visible;
+  }
+
+  .plot-y,
+  .plot-x {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  /* Each label is one line tall and pulled back by half its size, so
+     its centre sits on its grid line or tick. */
+  .plot-y {
+    grid-area: y;
+    flex-direction: column;
+    text-align: end;
+  }
+
+  .plot-y li {
+    block-size: 1.25em;
+    margin-block: -0.625em;
+  }
+
+  .plot-x {
+    grid-area: x;
+    margin-block-start: 0.625rem;
+  }
+
+  .plot-x li {
+    inline-size: 2.5em;
+    margin-inline: -1.25em;
+    text-align: center;
+  }
+
+  .plot-name {
+    grid-area: name;
+    margin: 0;
     font-style: italic;
+    text-align: center;
   }
 
   /* ---- home: numbered sections ---- */
