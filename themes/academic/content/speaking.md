@@ -156,7 +156,7 @@ announce_url: '/toolkit-docs/index.html'
 <h1>Research software and open standards, explained plainly.</h1>
 <p class="spk-lede">Book Nora Valcourt, a fictional researcher, for a talk, a workshop or a guest lecture. Each session shows your group how to describe what code does, read a standard and keep records others can check.</p>
 <div class="spk-cta-row"><a href="/contact/index.html" class="spk-btn spk-btn-primary">Invite Nora to speak <span class="spk-arw" aria-hidden="true"></span></a><a href="#spk-keynotes" class="spk-btn spk-btn-ghost">Explore the talks</a></div>
-<p class="spk-press-nudge">Writing a piece on research software? <a href="#spk-media" class="spk-textlink">Ask for background <span aria-hidden="true">&#8594;</span></a></p>
+<p class="spk-press-nudge">Writing a piece on research software? <a href="#spk-media" class="spk-textlink">Ask for background <span class="spk-arw" aria-hidden="true"></span></a></p>
 <p class="spk-microproof"><strong>12+</strong> years in research and writing · <strong>14</strong> talks and workshops · <strong>English</strong> and French (all sample figures)</p>
 </div>
 <div class="spk-hero-photo"><img src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-1200.webp" class="spk-photo-left" alt="Sample portrait: a researcher smiling beside a whiteboard covered in notes." width="440" height="550" fetchpriority="high" decoding="async" /></div>

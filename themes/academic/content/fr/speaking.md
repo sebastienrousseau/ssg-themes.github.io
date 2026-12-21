@@ -187,7 +187,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <h1>Logiciels de recherche et normes ouvertes, expliqués simplement.</h1>
 <p class="spk-lede">Invitez Nora Valcourt, chercheuse fictive, pour une conférence, un atelier ou un cours. Votre public apprend à décrire ce que fait un code, à lire une norme et à tenir des traces vérifiables.</p>
 <div class="spk-cta-row"><a href="/fr/contact/index.html" class="spk-btn spk-btn-primary">Inviter Nora à intervenir <span class="spk-arw" aria-hidden="true"></span></a><a href="#spk-keynotes" class="spk-btn spk-btn-ghost">Découvrir les conférences</a></div>
-<p class="spk-press-nudge">Vous écrivez sur les logiciels de recherche ? <a href="#spk-media" class="spk-textlink">Demander un éclairage <span aria-hidden="true">&#8594;</span></a></p>
+<p class="spk-press-nudge">Vous écrivez sur les logiciels de recherche ? <a href="#spk-media" class="spk-textlink">Demander un éclairage <span class="spk-arw" aria-hidden="true"></span></a></p>
 <p class="spk-microproof"><strong>12+</strong> années de recherche et d’écriture · <strong>14</strong> conférences et ateliers · <strong>Français</strong> et anglais (chiffres d’exemple)</p>
 </div>
 <div class="spk-hero-photo"><img src="https://cloudcdn.pro/stocks/images/thisisengineering-raeng-TXxiFuQLBKQ-1200.webp" class="spk-photo-left" alt="Portrait d’exemple : une chercheuse souriante devant un tableau couvert de notes." width="440" height="550" fetchpriority="high" decoding="async" /></div>
