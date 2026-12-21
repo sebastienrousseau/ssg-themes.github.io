@@ -1513,14 +1513,14 @@
       .ap-totop svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
       @media (prefers-reduced-motion: reduce){.ap-totop{transition:none}}
 
-      /* IntersectionObserver fade-up — main.js toggles .is-in on enter.
-         Upgraded to an optical pull-focus (blur(5px) -> blur(0)) with
-         --ease-editorial (cubic-bezier(0.2, 0.65, 0.3, 1)). */
-      .reveal{opacity:0;filter:blur(5px);transform:translateY(18px);transition:opacity .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),filter .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),transform .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1));will-change:opacity,filter,transform}
-      .reveal.is-in{opacity:1;filter:none;transform:none;will-change:auto}
-      /* Staggered child reveal: cards fade up in sequence once the section enters */
-      .reveal :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard){opacity:0;filter:blur(4px);transform:translateY(18px);transition:opacity .58s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),filter .58s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),transform .58s var(--ease-editorial,cubic-bezier(.2,.65,.3,1))}
-      .reveal.is-in :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard){opacity:1;filter:none;transform:none}
+      /* IntersectionObserver rise — main.js toggles .is-in on enter, with
+         --ease-editorial (cubic-bezier(0.2, 0.65, 0.3, 1)). Transform only:
+         a fade or blur would hold text below its contrast while it runs. */
+      .reveal{transform:translateY(18px);transition:transform .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1));will-change:transform}
+      .reveal.is-in{transform:none;will-change:auto}
+      /* Staggered child reveal: cards rise in sequence once the section enters */
+      .reveal :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard){transform:translateY(18px);transition:transform .58s var(--ease-editorial,cubic-bezier(.2,.65,.3,1))}
+      .reveal.is-in :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard){transform:none}
       .reveal.is-in :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard):nth-child(2){transition-delay:.08s}
       .reveal.is-in :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard):nth-child(3){transition-delay:.16s}
       .reveal.is-in :is(.offer-card,.newsroom-card,.kpi-cell,.area-card,.brand-era-card,.hcard):nth-child(4){transition-delay:.24s}
@@ -1797,7 +1797,7 @@
       /* projects: rotating hero title, leads the hero, pure CSS, CSP-safe (polish #2) */
       .setup-hero-eyebrow.rotating-title{display:flex;flex-direction:column;align-items:center;gap:2px;max-width:none !important;width:100%;margin:0 0 22px;font-size:var(--fs-h3);font-weight:600;letter-spacing:-.01em;color:var(--ink);text-transform:none}
       .rotating-title-lead{display:block}
-      .rotating-title{container-type:inline-size}.rotating-title-mask{display:block;clip-path:inset(0);height:1.25em;line-height:1.25em;text-align:center;font-size:min(1em, 9.8cqi)}
+      .rotating-title{container-type:inline-size}.rotating-title-mask{display:block;overflow:hidden;clip-path:inset(0);height:1.25em;line-height:1.25em;text-align:center;font-size:min(1em, 9.8cqi)}
       .rotating-title-words{display:flex;flex-direction:column;animation:rotwords 11s cubic-bezier(.76,0,.24,1) infinite}
       .rotating-title-words>span{display:flex;align-items:center;justify-content:center;gap:.22em;height:1.25em;line-height:1.25em;white-space:nowrap;color:var(--accent)}
       /* minimal app-icon tiles: vibrant per-word gradient squircle, white
