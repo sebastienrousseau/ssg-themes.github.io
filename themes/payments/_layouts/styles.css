@@ -49,7 +49,6 @@
   --line-soft: #e2d2bf;
   --focus: #8e1b1f;
   --header-bg: #fcf7f0;
-  --header-glass: rgb(252 247 240 / 0.86);
   --shadow: 0 0.382rem 1.618rem rgb(26 20 20 / 0.08);
   --band-bg: #1a1414;
   --band-surface: #261e1d;
@@ -78,7 +77,6 @@
   --line-soft: #3a2e2c;
   --focus: #ffa39c;
   --header-bg: #1a1414;
-  --header-glass: rgb(26 20 20 / 0.86);
   --shadow: 0 0.382rem 1.618rem rgb(0 0 0 / 0.4);
   --band-bg: #110d0d;
   --band-surface: #1e1716;
@@ -108,7 +106,6 @@
     --line-soft: #3a2e2c;
     --focus: #ffa39c;
     --header-bg: #1a1414;
-    --header-glass: rgb(26 20 20 / 0.86);
     --shadow: 0 0.382rem 1.618rem rgb(0 0 0 / 0.4);
     --band-bg: #110d0d;
     --band-surface: #1e1716;
@@ -394,16 +391,6 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .utility-list a:hover { color: var(--band-ink); text-decoration: underline; }
 .utility-bar :focus-visible { outline-color: var(--band-accent); }
 .status-dot { flex: none; width: 0.618rem; height: 0.618rem; border-radius: 50%; background: var(--band-ok); box-shadow: 0 0 0 0.1875rem rgb(157 223 184 / 0.18); }
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .site-header {
-    background: var(--header-glass);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    backdrop-filter: saturate(180%) blur(20px);
-  }
-}
-@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
-  .site-header { background: var(--header-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
 .header-inner {
   display: flex;
   align-items: center;
