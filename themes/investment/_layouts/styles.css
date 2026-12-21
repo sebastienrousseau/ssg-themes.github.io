@@ -723,14 +723,16 @@ html { scroll-padding-block-start: var(--space-xl); }
    A fixed layer under every band, at a strength low enough that the page
    ground still reads as --bg: the opaque bands (soft, scene, cards,
    footer) cover it, and it only shows faintly through the plain ones.
-   The rung follows the viewport so a phone fetches the 640px file, and
-   only the active scheme's file is requested. Strength is set per scheme
+   The rung follows the viewport so a phone fetches the 640px file, the
+   1200px file serves up to 1600px (invisible stretch at this strength,
+   half the bytes of the 1920px file), and only the active scheme's file
+   is requested. Strength is set per scheme
    with the palette (0.08 light, 0.16 dark): at those values the darkest
    light-scheme pixel and the brightest dark-scheme pixel of the Fold still
    leave --ink-muted and --brass-ink above 7:1 on the plain ground. */
 body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--fold-s) center / cover no-repeat; opacity: var(--fold-strength, 0.08); }
 @media (min-width: 40.0625rem) { body::before { background-image: var(--fold-m); } }
-@media (min-width: 75.0625rem) { body::before { background-image: var(--fold-l); } }
+@media (min-width: 100.0625rem) { body::before { background-image: var(--fold-l); } }
 @media (prefers-reduced-transparency: reduce), (forced-colors: active), print { body::before { display: none; } }
 
 /* Theme mark: the beonux mark inlined in the brand link, drawn in
