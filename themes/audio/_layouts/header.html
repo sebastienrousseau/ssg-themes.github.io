@@ -16,10 +16,10 @@
 
     <nav class="bar-nav" id="site-nav" aria-label="{{#if label_nav}}{{label_nav}}{{else}}Primary{{/if}}">
       <ul class="bar-links">
-        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}music/" {{#if nav_music}}aria-current="page"{{/if}}>{{#if label_music}}{{label_music}}{{else}}Music{{/if}}</a></li>
-        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}tour/" {{#if nav_tour}}aria-current="page"{{/if}}>{{#if label_tour}}{{label_tour}}{{else}}Tour{{/if}}</a></li>
-        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}about/" {{#if nav_about}}aria-current="page"{{/if}}>{{#if label_about}}{{label_about}}{{else}}About{{/if}}</a></li>
-        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}press/" {{#if nav_press}}aria-current="page"{{/if}}>{{#if label_press}}{{label_press}}{{else}}Press{{/if}}</a></li>
+        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_music}}{{slug_music}}{{else}}music/{{/if}}" {{#if nav_music}}aria-current="page"{{/if}}>{{#if label_music}}{{label_music}}{{else}}Music{{/if}}</a></li>
+        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_tour}}{{slug_tour}}{{else}}tour/{{/if}}" {{#if nav_tour}}aria-current="page"{{/if}}>{{#if label_tour}}{{label_tour}}{{else}}Tour{{/if}}</a></li>
+        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_about}}{{slug_about}}{{else}}about/{{/if}}" {{#if nav_about}}aria-current="page"{{/if}}>{{#if label_about}}{{label_about}}{{else}}About{{/if}}</a></li>
+        <li><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_press}}{{slug_press}}{{else}}press/{{/if}}" {{#if nav_press}}aria-current="page"{{/if}}>{{#if label_press}}{{label_press}}{{else}}Press{{/if}}</a></li>
         <li class="bar-links-cta"><a class="bar-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}contact/" {{#if nav_contact}}aria-current="page"{{/if}}>{{#if cta_label}}{{cta_label}}{{else}}Booking{{/if}}</a></li>
       </ul>
     </nav>

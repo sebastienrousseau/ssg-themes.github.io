@@ -7,7 +7,7 @@
     <p class="lead">{{lead}}</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}">{{#if label_home_page}}{{label_home_page}}{{else}}Back to the home page{{/if}}</a>
-      <a class="btn btn-ghost" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}music/">{{#if label_music}}{{label_music}}{{else}}Music{{/if}}</a>
+      <a class="btn btn-ghost" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_music}}{{slug_music}}{{else}}music/{{/if}}">{{#if label_music}}{{label_music}}{{else}}Music{{/if}}</a>
     </div>
   </div>
   <div class="glow" aria-hidden="true"></div>

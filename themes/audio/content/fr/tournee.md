@@ -63,6 +63,14 @@ label_form_event: "Date et ville (facultatif)"
 label_form_message: "Votre message"
 label_form_send: "Envoyer la demande"
 slug_made_with: "fait-avec-static-site-generator/"
+slug_music: "musique/"
+slug_tour: "tournee/"
+slug_about: "a-propos/"
+slug_press: "presse/"
+slug_faqs: "questions-frequentes/"
+slug_accessibility: "accessibilite/"
+slug_privacy: "confidentialite/"
+slug_terms: "conditions/"
 label_made_with: "Fait avec Static Site Generator"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -87,4 +95,4 @@ nav_tour: "true"
 
 <h2 id="your-city">Faire venir le concert dans votre ville</h2>
 
-<p>Organisateurs et festivals peuvent demander un DJ set de deux à quatre heures ou le live hybride de soixante-dix minutes. Indiquez la date, la ville et la jauge avec le <a href="/fr/contact/">formulaire de réservation</a>, et lisez les besoins techniques dans le <a href="/fr/press/#rider">fiche technique</a>.</p>
+<p>Organisateurs et festivals peuvent demander un DJ set de deux à quatre heures ou le live hybride de soixante-dix minutes. Indiquez la date, la ville et la jauge avec le <a href="/fr/contact/">formulaire de réservation</a>, et lisez les besoins techniques dans la <a href="/fr/presse/#rider">fiche technique</a>.</p>

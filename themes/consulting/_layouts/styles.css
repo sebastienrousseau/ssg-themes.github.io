@@ -253,9 +253,10 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     padding: .8rem 1.1rem;
     border-radius: var(--radius-sm);
     font-weight: 600;
-    box-shadow: var(--shadow-md);
   }
-  .skip-link:focus { transform: translateY(0); text-decoration: none; }
+  /* The shadow only while the link is shown: parked above the viewport, its
+     30px blur reached down into the page as a faint box in the corner. */
+  .skip-link:focus { transform: translateY(0); text-decoration: none; box-shadow: var(--shadow-md); }
 
   /* ============================================================
      Header / navigation — Apple-style slim sticky bar

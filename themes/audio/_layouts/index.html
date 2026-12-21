@@ -31,7 +31,7 @@
       </div>
       <div class="cta-row">
         <a class="btn btn-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{release_path}}">{{release_cta}} <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
-        <a class="btn btn-ghost" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}tour/">{{tour_cta}}</a>
+        <a class="btn btn-ghost" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_tour}}{{slug_tour}}{{else}}tour/{{/if}}">{{tour_cta}}</a>
       </div>
     </div>
   </div>

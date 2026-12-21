@@ -63,7 +63,7 @@ The template engine only sees a page's own front matter, so every page sets the 
 
 ## Translating the interface
 
-Every interface string has an optional key with an English default, so an English site sets none of them and a translated page sets them all (the French samples do). `link_prefix` (default `{{site_path}}`) is the prefix of page links; a French page sets `/fr/`.
+Every interface string has an optional key with an English default, so an English site sets none of them and a translated page sets them all (the French samples do). `link_prefix` (default `{{site_path}}`) is the prefix of page links; a French page sets `/fr/`. The page slugs are keys too, so a translated site can use its own words: `slug_music`, `slug_tour`, `slug_about`, `slug_press`, `slug_faqs`, `slug_accessibility`, `slug_privacy`, `slug_terms` and `slug_made_with` default to the English slug with a trailing slash (`music/` and so on); the French samples set `musique/`, `tournee/`, `a-propos/`, `presse/`, `questions-frequentes/`, `accessibilite/`, `confidentialite/`, `conditions/` and `fait-avec-static-site-generator/`, and name the file to match.
 
 | Key | English default |
 | --- | --- |

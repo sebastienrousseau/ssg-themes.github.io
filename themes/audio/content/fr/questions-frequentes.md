@@ -63,6 +63,14 @@ label_form_event: "Date et ville (facultatif)"
 label_form_message: "Votre message"
 label_form_send: "Envoyer la demande"
 slug_made_with: "fait-avec-static-site-generator/"
+slug_music: "musique/"
+slug_tour: "tournee/"
+slug_about: "a-propos/"
+slug_press: "presse/"
+slug_faqs: "questions-frequentes/"
+slug_accessibility: "accessibilite/"
+slug_privacy: "confidentialite/"
+slug_terms: "conditions/"
 label_made_with: "Fait avec Static Site Generator"
 lang_code: "FR"
 lang_change: "Changer de langue"
@@ -74,9 +82,9 @@ fr_current: ' aria-current="true"'
 <h2 id="faq-heading" class="faq-title">Dates, sets et disques</h2>
 <div class="faq-list">
 <details class="faq-item"><summary>Comment réserver Audio ?</summary><div class="faq-answer"><p>Indiquez la date, la ville et la salle dans le <a href="/fr/contact/">formulaire de réservation</a>. L’agent répond sous une semaine.</p></div></details>
-<details class="faq-item"><summary>Quelle différence entre un DJ set et le live ?</summary><div class="faq-answer"><p>Un DJ set mixe des disques pendant deux à quatre heures. Le live hybride, c’est soixante-dix minutes de la musique d’Audio, jouée avec un synthétiseur et une boîte à rythmes. La <a href="/fr/press/#rider">fiche technique</a> liste les besoins de chacun.</p></div></details>
+<details class="faq-item"><summary>Quelle différence entre un DJ set et le live ?</summary><div class="faq-answer"><p>Un DJ set mixe des disques pendant deux à quatre heures. Le live hybride, c’est soixante-dix minutes de la musique d’Audio, jouée avec un synthétiseur et une boîte à rythmes. La <a href="/fr/presse/#rider">fiche technique</a> liste les besoins de chacun.</p></div></details>
 <details class="faq-item"><summary>Puis-je utiliser un titre dans ma vidéo ou mon direct ?</summary><div class="faq-answer"><p>Demandez d’abord par la page de contact, en précisant le titre, la plateforme et la durée de l’extrait. La plupart des usages courts et non commerciaux sont vite acceptés.</p></div></details>
-<details class="faq-item"><summary>Où acheter les vinyles ?</summary><div class="faq-answer"><p>Chaque disque de la <a href="/fr/music/">page musique</a> renvoie à sa boutique. Les tirages vinyle sont petits : la lettre d’information les annonce en premier.</p></div></details>
+<details class="faq-item"><summary>Où acheter les vinyles ?</summary><div class="faq-answer"><p>Chaque disque de la <a href="/fr/musique/">page musique</a> renvoie à sa boutique. Les tirages vinyle sont petits : la lettre d’information les annonce en premier.</p></div></details>
 <details class="faq-item"><summary>Tout cela est-il réel ?</summary><div class="faq-answer"><p>Non. Audio est un artiste d’exemple, inventé pour montrer le thème. Les sorties, les dates et les contacts sont des exemples, et les aperçus du lecteur restent muets.</p></div></details>
 </div>
 </section>

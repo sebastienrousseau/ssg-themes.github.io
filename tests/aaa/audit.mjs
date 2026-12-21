@@ -104,7 +104,10 @@ export const AUDIT = () => {
   // it. A link alone in its block, or links separated only by punctuation
   // ("Tool reference › · The suite ›"), has no such text and is still
   // a standalone target. targets-selftest.mjs pins both sides.
-  const CONTROL='a,button,input,select,textarea,label,[role="button"],[tabindex]';
+  // tabindex="-1" makes an element focusable by script only, which is what a
+  // skip link's target (<main tabindex="-1">) is: a container, not a control.
+  // Counting it hid every sentence inside main from this test.
+  const CONTROL='a,button,input,select,textarea,label,[role="button"],[tabindex]:not([tabindex="-1"])';
   const blockOf = el => {
     while(el&&getComputedStyle(el).display==='inline')el=el.parentElement;
     return el;
