@@ -45,7 +45,6 @@
   --hair: #d2d2d7;
   --warn-soft: #fbf1dc;
   --warn-ink: #6b4500;
-  --nav-glass: rgb(255 255 255 / 0.8);
   /* Code listings: a grey well in light, a raised panel in dark. */
   --code-bg: #f5f5f7;
   --code-ink: #1d1d1f;
@@ -79,7 +78,6 @@
   --hair: #38383a;
   --warn-soft: #2e2410;
   --warn-ink: #ffd27a;
-  --nav-glass: rgb(11 11 13 / 0.8);
   --code-bg: #1c1c1e;
   --code-ink: #f5f5f7;
   --code-muted: #b6b6bb;
@@ -113,7 +111,6 @@
     --hair: #38383a;
     --warn-soft: #2e2410;
     --warn-ink: #ffd27a;
-    --nav-glass: rgb(11 11 13 / 0.8);
     --code-bg: #1c1c1e;
     --code-ink: #f5f5f7;
     --code-muted: #b6b6bb;
@@ -225,24 +222,13 @@ a:hover { color: var(--accent-hover); }
 .lu-wide { width: 100%; max-width: calc(var(--wide) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
 
 /* ---------- masthead ---------- */
-/* Opaque by default; translucency only where backdrop-filter exists and the
- * reader has not asked for less transparency. */
+/* Opaque, so the masthead's text has one measurable ground. */
 .masthead {
   position: var(--masthead-pos, sticky);
   top: 0;
   z-index: 50;
   background: var(--bg);
   border-bottom: 1px solid var(--hair);
-}
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .masthead {
-    background: var(--nav-glass);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    backdrop-filter: saturate(180%) blur(20px);
-  }
-}
-@media (prefers-reduced-transparency: reduce) {
-  .masthead { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
 }
 .masthead-in {
   display: flex;
@@ -929,14 +915,14 @@ kbd {
 .footer-nav ul { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 var(--space-m); list-style: none; padding: 0; margin: 0; }
 .footer-nav a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: var(--ink-soft); text-decoration: none; }
 .footer-nav a:hover { color: var(--accent-hover); text-decoration: underline; }
-.footer-legal { position: relative; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-m); margin-top: var(--space-m); padding-top: var(--space-s); }
-/* The rule sits inside the shell padding, on the same edges as the text. */
+.footer-legal { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 var(--space-m); margin-top: var(--space-m); }
+/* The rule sits inside the shell padding, on the same edges as the text:
+   a full-width first flex row, in flow rather than a positioned layer. */
 .footer-legal::before {
   content: "";
-  position: absolute;
-  top: 0;
-  inset-inline: var(--gutter);
+  flex: 0 0 100%;
   height: 1px;
+  margin-block-end: var(--space-s);
   background: var(--hair);
 }
 .footer-legal p { color: var(--ink-muted); }

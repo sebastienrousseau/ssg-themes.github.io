@@ -215,7 +215,7 @@ documentation en une seule requête.
 | Touche | Action |
 | --- | --- |
 | `/` ou `Ctrl K` (`⌘ K` sur Mac) | Placer le curseur dans la recherche depuis n'importe où |
-| `↑` et `↓` | Parcourir les résultats |
+| `↑ Haut` et `↓ Bas` | Parcourir les résultats |
 | `Entrée` | Ouvrir la section choisie |
 | `Échap` | Fermer les résultats, puis quitter le champ |
 
