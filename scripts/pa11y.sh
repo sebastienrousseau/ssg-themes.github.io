@@ -38,6 +38,9 @@ for d, _, fs in os.walk('public'):
         if name != '404.html':
             continue
         # A 404 page has no index.html, so walking directories never finds it.
+        # A retired theme's 404.html is a redirect stub, skipped as below.
+        if re.search(r'http-equiv=["\']?refresh', open(os.path.join(d, name), encoding='utf-8').read(), re.I):
+            continue
         rel404 = os.path.relpath(d, 'public').replace(os.sep, '/')
         urls.append(f"http://127.0.0.1:{port}/" + ('' if rel404 == '.' else rel404 + '/') + '404.html')
     if 'index.html' not in fs:
