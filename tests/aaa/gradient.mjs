@@ -41,6 +41,14 @@ const SEL = [
   // image, and the subtitle sit on the dimmed hero
   // video (its poster when motion is reduced), which axe cannot rule on.
   '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
+  // research: text on a solid ground with a decorative drawing between the
+  // two (`.ground`: the sky gradient, its glow and the CSS-drawn Fold). Axe
+  // and the AAA audit measure the text against the solid ground; this
+  // measures it against the drawing actually rendered under each glyph.
+  '.ground ~ .container .eyebrow', '.ground ~ .container h1', '.ground ~ .container .lead',
+  '.ground ~ .container .hero-note', '.ground ~ .container .btn-secondary',
+  '.ground ~ .container .byline', '.ground ~ .container figcaption',
+  '.ground ~ h2', '.ground ~ p', '.ground ~ .cta-row .btn-secondary',
 ];
 // A colour transition on the text would fade it out over the second capture
 // and leave half a glyph in the "ground": a white link on black read 2.7:1.
