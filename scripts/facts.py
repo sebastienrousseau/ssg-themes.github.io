@@ -23,28 +23,46 @@ from html import escape
 
 IMG_TAG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
 HAS_ALT = re.compile(r"\salt\s*=", re.IGNORECASE)
-MISSING_ALT = "<img> missing alt text"
+SRC = re.compile(r"""\ssrc\s*=\s*["']([^"']*)["']""", re.IGNORECASE)
+MISSING_ALT = "<img> missing alt text: "
+
+
+def bare_images(html: str) -> set[str]:
+    """The src of every <img> with no alt attribute ("" for no src)."""
+    found = set()
+    for tag in IMG_TAG.findall(html):
+        if not HAS_ALT.search(tag):
+            m = SRC.search(tag)
+            found.add(m.group(1) if m else "")
+    return found
+
+
+def confirmed(report: pathlib.Path) -> list[tuple[str, dict]]:
+    """The generator's issues with false missing-alt reports removed.
+
+    The generator reports an image with an empty alt, the correct marking for
+    a decorative image, as missing alt text. A missing-alt report is kept only
+    when the built page has an <img> with that src and no alt attribute.
+    """
+    data = json.loads(report.read_text(encoding="utf-8"))
+    kept = []
+    for page in data.get("pages", []):
+        path = page.get("path", "")
+        built = report.parent / path
+        bare = bare_images(built.read_text(encoding="utf-8")) if built.is_file() else None
+        for issue in page.get("issues", []):
+            message = str(issue.get("message", ""))
+            if message.startswith(MISSING_ALT) and bare is not None:
+                src = message[len(MISSING_ALT):]
+                if (src == "(no src)" and "" not in bare) or (src != "(no src)" and src not in bare):
+                    continue
+            kept.append((path, issue))
+    return kept
 
 
 def confirmed_issues(report: pathlib.Path) -> int:
-    """Return the generator's issue count with false missing-alt reports removed.
-
-    The generator reports an image with an empty alt, the correct marking for
-    a decorative image, as missing alt text. A missing-alt report only counts
-    when the page really has that many images without an alt attribute.
-    """
-    data = json.loads(report.read_text(encoding="utf-8"))
-    total = 0
-    for page in data.get("pages", []):
-        issues = page.get("issues", [])
-        alt = [i for i in issues if str(i.get("message", "")).startswith(MISSING_ALT)]
-        total += len(issues) - len(alt)
-        if alt:
-            built = report.parent / page.get("path", "")
-            html = built.read_text(encoding="utf-8") if built.is_file() else ""
-            bare = sum(1 for tag in IMG_TAG.findall(html) if not HAS_ALT.search(tag))
-            total += min(len(alt), bare)
-    return total
+    """How many of the report's issues are real."""
+    return len(confirmed(report))
 
 
 def fill_facts(html: str, facts: dict[str, str]) -> str:

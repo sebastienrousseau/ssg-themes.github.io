@@ -67,6 +67,19 @@ class ConfirmedA11yIssues(unittest.TestCase):
             self.assertEqual(facts.confirmed_issues(report), 1)
 
 
+class ConfirmedBySource(unittest.TestCase):
+    def test_a_report_counts_only_for_the_image_it_names(self) -> None:
+        import json
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "index.html").write_text('<img src="a.webp" alt=""><img src="b.webp">', encoding="utf-8")
+            report = root / "accessibility-report.json"
+            report.write_text(json.dumps({"pages": [{"path": "index.html", "issues": [
+                {"criterion": "1.1.1", "message": "<img> missing alt text: a.webp"}]}]}), encoding="utf-8")
+            self.assertEqual(facts.confirmed_issues(report), 0)
+
+
 class FrenchFacts(unittest.TestCase):
     def test_french_figures_use_a_decimal_comma_and_ko(self) -> None:
         self.assertEqual(facts.french({"heaviest": "12.4 KB", "a11y": "0"}),
