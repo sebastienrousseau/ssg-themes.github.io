@@ -148,13 +148,15 @@ FORBIDDEN = (
 # host (a script, a stylesheet, a bare mention) is still a third-party
 # reference, unless a site theme lists it in `allowed_origins`.
 CDN_MEDIA_URL = re.compile(
-    r"https://cloudcdn\.pro/[a-z0-9_./-]+?\.(?:avif|gif|ico|jpe?g|mp4|png|webm|webp)\b"
+    r"https://cloudcdn\.pro/[a-z0-9_./{}-]+?\.(?:avif|gif|ico|jpe?g|mp4|png|webm|webp)\b"
 )
+# The CSP that lets those images load names the host in img-src alone.
+CDN_IMG_SRC = re.compile(r"(img-src[^;\"]*?)\shttps://cloudcdn\.pro\b")
 
 
 def forbidden_hosts(text: str, allowed: frozenset[str]) -> list[str]:
     """Forbidden hosts a theme file names, outside CloudCDN media URLs."""
-    lowered = CDN_MEDIA_URL.sub("", text.lower())
+    lowered = CDN_IMG_SRC.sub(r"\1", CDN_MEDIA_URL.sub("", text.lower()))
     return [needle for needle in FORBIDDEN
             if needle in lowered and needle not in allowed]
 

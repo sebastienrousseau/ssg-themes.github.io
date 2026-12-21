@@ -35,6 +35,20 @@ class ForbiddenHostsTests(unittest.TestCase):
         self.assertEqual(validate.forbidden_hosts("Hosted on cloudcdn.pro.", frozenset()),
                          ["cloudcdn.pro"])
 
+    def test_templated_media_url_passes(self) -> None:
+        text = ('<img src="https://cloudcdn.pro/static-site-generator/v1/themes/'
+                'ecommerce/{{product_image}}-640.webp">')
+        self.assertEqual(validate.forbidden_hosts(text, frozenset()), [])
+
+    def test_csp_image_source_passes(self) -> None:
+        text = ('<meta http-equiv="Content-Security-Policy" content="default-src '
+                "'self'; img-src 'self' https://cloudcdn.pro data:; font-src 'self'\">")
+        self.assertEqual(validate.forbidden_hosts(text, frozenset()), [])
+
+    def test_csp_script_source_fails(self) -> None:
+        text = "script-src 'self' https://cloudcdn.pro; img-src 'self'"
+        self.assertEqual(validate.forbidden_hosts(text, frozenset()), ["cloudcdn.pro"])
+
     def test_other_hosts_still_fail(self) -> None:
         text = '<img src="https://cdn.jsdelivr.net/x.webp">'
         self.assertEqual(validate.forbidden_hosts(text, frozenset()), ["cdn.jsdelivr.net"])
