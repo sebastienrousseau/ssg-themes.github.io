@@ -51,9 +51,9 @@
     --amber: #f2b86b;
     --on-amber: #0b1f4d;
     --wash: #d9e6ff;
-    --fold-s: url("images/beonux-fold-light-640.webp");
-    --fold-m: url("images/beonux-fold-light-1200.webp");
-    --fold-l: url("images/beonux-fold-light-1920.webp");
+    --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-640.webp");
+    --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-1200.webp");
+    --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-1920.webp");
     --fold-strength: 0.1;
     --band: #0b1f4d;
     --band-ink: #f3f7ff;
@@ -93,9 +93,9 @@
     --amber: #f2b86b;
     --on-amber: #0b1f4d;
     --wash: #0b1f4d;
-    --fold-s: url("images/beonux-fold-dark-640.webp");
-    --fold-m: url("images/beonux-fold-dark-1200.webp");
-    --fold-l: url("images/beonux-fold-dark-1920.webp");
+    --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-640.webp");
+    --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1200.webp");
+    --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1920.webp");
     --fold-strength: 0.22;
     --band: #0b1f4d;
     --band-ink: #f3f7ff;
@@ -131,9 +131,9 @@
       --on-accent-soft: #d9e6ff;
 
       --wash: #0b1f4d;
-      --fold-s: url("images/beonux-fold-dark-640.webp");
-      --fold-m: url("images/beonux-fold-dark-1200.webp");
-      --fold-l: url("images/beonux-fold-dark-1920.webp");
+      --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-640.webp");
+      --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1200.webp");
+      --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1920.webp");
       --fold-strength: 0.22;
 
       --line: #6f84b8;

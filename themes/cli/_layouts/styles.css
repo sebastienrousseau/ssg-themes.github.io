@@ -55,9 +55,9 @@
     --focus: #7d56f4;
 
     /* Page ground: the light beonux Fold, see body::before. */
-    --fold-s: url("images/beonux-fold-light-640.webp");
-    --fold-m: url("images/beonux-fold-light-1200.webp");
-    --fold-l: url("images/beonux-fold-light-1920.webp");
+    --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-640.webp");
+    --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-1200.webp");
+    --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-1920.webp");
     --fold-strength: 0.08;
 
     /* Highlight and status inks, each 7:1 on every page ground, the
@@ -148,9 +148,9 @@
       --line-soft: #322a4a;
       --focus: #9b7bff;
 
-      --fold-s: url("images/beonux-fold-dark-640.webp");
-      --fold-m: url("images/beonux-fold-dark-1200.webp");
-      --fold-l: url("images/beonux-fold-dark-1920.webp");
+      --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-640.webp");
+      --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1200.webp");
+      --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1920.webp");
       --fold-strength: 0.06;
 
       --violet-text: #b69cff;
@@ -200,9 +200,9 @@
     --line-soft: #322a4a;
     --focus: #9b7bff;
 
-    --fold-s: url("images/beonux-fold-dark-640.webp");
-    --fold-m: url("images/beonux-fold-dark-1200.webp");
-    --fold-l: url("images/beonux-fold-dark-1920.webp");
+    --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-640.webp");
+    --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1200.webp");
+    --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1920.webp");
     --fold-strength: 0.06;
 
     --violet-text: #b69cff;

@@ -86,6 +86,6 @@ Before 2026-12-20 this theme presented an audio software product. The layouts an
 ## Known limits
 
 - **Root-only.** Links and assets are root-absolute. The gallery build re-bases them onto `/audio/` (`scripts/rebase_links.py`).
-- **Fixed asset paths.** `og:image` points at `images/screenshot.png` and the JSON-LD image at `images/hero-1200.webp` under the site root.
+- **Fixed asset paths.** `og:image` points at `images/screenshot.png` under the site root (the gallery build serves it from cloudcdn.pro), and the JSON-LD image and every photograph load from cloudcdn.pro.
 - **Generator-injected English.** The search panel the generator adds is English on every page.
 - **Sample links.** Ticket, store and form links point at example.com.

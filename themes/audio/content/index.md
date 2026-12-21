@@ -48,7 +48,7 @@ tour_cta: "Tour dates"
 <section class="section stage" aria-labelledby="night-signal-title">
 <div class="wrap">
 <div class="release" id="night-signal">
-<figure class="release-art"><img src="/images/night-signal-640.webp" srcset="/images/night-signal-640.webp 640w, /images/night-signal-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Night Signal cover: violet and red strands of light in the dark" loading="lazy" decoding="async"></figure>
+<figure class="release-art"><img src="https://cloudcdn.pro/stocks/images/jeferson-tomaz-buRbhjYpyoI-640.webp" srcset="https://cloudcdn.pro/stocks/images/jeferson-tomaz-buRbhjYpyoI-640.webp 640w, https://cloudcdn.pro/stocks/images/jeferson-tomaz-buRbhjYpyoI-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Night Signal cover: violet and red strands of light in the dark" loading="lazy" decoding="async"></figure>
 <div class="release-body">
 <p class="eyebrow">Latest release · EP</p>
 <h2 class="release-title" id="night-signal-title">Night Signal</h2>
@@ -73,13 +73,13 @@ tour_cta: "Tour dates"
 <section class="section" aria-labelledby="discs-title">
 <div class="wrap">
 <div class="section-head section-head-row"><div><p class="eyebrow">Discography</p><h2 id="discs-title">More releases</h2></div><a class="more" href="/music/">The full discography <svg class="ic" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
-<ul class="discs"><li class="disc"><img src="/images/gold-dust-640.webp" width="640" height="396" alt="Gold Dust cover: golden streaks of light falling through black" loading="lazy" decoding="async"><h3><a href="/music/#gold-dust">Gold Dust</a></h3><p>Single · 2026</p></li><li class="disc"><img src="/images/spectrum-line-640.webp" width="640" height="396" alt="Spectrum Line cover: bands of blue and amber light in a row" loading="lazy" decoding="async"><h3><a href="/music/#spectrum-line">Spectrum Line</a></h3><p>Album · 2025</p></li><li class="disc"><img src="/images/ember-coast-640.webp" width="640" height="396" alt="Ember Coast cover: a mountain against a red sky" loading="lazy" decoding="async"><h3><a href="/music/#ember-coast">Ember Coast</a></h3><p>EP · 2024</p></li></ul>
+<ul class="discs"><li class="disc"><img src="https://cloudcdn.pro/stocks/images/rene-bohmer-YeUVDKZWSZ4-640.webp" width="640" height="396" alt="Gold Dust cover: golden streaks of light falling through black" loading="lazy" decoding="async"><h3><a href="/music/#gold-dust">Gold Dust</a></h3><p>Single · 2026</p></li><li class="disc"><img src="https://cloudcdn.pro/stocks/images/universtock-m20uj5FM9vo-unsplash-640.webp" width="640" height="396" alt="Spectrum Line cover: bands of blue and amber light in a row" loading="lazy" decoding="async"><h3><a href="/music/#spectrum-line">Spectrum Line</a></h3><p>Album · 2025</p></li><li class="disc"><img src="https://cloudcdn.pro/stocks/images/marek-piwnicki-mFoT7h7nUjg-640.webp" width="640" height="396" alt="Ember Coast cover: a mountain against a red sky" loading="lazy" decoding="async"><h3><a href="/music/#ember-coast">Ember Coast</a></h3><p>EP · 2024</p></li></ul>
 </div>
 </section>
 
 <section class="section" aria-labelledby="about-title">
 <div class="wrap split">
-<figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="A portable record player, photographed in black and white" loading="lazy" decoding="async"></figure>
+<figure class="split-media"><img src="https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-640.webp" srcset="https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-640.webp 640w, https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="A portable record player, photographed in black and white" loading="lazy" decoding="async"></figure>
 <div class="split-main">
 <p class="eyebrow">From the booth</p>
 <h2 id="about-title">Made for the last hour</h2>

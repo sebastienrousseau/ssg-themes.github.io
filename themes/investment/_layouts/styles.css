@@ -111,9 +111,9 @@
 :root,
 :root[data-theme="light"] {
   --bg: #f7f4ec;
-  --fold-s: url("images/beonux-fold-light-640.webp");
-  --fold-m: url("images/beonux-fold-light-1200.webp");
-  --fold-l: url("images/beonux-fold-light-1920.webp");
+  --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-640.webp");
+  --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-1200.webp");
+  --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-1920.webp");
   --fold-strength: 0.08;
   --bg-soft: #eee8da;
   --surface: #fffdf7;
@@ -144,9 +144,9 @@
 
 :root[data-theme="dark"] {
   --bg: #07101d;
-  --fold-s: url("images/beonux-fold-dark-640.webp");
-  --fold-m: url("images/beonux-fold-dark-1200.webp");
-  --fold-l: url("images/beonux-fold-dark-1920.webp");
+  --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-640.webp");
+  --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1200.webp");
+  --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1920.webp");
   --fold-strength: 0.16;
   --bg-soft: #0b1729;
   --surface: #0f1d33;
@@ -178,9 +178,9 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #07101d;
-    --fold-s: url("images/beonux-fold-dark-640.webp");
-    --fold-m: url("images/beonux-fold-dark-1200.webp");
-    --fold-l: url("images/beonux-fold-dark-1920.webp");
+    --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-640.webp");
+    --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1200.webp");
+    --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1920.webp");
     --fold-strength: 0.16;
     --bg-soft: #0b1729;
     --surface: #0f1d33;
