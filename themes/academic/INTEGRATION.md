@@ -71,7 +71,7 @@ The French sample pages under `content/fr/` set all of these, so they can be cop
 
 `hero_kicker`, `hero_headline`, `hero_sub`, `hero_credentials` (raw), `hero_cta_url`, `hero_cta_label`, `hero_clock_caption`, `promo_banner`, `promo_banner_alt`, `promo_banner_width`, `promo_banner_height`, `promo_banner_title`, `promo_banner_sub`, `promo_secondary_url`, `promo_secondary_label`, `ai_summary_query` (URL-encoded; empty hides the AI links).
 
-The body sections are page HTML. The sample home shows every class: `read-as`, `feat-card` with `#paper`, `offer` with `offer-artefact`, `proof-rail`, `brands`, `proof-credibility`, `newsroom-grid feat-latest-grid` (the carousel attaches to `#latest`), and `newsletter-band`. The live home generator (`regen_homepage.py`) can keep writing them.
+The body sections are page HTML. The sample home shows every class: `read-as`, `feat-card` with `#paper` (its visual holds an empty `<span class="feat-card-current" aria-hidden="true"></span>` after the photo, which draws the decorative current), `offer` with `offer-artefact`, `proof-rail`, `brands`, `proof-credibility`, `newsroom-grid feat-latest-grid` (the carousel attaches to `#latest`), and `newsletter-band`. The live home generator (`regen_homepage.py`) can keep writing them.
 
 ### Articles (`report`)
 
@@ -162,4 +162,5 @@ The theme follows the gallery's rules. Where the reference site differs, the the
 - **Third parties.** No third-party form host or player is built in. The form and CSP hosts come from keys.
 - **Content first.** The h1 and its opening paragraph are inside `<main>` and come before any secondary block; the announcement bar follows `<main>`; no copy waits for JavaScript to appear.
 - **Accessibility gates.** Every tap target is at least 44px, including breadcrumbs, contents rows and tags. The dark submenu text meets 7:1, and the home intro is a labelled `<section>`, so the page has only one banner landmark.
+- **Text over photos.** Where axe could not measure copy on a photo, the copy has its own solid ground. The `#paper` eyebrow and title share one solid black panel over the photo's upper left. The case-study hub's hero copy sits on a solid black panel over the photo from 900px, and below the photo under 900px; the hub hero has no darkening layer. The latest carousel's cards carry the page's own ground.
 - **Photo crops.** The mobile cards in the latest carousel use 4:3 instead of the reference's portrait 140:193. No photo loses more than 30% of its frame.

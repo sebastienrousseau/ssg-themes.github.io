@@ -279,6 +279,7 @@
       if (tabs.length) {
         select(tabs[0], false);
       }
+      group.setAttribute('data-tabs-ready', '');
     });
 
     /* ---------------- copy buttons ---------------- */

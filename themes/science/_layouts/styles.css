@@ -2777,6 +2777,14 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
     display: none;
   }
 
+  /* With script, only the first panel shows from the first paint: the
+     script that hides the others runs later, and the panels it hid used
+     to pull the hero's buttons and Figure 1 up by about 150px on a
+     phone (a layout shift). Once the tabs are wired, "hidden" decides. */
+  html:not(.no-js) [data-tabs]:not([data-tabs-ready]) .sci-tabpanel ~ .sci-tabpanel {
+    display: none;
+  }
+
   html.no-js .sci-tabpanel-label {
     display: block;
     padding-block-start: 0.5rem;

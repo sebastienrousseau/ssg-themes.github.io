@@ -818,8 +818,11 @@
       .cs-card-meta{display:none}
 
       /* === Scroll-driven stage reveals: gentle === */
+      /* The hub's metrics bar sits right under the hero, inside the first
+         screen at most sizes; a reveal there only showed its text half
+         faded on load, below the contrast floor. */
       @supports (animation-timeline:view()){
-        .cs-stage[data-stage]:not(.cs-hero):not(.cs-hub-hero){animation:cs-stage-reveal linear both;animation-timeline:view();animation-range:entry 0% cover 18%}
+        .cs-stage[data-stage]:not(.cs-hero):not(.cs-hub-hero):not(.cs-hub-metrics-bar){animation:cs-stage-reveal linear both;animation-timeline:view();animation-range:entry 0% cover 18%}
       }
       @keyframes cs-stage-reveal{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
       @media (prefers-reduced-motion:reduce){
