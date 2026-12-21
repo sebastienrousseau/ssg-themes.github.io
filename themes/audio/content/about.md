@@ -36,7 +36,7 @@ fr_current: ''
 nav_about: "true"
 ---
 <div class="block split">
-<figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="A portable record player, photographed in black and white" loading="lazy" decoding="async"></figure>
+<figure class="split-media"><img src="https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-640.webp" srcset="https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-640.webp 640w, https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="A portable record player, photographed in black and white" loading="lazy" decoding="async"></figure>
 <div class="split-main">
 <h2 id="story">The story so far</h2>
 <p>Audio began in 2019 as a way to finish tracks instead of collecting loops. Audio made the first EP, Ember Coast, at home on one synthesiser and a drum machine. Its slow tempo found its way into warm-up sets across the city.</p>

@@ -102,7 +102,9 @@ def verify_catalogue(source, output, origin):
             ("summary", theme["catalogue_description"]),
             ("title", read_field(TITLE, markup, home)),
             ("description", read_field(DESCRIPTION, markup, home)),
-            ("screenshot", sha256((directory / "images/card.webp").read_bytes()).hexdigest()),
+            # The card rung lives in the theme source: previews are served
+            # from cloudcdn.pro and not published (scripts/cdn_previews.py).
+            ("screenshot", sha256((manifest.parent / "images/card.webp").read_bytes()).hexdigest()),
         ):
             fields[field].append(" ".join(value.casefold().split()))
         page_count += publish_sitemap(directory / "sitemap.xml", f"{origin}/{slug}/", metadata)

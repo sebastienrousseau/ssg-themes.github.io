@@ -143,6 +143,24 @@ FORBIDDEN = (
     "orcid.org",
 )
 
+# The owner's rule serves every image and video from cloudcdn.pro, so a
+# media URL on it is first party in every theme. Any other use of the
+# host (a script, a stylesheet, a bare mention) is still a third-party
+# reference, unless a site theme lists it in `allowed_origins`.
+CDN_MEDIA_URL = re.compile(
+    r"https://cloudcdn\.pro/[a-z0-9_./{}-]+?\.(?:avif|gif|ico|jpe?g|mp4|png|webm|webp)\b"
+)
+# The CSP that lets those images load names the host in img-src alone.
+CDN_IMG_SRC = re.compile(r"(img-src[^;\"]*?)\shttps://cloudcdn\.pro\b")
+
+
+def forbidden_hosts(text: str, allowed: frozenset[str]) -> list[str]:
+    """Forbidden hosts a theme file names, outside CloudCDN media URLs."""
+    lowered = CDN_IMG_SRC.sub(r"\1", CDN_MEDIA_URL.sub("", text.lower()))
+    return [needle for needle in FORBIDDEN
+            if needle in lowered and needle not in allowed]
+
+
 # Themes are anonymous: named for what they are for, never for a site,
 # product or person, and so are their manifests, samples and layouts. The
 # themes below were renamed from brand names on 2026-12-08 or arrived
@@ -903,12 +921,10 @@ def check_theme(root: Path, name: str) -> list[str]:
             text = path.read_text(encoding="utf-8")
         except (OSError, UnicodeDecodeError):
             continue
-        lowered = text.lower()
-        for needle in FORBIDDEN:
-            if needle in lowered and needle not in allowed:
-                errors.append(
-                    f"{name}: {path.relative_to(theme)} references {needle}"
-                )
+        errors.extend(
+            f"{name}: {path.relative_to(theme)} references {needle}"
+            for needle in forbidden_hosts(text, allowed)
+        )
 
     return errors
 

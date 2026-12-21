@@ -15,7 +15,7 @@
         "description": "{{description}}",
         "datePublished": "{{post_iso}}",
         "dateModified": "{{post_iso}}",
-        "image": "{{site_url}}images/{{#if post_img}}{{post_img}}.webp{{else}}screenshot.png{{/if}}",
+        "image": "{{#if post_img}}https://cloudcdn.pro/static-site-generator/v1/themes/blog/{{post_img}}.webp{{else}}{{site_url}}images/screenshot.png{{/if}}",
         "inLanguage": "{{language}}",
         "articleSection": "{{post_cat}}",
         "keywords": "{{keywords}}",
@@ -60,7 +60,7 @@
   <!-- The lead photograph is this page's largest paint, so it is the one
        image fetched eagerly; its box is reserved by width and height. -->
   <figure class="wrap post-figure">
-    <img src="{{site_path}}images/{{post_img}}-960.webp" srcset="{{site_path}}images/{{post_img}}-480.webp 480w, {{site_path}}images/{{post_img}}-640.webp 640w, {{site_path}}images/{{post_img}}-768.webp 768w, {{site_path}}images/{{post_img}}-960.webp 960w, {{site_path}}images/{{post_img}}.webp 1200w" sizes="(min-width: 68rem) 65rem, calc(100vw - 2.5rem)" width="{{post_img_w}}" height="{{post_img_h}}" alt="{{post_img_alt}}" fetchpriority="high" decoding="async">
+    <img src="https://cloudcdn.pro/static-site-generator/v1/themes/blog/{{post_img}}-960.webp" srcset="https://cloudcdn.pro/static-site-generator/v1/themes/blog/{{post_img}}-480.webp 480w, https://cloudcdn.pro/static-site-generator/v1/themes/blog/{{post_img}}-640.webp 640w, https://cloudcdn.pro/static-site-generator/v1/themes/blog/{{post_img}}-768.webp 768w, https://cloudcdn.pro/static-site-generator/v1/themes/blog/{{post_img}}-960.webp 960w, https://cloudcdn.pro/static-site-generator/v1/themes/blog/{{post_img}}.webp 1200w" sizes="(min-width: 68rem) 65rem, calc(100vw - 2.5rem)" width="{{post_img_w}}" height="{{post_img_h}}" alt="{{post_img_alt}}" fetchpriority="high" decoding="async">
     <figcaption>{{post_img_caption}}</figcaption>
   </figure>
   {{/if}}

@@ -40,7 +40,7 @@ locale_path: "/"
 stat_tokens: "colour pairs that pass AAA contrast, light and dark"
 stat_a11y: "accessibility issues across every theme page"
 stat_weight: "heaviest page, gzipped, with its CSS and JS"
-stat_thirdparty: "requests to other sites, on any page"
+stat_thirdparty: "third-party requests, on any page. Images load from our own CDN"
 ---
 
 <div class="sc-filter-bar" role="group" aria-label="Filter themes by category">
@@ -690,7 +690,7 @@ stat_thirdparty: "requests to other sites, on any page"
             </tr>
             <tr>
               <th scope="row">Structure</th>
-              <td>Manifests agree, screenshots meet registry sizes, no third-party host appears in any theme source</td>
+              <td>Manifests agree, screenshots meet registry sizes, no third-party host appears in any theme source, and every image and video loads from cloudcdn.pro, the suite’s own CDN</td>
             </tr>
             <tr>
               <th scope="row">Page weight</th>

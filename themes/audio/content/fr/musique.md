@@ -83,7 +83,7 @@ nav_music: "true"
 
 <section class="block" aria-labelledby="night-signal-title">
 <div class="release" id="night-signal">
-<figure class="release-art"><img src="/images/night-signal-640.webp" srcset="/images/night-signal-640.webp 640w, /images/night-signal-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette de Night Signal : des fils de lumière violets et rouges dans le noir" loading="lazy" decoding="async"></figure>
+<figure class="release-art"><img src="https://cloudcdn.pro/stocks/images/jeferson-tomaz-buRbhjYpyoI-640.webp" srcset="https://cloudcdn.pro/stocks/images/jeferson-tomaz-buRbhjYpyoI-640.webp 640w, https://cloudcdn.pro/stocks/images/jeferson-tomaz-buRbhjYpyoI-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette de Night Signal : des fils de lumière violets et rouges dans le noir" loading="lazy" decoding="async"></figure>
 <div class="release-body">
 <p class="eyebrow">EP · 2026</p>
 <h2 class="release-title" id="night-signal-title">Night Signal</h2>
@@ -98,7 +98,7 @@ nav_music: "true"
 
 <section class="block" aria-labelledby="gold-dust-title">
 <div class="release" id="gold-dust">
-<figure class="release-art"><img src="/images/gold-dust-640.webp" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette de Gold Dust : des traînées dorées qui tombent dans le noir" loading="lazy" decoding="async"></figure>
+<figure class="release-art"><img src="https://cloudcdn.pro/stocks/images/rene-bohmer-YeUVDKZWSZ4-640.webp" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette de Gold Dust : des traînées dorées qui tombent dans le noir" loading="lazy" decoding="async"></figure>
 <div class="release-body">
 <p class="eyebrow">Single · 2026</p>
 <h2 class="release-title" id="gold-dust-title">Gold Dust</h2>
@@ -113,7 +113,7 @@ nav_music: "true"
 
 <section class="block" aria-labelledby="spectrum-line-title">
 <div class="release" id="spectrum-line">
-<figure class="release-art"><img src="/images/spectrum-line-640.webp" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette de Spectrum Line : des bandes de lumière bleue et ambre alignées" loading="lazy" decoding="async"></figure>
+<figure class="release-art"><img src="https://cloudcdn.pro/stocks/images/universtock-m20uj5FM9vo-unsplash-640.webp" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette de Spectrum Line : des bandes de lumière bleue et ambre alignées" loading="lazy" decoding="async"></figure>
 <div class="release-body">
 <p class="eyebrow">Album · 2025</p>
 <h2 class="release-title" id="spectrum-line-title">Spectrum Line</h2>
@@ -128,7 +128,7 @@ nav_music: "true"
 
 <section class="block" aria-labelledby="ember-coast-title">
 <div class="release" id="ember-coast">
-<figure class="release-art"><img src="/images/ember-coast-640.webp" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette d’Ember Coast : une montagne sous un ciel rouge" loading="lazy" decoding="async"></figure>
+<figure class="release-art"><img src="https://cloudcdn.pro/stocks/images/marek-piwnicki-mFoT7h7nUjg-640.webp" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Pochette d’Ember Coast : une montagne sous un ciel rouge" loading="lazy" decoding="async"></figure>
 <div class="release-body">
 <p class="eyebrow">EP · 2024</p>
 <h2 class="release-title" id="ember-coast-title">Ember Coast</h2>

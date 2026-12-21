@@ -605,7 +605,8 @@
     }
   }
 
-  .hero-video {
+  .hero-video,
+  .hero-still img {
     position: absolute;
     inset: 0;
     z-index: -1;
@@ -654,7 +655,8 @@
     }
   }
 
-  .hero-club .hero-video {
+  .hero-club .hero-video,
+  .hero-club .hero-still img {
     filter: brightness(72%);
     object-position: 60% center;
   }
@@ -2220,6 +2222,7 @@
 
 @media print {
   .hero-video,
+  .hero-still,
   .site-controls,
   .hero-tools,
   .skip-link,

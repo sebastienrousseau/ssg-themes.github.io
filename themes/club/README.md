@@ -47,6 +47,8 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | `form_origin` | An extra `form-action` origin in the CSP, for the contact form's service | no |
 | `video` | Shows the pause control | home only |
 | `video_webm`, `video_mp4`, `video_poster_url` | Home video as full URLs (AV1 WebM, H.264 MP4, poster) | home only |
+| `video_webm_960`, `video_mp4_960`, `video_webm_1280`, `video_mp4_1280` | Optional smaller renditions of the home video as full URLs, served up to 48em and 90em wide | home only |
+| `video_poster_1200` | Optional 1200 px still frame as a full URL, served up to 90em wide; wider screens get `video_poster_url` | home only |
 | `video_src`, `video_poster` | The earlier single MP4 and poster, as paths below the site root; used when `video_mp4` is unset | home only |
 | `hero_cta_label`/`hero_cta_url`, `hero_cta2_label`/`hero_cta2_url` | The hero's primary and secondary buttons (club bar on) | home only |
 | `arrow_target`, `arrow_label` | Hero arrow: the id it scrolls to and its accessible name; left out when `arrow_target` is unset | home only |
