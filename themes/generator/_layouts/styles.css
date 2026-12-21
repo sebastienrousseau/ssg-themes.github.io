@@ -56,7 +56,6 @@
   --code-comment: #b0b0b5;
   --shadow-card: 0 0.5px 1px rgb(0 0 0 / 4%), 0 8px 24px -12px rgb(0 0 0 / 10%), 0 40px 80px -48px rgb(0 0 0 / 16%);
   --shadow-thumb: 0 3px 8px rgb(0 0 0 / 12%), 0 3px 1px rgb(0 0 0 / 4%), 0 0 0 0.5px rgb(0 0 0 / 4%);
-  --nav-glass: rgb(251 251 253 / 72%);
   --nav-solid: #fbfbfd;
   --background-color: var(--bg);
   --foreground-color: var(--ink);
@@ -94,7 +93,6 @@
   --code-comment: #b0b0b5;
   --shadow-card: 0 0 0 1px rgb(255 255 255 / 6%), inset 0 1px 0 rgb(255 255 255 / 6%), 0 40px 80px -48px rgb(0 0 0 / 80%);
   --shadow-thumb: 0 3px 8px rgb(0 0 0 / 40%), inset 0 0.5px 0 rgb(255 255 255 / 12%);
-  --nav-glass: rgb(0 0 0 / 70%);
   --nav-solid: #000000;
   --background-color: var(--bg);
   --foreground-color: var(--ink);
@@ -133,7 +131,6 @@
     --code-comment: #b0b0b5;
     --shadow-card: 0 0 0 1px rgb(255 255 255 / 6%), inset 0 1px 0 rgb(255 255 255 / 6%), 0 40px 80px -48px rgb(0 0 0 / 80%);
     --shadow-thumb: 0 3px 8px rgb(0 0 0 / 40%), inset 0 0.5px 0 rgb(255 255 255 / 12%);
-    --nav-glass: rgb(0 0 0 / 70%);
     --nav-solid: #000000;
     --background-color: var(--bg);
     --foreground-color: var(--ink);
@@ -372,9 +369,7 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
 
 .glyph { display: block; flex: none; width: 1.272em; height: 1.272em; }
 
-/* ---- Header: opaque by default, translucent only where the browser can
-   blur behind it, and solid again for anyone who asks for less
-   transparency. ---- */
+/* ---- Header: opaque, so its text has one measurable ground. ---- */
 
 .site-header {
   position: sticky;
@@ -382,20 +377,6 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
   z-index: 50;
   background: var(--nav-solid);
   border-bottom: 1px solid var(--line-soft);
-}
-@supports ((backdrop-filter: blur(20px)) or (-webkit-backdrop-filter: blur(20px))) {
-  .site-header {
-    background: var(--nav-glass);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    backdrop-filter: saturate(180%) blur(20px);
-  }
-}
-@media (prefers-reduced-transparency: reduce) {
-  .site-header {
-    background: var(--nav-solid);
-    -webkit-backdrop-filter: none;
-    backdrop-filter: none;
-  }
 }
 
 .header-inner {
@@ -765,9 +746,13 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 }
 .segment input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 2px; }
 
+/* The sliding thumb is a real element, not ::before: a positioned
+   pseudo-element under the labels leaves their ground undeterminable to
+   axe, while an element is read from the paint stack like any other. */
+.segmented-thumb { display: none; }
 @supports selector(:has(*)) {
-  .segmented::before {
-    content: "";
+  .segmented-thumb {
+    display: block;
     position: absolute;
     inset: 2px auto 2px 2px;
     z-index: 0;
@@ -777,7 +762,7 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
     box-shadow: var(--shadow-thumb);
     transition: translate 0.35s var(--ease-out);
   }
-  .segmented:has(.segment:last-child input:checked)::before { translate: 100% 0; }
+  .segmented:has(.segment:last-child input:checked) .segmented-thumb { translate: 100% 0; }
   .segment input:checked + span { background: transparent; box-shadow: none; }
 }
 
@@ -1441,7 +1426,7 @@ html:root .ssg-search-footer kbd { padding: 1px 5px; border: 1px solid var(--lin
 }
 
 @media (forced-colors: active) {
-  .segmented::before { display: none; }
+  .segmented-thumb { display: none; }
   .segment input:checked + span { outline: 2px solid CanvasText; }
   .strength-fill { background: Highlight !important; forced-color-adjust: none; }
   .switch { appearance: auto; -webkit-appearance: checkbox; width: 1.272rem; height: 1.272rem; border: 0; }
