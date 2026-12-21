@@ -445,6 +445,13 @@ emit_deep_redirects() {
     if [[ -z "${rel}" || "${rel}" == "fr" ]]; then
       continue
     fi
+    # A not-found page needs no stub (as in scripts/retired-pages.txt).
+    # A stub at <legacy>/404/ also made publish_404.py promote it to
+    # <legacy>/404.html, a redirect off-origin that the browser gates
+    # discover as a page and cannot load.
+    if [[ "${rel}" == "404" || "${rel}" == */404 ]]; then
+      continue
+    fi
     emit_page_redirect "${legacy}/${rel}" "${target}/${rel}"
   done < <(find "public/${target}" -name index.html -not -path '*/_csp/*' | sort)
 
