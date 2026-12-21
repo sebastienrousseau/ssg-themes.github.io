@@ -345,30 +345,29 @@ def check_lang_svgs(themes: Path, cdn: Path,
     return errors
 
 
+def report_faults(errors: list[str], tag: str, what: str) -> bool:
+    """Print each fault under `tag` and a FAIL summary; True when any."""
+    for error in errors:
+        print(f"{tag}  {error}")
+    if errors:
+        print(
+            f"cloudcdn-images: FAIL — {len(errors)} {what} fault(s)",
+            file=sys.stderr,
+        )
+    return bool(errors)
+
+
 def main() -> int:
     if not CDN.is_dir():
         print(f"error: CloudCDN checkout not found: {CDN}", file=sys.stderr)
         print("set CLOUDCDN_ROOT to its local path", file=sys.stderr)
         return 2
 
-    mark_errors = check_marks(THEMES, CDN)
-    for error in mark_errors:
-        print(f"THEME MARK  {error}")
-    if mark_errors:
-        print(
-            f"cloudcdn-images: FAIL — {len(mark_errors)} theme mark fault(s)",
-            file=sys.stderr,
-        )
+    if report_faults(check_marks(THEMES, CDN), "THEME MARK", "theme mark"):
         return 1
-
-    svg_errors = check_lang_svgs(THEMES, CDN)
-    for error in svg_errors:
-        print(f"LANG SVG  {error}")
-    if svg_errors:
-        print(
-            f"cloudcdn-images: FAIL — {len(svg_errors)} language-selector SVG fault(s)",
-            file=sys.stderr,
-        )
+    if report_faults(
+        check_lang_svgs(THEMES, CDN), "LANG SVG", "language-selector SVG"
+    ):
         return 1
 
     cdn_hashes: dict[str, Path] = {}
