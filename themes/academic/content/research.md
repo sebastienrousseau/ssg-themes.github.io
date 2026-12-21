@@ -176,7 +176,7 @@ announce_url: '/toolkit-docs/index.html'
 <header class="newsroom-section-head"><p class="newsroom-kicker">RESEARCH NOTES</p><h2>Research notes, newest first</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" tabindex="-1"><img alt="Notes on writing in public" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" tabindex="-1" aria-label="Notes on writing in public"><img alt="Notes on writing in public" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">RESEARCH NOTE · WRITING</span>
 <h3><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public</a></h3>
@@ -185,7 +185,7 @@ announce_url: '/toolkit-docs/index.html'
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/topics/index.html#methods" tabindex="-1"><img alt="One note per experiment" src="https://cloudcdn.pro/stocks/images/ryan-kim-qYbMxJaMIhY-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/topics/index.html#methods" tabindex="-1" aria-label="One note per experiment"><img alt="One note per experiment" src="https://cloudcdn.pro/stocks/images/ryan-kim-qYbMxJaMIhY-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">RESEARCH NOTE · METHODS</span>
 <h3><a href="/topics/index.html#methods">One note per experiment</a></h3>
@@ -194,7 +194,7 @@ announce_url: '/toolkit-docs/index.html'
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/topics/index.html#software" tabindex="-1"><img alt="A reference built from the code" src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/topics/index.html#software" tabindex="-1" aria-label="A reference built from the code"><img alt="A reference built from the code" src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">RESEARCH NOTE · SOFTWARE</span>
 <h3><a href="/topics/index.html#software">A reference built from the code</a></h3>
@@ -203,7 +203,7 @@ announce_url: '/toolkit-docs/index.html'
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/topics/index.html#standards" tabindex="-1"><img alt="Dates, times and time zones in data files" src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/topics/index.html#standards" tabindex="-1" aria-label="Dates, times and time zones in data files"><img alt="Dates, times and time zones in data files" src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">RESEARCH NOTE · STANDARDS</span>
 <h3><a href="/topics/index.html#standards">Dates, times and time zones in data files</a></h3>
@@ -212,7 +212,7 @@ announce_url: '/toolkit-docs/index.html'
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/topics/index.html#teaching" tabindex="-1"><img alt="Teaching reproducible analysis in one term" src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/topics/index.html#teaching" tabindex="-1" aria-label="Teaching reproducible analysis in one term"><img alt="Teaching reproducible analysis in one term" src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">RESEARCH NOTE · TEACHING</span>
 <h3><a href="/topics/index.html#teaching">Teaching reproducible analysis in one term</a></h3>
@@ -221,7 +221,7 @@ announce_url: '/toolkit-docs/index.html'
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/topics/index.html#writing" tabindex="-1"><img alt="Corrections made in the open" src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/topics/index.html#writing" tabindex="-1" aria-label="Corrections made in the open"><img alt="Corrections made in the open" src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">RESEARCH NOTE · WRITING</span>
 <h3><a href="/topics/index.html#writing">Corrections made in the open</a></h3>
