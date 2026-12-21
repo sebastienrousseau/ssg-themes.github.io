@@ -562,7 +562,16 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 
 @media (max-width: 40rem) {
   .brand-badge { display: none; }
-  .nav-toggle span { display: none; }
+  /* The word leaves the row but stays the button's accessible name:
+     display: none took the name with it (axe button-name). */
+  .nav-toggle span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
   .header-actions { gap: 0; }
   .header-inner { gap: 0; }
 }
