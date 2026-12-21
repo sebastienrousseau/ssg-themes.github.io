@@ -86,7 +86,7 @@ lead: "I checked bank valuations for years, then studied how old ledgers stayed 
       <li class="audience-item"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg></span><h3>Ledgers before automation</h3><p>How clearing houses, trade money and audit trails worked on the great trade routes of the 1800s and 1900s.</p></li>
       <li class="audience-item"><span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2M8.5 11l1.8 1.8 3.2-3.6"/></svg></span><h3>Small tools that test rules</h3><p>Small test tools that replay past pricing and cash shocks, to check that a person can step in in time.</p></li>
     </ul>
-    <p class="section-more"><a class="text-link" href="../notes/">Read the published notes <span aria-hidden="true">→</span></a></p>
+    <p class="section-more"><a class="text-link" href="../notes/">Read the published notes</a></p>
   </div>
 </section>
 <section class="content-section" aria-labelledby="sample-heading">

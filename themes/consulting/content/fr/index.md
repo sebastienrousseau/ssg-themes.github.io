@@ -117,7 +117,7 @@ hero_note: "Trente minutes, sans frais. Une note de cadrage écrite suit sous ci
         <ul class="offer-scope"><li>Un document préparatoire écrit pour des non-spécialistes</li><li>Une séance de deux heures avec votre conseil ou votre comité</li><li>Une liste de questions à reprendre à chaque revue</li></ul>
       </article>
     </div>
-    <p class="section-more"><a class="text-link" href="services/">Comparer périmètres, délais et honoraires <span aria-hidden="true">→</span></a></p>
+    <p class="section-more"><a class="text-link" href="services/">Comparer périmètres, délais et honoraires</a></p>
   </div>
 </section>
 <section class="proof" aria-labelledby="proof-heading">
@@ -145,13 +145,13 @@ hero_note: "Trente minutes, sans frais. Une note de cadrage écrite suit sous ci
         <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3h9l4 4v14H6Z"/><path d="M14 3v5h5M9 12h7M9 16h7"/></svg></span>
         <h3>Un raisonnement public</h3>
         <p>Des notes de fond exposent ma façon de penser, pour que vous puissiez la tester avant de m’engager.</p>
-        <p><a class="text-link" href="notes/">Lire les notes <span aria-hidden="true">→</span></a></p>
+        <p><a class="text-link" href="notes/">Lire les notes</a></p>
       </article>
       <article class="proof-tile">
         <span class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="6" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="M8.5 6H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.5"/></svg></span>
         <h3>Une méthode écrite</h3>
         <p>Chaque étape, son livrable et son délai tiennent sur une page.</p>
-        <p><a class="text-link" href="methode/">Voir le déroulé d’une mission <span aria-hidden="true">→</span></a></p>
+        <p><a class="text-link" href="methode/">Voir le déroulé d’une mission</a></p>
       </article>
     </div>
     <p class="proof-note">Maren Hollowell est une conseillère fictive d’exemple : ce site ne montre donc ni noms de clients, ni logos, ni témoignages. Un cabinet réel ajoute les siens, avec leur accord.</p>
@@ -177,7 +177,7 @@ hero_note: "Trente minutes, sans frais. Une note de cadrage écrite suit sous ci
       <p class="section-eyebrow">À propos</p>
       <h2 id="about-heading" class="section-title">Une seule interlocutrice, du début à la fin.</h2>
       <p>J’ai commencé au contrôle produit, à valider les valorisations de fin de mois. Je me suis ensuite formée à l’histoire économique. J’ai étudié comment les chambres de compensation ont gardé des registres fiables lors des vagues d’automatisation précédentes. Je travaille seule : la personne du premier appel est celle qui réalise la mission.</p>
-      <p><a class="text-link" href="a-propos/">Lire le parcours complet <span aria-hidden="true">→</span></a></p>
+      <p><a class="text-link" href="a-propos/">Lire le parcours complet</a></p>
     </div>
     <dl class="facts">
       <div><dt>Parcours</dt><dd>Contrôle produit, puis histoire économique</dd></div>
