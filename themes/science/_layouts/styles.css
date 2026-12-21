@@ -1948,8 +1948,13 @@ h1, h2, h3, h4, p, li, dd, dt, figcaption { overflow-wrap: break-word; }
    which is why `min-width: 0` above was not enough on its own. `anywhere`
    is the one that reduces min-content, and it still only breaks a word that
    cannot otherwise fit. French "L'infrastructure" at hero size measures
-   254px against a 288px column here, and wider on CI's font metrics. */
-.hero-copy :is(h1, h2, p) { overflow-wrap: anywhere; }
+   254px against a 288px column here, and wider on CI's font metrics.
+   The home page's hero is `.sci-hero-copy`, which this rule missed: its
+   own `overflow-wrap: anywhere` sits in a layer and loses to the unlayered
+   safety net above, so French "L'échantillonnage" widened the hero's
+   track past a 320px viewport on CI's font metrics. */
+.hero-copy :is(h1, h2, p),
+.sci-hero-copy :is(h1, h2, p) { overflow-wrap: anywhere; }
 
 /* A sticky masthead can cover whatever the keyboard scrolls to, which is
    what WCAG 2.4.11 and 2.4.12 forbid. Reserving its height as scroll
