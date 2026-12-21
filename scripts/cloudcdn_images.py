@@ -12,7 +12,9 @@ import hashlib
 import os
 import re
 import sys
+from html.parser import HTMLParser
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import lang_switch
 
@@ -66,12 +68,12 @@ FLAGS_PENDING: frozenset[str] = frozenset()
 BEONUX = Path("clients") / "beonux-icons" / "v1"
 
 
-# Themes that list cloudcdn.pro in their allowed origins load photography
-# straight from it, e.g. https://cloudcdn.pro/stocks/images/x-640.webp. A
+# Every theme loads its photography and video straight from CloudCDN,
+# e.g. https://cloudcdn.pro/stocks/images/x-640.webp. A
 # client asset is served without its `clients/` prefix, so a URL path
 # resolves to either <cdn>/<path> or <cdn>/clients/<path>.
 CDN_URL = re.compile(
-    rb"https://cloudcdn\.pro/([A-Za-z0-9_./-]+?\.(?:avif|gif|jpe?g|png|webp))\b"
+    rb"https://cloudcdn\.pro/([A-Za-z0-9_./-]+?\.(?:avif|gif|ico|jpe?g|mp4|png|webm|webp))\b"
 )
 
 
@@ -91,6 +93,136 @@ def cdn_url_rasters(theme_root: Path, cdn: Path) -> tuple[set[str], set[str]]:
             exists = (cdn / rel).is_file() or (cdn / "clients" / rel).is_file()
             (found if exists else missing).add(rel)
     return found, missing
+
+
+# The owner's rule: every image and video a page shows is served from
+# cloudcdn.pro, never from the site's own origin or any other host. There
+# is no exception for photographs, social cards, screenshots or favicons.
+# This reads what the built site actually loads: HTML attributes that
+# fetch media, CSS url() in stylesheets, <style> blocks and style
+# attributes, and the strings of JSON-LD. Text in code samples and plain
+# links to a file are not loads, and SVG and data: URIs are not rasters.
+MEDIA_HOST = "cloudcdn.pro"
+MEDIA_EXTENSIONS = RASTER_EXTENSIONS | {".bmp", ".ico", ".m4v", ".mov", ".mp4",
+                                        ".ogv", ".webm"}
+FETCH_ATTRS = {"src", "poster", "data"}
+SRCSET_ATTRS = {"srcset", "imagesrcset"}
+CSS_URL = re.compile(r"""url\(\s*['"]?([^'")]+?)['"]?\s*\)""")
+JSON_STRING = re.compile(r'"((?:[^"\\]|\\.)*)"')
+
+
+def is_media(url: str) -> bool:
+    path = urlsplit(url.strip()).path
+    return Path(path).suffix.lower() in MEDIA_EXTENSIONS
+
+
+def off_cdn(url: str) -> bool:
+    """True when a media URL is not served by cloudcdn.pro."""
+    parts = urlsplit(url.strip())
+    if parts.scheme in {"data", "blob"}:
+        return False
+    return not (parts.scheme == "https" and parts.hostname == MEDIA_HOST)
+
+
+def srcset_urls(value: str) -> list[str]:
+    return [chunk.split()[0] for chunk in value.split(",") if chunk.split()]
+
+
+def attr_urls(tag: str, attrs: dict[str, str]) -> list[str]:
+    """Media URLs a start tag makes the browser fetch."""
+    urls = [attrs[name] for name in FETCH_ATTRS & attrs.keys()]
+    for name in SRCSET_ATTRS & attrs.keys():
+        urls.extend(srcset_urls(attrs[name]))
+    if tag in {"link", "meta"}:
+        urls.extend(attrs[name] for name in ("href", "content") if name in attrs)
+    urls.extend(CSS_URL.findall(attrs.get("style", "")))
+    return urls
+
+
+class MediaRefs(HTMLParser):
+    """Collect every media URL an HTML page loads."""
+
+    def __init__(self) -> None:
+        super().__init__(convert_charrefs=True)
+        self.urls: list[str] = []
+        self.mode = ""
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        values = {name: value or "" for name, value in attrs}
+        self.urls.extend(attr_urls(tag, values))
+        kind = values.get("type", "")
+        self.mode = "css" if tag == "style" else (
+            "json" if tag == "script" and kind.endswith("json") else "")
+
+    def handle_endtag(self, tag: str) -> None:
+        self.mode = ""
+
+    def handle_data(self, data: str) -> None:
+        if self.mode == "css":
+            self.urls.extend(CSS_URL.findall(data))
+        elif self.mode == "json":
+            self.urls.extend(JSON_STRING.findall(data))
+
+
+def page_media(path: Path) -> list[str]:
+    text = path.read_text(encoding="utf-8", errors="replace")
+    if path.suffix == ".css":
+        return CSS_URL.findall(text)
+    parser = MediaRefs()
+    parser.feed(text)
+    return parser.urls
+
+
+def off_cdn_media(public: Path) -> list[tuple[Path, str]]:
+    """Every (file, url) where a built page or stylesheet loads media off CloudCDN."""
+    found: list[tuple[Path, str]] = []
+    for path in sorted(public.rglob("*")):
+        if not path.is_file() or path.suffix not in {".html", ".css"}:
+            continue
+        found.extend((path, url) for url in page_media(path)
+                     if is_media(url) and off_cdn(url))
+    return found
+
+
+def report_off_cdn(public: Path) -> int:
+    """Print every off-CloudCDN media load in the build; return the count."""
+    found = off_cdn_media(public)
+    for url in sorted({url for _, url in found}):
+        pages = sorted({str(path.relative_to(public)) for path, u in found if u == url})
+        print(f"OFF CLOUDCDN  {url}  ({len(pages)} file(s), e.g. {pages[0]})")
+    return len(found)
+
+
+def check_build(public: Path, cdn: Path) -> bool:
+    """Print the build's media faults; True when there is any."""
+    if not public.is_dir():
+        print(f"cloudcdn-images: FAIL — no build at {public}; run `make build` first",
+              file=sys.stderr)
+        return True
+    unpublished = missing_cdn_urls(public, cdn)
+    for rel in sorted(unpublished):
+        print(f"NOT ON CLOUDCDN  build: https://cloudcdn.pro/{rel}")
+    off_cdn_loads = report_off_cdn(public)
+    if unpublished:
+        print(f"cloudcdn-images: FAIL — {len(unpublished)} CloudCDN URL(s) in the build are "
+              "not in the checkout (scripts/cdn_previews.py export <checkout>)",
+              file=sys.stderr)
+    if off_cdn_loads:
+        print(f"cloudcdn-images: FAIL — {off_cdn_loads} image or video load(s) in the "
+              "build are not served from cloudcdn.pro", file=sys.stderr)
+    return bool(unpublished or off_cdn_loads)
+
+
+def missing_cdn_urls(public: Path, cdn: Path) -> set[str]:
+    """CloudCDN media paths the built pages load that the checkout lacks."""
+    missing: set[str] = set()
+    for page in public.rglob("*"):
+        if page.is_file() and page.suffix in {".html", ".css"}:
+            for match in CDN_URL.finditer(page.read_bytes()):
+                rel = match.group(1).decode()
+                if not ((cdn / rel).is_file() or (cdn / "clients" / rel).is_file()):
+                    missing.add(rel)
+    return missing
 
 
 def has_client_logo_master(theme: str, stem: str) -> bool:
@@ -294,30 +426,24 @@ def main() -> int:
         )
         return 1
 
+    if check_build(REPO / "public", CDN):
+        return 1
+
     expected_themes = [
         path.name for path in theme_dirs if path.name not in VECTOR_ONLY_THEMES
     ]
-    non_photographic = [name for name in expected_themes if name not in photographic_themes]
-    unreferenced = [name for name in expected_themes if name not in referenced_themes]
-    if non_photographic:
-        print(
-            "cloudcdn-images: FAIL — themes without CloudCDN imagery: "
-            + ", ".join(non_photographic),
-            file=sys.stderr,
-        )
-        return 1
-    if unreferenced:
-        print(
-            "cloudcdn-images: FAIL — themes without referenced CloudCDN imagery: "
-            + ", ".join(unreferenced),
-            file=sys.stderr,
-        )
-        return 1
+    for label, found in (("", photographic_themes), ("referenced ", referenced_themes)):
+        absent = [name for name in expected_themes if name not in found]
+        if absent:
+            print(f"cloudcdn-images: FAIL — themes without {label}CloudCDN imagery: "
+                  + ", ".join(absent), file=sys.stderr)
+            return 1
 
     print(
-        f"cloudcdn-images: PASS — {len(source_assets)} raster asset(s) across "
-        f"{len(photographic_themes)} themes trace to a CloudCDN master and every "
-        "theme references CloudCDN imagery"
+        f"cloudcdn-images: PASS — {len(source_assets)} local raster(s) and "
+        f"{len(photographic_themes)} themes trace to CloudCDN, every "
+        "theme references CloudCDN imagery and the build loads no image or "
+        "video from anywhere else"
     )
     return 0
 

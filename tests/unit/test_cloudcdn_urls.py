@@ -54,5 +54,23 @@ class CloudcdnUrlTests(unittest.TestCase):
             self.assertEqual(cloudcdn_images.cdn_url_rasters(theme, cdn), (set(), set()))
 
 
+class BuiltPageUrlTests(unittest.TestCase):
+    """The build points previews at hashed CloudCDN names no theme source
+    names, so the published pages are checked against the checkout too."""
+
+    def test_unpublished_url_in_build_is_reported(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            _, cdn = theme_with(tmp, "")
+            public = Path(tmp) / "public"
+            (public / "blog").mkdir(parents=True)
+            (public / "blog" / "index.html").write_text(
+                '<meta property="og:image" content="https://cloudcdn.pro/static-site-generator/v1/'
+                'themes/blog/screenshot.1a2b3c4d.png">'
+                '<img src="https://cloudcdn.pro/stocks/images/desk-640.webp" alt="">',
+                encoding="utf-8")
+            self.assertEqual(cloudcdn_images.missing_cdn_urls(public, cdn),
+                             {"static-site-generator/v1/themes/blog/screenshot.1a2b3c4d.png"})
+
+
 if __name__ == "__main__":
     unittest.main()
