@@ -297,7 +297,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .facets legend { width: 100%; margin-block-end: 0.25rem; padding: 0; color: var(--ink-muted); font-size: 0.875rem; font-weight: 600; }
 .facets label { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; padding-inline-end: 0.6rem; font-size: 0.9375rem; cursor: pointer; }
 .facets input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--accent); }
-.facets-reset { margin-inline-start: auto; }
+.facets-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-inline-start: auto; }
 .results { margin-block: 2rem 1.25rem; font-size: 1.3125rem; letter-spacing: 0.011em; }
 .prose.shop-grid { max-width: none; }
 .product-grid { display: grid; gap: 2.5rem var(--gap); grid-template-columns: repeat(3, 1fr); }
@@ -476,7 +476,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
   .service-grid, .swatch-grid, .fit-grid { grid-template-columns: 1fr; }
   .hero-media figcaption { position: static; padding: 0.75rem 1rem; }
   .hero-media figcaption a { padding: 0; background: transparent; }
-  .facets-reset { margin-inline-start: 0; }
+  .facets-actions { margin-inline-start: 0; }
 }
 @media (max-width: 36rem) {
   .product-grid { grid-template-columns: 1fr; }

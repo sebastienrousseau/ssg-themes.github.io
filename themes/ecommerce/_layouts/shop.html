@@ -15,7 +15,7 @@
     <a class="chip chip-lighting" href="#lighting">{{cat_lighting}}</a>
     <a class="chip chip-decor" href="#decor">{{cat_decor}}</a>
   </nav>
-  <form class="facets" aria-labelledby="facets-heading">
+  <form class="facets" method="dialog" aria-labelledby="facets-heading">
     <h2 class="visually-hidden" id="facets-heading">{{label_filters}}</h2>
     <fieldset>
       <legend>{{label_material}}</legend>
@@ -32,7 +32,10 @@
       <label><input type="radio" name="price" id="p-mid" value="mid"> {{price_mid}}</label>
       <label><input type="radio" name="price" id="p-high" value="high"> {{price_high}}</label>
     </fieldset>
-    <button class="button button-quiet facets-reset" type="reset">{{label_reset}}</button>
+    <div class="facets-actions">
+      <button class="button button-primary facets-apply" type="submit">{{label_apply}}</button>
+      <button class="button button-quiet facets-reset" type="reset">{{label_reset}}</button>
+    </div>
   </form>
   <h2 class="results" id="results-heading" data-results data-label-one="{{label_results_one}}" data-label-many="{{label_results_many}}">{{label_results_all}}</h2>
   <div class="prose shop-grid">{{!content}}</div>

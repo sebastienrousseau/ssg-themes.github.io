@@ -105,6 +105,14 @@
     var later = function () { window.requestAnimationFrame(countVisible); };
     form.addEventListener('change', later);
     form.addEventListener('reset', function () { window.setTimeout(countVisible, 0); });
+    /* The filters already apply as they change, so "Show results" only
+       takes the reader to them. The form's method is "dialog", so without
+       this script submitting it changes nothing and loses no choice. */
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      results.setAttribute('tabindex', '-1');
+      results.focus();
+    });
     window.addEventListener('hashchange', later);
     countVisible();
   }
