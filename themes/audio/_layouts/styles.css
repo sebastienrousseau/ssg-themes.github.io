@@ -720,15 +720,21 @@ main > .stage:first-child {
 
 .section-head {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-2xs);
   margin-block-end: var(--space-m);
+  min-inline-size: 0;
+}
+.section-head > * {
+  min-inline-size: 0;
 }
 .section-head h2 {
-  font-size: clamp(var(--step-4), 6vw, var(--step-6));
+  font-size: clamp(1.75rem, 6vw, var(--step-6));
   font-weight: 800;
   line-height: 0.95;
   letter-spacing: -0.022em;
   text-transform: uppercase;
+  overflow-wrap: anywhere;
 }
 .section-head p:not(.eyebrow) { max-inline-size: var(--measure); color: var(--ink-soft); }
 .section-head-row {

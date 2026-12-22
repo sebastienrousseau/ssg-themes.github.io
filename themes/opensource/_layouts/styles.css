@@ -479,7 +479,7 @@
   }
 
   /* Wide header: the name stays on one line next to the full menu. */
-  @media (min-width: 75rem) {
+  @media (min-width: 84rem) {
     .brand {
       flex-shrink: 0;
       white-space: nowrap;
@@ -2318,7 +2318,7 @@
     display: none;
   }
 
-  @media (max-width: 74.999rem) {
+  @media (max-width: 83.999rem) {
     .header-inner {
       position: relative;
     }

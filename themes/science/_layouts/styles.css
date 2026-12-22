@@ -2090,8 +2090,8 @@ html { scroll-padding-block-start: 5.5rem; }
       grid-template-columns: auto minmax(0,1fr);
       grid-template-rows: var(--topbar-height, 4rem);
       margin-inline: auto;
-      max-inline-size: var(--topbar-max-width, 75rem);
-      padding-inline: var(--topbar-gutter, 1.5rem);
+      max-inline-size: var(--topbar-max-width, 84rem);
+      padding-inline: var(--topbar-gutter, 1rem);
     }
     .topbar-brand {
       align-items: center;
@@ -2117,7 +2117,7 @@ html { scroll-padding-block-start: 5.5rem; }
     }
     .topbar-links {
       display: flex;
-      gap: var(--topbar-gap, 1.25rem);
+      gap: var(--topbar-gap, clamp(0.45rem, 0.9vw, 0.9rem));
       list-style: none;
       margin: 0;
       padding: 0;
@@ -2667,8 +2667,12 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 
   .sci-hero-grid {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: clamp(2rem, 1rem + 3vw, 3.5rem);
     align-items: center;
+  }
+  .sci-hero-grid > * {
+    min-width: 0;
   }
 
   @media (min-width: 60rem) {
@@ -2679,8 +2683,21 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 
   .sci-hero-copy {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 1.25rem;
     min-width: 0;
+  }
+  .sci-hero-copy > * {
+    min-width: 0;
+  }
+  @media (max-width: 26rem) {
+    .sci-hero-copy h1 {
+      font-size: clamp(1.65rem, 7.2vw, 2.05rem);
+      overflow-wrap: anywhere;
+    }
+    .sci-hero .container {
+      padding-inline: 1rem;
+    }
   }
 
   .sci-hero-copy h1 {
@@ -2766,6 +2783,10 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 
   .sci-tabpanel {
     padding: 0.5rem 0.5rem 0.5rem 1rem;
+  }
+
+  html:not(.no-js) [data-tabs]:not([data-tabs-ready]) .sci-tabpanel ~ .sci-tabpanel {
+    display: none;
   }
 
   .sci-tabpanel-label {
@@ -3504,10 +3525,10 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
 /* From the wide breakpoint to 80em the one-row bar is tight, longest in
    French: the toggle shows the glyph alone (the code stays in its
    accessible name) and the actions close up. */
-@media (min-width: 64em) and (max-width: 79.999em) {
+@media (min-width: 64em) and (max-width: 85.999em) {
   .topbar .ap-lang-toggle { inline-size: 2.75rem; justify-content: center; padding-inline: 0; }
   .topbar .ap-lang-current { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .topbar-actions, .topbar-actions:has(> .topbar-cta) { column-gap: .375rem; }
+  .topbar-actions, .topbar-actions:has(> .topbar-cta) { column-gap: .375rem; gap: .375rem; }
 }
 
 /* lang-switch:start

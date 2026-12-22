@@ -217,7 +217,7 @@ blockquote p { max-width: 31ch; font: 600 var(--step-2)/1.25 var(--font-sans); }
 figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .page-grid { display: grid; grid-template-columns: minmax(16rem, 0.65fr) minmax(0, 1fr); gap: clamp(3rem, 8vw, 9rem); align-items: start; }
 .page-grid > * { min-width: 0; }
-.page-grid header { position: sticky; top: 7rem; display: grid; gap: 1rem; }
+.page-grid header { position: sticky; top: 7rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1rem; min-width: 0; }
 .prose { max-width: 68ch; }
 .prose > * + * { margin-block-start: 1.6lh; }
 .prose h2 { margin-block-start: 1.8em; }
@@ -275,7 +275,7 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .style-product h1 { max-width: 19ch; font-size: clamp(2.2rem, 4.6vw, 4.1rem); }
 }
 @media (max-width: 64rem) {
-.page-grid { grid-template-columns: 1fr; }
+.page-grid { grid-template-columns: minmax(0, 1fr); }
 .page-grid header { position: static; }
 .proof-note { grid-column: 1 / -1; border-block-start: 1px solid var(--line-soft); }
 .site-nav > #ssg-search-btn { width: 2.75rem; padding: 0; }
@@ -522,7 +522,7 @@ a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
 .status.warn { color: var(--st-warn); }
 .status.fail { color: var(--st-fail); }
 /* Evidence: a finding is worth what the exchange behind it is worth. */
-.evidence { display: grid; grid-template-columns: repeat(auto-fit, minmax(19rem, 1fr)); gap: 1.25rem; }
+.evidence { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: 1.25rem; }
 .evidence article { padding: 1.1rem; border: 1px solid var(--line-soft); border-inline-start: 4px solid var(--accent); border-radius: 0 0.6rem 0.6rem 0; background: var(--surface); }
 .evidence article > p:first-child { margin: 0; color: var(--ink-muted); font-size: 0.8rem; font-variant-numeric: tabular-nums; }
 .evidence h3 { margin: 0.35rem 0 0.7rem; font-size: 1.02rem; }

@@ -722,7 +722,9 @@
     font-weight: 700;
     font-size: var(--step--1);
     text-decoration: none;
-    white-space: nowrap;
+    white-space: normal;
+    text-align: center;
+    max-inline-size: 100%;
     cursor: pointer;
   }
 

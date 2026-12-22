@@ -338,8 +338,8 @@ kbd { display: inline-grid; place-items: center; min-width: 1.5rem; margin: 0; p
 
 /* Panels */
 .cc-panel { display: grid; align-content: start; gap: 0.9rem; min-width: 0; padding: 1.1rem 1.25rem 1.25rem; border: 1px solid var(--line-soft); border-radius: var(--radius-xl); background: var(--surface); box-shadow: var(--shadow); }
-.cc-panel-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; }
-.cc-panel-head h2 { flex: 0 0 auto; font-size: var(--fs-lg); }
+.cc-panel-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.15rem 0.75rem; min-width: 0; }
+.cc-panel-head h2 { flex: 0 1 auto; min-width: 0; overflow-wrap: anywhere; font-size: var(--fs-lg); }
 .cc-panel-head p { flex: 1 1 14rem; max-width: none; color: var(--ink-soft); font-size: var(--fs-md); }
 /* FAQ panel under the page text: the shared question list on the panel surface. */
 .cc-faq { padding: 1.618rem; }
@@ -497,8 +497,14 @@ th.cc-num .cc-sort { flex-direction: row-reverse; }
 .cc-skel { display: block; height: 0.75rem; border-radius: var(--radius-pill); background: linear-gradient(90deg, var(--surface-soft) 0%, var(--line-soft) 50%, var(--surface-soft) 100%) 0 0 / 200% 100%; animation: cc-shimmer 1.4s ease-in-out infinite; }
 .cc-skel-short { width: 60%; }
 @keyframes cc-shimmer { to { background-position: -200% 0; } }
-.cc-states { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: var(--gap); }
-.cc-state-demo { display: grid; gap: 0.5rem; }
+.cc-states { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: var(--gap); min-width: 0; }
+.cc-state-demo { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5rem; min-width: 0; margin: 0; }
+.cc-state { min-width: 0; max-width: 100%; }
+.cc-state p, .cc-state .button { min-width: 0; max-width: 100%; white-space: normal; overflow-wrap: anywhere; text-align: center; }
+@media (max-width: 24rem) {
+  .cc-panel { padding-inline: 0.85rem; }
+  .cc-state { padding-inline: 0.75rem; }
+}
 .cc-state-demo figcaption { color: var(--ink-soft); font-size: var(--fs-xs); font-weight: 600; text-align: center; }
 
 /* Daily-check tracker */

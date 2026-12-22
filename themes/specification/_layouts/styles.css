@@ -257,8 +257,9 @@ body.style-visage {
 .style-visage .visage-closing .primary:hover { background:var(--vi-accent) !important; border-color:var(--vi-accent) !important; color:var(--vi-button-ink) !important; }
 
 .visage-intro { padding:clamp(4rem,6vw,6rem) 0 clamp(3rem,5vw,4.5rem); text-align:center; }
-.visage-intro .wrap { display:grid; justify-items:center; }
-.visage-intro h1 { max-width:22ch; margin:.9rem 0 0; font-size:clamp(3rem,5.5vw,5.25rem); line-height:1; letter-spacing:-0.022em; }
+.visage-intro .wrap { display:grid; grid-template-columns:minmax(0, 1fr); justify-items:center; }
+.visage-intro .wrap > * { min-width:0; max-width:100%; }
+.visage-intro h1 { max-width:min(22ch, 100%); margin:.9rem 0 0; font-size:clamp(2rem,7vw,5.25rem); line-height:1.05; letter-spacing:-0.022em; overflow-wrap:anywhere; }
 .visage-intro h1 em { color:var(--vi-accent); font-style:normal; }
 .visage-intro>div>p:not(.lilac-label) { max-width:62ch; margin:1.75rem auto; color:var(--vi-muted); font-size:clamp(1.06rem,1.5vw,1.2rem); line-height:1.6; }
 .style-visage .actions { display:flex; gap:.75rem; }
@@ -1505,6 +1506,19 @@ html { scroll-padding-block-start: 5.5rem; }
 /* Gate fixes: reflow at 320px, readable code without scroll traps, AAA
    contrast in every mode. Unlayered so they win over the layered rules. */
 .page-grid header .breadcrumb .sep { color: var(--vi-muted); }
+.page-grid,
+.page-grid header { min-width: 0; }
+@media (max-width: 64rem) {
+  .page-grid { grid-template-columns: minmax(0, 1fr); }
+}
+.page-grid header { grid-template-columns: minmax(0, 1fr); }
+.page-grid header .breadcrumb,
+.page-grid header .breadcrumb ol,
+.page-grid header .breadcrumb li { min-width: 0; max-width: 100%; }
+.page-grid header .breadcrumb ol { display: flex; flex-wrap: wrap; align-items: center; }
+.page-grid header .breadcrumb li { overflow-wrap: anywhere; white-space: normal; }
+.style-visage .actions { flex-wrap: wrap; justify-content: center; max-width: 100%; }
+.style-visage .actions a { max-width: 100%; white-space: normal; text-align: center; }
 .terminal-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
 @media (max-width: 64rem) {
   .terminal-grid { grid-template-columns: minmax(0, 1fr); }
