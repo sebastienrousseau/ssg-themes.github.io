@@ -549,7 +549,7 @@ function fallbackCopy(text, done) {
  * newsletter widget submits as GET to /contact/?email=…&subject=newsletter
  * &message=…, so on arrival we pull those values into the matching
  * form fields and focus the Name field (the only one not pre-filled).
- * The contact form's own reCAPTCHA flow then takes over from there —
+ * The contact form's own reCAPTCHA flow then takes over from there:
  * no AJAX shenanigans, no form-service interstitial, no tracker-blocker
  * conflicts. Acts only on the contact page (or any page hosting the
  * full ap-form contact form); silently no-ops elsewhere.

@@ -927,9 +927,13 @@ def check_registration(root: Path) -> list[str]:
     """
     errors: list[str] = []
 
+    def _has_non_os_file(directory: Path) -> bool:
+        return any(f.name != ".DS_Store" for f in directory.rglob("*") if f.is_file())
+
     on_disk = sorted(
-        d.name for d in (root / "themes").iterdir()
-        if d.is_dir() and not d.name.startswith(".")
+        d.name
+        for d in (root / "themes").iterdir()
+        if d.is_dir() and not d.name.startswith(".") and _has_non_os_file(d)
     )
     if on_disk != sorted(THEMES):
         missing = set(on_disk) - set(THEMES)

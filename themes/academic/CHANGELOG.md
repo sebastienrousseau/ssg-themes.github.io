@@ -1,11 +1,15 @@
 # Changelog
 
-All notable changes to the Profile theme are recorded here. The format
+All notable changes to the Academic theme are recorded here. The format
 follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
 ### Changed
+
+- Home layout and sample home pages cap `<main>` at seven `<section>`
+  regions and promote "Get in touch" (`ui_get_in_touch`) as the single
+  primary `.pill` call to action in both the hero and the closing banner.
 
 - The layouts follow the reference profile site again: announcement
   bar, the four-menu header and footer with an RSS link, the profile

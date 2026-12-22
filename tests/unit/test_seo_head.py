@@ -44,6 +44,26 @@ class FixPage(unittest.TestCase):
     def test_home_page_is_a_website(self) -> None:
         self.assertIn('og:type" content="website"', seo_head.fix_page(HEAD, home=True))
 
+    def test_noindex_page_drops_hreflang_and_canonicalises_internal_index_links(self) -> None:
+        sample = HEAD.replace("</head>", '</head><body><a href="/research/about/index.html">About</a></body>')
+        out = seo_head.fix_page(sample, home=False, force_noindex=True)
+        self.assertIn('content="noindex, follow"', out)
+        self.assertNotIn("hreflang=", out)
+        self.assertIn('href="/research/about/"', out)
+
+    def test_promotes_post_lead_and_author_card_asides_for_reader_view(self) -> None:
+        sample = HEAD.replace(
+            "</head>",
+            '</head><body><article class="report-article">'
+            '<aside class="post-lead"><p class="post-lead-tldr">TL;DR.</p></aside>'
+            '<aside class="author-card" aria-label="À propos"><span>Nora</span></aside>'
+            "</article></body>",
+        )
+        out = seo_head.fix_page(sample, home=False)
+        self.assertIn('<section class="post-lead" aria-label="Article summary">', out)
+        self.assertIn('<section class="author-card" aria-label="À propos">', out)
+        self.assertNotIn("<aside", out)
+
     def test_idempotent(self) -> None:
         once = seo_head.fix_page(HEAD, home=True)
         self.assertEqual(seo_head.fix_page(once, home=True), once)
@@ -70,6 +90,28 @@ class Prune(unittest.TestCase):
             self.assertTrue((root / "robots.txt").exists())
             self.assertTrue((root / "feeds" / "rss.xml").exists())
             self.assertFalse((root / "about" / "sitemap.xml").exists())
+
+    def test_removes_empty_loc_news_sitemap_and_cleans_mixed_entries(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "news-sitemap.xml").write_text(
+                '<urlset><url><loc></loc><news:news></news:news></url></urlset>',
+                encoding="utf-8",
+            )
+            self.assertEqual(seo_head.prune(root), 1)
+            self.assertFalse((root / "news-sitemap.xml").exists())
+
+            (root / "news-sitemap.xml").write_text(
+                "<urlset>"
+                "<url><loc></loc><news:news></news:news></url>"
+                f"<url><loc>{O}/post/</loc></url>"
+                "</urlset>",
+                encoding="utf-8",
+            )
+            self.assertEqual(seo_head.prune(root), 0)
+            cleaned = (root / "news-sitemap.xml").read_text(encoding="utf-8")
+            self.assertNotIn("<loc></loc>", cleaned)
+            self.assertIn(f"<loc>{O}/post/</loc>", cleaned)
 
 
 if __name__ == "__main__":

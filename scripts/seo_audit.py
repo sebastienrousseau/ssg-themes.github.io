@@ -159,7 +159,7 @@ def audit(root):
             if prev and lv > prev + 1:
                 add(("W", "heading-skip", f"h{prev}->h{lv} {x[:50]}"))
             prev = lv
-        for k in ("og:title", "og:description", "og:image", "og:url", "og:type", "twitter:card"):
+        for k in ("og:title", "og:description", "og:image", "og:url", "og:type", "twitter:card", "twitter:title", "twitter:description", "twitter:image"):
             if not p.meta.get(k):
                 add(("E", "og-missing", k))
         if p.meta.get("og:url") and p.canon and p.meta["og:url"] != p.canon[0]:
@@ -206,6 +206,8 @@ def audit(root):
                 add(("E", "http-link", href))
             if href.startswith("javascript:"):
                 add(("E", "js-link", href))
+            if href.startswith(("/", ORIGIN + "/")) and re.search(r"/index\.html(?:[#?]|$)", href):
+                add(("W", "link-to-index-html", href))
         for j in p.jsonld:
             try:
                 json.loads(j)
@@ -257,6 +259,43 @@ def audit(root):
     for s in sm:
         if s not in idx:
             findings[s].append(("E", "sitemap-url-not-indexable-canonical", s))
+    # Every xml sitemap on disk must be non-empty, and no noindex/404 page may carry hreflang.
+    for xml_f in sorted(root.rglob("*sitemap*.xml")):
+        txt = xml_f.read_text(errors="replace")
+        if "<sitemapindex" not in txt and not re.search(r"<loc>[^<]+</loc>", txt):
+            findings[f"{ORIGIN}/{xml_f.relative_to(root).as_posix()}"].append(("E", "empty-sitemap-on-disk", ""))
+    for raw_f in sorted(root.rglob("*.html")):
+        rel = raw_f.relative_to(root).as_posix()
+        if rel.startswith(("_", "debug")):
+            continue
+        rp = Page()
+        rp.feed(raw_f.read_text(errors="replace"))
+        if any("noindex" in r for r in rp.robots) and rp.hreflang:
+            findings[url_of(raw_f, root)].append(("E", "noindex-has-hreflang", rp.hreflang))
+    # Every indexable canonical page must be reachable via at least one incoming link from an indexable page.
+    inbound = defaultdict(int)
+    for u, p in idx.items():
+        base_dir = u.rsplit("/", 1)[0] + "/"
+        for href, _txt, _a in p.links:
+            if not href or href.startswith(("#", "mailto:", "tel:", "javascript:")):
+                continue
+            clean = href.split("#", 1)[0].split("?", 1)[0]
+            if clean.startswith(ORIGIN + "/"):
+                tgt = clean
+            elif clean.startswith("/") and not clean.startswith("//"):
+                tgt = ORIGIN + clean
+            elif not clean.startswith(("http://", "https://", "//")):
+                from urllib.parse import urljoin
+                tgt = urljoin(base_dir, clean)
+            else:
+                continue
+            if not tgt.endswith("/") and "." not in tgt.rsplit("/", 1)[-1]:
+                tgt += "/"
+            if tgt != u:
+                inbound[tgt] += 1
+    for u in idx:
+        if u != f"{ORIGIN}/" and inbound[u] == 0:
+            findings[u].append(("W", "orphan-page", ""))
     return idx, findings
 
 

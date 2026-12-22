@@ -410,6 +410,7 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
   align-items: center;
   gap: var(--space-2xs);
   min-height: 44px;
+  min-width: 44px;
   color: var(--ink);
   font-family: var(--font-display);
   font-weight: 600;
@@ -570,6 +571,10 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 /* The smallest phones keep the mark and the controls; the name stays in
    the accessibility tree as the link's label. */
 @media (max-width: 24rem) {
+  .site-header .brand {
+    justify-content: center;
+    gap: 0;
+  }
   .site-header .brand-name {
     position: absolute;
     width: 1px;
@@ -1631,7 +1636,7 @@ html:root .ssg-search-footer kbd { padding: 1px 5px; border: 1px solid var(--lin
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .5rem;
+  gap: .618rem;
   min-block-size: 44px;
   min-inline-size: 44px;
   padding-block: 0;
@@ -1727,8 +1732,9 @@ html:root .ssg-search-footer kbd { padding: 1px 5px; border: 1px solid var(--lin
   text-underline-offset: .3em;
 }
 /* The flag is a secondary cue after the label and never larger than it:
-   one em square, the circle drawn on the 24-unit icon grid. */
-.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+   one em square, the circle drawn on the 24-unit icon grid, separated
+   from the label by the shared phi gap. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1.125em; block-size: 1.125em; margin-inline-start: .25rem; }
 @media (max-width: 30rem) {
   .ap-lang-toggle { padding-inline: .625rem; }
 }

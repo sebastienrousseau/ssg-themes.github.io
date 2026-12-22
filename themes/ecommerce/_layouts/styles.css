@@ -455,7 +455,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
   .site-nav a { font-size: 1.0625rem; }
   .no-js .nav-toggle { display: none; }
   .no-js .site-nav { display: flex; flex-direction: row; flex-wrap: wrap; }
-  .product { grid-template-columns: 1fr; grid-template-areas: "gallery" "buy" "details"; }
+  .product { grid-template-columns: 1fr; grid-template-areas: "buy" "gallery" "details"; }
   .buy { position: static; }
   .gallery { grid-auto-flow: column; grid-auto-columns: 88%; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; padding-block-end: 0.5rem; }
   .gallery-item { scroll-snap-align: start; }
@@ -810,7 +810,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .5rem;
+  gap: .618rem;
   min-block-size: 44px;
   min-inline-size: 44px;
   padding-block: 0;
@@ -906,8 +906,9 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   text-underline-offset: .3em;
 }
 /* The flag is a secondary cue after the label and never larger than it:
-   one em square, the circle drawn on the 24-unit icon grid. */
-.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+   one em square, the circle drawn on the 24-unit icon grid, separated
+   from the label by the shared phi gap. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1.125em; block-size: 1.125em; margin-inline-start: .25rem; }
 @media (max-width: 30rem) {
   .ap-lang-toggle { padding-inline: .625rem; }
 }

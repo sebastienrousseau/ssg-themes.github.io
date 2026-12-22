@@ -31,8 +31,17 @@ from pathlib import Path
 
 STRAY = ("robots.txt", "sitemap.xml", "news-sitemap.xml", "rss.xml", "manifest.json")
 ALTERNATE = re.compile(r'(<(?:link|xhtml:link)\b[^>]*\bhreflang="[^"]*"[^>]*\bhref=")([^"]*?)index\.html(")')
+HREFLANG_LINK = re.compile(r'\s*<link\b[^>]*\bhreflang="[^"]*"[^>]*\bhref="([^"]*)"[^>]*/?>')
+INTERNAL_INDEX_HREF = re.compile(r'(\bhref="/[^"#?]*?/)index\.html([#?"])')
 CANONICAL = re.compile(r'<link rel="canonical" href="([^"]+)"')
 DESCRIPTION = re.compile(r'<meta name="description" content="([^"]*)"')
+ROBOTS_META = re.compile(r'<meta name="robots" content="([^"]*)"')
+NARRATIVE_ASIDE = re.compile(
+    r'<aside\b([^>]*\bclass="[^"]*\b(?P<kind>post-lead|author-card)\b[^"]*"[^>]*)>([\s\S]*?)</aside>',
+    re.IGNORECASE,
+)
+DEFAULT_ARIA = {"post-lead": "Article summary", "author-card": "About the author"}
+THEMES_DIR = Path(__file__).resolve().parents[1] / "themes"
 
 
 def meta_re(prop: str) -> re.Pattern:
@@ -50,8 +59,24 @@ def is_home(page: Path, root: Path) -> bool:
     return rel == "index.html" or re.fullmatch(r"[a-z]{2}(-[a-z]+)?/index\.html", rel) is not None
 
 
-def fix_page(text: str, home: bool) -> str:
+def _promote_narrative_aside(match: re.Match) -> str:
+    attrs, kind, inner = match.group(1), match.group("kind").lower(), match.group(3)
+    if "aria-label=" not in attrs.lower() and "aria-labelledby=" not in attrs.lower():
+        attrs = f'{attrs} aria-label="{DEFAULT_ARIA[kind]}"'
+    return f"<section{attrs}>{inner}</section>"
+
+
+def fix_page(text: str, home: bool, force_noindex: bool = False) -> str:
     text = ALTERNATE.sub(r"\1\2\3", text)
+    text = INTERNAL_INDEX_HREF.sub(r"\1\2", text)
+    text = NARRATIVE_ASIDE.sub(_promote_narrative_aside, text)
+    if force_noindex:
+        text, n = ROBOTS_META.subn('<meta name="robots" content="noindex, follow"', text, count=1)
+        if n == 0:
+            text = text.replace("</head>", '<meta name="robots" content="noindex, follow"></head>', 1)
+    robots = ROBOTS_META.search(text)
+    if robots and "noindex" in robots.group(1).lower():
+        text = HREFLANG_LINK.sub("", text)
     canonical = CANONICAL.search(text)
     if canonical:
         url = canonical.group(1)
@@ -66,6 +91,42 @@ def fix_page(text: str, home: bool) -> str:
     return text
 
 
+def _source_requests_noindex(page: Path, root: Path) -> bool:
+    if root.parent.name != "public":
+        return False
+    content_dir = THEMES_DIR / root.name / "content"
+    if not content_dir.is_dir():
+        return False
+    rel = page.relative_to(root).as_posix()
+    stem = rel.removesuffix("/index.html") if rel.endswith("/index.html") else rel.removesuffix(".html")
+    md = content_dir / ("index.md" if stem == "index.html" else f"{stem}.md")
+    if not md.is_file():
+        return False
+    head = md.read_text(encoding="utf-8", errors="ignore")[:4096]
+    return bool(re.search(r'^robots:\s*["\']?[^"\'\n]*noindex', head, re.MULTILINE | re.IGNORECASE))
+
+
+def _strip_hreflang_to_noindex(root: Path) -> int:
+    noindex_urls: set[str] = set()
+    pages = list(root.rglob("*.html"))
+    for page in pages:
+        text = page.read_text(encoding="utf-8")
+        robots = ROBOTS_META.search(text)
+        canon = CANONICAL.search(text)
+        if robots and "noindex" in robots.group(1).lower() and canon:
+            noindex_urls.add(canon.group(1))
+    if not noindex_urls:
+        return 0
+    touched = 0
+    for page in pages:
+        text = page.read_text(encoding="utf-8")
+        cleaned = HREFLANG_LINK.sub(lambda m: "" if m.group(1) in noindex_urls else m.group(0), text)
+        if cleaned != text:
+            page.write_text(cleaned, encoding="utf-8")
+            touched += 1
+    return touched
+
+
 def prune(root: Path) -> int:
     referenced = set()
     for f in list(root.rglob("*.html")) + list(root.rglob("*.xml")):
@@ -74,12 +135,28 @@ def prune(root: Path) -> int:
     removed = 0
     for name in STRAY:
         for f in root.rglob(name):
-            if f.parent == root:
-                continue
             rel = f.relative_to(root).as_posix()
+            if f.parent == root:
+                if name == "news-sitemap.xml":
+                    cleaned = re.sub(
+                        r"\s*<url>\s*<loc>\s*</loc>[\s\S]*?</url>",
+                        "",
+                        f.read_text(errors="replace"),
+                    )
+                    if not re.search(r"<loc>\s*https?://[^<\s]+\s*</loc>", cleaned):
+                        f.unlink()
+                        removed += 1
+                    elif cleaned != f.read_text(errors="replace"):
+                        f.write_text(cleaned, encoding="utf-8")
+                continue
             if any(r.endswith("/" + rel) for r in referenced):
                 continue
             f.unlink()
+            removed += 1
+    for sm in root.glob("sitemap-*.xml"):
+        rel = sm.relative_to(root).as_posix()
+        if not any(r.endswith("/" + rel) for r in referenced):
+            sm.unlink()
             removed += 1
     return removed
 
@@ -93,10 +170,11 @@ def main() -> int:
         changed = 0
         for page in root.rglob("*.html"):
             text = page.read_text(encoding="utf-8")
-            fixed = fix_page(text, is_home(page, root))
+            fixed = fix_page(text, is_home(page, root), _source_requests_noindex(page, root))
             if fixed != text:
                 page.write_text(fixed, encoding="utf-8")
                 changed += 1
+        changed += _strip_hreflang_to_noindex(root)
         for sitemap in root.glob("sitemap-*.xml"):
             text = sitemap.read_text(encoding="utf-8")
             fixed = ALTERNATE.sub(r"\1\2\3", re.sub(r"(<loc>[^<]*?)index\.html(</loc>)", r"\1\2", text))

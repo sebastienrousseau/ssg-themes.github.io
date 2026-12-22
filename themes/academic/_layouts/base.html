@@ -21,13 +21,13 @@
     <meta name="referrer" content="strict-origin-when-cross-origin" />
 
     <!-- Strict CSP. Inline JSON-LD script blocks
-         are allowed *by hash only* — scripts/postbuild.py computes the SHA-256
+         are allowed *by hash only*: scripts/postbuild.py computes the SHA-256
          of each block at build time and injects the sha256-<base64> tokens
          into script-src below before the file is served. Browsers will then
          allow that exact byte-for-byte content and nothing else.
          inline-speculation-rules (hyphens! W3C spec) permits the
          Speculation Rules API hover prerender script. frame-ancestors
-         is set via Cloudflare Transform Rules — meta CSP does not honour
+         is set via Cloudflare Transform Rules: meta CSP does not honour
          it (see DEPLOY.md). -->
     <meta http-equiv="Content-Security-Policy"
       content="default-src 'self';
@@ -109,8 +109,8 @@
           <p class="profile-intro-summary">{{hero_sub}}</p>
           <p class="feat-credentials">{{!hero_credentials}}</p>
           <div class="feat-cta profile-intro-actions">
-            <a class="pill" href="{{#if hero_cta_url}}{{hero_cta_url}}{{else}}/articles/index.html{{/if}}">{{#if hero_cta_label}}{{hero_cta_label}}{{else}}Read latest research{{/if}}</a>
-            <a class="pill ghost" href="{{#if contact_url}}{{contact_url}}{{else}}/contact/index.html{{/if}}">{{#if ui_get_in_touch}}{{ui_get_in_touch}}{{else}}Get in touch{{/if}}</a>
+            <a class="pill" href="{{#if contact_url}}{{contact_url}}{{else}}/contact/index.html{{/if}}">{{#if ui_get_in_touch}}{{ui_get_in_touch}}{{else}}Get in touch{{/if}}</a>
+            <a class="pill ghost" href="{{#if hero_cta_url}}{{hero_cta_url}}{{else}}/articles/index.html{{/if}}">{{#if hero_cta_label}}{{hero_cta_label}}{{else}}Read latest research{{/if}}</a>
           </div>
         </div>
         <div class="feat-hero-stage" aria-hidden="true">

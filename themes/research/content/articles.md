@@ -78,4 +78,5 @@ rewrite deserves a new URL, with a pointer from the old one.
 
 Create a Markdown file in `content/` with `layout: "article"` and the front
 matter fields listed in `content.schema.toml`. The build validates those
-fields, so a mistyped date fails the build rather than the page.
+fields, so a mistyped date fails the build rather than the page. Readers can
+also browse every entry through the generated [tag index](../tags/).

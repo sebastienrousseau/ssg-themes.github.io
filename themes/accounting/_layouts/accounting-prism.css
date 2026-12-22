@@ -667,6 +667,12 @@ a.vendor-name { color: var(--accent); }
    placed in column 1 and the rail alone in column 2, so nothing can
    occupy the rail's space. The current section is marked by the
    local-nav script (aria-current="location"). */
+.article-toc a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+}
 .article-toc a[aria-current="location"] { color: var(--ink); font-weight: 600; text-decoration: none; }
 @media (min-width: 72rem) {
   .content-body:has(> .article-toc) {

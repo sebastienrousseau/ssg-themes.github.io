@@ -21,6 +21,14 @@ class RebaseValue(unittest.TestCase):
     def test_root_absolute_gains_prefix(self) -> None:
         self.assertEqual(rebase_links.rebase_value("/about/", PREFIX), "/academic/about/")
 
+    def test_index_html_links_canonicalise_to_directory(self) -> None:
+        self.assertEqual(rebase_links.rebase_value("/index.html", PREFIX), "/academic/")
+        self.assertEqual(rebase_links.rebase_value("/topics/index.html", PREFIX), "/academic/topics/")
+        self.assertEqual(
+            rebase_links.rebase_value("/academic/contact/index.html#form", PREFIX),
+            "/academic/contact/#form",
+        )
+
     def test_already_prefixed_is_idempotent(self) -> None:
         value = "/academic/_csp/a.js"
         self.assertEqual(rebase_links.rebase_value(value, PREFIX), value)

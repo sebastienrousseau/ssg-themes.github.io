@@ -83,3 +83,4 @@ renvoi depuis l'ancienne.
 Créez un fichier Markdown dans `content/` avec `layout: "article"` et les
 champs d'en-tête listés dans `content.schema.toml`. La compilation valide ces
 champs : une date mal saisie fait échouer la construction plutôt que la page.
+Vous pouvez aussi parcourir les entrées par mot-clé dans [l'index des tags](../tags/).

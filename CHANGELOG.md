@@ -11,6 +11,22 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Redesign `themes/payments` with an institutional pure-white (`#ffffff`),
+  cool-platinum (`#f2f3f5`), obsidian (`#101318`), signal-red (`#db0011`),
+  and AAA-crimson (`#99000c` / `#ff9ea5`) palette with Display P3 tokens and
+  tailored architectural corners.
+
+- Refine `themes/academic` with 4px-quantized Fibonacci-Golden (`phi`)
+  spatial containment on `.newsletter-band`, non-link role credentials,
+  Bento tag directory cards, Reader View `<section>` promotion for post leads
+  and author cards, and shared `.ap-lang` flag-to-label separation across
+  all 30 themes.
+
+- Enforce universal `>= 44x44px` standalone touch targets across all 30
+  themes and the showcase gallery (`accounting`, `ai`, `app`, `dashboard`,
+  `data`, `generator`, `opensource`, `academic`, and `showcase`), and add
+  Lean 4 formal design-system proofs in `.github/lean/DesignSystemProofs.lean`.
+
 - Align Avela’s light and dark interface colours with its logo and remove
   the unrelated decorative mark from the introduction.
 

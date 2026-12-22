@@ -29,7 +29,7 @@ twitter_url: "https://example.com/fr/suivi-des-paiements/"
 changefreq: "weekly"
 charset: "utf-8"
 robots: "index, follow"
-theme_color: "#1a1414"
+theme_color: "#101318"
 type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
@@ -84,7 +84,7 @@ slug_made_with: "fr/fait-avec-static-site-generator/"
 <p class="eyebrow">Une seule référence</p>
 <h2 id="trk-ui">L’UETR suit les fonds.</h2>
 <p>Chaque paiement reçoit dès sa création une référence de bout en bout unique (UETR), sous forme d’UUID. Chaque banque du parcours rend compte sur cette référence : le donneur d’ordre, le bénéficiaire et les deux banques voient le même historique.</p>
-<p>Les statuts arrivent sous forme de comptes rendus <code>pacs.002</code> et, côté bénéficiaire, d’un avis de crédit <code>camt.054</code>. Le suivi de paiement les transforme en la chronologie ci-contre.</p>
+<p>Les statuts arrivent sous forme de comptes rendus <code>pacs.002</code> et, côté bénéficiaire, d’un avis de crédit <code>camt.054</code>. Le suivi de paiement les transforme en la chronologie ci-dessous.</p>
 <a class="text-link" href="/fr/normes/">Les messages sous-jacents <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
 </div>
 <figure class="tracker" aria-labelledby="trk-cap">

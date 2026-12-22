@@ -839,7 +839,7 @@ button { font: inherit; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .5rem;
+  gap: .618rem;
   min-block-size: 44px;
   min-inline-size: 44px;
   padding-block: 0;
@@ -935,8 +935,9 @@ button { font: inherit; }
   text-underline-offset: .3em;
 }
 /* The flag is a secondary cue after the label and never larger than it:
-   one em square, the circle drawn on the 24-unit icon grid. */
-.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+   one em square, the circle drawn on the 24-unit icon grid, separated
+   from the label by the shared phi gap. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1.125em; block-size: 1.125em; margin-inline-start: .25rem; }
 @media (max-width: 30rem) {
   .ap-lang-toggle { padding-inline: .625rem; }
 }

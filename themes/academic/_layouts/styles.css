@@ -474,7 +474,7 @@
       .read-as-btn:focus-visible{outline:2px solid var(--ink-deep);outline-offset:2px}
       .read-as-btn[aria-pressed="true"]{background:var(--ink-deep);color:var(--paper);border-color:var(--ink-deep)}
       .read-as-summary{font-family:var(--type-body);font-size:var(--fs-meta);line-height:1.45;color:var(--ink-soft);margin:0;max-width:none}
-      /* ---------- Case-study composition — staged editorial.
+      /* ---------- Case-study composition: staged editorial.
          Used by /case-studies/ hub and /case-studies/<slug>/ per-study
          pages and every /<lang>/<localised>/ locale fork. Self-contained
          CSS: build_case_studies.py only emits semantic stage markup.
@@ -529,7 +529,7 @@
          flush against the site header (no peeking black strip above). */
       .content:is(main,div):has(.case-study-wrap){padding:0;margin:0;background:var(--cs-paper,#fff)}
       .case-study-wrap > section:first-child,.case-study-wrap .cs-hero{margin-block-start:0}
-      /* STAGE — every section is one of these. FT pattern: generous
+      /* STAGE: every section is one of these. FT pattern: generous
          vertical rhythm, contained 1100px row, calmer padding than the default. */
       .cs-stage{position:relative;padding:clamp(56px,7vw,88px) var(--gutter)}
       .cs-stage-row{max-width:var(--max-wide);margin:0 auto;width:100%}
@@ -553,7 +553,7 @@
       .cs-stage p:not(:where(.cs-card-kicker,.cs-stage-no)){font-size:var(--fs-body)}
       .cs-stage .cs-stage-row--narrow p{max-width:none}
 
-      /* === HERO — FT-style full-bleed image with overlay text + CTA.
+      /* === HERO: FT-style full-bleed image with overlay text + CTA.
          Banner-led aesthetic: the banner image is the dominant visual,
          the overlay is a soft bottom gradient (no top dimming) to keep
          text legible without flattening the photograph. === */
@@ -593,7 +593,7 @@
       /* LEFT rail */
       .cs-side{display:flex;flex-direction:column;gap:0}
       @media (min-width:920px){.cs-side{position:sticky;top:24px;align-self:start}}
-      /* Sidebar typography — Quiet. Section labels are
+      /* Sidebar typography: Quiet. Section labels are
          small, muted, single-line; values sit close beneath them; the
          section spacing breathes a little more than before so the meta
          rail reads as a calm reference column, not a list of headlines. */
@@ -912,7 +912,7 @@
         a[href^="#"]::after,nav.crumbs a::after,.footnotes a::after{content:""!important}
         img,figure{max-width:100%!important;page-break-inside:avoid}
         pre,blockquote,aside.pull-quote,table{page-break-inside:avoid}
-        aside.pull-quote{font-style:italic;color:#000!important;border-left:2pt solid #000/* rtl-safe-ignore — print stylesheet */;padding:0 0 0 12pt;margin:12pt 0;font-family:var(--type-body)!important}
+        aside.pull-quote{font-style:italic;color:#000!important;border-left:2pt solid #000/* rtl-safe-ignore: print stylesheet */;padding:0 0 0 12pt;margin:12pt 0;font-family:var(--type-body)!important}
         aside.pull-quote::before{content:""!important}
         hr.section-rule{border-top:1pt solid #000;margin:18pt 0}
         .footnotes{font-size:9pt;color:#000!important;border-top:1pt solid #000;margin-top:18pt;padding-top:6pt}
@@ -1513,7 +1513,7 @@
       .ap-totop svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
       @media (prefers-reduced-motion: reduce){.ap-totop{transition:none}}
 
-      /* IntersectionObserver fade-up — main.js toggles .is-in on enter.
+      /* IntersectionObserver fade-up: main.js toggles .is-in on enter.
          Upgraded to an optical pull-focus (blur(5px) -> blur(0)) with
          --ease-editorial (cubic-bezier(0.2, 0.65, 0.3, 1)). */
       .reveal{opacity:0;filter:blur(5px);transform:translateY(18px);transition:opacity .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),filter .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1)),transform .68s var(--ease-editorial,cubic-bezier(.2,.65,.3,1));will-change:opacity,filter,transform}
@@ -1634,7 +1634,7 @@
       .newsroom-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:32px}
       @media (max-width:980px){.newsroom-grid{grid-template-columns:repeat(2,1fr)}}
       @media (max-width:600px){.newsroom-grid{grid-template-columns:1fr}}
-      /* Papers — bookshelf style. No card wrappers. Each book sits on the
+      /* Papers: bookshelf style. No card wrappers. Each book sits on the
          page background with a soft drop shadow; title, meta and actions flow
          beneath in clean sans typography. */
       .books-shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 40px;margin:0 0 64px;padding:8px 0}
@@ -1701,7 +1701,7 @@
       .setup-card-cta{margin:0}
       .setup-card-link{color:var(--accent);font-weight:500;font-size:var(--fs-small)}
       .setup-card-link:hover{opacity:1;text-decoration:underline;text-underline-offset:3px}
-      /* Catalogue section headers on /projects/ — centred style.
+      /* Catalogue section headers on /projects/: centred style.
          Larger headline, more breathing room, no left-aligned underline.
          Cards inside the grid are forced to a uniform 3-up minmax so single
          and double-item sections don't collapse into one wide card. */
@@ -1716,7 +1716,7 @@
       /* Catalogue cards: shorter media area than the homepage's 1:1, keeps
          the page rhythm consistent with the three theme cards above.
          Logos are contained on a white background; stock photos use cover. */
-      /* projects: catalogue product cards — app-catalogue style: app icon top-left,
+      /* projects: catalogue product cards, app-catalogue style: app icon top-left,
          name, description, "Learn more" link. Borderless, on the page bg. */
       .cat-grid{gap:clamp(30px,3vw,46px) clamp(24px,2.4vw,34px)}
       .cat-grid .newsroom-card{display:flex;flex-direction:column;align-items:flex-start;background:none;border:none;box-shadow:none;border-radius:0;padding:0;overflow:visible}
@@ -2029,7 +2029,7 @@
       .feat-latest-grid{margin-top:36px}
       .feat-cta-row{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;justify-content:center;text-align:center;margin-top:32px}
 
-      /* "What's new" — Newsroom-style latest-entries list. The strip is
+      /* "What's new": Newsroom-style latest-entries list. The strip is
          injected by build_changelog.py; without these rules the <ul> falls back
          to browser default disc bullets. Left-aligned rows in a centred column,
          hairline dividers, muted date over a prominent linked headline. */
@@ -2107,7 +2107,7 @@
 
       /* Brand logos row (used on About + home) */
       /* About page: identifiers and "Featured in" blocks. These build the
-         author entity on the open web — public identifiers, memberships and
+         author entity on the open web: public identifiers, memberships and
          third-party citations that lift the chances of a Knowledge Panel. */
       .author-ids{display:grid;grid-template-columns:max-content 1fr;gap:6px 24px;margin:8px 0 24px;font-size:var(--fs-small)}
       .author-ids dt{color:var(--ink-mute);font-weight:500}
@@ -2355,7 +2355,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .5rem;
+  gap: .618rem;
   min-block-size: 44px;
   min-inline-size: 44px;
   padding-block: 0;
@@ -2451,8 +2451,9 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   text-underline-offset: .3em;
 }
 /* The flag is a secondary cue after the label and never larger than it:
-   one em square, the circle drawn on the 24-unit icon grid. */
-.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+   one em square, the circle drawn on the 24-unit icon grid, separated
+   from the label by the shared phi gap. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1.125em; block-size: 1.125em; margin-inline-start: .25rem; }
 @media (max-width: 30rem) {
   .ap-lang-toggle { padding-inline: .625rem; }
 }

@@ -182,6 +182,21 @@ def enrich(path: Path, csp: str | None = None) -> bool:
             r'(<meta property="og:description" content=")[^"]*(")',
             lambda m: m.group(1) + desc + m.group(2), markup, count=1)
 
+    # 2b. Complete Twitter Card metadata so generated taxonomy pages match
+    #     authored pages across social validators and Ahrefs/Bing audits.
+    og_title_m = re.search(r'<meta property="og:title" content="([^"]*)"', markup)
+    og_image_m = re.search(r'<meta property="og:image" content="([^"]*)"', markup)
+    og_desc_m = re.search(r'<meta property="og:description" content="([^"]*)"', markup)
+    tw_extras: list[str] = []
+    if 'name="twitter:title"' not in markup and og_title_m:
+        tw_extras.append(f'<meta name="twitter:title" content="{og_title_m.group(1)}">')
+    if 'name="twitter:description"' not in markup and og_desc_m:
+        tw_extras.append(f'<meta name="twitter:description" content="{og_desc_m.group(1)}">')
+    if 'name="twitter:image"' not in markup and og_image_m:
+        tw_extras.append(f'<meta name="twitter:image" content="{og_image_m.group(1)}">')
+    if tw_extras:
+        markup = markup.replace("</head>", " ".join(tw_extras) + " </head>", 1)
+
     # 3. The theme's own policy, in place of the generator's.
     if csp:
         markup = re.sub(

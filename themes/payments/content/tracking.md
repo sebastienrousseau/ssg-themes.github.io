@@ -29,7 +29,7 @@ twitter_url: "https://example.com/tracking/"
 changefreq: "weekly"
 charset: "utf-8"
 robots: "index, follow"
-theme_color: "#1a1414"
+theme_color: "#101318"
 type: "website"
 category: "Technology"
 managing_editor: "hello@example.com (SSG Theme Suite)"
@@ -73,7 +73,7 @@ fr_current: ''
 <p class="eyebrow">One reference</p>
 <h2 id="trk-ui">The UETR follows the money.</h2>
 <p>Every payment gets a unique end-to-end transaction reference, a UUID, when it is created. Each bank on the route reports against it, so the sender, the receiver and both banks see the same history.</p>
-<p>Statuses arrive as <code>pacs.002</code> reports and, for the beneficiary, as a <code>camt.054</code> credit notification. The tracker turns them into the timeline on the right.</p>
+<p>Statuses arrive as <code>pacs.002</code> reports and, for the beneficiary, as a <code>camt.054</code> credit notification. The tracker turns them into the timeline below.</p>
 <a class="text-link" href="/standards/">The messages behind it <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
 </div>
 <figure class="tracker" aria-labelledby="trk-cap">

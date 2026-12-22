@@ -10,28 +10,29 @@
    ====================================================================== */
 
 .showcase {
-  --s-1: 0.95rem;
-  --s-2: 1.55rem;
-  --s-3: 2.5rem;
-  --s-4: 4.05rem;
-  --s-5: 6.55rem;
-  --hero-content-height: 692px;
-  --promo-content-height: 780px;
+  --phi: 1.61803398875;
+  --s-1: 1rem;
+  --s-2: 1.618rem;
+  --s-3: 2.618rem;
+  --s-4: 4.236rem;
+  --s-5: 6.854rem;
+  --hero-content-height: 720px;
+  --promo-content-height: 820px;
   max-width: 2560px;
   margin-inline: auto;
 }
 
 @media (max-width: 66.75rem) {
   .showcase {
-    --hero-content-height: 540px;
-    --promo-content-height: 520px;
+    --hero-content-height: 560px;
+    --promo-content-height: 560px;
   }
 }
 
 @media (max-width: 45.875rem) {
   .showcase {
-    --hero-content-height: 480px;
-    --promo-content-height: 480px;
+    --hero-content-height: 500px;
+    --promo-content-height: 500px;
   }
 }
 
@@ -39,9 +40,9 @@
 .showcase > .section {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 12px;
+  gap: 20px;
   padding-block: 0;
-  margin-block-end: 12px;
+  margin-block-end: 20px;
   text-align: center;
 }
 
@@ -59,7 +60,7 @@
   color: var(--ink);
   border: 1px solid var(--line-soft);
   overflow: clip;
-  padding: 3.375rem 1.5rem 2.75rem;
+  padding: 4.236rem 2rem 3.236rem;
 }
 
 /* Dark-staged Apple promo tiles (e.g. IDE, Product, Investment, Portfolio,
@@ -182,7 +183,7 @@
 
 /* ---- section-hero (Apple flagship hero module) ----------------------- */
 .section-hero .tile-hero {
-  padding: clamp(3.5rem, 2.75rem + 4vw, 5.25rem) 1.5rem clamp(3rem, 2.25rem + 3vw, 4.25rem);
+  padding: clamp(4.236rem, 3.236rem + 5vw, 6.854rem) 1.618rem clamp(3.236rem, 2.618rem + 3.5vw, 5.236rem);
   border-inline: none;
   border-top: none;
 }
@@ -194,7 +195,7 @@
 .section-hero .eyebrow {
   display: inline-block;
   margin-bottom: 0.65rem;
-  color: var(--accent);
+  color: var(--ink-soft);
   font-size: var(--step--1);
   font-weight: 700;
   letter-spacing: 0.14em;
@@ -263,8 +264,8 @@
 /* ---- section-promo (Apple two-column promo grid for all 26 themes) --- */
 .section-promo {
   box-sizing: border-box;
-  padding-left: max(12px, env(safe-area-inset-left));
-  padding-right: max(12px, env(safe-area-inset-right));
+  padding-left: max(20px, env(safe-area-inset-left));
+  padding-right: max(20px, env(safe-area-inset-right));
 }
 
 @media (min-width: 48rem) {
@@ -282,7 +283,16 @@
 
 .section-promo .tile-wrapper {
   min-height: var(--promo-content-height);
-  padding: 3.25rem 1.5rem 2.25rem;
+  padding: 4.236rem 2.25rem 3rem;
+  border-radius: 32px;
+  transition: transform 320ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 320ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .section-promo .tile-wrapper:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 24px 56px -28px rgb(0 0 0 / 22%);
+  }
 }
 
 @media (max-width: 66.75rem) {
@@ -295,6 +305,7 @@
   .section-promo .tile-wrapper {
     padding: 2.4rem 1.15rem 1.75rem;
     border-inline: none;
+    border-radius: 0;
   }
 }
 
@@ -305,7 +316,7 @@
 
 .section-promo .tile-copy-wrapper .eyebrow {
   margin: 0 0 0.3rem;
-  color: var(--accent);
+  color: var(--ink-soft);
   font-size: var(--step--1);
   font-weight: 700;
   letter-spacing: 0.12em;
@@ -452,6 +463,14 @@ html.no-js .sc-filter-bar {
 .sc-gates h2 {
   font-size: clamp(1.6rem, 1.3rem + 1.4vw, 2.4rem);
   letter-spacing: -0.03em;
+}
+
+.sc-gates summary {
+  display: flex;
+  align-items: center;
+  gap: 0.618rem;
+  min-block-size: 44px;
+  cursor: pointer;
 }
 
 tbody[data-scorecards] a {

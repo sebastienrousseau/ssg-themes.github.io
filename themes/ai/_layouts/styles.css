@@ -146,7 +146,7 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
 /* -- Top bar ------------------------------------------------------ */
 .site-header { position: sticky; top: 0; z-index: 50; min-height: var(--nav-h); background: var(--bg); border-bottom: 1px solid var(--line); }
 .topnav-inner { display: flex; align-items: center; gap: 12px; min-height: var(--nav-h); padding: 0 24px; max-width: 1440px; margin: 0 auto; }
-.brand { display: inline-flex; align-items: center; gap: 10px; min-height: var(--target); color: var(--ink); font-weight: 650; letter-spacing: -0.01em; text-decoration: none; flex: 0 1 auto; min-width: 0; }
+.brand { display: inline-flex; align-items: center; gap: 10px; min-height: var(--target); min-width: var(--target); color: var(--ink); font-weight: 650; letter-spacing: -0.01em; text-decoration: none; flex: 0 1 auto; }
 .brand:hover { color: var(--ink); text-decoration: none; }
 .brand-logo { display: block; flex: 0 0 32px; inline-size: 32px; block-size: 32px; }
 .brand-name { color: var(--ink); font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -478,6 +478,7 @@ kbd { font-family: var(--font-mono); font-size: 0.8em; border: 1px solid var(--l
 }
 @media (max-width: 420px) {
   .topnav-inner { padding: 0 8px; gap: 6px; }
+  .brand { justify-content: center; gap: 0; }
   .brand-name { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
   .menu-toggle { padding: 0 6px; }
 }
@@ -745,7 +746,7 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .5rem;
+  gap: .618rem;
   min-block-size: 44px;
   min-inline-size: 44px;
   padding-block: 0;
@@ -841,8 +842,9 @@ main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
   text-underline-offset: .3em;
 }
 /* The flag is a secondary cue after the label and never larger than it:
-   one em square, the circle drawn on the 24-unit icon grid. */
-.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+   one em square, the circle drawn on the 24-unit icon grid, separated
+   from the label by the shared phi gap. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1.125em; block-size: 1.125em; margin-inline-start: .25rem; }
 @media (max-width: 30rem) {
   .ap-lang-toggle { padding-inline: .625rem; }
 }

@@ -614,6 +614,10 @@ if [[ -f "showcase/ssg.toml" && -d "showcase/layout" ]]; then
   # serves for an unmatched path anywhere on the domain, so it matters more
   # than the per-theme copies.
   python3 scripts/publish_404.py "public"
+  rm -f public/sitemap-en.xml public/sitemap-fr.xml public/news-sitemap.xml \
+        public/fr/sitemap.xml public/fr/news-sitemap.xml \
+        public/404/sitemap.xml public/404/news-sitemap.xml \
+        public/fr/404/sitemap.xml public/fr/404/news-sitemap.xml
 
   if [[ -d "showcase/images" ]]; then
     mkdir -p "public/images"
