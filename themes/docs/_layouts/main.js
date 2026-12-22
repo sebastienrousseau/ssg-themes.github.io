@@ -66,14 +66,29 @@
   }
 
   /* ---- search: one field, loaded on first use ---- */
+  function safeSameOriginUrl(raw, extRe) {
+    if (!raw) return null;
+    try {
+      var u = new URL(raw, window.location.origin);
+      if ((u.protocol !== "https:" && u.protocol !== "http:") || u.origin !== window.location.origin) {
+        return null;
+      }
+      if (extRe && !extRe.test(u.pathname)) return null;
+      return u.href;
+    } catch (e) {
+      return null;
+    }
+  }
   var engine = null;
   var waiting = [];
   function loadEngine(then) {
     if (window.DocsFind) { if (then) then(); return; }
     if (then) waiting.push(then);
     if (engine) return;
+    var src = safeSameOriginUrl(find && find.getAttribute("data-engine"), /\.js$/);
+    if (!src) return;
     engine = document.createElement("script");
-    engine.src = find.getAttribute("data-engine");
+    engine.src = src;
     engine.onload = function () { while (waiting.length) waiting.shift()(); };
     document.head.appendChild(engine);
   }
@@ -132,12 +147,14 @@
   var pageCopy = document.querySelector("[data-copy-md]");
   if (pageCopy) {
     pageCopy.addEventListener("click", function () {
+      var mdUrl = safeSameOriginUrl(pageCopy.getAttribute("data-copy-md"), /\.md$/);
+      if (!mdUrl) return;
       var label = pageCopy.textContent;
-      fetch(pageCopy.getAttribute("data-copy-md"), { credentials: "same-origin" })
+      fetch(mdUrl, { credentials: "same-origin" })
         .then(function (r) { if (!r.ok) throw new Error(String(r.status)); return r.text(); })
         .then(function (md) { return navigator.clipboard.writeText(md); })
         .then(function () { confirm(pageCopy, label); })
-        .catch(function () { window.location.href = pageCopy.getAttribute("data-copy-md"); });
+        .catch(function () { window.location.assign(mdUrl); });
     });
   }
 

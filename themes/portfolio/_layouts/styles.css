@@ -284,12 +284,6 @@ button { font: inherit; }
   background: var(--bg);
   border-block-end: 1px solid var(--line-soft);
 }
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .site-header { background: var(--header-glass); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
-}
-@media (prefers-reduced-transparency: reduce) {
-  .site-header { background: var(--bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
 .header-inner { display: flex; align-items: center; gap: var(--space-2xs); min-height: var(--space-l); }
 .brand {
   display: inline-flex;
@@ -839,7 +833,7 @@ button { font: inherit; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .618rem;
+  gap: .5rem;
   min-block-size: 44px;
   min-inline-size: 44px;
   padding-block: 0;
@@ -935,9 +929,8 @@ button { font: inherit; }
   text-underline-offset: .3em;
 }
 /* The flag is a secondary cue after the label and never larger than it:
-   one em square, the circle drawn on the 24-unit icon grid, separated
-   from the label by the shared phi gap. */
-.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1.125em; block-size: 1.125em; margin-inline-start: .25rem; }
+   one em square, the circle drawn on the 24-unit icon grid. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
 @media (max-width: 30rem) {
   .ap-lang-toggle { padding-inline: .625rem; }
 }

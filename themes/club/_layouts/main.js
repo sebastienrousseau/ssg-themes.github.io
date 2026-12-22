@@ -119,8 +119,16 @@
       }).observe(video);
     }
 
-    if (document.readyState === 'complete') start();
-    else window.addEventListener('load', start, { once: true });
+    show(true);
+    var started = false;
+    var events = ['pointermove', 'pointerdown', 'touchstart', 'keydown', 'scroll'];
+    function onInteract() {
+      if (started || stillWanted()) return;
+      started = true;
+      events.forEach(function (ev) { window.removeEventListener(ev, onInteract); });
+      if (toggle.getAttribute('aria-pressed') === 'true') start();
+    }
+    events.forEach(function (ev) { window.addEventListener(ev, onInteract, { once: true, passive: true }); });
   }
 
   setupMode();

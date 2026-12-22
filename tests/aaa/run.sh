@@ -72,7 +72,12 @@ if lsof -nP -iTCP:"${PORT}" -sTCP:LISTEN >/dev/null 2>&1; then
   exit 1
 fi
 
-python3 -m http.server "${PORT}" --directory public >/dev/null 2>&1 &
+python3 -c '
+import functools, http.server, sys
+class S(http.server.ThreadingHTTPServer): request_queue_size = 128
+H = functools.partial(http.server.SimpleHTTPRequestHandler, directory="public")
+S(("127.0.0.1", int(sys.argv[1])), H).serve_forever()
+' "${PORT}" >/dev/null 2>&1 &
 SERVER=$!
 trap 'kill "${SERVER}" 2>/dev/null || true' EXIT
 for _ in $(seq 1 40); do

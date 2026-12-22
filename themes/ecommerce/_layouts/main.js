@@ -104,6 +104,7 @@
     var form = collection.querySelector('.facets');
     var later = function () { window.requestAnimationFrame(countVisible); };
     form.addEventListener('change', later);
+    form.addEventListener('submit', function (event) { event.preventDefault(); later(); });
     form.addEventListener('reset', function () { window.setTimeout(countVisible, 0); });
     window.addEventListener('hashchange', later);
     countVisible();

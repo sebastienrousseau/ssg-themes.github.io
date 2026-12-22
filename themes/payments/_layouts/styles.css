@@ -393,27 +393,17 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
    right, as an institution's site carries them. Wide screens only; the
    same routes sit in the menu panels and the footer. */
 .utility-bar { display: none; background: var(--band-bg); color: var(--band-ink-soft); border-block-end: 1px solid rgb(255 255 255 / 0.1); }
-@media (min-width: 64rem) { .utility-bar { display: block; } }
+@media (min-width: 84rem) { .utility-bar { display: block; } }
 .utility-inner { display: flex; justify-content: space-between; align-items: center; gap: var(--space-m); }
 .utility-list { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--space-m); list-style: none; }
 .utility-list a { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-2xs); min-height: var(--target); min-width: var(--target); color: var(--band-ink-soft); font-size: var(--fs--1); font-weight: 500; text-decoration: none; }
 .utility-list a:hover { color: var(--band-ink); text-decoration: underline; text-decoration-color: var(--signal); text-decoration-thickness: 2px; text-underline-offset: 0.35em; }
 .utility-bar :focus-visible { outline-color: var(--band-accent); }
 .status-dot { flex: none; width: 0.5rem; height: 0.5rem; border-radius: 50%; background: var(--band-ok); box-shadow: 0 0 0 0.1875rem rgb(126 226 168 / 0.2); }
-@supports ((-webkit-backdrop-filter: blur(1px)) or (backdrop-filter: blur(1px))) {
-  .site-header {
-    background: var(--header-glass);
-    -webkit-backdrop-filter: saturate(180%) blur(20px);
-    backdrop-filter: saturate(180%) blur(20px);
-  }
-}
-@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
-  .site-header { background: var(--header-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
 .header-inner {
   display: flex;
   align-items: center;
-  gap: var(--space-m);
+  gap: var(--space-xs);
   min-height: 4.236rem;
 }
 .brand {
@@ -431,7 +421,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .brand:hover { color: var(--ink); }
 .brand .theme-mark { color: var(--signal); }
 .site-nav { display: flex; align-items: center; flex: 1; gap: var(--space-s); }
-.nav-menu { display: flex; align-items: center; gap: var(--space-3xs); list-style: none; }
+.nav-menu { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-3xs); list-style: none; }
 .nav-item { position: relative; display: flex; align-items: center; }
 .nav-link {
   display: inline-flex;
@@ -472,9 +462,9 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
   border-block-end: 1px solid var(--line-soft);
   box-shadow: 0 1.25rem 2.618rem rgb(16 19 24 / 0.16);
 }
-@media (min-width: 64rem) { .nav-item.has-panel { position: static; } }
+@media (min-width: 84rem) { .nav-item.has-panel { position: static; } }
 .panel-inner { display: grid; gap: var(--space-l); }
-@media (min-width: 64rem) { .panel-inner { grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); } }
+@media (min-width: 84rem) { .panel-inner { grid-template-columns: minmax(0, 1.618fr) minmax(0, 1fr); } }
 .panel-group, .panel-aside { display: grid; gap: var(--space-2xs); align-content: start; }
 .panel-heading { color: var(--ink-muted); font-size: var(--fs--1); font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
 .panel-list { list-style: none; display: grid; gap: 0; }
@@ -548,7 +538,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 .site-header .header-inner .site-nav #ssg-search-btn span,
 .site-header .header-inner .site-nav #ssg-search-btn kbd { display: none; }
 
-@media (max-width: 63.99rem) {
+@media (max-width: 83.99rem) {
   .nav-toggle { display: inline-grid; order: 3; }
   .site-nav { justify-content: flex-end; }
   .nav-actions { margin-inline-start: 0; }
@@ -647,7 +637,7 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
   box-shadow: 0 1rem 2.618rem rgb(0 0 0 / 0.34);
 }
 .tracker-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: var(--space-2xs); }
-.tracker-title { display: flex; align-items: center; gap: var(--space-2xs); font-size: var(--fs--1); font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: var(--ink-soft); }
+.tracker-title { display: flex; align-items: center; gap: var(--space-2xs); background: var(--surface); font-size: var(--fs--1); font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; color: var(--ink-soft); }
 .tracker-title .g { color: var(--signal); }
 .tracker-amount { display: grid; gap: var(--space-3xs); padding-block: var(--space-2xs); border-block: 1px solid var(--line-soft); }
 .tracker-amount strong { font-size: var(--fs-2); line-height: var(--lh-head); letter-spacing: -0.022em; font-variant-numeric: tabular-nums; }
@@ -1373,7 +1363,7 @@ select, input, textarea, .pill-select { max-width: 100%; }
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .618rem;
+  gap: .5rem;
   min-block-size: 44px;
   min-inline-size: 44px;
   padding-block: 0;
@@ -1469,9 +1459,8 @@ select, input, textarea, .pill-select { max-width: 100%; }
   text-underline-offset: .3em;
 }
 /* The flag is a secondary cue after the label and never larger than it:
-   one em square, the circle drawn on the 24-unit icon grid, separated
-   from the label by the shared phi gap. */
-.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1.125em; block-size: 1.125em; margin-inline-start: .25rem; }
+   one em square, the circle drawn on the 24-unit icon grid. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
 @media (max-width: 30rem) {
   .ap-lang-toggle { padding-inline: .625rem; }
 }

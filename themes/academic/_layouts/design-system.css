@@ -1574,6 +1574,7 @@ a > .link-arrow, a > [aria-hidden="true"] { display: inline-block; text-decorati
 }
 /* Navigation follows the same fluid body scale as the profile biography. */
 .ap-nav :is(.ap-brand, .ap-menu a, .ap-cta-mini, .ap-lang-toggle, .ap-lang-item, .ap-search-kbd) { font-size: var(--fs-body); }
+html:not(.has-js) .ap-menu .ap-sub { transition: none; }
 .ap-nav .ap-menu .ap-sub a { white-space: normal; line-height: 1.35; }
 .ap-nav .ap-brand-name::before { font-size: var(--fs-body); }
 @media (width < 80em) {
@@ -1779,7 +1780,8 @@ a > .link-arrow, a > [aria-hidden="true"] { display: inline-block; text-decorati
 }
 .profile-home-main .feat-hero .feat-credentials a {
   color: var(--link-color);
-  text-decoration: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
   font-weight: 500;
 }
 .profile-home-main .feat-hero .feat-credentials a:hover {
@@ -2913,6 +2915,14 @@ main article.tag-landing-card.tag-landing-card--ft {
   box-shadow: var(--shadow-sm);
   overflow: hidden;
 }
+main article.tag-landing-card.tag-landing-card--ft > * {
+  min-width: 0;
+}
+@media (width >= 48em) and (width < 64em) {
+  main article.tag-landing-card.tag-landing-card--ft:not(.tag-landing-card--featured) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 main article.tag-landing-card--ft .card-media {
   aspect-ratio: 1.61803398875 / 1;
   background: var(--hero-bg);
@@ -2923,7 +2933,8 @@ main article.tag-landing-card--ft .card-body {
   justify-content: flex-start;
   gap: var(--phi-xs);
 }
-main article.tag-landing-card--ft .card-body .eyebrow.card-eyebrow {
+main article.tag-landing-card--ft .card-body .eyebrow.card-eyebrow,
+main article.tag-landing-card--ft .card-body .card-date {
   color: var(--ink-soft);
   margin: 0;
 }
@@ -3281,6 +3292,7 @@ main details.tag-posts > ul > li > a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  min-width: 44px;
 }
 @media (prefers-reduced-motion: reduce) {
   main .tag-pillar-card,

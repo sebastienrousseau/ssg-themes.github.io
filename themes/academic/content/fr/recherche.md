@@ -207,7 +207,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 <header class="newsroom-section-head"><p class="newsroom-kicker">NOTES DE RECHERCHE</p><h2>Notes de recherche, des plus récentes aux plus anciennes</h2></header>
 <div class="newsroom-grid newsroom-grid-tight">
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" tabindex="-1" aria-label="Notes sur l’écriture en public"><img alt="" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html" tabindex="-1" aria-label="Notes sur l’écriture en public"><img alt="Notes sur l’écriture en public" src="https://cloudcdn.pro/stocks/images/denny-muller-jLjfAWwHdB8-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · ÉCRITURE</span>
 <h3><a href="/fr/2026-05-11-notes-sur-l-ecriture-en-public/index.html">Notes sur l’écriture en public</a></h3>
@@ -216,7 +216,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/sujets/index.html#methods" tabindex="-1" aria-label="Une note par expérience"><img alt="" src="https://cloudcdn.pro/stocks/images/ryan-kim-qYbMxJaMIhY-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/fr/sujets/index.html#methods" tabindex="-1" aria-label="Une note par expérience"><img alt="Une note par expérience" src="https://cloudcdn.pro/stocks/images/ryan-kim-qYbMxJaMIhY-unsplash-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · MÉTHODES</span>
 <h3><a href="/fr/sujets/index.html#methods">Une note par expérience</a></h3>
@@ -225,7 +225,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/sujets/index.html#software" tabindex="-1" aria-label="Une référence générée depuis le code"><img alt="" src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/fr/sujets/index.html#software" tabindex="-1" aria-label="Une référence générée depuis le code"><img alt="Une référence générée depuis le code" src="https://cloudcdn.pro/stocks/images/thomas-tastet-0eqgB57xMeA-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · LOGICIELS</span>
 <h3><a href="/fr/sujets/index.html#software">Une référence générée depuis le code</a></h3>
@@ -234,7 +234,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/sujets/index.html#standards" tabindex="-1" aria-label="Dates, heures et fuseaux dans les fichiers de données"><img alt="" src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/fr/sujets/index.html#standards" tabindex="-1" aria-label="Dates, heures et fuseaux dans les fichiers de données"><img alt="Dates, heures et fuseaux dans les fichiers de données" src="https://cloudcdn.pro/stocks/images/ocean-ng-L0xOtAnv94Y-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · NORMES</span>
 <h3><a href="/fr/sujets/index.html#standards">Dates, heures et fuseaux dans les fichiers de données</a></h3>
@@ -243,7 +243,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/sujets/index.html#teaching" tabindex="-1" aria-label="Enseigner l’analyse reproductible en un semestre"><img alt="" src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/fr/sujets/index.html#teaching" tabindex="-1" aria-label="Enseigner l’analyse reproductible en un semestre"><img alt="Enseigner l’analyse reproductible en un semestre" src="https://cloudcdn.pro/stocks/images/antoine-dautry-05A-kdOH6Hw-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · ENSEIGNEMENT</span>
 <h3><a href="/fr/sujets/index.html#teaching">Enseigner l’analyse reproductible en un semestre</a></h3>
@@ -252,7 +252,7 @@ product_tagline: 'De petits outils, documentés pour que d’autres puissent les
 </div>
 </article>
 <article class="newsroom-card">
-<a class="newsroom-card-media" href="/fr/sujets/index.html#writing" tabindex="-1" aria-label="Corriger au grand jour"><img alt="" src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
+<a class="newsroom-card-media" href="/fr/sujets/index.html#writing" tabindex="-1" aria-label="Corriger au grand jour"><img alt="Corriger au grand jour" src="https://cloudcdn.pro/stocks/images/niketh-vellanki-vJqSAasmCEY-640.webp" loading="lazy" decoding="async" width="600" height="600" /></a>
 <div class="newsroom-card-body">
 <span class="newsroom-eyebrow">NOTE DE RECHERCHE · ÉCRITURE</span>
 <h3><a href="/fr/sujets/index.html#writing">Corriger au grand jour</a></h3>

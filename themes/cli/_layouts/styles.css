@@ -2374,17 +2374,6 @@ pre.sh-tree { margin: 0; padding: var(--space-xs) var(--space-s); border: 1px so
   .topbar-links::before { content: none; }
 }
 
-/* Translucent masthead: opaque by default; blurred where supported; and
-   opaque again for a reduced-transparency preference (not Baseline, so an
-   override rather than the default). 90% keeps the links above 7:1 even
-   over a white page. */
-@supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
-  .topbar { background: rgb(14 12 22 / 90%); -webkit-backdrop-filter: saturate(180%) blur(20px); backdrop-filter: saturate(180%) blur(20px); }
-}
-@media (prefers-reduced-transparency: reduce) {
-  .topbar { background: var(--topbar-bg); -webkit-backdrop-filter: none; backdrop-filter: none; }
-}
-
 @media (max-width: 29.999rem) {
   .sh-tab { padding-inline: var(--space-2xs); }
   pre.sh-term-body, pre.sh-tree { padding-inline: var(--space-xs); }
@@ -2616,7 +2605,7 @@ pre.sh-tree { margin: 0; padding: var(--space-xs) var(--space-s); border: 1px so
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: .618rem;
+  gap: .5rem;
   min-block-size: 44px;
   min-inline-size: 44px;
   padding-block: 0;
@@ -2712,9 +2701,8 @@ pre.sh-tree { margin: 0; padding: var(--space-xs) var(--space-s); border: 1px so
   text-underline-offset: .3em;
 }
 /* The flag is a secondary cue after the label and never larger than it:
-   one em square, the circle drawn on the 24-unit icon grid, separated
-   from the label by the shared phi gap. */
-.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1.125em; block-size: 1.125em; margin-inline-start: .25rem; }
+   one em square, the circle drawn on the 24-unit icon grid. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
 @media (max-width: 30rem) {
   .ap-lang-toggle { padding-inline: .625rem; }
 }

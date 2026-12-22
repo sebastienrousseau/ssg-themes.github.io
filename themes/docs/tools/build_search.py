@@ -374,10 +374,12 @@ def llms(pages, site: dict) -> tuple[str, str]:
     groups: dict[str, list] = {}
     for path, meta, _h, _b in pages:
         groups.setdefault(meta.get("group_label", "Pages"), []).append((path, meta))
-    out = [f"# {site['site_name']}", "", f"> {site['site_description']}", "",
-           "Docs is the sample brand of an SSG documentation theme. The pages under API reference, "
-           "SDKs and libraries and Apps document a fictional product; the other pages describe the real "
-           "theme. Every link below is a plain Markdown copy of the page.", ""]
+    intro = (
+        "Docs is the sample brand of an SSG documentation theme. The pages under API reference, "
+        "SDKs and libraries and Apps document a fictional product; the other pages describe the real "
+        "theme. Every link below is a plain Markdown copy of the page."
+    )
+    out = [f"# {site['site_name']}", "", f"> {site['site_description']}", "", intro, ""]
     for g, items in groups.items():
         out.append(f"## {g}")
         out.append("")

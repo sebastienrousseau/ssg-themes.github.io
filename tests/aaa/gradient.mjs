@@ -41,6 +41,10 @@ const SEL = [
   // image, and the subtitle sit on the dimmed hero
   // video (its poster when motion is reduced), which axe cannot rule on.
   '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
+  '.feat-card-overlay .feat-eyebrow', '#paper',
+  '.cs-hero h1', '.cs-hero .cs-kicker', '.cs-hero .cs-deck',
+  '#closing-heading', '#close-heading',
+  'header.page-head h1', 'section.closing h2',
 ];
 // A colour transition on the text would fade it out over the second capture
 // and leave half a glyph in the "ground": a white link on black read 2.7:1.

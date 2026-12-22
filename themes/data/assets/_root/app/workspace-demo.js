@@ -68,7 +68,7 @@
   }
 
   function plural(n) {
-    var form = "other";
+    var form;
     try { form = new Intl.PluralRules(LANG).select(n); } catch (e) { form = n === 1 ? "one" : "other"; }
     return t(form === "one" ? "findingsOne" : "findingsOther", { n: num(n) });
   }
