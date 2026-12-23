@@ -54,13 +54,13 @@ for (const path of pages) {
   // are awaited: an infinite one never finishes, and a scroll-driven one
   // (reading progress, nav elevation) finishes only when the page is
   // scrolled. The 3 s cap keeps a new kind from hanging the suite.
-  await page.evaluate(() => Promise.race([
-    Promise.all(document.getAnimations()
-      .filter((a) => a.timeline instanceof DocumentTimeline
-        && a.effect?.getTiming().iterations !== Infinity)
-      .map((a) => a.finished.catch(() => {}))),
-    new Promise((resolve) => setTimeout(resolve, 3000)),
-  ]));
+  await page.evaluate(() => {
+    for (const a of document.getAnimations()) {
+      if (a.timeline instanceof DocumentTimeline && a.effect?.getTiming().iterations !== Infinity) {
+        a.finish();
+      }
+    }
+  });
   const { violations } = await new AxeBuilder({ page }).withTags(TAGS).analyze();
   for (const v of violations) {
     findings.push({

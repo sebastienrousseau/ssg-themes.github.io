@@ -480,19 +480,33 @@
 
   /* Wide header: the name stays on one line next to the full menu. */
   @media (min-width: 84rem) {
+    .site-header .header-inner {
+      max-width: calc(88rem + 2 * var(--gutter));
+    }
+
     .brand {
       flex-shrink: 0;
       white-space: nowrap;
     }
 
-    /* When a reader widens text spacing, the controls drop to a second
-       row rather than push the header off screen. */
     .site-header .site-nav {
-      flex-wrap: wrap;
+      flex-wrap: nowrap;
+      gap: 0.25rem;
+    }
+
+    .site-header .nav-menu {
+      gap: 0.125rem;
+      margin-inline-start: 0.5rem;
     }
 
     .site-header .nav-link {
       padding-inline: var(--space-3xs);
+    }
+
+    .site-header .btn-nav {
+      flex-shrink: 0;
+      padding-inline: 0.85rem;
+      white-space: nowrap;
     }
   }
 
