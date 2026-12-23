@@ -53,7 +53,12 @@ for (const site of SITES) {
   for (const scheme of ['light', 'dark']) {
     const ctx = await browser.newContext({ colorScheme: scheme });
     const page = await ctx.newPage();
-    await page.goto(`${BASE}${site.path}`, { waitUntil: 'domcontentloaded' });
+    await page.goto(`${BASE}${site.path}`, { waitUntil: 'load' });
+    await page.evaluate(async () => {
+      getComputedStyle(document.body).backgroundColor;
+      const moving = document.getAnimations().filter((a) => a instanceof CSSTransition);
+      await Promise.all(moving.map((a) => a.finished.catch(() => {})));
+    });
     seen[scheme] = await read(page);
 
     // Exercise the real control once per site. A previous showcase build had
@@ -65,7 +70,7 @@ for (const site of SITES) {
     if (scheme === 'light') {
       const canvas = await readCanvases(browser, `${BASE}${site.path}`);
       fails.push(...await exerciseControl(page, site.name, canvas, 'light'));
-      await page.goto(`${BASE}${site.path}`, { waitUntil: 'domcontentloaded' });
+      await page.goto(`${BASE}${site.path}`, { waitUntil: 'load' });
     }
 
     // The attribute must beat the OS preference in both directions.

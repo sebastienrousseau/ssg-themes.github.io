@@ -105,7 +105,7 @@ export async function readCanvases(browser, url) {
   for (const scheme of ['light', 'dark']) {
     const ctx = await browser.newContext({ colorScheme: scheme });
     const page = await ctx.newPage();
-    await page.goto(url, { waitUntil: 'domcontentloaded' });
+    await page.goto(url, { waitUntil: 'load' });
     await settle(page);
     out[scheme] = await canvasOf(page);
     await ctx.close();
