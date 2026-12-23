@@ -1,0 +1,92 @@
+---
+title: "Made with Static Site Generator | Investment"
+description: "How the Investment sample site for private equity firms is built with Static Site Generator and styled with Skeletonic."
+keywords: "Static Site Generator, Skeletonic, private equity website"
+date: "2026-12-20"
+layout: "page"
+changefreq: "yearly"
+translation_key: "made-with"
+eyebrow: "Made with Static Site Generator"
+headline: "How this firm website is built."
+lead: "The Investment demo is plain HTML and CSS, written once and published in English and French."
+name: "Investment"
+short_name: "HC"
+author: "SSG Theme Suite"
+schema: "page"
+copyright_year: "2026"
+form_origin: "https://example.com"
+theme_style: "style-investment"
+theme_colour: "#0c2343"
+base_path: "/investment/"
+label_menu: "Menu"
+language: "en-GB"
+lang_code: "EN"
+lang_change: "Change language"
+locale_path: "/investment/"
+en_current: ' aria-current="true"'
+fr_current: ""
+footer_note: "Patient capital for mid-market companies in the UK and France. A fictional sample firm for the Investment theme."
+cta_primary: "Get in touch"
+label_home: "Investment home"
+label_nav: "Primary"
+label_langs: "Language"
+label_theme: "Change colour theme"
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+label_theme_system: "System"
+label_skip: "Skip to main content"
+label_firm: "Firm"
+label_read: "Read"
+label_start: "Contact"
+label_demo_content: "Demonstration content."
+label_legal_heading: "Important information (sample)"
+legal_notice: "Investment is a fictional firm created to demonstrate this theme. It is not authorised or regulated by any authority, manages no fund and offers no product or service. Nothing on this site is an offer, a solicitation, or investment, legal or tax advice. All figures, companies and people are illustrative, and past performance is not a guide to future returns."
+nav_approach: "Approach"
+nav_sectors: "Sectors"
+nav_portfolio: "Portfolio"
+nav_team: "Team"
+nav_insights: "Insights"
+nav_responsible: "Sustainability"
+nav_responsible_long: "Responsible investment"
+nav_about: "About the theme"
+nav_contact: "Contact"
+nav_legal: "Important information"
+slug_about: "about"
+slug_contact: "contact"
+slug_legal: "important-information"
+slug_made_with: "made-with-static-site-generator"
+foot_made_with: "Made with Static Site Generator"
+---
+
+## Built with Static Site Generator
+
+[Static Site Generator](https://static-site-generator.com/) turns this
+theme's Markdown pages and front matter into static HTML. Each page of the
+demo is a file that a server hands over as it is. No database and no
+application code run when a founder or an investor opens it. The project is
+open source on
+[GitHub](https://github.com/sebastienrousseau/static-site-generator).
+
+The generator also writes what a firm's site needs around its pages. It
+links the English and French versions and builds sitemaps, feeds and a
+search index. It also writes the `llms.txt` file that tells AI assistants
+what the site holds.
+
+## Styled with Skeletonic
+
+[Skeletonic](https://skeletonic.com/) provides the core stylesheet. It loads
+first. The theme's own styles then set the ivory, navy and brass palette,
+the headings and the layout of each section.
+
+## Checked on every build
+
+Every page loads its scripts and styles from its own site and makes no
+requests to other servers. Before a build passes, the gallery's gates
+measure AAA text contrast, 44-pixel targets and reflow in light and dark
+modes.
+
+## More themes
+
+This theme is one of the
+[SSG themes gallery](https://themes.static-site-generator.com/), where each
+theme shows a different kind of site.

@@ -1,0 +1,19 @@
+name = "Generator"
+license = "MIT"
+licenselink = "https://opensource.org/license/mit"
+description = "Theme for a single-purpose online generator tool: a working passphrase and password generator above the fold, strength in bits, a dice method, privacy notes, preset uses and an FAQ."
+homepage = "https://themes.static-site-generator.com/generator/"
+demosite = "https://themes.static-site-generator.com/generator/"
+tags = ["tool", "generator", "passwords", "security", "privacy", "accessible", "responsive"]
+features = ["working tool above the fold", "no-JavaScript fallback", "dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "print stylesheet"]
+min_version = "0.0.56"
+
+# Sample host only: the sample pages link to example.com placeholders.
+origin = "https://example.com"
+allowed_origins = [
+  "example.com",  # sample links, contact form and addresses
+]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

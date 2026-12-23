@@ -1,0 +1,22 @@
+{
+  "name": "accounting",
+  "title": "Accounting",
+  "display_name": "Accounting",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Accountancy practice theme on the PRISM design: a services mega-menu, a home page with a filing diary, service pages with FAQs, pricing and contact.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/accounting/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Small-business accountancy practice website",
+  "use_case_fr": "Site d’un cabinet comptable pour petites entreprises",
+  "catalogue_description": "A site for a small accounting firm. It has a services menu, a sample tax diary, service pages with answers, prices and a contact page.",
+  "catalogue_description_fr": "Un site pour un petit cabinet comptable. Menu des services, agenda fiscal d’exemple, pages de services avec questions, tarifs et contact."
+}

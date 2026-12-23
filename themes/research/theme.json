@@ -1,0 +1,19 @@
+{
+  "name": "research",
+  "title": "Research",
+  "category": "Publication",
+  "version": "0.0.1",
+  "description": "Editorial and knowledge-hub theme: reading column in the system typeface, citation-friendly structure, AAA-gated tokens.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/research/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Research and essay publication",
+  "use_case_fr": "Publication de recherche et d’essais",
+  "catalogue_description": "A site for essays and research in blue-hour colours. It has a calm reading column, citation cards, dated corrections, tag pages and room for long notes.",
+  "catalogue_description_fr": "Un site d’essais et de recherche aux tons de l’heure bleue. Colonne de lecture calme, fiches de citation, corrections datées, étiquettes et place pour de longues notes."
+}

@@ -21,6 +21,71 @@ import subprocess
 import sys
 from html import escape
 
+IMG_TAG = re.compile(r"<img\b[^>]*>", re.IGNORECASE)
+HAS_ALT = re.compile(r"\salt\s*=", re.IGNORECASE)
+SRC = re.compile(r"""\ssrc\s*=\s*["']([^"']*)["']""", re.IGNORECASE)
+MISSING_ALT = "<img> missing alt text: "
+
+
+def bare_images(html: str) -> set[str]:
+    """The src of every <img> with no alt attribute ("" for no src)."""
+    found = set()
+    for tag in IMG_TAG.findall(html):
+        if not HAS_ALT.search(tag):
+            m = SRC.search(tag)
+            found.add(m.group(1) if m else "")
+    return found
+
+
+def confirmed(report: pathlib.Path) -> list[tuple[str, dict]]:
+    """The generator's issues with false missing-alt reports removed.
+
+    The generator reports an image with an empty alt, the correct marking for
+    a decorative image, as missing alt text. A missing-alt report is kept only
+    when the built page has an <img> with that src and no alt attribute.
+    """
+    data = json.loads(report.read_text(encoding="utf-8"))
+    kept = []
+    for page in data.get("pages", []):
+        path = page.get("path", "")
+        built = report.parent / path
+        bare = bare_images(built.read_text(encoding="utf-8")) if built.is_file() else None
+        for issue in page.get("issues", []):
+            message = str(issue.get("message", ""))
+            if message.startswith(MISSING_ALT) and bare is not None:
+                src = message[len(MISSING_ALT):]
+                if (src == "(no src)" and "" not in bare) or (src != "(no src)" and src not in bare):
+                    continue
+            kept.append((path, issue))
+    return kept
+
+
+def confirmed_issues(report: pathlib.Path) -> int:
+    """How many of the report's issues are real."""
+    return len(confirmed(report))
+
+
+def fill_facts(html: str, facts: dict[str, str]) -> str:
+    """Write each figure into its `<b data-fact>` placeholder."""
+    for key, value in facts.items():
+        html = re.sub(
+            rf'(<b data-fact="{key}">)[^<]*(</b>)',
+            lambda mm, value=value: mm.group(1) + value + mm.group(2),
+            html,
+        )
+    return html
+
+
+def unfilled(html: str) -> list[str]:
+    """Return the placeholders still empty or holding a dash."""
+    return re.findall(r'<b data-fact="([a-z]+)">\s*(?:—|-)?\s*</b>', html)
+
+
+def french(facts: dict[str, str]) -> dict[str, str]:
+    """Return the figures in French notation: decimal comma, Ko for KB."""
+    return {key: re.sub(r"(\d)\.(\d)", r"\1,\2", value).replace(" KB", "\u00a0Ko")
+            for key, value in facts.items()}
+
 
 def run(script: str) -> str:
     out = subprocess.run(
@@ -107,19 +172,13 @@ def main() -> int:
         total = 0
         for r in reports:
             try:
-                total += int(json.loads(r.read_text()).get("total_issues", 0))
+                total += confirmed_issues(r)
             except (OSError, ValueError):
                 print(f"facts: unreadable {r}", file=sys.stderr)
                 return 1
         facts["a11y"] = str(total)
 
-    html = page.read_text(encoding="utf-8")
-    for key, value in facts.items():
-        html = re.sub(
-            rf'(<b data-fact="{key}">)[^<]*(</b>)',
-            lambda mm, value=value: mm.group(1) + value + mm.group(2),
-            html,
-        )
+    html = fill_facts(page.read_text(encoding="utf-8"), facts)
 
     try:
         rows = scorecards(root, sys.argv[1:] == ["all"])
@@ -137,16 +196,16 @@ def main() -> int:
 
     # An unfilled placeholder means a gate changed its wording and this stopped
     # reading it. Better to fail than to publish a dash under a promise.
-    left = re.findall(r'<b data-fact="([a-z]+)">\s*(?:—|-)?\s*</b>', html)
+    fr_page = root / "public" / "fr" / "index.html"
+    fr_html = fill_facts(fr_page.read_text(encoding="utf-8"), french(facts)) if fr_page.is_file() else ""
+    left = unfilled(html) + [f"{key} (fr)" for key in unfilled(fr_html)]
     if left:
         print(f"facts: no value for {', '.join(left)}", file=sys.stderr)
         return 1
 
-    html = stamp_filter_counts(html)
-    page.write_text(html, encoding="utf-8")
-    fr_page = root / "public" / "fr" / "index.html"
-    if fr_page.is_file():
-        fr_page.write_text(stamp_filter_counts(fr_page.read_text(encoding="utf-8")), encoding="utf-8")
+    page.write_text(stamp_filter_counts(html), encoding="utf-8")
+    if fr_html:
+        fr_page.write_text(stamp_filter_counts(fr_html), encoding="utf-8")
     print("facts: " + ", ".join(f"{k}={v}" for k, v in sorted(facts.items())))
     return 0
 

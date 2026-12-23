@@ -1,0 +1,80 @@
+    <footer class="ap-foot">
+      <div class="wrap">
+{{#if footer_cols}}{{footer_cols}}{{else}}        <div class="cols">
+          <div>
+            <h2 class="ap-foot-title">Topics</h2>
+            <ul>
+              <li><a href="/topics/index.html#writing">Writing in public</a></li>
+              <li><a href="/topics/index.html#methods">Research methods</a></li>
+              <li><a href="/topics/index.html#software">Research software</a></li>
+              <li><a href="/topics/index.html#standards">Standards &amp; specifications</a></li>
+              <li><a href="/topics/index.html#teaching">Teaching &amp; talks</a></li>
+              <li><a href="/playlists/index.html">Playlists</a></li>
+              <li><a href="/topics/index.html">All topics</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="ap-foot-title">Insights</h2>
+            <ul>
+              <li><a href="/articles/index.html">Articles</a></li>
+              <li><a href="/research/index.html">Research</a></li>
+              <li><a href="/papers/index.html">Papers</a></li>
+              <li><a href="/case-studies/index.html">Case studies</a></li>
+              <li><a href="/speaking/index.html">Talks</a></li>
+              <li><a href="/tags/index.html">Tags</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="ap-foot-title">Open source</h2>
+            <ul>
+              <li><a href="/{{product_slug}}/index.html">{{product_short_name}}</a></li>
+              <li><a href="/{{product_slug}}-docs/index.html">Docs</a></li>
+              <li><a href="/{{product_slug}}-reference/index.html">API</a></li>
+              <li><a href="/{{product_slug}}-recipes/index.html">Recipes</a></li>
+              <li><a href="/projects-featured/index.html">Featured project</a></li>
+              <li><a href="/trust/index.html">Trust</a></li>
+              <li><a href="/projects/index.html">All projects</a></li>
+            </ul>
+          </div>
+          <div>
+            <h2 class="ap-foot-title">About</h2>
+            <ul>
+              <li><a href="/about/index.html">Biography</a></li>
+              <li><a href="/editorial/index.html">Editorial policy</a></li>
+              <li><a href="/contact/index.html">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+{{/if}}        <div class="ap-foot-social">
+          <nav class="social" aria-label="{{#if ui_social_links}}{{ui_social_links}}{{else}}Social links{{/if}}">
+            <a href="{{social_1_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_1_label}}"><img src="{{cdn}}/common/images/buttons/{{social_1_icon}}" alt="{{brand_name}} on {{social_1_alt}}" width="18" height="18" /></a>
+            <a href="{{social_2_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_2_label}}"><img src="{{cdn}}/common/images/buttons/{{social_2_icon}}" alt="{{brand_name}} on {{social_2_alt}}" width="18" height="18" /></a>
+            <a href="{{social_3_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_3_label}}"><img src="{{cdn}}/common/images/buttons/{{social_3_icon}}" alt="{{brand_name}} on {{social_3_alt}}" width="18" height="18" /></a>
+            <a href="{{social_4_url}}" target="_blank" rel="noopener noreferrer" aria-label="{{brand_name}} on {{social_4_label}}"><img src="{{cdn}}/common/images/buttons/{{social_4_icon}}" alt="{{brand_name}} on {{social_4_alt}}" width="18" height="18" /></a>
+            <a href="{{#if rss_url}}{{rss_url}}{{else}}/rss.xml{{/if}}" aria-label="{{#if ui_rss}}{{ui_rss}}{{else}}RSS feed{{/if}}"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 4.5L15.5 4.5L15.5 17.83C15.5 18.72 16.2 19.5 17 19.5L6.9 19.5C5.58 19.5 4.5 18.5 4.5 17.28Z"/><path d="M15.5 8.5L19.5 8.5L19.5 17.83C19.5 18.72 18.8 19.5 18 19.5L17 19.5"/><path d="M8.1 7.5L12.9 7.5C13.23 7.5 13.5 7.68 13.5 7.9L13.5 10.78C13.5 11.18 13.23 11.5 12.9 11.5L8.1 11.5C7.77 11.5 7.5 11.18 7.5 10.78L7.5 7.9C7.5 7.68 7.77 7.5 8.1 7.5Z"/><path d="M7.5 14.5L13.5 14.5"/><path d="M7.5 16.5L11.5 16.5"/></svg></a>
+          </nav>
+        </div>
+{{#block "newsletter"}}        <form class="ap-newsletter" action="{{newsletter_action}}" method="post" aria-label="{{#if ui_newsletter}}{{ui_newsletter}}{{else}}Newsletter signup{{/if}}">
+          <label for="ap-newsletter-email" class="ap-newsletter-label">{{newsletter_label}}</label>
+          <div class="ap-newsletter-row">
+            <input id="ap-newsletter-email" type="email" name="email" required autocomplete="email" placeholder="{{newsletter_placeholder}}" />
+            <input type="hidden" name="_subject" value="New newsletter subscriber" />
+            <input type="hidden" name="_resource" value="newsletter" />
+            <button type="submit">{{#if ui_subscribe}}{{ui_subscribe}}{{else}}Subscribe{{/if}}</button>
+          </div>
+        </form>
+{{/block}}        <div class="legal">
+          <span>{{copyright}}</span>
+          <p class="ap-foot-disclosure">{{footer_disclosure}} {{#if footer_disclosure_link}}{{footer_disclosure_link}}{{else}}<a href="/editorial/index.html#conflicts">Disclosure policy</a>{{/if}}</p>
+          <p>
+            {{#if footer_legal_links}}{{footer_legal_links}}{{else}}<a href="/editorial/index.html">Editorial policy</a> ·
+            <a href="/accessibility/index.html">Accessibility</a> ·
+            <a href="/privacy/index.html">Privacy</a> ·
+            <a href="/terms/index.html">Terms</a> ·{{/if}}
+            <a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a> ·
+            <a href="https://www.thegreenwebfoundation.org/green-web-check/?url={{brand_domain}}" target="_blank" rel="noopener noreferrer" title="{{#if ui_carbon_title}}{{ui_carbon_title}}{{else}}Hosted on 100% renewable energy (Cloudflare), estimated with the Sustainable Web Design v4 model{{/if}}">{{#if ui_carbon}}{{ui_carbon}}{{else}}Carbon: ~0.04 g/visit · green-hosted{{/if}}</a> ·
+            <a href="{{signatures_url}}" target="_blank" rel="noopener noreferrer" title="{{#if ui_signatures_title}}{{ui_signatures_title}}{{else}}Every dated article is signed with Sigstore. Verify the bytes match what was published{{/if}}">{{#if ui_signatures}}{{ui_signatures}}{{else}}Verify signatures{{/if}}</a>
+          </p>
+        </div>
+      </div>
+    </footer>

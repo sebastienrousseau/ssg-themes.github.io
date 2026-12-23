@@ -56,13 +56,22 @@ CLOUDCDN_TAG_RE = re.compile(r"<(?:img|link)\b[^>]*https://cloudcdn\.pro/[^>]*>"
 CLOUDCDN_FAVICON_RE = re.compile(r"https://cloudcdn\.pro/[A-Za-z0-9_./-]*/favicon\.ico")
 
 
+INDEX_HTML_TAIL_RE = re.compile(r"^(/[^#?]*?/)index\.html([#?].*)?$")
+
+
+def _strip_index_html(path: str) -> str:
+    """Canonicalise /.../index.html (keeping ?query / #fragment) to /.../."""
+    m = INDEX_HTML_TAIL_RE.match(path)
+    return f"{m.group(1)}{m.group(2) or ''}" if m else path
+
+
 def rebase_value(value: str, prefix: str) -> str:
     """Prefixes one root-absolute URL; returns other values unchanged."""
     if not value.startswith("/") or value.startswith("//"):
         return value
     if value == prefix.rstrip("/") or value.startswith(prefix):
-        return value
-    return prefix.rstrip("/") + value
+        return _strip_index_html(value)
+    return _strip_index_html(prefix.rstrip("/") + value)
 
 
 def rebase_srcset(value: str, prefix: str) -> str:

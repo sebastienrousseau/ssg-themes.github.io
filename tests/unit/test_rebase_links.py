@@ -14,15 +14,23 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 
 import rebase_links
 
-PREFIX = "/profile/"
+PREFIX = "/academic/"
 
 
 class RebaseValue(unittest.TestCase):
     def test_root_absolute_gains_prefix(self) -> None:
-        self.assertEqual(rebase_links.rebase_value("/about/", PREFIX), "/profile/about/")
+        self.assertEqual(rebase_links.rebase_value("/about/", PREFIX), "/academic/about/")
+
+    def test_index_html_links_canonicalise_to_directory(self) -> None:
+        self.assertEqual(rebase_links.rebase_value("/index.html", PREFIX), "/academic/")
+        self.assertEqual(rebase_links.rebase_value("/topics/index.html", PREFIX), "/academic/topics/")
+        self.assertEqual(
+            rebase_links.rebase_value("/academic/contact/index.html#form", PREFIX),
+            "/academic/contact/#form",
+        )
 
     def test_already_prefixed_is_idempotent(self) -> None:
-        value = "/profile/_csp/a.js"
+        value = "/academic/_csp/a.js"
         self.assertEqual(rebase_links.rebase_value(value, PREFIX), value)
 
     def test_protocol_relative_and_absolute_untouched(self) -> None:
@@ -35,8 +43,8 @@ class RebaseMarkup(unittest.TestCase):
         html = '<img src="/a.webp" srcset="/a.webp 1x, /a@2x.webp 2x">'
         self.assertEqual(
             rebase_links.rebase_markup(html, PREFIX),
-            '<img src="/profile/a.webp" '
-            'srcset="/profile/a.webp 1x, /profile/a@2x.webp 2x">',
+            '<img src="/academic/a.webp" '
+            'srcset="/academic/a.webp 1x, /academic/a@2x.webp 2x">',
         )
 
     def test_preload_imagesrcset_is_rebased(self) -> None:
@@ -48,23 +56,23 @@ class RebaseMarkup(unittest.TestCase):
         )
         out = rebase_links.rebase_markup(html, PREFIX)
         self.assertIn(
-            'imagesrcset="/profile/_csp/hero-192.webp 192w, '
-            '/profile/_csp/hero-288.webp 288w"',
+            'imagesrcset="/academic/_csp/hero-192.webp 192w, '
+            '/academic/_csp/hero-288.webp 288w"',
             out,
         )
-        self.assertIn('href="/profile/_csp/hero-192.webp"', out)
+        self.assertIn('href="/academic/_csp/hero-192.webp"', out)
 
     def test_script_and_style_bodies_are_verbatim(self) -> None:
         html = '<script src="/m.js">fetch("/api/")</script><style>a{b:url(/x.png)}</style>'
         out = rebase_links.rebase_markup(html, PREFIX)
-        self.assertIn('src="/profile/m.js"', out)
+        self.assertIn('src="/academic/m.js"', out)
         self.assertIn('fetch("/api/")', out)
         self.assertIn("url(/x.png)", out)
 
     def test_cloudcdn_favicon_is_served_locally(self) -> None:
         html = '<link rel="icon" href="https://cloudcdn.pro/example/favicon.ico" />'
         out = rebase_links.rebase_markup(html, PREFIX)
-        self.assertIn('href="/profile/favicon.ico"', out)
+        self.assertIn('href="/academic/favicon.ico"', out)
         self.assertNotIn("cloudcdn.pro", out)
 
 
@@ -86,7 +94,7 @@ class DeferThemeInit(unittest.TestCase):
     def test_no_js_page_keeps_theme_init_blocking(self) -> None:
         # A layout that styles `html.no-js` needs the class gone before the
         # first paint; deferred, its no-script layout paints first and then
-        # shifts (Lighthouse CLS 0.40 on spectrum's home page).
+        # shifts (Lighthouse CLS 0.40 on audio's home page).
         page = self.page(' lang="en" class="no-js"')
         self.assertEqual(rebase_links._defer_theme_init(page), page)
 

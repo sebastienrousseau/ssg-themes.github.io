@@ -1,0 +1,28 @@
+{
+  "name": "generator",
+  "display_name": "Generator",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Developer Tools",
+  "description": "Theme for a single-purpose online generator tool: a working passphrase and password generator above the fold, strength in bits, a dice method, privacy notes, preset uses and an FAQ.",
+  "author": "SSG Theme Suite",
+  "origin": "https://example.com",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/generator/",
+  "demosite": "https://themes.static-site-generator.com/generator/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "working-tool-hero",
+    "no-js-fallback",
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "print-stylesheet"
+  ],
+  "title": "Generator",
+  "use_case": "Single-purpose online generator tool",
+  "use_case_fr": "Outil générateur en ligne à usage unique",
+  "catalogue_description": "A site for a one-job tool. The working password and passphrase generator comes first, then how it works, privacy notes, presets and answers.",
+  "catalogue_description_fr": "Un site pour un outil à usage unique. Le générateur de mots de passe et de phrases de passe vient d’abord, puis la méthode, la confidentialité, des préréglages et une FAQ."
+}

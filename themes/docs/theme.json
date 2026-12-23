@@ -1,0 +1,19 @@
+{
+  "name": "docs",
+  "title": "Docs",
+  "category": "Documentation",
+  "version": "0.0.1",
+  "description": "Documentation theme for API reference, SDK and library guides and app manuals: built-in semantic search ranked with BM25, stems, synonyms and word vectors learned at build time, an extractive Ask the docs panel with cited sources, copy page as Markdown, llms.txt and llms-full.txt, a two-column API reference, a Diataxis topic navigator, On this page and previous and next links on a calm system-font layout, in English and French on AAA-gated light and dark tokens.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/docs/",
+  "min_ssg_version": "0.0.56",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "API, library and app documentation with built-in search",
+  "use_case_fr": "Documentation d’API, de bibliothèques et d’applications avec recherche intégrée",
+  "catalogue_description": "Docs for an API, a library or an app. Reference pages, guides and manuals come with built-in search, answers that cite their source, Markdown copies and llms.txt.",
+  "catalogue_description_fr": "Une documentation pour une API, une bibliothèque ou une application. Référence, guides et manuels, avec recherche intégrée, réponses sourcées, copies Markdown et llms.txt."
+}

@@ -1,0 +1,18 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- Plain prose page: no side navigation, for pages outside the docs tree
+     such as the colophon. -->
+<article class="lu-wide page-shell">
+  <nav class="crumbs" aria-label="{{label_crumbs}}">
+    <ol>
+      <li><a href="{{locale_path}}">{{nav_home}}</a></li>
+      <li><span aria-current="page">{{crumb}}</span></li>
+    </ol>
+  </nav>
+  <h1 class="doc-h">{{headline}}</h1>
+  <p class="doc-lead">{{lead}}</p>
+  <div class="prose">
+    {{!content}}
+  </div>
+</article>
+{{/block}}

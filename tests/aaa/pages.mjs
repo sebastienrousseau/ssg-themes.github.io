@@ -27,7 +27,8 @@ function walk(dir, out = []) {
     else if (entry === '404.html') {
       // Not reachable by walking directories: a 404 page has no index.html.
       // Written by scripts/publish_404.py after the build, one per theme and
-      // per locale, plus the gallery's own.
+      // per locale, plus the gallery's own. Skip retired-theme redirect stubs.
+      if (/http-equiv=["']?refresh/i.test(readFileSync(full, 'utf8'))) continue;
       const rel = relative(ROOT, dir).split(sep).join('/');
       out.push(rel === '' ? '/404.html' : `/${rel}/404.html`);
     }
@@ -55,7 +56,7 @@ export const PAGES = (() => {
     throw new Error(`themes built but never visited by the gate: ${missing.join(', ')}`);
   }
   // Optional explicit filter for targeted local runs, as a comma list of
-  // page paths (AAA_FILTER=/,/fr/,/apex/). It narrows the set before the
+  // page paths (AAA_FILTER=/,/fr/,/saas/). It narrows the set before the
   // slice below, so batches still split the filtered pages rather than
   // each re-running all of them. It refuses to run in CI, and every entry
   // must name a discovered page: a typo would otherwise select nothing and

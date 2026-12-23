@@ -1,0 +1,37 @@
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The top bar. The brand, links, version and language menus and every
+     label come from the page front matter, so a locale carries its own
+     words and the layout names no site. The generator puts its search
+     button in the slot; main.js opens the theme's search and ask dialog
+     from it. -->
+<header class="site-header topnav">
+  <div class="topnav-inner">
+    <button class="nav-toggle" id="navToggle" type="button" aria-controls="sidebar" aria-expanded="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 6h18M3 12h18M3 18h18" /></svg>
+      <span class="visually-hidden">{{t_menu}}</span>
+    </button>
+    <a class="brand" href="{{home_url}}" rel="home" aria-label="{{brand_strong}}{{brand_rest}}">
+      {{#if brand_logo}}<img class="brand-logo" src="{{brand_logo}}" alt="{{brand_strong}}{{brand_rest}}" width="32" height="32" />{{else}}<span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5C11.1 9.6 12.9 11.4 17.5 12C12.9 12.6 11.1 14.4 10.5 19C9.9 14.4 8.1 12.6 3.5 12C8.1 11.4 9.9 9.6 10.5 5Z"/><path d="M17.5 3.5C17.7 5.1 18.4 5.8 20 6C18.4 6.2 17.7 6.9 17.5 8.5C17.3 6.9 16.6 6.2 15 6C16.6 5.8 17.3 5.1 17.5 3.5Z"/></svg></span>{{/if}}
+      <span class="brand-name"><b>{{brand_strong}}</b>{{brand_rest}}</span>
+    </a>
+    <span data-ssg-search></span>
+    <nav class="topnav-links" aria-label="{{t_links}}">
+      {{#if top_1_label}}<a href="{{top_1_url}}">{{top_1_label}}</a>{{/if}}
+      {{#if top_2_label}}<a href="{{top_2_url}}">{{top_2_label}}</a>{{/if}}
+      {{#if top_3_label}}<a href="{{top_3_url}}">{{top_3_label}}</a>{{/if}}
+    </nav>
+    {{#if ver_current}}<div class="menu-select is-version">
+      <button type="button" class="menu-toggle" id="verToggle" aria-expanded="false" aria-controls="verMenu">
+        <span class="visually-hidden">{{t_version}}:</span>
+        <span id="verLabel">{{ver_current}}</span>
+      </button>
+      <ul class="menu-list" id="verMenu" hidden>{{!ver_links}}</ul>
+    </div>{{/if}}
+    {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{t_mode_light}}" data-label-dark="{{t_mode_dark}}">
+      <span class="visually-hidden">{{t_mode}}</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="{{t_mode_system}}">{{t_mode_system}}</span>
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>

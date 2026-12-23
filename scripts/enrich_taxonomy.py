@@ -12,15 +12,19 @@ generator's own markup untouched. It is idempotent: a page that already
 carries a piece keeps the one it has.
 
 It also swaps the generator's own language switcher for the one the rest of
-the suite uses. The injected version lists two-letter codes in 19x24 links,
-under the 44px target every other control on these themes clears, and it is
-the only place in the suite where the switcher looks different.
+the suite uses (the theme's `_layouts/partials/lang-switch.html`, from
+scripts/lang_switch.py). The injected version lists two-letter codes in
+19x24 links, under the 44px target every other control on these themes
+clears, and it is the only place in the suite where the switcher looks
+different.
 """
 import html
 import json
 import re
 import sys
 from pathlib import Path
+
+import lang_switch
 
 MARKER = 'content="ssg-taxonomy"'
 
@@ -73,29 +77,21 @@ def canonical_csp(root: Path) -> str | None:
 
 SWITCHER = re.compile(r'<nav class="lang-switcher".*?</nav>\s*', re.DOTALL)
 
-LANG_STRINGS = {
-    "en": ("EN", "Change language", "Language"),
-    "fr": ("FR", "Changer de langue", "Langue"),
-}
+THEMES = Path(__file__).resolve().parents[1] / "themes"
 
 
 def shared_switcher(markup: str, lang: str, base_path: str) -> str:
-    """The suite's switcher, in place of the generator's own."""
-    code, action, label = LANG_STRINGS.get(lang, LANG_STRINGS["en"])
-    current = ' aria-current="true"'
-    return SWITCHER.sub(
-        '<details class="ap-lang">'
-        f'<summary class="ap-lang-toggle" title="{label}">'
-        '<span class="ap-lang-globe">\U0001F310</span>'
-        f'<span class="ap-lang-current">{code}</span>'
-        f'<span class="visually-hidden">, {action}</span></summary>'
-        '<div class="ap-lang-menu"><div class="ap-lang-menu-grid">'
-        f'<a class="ap-lang-item" href="{base_path}?lang=en" hreflang="en" lang="en"'
-        f'{current if lang == "en" else ""}>English</a>'
-        f'<a class="ap-lang-item" href="{base_path}fr/?lang=fr" hreflang="fr" lang="fr"'
-        f'{current if lang == "fr" else ""}>Français</a>'
-        '</div></div></details>',
-        markup, count=1)
+    """The suite's switcher (scripts/lang_switch.py), in place of the generator's own.
+
+    It is the theme's own partial with the page's values filled in, so a
+    listing shows exactly the control every other page of the theme shows.
+    A theme without the partial keeps the generator's switcher.
+    """
+    partial = THEMES / base_path.strip("/") / lang_switch.PARTIAL
+    if not partial.is_file():
+        return markup
+    switcher = lang_switch.fill(partial.read_text(encoding="utf-8"), lang, base_path)
+    return SWITCHER.sub(lambda _m: switcher, markup, count=1)
 
 
 def enrich(path: Path, csp: str | None = None) -> bool:
@@ -112,7 +108,7 @@ def enrich(path: Path, csp: str | None = None) -> bool:
     canonical = canonical.group(1) if canonical else ""
     title = re.search(r"<title>(.*?)</title>", markup, re.DOTALL)
     title = html.unescape(title.group(1)).strip() if title else ""
-    # "Tags: method — Atlas — …" → term "method", site "Atlas".
+    # "Tags: method — Research — …" → term "method", site "Research".
     # The first segment carries the taxonomy label ("Tags", "Categories");
     # a snippet reads better naming the term alone, so it is split off and
     # kept separately for the prose.
@@ -186,6 +182,21 @@ def enrich(path: Path, csp: str | None = None) -> bool:
             r'(<meta property="og:description" content=")[^"]*(")',
             lambda m: m.group(1) + desc + m.group(2), markup, count=1)
 
+    # 2b. Complete Twitter Card metadata so generated taxonomy pages match
+    #     authored pages across social validators and Ahrefs/Bing audits.
+    og_title_m = re.search(r'<meta property="og:title" content="([^"]*)"', markup)
+    og_image_m = re.search(r'<meta property="og:image" content="([^"]*)"', markup)
+    og_desc_m = re.search(r'<meta property="og:description" content="([^"]*)"', markup)
+    tw_extras: list[str] = []
+    if 'name="twitter:title"' not in markup and og_title_m:
+        tw_extras.append(f'<meta name="twitter:title" content="{og_title_m.group(1)}">')
+    if 'name="twitter:description"' not in markup and og_desc_m:
+        tw_extras.append(f'<meta name="twitter:description" content="{og_desc_m.group(1)}">')
+    if 'name="twitter:image"' not in markup and og_image_m:
+        tw_extras.append(f'<meta name="twitter:image" content="{og_image_m.group(1)}">')
+    if tw_extras:
+        markup = markup.replace("</head>", " ".join(tw_extras) + " </head>", 1)
+
     # 3. The theme's own policy, in place of the generator's.
     if csp:
         markup = re.sub(
@@ -217,7 +228,7 @@ def enrich(path: Path, csp: str | None = None) -> bool:
                  + "</script> ")
         markup = markup.replace("</head>", block + "</head>", 1)
 
-    # The theme root is the first path segment: /atlas/tags/ -> /atlas/.
+    # The theme root is the first path segment: /research/tags/ -> /research/.
     root_seg = path.as_posix().split("public/", 1)[-1].split("/", 1)[0]
     if 'class="lang-switcher"' in markup:
         markup = shared_switcher(markup, lang, f"/{root_seg}/")

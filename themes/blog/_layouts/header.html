@@ -1,0 +1,40 @@
+<header class="site-header masthead">
+  <div class="wrap masthead-in">
+    <nav class="site-nav nav-left" id="site-nav" aria-label="{{label_nav}}">
+      <ul class="nav-list">
+        <li><a href="{{locale_path}}{{slug_topics}}/"{{!cur_topics}}>{{nav_topics}}</a></li>
+        <li><a href="{{locale_path}}{{slug_authors}}/"{{!cur_authors}}>{{nav_authors}}</a></li>
+        <li><a href="{{locale_path}}{{slug_archive}}/"{{!cur_archive}}>{{nav_archive}}</a></li>
+        <li><a href="{{locale_path}}{{slug_about}}/"{{!cur_about}}>{{nav_about}}</a></li>
+      </ul>
+    </nav>
+
+    <a class="brand" href="{{locale_path}}"{{!cur_home}}>
+      <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15.6 4.4L19.6 8.4L9.4 18.6L4.5 19.5L5.4 14.6Z"/><path d="M13.3 6.7L17.3 10.7"/><path d="M13.5 19.5H19.5"/></svg></span>
+      <span class="brand-name">{{name}}</span>
+    </a>
+
+    <div class="masthead-tools">
+      <button
+        class="nav-btn"
+        type="button"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+      >{{label_menu}}</button>
+      <!-- Search trigger slot. The generator replaces this element with
+           the search button (see SEARCH_SLOT_ATTR in src/plugins/search.rs);
+           with no slot the button is position:fixed in the viewport corner
+           and cannot align with this header. -->
+      {{> partials/lang-switch}}
+      <span data-ssg-search></span>
+      <button class="theme-toggle" type="button" id="mode-toggle"
+              data-label-light="{{label_light}}" data-label-dark="{{label_dark}}">
+        <span class="visually-hidden">{{label_theme}}</span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+      </button>
+      <a class="btn btn-primary btn-subscribe" href="#subscribe">{{label_subscribe}}</a>
+    </div>
+  </div>
+</header>

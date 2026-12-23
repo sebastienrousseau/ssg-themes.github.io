@@ -1,0 +1,32 @@
+site_name = "Product"
+site_title = "Product: a launch page theme for physical products"
+site_description = "A launch page theme for physical products, shown with a fictional road bike: highlights, specs as benefits, finishes, models, tech specs and pre-order."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/product/content"
+template_dir = "themes/product/_layouts"
+output_dir = "public/product"
+
+# Slugs are translated, not prefixed: `/product/about/` pairs with
+# `/product/fr/a-propos/`. The pairing comes from the `translation_key`
+# front-matter field, not from the path, and `scripts/validate.py` fails
+# the build if any key does not resolve in every locale listed here.
+#
+# Declaring the locales is also what makes the generator inject the
+# alternate-language links; without this block `translation_key` pairs
+# nothing and no hreflang is emitted.
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

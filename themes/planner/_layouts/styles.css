@@ -1,0 +1,1184 @@
+/*!
+ * Planner: site stylesheet. SPDX-License-Identifier: MIT
+ *
+ * A quiet, typographic archive of daily entries: one entry a day, set
+ * large in light display type beneath a framed photograph, with an archive and
+ * prose pages on plain paper. One stylesheet, no framework.
+ *
+ * Colours are the gallery's design tokens, declared for light, for a
+ * dark operating system (unless the visitor chose light) and for an
+ * explicit dark choice, then restated in Display P3 for wide-gamut
+ * screens. scripts/contrast.py holds every pair to WCAG AAA (text 7:1,
+ * non-text 3:1).
+ *
+ * Text never sits on the photograph, so every run of text has a known,
+ * flat ground.
+ */
+
+/* Light: the default, and what an unstamped light-preferring viewer
+   sees. */
+/* Form controls and code do not take the page's type on their own:
+   Chromium sets <button> and <input> in its own face and <code> in bare
+   `monospace`. Zero specificity, so every rule of the theme still wins. */
+:where(button, input, select, textarea) {
+  font: inherit;
+  letter-spacing: inherit;
+}
+:where(code, kbd, samp, pre) {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+:root,
+:root[data-theme="light"] {
+  --bg: #fbfaf7;
+  --surface: #ffffff;
+  --surface-soft: #f3f0ea;
+
+  --ink: #16161a;
+  --ink-soft: #414141;
+  --ink-muted: #414141;
+
+  --accent: #5b3413;
+  --accent-hover: #3d220b;
+  --accent-ink: #ffffff;
+  --accent-soft: #f1e8dc;
+  --on-accent-soft: #3d220b;
+
+  --line: #77736b;
+  --focus: #5b3413;
+
+  color-scheme: light;
+
+  --sans: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --measure: 40rem;
+  --planner-phi: 1.618;
+  --planner-space: clamp(.75rem, .55rem + .4vw, 1rem);
+  --pad: clamp(1.25rem, 5vw, 5rem);
+}
+
+/* Dark: redefine colour tokens only. Guarded so an explicit light
+   choice still wins on a dark operating system. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0d0d0f;
+    --surface: #17171a;
+    --surface-soft: #1f1f23;
+
+    --ink: #ece9e3;
+    --ink-soft: #bcbcbc;
+    --ink-muted: #bcbcbc;
+
+    --accent: #e6c7a3;
+    --accent-hover: #f5e3cc;
+    --accent-ink: #0d0d0f;
+    --accent-soft: #2e2418;
+    --on-accent-soft: #f5e3cc;
+
+    --line: #8a8680;
+    --focus: #e6c7a3;
+
+    color-scheme: dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg: #0d0d0f;
+  --surface: #17171a;
+  --surface-soft: #1f1f23;
+
+  --ink: #ece9e3;
+  --ink-soft: #bcbcbc;
+  --ink-muted: #bcbcbc;
+
+  --accent: #e6c7a3;
+  --accent-hover: #f5e3cc;
+  --accent-ink: #0d0d0f;
+  --accent-soft: #2e2418;
+  --on-accent-soft: #f5e3cc;
+
+  --line: #8a8680;
+  --focus: #e6c7a3;
+
+  color-scheme: dark;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scrollbar-gutter: stable;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The featured photograph is decorative and sits apart from the text. */
+.has-backdrop .stage {
+  background-color: var(--surface-soft);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+a {
+  color: var(--accent);
+  text-underline-offset: 0.2em;
+}
+
+a:hover {
+  color: var(--accent-hover);
+}
+
+:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -4rem;
+  z-index: 20;
+  padding: 0.75rem 1rem;
+  background: var(--surface);
+  color: var(--accent);
+  border: 2px solid var(--focus);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Header ------------------------------------------------------------------ */
+
+.site-header {
+  background: var(--bg);
+}
+
+.header-inner {
+  display: flex;
+  width: 100%;
+  max-width: calc(40rem * var(--planner-phi) + 2 * var(--pad));
+  margin-inline: auto;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: clamp(0.75rem, 2.5vh, 1.5rem) var(--pad);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--ink);
+  font-size: 0.875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.brand:hover {
+  color: var(--ink);
+  text-decoration: underline;
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.5rem;
+}
+
+.nav-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding-inline: 0.625rem;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+
+.nav-link:hover,
+.nav-link[aria-current="page"] {
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+}
+
+.search-slot:empty {
+  display: none;
+}
+
+/* The generator's search trigger, placed in the slot above. Its own
+   stylesheet is linked after this one and styles the dark scheme under
+   `:root:not([data-theme="light"])`, so these rules are prefixed with
+   `:root:root` to outrank it without !important. */
+:root:root .site-nav #ssg-search-btn {
+  position: static;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 44px;
+  padding: 0 0.625rem;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  color: var(--ink-soft);
+  font-family: inherit;
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+:root:root .site-nav #ssg-search-btn:hover {
+  color: var(--ink);
+}
+
+:root:root .site-nav #ssg-search-btn svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+:root:root .site-nav #ssg-search-btn kbd {
+  /* The shortcut hint stays out of view: shown, it joins the button's
+     visible text ("Search K") and no longer matches its accessible
+     name, "Search" (WCAG 2.5.3 Label in Name). */
+  display: none;
+}
+
+:root:root body #ssg-search-overlay {
+  background: rgba(13, 13, 15, 0.58);
+  backdrop-filter: blur(6px);
+  padding: clamp(1.5rem, 12vh, 7rem) 1rem 1rem;
+}
+
+:root:root body #ssg-search-box {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  box-shadow: 0 1.5rem 4rem rgba(0, 0, 0, 0.24);
+  font-family: inherit;
+}
+
+:root:root body #ssg-search-header,
+:root:root body .ssg-search-footer {
+  border-color: var(--line);
+}
+
+:root:root body #ssg-search-input {
+  min-width: 0;
+  color: var(--ink);
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+:root:root body #ssg-search-input::placeholder {
+  color: var(--ink-soft);
+}
+
+:root:root body #ssg-search-input:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -3px;
+}
+
+:root:root body #planner-search-close {
+  flex: 0 0 44px;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  font: inherit;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+:root:root body #planner-search-close:hover {
+  background: var(--surface-soft);
+}
+
+:root:root body .ssg-result {
+  color: var(--ink);
+  border-color: var(--line);
+}
+
+:root:root body .ssg-result:hover,
+:root:root body .ssg-result.active {
+  background: var(--surface-soft);
+}
+
+:root:root body .ssg-result-snippet,
+:root:root body .ssg-no-results {
+  color: var(--ink-soft);
+}
+
+:root:root body .ssg-result mark {
+  color: var(--on-accent-soft);
+  background: var(--accent-soft);
+}
+
+:root:root body #ssg-search-header svg {
+  stroke: var(--ink-soft);
+  fill: none;
+}
+
+:root:root body .ssg-search-footer,
+:root:root body .ssg-search-footer kbd {
+  color: var(--ink-soft);
+  background: none;
+  font-family: inherit;
+  font-size: 0.875rem;
+}
+
+:root:root body .ssg-search-footer {
+  flex-wrap: wrap;
+}
+
+/* Main -------------------------------------------------------------------- */
+
+main {
+  display: flex;
+  flex-direction: column;
+  flex: 1 0 auto;
+}
+
+main > * {
+  flex: 1 0 auto;
+}
+
+/* Shared entry layout. */
+.stage {
+  display: flex;
+  align-items: center;
+  min-height: 100%;
+  padding: clamp(2rem, 10vh, 7rem) var(--pad);
+}
+
+.entry {
+  width: 100%;
+  max-width: calc(var(--measure) + 6rem);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* The date stamp: the first paragraph of the entry. */
+.entry > p:first-child,
+.entry > div > p:first-child {
+  margin: 0 0 clamp(1.5rem, 4vh, 2.5rem);
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.entry blockquote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* The entry itself is the page's h1. */
+.entry :is(h1, h2) {
+  margin: 0;
+  padding-block-end: 0.35em;
+  font-family: var(--sans);
+  font-size: clamp(1.5rem, 1rem + 2.1vw, 2.5rem);
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: -0.012em;
+  text-wrap: pretty;
+}
+
+/* The attribution under it. */
+.entry blockquote :is(h1, h2) + p {
+  margin: clamp(1.25rem, 3vh, 2rem) 0 0;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.entry > h2 {
+  margin: 2.25rem 0 .75rem;
+  padding: 0;
+  font-size: clamp(1.375rem, 1.2rem + .5vw, 1.75rem);
+  line-height: 1.25;
+}
+.entry > p, .entry > ol { line-height: 1.7; }
+.entry > ol { padding-inline-start: 1.5rem; }
+.entry > ol li + li { margin-top: .5rem; }
+.entry > p a { display: inline-flex; align-items: center; min-height: 44px; }
+.feature-entry-link { display: inline-flex; align-items: center; min-height: 48px; margin-top: 1.5rem; font-weight: 600; text-decoration: none; }
+.feature-entry-link:hover { text-decoration: underline; }
+
+/* Prose pages: archive, about and the 404. */
+.sheet {
+  padding: clamp(2.5rem, 10vh, 7rem) var(--pad) clamp(2.5rem, 8vh, 5rem);
+}
+
+.prose {
+  width: 100%;
+  max-width: var(--measure);
+  margin-inline: auto;
+}
+
+.sheet--illustrated {
+  padding: clamp(1rem, 3.2vw, 3.5rem) clamp(1rem, 3.2vw, 3.5rem) clamp(4rem, 8vw, 7rem);
+}
+
+.sheet--illustrated .prose {
+  margin-top: clamp(3rem, 6vw, 6rem);
+}
+
+.prose h1 {
+  margin: 0 0 clamp(1.5rem, 4vh, 2.5rem);
+  padding-block-end: 0.35em;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: clamp(2rem, 1.5rem + 2vw, 3rem);
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.prose h2 {
+  margin: 2.5rem 0 1rem;
+  padding-block-end: 0.35em;
+  font-family: var(--sans);
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.prose p {
+  margin: 0 0 1.25rem;
+  line-height: 1.75;
+}
+
+.prose :is(p, ul, ol, blockquote) + p {
+  /* WCAG 1.4.8 (AAA): a paragraph after running text sits at least 1.5x
+     the line spacing below it (line-height 1.75 x 1.5). */
+  margin-top: 2.625em;
+}
+
+/* The archive list: one display line per entry, each a full-width target. */
+.prose ul {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.prose li {
+  border-top: 1px solid var(--line);
+}
+
+.prose li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.prose li a {
+  display: block;
+  min-height: 44px;
+  padding-block: 0.875rem;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 1.0625rem;
+  line-height: 1.5;
+  text-decoration: none;
+}
+
+.prose li a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.back a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* Footer ------------------------------------------------------------------ */
+
+.site-footer {
+  background: var(--bg);
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.footer-inner {
+  display: flex;
+  width: 100%;
+  max-width: calc(40rem * var(--planner-phi) + 2 * var(--pad));
+  margin-inline: auto;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1.5rem;
+  padding: 1.25rem var(--pad);
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-links a,
+.footer-credit a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* The gallery's three-state mode control (system, light, dark). */
+#mode-toggle.theme-toggle {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+  line-height: 1;
+  cursor: pointer;
+}
+#mode-toggle.theme-toggle:hover {
+  border-color: var(--accent);
+}
+#mode-toggle .theme-icon { display: inline-flex; line-height: 1; }
+#mode-toggle .theme-icon svg { display: none; width: 20px; height: 20px; }
+:root:not([data-theme]) #mode-toggle .icon-system,
+:root[data-theme="light"] #mode-toggle .icon-light,
+:root[data-theme="dark"] #mode-toggle .icon-dark { display: block; }
+
+/* Language selector: the shared block (end of file) takes its colours
+   from these, and it sits between the search trigger and the mode
+   control at the same 44px height. */
+.ap-lang { --ap-lang-surface: var(--surface); --ap-lang-ink: var(--ink); --ap-lang-focus: var(--focus); }
+.site-nav .ap-lang-toggle { border-color: var(--line); background: var(--surface); color: var(--ink); }
+
+@media (max-width: 40rem) {
+  .header-inner { position: relative; display: block; }
+  /* The brand reserves room for the two controls pinned top right with a
+     margin, not padding, so its box never reaches under them. */
+  .brand { margin-right: 140px; }
+  .site-nav .ap-lang { position: absolute; top: clamp(0.75rem, 2.5vh, 1.5rem); right: calc(var(--pad) + 52px); }
+  .site-nav { width: 100%; }
+  .nav-link { padding-inline: 0.375rem; font-size: 0.75rem; letter-spacing: 0.06em; }
+  #mode-toggle.theme-toggle { position: absolute; top: clamp(0.75rem, 2.5vh, 1.5rem); right: var(--pad); }
+}
+
+/* Display P3: the accent, its hover and the focus ring restated with a
+   little more chroma at unchanged luminance, for wide-gamut screens.
+   scripts/contrast.py gates these too. */
+@media (color-gamut: p3) {
+  :root,
+  :root[data-theme="light"] {
+    --accent: color(display-p3 0.3511 0.2046 0.0360);
+    --accent-hover: color(display-p3 0.2352 0.1338 0.0217);
+    --focus: color(display-p3 0.3511 0.2046 0.0360);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --accent: color(display-p3 0.8897 0.7833 0.6397);
+      --accent-hover: color(display-p3 0.9535 0.8919 0.8003);
+      --focus: color(display-p3 0.8897 0.7833 0.6397);
+    }
+  }
+
+  :root[data-theme="dark"] {
+    --accent: color(display-p3 0.8897 0.7833 0.6397);
+    --accent-hover: color(display-p3 0.9535 0.8919 0.8003);
+    --focus: color(display-p3 0.8897 0.7833 0.6397);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition: none !important;
+    animation: none !important;
+  }
+}
+
+@media (forced-colors: active) {
+  #mode-toggle.theme-toggle,
+  :root:root .site-nav #ssg-search-btn {
+    border: 1px solid ButtonText;
+  }
+
+  :focus-visible {
+    outline: 3px solid Highlight;
+  }
+}
+
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -.016em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}
+
+.entry {
+  margin-inline: auto;
+  border-radius: calc(var(--sk-unit) * var(--gr));
+}
+
+/* The featured page moves from a quiet introduction to an immersive image,
+   then returns to an easy-to-scan collection. Text surfaces remain opaque. */
+.feature-intro {
+  flex: 0 0 auto;
+  padding: clamp(4rem, 8vw, 7rem) var(--pad) clamp(3rem, 6vw, 5rem);
+  text-align: center;
+}
+.feature-intro-label, .collection-label {
+  margin: 0 auto 1.25rem;
+  color: var(--ink-soft);
+  font-size: .8125rem;
+  font-weight: 650;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+.feature-intro-title {
+  max-width: 14ch;
+  margin: 0 auto;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: clamp(3rem, 2.2rem + 4vw, 6.25rem);
+  line-height: 1.04;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+.feature-intro-description {
+  max-width: 38rem;
+  margin: clamp(1.25rem, 2.5vw, 2rem) auto 0;
+  color: var(--ink-soft);
+  font-size: clamp(1.0625rem, .98rem + .4vw, 1.25rem);
+  line-height: 1.55;
+  text-wrap: pretty;
+}
+.feature-intro-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0 2rem;
+  margin-top: 1.25rem;
+}
+.feature-intro-link {
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  min-height: 48px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.feature-intro-link:hover { text-decoration: underline; }
+.feature-frame {
+  flex: 0 0 auto;
+  padding: 0 clamp(1rem, 3.2vw, 3.5rem);
+}
+.stage--feature {
+  width: 100%;
+  min-height: 0;
+  max-width: calc(48rem * var(--planner-phi));
+  aspect-ratio: 1.618 / 1;
+  margin-inline: auto;
+  padding: 0;
+  border-radius: clamp(1.25rem, 2.5vw, 2rem);
+  overflow: hidden;
+}
+.feature-entry {
+  max-width: 52rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 6rem) clamp(1rem, 3vw, 2rem);
+  border-radius: 0;
+}
+.feature-entry :is(h1, h2) {
+  font-size: clamp(1.8rem, 1.3rem + 2vw, 3.2rem);
+  line-height: 1.22;
+  letter-spacing: -.025em;
+}
+.feature-collection {
+  flex: 0 0 auto;
+  width: min(100%, 78rem);
+  margin: 0 auto;
+  padding: clamp(5rem, 10vw, 9rem) var(--pad);
+}
+.collection-heading { max-width: 42rem; }
+.collection-heading h2 {
+  margin: 0;
+  font-family: var(--sans);
+  font-size: clamp(2.4rem, 1.8rem + 2.8vw, 4.5rem);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.022em;
+  text-wrap: balance;
+}
+.collection-heading > p:last-child {
+  max-width: 35rem;
+  margin: 1.5rem 0 0;
+  color: var(--ink-soft);
+  font-size: clamp(1rem, .95rem + .25vw, 1.125rem);
+}
+.collection-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: calc(var(--planner-space) * var(--planner-phi));
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+}
+.collection-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-content: space-between;
+  gap: 2.5rem 1rem;
+  min-height: 15rem;
+  padding: clamp(1.5rem, 2.5vw, 2.25rem);
+  border: 1px solid var(--line);
+  border-radius: 1.25rem;
+  background: var(--surface-soft);
+  color: var(--ink);
+  text-decoration: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+.collection-item:hover { background: var(--surface); border-color: var(--accent); color: var(--ink); }
+.collection-number { grid-column: 1 / -1; color: var(--ink-soft); font-size: .8125rem; letter-spacing: .1em; }
+.collection-item strong { display: block; font-family: var(--sans); font-size: clamp(1.5rem, 1.25rem + .8vw, 2rem); font-weight: 400; line-height: 1.15; }
+.collection-item strong + span { display: block; margin-top: .6rem; color: var(--ink-soft); font-size: 1rem; line-height: 1.5; }
+.collection-arrow { align-self: end; font-size: 1.35rem; }
+@media (max-width: 42rem) {
+  .feature-intro { padding-top: 3.75rem; }
+  .stage--feature { min-height: 0; }
+  .collection-grid { grid-template-columns: 1fr; }
+  .collection-item { min-height: 12rem; }
+}
+
+/* Photography is a separate chapter from text: it never grows with the
+   article or touches the footer, and both modes keep an opaque reading area. */
+.article-layout {
+  flex: 0 0 auto;
+  width: 100%;
+  padding: clamp(1rem, 3.2vw, 3.5rem) clamp(1rem, 3.2vw, 3.5rem) clamp(4rem, 8vw, 7rem);
+}
+/* The photograph is held to about a third of the viewport's height, at its own
+   golden ratio and never cropped further: on a 1440x900 laptop the full
+   width made it 640px tall and pushed the h1 below the fold. Narrow
+   screens are limited by their width first, so they do not change. */
+.article-media {
+  width: 100%;
+  max-width: min(calc(40rem * var(--planner-phi)), calc(32svh * var(--planner-phi)));
+  aspect-ratio: 1.618 / 1;
+  margin-inline: auto;
+  border-radius: clamp(1.25rem, 2.5vw, 2rem);
+  background-color: var(--surface-soft);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+.article-entry {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: clamp(3rem, 6vw, 6rem) clamp(.25rem, 2vw, 1.5rem);
+  padding-block-start: clamp(2rem, 3vw, 2.618rem);
+  border-radius: 0;
+  background: var(--bg);
+}
+.article-entry blockquote h1 {
+  font-size: clamp(2.25rem, 1.6rem + 2.4vw, 4.25rem);
+  line-height: 1.15;
+  letter-spacing: -.03em;
+}
+.article-entry > p, .article-entry > ol { font-size: clamp(1.0625rem, 1rem + .25vw, 1.1875rem); }
+.article-return {
+  max-width: 45rem;
+  margin: 0 auto;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--line);
+}
+.article-return a {
+  display: inline-flex;
+  align-items: center;
+  gap: .5rem;
+  min-height: 48px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.article-return a:hover { text-decoration: underline; }
+@media (max-width: 42rem) {
+  .article-layout { padding-top: 1rem; }
+  .article-entry { padding-inline: .25rem; }
+}
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 24px; height: 24px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
+.brand .theme-mark { margin-inline-end: 0.5rem; }
+
+
+/* The about page's FAQ heading sits a step above its questions, in the
+   light display voice of the page title, with a 4.236rem break from the prose. */
+.prose .faq {
+  margin-block-start: 4.236rem;
+}
+.prose .faq .faq-title {
+  font-size: 2.058rem;
+  line-height: 1.236;
+}
+
+/* ==========================================================================
+   FAQ: the gallery's shared question list (same markup in every theme).
+   section.faq > .faq-title + .faq-list > details.faq-item > summary
+   + .faq-answer. Hairline rules between items, no cards; a plus drawn
+   with two CSS bars whose upright turns flat to make a minus when the
+   item opens. Native <details>, so it works without script. The theme
+   maps its own tokens onto the five --faq-* properties below; spacing
+   and type come from the phi scale (0.382, 0.618, 1, 1.618, 2.618 rem;
+   question at step 1, 1.272rem; answer at body size, line-height phi).
+   ========================================================================== */
+.faq {
+  --faq-ink: var(--ink);
+  --faq-soft: var(--ink-soft);
+  --faq-line: var(--line);
+  --faq-accent: var(--accent);
+  --faq-focus: var(--focus);
+}
+.faq .faq-title {
+  margin-block: 0 1.618rem;
+}
+.faq-list {
+  margin: 0;
+  padding: 0;
+  border-block-start: 1px solid var(--faq-line);
+}
+.faq-item {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-block-end: 1px solid var(--faq-line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.faq-item > summary {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  min-block-size: 2.75rem;
+  margin: 0;
+  padding-block: 1rem;
+  padding-inline: 0 2.618rem;
+  list-style: none;
+  cursor: pointer;
+  color: var(--faq-ink);
+  font-size: 1.272rem;
+  font-weight: 600;
+  line-height: 1.236;
+  letter-spacing: normal;
+  text-wrap: balance;
+}
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item > summary::marker {
+  content: "";
+}
+.faq-item > summary::before,
+.faq-item > summary::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 0.382rem;
+  inline-size: 1rem;
+  block-size: 0;
+  margin-block-start: -1px;
+  border-block-start: 2px solid currentColor;
+  transition: transform 0.25s ease;
+}
+.faq-item > summary::before {
+  transform: rotate(90deg);
+}
+.faq-item[open] > summary::before {
+  transform: rotate(180deg);
+}
+.faq-item[open] > summary::after {
+  transform: rotate(180deg);
+}
+.faq-item > summary:hover {
+  color: var(--faq-accent);
+}
+.faq-item > summary:focus-visible {
+  outline: 2px solid var(--faq-focus);
+  outline-offset: 2px;
+}
+@media (min-width: 48rem) {
+  .faq-item > summary {
+    padding-block: 1.618rem;
+  }
+}
+.faq-answer {
+  max-inline-size: 41.5rem;
+  padding-block: 0 1.618rem;
+  padding-inline: 0 2.618rem;
+  color: var(--faq-soft);
+  font-size: 1rem;
+  line-height: 1.618;
+}
+.faq-answer > * {
+  margin-block: 0 0.618rem;
+}
+.faq-answer > :last-child {
+  margin-block-end: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    transition: none;
+  }
+}
+@media (forced-colors: active) {
+  .faq-list,
+  .faq-item {
+    border-color: CanvasText;
+  }
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    border-color: CanvasText;
+  }
+  .faq-item > summary:focus-visible {
+    outline-color: Highlight;
+  }
+}
+@media print {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    display: none;
+  }
+  .faq-item::details-content {
+    content-visibility: visible;
+    block-size: auto;
+  }
+  .faq-item > summary,
+  .faq-answer {
+    padding-inline-end: 0;
+  }
+}
+/* End FAQ. */
+
+/* lang-switch:start
+   The language selector every theme shares. Source:
+   shared/lang-switch/lang-switch.css; `python3 scripts/lang_switch.py sync`
+   copies it here and validate.py fails if the copy drifts. Edit the source,
+   never this block.
+
+   A <details> disclosure: the themes enforce `script-src 'self'` and the
+   semantics gate renders every page with JavaScript blocked, so the menu
+   has to open without script. main.js only adds Escape and outside-click.
+   Colours come from three custom properties the theme sets on `.ap-lang`
+   outside this block (--ap-lang-surface, --ap-lang-ink, --ap-lang-focus),
+   so each theme keeps its own palette and the toggle inherits the header's
+   text colour. The menu is frosted glass where the browser supports it and
+   the reader has not asked for less transparency; otherwise it is opaque. */
+.ap-lang { position: relative; display: inline-flex; flex: none; }
+.ap-lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding-block: 0;
+  padding-inline: .875rem;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+/* Both spellings: Safari still ships the WebKit pseudo-element. */
+.ap-lang-toggle::-webkit-details-marker { display: none; }
+.ap-lang-toggle::marker { content: ""; }
+.ap-lang-toggle:hover,
+.ap-lang[open] > .ap-lang-toggle {
+  border-color: currentColor;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}
+.ap-lang-toggle:focus-visible {
+  outline: 2px solid var(--ap-lang-focus, currentColor);
+  outline-offset: 2px;
+}
+.ap-lang-globe { display: inline-flex; flex: none; inline-size: 1.125rem; block-size: 1.125rem; }
+.ap-lang-globe svg,
+.ap-lang-flag svg { display: block; inline-size: 100%; block-size: 100%; }
+.ap-lang-current { font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+/* A closed <details> hides its children through a UA rule that an
+   absolutely positioned box escapes, so the closed menu is hidden here. */
+.ap-lang:not([open]) .ap-lang-menu { display: none; }
+.ap-lang-menu {
+  position: absolute;
+  inset-block-start: calc(100% + .375rem);
+  inset-inline-end: 0;
+  z-index: 1002;
+  inline-size: max-content;
+  min-inline-size: 13rem;
+  max-inline-size: calc(100vw - 2rem);
+  padding: .375rem;
+  border: 1px solid color-mix(in srgb, var(--ap-lang-ink, CanvasText) 16%, transparent);
+  border-radius: .75rem;
+  background: color-mix(in srgb, var(--ap-lang-surface, Canvas) 88%, transparent);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 10px 30px rgb(0 0 0 / .16);
+  color: var(--ap-lang-ink, CanvasText);
+  text-align: start;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .ap-lang-menu { background: var(--ap-lang-surface, Canvas); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .ap-lang-menu {
+    background: var(--ap-lang-surface, Canvas);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+.ap-lang-list { display: grid; gap: .125rem; margin: 0; padding: 0; list-style: none; }
+.ap-lang-list > li { margin: 0; padding: 0; }
+.ap-lang-list > li::before { content: none; }
+.ap-lang-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-block-size: 44px;
+  padding-block: 0;
+  padding-inline: .75rem;
+  border-radius: .5rem;
+  color: inherit;
+  font-size: .9375rem;
+  font-weight: 400;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.ap-lang-item:hover { background: color-mix(in srgb, currentColor 8%, transparent); color: inherit; }
+.ap-lang-item:focus-visible {
+  outline: 2px solid var(--ap-lang-focus, currentColor);
+  outline-offset: -2px;
+}
+.ap-lang-item[aria-current] { font-weight: 700; }
+.ap-lang-item[aria-current] .ap-lang-name {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .3em;
+}
+/* The flag is a secondary cue after the label and never larger than it:
+   one em square, the circle drawn on the 24-unit icon grid. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+@media (max-width: 30rem) {
+  .ap-lang-toggle { padding-inline: .625rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-lang-toggle { transition: none; }
+}
+@media (forced-colors: active) {
+  .ap-lang-toggle,
+  .ap-lang-menu { border-color: CanvasText; }
+  .ap-lang-menu { background: Canvas; color: CanvasText; box-shadow: none; }
+  .ap-lang-item { color: LinkText; }
+  .ap-lang-item:hover,
+  .ap-lang-item:focus-visible { outline: 2px solid Highlight; outline-offset: -2px; }
+  .ap-lang-item[aria-current] { color: CanvasText; }
+  .ap-lang-flag { forced-color-adjust: none; }
+}
+@media print {
+  .ap-lang { display: none; }
+}
+/* lang-switch:end */

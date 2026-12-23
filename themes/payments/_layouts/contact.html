@@ -1,0 +1,35 @@
+{{#extends "base"}}
+{{#block "head"}}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "{{#if label_home}}{{label_home}}{{else}}Home{{/if}}", "item": "{{#if crumb_home_url}}{{crumb_home_url}}{{else}}{{brand_url}}{{/if}}" },
+          { "@type": "ListItem", "position": 2, "name": "{{#if crumb}}{{crumb}}{{else}}{{title}}{{/if}}", "item": "{{url}}" }
+        ]
+      }
+    </script>
+{{/block}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- Contact: one route per audience (written in the page body), then the
+     form for everything else. Vulnerabilities never go through the form. -->
+<section class="page-hero">
+  <div class="container hero-copy">
+    <nav class="breadcrumb" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}">
+      <ol><li><a href="{{#if home_path}}{{home_path}}{{else}}/{{/if}}">{{#if label_home}}{{label_home}}{{else}}Home{{/if}}</a></li>{{#if parent_url}}<li><a href="{{parent_url}}">{{parent_label}}</a></li>{{/if}}<li aria-current="page">{{#if crumb}}{{crumb}}{{else}}{{title}}{{/if}}</li></ol>
+    </nav>
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{#if headline}}{{headline}}{{else}}{{title}}{{/if}}</h1>
+    <p class="lead">{{subtitle}}</p>
+    {{#if hero_cta_url}}<div class="cta-row">
+      <a class="btn btn-primary" href="{{hero_cta_url}}">{{hero_cta_label}}</a>
+      {{#if hero_cta2_url}}<a class="btn btn-secondary" href="{{hero_cta2_url}}">{{hero_cta2_label}}</a>{{/if}}
+    </div>{{/if}}
+  </div>
+</section>
+{{!content}}
+{{#if lang_fr}}{{> partials/contact-form-fr}}{{else}}{{> partials/contact-form}}{{/if}}
+{{#if form_script}}<script src="{{form_script}}" defer></script>{{/if}}
+{{/block}}

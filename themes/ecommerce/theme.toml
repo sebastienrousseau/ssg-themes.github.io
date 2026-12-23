@@ -1,0 +1,13 @@
+name = "Ecommerce"
+license = "MIT"
+licenselink = "https://opensource.org/license/mit"
+description = "Furniture and homeware storefront theme: filtered collection, product pages with sizes and care, a demo basket, size guide and delivery, returns and warranty pages."
+homepage = "https://themes.static-site-generator.com/ecommerce/"
+demosite = "https://themes.static-site-generator.com/ecommerce/"
+tags = ["ecommerce", "shop", "furniture", "homeware", "accessible", "responsive"]
+features = ["dark mode", "WCAG AAA tokens", "product structured data", "collection filters without JavaScript", "demo basket", "responsive navigation"]
+min_version = "0.0.56"
+
+[author]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

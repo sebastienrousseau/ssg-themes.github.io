@@ -1,0 +1,30 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{locale_path}}">
+      <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 4H13C14.1 4 15 4.9 15 6V10.5C15 11.6 14.1 12.5 13 12.5H8.5L5.5 15V12.5C4.4 12.5 3.5 11.6 3.5 10.5V6C3.5 4.9 4.4 4 5.5 4Z"/><path d="M17.5 9H18.5C19.6 9 20.5 9.9 20.5 11V15.5C20.5 16.6 19.6 17.5 18.5 17.5V20L15.5 17.5H11C9.9 17.5 9 16.6 9 15.5V15"/></svg></span>
+      <span class="brand-text">{{brand_label}}</span>
+    </a>
+    <nav class="site-nav" aria-label="{{label_nav}}">
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span class="visually-hidden">{{label_open_nav}}</span>
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="nav-link" href="{{locale_path}}" {{#if nav_home}}aria-current="page"{{/if}}>{{label_home}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_projects}}" {{#if nav_projects}}aria-current="page"{{/if}}>{{label_projects}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_historian}}" {{#if nav_historian}}aria-current="page"{{/if}}>{{label_historian}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_studio}}" {{#if nav_studio}}aria-current="page"{{/if}}>{{label_studio}}</a></li>
+        <li><a class="nav-link" href="{{locale_path}}{{slug_notes}}" {{#if nav_notes}}aria-current="page"{{/if}}>{{label_notes}}</a></li>
+        <li{{#if nav_cta_label}} class="nav-cta-item"{{/if}}><a class="nav-link{{#if nav_cta_label}} nav-cta{{/if}}" href="{{locale_path}}{{slug_contact}}" {{#if nav_contact}}aria-current="page"{{/if}}>{{#if nav_cta_label}}{{nav_cta_label}}{{else}}{{label_contact}}{{/if}}</a></li>
+      </ul>
+      <span data-ssg-search></span>
+      {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
+      <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+        <span class="visually-hidden">{{label_theme}}: </span>
+        <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>

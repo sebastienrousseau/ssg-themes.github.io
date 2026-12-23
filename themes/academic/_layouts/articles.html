@@ -1,0 +1,41 @@
+{{#extends "base"}}
+{{#block "styles"}}      /* Sample listing filters (the theme's own categories);
+         the site's generator writes the same rules for its own values. */
+      section.tag-landing-list[data-filter-category="writing"] article:not([data-category~="writing"]),
+      section.tag-landing-list[data-filter-category="methods"] article:not([data-category~="methods"]),
+      section.tag-landing-list[data-filter-category="software"] article:not([data-category~="software"]),
+      section.tag-landing-list[data-filter-category="standards"] article:not([data-category~="standards"]),
+      section.tag-landing-list[data-filter-category="teaching"] article:not([data-category~="teaching"]){display:none}
+      /* The visually hidden card date still has to meet 7:1 for the audit. */
+      article.tag-landing-card--ft .card-body .card-date{color:var(--paper)}
+      .crumbs a{min-width:44px;justify-content:center}
+      /* Stock photographs are landscape: on one-column phones a square frame
+         would crop away over a third of each one. */
+      @media (max-width: 767px){article.tag-landing-card--ft .card-media{aspect-ratio:16/10}}
+{{/block}}
+{{#block "stylesheets"}}    <link rel="stylesheet" href="/hubs.css" />
+{{/block}}
+{{#block "main"}}
+{{> partials/crumbs}}<main id="main" class="ap-page">
+        {{#if listing_eyebrow}}{{else}}        <section class="ap-hero">
+      <h1>{{name}}</h1>
+      <p class="sub">{{subtitle}}</p>
+    </section>
+{{/if}}
+    <div class="content ap-section">
+      <div class="wrap{{#if listing_eyebrow}} report-wrap{{/if}}">{{#if listing_eyebrow}}<section class="tag-landing" aria-labelledby="listing-heading"><header class="tag-landing-hero"><p class="eyebrow">{{listing_eyebrow}}</p><h1 id="listing-heading">{{name}}</h1>{{#if subtitle}}<p class="deck">{{subtitle}}</p>{{/if}}<p class="tag-landing-meta">{{!listing_meta}}</p></header>{{!content}}</section>{{else}}{{!content}}{{/if}}</div>
+    </div>
+    </main>
+
+<!-- gen-layouts:footer-start -->
+{{/block}}
+{{#block "schema"}}
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+{{!schema_graph}}
+    </script>
+
+        <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","about":"{{collection_about}}","author":{"@id":"{{brand_url}}#person"},"isPartOf":{"@id":"{{brand_url}}#website"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}]}
+    </script>
+{{/block}}

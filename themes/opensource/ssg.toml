@@ -1,0 +1,26 @@
+# Opensource: an open-source project site theme. base_url is overridden by
+# scripts/build.sh for the gallery.
+site_name = "Opensource"
+site_title = "Opensource: an open-source app that checks its work"
+site_description = "Opensource is a fictional sample open-source desktop app and command-line tool. It builds a project, checks the result and ships signed releases."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/opensource/content"
+template_dir = "themes/opensource/_layouts"
+output_dir = "public/opensource"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

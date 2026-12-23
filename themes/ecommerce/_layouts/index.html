@@ -1,0 +1,112 @@
+{{#extends "base"}}{{#block "main"}}
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="band hero-copy">
+    <p class="sample-pill">{{hero_pill}}</p>
+    <h1 id="hero-heading">{{headline}}</h1>
+    <p class="hero-lead">{{lead}}</p>
+    <p class="actions"><a class="button button-primary" href="{{locale_path}}{{slug_shop}}/">{{cta_primary}}</a> <a class="button button-quiet" href="{{locale_path}}{{slug_size}}/">{{cta_secondary}}</a></p>
+  </div>
+  <figure class="band hero-media">
+    <img src="{{site_path}}images/desk-640.webp" srcset="{{site_path}}images/desk-320.webp 320w, {{site_path}}images/desk-640.webp 640w, {{site_path}}images/desk.webp 1200w" sizes="(min-width: 1108px) 1068px, (min-width: 640px) 92vw, 350px" width="1200" height="742" alt="{{hero_alt}}" fetchpriority="high" decoding="async">
+    <figcaption><a href="{{locale_path}}{{slug_shop}}/{{p2_slug}}/"><span>{{p2_name}}</span> <span class="price">{{p2_price}}</span></a></figcaption>
+  </figure>
+</section>
+
+<section class="section collection-bento" aria-labelledby="pieces-heading">
+  <div class="band">
+    <header class="section-head">
+      <h2 id="pieces-heading">{{pieces_title}}</h2>
+      <p>{{pieces_text}}</p>
+    </header>
+    <div class="bento">
+      <a class="tile tile-hero reveal" href="{{locale_path}}{{slug_shop}}/{{p1_slug}}/">
+        <img src="{{site_path}}images/chair-640.webp" srcset="{{site_path}}images/chair-320.webp 320w, {{site_path}}images/chair-640.webp 640w, {{site_path}}images/chair.webp 1200w" sizes="(min-width: 1108px) 690px, (min-width: 640px) 60vw, 350px" width="1200" height="742" alt="{{p1_alt}}" loading="lazy" decoding="async">
+        <span class="tile-text"><span class="tile-cat">{{cat_seating}}</span><span class="tile-name">{{p1_name}}</span><span class="tile-dims">{{p1_dims}}</span><span class="price">{{p1_price}}</span></span>
+      </a>
+      <a class="tile reveal" href="{{locale_path}}{{slug_shop}}/{{p4_slug}}/">
+        <img src="{{site_path}}images/pendant-640.webp" srcset="{{site_path}}images/pendant-320.webp 320w, {{site_path}}images/pendant-640.webp 640w" sizes="(min-width: 1108px) 340px, 340px" width="640" height="396" alt="{{p4_alt}}" loading="lazy" decoding="async">
+        <span class="tile-text"><span class="tile-cat">{{cat_lighting}}</span><span class="tile-name">{{p4_name}}</span><span class="price">{{p4_price}}</span></span>
+      </a>
+      <a class="tile reveal" href="{{locale_path}}{{slug_shop}}/{{p3_slug}}/">
+        <img src="{{site_path}}images/floor-lamp-640.webp" srcset="{{site_path}}images/floor-lamp-320.webp 320w, {{site_path}}images/floor-lamp-640.webp 640w" sizes="(min-width: 1108px) 340px, 340px" width="640" height="396" alt="{{p3_alt}}" loading="lazy" decoding="async">
+        <span class="tile-text"><span class="tile-cat">{{cat_lighting}}</span><span class="tile-name">{{p3_name}}</span><span class="price">{{p3_price}}</span></span>
+      </a>
+      <a class="tile tile-wide reveal" href="{{locale_path}}{{slug_shop}}/{{p5_slug}}/">
+        <img src="{{site_path}}images/vases-640.webp" srcset="{{site_path}}images/vases-320.webp 320w, {{site_path}}images/vases-640.webp 640w" sizes="(min-width: 1108px) 524px, (min-width: 640px) 46vw, 350px" width="1200" height="742" alt="{{p5_alt}}" loading="lazy" decoding="async">
+        <span class="tile-text"><span class="tile-cat">{{cat_decor}}</span><span class="tile-name">{{p5_name}}</span><span class="price">{{p5_price}}</span></span>
+      </a>
+      <a class="tile tile-wide reveal" href="{{locale_path}}{{slug_shop}}/{{p6_slug}}/">
+        <img src="{{site_path}}images/planters-640.webp" srcset="{{site_path}}images/planters-320.webp 320w, {{site_path}}images/planters-640.webp 640w" sizes="(min-width: 1108px) 524px, (min-width: 640px) 46vw, 350px" width="1200" height="742" alt="{{p6_alt}}" loading="lazy" decoding="async">
+        <span class="tile-text"><span class="tile-cat">{{cat_decor}}</span><span class="tile-name">{{p6_name}}</span><span class="price">{{p6_price}}</span></span>
+      </a>
+    </div>
+    <p class="section-link"><a class="button button-quiet" href="{{locale_path}}{{slug_shop}}/">{{pieces_link}}</a></p>
+  </div>
+</section>
+
+<section class="section service-band" aria-labelledby="service-heading">
+  <div class="band">
+    <header class="section-head">
+      <h2 id="service-heading">{{service_title}}</h2>
+      <p>{{service_text}}</p>
+    </header>
+    <ul class="service-grid">
+      <li class="reveal"><h3><a href="{{locale_path}}{{slug_delivery}}/">{{service_delivery_title}}</a></h3><p>{{service_delivery_text}}</p></li>
+      <li class="reveal"><h3><a href="{{locale_path}}{{slug_returns}}/">{{service_returns_title}}</a></h3><p>{{service_returns_text}}</p></li>
+      <li class="reveal"><h3><a href="{{locale_path}}{{slug_warranty}}/">{{service_warranty_title}}</a></h3><p>{{service_warranty_text}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section fit-band" aria-labelledby="fit-heading">
+  <div class="band fit-grid">
+    <div class="fit-copy">
+      <h2 id="fit-heading">{{fit_title}}</h2>
+      <p>{{fit_text}}</p>
+      <p><a class="button button-quiet" href="{{locale_path}}{{slug_size}}/">{{fit_link}}</a></p>
+    </div>
+    <figure class="dim-plate reveal" aria-labelledby="fit-plate-caption">
+      <div class="dim-box" aria-hidden="true"><span class="dim-w">{{fit_w}}</span><span class="dim-h">{{fit_h}}</span><span class="dim-d">{{fit_d}}</span></div>
+      <figcaption id="fit-plate-caption"><strong>{{p1_name}}</strong> {{fit_caption}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section materials-band" aria-labelledby="materials-heading">
+  <div class="band">
+    <header class="section-head">
+      <h2 id="materials-heading">{{materials_title}}</h2>
+      <p>{{materials_text}}</p>
+    </header>
+    <ul class="swatch-grid">
+      <li class="reveal"><span class="swatch swatch-oak" aria-hidden="true"></span><h3>{{material_one_title}}</h3><p>{{material_one_text}}</p></li>
+      <li class="reveal"><span class="swatch swatch-wool" aria-hidden="true"></span><h3>{{material_two_title}}</h3><p>{{material_two_text}}</p></li>
+      <li class="reveal"><span class="swatch swatch-stoneware" aria-hidden="true"></span><h3>{{material_three_title}}</h3><p>{{material_three_text}}</p></li>
+    </ul>
+    <p class="section-link"><a class="button button-quiet" href="{{locale_path}}{{slug_care}}/">{{materials_link}}</a></p>
+  </div>
+</section>
+
+{{#if faq_title}}
+<section class="faq section ecommerce-faq" id="faq" aria-labelledby="faq-heading">
+  <div class="band">
+    <h2 id="faq-heading" class="faq-title">{{faq_title}}</h2>
+    <div class="faq-list">
+      {{#if faq_q1}}<details class="faq-item"><summary>{{faq_q1}}</summary><div class="faq-answer"><p>{{!faq_a1}}</p></div></details>{{/if}}
+      {{#if faq_q2}}<details class="faq-item"><summary>{{faq_q2}}</summary><div class="faq-answer"><p>{{!faq_a2}}</p></div></details>{{/if}}
+      {{#if faq_q3}}<details class="faq-item"><summary>{{faq_q3}}</summary><div class="faq-answer"><p>{{!faq_a3}}</p></div></details>{{/if}}
+      {{#if faq_q4}}<details class="faq-item"><summary>{{faq_q4}}</summary><div class="faq-answer"><p>{{!faq_a4}}</p></div></details>{{/if}}
+      {{#if faq_q5}}<details class="faq-item"><summary>{{faq_q5}}</summary><div class="faq-answer"><p>{{!faq_a5}}</p></div></details>{{/if}}
+    </div>
+  </div>
+</section>
+{{/if}}
+
+<section class="section closing" aria-labelledby="closing-heading">
+  <div class="band closing-inner">
+    <h2 id="closing-heading">{{closing_title}}</h2>
+    <p>{{closing_text}}</p>
+    <p class="actions"><a class="button button-primary" href="{{locale_path}}{{slug_shop}}/">{{cta_primary}}</a></p>
+  </div>
+</section>
+{{/block}}

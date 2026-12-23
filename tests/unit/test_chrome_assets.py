@@ -19,3 +19,12 @@ class ChromeAssetsTest(unittest.TestCase):
         base = frozenset({'base.css', 'theme.css'})
         missing_theme = frozenset({'base.css'})
         self.assertEqual(chrome.usual_assets([base, missing_theme, base]), base)
+
+    def test_language_entry_links_may_differ_per_page(self):
+        about = '<a class="ap-lang-item" href="/t/about/" data-lang="en">English (UK)</a>'
+        home = '<a class="ap-lang-item" href="/t/" data-lang="en">English (UK)</a>'
+        self.assertEqual(chrome.normalise(about), chrome.normalise(home))
+
+    def test_other_links_still_count(self):
+        self.assertNotEqual(chrome.normalise('<a href="/t/a/">A</a>'),
+                            chrome.normalise('<a href="/t/b/">A</a>'))

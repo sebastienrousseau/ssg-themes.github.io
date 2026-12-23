@@ -1,0 +1,22 @@
+{
+  "name": "academic",
+  "title": "Academic",
+  "category": "Publication",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Personal profile theme: editorial layouts for writing, research, talks and projects, an English and French shell, light and dark tokens, a hash-strict CSP and per-page JSON-LD.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/academic/",
+  "min_ssg_version": "0.0.67",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "display_name": "Academic",
+  "use_case": "Researcher and author profile",
+  "use_case_fr": "Profil de chercheur ou d’auteur",
+  "catalogue_description": "A personal site for researchers and writers. Articles, papers, talks, projects and playlists sit in one place, in English and French.",
+  "catalogue_description_fr": "Un site personnel pour chercheurs et auteurs. Articles, publications, conférences, projets et playlists au même endroit, en anglais et en français."
+}

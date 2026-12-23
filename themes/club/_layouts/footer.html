@@ -1,0 +1,109 @@
+<footer class="site-footer">
+  <div class="container">
+    {{#if footer_sports}}
+    <!-- Multi-sport link columns (`footer_sports`): the sport pages, the
+         combined timetable and the club pages. A site that sets this key
+         publishes these addresses; `footer_columns` alone keeps the
+         earlier cycling set below. -->
+    <div class="footer-columns">
+      <nav aria-labelledby="footer-sports">
+        <h2 id="footer-sports">{{#if label_footer_sports}}{{label_footer_sports}}{{else}}Sports{{/if}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{#if slug_cycling}}{{slug_cycling}}{{else}}cycling/{{/if}}">{{#if label_cycling}}{{label_cycling}}{{else}}Cycling{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_running}}{{slug_running}}{{else}}running/{{/if}}">{{#if label_running}}{{label_running}}{{else}}Running{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_boxing}}{{slug_boxing}}{{else}}boxing/{{/if}}">{{#if label_boxing}}{{label_boxing}}{{else}}Boxing{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_timetable}}{{slug_timetable}}{{else}}timetable/{{/if}}">{{#if label_timetable}}{{label_timetable}}{{else}}Weekly timetable{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_training_plans}}{{slug_training_plans}}{{else}}training-plans/{{/if}}">{{#if label_training_plans}}{{label_training_plans}}{{else}}Training plans{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_workout_routines}}{{slug_workout_routines}}{{else}}workout-routines/{{/if}}">{{#if label_workout_routines}}{{label_workout_routines}}{{else}}Strength and conditioning{{/if}}</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-club">
+        <h2 id="footer-club">{{#if label_footer_club}}{{label_footer_club}}{{else}}Club{{/if}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{#if slug_membership}}{{slug_membership}}{{else}}membership/{{/if}}">{{#if label_membership}}{{label_membership}}{{else}}Membership and prices{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_coaches}}{{slug_coaches}}{{else}}coaches/{{/if}}">{{#if label_coaches}}{{label_coaches}}{{else}}Coaches and volunteers{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_news}}{{slug_news}}{{else}}news/{{/if}}">{{#if label_news}}{{label_news}}{{else}}Events and results{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_about}}{{slug_about}}{{else}}about/{{/if}}">{{#if label_about}}{{label_about}}{{else}}About the club{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_sponsors}}{{slug_sponsors}}{{else}}sponsors/{{/if}}">{{#if label_sponsors}}{{label_sponsors}}{{else}}Sponsors{{/if}}</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-help">
+        <h2 id="footer-help">{{#if label_footer_help}}{{label_footer_help}}{{else}}Help{{/if}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{#if slug_safety}}{{slug_safety}}{{else}}safety/{{/if}}">{{#if label_safety}}{{label_safety}}{{else}}Safety and beginners{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_kit}}{{slug_kit}}{{else}}kit/{{/if}}">{{#if label_kit}}{{label_kit}}{{else}}What to bring{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_visit}}{{slug_visit}}{{else}}visit/{{/if}}">{{#if label_visit}}{{label_visit}}{{else}}Find the clubhouse{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_contact}}{{slug_contact}}{{else}}contact/{{/if}}">{{#if label_contact}}{{label_contact}}{{else}}Book a taster or ask{{/if}}</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-legal">
+        <h2 id="footer-legal">{{#if label_footer_legal}}{{label_footer_legal}}{{else}}Legal{{/if}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{#if slug_terms}}{{slug_terms}}{{else}}terms/{{/if}}">{{#if label_terms}}{{label_terms}}{{else}}Terms and Conditions{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_privacy}}{{slug_privacy}}{{else}}privacy/{{/if}}">{{#if label_privacy}}{{label_privacy}}{{else}}Privacy Policy and Disclaimer{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_cookies}}{{slug_cookies}}{{else}}cookies/{{/if}}">{{#if label_cookies}}{{label_cookies}}{{else}}Cookie Policy{{/if}}</a></li>
+        </ul>
+      </nav>
+    </div>
+    {{#if footer_note}}
+    <p class="footer-note">{{!footer_note}}</p>
+    {{/if}}
+    {{else}}
+    {{#if footer_columns}}
+    <!-- Link columns for the theme's page set (`footer_columns`): a site
+         that turns them on publishes these addresses. Without the key the
+         footer is the policy line below, as before. -->
+    <div class="footer-columns">
+      <nav aria-labelledby="footer-ride">
+        <h2 id="footer-ride">Rides</h2>
+        <ul>
+          <li><a href="{{locale_path}}rides/">Ride calendar</a></li>
+          <li><a href="{{locale_path}}{{#if slug_training_plans}}{{slug_training_plans}}{{else}}training-plans/{{/if}}">Training plans</a></li>
+          <li><a href="{{locale_path}}{{#if slug_workout_routines}}{{slug_workout_routines}}{{else}}workout-routines/{{/if}}">Workout routines</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-club">
+        <h2 id="footer-club">{{#if label_footer_club}}{{label_footer_club}}{{else}}Club{{/if}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{#if slug_membership}}{{slug_membership}}{{else}}membership/{{/if}}">Membership</a></li>
+          <li><a href="{{locale_path}}{{#if slug_about}}{{slug_about}}{{else}}about/{{/if}}">About the club</a></li>
+          <li><a href="{{locale_path}}{{#if slug_news}}{{slug_news}}{{else}}news/{{/if}}">News and results</a></li>
+          <li><a href="{{locale_path}}{{#if slug_sponsors}}{{slug_sponsors}}{{else}}sponsors/{{/if}}">Sponsors</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-help">
+        <h2 id="footer-help">{{#if label_footer_help}}{{label_footer_help}}{{else}}Help{{/if}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{#if slug_safety}}{{slug_safety}}{{else}}safety/{{/if}}">Safety on club rides</a></li>
+          <li><a href="{{locale_path}}{{#if slug_kit}}{{slug_kit}}{{else}}kit/{{/if}}">Kit list</a></li>
+          <li><a href="{{locale_path}}{{#if slug_contact}}{{slug_contact}}{{else}}contact/{{/if}}">Contact</a></li>
+        </ul>
+      </nav>
+      <nav aria-labelledby="footer-legal">
+        <h2 id="footer-legal">{{#if label_footer_legal}}{{label_footer_legal}}{{else}}Legal{{/if}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{#if slug_terms}}{{slug_terms}}{{else}}terms/{{/if}}">{{#if label_terms}}{{label_terms}}{{else}}Terms and Conditions{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_privacy}}{{slug_privacy}}{{else}}privacy/{{/if}}">{{#if label_privacy}}{{label_privacy}}{{else}}Privacy Policy and Disclaimer{{/if}}</a></li>
+          <li><a href="{{locale_path}}{{#if slug_cookies}}{{slug_cookies}}{{else}}cookies/{{/if}}">{{#if label_cookies}}{{label_cookies}}{{else}}Cookie Policy{{/if}}</a></li>
+        </ul>
+      </nav>
+    </div>
+    {{#if footer_note}}
+    <p class="footer-note">{{!footer_note}}</p>
+    {{/if}}
+    {{else}}
+    {{#if footer_note}}
+    <p class="footer-note">{{!footer_note}}</p>
+    {{/if}}
+    <nav aria-label="{{#if label_footer_legal}}{{label_footer_legal}}{{else}}Legal{{/if}}">
+      <ul class="footer-links">
+        <li><a href="{{locale_path}}{{#if slug_terms}}{{slug_terms}}{{else}}terms/{{/if}}">{{#if label_terms}}{{label_terms}}{{else}}Terms and Conditions{{/if}}</a></li>
+        <li><a href="{{locale_path}}{{#if slug_privacy}}{{slug_privacy}}{{else}}privacy/{{/if}}">{{#if label_privacy}}{{label_privacy}}{{else}}Privacy Policy and Disclaimer{{/if}}</a></li>
+        <li><a href="{{locale_path}}{{#if slug_cookies}}{{slug_cookies}}{{else}}cookies/{{/if}}">{{#if label_cookies}}{{label_cookies}}{{else}}Cookie Policy{{/if}}</a></li>
+      </ul>
+    </nav>
+    {{/if}}
+    {{/if}}
+    <p class="footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+  </div>
+</footer>

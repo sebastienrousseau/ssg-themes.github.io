@@ -1,0 +1,29 @@
+{
+  "name": "banking",
+  "display_name": "Banking",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Developer Tools",
+  "description": "Bilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout, in English and French.",
+  "min_ssg_version": "0.0.77",
+  "homepage": "https://themes.static-site-generator.com/banking/",
+  "demosite": "https://themes.static-site-generator.com/banking/",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "mega-menu",
+    "language-menu",
+    "app-layout",
+    "code-copy",
+    "on-page-contents",
+    "print-stylesheet"
+  ],
+  "use_case": "Clearing-file validation website",
+  "use_case_fr": "Site d’un outil de validation de fichiers de compensation",
+  "catalogue_description": "A site for tools that check payment files, in two languages. The home page leads with what gets rejected, then reference pages and an app view.",
+  "catalogue_description_fr": "Un site bilingue pour des outils qui vérifient les fichiers de paiement. L’accueil montre d’abord ce qui sera rejeté, puis les pages de référence et une vue d’application."
+}

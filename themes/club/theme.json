@@ -1,0 +1,22 @@
+{
+  "name": "club",
+  "title": "Club",
+  "display_name": "Club",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Sports club theme for cycling, running, boxing and more: sport pages, a combined weekly timetable, free taster booking, membership, events and results, coaches and volunteers, safety, kit and the clubhouse, behind a full-height session video that stays still for reduced motion or data saving.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/club/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Sports club website",
+  "use_case_fr": "Site de club sportif",
+  "catalogue_description": "A site for a sports club: cycling, running, boxing and more. It has a page per sport, one weekly timetable, taster booking, membership, results and coaches.",
+  "catalogue_description_fr": "Un site pour un club multisport : vélo, course, boxe et plus. Une page par sport, un planning commun, séance d’essai, adhésion, résultats et entraîneurs."
+}

@@ -1,0 +1,456 @@
+{{#extends "base"}}
+{{#block "main"}}
+{{#if install_command}}
+<!--
+  Command-line tool home. Rendered when the page sets install_command; a
+  site that does not set it keeps the earlier product home in the else
+  branch, unchanged. Order follows developer CLI sites: the install line
+  and a real run first, then the five jobs in workflow order, the safety
+  model shown as output, the latest release, the docs, requirements,
+  questions and a closing install line.
+-->
+<section class="sh-hero" aria-labelledby="hero-heading">
+  <div class="sh-wrap sh-hero-grid">
+    <div class="sh-hero-copy">
+      <p class="sh-news"><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}changelog/"><span class="sh-news-tag">{{release_version}}</span> <span>{{release_note}}</span></a></p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <p class="sh-lead">{{lead}}</p>
+      <div class="sh-install" data-tabs>
+        <div class="sh-tabs" role="tablist" aria-label="{{install_label}}" hidden>
+          <button class="sh-tab" type="button" role="tab" id="install-tab-1" aria-controls="install-1" aria-selected="true">{{install_1_label}}</button>
+          <button class="sh-tab" type="button" role="tab" id="install-tab-2" aria-controls="install-2" aria-selected="false" tabindex="-1">{{install_2_label}}</button>
+          <button class="sh-tab" type="button" role="tab" id="install-tab-3" aria-controls="install-3" aria-selected="false" tabindex="-1">{{install_3_label}}</button>
+        </div>
+        <div class="sh-panel" id="install-1" role="tabpanel" aria-labelledby="install-tab-1">
+          <p class="sh-panel-name">{{install_1_label}}</p>
+          <div class="sh-cmd">
+            <code id="install-cmd-1"><span class="sh-prompt" aria-hidden="true">$ </span>{{install_command}}</code>
+            <button class="sh-copy" type="button" data-copy="install-cmd-1" data-copied="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}" hidden>{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}<span class="visually-hidden">: {{install_1_label}}</span></button>
+          </div>
+        </div>
+        <div class="sh-panel" id="install-2" role="tabpanel" aria-labelledby="install-tab-2">
+          <p class="sh-panel-name">{{install_2_label}}</p>
+          <div class="sh-cmd">
+            <code id="install-cmd-2"><span class="sh-prompt" aria-hidden="true">$ </span>{{install_2_command}}</code>
+            <button class="sh-copy" type="button" data-copy="install-cmd-2" data-copied="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}" hidden>{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}<span class="visually-hidden">: {{install_2_label}}</span></button>
+          </div>
+        </div>
+        <div class="sh-panel" id="install-3" role="tabpanel" aria-labelledby="install-tab-3">
+          <p class="sh-panel-name">{{install_3_label}}</p>
+          <div class="sh-cmd">
+            <code id="install-cmd-3"><span class="sh-prompt" aria-hidden="true">$ </span>{{install_3_command}}</code>
+            <button class="sh-copy" type="button" data-copy="install-cmd-3" data-copied="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}" hidden>{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}<span class="visually-hidden">: {{install_3_label}}</span></button>
+          </div>
+        </div>
+      </div>
+      <div class="cta-row sh-ctas">
+        <a class="btn sh-btn-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{install_cta}}</a>
+        <a class="btn sh-btn-secondary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}documentation/">{{docs_cta}}</a>
+      </div>
+      <p class="sh-facts">{{hero_facts}}</p>
+    </div>
+    <figure class="sh-term sh-term-hero">
+      <div class="sh-term-bar"><span class="sh-chip" aria-hidden="true">{{app_name}}</span><span class="sh-term-title">{{term_title}}</span></div>
+      <pre class="sh-term-body"><code>{{!term_html}}</code></pre>
+      <figcaption class="sh-term-caption">{{term_caption}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sh-band" id="jobs" aria-labelledby="jobs-heading">
+  <div class="sh-wrap">
+    <header class="sh-head">
+      <h2 id="jobs-heading">{{jobs_heading}}</h2>
+      <p class="sh-sub">{{jobs_lead}}</p>
+    </header>
+    <ol class="sh-bento" role="list">
+      <li class="sh-tile sh-tile-wide reveal">
+        <div class="sh-tile-head"><span class="sh-tile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg></span>
+          <p class="sh-verb">{{job_1_verb}}</p></div>
+        <h3>{{job_1_title}}</h3>
+        <p>{{job_1_text}}</p>
+        <p class="sh-cmdline"><code>{{job_1_code}}</code></p>
+        <pre class="sh-tree"><code>{{!job_1_out}}</code></pre>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_1_path}}">{{job_1_link}}</a>
+      </li>
+      <li class="sh-tile  reveal">
+        <div class="sh-tile-head"><span class="sh-tile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 18.5C10.5 17.4 11.4 16.5 12.5 16.5C13.6 16.5 14.5 17.4 14.5 18.5C14.5 19.6 13.6 20.5 12.5 20.5C11.4 20.5 10.5 19.6 10.5 18.5Z"/><path d="M5 5.5C5 4.4 5.9 3.5 7 3.5C8.1 3.5 9 4.4 9 5.5C9 6.6 8.1 7.5 7 7.5C5.9 7.5 5 6.6 5 5.5Z"/><path d="M16 5.5C16 4.4 16.9 3.5 18 3.5C19.1 3.5 20 4.4 20 5.5C20 6.6 19.1 7.5 18 7.5C16.9 7.5 16 6.6 16 5.5Z"/><path d="M12.5 16.5L12.5 15C12.5 12 7 11.5 7 7.5"/><path d="M12.5 15C12.5 12 18 11.5 18 7.5"/></svg></span>
+          <p class="sh-verb">{{job_2_verb}}</p></div>
+        <h3>{{job_2_title}}</h3>
+        <p>{{job_2_text}}</p>
+        <p class="sh-cmdline"><code>{{job_2_code}}</code></p>
+        <pre class="sh-tree"><code>{{!job_2_out}}</code></pre>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_2_path}}">{{job_2_link}}</a>
+      </li>
+      <li class="sh-tile  reveal">
+        <div class="sh-tile-head"><span class="sh-tile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8.5L10.5 12.5L5.5 16.5"/><path d="M12.5 16.5L18.5 16.5"/></svg></span>
+          <p class="sh-verb">{{job_3_verb}}</p></div>
+        <h3>{{job_3_title}}</h3>
+        <p>{{job_3_text}}</p>
+        <p class="sh-cmdline"><code>{{job_3_code}}</code></p>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_3_path}}">{{job_3_link}}</a>
+      </li>
+      <li class="sh-tile  reveal">
+        <div class="sh-tile-head"><span class="sh-tile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5C10.5 6.6 11.4 7.5 12.5 7.5C13.6 7.5 14.5 6.6 14.5 5.5C14.5 4.4 13.6 3.5 12.5 3.5C11.4 3.5 10.5 4.4 10.5 5.5Z"/><path d="M5 18.5C5 19.6 5.9 20.5 7 20.5C8.1 20.5 9 19.6 9 18.5C9 17.4 8.1 16.5 7 16.5C5.9 16.5 5 17.4 5 18.5Z"/><path d="M16 18.5C16 19.6 16.9 20.5 18 20.5C19.1 20.5 20 19.6 20 18.5C20 17.4 19.1 16.5 18 16.5C16.9 16.5 16 17.4 16 18.5Z"/><path d="M12.5 7.5L12.5 9C12.5 12 7 12.5 7 16.5"/><path d="M12.5 9C12.5 12 18 12.5 18 16.5"/></svg></span>
+          <p class="sh-verb">{{job_4_verb}}</p></div>
+        <h3>{{job_4_title}}</h3>
+        <p>{{job_4_text}}</p>
+        <p class="sh-cmdline"><code>{{job_4_code}}</code></p>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_4_path}}">{{job_4_link}}</a>
+      </li>
+      <li class="sh-tile  reveal">
+        <div class="sh-tile-head"><span class="sh-tile-icon" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 11L9 14.25L5.5 17.5"/><path d="M11.5 17.5L15.5 17.5"/><g fill="currentColor" stroke="none"><path d="M17.6 9C17.6 9.5 18 9.9 18.5 9.9C19 9.9 19.4 9.5 19.4 9C19.4 8.5 19 8.1 18.5 8.1C18 8.1 17.6 8.5 17.6 9Z"/></g></svg></span>
+          <p class="sh-verb">{{job_5_verb}}</p></div>
+        <h3>{{job_5_title}}</h3>
+        <p>{{job_5_text}}</p>
+        <p class="sh-cmdline"><code>{{job_5_code}}</code></p>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{job_5_path}}">{{job_5_link}}</a>
+      </li>
+    </ol>
+  </div>
+</section>
+
+{{#if proof_heading}}
+<!-- Proof band. Optional: a site that does not set proof_heading shows
+     nothing here. The gallery fills it with placeholder names under a
+     Sample label; a real site lists organisations that agreed to it. -->
+<section class="sh-band" id="proof" aria-labelledby="proof-heading">
+  <div class="sh-wrap">
+    <header class="sh-head sh-proof-head">
+      {{#if proof_badge}}<p class="sh-sample">{{proof_badge}}</p>{{/if}}
+      <h2 id="proof-heading">{{proof_heading}}</h2>
+      <p class="sh-sub">{{proof_lead}}</p>
+    </header>
+    <ul class="sh-proof-list" role="list">
+      <li>{{proof_1}}</li>
+      <li>{{proof_2}}</li>
+      <li>{{proof_3}}</li>
+      <li>{{proof_4}}</li>
+      <li>{{proof_5}}</li>
+      <li>{{proof_6}}</li>
+    </ul>
+  </div>
+</section>
+{{/if}}
+
+<section class="sh-band sh-band-soft" id="safety" aria-labelledby="safety-heading">
+  <div class="sh-wrap sh-split">
+    <div class="sh-split-copy reveal">
+      <h2 id="safety-heading">{{safe_heading}}</h2>
+      <p class="sh-sub">{{safe_lead}}</p>
+      <ul class="sh-checks" role="list">
+        <li><span class="sh-check"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>{{safe_1}}</span></li>
+        <li><span class="sh-check"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>{{safe_2}}</span></li>
+        <li><span class="sh-check"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>{{safe_3}}</span></li>
+      </ul>
+      <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}security/">{{safe_link}}</a>
+    </div>
+    <figure class="sh-term reveal">
+      <div class="sh-term-bar"><span class="sh-chip" aria-hidden="true">{{app_name}}</span><span class="sh-term-title">{{term_title}}</span></div>
+      <pre class="sh-term-body"><code>{{!safe_term_html}}</code></pre>
+      <figcaption class="sh-term-caption">{{safe_term_caption}}</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="sh-band" id="release" aria-labelledby="release-heading">
+  <div class="sh-wrap">
+    <div class="sh-release reveal">
+      <div class="sh-release-meta">
+        <p class="sh-verb">{{release_label}}</p>
+        <h2 id="release-heading">{{release_version}}</h2>
+        <p><time datetime="{{release_date}}">{{release_date_label}}</time></p>
+      </div>
+      <div class="sh-release-notes">
+        <ul>
+          <li>{{release_1}}</li>
+          <li>{{release_2}}</li>
+          <li>{{release_3}}</li>
+        </ul>
+        <a class="sh-tile-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}changelog/">{{release_link}}</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sh-band sh-band-soft" id="docs" aria-labelledby="docs-heading">
+  <div class="sh-wrap">
+    <header class="sh-head">
+      <h2 id="docs-heading">{{docs_heading}}</h2>
+      <p class="sh-sub">{{docs_lead}}</p>
+    </header>
+    <ul class="sh-docs" role="list">
+      <li><a class="sh-doc reveal" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{doc_1_path}}"><span class="sh-verb">{{doc_1_kind}}</span><span class="sh-doc-title">{{doc_1_title}}</span><span class="sh-doc-text">{{doc_1_text}}</span></a></li>
+      <li><a class="sh-doc reveal" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{doc_2_path}}"><span class="sh-verb">{{doc_2_kind}}</span><span class="sh-doc-title">{{doc_2_title}}</span><span class="sh-doc-text">{{doc_2_text}}</span></a></li>
+      <li><a class="sh-doc reveal" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{doc_3_path}}"><span class="sh-verb">{{doc_3_kind}}</span><span class="sh-doc-title">{{doc_3_title}}</span><span class="sh-doc-text">{{doc_3_text}}</span></a></li>
+      <li><a class="sh-doc reveal" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{doc_4_path}}"><span class="sh-verb">{{doc_4_kind}}</span><span class="sh-doc-title">{{doc_4_title}}</span><span class="sh-doc-text">{{doc_4_text}}</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="sh-band" id="requirements" aria-labelledby="requirements-heading">
+  <div class="sh-wrap">
+    <header class="sh-head">
+      <h2 id="requirements-heading">{{req_heading}}</h2>
+      <p class="sh-sub">{{req_lead}}</p>
+    </header>
+    <dl class="sh-specs">
+      <div><dt>{{req_1_label}}</dt><dd>{{req_1_value}}</dd></div>
+      <div><dt>{{req_2_label}}</dt><dd>{{req_2_value}}</dd></div>
+      <div><dt>{{req_3_label}}</dt><dd>{{req_3_value}}</dd></div>
+      <div><dt>{{req_4_label}}</dt><dd>{{req_4_value}}</dd></div>
+      <div><dt>{{req_5_label}}</dt><dd>{{req_5_value}}</dd></div>
+      <div><dt>{{req_6_label}}</dt><dd>{{req_6_value}}</dd></div>
+    </dl>
+  </div>
+</section>
+
+{{!content}}
+
+<section class="sh-band sh-closing" aria-labelledby="closing-heading">
+  <div class="sh-wrap sh-narrow">
+    <h2 id="closing-heading">{{closing_heading}}</h2>
+    <p class="sh-sub">{{closing_lead}}</p>
+    <div class="sh-cmd sh-cmd-closing">
+      <code id="install-cmd-closing"><span class="sh-prompt" aria-hidden="true">$ </span>{{install_command}}</code>
+      <button class="sh-copy" type="button" data-copy="install-cmd-closing" data-copied="{{#if label_copied}}{{label_copied}}{{else}}Copied{{/if}}" hidden>{{#if label_copy}}{{label_copy}}{{else}}Copy{{/if}}<span class="visually-hidden">: {{install_1_label}}</span></button>
+    </div>
+    <div class="cta-row sh-ctas">
+      <a class="btn sh-btn-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{install_cta}}</a>
+      <a class="btn sh-btn-secondary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}documentation/">{{docs_cta}}</a>
+    </div>
+  </div>
+</section>
+{{else}}
+<section class="cli-intro" aria-labelledby="hero-heading">
+  <div class="container cli-layout">
+    <div class="cli-copy">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1 id="hero-heading">{{headline}}</h1>
+      <div class="cli-summary">
+        <p class="lead">{{lead}}</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="{{hero_locale}}getting-started/">{{#if hero_start}}{{hero_start}}{{else}}Get started{{/if}}</a>
+          <a class="btn btn-secondary" href="{{hero_locale}}features/">{{#if hero_more}}{{hero_more}}{{else}}Explore features{{/if}}</a>
+        </div>
+      </div>
+    </div>
+    {{#if demo_caption}}<figure class="cli-workspace">
+      <figcaption><span>{{demo_caption}}</span><code>~/work</code></figcaption>
+      <ul class="cli-repositories" role="list">
+        <li><strong>github.com</strong><code>studio / web</code><span>{{demo_synced}}</span></li>
+        <li><strong>gitlab.com</strong><code>studio / docs</code><span>{{demo_synced}}</span></li>
+        <li><strong>codeberg.org</strong><code>studio / tools</code><span>{{demo_local}}</span></li>
+      </ul>
+      <p class="cli-note">{{demo_note}}</p>
+    </figure>{{/if}}
+  </div>
+</section>
+
+<section class="section section-partners" aria-labelledby="forges-heading">
+  <div class="container">
+    <h2 class="section-label" id="forges-heading">{{partners_heading}}</h2>
+    <ul class="partners">
+      <li class="partner"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6L3.8 12L9.5 18"/><path d="M14.5 6L20.2 12L14.5 18"/></svg><span>{{partner_1}}</span></li>
+      <li class="partner"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 6C5.5 7.1 6.4 8 7.5 8C8.6 8 9.5 7.1 9.5 6C9.5 4.9 8.6 4 7.5 4C6.4 4 5.5 4.9 5.5 6Z"/><path d="M5.5 18C5.5 19.1 6.4 20 7.5 20C8.6 20 9.5 19.1 9.5 18C9.5 16.9 8.6 16 7.5 16C6.4 16 5.5 16.9 5.5 18Z"/><path d="M15.5 7.5C15.5 8.6 16.4 9.5 17.5 9.5C18.6 9.5 19.5 8.6 19.5 7.5C19.5 6.4 18.6 5.5 17.5 5.5C16.4 5.5 15.5 6.4 15.5 7.5Z"/><path d="M7.5 8L7.5 16"/><path d="M17.5 9.5C17.5 13.5 7.5 12 7.5 16"/></svg><span>{{partner_2}}</span></li>
+      <li class="partner"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 12.5C8.5 14.43 10.07 16 12 16C13.93 16 15.5 14.43 15.5 12.5C15.5 10.57 13.93 9 12 9C10.07 9 8.5 10.57 8.5 12.5Z"/><path d="M3.5 12.5L8.5 12.5"/><path d="M15.5 12.5L20.5 12.5"/></svg><span>{{partner_3}}</span></li>
+      <li class="partner"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 18.5C5.21 18.48 3.3 16.74 3.07 14.45C2.83 12.17 4.36 10.08 6.6 9.6C7.49 7.38 9.61 5.91 12 5.84C14.39 5.78 16.59 7.14 17.6 9.3C20.14 9.47 22.07 11.66 21.9 14.2C21.73 16.74 19.54 18.67 17 18.5Z"/></svg><span>{{partner_4}}</span></li>
+      <li class="partner"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.7 10.5L16.3 10.5C17.52 10.5 18.5 11.48 18.5 12.7L18.5 17.3C18.5 18.52 17.52 19.5 16.3 19.5L7.7 19.5C6.48 19.5 5.5 18.52 5.5 17.3L5.5 12.7C5.5 11.48 6.48 10.5 7.7 10.5Z"/><path d="M8.5 10.5L8.5 8C8.5 6.07 10.07 4.5 12 4.5C13.93 4.5 15.5 6.07 15.5 8L15.5 10.5"/></svg><span>{{partner_5}}</span></li>
+      <li class="partner"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 5L4.5 20.5L20.5 20.5"/><path d="M8 16L11.5 11.5L14.5 14.5L19.5 8.5"/></svg><span>{{partner_6}}</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="features" aria-labelledby="features-heading">
+  <div class="container stack">
+    <div class="section-head">
+      <p class="eyebrow">{{#if label_what_it_does}}{{label_what_it_does}}{{else}}What it does{{/if}}</p>
+      <h2 id="features-heading">{{feature_heading}}</h2>
+      <p class="lead">{{#if label_cards_lead}}{{label_cards_lead}}{{else}}Each card opens its section on the features page.{{/if}}</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="icon-badge badge-blue" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 6C5.5 7.1 6.4 8 7.5 8C8.6 8 9.5 7.1 9.5 6C9.5 4.9 8.6 4 7.5 4C6.4 4 5.5 4.9 5.5 6Z"/><path d="M5.5 18C5.5 19.1 6.4 20 7.5 20C8.6 20 9.5 19.1 9.5 18C9.5 16.9 8.6 16 7.5 16C6.4 16 5.5 16.9 5.5 18Z"/><path d="M15.5 7.5C15.5 8.6 16.4 9.5 17.5 9.5C18.6 9.5 19.5 8.6 19.5 7.5C19.5 6.4 18.6 5.5 17.5 5.5C16.4 5.5 15.5 6.4 15.5 7.5Z"/><path d="M7.5 8L7.5 16"/><path d="M17.5 9.5C17.5 13.5 7.5 12 7.5 16"/></svg></span>
+        <h3>{{feature_1_title}}</h3>
+        <p>{{feature_1_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{feature_1_path}}">{{feature_1_link}}</a>
+      </article>
+      <article class="card">
+        <span class="icon-badge badge-green" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 18.5C10.5 17.4 11.4 16.5 12.5 16.5C13.6 16.5 14.5 17.4 14.5 18.5C14.5 19.6 13.6 20.5 12.5 20.5C11.4 20.5 10.5 19.6 10.5 18.5Z"/><path d="M5 5.5C5 4.4 5.9 3.5 7 3.5C8.1 3.5 9 4.4 9 5.5C9 6.6 8.1 7.5 7 7.5C5.9 7.5 5 6.6 5 5.5Z"/><path d="M16 5.5C16 4.4 16.9 3.5 18 3.5C19.1 3.5 20 4.4 20 5.5C20 6.6 19.1 7.5 18 7.5C16.9 7.5 16 6.6 16 5.5Z"/><path d="M12.5 16.5L12.5 15C12.5 12 7 11.5 7 7.5"/><path d="M12.5 15C12.5 12 18 11.5 18 7.5"/></svg></span>
+        <h3>{{feature_2_title}}</h3>
+        <p>{{feature_2_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{feature_2_path}}">{{feature_2_link}}</a>
+      </article>
+      <article class="card">
+        <span class="icon-badge badge-clay" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8.5L10.5 12.5L5.5 16.5"/><path d="M12.5 16.5L18.5 16.5"/></svg></span>
+        <h3>{{feature_3_title}}</h3>
+        <p>{{feature_3_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{feature_3_path}}">{{feature_3_link}}</a>
+      </article>
+      <article class="card">
+        <span class="icon-badge badge-gold" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.5 5.5C10.5 6.6 11.4 7.5 12.5 7.5C13.6 7.5 14.5 6.6 14.5 5.5C14.5 4.4 13.6 3.5 12.5 3.5C11.4 3.5 10.5 4.4 10.5 5.5Z"/><path d="M5 18.5C5 19.6 5.9 20.5 7 20.5C8.1 20.5 9 19.6 9 18.5C9 17.4 8.1 16.5 7 16.5C5.9 16.5 5 17.4 5 18.5Z"/><path d="M16 18.5C16 19.6 16.9 20.5 18 20.5C19.1 20.5 20 19.6 20 18.5C20 17.4 19.1 16.5 18 16.5C16.9 16.5 16 17.4 16 18.5Z"/><path d="M12.5 7.5L12.5 9C12.5 12 7 12.5 7 16.5"/><path d="M12.5 9C12.5 12 18 12.5 18 16.5"/></svg></span>
+        <h3>{{feature_4_title}}</h3>
+        <p>{{feature_4_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{feature_4_path}}">{{feature_4_link}}</a>
+      </article>
+      <article class="card">
+        <span class="icon-badge badge-burgundy" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 11L9 14.25L5.5 17.5"/><path d="M11.5 17.5L15.5 17.5"/><g fill="currentColor" stroke="none"><path d="M17.6 9C17.6 9.5 18 9.9 18.5 9.9C19 9.9 19.4 9.5 19.4 9C19.4 8.5 19 8.1 18.5 8.1C18 8.1 17.6 8.5 17.6 9Z"/></g></svg></span>
+        <h3>{{feature_5_title}}</h3>
+        <p>{{feature_5_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{feature_5_path}}">{{feature_5_link}}</a>
+      </article>
+      <article class="card">
+        <span class="icon-badge badge-navy" aria-hidden="true"><svg aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10.5A5.5 5.5 0 1 0 16 10.5A5.5 5.5 0 1 0 5 10.5Z"/><path d="M14.6 14.6L19 19"/></svg></span>
+        <h3>{{feature_6_title}}</h3>
+        <p>{{feature_6_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{feature_6_path}}">{{feature_6_link}}</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="use-cases" aria-labelledby="use-cases-heading">
+  <div class="container stack">
+    <div class="section-head">
+      <p class="eyebrow">{{showcase_eyebrow}}</p>
+      <h2 id="use-cases-heading">{{showcase_heading}}</h2>
+      <p class="lead">{{showcase_lead}}</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <p class="tag tag-blue">{{showcase_1_tag}}</p>
+        <h3>{{showcase_1_title}}</h3>
+        <p>{{showcase_1_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{showcase_1_path}}">{{showcase_1_link}}</a>
+      </article>
+      <article class="card">
+        <p class="tag tag-burgundy">{{showcase_2_tag}}</p>
+        <h3>{{showcase_2_title}}</h3>
+        <p>{{showcase_2_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{showcase_2_path}}">{{showcase_2_link}}</a>
+      </article>
+      <article class="card">
+        <p class="tag tag-clay">{{showcase_3_tag}}</p>
+        <h3>{{showcase_3_title}}</h3>
+        <p>{{showcase_3_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{showcase_3_path}}">{{showcase_3_link}}</a>
+      </article>
+      <article class="card">
+        <p class="tag tag-green">{{showcase_4_tag}}</p>
+        <h3>{{showcase_4_title}}</h3>
+        <p>{{showcase_4_text}}</p>
+        <a class="card-link" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{showcase_4_path}}">{{showcase_4_link}}</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="developers" aria-labelledby="dev-heading">
+  <div class="container dev-grid">
+    <div class="dev-copy stack">
+      <p class="eyebrow eyebrow-clay">{{#if label_install}}{{label_install}}{{else}}Install{{/if}}</p>
+      <h2 id="dev-heading">{{dev_heading}}</h2>
+      <p class="lead dev-lead">{{dev_lead}}</p>
+      <ul class="pills" aria-label="{{dev_pills_label}}">
+        <li class="pill">{{dev_pill_1}}</li>
+        <li class="pill">{{dev_pill_2}}</li>
+        <li class="pill">{{dev_pill_3}}</li>
+        <li class="pill">{{dev_pill_4}}</li>
+        <li class="pill">{{dev_pill_5}}</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-hero-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{#if label_read_guide}}{{label_read_guide}}{{else}}Read the getting started guide{{/if}}</a>
+      </div>
+    </div>
+
+    <figure class="code-window">
+      <figcaption class="code-titlebar">
+        <span class="traffic" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="code-filename">{{code_filename}}</span>
+      </figcaption>
+      <pre class="code-body"><code>{{!code_html}}</code></pre>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="trust" aria-labelledby="trust-heading">
+  <div class="container">
+    <div class="card governance-card">
+      <div class="stack">
+        <div class="eyebrow eyebrow-green">{{#if label_security}}{{label_security}}{{else}}Security{{/if}}</div>
+        <h2 id="trust-heading">{{trust_heading}}</h2>
+        <p class="lead">{{trust_lead}}</p>
+        <p>{{trust_text}}</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}security/">{{trust_cta}}</a>
+        </div>
+      </div>
+      <dl class="metrics">
+        <div class="metric">
+          <dt>{{metric_1_label}}</dt>
+          <dd>{{metric_1_value}}</dd>
+        </div>
+        <div class="metric">
+          <dt>{{metric_2_label}}</dt>
+          <dd>{{metric_2_value}}</dd>
+        </div>
+        <div class="metric">
+          <dt>{{metric_3_label}}</dt>
+          <dd>{{metric_3_value}}</dd>
+        </div>
+        <div class="metric">
+          <dt>{{metric_4_label}}</dt>
+          <dd>{{metric_4_value}}</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft" id="scale" aria-labelledby="scale-heading">
+  <div class="container stack">
+    <div class="section-head section-head-centred">
+      <p class="eyebrow">{{#if label_in_numbers}}{{label_in_numbers}}{{else}}In numbers{{/if}}</p>
+      <h2 id="scale-heading">{{stats_heading}}</h2>
+      <p class="lead mx-auto">{{stats_lead}}</p>
+    </div>
+    <dl class="grid grid-4 stats">
+      <div class="stat">
+        <dt>{{stat_1_label}}</dt>
+        <dd>{{stat_1_value}}</dd>
+      </div>
+      <div class="stat">
+        <dt>{{stat_2_label}}</dt>
+        <dd>{{stat_2_value}}</dd>
+      </div>
+      <div class="stat">
+        <dt>{{stat_3_label}}</dt>
+        <dd>{{stat_3_value}}</dd>
+      </div>
+      <div class="stat">
+        <dt>{{stat_4_label}}</dt>
+        <dd>{{stat_4_value}}</dd>
+      </div>
+    </dl>
+    <ul class="stream" aria-label="{{stream_label}}">
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_1}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_2}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_3}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_4}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_5}}</li>
+      <li class="stream-pill"><span class="status-dot" aria-hidden="true"></span>{{stream_6}}</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container stack">
+    <div class="prose">{{!content}}</div>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}getting-started/">{{#if label_start}}{{label_start}}{{else}}Get started{{/if}}</a>
+      <a class="btn btn-secondary" href="{{repo_url}}">{{repo_label}}</a>
+    </div>
+  </div>
+</section>
+{{/if}}
+{{/block}}

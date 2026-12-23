@@ -1,0 +1,150 @@
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- The French header: header.html with French strings and links.
+     Keep the two in step. -->
+<header class="site-header">
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <nav class="utility-nav" aria-label="Nos clients">
+        <ul class="utility-list">
+          <li><a href="/fr/pour-les-banques/">Banques</a></li>
+          <li><a href="/fr/reseau/#net-connect">Prestataires de paiement</a></li>
+          <li><a href="/fr/solutions/#validation">Trésoreries d’entreprise</a></li>
+          <li><a href="/fr/normes/">Infrastructures de marché</a></li>
+        </ul>
+      </nav>
+      <ul class="utility-list utility-end">
+        <li><a class="status-link" href="/fr/reseau/#status"><span class="status-dot" aria-hidden="true"></span>État du service</a></li>
+        <li><a href="/fr/securite/">Sécurité</a></li>
+        <li><a href="/fr/contact/">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container header-inner">
+    <a class="brand" href="/fr/" aria-label="{{brand_name}}, accueil">
+      <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.4 5.5H18.6A2.4 2.4 0 0 1 21 7.9V16.1A2.4 2.4 0 0 1 18.6 18.5H5.4A2.4 2.4 0 0 1 3 16.1V7.9A2.4 2.4 0 0 1 5.4 5.5Z"/><path d="M3 9.5H21"/><path d="M6.5 15H10.5"/></svg></span>
+      <span class="brand-text">{{brand_name}}</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Navigation principale">
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+        <span class="visually-hidden">Menu</span>
+        <span class="icon-open"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 6.5L19.5 6.5"/><path d="M4.5 12.5L19.5 12.5"/><path d="M4.5 17.5L19.5 17.5"/></svg></span>
+        <span class="icon-close"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7L17 17"/><path d="M17 7L7 17"/></svg></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li class="nav-item has-panel">
+          <a class="nav-link" href="/fr/solutions/">Solutions</a>
+          <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-solutions">
+            <span class="visually-hidden">Menu Solutions</span>
+            <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg>
+          </button>
+          <div class="nav-panel" id="panel-solutions" hidden>
+            <div class="container panel-wrap">
+            <div class="panel-inner">
+              <div class="panel-group">
+                <p class="panel-heading">Par besoin</p>
+                <ul class="panel-grid">
+              <li><a class="panel-item" href="/fr/solutions/#cross-border"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.44 20.5L5.62 20.5C4.45 20.5 3.5 19.73 3.5 18.79L3.5 5.72C3.5 4.49 4.45 3.5 5.62 3.5L12.5 3.5L16.5 8.5L16.5 12"/><path d="M12.5 3.5L12.5 8.5L16.5 8.5"/><path d="M13.83 17.5L20.5 17.5"/><path d="M18 19.64L20.5 17.5L18 15"/></svg></span><span class="panel-text"><span class="panel-title">Paiements transfrontaliers</span><span class="panel-desc">Des frais et des taux de change annoncés avant l’envoi.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/suivi-des-paiements/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5C12 20.5 18.5 14.6 18.5 9.5A6.5 6.5 0 0 0 5.5 9.5C5.5 14.6 12 20.5 12 20.5Z"/><path d="M9.75 9.5A2.25 2.25 0 1 0 14.25 9.5A2.25 2.25 0 1 0 9.75 9.5Z"/></svg></span><span class="panel-text"><span class="panel-title">Suivi des paiements</span><span class="panel-desc">Chaque statut, de l’ordre au crédit du bénéficiaire.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/pourquoi-pre-valider/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span class="panel-text"><span class="panel-title">Prévalidation</span><span class="panel-desc">Repérez un rejet avant l’envoi du fichier.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/solutions/#instant"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12C4.5 16.42 8.08 20 12.5 20C16.92 20 20.5 16.42 20.5 12C20.5 7.58 16.92 4 12.5 4C8.08 4 4.5 7.58 4.5 12Z"/><path d="M12.5 7.5L12.5 12L15.5 14"/></svg></span><span class="panel-text"><span class="panel-title">Instantané et national</span><span class="panel-desc">Les systèmes locaux, par une seule connexion.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/chargeur-mt101/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.44 20.5L5.62 20.5C4.45 20.5 3.5 20.1 3.5 19L3.5 5.72C3.5 4.49 4.45 3.5 5.62 3.5L12.5 3.5L16.5 8.5L16.5 12"/><path d="M12.5 3.5L12.5 8.5L16.5 8.5"/><path d="M20 14.5L14.5 20.5"/><path d="M14.5 16.96L14.5 20.5L17.54 20.5"/></svg></span><span class="panel-text"><span class="panel-title">Migration des MT101</span><span class="panel-desc">Passez vos anciens ordres de virement en ISO 20022.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/chargeur-xlsx/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.25 12.5L7.75 12.5C8.16 12.5 8.5 12.86 8.5 13.3L8.5 17.7C8.5 18.14 8.16 18.5 7.75 18.5L6.25 18.5C5.84 18.5 5.5 18.14 5.5 17.7L5.5 13.3C5.5 12.86 5.84 12.5 6.25 12.5Z"/><path d="M11.25 8.5L12.75 8.5C13.16 8.5 13.5 8.86 13.5 9.3L13.5 17.7C13.5 18.14 13.16 18.5 12.75 18.5L11.25 18.5C10.84 18.5 10.5 18.14 10.5 17.7L10.5 9.3C10.5 8.86 10.84 8.5 11.25 8.5Z"/><path d="M16.25 5.5L17.75 5.5C18.16 5.5 18.5 5.81 18.5 6.19L18.5 17.7C18.5 18.14 18.16 18.5 17.75 18.5L16.25 18.5C15.84 18.5 15.5 18.14 15.5 17.7L15.5 6.19C15.5 5.81 15.84 5.5 16.25 5.5Z"/><path d="M4 20.5L20 20.5"/></svg></span><span class="panel-text"><span class="panel-title">Classeurs de trésorerie</span><span class="panel-desc">Des tableurs maîtrisés, des ordres de paiement propres.</span></span></a></li>
+            </ul>
+              </div>
+              <div class="panel-aside">
+                <p class="panel-heading">Nos clients</p>
+                <ul class="panel-list">
+                  <li><a href="/fr/pour-les-banques/">Banques</a></li>
+                  <li><a href="/fr/reseau/#net-connect">Prestataires de paiement</a></li>
+                  <li><a href="/fr/solutions/#validation">Trésoreries d’entreprise</a></li>
+                  <li><a href="/fr/normes/">Infrastructures de marché</a></li>
+                </ul>
+                <a class="panel-feature" href="/fr/tendances-migration-iso20022-2026/"><span class="panel-kicker">Note d’analyse</span><span class="panel-feature-title">La qualité des données, prochaine échéance</span><span class="panel-desc">Trois contrôles à mener avant la prochaine date du schéma.</span></a>
+              </div>
+            </div>
+            <div class="panel-foot"><p>Pour les banques, les prestataires de paiement et les trésoreries d’entreprise.</p><a class="text-link" href="/fr/solutions/">Toutes les solutions <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="/fr/reseau/">Réseau</a></li>
+        <li class="nav-item has-panel">
+          <a class="nav-link" href="/fr/normes/">Normes</a>
+          <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-standards">
+            <span class="visually-hidden">Menu Normes</span>
+            <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg>
+          </button>
+          <div class="nav-panel" id="panel-standards" hidden>
+            <div class="container panel-wrap">
+            <div class="panel-inner">
+              <div class="panel-group">
+                <p class="panel-heading">ISO 20022</p>
+                <ul class="panel-grid">
+              <li><a class="panel-item" href="/fr/normes/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 6C5.5 7.1 6.4 8 7.5 8C8.6 8 9.5 7.1 9.5 6C9.5 4.9 8.6 4 7.5 4C6.4 4 5.5 4.9 5.5 6Z"/><path d="M5.5 18C5.5 19.1 6.4 20 7.5 20C8.6 20 9.5 19.1 9.5 18C9.5 16.9 8.6 16 7.5 16C6.4 16 5.5 16.9 5.5 18Z"/><path d="M15.5 7.5C15.5 8.6 16.4 9.5 17.5 9.5C18.6 9.5 19.5 8.6 19.5 7.5C19.5 6.4 18.6 5.5 17.5 5.5C16.4 5.5 15.5 6.4 15.5 7.5Z"/><path d="M7.5 8L7.5 16"/><path d="M17.5 9.5C17.5 13.5 7.5 12 7.5 16"/></svg></span><span class="panel-text"><span class="panel-title">ISO 20022 en bref</span><span class="panel-desc">Les familles de messages et leur contenu.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/pain-001/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M11.44 20.5L5.62 20.5C4.45 20.5 3.5 19.67 3.5 18.65L3.5 5.72C3.5 4.49 4.45 3.5 5.62 3.5L12.5 3.5L16.5 8.5L16.5 12"/><path d="M12.5 3.5L12.5 8.5L16.5 8.5"/><path d="M14.28 20.04L20.5 14.5"/><path d="M20.5 17.77L20.5 14.5L16.46 14.5"/></svg></span><span class="panel-text"><span class="panel-title">Qu’est-ce que pain.001 ?</span><span class="panel-desc">Le message qu’une entreprise envoie pour initier un paiement.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/specifications-des-messages/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6L3.8 12L9.5 18"/><path d="M14.5 6L20.2 12L14.5 18"/></svg></span><span class="panel-text"><span class="panel-title">Spécifications des messages</span><span class="panel-desc">Les versions prises en charge, champ par champ.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/feuille-de-route-iso20022/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.72 5.5L17.72 5.5C19.26 5.5 20.5 6.49 20.5 7.72L20.5 17.88C20.5 19.33 19.26 20.5 17.72 20.5L6.72 20.5C5.49 20.5 4.5 19.33 4.5 17.88L4.5 7.72C4.5 6.49 5.49 5.5 6.72 5.5Z"/><path d="M4.5 9.5L20.5 9.5"/><path d="M8.5 4L8.5 6.83M15.5 4L15.5 6.83"/></svg></span><span class="panel-text"><span class="panel-title">Feuille de route de migration</span><span class="panel-desc">Le calendrier, avec une source pour chaque date.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/corpus-d-exemples/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg></span><span class="panel-text"><span class="panel-title">Corpus d’exemples</span><span class="panel-desc">Des scénarios et le XML attendu pour chacun.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/docs/profils-bancaires/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5A4.5 4.5 0 1 0 13 8.5A4.5 4.5 0 1 0 4 8.5Z"/><path d="M11.7 11.7L19.5 19.5"/><path d="M16.4 16.4L14.4 18.4M18.6 18.6L17.2 20"/><g fill="currentColor" stroke="none"><path d="M6.3 7.5A1.2 1.2 0 1 0 8.7 7.5A1.2 1.2 0 1 0 6.3 7.5Z"/></g></svg></span><span class="panel-text"><span class="panel-title">Profils bancaires</span><span class="panel-desc">Traduisez le guide d’implémentation d’une banque en règles.</span></span></a></li>
+            </ul>
+              </div>
+              <div class="panel-aside">
+                <p class="panel-heading">Préparer la migration</p>
+                <ul class="panel-list">
+                  <li><a href="/fr/feuille-de-route-iso20022/">Feuille de route de migration</a></li>
+                  <li><a href="/fr/gouvernance/">Gouvernance et versions</a></li>
+                  <li><a href="/fr/boite-a-outils-conformite/">Boîte à outils conformité</a></li>
+                </ul>
+                <a class="panel-feature" href="/fr/pain-001/"><span class="panel-kicker">Explication</span><span class="panel-feature-title">Qu’est-ce que pain.001 ?</span><span class="panel-desc">Le message qu’une entreprise envoie pour initier un paiement.</span></a>
+              </div>
+            </div>
+            <div class="panel-foot"><p>Les normes d’abord : chaque message du réseau est au format ISO 20022.</p><a class="text-link" href="/fr/normes/">Vue d’ensemble des normes <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item has-panel">
+          <a class="nav-link" href="/fr/developpeurs/">Développeurs</a>
+          <button class="nav-disclosure" type="button" aria-expanded="false" aria-controls="panel-developers">
+            <span class="visually-hidden">Menu Développeurs</span>
+            <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 10L12 14.5L16.5 10"/></svg>
+          </button>
+          <div class="nav-panel" id="panel-developers" hidden>
+            <div class="container panel-wrap">
+            <div class="panel-inner">
+              <div class="panel-group">
+                <p class="panel-heading">Développer</p>
+                <ul class="panel-grid">
+              <li><a class="panel-item" href="/fr/developpeurs/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8.5L10.5 12.5L5.5 16.5"/><path d="M12.5 16.5L18.5 16.5"/></svg></span><span class="panel-text"><span class="panel-title">Espace développeurs</span><span class="panel-desc">Démarrage rapide, clés de bac à sable et SDK.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/documentation/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6L3.8 12L9.5 18"/><path d="M14.5 6L20.2 12L14.5 18"/></svg></span><span class="panel-text"><span class="panel-title">Référence de l’API et de la CLI</span><span class="panel-desc">Points d’accès, commandes, codes de sortie et anomalies.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/installation/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 3.5L12.5 14.5"/><path d="M8.77 11L12.5 14.5L15.77 11"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg></span><span class="panel-text"><span class="panel-title">Installer les outils</span><span class="panel-desc">Python, ligne de commande et conteneurs.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/essayer/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12.5 15L12.5 3.5"/><path d="M15.77 7L12.5 3.5L8.77 7"/><path d="M4.5 13.5L4.5 18.5C4.5 19.6 5.46 20.5 6.63 20.5L17.63 20.5C18.66 20.5 19.5 19.6 19.5 18.5L19.5 13.5"/></svg></span><span class="panel-text"><span class="panel-title">Bac à sable dans le navigateur</span><span class="panel-desc">Contrôlez un fichier de paiement sur votre appareil.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/serveur-mcp/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 11L9 14.25L5.5 17.5"/><path d="M11.5 17.5L15.5 17.5"/><g fill="currentColor" stroke="none"><path d="M17.6 9C17.6 9.5 18 9.9 18.5 9.9C19 9.9 19.4 9.5 19.4 9C19.4 8.5 19 8.1 18.5 8.1C18 8.1 17.6 8.5 17.6 9Z"/></g></svg></span><span class="panel-text"><span class="panel-title">payments-mcp</span><span class="panel-desc">Des outils de paiement en lecture seule pour les agents d’IA.</span></span></a></li>
+              <li><a class="panel-item" href="/fr/serveur-lsp/"><span class="icon" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 10.5A5.5 5.5 0 1 0 16 10.5A5.5 5.5 0 1 0 5 10.5Z"/><path d="M14.6 14.6L19 19"/></svg></span><span class="panel-text"><span class="panel-title">payments-lsp</span><span class="panel-desc">Des diagnostics en direct pendant la saisie.</span></span></a></li>
+            </ul>
+              </div>
+              <div class="panel-aside">
+                <p class="panel-heading">Ressources</p>
+                <ul class="panel-list">
+                  <li><a href="/fr/securite/">Sécurité et éléments de preuve</a></li>
+                  <li><a href="/fr/architecture-et-brevets/">Architecture</a></li>
+                  <li><a href="/fr/reseau/#status">État du service</a></li>
+                </ul>
+                <a class="panel-feature" href="/fr/essayer/"><span class="panel-kicker">Bac à sable</span><span class="panel-feature-title">Contrôler un fichier de paiement</span><span class="panel-desc">Tout s’exécute sur votre appareil. Rien n’est envoyé.</span></a>
+              </div>
+            </div>
+            <div class="panel-foot"><p>Développez sur le bac à sable, puis passez en production avec les mêmes appels.</p><a class="text-link" href="/fr/developpeurs/">Espace développeurs <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a></div>
+            </div>
+          </div>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="/fr/analyses/">Analyses</a></li>
+        <li class="nav-item"><a class="nav-link" href="/fr/a-propos/">À propos</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <span data-ssg-search></span>
+        <a class="btn btn-primary" href="/fr/contact/">Nous contacter</a>
+      </div>
+    </nav>
+  </div>
+</header>

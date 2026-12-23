@@ -9,7 +9,7 @@ chrome change under them.
 Each of these shipped before this gate existed, and none was caught by the
 others, because every page was individually valid:
 
-  * Atlas's tag pages render through a separate MiniJinja base that the
+  * Research's tag pages render through a separate MiniJinja base that the
     Skeletonic v3 migration never touched: no Skeletonic stylesheet, no
     mode toggle, a different header and a credit-only footer.
   * French inner pages of nine themes kept the English header CTA.
@@ -18,8 +18,10 @@ others, because every page was individually valid:
   * `404.html` skipped the heading-id pass the rest of the site gets.
 
 Compared after normalising what legitimately varies per page: whitespace,
-comments, `aria-current`, and heading ids (the id pass suffixes a footer
-heading with `-2` when the page body already uses the id). Per-page extras
+comments, `aria-current`, the language selector's entry links (the
+generator points each at the page's own translation), and heading ids
+(the id pass suffixes a footer heading with `-2` when the page body
+already uses the id). Per-page extras
 are allowed on top of the base asset set: a code page adds highlight.css, a
 pricing page its island, a tag page taxonomy.js.
 
@@ -45,6 +47,7 @@ FINGERPRINT = re.compile(r"\.[0-9a-f]{8}\.")
 def normalise(fragment: str) -> str:
     fragment = re.sub(r"<!--.*?-->", "", fragment, flags=re.DOTALL)
     fragment = re.sub(r'\s+aria-current="[^"]*"', "", fragment)
+    fragment = re.sub(r'(<a class="ap-lang-item" href=")[^"]*"', r'\1"', fragment)
     fragment = re.sub(r'(<h[1-6][^>]*?)\s+id="[^"]*"', r"\1", fragment)
     fragment = re.sub(r"\s+", " ", fragment)
     fragment = re.sub(r">\s+<", "><", fragment)

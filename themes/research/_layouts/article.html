@@ -1,0 +1,19 @@
+{{#extends "base"}}
+{{#block "main"}}
+<article>
+  <header class="page-head">
+    <div class="container">
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1>{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+      <!-- A machine-readable publication date, paired with the visible one. -->
+      <p class="byline"><time datetime="{{date}}">{{date}}</time> · {{author}}</p>
+    </div>
+  </header>
+  <div class="section">
+    <div class="container"><div class="prose">
+      {{!content}}
+    </div></div>
+  </div>
+</article>
+{{/block}}

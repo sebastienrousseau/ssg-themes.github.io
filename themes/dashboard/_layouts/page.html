@@ -1,0 +1,28 @@
+{{#extends "base"}}
+{{#block "main"}}
+<div class="cc-pagehead">
+  <nav class="cc-crumbs" aria-label="{{label_breadcrumb}}"><ol><li><a href="{{locale_path}}">{{name}}</a></li><li><span aria-current="page">{{crumb}}</span></li></ol></nav>
+  <div class="cc-pagehead-row">
+    <div class="cc-pagehead-text">
+      <h1 id="page-heading">{{headline}}</h1>
+      <p class="lead">{{lead}}</p>
+    </div>
+    {{#if range_label}}<p class="cc-range"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="4" y="5" width="16" height="15" rx="2" /><path d="M4 10h16M9 3v4M15 3v4" /></svg>{{range_label}}</p>{{/if}}
+  </div>
+</div>
+<div class="cc-panel prose">{{!content}}</div>
+{{#if faq_title}}
+<section class="faq cc-panel cc-faq" id="faq" aria-labelledby="faq-heading">
+  <div class="cc-faq-inner">
+    <h2 id="faq-heading" class="faq-title">{{faq_title}}</h2>
+    <div class="faq-list">
+      {{#if faq_q1}}<details class="faq-item"><summary>{{faq_q1}}</summary><div class="faq-answer"><p>{{!faq_a1}}</p></div></details>{{/if}}
+      {{#if faq_q2}}<details class="faq-item"><summary>{{faq_q2}}</summary><div class="faq-answer"><p>{{!faq_a2}}</p></div></details>{{/if}}
+      {{#if faq_q3}}<details class="faq-item"><summary>{{faq_q3}}</summary><div class="faq-answer"><p>{{!faq_a3}}</p></div></details>{{/if}}
+      {{#if faq_q4}}<details class="faq-item"><summary>{{faq_q4}}</summary><div class="faq-answer"><p>{{!faq_a4}}</p></div></details>{{/if}}
+      {{#if faq_q5}}<details class="faq-item"><summary>{{faq_q5}}</summary><div class="faq-answer"><p>{{!faq_a5}}</p></div></details>{{/if}}
+    </div>
+  </div>
+</section>
+{{/if}}
+{{/block}}

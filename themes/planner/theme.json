@@ -1,0 +1,22 @@
+{
+  "name": "planner",
+  "title": "Planner",
+  "display_name": "Planner",
+  "category": "Publication",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "A quiet publication theme for short reflections, with a spacious featured page, separate landscape photography and reading columns, an archive grouped by topic, and light, dark and system colour modes.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/planner/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Personal productivity journal",
+  "use_case_fr": "Journal personnel d’organisation",
+  "catalogue_description": "A journal for short daily notes. It has a lead entry with a landscape photo, a page for each date and an archive sorted by topic.",
+  "catalogue_description_fr": "Un journal pour de courtes notes du jour. Une entrée à la une avec photo de paysage, une page par date et des archives classées par thème."
+}

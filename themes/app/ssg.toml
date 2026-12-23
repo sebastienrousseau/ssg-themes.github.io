@@ -1,0 +1,28 @@
+site_name = "App"
+site_title = "App: a theme for desktop app websites"
+site_description = "A theme for Mac and Windows app websites: an app-window hero, features named for jobs, downloads with requirements, release notes and an FAQ."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/app/content"
+template_dir = "themes/app/_layouts"
+output_dir = "public/app"
+
+# Slugs are translated, not prefixed: `/app/about/` pairs with
+# `/app/fr/a-propos/`. The pairing comes from `translation_key`,
+# not from the path, and validate.py fails the build if a key does
+# not resolve in every locale listed here.
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

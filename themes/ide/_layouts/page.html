@@ -1,0 +1,15 @@
+{{#extends "base"}}
+{{#block "main"}}
+<article class="page">
+  <div class="wrap-read">
+    {{#if breadcrumb_name}}<nav class="crumbs" aria-label="{{label_breadcrumb}}">
+      <ol><li><a href="{{locale_path}}">{{name}}</a></li><li aria-current="page">{{breadcrumb_name}}</li></ol>
+    </nav>{{/if}}
+    <h1 class="page-title">{{#if headline}}{{headline}}{{else}}{{title}}{{/if}}</h1>
+    {{#if lead}}<p class="page-lead">{{lead}}</p>{{/if}}
+    <div class="prose">
+      {{!content}}
+    </div>
+  </div>
+</article>
+{{/block}}

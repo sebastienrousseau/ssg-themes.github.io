@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Content-first fixture: every fault</title>
+<style>
+  body { margin: 0; font: 16px/1.6 sans-serif; }
+  .hero-photo { height: 900px; background: #ccc; }
+  .related { width: 300px; height: 200px; background: #eee; }
+  .small { font-size: 14px; line-height: 1.2; }
+  .cookie-wall { position: fixed; left: 0; right: 0; bottom: 0; height: 50vh; background: #333; color: #fff; }
+  .reveal { opacity: 0; }
+</style></head>
+<body>
+<header><nav><a href="#">Home</a> <a class="newsletter" href="#">Newsletter</a></nav></header>
+<main id="main">
+  <aside class="related"><p>Related reading you did not ask for yet.</p></aside>
+  <div class="hero-photo"></div>
+  <h1>A page that hides its own answer</h1>
+  <p class="reveal">This opening paragraph only shows once a script runs on the page.</p>
+  <p class="small">This body paragraph is set too small and too tight to read comfortably.</p>
+  <h1>A second top-level heading</h1>
+</main>
+<div class="cookie-wall"><p>Accept our cookies before you can read anything at all.</p></div>
+<script>document.querySelectorAll('.reveal').forEach((e) => { e.style.opacity = '1'; });</script>
+</body></html>

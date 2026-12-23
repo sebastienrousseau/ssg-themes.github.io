@@ -1,0 +1,19 @@
+{
+  "name": "blog",
+  "title": "Blog",
+  "category": "Blog",
+  "version": "0.0.1",
+  "description": "Editorial blog theme: featured story, topic and author pages, contents box, share links, related stories and a newsletter form. AAA-gated tokens, English and French.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/blog/",
+  "min_ssg_version": "0.0.56",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Editorial magazine and blog",
+  "use_case_fr": "Magazine éditorial et blog",
+  "catalogue_description": "A magazine-style blog. It has a lead story, topic and author pages, long posts with a contents box, related stories and a sign-up form.",
+  "catalogue_description_fr": "Un blog façon magazine. Article à la une, pages par rubrique et par auteur, longs articles avec sommaire, articles liés et inscription à la lettre."
+}

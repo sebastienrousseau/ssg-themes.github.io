@@ -1,0 +1,23 @@
+{{#extends "base"}}
+{{#block "main"}}
+{{> partials/bike}}
+<article class="page page-compare">
+  <header class="page-head band">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{headline}}</h1>
+    <p class="page-lead">{{lead}}</p>
+  </header>
+  <div class="band">
+    <ul class="compare-heads">
+      <li class="model-aero"><svg class="bike" viewBox="0 96 1000 524" aria-hidden="true" focusable="false"><use href="#product-bike" width="1000" height="620" /></svg><h2>{{model_1_name}}</h2><p>{{model_1_line}}</p><p class="model-price">{{model_1_price}}</p></li>
+      <li class="model-alta"><svg class="bike" viewBox="0 96 1000 524" aria-hidden="true" focusable="false"><use href="#product-bike" width="1000" height="620" /></svg><h2>{{model_2_name}}</h2><p>{{model_2_line}}</p><p class="model-price">{{model_2_price}}</p></li>
+      <li class="model-terra"><svg class="bike" viewBox="0 96 1000 524" aria-hidden="true" focusable="false"><use href="#product-bike" width="1000" height="620" /></svg><h2>{{model_3_name}}</h2><p>{{model_3_line}}</p><p class="model-price">{{model_3_price}}</p></li>
+    </ul>
+    <div class="prose compare-table">{{!content}}</div>
+    <div class="cta-row cta-row-center">
+      <a class="button button-primary" href="{{locale_path}}{{slug_buy}}/">{{cta_primary}}</a>
+      <a class="button button-secondary" href="{{locale_path}}{{slug_specs}}/">{{compare_specs_link}}</a>
+    </div>
+  </div>
+</article>
+{{/block}}

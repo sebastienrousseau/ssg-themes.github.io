@@ -1,0 +1,23 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{{locale_path}}" aria-label="{{label_home}}"><span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5L19.5 7.5L19.5 16.5L12 20.5L4.5 16.5L4.5 7.5Z"/><path d="M4.5 7.5L12 11.5L19.5 7.5"/><path d="M12 11.5V20.5"/><path d="M8.2 5.5L15.8 9.6"/></svg></span><span>{{name}}</span></a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+      <span class="visually-hidden">{{label_menu}}</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h16M4 15h16" /></svg>
+    </button>
+    <nav class="site-nav" id="navMenu" aria-label="{{label_nav}}">
+      <a href="{{locale_path}}"{{!cur_home}}>{{nav_home}}</a>
+      <a href="{{locale_path}}{{slug_specs}}/"{{!cur_specs}}>{{nav_specs}}</a>
+      <a href="{{locale_path}}{{slug_compare}}/"{{!cur_compare}}>{{nav_compare}}</a>
+      <a href="{{locale_path}}{{slug_contact}}/"{{!cur_support}}>{{nav_support}}</a>
+      <a class="nav-cta" href="{{locale_path}}{{slug_buy}}/"{{!cur_buy}}>{{cta_primary}}</a>
+      <span data-ssg-search></span>
+    </nav>
+    {{> partials/lang-switch}}
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+      <span class="visually-hidden">{{label_theme}}</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>

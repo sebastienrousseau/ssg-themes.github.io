@@ -1,0 +1,31 @@
+{# SPDX-License-Identifier: Apache-2.0 OR MIT #}
+{#
+  Overrides the generator's built-in tag page.
+
+  The built-in prints "Tag: method" and "2 pages tagged method." in
+  English on every locale, so the French tag pages read as English and
+  share their h1 with the English ones. This keeps the built-in's markup
+  (the taxonomy-page-list class is what scripts/enrich_taxonomy.py reads
+  for structured data) and only localises the words around the term.
+#}
+{% extends "base.html" %}
+
+{% block content %}
+{%- set fr = site.language and site.language[:2] == 'fr' -%}
+<article class="taxonomy-page taxonomy-tag">
+  <header>
+    {% if fr %}
+    <h1>Pages classées sous « <span class="tag-name">{{ tag }}</span> »</h1>
+    <p class="taxonomy-meta">{{ posts | length }} page{% if posts | length != 1 %}s{% endif %} de Research porte{% if posts | length != 1 %}nt{% endif %} ce tag. Suivez un titre pour lire la page.</p>
+    {% else %}
+    <h1>Pages tagged <span class="tag-name">{{ tag }}</span></h1>
+    <p class="taxonomy-meta">{{ posts | length }} Research page{% if posts | length != 1 %}s carry{% else %} carries{% endif %} this tag. Follow a title to read it.</p>
+    {% endif %}
+  </header>
+  <ul class="taxonomy-page-list">
+    {% for post in posts %}
+    <li><a href="{{ post.url | safe }}">{{ post.title }}</a></li>
+    {% endfor %}
+  </ul>
+</article>
+{% endblock %}

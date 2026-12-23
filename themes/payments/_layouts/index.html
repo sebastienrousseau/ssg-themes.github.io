@@ -1,0 +1,13 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- The home page. The layout carries only the dated ribbon; every band
+     (hero, tracker, proof, solutions, flow, standards, developers, reach,
+     security, insights, contacts) is written in content/index.md from the
+     stylesheet's components, so a site rewrites it without a layout edit. -->
+{{#if ribbon_html}}<div class="ribbon" data-expires="{{ribbon_expires}}"><p class="container">{{!ribbon_html}}</p></div>{{/if}}
+{{!content}}
+{{/block}}
+{{#block "scripts"}}
+<script src="/js/home.js" defer></script>
+{{/block}}

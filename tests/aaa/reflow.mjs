@@ -9,6 +9,11 @@ const VIEWPORTS = [
 ];
 const SCHEMES = ['light','dark'];
 
+const ensureSheets = async (p) => {
+  const ok = () => p.evaluate(() => [...document.querySelectorAll('link[rel="stylesheet"]')].every(l => !!l.sheet));
+  for (let k = 0; k < 3 && !(await ok()); k++) await p.reload({ waitUntil: 'load' });
+  await p.evaluate(() => { for (const a of document.getAnimations()) if (a instanceof CSSTransition) a.finish(); });
+};
 const browser = await chromium.launch(HERMETIC);
 let checks = 0; const fails = [];
 for (const scheme of SCHEMES) {
@@ -17,7 +22,8 @@ for (const scheme of SCHEMES) {
   for (const path of PAGES) {
     for (const [w,h] of VIEWPORTS) {
       await page.setViewportSize({ width: w, height: h });
-      await page.goto(BASE + path, { waitUntil: 'domcontentloaded' });
+      await page.goto(BASE + path, { waitUntil: 'load' });
+      await ensureSheets(page);
       const r = await page.evaluate(() => {
         const de = document.documentElement;
         // Decoration (inside an aria-hidden subtree) that an ancestor clips

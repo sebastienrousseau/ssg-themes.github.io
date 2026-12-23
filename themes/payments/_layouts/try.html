@@ -1,0 +1,29 @@
+{{#extends "base"}}
+{{#block "head"}}
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+    <!-- The sandbox's styles live in styles.css (the demo section), not
+         inline. Its IBANs, BICs and XML use the system mono stack. -->
+{{/block}}
+{{#block "main"}}
+<section class="page-hero"{{#if service_worker}} data-service-worker="{{service_worker}}"{{/if}}{{#if corpus_manifest}} data-corpus-manifest="{{corpus_manifest}}"{{/if}}>
+  <div class="container hero-copy">
+    <nav class="breadcrumb" aria-label="{{#if label_breadcrumb}}{{label_breadcrumb}}{{else}}Breadcrumb{{/if}}">
+      <ol><li><a href="{{#if home_path}}{{home_path}}{{else}}/{{/if}}">{{#if label_home}}{{label_home}}{{else}}Home{{/if}}</a></li><li><a href="{{parent_url}}">{{parent_label}}</a></li><li aria-current="page">{{#if crumb}}{{crumb}}{{else}}{{title}}{{/if}}</li></ol>
+    </nav>
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{#if headline}}{{headline}}{{else}}{{title}}{{/if}}</h1>
+    <p class="lead">{{subtitle}}</p>
+  </div>
+</section>
+
+{{#if lang_fr}}{{> partials/try-tool-fr}}{{else}}{{> partials/try-tool}}{{/if}}
+
+      <div class="container content-note">
+        <article class="content-body">
+          {{!content}}
+        </article>
+      </div>
+{{/block}}
+{{#block "scripts"}}
+<script type="module" src="/js/try-page.js"></script>
+{{/block}}

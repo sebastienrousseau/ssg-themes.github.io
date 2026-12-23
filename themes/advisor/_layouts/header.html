@@ -1,0 +1,26 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{locale_path}}">
+      <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M15.2 8.8L13.3 13.3L8.8 15.2L10.7 10.7Z"/><g fill="currentColor" stroke="none"><path d="M11.1 12A0.9 0.9 0 1 0 12.9 12A0.9 0.9 0 1 0 11.1 12Z"/></g></svg></span>
+      <span>{{name}}</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+      <span>{{label_menu}}</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <nav class="site-nav" id="navMenu" aria-label="{{ui_primary}}">
+      <a href="{{locale_path}}#who-we-help">{{ui_who_we_help}}</a>
+      <a href="{{locale_path}}#services">{{ui_services}}</a>
+      <a href="{{locale_path}}#approach">{{ui_approach}}</a>
+      <a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a>
+      <a class="nav-cta" href="{{locale_path}}#conversation">{{cta_primary}}</a>
+      <span class="search-slot" id="search-slot"></span>
+    </nav>
+    {{> partials/lang-switch}}
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+      <span class="visually-hidden">{{ui_change_colour_theme}}</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+        <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>

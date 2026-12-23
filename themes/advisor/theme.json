@@ -1,0 +1,23 @@
+{
+  "name": "advisor",
+  "display_name": "Advisor",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Marketing",
+  "description": "Institutional financial-advisory marketing theme with editorial typography and disciplined grids.",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/advisor/",
+  "demosite": "https://themes.static-site-generator.com/advisor/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Financial planning practice website",
+  "use_case_fr": "Site d’un cabinet de conseil en gestion de patrimoine",
+  "catalogue_description": "A site for a financial planner. A bold opening sits beside common client needs, then services, client questions and a clear way to get in touch.",
+  "catalogue_description_fr": "Un site pour un conseiller en patrimoine. Une accroche forte à côté des besoins des clients, puis les services, les questions et une prise de contact claire."
+}

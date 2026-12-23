@@ -1,0 +1,85 @@
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="/" aria-label="{{brand_name}} home">
+          <span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5.4 5.5H18.6A2.4 2.4 0 0 1 21 7.9V16.1A2.4 2.4 0 0 1 18.6 18.5H5.4A2.4 2.4 0 0 1 3 16.1V7.9A2.4 2.4 0 0 1 5.4 5.5Z"/><path d="M3 9.5H21"/><path d="M6.5 15H10.5"/></svg></span>
+          <span class="brand-text">{{brand_name}}</span>
+        </a>
+        <p>Payment messaging, tracking and pre-validation on ISO 20022, for banks, payment providers and corporate treasuries.</p>
+        <a class="footer-status" href="/network/#status"><span class="status-dot" aria-hidden="true"></span>Service status</a>
+        <a class="text-link" href="/contact/">Find the right team <svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5L19.5 12.5"/><path d="M16 16L19.5 12.5L16 9"/></svg></a>
+      </div>
+      <div class="footer-cols">
+      <div>
+        <h2>Solutions</h2>
+        <ul>
+          <li><a href="/solutions/">All solutions</a></li>
+          <li><a href="/tracking/">Payment tracking</a></li>
+          <li><a href="/why/">Pre-validation</a></li>
+          <li><a href="/network/">Network and reach</a></li>
+          <li><a href="/loader-mt101/">MT101 migration</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Standards</h2>
+        <ul>
+          <li><a href="/standards/">ISO 20022</a></li>
+          <li><a href="/pain-001/">What is pain.001?</a></li>
+          <li><a href="/message-specs/">Message specifications</a></li>
+          <li><a href="/iso20022-roadmap/">Migration roadmap</a></li>
+          <li><a href="/example-corpus/">Example corpus</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Developers</h2>
+        <ul>
+          <li><a href="/developers/">Developer hub</a></li>
+          <li><a href="/documentation/">API and CLI reference</a></li>
+          <li><a href="/installation/">Installation</a></li>
+          <li><a href="/try/">Browser sandbox</a></li>
+          <li><a href="/mcp-server/">payments-mcp</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Trust</h2>
+        <ul>
+          <li><a href="/security/">Security</a></li>
+          <li><a href="/for-banks/">Evidence for banks</a></li>
+          <li><a href="/compliance-toolkit/">Compliance toolkit</a></li>
+          <li><a href="/architecture-and-patents/">Architecture</a></li>
+          <li><a href="/accessibility/">Accessibility</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="/about/">About</a></li>
+          <li><a href="/insights/">Insights</a></li>
+          <li><a href="/governance/">Governance</a></li>
+          <li><a href="/contact/">Contact</a></li>
+        </ul>
+      </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="footer-legal">
+        {{#if footer_note}}<p class="footer-note">{{!footer_note}}</p>{{/if}}
+        {{#if footer_independence}}<p class="footer-independence">{{footer_independence}}</p>{{/if}}
+        <p class="footer-links"><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/rss.xml">RSS</a> · <a href="/sitemap.xml">Sitemap</a>{{#if repo_url}} · <a href="{{repo_url}}" rel="noopener noreferrer">{{repo_label}}</a>{{/if}}</p>
+  <p class="footer-credit">{{#if footer_origin}}{{footer_origin}} {{/if}}<a class="made-with-ssg" href="/{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+      </div>
+      <div class="footer-utilities">
+        {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
+        <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="Light" data-label-dark="Dark">
+          <span class="visually-hidden">Colour theme:</span>
+          <span class="visually-hidden" id="mode-state" data-label-system="System">System</span>
+          <span class="theme-icon" aria-hidden="true"><span class="theme-glyph glyph-system"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12C4.5 16.14 7.86 19.5 12 19.5C16.14 19.5 19.5 16.14 19.5 12C19.5 7.86 16.14 4.5 12 4.5C7.86 4.5 4.5 7.86 4.5 12Z"/><g fill="currentColor" stroke="none"><path d="M12 4.5C16.14 4.5 19.5 7.86 19.5 12C19.5 16.14 16.14 19.5 12 19.5Z"/></g></svg></span><span class="theme-glyph glyph-light"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.9 12.5C8.9 14.49 10.51 16.1 12.5 16.1C14.49 16.1 16.1 14.49 16.1 12.5C16.1 10.51 14.49 8.9 12.5 8.9C10.51 8.9 8.9 10.51 8.9 12.5Z"/><path d="M12.5 4.3L12.5 6.1M12.5 18.9L12.5 20.7M4.3 12.5L6.1 12.5M18.9 12.5L20.7 12.5M6.7 6.7L8 8M17 17L18.3 18.3M18.3 6.7L17 8M8 17L6.7 18.3"/></svg></span><span class="theme-glyph glyph-dark"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10.99 5.2A7.6 7.6 0 1 0 18.78 13.31A6 6 0 0 1 10.99 5.2Z"/></svg></span></span>
+        </button>
+        <button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Reduce motion</button>
+      </div>
+    </div>
+  </div>
+</footer>

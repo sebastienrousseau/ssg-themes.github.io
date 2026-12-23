@@ -1,0 +1,42 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cols">
+      <div>
+        <h2>{{ui_platform_2}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{slug_platform}}/">{{ui_platform_tour}}</a></li>
+          <li><a href="{{locale_path}}{{slug_pricing}}/">{{ui_pricing}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{ui_solutions_2}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{slug_solutions}}/">{{ui_by_team}}</a></li>
+          <li><a href="{{locale_path}}{{slug_contact}}/">{{ui_talk_to_us}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{ui_feeds}}</h2>
+        <ul>
+          <li><a href="{{site_path}}rss.xml">RSS</a></li>
+          <li><a href="{{site_path}}atom.xml">Atom</a></li>
+          <li><a href="{{site_path}}feed.json">{{ui_json_feed}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{ui_built_with}}</h2>
+        <ul>
+          <li>
+            <a href="https://github.com/sebastienrousseau/static-site-generator" rel="noopener noreferrer">{{ui_static_site_generator}}</a>
+          </li>
+          <li><a href="{{site_path}}sitemap.xml">{{ui_sitemap}}</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer-note">
+      © {{copyright_year}} {{name}}. {{ui_footer_note}}
+    </p>
+    <p class="footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+  </div>
+</footer>

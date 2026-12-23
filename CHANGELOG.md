@@ -11,6 +11,22 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Changed
 
+- Redesign `themes/payments` with an institutional pure-white (`#ffffff`),
+  cool-platinum (`#f2f3f5`), obsidian (`#101318`), signal-red (`#db0011`),
+  and AAA-crimson (`#99000c` / `#ff9ea5`) palette with Display P3 tokens and
+  tailored architectural corners.
+
+- Refine `themes/academic` with 4px-quantized Fibonacci-Golden (`phi`)
+  spatial containment on `.newsletter-band`, non-link role credentials,
+  Bento tag directory cards, Reader View `<section>` promotion for post leads
+  and author cards, and shared `.ap-lang` flag-to-label separation across
+  all 30 themes.
+
+- Enforce universal `>= 44x44px` standalone touch targets across all 30
+  themes and the showcase gallery (`accounting`, `ai`, `app`, `dashboard`,
+  `data`, `generator`, `opensource`, `academic`, and `showcase`), and add
+  Lean 4 formal design-system proofs in `.github/lean/DesignSystemProofs.lean`.
+
 - Align Avela’s light and dark interface colours with its logo and remove
   the unrelated decorative mark from the introduction.
 
@@ -60,6 +76,31 @@ step by 0.0.1 per release. The full notes for each release live in
   renders only when its front matter keys are set, so a site without
   them keeps the previous plain links. The keys are listed in
   `themes/enclave/README.md`.
+
+### Removed
+
+- Retire 21 themes from the gallery: Apex, Cipher, Curio, Digest,
+  Document, Handbook, Intent, Journal, Kaishi, Noir, Passkey, Pipeline,
+  Quill, Scaffold, Signal, Syntax, Toolkit, Vault, Visage, Vista and
+  Waveform. Each old path, and its French root, redirects to the closest
+  kept theme; their download archives are no longer published. Waveform's
+  demos now live in Audio, and its examples, getting started and API
+  pages redirect to Audio's matching pages.
+
+- Retire seven more themes, leaving thirty in the gallery: Cryptography
+  (to Security), Agency (to Consulting), Gym (to Club),
+  Fintech (to Payments), and Manual, API and Library (to Docs, the one
+  documentation theme). Their old paths, French roots, deep pages and the
+  older slugs renamed to them (KyberLib, Keystone, Lapis and the rest)
+  redirect to the closest kept page.
+
+- Rename Cycling to Club, one sports club theme for cycling, running,
+  boxing and other sports. /cycling/ and its pages redirect to Club.
+
+- Give every theme's sample its theme's own name as its brand (Shoal is
+  now CLI, Penwick Research, Joinery SaaS, Virel Payments and so on),
+  including package, command and script names derived from it. Academic
+  and Consulting keep their fictional person as the subject.
 
 ### Fixed
 

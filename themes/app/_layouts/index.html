@@ -1,0 +1,72 @@
+{{#extends "base"}}{{#block "main"}}
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="wrap hero-copy">
+    <a class="release-pill" href="{{locale_path}}{{slug_notes}}/"><span class="pill-tag">{{pill_tag}}</span><span>{{pill_text}}</span></a>
+    <h1 id="hero-heading">{{headline}}</h1>
+    <p class="hero-lead">{{lead}}</p>
+    <div class="cta-row">
+      <a class="btn btn-primary btn-lg" href="{{dl_mac_url}}">{{cta_mac}}</a>
+      <a class="btn btn-secondary btn-lg" href="{{dl_windows_url}}">{{cta_windows}}</a>
+    </div>
+    <p class="hero-note">{{hero_note}}</p>
+  </div>
+
+  <!-- The product shot is HTML, not a picture: a real window with the
+       measuring overlay on a design under review, so it stays sharp at every
+       width and costs no image request. The distances are drawn by the
+       elements they measure (a 24px spacer is the 24px gap), and the
+       contrast figure is the true ratio of the two colours shown. Assistive
+       technology gets the caption instead. -->
+  <figure class="wrap hero-shot">
+    <div class="win" aria-hidden="true">
+      <div class="win-bar">
+        <span class="win-dots"><i></i><i></i><i></i></span>
+        <span class="win-title">{{shot_title}}</span>
+        <span class="win-tools">
+          <span class="tool is-on">{{tool_measure}} <kbd>M</kbd></span>
+          <span class="tool">{{tool_guides}} <kbd>G</kbd></span>
+          <span class="tool">{{tool_colour}} <kbd>C</kbd></span>
+          <span class="tool">{{tool_capture}} <kbd>S</kbd></span>
+        </span>
+      </div>
+      <div class="win-body">
+        <div class="canvas">
+          <div class="guide guide-v"></div>
+          <div class="mock">
+            <div class="mock-img"><span class="m-tag">{{mock_tag}}</span></div>
+            <div class="mock-text">
+              <span class="mock-h">{{mock_title}}</span>
+              <span class="mock-p">{{mock_price}}</span>
+            </div>
+            <div class="m-gap"><span class="m-label">24</span></div>
+            <div class="mock-row">
+              <span class="m-pad"><span class="m-label">16</span></span>
+              <span class="mock-btn is-selected">{{mock_button}}<span class="m-size">296 × 48</span></span>
+            </div>
+          </div>
+        </div>
+        <div class="inspector">
+          <span class="ins-head">{{ins_heading}}</span>
+          <span class="ins-row"><span>{{ins_size}}</span><b>296 × 48</b></span>
+          <span class="ins-row"><span>{{ins_position}}</span><b>x 16 · y 312</b></span>
+          <span class="ins-row"><span>{{ins_gap}}</span><b>24</b></span>
+          <span class="ins-row"><span>{{ins_fill}}</span><b><i class="sw sw-fill"></i>#8A1650</b></span>
+          <span class="ins-row"><span>{{ins_text}}</span><b><i class="sw sw-text"></i>#FFFFFF</b></span>
+          <span class="ins-score"><span>{{ins_contrast}}</span><b>9.09:1</b><em>AAA</em></span>
+          <span class="ins-copy">{{ins_copy}} <kbd>⌘C</kbd></span>
+        </div>
+      </div>
+      <div class="win-status">
+        <span>{{status_hint}}</span>
+        <span>{{status_units}}</span>
+        <span>{{status_display}}</span>
+      </div>
+    </div>
+    <figcaption class="visually-hidden">{{shot_caption}}</figcaption>
+  </figure>
+</section>
+
+<div class="sections">
+{{!content}}
+</div>
+{{/block}}

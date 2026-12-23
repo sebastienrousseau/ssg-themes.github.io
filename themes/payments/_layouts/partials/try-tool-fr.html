@@ -1,0 +1,169 @@
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- The French sandbox tool: try-tool.html in French. Runtime messages
+     come from the page's #try-i18n table. -->
+      <div class="container guide-grid section">
+        <aside class="guide-rail">
+          <div class="guide-block">
+            <h2>Ce que ce validateur vous apporte</h2>
+            <ul class="check-list">
+              <li><span class="tick" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Contrôlez vos données de paiement comme le font les banques : champs obligatoires, clés de contrôle IBAN, structure des BIC, totaux de contrôle</span></li>
+              <li><span class="tick" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Générez un fichier de virement <code>pain.001.001.09</code> valide, à examiner, copier ou télécharger</span></li>
+              <li><span class="tick" aria-hidden="true"><svg class="g" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg></span><span>Vérifiez le résultat avec le schéma officiel ISO 20022, grâce au véritable XSD exécuté dans votre navigateur</span></li>
+            </ul>
+          </div>
+          <div class="guide-block">
+            <h2>Informations importantes</h2>
+            <ul class="info-list">
+              <li><strong>Aucun envoi.</strong> Votre propre navigateur lit le fichier, qui ne quitte jamais votre poste. Nous n’en gardons ni n’en transmettons rien. Vous pouvez utiliser des données réelles, même si des données de test masquées restent une bonne pratique.</li>
+              <li><strong>Outil de test uniquement.</strong> Nous ne transmettons aucun fichier pour traitement, et rien de ce que vous faites ici ne peut déclencher un paiement.</li>
+              <li><strong>Colonnes attendues :</strong> <code>payment_id</code>, <code>payment_amount</code>, <code>currency</code>, nom / IBAN / BIC du débiteur et du créancier, <code>requested_execution_date</code>. L’outil reconnaît seul les séparateurs virgule, point-virgule et tabulation. Téléchargez un exemple ci-dessous pour vous en servir de modèle.</li>
+              <li><strong>Gratuit.</strong> Cet outil, comme l’<a href="/fr/installation/">ensemble de la chaîne d’outils</a> qui l’accompagne, est gratuit et open source.</li>
+            </ul>
+          </div>
+          <div class="guide-block">
+            <h2>Vérifiez par vous-même</h2>
+            <p class="verify-lede">Vous pouvez vérifier que rien ne quitte votre poste. Il suffit de deux minutes :</p>
+            <ol class="verify-steps">
+              <li>Ouvrez les outils de développement&nbsp;&rarr;&nbsp;Réseau, puis utilisez la démo. {{network_note}}</li>
+              <li>Lancez une fois le contrôle XSD, puis passez les outils de développement en mode <em>Hors connexion</em> (ou coupez le Wi-Fi). Toute la démo, contrôle par le schéma officiel compris, continue de fonctionner : un service worker met tout en cache après la première utilisation.</li>
+              {{#if source_url}}<li><a href="{{source_url}}" rel="external">Cette page est elle aussi open source</a> : la logique de la démo tient dans un seul module sans dépendance, lisible en entier.</li>{{/if}}
+            </ol>
+            <p class="verify-lede">La mesure d’audience et le décompte des événements n’utilisent ni cookie, ni identifiant, ni donnée de votre fichier. Do Not Track et Global Privacy Control, deux réglages de confidentialité du navigateur, coupent le décompte des événements. Aucun service de remontée d’erreurs, aucune police tierce.</p>
+            <p class="verify-lede">Si votre navigateur bloque une ressource au nom de la politique de sécurité du site, il le signale à ce site. Le site ne garde que la règle, l’adresse bloquée, le chemin de la page et le pays, jamais vos données.</p>
+          </div>
+        </aside>
+
+        <div class="tool-col" data-event-start>
+          <section class="demo-panel" aria-labelledby="input-heading">
+            <div class="step-head"><span class="step-num" aria-hidden="true">1</span><h2 id="input-heading">Ajoutez vos données de paiement</h2></div>
+            <div class="dropzone" id="dropzone" role="button" tabindex="0">
+              <p><strong>Déposez un fichier CSV ici</strong> ou cliquez pour parcourir</p>
+              <p class="hint">2&nbsp;Mo maximum · lu localement par votre navigateur, jamais envoyé</p>
+            </div>
+            <input type="file" id="file-input" hidden accept=".csv,text/csv,text/plain" aria-label="Choisir un fichier CSV d’enregistrements de paiement" tabindex="-1" />
+            <div class="demo-actions">
+              <label class="visually-hidden" for="sample-select">Charger un lot d’exemple</label>
+              <span class="select-wrap">
+                <select id="sample-select" class="pill-select">
+                  <option value="">Charger un exemple&hellip;</option>
+                </select>
+              </span>
+              <label class="visually-hidden" for="scenario-select">Introduire un scénario d’erreur</label>
+              <span class="select-wrap">
+                <select id="scenario-select" class="pill-select">
+                  <option value="">Introduire une erreur&hellip;</option>
+                </select>
+              </span>
+              <label class="visually-hidden" for="scheme-select">Règles du schéma à appliquer</label>
+              <span class="select-wrap">
+                <select id="scheme-select" class="pill-select">
+                  <option value="">Règles du schéma : aucune</option>
+                </select>
+              </span>
+              <button type="button" id="paste-btn" class="pill pill-ghost">Coller des enregistrements</button>
+            </div>
+            <p class="dialect-note">
+              Téléchargez un exemple à utiliser comme modèle :
+              <a href="{{sample_prefix}}sepa-sct.csv" download>Virement SEPA</a> ·
+              <a href="{{sample_prefix}}cross-border.csv" download>transfrontalier</a> ·
+              <a href="{{sample_prefix}}batch-20.csv" download>lot de 20 lignes</a>
+            </p>
+            <div class="editor-block" id="editor-block" hidden>
+              <label class="editor-label" for="csv-input">Vérifiez et modifiez vos enregistrements</label>
+              <textarea id="csv-input" spellcheck="false" aria-describedby="dialect-note demo-fineprint"></textarea>
+              <p class="dialect-note" id="dialect-note"></p>
+              <div class="demo-actions">
+                <button type="button" id="run-btn" class="pill pill-primary">Valider et générer&nbsp;&rsaquo;</button>
+                <button type="button" id="fix-btn" class="pill pill-ghost" hidden>Corriger</button>
+              </div>
+            </div>
+          </section>
+
+          <section class="demo-panel" aria-labelledby="output-heading">
+            <div class="step-head"><span class="step-num" aria-hidden="true">2</span><h2 id="output-heading">Résultat de la validation et XML généré</h2></div>
+            <p class="status" id="status" role="status">Ajoutez des données à l’étape 1 : la validation se lance automatiquement.</p>
+            <div class="xsd-progress" id="run-progress" hidden>
+              <div class="xsd-progress-bar" id="run-progress-bar"></div>
+            </div>
+
+            <!-- Layered result summary. The last two rows never turn
+                 green: no local tool can know a bank's profile or its
+                 channel rules. Saying so on every run is the point. -->
+            <table class="layer-summary" id="layer-summary" hidden>
+              <caption>Ce qui a été contrôlé</caption>
+              <tbody>
+                <tr data-layer="iso">
+                  <th scope="row">Schéma ISO 20022</th>
+                  <td class="layer-state" id="layer-state-iso">Pas encore exécuté</td>
+                </tr>
+                <tr data-layer="data">
+                  <th scope="row">Qualité des données <span class="layer-hint">(au-delà du schéma)</span></th>
+                  <td class="layer-state" id="layer-state-data">Pas encore exécuté</td>
+                </tr>
+                <tr data-layer="scheme">
+                  <th scope="row">Règles du schéma</th>
+                  <td class="layer-state" id="layer-state-scheme">Non exécuté : choisissez les règles d’un schéma à l’étape 1</td>
+                </tr>
+                <tr data-layer="bank">
+                  <th scope="row">Profil de votre banque</th>
+                  <td class="layer-state">Non évalué : {{brand_name}} ne fournit aucun profil bancaire</td>
+                </tr>
+                <tr data-layer="channel">
+                  <th scope="row">Canal et éligibilité</th>
+                  <td class="layer-state">Non évalué : décidé par votre banque, pas par le fichier</td>
+                </tr>
+              </tbody>
+            </table>
+            <div class="error-table-wrap" id="error-table-wrap" hidden>
+              <table class="error-table">
+                <caption class="visually-hidden">Anomalies de validation par ligne et par colonne</caption>
+                <thead>
+                  <tr><th scope="col">Ligne</th><th scope="col">Colonne</th><th scope="col">Règle</th><th scope="col">Valeur</th><th scope="col">Problème</th></tr>
+                </thead>
+                <tbody id="error-tbody"></tbody>
+              </table>
+              <p class="dialect-note" id="error-overflow" hidden></p>
+            </div>
+            <div class="demo-actions output-tabs" role="tablist" aria-label="Format de sortie">
+              <button type="button" id="tab-xml" class="pill pill-primary" role="tab" aria-selected="true" aria-controls="xml-out">XML</button>
+              <button type="button" id="tab-twin" class="pill pill-ghost" role="tab" aria-selected="false" aria-controls="xml-out" disabled title="Générez d’abord le XML à l’étape 2">Jumeau JSON</button>
+            </div>
+            <div class="xml-out" id="xml-out" role="tabpanel" tabindex="0" aria-label="Résultat généré"><span class="xml-placeholder">Le document pain.001.001.09 validé s’affichera ici dès que vous aurez ajouté des données à l’étape 1.</span></div>
+            <div class="demo-actions">
+              <button type="button" id="copy-btn" class="pill pill-ghost" data-event="xml_copy" disabled title="Ajoutez d’abord des données valides à l’étape 1">Copier le XML</button>
+              <button type="button" id="download-btn" class="pill pill-ghost" data-event="xml_download" data-event-label="xml" disabled title="Ajoutez d’abord des données valides à l’étape 1">Télécharger le .xml</button>
+              <button type="button" id="download-json-btn" class="pill pill-ghost" data-event="xml_download" data-event-label="json" disabled title="Générez d’abord le XML à l’étape 2">Télécharger le jumeau JSON</button>
+              <button type="button" id="report-btn" class="pill pill-ghost" hidden>Télécharger le rapport d’erreurs (.csv)</button>
+            </div>
+          </section>
+
+          <section class="demo-panel" aria-labelledby="xsd-heading">
+            <div class="step-head"><span class="step-num" aria-hidden="true">3</span><h2 id="xsd-heading">Vérifiez avec le XSD officiel ISO 20022</h2></div>
+            <p class="fineprint fineprint-tight">
+              Les étapes 1 et 2 ont déjà exécuté la bibliothèque {{package_name}} elle-même, dans un environnement Python en WebAssembly, un format que votre navigateur exécute directement. Elle a vérifié chaque ligne, appliqué les règles du schéma choisi, produit le XML et contrôlé le résultat avec le schéma officiel <code class="tt-mono">pain.001.001.09</code>. Ce bouton relance le contrôle sur le XML ci-dessus : vous pouvez modifier le document et le vérifier de nouveau. Votre navigateur télécharge l’environnement (environ 28&nbsp;Mo) une seule fois, à la première validation, puis le garde en cache.
+            </p>
+            <div class="demo-actions">
+              <button type="button" id="xsd-btn" class="pill pill-primary" data-event="sandbox_xsd_run" disabled title="Générez d’abord le XML à l’étape 2">Relancer le contrôle XSD officiel&nbsp;&rsaquo;</button>
+            </div>
+            <p class="status" id="xsd-status" role="status">Générez d’abord le XML à l’étape 2. Le contrôle XSD porte sur ce résultat.</p>
+            <div class="xsd-progress" id="xsd-progress" hidden>
+              <div class="xsd-progress-bar" id="xsd-progress-bar"></div>
+            </div>
+            <ul class="error-list" id="xsd-errors"></ul>
+            <p class="dialect-note" id="xsd-hash"></p>
+          </section>
+        </div>
+      </div>
+
+      <div class="container">
+        <p class="fineprint" id="demo-fineprint">
+          Tout ce qui se passe sur cette page s’exécute dans votre navigateur, sans rien envoyer, garder ni transmettre. La page exécute la bibliothèque {{package_name}} elle-même, le paquet que vous installez avec <code class="tt-inherit">pip</code>, dans un environnement Python compilé en WebAssembly.
+        </p>
+        <p class="fineprint">
+          Elle vérifie chaque ligne, puis chaque IBAN et chaque BIC, les codes du compte et de la banque. Elle applique les règles du schéma choisi et produit le XML en recalculant les totaux de contrôle <code class="tt-inherit">NbOfTxs</code>/<code class="tt-inherit">CtrlSum</code>. Elle passe enfin le contrôle XSD officiel, le schéma qui définit un fichier valide.
+        </p>
+        <p class="fineprint">
+          L’outil en ligne de commande (CLI) ajoute le volume et d’autres formats : Excel, SQLite, JSON, Parquet et SWIFT MT101. Il accepte aussi les fichiers de toute taille et toutes les versions de messages. <a href="/fr/installation/">Installez la CLI</a> pour disposer de la chaîne complète.
+        </p>
+      </div>
+

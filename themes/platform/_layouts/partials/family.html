@@ -1,0 +1,16 @@
+<!-- The product family table, shown on the company page and on each
+     product page. Every string and link comes from the front matter
+     (family_*), so the same partial serves each language; a site with a
+     machine-readable list of its products can generate family_rows. -->
+<section class="section section-soft" id="ecosystem" aria-labelledby="ecosystem-heading">
+  <div class="container split-heading"><div><p class="eyebrow">{{family_kicker}}</p><h2 id="ecosystem-heading">{{family_heading}}</h2></div><p class="lead">{{family_lead}}</p></div>
+  <div class="container"><div class="table-scroll ssg-table-scroll" role="region" aria-label="{{family_region}}" tabindex="0">
+    <table>
+      <caption class="visually-hidden">{{family_caption}}</caption>
+      <thead><tr><th scope="col">{{family_col_component}}</th><th scope="col">{{family_col_purpose}}</th><th scope="col">{{family_col_status}}</th></tr></thead>
+      <tbody>
+        {{!family_rows}}
+      </tbody>
+    </table>
+  </div></div>
+</section>

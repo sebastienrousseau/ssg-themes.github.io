@@ -1,0 +1,43 @@
+# Site-level configuration for the Academic theme's sample site.
+#
+# Passed to the generator with `ssg build -f themes/academic/ssg.toml`
+# from the repository root. The path keys are relative to that directory.
+#
+# Academic is a site-tier theme: a live site can build from these layouts
+# directly, or flatten them into standalone layouts with `tools/flatten.py`
+# and compile those with the legacy `ssg -c -t -o` form. Both routes render
+# the same HTML. The site's name, links and brand live in its own front
+# matter, never in the theme (see the README's front-matter section).
+
+site_name = "Academic"
+site_title = "Academic: writing, research and talks"
+site_description = "A sample personal profile site: writing, research, talks and projects by one person, in English and French."
+base_url = "https://example.com"
+language = "en-GB"
+
+# The generator's per-term tag listings are standalone pages outside the
+# theme's shell, so the sample opts out of them and ships its own tags
+# landing page instead (a site curating its own vocabulary does the same,
+# or builds with --no-tag-pages).
+no_taxonomy_pages = true
+
+content_dir = "themes/academic/content"
+template_dir = "themes/academic/_layouts"
+output_dir = "public/academic"
+
+# Two editions, English (default) and French, paired page for page by
+# `translation_key`, so the pairing contract is exercised on every page.
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

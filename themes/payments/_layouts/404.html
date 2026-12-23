@@ -1,0 +1,21 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: Apache-2.0 OR MIT -->
+<!-- The not-found page: no review date and no "Save page" on an address
+     that does not exist. -->
+<section class="page-hero">
+  <div class="container hero-copy">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{title}}</h1>
+    <p class="lead">{{subtitle}}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <article class="content-body">
+      {{!content}}
+    </article>
+  </div>
+</section>
+{{/block}}

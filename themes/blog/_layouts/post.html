@@ -1,0 +1,124 @@
+{{#extends "base"}}
+{{#block "main"}}
+<article class="post">
+  <!-- Typed to the page, not the site. The base layout's Blog/WebPage graph
+       says a blog exists; it never said this page is an article, by whom, or
+       when, which is exactly what an answer engine needs to cite it. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BlogPosting",
+        "@id": "{{permalink}}#article",
+        "headline": "{{post_title}}",
+        "description": "{{description}}",
+        "datePublished": "{{post_iso}}",
+        "dateModified": "{{post_iso}}",
+        "image": "{{site_url}}images/{{#if post_img}}{{post_img}}.webp{{else}}screenshot.png{{/if}}",
+        "inLanguage": "{{language}}",
+        "articleSection": "{{post_cat}}",
+        "keywords": "{{keywords}}",
+        "author": { "@type": "Person", "name": "{{post_author}}", "url": "{{site_url}}{{author_url}}" },
+        "publisher": { "@type": "Organization", "name": "{{name}}", "url": "{{site_url}}" },
+        "mainEntityOfPage": { "@id": "{{permalink}}" },
+        "isPartOf": { "@id": "{{site_url}}#blog" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "{{nav_home}}", "item": "{{site_url}}" },
+          { "@type": "ListItem", "position": 2, "name": "{{post_cat}}", "item": "{{site_url}}{{topic_url}}" },
+          { "@type": "ListItem", "position": 3, "name": "{{post_title}}", "item": "{{permalink}}" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <header class="wrap post-head">
+    <nav class="crumbs" aria-label="{{label_crumbs}}">
+      <ol>
+        <li><a href="{{locale_path}}">{{nav_home}}</a></li>
+        <li><a href="{{post_cat_href}}">{{post_cat}}</a></li>
+        <li><span aria-current="page">{{post_title}}</span></li>
+      </ol>
+    </nav>
+    <p class="story-cat"><a href="{{post_cat_href}}">{{post_cat}}</a></p>
+    <h1 class="post-h">{{post_title}}</h1>
+    <p class="post-dek">{{description}}</p>
+    <div class="byline">
+      <span class="avatar avatar-lg" aria-hidden="true">{{author_initials}}</span>
+      <p class="byline-text">
+        <a class="byline-name" href="{{post_author_href}}">{{post_author}}</a>
+        <span class="byline-meta"><time datetime="{{post_iso}}">{{post_date}}</time><span class="sep" aria-hidden="true">&#183;</span>{{post_read}}</span>
+      </p>
+    </div>
+  </header>
+
+  {{#if post_img}}
+  <!-- The lead photograph is this page's largest paint, so it is the one
+       image fetched eagerly; its box is reserved by width and height. -->
+  <figure class="wrap post-figure">
+    <img src="{{site_path}}images/{{post_img}}-960.webp" srcset="{{site_path}}images/{{post_img}}-480.webp 480w, {{site_path}}images/{{post_img}}-640.webp 640w, {{site_path}}images/{{post_img}}-768.webp 768w, {{site_path}}images/{{post_img}}-960.webp 960w, {{site_path}}images/{{post_img}}.webp 1200w" sizes="(min-width: 68rem) 65rem, calc(100vw - 2.5rem)" width="{{post_img_w}}" height="{{post_img_h}}" alt="{{post_img_alt}}" fetchpriority="high" decoding="async">
+    <figcaption>{{post_img_caption}}</figcaption>
+  </figure>
+  {{/if}}
+
+  <div class="wrap post-body">
+    {{#if toc}}
+    <nav class="toc" aria-labelledby="toc-h">
+      <h2 class="toc-h" id="toc-h">{{label_toc}}</h2>
+      <ol class="toc-list">{{!toc}}</ol>
+    </nav>
+    {{/if}}
+    <div class="prose">
+      {{!content}}
+    </div>
+
+    <aside class="post-end">
+      <section class="share" aria-labelledby="share-h">
+        <h2 class="share-h" id="share-h">{{label_share}}</h2>
+        <ul class="share-list">
+          <li><a class="share-link" href="https://bsky.app/intent/compose?text={{permalink}}" rel="noopener" target="_blank">Bluesky<span class="vh"> {{label_new_tab}}</span></a></li>
+          <li><a class="share-link" href="https://www.linkedin.com/sharing/share-offsite/?url={{permalink}}" rel="noopener" target="_blank">LinkedIn<span class="vh"> {{label_new_tab}}</span></a></li>
+          <li><a class="share-link" href="mailto:?body={{permalink}}">{{label_email}}</a></li>
+          <li><button class="share-link share-copy" type="button" data-url="{{permalink}}" data-done="{{label_copied}}" hidden>{{label_copy}}</button></li>
+        </ul>
+        <p class="share-status" role="status"></p>
+      </section>
+
+      <section class="author-card" aria-labelledby="author-h">
+        <span class="avatar avatar-xl" aria-hidden="true">{{author_initials}}</span>
+        <div class="author-copy">
+          <p class="kicker">{{label_written_by}}</p>
+          <h2 class="author-h" id="author-h"><a href="{{post_author_href}}">{{post_author}}</a></h2>
+          <p class="author-role">{{author_role}}</p>
+          <p class="author-bio">{{author_bio}}</p>
+        </div>
+      </section>
+    </aside>
+  </div>
+
+  <section class="wrap related" aria-labelledby="related-h">
+    <div class="section-head">
+      <h2 class="section-h" id="related-h">{{label_related}}</h2>
+      <a class="section-more" href="{{locale_path}}{{slug_archive}}/">{{label_all_stories}}</a>
+    </div>
+    <ul class="story-grid">
+      <li class="story-card story-card-text">
+        <p class="story-cat"><a href="{{r1_cat_href}}">{{r1_cat}}</a></p>
+        <h3 class="story-h"><a class="story-link" href="{{r1_href}}">{{r1_title}}</a></h3>
+        <p class="story-excerpt">{{r1_excerpt}}</p>
+        <p class="byline-meta">{{r1_author}}<span class="sep" aria-hidden="true">&#183;</span><time datetime="{{r1_iso}}">{{r1_date}}</time></p>
+      </li>
+      <li class="story-card story-card-text">
+        <p class="story-cat"><a href="{{r2_cat_href}}">{{r2_cat}}</a></p>
+        <h3 class="story-h"><a class="story-link" href="{{r2_href}}">{{r2_title}}</a></h3>
+        <p class="story-excerpt">{{r2_excerpt}}</p>
+        <p class="byline-meta">{{r2_author}}<span class="sep" aria-hidden="true">&#183;</span><time datetime="{{r2_iso}}">{{r2_date}}</time></p>
+      </li>
+    </ul>
+  </section>
+</article>
+{{/block}}

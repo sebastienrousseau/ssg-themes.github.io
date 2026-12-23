@@ -7,7 +7,7 @@ import sys
 
 target_dirs = ["content", "_posts", "docs"]
 found_files = []
-ignored_names = {"README.md", "OPERATIONS.md", "i18n-followup.md", "SECURITY.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "LICENSE.md", "CHANGELOG.md"}
+ignored_names = {"README.md", "OPERATIONS.md", "i18n-followup.md", "IMPLEMENTATION-PLAN.md", "SECURITY.md", "CONTRIBUTING.md", "CODE_OF_CONDUCT.md", "LICENSE.md", "CHANGELOG.md"}
 
 for td in target_dirs:
     if os.path.isdir(td):

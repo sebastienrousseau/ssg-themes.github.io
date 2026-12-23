@@ -1,0 +1,1132 @@
+# Typed front-matter contract for the Docs theme.
+#
+# `ssg` validates every page carrying `schema = "page"` against this at
+# compile time and names any required field that is missing.
+#
+# The required set is the shell contract: the fields every page needs
+# because the base layout, header and footer reference them. Because every
+# visible string is a field rather than markup, this list is also the
+# translation checklist.
+#
+# The optional set covers the per-layout fields: hero, topic and task copy
+# for the index layout; navigation state, pagination, contents, FAQ and
+# related pages for the doc layout. tools/build_search.py writes the
+# related_* fields. An optional field a page omits renders empty.
+
+[[schemas]]
+name = "page"
+
+[[schemas.fields]]
+name = "author"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "base_path"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "changefreq"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "copyright"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "crumb"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_a11y"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_api"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_apps"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_auth"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_changes"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_config"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_install"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_quickstart"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_ref"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_sdks"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "cur_search"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "date"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "date_label"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "description"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "en_current"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_answer"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_answer_note"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_count"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_hint"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_loading"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_no_answer"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_none"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_results"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "find_sources"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "footer_note"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "fr_current"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_api"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_apps"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_changes"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_concepts"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_guides"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_ref"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_sdks"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "grp_start"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "headline"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "home_rel"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "issues_href"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "keywords"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_ask"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_copied"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_copy"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_copy_page"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_copy_page_title"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_crumbs"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_docs"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_docs_nav"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_edit"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_footer_nav"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_langs"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_licence"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_made_with"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_menu"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_nav"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_next"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_pager"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_prev"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_project"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_related"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_report"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_search"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_security"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_skip"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_theme"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_theme_dark"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_theme_light"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_theme_system"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_toc"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_updated"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_version"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "label_view_md"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "lang_change"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "lang_code"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "language"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "layout"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "lead"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "licence_href"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "locale_path"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_changes"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_concepts"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_guides"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_home"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_ref"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "nav_start"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "sample_badge"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "schema"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "screenshot_alt"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "search_placeholder"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "security_href"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "short_name"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_a11y"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_api"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_apps"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_auth"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_changes"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_config"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_install"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_quickstart"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_ref"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_sdks"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "side_search"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_a11y"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_api"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_apps"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_auth"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_changes"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_config"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_install"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_made_with"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_quickstart"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_ref"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_sdks"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "slug_search"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "title"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "translation_key"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "version_label"
+type = "string"
+required = true
+
+[[schemas.fields]]
+name = "ask_a_1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_a_2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_cta"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_f1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_f2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_f3"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_lead"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_more"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_q"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_src_1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_src_1_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_src_2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "ask_src_2_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_code_1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_code_2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_code_3"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_label"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_res"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_response"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_tab_1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_tab_2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_tab_3"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "con_title"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "crumb_parent"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "crumb_parent_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "cta_final"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "cta_primary"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "cta_report"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "cta_secondary"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "edit_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "eyebrow"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "faq_1_a"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "faq_1_q"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "faq_2_a"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "faq_2_q"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "faq_3_a"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "faq_3_q"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "faq_4_a"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "faq_4_q"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "group_label"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "help_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "help_lead"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "hero_hint"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "hero_meta"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "is_home"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "md_url"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "next_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "next_label"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "page_badge"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "prev_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "prev_label"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "related_1_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "related_1_label"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "related_2_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "related_2_label"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "related_3_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "related_3_label"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t1_body"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t1_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t1_kind"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t2_body"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t2_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t2_kind"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t3_body"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t3_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t3_kind"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t4_body"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t4_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t4_kind"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t5_body"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t5_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t5_kind"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t6_body"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t6_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "t6_kind"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_1_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_2_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_3"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_3_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_4"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "task_4_href"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "tasks_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "tasks_lead"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "term_code"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "term_title"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_1"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_1_id"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_2"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_2_id"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_3"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_3_id"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_4"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_4_id"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_5"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_5_id"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_6"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "toc_6_id"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "topics_h"
+type = "string"
+required = false
+
+[[schemas.fields]]
+name = "topics_lead"
+type = "string"
+required = false

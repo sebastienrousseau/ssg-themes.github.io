@@ -1,0 +1,15 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="page-hero stage" aria-labelledby="page-title">
+  <div class="wrap page-hero-inner">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1 id="page-title" class="display">{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+  </div>
+  <div class="glow" aria-hidden="true"></div>
+</section>
+
+<article class="wrap page-body">
+  {{!content}}
+</article>
+{{/block}}

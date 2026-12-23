@@ -1,0 +1,28 @@
+<header class="site-header">
+  <div class="container header-inner">
+    <!-- The brand: a light and a dark logo (brand_logo, brand_logo_dark)
+         or, without them, the theme mark, and an optional name beside
+         them, all from the front matter (brand_*). -->
+    <a class="brand {{brand_class}}" href="{{brand_href}}" rel="home" aria-label="{{brand_label}}">
+      {{#if brand_logo}}<img class="brand-logo {{brand_logo_class}} logo-for-light" src="{{brand_logo}}" alt="" role="presentation" width="{{brand_logo_width}}" height="{{brand_logo_height}}" /><img class="brand-logo {{brand_logo_class}} logo-for-dark" src="{{brand_logo_dark}}" alt="" role="presentation" width="{{brand_logo_width}}" height="{{brand_logo_height}}" />{{else}}<span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 11.5H9.1A1.4 1.4 0 0 1 10.5 12.9V15.1A1.4 1.4 0 0 1 9.1 16.5H4.9A1.4 1.4 0 0 1 3.5 15.1V12.9A1.4 1.4 0 0 1 4.9 11.5Z"/><path d="M14.9 11.5H19.1A1.4 1.4 0 0 1 20.5 12.9V15.1A1.4 1.4 0 0 1 19.1 16.5H14.9A1.4 1.4 0 0 1 13.5 15.1V12.9A1.4 1.4 0 0 1 14.9 11.5Z"/><path d="M9.9 4H14.1A1.4 1.4 0 0 1 15.5 5.4V7.6A1.4 1.4 0 0 1 14.1 9H9.9A1.4 1.4 0 0 1 8.5 7.6V5.4A1.4 1.4 0 0 1 9.9 4Z"/><path d="M3.5 19.5H20.5"/></svg></span>{{/if}}
+      {{#if brand_text}}<span>{{brand_text}}</span>{{/if}}
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu">
+      <span>{{label_menu}}</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" /></svg>
+    </button>
+    <!-- The links, from the front matter (nav_links): a page that is part
+         of a product carries that product's menu. -->
+    <!-- The generator's search widget is labelled in English on every
+         locale; main.js relabels it from these front-matter strings. -->
+    <nav class="site-nav" id="navMenu" aria-label="{{label_nav}}" data-search="{{label_search}}" data-search-placeholder="{{label_search_placeholder}}" data-search-close="{{label_search_close}}" data-search-navigate="{{label_search_navigate}}" data-search-open="{{label_search_open}}" data-search-none="{{label_search_none}}" data-search-none-for="{{label_search_none_for}}" data-search-found-one="{{label_search_found_one}}" data-search-found-many="{{label_search_found_many}}" data-search-quote-open="{{label_search_quote_open}}" data-search-quote-close="{{label_search_quote_close}}" data-search-key-escape="{{label_search_key_escape}}" data-search-key-enter="{{label_search_key_enter}}">
+      {{!nav_links}}
+    </nav>
+    {{#if lang_code}}{{> partials/lang-switch}}{{/if}}
+    <button class="theme-toggle" id="mode-toggle" type="button" data-label-light="{{label_theme_light}}" data-label-dark="{{label_theme_dark}}">
+      <span class="visually-hidden">{{label_theme}}</span>
+      <span class="visually-hidden" id="mode-state" data-label-system="{{label_theme_system}}">{{label_theme_system}}</span>
+      <span class="theme-icon" aria-hidden="true"></span>
+    </button>
+  </div>
+</header>

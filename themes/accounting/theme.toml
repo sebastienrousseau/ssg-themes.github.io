@@ -1,0 +1,31 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Accounting"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Accountancy practice theme on the PRISM design: a services mega-menu, a home page with a filing diary, service pages with FAQs, pricing and contact."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/accounting/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: a live site builds from these layouts and keeps its
+# own brand in its own front matter (see README.md).
+tier = "site"
+origin = "https://example.com"
+budget_kb = 160
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",              # sample origin and email in JSON-LD, links and samples
+  "cloudcdn.pro",             # every image (the social card)
+]
+
+tags = ["accounting","small-business","finance","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","mega-menu","faq"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

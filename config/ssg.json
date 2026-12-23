@@ -25,6 +25,6 @@
       "Referrer-Policy": "no-referrer"
     }
   },
-  "theme": "voxt",
+  "theme": "ide",
   "cdn": "https://cloudcdn.pro"
 }

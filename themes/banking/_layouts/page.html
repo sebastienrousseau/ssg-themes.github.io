@@ -1,0 +1,32 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- A content page: breadcrumb, eyebrow, the page's one h1 (front matter
+     "heading") and its opening paragraph (the deck, front matter "subtitle"),
+     then the review date and the reading column. The h1 and the deck come
+     first so the answer is above the fold on a phone; the Markdown starts at
+     h2, and main.js inserts the in-page contents after this opening. -->
+<div class="page-header">
+  <div class="wrap">
+    <div class="page-header-inner">
+      <nav class="breadcrumb" aria-label="{{label_breadcrumb}}">
+        <ol>
+          <li><a href="{{home_path}}">{{label_home_crumb}}</a></li>
+          <li aria-current="page">{{heading}}</li>
+        </ol>
+      </nav>
+      <p class="eyebrow">{{eyebrow}}</p>
+      <h1 class="page-title">{{heading}}</h1>
+      <p class="deck">{{subtitle}}</p>
+      <div class="article-meta">
+        <span>{{label_reviewed}} <time datetime="{{reviewed_on}}">{{reviewed_on_label}}</time></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="wrap content-shell">
+  <article class="content-body">
+    {{!content}}
+  </article>
+</div>
+{{/block}}

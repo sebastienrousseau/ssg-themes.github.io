@@ -1,0 +1,23 @@
+{
+  "name": "portfolio",
+  "display_name": "Portfolio",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Portfolio",
+  "description": "Editorial creative-portfolio theme: golden-ratio type and layout, an ivory and antique-gold palette, and photo-led case studies.",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/portfolio/",
+  "demosite": "https://themes.static-site-generator.com/portfolio/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "agent-discovery",
+    "responsive-navigation"
+  ],
+  "use_case": "Creative direction portfolio",
+  "use_case_fr": "Portfolio de direction artistique",
+  "catalogue_description": "A portfolio for a creative director. It uses ivory and antique gold, golden-ratio proportions and case studies led by photos.",
+  "catalogue_description_fr": "Un portfolio pour la direction artistique. Palette ivoire et or ancien, proportions du nombre d’or et études de cas portées par la photo."
+}

@@ -1,0 +1,13 @@
+name = "Portfolio"
+license = "MIT"
+licenselink = "https://opensource.org/license/mit"
+description = "Editorial creative-portfolio theme: golden-ratio type and layout, an ivory and antique-gold palette, and photo-led case studies."
+homepage = "https://themes.static-site-generator.com/portfolio/"
+demosite = "https://themes.static-site-generator.com/portfolio/"
+tags = ["portfolio", "creative", "designer", "accessible", "responsive"]
+features = ["dark mode", "WCAG AAA tokens", "structured data", "agent discovery", "responsive navigation"]
+min_version = "0.0.56"
+
+[author]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/"

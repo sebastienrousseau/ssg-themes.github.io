@@ -5,14 +5,22 @@
 `ssg build` writes public/<theme>/accessibility-report.json. This used to
 be inline Python in build.yml, so `make check` never ran it and a failure
 showed up only in CI.
+
+The generator reports an image with alt="", the correct marking for a
+decorative image, as missing alt text. A missing-alt report fails only when
+the built page has an <img> with that src and no alt attribute
+(facts.confirmed); every other issue fails as reported.
 """
 
 import json
 import pathlib
 import sys
 
-# Derived from themes/ rather than named literally. Kinetic shipped
-# and deployed while this list still read apex/atlas/velocity, so
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+from facts import confirmed
+
+# Derived from themes/ rather than named literally. SaaS shipped
+# and deployed while this list still read apex/research/velocity, so
 # its report was generated and never once asserted on.
 themes = sorted(p.name for p in pathlib.Path("themes").iterdir() if p.is_dir())
 if not themes:
@@ -27,10 +35,12 @@ for theme in themes:
         failed = True
         continue
     data = json.loads(p.read_text())
-    issues = data.get("total_issues", -1)
-    print(f"{theme}: {issues} issue(s) across {data.get('pages_scanned')} page(s)")
-    if issues != 0:
+    kept = confirmed(p)
+    reported = data.get("total_issues", -1)
+    print(f"{theme}: {len(kept)} issue(s) across {data.get('pages_scanned')} page(s)"
+          + (f" ({reported - len(kept)} decorative alt=\"\" report(s) set aside)" if reported != len(kept) else ""))
+    if kept or reported < 0:
         failed = True
-        for page in data.get("pages", []):
-            print(f"  {page}")
+        for path, issue in kept:
+            print(f"  {path}: {issue}")
 sys.exit(1 if failed else 0)

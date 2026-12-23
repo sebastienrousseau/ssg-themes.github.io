@@ -1,0 +1,22 @@
+{
+  "name": "opensource",
+  "title": "Opensource",
+  "display_name": "Opensource",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Open-source project theme: a charcoal download hero with the app on screen and a one-line install, project facts, three steps told in alternating bands, editions compared, downloads per platform, the latest release, docs, community, sponsors and FAQ; documentation pages with a section menu, breadcrumbs and previous/next links.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/opensource/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Open-source project website",
+  "use_case_fr": "Site d’un projet open source",
+  "catalogue_description": "A site for an open-source project. A download hero shows the app, then features in bands, editions side by side, downloads, releases, contributors and sponsors.",
+  "catalogue_description_fr": "Un site pour un projet open source. L’application à l’écran avec le téléchargement, puis les fonctions en bandes, les éditions comparées, les versions, les contributeurs et les mécènes."
+}

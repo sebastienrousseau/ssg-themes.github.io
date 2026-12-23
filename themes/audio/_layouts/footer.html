@@ -1,0 +1,49 @@
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-intro">
+        <p class="footer-note">{{footer_tagline}}</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <h2>{{#if label_listen}}{{label_listen}}{{else}}Listen{{/if}}</h2>
+          <ul>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_music}}{{slug_music}}{{else}}music/{{/if}}">{{#if label_music}}{{label_music}}{{else}}Music{{/if}}</a></li>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_tour}}{{slug_tour}}{{else}}tour/{{/if}}">{{#if label_tour}}{{label_tour}}{{else}}Tour{{/if}}</a></li>
+            <li><a href="{{site_path}}rss.xml">RSS</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>{{#if label_artist}}{{label_artist}}{{else}}Artist{{/if}}</h2>
+          <ul>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_about}}{{slug_about}}{{else}}about/{{/if}}">{{#if label_about}}{{label_about}}{{else}}About{{/if}}</a></li>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_press}}{{slug_press}}{{else}}press/{{/if}}">{{#if label_press}}{{label_press}}{{else}}Press{{/if}}</a></li>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}contact/">{{#if label_contact}}{{label_contact}}{{else}}Contact and booking{{/if}}</a></li>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_faqs}}{{slug_faqs}}{{else}}faqs/{{/if}}">{{#if label_faqs}}{{label_faqs}}{{else}}FAQ{{/if}}</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>{{#if label_site}}{{label_site}}{{else}}Site{{/if}}</h2>
+          <ul>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_accessibility}}{{slug_accessibility}}{{else}}accessibility/{{/if}}">{{#if label_accessibility}}{{label_accessibility}}{{else}}Accessibility{{/if}}</a></li>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_privacy}}{{slug_privacy}}{{else}}privacy/{{/if}}">{{#if label_privacy}}{{label_privacy}}{{else}}Privacy{{/if}}</a></li>
+            <li><a href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_terms}}{{slug_terms}}{{else}}terms/{{/if}}">{{#if label_terms}}{{label_terms}}{{else}}Terms{{/if}}</a></li>
+            <li><a href="{{site_path}}sitemap.xml">{{#if label_sitemap}}{{label_sitemap}}{{else}}Sitemap{{/if}}</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer-word" aria-hidden="true">{{brand_name}}</p>
+
+    <div class="footer-bottom">
+      {{#if copyright_holder}}
+      <p class="footer-legal">
+        © {{copyright_year}} <a href="{{copyright_url}}" rel="author">{{copyright_holder}}</a>.
+        {{licence_note}}
+      </p>
+      {{/if}}
+      <p class="footer-credit"><a class="made-with-ssg" href="{{#if link_prefix}}{{link_prefix}}{{else}}{{site_path}}{{/if}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+    </div>
+  </div>
+</footer>

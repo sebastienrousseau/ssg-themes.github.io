@@ -1,45 +1,51 @@
 # SSG Themes
 
-> Twenty-six production themes for Static Site Generator (SSG), spanning
-> publishing, portfolios, finance, commerce, health, sport and SaaS. Each has
-> its own design system and layout set, built on a shared template
-> architecture, with every accessibility and performance claim enforced by
-> a CI gate.
+> Thirty production themes for Static Site Generator (SSG), in English and
+> French, spanning publishing, documentation, developer tools, finance,
+> commerce, music, sport and SaaS. Each has its own design system and layout
+> set, built on a shared template architecture and the Skeletonic system
+> type stack, with every accessibility and performance claim enforced by a
+> CI gate.
 
 ## Themes
 
-- [Apex](https://themes.static-site-generator.com/apex/): portfolio and consulting theme. Cool neutrals, deep blue accent, seven layouts.
-- [Atlas](https://themes.static-site-generator.com/atlas/): editorial and knowledge-hub theme. Serif reading column at a 72-character measure, forest-green accent, eight layouts.
-- [Cadence](https://themes.static-site-generator.com/cadence/): performance-cycling theme. Dark cinematic stage, rider abstraction and evidence-led specifications.
-- [Cipher](https://themes.static-site-generator.com/cipher/): security utility theme. Diceware word tables, an entropy readout for every setting and a configuration console, with nothing sent over the network, English and French.
-- [Control Centre](https://themes.static-site-generator.com/control-centre/): operations and security dashboard theme. Sidebar app shell, a status ring joined by flows to the systems either side, KPI tiles, severity pills and evidence tables, English and French.
-- [Covenant](https://themes.static-site-generator.com/covenant/): private-capital theme. Black, ivory and red geometry with rigorous portfolio narratives.
-- [Curio](https://themes.static-site-generator.com/curio/): AI shopping-assistant theme. Oversized type, product cards and transparent recommendations.
-- [Hearth](https://themes.static-site-generator.com/hearth/): furniture-catalogue theme. Airy product staging, warm materials and practical ownership content.
-- [Intent](https://themes.static-site-generator.com/intent/): editorial design portfolio. Expressive serif type, monochrome fields and a studio-ribbon motif.
-- [Kairo](https://themes.static-site-generator.com/kairo/): creative-direction portfolio. Cinematic type, energetic orange geometry and substantial case studies.
-- [Kaishi](https://themes.static-site-generator.com/kaishi/): Apple-inspired starter theme. Translucent sticky header, pill controls, soft card geometry.
-- [Kinetic](https://themes.static-site-generator.com/kinetic/): multi-product SaaS and launch theme. Violet-to-cyan decoration, tabbed tour, five layouts.
-- [Lucid](https://themes.static-site-generator.com/lucid/): documentation theme in the U.S. Web Design System documentation-page pattern. Side navigation, in-page contents, English and French.
-- [Noir](https://themes.static-site-generator.com/noir/): streetwear-commerce theme. Near-black staging, hard editorial rules and transparent product information.
-- [Prism](https://themes.static-site-generator.com/prism/): financial-infrastructure marketing theme. Navy masthead with a disclosure mega-menu, sloped hero with product mock-ups, four semantic tints, four layouts.
-- [Quill](https://themes.static-site-generator.com/quill/): typographic blog theme. Large tight-tracked wordmark, full-bleed hero, monochrome palette, English and French.
-- [Relay](https://themes.static-site-generator.com/relay/): MCP server and connector theme for protocol and server verification tools. Evidence tables, severity ledgers and a readout hero.
-- [Passphrase](https://themes.static-site-generator.com/passphrase/): password-generator app theme. Entropy estimators, offline Diceware tables and interactive configuration consoles.
-- [Signal](https://themes.static-site-generator.com/signal/): revenue-intelligence theme. Luminous dashboard surfaces and explainable AI content.
-- [Stablo](https://themes.static-site-generator.com/stablo/): editorial blog theme. Centred wordmark, large featured cards, category labels and bylines, English and French.
-- [Steward](https://themes.static-site-generator.com/steward/): institutional-finance theme. Editorial serif type, ledger grid and trust-led service narratives.
-- [Visage](https://themes.static-site-generator.com/visage/): aesthetic-health theme. Clinical whitespace, consent-led copy and a private consultation journey.
-- [Vista](https://themes.static-site-generator.com/vista/): spatial-computing product theme. Full-bleed dark stage, snap-scrolling feature rail, silicon spec panel, four layouts.
-- [Voxt](https://themes.static-site-generator.com/voxt/): developer tools and AI environment showcase theme. Terminal IDE dock preview, feature grids, strict CSP.
-- [Profile](https://themes.static-site-generator.com/profile/): personal profile theme. Twelve editorial layouts, a 34-locale shell, hash-strict CSP and per-page JSON-LD graphs.
+- [Research](https://themes.static-site-generator.com/research/): A site for essays and research in blue-hour colours. It has a calm reading column, citation cards, dated corrections, tag pages and room for long notes.
+- [SaaS](https://themes.static-site-generator.com/saas/): A marketing site for a SaaS product. It has a hero, a tabbed tour, a feature grid and a price table with a monthly and yearly switch.
+- [Docs](https://themes.static-site-generator.com/docs/): Docs for an API, a library or an app. Reference pages, guides and manuals come with built-in search, answers that cite their source, Markdown copies and llms.txt.
+- [Blog](https://themes.static-site-generator.com/blog/): A magazine-style blog. It has a lead story, topic and author pages, long posts with a contents box, related stories and a sign-up form.
+- [IDE](https://themes.static-site-generator.com/ide/): A site for an AI code editor. It shows the editor, then the steps from plan to ship, prices, downloads, release notes, docs and a changelog.
+- [Advisor](https://themes.static-site-generator.com/advisor/): A site for a financial planner. A bold opening sits beside common client needs, then services, client questions and a clear way to get in touch.
+- [Portfolio](https://themes.static-site-generator.com/portfolio/): A portfolio for a creative director. It uses ivory and antique gold, golden-ratio proportions and case studies led by photos.
+- [Product](https://themes.static-site-generator.com/product/): A launch page for things you can hold. It walks through the product and turns specs into benefits, then shows finishes, models, tech specs and a pre-order form.
+- [Investment](https://themes.static-site-generator.com/investment/): A site for a private equity firm. It shows what the firm backs, a sample portfolio, the team, insights and responsible investing, with every figure marked as a sample.
+- [Ecommerce](https://themes.static-site-generator.com/ecommerce/): A shop for furniture and homeware. It has collection filters, product pages with size and care notes, a demo basket and clear delivery terms.
+- [App](https://themes.static-site-generator.com/app/): A site for a Mac and Windows app. The app’s window leads, then one feature per section, a price card, downloads, release notes and answers.
+- [Generator](https://themes.static-site-generator.com/generator/): A site for a one-job tool. The working password and passphrase generator comes first, then how it works, privacy notes, presets and answers.
+- [Dashboard](https://themes.static-site-generator.com/dashboard/): An admin dashboard with a side menu, key number tiles, SVG charts, tables you can sort, a detail panel and a settings page.
+- [Academic](https://themes.static-site-generator.com/academic/): A personal site for researchers and writers. Articles, papers, talks, projects and playlists sit in one place, in English and French.
+- [CLI](https://themes.static-site-generator.com/cli/): A site for a command-line tool that manages many Git repos. A product home page leads to install and workflow guides, in English and French.
+- [Audio](https://themes.static-site-generator.com/audio/): A site for a DJ, band or label. It has the latest release with a track player, tour dates, a press kit and booking, in English and French.
+- [Science](https://themes.static-site-generator.com/science/): A site for a science or maths library. A plotted chart leads, then maths in MathML, benchmarks with their method, facts to rerun the results and a citation to copy.
+- [Payments](https://themes.static-site-generator.com/payments/): A site for a payments company. It covers payment tracking, ISO 20022 standards, a developer API, global reach, security proof and insights.
+- [Club](https://themes.static-site-generator.com/club/): A site for a sports club: cycling, running, boxing and more. It has a page per sport, one weekly timetable, taster booking, membership, results and coaches.
+- [Accounting](https://themes.static-site-generator.com/accounting/): A site for a small accounting firm. It has a services menu, a sample tax diary, service pages with answers, prices and a contact page.
+- [Opensource](https://themes.static-site-generator.com/opensource/): A site for an open-source project. A download hero shows the app, then features in bands, editions side by side, downloads, releases, contributors and sponsors.
+- [Specification](https://themes.static-site-generator.com/specification/): Docs for a parsing library. A code terminal leads, then guide and reference pages, grouped answers, a contact form and an offline page.
+- [Platform](https://themes.static-site-generator.com/platform/): A site for a company with a family of products. The home page has product cards and a family table, then a long product page with a score, and docs.
+- [Font](https://themes.static-site-generator.com/font/): A specimen site for a typeface. A navy hero leads to one row per weight and style, a right-to-left page for a second script and a page of text.
+- [Planner](https://themes.static-site-generator.com/planner/): A journal for short daily notes. It has a lead entry with a landscape photo, a page for each date and an archive sorted by topic.
+- [Security](https://themes.static-site-generator.com/security/): A site for a passwordless security tool. It has a hero with the mark, feature cards, in-depth articles, answers and a download button.
+- [AI](https://themes.static-site-generator.com/ai/): Docs for an AI assistant. It has a folding side menu, a terminal demo on the home page and a search box that works offline.
+- [Banking](https://themes.static-site-generator.com/banking/): A site for tools that check payment files, in two languages. The home page leads with what gets rejected, then reference pages and an app view.
+- [Data](https://themes.static-site-generator.com/data/): A site for a tool that checks contact data in the browser. It has a three-column workspace with one paste box, a tabbed test area, a home page and a contact form.
+- [Consulting](https://themes.static-site-generator.com/consulting/): A site for an independent consultant. It names who you help and what they get. Then come fixed-price services, sample proof, a four-step process and one way to book.
 
 ## Verified properties
 
 - Colour tokens clear WCAG 1.4.6 AAA contrast (7:1 for text, 3:1 for borders and focus rings) in both light and dark, checked by `scripts/contrast.py` on every commit.
 - Rendered contrast, 44px target size, heading order, reflow at 320px and focus visibility are measured in a browser by `tests/aaa/` and `tests/responsive/` over every built page.
 - Zero third-party requests on every page: no CDN, webfont host, analytics or tag manager.
-- Every gallery theme page under 20 KB gzipped including CSS and JS, gated by `scripts/pageweight.py`. A site-tier theme (Profile, for one) is held to the budget its `theme.toml` declares instead.
+- Every gallery theme page under 20 KB gzipped including CSS and JS, gated by `scripts/pageweight.py`. A site-tier theme (Academic, for one) is held to the budget its `theme.toml` declares instead.
 
 ## Not claimed
 

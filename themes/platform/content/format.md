@@ -1,0 +1,90 @@
+---
+name: "Platform"
+short_name: "Platform"
+title: "Your report format: version 1, field by field"
+description: "The open format every report is written in, with its schema and an offline verifier."
+keywords: "company, products, open source, documentation"
+author: "Platform"
+date: "2026-12-08"
+layout: "page"
+language: "en-GB"
+schema: "page"
+changefreq: "monthly"
+eyebrow: "Format"
+headline: "The report format, version 1"
+lead: "Every report your products write follows this format, so any tool can read and verify it."
+og_locale: "en_GB"
+og_image: "https://example.com/images/card.png"
+og_image_width: "1200"
+og_image_height: "630"
+favicon_ico: ""
+favicon_svg: ""
+apple_touch_icon: ""
+copyright_year: "2026"
+copyright_holder: "Platform"
+copyright_url: "https://example.com/"
+footer_project_title: "Project"
+footer_project_links: '<li><a href="https://git.example.com/your-company/website">Source code</a></li><li><a href="https://git.example.com/your-company/website/security">Security policy</a></li>'
+theme_style: "style-company"
+theme-color: "#214186"
+brand_href: "/"
+brand_label: "Platform home"
+brand_text: "Platform"
+brand_logo: ""
+brand_logo_dark: ""
+brand_logo_width: "32"
+brand_logo_height: "32"
+nav_links: '<a href="/#build">What we build</a><a href="/#ecosystem">Family</a><a href="/#principles">How we work</a><a href="/#trust">Trust</a><a href="/sdk/">Docs</a><a class="nav-cta" href="/product/">Your product</a>'
+footer_brand: "Platform"
+footer_logo: ""
+footer_logo_dark: ""
+footer_logo_class: "footer-mark"
+footer_logo_width: "32"
+footer_logo_height: "32"
+footer_note: "Evidence you can check, not claims you have to trust."
+footer_links_title: "Products"
+footer_links: '<li><a href="/product/">Your product</a></li><li><a href="/sdk/">Your SDK</a></li><li><a href="/format/">The report format</a></li>'
+footer_license: "This site is released under the MIT licence."
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ""
+label_skip: "Skip to main content"
+label_menu: "Menu"
+label_nav: "Primary"
+label_theme: "Change colour theme"
+label_theme_light: "Light"
+label_theme_dark: "Dark"
+label_theme_system: "System"
+label_home_page: "Return home"
+label_made_with: "Made with Static Site Generator"
+slug_made_with: "made-with-static-site-generator/"
+translation_key: "format"
+label_search: "Search"
+label_search_placeholder: "Search documentation..."
+label_search_close: "close"
+label_search_navigate: "navigate"
+label_search_open: "open"
+label_search_none: "No results found"
+label_search_none_for: "No results for"
+label_search_found_one: "result found"
+label_search_found_many: "results found"
+label_search_quote_open: "“"
+label_search_quote_close: "”"
+label_search_key_escape: "Esc"
+label_search_key_enter: "Enter"
+---
+
+## Fields
+
+| Field | Type | Meaning |
+| --- | --- | --- |
+| `target` | string | The service that was checked |
+| `score` | number | The weighted score, from 0 to 100 |
+| `findings` | array | Each finding, with the step that produced it |
+
+## Verification
+
+A report is valid when its signature verifies and every finding names a
+step present in the evidence log.

@@ -1,0 +1,14 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section class="hero hero-404" aria-labelledby="nf-h">
+  <div class="lu-wide hero-in">
+    <p class="eyebrow">404 · {{eyebrow}}</p>
+    <h1 id="nf-h" class="hero-h">{{headline}}</h1>
+    <p class="hero-lead">{{lead}}</p>
+    <p class="hero-actions">
+      <a class="btn btn-primary" href="{{locale_path}}">{{cta_primary}}</a>
+      <a class="more" href="{{locale_path}}{{slug_install}}/">{{cta_secondary}}</a>
+    </p>
+  </div>
+</section>
+{{/block}}

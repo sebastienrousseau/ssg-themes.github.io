@@ -1,0 +1,134 @@
+{{#extends "base"}}
+{{#block "main"}}
+<!-- SPDX-License-Identifier: MIT -->
+<!-- The workspace: one input, dispatched by what it is, between a Sources
+     column (what an answer is grounded in) and a Studio column (what
+     leaves the page). The layout is the frame and its labels come from
+     front matter; the app itself is up to five scripts the page names
+     (`app_script_1` to `app_script_5`), loaded in order after the page
+     is parsed. They own #ws-input, #ws-go, #ws-answer, #ws-sources,
+     #ws-studio and the [data-ws-example] buttons (README.md). -->
+<section class="hero ws-hero" aria-labelledby="ws-heading">
+  <div class="container stack">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1 id="ws-heading">{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+    <p class="ws-status" id="ws-status" role="status">{{ws_status}}</p>
+  </div>
+</section>
+
+<!-- The app's own strings, in the page's language: the sample script
+     reads every data-t-* attribute here (`ws_t_*` in front matter);
+     %n%, %id%, %field% and %list% are filled in. -->
+<div class="workspace" id="ws-strings"
+     data-t-ready="{{ws_t_ready}}"
+     data-t-intent-record="{{ws_t_intent_record}}"
+     data-t-intent-type="{{ws_t_intent_type}}"
+     data-t-intent-number="{{ws_t_intent_number}}"
+     data-t-intent-search="{{ws_t_intent_search}}"
+     data-t-type-unknown="{{ws_t_type_unknown}}"
+     data-t-type-fix="{{ws_t_type_fix}}"
+     data-t-field-missing="{{ws_t_field_missing}}"
+     data-t-field-fix="{{ws_t_field_fix}}"
+     data-t-bad-json="{{ws_t_bad_json}}"
+     data-t-findings-one="{{ws_t_findings_one}}"
+     data-t-findings-other="{{ws_t_findings_other}}"
+     data-t-pass="{{ws_t_pass}}"
+     data-t-pass-note="{{ws_t_pass_note}}"
+     data-t-no-type="{{ws_t_no_type}}"
+     data-t-required="{{ws_t_required}}"
+     data-t-luhn-ok="{{ws_t_luhn_ok}}"
+     data-t-luhn-bad="{{ws_t_luhn_bad}}"
+     data-t-types-found="{{ws_t_types_found}}"
+     data-t-no-hits="{{ws_t_no_hits}}"
+     data-t-src-rules="{{ws_t_src_rules}}"
+     data-t-src-types="{{ws_t_src_types}}"
+     data-t-src-rules-note="{{ws_t_src_rules_note}}"
+     data-t-src-input="{{ws_t_src_input}}"
+     data-t-src-input-note="{{ws_t_src_input_note}}"
+     data-t-download="{{ws_t_download}}"
+     data-t-studio-empty="{{ws_t_studio_empty}}"
+     data-t-studio-findings="{{ws_t_studio_findings}}"
+     data-t-studio-findings-file="{{ws_t_studio_findings_file}}"
+     data-t-studio-type="{{ws_t_studio_type}}"
+     data-t-empty="{{ws_t_empty}}"
+     data-t-order-name="{{ws_t_order_name}}"
+     data-t-order-note="{{ws_t_order_note}}"
+     data-t-invoice-name="{{ws_t_invoice_name}}"
+     data-t-invoice-note="{{ws_t_invoice_note}}"
+     data-t-customer-name="{{ws_t_customer_name}}"
+     data-t-customer-note="{{ws_t_customer_note}}">
+  <div class="ws-grid">
+
+    <aside class="ws-col ws-col-sources" aria-labelledby="ws-sources-h">
+      <h2 id="ws-sources-h" class="ws-col-title">{{ws_sources_title}}</h2>
+      <div id="ws-sources"></div>
+
+      <!-- Optional: a local folder the app reads (`ws_catalogue`). -->
+      {{#if ws_catalogue}}
+      <div class="cat-picker">
+        <div class="row">
+          <button class="act ghost" id="cat-pick" type="button">{{ws_cat_pick}}</button>
+          <button class="act ghost" id="cat-forget" type="button">{{ws_cat_forget}}</button>
+        </div>
+        <p class="cat-status" id="cat-status" role="status">{{ws_cat_none}}</p>
+      </div>
+      {{/if}}
+
+      <p class="ws-note">{{!ws_sources_note}}</p>
+    </aside>
+
+    <!-- Ask: one input, dispatched by what it is. -->
+    <section class="ws-col ws-col-ask" aria-labelledby="ws-ask-h">
+      <h2 id="ws-ask-h" class="ws-col-title">{{ws_ask_title}}</h2>
+
+      <label class="sr" for="ws-input">{{ws_input_label}}</label>
+      <textarea id="ws-input" spellcheck="false" rows="6"
+        placeholder="{{ws_placeholder}}"></textarea>
+
+      <p class="ws-intent" id="ws-intent" aria-live="polite"></p>
+
+      <!-- Every example has to succeed: a demonstration button that returns
+           nothing teaches a first-time visitor that the tool does not work.
+           The values are raw attribute text: write a newline as &#10;, a
+           double quote as &quot; and braces as &#123; and &#125; (the front
+           matter parser reads "{x:" as a mapping, even inside quotes). -->
+      <div class="row">
+        <button class="act" id="ws-go" type="button">{{ws_ask_button}}</button>
+        <button class="act ghost" type="button" data-ws-example="{{!ws_ex1_value}}">{{ws_ex1_label}}</button>
+        <button class="act ghost" type="button" data-ws-example="{{!ws_ex2_value}}">{{ws_ex2_label}}</button>
+        <button class="act ghost" type="button" data-ws-example="{{!ws_ex3_value}}">{{ws_ex3_label}}</button>
+      </div>
+
+      <div class="ws-answer" id="ws-answer" aria-live="polite">
+        <p class="ws-note">{{ws_answer_note}}</p>
+      </div>
+    </section>
+
+    <!-- Studio: what leaves the page. -->
+    <aside class="ws-col ws-col-studio" aria-labelledby="ws-studio-h">
+      <h2 id="ws-studio-h" class="ws-col-title">{{ws_studio_title}}</h2>
+      <div id="ws-studio"></div>
+    </aside>
+
+  </div>
+</div>
+
+<!-- Prose below the tool, for the visitor deciding whether to trust it
+     and for search engines, which otherwise see a page with no text. -->
+<section class="section" aria-labelledby="ws-about-heading">
+  <div class="container prose">
+    <h2 id="ws-about-heading">{{about_heading}}</h2>
+    {{!content}}
+  </div>
+</section>
+
+<!-- Deferred, in order: an engine runtime first, then the app. Nothing
+     needs the engine until the visitor first acts, so loading it blocking
+     would hold up the first paint for code that may never be called. -->
+{{#if app_script_1}}<script src="{{app_script_1}}" defer></script>{{/if}}
+{{#if app_script_2}}<script src="{{app_script_2}}" defer></script>{{/if}}
+{{#if app_script_3}}<script src="{{app_script_3}}" defer></script>{{/if}}
+{{#if app_script_4}}<script src="{{app_script_4}}" defer></script>{{/if}}
+{{#if app_script_5}}<script src="{{app_script_5}}" defer></script>{{/if}}
+{{/block}}

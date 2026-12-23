@@ -1,0 +1,20 @@
+{
+  "name": "saas",
+  "title": "SaaS",
+  "category": "Marketing",
+  "version": "0.0.1",
+  "description": "Work-platform marketing theme: hero, tabbed platform tour, feature grid and island-enhanced pricing, AAA-gated tokens.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/saas/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "SaaS workspace marketing site",
+  "use_case_fr": "Site marketing d’un espace de travail SaaS",
+  "catalogue_description": "A marketing site for a SaaS product. It has a hero, a tabbed tour, a feature grid and a price table with a monthly and yearly switch.",
+  "catalogue_description_fr": "Un site marketing pour un produit SaaS. Accueil, visite par onglets, grille de fonctions et tableau de prix avec choix mensuel ou annuel.",
+  "display_name": "SaaS"
+}

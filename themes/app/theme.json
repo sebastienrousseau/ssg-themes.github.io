@@ -1,0 +1,30 @@
+{
+  "name": "app",
+  "display_name": "App",
+  "version": "0.0.1",
+  "license": "MIT",
+  "category": "Developer Tools",
+  "description": "Desktop app website theme for a Mac and Windows utility: an HTML app-window hero, features named for jobs, pricing, downloads with requirements, release notes and an FAQ.",
+  "author": "SSG Theme Suite",
+  "origin": "https://example.com",
+  "min_ssg_version": "0.0.56",
+  "homepage": "https://themes.static-site-generator.com/app/",
+  "demosite": "https://themes.static-site-generator.com/app/",
+  "screenshot": "images/screenshot.png",
+  "features": [
+    "dark-mode",
+    "wcag-aaa-tokens",
+    "structured-data",
+    "app-window-hero",
+    "download-band",
+    "release-notes",
+    "faq",
+    "agent-discovery",
+    "print-stylesheet"
+  ],
+  "title": "App",
+  "use_case": "Desktop app download website",
+  "use_case_fr": "Site de téléchargement d’une application de bureau",
+  "catalogue_description": "A site for a Mac and Windows app. The app’s window leads, then one feature per section, a price card, downloads, release notes and answers.",
+  "catalogue_description_fr": "Un site pour une application Mac et Windows. La fenêtre de l’app en tête, puis une fonction par section, une carte de prix, les téléchargements, les nouveautés et une FAQ."
+}

@@ -1,0 +1,61 @@
+{{#extends "base"}}
+{{#block "main"}}
+{{> partials/bike}}
+<article class="page page-buy">
+  <header class="page-head band">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{headline}}</h1>
+    <p class="page-lead">{{lead}}</p>
+  </header>
+  <div class="band buy-grid">
+    <div class="buy-stage">
+      <svg class="bike" viewBox="0 96 1000 524" role="img" aria-label="{{buy_alt}}"><use href="#product-bike" width="1000" height="620" /></svg>
+      <p class="buy-stage-note">{{buy_stage_note}}</p>
+    </div>
+    <!-- Posts to the endpoint in `form_action`; `form_origin` must name its
+         origin or the page policy blocks the POST. No payment is taken. -->
+    <form class="buy-form" action="{{form_action}}" method="post">
+      <fieldset class="opt-group">
+        <legend><span class="step">{{buy_step_model}}</span> <span class="step-hint">{{buy_step_model_hint}}</span></legend>
+        <label class="opt"><input type="radio" name="model" value="aero-r1" id="model-r1" checked /><span class="opt-name">{{buy_m1_name}}</span><span class="opt-desc">{{buy_m1_desc}}</span><span class="opt-price">{{buy_m1_price}}</span></label>
+        <label class="opt"><input type="radio" name="model" value="aero-r1-pro" id="model-pro" /><span class="opt-name">{{buy_m2_name}}</span><span class="opt-desc">{{buy_m2_desc}}</span><span class="opt-price">{{buy_m2_price}}</span></label>
+      </fieldset>
+      <fieldset class="opt-group swatches" id="finish">
+        <legend><span class="step">{{buy_step_finish}}</span> <span class="step-hint">{{buy_step_finish_hint}}</span></legend>
+        <label class="swatch swatch-graphite"><input type="radio" name="finish" value="graphite" checked /><span class="swatch-dot" aria-hidden="true"></span><span class="swatch-name">{{finish_1_name}}</span></label>
+        <label class="swatch swatch-glacier"><input type="radio" name="finish" value="glacier" /><span class="swatch-dot" aria-hidden="true"></span><span class="swatch-name">{{finish_2_name}}</span></label>
+        <label class="swatch swatch-ember"><input type="radio" name="finish" value="ember" /><span class="swatch-dot" aria-hidden="true"></span><span class="swatch-name">{{finish_3_name}}</span></label>
+        <label class="swatch swatch-moss"><input type="radio" name="finish" value="moss" /><span class="swatch-dot" aria-hidden="true"></span><span class="swatch-name">{{finish_4_name}}</span></label>
+      </fieldset>
+      <fieldset class="opt-group sizes" id="size">
+        <legend><span class="step">{{buy_step_size}}</span> <span class="step-hint">{{buy_step_size_hint}}</span></legend>
+        <label class="size"><input type="radio" name="size" value="49" /><span class="size-n">49</span><span class="size-h">{{size_49}}</span></label>
+        <label class="size"><input type="radio" name="size" value="52" /><span class="size-n">52</span><span class="size-h">{{size_52}}</span></label>
+        <label class="size"><input type="radio" name="size" value="54" /><span class="size-n">54</span><span class="size-h">{{size_54}}</span></label>
+        <label class="size"><input type="radio" name="size" value="56" checked /><span class="size-n">56</span><span class="size-h">{{size_56}}</span></label>
+        <label class="size"><input type="radio" name="size" value="58" /><span class="size-n">58</span><span class="size-h">{{size_58}}</span></label>
+        <label class="size"><input type="radio" name="size" value="61" /><span class="size-n">61</span><span class="size-h">{{size_61}}</span></label>
+      </fieldset>
+      <fieldset class="opt-group contact-fields">
+        <legend><span class="step">{{buy_step_contact}}</span> <span class="step-hint">{{buy_step_contact_hint}}</span></legend>
+        <div class="field"><label for="buy-name">{{label_form_name}}</label><input id="buy-name" name="name" type="text" autocomplete="name" required /></div>
+        <div class="field"><label for="buy-email">{{label_form_email}}</label><input id="buy-email" name="email" type="email" autocomplete="email" aria-describedby="buy-email-hint" required /><p class="field-hint" id="buy-email-hint">{{label_form_email_hint}}</p></div>
+      </fieldset>
+      <div class="buy-summary">
+        <p class="summary-total"><span class="summary-label">{{buy_total_label}}</span> <span class="price-r1">{{buy_m1_total}}</span> <span class="price-pro">{{buy_m2_total}}</span></p>
+        <p class="summary-note">{{buy_total_note}}</p>
+        <button class="button button-primary" type="submit">{{cta_primary}}</button>
+      </div>
+    </form>
+  </div>
+  <section class="band buy-info" aria-labelledby="buy-info-heading">
+    <h2 id="buy-info-heading" class="visually-hidden">{{buy_info_heading}}</h2>
+    <div class="eco-grid">
+      <article class="tile"><h3>{{buy_info_1_title}}</h3><p>{{buy_info_1_text}}</p></article>
+      <article class="tile"><h3>{{buy_info_2_title}}</h3><p>{{buy_info_2_text}}</p></article>
+      <article class="tile"><h3>{{buy_info_3_title}}</h3><p>{{buy_info_3_text}}</p></article>
+    </div>
+  </section>
+  {{!content}}
+</article>
+{{/block}}

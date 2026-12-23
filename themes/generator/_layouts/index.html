@@ -1,0 +1,234 @@
+{{#extends "base"}}{{#block "main"}}
+<div id="liveAnnouncement" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+
+<!-- The tool is the hero: it works the moment the page loads, above the
+     fold, with no account. Everything below explains it. -->
+<section class="tool-section" id="generator" aria-labelledby="tool-title">
+  <div class="container tool-intro">
+    <h1 id="tool-title" class="tool-title">{{t_h1}}</h1>
+    <p class="tool-sub">{{t_sub}}</p>
+  </div>
+
+  <div class="container">
+    <div class="tool" id="tool"
+      data-word-one="{{t_js_word}}" data-word-many="{{t_js_words}}"
+      data-char-many="{{t_js_chars}}" data-bits="{{t_js_bits}}"
+      data-possible="{{t_js_possible}}" data-from="{{t_js_from}}"
+      data-copied="{{t_js_copied}}" data-copy-failed="{{t_js_copy_failed}}"
+      data-new-phrase="{{t_js_new_phrase}}" data-new-password="{{t_js_new_password}}"
+      data-weak="{{t_js_weak}}" data-fair="{{t_js_fair}}" data-strong="{{t_js_strong}}" data-very-strong="{{t_js_very_strong}}"
+      data-preset-applied="{{t_js_preset_applied}}" data-decimal="{{t_js_decimal}}" data-group="{{t_js_group}}">
+
+      <div class="tool-main">
+        <fieldset class="segmented" id="modeSwitch">
+          <legend class="visually-hidden">{{t_mode_legend}}</legend>
+          <label class="segment"><input type="radio" name="mode" value="phrase" checked /><span>{{t_mode_phrase}}</span></label>
+          <label class="segment"><input type="radio" name="mode" value="password" /><span>{{t_mode_password}}</span></label>
+        </fieldset>
+
+        <div class="result" role="group" aria-labelledby="resultLabel">
+          <p class="visually-hidden" id="resultLabel">{{t_result_label}}</p>
+          <output class="result-value" id="result" aria-labelledby="resultLabel"><span class="result-fallback">{{t_nojs_result}}</span></output>
+        </div>
+
+        <div class="strength" id="strength">
+          <div class="strength-track" aria-hidden="true"><span class="strength-fill" id="strengthFill"></span></div>
+          <p class="strength-text"><strong id="strengthLabel">{{t_strength_default}}</strong> <span id="strengthDetail">{{t_strength_detail_default}}</span></p>
+        </div>
+
+        <div class="tool-actions">
+          <button class="btn btn-primary" id="btnGenerate" type="button"><span>{{t_generate}}</span></button>
+          <button class="btn btn-secondary" id="btnCopy" type="button" aria-describedby="resultLabel">
+            <svg class="glyph glyph-copy" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.5 8.5L17.5 8.5C18.6 8.5 19.5 9.4 19.5 10.5L19.5 18.5C19.5 19.6 18.6 20.5 17.5 20.5L10.5 20.5C9.4 20.5 8.5 19.6 8.5 18.5L8.5 10.5C8.5 9.4 9.4 8.5 10.5 8.5Z"/><path d="M15.5 8.5L15.5 5.5C15.5 4.4 14.6 3.5 13.5 3.5L6.5 3.5C5.4 3.5 4.5 4.4 4.5 5.5L4.5 13.5C4.5 14.6 5.4 15.5 6.5 15.5L8.5 15.5"/></svg><svg class="glyph glyph-done" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg>
+            <span class="copy-label">{{t_copy}}</span>
+          </button>
+        </div>
+
+        <p class="nojs-note">{{t_nojs_note}} <a href="#dice">{{t_nojs_link}}</a></p>
+      </div>
+
+      <div class="tool-options">
+        <fieldset class="options" id="phraseOptions">
+          <legend class="options-title">{{t_phrase_options}}</legend>
+          <div class="range-field">
+            <div class="range-head">
+              <label for="wordCount">{{t_word_count}}</label>
+              <output for="wordCount" id="wordCountOut">6</output>
+            </div>
+            <input type="range" id="wordCount" min="3" max="12" value="6" />
+          </div>
+          <div class="select-field">
+            <label for="separator">{{t_separator}}</label>
+            <select id="separator">
+              <option value="-">{{t_sep_hyphen}}</option>
+              <option value=" ">{{t_sep_space}}</option>
+              <option value=".">{{t_sep_dot}}</option>
+              <option value="_">{{t_sep_underscore}}</option>
+            </select>
+          </div>
+          <label class="check"><span>{{t_capitalise}}</span><input class="switch" type="checkbox" role="switch" id="capitalise" /></label>
+          <p class="options-note">{{t_phrase_note}}</p>
+        </fieldset>
+
+        <fieldset class="options" id="passwordOptions" hidden>
+          <legend class="options-title">{{t_password_options}}</legend>
+          <div class="range-field">
+            <div class="range-head">
+              <label for="charCount">{{t_length}}</label>
+              <output for="charCount" id="charCountOut">20</output>
+            </div>
+            <input type="range" id="charCount" min="8" max="128" value="20" />
+          </div>
+          <label class="check"><span>{{t_upper}}</span><input class="switch" type="checkbox" role="switch" id="useUpper" checked /></label>
+          <label class="check"><span>{{t_lower}}</span><input class="switch" type="checkbox" role="switch" id="useLower" checked /></label>
+          <label class="check"><span>{{t_digits}}</span><input class="switch" type="checkbox" role="switch" id="useDigits" checked /></label>
+          <label class="check"><span>{{t_symbols}}</span><input class="switch" type="checkbox" role="switch" id="useSymbols" checked /></label>
+          <label class="check"><span>{{t_lookalikes}}</span><input class="switch" type="checkbox" role="switch" id="noLookalikes" /></label>
+        </fieldset>
+      </div>
+    </div>
+
+    <ul class="trust-row">
+      <li><svg class="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg><span>{{t_trust_local}}</span></li>
+      <li><svg class="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg><span>{{t_trust_nothing_sent}}</span></li>
+      <li><svg class="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.5 12A8.5 8.5 0 1 0 20.5 12A8.5 8.5 0 1 0 3.5 12Z"/><path d="M8.2 12.3L10.8 14.8L15.8 9.5"/></svg><span>{{t_trust_no_account}}</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- How it works: the method, one claim per tile, each backed by the
+     real code, sum or dice table it describes. -->
+<section class="band" id="method" aria-labelledby="method-title">
+  <div class="container">
+    <header class="band-head">
+      <p class="eyebrow">{{t_method_eyebrow}}</p>
+      <h2 id="method-title">{{t_method_h2}}</h2>
+      <p class="band-lead">{{t_method_lead}}</p>
+    </header>
+
+    <div class="bento">
+      <article class="tile tile-wide reveal">
+        <div class="tile-copy">
+          <h3>{{t_m1_h3}}</h3>
+          <p>{{!t_m1_p}}</p>
+        </div>
+        <figure class="code-figure"><pre class="code-panel" tabindex="0"><code><span class="c-k">const</span> pick = <span class="c-k">new</span> Uint32Array(<span class="c-n">1</span>);
+crypto.getRandomValues(pick);
+<span class="c-c">// {{t_m1_code_comment}}</span></code></pre><figcaption>{{t_m1_code_label}}</figcaption></figure>
+      </article>
+
+      <article class="tile reveal">
+        <h3>{{t_m2_h3}}</h3>
+        <p>{{t_m2_p}}</p>
+      </article>
+
+      <article class="tile reveal">
+        <h3>{{t_m3_h3}}</h3>
+        <p>{{t_m3_p}}</p>
+        <p class="formula">{{!t_m3_formula}}</p>
+      </article>
+
+      <article class="tile tile-wide reveal" id="dice">
+        <div class="tile-copy">
+          <h3>{{t_m4_h3}}</h3>
+          <p>{{!t_m4_p}}</p>
+        </div>
+        <figure class="dice-panel">
+          <div class="dice-row" aria-hidden="true">
+            <span class="die">5</span><span class="die">2</span><span class="die">3</span><span class="die">1</span><span class="die">4</span>
+          </div>
+          <figcaption>{{!t_m4_caption}}</figcaption>
+        </figure>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Privacy: what happens to a secret, said plainly. -->
+<section class="band band-soft" id="privacy" aria-labelledby="privacy-title">
+  <div class="container privacy-grid">
+    <header class="band-head band-head-left">
+      <p class="eyebrow">{{t_privacy_eyebrow}}</p>
+      <h2 id="privacy-title">{{t_privacy_h2}}</h2>
+      <p class="band-lead">{{t_privacy_lead}}</p>
+    </header>
+    <ul class="privacy-list">
+      <li class="reveal"><h3>{{t_p1_h3}}</h3><p>{{t_p1_p}}</p></li>
+      <li class="reveal"><h3>{{t_p2_h3}}</h3><p>{{t_p2_p}}</p></li>
+      <li class="reveal"><h3>{{t_p3_h3}}</h3><p>{{t_p3_p}}</p></li>
+      <li class="reveal"><h3>{{t_p4_h3}}</h3><p>{{t_p4_p}}</p></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Related uses: presets that set the generator for a job. -->
+<section class="band" id="uses" aria-labelledby="uses-title">
+  <div class="container">
+    <header class="band-head">
+      <p class="eyebrow">{{t_uses_eyebrow}}</p>
+      <h2 id="uses-title">{{t_uses_h2}}</h2>
+      <p class="band-lead">{{t_uses_lead}}</p>
+    </header>
+    <div class="uses-grid">
+      <article class="use reveal">
+        <span class="use-icon"><svg class="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7.7 10.5L16.3 10.5C17.52 10.5 18.5 11.48 18.5 12.7L18.5 17.3C18.5 18.52 17.52 19.5 16.3 19.5L7.7 19.5C6.48 19.5 5.5 18.52 5.5 17.3L5.5 12.7C5.5 11.48 6.48 10.5 7.7 10.5Z"/><path d="M8.5 10.5L8.5 8C8.5 6.07 10.07 4.5 12 4.5C13.93 4.5 15.5 6.07 15.5 8L15.5 10.5"/></svg></span>
+        <h3>{{t_u1_h3}}</h3>
+        <p>{{t_u1_p}}</p>
+        <p class="use-spec">{{t_u1_spec}}</p>
+        <button class="btn btn-ghost preset" type="button" data-mode="phrase" data-words="6" data-sep="-" data-cap="false">{{t_use_preset}}<span class="visually-hidden">: {{t_u1_h3}}</span></button>
+      </article>
+      <article class="use reveal">
+        <span class="use-icon"><svg class="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8.5 8.5C8.5 10.43 10.07 12 12 12C13.93 12 15.5 10.43 15.5 8.5C15.5 6.57 13.93 5 12 5C10.07 5 8.5 6.57 8.5 8.5Z"/><path d="M5.5 19.5C5.5 15.6 8.4 13 12 13C15.6 13 18.5 15.6 18.5 19.5Z"/></svg></span>
+        <h3>{{t_u2_h3}}</h3>
+        <p>{{t_u2_p}}</p>
+        <p class="use-spec">{{t_u2_spec}}</p>
+        <button class="btn btn-ghost preset" type="button" data-mode="phrase" data-words="5" data-sep=" " data-cap="false">{{t_use_preset}}<span class="visually-hidden">: {{t_u2_h3}}</span></button>
+      </article>
+      <article class="use reveal">
+        <span class="use-icon"><svg class="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 8.5A4.5 4.5 0 1 0 13 8.5A4.5 4.5 0 1 0 4 8.5Z"/><path d="M11.7 11.7L19.5 19.5"/><path d="M16.4 16.4L14.4 18.4M18.6 18.6L17.2 20"/><g fill="currentColor" stroke="none"><path d="M6.3 7.5A1.2 1.2 0 1 0 8.7 7.5A1.2 1.2 0 1 0 6.3 7.5Z"/></g></svg></span>
+        <h3>{{t_u3_h3}}</h3>
+        <p>{{t_u3_p}}</p>
+        <p class="use-spec">{{t_u3_spec}}</p>
+        <button class="btn btn-ghost preset" type="button" data-mode="phrase" data-words="5" data-sep="-" data-cap="true">{{t_use_preset}}<span class="visually-hidden">: {{t_u3_h3}}</span></button>
+      </article>
+      <article class="use reveal">
+        <span class="use-icon"><svg class="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9.5 6L3.8 12L9.5 18"/><path d="M14.5 6L20.2 12L14.5 18"/></svg></span>
+        <h3>{{t_u4_h3}}</h3>
+        <p>{{t_u4_p}}</p>
+        <p class="use-spec">{{t_u4_spec}}</p>
+        <button class="btn btn-ghost preset" type="button" data-mode="password" data-length="32" data-upper="true" data-lower="true" data-digits="true" data-symbols="false">{{t_use_preset}}<span class="visually-hidden">: {{t_u4_h3}}</span></button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ: native disclosure, so every answer opens without JavaScript. -->
+<section class="faq band band-soft" id="faq" aria-labelledby="faq-title">
+  <div class="container narrow">
+    <header class="band-head">
+      <p class="eyebrow">{{t_faq_eyebrow}}</p>
+      <h2 id="faq-title" class="faq-title">{{t_faq_h2}}</h2>
+    </header>
+    <div class="faq-list">
+      <details class="faq-item"><summary>{{t_q1}}</summary><div class="faq-answer"><p>{{!t_a1}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q2}}</summary><div class="faq-answer"><p>{{!t_a2}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q3}}</summary><div class="faq-answer"><p>{{!t_a3}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q4}}</summary><div class="faq-answer"><p>{{!t_a4}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q5}}</summary><div class="faq-answer"><p>{{!t_a5}}</p></div></details>
+      <details class="faq-item"><summary>{{t_q6}}</summary><div class="faq-answer"><p>{{!t_a6}}</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- Closing: repeat the one primary action. -->
+<section class="band closing" aria-labelledby="closing-title">
+  <div class="container narrow">
+    <h2 id="closing-title">{{t_close_h2}}</h2>
+    <p class="band-lead">{{t_close_lead}}</p>
+    <div class="closing-actions">
+      <a class="btn btn-primary" href="#generator">{{t_close_cta}}</a>
+      {{#if repo_url}}<a class="btn btn-secondary" href="{{repo_url}}" rel="noopener noreferrer">{{t_close_source}}</a>{{/if}}
+    </div>
+  </div>
+</section>
+{{/block}}

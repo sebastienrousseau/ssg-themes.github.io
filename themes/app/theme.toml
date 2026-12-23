@@ -1,0 +1,19 @@
+name = "App"
+license = "MIT"
+licenselink = "https://opensource.org/license/mit"
+description = "Desktop app website theme for a Mac and Windows utility: an HTML app-window hero, features named for jobs, pricing, downloads with requirements, release notes and an FAQ."
+homepage = "https://themes.static-site-generator.com/app/"
+demosite = "https://themes.static-site-generator.com/app/"
+tags = ["desktop-app", "landing-page", "download-page", "product", "mac", "windows", "accessible", "responsive"]
+features = ["dark mode", "WCAG AAA tokens", "structured data", "app window hero", "download band", "release notes", "faq", "agent discovery", "print stylesheet"]
+min_version = "0.0.56"
+
+# Sample host only: downloads, purchase, form and update links use example.com placeholders.
+origin = "https://example.com"
+allowed_origins = [
+  "example.com",  # sample links, contact form and addresses
+]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

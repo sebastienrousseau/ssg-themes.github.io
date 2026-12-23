@@ -2,11 +2,11 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
 //
 // Packs and verifies the Diceware wordlist that the password-generator
-// themes (passphrase and cipher) ship inside themes/<theme>/_layouts/main.js.
+// theme (generator) ships inside themes/<theme>/_layouts/main.js.
 //
 //   node scripts/diceware-wordlist.mjs                  verify every theme (used by `make check`)
-//   node scripts/diceware-wordlist.mjs cipher           verify one theme
-//   node scripts/diceware-wordlist.mjs --write cipher   re-pack one theme from its source list
+//   node scripts/diceware-wordlist.mjs generator       verify one theme
+//   node scripts/diceware-wordlist.mjs --write generator re-pack one theme from its source list
 //
 // Each theme's source of truth is themes/<theme>/wordlist/eff_large_wordlist.txt,
 // one word per line. main.js carries it as WORDS_PACKED, an arithmetic-coded
@@ -24,7 +24,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const THEMES = ["passphrase", "cipher"];
+const THEMES = ["generator"];
 const mainJs = (theme) => join(ROOT, `themes/${theme}/_layouts/main.js`);
 const sourceList = (theme) => join(ROOT, `themes/${theme}/wordlist/eff_large_wordlist.txt`);
 const START = "/* wordlist-codec:start";

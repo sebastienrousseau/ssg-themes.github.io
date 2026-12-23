@@ -1,0 +1,21 @@
+{
+  "name": "platform",
+  "title": "Platform",
+  "display_name": "Platform",
+  "category": "Developer Tools",
+  "tier": "site",
+  "version": "0.0.1",
+  "description": "A company home with a family of products: a hero with the company mark, product cards and a family table, a long product page with a scored readout, comparison and FAQ, and documentation pages, on one strict Content-Security-Policy. Every name, logo and link comes from front matter.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/platform/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Developer platform evidence site",
+  "use_case_fr": "Site d’une plateforme pour développeurs",
+  "catalogue_description": "A site for a company with a family of products. The home page has product cards and a family table, then a long product page with a score, and docs.",
+  "catalogue_description_fr": "Un site pour une entreprise et sa famille de produits. Cartes et tableau des produits sur l’accueil, longue page produit avec score, et documentation."
+}

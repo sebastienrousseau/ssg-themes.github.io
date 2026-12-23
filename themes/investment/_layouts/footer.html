@@ -1,0 +1,40 @@
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <span class="brand footer-brand"><span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4.5V20H20"/><path d="M7.5 15.5L11 11.5L13.8 14L19 8"/><path d="M15 8L19 8L19 12"/></svg></span><span>{{name}}</span></span>
+        <p>{{footer_note}}</p>
+      </div>
+      <div>
+        <h2>{{label_firm}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}#approach">{{nav_approach}}</a></li>
+          <li><a href="{{locale_path}}#sectors">{{nav_sectors}}</a></li>
+          <li><a href="{{locale_path}}#portfolio">{{nav_portfolio}}</a></li>
+          <li><a href="{{locale_path}}#team">{{nav_team}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{label_read}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}#insights">{{nav_insights}}</a></li>
+          <li><a href="{{locale_path}}#responsible">{{nav_responsible_long}}</a></li>
+          <li><a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{label_start}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a></li>
+          <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+          <li><a href="{{locale_path}}{{slug_legal}}/">{{nav_legal}}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <h2>{{label_legal_heading}}</h2>
+      <p>{{legal_notice}}</p>
+      <p class="fine-print footer-credit">© {{copyright_year}} {{name}}. {{label_demo_content}} <a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}/{{else}}made-with-static-site-generator/{{/if}}">{{#if foot_made_with}}{{foot_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+    </div>
+  </div>
+</footer>

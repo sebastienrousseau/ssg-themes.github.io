@@ -1,0 +1,73 @@
+{{#extends "base"}}
+{{#block "main"}}
+<article class="section">
+  <div class="container stack">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{headline}}</h1>
+    <p class="lead">{{lead}}</p>
+
+    <!--
+      The table is the complete, correct answer without JavaScript: it shows
+      monthly pricing, and every figure is real markup rather than a value a
+      script has to supply. The island only adds the control that switches
+      to annual, so no control is ever rendered that cannot work.
+
+      `.table-wrap` is what the generator's reflow pass would add anyway;
+      declaring it here means the scroll container is focusable from the
+      first render rather than after a post-process.
+    -->
+    <ssg-island component="pricing-toggle" hydrate="visible" props='{"saving":"{{kin_pricing_saving}}"}'>
+      <div class="table-wrap" role="region" aria-label="{{kin_pricing_region}}" tabindex="0">
+        <table data-pricing-table data-period="monthly">
+          <caption class="visually-hidden">
+            {{kin_pricing_caption}}
+          </caption>
+          <thead>
+            <tr>
+              <th scope="col">{{kin_col_plan}}</th>
+              <th scope="col">{{kin_col_price}}</th>
+              <th scope="col">{{kin_col_workspaces}}</th>
+              <th scope="col">{{kin_col_members}}</th>
+              <th scope="col">{{kin_col_support}}</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">{{kin_plan_free}}</th>
+              <td data-monthly="{{kin_plan_free_price}}" data-annual="{{kin_plan_free_price}}">
+                <span data-amount>{{kin_plan_free_price}}</span>
+                <span data-suffix class="hint"></span>
+              </td>
+              <td>1</td>
+              <td>3</td>
+              <td>{{kin_support_community}}</td>
+            </tr>
+            <tr>
+              <th scope="row">Team</th>
+              <td data-monthly="£12" data-annual="£10">
+                <span data-amount>£12</span>
+                <span data-suffix class="hint">{{kin_per_user_month}}</span>
+              </td>
+              <td>10</td>
+              <td>50</td>
+              <td>{{kin_support_email}}</td>
+            </tr>
+            <tr>
+              <th scope="row">Scale</th>
+              <td data-monthly="£24" data-annual="£20">
+                <span data-amount>£24</span>
+                <span data-suffix class="hint">{{kin_per_user_month}}</span>
+              </td>
+              <td>{{kin_unlimited}}</td>
+              <td>{{kin_unlimited}}</td>
+              <td>{{kin_support_named}}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </ssg-island>
+
+    <div class="prose">{{!content}}</div>
+  </div>
+</article>
+{{/block}}

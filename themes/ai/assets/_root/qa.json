@@ -1,0 +1,124 @@
+{
+  "pairs": [
+    {
+      "q": "What is AI?",
+      "a": "AI is a static documentation theme with responsive pages, search, light and dark modes, and an optional assistant endpoint.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Where can I download AI?",
+      "a": "Download the ZIP or tar.gz archive from getting started, or browse the theme source.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Does AI include an AI assistant application?",
+      "a": "No. AI provides the documentation interface. You can connect your own server if you want generated answers.",
+      "src": "/faq/"
+    },
+    {
+      "q": "How do I change the brand and navigation?",
+      "a": "Edit the shared chrome configuration and sidebar, then sync those values into your content pages. The configuration guide explains where to start.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Can visitors search without an AI model?",
+      "a": "Yes. The search and question panel can use local documentation indexes in the browser without a model endpoint.",
+      "src": "/faq/"
+    },
+    {
+      "q": "How do I update the search index?",
+      "a": "Follow the search update steps after editing content, then publish the updated JSON files.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Can I connect my own AI service?",
+      "a": "Yes. Configure a same-origin assistant endpoint. Your server must handle model access and protect any credentials. Follow the local endpoint test to try the request path.",
+      "src": "/faq/"
+    },
+    {
+      "q": "What happens if the assistant endpoint is unavailable?",
+      "a": "The question panel explains that the service is unavailable and shows results from the local documentation index.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Are questions sent to a server?",
+      "a": "Without an assistant endpoint, the question matching and documentation search run in the browser. When an endpoint is configured, questions are sent to that endpoint.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Where should I store model API keys?",
+      "a": "Keep credentials on your server. Do not place API keys in page content, front matter or browser code.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Which languages are included?",
+      "a": "The theme includes English and French pages and interface labels. You can adapt the content and navigation for your own languages.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Does AI support dark mode?",
+      "a": "Yes. Readers can choose light or dark mode, or follow their device setting.",
+      "src": "/faq/"
+    },
+    {
+      "q": "Qu’est-ce qu’AI ?",
+      "a": "AI est un thème de documentation statique avec des pages adaptatives, une recherche, des modes clair et sombre et un service d’assistant facultatif.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Où télécharger AI ?",
+      "a": "Les archives ZIP et tar.gz sont accessibles depuis les premiers pas.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "AI comprend-il une application d’assistant IA ?",
+      "a": "Non. Le thème fournit l’interface documentaire. Vous pouvez connecter votre propre serveur pour générer des réponses.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Comment modifier l’identité et la navigation ?",
+      "a": "Modifiez la configuration partagée et la barre latérale, puis synchronisez-les avec les pages.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "La recherche fonctionne-t-elle sans modèle IA ?",
+      "a": "Oui. La recherche et les questions peuvent utiliser des index locaux dans le navigateur.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Comment actualiser la recherche ?",
+      "a": "Suivez les étapes de mise à jour de la recherche après toute modification, puis publiez les fichiers JSON.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Puis-je connecter mon propre service IA ?",
+      "a": "Oui. Configurez une URL de même origine. Votre serveur gère le modèle et protège les clés. Suivez le test du service local pour essayer le parcours.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Que se passe-t-il si le service est indisponible ?",
+      "a": "Le panneau le signale et affiche les résultats de la recherche documentaire locale.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Les questions sont-elles envoyées à un serveur ?",
+      "a": "Sans service configuré, la recherche et les questions sont traitées dans le navigateur. Sinon, les questions sont envoyées au service configuré.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Où conserver les clés API ?",
+      "a": "Conservez-les sur votre serveur, jamais dans le contenu, les métadonnées ou le code du navigateur.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Quelles langues sont incluses ?",
+      "a": "Le thème comprend des pages et des libellés en anglais et en français.",
+      "src": "/fr/faq/"
+    },
+    {
+      "q": "Le mode sombre est-il disponible ?",
+      "a": "Oui. Le lecteur peut choisir le mode clair, le mode sombre ou le réglage de son appareil.",
+      "src": "/fr/faq/"
+    }
+  ]
+}

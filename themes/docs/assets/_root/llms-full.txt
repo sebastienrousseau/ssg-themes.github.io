@@ -1,0 +1,821 @@
+# Docs
+
+> A documentation theme for SSG: API reference, SDK guides and app manuals with built-in semantic search and answers cited from your pages.
+
+# Install the Docs theme
+
+> Copy the theme into your site, build its search index and run the generator. No package manager, bundler or server is involved.
+
+## Requirements
+
+The theme needs the `ssg` binary, version 0.0.56 or newer, and nothing else: no Node toolchain, no bundler and no package manager step. It is Markdown, HTML templates, one stylesheet and two small scripts.
+
+```bash
+ssg --version
+```
+
+## Add the theme
+
+Copy the `docs` directory into your site's `themes/` directory:
+
+**Linux and macOS**
+
+```bash
+cp -r themes/docs /path/to/your-site/themes/
+```
+
+**Windows**
+
+```powershell
+Copy-Item -Recurse themes\docs C:\path\to\your-site\themes\
+```
+
+The theme brings its own `ssg.toml`. Point it at your content and output with three keys:
+
+| Key | What it does |
+| --- | --- |
+| `content_dir` | Where your Markdown lives |
+| `template_dir` | The theme's `_layouts` directory |
+| `output_dir` | Where the built site is written |
+
+## Build the search index
+
+Search and Ask the docs read a static index that the theme's own script builds from your Markdown. Run it whenever a page changes, then commit what it writes:
+
+```bash
+python3 themes/docs/tools/build_search.py
+```
+
+The script needs Python 3.11 or newer and its standard library only. It writes one index per language, a Markdown copy of every page, `llms.txt`, `llms-full.txt` and the related-pages links at the foot of each page.
+
+## Build the site
+
+Run the generator against the theme's configuration:
+
+```bash
+ssg build -f themes/docs/ssg.toml
+```
+
+**Note:** The output is a static site with no server code. Reading it needs no JavaScript; scripts add search, answers, code tabs, copy buttons and the colour-scheme control.
+
+Next, the [API quickstart](/docs/quickstart/) shows how a product's first request reads in this theme. To set your own labels and languages, go to [Configure the theme](/docs/configuration/).
+
+# Make your first API request
+
+> Get a test key, send one request and read the response in under five minutes.
+
+**Sample product:** The Docs API on this page is fictional. It shows how a quickstart reads in this theme; no request here reaches a real service.
+
+## Get a test key
+
+Every request carries a secret key. Test keys start with `dk_test_` and only touch test data, so you can try every endpoint without publishing anything. Keep the key in an environment variable rather than in code:
+
+```bash
+export DOCS_API_KEY="dk_test_51Hc8sample"
+```
+
+## Make your first request
+
+List the pages in your documentation. The API answers in JSON over HTTPS at `https://api.example.com/v1`:
+
+**cURL**
+
+```bash
+curl https://api.example.com/v1/pages?limit=2 \
+  -H "Authorization: Bearer $DOCS_API_KEY"
+```
+
+**JavaScript**
+
+```js
+import { Docs } from "docs-client";
+
+const docs = new Docs(process.env.DOCS_API_KEY);
+const pages = await docs.pages.list({ limit: 2 });
+```
+
+**Python**
+
+```python
+from docs_client import Docs
+
+docs = Docs(os.environ["DOCS_API_KEY"])
+pages = docs.pages.list(limit=2)
+```
+
+## Read the response
+
+A list always has the same shape: the items in `data`, and `has_more` when another page of results follows.
+
+```json
+{
+  "object": "list",
+  "data": [
+    { "slug": "installation", "title": "Install the theme", "locale": "en" },
+    { "slug": "quickstart", "title": "API quickstart", "locale": "en" }
+  ],
+  "has_more": true
+}
+```
+
+## Next steps
+
+- [Authenticate requests](/docs/authentication/) explains live keys, rotation and the errors a bad key returns.
+- The [API reference](/docs/api/) lists every endpoint with its parameters, a request and the JSON it returns.
+- The [JavaScript and Python libraries](/docs/sdks/) wrap the same calls with retries and typed responses.
+
+# Configure the theme
+
+> Labels, languages, colour and proportions are each set in one place, so a change never means editing a template.
+
+## Front matter
+
+No layout holds a hard-coded sentence. Navigation labels, button text, breadcrumb names and search prompts are all front-matter keys. So is the word "Copy" on code blocks. Translating the theme never means editing HTML.
+
+```yaml
+nav_start: "Get started"
+label_toc: "On this page"
+search_placeholder: "Search or ask a question"
+```
+
+**Caution:** `content/content.schema.toml` marks each key every page needs as required, and `ssg` names it if it is missing. Any other key a page leaves out renders empty; it does not fall back to English. Check new pages against the [front-matter reference](/docs/reference/).
+
+## Side navigation
+
+The side navigation follows the Diataxis split: Get started, Guides, Concepts, then the reference areas for the API, the SDKs and libraries, and the apps. Each link has a `cur_` key. The page it names sets that key to ` aria-current="page"`. That highlights the link and tells screen readers where they are.
+
+## Adding a language
+
+Declare the locale in `ssg.toml`:
+
+```toml
+[i18n]
+default_locale = "en"
+locales = ["en", "fr", "de"]
+url_prefix = "sub_path"
+```
+
+Then add `content/de/` with one file per page. Pages that share a `translation_key` are translations of each other; the build uses that key to write the `hreflang` links. Search builds one index per language, so a German reader searches German pages.
+
+## Colour tokens
+
+The theme declares each colour once, as a custom property, and uses it nowhere else:
+
+```css
+--ink: #1d1d1f;      /* body text       */
+--ink-soft: #3a3a3c; /* secondary text  */
+--accent: #4a2fbd;   /* links, buttons  */
+--surface: #f5f5f7;  /* tiles and code  */
+```
+
+CI checks every pair, so a token that fails contrast fails the build. See [Accessibility](/docs/accessibility/) for the thresholds.
+
+## Proportions
+
+Spacing, type and widths all derive from the golden ratio, 1.618.
+
+Spacing steps are 0.382, 0.618, 1, 1.618, 2.618, 4.236 and 6.854 rem. Type steps multiply by the square root of 1.618. The page width is the reading measure times 1.618. Change `--measure` and the rest of the layout follows.
+
+# Authenticate requests
+
+> Send a bearer key with every request, keep test and live keys apart, and rotate keys without downtime.
+
+**Sample product:** The Docs API and its keys are fictional. This guide shows how an authentication page reads in this theme.
+
+## Send the key
+
+Authenticate every request with a bearer key in the `Authorization` header. Requests without a key, or with a key in the query string, are refused.
+
+```bash
+curl https://api.example.com/v1/pages \
+  -H "Authorization: Bearer $DOCS_API_KEY"
+```
+
+## Test and live keys
+
+| Prefix | Reaches | Use it for |
+| --- | --- | --- |
+| `dk_test_` | Test data only | Development, CI and trying the API |
+| `dk_live_` | Your published documentation | Production publishing jobs |
+
+A test key can never change a live page, so a mistake in a script cannot reach your readers.
+
+## Rotate a key
+
+Create the new key, deploy it, then revoke the old one. Both keys work during the overlap, so a rotation needs no downtime. Revoked keys stop working within one minute.
+
+## Errors
+
+A missing, malformed or revoked key returns `401` with an error object. A valid key without permission for the page returns `403`.
+
+```json
+{
+  "error": {
+    "type": "authentication_error",
+    "code": "key_revoked",
+    "message": "This API key was revoked. Create a new key and retry."
+  }
+}
+```
+
+## Rate limits
+
+Each key may make 100 requests a minute. Every response carries `RateLimit-Remaining`; a request over the limit returns `429` with a `Retry-After` header in seconds.
+
+# How search and answers work
+
+> Search reads questions in plain words and ranks heading sections in the browser. Ask the docs answers by quoting those sections, each with its source.
+
+## What search reads
+
+Search covers every heading section of every page in the reader's language.
+The theme's build script splits each page at its `##` and `###` headings. A
+result then opens the section that answers the question, not just the page
+that holds it. The index is a static JSON file served with the site, and no
+query leaves the browser.
+
+## How results are ranked
+
+Search scores each section with BM25, the ranking method most search
+engines start from. A match in a page title or a section heading counts for
+more than one in body text. Before scoring, the query goes through four
+steps:
+
+1. **Stems:** search cuts words down to their stem, so "authenticating",
+   "authenticated" and "authentication" meet.
+2. **Common words:** it drops words like "how do I", so they do not drown
+   out the words that matter.
+3. **Synonyms:** it adds words from a short developer vocabulary. A
+   question about tokens also finds the page about keys, and one about setup
+   finds the install guide.
+4. **Related words:** the build script learns word vectors from your own
+   pages. Words that often share a section end up close together. Each
+   word's nearest neighbours join the query, at a lower weight.
+
+A misspelt word may match nothing. Search then picks the closest word in
+the index by the letter triples they share. A word with one letter missing
+or swapped still finds the page that spells it right.
+
+## How Ask the docs answers
+
+Type a question, or choose Ask the docs, and the panel builds an answer from
+the docs themselves. It takes the best sections and picks the sentences
+closest in meaning to the question. It prints them with a numbered link to
+each source section.
+
+**Note:** The panel quotes answers; it does not write them. No language model runs and nothing goes to a server, so an answer can only say what a page already says. When no section matches well enough, the panel says so and lists the closest pages instead.
+
+## Agents and copy as Markdown
+
+Every documentation page has Copy page and View as Markdown. Both serve a
+plain Markdown copy of the page, written by the same build script.
+
+The site
+root holds `llms.txt`, a short index of every page that follows the
+llms.txt proposal. It also holds `llms-full.txt`, with every page in reading
+order. An assistant can read the whole documentation in one request.
+
+## Keyboard
+
+| Key | Action |
+| --- | --- |
+| `/` or `Ctrl K` (`⌘ K` on a Mac) | Focus the search field from anywhere |
+| `↑` and `↓` | Move through results |
+| `Enter` | Open the selected section |
+| `Esc` | Close the results, then leave the field |
+
+## Questions
+
+### Does search send my query anywhere?
+
+No. The index is a file on the same site. The browser loads it the first time you use the search field and runs the matching itself.
+
+### Does Ask the docs use a language model?
+
+No. It selects and quotes sentences from the documentation and cites each one. It cannot invent a step that no page describes.
+
+### How large is the index?
+
+This demo's English index is about 65 KB, or 21 KB compressed. It loads only the first time you use the search field. The build script prints each index's size, so you see the cost as the documentation grows.
+
+### Does it work without JavaScript?
+
+The pages, navigation, contents list and code all work without scripts. Search and answers need JavaScript, so the theme hides the search field when scripts are off.
+
+# Accessibility statement
+
+> The theme meets every WCAG 2.2 AAA criterion a theme can decide on its own. A gate in the repository checks each claim below. Where a criterion depends on your words, this page says so.
+
+## Conformance
+
+The theme targets **WCAG 2.2 level AAA**. It meets every AAA success
+criterion that a theme can decide, and a gate checks each one.
+
+Some criteria have **no AAA level at all**. Reflow, text spacing, focus
+visibility and language of parts are among them. For those, AA or A is the
+top of the scale.
+
+The second table lists them on their own, so "AA" does
+not read as a gap. Where the theme could beat the threshold, it does.
+
+### Met at AAA
+
+| Criterion | How the theme meets it |
+| --- | --- |
+| 1.4.6 Contrast (Enhanced) | Every text token pair is at least 7:1 in both colour schemes |
+| 1.4.8 Visual Presentation | Paragraphs capped at 70ch, under 80 characters; 1.618 line height, paragraph spacing above 1.5x that, text never justified, and a colour scheme the reader chooses |
+| 1.4.9 Images of Text (No Exception) | There are none. Every heading, label and control is live text |
+| 2.1.3 Keyboard (No Exception) | Every control is a native link or button; nothing requires a pointer |
+| 2.2.3 No Timing | Nothing expires, moves on, or refreshes |
+| 2.3.2 Three Flashes | Nothing flashes |
+| 2.3.3 Animation from Interactions | The one motion, cards rising into place, is off under `prefers-reduced-motion` |
+| 2.4.8 Location | Breadcrumbs on every documentation page, plus `aria-current` on the current item |
+| 2.4.10 Section Headings | Every section is introduced by a real heading, in order, with no level skipped |
+| 2.4.12 Focus Not Obscured (Enhanced) | No part of a focus ring is covered, hit-tested at every focus stop the gate reaches |
+| 2.4.13 Focus Appearance | A 3px ring at a 2px offset, above 4.5:1 against both the component and its background |
+| 2.5.5 Target Size (Enhanced) | Every link, button and control is at least 44 by 44 pixels |
+| 2.5.6 Concurrent Input Mechanisms | Keyboard, pointer and touch all work at once; none is switched off |
+| 3.2.5 Change on Request | Nothing navigates, opens or reloads on its own; search results open only on Enter or a click |
+
+### Criteria with no AAA level, met at the highest defined
+
+| Criterion | Highest level | How the theme meets it |
+| --- | --- | --- |
+| 1.4.10 Reflow | AA | One column at 320px and at 400% zoom, with no horizontal scrolling |
+| 1.4.11 Non-text Contrast | AA | **4.5:1** for focus rings and control borders, where the criterion asks 3:1 |
+| 1.4.12 Text Spacing | AA | Survives the reader overriding line, word, letter and paragraph spacing |
+| 2.4.7 Focus Visible | AA | Focus is restyled, never removed |
+| 2.4.11 Focus Not Obscured (Minimum) | AA | Met at the Enhanced level above, which subsumes it |
+| 2.4.1 Bypass Blocks | A | A skip link, and landmarks on every region |
+| 3.1.2 Language of Parts | AA | Each language link carries its own `lang` and `hreflang` |
+
+The search field is a combobox. Screen readers hear the number of
+results, `aria-activedescendant` marks the selected one, and each answer
+cites its sources as plain links.
+
+The current page in a navigation list carries `aria-current`, so colour is
+never the only signal (1.4.1 Use of Colour).
+
+## How it is measured
+
+Nobody judges contrast by eye here, or anything else. Two checks run on the
+built site, in both colour schemes:
+
+- `make check-contrast` checks every token pair, light and dark.
+- `make check-aaa` checks rendered contrast, target size, reflow and focus in a real browser.
+
+`check-contrast` reads the stylesheet and works out the ratio for every
+pair the theme draws. `check-aaa` goes further. A token can pass on its own
+and still land on a background it was never paired with. So the check reads
+the colour of each run of text as the browser drew it.
+
+It also measures every target and resizes every page across many screen
+widths, to prove nothing scrolls sideways. Then it tabs through every page
+at several widths and tests each focus ring.
+
+The focus test asks the browser what sits on top at each point, rather than
+comparing boxes. The two methods disagree: the skip link overlaps the
+masthead on purpose and stays in full view on top of it. Only the browser
+can tell which element a click would reach.
+
+Any failure stops the build. The message names the page, the screen width,
+the element and the measure it missed.
+
+## What the theme cannot decide
+
+A theme can promise how a page looks. It cannot promise what WCAG asks of
+the words inside it. Claiming that would be the kind of empty promise this
+page exists to avoid.
+
+- **3.1.5 Reading Level (AAA)** depends on your prose, not the template.
+- **2.4.9 Link Purpose, Link Only (AAA)** depends on your link text. The
+  theme's own menus name the page ("Configuration", not "read more"). Your
+  content is yours.
+- **3.1.3 Unusual Words** and **3.1.4 Abbreviations (AAA)** ask for
+  glossaries and expansions. Only an author can write those.
+- **1.2.x Media alternatives** apply only if you add audio or video. The
+  theme ships none.
+- **Image alternative text** is yours to write. The theme's own logo is
+  decorative and hidden from screen readers, because the brand name follows
+  it as text.
+
+If this page does not list a criterion, treat it as unchecked, not as met.
+
+# API reference
+
+> Five endpoints for pages and search, each with its parameters beside the request and the response.
+
+**Sample product:** The Docs API is fictional and no request on this page reaches a real service. The layout is what your own reference gets: each endpoint's parameters beside its request and response.
+
+All endpoints live under `https://api.example.com/v1`, take and return JSON, and need a [bearer key](/docs/authentication/).
+
+- [GET `/v1/pages`](#list-pages)
+- [GET `/v1/pages/{slug}`](#retrieve-a-page)
+- [PUT `/v1/pages/{slug}`](#publish-a-page)
+- [DELETE `/v1/pages/{slug}`](#delete-a-page)
+- [GET `/v1/search`](#search-sections)
+
+## List pages
+
+GET `/v1/pages`
+
+Returns pages newest first, one page of results at a time.
+
+### Query parameters
+
+- `locale` (string): Only pages in this language, such as `en` or `fr`.
+- `limit` (integer): How many pages to return, from 1 to 100. Defaults to 20.
+- `starting_after` (string): A page slug; results start after it. Use the last slug of the previous list.
+
+**Request**
+
+```bash
+curl "https://api.example.com/v1/pages?locale=en&limit=2" \
+  -H "Authorization: Bearer $DOCS_API_KEY"
+```
+
+**Response**
+
+```json
+{
+  "object": "list",
+  "data": [
+    { "slug": "installation", "title": "Install the theme" },
+    { "slug": "quickstart", "title": "API quickstart" }
+  ],
+  "has_more": true
+}
+```
+
+## Retrieve a page
+
+GET `/v1/pages/{slug}`
+
+Returns one page with its body as Markdown or HTML.
+
+### Parameters
+
+- `slug` (string) (required): The page's slug, in the path.
+- `format` (string): `markdown` or `html`. Defaults to `markdown`.
+
+**Request**
+
+```bash
+curl https://api.example.com/v1/pages/quickstart \
+  -H "Authorization: Bearer $DOCS_API_KEY"
+```
+
+**Response**
+
+```json
+{
+  "object": "page",
+  "slug": "quickstart",
+  "title": "API quickstart",
+  "locale": "en",
+  "updated": "2026-12-20T09:14:03Z",
+  "markdown": "## Get a test key\n..."
+}
+```
+
+## Publish a page
+
+PUT `/v1/pages/{slug}`
+
+Creates the page or replaces it. Sending the same body twice changes nothing, so a retry is always safe.
+
+### Body parameters
+
+- `title` (string) (required): The page title, up to 120 characters.
+- `markdown` (string) (required): The page body, up to 1 MB.
+- `locale` (string): The page's language. Defaults to the project's default locale.
+
+**Request**
+
+```bash
+curl -X PUT https://api.example.com/v1/pages/quickstart \
+  -H "Authorization: Bearer $DOCS_API_KEY" \
+  -d '{"title": "API quickstart", "markdown": "## Get a test key"}'
+```
+
+**Response**
+
+```json
+{
+  "object": "page",
+  "slug": "quickstart",
+  "status": "published",
+  "updated": "2026-12-20T09:20:41Z"
+}
+```
+
+## Delete a page
+
+DELETE `/v1/pages/{slug}`
+
+Deletes the page in every language. This cannot be undone; the slug is free to reuse at once.
+
+### Parameters
+
+- `slug` (string) (required): The page to delete, in the path.
+
+**Request**
+
+```bash
+curl -X DELETE https://api.example.com/v1/pages/old-guide \
+  -H "Authorization: Bearer $DOCS_API_KEY"
+```
+
+**Response**
+
+```json
+{ "object": "page", "slug": "old-guide", "deleted": true }
+```
+
+## Search sections
+
+GET `/v1/search`
+
+Ranks heading sections against a question in plain words, the same way the search field on this site does.
+
+### Query parameters
+
+- `q` (string) (required): The question or keywords, up to 200 characters.
+- `locale` (string): Search one language only.
+- `limit` (integer): From 1 to 20. Defaults to 5.
+
+**Request**
+
+```bash
+curl "https://api.example.com/v1/search?q=rotate+a+key" \
+  -H "Authorization: Bearer $DOCS_API_KEY"
+```
+
+**Response**
+
+```json
+{
+  "object": "list",
+  "data": [
+    {
+      "slug": "authentication",
+      "section": "rotate-a-key",
+      "title": "Rotate a key",
+      "score": 7.42
+    }
+  ],
+  "has_more": false
+}
+```
+
+# SDKs and libraries
+
+> Typed clients for JavaScript and Python that wrap every endpoint, retry what is safe to retry and raise clear errors.
+
+**Sample product:** The `docs-client` libraries are fictional. This page shows how library documentation reads in this theme.
+
+## Install
+
+**JavaScript**
+
+```bash
+npm install docs-client
+```
+
+**Python**
+
+```bash
+pip install docs-client
+```
+
+| Library | Runtime | Licence |
+| --- | --- | --- |
+| `docs-client` for JavaScript | Node.js 20 or newer, and current browsers | MIT |
+| `docs-client` for Python | Python 3.10 or newer | MIT |
+
+## Create a client
+
+Pass the key once; every call made through the client sends it.
+
+```js
+import { Docs } from "docs-client";
+
+const docs = new Docs(process.env.DOCS_API_KEY, { maxRetries: 2 });
+```
+
+## Methods
+
+Each method maps to one endpoint in the [API reference](/docs/api/) and returns the same JSON, typed.
+
+| Method | Endpoint | Returns |
+| --- | --- | --- |
+| `pages.list(params)` | `GET /v1/pages` | A list of pages |
+| `pages.retrieve(slug)` | `GET /v1/pages/{slug}` | One page |
+| `pages.publish(slug, body)` | `PUT /v1/pages/{slug}` | The published page |
+| `pages.delete(slug)` | `DELETE /v1/pages/{slug}` | A deletion receipt |
+| `search(q, params)` | `GET /v1/search` | Ranked sections |
+
+## Retries and errors
+
+The clients retry a request that failed with `429` or a `5xx` status up to `maxRetries` times, waiting for `Retry-After` when the API sends it. Any other failure raises an error carrying the API's `type`, `code` and `message`:
+
+```python
+from docs_client import Docs, AuthenticationError
+
+try:
+    docs.pages.retrieve("quickstart")
+except AuthenticationError as err:
+    print(err.code)  # "key_revoked"
+```
+
+## Versioning
+
+The libraries follow semantic versioning. A minor version adds methods; only a major version removes or renames one, and the [changelog](/docs/changelog/) lists each change.
+
+# Desktop app and command line
+
+> Read, search and ask your documentation offline, on macOS, Windows and Linux.
+
+**Sample product:** The Docs desktop app and command line are fictional. This page shows how app documentation reads in this theme: platforms, install, shortcuts and troubleshooting.
+
+## Platforms
+
+| Platform | Minimum version | Architecture |
+| --- | --- | --- |
+| macOS | 14 Sonoma | Apple silicon and Intel |
+| Windows | 11 | x64 and Arm64 |
+| Linux | glibc 2.35 | x64 |
+
+## Install the command line
+
+**macOS**
+
+```bash
+brew install docs-cli
+```
+
+**Windows**
+
+```powershell
+winget install docs-cli
+```
+
+**Linux**
+
+```bash
+curl -fsSL https://example.com/docs-cli/install.sh | sh
+```
+
+## Read offline
+
+The desktop app keeps a copy of your documentation on disk. It searches it with the same index as the website, so search and answers work on a train.
+
+```bash
+docs sync          # download the latest pages
+docs ask "how do I rotate a key"
+```
+
+## Keyboard shortcuts
+
+| Shortcut | Action |
+| --- | --- |
+| `⌘ K` or `Ctrl K` | Search or ask |
+| `⌘ [` and `⌘ ]` | Back and forward |
+| `⌘ Shift C` | Copy the page as Markdown |
+
+## Troubleshooting
+
+If `docs sync` reports `401`, someone revoked the stored key: run `docs login` to store a new one. If search finds nothing after an update, run `docs sync --reindex` to rebuild the local index.
+
+# Front-matter keys
+
+> Every key the layouts read and the markup that becomes a component, so a new page can be checked against one list.
+
+## Keys on every page
+
+The header, footer and page head read these, so every page defines them. `content/content.schema.toml` marks them required, and `ssg` names a missing one at build time.
+
+| Key | What it controls |
+| --- | --- |
+| `title`, `description` | The page title and meta description |
+| `name`, `version_label` | The brand beside the mark, and the version pill that links to the changelog |
+| `locale_path`, `base_path` | Link roots for this language and for shared files |
+| `nav_start` to `nav_changes`, with `slug_` keys | The five labels in the top navigation and where they point |
+| `search_placeholder`, `label_search` and the other `find_` keys | The search field and every message its results panel prints |
+| `label_copy`, `label_copied` | The copy button on code and its confirmation |
+| `translation_key` | Pairs a page with its translations for `hreflang` |
+
+## Documentation page keys
+
+Pages using `layout: "doc"` add these.
+
+| Key | What it controls |
+| --- | --- |
+| `crumb`, `crumb_parent`, `crumb_parent_href` | The breadcrumb trail and its `BreadcrumbList` data |
+| `toc_1` to `toc_6`, with `_id` | The On this page list; a missing entry is left out |
+| `cur_install` and the other `cur_` keys | Which side navigation link carries `aria-current` |
+| `prev_href`, `next_href` and their labels | The named previous and next links |
+| `md_url` | The Markdown copy behind Copy page and View as Markdown |
+| `related_1_href` to `related_3_href`, with labels | Related pages, written by the build script |
+| `faq_1_q` to `faq_4_a` | Question and answer pairs, also published as `FAQPage` data |
+| `date`, `date_label`, `edit_href` | The Updated date and the Edit this page link |
+
+## Home page keys
+
+The home page uses `layout: "index"`.
+
+| Key | What it controls |
+| --- | --- |
+| `headline`, `lead`, `hero_meta` | The hero heading, its one-sentence claim and the requirements line |
+| `con_tab_1` to `con_tab_3`, `con_code_N`, `con_response` | The request console beside the hero |
+| `t1_h` to `t6_h`, with `_kind` and `_body` | The six entry cards |
+| `ask_h`, `ask_q`, `ask_a_N` | The Ask the docs band and its example answer |
+| `task_1` to `task_4`, with `_href` | The Popular tasks links |
+
+## Content classes
+
+Plain HTML inside Markdown turns into the theme's components:
+
+| Markup | Becomes |
+| --- | --- |
+| `div.tabs[data-tabs]` with `.tab-panel` children | Code tabs with one copy button |
+| `div.callout.callout-note`, `callout-caution`, `callout-sample` | Note, caution and sample-content callouts |
+| `section.endpoint` with `.endpoint-doc` and `.endpoint-code` | A two-column endpoint, parameters beside request and response |
+| `span.method.method-get` and `put`, `post`, `delete` | An HTTP method badge |
+| `dl.params` | A parameter list with types and required flags |
+
+# What changed, version by version
+
+> Each release of the theme, newest first, grouped into Added, Changed, Fixed and Removed.
+
+## Unreleased
+
+### Added
+
+- Search with natural-language matching: sections ranked with BM25, stems, synonyms, word vectors learned from your pages at build time, and typo tolerance. It is the site's only search field.
+- Ask the docs: answers quoted from the best-matching sections, each sentence cited, with no language model and no network request.
+- Copy page and View as Markdown on every documentation page, with `llms.txt` and `llms-full.txt` at the site root.
+- Related pages at the foot of each page, chosen by the build script from shared vocabulary.
+- API reference, SDK and app documentation layouts: endpoints with method badges and parameters beside their request and response, code tabs per language, and sample-content callouts.
+- `FAQPage` data for question sections, `TechArticle` on every documentation page, `SoftwareApplication` on the home page.
+
+### Changed
+
+- The side navigation follows Diataxis in four groups: Get started, Guides, Concepts and Reference.
+- A calmer layout. The home page is white with topic tiles, a topic navigator sits beside one reading column, and code follows the light or dark scheme.
+- Text uses the platform's own interface face and code its monospace face, so the site downloads no font.
+- Spacing, type and widths derive from the golden ratio; the header, page and footer share one width.
+- The palette is neutral grey with one violet accent. Every pair is still checked at WCAG AAA in both schemes.
+
+### Fixed
+
+- Choosing Search the documentation on the home page opened a second search bar instead of searching. There is now one search field, in the header, on every page.
+
+### Removed
+
+- The generator's own search widget, replaced by the theme's search.
+
+## Version 0.1.0
+
+Released on 30 August 2026.
+
+- First release: side navigation, in-page contents, breadcrumbs and named previous and next links.
+- Light and dark colour schemes, with every token pair checked at WCAG AAA by `scripts/contrast.py`.
+- Targets of at least 44 by 44 pixels, English and French content, and a typed front-matter contract.
+
+## About this format
+
+Entries fall under Added, Changed, Fixed and Removed, following [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/). Unreleased collects changes merged since the last version.
+
+# The toolchain under the Docs documentation
+
+> A short reference for the toolchain under these docs: what compiles them, what styles them, and where each project lives.
+
+## Build step
+
+| Input | Output |
+| --- | --- |
+| Markdown pages with front matter | One HTML file per page, English and French |
+| Theme templates | Side navigation, contents column, code tabs |
+| Site configuration | Sitemap, feeds and hreflang alternates |
+
+[Static Site Generator](https://static-site-generator.com/) performs that whole table in one command and
+writes static files only. Report problems or read the source in the
+[static-site-generator repository](https://github.com/sebastienrousseau/static-site-generator).
+
+## Stylesheet
+
+Callouts, code blocks, tables and the three-column docs grid use
+[Skeletonic](https://skeletonic.com/) as their base. The Docs theme loads Skeletonic first and
+its own `styles.css` second, so a site can retheme Docs without touching
+the base.
+
+## Runtime
+
+There is no server code. Search, Ask the docs, copy buttons and code
+tabs are small scripts served from the same origin. The search index is a
+static file that the theme's build script writes next to the pages. The pages
+read correctly with scripts switched off.
+
+Docs is a sample product. Compare other layouts in the
+[SSG themes gallery](https://themes.static-site-generator.com/).

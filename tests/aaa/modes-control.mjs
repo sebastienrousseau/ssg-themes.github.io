@@ -18,7 +18,7 @@
 const EXPECTED = ['light', 'dark', 'system'];
 
 /* Wait out a theme's cross-fade and any view transition. A reload of a
-   theme with `@view-transition { navigation: auto }` (profile)
+   theme with `@view-transition { navigation: auto }` (academic)
    animates in under a ::view-transition overlay that takes the clicks, so
    a click in that moment measured the overlay, not the control. */
 const settle = (page) => page.evaluate(async () => {
@@ -77,7 +77,7 @@ export async function exerciseControl(page, site, canvas, os) {
     return [`${site}: missing the #mode-toggle / #mode-state control contract`];
   }
   // Click only once the page's scripts have run: a click that lands before
-  // the handler is bound measures the race, not the control (keystone
+  // the handler is bound measures the race, not the control (library
   // failed that way under load).
   await page.waitForLoadState('load');
   await settle(page);
@@ -105,7 +105,7 @@ export async function readCanvases(browser, url) {
   for (const scheme of ['light', 'dark']) {
     const ctx = await browser.newContext({ colorScheme: scheme });
     const page = await ctx.newPage();
-    await page.goto(url, { waitUntil: 'domcontentloaded' });
+    await page.goto(url, { waitUntil: 'load' });
     await settle(page);
     out[scheme] = await canvasOf(page);
     await ctx.close();

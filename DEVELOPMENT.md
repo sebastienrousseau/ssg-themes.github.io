@@ -27,7 +27,7 @@ differs from the pin. Set `SSG=/path/to/ssg` to use another binary, and
 
 ```bash
 make build            # every theme and the showcase into public/
-make build-<theme>    # one theme, e.g. make build-quill
+make build-<theme>    # one theme, e.g. make build-blog
 make preview          # serve public/ at http://127.0.0.1:8099/
 ```
 
@@ -42,11 +42,13 @@ Lighthouse):
 | `make check-structure` | manifests, layouts, translations (`scripts/validate.py`) |
 | `make check-contrast` | colour tokens at WCAG AAA (`scripts/contrast.py`) |
 | `make check-wordlist` | the packed Diceware lists decode byte for byte |
+| `make check-copy` | reading ease (Flesch EN, Kandel-Moles FR), sentence and paragraph length, answer-first lead, no throat-clearing (`scripts/readability.py`) |
 | `make check-weight` | gzipped page weight and third-party requests |
 | `make check-chrome` | one header, footer and asset set per theme and locale |
 | `make check-audit` | `ssg audit` over the built output |
 | `make check-responsive` | 13 viewports x 2 schemes: layout, interaction, semantics, axe |
-| `make check-aaa` | painted contrast, target size, reflow, focus |
+| `make check-aaa` | painted contrast, target size, reflow, focus, fonts, content first |
+| `make check-readability` | `check-copy` plus the content-first browser probe (`tests/aaa/content-first.mjs`) |
 | `make check-links` | internal links (linkinator) |
 | `make check-pa11y` | axe and HTML_CodeSniffer at WCAG2AAA |
 | `make check-schema` | JSON-LD on every page |
@@ -54,6 +56,37 @@ Lighthouse):
 
 Each gate prints how much it measured, so a gate that stopped testing
 anything shows as a dropped count.
+
+## Language selector
+
+Every theme that builds French pages shows the same language selector:
+a pill toggle with the beonux `language` glyph and the current code
+(EN, FR), opening a menu of "English (UK)" and "Français (France)", each
+followed by its round beonux flag. Its one source is `shared/lang-switch/`
+(markup with `@@SLOT@@` placeholders, a CSS block, a JS block).
+
+- `python3 scripts/lang_switch.py sync` writes it into every bilingual
+  theme: `_layouts/partials/lang-switch.html` (the glyph and flags
+  inlined, minus their `<title>`, so no image request leaves the
+  theme), and the marked `lang-switch:start/end` blocks at the end of
+  `_layouts/styles.css` and `_layouts/main.js`. It reads the SVGs from
+  `CLOUDCDN_ROOT` (`clients/beonux-icons/v1/glyphs/language.svg`,
+  `flags/gb.svg`, `flags/fr.svg`), or from `--flags DIR` for flags not
+  yet on CloudCDN. Edit the source and re-run it; never edit a copy.
+- A theme places it with `{{> partials/lang-switch}}` (site-tier themes
+  wrap it in `{{#if lang_code}}`), sets `--ap-lang-surface`,
+  `--ap-lang-ink` and `--ap-lang-focus` on `.ap-lang` from its own
+  tokens, outside the shared block, and may add its own placement rules
+  with a more specific selector. Every page supplies `lang_code`,
+  `lang_change`, `label_langs`, `en_current` and `fr_current`.
+- `validate.py` (via `lang_switch.check`) fails when a theme's partial,
+  CSS block or JS block differs from the source, when two themes inline
+  different drawings, or when an old selector survives.
+- `make check-cloudcdn` (`scripts/cloudcdn_images.py`) fails when an
+  inlined glyph or flag is not byte-identical, after the same `<title>`
+  removal as the header marks, to its CloudCDN master. A flag listed in
+  `FLAGS_PENDING` passes while its master is not published, and fails
+  once it is, until it is removed from the set; the set ends empty.
 
 ## Tests for the build scripts
 

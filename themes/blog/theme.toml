@@ -1,0 +1,13 @@
+name = "Blog"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Editorial blog theme: featured story, topic and author pages, contents box, share links, related stories and a newsletter form. AAA-gated tokens, English and French."
+homepage = "https://themes.static-site-generator.com/blog/"
+demosite = "https://themes.static-site-generator.com/blog/"
+tags = ["blog", "editorial", "magazine", "accessible", "multilingual"]
+features = ["blog", "multilingual", "dark-mode", "accessible", "no-js-required"]
+min_version = "0.0.56"
+
+[author]
+  name = "SSG Theme Suite"
+  homepage = "https://themes.static-site-generator.com/"

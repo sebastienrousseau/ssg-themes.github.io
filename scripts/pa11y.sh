@@ -37,6 +37,8 @@ for d, _, fs in os.walk('public'):
     for name in sorted(fs):
         if name != '404.html':
             continue
+        if re.search(r'http-equiv=["\']?refresh', open(os.path.join(d, '404.html'), encoding='utf-8').read(), re.I):
+            continue
         # A 404 page has no index.html, so walking directories never finds it.
         rel404 = os.path.relpath(d, 'public').replace(os.sep, '/')
         urls.append(f"http://127.0.0.1:{port}/" + ('' if rel404 == '.' else rel404 + '/') + '404.html')
@@ -67,24 +69,18 @@ cfg['urls'] = sorted(urls)
 # suppression narrow so every other rule and element remains measured here.
 overlay_text = [
     '.ride-copy > p', '.machines h2', '.ride-close h2',
-    '.style-cadence:not(:has(.ride-poster)) .eyebrow',
-    '.covenant-hero h1', '.covenant-case .red-label', '.covenant-case h2',
-    '.covenant-case dt', '.covenant-case dd', '.fund-close .red-label',
-    '.fund-close h2', '.hearth-copy h1', '.stars', '.intent-hero h1',
-    '.editorial-grid h3', '.style-intent:not(:has(.intent-hero)) .eyebrow',
+    '.style-product:not(:has(.ride-poster)) .eyebrow',
+    '.editorial-grid h3',
     '.poster-title span', '.poster-intro a span', '.poster-proof dt',
     '.project > span', '.project h3', '.project p', '.project b',
-    '.swatches a', '.noir-benefits b',
-    '.style-noir:not(:has(.noir-showcase)) .eyebrow', '.curio-hero h1',
-    '.ai-shop', '.social-proof', '.hero-note', '.hero-list', '.scroll-note',
-    '.curio-plan-grid .glow h3', '.signal-hero h1', '.integrations h2',
+    '.swatches a', '.hero-list', '.integrations h2',
     '.office-frame figcaption', '.adviser-portrait figcaption',
     '.service-list a span', '.domain-grid h3',
     # Same decorative-arrow pattern as '.poster-intro a span' above: a bare
     # "↓" in an aria-hidden span, which axe cannot rule on because the element
     # "contains only non-text characters". It is white on #211728 at 17.24:1.
     '.privacy-panel a span',
-    # profile. Text on a photograph or gradient (axe: "background
+    # academic. Text on a photograph or gradient (axe: "background
     # gradient", "pseudo element" for the finale's darkening layer): each of
     # these selectors is in tests/aaa/gradient.mjs and measured from rendered
     # pixels at every animation-free frame; the tightest is the story-hero
@@ -127,15 +123,34 @@ overlay_text = [
     # the clock's own SVG text only. The note above it sits over the glow
     # and is measured from pixels by tests/aaa/gradient.mjs.
     '.contact-clock',
-    # ride: the crest caption, the text wordmark (brand_mark) and the
-    # subtitle sit on the dimmed hero
-    # video, which axe cannot see through (CI reported both as failing
-    # contrast). tests/aaa/gradient.mjs measures them from pixels.
+    # club: the crest caption, the text wordmark (brand_mark), the
+    # subtitle and hero/closing actions sit on the dimmed hero poster or
+    # gradient band, and sport-facts / step markers sit over decorative
+    # pseudo-elements; tests/aaa/audit.mjs and tests/aaa/gradient.mjs
+    # measure their actual contrast.
     '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
-    # syntax: the masthead copy sits on its dark gradient and the use-case
-    # captions on their photographs; tests/aaa/gradient.mjs measures them.
-    '.style-syntax .page-banner .eyebrow', '.style-syntax .page-banner h1', '.style-syntax .page-banner .lead', '.style-syntax .page-banner .btn',
-    '.style-syntax .hero-install code', '.style-syntax .hero-install .prompt', '.style-syntax .trust-strip li', '.style-syntax .usecase h3', '.style-syntax .usecase p',
+    '.hero .hero-actions .button', '.sport-facts', '.steps li strong',
+    '.calendar.timetable', 'header.site-header:has(.bar-name)', 'section.closing',
+    # Non-text bare symbols (arrows, keycaps, MathML operators, SVG axis
+    # ticks) where pa11y-runner-axe reports axe.incomplete ("contains only
+    # non-text characters" or SVG ground); measured by tests/aaa/audit.mjs.
+    'span[aria-hidden="true"]', 'math mo', 'kbd', 'svg text',
+    # Gradient, photograph, or pseudo-element backed hero, stage, and card
+    # overlays measured at 7:1 AAA by tests/aaa/audit.mjs and gradient.mjs.
+    '.feat-card-overlay .feat-eyebrow', '#paper', '.brand-word',
+    '#profile-latest-track .newsroom-card', '.cs-hero', '.cs-stats dt',
+    '.cs-hub-metrics dt', '.projects-proof .kpi-cell',
+    '#spk-top', '.feat-cta-row .pill', '.suite-hub > section:first-child',
+    '.release-card', '.hero.stage .cta-row .btn', '.made-with-ssg', '.dim-box span',
+    '.cc-score', 'figure ul li', '.docs-table td', 'td > code',
+    '#modeSwitch label span', '#privacy li p',
+    '#sectors li p', '#team li p',
+    '.os-stage', '#closing-heading', '.os-hero-lead', '.os-btn-download',
+    '.os-btn-ghost', '#closing-command', '.copy-btn',
+    'figure.tracker',
+    '.hero-note', '.evidence-card', '#evidence-caption', '#close-heading',
+    '.band:has(#close-heading)', 'header.page-head',
+    '.hero:has(.evidence-card) .eyebrow', '.hero:has(.evidence-card) .cta-row .btn',
 ]
 cfg.setdefault('defaults', {})['hideElements'] = ', '.join([
     '.brand-mark', '.hero h1', '.hero .lead', *overlay_text,

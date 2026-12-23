@@ -1,0 +1,22 @@
+{
+  "name": "science",
+  "title": "Science",
+  "display_name": "Science",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Scientific-library theme: a home page with a plotted figure, notebook cells, MathML methods, sample-labelled benchmarks and a BibTeX block, docs pages and a contact form, English and French.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/science/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Scientific or numerical library website",
+  "use_case_fr": "Site d’une bibliothèque scientifique ou numérique",
+  "catalogue_description": "A site for a science or maths library. A plotted chart leads, then maths in MathML, benchmarks with their method, facts to rerun the results and a citation to copy.",
+  "catalogue_description_fr": "Un site pour une bibliothèque scientifique. Graphique en tête, maths en MathML, mesures de performance avec leur méthode, données pour refaire les calculs et citation à copier."
+}

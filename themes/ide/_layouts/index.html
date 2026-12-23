@@ -1,0 +1,79 @@
+{{#extends "base"}}
+{{#block "main"}}
+<section id="hero" class="hero">
+  <div class="wrap hero-copy text-center">
+    <a class="release-pill" href="{{locale_path}}{{slug_changelog}}/"><span class="pill-tag">{{pill_tag}}</span><span class="pill-text">{{pill_text}}</span></a>
+    <h1 class="hero-title">{{headline}}</h1>
+    <p class="hero-lead">{{lead}}</p>
+    <div class="cta-row">
+      <a class="btn btn-primary btn-lg" href="{{locale_path}}#download">{{cta_download_mac}}</a>
+      <a class="btn btn-secondary btn-lg" href="{{locale_path}}{{slug_docs}}/">{{cta_docs}}</a>
+    </div>
+    <p class="hero-note">{{hero_note}}</p>
+  </div>
+
+  <!-- The product shot is HTML, not a picture: real editor chrome, a real
+       diff and a real agent transcript, so it stays sharp at every width
+       and costs no image request. Hidden from assistive technology, which
+       gets the caption instead. -->
+  <figure class="wrap hero-shot">
+    <div class="editor" aria-hidden="true">
+      <div class="ed-bar">
+        <span class="ed-dots"><i></i><i></i><i></i></span>
+        <span class="ed-title">checkout · IDE</span>
+        <span class="ed-branch">main</span>
+      </div>
+      <div class="ed-body">
+        <div class="ed-tree">
+          <p class="ed-head">{{ed_explorer}}</p>
+          <ul>
+            <li class="is-dir">src</li>
+            <li class="is-file">cart.ts</li>
+            <li class="is-file is-active">checkout.ts <b>M</b></li>
+            <li class="is-file">tax.ts <b>M</b></li>
+            <li class="is-dir">tests</li>
+            <li class="is-file">checkout.test.ts</li>
+            <li class="is-file">package.json</li>
+          </ul>
+        </div>
+        <div class="ed-main">
+          <div class="ed-tabs"><span class="ed-tab is-active">checkout.ts</span><span class="ed-tab">tax.ts</span></div>
+<pre class="ed-code"><span class="l"><span class="n">12</span><span class="k">export function</span> <span class="f">orderTotal</span>(lines: <span class="t">Line</span>[]): <span class="t">Money</span> {</span>
+<span class="l del"><span class="n">13</span>  <span class="k">const</span> net = <span class="f">sum</span>(lines.<span class="f">map</span>((l) =&gt; l.price * l.qty));</span>
+<span class="l del"><span class="n">14</span>  <span class="k">return</span> <span class="f">round</span>(net * (<span class="u">1</span> + <span class="t">TAX_RATE</span>));</span>
+<span class="l add"><span class="n">13</span>  <span class="c">// Round each line, as the invoice does</span></span>
+<span class="l add"><span class="n">14</span>  <span class="k">return</span> <span class="f">sum</span>(lines.<span class="f">map</span>(<span class="f">lineTotal</span>));</span>
+<span class="l"><span class="n">15</span>}</span>
+<span class="l"><span class="n">16</span></span>
+<span class="l add"><span class="n">17</span><span class="k">export function</span> <span class="f">lineTotal</span>(l: <span class="t">Line</span>): <span class="t">Money</span> {</span>
+<span class="l add"><span class="n">18</span>  <span class="k">return</span> <span class="f">round</span>(l.price * l.qty * (<span class="u">1</span> + <span class="t">TAX_RATE</span>));</span>
+<span class="l add"><span class="n">19</span>}</span>
+<span class="l"><span class="n">20</span><span class="ed-chip">{{ed_accept}} <kbd>⌘↵</kbd></span> <span class="ed-chip">{{ed_reject}} <kbd>⌘⌫</kbd></span></span></pre>
+        </div>
+        <div class="ed-agent">
+          <p class="ed-head">{{ed_agent}} <span class="ed-model">{{ed_model}}</span></p>
+          <p class="ed-ask">{{ed_prompt}}</p>
+          <ul class="ed-steps">
+            <li>{{ed_step_1}}</li>
+            <li>{{ed_step_2}}</li>
+            <li>{{ed_step_3}}</li>
+          </ul>
+          <p class="ed-reply">{{ed_reply}}</p>
+          <p class="ed-input">{{ed_input}}</p>
+        </div>
+      </div>
+      <div class="ed-status">
+        <span>main · 2 files changed</span>
+        <span class="ed-ok">{{ed_tests}}</span>
+        <span>Ln 18, Col 5</span>
+        <span>TypeScript</span>
+      </div>
+    </div>
+    <figcaption class="visually-hidden">{{ed_caption}}</figcaption>
+  </figure>
+</section>
+
+<div class="content-sections">
+  {{!content}}
+</div>
+{{/block}}

@@ -1,0 +1,37 @@
+<footer class="site-footer" id="site-footer">
+  <div class="container footer-grid">
+    <div class="footer-about">
+      <p class="brand footer-brand">{{name}}</p>
+      <p>{{footer_note}}</p>
+    </div>
+    <div>
+      <h2>{{label_footer_shop}}</h2>
+      <ul>
+        <li><a href="{{locale_path}}{{slug_shop}}/">{{nav_shop_long}}</a></li>
+        <li><a href="{{locale_path}}{{slug_shop}}/#seating">{{cat_seating}}</a></li>
+        <li><a href="{{locale_path}}{{slug_shop}}/#desks">{{cat_desks}}</a></li>
+        <li><a href="{{locale_path}}{{slug_shop}}/#lighting">{{cat_lighting}}</a></li>
+        <li><a href="{{locale_path}}{{slug_shop}}/#decor">{{cat_decor}}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>{{label_footer_help}}</h2>
+      <ul>
+        <li><a href="{{locale_path}}{{slug_delivery}}/">{{nav_delivery}}</a></li>
+        <li><a href="{{locale_path}}{{slug_returns}}/">{{nav_returns}}</a></li>
+        <li><a href="{{locale_path}}{{slug_warranty}}/">{{nav_warranty}}</a></li>
+        <li><a href="{{locale_path}}{{slug_size}}/">{{nav_size}}</a></li>
+        <li><a href="{{locale_path}}{{slug_care}}/">{{nav_care}}</a></li>
+        <li><a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>{{label_footer_theme}}</h2>
+      <ul>
+        <li><a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a></li>
+      </ul>
+      <p class="fine-print">© {{copyright_year}} {{name}}. {{label_demo_content}}</p>
+      <p class="fine-print footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}/{{else}}made-with-static-site-generator/{{/if}}">{{#if foot_made_with}}{{foot_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+    </div>
+  </div>
+</footer>

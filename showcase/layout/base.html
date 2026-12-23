@@ -38,8 +38,21 @@
     <meta property="og:image:height" content="1000" />
     <meta property="og:image:alt" content="{{title}}" />
     <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
+    <!-- Written here so the generator does not derive them from body
+         text, which it cuts at 160 characters mid-word, and types the
+         gallery's home page as a website rather than an article. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:description" content="{{description}}" />
+    <meta name="twitter:description" content="{{description}}" />
 
     <link rel="canonical" href="{{permalink}}" />
+    <!-- The generator's i18n plugin injects no alternates into the
+         gallery, so its two language editions name each other here. -->
+    {{#if alternates}}
+    <link rel="alternate" hreflang="en-GB" href="{{site_url}}" />
+    <link rel="alternate" hreflang="fr" href="{{site_url}}fr/" />
+    <link rel="alternate" hreflang="x-default" href="{{site_url}}" />
+    {{/if}}
 
     <link rel="alternate" type="application/rss+xml" title="{{name}} — RSS" href="{{site_path}}rss.xml" />
     <link rel="manifest" href="{{site_path}}manifest.json" />

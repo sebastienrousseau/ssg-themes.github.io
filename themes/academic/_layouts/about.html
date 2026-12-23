@@ -1,0 +1,30 @@
+{{#extends "base"}}
+{{#block "head_extra"}}    <meta name="banner-src" content="{{banner}}" />
+{{/block}}
+{{#block "styles"}}      .about-brand-rail .brands{gap:12px}
+      .about-brand-rail .brand-chip{display:inline-flex;align-items:center;padding:8px 16px;border:1px solid var(--rule);border-radius:999px;font-size:var(--fs-small);font-weight:600;line-height:1.3;color:var(--ink);background:var(--paper-card)}
+{{/block}}
+{{#block "main"}}
+        <main id="main" class="ap-page">
+        <section class="ap-hero">
+      <h1>{{name}}</h1>
+      <p class="sub">{{subtitle}}</p>
+    </section>
+
+    <div class="content ap-section">
+      <div class="wrap">{{!content}}</div>
+    </div>
+    </main>
+
+<!-- gen-layouts:footer-start -->
+{{/block}}
+{{#block "schema"}}
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+{{!schema_graph}}
+    </script>
+
+        <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","name":"{{title}}","description":"{{description}}","url":"{{url}}","inLanguage":"{{hreflang}}","mainEntity":{"@id":"{{brand_url}}#person"},"isPartOf":{"@id":"{{brand_url}}#website"},"dateCreated":"2007-01-01","dateModified":"{{last_reviewed}}"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"{{title}}","item":"{{url}}"}]}]}
+    </script>
+{{/block}}

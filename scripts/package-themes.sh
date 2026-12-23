@@ -35,10 +35,16 @@ for theme in "${THEMES[@]}"; do
   rm -f "${DOWNLOADS}/${theme}.zip" "${DOWNLOADS}/${theme}.tar.gz"
 
   # `-x` patterns and `--exclude` keep editor and OS cruft out of a release.
-  (cd themes && zip -qr "../${DOWNLOADS}/${theme}.zip" "${theme}" \
+  # Every download carries scripts/sitemap.py as `<theme>/sitemap.py`: the
+  # generator's own sitemap is empty, and the theme READMEs run this step.
+  stage="$(mktemp -d)"
+  cp -R "themes/${theme}" "${stage}/${theme}"
+  cp -f scripts/sitemap.py "${stage}/${theme}/sitemap.py"
+  (cd "${stage}" && zip -qr "${OLDPWD}/${DOWNLOADS}/${theme}.zip" "${theme}" \
       -x "*.DS_Store" -x "*/.git/*")
   tar --exclude='.DS_Store' --exclude='.git' \
-      -czf "${DOWNLOADS}/${theme}.tar.gz" -C themes "${theme}"
+      -czf "${DOWNLOADS}/${theme}.tar.gz" -C "${stage}" "${theme}"
+  rm -rf "${stage}"
 
   mkdir -p "public/${theme}"
   cp -f "${DOWNLOADS}/${theme}.zip" "public/${theme}/${theme}.zip"

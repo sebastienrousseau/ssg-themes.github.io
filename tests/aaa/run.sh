@@ -72,11 +72,16 @@ if lsof -nP -iTCP:"${PORT}" -sTCP:LISTEN >/dev/null 2>&1; then
   exit 1
 fi
 
-python3 -m http.server "${PORT}" --directory public >/dev/null 2>&1 &
+python3 -c '
+import functools, http.server, sys
+class S(http.server.ThreadingHTTPServer): request_queue_size = 128
+H = functools.partial(http.server.SimpleHTTPRequestHandler, directory="public")
+S(("127.0.0.1", int(sys.argv[1])), H).serve_forever()
+' "${PORT}" >/dev/null 2>&1 &
 SERVER=$!
 trap 'kill "${SERVER}" 2>/dev/null || true' EXIT
 for _ in $(seq 1 40); do
-  curl -sf "http://127.0.0.1:${PORT}/lucid/" >/dev/null && break
+  curl -sf "http://127.0.0.1:${PORT}/docs/" >/dev/null && break
   sleep 0.25
 done
 
@@ -85,6 +90,7 @@ node tests/aaa/composition-selftest.mjs
 node tests/aaa/targets-selftest.mjs
 node tests/aaa/focus-selftest.mjs
 node tests/aaa/modes-selftest.mjs
+node tests/aaa/content-first-selftest.mjs
 node tests/aaa/modes.mjs
 
 # The page-walking gates run in AAA_BATCHES groups, each in its own browser.
@@ -138,9 +144,17 @@ run_batched() {
 #
 # AAA_SUITES runs a subset. CI runs one suite per job, in parallel: run in
 # sequence in one job, the five outgrew its time limit at ~420 pages.
-for suite in ${AAA_SUITES:-a11y reflow focus gradient composition}; do
+#
+# fonts: the computed family of every text-bearing element, form control,
+# code block and inline SVG text on every page, against the two Skeletonic
+# stacks (see tests/aaa/fonts.mjs). About 45 s for the whole site.
+#
+# content-first: the h1 and opening paragraph come first in the DOM, sit
+# above the fold at 390x844 uncovered, are set at 16px/1.5 or more, and
+# render with JavaScript off (see tests/aaa/content-first.mjs).
+for suite in ${AAA_SUITES:-a11y reflow focus gradient composition fonts content-first}; do
   case "${suite}" in
-    a11y | reflow | focus | gradient | composition) run_batched "${suite}" ;;
+    a11y | reflow | focus | gradient | composition | fonts | content-first) run_batched "${suite}" ;;
     *) echo "error: unknown AAA suite '${suite}'" >&2; exit 1 ;;
   esac
 done

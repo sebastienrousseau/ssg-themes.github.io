@@ -1,0 +1,20 @@
+{
+  "name": "ide",
+  "title": "IDE",
+  "category": "Marketing",
+  "version": "0.0.1",
+  "description": "AI code editor and IDE product site theme: HTML editor product shot, workflow bands, pricing, downloads with requirements, release band, FAQ, docs and changelog pages.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://themes.static-site-generator.com/ide/",
+  "demosite": "https://themes.static-site-generator.com/ide/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "AI code editor or IDE website",
+  "use_case_fr": "Site d’un éditeur de code ou d’un IDE avec IA",
+  "catalogue_description": "A site for an AI code editor. It shows the editor, then the steps from plan to ship, prices, downloads, release notes, docs and a changelog.",
+  "catalogue_description_fr": "Un site pour un éditeur de code avec IA. L’éditeur en tête, puis les étapes du plan à la livraison, les tarifs, les téléchargements, les nouveautés et la documentation.",
+  "display_name": "IDE"
+}

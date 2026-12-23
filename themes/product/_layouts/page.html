@@ -1,0 +1,17 @@
+{{#extends "base"}}
+{{#block "main"}}
+<article class="page page-{{page_kind}}">
+  <header class="page-head band">
+    <p class="eyebrow">{{eyebrow}}</p>
+    <h1>{{headline}}</h1>
+    <p class="page-lead">{{lead}}</p>
+  </header>
+  <div class="band">
+    <div class="prose">{{!content}}</div>
+  </div>{{#if page_cta}}
+  <div class="band cta-row cta-row-center">
+    <a class="button button-primary" href="{{locale_path}}{{slug_buy}}/">{{cta_primary}}</a>
+    <a class="button button-secondary" href="{{locale_path}}{{slug_compare}}/">{{page_cta}}</a>
+  </div>{{/if}}
+</article>
+{{/block}}

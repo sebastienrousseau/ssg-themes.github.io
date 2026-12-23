@@ -1,0 +1,29 @@
+site_name = "Docs"
+site_title = "Docs: API, SDK and app documentation template"
+site_description = "A documentation theme for SSG: API reference, SDK guides and app manuals with built-in semantic search and answers cited from your pages."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/docs/content"
+template_dir = "themes/docs/_layouts"
+output_dir = "public/docs"
+
+# Two locales ship with the theme so the multilingual wiring is exercised
+# rather than merely claimed: every page carries a translation_key, and the
+# generator emits hreflang alternates from it. Adding a locale is adding a
+# directory under content/ and a string to this list: no layout changes,
+# because every visible string is front matter rather than markup.
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

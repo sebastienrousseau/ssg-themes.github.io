@@ -51,16 +51,27 @@ def publish(root: Path) -> int:
         page = page.replace(
             "</head>", '<meta name="robots" content="noindex, follow"></head>', 1
         )
+    # A noindex error page must not emit hreflang alternates.
+    page = re.sub(r'\s*<link\b[^>]*\bhreflang="[^"]*"[^>]*/?>', "", page)
     source.write_text(page, encoding="utf-8")
     (root / "404.html").write_text(page, encoding="utf-8")
+
+    # Remove stray sitemaps written inside the 404 folder itself.
+    for stray in (source.parent / "sitemap.xml", source.parent / "news-sitemap.xml"):
+        if stray.exists():
+            stray.unlink()
 
     removed = (
         strip_entry(root / "sitemap.xml", "url")
         + strip_entry(root / "news-sitemap.xml", "url")
+        + sum(strip_entry(sm, "url") for sm in root.glob("sitemap-*.xml"))
         + strip_entry(root / "rss.xml", "item")
         + strip_entry(root / "atom.xml", "entry")
         + strip_json_feed(root / "feed.json")
     )
+    for news_sm in (root / "news-sitemap.xml",):
+        if news_sm.exists() and "<url>" not in news_sm.read_text(encoding="utf-8"):
+            news_sm.unlink()
     drop_empty_feeds(root)
     return removed
 
@@ -111,7 +122,7 @@ def drop_empty_feeds(root: Path) -> None:
     # same happened to a theme's French home when its /fr/ feed was empty.
     #
     # `here` is the root's URL path, taken from its path under `public/`:
-    # `public` is `/`, `public/prism/fr` is `/prism/fr/`. Pages link a feed
+    # `public` is `/`, `public/docs/fr` is `/docs/fr/`. Pages link a feed
     # either root-relative or by absolute URL, so an origin is optional.
     parts = root.parts[root.parts.index("public") + 1:] if "public" in root.parts else (root.name,)
     here = "/" + "".join(f"{part}/" for part in parts)

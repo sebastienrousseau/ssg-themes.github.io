@@ -1,0 +1,38 @@
+{{#extends "base"}}
+{{#block "styles"}}      /* Rail icons are beonux line glyphs: stroked, never filled. */
+      .action-rail svg.bx,.share-rail svg.bx{fill:none;stroke:currentColor;width:18px;height:18px}
+      .action-rail span{white-space:nowrap}
+      /* 44px targets (WCAG 2.5.5) for the article furniture's links. */
+      .crumbs a{min-width:44px;justify-content:center}
+      .related-media img,.author-card img,.ap-hero .article-author img{object-fit:cover}
+      .ap-hero .article-tag,.ap-hero .article-author,.byline-strap a{display:inline-flex;align-items:center;min-height:44px;box-sizing:border-box}
+      /* Page styles sit in the legacy layer; the design system pads these
+         rows unlayered, so only !important brings 44px links back to 44px rows. */
+      .article-toc ol>li{padding-block:0!important;margin-block:0!important}
+      .article-toc li>a,.cluster-links-list a,.article-sources-list a,.report-article .ref-list a{display:inline-flex;align-items:center;min-height:44px}
+{{/block}}
+{{#block "main"}}
+{{> partials/crumbs}}        <main id="main" class="ap-page">
+        <section class="ap-hero">
+      {{#if eyebrow}}<p class="eyebrow">{{eyebrow}}</p>{{/if}}<h1>{{title}}</h1>
+      <p class="sub{{#if author_name}} deck{{/if}}">{{subtitle}}</p>
+      {{#if article_tags}}<nav class="article-tags" aria-label="{{#if ui_topics}}{{ui_topics}}{{else}}Topics{{/if}}">{{!article_tags}}</nav>{{/if}}{{#if author_name}}<div class="article-meta"><a href="{{#if author_url}}{{author_url}}{{else}}/about/index.html{{/if}}" class="article-author" rel="author"><img alt="{{author_image_alt}}" src="{{author_image}}" width="36" height="36" loading="lazy" decoding="async" /><span>{{author_name}}</span></a> <span aria-hidden="true">·</span> <time datetime="{{published_iso}}" class="meta-pub">{{published_label}}</time> <span aria-hidden="true">·</span> <span class="meta-read">{{read_time}}</span></div>{{/if}}
+    </section>
+{{#if article_banner}}<figure class="article-banner"><img src="{{banner}}" alt="{{banner_alt}}" width="{{banner_width}}" height="{{banner_height}}" fetchpriority="high" decoding="async" /></figure>{{/if}}
+    <div class="content ap-section">
+      <div class="wrap report-wrap">{{!report_rails}}<article class="report-article" itemprop="articleBody">{{!content}}</article>{{!report_after}}</div>
+    </div>
+    </main>
+
+<!-- gen-layouts:footer-start -->
+{{/block}}
+{{#block "schema"}}
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+{{!schema_graph}}
+    </script>
+
+        <script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"{{title}}","description":"{{description}}","image":{"@type":"ImageObject","url":"{{banner}}","width":"{{banner_width}}","height":"{{banner_height}}","caption":"{{banner_alt}}"},"url":"{{url}}","datePublished":"{{item_pub_date}}","dateModified":"{{last_reviewed}}","inLanguage":"{{hreflang}}","keywords":"{{keywords}}","articleSection":"{{category}}","author":{"@id":"{{brand_url}}#person"},"publisher":{"@id":"{{brand_url}}#person"},"mainEntityOfPage":{"@type":"WebPage","@id":"{{url}}"},"isPartOf":{"@type":"Blog","@id":"{{brand_url}}articles/#blog","name":"Articles by {{brand_name}}","url":"{{brand_url}}articles/"},"speakable":{"@type":"SpeakableSpecification","cssSelector":[".post-lead",".post-lead-tldr",".post-lead-takeaways",".article-toc",".author-card"]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"{{brand_url}}"},{"@type":"ListItem","position":2,"name":"Articles","item":"{{brand_url}}articles/"},{"@type":"ListItem","position":3,"name":"{{title}}","item":"{{url}}"}]}]}
+    </script>
+{{/block}}

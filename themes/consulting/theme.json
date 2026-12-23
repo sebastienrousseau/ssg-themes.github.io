@@ -1,0 +1,22 @@
+{
+  "name": "consulting",
+  "title": "Consulting",
+  "display_name": "Consulting",
+  "category": "Portfolio",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Independent consultant theme: a translucent sticky masthead with one booking action, a hero that names the audience and the outcome, fixed-scope service tiles, a proof band drawn from a sample deliverable, a four-step engagement process, an about strip, FAQ and a booking intake form, plus long-form notes with share and print-QR chrome, on AAA-gated light and dark tokens in English and French. Every brand string comes from front matter.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/consulting/",
+  "min_ssg_version": "0.0.67",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Independent consultant or advisory practice",
+  "use_case_fr": "Consultant indépendant ou cabinet de conseil",
+  "catalogue_description": "A site for an independent consultant. It names who you help and what they get. Then come fixed-price services, sample proof, a four-step process and one way to book.",
+  "catalogue_description_fr": "Un site pour un consultant indépendant. L’accueil nomme le public et le résultat. Suivent des offres à prix fixe, un exemple de livrable, une méthode en quatre étapes et un seul moyen de réserver."
+}

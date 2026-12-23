@@ -1,0 +1,26 @@
+# Accounting: a site-tier theme for a small accountancy practice.
+# base_url is overridden by scripts/build.sh for the gallery.
+site_name = "Accounting"
+site_title = "Accounting: small-business accountants on fixed fees"
+site_description = "A sample accountancy practice for small businesses: bookkeeping, VAT, year-end accounts, tax returns, payroll and advisory on fixed monthly fees."
+base_url = "https://example.com"
+language = "en-GB"
+
+content_dir = "themes/accounting/content"
+template_dir = "themes/accounting/_layouts"
+output_dir = "public/accounting"
+
+[i18n]
+default_locale = "en"
+locales = ["en", "fr"]
+url_prefix = "sub_path"
+
+[agents]
+agents_txt = true
+ai_plugin = true
+
+[agents.mcp]
+enabled = true
+
+[edge_headers]
+targets = ["netlify", "cloudflare"]

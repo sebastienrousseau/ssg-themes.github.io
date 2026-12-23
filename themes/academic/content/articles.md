@@ -1,0 +1,166 @@
+---
+
+# Sample content for the Academic theme (MIT). Every name, address and
+# figure here is fictional; replace them with your own.
+
+title: "Articles: essays and notes, newest first | Academic"
+name: 'Articles'
+subtitle: "Every essay and note by the fictional Nora Valcourt, newest first. Filter the cards by topic or year."
+description: "Essays and notes by Nora Valcourt on writing about software and standards, newest first: one featured story above an archive grid of cards."
+layout: "articles"
+permalink: "https://example.com/articles/"
+url: "https://example.com/academic/articles/"
+id: "https://example.com/articles/"
+date: "Jan 15, 2026"
+last_reviewed: "2026-05-11"
+language: "en-GB"
+locale: "en_GB"
+hreflang: "en"
+translation_key: "articles"
+keywords: "articles, essays, notes"
+tags: "articles, essays, notes"
+category: "Writing"
+type: "website"
+menu: "active"
+image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+image_alt: "Abstract photograph of a glass building against a blue sky."
+image_width: "1200"
+image_height: "960"
+banner: "https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-1920.webp"
+banner_alt: "Abstract sample photograph."
+banner_width: "1920"
+banner_height: "1187"
+collection_about: "Writing on software, standards and research"
+atom_link: "https://example.com/articles/rss.xml"
+item_guid: "https://example.com/articles/rss.xml"
+item_link: "https://example.com/articles/rss.xml"
+item_title: "Articles: essays and notes, newest first | Academic"
+item_description: "Essays and notes by Nora Valcourt on writing about software and standards, newest first: one featured story above an archive grid of cards."
+item_pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+last_build_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+pub_date: "Thu, 15 Jan 2026 08:00:00 +0000"
+apple-mobile-web-app-title: "Articles"
+twitter_title: "Articles: essays and notes, newest first | Academic"
+twitter_description: "Essays and notes by Nora Valcourt on writing about software and standards, newest first: one featured story above an archive grid of cards."
+twitter_image: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-1200.webp"
+twitter_image_alt: "Abstract photograph of a glass building against a blue sky."
+twitter_url: "https://example.com/articles/"
+author_website: "https://example.com/articles/"
+site_last_updated: "2026-05-11"
+brand_name: "Academic"
+brand_first_name: "Nora"
+brand_url: "https://example.com/"
+brand_domain: "example.com"
+product_slug: "toolkit"
+product_name: "Example Toolkit"
+product_short_name: "Toolkit"
+portrait_url: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-320.webp"
+portrait_url_large: "https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp"
+me_url_1: "https://example.com/nora"
+me_url_2: ""
+me_url_3: ""
+sample_query_1: "Writing in public"
+sample_query_2: "Research notes and reading lists"
+sample_query_3: ""
+sample_query_4: ""
+print_footer: "example.com"
+form_origin: "https://example.com"
+csp_script_src: "https://cdn.jsdelivr.net"
+csp_frame_src: ""
+csp_connect_src: ""
+csp_img_src: ""
+csp_style_src: ""
+csp_font_src: ""
+csp_media_src: ""
+social_1_url: "https://example.com/social"
+social_1_label: "Social"
+social_1_alt: "Social"
+social_1_icon: "x-black.svg"
+social_2_url: "https://example.com/network"
+social_2_label: "Network"
+social_2_alt: "Network"
+social_2_icon: "linkedin-black.svg"
+social_3_url: "https://example.com/blog"
+social_3_label: "Blog"
+social_3_alt: "Blog"
+social_3_icon: "medium-black.svg"
+social_4_url: "https://example.com/video"
+social_4_label: "Video"
+social_4_alt: "Video"
+social_4_icon: "youtube-black.svg"
+newsletter_action: "https://example.com/newsletter"
+newsletter_label: "Occasional notes on writing, research and talks. No spam; unsubscribe at any time."
+newsletter_placeholder: "you@example.com"
+footer_disclosure: "Personal site. Views are my own."
+signatures_url: "/trust/index.html"
+schema_graph: "\u007b\n  \"@context\": \"https://schema.org\",\n  \"@graph\": [\n    \u007b\n      \"@type\": \"Person\",\n      \"@id\": \"https://example.com/#person\",\n      \"name\": \"Nora Valcourt\",\n      \"url\": \"https://example.com/\",\n      \"image\": \"https://cloudcdn.pro/stocks/images/parrish-freeman-0d-z8cJGIR4-640.webp\",\n      \"jobTitle\": \"Independent researcher and writer\",\n      \"description\": \"Nora Valcourt is a fictional independent researcher and writer. This profile is sample content for the Academic theme.\",\n      \"email\": \"mailto:hello@example.com\",\n      \"knowsAbout\": [\n        \"Software engineering\",\n        \"Technical writing\",\n        \"Web standards\",\n        \"Accessibility\"\n      ],\n      \"sameAs\": [\n        \"https://example.com/nora\"\n      ]\n    \u007d,\n    \u007b\n      \"@type\": \"WebSite\",\n      \"@id\": \"https://example.com/#website\",\n      \"url\": \"https://example.com/\",\n      \"name\": \"Academic\",\n      \"description\": \"Writing, research, talks and projects by Nora Valcourt, a sample profile.\",\n      \"publisher\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"author\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"inLanguage\": \"en-GB\"\n    \u007d,\n    \u007b\n      \"@type\": \"ProfilePage\",\n      \"@id\": \"https://example.com/#profile\",\n      \"mainEntity\": \u007b\n        \"@id\": \"https://example.com/#person\"\n      \u007d,\n      \"isPartOf\": \u007b\n        \"@id\": \"https://example.com/#website\"\n      \u007d,\n      \"name\": \"Academic\",\n      \"url\": \"https://example.com/\",\n      \"inLanguage\": \"en-GB\"\n    \u007d\n  ]\n\u007d"
+author: "hello@example.com (Nora Valcourt)"
+cdn: "https://cloudcdn.pro"
+cname: ""
+copyright: "© 2026 Academic. Sample content under the MIT licence."
+charset: "UTF-8"
+changefreq: "monthly"
+format-detection: "telephone=no"
+icon: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo: "https://cloudcdn.pro/static-site-generator/v1/icons/192x192.png"
+logo_alt: "Academic theme icon"
+logo_height: "44"
+logo_width: "44"
+measurementID: "G-XXXXXXXXXX"
+rating: "general"
+referrer: "no-referrer"
+revisit-after: "30 days"
+robots: "index, follow"
+short_name: "Valcourt"
+theme-color: "0, 67, 165"
+viewport: "width=device-width, initial-scale=1, shrink-to-fit=no"
+docs: "https://validator.w3.org/feed/docs/rss2.html"
+generator: "Static Site Generator (SSG)"
+managing_editor: "hello@example.com (Nora Valcourt)"
+webmaster: "hello@example.com"
+ttl: "60"
+apple_mobile_web_app_orientations: "portrait"
+apple_touch_icon_sizes: "192x192"
+apple-mobile-web-app-capable: "yes"
+apple-mobile-web-app-status-bar-inset: "black"
+apple-mobile-web-app-status-bar-style: "black-translucent"
+apple-touch-fullscreen: "yes"
+msapplication-navbutton-color: "0, 67, 165"
+twitter_card: "summary_large_image"
+twitter_creator: ""
+twitter_site: ""
+author_twitter: ""
+author_location: "Remote"
+thanks: "Thanks for reading!"
+site_standards: "HTML5, CSS3, RSS, Atom, JSON, XML, YAML, Markdown, TOML"
+site_components: "Static Site Generator, Academic theme"
+site_software: "Static Site Generator, Rust"
+lang_code: "EN"
+lang_change: "Change language"
+label_langs: "Language"
+en_current: ' aria-current="true"'
+fr_current: ''
+announce_text: 'Read the Example Toolkit guide'
+announce_url: '/toolkit-docs/index.html'
+listing_eyebrow: 'Feed'
+listing_meta: 'Page 1 of 1 · <span id="listing-count">6</span> visible'
+crumb_section_label: 'Insights'
+crumb_section_url: '/library/index.html'
+crumb_label: 'Articles'
+crumb_url: '/articles/index.html'
+---
+
+<div class="listing-filters" role="search" aria-label="Filter articles"><label>Category<select data-filter-target="category" name="category"><option value="">All categories</option><option value="writing">Writing in public</option><option value="standards">Standards & specifications</option><option value="software">Research software</option><option value="methods">Research methods</option><option value="teaching">Teaching & talks</option></select></label><label>Year<select data-filter-target="year" name="year"><option value="">All years</option><option value="2026">2026</option><option value="2025">2025</option></select></label></div>
+
+<section class="tag-landing-list" aria-label="Article cards">
+<article class="tag-landing-card tag-landing-card--ft" data-year="2026" data-category="writing"><a class="card-media" href="/2026-05-11-notes-on-writing-in-public/index.html" tabindex="-1" aria-label="Notes on writing in public: a year of open drafts"><img src="https://cloudcdn.pro/stocks/images/paul-earle-wVjd0eWNqI8-640.webp" alt="Layered mountain ridges fading into haze." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Writing in public</p><h2><a href="/2026-05-11-notes-on-writing-in-public/index.html">Notes on writing in public: a year of open drafts</a></h2><time datetime="2026-05-11" class="card-date">2026-05-11</time><p class="card-excerpt">Why a short, dated note with its sources often does more than a long essay.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2026" data-category="standards methods"><a class="card-media" href="/2026-04-20-reading-a-standard-without-getting-lost/index.html" tabindex="-1" aria-label="Reading a standard without getting lost"><img src="https://cloudcdn.pro/stocks/images/denys-nevozhai-2vmT5_FeMck-640.webp" alt="A city grid seen from above at night." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Standards & specifications</p><h2><a href="/2026-04-20-reading-a-standard-without-getting-lost/index.html">Reading a standard without getting lost</a></h2><time datetime="2026-04-20" class="card-date">2026-04-20</time><p class="card-excerpt">A half-day method for turning one specification into a checklist you can test against.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2026" data-category="software"><a class="card-media" href="/2026-03-16-writing-down-what-a-system-does/index.html" tabindex="-1" aria-label="Writing down what a system really does"><img src="https://cloudcdn.pro/stocks/images/marek-piwnicki-11829333-640.webp" alt="A building facade of blue glass windows." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Research software</p><h2><a href="/2026-03-16-writing-down-what-a-system-does/index.html">Writing down what a system really does</a></h2><time datetime="2026-03-16" class="card-date">2026-03-16</time><p class="card-excerpt">Describe behaviour so a reviewer can check the claim against the code.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2026" data-category="methods"><a class="card-media" href="/research/index.html" tabindex="-1" aria-label="Research: papers, preprints and working notes"><img src="https://cloudcdn.pro/stocks/images/alev-takil-7ojyp-IXW7w-unsplash-640.webp" alt="A quiet landscape at dusk." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Research</p><h2><a href="/research/index.html">Research: papers, preprints and working notes</a></h2><time datetime="2026-02-09" class="card-date">2026-02-09</time><p class="card-excerpt">Papers, preprints and working notes in progress, each with its data and code.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2025" data-category="teaching"><a class="card-media" href="/speaking/index.html" tabindex="-1" aria-label="Speaking: talks, panels and workshops"><img src="https://cloudcdn.pro/stocks/images/alan-w-ScSbXg86z2U-unsplash-640.webp" alt="An open landscape under a wide sky." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Talks</p><h2><a href="/speaking/index.html">Speaking: talks, panels and workshops</a></h2><time datetime="2025-11-17" class="card-date">2025-11-17</time><p class="card-excerpt">Talks, panels and workshops from the past year, with slides and recordings where they exist.</p></div></article>
+<article class="tag-landing-card tag-landing-card--ft" data-year="2025" data-category="software"><a class="card-media" href="/case-studies/index.html" tabindex="-1" aria-label="Case studies: projects from question to result"><img src="https://cloudcdn.pro/stocks/images/christopher-burns-Kj2SaNHG-hg-640.webp" alt="Abstract light trails on a dark background." loading="lazy" decoding="async" width="800" height="800" /></a><div class="card-body"><p class="eyebrow card-eyebrow">Case studies</p><h2><a href="/case-studies/index.html">Case studies: projects from question to result</a></h2><time datetime="2025-09-22" class="card-date">2025-09-22</time><p class="card-excerpt">Sample projects told from the first question to the published result.</p></div></article>
+</section>
+
+<p class="listing-empty" role="status">No articles match the current filters.</p>
+
+<nav class="page-nav" aria-label="Pagination"><span class="page-nav-pages"><span class="page-nav-num is-current" aria-current="page">1</span></span></nav>

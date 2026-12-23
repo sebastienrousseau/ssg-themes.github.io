@@ -38,7 +38,7 @@ import { HERMETIC } from '../hermetic.mjs';
 import { BASE, PAGES } from './pages.mjs';
 
 /* How much of an axis a `cover` image may lose before it counts as cut away
-   rather than framed. 0.7 allows the usual 16:10 into 4:3 reframing; Cadence's
+   rather than framed. 0.7 allows the usual 16:10 into 4:3 reframing; Product's
    hero was showing 0.42 of its width. */
 const COVER_FLOOR = 0.7;
 /* Ignore marks, icons and rules: only things large enough to read as pictures. */

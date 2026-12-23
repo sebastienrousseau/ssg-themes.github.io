@@ -1,0 +1,2201 @@
+/*!
+ * Research: editorial and knowledge-hub theme for Static Site Generator (SSG).
+ *
+ * Palette: "Luminous Blue Hour". Four owner-given colours are the core:
+ *   #0B1F4D navy   ink in light mode, raised surface in dark mode
+ *   #1F5FD6 blue   the signature: rules, quote bars, focus ring, markers
+ *   #D9E6FF pale   tinted surfaces in light mode, soft ink in dark mode
+ *   #F2B86B amber  the lamp: used sparingly, as a badge ground (navy text,
+ *                  8.99:1) and as the dark-mode focus ring
+ * #1F5FD6 measures 5.73:1 on white, so it never carries text; link and
+ * button text use #17459F (8.79:1), a deeper step of the same hue, and in
+ * dark mode #9EBEFF (7.93:1 on the softest surface).
+ *
+ * Token contract
+ * --------------
+ * Every colour below is gated by `scripts/contrast.py`, which parses the
+ * two `:root` blocks and asserts the pairs it declares. Text tokens clear
+ * WCAG 1.4.6 (AAA, 7:1); borders and the focus ring clear WCAG 1.4.11
+ * (3:1). Change a value and the gate re-checks it.
+ *
+ * Proportion: every space, type step and width comes from phi (1.618).
+ * Type: the Skeletonic system stack only (SF Pro on Apple devices, the
+ * platform UI face elsewhere); nothing is downloaded.
+ *
+ * Layers keep specificity flat so a site can override any component from
+ * its own stylesheet without `!important`.
+ */
+@layer reset, tokens, base, layout, components, utilities;
+
+@layer tokens {
+  /* Light: a pale blue-hour sky. The default, and what an unstamped
+     `prefers-color-scheme: light` viewer sees. */
+  :root,
+  :root[data-theme="light"] {
+    --bg: #f8faff;
+    --bg-soft: #eef3ff;
+    --surface: #ffffff;
+    --surface-soft: #eef3ff;
+
+    --ink: #0b1f4d;
+    --ink-soft: #22355e;
+    --ink-muted: #34446b;
+
+    --accent: #17459f;
+    --accent-hover: #0b1f4d;
+    --accent-ink: #ffffff;
+    --accent-soft: #d9e6ff;
+    --on-accent-soft: #0b1f4d;
+
+    --brand: #1f5fd6;
+    --amber: #f2b86b;
+    --on-amber: #0b1f4d;
+    --wash: #d9e6ff;
+    --fold-s: url("images/beonux-fold-light-640.webp");
+    --fold-m: url("images/beonux-fold-light-1200.webp");
+    --fold-l: url("images/beonux-fold-light-1920.webp");
+    --fold-strength: 0.1;
+    --band: #0b1f4d;
+    --band-ink: #f3f7ff;
+    --band-soft: #d9e6ff;
+
+    --line: #6e7fa6;
+    --line-soft: #d9e6ff;
+    --focus: #1f5fd6;
+
+    --shadow-sm: 0 1px 2px rgb(11 31 77 / 6%);
+    --shadow-md: 0 18px 42px -22px rgb(11 31 77 / 38%);
+
+    --ssg-search-top: calc((4.236rem - 2.75rem) / 2);
+
+    color-scheme: light;
+  }
+
+  /* Dark: the last minutes of blue hour. Navy is the raised surface,
+     a deeper navy the ground, pale blue the soft ink. */
+  :root[data-theme="dark"] {
+    --bg: #06122e;
+    --bg-soft: #081834;
+    --surface: #0b1f4d;
+    --surface-soft: #0e2557;
+
+    --ink: #f3f7ff;
+    --ink-soft: #d9e6ff;
+    --ink-muted: #b4c6ea;
+
+    --accent: #9ebeff;
+    --accent-hover: #c8daff;
+    --accent-ink: #06122e;
+    --accent-soft: #163374;
+    --on-accent-soft: #d9e6ff;
+
+    --brand: #1f5fd6;
+    --amber: #f2b86b;
+    --on-amber: #0b1f4d;
+    --wash: #0b1f4d;
+    --fold-s: url("images/beonux-fold-dark-640.webp");
+    --fold-m: url("images/beonux-fold-dark-1200.webp");
+    --fold-l: url("images/beonux-fold-dark-1920.webp");
+    --fold-strength: 0.22;
+    --band: #0b1f4d;
+    --band-ink: #f3f7ff;
+    --band-soft: #d9e6ff;
+
+    --line: #6f84b8;
+    --line-soft: #1b3168;
+    --focus: #f2b86b;
+
+    --shadow-sm: 0 1px 2px rgb(0 0 0 / 40%);
+    --shadow-md: 0 18px 42px -22px rgb(0 0 0 / 70%);
+
+    color-scheme: dark;
+  }
+
+  /* The same dark tokens for a dark OS with no explicit choice. Guarded
+     so an explicit light choice still wins. */
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #06122e;
+      --bg-soft: #081834;
+      --surface: #0b1f4d;
+      --surface-soft: #0e2557;
+
+      --ink: #f3f7ff;
+      --ink-soft: #d9e6ff;
+      --ink-muted: #b4c6ea;
+
+      --accent: #9ebeff;
+      --accent-hover: #c8daff;
+      --accent-ink: #06122e;
+      --accent-soft: #163374;
+      --on-accent-soft: #d9e6ff;
+
+      --wash: #0b1f4d;
+      --fold-s: url("images/beonux-fold-dark-640.webp");
+      --fold-m: url("images/beonux-fold-dark-1200.webp");
+      --fold-l: url("images/beonux-fold-dark-1920.webp");
+      --fold-strength: 0.22;
+
+      --line: #6f84b8;
+      --line-soft: #1b3168;
+      --focus: #f2b86b;
+
+      --shadow-sm: 0 1px 2px rgb(0 0 0 / 40%);
+      --shadow-md: 0 18px 42px -22px rgb(0 0 0 / 70%);
+
+      color-scheme: dark;
+    }
+  }
+
+  :root {
+    --phi: 1.618;
+    --gr: var(--phi);
+
+    /* Skeletonic's system stacks, verbatim. */
+    --font-sans: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto,
+      "Helvetica Neue", Arial, sans-serif;
+    --font-ui: var(--font-sans);
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+      monospace;
+
+    /* Type: body 17px, steps of sqrt(phi) = 1.272. */
+    --step-0: 1.0625rem;
+    --step--1: calc(var(--step-0) / 1.272);
+    --step-1: calc(var(--step-0) * 1.272);
+    --step-2: calc(var(--step-0) * 1.618);
+    --step-3: calc(var(--step-0) * 2.058);
+    --step-4: calc(var(--step-0) * 2.618);
+    --step-5: calc(var(--step-0) * 3.33);
+    --lh-body: 1.618;
+    --lh-head: 1.1;
+    --lh-sub: 1.236;
+    --lh-lead: 1.382;
+
+    /* Space: 1rem times powers of phi, and only these. */
+    --space-3xs: 0.382rem;
+    --space-2xs: 0.618rem;
+    --space-xs: 1rem;
+    --space-s: 1.618rem;
+    --space-m: 2.618rem;
+    --space-l: 4.236rem;
+    --space-xl: 6.854rem;
+
+    /* Width: reading measure, and the wide column at measure x phi that
+       the header, content and footer all share. */
+    --measure: 41.5rem;
+    --wide: calc(var(--measure) * var(--phi));
+    --gutter: var(--space-xs);
+
+    --radius: 1rem;
+    --radius-sm: 0.618rem;
+  }
+
+  @media (min-width: 48rem) {
+    :root {
+      --gutter: var(--space-s);
+    }
+  }
+}
+
+@layer reset {
+  /* Form controls and code do not take the page's type on their own:
+     Chromium sets <button> and <input> in its own face and <code> in bare
+     `monospace`. Zero specificity, so every rule of the theme still wins. */
+  :where(button, input, select, textarea) {
+    font: inherit;
+    letter-spacing: inherit;
+  }
+  :where(code, kbd, samp, pre) {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+  }
+
+  body,
+  h1,
+  h2,
+  h3,
+  h4,
+  p,
+  ul,
+  ol,
+  figure,
+  blockquote {
+    margin: 0;
+  }
+
+  ul[class],
+  ol[class] {
+    list-style: none;
+    padding: 0;
+  }
+
+  img,
+  picture,
+  svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  input,
+  button,
+  textarea,
+  select {
+    font: inherit;
+    color: inherit;
+  }
+
+  [hidden] {
+    display: none !important;
+  }
+
+  /* WCAG 2.3.3: honour a reduced-motion preference everywhere. */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer base {
+  body {
+    /* The generator pins a floating search trigger to the bottom-right on
+       phones; this keeps it from resting over the final control. */
+    padding-block-end: var(--space-l);
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    font-size: var(--step-0);
+    line-height: var(--lh-body);
+    letter-spacing: -0.011em;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    line-height: var(--lh-head);
+    text-wrap: balance;
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  h1 {
+    font-size: var(--step-3);
+    font-weight: 700;
+    letter-spacing: -0.022em;
+  }
+
+  h2 {
+    font-size: var(--step-2);
+    letter-spacing: -0.019em;
+  }
+
+  h3 {
+    font-size: var(--step-1);
+    line-height: var(--lh-sub);
+    letter-spacing: -0.014em;
+  }
+
+  @media (min-width: 48rem) {
+    h1 {
+      font-size: var(--step-4);
+    }
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+  }
+
+  a:hover {
+    color: var(--accent-hover);
+    text-decoration-thickness: 2px;
+  }
+
+  /* WCAG 2.4.13: a focus indicator visible on every ground. */
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  :focus:not(:focus-visible) {
+    outline: none;
+  }
+
+  code,
+  kbd {
+    font-family: var(--font-mono);
+    font-size: 0.9em;
+    letter-spacing: 0;
+  }
+
+  :not(pre) > code {
+    padding: 0.1em 0.382em;
+    border-radius: 0.382rem;
+    background: var(--accent-soft);
+    color: var(--on-accent-soft);
+  }
+
+  /* A fenced block cannot reflow, so it scrolls inside its own box
+     (WCAG 1.4.10), and is focusable so a keyboard user can reach it. */
+  pre {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    padding: var(--space-xs);
+    background: var(--surface-soft);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-sm);
+  }
+
+  pre:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  pre code {
+    background: none;
+    padding: 0;
+    white-space: pre;
+  }
+}
+
+@layer layout {
+  .container {
+    width: 100%;
+    max-width: calc(var(--wide) + 2 * var(--gutter));
+    margin-inline: auto;
+    padding-inline: var(--gutter);
+  }
+
+  .prose {
+    max-width: var(--measure);
+  }
+
+  .prose > * + * {
+    margin-block-start: var(--space-xs);
+  }
+
+  /* 1.4.8 Visual Presentation (AAA): paragraph spacing at least 1.5x line
+     spacing. ssg wraps rendered Markdown in its own element, so the rule
+     targets siblings at any depth. 2.618rem is the phi step that clears
+     1.5 x (17px x 1.618). */
+  .prose :where(p, ul, ol, pre, blockquote, table, dl, figure, .table-wrap)
+    + :where(p, ul, ol, pre, blockquote, table, dl, figure, .table-wrap) {
+    margin-block-start: var(--space-m);
+  }
+
+  .prose h2 {
+    margin-block: var(--space-l) var(--space-xs);
+    font-size: var(--step-2);
+  }
+
+  .prose h3 {
+    margin-block: var(--space-m) var(--space-2xs);
+  }
+
+  .prose :where(h2, h3):first-child {
+    margin-block-start: 0;
+  }
+
+  .prose ul,
+  .prose ol {
+    padding-inline-start: var(--space-s);
+  }
+
+  .prose li + li {
+    margin-block-start: var(--space-2xs);
+  }
+
+  .prose li::marker {
+    color: var(--accent);
+  }
+
+  .prose blockquote {
+    padding-inline-start: var(--space-xs);
+    border-inline-start: 3px solid var(--brand);
+    color: var(--ink-soft);
+    font-size: var(--step-1);
+    line-height: var(--lh-sub);
+  }
+
+  .stack {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+  }
+
+  .section:where(:not(pre *)) {
+    padding-block: var(--space-l);
+  }
+
+  @media (min-width: 48rem) {
+    .section:where(:not(pre *)) {
+      padding-block: var(--space-xl);
+    }
+  }
+
+  .section-soft {
+    background: var(--surface-soft);
+    border-block: 1px solid var(--line-soft);
+  }
+
+  /* The 61.8 / 38.2 split, from 64rem up. */
+  .split {
+    display: grid;
+    gap: var(--space-m);
+  }
+
+  @media (min-width: 64rem) {
+    .split {
+      grid-template-columns: 38.2fr 61.8fr;
+      gap: var(--space-l);
+    }
+  }
+
+  .skip-link {
+    position: absolute;
+    inset-inline-start: -9999px;
+    top: 0;
+    z-index: 1000;
+  }
+
+  .skip-link:focus {
+    inset-inline-start: var(--space-xs);
+    top: var(--space-xs);
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    background: var(--accent);
+    color: var(--accent-ink);
+    padding: var(--space-2xs) var(--space-xs);
+    border-radius: var(--radius-sm);
+    font-weight: 600;
+  }
+}
+
+@layer components {
+  /* ---------- header + navigation ---------- */
+  /* Opaque by default; frosted where backdrop-filter exists and the
+     reader has not asked for less transparency. */
+  .site-header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--surface);
+    border-block-end: 1px solid var(--line-soft);
+  }
+
+  @supports ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+    .site-header {
+      background: color-mix(in srgb, var(--surface) 84%, transparent);
+      -webkit-backdrop-filter: saturate(180%) blur(20px);
+      backdrop-filter: saturate(180%) blur(20px);
+    }
+  }
+
+  @media (prefers-reduced-transparency: reduce) {
+    .site-header {
+      background: var(--surface);
+      -webkit-backdrop-filter: none;
+      backdrop-filter: none;
+    }
+  }
+
+  .header-inner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3xs) var(--space-2xs);
+    min-height: 4.236rem;
+  }
+
+  .brand {
+    display: inline-flex;
+    align-items: center;
+    min-width: 0;
+    min-height: 2.75rem;
+    gap: var(--space-2xs);
+    font-size: var(--step-0);
+    font-weight: 600;
+    letter-spacing: -0.014em;
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .brand .theme-mark {
+    color: var(--brand);
+  }
+
+  :root[data-theme="dark"] .brand .theme-mark {
+    color: var(--accent);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .brand .theme-mark {
+      color: var(--accent);
+    }
+  }
+
+  .brand:hover {
+    color: var(--ink);
+  }
+
+  .site-nav {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3xs);
+    min-width: 0;
+  }
+
+  .nav-menu {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    list-style: none;
+    margin: 0 var(--space-2xs) 0 0;
+    padding: 0;
+  }
+
+  .nav-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    color: var(--ink-soft);
+    font-weight: 500;
+    font-size: var(--step--1);
+    letter-spacing: 0;
+    text-decoration: none;
+  }
+
+  .nav-link:hover,
+  .nav-link[aria-current="page"] {
+    color: var(--accent);
+  }
+
+  .nav-link[aria-current="page"] {
+    text-decoration: underline;
+    text-decoration-color: var(--brand);
+    text-underline-offset: 0.618em;
+    text-decoration-thickness: 2px;
+  }
+
+  /* WCAG 2.5.5: every control a 44px target. */
+  .nav-toggle,
+  .theme-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.75rem;
+    min-height: 2.75rem;
+    padding: 0;
+    background: transparent;
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    cursor: pointer;
+  }
+
+  .nav-toggle {
+    display: none;
+  }
+
+  .nav-toggle:hover,
+  .theme-toggle:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+
+  .nav-toggle svg {
+    width: 1.272rem;
+    height: 1.272rem;
+  }
+
+  .nav-toggle[aria-expanded="true"] .icon-open,
+  .nav-toggle .icon-close {
+    display: none;
+  }
+
+  .nav-toggle[aria-expanded="true"] .icon-close {
+    display: block;
+  }
+
+  /* ---------- hero: the blue-hour sky ---------- */
+  .hero {
+    position: relative;
+    padding-block: var(--space-l);
+    background:
+      radial-gradient(60% 70% at 88% 100%, rgb(242 184 107 / 16%), transparent 70%),
+      linear-gradient(180deg, var(--wash) 0%, var(--bg) 100%);
+    border-block-end: 1px solid var(--line-soft);
+  }
+
+  @media (min-width: 48rem) {
+    .hero {
+      padding-block: var(--space-xl);
+    }
+  }
+
+  /* The beonux Fold wallpaper (CloudCDN stock, local byte-identical copy)
+     as a faint texture over the sky gradient: amber and slate bands that
+     echo the palette. Off for reduced transparency, forced colours and
+     print; text over it is measured by the gradient gate. */
+  .hero,
+  .page-head {
+    position: relative;
+    isolation: isolate;
+  }
+
+  .hero::before,
+  .page-head::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background: var(--fold-s) center / cover no-repeat;
+    opacity: var(--fold-strength);
+  }
+
+  @media (min-width: 40.0625rem) {
+    .hero::before,
+    .page-head::before {
+      background-image: var(--fold-m);
+    }
+  }
+
+  @media (min-width: 75.0625rem) {
+    .hero::before,
+    .page-head::before {
+      background-image: var(--fold-l);
+    }
+  }
+
+  @media (prefers-reduced-transparency: reduce), (forced-colors: active), print {
+    .hero::before,
+    .page-head::before {
+      display: none;
+    }
+  }
+
+  .hero-grid {
+    display: grid;
+    gap: var(--space-m);
+    align-items: center;
+  }
+
+  @media (min-width: 64rem) {
+    .hero-grid {
+      grid-template-columns: 61.8fr 38.2fr;
+      gap: var(--space-l);
+    }
+  }
+
+  .hero-copy {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    max-width: var(--measure);
+  }
+
+  .hero-copy h1 {
+    font-size: var(--step-3);
+  }
+
+  @media (min-width: 48rem) {
+    .hero-copy h1 {
+      font-size: var(--step-5);
+      line-height: 1.05;
+    }
+  }
+
+  .hero-copy .cta-row {
+    margin-block-start: var(--space-2xs);
+  }
+
+  .hero-note {
+    color: var(--ink-muted);
+    font-size: var(--step-0);
+  }
+
+  .eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2xs);
+    font-size: var(--step--1);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+
+  .eyebrow::before {
+    content: "";
+    flex: none;
+    inline-size: var(--space-s);
+    block-size: 2px;
+    background: var(--brand);
+  }
+
+  :root[data-theme="dark"] .eyebrow::before {
+    background: var(--amber);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .eyebrow::before {
+      background: var(--amber);
+    }
+  }
+
+  .lead {
+    font-size: var(--step-1);
+    line-height: var(--lh-lead);
+    letter-spacing: -0.014em;
+    color: var(--ink-soft);
+    max-width: var(--measure);
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2xs);
+  }
+
+  /* ---------- evidence card (hero visual: real theme UI) ---------- */
+  .evidence {
+    display: grid;
+    gap: var(--space-2xs);
+    min-width: 0;
+  }
+
+  .evidence-card {
+    display: grid;
+    gap: var(--space-xs);
+    padding: var(--space-s);
+    background: var(--surface);
+    border: 1px solid var(--line-soft);
+    border-block-start: 3px solid var(--brand);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-md);
+  }
+
+  .evidence-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3xs) var(--space-2xs);
+    font-size: var(--step--1);
+    color: var(--ink-muted);
+  }
+
+  .badge-amber {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 var(--space-2xs);
+    border-radius: 999px;
+    background: var(--amber);
+    color: var(--on-amber);
+    font-size: var(--step--1);
+    font-weight: 600;
+    letter-spacing: 0;
+  }
+
+  .evidence-title {
+    font-size: var(--step-1);
+    font-weight: 600;
+    line-height: var(--lh-sub);
+    letter-spacing: -0.014em;
+    color: var(--ink);
+  }
+
+  .evidence-meta {
+    margin-block-start: calc(var(--space-2xs) * -1);
+    font-size: var(--step--1);
+    color: var(--ink-muted);
+  }
+
+  .evidence-quote {
+    padding-inline-start: var(--space-xs);
+    border-inline-start: 3px solid var(--brand);
+    color: var(--ink-soft);
+  }
+
+  .evidence-checks {
+    display: grid;
+    gap: var(--space-3xs);
+    padding-block-start: var(--space-xs);
+    border-block-start: 1px solid var(--line-soft);
+    font-size: var(--step--1);
+    color: var(--ink-soft);
+  }
+
+  .evidence-checks li {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2xs);
+  }
+
+  .evidence-checks svg {
+    flex: none;
+    width: 1.272rem;
+    height: 1.272rem;
+    color: var(--accent);
+  }
+
+  .evidence figcaption {
+    font-size: var(--step--1);
+    color: var(--ink-muted);
+  }
+
+  /* ---------- buttons ---------- */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2xs);
+    min-height: 2.75rem;
+    padding-inline: var(--space-s);
+    border-radius: 999px;
+    font-weight: 500;
+    font-size: var(--step-0);
+    letter-spacing: -0.011em;
+    text-decoration: none;
+    border: 1px solid transparent;
+    cursor: pointer;
+  }
+
+  .btn svg {
+    width: 1.272rem;
+    height: 1.272rem;
+  }
+
+  .btn-primary {
+    background: var(--accent);
+    color: var(--accent-ink);
+  }
+
+  .btn-primary:hover {
+    background: var(--accent-hover);
+    color: var(--accent-ink);
+  }
+
+  :root[data-theme="dark"] .btn-primary:hover {
+    background: var(--accent-hover);
+    color: var(--accent-ink);
+  }
+
+  .btn-secondary {
+    background: transparent;
+    color: var(--accent);
+    border-color: var(--line);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--accent);
+    border-color: var(--accent);
+  }
+
+  .btn-secondary:hover,
+  .btn-outline:hover {
+    border-color: var(--accent);
+    color: var(--accent-hover);
+  }
+
+  /* ---------- section heads ---------- */
+  .section-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    justify-content: space-between;
+    gap: var(--space-2xs) var(--space-m);
+    margin-block-end: var(--space-m);
+  }
+
+  .section-head > div {
+    display: grid;
+    gap: var(--space-2xs);
+    max-width: var(--measure);
+  }
+
+  .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-3xs);
+    min-height: 2.75rem;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .text-link svg {
+    width: 1.272rem;
+    height: 1.272rem;
+  }
+
+  .text-link:hover {
+    text-decoration: underline;
+  }
+
+  /* ---------- reference list (recent writing) ---------- */
+  .ref-list {
+    display: grid;
+    gap: 0;
+    counter-reset: ref;
+  }
+
+  @media (min-width: 64rem) {
+    .ref-list {
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-m);
+    }
+  }
+
+  .ref {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-content: start;
+    gap: var(--space-3xs) var(--space-xs);
+    padding-block: var(--space-s);
+    border-block-start: 1px solid var(--line);
+  }
+
+  .ref-num {
+    grid-row: span 3;
+    font-size: var(--step-1);
+    font-weight: 600;
+    line-height: var(--lh-sub);
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+  }
+
+  .ref-kind {
+    font-size: var(--step--1);
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+  }
+
+  .ref h3 {
+    font-size: var(--step-1);
+  }
+
+  .ref h3 a {
+    color: var(--ink);
+    text-decoration: none;
+  }
+
+  .ref h3 a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+
+  .ref p:last-child {
+    color: var(--ink-soft);
+  }
+
+  /* ---------- notes (home prose beside its label) ---------- */
+  .notes-label {
+    display: grid;
+    align-content: start;
+    gap: var(--space-2xs);
+  }
+
+  @media (min-width: 64rem) {
+    .notes-label {
+      position: sticky;
+      top: calc(4.236rem + var(--space-m));
+      align-self: start;
+    }
+  }
+
+  .notes-label p:last-child {
+    color: var(--ink-muted);
+  }
+
+  /* ---------- closing band ---------- */
+  .band {
+    display: grid;
+    gap: var(--space-xs);
+    padding: var(--space-m) var(--space-s);
+    background:
+      radial-gradient(50% 90% at 100% 100%, rgb(31 95 214 / 45%), transparent 70%),
+      var(--band);
+    color: var(--band-ink);
+    border-block-start: 3px solid var(--amber);
+    border-radius: var(--radius);
+  }
+
+  @media (min-width: 48rem) {
+    .band {
+      padding: var(--space-l);
+    }
+  }
+
+  .band h2 {
+    color: var(--band-ink);
+    max-width: var(--measure);
+  }
+
+  .band p {
+    color: var(--band-soft);
+    max-width: var(--measure);
+  }
+
+  .band .btn-primary {
+    background: var(--band-soft);
+    color: var(--band);
+  }
+
+  .band .btn-primary:hover {
+    background: var(--band-ink);
+    color: var(--band);
+  }
+
+  .band .btn-secondary {
+    color: var(--band-ink);
+    border-color: var(--band-soft);
+  }
+
+  .band .btn-secondary:hover {
+    color: var(--band-ink);
+    border-color: var(--band-ink);
+  }
+
+  .band a:focus-visible {
+    outline-color: var(--amber);
+  }
+
+  /* ---------- inner page head ---------- */
+  .page-head {
+    padding-block: var(--space-l) var(--space-m);
+    background: linear-gradient(180deg, var(--wash) 0%, var(--bg) 100%);
+    border-block-end: 1px solid var(--line-soft);
+  }
+
+  @media (min-width: 48rem) {
+    .page-head {
+      padding-block: var(--space-xl) var(--space-l);
+    }
+  }
+
+  .page-head .container {
+    display: grid;
+    gap: var(--space-xs);
+  }
+
+  .page-head h1 {
+    max-width: var(--measure);
+  }
+
+  .byline {
+    color: var(--ink-muted);
+    font-size: var(--step--1);
+  }
+
+  /* ---------- cards ---------- */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius);
+    padding: var(--space-s);
+  }
+
+  .card h3 {
+    margin-block-end: var(--space-3xs);
+  }
+
+  .card p {
+    color: var(--ink-muted);
+  }
+
+  .badge {
+    display: inline-block;
+    background: var(--accent-soft);
+    color: var(--on-accent-soft);
+    font-size: var(--step--1);
+    font-weight: 600;
+    padding: 0 var(--space-2xs);
+    border-radius: 999px;
+  }
+
+  /* ---------- tables ---------- */
+  /* Emitted by the generator around every table; focusable, because a
+     scroll region a keyboard user cannot reach is unreachable content. */
+  .table-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius-sm);
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .table-wrap:focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--surface);
+  }
+
+  th,
+  td {
+    text-align: start;
+    padding: var(--space-2xs) var(--space-xs);
+    border-block-end: 1px solid var(--line-soft);
+    font-size: var(--step--1);
+    line-height: var(--lh-body);
+  }
+
+  /* Skeletonic breaks words anywhere; a table cell should wrap at spaces
+     and let its own scroll container take the overflow instead. */
+  th,
+  td {
+    overflow-wrap: normal;
+  }
+
+  th:first-child,
+  td:first-child {
+    white-space: nowrap;
+  }
+
+  th {
+    font-weight: 600;
+    color: var(--on-accent-soft);
+    background: var(--accent-soft);
+  }
+
+  td {
+    color: var(--ink-soft);
+  }
+
+  tbody tr:last-child td {
+    border-block-end: none;
+  }
+
+  /* ---------- forms ---------- */
+  .contact-form {
+    max-width: var(--measure);
+    margin-block-start: var(--space-m);
+    padding: var(--space-s);
+    background: var(--surface);
+    border: 1px solid var(--line-soft);
+    border-radius: var(--radius);
+  }
+
+  .field {
+    display: grid;
+    gap: var(--space-3xs);
+  }
+
+  .field label {
+    font-weight: 600;
+    font-size: var(--step--1);
+  }
+
+  .field input,
+  .field textarea {
+    width: 100%;
+    min-height: 2.75rem;
+    padding: var(--space-2xs) var(--space-xs);
+    background: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+  }
+
+  .field textarea {
+    min-height: 9rem;
+    resize: vertical;
+  }
+
+  .hint {
+    font-size: var(--step--1);
+    color: var(--ink-muted);
+  }
+
+  /* ---------- footer ---------- */
+  .site-footer {
+    border-block-start: 1px solid var(--line-soft);
+    background: var(--surface-soft);
+    padding-block: var(--space-l) var(--space-s);
+    margin-block-start: 0;
+    color: var(--ink-muted);
+    font-size: var(--step--1);
+  }
+
+  .footer-cols {
+    display: grid;
+    gap: var(--space-s);
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  }
+
+  .footer-cols h2 {
+    font-size: var(--step--1);
+    font-weight: 600;
+    letter-spacing: 0;
+    color: var(--ink);
+    margin-block-end: var(--space-3xs);
+  }
+
+  .footer-cols ul {
+    display: grid;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .site-footer a {
+    color: var(--ink-soft);
+    text-decoration: none;
+  }
+
+  .site-footer a:hover {
+    color: var(--accent);
+    text-decoration: underline;
+  }
+
+  .footer-legal {
+    margin-block-start: var(--space-s);
+    padding-block-start: var(--space-2xs);
+    border-block-start: 1px solid var(--line-soft);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0 var(--space-m);
+    justify-content: space-between;
+  }
+
+  .footer-legal .made-with-ssg {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+
+}
+
+/* ---------------------------------------------------------------------
+   Mobile navigation.
+
+   The menu collapses behind a disclosure button below 48rem. The button
+   is rendered in the markup unconditionally and hidden with CSS above the
+   breakpoint, so the control that the stylesheet reveals always exists —
+   the previous release hid `.nav-menu` here and revealed a `.nav-toggle`
+   that no layout emitted, leaving phones with no navigation at all.
+   --------------------------------------------------------------------- */
+@layer components {
+  /* Without JavaScript the disclosure button cannot open anything, so the
+     menu is shown expanded and the button withdrawn. The alternative is a
+     control that does nothing guarding navigation that cannot be reached —
+     which is how the previous release shipped a site with no mobile nav at
+     all, by a different route. */
+  html.no-js .nav-toggle {
+    display: none;
+  }
+
+  @media (max-width: 47.999rem) {
+    html.no-js .nav-menu {
+      display: flex;
+      position: static;
+      box-shadow: none;
+    }
+
+    .nav-toggle {
+      display: inline-flex;
+      order: 2;
+    }
+
+    .nav-menu {
+      display: none;
+      position: absolute;
+      inset-inline: 0;
+      top: 100%;
+      flex-direction: column;
+      align-items: stretch;
+      gap: 0;
+      margin: 0;
+      padding: var(--space-3xs) var(--gutter) var(--space-xs);
+      background: var(--surface);
+      border-block-end: 1px solid var(--line-soft);
+      box-shadow: var(--shadow-md);
+    }
+
+    .nav-menu[data-open="true"] {
+      display: flex;
+    }
+
+    .nav-menu li {
+      border-block-end: 1px solid var(--line-soft);
+    }
+
+    .nav-menu li:last-child {
+      border-block-end: none;
+    }
+
+    .nav-link {
+      display: flex;
+      justify-content: flex-start;
+      font-size: var(--step-0);
+      padding: var(--space-2xs) 0;
+    }
+
+    .site-header {
+      position: relative;
+    }
+  }
+}
+
+/* ---------------------------------------------------------------------
+   Print.
+
+   A sticky header and a fixed search trigger repeat on every sheet, and
+   the dark surfaces are a full cartridge. Measured by rendering each page
+   under `@media print` rather than by eyeballing a preview.
+   --------------------------------------------------------------------- */
+@media print {
+  .site-header,
+  #ssg-search-widget,
+  .theme-toggle,
+  .nav-toggle,
+  .skip-link {
+    display: none !important;
+  }
+
+  :root,
+  :root[data-theme="dark"] {
+    --bg: #ffffff;
+    --bg-soft: #ffffff;
+    --surface: #ffffff;
+    --surface-soft: #ffffff;
+    --ink: #000000;
+    --ink-soft: #1a1a1a;
+    --ink-muted: #333333;
+    --accent: #000000;
+    --line: #666666;
+    --line-soft: #999999;
+    color-scheme: light;
+  }
+
+  body {
+    padding-block-end: 0;
+    background: #fff;
+    color: #000;
+  }
+
+  /* A link reading "here" is useless once the href is gone. */
+  .prose a[href^="http"]::after {
+    content: " (" attr(href) ")";
+    font-size: 0.85em;
+    word-break: break-all;
+  }
+
+  .card,
+  .table-wrap,
+  pre {
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .site-footer {
+    margin-block-start: var(--space-m);
+  }
+
+  .notes-label {
+    position: static;
+  }
+}
+
+/* Attribution link. The colour is inherited from the footer so the pair is one
+   the contrast gate already verifies in styles.css, rather than a new literal
+   that nothing checks. The 44px box meets the AAA target-size minimum. */
+.made-with-ssg {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: inherit;
+}
+
+/* ---------------------------------------------------------------------
+   Increase Contrast (macOS / iOS "Increase Contrast", and the same user
+   preference on other platforms).
+
+   Tokens only, so every rule that already consumes them follows. Muted
+   and soft inks collapse onto the full-strength ink, and the hairline
+   rules become the border colour, which is the part that disappears
+   first for anyone who asked for more contrast.
+   --------------------------------------------------------------------- */
+@media (prefers-contrast: more) {
+  :root,
+  :root[data-theme="light"],
+  :root[data-theme="dark"] {
+    --ink-soft: var(--ink);
+    --ink-muted: var(--ink);
+    --rule: var(--line);
+  }
+}
+
+/* ---------------------------------------------------------------------
+   Forced colours (Invert Colors, Windows High Contrast, and similar).
+
+   The OS replaces the palette wholesale here, so the job is not to
+   restyle but to make sure nothing that was carried by colour alone
+   disappears with it. Focus rings and borders get explicit system
+   colours; links get LinkText so they stay identifiable as links.
+   --------------------------------------------------------------------- */
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+  a {
+    color: LinkText;
+  }
+  a:visited {
+    color: VisitedText;
+  }
+  /* A button distinguished only by its background becomes invisible
+     when the background is forced; give it an edge that is not. */
+  .btn,
+  .btn-primary {
+    border: 1px solid ButtonText;
+    forced-color-adjust: none;
+    background: ButtonFace;
+    color: ButtonText;
+  }
+  .skip-link {
+    background: Canvas;
+    color: CanvasText;
+    border: 1px solid CanvasText;
+  }
+}
+
+/* ---------------------------------------------------------------------
+   Wide colour (Display P3).
+
+   Only where the display can show more: the blue and amber of the owner's
+   palette gain a fifth more chroma at the same OKLCH lightness and hue, so
+   contrast is unchanged (`scripts/contrast.py` re-checks these values).
+   The pale dark-mode blues are already at the edge of P3 and stay sRGB.
+   --------------------------------------------------------------------- */
+@media (color-gamut: p3) {
+  :root,
+  :root[data-theme="light"] {
+    --accent: color(display-p3 0.1001 0.2456 0.6610);
+    --brand: color(display-p3 0.1372 0.3392 0.8889);
+    --focus: color(display-p3 0.1372 0.3392 0.8889);
+    --amber: color(display-p3 0.9415 0.7199 0.3914);
+  }
+
+  :root[data-theme="dark"] {
+    --brand: color(display-p3 0.1372 0.3392 0.8889);
+    --focus: color(display-p3 0.9415 0.7199 0.3914);
+    --amber: color(display-p3 0.9415 0.7199 0.3914);
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --focus: color(display-p3 0.9415 0.7199 0.3914);
+    }
+  }
+}
+
+/* WCAG 2.5.5 Target Size (Enhanced, AAA) — 44x44 CSS px.
+ *
+ * Footer and navigation links are lists of controls, not running text, so
+ * 2.5.5's "inline" exception does not cover them; a 17px-tall footer link is
+ * a real failure. The rules below are the same treatment Lucid has always
+ * used, applied here after the browser gate was widened from three themes to
+ * all nine and found these. */
+footer a,
+.brand,
+.suite-link,
+.made-with-ssg,
+.taxonomy-page-list a,
+.taxonomy-term-list a {
+  display: inline-flex;
+  align-items: center;
+  /* min-width, not justify-content: centring would pull short labels like
+     "RSS" away from the left edge the rest of the column lines up on. The
+     target grows to the right; the text stays where it was. */
+  min-height: 44px;
+  min-width: 44px;
+}
+
+.nav-link {
+  min-width: 44px;
+}
+
+.skip-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* A card's title is a link and a target in its own right, not running text. */
+.card h3 a,
+.ref h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+/* WCAG 2.4.11/2.4.12 Focus Not Obscured. The header is sticky, so scrolling to
+   a focused control - or to a fragment - can park it underneath. Lucid, Quill
+   and Stablo have always set this; the browser gate only covered those three,
+   so the other six never showed the symptom. 7rem clears this header at its
+   tallest (95px, measured across the widths the reflow gate uses). */
+html {
+  scroll-padding-top: 7rem;
+}
+
+/* Taxonomy pages (_layouts/tera/base.html) shipped these as an inline
+ * <style>, which forced style-src 'unsafe-inline' on eight pages while
+ * every other page in the suite runs style-src 'self'. The rules are
+ * scoped to [data-theme-mode], so they match nothing elsewhere. */
+/* Theme Mode Variables & Overrides */
+:root[data-theme-mode="light"], [data-theme-mode="light"] {
+  --bg-canvas: #f8faff !important;
+  --bg-surface: #ffffff !important;
+  --bg-subtle: #eef3ff !important;
+  --bg-glass: rgb(255 255 255 / 85%) !important;
+  --text-headline: #0b1f4d !important;
+  --text-body: #0b1f4d !important;
+  --border-hairline: rgb(11 31 77 / 14%) !important;
+  color-scheme: light !important;
+}
+
+:root[data-theme-mode="dark"], [data-theme-mode="dark"] {
+  --bg-canvas: #06122e !important;
+  --bg-surface: #0b1f4d !important;
+  --bg-subtle: #0e2557 !important;
+  --bg-glass: rgb(11 31 77 / 85%) !important;
+  --text-headline: #f3f7ff !important;
+  --text-body: #f3f7ff !important;
+  --border-hairline: rgb(217 230 255 / 16%) !important;
+  color-scheme: dark !important;
+}
+
+/* Theme Switcher Styles */
+.theme-switcher {
+  display: inline-flex;
+  gap: 2px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border-hairline);
+  padding: 3px;
+  border-radius: 980px;
+}
+.theme-btn {
+  background: transparent;
+  border: none;
+  border-radius: 980px;
+  padding: 4px 7px;
+  color: var(--text-headline);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  opacity: 0.65;
+}
+.theme-btn:hover {
+  opacity: 1;
+}
+.theme-btn.active {
+  background: var(--bg-surface);
+  box-shadow: 0 1px 4px rgba(0,0,0,0.15);
+  opacity: 1;
+}
+
+/* Search Trigger & Modal Styles */
+.search-trigger {
+  border-radius: 980px !important;
+  border: 1px solid var(--border-hairline) !important;
+  background: var(--bg-subtle) !important;
+  color: var(--text-headline) !important;
+  padding: 0.35rem 0.85rem !important;
+}
+/* `.search-modal` sets display:flex, and an author rule beats the user agent's
+   [hidden] {display:none}. Without this the dialog, marked hidden in the
+   markup, would render over the page on every load. */
+.search-modal[hidden] {
+  display: none;
+}
+
+.search-modal {
+  position: fixed;
+  top: 0; left: 0; width: 100vw; height: 100vh;
+  z-index: 9999;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 10vh;
+}
+.search-backdrop {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(8px);
+}
+.search-dialog {
+  position: relative;
+  width: 90%;
+  max-width: 580px;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.search-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-hairline);
+}
+.search-input {
+  flex: 1;
+  border: none;
+  background: transparent;
+  color: var(--text-headline);
+  font-size: 1.1rem;
+  outline: none;
+}
+.search-close {
+  background: none;
+  border: none;
+  color: var(--text-headline);
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+.search-results {
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: 8px 0;
+}
+.search-item {
+  padding: 10px 18px;
+  display: block;
+  text-decoration: none;
+  color: var(--text-headline);
+  border-bottom: 1px solid var(--border-hairline);
+  transition: background 0.15s ease;
+}
+.search-item:hover, .search-item.selected {
+  background: var(--bg-subtle);
+}
+.search-item-title {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+.search-item-desc {
+  font-size: 0.82rem;
+  opacity: 0.75;
+  margin-top: 2px;
+}
+.search-empty {
+  padding: 24px;
+  text-align: center;
+  opacity: 0.6;
+}
+
+/* An inline `style="justify-content:center"` cannot survive `style-src 'self'`:
+   Chrome refuses to apply it and logs a CSP violation. Used by 404.html, which
+   no gate visits - a 404 page has no index.html for the page set to find. */
+.cta-row-centred {
+  justify-content: center;
+}
+
+/* Stable, in-flow search trigger for both current and legacy SSG output. */
+.site-nav > [data-ssg-search] {
+  flex: 0 0 2.75rem;
+  width: 2.75rem;
+  height: 2.75rem;
+}
+.site-nav > #ssg-search-btn {
+  position: static;
+  inset: auto;
+  flex: 0 0 2.75rem;
+  justify-content: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  padding: 0;
+}
+/* The generator's widget stylesheet is unlayered, so the theme's re-skin
+   has to be unlayered too, or the layered rules above lose to it, and
+   one class more specific than its `:root:not([data-theme]) #id` rules. */
+.site-header .header-inner .site-nav > #ssg-search-btn,
+.site-header .header-inner .site-nav > #ssg-search-btn:hover {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  box-shadow: none;
+}
+.site-header .header-inner .site-nav > #ssg-search-btn:hover {
+  color: var(--accent);
+  border-color: var(--accent);
+}
+.site-nav > #ssg-search-btn svg {
+  width: 1.272rem;
+  height: 1.272rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.site-nav > #ssg-search-btn span,
+.site-nav > #ssg-search-btn kbd { display: none; }
+
+/* Bilingual safety net.
+   A heading that cannot break pushes its grid past the viewport as soon as
+   the translation is longer than the English — which is how Kairo and
+   Steward failed 1.4.4 and 1.4.10 once French pages existed. `break-word`
+   only acts when a word genuinely does not fit, so it changes nothing for
+   copy that already fits. */
+h1, h2, h3, h4, p, li, dd, dt, figcaption { overflow-wrap: break-word; }
+
+/* A grid or flex item's automatic minimum size is its min-content width, so
+   one long word can push its track wider than the viewport however narrow
+   the column is meant to be. Prism's French home page overflowed by three
+   pixels at 320px on CI and not at all locally: the same markup, different
+   font metrics, a min-content floor that landed either side of the track on
+   each platform. `min-width: 0` removes the floor so the track honours the
+   column instead of the longest word. */
+.hero-copy, .hero-stage, .eyebrow-hero, .hero-lead, .cta-row { min-width: 0; }
+
+/* `overflow-wrap: break-word` stops a long word painting outside its box but
+   deliberately does not change the element's min-content size, so a grid
+   track sized from that content is still as wide as the longest word —
+   which is why the rule above was not enough on its own. `anywhere` is the
+   one that reduces min-content, and it still only breaks a word that cannot
+   otherwise fit. French "L'infrastructure" at hero size is 254px against a
+   288px column here, and wider than that on CI's font metrics. */
+.hero-copy :is(h1, h2, p) { overflow-wrap: anywhere; }
+
+/* A sticky masthead can cover whatever the keyboard scrolls to, which is
+   what WCAG 2.4.11 and 2.4.12 forbid. Reserving its height as scroll
+   padding means a focused element always comes to rest below it. */
+html { scroll-padding-block-start: 5.5rem; }
+
+@media (max-width: 48rem) {
+  html { scroll-padding-block-start: 4.5rem; }
+}
+
+/* A consistent proportional rhythm below every heading level. */
+:where(h1, h2, h3, h4, h5, h6) { padding-block-end: calc(1em / var(--gr) / var(--gr)); }
+.site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; padding: 0; margin: 0; white-space: nowrap; }
+
+/* Voxt is the canonical three-state mode control for every theme. */
+#mode-toggle.theme-toggle {
+  appearance: none;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  box-shadow: none;
+  cursor: pointer;
+  display: flex;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--step-1);
+  line-height: 1;
+}
+#mode-toggle .visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+#mode-toggle .theme-icon {
+  display: block;
+  position: relative;
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}
+
+#mode-toggle .theme-icon::before,
+#mode-toggle .theme-icon::after {
+  content: "";
+  position: absolute;
+  box-sizing: border-box;
+}
+
+:root:not([data-theme]) #mode-toggle .theme-icon::before {
+  inset: 5% 0 24%;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+}
+
+:root:not([data-theme]) #mode-toggle .theme-icon::after {
+  inset: auto 25% 8%;
+  border-block-end: 1.5px solid currentColor;
+}
+
+:root[data-theme="light"] #mode-toggle .theme-icon::before {
+  inset: 25%;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+
+:root[data-theme="light"] #mode-toggle .theme-icon::after {
+  inset: 0;
+  background: repeating-conic-gradient(currentColor 0deg 10deg, transparent 10deg 45deg);
+  mask-image: radial-gradient(circle, transparent 51%, #000 53%, #000 68%, transparent 70%);
+}
+
+:root[data-theme="dark"] #mode-toggle .theme-icon::before {
+  inset: 4%;
+  border-radius: 50%;
+  background: currentColor;
+  mask-image: radial-gradient(circle at 70% 25%, transparent 47%, #000 50%);
+}
+/* Keep display headings balanced as their container narrows. */
+main h1 {
+  text-wrap: balance;
+  font-optical-sizing: auto;
+}
+
+main h1:lang(en, fr) {
+  letter-spacing: -0.022em;
+}
+
+main :is(.lead, .hero-lead) {
+  text-wrap: pretty;
+}
+
+main :is(.hero-copy, .hero-grid, .hero-inner) h1 {
+  max-inline-size: 29ch;
+}
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
+
+
+/* The FAQ closes a prose page: a 4.236rem break from the text above. */
+.prose .faq {
+  margin-block-start: 4.236rem;
+}
+
+/* ==========================================================================
+   FAQ: the gallery's shared question list (same markup in every theme).
+   section.faq > .faq-title + .faq-list > details.faq-item > summary
+   + .faq-answer. Hairline rules between items, no cards; a plus drawn
+   with two CSS bars whose upright turns flat to make a minus when the
+   item opens. Native <details>, so it works without script. The theme
+   maps its own tokens onto the five --faq-* properties below; spacing
+   and type come from the phi scale (0.382, 0.618, 1, 1.618, 2.618 rem;
+   question at step 1, 1.272rem; answer at body size, line-height phi).
+   ========================================================================== */
+.faq {
+  --faq-ink: var(--ink);
+  --faq-soft: var(--ink-soft);
+  --faq-line: var(--line);
+  --faq-accent: var(--accent);
+  --faq-focus: var(--focus);
+}
+.faq .faq-title {
+  margin-block: 0 1.618rem;
+}
+.faq-list {
+  margin: 0;
+  padding: 0;
+  border-block-start: 1px solid var(--faq-line);
+}
+.faq-item {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-block-end: 1px solid var(--faq-line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.faq-item > summary {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  min-block-size: 2.75rem;
+  margin: 0;
+  padding-block: 1rem;
+  padding-inline: 0 2.618rem;
+  list-style: none;
+  cursor: pointer;
+  color: var(--faq-ink);
+  font-size: 1.272rem;
+  font-weight: 600;
+  line-height: 1.236;
+  letter-spacing: normal;
+  text-wrap: balance;
+}
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item > summary::marker {
+  content: "";
+}
+.faq-item > summary::before,
+.faq-item > summary::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 0.382rem;
+  inline-size: 1rem;
+  block-size: 0;
+  margin-block-start: -1px;
+  border-block-start: 2px solid currentColor;
+  transition: transform 0.25s ease;
+}
+.faq-item > summary::before {
+  transform: rotate(90deg);
+}
+.faq-item[open] > summary::before {
+  transform: rotate(180deg);
+}
+.faq-item[open] > summary::after {
+  transform: rotate(180deg);
+}
+.faq-item > summary:hover {
+  color: var(--faq-accent);
+}
+.faq-item > summary:focus-visible {
+  outline: 2px solid var(--faq-focus);
+  outline-offset: 2px;
+}
+@media (min-width: 48rem) {
+  .faq-item > summary {
+    padding-block: 1.618rem;
+  }
+}
+.faq-answer {
+  max-inline-size: 41.5rem;
+  padding-block: 0 1.618rem;
+  padding-inline: 0 2.618rem;
+  color: var(--faq-soft);
+  font-size: 1rem;
+  line-height: 1.618;
+}
+.faq-answer > * {
+  margin-block: 0 0.618rem;
+}
+.faq-answer > :last-child {
+  margin-block-end: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    transition: none;
+  }
+}
+@media (forced-colors: active) {
+  .faq-list,
+  .faq-item {
+    border-color: CanvasText;
+  }
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    border-color: CanvasText;
+  }
+  .faq-item > summary:focus-visible {
+    outline-color: Highlight;
+  }
+}
+@media print {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    display: none;
+  }
+  .faq-item::details-content {
+    content-visibility: visible;
+    block-size: auto;
+  }
+  .faq-item > summary,
+  .faq-answer {
+    padding-inline-end: 0;
+  }
+}
+/* End FAQ. */
+
+/* Language selector colours, from this theme's own tokens. The rules
+   are the shared block below (shared/lang-switch/lang-switch.css). */
+.ap-lang { --ap-lang-surface: var(--surface); --ap-lang-ink: var(--ink); --ap-lang-focus: var(--focus); }
+
+/* lang-switch:start
+   The language selector every theme shares. Source:
+   shared/lang-switch/lang-switch.css; `python3 scripts/lang_switch.py sync`
+   copies it here and validate.py fails if the copy drifts. Edit the source,
+   never this block.
+
+   A <details> disclosure: the themes enforce `script-src 'self'` and the
+   semantics gate renders every page with JavaScript blocked, so the menu
+   has to open without script. main.js only adds Escape and outside-click.
+   Colours come from three custom properties the theme sets on `.ap-lang`
+   outside this block (--ap-lang-surface, --ap-lang-ink, --ap-lang-focus),
+   so each theme keeps its own palette and the toggle inherits the header's
+   text colour. The menu is frosted glass where the browser supports it and
+   the reader has not asked for less transparency; otherwise it is opaque. */
+.ap-lang { position: relative; display: inline-flex; flex: none; }
+.ap-lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding-block: 0;
+  padding-inline: .875rem;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+/* Both spellings: Safari still ships the WebKit pseudo-element. */
+.ap-lang-toggle::-webkit-details-marker { display: none; }
+.ap-lang-toggle::marker { content: ""; }
+.ap-lang-toggle:hover,
+.ap-lang[open] > .ap-lang-toggle {
+  border-color: currentColor;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}
+.ap-lang-toggle:focus-visible {
+  outline: 2px solid var(--ap-lang-focus, currentColor);
+  outline-offset: 2px;
+}
+.ap-lang-globe { display: inline-flex; flex: none; inline-size: 1.125rem; block-size: 1.125rem; }
+.ap-lang-globe svg,
+.ap-lang-flag svg { display: block; inline-size: 100%; block-size: 100%; }
+.ap-lang-current { font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+/* A closed <details> hides its children through a UA rule that an
+   absolutely positioned box escapes, so the closed menu is hidden here. */
+.ap-lang:not([open]) .ap-lang-menu { display: none; }
+.ap-lang-menu {
+  position: absolute;
+  inset-block-start: calc(100% + .375rem);
+  inset-inline-end: 0;
+  z-index: 1002;
+  inline-size: max-content;
+  min-inline-size: 13rem;
+  max-inline-size: calc(100vw - 2rem);
+  padding: .375rem;
+  border: 1px solid color-mix(in srgb, var(--ap-lang-ink, CanvasText) 16%, transparent);
+  border-radius: .75rem;
+  background: color-mix(in srgb, var(--ap-lang-surface, Canvas) 88%, transparent);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 10px 30px rgb(0 0 0 / .16);
+  color: var(--ap-lang-ink, CanvasText);
+  text-align: start;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .ap-lang-menu { background: var(--ap-lang-surface, Canvas); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .ap-lang-menu {
+    background: var(--ap-lang-surface, Canvas);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+.ap-lang-list { display: grid; gap: .125rem; margin: 0; padding: 0; list-style: none; }
+.ap-lang-list > li { margin: 0; padding: 0; }
+.ap-lang-list > li::before { content: none; }
+.ap-lang-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-block-size: 44px;
+  padding-block: 0;
+  padding-inline: .75rem;
+  border-radius: .5rem;
+  color: inherit;
+  font-size: .9375rem;
+  font-weight: 400;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.ap-lang-item:hover { background: color-mix(in srgb, currentColor 8%, transparent); color: inherit; }
+.ap-lang-item:focus-visible {
+  outline: 2px solid var(--ap-lang-focus, currentColor);
+  outline-offset: -2px;
+}
+.ap-lang-item[aria-current] { font-weight: 700; }
+.ap-lang-item[aria-current] .ap-lang-name {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .3em;
+}
+/* The flag is a secondary cue after the label and never larger than it:
+   one em square, the circle drawn on the 24-unit icon grid. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+@media (max-width: 30rem) {
+  .ap-lang-toggle { padding-inline: .625rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-lang-toggle { transition: none; }
+}
+@media (forced-colors: active) {
+  .ap-lang-toggle,
+  .ap-lang-menu { border-color: CanvasText; }
+  .ap-lang-menu { background: Canvas; color: CanvasText; box-shadow: none; }
+  .ap-lang-item { color: LinkText; }
+  .ap-lang-item:hover,
+  .ap-lang-item:focus-visible { outline: 2px solid Highlight; outline-offset: -2px; }
+  .ap-lang-item[aria-current] { color: CanvasText; }
+  .ap-lang-flag { forced-color-adjust: none; }
+}
+@media print {
+  .ap-lang { display: none; }
+}
+/* lang-switch:end */

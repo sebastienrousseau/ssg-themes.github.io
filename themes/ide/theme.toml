@@ -1,0 +1,16 @@
+# Theme manifest for IDE theme
+name = "IDE"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "AI code editor and IDE product site theme: HTML editor product shot, workflow bands, pricing, downloads with requirements, release band, FAQ, docs and changelog pages."
+homepage = "https://themes.static-site-generator.com/ide/"
+demosite = "https://themes.static-site-generator.com/ide/"
+
+min_version = "0.0.50"
+
+tags = ["landing-page", "developer-tools", "ai", "ide", "code-editor", "product", "pricing", "dark-mode"]
+features = ["dark-mode", "search", "rss", "json-ld", "wcag-aa", "no-build-step"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://themes.static-site-generator.com/ide/"

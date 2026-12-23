@@ -1,0 +1,22 @@
+<footer class="footer site-footer">
+  <div class="lu-wide footer-in">
+    <div class="footer-about">
+      <strong class="footer-name"><span class="theme-mark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5H14.5A2 2 0 0 1 16.5 5.5V18.5A2 2 0 0 1 14.5 20.5H6.5A2 2 0 0 1 4.5 18.5V5.5A2 2 0 0 1 6.5 3.5Z"/><path d="M16.5 6H18.5C19.1 6 19.5 6.4 19.5 7V9.5C19.5 10.1 19.1 10.5 18.5 10.5H16.5"/><path d="M16.5 12.5H18.5C19.1 12.5 19.5 12.9 19.5 13.5V16C19.5 16.6 19.1 17 18.5 17H16.5"/><path d="M7.5 8H13.5M7.5 11.5H13.5M7.5 15H11"/></svg></span>{{name}}</strong>
+      <p class="footer-note">{{footer_note}}</p>
+    </div>
+    <nav class="footer-nav" aria-label="{{label_project}}">
+      <ul>
+        <li><a href="{{locale_path}}{{slug_changes}}/">{{nav_changes}}</a></li>
+        <li><a href="{{locale_path}}{{slug_a11y}}/">{{side_a11y}}</a></li>
+        <li><a href="{{issues_href}}">{{label_report}}</a></li>
+        <li><a href="{{licence_href}}">{{label_licence}}</a></li>
+        <li><a href="{{security_href}}">{{label_security}}</a></li>
+        <li><a href="{{base_path}}llms.txt">llms.txt</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="lu-wide footer-legal">
+    <p>{{copyright}}</p>
+    <p class="footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}{{else}}made-with-static-site-generator/{{/if}}">{{#if label_made_with}}{{label_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+  </div>
+</footer>

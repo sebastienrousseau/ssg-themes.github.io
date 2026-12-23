@@ -1,0 +1,972 @@
+@charset "UTF-8";
+
+/*
+ * Product: a launch page for one physical product, in the manner of a
+ * hardware maker's product pages. One claim per section, a sticky product
+ * picture that the highlights walk through, a bento of specifications
+ * turned into benefits, a finish picker, a compare table, tech specs and a
+ * buy page.
+ *
+ * Measures follow the research notes: 1068px bands and a 734px reading
+ * column, a 20px grid gap, 28px tile corners, 980px pill buttons, display
+ * sizes of 48/40/32px at weight 600 and 17px body text with slightly
+ * negative tracking. Motion is transform and opacity only, and only when
+ * the reader has not asked for reduced motion.
+ */
+
+@layer theme.tokens, theme.base, theme.layout, theme.components, theme.motion;
+
+/* ---------------------------------------------------------------- tokens */
+@layer theme.tokens {
+:root,
+:root[data-theme="light"] {
+  --bg: #f5f5f7;
+  --surface: #ffffff;
+  --surface-soft: #fbfbfd;
+  --ink: #1d1d1f;
+  --ink-soft: #3a3a3c;
+  --ink-muted: #48484a;
+  --accent: #0047a3;
+  --accent-hover: #003a87;
+  --accent-ink: #ffffff;
+  --accent-soft: #e8f0fb;
+  --on-accent-soft: #003a87;
+  --focus: #0047a3;
+  --line: #86868b;
+  --line-soft: #d2d2d7;
+  --nav-solid: #fbfbfd;
+  --nav-glass: rgb(251 251 253 / 0.8);
+  --tyre: #18181a;
+  --rim: #2b2b2f;
+  --rim-edge: #4a4a50;
+  --metal: #1d1d1f;
+  --bike-shadow: rgb(0 0 0 / 0.1);
+  --bike-edge: rgb(0 0 0 / 0.16);
+  --background-color: var(--bg);
+  --foreground-color: var(--ink);
+  --link-color: var(--accent);
+  --focus-ring-color: var(--focus);
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #000000;
+  --surface: #161617;
+  --surface-soft: #1d1d1f;
+  --ink: #f5f5f7;
+  --ink-soft: #d2d2d7;
+  --ink-muted: #aeaeb2;
+  --accent: #6cb2ff;
+  --accent-hover: #9ccbff;
+  --accent-ink: #000000;
+  --accent-soft: #0d2a4a;
+  --on-accent-soft: #d6e8ff;
+  --focus: #6cb2ff;
+  --line: #8e8e93;
+  --line-soft: #3a3a3c;
+  --nav-solid: #161617;
+  --nav-glass: rgb(22 22 23 / 0.8);
+  --tyre: #2c2c2e;
+  --rim: #3a3a3e;
+  --rim-edge: #6e6e73;
+  --metal: #48484c;
+  --bike-shadow: rgb(255 255 255 / 0.06);
+  --bike-edge: rgb(255 255 255 / 0.3);
+  --background-color: var(--bg);
+  --foreground-color: var(--ink);
+  --link-color: var(--accent);
+  --focus-ring-color: var(--focus);
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #000000;
+    --surface: #161617;
+    --surface-soft: #1d1d1f;
+    --ink: #f5f5f7;
+    --ink-soft: #d2d2d7;
+    --ink-muted: #aeaeb2;
+    --accent: #6cb2ff;
+    --accent-hover: #9ccbff;
+    --accent-ink: #000000;
+    --accent-soft: #0d2a4a;
+    --on-accent-soft: #d6e8ff;
+    --focus: #6cb2ff;
+    --line: #8e8e93;
+    --line-soft: #3a3a3c;
+    --nav-solid: #161617;
+    --nav-glass: rgb(22 22 23 / 0.8);
+    --tyre: #2c2c2e;
+    --rim: #3a3a3e;
+    --rim-edge: #6e6e73;
+    --metal: #48484c;
+    --bike-shadow: rgb(255 255 255 / 0.06);
+    --bike-edge: rgb(255 255 255 / 0.3);
+    --background-color: var(--bg);
+    --foreground-color: var(--ink);
+    --link-color: var(--accent);
+    --focus-ring-color: var(--focus);
+    color-scheme: dark;
+  }
+}
+
+:root {
+  --gr: 1.62;
+  --font: -apple-system, system-ui, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-display: var(--font);
+  --band: 1068px;
+  --read: 734px;
+  --gutter: max(1.25rem, 4vw);
+  --gap: 20px;
+  --radius: 28px;
+  --radius-s: 18px;
+  --nav-h: 3.25rem;
+  --section: clamp(4.5rem, 3rem + 6vw, 8.5rem);
+  /* Finishes. Each is a paint, so the swatch beside it carries its name. */
+  --fin-graphite: #3a3d42;
+  --fin-glacier: #e4e6e9;
+  --fin-ember: #b5400f;
+  --fin-moss: #3f5d3a;
+}
+}
+
+/* ------------------------------------------------------------------ base */
+@layer theme.base {
+  /* Form controls and code do not take the page's type on their own:
+     Chromium sets <button> and <input> in its own face and <code> in bare
+     `monospace`. Zero specificity, so every rule of the theme still wins. */
+  :where(button, input, select, textarea) {
+    font: inherit;
+    letter-spacing: inherit;
+  }
+  :where(code, kbd, samp, pre) {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  }
+
+html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--nav-h) + 1rem); }
+body.style-product {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.47;
+  letter-spacing: -0.022em;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+}
+.style-product :is(h1, h2, h3) {
+  margin: 0;
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--ink);
+  text-wrap: balance;
+}
+.style-product h1 { font-size: clamp(2rem, 1.2rem + 3.4vw, 3rem); line-height: 1.083; letter-spacing: -0.022em; }
+.style-product h2 { font-size: clamp(2rem, 1.5rem + 2vw, 3rem); line-height: 1.1; letter-spacing: -0.022em; }
+.style-product h3 { font-size: 1.3125rem; line-height: 1.19; letter-spacing: 0.011em; }
+.style-product p { margin: 0; text-wrap: pretty; }
+.style-product a { color: var(--accent); text-underline-offset: 0.2em; }
+.style-product a:hover { color: var(--accent-hover); }
+.style-product :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
+.style-product img, .style-product svg { max-width: 100%; }
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+.skip-link {
+  position: absolute; left: 1rem; top: -4rem; z-index: 100;
+  padding: 0.75rem 1.25rem; border-radius: 980px;
+  background: var(--accent); color: var(--accent-ink);
+  font-weight: 600; text-decoration: none;
+}
+.style-product .skip-link, .style-product .skip-link:focus { color: var(--accent-ink); }
+.skip-link:focus { top: 0.5rem; }
+}
+
+/* A consistent proportional rhythm below every heading level. */
+:where(h1, h2, h3, h4, h5, h6) { padding-block-end: calc(1em / var(--gr) / var(--gr)); }
+.site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; padding: 0; margin: 0; white-space: nowrap; }
+
+/* ---------------------------------------------------------------- layout */
+@layer theme.layout {
+.band { box-sizing: border-box; width: min(var(--band), 100% - 2 * var(--gutter)); margin-inline: auto; }
+.band-read { width: min(var(--read), 100% - 2 * var(--gutter)); }
+.section { padding-block: var(--section) 0; }
+.section-title { text-align: center; }
+.section-lead {
+  max-width: var(--read); margin: 0.5rem auto 0; text-align: center;
+  font-size: clamp(1.25rem, 1rem + 0.4vw, 1.3125rem); line-height: 1.38; color: var(--ink-soft);
+}
+.eyebrow { font-size: 1.0625rem; font-weight: 600; letter-spacing: -0.01em; color: var(--ink-muted); }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem 1rem; margin-top: 1.5rem; }
+
+/* Header: an opaque bar by default. The translucent glass is an
+   enhancement, only where backdrop-filter exists, and is withdrawn again
+   for readers who ask for reduced transparency. */
+.site-header {
+  position: sticky; top: 0; z-index: 50;
+  background: var(--nav-solid);
+  border-bottom: 1px solid var(--line-soft);
+}
+.header-inner {
+  box-sizing: border-box; display: flex; align-items: center; gap: 0.5rem;
+  width: min(var(--band), 100% - 2 * var(--gutter)); min-height: var(--nav-h); margin-inline: auto;
+}
+.brand {
+  display: inline-flex; align-items: center; min-height: 44px; margin-right: auto;
+  color: var(--ink); font-family: var(--font-display); font-size: 1.3125rem; font-weight: 600;
+  letter-spacing: 0.01em; text-decoration: none;
+}
+.style-product .brand:hover { color: var(--ink); }
+.site-nav { display: flex; align-items: center; gap: 0.25rem; }
+.site-nav a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.7rem;
+  color: var(--ink); font-size: 0.875rem; letter-spacing: -0.016em; text-decoration: none;
+}
+.site-nav a:hover { color: var(--accent); }
+.site-nav a[aria-current] { font-weight: 600; }
+.site-nav .nav-cta {
+  min-height: 44px; margin-left: 0.5rem; padding: 0 1.1rem; border-radius: 980px;
+  background: var(--accent); color: var(--accent-ink); font-weight: 600;
+}
+.site-nav .nav-cta:hover { background: var(--accent-hover); color: var(--accent-ink); }
+:root[data-theme="dark"] .site-nav .nav-cta:hover { background: var(--accent-hover); }
+.nav-toggle {
+  display: none; order: 9; align-items: center; justify-content: center;
+  width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%;
+  background: transparent; color: var(--ink); cursor: pointer;
+}
+.nav-toggle svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; }
+.ap-lang, #mode-toggle { order: 5; }
+
+/* Footer */
+.site-footer { padding: 2.5rem 0 2rem; background: var(--surface-soft); border-top: 1px solid var(--line-soft); font-size: 0.875rem; letter-spacing: -0.016em; color: var(--ink-muted); }
+.footer-inner { width: min(var(--band), 100% - 2 * var(--gutter)); margin-inline: auto; display: grid; gap: 1.5rem; }
+.footer-note { max-width: var(--read); padding-bottom: 1.25rem; border-bottom: 1px solid var(--line-soft); }
+.footer-cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr)); gap: 1.5rem var(--gap); }
+.site-footer h2 { font-size: 0.875rem; font-weight: 600; letter-spacing: -0.016em; color: var(--ink); }
+.site-footer ul { list-style: none; margin: 0; padding: 0; }
+.site-footer li a { display: inline-flex; align-items: center; min-height: 44px; color: var(--ink-muted); text-decoration: none; }
+.site-footer li a:hover { color: var(--accent); text-decoration: underline; }
+.footer-legal { display: grid; gap: 0.25rem; padding-top: 1.25rem; border-top: 1px solid var(--line-soft); }
+.site-footer .footer-credit a { color: var(--ink-muted); text-decoration: underline; }
+.site-footer .footer-credit .made-with-ssg { display: inline-flex; align-items: center; min-height: 44px; }
+}
+
+/* ------------------------------------------------------------ components */
+@layer theme.components {
+/* Buttons: one filled, one outlined. Style, not size, tells them apart. */
+.button {
+  box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center;
+  min-height: 44px; padding: 0.6rem 1.4rem; border: 1px solid var(--accent); border-radius: 980px;
+  font: inherit; font-size: 1.0625rem; font-weight: 400; letter-spacing: -0.022em;
+  text-decoration: none; cursor: pointer;
+}
+.style-product .button-primary { background: var(--accent); color: var(--accent-ink); }
+.style-product .button-primary:hover { background: var(--accent-hover); border-color: var(--accent-hover); color: var(--accent-ink); }
+.style-product .button-secondary { background: transparent; color: var(--accent); }
+.style-product .button-secondary:hover { background: var(--accent-soft); color: var(--on-accent-soft); }
+.text-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 1.0625rem; }
+
+/* The bike. One symbol per page; each picture is a <use> of it, coloured
+   through custom properties that inherit into the shadow copy. */
+.bk-sprite { position: absolute; width: 0; height: 0; overflow: hidden; }
+.bike {
+  display: block; width: 100%; height: auto;
+  --frame: var(--fin-graphite); --frame-edge: var(--bike-edge); --decal: #f5f5f7;
+}
+.bk-shadow { fill: var(--bike-shadow); }
+.bk-tyre { fill: none; stroke: var(--tyre); stroke-width: var(--tyre-w, 16); }
+.bk-rim { fill: none; stroke: var(--rim); stroke-width: var(--rim-w, 28); }
+.bk-rim-edge { fill: none; stroke: var(--rim-edge); stroke-width: 2; }
+.bk-spoke { fill: none; stroke: #6e6e73; stroke-width: 2; }
+.bk-rotor { fill: none; stroke: #a1a1a6; stroke-width: 6; }
+.bk-hub, .bk-pulley { fill: var(--rim); }
+.bk-caliper, .bk-mech, .bk-crank, .bk-spacer, .bk-bar, .bk-hood, .bk-lever, .bk-pedal {
+  fill: none; stroke: var(--metal); stroke-linecap: round; stroke-linejoin: round;
+}
+.bk-caliper { stroke-width: 14; }
+.bk-mech { stroke-width: 8; }
+.bk-crank { stroke-width: 16; }
+.bk-pedal { stroke-width: 10; }
+.bk-spacer { stroke-width: 24; stroke-linecap: butt; }
+.bk-bar { stroke-width: 10; }
+.bk-hood { stroke-width: 14; }
+.bk-lever { stroke-width: 6; }
+.bk-stem { fill: none; stroke: var(--frame); stroke-width: 16; stroke-linecap: round; }
+.bk-cassette { fill: none; stroke: #5a5a5f; stroke-width: 10; }
+.bk-chain { fill: none; stroke: #6e6e73; stroke-width: 3; }
+.bk-ring { fill: none; stroke: var(--rim); stroke-width: 9; }
+.bk-spider { fill: #48484c; }
+.bk-tube, .bk-edge { fill: none; stroke-linecap: round; }
+.bk-tube { stroke: var(--frame); }
+.bk-edge { stroke: var(--frame-edge); }
+.bk-sheen { fill: none; stroke: rgb(255 255 255 / 0.28); stroke-width: 3; stroke-linecap: round; }
+.bk-decal { fill: var(--decal); font: 700 15px/1 var(--font); letter-spacing: 6px; }
+.bk-saddle { fill: var(--metal); }
+.t-dt, .t-ht { stroke-width: 30; }
+.t-st { stroke-width: 22; }
+.t-tt, .t-fk { stroke-width: 18; }
+.t-cs { stroke-width: 14; }
+.t-ss { stroke-width: 11; }
+.t-sp { stroke-width: 15; }
+.bk-edge.t-dt, .bk-edge.t-ht { stroke-width: 33; }
+.bk-edge.t-st { stroke-width: 25; }
+.bk-edge.t-tt, .bk-edge.t-fk { stroke-width: 21; }
+.bk-edge.t-cs { stroke-width: 17; }
+.bk-edge.t-ss { stroke-width: 14; }
+.bk-edge.t-sp { stroke-width: 18; }
+.bk-wheels { opacity: var(--o-wheels, 1); }
+.bk-drive { opacity: var(--o-drive, 1); }
+.bk-frame { opacity: var(--o-frame, 1); }
+.bk-cockpit { opacity: var(--o-cockpit, 1); }
+/* Finishes, set on whatever holds the bike. */
+.swatch-graphite, .model-aero { --swatch: var(--fin-graphite); }
+.swatch-glacier { --swatch: var(--fin-glacier); }
+.swatch-ember, .model-alta { --swatch: var(--fin-ember); }
+.swatch-moss, .model-terra { --swatch: var(--fin-moss); }
+:is(.model-aero, .model-alta, .model-terra) .bike { --frame: var(--swatch); }
+.model-terra .bike { --tyre-w: 24; --rim-w: 14; }
+
+/* Hero: the product on a clean ground, name, tagline, two actions, price. */
+.hero { padding-top: clamp(2rem, 1rem + 3vw, 3.5rem); background: var(--surface); text-align: center; }
+.eyebrow-new { color: var(--accent); font-size: 1.3125rem; }
+.hero h1 { margin-top: 0.25rem; }
+.hero-tagline { margin-top: 0.25rem; font-family: var(--font-display); font-size: clamp(1.3125rem, 1.1rem + 0.9vw, 1.75rem); font-weight: 600; line-height: 1.14; letter-spacing: 0.007em; color: var(--ink-soft); }
+.hero-sub { max-width: 40rem; margin: 0.6rem auto 0; font-size: clamp(1.0625rem, 1rem + 0.4vw, 1.3125rem); color: var(--ink-soft); }
+.hero-price { margin-top: 1rem; font-size: 1rem; letter-spacing: -0.016em; color: var(--ink-muted); }
+.hero-stage { width: min(880px, 100% - 2 * var(--gutter)); margin: clamp(0.75rem, 0.5rem + 1vw, 1.5rem) auto 0; padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem); }
+.hero .band > p, .lineup-link, .closing .band > p { margin-inline: auto; }
+
+/* Highlights: the bike stays put while the captions pass it. */
+.story-grid { display: grid; gap: var(--gap); margin-top: 2.5rem; }
+.story-stage { padding: clamp(1rem, 0.5rem + 2vw, 2.5rem); border-radius: var(--radius); background: var(--surface); }
+.story-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--gap); }
+.story-step { padding: 1.75rem; border-radius: var(--radius); background: var(--surface); }
+.story-step h3 { margin-top: 0.25rem; font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.125; letter-spacing: 0.004em; }
+.story-step p:not(.eyebrow) { margin-top: 0.75rem; color: var(--ink-soft); }
+.style-product .story-step .story-fact { padding-top: 0.75rem; border-top: 1px solid var(--line-soft); font-size: 1rem; letter-spacing: -0.016em; color: var(--ink-muted); }
+
+/* Bento: weight by importance, surfaces instead of shadows. */
+.bento { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: var(--gap); margin-top: 2.5rem; }
+.tile { box-sizing: border-box; padding: 1.75rem; border-radius: var(--radius); background: var(--surface); }
+.tile h3 { margin-top: 0.5rem; }
+.tile p:not(.tile-figure) { margin-top: 0.5rem; color: var(--ink-soft); }
+.tile-figure { font-family: var(--font-display); font-size: 2.5rem; font-weight: 600; line-height: 1.1; letter-spacing: -0.022em; color: var(--ink); }
+.tile-hero .bike { max-width: 26rem; margin: 0 auto 1rem; }
+.tile-hero .tile-figure { font-size: clamp(3rem, 2rem + 4vw, 5rem); line-height: 1; }
+
+/* Finish picker: radios, so it works with no script at all. The colour
+   comes from `:has()`; without it the Graphite bike stays and the names
+   still say what each finish is. */
+.finish-picker { display: grid; gap: var(--gap); margin-top: 2.5rem; padding: clamp(1rem, 0.5rem + 2vw, 2.5rem); border-radius: var(--radius); background: var(--surface); }
+.finish-stage { max-width: 760px; margin-inline: auto; width: 100%; }
+.swatches { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.5rem 1rem; margin: 0; padding: 0; border: 0; min-width: 0; }
+.swatches legend { width: 100%; margin-bottom: 0.75rem; padding: 0; text-align: center; font-weight: 600; }
+.swatch { position: relative; display: grid; justify-items: center; align-content: start; gap: 0.35rem; min-width: 6rem; min-height: 44px; padding: 0.5rem; border-radius: var(--radius-s); cursor: pointer; text-align: center; }
+.swatch input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.swatch-dot { box-sizing: border-box; width: 2.25rem; height: 2.25rem; border-radius: 50%; background: var(--swatch); border: 1px solid var(--line); box-shadow: inset 0 0 0 3px var(--surface); }
+.swatch-name { font-size: 0.875rem; font-weight: 600; letter-spacing: -0.016em; }
+.swatch-note { font-size: 0.75rem; letter-spacing: -0.01em; color: var(--ink-muted); }
+.swatch:has(input:checked) .swatch-dot { border: 2px solid var(--accent); }
+.swatch:has(input:checked) .swatch-name { color: var(--accent); }
+.swatch:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.finish-picker:has(input[value="glacier"]:checked) .bike,
+.page-buy:has(input[value="glacier"]:checked) .buy-stage .bike { --frame: var(--fin-glacier); --decal: #1d1d1f; }
+.finish-picker:has(input[value="ember"]:checked) .bike,
+.page-buy:has(input[value="ember"]:checked) .buy-stage .bike { --frame: var(--fin-ember); }
+.finish-picker:has(input[value="moss"]:checked) .bike,
+.page-buy:has(input[value="moss"]:checked) .buy-stage .bike { --frame: var(--fin-moss); }
+
+/* Ride band: a photograph with its words beside it, never over it. */
+.ride-figure { margin: 0; }
+.ride-figure img { display: block; width: 100%; height: auto; border-radius: var(--radius); background: #000; }
+.ride-copy { margin-top: 2rem; }
+
+/* Line-up */
+.lineup-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: var(--gap); margin-top: 2.5rem; }
+.model { padding: 1.75rem; border-radius: var(--radius); background: var(--surface); text-align: center; }
+.model .bike { margin-bottom: 1rem; }
+.model h3 { margin-top: 0.25rem; font-size: 1.75rem; }
+.model-line { color: var(--ink-soft); }
+.model-price { margin-top: 0.75rem; font-weight: 600; }
+.model ul { margin: 1.25rem 0 0; padding: 1.25rem 0 0; list-style: none; border-top: 1px solid var(--line-soft); display: grid; gap: 0.6rem; color: var(--ink-soft); }
+.lineup-link { margin-top: 2rem; text-align: center; }
+
+.eco-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: var(--gap); margin-top: 2.5rem; }
+
+.closing { text-align: center; }
+
+.footnotes { margin-top: var(--section); padding-top: 1.5rem; border-top: 1px solid var(--line-soft); font-size: 0.75rem; letter-spacing: -0.01em; color: var(--ink-muted); }
+.footnotes ol { margin: 0; padding-left: 1.25rem; display: grid; gap: 0.5rem; max-width: var(--read); }
+main { padding-bottom: var(--section); }
+main:has(> .footnotes:last-child) { padding-bottom: 2.5rem; }
+
+/* Inner pages */
+.page-head { padding-top: clamp(2.5rem, 1.5rem + 4vw, 5rem); text-align: center; }
+.page-head h1 { margin-top: 0.25rem; }
+.page-head > p { margin-inline: auto; }
+.page-lead { max-width: var(--read); margin: 0.75rem auto 0; font-size: clamp(1.25rem, 1rem + 0.4vw, 1.3125rem); line-height: 1.38; color: var(--ink-soft); }
+.page-head + .band { margin-top: 2.5rem; }
+.prose { max-width: var(--read); margin-inline: auto; }
+.prose :is(p, ul, ol, table, details) { margin: 0 0 1rem; }
+.prose h2 { margin: 2.5rem 0 0.25rem; font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); line-height: 1.125; }
+.prose h3 { margin: 1.75rem 0 0.25rem; }
+.prose li + li { margin-top: 0.35rem; }
+.prose code { font-size: 0.9em; }
+/* WCAG 1.4.8: a paragraph after running text sits at least 1.5 lines away. */
+.style-product .prose :is(p, ul, ol, pre, table, blockquote) + p:not([class]) { margin-top: 2.25em; }
+
+/* Tech specs: label left, values right, a rule above each group. */
+.page-specs .prose { max-width: none; display: grid; grid-template-columns: minmax(0, 1fr); }
+.page-specs .prose h2 { margin: 0; padding-top: 1.5rem; border-top: 1px solid var(--line-soft); font-size: 1.3125rem; line-height: 1.19; }
+.page-specs .prose h2 + * { margin-top: 0.5rem; }
+.page-specs .prose :is(p, ul, table) { margin: 0 0 1rem; }
+.page-specs .prose ul { padding-left: 1.1rem; }
+.page-specs .prose > * { max-width: none; }
+.page-specs .prose > :last-child { margin-bottom: 0; }
+
+/* Tables: tech specs geometry and the compare page. */
+.prose table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; letter-spacing: -0.016em; }
+.prose :is(th, td) { padding: 0.75rem 0.5rem; border-bottom: 1px solid var(--line-soft); text-align: left; vertical-align: top; }
+.prose thead th { font-weight: 600; border-bottom: 1px solid var(--line); }
+.prose tbody th, .prose tbody td:first-child { font-weight: 600; color: var(--ink); }
+.table-scroll { overflow-x: auto; }
+.table-scroll:focus-visible { outline: 3px solid var(--focus); }
+
+/* Compare */
+.compare-heads { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--gap); text-align: center; }
+.compare-heads h2 { margin-top: 0.75rem; font-size: clamp(1.125rem, 0.9rem + 1vw, 1.75rem); line-height: 1.15; }
+.compare-heads p { font-size: 1rem; color: var(--ink-soft); }
+.compare-heads .model-price { color: var(--ink); }
+.compare-table { max-width: none; margin-top: 2rem; }
+.compare-table table { table-layout: fixed; }
+.compare-table thead th:first-child { width: 22%; }
+.cta-row-center { margin-top: 2.5rem; }
+
+/* Buy */
+.buy-grid { display: grid; gap: var(--gap); }
+.buy-stage { align-self: start; padding: clamp(1rem, 0.5rem + 2vw, 2rem); border-radius: var(--radius); background: var(--surface); }
+.buy-stage-note { margin-top: 0.75rem; text-align: center; font-size: 0.875rem; color: var(--ink-muted); }
+.buy-form { display: grid; gap: 2rem; }
+.opt-group { margin: 0; padding: 0; border: 0; min-width: 0; display: grid; gap: 0.75rem; }
+.opt-group legend { margin-bottom: 0.75rem; padding: 0; }
+.step { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; }
+.step-hint { color: var(--ink-muted); font-size: 1.0625rem; }
+.opt { position: relative; display: grid; grid-template-columns: 1fr auto; gap: 0.25rem 1rem; padding: 1.1rem 1.25rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--surface); cursor: pointer; }
+.opt input, .size input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: pointer; }
+.opt-name { font-weight: 600; }
+.opt-desc { grid-column: 1; font-size: 0.875rem; color: var(--ink-muted); }
+.opt-price { grid-column: 2; grid-row: 1; font-weight: 600; }
+.opt:has(input:checked), .size:has(input:checked) { border: 2px solid var(--accent); margin: -1px; }
+.opt:has(input:focus-visible), .size:has(input:focus-visible) { outline: 3px solid var(--focus); outline-offset: 2px; }
+.buy-form .swatches { display: flex; justify-content: flex-start; }
+.buy-form .swatches legend { text-align: left; }
+.sizes { grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); }
+.sizes legend { grid-column: 1 / -1; }
+.size { position: relative; display: grid; gap: 0.1rem; justify-items: center; padding: 0.75rem 0.5rem; border: 1px solid var(--line); border-radius: var(--radius-s); background: var(--surface); cursor: pointer; text-align: center; }
+.size-n { font-size: 1.3125rem; font-weight: 600; }
+.size-h { font-size: 0.75rem; color: var(--ink-muted); }
+.field { display: grid; gap: 0.4rem; }
+.field label { font-weight: 600; }
+.field input, .field textarea, .field select {
+  box-sizing: border-box; width: 100%; min-height: 44px; padding: 0.65rem 0.9rem;
+  border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); font: inherit;
+}
+.field textarea { min-height: 9rem; resize: vertical; }
+.field-hint { font-size: 0.875rem; color: var(--ink-muted); }
+.buy-summary { display: grid; gap: 0.75rem; padding: 1.5rem; border-radius: var(--radius); background: var(--surface); }
+.summary-total { display: flex; flex-wrap: wrap; gap: 0.25rem 0.75rem; align-items: baseline; font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; }
+.summary-label { font-size: 1.0625rem; color: var(--ink-muted); font-family: var(--font); font-weight: 400; }
+.summary-note { font-size: 0.875rem; color: var(--ink-muted); }
+.buy-summary .button { justify-self: start; }
+/* Without :has() both totals show; with it, only the chosen model's. */
+@supports selector(:has(*)) {
+  .buy-form:not(:has(#model-pro:checked)) .price-pro,
+  .buy-form:has(#model-pro:checked) .price-r1 { display: none; }
+}
+.buy-info { margin-top: var(--section); }
+.buy-info .eco-grid { margin-top: 0; }
+.faq { margin-top: var(--section); }
+
+/* Contact */
+.contact-body { display: grid; gap: 2rem; max-width: var(--read); }
+.contact-body .prose { margin: 0; }
+.contact-form { display: grid; gap: 1.1rem; }
+.contact-form .button { justify-self: start; }
+
+.page-404 .page-head { padding-bottom: 2rem; }
+}
+
+/* Wide-gamut displays get a slightly purer blue; the gate holds these to
+   the same ratios as the sRGB tokens. */
+@media (color-gamut: p3) {
+:root,
+:root[data-theme="light"] {
+  --accent: color(display-p3 0.05 0.27 0.64);
+}
+:root[data-theme="dark"] {
+  --accent: color(display-p3 0.46 0.70 1.00);
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --accent: color(display-p3 0.46 0.70 1.00); }
+}
+}
+
+/* ------------------------------------------------------- wide layouts */
+@media (min-width: 52rem) {
+  .bento { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .tile-hero { grid-column: span 2; grid-row: span 2; display: flex; flex-direction: column; justify-content: space-between; min-height: 22rem; }
+  .ride-copy { display: grid; grid-template-columns: 1fr 1fr; gap: var(--gap); align-items: start; }
+  .ride-copy .section-title, .ride-copy .section-lead { text-align: left; margin: 0; }
+  .page-specs .prose { grid-template-columns: 14rem minmax(0, 1fr); column-gap: var(--gap); }
+  .page-specs .prose h2 { grid-column: 1; }
+  .page-specs .prose > :not(h2) { grid-column: 2; }
+  .page-specs .prose h2 + * { margin-top: 0; padding-top: 1.5rem; border-top: 1px solid var(--line-soft); }
+}
+@media (min-width: 64rem) {
+  .story-grid { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); align-items: start; }
+  .story-stage { position: sticky; top: calc(var(--nav-h) + 6vh); }
+  /* Only where the stage stays in view beside the captions. */
+  .story-stage[data-part="frame"] { --o-wheels: 0.22; --o-drive: 0.22; --o-cockpit: 0.22; }
+  .story-stage[data-part="cockpit"] { --o-wheels: 0.22; --o-drive: 0.22; --o-frame: 0.22; }
+  .story-stage[data-part="wheels"] { --o-frame: 0.22; --o-drive: 0.22; --o-cockpit: 0.22; }
+  .story-stage[data-part="drive"] { --o-wheels: 0.22; --o-frame: 0.22; --o-cockpit: 0.22; }
+  .story-step { min-height: 62vh; display: flex; flex-direction: column; justify-content: center; padding-inline: 1.5rem 0; background: transparent; }
+  .buy-grid { grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: start; }
+  .buy-stage { position: sticky; top: calc(var(--nav-h) + 1.5rem); }
+  .contact-body { max-width: none; grid-template-columns: 1fr 1fr; }
+}
+
+/* ------------------------------------------------------ narrow layouts */
+@media (max-width: 56rem) {
+  .nav-toggle { display: inline-flex; }
+  .site-nav { display: none; order: 10; flex-basis: 100%; flex-direction: column; align-items: stretch; padding: 0.5rem 0 1rem; }
+  .site-nav[data-open="true"] { display: flex; }
+  .no-js .site-nav { display: flex; }
+  .no-js .nav-toggle { display: none; }
+  .header-inner { flex-wrap: wrap; }
+  .site-nav a { font-size: 1.0625rem; padding: 0 0.25rem; border-bottom: 1px solid var(--line-soft); }
+  .site-nav .nav-cta { justify-content: center; margin: 0.75rem 0 0; border-bottom: 0; }
+}
+@media (max-width: 40rem) {
+  .compare-heads { gap: 0.5rem; }
+  .compare-heads p:not(.model-price) { display: none; }
+  .compare-table table { font-size: 0.8125rem; }
+  .prose :is(th, td) { padding: 0.6rem 0.25rem; }
+  .ap-lang-toggle { padding-inline: 0.75rem; }
+}
+@media (max-width: 26rem) {
+  .ap-lang-globe { display: none; }
+}
+
+/* ---------------------------------------------------------------- motion */
+@layer theme.motion {
+@keyframes product-rise {
+  from { opacity: 0; transform: translateY(2.5rem); }
+  to { opacity: 1; transform: none; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .bk-part { transition: opacity 0.5s ease; }
+  .button, .site-nav a, .swatch-dot { transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease; }
+  @supports (animation-timeline: view()) {
+    .story-step > *, .tile, .model {
+      animation: product-rise linear both;
+      animation-timeline: view();
+      animation-range: entry 5% cover 30%;
+    }
+  }
+}
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}
+
+@media (forced-colors: active) {
+  .button, .opt, .size, .swatch-dot, .tile, .model { border: 1px solid CanvasText; }
+  .bk-tube, .bk-stem { stroke: CanvasText; }
+}
+
+@media print {
+  .story-stage, .buy-stage { position: static !important; }
+  .site-header, .nav-toggle, .ap-lang, #mode-toggle, .cta-row, .buy-form, .bk-sprite { display: none !important; }
+  body.style-product { background: #fff; color: #000; }
+}
+
+/* The generator's default search label is 6.95:1 on white. This restrained
+   light-scheme adjustment clears the 7:1 AAA threshold without altering the
+   control's dark treatment. */
+:root[data-theme="light"] #ssg-search-btn { color: #505057 !important; }
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) #ssg-search-btn { color: #505057 !important; }
+}
+
+/* The generator's search button, once main.js has moved it into the nav.
+   Its own stylesheet is unlayered, so this override is too. */
+.site-nav [data-ssg-search] { display: contents; }
+.site-nav #ssg-search-btn {
+  position: static; inset: auto;
+  box-sizing: border-box; height: 44px; min-height: 44px; margin-left: 0.25rem; padding: 0 0.9rem;
+  border: 1px solid var(--line); border-radius: 980px; background: var(--surface); color: var(--ink-soft);
+  box-shadow: none; font-size: 0.875rem;
+}
+/* The shortcut hint is visible text outside the button's accessible name
+   (label-content-name-mismatch), so it is not shown in the nav. */
+.site-nav #ssg-search-btn kbd { display: none; }
+@media (max-width: 56rem) {
+  .site-nav #ssg-search-btn { width: 100%; margin: 0.75rem 0 0; justify-content: center; }
+}
+
+/* Language menu: a native <details>, so it opens with script blocked. The
+   panel is opaque on purpose; translucent text surfaces are what the AAA
+   contrast gate cannot measure. */
+.style-product .ap-lang-item { color: var(--ink); }
+
+/* Voxt is the canonical three-state mode control for every theme. */
+#mode-toggle.theme-toggle {
+  appearance: none;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: transparent;
+  color: var(--ink);
+  box-shadow: none;
+  cursor: pointer;
+  display: flex;
+  flex: 0 0 44px;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  line-height: 1;
+}
+#mode-toggle .theme-icon {
+  display: block;
+  position: relative;
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+}
+#mode-toggle .theme-icon::before,
+#mode-toggle .theme-icon::after {
+  content: "";
+  position: absolute;
+  box-sizing: border-box;
+}
+:root:not([data-theme]) #mode-toggle .theme-icon::before {
+  inset: 5% 0 24%;
+  border: 1.5px solid currentColor;
+  border-radius: 2px;
+}
+:root:not([data-theme]) #mode-toggle .theme-icon::after {
+  inset: auto 25% 8%;
+  border-block-end: 1.5px solid currentColor;
+}
+:root[data-theme="light"] #mode-toggle .theme-icon::before {
+  inset: 25%;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+}
+:root[data-theme="light"] #mode-toggle .theme-icon::after {
+  inset: 0;
+  background: repeating-conic-gradient(currentColor 0deg 10deg, transparent 10deg 45deg);
+  mask-image: radial-gradient(circle, transparent 51%, #000 53%, #000 68%, transparent 70%);
+}
+:root[data-theme="dark"] #mode-toggle .theme-icon::before {
+  inset: 4%;
+  border-radius: 50%;
+  background: currentColor;
+  mask-image: radial-gradient(circle at 70% 25%, transparent 47%, #000 50%);
+}
+
+/* Theme mark: the beonux mark inlined in the brand link, drawn in
+   currentColor so it follows the light and dark modes. */
+.theme-mark { display: inline-flex; flex: none; width: 28px; height: 28px; }
+.theme-mark svg { display: block; width: 100%; height: 100%; }
+.brand .theme-mark { margin-inline-end: 0.5rem; }
+
+
+/* ==========================================================================
+   FAQ: the gallery's shared question list (same markup in every theme).
+   section.faq > .faq-title + .faq-list > details.faq-item > summary
+   + .faq-answer. Hairline rules between items, no cards; a plus drawn
+   with two CSS bars whose upright turns flat to make a minus when the
+   item opens. Native <details>, so it works without script. The theme
+   maps its own tokens onto the five --faq-* properties below; spacing
+   and type come from the phi scale (0.382, 0.618, 1, 1.618, 2.618 rem;
+   question at step 1, 1.272rem; answer at body size, line-height phi).
+   ========================================================================== */
+.faq {
+  --faq-ink: var(--ink);
+  --faq-soft: var(--ink-soft);
+  --faq-line: var(--line);
+  --faq-accent: var(--accent);
+  --faq-focus: var(--focus);
+}
+.faq .faq-title {
+  margin-block: 0 1.618rem;
+}
+.faq-list {
+  margin: 0;
+  padding: 0;
+  border-block-start: 1px solid var(--faq-line);
+}
+.faq-item {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-block-end: 1px solid var(--faq-line);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+.faq-item > summary {
+  position: relative;
+  display: block;
+  box-sizing: border-box;
+  min-block-size: 2.75rem;
+  margin: 0;
+  padding-block: 1rem;
+  padding-inline: 0 2.618rem;
+  list-style: none;
+  cursor: pointer;
+  color: var(--faq-ink);
+  font-size: 1.272rem;
+  font-weight: 600;
+  line-height: 1.236;
+  letter-spacing: normal;
+  text-wrap: balance;
+}
+.faq-item > summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item > summary::marker {
+  content: "";
+}
+.faq-item > summary::before,
+.faq-item > summary::after {
+  content: "";
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 0.382rem;
+  inline-size: 1rem;
+  block-size: 0;
+  margin-block-start: -1px;
+  border-block-start: 2px solid currentColor;
+  transition: transform 0.25s ease;
+}
+.faq-item > summary::before {
+  transform: rotate(90deg);
+}
+.faq-item[open] > summary::before {
+  transform: rotate(180deg);
+}
+.faq-item[open] > summary::after {
+  transform: rotate(180deg);
+}
+.faq-item > summary:hover {
+  color: var(--faq-accent);
+}
+.faq-item > summary:focus-visible {
+  outline: 2px solid var(--faq-focus);
+  outline-offset: 2px;
+}
+@media (min-width: 48rem) {
+  .faq-item > summary {
+    padding-block: 1.618rem;
+  }
+}
+.faq-answer {
+  max-inline-size: 41.5rem;
+  padding-block: 0 1.618rem;
+  padding-inline: 0 2.618rem;
+  color: var(--faq-soft);
+  font-size: 1rem;
+  line-height: 1.618;
+}
+.faq-answer > * {
+  margin-block: 0 0.618rem;
+}
+.faq-answer > :last-child {
+  margin-block-end: 0;
+}
+@media (prefers-reduced-motion: reduce) {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    transition: none;
+  }
+}
+@media (forced-colors: active) {
+  .faq-list,
+  .faq-item {
+    border-color: CanvasText;
+  }
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    border-color: CanvasText;
+  }
+  .faq-item > summary:focus-visible {
+    outline-color: Highlight;
+  }
+}
+@media print {
+  .faq-item > summary::before,
+  .faq-item > summary::after {
+    display: none;
+  }
+  .faq-item::details-content {
+    content-visibility: visible;
+    block-size: auto;
+  }
+  .faq-item > summary,
+  .faq-answer {
+    padding-inline-end: 0;
+  }
+}
+/* End FAQ. */
+
+/* Language selector colours, from this theme's own tokens. The rules
+   are the shared block below (shared/lang-switch/lang-switch.css). */
+.ap-lang { --ap-lang-surface: var(--surface); --ap-lang-ink: var(--ink); --ap-lang-focus: var(--focus); }
+
+/* lang-switch:start
+   The language selector every theme shares. Source:
+   shared/lang-switch/lang-switch.css; `python3 scripts/lang_switch.py sync`
+   copies it here and validate.py fails if the copy drifts. Edit the source,
+   never this block.
+
+   A <details> disclosure: the themes enforce `script-src 'self'` and the
+   semantics gate renders every page with JavaScript blocked, so the menu
+   has to open without script. main.js only adds Escape and outside-click.
+   Colours come from three custom properties the theme sets on `.ap-lang`
+   outside this block (--ap-lang-surface, --ap-lang-ink, --ap-lang-focus),
+   so each theme keeps its own palette and the toggle inherits the header's
+   text colour. The menu is frosted glass where the browser supports it and
+   the reader has not asked for less transparency; otherwise it is opaque. */
+.ap-lang { position: relative; display: inline-flex; flex: none; }
+.ap-lang-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  min-block-size: 44px;
+  min-inline-size: 44px;
+  padding-block: 0;
+  padding-inline: .875rem;
+  border: 1px solid color-mix(in srgb, currentColor 32%, transparent);
+  border-radius: 999px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: .875rem;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  cursor: pointer;
+  list-style: none;
+  transition: background-color .2s ease, border-color .2s ease;
+}
+/* Both spellings: Safari still ships the WebKit pseudo-element. */
+.ap-lang-toggle::-webkit-details-marker { display: none; }
+.ap-lang-toggle::marker { content: ""; }
+.ap-lang-toggle:hover,
+.ap-lang[open] > .ap-lang-toggle {
+  border-color: currentColor;
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}
+.ap-lang-toggle:focus-visible {
+  outline: 2px solid var(--ap-lang-focus, currentColor);
+  outline-offset: 2px;
+}
+.ap-lang-globe { display: inline-flex; flex: none; inline-size: 1.125rem; block-size: 1.125rem; }
+.ap-lang-globe svg,
+.ap-lang-flag svg { display: block; inline-size: 100%; block-size: 100%; }
+.ap-lang-current { font-variant-numeric: tabular-nums; letter-spacing: .02em; }
+/* A closed <details> hides its children through a UA rule that an
+   absolutely positioned box escapes, so the closed menu is hidden here. */
+.ap-lang:not([open]) .ap-lang-menu { display: none; }
+.ap-lang-menu {
+  position: absolute;
+  inset-block-start: calc(100% + .375rem);
+  inset-inline-end: 0;
+  z-index: 1002;
+  inline-size: max-content;
+  min-inline-size: 13rem;
+  max-inline-size: calc(100vw - 2rem);
+  padding: .375rem;
+  border: 1px solid color-mix(in srgb, var(--ap-lang-ink, CanvasText) 16%, transparent);
+  border-radius: .75rem;
+  background: color-mix(in srgb, var(--ap-lang-surface, Canvas) 88%, transparent);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  box-shadow: 0 10px 30px rgb(0 0 0 / .16);
+  color: var(--ap-lang-ink, CanvasText);
+  text-align: start;
+}
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .ap-lang-menu { background: var(--ap-lang-surface, Canvas); }
+}
+@media (prefers-reduced-transparency: reduce) {
+  .ap-lang-menu {
+    background: var(--ap-lang-surface, Canvas);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+.ap-lang-list { display: grid; gap: .125rem; margin: 0; padding: 0; list-style: none; }
+.ap-lang-list > li { margin: 0; padding: 0; }
+.ap-lang-list > li::before { content: none; }
+.ap-lang-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-block-size: 44px;
+  padding-block: 0;
+  padding-inline: .75rem;
+  border-radius: .5rem;
+  color: inherit;
+  font-size: .9375rem;
+  font-weight: 400;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.ap-lang-item:hover { background: color-mix(in srgb, currentColor 8%, transparent); color: inherit; }
+.ap-lang-item:focus-visible {
+  outline: 2px solid var(--ap-lang-focus, currentColor);
+  outline-offset: -2px;
+}
+.ap-lang-item[aria-current] { font-weight: 700; }
+.ap-lang-item[aria-current] .ap-lang-name {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: .3em;
+}
+/* The flag is a secondary cue after the label and never larger than it:
+   one em square, the circle drawn on the 24-unit icon grid. */
+.ap-lang-flag { display: inline-flex; flex: none; inline-size: 1em; block-size: 1em; }
+@media (max-width: 30rem) {
+  .ap-lang-toggle { padding-inline: .625rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ap-lang-toggle { transition: none; }
+}
+@media (forced-colors: active) {
+  .ap-lang-toggle,
+  .ap-lang-menu { border-color: CanvasText; }
+  .ap-lang-menu { background: Canvas; color: CanvasText; box-shadow: none; }
+  .ap-lang-item { color: LinkText; }
+  .ap-lang-item:hover,
+  .ap-lang-item:focus-visible { outline: 2px solid Highlight; outline-offset: -2px; }
+  .ap-lang-item[aria-current] { color: CanvasText; }
+  .ap-lang-flag { forced-color-adjust: none; }
+}
+@media print {
+  .ap-lang { display: none; }
+}
+/* lang-switch:end */

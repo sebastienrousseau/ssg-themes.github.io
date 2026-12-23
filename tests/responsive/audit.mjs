@@ -446,6 +446,9 @@ for (const scheme of SCHEMES) {
       }
       await page.evaluate(async () => {
         await document.fonts.ready;
+        for (const a of document.getAnimations()) {
+          if (a instanceof CSSTransition) a.finish();
+        }
         await new Promise((resolve) => requestAnimationFrame(() => requestAnimationFrame(resolve)));
       });
       const defects = await probe(page);

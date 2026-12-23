@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="{{language}}" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{{title}}</title>
+    <!-- Strict same-origin policy; see the Security section of the README. `form_origin`
+         must name your form endpoint or the browser blocks the POST. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self';
+               base-uri 'none';
+               object-src 'none';
+               script-src 'self';
+               style-src 'self';
+               img-src 'self' data:;
+               font-src 'self';
+               connect-src 'self';
+               manifest-src 'self';
+               form-action 'self' {{form_origin}}"
+    />
+    {{!primary}}
+    {{!opengraph}}
+    {{!twitter}}
+    {{!apple}}
+    {{!microsoft}}
+    <meta property="og:image" content="{{site_url}}images/screenshot.png" />
+    <meta property="og:image:width" content="1500" />
+    <meta property="og:image:height" content="1000" />
+    <meta property="og:image:alt" content="{{title}}" />
+    <meta name="twitter:image" content="{{site_url}}images/screenshot.png" />
+    <link rel="canonical" href="{{permalink}}" />
+    <link rel="alternate" type="application/rss+xml" title="{{name}} - RSS" href="{{site_path}}rss.xml" />
+    <link rel="alternate" type="application/atom+xml" title="{{name}} - Atom" href="{{site_path}}atom.xml" />
+    <link rel="alternate" type="application/feed+json" title="{{name}} - JSON Feed" href="{{site_path}}feed.json" />
+    <link rel="manifest" href="{{site_path}}manifest.json" />
+    <link rel="icon" type="image/svg+xml" href="{{site_path}}assets/marks/dashboard-favicon.svg" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="{{theme_colour}}" />
+    <meta name="view-transition" content="same-origin" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "{{site_url}}#website",
+            "url": "{{site_url}}",
+            "name": "{{name}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}"
+          },
+          {
+            "@type": "WebPage",
+            "@id": "{{permalink}}#webpage",
+            "url": "{{permalink}}",
+            "name": "{{title}}",
+            "description": "{{description}}",
+            "inLanguage": "{{language}}",
+            "isPartOf": { "@id": "{{site_url}}#website" },
+            "datePublished": "{{date}}",
+            "breadcrumb": { "@id": "{{permalink}}#breadcrumb" }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "{{permalink}}#breadcrumb",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "{{name}}", "item": "{{site_url}}" },
+              { "@type": "ListItem", "position": 2, "name": "{{crumb}}", "item": "{{permalink}}" }
+            ]
+          }
+        ]
+      }
+    </script>
+    <!-- Skeletonic Stylus core, loaded before the theme stylesheet so its @layer skeletonic.* blocks are declared
+         first and the theme wins every overlap. -->
+    <link rel="stylesheet" href="{{site_path}}skeletonic.min.css" />
+    <link rel="stylesheet" href="{{site_path}}styles.css" />
+    <script src="{{site_path}}theme-init.js"></script>
+  </head>
+  <body class="{{theme_style}}">
+    <a class="skip-link" href="#main">{{label_skip}}</a>
+    <!-- The app shell: a sidebar column beside the header, main and footer
+         column. header.html emits both the top bar and the sidebar, so this
+         file stays the only document shell. -->
+    <div class="cc-app">
+      {{> header}}
+      <main id="main" class="cc-main">{{#block "main"}}{{/block}}</main>
+      {{> footer}}
+    </div>
+    <!-- Two dialogs that main.js fills and opens: the detail drawer, which
+         receives a copy of the article a row links to, and the shortcut
+         list. Without JavaScript neither opens and every link still jumps
+         to its article on the page. -->
+    <dialog class="cc-drawer" id="cc-drawer" aria-labelledby="cc-drawer-title">
+      <div class="cc-drawer-bar">
+        <p class="cc-drawer-title" id="cc-drawer-title">{{nav_findings}}</p>
+        <button class="cc-icon-btn" type="button" data-cc-close aria-label="{{drawer_close}}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
+      </div>
+      <div class="cc-drawer-body"></div>
+    </dialog>
+    <dialog class="cc-keys" id="cc-keys" aria-labelledby="cc-keys-title">
+      <div class="cc-drawer-bar">
+        <p class="cc-drawer-title" id="cc-keys-title">{{keys_title}}</p>
+        <button class="cc-icon-btn" type="button" data-cc-close aria-label="{{keys_close}}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18" /></svg></button>
+      </div>
+      <dl class="cc-keys-list">
+        <div><dt><kbd>⌘</kbd> <kbd>K</kbd></dt><dd>{{keys_search}}</dd></div>
+        <div><dt><kbd>/</kbd></dt><dd>{{keys_focus}}</dd></div>
+        <div><dt><kbd>G</kbd> <kbd>O</kbd> <kbd>F</kbd> <kbd>S</kbd> <kbd>T</kbd></dt><dd>{{keys_go}}</dd></div>
+        <div><dt><kbd>J</kbd> <kbd>K</kbd></dt><dd>{{keys_rows}}</dd></div>
+        <div><dt><kbd>↵</kbd></dt><dd>{{keys_open}}</dd></div>
+        <div><dt><kbd>Esc</kbd></dt><dd>{{keys_escape}}</dd></div>
+        <div><dt><kbd>?</kbd></dt><dd>{{keys_help}}</dd></div>
+      </dl>
+      <label class="cc-switch" for="cc-keys-single"><span class="cc-switch-text"><b>{{keys_toggle}}</b><span>{{keys_toggle_hint}}</span></span><input class="cc-switch-input" type="checkbox" role="switch" id="cc-keys-single" checked /><span class="cc-switch-track" aria-hidden="true"></span></label>
+    </dialog>
+    <script src="{{site_path}}main.js" defer></script>
+  </body>
+</html>

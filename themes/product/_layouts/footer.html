@@ -1,0 +1,28 @@
+<footer class="site-footer">
+  <div class="footer-inner">
+    <p class="footer-note">{{footer_note}}</p>
+    <div class="footer-cols">
+      <div>
+        <h2>{{label_explore}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}">{{nav_home}}</a></li>
+          <li><a href="{{locale_path}}{{slug_specs}}/">{{nav_specs}}</a></li>
+          <li><a href="{{locale_path}}{{slug_compare}}/">{{nav_compare_long}}</a></li>
+          <li><a href="{{locale_path}}{{slug_buy}}/">{{nav_buy}}</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>{{label_help}}</h2>
+        <ul>
+          <li><a href="{{locale_path}}{{slug_contact}}/">{{nav_contact}}</a></li>
+          <li><a href="{{locale_path}}{{slug_buy}}/#faq">{{nav_faq}}</a></li>
+          <li><a href="{{locale_path}}{{slug_about}}/">{{nav_about}}</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p class="fine-print">© {{copyright_year}} {{name}}. {{label_demo_content}}</p>
+      <p class="fine-print footer-credit"><a class="made-with-ssg" href="{{locale_path}}{{#if slug_made_with}}{{slug_made_with}}/{{else}}made-with-static-site-generator/{{/if}}">{{#if foot_made_with}}{{foot_made_with}}{{else}}Made with Static Site Generator{{/if}}</a></p>
+    </div>
+  </div>
+</footer>

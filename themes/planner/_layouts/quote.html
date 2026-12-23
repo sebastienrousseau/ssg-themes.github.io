@@ -1,0 +1,10 @@
+{{#extends "base"}}
+{{#block "main"}}
+<div class="article-layout">
+  {{#if banner}}<div class="article-media" aria-hidden="true"></div>{{/if}}
+  <article class="entry article-entry">
+    {{!content}}
+  </article>
+  {{#if foot_1_label}}<nav class="article-return" aria-label="{{label_article_nav}}"><a href="{{foot_1_url}}">{{foot_1_label}} <span aria-hidden="true">↗</span></a></nav>{{/if}}
+</div>
+{{/block}}

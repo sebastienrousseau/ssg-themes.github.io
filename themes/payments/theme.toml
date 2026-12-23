@@ -1,0 +1,32 @@
+# Theme manifest. `theme.toml` is the format theme registries read;
+# `theme.json` mirrors it for tooling that expects JSON.
+
+name = "Payments"
+license = "MIT"
+licenselink = "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE"
+description = "Payments-infrastructure site theme in the shape of an institutional financial network: audience paths, a grouped mega-menu, a payment-tracking hero, ISO 20022 standards, service status, a developer API band, security evidence, news and events."
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"
+demosite = "https://themes.static-site-generator.com/payments/"
+
+# The site builds with the latest ssg; the layouts need nothing newer
+# than the gallery's floor.
+min_version = "0.0.50"
+
+# A site-tier theme: a live site builds from these layouts, keeps them
+# byte-identical, and sets its own brand in its own front matter (see
+# README.md).
+tier = "site"
+origin = "https://example.com"
+budget_kb = 160
+transfer_budget_kb = 1024
+allowed_origins = [
+  "example.com",   # sample links, form endpoint and canonical URLs
+  "cloudcdn.pro",  # the social card
+]
+
+tags = ["payments","finance","fintech","iso-20022","enterprise","dark-mode","json-ld"]
+features = ["dark-mode","json-ld","wcag-aaa","mega-menu","contact-form","search"]
+
+[[authors]]
+name = "SSG Theme Suite"
+homepage = "https://github.com/sebastienrousseau/ssg-themes.github.io"

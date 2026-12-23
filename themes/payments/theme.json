@@ -1,0 +1,22 @@
+{
+  "name": "payments",
+  "title": "Payments",
+  "display_name": "Payments",
+  "category": "Developer Tools",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "Payments-infrastructure site theme in the shape of an institutional financial network: audience paths, a grouped mega-menu, a payment-tracking hero, ISO 20022 standards, service status, a developer API band, security evidence, news and events.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/payments/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Payments-infrastructure website",
+  "use_case_fr": "Site d’une infrastructure de paiement",
+  "catalogue_description": "A site for a payments company. It covers payment tracking, ISO 20022 standards, a developer API, global reach, security proof and insights.",
+  "catalogue_description_fr": "Un site pour une entreprise de paiement. Suivi des paiements, normes ISO 20022, API pour développeurs, couverture mondiale, preuves de sécurité et analyses."
+}

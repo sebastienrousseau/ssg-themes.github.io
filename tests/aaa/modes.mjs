@@ -3,7 +3,7 @@
  * Every theme ships a three-state toggle and a `theme-init.js` that stamps
  * `data-theme` on <html>. Nothing checked that stamping it changed anything.
  * It did not, on seven of the twenty themes: their page canvas is a literal
- * in a component rule rather than a token, so `.style-cadence { background:
+ * in a component rule rather than a token, so `.style-product { background:
  * #130d08 }` painted the same brown in every mode while the toggle cycled
  * cheerfully through "System", "Light" and "Dark".
  *
@@ -53,7 +53,12 @@ for (const site of SITES) {
   for (const scheme of ['light', 'dark']) {
     const ctx = await browser.newContext({ colorScheme: scheme });
     const page = await ctx.newPage();
-    await page.goto(`${BASE}${site.path}`, { waitUntil: 'domcontentloaded' });
+    await page.goto(`${BASE}${site.path}`, { waitUntil: 'load' });
+    await page.evaluate(async () => {
+      getComputedStyle(document.body).backgroundColor;
+      const moving = document.getAnimations().filter((a) => a instanceof CSSTransition);
+      await Promise.all(moving.map((a) => a.finished.catch(() => {})));
+    });
     seen[scheme] = await read(page);
 
     // Exercise the real control once per site. A previous showcase build had
@@ -65,11 +70,11 @@ for (const site of SITES) {
     if (scheme === 'light') {
       const canvas = await readCanvases(browser, `${BASE}${site.path}`);
       fails.push(...await exerciseControl(page, site.name, canvas, 'light'));
-      await page.goto(`${BASE}${site.path}`, { waitUntil: 'domcontentloaded' });
+      await page.goto(`${BASE}${site.path}`, { waitUntil: 'load' });
     }
 
     // The attribute must beat the OS preference in both directions.
-    // A theme may animate the switch (profile cross-fades its
+    // A theme may animate the switch (academic cross-fades its
     // colours over about a second). What the mode delivers is where those
     // transitions end, so read after them; only transitions are awaited,
     // since an endless animation elsewhere on the page never finishes.

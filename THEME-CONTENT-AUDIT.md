@@ -4,63 +4,66 @@ Scope: the theme manifests under `themes/`. This is a review queue, not a claim 
 
 The version field in each theme manifest is `0.0.1`; this does not create or change release tags.
 
+Twenty-eight themes were retired from the gallery on 2026-12-20. Their rows stay
+below for the record; each old path redirects to the closest kept theme.
+
 | Theme | Review status |
 | --- | --- |
-| almanac | In progress: local build, design and browser checks passed; [page scores](ALMANAC-SEO-AUDIT.md), final brand and live SEO review pending |
-| apex | Pending: contact form uses a placeholder endpoint; full page review required |
-| arena | Pending |
-| atlas | Pending |
-| avela | In progress: guides and local endpoint tested; live SEO and usability review pending |
-| cadence | Pending |
-| cipher | Pending |
-| control-centre | Pending |
-| counsel | Pending |
-| covenant | Pending |
-| curio | Pending |
-| digest | Pending |
-| document | Pending |
-| enclave | Pending |
-| entropy | Pending |
-| fleet | Pending |
-| handbook | Pending |
-| hearth | Pending |
-| intent | Pending |
-| journal | Pending |
-| kairo | Pending |
-| kaishi | Pending |
-| keyless | Pending |
-| keystone | Pending |
-| kinetic | Pending |
-| lapis | Pending |
-| launch | Pending |
-| lucid | Pending |
-| manual | Pending |
+| academic | Pending |
+| accounting | Pending |
+| advisor | Pending |
+| agency | Retired on 2026-12-20; /agency/ redirects to consulting |
+| ai | In progress: guides and local endpoint tested; live SEO and usability review pending |
+| apex | Retired on 2026-12-20; /apex/ redirects to consulting |
+| api | Retired on 2026-12-20; /api/ redirects to docs |
+| app | Pending |
+| audio | Pending |
+| banking | Pending |
+| blog | Pending |
+| cipher | Retired on 2026-12-20; /cipher/ redirects to generator |
+| cli | Pending |
+| club | Pending (renamed from cycling on 2026-12-20; /cycling/ redirects here) |
+| consulting | Pending |
+| cryptography | Retired on 2026-12-20; /cryptography/ redirects to security |
+| curio | Retired on 2026-12-20; /curio/ redirects to ecommerce |
+| dashboard | Pending |
+| data | Pending |
+| digest | Retired on 2026-12-20; /digest/ redirects to security |
+| docs | Pending |
+| document | Retired on 2026-12-20; /document/ redirects to docs |
+| ecommerce | Pending |
+| fintech | Retired on 2026-12-20; /fintech/ redirects to payments |
+| font | Pending |
+| generator | Pending |
+| gym | Retired on 2026-12-20; /gym/ redirects to club |
+| handbook | Retired on 2026-12-20; /handbook/ redirects to docs |
+| ide | Pending |
+| intent | Retired on 2026-12-20; /intent/ redirects to portfolio |
+| investment | Pending |
+| journal | Retired on 2026-12-20; /journal/ redirects to docs |
+| kaishi | Retired on 2026-12-20; /kaishi/ redirects to saas |
+| library | Retired on 2026-12-20; /library/ redirects to docs |
+| manual | Retired on 2026-12-20; /manual/ redirects to docs |
 | metadata | Pending |
-| noir | Pending |
-| orbit | Pending |
-| passkey | Pending |
-| passphrase | Pending |
-| pipeline | Pending |
-| prism | Pending |
-| profile | Pending |
-| quill | Pending |
-| relay | Pending |
-| remit | Pending |
-| ride | Pending |
-| scaffold | Pending |
-| settlement | Pending |
-| signal | Pending |
-| specimen | Pending |
-| spectrum | Pending |
-| stablo | Pending |
-| statement | Pending |
-| steward | Pending |
-| studio | Pending |
-| syntax | Pending |
-| toolkit | Pending |
-| vault | Pending |
-| visage | Pending |
-| vista | Pending |
-| voxt | Pending |
-| waveform | Pending |
-| workspace | Pending |
+| noir | Retired on 2026-12-20; /noir/ redirects to ecommerce |
+| opensource | Pending |
+| passkey | Retired on 2026-12-20; /passkey/ redirects to generator |
+| payments | Pending |
+| pipeline | Retired on 2026-12-20; /pipeline/ redirects to docs |
+| planner | In progress: local build, design and browser checks passed; [page scores](ALMANAC-SEO-AUDIT.md), final brand and live SEO review pending |
+| platform | Pending |
+| portfolio | Pending |
+| product | Pending |
+| quill | Retired on 2026-12-20; /quill/ redirects to blog |
+| research | Pending |
+| saas | Pending |
+| scaffold | Retired on 2026-12-20; /scaffold/ redirects to docs |
+| science | Pending |
+| security | Pending |
+| signal | Retired on 2026-12-20; /signal/ redirects to saas |
+| syntax | Retired on 2026-12-20; /syntax/ redirects to docs |
+| toolkit | Retired on 2026-12-20; /toolkit/ redirects to docs |
+| vault | Retired on 2026-12-20; /vault/ redirects to security |
+| visage | Retired on 2026-12-20; /visage/ redirects to consulting |
+| vista | Retired on 2026-12-20; /vista/ redirects to saas |
+| waveform | Retired on 2026-12-20; /waveform/ redirects to audio |

@@ -1,0 +1,78 @@
+---
+name: "App"
+title: "Fait avec Static Site Generator | App"
+description: "Le site de téléchargement d’App est un ensemble de pages statiques produites par Static Site Generator, sur une base CSS Skeletonic."
+keywords: "générateur de site statique, Skeletonic, site d'application"
+layout: "page"
+date: "2026-12-20"
+translation_key: "made-with-static-site-generator"
+breadcrumb_name: "Fait avec Static Site Generator"
+eyebrow: "Colophon"
+headline: "Un petit site pour une petite application."
+lead: "Ce site est un ensemble de pages statiques, préparées à l’avance par Static Site Generator. Comme App, il se passe de serveur."
+author: "SSG Theme Suite"
+language: "fr-FR"
+schema: "page"
+copyright_year: "2026"
+form_origin: "https://example.com"
+theme_style: "style-app"
+theme_colour: "#f5f5f7"
+app_version: "3.2.0"
+app_os: "macOS 13 ou version ultérieure, Windows 10 ou 11"
+app_price: "29"
+price_currency: "EUR"
+app_summary: "App est une règle d’écran fictive pour macOS et Windows qui mesure tailles, espacements et contrastes de couleur. Contenu d’exemple du thème App."
+locale_path: "/app/fr/"
+base_path: "/app/"
+locale_suffix: "fr/"
+en_current: ""
+fr_current: " aria-current=\"true\""
+lang_code: "FR"
+lang_change: "Changer de langue"
+label_home: "Accueil App"
+label_menu: "Menu"
+label_nav: "Navigation principale"
+label_langs: "Langue"
+label_theme: "Changer le thème de couleur"
+label_theme_light: "Clair"
+label_theme_dark: "Sombre"
+label_theme_system: "Système"
+label_skip: "Aller au contenu principal"
+label_demo_content: "Contenu de démonstration."
+nav_features: "Fonctions"
+nav_pricing: "Tarif"
+nav_notes: "Notes de version"
+nav_support: "Assistance"
+cta_download: "Télécharger"
+slug_notes: "notes-de-version"
+slug_support: "contact"
+slug_privacy: "confidentialite"
+slug_about: "a-propos"
+label_col_product: "Produit"
+label_col_support: "Assistance"
+label_col_legal: "Société"
+link_about: "À propos d’App"
+link_contact: "Aide et contact"
+link_faq: "Questions et réponses"
+link_requirements: "Configuration requise"
+link_privacy: "Confidentialité"
+link_licence: "Licence du thème (MIT)"
+footer_desc: "Une règle d’écran pour Mac et Windows : tailles, espacements et contrastes, mesurés là où ils s’affichent."
+footer_note: "App est une application fictive présentée par le thème App. Ses prix, versions, téléchargements et règles sont du contenu d’exemple."
+slug_made_with: "fait-avec-static-site-generator/"
+label_made_with: "Fait avec Static Site Generator"
+---
+
+## Des pages prêtes avant votre visite
+
+Nous écrivons les pages Fonctionnalités, Tarifs, Notes de version et Assistance en Markdown. [Static Site Generator](https://static-site-generator.com/) en fait du HTML statique, en français et en anglais. La fenêtre d’application de l’accueil est elle aussi en HTML et en CSS, pas une capture d’écran.
+
+Un petit script de ce site fait marcher les boutons de copie et le choix clair ou sombre. Aucun autre hôte ne sert de code ici.
+
+## Skeletonic, le socle CSS
+
+[Skeletonic](https://skeletonic.com/) fournit la feuille de style de base du thème App. Le thème y ajoute le cadre de fenêtre, la grille de détails et la carte de prix à licence unique.
+
+## Le code source du générateur
+
+L’équipe de Static Site Generator travaille en public, dans [son dépôt de code source](https://github.com/sebastienrousseau/static-site-generator). Pour voir ce qu'il permet de construire d'autre, parcourez la [vitrine des thèmes SSG](https://themes.static-site-generator.com/).

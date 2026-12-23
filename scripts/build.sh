@@ -33,7 +33,7 @@ set -euo pipefail
 
 cd "$(git rev-parse --show-toplevel)"
 
-THEMES=(apex atlas cadence cipher control-centre covenant hearth intent kairo kaishi kinetic lucid noir prism quill curio relay passphrase signal stablo steward visage vista voxt profile fleet keystone spectrum enclave journal entropy vault remit ride statement launch digest passkey toolkit metadata orbit specimen studio syntax pipeline scaffold almanac document keyless arena avela settlement workspace waveform handbook manual counsel lapis)
+THEMES=(research product dashboard investment ecommerce portfolio saas docs app generator blog advisor ide academic cli audio science payments club accounting opensource specification platform font planner security ai banking data consulting)
 TARGET="${1:-all}"
 
 # Where GitHub Pages actually serves this repository. Confirm with:
@@ -91,6 +91,129 @@ publish_missing_layout_assets() {
   done
 }
 
+# Pages renamed inside a theme, as old:new paths under public/. Their old
+# URLs were deployed, so each keeps a stub that sends readers on. Blog's
+# posts had Quill's slugs until 2026-12-20. The made-with-ssg credit pages
+# took the slug sebastienrousseau.com uses on 2026-12-20. Accounting's
+# bank-statement parser pages became an accountancy practice's on
+# 2026-12-20. Audio became a music artist theme on 2026-12-20; its
+# software pages point to the nearest artist page. Payments kept English
+# and French only on 2026-12-20; its German, Spanish, Italian and Dutch
+# stubs and its languages page send readers to the English home. Pages of
+# retired themes are listed in scripts/retired-pages.txt instead.
+PAGE_REDIRECTS=(
+  consulting/projects:consulting/services
+  consulting/historian:consulting/about
+  consulting/studio:consulting/about
+  consulting/fr/projets:consulting/fr/services
+  consulting/fr/historienne:consulting/fr/a-propos
+  consulting/fr/atelier:consulting/fr/a-propos
+  blog/posts/the-cost-of-a-sticky-header:blog/posts/give-photographs-room
+  blog/posts/writing-for-two-languages:blog/posts/one-issue-two-languages
+  blog/posts/measuring-instead-of-claiming:blog/posts/plan-a-print-run-from-orders
+  blog/fr/posts/le-cout-d-un-en-tete-fixe:blog/fr/posts/donner-de-la-place-aux-photos
+  blog/fr/posts/ecrire-pour-deux-langues:blog/fr/posts/un-numero-en-deux-langues
+  blog/fr/posts/mesurer-plutot-que-declarer:blog/fr/posts/preparer-un-tirage
+  academic/fr/concu-avec-static-site-generator:academic/fr/fait-avec-static-site-generator
+  audio/made-with-ssg:audio/made-with-static-site-generator
+  audio/fr/made-with-ssg:audio/fr/fait-avec-static-site-generator
+  audio/features:audio/music
+  audio/signal-views:audio/music
+  audio/changelog:audio/music
+  audio/getting-started:audio/about
+  audio/providers:audio/about
+  audio/documentation:audio/press
+  audio/contribute:audio/contact
+  audio/security:audio/privacy
+  audio/fr/features:audio/fr/musique
+  audio/fr/signal-views:audio/fr/musique
+  audio/fr/changelog:audio/fr/musique
+  audio/fr/getting-started:audio/fr/a-propos
+  audio/fr/providers:audio/fr/a-propos
+  audio/fr/documentation:audio/fr/presse
+  audio/fr/contribute:audio/fr/contact
+  audio/fr/security:audio/fr/confidentialite
+  audio/fr/music:audio/fr/musique
+  audio/fr/tour:audio/fr/tournee
+  audio/fr/about:audio/fr/a-propos
+  audio/fr/press:audio/fr/presse
+  audio/fr/faqs:audio/fr/questions-frequentes
+  audio/fr/accessibility:audio/fr/accessibilite
+  audio/fr/privacy:audio/fr/confidentialite
+  audio/fr/terms:audio/fr/conditions
+  cli/made-with-ssg:cli/made-with-static-site-generator
+  cli/fr/made-with-ssg:cli/fr/fait-avec-static-site-generator
+  science/made-with-ssg:science/made-with-static-site-generator
+  science/fr/made-with-ssg:science/fr/fait-avec-static-site-generator
+  opensource/made-with-ssg:opensource/made-with-static-site-generator
+  club/rides:club/cycling
+  accounting/features:accounting/services
+  accounting/getting-started:accounting/contact
+  accounting/camt-053:accounting/bookkeeping
+  accounting/documentation:accounting/services
+  accounting/ecosystem:accounting/services
+  accounting/security:accounting/privacy
+  payments/de:payments
+  payments/es:payments
+  payments/it:payments
+  payments/nl:payments
+  payments/languages:payments
+)
+
+# Academic offered landing pages in 33 more languages until 2026-12-20;
+# the gallery now ships English and French only, so each language's old
+# home (and its French-edition twin) sends readers to the edition home.
+for academic_locale in ar bn cs de el es fa fil ha he hi hu id it ja ko mr ms \
+  nl pl pt-br ro ru sv ta te th tr uk vi yo zh-hans zh-hant; do
+  PAGE_REDIRECTS+=(
+    "academic/${academic_locale}:academic"
+    "academic/fr/${academic_locale}:academic/fr"
+  )
+done
+unset academic_locale
+
+# A noindex stub at public/<old>/ that sends readers to public/<new>/,
+# built by emit_theme_stub so it carries the site's one CSP and the
+# destination's social metadata. A page of a retired theme that moved to
+# another theme says so rather than claiming the same theme.
+emit_page_redirect() {
+  local old="$1" new="$2"
+  if [[ "${old%%/*}" != "${new%%/*}" ]]; then
+    emit_retired_page_redirect "${old}" "${new}"
+  elif [[ "${old}" == */fr/* ]]; then
+    emit_theme_stub "${old}" "${new}/" fr-FR "Cette page a changé d’adresse" \
+      "Elle se trouve désormais à une nouvelle adresse." "Aller à la nouvelle page" \
+      "Cette page a changé d’adresse. Elle redirige vers sa nouvelle adresse dans le même thème."
+  else
+    emit_theme_stub "${old}" "${new}/" en-GB "This page has moved" \
+      "It now lives at a new address." "Continue to the new page" \
+      "This page has moved. It redirects to its new address in the same theme."
+  fi
+}
+
+# A page of a retired theme, sent to the matching page of the closest kept
+# theme, or to that theme's home (a <new> with no slash) when it has none.
+# A French page gets a French stub.
+emit_retired_page_redirect() {
+  local old="$1" new="$2"
+  local from="${old%%/*}" to="${new%%/*}"
+  local en="This page now lives in the <strong>${to}</strong> theme."
+  local fr="Cette page se trouve désormais dans le thème <strong>${to}</strong>."
+  if [[ "${new}" != */* ]]; then
+    en="The closest theme is <strong>${to}</strong>."
+    fr="Le thème le plus proche est <strong>${to}</strong>."
+  fi
+  if [[ "${old}" == */fr/* ]]; then
+    emit_theme_stub "${old}" "${new}/" fr-FR "Cette page a changé d’adresse" \
+      "Le thème ${from} a été retiré. ${fr}" "Continuer vers ${to}" \
+      "Le thème ${from} a été retiré de la galerie. Cette page renvoie vers le thème ${to}."
+  else
+    emit_theme_stub "${old}" "${new}/" en-GB "This page has moved" \
+      "The ${from} theme was retired. ${en}" "Continue to ${to}" \
+      "The ${from} theme was retired. This page redirects to the closest page of the ${to} theme."
+  fi
+}
+
 build_theme() {
   local theme="$1"
   local config="themes/${theme}/ssg.toml"
@@ -133,11 +256,6 @@ build_theme() {
 
   python3 scripts/publish_404.py "public/${theme}"
 
-  # Build Almanac's sitemap from indexable canonicals and omit dates until
-  # reliable modification dates are available.
-  if [[ "${theme}" == "almanac" ]]; then
-    python3 "themes/${theme}/sitemap.py" "public/${theme}/sitemap.xml"
-  fi
 
   # The stylesheet and scripts that live in `_layouts/` beside the templates
   # referencing them are staged and fingerprinted by the generator itself, so
@@ -177,7 +295,7 @@ build_theme() {
   fi
   # Files a theme's templates load from a fixed root path rather than from
   # `assets/`: `assets/_root/` is published onto the theme root as-is. The
-  # profile playlist layout, for one, loads a store badge from
+  # academic playlist layout, for one, loads a store badge from
   # `/_csp/`, where its site's build places it beside the fingerprinted
   # assets, so a copy of the theme must serve the same path.
   if [[ -d "themes/${theme}/assets/_root" ]]; then
@@ -194,6 +312,17 @@ build_theme() {
     python3 scripts/rebase_links.py "public/${theme}" "/${theme}/"
   fi
   python3 scripts/inject_return_pill.py "public/${theme}"
+
+  # Canonical hreflang, og:url and social descriptions, and no stray
+  # per-folder sitemaps: generator faults; see the script's header.
+  python3 scripts/seo_head.py "public/${theme}"
+
+  # ssg 0.0.77 writes an empty sitemap.xml (publish_404.py then leaves the
+  # home page alone in it), so search engines were offered one URL per
+  # theme. List every indexable canonical page instead, without the dates
+  # the generator cannot be trusted to assign. Runs after every pass that
+  # writes pages or canonicals.
+  python3 scripts/sitemap.py "public/${theme}/sitemap.xml"
 }
 
 mkdir -p public
@@ -217,26 +346,22 @@ fi
 # The themes were renamed (portfolio -> apex, and the brand-named themes
 # below) and the old build mirrored the output into both. Those paths are
 # live and may have inbound links, so dropping the mirror without a
-# redirect would turn working URLs into 404s.
-#
-# Kaishi is retained as an independent theme. It is a theme in
-# its own right again, so /kaishi/ now serves that theme and the redirect is
-# deliberately gone — the path resolves, just to different content.
+# redirect would turn working URLs into 404s. Twenty-eight themes were
+# retired on 2026-12-20; their paths were deployed too, so each keeps a stub
+# that says so and names the closest kept theme.
 #
 # GitHub Pages serves no redirect rules, so this is the static equivalent:
 # a canonical pointing at the new home for crawlers, a meta refresh for
 # browsers, and a visible link for anyone with JavaScript and refresh
-# disabled. Deliberately not a copy of the site — two live copies of the
+# disabled. Deliberately not a copy of the site: two live copies of the
 # same content is what the canonical is there to prevent.
-emit_legacy_redirect() {
-  local legacy="$1" target="$2"
-  mkdir -p "public/${legacy}"
 
-  # An external stylesheet rather than an inline <style>: an inline block
-  # would force `style-src 'unsafe-inline'` on this page alone, and one page
-  # with a looser policy than the other 103 is exactly the drift the audit
-  # reports. Same-origin, so `style-src 'self'` covers it.
-  cat > "public/${legacy}/redirect.css" <<'CSS'
+# An external stylesheet rather than an inline <style>: an inline block
+# would force `style-src 'unsafe-inline'` on the stub alone, and one page
+# with a looser policy than the others is exactly the drift the audit
+# reports. Same-origin, so `style-src 'self'` covers it.
+write_redirect_css() {
+  cat > "$1/redirect.css" <<'CSS'
 body {
   margin: 4rem auto;
   max-width: 40rem;
@@ -254,52 +379,118 @@ a { color: #00458f; }
   a { color: #4db0ff; }
 }
 CSS
+}
 
-  cat > "public/${legacy}/index.html" <<HTML
+# A noindex stub at public/<dir>/ sending readers to public/<dest>, where
+# <dest> ends in a slash. The remaining arguments are the page's language,
+# its heading, its message (HTML), its link text and its description.
+emit_theme_stub() {
+  local dir="$1" dest="$2" lang="$3" heading="$4" message="$5" link="$6"
+  local description="$7"
+  local url="${SHOWCASE_BASE_URL}/${dest}"
+  local target="${dest%%/*}"
+  mkdir -p "public/${dir}"
+  write_redirect_css "public/${dir}"
+
+  # The CSP is the one every theme page carries, so the site serves exactly
+  # one policy, which is what the audit checks. No backticks in this
+  # heredoc: it is unquoted so that the names interpolate, which means a
+  # backtick would run a command and paste its output into the page.
+  # Social metadata describes the destination, not this stub: anything
+  # that unfurls this URL should show the theme it redirects to.
+  cat > "public/${dir}/index.html" <<HTML
 <!DOCTYPE html>
-<html lang="en-GB">
+<html lang="${lang}">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Moved to ${target} — SSG Themes</title>
-    <meta name="description" content="The ${legacy} theme is available at ${target}. This page redirects to its new home." />
-
-    <!-- The same policy every theme page carries. This stub used to relax
-         style-src to 'unsafe-inline' for the one inline style block it
-         held; those rules are an external stylesheet now, so nothing here
-         needs the exception. Keeping the policy identical to the themes' also means
-         the site serves exactly one CSP, which is what the audit checks.
-         (No backticks in this heredoc: it is unquoted so that the theme
-         names interpolate, which means a backtick would run a command and
-         paste its output into the page. That happened.) -->
+    <title>${heading} | SSG Themes</title>
+    <meta name="description" content="${description}" />
     <meta http-equiv="Content-Security-Policy" content="default-src 'self';base-uri 'none';object-src 'none';script-src 'self';style-src 'self';img-src 'self' data:;font-src 'self';connect-src 'self';manifest-src 'self';form-action 'self' https://example.com" />
-
-    <link rel="canonical" href="${SHOWCASE_BASE_URL}/${target}/" />
+    <link rel="canonical" href="${url}" />
     <meta name="robots" content="noindex, follow" />
-
-    <!-- Social metadata describes the destination, not this stub: anything
-         that unfurls this URL should show the theme it redirects to. -->
     <meta property="og:type" content="website" />
-    <meta property="og:title" content="${target} — SSG Themes" />
-    <meta property="og:description" content="The ${legacy} theme is available at ${target}." />
-    <meta property="og:url" content="${SHOWCASE_BASE_URL}/${target}/" />
+    <meta property="og:title" content="${target} | SSG Themes" />
+    <meta property="og:description" content="${description}" />
+    <meta property="og:url" content="${url}" />
     <meta property="og:image" content="${SHOWCASE_BASE_URL}/${target}/images/screenshot.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="${target} — SSG Themes" />
+    <meta name="twitter:title" content="${target} | SSG Themes" />
     <meta name="twitter:image" content="${SHOWCASE_BASE_URL}/${target}/images/screenshot.png" />
-    <meta http-equiv="refresh" content="0; url=${SHOWCASE_BASE_URL}/${target}/" />
+    <meta http-equiv="refresh" content="0; url=${url}" />
     <link rel="stylesheet" href="redirect.css" />
   </head>
   <body>
     <main>
-      <h1>This theme has moved</h1>
-      <p>Continue to <strong>${target}</strong>.</p>
-      <p><a href="${SHOWCASE_BASE_URL}/${target}/">Continue to ${target}</a></p>
+      <h1>${heading}</h1>
+      <p>${message}</p>
+      <p><a href="${url}">${link}</a></p>
     </main>
   </body>
 </html>
 HTML
-  echo "==> redirect ${legacy}/ -> ${target}/"
+  echo "==> redirect ${dir}/ -> ${dest}"
+}
+
+# A renamed theme: its old slug now lives at the target.
+# Every deployed page under an old slug keeps working: each page the
+# renamed theme publishes gets a stub at the same path under the old slug.
+# The roots are left to emit_legacy_redirect, which words them for a theme.
+emit_deep_redirects() {
+  local legacy="$1" target="$2" page rel
+  while IFS= read -r page; do
+    rel="${page#"public/${target}/"}"
+    rel="${rel%index.html}"
+    rel="${rel%/}"
+    if [[ -z "${rel}" || "${rel}" == "fr" ]]; then
+      continue
+    fi
+    emit_page_redirect "${legacy}/${rel}" "${target}/${rel}"
+  done < <(find "public/${target}" -name index.html -not -path '*/_csp/*' | sort)
+
+  # Pages that moved inside the renamed theme (PAGE_REDIRECTS) were live
+  # under the old slug too, so the old slug sends them to their new page.
+  local pair
+  for pair in "${PAGE_REDIRECTS[@]}"; do
+    if [[ "${pair}" == "${target}/"* ]]; then
+      rel="${pair%%:*}"
+      emit_page_redirect "${legacy}/${rel#"${target}/"}" "${pair#*:}"
+    fi
+  done
+}
+
+emit_legacy_redirect() {
+  local legacy="$1" target="$2" fr="${3:-}"
+  emit_theme_stub "${legacy}" "${target}/" en-GB "This theme has moved" \
+    "Continue to <strong>${target}</strong>." "Continue to ${target}" \
+    "The ${legacy} theme is available at ${target}. This page redirects to its new home."
+  [[ "${fr}" == "fr" ]] || return 0
+  emit_theme_stub "${legacy}/fr" "${target}/fr/" fr-FR "Ce thème a changé d’adresse" \
+    "Continuer vers <strong>${target}</strong>." "Continuer vers ${target}" \
+    "Le thème ${legacy} se trouve désormais à l’adresse ${target}. Cette page y renvoie."
+}
+
+# A retired theme: nothing of it is published any more (no pages, no
+# download archives), only a stub naming the closest kept theme. With
+# "fr", its French root gets a French stub too, sent to the target's
+# French root when the target has one.
+emit_retired_redirect() {
+  local slug="$1" target="$2" fr="${3:-}"
+  local fr_dest="${target}/"
+  rm -rf "public/${slug}"
+  rm -f "public/downloads/${slug}.zip" "public/downloads/${slug}.tar.gz"
+  emit_theme_stub "${slug}" "${target}/" en-GB "The ${slug} theme was retired" \
+    "The ${slug} theme was retired. The closest theme is <strong>${target}</strong>." \
+    "Continue to ${target}" \
+    "The ${slug} theme was retired from the gallery. The closest theme is ${target}, and this page redirects to it."
+  [[ "${fr}" == "fr" ]] || return 0
+  if [[ -f "themes/${target}/content/fr/index.md" ]]; then
+    fr_dest="${target}/fr/"
+  fi
+  emit_theme_stub "${slug}/fr" "${fr_dest}" fr-FR "Le thème ${slug} a été retiré" \
+    "Le thème ${slug} a été retiré. Le thème le plus proche est <strong>${target}</strong>." \
+    "Continuer vers ${target}" \
+    "Le thème ${slug} a été retiré de la galerie. Le thème le plus proche est ${target}, et cette page y renvoie."
 }
 
 # The brand-named themes became anonymous on 2026-12-08 (theme names
@@ -307,32 +498,73 @@ HTML
 # old slugs were deployed from main, so each keeps a redirect stub, and its
 # published download URLs keep serving the renamed theme's archives. The
 # slugs that never reached main (eaglerex, camt053, static-site-generator,
-# hshlib, password-generator, minifunctions) have nothing to keep.
+# hshlib, password-generator, minifunctions) have nothing to keep. A rename
+# whose theme was later retired is listed in scripts/retired-themes.txt
+# instead, pointing at the closest kept theme, never through a second stub.
+# The themes were renamed again on 2026-12-20, each to the one word people
+# search for (fleet became cli, stablo became blog, and so on). Those old
+# slugs were deployed too, so they join the list, with :fr when the theme
+# has a French edition whose root also keeps a stub.
+# Cycling became Club the same day, one sports club theme for every sport.
 # Keep in step with LEGACY_PATHS in scripts/validate.py.
 LEGACY_RENAMES=(
-  assistant:avela
-  audioanalyser:spectrum
-  corrallib:fleet
-  crypto-service:vault
-  jspassgen-site:keystone
-  jspassgen:passphrase
-  kyberlib:enclave
-  pain001:remit
-  passmcp:relay
-  rustlogs:journal
-  sebastienrousseau:profile
-  vrdlib:entropy
+  assistant:ai
+  audioanalyser:audio
+  corrallib:cli
+  jspassgen:generator
+  pain001:payments
+  passmcp:app
+  sebastienrousseau:academic
+  vrdlib:science
+  almanac:planner
+  atlas:research:fr
+  avela:ai:fr
+  cadence:product:fr
+  control-centre:dashboard:fr
+  counsel:consulting:fr
+  covenant:investment:fr
+  entropy:science:fr
+  fleet:cli:fr
+  hearth:ecommerce:fr
+  kairo:portfolio:fr
+  keyless:security
+  kinetic:saas:fr
+  launch:opensource
+  lucid:docs:fr
+  metadata:specification
+  orbit:platform
+  passphrase:generator:fr
+  profile:academic:fr
+  relay:app:fr
+  remit:payments:fr
+  ride:club
+  settlement:banking:fr
+  specimen:font
+  spectrum:audio:fr
+  stablo:blog:fr
+  statement:accounting
+  steward:advisor:fr
+  voxt:ide:fr
+  workspace:data
+  cycling:club
 )
 
+
 if [[ "${TARGET}" == "all" ]]; then
-  rm -rf public/velocity
-  rm -f public/downloads/velocity.zip public/downloads/velocity.tar.gz
-  emit_legacy_redirect velocity kaishi
-  emit_legacy_redirect portfolio apex
-  for pair in "${LEGACY_RENAMES[@]}"; do
-    legacy="${pair%%:*}"
-    target="${pair#*:}"
-    emit_legacy_redirect "${legacy}" "${target}"
+  # Retired themes (see the list's header), then their deep pages, written
+  # once every retired slug has been cleared.
+  while read -r slug target fr; do
+    [[ -z "${slug}" || "${slug}" == \#* ]] && continue
+    emit_retired_redirect "${slug}" "${target}" "${fr}"
+  done < scripts/retired-themes.txt
+  while read -r old new; do
+    [[ -z "${old}" || "${old}" == \#* ]] && continue
+    emit_page_redirect "${old}" "${new}"
+  done < scripts/retired-pages.txt
+  for entry in "${LEGACY_RENAMES[@]}"; do
+    IFS=: read -r legacy target fr <<< "${entry}"
+    emit_legacy_redirect "${legacy}" "${target}" "${fr}"
+    emit_deep_redirects "${legacy}" "${target}"
     for ext in zip tar.gz; do
       if [[ -f "public/downloads/${target}.${ext}" ]]; then
         cp -f "public/downloads/${target}.${ext}" "public/downloads/${legacy}.${ext}"
@@ -382,6 +614,10 @@ if [[ -f "showcase/ssg.toml" && -d "showcase/layout" ]]; then
   # serves for an unmatched path anywhere on the domain, so it matters more
   # than the per-theme copies.
   python3 scripts/publish_404.py "public"
+  rm -f public/sitemap-en.xml public/sitemap-fr.xml public/news-sitemap.xml \
+        public/fr/sitemap.xml public/fr/news-sitemap.xml \
+        public/404/sitemap.xml public/404/news-sitemap.xml \
+        public/fr/404/sitemap.xml public/fr/404/news-sitemap.xml
 
   if [[ -d "showcase/images" ]]; then
     mkdir -p "public/images"
@@ -449,7 +685,16 @@ EOF
   echo "==> robots.txt -> ${SHOWCASE_BASE_URL}/sitemap.xml"
 
 
-  if [[ "${TARGET}" == "all" ]]; then
+  # Pages that moved inside a theme keep their old URL as a redirect stub,
+# for every theme this run built. Written after the sitemap step, so the
+# noindex stubs are never listed.
+for pair in "${PAGE_REDIRECTS[@]}"; do
+  if [[ -d "public/${pair#*:}" ]]; then
+    emit_page_redirect "${pair%%:*}" "${pair#*:}"
+  fi
+done
+
+if [[ "${TARGET}" == "all" ]]; then
     # A sitemap index rather than a copy of one theme's sitemap: it points at
     # each theme's own, which the generator already writes and keeps current.
     {
@@ -474,8 +719,8 @@ fi
 # ssg emits the highlighter stylesheet per theme under a content hash, but
 # the pages it generates link to /highlight.css at the site root. Without
 # this every page carrying a code block loads an unstyled one — which was
-# true of the live lucid pages, and went unseen because the showcase did not
-# link to lucid, so the crawler never reached them.
+# true of the live docs pages, and went unseen because the showcase did not
+# link to docs, so the crawler never reached them.
 hl="$(find public -maxdepth 2 -name 'highlight.*.css' -print -quit)"
 if [[ -n "${hl}" ]]; then
   cp -f "${hl}" "public/highlight.css"
@@ -483,6 +728,13 @@ if [[ -n "${hl}" ]]; then
 else
   echo "==> no highlighter stylesheet emitted; skipping root copy"
 fi
+
+# The generator's search widget and highlighter carry families of their own;
+# set them in the Skeletonic stacks every theme uses. See the script.
+python3 scripts/generator_fonts.py public
+# Its search widget is English on every page and misquotes its no-results
+# message: French pages get French, every page gets the message fixed.
+python3 scripts/generator_search.py public
 
 python3 scripts/anchor_headings.py public
 

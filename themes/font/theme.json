@@ -1,0 +1,22 @@
+{
+  "name": "font",
+  "title": "Font",
+  "display_name": "Font",
+  "category": "Marketing",
+  "tier": "site",
+  "origin": "https://example.com",
+  "version": "0.0.1",
+  "description": "A typeface specimen: a sticky top bar, a navy hero, one row per weight and style of the family, a right-to-left page for a second script, a prose page and a 404, on AAA-gated blue light and dark tokens. Every name, link and font stylesheet comes from front matter, and the sample ships no font files.",
+  "author": "SSG Theme Suite",
+  "license": "MIT",
+  "licenselink": "https://github.com/sebastienrousseau/ssg-themes.github.io/blob/main/LICENSE",
+  "homepage": "https://github.com/sebastienrousseau/ssg-themes.github.io",
+  "demosite": "https://themes.static-site-generator.com/font/",
+  "min_ssg_version": "0.0.50",
+  "screenshot": "images/screenshot.png",
+  "thumbnail": "images/tn.png",
+  "use_case": "Typeface specimen website",
+  "use_case_fr": "Site de spécimen typographique",
+  "catalogue_description": "A specimen site for a typeface. A navy hero leads to one row per weight and style, a right-to-left page for a second script and a page of text.",
+  "catalogue_description_fr": "Un site de spécimen pour une police. Bandeau bleu marine, une ligne par graisse et par style, une page de droite à gauche pour une autre écriture et une page de texte."
+}

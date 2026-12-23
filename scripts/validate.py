@@ -11,11 +11,15 @@ specific regressions that shipped in 1.0.0:
   * the navigation disclosure button that the stylesheet reveals exists
   * every heading level has the same proportional bottom rhythm
   * every footer carries the required linked SSG and Skeletonic credit
-  * every theme uses Voxt's canonical system/light/dark mode control
+  * every theme uses IDE's canonical system/light/dark mode control
   * no third-party host, tracker or CDN reference anywhere in the sources
   * no leftover personal identifiers from the 1.0.0 Atlas snapshot
   * no site, product or person name in a theme renamed to be anonymous
   * every `translation_key` resolves in every locale a theme declares
+  * every bilingual theme carries the shared language selector unchanged
+    (shared/lang-switch/, see scripts/lang_switch.py)
+  * every theme sets type only in the Skeletonic system and mono stacks,
+    with no @font-face and no font file (see scripts/font_stack.py)
 
 The last check exists because a missing translation does not break a
 build: the generator's i18n plugin simply emits no `hreflang` alternates
@@ -34,22 +38,19 @@ import sys
 import tomllib
 from pathlib import Path
 
+import font_stack
+import gallery_cards
+import lang_pairs
+import lang_switch
+
 CATEGORIES = ("Blog", "Developer Tools", "Documentation", "Marketing", "Portfolio", "Publication")
 
 THEMES = (
-    "apex", "atlas", "cadence", "cipher", "control-centre", "covenant",
-    "hearth", "intent", "kairo", "kaishi", "kinetic", "lucid", "noir", "prism",
-    "quill", "curio", "relay", "passphrase", "signal", "stablo", "steward",
-    "visage", "vista", "voxt", "profile", "fleet", "keystone",
-    "spectrum", "enclave", "journal", "entropy", "vault",
-    "remit", "ride", "statement", "launch", "digest",
-    "passkey", "toolkit",
-    "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "avela",
-    "settlement", "workspace", "waveform", "handbook",
-    "manual",
-    "counsel",
-    "lapis",
+    "research", "product", "dashboard", "investment", "ecommerce",
+    "portfolio", "saas", "docs", "app", "generator", "blog", "advisor",
+    "ide", "academic", "cli", "audio", "science", "payments", "club",
+    "accounting", "opensource", "specification", "platform", "font",
+    "planner", "security", "ai", "banking", "data", "consulting",
 )
 
 REQUIRED_FILES = (
@@ -85,14 +86,44 @@ FOOTER_CREDIT_LINK_RULE = (
     ".site-footer .footer-credit a { display: inline; min-width: 0; min-height: 0; "
     "padding: 0; margin: 0; white-space: nowrap; }"
 )
-# The SSG link carries `made-with-ssg` because SSG's own quality gate looks
-# for that class in every footer; without it each theme page fails pillar 6
-# ("Footer missing 'Made with SSG' link") in the generator's audit report.
-FOOTER_CREDIT_MARKUP = (
+# The gallery's own footer keeps this linked credit. The SSG link carries
+# `made-with-ssg` because SSG's own quality gate looks for that class in
+# every footer; without it each page fails pillar 6 ("Footer missing 'Made
+# with SSG' link") in the generator's audit report.
+SHOWCASE_CREDIT_MARKUP = (
     'Made with ❤️ in London. Built with '
     '<a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and '
     '<a href="https://skeletonic.com/">Skeletonic CSS</a>.'
 )
+# Every theme credits the generator the way sebastienrousseau.com does: one
+# "Made with Static Site Generator" link in the footer's legal line, to a
+# page on the site itself that presents Static Site Generator and
+# Skeletonic. Site-tier footers render the label and path from front-matter
+# keys with this text as the fallback, so a live site that sets no key still
+# shows it. The link keeps `made-with-ssg` for SSG's pillar 6 (see above).
+FOOTER_CREDIT_LABEL = "Made with Static Site Generator"
+FOOTER_CREDIT_PATH = "made-with-static-site-generator/"
+FOOTER_CREDIT_PAGE = "content/made-with-static-site-generator.md"
+FOOTER_CREDIT_PAGE_FR = "content/fr/fait-avec-static-site-generator.md"
+FOOTER_CREDIT_RETIRED = "Made with ❤️ in London"
+FOOTER_CREDIT_LINK_RE = re.compile(
+    r'<a\b([^>]*\bclass="made-with-ssg"[^>]*)>(.*?)</a>', re.DOTALL
+)
+# TEMPORARY: themes whose design passes are still open on other branches
+# and will add the credit link and page themselves. Empty this set as each
+# pass merges; it must end empty (AGENTS.md invariant 5).
+PENDING_CREDIT: frozenset[str] = frozenset()
+
+# The shared FAQ component (owner request, 2026-12-20): every theme ships a
+# question list with one markup contract and one stylesheet block, copied
+# from scripts/faq-block.css with only the five --faq-* token values
+# changed to the theme's own colours.
+FAQ_BLOCK_FILE = Path(__file__).resolve().parent / "faq-block.css"
+FAQ_BLOCK_START = "/* ==========================================================================\n   FAQ: the gallery"
+FAQ_BLOCK_END = "/* End FAQ. */"
+FAQ_TOKEN_RE = re.compile(r"(  --faq-(?:ink|soft|line|accent|focus): )[^;\n]+;")
+FAQ_SECTION_RE = re.compile(r'<section class="faq[ "][^>]*>.*?</section>', re.DOTALL)
+FAQ_ITEM_RE = re.compile(r'<details class="faq-item"[^>]*>(.*?)</details>', re.DOTALL)
 
 # Hosts and vendor names that must never reappear in theme sources.
 FORBIDDEN = (
@@ -120,15 +151,10 @@ FORBIDDEN = (
 # A site keeps its brand in its own config and front matter. The gallery's
 # own repository and the generator credit are the only owner URLs allowed.
 ANONYMOUS_THEMES = (
-    "spectrum", "fleet", "vault", "ride", "passphrase", "keystone",
-    "enclave", "remit", "journal", "profile", "entropy", "relay",
-    "statement", "launch", "digest", "passkey", "toolkit",
-    "metadata", "orbit", "specimen", "studio", "syntax", "pipeline",
-    "scaffold", "almanac", "document", "keyless", "arena", "avela",
-    "settlement", "workspace", "waveform", "handbook",
-    "manual",
-    "counsel",
-    "lapis",
+    "audio", "cli", "club", "generator", "payments", "academic",
+    "science", "app", "accounting", "opensource", "specification",
+    "platform", "font", "planner", "security", "ai", "banking", "data",
+    "consulting",
 )
 BRAND_NAMES = (
     "rousseau", "sebastien", "audioanalyser", "corrallib", "corralctl",
@@ -156,6 +182,15 @@ OWNER_URLS_ALLOWED = (
     "github.com/sebastienrousseau/ssg-themes.github.io",
     "github.com/sebastienrousseau/static-site-generator",
 )
+# Credits a theme may give by name, as theme -> allowed text. The audio
+# theme draws its waves with Sine Wave Generator and credits it, with a link,
+# on purpose (the owner's cross-marketing); every other theme stays anonymous.
+CREDITS_ALLOWED = {
+    "audio": (
+        "github.com/sebastienrousseau/sine-wave-generator",
+        "sine wave generator",
+    ),
+}
 
 # Screenshot sizes required by theme registries (Hugo's is the strictest).
 MIN_SCREENSHOT = (1500, 1000)
@@ -306,22 +341,87 @@ def tracked_junk(root: Path) -> list[str]:
 # guards against, and it is invisible without a check because the build
 # succeeds either way.
 # The brand-named themes were renamed on 2026-12-08; the slugs below had
-# been deployed from main. Keep in step with LEGACY_RENAMES in build.sh.
+# been deployed from main. A rename whose theme was later retired is
+# listed with the retired themes instead. Keep in step with
+# LEGACY_RENAMES in build.sh. The themes were renamed again on 2026-12-20,
+# each to the one-word keyword it is searched for; those slugs follow.
 LEGACY_PATHS = {
-    "assistant": "avela",
-    "portfolio": "apex",
-    "audioanalyser": "spectrum",
-    "corrallib": "fleet",
-    "crypto-service": "vault",
-    "jspassgen-site": "keystone",
-    "jspassgen": "passphrase",
-    "kyberlib": "enclave",
-    "pain001": "remit",
-    "passmcp": "relay",
-    "rustlogs": "journal",
-    "sebastienrousseau": "profile",
-    "vrdlib": "entropy",
+    "assistant": "ai",
+    "audioanalyser": "audio",
+    "corrallib": "cli",
+    "jspassgen": "generator",
+    "pain001": "payments",
+    "passmcp": "app",
+    "sebastienrousseau": "academic",
+    "vrdlib": "science",
+    "almanac": "planner",
+    "atlas": "research",
+    "avela": "ai",
+    "cadence": "product",
+    "control-centre": "dashboard",
+    "counsel": "consulting",
+    "covenant": "investment",
+    "entropy": "science",
+    "fleet": "cli",
+    "hearth": "ecommerce",
+    "kairo": "portfolio",
+    "keyless": "security",
+    "kinetic": "saas",
+    "launch": "opensource",
+    "lucid": "docs",
+    "metadata": "specification",
+    "orbit": "platform",
+    "passphrase": "generator",
+    "profile": "academic",
+    "relay": "app",
+    "remit": "payments",
+    "ride": "club",
+    "settlement": "banking",
+    "specimen": "font",
+    "spectrum": "audio",
+    "stablo": "blog",
+    "statement": "accounting",
+    "steward": "advisor",
+    "voxt": "ide",
+    "workspace": "data",
+    "cycling": "club",
 }
+# Renamed themes whose French root (/<slug>/fr/) also keeps a stub.
+LEGACY_WITH_FR = frozenset({
+    "atlas", "avela", "cadence", "control-centre", "counsel", "covenant",
+    "entropy", "fleet", "hearth", "kairo", "kinetic", "lucid", "passphrase",
+    "profile", "relay", "remit", "settlement", "spectrum", "stablo",
+    "steward", "voxt",
+})
+
+# Retired themes and the closest kept theme their paths redirect to, and
+# the ones whose French root (/<slug>/fr/) also keeps a stub, read from
+# scripts/retired-themes.txt, the list build.sh writes their stubs from.
+# Their deep pages come from scripts/retired-pages.txt, as old path: new
+# path under public/; each keeps a stub of its own, the only pages besides
+# the root stubs a retired slug may hold.
+RETIRED_THEMES_FILE = Path(__file__).resolve().parent / "retired-themes.txt"
+RETIRED_PAGES_FILE = Path(__file__).resolve().parent / "retired-pages.txt"
+
+
+def data_rows(path: Path) -> list[list[str]]:
+    """The whitespace-separated fields of each line of `path`, skipping
+    blank and comment lines."""
+    return [
+        line.split() for line in path.read_text(encoding="utf-8").splitlines()
+        if line.strip() and not line.startswith("#")
+    ]
+
+
+def load_retired_pages(path: Path = RETIRED_PAGES_FILE) -> dict[str, str]:
+    """The `old new` pairs of `path`."""
+    return {old: new for old, new in data_rows(path)}
+
+
+RETIRED_ROWS = data_rows(RETIRED_THEMES_FILE)
+RETIRED_PATHS = {row[0]: row[1] for row in RETIRED_ROWS}
+RETIRED_WITH_FR = frozenset(row[0] for row in RETIRED_ROWS if row[2:] == ["fr"])
+RETIRED_PAGES = load_retired_pages()
 
 
 def site_theme_manifest(theme: Path) -> dict:
@@ -329,7 +429,7 @@ def site_theme_manifest(theme: Path) -> dict:
 
     A site theme is one live site's own theme published here. It keeps the
     structural contract (shell + partials + extends, required files, schema,
-    translations) but not the gallery's shared chrome: the Voxt mode control,
+    translations) but not the gallery's shared chrome: the IDE mode control,
     the heading rhythm rule and the SSG credit are one implementation the
     archetypes share, and a site theme ships its own. The hosts it may name
     as first party are declared under `allowed_origins`; everything else
@@ -357,20 +457,84 @@ def check_legacy_redirects(root: Path) -> list[str]:
 
     errors: list[str] = []
     for legacy, target in sorted(LEGACY_PATHS.items()):
-        page = public / legacy / "index.html"
-        if not page.is_file():
-            errors.append(
+        stubs = [(legacy, target)]
+        if legacy in LEGACY_WITH_FR:
+            stubs.append((f"{legacy}/fr", f"{target}/fr"))
+        for old, new in stubs:
+            errors.extend(legacy_stub_errors(public, old, new))
+    return errors
+
+
+def legacy_stub_errors(public: Path, legacy: str, target: str) -> list[str]:
+    """Faults of one renamed theme's redirect stub at /<legacy>/."""
+    page = public / legacy / "index.html"
+    if not page.is_file():
+        return [
+            (
                 f"repo: legacy path /{legacy}/ no longer resolves — it is "
                 f"live today and must redirect to /{target}/"
             )
-            continue
-        html = page.read_text(encoding="utf-8", errors="replace")
-        if f"/{target}/" not in html:
-            errors.append(
-                f"repo: /{legacy}/ exists but does not point at /{target}/"
-            )
-        if "canonical" not in html:
-            errors.append(f"repo: /{legacy}/ redirect has no canonical link")
+        ]
+    html = page.read_text(encoding="utf-8", errors="replace")
+    errors = []
+    if f"/{target}/" not in html:
+        errors.append(f"repo: /{legacy}/ exists but does not point at /{target}/")
+    if "canonical" not in html:
+        errors.append(f"repo: /{legacy}/ redirect has no canonical link")
+    return errors
+
+
+def retired_stub_errors(public: Path, page: Path, target: str) -> list[str]:
+    """Faults of one retired theme's redirect stub at `page`."""
+    rel = "/" + page.parent.relative_to(public).as_posix() + "/"
+    if not page.is_file():
+        return [f"repo: retired path {rel} must redirect to /{target}/"]
+    html = page.read_text(encoding="utf-8", errors="replace")
+    errors = []
+    if f"/{target}/" not in html:
+        errors.append(f"repo: {rel} exists but does not point at /{target}/")
+    if 'rel="canonical"' not in html or "noindex" not in html:
+        errors.append(f"repo: {rel} redirect needs a canonical and noindex")
+    return errors
+
+
+def retired_page_stubs(slug: str) -> dict[str, str]:
+    """The moved deep pages of retired theme `slug`, old path to new."""
+    return {
+        old: new for old, new in RETIRED_PAGES.items()
+        if old.split("/", 1)[0] == slug
+    }
+
+
+def check_retired_redirects(root: Path) -> list[str]:
+    """Fails when a retired theme's path stops resolving, or still serves
+    anything other than its redirect stubs.
+
+    Only meaningful after a build; skipped when `public/` is absent.
+    """
+    public = root / "public"
+    if not public.is_dir():
+        return []
+
+    errors: list[str] = []
+    for slug, target in sorted(RETIRED_PATHS.items()):
+        if (root / "themes" / slug).exists():
+            errors.append(f"repo: themes/{slug} is retired but still on disk")
+        stubs = {public / slug / "index.html"}
+        if slug in RETIRED_WITH_FR:
+            stubs.add(public / slug / "fr" / "index.html")
+        for page in sorted(stubs):
+            errors.extend(retired_stub_errors(public, page, target))
+        moved = retired_page_stubs(slug)
+        for page, dest in sorted(moved.items()):
+            errors.extend(retired_stub_errors(public, public / page / "index.html", dest))
+        stubs |= {public / page / "index.html" for page in moved}
+        for page in sorted((public / slug).rglob("*.html")):
+            if page not in stubs:
+                errors.append(
+                    f"repo: {page.relative_to(public)} is a page of the "
+                    f"retired {slug} theme; only its redirect stubs may stay"
+                )
     return errors
 
 
@@ -396,7 +560,7 @@ def check_anonymous(theme: Path, name: str) -> list[str]:
             text = path.read_text(encoding="utf-8").lower()
         except (OSError, UnicodeDecodeError):
             continue
-        for url in OWNER_URLS_ALLOWED:
+        for url in OWNER_URLS_ALLOWED + CREDITS_ALLOWED.get(name, ()):
             text = text.replace(url, "")
         errors.extend(
             f"{name}: {path.relative_to(theme)} names {brand!r}; "
@@ -453,6 +617,97 @@ def check_head_comments(theme: Path, name: str) -> list[str]:
                 f"{name}: {path.relative_to(theme).as_posix()}:{line} has a quote "
                 "in a <head> comment; ssg's SRI check misreads it, so reword it"
             )
+    return errors
+
+
+def check_footer_credit(theme: Path, name: str) -> list[str]:
+    """Fails when a theme lacks the "Made with Static Site Generator" link
+    in its footer or the page it points to (and its French twin)."""
+    errors: list[str] = []
+    footer = theme / "_layouts" / "footer.html"
+    text = footer.read_text(encoding="utf-8") if footer.is_file() else ""
+    links = FOOTER_CREDIT_LINK_RE.findall(text)
+    if len(links) != 1:
+        errors.append(
+            f"{name}: footer.html must hold exactly one made-with-ssg link, "
+            f"found {len(links)}"
+        )
+    for attrs, label in links:
+        href = re.search(r'\bhref="([^"]*)"', attrs)
+        if href is None or FOOTER_CREDIT_PATH not in href.group(1):
+            errors.append(
+                f"{name}: footer credit must link to the theme's own "
+                f"{FOOTER_CREDIT_PATH} page"
+            )
+        if FOOTER_CREDIT_LABEL not in label:
+            errors.append(
+                f"{name}: footer credit must read {FOOTER_CREDIT_LABEL!r} "
+                "(as the fallback when a label key drives it)"
+            )
+    if FOOTER_CREDIT_RETIRED in text:
+        errors.append(f"{name}: footer.html keeps the retired London credit")
+    pages = [FOOTER_CREDIT_PAGE]
+    if (theme / "content" / "fr").is_dir():
+        pages.append(FOOTER_CREDIT_PAGE_FR)
+    errors.extend(
+        f"{name}: missing {page}, the page the footer credit links to"
+        for page in pages
+        if not (theme / page).is_file()
+    )
+    return errors
+
+
+def faq_block(css: str) -> list[str]:
+    """Every copy of the shared FAQ block in `css`, token values blanked."""
+    blocks = []
+    start = css.find(FAQ_BLOCK_START)
+    while start != -1:
+        end = css.find(FAQ_BLOCK_END, start)
+        if end == -1:
+            break
+        blocks.append(FAQ_TOKEN_RE.sub(r"\1@;", css[start:end]))
+        start = css.find(FAQ_BLOCK_START, end)
+    return blocks
+
+
+def faq_section_errors(where: str, section: str) -> list[str]:
+    """Markup-contract failures for one <section class="faq"> block."""
+    errors: list[str] = []
+    opening = section[: section.index(">") + 1]
+    if "aria-labelledby=" not in opening:
+        errors.append(f"{where}: FAQ section needs aria-labelledby on its heading")
+    if 'class="faq-list"' not in section:
+        errors.append(f"{where}: FAQ section needs a .faq-list")
+    tags = re.findall(r"<details\b[^>]*>", section)
+    if not tags or any('class="faq-item"' not in tag for tag in tags):
+        errors.append(f'{where}: every FAQ <details> must be class="faq-item"')
+    for body in FAQ_ITEM_RE.findall(section):
+        if not body.lstrip().startswith("<summary") or 'class="faq-answer"' not in body:
+            errors.append(f"{where}: a .faq-item needs <summary> first, then a .faq-answer")
+    return errors
+
+
+def check_faq(theme: Path, name: str, template: str) -> list[str]:
+    """The theme ships the shared FAQ: markup contract and CSS block."""
+    errors: list[str] = []
+    found = 0
+    sources = sorted(theme.glob("content/**/*.md")) + sorted(theme.glob("_layouts/**/*.html"))
+    for path in sources:
+        text = path.read_text(encoding="utf-8").replace('\\"', '"')
+        for section in FAQ_SECTION_RE.findall(text):
+            found += 1
+            where = f"{name}: {path.relative_to(theme).as_posix()}"
+            errors.extend(faq_section_errors(where, section))
+    if not found:
+        return [f'{name}: no <section class="faq"> (the shared FAQ)']
+    css_path = theme / "_layouts" / "styles.css"
+    css = css_path.read_text(encoding="utf-8") if css_path.is_file() else ""
+    wanted = faq_block(template)
+    if faq_block(css) != wanted:
+        errors.append(
+            f"{name}: styles.css must hold scripts/faq-block.css exactly once, "
+            "changing only the --faq-* token values"
+        )
     return errors
 
 
@@ -572,7 +827,6 @@ def check_theme(root: Path, name: str) -> list[str]:
 
     # --- the control the stylesheet reveals must exist ---
     header = theme / "_layouts" / "header.html"
-    footer = theme / "_layouts" / "footer.html"
     css = theme / "_layouts" / "styles.css"
     site_manifest = site_theme_manifest(theme)
     if site_manifest:
@@ -601,14 +855,14 @@ def check_theme(root: Path, name: str) -> list[str]:
         ):
             if header_text.count(fragment) != 1:
                 errors.append(
-                    f"{name}: header.html must contain Voxt mode-control "
+                    f"{name}: header.html must contain IDE mode-control "
                     f"fragment {fragment!r} exactly once"
                 )
         for legacy in ('class="mode-toggle"', 'class="mode-btn"', 'icon-light', 'icon-dark'):
             if legacy in header_text:
                 errors.append(
                     f"{name}: header.html retains legacy mode-control "
-                    f"markup {legacy!r} instead of Voxt's control"
+                    f"markup {legacy!r} instead of IDE's control"
                 )
         for fragment in (
             "#mode-toggle.theme-toggle {",
@@ -618,7 +872,7 @@ def check_theme(root: Path, name: str) -> list[str]:
         ):
             if fragment not in css_text:
                 errors.append(
-                    f"{name}: styles.css must contain Voxt mode-control "
+                    f"{name}: styles.css must contain IDE mode-control "
                     f"rule {fragment!r}"
                 )
         if css_text.count(HEADING_RHYTHM_RULE) != 1:
@@ -632,15 +886,11 @@ def check_theme(root: Path, name: str) -> list[str]:
                 "credit as inline sentence text exactly once"
             )
 
-    if footer.is_file() and not site_manifest:
-        footer_text = footer.read_text(encoding="utf-8")
-        if footer_text.count(FOOTER_CREDIT_MARKUP) != 1:
-            errors.append(
-                f"{name}: footer.html must contain the exact linked SSG and "
-                "Skeletonic CSS credit once"
-            )
+    if name not in PENDING_CREDIT:
+        errors.extend(check_footer_credit(theme, name))
 
     errors.extend(check_translations(theme, name))
+    errors.extend(check_faq(theme, name, FAQ_BLOCK_FILE.read_text(encoding="utf-8")))
     if name in ANONYMOUS_THEMES:
         errors.extend(check_anonymous(theme, name))
 
@@ -668,8 +918,8 @@ def check_registration(root: Path) -> list[str]:
 
     Adding a theme means touching several files, and the two that describe it
     to people — the showcase index and the README — are the two nothing
-    validated. Lucid was built, gated, packaged, deployed and served at
-    /lucid/ while the showcase homepage listed five themes and did not
+    validated. Docs was built, gated, packaged, deployed and served at
+    /docs/ while the showcase homepage listed five themes and did not
     mention it, so the only way in was a URL you already knew.
 
     THEMES is checked against the directory listing as well, so a theme
@@ -677,9 +927,13 @@ def check_registration(root: Path) -> list[str]:
     """
     errors: list[str] = []
 
+    def _has_non_os_file(directory: Path) -> bool:
+        return any(f.name != ".DS_Store" for f in directory.rglob("*") if f.is_file())
+
     on_disk = sorted(
-        d.name for d in (root / "themes").iterdir()
-        if d.is_dir() and not d.name.startswith(".")
+        d.name
+        for d in (root / "themes").iterdir()
+        if d.is_dir() and not d.name.startswith(".") and _has_non_os_file(d)
     )
     if on_disk != sorted(THEMES):
         missing = set(on_disk) - set(THEMES)
@@ -692,7 +946,7 @@ def check_registration(root: Path) -> list[str]:
     # A query string on an asset href defeats the generator's fingerprint
     # rewrite: `styles.css?v=0.0.4` is not rewritten to
     # `styles.<hash>.css`, and the unfingerprinted name is never emitted, so
-    # the reference 404s silently. Voxt shipped exactly this on all three of
+    # the reference 404s silently. IDE shipped exactly this on all three of
     # its assets -- no stylesheet and no JavaScript at all -- and it was
     # invisible because a missing stylesheet still renders a readable page.
     for theme_dir in sorted(d for d in (root / "themes").iterdir() if d.is_dir()):
@@ -867,7 +1121,7 @@ def check_registration(root: Path) -> list[str]:
     showcase_footer = showcase_layout / "footer.html"
     if showcase_footer.is_file():
         footer_text = showcase_footer.read_text(encoding="utf-8")
-        if footer_text.count(FOOTER_CREDIT_MARKUP) != 1:
+        if footer_text.count(SHOWCASE_CREDIT_MARKUP) != 1:
             errors.append(
                 "showcase/layout/footer.html must contain the exact linked "
                 "SSG and Skeletonic CSS credit once"
@@ -896,8 +1150,19 @@ def main() -> int:
         all_errors.extend(check_head_comments(root / "themes" / name, name))
 
     all_errors.extend(check_registration(root))
+    # Every card, README row, llms.txt entry and theme.toml from theme.json.
+    all_errors.extend(gallery_cards.check(root))
     all_errors.extend(tracked_junk(root))
     all_errors.extend(check_legacy_redirects(root))
+    all_errors.extend(check_retired_redirects(root))
+    # Every bilingual theme carries the shared language selector unchanged.
+    all_errors.extend(lang_switch.check(root / "themes"))
+    # English and French only, page for page (LANG_PENDING aside).
+    all_errors.extend(lang_pairs.check(root / "themes", THEMES))
+    # One type family everywhere: the Skeletonic system and mono stacks.
+    all_errors.extend(font_stack.check(root / "themes", THEMES))
+    # The gallery itself, which links to every demo, in the same family.
+    all_errors.extend(font_stack.check_theme(root / "showcase", "showcase"))
 
     if all_errors:
         print(f"validate: {len(all_errors)} failure(s)\n")
