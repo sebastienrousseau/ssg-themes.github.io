@@ -133,7 +133,7 @@ overlay_text = [
     # (minus, sum, proportional to, floor brackets). axe stops on these with
     # "nonBmp" before reading any colour, so no colour or label can satisfy
     # it. tests/aaa/gradient.mjs measures them from rendered pixels instead.
-    '.sci-equation mo',
+    '.sci-equation mo', '.sci-eq mo',
 ]
 cfg.setdefault('defaults', {})['hideElements'] = ', '.join([
     '.brand-mark', '.hero h1', '.hero .lead', *overlay_text,

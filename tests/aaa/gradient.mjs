@@ -52,7 +52,7 @@ const SEL = [
   // science: MathML operators that are only a mathematical symbol (minus,
   // sum, proportional to, floor brackets). axe gives up on them ("nonBmp")
   // before reading a colour, so pa11y hides them and this measures them.
-  '.sci-equation mo',
+  '.sci-equation mo', '.sci-eq mo',
 ];
 // A colour transition on the text would fade it out over the second capture
 // and leave half a glyph in the "ground": a white link on black read 2.7:1.
