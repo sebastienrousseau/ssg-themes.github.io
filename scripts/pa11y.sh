@@ -129,6 +129,11 @@ overlay_text = [
     # video, which axe cannot see through (CI reported both as failing
     # contrast). tests/aaa/gradient.mjs measures them from pixels.
     '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
+    # science: MathML operators whose only text is a mathematical symbol
+    # (minus, sum, proportional to, floor brackets). axe stops on these with
+    # "nonBmp" before reading any colour, so no colour or label can satisfy
+    # it. tests/aaa/gradient.mjs measures them from rendered pixels instead.
+    '.sci-equation mo',
 ]
 cfg.setdefault('defaults', {})['hideElements'] = ', '.join([
     '.brand-mark', '.hero h1', '.hero .lead', *overlay_text,

@@ -49,6 +49,10 @@ const SEL = [
   '.ground ~ .container .hero-note', '.ground ~ .container .btn-secondary',
   '.ground ~ .container .byline', '.ground ~ .container figcaption',
   '.ground ~ h2', '.ground ~ p', '.ground ~ .cta-row .btn-secondary',
+  // science: MathML operators that are only a mathematical symbol (minus,
+  // sum, proportional to, floor brackets). axe gives up on them ("nonBmp")
+  // before reading a colour, so pa11y hides them and this measures them.
+  '.sci-equation mo',
 ];
 // A colour transition on the text would fade it out over the second capture
 // and leave half a glyph in the "ground": a white link on black read 2.7:1.
