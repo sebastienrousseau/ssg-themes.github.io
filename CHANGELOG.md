@@ -47,6 +47,12 @@ step by 0.0.1 per release. The full notes for each release live in
 - Keep long French words and the French headers inside narrow screens in
   Audio, Opensource and Science.
 
+- Academic: the projects page's rotating title no longer clips at 200% text
+  size; its words roll through one line instead of a hidden column.
+
+- Ecommerce: a product photograph that fails to load no longer widens its
+  card past a phone's screen.
+
 - Retired themes redirect their not-found pages without stubbing over a
   renamed theme's own.
 
