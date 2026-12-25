@@ -18,7 +18,8 @@ step by 0.0.1 per release. The full notes for each release live in
   Portfolio home pages, and draw the Fold texture in Research and
   Investment with CSS instead of a photograph.
 
-- Serve Club's hero video and still at a size that fits the screen.
+- Serve Club's hero video and still at a size that fits the screen, with an
+  upright crop of the still for phones and tablets.
 
 - Show the Ecommerce home page's products as four equal cards.
 

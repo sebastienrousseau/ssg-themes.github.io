@@ -18,9 +18,10 @@
        With `video_poster_1200` set, the still frame is a picture behind
        the video instead of its poster, so up to 90em wide it is the 1200
        rendition (the size of the video served there) and only wider
-       screens fetch `video_poster_url`. A video with no poster and no
+       screens fetch `video_poster_url`. `video_poster_portrait` is a 2:3
+       crop for upright screens, which show under a third of a wide frame. A video with no poster and no
        data paints nothing, so the picture shows until the video plays. -->
-  {{#if video_poster_1200}}<picture class="hero-still"><source media="(max-width: 90em)" srcset="{{video_poster_1200}}" /><img src="{{video_poster_url}}" width="1920" height="1080" alt="" fetchpriority="high" decoding="async" /></picture>{{/if}}
+  {{#if video_poster_1200}}<picture class="hero-still">{{#if video_poster_portrait}}<source media="(orientation: portrait)" srcset="{{video_poster_portrait}}" width="720" height="1080" />{{/if}}<source media="(max-width: 90em)" srcset="{{video_poster_1200}}" /><img src="{{video_poster_url}}" width="1920" height="1080" alt="" fetchpriority="high" decoding="async" /></picture>{{/if}}
   <video class="hero-video" muted loop playsinline preload="none" width="1920" height="1080" {{#if video_poster_1200}}{{else}}poster="{{video_poster_url}}" {{/if}}aria-hidden="true" tabindex="-1">{{#if video_webm_960}}<source media="(max-width: 48em)" src="{{video_webm_960}}" type="video/webm; codecs=av01.0.04M.10" />{{/if}}{{#if video_mp4_960}}<source media="(max-width: 48em)" src="{{video_mp4_960}}" type="video/mp4" />{{/if}}{{#if video_webm_1280}}<source media="(max-width: 90em)" src="{{video_webm_1280}}" type="video/webm; codecs=av01.0.05M.10" />{{/if}}{{#if video_mp4_1280}}<source media="(max-width: 90em)" src="{{video_mp4_1280}}" type="video/mp4" />{{/if}}{{#if video_webm}}<source src="{{video_webm}}" type="video/webm; codecs=av01.0.08M.10" />{{/if}}<source src="{{video_mp4}}" type="video/mp4" /></video>
   {{else}}
   {{#if video_src}}
