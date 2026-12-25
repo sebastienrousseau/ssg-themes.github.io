@@ -785,7 +785,7 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
   align-items: center;
   justify-content: center;
   width: 100%;
-  min-height: 9rem;
+  min-height: 9.5rem;
   padding: var(--space-s) var(--space-m);
   border-radius: var(--radius-m);
   background: var(--surface-soft);
@@ -1050,14 +1050,25 @@ input[type="range"]::-moz-range-thumb {
 @media (max-width: 40rem) {
   .tool-main { padding: var(--space-s) var(--space-xs) var(--space-xs); gap: var(--space-xs); }
   .tool-options { padding: var(--space-xs) var(--space-xs) var(--space-s); }
-  .result { min-height: 7.5rem; padding: var(--space-xs); }
-  .result-value { font-size: var(--step-2); }
-  .result-value[data-size="s"] { font-size: var(--step-1); }
-  .result-value[data-size="xs"] { font-size: var(--step-0); }
+  /* Tall enough for the drawn phrase: main.js replaces the shorter no-script
+     text, and a box that grew then pushed the options down (CLS). */
+  .result { min-height: 8.5rem; padding: var(--space-xs); }
   .segmented { align-self: stretch; }
   .segment span { min-width: 0; padding: 0 var(--space-2xs); white-space: normal; text-align: center; line-height: var(--leading-snug); }
   .tool-actions { width: 100%; }
   .tool-actions .btn { flex: 1 1 0; min-width: 0; }
+}
+/* The strength line wraps once main.js fills it in; hold its final height
+   from the first paint. */
+@media (max-width: 47.99rem) {
+  .result-value { font-size: var(--step-2); }
+  .result-value[data-size="s"] { font-size: var(--step-1); }
+  .result-value[data-size="xs"] { font-size: var(--step-0); }
+  .strength-text { min-height: 2lh; }
+}
+@media (max-width: 22.5rem) {
+  .result { min-height: 12rem; }
+  .strength-text { min-height: 3lh; }
 }
 
 /* ---- Method bento ---- */
