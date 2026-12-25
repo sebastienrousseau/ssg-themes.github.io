@@ -80,7 +80,7 @@ fr_current: ' aria-current="true"'
 nav_about: "true"
 ---
 <div class="block split">
-<figure class="split-media"><img src="/images/booth-640.webp" srcset="/images/booth-640.webp 640w, /images/booth-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Un tourne-disque portable, photographié en noir et blanc" loading="lazy" decoding="async"></figure>
+<figure class="split-media"><img src="https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-640.webp" srcset="https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-640.webp 640w, https://cloudcdn.pro/stocks/images/tiachen-aier-d4ab9H_2WNA-1200.webp 1200w" sizes="(min-width: 48em) 25rem, 100vw" width="640" height="396" alt="Un tourne-disque portable, photographié en noir et blanc" loading="lazy" decoding="async"></figure>
 <div class="split-main">
 <h2 id="story">L’histoire jusqu’ici</h2>
 <p>Audio est né en 2019 pour finir des morceaux plutôt que d’accumuler des boucles. Audio a enregistré le premier EP, Ember Coast, à la maison, avec un synthétiseur et une boîte à rythmes. Son tempo lent s’est vite fait une place dans les sets d’ouverture de la ville.</p>

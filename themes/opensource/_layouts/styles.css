@@ -438,9 +438,8 @@
 @layer components {
   /* ---------- header ---------- */
   /* A charcoal bar in both modes, so the brand reads the same everywhere
-     and runs straight into the home page's charcoal stage. Opaque by
-     default; translucent only where backdrop-filter works and the
-     visitor has not asked for reduced transparency. */
+     and runs straight into the home page's charcoal stage. Opaque, so
+     its text has one measurable ground. */
   .site-header {
     position: sticky;
     top: 0;
@@ -507,6 +506,18 @@
       flex-shrink: 0;
       padding-inline: 0.85rem;
       white-space: nowrap;
+    }
+
+    /* The French bar filled the container to within 14px, and on CI's
+       wider font metrics it ran 38px over and wrapped the controls to a
+       second row. Tighter gaps here and the selector's globe-only toggle
+       (below) leave it about 30px to spare on those metrics. */
+    .site-header .site-nav {
+      gap: var(--space-3xs);
+    }
+
+    .site-header .nav-menu {
+      margin-inline-start: var(--space-3xs);
     }
   }
 
@@ -877,8 +888,10 @@
     isolation: isolate;
   }
 
-  .os-stage-wrap::before {
-    content: "";
+  /* The ground and glows are real elements, not ::before: a positioned
+     pseudo-element behind text leaves its ground undeterminable to axe,
+     while an element is read from the paint stack like any other. */
+  .os-stage-ground {
     position: absolute;
     inset: 0 0 42%;
     z-index: -2;
@@ -890,8 +903,7 @@
     text-align: start;
   }
 
-  .os-stage::before {
-    content: "";
+  .os-stage-glow {
     position: absolute;
     inset: -18% 6% 40%;
     z-index: -1;
@@ -1878,12 +1890,13 @@
     text-align: center;
   }
 
-  .os-closing::before {
-    content: "";
+  .os-closing-glow {
     position: absolute;
-    inset: 30% 10% 0;
+    /* Full height, so it lies under every line of the closing copy
+       evenly; the gradient is drawn in the bottom 70%, as before. */
+    inset: 0 10%;
     z-index: -1;
-    background: radial-gradient(farthest-side at 50% 100%, rgb(255 90 31 / 28%), rgb(255 90 31 / 0%));
+    background: radial-gradient(farthest-side at 50% 100%, rgb(255 90 31 / 28%), rgb(255 90 31 / 0%)) 50% 100% / 100% 70% no-repeat;
     pointer-events: none;
   }
 
@@ -2473,12 +2486,12 @@
     color: ButtonText;
   }
 
-  .os-stage::before,
-  .os-closing::before {
+  .os-stage-glow,
+  .os-closing-glow {
     display: none;
   }
 
-  .os-stage-wrap::before {
+  .os-stage-ground {
     background: Canvas;
   }
 
@@ -2790,8 +2803,11 @@ footer a,
 
 /* Phone header: the name, selector, search, theme and menu controls
    share one row. The selector shows its globe only (the code stays in
-   the accessible name), and below 25rem the name is read, not shown. */
-@media (max-width: 30rem) {
+   the accessible name), and below 25rem the name is read, not shown.
+   The full one-row bar from 75rem does the same: in French it fills its
+   container to the pixel on CI's font metrics even with tightened gaps,
+   and the code is the one label the bar can give up without losing it. */
+@media (max-width: 30rem), (min-width: 75rem) {
   .site-header .ap-lang-current {
     position: absolute;
     inline-size: 1px;
@@ -2799,6 +2815,15 @@ footer a,
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+}
+
+/* Globe only on the wide bar: a 44px circle like its neighbours. */
+@media (min-width: 75rem) {
+  .site-header .ap-lang-toggle {
+    inline-size: 44px;
+    justify-content: center;
+    padding-inline: 0;
   }
 }
 

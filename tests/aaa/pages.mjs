@@ -27,7 +27,9 @@ function walk(dir, out = []) {
     else if (entry === '404.html') {
       // Not reachable by walking directories: a 404 page has no index.html.
       // Written by scripts/publish_404.py after the build, one per theme and
-      // per locale, plus the gallery's own. Skip retired-theme redirect stubs.
+      // per locale, plus the gallery's own. A retired theme's 404.html is a
+      // redirect stub like its index.html (scripts/build.sh), and is skipped
+      // for the same reason.
       if (/http-equiv=["']?refresh/i.test(readFileSync(full, 'utf8'))) continue;
       const rel = relative(ROOT, dir).split(sep).join('/');
       out.push(rel === '' ? '/404.html' : `/${rel}/404.html`);

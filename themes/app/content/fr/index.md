@@ -111,7 +111,7 @@ label_made_with: "Fait avec Static Site Generator"
 <span class="pm-line"><span class="m-label">32</span></span>
 <span class="pm-box pm-wide">Nom affiché</span>
 </div>
-<span class="panel-note"><kbd>M</kbd> Mesure · <kbd>⌥</kbd> bord le plus proche</span>
+<span class="panel-note"><kbd>M</kbd> Mesure · <kbd>⌥ Option</kbd> bord le plus proche</span>
 </div>
 </div>
 </section>

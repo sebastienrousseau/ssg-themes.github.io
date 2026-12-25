@@ -87,6 +87,16 @@ FETCHING_REL = {
 LOCAL_REF = re.compile(r'["\']([^"\']*_csp/[0-9a-f]+\.(?:css|js))["\']')
 
 
+# Images and video come from cloudcdn.pro, the owner's own CDN, under the
+# rule that no page serves media from its own origin or any other host
+# (scripts/cloudcdn_images.py enforces it). Those loads are first party;
+# anything else from that host is not.
+CDN_MEDIA = re.compile(
+    r"https://cloudcdn\.pro/[^\s\"'?#]+\.(?:avif|gif|ico|jpe?g|mp4|png|webm|webp)(?:[?#]|$)",
+    re.IGNORECASE,
+)
+
+
 def third_party_subresources(text: str) -> list[str]:
     """Returns absolute-URL subresources the browser would fetch."""
     found = [u for u in SRC_FETCH.findall(text)]
@@ -98,7 +108,8 @@ def third_party_subresources(text: str) -> list[str]:
         rels = {r.strip().lower() for r in rel.group(1).split()}
         if rels & FETCHING_REL:
             found.append(href.group(1))
-    return [u for u in found if u.startswith(("http://", "https://", "//"))]
+    return [u for u in found
+            if u.startswith(("http://", "https://", "//")) and not CDN_MEDIA.match(u)]
 
 
 def gz_len(data: bytes) -> int:

@@ -40,7 +40,7 @@ locale_path: "/fr/"
 stat_tokens: "paires de couleurs au contraste AAA, en clair et en sombre"
 stat_a11y: "problèmes d’accessibilité sur toutes les pages de thème"
 stat_weight: "page la plus lourde, compressée, CSS et JS compris"
-stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
+stat_thirdparty: "requête tierce, sur chaque page. Les images viennent de notre propre CDN"
 ---
 
 <div class="sc-filter-bar" role="group" aria-label="Filtrer les thèmes par catégorie">
@@ -674,7 +674,7 @@ stat_thirdparty: "requêtes vers d’autres sites, sur chaque page"
             </tr>
             <tr>
               <th scope="row">Structure</th>
-              <td>Les manifestes concordent, les captures respectent les dimensions du registre, aucun hôte tiers n’apparaît dans la source d’un thème</td>
+              <td>Les manifestes concordent, les captures respectent les dimensions du registre, aucun hôte tiers n’apparaît dans la source d’un thème, et chaque image ou vidéo vient de cloudcdn.pro, le CDN de la suite</td>
             </tr>
             <tr>
               <th scope="row">Poids de page</th>

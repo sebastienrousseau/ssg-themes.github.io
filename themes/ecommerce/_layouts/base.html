@@ -13,7 +13,7 @@
                object-src 'none';
                script-src 'self';
                style-src 'self';
-               img-src 'self' data:;
+               img-src 'self' https://cloudcdn.pro data:;
                font-src 'self';
                connect-src 'self';
                manifest-src 'self';
@@ -25,11 +25,11 @@
     {{!apple}}
     {{!microsoft}}
     {{#if og_image}}
-    <meta property="og:image" content="{{site_url}}images/{{og_image}}.webp" />
+    <meta property="og:image" content="https://cloudcdn.pro/static-site-generator/v1/themes/ecommerce/{{og_image}}.webp" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="742" />
     <meta property="og:image:alt" content="{{og_image_alt}}" />
-    <meta name="twitter:image" content="{{site_url}}images/{{og_image}}.webp" />
+    <meta name="twitter:image" content="https://cloudcdn.pro/static-site-generator/v1/themes/ecommerce/{{og_image}}.webp" />
     {{else}}
     <meta property="og:image" content="{{site_url}}images/screenshot.png" />
     <meta property="og:image:width" content="1500" />
@@ -85,7 +85,7 @@
             "@id": "{{permalink}}#product",
             "name": "{{product_name}}",
             "description": "{{description}}",
-            "image": ["{{site_url}}images/{{product_image}}.webp"],
+            "image": ["https://cloudcdn.pro/static-site-generator/v1/themes/ecommerce/{{product_image}}.webp"],
             "sku": "{{product_sku}}",
             "category": "{{product_category}}",
             "material": "{{product_material}}",

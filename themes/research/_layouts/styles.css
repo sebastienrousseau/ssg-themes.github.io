@@ -39,9 +39,9 @@
 
     --ink: #0b1f4d;
     --ink-soft: #22355e;
-    --ink-muted: #34446b;
+    --ink-muted: #303f62;
 
-    --accent: #17459f;
+    --accent: #133d8c;
     --accent-hover: #0b1f4d;
     --accent-ink: #ffffff;
     --accent-soft: #d9e6ff;
@@ -51,9 +51,24 @@
     --amber: #f2b86b;
     --on-amber: #0b1f4d;
     --wash: #d9e6ff;
-    --fold-s: url("images/beonux-fold-light-640.webp");
-    --fold-m: url("images/beonux-fold-light-1200.webp");
-    --fold-l: url("images/beonux-fold-light-1920.webp");
+    /* The beonux Fold, drawn: band colours from top left to bottom
+       right, each light / mid / shadowed, and the hairline between. */
+    --fold-0: #3b322e;
+    --fold-1a: #b9a287;
+    --fold-1b: #a3886e;
+    --fold-1c: #7e6450;
+    --fold-2a: #ecd3b2;
+    --fold-2b: #d1b490;
+    --fold-2c: #9c7955;
+    --fold-3a: #f1dfca;
+    --fold-3b: #d4bba3;
+    --fold-3c: #94775e;
+    --fold-4a: #aeb1c2;
+    --fold-4b: #8a8b9f;
+    --fold-4c: #555467;
+    --fold-5a: #d0d1cc;
+    --fold-5c: #a5a8aa;
+    --fold-line: #e4ddd2;
     --fold-strength: 0.1;
     --band: #0b1f4d;
     --band-ink: #f3f7ff;
@@ -81,9 +96,9 @@
 
     --ink: #f3f7ff;
     --ink-soft: #d9e6ff;
-    --ink-muted: #b4c6ea;
+    --ink-muted: #b9caeb;
 
-    --accent: #9ebeff;
+    --accent: #aec9ff;
     --accent-hover: #c8daff;
     --accent-ink: #06122e;
     --accent-soft: #163374;
@@ -93,9 +108,22 @@
     --amber: #f2b86b;
     --on-amber: #0b1f4d;
     --wash: #0b1f4d;
-    --fold-s: url("images/beonux-fold-dark-640.webp");
-    --fold-m: url("images/beonux-fold-dark-1200.webp");
-    --fold-l: url("images/beonux-fold-dark-1920.webp");
+    --fold-0: #0a0b14;
+    --fold-1a: #343256;
+    --fold-1b: #29293f;
+    --fold-1c: #17172b;
+    --fold-2a: #46406a;
+    --fold-2b: #383258;
+    --fold-2c: #201e35;
+    --fold-3a: #3d4369;
+    --fold-3b: #2f3354;
+    --fold-3c: #171b2c;
+    --fold-4a: #273050;
+    --fold-4b: #1e223b;
+    --fold-4c: #0f1221;
+    --fold-5a: #45547c;
+    --fold-5c: #2f3a59;
+    --fold-line: #878cad;
     --fold-strength: 0.22;
     --band: #0b1f4d;
     --band-ink: #f3f7ff;
@@ -122,18 +150,31 @@
 
       --ink: #f3f7ff;
       --ink-soft: #d9e6ff;
-      --ink-muted: #b4c6ea;
+      --ink-muted: #b9caeb;
 
-      --accent: #9ebeff;
+      --accent: #aec9ff;
       --accent-hover: #c8daff;
       --accent-ink: #06122e;
       --accent-soft: #163374;
       --on-accent-soft: #d9e6ff;
 
       --wash: #0b1f4d;
-      --fold-s: url("images/beonux-fold-dark-640.webp");
-      --fold-m: url("images/beonux-fold-dark-1200.webp");
-      --fold-l: url("images/beonux-fold-dark-1920.webp");
+      --fold-0: #0a0b14;
+      --fold-1a: #343256;
+      --fold-1b: #29293f;
+      --fold-1c: #17172b;
+      --fold-2a: #46406a;
+      --fold-2b: #383258;
+      --fold-2c: #201e35;
+      --fold-3a: #3d4369;
+      --fold-3b: #2f3354;
+      --fold-3c: #171b2c;
+      --fold-4a: #273050;
+      --fold-4b: #1e223b;
+      --fold-4c: #0f1221;
+      --fold-5a: #45547c;
+      --fold-5c: #2f3a59;
+      --fold-line: #878cad;
       --fold-strength: 0.22;
 
       --line: #6f84b8;
@@ -640,12 +681,21 @@
   }
 
   /* ---------- hero: the blue-hour sky ---------- */
-  .hero {
+  /* The hero and every page head carry a solid ground, --wash, the end of
+     the sky gradient that sits lowest against the ink in both schemes.
+     The sky, its amber glow and the Fold are drawn on a decorative layer
+     (.ground) under the text, so axe and the AAA audit measure the text
+     against a single colour, and tests/aaa/gradient.mjs measures the
+     rendered pixels of the same text over the drawing. */
+  .hero,
+  .page-head {
     position: relative;
+    isolation: isolate;
+    background-color: var(--wash);
+  }
+
+  .hero {
     padding-block: var(--space-l);
-    background:
-      radial-gradient(60% 70% at 88% 100%, rgb(242 184 107 / 16%), transparent 70%),
-      linear-gradient(180deg, var(--wash) 0%, var(--bg) 100%);
     border-block-end: 1px solid var(--line-soft);
   }
 
@@ -655,44 +705,66 @@
     }
   }
 
-  /* The beonux Fold wallpaper (CloudCDN stock, local byte-identical copy)
-     as a faint texture over the sky gradient: amber and slate bands that
-     echo the palette. Off for reduced transparency, forced colours and
-     print; text over it is measured by the gradient gate. */
-  .hero,
-  .page-head {
-    position: relative;
-    isolation: isolate;
-  }
-
-  .hero::before,
-  .page-head::before {
-    content: "";
+  .ground {
     position: absolute;
     inset: 0;
     z-index: -1;
+    overflow: hidden;
     pointer-events: none;
-    background: var(--fold-s) center / cover no-repeat;
+    border-radius: inherit;
+    background: linear-gradient(180deg, var(--wash) 0%, var(--bg) 100%);
+  }
+
+  .hero > .ground {
+    background:
+      radial-gradient(60% 70% at 88% 100%, rgb(242 184 107 / 16%), transparent 70%),
+      linear-gradient(180deg, var(--wash) 0%, var(--bg) 100%);
+  }
+
+  /* The beonux Fold, drawn in CSS rather than loaded: five folded bands
+     rising from the lower left, each shaded towards its lower edge, with
+     a hairline along every fold. The curves are ellipses and one line
+     fitted to the edges of the Fold wallpaper (CloudCDN stock) at 16:9,
+     and the box keeps that ratio and covers the ground the way
+     `background-size: cover` did, so the bands keep their shape on a
+     phone. No image, no request. */
+  .hero > .ground::before,
+  .page-head > .ground::before {
+    content: "";
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 50%;
+    min-inline-size: 100%;
+    min-block-size: 100%;
+    aspect-ratio: 16 / 9;
+    translate: -50% -50%;
     opacity: var(--fold-strength);
-  }
-
-  @media (min-width: 40.0625rem) {
-    .hero::before,
-    .page-head::before {
-      background-image: var(--fold-m);
-    }
-  }
-
-  @media (min-width: 75.0625rem) {
-    .hero::before,
-    .page-head::before {
-      background-image: var(--fold-l);
-    }
+    background:
+      radial-gradient(148.97% 32.82% at -115.82% -5.69%,
+        var(--fold-0) calc(100% - 2px), var(--fold-line) calc(100% - 1.5px) 100%, transparent calc(100% + 0.5px)),
+      radial-gradient(116.36% 99.05% at -52.4% -49.03%,
+        var(--fold-1a) 72%, var(--fold-1b) 88%, var(--fold-1c) calc(100% - 2px),
+        var(--fold-line) calc(100% - 1.5px) 100%, transparent calc(100% + 0.5px)),
+      radial-gradient(244.73% 485.35% at 102.27% 500.88%,
+        transparent calc(100% - 0.5px), var(--fold-line) 100% calc(100% + 1.5px),
+        var(--fold-2c) calc(100% + 2px), var(--fold-2b) 102%, var(--fold-2a) 104.5%),
+      linear-gradient(348.75deg,
+        transparent calc(46% - 0.5px), var(--fold-line) 46% calc(46% + 1.5px),
+        var(--fold-3c) calc(46% + 2px), var(--fold-3b) 52%, var(--fold-3a) 58%),
+      radial-gradient(178.56% 178.37% at -13.99% -83.9%,
+        var(--fold-4a) 84%, var(--fold-4b) 92%, var(--fold-4c) calc(100% - 2px),
+        var(--fold-line) calc(100% - 1.5px) 100%, transparent calc(100% + 0.5px)),
+      linear-gradient(180deg, var(--fold-5a) 70%, var(--fold-5c));
   }
 
   @media (prefers-reduced-transparency: reduce), (forced-colors: active), print {
-    .hero::before,
-    .page-head::before {
+    .ground::before {
+      display: none;
+    }
+  }
+
+  @media (forced-colors: active) {
+    .ground {
       display: none;
     }
   }
@@ -1034,13 +1106,15 @@
   }
 
   /* ---------- closing band ---------- */
+  /* Solid --band ground for the text; the blue glow is drawn on the
+     decorative layer underneath, as in the hero. */
   .band {
+    position: relative;
+    isolation: isolate;
     display: grid;
     gap: var(--space-xs);
     padding: var(--space-m) var(--space-s);
-    background:
-      radial-gradient(50% 90% at 100% 100%, rgb(31 95 214 / 45%), transparent 70%),
-      var(--band);
+    background-color: var(--band);
     color: var(--band-ink);
     border-block-start: 3px solid var(--amber);
     border-radius: var(--radius);
@@ -1050,6 +1124,12 @@
     .band {
       padding: var(--space-l);
     }
+  }
+
+  .band > .ground {
+    background:
+      radial-gradient(50% 90% at 100% 100%, rgb(31 95 214 / 45%), transparent 70%),
+      var(--band);
   }
 
   .band h2 {
@@ -1089,7 +1169,6 @@
   /* ---------- inner page head ---------- */
   .page-head {
     padding-block: var(--space-l) var(--space-m);
-    background: linear-gradient(180deg, var(--wash) 0%, var(--bg) 100%);
     border-block-end: 1px solid var(--line-soft);
   }
 
@@ -1503,7 +1582,7 @@
 @media (color-gamut: p3) {
   :root,
   :root[data-theme="light"] {
-    --accent: color(display-p3 0.1001 0.2456 0.6610);
+    --accent: color(display-p3 0.0842 0.2178 0.5820);
     --brand: color(display-p3 0.1372 0.3392 0.8889);
     --focus: color(display-p3 0.1372 0.3392 0.8889);
     --amber: color(display-p3 0.9415 0.7199 0.3914);

@@ -206,6 +206,9 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .sample-pill { padding: 0.3rem 0.85rem; border-radius: 980px; background: var(--accent-soft); color: var(--on-accent-soft); font-size: 0.875rem; font-weight: 600; }
 .hero-media { position: relative; margin-block: clamp(2rem, 1rem + 3vw, 3.5rem) 0; overflow: hidden; border-radius: var(--tile-radius); background: var(--surface-soft); }
 .hero-media img { width: 100%; aspect-ratio: 1200 / 742; object-fit: cover; }
+/* From 48rem the hero is a wide crop of the same photograph: a shorter
+   band, about a third of the bytes of the full frame. */
+@media (min-width: 48.0625rem) { .hero-media img { aspect-ratio: 1200 / 500; } }
 .hero-media figcaption { position: absolute; inset: auto auto 1.25rem 1.25rem; }
 .hero-media figcaption a { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; min-height: 44px; padding: 0.5rem 1rem; border-radius: 980px; background: var(--surface); color: var(--ink); font-size: 0.9375rem; text-decoration: none; }
 .style-ecommerce .hero-media figcaption a:hover { color: var(--ink); text-decoration: underline; }
@@ -215,19 +218,17 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .section-head p { color: var(--ink-soft); font-size: 1.1875rem; line-height: 1.5; }
 .section-link { margin-block-start: 2rem; }
 .collection-bento { background: var(--surface); }
-.bento { display: grid; gap: var(--gap); grid-template-columns: repeat(6, 1fr); }
-.tile { position: relative; display: grid; grid-template-rows: 1fr auto; overflow: hidden; border-radius: var(--tile-radius); background: var(--surface-soft); color: var(--ink); text-decoration: none; }
+/* Four equal product cards: small thumbnails keep the home page inside
+   its 50 KB transfer budget, and the full range is one click away. */
+.bento { display: grid; gap: var(--gap); grid-template-columns: repeat(4, 1fr); }
+.tile { position: relative; display: grid; grid-template-rows: auto 1fr; overflow: hidden; border-radius: var(--tile-radius); background: var(--surface-soft); color: var(--ink); text-decoration: none; }
 .style-ecommerce .tile:hover { color: var(--ink); }
-.tile img { width: 100%; height: 100%; aspect-ratio: 1200 / 742; object-fit: cover; transition: transform 0.6s ease; }
+.tile img { width: 100%; height: auto; aspect-ratio: 1200 / 742; object-fit: cover; transition: transform 0.6s ease; }
 .tile:hover img { transform: scale(1.02); }
-.tile-text { display: grid; gap: 0.15rem; padding: 1.1rem 1.4rem 1.4rem; }
-.tile-name { font-family: var(--font-display); font-size: 1.3125rem; font-weight: 600; letter-spacing: 0.011em; }
+.tile-text { display: grid; align-content: start; gap: 0.15rem; padding: 1.1rem 1.4rem 1.4rem; }
+.tile-name { font-family: var(--font-display); font-size: 1.1875rem; font-weight: 600; letter-spacing: 0.011em; }
 .tile:hover .tile-name { text-decoration: underline; text-underline-offset: 0.2em; }
 .tile-dims { color: var(--ink-muted); font-size: 0.9375rem; }
-.tile-hero { grid-column: span 4; grid-row: span 2; }
-.tile-hero .tile-name { font-size: clamp(1.5rem, 1.2rem + 1vw, 2rem); }
-.bento > .tile:not(.tile-hero):not(.tile-wide) { grid-column: span 2; }
-.tile-wide { grid-column: span 3; }
 
 /* Service band */
 .service-grid, .swatch-grid { display: grid; gap: var(--gap); grid-template-columns: repeat(3, 1fr); margin: 0; padding: 0; list-style: none; }
@@ -245,7 +246,9 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .dim-plate { display: grid; gap: 1.25rem; margin: 0; padding: clamp(1.5rem, 4vw, 2.5rem); border-radius: var(--tile-radius); background: var(--surface-soft); }
 .dim-plate figcaption { color: var(--ink-soft); font-size: 0.9375rem; }
 .dim-box { position: relative; width: min(52%, 16rem); aspect-ratio: 1; margin: 2.75rem auto 2.75rem 14%; border: 2px solid var(--ink); border-radius: 6px; background: var(--surface); }
-.dim-box::before { content: ""; position: absolute; inset: -2.2rem -2px auto 1.6rem; height: 2.2rem; border: 2px solid var(--ink); border-block-end: 0; border-radius: 6px 6px 0 0; transform: skewX(-36deg); transform-origin: bottom left; background: var(--bg-soft); }
+/* The lid is an in-flow block pulled above the box (its height and the
+   negative margin cancel), not a positioned layer near the labels. */
+.dim-box::before { content: ""; display: block; margin: -2.2rem -2px 0 1.6rem; height: 2.2rem; border: 2px solid var(--ink); border-block-end: 0; border-radius: 6px 6px 0 0; transform: skewX(-36deg); transform-origin: bottom left; background: var(--bg-soft); }
 .dim-box span { position: absolute; background: var(--surface-soft); color: var(--ink); font-size: 0.9375rem; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .dim-tall { width: min(30%, 8rem); aspect-ratio: 26 / 72; margin-inline-start: 30%; }
 .dim-wide { aspect-ratio: 110 / 76; width: min(62%, 20rem); }
@@ -295,7 +298,7 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
 .facets legend { width: 100%; margin-block-end: 0.25rem; padding: 0; color: var(--ink-muted); font-size: 0.875rem; font-weight: 600; }
 .facets label { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 44px; padding-inline-end: 0.6rem; font-size: 0.9375rem; cursor: pointer; }
 .facets input { width: 1.15rem; height: 1.15rem; margin: 0; accent-color: var(--accent); }
-.facets-reset { margin-inline-start: auto; }
+.facets-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-inline-start: auto; }
 .results { margin-block: 2rem 1.25rem; font-size: 1.3125rem; letter-spacing: 0.011em; }
 .prose.shop-grid { max-width: none; }
 .product-grid { display: grid; gap: 2.5rem var(--gap); grid-template-columns: repeat(3, 1fr); }
@@ -469,12 +472,13 @@ html { scroll-padding-block-start: calc(var(--header-h) + 1rem); }
   .product-grid { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 48rem) {
-  .bento { grid-template-columns: 1fr; }
-  .bento > .tile, .tile-hero, .tile-wide { grid-column: auto; grid-row: auto; }
+  .bento { grid-template-columns: repeat(2, 1fr); gap: calc(var(--gap) / 2) var(--gap); }
+  .tile-text { padding: 0.75rem 0.9rem 1rem; }
+  .tile-name { font-size: 1.0625rem; }
   .service-grid, .swatch-grid, .fit-grid { grid-template-columns: 1fr; }
   .hero-media figcaption { position: static; padding: 0.75rem 1rem; }
   .hero-media figcaption a { padding: 0; background: transparent; }
-  .facets-reset { margin-inline-start: 0; }
+  .facets-actions { margin-inline-start: 0; }
 }
 @media (max-width: 36rem) {
   .product-grid { grid-template-columns: 1fr; }

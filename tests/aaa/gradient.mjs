@@ -45,6 +45,18 @@ const SEL = [
   '.cs-hero h1', '.cs-hero .cs-kicker', '.cs-hero .cs-deck',
   '#closing-heading', '#close-heading',
   'header.page-head h1', 'section.closing h2',
+  // research: text on a solid ground with a decorative drawing between the
+  // two (`.ground`: the sky gradient, its glow and the CSS-drawn Fold). Axe
+  // and the AAA audit measure the text against the solid ground; this
+  // measures it against the drawing actually rendered under each glyph.
+  '.ground ~ .container .eyebrow', '.ground ~ .container h1', '.ground ~ .container .lead',
+  '.ground ~ .container .hero-note', '.ground ~ .container .btn-secondary',
+  '.ground ~ .container .byline', '.ground ~ .container figcaption',
+  '.ground ~ h2', '.ground ~ p', '.ground ~ .cta-row .btn-secondary',
+  // science: MathML operators that are only a mathematical symbol (minus,
+  // sum, proportional to, floor brackets). axe gives up on them ("nonBmp")
+  // before reading a colour, so pa11y hides them and this measures them.
+  '.sci-equation mo', '.sci-eq mo',
 ];
 // A colour transition on the text would fade it out over the second capture
 // and leave half a glyph in the "ground": a white link on black read 2.7:1.

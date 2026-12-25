@@ -118,11 +118,11 @@ fr_current: ''
 <h2 id="proof-heading">Built to be checked, not taken on trust.</h2>
 <p>Four figures a network like this would publish, and the source each one should link to.</p>
 </div>
-<dl class="stats">
-<div class="stat" data-reveal><dt>Countries reachable through one connection</dt><dd>64</dd></div>
-<div class="stat" data-reveal><dt>Currencies settled, each with its cut-off published</dt><dd>38</dd></div>
-<div class="stat" data-reveal><dt>Median time from instruction to credit</dt><dd>4 <small>min</small></dd></div>
-<div class="stat" data-reveal><dt>Payments carrying a full status history</dt><dd>100<small>%</small></dd></div>
+<dl class="stats" data-reveal>
+<div class="stat"><dt>Countries reachable through one connection</dt><dd>64</dd></div>
+<div class="stat"><dt>Currencies settled, each with its cut-off published</dt><dd>38</dd></div>
+<div class="stat"><dt>Median time from instruction to credit</dt><dd>4 <small>min</small></dd></div>
+<div class="stat"><dt>Payments carrying a full status history</dt><dd>100<small>%</small></dd></div>
 </dl>
 <div class="sample-note"><span class="badge badge-warn">Sample figures</span><p>Every number on this page is sample content for the theme. A live site replaces each one with a figure it can source, and links the source.</p></div>
 </div>

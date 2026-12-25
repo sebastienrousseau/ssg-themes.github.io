@@ -37,9 +37,10 @@ for d, _, fs in os.walk('public'):
     for name in sorted(fs):
         if name != '404.html':
             continue
-        if re.search(r'http-equiv=["\']?refresh', open(os.path.join(d, '404.html'), encoding='utf-8').read(), re.I):
-            continue
         # A 404 page has no index.html, so walking directories never finds it.
+        # A retired theme's 404.html is a redirect stub, skipped as below.
+        if re.search(r'http-equiv=["\']?refresh', open(os.path.join(d, name), encoding='utf-8').read(), re.I):
+            continue
         rel404 = os.path.relpath(d, 'public').replace(os.sep, '/')
         urls.append(f"http://127.0.0.1:{port}/" + ('' if rel404 == '.' else rel404 + '/') + '404.html')
     if 'index.html' not in fs:
@@ -123,34 +124,16 @@ overlay_text = [
     # the clock's own SVG text only. The note above it sits over the glow
     # and is measured from pixels by tests/aaa/gradient.mjs.
     '.contact-clock',
-    # club: the crest caption, the text wordmark (brand_mark), the
-    # subtitle and hero/closing actions sit on the dimmed hero poster or
-    # gradient band, and sport-facts / step markers sit over decorative
-    # pseudo-elements; tests/aaa/audit.mjs and tests/aaa/gradient.mjs
-    # measure their actual contrast.
+    # club: the crest caption, the text wordmark (brand_mark) and the
+    # subtitle sit on the dimmed hero
+    # video, which axe cannot see through (CI reported both as failing
+    # contrast). tests/aaa/gradient.mjs measures them from pixels.
     '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
-    '.hero .hero-actions .button', '.sport-facts', '.steps li strong',
-    '.calendar.timetable', 'header.site-header:has(.bar-name)', 'section.closing',
-    # Non-text bare symbols (arrows, keycaps, MathML operators, SVG axis
-    # ticks) where pa11y-runner-axe reports axe.incomplete ("contains only
-    # non-text characters" or SVG ground); measured by tests/aaa/audit.mjs.
-    'span[aria-hidden="true"]', 'math mo', 'kbd', 'svg text',
-    # Gradient, photograph, or pseudo-element backed hero, stage, and card
-    # overlays measured at 7:1 AAA by tests/aaa/audit.mjs and gradient.mjs.
-    '.feat-card-overlay .feat-eyebrow', '#paper', '.brand-word',
-    '#profile-latest-track .newsroom-card', '.cs-hero', '.cs-stats dt',
-    '.cs-hub-metrics dt', '.projects-proof .kpi-cell',
-    '#spk-top', '.feat-cta-row .pill', '.suite-hub > section:first-child',
-    '.release-card', '.hero.stage .cta-row .btn', '.made-with-ssg', '.dim-box span',
-    '.cc-score', 'figure ul li', '.docs-table td', 'td > code',
-    '#modeSwitch label span', '#privacy li p',
-    '#sectors li p', '#team li p',
-    '.os-stage', '#closing-heading', '.os-hero-lead', '.os-btn-download',
-    '.os-btn-ghost', '#closing-command', '.copy-btn',
-    'figure.tracker',
-    '.hero-note', '.evidence-card', '#evidence-caption', '#close-heading',
-    '.band:has(#close-heading)', 'header.page-head',
-    '.hero:has(.evidence-card) .eyebrow', '.hero:has(.evidence-card) .cta-row .btn',
+    # science: MathML operators whose only text is a mathematical symbol
+    # (minus, sum, proportional to, floor brackets). axe stops on these with
+    # "nonBmp" before reading any colour, so no colour or label can satisfy
+    # it. tests/aaa/gradient.mjs measures them from rendered pixels instead.
+    '.sci-equation mo', '.sci-eq mo',
 ]
 cfg.setdefault('defaults', {})['hideElements'] = ', '.join([
     '.brand-mark', '.hero h1', '.hero .lead', *overlay_text,

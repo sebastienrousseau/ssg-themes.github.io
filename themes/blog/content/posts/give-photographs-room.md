@@ -119,7 +119,7 @@ When laying out a feature, start with the photograph that establishes the place.
 The first image answers the question a reader asks before reading a word: where are we? A wide view of a street, a room or a skyline sets the scale for everything that follows, so choose it before the others.
 
 <figure class="prose-figure">
-<img src="/blog/images/city-640.webp" srcset="/blog/images/city-480.webp 480w, /blog/images/city-640.webp 640w, /blog/images/city-960.webp 960w" sizes="(min-width: 48rem) 42rem, calc(100vw - 2.5rem)" width="1200" height="742" alt="London rooftops at dawn, with glass towers in the foreground and the river behind" loading="lazy" decoding="async">
+<img src="https://cloudcdn.pro/static-site-generator/v1/themes/blog/city-640.webp" srcset="https://cloudcdn.pro/static-site-generator/v1/themes/blog/city-480.webp 480w, https://cloudcdn.pro/static-site-generator/v1/themes/blog/city-640.webp 640w, https://cloudcdn.pro/static-site-generator/v1/themes/blog/city-960.webp 960w" sizes="(min-width: 48rem) 42rem, calc(100vw - 2.5rem)" width="1200" height="742" alt="London rooftops at dawn, with glass towers in the foreground and the river behind" loading="lazy" decoding="async">
 <figcaption>An establishing frame shows the whole city before the story narrows to one street. Photograph: Alev Takil on Unsplash.</figcaption>
 </figure>
 
