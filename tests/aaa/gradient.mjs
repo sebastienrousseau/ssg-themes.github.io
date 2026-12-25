@@ -53,6 +53,9 @@ const SEL = [
   '.ground ~ .container .hero-note', '.ground ~ .container .btn-secondary',
   '.ground ~ .container .byline', '.ground ~ .container figcaption',
   '.ground ~ h2', '.ground ~ p', '.ground ~ .cta-row .btn-secondary',
+  // opensource: the closing copy sits over the glow at the foot of its band.
+  '.os-closing-inner > h2', '.os-closing-inner > .os-hero-lead',
+  '.os-closing-inner .os-btn-ghost',
   // science: MathML operators that are only a mathematical symbol (minus,
   // sum, proportional to, floor brackets). axe gives up on them ("nonBmp")
   // before reading a colour, so pa11y hides them and this measures them.

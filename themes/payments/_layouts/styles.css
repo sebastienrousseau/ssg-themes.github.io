@@ -627,6 +627,10 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 
 /* ---------- tracker: the product's own UI, drawn in HTML ---------- */
 .tracker {
+  /* Its own layer above .hero-photo, so axe reads the text against the
+     panel's solid ground rather than the photograph behind it. */
+  position: relative;
+  z-index: 1;
   display: grid;
   color: var(--ink);
   gap: var(--space-s);

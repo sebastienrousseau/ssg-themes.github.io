@@ -44,6 +44,9 @@ step by 0.0.1 per release. The full notes for each release live in
   Payments, so its contrast can be measured by every checker.
 
 - pa11y no longer skips the forty or so selectors that 0.0.6 hid from it.
+  Text drawn over Research's sky and Opensource's closing glow is still
+  skipped, because axe cannot read a gradient; the gradient gate measures
+  its contrast from rendered pixels instead.
 
 - Keep long French words and the French headers inside narrow screens in
   Audio, Opensource and Science.

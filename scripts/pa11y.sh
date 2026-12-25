@@ -129,6 +129,18 @@ overlay_text = [
     # video, which axe cannot see through (CI reported both as failing
     # contrast). tests/aaa/gradient.mjs measures them from pixels.
     '.hero .brand figcaption', '.hero .brand .wordmark', '.hero .subtitle em',
+    # research: text over the drawn sky (.ground), and opensource: the
+    # closing copy over its glow. axe 4.13 reports text over a gradient as
+    # indeterminate. These are the same selectors tests/aaa/gradient.mjs
+    # lists, which measures them from rendered pixels in both schemes. Text
+    # on the solid cards and buttons in those bands stays measured here.
+    '.ground ~ .container .eyebrow', '.ground ~ .container h1',
+    '.ground ~ .container .lead', '.ground ~ .container .hero-note',
+    '.ground ~ .container .btn-secondary', '.ground ~ .container figcaption',
+    '.ground ~ .container .byline',
+    '.ground ~ h2', '.ground ~ p', '.ground ~ .cta-row .btn-secondary',
+    '.os-closing-inner > h2', '.os-closing-inner > .os-hero-lead',
+    '.os-closing-inner .os-btn-ghost',
     # science: MathML operators whose only text is a mathematical symbol
     # (minus, sum, proportional to, floor brackets). axe stops on these with
     # "nonBmp" before reading any colour, so no colour or label can satisfy

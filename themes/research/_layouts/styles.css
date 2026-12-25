@@ -860,6 +860,10 @@
   }
 
   .evidence-card {
+    /* Its own layer above .ground, so axe reads the text against the
+       card's solid ground rather than the drawing behind it. */
+    position: relative;
+    z-index: 1;
     display: grid;
     gap: var(--space-xs);
     padding: var(--space-s);
@@ -935,6 +939,9 @@
   }
 
   .evidence figcaption {
+    /* Above the card's layer, so its shadow stays under this text. */
+    position: relative;
+    z-index: 1;
     font-size: var(--step--1);
     color: var(--ink-muted);
   }
@@ -1124,6 +1131,14 @@
     .band {
       padding: var(--space-l);
     }
+  }
+
+  /* Solid buttons get their own layer too, for the same reason as
+     .evidence-card. */
+  .hero .btn-primary,
+  .band .btn-primary {
+    position: relative;
+    z-index: 1;
   }
 
   .band > .ground {
