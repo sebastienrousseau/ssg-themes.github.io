@@ -1,7 +1,7 @@
 {
   "name": "academic",
   "title": "Academic",
-  "category": "Publication",
+  "category": "science-education",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,34 @@
   "use_case": "Researcher and author profile",
   "use_case_fr": "Profil de chercheur ou d’auteur",
   "catalogue_description": "A personal site for researchers and writers. Articles, papers, talks, projects and playlists sit in one place, in English and French.",
-  "catalogue_description_fr": "Un site personnel pour chercheurs et auteurs. Articles, publications, conférences, projets et playlists au même endroit, en anglais et en français."
+  "catalogue_description_fr": "Un site personnel pour chercheurs et auteurs. Articles, publications, conférences, projets et playlists au même endroit, en anglais et en français.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Small tools for careful",
+      "title": "Toolkit and terminal",
+      "title_fr": "Outils et terminal"
+    },
+    {
+      "page": "",
+      "heading": "Latest articles",
+      "title": "Article carousel",
+      "title_fr": "Carrousel d’articles"
+    },
+    {
+      "page": "papers",
+      "title": "Papers library",
+      "title_fr": "Bibliothèque d’articles"
+    },
+    {
+      "page": "speaking",
+      "title": "Talks",
+      "title_fr": "Conférences"
+    },
+    {
+      "page": "playlists",
+      "title": "Playlists",
+      "title_fr": "Playlists"
+    }
+  ]
 }

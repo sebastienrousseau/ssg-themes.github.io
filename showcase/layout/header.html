@@ -27,8 +27,8 @@
       </button>
 
       <!--
-        The showcase is a single page, so its nav is in-page anchors plus the
-        repository. Both fragments resolve to ids in the landing layout, and
+        The nav is the home page's two sections plus the repository. Both
+        fragments resolve to ids in the landing layout, and
         scripts/build.sh checks
         every fragment on every page, so a renamed heading fails the build
         rather than shipping a dead link.
@@ -53,8 +53,8 @@
         </summary>
         <div class="ap-lang-menu">
           <div class="ap-lang-menu-grid">
-            <a class="ap-lang-item" href="{{base_path}}?lang=en" hreflang="en" lang="en"{{!en_current}}>English</a>
-            <a class="ap-lang-item" href="{{base_path}}fr/?lang=fr" hreflang="fr" lang="fr"{{!fr_current}}>Français</a>
+            <a class="ap-lang-item" href="{{base_path}}{{page_path}}?lang=en" hreflang="en" lang="en"{{!en_current}}>English</a>
+            <a class="ap-lang-item" href="{{base_path}}fr/{{page_path}}?lang=fr" hreflang="fr" lang="fr"{{!fr_current}}>Français</a>
           </div>
         </div>
       </details>

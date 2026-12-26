@@ -1,7 +1,7 @@
 {
   "name": "cli",
   "title": "CLI",
-  "category": "Developer Tools",
+  "category": "technology",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,35 @@
   "use_case": "Repository management CLI website",
   "use_case_fr": "Site d’un outil en ligne de commande pour dépôts Git",
   "catalogue_description": "A site for a command-line tool that manages many Git repos. A product home page leads to install and workflow guides, in English and French.",
-  "catalogue_description_fr": "Un site pour un outil en ligne de commande qui gère de nombreux dépôts Git. Page produit, guides d’installation et d’usage, en anglais et en français."
+  "catalogue_description_fr": "Un site pour un outil en ligne de commande qui gère de nombreux dépôts Git. Page produit, guides d’installation et d’usage, en anglais et en français.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Five verbs",
+      "title": "Command cards",
+      "title_fr": "Cartes de commandes"
+    },
+    {
+      "page": "",
+      "heading": "Refuses before it deletes",
+      "title": "Terminal story",
+      "title_fr": "Démonstration en terminal"
+    },
+    {
+      "page": "",
+      "heading": "Runs where you work",
+      "title": "System support",
+      "title_fr": "Systèmes pris en charge"
+    },
+    {
+      "page": "compare",
+      "title": "Comparison table",
+      "title_fr": "Tableau comparatif"
+    },
+    {
+      "page": "getting-started",
+      "title": "Install guide",
+      "title_fr": "Guide d’installation"
+    }
+  ]
 }

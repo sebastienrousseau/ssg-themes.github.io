@@ -2,7 +2,7 @@
   "name": "opensource",
   "title": "Opensource",
   "display_name": "Opensource",
-  "category": "Developer Tools",
+  "category": "technology",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,36 @@
   "use_case": "Open-source project website",
   "use_case_fr": "Site d’un projet open source",
   "catalogue_description": "A site for an open-source project. A download hero shows the app, then features in bands, editions side by side, downloads, releases, contributors and sponsors.",
-  "catalogue_description_fr": "Un site pour un projet open source. L’application à l’écran avec le téléchargement, puis les fonctions en bandes, les éditions comparées, les versions, les contributeurs et les mécènes."
+  "catalogue_description_fr": "Un site pour un projet open source. L’application à l’écran avec le téléchargement, puis les fonctions en bandes, les éditions comparées, les versions, les contributeurs et les mécènes.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "From source to a signed",
+      "title": "Feature bands",
+      "title_fr": "Fonctions en bandeaux"
+    },
+    {
+      "page": "",
+      "heading": "One engine",
+      "title": "Editions compared",
+      "title_fr": "Éditions comparées"
+    },
+    {
+      "page": "",
+      "heading": "Download Opensource",
+      "title": "Signed downloads",
+      "title_fr": "Téléchargements signés"
+    },
+    {
+      "page": "",
+      "heading": "Built in the open",
+      "title": "Contributors",
+      "title_fr": "Contributeurs"
+    },
+    {
+      "page": "documentation",
+      "title": "Command reference",
+      "title_fr": "Référence des commandes"
+    }
+  ]
 }

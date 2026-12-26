@@ -3,7 +3,7 @@
   "display_name": "Dashboard",
   "version": "0.0.1",
   "license": "MIT",
-  "category": "Developer Tools",
+  "category": "web-apps",
   "description": "Admin and operations dashboard theme: a grouped sidebar app shell, KPI tiles with sparklines, SVG charts, a status ring, sortable and filterable tables, a detail drawer and a settings page.",
   "min_ssg_version": "0.0.67",
   "homepage": "https://themes.static-site-generator.com/dashboard/",
@@ -26,5 +26,34 @@
   "use_case": "Admin and operations dashboard",
   "use_case_fr": "Tableau de bord d’administration et d’exploitation",
   "catalogue_description": "An admin dashboard with a side menu, key number tiles, SVG charts, tables you can sort, a detail panel and a settings page.",
-  "catalogue_description_fr": "Un tableau de bord d’administration. Menu latéral, chiffres clés, graphiques SVG, tableaux triables, panneau de détail et page de réglages."
+  "catalogue_description_fr": "Un tableau de bord d’administration. Menu latéral, chiffres clés, graphiques SVG, tableaux triables, panneau de détail et page de réglages.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Agents, servers",
+      "title": "Relationship map",
+      "title_fr": "Carte des relations"
+    },
+    {
+      "page": "",
+      "heading": "Tool calls per day",
+      "title": "Charts",
+      "title_fr": "Graphiques"
+    },
+    {
+      "page": "findings",
+      "title": "Sortable findings",
+      "title_fr": "Constats triables"
+    },
+    {
+      "page": "servers",
+      "title": "Server inventory",
+      "title_fr": "Inventaire des serveurs"
+    },
+    {
+      "page": "settings",
+      "title": "Settings",
+      "title_fr": "Réglages"
+    }
+  ]
 }

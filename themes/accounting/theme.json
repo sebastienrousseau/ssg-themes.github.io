@@ -2,7 +2,7 @@
   "name": "accounting",
   "title": "Accounting",
   "display_name": "Accounting",
-  "category": "Marketing",
+  "category": "business",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,30 @@
   "use_case": "Small-business accountancy practice website",
   "use_case_fr": "Site d’un cabinet comptable pour petites entreprises",
   "catalogue_description": "A site for a small accounting firm. It has a services menu, a sample tax diary, service pages with answers, prices and a contact page.",
-  "catalogue_description_fr": "Un site pour un petit cabinet comptable. Menu des services, agenda fiscal d’exemple, pages de services avec questions, tarifs et contact."
+  "catalogue_description_fr": "Un site pour un petit cabinet comptable. Menu des services, agenda fiscal d’exemple, pages de services avec questions, tarifs et contact.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "We watch the calendar",
+      "title": "Tax diary",
+      "title_fr": "Calendrier fiscal"
+    },
+    {
+      "page": "",
+      "heading": "Everything a small business",
+      "title": "Services menu",
+      "title_fr": "Menu des services"
+    },
+    {
+      "page": "pricing",
+      "title": "Fixed-fee pricing",
+      "title_fr": "Tarifs fixes",
+      "heading": "Monthly packages"
+    },
+    {
+      "page": "advisory",
+      "title": "Service page",
+      "title_fr": "Page de service"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "name": "font",
   "title": "Font",
   "display_name": "Font",
-  "category": "Marketing",
+  "category": "art-design",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,25 @@
   "use_case": "Typeface specimen website",
   "use_case_fr": "Site de spécimen typographique",
   "catalogue_description": "A specimen site for a typeface. A navy hero leads to one row per weight and style, a right-to-left page for a second script and a page of text.",
-  "catalogue_description_fr": "Un site de spécimen pour une police. Bandeau bleu marine, une ligne par graisse et par style, une page de droite à gauche pour une autre écriture et une page de texte."
+  "catalogue_description_fr": "Un site de spécimen pour une police. Bandeau bleu marine, une ligne par graisse et par style, une page de droite à gauche pour une autre écriture et une page de texte.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Styles",
+      "title": "Weights and styles",
+      "title_fr": "Graisses et styles"
+    },
+    {
+      "page": "",
+      "heading": "Use the web fonts",
+      "title": "Web font setup",
+      "title_fr": "Installation des polices web"
+    },
+    {
+      "page": "hebrew",
+      "title": "Right-to-left specimen",
+      "title_fr": "Spécimen de droite à gauche",
+      "heading": "Hebrew styles"
+    }
+  ]
 }

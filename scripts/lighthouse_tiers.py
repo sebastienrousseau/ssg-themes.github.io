@@ -23,7 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 RC = ROOT / ".lighthouserc.json"
 SIZE = "resource-summary:total:size"
-THEME_PATTERN = "^https?://[^/]+/.+"
+THEME_PATTERN = "^https?://[^/]+/(?!(fr/)?themes/).+"
 
 
 def manifest(theme: str) -> dict:

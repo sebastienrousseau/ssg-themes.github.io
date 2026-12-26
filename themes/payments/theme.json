@@ -2,7 +2,7 @@
   "name": "payments",
   "title": "Payments",
   "display_name": "Payments",
-  "category": "Developer Tools",
+  "category": "finance",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,36 @@
   "use_case": "Payments-infrastructure website",
   "use_case_fr": "Site d’une infrastructure de paiement",
   "catalogue_description": "A site for a payments company. It covers payment tracking, ISO 20022 standards, a developer API, global reach, security proof and insights.",
-  "catalogue_description_fr": "Un site pour une entreprise de paiement. Suivi des paiements, normes ISO 20022, API pour développeurs, couverture mondiale, preuves de sécurité et analyses."
+  "catalogue_description_fr": "Un site pour une entreprise de paiement. Suivi des paiements, normes ISO 20022, API pour développeurs, couverture mondiale, preuves de sécurité et analyses.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "One network",
+      "title": "Audience cards",
+      "title_fr": "Cartes par public"
+    },
+    {
+      "page": "",
+      "heading": "One connection",
+      "title": "Payment solutions",
+      "title_fr": "Solutions de paiement"
+    },
+    {
+      "page": "",
+      "heading": "Send a payment in one call",
+      "title": "Developer API",
+      "title_fr": "API pour développeurs"
+    },
+    {
+      "page": "",
+      "heading": "What changes next",
+      "title": "Insights and events",
+      "title_fr": "Analyses et événements"
+    },
+    {
+      "page": "tracking",
+      "title": "Payment tracking",
+      "title_fr": "Suivi des paiements"
+    }
+  ]
 }

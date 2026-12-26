@@ -51,7 +51,10 @@ while IFS= read -r line; do SITE_TIER+=("${line}"); done < <(
 # With staticDistDir, LHCI owns the temporary server and replaces this origin
 # while preserving each path. A stable placeholder avoids starting a second,
 # unused server and makes the same command work locally and in CI.
-ARGS=(--collect.url="http://localhost/")
+# The gallery's own pages: the list, and a theme's page in each language. All
+# of those come from one layout (scripts/gallery_pages.py), so two stand for it.
+ARGS=(--collect.url="http://localhost/" --collect.url="http://localhost/themes/blog/"
+  --collect.url="http://localhost/fr/themes/audio/")
 for t in "${THEMES[@]}"; do
   if [[ ! -d "public/${t}" ]]; then
     echo "error: theme ${t} is not in the build" >&2

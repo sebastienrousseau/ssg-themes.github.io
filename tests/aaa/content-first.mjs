@@ -257,17 +257,16 @@ export async function measurePage({ live, still }, url) {
 }
 
 async function main() {
-  const { PAGES } = await import('./pages.mjs');
+  const { PAGES, inGallery } = await import('./pages.mjs');
   const THEMES = new Set(readdirSync('themes').filter((t) => statSync(`themes/${t}`).isDirectory()));
-  const GALLERY = new Set(['/', '/fr/', '/404.html', '/fr/404.html']);
-  const SELECTED = PAGES.filter((p) => GALLERY.has(p) || THEMES.has(p.split('/')[1]));
+  const SELECTED = PAGES.filter((p) => inGallery(p) || THEMES.has(p.split('/')[1]));
   const browser = await chromium.launch(HERMETIC);
   const ctx = await contexts(browser);
   const report = {};
   let fails = 0;
   let pending = 0;
   for (const path of SELECTED) {
-    const theme = GALLERY.has(path) ? '(gallery)' : path.split('/')[1];
+    const theme = inGallery(path) ? '(gallery)' : path.split('/')[1];
     const label = CONTENT_PENDING.has(theme) ? 'PENDING' : 'FAIL';
     for (const [key, where] of await measurePage(ctx, BASE + path)) {
       if (label === 'FAIL') fails += 1; else pending += 1;

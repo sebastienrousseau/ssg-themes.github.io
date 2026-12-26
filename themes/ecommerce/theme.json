@@ -3,7 +3,7 @@
   "display_name": "Ecommerce",
   "version": "0.0.1",
   "license": "MIT",
-  "category": "Marketing",
+  "category": "ecommerce",
   "description": "Furniture and homeware storefront theme: filtered collection, product pages with sizes and care, a demo basket, size guide and delivery, returns and warranty pages.",
   "min_ssg_version": "0.0.56",
   "homepage": "https://themes.static-site-generator.com/ecommerce/",
@@ -19,5 +19,34 @@
   "use_case": "Furniture and homeware storefront",
   "use_case_fr": "Boutique de mobilier et de décoration",
   "catalogue_description": "A shop for furniture and homeware. It has collection filters, product pages with size and care notes, a demo basket and clear delivery terms.",
-  "catalogue_description_fr": "Une boutique de meubles et de décoration. Filtres par collection, fiches produit avec dimensions et entretien, panier de démonstration et livraison claire."
+  "catalogue_description_fr": "Une boutique de meubles et de décoration. Filtres par collection, fiches produit avec dimensions et entretien, panier de démonstration et livraison claire.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Six pieces",
+      "title": "Product cards",
+      "title_fr": "Cartes de produits"
+    },
+    {
+      "page": "",
+      "heading": "Will it fit?",
+      "title": "Size guide",
+      "title_fr": "Guide des tailles"
+    },
+    {
+      "page": "shop",
+      "title": "Filtered collection",
+      "title_fr": "Collection filtrée"
+    },
+    {
+      "page": "shop/fenwick-lounge-chair",
+      "title": "Product page",
+      "title_fr": "Fiche produit"
+    },
+    {
+      "page": "materials-and-care",
+      "title": "Materials and care",
+      "title_fr": "Matières et entretien"
+    }
+  ]
 }

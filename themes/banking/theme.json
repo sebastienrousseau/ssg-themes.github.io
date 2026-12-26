@@ -3,7 +3,7 @@
   "display_name": "Banking",
   "version": "0.0.1",
   "license": "MIT",
-  "category": "Developer Tools",
+  "category": "finance",
   "description": "Bilingual product theme for payments and finance tools: a mega-menu top bar with a language menu, a product home with a terminal sample and proof figures, long-form reference pages and an in-browser app layout, in English and French.",
   "min_ssg_version": "0.0.77",
   "homepage": "https://themes.static-site-generator.com/banking/",
@@ -25,5 +25,29 @@
   "use_case": "Clearing-file validation website",
   "use_case_fr": "Site d’un outil de validation de fichiers de compensation",
   "catalogue_description": "A site for tools that check payment files, in two languages. The home page leads with what gets rejected, then reference pages and an app view.",
-  "catalogue_description_fr": "Un site bilingue pour des outils qui vérifient les fichiers de paiement. L’accueil montre d’abord ce qui sera rejeté, puis les pages de référence et une vue d’application."
+  "catalogue_description_fr": "Un site bilingue pour des outils qui vérifient les fichiers de paiement. L’accueil montre d’abord ce qui sera rejeté, puis les pages de référence et une vue d’application.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Built for the people",
+      "title": "Key facts and audience",
+      "title_fr": "Chiffres clés et public"
+    },
+    {
+      "page": "",
+      "heading": "Questions about Banking",
+      "title": "Questions and answers",
+      "title_fr": "Questions et réponses"
+    },
+    {
+      "page": "try",
+      "title": "App view",
+      "title_fr": "Vue application"
+    },
+    {
+      "page": "about",
+      "title": "Reference page",
+      "title_fr": "Page de référence"
+    }
+  ]
 }

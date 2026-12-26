@@ -2,7 +2,7 @@
   "name": "planner",
   "title": "Planner",
   "display_name": "Planner",
-  "category": "Publication",
+  "category": "magazine-blog",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,29 @@
   "use_case": "Personal productivity journal",
   "use_case_fr": "Journal personnel d’organisation",
   "catalogue_description": "A journal for short daily notes. It has a lead entry with a landscape photo, a page for each date and an archive sorted by topic.",
-  "catalogue_description_fr": "Un journal pour de courtes notes du jour. Une entrée à la une avec photo de paysage, une page par date et des archives classées par thème."
+  "catalogue_description_fr": "Un journal pour de courtes notes du jour. Une entrée à la une avec photo de paysage, une page par date et des archives classées par thème.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Begin with one small task",
+      "title": "Lead entry",
+      "title_fr": "Entrée à la une"
+    },
+    {
+      "page": "",
+      "heading": "A little space",
+      "title": "Collection cards",
+      "title_fr": "Cartes de la collection"
+    },
+    {
+      "page": "archive",
+      "title": "Archive by topic",
+      "title_fr": "Archives par sujet"
+    },
+    {
+      "page": "2026-01-12",
+      "title": "Page for one day",
+      "title_fr": "Page d’une journée"
+    }
+  ]
 }

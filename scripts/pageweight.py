@@ -136,6 +136,8 @@ def main() -> int:
         theme_root = public / rel.parts[0] if len(rel.parts) > 1 else public
         for ref in set(LOCAL_REF.findall(text)):
             candidate = theme_root / "_csp" / Path(ref).name
+            if not candidate.is_file():  # the gallery's theme pages use its own assets
+                candidate = public / "_csp" / Path(ref).name
             if candidate.is_file():
                 total += gz_len(candidate.read_bytes())
 

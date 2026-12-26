@@ -1,7 +1,7 @@
 {
   "name": "docs",
   "title": "Docs",
-  "category": "Documentation",
+  "category": "technology",
   "version": "0.0.1",
   "description": "Documentation theme for API reference, SDK and library guides and app manuals: built-in semantic search ranked with BM25, stems, synonyms and word vectors learned at build time, an extractive Ask the docs panel with cited sources, copy page as Markdown, llms.txt and llms-full.txt, a two-column API reference, a Diataxis topic navigator, On this page and previous and next links on a calm system-font layout, in English and French on AAA-gated light and dark tokens.",
   "author": "SSG Theme Suite",
@@ -15,5 +15,34 @@
   "use_case": "API, library and app documentation with built-in search",
   "use_case_fr": "Documentation d’API, de bibliothèques et d’applications avec recherche intégrée",
   "catalogue_description": "Docs for an API, a library or an app. Reference pages, guides and manuals come with built-in search, answers that cite their source, Markdown copies and llms.txt.",
-  "catalogue_description_fr": "Une documentation pour une API, une bibliothèque ou une application. Référence, guides et manuels, avec recherche intégrée, réponses sourcées, copies Markdown et llms.txt."
+  "catalogue_description_fr": "Une documentation pour une API, une bibliothèque ou une application. Référence, guides et manuels, avec recherche intégrée, réponses sourcées, copies Markdown et llms.txt.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Start where your question",
+      "title": "Documentation map",
+      "title_fr": "Plan de la documentation"
+    },
+    {
+      "page": "",
+      "heading": "Ask in plain words",
+      "title": "Cited answers",
+      "title_fr": "Réponses sourcées"
+    },
+    {
+      "page": "reference",
+      "title": "API reference",
+      "title_fr": "Référence d’API"
+    },
+    {
+      "page": "quickstart",
+      "title": "Quickstart guide",
+      "title_fr": "Guide de démarrage"
+    },
+    {
+      "page": "changelog",
+      "title": "Changelog",
+      "title_fr": "Journal des versions"
+    }
+  ]
 }

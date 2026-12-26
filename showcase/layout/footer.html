@@ -1,55 +1,34 @@
 <!-- The standalone showcase footer. Every link resolves from the host root;
-     the exact attribution is gated alongside all distributable themes. -->
+     the exact attribution is gated alongside all distributable themes.
+     The theme and category lists come from scripts/gallery_pages.py. -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-cols">
-      <div>
-        <h2>Documentation &amp; Tools</h2>
-        <ul>
-          <li><a href="{{site_path}}research/">Research</a></li>
-          <li><a href="{{site_path}}dashboard/">Dashboard</a></li>
-          <li><a href="{{site_path}}generator/">Generator</a></li>
-          <li><a href="{{site_path}}docs/">Docs</a></li>
-          <li><a href="{{site_path}}app/">App</a></li>
-          <li><a href="{{site_path}}ide/">IDE</a></li>
-        </ul>
+      <div class="footer-themes">
+        <h2>{{footer_themes}}</h2>
+        <ul>{{!footer_theme_links}}</ul>
       </div>
       <div>
-        <h2>Editorial &amp; Portfolio</h2>
-        <ul>
-          <li><a href="{{site_path}}portfolio/">Portfolio</a></li>
-          <li><a href="{{site_path}}academic/">Academic</a></li>
-          <li><a href="{{site_path}}blog/">Blog</a></li>
-        </ul>
+        <h2>{{footer_categories}}</h2>
+        <ul>{{!footer_category_links}}</ul>
       </div>
       <div>
-        <h2>Marketing &amp; Commerce</h2>
-        <ul>
-          <li><a href="{{site_path}}product/">Product</a></li>
-          <li><a href="{{site_path}}investment/">Investment</a></li>
-          <li><a href="{{site_path}}ecommerce/">Ecommerce</a></li>
-          <li><a href="{{site_path}}saas/">SaaS</a></li>
-          <li><a href="{{site_path}}payments/">Payments</a></li>
-          <li><a href="{{site_path}}advisor/">Advisor</a></li>
-        </ul>
-      </div>
-      <div>
-        <h2>Built with</h2>
+        <h2>{{footer_built}}</h2>
         <ul>
           <li>
             <a href="https://static-site-generator.com/">Static Site Generator</a>
           </li>
           <li><a href="https://skeletonic.com/">Skeletonic CSS</a></li>
           <li>
-            <a href="https://github.com/sebastienrousseau/ssg-themes.github.io" rel="noopener noreferrer">Source repository</a>
+            <a href="https://github.com/sebastienrousseau/ssg-themes.github.io" rel="noopener noreferrer">{{footer_source}}</a>
           </li>
-          <li><a href="{{site_path}}sitemap.xml">Sitemap</a></li>
+          <li><a href="{{site_path}}sitemap.xml">{{footer_sitemap}}</a></li>
         </ul>
       </div>
     </div>
 
     <div class="footer-legal">
-      <span>&copy; {{copyright_year}} <a href="https://sebastienrousseau.com/" rel="author">Sebastien Rousseau</a>. Released under the MIT licence.</span>
+      <span>&copy; {{copyright_year}} <a href="https://sebastienrousseau.com/" rel="author">Sebastien Rousseau</a>. {{footer_legal}}</span>
       <span class="footer-credit">Made with ❤️ in London. Built with <a class="made-with-ssg" href="https://static-site-generator.com/">SSG</a> and <a href="https://skeletonic.com/">Skeletonic CSS</a>.</span>
     </div>
   </div>

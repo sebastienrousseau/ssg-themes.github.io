@@ -13,6 +13,9 @@ set -euo pipefail
 #
 #   modes.mjs   every theme in light, dark and system modes, including proof
 #               that an explicit choice overrides the operating-system mode
+#   header-words.mjs  no word in a site header splits across two lines, on
+#               every home page at 11 widths
+#   finder.mjs  the gallery search, in both languages and without JavaScript
 #   a11y.mjs    every rendered text run against its real computed background
 #               (7:1, or 4.5:1 for large text), every non-inline target at
 #               44x44, heading order, landmarks, accessible names
@@ -92,6 +95,8 @@ node tests/aaa/focus-selftest.mjs
 node tests/aaa/modes-selftest.mjs
 node tests/aaa/content-first-selftest.mjs
 node tests/aaa/modes.mjs
+node tests/aaa/header-words.mjs
+node tests/aaa/finder.mjs
 
 # The page-walking gates run in AAA_BATCHES groups, each in its own browser.
 # One Chromium held open across every page grows past what a constrained

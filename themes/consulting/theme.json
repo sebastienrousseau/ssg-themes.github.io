@@ -2,7 +2,7 @@
   "name": "consulting",
   "title": "Consulting",
   "display_name": "Consulting",
-  "category": "Portfolio",
+  "category": "business",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,31 @@
   "use_case": "Independent consultant or advisory practice",
   "use_case_fr": "Consultant indépendant ou cabinet de conseil",
   "catalogue_description": "A site for an independent consultant. It names who you help and what they get. Then come fixed-price services, sample proof, a four-step process and one way to book.",
-  "catalogue_description_fr": "Un site pour un consultant indépendant. L’accueil nomme le public et le résultat. Suivent des offres à prix fixe, un exemple de livrable, une méthode en quatre étapes et un seul moyen de réserver."
+  "catalogue_description_fr": "Un site pour un consultant indépendant. L’accueil nomme le public et le résultat. Suivent des offres à prix fixe, un exemple de livrable, une méthode en quatre étapes et un seul moyen de réserver.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Three engagements",
+      "title": "Fixed-scope services",
+      "title_fr": "Missions à périmètre fixe"
+    },
+    {
+      "page": "",
+      "heading": "Judge the work",
+      "title": "Sample proof",
+      "title_fr": "Exemples de travaux"
+    },
+    {
+      "page": "",
+      "heading": "Four steps",
+      "title": "Four-step process",
+      "title_fr": "Démarche en quatre étapes"
+    },
+    {
+      "page": "contact",
+      "title": "Booking page",
+      "title_fr": "Prise de rendez-vous",
+      "heading": "A few details first"
+    }
+  ]
 }

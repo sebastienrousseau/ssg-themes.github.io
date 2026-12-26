@@ -3,7 +3,7 @@
   "display_name": "Generator",
   "version": "0.0.1",
   "license": "MIT",
-  "category": "Developer Tools",
+  "category": "web-apps",
   "description": "Theme for a single-purpose online generator tool: a working passphrase and password generator above the fold, strength in bits, a dice method, privacy notes, preset uses and an FAQ.",
   "author": "SSG Theme Suite",
   "origin": "https://example.com",
@@ -24,5 +24,31 @@
   "use_case": "Single-purpose online generator tool",
   "use_case_fr": "Outil générateur en ligne à usage unique",
   "catalogue_description": "A site for a one-job tool. The working password and passphrase generator comes first, then how it works, privacy notes, presets and answers.",
-  "catalogue_description_fr": "Un site pour un outil à usage unique. Le générateur de mots de passe et de phrases de passe vient d’abord, puis la méthode, la confidentialité, des préréglages et une FAQ."
+  "catalogue_description_fr": "Un site pour un outil à usage unique. Le générateur de mots de passe et de phrases de passe vient d’abord, puis la méthode, la confidentialité, des préréglages et une FAQ.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Fair picks",
+      "title": "How it works",
+      "title_fr": "Fonctionnement"
+    },
+    {
+      "page": "",
+      "heading": "Made here",
+      "title": "Privacy notes",
+      "title_fr": "Confidentialité"
+    },
+    {
+      "page": "",
+      "heading": "Set for the job",
+      "title": "One-click presets",
+      "title_fr": "Préréglages en un clic"
+    },
+    {
+      "page": "",
+      "heading": "Questions and answers",
+      "title": "Questions and answers",
+      "title_fr": "Questions et réponses"
+    }
+  ]
 }

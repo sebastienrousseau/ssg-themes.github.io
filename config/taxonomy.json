@@ -1,0 +1,228 @@
+{
+  "_comment": "SPDX-License-Identifier: Apache-2.0 OR MIT. The gallery's categories and tags; see scripts/taxonomy.py. A category says who a theme is for and is chosen in its theme.json, exactly one each. A tag says what its demo contains and is never typed: a theme has it when a page of the built demo matches the rule. `pages` matches a page's path, `html` its <main>, `page` the whole page, `data` its JSON-LD; `min` is how many matches one page needs, `photos` how many different photographs the whole demo needs. `any` lists rules of which one is enough.",
+  "categories": {
+    "art-design": {
+      "en": "Art and Design",
+      "fr": "Art et design",
+      "for_en": "Creative studios, designers and type foundries.",
+      "for_fr": "Studios de création, designers et fonderies."
+    },
+    "business": {
+      "en": "Business and Services",
+      "fr": "Entreprises et services",
+      "for_en": "Firms and advisers that sell their time and expertise.",
+      "for_fr": "Cabinets et conseils qui vendent leur temps et leur savoir-faire."
+    },
+    "ecommerce": {
+      "en": "E-commerce",
+      "fr": "E-commerce",
+      "for_en": "Shops with a catalogue and a basket.",
+      "for_fr": "Boutiques avec un catalogue et un panier."
+    },
+    "finance": {
+      "en": "Finance",
+      "fr": "Finance",
+      "for_en": "Banks, payment companies and investment firms.",
+      "for_fr": "Banques, sociétés de paiement et fonds d’investissement."
+    },
+    "magazine-blog": {
+      "en": "Magazine and Blog",
+      "fr": "Magazine et blog",
+      "for_en": "Stories, posts and journals, newest first.",
+      "for_fr": "Récits, billets et journaux, du plus récent au plus ancien."
+    },
+    "music": {
+      "en": "Music and Sound",
+      "fr": "Musique et son",
+      "for_en": "Artists, DJs, bands and labels.",
+      "for_fr": "Artistes, DJ, groupes et labels."
+    },
+    "promotional": {
+      "en": "Promotional",
+      "fr": "Promotionnel",
+      "for_en": "Launch and landing pages that sell one product.",
+      "for_fr": "Pages de lancement qui vendent un seul produit."
+    },
+    "science-education": {
+      "en": "Science and Education",
+      "fr": "Sciences et enseignement",
+      "for_en": "Researchers, papers and scientific software.",
+      "for_fr": "Chercheurs, articles et logiciels scientifiques."
+    },
+    "sports": {
+      "en": "Sports",
+      "fr": "Sport",
+      "for_en": "Clubs, coaches and classes.",
+      "for_fr": "Clubs, coachs et cours."
+    },
+    "technology": {
+      "en": "Technology",
+      "fr": "Technologie",
+      "for_en": "Developer tools, open-source projects and their docs.",
+      "for_fr": "Outils pour développeurs, projets open source et leur documentation."
+    },
+    "web-apps": {
+      "en": "Web Apps and Tools",
+      "fr": "Applications web et outils",
+      "for_en": "Screens people work in: dashboards, checkers and generators.",
+      "for_fr": "Des écrans de travail : tableaux de bord, validateurs et générateurs."
+    }
+  },
+  "tags": {
+    "archive": {
+      "en": "Dated archive",
+      "fr": "Archives par date",
+      "pages": "(?:^|/)archive$"
+    },
+    "articles": {
+      "en": "Articles",
+      "fr": "Articles",
+      "data": "\"(?:BlogPosting|Article|ScholarlyArticle|NewsArticle)\""
+    },
+    "calendar": {
+      "en": "Calendar and dates",
+      "fr": "Calendrier et dates",
+      "html": "class=\"[^\"]*\\b(?:calendar|timetable|diary|tour|dates|week)\\b"
+    },
+    "case-studies": {
+      "en": "Case studies",
+      "fr": "Études de cas",
+      "html": "(?i)>[^<]*\\bcase stud(?:y|ies)\\b|class=\"[^\"]*\\bcase(?:-study|s)?\\b"
+    },
+    "changelog": {
+      "en": "Changelog",
+      "fr": "Journal des versions",
+      "pages": "(?:^|/)(?:changelog|release-notes)$"
+    },
+    "charts": {
+      "en": "Charts",
+      "fr": "Graphiques",
+      "html": "class=\"[^\"]*(?:chart|spark|donut|plot|histogram)",
+      "min": 3
+    },
+    "citations": {
+      "en": "Citations",
+      "fr": "Citations de sources",
+      "html": "\\b(?:[Cc]itation|[Cc]ite this|BibTeX|@software|@article)\\b"
+    },
+    "code": {
+      "en": "Code samples",
+      "fr": "Exemples de code",
+      "html": "<pre\\b"
+    },
+    "comparison": {
+      "en": "Comparison table",
+      "fr": "Tableau comparatif",
+      "any": [
+        {
+          "pages": "(?:^|/)(?:compare|[a-z-]+-comparison)$",
+          "html": "<table\\b"
+        },
+        {
+          "html": "(?i)^(?=[\\s\\S]*<table\\b)[\\s\\S]*<(?:h1|h2|h3|caption)\\b[^>]*>[^<]*\\bcompar(?:e|es|ison)\\b"
+        }
+      ]
+    },
+    "contact-form": {
+      "en": "Contact form",
+      "fr": "Formulaire de contact",
+      "pages": "(?:^|/)contact$",
+      "html": "<textarea\\b"
+    },
+    "documentation": {
+      "en": "Documentation",
+      "fr": "Documentation",
+      "pages": "^(?!tags/)(?:.*/)?(?:docs|documentation|reference|getting-started|quickstart|configuration|guide|sdk)$"
+    },
+    "downloads": {
+      "en": "Downloads",
+      "fr": "Téléchargements",
+      "html": "Download (?:for (?:Mac|Windows|Linux)|Font|Opensource)"
+    },
+    "faq": {
+      "en": "FAQ",
+      "fr": "FAQ",
+      "html": "<details(?! class=\"ap-lang)",
+      "min": 3
+    },
+    "filters": {
+      "en": "Filters",
+      "fr": "Filtres",
+      "html": "data-filter|class=\"[^\"]*\\bfilter"
+    },
+    "interactive": {
+      "en": "Interactive tool",
+      "fr": "Outil interactif",
+      "pages": "^$|(?:^|/)(?:playground|workspace|try)$",
+      "html": "<textarea\\b|type=\"range\"|class=\"[^\"]*\\btui-interactive\\b"
+    },
+    "maths": {
+      "en": "Maths",
+      "fr": "Formules mathématiques",
+      "html": "<math\\b"
+    },
+    "music-player": {
+      "en": "Music player",
+      "fr": "Lecteur audio",
+      "html": "class=\"[^\"]*player",
+      "data": "\"Music"
+    },
+    "newsletter": {
+      "en": "Newsletter form",
+      "fr": "Inscription à la newsletter",
+      "pages": "^$",
+      "page": "type=\"email\""
+    },
+    "photography": {
+      "en": "Photography",
+      "fr": "Photographie",
+      "photos": 4
+    },
+    "pricing": {
+      "en": "Pricing",
+      "fr": "Tarifs",
+      "html": "[£$€]\\s?\\d[\\s\\S]{0,160}?(?:a month|per month|/month|one-time)"
+    },
+    "product-pages": {
+      "en": "Product pages",
+      "fr": "Fiches produit",
+      "data": "\"Product\""
+    },
+    "right-to-left": {
+      "en": "Right to left",
+      "fr": "De droite à gauche",
+      "html": "dir=\"rtl\""
+    },
+    "sortable-tables": {
+      "en": "Sortable tables",
+      "fr": "Tableaux triables",
+      "html": "aria-sort|data-sort"
+    },
+    "tabs": {
+      "en": "Tabs",
+      "fr": "Onglets",
+      "html": "role=\"tablist\"|data-tabs"
+    },
+    "team": {
+      "en": "Profiles",
+      "fr": "Portraits",
+      "html": "class=\"[^\"]*\\b(?:avatar|coach|team|person|partner)",
+      "min": 3
+    },
+    "terminal": {
+      "en": "Terminal demo",
+      "fr": "Démo de terminal",
+      "html": "class=\"(?:[^\"]* )?(?!taxonomy)(?:(?:[a-z]+-)?(?:term|terminal)(?:-[a-z]+)?|tui-demo)(?: [^\"]*)?\"|>Terminal<"
+    },
+    "topics": {
+      "en": "Topic pages",
+      "fr": "Pages par sujet",
+      "pages": "(?:^|/)(?:tags|topics)/[^/]+$"
+    },
+    "video": {
+      "en": "Video",
+      "fr": "Vidéo",
+      "html": "<video\\b"
+    }
+  }
+}

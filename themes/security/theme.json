@@ -2,7 +2,7 @@
   "name": "security",
   "title": "Security",
   "display_name": "Security",
-  "category": "Developer Tools",
+  "category": "technology",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,30 @@
   "use_case": "Command approval tool website",
   "use_case_fr": "Site d’un outil d’approbation des commandes",
   "catalogue_description": "A site for a passwordless security tool. It has a hero with the mark, feature cards, in-depth articles, answers and a download button.",
-  "catalogue_description_fr": "Un site pour un outil de sécurité sans mot de passe. Accueil avec le logo, cartes de fonctions, articles de fond, FAQ et bouton de téléchargement."
+  "catalogue_description_fr": "Un site pour un outil de sécurité sans mot de passe. Accueil avec le logo, cartes de fonctions, articles de fond, FAQ et bouton de téléchargement.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Core features",
+      "title": "Feature cards",
+      "title_fr": "Cartes de fonctions"
+    },
+    {
+      "page": "",
+      "heading": "Deep dives",
+      "title": "In-depth articles",
+      "title_fr": "Articles de fond"
+    },
+    {
+      "page": "",
+      "heading": "Ready to drop",
+      "title": "Download call",
+      "title_fr": "Appel au téléchargement"
+    },
+    {
+      "page": "guide",
+      "title": "Setup guide",
+      "title_fr": "Guide d’installation"
+    }
+  ]
 }

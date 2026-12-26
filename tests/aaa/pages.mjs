@@ -45,6 +45,10 @@ function walk(dir, out = []) {
   return out;
 }
 
+/* The gallery's own pages: its home and 404 in each language, and the page
+ * of every theme. The rest of public/ is the demos, and redirect stubs. */
+export const inGallery = (path) => /^\/(fr\/)?(404\.html|themes\/[^/]+\/)?$/.test(path);
+
 export const PAGES = (() => {
   if (!existsSync(ROOT)) throw new Error(`${ROOT}/ is missing - run "make build" first`);
   const pages = walk(ROOT).sort();

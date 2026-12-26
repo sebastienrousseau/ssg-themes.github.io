@@ -1,0 +1,1611 @@
+{
+ "academic": {
+  "colours": [
+   "#ffffff",
+   "#1d1d1f",
+   "#0043a5",
+   "#7cc0ff",
+   "#6ee7b7"
+  ],
+  "elements": [
+   "#Small tools for careful",
+   "#Latest articles",
+   "papers#",
+   "speaking#",
+   "playlists#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "eaa64b5e",
+    "1200": "4f871f68"
+   },
+   "element-2": {
+    "600": "a615b223",
+    "1200": "efd2590c"
+   },
+   "element-3": {
+    "600": "84d6f46b",
+    "1200": "a1527bc6"
+   },
+   "element-4": {
+    "600": "08367dd2",
+    "1200": "118e9110"
+   },
+   "element-5": {
+    "600": "c8837af4",
+    "1200": "e2d97100"
+   },
+   "phone-dark": {
+    "390": "b33c002d",
+    "780": "8c6c25c0"
+   },
+   "phone": {
+    "390": "1565c77e",
+    "780": "137ec8fe"
+   },
+   "screen-dark": {
+    "800": "89c24d22",
+    "1440": "e7b9068d",
+    "2400": "74b27338"
+   },
+   "screen": {
+    "800": "c502d751",
+    "1440": "589bd09e",
+    "2400": "3937419f"
+   }
+  }
+ },
+ "accounting": {
+  "colours": [
+   "#ffffff",
+   "#3a3d45",
+   "#1f3db0",
+   "#12805a",
+   "#eaeefc"
+  ],
+  "elements": [
+   "#We watch the calendar",
+   "#Everything a small business",
+   "pricing#Monthly packages",
+   "advisory#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "1824adfa",
+    "1200": "41e3b44c"
+   },
+   "element-2": {
+    "600": "bbe0485a",
+    "1200": "03a3de83"
+   },
+   "element-3": {
+    "600": "7b20ad0a",
+    "1200": "7f69006a"
+   },
+   "element-4": {
+    "600": "e63e2661",
+    "1200": "7f17c7d0"
+   },
+   "phone-dark": {
+    "390": "dd61eb8b",
+    "780": "510f0cb0"
+   },
+   "phone": {
+    "390": "78886f14",
+    "780": "f2cac1b1"
+   },
+   "screen-dark": {
+    "800": "69f5261e",
+    "1440": "3cf22ee8",
+    "2400": "bd3a30e8"
+   },
+   "screen": {
+    "800": "694fa7b8",
+    "1440": "fb44b695",
+    "2400": "73d919d3"
+   }
+  }
+ },
+ "advisor": {
+  "colours": [
+   "#f3f2eb",
+   "#101813",
+   "#064f77",
+   "#073e34",
+   "#062c26"
+  ],
+  "elements": [
+   "#Advice shaped around",
+   "#A record designed",
+   "#Clarity before capital",
+   "#A relationship with names"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "afbdb67d",
+    "1200": "589a646f"
+   },
+   "element-2": {
+    "600": "f058d1dd",
+    "1200": "a7c96b2e"
+   },
+   "element-3": {
+    "600": "95e9024d",
+    "1200": "42e09d08"
+   },
+   "element-4": {
+    "600": "8fe6dbaf",
+    "1200": "5d3f79e8"
+   },
+   "phone-dark": {
+    "390": "dd2a1e63",
+    "780": "0a959bba"
+   },
+   "phone": {
+    "390": "51be3ca3",
+    "780": "4cb9efc2"
+   },
+   "screen-dark": {
+    "800": "d5088079",
+    "1440": "f6d821e1",
+    "2400": "3095fb81"
+   },
+   "screen": {
+    "800": "c6c2265d",
+    "1440": "8efeeac1",
+    "2400": "048c977b"
+   }
+  }
+ },
+ "ai": {
+  "colours": [
+   "#ffffff",
+   "#111827",
+   "#343bb4",
+   "#d5caff",
+   "#374151"
+  ],
+  "elements": [
+   "#Try the sample assistant",
+   "getting-started#",
+   "faq#",
+   "configuration#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "b32f201c",
+    "1200": "2f3a89da"
+   },
+   "element-2": {
+    "600": "de302e65",
+    "1200": "e1ab3380"
+   },
+   "element-3": {
+    "600": "3e620c3a",
+    "1200": "52af755c"
+   },
+   "element-4": {
+    "600": "c0fcf2c0",
+    "1200": "397e1846"
+   },
+   "phone-dark": {
+    "390": "4d7cf2e5",
+    "780": "4e40549f"
+   },
+   "phone": {
+    "390": "16ce0d57",
+    "780": "0c4ca0ea"
+   },
+   "screen-dark": {
+    "800": "1ab7971b",
+    "1440": "e83952ed",
+    "2400": "adc3ead7"
+   },
+   "screen": {
+    "800": "95432a23",
+    "1440": "26770ba4",
+    "2400": "daf1338b"
+   }
+  }
+ },
+ "app": {
+  "colours": [
+   "#f5f5f7",
+   "#1d1d1f",
+   "#8a1650",
+   "#3a3a3d",
+   "#e3e3e8"
+  ],
+  "elements": [
+   "#Point at it",
+   "#And the small things",
+   "#Try it for 14 days",
+   "#Download App",
+   "release-notes#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "17d692db",
+    "1200": "29fb6ffd"
+   },
+   "element-2": {
+    "600": "9097e2d9",
+    "1200": "8a747330"
+   },
+   "element-3": {
+    "600": "ac0ee9f4",
+    "1200": "a66dc96a"
+   },
+   "element-4": {
+    "600": "106b14a6",
+    "1200": "b83c8da0"
+   },
+   "element-5": {
+    "600": "464b6514",
+    "1200": "4e5abecb"
+   },
+   "phone-dark": {
+    "390": "9533c2f8",
+    "780": "838e0789"
+   },
+   "phone": {
+    "390": "a2119037",
+    "780": "8d7791cf"
+   },
+   "screen-dark": {
+    "800": "c1f6f87e",
+    "1440": "9ca283e8",
+    "2400": "bdb39c9d"
+   },
+   "screen": {
+    "800": "6ebcd5ad",
+    "1440": "ecfd5a98",
+    "2400": "516985e3"
+   }
+  }
+ },
+ "audio": {
+  "colours": [
+   "#f6f1ea",
+   "#151011",
+   "#ffa35a",
+   "#8a1c16",
+   "#3a2f30"
+  ],
+  "elements": [
+   "#Night Signal",
+   "#Live dates",
+   "#More releases",
+   "#Hear it first",
+   "press#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "e2efabaa",
+    "1200": "7432b018"
+   },
+   "element-2": {
+    "600": "c98f915c",
+    "1200": "83ad68d3"
+   },
+   "element-3": {
+    "600": "d51c24a0",
+    "1200": "a55833f5"
+   },
+   "element-4": {
+    "600": "cac096cd",
+    "1200": "cc47905d"
+   },
+   "element-5": {
+    "600": "57799696",
+    "1200": "b47435a5"
+   },
+   "phone-dark": {
+    "390": "f3d308bd",
+    "780": "25049a5c"
+   },
+   "phone": {
+    "390": "f3d308bd",
+    "780": "25049a5c"
+   },
+   "screen-dark": {
+    "800": "feb3b56a",
+    "1440": "cf7be2c0",
+    "2400": "79ae5a3d"
+   },
+   "screen": {
+    "800": "feb3b56a",
+    "1440": "cf7be2c0",
+    "2400": "79ae5a3d"
+   }
+  }
+ },
+ "banking": {
+  "colours": [
+   "#ffffff",
+   "#1d1d1f",
+   "#684d00",
+   "#0a5566",
+   "#3a3a3c"
+  ],
+  "elements": [
+   "#Built for the people",
+   "#Questions about Banking",
+   "try#",
+   "about#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "4d0c1ff9",
+    "1200": "fd998388"
+   },
+   "element-2": {
+    "600": "5c41d4ea",
+    "1200": "5afa04dc"
+   },
+   "element-3": {
+    "600": "d81cf5af",
+    "1200": "d2ad1a3b"
+   },
+   "element-4": {
+    "600": "0a914f85",
+    "1200": "9f0dacce"
+   },
+   "phone-dark": {
+    "390": "a21b62d9",
+    "780": "13633b37"
+   },
+   "phone": {
+    "390": "952eefcc",
+    "780": "fea05bfb"
+   },
+   "screen-dark": {
+    "800": "f56e4d75",
+    "1440": "66e90f19",
+    "2400": "6934f0f8"
+   },
+   "screen": {
+    "800": "93807e06",
+    "1440": "7faad966",
+    "2400": "a3576fde"
+   }
+  }
+ },
+ "blog": {
+  "colours": [
+   "#f5f6f8",
+   "#12141a",
+   "#3b3ba8",
+   "#2b2f38",
+   "#3f4552"
+  ],
+  "elements": [
+   "#Featured story",
+   "#Browse by topic",
+   "posts/give-photographs-room#",
+   "authors/nora-lindqvist#",
+   "archive#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "28d29dba",
+    "1200": "b67602aa"
+   },
+   "element-2": {
+    "600": "4206076a",
+    "1200": "3881dccb"
+   },
+   "element-3": {
+    "600": "f596ea69",
+    "1200": "5658fab7"
+   },
+   "element-4": {
+    "600": "cebdd2a1",
+    "1200": "a5c353dd"
+   },
+   "element-5": {
+    "600": "e2527025",
+    "1200": "9c7f8632"
+   },
+   "phone-dark": {
+    "390": "1e3cf277",
+    "780": "565f4e64"
+   },
+   "phone": {
+    "390": "4481d9a0",
+    "780": "50111c25"
+   },
+   "screen-dark": {
+    "800": "9b406815",
+    "1440": "14e5e4f9",
+    "2400": "0c8eb785"
+   },
+   "screen": {
+    "800": "5e6690a7",
+    "1440": "58234139",
+    "2400": "a464637c"
+   }
+  }
+ },
+ "cli": {
+  "colours": [
+   "#f7f7fc",
+   "#1a1a2e",
+   "#4b2bbf",
+   "#b69cff",
+   "#56d364"
+  ],
+  "elements": [
+   "#Five verbs",
+   "#Refuses before it deletes",
+   "#Runs where you work",
+   "compare#",
+   "getting-started#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "4787e9ab",
+    "1200": "fed5792e"
+   },
+   "element-2": {
+    "600": "aa419d76",
+    "1200": "8b6f9b5e"
+   },
+   "element-3": {
+    "600": "441e1b80",
+    "1200": "627e5c08"
+   },
+   "element-4": {
+    "600": "84137b45",
+    "1200": "66a80f7c"
+   },
+   "element-5": {
+    "600": "6624d1e1",
+    "1200": "5833ed7f"
+   },
+   "phone-dark": {
+    "390": "09899811",
+    "780": "e45bf5af"
+   },
+   "phone": {
+    "390": "537d3c5e",
+    "780": "9b7fab9c"
+   },
+   "screen-dark": {
+    "800": "bde5aff6",
+    "1440": "539cff41",
+    "2400": "7c241b75"
+   },
+   "screen": {
+    "800": "90bb6a70",
+    "1440": "626db314",
+    "2400": "19b39fb7"
+   }
+  }
+ },
+ "club": {
+  "colours": [
+   "#ffffff",
+   "#0a1224",
+   "#1a37a3",
+   "#ff7a3d",
+   "#000000"
+  ],
+  "elements": [
+   "#Pick your sport",
+   "#Something on every day",
+   "#One fee, every sport",
+   "#Run by the people",
+   "boxing#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "9e10ee93",
+    "1200": "14dd2008"
+   },
+   "element-2": {
+    "600": "5e555527",
+    "1200": "695363a1"
+   },
+   "element-3": {
+    "600": "e1a9b4fc",
+    "1200": "34b01c17"
+   },
+   "element-4": {
+    "600": "9053a8bc",
+    "1200": "064aa8c8"
+   },
+   "element-5": {
+    "600": "596fe592",
+    "1200": "e66a9ab9"
+   },
+   "phone-dark": {
+    "390": "1afed58f",
+    "780": "4492a8cd"
+   },
+   "phone": {
+    "390": "a2245c15",
+    "780": "dedf37d8"
+   },
+   "screen-dark": {
+    "800": "bb60e5b0",
+    "1440": "bd360ccd",
+    "2400": "1e45d0cf"
+   },
+   "screen": {
+    "800": "44eba5d2",
+    "1440": "7603b685",
+    "2400": "720a2174"
+   }
+  }
+ },
+ "consulting": {
+  "colours": [
+   "#fbfbfd",
+   "#3a3a3d",
+   "#00458f",
+   "#1d1d1f",
+   "#505056"
+  ],
+  "elements": [
+   "#Three engagements",
+   "#Judge the work",
+   "#Four steps",
+   "contact#A few details first"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "cc6d76a1",
+    "1200": "47f592e6"
+   },
+   "element-2": {
+    "600": "67c15842",
+    "1200": "585ca75e"
+   },
+   "element-3": {
+    "600": "a7fb8729",
+    "1200": "8c53e2e2"
+   },
+   "element-4": {
+    "600": "74b8cdc9",
+    "1200": "08c44e8a"
+   },
+   "phone-dark": {
+    "390": "48b00058",
+    "780": "b8dda319"
+   },
+   "phone": {
+    "390": "ef4492b5",
+    "780": "b41da068"
+   },
+   "screen-dark": {
+    "800": "41bf2472",
+    "1440": "91aef0dd",
+    "2400": "73c75d1c"
+   },
+   "screen": {
+    "800": "5ff7eea0",
+    "1440": "73c7ac1d",
+    "2400": "defbe43c"
+   }
+  }
+ },
+ "dashboard": {
+  "colours": [
+   "#f5f5f7",
+   "#1d1d1f",
+   "#3b2fb8",
+   "#7a1420",
+   "#221a7a"
+  ],
+  "elements": [
+   "#Agents, servers",
+   "#Tool calls per day",
+   "findings#",
+   "servers#",
+   "settings#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "de296300",
+    "1200": "1e32a10b"
+   },
+   "element-2": {
+    "600": "aadb8ddc",
+    "1200": "b858ad07"
+   },
+   "element-3": {
+    "600": "5d871e1a",
+    "1200": "24ca348c"
+   },
+   "element-4": {
+    "600": "a73bf864",
+    "1200": "1e0b8141"
+   },
+   "element-5": {
+    "600": "3bc6787a",
+    "1200": "8c6a36c9"
+   },
+   "phone-dark": {
+    "390": "0a3eba0b",
+    "780": "e3c8fe7d"
+   },
+   "phone": {
+    "390": "70df9eaa",
+    "780": "0f25618c"
+   },
+   "screen-dark": {
+    "800": "4d1f5a9d",
+    "1440": "dcf955f9",
+    "2400": "f825f0b5"
+   },
+   "screen": {
+    "800": "8d3e3f08",
+    "1440": "3b92909b",
+    "2400": "4bd4c12c"
+   }
+  }
+ },
+ "data": {
+  "colours": [
+   "#ffffff",
+   "#14161c",
+   "#1f3db0",
+   "#12805a",
+   "#eaeefc"
+  ],
+  "elements": [
+   "#Records without a contact",
+   "#Whichever side",
+   "workspace#",
+   "playground#Generate a record"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "d6a6e3f2",
+    "1200": "d068c509"
+   },
+   "element-2": {
+    "600": "567ed6d6",
+    "1200": "16f33da6"
+   },
+   "element-3": {
+    "600": "4f3394dc",
+    "1200": "81bd56e0"
+   },
+   "element-4": {
+    "600": "2bfce678",
+    "1200": "08536587"
+   },
+   "phone-dark": {
+    "390": "b745062c",
+    "780": "cc9883b0"
+   },
+   "phone": {
+    "390": "1703fa6b",
+    "780": "e0cc2a49"
+   },
+   "screen-dark": {
+    "800": "53112c51",
+    "1440": "16b118ed",
+    "2400": "2f135b7b"
+   },
+   "screen": {
+    "800": "afd2b2c4",
+    "1440": "35b696d0",
+    "2400": "9ca1855f"
+   }
+  }
+ },
+ "docs": {
+  "colours": [
+   "#f5f5f7",
+   "#1d1d1f",
+   "#4a2fbd",
+   "#3a3a3c",
+   "#48484a"
+  ],
+  "elements": [
+   "#Start where your question",
+   "#Ask in plain words",
+   "reference#",
+   "quickstart#",
+   "changelog#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "2c04cf08",
+    "1200": "92bbf264"
+   },
+   "element-2": {
+    "600": "7ab153d8",
+    "1200": "2bd99c6e"
+   },
+   "element-3": {
+    "600": "83e32d1c",
+    "1200": "493b7d53"
+   },
+   "element-4": {
+    "600": "8612f0a3",
+    "1200": "06d56de3"
+   },
+   "element-5": {
+    "600": "347f9a9e",
+    "1200": "e7c390af"
+   },
+   "phone-dark": {
+    "390": "d72f8071",
+    "780": "0e6278b3"
+   },
+   "phone": {
+    "390": "7f8190a1",
+    "780": "a67cc62a"
+   },
+   "screen-dark": {
+    "800": "9d0874d5",
+    "1440": "498cd42c",
+    "2400": "e7f7fc57"
+   },
+   "screen": {
+    "800": "e7b43192",
+    "1440": "601f9cdb",
+    "2400": "fcbd9d26"
+   }
+  }
+ },
+ "ecommerce": {
+  "colours": [
+   "#fbfaf8",
+   "#3a3632",
+   "#1d1c1a",
+   "#24432f",
+   "#e2ebe4"
+  ],
+  "elements": [
+   "#Six pieces",
+   "#Will it fit?",
+   "shop#",
+   "shop/fenwick-lounge-chair#",
+   "materials-and-care#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "a9094725",
+    "1200": "4120ecc9"
+   },
+   "element-2": {
+    "600": "2cb4b4c2",
+    "1200": "0d23a7cd"
+   },
+   "element-3": {
+    "600": "405a95a3",
+    "1200": "7d225659"
+   },
+   "element-4": {
+    "600": "87bfbad9",
+    "1200": "a8a648c1"
+   },
+   "element-5": {
+    "600": "ec6fd0be",
+    "1200": "d122831a"
+   },
+   "phone-dark": {
+    "390": "313b8211",
+    "780": "f97d2e63"
+   },
+   "phone": {
+    "390": "26317a9d",
+    "780": "99c274d5"
+   },
+   "screen-dark": {
+    "800": "51a73022",
+    "1440": "814fc0cf",
+    "2400": "8a39ad86"
+   },
+   "screen": {
+    "800": "a55fcd4b",
+    "1440": "027562c9",
+    "2400": "682eb6a3"
+   }
+  }
+ },
+ "font": {
+  "colours": [
+   "#f8fafc",
+   "#0f172a",
+   "#1e40af",
+   "#93c5fd",
+   "#702c00"
+  ],
+  "elements": [
+   "#Styles",
+   "#Use the web fonts",
+   "hebrew#Hebrew styles"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "ad3d115d",
+    "1200": "bffcee58"
+   },
+   "element-2": {
+    "600": "791bb130",
+    "1200": "17142676"
+   },
+   "element-3": {
+    "600": "a093c533",
+    "1200": "15d87ae0"
+   },
+   "phone-dark": {
+    "390": "0a6551e3",
+    "780": "08605b8c"
+   },
+   "phone": {
+    "390": "2275fc2c",
+    "780": "eb7c103b"
+   },
+   "screen-dark": {
+    "800": "91c60625",
+    "1440": "b05ca712",
+    "2400": "340f7cac"
+   },
+   "screen": {
+    "800": "5044efc0",
+    "1440": "7deea29e",
+    "2400": "5361a664"
+   }
+  }
+ },
+ "generator": {
+  "colours": [
+   "#fbfbfd",
+   "#424245",
+   "#004a9e",
+   "#8ec3ff",
+   "#ffb77a"
+  ],
+  "elements": [
+   "#Fair picks",
+   "#Made here",
+   "#Set for the job",
+   "#Questions and answers"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "150f675d",
+    "1200": "40d8863c"
+   },
+   "element-2": {
+    "600": "9df849c6",
+    "1200": "931cd58e"
+   },
+   "element-3": {
+    "600": "3205e4ad",
+    "1200": "6aecbd62"
+   },
+   "element-4": {
+    "600": "e73bed3c",
+    "1200": "8d3aef36"
+   },
+   "phone-dark": {
+    "390": "4be00d88",
+    "780": "39f7c9ce"
+   },
+   "phone": {
+    "390": "9a94f413",
+    "780": "194957fe"
+   },
+   "screen-dark": {
+    "800": "1c8b1ae2",
+    "1440": "5a854e6d",
+    "2400": "e8019178"
+   },
+   "screen": {
+    "800": "0fd6dd85",
+    "1440": "0a70e5ed",
+    "2400": "04544ce4"
+   }
+  }
+ },
+ "ide": {
+  "colours": [
+   "#f3f4f6",
+   "#1f2937",
+   "#1641bd",
+   "#d0b3ff",
+   "#7ee2a8"
+  ],
+  "elements": [
+   "#From first idea",
+   "#Free to start",
+   "#Download IDE",
+   "docs#",
+   "changelog#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "fafb30f4",
+    "1200": "4443c1e9"
+   },
+   "element-2": {
+    "600": "eefdc43c",
+    "1200": "8b8b30b5"
+   },
+   "element-3": {
+    "600": "05ef2ed1",
+    "1200": "af8acef4"
+   },
+   "element-4": {
+    "600": "8c7ef1d6",
+    "1200": "4ed5b075"
+   },
+   "element-5": {
+    "600": "1043908f",
+    "1200": "5daef780"
+   },
+   "phone-dark": {
+    "390": "73849788",
+    "780": "ec4dadf2"
+   },
+   "phone": {
+    "390": "592b09c9",
+    "780": "f94bbc78"
+   },
+   "screen-dark": {
+    "800": "b3873ff3",
+    "1440": "c175ca56",
+    "2400": "2abb53b0"
+   },
+   "screen": {
+    "800": "e05a2d77",
+    "1440": "e88b9a6c",
+    "2400": "af263e25"
+   }
+  }
+ },
+ "investment": {
+  "colours": [
+   "#f7f4ec",
+   "#26334a",
+   "#e2c27e",
+   "#5c4110",
+   "#0c2343"
+  ],
+  "elements": [
+   "#What we look for",
+   "#Companies we have backed",
+   "#The people you will",
+   "#Start a conversation"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "3fb95f5f",
+    "1200": "10e1482b"
+   },
+   "element-2": {
+    "600": "9e514301",
+    "1200": "e720217f"
+   },
+   "element-3": {
+    "600": "9d3e14f2",
+    "1200": "07103ee5"
+   },
+   "element-4": {
+    "600": "a32ae7c1",
+    "1200": "6f95d96e"
+   },
+   "phone-dark": {
+    "390": "659cd646",
+    "780": "40c32b05"
+   },
+   "phone": {
+    "390": "5bf0710f",
+    "780": "47311646"
+   },
+   "screen-dark": {
+    "800": "21c884c8",
+    "1440": "91d55fca",
+    "2400": "206fd672"
+   },
+   "screen": {
+    "800": "c4219f80",
+    "1440": "19b9aeb5",
+    "2400": "88a928c0"
+   }
+  }
+ },
+ "opensource": {
+  "colours": [
+   "#f0eee9",
+   "#3a3936",
+   "#ff5a1f",
+   "#7f2805",
+   "#ffa683"
+  ],
+  "elements": [
+   "#From source to a signed",
+   "#One engine",
+   "#Download Opensource",
+   "#Built in the open",
+   "documentation#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "9c6937f1",
+    "1200": "a7425bd2"
+   },
+   "element-2": {
+    "600": "2bfab35d",
+    "1200": "453de56a"
+   },
+   "element-3": {
+    "600": "95155013",
+    "1200": "bb88bbbe"
+   },
+   "element-4": {
+    "600": "ee48beb6",
+    "1200": "26b6c096"
+   },
+   "element-5": {
+    "600": "258f4aa8",
+    "1200": "3d5eaede"
+   },
+   "phone-dark": {
+    "390": "61554313",
+    "780": "ed5c2a0e"
+   },
+   "phone": {
+    "390": "61554313",
+    "780": "ed5c2a0e"
+   },
+   "screen-dark": {
+    "800": "46946c67",
+    "1440": "f8d5f257",
+    "2400": "813f124e"
+   },
+   "screen": {
+    "800": "16f73e7f",
+    "1440": "a7469360",
+    "2400": "849fd131"
+   }
+  }
+ },
+ "payments": {
+  "colours": [
+   "#ffffff",
+   "#282c33",
+   "#db0011",
+   "#99000c",
+   "#7ee2a8"
+  ],
+  "elements": [
+   "#One network",
+   "#One connection",
+   "#Send a payment in one call",
+   "#What changes next",
+   "tracking#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "08bfca9a",
+    "1200": "a22a8dcb"
+   },
+   "element-2": {
+    "600": "2fda4b4d",
+    "1200": "1cf27d46"
+   },
+   "element-3": {
+    "600": "cfed9fa6",
+    "1200": "5dddee09"
+   },
+   "element-4": {
+    "600": "ee12846b",
+    "1200": "a7482870"
+   },
+   "element-5": {
+    "600": "03b53012",
+    "1200": "6039fdfb"
+   },
+   "phone-dark": {
+    "390": "00db25e0",
+    "780": "9d6da8b2"
+   },
+   "phone": {
+    "390": "223a0671",
+    "780": "e8af93a0"
+   },
+   "screen-dark": {
+    "800": "83af11c0",
+    "1440": "6501c3a6",
+    "2400": "64ba884b"
+   },
+   "screen": {
+    "800": "c6cc0c3c",
+    "1440": "ac4fd026",
+    "2400": "048045c8"
+   }
+  }
+ },
+ "planner": {
+  "colours": [
+   "#fbfaf7",
+   "#16161a",
+   "#5b3413",
+   "#414141"
+  ],
+  "elements": [
+   "#Begin with one small task",
+   "#A little space",
+   "archive#",
+   "2026-01-12#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "c59eafeb",
+    "1200": "4d43b68e"
+   },
+   "element-2": {
+    "600": "6affaeed",
+    "1200": "4b73632a"
+   },
+   "element-3": {
+    "600": "341d5ec5",
+    "1200": "6146a23e"
+   },
+   "element-4": {
+    "600": "cc79a3ce",
+    "1200": "2e0b0b4c"
+   },
+   "phone-dark": {
+    "390": "b4dea3e1",
+    "780": "16fb1fa6"
+   },
+   "phone": {
+    "390": "5b995b6f",
+    "780": "c32e3e57"
+   },
+   "screen-dark": {
+    "800": "8bd2d221",
+    "1440": "b10ed450",
+    "2400": "935ca0a5"
+   },
+   "screen": {
+    "800": "335c46a0",
+    "1440": "16883c5b",
+    "2400": "3ce9bf4b"
+   }
+  }
+ },
+ "platform": {
+  "colours": [
+   "#f5f7fb",
+   "#111a33",
+   "#214186",
+   "#c0d83e",
+   "#27335a"
+  ],
+  "elements": [
+   "#One question",
+   "#Four components",
+   "#Held to the standard",
+   "product#",
+   "sdk#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "50ea3dfc",
+    "1200": "5b14bb49"
+   },
+   "element-2": {
+    "600": "456ff0fd",
+    "1200": "99dba849"
+   },
+   "element-3": {
+    "600": "9131e582",
+    "1200": "c6645353"
+   },
+   "element-4": {
+    "600": "89c88245",
+    "1200": "95847a7b"
+   },
+   "element-5": {
+    "600": "10ff1970",
+    "1200": "1446e0b9"
+   },
+   "phone-dark": {
+    "390": "c94bde98",
+    "780": "7ca177a7"
+   },
+   "phone": {
+    "390": "5f7896b2",
+    "780": "751f81d9"
+   },
+   "screen-dark": {
+    "800": "81420c45",
+    "1440": "7c945d8d",
+    "2400": "4c0c5c60"
+   },
+   "screen": {
+    "800": "640499ae",
+    "1440": "dc317248",
+    "2400": "388aa0be"
+   }
+  }
+ },
+ "portfolio": {
+  "colours": [
+   "#f7f2e8",
+   "#14110d",
+   "#4a1424",
+   "#c89721",
+   "#5c4108"
+  ],
+  "elements": [
+   "#Built loud",
+   "#Context before decoration",
+   "#Taste gets attention",
+   "#Have a useful problem",
+   "about#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "d4c9ba1a",
+    "1200": "c61b5c00"
+   },
+   "element-2": {
+    "600": "e67e1c07",
+    "1200": "cf95282f"
+   },
+   "element-3": {
+    "600": "2321d572",
+    "1200": "6e06b4e5"
+   },
+   "element-4": {
+    "600": "4b5c40e6",
+    "1200": "13873474"
+   },
+   "element-5": {
+    "600": "fdc24944",
+    "1200": "0f2e2319"
+   },
+   "phone-dark": {
+    "390": "5607c151",
+    "780": "57c009e7"
+   },
+   "phone": {
+    "390": "d0d245ad",
+    "780": "9cd4b7b1"
+   },
+   "screen-dark": {
+    "800": "de398a23",
+    "1440": "c50fba1e",
+    "2400": "d2cd71d0"
+   },
+   "screen": {
+    "800": "88a1c033",
+    "1440": "037b407b",
+    "2400": "27703ef6"
+   }
+  }
+ },
+ "product": {
+  "colours": [
+   "#f5f5f7",
+   "#1d1d1f",
+   "#0047a3",
+   "#b5400f",
+   "#3f5d3a"
+  ],
+  "elements": [
+   "#The specs, and what",
+   "#Pick your finish",
+   "#Which Product is right",
+   "compare#",
+   "buy#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "2532aa04",
+    "1200": "06405904"
+   },
+   "element-2": {
+    "600": "3775a639",
+    "1200": "d1caa82f"
+   },
+   "element-3": {
+    "600": "2f77234e",
+    "1200": "a1ef5199"
+   },
+   "element-4": {
+    "600": "a99de7b0",
+    "1200": "6b804bd1"
+   },
+   "element-5": {
+    "600": "0d211f80",
+    "1200": "2b10ad7f"
+   },
+   "phone-dark": {
+    "390": "cbc121b0",
+    "780": "840f84e6"
+   },
+   "phone": {
+    "390": "3fde9d98",
+    "780": "705014b9"
+   },
+   "screen-dark": {
+    "800": "16679e24",
+    "1440": "e0a8d5be",
+    "2400": "ed4c9c9a"
+   },
+   "screen": {
+    "800": "a40efed5",
+    "1440": "b9856117",
+    "2400": "6f36bf24"
+   }
+  }
+ },
+ "research": {
+  "colours": [
+   "#f8faff",
+   "#0b1f4d",
+   "#133d8c",
+   "#f2b86b",
+   "#d9e6ff"
+  ],
+  "elements": [
+   "#Recent writing",
+   "#What makes it a reading",
+   "articles#",
+   "papers#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "2fc34db6",
+    "1200": "ff3892b5"
+   },
+   "element-2": {
+    "600": "5b649ca4",
+    "1200": "5401e7af"
+   },
+   "element-3": {
+    "600": "fc861e2d",
+    "1200": "dfe3b55d"
+   },
+   "element-4": {
+    "600": "57b3a23a",
+    "1200": "a92b4199"
+   },
+   "phone-dark": {
+    "390": "229c5616",
+    "780": "51d67ea4"
+   },
+   "phone": {
+    "390": "360acbce",
+    "780": "92126020"
+   },
+   "screen-dark": {
+    "800": "f37c0744",
+    "1440": "0f0bf96d",
+    "2400": "f544dd10"
+   },
+   "screen": {
+    "800": "675dcd94",
+    "1440": "f4719411",
+    "2400": "53bd703e"
+   }
+  }
+ },
+ "saas": {
+  "colours": [
+   "#ffffff",
+   "#16121f",
+   "#5b21b6",
+   "#494063",
+   "#2c2540"
+  ],
+  "elements": [
+   "#One workspace",
+   "#What you get",
+   "pricing#",
+   "solutions#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "8249a209",
+    "1200": "d9f94417"
+   },
+   "element-2": {
+    "600": "2bc36405",
+    "1200": "c6a76da7"
+   },
+   "element-3": {
+    "600": "5bc55bef",
+    "1200": "42fcb0e4"
+   },
+   "element-4": {
+    "600": "7de0ebd9",
+    "1200": "9dbdfef7"
+   },
+   "phone-dark": {
+    "390": "e59e420f",
+    "780": "c59e92d7"
+   },
+   "phone": {
+    "390": "d138e1b3",
+    "780": "d4723941"
+   },
+   "screen-dark": {
+    "800": "75623b64",
+    "1440": "7df09dfd",
+    "2400": "2bcebe47"
+   },
+   "screen": {
+    "800": "52878bfe",
+    "1440": "04839f23",
+    "2400": "0a363615"
+   }
+  }
+ },
+ "science": {
+  "colours": [
+   "#f7f5ef",
+   "#16191d",
+   "#0a5560",
+   "#8a1f5c",
+   "#6e4300"
+  ],
+  "elements": [
+   "#The maths, written",
+   "#Timings that show",
+   "#Worked examples",
+   "#Cite the version",
+   "methods#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "930fe68d",
+    "1200": "7009aa5f"
+   },
+   "element-2": {
+    "600": "8d5f6178",
+    "1200": "86367125"
+   },
+   "element-3": {
+    "600": "3ea4fa7f",
+    "1200": "52bc367d"
+   },
+   "element-4": {
+    "600": "ff7d924b",
+    "1200": "8a243a85"
+   },
+   "element-5": {
+    "600": "60237416",
+    "1200": "bf9fd80d"
+   },
+   "phone-dark": {
+    "390": "cd0bebbd",
+    "780": "16748671"
+   },
+   "phone": {
+    "390": "71702caf",
+    "780": "cd393bb4"
+   },
+   "screen-dark": {
+    "800": "9c2b31bc",
+    "1440": "650f0c75",
+    "2400": "8763480f"
+   },
+   "screen": {
+    "800": "399cee98",
+    "1440": "6bebb6f1",
+    "2400": "de8a64b0"
+   }
+  }
+ },
+ "security": {
+  "colours": [
+   "#ffffff",
+   "#4a4a52",
+   "#0d0d11",
+   "#4d5600",
+   "#f0f2e0"
+  ],
+  "elements": [
+   "#Core features",
+   "#Deep dives",
+   "#Ready to drop",
+   "guide#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "8ad0bb0f",
+    "1200": "b0fcc41d"
+   },
+   "element-2": {
+    "600": "d5c6e064",
+    "1200": "4b2464dd"
+   },
+   "element-3": {
+    "600": "55988fc9",
+    "1200": "84472308"
+   },
+   "element-4": {
+    "600": "a36bb40d",
+    "1200": "0e802088"
+   },
+   "phone-dark": {
+    "390": "28d51860",
+    "780": "b8287296"
+   },
+   "phone": {
+    "390": "6480d696",
+    "780": "7389b9ca"
+   },
+   "screen-dark": {
+    "800": "0539cebe",
+    "1440": "644023da",
+    "2400": "60c55f46"
+   },
+   "screen": {
+    "800": "bd6598da",
+    "1440": "87ffe39c",
+    "2400": "d9f61d89"
+   }
+  }
+ },
+ "specification": {
+  "colours": [
+   "#f8f5ef",
+   "#161821",
+   "#8f250c",
+   "#ff9e80",
+   "#fa6238"
+  ],
+  "elements": [
+   "#One parser for every",
+   "#One pass from raw",
+   "#Add the library",
+   "formats#",
+   "reference#"
+  ],
+  "pictures": {
+   "element-1": {
+    "600": "de12c24c",
+    "1200": "2a7287e7"
+   },
+   "element-2": {
+    "600": "2e143f3d",
+    "1200": "d087ae05"
+   },
+   "element-3": {
+    "600": "3f50e8dc",
+    "1200": "12074cff"
+   },
+   "element-4": {
+    "600": "55f8133c",
+    "1200": "4e7d1d5a"
+   },
+   "element-5": {
+    "600": "6d6673d2",
+    "1200": "994be4b5"
+   },
+   "phone-dark": {
+    "390": "d69f5cb1",
+    "780": "91ccad62"
+   },
+   "phone": {
+    "390": "55707e52",
+    "780": "ae5d6052"
+   },
+   "screen-dark": {
+    "800": "75db1ee7",
+    "1440": "30fe9303",
+    "2400": "11cdacff"
+   },
+   "screen": {
+    "800": "4996b32f",
+    "1440": "ad2bc1b8",
+    "2400": "c49854e8"
+   }
+  }
+ }
+}

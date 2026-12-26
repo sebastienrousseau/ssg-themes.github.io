@@ -1,7 +1,7 @@
 {
   "name": "ide",
   "title": "IDE",
-  "category": "Marketing",
+  "category": "promotional",
   "version": "0.0.1",
   "description": "AI code editor and IDE product site theme: HTML editor product shot, workflow bands, pricing, downloads with requirements, release band, FAQ, docs and changelog pages.",
   "author": "SSG Theme Suite",
@@ -16,5 +16,35 @@
   "use_case_fr": "Site d’un éditeur de code ou d’un IDE avec IA",
   "catalogue_description": "A site for an AI code editor. It shows the editor, then the steps from plan to ship, prices, downloads, release notes, docs and a changelog.",
   "catalogue_description_fr": "Un site pour un éditeur de code avec IA. L’éditeur en tête, puis les étapes du plan à la livraison, les tarifs, les téléchargements, les nouveautés et la documentation.",
-  "display_name": "IDE"
+  "display_name": "IDE",
+  "elements": [
+    {
+      "page": "",
+      "heading": "From first idea",
+      "title": "Workflow cards",
+      "title_fr": "Étapes du travail"
+    },
+    {
+      "page": "",
+      "heading": "Free to start",
+      "title": "Price plans",
+      "title_fr": "Formules tarifaires"
+    },
+    {
+      "page": "",
+      "heading": "Download IDE",
+      "title": "Download panel",
+      "title_fr": "Téléchargements"
+    },
+    {
+      "page": "docs",
+      "title": "Docs page",
+      "title_fr": "Page de documentation"
+    },
+    {
+      "page": "changelog",
+      "title": "Changelog",
+      "title_fr": "Journal des versions"
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "name": "specification",
   "title": "Specification",
   "display_name": "Specification",
-  "category": "Documentation",
+  "category": "technology",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,35 @@
   "use_case": "Metadata parser documentation",
   "use_case_fr": "Documentation d’un analyseur de métadonnées",
   "catalogue_description": "Docs for a parsing library. A code terminal leads, then guide and reference pages, grouped answers, a contact form and an offline page.",
-  "catalogue_description_fr": "Une documentation pour une bibliothèque d’analyse. Terminal de code en tête, guides et référence, FAQ par thèmes, formulaire de contact et page hors ligne."
+  "catalogue_description_fr": "Une documentation pour une bibliothèque d’analyse. Terminal de code en tête, guides et référence, FAQ par thèmes, formulaire de contact et page hors ligne.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "One parser for every",
+      "title": "Photo feature",
+      "title_fr": "Mise en avant illustrée"
+    },
+    {
+      "page": "",
+      "heading": "One pass from raw",
+      "title": "Four-step pipeline",
+      "title_fr": "Traitement en quatre étapes"
+    },
+    {
+      "page": "",
+      "heading": "Add the library",
+      "title": "Install terminal",
+      "title_fr": "Terminal d’installation"
+    },
+    {
+      "page": "formats",
+      "title": "Formats guide",
+      "title_fr": "Guide des formats"
+    },
+    {
+      "page": "reference",
+      "title": "API reference",
+      "title_fr": "Référence d’API"
+    }
+  ]
 }
