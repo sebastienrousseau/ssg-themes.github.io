@@ -962,7 +962,8 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     .hero-image-wrap { order: -1; }
   }
 
-  @media (max-width: 900px) {
+  /* The French labels in a wide system font need more than 60rem. */
+  @media (max-width: 64rem) {
     .nav-toggle { display: inline-block; order: 3; }
     .theme-toggle { order: 1; }
     .nav-menu {

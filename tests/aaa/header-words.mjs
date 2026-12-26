@@ -2,12 +2,16 @@
 /* No header may break a word in two. The reset lets any word break, so a
  * row that is a little too narrow does not overflow, which reflow.mjs would
  * catch: it folds "Services" into "Service" and "s". Every home page is
- * measured in both languages at the widths between tablet and desktop. */
+ * measured in both languages at the widths between tablet and desktop.
+ *
+ * The themes use the reader's own system font, so each page is measured in
+ * this machine's and again in DejaVu Sans, the widest a Linux reader gets. */
 import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
 import { BASE, PAGES } from './pages.mjs';
 
 const WIDTHS = [900, 960, 1025, 1060, 1100, 1160, 1200, 1240, 1280, 1366, 1440];
+const WIDE = '* { font-family: "DejaVu Sans", Verdana, sans-serif !important; }';
 const homes = PAGES.filter((path) => /^\/(?:[a-z-]+\/)?(?:fr\/)?$/.test(path));
 
 const splitWords = () => {
@@ -33,14 +37,17 @@ const browser = await chromium.launch(HERMETIC);
 const failures = [];
 const queue = [...homes];
 await Promise.all(Array.from({ length: 6 }, async () => {
-  const page = await browser.newPage();
+  const page = await browser.newPage({ bypassCSP: true });
   while (queue.length) {
     const path = queue.shift();
     await page.goto(BASE + path, { waitUntil: 'load' });
-    for (const width of WIDTHS) {
-      await page.setViewportSize({ width, height: 900 });
-      const split = await page.evaluate(splitWords);
-      if (split.length) failures.push(`${path} @${width}: ${split.join(', ')}`);
+    for (const font of ['system', 'wide']) {
+      if (font === 'wide') await page.addStyleTag({ content: WIDE });
+      for (const width of WIDTHS) {
+        await page.setViewportSize({ width, height: 900 });
+        const split = await page.evaluate(splitWords);
+        if (split.length) failures.push(`${path} @${width} (${font} font): ${split.join(', ')}`);
+      }
     }
   }
 }));

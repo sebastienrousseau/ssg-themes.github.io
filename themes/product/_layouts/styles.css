@@ -539,7 +539,7 @@ main:has(> .footnotes:last-child) { padding-bottom: 2.5rem; }
 }
 
 /* ------------------------------------------------------ narrow layouts */
-@media (max-width: 66rem) {
+@media (max-width: 72rem) {
   .nav-toggle { display: inline-flex; }
   .site-nav { display: none; order: 10; flex-basis: 100%; flex-direction: column; align-items: stretch; padding: 0.5rem 0 1rem; }
   .site-nav[data-open="true"] { display: flex; }
@@ -613,7 +613,7 @@ main:has(> .footnotes:last-child) { padding-bottom: 2.5rem; }
 /* The shortcut hint is visible text outside the button's accessible name
    (label-content-name-mismatch), so it is not shown in the nav. */
 .site-nav #ssg-search-btn kbd { display: none; }
-@media (max-width: 66rem) {
+@media (max-width: 72rem) {
   .site-nav #ssg-search-btn { width: 100%; margin: 0.75rem 0 0; justify-content: center; }
 }
 
