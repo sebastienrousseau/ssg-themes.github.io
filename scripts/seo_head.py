@@ -2,7 +2,7 @@
 # SPDX-License-Identifier: Apache-2.0 OR MIT
 """Make a built theme's head agree with its canonical URLs.
 
-ssg 0.0.77 leaves four search-engine faults in every built theme. Each is
+ssg 0.0.77 leaves five search-engine faults in every built theme. Each is
 a generator bug, so this pass is a stopgap until the generator fixes it:
 
 1. `hreflang` alternates (in pages and the per-locale sitemaps) name
@@ -17,6 +17,10 @@ a generator bug, so this pass is a stopgap until the generator fixes it:
    on site-tier themes. It must equal the canonical URL.
 4. A theme's home pages are typed `og:type=article`; a home page is a
    `website`.
+5. Some pages with a translation get no `hreflang` alternates at all, and
+   their language menu leads to the home page (56 of 642 in v0.0.7; what
+   sets those pages apart is not known). Both are written here from the
+   `translation_key` the two pages share.
 
 It also deletes the `robots.txt`, `sitemap.xml`, `news-sitemap.xml`,
 `rss.xml` and `manifest.json` the generator writes into every page's
@@ -106,6 +110,60 @@ def _source_requests_noindex(page: Path, root: Path) -> bool:
     return bool(re.search(r'^robots:\s*["\']?[^"\'\n]*noindex', head, re.MULTILINE | re.IGNORECASE))
 
 
+def language_pairs(content: Path) -> list[tuple[str, str]]:
+    """(English, French) output folders of the pages sharing a translation_key."""
+    keys: dict[str, dict[str, str]] = {}
+    for md in sorted(content.rglob("*.md")):
+        key = re.search(r'^translation_key:\s*["\']?([^"\'\n]+)', md.read_text(encoding="utf-8"), re.MULTILINE)
+        rel = md.relative_to(content).with_suffix("").as_posix()
+        folder = "" if rel == "index" else rel.removesuffix("index").rstrip("/") + "/"
+        if key:
+            keys.setdefault(key.group(1), {})["fr" if folder.startswith("fr/") else "en"] = folder
+    return [(pair["en"], pair["fr"]) for pair in keys.values() if len(pair) == 2]
+
+
+def aim_language_menu(text: str, english: str, french: str) -> str:
+    """Point the header's two language links at this page's two editions."""
+    for lang, url in (("en", english), ("fr", french)):
+        path = "/" + url.split("//", 1)[-1].split("/", 1)[1]
+        text = re.sub(rf'(<a class="ap-lang-item" href=")[^"]*("[^>]*\bdata-lang="{lang}")',
+                      lambda m, to=path: m.group(1) + to + m.group(2), text)
+    return text
+
+
+def indexable_pair(root: Path, pair: tuple[str, str]) -> list[tuple[Path, str]]:
+    """Both pages of a pair with their markup, or nothing when either is not
+    built, has no canonical address or asks not to be indexed."""
+    pages = [root / folder / "index.html" for folder in pair]
+    if not all(page.is_file() for page in pages):
+        return []
+    found = [(page, page.read_text(encoding="utf-8")) for page in pages]
+    for _, text in found:
+        robots = ROBOTS_META.search(text)
+        if not CANONICAL.search(text) or (robots and "noindex" in robots.group(1).lower()):
+            return []
+    return found
+
+
+def add_missing_alternates(root: Path, content: Path) -> int:
+    """Name the other language on every indexable page that names none."""
+    changed = 0
+    for pair in language_pairs(content):
+        found = indexable_pair(root, pair)
+        if not found:
+            continue
+        english, french = (CANONICAL.search(text).group(1) for _, text in found)
+        links = "".join(f'<link rel="alternate" hreflang="{lang}" href="{url}" />\n'
+                        for lang, url in (("en-GB", english), ("fr", french), ("x-default", english)))
+        for page, text in found:
+            if HREFLANG_LINK.search(text):
+                continue
+            text = text.replace('<link rel="canonical"', links + '<link rel="canonical"', 1)
+            page.write_text(aim_language_menu(text, english, french), encoding="utf-8")
+            changed += 1
+    return changed
+
+
 def _strip_hreflang_to_noindex(root: Path) -> int:
     noindex_urls: set[str] = set()
     pages = list(root.rglob("*.html"))
@@ -175,6 +233,7 @@ def main() -> int:
                 page.write_text(fixed, encoding="utf-8")
                 changed += 1
         changed += _strip_hreflang_to_noindex(root)
+        changed += add_missing_alternates(root, THEMES_DIR / root.name / "content")
         for sitemap in root.glob("sitemap-*.xml"):
             text = sitemap.read_text(encoding="utf-8")
             fixed = ALTERNATE.sub(r"\1\2\3", re.sub(r"(<loc>[^<]*?)index\.html(</loc>)", r"\1\2", text))
