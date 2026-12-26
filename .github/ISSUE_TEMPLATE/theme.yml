@@ -1,0 +1,19 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+name: Theme idea
+description: Suggest a kind of site that no theme covers.
+labels: [enhancement]
+body:
+  - type: input
+    id: site
+    attributes:
+      label: Kind of site
+      description: One kind of site, in a few words.
+    validations:
+      required: true
+  - type: textarea
+    id: pages
+    attributes:
+      label: Pages it needs
+      description: The pages and elements such a site cannot do without.
+    validations:
+      required: true

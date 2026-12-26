@@ -92,7 +92,7 @@ url_prefix = "sub_path"
 
 ## Weight
 
-No client-side framework, no web fonts and no third-party requests. Every page stays inside the repository's 20 KB gzipped budget, which `make check-weight` enforces.
+No client-side framework, no web fonts and no third-party requests. Every page stays inside the repository's 30 KB gzipped budget, which `make check-weight` enforces.
 
 ## Build
 

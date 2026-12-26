@@ -18,3 +18,26 @@
     /* Private browsing or blocked storage: fall back to the OS preference. */
   }
 })();
+
+/*!
+ * A browser fetches a lazy picture long before it is near the screen: 21 of
+ * them on the gallery home. The class keeps each one out of the layout, so it
+ * is not fetched, until its frame is a quarter of a screen away. The frame
+ * keeps the space. Without this script every picture shows as usual.
+ */
+(function () {
+  if (!('IntersectionObserver' in window)) return;
+  document.documentElement.classList.add('pictures-wait');
+  document.addEventListener('DOMContentLoaded', function () {
+    var watcher = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-near');
+        watcher.unobserve(entry.target);
+      });
+    }, { rootMargin: '25% 0px' });
+    document.querySelectorAll('.card-shot, .tp-phone').forEach(function (frame) {
+      watcher.observe(frame);
+    });
+  });
+})();

@@ -146,7 +146,7 @@ build-banking:
 
 # `check-weight` needs a build to inspect, so it depends on one. The other
 # two gates read source and run standalone.
-check: test check-structure check-contrast check-wordlist build check-copy check-weight check-sri check-a11y-report check-chrome check-audit check-responsive check-aaa check-links check-pa11y check-schema
+check: test check-structure check-contrast check-wordlist build check-copy check-weight check-sri check-a11y-report check-chrome check-audit check-responsive check-aaa check-links check-pa11y check-schema check-seo check-seo-proof
 	@echo "All gates passed."
 
 # Unit tests for the scripts that rewrite built HTML, and for the theme
@@ -181,6 +181,11 @@ check-schema:
 check-seo:
 	@$(PYTHON) scripts/seo_audit.py public $(THEMES)
 
+# Every indexable page rated out of ten, and the result proved in Lean 4.
+.PHONY: check-seo-proof
+check-seo-proof:
+	@bash scripts/seo_proof.sh
+
 # This is intentionally separate from `check`: CI does not clone the sibling
 # CloudCDN repository. Override its location with CLOUDCDN_ROOT when needed.
 check-cloudcdn:
@@ -193,8 +198,14 @@ check-cloudcdn:
 check-wordlist:
 	@node scripts/diceware-wordlist.mjs
 
-check-structure:
+check-structure: check-docs
 	@$(PYTHON) scripts/validate.py
+
+# README sections in the order of the standard template, no unfilled template
+# token, links to files that exist, and one version everywhere.
+.PHONY: check-docs
+check-docs:
+	@$(PYTHON) scripts/check_docs.py
 
 check-contrast:
 	@$(PYTHON) scripts/contrast.py
@@ -252,6 +263,19 @@ check-pa11y:
 
 screenshots: build ## Recapture the gallery screenshots from the built themes
 	@bash scripts/screenshots.sh
+
+# Pictures of each theme's elements for its page in the gallery: capture from
+# the build, encode into the CloudCDN checkout, record in showcase/shots.json.
+# CDN=/path/to/cloudcdn.pro
+.PHONY: theme-shots demo
+theme-shots:
+	@test -n "$(CDN)" || { echo "error: set CDN to the cloudcdn.pro checkout" >&2; exit 1; }
+	@bash scripts/theme_shots.sh elements "$(CDN)"
+
+# The README's demo, named after VERSION. Publish it on cloudcdn.pro first.
+demo:
+	@test -n "$(CDN)" || { echo "error: set CDN to the cloudcdn.pro checkout" >&2; exit 1; }
+	@bash scripts/theme_shots.sh demo "$(CDN)"
 
 check-lighthouse:
 	@bash scripts/lighthouse.sh

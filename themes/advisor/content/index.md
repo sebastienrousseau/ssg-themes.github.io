@@ -2,7 +2,7 @@
 name: "Advisor"
 short_name: "ST"
 title: "Advisor: a theme for financial advisory practices"
-description: "Introduce a financial practice through client questions, planning services and a clear route to enquire."
+description: "See how a financial planning site can open with the client’s question, then explain services, method and how to get in touch."
 keywords: "institutional finance theme, wealth management, financial advisory, SSG theme"
 author: "SSG Theme Suite"
 date: "2026-09-13"

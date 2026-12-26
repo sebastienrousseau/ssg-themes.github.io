@@ -227,5 +227,14 @@ class Pending(unittest.TestCase):
         self.assertEqual(names, rd.READABILITY_PENDING)
 
 
+class GalleryPages(unittest.TestCase):
+    def test_every_page_of_the_gallery_is_read_and_no_stub_is(self) -> None:
+        import readability
+        for url in ("/", "/fr/", "/404.html", "/fr/404.html", "/themes/blog/", "/fr/themes/blog/"):
+            self.assertTrue(readability.GALLERY.fullmatch(url), url)
+        for url in ("/almanac/", "/themes/", "/fr/almanac/", "/almanac/404.html"):
+            self.assertFalse(readability.GALLERY.fullmatch(url), url)
+
+
 if __name__ == "__main__":
     unittest.main()

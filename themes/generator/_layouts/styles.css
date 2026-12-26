@@ -418,6 +418,14 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
   gap: var(--space-3xs);
   margin-inline: auto;
 }
+/* Labels are words and never break inside one: the row becomes the menu
+   before the longest locale stops fitting. */
+.site-nav a, .nav-cta { white-space: nowrap; }
+/* A reader who widens the text spacing gets a second line of links, not a
+   page that scrolls sideways (WCAG 1.4.12). */
+@media (min-width: 72.01rem) {
+  .site-nav { flex-wrap: wrap; justify-content: center; min-width: 0; }
+}
 .site-nav a {
   display: inline-flex;
   align-items: center;
@@ -486,7 +494,7 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
 .nav-cta:hover { color: var(--accent-ink); }
 .nav-cta:hover span { background: var(--accent-hover); }
 
-@media (max-width: 62rem) {
+@media (max-width: 72rem) {
   .nav-cta { display: none; }
 }
 
@@ -517,7 +525,7 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 #ssg-search-btn span,
 #ssg-search-btn kbd { display: none; }
 
-@media (max-width: 62rem) {
+@media (max-width: 72rem) {
   .nav-toggle { display: inline-flex; }
   .site-nav {
     position: absolute;
@@ -578,7 +586,7 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 /* Without the script there is no disclosure: the links take a row of
    their own and wrap (WCAG 1.4.10). */
 .no-js .nav-toggle { display: none !important; }
-@media (max-width: 62rem) {
+@media (max-width: 72rem) {
   .no-js .header-inner { flex-wrap: wrap; padding-block: var(--space-3xs); }
   .no-js .site-nav {
     position: static;
@@ -790,8 +798,12 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
   border-radius: var(--radius-m);
   background: var(--surface-soft);
 }
+/* The value fills the box and centres its text, so its own frame stays put
+   when main.js swaps the no-script text for a phrase in another size. */
 .result-value {
   display: block;
+  align-self: stretch;
+  align-content: center;
   width: 100%;
   font-family: var(--font-mono);
   font-size: var(--step-3);
@@ -823,9 +835,10 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
   letter-spacing: -0.016em;
 }
 
+/* The line keeps the full width: one as wide as its text moved sideways
+   when main.js filled it in (CLS). */
 .strength {
   display: grid;
-  justify-items: center;
   gap: var(--space-2xs);
   width: min(100%, var(--measure));
 }

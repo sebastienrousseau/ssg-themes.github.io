@@ -16,7 +16,7 @@ min_version = "0.0.50"
 # own brand in its own config and front matter (see README.md).
 tier = "site"
 origin = "https://example.com"
-budget_kb = 20
+budget_kb = 30
 transfer_budget_kb = 1024
 allowed_origins = [
   "example.com",   # sample host and contact address

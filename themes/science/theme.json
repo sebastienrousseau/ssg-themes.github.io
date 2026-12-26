@@ -2,7 +2,7 @@
   "name": "science",
   "title": "Science",
   "display_name": "Science",
-  "category": "Developer Tools",
+  "category": "science-education",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,36 @@
   "use_case": "Scientific or numerical library website",
   "use_case_fr": "Site d’une bibliothèque scientifique ou numérique",
   "catalogue_description": "A site for a science or maths library. A plotted chart leads, then maths in MathML, benchmarks with their method, facts to rerun the results and a citation to copy.",
-  "catalogue_description_fr": "Un site pour une bibliothèque scientifique. Graphique en tête, maths en MathML, mesures de performance avec leur méthode, données pour refaire les calculs et citation à copier."
+  "catalogue_description_fr": "Un site pour une bibliothèque scientifique. Graphique en tête, maths en MathML, mesures de performance avec leur méthode, données pour refaire les calculs et citation à copier.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "The maths, written",
+      "title": "Maths in MathML",
+      "title_fr": "Formules en MathML"
+    },
+    {
+      "page": "",
+      "heading": "Timings that show",
+      "title": "Benchmarks with method",
+      "title_fr": "Mesures et méthode"
+    },
+    {
+      "page": "",
+      "heading": "Worked examples",
+      "title": "Plotted examples",
+      "title_fr": "Exemples tracés"
+    },
+    {
+      "page": "",
+      "heading": "Cite the version",
+      "title": "Citation to copy",
+      "title_fr": "Citation à copier"
+    },
+    {
+      "page": "methods",
+      "title": "Methods page",
+      "title_fr": "Page des méthodes"
+    }
+  ]
 }

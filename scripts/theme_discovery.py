@@ -112,9 +112,10 @@ def verify_catalogue(source, output, origin):
     sitemap = ElementTree.Element(
         "urlset", xmlns=SITEMAP_NS
     )
-    for locale in ("", "fr/"):
+    pages = ["", *(f"themes/{manifest.parent.name}/" for manifest in manifests)]
+    for path in [locale + page for page in pages for locale in ("", "fr/")]:
         entry = ElementTree.SubElement(sitemap, "url")
-        ElementTree.SubElement(entry, "loc").text = f"{origin}/{locale}"
+        ElementTree.SubElement(entry, "loc").text = f"{origin}/{path}"
     ElementTree.indent(sitemap)
     ElementTree.ElementTree(sitemap).write(catalogue, encoding="utf-8", xml_declaration=True)
     page_count += publish_sitemap(catalogue, origin + "/", metadata)

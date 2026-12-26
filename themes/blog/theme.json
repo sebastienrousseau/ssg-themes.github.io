@@ -1,7 +1,7 @@
 {
   "name": "blog",
   "title": "Blog",
-  "category": "Blog",
+  "category": "magazine-blog",
   "version": "0.0.1",
   "description": "Editorial blog theme: featured story, topic and author pages, contents box, share links, related stories and a newsletter form. AAA-gated tokens, English and French.",
   "author": "SSG Theme Suite",
@@ -15,5 +15,34 @@
   "use_case": "Editorial magazine and blog",
   "use_case_fr": "Magazine éditorial et blog",
   "catalogue_description": "A magazine-style blog. It has a lead story, topic and author pages, long posts with a contents box, related stories and a sign-up form.",
-  "catalogue_description_fr": "Un blog façon magazine. Article à la une, pages par rubrique et par auteur, longs articles avec sommaire, articles liés et inscription à la lettre."
+  "catalogue_description_fr": "Un blog façon magazine. Article à la une, pages par rubrique et par auteur, longs articles avec sommaire, articles liés et inscription à la lettre.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Featured story",
+      "title": "Lead story",
+      "title_fr": "Article à la une"
+    },
+    {
+      "page": "",
+      "heading": "Browse by topic",
+      "title": "Topic cards",
+      "title_fr": "Cartes de sujets"
+    },
+    {
+      "page": "posts/give-photographs-room",
+      "title": "Long-form story",
+      "title_fr": "Article long format"
+    },
+    {
+      "page": "authors/nora-lindqvist",
+      "title": "Author page",
+      "title_fr": "Page d’auteur"
+    },
+    {
+      "page": "archive",
+      "title": "Archive",
+      "title_fr": "Archives"
+    }
+  ]
 }

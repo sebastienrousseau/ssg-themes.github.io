@@ -2,7 +2,7 @@
   "name": "club",
   "title": "Club",
   "display_name": "Club",
-  "category": "Marketing",
+  "category": "sports",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,36 @@
   "use_case": "Sports club website",
   "use_case_fr": "Site de club sportif",
   "catalogue_description": "A site for a sports club: cycling, running, boxing and more. It has a page per sport, one weekly timetable, taster booking, membership, results and coaches.",
-  "catalogue_description_fr": "Un site pour un club multisport : vélo, course, boxe et plus. Une page par sport, un planning commun, séance d’essai, adhésion, résultats et entraîneurs."
+  "catalogue_description_fr": "Un site pour un club multisport : vélo, course, boxe et plus. Une page par sport, un planning commun, séance d’essai, adhésion, résultats et entraîneurs.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Pick your sport",
+      "title": "Sports cards",
+      "title_fr": "Cartes des sports"
+    },
+    {
+      "page": "",
+      "heading": "Something on every day",
+      "title": "Weekly timetable",
+      "title_fr": "Horaires de la semaine"
+    },
+    {
+      "page": "",
+      "heading": "One fee, every sport",
+      "title": "Membership plans",
+      "title_fr": "Formules d’adhésion"
+    },
+    {
+      "page": "",
+      "heading": "Run by the people",
+      "title": "Coach profiles",
+      "title_fr": "Portraits des coachs"
+    },
+    {
+      "page": "boxing",
+      "title": "Sport page",
+      "title_fr": "Page d’un sport"
+    }
+  ]
 }

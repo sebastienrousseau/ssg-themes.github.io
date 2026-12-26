@@ -3,7 +3,7 @@
   "display_name": "Portfolio",
   "version": "0.0.1",
   "license": "MIT",
-  "category": "Portfolio",
+  "category": "art-design",
   "description": "Editorial creative-portfolio theme: golden-ratio type and layout, an ivory and antique-gold palette, and photo-led case studies.",
   "min_ssg_version": "0.0.56",
   "homepage": "https://themes.static-site-generator.com/portfolio/",
@@ -19,5 +19,36 @@
   "use_case": "Creative direction portfolio",
   "use_case_fr": "Portfolio de direction artistique",
   "catalogue_description": "A portfolio for a creative director. It uses ivory and antique gold, golden-ratio proportions and case studies led by photos.",
-  "catalogue_description_fr": "Un portfolio pour la direction artistique. Palette ivoire et or ancien, proportions du nombre d’or et études de cas portées par la photo."
+  "catalogue_description_fr": "Un portfolio pour la direction artistique. Palette ivoire et or ancien, proportions du nombre d’or et études de cas portées par la photo.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Built loud",
+      "title": "Selected work",
+      "title_fr": "Projets choisis"
+    },
+    {
+      "page": "",
+      "heading": "Context before decoration",
+      "title": "Case ledger",
+      "title_fr": "Études de cas"
+    },
+    {
+      "page": "",
+      "heading": "Taste gets attention",
+      "title": "Proof in numbers",
+      "title_fr": "Résultats en chiffres"
+    },
+    {
+      "page": "",
+      "heading": "Have a useful problem",
+      "title": "Closing call",
+      "title_fr": "Appel final"
+    },
+    {
+      "page": "about",
+      "title": "About page",
+      "title_fr": "Page à propos"
+    }
+  ]
 }

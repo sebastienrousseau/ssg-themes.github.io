@@ -2,7 +2,7 @@
 name: "Portfolio"
 short_name: "KA"
 title: "About the Portfolio theme | Art-direction portfolios"
-description: "The concept, responsive system and inclusive design principles behind the Portfolio creative portfolio theme."
+description: "Read the idea behind the Portfolio theme: large pictures, golden-ratio spacing and type that stays easy to read on any screen."
 keywords: "about Portfolio theme, creative portfolio design"
 author: "SSG Theme Suite"
 date: "2026-09-13"

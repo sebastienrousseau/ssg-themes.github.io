@@ -278,7 +278,7 @@
   .style-advisor .site-header .nav-toggle { color: var(--st-ink); }
   .style-advisor .site-header .site-nav .nav-cta { border-radius: 0; background: var(--st-brand); color: var(--st-on-brand); }
   .style-advisor .site-header .site-nav .nav-cta:hover { background: var(--st-brand-deep); color: var(--st-on-brand); }
-  .style-advisor .search-slot { display: inline-flex; flex: 0 0 8.5166rem; min-width: 8.5166rem; min-height: 2.75rem; }
+  .style-advisor .search-slot { display: inline-flex; flex: 0 0 auto; min-width: 8.5166rem; min-height: 2.75rem; }
   .style-advisor .kicker { color: var(--st-link); font-size: .8rem; line-height: 1.35; }
   .style-advisor .skip-link { background: var(--st-ink); color: var(--st-paper); }
 
@@ -414,7 +414,7 @@
   .style-advisor .site-footer p,
   .style-advisor .site-footer h2 { color: var(--st-on-brand); }
 
-  @media (max-width: 64rem) {
+  @media (max-width: 79.99rem) {
     .style-advisor .site-nav { background: var(--st-paper); }
     .style-advisor .search-slot { flex: 0 0 auto; width: 2.75rem; min-width: 2.75rem; }
   }
@@ -631,7 +631,15 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .site-nav > #ssg-search-btn span, .site-nav > #ssg-search-btn kbd, .search-slot > #ssg-search-btn span, .search-slot > #ssg-search-btn kbd { display: none; }
 }
 
-@media (max-width: 64rem) {
+/* Labels are words and never break inside one: the row becomes the menu
+   before the longest locale stops fitting. */
+.brand, .site-nav a { white-space: nowrap; }
+/* A reader who widens the text spacing gets a second line of links, not a
+   page that scrolls sideways (WCAG 1.4.12). */
+@media (min-width: 80rem) {
+.site-nav { flex-wrap: wrap; justify-content: flex-end; min-width: 0; }
+}
+@media (max-width: 79.99rem) {
 .header-inner { flex-wrap: wrap; padding-block: 0.6rem; }
 .brand { margin-inline-end: auto; }
 .nav-toggle { display: inline-flex; }
@@ -641,6 +649,9 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .site-nav .nav-cta { margin-inline-start: 0; justify-content: center; }
 .no-js .nav-toggle { display: none; }
 .no-js .site-nav { display: flex; }
+}
+
+@media (max-width: 64rem) {
 .mode-toggle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .split-head, .quote-grid { grid-template-columns: 1fr; }
 .service-grid { grid-template-columns: 1fr; }

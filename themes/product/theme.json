@@ -3,7 +3,7 @@
   "display_name": "Product",
   "version": "0.0.1",
   "license": "MIT",
-  "category": "Marketing",
+  "category": "promotional",
   "description": "Physical product launch theme: a product hero with two actions, sticky scroll highlights, specs turned into benefits, a finish picker, a compare table, tech specs and a pre-order page.",
   "min_ssg_version": "0.0.56",
   "homepage": "https://themes.static-site-generator.com/product/",
@@ -21,5 +21,35 @@
   "use_case": "Physical product launch page",
   "use_case_fr": "Page de lancement d’un produit physique",
   "catalogue_description": "A launch page for things you can hold. It walks through the product and turns specs into benefits, then shows finishes, models, tech specs and a pre-order form.",
-  "catalogue_description_fr": "Une page de lancement pour un objet que l’on tient en main. Points forts, caractéristiques en bénéfices, finitions, comparatif, fiche technique et précommande."
+  "catalogue_description_fr": "Une page de lancement pour un objet que l’on tient en main. Points forts, caractéristiques en bénéfices, finitions, comparatif, fiche technique et précommande.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "The specs, and what",
+      "title": "Specs as benefits",
+      "title_fr": "Atouts techniques"
+    },
+    {
+      "page": "",
+      "heading": "Pick your finish",
+      "title": "Finish picker",
+      "title_fr": "Choix de la finition"
+    },
+    {
+      "page": "",
+      "heading": "Which Product is right",
+      "title": "Model line-up",
+      "title_fr": "Gamme de modèles"
+    },
+    {
+      "page": "compare",
+      "title": "Comparison table",
+      "title_fr": "Tableau comparatif"
+    },
+    {
+      "page": "buy",
+      "title": "Pre-order form",
+      "title_fr": "Formulaire de précommande"
+    }
+  ]
 }

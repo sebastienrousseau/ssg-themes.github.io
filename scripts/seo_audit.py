@@ -9,7 +9,7 @@ repeated across two themes is a duplicate, whichever theme it is in.
 Rules and where they come from:
   E (error, fails the gate)  W (warning, fails the gate)  I (information)
   title: one, unique, 30 to 60 characters (Bing, Ahrefs)
-  description: one, unique, 70 to 160 characters (Bing, Ahrefs)
+  description: one, unique, 110 to 160 characters (WEBSITE-STANDARD.md 4)
   one non-empty h1, at most 70 characters; no skipped heading level
   canonical: one, absolute, naming the page itself or a built page
   hreflang: self-reference, x-default, every alternate a canonical URL
@@ -143,7 +143,7 @@ def audit(root):
         if len(p.descs) != 1:
             add(("E", "description-count", len(p.descs)))
         d = p.descs[0] if p.descs else ""
-        if d and not 70 <= len(d) <= 160:
+        if d and not 110 <= len(d) <= 160:
             add(("W" if 50 <= len(d) <= 170 else "E", "description-length", f"{len(d)}: {d}"))
         if not p.canon:
             add(("E", "canonical-missing", ""))

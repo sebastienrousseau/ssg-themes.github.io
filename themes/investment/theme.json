@@ -3,7 +3,7 @@
   "display_name": "Investment",
   "version": "0.0.1",
   "license": "MIT",
-  "category": "Marketing",
+  "category": "finance",
   "description": "Private equity firm theme: investment criteria, approach, sectors, a labelled sample portfolio, team, insights and a sample legal notice.",
   "min_ssg_version": "0.0.56",
   "homepage": "https://themes.static-site-generator.com/investment/",
@@ -19,5 +19,31 @@
   "use_case": "Private equity firm website",
   "use_case_fr": "Site d’une société de capital-investissement",
   "catalogue_description": "A site for a private equity firm. It shows what the firm backs, a sample portfolio, the team, insights and responsible investing, with every figure marked as a sample.",
-  "catalogue_description_fr": "Un site pour une société de capital-investissement. Critères d’investissement, portefeuille d’exemple, équipe, analyses et investissement responsable, chaque chiffre marqué comme exemple."
+  "catalogue_description_fr": "Un site pour une société de capital-investissement. Critères d’investissement, portefeuille d’exemple, équipe, analyses et investissement responsable, chaque chiffre marqué comme exemple.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "What we look for",
+      "title": "Investment criteria",
+      "title_fr": "Critères d’investissement"
+    },
+    {
+      "page": "",
+      "heading": "Companies we have backed",
+      "title": "Sample portfolio",
+      "title_fr": "Portefeuille d’exemple"
+    },
+    {
+      "page": "",
+      "heading": "The people you will",
+      "title": "Team profiles",
+      "title_fr": "Portraits de l’équipe"
+    },
+    {
+      "page": "",
+      "heading": "Start a conversation",
+      "title": "Contact paths",
+      "title_fr": "Prise de contact"
+    }
+  ]
 }

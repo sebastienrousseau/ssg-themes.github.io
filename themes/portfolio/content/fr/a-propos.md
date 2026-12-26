@@ -2,7 +2,7 @@
 name: "Portfolio"
 short_name: "KA"
 title: "À propos du thème Portfolio | Direction artistique"
-description: "La méthode de direction créative et les principes de lisibilité qui sous-tendent le thème Portfolio."
+description: "L’idée derrière le thème Portfolio : de grandes images, des proportions justes et un texte qui reste lisible sur tous les écrans."
 keywords: "à propos de Portfolio, portfolio créatif, direction artistique"
 author: "SSG Theme Suite"
 date: "2026-09-13"

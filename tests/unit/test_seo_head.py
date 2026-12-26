@@ -114,5 +114,37 @@ class Prune(unittest.TestCase):
             self.assertIn(f"<loc>{O}/post/</loc>", cleaned)
 
 
+class MissingAlternates(unittest.TestCase):
+    def site(self, tmp: str, robots: str = "") -> tuple[Path, Path]:
+        root, content = Path(tmp) / "research", Path(tmp) / "content"
+        (content / "fr").mkdir(parents=True)
+        for md, folder in (("papers.md", "papers"), ("fr/articles.md", "fr/articles")):
+            (content / md).write_text('---\ntranslation_key: "papers"\n---\nText\n', encoding="utf-8")
+            page = root / folder / "index.html"
+            page.parent.mkdir(parents=True)
+            page.write_text(f'<head>{robots}<link rel="canonical" href="{O}/{folder}/"></head>'
+                            '<a class="ap-lang-item" href="/research/" data-lang="en" lang="en">English</a>'
+                            '<a class="ap-lang-item" href="/research/fr/" data-lang="fr" lang="fr">Français</a>', encoding="utf-8")
+        return root, content
+
+    def test_each_edition_names_both_and_the_menu_follows(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root, content = self.site(tmp)
+            self.assertEqual(seo_head.add_missing_alternates(root, content), 2)
+            for folder in ("papers", "fr/articles"):
+                text = (root / folder / "index.html").read_text(encoding="utf-8")
+                self.assertIn(f'hreflang="en-GB" href="{O}/papers/"', text)
+                self.assertIn(f'hreflang="fr" href="{O}/fr/articles/"', text)
+                self.assertIn(f'hreflang="x-default" href="{O}/papers/"', text)
+                self.assertIn('href="/research/papers/" data-lang="en"', text)
+                self.assertIn('href="/research/fr/articles/" data-lang="fr"', text)
+            self.assertEqual(seo_head.add_missing_alternates(root, content), 0, "a second run changes nothing")
+
+    def test_a_noindex_page_gets_none(self) -> None:
+        with tempfile.TemporaryDirectory() as tmp:
+            root, content = self.site(tmp, '<meta name="robots" content="noindex, follow">')
+            self.assertEqual(seo_head.add_missing_alternates(root, content), 0)
+
+
 if __name__ == "__main__":
     unittest.main()

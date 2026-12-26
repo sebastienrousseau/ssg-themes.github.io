@@ -4,7 +4,7 @@
 The generator renders `content/404.md` to `404/index.html`. Three things
 have to happen after that:
 
-1. Static hosts (GitHub Pages, Netlify, Cloudflare Pages) serve `404.html`
+1. Static hosts (Cloudflare Workers, Netlify, GitHub Pages) serve `404.html`
    beside the site root for an unmatched path, not `404/index.html`. Both are
    kept: the directory form stays reachable as a demo of the layout.
 2. An error page should not be indexed. The `robots` front-matter key is not

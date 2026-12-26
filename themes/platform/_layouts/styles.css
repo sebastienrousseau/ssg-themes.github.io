@@ -880,7 +880,7 @@ body::before {
 }
 /* Nav labels are words: they never break inside one. The header collapses
  * to the menu before the row would wrap (breakpoints further down). */
-.site-nav a { white-space: nowrap; }
+.brand, .site-nav a { white-space: nowrap; }
 /* Cells. */
 .bento-cell, .cards article, .evidence article, .table-scroll, .metrics > div, .page-shell .prose, #install .prose {
   background: var(--card);

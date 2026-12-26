@@ -44,6 +44,7 @@ from __future__ import annotations
 
 import json
 import os
+import re
 import sys
 from collections import Counter
 from pathlib import Path
@@ -57,7 +58,8 @@ import readability_text as rt
 # the same set as CONTENT_PENDING.
 READABILITY_PENDING = frozenset({})
 
-GALLERY = {"/": "(gallery)", "/fr/": "(gallery)", "/404.html": "(gallery)", "/fr/404.html": "(gallery)"}
+# The gallery's home and 404 in each language, and the page of every theme.
+GALLERY = re.compile(r"/(fr/)?(404\.html|themes/[^/]+/)?")
 PROSE_MIN = 80
 EASE_MIN = 60.0
 AVG_SENTENCE_MAX = 17.0
@@ -190,7 +192,7 @@ def walk(public: Path, themes: set[str]):
             continue
         url = _url(path.relative_to(public))
         first = url.split("/")[1]
-        theme = first if first in themes else GALLERY.get(url)
+        theme = first if first in themes else "(gallery)" if GALLERY.fullmatch(url) else None
         if theme is None:
             continue
         if rh.is_redirect(path.read_text(encoding="utf-8", errors="replace")):

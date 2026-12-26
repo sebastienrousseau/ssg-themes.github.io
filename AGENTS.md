@@ -14,7 +14,11 @@ generator [`ssg`](https://static-site-generator.com/), published at
   `_layouts/`, `content/` in English and French). A `tier = "site"`
   theme holds the layouts a live site builds from; its site keeps its
   own brand in its own config and content, never in the theme.
-- `showcase/`: the gallery site that links every theme.
+- `showcase/`: the gallery site: the list and a page per theme, written by
+  `scripts/gallery_pages.py` from `theme.json`, `config/taxonomy.json` and
+  `showcase/shots.json`.
+- `wrangler.jsonc`, `worker/`: hosting on Cloudflare Workers
+  ([docs/WEBSITE-RUNBOOK.md](docs/WEBSITE-RUNBOOK.md)).
 - `scripts/`: the build (`build.sh`) and the post-processing and gate scripts.
 - `tests/responsive/`, `tests/aaa/`: Playwright browser gates; `tests/unit/`:
   unit tests for the HTML rewriting scripts.
@@ -37,9 +41,10 @@ code-scanning alerts, and `make check` passes locally.
 5. **Never silence a gate**: no new exemptions, hidden selectors or
    skipped pages to make a check pass. Fix the cause.
 6. **Fix forward in the same session.**
-7. **Humans attest, agents do not**: agents never add `Signed-off-by:`,
-   publish releases or push tags. Agent commits carry
-   `Assisted-by: <agent>:<model> [<tools>]`.
+7. **Attribution**: commits carry the maintainer's `Signed-off-by:` (`git
+   commit -s`) and no other. An agent records its part with
+   `Assisted-by: <agent>:<model>`, never with a sign-off or a co-author line
+   of its own. It tags or releases only when the maintainer asks for it.
 8. **No em dashes** in commits, PRs, docs or release notes.
 
 ## 3. Versions and Branches

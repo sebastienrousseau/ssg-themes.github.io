@@ -1,0 +1,25 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+cff-version: 1.2.0
+title: SSG Themes
+message: >-
+  If you use this software in research or development, please cite it using
+  these metadata.
+type: software
+authors:
+  - given-names: Sebastien
+    family-names: Rousseau
+    email: sebastienrousseau@users.noreply.github.com
+repository-code: https://github.com/sebastienrousseau/ssg-themes.github.io
+url: https://themes.static-site-generator.com/
+abstract: >-
+  Thirty free, bilingual website themes for Static Site Generator, each with a
+  live demo.
+keywords:
+  - static-site-generator
+  - website-themes
+  - accessibility
+license:
+  - Apache-2.0
+  - MIT
+version: 0.0.8
+date-released: "2026-12-26"

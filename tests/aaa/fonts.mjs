@@ -27,7 +27,7 @@
 import { readdirSync, statSync, writeFileSync } from 'node:fs';
 import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
-import { PAGES } from './pages.mjs';
+import { PAGES, inGallery } from './pages.mjs';
 
 const BASE = process.env.BASE || 'http://127.0.0.1:8732';
 export const FONT_PENDING = new Set([]);
@@ -100,14 +100,13 @@ const context = await browser.newContext({ colorScheme: 'light' });
 // stubs for retired themes, whose 404 pages refresh away before they can
 // be measured and are nobody's chrome.
 const THEMES = new Set(readdirSync('themes').filter((t) => statSync(`themes/${t}`).isDirectory()));
-const GALLERY = new Set(['/', '/fr/', '/404.html', '/fr/404.html']);
-const SELECTED = PAGES.filter((p) => GALLERY.has(p) || THEMES.has(p.split('/')[1]));
+const SELECTED = PAGES.filter((p) => inGallery(p) || THEMES.has(p.split('/')[1]));
 
 const report = {};
 let fails = 0;
 let pending = 0;
 for (const path of SELECTED) {
-  const key = GALLERY.has(path) ? '(gallery)' : path.split('/')[1];
+  const key = inGallery(path) ? '(gallery)' : path.split('/')[1];
   // A fresh page each time: a page can leave a navigation queued (a delayed
   // redirect, a language or mode reload) that would interrupt the next goto.
   const page = await context.newPage();

@@ -1,89 +1,122 @@
 /*!
- * Gallery category filter.
+ * The gallery's finder: search, category, tag and colour.
  *
- * Every theme tile is in the HTML, so the page is complete without
- * JavaScript (the filter bar is hidden under `html.no-js`). This script
- * turns the bar's chips into toggle buttons that show one category at a
- * time. A tile's category is the text of its `.eyebrow`, and each chip's
- * count is computed here from the tiles, never typed into the markup, so
- * adding a theme cannot leave a stale number behind.
+ * Every card is in the HTML, so the list is complete without JavaScript
+ * (the finder is hidden under `html.no-js`). The choices live in the
+ * address, so a filtered list can be linked to, shared and reloaded.
  */
 (function () {
   'use strict';
 
-  function ready(fn) {
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', fn, { once: true });
-    } else {
-      fn();
-    }
-  }
+  var FIELDS = ['q', 'category', 'tag', 'colour'];
 
   function toArray(list) {
     return Array.prototype.slice.call(list);
   }
 
-  function categoryOf(tile) {
-    var eyebrow = tile.querySelector('.eyebrow');
-    return eyebrow ? eyebrow.textContent.trim() : '';
+  /* Accents and case never keep a word from being found. */
+  function plain(value) {
+    return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   }
 
-  function matches(tile, filter) {
-    return filter === 'all' || categoryOf(tile) === filter;
+  /* The words a card is found by: its text, its description, and the names
+     of its tags and colours as the two menus spell them. */
+  function wordsOf(card, form) {
+    var names = ['tag', 'colour'].map(function (field) {
+      return card.dataset[field].split(' ').map(function (key) {
+        var option = form.elements[field].querySelector('option[value="' + key + '"]');
+        return option ? option.textContent : '';
+      }).join(' ');
+    });
+    return plain([card.textContent, card.dataset.words].concat(names).join(' '));
   }
 
-  function label(chips, tiles) {
+  function matches(entry, want) {
+    var found = plain(want.q).split(/\s+/).every(function (word) {
+      return entry.words.indexOf(word) !== -1;
+    });
+    return found && ['category', 'tag', 'colour'].every(function (field) {
+      return !want[field] || entry.card.dataset[field].split(' ').indexOf(want[field]) !== -1;
+    });
+  }
+
+  function start(form) {
+    var chips = toArray(form.querySelectorAll('.sc-filter-chip'));
+    var count = document.getElementById('finder-count');
+    var reset = document.getElementById('finder-reset');
+    var entries = toArray(document.querySelectorAll('#cards .card')).map(function (card) {
+      return { card: card, words: wordsOf(card, form) };
+    });
+    var category = '';
+
+    function read() {
+      return { q: form.elements.q.value.trim(), category: category, tag: form.elements.tag.value, colour: form.elements.colour.value };
+    }
+
+    function show() {
+      var want = read();
+      var shown = 0;
+      entries.forEach(function (entry) {
+        entry.card.hidden = !matches(entry, want);
+        if (!entry.card.hidden) shown += 1;
+      });
+      chips.forEach(function (chip) {
+        chip.setAttribute('aria-pressed', String(chip.dataset.value === category));
+      });
+      reset.hidden = !FIELDS.some(function (field) { return want[field]; });
+      count.textContent = shown
+        ? count.dataset.found.replace('{n}', shown).replace('{total}', entries.length)
+        : count.dataset.none;
+    }
+
+    function remember() {
+      var want = read();
+      var url = new URL(location.href);
+      FIELDS.forEach(function (field) {
+        if (want[field]) url.searchParams.set(field, want[field]);
+        else url.searchParams.delete(field);
+      });
+      history.replaceState(null, '', url);
+      show();
+    }
+
+    function restore() {
+      var asked = new URL(location.href).searchParams;
+      var known = chips.map(function (chip) { return chip.dataset.value; });
+      form.elements.q.value = asked.get('q') || '';
+      form.elements.tag.value = asked.get('tag') || '';
+      form.elements.colour.value = asked.get('colour') || '';
+      /* A value no menu offers leaves a select empty: show "any" instead. */
+      ['tag', 'colour'].forEach(function (field) {
+        if (form.elements[field].selectedIndex < 0) form.elements[field].value = '';
+      });
+      category = known.indexOf(asked.get('category')) > 0 ? asked.get('category') : '';
+      show();
+    }
+
     chips.forEach(function (chip) {
-      var filter = chip.getAttribute('data-filter') || 'all';
-      var count = tiles.filter(function (t) { return matches(t, filter); }).length;
-      var base = chip.textContent.trim().replace(/\s*\(\d+\)$/, '');
-      var next = base + ' (' + count + ')';
-      if (chip.textContent !== next) chip.textContent = next;
+      chip.addEventListener('click', function () {
+        category = chip.dataset.value;
+        remember();
+      });
     });
+    form.addEventListener('input', remember);
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      remember();
+      document.getElementById('cards').scrollIntoView({ block: 'start' });
+    });
+    form.addEventListener('reset', function (event) {
+      event.preventDefault();
+      ['q', 'tag', 'colour'].forEach(function (field) { form.elements[field].value = ''; });
+      category = '';
+      remember();
+      form.elements.q.focus();
+    });
+    window.addEventListener('popstate', restore);
+    restore();
   }
 
-  function apply(chip, chips, tiles, status) {
-    var filter = chip.getAttribute('data-filter') || 'all';
-    var shown = 0;
-    chips.forEach(function (c) {
-      c.setAttribute('aria-pressed', c === chip ? 'true' : 'false');
-    });
-    tiles.forEach(function (tile) {
-      tile.hidden = !matches(tile, filter);
-      if (!tile.hidden) shown += 1;
-    });
-    if (status) status.textContent = shown + ' / ' + tiles.length;
-  }
-
-  /* The bar is sticky, so it could cover whatever the keyboard focuses
-     next (WCAG 2.4.11, focus not obscured). It steps aside while focus is
-     outside it and comes back on the next pointer move. */
-  function yieldToFocus(bar) {
-    document.addEventListener('focusin', function (e) {
-      if (bar.contains(e.target)) {
-        bar.removeAttribute('data-yield');
-      } else {
-        bar.setAttribute('data-yield', 'true');
-      }
-    });
-    document.addEventListener('focusout', function () {
-      bar.removeAttribute('data-yield');
-    });
-    document.addEventListener('pointermove', function () {
-      if (!bar.contains(document.activeElement)) bar.removeAttribute('data-yield');
-    }, { passive: true });
-  }
-
-  ready(function () {
-    var bar = document.querySelector('.sc-filter-bar');
-    if (!bar) return;
-    var chips = toArray(bar.querySelectorAll('.sc-filter-chip[data-filter]'));
-    var tiles = toArray(document.querySelectorAll('.section-promo .tile-wrapper'));
-    var status = document.getElementById('filterStatus');
-    label(chips, tiles);
-    chips.forEach(function (chip) {
-      chip.addEventListener('click', function () { apply(chip, chips, tiles, status); });
-    });
-    yieldToFocus(bar);
-  });
+  var form = document.getElementById('finder');
+  if (form) start(form);
 })();

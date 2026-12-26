@@ -224,6 +224,7 @@ def _noindex(root: Node) -> bool:
     return any(
         node.tag == "meta" and node.attrs.get("name", "").lower() == "robots"
         and "noindex" in node.attrs.get("content", "").lower()
+        and "data-sample" not in node.attrs  # hidden from search, still read (index_policy.py)
         for node in iter_nodes(root)
     )
 

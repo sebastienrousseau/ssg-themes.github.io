@@ -2,7 +2,7 @@
   "name": "ai",
   "title": "AI",
   "display_name": "AI",
-  "category": "Documentation",
+  "category": "technology",
   "tier": "site",
   "origin": "https://example.com",
   "version": "0.0.1",
@@ -18,5 +18,28 @@
   "use_case": "AI assistant documentation",
   "use_case_fr": "Documentation d’un assistant IA",
   "catalogue_description": "Docs for an AI assistant. It has a folding side menu, a terminal demo on the home page and a search box that works offline.",
-  "catalogue_description_fr": "Une documentation pour un assistant IA. Menu latéral repliable, démo de terminal sur l’accueil et recherche qui marche hors ligne."
+  "catalogue_description_fr": "Une documentation pour un assistant IA. Menu latéral repliable, démo de terminal sur l’accueil et recherche qui marche hors ligne.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Try the sample assistant",
+      "title": "Assistant demo",
+      "title_fr": "Démo de l’assistant"
+    },
+    {
+      "page": "getting-started",
+      "title": "Guide with side menu",
+      "title_fr": "Guide avec menu latéral"
+    },
+    {
+      "page": "faq",
+      "title": "Grouped questions",
+      "title_fr": "Questions groupées"
+    },
+    {
+      "page": "configuration",
+      "title": "Settings reference",
+      "title_fr": "Référence des réglages"
+    }
+  ]
 }

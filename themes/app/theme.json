@@ -3,7 +3,7 @@
   "display_name": "App",
   "version": "0.0.1",
   "license": "MIT",
-  "category": "Developer Tools",
+  "category": "promotional",
   "description": "Desktop app website theme for a Mac and Windows utility: an HTML app-window hero, features named for jobs, pricing, downloads with requirements, release notes and an FAQ.",
   "author": "SSG Theme Suite",
   "origin": "https://example.com",
@@ -26,5 +26,36 @@
   "use_case": "Desktop app download website",
   "use_case_fr": "Site de téléchargement d’une application de bureau",
   "catalogue_description": "A site for a Mac and Windows app. The app’s window leads, then one feature per section, a price card, downloads, release notes and answers.",
-  "catalogue_description_fr": "Un site pour une application Mac et Windows. La fenêtre de l’app en tête, puis une fonction par section, une carte de prix, les téléchargements, les nouveautés et une FAQ."
+  "catalogue_description_fr": "Un site pour une application Mac et Windows. La fenêtre de l’app en tête, puis une fonction par section, une carte de prix, les téléchargements, les nouveautés et une FAQ.",
+  "elements": [
+    {
+      "page": "",
+      "heading": "Point at it",
+      "title": "Feature stories",
+      "title_fr": "Fonctions illustrées"
+    },
+    {
+      "page": "",
+      "heading": "And the small things",
+      "title": "Feature grid",
+      "title_fr": "Grille de fonctions"
+    },
+    {
+      "page": "",
+      "heading": "Try it for 14 days",
+      "title": "Price card",
+      "title_fr": "Carte de prix"
+    },
+    {
+      "page": "",
+      "heading": "Download App",
+      "title": "Download panel",
+      "title_fr": "Téléchargements"
+    },
+    {
+      "page": "release-notes",
+      "title": "Release notes",
+      "title_fr": "Notes de version"
+    }
+  ]
 }
