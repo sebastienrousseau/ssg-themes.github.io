@@ -84,7 +84,7 @@ layout: "app"
 ---
 <section class="cc-panel cc-span-12" aria-labelledby="all-heading">
 <header class="cc-panel-head"><h2 id="all-heading">All findings</h2><p>7 open, 1 resolved. Select an ID to open its details.</p></header>
-<div class="cc-toolbar" data-cc-toolbar="findings-grid" hidden>
+<div class="cc-toolbar" data-cc-toolbar="findings-grid">
 <div class="cc-filter"><label class="visually-hidden" for="findings-filter">Filter findings</label><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="findings-filter" type="search" placeholder="Title, host or agent" autocomplete="off" data-cc-filter/></div>
 <div class="cc-chips" role="group" aria-label="Severity"><button class="cc-chip sev-critical" type="button" data-cc-chip="critical" aria-pressed="false"><span class="cc-dot" aria-hidden="true"></span>Critical</button><button class="cc-chip sev-high" type="button" data-cc-chip="high" aria-pressed="false"><span class="cc-dot" aria-hidden="true"></span>High</button><button class="cc-chip sev-medium" type="button" data-cc-chip="medium" aria-pressed="false"><span class="cc-dot" aria-hidden="true"></span>Medium</button><button class="cc-chip sev-low" type="button" data-cc-chip="low" aria-pressed="false"><span class="cc-dot" aria-hidden="true"></span>Low</button></div>
 <p class="cc-result" aria-live="polite" data-one="1 finding shown" data-many="{n} findings shown"></p>

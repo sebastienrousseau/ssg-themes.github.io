@@ -15,8 +15,8 @@ set -euo pipefail
 #               that an explicit choice overrides the operating-system mode
 #   header-words.mjs  no word in a site header splits across two lines, on
 #               every home page at 11 widths
-#   still.mjs   Generator, visited often enough to see a layout shift that
-#               depends on when its script runs
+#   still.mjs   Generator and Dashboard, visited often enough to see a layout
+#               shift that depends on when a script runs
 #   finder.mjs  the gallery search, in both languages and without JavaScript
 #   a11y.mjs    every rendered text run against its real computed background
 #               (7:1, or 4.5:1 for large text), every non-inline target at
