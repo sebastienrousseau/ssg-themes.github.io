@@ -21,6 +21,7 @@ from pathlib import Path
 from urllib.parse import urljoin
 
 import index_policy
+import schema_types
 from seo_audit import ORIGIN, VAGUE, Page, audit
 
 SOCIAL = ("og:title", "og:description", "og:image", "og:url", "og:type", "twitter:card", "twitter:title", "twitter:description", "twitter:image")
@@ -53,9 +54,11 @@ def language_faults(url: str, page: Page, pages: dict[str, Page]) -> int:
 
 
 def broken_data(page: Page) -> int:
+    """Blocks that do not parse, or break a schema.org or Google rule."""
     def bad(block: str) -> bool:
         try:
-            return "@context" not in json.loads(block)
+            data = json.loads(block)
+            return "@context" not in data or bool(schema_types.faults(data))
         except (ValueError, TypeError):
             return True
     return sum(bad(block) for block in page.jsonld)

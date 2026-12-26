@@ -76,6 +76,8 @@ class Facts(unittest.TestCase):
 
     def test_broken_structured_data_counts(self) -> None:
         self.assertEqual(seo_facts.broken_data(self.parse('<script type="application/ld+json">{oops</script>')), 1)
+        app = '{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "x"}'
+        self.assertEqual(seo_facts.broken_data(self.parse(f'<script type="application/ld+json">{app}</script>')), 1)
 
     def test_the_same_text_gives_the_same_number(self) -> None:
         self.assertEqual(seo_facts.digest(" A title "), seo_facts.digest("a title"))
