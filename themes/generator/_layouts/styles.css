@@ -418,6 +418,9 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
   gap: var(--space-3xs);
   margin-inline: auto;
 }
+/* Labels are words and never break inside one: the row becomes the menu
+   before the longest locale stops fitting. */
+.site-nav a, .nav-cta { white-space: nowrap; }
 .site-nav a {
   display: inline-flex;
   align-items: center;
@@ -486,7 +489,7 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
 .nav-cta:hover { color: var(--accent-ink); }
 .nav-cta:hover span { background: var(--accent-hover); }
 
-@media (max-width: 62rem) {
+@media (max-width: 72rem) {
   .nav-cta { display: none; }
 }
 
@@ -517,7 +520,7 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 #ssg-search-btn span,
 #ssg-search-btn kbd { display: none; }
 
-@media (max-width: 62rem) {
+@media (max-width: 72rem) {
   .nav-toggle { display: inline-flex; }
   .site-nav {
     position: absolute;
@@ -578,7 +581,7 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 /* Without the script there is no disclosure: the links take a row of
    their own and wrap (WCAG 1.4.10). */
 .no-js .nav-toggle { display: none !important; }
-@media (max-width: 62rem) {
+@media (max-width: 72rem) {
   .no-js .header-inner { flex-wrap: wrap; padding-block: var(--space-3xs); }
   .no-js .site-nav {
     position: static;

@@ -220,6 +220,9 @@ body.style-product {
   display: inline-flex; align-items: center; min-height: 44px; padding: 0 0.7rem;
   color: var(--ink); font-size: 0.875rem; letter-spacing: -0.016em; text-decoration: none;
 }
+/* Labels are words and never break inside one: the row becomes the menu
+   before the longest locale stops fitting. */
+.brand, .site-nav a { white-space: nowrap; }
 .site-nav a:hover { color: var(--accent); }
 .site-nav a[aria-current] { font-weight: 600; }
 .site-nav .nav-cta {
@@ -536,7 +539,7 @@ main:has(> .footnotes:last-child) { padding-bottom: 2.5rem; }
 }
 
 /* ------------------------------------------------------ narrow layouts */
-@media (max-width: 56rem) {
+@media (max-width: 66rem) {
   .nav-toggle { display: inline-flex; }
   .site-nav { display: none; order: 10; flex-basis: 100%; flex-direction: column; align-items: stretch; padding: 0.5rem 0 1rem; }
   .site-nav[data-open="true"] { display: flex; }
@@ -610,7 +613,7 @@ main:has(> .footnotes:last-child) { padding-bottom: 2.5rem; }
 /* The shortcut hint is visible text outside the button's accessible name
    (label-content-name-mismatch), so it is not shown in the nav. */
 .site-nav #ssg-search-btn kbd { display: none; }
-@media (max-width: 56rem) {
+@media (max-width: 66rem) {
   .site-nav #ssg-search-btn { width: 100%; margin: 0.75rem 0 0; justify-content: center; }
 }
 

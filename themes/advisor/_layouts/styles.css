@@ -414,7 +414,7 @@
   .style-advisor .site-footer p,
   .style-advisor .site-footer h2 { color: var(--st-on-brand); }
 
-  @media (max-width: 64rem) {
+  @media (max-width: 79.99rem) {
     .style-advisor .site-nav { background: var(--st-paper); }
     .style-advisor .search-slot { flex: 0 0 auto; width: 2.75rem; min-width: 2.75rem; }
   }
@@ -631,7 +631,10 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .site-nav > #ssg-search-btn span, .site-nav > #ssg-search-btn kbd, .search-slot > #ssg-search-btn span, .search-slot > #ssg-search-btn kbd { display: none; }
 }
 
-@media (max-width: 64rem) {
+/* Labels are words and never break inside one: the row becomes the menu
+   before the longest locale stops fitting. */
+.brand, .site-nav a { white-space: nowrap; }
+@media (max-width: 79.99rem) {
 .header-inner { flex-wrap: wrap; padding-block: 0.6rem; }
 .brand { margin-inline-end: auto; }
 .nav-toggle { display: inline-flex; }
@@ -641,6 +644,9 @@ figcaption { margin-block-start: 1.5rem; color: var(--ink-muted); }
 .site-nav .nav-cta { margin-inline-start: 0; justify-content: center; }
 .no-js .nav-toggle { display: none; }
 .no-js .site-nav { display: flex; }
+}
+
+@media (max-width: 64rem) {
 .mode-toggle span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .split-head, .quote-grid { grid-template-columns: 1fr; }
 .service-grid { grid-template-columns: 1fr; }
