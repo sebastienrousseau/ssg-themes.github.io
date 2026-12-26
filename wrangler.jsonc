@@ -1,0 +1,31 @@
+// SPDX-License-Identifier: Apache-2.0 OR MIT
+// Serves public/ from Cloudflare (Workers static assets). The top level is
+// the preview, on workers.dev only; the production environment takes the
+// gallery's own host. scripts/edge_files.py checks the limits this relies on.
+{
+  "name": "ssg-themes-preview",
+  "compatibility_date": "2026-11-30",
+  "main": "worker/notFound.js",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/404", "/404/", "/fr/404", "/fr/404/"],
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  },
+  "send_metrics": false,
+  "workers_dev": true,
+  "preview_urls": false,
+  "env": {
+    "production": {
+      "name": "ssg-themes",
+      "workers_dev": false,
+      "routes": [
+        {
+          "pattern": "themes.static-site-generator.com/*",
+          "zone_name": "static-site-generator.com"
+        }
+      ]
+    }
+  }
+}

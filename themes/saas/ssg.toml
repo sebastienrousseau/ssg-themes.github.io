@@ -48,7 +48,7 @@ enabled = true
 
 # Security headers for platforms that read `_headers`.
 #
-# GitHub Pages ignores this file, so it does nothing for the showcase — it
+# The gallery does not publish this file: its host sets the headers. It
 # is here because the themes are distributable and a user deploying to
 # Netlify or Cloudflare gets the headers for free. It also carries
 # `frame-ancestors`, which a <meta> CSP cannot express, closing the one gap

@@ -22,9 +22,9 @@ permissions:
 concurrency:
   # A called run shares the caller's ref, so without the workflow name in
   # the key a version probe on main would cancel an in-flight deploy.
-  group: pages-${{ github.workflow }}-${{ github.ref }}
+  group: site-${{ github.workflow }}-${{ github.ref }}
   # Superseded PR runs are cancelled; a run on main is left to finish so
-  # a new push cannot cut a Pages deploy off halfway.
+  # a new push cannot cut a deploy off halfway.
   cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
@@ -95,7 +95,7 @@ jobs:
         run: make test
 
       - name: Structure gate
-        run: python3 scripts/validate.py
+        run: make check-structure
 
       - name: Contrast gate (WCAG 1.4.6 AAA text, 1.4.11 non-text)
         run: python3 scripts/contrast.py
@@ -372,31 +372,42 @@ jobs:
         run: |
           echo "${RESULTS}" | python3 -c "import json,sys; r={k: v['result'] for k, v in json.load(sys.stdin).items()}; print(r); sys.exit(0 if set(r.values()) == {'success'} else 1)"
 
-  deploy:
+  # Preview on every pull request from this repository, on workers.dev only.
+  # Forks and Dependabot get no secrets, so they have no preview.
+  preview:
+    needs: build
+    if: >-
+      github.event_name == 'pull_request' && inputs.ssg_version == ''
+      && github.event.pull_request.head.repo.full_name == github.repository
+      && github.actor != 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps: &deploy
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: "22"
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: public
+          path: public/
+      - name: Deploy and check
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          TARGET: ${{ github.job }}
+        run: bash scripts/deploy.sh "${TARGET}"
+
+  production:
     needs: gate
     # `inputs.ssg_version` is empty for push and dispatch, and set only for
     # a probe called by ssg-version.yml, which gates but must never publish.
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && inputs.ssg_version == ''
     runs-on: ubuntu-latest
     timeout-minutes: 15
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
     environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
-        with:
-          name: public
-          path: public
-
-      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
-
-      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
-        with:
-          path: public
-
-      - id: deployment
-        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      name: production
+      url: https://themes.static-site-generator.com/
+    steps: *deploy

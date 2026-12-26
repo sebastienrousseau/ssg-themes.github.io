@@ -36,8 +36,7 @@ cd "$(git rev-parse --show-toplevel)"
 THEMES=(research product dashboard investment ecommerce portfolio saas docs app generator blog advisor ide academic cli audio science payments club accounting opensource specification platform font planner security ai banking data consulting)
 TARGET="${1:-all}"
 
-# Where GitHub Pages actually serves this repository. Confirm with:
-#   gh api repos/<owner>/<repo>/pages --jq .html_url
+# Where the site is served: the production route in wrangler.jsonc.
 #
 # A dedicated subdomain, so the site is served from the root of its own
 # host. It used to be a project path under sebastienrousseau.com, which
@@ -230,8 +229,7 @@ build_theme() {
   # theirs to carry, and a user copying a theme must not inherit it.
   #
   # The showcase overrides it here. SHOWCASE_BASE_URL must match where
-  # GitHub Pages actually serves this repo: it is a *project* site, so the
-  # repository name is part of the path. Getting this wrong is silent —
+  # the production route in wrangler.jsonc. Getting this wrong is silent —
   # canonical URLs, hreflang, JSON-LD and the fingerprinted `_csp/` and
   # `_islands/` prefixes are all derived from it.
   local staged_config="${BUILD_TMP}/${theme}.ssg.toml"
@@ -336,7 +334,8 @@ fi
 # retired on 2026-12-20; their paths were deployed too, so each keeps a stub
 # that says so and names the closest kept theme.
 #
-# GitHub Pages serves no redirect rules, so this is the static equivalent:
+# On Cloudflare each stub also becomes a 301 (scripts/edge_files.py). The stub
+# is the equivalent for a host that serves no redirect rules:
 # a canonical pointing at the new home for crawlers, a meta refresh for
 # browsers, and a visible link for anyone with JavaScript and refresh
 # disabled. Deliberately not a copy of the site: two live copies of the
@@ -587,8 +586,14 @@ if [[ -f "showcase/ssg.toml" && -d "showcase/layout" ]]; then
   SHOWCASE_OUT="${BUILD_TMP}/showcase-out"
   mkdir -p "${SHOWCASE_OUT}"
 
+  # The list and each theme's own page are written from the manifests, the
+  # built demos and showcase/shots.json: see scripts/gallery_pages.py.
+  SHOWCASE_CONTENT="${BUILD_TMP}/showcase-content"
+  python3 scripts/gallery_pages.py "${SHOWCASE_CONTENT}" "${SHOWCASE_BASE_URL}" public
+
   sed -e "s|^base_url = .*|base_url = \"${SHOWCASE_BASE_URL}\"|" \
       -e "s|SHOWCASE_OUT|${SHOWCASE_OUT}|" \
+      -e "s|^content_dir = .*|content_dir = \"${SHOWCASE_CONTENT}\"|" \
       "showcase/ssg.toml" > "${BUILD_TMP}/showcase.ssg.toml"
 
   "${SSG}" build -f "${BUILD_TMP}/showcase.ssg.toml"
@@ -607,6 +612,8 @@ if [[ -f "showcase/ssg.toml" && -d "showcase/layout" ]]; then
         public/fr/sitemap.xml public/fr/news-sitemap.xml \
         public/404/sitemap.xml public/404/news-sitemap.xml \
         public/fr/404/sitemap.xml public/fr/404/news-sitemap.xml
+  # The generator writes a feed set beside every page; no page links to it.
+  find public/themes public/fr/themes -type f ! -name index.html -delete
 
   # The gallery's own social preview, showcase/images/screenshot.png.
   # Without one, `og:image` and `twitter:image` pointed at the generator's
@@ -621,20 +628,6 @@ else
   echo "       disk, and a third-party CSS framework was once pasted over its" >&2
   echo "       styles unnoticed)." >&2
   exit 1
-fi
-
-# GitHub Pages reads the custom domain from this file in the published
-# artifact. Without it, a deploy silently reverts the site to the
-# *.github.io default and every canonical URL on the site points
-# somewhere that no longer serves it.
-# Only when the site owns the whole host. A base URL carrying a path is a
-# project site served under someone else's domain, where a CNAME would be
-# wrong.
-if [[ -z "${SHOWCASE_PATH_PREFIX:-}" ]]; then
-  SHOWCASE_HOST="${SHOWCASE_BASE_URL#https://}"
-  SHOWCASE_HOST="${SHOWCASE_HOST%%/*}"
-  printf '%s\n' "${SHOWCASE_HOST}" > "public/CNAME"
-  echo "==> CNAME -> ${SHOWCASE_HOST}"
 fi
 
 # Root-level agent discovery for the gallery. Each theme gets its own
@@ -738,5 +731,8 @@ python3 scripts/facts.py "${TARGET}"
 # The AI-discovery surface is a claim like any other: JSON-LD must parse,
 # posts must carry article-level schema, and llms.txt/agents.txt must exist.
 python3 scripts/structured_data.py public
+
+# Redirects and upload rules for Cloudflare Workers, and its limits.
+python3 scripts/edge_files.py "${SHOWCASE_BASE_URL}" public
 
 echo "==> showcase built into public/"
