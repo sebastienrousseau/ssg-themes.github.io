@@ -33,6 +33,8 @@ import re
 import sys
 from pathlib import Path
 
+import index_policy
+
 STRAY = ("robots.txt", "sitemap.xml", "news-sitemap.xml", "rss.xml", "manifest.json")
 ALTERNATE = re.compile(r'(<(?:link|xhtml:link)\b[^>]*\bhreflang="[^"]*"[^>]*\bhref=")([^"]*?)index\.html(")')
 HREFLANG_LINK = re.compile(r'\s*<link\b[^>]*\bhreflang="[^"]*"[^>]*\bhref="([^"]*)"[^>]*/?>')
@@ -234,13 +236,14 @@ def main() -> int:
                 changed += 1
         changed += _strip_hreflang_to_noindex(root)
         changed += add_missing_alternates(root, THEMES_DIR / root.name / "content")
+        hidden = index_policy.apply(root)
         for sitemap in root.glob("sitemap-*.xml"):
             text = sitemap.read_text(encoding="utf-8")
             fixed = ALTERNATE.sub(r"\1\2\3", re.sub(r"(<loc>[^<]*?)index\.html(</loc>)", r"\1\2", text))
             if fixed != text:
                 sitemap.write_text(fixed, encoding="utf-8")
         removed = prune(root)
-        print(f"seo-head: {root}: {changed} page(s) aligned, {removed} stray file(s) removed")
+        print(f"seo-head: {root}: {changed} page(s) aligned, {removed} stray file(s) removed, {hidden} thin sample page(s) kept out of search")
     return 0
 
 

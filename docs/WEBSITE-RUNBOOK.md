@@ -54,8 +54,12 @@ and are not repeated here.
 ## 4. Pages and SEO
 
 - [x] Canonical, og:url, hreflang, sitemap and links use `/x/`; titles up to 60;
-  descriptions of 110 to 160, unique; one h1 (2026-12-26 `make check-seo`: 712
-  indexable pages, 0 findings).
+  descriptions of 110 to 160, unique; one h1 (2026-12-26 `make check-seo` and
+  `make check-seo-proof`: 504 indexable pages, 0 findings, 5,040 points of
+  5,040). An earlier entry ticked the description rule while the audit
+  accepted 70 characters; the audit now enforces 110.
+- [x] Thin sample pages of the demos are noindex (`scripts/index_policy.py`:
+  208 pages).
 - [x] noindex on the 404 pages; not in the sitemap.
 - [x] JSON-LD valid (`make check-schema`: 778 pages).
 - [x] llms.txt, for the gallery and for every theme.

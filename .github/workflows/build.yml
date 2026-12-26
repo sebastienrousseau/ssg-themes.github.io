@@ -251,6 +251,35 @@ jobs:
           AAA_PART: ${{ matrix.part }}
         run: bash tests/aaa/run.sh
 
+  # Every indexable page is rated out of ten, and Lean 4 proves the result.
+  seo:
+    name: Search readiness (Lean proof)
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Download the build
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: public
+          path: public/
+      - name: Install elan (Lean toolchain manager) v4.5.0
+        run: |
+          curl -fsSLo "$RUNNER_TEMP/elan-init.sh" \
+            https://raw.githubusercontent.com/leanprover/elan/v4.5.0/elan-init.sh
+          echo "a620ff1641616222c8d37c54845492004bb84d6877cdbc944dd65c1aa685bf53  $RUNNER_TEMP/elan-init.sh" | sha256sum -c -
+          sh "$RUNNER_TEMP/elan-init.sh" -y --default-toolchain none
+      - name: Audit
+        run: make check-seo
+      - name: Rate and prove
+        run: make check-seo-proof
+
   links:
     name: Broken link check
     needs: build
@@ -361,7 +390,7 @@ jobs:
   # The required status check. It passes only when the build and every
   # browser gate pass, so branch protection keeps meaning "all gates".
   gate:
-    needs: [build, browser, aaa, links, pa11y, lighthouse]
+    needs: [build, seo, browser, aaa, links, pa11y, lighthouse]
     if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 5

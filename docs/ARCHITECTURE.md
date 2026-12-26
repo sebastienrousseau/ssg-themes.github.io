@@ -25,6 +25,9 @@ flowchart LR
 | `showcase/` | The gallery's layouts, styles, script, wording and picture list |
 | `config/taxonomy.json` | The categories, and the rule that proves each tag |
 | `scripts/build.sh` | Builds each theme, repairs known generator faults, builds the gallery |
+| `showcase/copy/` | The words written for each theme's page, in both languages |
+| `scripts/index_policy.py` | Keeps the demos' thin sample pages out of search |
+| `scripts/seo_facts.py`, `.github/lean/` | Measures every indexable page, and proves its score |
 | `scripts/gallery_pages.py` | Writes the list and a page per theme, in both languages |
 | `scripts/edge_files.py` | Writes the redirects and checks the host's limits |
 | `scripts/validate.py` | Checks the sources before a build |

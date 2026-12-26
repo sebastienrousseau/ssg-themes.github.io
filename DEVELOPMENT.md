@@ -52,6 +52,8 @@ Lighthouse):
 | `make check-links` | internal links (linkinator) |
 | `make check-pa11y` | axe and HTML_CodeSniffer at WCAG2AAA |
 | `make check-schema` | JSON-LD on every page |
+| `make check-seo` | titles, descriptions, languages, sitemap and duplicate text across the domain |
+| `make check-seo-proof` | every indexable page rated out of ten, proved in Lean 4 (needs [`elan`](https://github.com/leanprover/elan)) |
 | `make check-lighthouse` | mobile and desktop Lighthouse (not in `make check`) |
 
 Each gate prints how much it measured, so a gate that stopped testing

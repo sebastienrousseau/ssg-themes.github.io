@@ -18,6 +18,14 @@ step by 0.0.1 per release. The full notes for each release live in
 - Search on the gallery by word, category, tag and colour. The address keeps
   the choice, so a filtered list can be shared.
 
+- Copy written for each theme's page: a search title and description, a
+  headline, three reasons to choose it, a caption for every picture, and the
+  three commands that start a site.
+
+- A score out of ten for every indexable page, measured on the built site and
+  proved in Lean 4. CI stops a release in which one page loses one point, and
+  now also runs the search audit, which was a manual command before.
+
 - GOVERNANCE.md, SUPPORT.md, CITATION.cff, KEYS.asc, CODEOWNERS, issue and
   pull request templates, and the architecture, policies, benchmarks and
   website documents.
@@ -33,6 +41,10 @@ step by 0.0.1 per release. The full notes for each release live in
 
 - The gallery, README.md and llms.txt list the themes A to Z.
 
+- 208 sample pages of the demos, such as thank-you pages and one-post tag lists,
+  ask not to be indexed: each has fewer than 150 words, or is the translation
+  of one that has. 504 pages stay in the sitemap.
+
 - README.md follows the standard template, and CI checks its sections.
 
 ### Fixed
@@ -44,6 +56,15 @@ step by 0.0.1 per release. The full notes for each release live in
   break in the middle of a word on tablets and small laptops.
 
 - Generator no longer shifts by a few pixels as it draws its first phrase.
+
+- Structured data in 22 themes and the gallery described the whole site with
+  the text of the current page.
+
+- 19 descriptions shorter than 110 characters.
+
+- The page-weight gate counts every stylesheet and script a page loads. It had
+  missed the main ones, so the published figures were too low and the 20 KB
+  limit did not hold. The limit is now 30 KB, and 45 KB for Generator.
 
 ## [0.0.7] - 2026-12-26
 

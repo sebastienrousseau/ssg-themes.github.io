@@ -135,7 +135,7 @@ table is written from each `theme.json` by `scripts/gallery_cards.py`.
 | [IDE](https://themes.static-site-generator.com/themes/ide/) | A site for an AI code editor. It shows the editor, then the steps from plan to ship, prices, downloads, release notes, docs and a changelog. | AI code editor or IDE website |
 | [Investment](https://themes.static-site-generator.com/themes/investment/) | A site for a private equity firm. It shows what the firm backs, a sample portfolio, the team, insights and responsible investing, with every figure marked as a sample. | Private equity firm website |
 | [Opensource](https://themes.static-site-generator.com/themes/opensource/) | A site for an open-source project. A download hero shows the app, then features in bands, editions side by side, downloads, releases, contributors and sponsors. | Open-source project website |
-| [Payments](https://themes.static-site-generator.com/themes/payments/) | A site for a payments company. It covers payment tracking, ISO 20022 standards, a developer API, global reach, security proof and insights. | Payments-infrastructure website |
+| [Payments](https://themes.static-site-generator.com/themes/payments/) | A site for a payments company. It covers payment tracking, ISO 20022 standards, a developer API, global reach, security proof and insights. | Payments company website |
 | [Planner](https://themes.static-site-generator.com/themes/planner/) | A journal for short daily notes. It has a lead entry with a landscape photo, a page for each date and an archive sorted by topic. | Personal productivity journal |
 | [Platform](https://themes.static-site-generator.com/themes/platform/) | A site for a company with a family of products. The home page has product cards and a family table, then a long product page with a score, and docs. | Developer platform evidence site |
 | [Portfolio](https://themes.static-site-generator.com/themes/portfolio/) | A portfolio for a creative director. It uses ivory and antique gold, golden-ratio proportions and case studies led by photos. | Creative direction portfolio |
@@ -179,10 +179,10 @@ Measured on the 0.0.8 build by the gates in this repository.
 
 | Scenario | Result | Environment |
 | :--- | ---: | :--- |
-| Gallery home page, HTML, CSS and JavaScript | 15.0 KB | gzip level 9 |
-| Theme page in the gallery, heaviest of 60 | 10.6 KB | gzip level 9 |
-| Theme home page, median of 30 | 10.0 KB | gzip level 9 |
-| Theme home page, heaviest (Academic) | 59.4 KB | gzip level 9 |
+| Gallery home page, HTML, CSS and JavaScript | 27.0 KB | gzip level 9 |
+| Theme page in the gallery, heaviest of 60 | 23.5 KB | gzip level 9 |
+| Theme home page, median of 30 | 22.7 KB | gzip level 9 |
+| Theme home page, heaviest (Academic) | 75.6 KB | gzip level 9 |
 | Colour pairs that pass AAA contrast | 1318 of 1318 | `scripts/contrast.py` |
 | Full build, 778 pages | 37 s | Ryzen AI 9 HX 370, Linux |
 

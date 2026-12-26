@@ -146,7 +146,7 @@ build-banking:
 
 # `check-weight` needs a build to inspect, so it depends on one. The other
 # two gates read source and run standalone.
-check: test check-structure check-contrast check-wordlist build check-copy check-weight check-sri check-a11y-report check-chrome check-audit check-responsive check-aaa check-links check-pa11y check-schema
+check: test check-structure check-contrast check-wordlist build check-copy check-weight check-sri check-a11y-report check-chrome check-audit check-responsive check-aaa check-links check-pa11y check-schema check-seo check-seo-proof
 	@echo "All gates passed."
 
 # Unit tests for the scripts that rewrite built HTML, and for the theme
@@ -180,6 +180,11 @@ check-schema:
 .PHONY: check-seo
 check-seo:
 	@$(PYTHON) scripts/seo_audit.py public $(THEMES)
+
+# Every indexable page rated out of ten, and the result proved in Lean 4.
+.PHONY: check-seo-proof
+check-seo-proof:
+	@bash scripts/seo_proof.sh
 
 # This is intentionally separate from `check`: CI does not clone the sibling
 # CloudCDN repository. Override its location with CLOUDCDN_ROOT when needed.
