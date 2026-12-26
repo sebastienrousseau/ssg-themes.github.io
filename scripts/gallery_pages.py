@@ -12,7 +12,6 @@ Usage:  gallery_pages.py <staging-folder> <site-url> [public]
 from __future__ import annotations
 
 import json
-import re
 import shutil
 import sys
 from html import escape
@@ -27,7 +26,6 @@ REPO = Path(__file__).resolve().parents[1]
 MARKER = "<!-- gallery -->"
 REPOSITORY = "https://github.com/sebastienrousseau/ssg-themes.github.io"
 ORIGIN = "https://themes.static-site-generator.com"
-TITLE_LIMIT, DESCRIPTION_RANGE = 60, (110, 160)
 
 
 def text(value: str) -> str:
@@ -158,7 +156,20 @@ class Gallery:
             f'<div class="tile-ctas"><a class="button button-elevated" href="{self.demo(theme)}">{text(say["open_demo"])}</a>{downloads}</div>',
             "</header>",
             f'<div class="tp-screen">{self.image(theme, "screen", say["preview"].format(theme.name), "(max-width: 90rem) 94vw, 85rem", eager=True)}</div>',
-            f'<p class="tp-statement">{text(theme.copy("catalogue_description", self.locale))}</p>'))
+            f'<h2 class="tp-statement">{text(theme.say(self.locale)["headline"])}</h2>',
+            f'<p class="tp-intro">{text(theme.copy("catalogue_description", self.locale))}</p>'))
+
+    def points(self, theme: Theme) -> str:
+        tiles = "".join(f"<li><h3>{text(title)}</h3><p>{text(line)}</p></li>" for title, line in theme.say(self.locale)["points"])
+        return (f'<section class="tp-section tp-points" aria-labelledby="points">\n<div class="tp-head">'
+                f'<h2 id="points">{text(self.say["points"].format(theme.name))}</h2></div>\n<ul>{tiles}</ul>\n</section>')
+
+    def start(self, theme: Theme) -> str:
+        """How to use it: the three commands, and what to change first."""
+        code = escape(f"curl -LO {ORIGIN}/downloads/{theme.slug}.zip\nunzip {theme.slug}.zip -d themes\nssg build -f themes/{theme.slug}/ssg.toml")
+        steps = "".join(f"<li>{text(step)}</li>" for step in self.say["start_steps"])
+        block = f'<pre tabindex="0" role="region" aria-label="{text(self.say["start_code"])}"><code>{code}</code></pre>'
+        return self.section("start", f'<div class="tp-steps"><ol>{steps}</ol>{block}</div>', self.say["start_lead"].format(theme.name))
 
     def section(self, key: str, body: str, lead: str = "") -> str:
         intro = f'<p class="tp-lead">{text(lead)}</p>' if lead else ""
@@ -167,12 +178,13 @@ class Gallery:
 
     def elements(self, theme: Theme) -> str:
         tiles = []
-        for number, element in enumerate(theme.data["elements"], 1):
+        for number, (element, line) in enumerate(zip(theme.data["elements"], theme.say(self.locale)["elements"], strict=False), 1):
             title = element["title_fr" if self.locale == "fr" else "title"]
             alt = self.say["element_alt"].format(element=title, theme=theme.name)
             picture = self.image(theme, f"element-{number}", alt, "(max-width: 40rem) 92vw, (max-width: 64rem) 46vw, 42rem")
             tiles.append(f'<li><figure><div class="card-shot">{picture}</div><figcaption>'
                          f'<a class="card-link" href="{theme.element_url(element, self.locale)}">{text(title)}</a>'
+                         f'<p class="tp-caption">{text(line)}</p>'
                          "</figcaption></figure></li>")
         return self.section("elements", '<ul class="tp-shots">\n' + "\n".join(tiles) + "\n</ul>", self.say["elements_lead"])
 
@@ -229,30 +241,12 @@ class Gallery:
                 {"@type": "ListItem", "position": n, "name": name, "item": url} for n, (name, url) in enumerate(crumbs, 1)]}]}
         return f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>'
 
-    def title(self, theme: Theme) -> str:
-        use, category = theme.copy("use_case", self.locale), self.label("categories", theme.category)
-        options = [t.format(use=use, name=theme.name, category=category) for t in self.say["titles"]]
-        return next((t for t in options if len(t) <= TITLE_LIMIT), options[-1])
-
-    def description(self, theme: Theme) -> str:
-        """Whole sentences of its description, topped up to a useful length."""
-        low, high = DESCRIPTION_RANGE
-        copy = ""
-        for sentence in re.split(r"(?<=[.!?])\s+", theme.copy("catalogue_description", self.locale)):
-            if len(copy) + len(sentence) + 1 > high:
-                break
-            copy = f"{copy} {sentence}".strip()
-        for ending in self.say["descriptions"]:
-            if len(copy) < low and len(copy + ending) <= high:
-                copy += ending
-        return copy
-
     def theme_page(self, theme: Theme) -> tuple[dict, str]:
-        title, description = self.title(theme), self.description(theme)
+        title, description = theme.say(self.locale)["title"], theme.say(self.locale)["description"]
         related = "\n".join(self.card(other) for other in gallery_data.similar(theme, self.themes))
         body = "\n".join((
-            f'<article class="tp" data-theme-page="{theme.slug}">', self.hero(theme), self.elements(theme), self.modes(theme),
-            f'<div class="tp-pair">{self.colours(theme)}\n{self.tags(theme)}</div>', self.details(theme),
+            f'<article class="tp" data-theme-page="{theme.slug}">', self.hero(theme), self.points(theme), self.elements(theme), self.modes(theme),
+            f'<div class="tp-pair">{self.colours(theme)}\n{self.tags(theme)}</div>', self.start(theme), self.details(theme),
             self.section("related", f'<div class="cards">\n{related}\n</div>'), self.pager(theme), "</article>",
             self.graph(theme, title, description)))
         meta = {"title": title, "description": description, "layout": "theme", "page_path": f"themes/{theme.slug}/",

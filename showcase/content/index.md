@@ -2,7 +2,7 @@
 name: "SSG Themes"
 short_name: "SSG"
 title: "Static Site Generator Themes | Live Demos and Downloads"
-description: "Compare static site themes for documentation, portfolios, publications and product sites. Open a live demo, see how the layout works and download its source."
+description: "Free Static Site Generator themes for portfolios, shops, blogs, docs and dashboards. Explore each one, try the live demo and download the source."
 keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, blog, advisor, ide, academic, cli, audio, science, payments, club, accounting, opensource, specification, platform, font, planner, security, ai, banking, data, consulting"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -10,7 +10,7 @@ layout: "index"
 language: "en-GB"
 eyebrow: "Themes for Static Site Generator"
 headline: "Good design starts with a purpose."
-lead: "Free themes for Static Site Generator, each built for one kind of site. Open a live demo, check how it scores and download the source."
+lead: "Free themes for Static Site Generator, each designed for one kind of site. Find yours, try the live demo and make it your own."
 news_publication_date: "2026-09-13"
 nav_label_home: "Home"
 nav_label_themes: "Themes"
@@ -84,7 +84,7 @@ stat_thirdparty: "third-party requests, on any page. Images load from our own CD
             </tr>
             <tr>
               <th scope="row">Page weight</th>
-              <td>Every page under 20 KB gzipped including its CSS and JS; every theme under 50 KiB transferred including its images; zero third-party subresources</td>
+              <td>Every page within its gzipped budget, CSS and JS included: 30 KB, or the figure a larger theme declares. Lighthouse holds the full transfer, images included, to a budget too. No third-party subresources</td>
             </tr>
             <tr>
               <th scope="row">Accessibility</th>

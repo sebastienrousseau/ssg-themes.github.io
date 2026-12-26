@@ -22,6 +22,7 @@ import theme_shots
 
 LOCALES = ("en", "fr")
 FRENCH = re.compile(r'<link\b(?=[^>]*\bhreflang="?fr)[^>]*\bhref="?([^"\s>]+)')
+MENU = re.compile(r'<a\b(?=[^>]*\bdata-lang="?fr)[^>]*\bhref="?([^"\s>]+)')
 HEADING = re.compile(r"<h([1-3])([^>]*)>(.*?)</h\1>", re.DOTALL)
 IDENTIFIER = re.compile(r'\bid="?([^"\s>]+)')
 MARKUP = re.compile(r"<[^>]+>")
@@ -46,6 +47,7 @@ class Theme:
     layouts: int
     pages: int
     demo: Path
+    words: dict
 
     @property
     def name(self) -> str:
@@ -63,6 +65,10 @@ class Theme:
     def copy(self, key: str, locale: str) -> str:
         return self.data[f"{key}_fr" if locale == "fr" else key]
 
+    def say(self, locale: str) -> dict:
+        """Its page's own copy: title, description, headline, points, captions."""
+        return self.words[locale]
+
     def picture(self, name: str) -> tuple[str, str, int, int]:
         """src, srcset, width and height of one picture."""
         rungs, (_, ratio) = self.shots["pictures"][name], theme_shots.RUNGS[theme_shots.kind(name)]
@@ -78,7 +84,9 @@ class Theme:
         place = self.position(element, html)
         path = f"/{self.slug}/{page}"
         if locale == "fr":
-            path = "/" + FRENCH.search(html).group(1).split("//", 1)[-1].split("/", 1)[1]
+            # A page kept out of search names no alternate; its menu still does.
+            link = (FRENCH.search(html) or MENU.search(html)).group(1)
+            path = "/" + link.split("//", 1)[-1].split("/", 1)[1]
             french = self.demo / path.removeprefix(f"/{self.slug}/") / "index.html"
             html = french.read_text(encoding="utf-8")
         if place is None:
@@ -99,12 +107,27 @@ class Theme:
 
 def load(root: Path, public: Path) -> list[Theme]:
     """Every theme, A to Z by the name a reader sees."""
-    words, shots, found = taxonomy.load(root), theme_shots.load(root), []
+    words, shots, pages, found = taxonomy.load(root), theme_shots.load(root), page_copy(root), []
     for folder in gallery_cards.themes(root):
         demo, data = public / folder.name, gallery_cards.manifest(folder)
         found.append(Theme(folder.name, data, shots[folder.name], tuple(taxonomy.tags(demo, words)),
-                           gallery_cards.layout_count(folder), len(taxonomy.demo_pages(demo)), demo))
+                           gallery_cards.layout_count(folder), len(taxonomy.demo_pages(demo)), demo, pages[folder.name]))
     return sorted(found, key=lambda theme: theme.name.casefold())
+
+
+def page_copy(root: Path) -> dict:
+    """The words written for each theme's page, by theme and language."""
+    found: dict = {}
+    for file in sorted((root / "showcase" / "copy").glob("*.json")):
+        found |= json.loads(file.read_text(encoding="utf-8"), object_hook=typeset)
+    return found
+
+
+def typeset(node: dict) -> dict:
+    """French sets a no-break space before : ; ? and !"""
+    if "fr" in node:
+        node["fr"] = json.loads(re.sub(r" ([:;?!])", "\u00a0\\1", json.dumps(node["fr"], ensure_ascii=False)))
+    return node
 
 
 def similar(theme: Theme, others: list[Theme], count: int = 3) -> list[Theme]:

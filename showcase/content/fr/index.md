@@ -2,7 +2,7 @@
 name: "SSG Themes"
 short_name: "SSG"
 title: "Thèmes Static Site Generator | Démos et sources"
-description: "Comparez des thèmes de sites statiques pour la documentation, les portfolios et les publications. Ouvrez une démo, puis téléchargez la source."
+description: "Des thèmes gratuits pour Static Site Generator : portfolio, boutique, blog, documentation, tableau de bord. Essayez la démo, puis téléchargez la source."
 keywords: "ssg themes, static site generator, accessible themes, research, product, dashboard, investment, ecommerce, generator, portfolio, saas, docs, app, blog, advisor, ide, academic, cli, audio, science, payments, club, accounting, opensource, specification, platform, font, planner, security, ai, banking, data, consulting"
 author: "SSG Theme Suite"
 date: "2026-09-13"
@@ -10,7 +10,7 @@ layout: "index"
 language: "fr-FR"
 eyebrow: "Thèmes pour Static Site Generator"
 headline: "À chaque projet, sa mise en page."
-lead: "Des thèmes gratuits pour Static Site Generator, chacun pensé pour un type de site. Ouvrez une démo, voyez ses résultats et téléchargez les sources."
+lead: "Des thèmes gratuits pour Static Site Generator, chacun pensé pour un type de site. Trouvez le vôtre, essayez la démo et adaptez-le."
 news_publication_date: "2026-09-13"
 nav_label_home: "Accueil"
 nav_label_themes: "Thèmes"
@@ -68,7 +68,7 @@ stat_thirdparty: "requête tierce, sur chaque page. Les images viennent de notre
             </tr>
             <tr>
               <th scope="row">Poids de page</th>
-              <td>Chaque page sous 20 Ko gzippés, CSS et JS compris&nbsp;; chaque thème sous 50 Kio transférés, images comprises&nbsp;; aucune sous-ressource tierce</td>
+              <td>Chaque page tient dans son budget gzippé, CSS et JS compris&nbsp;: 30 Ko, ou le chiffre déclaré par un thème plus grand. Lighthouse limite aussi le transfert total, images comprises. Aucune sous-ressource tierce</td>
             </tr>
             <tr>
               <th scope="row">Accessibilité</th>

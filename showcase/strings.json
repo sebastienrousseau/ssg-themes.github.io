@@ -15,11 +15,11 @@
     "modes": "Light, dark and on a phone", "modes_lead": "The theme follows the reader’s system setting, and a button changes it.",
     "colours": "Colours", "colours_lead": "Measured from the home page in light mode.",
     "tags": "Tags", "tags_lead": "Read from the pages of the demo. Pick one to see every theme that has it.",
+    "points": "Why {}", "start": "Start in three steps", "start_lead": "Download {}, build it, then make it yours.", "start_code": "Commands to download and build the theme",
+    "start_steps": ["Download the theme and unpack it. It is free, and the source is yours to change.", "Build it with Static Site Generator. You get plain HTML that any host can serve.", "Swap the sample words and pictures for your own. The pages are Markdown, so no code is needed."],
     "details": "Details", "best_for": "Best for", "layouts": "Page layouts", "pages": "Pages in the demo", "version": "Theme version", "licence": "Licence", "requires": "Needs",
     "every": "Every theme has", "every_list": ["Light and dark modes", "English and French pages", "Text contrast at WCAG AAA", "Pages that read without JavaScript", "No third-party requests", "Built-in search"],
     "related": "Similar themes", "previous": "Previous", "next": "Next", "source": "View the source",
-    "titles": ["{use} | {name} Theme", "{use} | {name}", "{name} Theme | {category} | SSG Themes"],
-    "descriptions": [" See its pages, colours and live demo.", " Live demo and free download.", " Free download."],
     "footer_themes": "All themes", "footer_categories": "Categories", "footer_built": "Built with", "footer_source": "Source repository", "footer_sitemap": "Sitemap", "footer_legal": "Released under the MIT licence."
   },
   "fr": {
@@ -38,11 +38,11 @@
     "modes": "Clair, sombre et sur téléphone", "modes_lead": "Le thème suit le réglage du système, et un bouton permet d’en changer.",
     "colours": "Couleurs", "colours_lead": "Mesurées sur la page d’accueil, en mode clair.",
     "tags": "Étiquettes", "tags_lead": "Lues dans les pages de la démo. Choisissez-en une pour voir tous les thèmes concernés.",
+    "points": "Pourquoi {}", "start": "Trois étapes pour commencer", "start_lead": "Téléchargez {}, générez le site, puis faites-le vôtre.", "start_code": "Commandes pour télécharger et générer le thème",
+    "start_steps": ["Téléchargez le thème et ouvrez l’archive. Il est gratuit, et la source est à vous.", "Lancez Static Site Generator. Vous obtenez du HTML simple, que tout hébergeur sait servir.", "Remplacez les textes et les images d’exemple. Les pages sont en Markdown, sans code à écrire."],
     "details": "En détail", "best_for": "Idéal pour", "layouts": "Gabarits de page", "pages": "Pages de la démo", "version": "Version du thème", "licence": "Licence", "requires": "Nécessite",
     "every": "Chaque thème offre", "every_list": ["Modes clair et sombre", "Pages en anglais et en français", "Contraste du texte WCAG AAA", "Lecture possible sans JavaScript", "Aucune requête tierce", "Recherche intégrée"],
     "related": "Thèmes proches", "previous": "Précédent", "next": "Suivant", "source": "Voir la source",
-    "titles": ["{use} | Thème {name}", "{use} | {name}", "Thème {name} | {category} | SSG Themes"],
-    "descriptions": [" Voyez ses pages, ses couleurs et sa démo.", " Démo et téléchargement libre.", " Téléchargement libre."],
     "footer_themes": "Tous les thèmes", "footer_categories": "Catégories", "footer_built": "Conçu avec", "footer_source": "Dépôt des sources", "footer_sitemap": "Plan du site", "footer_legal": "Publié sous licence MIT."
   }
 }

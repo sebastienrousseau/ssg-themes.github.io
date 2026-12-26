@@ -15,7 +15,7 @@
   "min_ssg_version": "0.0.50",
   "screenshot": "images/screenshot.png",
   "thumbnail": "images/tn.png",
-  "use_case": "Payments-infrastructure website",
+  "use_case": "Payments company website",
   "use_case_fr": "Site d’une infrastructure de paiement",
   "catalogue_description": "A site for a payments company. It covers payment tracking, ISO 20022 standards, a developer API, global reach, security proof and insights.",
   "catalogue_description_fr": "Un site pour une entreprise de paiement. Suivi des paiements, normes ISO 20022, API pour développeurs, couverture mondiale, preuves de sécurité et analyses.",

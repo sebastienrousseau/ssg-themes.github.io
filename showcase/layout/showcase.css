@@ -53,7 +53,7 @@
   min-width: 0;
   min-height: var(--hero-content-height);
   box-sizing: border-box;
-  background-color: var(--surface-soft);
+  background-color: var(--bg-soft);
   color: var(--ink);
   border: 1px solid var(--line-soft);
   overflow: clip;
@@ -322,7 +322,7 @@ html.no-js .finder { display: none; }
 }
 .card { position: relative; min-width: 0; padding: 0; border: 0; border-radius: 16px; background: none; box-shadow: none; }
 .card[hidden] { display: none; }
-.card-shot { overflow: hidden; border: 1px solid var(--line-soft); border-radius: 16px; background: var(--surface-soft); }
+.card-shot { overflow: hidden; border: 1px solid var(--line-soft); border-radius: 16px; background: var(--bg-soft); }
 .card-shot img { display: block; width: 100%; height: auto; }
 .card :is(h2, h3) { margin: 0.9rem 0 0; padding: 0; font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.02em; }
 /* The name is the card's one link to its page; it covers the whole card. */
@@ -348,7 +348,9 @@ html.no-js .finder { display: none; }
 .tp-use { margin: 0.9rem 0 0; color: var(--ink-soft); font-size: clamp(1.125rem, 1rem + 0.5vw, 1.4rem); line-height: 1.5; }
 .tp-screen { overflow: hidden; border: 1px solid var(--line-soft); border-radius: clamp(14px, 2vw, 28px); box-shadow: 0 40px 90px -50px rgb(0 0 0 / 45%); }
 .tp-screen img { display: block; width: 100%; height: auto; }
-.tp-statement { max-width: 30em; margin: clamp(3rem, 2rem + 5vw, 7rem) auto; font-size: clamp(1.5rem, 1.1rem + 1.7vw, 2.5rem); line-height: 1.35; font-weight: 400; letter-spacing: -0.02em; text-align: center; text-wrap: balance; }
+.tp-statement { max-width: 18em; margin: clamp(3rem, 2rem + 5vw, 7rem) auto clamp(1rem, 0.8rem + 0.8vw, 1.5rem); font-size: clamp(2rem, 1.3rem + 3vw, 4rem); line-height: 1.1; font-weight: 600; letter-spacing: -0.02em; text-align: center; text-wrap: balance; }
+
+.tp-intro { max-width: 38rem; margin: 0 auto; color: var(--ink-soft); font-size: clamp(1.125rem, 1rem + 0.5vw, 1.375rem); line-height: 1.5; text-align: center; text-wrap: pretty; }
 
 .tp-section { margin-block-start: clamp(3.5rem, 2.5rem + 4.5vw, 7rem); }
 .tp-head { display: grid; gap: 0.5rem; margin-block-end: clamp(1.25rem, 1rem + 1vw, 2rem); }
@@ -360,6 +362,20 @@ html.no-js .finder { display: none; }
 .tp-shots li { margin: 0; }
 .tp-shots figure { position: relative; margin: 0; }
 .tp-shots figcaption { margin: 0.5rem 0 0; font-size: 1.125rem; font-weight: 600; }
+
+.tp-caption { margin: 0.25rem 0 0; color: var(--ink-soft); font-size: 1rem; font-weight: 400; line-height: 1.5; }
+
+.tp-points .tp-head { text-align: center; }
+.tp-points ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: clamp(1rem, 0.8rem + 0.8vw, 1.5rem); }
+.tp-points li { margin: 0; padding: clamp(1.5rem, 1.2rem + 1vw, 2.25rem); border-radius: clamp(14px, 2vw, 24px); background: var(--bg-soft); }
+.tp-points h3 { margin: 0 0 0.6rem; font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.02em; text-wrap: balance; }
+.tp-points p { margin: 0; color: var(--ink-soft); font-size: 1.0625rem; line-height: 1.5; }
+
+.tp-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 1.5rem clamp(2rem, 5vw, 5rem); align-items: start; }
+.tp-steps ol { display: grid; gap: 1rem; margin: 0; padding-inline-start: 1.5rem; }
+.tp-steps li { margin: 0; padding-inline-start: 0.4rem; font-size: 1.0625rem; line-height: 1.5; }
+.tp-steps li::marker { color: var(--accent); font-weight: 600; }
+.tp-steps pre { margin: 0; min-width: 0; font-family: var(--font-mono); }
 
 .tp-stage { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); align-items: center; }
 .tp-stage > :first-child { grid-column: 1 / -1; }

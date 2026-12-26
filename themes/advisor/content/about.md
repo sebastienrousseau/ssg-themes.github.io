@@ -2,7 +2,7 @@
 name: "Advisor"
 short_name: "ST"
 title: "About the Advisor theme | Institutional financial advice"
-description: "The principles, governance and accessibility foundations behind the Advisor institutional-finance theme."
+description: "Read the principles behind the Advisor theme: plain language, clear governance and a design that everyone can use, on any screen."
 keywords: "about Advisor theme, financial advisory design"
 author: "SSG Theme Suite"
 date: "2026-09-13"
