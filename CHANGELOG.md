@@ -7,7 +7,43 @@ All notable changes to this project are recorded here. The format follows
 step by 0.0.1 per release. The full notes for each release live in
 [`releases/`](releases/).
 
-## [0.0.7] - Unreleased
+## [0.0.8] - 2026-12-26
+
+### Added
+
+- A page for every theme, in English and French: full-screen, dark and phone
+  pictures, its main elements linked to their place in the demo, its colours,
+  tags, facts, downloads and three similar themes.
+
+- Search on the gallery by word, category, tag and colour. The address keeps
+  the choice, so a filtered list can be shared.
+
+- GOVERNANCE.md, SUPPORT.md, CITATION.cff, KEYS.asc, CODEOWNERS, issue and
+  pull request templates, and the architecture, policies, benchmarks and
+  website documents.
+
+### Changed
+
+- The site is served by Cloudflare Workers instead of GitHub Pages. Each pull
+  request gets a preview, and 1,711 retired addresses answer with a permanent
+  redirect instead of a page that redirects.
+
+- Eleven categories that do not overlap replace the old six, and each theme has
+  exactly one. Tags are read from the built demo by a rule.
+
+- The gallery, README.md and llms.txt list the themes A to Z.
+
+- README.md follows the standard template, and CI checks its sections.
+
+### Fixed
+
+- 56 pages with a translation named no other language in their head, and their
+  language menu led to the home page.
+
+- Header labels in Advisor, Generator, Product and Platform no longer break in
+  the middle of a word between 1025 and 1240 pixels wide.
+
+## [0.0.7] - 2026-12-26
 
 ### Changed
 

@@ -1,0 +1,5 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+# Standards tier, AGENTS.md section 5.1 of sebastienrousseau/standards.
+tier: L2
+criticality: standard
+owner: sebastienrousseau

@@ -193,8 +193,14 @@ check-cloudcdn:
 check-wordlist:
 	@node scripts/diceware-wordlist.mjs
 
-check-structure:
+check-structure: check-docs
 	@$(PYTHON) scripts/validate.py
+
+# README sections in the order of the standard template, no unfilled template
+# token, links to files that exist, and one version everywhere.
+.PHONY: check-docs
+check-docs:
+	@$(PYTHON) scripts/check_docs.py
 
 check-contrast:
 	@$(PYTHON) scripts/contrast.py
@@ -252,6 +258,19 @@ check-pa11y:
 
 screenshots: build ## Recapture the gallery screenshots from the built themes
 	@bash scripts/screenshots.sh
+
+# Pictures of each theme's elements for its page in the gallery: capture from
+# the build, encode into the CloudCDN checkout, record in showcase/shots.json.
+# CDN=/path/to/cloudcdn.pro
+.PHONY: theme-shots demo
+theme-shots:
+	@test -n "$(CDN)" || { echo "error: set CDN to the cloudcdn.pro checkout" >&2; exit 1; }
+	@bash scripts/theme_shots.sh elements "$(CDN)"
+
+# The README's demo, named after VERSION. Publish it on cloudcdn.pro first.
+demo:
+	@test -n "$(CDN)" || { echo "error: set CDN to the cloudcdn.pro checkout" >&2; exit 1; }
+	@bash scripts/theme_shots.sh demo "$(CDN)"
 
 check-lighthouse:
 	@bash scripts/lighthouse.sh

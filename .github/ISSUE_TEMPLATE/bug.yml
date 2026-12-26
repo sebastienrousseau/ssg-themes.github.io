@@ -1,0 +1,26 @@
+# SPDX-License-Identifier: Apache-2.0 OR MIT
+name: Theme or gallery fault
+description: A theme or the gallery looks wrong, breaks or cannot be used.
+labels: [bug]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page, or the theme and the file.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected and what you saw.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and screen
+      description: Browser and version, screen width, light or dark, and any assistive technology.
+    validations:
+      required: true
