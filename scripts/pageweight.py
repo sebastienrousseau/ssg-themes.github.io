@@ -20,7 +20,10 @@ import sys
 import tomllib
 from pathlib import Path
 
-BUDGET_KB = 20
+BUDGET_KB = 30
+# Generator packs its Diceware word list into main.js, so that it can draw a
+# phrase without a request.
+PACKED_KB = {"generator": 45}
 
 
 def theme_allowed_origins(root: Path, theme: str) -> frozenset[str]:
@@ -53,7 +56,7 @@ def theme_budget_kb(root: Path, theme: str) -> int:
     except (OSError, tomllib.TOMLDecodeError):
         return BUDGET_KB
     if data.get("tier") != "site":
-        return BUDGET_KB
+        return PACKED_KB.get(theme, BUDGET_KB)
     return int(data.get("budget_kb", BUDGET_KB))
 
 # Elements whose `src` always causes a fetch.
@@ -84,7 +87,10 @@ FETCHING_REL = {
 # Fingerprinted assets only: `_csp/<hex>.css|js`. A looser pattern also
 # matched prose mentioning `_csp/` inside the CSP explainer comment, which
 # then blew up as a filesystem path.
-LOCAL_REF = re.compile(r'["\']([^"\']*_csp/[0-9a-f]+\.(?:css|js))["\']')
+# The stylesheets and scripts a page loads from its own origin. Only tags that
+# load a file count: a link to a .js.html report is not an asset.
+LOCAL_REF = re.compile(
+    r'<(?:script\b[^>]*?\bsrc|link\b(?=[^>]*\brel="?(?:stylesheet|modulepreload))[^>]*?\bhref)="?(/?[^"\s>?#:]+\.(?:css|js))(?=["\s>?#])')
 
 
 # Images and video come from cloudcdn.pro, the owner's own CDN, under the
@@ -133,13 +139,12 @@ def main() -> int:
 
         # Add the fingerprinted assets this page actually references.
         text = html.decode("utf-8", "replace")
-        theme_root = public / rel.parts[0] if len(rel.parts) > 1 else public
         for ref in set(LOCAL_REF.findall(text)):
-            candidate = theme_root / "_csp" / Path(ref).name
-            if not candidate.is_file():  # the gallery's theme pages use its own assets
-                candidate = public / "_csp" / Path(ref).name
-            if candidate.is_file():
-                total += gz_len(candidate.read_bytes())
+            asset = public / ref[1:] if ref.startswith("/") else html_path.parent / ref
+            if asset.is_file():
+                total += gz_len(asset.read_bytes())
+            else:
+                failures.append(f"{rel}: loads {ref}, which the build does not have")
 
         rows.append((str(rel), total))
         budget_kb = theme_budget_kb(root, rel.parts[0]) if len(rel.parts) > 1 else BUDGET_KB

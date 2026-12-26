@@ -35,5 +35,13 @@ class ThirdPartySubresourceTests(unittest.TestCase):
                          ["https://images.example.net/a.webp"])
 
 
+class LocalAssets(unittest.TestCase):
+    def test_every_stylesheet_and_script_counts_and_a_report_link_does_not(self) -> None:
+        html = ('<link rel="stylesheet" href="/blog/styles.60a3.css"><link href="/blog/_csp/1a.css" rel=stylesheet>'
+                '<script src="/blog/main.15a3.js"></script><link rel="canonical" href="https://x.test/a.css">'
+                '<a href="/blog/quality-gate-report.json">Report</a><a href="/blog/app.js">Source</a>')
+        self.assertEqual(pageweight.LOCAL_REF.findall(html), ["/blog/styles.60a3.css", "/blog/_csp/1a.css", "/blog/main.15a3.js"])
+
+
 if __name__ == "__main__":
     unittest.main()
