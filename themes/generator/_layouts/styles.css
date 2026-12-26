@@ -793,8 +793,12 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
   border-radius: var(--radius-m);
   background: var(--surface-soft);
 }
+/* The value fills the box and centres its text, so its own frame stays put
+   when main.js swaps the no-script text for a phrase in another size. */
 .result-value {
   display: block;
+  align-self: stretch;
+  align-content: center;
   width: 100%;
   font-family: var(--font-mono);
   font-size: var(--step-3);
@@ -826,9 +830,10 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
   letter-spacing: -0.016em;
 }
 
+/* The line keeps the full width: one as wide as its text moved sideways
+   when main.js filled it in (CLS). */
 .strength {
   display: grid;
-  justify-items: center;
   gap: var(--space-2xs);
   width: min(100%, var(--measure));
 }

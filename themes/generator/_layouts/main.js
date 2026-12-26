@@ -397,7 +397,9 @@
     byId('strengthFill').setAttribute('data-fill', String(Math.min(10, Math.ceil(made.bits / 13))));
     byId('strengthLabel').textContent = picked[1];
     var detail = byId('strengthDetail');
-    detail.textContent = formatNumber(made.bits, 1) + ' ' + text.bits + ' · ' +
+    /* The space belongs to the text replaced here: one left between the two
+       elements outlives the update and moves with it, a layout shift. */
+    detail.textContent = ' ' + formatNumber(made.bits, 1) + ' ' + text.bits + ' · ' +
       text.from.replace('{count}', made.count).replace('{unit}', made.unit) + ' · ';
     detail.appendChild(possibleNode(made.bits));
   }

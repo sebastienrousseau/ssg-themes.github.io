@@ -40,8 +40,10 @@ step by 0.0.1 per release. The full notes for each release live in
 - 56 pages with a translation named no other language in their head, and their
   language menu led to the home page.
 
-- Header labels in Advisor, Generator, Product and Platform no longer break in
-  the middle of a word between 1025 and 1240 pixels wide.
+- Header labels in Advisor, Consulting, Generator, Product and Platform no longer
+  break in the middle of a word on tablets and small laptops.
+
+- Generator no longer shifts by a few pixels as it draws its first phrase.
 
 ## [0.0.7] - 2026-12-26
 
