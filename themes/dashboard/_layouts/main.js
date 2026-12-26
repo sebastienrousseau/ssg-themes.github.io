@@ -203,16 +203,24 @@
     rows.forEach(function (row) { body.appendChild(row); });
   }
 
+  /* A heading written without its button gets one here, after the first
+   * paint, so the table may move a little. */
+  function sortButton(th) {
+    var button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'cc-sort';
+    while (th.firstChild) button.appendChild(th.firstChild);
+    th.appendChild(button);
+    return button;
+  }
+
   function initSort() {
     document.querySelectorAll('table[data-cc-sortable]').forEach(function (table) {
       if (!table.tHead) return;
       Array.prototype.forEach.call(table.tHead.rows[0].cells, function (th, index) {
         if (!th.hasAttribute('data-sort')) return;
-        var button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'cc-sort';
-        while (th.firstChild) button.appendChild(th.firstChild);
-        th.appendChild(button);
+        var button = th.querySelector('.cc-sort') || sortButton(th);
+        button.disabled = false;
         button.addEventListener('click', function () { sortBy(table, th, index); });
       });
     });

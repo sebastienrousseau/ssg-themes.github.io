@@ -67,7 +67,9 @@ French share one set of layouts.
   Give each chart an `aria-label` that states what it shows.
 - **Tables.** `data-cc-sortable` on a table and `data-sort="text"` or
   `"num"` on a header cell add sort buttons; `data-value` on a cell sets its
-  sort key. A `.cc-toolbar` with `data-cc-toolbar="<table id>"` adds the
+  sort key. Write the button in the cell, as
+  `<button class="cc-sort" type="button" disabled>`, and the table does not
+  move when the script turns it on. A `.cc-toolbar` with `data-cc-toolbar="<table id>"` adds the
   text filter and severity chips, and a `[data-cc-empty]` state shows when
   nothing matches.
 - **Drawer.** A link with `data-cc-drawer` and `href="#id"` opens a copy of

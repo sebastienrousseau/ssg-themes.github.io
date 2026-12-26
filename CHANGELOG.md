@@ -34,8 +34,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 ### Fixed
 
-- Dashboard's side menu and findings table no longer move as the page loads:
-  the shortcut button and the filter bar are in the layout from the start.
+- Dashboard's side menu and tables no longer move as the page loads: the
+  shortcut button, the filter bar and the sort buttons are in the page from the
+  start.
 
 - Specification no longer gives its source code a `logo`, a field schema.org
   does not allow there.
