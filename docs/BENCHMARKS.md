@@ -67,7 +67,8 @@ site and writes them as Lean 4. A page earns one point for each rule in
 4. One canonical address, its own, with a language and a viewport.
 5. Translations that name each other.
 6. All nine social tags, in step with the page.
-7. Valid structured data.
+7. Valid structured data: it parses, uses fields schema.org gives the type, and
+   has what Google requires of that type.
 8. Alternative text and a size on every image.
 9. Links that say where they lead, and at least one link from another page.
 10. Enough to read: 350 words on a gallery page, 120 on a demo's home page and
