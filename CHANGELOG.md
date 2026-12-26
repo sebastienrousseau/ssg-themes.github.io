@@ -62,6 +62,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 - 19 descriptions shorter than 110 characters.
 
+- The French headers of Advisor and Generator no longer widen the page for a
+  reader who increases the text spacing.
+
 - Generator paints before it unpacks its word list, and unpacks it in short
   slices, so neither the first paint nor a tap waits for it.
 

@@ -5,13 +5,16 @@
  * measured in both languages at the widths between tablet and desktop.
  *
  * The themes use the reader's own system font, so each page is measured in
- * this machine's and again in DejaVu Sans, the widest a Linux reader gets. */
+ * this machine's and again in DejaVu Sans, the widest a Linux reader gets.
+ * Then the text spacing of WCAG 1.4.12 is added: whole words may take a second
+ * line, but the page may not scroll sideways. */
 import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
 import { BASE, PAGES } from './pages.mjs';
 
 const WIDTHS = [900, 960, 1025, 1060, 1100, 1160, 1200, 1240, 1280, 1366, 1440];
 const WIDE = '* { font-family: "DejaVu Sans", Verdana, sans-serif !important; }';
+const SPACED = '* { line-height: 1.5 !important; letter-spacing: 0.12em !important; word-spacing: 0.16em !important; }';
 const homes = PAGES.filter((path) => /^\/(?:[a-z-]+\/)?(?:fr\/)?$/.test(path));
 
 const splitWords = () => {
@@ -33,6 +36,19 @@ const splitWords = () => {
   return [...new Set(split)];
 };
 
+/* In each font the page is measured with and without the wider spacing. */
+const CASES = [['system font', ''], ['wide font', WIDE], ['system font, spaced', SPACED], ['wide font, spaced', WIDE + SPACED]];
+
+const measure = async (page, path, name) => {
+  for (const width of WIDTHS) {
+    await page.setViewportSize({ width, height: 900 });
+    const split = await page.evaluate(splitWords);
+    if (split.length && !name.includes('spaced')) failures.push(`${path} @${width} (${name}): ${split.join(', ')}`);
+    const wide = await page.evaluate(() => document.documentElement.scrollWidth);
+    if (wide > width + 1) failures.push(`${path} @${width} (${name}): the page is ${wide} wide`);
+  }
+};
+
 const browser = await chromium.launch(HERMETIC);
 const failures = [];
 const queue = [...homes];
@@ -41,13 +57,10 @@ await Promise.all(Array.from({ length: 6 }, async () => {
   while (queue.length) {
     const path = queue.shift();
     await page.goto(BASE + path, { waitUntil: 'load' });
-    for (const font of ['system', 'wide']) {
-      if (font === 'wide') await page.addStyleTag({ content: WIDE });
-      for (const width of WIDTHS) {
-        await page.setViewportSize({ width, height: 900 });
-        const split = await page.evaluate(splitWords);
-        if (split.length) failures.push(`${path} @${width} (${font} font): ${split.join(', ')}`);
-      }
+    await page.addStyleTag({ content: '/* filled in for each case */' });
+    for (const [name, css] of CASES) {
+      await page.evaluate((text) => { [...document.querySelectorAll('style')].at(-1).textContent = text; }, css);
+      await measure(page, path, name);
     }
   }
 }));
