@@ -46,7 +46,7 @@ before 0.0.8 were too low: the gate missed the main stylesheet and script.
 | Science | 30.4 KB | 96 KB |
 | Security | 17.9 KB | 64 KB |
 | Specification | 25.8 KB | 32 KB |
-| Gallery | 27.0 KB | 30 KB |
+| Gallery | 27.3 KB | 30 KB |
 
 ## Contrast
 

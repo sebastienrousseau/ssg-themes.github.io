@@ -179,8 +179,8 @@ Measured on the 0.0.8 build by the gates in this repository.
 
 | Scenario | Result | Environment |
 | :--- | ---: | :--- |
-| Gallery home page, HTML, CSS and JavaScript | 27.0 KB | gzip level 9 |
-| Theme page in the gallery, heaviest of 60 | 23.5 KB | gzip level 9 |
+| Gallery home page, HTML, CSS and JavaScript | 27.3 KB | gzip level 9 |
+| Theme page in the gallery, heaviest of 60 | 23.8 KB | gzip level 9 |
 | Theme home page, median of 30 | 22.7 KB | gzip level 9 |
 | Theme home page, heaviest (Academic) | 75.6 KB | gzip level 9 |
 | Colour pairs that pass AAA contrast | 1318 of 1318 | `scripts/contrast.py` |

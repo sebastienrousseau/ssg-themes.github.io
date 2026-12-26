@@ -62,6 +62,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 - 19 descriptions shorter than 110 characters.
 
+- Gallery pages fetch a picture only when it comes near the screen, at the size
+  it is shown. The gallery home used to fetch 21 pictures before any scrolling.
+
 - The page-weight gate counts every stylesheet and script a page loads. It had
   missed the main ones, so the published figures were too low and the 20 KB
   limit did not hold. The limit is now 30 KB, and 45 KB for Generator.

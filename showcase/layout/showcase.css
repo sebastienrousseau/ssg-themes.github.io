@@ -322,8 +322,13 @@ html.no-js .finder { display: none; }
 }
 .card { position: relative; min-width: 0; padding: 0; border: 0; border-radius: 16px; background: none; box-shadow: none; }
 .card[hidden] { display: none; }
-.card-shot { overflow: hidden; border: 1px solid var(--line-soft); border-radius: 16px; background: var(--bg-soft); }
+.card-shot { box-sizing: content-box; aspect-ratio: 8 / 5; overflow: hidden; border: 1px solid var(--line-soft); border-radius: 16px; background: var(--bg-soft); }
 .card-shot img { display: block; width: 100%; height: auto; }
+.tp-shots .card-shot { aspect-ratio: 4 / 3; }
+/* theme-init.js: a picture is fetched when its frame comes near the screen. */
+@media screen {
+  .pictures-wait :is(.card-shot, .tp-phone):not(.is-near) img[loading="lazy"] { display: none; }
+}
 .card :is(h2, h3) { margin: 0.9rem 0 0; padding: 0; font-size: 1.375rem; line-height: 1.2; letter-spacing: -0.02em; }
 /* The name is the card's one link to its page; it covers the whole card. */
 .card-link { display: inline-flex; align-items: center; min-width: 2.75rem; min-height: 2.75rem; color: var(--ink); text-decoration: none; }
@@ -379,7 +384,7 @@ html.no-js .finder { display: none; }
 
 .tp-stage { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1rem, 2vw, 2rem); align-items: center; }
 .tp-stage > :first-child { grid-column: 1 / -1; }
-.tp-phone { overflow: hidden; border: 1px solid var(--line); border-radius: clamp(20px, 2.4vw, 32px); }
+.tp-phone { box-sizing: content-box; aspect-ratio: 780 / 1688; overflow: hidden; border: 1px solid var(--line); border-radius: clamp(20px, 2.4vw, 32px); }
 .tp-phone img { display: block; width: 100%; height: auto; }
 @media (min-width: 64rem) {
   .tp-stage { grid-template-columns: minmax(0, 4fr) minmax(0, 1fr) minmax(0, 1fr); }

@@ -181,7 +181,7 @@ class Gallery:
         for number, (element, line) in enumerate(zip(theme.data["elements"], theme.say(self.locale)["elements"], strict=False), 1):
             title = element["title_fr" if self.locale == "fr" else "title"]
             alt = self.say["element_alt"].format(element=title, theme=theme.name)
-            picture = self.image(theme, f"element-{number}", alt, "(max-width: 40rem) 92vw, (max-width: 64rem) 46vw, 42rem")
+            picture = self.image(theme, f"element-{number}", alt, "(max-width: 40rem) 92vw, (max-width: 64rem) 46vw, 28rem")
             tiles.append(f'<li><figure><div class="card-shot">{picture}</div><figcaption>'
                          f'<a class="card-link" href="{theme.element_url(element, self.locale)}">{text(title)}</a>'
                          f'<p class="tp-caption">{text(line)}</p>'
