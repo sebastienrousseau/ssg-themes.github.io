@@ -30,7 +30,7 @@ The layouts hold no site name, logo, URL or copyright holder. The template engin
 | `og_image`, `og_image_width`, `og_image_height` | The default Open Graph and Twitter card |
 | `favicon_url`, `touch_icon_url` | Optional: an SVG favicon and an Apple touch icon |
 | `form_origin` | The extra origin the CSP `form-action` allows |
-| `app_id`, `app_name`, `app_alternate_name` (optional), `app_description`, `app_os`, `app_language`, `app_license` | The SoftwareApplication JSON-LD node; `app_license` is raw JSON (a quoted URL or an array of them) |
+| `app_id`, `app_name`, `app_alternate_name` (optional), `app_description`, `app_os`, `app_language`, `app_license` | The `SoftwareSourceCode` JSON-LD node; `app_license` is raw JSON (a quoted URL or an array of them) |
 | `repo_url`, `repo_label`, `package_url`, `package_label`, `api_url` | Source, package and API reference links, in the footer, the home page and JSON-LD |
 | `author_name`, `author_url`, `author_same_as` | The Person JSON-LD node |
 | `migration_label` | The footer link to `migration/` |
@@ -56,7 +56,7 @@ that does not set it keeps the earlier markup unchanged:
 | `footer_tagline` | A brand column in the open-source footer, with the Install action from `nav_install_label` and `nav_install_href` |
 | `docs_nav` | The documentation layout on a `page` page; with `pager`, `prev_href`, `prev_label`, `next_href`, `next_label`, `edit_url` and `issue_url` |
 | `crumb_label` (with optional `crumb_section_label`, `crumb_section_href`) | Visible breadcrumbs and a BreadcrumbList JSON-LD node |
-| `app_price_currency` | An `offers` node with price 0 on the SoftwareApplication JSON-LD |
+| `app_price_currency` | An `offers` node with price 0 on the `SoftwareSourceCode` JSON-LD |
 
 ## Images
 

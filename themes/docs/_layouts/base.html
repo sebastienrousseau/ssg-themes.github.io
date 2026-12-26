@@ -50,14 +50,12 @@
       "@context": "https://schema.org",
       "@graph": [
         {{#if is_home}}{
-          "@type": "SoftwareApplication",
+          "@type": "CreativeWork",
           "@id": "{{site_url}}{{home_rel}}#software",
           "name": "{{name}}",
           "description": "{{description}}",
-          "applicationCategory": "DeveloperApplication",
-          "applicationSubCategory": "Documentation template",
-          "operatingSystem": "Any; builds static HTML with ssg 0.0.56 or newer",
-          "softwareVersion": "{{version_label}}",
+          "keywords": "Documentation template",
+          "version": "{{version_label}}",
           "license": "{{licence_href}}",
           "url": "{{site_url}}{{home_rel}}",
           "inLanguage": "{{language}}",

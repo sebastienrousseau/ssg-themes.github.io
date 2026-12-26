@@ -36,7 +36,7 @@ All notable changes to the Docs theme are documented here. The format follows
   linked to its source.
 - Copy page as Markdown, a `.md` copy of every page, `llms.txt` and
   `llms-full.txt`, related pages, and FAQPage, TechArticle and
-  SoftwareApplication structured data.
+  CreativeWork structured data.
 - Pages: quickstart, authentication, API reference, SDKs and libraries,
   and apps, in English and French.
 - Code tabs per platform, a copy button on every code block, and note and

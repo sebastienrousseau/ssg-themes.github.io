@@ -28,7 +28,7 @@ Run `python3 tools/build_search.py` after changing content, and `--check` in CI 
 
 - **Copy page** and **View as Markdown** on every documentation page; each page has a `.md` copy beside it and a `rel="alternate" type="text/markdown"` link.
 - `llms.txt` lists every page with a one-line summary; `llms-full.txt` holds every page in reading order.
-- JSON-LD: `TechArticle` and `BreadcrumbList` on every documentation page, `FAQPage` where a page has a Questions section, `SoftwareApplication` on the home page.
+- JSON-LD: `TechArticle` and `BreadcrumbList` on every documentation page, `FAQPage` where a page has a Questions section, `CreativeWork` on the home page.
 - Related pages, computed from the text at build time.
 
 ## Home page

@@ -13,7 +13,7 @@ The layouts are anonymous: they print no site, product or person. Every brand st
 
 | File | Role |
 | --- | --- |
-| `_layouts/base.html` | The shell: head, CSP (images from `img_origin`), Open Graph image, JSON-LD (`WebSite`, the author, `SoftwareApplication`, `WebPage`), `{{> header}}`, main region, `{{> footer}}`, scripts |
+| `_layouts/base.html` | The shell: head, CSP (images from `img_origin`), Open Graph image, JSON-LD (`WebSite`, the author, `SoftwareSourceCode`, `WebPage`), `{{> header}}`, main region, `{{> footer}}`, scripts |
 | `_layouts/header.html` | Fixed top bar: brand word, the search slot, the System / Light / Dark mode control and an optional source-code link |
 | `_layouts/footer.html` | Copyright line with an optional licence link, and the "Made with Static Site Generator" link with a sitemap link |
 | `_layouts/index.html` | The home page: hero, three feature cards, three deep-dive cards, up to six FAQ items, and a download section whose copy is the page body |
@@ -32,7 +32,7 @@ Each page carries the site's brand keys; ssg gives layouts no site-wide globals,
 | `repo_url`, `repo_label` | The source-code link in the top bar and `codeRepository` |
 | `org_type`, `org_name`, `org_url`, `copyright_years`, `licence_lead`, `licence_label`, `licence_url` | The author node, the copyright line and the licence sentence |
 | `slug_made_with`, `label_made_with` | Path (after the site root) and text of the footer credit link; they default to `made-with-static-site-generator/` and "Made with Static Site Generator" |
-| `app_name`, `app_description`, `app_category`, `app_os`, `app_license` | The `SoftwareApplication` node |
+| `app_name`, `app_description`, `app_os`, `app_license` | The `SoftwareSourceCode` node |
 | `label_skip`, `label_nav`, `label_theme`, `label_theme_light`, `label_theme_dark`, `label_theme_system`, `label_sitemap` | Every label the chrome prints |
 | `label_search`, `search_placeholder`, `search_close`, `search_navigate`, `search_open`, `search_none`, `search_none_for` (`{q}` = the query), `search_count_one`, `search_count` (`{n}` = the count) | The generator search widget's labels and result messages, applied by `main.js` in the page language |
 | `translation_key`, `home_rel`, `lang_code`, `lang_change`, `label_langs`, `en_current`, `fr_current` | Pairs an English page with its French one (`content/fr/`, under `/fr/`); `home_rel` is `""` in English and `"fr/"` in French and prefixes the home and credit links; the rest drive the shared language selector |

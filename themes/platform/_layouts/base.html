@@ -65,21 +65,19 @@
             "datePublished": "{{date}}"
           }{{#if software_name}},
           {
-            "@type": "SoftwareApplication",
+            "@type": "SoftwareSourceCode",
             "@id": "{{software_url}}#software",
             "name": "{{software_name}}",
-            "applicationCategory": "{{software_category}}",
-            "applicationSubCategory": "{{software_subcategory}}",
-            "operatingSystem": "{{software_os}}",
+            "keywords": "{{software_subcategory}}",
+            "runtimePlatform": "{{software_os}}",
             "url": "{{software_url}}",
-            "downloadUrl": "{{software_download}}",
+            "encoding": { "@type": "MediaObject", "contentUrl": "{{software_download}}" },
             "codeRepository": "{{software_repository}}",
             "programmingLanguage": "{{software_language}}",
             "license": "{{software_license}}",
             "description": "{{description}}",
             "isAccessibleForFree": true,
-            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-            "featureList": [{{!software_features}}]
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
           }{{/if}}{{#if faq_one_q}},
           {
             "@type": "FAQPage",

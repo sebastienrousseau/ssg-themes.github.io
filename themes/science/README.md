@@ -28,7 +28,7 @@ The layouts hold no site, product or person names. A site brands them with front
 | `brand_name` | Wordmark, logo `alt`, feed titles, JSON-LD names | Required |
 | `brand_id` | JSON-LD `@id` fragment of the software | Required; URL-safe |
 | `logo_url` | Header logo and favicon | Optional; without it the header shows a text wordmark and the favicon is `favicon.ico` |
-| `product_description` | JSON-LD `SoftwareApplication.description` | Required |
+| `product_description` | JSON-LD `SoftwareSourceCode.description` | Required |
 | `product_os`, `product_language` | JSON-LD `operatingSystem`, `programmingLanguage` | Required |
 | `product_license` | JSON-LD `license` | Required; a JSON array of licence URLs, printed as is |
 | `product_version` | JSON-LD `softwareVersion` | Optional |

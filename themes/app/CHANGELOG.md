@@ -10,7 +10,7 @@
 - Hero: a release pill, a short headline, Mac and Windows downloads, and the app window drawn in HTML and CSS in place of the photograph.
 - One feature per section (Measure, Align, Check colour, Capture), a six-tile bento, a privacy band, one price card, platform downloads with requirements and copyable install commands, a release band, Questions? Answers. and a closing download.
 - New release notes and privacy pages; the about page now introduces the app's makers and the contact page is its support page, at the same addresses, in English and French.
-- `SoftwareApplication` and `BreadcrumbList` structured data.
+- `CreativeWork` and `BreadcrumbList` structured data.
 - Sample brand Plumbline is a fictional screen ruler.
 
 ## 1.0.0 - Unreleased

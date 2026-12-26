@@ -30,7 +30,7 @@ below (the samples show a complete set). The header also has a use-cases panel (
 | Keys | Used for |
 | --- | --- |
 | `brand_name, brand_word` | Site name (feeds, logo alt text, JSON-LD) and the wordmark in the top bar |
-| `app_*` | The SoftwareApplication node of the JSON-LD: id, name, description, OS, language, licence URL(s) |
+| `app_*` | The `SoftwareSourceCode` node of the JSON-LD: id, name, description, OS, language, licence URL(s) |
 | `repo_url, repo_label` | Source link in the footer, the home page and JSON-LD `codeRepository` |
 | `download_url` | JSON-LD `downloadUrl` |
 | `docs_url, docs_label` | External manual or docs link (footer, JSON-LD `softwareHelp`) |
@@ -60,7 +60,7 @@ sets none of them renders exactly as before.
 | `install_command` | Home page (`layout: "index"`): release pill, headline, tabbed install one-liners with copy buttons, a terminal showing real command output, five jobs as a bento grid, the safety model as `prune` output, the latest release, four docs entry points, requirements, questions and a closing install line. Keys: `release_*`, `install_*`, `install_2_*`, `install_3_*`, `install_cta`, `docs_cta`, `hero_facts`, `term_*`, `jobs_*`, `job_N_{verb,title,text,code,path,link}`, `job_1_out`, `job_2_out`, `safe_*`, `docs_heading`, `docs_lead`, `doc_N_{kind,title,text,path}`, `req_*`, `closing_*`. The page body is the questions band, written as the shared FAQ section (`section.faq` with `details.faq-item`). `term_html`, `safe_term_html` and `job_N_out` are raw HTML (spans `t-p`, `t-ok`, `t-dim`, `t-key`, `t-warn`, `t-err`, `t-title`, `t-sel`). |
 | `proof_heading` | Optional proof band after the jobs: `proof_heading`, `proof_lead`, `proof_1` to `proof_6` (organisation names) and an optional `proof_badge` label. Without `proof_heading` the band is not rendered. The gallery fills it with placeholder names under a "Sample" badge; a real site lists organisations that agreed to be named. |
 | `docs_nav` | Documentation page (`layout: "page"`): a section menu in four groups, breadcrumbs with `BreadcrumbList` JSON-LD (`crumb_label`; translated pages set `crumb_locale`, e.g. `"fr/"`), a last-updated line, `edit_url` and `issue_url` links and `prev_*` / `next_*` links. `cur_start`, `cur_examples`, `cur_benchmarks`, `cur_architecture`, `cur_security`, `cur_reference`, `cur_mcp` or `cur_changelog` marks the current entry. |
-| `app_price_currency` | Adds a free `Offer` to the SoftwareApplication JSON-LD. |
+| `app_price_currency` | Adds a free `Offer` to the `SoftwareSourceCode` JSON-LD. |
 
 New interface labels for translated pages: `label_product`,
 `label_community`, `label_legal`, `label_licence`, `label_copy`,

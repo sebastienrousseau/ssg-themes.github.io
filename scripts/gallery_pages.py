@@ -230,10 +230,10 @@ class Gallery:
         page, home = ORIGIN + self.page(theme), ORIGIN + self.home
         crumbs = [(self.say["themes"], home), (theme.name, page)]
         data = {"@context": "https://schema.org", "@graph": [
-            {"@type": "SoftwareApplication", "@id": f"{page}#theme", "name": f"{theme.name} ({title.split(' | ')[0]})", "description": description,
+            {"@type": "CreativeWork", "@id": f"{page}#theme", "name": f"{theme.name} ({title.split(' | ')[0]})", "description": description,
              "url": page, "image": theme.picture("screen")[1].split(", ")[-1].split(" ")[0], "inLanguage": self.say["language"],
-             "applicationCategory": "DesignApplication", "operatingSystem": "Any", "softwareVersion": theme.data["version"],
-             "license": f"{REPOSITORY}/blob/main/LICENSE-MIT", "downloadUrl": f"{ORIGIN}/downloads/{theme.slug}.zip",
+             "version": theme.data["version"], "license": f"{REPOSITORY}/blob/main/LICENSE-MIT",
+             "encoding": {"@type": "MediaObject", "contentUrl": f"{ORIGIN}/downloads/{theme.slug}.zip", "encodingFormat": "application/zip"},
              "keywords": ", ".join([self.label("categories", theme.category), *(self.label("tags", t) for t in theme.tags)]),
              "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}},
             {"@type": "BreadcrumbList", "itemListElement": [
