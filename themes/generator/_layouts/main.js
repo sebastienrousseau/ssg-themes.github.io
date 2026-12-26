@@ -175,15 +175,15 @@
     return 1;
   }
 
-  /* Rebuilds the list one symbol at a time. `next(freq)` returns the symbol
+  /* Rebuilds the list one symbol at a time: each call of the function
+     returned here appends one word to `words`. `next(freq)` returns the symbol
      to take: the decoder reads it from the bits, the encoder in
      scripts/diceware-wordlist.mjs supplies it from the plain list. */
-  function walkWordlist(count, next) {
+  function wordWalker(words, next) {
     var model = createWordModel();
-    var words = [];
     var previous = "";
     var previousShared = 0;
-    for (var n = 0; n < count; n++) {
+    return function step() {
       var prefixContexts = model.prefix(previousShared);
       var shared = next(wordFrequencies(prefixContexts, WORD_PREFIXES, 0, previous.length + 1));
       learnWordSymbol(prefixContexts, shared);
@@ -198,7 +198,13 @@
       words.push(word);
       previous = word;
       previousShared = shared;
-    }
+    };
+  }
+
+  function walkWordlist(count, next) {
+    var words = [];
+    var step = wordWalker(words, next);
+    while (words.length < count) step();
     return words;
   }
 
@@ -252,11 +258,19 @@
     };
   }
 
-  var dicewareWords = null;
-  /* Decoded on first use rather than at load, so the page's main thread
-     does no wordlist work unless a passphrase is asked for. */
+  var dicewareWords = [];
+  var nextDicewareWord = null;
+  /* Decodes words until the list is complete or `done()` says to stop, and
+     returns whether it is complete. A later call goes on from there. */
+  function decodeDiceware(done) {
+    if (!nextDicewareWord) nextDicewareWord = wordWalker(dicewareWords, createSymbolReader(WORDS_PACKED));
+    while (dicewareWords.length < WORDLIST_SIZE && !done()) nextDicewareWord();
+    return dicewareWords.length === WORDLIST_SIZE;
+  }
+
+  /* The whole list, at once: whatever is left to decode is decoded now. */
   function getDicewareWords() {
-    if (!dicewareWords) dicewareWords = walkWordlist(WORDLIST_SIZE, createSymbolReader(WORDS_PACKED));
+    decodeDiceware(function () { return false; });
     return dicewareWords;
   }
   /* wordlist-codec:end */
@@ -519,8 +533,19 @@
     button.addEventListener('click', function () { applyPreset(button); });
   });
 
+  /* The first phrase waits until the page has painted, then the list is
+     decoded in slices of about 8 ms, so neither the first paint nor a tap
+     waits for it. A reader who acts sooner gets a phrase at once. */
+  function firstDraw() {
+    if (latest.value) return;
+    var end = performance.now() + 8;
+    if (readMode() === 'password' || decodeDiceware(function () { return performance.now() > end; })) generate(false);
+    else setTimeout(firstDraw, 0);
+  }
+
   showOptions();
-  generate(false);
+  outputs();
+  requestAnimationFrame(function () { setTimeout(firstDraw, 0); });
 })();
 
 /* lang-switch:start

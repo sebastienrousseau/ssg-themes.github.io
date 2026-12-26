@@ -62,6 +62,9 @@ step by 0.0.1 per release. The full notes for each release live in
 
 - 19 descriptions shorter than 110 characters.
 
+- Generator paints before it unpacks its word list, and unpacks it in short
+  slices, so neither the first paint nor a tap waits for it.
+
 - Gallery pages fetch a picture only when it comes near the screen, at the size
   it is shown. The gallery home used to fetch 21 pictures before any scrolling.
 
