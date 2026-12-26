@@ -20,7 +20,6 @@ from pathlib import Path
 import gallery_data
 import taxonomy
 import theme_shots
-from gallery_data import LOCALES, Theme
 
 REPO = Path(__file__).resolve().parents[1]
 MARKER = "<!-- gallery -->"
@@ -41,7 +40,7 @@ MAGNIFIER = ('<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"
 class Gallery:
     """The pages of one language."""
 
-    def __init__(self, themes: list[Theme], words: dict, strings: dict, locale: str) -> None:
+    def __init__(self, themes: list[gallery_data.Theme], words: dict, strings: dict, locale: str) -> None:
         self.themes, self.words, self.locale = themes, words, locale
         self.say = strings[locale]
         self.home = "/" if locale == "en" else "/fr/"
@@ -65,10 +64,10 @@ class Gallery:
             return name
         return self.say["shaded"][shade].format(name).capitalize()
 
-    def page(self, theme: Theme) -> str:
+    def page(self, theme: gallery_data.Theme) -> str:
         return f"{self.home}themes/{theme.slug}/"
 
-    def demo(self, theme: Theme) -> str:
+    def demo(self, theme: gallery_data.Theme) -> str:
         return f"/{theme.slug}/" if self.locale == "en" else f"/{theme.slug}/fr/"
 
     def filtered(self, kind: str, key: str) -> str:
@@ -76,13 +75,13 @@ class Gallery:
 
     # --- shared pieces -------------------------------------------------------
 
-    def image(self, theme: Theme, name: str, alt: str, sizes: str, eager: bool = False) -> str:
+    def image(self, theme: gallery_data.Theme, name: str, alt: str, sizes: str, eager: bool = False) -> str:
         src, srcset, width, height = theme.picture(name)
         loading = 'fetchpriority="high"' if eager else 'loading="lazy"'
         return (f'<img src="{src}" srcset="{srcset}" sizes="{sizes}" alt="{text(alt)}" '
                 f'width="{width}" height="{height}" {loading} decoding="async" />')
 
-    def card(self, theme: Theme, level: int = 3) -> str:
+    def card(self, theme: gallery_data.Theme, level: int = 3) -> str:
         name = text(theme.name)
         picture = self.image(theme, "screen", self.say["preview"].format(theme.name),
                              "(max-width: 40rem) 92vw, (max-width: 64rem) 46vw, 30vw")
@@ -139,7 +138,7 @@ class Gallery:
 
     # --- a theme's page ------------------------------------------------------
 
-    def hero(self, theme: Theme) -> str:
+    def hero(self, theme: gallery_data.Theme) -> str:
         say, name = self.say, text(theme.name)
         category = self.label("categories", theme.category)
         downloads = "".join(
@@ -159,12 +158,12 @@ class Gallery:
             f'<h2 class="tp-statement">{text(theme.say(self.locale)["headline"])}</h2>',
             f'<p class="tp-intro">{text(theme.copy("catalogue_description", self.locale))}</p>'))
 
-    def points(self, theme: Theme) -> str:
+    def points(self, theme: gallery_data.Theme) -> str:
         tiles = "".join(f"<li><h3>{text(title)}</h3><p>{text(line)}</p></li>" for title, line in theme.say(self.locale)["points"])
         return (f'<section class="tp-section tp-points" aria-labelledby="points">\n<div class="tp-head">'
                 f'<h2 id="points">{text(self.say["points"].format(theme.name))}</h2></div>\n<ul>{tiles}</ul>\n</section>')
 
-    def start(self, theme: Theme) -> str:
+    def start(self, theme: gallery_data.Theme) -> str:
         """How to use it: the three commands, and what to change first."""
         code = escape(f"curl -LO {ORIGIN}/downloads/{theme.slug}.zip\nunzip {theme.slug}.zip -d themes\nssg build -f themes/{theme.slug}/ssg.toml")
         steps = "".join(f"<li>{text(step)}</li>" for step in self.say["start_steps"])
@@ -176,7 +175,7 @@ class Gallery:
         return (f'<section class="tp-section tp-{key}" aria-labelledby="{key}">\n<div class="tp-head">'
                 f'<h2 id="{key}">{text(self.say[key])}</h2>{intro}</div>\n{body}\n</section>')
 
-    def elements(self, theme: Theme) -> str:
+    def elements(self, theme: gallery_data.Theme) -> str:
         tiles = []
         for number, (element, line) in enumerate(zip(theme.data["elements"], theme.say(self.locale)["elements"], strict=False), 1):
             title = element["title_fr" if self.locale == "fr" else "title"]
@@ -188,25 +187,25 @@ class Gallery:
                          "</figcaption></figure></li>")
         return self.section("elements", '<ul class="tp-shots">\n' + "\n".join(tiles) + "\n</ul>", self.say["elements_lead"])
 
-    def modes(self, theme: Theme) -> str:
+    def modes(self, theme: gallery_data.Theme) -> str:
         say, name = self.say, theme.name
         desk = self.image(theme, "screen-dark", say["dark_preview"].format(name), "(max-width: 64rem) 92vw, 54rem")
         phones = "".join(f'<div class="tp-phone">{self.image(theme, shot, say[alt].format(name), "(max-width: 64rem) 44vw, 14rem")}</div>'
                          for shot, alt in (("phone", "phone_preview"), ("phone-dark", "phone_dark_preview")))
         return self.section("modes", f'<div class="tp-stage"><div class="card-shot">{desk}</div>{phones}</div>', say["modes_lead"])
 
-    def colours(self, theme: Theme) -> str:
+    def colours(self, theme: gallery_data.Theme) -> str:
         swatches = "".join(
             f'<li><svg viewBox="0 0 10 6" preserveAspectRatio="none" aria-hidden="true" focusable="false"><rect width="10" height="6" fill="{c}"/></svg>'
             f"<span>{text(self.colour_name(c))}</span> <code>{c}</code></li>" for c in theme.shots["colours"])
         return self.section("colours", f'<ul class="tp-swatches">{swatches}</ul>', self.say["colours_lead"])
 
-    def tags(self, theme: Theme) -> str:
+    def tags(self, theme: gallery_data.Theme) -> str:
         names = sorted(theme.tags, key=lambda tag: fold(self.label("tags", tag)))
         pills = "".join(f'<li><a href="{self.filtered("tag", tag)}">{text(self.label("tags", tag))}</a></li>' for tag in names)
         return self.section("tags", f'<ul class="tp-pills">{pills}</ul>', self.say["tags_lead"])
 
-    def details(self, theme: Theme) -> str:
+    def details(self, theme: gallery_data.Theme) -> str:
         say = self.say
         rows = (
             (say["best_for"], text(self.words["categories"][theme.category][f"for_{self.locale}"])),
@@ -218,7 +217,7 @@ class Gallery:
         return self.section("details", f'<div class="tp-facts"><div><dl>{facts}</dl>{source}</div>'
                                        f'<div><h3>{text(say["every"])}</h3><ul class="tp-every">{shared}</ul></div></div>')
 
-    def pager(self, theme: Theme) -> str:
+    def pager(self, theme: gallery_data.Theme) -> str:
         place, links = self.themes.index(theme), []
         for step, key in ((-1, "previous"), (1, "next")):
             other = self.themes[(place + step) % len(self.themes)]
@@ -226,7 +225,7 @@ class Gallery:
                          f'<span>{text(self.say[key])}</span> <b class="tp-name">{text(other.name)}</b></a>')
         return f'<nav class="tp-pager" aria-label="{text(self.say["themes"])}">{"".join(links)}</nav>'
 
-    def graph(self, theme: Theme, title: str, description: str) -> str:
+    def graph(self, theme: gallery_data.Theme, title: str, description: str) -> str:
         """schema.org: what the theme is, and where its page sits."""
         page, home = ORIGIN + self.page(theme), ORIGIN + self.home
         crumbs = [(self.say["themes"], home), (theme.name, page)]
@@ -241,7 +240,7 @@ class Gallery:
                 {"@type": "ListItem", "position": n, "name": name, "item": url} for n, (name, url) in enumerate(crumbs, 1)]}]}
         return f'<script type="application/ld+json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>'
 
-    def theme_page(self, theme: Theme) -> tuple[dict, str]:
+    def theme_page(self, theme: gallery_data.Theme) -> tuple[dict, str]:
         title, description = theme.say(self.locale)["title"], theme.say(self.locale)["description"]
         related = "\n".join(self.card(other) for other in gallery_data.similar(theme, self.themes))
         body = "\n".join((
@@ -303,7 +302,7 @@ def main(argv: list[str]) -> int:
     public = Path(argv[3]) if len(argv) > 3 else REPO / "public"
     shutil.copytree(REPO / "showcase" / "content", staging)
     themes, words = gallery_data.load(REPO, public), taxonomy.load(REPO)
-    for locale in LOCALES:
+    for locale in gallery_data.LOCALES:
         stage(Gallery(themes, words, gallery_data.strings(REPO), locale), staging if locale == "en" else staging / "fr")
     print(f"gallery: {len(themes)} themes A to Z, {2 * len(themes)} theme pages")
     return 0

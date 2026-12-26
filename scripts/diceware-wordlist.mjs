@@ -13,7 +13,7 @@
 // string its own decoder expands on first use, so the page still makes no
 // network request for the list. The model and decoder are not duplicated
 // here: this script evaluates the `wordlist-codec` block of main.js itself
-// and drives the same walkWordlist() in both directions, so the bytes it
+// and drives the same wordWalker() in both directions, so the bytes it
 // verifies are decoded by exactly the code the browser runs.
 //
 // Verification fails unless the decoded list is byte-identical to the source
@@ -41,11 +41,19 @@ function loadCodec(source) {
   const end = source.indexOf(END);
   if (start < 0 || end < start) fail(`main.js has no ${START} ... ${END} block`);
   const block = source.slice(start, end);
-  const exported = "walkWordlist, renormShift, WORD_ALPHABET, WORDLIST_SIZE, WORDS_PACKED, " +
+  const exported = "wordWalker, renormShift, WORD_ALPHABET, WORDLIST_SIZE, WORDS_PACKED, " +
     "CODER_TOP, CODER_HALF, CODER_QUARTER, createSymbolReader";
   // The block is plain ES5 with no access to the page; atob is its only
   // global, and Node provides the same one browsers do.
   return new Function("atob", `${block}\nreturn { ${exported} };`)(atob);
+}
+
+// The whole list in one go; the page decodes the same words in slices.
+function walkWordlist(codec, count, next) {
+  const words = [];
+  const step = codec.wordWalker(words, next);
+  while (words.length < count) step();
+  return words;
 }
 
 function readSource(theme) {
@@ -131,7 +139,7 @@ function write(theme) {
   const { words } = readSource(theme);
   validateSource(words, codec);
   const writer = createSymbolWriter(codec, frontCode(words, codec.WORD_ALPHABET));
-  const echoed = codec.walkWordlist(words.length, writer.next);
+  const echoed = walkWordlist(codec, words.length, writer.next);
   if (echoed.join("\n") !== words.join("\n")) fail("encoder walk did not reproduce the source list");
   const packed = writer.finish();
   if (!PACKED_LINE.test(source)) fail("main.js has no `var WORDS_PACKED = \"...\";` line");
@@ -143,7 +151,7 @@ function verify(theme) {
   const codec = loadCodec(readFileSync(mainJs(theme), "utf8"));
   const { text, words } = readSource(theme);
   validateSource(words, codec);
-  const decoded = codec.walkWordlist(codec.WORDLIST_SIZE, codec.createSymbolReader(codec.WORDS_PACKED));
+  const decoded = walkWordlist(codec, codec.WORDLIST_SIZE, codec.createSymbolReader(codec.WORDS_PACKED));
   const roundTrip = `${decoded.join("\n")}\n`;
   if (roundTrip !== text) {
     const at = decoded.findIndex((word, i) => word !== words[i]);

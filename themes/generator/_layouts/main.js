@@ -201,13 +201,6 @@
     };
   }
 
-  function walkWordlist(count, next) {
-    var words = [];
-    var step = wordWalker(words, next);
-    while (words.length < count) step();
-    return words;
-  }
-
   var CODER_TOP = 0x80000000;
   var CODER_HALF = 0x40000000;
   var CODER_QUARTER = 0x20000000;
