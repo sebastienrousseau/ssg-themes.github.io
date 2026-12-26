@@ -120,7 +120,7 @@ Pour mettre en page un reportage, commencez par la photo qui situe le lieu. Fait
 La première image répond à la question que se pose le lecteur avant même de lire un mot : où sommes-nous ? Une vue large d’une rue, d’une pièce ou d’une ligne d’horizon donne l’échelle de tout ce qui suit. Choisissez-la avant les autres.
 
 <figure class="prose-figure">
-<img src="/blog/images/city-640.webp" srcset="/blog/images/city-480.webp 480w, /blog/images/city-640.webp 640w, /blog/images/city-960.webp 960w" sizes="(min-width: 48rem) 42rem, calc(100vw - 2.5rem)" width="1200" height="742" alt="Toits de Londres à l’aube, avec des tours de verre au premier plan et le fleuve à l’arrière" loading="lazy" decoding="async">
+<img src="https://cloudcdn.pro/static-site-generator/v1/themes/blog/city-640.webp" srcset="https://cloudcdn.pro/static-site-generator/v1/themes/blog/city-480.webp 480w, https://cloudcdn.pro/static-site-generator/v1/themes/blog/city-640.webp 640w, https://cloudcdn.pro/static-site-generator/v1/themes/blog/city-960.webp 960w" sizes="(min-width: 48rem) 42rem, calc(100vw - 2.5rem)" width="1200" height="742" alt="Toits de Londres à l’aube, avec des tours de verre au premier plan et le fleuve à l’arrière" loading="lazy" decoding="async">
 <figcaption>Un plan d’ouverture montre toute la ville avant que le récit ne se resserre sur une rue. Photo : Alev Takil sur Unsplash.</figcaption>
 </figure>
 

@@ -1234,7 +1234,12 @@ summary.cs-dropdown-summary {
 }
 .profile-home-story section[aria-labelledby="latest"] .feat-latest-grid.profile-carousel-ready { scrollbar-width: none; }
 .profile-home-story section[aria-labelledby="latest"] .feat-latest-grid.profile-carousel-ready::-webkit-scrollbar { display: none; }
+/* Each card carries the page's own ground. The cards scrolled out of view
+   are still in the document, and without a ground of their own a contrast
+   checker resolves their text against the body, which ends at the
+   viewport, and cannot measure it. */
 .profile-home-story section[aria-labelledby="latest"] .feat-latest-grid .newsroom-card {
+  background-color: var(--paper);
   flex: 0 0 var(--profile-gallery-card);
   min-width: 0;
   overflow: visible;
@@ -1598,17 +1603,24 @@ html:not(.has-js) .ap-menu .ap-sub { transition: none; }
   .ap-menu .has-sub:hover > .ap-sub, html:not(.has-js) .ap-menu .has-sub:focus-within > .ap-sub { transform: none; }
 }
 
-/* Gentle, decorative current over the processor, with a static reduced-motion fallback. */
+/* Gentle, decorative current over the processor, with a static reduced-motion fallback.
+   It is drawn by an empty sibling of the photo (.feat-card-current), not by
+   the card's own ::before/::after: a layer painted by an ancestor of the
+   title would sit, for a contrast checker, under the title's text and stop
+   it being measured. */
+.profile-home-story .feat-card-visual > .feat-card-current {
+  position: absolute; inset: 0; z-index: 1; pointer-events: none;
+}
 @media (prefers-reduced-motion: no-preference) {
-  .profile-home-story .feat-card-visual:has(#paper)::before,
-  .profile-home-story .feat-card-visual:has(#paper)::after {
+  .profile-home-story .feat-card-visual:has(#paper) > .feat-card-current::before,
+  .profile-home-story .feat-card-visual:has(#paper) > .feat-card-current::after {
     content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
     background: radial-gradient(ellipse 3.5rem .18rem at 48% 43%, rgba(166, 237, 255, .9), transparent 75%),
       radial-gradient(ellipse .14rem 2.5rem at 53% 49%, rgba(121, 219, 255, .8), transparent 75%),
       radial-gradient(circle 1.2rem at 46% 50%, rgba(100, 211, 255, .45), transparent 75%);
     mix-blend-mode: screen; opacity: 0; animation: profile-current 6s ease-in-out infinite;
   }
-  .profile-home-story .feat-card-visual:has(#paper)::after { animation-delay: -3s; transform: scaleX(-1); }
+  .profile-home-story .feat-card-visual:has(#paper) > .feat-card-current::after { animation-delay: -3s; transform: scaleX(-1); }
 }
 @keyframes profile-current { 0%, 16%, 42%, 100% { opacity: 0; } 21%, 27% { opacity: .65; } 24% { opacity: .22; } 32% { opacity: .4; } }
 
@@ -1638,6 +1650,21 @@ html:not(.has-js) .ap-menu .ap-sub { transition: none; }
 img.feat-bg {
   color: transparent;
 }
+/* The paper's eyebrow and title sit on their own solid black panel over
+   the photo's upper left, never on the photo itself: white on #000 is
+   21:1 and a checker can measure it. The title's measure sets the
+   panel's width. */
+.profile-home-story .feat-card-visual:has(#paper) .feat-card-overlay-content {
+  align-self: flex-start;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: calc(100% - 2 * var(--pad-x));
+  margin: clamp(1.25rem, 4vw, 4rem) var(--pad-x) 0;
+  padding: clamp(1rem, 2.5vw, 2rem) clamp(1.25rem, 3vw, 2.5rem);
+  background: rgb(0, 0, 0);
+}
+.profile-home-story .feat-card-visual:has(#paper) .feat-card-overlay .feat-eyebrow { padding-inline: 0; }
+.profile-home-story .feat-card-visual:has(#paper) .feat-card-overlay .feat-card-title { width: auto; max-width: 12.5em; }
 /* White overlay text needs a dark base: it shows while the image or video
    loads or if it fails, and contrast checkers score the text against it. */
 .profile-home-story .feat-card-visual:has(> .feat-card-overlay) { background-color: rgb(0, 0, 0); }
@@ -1662,8 +1689,8 @@ img.feat-bg {
 .profile-home-main .feat-hero .credential-group { display: inline-block; max-width: var(--max); }
 
 /* The video is an enhancement; its still is available without JavaScript. */
-.profile-home-story .feat-card-visual[data-feature-video]::before,
-.profile-home-story .feat-card-visual[data-feature-video]::after { content: none; }
+.profile-home-story .feat-card-visual[data-feature-video] > .feat-card-current::before,
+.profile-home-story .feat-card-visual[data-feature-video] > .feat-card-current::after { content: none; }
 .profile-home-story .feat-card-visual .feature-video {
   position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
   pointer-events: none; opacity: 0; transition: opacity .4s ease;
@@ -2709,7 +2736,12 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
   text-decoration: underline; text-underline-offset: 0.2em;
 }
 .ap-announce-badge { font-weight: 600; color: var(--link-color); }
-[dir="rtl"] .ap-announce-link span[aria-hidden="true"] { display: inline-block; transform: scaleX(-1); }
+/* The arrow is generated, with empty alternative text: a bare "→" in an
+   element is a run of non-text characters whose contrast axe cannot rule
+   on, and it is decoration either way. */
+.ap-announce-link::after { content: "\2192"; content: "\2192" / ""; }
+[dir="rtl"] .ap-announce-link::after { display: inline-block; transform: scaleX(-1); }
+.spk-arw::before { content: "\2192"; content: "\2192" / ""; }
 
 /* Dropdown extras: a rule before a group, and the Open source featured card. */
 .ap-menu .ap-sub .ap-sub-divider { border-top: 1px solid var(--border); margin-block-start: var(--space-1); padding-block-start: var(--space-1); }
@@ -2777,6 +2809,8 @@ body:has(.store) .ap-hero .ap-hero-cta { display: flex; flex-wrap: wrap; justify
 .brands .brand-word {
   display: flex; align-items: center; justify-content: center; text-align: center;
   font-size: var(--fs-small); font-weight: 600; line-height: 1.236; color: #1d1d1f;
+  /* Text, not a logo: no greyscale filter or 92% opacity over its ink. */
+  opacity: 1; filter: none;
 }
 
 /* One type system everywhere: form controls, preformatted code and the

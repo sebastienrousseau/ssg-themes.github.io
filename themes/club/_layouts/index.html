@@ -10,9 +10,19 @@
   {{#if video_mp4}}
   <!-- Full URLs (`video_webm`, `video_mp4`, `video_poster_url`), for media
        on a CDN: a 1920x1080 AV1 WebM first, then H.264 MP4 for browsers
-       without AV1. Cover-scaled to the viewport, so the source must be
-       at least as tall as the screen's device pixels to stay sharp. -->
-  <video class="hero-video" muted loop playsinline preload="none" width="1920" height="1080" poster="{{video_poster_url}}" aria-hidden="true" tabindex="-1">{{#if video_webm}}<source src="{{video_webm}}" type="video/webm; codecs=av01.0.08M.10" />{{/if}}<source src="{{video_mp4}}" type="video/mp4" /></video>
+       without AV1. Optional smaller renditions come first, each behind a
+       width query: `video_webm_960`/`video_mp4_960` up to 48em wide and
+       `video_webm_1280`/`video_mp4_1280` up to 90em, so a phone fetches
+       about a quarter of the 1920 file. The browser takes the first
+       source whose media and type both match.
+       With `video_poster_1200` set, the still frame is a picture behind
+       the video instead of its poster, so up to 90em wide it is the 1200
+       rendition (the size of the video served there) and only wider
+       screens fetch `video_poster_url`. `video_poster_portrait` is a 2:3
+       crop for upright screens, which show under a third of a wide frame. A video with no poster and no
+       data paints nothing, so the picture shows until the video plays. -->
+  {{#if video_poster_1200}}<picture class="hero-still">{{#if video_poster_portrait}}<source media="(orientation: portrait)" srcset="{{video_poster_portrait}}" width="720" height="1080" />{{/if}}<source media="(max-width: 90em)" srcset="{{video_poster_1200}}" /><img src="{{video_poster_url}}" width="1920" height="1080" alt="" fetchpriority="high" decoding="async" /></picture>{{/if}}
+  <video class="hero-video" muted loop playsinline preload="none" width="1920" height="1080" {{#if video_poster_1200}}{{else}}poster="{{video_poster_url}}" {{/if}}aria-hidden="true" tabindex="-1">{{#if video_webm_960}}<source media="(max-width: 48em)" src="{{video_webm_960}}" type="video/webm; codecs=av01.0.04M.10" />{{/if}}{{#if video_mp4_960}}<source media="(max-width: 48em)" src="{{video_mp4_960}}" type="video/mp4" />{{/if}}{{#if video_webm_1280}}<source media="(max-width: 90em)" src="{{video_webm_1280}}" type="video/webm; codecs=av01.0.05M.10" />{{/if}}{{#if video_mp4_1280}}<source media="(max-width: 90em)" src="{{video_mp4_1280}}" type="video/mp4" />{{/if}}{{#if video_webm}}<source src="{{video_webm}}" type="video/webm; codecs=av01.0.08M.10" />{{/if}}<source src="{{video_mp4}}" type="video/mp4" /></video>
   {{else}}
   {{#if video_src}}
   <video class="hero-video" muted loop playsinline preload="none" width="960" height="540" poster="{{site_path}}{{video_poster}}" aria-hidden="true" tabindex="-1"><source src="{{site_path}}{{video_src}}" type="video/mp4" /></video>
@@ -20,6 +30,7 @@
   {{/if}}
   {{#if nav_1_label}}
   <div class="hero-copy">
+    <div class="hero-scrim" aria-hidden="true"></div>
     <p class="subtitle"><em>{{subtitle}}</em></p>
     <h1 id="hero-title">{{headline}}</h1>
     <p class="lead">{{lead}}</p>

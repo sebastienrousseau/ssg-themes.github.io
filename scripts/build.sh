@@ -267,32 +267,18 @@ build_theme() {
   # fingerprinted name. Three dead files per theme, and a reachable copy of
   # the site's own JavaScript that SRI did not protect.
 
-  # Screenshots, referenced by the gallery landing page.
-  # AVIF rungs are optional (a theme may ship them beside its WebP ladder),
-  # so they are matched with nullglob rather than as a required pattern.
-  if [[ -d "themes/${theme}/images" ]]; then
-    mkdir -p "public/${theme}/images"
-    cp -f "themes/${theme}/images/"*.png "themes/${theme}/images/"*.webp \
-       "public/${theme}/images/"
-    local avif=()
-    shopt -s nullglob
-    avif=("themes/${theme}/images/"*.avif)
-    shopt -u nullglob
-    if (( ${#avif[@]} > 0 )); then
-      cp -f "${avif[@]}" "public/${theme}/images/"
-    fi
-  fi
+  # `themes/<theme>/images/` holds the registry screenshots and gallery
+  # card rungs only. They are not published: every image a page loads
+  # comes from cloudcdn.pro, and scripts/cdn_previews.py points the pages
+  # at the CloudCDN copies once every page is written.
 
   # Static assets that are not generated: images, favicon, downloads.
   if [[ -d "themes/${theme}/assets" ]]; then
     mkdir -p "public/${theme}/assets"
     cp -R "themes/${theme}/assets/." "public/${theme}/assets/"
   fi
-  if [[ -f "themes/${theme}/assets/favicon.ico" ]]; then
-    cp -f "themes/${theme}/assets/favicon.ico" "public/${theme}/favicon.ico"
-  elif [[ -f "favicon.ico" ]]; then
-    cp -f "favicon.ico" "public/${theme}/favicon.ico"
-  fi
+  # No favicon.ico is published: the gallery's comes from cloudcdn.pro
+  # (scripts/cdn_previews.py).
   # Files a theme's templates load from a fixed root path rather than from
   # `assets/`: `assets/_root/` is published onto the theme root as-is. The
   # academic playlist layout, for one, loads a store badge from
@@ -443,6 +429,13 @@ emit_deep_redirects() {
     rel="${rel%index.html}"
     rel="${rel%/}"
     if [[ -z "${rel}" || "${rel}" == "fr" ]]; then
+      continue
+    fi
+    # A not-found page needs no stub (as in scripts/retired-pages.txt).
+    # A stub at <legacy>/404/ also made publish_404.py promote it to
+    # <legacy>/404.html, a redirect off-origin that the browser gates
+    # discover as a page and cannot load.
+    if [[ "${rel}" == "404" || "${rel}" == */404 ]]; then
       continue
     fi
     emit_page_redirect "${legacy}/${rel}" "${target}/${rel}"
@@ -606,11 +599,7 @@ if [[ -f "showcase/ssg.toml" && -d "showcase/layout" ]]; then
   cp -R "${SHOWCASE_OUT}/." "public/"
   publish_missing_layout_assets "showcase/layout" "public"
 
-  # The gallery's own social preview. Without it, `og:image` and
-  # `twitter:image` resolve to <base_url>/images/screenshot.png — the
-  # generator's default — and that file did not exist, so every share of the
-  # landing page unfurled with no picture at all.
-  # The gallery's own not-found page. This is the one a static host actually
+  # The gallery's not-found page. This is the one a static host actually
   # serves for an unmatched path anywhere on the domain, so it matters more
   # than the per-theme copies.
   python3 scripts/publish_404.py "public"
@@ -619,10 +608,11 @@ if [[ -f "showcase/ssg.toml" && -d "showcase/layout" ]]; then
         public/404/sitemap.xml public/404/news-sitemap.xml \
         public/fr/404/sitemap.xml public/fr/404/news-sitemap.xml
 
-  if [[ -d "showcase/images" ]]; then
-    mkdir -p "public/images"
-    cp -f "showcase/images/"* "public/images/"
-  fi
+  # The gallery's own social preview, showcase/images/screenshot.png.
+  # Without one, `og:image` and `twitter:image` pointed at the generator's
+  # default <base_url>/images/screenshot.png, a file that did not exist, so
+  # every share of the landing page unfurled with no picture. It is served
+  # from cloudcdn.pro like every other image (scripts/cdn_previews.py).
 else
   echo "error: showcase/ssg.toml and showcase/layout/ are required to build" >&2
   echo "       the landing page. The hand-authored public_index.html fallback" >&2
@@ -631,9 +621,6 @@ else
   echo "       disk, and a third-party CSS framework was once pasted over its" >&2
   echo "       styles unnoticed)." >&2
   exit 1
-fi
-if [[ -f "favicon.ico" ]]; then
-  cp -f "favicon.ico" "public/favicon.ico"
 fi
 
 # GitHub Pages reads the custom domain from this file in the published
@@ -735,6 +722,10 @@ python3 scripts/generator_fonts.py public
 # Its search widget is English on every page and misquotes its no-results
 # message: French pages get French, every page gets the message fixed.
 python3 scripts/generator_search.py public
+
+# Previews and the favicon load from cloudcdn.pro under content-hashed
+# names; `make check-cloudcdn` names any not published there yet.
+python3 scripts/cdn_previews.py rewrite public
 
 python3 scripts/anchor_headings.py public
 

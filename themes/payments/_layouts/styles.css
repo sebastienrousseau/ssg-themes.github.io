@@ -50,7 +50,6 @@
   --line-soft: #d5d9e1;
   --focus: #99000c;
   --header-bg: #ffffff;
-  --header-glass: rgb(255 255 255 / 0.94);
   --shadow: 0 0.382rem 1.618rem rgb(16 19 24 / 0.08);
   --band-bg: #101318;
   --band-surface: #191e26;
@@ -79,7 +78,6 @@
   --line-soft: #272f3d;
   --focus: #ff9ea5;
   --header-bg: #0c0f14;
-  --header-glass: rgb(12 15 20 / 0.94);
   --shadow: 0 0.382rem 1.618rem rgb(0 0 0 / 0.48);
   --band-bg: #080a0e;
   --band-surface: #121720;
@@ -109,7 +107,6 @@
     --line-soft: #272f3d;
     --focus: #ff9ea5;
     --header-bg: #0c0f14;
-    --header-glass: rgb(12 15 20 / 0.94);
     --shadow: 0 0.382rem 1.618rem rgb(0 0 0 / 0.48);
     --band-bg: #080a0e;
     --band-surface: #121720;
@@ -606,8 +603,12 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
     position: absolute;
     inset-block: 0;
     inset-inline-end: 0;
+    /* Starts at the gap between the copy and the tracker, so no line of
+       the copy ever sits over the photograph, even where the mask has
+       faded it out (axe read the note's link as half over the image). */
+    --hero-c: min(100% - 2 * var(--gutter), var(--wide));
     z-index: -1;
-    width: 46%;
+    width: calc(100% - (100% - var(--hero-c)) / 2 - (var(--hero-c) - var(--space-l)) * 0.618034 - var(--space-l) / 2);
     height: 100%;
     object-fit: cover;
     -webkit-mask-image: linear-gradient(to right, transparent, #000 38.2%);
@@ -626,6 +627,10 @@ code, kbd, samp, pre { font-family: var(--font-mono); font-size: 0.9em; }
 
 /* ---------- tracker: the product's own UI, drawn in HTML ---------- */
 .tracker {
+  /* Its own layer above .hero-photo, so axe reads the text against the
+     panel's solid ground rather than the photograph behind it. */
+  position: relative;
+  z-index: 1;
   display: grid;
   color: var(--ink);
   gap: var(--space-s);

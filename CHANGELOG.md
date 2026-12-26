@@ -7,7 +7,60 @@ All notable changes to this project are recorded here. The format follows
 step by 0.0.1 per release. The full notes for each release live in
 [`releases/`](releases/).
 
-## [0.0.6] - Unreleased
+## [0.0.7] - Unreleased
+
+### Changed
+
+- Load every theme photograph, preview and favicon from CloudCDN, and fail
+  a build that loads an image or video from anywhere else.
+
+- Serve lighter photographs on the Advisor, Blog, Ecommerce, Investment and
+  Portfolio home pages, and draw the Fold texture in Research and
+  Investment with CSS instead of a photograph.
+
+- Serve Club's hero video and still at a size that fits the screen, with an
+  upright crop of the still for phones and tablets.
+
+- Show the Ecommerce home page's products as four equal cards.
+
+### Added
+
+- Ecommerce: a "Show results" button that applies the shop filters.
+
+### Fixed
+
+- Club: the timetables use valid table markup. In 0.0.6 their attributes
+  carried stray backslashes, so browsers dropped the row styling and spans.
+
+- Generator: the card holds room for the drawn phrase and its strength line,
+  so the options no longer move when the script fills them in, or on each
+  new phrase, at any phone or tablet width.
+
+- CLI and Science: the install tabs and panels take their final shape before
+  the script runs, so the page no longer shifts as it loads.
+
+- Give text over photographs, gradients and translucent bars a solid ground
+  in Academic, Club, Dashboard, Docs, Generator, Investment, Opensource and
+  Payments, so its contrast can be measured by every checker.
+
+- pa11y no longer skips the forty or so selectors that 0.0.6 hid from it.
+  Text drawn over Research's sky and Opensource's closing glow is still
+  skipped, because axe cannot read a gradient; the gradient gate measures
+  its contrast from rendered pixels instead.
+
+- Keep long French words and the French headers inside narrow screens in
+  Audio, Opensource and Science.
+
+- Academic: the projects page's rotating title no longer clips at 200% text
+  size; its words roll through one line instead of a hidden column.
+
+- Ecommerce: a product photograph that fails to load no longer widens its
+  card past a phone's screen.
+
+- Retired themes redirect their not-found pages without stubbing over a
+  renamed theme's own.
+
+## [0.0.6] - 2026-12-23
 
 ### Changed
 

@@ -370,11 +370,17 @@ a[href]::after { content: " (" attr(href) ")"; overflow-wrap: anywhere; }
  * the headline was `clamp(2.25rem, 10vw, 2.75rem)` off the viewport. A single
  * long word ("Recommendation") then rendered 698px wide and ran straight
  * through the prose column beside it: text printed over text, which no
- * contrast or reflow gate can see because nothing overflowed the page. */
+ * contrast or reflow gate can see because nothing overflowed the page.
+ *
+ * 13cqi still let a thirteen-letter French word ("documentation",
+ * "développement") run 8% past a 320-414px column on CI's font metrics,
+ * and `break-word` leaves the header's track as wide as that word. 11.5cqi
+ * fits it with room to spare; `anywhere` breaks only a word that still
+ * cannot fit, on a font wider than any of these. */
 .page-grid header { container-type: inline-size; }
 .page-grid header h1 {
-  font-size: min(var(--step-4), 13cqi);
-  overflow-wrap: break-word;
+  font-size: min(var(--step-4), 11.5cqi);
+  overflow-wrap: anywhere;
 }
 @layer theme.tokens {
 /* Severity is its own scale, deliberately outside the accent. A reader must

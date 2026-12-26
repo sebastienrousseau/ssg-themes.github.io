@@ -12,7 +12,14 @@
          copy, the box stays tall enough to show at least 70% of the
          photo's height: a width-to-height ratio of 2.2 at most. */
       .cs-hub-hero{min-height:max(min(66svh,520px),calc(100vw / 2.2))}
-      @media (max-width:600px){.cs-hub-hero{display:block;min-height:0}.cs-hub-hero .cs-hero-media,.cs-hub-hero figure.cs-hero-media{position:relative;inset:auto;height:auto;aspect-ratio:16/10}}
+      /* The hero copy sits on its own solid black panel, never on the
+         photo: white on #000 is 21:1, and a checker can measure it,
+         where text over a photo and a darkening layer cannot be
+         measured at all. Below 900px the photo stacks above the panel;
+         from 900px the panel sits over the photo's lower left. */
+      .cs-hub-hero::after{content:none}
+      @media (max-width:899px){.cs-hub-hero{display:block;min-height:0}.cs-hub-hero .cs-hero-media,.cs-hub-hero figure.cs-hero-media{position:relative;inset:auto;height:auto;aspect-ratio:16/10}}
+      @media (min-width:900px){.cs-hub-hero .cs-hero-text{background:#000;padding:clamp(24px,3.2vw,48px);max-width:min(840px,100%);box-sizing:border-box}.cs-hub-hero .cs-hero-text > :last-child{margin-block-end:0}}
 {{/if}}{{#if page_speaking}}      /* ============================================================
          Speaking page: FT/Bloomberg-style speaker template, adapted to
          the site's light+dark theme tokens. All rules scoped to

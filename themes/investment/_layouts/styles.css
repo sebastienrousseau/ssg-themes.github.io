@@ -111,9 +111,22 @@
 :root,
 :root[data-theme="light"] {
   --bg: #f7f4ec;
-  --fold-s: url("images/beonux-fold-light-640.webp");
-  --fold-m: url("images/beonux-fold-light-1200.webp");
-  --fold-l: url("images/beonux-fold-light-1920.webp");
+  --fold-0: #3b322e;
+  --fold-1a: #b9a287;
+  --fold-1b: #a3886e;
+  --fold-1c: #7e6450;
+  --fold-2a: #ecd3b2;
+  --fold-2b: #d1b490;
+  --fold-2c: #9c7955;
+  --fold-3a: #f1dfca;
+  --fold-3b: #d4bba3;
+  --fold-3c: #94775e;
+  --fold-4a: #aeb1c2;
+  --fold-4b: #8a8b9f;
+  --fold-4c: #555467;
+  --fold-5a: #d0d1cc;
+  --fold-5c: #a5a8aa;
+  --fold-line: #e4ddd2;
   --fold-strength: 0.08;
   --bg-soft: #eee8da;
   --surface: #fffdf7;
@@ -144,9 +157,22 @@
 
 :root[data-theme="dark"] {
   --bg: #07101d;
-  --fold-s: url("images/beonux-fold-dark-640.webp");
-  --fold-m: url("images/beonux-fold-dark-1200.webp");
-  --fold-l: url("images/beonux-fold-dark-1920.webp");
+  --fold-0: #0a0b14;
+  --fold-1a: #343256;
+  --fold-1b: #29293f;
+  --fold-1c: #17172b;
+  --fold-2a: #46406a;
+  --fold-2b: #383258;
+  --fold-2c: #201e35;
+  --fold-3a: #3d4369;
+  --fold-3b: #2f3354;
+  --fold-3c: #171b2c;
+  --fold-4a: #273050;
+  --fold-4b: #1e223b;
+  --fold-4c: #0f1221;
+  --fold-5a: #45547c;
+  --fold-5c: #2f3a59;
+  --fold-line: #878cad;
   --fold-strength: 0.16;
   --bg-soft: #0b1729;
   --surface: #0f1d33;
@@ -178,9 +204,22 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #07101d;
-    --fold-s: url("images/beonux-fold-dark-640.webp");
-    --fold-m: url("images/beonux-fold-dark-1200.webp");
-    --fold-l: url("images/beonux-fold-dark-1920.webp");
+    --fold-0: #0a0b14;
+    --fold-1a: #343256;
+    --fold-1b: #29293f;
+    --fold-1c: #17172b;
+    --fold-2a: #46406a;
+    --fold-2b: #383258;
+    --fold-2c: #201e35;
+    --fold-3a: #3d4369;
+    --fold-3b: #2f3354;
+    --fold-3c: #171b2c;
+    --fold-4a: #273050;
+    --fold-4b: #1e223b;
+    --fold-4c: #0f1221;
+    --fold-5a: #45547c;
+    --fold-5c: #2f3a59;
+    --fold-line: #878cad;
     --fold-strength: 0.16;
     --bg-soft: #0b1729;
     --surface: #0f1d33;
@@ -465,11 +504,13 @@ button { font: inherit; }
 .fine-print { font-size: var(--step--1); }
 .footer-legal .footer-credit a { color: var(--ink-soft); }
 
-/* ---------- scroll-linked rise: transform only, so contrast never dips ---------- */
+/* ---------- scroll-linked rise: transform only, so contrast never dips.
+   Fill forwards only: an item still below the fold keeps its own place,
+   so it is never drawn outside its list until it is scrolled to. ---------- */
 @keyframes hv-rise { from { transform: translateY(var(--space-s)); } to { transform: none; } }
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
-    .hv-reveal { animation: hv-rise linear both; animation-timeline: view(); animation-range: entry 0% entry 55%; }
+    .hv-reveal { animation: hv-rise linear forwards; animation-timeline: view(); animation-range: entry 0% entry 55%; }
   }
 }
 
@@ -500,7 +541,9 @@ button { font: inherit; }
 @media (max-width: 48rem) {
   .hv-hero { padding-block: var(--space-l); }
   .hv-hero-grid { grid-template-columns: 1fr; }
-  .hv-photo img { aspect-ratio: 1.618; object-position: 50% 50%; }
+  /* A tighter 2:1 crop of the bull on narrow screens, served as its own
+     rendition: fewer pixels than the full frame at the same quality. */
+  .hv-photo img { aspect-ratio: 2; object-position: 50% 50%; }
 }
 @media (max-width: 40rem) {
   .container, .hv-wrap, .header-inner { width: min(100% - 2 * var(--space-xs), var(--wide)); }
@@ -719,18 +762,48 @@ html { scroll-padding-block-start: var(--space-xl); }
   .site-header .nav-cta-menu { display: inline-flex; margin-block-start: var(--space-2xs); }
 }
 
-/* ---------- page ground: the beonux Fold wallpaper ----------
+/* ---------- page ground: the beonux Fold, drawn ----------
    A fixed layer under every band, at a strength low enough that the page
    ground still reads as --bg: the opaque bands (soft, scene, cards,
    footer) cover it, and it only shows faintly through the plain ones.
-   The rung follows the viewport so a phone fetches the 640px file, and
-   only the active scheme's file is requested. Strength is set per scheme
-   with the palette (0.08 light, 0.16 dark): at those values the darkest
-   light-scheme pixel and the brightest dark-scheme pixel of the Fold still
-   leave --ink-muted and --brass-ink above 7:1 on the plain ground. */
-body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: var(--fold-s) center / cover no-repeat; opacity: var(--fold-strength, 0.08); }
-@media (min-width: 40.0625rem) { body::before { background-image: var(--fold-m); } }
-@media (min-width: 75.0625rem) { body::before { background-image: var(--fold-l); } }
+   The Fold is drawn in CSS, not loaded: five folded bands rising from the
+   lower left, each shaded towards its lower edge, with a hairline along
+   every fold. The curves are ellipses and one line fitted to the edges of
+   the Fold wallpaper (CloudCDN stock) at 16:9, and the layer keeps that
+   ratio while covering the viewport, as `background-size: cover` did.
+   No image and no request. Strength is set per scheme with the palette
+   (0.08 light, 0.16 dark): at those values the darkest light-scheme pixel
+   and the brightest dark-scheme pixel of the Fold still leave --ink-muted
+   and --brass-ink above 7:1 on the plain ground. */
+body::before {
+  content: "";
+  position: fixed;
+  inset-block-start: 50%;
+  inset-inline-start: 50%;
+  z-index: -1;
+  min-inline-size: 100%;
+  min-block-size: 100%;
+  aspect-ratio: 16 / 9;
+  translate: -50% -50%;
+  pointer-events: none;
+  opacity: var(--fold-strength, 0.08);
+  background:
+    radial-gradient(148.97% 32.82% at -115.82% -5.69%,
+      var(--fold-0) calc(100% - 2px), var(--fold-line) calc(100% - 1.5px) 100%, transparent calc(100% + 0.5px)),
+    radial-gradient(116.36% 99.05% at -52.4% -49.03%,
+      var(--fold-1a) 72%, var(--fold-1b) 88%, var(--fold-1c) calc(100% - 2px),
+      var(--fold-line) calc(100% - 1.5px) 100%, transparent calc(100% + 0.5px)),
+    radial-gradient(244.73% 485.35% at 102.27% 500.88%,
+      transparent calc(100% - 0.5px), var(--fold-line) 100% calc(100% + 1.5px),
+      var(--fold-2c) calc(100% + 2px), var(--fold-2b) 102%, var(--fold-2a) 104.5%),
+    linear-gradient(348.75deg,
+      transparent calc(46% - 0.5px), var(--fold-line) 46% calc(46% + 1.5px),
+      var(--fold-3c) calc(46% + 2px), var(--fold-3b) 52%, var(--fold-3a) 58%),
+    radial-gradient(178.56% 178.37% at -13.99% -83.9%,
+      var(--fold-4a) 84%, var(--fold-4b) 92%, var(--fold-4c) calc(100% - 2px),
+      var(--fold-line) calc(100% - 1.5px) 100%, transparent calc(100% + 0.5px)),
+    linear-gradient(180deg, var(--fold-5a) 70%, var(--fold-5c));
+}
 @media (prefers-reduced-transparency: reduce), (forced-colors: active), print { body::before { display: none; } }
 
 /* Theme mark: the beonux mark inlined in the brand link, drawn in

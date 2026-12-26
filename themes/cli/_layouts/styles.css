@@ -55,9 +55,9 @@
     --focus: #7d56f4;
 
     /* Page ground: the light beonux Fold, see body::before. */
-    --fold-s: url("images/beonux-fold-light-640.webp");
-    --fold-m: url("images/beonux-fold-light-1200.webp");
-    --fold-l: url("images/beonux-fold-light-1920.webp");
+    --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-640.webp");
+    --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-1200.webp");
+    --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-light-1920.webp");
     --fold-strength: 0.08;
 
     /* Highlight and status inks, each 7:1 on every page ground, the
@@ -148,9 +148,9 @@
       --line-soft: #322a4a;
       --focus: #9b7bff;
 
-      --fold-s: url("images/beonux-fold-dark-640.webp");
-      --fold-m: url("images/beonux-fold-dark-1200.webp");
-      --fold-l: url("images/beonux-fold-dark-1920.webp");
+      --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-640.webp");
+      --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1200.webp");
+      --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1920.webp");
       --fold-strength: 0.06;
 
       --violet-text: #b69cff;
@@ -200,9 +200,9 @@
     --line-soft: #322a4a;
     --focus: #9b7bff;
 
-    --fold-s: url("images/beonux-fold-dark-640.webp");
-    --fold-m: url("images/beonux-fold-dark-1200.webp");
-    --fold-l: url("images/beonux-fold-dark-1920.webp");
+    --fold-s: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-640.webp");
+    --fold-m: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1200.webp");
+    --fold-l: url("https://cloudcdn.pro/stocks/images/beonux-fold-dark-1920.webp");
     --fold-strength: 0.06;
 
     --violet-text: #b69cff;
@@ -2173,11 +2173,16 @@ html { scroll-padding-block-start: 6.854rem; }
 .sh-news-tag { padding: 0 var(--space-2xs); border-radius: var(--space-3xs); background: var(--accent-soft); color: var(--on-accent-soft); font-weight: 700; line-height: 1.618; white-space: nowrap; }
 .sh-facts { margin: var(--space-s) 0 0; color: var(--ink-muted); font-size: 1rem; }
 
-/* Install box: every method stacked without scripting; tabs with it. */
+/* Install box: every method stacked without scripting; tabs with it.
+   theme-init.js drops `no-js` before first paint, so with scripting the
+   box takes its tabbed shape from the first frame (tab row and copy
+   buttons laid out but invisible, one panel shown) and main.js only wires
+   it up. Built later, it shrank the hero copy and moved the terminal
+   centred beside it: a layout shift of 0.057 at 1350 px. */
 .sh-install { margin-block-start: var(--space-s); max-inline-size: 34rem; }
 .sh-tabs { display: flex; flex-wrap: wrap; gap: 0 var(--space-3xs); margin-block-end: var(--space-3xs); border-block-end: 1px solid var(--line-soft); }
 .sh-tabs[hidden] { display: none; }
-html:not(.no-js) [data-tabs]:not(.is-tabbed) .sh-tabs[hidden] { display: flex; }
+html:not(.no-js) .sh-tabs[hidden] { display: flex; visibility: hidden; }
 .sh-tab {
   min-height: 2.75rem; margin-block-end: -1px; padding: 0 var(--space-xs); border: 0; border-block-end: 2px solid transparent; border-radius: 0;
   background: transparent; color: var(--ink-soft); font-family: var(--font-mono); font-size: var(--step--1); font-weight: 500; cursor: pointer;
@@ -2186,10 +2191,9 @@ html:not(.no-js) [data-tabs]:not(.is-tabbed) .sh-tabs[hidden] { display: flex; }
 .sh-tab[aria-selected="true"] { border-block-end-color: var(--focus); color: var(--violet-text); font-weight: 700; }
 .sh-panel + .sh-panel { margin-block-start: var(--space-2xs); }
 .is-tabbed .sh-panel + .sh-panel { margin-block-start: 0; }
-html:not(.no-js) [data-tabs]:not(.is-tabbed) .sh-panel ~ .sh-panel { display: none; }
+html:not(.no-js) .sh-install:not(.is-tabbed) .sh-panel + .sh-panel { display: none; }
 .sh-panel-name { margin: 0 0 var(--space-3xs); color: var(--ink-soft); font-family: var(--font-mono); font-size: var(--step--1); font-weight: 600; }
-.is-tabbed .sh-panel-name,
-html:not(.no-js) [data-tabs]:not(.is-tabbed) .sh-panel-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+html:not(.no-js) .sh-panel-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .sh-cmd {
   display: flex; align-items: center; gap: var(--space-2xs); min-inline-size: 0; min-block-size: calc(2.75rem + 2 * var(--space-3xs) + 2px);
   padding: var(--space-3xs) var(--space-3xs) var(--space-3xs) var(--space-xs); border-radius: var(--radius);
@@ -2204,6 +2208,7 @@ html:not(.no-js) [data-tabs]:not(.is-tabbed) .sh-panel-name { position: absolute
 }
 .sh-copy:hover { background: var(--term-bar); border-color: var(--term-violet); }
 .sh-copy[hidden] { display: none; }
+html:not(.no-js) .sh-copy[hidden] { display: inline-flex; visibility: hidden; }
 
 /* ---- terminal pane ---- */
 .sh-term {

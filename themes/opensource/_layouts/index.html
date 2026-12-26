@@ -34,7 +34,9 @@
 
 {{#if shot_project}}
 <div class="os-stage-wrap">
+  <span class="os-stage-ground" aria-hidden="true"></span>
   <figure class="container os-stage">
+    <span class="os-stage-glow" aria-hidden="true"></span>
     <div class="os-window" role="img" aria-label="{{shot_alt}}">
       <div class="os-window-bar" aria-hidden="true">
         <span class="os-dots"><span></span><span></span><span></span></span>
@@ -78,8 +80,8 @@
     </div>
     <div class="os-term" aria-hidden="true">
       <p class="os-term-bar"><span class="os-dots"><span></span><span></span><span></span></span> {{#if label_terminal}}{{label_terminal}}{{else}}Terminal{{/if}}</p>
-      <pre><code><span class="os-prompt">$ </span>{{demo_command}}
-{{shot_term}}</code></pre>
+      <pre><code><span class="os-prompt">$ </span>{{demo_command}}</code>
+<code>{{shot_term}}</code></pre>
     </div>
     <figcaption class="os-stage-caption">{{shot_caption}}</figcaption>
   </figure>
@@ -312,6 +314,7 @@
 {{!content}}
 
 <section class="os-closing" aria-labelledby="closing-heading">
+  <span class="os-closing-glow" aria-hidden="true"></span>
   <div class="container os-closing-inner">
     <h2 id="closing-heading">{{closing_title}}</h2>
     <p class="os-hero-lead">{{closing_lead}}</p>

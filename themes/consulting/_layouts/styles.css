@@ -677,8 +677,16 @@ th, thead, time, tr, ul, var, video { word-break: break-word; }
     font-weight: 500;
   }
   .text-link:hover { text-decoration: none; }
-  .text-link span { transition: transform .2s var(--ease-out); }
-  .text-link:hover span { transform: translateX(4px); }
+  /* The arrow is drawn, not written: an empty alternative keeps it out
+     of the link name, and axe cannot rate a lone symbol's contrast. */
+  .text-link::after {
+    content: "\2192";
+    content: "\2192" / "";
+    transition: transform .2s var(--ease-out);
+  }
+  .text-link:hover::after { transform: translateX(4px); }
+  [dir="rtl"] .text-link::after { transform: scaleX(-1); }
+  [dir="rtl"] .text-link:hover::after { transform: scaleX(-1) translateX(4px); }
 
   .tag-list {
     display: flex;

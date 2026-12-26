@@ -92,7 +92,6 @@
     --hairline: #d5dbe6;
     --focus: #c2410c;
     --bar: #ffffff;
-    --bar-glass: rgb(255 255 255 / 0.8);
 
     color-scheme: light;
   }
@@ -125,7 +124,6 @@
       --hairline: #263044;
       --focus: #ff8a52;
       --bar: #070b14;
-      --bar-glass: rgb(7 11 20 / 0.8);
 
       color-scheme: dark;
     }
@@ -158,7 +156,6 @@
     --hairline: #263044;
     --focus: #ff8a52;
     --bar: #070b14;
-    --bar-glass: rgb(7 11 20 / 0.8);
 
     color-scheme: dark;
   }
@@ -410,23 +407,15 @@
   }
 
   /* ---------- Club bar ---------- */
-  /* Opaque by default; translucent only where backdrop-filter works and
-     the visitor has not asked for reduced transparency. The bottom edge
-     is the club ribbon: one band per sport. */
+  /* An opaque bar, so its text has one measurable ground. The bottom
+     edge is the club ribbon, one band per sport, drawn as the border
+     rather than as a positioned layer over the bar. */
   .site-header {
     position: relative;
     z-index: 5;
     background: var(--bar);
-    border-block-end: 1px solid var(--hairline);
-  }
-
-  .site-header::after {
-    content: "";
-    position: absolute;
-    inset: auto 0 -1px;
-    height: 3px;
-    background: linear-gradient(90deg, var(--cycling) 0 33.3%, var(--running) 33.3% 66.6%, var(--boxing) 66.6%);
-    pointer-events: none;
+    border-block-end: 3px solid var(--hairline);
+    border-image: linear-gradient(90deg, var(--cycling) 0 33.3%, var(--running) 33.3% 66.6%, var(--boxing) 66.6%) 1;
   }
 
   @media (min-width: 48em) {
@@ -617,7 +606,8 @@
     }
   }
 
-  .hero-video {
+  .hero-video,
+  .hero-still img {
     position: absolute;
     inset: 0;
     z-index: -1;
@@ -666,7 +656,8 @@
     }
   }
 
-  .hero-club .hero-video {
+  .hero-club .hero-video,
+  .hero-club .hero-still img {
     filter: brightness(72%);
     object-position: 60% center;
   }
@@ -677,8 +668,10 @@
     max-width: var(--measure);
   }
 
-  .hero-copy::before {
-    content: "";
+  /* A real element, not ::before: a positioned pseudo-element under the
+     copy leaves its ground undeterminable to axe, while an element is
+     read from the paint stack like any other. */
+  .hero-scrim {
     position: absolute;
     z-index: -1;
     /* Down to the hero's bottom edge exactly (tools row, its margin and
@@ -1152,14 +1145,9 @@
     border: 1px solid var(--hairline);
     border-radius: var(--radius);
     background: var(--surface);
-  }
-
-  .sport::before {
-    content: "";
-    position: absolute;
-    inset: 0 0 auto;
-    height: var(--space-3xs);
-    background: var(--sport, var(--line));
+    /* The sport's colour along the top edge, painted inside the card
+       rather than as a positioned layer over its text. */
+    box-shadow: inset 0 var(--space-3xs) 0 var(--sport, var(--line));
   }
 
   .sport h3 {
@@ -1794,11 +1782,14 @@
     text-align: center;
   }
 
+  /* The ribbon is an in-flow block pulled to the top edge, not a
+     positioned layer over the text; the bottom margin gives back its
+     height, so the copy sits where the padding puts it. */
   .closing::before {
     content: "";
-    position: absolute;
-    inset: 0 0 auto;
+    display: block;
     height: var(--space-3xs);
+    margin: calc(-1 * var(--space-l)) calc(-1 * var(--space-s)) calc(var(--space-l) - var(--space-3xs));
     background: linear-gradient(90deg, var(--cycling) 0 33.3%, var(--running) 33.3% 66.6%, var(--boxing) 66.6%);
   }
 
@@ -1880,17 +1871,18 @@
     counter-reset: step;
   }
 
+  /* The number is the first grid column, beside the text rather than a
+     positioned layer over the item. */
   .steps li {
-    position: relative;
-    padding-inline-start: var(--space-m);
+    display: grid;
+    grid-template-columns: var(--space-s) 1fr;
+    column-gap: calc(var(--space-m) - var(--space-s));
+    align-items: start;
     counter-increment: step;
   }
 
   .steps li::before {
     content: counter(step);
-    position: absolute;
-    inset-inline-start: 0;
-    top: 0;
     display: grid;
     place-items: center;
     width: var(--space-s);
@@ -2233,6 +2225,7 @@
 
 @media print {
   .hero-video,
+  .hero-still,
   .site-controls,
   .hero-tools,
   .skip-link,
@@ -2250,7 +2243,7 @@
     color: #000000;
   }
 
-  .hero-copy::before {
+  .hero-scrim {
     display: none;
   }
 

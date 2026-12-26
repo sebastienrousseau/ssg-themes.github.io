@@ -211,7 +211,7 @@ order. An assistant can read the whole documentation in one request.
 | Key | Action |
 | --- | --- |
 | `/` or `Ctrl K` (`⌘ K` on a Mac) | Focus the search field from anywhere |
-| `↑` and `↓` | Move through results |
+| `↑ Up` and `↓ Down` | Move through results |
 | `Enter` | Open the selected section |
 | `Esc` | Close the results, then leave the field |
 

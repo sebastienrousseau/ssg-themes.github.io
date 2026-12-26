@@ -56,7 +56,6 @@
   --code-comment: #b0b0b5;
   --shadow-card: 0 0.5px 1px rgb(0 0 0 / 4%), 0 8px 24px -12px rgb(0 0 0 / 10%), 0 40px 80px -48px rgb(0 0 0 / 16%);
   --shadow-thumb: 0 3px 8px rgb(0 0 0 / 12%), 0 3px 1px rgb(0 0 0 / 4%), 0 0 0 0.5px rgb(0 0 0 / 4%);
-  --nav-glass: rgb(251 251 253 / 72%);
   --nav-solid: #fbfbfd;
   --background-color: var(--bg);
   --foreground-color: var(--ink);
@@ -94,7 +93,6 @@
   --code-comment: #b0b0b5;
   --shadow-card: 0 0 0 1px rgb(255 255 255 / 6%), inset 0 1px 0 rgb(255 255 255 / 6%), 0 40px 80px -48px rgb(0 0 0 / 80%);
   --shadow-thumb: 0 3px 8px rgb(0 0 0 / 40%), inset 0 0.5px 0 rgb(255 255 255 / 12%);
-  --nav-glass: rgb(0 0 0 / 70%);
   --nav-solid: #000000;
   --background-color: var(--bg);
   --foreground-color: var(--ink);
@@ -133,7 +131,6 @@
     --code-comment: #b0b0b5;
     --shadow-card: 0 0 0 1px rgb(255 255 255 / 6%), inset 0 1px 0 rgb(255 255 255 / 6%), 0 40px 80px -48px rgb(0 0 0 / 80%);
     --shadow-thumb: 0 3px 8px rgb(0 0 0 / 40%), inset 0 0.5px 0 rgb(255 255 255 / 12%);
-    --nav-glass: rgb(0 0 0 / 70%);
     --nav-solid: #000000;
     --background-color: var(--bg);
     --foreground-color: var(--ink);
@@ -372,9 +369,7 @@ code, pre, kbd { font-family: var(--font-mono); letter-spacing: 0; }
 
 .glyph { display: block; flex: none; width: 1.272em; height: 1.272em; }
 
-/* ---- Header: opaque by default, translucent only where the browser can
-   blur behind it, and solid again for anyone who asks for less
-   transparency. ---- */
+/* ---- Header: opaque, so its text has one measurable ground. ---- */
 
 .site-header {
   position: sticky;
@@ -549,7 +544,16 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 
 @media (max-width: 40rem) {
   .brand-badge { display: none; }
-  .nav-toggle span { display: none; }
+  /* The word leaves the row but stays the button's accessible name:
+     display: none took the name with it (axe button-name). */
+  .nav-toggle span {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
   .header-actions { gap: 0; }
   .header-inner { gap: 0; }
 }
@@ -756,9 +760,13 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
 }
 .segment input:focus-visible + span { outline: 3px solid var(--focus); outline-offset: 2px; }
 
+/* The sliding thumb is a real element, not ::before: a positioned
+   pseudo-element under the labels leaves their ground undeterminable to
+   axe, while an element is read from the paint stack like any other. */
+.segmented-thumb { display: none; }
 @supports selector(:has(*)) {
-  .segmented::before {
-    content: "";
+  .segmented-thumb {
+    display: block;
     position: absolute;
     inset: 2px auto 2px 2px;
     z-index: 0;
@@ -768,7 +776,7 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
     box-shadow: var(--shadow-thumb);
     transition: translate 0.35s var(--ease-out);
   }
-  .segmented:has(.segment:last-child input:checked)::before { translate: 100% 0; }
+  .segmented:has(.segment:last-child input:checked) .segmented-thumb { translate: 100% 0; }
   .segment input:checked + span { background: transparent; box-shadow: none; }
 }
 
@@ -777,7 +785,7 @@ html:root .header-actions > #ssg-search-btn svg { width: 18px; height: 18px; str
   align-items: center;
   justify-content: center;
   width: 100%;
-  min-height: 9rem;
+  min-height: 9.5rem;
   padding: var(--space-s) var(--space-m);
   border-radius: var(--radius-m);
   background: var(--surface-soft);
@@ -1042,14 +1050,25 @@ input[type="range"]::-moz-range-thumb {
 @media (max-width: 40rem) {
   .tool-main { padding: var(--space-s) var(--space-xs) var(--space-xs); gap: var(--space-xs); }
   .tool-options { padding: var(--space-xs) var(--space-xs) var(--space-s); }
-  .result { min-height: 7.5rem; padding: var(--space-xs); }
-  .result-value { font-size: var(--step-2); }
-  .result-value[data-size="s"] { font-size: var(--step-1); }
-  .result-value[data-size="xs"] { font-size: var(--step-0); }
+  /* Tall enough for the drawn phrase: main.js replaces the shorter no-script
+     text, and a box that grew then pushed the options down (CLS). */
+  .result { min-height: 8.5rem; padding: var(--space-xs); }
   .segmented { align-self: stretch; }
   .segment span { min-width: 0; padding: 0 var(--space-2xs); white-space: normal; text-align: center; line-height: var(--leading-snug); }
   .tool-actions { width: 100%; }
   .tool-actions .btn { flex: 1 1 0; min-width: 0; }
+}
+/* The strength line wraps once main.js fills it in; hold its final height
+   from the first paint. */
+@media (max-width: 47.99rem) {
+  .result-value { font-size: var(--step-2); }
+  .result-value[data-size="s"] { font-size: var(--step-1); }
+  .result-value[data-size="xs"] { font-size: var(--step-0); }
+  .strength-text { min-height: 2lh; }
+}
+@media (max-width: 22.5rem) {
+  .result { min-height: 12rem; }
+  .strength-text { min-height: 3lh; }
 }
 
 /* ---- Method bento ---- */
@@ -1407,11 +1426,13 @@ html:root .ssg-search-footer kbd { padding: 1px 5px; border: 1px solid var(--lin
    faded (a full-page capture, a contrast checker and a reader who jumps
    straight to an anchor all see it at full strength). Only for readers
    who have not asked for less motion; browsers without view timelines
-   show everything in place. */
+   show everything in place. It fills forwards only, so a block below
+   the fold keeps its own place (never drawn outside its list) until it
+   is scrolled to. */
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     .reveal {
-      animation: reveal linear both;
+      animation: reveal linear forwards;
       animation-timeline: view();
       animation-range: entry 0% entry 55%;
     }
@@ -1432,7 +1453,7 @@ html:root .ssg-search-footer kbd { padding: 1px 5px; border: 1px solid var(--lin
 }
 
 @media (forced-colors: active) {
-  .segmented::before { display: none; }
+  .segmented-thumb { display: none; }
   .segment input:checked + span { outline: 2px solid CanvasText; }
   .strength-fill { background: Highlight !important; forced-color-adjust: none; }
   .switch { appearance: auto; -webkit-appearance: checkbox; width: 1.272rem; height: 1.272rem; border: 0; }
