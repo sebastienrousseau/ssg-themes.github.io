@@ -24,8 +24,8 @@ and are not repeated here.
   `scripts/deploy.sh` checks nine addresses after each deployment).
 - [x] Deploy token created by the owner and stored as a secret (2026-12-26
   `gh secret list`: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`).
-- [ ] GitHub Pages off; GitHub holds the source only. Pending: after the first
-  production deployment is verified on the live host.
+- [x] GitHub Pages off; GitHub holds the source only (2026-12-26 `gh api
+  repos/{owner}/{repo}/pages`: 404, and the live checks pass afterwards).
 
 ## 2. Cloudflare zone
 
@@ -61,31 +61,37 @@ and are not repeated here.
 - [x] Thin sample pages of the demos are noindex (`scripts/index_policy.py`:
   208 pages).
 - [x] noindex on the 404 pages; not in the sitemap.
-- [x] JSON-LD valid (`make check-schema`: 778 pages).
+- [x] JSON-LD valid, with fields and types checked against schema.org and
+  Google's rules (`make check-schema`: 778 pages).
 - [x] llms.txt, for the gallery and for every theme.
 - [x] Image alt, width and height; social cards from cloudcdn.pro.
 
 ## 5. Search consoles
 
-- [ ] Google, Bing and Ahrefs: submit the sitemap again after the release, for
-  the 60 new pages. Pending: owner.
+- [x] Google and Bing: sitemap submitted again on 2026-12-26, after v0.0.8.
+- [x] Ahrefs: the sitemap is a named source of the site audit (2026-12-26).
+- [ ] Ahrefs: a complete audit. The one of 2026-12-26 stopped at 399 internal
+  addresses, when the month's crawl credits ran out.
 
 ## 6. Release
 
-- [ ] feat/v0.0.8 pull request, preview checked, merged by the owner.
+- [x] v0.0.8 merged as pull request 86 and released (2026-12-26).
 
 ## 7. Verification (live domain, after deploy)
 
-- [ ] `scripts/deploy.sh check https://themes.static-site-generator.com` passes.
+- [x] `scripts/deploy.sh check https://themes.static-site-generator.com` passes
+  (2026-12-26, nine addresses).
 
 ## Going back
 
-GitHub Pages stays configured until section 7 passes. Until then, removing the
-Worker's route in Cloudflare returns the host to the last Pages deployment.
-Afterwards, `npx wrangler@4.168.0 rollback --env=production` restores the
-previous version of the Worker.
+`npx wrangler@4.168.0 rollback --env=production` restores the previous version
+of the Worker. GitHub Pages is off, so it is no longer a way back.
 
 ## Log
 
 - 2026-12-26: move to Workers static assets prepared on feat/v0.0.8 and tested
   locally.
+- 2026-12-26: v0.0.8 live on Workers, and GitHub Pages turned off.
+- 2026-12-26: Cloudflare adds its JavaScript Detections script to each page of
+  the zone. The page policy blocks it, which logs one console error. The owner
+  chose to leave the zone setting as it is.

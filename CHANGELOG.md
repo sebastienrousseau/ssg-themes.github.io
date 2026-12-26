@@ -7,6 +7,40 @@ All notable changes to this project are recorded here. The format follows
 step by 0.0.1 per release. The full notes for each release live in
 [`releases/`](releases/).
 
+## [0.0.9] - 2026-12-26
+
+### Changed
+
+- The page of every theme, and the demos of App, Docs, Generator and IDE,
+  describe themselves to search engines as a creative work instead of a software
+  app. Google needs a rating or a review for an app, and the themes have none.
+
+- The demos of CLI, Opensource, Platform, Science and Security describe their
+  sample product as source code, the schema.org type for a repository and its
+  language.
+
+### Added
+
+- `make check-schema` checks every structured data field against the fields
+  schema.org gives its type, and what Google requires of it. The score out of
+  ten uses the same check. It finds 526 faults in the 0.0.8 build and none in
+  this one.
+
+### Removed
+
+- Front matter keys that only fed the old type: `app_os` in App,
+  `app_category` in Security, `software_category` and `software_features` in
+  Platform. A site that still sets them builds as before.
+
+### Fixed
+
+- Dashboard's side menu and tables no longer move as the page loads: the
+  shortcut button, the filter bar and the sort buttons are in the page from the
+  start.
+
+- Specification no longer gives its source code a `logo`, a field schema.org
+  does not allow there.
+
 ## [0.0.8] - 2026-12-26
 
 ### Added

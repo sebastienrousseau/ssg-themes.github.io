@@ -1,16 +1,19 @@
 // SPDX-License-Identifier: Apache-2.0 OR MIT
-/* Generator holds still as its script fills in a phrase. Whether the script
- * runs before or after the first paint is a race, so one visit proves
- * nothing: Lighthouse passed or failed on it by luck. Twenty-four visits at
- * each size, in both languages, must record no layout shift at all. */
+/* Generator holds still as its script fills in a phrase, and Dashboard as its
+ * script wires the menu and the tables. Whether the script runs before or after the
+ * first paint is a race, so one visit proves nothing: Lighthouse passed or
+ * failed on it by luck. Twenty-four visits at each size, in both languages,
+ * must record no layout shift at all. */
 import { chromium } from '@playwright/test';
 import { HERMETIC } from '../hermetic.mjs';
 import { BASE } from './pages.mjs';
 
 const SIZES = [{ width: 1350, height: 940 }, { width: 412, height: 823 }];
+const PATHS = ['/generator/', '/generator/fr/', '/dashboard/', '/dashboard/fr/',
+  '/dashboard/findings/', '/dashboard/fr/constats/', '/dashboard/servers/', '/dashboard/fr/serveurs/'];
 const VISITS = 24;
 const browser = await chromium.launch(HERMETIC);
-const visits = SIZES.flatMap((viewport) => ['/generator/', '/generator/fr/'].flatMap((path) => Array(VISITS).fill({ viewport, path })));
+const visits = SIZES.flatMap((viewport) => PATHS.flatMap((path) => Array(VISITS).fill({ viewport, path })));
 const total = visits.length;
 const shifts = new Map();
 

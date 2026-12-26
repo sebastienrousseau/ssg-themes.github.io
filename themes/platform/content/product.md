@@ -1,5 +1,4 @@
 ---
-software_features: '"Nine phases of checks", "Evidence for every finding", "Signed, offline-verifiable reports", "Exit codes for CI"'
 name: "Platform"
 short_name: "Platform"
 title: "Your product: prove a service is safe to depend on"
@@ -13,7 +12,6 @@ schema: "page"
 changefreq: "monthly"
 software_name: "Your product"
 software_url: "https://example.com/product/"
-software_category: "DeveloperApplication"
 software_subcategory: "Testing and diagnostics"
 software_os: "macOS, Linux, Windows"
 software_download: "https://example.com/product/#install"

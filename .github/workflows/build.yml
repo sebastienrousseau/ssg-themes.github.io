@@ -300,18 +300,10 @@ jobs:
         with:
           name: public
           path: public/
-      - name: Install link checker
-        run: npm install --no-save linkinator
-      # The site is served from the root of its own host, so `public/` is
-      # the document root.
-      - name: Serve the site
-        run: |
-          npx --yes http-server public -p 8080 --silent &
-          npx --yes wait-on http://127.0.0.1:8080/ -t 60000
+      # The script pins the crawler, limits it to 20 requests at a time and
+      # retries a refused connection. A missing page still fails at once.
       - name: Broken link check
-        run: |
-          npx linkinator "http://127.0.0.1:8080/" \
-            --recurse --silent --skip "^https?://(?!127\.0\.0\.1)"
+        run: make check-links
 
   pa11y:
     name: pa11y (axe + htmlcs, WCAG2AAA, every built page)

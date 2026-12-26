@@ -1,5 +1,4 @@
 ---
-software_features: '"Neuf phases de vérification", "Une preuve pour chaque constat", "Des rapports signés, vérifiables hors ligne", "Des codes de sortie pour l’intégration continue"'
 name: "Platform"
 short_name: "Platform"
 title: "Votre produit : prouvez qu’un service est fiable"
@@ -13,7 +12,6 @@ schema: "page"
 changefreq: "monthly"
 software_name: "Votre produit"
 software_url: "https://example.com/fr/produit/"
-software_category: "DeveloperApplication"
 software_subcategory: "Tests et diagnostics"
 software_os: "macOS, Linux, Windows"
 software_download: "https://example.com/fr/produit/#install"

@@ -15,6 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
 import gallery_cards
 import gallery_data
 import gallery_pages
+import schema_types
 import taxonomy
 import theme_shots
 
@@ -74,7 +75,8 @@ class Pages(unittest.TestCase):
         for link in ('href="/blog/fr/"', 'href="/downloads/blog.zip"', 'href="/fr/themes/banking/"', 'href="/fr/themes/cli/"'):
             self.assertIn(link, body)
         graph = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', body, re.DOTALL).group(1))
-        self.assertEqual(graph["@graph"][0]["softwareVersion"], blog.data["version"])
+        self.assertEqual(graph["@graph"][0]["version"], blog.data["version"])
+        self.assertEqual(schema_types.faults(graph), [])
         self.assertEqual(len(re.findall("<h1", body)), 1)
 
     def test_similar_themes_share_the_category_first(self) -> None:

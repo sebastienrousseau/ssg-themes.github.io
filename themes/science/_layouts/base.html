@@ -67,18 +67,15 @@
             "publisher": { "@id": "{{site_url}}#author" }
           },
           {
-            "@type": "SoftwareApplication",
+            "@type": "SoftwareSourceCode",
             "@id": "{{site_url}}#{{brand_id}}",
             "name": "{{brand_name}}",
             "description": "{{product_description}}",
-            "applicationCategory": "DeveloperApplication",
-            "operatingSystem": "{{product_os}}",
+            "runtimePlatform": "{{product_os}}",
             "programmingLanguage": "{{product_language}}",{{#if product_version}}
-            "softwareVersion": "{{product_version}}",{{/if}}
+            "version": "{{product_version}}",{{/if}}
             "license": {{product_license}},{{#if repo_url}}
-            "codeRepository": "{{repo_url}}",{{/if}}{{#if package_url}}
-            "downloadUrl": "{{package_url}}",{{/if}}{{#if api_docs_url}}
-            "softwareHelp": "{{api_docs_url}}",{{/if}}
+            "codeRepository": "{{repo_url}}",{{/if}}
             "isAccessibleForFree": true,
             "author": { "@id": "{{site_url}}#author" },
             "url": "{{site_url}}"

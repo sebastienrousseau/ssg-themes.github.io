@@ -24,7 +24,7 @@ The layouts read the page's own front matter only, so a site sets these keys on 
 | Key | Used for |
 | --- | --- |
 | `name` | App name in the header, footer and structured data |
-| `app_version`, `app_os`, `app_price`, `price_currency`, `app_summary` | The `SoftwareApplication` JSON-LD and the footer version tag |
+| `app_version`, `app_price`, `price_currency`, `app_summary` | The `CreativeWork` JSON-LD and the footer version tag. Once your app has real ratings or reviews, use `SoftwareApplication` with `aggregateRating` or `review`: Google needs one of them for an app result |
 | `footer_desc`, `footer_note` | Footer description and the fiction or legal note |
 | `nav_*`, `slug_notes`, `slug_support`, `slug_about`, `slug_privacy`, `cta_download` | Navigation labels and the paths of the inner pages |
 | `copyright_year`, `label_demo_content` | Footer fine print |

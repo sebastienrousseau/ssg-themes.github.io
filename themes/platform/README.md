@@ -31,7 +31,7 @@ Every page carries the same chrome keys, so the header and footer are identical 
 - **Footer:** `footer_brand`, `footer_logo`, `footer_logo_dark`, `footer_logo_class`, `footer_logo_width`, `footer_logo_height`, `footer_note`, `footer_links_title`, `footer_links`, `footer_project_title`, `footer_project_links` (raw HTML list items), `copyright_year`, `copyright_holder`, `copyright_url`, `footer_license`, and `footer_after_license` (raw HTML). `slug_made_with` and `label_made_with` set the path and text of the credit link, defaulting to `made-with-static-site-generator/` and "Made with Static Site Generator".
 - **Language:** `language` (`en-GB` or `fr-FR`), `translation_key` (the same on a page and its translation, for hreflang), and the selector keys `lang_code`, `lang_change`, `label_langs`, `en_current`, `fr_current`.
 - **Interface text:** `label_skip`, `label_menu`, `label_nav`, `label_theme`, `label_theme_light`, `label_theme_dark`, `label_theme_system`, `label_home_page` (404), and `label_search*` for the generator's search widget, which `main.js` relabels from them. The family table takes `family_*` keys and `family_rows` (raw HTML rows); the product layout takes `label_score_aria`, `label_grade`, `label_ledger_*` and the `label_*_region` names of its scrolling tables.
-- **Product page:** `software_*` keys add a SoftwareApplication to the JSON-LD; `faq_*_q` and `faq_*_a` add a FAQPage. `compare_table` and `context_table` are raw HTML tables.
+- **Product page:** `software_*` keys add a `SoftwareSourceCode` node to the JSON-LD; `faq_*_q` and `faq_*_a` add a FAQPage. `compare_table` and `context_table` are raw HTML tables.
 
 The sample pages under `content/` show every key in use.
 
