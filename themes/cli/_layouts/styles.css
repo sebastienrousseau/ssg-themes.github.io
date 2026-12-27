@@ -2731,3 +2731,9 @@ pre.sh-tree { margin: 0; padding: var(--space-xs) var(--space-s); border: 1px so
   .ap-lang { display: none; }
 }
 /* lang-switch:end */
+
+/* Without a language picker the first track, sized for it, would hold the
+   search button and push the row under the Install action. */
+@media (min-width: 64em) {
+  .sh-bar .topbar-actions:not(:has(.ap-lang)) { grid-template-columns: repeat(4, auto); }
+}
