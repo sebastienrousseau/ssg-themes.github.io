@@ -3,7 +3,7 @@
 // the preview, on workers.dev only; the production environment takes the
 // gallery's own host. scripts/edge_files.py checks the limits this relies on.
 {
-  "name": "ssg-themes-preview",
+  "name": "static-site-generator-themes-preview",
   "compatibility_date": "2026-11-30",
   "main": "worker/notFound.js",
   "assets": {
@@ -18,7 +18,7 @@
   "preview_urls": false,
   "env": {
     "production": {
-      "name": "ssg-themes",
+      "name": "static-site-generator-themes",
       "workers_dev": false,
       "routes": [
         {
