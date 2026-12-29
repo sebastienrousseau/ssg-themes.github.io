@@ -7,6 +7,15 @@ All notable changes to this project are recorded here. The format follows
 step by 0.0.1 per release. The full notes for each release live in
 [`releases/`](releases/).
 
+## [Unreleased]
+
+### Changed
+
+- The Cloudflare Workers say what they are: `ssg-themes` is now
+  `static-site-generator-themes` and `ssg-themes-preview` is now
+  `static-site-generator-themes-preview`. The route and the site are
+  unchanged.
+
 ## [0.0.9] - 2026-12-26
 
 ### Changed

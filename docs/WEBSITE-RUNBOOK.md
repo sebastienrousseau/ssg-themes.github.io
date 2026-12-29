@@ -12,6 +12,10 @@ and are not repeated here.
 
 ## 1. Hosting and deploy
 
+- [x] Workers named by product and type
+  (2026-12-29: `ssg-themes` is now `static-site-generator-themes` and
+  `ssg-themes-preview` is now `static-site-generator-themes-preview`;
+  earlier entries use the old names.)
 - [x] wrangler config: preview and env.production, route
   `themes.static-site-generator.com/*` (`wrangler.jsonc`; 2026-12-26
   `npx wrangler@4.168.0 deploy --dry-run` passes for both).
